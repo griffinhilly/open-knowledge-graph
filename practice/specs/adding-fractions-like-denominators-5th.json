@@ -1,0 +1,1017 @@
+{
+ "topic": "adding-fractions-like-denominators-5th",
+ "understand": {
+  "carry": "5/8 + 6/8 is 11/8: that is one whole and 3/8",
+  "open": "one whole can be opened into 8 eighths: 4 1/8 is 3 9/8",
+  "value": "3 − 1/3 is 2 2/3; nothing is wrong with the amount, it is only not finished",
+  "check": "add back to check a taking away"
+ },
+ "can": {
+  "work": {
+   "claim": "recognize",
+   "does": "adds and takes away mixed numbers with the same bottom number"
+  },
+  "open": {
+   "claim": "recognize",
+   "does": "opens one whole into parts"
+  },
+  "tape": {
+   "claim": "transfer",
+   "does": "adds and compares lengths in eighths of an inch"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "finds the slip in worked answers"
+  }
+ },
+ "errors": {
+  "one-off": {
+   "looks": "is one too many or too few",
+   "suggests": "may have lost count",
+   "next": "count again, a finger on each"
+  },
+  "forgets-the-new-whole": {
+   "looks": "loses the whole that the parts fill together",
+   "suggests": "may write down the parts and stop",
+   "next": "ask: 11/8, how many wholes are in that?"
+  },
+  "adds-the-bottoms-too": {
+   "looks": "adds the bottom numbers",
+   "suggests": "may treat top and bottom alike",
+   "next": "ask: one eighth and one eighth, are those sixteenths?"
+  },
+  "one-whole-too-many": {
+   "looks": "adds one whole too many",
+   "suggests": "may count the new whole twice",
+   "next": "write the wholes and the parts under each other"
+  },
+  "takes-the-smaller-from-the-larger": {
+   "looks": "takes 1/8 from 5/8 where 5/8 must go from 1/8",
+   "suggests": "may turn the parts round, as in column subtraction",
+   "next": "check: add back; do you reach the first number?"
+  },
+  "forgets-the-opened-whole": {
+   "looks": "opens a whole and still counts it",
+   "suggests": "may forget to cross it off",
+   "next": "write the new name of the first number before you go on"
+  },
+  "opens-two-wholes": {
+   "looks": "has one whole too few",
+   "suggests": "may take the opened whole away twice",
+   "next": "check: add back"
+  },
+  "adds-one-part-only": {
+   "looks": "turns 4 1/8 into 3 2/8",
+   "suggests": "may think that one whole is one part",
+   "next": "ask: how many eighths are in one whole?"
+  },
+  "brings-ten-over": {
+   "looks": "turns 4 1/8 into 3 11/8",
+   "suggests": "may open the whole into ten, as with tens and ones",
+   "next": "ask: how many eighths are in one whole?"
+  },
+  "keeps-the-opened-whole": {
+   "looks": "turns 4 1/8 into 4 9/8",
+   "suggests": "may forget that the whole was used up",
+   "next": "draw 4 bars and cut one"
+  },
+  "loses-the-opened-whole": {
+   "looks": "turns 4 1/8 into 3 1/8",
+   "suggests": "may take the whole away and not turn it into parts",
+   "next": "ask: where did the whole go?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "open-one-whole",
+   "can": "open",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "name",
+    "items": [
+     {
+      "id": "open",
+      "show": "6 1/9",
+      "a": "5 10/9",
+      "no": {
+       "5 2/9": "adds-one-part-only",
+       "5 11/9": "brings-ten-over"
+      }
+     },
+     {
+      "id": "open",
+      "show": "2 6/8",
+      "a": "1 14/8",
+      "no": {
+       "1 7/8": "adds-one-part-only",
+       "1 6/8": "loses-the-opened-whole"
+      }
+     },
+     {
+      "id": "open",
+      "show": "2 4/9",
+      "a": "1 13/9",
+      "no": {
+       "1 14/9": "brings-ten-over",
+       "2 13/9": "keeps-the-opened-whole"
+      }
+     },
+     {
+      "id": "open",
+      "show": "7 1/9",
+      "a": "6 10/9",
+      "no": {
+       "6 11/9": "brings-ten-over",
+       "7 10/9": "keeps-the-opened-whole"
+      }
+     },
+     {
+      "id": "open",
+      "show": "3 1/8",
+      "a": "2 9/8",
+      "no": {
+       "2 2/8": "adds-one-part-only",
+       "2 11/8": "brings-ten-over"
+      }
+     },
+     {
+      "id": "open",
+      "show": "5 5/7",
+      "a": "4 12/7",
+      "no": {
+       "4 6/7": "adds-one-part-only",
+       "4 5/7": "loses-the-opened-whole"
+      }
+     },
+     {
+      "id": "open",
+      "show": "5 2/6",
+      "a": "4 8/6",
+      "no": {
+       "4 12/6": "brings-ten-over",
+       "4 2/6": "loses-the-opened-whole"
+      }
+     },
+     {
+      "id": "open",
+      "show": "7 3/4",
+      "a": "6 7/4",
+      "no": {
+       "6 4/4": "adds-one-part-only",
+       "6 3/4": "loses-the-opened-whole"
+      }
+     },
+     {
+      "id": "open",
+      "show": "5 6/10",
+      "a": "4 16/10",
+      "no": {
+       "4 7/10": "adds-one-part-only",
+       "5 16/10": "keeps-the-opened-whole"
+      }
+     },
+     {
+      "id": "open",
+      "show": "2 5/7",
+      "a": "1 12/7",
+      "no": {
+       "1 15/7": "brings-ten-over",
+       "2 12/7": "keeps-the-opened-whole"
+      }
+     },
+     {
+      "id": "open",
+      "show": "6 4/9",
+      "a": "5 13/9",
+      "no": {
+       "5 14/9": "brings-ten-over",
+       "6 13/9": "keeps-the-opened-whole"
+      }
+     },
+     {
+      "id": "open",
+      "show": "4 2/4",
+      "a": "3 6/4",
+      "no": {
+       "3 3/4": "adds-one-part-only",
+       "3 2/4": "loses-the-opened-whole"
+      }
+     },
+     {
+      "id": "open",
+      "show": "6 3/5",
+      "a": "5 8/5",
+      "no": {
+       "5 4/5": "adds-one-part-only",
+       "5 3/5": "loses-the-opened-whole"
+      }
+     },
+     {
+      "id": "open",
+      "show": "5 9/10",
+      "a": "4 19/10",
+      "no": {
+       "4 10/10": "adds-one-part-only",
+       "5 19/10": "keeps-the-opened-whole"
+      }
+     },
+     {
+      "id": "open",
+      "show": "4 1/10",
+      "a": "3 11/10",
+      "no": {
+       "3 2/10": "adds-one-part-only",
+       "4 11/10": "keeps-the-opened-whole"
+      }
+     },
+     {
+      "id": "open",
+      "show": "2 2/9",
+      "a": "1 11/9",
+      "no": {
+       "1 12/9": "brings-ten-over",
+       "2 11/9": "keeps-the-opened-whole"
+      }
+     },
+     {
+      "id": "open",
+      "show": "3 5/6",
+      "a": "2 11/6",
+      "no": {
+       "2 15/6": "brings-ten-over",
+       "3 11/6": "keeps-the-opened-whole"
+      }
+     },
+     {
+      "id": "open",
+      "show": "6 7/8",
+      "a": "5 15/8",
+      "no": {
+       "5 8/8": "adds-one-part-only",
+       "5 7/8": "loses-the-opened-whole"
+      }
+     },
+     {
+      "id": "open",
+      "show": "7 7/8",
+      "a": "6 15/8",
+      "no": {
+       "6 17/8": "brings-ten-over",
+       "6 7/8": "loses-the-opened-whole"
+      }
+     },
+     {
+      "id": "open",
+      "show": "6 7/9",
+      "a": "5 16/9",
+      "no": {
+       "5 17/9": "brings-ten-over",
+       "6 16/9": "keeps-the-opened-whole"
+      }
+     },
+     {
+      "id": "open",
+      "show": "7 1/5",
+      "a": "6 6/5",
+      "no": {
+       "6 2/5": "adds-one-part-only",
+       "6 1/5": "loses-the-opened-whole"
+      }
+     },
+     {
+      "id": "open",
+      "show": "7 8/9",
+      "a": "6 17/9",
+      "no": {
+       "6 9/9": "adds-one-part-only",
+       "6 18/9": "brings-ten-over"
+      }
+     },
+     {
+      "id": "open",
+      "show": "5 1/3",
+      "a": "4 4/3",
+      "no": {
+       "4 2/3": "adds-one-part-only",
+       "4 1/3": "loses-the-opened-whole"
+      }
+     },
+     {
+      "id": "open",
+      "show": "6 8/9",
+      "a": "5 17/9",
+      "no": {
+       "5 18/9": "brings-ten-over",
+       "6 17/9": "keeps-the-opened-whole"
+      }
+     },
+     {
+      "id": "open",
+      "show": "4 1/4",
+      "a": "3 5/4",
+      "no": {
+       "3 2/4": "adds-one-part-only",
+       "3 11/4": "brings-ten-over"
+      }
+     },
+     {
+      "id": "open",
+      "show": "6 1/4",
+      "a": "5 5/4",
+      "no": {
+       "5 2/4": "adds-one-part-only",
+       "5 1/4": "loses-the-opened-whole"
+      }
+     },
+     {
+      "id": "open",
+      "show": "6 3/6",
+      "a": "5 9/6",
+      "no": {
+       "5 13/6": "brings-ten-over",
+       "6 9/6": "keeps-the-opened-whole"
+      }
+     },
+     {
+      "id": "open",
+      "show": "2 1/10",
+      "a": "1 11/10",
+      "no": {
+       "1 2/10": "adds-one-part-only",
+       "2 11/10": "keeps-the-opened-whole"
+      }
+     },
+     {
+      "id": "open",
+      "show": "5 2/10",
+      "a": "4 12/10",
+      "no": {
+       "4 3/10": "adds-one-part-only",
+       "4 2/10": "loses-the-opened-whole"
+      }
+     },
+     {
+      "id": "open",
+      "show": "2 7/8",
+      "a": "1 15/8",
+      "no": {
+       "1 17/8": "brings-ten-over",
+       "2 15/8": "keeps-the-opened-whole"
+      }
+     },
+     {
+      "id": "open",
+      "show": "6 1/3",
+      "a": "5 4/3",
+      "no": {
+       "5 11/3": "brings-ten-over",
+       "5 1/3": "loses-the-opened-whole"
+      }
+     },
+     {
+      "id": "open",
+      "show": "5 2/3",
+      "a": "4 5/3",
+      "no": {
+       "4 3/3": "adds-one-part-only",
+       "4 2/3": "loses-the-opened-whole"
+      }
+     },
+     {
+      "id": "open",
+      "show": "4 8/10",
+      "a": "3 18/10",
+      "no": {
+       "3 9/10": "adds-one-part-only",
+       "3 8/10": "loses-the-opened-whole"
+      }
+     },
+     {
+      "id": "open",
+      "show": "6 1/10",
+      "a": "5 11/10",
+      "no": {
+       "5 2/10": "adds-one-part-only",
+       "6 11/10": "keeps-the-opened-whole"
+      }
+     },
+     {
+      "id": "open",
+      "show": "4 4/5",
+      "a": "3 9/5",
+      "no": {
+       "3 5/5": "adds-one-part-only",
+       "3 4/5": "loses-the-opened-whole"
+      }
+     },
+     {
+      "id": "open",
+      "show": "3 1/7",
+      "a": "2 8/7",
+      "no": {
+       "2 11/7": "brings-ten-over",
+       "3 8/7": "keeps-the-opened-whole"
+      }
+     },
+     {
+      "id": "open",
+      "show": "5 6/7",
+      "a": "4 13/7",
+      "no": {
+       "4 16/7": "brings-ten-over",
+       "5 13/7": "keeps-the-opened-whole"
+      }
+     },
+     {
+      "id": "open",
+      "show": "7 3/9",
+      "a": "6 12/9",
+      "no": {
+       "6 4/9": "adds-one-part-only",
+       "6 13/9": "brings-ten-over"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "mixed-numbers",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "sum",
+    "items": [
+     {
+      "id": "add",
+      "show": "5 4/10 + 2 7/10",
+      "a": "8 1/10",
+      "no": {
+       "7 11/20": "adds-the-bottoms-too",
+       "9 1/10": "one-whole-too-many"
+      }
+     },
+     {
+      "id": "add",
+      "show": "6 6/10 + 3 8/10",
+      "a": "10 4/10",
+      "no": {
+       "11 4/10": "one-whole-too-many",
+       "10 5/10": "one-off"
+      }
+     },
+     {
+      "id": "add",
+      "show": "6 8/9 + 2 4/9",
+      "a": "9 3/9",
+      "no": {
+       "8 3/9": "forgets-the-new-whole",
+       "8 12/18": "adds-the-bottoms-too"
+      }
+     },
+     {
+      "id": "add",
+      "show": "6 9/10 + 3 8/10",
+      "a": "10 7/10",
+      "no": {
+       "9 17/20": "adds-the-bottoms-too",
+       "11 7/10": "one-whole-too-many"
+      }
+     },
+     {
+      "id": "add",
+      "show": "6 9/10 + 1 6/10",
+      "a": "8 5/10",
+      "no": {
+       "7 5/10": "forgets-the-new-whole",
+       "7 15/20": "adds-the-bottoms-too"
+      }
+     },
+     {
+      "id": "add",
+      "show": "7 9/10 + 3 9/10",
+      "a": "11 8/10",
+      "no": {
+       "12 8/10": "one-whole-too-many",
+       "11 9/10": "one-off"
+      }
+     },
+     {
+      "id": "add",
+      "show": "7 6/10 + 3 5/10",
+      "a": "11 1/10",
+      "no": {
+       "10 1/10": "forgets-the-new-whole",
+       "12 1/10": "one-whole-too-many"
+      }
+     },
+     {
+      "id": "add",
+      "show": "7 2/5 + 3 4/5",
+      "a": "11 1/5",
+      "no": {
+       "10 1/5": "forgets-the-new-whole",
+       "10 6/10": "adds-the-bottoms-too"
+      }
+     },
+     {
+      "id": "add",
+      "show": "5 4/5 + 3 3/5",
+      "a": "9 2/5",
+      "no": {
+       "10 2/5": "one-whole-too-many",
+       "9 3/5": "one-off"
+      }
+     },
+     {
+      "id": "add",
+      "show": "6 5/8 + 1 7/8",
+      "a": "8 4/8",
+      "no": {
+       "9 4/8": "one-whole-too-many",
+       "8 5/8": "one-off"
+      }
+     },
+     {
+      "id": "add",
+      "show": "6 8/10 + 1 6/10",
+      "a": "8 4/10",
+      "no": {
+       "7 4/10": "forgets-the-new-whole",
+       "8 5/10": "one-off"
+      }
+     },
+     {
+      "id": "add",
+      "show": "4 6/10 + 1 7/10",
+      "a": "6 3/10",
+      "no": {
+       "5 3/10": "forgets-the-new-whole",
+       "5 13/20": "adds-the-bottoms-too"
+      }
+     },
+     {
+      "id": "add",
+      "show": "6 5/6 + 1 3/6",
+      "a": "8 2/6",
+      "no": {
+       "7 8/12": "adds-the-bottoms-too",
+       "9 2/6": "one-whole-too-many"
+      }
+     },
+     {
+      "id": "add",
+      "show": "6 3/8 + 1 6/8",
+      "a": "8 1/8",
+      "no": {
+       "7 1/8": "forgets-the-new-whole",
+       "7 9/16": "adds-the-bottoms-too"
+      }
+     },
+     {
+      "id": "add",
+      "show": "3 4/6 + 1 4/6",
+      "a": "5 2/6",
+      "no": {
+       "6 2/6": "one-whole-too-many",
+       "5 3/6": "one-off"
+      }
+     },
+     {
+      "id": "add",
+      "show": "5 5/6 + 3 4/6",
+      "a": "9 3/6",
+      "no": {
+       "10 3/6": "one-whole-too-many",
+       "9 4/6": "one-off"
+      }
+     },
+     {
+      "id": "add",
+      "show": "6 7/9 + 1 5/9",
+      "a": "8 3/9",
+      "no": {
+       "7 3/9": "forgets-the-new-whole",
+       "8 4/9": "one-off"
+      }
+     },
+     {
+      "id": "add",
+      "show": "7 6/9 + 2 7/9",
+      "a": "10 4/9",
+      "no": {
+       "9 4/9": "forgets-the-new-whole",
+       "9 13/18": "adds-the-bottoms-too"
+      }
+     },
+     {
+      "id": "add",
+      "show": "5 6/7 + 3 2/7",
+      "a": "9 1/7",
+      "no": {
+       "8 1/7": "forgets-the-new-whole",
+       "10 1/7": "one-whole-too-many"
+      }
+     },
+     {
+      "id": "add",
+      "show": "5 5/7 + 3 5/7",
+      "a": "9 3/7",
+      "no": {
+       "8 3/7": "forgets-the-new-whole",
+       "8 10/14": "adds-the-bottoms-too"
+      }
+     },
+     {
+      "id": "add",
+      "show": "6 6/8 + 2 5/8",
+      "a": "9 3/8",
+      "no": {
+       "10 3/8": "one-whole-too-many",
+       "9 4/8": "one-off"
+      }
+     },
+     {
+      "id": "add",
+      "show": "5 9/10 + 2 3/10",
+      "a": "8 2/10",
+      "no": {
+       "7 2/10": "forgets-the-new-whole",
+       "8 3/10": "one-off"
+      }
+     },
+     {
+      "id": "take",
+      "show": "6 1/8 − 3 4/8",
+      "a": "2 5/8",
+      "no": {
+       "3 5/8": "forgets-the-opened-whole",
+       "2 4/8": "one-off"
+      }
+     },
+     {
+      "id": "take",
+      "show": "6 3/10 − 2 8/10",
+      "a": "3 5/10",
+      "no": {
+       "2 5/10": "opens-two-wholes",
+       "3 4/10": "one-off"
+      }
+     },
+     {
+      "id": "take",
+      "show": "7 3/6 − 2 4/6",
+      "a": "4 5/6",
+      "no": {
+       "5 1/6": "takes-the-smaller-from-the-larger",
+       "5 5/6": "forgets-the-opened-whole"
+      }
+     },
+     {
+      "id": "take",
+      "show": "5 3/7 − 3 4/7",
+      "a": "1 6/7",
+      "no": {
+       "2 1/7": "takes-the-smaller-from-the-larger",
+       "2 6/7": "forgets-the-opened-whole"
+      }
+     },
+     {
+      "id": "take",
+      "show": "5 1/4 − 1 3/4",
+      "a": "3 2/4",
+      "no": {
+       "2 2/4": "opens-two-wholes",
+       "3 3/4": "one-off"
+      }
+     },
+     {
+      "id": "take",
+      "show": "5 2/10 − 3 3/10",
+      "a": "1 9/10",
+      "no": {
+       "2 9/10": "forgets-the-opened-whole",
+       "1 8/10": "one-off"
+      }
+     },
+     {
+      "id": "take",
+      "show": "7 2/9 − 3 5/9",
+      "a": "3 6/9",
+      "no": {
+       "2 6/9": "opens-two-wholes",
+       "3 5/9": "one-off"
+      }
+     },
+     {
+      "id": "take",
+      "show": "3 7/9 − 1 8/9",
+      "a": "1 8/9",
+      "no": {
+       "2 1/9": "takes-the-smaller-from-the-larger",
+       "2 8/9": "forgets-the-opened-whole"
+      }
+     },
+     {
+      "id": "take",
+      "show": "4 3/10 − 2 9/10",
+      "a": "1 4/10",
+      "no": {
+       "2 6/10": "takes-the-smaller-from-the-larger",
+       "2 4/10": "forgets-the-opened-whole"
+      }
+     },
+     {
+      "id": "take",
+      "show": "7 2/10 − 3 5/10",
+      "a": "3 7/10",
+      "no": {
+       "2 7/10": "opens-two-wholes",
+       "3 6/10": "one-off"
+      }
+     },
+     {
+      "id": "take",
+      "show": "4 6/10 − 1 7/10",
+      "a": "2 9/10",
+      "no": {
+       "1 9/10": "opens-two-wholes",
+       "2 8/10": "one-off"
+      }
+     },
+     {
+      "id": "take",
+      "show": "5 7/10 − 3 9/10",
+      "a": "1 8/10",
+      "no": {
+       "2 2/10": "takes-the-smaller-from-the-larger",
+       "1 7/10": "one-off"
+      }
+     },
+     {
+      "id": "take",
+      "show": "6 4/9 − 1 8/9",
+      "a": "4 5/9",
+      "no": {
+       "5 5/9": "forgets-the-opened-whole",
+       "4 4/9": "one-off"
+      }
+     },
+     {
+      "id": "take",
+      "show": "6 3/9 − 1 5/9",
+      "a": "4 7/9",
+      "no": {
+       "5 2/9": "takes-the-smaller-from-the-larger",
+       "5 7/9": "forgets-the-opened-whole"
+      }
+     },
+     {
+      "id": "take",
+      "show": "5 1/8 − 2 7/8",
+      "a": "2 2/8",
+      "no": {
+       "1 2/8": "opens-two-wholes",
+       "2 1/8": "one-off"
+      }
+     },
+     {
+      "id": "take",
+      "show": "7 1/10 − 3 2/10",
+      "a": "3 9/10",
+      "no": {
+       "4 1/10": "takes-the-smaller-from-the-larger",
+       "4 9/10": "forgets-the-opened-whole"
+      }
+     },
+     {
+      "id": "take",
+      "show": "5 2/10 − 1 4/10",
+      "a": "3 8/10",
+      "no": {
+       "4 8/10": "forgets-the-opened-whole",
+       "2 8/10": "opens-two-wholes"
+      }
+     },
+     {
+      "id": "take",
+      "show": "5 2/10 − 2 9/10",
+      "a": "2 3/10",
+      "no": {
+       "1 3/10": "opens-two-wholes",
+       "2 2/10": "one-off"
+      }
+     },
+     {
+      "id": "take",
+      "show": "6 1/10 − 1 8/10",
+      "a": "4 3/10",
+      "no": {
+       "5 7/10": "takes-the-smaller-from-the-larger",
+       "4 2/10": "one-off"
+      }
+     },
+     {
+      "id": "take",
+      "show": "7 2/8 − 1 4/8",
+      "a": "5 6/8",
+      "no": {
+       "6 2/8": "takes-the-smaller-from-the-larger",
+       "6 6/8": "forgets-the-opened-whole"
+      }
+     },
+     {
+      "id": "take",
+      "show": "5 2/8 − 3 5/8",
+      "a": "1 5/8",
+      "no": {
+       "2 3/8": "takes-the-smaller-from-the-larger",
+       "1 4/8": "one-off"
+      }
+     },
+     {
+      "id": "take",
+      "show": "7 3/8 − 3 5/8",
+      "a": "3 6/8",
+      "no": {
+       "2 6/8": "opens-two-wholes",
+       "3 5/8": "one-off"
+      }
+     },
+     {
+      "id": "take",
+      "show": "6 7/10 − 2 8/10",
+      "a": "3 9/10",
+      "no": {
+       "2 9/10": "opens-two-wholes",
+       "3 8/10": "one-off"
+      }
+     },
+     {
+      "id": "take",
+      "show": "7 2/5 − 3 3/5",
+      "a": "3 4/5",
+      "no": {
+       "4 1/5": "takes-the-smaller-from-the-larger",
+       "4 4/5": "forgets-the-opened-whole"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "two-strips-end-to-end",
+   "can": "tape",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "2 5/8",
+      "b": "1 6/8",
+      "s": "4 3/8",
+      "t": "7/8"
+     },
+     {
+      "a": "3 1/8",
+      "b": "1 4/8",
+      "s": "4 5/8",
+      "t": "1 5/8"
+     },
+     {
+      "a": "2 7/8",
+      "b": "2 3/8",
+      "s": "5 2/8",
+      "t": "4/8"
+     },
+     {
+      "a": "4 2/8",
+      "b": "1 7/8",
+      "s": "6 1/8",
+      "t": "2 3/8"
+     }
+    ]
+   },
+   "materials": "ruler with inches, 8 small steps in each | paper strips | pencil | blunt scissors",
+   "setup": "your child measures and cuts two strips, {a} and {b} inches long",
+   "ask": "ask before: how long will they be end to end? how much longer is one than the other? write it down | then lay them end to end and measure, and side by side and measure | answer: {s} inches; {t} inches longer | ask: where did a whole inch come out of the parts, or get cut into parts?",
+   "watch": [
+    {
+     "see": "works it out first, then checks with the ruler",
+     "means": "may trust the reckoning and test it",
+     "next": "ask: which was harder to work out, and why?"
+    },
+    {
+     "see": "is off by one eighth",
+     "means": "cutting and laying do that",
+     "next": "ask: does the ruler or the reckoning tell the exact answer?"
+    },
+    {
+     "see": "gives a simpler name, such as 5 1/4 for 5 2/8",
+     "means": "right",
+     "next": "ask: how do you see that they are the same?"
+    },
+    {
+     "see": "the ruler has 16 small steps",
+     "means": "take every second mark",
+     "next": "count together from 0 to 1"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down"
+  },
+  {
+   "id": "find-the-slip",
+   "can": "slip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "4 1/3 − 1 2/3 = 3 1/3",
+      "a": "the thirds were turned round; 4 1/3 is 3 4/3, minus 1 2/3 is 2 2/3",
+      "h": "what do you get when you add 1 2/3 to 3 1/3?"
+     },
+     {
+      "w": "3 2/5 + 2 4/5 = 5 6/10",
+      "a": "the bottoms were added; 6/5 is 1 1/5, so it is 6 1/5",
+      "h": "2 fifths and 4 fifths: are they not fifths any more when they are together?"
+     },
+     {
+      "w": "5 1/4 − 2 3/4 = 3 − 2/4",
+      "a": "the amount is right, but not finished: 3 minus 2/4 is 2 2/4, or 2 1/2",
+      "h": "what is 3 dollars minus half a dollar?"
+     },
+     {
+      "w": "6 − 2 3/8 = 4 3/8",
+      "a": "nothing was opened; 6 is 5 8/8, minus 2 3/8 is 3 5/8",
+      "h": "what do you get when you add 2 3/8 to 4 3/8?"
+     },
+     {
+      "w": "2 5/6 + 1 5/6 = 4 4/6",
+      "a": "right; 4 2/3 is the same",
+      "h": "how many sixths are there in all, and how many wholes do they fill?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write down: {w}",
+   "ask": "say: somebody wrote this | ask: is it right? check it in a way of your own | if not: what happened, and how do you mend it? | answer: {a}",
+   "watch": [
+    {
+     "see": "adds back, or turns both into one fraction, to check",
+     "means": "has a second way",
+     "next": "ask: which way do you like better here, and why?"
+    },
+    {
+     "see": "says only wrong or right",
+     "means": "could be luck",
+     "next": "ask: which step?"
+    },
+    {
+     "see": "does not know whether to trust it",
+     "means": "a test helps: add back, or look at the parts alone",
+     "next": "ask: {h}"
+    },
+    {
+     "see": "draws wholes and cuts one",
+     "means": "good",
+     "next": "ask: how would you write what you did?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "one fraction and one fraction": "adding-fractions-like-denominators",
+  "names of one number": "mixed-numbers-and-improper-fractions"
+ },
+ "sources": [
+  "https://ctlm.uni.edu/sites/default/files/inline-files/check_your_understandingsubtracting_fractions_1.pdf",
+  "https://www.e-iji.net/dosyalar/iji_2019_2_26.pdf"
+ ],
+ "lines": {
+  "name.open": "Open one whole into parts. What is another name for this number?",
+  "name.open.why": "one whole becomes as many parts as the bottom number says; one whole fewer, that many parts more | for example: 4 1/3 is 3 wholes and 3/3 and 1/3, so 3 4/3",
+  "sum.add": "How much is it?",
+  "sum.add.why": "add the wholes, add the parts; when the parts fill a whole, count it with the wholes; the bottom number stays | for example: 3 2/5 + 2 4/5 is 5 and 6/5, so 6 1/5",
+  "sum.take": "How much is it?",
+  "sum.take.why": "there are too few parts, so open one whole first; then take away the wholes and the parts | for example: 4 1/3 − 1 2/3 is 3 4/3 − 1 2/3, so 2 2/3"
+ }
+}

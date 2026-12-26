@@ -1,0 +1,100 @@
+{
+ "title": "Subtracting long numbers",
+ "intro": "Your child is learning to take away long numbers, also across several zeros. A difference is a gap, and it stays the same when both numbers move by the same amount.",
+ "errors": {
+  "smaller-from-larger": {
+   "means": "Your child may be turning a column round when the top digit is too small.",
+   "next": "Ask, \"Which number do you take away from?\" Check with plus: add the answer and what was taken away."
+  },
+  "forgets-the-broken-ten": {
+   "means": "In a chain of zeros, your child may leave 10 in the tens, though one ten was opened for the ones.",
+   "next": "Write the 9s down, then check with plus."
+  },
+  "other-sum": {
+   "means": "Your child may have read past the sign.",
+   "next": "Ask, \"Can the answer be larger than the number you started with?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may think: one less here, so one more there.",
+   "next": "Try it with small numbers: 10 − 4 and 9 − 3. Then ask, \"What about 9 − 5?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be guessing.",
+   "next": "Work it out on paper first, then look at the choices."
+  }
+ },
+ "tasks": {
+  "three-zeros-in-a-row": {
+   "title": "Three zeros in a row",
+   "about": "This checks whether your child can take away across several zeros."
+  },
+  "long-numbers": {
+   "title": "Long numbers",
+   "about": "This checks whether your child can take away long numbers."
+  },
+  "the-same-gap-made-easy": {
+   "title": "The same gap, easier",
+   "about": "This checks whether your child can change a sum into an easier one with the same answer."
+  },
+  "how-long-ago": {
+   "title": "How long ago?",
+   "materials": "Paper and pencil.",
+   "setup": "Write this year, and {y}. In the year {y}, {w}.",
+   "say": "Ask, \"How many years ago was that?\" Your child finds it by counting up on an empty line, from {y} to this year. Then check with a take-away in columns. Ask, \"Which way was easier for you?\" Answer for 2026: {a} years. The jumps are {s}. In a later year, add the years since 2026.",
+   "watch": [
+    {
+     "see": "Writes the earlier year on top.",
+     "means": "Your child may be going by what came first.",
+     "next": "Ask, \"Which number is larger?\""
+    },
+    {
+     "see": "Says it depends on whether the day has come yet this year.",
+     "means": "That is true. Before that day it is one year less.",
+     "next": "Say that here you count from year to year."
+    },
+    {
+     "see": "Takes one jump too long and goes past.",
+     "means": "Your child may be losing track.",
+     "next": "Write the number under each mark."
+    },
+    {
+     "see": "Chooses another year that matters to a story or a book.",
+     "means": "Your child is using it freely.",
+     "next": "Let your child ask you the question."
+    }
+   ]
+  },
+  "always-the-same-end": {
+   "title": "Always the same end",
+   "materials": "Paper and pencil for two.",
+   "setup": "Write {n}.",
+   "say": "Say, \"Turn it round and take the smaller number from the larger. Turn the answer round too, and now add.\" Your child does it with {n}. You do it with another number of three digits, with the first digit at least 2 larger than the last. Compare. Ask, \"What do you notice? Does it happen again?\" Answer: {n} − {r} = {d}, and {d} + {b} = 1,089. It is always 1,089.",
+   "watch": [
+    {
+     "see": "Gets something else than 1,089.",
+     "means": "One opening may have been lost.",
+     "next": "Check the take-away with plus."
+    },
+    {
+     "see": "Takes a number whose first and last digit differ by only 1.",
+     "means": "Then 99 comes out. Write it as 099, which turned round is 990.",
+     "next": "Show that 99 + 990 is 1,089 too."
+    },
+    {
+     "see": "Takes a number such as 747.",
+     "means": "Then 0 comes out, because both ends are the same.",
+     "next": "Ask, \"Why does nothing stay?\""
+    },
+    {
+     "see": "Sees that the middle digit after taking away is always 9.",
+     "means": "That is a good find.",
+     "next": "Ask, \"What do the first and the last digit of that number make together?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "move": "Which one has the same answer and no zeros to cross? Tap one. Then tap the check mark.",
+  "move.why": "Both numbers go down by 1, so the gap between them stays the same."
+ }
+}

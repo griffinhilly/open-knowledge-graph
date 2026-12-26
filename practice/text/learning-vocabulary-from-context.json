@@ -1,0 +1,100 @@
+{
+ "title": "Working out new words",
+ "intro": "When a story has a word that your child does not know, they are learning to look for the words nearby that lean on it. Reading slowly or listening is fine, and looking a word up is no failure.",
+ "errors": {
+  "taps-another-word": {
+   "means": "Your child may be choosing the most interesting word.",
+   "next": "Put the tapped word in place of the new one and ask, \"Does the sentence still say the same?\""
+  },
+  "taps-what-it-is-about": {
+   "means": "Your child tapped the thing that the new word goes with. It stands close by, and tells what is meant, not what it is like.",
+   "next": "Ask, \"Which word tells the same as the new one?\""
+  },
+  "looks-like-a-part": {
+   "means": "The first letters look just like a word part, so your child may take them for one.",
+   "next": "Cover them. Ask, \"Is a word left? Does it belong to the meaning?\""
+  },
+  "overlooks-the-part": {
+   "means": "A long word can hide the part.",
+   "next": "Cover the first two letters and read the rest."
+  },
+  "mixes-not-and-again": {
+   "means": "The two parts may be new to your child.",
+   "next": "Unlucky means not lucky. Refill means fill again."
+  }
+ },
+ "tasks": {
+  "tap-the-partner": {
+   "title": "Tap the partner",
+   "about": "This checks whether your child can find the word in a sentence that tells what a new word means."
+  },
+  "real-part-or-only-letters": {
+   "title": "Word part or letters?",
+   "about": "This checks whether your child can tell a real beginning such as un- or re- from letters that only look like it."
+  },
+  "three-words-from-my-book": {
+   "title": "Three words from my book",
+   "materials": "A story that your child likes, slips of paper and a pencil. A dictionary, if you have one.",
+   "setup": "Mark new words {how}, with {sign}. Three are enough. Do not stop the story for them.",
+   "say": "At the end of the chapter go back to the three. For each, ask, \"What happens there? Which words nearby lean on it? Does it have a part that you know?\" Your child says a meaning and puts it into the sentence. Then check: ask, or look it up. Ask, \"Did you need this word to follow the story?\" Choose one of the three to use tomorrow.",
+   "watch": [
+    {
+     "see": "Says, \"I followed the story without it.\"",
+     "means": "That is often true, and fine.",
+     "next": "Ask, \"What does a reader miss who skips it?\""
+    },
+    {
+     "see": "Guesses near, not exactly.",
+     "means": "That is what the text can give.",
+     "next": "Say what is right in it, then add the rest."
+    },
+    {
+     "see": "Finds no new word.",
+     "means": "The book fits well, or your child reads over them.",
+     "next": "Choose one word yourself and ask for its meaning."
+    },
+    {
+     "see": "Wants to stop at every word.",
+     "means": "Your child may be afraid of missing something.",
+     "next": "Say, \"Finish the page. Then we go back.\""
+    }
+   ],
+   "safety": "For an online dictionary, a grown-up opens the page and stays near."
+  },
+  "act-it-from-the-sentence": {
+   "title": "Act it out",
+   "materials": "Nothing.",
+   "setup": "Read aloud, \"{line}\" The word is {word}.",
+   "say": "Your child shows it, with the whole body, only the face, a hand or a toy. Ask, \"Which words in the sentence told you how to do it?\" Then you do it a little wrong on purpose, and your child mends you. The meaning is this: {mean}. Then your child says the word in a new sentence.",
+   "watch": [
+    {
+     "see": "Shows what fits the sentence.",
+     "means": "Your child has read the words around it.",
+     "next": "Ask, \"How would it look without the last part of the sentence?\""
+    },
+    {
+     "see": "Shows something else that fits, too.",
+     "means": "The sentence allows it.",
+     "next": "Say, \"That fits. The word means something a little different.\""
+    },
+    {
+     "see": "Does not want to act.",
+     "means": "That is fine.",
+     "next": "You act three ways, and your child chooses the right one."
+    }
+   ],
+   "safety": "Clear the floor. Sitting is just as good."
+  }
+ },
+ "lines": {
+  "partner": "One word is in capitals. Which other word tells what it means? Tap one. Then tap the check mark.",
+  "partner.why": "The writer has said it twice. Put the other word in place of the one in capitals, and the sentence still says the same.",
+  "part": "Look at the beginning of the word. What does it do? Tap one. Then tap the check mark.",
+  "part.un": "Take un- away and a word is left. Here un- turns it around.",
+  "part.re": "Take re- away and a word is left. Here re- says that it is done once more.",
+  "part.no": "Take the first two letters away. No word is left that belongs to the meaning.",
+  "part.w1": "It is a word, but a unit is not the opposite of it. The letters only look like the part.",
+  "part.w2": "Ady is no word. Ready does not mean to do something again.",
+  "part.w3": "Ally is a word, but really has nothing to do with being an ally again. It comes from real."
+ }
+}

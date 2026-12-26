@@ -20,61 +20,81 @@ status: validated
 # Three-Digit Subtraction With Regrouping
 
 ## Core Idea
-When subtracting three-digit numbers and a digit in the minuend is smaller than the digit below it, regroup by trading one ten for ten ones (or one hundred for ten tens). This allows you to solve problems like 325 - 148.
+Sometimes a place has too few to take away from. Then you open one of the next larger place: one ten gives ten ones, one hundred gives ten tens. In 325 − 148, 3 hundreds 2 tens 5 ones become 2 hundreds 11 tens 15 ones. Now it works, and 177 is left. The number is still 325, only in other pieces.
 
 ## How It's Best Learned
-Model with base-ten blocks the trading process: breaking a ten into ones when needed. Use guided practice with problems that require regrouping in different places.
+1. Write 325 − 148 and ask, "Which places have too few?"
+2. Your child opens a ten: 3 hundreds, 1 ten, 15 ones. Ask, "Is it still 325?"
+3. Then your child opens a hundred: 2 hundreds, 11 tens, 15 ones. Take away, and 177 is left.
+4. Point to each little number and ask, "What does it count? Where did it come from?"
+5. Write 352 − 148 and 325 − 143. Ask, "What must be opened here?" In the first only a ten, in the second only a hundred.
+6. Check with plus: 177 + 148 = 325.
+
+If your child is stuck, draw squares, lines and dots. Cross out the piece that is opened and draw ten smaller ones.
 
 ## Common Misconceptions
-- Subtracting before regrouping occurs to the student.
-- Regrouping but forgetting to subtract the amount borrowed.
-- Regrouping from a zero.
+- Your child turns the place round, so 325 − 148 becomes 223. Check with plus: 223 + 148 = 371, not 325.
+- Your child opens a ten and does not cross it out, and gets 187, ten too much. Ask, "Where did the ten ones come from?"
+- Your child opens a hundred and does not cross it out, and gets 277, a hundred too much. Ask where the ten tens came from.
+- Your child opens in every place, needed or not. The answer is still right if all is crossed out and put back well. Ask, "Which places really have too few?"
 
 ## Questions
 
 ```yaml
-- question: "You are solving 425 - 167. In the ones column, 5 - 7 is not possible. What is the correct first step?"
+- question: "You work out 425 − 167. There are 5 ones, and you have to take 7 away. What do you do?"
   type: multiple-choice
   options:
-    - "Write 0 in the ones column and move on to the tens"
-    - "Subtract 5 from 7 instead, giving 2, and write 2 in the ones column"
-    - "Regroup: borrow 1 ten from the tens column, making the ones column 15 - 7"
-    - "Start with the hundreds column first since the ones column has a problem"
+    - "Take 5 from 7 and write 2"
+    - "Write 0, because 5 is not enough"
+    - "Open a ten: then there are 15 ones"
+    - "Open a hundred and put it straight to the ones"
   answer: 2
-  explanation: "When the top digit in a column is smaller than the bottom digit, you regroup (borrow) from the next column. Take 1 ten from the tens place, reducing the tens digit from 2 to 1 and increasing the ones column from 5 to 15. Now 15 - 7 = 8. Option A (writing 0 and skipping) is wrong. Option B reverses the subtraction — subtracting 5 from 7 instead of 7 from 15 — a very common error that produces an incorrect result."
+  explanation: "A ten gives ten ones, so 15 − 7 = 8. One ten fewer is left: 1. The whole answer is 258."
 
-- question: "What must you do when you need to regroup in the ones column but the tens digit of the top number is 0?"
+- question: "You need more ones in 403 − 168, but there are 0 tens. What do you do first?"
   type: multiple-choice
   options:
-    - "Write 0 in the tens place and borrow from the ones column instead"
-    - "Skip that step and only regroup in the hundreds column"
-    - "First borrow from the hundreds to give the tens column something to lend, then borrow from the tens"
-    - "The problem cannot be solved when a 0 appears in the tens place"
-  answer: 2
-  explanation: "A 0 in the tens column means you can't borrow from it directly — it's empty. The solution is a two-step trade: borrow 1 hundred from the hundreds column, which turns 0 tens into 10 tens. Now take 1 of those 10 tens for the ones column (giving 10 additional ones), leaving 9 tens. This is the trickiest regrouping case, but the logic is the same: you're trading across two columns instead of one."
+    - "Take 3 from 8 and write 5 there"
+    - "Take a ten from the lower number, 168"
+    - "Write 0 for the ones and go on to the hundreds"
+    - "Open a hundred, which gives ten tens"
+  answer: 3
+  explanation: "A hundred gives ten tens. Then open one of them for the ones. 9 tens and 13 ones are there, and the answer is 235."
 
-- question: "Regrouping in subtraction changes the total value of the number you are subtracting from."
+- question: "When you open a ten, the number you take away from gets larger or smaller."
   type: true-false
   answer: false
-  explanation: "Regrouping never changes the value of the number — it only changes how that value is written in place-value columns. For example, 325 can be written as 3 hundreds + 2 tens + 5 ones, or equivalently as 3 hundreds + 1 ten + 15 ones. Both represent exactly 325. You are renaming the number in a different form to make column subtraction possible, not adding or removing any quantity."
+  explanation: "Only the pieces change. 325 is 3 hundreds, 2 tens and 5 ones. It is also 3 hundreds, 1 ten and 15 ones."
 
-- question: "When you 'borrow' a ten during subtraction, you must remember to pay it back at the end of the problem."
+- question: "When you open a ten, you have to give it back at the end."
   type: true-false
   answer: false
-  explanation: "Nothing is actually borrowed or paid back — this is why the word 'borrow' is misleading. Regrouping renames the number: trading 1 ten for 10 ones changes how the digits appear in each column, but the total value is identical before and after. Once you've regrouped, the subtraction proceeds normally. There is no separate 'payback' step. The word 'regroup' or 'trade' describes the operation more accurately than 'borrow.'"
+  explanation: "Some people call it borrowing, but nothing is borrowed. One ten became ten ones, and they are all still there. So nothing has to be given back."
 
-- question: "Explain why regrouping is sometimes called 'renaming' rather than 'borrowing,' and what stays the same during a regroup."
+- question: "What stays the same when you open a ten, and what changes? Show it with 325."
   type: short-answer
-  answer: "Regrouping is 'renaming' because you rewrite the number in an equivalent form — changing 3 hundreds + 2 tens into 3 hundreds + 1 ten + 10 ones, for example. The total quantity (325) doesn't change, only how it's expressed in columns. Unlike 'borrowing,' nothing needs to be repaid — the new form is just as valid as the original."
-  explanation: "Students who understand regrouping as renaming are much less likely to make procedural errors (like forgetting to reduce the tens digit after borrowing) because they understand WHY each step happens. The concept of equivalent representations — that 325 = 300 + 20 + 5 = 300 + 10 + 15 — is foundational to place-value understanding."
+  answer: "3 hundreds 2 tens 5 ones become 3 hundreds 1 ten 15 ones. The pieces change, the number does not: 300 + 10 + 15 = 325."
+  explanation: "You only changed one ten into ten ones. So nothing has to be given back later."
 ```
 
 ## Explainer
 
-You already know two important skills from your prerequisites: how to subtract three-digit numbers when no regrouping is needed, and how to regroup when subtracting two-digit numbers — trading a ten for ten ones. Three-digit subtraction with regrouping combines these skills and extends them: now you may need to trade across two columns instead of one.
+Sometimes a place has too few to take away from. Then you open one of the next larger place. 1 ten gives 10 ones. 1 hundred gives 10 tens. This is called **regrouping**.
 
-**Regrouping** (sometimes called borrowing) is the key operation. When the digit you're subtracting is larger than the digit above it, you can't subtract directly — you need to trade from the next column to get enough to work with. In 325 − 148: the ones column shows 5 − 8, which is impossible as-is. So you trade — take one ten from the tens column (turning 2 tens into 1 ten) and add those ten ones to the ones column (turning 5 ones into 15 ones). Now 15 − 8 = 7. Moving left: the tens column now shows 1 − 4, also impossible. Trade from the hundreds: turn 3 hundreds into 2 hundreds, and give 10 tens to the tens column (1 + 10 = 11 tens). Now 11 − 4 = 7. Finally, 2 − 1 = 1. The answer is 177.
+Here is an example: 325 − 148.
 
-The trickiest case is regrouping through a zero. If the tens digit is 0, you can't borrow a ten from there — it's empty. Instead, borrow from the hundreds column first: trade 1 hundred for 10 tens, then immediately trade 1 of those tens for 10 ones. This is a two-step trade across two columns. Base-ten blocks make this concrete: you physically exchange one hundreds flat for ten tens rods, then one rod for ten ones cubes, and see that the total quantity hasn't changed — only the form.
+Ones: you cannot take 8 from 5. Open a ten. Now you have 1 ten and 15 ones. 15 − 8 = 7.
 
-The important thing to understand is that regrouping doesn't change the value of the numbers — it only changes how they're written. 3 hundreds + 2 tens + 5 ones is the same quantity as 2 hundreds + 12 tens + 5 ones, or 2 hundreds + 11 tens + 15 ones. You're re-packaging the quantity into forms that make column subtraction possible. Once you see regrouping as renaming rather than "borrowing" (nothing is actually paid back), the whole procedure makes logical sense.
+Tens: you cannot take 4 from 1. Open a hundred. Now you have 2 hundreds and 11 tens. 11 − 4 = 7.
+
+Hundreds: 2 − 1 = 1.
+
+The answer is 177.
+
+Opening changes the pieces, never the number. 2 hundreds, 11 tens and 15 ones are still 325.
+
+Cross out what you open. Open only when a place has too few.
+
+If there are 0 tens, you cannot open a ten yet. Open a hundred first. Then open one of the new tens.
+
+Check with plus: 177 + 148 = 325.

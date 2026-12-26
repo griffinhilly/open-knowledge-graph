@@ -1,0 +1,150 @@
+{
+ "title": "Unity and variety",
+ "intro": "Your child is learning that the parts of a picture can belong together because they share something, and that a difference gives the eye something new to find. Most pictures use both.",
+ "errors": {
+  "names-what-is-shared": {
+   "means": "Your child may have been looking for what is the same.",
+   "next": "Read only that word in each of the three and ask, \"Is it ever another one?\""
+  },
+  "misses-the-difference": {
+   "means": "Your child may have read over one word.",
+   "next": "Go through color, size and shape one by one."
+  },
+  "sees-one-that-is-not-there": {
+   "means": "Your child may have expected a difference.",
+   "next": "Put a finger under each of the three."
+  },
+  "goes-the-other-way": {
+   "means": "Your child may have mixed up the two words, unity and variety.",
+   "next": "Unity means more alike. Variety means more different."
+  },
+  "overdoes-it": {
+   "means": "A big change seems to be a strong one.",
+   "next": "Ask, \"What still ties it together, or what is still new?\""
+  }
+ },
+ "tasks": {
+  "what-brings-the-variety": {
+   "title": "What makes them different?",
+   "about": "This checks whether your child can find what the parts share and what is different."
+  },
+  "one-change-for-the-wish": {
+   "title": "One change for the wish",
+   "about": "This checks whether your child can choose one change for more unity or more variety."
+  },
+  "one-stays-one-changes": {
+   "title": "One stays, one changes",
+   "materials": "Paper, and crayons or scraps of paper and a glue stick.",
+   "setup": "One thing stays the same: {same}. One thing changes: {ch}.",
+   "say": "\"Choose something to make at least eight of: leaves, windows, fish, blots, letters. Make them by your rule.\" Then say, \"Lay down the crayon and look from a distance.\" Ask, \"Do they belong together? Where does your eye go?\" Say, \"Now break the rule at one single place.\" Ask, \"Do you like it better with or without the break?\" Your child decides, and may keep both.",
+   "watch": [
+    {
+     "see": "Breaks the rule at a place that matters.",
+     "means": "Your child uses the difference on purpose.",
+     "next": "Ask, \"What would happen with three breaks?\""
+    },
+    {
+     "see": "Likes it best with no break at all.",
+     "means": "Calm is a choice.",
+     "next": "Ask, \"For which place would that be good?\""
+    },
+    {
+     "see": "Changes everything.",
+     "means": "Your child is having fun.",
+     "next": "Ask, \"Is there one thing that all of them share?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Use blunt scissors, sitting down. Paints, markers and glue are washable, not for eating, with the AP seal, no warning on the label and the words \"conforms to ASTM D4236\". No sprays."
+  },
+  "what-ties-it-together": {
+   "title": "What ties it together?",
+   "materials": "Nothing, or paper and a pencil.",
+   "setup": "Look at {thing}.",
+   "say": "Ask, \"What do the parts share: color, shape, size, stuff, direction, place? What is different?\" Cover one part with your hand and ask, \"Is something missing?\" Ask, \"What would you change so that it holds together more? And so that there is more to discover?\" Each of you says one thing that you would leave just as it is. You may think differently about it.",
+   "watch": [
+    {
+     "see": "Names what is shared and what is not.",
+     "means": "Your child sees both at once.",
+     "next": "Ask, \"Which of the two is stronger here?\""
+    },
+    {
+     "see": "Says only that it is nice.",
+     "means": "That is a start.",
+     "next": "Ask, \"What would have to go for you to like it less?\""
+    },
+    {
+     "see": "Finds unity in a heap of shoes.",
+     "means": "They do share something.",
+     "next": "Ask, \"What would make it one family?\""
+    }
+   ]
+  },
+  "a-family-of-monsters": {
+   "title": "A family of monsters",
+   "materials": "Paper and crayons.",
+   "setup": "This ties the family together: {tie}.",
+   "say": "\"Draw five monsters. They share this one thing, and otherwise each one is as different as you like.\" Then say, \"Show them to somebody. Can they tell what makes them a family?\" Say, \"Then draw a guest who does not belong to it.\" Ask, \"What must the guest be like so that one sees it at once?\"",
+   "watch": [
+    {
+     "see": "Draws a guest that differs in just the one thing.",
+     "means": "Your child has found what unity hangs on.",
+     "next": "Ask, \"Could the guest join the family with one change?\""
+    },
+    {
+     "see": "Draws five that are nearly the same.",
+     "means": "Your child is playing it safe.",
+     "next": "Say, \"One of them is huge, and one is thin as a thread.\""
+    },
+    {
+     "see": "Asks whether it is good.",
+     "means": "Your child may want praise.",
+     "next": "Ask back, \"What do you want one to notice first?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "vary": "There are three shapes in a row. What makes them different? Tap one. Then tap the check mark.",
+  "vary.c": "One color is different. Size and shape are shared and hold the row together.",
+  "vary.s": "One size is different. Color and shape are shared and hold the row together.",
+  "vary.h": "One shape is different. Color and size are shared and hold the row together.",
+  "vary.n": "Color, size and shape are all the same. That is much unity and no variety.",
+  "wish.dots": "Somebody has a wish for a picture. Which one change leads there? Tap one. Then tap the check mark.",
+  "wish.dots.why": "It is still a red dot, and yet it stands out.",
+  "wish.clips": "Somebody has a wish for a picture. Which one change leads there? Tap one. Then tap the check mark.",
+  "wish.clips.why": "The blue edge is what they share.",
+  "wish.fish": "Somebody has a wish for a picture. Which one change leads there? Tap one. Then tap the check mark.",
+  "wish.fish.why": "They are the same fish, and one goes its own way.",
+  "wish.houses": "Somebody has a wish for a picture. Which one change leads there? Tap one. Then tap the check mark.",
+  "wish.houses.why": "The roofs tie them together, and each stays itself.",
+  "wish.quilt": "Somebody has a wish for a picture. Which one change leads there? Tap one. Then tap the check mark.",
+  "wish.quilt.why": "The squares stay. Only one thing changes.",
+  "wish.band": "Somebody has a wish for a picture. Which one change leads there? Tap one. Then tap the check mark.",
+  "wish.band.why": "One kind of letter holds it together. Two sizes keep it lively.",
+  "wish.trees": "Somebody has a wish for a picture. Which one change leads there? Tap one. Then tap the check mark.",
+  "wish.trees.why": "They are still trees, but no two are quite alike.",
+  "wish.cards": "Somebody has a wish for a picture. Which one change leads there? Tap one. Then tap the check mark.",
+  "wish.cards.why": "The star is shared, and all the rest may differ.",
+  "wish.mask": "Somebody has a wish for a picture. Which one change leads there? Tap one. Then tap the check mark.",
+  "wish.mask.why": "Eyes and nose are shared, and the mouth is new.",
+  "wish.stripes": "Somebody has a wish for a picture. Which one change leads there? Tap one. Then tap the check mark.",
+  "wish.stripes.why": "Fewer differences look quieter.",
+  "wish.calm": "Somebody has a wish for a picture. Which one change leads there? Tap one. Then tap the check mark.",
+  "wish.calm.why": "Here the sameness does the job.",
+  "wish.wild": "Somebody has a wish for a picture. Which one change leads there? Tap one. Then tap the check mark.",
+  "wish.wild.why": "Here the mix does the job.",
+  "wish.boats": "Somebody has a wish for a picture. Which one change leads there? Tap one. Then tap the check mark.",
+  "wish.boats.why": "It is still one of the boats, and only its color is new.",
+  "wish.frames": "Somebody has a wish for a picture. Which one change leads there? Tap one. Then tap the check mark.",
+  "wish.frames.why": "The frames are what they share.",
+  "wish.tiles": "Somebody has a wish for a picture. Which one change leads there? Tap one. Then tap the check mark.",
+  "wish.tiles.why": "The shape and size stay, and one color is new.",
+  "wish.flock": "Somebody has a wish for a picture. Which one change leads there? Tap one. Then tap the check mark.",
+  "wish.flock.why": "The direction is what they share.",
+  "wish.table": "Somebody has a wish for a picture. Which one change leads there? Tap one. Then tap the check mark.",
+  "wish.table.why": "Fewer differences look calmer.",
+  "wish.balloons": "Somebody has a wish for a picture. Which one change leads there? Tap one. Then tap the check mark.",
+  "wish.balloons.why": "One is different, and so one looks there first."
+ }
+}

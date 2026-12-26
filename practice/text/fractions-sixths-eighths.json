@@ -1,0 +1,105 @@
+{
+ "title": "Sixths and eighths",
+ "intro": "Your child is learning about sixths and eighths, on shapes, on an inch ruler and in music.",
+ "errors": {
+  "compares-the-two-parts": {
+   "means": "When 2 parts of 6 are meant, the answer is 2/4. Your child may set one kind of part against the other kind.",
+   "next": "Count all the parts. That is the bottom number."
+  },
+  "counts-the-white-parts": {
+   "means": "The white parts are written on top. Your child may not see which parts are meant.",
+   "next": "Touch the colored ones and count."
+  },
+  "upside-down": {
+   "means": "The two numbers are written in each other's place. Your child may know both numbers, not their places.",
+   "next": "Say, \"Bottom: all the equal parts. Top: the ones we mean.\""
+  },
+  "counts-the-marks": {
+   "means": "The marks are counted, not the steps. Your child may take each mark for one part.",
+   "next": "Hop from 0 with a finger and count the hops to 1."
+  },
+  "counts-from-the-wrong-end": {
+   "means": "The steps are counted back from the far end. Your child may start at the nearer end.",
+   "next": "Ask, \"Where does the line begin?\""
+  },
+  "takes-the-next-inch": {
+   "means": "The inch that comes after is written. Your child may read the nearest number and not the last one passed.",
+   "next": "Ask, \"Which number did the line pass last?\""
+  },
+  "thinks-an-inch-has-ten-steps": {
+   "means": "The small steps are written as tenths. Your child may know the centimeter side, where 10 steps lie between two numbers.",
+   "next": "Count the steps from 0 to 1 inch."
+  }
+ },
+ "tasks": {
+  "sixths-to-eighths": {
+   "title": "Sixths and eighths",
+   "about": "This checks whether your child can name the colored sixths and eighths of a shape."
+  },
+  "where-does-the-line-end": {
+   "title": "Where the line ends",
+   "about": "This checks whether your child can read a length in eighths of an inch."
+  },
+  "to-the-nearest-eighth": {
+   "title": "Measure to an eighth",
+   "materials": "A ruler with inches, 8 small steps in each inch, {things}, paper and a pencil.",
+   "setup": "Check together for 8 small steps between 0 and 1. With 16, take every second mark. With no such ruler, use one from a printed page, or draw an inch as 8 squares on squared paper.",
+   "say": "Say, \"Put these in order by length, just by eye.\" Then, \"Measure each one, to the nearest small step, and write it down.\" Ask, \"Were you right? How much longer is the longest than the shortest?\" To check, your child measures again from the other end of the thing.",
+   "watch": [
+    {
+     "see": "Starts at the 0 line, which may not be the end of the ruler.",
+     "means": "Your child may know where a measure begins.",
+     "next": "Ask, \"How many eighths is that in all?\""
+    },
+    {
+     "see": "Starts at 1.",
+     "means": "The length comes out one inch too long.",
+     "next": "Ask, \"Where does the ruler begin to count?\""
+    },
+    {
+     "see": "Counts the long mark in the middle as something else.",
+     "means": "Your child may be thrown by marks of different height.",
+     "next": "Say, \"Every step counts the same, long mark or short.\""
+    },
+    {
+     "see": "Says 2 1/2 for 2 4/8.",
+     "means": "That is right: it is the same length.",
+     "next": "Ask, \"How many eighths are in the half?\""
+    }
+   ],
+   "safety": "Paper clips and bottle caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "fill-the-bar": {
+   "title": "Clap a whole bar",
+   "materials": "You need nothing but your hands.",
+   "setup": "Count slowly and evenly from 1 to 8, again and again. Each number is one eighth of the bar, and all 8 are one whole note.",
+   "say": "Say, \"I clap on the first ones, you clap on all the rest of the 8.\" You clap {n}, one on each number. Your child claps the rest while you count on. Ask, \"Which part of the bar did I clap? Which part did you?\" Answer: {n}/8 and {m}/8, together 8/8, one whole bar. Then your child begins and you fill up.",
+   "watch": [
+    {
+     "see": "Comes in on time and names both parts.",
+     "means": "Your child may see {n}/8 and {m}/8 as one whole.",
+     "next": "Ask, \"How many eighths are one half of the bar?\""
+    },
+    {
+     "see": "Claps on until 8 but does not know the number.",
+     "means": "The ear is ahead of the count.",
+     "next": "Clap again, counting only the claps on fingers."
+    },
+    {
+     "see": "Claps {n} too.",
+     "means": "Your child may copy you.",
+     "next": "Say the numbers aloud and point at your child when it is time."
+    },
+    {
+     "see": "Says that 4/8 is one half of the bar.",
+     "means": "That is right.",
+     "next": "Ask, \"How do you know?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "inch.ends": "This ruler has 8 equal small steps from one inch to the next. How long is the line? Tap one. Then tap the check mark.",
+  "inch.ends.why": "Each small step is 1/8 inch. Take the last whole inch, then count the steps after it. For example, 5 steps after 2 is 2 5/8 inches."
+ }
+}

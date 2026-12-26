@@ -1,0 +1,106 @@
+{
+ "title": "A fraction of a set",
+ "intro": "Your child is learning to find a part of a set. The bottom number tells how many equal groups to make, and the top number how many of them to take.",
+ "errors": {
+  "repeats-a-number": {
+   "means": "The answer is a number that stands in the question. Your child may not know yet what is asked.",
+   "next": "Tell the story again in your own words. Ask, \"What do we want to find?\""
+  },
+  "stops-at-one-part": {
+   "means": "One part is given when several were asked for. Your child took the first step of two.",
+   "next": "Ask, \"How many of these parts do we want?\""
+  },
+  "gives-the-other-part": {
+   "means": "What is left over is given instead of the part. Your child may have taken the wrong pile.",
+   "next": "Ask, \"Which pile did the question want?\""
+  },
+  "takes-away-the-bottom": {
+   "means": "The bottom number is taken away, as in 1/3 of 12 is 9. Your child may read the 3 as three things, not as three equal shares.",
+   "next": "Deal the things out into that many piles."
+  },
+  "divides-by-the-top": {
+   "means": "The answer says 2/3 of 14 comes out because 14 can be halved. Your child may use the top number for the split.",
+   "next": "Ask, \"How many equal groups does the fraction want?\""
+  },
+  "does-not-check-the-split": {
+   "means": "The answer says it comes out, though something would be left. Your child may not have tried the split.",
+   "next": "Count up by the bottom number and ask, \"Do you land on the set?\""
+  },
+  "misses-a-fair-split": {
+   "means": "The answer says it does not come out, though it does. Your child may be unsure of the times table.",
+   "next": "Count up by the bottom number and ask, \"Do you land on the set?\""
+  }
+ },
+ "tasks": {
+  "part-of-a-number": {
+   "title": "Part of a number",
+   "about": "This checks whether your child can find a fraction of a number."
+  },
+  "will-it-come-out": {
+   "title": "Will it come out",
+   "about": "This checks whether your child can tell if a part of a set comes out in whole things."
+  },
+  "deal-and-take": {
+   "title": "Deal and take",
+   "materials": "{w} counters, all the same, paper and a pencil.",
+   "setup": "Draw {d} circles on the paper, side by side. Put the counters in a heap.",
+   "say": "Say, \"I would like {f} of the counters.\" Let your child begin alone. While your child works, ask, \"What does the {d} tell you to do? What does the {n} tell you?\" Answer: {d} groups of {q}, take {n} of them: {a}. Then ask, \"How many are left? What part is that?\" Answer: {left}.",
+   "watch": [
+    {
+     "see": "Deals into {d} groups, then takes {n} of them.",
+     "means": "Your child may know what both numbers do.",
+     "next": "Cover the counters and ask for another part of {w}."
+    },
+    {
+     "see": "Takes {n} counters.",
+     "means": "Your child may read the top number as things.",
+     "next": "Ask, \"{n} what? {n} counters or {n} groups?\""
+    },
+    {
+     "see": "Makes groups of {d}.",
+     "means": "That is the other way of sharing, a common slip.",
+     "next": "Count the groups and ask, \"Are there {d} of them?\""
+    },
+    {
+     "see": "Multiplies first and then splits.",
+     "means": "That is right too: the answer is the same.",
+     "next": "Ask, \"Why does that come out the same?\""
+    }
+   ],
+   "safety": "Counters are a choking risk for a child under 3 or one who mouths things."
+  },
+  "clap-part-of-it": {
+   "title": "Clap part of it",
+   "materials": "You need nothing but your hands.",
+   "setup": "The whole is 12 claps.",
+   "say": "Say, \"Out of 12, clap {f}. I clap the rest.\" Your child says how many before starting. Then you both clap and count. Answer: {a}, and you clap {b} of the 12. Then do it with 24 claps and ask how many now. Answer: {c}. Ask, \"Why did the number change, though the fraction is the same?\"",
+   "watch": [
+    {
+     "see": "Works it out before clapping.",
+     "means": "Your child may use the fraction without things to touch.",
+     "next": "Ask, \"Which part of 12 cannot be clapped evenly? One fifth, for example?\""
+    },
+    {
+     "see": "Claps the top number of times.",
+     "means": "Your child may read the top number as claps.",
+     "next": "Make 12 dots and draw rings around equal groups."
+    },
+    {
+     "see": "Starts clapping and stops somewhere.",
+     "means": "Your child may guess.",
+     "next": "Ask for the number first."
+    },
+    {
+     "see": "Is not in the mood to clap.",
+     "means": "Steps, hops or taps will do.",
+     "next": "Take 12 steps across the room."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "even": "Can you take this part without cutting anything? Tap one. Then tap the check mark.",
+  "even.yes": "The set splits into as many equal groups as the bottom number says, with nothing over.",
+  "even.no": "Split the set into as many equal groups as the bottom number says. Some things are left over."
+ }
+}

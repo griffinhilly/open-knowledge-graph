@@ -1,0 +1,227 @@
+{
+ "title": "Rounding to the nearest ten",
+ "intro": "The child is learning to find the ten with the shortest way from a number. A number that ends in 5 is in the middle, and people agreed to go up.",
+ "errors": {
+  "goes-by-the-first-digits": {
+   "means": "The child may be looking at the digits and not at the distance.",
+   "next": "Count the steps from each number."
+  },
+  "goes-the-wrong-way": {
+   "means": "The child may always go up or always go down, or may not know which way the middle goes.",
+   "next": "Draw a line between the two round numbers, mark the middle and put the number in."
+  },
+  "miscounts-the-steps": {
+   "means": "The child may count to the wrong ten, or lose count.",
+   "next": "Find both tens first, then count to each."
+  },
+  "one-step-off-the-count": {
+   "means": "The child may be counting the marks and not the steps between them.",
+   "next": "Put a finger on the number and count each jump."
+  },
+  "rounds-to-a-bigger-place": {
+   "means": "The child may have read the question too fast.",
+   "next": "Say the place aloud, then count in steps of it. Ask, \"Which two is the number between?\""
+  },
+  "takes-one-farther-away": {
+   "means": "The child may not have counted the steps on both sides.",
+   "next": "Count the steps from each number."
+  },
+  "wrong-group": {
+   "means": "The child may be guessing, or may not know yet what the question means.",
+   "next": "Say in your own words what the question asks, then try one easy number."
+  }
+ },
+ "tasks": {
+  "which-one-lies-nearest": {
+   "title": "Which one lies nearest?",
+   "about": "In this game the child picks the number that lies nearest to a ten."
+  },
+  "how-many-steps": {
+   "title": "How many steps?",
+   "about": "In this game the child tells how many steps it is to the nearest ten."
+  },
+  "long-numbers": {
+   "title": "Long numbers",
+   "about": "In this game the child rounds numbers with up to four digits to the nearest ten."
+  },
+  "only-three-marks": {
+   "title": "Only three marks",
+   "materials": "Paper, a pencil and a ruler.",
+   "setup": "Draw a line about 8 inches long. Write only {lo} at the left end and {hi} at the right end, and make a mark in the middle. Write {n} on a slip.",
+   "say": "Ask, \"Where does {n} go? Put your finger there.\" Then ask, \"How do you know which side of the middle it is on? Which ten is nearer?\" Check by drawing the nine small marks and counting. Answer: the middle is {m}. {n} goes {side} it, so {ten} is nearer. Then the child writes a number for you to place.",
+   "watch": [
+    {
+     "see": "Puts it on the right side of the middle and says why.",
+     "means": "The child may see the number as a place, not only as digits.",
+     "next": "Ask, \"Where would a number go for which it is hard to say?\""
+    },
+    {
+     "see": "Goes by the ones digit and does not look at the line.",
+     "means": "This is right too, and quick.",
+     "next": "Ask, \"Why does the ones digit tell you the side?\""
+    },
+    {
+     "see": "Puts it on the wrong side.",
+     "means": "The child may not have found the number in the middle.",
+     "next": "Ask first, \"Which number is in the middle?\""
+    },
+    {
+     "see": "Puts it close, but not exactly.",
+     "means": "That is fine. The side of the middle is what counts.",
+     "next": "Draw the small marks together."
+    }
+   ]
+  },
+  "ten-numbers-with-one-name": {
+   "title": "Ten numbers, one name",
+   "materials": "Paper and a pencil.",
+   "setup": "Say, \"I have a secret whole number. To the nearest ten it is {r}. Its digits add up to {s}.\"",
+   "say": "Ask, \"Which number can it be? How did you find out?\" A way that always works is to write all ten numbers that round to {r}, from {a} to {b}, and add the digits of each. Answer: {ans}. Then the child hides a number for you, says the ten and gives one more clue.",
+   "watch": [
+    {
+     "see": "Looks only at numbers that begin with the same digit.",
+     "means": "The child may forget the five numbers below the ten.",
+     "next": "Ask, \"Which numbers below {r} are still nearer to it?\""
+    },
+    {
+     "see": "Writes the ten numbers in order.",
+     "means": "The child may see that one round number stands for ten real ones.",
+     "next": "Ask, \"Could I give a clue that leaves only one?\""
+    },
+    {
+     "see": "Leaves out {a}.",
+     "means": "It lies in the middle, and people agreed to go up from there.",
+     "next": "Say, \"{a} is just as far from the ten below. The agreement sends it up.\""
+    },
+    {
+     "see": "Finds the answer by trying.",
+     "means": "This is right too.",
+     "next": "Ask, \"How can you be sure that there is no other one?\""
+    }
+   ],
+   "values": {
+    "35 or 44: this clue leaves two; add that the number is odd, and only 35 is left": "35 or 44. This clue leaves two, so add that the number is odd, and only 35 is left"
+   }
+  }
+ },
+ "lines": {
+  "near.n270": "Which number is nearest to 270? Tap one. Then tap the check mark.",
+  "near.n270.why": "267 is 3 steps away. 279 is 9 steps away and 278 is 8.",
+  "near.n40": "Which number is nearest to 40? Tap one. Then tap the check mark.",
+  "near.n40.why": "39 is 1 step away. 49 is 9 steps away and 35 is 5.",
+  "near.n130": "Which number is nearest to 130? Tap one. Then tap the check mark.",
+  "near.n130.why": "131 is 1 step away. 125 is 5 steps away and 126 is 4.",
+  "near.n600": "Which number is nearest to 600? Tap one. Then tap the check mark.",
+  "near.n600.why": "598 is 2 steps away. 603 is 3 steps away and 609 is 9.",
+  "near.n80": "Which number is nearest to 80? Tap one. Then tap the check mark.",
+  "near.n80.why": "76 is 4 steps away. 86 is 6 steps away and 72 is 8.",
+  "near.n350": "Which number is nearest to 350? Tap one. Then tap the check mark.",
+  "near.n350.why": "351 is 1 step away. 342 is 8 steps away and 347 is 3.",
+  "near.n200": "Which number is nearest to 200? Tap one. Then tap the check mark.",
+  "near.n200.why": "198 is 2 steps away. 203 is 3 steps away and 209 is 9.",
+  "near.n90": "Which number is nearest to 90? Tap one. Then tap the check mark.",
+  "near.n90.why": "88 is 2 steps away. 96 is 6 steps away and 85 is 5.",
+  "near.n410": "Which number is nearest to 410? Tap one. Then tap the check mark.",
+  "near.n410.why": "412 is 2 steps away. 406 is 4 steps away and 402 is 8.",
+  "near.n160": "Which number is nearest to 160? Tap one. Then tap the check mark.",
+  "near.n160.why": "156 is 4 steps away. 166 is 6 steps away and 169 is 9.",
+  "near.n520": "Which number is nearest to 520? Tap one. Then tap the check mark.",
+  "near.n520.why": "518 is 2 steps away. 527 is 7 steps away and 513 is 7.",
+  "near.n70": "Which number is nearest to 70? Tap one. Then tap the check mark.",
+  "near.n70.why": "74 is 4 steps away. 65 is 5 steps away and 61 is 9.",
+  "near.n780": "Which number is nearest to 780? Tap one. Then tap the check mark.",
+  "near.n780.why": "778 is 2 steps away. 784 is 4 steps away and 789 is 9.",
+  "near.n300": "Which number is nearest to 300? Tap one. Then tap the check mark.",
+  "near.n300.why": "299 is 1 step away. 305 is 5 steps away and 295 is 5.",
+  "near.n240": "Which number is nearest to 240? Tap one. Then tap the check mark.",
+  "near.n240.why": "242 is 2 steps away. 236 is 4 steps away and 231 is 9.",
+  "near.n630": "Which number is nearest to 630? Tap one. Then tap the check mark.",
+  "near.n630.why": "628 is 2 steps away. 635 is 5 steps away and 639 is 9.",
+  "near.n110": "Which number is nearest to 110? Tap one. Then tap the check mark.",
+  "near.n110.why": "108 is 2 steps away. 117 is 7 steps away and 102 is 8.",
+  "near.n860": "Which number is nearest to 860? Tap one. Then tap the check mark.",
+  "near.n860.why": "862 is 2 steps away. 851 is 9 steps away and 853 is 7.",
+  "near.n450": "Which number is nearest to 450? Tap one. Then tap the check mark.",
+  "near.n450.why": "448 is 2 steps away. 458 is 8 steps away and 459 is 9.",
+  "near.n60": "Which number is nearest to 60? Tap one. Then tap the check mark.",
+  "near.n60.why": "56 is 4 steps away. 67 is 7 steps away and 55 is 5.",
+  "near.n390": "Which number is nearest to 390? Tap one. Then tap the check mark.",
+  "near.n390.why": "393 is 3 steps away. 385 is 5 steps away and 383 is 7.",
+  "near.n720": "Which number is nearest to 720? Tap one. Then tap the check mark.",
+  "near.n720.why": "716 is 4 steps away. 726 is 6 steps away and 729 is 9.",
+  "near.n150": "Which number is nearest to 150? Tap one. Then tap the check mark.",
+  "near.n150.why": "147 is 3 steps away. 154 is 4 steps away and 144 is 6.",
+  "near.n940": "Which number is nearest to 940? Tap one. Then tap the check mark.",
+  "near.n940.why": "943 is 3 steps away. 931 is 9 steps away and 936 is 4.",
+  "near.n30": "Which number is nearest to 30? Tap one. Then tap the check mark.",
+  "near.n30.why": "29 is 1 step away. 37 is 7 steps away and 39 is 9.",
+  "near.n580": "Which number is nearest to 580? Tap one. Then tap the check mark.",
+  "near.n580.why": "577 is 3 steps away. 586 is 6 steps away and 574 is 6.",
+  "near.n210": "Which number is nearest to 210? Tap one. Then tap the check mark.",
+  "near.n210.why": "214 is 4 steps away. 202 is 8 steps away and 201 is 9.",
+  "near.n670": "Which number is nearest to 670? Tap one. Then tap the check mark.",
+  "near.n670.why": "667 is 3 steps away. 675 is 5 steps away and 679 is 9.",
+  "near.n400": "Which number is nearest to 400? Tap one. Then tap the check mark.",
+  "near.n400.why": "396 is 4 steps away. 406 is 6 steps away and 395 is 5.",
+  "near.n830": "Which number is nearest to 830? Tap one. Then tap the check mark.",
+  "near.n830.why": "833 is 3 steps away. 823 is 7 steps away and 821 is 9.",
+  "near.n50": "Which number is nearest to 50? Tap one. Then tap the check mark.",
+  "near.n50.why": "49 is 1 step away. 57 is 7 steps away and 59 is 9.",
+  "near.n190": "Which number is nearest to 190? Tap one. Then tap the check mark.",
+  "near.n190.why": "189 is 1 step away. 198 is 8 steps away and 183 is 7.",
+  "near.n760": "Which number is nearest to 760? Tap one. Then tap the check mark.",
+  "near.n760.why": "764 is 4 steps away. 752 is 8 steps away and 754 is 6.",
+  "near.n340": "Which number is nearest to 340? Tap one. Then tap the check mark.",
+  "near.n340.why": "339 is 1 step away. 349 is 9 steps away and 348 is 8.",
+  "near.n900": "Which number is nearest to 900? Tap one. Then tap the check mark.",
+  "near.n900.why": "898 is 2 steps away. 907 is 7 steps away and 896 is 4.",
+  "near.n120": "Which number is nearest to 120? Tap one. Then tap the check mark.",
+  "near.n120.why": "121 is 1 step away. 112 is 8 steps away and 118 is 2.",
+  "far": "How many steps is it from this number to the nearest ten? Tap one. Then tap the check mark.",
+  "far.s1": "Count to the ten below and to the ten above. The shorter way has 1 step.",
+  "far.s2": "Count to the ten below and to the ten above. The shorter way has 2 steps.",
+  "far.s3": "Count to the ten below and to the ten above. The shorter way has 3 steps.",
+  "far.s4": "Count to the ten below and to the ten above. The shorter way has 4 steps.",
+  "far.s5": "Count to the ten below and to the ten above. The shorter way has 5 steps.",
+  "far.w0": "979 is 9 steps from 970 and 1 step from 980, so 980 is nearer.",
+  "far.w1": "331 is 1 step from 330 and 9 steps from 340, so 330 is nearer.",
+  "far.w2": "609 is 9 steps from 600 and 1 step from 610, so 610 is nearer.",
+  "far.w3": "461 is 1 step from 460 and 9 steps from 470, so 460 is nearer.",
+  "far.w4": "669 is 9 steps from 660 and 1 step from 670, so 670 is nearer.",
+  "far.w5": "471 is 1 step from 470 and 9 steps from 480, so 470 is nearer.",
+  "far.w6": "689 is 9 steps from 680 and 1 step from 690, so 690 is nearer.",
+  "far.w7": "341 is 1 step from 340 and 9 steps from 350, so 340 is nearer.",
+  "far.w8": "608 is 8 steps from 600 and 2 steps from 610, so 610 is nearer.",
+  "far.w9": "152 is 2 steps from 150 and 8 steps from 160, so 150 is nearer.",
+  "far.w10": "768 is 8 steps from 760 and 2 steps from 770, so 770 is nearer.",
+  "far.w11": "972 is 2 steps from 970 and 8 steps from 980, so 970 is nearer.",
+  "far.w12": "488 is 8 steps from 480 and 2 steps from 490, so 490 is nearer.",
+  "far.w13": "392 is 2 steps from 390 and 8 steps from 400, so 390 is nearer.",
+  "far.w14": "58 is 8 steps from 50 and 2 steps from 60, so 60 is nearer.",
+  "far.w15": "572 is 2 steps from 570 and 8 steps from 580, so 570 is nearer.",
+  "far.w16": "127 is 7 steps from 120 and 3 steps from 130, so 130 is nearer.",
+  "far.w17": "283 is 3 steps from 280 and 7 steps from 290, so 280 is nearer.",
+  "far.w18": "447 is 7 steps from 440 and 3 steps from 450, so 450 is nearer.",
+  "far.w19": "673 is 3 steps from 670 and 7 steps from 680, so 670 is nearer.",
+  "far.w20": "797 is 7 steps from 790 and 3 steps from 800, so 800 is nearer.",
+  "far.w21": "483 is 3 steps from 480 and 7 steps from 490, so 480 is nearer.",
+  "far.w22": "197 is 7 steps from 190 and 3 steps from 200, so 200 is nearer.",
+  "far.w23": "453 is 3 steps from 450 and 7 steps from 460, so 450 is nearer.",
+  "far.w24": "366 is 6 steps from 360 and 4 steps from 370, so 370 is nearer.",
+  "far.w25": "914 is 4 steps from 910 and 6 steps from 920, so 910 is nearer.",
+  "far.w26": "706 is 6 steps from 700 and 4 steps from 710, so 710 is nearer.",
+  "far.w27": "134 is 4 steps from 130 and 6 steps from 140, so 130 is nearer.",
+  "far.w28": "406 is 6 steps from 400 and 4 steps from 410, so 410 is nearer.",
+  "far.w29": "894 is 4 steps from 890 and 6 steps from 900, so 890 is nearer.",
+  "far.w30": "416 is 6 steps from 410 and 4 steps from 420, so 420 is nearer.",
+  "far.w31": "414 is 4 steps from 410 and 6 steps from 420, so 410 is nearer.",
+  "far.w32": "235 is 5 steps from 230 and 5 steps from 240. It is right in the middle.",
+  "far.w33": "125 is 5 steps from 120 and 5 steps from 130. It is right in the middle.",
+  "far.w34": "815 is 5 steps from 810 and 5 steps from 820. It is right in the middle.",
+  "far.w35": "215 is 5 steps from 210 and 5 steps from 220. It is right in the middle.",
+  "far.w36": "935 is 5 steps from 930 and 5 steps from 940. It is right in the middle.",
+  "far.w37": "905 is 5 steps from 900 and 5 steps from 910. It is right in the middle.",
+  "far.w38": "405 is 5 steps from 400 and 5 steps from 410. It is right in the middle.",
+  "far.w39": "635 is 5 steps from 630 and 5 steps from 640. It is right in the middle."
+ }
+}

@@ -20,62 +20,79 @@ status: validated
 # Solving Subtraction Word Problems
 
 ## Core Idea
-Subtraction word problems describe situations where quantities are taken away, compared, or unknown. Solving them involves understanding the context, choosing subtraction, calculating the answer, and verifying reasonableness.
+Minus fits three kinds of stories. Something goes away: what is left? Two amounts are compared: how many more? You know all of it and one part: how large is the other part? Picture the story first, then take away, then ask: can that be?
 
 ## How It's Best Learned
-Use stories and contexts familiar to 2nd graders (sharing snacks, losing toys). Draw pictures to show what's happening. Use manipulatives to act out the problem before solving it abstractly.
+1. Tell a story and let your child draw it before anybody works anything out.
+2. Tell three stories with the same numbers, 28 and 17. In one, 17 of 28 cookies are eaten. In one, there are 28 red and 17 blue beads: how many more red ones? In one, there are 28 children and 17 are inside: how many are outside?
+3. Ask, "What is the same, what is different?" All three give 28 − 17 = 11.
+4. Tell the smaller number first: 17 children are inside, and 28 are in the class altogether. Ask, "Which number do you start with?"
+5. Write 45 − 18. Your child tells a story for it and leaves the question out. You find the question.
+
+If your child is stuck, play it with beans or draw two bars, one under the other. Small pieces are a choking risk for a child under 3 or one who mouths things. If you use beans or beads, count them out and back in.
 
 ## Common Misconceptions
-- Confusing subtraction problems with addition problems.
-- Subtracting in the wrong direction (smaller minus larger).
-- Not checking whether the answer is reasonable.
+- Your child takes minus only when something goes away. Ask, "How many more are there here?" Lay the two rows side by side and count what sticks out.
+- Your child starts with the number that comes first in the story. Ask, "What is all of it?"
+- Your child takes the small digit from the large one, so 42 − 17 becomes 35. Check with plus: 35 + 17 = 52, not 42.
+- Your child adds because the word more is there. Ask, "Do we want both together, or the difference?"
 
 ## Questions
 
 ```yaml
-- question: "Jake has 28 crayons. His sister has 17. A student writes '28 + 17' as the number sentence. What type of subtraction situation is this problem, and why is addition wrong?"
+- question: "Jake has 28 crayons and his sister has 17. How many more does Jake have? Why is 28 + 17 wrong here?"
   type: multiple-choice
   options:
-    - "This is a 'take away' problem — something is being removed, so addition overcounts"
-    - "This is a 'comparison' problem — we want the difference between the two quantities, not their combined total"
-    - "This is an 'equal sharing' problem — we need to divide, not add or subtract"
-    - "Addition is actually correct here — both quantities are present at the same time"
+    - "We want the difference, not all crayons together"
+    - "The larger number must always stand at the end of a sum"
+    - "Jake gave 17 of his crayons to his sister"
+    - "It is not wrong, because the question says more"
+  answer: 0
+  explanation: "Nobody gives anything away. The two amounts are compared: 28 − 17 = 11. 28 + 17 would be all the crayons together."
+
+- question: "You read a new story with numbers. What helps most before you work anything out?"
+  type: multiple-choice
+  options:
+    - "Taking the smaller number from the larger one at once"
+    - "Picturing or drawing what happens in the story"
+    - "Adding all the numbers that you can find"
+    - "Looking for the word more and then adding"
   answer: 1
-  explanation: "No one is taking anything away — both Jake and his sister still have their crayons. The question asks how many MORE Jake has, which means finding the gap between the two quantities. That gap is the difference, found by subtraction (28 − 17 = 11). Addition would give the total number of crayons they have together, which is not what was asked."
+  explanation: "If you see what happens, you see whether something goes away, is compared or is a part. One word or the numbers alone do not tell you."
 
-- question: "What is the best first step when solving a subtraction word problem you haven't seen before?"
-  type: multiple-choice
-  options:
-    - "Write the subtraction number sentence immediately so you don't forget the numbers"
-    - "Subtract the smaller number from the larger number as a default"
-    - "Draw a picture or act out the situation to understand what is happening before choosing an operation"
-    - "Check whether the answer will be greater or less than 100"
-  answer: 2
-  explanation: "Rushing to numbers before understanding the situation is the main cause of errors in word problems. Drawing the scenario or acting it out with objects forces you to identify the whole, the known part, and the unknown — making the correct operation obvious. Students who jump to numbers first often choose the wrong operation or subtract in the wrong direction because they are guessing rather than reasoning."
-
-- question: "A comparison subtraction problem — such as 'Jake has 28, his sister has 17, how many more does Jake have?' — requires subtraction even though no one is taking anything away."
+- question: "Jake has 28 crayons and Ana has 17. To find how many more Jake has, you take away, though nobody gives anything away."
   type: true-false
   answer: true
-  explanation: "Subtraction models three different situations: take away (removing an amount), comparison (finding the gap between two quantities), and missing part (finding the unknown piece of a whole). Comparison subtraction is often confusing because nothing disappears — both quantities remain. But finding 'how many more' always means finding the difference, which is subtraction."
+  explanation: "You compare two amounts and look for the gap: 28 − 17 = 11. Minus fits that too."
 
-- question: "If a word problem contains two numbers and asks a question, you should add those numbers together to find the answer."
+- question: "If there are two numbers in a story, you always add them."
   type: true-false
   answer: false
-  explanation: "The operation depends on the situation described in the problem, not on the presence of two numbers. 'Maria had 34 stickers and gave away 15' requires subtraction. 'Jake has 28 and his sister has 17, how many more?' requires subtraction. 'There are 18 basketball players and 22 readers, how many total?' requires addition. You must understand the story first — then choose the operation."
+  explanation: "It depends on the story. Maria had 34 stickers and gave 15 away. How many are left? That is minus. 18 children play ball and 22 read. How many are there together? That is plus."
 
-- question: "Describe the three types of subtraction situations. Give a brief example of each."
+- question: "Which three kinds of story need minus? Tell a short one for each."
   type: short-answer
-  answer: "The three types are: (1) Take away — you start with a quantity and remove part of it. Example: 'I had 20 grapes and ate 8. How many are left?' (2) Comparison — two quantities exist side by side and you find the difference between them. Example: 'Sam has 15 cards, Lily has 9. How many more does Sam have?' (3) Missing part — you know the whole and one part, and must find the other. Example: 'There are 30 students in the class. 13 are outside. How many are inside?'"
-  explanation: "Naming the situation type before solving helps students avoid guessing at the operation. All three situations use subtraction, but they tell very different stories. Recognizing the structure — particularly for comparison and missing-part problems, which don't obviously 'feel' like subtraction — is the skill that prevents students from defaulting to addition whenever no one is explicitly taking something away."
+  answer: "Something goes away: I had 20 grapes and ate 8. How many are left? Two amounts are compared: Sam has 15 cards and Lily has 9. How many more does Sam have? One part is missing: 30 children are in the class, and 13 are outside. How many are inside?"
+  explanation: "If you know the kind of story, you do not have to guess. In the last two nothing goes away, and minus still fits."
 ```
 
 ## Explainer
 
-A word problem is not a calculation dressed up in words — it is a small story about a situation, and your job is to understand the situation before you do any math. You already know how to subtract numbers within 100, so the new skill here is reading a problem and deciding *why* subtraction is the right operation. There are three main types of subtraction situations, and each one tells a different kind of story.
+A story with numbers is first of all a story. Picture it.
 
-The first type is **take away**: you start with some amount, remove part of it, and want to know what is left. "Maria had 34 stickers. She gave 15 to her friend. How many does she have left?" This is the most familiar type. The second type is **comparison**: two quantities exist side by side and you want to know the difference. "Jake has 28 crayons. His sister has 17. How many more does Jake have?" No one is taking anything away — you are measuring a gap. The third type involves a **missing part**: you know the total and one part, and must find the other. "There are 40 students in the gym. 18 are playing basketball. The rest are reading. How many are reading?" These all require subtraction even though they sound different.
+Sometimes something goes away. You have 34 stickers, and 15 are used up. 34 − 15 = 19 are left.
 
-The key habit is to **act out or draw the problem before writing a number sentence**. Use counters, draw a picture, or sketch a bar model. What is the whole? What is the known part? What is the unknown? Once you can see the structure, the calculation is obvious. Students who rush to numbers first often subtract in the wrong direction or use addition when subtraction is needed — because they are guessing at the operation instead of reasoning about the story.
+Sometimes two amounts are compared. There are 28 red beads and 17 blue ones. Nothing goes away. How many more red ones are there? 28 − 17 = 11.
 
-After you compute, always ask: does this answer make sense? If Maria started with 34 stickers and gave some away, her answer should be less than 34. If your calculator says 52, something went wrong. This **reasonableness check** is not optional — it is how mathematicians and engineers catch errors before they cause problems. Training yourself to verify your answers now builds a habit that will serve you through long division, algebra, and beyond.
+Sometimes a part is missing. There are 40 children. 18 play ball, and the others read. 40 − 18 = 22 read.
+
+All three need minus, though only one takes something away.
+
+Take care. The smaller number can come first in the story. Start your sum with all of it, or with the larger amount.
+
+One word does not decide. The word more can stand in a plus story, and it can stand in a minus story.
+
+It helps to draw before you work anything out. Make two bars, one for each amount. Or draw one bar for the whole and cut it into its parts. Then you can see which number you are looking for. Is it what is left? Is it how many more? Or is it the other part? After that, take away.
+
+When you have an answer, check it. In the sticker story, 19 + 15 = 34, so it fits. Then ask yourself: can that be? After some stickers are gone, there cannot be more than before.
 

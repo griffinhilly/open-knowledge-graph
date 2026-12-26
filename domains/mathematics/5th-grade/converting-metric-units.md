@@ -26,15 +26,26 @@ status: validated
 # Converting Metric Units
 
 ## Core Idea
-In fifth grade, metric conversions are performed with decimal numbers, leveraging the power-of-ten structure: converting 3.5 kilometers to meters means multiplying by 1,000 (3,500 m); converting 425 milliliters to liters means dividing by 1,000 (0.425 L). This connects directly to multiplying and dividing by powers of ten. Students work fluently across length (km, m, cm, mm), mass (kg, g, mg), and capacity (kL, L, mL). The metric system's regularity means that once students understand the prefix pattern, they can convert any unit -- it is always a matter of multiplying or dividing by 10, 100, or 1,000.
+Metric units are linked by 10, 100 and 1,000, so you change them by multiplying or dividing by these numbers. A smaller unit gives a larger number: 3.5 kilometers are 3,500 meters. A larger unit gives a smaller number: 425 milliliters are 0.425 liters. First ask which way the number must go, then how many places.
 
 ## How It's Best Learned
-Use the metric staircase or place-value chart to determine how many places to shift the decimal point. Practice with real measurements: "Your desk is 1.2 meters wide. How many centimeters is that?" Connect to the powers-of-ten topic explicitly. Include estimation: "Is 5,000 grams about 5 kilograms or 50? Does that make sense?"
+1. Say the link first. There are 10 millimeters in a centimeter, 100 centimeters in a meter, 1,000 meters in a kilometer, 1,000 grams in a kilogram and 1,000 milliliters in a liter.
+2. Ask if the new unit is smaller or larger. A smaller unit gives a larger number.
+3. Write the digits in a place chart and move them: 1.2 m times 100 is 120 cm.
+4. Fill empty places with zeros: 45 mL is 0.045 L.
+5. Over two units, take both links: 1 kilometer is 1,000 × 100 = 100,000 centimeters.
+6. Read the labels of packets and bottles at home. Write each amount in the other unit.
+7. Check with a real thing. A desk 120 cm wide is 1.2 m, not 12 m.
+
+If you are stuck, draw one large unit and write in it how many small ones it holds.
 
 ## Common Misconceptions
-- Moving the decimal point in the wrong direction.
-- Confusing the number of places to move for different prefix pairs (km to mm is 6 places, not 3).
-- Mixing up metric and customary conversion factors.
+- You go the wrong way. 850 cm are not 85,000 m. A meter is larger, so there are fewer of them: 8.5 m.
+- You take three zeros every time. 35 mm are 3.5 cm, because only 10 millimeters make a centimeter.
+- You lose a zero. 45 mL are 0.045 L, not 0.45 L.
+- You count only one link where there are two. From kilometers to millimeters the point moves 6 places.
+- You compare the bare numbers. 0.6 m is longer than 54 cm: bring both to centimeters and compare 60 with 54.
+- You take 12 or 3, as for feet and yards. Metric links are always 10, 100 or 1,000.
 
 ## Questions
 
@@ -47,17 +58,17 @@ Use the metric staircase or place-value chart to determine how many places to sh
     - "470 m"
     - "4,700 m"
   answer: 3
-  explanation: "1 kilometer = 1,000 meters, so multiply by 1,000. Multiplying by 1,000 moves the decimal point 3 places to the right: 4.7 → 4,700. The answer passes the intuition check: meters are smaller than kilometers, so going from km to m should give a larger number. Options A and B result from moving the decimal the wrong way or the wrong number of places."
+  explanation: "1 kilometer = 1,000 meters, so multiply by 1,000. Multiplying by 1,000 moves the decimal point 3 places to the right: 4.7 → 4,700. The answer passes the intuition check: meters are smaller than kilometers, so going from km to m should give a larger number. Option A goes 3 places the wrong way. Option B moves the point 1 place, and Option C 2 places."
 
-- question: "A student converts 850 centimeters to meters and gets 85,000. They moved the decimal 3 places to the right. What went wrong?"
+- question: "Ben changes 850 centimeters to meters and gets 85,000. What went wrong?"
   type: multiple-choice
   options:
-    - "They should have moved the decimal only 2 places, not 3"
-    - "Converting to a larger unit means dividing — moving the decimal LEFT — not right; the correct answer is 8.5 m"
-    - "There are only 10 centimeters in a meter, not 100"
-    - "The answer is correct"
-  answer: 1
-  explanation: "The critical rule: going to a larger unit means you need fewer of them, so the number gets smaller — move the decimal LEFT (divide). 1 meter = 100 centimeters, so 850 cm ÷ 100 = 8.5 m. Moving right (multiplying) is used when converting to a smaller unit. The student applied the right number of places (2 for cm→m, not 3) but also moved in the wrong direction — a compound error."
+    - "He multiplied by 100 where he should divide"
+    - "He moved the point 2 places; it should be 3 places to the right"
+    - "He took 100, but only 10 centimeters make a meter"
+    - "Nothing; 850 centimeters are 85,000 meters"
+  answer: 0
+  explanation: "A meter is larger than a centimeter, so there are fewer meters: 850 ÷ 100 is 8.5 m. 85,000 meters would be 85 kilometers."
 
 - question: "Converting a measurement from a smaller unit to a larger unit generally produces a larger number (for example, 500 cm becomes a number larger than 500 when converted to meters)."
   type: true-false
@@ -77,12 +88,20 @@ Use the metric staircase or place-value chart to determine how many places to sh
 
 ## Explainer
 
-You already know three things that come together here: the metric prefix system (kilo-, base, centi-, milli-), how multiplying and dividing by powers of ten shifts the decimal point, and how decimal place value works. Metric unit conversion in 5th grade is the intersection of all three — and once you see the connection, conversions become almost automatic.
+Three things come together here: the names of the units, multiplying and dividing by 10, 100 and 1,000, and the places of a decimal.
 
-The key insight is that **the metric system is a place-value system for measurement**. The prefix tells you the power of ten. "Kilo-" means ×1,000; "centi-" means ÷100; "milli-" means ÷1,000. So 1 kilometer = 1,000 meters, 1 meter = 100 centimeters, 1 centimeter = 10 millimeters. When you convert 3.5 kilometers to meters, you're multiplying by 1,000 — which (as you know from multiplying by powers of ten) moves the decimal point 3 places to the right: 3.5 → 3500. No mystery formula required.
+The first part of a name tells the size. Kilo means 1,000, centi means a hundredth and milli means a thousandth.
 
-The same logic applies in reverse when you convert to a larger unit. Converting 425 milliliters to liters means dividing by 1,000 — move the decimal 3 places to the left: 425 → 0.425. The direction rule is intuitive: going to a **larger unit** (ml → L), you get a **smaller number** (425 → 0.425). Going to a **smaller unit** (km → m), you get a **larger number** (3.5 → 3500). If your answer violates this intuition — like "5 meters is 500 kilometers" — you've moved the decimal the wrong way.
+These are the links. 1 kilometer is 1,000 meters. 1 meter is 100 centimeters. 1 centimeter is 10 millimeters. 1 kilogram is 1,000 grams. 1 liter is 1,000 milliliters. 1 gram is 1,000 milligrams, so 1 kilogram is 1,000,000 milligrams.
 
-A useful mental tool is the **metric staircase**: imagine steps going down from kilogram → gram → milligram (or kilometer → meter → centimeter → millimeter). Each step down multiplies by 10; each step up divides by 10. To go from kilometers to centimeters (2 steps down, then 2 more steps down = 5 total steps), you multiply by 10⁵ = 100,000. The staircase makes it easy to count the steps and avoid the common error of moving the decimal the wrong number of places.
+To change to a smaller unit, multiply. 3.5 kilometers are 3,500 meters. The digits move three places, so the point seems to move to the right.
 
-The power of the metric system is its regularity. Unlike customary units (12 inches per foot, 3 feet per yard, 1,760 yards per mile — all different!), every metric conversion is just a matter of which power of ten to use. Once you internalize the prefix pattern, you can convert any metric unit — even ones you've never seen before. A **microgram** uses the prefix "micro-" (×10⁻⁶), so 1 gram = 1,000,000 micrograms. The same logic scales infinitely.
+To change to a larger unit, divide. 425 milliliters are 0.425 liters. The point seems to move to the left.
+
+Over two links, multiply both. From kilometers to centimeters it is 1,000 × 100, which is 100,000.
+
+The full chain has small steps of ten: kilo, hecto, deka, meter, deci, centi, milli. From kilo to centi there are five steps, so five places.
+
+Before you compare or add, bring all amounts to one unit. 1.5 L, 250 mL and 0.4 L are 1,500, 250 and 400 mL, which make 2,150 mL.
+
+Then check: can it be true? A door cannot be 2,000 meters high.

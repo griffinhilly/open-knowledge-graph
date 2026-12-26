@@ -1,0 +1,796 @@
+{
+ "topic": "melting-and-freezing",
+ "understand": {
+  "two": "melting: solid to liquid, warmth goes in; freezing: liquid to solid, warmth goes out",
+  "point": "each pure substance has its own temperature for it, the same both ways: ice and water at 0 °C (32 °F)",
+  "notcold": "freezing need not be cold: candle wax freezes, that is, turns solid, at about 60 °C, iron at about 1,500 °C",
+  "still": "while ice melts in water, both stay near 0 °C until the last ice is gone",
+  "same": "the stuff stays the same and so does its mass; water takes up a bit more room as ice",
+  "coat": "a coat has no warmth of its own: wrapped ice melts more slowly",
+  "mixes": "mixtures such as chocolate and butter get soft bit by bit; some things, such as wood, do not melt: they burn"
+ },
+ "can": {
+  "use": {
+   "claim": "explain",
+   "does": "uses a melting point to say whether a thing is solid or liquid"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "gives the reason with warmth in or out"
+  },
+  "coat": {
+   "claim": "explain",
+   "does": "finds out what slows melting, and why"
+  },
+  "flat": {
+   "claim": "explain",
+   "does": "measures that melting ice water keeps its temperature"
+  },
+  "race": {
+   "claim": "explain",
+   "does": "compares how different liquids freeze"
+  }
+ },
+ "errors": {
+  "other-guess": {
+   "looks": "picks an answer that does not fit the story",
+   "suggests": "may be a guess, or a word that is new",
+   "next": "ask: which words in the story helped you?"
+  },
+  "freezing-means-cold": {
+   "looks": "thinks freezing or being liquid has to do with feeling cold or hot",
+   "suggests": "the only thing we watch freezing is water",
+   "next": "ask: what does melted candle wax do when it cools on the table?"
+  },
+  "above-below-turned": {
+   "looks": "turns above and below the melting point round",
+   "suggests": "two steps at once",
+   "next": "draw a line, mark the melting point, then the temperature"
+  },
+  "below-zero-order": {
+   "looks": "gets lost below zero",
+   "suggests": "minus 50 looks bigger than minus 39",
+   "next": "ask: which one is colder?"
+  },
+  "matter-is-lost": {
+   "looks": "says the stuff has gone or become lighter",
+   "suggests": "the solid shape is gone",
+   "next": "weigh the closed cup before and after"
+  },
+  "one-melting-point": {
+   "looks": "thinks all things melt at one temperature",
+   "suggests": "ice is the only case one thinks of",
+   "next": "ask: does a spoon melt in warm tea?"
+  },
+  "cloth-makes-warm": {
+   "looks": "thinks cloth warms the ice",
+   "suggests": "a coat warms us",
+   "next": "put a thermometer in an empty mitten"
+  },
+  "keeps-warming": {
+   "looks": "thinks melting ice water gets warmer all the time",
+   "suggests": "warmth goes in, so it seems it must",
+   "next": "measure again while ice is still in it"
+  },
+  "melts-not-dissolves": {
+   "looks": "takes melting for dissolving or burning",
+   "suggests": "the solid goes away in each case",
+   "next": "ask: is there a second substance that it goes into?"
+  }
+ },
+ "lines": {
+  "now": "is it solid or liquid?",
+  "now.s": "it is colder than its melting point",
+  "now.l": "it is warmer than its melting point",
+  "mlt.candle": "what is that change called?",
+  "mlt.candle.why": "freezing means liquid to solid, at any temperature; wax does it at about 60 °C",
+  "mlt.mitten": "which one is gone first?",
+  "mlt.mitten.why": "the mitten has no warmth of its own; it slows the warmth of the room on its way in",
+  "mlt.mix": "what does the thermometer show, when you stir?",
+  "mlt.mix.why": "the warmth that comes in goes into melting the ice; only then does the water get warmer",
+  "mlt.weigh": "how much does the water weigh?",
+  "mlt.weigh.why": "nothing went in or out; only the state has changed",
+  "mlt.spoon": "why does the spoon not melt?",
+  "mlt.spoon.why": "each substance has its own melting point",
+  "mlt.bottle": "what will you see?",
+  "mlt.bottle.why": "water takes up a bit more room as ice; that is why full bottles burst in the freezer",
+  "mlt.chain": "at which temperature does water freeze?",
+  "mlt.chain.why": "it is the same point both ways: warmth in, it melts; warmth out, it freezes",
+  "mlt.pond": "why not?",
+  "mlt.pond.why": "freezing takes warmth away bit by bit; never walk on ice without a grown-up who knows that it is safe",
+  "mlt.sugar": "did it melt?",
+  "mlt.sugar.why": "melting takes warmth; the lemonade was cold, and the sugar went into it",
+  "mlt.wood": "what is true?",
+  "mlt.wood.why": "not every solid melts; some change into other substances first",
+  "mlt.hand": "what happens?",
+  "mlt.hand.why": "the hand is warmer than the melting point; metals differ too",
+  "mlt.snow": "how can that be?",
+  "mlt.snow.why": "above 0 °C it melts, but much warmth must go in first",
+  "mlt.back": "what stays the same?",
+  "mlt.back.why": "melting and freezing change the state, not the stuff",
+  "mlt.two": "how would a scientist say it?",
+  "mlt.two.why": "there is no stuff called cold; a freezer carries warmth out",
+  "mlt.butter": "why is there no sharp point?",
+  "mlt.butter.why": "its parts melt at different temperatures",
+  "mlt.smith": "What has the gold done?",
+  "mlt.smith.why": "Gold freezes at about 1,064 °C. Freezing need not be cold.",
+  "mlt.pop": "Which way did the warmth go?",
+  "mlt.pop.why": "Freezing means that warmth goes out.",
+  "mlt.key": "Why?",
+  "mlt.key.why": "Each material has its own melting point.",
+  "mlt.box": "Why?",
+  "mlt.box.why": "Melting changes the shape, not how much there is.",
+  "mlt.pole": "What is mercury like there?",
+  "mlt.pole.why": "−60 °C is colder than −39 °C.",
+  "mlt.burst": "Why?",
+  "mlt.burst.why": "Never freeze a full or closed bottle.",
+  "mlt.towel": "What does the towel do?",
+  "mlt.towel.why": "A towel makes neither warmth nor cold.",
+  "mlt.half": "What does the thermometer show?",
+  "mlt.half.why": "As long as ice is left, the warmth goes into melting it.",
+  "mlt.both": "What is the difference?",
+  "mlt.both.why": "Ice needs only warmth. Salt needs the water."
+ },
+ "tasks": [
+  {
+   "id": "solid-or-liquid-now",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "now",
+    "groups": {
+     "s": "solid",
+     "l": "liquid"
+    },
+    "items": [
+     {
+      "t": "Water, melts at 0 °C; now it is at 20 °C",
+      "g": "l",
+      "e": {
+       "s": "freezing-means-cold"
+      }
+     },
+     {
+      "t": "Water, melts at 0 °C; now it is at −5 °C",
+      "g": "s",
+      "e": {
+       "l": "above-below-turned"
+      }
+     },
+     {
+      "t": "Water, melts at 0 °C; now it is at 3 °C",
+      "g": "l",
+      "e": {
+       "s": "freezing-means-cold"
+      }
+     },
+     {
+      "t": "Water, melts at 0 °C; now it is at −18 °C",
+      "g": "s",
+      "e": {
+       "l": "above-below-turned"
+      }
+     },
+     {
+      "t": "Pure cocoa butter, melts at about 34 °C; now it is at 20 °C",
+      "g": "s",
+      "e": {
+       "l": "above-below-turned"
+      }
+     },
+     {
+      "t": "Pure cocoa butter, melts at about 34 °C; now it is at 37 °C",
+      "g": "l",
+      "e": {
+       "s": "above-below-turned"
+      }
+     },
+     {
+      "t": "Pure cocoa butter, melts at about 34 °C; now it is at 60 °C",
+      "g": "l",
+      "e": {
+       "s": "above-below-turned"
+      }
+     },
+     {
+      "t": "Candle wax, melts at about 60 °C; now it is at 25 °C",
+      "g": "s",
+      "e": {
+       "l": "above-below-turned"
+      }
+     },
+     {
+      "t": "Candle wax, melts at about 60 °C; now it is at 80 °C",
+      "g": "l",
+      "e": {
+       "s": "above-below-turned"
+      }
+     },
+     {
+      "t": "Candle wax, melts at about 60 °C; now it is at 45 °C",
+      "g": "s",
+      "e": {
+       "l": "freezing-means-cold"
+      }
+     },
+     {
+      "t": "Candle wax, melts at about 60 °C; now it is at 70 °C",
+      "g": "l",
+      "e": {
+       "s": "above-below-turned"
+      }
+     },
+     {
+      "t": "Gallium, a metal, melts at about 30 °C; now it is at 20 °C",
+      "g": "s",
+      "e": {
+       "l": "above-below-turned"
+      }
+     },
+     {
+      "t": "Gallium, a metal, melts at about 30 °C; now it is at 37 °C",
+      "g": "l",
+      "e": {
+       "s": "above-below-turned"
+      }
+     },
+     {
+      "t": "Gallium, a metal, melts at about 30 °C; now it is at 25 °C",
+      "g": "s",
+      "e": {
+       "l": "above-below-turned"
+      }
+     },
+     {
+      "t": "Mercury, a metal, melts at about −39 °C; now it is at 20 °C",
+      "g": "l",
+      "e": {
+       "s": "freezing-means-cold"
+      }
+     },
+     {
+      "t": "Mercury, a metal, melts at about −39 °C; now it is at −50 °C",
+      "g": "s",
+      "e": {
+       "l": "below-zero-order"
+      }
+     },
+     {
+      "t": "Mercury, a metal, melts at about −39 °C; now it is at −10 °C",
+      "g": "l",
+      "e": {
+       "s": "below-zero-order"
+      }
+     },
+     {
+      "t": "Mercury, a metal, melts at about −39 °C; now it is at −45 °C",
+      "g": "s",
+      "e": {
+       "l": "below-zero-order"
+      }
+     },
+     {
+      "t": "Tin, melts at about 232 °C; now it is at 100 °C",
+      "g": "s",
+      "e": {
+       "l": "freezing-means-cold"
+      }
+     },
+     {
+      "t": "Tin, melts at about 232 °C; now it is at 300 °C",
+      "g": "l",
+      "e": {
+       "s": "above-below-turned"
+      }
+     },
+     {
+      "t": "Tin, melts at about 232 °C; now it is at 20 °C",
+      "g": "s",
+      "e": {
+       "l": "above-below-turned"
+      }
+     },
+     {
+      "t": "Aluminum, melts at about 660 °C; now it is at 500 °C",
+      "g": "s",
+      "e": {
+       "l": "freezing-means-cold"
+      }
+     },
+     {
+      "t": "Aluminum, melts at about 660 °C; now it is at 700 °C",
+      "g": "l",
+      "e": {
+       "s": "above-below-turned"
+      }
+     },
+     {
+      "t": "Copper, melts at about 1,085 °C; now it is at 900 °C",
+      "g": "s",
+      "e": {
+       "l": "freezing-means-cold"
+      }
+     },
+     {
+      "t": "Copper, melts at about 1,085 °C; now it is at 1,200 °C",
+      "g": "l",
+      "e": {
+       "s": "above-below-turned"
+      }
+     },
+     {
+      "t": "Copper, melts at about 1,085 °C; now it is at 100 °C",
+      "g": "s",
+      "e": {
+       "l": "freezing-means-cold"
+      }
+     },
+     {
+      "t": "Gold, melts at about 1,064 °C; now it is at 1,000 °C",
+      "g": "s",
+      "e": {
+       "l": "freezing-means-cold"
+      }
+     },
+     {
+      "t": "Gold, melts at about 1,064 °C; now it is at 1,100 °C",
+      "g": "l",
+      "e": {
+       "s": "above-below-turned"
+      }
+     },
+     {
+      "t": "Table salt, melts at about 801 °C; now it is at 200 °C",
+      "g": "s",
+      "e": {
+       "l": "freezing-means-cold"
+      }
+     },
+     {
+      "t": "Table salt, melts at about 801 °C; now it is at 900 °C",
+      "g": "l",
+      "e": {
+       "s": "above-below-turned"
+      }
+     },
+     {
+      "t": "Iron, melts at about 1,538 °C; now it is at 1,200 °C",
+      "g": "s",
+      "e": {
+       "l": "freezing-means-cold"
+      }
+     },
+     {
+      "t": "Iron, melts at about 1,538 °C; now it is at 1,600 °C",
+      "g": "l",
+      "e": {
+       "s": "above-below-turned"
+      }
+     },
+     {
+      "t": "Iron, melts at about 1,538 °C; now it is at 800 °C",
+      "g": "s",
+      "e": {
+       "l": "freezing-means-cold"
+      }
+     },
+     {
+      "t": "Pure alcohol, melts at about −114 °C; now it is at −18 °C",
+      "g": "l",
+      "e": {
+       "s": "freezing-means-cold"
+      }
+     },
+     {
+      "t": "Pure alcohol, melts at about −114 °C; now it is at −120 °C",
+      "g": "s",
+      "e": {
+       "l": "below-zero-order"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "melt-and-freeze-thinking",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "mlt",
+    "items": [
+     {
+      "id": "candle",
+      "show": "Liquid wax runs down a candle and turns solid on the table. The room is at 20 °C.",
+      "a": "Freezing",
+      "no": {
+       "Condensing": "other-guess",
+       "It has no name, as it is not cold.": "freezing-means-cold",
+       "Melting": "other-guess"
+      }
+     },
+     {
+      "id": "mitten",
+      "show": "Two equal ice cubes lie on plates. One is wrapped in a wool mitten.",
+      "a": "The bare one",
+      "no": {
+       "The one in the mitten": "cloth-makes-warm",
+       "Both at the same time": "other-guess",
+       "Neither": "other-guess"
+      }
+     },
+     {
+      "id": "mix",
+      "show": "Water with much ice in it stands on the table. After ten minutes there is still ice in it.",
+      "a": "Still about 0 °C",
+      "no": {
+       "Already 10 °C by now": "keeps-warming",
+       "About 20 °C": "keeps-warming"
+      }
+     },
+     {
+      "id": "weigh",
+      "show": "A closed cup with 100 grams of ice stands in the room until all of it has melted.",
+      "a": "100 grams",
+      "no": {
+       "90 grams, as water is lighter": "matter-is-lost",
+       "110 grams": "other-guess"
+      }
+     },
+     {
+      "id": "spoon",
+      "show": "A steel spoon stands in warm soup. The soup is at 60 °C, steel melts far above 1,000 °C.",
+      "a": "The soup is far too cool for steel.",
+      "no": {
+       "Metal can never become liquid at all.": "one-melting-point",
+       "The soup is liquid, so nothing melts.": "other-guess",
+       "The spoon is too long.": "other-guess"
+      }
+     },
+     {
+      "id": "bottle",
+      "show": "Water stands up to the brim in an open plastic cup. It freezes overnight.",
+      "a": "The ice stands above the rim.",
+      "no": {
+       "The ice fills only half the cup.": "matter-is-lost",
+       "The cup is a lot heavier now.": "other-guess",
+       "The cup is half empty.": "other-guess"
+      }
+     },
+     {
+      "id": "chain",
+      "show": "Ice melts at 0 °C.",
+      "a": "0 °C",
+      "no": {
+       "10 °C below zero": "freezing-means-cold",
+       "100 °C": "other-guess"
+      }
+     },
+     {
+      "id": "pond",
+      "show": "The air is at −5 °C. A deep pond is not frozen yet.",
+      "a": "Its warmth needs time to get out.",
+      "no": {
+       "Pond water cannot freeze, as it is not pure.": "other-guess",
+       "It is not cold enough for freezing yet.": "above-below-turned"
+      }
+     },
+     {
+      "id": "sugar",
+      "show": "A cube of sugar disappears in cold lemonade.",
+      "a": "No, it dissolved.",
+      "no": {
+       "Yes, as it became liquid.": "melts-not-dissolves",
+       "Yes, lemonade melts sugar.": "melts-not-dissolves"
+      }
+     },
+     {
+      "id": "wood",
+      "show": "Kai asks: at what temperature does wood melt?",
+      "a": "Wood burns or chars; it does not melt.",
+      "no": {
+       "Wood melts at 0 °C, just as ice does.": "one-melting-point",
+       "Wood melts too, if you wait long enough.": "one-melting-point"
+      }
+     },
+     {
+      "id": "hand",
+      "show": "The metal gallium melts at 30 °C. A museum helper holds a piece in a warm hand of 34 °C.",
+      "a": "It melts slowly.",
+      "no": {
+       "Nothing, metals stay solid.": "one-melting-point",
+       "It freezes.": "above-below-turned"
+      }
+     },
+     {
+      "id": "snow",
+      "show": "It is 2 °C outside, and there is still snow on the lawn.",
+      "a": "Melting takes time and warmth.",
+      "no": {
+       "Snow melts only when it is really hot.": "freezing-means-cold",
+       "Snow is not made of water at all.": "other-guess"
+      }
+     },
+     {
+      "id": "back",
+      "show": "Water melts from ice, freezes again and melts again.",
+      "a": "It is water all the time.",
+      "no": {
+       "Its shape": "other-guess",
+       "Nothing, each time a new thing is made.": "matter-is-lost"
+      }
+     },
+     {
+      "id": "two",
+      "show": "Sofia says: when water freezes, cold goes into it.",
+      "a": "Warmth goes out of it.",
+      "no": {
+       "Ice goes into it from the air.": "other-guess",
+       "Cold is a thing made by freezers.": "freezing-means-cold"
+      }
+     },
+     {
+      "id": "butter",
+      "show": "Butter gets softer and softer from 10 °C on, and is runny at 35 °C.",
+      "a": "Butter is a mixture.",
+      "no": {
+       "Butter is not a solid.": "other-guess",
+       "The butter is getting lost.": "matter-is-lost"
+      }
+     },
+     {
+      "id": "smith",
+      "show": "A goldsmith pours liquid gold into a form. It turns solid and is still far too hot to touch.",
+      "a": "It froze, as freezing means turning solid.",
+      "no": {
+       "It melted, as it is still hot.": "other-guess",
+       "No word fits, as it is not cold.": "freezing-means-cold"
+      }
+     },
+     {
+      "id": "pop",
+      "show": "Juice in a plastic mold turns solid in the freezer.",
+      "a": "Out of the juice, into the cold air around it",
+      "no": {
+       "Nowhere, cold went into the juice": "freezing-means-cold",
+       "Into the juice, until it was hard": "other-guess"
+      }
+     },
+     {
+      "id": "key",
+      "show": "Chocolate melts in your hand. A steel key does not.",
+      "a": "Steel melts only when it is very much hotter.",
+      "no": {
+       "Steel can never melt.": "one-melting-point",
+       "The hand is colder at the key.": "other-guess"
+      }
+     },
+     {
+      "id": "box",
+      "show": "A snowball melts in a closed plastic box. The box weighs just as much as before.",
+      "a": "All of the water is still in the box.",
+      "no": {
+       "Snow has no weight at all.": "matter-is-lost",
+       "Some air got in and helped.": "other-guess"
+      }
+     },
+     {
+      "id": "pole",
+      "show": "Mercury melts at about −39 °C. On a winter day at the South Pole it is −60 °C.",
+      "a": "Solid, as it is colder than its melting point",
+      "no": {
+       "Liquid, as −60 is more than −39": "below-zero-order",
+       "Liquid, as below means liquid": "above-below-turned"
+      }
+     },
+     {
+      "id": "burst",
+      "show": "A full, closed bottle of water was forgotten in a freezer. It burst.",
+      "a": "Ice takes up more room than the water did.",
+      "no": {
+       "Ice weighs more than the water.": "matter-is-lost",
+       "Cold makes all bottles burst.": "other-guess"
+      }
+     },
+     {
+      "id": "towel",
+      "show": "On a hot day you wrap an ice pop in a thick towel.",
+      "a": "It slows the warmth that comes from outside.",
+      "no": {
+       "It warms the ice pop up faster.": "cloth-makes-warm",
+       "It makes cold for the ice pop.": "cloth-makes-warm"
+      }
+     },
+     {
+      "id": "half",
+      "show": "Half of the ice in a cup of ice water has melted. You stir and measure.",
+      "a": "About 0 °C, since there is still ice in it",
+      "no": {
+       "About 10 °C, since half is gone": "keeps-warming",
+       "Far below 0 °C, like the freezer": "other-guess"
+      }
+     },
+     {
+      "id": "both",
+      "show": "Salt is stirred into water. An ice cube lies in another cup of water. Later you see neither of them.",
+      "a": "The salt dissolved, and the ice melted.",
+      "no": {
+       "There is none, both melted.": "melts-not-dissolves",
+       "There is none, both are lost.": "matter-is-lost"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "keep-the-ice",
+   "can": "coat",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "wraps": "a wool sock and a strip of kitchen foil",
+      "r": "the bare one and the one in foil go first, the one in wool stays longest",
+      "warm": "wool"
+     },
+     {
+      "wraps": "a thick towel and one sheet of paper towel",
+      "r": "the one in the thick towel stays longest",
+      "warm": "towel"
+     },
+     {
+      "wraps": "a cotton T-shirt folded four times and one thin layer of the same kind of cloth",
+      "r": "the thicker wrap keeps the ice longest",
+      "warm": "cloth"
+     }
+    ]
+   },
+   "materials": "three equal ice cubes | three plastic plates of the same kind | {wraps} | a kitchen scale or a clock",
+   "setup": "one cube stays bare, two get wrapped, with nothing open at the sides | all plates stand side by side, out of the sun",
+   "ask": "ask before: which one will be left longest? which one will be gone first? why? | unwrap for a moment every ten minutes and draw how big each one is, or weigh it | usual result: {r} | ask: does the {warm} make warmth? | answer: no; it slows the warmth of the room on its way to the ice, just as it slows the warmth of your body on its way out",
+   "watch": [
+    {
+     "see": "says it keeps the warmth of the room out",
+     "means": "has the idea",
+     "next": "ask: what would you wear in a very hot place, and what in a cold one?"
+    },
+    {
+     "see": "bets that the warm cloth melts the ice",
+     "means": "the usual idea, also among grown-ups",
+     "next": "let the test speak, then ask again"
+    },
+    {
+     "see": "all melt equally fast",
+     "means": "the wrap got wet through, or the cubes were not equal",
+     "next": "use two layers and lay the ice in a small dry cup first"
+    },
+    {
+     "see": "says wrapped ice is colder",
+     "means": "close",
+     "next": "ask: colder, or just slower?"
+    }
+   ],
+   "safety": "ice: from the freezer with a dry cloth or a spoon, not with a wet hand; only a moment in bare hands; ice cubes are a choking risk for a child under 3 or one who mouths things | plastic plates | wipe up melt water at once: wet floors are slippery | no wrap near a face; cloth and foil put away after"
+  },
+  {
+   "id": "the-stubborn-zero",
+   "can": "flat",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {}
+   },
+   "materials": "a kitchen or room thermometer that may get wet, digital or with colored liquid | a plastic cup | ice cubes, a little cool water | a clock, squared paper",
+   "setup": "fill the cup with ice, add water until the cubes just float; stir for a minute",
+   "ask": "ask before: what will the thermometer show now, and in five, ten and fifteen minutes? | your child stirs, waits until the number stands still, reads and writes it down | go on until the ice has been gone for ten minutes | usual result: close to 0 °C (32 °F) as long as there is ice, then it climbs | draw the numbers as a line | ask: warmth came in all the time; where did it go at first? | answer: into melting the ice",
+   "watch": [
+    {
+     "see": "says the warmth was busy melting",
+     "means": "has the hardest idea of the page",
+     "next": "ask: what would happen to the line if we used twice as much ice?"
+    },
+    {
+     "see": "the number stays at 2 or 3 degrees",
+     "means": "thermometers are often off by that much, or it was not stirred",
+     "next": "stir again; what counts is that it stays flat"
+    },
+    {
+     "see": "expects a steady climb",
+     "means": "warmth goes in, so it seems it must",
+     "next": "point at the ice that is left: look what the warmth has done"
+    },
+    {
+     "see": "loses patience",
+     "means": "it takes long",
+     "next": "use less ice, and read only every five minutes"
+    }
+   ],
+   "safety": "only a thermometer with colored alcohol or a digital one, no glass one with silver liquid: that is mercury; if one breaks: everyone and all pets leave the room at once, nobody walks through the drops, no child helps; a grown-up opens a window to the outside, shuts the door to the rest of the home, uses no vacuum and no broom, pours nothing down a drain, calls Poison Help 1-800-222-1222 and asks what to do | stay beside your child at the water; empty every tub, bowl and cup at once after | never leave the water standing alone: a small child can drown even in a little water | wipe the wet floor | ice: from the freezer with a dry cloth or a spoon, not with a wet hand; only a moment in bare hands; ice cubes are a choking risk for a child under 3 or one who mouths things | a kitchen thermometer can have a sharp tip: you hold it, your child reads"
+  },
+  {
+   "id": "freezer-race",
+   "can": "race",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "cups": "plain water, and water with 3 spoons of salt",
+      "r": "plain water is hard long before the salty one; that one is slushy, or freezes later",
+      "ans": "salt in the water makes it freeze at a lower temperature"
+     },
+     {
+      "cups": "plain water, and cooking oil",
+      "r": "the water is hard; oil gets cloudy, then thick or solid like soft butter",
+      "ans": "oil is another substance, and a mixture"
+     },
+     {
+      "cups": "plain water, and orange juice",
+      "r": "water gets hard and clear or white; juice stays softer and has thin needles of ice",
+      "ans": "the sugar and other substances in the juice are in the way"
+     }
+    ]
+   },
+   "materials": "open plastic cups, each half full, with equally much: {cups} | a tray, tape and a pencil for names | a freezer",
+   "setup": "your child names the cups; you put the tray level into the freezer and take it out",
+   "ask": "ask before: which one will be hard first? will one stay liquid? | look after two hours, after four, and the next day; touch the top with a spoon | usual result: {r} | ask: what is different in the cups? | answer: {ans} | ask: how could you get the liquids back?",
+   "watch": [
+    {
+     "see": "says that each substance has its own point",
+     "means": "has the idea",
+     "next": "ask: what would candle wax do in this race?"
+    },
+    {
+     "see": "says it all freezes, only later",
+     "means": "true for some of them",
+     "next": "leave it in for another day"
+    },
+    {
+     "see": "says the salty one did not get cold",
+     "means": "it seems so",
+     "next": "ask: how could we check that with a thermometer?"
+    },
+    {
+     "see": "a cup has a hump",
+     "means": "ice needs more room than water",
+     "next": "ask: why did we fill the cups only half?"
+    }
+   ],
+   "safety": "freeze only in an open plastic cup, half full, never in glass or in a full or closed bottle: ice can burst it | do not drink the salt water: so much salt is harmful; pour it away after, keep it from pets and small children | nobody tastes or drinks a test; pour everything away and wipe up | ice bits: choking risk for a child under 3 or one who mouths things; count them before and after"
+  }
+ ],
+ "left_out": {
+  "boiling": "in boiling-and-condensation",
+  "dissolving": "in dissolving-and-solutions"
+ },
+ "sources": [
+  "https://edu.rsc.org/resources/students-ideas-about-changes-of-state-beyond-appearances/4017768.article",
+  "https://engineeringtoolbox.com/melting-points-solids-d_148.html",
+  "https://en.wikipedia.org/wiki/Melting_point",
+  "https://beyondpenguins.ehe.osu.edu/?p=2919",
+  "https://en.wikipedia.org/wiki/List_of_elements_by_melting_point",
+  "https://en.wikipedia.org/wiki/Ethanol",
+  "https://en.wikipedia.org/wiki/Paraffin_wax"
+ ]
+}

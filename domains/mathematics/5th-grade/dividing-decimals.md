@@ -25,38 +25,48 @@ status: validated
 # Dividing Decimals
 
 ## Core Idea
-Dividing decimals involves two main cases: dividing a decimal by a whole number (straightforward -- just divide and bring the decimal point straight up into the quotient) and dividing by a decimal (multiply both dividend and divisor by a power of 10 to make the divisor a whole number, then divide). For example, 7.2 / 0.3 becomes 72 / 3 = 24. This "clearing the decimal" works because multiplying numerator and denominator by the same number does not change the value of a division (it is equivalent to multiplying by 1). Estimating before dividing is critical for verifying decimal point placement.
+Dividing asks how many times the second number fits into the first, or how large each share is. When you divide by a whole number, the point stays above its place: 8.4 ÷ 4 = 2.1. When you divide by a decimal, make both numbers 10 or 100 times as large, so 7.2 ÷ 0.3 is the same as 72 ÷ 3 = 24. A small piece fits often, so the answer can be larger than the first number.
 
 ## How It's Best Learned
-Start with division by whole numbers: 8.4 / 4 = 2.1. Use money contexts: $8.40 shared among 4 people. Then introduce division by decimals by showing the equivalence: 7.2 / 0.3 has the same answer as 72 / 3. Use estimation as a check: 7.2 / 0.3 should be around 7 / 0.3, which is roughly 20-something. Practice both cases extensively.
+1. Begin with sharing. 8.4 m of rope for 4 people is 2.1 m each.
+2. Then ask how often something fits. Lay or draw pieces of 0.3 m on a strip of 1.2 m. There are 4.
+3. Write the same in centimeters: 120 ÷ 30 = 4. Both numbers changed, and the answer stayed.
+4. So for 7.2 ÷ 0.3, make both ten times as large: 72 ÷ 3 = 24.
+5. To divide by a number with two places, such as 0.25, make both 100 times as large.
+6. Guess first. 0.3 fits a little more than 3 times into 1, so more than 21 times into 7.
+7. Check: the answer times the second number gives the first. 24 × 0.3 = 7.2.
+
+If you are stuck, say it as a question: how many times does it fit?
 
 ## Common Misconceptions
-- Ignoring the decimal point entirely and dividing as whole numbers without adjusting.
-- Moving the decimal point in the dividend but not the divisor (or vice versa).
-- Getting confused about which direction the decimal point moves when multiplying by powers of 10.
+- You move only one point. 72 ÷ 0.3 is 240, which is ten times too much. Change both numbers alike.
+- You leave the points out. 8.4 ÷ 4 is not 21, since 4 people cannot each get 21 m from 8.4 m.
+- You think dividing always makes a number smaller. 6 ÷ 0.5 is 12, because a half fits 12 times into 6.
+- You divide the wrong way round. Ask what is cut or shared. That number goes first.
+- You change both numbers though you divide by a whole number. There is no need: 9.6 ÷ 3 is 3.2.
 
 ## Questions
 
 ```yaml
-- question: "A student solves 7.2 ÷ 0.3 by multiplying the dividend by 10 to get 72, but leaves the divisor as 0.3. They then compute 72 ÷ 0.3 = 240. What went wrong?"
+- question: "For 7.2 ÷ 0.3, Sam works out 72 ÷ 0.3 and gets 240. What went wrong?"
   type: multiple-choice
   options:
-    - "Nothing — 240 is the correct answer to 7.2 ÷ 0.3"
-    - "They should have divided 0.3 by 10 rather than multiplying 7.2 by 10"
-    - "They only transformed the dividend, not the divisor — both must be multiplied by the same power of 10"
-    - "Long division cannot be used when the dividend contains a decimal"
-  answer: 2
-  explanation: "The clearing strategy works because multiplying both dividend and divisor by the same number doesn't change the value of the division (it's equivalent to multiplying the fraction 7.2/0.3 by 10/10 = 1). If you only multiply the dividend, you've changed the problem — 72 ÷ 0.3 is 10 times larger than 7.2 ÷ 0.3. Both numbers must be multiplied by the same power of 10: 7.2 × 10 = 72 and 0.3 × 10 = 3, giving 72 ÷ 3 = 24."
-
-- question: "Why does multiplying both the dividend and divisor by 10 not change the answer to a division problem?"
-  type: multiple-choice
-  options:
-    - "Division distributes over multiplication, so multiplying either number by 10 always cancels out"
-    - "Division is a fraction, and multiplying both numerator and denominator by the same number leaves the value of the fraction unchanged"
-    - "It only works when multiplying by 10 — multiplying by 100 or 1000 would change the answer"
-    - "It does change the answer — you must divide the result by 10 at the end to compensate"
+    - "Nothing; 240 is the right answer"
+    - "Sam made only one of the two numbers ten times larger"
+    - "Sam should have made 7.2 ten times smaller, not larger"
+    - "A number with a point can never be divided"
   answer: 1
-  explanation: "7.2 ÷ 0.3 is the same as the fraction 7.2/0.3. Multiplying numerator and denominator by 10 gives 72/3, which equals the same value — you've multiplied by 10/10 = 1. This is the same principle as equivalent fractions: 1/2 = 2/4 = 5/10. The key constraint is that you must multiply both by the same factor. This reasoning also extends to multiplying by 100, 1000, or any power of ten — as long as both numbers are multiplied by the same amount."
+  explanation: "7.2 became 72, so 0.3 must become 3, and 72 ÷ 3 is 24. With only one number changed, the answer is ten times too large."
+
+- question: "Why does the answer stay the same when both numbers get ten times as large?"
+  type: multiple-choice
+  options:
+    - "The zeros at the end never count in any number"
+    - "The whole and the piece grew alike, so it fits as often"
+    - "It does not stay; at the end you must divide the answer by ten"
+    - "It works only with 10, and not with 100 or 1,000"
+  answer: 1
+  explanation: "A strip of 1.2 m holds 4 pieces of 0.3 m. A strip of 12 m holds 4 pieces of 3 m. The same is true for 100 and 1,000."
 
 - question: "When dividing 8.4 by 4 (a whole-number divisor), you should multiply 8.4 by 10 to clear the decimal before dividing."
   type: true-false
@@ -71,15 +81,25 @@ Start with division by whole numbers: 8.4 / 4 = 2.1. Use money contexts: $8.40 s
 - question: "Explain in your own words why multiplying both the dividend and divisor by 10 gives the same answer as the original decimal division problem."
   type: short-answer
   answer: "Division is equivalent to a fraction — 7.2 ÷ 0.3 is the same as 7.2/0.3. When you multiply both the numerator and denominator of a fraction by the same number, you're multiplying by a form of 1 (for example, 10/10 = 1), which doesn't change the value. So 7.2/0.3 × (10/10) = 72/3, which equals 24 — the same as 7.2 ÷ 0.3. The critical requirement is that both numbers must be multiplied by the same power of 10. Multiplying only the dividend would be like multiplying only the numerator of a fraction, which changes its value."
-  explanation: "Students who only know the procedure ('move the decimal point') without understanding why often make errors in unusual cases — like when the divisor has two decimal places and they're unsure whether to multiply by 10 or 100. Understanding the fraction equivalence makes the rule self-evident: you need to clear all decimal places from the divisor, so you multiply by whatever power of 10 is needed to do that, and apply the same multiplication to the dividend."
+  explanation: "If the second number has one place after the point, take both numbers ten times. With two places, take both a hundred times. 1.5 ÷ 0.25 is 150 ÷ 25 = 6."
 ```
 
 ## Explainer
 
-Dividing decimals has two distinct cases, and the key to success is recognizing which one you are looking at. **Case 1**: the divisor (the number you are dividing by) is a whole number. **Case 2**: the divisor is itself a decimal. You already know long division with whole numbers, you understand decimal place value, and you know how multiplying by powers of ten shifts digits — this topic connects all three of those skills.
+Dividing can ask two questions. How large is each share? Or how many times does something fit?
 
-In Case 1, dividing a decimal by a whole number, the procedure mirrors long division exactly: you simply bring the decimal point straight up into your quotient at the same position. For example, 8.4 ÷ 4: divide as you would for 84 ÷ 4 = 21, then place the decimal point directly above where it sits in the dividend — giving 2.1. A quick mental check: 8.4 ÷ 4 should be close to 2, since 8 ÷ 4 = 2. Money makes this intuitive — $8.40 shared equally among 4 people gives each person $2.10.
+Try 8.4 ÷ 4, dividing by a whole number. Share the 8 ones among 4, and each gets 2. Share the 4 tenths, and each gets 1 tenth. That makes 2.1. The point stays above its place.
 
-Case 2 requires a preliminary transformation. Dividing by a decimal feels awkward because your long division algorithm expects a whole-number divisor. The fix comes from your work on multiplying and dividing by powers of ten: you can multiply both the dividend and divisor by the same power of ten without changing the result, because division is a fraction and multiplying numerator and denominator by the same number leaves the fraction's value unchanged. For 7.2 ÷ 0.3, multiply both by 10: you get 72 ÷ 3 = 24. The divisor's decimal places tell you exactly which power of ten to use — one decimal place means multiply by 10, two decimal places means multiply by 100, and so on.
+Now divide by a decimal. 7.2 ÷ 0.3 asks how many times 0.3 fits into 7.2.
 
-**Estimation** is your most powerful error-checking tool. Before calculating, make a rough estimate. For 7.2 ÷ 0.3, think: 7 ÷ 0.3 ≈ 7 ÷ (1/3) = 21 — so the answer should be in the low twenties. If your calculation produced 2.4 or 240, the estimate immediately signals a decimal placement error. The most dangerous mistake in decimal division is placing the decimal point in the wrong position in the answer, and a quick estimate catches this before you commit to a wrong answer. Always estimate first, calculate second, then compare.
+Picture a strip of 1.2 m and pieces of 0.3 m. There are 4 pieces. In centimeters, the strip is 120 and each piece is 30, and there are 4 pieces again. Both numbers got 100 times as large, so the piece fits as often.
+
+That is why you may write 72 ÷ 3 for 7.2 ÷ 0.3. The answer is 24.
+
+If you change only one number, the answer changes. 72 ÷ 0.3 is 240, ten times as much. 7.2 ÷ 3 is 2.4, a tenth as much.
+
+With two places after the point, as in 1.5 ÷ 0.25, take 100 times both: 150 ÷ 25 = 6.
+
+Dividing by a number smaller than 1 gives more than you began with.
+
+Check by multiplying: 24 × 0.3 = 7.2.

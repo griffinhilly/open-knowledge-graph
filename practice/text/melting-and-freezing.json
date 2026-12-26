@@ -1,0 +1,192 @@
+{
+ "title": "Melting and freezing",
+ "intro": "Your child is learning that warmth going in can melt a solid, and warmth going out can freeze a liquid.",
+ "errors": {
+  "other-guess": {
+   "means": "This may be a guess, or a word that is new to your child.",
+   "next": "Ask, \"Which words in the story helped you?\""
+  },
+  "freezing-means-cold": {
+   "means": "The only thing we watch freezing is water, so your child may tie freezing to feeling cold.",
+   "next": "Ask, \"What does melted candle wax do when it cools on the table?\""
+  },
+  "above-below-turned": {
+   "means": "There are two steps at once, and your child may have turned above and below round.",
+   "next": "Draw a line, mark the melting point, then the temperature."
+  },
+  "below-zero-order": {
+   "means": "Minus 50 looks bigger than minus 39, and your child may get lost below zero.",
+   "next": "Ask, \"Which one is colder?\""
+  },
+  "matter-is-lost": {
+   "means": "The solid shape is gone, so your child may think some stuff has gone or become lighter.",
+   "next": "Weigh the closed cup before and after."
+  },
+  "one-melting-point": {
+   "means": "Ice may be the only case your child thinks of, so all things seem to melt alike.",
+   "next": "Ask, \"Does a spoon melt in warm tea?\""
+  },
+  "cloth-makes-warm": {
+   "means": "A coat warms us, so your child may think cloth warms the ice.",
+   "next": "Put a thermometer in an empty mitten."
+  },
+  "keeps-warming": {
+   "means": "Warmth goes in, so your child may think the ice water must get warmer all the time.",
+   "next": "Measure again while ice is still in it."
+  },
+  "melts-not-dissolves": {
+   "means": "The solid goes away in each case, and your child may take melting for dissolving or burning.",
+   "next": "Ask, \"Is there a second substance that it goes into?\""
+  }
+ },
+ "tasks": {
+  "solid-or-liquid-now": {
+   "title": "Solid or liquid now?",
+   "about": "This checks whether your child can use a melting point to say whether a thing is solid or liquid."
+  },
+  "melt-and-freeze-thinking": {
+   "title": "Warmth in or out?",
+   "about": "This checks whether your child can give the reason with warmth going in or out."
+  },
+  "keep-the-ice": {
+   "title": "Keep the ice",
+   "materials": "You need three equal ice cubes, three plastic plates of the same kind, {wraps}, and a kitchen scale or a clock.",
+   "setup": "One cube stays bare and two get wrapped, with nothing open at the sides. All plates stand side by side, out of the sun.",
+   "say": "Ask first, \"Which one will be left longest? Which will be gone first? Why?\" Unwrap for a moment every ten minutes and draw how big each one is, or weigh it. Usual result: {r}. Ask, \"Does the {warm} make warmth?\" No. It slows the warmth of the room on its way to the ice, just as it slows the warmth of your body on its way out.",
+   "watch": [
+    {
+     "see": "Says it keeps the warmth of the room out.",
+     "means": "Your child has the idea.",
+     "next": "Ask, \"What would you wear in a very hot place, and what in a cold one?\""
+    },
+    {
+     "see": "Bets that the warm cloth melts the ice.",
+     "means": "This is the usual idea, also among grown-ups.",
+     "next": "Let the test speak, then ask again."
+    },
+    {
+     "see": "Sees all melt equally fast.",
+     "means": "The wrap got wet through, or the cubes were not equal.",
+     "next": "Use two layers and lay the ice in a small dry cup first."
+    },
+    {
+     "see": "Says wrapped ice is colder.",
+     "means": "That is close.",
+     "next": "Ask, \"Colder, or just slower?\""
+    }
+   ],
+   "safety": "Take ice from the freezer with a dry cloth or a spoon, not with a wet hand, and hold it only a moment in bare hands. Ice cubes are a choking risk for a child under 3 or one who mouths things. Use plastic plates. Wipe up melt water at once, since wet floors are slippery. No wrap goes near a face, and cloth and foil are put away after."
+  },
+  "the-stubborn-zero": {
+   "title": "The stubborn zero",
+   "materials": "You need a kitchen or room thermometer that may get wet (digital or with colored liquid), a plastic cup, ice cubes, a little cool water, a clock and squared paper.",
+   "setup": "Fill the cup with ice, add water until the cubes just float, and stir for a minute.",
+   "say": "Ask first, \"What will the thermometer show now, and in five, ten and fifteen minutes?\" Your child stirs, waits until the number stands still, reads it and writes it down. Go on until the ice has been gone for ten minutes. Usual result: close to 0 °C (32 °F) as long as there is ice, then it climbs. Draw the numbers as a line. Ask, \"Warmth came in all the time. Where did it go at first?\" Into melting the ice.",
+   "watch": [
+    {
+     "see": "Says the warmth was busy melting.",
+     "means": "Your child has the hardest idea of the page.",
+     "next": "Ask, \"What would happen to the line if we used twice as much ice?\""
+    },
+    {
+     "see": "Sees the number stay at 2 or 3 degrees.",
+     "means": "Thermometers are often off by that much, or it was not stirred.",
+     "next": "Stir again. What counts is that it stays flat."
+    },
+    {
+     "see": "Expects a steady climb.",
+     "means": "Warmth goes in, so it seems it must.",
+     "next": "Point at the ice that is left and say, \"Look what the warmth has done.\""
+    },
+    {
+     "see": "Loses patience.",
+     "means": "It takes long.",
+     "next": "Use less ice, and read only every five minutes."
+    }
+   ],
+   "safety": "Use only a thermometer with colored alcohol or a digital one, no glass one with silver liquid: that is mercury. If one breaks: everyone and all pets leave the room at once, nobody walks through the drops, no child helps. A grown-up opens a window to the outside, shuts the door to the rest of the home, uses no vacuum and no broom, pours nothing down a drain, calls Poison Help 1-800-222-1222 and asks what to do. Stay beside your child at the water, and empty every tub, bowl and cup at once after. Never leave the water standing alone: a small child can drown even in a little water. Wipe the wet floor. Take ice from the freezer with a dry cloth or a spoon, not with a wet hand, and hold it only a moment in bare hands. Ice cubes are a choking risk for a child under 3 or one who mouths things. A kitchen thermometer can have a sharp tip: you hold it, your child reads."
+  },
+  "freezer-race": {
+   "title": "Freezer race",
+   "materials": "You need open plastic cups, each half full, with equally much: {cups}. Also a tray, tape and a pencil for names, and a freezer.",
+   "setup": "Your child names the cups. You put the tray level into the freezer and take it out.",
+   "say": "Ask first, \"Which one will be hard first? Will one stay liquid?\" Look after two hours, after four and the next day, and touch the top with a spoon. Usual result: {r}. Ask, \"What is different in the cups?\" Answer: {ans}. Ask, \"How could you get the liquids back?\"",
+   "watch": [
+    {
+     "see": "Says that each substance has its own point.",
+     "means": "Your child has the idea.",
+     "next": "Ask, \"What would candle wax do in this race?\""
+    },
+    {
+     "see": "Says it all freezes, only later.",
+     "means": "That is true for some of them.",
+     "next": "Leave it in for another day."
+    },
+    {
+     "see": "Says the salty one did not get cold.",
+     "means": "It seems so.",
+     "next": "Ask, \"How could we check that with a thermometer?\""
+    },
+    {
+     "see": "Notices a hump in a cup.",
+     "means": "Ice needs more room than water.",
+     "next": "Ask, \"Why did we fill the cups only half?\""
+    }
+   ],
+   "safety": "Freeze only in an open plastic cup, half full, never in glass or in a full or closed bottle: ice can burst it. Do not drink the salt water, since so much salt is harmful. Pour it away after, and keep it from pets and small children. Nobody tastes or drinks a test: pour everything away and wipe up. Ice bits are a choking risk for a child under 3 or one who mouths things, so count them before and after."
+  }
+ },
+ "lines": {
+  "now": "Is it solid or liquid? Tap one. Then tap the check mark.",
+  "now.s": "It is colder than its melting point.",
+  "now.l": "It is warmer than its melting point.",
+  "mlt.candle": "What is that change called? Tap one. Then tap the check mark.",
+  "mlt.candle.why": "Freezing means liquid to solid, at any temperature. Wax does it at about 60 °C.",
+  "mlt.mitten": "Which one is gone first? Tap one. Then tap the check mark.",
+  "mlt.mitten.why": "The mitten has no warmth of its own. It slows the room's warmth.",
+  "mlt.mix": "What does the thermometer show, when you stir? Tap one. Then tap the check mark.",
+  "mlt.mix.why": "The warmth coming in goes into melting the ice. Only then does water warm.",
+  "mlt.weigh": "How much does the water weigh? Tap one. Then tap the check mark.",
+  "mlt.weigh.why": "Nothing went in or out. Only the state has changed.",
+  "mlt.spoon": "Why does the spoon not melt? Tap one. Then tap the check mark.",
+  "mlt.spoon.why": "Each substance has its own melting point.",
+  "mlt.bottle": "What will you see? Tap one. Then tap the check mark.",
+  "mlt.bottle.why": "Water takes up a bit more room as ice. That is why full bottles burst in the freezer.",
+  "mlt.chain": "At which temperature does water freeze? Tap one. Then tap the check mark.",
+  "mlt.chain.why": "It is the same point both ways: warmth in, it melts. Warmth out, it freezes.",
+  "mlt.pond": "Why not? Tap one. Then tap the check mark.",
+  "mlt.pond.why": "Freezing takes warmth away bit by bit. Never walk on ice without a grown-up who knows it is safe.",
+  "mlt.sugar": "Did it melt? Tap one. Then tap the check mark.",
+  "mlt.sugar.why": "Melting takes warmth. The lemonade was cold, and the sugar went into it.",
+  "mlt.wood": "What is true? Tap one. Then tap the check mark.",
+  "mlt.wood.why": "Not every solid melts. Some change into other substances first.",
+  "mlt.hand": "What happens? Tap one. Then tap the check mark.",
+  "mlt.hand.why": "The hand is warmer than the melting point. Metals differ too.",
+  "mlt.snow": "How can that be? Tap one. Then tap the check mark.",
+  "mlt.snow.why": "Above 0 °C it melts, but much warmth must go in first.",
+  "mlt.back": "What stays the same? Tap one. Then tap the check mark.",
+  "mlt.back.why": "Melting and freezing change the state, not the stuff.",
+  "mlt.two": "How would a scientist say it? Tap one. Then tap the check mark.",
+  "mlt.two.why": "There is no stuff called cold. A freezer carries warmth out.",
+  "mlt.butter": "Why is there no sharp point? Tap one. Then tap the check mark.",
+  "mlt.butter.why": "Its parts melt at different temperatures.",
+  "mlt.smith": "What has the gold done? Tap one. Then tap the check mark.",
+  "mlt.smith.why": "Gold freezes at about 1,064 °C. Freezing need not be cold.",
+  "mlt.pop": "Which way did the warmth go? Tap one. Then tap the check mark.",
+  "mlt.pop.why": "Freezing means that warmth goes out.",
+  "mlt.key": "Why? Tap one. Then tap the check mark.",
+  "mlt.key.why": "Each material has its own melting point.",
+  "mlt.box": "Why? Tap one. Then tap the check mark.",
+  "mlt.box.why": "Melting changes the shape, not how much there is.",
+  "mlt.pole": "What is mercury like there? Tap one. Then tap the check mark.",
+  "mlt.pole.why": "−60 °C is colder than −39 °C.",
+  "mlt.burst": "Why? Tap one. Then tap the check mark.",
+  "mlt.burst.why": "Never freeze a full or closed bottle.",
+  "mlt.towel": "What does the towel do? Tap one. Then tap the check mark.",
+  "mlt.towel.why": "A towel makes neither warmth nor cold.",
+  "mlt.half": "What does the thermometer show? Tap one. Then tap the check mark.",
+  "mlt.half.why": "As long as ice is left, the warmth goes into melting it.",
+  "mlt.both": "What is the difference? Tap one. Then tap the check mark.",
+  "mlt.both.why": "Ice needs only warmth. Salt needs the water."
+ }
+}

@@ -1,0 +1,961 @@
+{
+ "topic": "area-and-perimeter-relationship-3rd",
+ "understand": {
+  "free": "the way around does not tell you the space inside, and the space inside does not tell you the way around",
+  "thin": "with the same space inside, the longer and thinner rectangle has the longer way around",
+  "fat": "with the same way around, the rectangle nearest to a square holds the most",
+  "move": "when you cut a shape and put the pieces together in another way, the space inside stays; the edge can change",
+  "units": "16 steps and 16 squares are not the same amount of anything"
+ },
+ "can": {
+  "same": {
+   "claim": "recognize",
+   "does": "works out for two rectangles what is the same"
+  },
+  "most": {
+   "claim": "transfer",
+   "does": "picks the shortest or longest edge, the most or the least space"
+  },
+  "loop": {
+   "claim": "produce",
+   "does": "makes rectangles from one loop of string and compares them"
+  },
+  "partner": {
+   "claim": "produce",
+   "does": "keeps the space or the way around and changes the other"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "tests a general claim with examples"
+  }
+ },
+ "errors": {
+  "mixes-the-two": {
+   "looks": "says inside for around, or the other way round",
+   "suggests": "may have worked it out and then mixed up the names",
+   "next": "multiply for the squares inside; add the sides for the way around"
+  },
+  "does-not-work-out-both": {
+   "looks": "says neither though one is the same",
+   "suggests": "may have worked out only one of the two",
+   "next": "write both numbers for each rectangle, then compare"
+  },
+  "thinks-they-look-alike": {
+   "looks": "says that something is the same because the numbers are close",
+   "suggests": "may have guessed",
+   "next": "write both numbers for each rectangle, then compare"
+  },
+  "takes-the-thin-one": {
+   "looks": "takes the long thin one for the shortest way around",
+   "suggests": "may look at the short side only",
+   "next": "walk around it: the two long sides count too"
+  },
+  "stops-too-early": {
+   "looks": "takes the one in between",
+   "suggests": "may have found a good one and stopped",
+   "next": "try every choice before you decide"
+  },
+  "takes-the-compact-one": {
+   "looks": "takes the one nearest to a square",
+   "suggests": "may have looked for the opposite",
+   "next": "read again: what is wanted, the most or the least?"
+  },
+  "thinks-long-holds-more": {
+   "looks": "takes the long thin one for the one with the most space",
+   "suggests": "may think that long means large",
+   "next": "count the squares: one row only"
+  },
+  "does-not-check-the-number": {
+   "looks": "takes a rectangle that does not have the given number of tiles or steps",
+   "suggests": "may look at the shape only and not check the number in the question",
+   "next": "work out the tiles or the steps of this rectangle and compare with the question"
+  }
+ },
+ "lines": {
+  "pair": "Two rectangles. What is the same?",
+  "pair.inside": "multiply the sides: the same number of squares; add the sides: not the same way around",
+  "pair.around": "add the sides: the same way around; multiply them: not the same number of squares",
+  "pair.none": "work out both: neither the squares inside nor the way around are the same",
+  "best.short": "Lay a full rectangle with exactly these tiles. Which one has the shortest way around?",
+  "best.short.why": "check the number of tiles first; then: the nearer to a square, the shorter the way around",
+  "best.long": "Lay a full rectangle with exactly these tiles. Which one has the longest way around?",
+  "best.long.why": "check the number of tiles first; then: the longer and thinner, the more tile sides lie on the edge",
+  "best.most": "Which rectangle with this way around has the most space inside?",
+  "best.most.why": "check the way around first; then: the nearer to a square, the more squares fit inside the same edge",
+  "best.least": "Which rectangle with this way around has the least space inside?",
+  "best.least.why": "check the way around first; then: the long sides use up the edge, so only one thin row of squares fits"
+ },
+ "tasks": [
+  {
+   "id": "what-is-the-same",
+   "can": "same",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "pair",
+    "groups": {
+     "inside": "the space inside",
+     "around": "the way around",
+     "none": "neither of them"
+    },
+    "items": [
+     {
+      "g": "inside",
+      "t": "8 by 9 and 6 by 12",
+      "e": {
+       "around": "mixes-the-two",
+       "none": "does-not-work-out-both"
+      }
+     },
+     {
+      "g": "inside",
+      "t": "4 by 9 and 3 by 12",
+      "e": {
+       "around": "mixes-the-two",
+       "none": "does-not-work-out-both"
+      }
+     },
+     {
+      "g": "inside",
+      "t": "2 by 6 and 3 by 4",
+      "e": {
+       "around": "mixes-the-two",
+       "none": "does-not-work-out-both"
+      }
+     },
+     {
+      "g": "inside",
+      "t": "3 by 4 and 2 by 6",
+      "e": {
+       "around": "mixes-the-two",
+       "none": "does-not-work-out-both"
+      }
+     },
+     {
+      "g": "inside",
+      "t": "3 by 12 and 4 by 9",
+      "e": {
+       "around": "mixes-the-two",
+       "none": "does-not-work-out-both"
+      }
+     },
+     {
+      "g": "inside",
+      "t": "6 by 12 and 8 by 9",
+      "e": {
+       "around": "mixes-the-two",
+       "none": "does-not-work-out-both"
+      }
+     },
+     {
+      "g": "inside",
+      "t": "4 by 10 and 5 by 8",
+      "e": {
+       "around": "mixes-the-two",
+       "none": "does-not-work-out-both"
+      }
+     },
+     {
+      "g": "inside",
+      "t": "1 by 10 and 2 by 5",
+      "e": {
+       "around": "mixes-the-two",
+       "none": "does-not-work-out-both"
+      }
+     },
+     {
+      "g": "inside",
+      "t": "3 by 4 and 1 by 12",
+      "e": {
+       "around": "mixes-the-two",
+       "none": "does-not-work-out-both"
+      }
+     },
+     {
+      "g": "inside",
+      "t": "4 by 5 and 2 by 10",
+      "e": {
+       "around": "mixes-the-two",
+       "none": "does-not-work-out-both"
+      }
+     },
+     {
+      "g": "inside",
+      "t": "3 by 6 and 2 by 9",
+      "e": {
+       "around": "mixes-the-two",
+       "none": "does-not-work-out-both"
+      }
+     },
+     {
+      "g": "inside",
+      "t": "3 by 8 and 4 by 6",
+      "e": {
+       "around": "mixes-the-two",
+       "none": "does-not-work-out-both"
+      }
+     },
+     {
+      "g": "inside",
+      "t": "2 by 3 and 1 by 6",
+      "e": {
+       "around": "mixes-the-two",
+       "none": "does-not-work-out-both"
+      }
+     },
+     {
+      "g": "around",
+      "t": "5 by 8 and 3 by 10",
+      "e": {
+       "inside": "mixes-the-two",
+       "none": "does-not-work-out-both"
+      }
+     },
+     {
+      "g": "around",
+      "t": "3 by 4 and 1 by 6",
+      "e": {
+       "inside": "mixes-the-two",
+       "none": "does-not-work-out-both"
+      }
+     },
+     {
+      "g": "around",
+      "t": "3 by 7 and 4 by 6",
+      "e": {
+       "inside": "mixes-the-two",
+       "none": "does-not-work-out-both"
+      }
+     },
+     {
+      "g": "around",
+      "t": "7 by 11 and 6 by 12",
+      "e": {
+       "inside": "mixes-the-two",
+       "none": "does-not-work-out-both"
+      }
+     },
+     {
+      "g": "around",
+      "t": "7 by 10 and 6 by 11",
+      "e": {
+       "inside": "mixes-the-two",
+       "none": "does-not-work-out-both"
+      }
+     },
+     {
+      "g": "around",
+      "t": "7 by 8 and 3 by 12",
+      "e": {
+       "inside": "mixes-the-two",
+       "none": "does-not-work-out-both"
+      }
+     },
+     {
+      "g": "around",
+      "t": "4 by 8 and 1 by 11",
+      "e": {
+       "inside": "mixes-the-two",
+       "none": "does-not-work-out-both"
+      }
+     },
+     {
+      "g": "around",
+      "t": "6 by 9 and 7 by 8",
+      "e": {
+       "inside": "mixes-the-two",
+       "none": "does-not-work-out-both"
+      }
+     },
+     {
+      "g": "around",
+      "t": "4 by 12 and 6 by 10",
+      "e": {
+       "inside": "mixes-the-two",
+       "none": "does-not-work-out-both"
+      }
+     },
+     {
+      "g": "around",
+      "t": "5 by 6 and 2 by 9",
+      "e": {
+       "inside": "mixes-the-two",
+       "none": "does-not-work-out-both"
+      }
+     },
+     {
+      "g": "around",
+      "t": "6 by 8 and 3 by 11",
+      "e": {
+       "inside": "mixes-the-two",
+       "none": "does-not-work-out-both"
+      }
+     },
+     {
+      "g": "around",
+      "t": "5 by 6 and 3 by 8",
+      "e": {
+       "inside": "mixes-the-two",
+       "none": "does-not-work-out-both"
+      }
+     },
+     {
+      "g": "around",
+      "t": "4 by 6 and 2 by 8",
+      "e": {
+       "inside": "mixes-the-two",
+       "none": "does-not-work-out-both"
+      }
+     },
+     {
+      "g": "none",
+      "t": "4 by 12 and 2 by 12",
+      "e": {
+       "inside": "thinks-they-look-alike",
+       "around": "thinks-they-look-alike"
+      }
+     },
+     {
+      "g": "none",
+      "t": "4 by 9 and 4 by 11",
+      "e": {
+       "inside": "thinks-they-look-alike",
+       "around": "thinks-they-look-alike"
+      }
+     },
+     {
+      "g": "none",
+      "t": "1 by 4 and 1 by 6",
+      "e": {
+       "inside": "thinks-they-look-alike",
+       "around": "thinks-they-look-alike"
+      }
+     },
+     {
+      "g": "none",
+      "t": "1 by 10 and 3 by 6",
+      "e": {
+       "inside": "thinks-they-look-alike",
+       "around": "thinks-they-look-alike"
+      }
+     },
+     {
+      "g": "none",
+      "t": "2 by 12 and 6 by 9",
+      "e": {
+       "inside": "thinks-they-look-alike",
+       "around": "thinks-they-look-alike"
+      }
+     },
+     {
+      "g": "none",
+      "t": "6 by 7 and 7 by 8",
+      "e": {
+       "inside": "thinks-they-look-alike",
+       "around": "thinks-they-look-alike"
+      }
+     },
+     {
+      "g": "none",
+      "t": "8 by 10 and 6 by 11",
+      "e": {
+       "inside": "thinks-they-look-alike",
+       "around": "thinks-they-look-alike"
+      }
+     },
+     {
+      "g": "none",
+      "t": "3 by 11 and 6 by 10",
+      "e": {
+       "inside": "thinks-they-look-alike",
+       "around": "thinks-they-look-alike"
+      }
+     },
+     {
+      "g": "none",
+      "t": "5 by 7 and 6 by 7",
+      "e": {
+       "inside": "thinks-they-look-alike",
+       "around": "thinks-they-look-alike"
+      }
+     },
+     {
+      "g": "none",
+      "t": "4 by 10 and 4 by 12",
+      "e": {
+       "inside": "thinks-they-look-alike",
+       "around": "thinks-they-look-alike"
+      }
+     },
+     {
+      "g": "none",
+      "t": "5 by 10 and 7 by 10",
+      "e": {
+       "inside": "thinks-they-look-alike",
+       "around": "thinks-they-look-alike"
+      }
+     },
+     {
+      "g": "none",
+      "t": "2 by 6 and 2 by 3",
+      "e": {
+       "inside": "thinks-they-look-alike",
+       "around": "thinks-they-look-alike"
+      }
+     },
+     {
+      "g": "none",
+      "t": "3 by 9 and 3 by 10",
+      "e": {
+       "inside": "thinks-they-look-alike",
+       "around": "thinks-they-look-alike"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "shortest-longest-most-least",
+   "can": "most",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "best",
+    "items": [
+     {
+      "id": "short",
+      "show": "12 square tiles.",
+      "a": "3 by 4",
+      "no": {
+       "1 by 12": "takes-the-thin-one",
+       "3 by 3": "does-not-check-the-number"
+      }
+     },
+     {
+      "id": "long",
+      "show": "12 square tiles.",
+      "a": "1 by 12",
+      "no": {
+       "3 by 4": "takes-the-compact-one",
+       "2 by 6": "stops-too-early"
+      }
+     },
+     {
+      "id": "short",
+      "show": "16 square tiles.",
+      "a": "4 by 4",
+      "no": {
+       "1 by 16": "takes-the-thin-one",
+       "2 by 8": "stops-too-early"
+      }
+     },
+     {
+      "id": "long",
+      "show": "16 square tiles.",
+      "a": "1 by 16",
+      "no": {
+       "4 by 4": "takes-the-compact-one",
+       "1 by 18": "does-not-check-the-number"
+      }
+     },
+     {
+      "id": "short",
+      "show": "18 square tiles.",
+      "a": "3 by 6",
+      "no": {
+       "1 by 18": "takes-the-thin-one",
+       "2 by 9": "stops-too-early"
+      }
+     },
+     {
+      "id": "long",
+      "show": "18 square tiles.",
+      "a": "1 by 18",
+      "no": {
+       "3 by 6": "takes-the-compact-one",
+       "2 by 9": "stops-too-early"
+      }
+     },
+     {
+      "id": "short",
+      "show": "20 square tiles.",
+      "a": "4 by 5",
+      "no": {
+       "1 by 20": "takes-the-thin-one",
+       "4 by 4": "does-not-check-the-number"
+      }
+     },
+     {
+      "id": "long",
+      "show": "20 square tiles.",
+      "a": "1 by 20",
+      "no": {
+       "4 by 5": "takes-the-compact-one",
+       "2 by 10": "stops-too-early"
+      }
+     },
+     {
+      "id": "short",
+      "show": "24 square tiles.",
+      "a": "4 by 6",
+      "no": {
+       "1 by 24": "takes-the-thin-one",
+       "2 by 12": "stops-too-early"
+      }
+     },
+     {
+      "id": "long",
+      "show": "24 square tiles.",
+      "a": "1 by 24",
+      "no": {
+       "4 by 6": "takes-the-compact-one",
+       "1 by 26": "does-not-check-the-number"
+      }
+     },
+     {
+      "id": "short",
+      "show": "28 square tiles.",
+      "a": "4 by 7",
+      "no": {
+       "1 by 28": "takes-the-thin-one",
+       "2 by 14": "stops-too-early"
+      }
+     },
+     {
+      "id": "short",
+      "show": "30 square tiles.",
+      "a": "5 by 6",
+      "no": {
+       "1 by 30": "takes-the-thin-one",
+       "5 by 5": "does-not-check-the-number"
+      }
+     },
+     {
+      "id": "long",
+      "show": "30 square tiles.",
+      "a": "1 by 30",
+      "no": {
+       "5 by 6": "takes-the-compact-one",
+       "2 by 15": "stops-too-early"
+      }
+     },
+     {
+      "id": "short",
+      "show": "36 square tiles.",
+      "a": "6 by 6",
+      "no": {
+       "1 by 36": "takes-the-thin-one",
+       "3 by 12": "stops-too-early"
+      }
+     },
+     {
+      "id": "long",
+      "show": "36 square tiles.",
+      "a": "1 by 36",
+      "no": {
+       "6 by 6": "takes-the-compact-one",
+       "1 by 38": "does-not-check-the-number"
+      }
+     },
+     {
+      "id": "short",
+      "show": "40 square tiles.",
+      "a": "5 by 8",
+      "no": {
+       "1 by 40": "takes-the-thin-one",
+       "2 by 20": "stops-too-early"
+      }
+     },
+     {
+      "id": "long",
+      "show": "40 square tiles.",
+      "a": "1 by 40",
+      "no": {
+       "5 by 8": "takes-the-compact-one",
+       "2 by 20": "stops-too-early"
+      }
+     },
+     {
+      "id": "short",
+      "show": "42 square tiles.",
+      "a": "6 by 7",
+      "no": {
+       "1 by 42": "takes-the-thin-one",
+       "6 by 6": "does-not-check-the-number"
+      }
+     },
+     {
+      "id": "long",
+      "show": "42 square tiles.",
+      "a": "1 by 42",
+      "no": {
+       "6 by 7": "takes-the-compact-one",
+       "2 by 21": "stops-too-early"
+      }
+     },
+     {
+      "id": "short",
+      "show": "48 square tiles.",
+      "a": "6 by 8",
+      "no": {
+       "1 by 48": "takes-the-thin-one",
+       "3 by 16": "stops-too-early"
+      }
+     },
+     {
+      "id": "long",
+      "show": "48 square tiles.",
+      "a": "1 by 48",
+      "no": {
+       "6 by 8": "takes-the-compact-one",
+       "3 by 16": "stops-too-early"
+      }
+     },
+     {
+      "id": "most",
+      "show": "12 steps all the way around.",
+      "a": "3 by 3",
+      "no": {
+       "1 by 5": "thinks-long-holds-more",
+       "2 by 4": "stops-too-early"
+      }
+     },
+     {
+      "id": "least",
+      "show": "12 steps all the way around.",
+      "a": "1 by 5",
+      "no": {
+       "3 by 3": "takes-the-compact-one",
+       "2 by 4": "stops-too-early"
+      }
+     },
+     {
+      "id": "most",
+      "show": "14 steps all the way around.",
+      "a": "3 by 4",
+      "no": {
+       "1 by 6": "thinks-long-holds-more",
+       "4 by 4": "does-not-check-the-number"
+      }
+     },
+     {
+      "id": "least",
+      "show": "14 steps all the way around.",
+      "a": "1 by 6",
+      "no": {
+       "3 by 4": "takes-the-compact-one",
+       "2 by 5": "stops-too-early"
+      }
+     },
+     {
+      "id": "most",
+      "show": "16 steps all the way around.",
+      "a": "4 by 4",
+      "no": {
+       "1 by 7": "thinks-long-holds-more",
+       "2 by 6": "stops-too-early"
+      }
+     },
+     {
+      "id": "least",
+      "show": "16 steps all the way around.",
+      "a": "1 by 7",
+      "no": {
+       "4 by 4": "takes-the-compact-one",
+       "1 by 6": "does-not-check-the-number"
+      }
+     },
+     {
+      "id": "most",
+      "show": "18 steps all the way around.",
+      "a": "4 by 5",
+      "no": {
+       "1 by 8": "thinks-long-holds-more",
+       "5 by 5": "does-not-check-the-number"
+      }
+     },
+     {
+      "id": "least",
+      "show": "18 steps all the way around.",
+      "a": "1 by 8",
+      "no": {
+       "4 by 5": "takes-the-compact-one",
+       "2 by 7": "stops-too-early"
+      }
+     },
+     {
+      "id": "most",
+      "show": "20 steps all the way around.",
+      "a": "5 by 5",
+      "no": {
+       "1 by 9": "thinks-long-holds-more",
+       "2 by 8": "stops-too-early"
+      }
+     },
+     {
+      "id": "least",
+      "show": "20 steps all the way around.",
+      "a": "1 by 9",
+      "no": {
+       "5 by 5": "takes-the-compact-one",
+       "1 by 8": "does-not-check-the-number"
+      }
+     },
+     {
+      "id": "most",
+      "show": "22 steps all the way around.",
+      "a": "5 by 6",
+      "no": {
+       "1 by 10": "thinks-long-holds-more",
+       "6 by 6": "does-not-check-the-number"
+      }
+     },
+     {
+      "id": "least",
+      "show": "22 steps all the way around.",
+      "a": "1 by 10",
+      "no": {
+       "5 by 6": "takes-the-compact-one",
+       "2 by 9": "stops-too-early"
+      }
+     },
+     {
+      "id": "most",
+      "show": "24 steps all the way around.",
+      "a": "6 by 6",
+      "no": {
+       "1 by 11": "thinks-long-holds-more",
+       "2 by 10": "stops-too-early"
+      }
+     },
+     {
+      "id": "least",
+      "show": "24 steps all the way around.",
+      "a": "1 by 11",
+      "no": {
+       "6 by 6": "takes-the-compact-one",
+       "1 by 9": "does-not-check-the-number"
+      }
+     },
+     {
+      "id": "most",
+      "show": "26 steps all the way around.",
+      "a": "6 by 7",
+      "no": {
+       "1 by 12": "thinks-long-holds-more",
+       "7 by 7": "does-not-check-the-number"
+      }
+     },
+     {
+      "id": "least",
+      "show": "26 steps all the way around.",
+      "a": "1 by 12",
+      "no": {
+       "6 by 7": "takes-the-compact-one",
+       "2 by 11": "stops-too-early"
+      }
+     },
+     {
+      "id": "most",
+      "show": "28 steps all the way around.",
+      "a": "7 by 7",
+      "no": {
+       "1 by 13": "thinks-long-holds-more",
+       "2 by 12": "stops-too-early"
+      }
+     },
+     {
+      "id": "least",
+      "show": "28 steps all the way around.",
+      "a": "1 by 13",
+      "no": {
+       "7 by 7": "takes-the-compact-one",
+       "2 by 12": "stops-too-early"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-loop-many-rectangles",
+   "can": "loop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "40 cm",
+      "r": "18 by 2, 15 by 5, 10 by 10",
+      "a": "36, 75 and 100"
+     },
+     {
+      "l": "48 cm",
+      "r": "22 by 2, 18 by 6, 12 by 12",
+      "a": "44, 108 and 144"
+     },
+     {
+      "l": "32 cm",
+      "r": "14 by 2, 12 by 4, 8 by 8",
+      "a": "28, 48 and 64"
+     }
+    ]
+   },
+   "materials": "a string tied to a loop, {l} once around | paper with a grid of centimeters, or plain paper and a ruler | a pencil",
+   "setup": "lay the loop flat on the paper | your child puts two fingers of each hand inside the loop, one finger for each corner, and pulls it into a rectangle; you mark the corners with the pencil",
+   "ask": "ask: make it very thin, then a little fatter, then a square; what changes? what cannot change? | each time: mark the corners, measure, and work out the space inside | for example {r}; space inside in square cm, in the same order: {a} | ask: which one would you choose for a rabbit? why?",
+   "watch": [
+    {
+     "see": "says that the string stays the same but the space grows",
+     "means": "sees that the edge does not fix the space",
+     "next": "ask: could you make the space almost nothing?"
+    },
+    {
+     "see": "thinks the space must stay, because it is the same string",
+     "means": "the most common idea here",
+     "next": "fill the thin one and the square with small squares and compare"
+    },
+    {
+     "see": "corners are not square",
+     "means": "then side times side gives too much",
+     "next": "use the corner of a sheet of paper to check"
+    }
+   ],
+   "safety": "string never around a neck; put it away after"
+  },
+  {
+   "id": "keep-one-change-the-other",
+   "can": "partner",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "6 by 4",
+      "A": "24",
+      "P": "20",
+      "x": "8 by 3 (22), 12 by 2 (28), 24 by 1 (50)",
+      "y": "9 by 1 (9), 8 by 2 (16), 7 by 3 (21), 5 by 5 (25)"
+     },
+     {
+      "a": "6 by 3",
+      "A": "18",
+      "P": "18",
+      "x": "9 by 2 (22), 18 by 1 (38)",
+      "y": "8 by 1 (8), 7 by 2 (14), 5 by 4 (20)"
+     },
+     {
+      "a": "10 by 2",
+      "A": "20",
+      "P": "24",
+      "x": "20 by 1 (42), 5 by 4 (18)",
+      "y": "11 by 1 (11), 9 by 3 (27), 8 by 4 (32), 7 by 5 (35), 6 by 6 (36)"
+     },
+     {
+      "a": "5 by 4",
+      "A": "20",
+      "P": "18",
+      "x": "10 by 2 (24), 20 by 1 (42)",
+      "y": "8 by 1 (8), 7 by 2 (14), 6 by 3 (18)"
+     }
+    ]
+   },
+   "materials": "squared paper | pencil",
+   "setup": "draw a rectangle on the lines, {a} squares; child finds both numbers: {A} squares inside, {P} steps around",
+   "ask": "say: draw another rectangle with just as many squares inside, but with another way around | then: draw one with the same way around, but with another number of squares inside | same space, the way around in brackets: {x} | same way around, the squares inside in brackets: {y} | ask: which was harder to find? what did you do to the sides each time?",
+   "watch": [
+    {
+     "see": "makes one side longer and the other shorter by the same",
+     "means": "has found how the way around stays",
+     "next": "ask: what happens to the squares inside each time you do that?"
+    },
+    {
+     "see": "makes one side longer and keeps the other",
+     "means": "then both numbers grow",
+     "next": "ask: which number did you want to keep?"
+    },
+    {
+     "see": "draws the same rectangle turned",
+     "means": "then nothing has changed",
+     "next": "ask: which of the two numbers is new?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "always-sometimes-never",
+   "can": "claim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "If the way around gets longer, the space inside gets larger too.",
+      "a": "sometimes: from 2 by 3 to 4 by 5 both grow; from 4 by 4 to 1 by 9 the way around grows from 16 to 20 and the space shrinks from 16 to 9"
+     },
+     {
+      "s": "Two different rectangles can have the same space inside and also the same way around.",
+      "a": "never: with the same way around, the one nearer to a square has more space"
+     },
+     {
+      "s": "If both sides get longer, both the space inside and the way around grow.",
+      "a": "always, for rectangles"
+     },
+     {
+      "s": "A 4 by 4 square has the same space inside as way around.",
+      "a": "never: both have the number 16, but one is squares, the other steps"
+     }
+    ]
+   },
+   "materials": "squared paper | pencil",
+   "setup": "read this out: {s}",
+   "ask": "ask: is that always so, sometimes, or never? find one rectangle that fits and look for one that does not | answer: {a} | ask: how many examples do you need to show that \"always\" is wrong?",
+   "watch": [
+    {
+     "see": "looks for an example against it",
+     "means": "tests a claim as one should",
+     "next": "ask: when can you be sure that there is none?"
+    },
+    {
+     "see": "is sure after one example that fits",
+     "means": "very common",
+     "next": "ask: can you find one where it goes wrong?"
+    },
+    {
+     "see": "finds the numbers but not the word",
+     "means": "the word is the harder part",
+     "next": "say: one that fits and one that does not: that is \"sometimes\""
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "building all rectangles from 12 tiles": "area-by-unit-squares-3rd",
+  "choosing in stories": "area-and-perimeter-problems",
+  "cutting a rectangle and sliding the pieces": "area-of-rectangles"
+ },
+ "sources": [
+  "https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=57309&section=3",
+  "https://teachers.yale.edu/curriculum/units/2019/5/12/5"
+ ]
+}

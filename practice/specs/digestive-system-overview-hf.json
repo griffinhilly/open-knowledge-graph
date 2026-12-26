@@ -1,0 +1,639 @@
+{
+ "topic": "digestive-system-overview-hf",
+ "understand": {
+  "jobs": "three jobs: break food into smaller and smaller bits, move it along, take the useful part into the blood",
+  "tube": "one long tube from mouth to anus; the stomach is only one stop",
+  "small": "the small intestine is narrow and very long, about 20 feet in a grown-up; tiny folds give it a huge inner surface, so that much can pass into the blood",
+  "helpers": "liver, gallbladder and pancreas send juices into the small intestine; food does not pass through them",
+  "time": "the whole trip often takes a day or more; it differs from person to person"
+ },
+ "can": {
+  "jobs": {
+   "claim": "recognize",
+   "does": "sorts what the body does by its job"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains what each part adds by thinking it away"
+  },
+  "long": {
+   "claim": "explain",
+   "does": "compares lengths and says why it has to be long"
+  },
+  "tiny": {
+   "claim": "produce",
+   "does": "shows why food must be tiny before it can pass the wall of the gut"
+  },
+  "time": {
+   "claim": "transfer",
+   "does": "follows a meal through time and through the parts"
+  }
+ },
+ "errors": {
+  "stomach-does-all": {
+   "looks": "gives the stomach every job",
+   "suggests": "the stomach is the part one feels",
+   "next": "ask: what is left to do after the stomach? where does the blood come in?"
+  },
+  "food-goes-through-helpers": {
+   "looks": "sends food through the liver or the pancreas",
+   "suggests": "pictures show them close to the tube",
+   "next": "trace the tube with a finger: does it go through the liver?"
+  },
+  "just-falls-down": {
+   "looks": "thinks food simply drops",
+   "suggests": "one eats sitting up",
+   "next": "ask: how do cows swallow with their heads down in the grass?"
+  },
+  "mixes-the-jobs": {
+   "looks": "mixes up breaking, moving and taking in",
+   "suggests": "the three go on at once",
+   "next": "ask: is it smaller now, farther along, or in the blood?"
+  },
+  "size-by-name": {
+   "looks": "goes by the word small",
+   "suggests": "the name is misleading",
+   "next": "ask: small in width or in length?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be a guess, or the groups are new",
+   "next": "read the reason together, then ask for one more thing that belongs there"
+  }
+ },
+ "lines": {
+  "digjob": "which job is being done here?",
+  "digjob.break": "food must become tiny before the blood can take it up",
+  "digjob.move": "muscles push the food from one part to the next",
+  "digjob.in": "tiny bits and water pass through the wall of the gut into the blood",
+  "dig.flat": "what would change most?",
+  "dig.flat.why": "the tiny folds give a huge surface: about half a badminton court for the whole gut of a grown-up",
+  "dig.liver": "what is wrong with it?",
+  "dig.liver.why": "the liver sends bile into the small intestine and works on what the blood brings from the gut",
+  "dig.lunch": "where is most of the lunch?",
+  "dig.lunch.why": "the stomach lets the food out bit by bit over some hours",
+  "dig.name": "which one is called the small intestine?",
+  "dig.name.why": "small means narrow here, not short",
+  "dig.gall": "how can that be?",
+  "dig.gall.why": "the gallbladder only stores bile; without it bile runs straight into the gut",
+  "dig.water": "what has happened?",
+  "dig.water.why": "the large intestine takes water into the body; when it goes through too fast, poop stays runny",
+  "dig.blood": "what does it look like now?",
+  "dig.blood.why": "only tiny building blocks can pass the wall of the gut",
+  "dig.cow": "what moves the food?",
+  "dig.cow.why": "the same waves of muscle work in people",
+  "dig.fiber": "what is it good for?",
+  "dig.fiber.why": "it holds water, keeps things soft and feeds helpful bacteria",
+  "dig.juice": "how does it help?",
+  "dig.juice.why": "its juices cut up starch, protein and fat",
+  "dig.time": "is somebody ill?",
+  "dig.time.why": "the trip differs from person to person; the skin of corn is fiber and passes through"
+ },
+ "tasks": [
+  {
+   "id": "three-jobs",
+   "can": "jobs",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "digjob",
+    "groups": {
+     "break": "breaking food into smaller bits",
+     "move": "moving it along",
+     "in": "taking the useful part into the body"
+    },
+    "items": [
+     {
+      "t": "Back teeth grind a carrot.",
+      "g": "break",
+      "e": {
+       "move": "mixes-the-jobs",
+       "in": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "Saliva starts to work on the starch in bread.",
+      "g": "break",
+      "e": {
+       "move": "mixes-the-jobs",
+       "in": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "Acid in the stomach softens a piece of meat.",
+      "g": "break",
+      "e": {
+       "move": "mixes-the-jobs",
+       "in": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "Stomach muscles knead lunch into a thick soup.",
+      "g": "break",
+      "e": {
+       "move": "mixes-the-jobs",
+       "in": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "Bile splits fat into tiny drops.",
+      "g": "break",
+      "e": {
+       "move": "mixes-the-jobs",
+       "in": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "Juice from the pancreas cuts up proteins.",
+      "g": "break",
+      "e": {
+       "move": "mixes-the-jobs",
+       "in": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "Front teeth bite off a piece of apple.",
+      "g": "break",
+      "e": {
+       "move": "mixes-the-jobs",
+       "in": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "The tongue mashes a banana against the roof of the mouth.",
+      "g": "break",
+      "e": {
+       "move": "mixes-the-jobs",
+       "in": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "Helpful bacteria work on tough fiber.",
+      "g": "break",
+      "e": {
+       "move": "mixes-the-jobs",
+       "in": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "Juices in the gut cut starch down to sugar.",
+      "g": "break",
+      "e": {
+       "move": "mixes-the-jobs",
+       "in": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "Stomach juice starts to take egg white apart.",
+      "g": "break",
+      "e": {
+       "move": "mixes-the-jobs",
+       "in": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "The tongue sends a mashed bite to the back of the mouth.",
+      "g": "move",
+      "e": {
+       "break": "mixes-the-jobs",
+       "in": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "Rings of muscle squeeze behind a bite.",
+      "g": "move",
+      "e": {
+       "break": "mixes-the-jobs",
+       "in": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "A wave runs down the food pipe.",
+      "g": "move",
+      "e": {
+       "break": "mixes-the-jobs",
+       "in": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "The stomach lets out a little soup at a time.",
+      "g": "move",
+      "e": {
+       "break": "mixes-the-jobs",
+       "in": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "The gut squeezes the soup from one bend to the next.",
+      "g": "move",
+      "e": {
+       "break": "mixes-the-jobs",
+       "in": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "The throat swallows a sip.",
+      "g": "move",
+      "e": {
+       "break": "mixes-the-jobs",
+       "in": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "A ring of muscle opens at the end of the stomach.",
+      "g": "move",
+      "e": {
+       "break": "mixes-the-jobs",
+       "in": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "Leftovers are pushed on through the large intestine.",
+      "g": "move",
+      "e": {
+       "break": "mixes-the-jobs",
+       "in": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "The last part presses waste out as poop.",
+      "g": "move",
+      "e": {
+       "break": "mixes-the-jobs",
+       "in": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "Your belly rumbles as muscles push air and juice.",
+      "g": "move",
+      "e": {
+       "break": "mixes-the-jobs",
+       "in": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "The end of the food pipe opens and lets a bite pass.",
+      "g": "move",
+      "e": {
+       "break": "mixes-the-jobs",
+       "in": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "Sugar from an orange passes into the blood.",
+      "g": "in",
+      "e": {
+       "break": "mixes-the-jobs",
+       "move": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "The large intestine takes back water.",
+      "g": "in",
+      "e": {
+       "break": "mixes-the-jobs",
+       "move": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "Iron from beans goes through the gut wall.",
+      "g": "in",
+      "e": {
+       "break": "mixes-the-jobs",
+       "move": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "Tiny folds pick up vitamins.",
+      "g": "in",
+      "e": {
+       "break": "mixes-the-jobs",
+       "move": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "Calcium from yogurt gets into the blood.",
+      "g": "in",
+      "e": {
+       "break": "mixes-the-jobs",
+       "move": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "The building blocks of protein leave the gut for the blood.",
+      "g": "in",
+      "e": {
+       "break": "mixes-the-jobs",
+       "move": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "The small intestine soaks up most of the water you drank.",
+      "g": "in",
+      "e": {
+       "break": "mixes-the-jobs",
+       "move": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "Fat bits get through the wall of the small intestine.",
+      "g": "in",
+      "e": {
+       "break": "mixes-the-jobs",
+       "move": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "Blood near the gut carries off fresh sugar.",
+      "g": "in",
+      "e": {
+       "break": "mixes-the-jobs",
+       "move": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "Minerals pass through the thin wall of a fold.",
+      "g": "in",
+      "e": {
+       "break": "mixes-the-jobs",
+       "move": "mixes-the-jobs"
+      }
+     },
+     {
+      "t": "Vitamin C from a pepper enters the blood.",
+      "g": "in",
+      "e": {
+       "break": "mixes-the-jobs",
+       "move": "mixes-the-jobs"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "what-if-and-why",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "dig",
+    "items": [
+     {
+      "id": "flat",
+      "show": "Think of a small intestine as smooth inside as a garden hose.",
+      "a": "Less would get into the blood",
+      "no": {
+       "Food would fall right through": "just-falls-down",
+       "The stomach would take over the job": "stomach-does-all"
+      }
+     },
+     {
+      "id": "liver",
+      "show": "A drawing shows food going into the liver and out again.",
+      "a": "Food never goes through the liver",
+      "no": {
+       "The liver has to be inside the stomach": "food-goes-through-helpers",
+       "Food goes only through the gallbladder": "food-goes-through-helpers"
+      }
+     },
+     {
+      "id": "lunch",
+      "show": "It is one hour after lunch.",
+      "a": "Still in the stomach",
+      "no": {
+       "Already in the toilet": "just-falls-down",
+       "All of it in the blood": "mixes-the-jobs"
+      }
+     },
+     {
+      "id": "name",
+      "show": "One gut is 20 feet long and 1 inch wide. The other is 5 feet long and 3 inches wide.",
+      "a": "The long, narrow one",
+      "no": {
+       "The short, wide one": "size-by-name",
+       "Whichever has less food in it": "size-by-name"
+      }
+     },
+     {
+      "id": "gall",
+      "show": "Some people have no gallbladder any more. They can still digest fat.",
+      "a": "The liver still makes bile",
+      "no": {
+       "The stomach makes bile instead": "stomach-does-all",
+       "Fat needs no bile at all": "food-goes-through-helpers"
+      }
+     },
+     {
+      "id": "water",
+      "show": "Food soup is thin when it enters the large intestine. What comes out is firm.",
+      "a": "Water was taken back",
+      "no": {
+       "It was baked dry by acid": "mixes-the-jobs",
+       "The stomach pressed it into shape": "stomach-does-all"
+      }
+     },
+     {
+      "id": "blood",
+      "show": "A bite of bread has reached the blood and is on its way to a leg muscle.",
+      "a": "Bits of sugar far too small to see",
+      "no": {
+       "Soft crumbs of bread": "mixes-the-jobs",
+       "A thick soup of bread and acid": "stomach-does-all"
+      }
+     },
+     {
+      "id": "cow",
+      "show": "A cow swallows with its head down in the grass. The grass goes up its neck.",
+      "a": "Muscles in the food pipe",
+      "no": {
+       "Its own weight": "just-falls-down",
+       "Air that it breathes in": "just-falls-down"
+      }
+     },
+     {
+      "id": "fiber",
+      "show": "Fiber from beans and apples is hardly used up in the small intestine.",
+      "a": "It helps leftovers move along",
+      "no": {
+       "It turns into bone": "mixes-the-jobs",
+       "Nothing, it harms the gut": "mixes-the-jobs"
+      }
+     },
+     {
+      "id": "juice",
+      "show": "The pancreas is not a part of the tube.",
+      "a": "It sends juices into the small intestine",
+      "no": {
+       "It chews what the teeth have missed": "food-goes-through-helpers",
+       "It holds food until you are hungry": "food-goes-through-helpers"
+      }
+     },
+     {
+      "id": "time",
+      "show": "Two people eat the same corn. It shows up in the toilet after one day for one, after three days for the other.",
+      "a": "No, both can be normal",
+      "no": {
+       "Yes, it must take just one day": "just-falls-down",
+       "Yes, corn must never show up": "stomach-does-all"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "string-gut",
+   "can": "long",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "part": "food pipe 10 inches, small intestine 20 feet, large intestine 5 feet",
+      "q": "how can 20 feet fit in a belly?",
+      "a": "it lies in many loops, as your string does in your hand"
+     },
+     {
+      "part": "large intestine 5 feet, small intestine 20 feet",
+      "q": "how many large ones fit along the small one?",
+      "a": "four"
+     },
+     {
+      "part": "small intestine 20 feet, and a door, a little under 7 feet high",
+      "q": "how many doors would lie end to end along it?",
+      "a": "about three"
+     }
+    ]
+   },
+   "materials": "string or yarn | scissors for you | a tape measure | tape and paper tags",
+   "setup": "say: these are lengths in a grown-up: {part} | you cut the string where your child has measured",
+   "ask": "ask before: guess where the end will be in this room | measure, lay out and tag each part | ask: {q} | answer: {a} | ask: why is it good that the way is so long? | answer: food stays longer, and more of it can pass into the blood | wind the long string up until it fits on a plate",
+   "watch": [
+    {
+     "see": "thinks the small one is the short one",
+     "means": "goes by the name",
+     "next": "ask: which string is thinner in the body? that is what the name means"
+    },
+    {
+     "see": "says: more time to take things in",
+     "means": "has the main idea",
+     "next": "ask: what else gives more room? the tiny folds"
+    }
+   ],
+   "safety": "string never around a neck; roll it up at once after | keep the walkway free: a string on the floor trips people | away from small children and pets"
+  },
+  {
+   "id": "through-the-wall",
+   "can": "tiny",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "food": "a slice of bread",
+      "q": "who does the tearing in the body?",
+      "a": "the teeth, the stomach, and the juices in the stomach and the small intestine"
+     },
+     {
+      "food": "a piece of cheese",
+      "q": "where do the tiny bits go once they are through the wall?",
+      "a": "into the blood, which carries them to all parts of the body"
+     },
+     {
+      "food": "an apple with its skin",
+      "q": "much of the skin is fiber and stays too big. where does it go?",
+      "a": "on into the large intestine, and in the end out as poop"
+     }
+    ]
+   },
+   "materials": "two sheets of paper | a pencil | a hole punch for you",
+   "setup": "you punch a few holes in one sheet: this is the wall of the small intestine | on the other sheet your child draws {food}, as big as a cookie, and tears it out",
+   "ask": "ask first: will it fit through a hole? | your child tears it until ten bits have gone through | ask: what had to happen first? | answer: it had to become tiny; only then can food pass the wall into the blood | ask: {q} | answer: {a} | ask: what is not right in our model? (real bits are far too small to see, and so are the ways through the real wall)",
+   "watch": [
+    {
+     "see": "folds or rolls a big piece to push it through",
+     "means": "a clever trick with paper",
+     "next": "ask: could a crumb of bread get into the blood like that?"
+    },
+    {
+     "see": "says the bits must be smaller than the holes",
+     "means": "has the main idea",
+     "next": "ask: what stays on this side, and where does it go?"
+    }
+   ],
+   "safety": "the hole punch stays with you | paper bits are a choking risk for a child under 3 or one who mouths things: sweep them up after"
+  },
+  {
+   "id": "lunch-diary",
+   "can": "time",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "meal": "a bean wrap",
+      "when": "noon",
+      "later": "at two in the afternoon",
+      "ans": "much is still in the stomach, the first part is in the small intestine"
+     },
+     {
+      "meal": "rice with vegetables",
+      "when": "six in the evening",
+      "later": "at midnight, while you sleep",
+      "ans": "most is in the small intestine or beyond; the gut works at night too"
+     },
+     {
+      "meal": "a bowl of oats",
+      "when": "seven in the morning",
+      "later": "the next morning",
+      "ans": "the useful part has been in the blood for hours; the rest is in the large intestine or has already left"
+     }
+    ]
+   },
+   "materials": "paper strip as a time line | pencil",
+   "setup": "say: {meal} was eaten at {when} | your child is the meal and writes the diary",
+   "ask": "your child writes three entries: just after eating, some hours later, and {later} | each one says: where am I? what happens to me? what do I look like? | likely for the last: {ans} | ask: who helped from outside the tube? | ask: which part of you is now in a leg or in the brain? | say: times differ from person to person",
+   "watch": [
+    {
+     "see": "sends all of it out in the end",
+     "means": "forgets what the body has kept",
+     "next": "ask: what did the body get out of it?"
+    },
+    {
+     "see": "names liver, gallbladder or pancreas as helpers",
+     "means": "knows that food does not go through them",
+     "next": "ask: what did each of them send?"
+    }
+   ],
+   "safety": "talk about a made-up meal, not about how much anybody eats | belly pain that is strong, does not go away or comes back often, or blood in poop: call the doctor"
+  }
+ ],
+ "left_out": {
+  "the order of the organs; whole or crushed sugar cube; a ball in a stocking": "covered by my-stomach-digests-food",
+  "folds of the gut wall with paper strips": "covered by digestive-system-ls (folds-in-a-short-wall)"
+ },
+ "sources": [
+  "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+  "https://www.sciencedaily.com/releases/2014/04/140423111505.htm",
+  "https://www.mayoclinic.org/ (summary only, page refused: about 6 hours for stomach and small intestine, the whole trip 2 to 5 days)"
+ ]
+}

@@ -1,0 +1,872 @@
+{
+ "topic": "artificial-selection-and-selective-breeding",
+ "understand": {
+  "who": "in selective breeding people choose which plants or animals become parents; in natural selection nobody chooses, the surroundings decide who leaves young",
+  "line": "the change is in the line of parents and young, over many rounds; a haircut, training or good food changes only the one living thing",
+  "limits": "choosing works only where the living things differ and the difference is passed on; it cannot order a feature that is not there",
+  "mustard": "cabbage, kale, broccoli, cauliflower, Brussels sprouts and kohlrabi are one species, bred for different parts of the plant",
+  "price": "what people want is not always good for the animal: flat-faced dogs can have trouble breathing; breeders can choose for health instead",
+  "lab": "changing DNA in a lab is another method"
+ },
+ "can": {
+  "who": {
+   "claim": "recognize",
+   "does": "tells people choosing, nature choosing and a change in just one living thing apart"
+  },
+  "plant": {
+   "claim": "recognize",
+   "does": "says which part of one wild plant was bred larger"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "puts the steps of breeding in order"
+  },
+  "limits": {
+   "claim": "explain",
+   "does": "says what choosing parents can and cannot do, and why"
+  },
+  "run": {
+   "claim": "produce",
+   "does": "chooses parents for some rounds and reads what became of the group"
+  },
+  "judge": {
+   "claim": "transfer",
+   "does": "judges a wish: can it work, and is it fair to the animal?"
+  }
+ },
+ "errors": {
+  "thinks-nature-plans": {
+   "looks": "takes nature for a breeder, or a breeder for nature",
+   "suggests": "both give the same kind of change, so they are easy to mix",
+   "next": "ask: did somebody want this and pick the parents?"
+  },
+  "thinks-one-life-is-enough": {
+   "looks": "takes training, food or a haircut for breeding",
+   "suggests": "may think that what happens to one body is passed on",
+   "next": "ask: what would the young of this one be born like?"
+  },
+  "thinks-breeders-can-make-anything": {
+   "looks": "thinks a wish and patience are enough",
+   "suggests": "may not see that there must be a difference to choose from",
+   "next": "ask: which parents would you choose, if none of them has it?"
+  },
+  "thinks-bred-means-better": {
+   "looks": "takes a bred kind for fitter or happier in every way",
+   "suggests": "may see only what people like about it",
+   "next": "ask: better for whom?"
+  },
+  "mixes-breeding-with-the-lab": {
+   "looks": "takes breeding and changing DNA in a lab for the same",
+   "suggests": "both are done by people",
+   "next": "ask: what does the breeder do with the DNA? nothing, only the parents are chosen"
+  },
+  "goes-by-looks": {
+   "looks": "takes two kinds for two species because they look different",
+   "suggests": "may go by size and color",
+   "next": "ask: could they have young together that can have young too?"
+  },
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud together and say what makes it belong there"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close in place or job",
+   "suggests": "may mix up two neighbors",
+   "next": "say in one sentence what each of the two does"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name far from the clue",
+   "suggests": "may not know this one yet, or tapped too fast",
+   "next": "find it in a picture or in the lesson and say its job aloud"
+  },
+  "starts-at-the-end": {
+   "looks": "taps the steps in exactly the opposite order",
+   "suggests": "may be starting from the end, or may have read the question the other way round",
+   "next": "ask: where does the question begin?"
+  },
+  "swaps-two-steps": {
+   "looks": "has the steps in a mixed order",
+   "suggests": "may know the steps and not yet what leads to what; with three steps this can also be a guess",
+   "next": "tell the three as a short story and listen for what cannot come yet"
+  },
+  "picks-an-odd-reason": {
+   "looks": "gives a reason that does not fit",
+   "suggests": "may not link the part and its job yet",
+   "next": "ask: what would go wrong without it?"
+  }
+ },
+ "lines": {
+  "chose": "what is going on here?",
+  "chose.people": "somebody wants a feature and picks the parents that have it; this is selective breeding",
+  "chose.nature": "nobody picks parents; those that suit the place leave more young",
+  "chose.one": "the body of one living thing is changed; its young are born as if nothing had happened",
+  "chose.w1": "people gave the medicine, but nobody wanted or picked the tough germs",
+  "chose.w2": "the birds choose here, not people; nobody breeds them",
+  "chose.w3": "the bees look for food; nobody picks the parents of the next flowers",
+  "mustard": "all six were bred from one wild plant. what did people get, when they chose for this?",
+  "mustard.flip": "what did people choose for, to get this one?",
+  "mustard.w1": "kale is the one with big open leaves",
+  "mustard.w2": "a cabbage is one huge bud: a short stem with its leaves folded tight",
+  "mustard.w3": "the sprouts are side buds, one above each leaf",
+  "mustard.w4": "the ball of kohlrabi is a swollen stem, not a root",
+  "mustard.w5": "broccoli is eaten before its buds open; left alone they turn into yellow flowers",
+  "mustard.w6": "the white head of a cauliflower is made of flower stalks that stopped early",
+  "mustard.why": "say the name and the part of the plant together",
+  "melon": "a grower wants sweeter melons. tap the steps in order, beginning with the first tasting",
+  "melon.why": "taste, choose, sow, grow, choose again: one round is not enough",
+  "sheep-line": "a farmer wants softer wool. tap the steps in order, beginning with the wish",
+  "sheep-line.why": "wish, compare, pair, wait, and do it again with the young",
+  "corn-line": "how a wild grass became corn. tap in order, beginning with the wild grass",
+  "corn-line.why": "it took thousands of years, in what is now Mexico; small ears with hard cases came first",
+  "breed.purple": "What will come of it?",
+  "breed.purple.why": "choosing needs a difference that is passed on; without one there is nothing to choose",
+  "breed.tails": "Why?",
+  "breed.tails.why": "a cut changes one body, not the DNA that goes to the young",
+  "breed.face": "What does this show?",
+  "breed.face.why": "the short face leaves little room for air; people chose the look, and the trouble came with it",
+  "breed.better": "Which dogs should have pups, if the dogs come first?",
+  "breed.better.why": "trouble with breathing can be passed on, and so can free breathing; people can choose for health",
+  "breed.alone": "What is most likely?",
+  "breed.alone.why": "the grains hardly come loose by themselves, so corn needs people to sow it",
+  "breed.lab": "Is that selective breeding?",
+  "breed.lab.why": "a breeder never touches the DNA; the choice of parents does the work",
+  "breed.copies": "What is the trouble?",
+  "breed.copies.why": "copies carry the same DNA; one may stand taller in better soil, but that is not passed on",
+  "breed.once": "What is most likely next year?",
+  "breed.once.why": "each round moves the group a little; large changes take many rounds",
+  "breed.two-dogs": "How many species are they?",
+  "breed.two-dogs.why": "breeds are kinds within one species; all of them come from wolves",
+  "breed.field": "What is the danger?",
+  "breed.field.why": "where all are alike, all are weak at the same point; so old kinds and wild plants are kept as well",
+  "breed.taste": "What went wrong?",
+  "breed.taste.why": "you get what you choose for; what nobody looks at can be lost",
+  "breed.darwin": "Which idea did this help him with?",
+  "breed.darwin.why": "if picking parents changes a kind so much, then danger, food and weather can do it as well, with nobody planning"
+ },
+ "tasks": [
+  {
+   "id": "who-chose-the-parents",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 12,
+   "about": "story",
+   "gen": "sortInto",
+   "params": {
+    "ask": "chose",
+    "groups": {
+     "people": "people choose the parents",
+     "nature": "nature decides who has young",
+     "one": "only this one is changed"
+    },
+    "items": [
+     {
+      "t": "A farmer saves seed only from the sweetest melons, year after year.",
+      "g": "people",
+      "e": {
+       "nature": "thinks-nature-plans",
+       "one": "thinks-one-life-is-enough"
+      }
+     },
+     {
+      "t": "Only the calmest cows of the herd get calves, for many years.",
+      "g": "people",
+      "e": {
+       "nature": "thinks-nature-plans",
+       "one": "thinks-one-life-is-enough"
+      }
+     },
+     {
+      "t": "For ages, only the dogs that herded sheep best were allowed to have pups.",
+      "g": "people",
+      "e": {
+       "nature": "thinks-nature-plans",
+       "one": "thinks-one-life-is-enough"
+      }
+     },
+     {
+      "t": "Each spring a grower sows seed from the reddest poppies only.",
+      "g": "people",
+      "e": {
+       "nature": "thinks-nature-plans",
+       "one": "thinks-one-life-is-enough"
+      }
+     },
+     {
+      "t": "A pigeon keeper pairs the birds with the widest tails, again and again.",
+      "g": "people",
+      "e": {
+       "nature": "thinks-nature-plans",
+       "one": "thinks-one-life-is-enough"
+      }
+     },
+     {
+      "t": "Chicks are raised only from the hens that lay the most eggs.",
+      "g": "people",
+      "e": {
+       "nature": "thinks-nature-plans",
+       "one": "thinks-one-life-is-enough"
+      }
+     },
+     {
+      "t": "Long ago, villagers kept the plumpest grains for sowing.",
+      "g": "people",
+      "e": {
+       "nature": "thinks-nature-plans",
+       "one": "thinks-one-life-is-enough"
+      }
+     },
+     {
+      "t": "Rabbits with the longest fur are paired, litter after litter.",
+      "g": "people",
+      "e": {
+       "nature": "thinks-nature-plans",
+       "one": "thinks-one-life-is-enough"
+      }
+     },
+     {
+      "t": "Koi with the brightest spots are put together in one pond to spawn.",
+      "g": "people",
+      "e": {
+       "nature": "thinks-nature-plans",
+       "one": "thinks-one-life-is-enough"
+      }
+     },
+     {
+      "t": "Potatoes that got through a disease are crossed with tasty ones.",
+      "g": "people",
+      "e": {
+       "nature": "thinks-nature-plans",
+       "one": "thinks-one-life-is-enough"
+      }
+     },
+     {
+      "t": "For ten years, seed is taken from the shortest rice plants.",
+      "g": "people",
+      "e": {
+       "nature": "thinks-nature-plans",
+       "one": "thinks-one-life-is-enough"
+      }
+     },
+     {
+      "t": "Owls catch the dark mice on pale sand. Pale mice leave more young.",
+      "g": "nature",
+      "e": {
+       "people": "thinks-nature-plans",
+       "one": "wrong-group"
+      }
+     },
+     {
+      "t": "In a cold bay, crabs with thick shells live longer and have more young.",
+      "g": "nature",
+      "e": {
+       "people": "thinks-nature-plans",
+       "one": "wrong-group"
+      }
+     },
+     {
+      "t": "Dry years kill the wild grass with short roots before it makes seed.",
+      "g": "nature",
+      "e": {
+       "people": "thinks-nature-plans",
+       "one": "wrong-group"
+      }
+     },
+     {
+      "t": "Hares with white winter fur escape the fox more often and have more young.",
+      "g": "nature",
+      "e": {
+       "people": "thinks-nature-plans",
+       "one": "wrong-group"
+      }
+     },
+     {
+      "t": "On a windy island, beetles that fly get blown out to sea. The others breed.",
+      "g": "nature",
+      "e": {
+       "people": "thinks-nature-plans",
+       "one": "wrong-group"
+      }
+     },
+     {
+      "t": "Germs that can stand a medicine live on and multiply.",
+      "g": "nature",
+      "e": {
+       "people": "thinks-nature-plans",
+       "one": "wrong-group"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Fish as brown as the stream bed are missed by the heron, and they spawn.",
+      "g": "nature",
+      "e": {
+       "people": "thinks-nature-plans",
+       "one": "wrong-group"
+      }
+     },
+     {
+      "t": "Cactuses with more spines are nibbled less and make more seed.",
+      "g": "nature",
+      "e": {
+       "people": "thinks-nature-plans",
+       "one": "wrong-group"
+      }
+     },
+     {
+      "t": "Finches with strong beaks live through a dry year and raise chicks.",
+      "g": "nature",
+      "e": {
+       "people": "thinks-nature-plans",
+       "one": "wrong-group"
+      }
+     },
+     {
+      "t": "Peahens go to the males with the finest tails.",
+      "g": "nature",
+      "e": {
+       "people": "thinks-nature-plans",
+       "one": "wrong-group"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Bees visit the sweetest wild flowers most, so these make more seed.",
+      "g": "nature",
+      "e": {
+       "people": "thinks-nature-plans",
+       "one": "wrong-group"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A poodle gets a new haircut for the hot summer months.",
+      "g": "one",
+      "e": {
+       "people": "thinks-one-life-is-enough",
+       "nature": "wrong-group"
+      }
+     },
+     {
+      "t": "A parrot hears hello all day long and learns to say it.",
+      "g": "one",
+      "e": {
+       "people": "thinks-one-life-is-enough",
+       "nature": "wrong-group"
+      }
+     },
+     {
+      "t": "A gardener ties a young pear tree flat against a wall.",
+      "g": "one",
+      "e": {
+       "people": "thinks-one-life-is-enough",
+       "nature": "wrong-group"
+      }
+     },
+     {
+      "t": "A horse is trained for years to jump over high fences.",
+      "g": "one",
+      "e": {
+       "people": "thinks-one-life-is-enough",
+       "nature": "wrong-group"
+      }
+     },
+     {
+      "t": "Somebody clips a bush into the shape of a swan.",
+      "g": "one",
+      "e": {
+       "people": "thinks-one-life-is-enough",
+       "nature": "wrong-group"
+      }
+     },
+     {
+      "t": "A sheep is sheared in spring and has short wool for a while.",
+      "g": "one",
+      "e": {
+       "people": "thinks-one-life-is-enough",
+       "nature": "wrong-group"
+      }
+     },
+     {
+      "t": "A dog is taught to sit. Its owner gives it a treat each time.",
+      "g": "one",
+      "e": {
+       "people": "thinks-one-life-is-enough",
+       "nature": "wrong-group"
+      }
+     },
+     {
+      "t": "A houseplant gets a brighter window and grows taller.",
+      "g": "one",
+      "e": {
+       "people": "thinks-one-life-is-enough",
+       "nature": "wrong-group"
+      }
+     },
+     {
+      "t": "A cut white carnation stands in blue water and turns blue.",
+      "g": "one",
+      "e": {
+       "people": "thinks-one-life-is-enough",
+       "nature": "wrong-group"
+      }
+     },
+     {
+      "t": "A tomato plant gets more food and has bigger fruit than its neighbor.",
+      "g": "one",
+      "e": {
+       "people": "thinks-one-life-is-enough",
+       "nature": "wrong-group"
+      }
+     },
+     {
+      "t": "A ring is put on the leg of a pigeon.",
+      "g": "one",
+      "e": {
+       "people": "thinks-one-life-is-enough",
+       "nature": "wrong-group"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-plant-six-vegetables",
+   "can": "plant",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "about": "story",
+   "gen": "matchUp",
+   "params": {
+    "ask": "mustard",
+    "pairs": [
+     {
+      "q": "Large, loose, open leaves",
+      "a": "kale",
+      "near": [
+       "cabbage",
+       "Brussels sprouts"
+      ],
+      "w": "w1"
+     },
+     {
+      "q": "Frilly leaves that never close into a ball",
+      "a": "kale",
+      "near": [
+       "cabbage",
+       "cauliflower"
+      ],
+      "w": "w1"
+     },
+     {
+      "q": "Leaves packed into one tight ball at the top",
+      "a": "cabbage",
+      "near": [
+       "kale",
+       "Brussels sprouts"
+      ],
+      "w": "w2"
+     },
+     {
+      "q": "One giant bud on a very short stem",
+      "a": "cabbage",
+      "near": [
+       "Brussels sprouts",
+       "kohlrabi"
+      ],
+      "w": "w2"
+     },
+     {
+      "q": "Dozens of small round buds along a tall stem",
+      "a": "Brussels sprouts",
+      "near": [
+       "cabbage",
+       "broccoli"
+      ],
+      "w": "w3"
+     },
+     {
+      "q": "A little ball above each leaf",
+      "a": "Brussels sprouts",
+      "near": [
+       "cabbage",
+       "kohlrabi"
+      ],
+      "w": "w3"
+     },
+     {
+      "q": "A stem that swells into a ball above the soil",
+      "a": "kohlrabi",
+      "near": [
+       "Brussels sprouts",
+       "cabbage"
+      ],
+      "w": "w4"
+     },
+     {
+      "q": "A thick round stem with leaves growing out of it",
+      "a": "kohlrabi",
+      "near": [
+       "cauliflower",
+       "Brussels sprouts"
+      ],
+      "w": "w4"
+     },
+     {
+      "q": "Green flower buds in a thick bunch",
+      "a": "broccoli",
+      "near": [
+       "cauliflower",
+       "Brussels sprouts"
+      ],
+      "w": "w5"
+     },
+     {
+      "q": "Green knobs that would open into yellow flowers",
+      "a": "broccoli",
+      "near": [
+       "cauliflower",
+       "kale"
+      ],
+      "w": "w5"
+     },
+     {
+      "q": "A dense white head, stopped before it blooms",
+      "a": "cauliflower",
+      "near": [
+       "broccoli",
+       "cabbage"
+      ],
+      "w": "w6"
+     },
+     {
+      "q": "Pale, bumpy flower stalks grown together",
+      "a": "cauliflower",
+      "near": [
+       "broccoli",
+       "kohlrabi"
+      ],
+      "w": "w6"
+     }
+    ],
+    "flip": true
+   }
+  },
+  {
+   "id": "one-round-of-breeding",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "about": "story",
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "melon",
+      "steps": [
+       "Melons from ten plants are tasted.",
+       "The seeds of the sweetest one are kept.",
+       "Those seeds are sown in spring.",
+       "The new plants bear melons.",
+       "The new melons are tasted, and the best is chosen again."
+      ]
+     },
+     {
+      "id": "sheep-line",
+      "steps": [
+       "The farmer decides: softer wool.",
+       "The wool of every sheep is felt and compared.",
+       "Only the softest ones are paired.",
+       "Lambs are born and grow up.",
+       "The softest of the grown lambs are paired."
+      ]
+     },
+     {
+      "id": "corn-line",
+      "steps": [
+       "Wild teosinte has ten to twelve grains, each in a hard case.",
+       "People begin to sow the grains they like best.",
+       "The grains lie open on small cobs.",
+       "Cobs carry hundreds of soft grains."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-can-choosing-do",
+   "can": "limits",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 10,
+   "about": "story",
+   "gen": "askAbout",
+   "params": {
+    "ask": "breed",
+    "items": [
+     {
+      "id": "purple",
+      "show": "No cow has ever given milk with even a trace of purple. A farmer goes on choosing parents for purple milk.",
+      "a": "Nothing, for no cow differs in that.",
+      "no": {
+       "Purple milk, after many years": "thinks-breeders-can-make-anything",
+       "Pale purple milk at first": "thinks-breeders-can-make-anything"
+      }
+     },
+     {
+      "id": "tails",
+      "show": "Some farmers cut the tails of their lambs short, for hundreds of years. New lambs are still born with long tails.",
+      "a": "A cut is not passed on.",
+      "no": {
+       "Too few were cut": "thinks-one-life-is-enough",
+       "The lambs want their tails back": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "face",
+      "show": "For many years people chose dogs with flatter and flatter faces. Now many of these dogs breathe with noise and tire quickly in the heat.",
+      "a": "A wanted look can do harm.",
+      "no": {
+       "Bred dogs are healthier": "thinks-bred-means-better",
+       "Dogs like to snore": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "better",
+      "show": "An animal doctor can test how well a flat-faced dog breathes.",
+      "a": "Those that breathe freely",
+      "no": {
+       "The flattest faces": "thinks-bred-means-better",
+       "The cutest ones": "thinks-bred-means-better"
+      }
+     },
+     {
+      "id": "alone",
+      "show": "The grains of corn sit tight on the cob, wrapped in leaves. A field of corn is left alone for many years.",
+      "a": "Corn dies out there.",
+      "no": {
+       "Corn spreads over the whole country": "thinks-bred-means-better",
+       "It turns to wheat": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "lab",
+      "show": "In a lab, scientists change a piece of the DNA of a plant.",
+      "a": "No, a breeder only picks parents.",
+      "no": {
+       "Yes, both are done by people, so they are the same": "mixes-breeding-with-the-lab",
+       "Yes, breeders do it with their hands": "mixes-breeding-with-the-lab"
+      }
+     },
+     {
+      "id": "copies",
+      "show": "All the banana plants in a field are exact copies of one plant. A grower wants to breed taller ones, using only these.",
+      "a": "There is no difference to pick.",
+      "no": {
+       "Bananas can grow only in small gardens": "picks-an-odd-reason",
+       "They need to be asked every morning": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "once",
+      "show": "A grower sows seed from the largest tomato just once and then stops choosing.",
+      "a": "Slightly larger ones, at most",
+      "no": {
+       "Giant tomatoes": "thinks-breeders-can-make-anything",
+       "Every tomato exactly as large as the first": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "two-dogs",
+      "show": "A Chihuahua fits in a bag. A Great Dane is as tall as a table.",
+      "a": "One, both are dogs.",
+      "no": {
+       "Two, by their size": "goes-by-looks",
+       "Two, for one of them is a fox": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "field",
+      "show": "A huge field holds one breed of wheat, and all the plants are nearly the same. A new disease comes.",
+      "a": "It may hit nearly all of them.",
+      "no": {
+       "None, bred plants stay well": "thinks-bred-means-better",
+       "Only plants at the edge": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "taste",
+      "show": "A grower chose strawberries by size only, for years. They are huge now, and they taste of little.",
+      "a": "Nobody chose for taste.",
+      "no": {
+       "Big fruit has no room for any taste": "picks-an-odd-reason",
+       "The plants were angry with the grower": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "darwin",
+      "show": "Charles Darwin kept pigeons and talked with breeders. They had made very different birds out of one kind.",
+      "a": "Nature can sort parents too.",
+      "no": {
+       "All wild birds were bred by people long ago": "thinks-nature-plans",
+       "Pigeons grow the tails they wish for": "picks-an-odd-reason"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "taller-every-round",
+   "can": "run",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rule": "the two tallest",
+      "res": "most often about 16, and hardly ever below 13",
+      "more": "what would happen in ten more rounds? (taller for some time; in real plants a limit comes)"
+     },
+     {
+      "rule": "the two shortest",
+      "res": "most often about 4, and hardly ever above 7; no height goes below 1",
+      "more": "who would want short plants? (short grain does not fall over in the wind)"
+     },
+     {
+      "rule": "any two, tapped with closed eyes",
+      "res": "often near 10, but it can wander to 7 or to 13",
+      "more": "why did it wander without a choice? (by luck)"
+     }
+    ]
+   },
+   "materials": "paper, pencil, one die",
+   "setup": "first row, six plants. write their heights: 8, 9, 10, 10, 11, 12; the average is 10 | your child is the breeder and picks two parents each round: {rule}",
+   "ask": "ask: what will the average be after four rounds? | each parent gets three young, as tall as the parent, changed by the die: 1 two less, 2 one less, 3 and 4 no change, 5 one more, 6 two more | write the new row, cross out the old one, pick again | average: add all six, divide by 6 | usual result: {res} | ask: did any plant get taller by itself? (no, each was born that way) | then ask: {more}",
+   "watch": [
+    {
+     "see": "says that the choice did it, not the plants",
+     "means": "may see that the group changes and no single plant does",
+     "next": "ask: and what is the die for? (for the differences; without them there is nothing to choose)"
+    },
+    {
+     "see": "says the plants tried harder",
+     "means": "may think that a wish changes a body",
+     "next": "ask: which plant in the row got a new height during its life?"
+    },
+    {
+     "see": "gets a result far from the usual one",
+     "means": "luck, with only six plants",
+     "next": "say: that happens; play it again and compare"
+    },
+    {
+     "see": "has trouble with the average",
+     "means": "six numbers are a lot",
+     "next": "let them compare the middle of the first and the last row by eye"
+    },
+    {
+     "see": "asks whether people can be bred like this",
+     "means": "a fair and serious question",
+     "next": "say: people are not bred; each person decides about their own life; it was tried to decide for others, and it was a great wrong"
+    }
+   ],
+   "safety": "a die: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "orders-for-the-breeder",
+   "can": "judge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "wish": "a dog with the flattest face in the world, because it looks funny",
+      "work": "it would work: faces differ, and it is passed on",
+      "fair": "no: such dogs can struggle for air, get too hot and sleep badly",
+      "other": "choose parents that breathe freely, also if the nose gets longer again"
+     },
+     {
+      "wish": "tomatoes that stay hard for weeks, so that a truck can carry them far",
+      "work": "it would work: some stay hard longer than others",
+      "fair": "no animal is harmed, but taste can get lost if nobody chooses for it",
+      "other": "choose for both, or eat the soft ones near the place where they grow"
+     },
+     {
+      "wish": "a blue rose, out of a bed where no rose has any blue",
+      "work": "not by choosing alone: there is no blue to choose from",
+      "fair": "nobody is harmed, it just does not work",
+      "other": "choose the deepest purple, or look for another kind of flower"
+     },
+     {
+      "wish": "a dog that is calm with small children",
+      "work": "partly: calm parents often have calmer pups, but how a dog is raised matters as well",
+      "fair": "yes, if the parents are healthy and not close relatives",
+      "other": "also teach the dog kindly, and teach the children to leave a dog in peace"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "you are a breeder, and a letter comes: somebody orders {wish}",
+   "ask": "ask: can it work by choosing parents? why? | answer: {work} | ask: is it fair, to the animal above all? who pays for it? | answer: {fair} | ask: what would you write back? what would you offer instead? | one way: {other}",
+   "watch": [
+    {
+     "see": "asks first whether there is a difference that is passed on",
+     "means": "may know what breeding needs",
+     "next": "ask: how could you find out, before you begin?"
+    },
+    {
+     "see": "says yes to every wish",
+     "means": "may trust the breeder with everything",
+     "next": "ask: which two parents would you put together for that?"
+    },
+    {
+     "see": "thinks only of what people want",
+     "means": "often happens",
+     "next": "ask: what would the animal write in its own letter?"
+    },
+    {
+     "see": "has a dog with a flat face at home, and worries",
+     "means": "may be afraid for the dog",
+     "next": "say: many do well; keep it slim, keep it cool, short walks in the heat; noisy or hard breathing: ask an animal doctor"
+    }
+   ],
+   "safety": "talk and paper only"
+  }
+ ],
+ "left_out": {
+  "natural selection step by step": "covered by natural-selection-basics",
+  "dominant and recessive": "covered by dominant-and-recessive-traits-intro",
+  "breeding real pets at home": "never a task",
+  "people": "no examples with people"
+ },
+ "sources": [
+  "https://evolution.berkeley.edu/evolution-101/mechanisms-the-processes-of-evolution/artificial-selection/",
+  "https://www.vet.cam.ac.uk/boas/about-boas",
+  "https://www.cam.ac.uk/research/news/pekingese-shih-tzu-and-staffordshire-bull-terrier-among-twelve-dog-breeds-at-risk-of-serious",
+  "https://news.wisc.edu/?p=8872",
+  "https://www.ucdavis.edu/news/mixed-origin-made-maize-successful",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4373674 (summary only: grains held on the cob, so people must sow them)",
+  "https://news.wisc.edu/uw-study-shows-how-a-kernel-got-naked-and-corn-became-king/ (10 to 12 kernels, hard casing)",
+  "https://en.wikipedia.org/wiki/Brassica_oleracea (which part of each vegetable was chosen; Brussels sprouts: side buds, kohlrabi: stem)"
+ ]
+}

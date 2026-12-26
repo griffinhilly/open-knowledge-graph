@@ -1,0 +1,179 @@
+{
+ "title": "Cells, tissues, organs and systems",
+ "intro": "Your child is learning how a body is built in levels: cells make tissues, tissues make organs, and organs work in organ systems.",
+ "errors": {
+  "mixes-tissue-and-organ": {
+   "means": "Your child may take a tissue for an organ, or an organ for a tissue, since both are parts one can see.",
+   "next": "Ask, \"Is it made of one kind of stuff, or of several that work together?\""
+  },
+  "mixes-organ-and-system": {
+   "means": "Your child may take one organ for the whole system. People often name a system by its best-known organ.",
+   "next": "Ask, \"Is this one part, or a team of parts?\""
+  },
+  "mixes-cell-and-tissue": {
+   "means": "Your child may take one cell for a tissue, since both are thought of as very small.",
+   "next": "Ask, \"Is it one, or a great many side by side?\""
+  },
+  "thinks-only-animals-have-organs": {
+   "means": "Your child may leave plants out, since organs are mostly shown in people.",
+   "next": "Ask, \"Which part of a plant does one job with several tissues?\""
+  },
+  "thinks-a-heap-is-enough": {
+   "means": "Your child may see only the number of cells.",
+   "next": "Ask, \"Is a heap of bricks a house?\""
+  },
+  "thinks-levels-do-not-touch": {
+   "means": "Your child may see the levels as a list of words.",
+   "next": "Ask, \"What is the organ made of?\""
+  },
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Read it aloud together and say what makes it belong there."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be mixing up two neighbors.",
+   "next": "Say in one sentence what each of the two does."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet, or tapped too fast.",
+   "next": "Find it in a picture or in the lesson and say its job aloud."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may be starting from the end, or may have read the question the other way round.",
+   "next": "Ask, \"Where does the question begin?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the steps and not yet what leads to what. With three steps this can also be a guess.",
+   "next": "Tell the steps as a short story and listen for what cannot come yet."
+  },
+  "picks-an-odd-reason": {
+   "means": "Your child may not link the part and its job yet.",
+   "next": "Ask, \"What would go wrong without it?\""
+  }
+ },
+ "tasks": {
+  "which-level": {
+   "title": "Which level?",
+   "about": "This checks whether your child can say on which level something stands."
+  },
+  "which-system-is-it": {
+   "title": "Which system is it?",
+   "about": "This checks whether your child can link an organ system with its job and its parts."
+  },
+  "small-to-large": {
+   "title": "Small to large",
+   "about": "This checks whether your child can put levels in order from small to large."
+  },
+  "one-level-up-one-level-down": {
+   "title": "One level up, one down",
+   "about": "This checks whether your child can reason from one level to another."
+  },
+  "take-one-tissue-away": {
+   "title": "Take one tissue away",
+   "materials": "Paper and two or three colored pencils.",
+   "setup": "Draw {org} in a large and simple way. Draw or write its tissues into it: {tis}.",
+   "say": "Ask, \"What does each tissue do for the whole?\" Cover one with your hand and ask, \"This one is gone. What goes wrong first?\" Possible answers: {gone}. Then ask, \"Which tissues would you expect in {like}?\" Likely {likeis}.",
+   "watch": [
+    {
+     "see": "Says what the whole loses, not just the part.",
+     "means": "Your child may see how a tissue serves the organ.",
+     "next": "Ask, \"And what does the organ do for its system?\""
+    },
+    {
+     "see": "Says each tissue is a small organ.",
+     "means": "The words are new.",
+     "next": "Say, \"One kind of stuff with one job is a tissue. Several of them in one part make an organ.\""
+    },
+    {
+     "see": "Asks whether an organ can live without a tissue.",
+     "means": "That is a good question.",
+     "next": "Say, \"Sometimes for a while. Doctors can help some people with a patch, a medicine or a machine.\""
+    },
+    {
+     "see": "Thinks of somebody who is ill.",
+     "means": "Your child may be worried.",
+     "next": "Answer shortly and truthfully. Ask, \"Would you like to talk about it?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "the-gap-in-the-ladder": {
+   "title": "The gap in the ladder",
+   "materials": "Slips of paper and a pencil.",
+   "setup": "Write each word of this ladder on a slip and lay them in a line: {row}. A question mark is an empty slip.",
+   "say": "Ask, \"What belongs in the two gaps?\" Answer: {fill}. At each rung ask, \"What can it do that the one below cannot do alone?\" For example: {new}. Add one more slip, {odd}, and ask, \"Where does it go, and why?\" Answer: {where}.",
+   "watch": [
+    {
+     "see": "Finds something new on each rung.",
+     "means": "Your child may see more than a list of words.",
+     "next": "Ask, \"Is there a rung where nothing new comes in?\""
+    },
+    {
+     "see": "Fills the gap with a word of the right level, but another one than here.",
+     "means": "Your child may be right.",
+     "next": "Ask, \"Is it built out of the one below?\" Then it fits."
+    },
+    {
+     "see": "Puts the levels in order by the size of the word or by heart.",
+     "means": "Your child knows the row of names.",
+     "next": "Ask your child to point to one on their own body, or on a plant."
+    },
+    {
+     "see": "Says a system is just a big organ.",
+     "means": "The names mix easily.",
+     "next": "Ask, \"How many parts does it have, and could you hold it in one piece?\""
+    }
+   ],
+   "safety": "Small slips of paper are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "level": "On which level does this stand? Tap one. Then tap the check mark.",
+  "level.cell": "It is one single unit. Many like it would make a tissue.",
+  "level.tissue": "Many cells of a like kind do one job together here.",
+  "level.organ": "Several tissues work together in this one part.",
+  "level.system": "Several organs share one big job.",
+  "level.w1": "Blood flows, but it is many cells that work together. So scientists count it as a tissue.",
+  "level.w2": "Skin has a covering layer, fat, nerves and blood vessels. So it is an organ, a very large one.",
+  "level.w3": "A leaf has a skin, a green layer and tubes. With several tissues, it is an organ.",
+  "level.w4": "It has hard bone, marrow, blood vessels and nerves, so it is an organ.",
+  "level.w5": "Roots are the organs under the ground. Together they form the root system.",
+  "sysjob": "Which organ system is this? Tap one. Then tap the check mark.",
+  "sysjob.w1": "The digestive system goes from the mouth to the end of the gut.",
+  "sysjob.w2": "This is the respiratory system. The word means breathing.",
+  "sysjob.w3": "In the circulatory system, blood goes round and round, like a circle.",
+  "sysjob.w4": "The skeletal system is the skeleton.",
+  "sysjob.w5": "The muscular system is the muscles. They pull, and bones are moved.",
+  "sysjob.w6": "The nervous system is the nerves. It does not mean being nervous.",
+  "sysjob.w7": "This is the urinary system. Urine is another word for pee.",
+  "sysjob.why": "Say the name and the job together.",
+  "heart-scale": "From small to large. Tap the smallest one first. Tap them in order. Then tap the check mark.",
+  "heart-scale.why": "Part of a cell, cell, tissue, organ, organ system, living thing.",
+  "leaf-scale": "From small to large. Tap the smallest one first. Tap them in order. Then tap the check mark.",
+  "leaf-scale.why": "Part of a cell, cell, tissue, organ, organ system, living thing.",
+  "stomach-scale": "From small to large. Tap the smallest one first. Tap them in order. Then tap the check mark.",
+  "stomach-scale.why": "Part of a cell, cell, tissue, organ, organ system, living thing.",
+  "levels.heap": "Is that a heart? Tap one. Then tap the check mark.",
+  "levels.heap.why": "A heart needs muscle, a lining, valves, nerves and vessels in the right places.",
+  "levels.blood": "What do scientists count it as? Tap one. Then tap the check mark.",
+  "levels.blood.why": "Many cells work together in it. It is one part of the circulatory system.",
+  "levels.skin": "So what is it? Tap one. Then tap the check mark.",
+  "levels.skin.why": "Several tissues work together in it.",
+  "levels.plant": "What would you answer? Tap one. Then tap the check mark.",
+  "levels.plant.why": "Leaf, stem and root each have several tissues and a job.",
+  "levels.smoke": "What can happen next? Tap one. Then tap the check mark.",
+  "levels.smoke.why": "An organ is only as healthy as its tissues, and a tissue as its cells.",
+  "levels.sponge": "What does that show? Tap one. Then tap the check mark.",
+  "levels.sponge.why": "Many ways of being alive work. Organs are one of them.",
+  "levels.amoeba": "Which organs does it have? Tap one. Then tap the check mark.",
+  "levels.amoeba.why": "An organ is built out of tissues, and tissues out of many cells. One cell does all the jobs by itself.",
+  "levels.two": "What does that show? Tap one. Then tap the check mark.",
+  "levels.two.why": "Systems are our way of sorting. Organs work across them.",
+  "levels.kidney": "What has been moved? Tap one. Then tap the check mark.",
+  "levels.kidney.why": "One kidney is one organ. The system has two kidneys, a bladder and tubes.",
+  "levels.lining": "What would go wrong? Tap one. Then tap the check mark.",
+  "levels.lining.why": "Each tissue does its own job. The muscle can churn, but it cannot make slime.",
+  "levels.team": "Why? Tap one. Then tap the check mark.",
+  "levels.team.why": "Lungs load oxygen and blood carries it. When one is slow, the other cannot make up for it."
+ }
+}

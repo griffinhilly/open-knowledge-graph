@@ -1,0 +1,617 @@
+{
+ "topic": "vocabulary-from-context",
+ "understand": {
+  "job": "the meaning of a new word grows: each time you meet it, the text around it rules something out",
+  "first": "read the word itself first, all its letters; the text helps with the meaning",
+  "range": "one sentence often leaves several meanings open; say which ones still fit, and wait for the next",
+  "guess": "a first guess is a good start, not a promise; change it when a new sentence speaks against it",
+  "check": "put your meaning in place of the word; when it matters, look it up or ask",
+  "slow": "one meeting with a word is often not enough; meeting it again helps",
+  "way": "the texts may be read aloud to you; there is no clock"
+ },
+ "can": {
+  "open": {
+   "claim": "recognize",
+   "does": "says whether a sentence settles the meaning or leaves it open"
+  },
+  "narrow": {
+   "claim": "explain",
+   "does": "uses a second sentence to choose among meanings that all fitted the first"
+  },
+  "revise": {
+   "claim": "transfer",
+   "does": "keeps, narrows or gives up a guess when the word turns up again"
+  },
+  "settle": {
+   "claim": "produce",
+   "does": "writes the sentence that settles a meaning"
+  }
+ },
+ "errors": {
+  "sure-too-soon": {
+   "looks": "says that the meaning is clear although several still fit",
+   "suggests": "the first idea can feel like the only one",
+   "next": "put two other meanings in: do they work, too?"
+  },
+  "misses-a-clear-clue": {
+   "looks": "says that it is open although the sentence tells",
+   "suggests": "may look only at the new word",
+   "next": "read the part after the comma, or the second half"
+  },
+  "fits-only-the-first-half": {
+   "looks": "picks a meaning that fits the first sentence only",
+   "suggests": "may have made up its mind and stopped",
+   "next": "read the last sentence with that meaning in it"
+  },
+  "fits-neither": {
+   "looks": "picks a meaning that the text speaks against",
+   "suggests": "may be a guess",
+   "next": "read the whole text with that meaning in it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "settled-or-still-open",
+   "can": "open",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "open",
+    "groups": {
+     "y": "the sentence settles it",
+     "n": "several meanings still fit"
+    },
+    "items": [
+     {
+      "t": "A TROBBIN, a small bridge for frogs, lay across the ditch.",
+      "g": "y",
+      "e": {
+       "n": "misses-a-clear-clue"
+      }
+     },
+     {
+      "t": "Dad put the TROBBIN on the shelf and went on working.",
+      "g": "n",
+      "e": {
+       "y": "sure-too-soon"
+      }
+     },
+     {
+      "t": "The first cup was full, but the second was quite FLOMBY.",
+      "g": "y",
+      "e": {
+       "n": "misses-a-clear-clue"
+      }
+     },
+     {
+      "t": "My aunt has a new lamp; it is FLOMBY, but she likes it.",
+      "g": "n",
+      "e": {
+       "y": "sure-too-soon"
+      }
+     },
+     {
+      "t": "To SNERB is to sneeze three times in a row.",
+      "g": "y",
+      "e": {
+       "n": "misses-a-clear-clue"
+      }
+     },
+     {
+      "t": "We saw a man SNERB on the other side of the street.",
+      "g": "n",
+      "e": {
+       "y": "sure-too-soon"
+      }
+     },
+     {
+      "t": "The path was not straight at all; it was WONDLY.",
+      "g": "y",
+      "e": {
+       "n": "misses-a-clear-clue"
+      }
+     },
+     {
+      "t": "The WONDLY dog of our neighbors sat by the gate.",
+      "g": "n",
+      "e": {
+       "y": "sure-too-soon"
+      }
+     },
+     {
+      "t": "He is a GRONDER, a person who winds up clocks.",
+      "g": "y",
+      "e": {
+       "n": "misses-a-clear-clue"
+      }
+     },
+     {
+      "t": "There was a GRONDER, not a small one, on the bus.",
+      "g": "n",
+      "e": {
+       "y": "sure-too-soon"
+      }
+     },
+     {
+      "t": "Unlike her noisy brother, Ina is PLISH.",
+      "g": "y",
+      "e": {
+       "n": "misses-a-clear-clue"
+      }
+     },
+     {
+      "t": "Unlike me, Ina wore a PLISH scarf to the party.",
+      "g": "n",
+      "e": {
+       "y": "sure-too-soon"
+      }
+     },
+     {
+      "t": "A DAPKIN is a hat for a very small dog.",
+      "g": "y",
+      "e": {
+       "n": "misses-a-clear-clue"
+      }
+     },
+     {
+      "t": "I found a DAPKIN under the seat of the train.",
+      "g": "n",
+      "e": {
+       "y": "sure-too-soon"
+      }
+     },
+     {
+      "t": "The old gate was open, but the new one was BRONT.",
+      "g": "y",
+      "e": {
+       "n": "misses-a-clear-clue"
+      }
+     },
+     {
+      "t": "The soup was so BRONT that we all asked for water.",
+      "g": "n",
+      "e": {
+       "y": "sure-too-soon"
+      }
+     },
+     {
+      "t": "My cousin is a DRILLAN: she tunes pianos.",
+      "g": "y",
+      "e": {
+       "n": "misses-a-clear-clue"
+      }
+     },
+     {
+      "t": "Her DRILLAN, a gift from Grandpa, is in a red box.",
+      "g": "n",
+      "e": {
+       "y": "sure-too-soon"
+      }
+     },
+     {
+      "t": "To FENTER is to walk backward with a full tray.",
+      "g": "y",
+      "e": {
+       "n": "misses-a-clear-clue"
+      }
+     },
+     {
+      "t": "They wanted to FENTER after supper, but it was late.",
+      "g": "n",
+      "e": {
+       "y": "sure-too-soon"
+      }
+     },
+     {
+      "t": "The knife was dull, not SKELVY, so the bread tore.",
+      "g": "y",
+      "e": {
+       "n": "misses-a-clear-clue"
+      }
+     },
+     {
+      "t": "The SKELVY house, once a bakery, has been sold.",
+      "g": "n",
+      "e": {
+       "y": "sure-too-soon"
+      }
+     },
+     {
+      "t": "A MIMBLE, or bell without a sound, hung there.",
+      "g": "y",
+      "e": {
+       "n": "misses-a-clear-clue"
+      }
+     },
+     {
+      "t": "Can you hand me the MIMBLE, please?",
+      "g": "n",
+      "e": {
+       "y": "sure-too-soon"
+      }
+     },
+     {
+      "t": "The right sock was dry, the left one was NOLLISH.",
+      "g": "y",
+      "e": {
+       "n": "misses-a-clear-clue"
+      }
+     },
+     {
+      "t": "Our teacher read us a NOLLISH story about a whale.",
+      "g": "n",
+      "e": {
+       "y": "sure-too-soon"
+      }
+     },
+     {
+      "t": "YOLLIN means the smell of the air just after rain.",
+      "g": "y",
+      "e": {
+       "n": "misses-a-clear-clue"
+      }
+     },
+     {
+      "t": "On Sunday we always eat YOLLIN at my uncle’s place.",
+      "g": "n",
+      "e": {
+       "y": "sure-too-soon"
+      }
+     },
+     {
+      "t": "It was not early any more; it was DOVRIC.",
+      "g": "y",
+      "e": {
+       "n": "misses-a-clear-clue"
+      }
+     },
+     {
+      "t": "The bus was DOVRIC today, and Tom was surprised.",
+      "g": "n",
+      "e": {
+       "y": "sure-too-soon"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-second-sentence-decides",
+   "can": "narrow",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "second",
+    "items": [
+     {
+      "id": "zirp",
+      "show": "The lamp was too ZIRPY for the shelf. We took out the board above it, and then it fit.",
+      "a": "tall",
+      "no": {
+       "wide": "fits-only-the-first-half",
+       "short": "fits-neither"
+      }
+     },
+     {
+      "id": "lunk",
+      "show": "Kim could not carry the LUNKY box alone. It weighed next to nothing, but her arms did not reach around it.",
+      "a": "very wide",
+      "no": {
+       "heavy": "fits-only-the-first-half",
+       "tiny": "fits-neither"
+      }
+     },
+     {
+      "id": "morb",
+      "show": "The path was MORB, so we walked slowly. Without the lamp we would not have seen our own feet.",
+      "a": "dark",
+      "no": {
+       "steep": "fits-only-the-first-half",
+       "sunny": "fits-neither"
+      }
+     },
+     {
+      "id": "frell",
+      "show": "The actor began to VINTLE. The people in the last row leaned forward to hear a word.",
+      "a": "whisper",
+      "no": {
+       "dance": "fits-only-the-first-half",
+       "shout": "fits-neither"
+      }
+     },
+     {
+      "id": "plang",
+      "show": "The boy looked PLANG. He had grown so fast that his sleeves ended at the elbows.",
+      "a": "tall",
+      "no": {
+       "sad": "fits-only-the-first-half",
+       "very short": "fits-neither"
+      }
+     },
+     {
+      "id": "drobe",
+      "show": "Grandma DROBED her glasses. They lay on the table the whole time, and she searched the garden.",
+      "a": "was looking for",
+      "no": {
+       "cleaned": "fits-only-the-first-half",
+       "was wearing": "fits-neither"
+      }
+     },
+     {
+      "id": "quib",
+      "show": "The bread was QUIB. We had to saw at it, and a crumb chipped the plate.",
+      "a": "hard",
+      "no": {
+       "fresh": "fits-only-the-first-half",
+       "soft": "fits-neither"
+      }
+     },
+     {
+      "id": "snar",
+      "show": "The lake was SNAR this morning. The ducks stood on it and slid about.",
+      "a": "frozen",
+      "no": {
+       "calm": "fits-only-the-first-half",
+       "full of waves": "fits-neither"
+      }
+     },
+     {
+      "id": "hesk",
+      "show": "The clown put on a HESK. You could no longer see his nose, his mouth or his chin.",
+      "a": "a mask",
+      "no": {
+       "a pair of big shoes": "fits-only-the-first-half",
+       "a wristwatch": "fits-neither"
+      }
+     },
+     {
+      "id": "brin",
+      "show": "It began to BRIN. White flakes settled on the hedge.",
+      "a": "snow",
+      "no": {
+       "rain": "fits-only-the-first-half",
+       "get hot": "fits-neither"
+      }
+     },
+     {
+      "id": "tolp",
+      "show": "The TOLPY cat lay on the sofa. Her belly touched the floor on both sides when she got down.",
+      "a": "very fat",
+      "no": {
+       "sleepy": "fits-only-the-first-half",
+       "thin as a stick": "fits-neither"
+      }
+     },
+     {
+      "id": "wex",
+      "show": "Leo WEXED the letter. Then he held the two halves in his hands and was sorry.",
+      "a": "tore up",
+      "no": {
+       "read": "fits-only-the-first-half",
+       "forgot to write": "fits-neither"
+      }
+     },
+     {
+      "id": "garl",
+      "show": "Mr. Pell has a GARL. It wakes the whole street at sunrise and lays no eggs.",
+      "a": "a rooster",
+      "no": {
+       "a motorbike": "fits-only-the-first-half",
+       "a goldfish": "fits-neither"
+      }
+     },
+     {
+      "id": "ombic",
+      "show": "The new shoes were OMBIC. In size nine they would have been fine, but these were size six.",
+      "a": "too small",
+      "no": {
+       "too expensive": "fits-only-the-first-half",
+       "too large": "fits-neither"
+      }
+     },
+     {
+      "id": "nuv",
+      "show": "The room was NUV. Even our whispers came back from the bare walls.",
+      "a": "empty",
+      "no": {
+       "warm": "fits-only-the-first-half",
+       "packed with furniture": "fits-neither"
+      }
+     },
+     {
+      "id": "tave",
+      "show": "They TAVED the old bridge. Now there is only water, and people take the boat.",
+      "a": "took down",
+      "no": {
+       "painted": "fits-only-the-first-half",
+       "built": "fits-neither"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-word-that-comes-three-times",
+   "can": "revise",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "word": "gaunt",
+      "a": "A gaunt horse stood by the road.",
+      "b": "The gaunt horse had not eaten for days.",
+      "c": "You could count the ribs of the gaunt horse.",
+      "mean": "very thin, from hunger or illness"
+     },
+     {
+      "word": "reluctant",
+      "a": "Tim was reluctant to get into the water.",
+      "b": "He put in one toe, and then he looked for his towel.",
+      "c": "His sister, not reluctant at all, was already swimming.",
+      "mean": "not really wanting to do it"
+     },
+     {
+      "word": "dwindle",
+      "a": "The pile of wood began to dwindle.",
+      "b": "On Monday there were forty logs, on Friday nine.",
+      "c": "Soon the last log would be gone.",
+      "mean": "to become less and less"
+     },
+     {
+      "word": "abrupt",
+      "a": "The song had an abrupt ending.",
+      "b": "Everybody was still dancing when it was over.",
+      "c": "Nobody had expected it to stop there.",
+      "mean": "sudden"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the word: {word} | show or read only the first sentence: {a}",
+   "ask": "ask: what could it mean? say three things that would fit | show the second: {b} | which of your three can go? do you need a new one? | the third: {c} | say it in your own words | then look it up, or tell: {mean} | ask: after which sentence did you know enough to read on?",
+   "watch": [
+    {
+     "see": "has several guesses after the first sentence",
+     "means": "sees that it is still open",
+     "next": "ask: what would the next sentence have to tell?"
+    },
+    {
+     "see": "keeps the first guess whatever comes",
+     "means": "may not try it in the new sentence",
+     "next": "say the sentence with the guess in it"
+    },
+    {
+     "see": "gives a different word that means nearly the same",
+     "means": "right",
+     "next": "ask: is there a small difference?"
+    },
+    {
+     "see": "knows the word already",
+     "means": "then it is no riddle",
+     "next": "let your child play the one who asks, with you as the reader"
+    }
+   ],
+   "safety": "looking a word up online: a grown-up opens the page and stays near"
+  },
+  {
+   "id": "write-the-one-that-settles-it",
+   "can": "settle",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "The TREEB was on the table.",
+      "m": "a very old map",
+      "ex": "Its paper cracked at the folds, and half the roads on it were gone."
+     },
+     {
+      "s": "My uncle is a VARDLER.",
+      "m": "somebody who trains dogs",
+      "ex": "After one week with him any puppy sits when it is told to."
+     },
+     {
+      "s": "The room was QUAZZY.",
+      "m": "very cold",
+      "ex": "We kept our coats on, and our breath made little clouds."
+     },
+     {
+      "s": "She LOMMED the ball.",
+      "m": "lost",
+      "ex": "We looked behind every bush and never found it."
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the open sentence: {s} | tell only your child what the word means: {m}",
+   "ask": "first ask: how many other meanings would fit this sentence? find three | then your child adds one more sentence that settles it without saying the meaning | one way: {ex} | show both sentences to somebody: what does the word mean? which words told you?",
+   "watch": [
+    {
+     "see": "tells what happens because of it",
+     "means": "a strong clue",
+     "next": "ask: could it still mean something else?"
+    },
+    {
+     "see": "writes: it is a ...",
+     "means": "that settles it, too; books do it",
+     "next": "ask for one that only shows it"
+    },
+    {
+     "see": "the reader finds another meaning",
+     "means": "the sentence left a door open",
+     "next": "ask: which word would shut that door?"
+    },
+    {
+     "see": "wants to say it and not write",
+     "means": "fine",
+     "next": "write it down for your child"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "kinds of clue and their names": "vocabulary-context-clues",
+  "finding the clue word in a sentence, and word parts": "learning-vocabulary-from-context"
+ },
+ "sources": [
+  "https://www.readingrockets.org/blogs/shanahan-literacy/teaching-students-use-context (opened for the finished spec of vocabulary-context-clues, not again here)",
+  "https://doi.org/10.3102/00346543069003261 (page refused; abstract seen in a search summary only: about 15 of 100 unknown words; the number is not used in any text)"
+ ],
+ "lines": {
+  "open": "one word is made up; it is in capitals. does the sentence settle what it means, or do several meanings still fit?",
+  "open.y": "the sentence says what it is, or sets it against its opposite, so only one meaning is left",
+  "open.n": "nothing in the sentence chooses between them; put in two or three different words, and all of them work",
+  "second.zirp": "one word is made up; it is in capitals. read to the end: which meaning fits everything?",
+  "second.zirp.why": "a wide lamp would not fit either, but more room above helps only a tall one",
+  "second.lunk": "one word is made up; it is in capitals. read to the end: which meaning fits everything?",
+  "second.lunk.why": "it weighed next to nothing, so not heavy; her arms did not reach around it, so wide",
+  "second.morb": "one word is made up; it is in capitals. read to the end: which meaning fits everything?",
+  "second.morb.why": "one walks slowly on a steep path, too; the lamp tells that it was dark",
+  "second.frell": "one word is made up; it is in capitals. read to the end: which meaning fits everything?",
+  "second.frell.why": "an actor may dance, but nobody leans forward to hear a dance; it was very soft",
+  "second.plang": "one word is made up; it is in capitals. read to the end: which meaning fits everything?",
+  "second.plang.why": "sad would fit the first sentence; the sleeves tell that he had grown",
+  "second.drobe": "one word is made up; it is in capitals. read to the end: which meaning fits everything?",
+  "second.drobe.why": "one can clean glasses, but she searched the garden for them",
+  "second.quib": "one word is made up; it is in capitals. read to the end: which meaning fits everything?",
+  "second.quib.why": "sawing and a chipped plate tell how hard it was",
+  "second.snar": "one word is made up; it is in capitals. read to the end: which meaning fits everything?",
+  "second.snar.why": "calm fits the first sentence; ducks can stand and slide only on ice",
+  "second.hesk": "one word is made up; it is in capitals. read to the end: which meaning fits everything?",
+  "second.hesk.why": "a clown may put on shoes, but what hides nose, mouth and chin is a mask",
+  "second.brin": "one word is made up; it is in capitals. read to the end: which meaning fits everything?",
+  "second.brin.why": "rain can begin, too; white flakes tell that it was snow",
+  "second.tolp": "one word is made up; it is in capitals. read to the end: which meaning fits everything?",
+  "second.tolp.why": "sleepy fits the sofa; the belly tells more",
+  "second.wex": "one word is made up; it is in capitals. read to the end: which meaning fits everything?",
+  "second.wex.why": "one reads a letter, but two halves tell that it was torn",
+  "second.garl": "one word is made up; it is in capitals. read to the end: which meaning fits everything?",
+  "second.garl.why": "that it lays no eggs would be odd to say of a motorbike; it is a rooster",
+  "second.ombic": "one word is made up; it is in capitals. read to the end: which meaning fits everything?",
+  "second.ombic.why": "six is smaller than nine; the size is the trouble",
+  "second.nuv": "one word is made up; it is in capitals. read to the end: which meaning fits everything?",
+  "second.nuv.why": "bare walls and an echo tell of an empty room",
+  "second.tave": "one word is made up; it is in capitals. read to the end: which meaning fits everything?",
+  "second.tave.why": "one can paint a bridge, but afterward it would still be there"
+ }
+}

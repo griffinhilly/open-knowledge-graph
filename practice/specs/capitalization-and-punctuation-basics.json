@@ -1,0 +1,823 @@
+{
+ "topic": "capitalization-and-punctuation-basics",
+ "understand": {
+  "first": "the first word of a sentence takes a capital, and so does I",
+  "names": "names take a capital: people, pets, towns, countries, languages, days, months, holidays; words that only say what kind do not: my friend Omar, a city, last winter",
+  "family": "Grandma is a name when you could put Rosa in its place: good night, Grandma; my grandma is no name",
+  "seasons": "spring, summer, fall and winter are mostly written small",
+  "end": "a sentence ends with a period, a question mark or an exclamation point",
+  "comma": "a comma parts the name of the one you talk to: Can you hear, Mia? Can you hear Mia?",
+  "custom": "these are customs of English: German gives each noun a capital, Spanish writes days and months small, and some scripts have no capitals; some people and firms write their own name small"
+ },
+ "can": {
+  "capital": {
+   "claim": "recognize",
+   "does": "decides from the words around it if a word is a name"
+  },
+  "comma": {
+   "claim": "recognize",
+   "does": "tells by a comma if somebody is spoken to or spoken about"
+  },
+  "mend": {
+   "claim": "produce",
+   "does": "puts capitals and marks back and says what each one does"
+  },
+  "post": {
+   "claim": "transfer",
+   "does": "writes a card or a sign that a stranger can read"
+  }
+ },
+ "errors": {
+  "name-missed": {
+   "looks": "leaves a name small",
+   "suggests": "may hear it as a common word",
+   "next": "ask: is this the name of just one, or of any?"
+  },
+  "important-so-capital": {
+   "looks": "gives a capital to a word that is no name",
+   "suggests": "it feels important, or it often stands beside a name",
+   "next": "ask: could it be any of them?"
+  },
+  "comma-overlooked": {
+   "looks": "does not see what the comma does",
+   "suggests": "may read over it",
+   "next": "make a real stop at the comma: whom do you look at?"
+  },
+  "comma-imagined": {
+   "looks": "reads as if there were a comma",
+   "suggests": "may expect a call",
+   "next": "read it in one breath: whom do we hear, help or paint?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "start-or-i-missed": {
+   "looks": "leaves the first word of a sentence or the word I small",
+   "suggests": "may look for names only",
+   "next": "ask: does a sentence begin here, or is it the word I?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "capital-or-small",
+   "can": "capital",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "cap",
+    "groups": {
+     "c": "yes, a capital",
+     "s": "no, a small letter"
+    },
+    "items": [
+     {
+      "t": "my friend [omar]",
+      "g": "c",
+      "e": {
+       "s": "name-missed"
+      }
+     },
+     {
+      "t": "See you on [monday]!",
+      "g": "c",
+      "e": {
+       "s": "name-missed"
+      }
+     },
+     {
+      "t": "This is [aunt] Rosa.",
+      "g": "c",
+      "e": {
+       "s": "name-missed"
+      }
+     },
+     {
+      "t": "We flew to [peru].",
+      "g": "c",
+      "e": {
+       "s": "name-missed"
+      }
+     },
+     {
+      "t": "the month of [july]",
+      "g": "c",
+      "e": {
+       "s": "name-missed"
+      }
+     },
+     {
+      "t": "You and [i] are a team.",
+      "g": "c",
+      "e": {
+       "s": "start-or-i-missed"
+      }
+     },
+     {
+      "t": "a book in [spanish]",
+      "g": "c",
+      "e": {
+       "s": "name-missed"
+      }
+     },
+     {
+      "t": "Good night, [grandma]!",
+      "g": "c",
+      "e": {
+       "s": "name-missed"
+      }
+     },
+     {
+      "t": "the city of [lima]",
+      "g": "c",
+      "e": {
+       "s": "name-missed"
+      }
+     },
+     {
+      "t": "a letter from [dr.] Lin",
+      "g": "c",
+      "e": {
+       "s": "name-missed"
+      }
+     },
+     {
+      "t": "We live on [mill] Street.",
+      "g": "c",
+      "e": {
+       "s": "name-missed"
+      }
+     },
+     {
+      "t": "our dog [pip]",
+      "g": "c",
+      "e": {
+       "s": "name-missed"
+      }
+     },
+     {
+      "t": "the planet [mars]",
+      "g": "c",
+      "e": {
+       "s": "name-missed"
+      }
+     },
+     {
+      "t": "[the] bus is late.",
+      "g": "c",
+      "e": {
+       "s": "start-or-i-missed"
+      }
+     },
+     {
+      "t": "It rained. [we] got wet.",
+      "g": "c",
+      "e": {
+       "s": "start-or-i-missed"
+      }
+     },
+     {
+      "t": "the river [nile]",
+      "g": "c",
+      "e": {
+       "s": "name-missed"
+      }
+     },
+     {
+      "t": "Our teacher is [ms.] Sosa.",
+      "g": "c",
+      "e": {
+       "s": "name-missed"
+      }
+     },
+     {
+      "t": "the first of [may]",
+      "g": "c",
+      "e": {
+       "s": "name-missed"
+      }
+     },
+     {
+      "t": "a [french] song",
+      "g": "c",
+      "e": {
+       "s": "name-missed"
+      }
+     },
+     {
+      "t": "the [atlantic] Ocean",
+      "g": "c",
+      "e": {
+       "s": "name-missed"
+      }
+     },
+     {
+      "t": "Can [ben] come, too?",
+      "g": "c",
+      "e": {
+       "s": "name-missed"
+      }
+     },
+     {
+      "t": "my friend the [baker]",
+      "g": "s",
+      "e": {
+       "c": "important-so-capital"
+      }
+     },
+     {
+      "t": "See you the next [day]!",
+      "g": "s",
+      "e": {
+       "c": "important-so-capital"
+      }
+     },
+     {
+      "t": "This is my [aunt].",
+      "g": "s",
+      "e": {
+       "c": "important-so-capital"
+      }
+     },
+     {
+      "t": "We flew to another [country].",
+      "g": "s",
+      "e": {
+       "c": "important-so-capital"
+      }
+     },
+     {
+      "t": "the last [month] of the year",
+      "g": "s",
+      "e": {
+       "c": "important-so-capital"
+      }
+     },
+     {
+      "t": "You and [me] against the wind!",
+      "g": "s",
+      "e": {
+       "c": "important-so-capital"
+      },
+      "w": "word"
+     },
+     {
+      "t": "a book in two [languages]",
+      "g": "s",
+      "e": {
+       "c": "important-so-capital"
+      }
+     },
+     {
+      "t": "I told my [grandma].",
+      "g": "s",
+      "e": {
+       "c": "important-so-capital"
+      }
+     },
+     {
+      "t": "a very big [city]",
+      "g": "s",
+      "e": {
+       "c": "important-so-capital"
+      }
+     },
+     {
+      "t": "a letter from a [doctor]",
+      "g": "s",
+      "e": {
+       "c": "important-so-capital"
+      }
+     },
+     {
+      "t": "We live on a quiet [street].",
+      "g": "s",
+      "e": {
+       "c": "important-so-capital"
+      }
+     },
+     {
+      "t": "our old [dog]",
+      "g": "s",
+      "e": {
+       "c": "important-so-capital"
+      }
+     },
+     {
+      "t": "a red [planet]",
+      "g": "s",
+      "e": {
+       "c": "important-so-capital"
+      }
+     },
+     {
+      "t": "I think [the] bus is late.",
+      "g": "s",
+      "e": {
+       "c": "important-so-capital"
+      },
+      "w": "word"
+     },
+     {
+      "t": "It rained, and [we] got wet.",
+      "g": "s",
+      "e": {
+       "c": "important-so-capital"
+      },
+      "w": "word"
+     },
+     {
+      "t": "the long [river]",
+      "g": "s",
+      "e": {
+       "c": "important-so-capital"
+      }
+     },
+     {
+      "t": "Our [teacher] is ill.",
+      "g": "s",
+      "e": {
+       "c": "important-so-capital"
+      }
+     },
+     {
+      "t": "the first day of [spring]",
+      "g": "s",
+      "e": {
+       "c": "important-so-capital"
+      }
+     },
+     {
+      "t": "a new [song]",
+      "g": "s",
+      "e": {
+       "c": "important-so-capital"
+      }
+     },
+     {
+      "t": "the deep blue [ocean]",
+      "g": "s",
+      "e": {
+       "c": "important-so-capital"
+      }
+     },
+     {
+      "t": "We swim in the [summer].",
+      "g": "s",
+      "e": {
+       "c": "important-so-capital"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "spoken-to-or-about",
+   "can": "comma",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "whom",
+    "groups": {
+     "t": "spoken to",
+     "a": "spoken about"
+    },
+    "items": [
+     {
+      "t": "Can you hear, Mia?",
+      "g": "t",
+      "e": {
+       "a": "comma-overlooked"
+      }
+     },
+     {
+      "t": "Let's paint, Grandma!",
+      "g": "t",
+      "e": {
+       "a": "comma-overlooked"
+      }
+     },
+     {
+      "t": "I know, Ben.",
+      "g": "t",
+      "e": {
+       "a": "comma-overlooked"
+      }
+     },
+     {
+      "t": "Did you call, Dad?",
+      "g": "t",
+      "e": {
+       "a": "comma-overlooked"
+      }
+     },
+     {
+      "t": "We can help, Rosa.",
+      "g": "t",
+      "e": {
+       "a": "comma-overlooked"
+      }
+     },
+     {
+      "t": "Do not forget, Omar.",
+      "g": "t",
+      "e": {
+       "a": "comma-overlooked"
+      }
+     },
+     {
+      "t": "Please watch, Mom.",
+      "g": "t",
+      "e": {
+       "a": "comma-overlooked"
+      }
+     },
+     {
+      "t": "Shall we follow, Kofi?",
+      "g": "t",
+      "e": {
+       "a": "comma-overlooked"
+      }
+     },
+     {
+      "t": "I will draw, Lin.",
+      "g": "t",
+      "e": {
+       "a": "comma-overlooked"
+      }
+     },
+     {
+      "t": "Did you see, Zara?",
+      "g": "t",
+      "e": {
+       "a": "comma-overlooked"
+      }
+     },
+     {
+      "t": "I can teach, Noor.",
+      "g": "t",
+      "e": {
+       "a": "comma-overlooked"
+      }
+     },
+     {
+      "t": "Somebody pushed, Sam.",
+      "g": "t",
+      "e": {
+       "a": "comma-overlooked"
+      }
+     },
+     {
+      "t": "I do not understand, Ana.",
+      "g": "t",
+      "e": {
+       "a": "comma-overlooked"
+      }
+     },
+     {
+      "t": "Did you ask, Mei?",
+      "g": "t",
+      "e": {
+       "a": "comma-overlooked"
+      }
+     },
+     {
+      "t": "Do you remember, Fatima?",
+      "g": "t",
+      "e": {
+       "a": "comma-overlooked"
+      }
+     },
+     {
+      "t": "Can we join, Luis?",
+      "g": "t",
+      "e": {
+       "a": "comma-overlooked"
+      }
+     },
+     {
+      "t": "May we visit, Aunt Bea?",
+      "g": "t",
+      "e": {
+       "a": "comma-overlooked"
+      }
+     },
+     {
+      "t": "Who called, Hana?",
+      "g": "t",
+      "e": {
+       "a": "comma-overlooked"
+      }
+     },
+     {
+      "t": "You may stop, Kenji.",
+      "g": "t",
+      "e": {
+       "a": "comma-overlooked"
+      }
+     },
+     {
+      "t": "We cannot leave, Priya.",
+      "g": "t",
+      "e": {
+       "a": "comma-overlooked"
+      }
+     },
+     {
+      "t": "Did you wake, Amina?",
+      "g": "t",
+      "e": {
+       "a": "comma-overlooked"
+      }
+     },
+     {
+      "t": "Can you hear Mia?",
+      "g": "a",
+      "e": {
+       "t": "comma-imagined"
+      }
+     },
+     {
+      "t": "Let's paint Grandma!",
+      "g": "a",
+      "e": {
+       "t": "comma-imagined"
+      }
+     },
+     {
+      "t": "I know Ben.",
+      "g": "a",
+      "e": {
+       "t": "comma-imagined"
+      }
+     },
+     {
+      "t": "Did you call Dad?",
+      "g": "a",
+      "e": {
+       "t": "comma-imagined"
+      }
+     },
+     {
+      "t": "We can help Rosa.",
+      "g": "a",
+      "e": {
+       "t": "comma-imagined"
+      }
+     },
+     {
+      "t": "Do not forget Omar.",
+      "g": "a",
+      "e": {
+       "t": "comma-imagined"
+      }
+     },
+     {
+      "t": "Please watch Mom.",
+      "g": "a",
+      "e": {
+       "t": "comma-imagined"
+      }
+     },
+     {
+      "t": "Shall we follow Kofi?",
+      "g": "a",
+      "e": {
+       "t": "comma-imagined"
+      }
+     },
+     {
+      "t": "I will draw Lin.",
+      "g": "a",
+      "e": {
+       "t": "comma-imagined"
+      }
+     },
+     {
+      "t": "Did you see Zara?",
+      "g": "a",
+      "e": {
+       "t": "comma-imagined"
+      }
+     },
+     {
+      "t": "I can teach Noor.",
+      "g": "a",
+      "e": {
+       "t": "comma-imagined"
+      }
+     },
+     {
+      "t": "Somebody pushed Sam.",
+      "g": "a",
+      "e": {
+       "t": "comma-imagined"
+      }
+     },
+     {
+      "t": "I do not understand Ana.",
+      "g": "a",
+      "e": {
+       "t": "comma-imagined"
+      }
+     },
+     {
+      "t": "Did you ask Mei?",
+      "g": "a",
+      "e": {
+       "t": "comma-imagined"
+      }
+     },
+     {
+      "t": "Do you remember Fatima?",
+      "g": "a",
+      "e": {
+       "t": "comma-imagined"
+      }
+     },
+     {
+      "t": "Can we join Luis?",
+      "g": "a",
+      "e": {
+       "t": "comma-imagined"
+      }
+     },
+     {
+      "t": "May we visit Aunt Bea?",
+      "g": "a",
+      "e": {
+       "t": "comma-imagined"
+      }
+     },
+     {
+      "t": "Who called Hana?",
+      "g": "a",
+      "e": {
+       "t": "comma-imagined"
+      }
+     },
+     {
+      "t": "You may stop Kenji.",
+      "g": "a",
+      "e": {
+       "t": "comma-imagined"
+      }
+     },
+     {
+      "t": "We cannot leave Priya.",
+      "g": "a",
+      "e": {
+       "t": "comma-imagined"
+      }
+     },
+     {
+      "t": "Did you wake Amina?",
+      "g": "a",
+      "e": {
+       "t": "comma-imagined"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-machine-that-lost-its-keys",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "on monday omar and i went to the lake it was cold did you ever swim in april",
+      "a": "On Monday Omar and I went to the lake. It was cold. Did you ever swim in April?",
+      "n": "seven capitals and three end marks"
+     },
+     {
+      "b": "my aunt lives in lima she speaks spanish and french last summer she sent us a kite",
+      "a": "My aunt lives in Lima. She speaks Spanish and French. Last summer she sent us a kite.",
+      "n": "six capitals and three end marks"
+     },
+     {
+      "b": "help the goat is in the kitchen where is dad i cannot stop it",
+      "a": "Help! The goat is in the kitchen. Where is Dad? I cannot stop it.",
+      "n": "five capitals and four end marks"
+     }
+    ]
+   },
+   "materials": "paper and two colored pencils",
+   "setup": "write it just like this: {b}",
+   "ask": "say: an old machine wrote this; its keys for capitals and marks are broken | child reads it aloud and hears where one thought stops | puts the end marks in with one color, the capitals with the other | to check: {n} | one way: {a} | ask at each capital: a beginning, a name, or I?",
+   "watch": [
+    {
+     "see": "gives aunt or summer a capital",
+     "means": "they stand near names",
+     "next": "ask: is it a name, or a kind?"
+    },
+    {
+     "see": "sets a mark at another place that works",
+     "means": "some texts can be cut in two ways",
+     "next": "read it aloud: is each part whole?"
+    },
+    {
+     "see": "uses an exclamation point where you had a period",
+     "means": "the writer chooses",
+     "next": "ask: how loud is it?"
+    },
+    {
+     "see": "forgets the capital after a mark",
+     "means": "busy with the mark",
+     "next": "go from mark to mark: what comes next?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-card-for-a-stranger",
+   "can": "post",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "a sign for the door: a sleeping baby",
+      "n": "what should people do? thank them",
+      "e": "Please do not ring. The baby is asleep. Thank you!"
+     },
+     {
+      "w": "a card to a made-up friend in another country",
+      "n": "who writes, which day, one question",
+      "e": "Hello, Mei! On Sunday we saw a whale. Do you live near the sea? Yours, Ben"
+     },
+     {
+      "w": "a note for a finder: a lost glove",
+      "n": "what it looks like, on which day, whom to ask at school",
+      "e": "Lost on Friday: one red glove. Please bring it to Ms. Sosa. Thank you!"
+     }
+    ]
+   },
+   "materials": "a card or paper, a pencil",
+   "setup": "choose together: {w}",
+   "ask": "child writes it so that somebody who does not know you understands it | it should tell: {n} | for example: {e} | reads it with a finger: a capital at each beginning and each name? a mark at each end? | then cover the marks: what gets harder? | ask: which mark would you miss the most?",
+   "watch": [
+    {
+     "see": "writes all in capitals, like a sign",
+     "means": "signs often do that",
+     "next": "ask: and in a letter? it can look like shouting"
+    },
+    {
+     "see": "spells a word in an own way",
+     "means": "not the point here",
+     "next": "leave it, or help if asked"
+    },
+    {
+     "see": "writes with the habits of another language",
+     "means": "days are small in Spanish, nouns are large in German",
+     "next": "say: each language has its custom; this one is English"
+    },
+    {
+     "see": "leaves out the last mark",
+     "means": "on many signs that is usual",
+     "next": "ask: where is it needed?"
+    }
+   ],
+   "safety": "made-up names in the card; no real address or phone number on a note that hangs outside"
+  }
+ ],
+ "left_out": {
+  "which end mark": "punctuation-basics and exclamatory-sentences have games",
+  "commas in a list": "punctuation-basics",
+  "capitals in titles of books": "books of rules differ"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/mechanics/help_with_capitals.html",
+  "https://owl.purdue.edu/owl/general_writing/punctuation/commas/index.html (opened by an earlier batch, not by this one)"
+ ],
+ "lines": {
+  "cap": "does the word in brackets need a capital letter?",
+  "cap.c": "it is a name, the word I, or the first word of a sentence",
+  "cap.s": "it only says what kind of person, place, thing or time; it is no name and does not begin the sentence",
+  "whom": "is the person with the name spoken to, or spoken about?",
+  "whom.t": "the comma parts the name from the rest: somebody calls this person by name",
+  "whom.a": "no comma: the name belongs to the verb: that is the one we hear, help, paint or call",
+  "cap.word": "it is no name, and no sentence begins with it here; of such small words only I always has a capital"
+ }
+}

@@ -27,60 +27,84 @@ status: validated
 # Semicolons, Colons, and Internal Punctuation
 
 ## Core Idea
-A semicolon joins two closely related independent clauses without a conjunction, signaling a stronger connection than a period but a fuller pause than a comma. A colon introduces a list, explanation, or elaboration when what follows amplifies what precedes it; the clause before a colon must be independent. Correct use of these marks reflects precise understanding of clause relationships.
+A semicolon joins two whole sentences that belong close together: “The rain stopped; the birds sang.” A colon tells your reader that something is coming: “We need three things: rice, beans and salt.” In school writing, a whole sentence stands before the colon. You can always use a period where a semicolon joins two sentences.
 
 ## How It's Best Learned
-Apply the 'substitution test': can a period replace the semicolon without breaking grammar? If yes, the semicolon is correctly used. For colons, check that the preceding text is a complete sentence.
+1. Write two short sentences that belong together: “Ana likes tea. Omar likes milk.”
+2. Turn the first period into a semicolon and make the next letter small. A name such as Omar keeps its capital.
+3. Test it. Can you put the period back? Then the semicolon is right.
+4. For a colon, write a beginning that is whole and promises something, such as “I have three pets”.
+5. Cover the end. Is the beginning a whole sentence? The words “We need” are not, so write “We need rice and beans” with no mark.
+6. Look in a book for both marks and say what each one does.
+
+If you are stuck, use a period. It is never wrong between two whole sentences.
 
 ## Common Misconceptions
-- Using a semicolon anywhere a comma seems too light and a period too heavy, without checking clause status.
-- Placing a colon after a verb or preposition (She enjoys: reading and hiking) — the clause before the colon must be grammatically complete.
+- You use a semicolon as a strong comma, as in “When it rained; we stayed in.” The first half is no whole sentence, so a comma is right.
+- You put a colon before each list. Leave it out after words such as “are”, “is”, “with” or “such as”: “My favorite colors are red and blue.”
+- You put a semicolon before “and”. A comma is usual there.
+- You put only a comma before “however” between two whole sentences. Use a semicolon or a period there.
+- You think good writers need many semicolons. Some use hardly any.
 
 ## Questions
 
 ```yaml
-- question: "Which sentence uses a semicolon correctly?"
+- question: "Which sentence uses the semicolon as school writing does?"
   type: multiple-choice
   options:
-    - "She packed her bag; because it was getting late."
-    - "The storm was fierce; trees snapped under the wind."
-    - "He enjoys three things; hiking, reading, and cooking."
-    - "I was tired; but I stayed awake."
-  answer: 1
-  explanation: "A semicolon must connect two independent clauses — two groups of words that could each stand alone as a sentence. Option B is correct: 'The storm was fierce' and 'trees snapped under the wind' are both independent clauses. Option A fails because 'because it was getting late' is a dependent clause. Option C should use a colon to introduce the list, not a semicolon. Option D should use a comma before 'but,' not a semicolon."
+    - "I packed my bag; because it was late."
+    - "We need three things; rice, beans and salt."
+    - "I was tired; and hungry too."
+    - "The wind was strong; trees fell."
+  answer: 3
+  explanation: "Both sides can stand alone. A colon belongs before the list, and neither “because it was late” nor “and hungry too” can stand alone."
 
-- question: "A student writes: 'My three favorite subjects are: math, science, and art.' Is the colon used correctly?"
+- question: "In which sentence can a colon stand in place of the line?"
   type: multiple-choice
   options:
-    - "Yes — the colon correctly introduces a list"
-    - "No — the clause before the colon is not complete because 'are' requires a complement to finish the sentence"
-    - "No — colons can only introduce a single item, not a list of three"
-    - "Yes — any time you introduce a list, a colon is appropriate"
-  answer: 1
-  explanation: "The clause before a colon must be a grammatically complete, independent sentence. 'My three favorite subjects are' is not complete — 'are' is a linking verb that requires its complement. A correct version: 'I have three favorite subjects: math, science, and art.' The clause 'I have three favorite subjects' stands alone, so the colon is legitimate."
+    - "We need _ rice, beans and a very big pot."
+    - "She plays _ the drums."
+    - "I have three pets _ a cat, a dog and a goat."
+    - "My colors are _ red and blue."
+  answer: 2
+  explanation: "“I have three pets” is a whole sentence and promises something. The other beginnings are not finished."
 
-- question: "A semicolon can always be replaced with a period and have both resulting sentences remain grammatically correct."
+- question: "Between two whole sentences you can use a period in place of a semicolon."
   type: true-false
   answer: true
-  explanation: "This is the 'period substitution test' for semicolons. Because a semicolon joins two independent clauses, each clause can stand alone as its own sentence. If replacing the semicolon with a period breaks the grammar of either half, the semicolon was used incorrectly — one of the clauses was not truly independent. This test is the most reliable way to check semicolon usage."
+  explanation: "That is the test. A semicolon does another job only in a list with commas inside."
 
-- question: "A colon and a semicolon are interchangeable when you want to create a pause before additional information."
+- question: "A semicolon and a colon do the same job, so you can swap them."
   type: true-false
   answer: false
-  explanation: "Semicolons and colons serve distinct purposes and are not interchangeable. A semicolon joins two parallel independent clauses of roughly equal weight. A colon announces that what follows will elaborate or specify what came before — and requires a complete independent clause before it. Using one where the other belongs produces a grammatically wrong or logically muddled sentence."
+  explanation: "A semicolon joins two whole sentences. A colon says “here it comes”. So you cannot swap them."
 
-- question: "Why is 'She enjoys: hiking, reading, and cooking' incorrect, even though a colon is being used to introduce a list?"
+- question: "Why is there no colon in “She likes soup, bread and plums”?"
   type: short-answer
-  answer: "Because the clause before the colon ('She enjoys') is not grammatically complete — 'enjoys' is a transitive verb that requires its object to finish the sentence. A colon must be preceded by an independent clause. A correct version: 'She has three hobbies: hiking, reading, and cooking.'"
-  explanation: "Placing a colon directly after a verb or preposition (enjoys:, is:, such as:) violates the rule that what precedes a colon must stand alone as a sentence. The test: can the text before the colon be a complete sentence on its own? If not, the colon is misplaced."
+  answer: "“She likes” is not finished, so the list belongs right to it. With a colon, write: “She likes three things: soup, bread and plums.”"
+  explanation: "Cover the list. What is left must be a whole sentence."
 ```
 
 ## Explainer
 
-You already know what an independent clause is — a group of words with a subject and a verb that can stand alone as a sentence. You've also worked with compound sentences, which join two independent clauses together. The question this topic addresses is: once you have two closely related complete thoughts, how do you punctuate the join? A period fully separates them; a comma-plus-conjunction links them; but sometimes neither option quite captures the relationship you intend. That's where semicolons and colons earn their place.
+Two marks look alike and do different jobs.
 
-A **semicolon** connects two independent clauses that are so closely related the writer wants to hold them in the same sentence — more tightly than a period allows, but without subordinating one to the other. "The experiment failed; the results were inconclusive." Both clauses are grammatically complete, topically paired, and of roughly equal weight. The semicolon says: these belong together, and neither one is subordinate to the other. The test is simple: replace the semicolon with a period. If both sentences are still grammatically correct and the logic still holds, the semicolon was legitimate. If one half can't stand alone, the semicolon is wrong.
+A **semicolon** (**;**) is a handshake between two whole sentences: **Some birds fly south; others stay all winter.**
 
-A **colon** does something different: it announces that what follows will amplify, explain, or specify what came before. "She had one overriding concern: time." The clause before the colon makes a claim or introduces a category; the colon says "and here it is." The clause before a colon must be grammatically complete — that's the critical constraint. "She was worried about: time" fails because "she was worried about" is not an independent clause; the verb "was worried" requires its complement. "She had one concern: time" works because "she had one concern" stands on its own.
+Test it this way. If a period could stand there, the semicolon is right.
 
-The two marks serve distinct purposes and aren't interchangeable. A semicolon creates balance between two parallel statements; a colon creates direction from a setup toward a payoff. If you're joining two statements of equal weight, reach for the semicolon. If the second part explains or enumerates the first, reach for the colon. When you're unsure, read the sentence aloud: a semicolon introduces a slight pause before a parallel thought; a colon introduces a slight lift of anticipation before the reveal.
+No small joining word is needed. With **and, but** or **so**, write a comma: **Some fly south, but others stay.**
+
+The words **however** and **therefore** do not join like that: **It was late; however, nobody slept.**
+
+A **colon** (**:**) is a drum roll that says here it comes: **We need three things: rice, beans and salt.** Here is another: **I know why the dog is happy: it has found the cheese.**
+
+The sentence before the colon is whole. Cover the end and see.
+
+That is why these have no colon: **We need rice, beans and salt. My favorite colors are red and blue.**
+
+A semicolon has a second job in a list with commas inside: **We met Ana, a pilot; Ben, a cook; and Mei, a nurse.**
+
+You also see a colon in **8:15**. In America it follows the greeting of a formal letter: **Dear Ms. Lin:**
+
+Books of rules differ on a small or capital letter after a colon. Stay with one way.

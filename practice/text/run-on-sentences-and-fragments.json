@@ -1,0 +1,126 @@
+{
+ "title": "Run-ons and fragments",
+ "intro": "Your child is learning to tell a whole sentence from a piece of one, and from two sentences that have run together.",
+ "errors": {
+  "comma-is-enough": {
+   "means": "Your child has learned that a comma marks a pause.",
+   "next": "Read each side alone. If both are whole, the comma needs a helper."
+  },
+  "long-means-run-on": {
+   "means": "Your child may be going by the length, or may take two verbs for two sentences.",
+   "next": "Count the whole sentences in it, and look at how they are joined."
+  },
+  "short-means-fragment": {
+   "means": "Your child may be going by the length.",
+   "next": "Ask, \"Who does what? Is that all there?\""
+  },
+  "long-means-complete": {
+   "means": "A piece can look whole, above all when it has a subject and a verb.",
+   "next": "Ask, \"Who does what? And what happened then?\""
+  },
+  "stops-too-early": {
+   "means": "Your child may take the first noun and verb for the whole sentence.",
+   "next": "Read on and ask, \"Does the next word still belong to the first sentence?\""
+  },
+  "stops-too-late": {
+   "means": "Your child may read on without a stop.",
+   "next": "Ask, \"Who begins to do something new?\""
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups are not clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "taps-another-word": {
+   "means": "Your child may be guessing, or may not know the question yet.",
+   "next": "Read the sentence aloud and ask the question again, word by word."
+  },
+  "two-read-as-one": {
+   "means": "Your child may read on without hearing that a new sentence begins.",
+   "next": "Read it aloud and ask, \"Where does somebody begin to do something new?\""
+  }
+ },
+ "tasks": {
+  "right-run-on-or-fragment": {
+   "title": "Right, run-on or fragment?",
+   "about": "This checks whether your child can tell right sentences, run-ons and fragments apart, also long ones."
+  },
+  "where-is-the-seam": {
+   "title": "Where is the seam?",
+   "about": "This checks whether your child can find the place where the first sentence ends."
+  },
+  "four-ways-to-mend": {
+   "title": "Four ways to mend",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this just as it stands: {l}",
+   "say": "Say, \"Find the seam. Then mend it in as many ways as you can.\" Your child can use a period, a comma with 'and', 'but' or 'so', a semicolon, or a word such as 'because', 'when' or 'although'. Some ways: {a} Read them aloud. Ask, \"Which is best if the second half is a surprise? Which one tells the reason? Which one is the calmest?\"",
+   "values": {
+    "The road was icy. We walked slowly. / The road was icy, so we walked slowly. / The road was icy; we walked slowly. / Because the road was icy, we walked slowly.": "The road was icy. We walked slowly. Or: The road was icy, so we walked slowly. Or: The road was icy; we walked slowly. Or: Because the road was icy, we walked slowly.",
+    "I called. You did not hear me. / I called, but you did not hear me. / I called; you did not hear me. / Although I called, you did not hear me.": "I called. You did not hear me. Or: I called, but you did not hear me. Or: I called; you did not hear me. Or: Although I called, you did not hear me.",
+    "The bus stopped. A goat got on. / The bus stopped, and a goat got on. / The bus stopped; a goat got on. / When the bus stopped, a goat got on.": "The bus stopped. A goat got on. Or: The bus stopped, and a goat got on. Or: The bus stopped; a goat got on. Or: When the bus stopped, a goat got on."
+   },
+   "watch": [
+    {
+     "see": "Puts a comma and stops there.",
+     "means": "Your child feels the pause, but the comma alone is too weak in school writing.",
+     "next": "Say, \"Give the comma a helper: 'and', 'but' or 'so'.\""
+    },
+    {
+     "see": "Uses \"and\" for all of them.",
+     "means": "It joins, and says little.",
+     "next": "Ask, \"What do the two halves have to do with each other?\""
+    },
+    {
+     "see": "Changes the words.",
+     "means": "That is fine, if the meaning stays.",
+     "next": "Ask, \"Does it still say the same?\""
+    },
+    {
+     "see": "Says that a book has a comma alone.",
+     "means": "Some writers do it on purpose, mostly with short sentences.",
+     "next": "Say, \"They choose it. School texts ask for the other way.\""
+    }
+   ]
+  },
+  "read-it-from-the-end": {
+   "title": "Read it from the end",
+   "materials": "Paper, a pencil and a card to cover lines.",
+   "setup": "Write this just as it stands: {x}",
+   "say": "Say, \"Editors have a trick. Read from the end, one sentence at a time, and cover the rest.\" Your child reads the last one alone. Ask, \"Is it whole? Is it only one?\" Then go to the one before. Your child marks pieces and run-ons and mends them. One view: {a} Ask, \"Is any of them there on purpose? Who is the reader?\" Then do the same with a text that your child wrote.",
+   "values": {
+    "Because of the long way is a piece: join it to the first sentence; the bus was full, so we had to stand": "\"Because of the long way\" is a piece, so join it to the first sentence. Write \"The bus was full, so we had to stand.\"",
+    "it is an ad: the pieces are there on purpose; a letter would need whole sentences; the comma before it could be a period": "it is an ad, so the pieces are there on purpose. A letter would need whole sentences. The comma before \"it even floats\" could be a period.",
+    "My cousin has a boat. It is green; Which took two days belongs to the sentence before: in May, which took two days": "write \"My cousin has a boat. It is green.\" The piece \"Which took two days\" belongs to the sentence before: \"We painted it in May, which took two days.\""
+   },
+   "watch": [
+    {
+     "see": "Finds more this way than from the start.",
+     "means": "Your child may see that the story in the head hides the gaps.",
+     "next": "Use it on each text from now on."
+    },
+    {
+     "see": "Mends the ad too.",
+     "means": "That is right for a letter. An ad may do as it likes.",
+     "next": "Ask, \"Which one would sell the lamp?\""
+    },
+    {
+     "see": "Mends a piece by joining it to its neighbor.",
+     "means": "That is often the easiest way.",
+     "next": "Ask, \"Which mark goes between them?\""
+    },
+    {
+     "see": "Is upset about marks in a text of their own.",
+     "means": "It is still a first try.",
+     "next": "Let your child find them alone, and look at one kind at a time."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "kind": "What would a school editor say? Tap one. Then tap the check mark.",
+  "kind.w": "These are whole sentences, joined or parted in a way that school writing uses.",
+  "kind.r": "Both sides can stand alone. A comma by itself, or nothing at all, does not join them.",
+  "kind.f": "Read it alone. Ask what about it, who does it, or what then. Something is missing.",
+  "seam": "Two sentences ran together. Tap the last word of the first one. Then tap the check mark.",
+  "seam.why": "Here the first sentence is complete, and the next word begins a new one."
+ }
+}

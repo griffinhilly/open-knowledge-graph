@@ -1,0 +1,111 @@
+{
+ "title": "Comparing fractions with 1 on top",
+ "intro": "Your child is learning why a larger bottom number means a smaller fraction when the top is 1. On a number line, such fractions come closer and closer to 0.",
+ "errors": {
+  "bigger-bottom-is-bigger": {
+   "means": "A fraction like 1/8 is taken for more than 1/6. Your child may go by the size of the bottom number.",
+   "next": "Cut one strip into 6 parts and an equal one into 8, and compare one part of each."
+  },
+  "counts-from-the-wrong-end": {
+   "means": "The place is counted back from the far end of the line. Your child may start at the nearer end.",
+   "next": "Ask, \"Where does the line begin?\""
+  },
+  "one-part-off": {
+   "means": "The answer is one part too many or too few. Your child may have lost count.",
+   "next": "Draw the line and touch each part."
+  },
+  "mixes-one-pair": {
+   "means": "Two of the three fractions are out of order. Your child may not have compared each pair.",
+   "next": "Take two at a time and ask, \"Which is the smaller piece?\""
+  },
+  "takes-the-bottom-for-the-place": {
+   "means": "The bottom number is read as a length, such as 1/5 at 5 cm.",
+   "next": "Ask, \"How many equal steps does the line get? How long is one?\""
+  },
+  "takes-away-the-bottom-number": {
+   "means": "The bottom number is taken away from the length. Your child may see a number to take away, not a number of parts.",
+   "next": "Fold a strip into that many parts."
+  }
+ },
+ "tasks": {
+  "which-row-is-in-order": {
+   "title": "Which row is right",
+   "about": "This checks whether your child can pick the row of fractions that is in the order asked for."
+  },
+  "how-far-from-zero": {
+   "title": "How far from 0",
+   "about": "This checks whether your child can find where a fraction with 1 on top lies on a line."
+  },
+  "fractions-on-a-long-strip": {
+   "title": "Fractions on a long strip",
+   "materials": "A strip of paper 120 cm long, taped together from sheets, a ruler or tape measure, a pencil and small paper notes.",
+   "setup": "Put the strip on the floor. Write 0 at its left end and 1 at its right end. Write {fs} on notes.",
+   "say": "Say, \"Put each note where it belongs. First by eye, then measure.\" Answer: {ans}. Ask, \"Where are the notes close together? Why there?\" Then ask, \"Is there room for one more between 0 and your last note? Which fraction?\"",
+   "watch": [
+    {
+     "see": "Divides 120 by the bottom number.",
+     "means": "Your child may know what the bottom number asks for.",
+     "next": "Ask, \"Where would 1/60 lie?\""
+    },
+    {
+     "see": "Puts the notes at even distances.",
+     "means": "Your child may see a row of numbers and not their size.",
+     "next": "Measure one of them together."
+    },
+    {
+     "see": "Puts the largest bottom number farthest to the right.",
+     "means": "Your child may go by the size of the bottom number.",
+     "next": "Ask, \"One step of how many?\""
+    },
+    {
+     "see": "Says that there is always room for one more.",
+     "means": "That is right, forever.",
+     "next": "Ask, \"How close to 0 can we get?\""
+    }
+   ],
+   "safety": "Keep the strip out of the walkway: paper slides."
+  },
+  "what-would-you-tell-them": {
+   "title": "What would you say",
+   "materials": "Paper and a pencil.",
+   "setup": "Get ready to read the words in the voice of somebody who is quite sure.",
+   "say": "Say, \"Here is what somebody said: {says}\" Then ask, \"What would you tell them? You may draw.\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Draws the same whole twice and cuts it both ways.",
+     "means": "This is a proof anybody can see.",
+     "next": "Ask, \"Could you say it without a drawing?\""
+    },
+    {
+     "see": "Says only that it is wrong.",
+     "means": "{v}",
+     "next": "Ask, \"{g}\""
+    },
+    {
+     "see": "Uses the rule: larger bottom number, smaller fraction.",
+     "means": "That is right as long as the top and the whole are the same.",
+     "next": "Ask, \"And why is that so?\""
+    },
+    {
+     "see": "Asks whether the wholes are the same.",
+     "means": "That is a sharp question.",
+     "next": "Ask, \"Could it be true with two different wholes?\""
+    }
+   ],
+   "values": {
+    "knows it, but cannot yet help the other one": "Your child knows it, but cannot yet help the other one.",
+    "not so fast: with a longer ribbon it can be true": "Not so fast: with a longer ribbon it can be true.",
+    "what may they have been thinking of?": "What may they have been thinking of?",
+    "how long was each ribbon?": "How long was each ribbon?"
+   }
+  }
+ },
+ "lines": {
+  "row.up": "Which row goes from the smallest to the largest? Tap one. Then tap the check mark.",
+  "row.up.why": "With 1 on top, the largest bottom number is the smallest fraction, because the whole is cut into more parts. So the row begins with the largest bottom number.",
+  "row.down": "Which row goes from the largest to the smallest? Tap one. Then tap the check mark.",
+  "row.down.why": "With 1 on top, the smallest bottom number is the largest fraction, because the whole is cut into fewer parts. So the row begins with the smallest bottom number.",
+  "far.at": "Where does the fraction lie? Tap one. Then tap the check mark.",
+  "far.at.why": "The bottom number tells how many equal steps to cut the line into. The fraction lies at the end of the first step. For example, 60 ÷ 5 = 12, so on a 60 cm line 1/5 lies at 12 cm."
+ }
+}

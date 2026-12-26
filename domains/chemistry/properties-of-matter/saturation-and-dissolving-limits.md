@@ -20,34 +20,43 @@ status: validated
 # Saturation: When No More Will Dissolve
 
 ## Core Idea
-There is a limit to how much solute you can dissolve in a solvent. If you keep adding sugar to a glass of water, eventually the sugar stops dissolving and starts piling up at the bottom. At that point, the solution is saturated — it is holding as much solute as it possibly can. Warming the water usually lets you dissolve more, and cooling it makes some solute come back out. The saturation limit depends on both the substance and the temperature.
+A cup of water can dissolve only so much salt or sugar, and the rest stays on the bottom. Then we say the water is saturated. The stuff that dissolves is called the solute, and the water is called the solvent. Warm water takes clearly more sugar than cold water, while for salt warmth changes almost nothing. When warm sugar water cools, some sugar comes out again.
 
 ## How It's Best Learned
-Have students add sugar to water one teaspoon at a time, stirring after each spoonful, and record when the sugar stops dissolving. Repeat with warm water to show that more sugar dissolves at higher temperatures. Compare different solutes (salt vs. sugar) to show they have different saturation points.
+1. Put a quarter cup of cool water into a clear plastic cup.
+2. Stir in salt, one level teaspoon at a time, and make a mark for each one that vanishes. After 3 or 4, some stays on the bottom. The water is saturated.
+3. Add another quarter cup of water. What happens to the rest?
+4. Now take one tablespoon of water and sugar. About 6 or more teaspoons vanish, for each stuff has its own limit.
+5. Try salt again with lukewarm water, never hot. There is almost no difference. With sugar, warm water takes clearly more.
+6. Pour some salt water on a plate and let it dry. Crystals come back.
+
+Nobody drinks or tastes the salt water, since so much salt is harmful. Keep salt and salt water from small children and pets, and pour it away after. Keep it out of eyes and cuts. Use plastic, not glass, and wipe up spills at once. Empty every cup and bowl after, and never leave water standing where a small child can reach it: a small child can drown even in a little water. Hot or boiling water and hot sugar are for grown-ups only.
+
+If you are stuck, ask whether it is still getting less while you stir. If not, the water is full.
 
 ## Common Misconceptions
 - Thinking you can dissolve an unlimited amount of any solute if you stir hard enough.
 - Believing the undissolved solute at the bottom is different from the dissolved solute.
-- Not realizing that temperature changes the saturation limit.
+- Thinking that warmth changes every limit alike. It changes the limit for sugar a lot, for salt hardly at all.
 - Thinking all substances have the same saturation point in water.
 
 ## Questions
 
 ```yaml
-- question: "You keep adding salt to a cup of water and stirring. Eventually, salt starts sitting at the bottom no matter how much you stir. What has happened?"
+- question: "You keep adding salt to a cup of water and stirring. In the end salt lies on the bottom, however long you stir. What has happened?"
   type: multiple-choice
   options:
-    - "The water is broken and can no longer dissolve salt"
-    - "The solution is saturated — the water is holding the maximum amount of salt it can"
-    - "You are stirring in the wrong direction"
-    - "The salt at the bottom is a different kind of salt that does not dissolve"
+    - "The water is worn out from stirring and has to rest for a while"
+    - "The water has taken as much salt as this much water can take"
+    - "You must stir the other way round, so that the last salt dissolves"
+    - "The salt on the bottom is another kind that never dissolves"
   answer: 1
-  explanation: "The solution has reached saturation. Every solvent can only hold a certain amount of a given solute at a given temperature. Once that limit is reached, adding more solute just leaves it undissolved at the bottom. The water is not broken — it is simply full."
+  explanation: "The water is saturated: at this temperature this much water takes no more salt. With more water the rest would dissolve too, for it is the same salt."
 
-- question: "Heating water allows you to dissolve more sugar in it."
+- question: "Warm water can dissolve more sugar than the same amount of cold water."
   type: true-false
   answer: true
-  explanation: "True. For most solids like sugar and salt, warm water can dissolve more solute than cold water. The warmer water particles move faster and can pull apart more solute particles. This is why making sweet tea works better with hot water — you can dissolve much more sugar."
+  explanation: "This is true for sugar and for many other solids. That is why a grown-up makes syrup with warm water. Table salt is different: warm water takes hardly more of it than cold water."
 
 - question: "What does it mean when a solution is saturated?"
   type: short-answer
@@ -59,10 +68,10 @@ Have students add sugar to water one teaspoon at a time, stirring after each spo
 
 You have learned that dissolving spreads a solute evenly through a solvent. But here is an important question: can you just keep adding more and more solute forever? The answer is no. Every solution has a limit, and that limit is called **saturation**.
 
-Try this at home with sugar and water. Stir in one teaspoon of sugar — it dissolves. Add another — it dissolves too. Keep going. Eventually, you will add a teaspoon and no matter how long you stir, some sugar just sits at the bottom of the glass. The water has reached its **saturation point**. It is holding as much sugar as it can possibly hold at that temperature. The solution is now called a **saturated solution**.
+Try this at home with one tablespoon of cool water in a small plastic cup. Stir in sugar, one level teaspoon at a time. The first ones vanish. After about 6 or more, some sugar stays on the bottom, however long you stir. The water has reached its **saturation point**. It is now a **saturated solution**. A whole glass would take well over a hundred teaspoons: more water takes more sugar. Nobody tastes or drinks the sugar water.
 
-Temperature makes a big difference. If you heat that same glass of saturated sugar water, something interesting happens — the undissolved sugar at the bottom starts dissolving again. Warm water can hold more dissolved sugar than cold water. This is why recipes for sweet drinks often say to dissolve the sugar in hot water first. You can pack in much more sweetness before the solution maxes out.
+Temperature can make a big difference. Warm water takes clearly more sugar than cold water, so sugar left on the bottom of a cold glass can dissolve when the water gets warmer. That is why a cook makes syrup with warm water. Salt is different: warm water takes hardly more of it than cold water. So you have to test each stuff.
 
-The opposite works too. If you make a hot saturated solution and then let it cool, the water can no longer hold all that solute. Some of it comes back out as solid crystals. This is actually how rock candy is made — you dissolve a huge amount of sugar in boiling water, hang a stick in it, and let it cool slowly. As the water cools, sugar crystals form on the stick because the cooling water is pushing out the extra sugar it can no longer hold.
+The opposite works too. When a warm, saturated sugar solution cools, the water cannot hold all the sugar any more, and some comes out as crystals. Rock candy is made like this. A grown-up cooks the syrup, because hot sugar burns badly. Then it hangs still for days while crystals grow on a stick or string. Crystals also come when water dries up, because there is less and less water for the same sugar.
 
 Different substances have different saturation points. You can dissolve much more sugar in water than you can salt. And some substances barely dissolve in water at all — chalk, for example, has such a low saturation point that only a tiny trace dissolves. Scientists have measured the saturation limits for thousands of substances, and these measurements help them predict how solutions will behave in everything from cooking to medicine.

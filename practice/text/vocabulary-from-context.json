@@ -1,0 +1,126 @@
+{
+ "title": "New words from the text",
+ "intro": "Your child is learning that the meaning of a new word grows, since each time they meet it, the text around it rules something out. The texts may be read aloud, and there is no clock.",
+ "errors": {
+  "sure-too-soon": {
+   "means": "The first idea can feel like the only one.",
+   "next": "Put two other meanings in and ask, \"Do they work, too?\""
+  },
+  "misses-a-clear-clue": {
+   "means": "Your child may be looking only at the new word.",
+   "next": "Read the part after the comma, or the second half."
+  },
+  "fits-only-the-first-half": {
+   "means": "Your child may have made up their mind and stopped.",
+   "next": "Read the last sentence with that meaning in it."
+  },
+  "fits-neither": {
+   "means": "This may be a guess.",
+   "next": "Read the whole text with that meaning in it."
+  }
+ },
+ "tasks": {
+  "settled-or-still-open": {
+   "title": "Settled or still open?",
+   "about": "This checks whether your child can say whether a sentence settles the meaning or leaves it open."
+  },
+  "the-second-sentence-decides": {
+   "title": "The second sentence decides",
+   "about": "This checks whether your child can use a second sentence to choose among meanings that all fitted the first."
+  },
+  "the-word-that-comes-three-times": {
+   "title": "A word three times",
+   "materials": "Paper and pencil.",
+   "setup": "The word is {word}. Show or read only the first sentence: \"{a}\"",
+   "say": "Ask, \"What could it mean? Say three things that would fit.\" Show the second sentence: \"{b}\" Ask, \"Which of your three can go? Do you need a new one?\" Then the third: \"{c}\" Say, \"Say it in your own words.\" Then look it up, or tell the meaning: {mean}. Ask, \"After which sentence did you know enough to read on?\"",
+   "watch": [
+    {
+     "see": "Has several guesses after the first sentence.",
+     "means": "Your child sees that it is still open.",
+     "next": "Ask, \"What would the next sentence have to tell?\""
+    },
+    {
+     "see": "Keeps the first guess whatever comes.",
+     "means": "Your child may not be trying it in the new sentence.",
+     "next": "Say the sentence with the guess in it."
+    },
+    {
+     "see": "Gives a different word that means nearly the same.",
+     "means": "That is right.",
+     "next": "Ask, \"Is there a small difference?\""
+    },
+    {
+     "see": "Knows the word already.",
+     "means": "Then it is no riddle.",
+     "next": "Let your child play the one who asks, with you as the reader."
+    }
+   ],
+   "safety": "For looking a word up online, a grown-up opens the page and stays near."
+  },
+  "write-the-one-that-settles-it": {
+   "title": "Write the settling sentence",
+   "materials": "Paper and pencil.",
+   "setup": "The open sentence is this: \"{s}\" Tell only your child what the word means: {m}.",
+   "say": "First ask, \"How many other meanings would fit this sentence? Find three.\" Then say, \"Add one more sentence that settles it, without saying the meaning.\" One way to do it: \"{ex}\" Show both sentences to somebody and ask, \"What does the word mean? Which words told you?\"",
+   "watch": [
+    {
+     "see": "Tells what happens because of it.",
+     "means": "That is a strong clue.",
+     "next": "Ask, \"Could it still mean something else?\""
+    },
+    {
+     "see": "Writes a sentence that begins \"It is a ...\"",
+     "means": "That settles it, too, and books do it.",
+     "next": "Ask for one that only shows it."
+    },
+    {
+     "see": "The reader finds another meaning.",
+     "means": "The sentence left a door open.",
+     "next": "Ask, \"Which word would shut that door?\""
+    },
+    {
+     "see": "Wants to say it and not write.",
+     "means": "That is fine.",
+     "next": "Write it down for your child."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "open": "One made-up word is in capitals. Does the sentence settle what it means, or do several meanings still fit? Tap one. Then tap the check mark.",
+  "open.y": "The sentence says what it is, or sets it against its opposite, so only one meaning is left.",
+  "open.n": "Nothing in the sentence chooses between them. Put in two or three different words, and all of them work.",
+  "second.zirp": "One made-up word is in capitals. Read to the end. Which meaning fits everything? Tap one. Then tap the check mark.",
+  "second.zirp.why": "A wide lamp would not fit either, but more room above helps only a tall one.",
+  "second.lunk": "One made-up word is in capitals. Read to the end. Which meaning fits everything? Tap one. Then tap the check mark.",
+  "second.lunk.why": "It weighed next to nothing, so it was not heavy. Her arms did not reach around it, so it was wide.",
+  "second.morb": "One made-up word is in capitals. Read to the end. Which meaning fits everything? Tap one. Then tap the check mark.",
+  "second.morb.why": "One walks slowly on a steep path, too. The lamp tells that it was dark.",
+  "second.frell": "One made-up word is in capitals. Read to the end. Which meaning fits everything? Tap one. Then tap the check mark.",
+  "second.frell.why": "An actor may dance, but nobody leans forward to hear a dance. It was very soft.",
+  "second.plang": "One made-up word is in capitals. Read to the end. Which meaning fits everything? Tap one. Then tap the check mark.",
+  "second.plang.why": "Sad would fit the first sentence. The sleeves tell that he had grown.",
+  "second.drobe": "One made-up word is in capitals. Read to the end. Which meaning fits everything? Tap one. Then tap the check mark.",
+  "second.drobe.why": "One can clean glasses, but she searched the garden for them.",
+  "second.quib": "One made-up word is in capitals. Read to the end. Which meaning fits everything? Tap one. Then tap the check mark.",
+  "second.quib.why": "Sawing and a chipped plate tell how hard it was.",
+  "second.snar": "One made-up word is in capitals. Read to the end. Which meaning fits everything? Tap one. Then tap the check mark.",
+  "second.snar.why": "Calm fits the first sentence. Ducks can stand and slide only on ice.",
+  "second.hesk": "One made-up word is in capitals. Read to the end. Which meaning fits everything? Tap one. Then tap the check mark.",
+  "second.hesk.why": "A clown may put on shoes, but what hides nose, mouth and chin is a mask.",
+  "second.brin": "One made-up word is in capitals. Read to the end. Which meaning fits everything? Tap one. Then tap the check mark.",
+  "second.brin.why": "Rain can begin, too. White flakes tell that it was snow.",
+  "second.tolp": "One made-up word is in capitals. Read to the end. Which meaning fits everything? Tap one. Then tap the check mark.",
+  "second.tolp.why": "Sleepy fits the sofa. The belly tells more.",
+  "second.wex": "One made-up word is in capitals. Read to the end. Which meaning fits everything? Tap one. Then tap the check mark.",
+  "second.wex.why": "One reads a letter, but two halves tell that it was torn.",
+  "second.garl": "One made-up word is in capitals. Read to the end. Which meaning fits everything? Tap one. Then tap the check mark.",
+  "second.garl.why": "It would be odd to say that a motorbike lays no eggs. It is a rooster.",
+  "second.ombic": "One made-up word is in capitals. Read to the end. Which meaning fits everything? Tap one. Then tap the check mark.",
+  "second.ombic.why": "Six is smaller than nine. The size is the trouble.",
+  "second.nuv": "One made-up word is in capitals. Read to the end. Which meaning fits everything? Tap one. Then tap the check mark.",
+  "second.nuv.why": "Bare walls and an echo tell of an empty room.",
+  "second.tave": "One made-up word is in capitals. Read to the end. Which meaning fits everything? Tap one. Then tap the check mark.",
+  "second.tave.why": "One can paint a bridge, but afterward it would still be there."
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "title": "Halves, thirds and fourths",
+ "intro": "Your child is learning that two, three or four equal parts are halves, thirds or fourths. More people sharing the same thing means smaller parts.",
+ "errors": {
+  "counts-the-parts-only": {
+   "means": "A shape with the right number of parts, of different sizes, is accepted. Your child may count the parts and not compare them.",
+   "next": "Lay one part on another and ask, \"Do they match?\""
+  },
+  "counts-the-cuts": {
+   "means": "The shape picked has one part too many. Your child may count the cuts, not the parts.",
+   "next": "Touch each part and count."
+  },
+  "miscounts-the-parts": {
+   "means": "A wrong number of parts gets picked. Your child may have lost count, or looked only for equal parts.",
+   "next": "Count the parts aloud, with a finger on each."
+  },
+  "misses-equal-ones": {
+   "means": "Two equal amounts are called different. Your child may go by the look of the numbers.",
+   "next": "Work out both and write them side by side."
+  },
+  "counts-the-pieces-only": {
+   "means": "Any 4 pieces are called fourths. Your child may count the pieces and not compare them.",
+   "next": "Lay the pieces on each other and ask, \"Are they the same size?\""
+  }
+ },
+ "tasks": {
+  "cut-fairly": {
+   "title": "Cut fairly",
+   "about": "This checks whether your child can cut a shape into equal halves or fourths."
+  },
+  "what-are-these-pieces": {
+   "title": "Name the pieces",
+   "about": "This checks whether your child can tell if pieces are halves, thirds, fourths or none of these."
+  },
+  "more-guests-come": {
+   "title": "More toys come",
+   "materials": "Three paper sheets of the same size as blankets, four toys, a pencil and blunt scissors.",
+   "setup": "Set out {n1}. One sheet is all the blanket there is.",
+   "say": "Say, \"Share the blanket fairly, all of it.\" Ask, \"What part does each one get?\" Then more toys come, so there are {b}. Say, \"Share the whole blanket fairly among {b}.\" Ask, \"What part does each get now? More or less than before? Why?\" Answer: first {p1}, then {p2}. One way: {x}.",
+   "watch": [
+    {
+     "see": "Checks the pieces by laying one on another.",
+     "means": "Your child may know that fair means equal.",
+     "next": "Ask, \"What if one more came?\""
+    },
+    {
+     "see": "Gives out pieces of different size.",
+     "means": "Your child may count the pieces only.",
+     "next": "Let one toy complain, \"That one is bigger than mine.\""
+    },
+    {
+     "see": "Says that each gets less because there are more to share.",
+     "means": "That is the heart of it.",
+     "next": "Ask, \"And with ten toys?\""
+    },
+    {
+     "see": "Keeps some paper back.",
+     "means": "That is a kind of fairness too, but not all is shared.",
+     "next": "Say, \"Today nothing may be left over.\""
+    }
+   ],
+   "safety": "Blunt scissors, used sitting down."
+  },
+  "half-of-a-half": {
+   "title": "Half of a half",
+   "materials": "You need {w}.",
+   "setup": "There is nothing to get ready.",
+   "say": "Your child folds {t} in half and holds it shut. Say, \"Now fold it in half once more. Before you open it, how many parts will there be?\" Open and count. Ask, \"So what is half of a half? How do you know?\" Answer: 4 equal parts; half of a half is one fourth.",
+   "watch": [
+    {
+     "see": "Says four before opening, and why.",
+     "means": "Your child may see that each half is cut in two.",
+     "next": "Ask, \"And if we fold it once more?\""
+    },
+    {
+     "see": "Says three.",
+     "means": "Very likely your child thinks one more fold makes one more part.",
+     "next": "Open it slowly, one fold at a time, and count."
+    },
+    {
+     "see": "Says that a fourth is more than a half.",
+     "means": "Your child may go by the 4.",
+     "next": "Lay one part beside half of {t}."
+    },
+    {
+     "see": "Knows it but cannot say why.",
+     "means": "Showing counts too.",
+     "next": "Say, \"Show me the two pieces that the half turned into.\""
+    }
+   ],
+   "safety": "String never around a neck. Put string away after."
+  }
+ },
+ "lines": {
+  "pieces": "A strip was cut up. Here is how long each piece is. What are the pieces? Tap one. Then tap the check mark.",
+  "pieces.half": "There are two pieces, both the same size. They are halves.",
+  "pieces.third": "There are three pieces, all the same size. They are thirds.",
+  "pieces.fourth": "There are four pieces, all the same size. They are fourths.",
+  "pieces.none": "The pieces are not all the same size."
+ }
+}

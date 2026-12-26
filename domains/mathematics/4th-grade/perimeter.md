@@ -17,15 +17,25 @@ status: validated
 # Perimeter
 
 ## Core Idea
-Perimeter is the total distance around a shape, found by adding the lengths of all its sides. For a rectangle, the perimeter formula P = 2l + 2w (or equivalently, P = 2(l + w)) is a shortcut for adding all four sides. Understanding perimeter means understanding that it measures a one-dimensional boundary -- how much fencing you need for a yard, how much ribbon to wrap around a box. Students should be able to find missing side lengths when given the perimeter, and distinguish perimeter from area.
+Perimeter is the length of the edge of a shape, once all the way around. You find it by adding all the sides. In a rectangle, sides across from each other are the same, so you can take each of two sides twice: 2 × 9 + 2 × 4, or (9 + 4) × 2. If you know the way around and one side, you can find the other side. The space inside is something else, called area.
 
 ## How It's Best Learned
-Have students measure the perimeter of real objects: desktops, books, the classroom. Walk the perimeter of the playground. Use string to trace around shapes, then measure the string. Practice with irregular shapes (add all sides) before introducing rectangle shortcuts. Pair perimeter problems with area problems so students learn to distinguish the two.
+1. Draw a rectangle. Write a number on all four sides, also on those that had none. Then add.
+2. Do it again a shorter way. Put the long and short side together and take that times 2. Both answers must match.
+3. Go backward. The way around is 30 cm and one side is 9 cm. Take 9 away twice. That leaves 12 cm for two sides, so each is 6 cm.
+4. Take a shape with five or six sides. Mark a start and tick off each side.
+5. Plan a fence on squared paper for a garden 6 m by 4 m, with a post on each corner and every 2 m. How many posts? (10)
+6. Measure something real, such as a table, a door frame or a book.
+
+If you are stuck, cover the inside with your hand and go along the edge with a finger. Say one number for each side.
 
 ## Common Misconceptions
-- Confusing perimeter with area (especially when both are taught around the same time).
-- Multiplying length by width for perimeter instead of adding all sides.
-- Forgetting to include all sides of irregular shapes.
+- You multiply the sides. 9 × 4 counts the squares inside. For a fence, add the sides.
+- You add only the two numbers you see. 9 + 4 is half of the way around, so go on to the other two sides.
+- You take the shorter way only halfway. 2 × 9 + 4 leaves one short side out, so take the 4 twice too.
+- You find a missing side and stop at 30 less 9, which is 21. But 9 is there twice, and the rest belongs to two sides.
+- You miss a short side of an odd shape. Count the sides, then count your numbers.
+- You add one post too many. Around a garden there are as many posts as gaps. Only a straight fence has one more.
 
 ## Questions
 
@@ -36,9 +46,9 @@ Have students measure the perimeter of real objects: desktops, books, the classr
     - "96 meters — multiply length × width to find the total space to fence"
     - "20 meters — add the length and width once"
     - "40 meters — add all four sides: 12 + 8 + 12 + 8"
-    - "48 meters — use the formula P = l × w ÷ 2"
+    - "48 meters — multiply length × width and take half"
   answer: 2
-  explanation: "Perimeter is the total distance around the shape — all four sides added together. A rectangle has two sides of each length, so 12 + 8 + 12 + 8 = 40 meters. Option A (96 m) is the area mistake — 12 × 8 = 96 tells you how much soil to buy, not how much fencing. Fencing follows the boundary, not the interior."
+  explanation: "Perimeter is the total distance around the shape — all four sides added together. A rectangle has two sides of each length, so 12 + 8 + 12 + 8 = 40 meters. Option A (96 m) is the area mistake — 12 × 8 = 96 tells how many square meters of ground lie inside, not how much fence. Fencing follows the boundary, not the interior."
 
 - question: "A rectangle has a perimeter of 28 cm and a length of 9 cm. What is its width?"
   type: multiple-choice
@@ -48,7 +58,7 @@ Have students measure the perimeter of real objects: desktops, books, the classr
     - "10 cm"
     - "14 cm"
   answer: 1
-  explanation: "Use P = 2l + 2w: 28 = 2(9) + 2w → 28 = 18 + 2w → 10 = 2w → w = 5 cm. A common error is subtracting 9 from 28 and getting 19, which forgets that perimeter counts both lengths and both widths — not just one of each."
+  explanation: "The 9 cm side is there twice, and that makes 18 cm. 28 − 18 = 10 cm is left for the two short sides, so each is 5 cm. Taking 9 away from 28 only once gives 19 cm, but that is three sides together, not one."
 
 - question: "The perimeter of a rectangle is measured in square units, just like area."
   type: true-false
@@ -58,7 +68,7 @@ Have students measure the perimeter of real objects: desktops, books, the classr
 - question: "To find the perimeter of any polygon, you always add up the lengths of all its sides."
   type: true-false
   answer: true
-  explanation: "This general method works for every polygon — triangles, rectangles, irregular hexagons, and any other shape with straight sides. The rectangle shortcut P = 2l + 2w is just a faster version of adding all four sides when you know opposite sides are equal. The underlying rule is always: sum all side lengths."
+  explanation: "This general method works for every polygon — triangles, rectangles, irregular hexagons, and any other shape with straight sides. The shortcut for a rectangle, two times the length plus two times the width, is just a faster version of adding all four sides when you know opposite sides are equal. The underlying rule is always: sum all side lengths."
 
 - question: "What is the difference between perimeter and area? Give a real-world example of a situation where you would need to calculate each."
   type: short-answer
@@ -68,10 +78,14 @@ Have students measure the perimeter of real objects: desktops, books, the classr
 
 ## Explainer
 
-You already know multi-digit addition — adding numbers with regrouping across multiple columns. **Perimeter** is a measurement application of that skill: the total length you'd travel if you walked all the way around the outside of a shape. Perimeter is always a **linear measurement** (one-dimensional), meaning it's measured in the same units as individual side lengths — inches, centimeters, meters, and so on.
+Perimeter is the length of the edge of a shape, once all the way around. You find it by adding all the sides.
 
-For any shape, the method is always the same: add up all the side lengths. A triangle with sides 5, 7, and 9 centimeters has a perimeter of 5 + 7 + 9 = 21 cm. An irregular hexagon with sides 4, 3, 6, 4, 3, and 6 feet has a perimeter of 4 + 3 + 6 + 4 + 3 + 6 = 26 feet. For a **rectangle**, because opposite sides are equal, you always have two lengths and two widths, so the formula P = 2l + 2w is simply a faster version of adding all four sides. A rectangle with length 8 and width 5: P = 2(8) + 2(5) = 16 + 10 = 26 units. You can also think of it as adding one length and one width, then doubling: P = 2(l + w) = 2(13) = 26.
+A triangle with sides of 5 cm, 7 cm and 9 cm has a perimeter of 5 + 7 + 9 = 21 cm. A shape with six sides of 4, 3, 6, 4, 3 and 6 feet has a perimeter of 26 feet.
 
-Perimeter is often confused with area, especially when both are introduced in the same unit. The key distinction: **perimeter** measures the boundary (the path around the edge), while **area** measures the interior (the space inside). If you fenced a yard, you'd buy fencing based on perimeter. If you carpeted that yard, you'd buy carpet based on area. Same yard, completely different questions. Perimeter is measured in feet or meters; area is measured in square feet or square meters.
+A rectangle has two long sides and two short sides. Say it is 8 cm long and 5 cm wide. You can take each side twice: 2 × 8 + 2 × 5 = 26 cm. Or you can add one of each and double it: (8 + 5) × 2 = 26 cm.
 
-A useful problem type is finding a missing side length when you're given the perimeter. If a rectangle has perimeter 30 cm and one side is 9 cm, what is the other side? You know P = 2l + 2w, so 30 = 2(9) + 2w, which gives 30 = 18 + 2w, so 2w = 12, w = 6. Your multi-digit addition and basic equation sense both apply — perimeter problems are arithmetic problems wrapped in geometry.
+The space inside is something else, called area. A fence goes around a yard, so you need the perimeter. Carpet covers a floor, so you need the area.
+
+You can also find a side that has no number. A rectangle is 30 cm around and one side is 9 cm. The side across is 9 cm too, which makes 18 cm. 30 less 18 leaves 12 cm for the other two sides, so each is 6 cm.
+
+A triangle is 40 cm around. Two sides are 12 cm and 15 cm. 12 + 15 = 27, and 40 − 27 = 13 cm. Here each known side is there once. In a rectangle the known side is there twice.

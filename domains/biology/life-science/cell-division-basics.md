@@ -27,26 +27,37 @@ status: validated
 Cell division is the process by which one cell splits into two new cells. It is how organisms grow, repair damaged tissue, and reproduce. Before a cell divides, it copies its DNA so that each new cell receives a complete set of genetic instructions. In single-celled organisms, cell division is reproduction — one organism becomes two. In multi-celled organisms, cell division produces new cells for growth (a baby growing into an adult) and repair (healing a cut). Without cell division, life could not continue.
 
 ## How It's Best Learned
-Start with the "why" — why do organisms need new cells? Connect to students' own experience: wounds heal, children grow taller, hair and nails grow. Then introduce the idea that new cells come from existing cells dividing. Use time-lapse videos of cell division to show the process visually. Simplified diagrams showing DNA copying followed by the cell pinching in half provide a clear mental model. Avoid detailed mitosis terminology at this stage — focus on the big idea: copy the instructions, then split.
+1. Think of three things that get longer or mend: hair, a scrape, a young plant. New cells are behind each.
+2. Play the cell. Write 1 to 8 on eight strips of paper. They are the DNA of one cell. Split them between two plates. What is missing on each? Put them back, copy every strip, and split again so that each plate has 1 to 8.
+3. Draw it in five pictures: the cell grows, copies its DNA, the two sets move apart, the middle gets narrow, and there are two cells.
+4. Sort the things that get bigger. Some grow by new cells, such as a puppy or a root. Others grow in another way, such as a sponge in water or a balloon.
+5. With a grown-up, watch a short film of a real cell dividing.
+
+Paper scraps are a choking risk for a child under 3 or one who mouths things.
+
+If you are stuck, remember: copy first, then split.
 
 ## Common Misconceptions
-- Thinking cells grow larger indefinitely instead of dividing — cells have a size limit; they divide rather than keep growing.
-- Believing cell division creates cells from nothing — new cells always come from existing cells.
-- Confusing cell division with organism reproduction — cell division is one mechanism of reproduction in single-celled organisms, but in multi-celled organisms it mainly serves growth and repair.
+- You may think a body grows because its cells get larger and larger. Mostly it gets more cells.
+- You may think new cells are made out of food. Food gives the stuff, but a new cell comes from a cell.
+- You may think the DNA is shared out, half to each. It is copied first, so that each new body cell has a whole set.
+- You may think every division makes a new living thing. That is so for a bacterium. In a body it makes new parts.
+- You may think everything that swells has new cells. A bean in water only fills up at first.
+- You may think cells stop dividing when you are grown up. Skin, gut and blood are renewed all your life.
 
 ## Questions
 
 ```yaml
-- question: "Why must a cell copy its DNA before it divides?"
+- question: "Why does a cell copy its DNA before it divides?"
   type: multiple-choice
-  options: ["So the cell can grow larger", "So each new cell gets a complete set of instructions", "Because DNA dissolves during division", "To make the cell divide faster"]
+  options: ["So that the cell weighs more when it splits", "So that both new cells get all of it", "So that the old DNA can be thrown away", "So that the cell can divide faster"]
   answer: 1
-  explanation: "DNA contains the instructions for everything the cell needs to build and do. If a cell divided without copying its DNA, one or both new cells would be missing critical instructions and could not function properly. Copying first ensures both daughter cells get a full set."
+  explanation: "DNA holds the instructions of the cell. If the cell split without a copy, each new cell would lack some of them."
 
 - question: "New cells are created from non-living materials, not from other cells."
   type: true-false
   answer: false
-  explanation: "One of the core principles of cell theory is that all new cells come from existing cells. No cell has ever been observed arising from non-living matter. Cell division is the process by which existing cells produce new ones."
+  explanation: "One of the core principles of cell theory is that all new cells come from existing cells. Nobody has ever seen a cell come out of dead stuff. Cell division is the process by which existing cells produce new ones."
 
 - question: "Describe two reasons why a multi-celled organism needs cell division."
   type: short-answer
@@ -56,10 +67,14 @@ Start with the "why" — why do organisms need new cells? Connect to students' o
 
 ## Explainer
 
-Every living thing starts as a single cell. A human begins as one fertilized egg cell, yet an adult body contains about 37 trillion cells. How do you get from one to trillions? The answer is cell division — the process by which one cell becomes two, two become four, four become eight, and so on. Cell division is one of the most fundamental processes in all of biology.
+You began as one single cell, as most animals and plants do. A grown-up body has tens of trillions of cells. One count says about 30 trillion. How does one become so many? Cells divide: one, two, four, eight.
 
-Before a cell can divide, it has to solve a critical problem: how to give each new cell a complete copy of the instructions it needs. Those instructions are stored in DNA, a long molecule inside the nucleus. If the cell just ripped itself in half, one new cell might get the instructions for building proteins and the other might not — neither would work. So the cell copies all of its DNA first, creating a duplicate set. Then, when the cell divides, each new cell — called a daughter cell — receives one complete copy. Both daughter cells end up with the same genetic information as the original.
+Before a cell divides, it copies its DNA, which holds the instructions. Then the two sets move apart, the middle of the cell gets narrow, and there are two cells. Each has a whole set. Think of two people who both need the cookbook. You copy it. You do not tear it in half.
 
-In single-celled organisms like bacteria, cell division is how they reproduce. One bacterium copies its DNA, grows a bit larger, and then splits into two identical bacteria. Under good conditions, some bacteria can divide every 20 minutes — one cell becomes over a million in just 7 hours. This is why bacterial infections can spread so quickly and why food left out at room temperature can spoil fast.
+For a living thing of one cell, such as a bacterium, this is how a new one is made. In warm food some bacteria can divide every 20 minutes. That is why a grown-up puts leftovers in the refrigerator within two hours, and within one hour when it is hotter than 90°F (32°C).
 
-In multi-celled organisms, cell division serves growth and repair rather than reproduction. When you were young, your bones grew longer and your organs grew larger because cells at those sites were dividing to add more cells. When you scrape your knee, cells around the wound divide to fill in the damaged area with new tissue. Your body also constantly replaces cells that wear out — the lining of your intestines is completely replaced every few days. Cell division never stops, even in adults, because the body is always maintaining and repairing itself. Without this process, a cut would never heal and a child would never grow.
+In your body, new cells do three jobs. They help you grow, as a puppy grows or a root gets longer. They mend: blood dries to a scab, and beneath it skin cells divide until the gap is closed. They also replace worn-out cells. Cells in the lining of the gut live less than a week, and red blood cells about four months.
+
+About 330 billion cells are replaced in a grown-up each day. Red blood cells cannot divide themselves. They come from cells in the bone marrow.
+
+Not all cells go on dividing. Most nerve cells in the brain do not. And not everything that gets bigger has new cells. A bean in water swells because its cells fill up.

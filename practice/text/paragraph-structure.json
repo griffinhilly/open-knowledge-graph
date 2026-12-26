@@ -1,0 +1,107 @@
+{
+ "title": "How a paragraph is built",
+ "intro": "Your child is learning that each sentence in a paragraph has a job, and that order and linking words hold the sentences together.",
+ "errors": {
+  "first-is-main": {
+   "means": "Your child has learned that the main idea stands first, which is mostly so.",
+   "next": "Ask of each one, \"Do the other two tell more about it?\""
+  },
+  "takes-a-detail": {
+   "means": "Your child may like the most striking detail.",
+   "next": "Ask, \"Is there a sentence that both others belong to?\""
+  },
+  "turn-or-result": {
+   "means": "Your child may not ask what one would expect.",
+   "next": "Ask, \"Would you expect that after the first sentence?\""
+  },
+  "example-missed": {
+   "means": "An example and a result can look alike.",
+   "next": "Ask, \"Is it one of them, or did it come of it?\""
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups are not clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "which-one-holds-the-others": {
+   "title": "Which sentence holds them?",
+   "about": "This checks whether your child can find the sentence that is wide enough for the others, wherever it stands."
+  },
+  "which-link-fits": {
+   "title": "Which linking words?",
+   "about": "This checks whether your child can choose the linking words by what the second sentence does."
+  },
+  "what-gave-it-away": {
+   "title": "Put the strips in order",
+   "materials": "Four strips of paper.",
+   "setup": "Write one sentence on each strip and mix them. Each / shows where a strip ends: {m}",
+   "say": "Say, \"Lay them in order and read them aloud.\" One order that works: {a} Ask, \"Which words told you?\" Your child rings the words that point back or link. Words that help: {w}. Then your child takes one strip away. Ask, \"Which one is missed the most?\" Your child writes a fifth sentence that fits at the end.",
+   "watch": [
+    {
+     "see": "Goes by what happened and not by the words.",
+     "means": "That is a good way too.",
+     "next": "Ask, \"And which word on the strip agrees with you?\""
+    },
+    {
+     "see": "Starts with a strip that says \"it\" or \"these\".",
+     "means": "Your child may not look for what the word points to.",
+     "next": "Ask, \"What is it? Where have we heard about it?\""
+    },
+    {
+     "see": "Finds another order that makes sense.",
+     "means": "Some paragraphs allow two.",
+     "next": "Read it aloud and ask, \"Does every pointing word still have something to point to?\""
+    },
+    {
+     "see": "Wants more linking words.",
+     "means": "Some writers put one into every sentence.",
+     "next": "Try it aloud and ask, \"Does it help, or is it in the way?\""
+    }
+   ]
+  },
+  "says-who-show-me": {
+   "title": "Says who? Show me",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this claim at the top: {c}",
+   "say": "Say, \"I do not believe it yet.\" Your child gives one fact, one example and one reason. Each becomes a sentence under the claim. If your child is stuck, ask this: {q} Then your child adds one sentence that leads on or rounds it off, if it needs one. As your child reads it aloud, stop at any sentence that does not help the claim. Then change the claim to the opposite and ask, \"Which sentences must go? Which one can stay?\"",
+   "values": {
+    "what could somebody see there today?": "What could somebody see there today?",
+    "when is that so, and when not?": "When is that so, and when not?",
+    "what makes it better than supper?": "What makes it better than supper?"
+   },
+   "watch": [
+    {
+     "see": "Gives the same reason three times in other words.",
+     "means": "Your child may feel very sure.",
+     "next": "Ask, \"What would I see if I went there?\""
+    },
+    {
+     "see": "Says the opposite is true.",
+     "means": "That is an honest view.",
+     "next": "Let your child write that claim instead and support it."
+    },
+    {
+     "see": "Puts the claim at the end.",
+     "means": "That works, since the reader finds out last.",
+     "next": "Read both ways aloud and ask, \"Which one is stronger here?\""
+    },
+    {
+     "see": "Has a sentence that would fit both claims.",
+     "means": "Such a sentence is often too general.",
+     "next": "Ask, \"What does it do here?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "main": "Which sentence says the main idea? Tap one. Then tap the check mark.",
+  "main.1": "The other two tell more about the first one.",
+  "main.2": "The first and the last one both belong to the one in the middle.",
+  "main.3": "The two before it are details. The last one says what they show.",
+  "link": "Which linking words fit into the gap? Tap one. Then tap the check mark.",
+  "link.r": "The second sentence tells what came of the first.",
+  "link.h": "The second sentence goes the other way from what the first one makes you expect.",
+  "link.e": "The second sentence gives one case of what the first one says."
+ }
+}

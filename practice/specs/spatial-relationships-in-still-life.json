@@ -1,0 +1,694 @@
+{
+ "topic": "spatial-relationships-in-still-life",
+ "understand": {
+  "job": "a still life is a picture of things that stand together; the drawing can show which one is nearer",
+  "cover": "the nearer thing hides part of the one behind it: overlap",
+  "low": "when you look down a little on a table, the bottom of the nearer thing stands lower on your paper",
+  "size": "the nearer of two equal things looks a little bigger",
+  "gap": "the empty shapes between the things belong to the picture",
+  "eye": "all of it depends on where your eyes are: when you move, the picture changes",
+  "choice": "things that do not overlap are allowed; one just needs another clue for near and far",
+  "way": "you can hold the pencil in a hand, between the toes, in the mouth or in a holder; thick crayons and big sheets are fine; nobody judges how beautiful it is"
+ },
+ "can": {
+  "cover": {
+   "claim": "recognize",
+   "does": "tells from a map of the table which thing hides part of the other"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds the one change that shows near and far"
+  },
+  "map": {
+   "claim": "produce",
+   "does": "draws a map of the table and then the view"
+  },
+  "move": {
+   "claim": "transfer",
+   "does": "tells what changes when a thing or the eyes move"
+  }
+ },
+ "errors": {
+  "back-covers-front": {
+   "looks": "thinks that the thing at the back hides the one in front",
+   "suggests": "on paper one can draw either one first",
+   "next": "stand two cups like this and look"
+  },
+  "overlooks-the-line": {
+   "looks": "does not see that they stand one behind the other",
+   "suggests": "may look only at the rows",
+   "next": "ask: are both on the same side?"
+  },
+  "forgets-the-gap": {
+   "looks": "thinks that near always hides far",
+   "suggests": "looks at the rows and not at left and right",
+   "next": "ask: is one of them really in the way?"
+  },
+  "wrong-group": {
+   "looks": "picks one although they stand side by side",
+   "suggests": "may be a guess",
+   "next": "draw a little map"
+  },
+  "wants-another-cure": {
+   "looks": "picks a change that does not show near and far",
+   "suggests": "may be good for something else",
+   "next": "ask: after that, can one see which is nearer?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-hides-whom",
+   "can": "cover",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "hide",
+    "groups": {
+     "a": "A hides part of B",
+     "b": "B hides part of A",
+     "n": "neither hides the other"
+    },
+    "items": [
+     {
+      "t": "B: right, back row. A: right, center row.",
+      "g": "a",
+      "e": {
+       "b": "back-covers-front",
+       "n": "overlooks-the-line"
+      }
+     },
+     {
+      "t": "A: left, center row. B: left, front row.",
+      "g": "b",
+      "e": {
+       "a": "back-covers-front",
+       "n": "overlooks-the-line"
+      }
+     },
+     {
+      "t": "B: middle, center row. A: right, back row.",
+      "g": "n",
+      "e": {
+       "a": "forgets-the-gap",
+       "b": "forgets-the-gap"
+      }
+     },
+     {
+      "t": "B: left, back row. A: left, front row.",
+      "g": "a",
+      "e": {
+       "b": "back-covers-front",
+       "n": "overlooks-the-line"
+      }
+     },
+     {
+      "t": "A: middle, back row. B: middle, front row.",
+      "g": "b",
+      "e": {
+       "a": "back-covers-front",
+       "n": "overlooks-the-line"
+      }
+     },
+     {
+      "t": "B: middle, center row. A: right, center row.",
+      "g": "n",
+      "e": {
+       "a": "wrong-group",
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "A: middle, front row. B: middle, center row.",
+      "g": "a",
+      "e": {
+       "b": "back-covers-front",
+       "n": "overlooks-the-line"
+      }
+     },
+     {
+      "t": "A: right, back row. B: right, front row.",
+      "g": "b",
+      "e": {
+       "a": "back-covers-front",
+       "n": "overlooks-the-line"
+      }
+     },
+     {
+      "t": "A: middle, center row. B: right, front row.",
+      "g": "n",
+      "e": {
+       "a": "forgets-the-gap",
+       "b": "forgets-the-gap"
+      }
+     },
+     {
+      "t": "B: left, back row. A: left, center row.",
+      "g": "a",
+      "e": {
+       "b": "back-covers-front",
+       "n": "overlooks-the-line"
+      }
+     },
+     {
+      "t": "A: right, center row. B: right, front row.",
+      "g": "b",
+      "e": {
+       "a": "back-covers-front",
+       "n": "overlooks-the-line"
+      }
+     },
+     {
+      "t": "A: left, back row. B: middle, front row.",
+      "g": "n",
+      "e": {
+       "a": "forgets-the-gap",
+       "b": "forgets-the-gap"
+      }
+     },
+     {
+      "t": "A: middle, center row. B: middle, back row.",
+      "g": "a",
+      "e": {
+       "b": "back-covers-front",
+       "n": "overlooks-the-line"
+      }
+     },
+     {
+      "t": "B: right, front row. A: right, center row.",
+      "g": "b",
+      "e": {
+       "a": "back-covers-front",
+       "n": "overlooks-the-line"
+      }
+     },
+     {
+      "t": "A: left, front row. B: right, center row.",
+      "g": "n",
+      "e": {
+       "a": "forgets-the-gap",
+       "b": "forgets-the-gap"
+      }
+     },
+     {
+      "t": "A: left, front row. B: left, back row.",
+      "g": "a",
+      "e": {
+       "b": "back-covers-front",
+       "n": "overlooks-the-line"
+      }
+     },
+     {
+      "t": "B: left, front row. A: left, center row.",
+      "g": "b",
+      "e": {
+       "a": "back-covers-front",
+       "n": "overlooks-the-line"
+      }
+     },
+     {
+      "t": "A: right, center row. B: left, back row.",
+      "g": "n",
+      "e": {
+       "a": "forgets-the-gap",
+       "b": "forgets-the-gap"
+      }
+     },
+     {
+      "t": "B: right, center row. A: right, front row.",
+      "g": "a",
+      "e": {
+       "b": "back-covers-front",
+       "n": "overlooks-the-line"
+      }
+     },
+     {
+      "t": "A: middle, center row. B: middle, front row.",
+      "g": "b",
+      "e": {
+       "a": "back-covers-front",
+       "n": "overlooks-the-line"
+      }
+     },
+     {
+      "t": "A: left, back row. B: right, front row.",
+      "g": "n",
+      "e": {
+       "a": "forgets-the-gap",
+       "b": "forgets-the-gap"
+      }
+     },
+     {
+      "t": "B: middle, back row. A: middle, center row.",
+      "g": "a",
+      "e": {
+       "b": "back-covers-front",
+       "n": "overlooks-the-line"
+      }
+     },
+     {
+      "t": "B: left, front row. A: left, back row.",
+      "g": "b",
+      "e": {
+       "a": "back-covers-front",
+       "n": "overlooks-the-line"
+      }
+     },
+     {
+      "t": "A: middle, back row. B: left, back row.",
+      "g": "n",
+      "e": {
+       "a": "wrong-group",
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "A: right, front row. B: right, back row.",
+      "g": "a",
+      "e": {
+       "b": "back-covers-front",
+       "n": "overlooks-the-line"
+      }
+     },
+     {
+      "t": "B: middle, front row. A: middle, center row.",
+      "g": "b",
+      "e": {
+       "a": "back-covers-front",
+       "n": "overlooks-the-line"
+      }
+     },
+     {
+      "t": "B: right, center row. A: left, front row.",
+      "g": "n",
+      "e": {
+       "a": "forgets-the-gap",
+       "b": "forgets-the-gap"
+      }
+     },
+     {
+      "t": "A: middle, front row. B: middle, back row.",
+      "g": "a",
+      "e": {
+       "b": "back-covers-front",
+       "n": "overlooks-the-line"
+      }
+     },
+     {
+      "t": "B: left, center row. A: left, back row.",
+      "g": "b",
+      "e": {
+       "a": "back-covers-front",
+       "n": "overlooks-the-line"
+      }
+     },
+     {
+      "t": "A: middle, back row. B: left, center row.",
+      "g": "n",
+      "e": {
+       "a": "forgets-the-gap",
+       "b": "forgets-the-gap"
+      }
+     },
+     {
+      "t": "A: left, center row. B: left, back row.",
+      "g": "a",
+      "e": {
+       "b": "back-covers-front",
+       "n": "overlooks-the-line"
+      }
+     },
+     {
+      "t": "B: right, front row. A: right, back row.",
+      "g": "b",
+      "e": {
+       "a": "back-covers-front",
+       "n": "overlooks-the-line"
+      }
+     },
+     {
+      "t": "B: middle, center row. A: left, center row.",
+      "g": "n",
+      "e": {
+       "a": "wrong-group",
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "B: middle, center row. A: middle, front row.",
+      "g": "a",
+      "e": {
+       "b": "back-covers-front",
+       "n": "overlooks-the-line"
+      }
+     },
+     {
+      "t": "A: left, back row. B: left, front row.",
+      "g": "b",
+      "e": {
+       "a": "back-covers-front",
+       "n": "overlooks-the-line"
+      }
+     },
+     {
+      "t": "B: right, back row. A: left, front row.",
+      "g": "n",
+      "e": {
+       "a": "forgets-the-gap",
+       "b": "forgets-the-gap"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-would-show-it",
+   "can": "mend",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "show",
+    "items": [
+     {
+      "id": "flat",
+      "show": "The pear stands in front of the bowl. In your drawing they stand side by side.",
+      "a": "let the pear hide a bit of the bowl",
+      "no": {
+       "shade both of them with the same gray all over": "wants-another-cure",
+       "draw a thicker line around the bowl": "wants-another-cure"
+      }
+     },
+     {
+      "id": "float",
+      "show": "The apple is nearer to you than the box, but in the drawing it seems to fly above it.",
+      "a": "put its bottom lower on the page",
+      "no": {
+       "give it a stem and a leaf": "wants-another-cure",
+       "make it a darker and shinier red": "wants-another-cure"
+      }
+     },
+     {
+      "id": "through",
+      "show": "The orange is in front of the box, but one sees the edge of the box right through it.",
+      "a": "take away the edge inside the orange",
+      "no": {
+       "draw a second orange beside the first one": "wants-another-cure",
+       "move the box to the edge of the sheet": "wants-another-cure"
+      }
+     },
+     {
+      "id": "equal",
+      "show": "Two equal cups, one near, one far. You drew the far one bigger.",
+      "a": "make the near one the bigger one",
+      "no": {
+       "draw a pattern on both of them": "wants-another-cure",
+       "turn both handles to the left side": "wants-another-cure"
+      }
+     },
+     {
+      "id": "touch",
+      "show": "Two apples just touch at one point. Nobody can tell which one is nearer.",
+      "a": "slide them until one hides a bit of the other",
+      "no": {
+       "make the point where they touch darker than the rest": "wants-another-cure",
+       "give both apples a shine": "wants-another-cure"
+      }
+     },
+     {
+      "id": "line",
+      "show": "All things stand on one line, like birds on a wire. In front of you some are near, some are far.",
+      "a": "set the near ones lower and the far ones higher",
+      "no": {
+       "draw the line thicker": "wants-another-cure",
+       "leave out the things that are the smallest of all": "wants-another-cure"
+      }
+     },
+     {
+      "id": "crowd",
+      "show": "Everything overlaps, and one cannot tell the things apart any more.",
+      "a": "move one thing so that a gap opens",
+      "no": {
+       "add two more things right at the front edge": "wants-another-cure",
+       "draw all outlines a second time": "wants-another-cure"
+      }
+     },
+     {
+      "id": "hidden",
+      "show": "The lemon is hidden so well that only a sliver shows. Nobody knows what it is.",
+      "a": "pull it out until more of it shows",
+      "no": {
+       "write the word lemon beside it in small letters": "wants-another-cure",
+       "color the sliver brighter": "wants-another-cure"
+      }
+     },
+     {
+      "id": "view",
+      "show": "Halfway through you sat down on another chair. Now nothing fits together.",
+      "a": "go back to your first place",
+      "no": {
+       "draw faster from now on": "wants-another-cure",
+       "erase only the smallest thing": "wants-another-cure"
+      }
+     },
+     {
+      "id": "oval",
+      "show": "You look at the cup from a little above, but in the drawing its rim is a straight line.",
+      "a": "draw the rim as a flat oval",
+      "no": {
+       "draw the cup twice as tall": "wants-another-cure",
+       "put a spoon into it": "wants-another-cure"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "The box and the ball look too far apart in your drawing.",
+      "a": "compare the empty shape between them",
+      "no": {
+       "make both of them bigger by the same amount": "wants-another-cure",
+       "press harder with the pencil": "wants-another-cure"
+      }
+     },
+     {
+      "id": "cut",
+      "show": "You began with the box and all its letters. Now there is no room for the ball.",
+      "a": "begin with all the big shapes at once",
+      "no": {
+       "draw the ball on the back of the sheet": "wants-another-cure",
+       "write smaller letters on the box": "wants-another-cure"
+      }
+     },
+     {
+      "id": "behind",
+      "show": "The ball is behind the box. In your drawing it covers a corner of the box.",
+      "a": "let the box cover part of the ball",
+      "no": {
+       "draw a stripe around the ball": "wants-another-cure",
+       "move both of them up to the top edge": "wants-another-cure"
+      }
+     },
+     {
+      "id": "farlow",
+      "show": "Two equal cups. The far one stands lower on your page than the near one.",
+      "a": "put the far cup higher on the page",
+      "no": {
+       "make the far cup darker all over": "wants-another-cure",
+       "give the near cup a second handle": "wants-another-cure"
+      }
+     },
+     {
+      "id": "plate",
+      "show": "A jug hides half of the plate. You drew the whole plate, right through the jug.",
+      "a": "leave out the half that is hidden",
+      "no": {
+       "draw the jug with a thicker line": "wants-another-cure",
+       "add a fork on the rim of the plate": "wants-another-cure"
+      }
+     },
+     {
+      "id": "wide",
+      "show": "On the table the pear and the cup almost touch. On your page there is a wide gap.",
+      "a": "draw them closer to each other",
+      "no": {
+       "fill the gap with a dark color": "wants-another-cure",
+       "make the gap a little wider still": "wants-another-cure"
+      }
+     },
+     {
+      "id": "sizes",
+      "show": "A small box is near, a big box is far. On your page nobody can tell which is near.",
+      "a": "let the near one cover a bit of the far one",
+      "no": {
+       "write the size on each of the two boxes": "wants-another-cure",
+       "draw both of them once more with a ruler": "wants-another-cure"
+      }
+     },
+     {
+      "id": "top",
+      "show": "You look down on the table, but you drew only its front edge as a line.",
+      "a": "show the top of the table as a wide shape",
+      "no": {
+       "draw the legs of the table much longer": "wants-another-cure",
+       "make the line of the front edge thicker": "wants-another-cure"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "map-first-then-the-view",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "two plastic cups and a box",
+      "ask1": "which one hides which?"
+     },
+     {
+      "things": "an apple, an orange and a wooden spoon",
+      "ask1": "whose bottom stands lowest on your paper?"
+     },
+     {
+      "things": "a shoe, a ball and a cardboard roll",
+      "ask1": "what shape is the empty place between them?"
+     }
+    ]
+   },
+   "materials": "{things}; two sheets, a pencil | nothing made of glass, nothing sharp or hot",
+   "setup": "set them on a table so that at least one stands behind another",
+   "ask": "sheet one is a map: how does it look to a fly on the ceiling? circles and boxes will do; mark where you sit | before you draw the view, look at the map: {ask1} | sheet two: the view from your seat, big shapes first | compare: does the paper show who is in front? | which clue did you use: hiding, lower or higher, bigger or smaller?",
+   "watch": [
+    {
+     "see": "says before looking who will hide whom",
+     "means": "can think the map into a view",
+     "next": "ask how it looks from the other side of the table"
+    },
+    {
+     "see": "draws each thing whole, side by side",
+     "means": "draws what is there, not what can be seen from here",
+     "next": "shut one eye: which part of the cup is missing?"
+    },
+    {
+     "see": "draws one through the other",
+     "means": "knows that it goes on behind",
+     "next": "keep it, and go over only what you can see"
+    },
+    {
+     "see": "cannot sit at the table easily",
+     "means": "any place will do",
+     "next": "set the things on a tray or a chair at the right height"
+    }
+   ],
+   "safety": "pencils point down when walking"
+  },
+  {
+   "id": "move-one-thing",
+   "can": "move",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "do": "push the front thing one hand’s width to the side",
+      "q": "what comes into view? what happens to the empty shape between them?"
+     },
+     {
+      "do": "look with the chin at the height of the table, and then sitting tall",
+      "q": "where do the bottoms go? how much of the table do you see?"
+     },
+     {
+      "do": "move one seat to the left",
+      "q": "which one hides more now?"
+     }
+    ]
+   },
+   "materials": "three things that cannot break; paper and pencil",
+   "setup": "three things on a table, one of them partly hidden | a quick drawing of big shapes first",
+   "ask": "before anything moves, ask: what will change if we {do}? your child says it or draws it | then do it | {q} | a second quick drawing beside the first | which of the two do you like better, and for which picture would the other one be good?",
+   "watch": [
+    {
+     "see": "foresees some of it",
+     "means": "sees the table in the head",
+     "next": "move two things next"
+    },
+    {
+     "see": "is surprised",
+     "means": "that is why one tries",
+     "next": "go back and forth a few times"
+    },
+    {
+     "see": "likes the one without overlap",
+     "means": "a choice; a row can look calm",
+     "next": "ask: how do we know then who is nearer?"
+    }
+   ],
+   "safety": "your child stays seated or stands on the floor; nobody climbs on a chair or table"
+  }
+ ],
+ "left_out": {
+  "choosing and arranging a still life": "still-life-composition",
+  "light and shadow": "other drawing pages",
+  "glasses, bottles and jars": "they break; cups of plastic and boxes show the same"
+ },
+ "sources": [
+  "https://human.libretexts.org/Courses/Coalinga_College/Intermediate_Drawing%3A_Techniques_and_Content/04%3A_Creating_the_Illusion_of_Space"
+ ],
+ "lines": {
+  "hide": "two equal cups on a table. you look from the other side of the room, straight at the middle, with your eyes as high as the cups; the front row is nearest to you; left, middle and right are well apart. what do you see?",
+  "hide.a": "both stand in the same place from left to right, and A is nearer to you",
+  "hide.b": "both stand in the same place from left to right, and B is nearer to you",
+  "hide.n": "one stands more to the left or right, so nothing is in the way",
+  "show.flat": "a drawing of things on a table, seen a little from above. what is worth changing first?",
+  "show.flat.why": "what hides something is in front of it",
+  "show.float": "a drawing of things on a table, seen a little from above. what is worth changing first?",
+  "show.float.why": "on a table seen from above, what is nearer stands lower on the page",
+  "show.through": "a drawing of things on a table, seen a little from above. what is worth changing first?",
+  "show.through.why": "one cannot look through an orange",
+  "show.equal": "a drawing of things on a table, seen a little from above. what is worth changing first?",
+  "show.equal.why": "of two equal things the nearer looks bigger",
+  "show.touch": "a drawing of things on a table, seen a little from above. what is worth changing first?",
+  "show.touch.why": "a bit of hiding tells at once who is in front",
+  "show.line": "a drawing of things on a table, seen a little from above. what is worth changing first?",
+  "show.line.why": "each bottom has its own height on the page",
+  "show.crowd": "a drawing of things on a table, seen a little from above. what is worth changing first?",
+  "show.crowd.why": "a gap lets each shape be seen",
+  "show.hidden": "a drawing of things on a table, seen a little from above. what is worth changing first?",
+  "show.hidden.why": "hide a bit, not nearly all",
+  "show.view": "a drawing of things on a table, seen a little from above. what is worth changing first?",
+  "show.view.why": "from another place other things are hidden",
+  "show.oval": "a drawing of things on a table, seen a little from above. what is worth changing first?",
+  "show.oval.why": "from above one sees into the cup",
+  "show.gap": "a drawing of things on a table, seen a little from above. what is worth changing first?",
+  "show.gap.why": "the empty shape tells how far apart they are",
+  "show.cut": "a drawing of things on a table, seen a little from above. what is worth changing first?",
+  "show.cut.why": "when each thing has its place first, all of them fit",
+  "show.behind": "a drawing of things on a table, seen a little from above. what is worth changing first?",
+  "show.behind.why": "what stands behind gets covered",
+  "show.farlow": "a drawing of things on a table, seen a little from above. what is worth changing first?",
+  "show.farlow.why": "on a table seen from above, what is far stands higher on the page",
+  "show.plate": "a drawing of things on a table, seen a little from above. what is worth changing first?",
+  "show.plate.why": "draw only the part that you can see from your place",
+  "show.wide": "a drawing of things on a table, seen a little from above. what is worth changing first?",
+  "show.wide.why": "the empty shape should be as narrow as on the table",
+  "show.sizes": "a drawing of things on a table, seen a little from above. what is worth changing first?",
+  "show.sizes.why": "size alone does not tell it here, but hiding does",
+  "show.top": "a drawing of things on a table, seen a little from above. what is worth changing first?",
+  "show.top.why": "from above one sees the top, and the things can stand on it"
+ }
+}

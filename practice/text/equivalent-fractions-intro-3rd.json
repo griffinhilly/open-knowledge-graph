@@ -1,0 +1,113 @@
+{
+ "title": "Different names for the same fraction",
+ "intro": "Your child is learning that one amount can have many fraction names, such as 1/2, 2/4 and 3/6. Cutting every part in two gives more parts, but the amount stays.",
+ "errors": {
+  "misses-equal-ones": {
+   "means": "Two equal amounts are called different. Your child may go by the look of the numbers.",
+   "next": "Work out both and write them side by side."
+  },
+  "adds-to-both": {
+   "means": "The same or a like number is added to top and bottom, such as 2/4 for 1/3 or 2/5 for 1/2.",
+   "next": "Draw both and ask, \"Do they reach equally far?\""
+  },
+  "keeps-the-top": {
+   "means": "The top number stays as it was. Your child may change one number only.",
+   "next": "Ask, \"Every part was cut. Were the colored ones cut too?\""
+  },
+  "gives-the-step": {
+   "means": "The number to multiply by is typed as the answer. Your child took the first step of two.",
+   "next": "Say, \"Now use that number on the top as well.\""
+  },
+  "takes-another-family": {
+   "means": "The names of 1/2, 1/3 and 1/4 get mixed up. Your child may not compare top and bottom.",
+   "next": "Ask, \"How many times does the top fit into the bottom?\""
+  },
+  "looks-at-one-number": {
+   "means": "A 3 or a 4 below is enough for 2/3 to be taken for 1/3. Your child may read the bottom number only.",
+   "next": "Say both numbers aloud."
+  },
+  "close-but-not-equal": {
+   "means": "A fraction close to it is taken for the same. Your child may go by the eye.",
+   "next": "Ask, \"How many times exactly does the top fit into the bottom?\""
+  },
+  "counts-the-missing-parts": {
+   "means": "A fraction like 4/6 is taken for 1/3. Your child may see the part that is missing.",
+   "next": "Ask, \"How much is colored, and how much is left?\""
+  }
+ },
+ "tasks": {
+  "same-amount-new-parts": {
+   "title": "Same amount, new parts",
+   "about": "This checks whether your child can give the same amount another name with more parts."
+  },
+  "another-name-for": {
+   "title": "Another name for",
+   "about": "This checks whether your child can tell if a fraction is another name for 1/2, 1/3 or 1/4."
+  },
+  "box-of-twelve": {
+   "title": "A box of twelve",
+   "materials": "Paper and a pencil, and 12 counters, all the same.",
+   "setup": "Draw a box with 12 places, 2 rows of 6. Your child puts counters on {k} of the places, any way they like.",
+   "say": "Ask, \"What part of the box is full?\" Then ask, \"Can you move the counters so that one sees another name for it at once?\" Ask, \"Did the amount change?\" Answers: {names}.",
+   "watch": [
+    {
+     "see": "Moves the counters into whole rows or blocks and gives a new name.",
+     "means": "Your child may see equal groups inside the twelve.",
+     "next": "Ask, \"Is there still another name?\""
+    },
+    {
+     "see": "Gives {k}/12 only.",
+     "means": "That is right, one name.",
+     "next": "Draw lines around {g}. Ask, \"How many {g} are there, and how many are full?\""
+    },
+    {
+     "see": "Says the part grew because the numbers are larger.",
+     "means": "Your child may read the two numbers alone.",
+     "next": "Ask, \"Did we add a counter?\""
+    },
+    {
+     "see": "Puts the counters down with no order.",
+     "means": "That is fine: it is the same part.",
+     "next": "Ask, \"How could you move them so that it is easy to see?\""
+    }
+   ],
+   "safety": "Counters are a choking risk for a child under 3 or one who mouths things."
+  },
+  "half-a-dollar": {
+   "title": "Parts of a dollar",
+   "materials": "Coins, or circles drawn on paper with 25, 10 or 5 inside.",
+   "setup": "Remind each other that a dollar is 100 cents.",
+   "say": "Say, \"How much is {f} of a dollar?\" Then, \"Lay it in {coin} only.\" Ask, \"How many {coin} make a whole dollar? So what part of the dollar is this, counted in {coin}?\" Answer: {c} cents, {n}/{d}. Then, \"Try the other coins.\" For example: {more}.",
+   "watch": [
+    {
+     "see": "Writes a new fraction for each kind of coin and says it is the same money.",
+     "means": "Your child may see many names for one amount.",
+     "next": "Ask, \"And in pennies?\""
+    },
+    {
+     "see": "Counts the coins and forgets how many make a dollar.",
+     "means": "Your child is halfway there.",
+     "next": "Ask, \"{n} out of how many?\""
+    },
+    {
+     "see": "Thinks more coins are more money.",
+     "means": "Your child may count things and not their worth.",
+     "next": "Lay both piles down and count the cents."
+    },
+    {
+     "see": "Uses other money at home.",
+     "means": "That is just as good.",
+     "next": "Take one whole bill or coin and what it can be changed into."
+    }
+   ],
+   "safety": "Coins are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "family": "Which of these is it another name for? Tap one. Then tap the check mark.",
+  "family.half": "The bottom number is 2 times the top number.",
+  "family.third": "The bottom number is 3 times the top number.",
+  "family.fourth": "The bottom number is 4 times the top number.",
+  "family.none": "The bottom number is not exactly 2, 3 or 4 times the top number."
+ }
+}

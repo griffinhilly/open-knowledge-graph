@@ -21,10 +21,18 @@ status: validated
 # Comparing Numbers 1 to 20
 
 ## Core Idea
-Using the symbols <, >, and = to compare quantities: 12 > 8, 5 < 10, 7 = 7. Understanding 'greater than,' 'less than,' and 'equal to' supports logical reasoning and prepares for inequalities.
+You can compare two numbers with a sign. < means is less than, > means is greater than, and = means is the same amount, as in 5 < 10, 12 > 8 and 7 = 7. The wide side of < and > is always at the larger number. There can be a sum on each side too: 6 + 4 = 7 + 3 is true, because both sides make 10.
 
 ## How It's Best Learned
-Build each number as a cube tower and stand the two towers side by side, with a 0–20 number line underneath. The learner finds which tower is taller and which number sits farther right. Then they place a paper < or > card between the towers so the open side faces the bigger number. Reading the result aloud ("8 is less than 12") connects the symbol to words.
+1. Lay a row of 8 paper squares and under it a row of 12. Ask, "Which is more?" Your child holds both arms open to the larger row, like the sign.
+2. Write 8 < 12 and read it aloud: 8 is less than 12.
+3. Ask, "How can both rows be the same?" Add 4 to the short row, take 4 away from the long one, or move 2 over to make 10 and 10. Then write = between the two numbers.
+4. Write 6 + 4 and 7 + 3. Ask, "Which sign goes between?"
+5. Write 9 = 5 + 4 and 8 = 8. Ask, "True or not?"
+
+If your child is stuck, lay out both sides with squares and match them one by one.
+
+Small pieces are a choking risk for a child under 3 or one who mouths things. Count them out and back in.
 
 ## Common Misconceptions
 - The number written first is the greater one. (Position in the sentence does not decide which is greater. In 8 < 12, the number 12 is greater.)
@@ -34,17 +42,17 @@ Build each number as a cube tower and stand the two towers side by side, with a 
 ## Questions
 
 ```yaml
-- question: "A student writes '8 > 12' and says '8 is greater because I wrote it first.' What is wrong?"
+- question: "Which one is true?"
   type: multiple-choice
   options:
-    - "Nothing — 8 is greater because it has fewer digits than 12"
-    - "The symbol is wrong — since 12 is farther right on the number line, the correct statement is 8 < 12"
-    - "The student should use = because both numbers are less than 20"
-    - "Both 8 > 12 and 12 > 8 are correct ways to say the same thing"
-  answer: 1
-  explanation: "The > symbol means the number on the left is greater — but 12 is greater than 8, not the other way around. On a number line, 12 is farther to the right, which always means larger. The correct statement is 8 < 12 (8 is less than 12) or 12 > 8. The position in the sentence doesn't determine which number is greater — the symbol's direction does, and it always opens toward the bigger number."
+    - "8 > 12, because 8 comes first"
+    - "8 = 12, because both are less than 20"
+    - "8 < 12, because 12 is farther along"
+    - "12 < 8, because 1 is less than 8"
+  answer: 2
+  explanation: "12 is farther along the number line, so it is more. The wide side is at the 12."
 
-- question: "Which comparison correctly shows that 14 is less than 17?"
+- question: "Which line says that 14 is less than 17?"
   type: multiple-choice
   options:
     - "14 > 17"
@@ -52,30 +60,38 @@ Build each number as a cube tower and stand the two towers side by side, with a 
     - "14 < 17"
     - "14 = 17"
   answer: 2
-  explanation: "14 < 17 means '14 is less than 17,' which is correct. The < symbol opens toward 17 (the larger number). Option A reverses the relationship. Option B says '17 is less than 14,' which is false. Option D says they are equal, which is false. A reliable check: the open side of the symbol always faces the bigger number."
+  explanation: "14 < 17 says that 14 is less than 17. The wide side is at 17, the larger number. 17 < 14 would say that 17 is less than 14, and that is not true."
 
-- question: "The '>' symbol typically opens toward the smaller number, like a mouth eating the smaller amount."
+- question: "The wide side of the > sign is at the smaller number."
   type: true-false
   answer: false
-  explanation: "The symbol always opens toward the LARGER number — the mouth eats the bigger value. In '15 > 9,' the open side of > faces 15 (the larger number). In '3 < 11,' the open side of < faces 11. If you remember it as a mouth, the mouth is always hungry for the bigger number. Reversing this — thinking it opens toward the smaller — is the most common symbol-direction error."
+  explanation: "The wide side is always at the larger number. In 15 > 9 it is at the 15. In 3 < 11 it is at the 11."
 
-- question: "Writing 7 = 7 is a valid mathematical statement that means both sides represent the same quantity."
+- question: "7 = 7 is true, because both sides are the same amount."
   type: true-false
   answer: true
-  explanation: "The equal sign means 'the same amount as.' 7 = 7 is perfectly valid and simply states that 7 and 7 are the same quantity. This might seem trivial, but understanding '=' as a relationship of equal quantities — not just an operation result — is foundational. Later, students will write things like 3 + 4 = 7, which uses the same idea: the quantity on the left equals the quantity on the right."
+  explanation: "The = sign means \"as much as\". 7 is as much as 7. In the same way, 3 + 4 = 7 is true."
 
-- question: "You're not sure which symbol belongs between 11 and 15. How could you use a number line to figure it out, and what would you write?"
+- question: "Which sign goes between 11 and 15? How can a number line help you?"
   type: short-answer
-  answer: "On a number line, numbers increase from left to right. Find 11 and 15 on the line — 11 is to the left of 15, which means 11 is smaller. Since 11 is less than 15, write 11 < 15. The symbol opens toward 15 (the larger number, farther right on the line)."
-  explanation: "The number line makes the comparison visual: left = smaller, right = larger. This reasoning transfers to any pair of numbers, not just 1–20. Once a student can picture position on a number line, they never need to guess — they find both numbers, see which is farther right, and that one is greater."
+  answer: "On the number line, 15 is farther right than 11. So 11 is less than 15, and you write 11 < 15. The wide side is at the 15."
+  explanation: "Farther right is always more. Find both numbers on the line and look which one is farther right."
 ```
 
 ## Explainer
 
-You already know how to count and order numbers, and you've worked with two-digit numbers. Comparing numbers builds on that foundation: instead of just listing numbers in order, you put two specific numbers side by side and make a statement about which one is bigger, which is smaller, or whether they're the same.
+When you compare two numbers, you ask which is more, or if they are the same.
 
-Think about comparing like a number line. If you picture all the numbers from 1 to 20 laid out in a row — 1, 2, 3, 4, ... 20 — then a number that lives *further to the right* is always bigger. So 15 is bigger than 9 because 15 is further along the line. That's what **greater than** (>) means: the first number is further along than the second. And **less than** (<) means the first number comes earlier on the line. A helpful trick: the symbol always opens toward the bigger number, like a mouth eating the larger one. In "12 > 8," the open side faces 12, the bigger number. In "5 < 10," the open side faces 10.
+Think of a number line from 1 to 20. A number farther to the right is more.
 
-The **equal sign** (=) is a special case: both numbers sit at the exact same spot. When you write 7 = 7, you're saying these two amounts are perfectly matched — no difference at all. This matters more than it seems: "equal" doesn't mean "same number written the same way." It means the *quantity* is the same. Later in math, you'll write things like 3 + 4 = 7, which uses the same idea — both sides name the same amount, just written differently.
+Here is an example. Compare 15 and 9. On the line, 15 is farther to the right than 9. So 15 is **greater than** 9. You write 15 > 9.
 
-When comparing numbers from 1 to 20, you're building the habit of asking a precise question: *which is more?* This question comes up everywhere in life — more money, more time, more points in a game. The symbols <, >, and = are just a shorthand for that question, and practicing with small numbers makes the habit automatic so that when you compare bigger numbers later, the reasoning feels familiar.
+You can say it the other way too. 9 is **less than** 15. You write 9 < 15.
+
+The wide side of < and > is always at the larger number. It is like an open mouth that eats the bigger one.
+
+The **equal sign** (=) means both sides are the same amount. 7 = 7 is true. The = sign does not mean "now comes the answer". It means "as much as".
+
+A side can have a sum. 6 + 4 = 7 + 3 is true, because both sides make 10. 9 = 5 + 4 is true too.
+
+When you see a sum, work it out first. Then compare.

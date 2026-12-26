@@ -1,0 +1,606 @@
+{
+ "topic": "basic-mark-making-and-line-control",
+ "understand": {
+  "job": "line control means that the line does what you had in mind",
+  "four": "four things to change: pressure, speed, direction, and how much of you moves",
+  "joint": "small movements of fingers, wrist, toes or mouth suit short lines and details; big movements of the arm, leg or upper body suit long sweeping ones; neither is better",
+  "look": "for a long line it helps to look where you want to arrive, not at the tip",
+  "light": "both have a use: light searching lines while you look for the shape, a firm line when you know what you want",
+  "wobble": "a wobbly line is no mistake; it can be just the line that a picture needs",
+  "way": "you can hold the pencil in a hand, between the toes, in the mouth or in a holder; thick crayons and big sheets are fine; nobody judges how beautiful it is"
+ },
+ "can": {
+  "move": {
+   "claim": "recognize",
+   "does": "chooses a small or a big movement for a line"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds the one thing to change when a line does not do what was meant"
+  },
+  "steer": {
+   "claim": "produce",
+   "does": "steers a line to a place and changes its weight on the way"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "chooses lines on purpose for a picture"
+  }
+ },
+ "errors": {
+  "small-for-a-long-one": {
+   "looks": "wants to draw a long line from the fingers",
+   "suggests": "that is how one writes",
+   "next": "try it: how far do you come before you must stop?"
+  },
+  "big-for-a-small-one": {
+   "looks": "wants a sweep of the arm for a tiny mark",
+   "suggests": "may have heard that this is how artists draw",
+   "next": "try it: can you stop in time?"
+  },
+  "changes-something-else": {
+   "looks": "changes something that does not lead there",
+   "suggests": "may be a guess",
+   "next": "change only one thing and draw the same line twice"
+  },
+  "blames-the-line-maker": {
+   "looks": "takes the line for a lack of talent",
+   "suggests": "may have heard that",
+   "next": "ask: what did the hand do? what could it do in another way?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "small-or-big-movement",
+   "can": "move",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "move",
+    "groups": {
+     "s": "a small one: fingers, wrist, toes or mouth",
+     "b": "a big one: arm, leg or upper body"
+    },
+    "items": [
+     {
+      "t": "the eyelashes of a sleeping cat",
+      "g": "s",
+      "e": {
+       "b": "big-for-a-small-one"
+      }
+     },
+     {
+      "t": "the bands of a rainbow across a wide sheet",
+      "g": "b",
+      "e": {
+       "s": "small-for-a-long-one"
+      }
+     },
+     {
+      "t": "the numbers on the face of a watch",
+      "g": "s",
+      "e": {
+       "b": "big-for-a-small-one"
+      }
+     },
+     {
+      "t": "the edge of a hill from side to side",
+      "g": "b",
+      "e": {
+       "s": "small-for-a-long-one"
+      }
+     },
+     {
+      "t": "a seed on a strawberry",
+      "g": "s",
+      "e": {
+       "b": "big-for-a-small-one"
+      }
+     },
+     {
+      "t": "a jump rope in full swing on a poster",
+      "g": "b",
+      "e": {
+       "s": "small-for-a-long-one"
+      }
+     },
+     {
+      "t": "the threads around a button",
+      "g": "s",
+      "e": {
+       "b": "big-for-a-small-one"
+      }
+     },
+     {
+      "t": "the waves that run across the whole paper",
+      "g": "b",
+      "e": {
+       "s": "small-for-a-long-one"
+      }
+     },
+     {
+      "t": "a hair on a caterpillar",
+      "g": "s",
+      "e": {
+       "b": "big-for-a-small-one"
+      }
+     },
+     {
+      "t": "the path of a comet across the page",
+      "g": "b",
+      "e": {
+       "s": "small-for-a-long-one"
+      }
+     },
+     {
+      "t": "the scales on the side of a small fish",
+      "g": "s",
+      "e": {
+       "b": "big-for-a-small-one"
+      }
+     },
+     {
+      "t": "a circle as big as a dinner plate",
+      "g": "b",
+      "e": {
+       "s": "small-for-a-long-one"
+      }
+     },
+     {
+      "t": "a hole in a slice of bread",
+      "g": "s",
+      "e": {
+       "b": "big-for-a-small-one"
+      }
+     },
+     {
+      "t": "the long neck of a life-size goose",
+      "g": "b",
+      "e": {
+       "s": "small-for-a-long-one"
+      }
+     },
+     {
+      "t": "the teeth of a zipper on a jacket",
+      "g": "s",
+      "e": {
+       "b": "big-for-a-small-one"
+      }
+     },
+     {
+      "t": "the rails that run from corner to corner",
+      "g": "b",
+      "e": {
+       "s": "small-for-a-long-one"
+      }
+     },
+     {
+      "t": "a dot on the back of a ladybug",
+      "g": "s",
+      "e": {
+       "b": "big-for-a-small-one"
+      }
+     },
+     {
+      "t": "the curve of a big sail on a poster",
+      "g": "b",
+      "e": {
+       "s": "small-for-a-long-one"
+      }
+     },
+     {
+      "t": "the veins in a birch leaf",
+      "g": "s",
+      "e": {
+       "b": "big-for-a-small-one"
+      }
+     },
+     {
+      "t": "the hoses that wind over the whole sheet",
+      "g": "b",
+      "e": {
+       "s": "small-for-a-long-one"
+      }
+     },
+     {
+      "t": "the laces of a doll’s shoe",
+      "g": "s",
+      "e": {
+       "b": "big-for-a-small-one"
+      }
+     },
+     {
+      "t": "the back of a whale on a wall of paper",
+      "g": "b",
+      "e": {
+       "s": "small-for-a-long-one"
+      }
+     },
+     {
+      "t": "a crumb beside a plate",
+      "g": "s",
+      "e": {
+       "b": "big-for-a-small-one"
+      }
+     },
+     {
+      "t": "one swirl that fills the sidewalk",
+      "g": "b",
+      "e": {
+       "s": "small-for-a-long-one"
+      }
+     },
+     {
+      "t": "the letters along the edge of a stamp",
+      "g": "s",
+      "e": {
+       "b": "big-for-a-small-one"
+      }
+     },
+     {
+      "t": "the cable of a bridge from edge to edge",
+      "g": "b",
+      "e": {
+       "s": "small-for-a-long-one"
+      }
+     },
+     {
+      "t": "the claws on the front paw of a mouse",
+      "g": "s",
+      "e": {
+       "b": "big-for-a-small-one"
+      }
+     },
+     {
+      "t": "the horizon over two sheets side by side",
+      "g": "b",
+      "e": {
+       "s": "small-for-a-long-one"
+      }
+     },
+     {
+      "t": "the eye of a needle and its thread",
+      "g": "s",
+      "e": {
+       "b": "big-for-a-small-one"
+      }
+     },
+     {
+      "t": "a tall tree trunk from bottom to top of a poster",
+      "g": "b",
+      "e": {
+       "s": "small-for-a-long-one"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-would-you-change",
+   "can": "mend",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "change",
+    "items": [
+     {
+      "id": "scratch",
+      "show": "You want one long curve. It comes out as many short, scratchy bits.",
+      "a": "move the whole arm, not only the fingers",
+      "no": {
+       "press harder all the way along the curve": "changes-something-else",
+       "give up; some people cannot do curves": "blames-the-line-maker"
+      }
+     },
+     {
+      "id": "miss",
+      "show": "You want to reach a dot far away. Your line always ends beside it.",
+      "a": "look at the dot, not at your hand",
+      "no": {
+       "look only at the tip of the pencil": "changes-something-else",
+       "say that you have no eye for it": "blames-the-line-maker"
+      }
+     },
+     {
+      "id": "dark",
+      "show": "The faint line for a mist looks far too dark.",
+      "a": "press less, so that the pencil hardly touches",
+      "no": {
+       "draw it again right on top of the first one": "changes-something-else",
+       "move a bigger part of your arm": "changes-something-else"
+      }
+     },
+     {
+      "id": "even",
+      "show": "You want a rope that is thick in the middle and thin at both ends. It is the same all along.",
+      "a": "press more in the middle and less at the ends",
+      "no": {
+       "draw all of it a little faster than before": "changes-something-else",
+       "draw all of it a little slower than before": "changes-something-else"
+      }
+     },
+     {
+      "id": "break",
+      "show": "The point of your pencil keeps breaking.",
+      "a": "press less while you draw",
+      "no": {
+       "hold it closer to the point": "changes-something-else",
+       "buy one that is more expensive": "changes-something-else"
+      }
+     },
+     {
+      "id": "stiff",
+      "show": "A blade of grass looks like a nail.",
+      "a": "draw it in one quick flick from the bottom up",
+      "no": {
+       "trace it slowly along a ruler": "changes-something-else",
+       "draw it once more and press very hard": "changes-something-else"
+      }
+     },
+     {
+      "id": "corner",
+      "show": "You rush around a corner, and it turns out round.",
+      "a": "slow down before the turn",
+      "no": {
+       "go faster through the turn": "changes-something-else",
+       "choose a picture that has no corners in it": "blames-the-line-maker"
+      }
+     },
+     {
+      "id": "smudge",
+      "show": "You draw from the side where your hand rests, and it wipes over the lines.",
+      "a": "lay a clean sheet under your hand",
+      "no": {
+       "press harder so that the lines stay": "changes-something-else",
+       "change to your other hand for good": "changes-something-else"
+      }
+     },
+     {
+      "id": "tired",
+      "show": "Your hand hurts after a few lines.",
+      "a": "hold more loosely and take a break",
+      "no": {
+       "hold on more tightly until you are done": "changes-something-else",
+       "draw much faster to be finished sooner": "changes-something-else"
+      }
+     },
+     {
+      "id": "slip",
+      "show": "The paper slides away while you draw.",
+      "a": "tape down the corners of the sheet",
+      "no": {
+       "draw more slowly and with less weight": "changes-something-else",
+       "draw on a much smaller sheet": "changes-something-else"
+      }
+     },
+     {
+      "id": "parallel",
+      "show": "Two railway tracks should stay side by side. They run into each other.",
+      "a": "watch the gap between them",
+      "no": {
+       "watch only the line that you have already drawn": "changes-something-else",
+       "draw the second one as fast as you can": "changes-something-else"
+      }
+     },
+     {
+      "id": "tremble",
+      "show": "Your line trembles. You want the bark of an old tree.",
+      "a": "keep it; it looks like bark",
+      "no": {
+       "erase it and go over it with a ruler": "changes-something-else",
+       "say sorry for the line and stop": "blames-the-line-maker"
+      }
+     },
+     {
+      "id": "pale",
+      "show": "Your line for a thick tree trunk looks thin and pale.",
+      "a": "press more, or go over it once again",
+      "no": {
+       "draw it faster and with less weight": "changes-something-else",
+       "say that trees are too hard for you": "blames-the-line-maker"
+      }
+     },
+     {
+      "id": "past",
+      "show": "You want to stop at the edge of the roof. Your line runs past it every time.",
+      "a": "go slower as you get near the edge",
+      "no": {
+       "begin with a bigger swing of the arm": "changes-something-else",
+       "press harder at the start of the line": "changes-something-else"
+      }
+     },
+     {
+      "id": "blot",
+      "show": "The tiny eye of a bird turns into a big blot.",
+      "a": "use a sharp point and small moves",
+      "no": {
+       "swing your arm from the shoulder": "changes-something-else",
+       "take the thickest crayon that you have": "changes-something-else"
+      }
+     },
+     {
+      "id": "round",
+      "show": "Your big circle has a corner at each place where you stopped.",
+      "a": "swing around in one go, with the arm",
+      "no": {
+       "stop more often along the way": "changes-something-else",
+       "move only the tips of your fingers": "changes-something-else"
+      }
+     },
+     {
+      "id": "fur",
+      "show": "You want soft fur. All your lines are equally long and stiff.",
+      "a": "make quick strokes of many lengths",
+      "no": {
+       "draw each hair along a ruler": "changes-something-else",
+       "press as hard as you can every time": "changes-something-else"
+      }
+     },
+     {
+      "id": "again",
+      "show": "You drew a wave once, and it is not what you wanted.",
+      "a": "draw it again beside the first one",
+      "no": {
+       "rub until the paper gets thin": "changes-something-else",
+       "decide that waves are not for you": "blames-the-line-maker"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "steer-to-the-dot",
+   "can": "steer",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "straight, in one go",
+      "twist": "look at the second dot, not at the tip"
+     },
+     {
+      "line": "light at the start, dark in the middle, light at the end",
+      "twist": "say aloud: soft, more, soft"
+     },
+     {
+      "line": "side by side with another line, like two rails",
+      "twist": "watch the gap"
+     },
+     {
+      "line": "in a big wave",
+      "twist": "let the arm or the whole upper body go along"
+     }
+    ]
+   },
+   "materials": "a large sheet, taped at the corners; crayon, soft pencil or marker",
+   "setup": "two dots, far apart",
+   "ask": "from one dot to the other, {line} | first in the air above the paper, then on it | three times; {twist} | your child marks the one that did what was planned | what did you do there that you did not do in the others? | then the same line once very slowly, once quickly: how do they differ? there is no better one",
+   "watch": [
+    {
+     "see": "tells what the hand did",
+     "means": "can use that again",
+     "next": "ask for the same line, only shorter"
+    },
+    {
+     "see": "the line ends beside the dot",
+     "means": "usual",
+     "next": "move the dots closer together"
+    },
+    {
+     "see": "is unhappy with the wobble",
+     "means": "may think that lines have to be like print",
+     "next": "ask: what in the world looks like this line?"
+    },
+    {
+     "see": "draws with a foot or the mouth, or the paper has to stand up",
+     "means": "control looks the same: it goes where it was meant to go",
+     "next": "find the best height and slope together"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk for a child under 3 or one who mouths things | markers: with the AP seal, no warning on the label and the words \"conforms to ASTM D4236\" | pencils point down when walking"
+  },
+  {
+   "id": "five-lines-for-one-picture",
+   "can": "use",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "a storm at sea",
+      "a sleeping dog",
+      "a field of tall grass",
+      "a very old house",
+      "a bunch of balloons"
+     ]
+    }
+   },
+   "materials": "paper, one pencil or crayon",
+   "setup": "the picture: {thing}",
+   "ask": "first make five kinds of line on a scrap: thick, thin, fast, slow, broken, trembling, whatever you find | which ones fit this picture? | draw it with only those | tell somebody which line does which job | on another day: the same picture with quite other lines",
+   "watch": [
+    {
+     "see": "chooses a trembling line on purpose",
+     "means": "the line does a job",
+     "next": "ask: which other line would change the mood?"
+    },
+    {
+     "see": "uses one kind of line for all",
+     "means": "may be the plan",
+     "next": "ask: what is the heaviest thing in your picture?"
+    },
+    {
+     "see": "erases again and again",
+     "means": "is still searching",
+     "next": "say: leave the old line and draw the new one beside it"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "the one right hold": "hands, feet and mouths differ",
+  "names of drawing tools": "other pages",
+  "neat lines as a goal": "a line is judged by what it should do"
+ },
+ "sources": [
+  "https://design.tutsplus.com/articles/drawing-from-the-shoulder-vs-drawing-from-the-wrist-pros-and-cons--cms-24173"
+ ],
+ "lines": {
+  "move": "which movement suits this line better?",
+  "move.s": "the line is short or has to stop at an exact place; small movements are easier to steer there",
+  "move.b": "the line is long and sweeps; a small movement would run out halfway",
+  "change.scratch": "the line does not do what was meant. what is worth trying first?",
+  "change.scratch.why": "the fingers reach only a short way; a big movement gets to the end",
+  "change.miss": "the line does not do what was meant. what is worth trying first?",
+  "change.miss.why": "the hand tends to go where you look",
+  "change.dark": "the line does not do what was meant. what is worth trying first?",
+  "change.dark.why": "less weight on the pencil leaves less color",
+  "change.even": "the line does not do what was meant. what is worth trying first?",
+  "change.even.why": "the weight changes along the line, not the speed",
+  "change.break": "the line does not do what was meant. what is worth trying first?",
+  "change.break.why": "too much weight breaks the point; for a darker line take a softer pencil",
+  "change.stiff": "the line does not do what was meant. what is worth trying first?",
+  "change.stiff.why": "a quick flick bends and gets thin at its end",
+  "change.corner": "the line does not do what was meant. what is worth trying first?",
+  "change.corner.why": "with less speed you can stop and turn",
+  "change.smudge": "the line does not do what was meant. what is worth trying first?",
+  "change.smudge.why": "the sheet keeps the hand off the drawing; you need not change hands",
+  "change.tired": "the line does not do what was meant. what is worth trying first?",
+  "change.tired.why": "a tight hold makes tired; a thicker pencil helps, too",
+  "change.slip": "the line does not do what was meant. what is worth trying first?",
+  "change.slip.why": "a fixed sheet leaves you free to draw",
+  "change.parallel": "the line does not do what was meant. what is worth trying first?",
+  "change.parallel.why": "the gap tells you at once when to steer",
+  "change.tremble": "the line does not do what was meant. what is worth trying first?",
+  "change.tremble.why": "bark is rough; a trembling line shows it well",
+  "change.pale": "the line does not do what was meant. what is worth trying first?",
+  "change.pale.why": "more weight leaves more color",
+  "change.past": "the line does not do what was meant. what is worth trying first?",
+  "change.past.why": "a slow line is easier to stop",
+  "change.blot": "the line does not do what was meant. what is worth trying first?",
+  "change.blot.why": "a tiny mark needs a thin point and little movement",
+  "change.round": "the line does not do what was meant. what is worth trying first?",
+  "change.round.why": "a big movement can go around without a stop",
+  "change.fur": "the line does not do what was meant. what is worth trying first?",
+  "change.fur.why": "fur is never all alike; quick strokes get thin at the end",
+  "change.again": "the line does not do what was meant. what is worth trying first?",
+  "change.again.why": "side by side you see what changed"
+ }
+}

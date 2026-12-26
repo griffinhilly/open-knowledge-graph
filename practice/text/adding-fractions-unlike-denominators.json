@@ -1,0 +1,139 @@
+{
+ "title": "Adding fractions with different bottom numbers",
+ "intro": "Your child is learning to add fractions whose parts have different sizes. First both are cut into parts of the same size, which does not change the amounts.",
+ "errors": {
+  "one-off": {
+   "means": "The answer is one too many or too few. Your child may have lost count.",
+   "next": "Count again together, with a finger on each."
+  },
+  "misses-equal-ones": {
+   "means": "Two equal amounts are called different. Your child may go by the look of the numbers.",
+   "next": "Work out both and write them side by side."
+  },
+  "adds-tops-and-bottoms": {
+   "means": "The tops and the bottoms are added, such as 2/5 for 1/2 + 1/3. This is the best-known slip.",
+   "next": "Ask, \"Is 2/5 more or less than the 1/2 you started with?\""
+  },
+  "keeps-the-old-tops": {
+   "means": "The new bottom number is found, but the tops stay as they were. Your child took the first step of two.",
+   "next": "Ask, \"1/3 is how many twelfths?\""
+  },
+  "adds-the-new-bottoms": {
+   "means": "Once both bottom numbers are the same, they get added. Your child may have lost sight of the size of the parts.",
+   "next": "Ask, \"One twelfth and one twelfth: are those parts of 24?\""
+  },
+  "counts-all-as-one-kind": {
+   "means": "The parts are counted as if all had one size, such as 2/3 for 1/3 + 1/4.",
+   "next": "Cut one of each and lay them side by side. Ask, \"Are they equal?\""
+  },
+  "swaps-the-two-numbers": {
+   "means": "Each top is multiplied by the number that belongs to the other fraction. Your child may have lost track of which goes with which.",
+   "next": "Check one: \"Is 2/3 the same as the new fraction?\""
+  },
+  "takes-the-product": {
+   "means": "The two bottom numbers are multiplied, though a smaller number fits. It works for adding, but it is not the smallest.",
+   "next": "Count up by the larger one and ask, \"Where does the other fit in?\""
+  },
+  "adds-instead": {
+   "means": "The two bottom numbers are added. Your child may look for any number made of both.",
+   "next": "Ask, \"Can you get there by counting up in steps of each?\""
+  },
+  "takes-the-larger-one": {
+   "means": "The larger bottom number is taken as it is. Your child may not have tested the smaller one.",
+   "next": "Ask, \"Does the smaller one fit into it?\""
+  },
+  "fits-only-one": {
+   "means": "The number taken is one that only one of the two fits into. Your child may have tested just one.",
+   "next": "Test the other one too."
+  },
+  "does-not-weigh-against-a-half": {
+   "means": "The sum lands on the wrong side of 1. Your child may not compare each part with one half.",
+   "next": "Ask, \"How much is missing to 1 after the first fraction?\""
+  },
+  "close-to-one-is-one": {
+   "means": "A sum close to 1 is called exactly 1. Your child may round without noticing.",
+   "next": "Ask, \"What is missing after the first fraction? Is the second just that much?\""
+  }
+ },
+ "tasks": {
+  "below-one-or-above": {
+   "title": "Below 1 or above",
+   "about": "This checks whether your child can tell how large a sum is without working it out."
+  },
+  "smallest-bottom-that-fits-both": {
+   "title": "Smallest bottom number",
+   "about": "This checks whether your child can find the smallest bottom number that works for two fractions."
+  },
+  "add-them": {
+   "title": "Add the fractions",
+   "about": "This checks whether your child can add two fractions with different bottom numbers."
+  },
+  "one-sheet-two-cuts": {
+   "title": "One sheet, two cuts",
+   "materials": "Squared paper, a pencil and two crayons.",
+   "setup": "Draw a rectangle {r} squares high and {t} squares wide.",
+   "say": "Say, \"This is one whole. Color {a} of it in one color. How many squares are that?\" Then say, \"Color {b} of the whole in the other color, on white squares. How many squares?\" Answer: {n} squares of {c}. Ask, \"What part is colored in all? Why was it easy to count?\" Answer: {s}, because all squares are the same size. Then ask, \"What size would you draw for 1/2 + 1/5?\"",
+   "watch": [
+    {
+     "see": "Uses rows for one fraction and counts squares for the other.",
+     "means": "Your child may see that both can be told in the same small parts.",
+     "next": "For 1/2 and 1/5, use 2 squares by 5. That gives seven tenths."
+    },
+    {
+     "see": "Colors one square over the other.",
+     "means": "The squares are counted only once then.",
+     "next": "Ask, \"How many squares is {b}?\" Then take white ones."
+    },
+    {
+     "see": "Counts {a} and {b} as two parts of {c}.",
+     "means": "Your child may count colors, not squares.",
+     "next": "Ask, \"How many squares does each color cover?\""
+    },
+    {
+     "see": "Draws a larger sheet that works too.",
+     "means": "That is right: any sheet that both fit into will do.",
+     "next": "Ask, \"Which is the smallest that works?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "minutes-tell": {
+   "title": "Let minutes tell",
+   "materials": "A clock with hands, or a drawn clock face, and paper and a pencil.",
+   "setup": "Agree that once around is one hour, 60 minutes.",
+   "say": "Say, \"You read for {a} of an hour, then you draw for {b} of an hour. How long is that? Tell it first in minutes, then as a part of an hour.\" Answer: {m} minutes; {s} of an hour. Then say, \"Somebody wrote {w}. How many minutes would that be, about? Can it be right?\"",
+   "watch": [
+    {
+     "see": "Sees that minutes are one size of part for both.",
+     "means": "Your child may know why the bottom numbers must match.",
+     "next": "Ask, \"Which parts of an hour could you add in five-minute pieces?\""
+    },
+    {
+     "see": "Adds the minutes, but does not write a fraction.",
+     "means": "Your child is halfway there.",
+     "next": "Ask, \"How many of the 60 minutes is it?\""
+    },
+    {
+     "see": "Sees that {w} is less than one of the two parts.",
+     "means": "This is a good test: a sum of two parts cannot be less than one of them. A sum that passes can still be wrong.",
+     "next": "Ask, \"Does that test always work?\""
+    },
+    {
+     "see": "Cannot say how many minutes {w} is.",
+     "means": "{w} of an hour is {k}.",
+     "next": "Ask, \"Is it more or less than half an hour?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "size": "Do not work it out. About how large is the sum? Tap one. Then tap the check mark.",
+  "size.less": "The second fraction is smaller than what the first one still needs to make 1.",
+  "size.one": "The second fraction is just what the first one still needs to make 1.",
+  "size.more": "The second fraction is larger than what the first one still needs to make 1.",
+  "both.bottom": "You want to add these. Which is the smallest bottom number that works for both? Tap one. Then tap the check mark.",
+  "both.bottom.why": "Count up in steps of the larger bottom number. Stop at the first number the other one fits into too. For example, with 4 and 6: 6 is no, 12 is yes.",
+  "add.sum": "How much is it? Tap one. Then tap the check mark.",
+  "add.sum.why": "Give both the same bottom number and change the tops with them. Then add the tops and leave the bottom. For example, 1/3 + 1/4 is 4/12 + 3/12, so 7/12."
+ }
+}

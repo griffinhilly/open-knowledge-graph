@@ -1,0 +1,114 @@
+{
+ "title": "Rounding decimals",
+ "intro": "Your child is learning to round a decimal to the closest whole number, tenth or hundredth.",
+ "errors": {
+  "one-off": {
+   "means": "The answer goes up one step too far, as when 5.66 becomes 7. Your child may go up twice, or start from the wrong neighbor.",
+   "next": "Ask, \"Between which two does it lie?\""
+  },
+  "cuts-it-off": {
+   "means": "The digits behind are just dropped. Your child may cut instead of looking for the closest one.",
+   "next": "Ask, \"Between which two does it lie? Which one is closer?\""
+  },
+  "goes-up-without-need": {
+   "means": "The number goes up though the lower one is closer. Your child may think that rounding always goes up.",
+   "next": "Ask, \"Between which two does it lie? Which one is closer?\""
+  },
+  "goes-one-down": {
+   "means": "One is taken away though the digit should stay. Your child may take rounding down to mean making the digit smaller.",
+   "next": "Ask, \"Is your number as close as the one with the digit left alone?\""
+  },
+  "rounds-twice": {
+   "means": "The number gets rounded twice, as from 2.449 to 2.45 and then to 2.5. Your child may start at the last digit and work forward.",
+   "next": "Mark 2.4, 2.449 and 2.5 on a line."
+  },
+  "rounds-to-another-place": {
+   "means": "The rounding is right, but to another place. Your child may mix up tenths and hundredths, or whole numbers.",
+   "next": "Underline the place that was asked for."
+  },
+  "takes-a-far-one": {
+   "means": "A number that is a whole step away gets picked. Your child may look at one digit that fits.",
+   "next": "Put all on a line and ask, \"Which one is closest?\""
+  }
+ },
+ "tasks": {
+  "round-it": {
+   "title": "Round it",
+   "about": "This checks whether your child can round a decimal to the place asked for."
+  },
+  "which-number-was-it": {
+   "title": "Which number was it",
+   "about": "This checks whether your child can tell which number was rounded to a given result."
+  },
+  "zoom-in-on-the-line": {
+   "title": "Zoom in on the line",
+   "materials": "Paper, a pencil and a ruler.",
+   "setup": "Draw a line 10 cm long. Write {lo} at the left end and {hi} at the right end.",
+   "say": "Say, \"Every centimeter is one hundredth. Where is the middle, and what is it called?\" Then ask, \"Where does {x} lie? Which end is closer?\" Answer: the middle is {m}; {x} rounds to {w}. Then say, \"Somebody rounded in two steps, first to hundredths and then to tenths. When does that go wrong?\" Answer: when the number lies just before the middle, such as 2.449. The first step carries it to the middle.",
+   "watch": [
+    {
+     "see": "Places it by the hundredths and thousandths and picks the closer end.",
+     "means": "Your child may see rounding as finding the closest.",
+     "next": "Ask, \"What is the smallest number that rounds to {lo}?\" It is {f}."
+    },
+    {
+     "see": "Uses the rule: next digit 5 or more, go up.",
+     "means": "That is right.",
+     "next": "Ask, \"Why does that digit know it?\""
+    },
+    {
+     "see": "Rounds in two steps.",
+     "means": "This is a well-known trap.",
+     "next": "Take an example of its own: two steps turn 2.449 into 2.45 and then 2.5. Ask, \"But does 2.449 lie past the middle between 2.4 and 2.5?\""
+    },
+    {
+     "see": "Thinks that just in the middle could go either way.",
+     "means": "That is true: going up is an agreement.",
+     "next": "Ask, \"Why is it good that all do the same?\""
+    }
+   ]
+  },
+  "how-exact-must-it-be": {
+   "title": "How exact",
+   "materials": "Paper and a pencil.",
+   "setup": "Get ready to tell this story: {w}.",
+   "say": "Ask, \"How would you round here? How far, up or down, or not at all? Why?\" Talk it over; you may think differently at first. One good answer: {a}; {b}.",
+   "watch": [
+    {
+     "see": "Asks what the number is needed for.",
+     "means": "That is the heart of it.",
+     "next": "Ask for a case where one more digit matters."
+    },
+    {
+     "see": "Rounds by the rule and does not look at the story.",
+     "means": "The rule is right, but the choice is still open.",
+     "next": "Ask, \"What would happen then?\""
+    },
+    {
+     "see": "Keeps all the digits to be safe.",
+     "means": "That is sometimes good.",
+     "next": "Ask, \"Can anybody measure or pay that?\""
+    },
+    {
+     "see": "Has another choice with a good reason.",
+     "means": "Accept it.",
+     "next": "Ask, \"Who would want it more exact?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "near.whole": "What is it, rounded to the nearest whole number? Tap one. Then tap the check mark.",
+  "near.tenth": "What is it, rounded to the nearest tenth? Tap one. Then tap the check mark.",
+  "near.hundredth": "What is it, rounded to the nearest hundredth? Tap one. Then tap the check mark.",
+  "near.whole.why": "Look at the tenths only. 5 or more goes up, and less than 5 leaves the whole number as it is. For example, 7.46 has 4 tenths, so 7.",
+  "near.tenth.why": "Look at the hundredths only. 5 or more goes up, and less than 5 leaves the tenths as they are. For example, 2.449 has 4 hundredths, so 2.4.",
+  "near.hundredth.why": "Look at the thousandths only. 5 or more goes up, and less than 5 leaves the hundredths as they are. For example, 3.847 has 7 thousandths, so 3.85.",
+  "from.whole": "Somebody rounded to the nearest whole number and got this. Which number can it have been? Tap one. Then tap the check mark.",
+  "from.tenth": "Somebody rounded to the nearest tenth and got this. Which number can it have been? Tap one. Then tap the check mark.",
+  "from.hundredth": "Somebody rounded to the nearest hundredth and got this. Which number can it have been? Tap one. Then tap the check mark.",
+  "from.whole.why": "It must lie less than half a step away, or exactly half a step below. For example, 6.5 up to 6.99 and 7.01 up to 7.49 all round to 7.",
+  "from.tenth.why": "It must lie less than half a tenth away, or exactly half a tenth below. For example, 3.75 up to 3.79 and 3.81 up to 3.84 all round to 3.8.",
+  "from.hundredth.why": "It must lie less than half a hundredth away, or exactly half a hundredth below. For example, 1.235 up to 1.239 and 1.241 up to 1.244 all round to 1.24."
+ }
+}

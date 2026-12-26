@@ -1,0 +1,98 @@
+{
+ "title": "What a fraction means",
+ "intro": "Your child is learning that a fraction names equal parts of one whole. The whole can have any shape.",
+ "errors": {
+  "compares-the-two-parts": {
+   "means": "When 2 parts of 6 are meant, the answer is 2/4. Your child may set one kind of part against the other kind.",
+   "next": "Count all the parts. That is the bottom number."
+  },
+  "counts-the-white-parts": {
+   "means": "The white parts are written on top. Your child may not see which parts are meant.",
+   "next": "Touch the colored ones and count."
+  },
+  "upside-down": {
+   "means": "The two numbers are written in each other's place. Your child may know both numbers, not their places.",
+   "next": "Say, \"Bottom: all the equal parts. Top: the ones we mean.\""
+  },
+  "names-the-colored-part": {
+   "means": "The colored part is named when the white one is asked for. Your child may have missed the word white, or taken the number that was said.",
+   "next": "Ask, \"Which part do we want? How many of those are there?\""
+  },
+  "one-part-off": {
+   "means": "The answer is one part too many or too few. Your child may have lost count.",
+   "next": "Draw it and touch each part."
+  }
+ },
+ "tasks": {
+  "how-much-is-colored": {
+   "title": "How much is colored",
+   "about": "This checks whether your child can name the colored part of a shape as a fraction."
+  },
+  "what-part-is-white": {
+   "title": "What part is white",
+   "about": "This checks whether your child can name the white part when the colored parts are told."
+  },
+  "say-it-so-i-can-draw-it": {
+   "title": "Tell me how to draw",
+   "materials": "Two paper strips of the same size, two pencils or crayons, and a book to stand up between you.",
+   "setup": "Your child folds one strip in {fold}: {how}, opens it and colors {n} of the parts. The book stands between you, so that you see nothing of it.",
+   "say": "Say, \"Tell me how to make mine the same. I do just what you say, and no more.\" Draw the parts on your strip by hand. If a word is missing, do something odd but allowed, such as parts of different size. Put both side by side and ask, \"What did I need to know?\" Answer: how many parts in all, that they are equal, and how many to color: {n}/{d}.",
+   "watch": [
+    {
+     "see": "Says how many parts, that they are equal, and how many to color.",
+     "means": "Your child may know all that a fraction tells.",
+     "next": "Trade places: you tell, your child draws."
+    },
+    {
+     "see": "Forgets to say that the parts are equal.",
+     "means": "This is the most likely gap.",
+     "next": "Draw uneven parts, compare, and ask, \"Which word was missing?\""
+    },
+    {
+     "see": "Says only {n}/{d}.",
+     "means": "That is enough for someone who knows fractions.",
+     "next": "Ask, \"And for somebody who has never heard of them?\""
+    },
+    {
+     "see": "Has folds that are a little off.",
+     "means": "Folding by hand does that.",
+     "next": "A hair off does not matter. Ask, \"How can we see that they were meant to be equal?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "one-fraction-three-shapes": {
+   "title": "One fraction, three shapes",
+   "materials": "A paper strip, a square sheet, a paper napkin and a pencil.",
+   "setup": "Fold each of the three in half, then in half again. Open them.",
+   "say": "Say, \"Color {f} of each one.\" Ask, \"The colored pieces look different. Why may all three be called {f}?\" Then ask, \"Is {f} of the napkin as much paper as {f} of the strip?\" Answer: {x}, on each; {f} of a larger thing is a larger amount.",
+   "watch": [
+    {
+     "see": "Says that each has four equal parts and {p} of them count.",
+     "means": "Your child may see what the name tells, whatever the shape.",
+     "next": "Ask, \"Where else could we make {f}? A window, a row of tiles?\""
+    },
+    {
+     "see": "Says that only the square, or only a round thing, has fourths.",
+     "means": "Your child may know fractions from one kind of picture.",
+     "next": "Lay the four parts of the strip on each other. Ask, \"Are they equal?\""
+    },
+    {
+     "see": "Thinks that all the colored pieces are the same amount of paper.",
+     "means": "Your child may forget that the whole matters.",
+     "next": "Lay one colored piece on the other."
+    },
+    {
+     "see": "Colors other parts than you would.",
+     "means": "That is right: any {p} of the four will do.",
+     "next": "Ask, \"Does it matter which ones?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "rest.white": "What part is white? Tap one. Then tap the check mark.",
+  "rest.white.why": "The bottom number counts all the equal parts. The top number counts the white ones. For example, with 5 parts and 2 colored, 3 of 5 are white: 3/5."
+ }
+}

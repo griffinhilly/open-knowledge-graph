@@ -22,24 +22,34 @@ status: validated
 # Human Growth Stages
 
 ## Core Idea
-Humans go through several stages of growth: baby, toddler, child, teenager, and adult. At each stage, your body changes and you learn new things. Babies cannot walk or talk. Toddlers learn to walk and say words. Children grow stronger and learn to read. Teenagers change a lot as their bodies prepare for adulthood. Adults are fully grown and can have children of their own.
+People go through stages: baby, toddler, child, teenager and adult. Three kinds of change happen on the way: your body changes by itself, you learn by trying, and people agree on some steps, such as when school starts. Babies cannot walk or talk yet, and many toddlers begin to walk and say words. Children grow and learn to read, and the bodies of teenagers change toward grown-up. Adults no longer get taller, but they go on changing and learning. Each body has its own clock, and people do things in different ways. Some adults have children, and others do not.
 
 ## How It's Best Learned
-Look at photos of yourself and family members at different ages. Create a timeline of human growth stages with drawings. Interview a grandparent about how they have changed since they were your age. Compare what you can do now to what you could do as a baby.
+1. Think of five made-up people: a baby, a toddler, a child of nine, a teenager and somebody of eighty. Draw them on a line.
+2. Write beside each one thing they can do and one thing that is hard.
+3. Mark each change. Did the body do it, was it learned, or did people agree on it?
+4. Think of one thing you learned this year and draw its steps as stairs.
+5. On paper, plan a playground where all five have a good hour.
+
+If you want, tell or ask at home about being little. You do not have to. Do not measure yourself against others, because bodies have their own clocks.
+
+If you are stuck, ask, "Would it come without ever trying?" Then it is the body.
 
 ## Common Misconceptions
-- Children may think growth only means getting taller (it also includes gaining new abilities and changes in how the body works).
-- Some children think adults never change (adults age and their bodies continue to change).
-- Children may not realize that people grow at different speeds — some children are taller at age 8 and some are shorter, and both are normal.
+- You may think growing is only getting taller. You also learn, and your body changes inside.
+- You may think grown-ups never change. They learn, their hair turns gray, and their bones and muscles get thinner.
+- You may think everybody does the same at the same age. Two people of one age can be years apart, and both can be healthy.
+- You may think tall means older or smarter. Size tells neither.
+- You may think a birthday changes the body. At 18 people may vote in many countries since people agreed on it.
 
 ## Questions
 
 ```yaml
-- question: "Which of these can a 5-year-old do that a baby cannot?"
+- question: "Which of these is learned by practice?"
   type: multiple-choice
-  options: ["Breathe", "Walk, talk, and feed themselves", "Sleep", "Cry"]
+  options: ["Losing your milk teeth", "Reading a comic book", "Getting longer leg bones", "Growing the first gray hair"]
   answer: 1
-  explanation: "Both babies and 5-year-olds breathe, sleep, and cry. But a 5-year-old can walk, talk, and feed themselves — skills that develop as the child grows. Babies need to be carried, cannot speak in words yet, and need someone to feed them. Growth brings new abilities."
+  explanation: "Teeth, bones and hair change by themselves, when the body is ready. Nobody reads without trying and practicing."
 
 - question: "Once you become an adult, your body stops changing."
   type: true-false
@@ -48,18 +58,28 @@ Look at photos of yourself and family members at different ages. Create a timeli
 
 - question: "Name three things that change as a person grows from a baby to an adult."
   type: short-answer
-  answer: "They get taller and heavier, they learn to walk and talk, and their body grows stronger with bigger bones and muscles."
-  explanation: "Growth involves many kinds of change. Physical changes include getting taller, heavier, and stronger. Skill changes include learning to walk, talk, read, and solve problems. Social changes include making friends, going to school, and eventually being able to take care of yourself and others."
+  answer: "They get taller and heavier, and their body grows stronger with bigger bones and muscles. Many learn to walk and to talk. Others move and speak in other ways."
+  explanation: "Growth involves many kinds of change. Physical changes include getting taller, heavier, and stronger. Skills change too, such as learning to move about, to talk or sign, to read, and to solve problems. Social changes include making friends, going to school, and eventually being able to take care of yourself and others."
 ```
 
 ## Explainer
 
-You are in the middle of one of the most amazing journeys on Earth: growing up. Every person goes through the same basic stages, though everyone moves through them at their own speed. Let's look at the whole journey from start to finish.
+You are in the middle of growing up. People give names to the stages, but there are no sharp edges between them.
 
-It all begins with a **baby**. Babies are small and helpless. They cannot walk, talk, or feed themselves. They sleep a lot, cry when they need something, and spend their time learning about the world through looking, listening, and touching. But babies grow incredibly fast — they learn to smile, grab things, sit up, and eventually crawl.
+A **baby** sleeps much, cries to call somebody, looks, listens and grabs. Many babies learn to sit in the first year.
 
-Next comes the **toddler** stage (around ages 1-3). Toddlers learn to **walk** (though they fall down a lot at first!), say their first words, and start to explore everything they can reach. After that comes **childhood** (about ages 3-12) — the stage you are probably in right now. Children grow steadily, lose their baby teeth and get adult teeth, learn to read and write, make friends, and develop hobbies and interests. Your body gets stronger, your brain gets sharper, and you become more independent.
+A **toddler** is about 1 to 3 years old. Many take their first steps, say first words and then put two words together.
 
-The **teenage** years (about ages 13-19) bring big changes. Your body grows taller quickly, your voice changes, and your body develops in new ways as it prepares for adulthood. Your brain is also changing — you start thinking more deeply about the world and your place in it. Teenagers are learning to become independent adults.
+A **child** is about 3 to 12. A child grows steadily, milk teeth fall out, and there is much to learn: to read, to make friends, to wait for a turn.
 
-Finally, **adulthood**. Adults are fully grown. They can take care of themselves and others, have jobs, and — most importantly for the life cycle — they can have children of their own. When an adult has a baby, the cycle starts all over again. Even after becoming an adult, people keep changing — hair turns gray, the body ages, and people keep learning and growing as people even if their bodies stop getting taller. Every stage has its own challenges and its own wonders.
+A **teenager** is about 13 to 19. Bodies change toward grown-up. This can begin years apart, as early as 7 or 8 for some and at 13 for others. So early or late is not better or worse. The brain goes on ripening until the middle or late twenties.
+
+An **adult** no longer gets taller. Adults work, look after others and learn. Some have children, and others do not.
+
+In **old age** hair turns gray, and bones and muscles get thinner. People still learn, and they know much.
+
+There are three kinds of change. Some happen by themselves, like new teeth. Some are learned, like reading. Some are agreed, like when one may vote.
+
+Not everybody walks, talks or learns in the same way. Some use wheels, signs or a device. A stage is about age, not about one skill.
+
+If you have questions about your own body, ask a grown-up you trust or a doctor.

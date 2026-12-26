@@ -27,21 +27,31 @@ status: validated
 The circulatory system is the body's transport network. The heart pumps blood through a system of blood vessels — arteries, veins, and capillaries — to deliver oxygen and nutrients to every cell and carry away waste products like carbon dioxide. The heart has four chambers: two atria (receiving chambers) and two ventricles (pumping chambers). Arteries carry blood away from the heart, veins carry blood back to the heart, and capillaries are the tiny vessels where exchange with cells actually happens. Blood also carries immune cells that fight infection and platelets that help wounds clot.
 
 ## How It's Best Learned
-Start by having students find their pulse and count heartbeats — this makes the circulatory system personal and immediate. Use diagrams showing the heart's four chambers and the two loops of circulation: lungs (pick up oxygen) and body (deliver oxygen). A stethoscope activity, if available, lets students hear the heart valves closing. Emphasize that blood flows in a loop — it does not get "used up." Connect to the respiratory system: the heart sends blood to the lungs to pick up oxygen and then to the body to deliver it.
+1. Lay your hand on the middle of your chest, a little to the left. Make a fist. Your heart is about that size.
+2. Draw four rooms: two small ones above and two strong ones below. Color the right side dark red and the left side bright red. The right side of the heart is on the left of your picture, since it faces you.
+3. Follow a drop with your finger: body, upper right, lower right, lungs, upper left, lower left, body. Say at each stop what changes.
+4. Name the four parts of blood and one job for each: red cells, white cells, platelets and plasma.
+5. At rest, feel your pulse on the wrist, below the thumb. Do not compare, because everybody has their own.
+6. Ask where more blood is needed: on a run, after lunch, in the cold.
+
+If you are stuck, follow the oxygen. Where does it get on, and where does it get off?
 
 ## Common Misconceptions
-- Thinking veins carry "blue blood" — blood is always red; diagrams use blue to show deoxygenated blood, but real deoxygenated blood is dark red, not blue.
-- Believing the heart is on the left side — it is slightly left of center but mostly in the middle of the chest.
-- Thinking blood travels to a body part and stays there — blood circulates continuously in a loop.
+- You may think veins hold blue blood. All blood is red, bright with much oxygen and dark with less. Pictures use blue to tell the two apart.
+- You may think the heart is far on the left. It lies in the middle, a little to the left.
+- You may think blood is used up. It drops off its load and comes back.
+- You may think the heart is one pump. It is two. The right side serves the lungs, and the left side serves the body.
+- You may think blood is only red cells. There are white cells, platelets and plasma too.
+- You may think each part always gets the same. More goes where it is needed.
 
 ## Questions
 
 ```yaml
-- question: "What is the main job of capillaries?"
+- question: "What do capillaries, the thinnest vessels, do?"
   type: multiple-choice
-  options: ["To pump blood through the body", "To carry blood away from the heart at high pressure", "To exchange oxygen, nutrients, and waste between blood and cells", "To carry blood back to the heart"]
+  options: ["They squeeze blood through the whole body", "They carry blood away from the heart at high speed", "They let oxygen and food pass to the cells", "They store blood until the next meal is eaten"]
   answer: 2
-  explanation: "Capillaries are the smallest blood vessels, with walls just one cell thick. This thinness allows oxygen and nutrients to pass from the blood into surrounding cells, and waste products like carbon dioxide to pass from cells into the blood. Arteries carry blood away from the heart, veins return it, and the heart pumps it — but the actual exchange happens in the capillaries."
+  explanation: "Their walls are only one cell thick, so oxygen and food get out and waste gets in. Arteries carry blood away from the heart, and veins carry it back."
 
 - question: "Deoxygenated blood in your veins is blue."
   type: true-false
@@ -56,10 +66,20 @@ Start by having students find their pulse and count heartbeats — this makes th
 
 ## Explainer
 
-Your body has trillions of cells, and every one of them needs a constant supply of oxygen and nutrients. But most cells are deep inside your body, far from the lungs where oxygen enters and the intestines where nutrients are absorbed. The circulatory system solves this delivery problem. Think of it as a highway system: the heart is the central pump, blood vessels are the roads, and blood is the delivery truck carrying supplies to every neighborhood in your body.
+Each cell needs oxygen and food, and has to get rid of waste. Most cells are far from the lungs and the gut. So your blood brings things and fetches things.
 
-The heart is a muscular organ about the size of your fist, divided into four chambers. The two upper chambers (atria) receive incoming blood, and the two lower chambers (ventricles) pump blood out. The right side of the heart handles oxygen pickup: it sends blood to the lungs, where it drops off carbon dioxide and picks up fresh oxygen. This refreshed blood returns to the left side of the heart, which pumps it through arteries to the entire body. The left ventricle has the thickest muscle walls because it has to push blood the farthest — all the way to your toes and back.
+The heart is a muscle, about as big as your fist. It is two pumps side by side.
 
-Arteries carry blood away from the heart at high pressure, branching into smaller and smaller vessels until they become capillaries. Capillaries are microscopic — so narrow that red blood cells pass through them in single file. Their walls are just one cell thick, which allows oxygen and nutrients to seep out into surrounding tissues, while carbon dioxide and other waste products seep in from the cells. This exchange at the capillary level is the entire point of the circulatory system. After passing through capillary beds, blood — now low in oxygen and loaded with waste — collects into veins, which carry it back to the heart to begin the cycle again.
+On the right side, the upper room takes in dark blood from the body. The lower room pushes it to the lungs. There it drops carbon dioxide and takes on oxygen.
 
-Blood itself is more than just a red liquid. It contains red blood cells (which carry oxygen using a protein called hemoglobin), white blood cells (which fight infections), platelets (cell fragments that help form clots when you are injured), and plasma (the liquid portion that carries dissolved nutrients, hormones, and waste). The average adult has about 5 liters of blood, and the heart pumps all of it through the body roughly once per minute. The circulatory system never stops — from your first heartbeat before birth to your last, it keeps every cell supplied and every waste product on its way out.
+On the left side, the upper room takes in bright red blood from the lungs. The lower room pushes it to the whole body, so its wall is the thickest.
+
+Valves are doors that open one way. When they shut, they make the sound of your heartbeat. Some people are born with a small hole in the heart or a valve that leaks. Small holes often close by themselves, and doctors can mend many others.
+
+Arteries lead away from the heart, and veins lead back. Between them are capillaries, so thin that red cells pass one by one. There oxygen and food get out and waste gets in.
+
+Blood has several parts. Red cells carry oxygen and live about four months. They hold iron, which grabs oxygen. White cells fight germs. Some of them make antibodies, which stick to germs. A vaccine trains them. Platelets close holes. With too few of them, bruises come easily. Plasma, the pale yellow liquid, carries the rest, such as sugar, salt, waste and heat.
+
+A grown-up has about 4 to 5 liters of blood. At rest the heart moves about that much each minute. With each beat, each side pushes out about 70 milliliters.
+
+The body can share it out. More goes to the muscles when you run, and more to the skin when it is hot. Less goes to the skin in the cold. The heart muscle has small arteries of its own.

@@ -1,0 +1,1014 @@
+{
+ "topic": "irregular-verb-forms-common",
+ "understand": {
+  "most": "most verbs add -ed; the verbs we use most often go their own way: go, went, gone",
+  "two": "many have two past forms: one stands alone (she went), one needs a helper such as has, have, had, was or been (she has gone; it was eaten)",
+  "same": "for many both are the same: made, made; brought, brought; for a few nothing changes: put, put, put",
+  "goed": "goed and eated follow the main rule; children who say so have found the rule",
+  "speech": "in some places and families people say I seen or have went; that speech has its own rules; school writing uses I saw and have gone",
+  "variants": "got and gotten, learned and learnt, dived and dove: both are in use, in different places"
+ },
+ "can": {
+  "helper": {
+   "claim": "recognize",
+   "does": "tells when the form with a helper is needed"
+  },
+  "form": {
+   "claim": "recognize",
+   "does": "chooses the form that school English uses"
+  },
+  "tell": {
+   "claim": "produce",
+   "does": "tells a small story in the past with the forms"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains to a robot why goed is clever and went is what people say"
+  }
+ },
+ "errors": {
+  "overlooks-the-helper": {
+   "looks": "takes went where a helper stands: has ___",
+   "suggests": "the helper may stand far from the gap; in some speech have went is usual",
+   "next": "look for has, have, had, was, were or been"
+  },
+  "every-had-is-a-helper": {
+   "looks": "takes had for a helper each time",
+   "suggests": "had can also mean owned or was given: I had a cold",
+   "next": "ask: had what? if a thing follows, had works for itself"
+  },
+  "adds-ed": {
+   "looks": "puts -ed on it",
+   "suggests": "uses the main rule, a good guess",
+   "next": "say it back in a sentence: yes, we went there"
+  },
+  "other-form": {
+   "looks": "takes another form of the same verb",
+   "suggests": "may know the forms and not yet when to use which",
+   "next": "say three lines: today I go, yesterday I went, I have gone"
+  },
+  "sounds-like-sang": {
+   "looks": "says brang or a like form",
+   "suggests": "follows sing, sang; a sound guess",
+   "next": "say it back: brought"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "alone-or-with-a-helper",
+   "can": "helper",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "helper",
+    "groups": {
+     "a": "stands alone, like went or saw",
+     "b": "needs a helper, like gone or seen"
+    },
+    "items": [
+     {
+      "t": "GO: She ___ home an hour ago.",
+      "g": "a",
+      "e": {
+       "b": "other-form"
+      }
+     },
+     {
+      "t": "SEE: We ___ a fox last night.",
+      "g": "a",
+      "e": {
+       "b": "other-form"
+      }
+     },
+     {
+      "t": "EAT: I had a cold and ___ only soup.",
+      "g": "a",
+      "w": "had",
+      "e": {
+       "b": "every-had-is-a-helper"
+      }
+     },
+     {
+      "t": "TAKE: He ___ the early bus yesterday.",
+      "g": "a",
+      "e": {
+       "b": "other-form"
+      }
+     },
+     {
+      "t": "DO: They ___ the dishes before lunch.",
+      "g": "a",
+      "e": {
+       "b": "other-form"
+      }
+     },
+     {
+      "t": "GIVE: Grandpa ___ me his old hat.",
+      "g": "a",
+      "e": {
+       "b": "other-form"
+      }
+     },
+     {
+      "t": "WRITE: Mia ___ to us last week.",
+      "g": "a",
+      "e": {
+       "b": "other-form"
+      }
+     },
+     {
+      "t": "BREAK: The cup fell and ___.",
+      "g": "a",
+      "e": {
+       "b": "other-form"
+      }
+     },
+     {
+      "t": "SPEAK: The mayor ___ for an hour.",
+      "g": "a",
+      "e": {
+       "b": "other-form"
+      }
+     },
+     {
+      "t": "DRIVE: My aunt ___ us to the lake.",
+      "g": "a",
+      "e": {
+       "b": "other-form"
+      }
+     },
+     {
+      "t": "SING: The choir ___ two songs.",
+      "g": "a",
+      "e": {
+       "b": "other-form"
+      }
+     },
+     {
+      "t": "KNOW: Nobody ___ the answer.",
+      "g": "a",
+      "e": {
+       "b": "other-form"
+      }
+     },
+     {
+      "t": "DRINK: The dog ___ all the water.",
+      "g": "a",
+      "e": {
+       "b": "other-form"
+      }
+     },
+     {
+      "t": "BEGIN: It ___ to rain at noon.",
+      "g": "a",
+      "e": {
+       "b": "other-form"
+      }
+     },
+     {
+      "t": "WEAR: Omar ___ a green scarf on Monday.",
+      "g": "a",
+      "e": {
+       "b": "other-form"
+      }
+     },
+     {
+      "t": "SWIM: We ___ across the pond.",
+      "g": "a",
+      "e": {
+       "b": "other-form"
+      }
+     },
+     {
+      "t": "FALL: Three apples ___ from the tree.",
+      "g": "a",
+      "e": {
+       "b": "other-form"
+      }
+     },
+     {
+      "t": "RIDE: I ___ my bike to school this morning.",
+      "g": "a",
+      "e": {
+       "b": "other-form"
+      }
+     },
+     {
+      "t": "CHOOSE: She had two hats and ___ the red one.",
+      "g": "a",
+      "w": "had",
+      "e": {
+       "b": "every-had-is-a-helper"
+      }
+     },
+     {
+      "t": "FLY: The bird ___ away.",
+      "g": "a",
+      "e": {
+       "b": "other-form"
+      }
+     },
+     {
+      "t": "FORGET: I ___ my lunch today.",
+      "g": "a",
+      "e": {
+       "b": "other-form"
+      }
+     },
+     {
+      "t": "GROW: The beans ___ fast last summer.",
+      "g": "a",
+      "e": {
+       "b": "other-form"
+      }
+     },
+     {
+      "t": "TAKE: We had lunch and ___ a walk.",
+      "g": "a",
+      "w": "had",
+      "e": {
+       "b": "every-had-is-a-helper"
+      }
+     },
+     {
+      "t": "GIVE: I had two pens and ___ one to Ben.",
+      "g": "a",
+      "w": "had",
+      "e": {
+       "b": "every-had-is-a-helper"
+      }
+     },
+     {
+      "t": "DRINK: He had some bread and ___ milk.",
+      "g": "a",
+      "w": "had",
+      "e": {
+       "b": "every-had-is-a-helper"
+      }
+     },
+     {
+      "t": "GO: She has already ___ home.",
+      "g": "b",
+      "e": {
+       "a": "overlooks-the-helper"
+      }
+     },
+     {
+      "t": "SEE: Have you ever ___ a fox?",
+      "g": "b",
+      "e": {
+       "a": "overlooks-the-helper"
+      }
+     },
+     {
+      "t": "EAT: The soup was ___ in a minute.",
+      "g": "b",
+      "e": {
+       "a": "overlooks-the-helper"
+      }
+     },
+     {
+      "t": "TAKE: Somebody has ___ my seat.",
+      "g": "b",
+      "e": {
+       "a": "overlooks-the-helper"
+      }
+     },
+     {
+      "t": "DO: I have never ___ that before.",
+      "g": "b",
+      "e": {
+       "a": "overlooks-the-helper"
+      }
+     },
+     {
+      "t": "GIVE: The prize was ___ to Noor.",
+      "g": "b",
+      "e": {
+       "a": "overlooks-the-helper"
+      }
+     },
+     {
+      "t": "WRITE: This book was ___ by two sisters.",
+      "g": "b",
+      "e": {
+       "a": "overlooks-the-helper"
+      }
+     },
+     {
+      "t": "BREAK: The cup has been ___ for years.",
+      "g": "b",
+      "e": {
+       "a": "overlooks-the-helper"
+      }
+     },
+     {
+      "t": "SPEAK: Many languages are ___ in our street.",
+      "g": "b",
+      "e": {
+       "a": "overlooks-the-helper"
+      }
+     },
+     {
+      "t": "DRIVE: They had never ___ in snow.",
+      "g": "b",
+      "e": {
+       "a": "overlooks-the-helper"
+      }
+     },
+     {
+      "t": "SING: The song was ___ by everyone.",
+      "g": "b",
+      "e": {
+       "a": "overlooks-the-helper"
+      }
+     },
+     {
+      "t": "KNOW: I have ___ Ana since first grade.",
+      "g": "b",
+      "e": {
+       "a": "overlooks-the-helper"
+      }
+     },
+     {
+      "t": "DRINK: Who has ___ my tea?",
+      "g": "b",
+      "e": {
+       "a": "overlooks-the-helper"
+      }
+     },
+     {
+      "t": "BEGIN: The film has just ___.",
+      "g": "b",
+      "e": {
+       "a": "overlooks-the-helper"
+      }
+     },
+     {
+      "t": "WEAR: These boots have never been ___.",
+      "g": "b",
+      "e": {
+       "a": "overlooks-the-helper"
+      }
+     },
+     {
+      "t": "SWIM: She had often ___ there.",
+      "g": "b",
+      "e": {
+       "a": "overlooks-the-helper"
+      }
+     },
+     {
+      "t": "FALL: A tree has ___ on the road.",
+      "g": "b",
+      "e": {
+       "a": "overlooks-the-helper"
+      }
+     },
+     {
+      "t": "RIDE: Have they ever ___ a camel?",
+      "g": "b",
+      "e": {
+       "a": "overlooks-the-helper"
+      }
+     },
+     {
+      "t": "CHOOSE: The team has ___ a new name.",
+      "g": "b",
+      "e": {
+       "a": "overlooks-the-helper"
+      }
+     },
+     {
+      "t": "FLY: The birds have all ___ south.",
+      "g": "b",
+      "e": {
+       "a": "overlooks-the-helper"
+      }
+     },
+     {
+      "t": "FORGET: I had ___ your name.",
+      "g": "b",
+      "e": {
+       "a": "overlooks-the-helper"
+      }
+     },
+     {
+      "t": "GROW: You have ___ a lot!",
+      "g": "b",
+      "e": {
+       "a": "overlooks-the-helper"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-form-does-school-use",
+   "can": "form",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "form",
+    "items": [
+     {
+      "id": "go",
+      "show": "Yesterday we ___ to the lake.",
+      "a": "went",
+      "no": {
+       "goed": "adds-ed",
+       "gone": "other-form"
+      }
+     },
+     {
+      "id": "see",
+      "show": "I have never ___ a whale.",
+      "a": "seen",
+      "no": {
+       "seed": "adds-ed",
+       "saw": "other-form"
+      }
+     },
+     {
+      "id": "eat",
+      "show": "Who has ___ my plum?",
+      "a": "eaten",
+      "no": {
+       "eated": "adds-ed",
+       "ate": "other-form"
+      }
+     },
+     {
+      "id": "take",
+      "show": "She ___ my hand and ran.",
+      "a": "took",
+      "no": {
+       "taked": "adds-ed",
+       "taken": "other-form"
+      }
+     },
+     {
+      "id": "come",
+      "show": "My cousins ___ by boat last night.",
+      "a": "came",
+      "no": {
+       "comed": "adds-ed",
+       "come": "other-form"
+      }
+     },
+     {
+      "id": "do",
+      "show": "I ___ it all by myself yesterday.",
+      "a": "did",
+      "no": {
+       "doed": "adds-ed",
+       "done": "other-form"
+      }
+     },
+     {
+      "id": "give",
+      "show": "He ___ the goat a carrot last night.",
+      "a": "gave",
+      "no": {
+       "gived": "adds-ed",
+       "given": "other-form"
+      }
+     },
+     {
+      "id": "make",
+      "show": "We ___ a kite last week.",
+      "a": "made",
+      "no": {
+       "maked": "adds-ed",
+       "make": "other-form"
+      }
+     },
+     {
+      "id": "say",
+      "show": "Nobody ___ a word when I came in.",
+      "a": "said",
+      "no": {
+       "sayed": "adds-ed",
+       "say": "other-form"
+      }
+     },
+     {
+      "id": "think",
+      "show": "Last night I ___ of a good name.",
+      "a": "thought",
+      "no": {
+       "thinked": "adds-ed",
+       "think": "other-form"
+      }
+     },
+     {
+      "id": "bring",
+      "show": "She has ___ her drum.",
+      "a": "brought",
+      "no": {
+       "bringed": "adds-ed",
+       "brang": "sounds-like-sang"
+      }
+     },
+     {
+      "id": "buy",
+      "show": "We ___ bread yesterday.",
+      "a": "bought",
+      "no": {
+       "buyed": "adds-ed",
+       "buy": "other-form"
+      }
+     },
+     {
+      "id": "catch",
+      "show": "The cat ___ nothing last night.",
+      "a": "caught",
+      "no": {
+       "catched": "adds-ed",
+       "catch": "other-form"
+      }
+     },
+     {
+      "id": "teach",
+      "show": "My uncle ___ me chess last year.",
+      "a": "taught",
+      "no": {
+       "teached": "adds-ed",
+       "teach": "other-form"
+      }
+     },
+     {
+      "id": "run",
+      "show": "We ___ home when it rained.",
+      "a": "ran",
+      "no": {
+       "runned": "adds-ed",
+       "run": "other-form"
+      }
+     },
+     {
+      "id": "sing",
+      "show": "They have ___ this song before.",
+      "a": "sung",
+      "no": {
+       "singed": "adds-ed",
+       "sang": "other-form"
+      }
+     },
+     {
+      "id": "swim",
+      "show": "I have often ___ in that pond.",
+      "a": "swum",
+      "no": {
+       "swimmed": "adds-ed",
+       "swam": "other-form"
+      }
+     },
+     {
+      "id": "drink",
+      "show": "The horse has ___ it all.",
+      "a": "drunk",
+      "no": {
+       "drinked": "adds-ed",
+       "drank": "other-form"
+      }
+     },
+     {
+      "id": "begin",
+      "show": "The play had already ___.",
+      "a": "begun",
+      "no": {
+       "beginned": "adds-ed",
+       "began": "other-form"
+      }
+     },
+     {
+      "id": "write",
+      "show": "Who has ___ this note?",
+      "a": "written",
+      "no": {
+       "writed": "adds-ed",
+       "wrote": "other-form"
+      }
+     },
+     {
+      "id": "break",
+      "show": "My pencil ___ in the middle of the word.",
+      "a": "broke",
+      "no": {
+       "breaked": "adds-ed",
+       "broken": "other-form"
+      }
+     },
+     {
+      "id": "speak",
+      "show": "I have ___ to her twice.",
+      "a": "spoken",
+      "no": {
+       "speaked": "adds-ed",
+       "spoke": "other-form"
+      }
+     },
+     {
+      "id": "fall",
+      "show": "Snow has ___ on the hills.",
+      "a": "fallen",
+      "no": {
+       "falled": "adds-ed",
+       "fell": "other-form"
+      }
+     },
+     {
+      "id": "know",
+      "show": "I ___ it yesterday, but today I forgot.",
+      "a": "knew",
+      "no": {
+       "knowed": "adds-ed",
+       "known": "other-form"
+      }
+     },
+     {
+      "id": "grow",
+      "show": "The vine has ___ over the wall.",
+      "a": "grown",
+      "no": {
+       "growed": "adds-ed",
+       "grew": "other-form"
+      }
+     },
+     {
+      "id": "fly",
+      "show": "A kite ___ over our roof last week.",
+      "a": "flew",
+      "no": {
+       "flied": "adds-ed",
+       "flown": "other-form"
+      }
+     },
+     {
+      "id": "throw",
+      "show": "She ___ the ball back at once.",
+      "a": "threw",
+      "no": {
+       "throwed": "adds-ed",
+       "thrown": "other-form"
+      }
+     },
+     {
+      "id": "wear",
+      "show": "Ben ___ two hats yesterday.",
+      "a": "wore",
+      "no": {
+       "weared": "adds-ed",
+       "worn": "other-form"
+      }
+     },
+     {
+      "id": "tell",
+      "show": "Grandma ___ us a story last night.",
+      "a": "told",
+      "no": {
+       "telled": "adds-ed",
+       "tell": "other-form"
+      }
+     },
+     {
+      "id": "find",
+      "show": "I ___ your glove yesterday.",
+      "a": "found",
+      "no": {
+       "finded": "adds-ed",
+       "find": "other-form"
+      }
+     },
+     {
+      "id": "feel",
+      "show": "Last night the stone ___ cold in my hand.",
+      "a": "felt",
+      "no": {
+       "feeled": "adds-ed",
+       "feel": "other-form"
+      }
+     },
+     {
+      "id": "keep",
+      "show": "He ___ the letter for ten years.",
+      "a": "kept",
+      "no": {
+       "keeped": "adds-ed",
+       "keep": "other-form"
+      }
+     },
+     {
+      "id": "sleep",
+      "show": "The baby ___ all day yesterday.",
+      "a": "slept",
+      "no": {
+       "sleeped": "adds-ed",
+       "sleep": "other-form"
+      }
+     },
+     {
+      "id": "leave",
+      "show": "The train ___ an hour ago.",
+      "a": "left",
+      "no": {
+       "leaved": "adds-ed",
+       "leave": "other-form"
+      }
+     },
+     {
+      "id": "put",
+      "show": "Yesterday she ___ salt in the tea.",
+      "a": "put",
+      "no": {
+       "putted": "adds-ed",
+       "puts": "other-form"
+      }
+     },
+     {
+      "id": "cut",
+      "show": "Dad ___ my hair last week.",
+      "a": "cut",
+      "no": {
+       "cutted": "adds-ed",
+       "cuts": "other-form"
+      }
+     },
+     {
+      "id": "hit",
+      "show": "Last night a branch ___ the roof.",
+      "a": "hit",
+      "no": {
+       "hitted": "adds-ed",
+       "hits": "other-form"
+      }
+     },
+     {
+      "id": "be",
+      "show": "We ___ at home all day yesterday.",
+      "a": "were",
+      "no": {
+       "beed": "adds-ed",
+       "are": "other-form"
+      }
+     },
+     {
+      "id": "have",
+      "show": "She ___ a cold last week.",
+      "a": "had",
+      "no": {
+       "haved": "adds-ed",
+       "has": "other-form"
+      }
+     },
+     {
+      "id": "stand",
+      "show": "The goat ___ on the roof last night.",
+      "a": "stood",
+      "no": {
+       "standed": "adds-ed",
+       "stand": "other-form"
+      }
+     },
+     {
+      "id": "lose",
+      "show": "I have ___ my key.",
+      "a": "lost",
+      "no": {
+       "losed": "adds-ed",
+       "lose": "other-form"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-day-everything-went-wrong",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "v": "go, see, fall, break",
+      "s": "Yesterday I went to the pond",
+      "q": "have you ever broken something and laughed?"
+     },
+     {
+      "v": "wake, eat, run, forget",
+      "s": "This morning I woke up late",
+      "q": "have you ever forgotten your shoes?"
+     },
+     {
+      "v": "find, take, bring, give",
+      "s": "Last week we found a box",
+      "q": "what is the best thing that anybody has ever given you?"
+     }
+    ]
+   },
+   "materials": "four slips of paper with the verbs",
+   "setup": "write each on a slip: {v} | say the beginning: {s}",
+   "ask": "in turns draw a slip and go on with the story; the verb must come in, and it all happened in the past | at the end child tells it once more alone | then ask: {q} | child answers with have or has: I have ... | ask: which form did you need now?",
+   "watch": [
+    {
+     "see": "says goed or falled",
+     "means": "follows the main rule",
+     "next": "go on; say it back in your own next line: yes, she fell"
+    },
+    {
+     "see": "says I seen it",
+     "means": "may be the way your family or place speaks, and that is no mistake there",
+     "next": "say: in school writing: I saw it, or I have seen it"
+    },
+    {
+     "see": "tells it all in the present",
+     "means": "some tellers do that on purpose",
+     "next": "say: and now tell it as over: yesterday ..."
+    },
+    {
+     "see": "changes the form after have",
+     "means": "may have both forms",
+     "next": "ask for three more questions with have you ever"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "teach-the-robot",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "I goed to the park.",
+      "w": "went",
+      "o": "walk, walked"
+     },
+     {
+      "r": "I have ate an apple.",
+      "w": "have eaten, or: I ate",
+      "o": "I have walked, I walked: there both look the same"
+     },
+     {
+      "r": "She brang a cake.",
+      "w": "brought",
+      "o": "sing, sang; ring, rang"
+     },
+     {
+      "r": "He putted on his hat.",
+      "w": "put",
+      "o": "pat, patted; nod, nodded"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say, in the voice of a robot that learns English: {r}",
+   "ask": "ask: which rule did the robot use? | answer: it thought of: {o} | what school English says: {w} | child explains to the robot how it can know | an honest answer: you cannot work it out; people heard it many times and kept it | the verbs we use most often are the ones that kept old forms | then child is the robot, and you are the teacher",
+   "watch": [
+    {
+     "see": "says that the robot is stupid",
+     "means": "may think of it as a slip and not as a rule",
+     "next": "ask: what would be right if English had only one rule?"
+    },
+    {
+     "see": "finds the verb the robot thought of",
+     "means": "may see how such forms are made",
+     "next": "ask for a robot sentence with swim"
+    },
+    {
+     "see": "says that people at home talk like the robot",
+     "means": "forms differ from place to place; both ways follow rules",
+     "next": "say: at home and in a school text you may use different ones"
+    },
+    {
+     "see": "asks who made it so",
+     "means": "nobody; it grew over hundreds of years",
+     "next": "say that people say these words so often that the old form stayed"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "families of forms, and nouns": "irregular-nouns-and-verbs has them",
+  "lie and lay": "even good writers mix them; later",
+  "got or gotten, learned or learnt": "both are in use, so they are not scored"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/English_irregular_verbs",
+  "https://pubmed.ncbi.nlm.nih.gov/1518508/ (summary only)"
+ ],
+ "lines": {
+  "helper": "which kind of form goes into the gap?",
+  "helper.a": "no helper goes with this verb here, so it is the form that stands alone",
+  "helper.b": "a helper goes with it: has, have, had, is, are, was or been",
+  "helper.had": "had is no helper here: she had a thing; the second verb stands alone",
+  "form.go": "which one does school English use here?",
+  "form.go.why": "go, went, gone",
+  "form.see": "which one does school English use here?",
+  "form.see.why": "see, saw, seen; have goes with seen",
+  "form.eat": "which one does school English use here?",
+  "form.eat.why": "eat, ate, eaten; has goes with eaten",
+  "form.take": "which one does school English use here?",
+  "form.take.why": "take, took, taken",
+  "form.come": "which one does school English use here?",
+  "form.come.why": "come, came, come",
+  "form.do": "which one does school English use here?",
+  "form.do.why": "do, did, done",
+  "form.give": "which one does school English use here?",
+  "form.give.why": "give, gave, given",
+  "form.make": "which one does school English use here?",
+  "form.make.why": "make, made, made",
+  "form.say": "which one does school English use here?",
+  "form.say.why": "say, said, said",
+  "form.think": "which one does school English use here?",
+  "form.think.why": "think, thought, thought",
+  "form.bring": "which one does school English use here?",
+  "form.bring.why": "bring, brought, brought",
+  "form.buy": "which one does school English use here?",
+  "form.buy.why": "buy, bought, bought",
+  "form.catch": "which one does school English use here?",
+  "form.catch.why": "catch, caught, caught",
+  "form.teach": "which one does school English use here?",
+  "form.teach.why": "teach, taught, taught",
+  "form.run": "which one does school English use here?",
+  "form.run.why": "run, ran, run",
+  "form.sing": "which one does school English use here?",
+  "form.sing.why": "sing, sang, sung; have goes with sung",
+  "form.swim": "which one does school English use here?",
+  "form.swim.why": "swim, swam, swum; have goes with swum",
+  "form.drink": "which one does school English use here?",
+  "form.drink.why": "drink, drank, drunk; has goes with drunk",
+  "form.begin": "which one does school English use here?",
+  "form.begin.why": "begin, began, begun; had goes with begun",
+  "form.write": "which one does school English use here?",
+  "form.write.why": "write, wrote, written; has goes with written",
+  "form.break": "which one does school English use here?",
+  "form.break.why": "break, broke, broken",
+  "form.speak": "which one does school English use here?",
+  "form.speak.why": "speak, spoke, spoken; have goes with spoken",
+  "form.fall": "which one does school English use here?",
+  "form.fall.why": "fall, fell, fallen; has goes with fallen",
+  "form.know": "which one does school English use here?",
+  "form.know.why": "know, knew, known",
+  "form.grow": "which one does school English use here?",
+  "form.grow.why": "grow, grew, grown; has goes with grown",
+  "form.fly": "which one does school English use here?",
+  "form.fly.why": "fly, flew, flown",
+  "form.throw": "which one does school English use here?",
+  "form.throw.why": "throw, threw, thrown",
+  "form.wear": "which one does school English use here?",
+  "form.wear.why": "wear, wore, worn",
+  "form.tell": "which one does school English use here?",
+  "form.tell.why": "tell, told, told",
+  "form.find": "which one does school English use here?",
+  "form.find.why": "find, found, found",
+  "form.feel": "which one does school English use here?",
+  "form.feel.why": "feel, felt, felt",
+  "form.keep": "which one does school English use here?",
+  "form.keep.why": "keep, kept, kept",
+  "form.sleep": "which one does school English use here?",
+  "form.sleep.why": "sleep, slept, slept",
+  "form.leave": "which one does school English use here?",
+  "form.leave.why": "leave, left, left",
+  "form.put": "which one does school English use here?",
+  "form.put.why": "put, put, put: nothing changes",
+  "form.cut": "which one does school English use here?",
+  "form.cut.why": "cut, cut, cut: nothing changes",
+  "form.hit": "which one does school English use here?",
+  "form.hit.why": "hit, hit, hit: nothing changes",
+  "form.be": "which one does school English use here?",
+  "form.be.why": "be: I was, you were, we were; with a helper: been",
+  "form.have": "which one does school English use here?",
+  "form.have.why": "have, had, had",
+  "form.stand": "which one does school English use here?",
+  "form.stand.why": "stand, stood, stood",
+  "form.lose": "which one does school English use here?",
+  "form.lose.why": "lose, lost, lost"
+ }
+}

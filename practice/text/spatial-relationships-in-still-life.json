@@ -1,0 +1,142 @@
+{
+ "title": "Near and far in a still life",
+ "intro": "Your child is learning that a drawing of things standing together can show which one is nearer. The empty shapes between the things belong to the picture, too.",
+ "errors": {
+  "back-covers-front": {
+   "means": "On paper one can draw either one first, so your child may let the back one hide the front one.",
+   "next": "Stand two cups like this and look."
+  },
+  "overlooks-the-line": {
+   "means": "Your child may be looking only at the rows.",
+   "next": "Ask, \"Are both on the same side?\""
+  },
+  "forgets-the-gap": {
+   "means": "Your child may be looking at the rows and not at left and right.",
+   "next": "Ask, \"Is one of them really in the way?\""
+  },
+  "wrong-group": {
+   "means": "This may be a guess.",
+   "next": "Draw a little map."
+  },
+  "wants-another-cure": {
+   "means": "The change may be good for something else, but it does not show near and far.",
+   "next": "Ask, \"After that, can one see which is nearer?\""
+  }
+ },
+ "tasks": {
+  "who-hides-whom": {
+   "title": "Who hides whom?",
+   "about": "This checks whether your child can tell from a map of the table which thing hides part of the other."
+  },
+  "what-would-show-it": {
+   "title": "What would show it?",
+   "about": "This checks whether your child can find the one change that shows near and far."
+  },
+  "map-first-then-the-view": {
+   "title": "Map first, then the view",
+   "materials": "You need {things}. Two sheets and a pencil.",
+   "setup": "Set them on a table so that at least one stands behind another.",
+   "say": "\"Sheet one is a map: how does it look to a fly on the ceiling? Circles and boxes will do. Mark where you sit.\" Before the view, look at the map and ask, \"{ask1}\" Then say, \"Sheet two is the view from your seat, big shapes first.\" Ask, \"Does the paper show who is in front? Which clue did you use: hiding, lower or higher, bigger or smaller?\"",
+   "watch": [
+    {
+     "see": "Says before looking who will hide whom.",
+     "means": "Your child can think the map into a view.",
+     "next": "Ask how it looks from the other side of the table."
+    },
+    {
+     "see": "Draws each thing whole, side by side.",
+     "means": "Your child draws what is there, not what can be seen from here.",
+     "next": "Say, \"Shut one eye. Which part of the cup is missing?\""
+    },
+    {
+     "see": "Draws one through the other.",
+     "means": "Your child knows that it goes on behind.",
+     "next": "Keep it, and go over only what you can see."
+    },
+    {
+     "see": "Cannot sit at the table easily.",
+     "means": "Any place will do.",
+     "next": "Set the things on a tray or a chair at the right height."
+    }
+   ],
+   "safety": "Use nothing made of glass, nothing sharp or hot. Pencils point down when walking.",
+   "values": {
+    "two plastic cups and a box": "two plastic cups and a box",
+    "which one hides which?": "Which one hides which?",
+    "whose bottom stands lowest on your paper?": "Whose bottom stands lowest on your paper?",
+    "what shape is the empty place between them?": "What shape is the empty place between them?"
+   }
+  },
+  "move-one-thing": {
+   "title": "Move one thing",
+   "materials": "Three things that cannot break. Paper and a pencil.",
+   "setup": "Put three things on a table, one of them partly hidden. Your child makes a quick drawing of the big shapes.",
+   "say": "Before anything moves, ask, \"What will change if we {do}?\" Your child says it or draws it. Then do it. Ask, \"{q}\" Your child makes a second quick drawing beside the first. Ask, \"Which of the two do you like better? For which picture would the other one be good?\"",
+   "watch": [
+    {
+     "see": "Foresees some of it.",
+     "means": "Your child sees the table in the head.",
+     "next": "Move two things next."
+    },
+    {
+     "see": "Is surprised.",
+     "means": "That is why one tries.",
+     "next": "Go back and forth a few times."
+    },
+    {
+     "see": "Likes the one without overlap.",
+     "means": "That is a choice. A row can look calm.",
+     "next": "Ask, \"How do we know then who is nearer?\""
+    }
+   ],
+   "safety": "Your child stays seated or stands on the floor. Nobody climbs on a chair or table.",
+   "values": {
+    "what comes into view? what happens to the empty shape between them?": "What comes into view? What happens to the empty shape between them?",
+    "where do the bottoms go? how much of the table do you see?": "Where do the bottoms go? How much of the table do you see?",
+    "which one hides more now?": "Which one hides more now?"
+   }
+  }
+ },
+ "lines": {
+  "hide": "Two equal cups stand on a table. You look from the other side of the room, straight at the middle, with your eyes as high as the cups. The front row is nearest to you. Left, middle and right are well apart. What do you see? Tap one. Then tap the check mark.",
+  "hide.a": "Both stand in the same place from left to right, and A is nearer to you.",
+  "hide.b": "Both stand in the same place from left to right, and B is nearer to you.",
+  "hide.n": "One stands more to the left or right, so nothing is in the way.",
+  "show.flat": "Here is a drawing of things on a table, seen a little from above. What is worth changing first? Tap one. Then tap the check mark.",
+  "show.flat.why": "What hides something is in front of it.",
+  "show.float": "Here is a drawing of things on a table, seen a little from above. What is worth changing first? Tap one. Then tap the check mark.",
+  "show.float.why": "On a table seen from above, what is nearer stands lower on the page.",
+  "show.through": "Here is a drawing of things on a table, seen a little from above. What is worth changing first? Tap one. Then tap the check mark.",
+  "show.through.why": "One cannot look through an orange.",
+  "show.equal": "Here is a drawing of things on a table, seen a little from above. What is worth changing first? Tap one. Then tap the check mark.",
+  "show.equal.why": "Of two equal things the nearer looks bigger.",
+  "show.touch": "Here is a drawing of things on a table, seen a little from above. What is worth changing first? Tap one. Then tap the check mark.",
+  "show.touch.why": "A bit of hiding tells at once who is in front.",
+  "show.line": "Here is a drawing of things on a table, seen a little from above. What is worth changing first? Tap one. Then tap the check mark.",
+  "show.line.why": "Each bottom has its own height on the page.",
+  "show.crowd": "Here is a drawing of things on a table, seen a little from above. What is worth changing first? Tap one. Then tap the check mark.",
+  "show.crowd.why": "A gap lets each shape be seen.",
+  "show.hidden": "Here is a drawing of things on a table, seen a little from above. What is worth changing first? Tap one. Then tap the check mark.",
+  "show.hidden.why": "Hide a bit, not nearly all.",
+  "show.view": "Here is a drawing of things on a table, seen a little from above. What is worth changing first? Tap one. Then tap the check mark.",
+  "show.view.why": "From another place other things are hidden.",
+  "show.oval": "Here is a drawing of things on a table, seen a little from above. What is worth changing first? Tap one. Then tap the check mark.",
+  "show.oval.why": "From above one sees into the cup.",
+  "show.gap": "Here is a drawing of things on a table, seen a little from above. What is worth changing first? Tap one. Then tap the check mark.",
+  "show.gap.why": "The empty shape tells how far apart they are.",
+  "show.cut": "Here is a drawing of things on a table, seen a little from above. What is worth changing first? Tap one. Then tap the check mark.",
+  "show.cut.why": "When each thing has its place first, all of them fit.",
+  "show.behind": "Here is a drawing of things on a table, seen a little from above. What is worth changing first? Tap one. Then tap the check mark.",
+  "show.behind.why": "What stands behind gets covered.",
+  "show.farlow": "Here is a drawing of things on a table, seen a little from above. What is worth changing first? Tap one. Then tap the check mark.",
+  "show.farlow.why": "On a table seen from above, what is far stands higher on the page.",
+  "show.plate": "Here is a drawing of things on a table, seen a little from above. What is worth changing first? Tap one. Then tap the check mark.",
+  "show.plate.why": "Draw only the part that you can see from your place.",
+  "show.wide": "Here is a drawing of things on a table, seen a little from above. What is worth changing first? Tap one. Then tap the check mark.",
+  "show.wide.why": "The empty shape should be as narrow as on the table.",
+  "show.sizes": "Here is a drawing of things on a table, seen a little from above. What is worth changing first? Tap one. Then tap the check mark.",
+  "show.sizes.why": "Size alone does not tell it here, but hiding does.",
+  "show.top": "Here is a drawing of things on a table, seen a little from above. What is worth changing first? Tap one. Then tap the check mark.",
+  "show.top.why": "From above one sees the top, and the things can stand on it."
+ }
+}

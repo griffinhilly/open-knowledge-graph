@@ -1,0 +1,672 @@
+{
+ "topic": "fractions-of-a-set-comparison-3rd",
+ "understand": {
+  "both": "how much a part is depends on the fraction and on the size of the set",
+  "same_set": "for one and the same set, the larger fraction is more",
+  "like": "with the same bottom number, more parts is more",
+  "other": "1/2 of 20 is more than 3/4 of 8, though 3/4 is the larger fraction"
+ },
+ "can": {
+  "larger": {
+   "claim": "recognize",
+   "does": "compares parts of two sets"
+  },
+  "pick": {
+   "claim": "recognize",
+   "does": "compares two fractions with the same top or the same bottom"
+  },
+  "box": {
+   "claim": "explain",
+   "does": "chooses between two boxes and proves it"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds the mistake in worked answers"
+  }
+ },
+ "errors": {
+  "calls-them-equal": {
+   "looks": "calls two different amounts equal",
+   "suggests": "may go by a number that both share, or take close for equal",
+   "next": "work out both and write them side by side"
+  },
+  "misses-equal-ones": {
+   "looks": "calls two equal amounts different",
+   "suggests": "may go by the look of the numbers",
+   "next": "work out both and write them side by side"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be guessing, or worked too fast",
+   "next": "say the reason for each group aloud, then try again"
+  },
+  "bigger-bottom-is-bigger": {
+   "looks": "takes 1/8 for more than 1/6",
+   "suggests": "may go by the size of the bottom number",
+   "next": "cut one strip into 6 and an equal one into 8, compare one part of each"
+  },
+  "mixes-more-and-less": {
+   "looks": "gives the other fraction",
+   "suggests": "may have missed the word more or less, or may not see that equal parts can simply be counted",
+   "next": "read the question again together, then count the parts"
+  },
+  "compares-the-fractions-only": {
+   "looks": "takes 3/4 of 8 for more than 1/2 of 20",
+   "suggests": "may look at the fractions and not at the sets",
+   "next": "work out both, write the two numbers side by side"
+  },
+  "compares-the-sets-only": {
+   "looks": "takes the part of the larger set for more",
+   "suggests": "may look at the sets and not at the fractions",
+   "next": "work out both, write the two numbers side by side"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-fraction-is-more",
+   "can": "pick",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "fracMore",
+   "params": {
+    "kinds": [
+     "top",
+     "bottom"
+    ],
+    "max": 8
+   },
+   "items": 9
+  },
+  {
+   "id": "which-is-the-larger-pile",
+   "can": "larger",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "larger",
+    "groups": {
+     "a": "the first",
+     "b": "the second",
+     "s": "both the same"
+    },
+    "items": [
+     {
+      "t": "3/4 of 24, or 2/3 of 18",
+      "g": "a",
+      "e": {
+       "b": "wrong-group",
+       "s": "calls-them-equal"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "1/3 of 12, or 1/8 of 40",
+      "g": "b",
+      "e": {
+       "a": "compares-the-fractions-only",
+       "s": "calls-them-equal"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "1/4 of 32, or 1/2 of 24",
+      "g": "b",
+      "e": {
+       "a": "compares-the-sets-only",
+       "s": "calls-them-equal"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "3/4 of 20, or 1/2 of 22",
+      "g": "a",
+      "e": {
+       "b": "compares-the-sets-only",
+       "s": "calls-them-equal"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "2/3 of 27, or 3/5 of 35",
+      "g": "b",
+      "e": {
+       "a": "compares-the-fractions-only",
+       "s": "calls-them-equal"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "1/6 of 24, or 4/5 of 15",
+      "g": "b",
+      "e": {
+       "a": "compares-the-sets-only",
+       "s": "calls-them-equal"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "2/4 of 20, or 3/8 of 32",
+      "g": "b",
+      "e": {
+       "a": "compares-the-fractions-only",
+       "s": "calls-them-equal"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "1/6 of 18, or 1/2 of 14",
+      "g": "b",
+      "e": {
+       "a": "compares-the-sets-only",
+       "s": "calls-them-equal"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "2/5 of 35, or 1/2 of 26",
+      "g": "a",
+      "e": {
+       "b": "compares-the-fractions-only",
+       "s": "calls-them-equal"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "1/2 of 10, or 1/3 of 30",
+      "g": "b",
+      "e": {
+       "a": "compares-the-fractions-only",
+       "s": "calls-them-equal"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "1/8 of 40, or 1/2 of 24",
+      "g": "b",
+      "e": {
+       "a": "compares-the-sets-only",
+       "s": "calls-them-equal"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "5/6 of 12, or 1/8 of 16",
+      "g": "a",
+      "e": {
+       "b": "compares-the-sets-only",
+       "s": "calls-them-equal"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "1/3 of 15, or 1/6 of 30",
+      "g": "s",
+      "e": {
+       "a": "compares-the-fractions-only",
+       "b": "compares-the-sets-only"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "1/4 of 12, or 1/5 of 40",
+      "g": "b",
+      "e": {
+       "a": "compares-the-fractions-only",
+       "s": "calls-them-equal"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "3/5 of 30, or 4/5 of 20",
+      "g": "a",
+      "e": {
+       "b": "compares-the-fractions-only",
+       "s": "calls-them-equal"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "1/2 of 38, or 3/4 of 32",
+      "g": "b",
+      "e": {
+       "a": "compares-the-sets-only",
+       "s": "calls-them-equal"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "4/5 of 15, or 1/2 of 16",
+      "g": "a",
+      "e": {
+       "b": "compares-the-sets-only",
+       "s": "calls-them-equal"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "1/2 of 14, or 1/4 of 40",
+      "g": "b",
+      "e": {
+       "a": "compares-the-fractions-only",
+       "s": "calls-them-equal"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "1/3 of 12, or 2/4 of 8",
+      "g": "s",
+      "e": {
+       "b": "compares-the-fractions-only",
+       "a": "compares-the-sets-only"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "1/6 of 24, or 5/8 of 16",
+      "g": "b",
+      "e": {
+       "a": "compares-the-sets-only",
+       "s": "calls-them-equal"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "1/2 of 16, or 3/4 of 8",
+      "g": "a",
+      "e": {
+       "b": "compares-the-fractions-only",
+       "s": "calls-them-equal"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "1/2 of 20, or 2/3 of 6",
+      "g": "a",
+      "e": {
+       "b": "compares-the-fractions-only",
+       "s": "calls-them-equal"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "3/5 of 35, or 7/8 of 16",
+      "g": "a",
+      "e": {
+       "b": "compares-the-fractions-only",
+       "s": "calls-them-equal"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "7/8 of 24, or 2/5 of 40",
+      "g": "a",
+      "e": {
+       "b": "compares-the-sets-only",
+       "s": "calls-them-equal"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "2/3 of 30, or 3/4 of 16",
+      "g": "a",
+      "e": {
+       "b": "compares-the-fractions-only",
+       "s": "calls-them-equal"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "4/5 of 10, or 2/5 of 15",
+      "g": "a",
+      "e": {
+       "b": "compares-the-sets-only",
+       "s": "calls-them-equal"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "3/8 of 24, or 2/5 of 20",
+      "g": "a",
+      "e": {
+       "b": "compares-the-fractions-only",
+       "s": "calls-them-equal"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "1/2 of 30, or 3/8 of 40",
+      "g": "s",
+      "e": {
+       "a": "compares-the-fractions-only",
+       "b": "compares-the-sets-only"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "1/2 of 16, or 1/3 of 30",
+      "g": "b",
+      "e": {
+       "a": "compares-the-fractions-only",
+       "s": "calls-them-equal"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "3/4 of 12, or 1/4 of 28",
+      "g": "a",
+      "e": {
+       "b": "compares-the-sets-only",
+       "s": "calls-them-equal"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "1/8 of 24, or 1/2 of 22",
+      "g": "b",
+      "e": {
+       "a": "compares-the-sets-only",
+       "s": "calls-them-equal"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "1/5 of 30, or 1/3 of 18",
+      "g": "s",
+      "e": {
+       "b": "compares-the-fractions-only",
+       "a": "compares-the-sets-only"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "4/5 of 20, or 2/5 of 40",
+      "g": "s",
+      "e": {
+       "a": "compares-the-fractions-only",
+       "b": "compares-the-sets-only"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "1/2 of 16, or 1/5 of 40",
+      "g": "s",
+      "e": {
+       "a": "compares-the-fractions-only",
+       "b": "compares-the-sets-only"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "1/5 of 30, or 1/6 of 36",
+      "g": "s",
+      "e": {
+       "a": "compares-the-fractions-only",
+       "b": "compares-the-sets-only"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "5/8 of 16, or 2/4 of 20",
+      "g": "s",
+      "e": {
+       "a": "compares-the-fractions-only",
+       "b": "compares-the-sets-only"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "1/3 of 27, or 1/2 of 18",
+      "g": "s",
+      "e": {
+       "b": "compares-the-fractions-only",
+       "a": "compares-the-sets-only"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "2/4 of 20, or 1/3 of 30",
+      "g": "s",
+      "e": {
+       "a": "compares-the-fractions-only",
+       "b": "compares-the-sets-only"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "2/3 of 18, or 4/5 of 15",
+      "g": "s",
+      "e": {
+       "b": "compares-the-fractions-only",
+       "a": "compares-the-sets-only"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "7/8 of 16, or 1/2 of 28",
+      "g": "s",
+      "e": {
+       "a": "compares-the-fractions-only",
+       "b": "compares-the-sets-only"
+      },
+      "w": "w39"
+     },
+     {
+      "t": "3/5 of 20, or 2/4 of 24",
+      "g": "s",
+      "e": {
+       "a": "compares-the-fractions-only",
+       "b": "compares-the-sets-only"
+      },
+      "w": "w40"
+     },
+     {
+      "t": "1/5 of 30, or 2/5 of 15",
+      "g": "s",
+      "e": {
+       "b": "compares-the-fractions-only",
+       "a": "compares-the-sets-only"
+      },
+      "w": "w41"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-box-would-you-take",
+   "can": "box",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "3/4 of a box of 8 stickers",
+      "b": "1/2 of a box of 14",
+      "x": "6 and 7: the second",
+      "c": "a box of 16",
+      "z": "12, so the first is more"
+     },
+     {
+      "a": "2/3 of a box of 9 stickers",
+      "b": "1/4 of a box of 24",
+      "x": "6 and 6: the same",
+      "c": "a box of 12",
+      "z": "8, so the first is more"
+     },
+     {
+      "a": "1/3 of a box of 18 stickers",
+      "b": "3/5 of a box of 10",
+      "x": "6 and 6: the same",
+      "c": "a box of 21",
+      "z": "7, so the first is more"
+     },
+     {
+      "a": "5/6 of a box of 6 stickers",
+      "b": "1/2 of a box of 12",
+      "x": "5 and 6: the second",
+      "c": "a box of 12",
+      "z": "10, so the first is more"
+     },
+     {
+      "a": "3/8 of a box of 16 stickers",
+      "b": "2/3 of a box of 6",
+      "x": "6 and 4: the first",
+      "c": "a box of 8",
+      "z": "3, so the second is more"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "nothing to prepare; the stickers are only words",
+   "ask": "say: you may have {a}, or {b}. Which would you take? choose fast | then: now show me with dots or numbers how many that is | answer: {x} | ask: would you still choose the same? | then: what if the first one were {c}? | answer: {z}",
+   "watch": [
+    {
+     "see": "works out both before choosing",
+     "means": "may know that the fraction alone does not tell",
+     "next": "ask: when can you choose without working it out?"
+    },
+    {
+     "see": "chooses the larger fraction",
+     "means": "very likely",
+     "next": "draw dots for both boxes and ring the parts"
+    },
+    {
+     "see": "chooses the larger box",
+     "means": "may look at the set only",
+     "next": "draw dots for both boxes and ring the parts"
+    },
+    {
+     "see": "would rather have fewer",
+     "means": "a free choice",
+     "next": "ask: and which one is more?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "mend-the-answer",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "says": "2/3 of 12: 12 ÷ 2 = 6, so 6.",
+      "a": "the split went by the top number; 12 ÷ 3 = 4, two groups are 8"
+     },
+     {
+      "says": "3/4 of 20: 20 ÷ 4 = 5, so 5.",
+      "a": "that is one fourth only; three groups are 15"
+     },
+     {
+      "says": "2/5 of 10 is 2, since the top number is 2.",
+      "a": "2 groups, not 2 things; one fifth is 2, two fifths are 4"
+     },
+     {
+      "says": "3/4 of 8 and 3/4 of 20 are the same, both are 3/4.",
+      "a": "the sets differ: 6 and 15"
+     },
+     {
+      "says": "5/6 of 12: 12 ÷ 6 = 2, 5 × 2 = 10.",
+      "a": "right, nothing to mend"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write it down as if somebody had handed it in",
+   "ask": "say: somebody wrote: {says} | ask: is it right? if not, where did it go wrong, and how do you mend it? | answer: {a}",
+   "watch": [
+    {
+     "see": "goes through the work step by step",
+     "means": "may read the work, not only the result",
+     "next": "ask: what may they have been thinking?"
+    },
+    {
+     "see": "works it out anew and tells only the new number",
+     "means": "a good check, but the steps are still open",
+     "next": "ask: which step do you agree with, and which not?"
+    },
+    {
+     "see": "expects a mistake every time",
+     "means": "not every note has one",
+     "next": "ask: which step do you doubt?"
+    },
+    {
+     "see": "finds another way that is right",
+     "means": "good",
+     "next": "ask: do both ways always agree?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "working out one part": "fractions-of-a-set",
+  "fractions on a line": "fractions-on-number-line-comparison-3rd"
+ },
+ "sources": [
+  "https://files.eric.ed.gov/fulltext/EJ1139514.pdf",
+  "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2013.00715/full"
+ ],
+ "lines": {
+  "larger": "Which is more?",
+  "larger.a": "work out both numbers; the first is larger",
+  "larger.b": "work out both numbers; the second is larger",
+  "larger.s": "work out both numbers; they are the same",
+  "larger.w0": "3/4 of 24 is 18, 2/3 of 18 is 12",
+  "larger.w1": "1/3 of 12 is 4, 1/8 of 40 is 5",
+  "larger.w2": "1/4 of 32 is 8, 1/2 of 24 is 12",
+  "larger.w3": "3/4 of 20 is 15, 1/2 of 22 is 11",
+  "larger.w4": "2/3 of 27 is 18, 3/5 of 35 is 21",
+  "larger.w5": "1/6 of 24 is 4, 4/5 of 15 is 12",
+  "larger.w6": "2/4 of 20 is 10, 3/8 of 32 is 12",
+  "larger.w7": "1/6 of 18 is 3, 1/2 of 14 is 7",
+  "larger.w8": "2/5 of 35 is 14, 1/2 of 26 is 13",
+  "larger.w9": "1/2 of 10 is 5, 1/3 of 30 is 10",
+  "larger.w10": "1/8 of 40 is 5, 1/2 of 24 is 12",
+  "larger.w11": "5/6 of 12 is 10, 1/8 of 16 is 2",
+  "larger.w12": "1/3 of 15 is 5, 1/6 of 30 is 5",
+  "larger.w13": "1/4 of 12 is 3, 1/5 of 40 is 8",
+  "larger.w14": "3/5 of 30 is 18, 4/5 of 20 is 16",
+  "larger.w15": "1/2 of 38 is 19, 3/4 of 32 is 24",
+  "larger.w16": "4/5 of 15 is 12, 1/2 of 16 is 8",
+  "larger.w17": "1/2 of 14 is 7, 1/4 of 40 is 10",
+  "larger.w18": "1/3 of 12 is 4, 2/4 of 8 is 4",
+  "larger.w19": "1/6 of 24 is 4, 5/8 of 16 is 10",
+  "larger.w20": "1/2 of 16 is 8, 3/4 of 8 is 6",
+  "larger.w21": "1/2 of 20 is 10, 2/3 of 6 is 4",
+  "larger.w22": "3/5 of 35 is 21, 7/8 of 16 is 14",
+  "larger.w23": "7/8 of 24 is 21, 2/5 of 40 is 16",
+  "larger.w24": "2/3 of 30 is 20, 3/4 of 16 is 12",
+  "larger.w25": "4/5 of 10 is 8, 2/5 of 15 is 6",
+  "larger.w26": "3/8 of 24 is 9, 2/5 of 20 is 8",
+  "larger.w27": "1/2 of 30 is 15, 3/8 of 40 is 15",
+  "larger.w28": "1/2 of 16 is 8, 1/3 of 30 is 10",
+  "larger.w29": "3/4 of 12 is 9, 1/4 of 28 is 7",
+  "larger.w30": "1/8 of 24 is 3, 1/2 of 22 is 11",
+  "larger.w31": "1/5 of 30 is 6, 1/3 of 18 is 6",
+  "larger.w32": "4/5 of 20 is 16, 2/5 of 40 is 16",
+  "larger.w33": "1/2 of 16 is 8, 1/5 of 40 is 8",
+  "larger.w34": "1/5 of 30 is 6, 1/6 of 36 is 6",
+  "larger.w35": "5/8 of 16 is 10, 2/4 of 20 is 10",
+  "larger.w36": "1/3 of 27 is 9, 1/2 of 18 is 9",
+  "larger.w37": "2/4 of 20 is 10, 1/3 of 30 is 10",
+  "larger.w38": "2/3 of 18 is 12, 4/5 of 15 is 12",
+  "larger.w39": "7/8 of 16 is 14, 1/2 of 28 is 14",
+  "larger.w40": "3/5 of 20 is 12, 2/4 of 24 is 12",
+  "larger.w41": "1/5 of 30 is 6, 2/5 of 15 is 6"
+ }
+}

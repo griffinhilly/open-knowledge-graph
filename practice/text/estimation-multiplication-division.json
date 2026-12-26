@@ -1,0 +1,290 @@
+{
+ "title": "Estimating times and divided by",
+ "intro": "The child is learning to estimate a product with a round number and a division with an easy number close by. Close to the estimate does not prove that an answer is right.",
+ "errors": {
+  "does-not-divide-evenly": {
+   "means": "The child may round to the nearest ten out of habit.",
+   "next": "Try it. Ask, \"Does the small number fit in with nothing left?\""
+  },
+  "goes-the-wrong-way": {
+   "means": "The child may always go up or always go down, or may not know which way the middle goes.",
+   "next": "Draw a line between the two round numbers, mark the middle and put the number in."
+  },
+  "one-group-off": {
+   "means": "The child may lose count of the groups.",
+   "next": "Count the groups again, one finger for each."
+  },
+  "one-zero-too-few": {
+   "means": "The child may multiply only the digits and forget that one of them is tens.",
+   "next": "Say it with words: 7 times 3 tens is 21 tens."
+  },
+  "one-zero-too-many": {
+   "means": "The child may add a zero for the ten and then another one.",
+   "next": "Ask, \"Is it near 7 times 30 or 7 times 300?\""
+  },
+  "repeats-a-number": {
+   "means": "The child may not know how to begin.",
+   "next": "Draw it, or say it as a story."
+  },
+  "takes-away-instead": {
+   "means": "The child may be reading ÷ as minus.",
+   "next": "Ask, \"How many times does the small number fit in?\""
+  },
+  "too-far-away": {
+   "means": "The child may be looking only for an easy number.",
+   "next": "Ask, \"Is there an easy number closer by?\""
+  }
+ },
+ "tasks": {
+  "divide-the-round-number": {
+   "title": "Divide the round number",
+   "about": "In this game the child divides full tens."
+  },
+  "nearest-to-the-answer": {
+   "title": "Nearest to the answer",
+   "about": "In this game the child finds the estimate of a product."
+  },
+  "an-easy-number-close-by": {
+   "title": "An easy number close by",
+   "about": "In this game the child finds an easy division close by."
+  },
+  "from-about-to-exact": {
+   "title": "From about to exact",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {a} × {b} and under it {a} × {B} = {e}.",
+   "say": "Ask, \"{B} is not {b}. So what did we do to each of the {a} groups?\" Draw {a} long bars if that helps. Ask, \"Is {e} too much or too little? By how much? Can you get the exact answer from the estimate?\" Answer: each group has {d} {g}, so {a} × {d} = {k} altogether: {s}.",
+   "watch": [
+    {
+     "see": "Says that every group changed.",
+     "means": "The child may see the groups behind the sum.",
+     "next": "Ask, \"What if we had rounded {a} instead?\""
+    },
+    {
+     "see": "Takes away or adds only {d}.",
+     "means": "The child may forget that there are {a} groups.",
+     "next": "Draw one bar for each group and mark the change on each."
+    },
+    {
+     "see": "Works out {a} × {b} in another way.",
+     "means": "That is right, and a good check.",
+     "next": "Compare the two ways."
+    },
+    {
+     "see": "Goes the wrong way with the repair.",
+     "means": "The child may not see whether the estimate was too high.",
+     "next": "Ask, \"Is {B} more or less than {b}?\""
+    }
+   ]
+  },
+  "close-but-is-it-right": {
+   "title": "Close, but right?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write: {a} × {b} = {w}.",
+   "say": "Ask, \"Is this about right?\" Have the child estimate. Then ask, \"So is it right? How could you find out for sure?\" Answer: the estimate is {a} × {B} = {e}, and {w} is close to it. Still it is wrong: {p}.",
+   "watch": [
+    {
+     "see": "Says it is right because it is close.",
+     "means": "The child may take close for proof.",
+     "next": "Ask, \"How many numbers are close to {e}?\""
+    },
+    {
+     "see": "Splits {b} into tens and ones.",
+     "means": "That is a sure way.",
+     "next": "Ask, \"What is an estimate good for then?\""
+    },
+    {
+     "see": "Sees at once that the last digit cannot be right, when that is so.",
+     "means": "That is a clever check.",
+     "next": "Ask, \"Does that check always help?\""
+    },
+    {
+     "see": "Works it out in another right way.",
+     "means": "That is right too.",
+     "next": "Ask the child to show each step."
+    }
+   ],
+   "values": {
+    "6 × 30 = 180, 6 × 8 = 48, together 228": "6 × 30 = 180 and 6 × 8 = 48, together 228",
+    "7 × 40 = 280, 7 × 6 = 42, together 322": "7 × 40 = 280 and 7 × 6 = 42, together 322",
+    "8 × 20 = 160, 8 × 9 = 72, together 232": "8 × 20 = 160 and 8 × 9 = 72, together 232",
+    "9 × 40 = 360, 9 × 7 = 63, together 423": "9 × 40 = 360 and 9 × 7 = 63, together 423"
+   }
+  },
+  "about-how-many": {
+   "title": "About how many?",
+   "materials": "Paper and a pencil.",
+   "setup": "Tell this: {s}.",
+   "say": "Ask, \"{q}?\" Find an easy number close by and ask, \"Is that a bit too high or too low?\" Then find it exactly and say what happens to what is left over. Answer: {e}, which is {lo}. Exactly {x}, {y}.",
+   "watch": [
+    {
+     "see": "Chooses a number that the small one fits into.",
+     "means": "The child may see that dividing asks for another kind of round number.",
+     "next": "Ask, \"Why not the nearest ten?\""
+    },
+    {
+     "see": "Rounds to the nearest ten and gets stuck.",
+     "means": "This is a habit from times and plus.",
+     "next": "Count by the small number. Ask, \"Which full tens do you meet?\""
+    },
+    {
+     "see": "Chooses another easy number close by.",
+     "means": "That is fine, if the division comes out.",
+     "next": "Compare how close the two are."
+    },
+    {
+     "see": "Forgets what is left over at the end.",
+     "means": "The child may stop when the sum is done.",
+     "next": "Ask, \"What about the ones that are left?\""
+    }
+   ],
+   "values": {
+    "about how many days": "About how many days",
+    "about how many full boxes": "About how many full boxes",
+    "about how many pieces": "About how many pieces",
+    "about how many full rows": "About how many full rows"
+   }
+  }
+ },
+ "lines": {
+  "prod.m0": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m0.why": "63 is close to 60, and 5 × 60 = 300. The exact answer is 315.",
+  "prod.m1": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m1.why": "63 is close to 60, and 4 × 60 = 240. The exact answer is 252.",
+  "prod.m2": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m2.why": "38 is close to 40, and 9 × 40 = 360. The exact answer is 342.",
+  "prod.m3": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m3.why": "21 is close to 20, and 6 × 20 = 120. The exact answer is 126.",
+  "prod.m4": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m4.why": "34 is close to 30, and 9 × 30 = 270. The exact answer is 306.",
+  "prod.m5": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m5.why": "19 is close to 20, and 7 × 20 = 140. The exact answer is 133.",
+  "prod.m6": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m6.why": "42 is close to 40, and 4 × 40 = 160. The exact answer is 168.",
+  "prod.m7": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m7.why": "76 is close to 80, and 6 × 80 = 480. The exact answer is 456.",
+  "prod.m8": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m8.why": "66 is close to 70, and 7 × 70 = 490. The exact answer is 462.",
+  "prod.m9": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m9.why": "83 is close to 80, and 5 × 80 = 400. The exact answer is 415.",
+  "prod.m10": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m10.why": "89 is close to 90, and 4 × 90 = 360. The exact answer is 356.",
+  "prod.m11": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m11.why": "89 is close to 90, and 6 × 90 = 540. The exact answer is 534.",
+  "prod.m12": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m12.why": "53 is close to 50, and 9 × 50 = 450. The exact answer is 477.",
+  "prod.m13": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m13.why": "69 is close to 70, and 9 × 70 = 630. The exact answer is 621.",
+  "prod.m14": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m14.why": "89 is close to 90, and 3 × 90 = 270. The exact answer is 267.",
+  "prod.m15": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m15.why": "84 is close to 80, and 3 × 80 = 240. The exact answer is 252.",
+  "prod.m16": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m16.why": "84 is close to 80, and 5 × 80 = 400. The exact answer is 420.",
+  "prod.m17": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m17.why": "58 is close to 60, and 7 × 60 = 420. The exact answer is 406.",
+  "prod.m18": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m18.why": "32 is close to 30, and 4 × 30 = 120. The exact answer is 128.",
+  "prod.m19": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m19.why": "74 is close to 70, and 9 × 70 = 630. The exact answer is 666.",
+  "prod.m20": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m20.why": "67 is close to 70, and 9 × 70 = 630. The exact answer is 603.",
+  "prod.m21": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m21.why": "64 is close to 60, and 8 × 60 = 480. The exact answer is 512.",
+  "prod.m22": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m22.why": "86 is close to 90, and 9 × 90 = 810. The exact answer is 774.",
+  "prod.m23": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m23.why": "29 is close to 30, and 3 × 30 = 90. The exact answer is 87.",
+  "prod.m24": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m24.why": "33 is close to 30, and 7 × 30 = 210. The exact answer is 231.",
+  "prod.m25": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m25.why": "54 is close to 50, and 3 × 50 = 150. The exact answer is 162.",
+  "prod.m26": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m26.why": "58 is close to 60, and 3 × 60 = 180. The exact answer is 174.",
+  "prod.m27": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m27.why": "74 is close to 70, and 6 × 70 = 420. The exact answer is 444.",
+  "prod.m28": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m28.why": "84 is close to 80, and 9 × 80 = 720. The exact answer is 756.",
+  "prod.m29": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m29.why": "46 is close to 50, and 5 × 50 = 250. The exact answer is 230.",
+  "prod.m30": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m30.why": "24 is close to 20, and 5 × 20 = 100. The exact answer is 120.",
+  "prod.m31": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m31.why": "57 is close to 60, and 4 × 60 = 240. The exact answer is 228.",
+  "prod.m32": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m32.why": "19 is close to 20, and 6 × 20 = 120. The exact answer is 114.",
+  "prod.m33": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m33.why": "23 is close to 20, and 4 × 20 = 80. The exact answer is 92.",
+  "prod.m34": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m34.why": "57 is close to 60, and 5 × 60 = 300. The exact answer is 285.",
+  "prod.m35": "Which number is nearest to the exact answer? Tap one. Then tap the check mark.",
+  "prod.m35.why": "27 is close to 30, and 6 × 30 = 180. The exact answer is 162.",
+  "div.d0": "You want to divide by 6 in your head. Which number close to 491 makes it easy? Tap one. Then tap the check mark.",
+  "div.d0.why": "6 goes into 480 exactly 80 times, and 480 is close to 491.",
+  "div.d1": "You want to divide by 9 in your head. Which number close to 646 makes it easy? Tap one. Then tap the check mark.",
+  "div.d1.why": "9 goes into 630 exactly 70 times, and 630 is close to 646.",
+  "div.d2": "You want to divide by 6 in your head. Which number close to 245 makes it easy? Tap one. Then tap the check mark.",
+  "div.d2.why": "6 goes into 240 exactly 40 times, and 240 is close to 245.",
+  "div.d3": "You want to divide by 9 in your head. Which number close to 202 makes it easy? Tap one. Then tap the check mark.",
+  "div.d3.why": "9 goes into 180 exactly 20 times, and 180 is close to 202.",
+  "div.d4": "You want to divide by 7 in your head. Which number close to 188 makes it easy? Tap one. Then tap the check mark.",
+  "div.d4.why": "7 goes into 210 exactly 30 times, and 210 is close to 188.",
+  "div.d5": "You want to divide by 7 in your head. Which number close to 199 makes it easy? Tap one. Then tap the check mark.",
+  "div.d5.why": "7 goes into 210 exactly 30 times, and 210 is close to 199.",
+  "div.d6": "You want to divide by 8 in your head. Which number close to 503 makes it easy? Tap one. Then tap the check mark.",
+  "div.d6.why": "8 goes into 480 exactly 60 times, and 480 is close to 503.",
+  "div.d7": "You want to divide by 9 in your head. Which number close to 478 makes it easy? Tap one. Then tap the check mark.",
+  "div.d7.why": "9 goes into 450 exactly 50 times, and 450 is close to 478.",
+  "div.d8": "You want to divide by 9 in your head. Which number close to 643 makes it easy? Tap one. Then tap the check mark.",
+  "div.d8.why": "9 goes into 630 exactly 70 times, and 630 is close to 643.",
+  "div.d9": "You want to divide by 9 in your head. Which number close to 654 makes it easy? Tap one. Then tap the check mark.",
+  "div.d9.why": "9 goes into 630 exactly 70 times, and 630 is close to 654.",
+  "div.d10": "You want to divide by 8 in your head. Which number close to 666 makes it easy? Tap one. Then tap the check mark.",
+  "div.d10.why": "8 goes into 640 exactly 80 times, and 640 is close to 666.",
+  "div.d11": "You want to divide by 9 in your head. Which number close to 431 makes it easy? Tap one. Then tap the check mark.",
+  "div.d11.why": "9 goes into 450 exactly 50 times, and 450 is close to 431.",
+  "div.d12": "You want to divide by 9 in your head. Which number close to 575 makes it easy? Tap one. Then tap the check mark.",
+  "div.d12.why": "9 goes into 540 exactly 60 times, and 540 is close to 575.",
+  "div.d13": "You want to divide by 7 in your head. Which number close to 648 makes it easy? Tap one. Then tap the check mark.",
+  "div.d13.why": "7 goes into 630 exactly 90 times, and 630 is close to 648.",
+  "div.d14": "You want to divide by 7 in your head. Which number close to 198 makes it easy? Tap one. Then tap the check mark.",
+  "div.d14.why": "7 goes into 210 exactly 30 times, and 210 is close to 198.",
+  "div.d15": "You want to divide by 8 in your head. Which number close to 333 makes it easy? Tap one. Then tap the check mark.",
+  "div.d15.why": "8 goes into 320 exactly 40 times, and 320 is close to 333.",
+  "div.d16": "You want to divide by 9 in your head. Which number close to 461 makes it easy? Tap one. Then tap the check mark.",
+  "div.d16.why": "9 goes into 450 exactly 50 times, and 450 is close to 461.",
+  "div.d17": "You want to divide by 8 in your head. Which number close to 291 makes it easy? Tap one. Then tap the check mark.",
+  "div.d17.why": "8 goes into 320 exactly 40 times, and 320 is close to 291.",
+  "div.d18": "You want to divide by 7 in your head. Which number close to 512 makes it easy? Tap one. Then tap the check mark.",
+  "div.d18.why": "7 goes into 490 exactly 70 times, and 490 is close to 512.",
+  "div.d19": "You want to divide by 7 in your head. Which number close to 611 makes it easy? Tap one. Then tap the check mark.",
+  "div.d19.why": "7 goes into 630 exactly 90 times, and 630 is close to 611.",
+  "div.d20": "You want to divide by 7 in your head. Which number close to 184 makes it easy? Tap one. Then tap the check mark.",
+  "div.d20.why": "7 goes into 210 exactly 30 times, and 210 is close to 184.",
+  "div.d21": "You want to divide by 8 in your head. Which number close to 332 makes it easy? Tap one. Then tap the check mark.",
+  "div.d21.why": "8 goes into 320 exactly 40 times, and 320 is close to 332.",
+  "div.d22": "You want to divide by 7 in your head. Which number close to 151 makes it easy? Tap one. Then tap the check mark.",
+  "div.d22.why": "7 goes into 140 exactly 20 times, and 140 is close to 151.",
+  "div.d23": "You want to divide by 6 in your head. Which number close to 431 makes it easy? Tap one. Then tap the check mark.",
+  "div.d23.why": "6 goes into 420 exactly 70 times, and 420 is close to 431.",
+  "div.d24": "You want to divide by 9 in your head. Which number close to 572 makes it easy? Tap one. Then tap the check mark.",
+  "div.d24.why": "9 goes into 540 exactly 60 times, and 540 is close to 572.",
+  "div.d25": "You want to divide by 7 in your head. Which number close to 639 makes it easy? Tap one. Then tap the check mark.",
+  "div.d25.why": "7 goes into 630 exactly 90 times, and 630 is close to 639.",
+  "div.d26": "You want to divide by 6 in your head. Which number close to 463 makes it easy? Tap one. Then tap the check mark.",
+  "div.d26.why": "6 goes into 480 exactly 80 times, and 480 is close to 463.",
+  "div.d27": "You want to divide by 9 in your head. Which number close to 471 makes it easy? Tap one. Then tap the check mark.",
+  "div.d27.why": "9 goes into 450 exactly 50 times, and 450 is close to 471.",
+  "div.d28": "You want to divide by 9 in your head. Which number close to 235 makes it easy? Tap one. Then tap the check mark.",
+  "div.d28.why": "9 goes into 270 exactly 30 times, and 270 is close to 235.",
+  "div.d29": "You want to divide by 6 in your head. Which number close to 401 makes it easy? Tap one. Then tap the check mark.",
+  "div.d29.why": "6 goes into 420 exactly 70 times, and 420 is close to 401.",
+  "div.d30": "You want to divide by 7 in your head. Which number close to 264 makes it easy? Tap one. Then tap the check mark.",
+  "div.d30.why": "7 goes into 280 exactly 40 times, and 280 is close to 264.",
+  "div.d31": "You want to divide by 7 in your head. Which number close to 373 makes it easy? Tap one. Then tap the check mark.",
+  "div.d31.why": "7 goes into 350 exactly 50 times, and 350 is close to 373.",
+  "div.d32": "You want to divide by 6 in your head. Which number close to 133 makes it easy? Tap one. Then tap the check mark.",
+  "div.d32.why": "6 goes into 120 exactly 20 times, and 120 is close to 133.",
+  "div.d33": "You want to divide by 7 in your head. Which number close to 233 makes it easy? Tap one. Then tap the check mark.",
+  "div.d33.why": "7 goes into 210 exactly 30 times, and 210 is close to 233."
+ }
+}

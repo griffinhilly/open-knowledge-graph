@@ -1,0 +1,199 @@
+{
+ "title": "Absorbency: what soaks up water",
+ "intro": "Your child is learning which things soak up water and where that water goes. It is held in tiny gaps, and it is still there.",
+ "errors": {
+  "other-guess": {
+   "means": "This may be a guess, or a word that is new to your child.",
+   "next": "Ask, \"Which words in the story helped you?\""
+  },
+  "soft-means-soaks": {
+   "means": "Your child may think that whatever is soft or like cloth soaks up water, since many absorbent things are soft.",
+   "next": "Ask, \"Is there a gap the water could go into, or a coat over it?\""
+  },
+  "hard-means-dry": {
+   "means": "Hard things may look closed to your child.",
+   "next": "Ask, \"What does a chalk stick look like after rain?\""
+  },
+  "water-is-gone": {
+   "means": "Your child may think the water is gone because it cannot be seen any more.",
+   "next": "Weigh a sponge dry and wet."
+  },
+  "thick-is-best": {
+   "means": "Your child may be going by how thick or big a thing is, since thick towels are good ones.",
+   "next": "Ask, \"And a thick plastic board?\""
+  },
+  "unfair-test": {
+   "means": "Your child may be looking only at the winner of a test in which two things changed.",
+   "next": "Ask, \"What was not the same for both?\""
+  },
+  "mixes-the-words": {
+   "means": "Soaking in, going through and running off are close words, and your child may be mixing them up.",
+   "next": "Ask, \"Does it go in, does it go through, or does it run off?\""
+  }
+ },
+ "tasks": {
+  "soak-or-stay": {
+   "title": "Soak in or stay on top",
+   "about": "This checks whether your child can predict whether a drop soaks in or stays on top."
+  },
+  "where-does-the-water-go": {
+   "title": "Where does the water go?",
+   "about": "This checks whether your child can say where the water is and read a soaking test."
+  },
+  "count-the-drops": {
+   "title": "Count the drops",
+   "materials": "You need {things}. Also a spoon or a drinking straw for dripping, a plastic cup of cool water, a plate or tray, paper and a pencil.",
+   "setup": "Cut or fold each one to the same size, about as big as a playing card. Lay them on the plate, not touching.",
+   "say": "Ask first, \"Which will hold the most drops before water runs out at the edge? Put them in order.\" Drip one drop at a time in the middle, count, and write each number down. Do it again with a dry piece. Usual result: {r}. Ask, \"Was the one that soaked fastest also the one that held most? What did we keep the same?\"",
+   "watch": [
+    {
+     "see": "Counts drops the same way for each.",
+     "means": "Your child has the idea of a fair test.",
+     "next": "Ask, \"How could two people get different numbers with the same cloth?\""
+    },
+    {
+     "see": "Says the thickest must win.",
+     "means": "That is often true for one kind of paper, though not for all stuff.",
+     "next": "Test a thick piece of plastic beside it."
+    },
+    {
+     "see": "Sees the drop sit on top of a cloth.",
+     "means": "New or treated cloth can have a coat.",
+     "next": "Rub the drop in with a finger, or wash the cloth and try another day."
+    },
+    {
+     "see": "Gets two counts of one thing that differ a lot.",
+     "means": "Drops are not all the same size.",
+     "next": "Do it three times and take the middle number."
+    }
+   ],
+   "safety": "Stay beside your child at the water, and empty every tub, bowl and cup at once after. Never leave the water standing alone: a small child can drown even in a little water. Wipe the wet floor. Use plastic cups, not glass. Use scissors with round tips: sit down, carry them with the blades closed in the palm, and have a grown-up in the room."
+  },
+  "water-that-climbs": {
+   "title": "Water that climbs",
+   "materials": "You need {strip}, cut two fingers wide and as long as a hand, a plastic cup with a little cool water and a drop of food coloring, a pencil to hang it on and a clock.",
+   "setup": "Make a pencil mark one inch above the lower end. Hang the strip over the pencil so that only the tip is in the water.",
+   "say": "Ask first, \"Will the color stop at the water, or go on? How high in five minutes?\" Mark the bet, then the height after 1, 2 and 5 minutes. Usual result: it climbs quickly at first, then more and more slowly. Ask, \"What pulls it up?\" Water clings to the fibers and creeps from gap to gap. Then ask, \"Where in the house or garden does water climb like this?\" A towel that hangs into the tub is one, and so is a plant that stands in a saucer.",
+   "watch": [
+    {
+     "see": "Says it creeps between the threads.",
+     "means": "Your child has the idea of gaps.",
+     "next": "Try a strip of wax paper and ask, \"What will it do?\""
+    },
+    {
+     "see": "Says the paper sucks like a mouth.",
+     "means": "That is a good picture, though nothing moves in the paper.",
+     "next": "Look at a torn edge of the paper and ask, \"What do you see?\""
+    },
+    {
+     "see": "Sees it stop low.",
+     "means": "Some papers have a coat or are pressed very tight.",
+     "next": "Try a paper towel beside it."
+    },
+    {
+     "see": "Sees the color stay behind the water.",
+     "means": "That happens, since color can stick to paper.",
+     "next": "Ask, \"How can you still see how far the water got?\" Feel it."
+    }
+   ],
+   "safety": "Stay beside your child at the water, and empty every tub, bowl and cup at once after. Never leave the water standing alone: a small child can drown even in a little water. Wipe the wet floor. Use a plastic cup, not glass. Food coloring stains, so wear old clothes and put newspaper under the cup. Use scissors with round tips: sit down, carry them with the blades closed in the palm, and have a grown-up in the room."
+  },
+  "weigh-the-sponge": {
+   "title": "Weigh the wet sponge",
+   "materials": "You need {thing}, dry, a kitchen scale that shows grams, a small plastic cup of cool water and a bowl.",
+   "setup": "Weigh the cup with the water, then {thing} alone. Write both numbers down.",
+   "say": "Your child dips {thing} in the cup, lets it drink and holds it over the cup until it no longer drips. Ask first, \"What will the scale show for it now? And for the cup?\" Weigh both. Usual result: what the cup has lost, the wet thing has gained, give or take a few grams. Wring it out into the bowl and weigh again. Ask, \"Is it as light as at the start? Where is the rest? When will it be?\"",
+   "watch": [
+    {
+     "see": "Says cup and sponge together weigh the same as before.",
+     "means": "Your child knows that water does not vanish.",
+     "next": "Ask, \"What will both weigh tomorrow, if we leave them out?\""
+    },
+    {
+     "see": "Is surprised that it is still heavier after wringing.",
+     "means": "Some water stays in the smallest gaps.",
+     "next": "Ask, \"How could we get the last bit out?\""
+    },
+    {
+     "see": "Finds that the numbers do not match.",
+     "means": "Drops got lost, or the scale jumps by a few grams.",
+     "next": "Ask, \"Where could the missing water be?\" Look at the table."
+    },
+    {
+     "see": "Says the water turned into sponge.",
+     "means": "The water cannot be seen any more.",
+     "next": "Wring it out again over a dark plate."
+    }
+   ],
+   "safety": "Stay beside your child at the water, and empty every tub, bowl and cup at once after. Never leave the water standing alone: a small child can drown even in a little water. Wipe the wet floor. Use plastic, not glass. Keep the kitchen scale dry: lay a plastic lid on it."
+  }
+ },
+ "lines": {
+  "drop": "One drop of water falls on it. A minute later, what do you see? Tap one. Then tap the check mark.",
+  "drop.s": "The drop is pulled into tiny gaps between fibers or grains.",
+  "drop.k": "There is no open gap for the water to go into.",
+  "drop.r1": "Chalk is hard and still full of tiny holes.",
+  "drop.r2": "Cardboard is pressed fibers with gaps between them.",
+  "drop.r3": "Baked clay without glaze is hard, and full of tiny holes.",
+  "drop.r4": "The water goes into the gaps between the grains.",
+  "drop.r5": "The water runs into the gaps between the grains. Then the sugar begins to dissolve.",
+  "drop.r6": "The cloth has a coat that water runs off.",
+  "drop.r7": "The paper is covered with wax, so water cannot reach its fibers.",
+  "drop.r8": "Rubber is soft, but it has no open gaps.",
+  "drop.r9": "It is thick, and there is no gap to go into.",
+  "drop.r10": "The glaze is a layer like glass. It closes the holes in the clay.",
+  "drop.r11": "An apple has a thin coat of wax.",
+  "drop.r12": "Rubber is soft, but it has no open gaps.",
+  "drop.r13": "The cloth has a coat that water runs off.",
+  "drop.r14": "The tiny parts of the feather lie so close that a drop stays out.",
+  "drop.r15": "It is soft, but it has no open gaps.",
+  "soak.weigh": "How much does the wet sponge weigh? Tap one. Then tap the check mark.",
+  "soak.weigh.why": "The water is inside the sponge, and it still weighs 50 grams.",
+  "soak.squeeze": "What runs out? Tap one. Then tap the check mark.",
+  "soak.squeeze.why": "The cloth only held the water in its gaps.",
+  "soak.line": "Where is the water now? Tap one. Then tap the check mark.",
+  "soak.line.why": "It went into the air as a gas that nobody can see.",
+  "soak.climb": "Why? Tap one. Then tap the check mark.",
+  "soak.climb.why": "Water clings to the fibers and creeps from gap to gap, even upward.",
+  "soak.unfair": "What is wrong with the test? Tap one. Then tap the check mark.",
+  "soak.unfair.why": "For a fair test both get equally many drops.",
+  "soak.unfair2": "What should he change? Tap one. Then tap the check mark.",
+  "soak.unfair2.why": "A bigger sheet has more gaps, so size decided and not the brand.",
+  "soak.fast": "Which one holds more? Tap one. Then tap the check mark.",
+  "soak.fast.why": "Fast and much are two things: A is quicker, B holds more.",
+  "soak.thick": "Which one helps you? Tap one. Then tap the check mark.",
+  "soak.thick.why": "What counts is gaps for the water, not how thick it is.",
+  "soak.coat": "What do you see? Tap one. Then tap the check mark.",
+  "soak.coat.why": "The wax lies over the fibers and shuts the gaps.",
+  "soak.shirt": "Which one will be heavier with sweat? Tap one. Then tap the check mark.",
+  "soak.shirt.why": "Cotton takes in far more water than polyester does.",
+  "soak.coat2": "What happens? Tap one. Then tap the check mark.",
+  "soak.coat2.why": "Cotton soaks up rain. Thick cotton only takes longer and holds more.",
+  "soak.pot": "What does that show? Tap one. Then tap the check mark.",
+  "soak.pot.why": "The clay has tiny holes, so water goes in and some of it goes through.",
+  "soak.full": "What now? Tap one. Then tap the check mark.",
+  "soak.full.why": "Its gaps are full. Wringing makes room again.",
+  "soak.choose": "What should the bag be made of? Tap one. Then tap the check mark.",
+  "soak.choose.why": "Here nothing should soak in or go through.",
+  "soak.diaper": "What are the two layers for? Tap one. Then tap the check mark.",
+  "soak.diaper.why": "The middle soaks up. The outer layer lets nothing through.",
+  "soak.brick": "What is true of this brick? Tap one. Then tap the check mark.",
+  "soak.brick.why": "Hard things can have open gaps too.",
+  "soak.board": "What happens? Tap one. Then tap the check mark.",
+  "soak.board.why": "Paint closes the gaps in the wood.",
+  "soak.tent": "Which words fit the cloth? Tap one. Then tap the check mark.",
+  "soak.tent.why": "No water goes in, and no water gets through.",
+  "soak.mop": "What is in the bucket? Tap one. Then tap the check mark.",
+  "soak.mop.why": "The mop only held the water. A little of it stays in the mop.",
+  "soak.same": "What must be the same for both? Tap one. Then tap the check mark.",
+  "soak.same.why": "When only the paper differs, the paper decides.",
+  "soak.bath": "What are the 50 grams? Tap one. Then tap the check mark.",
+  "soak.bath.why": "The water is in the towel now, and it still weighs something.",
+  "soak.two": "How many drops can they hold? Tap one. Then tap the check mark.",
+  "soak.two.why": "More gaps of the same kind hold more water.",
+  "soak.pot2": "How did the water get up there? Tap one. Then tap the check mark.",
+  "soak.pot2.why": "Water creeps from gap to gap, also upward.",
+  "soak.plate": "Which one works? Tap one. Then tap the check mark.",
+  "soak.plate.why": "Soft is not enough. There must be gaps for the water."
+ }
+}

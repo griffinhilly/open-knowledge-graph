@@ -28,15 +28,27 @@ status: validated
 # Cells, Tissues, Organs, and Organ Systems
 
 ## Core Idea
-Living things are organized in levels of increasing complexity: cells group into tissues, tissues form organs, organs work together in organ systems, and organ systems make up the organism. A tissue is a group of similar cells doing the same job (like muscle tissue). An organ is a structure made of different tissues working together for a specific function (like the heart, which has muscle tissue, nerve tissue, and blood tissue). An organ system is a group of organs that cooperate to carry out a major body function (like the circulatory system). This hierarchy explains how trillions of tiny cells can produce a functioning human body.
+Living things are organized in levels of increasing complexity: cells group into tissues, tissues form organs, organs work together in organ systems, and organ systems make up the organism. A tissue is a group of similar cells doing the same job (like muscle tissue). An organ is a structure made of different tissues working together for a specific function (like the heart, which has muscle tissue, nerve tissue and connective tissue, the tough stuff that holds it together). An organ system is a group of organs that cooperate to carry out a major body function (like the circulatory system). This hierarchy explains how trillions of tiny cells can produce a functioning human body.
 
 ## How It's Best Learned
-Use a zoom-in sequence: start with the whole organism, zoom to an organ system (e.g., digestive system), then to a single organ (stomach), then to its tissues (muscle tissue in the stomach wall), and finally to individual cells. This "Russian nesting doll" approach makes the hierarchy concrete. Have students create their own zoom diagrams or physical models. Emphasize that each level depends on the one below it — organs cannot function without healthy tissues, and tissues cannot function without healthy cells.
+1. Pick one organ, such as the stomach, and zoom out. Which team does it belong to? Then think of the whole body.
+2. Zoom in. Which tissues is it made of? Think of muscle, lining and nerves. What is each tissue made of? Cells of a like kind.
+3. Write a ladder on slips: cell, tissue, organ, organ system, living thing. Mix them and put them back.
+4. At each rung ask, "What can this do that the one below cannot do alone?" One heart cell twitches, and the heart pumps.
+5. Do it with a plant: leaf cell, green layer, leaf, all stems and leaves, tree.
+6. Take one tissue away in your mind. What goes wrong in the organ?
+
+Small slips of paper are a choking risk for a child under 3 or one who mouths things.
+
+If you are stuck, ask, "Is it one, many of a kind, a part with several tissues, or a team of parts?"
 
 ## Common Misconceptions
-- Confusing tissues with organs — a tissue is one type of cell doing one job; an organ contains multiple tissue types.
-- Thinking organs work alone — every organ is part of a system, and systems depend on each other.
-- Believing the hierarchy stops at organs — the organ system level is important for understanding how the body coordinates complex functions.
+- You may think a tissue is a small organ. A tissue is many cells of a like kind with one job. An organ has several tissues.
+- You may think an organ works alone. It belongs to a team, and the teams need each other.
+- You may think skin or a bone is no organ. Each has several tissues, so it is one.
+- You may think only animals have organs. A leaf, a stem and a root are organs of a plant.
+- You may think every living thing has all the levels. An amoeba is one cell. A sponge has different cells, but no organs.
+- You may think blood cannot be a tissue because it flows. Blood has several kinds of cells in a liquid. Scientists count it as a tissue because they do one big job together: carrying and guarding.
 
 ## Questions
 
@@ -47,10 +59,10 @@ Use a zoom-in sequence: start with the whole organism, zoom to an organ system (
   answer: 1
   explanation: "The levels of organization go from smallest to largest: cells are the basic units; similar cells group into tissues; different tissues form organs; and organs that work together make up organ systems. This hierarchy builds complexity step by step."
 
-- question: "A tissue is made of many different types of cells working together."
+- question: "An organ is made of only one kind of tissue."
   type: true-false
   answer: false
-  explanation: "A tissue is made of similar cells that perform the same function — for example, muscle tissue is made of muscle cells. It is an organ that is made of different types of tissues working together. The heart, for instance, contains muscle tissue, nerve tissue, and connective tissue."
+  explanation: "An organ is made of different tissues that work together. The heart, for instance, has muscle tissue, nerve tissue and connective tissue. One sheet of muscle alone is a tissue, not an organ."
 
 - question: "Give an example of how cells, tissues, organs, and organ systems are connected in the human body."
   type: short-answer
@@ -60,10 +72,20 @@ Use a zoom-in sequence: start with the whole organism, zoom to an organ system (
 
 ## Explainer
 
-Your body contains roughly 37 trillion cells, yet you function as a single, coordinated organism. How do trillions of tiny units produce something as complex as a person who can run, think, and digest food? The answer lies in levels of organization — a hierarchy that builds complexity step by step.
+Your body has tens of trillions of cells. How do so many tiny parts become one person? They are organized in levels.
 
-The first level above the cell is the tissue. A tissue is a group of cells that are the same type and work together to perform one function. Muscle tissue, for example, is made of muscle cells that contract and relax to produce movement. Nerve tissue is made of nerve cells that carry electrical signals. Epithelial tissue — the cells that line your skin, mouth, and intestines — forms protective barriers. Each tissue type does one main job, and it does it because all its cells are specialized for that task.
+A cell is the smallest living part.
 
-The next level is the organ. An organ is a structure made of two or more types of tissue that work together to perform a more complex function. Your stomach, for example, is an organ: it has muscle tissue to churn food, epithelial tissue to line and protect its interior, nerve tissue to coordinate its movements, and connective tissue to hold everything together. No single tissue type could digest food on its own — the organ brings multiple tissue types together into one functional unit.
+A tissue is many cells of a like kind that do one job. There are four main kinds. Muscle tissue pulls. Nerve tissue carries signals. Covering tissue lines and protects. Connective tissue holds together, carries and stores. Bone, fat and even blood belong to this last kind.
 
-Organs do not work in isolation either. They form organ systems — groups of organs that cooperate to carry out a major body function. The stomach works with the esophagus, small intestine, large intestine, liver, and pancreas to form the digestive system. The heart works with arteries, veins, and capillaries to form the circulatory system. Each system handles one big job, and together all the organ systems keep the organism alive. The beautiful thing about this hierarchy is that it starts with something incredibly small — a single cell — and builds, layer by layer, into something as complex as you.
+An organ is several tissues in one part. The stomach has muscle that churns, a lining that makes acid and slime, nerves, and tough tissue that holds it together. Skin and a leg bone are organs too.
+
+An organ system is made of organs that share a big job. Mouth, stomach, gut and liver are the digestive system. Here are seven of them: digestive, respiratory (breathing), circulatory (blood), skeletal (bones), muscular (muscles), nervous (brain and nerves) and urinary (kidneys and pee).
+
+On each level something new comes in. One heart cell twitches. A whole heart pumps.
+
+The levels lean on each other. Smoke harms the cells that line the windpipe, and then the windpipe works less well.
+
+Plants have levels too: leaf cell, green layer, leaf, all stems and leaves, the whole tree.
+
+Not every living thing has them all. An amoeba is a single cell, and a sponge has no organs.

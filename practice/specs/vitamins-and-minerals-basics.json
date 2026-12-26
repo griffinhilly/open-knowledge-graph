@@ -1,0 +1,820 @@
+{
+ "topic": "vitamins-and-minerals-basics",
+ "understand": {
+  "small": "the body needs vitamins and minerals only in small amounts, but it cannot do without them",
+  "jobs": "each has jobs of its own; one cannot stand in for another",
+  "food": "no one food has them all; different foods together give enough for most people",
+  "more": "more is not better: some are stored, and too much does harm",
+  "pills": "pills are medicine: a grown-up gives them, and a doctor says who needs them"
+ },
+ "can": {
+  "jobs": {
+   "claim": "recognize",
+   "does": "links a clue to the vitamin or mineral"
+  },
+  "food": {
+   "claim": "recognize",
+   "does": "names what a food is well known for"
+  },
+  "sense": {
+   "claim": "explain",
+   "does": "explains small amounts, variety and why more is not better"
+  },
+  "explain": {
+   "claim": "explain",
+   "does": "explains why each one is needed by taking it away"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "plans different foods for one day"
+  },
+  "safe": {
+   "claim": "produce",
+   "does": "says what to do with pills and why"
+  }
+ },
+ "errors": {
+  "one-fits-all": {
+   "looks": "thinks they can stand in for each other",
+   "suggests": "they are all called vitamins",
+   "next": "ask: can a drummer play the flute part?"
+  },
+  "more-is-better": {
+   "looks": "thinks a double amount helps twice",
+   "suggests": "true for many things",
+   "next": "ask: is a plant twice as well with ten times the water?"
+  },
+  "pills-like-food": {
+   "looks": "thinks pills are food or candy",
+   "suggests": "some look and taste like candy",
+   "next": "say: they are medicine, and only a grown-up gives them"
+  },
+  "needs-a-lot": {
+   "looks": "thinks important means that one needs a lot",
+   "suggests": "bones and blood seem big",
+   "next": "say: iron for one day is less than a grain of rice weighs"
+  },
+  "wrong-food": {
+   "looks": "links it to another food",
+   "suggests": "many foods hold several",
+   "next": "ask: which one is it best known for? say the reason"
+  },
+  "one-superfood": {
+   "looks": "thinks one food has all of them",
+   "suggests": "some foods are praised like that",
+   "next": "ask: what does an orange not have? (hardly any iron)"
+  },
+  "mixes-up-near-ones": {
+   "looks": "chooses one that is close to the right one",
+   "suggests": "may mix up two that are alike",
+   "next": "put both side by side and ask: what does only this one do?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses one that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "read the reason together and find it in the lesson"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be a guess, or the groups are new",
+   "next": "read the reason together, then ask for one more thing that belongs there"
+  }
+ },
+ "lines": {
+  "vit": "which vitamin or mineral is this?",
+  "vit.why": "each vitamin and mineral has jobs of its own",
+  "vitfood": "many foods hold several. which one of these four is it well known for?",
+  "vitfood.c": "fresh fruit such as citrus and berries, and peppers and cabbage, are rich in vitamin C",
+  "vitfood.ca": "milk foods, small fish eaten with their bones, and foods with calcium added give much calcium",
+  "vitfood.fe": "beans, lentils, red meat and shellfish give much iron",
+  "vitfood.a": "dark orange vegetables hold a coloring that the body turns into vitamin A",
+  "vsense.same": "what is wrong?",
+  "vsense.same.why": "each has jobs of its own; oranges hold hardly any iron",
+  "vsense.small": "what does this show?",
+  "vsense.small.why": "small amounts are enough, and large ones of iron are poison",
+  "vsense.gummy": "what do you do?",
+  "vsense.gummy.why": "they are medicine; a grown-up gives them, and they belong up high and out of sight",
+  "vsense.store": "which can pile up if somebody takes too many pills?",
+  "vsense.store.why": "what is stored can add up to a harmful amount",
+  "vsense.all": "what is a good answer?",
+  "vsense.all.why": "milk has calcium but little iron; lentils have iron but no vitamin B12; together they do more",
+  "vsense.energy": "so what do B vitamins do?",
+  "vsense.energy.why": "energy comes from food; some vitamins help to get it out",
+  "vsense.milk": "where else could calcium come from?",
+  "vsense.milk.why": "kale, tofu set with calcium and canned fish with bones have it too; with an allergy her family and doctor plan it",
+  "vsense.help": "which meal uses that?",
+  "vsense.help.why": "beans bring the iron, peppers the vitamin C",
+  "vsense.who": "what is right?",
+  "vsense.who.why": "who needs a pill, and how much, is for a doctor and a grown-up to say",
+  "vsense.rock": "where do minerals come from in the first place?",
+  "vsense.rock.why": "rock crumbles, water dissolves a little of it, roots take it up",
+  "vsense.swallow": "what must happen?",
+  "vsense.swallow.why": "the number is 1-800-222-1222, day and night; do not wait for signs"
+ },
+ "tasks": [
+  {
+   "id": "who-does-what",
+   "can": "jobs",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "params": {
+    "ask": "vit",
+    "pairs": [
+     {
+      "q": "Helps the eyes to see in dim light",
+      "a": "vitamin A",
+      "near": [
+       "vitamin K",
+       "vitamin C"
+      ]
+     },
+     {
+      "q": "Orange vegetables give the body what it needs to make it",
+      "a": "vitamin A",
+      "near": [
+       "vitamin B12",
+       "iodine"
+      ]
+     },
+     {
+      "q": "Helps cuts to heal and keeps gums healthy",
+      "a": "vitamin C",
+      "near": [
+       "vitamin D",
+       "potassium"
+      ]
+     },
+     {
+      "q": "Citrus fruit, strawberries and peppers have a lot of it",
+      "a": "vitamin C",
+      "near": [
+       "vitamin B12",
+       "vitamin D"
+      ]
+     },
+     {
+      "q": "Helps the body to use calcium",
+      "a": "vitamin D",
+      "near": [
+       "vitamin K",
+       "vitamin C"
+      ]
+     },
+     {
+      "q": "Skin can make it in sunshine",
+      "a": "vitamin D",
+      "near": [
+       "vitamin A",
+       "vitamin C"
+      ]
+     },
+     {
+      "q": "Helps a cut to stop bleeding",
+      "a": "vitamin K",
+      "near": [
+       "vitamin D",
+       "vitamin B12"
+      ]
+     },
+     {
+      "q": "Found in meat, fish, eggs and milk, but hardly in plants",
+      "a": "vitamin B12",
+      "near": [
+       "vitamin C",
+       "vitamin K"
+      ]
+     },
+     {
+      "q": "The hard stuff in bones and teeth is built with it",
+      "a": "calcium",
+      "near": [
+       "iron",
+       "iodine"
+      ]
+     },
+     {
+      "q": "Milk, yogurt and cheese are well known for it",
+      "a": "calcium",
+      "near": [
+       "iron",
+       "vitamin C"
+      ]
+     },
+     {
+      "q": "Red blood cells need it to carry oxygen",
+      "a": "iron",
+      "near": [
+       "calcium",
+       "iodine"
+      ]
+     },
+     {
+      "q": "Beans, lentils and red meat are well known for it",
+      "a": "iron",
+      "near": [
+       "calcium",
+       "vitamin C"
+      ]
+     },
+     {
+      "q": "A gland in the neck needs it to make a hormone",
+      "a": "iodine",
+      "near": [
+       "iron",
+       "calcium"
+      ]
+     },
+     {
+      "q": "It is added to many kinds of table salt",
+      "a": "iodine",
+      "near": [
+       "potassium",
+       "calcium"
+      ]
+     },
+     {
+      "q": "Helps the heart to beat and muscles to work; found in bananas and potatoes",
+      "a": "potassium",
+      "near": [
+       "iodine",
+       "vitamin A"
+      ]
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "best-known-for",
+   "can": "food",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "vitfood",
+    "groups": {
+     "c": "vitamin C",
+     "ca": "calcium",
+     "fe": "iron",
+     "a": "vitamin A"
+    },
+    "items": [
+     {
+      "t": "An orange",
+      "g": "c",
+      "e": {
+       "ca": "wrong-food",
+       "fe": "wrong-food",
+       "a": "wrong-food"
+      }
+     },
+     {
+      "t": "Strawberries",
+      "g": "c",
+      "e": {
+       "ca": "wrong-food",
+       "fe": "wrong-food",
+       "a": "wrong-food"
+      }
+     },
+     {
+      "t": "Black currants",
+      "g": "c",
+      "e": {
+       "ca": "wrong-food",
+       "fe": "wrong-food",
+       "a": "wrong-food"
+      }
+     },
+     {
+      "t": "Kiwi fruit",
+      "g": "c",
+      "e": {
+       "ca": "wrong-food",
+       "fe": "wrong-food",
+       "a": "wrong-food"
+      }
+     },
+     {
+      "t": "Grapefruit",
+      "g": "c",
+      "e": {
+       "ca": "wrong-food",
+       "fe": "wrong-food",
+       "a": "wrong-food"
+      }
+     },
+     {
+      "t": "A squeezed lemon",
+      "g": "c",
+      "e": {
+       "ca": "wrong-food",
+       "fe": "wrong-food",
+       "a": "wrong-food"
+      }
+     },
+     {
+      "t": "Fresh raw cabbage",
+      "g": "c",
+      "e": {
+       "ca": "wrong-food",
+       "fe": "wrong-food",
+       "a": "wrong-food"
+      }
+     },
+     {
+      "t": "A tangerine",
+      "g": "c",
+      "e": {
+       "ca": "wrong-food",
+       "fe": "wrong-food",
+       "a": "wrong-food"
+      }
+     },
+     {
+      "t": "A glass of milk",
+      "g": "ca",
+      "e": {
+       "c": "wrong-food",
+       "fe": "wrong-food",
+       "a": "wrong-food"
+      }
+     },
+     {
+      "t": "Plain yogurt",
+      "g": "ca",
+      "e": {
+       "c": "wrong-food",
+       "fe": "wrong-food",
+       "a": "wrong-food"
+      }
+     },
+     {
+      "t": "A slice of cheese",
+      "g": "ca",
+      "e": {
+       "c": "wrong-food",
+       "fe": "wrong-food",
+       "a": "wrong-food"
+      }
+     },
+     {
+      "t": "Canned sardines with their soft bones",
+      "g": "ca",
+      "e": {
+       "c": "wrong-food",
+       "fe": "wrong-food",
+       "a": "wrong-food"
+      }
+     },
+     {
+      "t": "Soy drink with added calcium",
+      "g": "ca",
+      "e": {
+       "c": "wrong-food",
+       "fe": "wrong-food",
+       "a": "wrong-food"
+      }
+     },
+     {
+      "t": "Tofu set with calcium",
+      "g": "ca",
+      "e": {
+       "c": "wrong-food",
+       "fe": "wrong-food",
+       "a": "wrong-food"
+      }
+     },
+     {
+      "t": "Buttermilk",
+      "g": "ca",
+      "e": {
+       "c": "wrong-food",
+       "fe": "wrong-food",
+       "a": "wrong-food"
+      }
+     },
+     {
+      "t": "Canned salmon with its soft bones",
+      "g": "ca",
+      "e": {
+       "c": "wrong-food",
+       "fe": "wrong-food",
+       "a": "wrong-food"
+      }
+     },
+     {
+      "t": "Lentil soup",
+      "g": "fe",
+      "e": {
+       "c": "wrong-food",
+       "ca": "wrong-food",
+       "a": "wrong-food"
+      }
+     },
+     {
+      "t": "Kidney beans",
+      "g": "fe",
+      "e": {
+       "c": "wrong-food",
+       "ca": "wrong-food",
+       "a": "wrong-food"
+      }
+     },
+     {
+      "t": "Beef stew",
+      "g": "fe",
+      "e": {
+       "c": "wrong-food",
+       "ca": "wrong-food",
+       "a": "wrong-food"
+      }
+     },
+     {
+      "t": "Cooked oysters",
+      "g": "fe",
+      "e": {
+       "c": "wrong-food",
+       "ca": "wrong-food",
+       "a": "wrong-food"
+      }
+     },
+     {
+      "t": "Chickpeas",
+      "g": "fe",
+      "e": {
+       "c": "wrong-food",
+       "ca": "wrong-food",
+       "a": "wrong-food"
+      }
+     },
+     {
+      "t": "Cooked clams",
+      "g": "fe",
+      "e": {
+       "c": "wrong-food",
+       "ca": "wrong-food",
+       "a": "wrong-food"
+      }
+     },
+     {
+      "t": "Black beans",
+      "g": "fe",
+      "e": {
+       "c": "wrong-food",
+       "ca": "wrong-food",
+       "a": "wrong-food"
+      }
+     },
+     {
+      "t": "Ground beef",
+      "g": "fe",
+      "e": {
+       "c": "wrong-food",
+       "ca": "wrong-food",
+       "a": "wrong-food"
+      }
+     },
+     {
+      "t": "Carrots",
+      "g": "a",
+      "e": {
+       "c": "wrong-food",
+       "ca": "wrong-food",
+       "fe": "wrong-food"
+      }
+     },
+     {
+      "t": "A baked sweet potato",
+      "g": "a",
+      "e": {
+       "c": "wrong-food",
+       "ca": "wrong-food",
+       "fe": "wrong-food"
+      }
+     },
+     {
+      "t": "Pumpkin puree",
+      "g": "a",
+      "e": {
+       "c": "wrong-food",
+       "ca": "wrong-food",
+       "fe": "wrong-food"
+      }
+     },
+     {
+      "t": "Butternut squash soup",
+      "g": "a",
+      "e": {
+       "c": "wrong-food",
+       "ca": "wrong-food",
+       "fe": "wrong-food"
+      }
+     },
+     {
+      "t": "Carrot juice",
+      "g": "a",
+      "e": {
+       "c": "wrong-food",
+       "ca": "wrong-food",
+       "fe": "wrong-food"
+      }
+     },
+     {
+      "t": "Pumpkin soup",
+      "g": "a",
+      "e": {
+       "c": "wrong-food",
+       "ca": "wrong-food",
+       "fe": "wrong-food"
+      }
+     },
+     {
+      "t": "Mashed sweet potato",
+      "g": "a",
+      "e": {
+       "c": "wrong-food",
+       "ca": "wrong-food",
+       "fe": "wrong-food"
+      }
+     },
+     {
+      "t": "Cooked carrots with peas",
+      "g": "a",
+      "e": {
+       "c": "wrong-food",
+       "ca": "wrong-food",
+       "fe": "wrong-food"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "vitamin-sense",
+   "can": "sense",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "vsense",
+    "items": [
+     {
+      "id": "same",
+      "show": "Leo eats many oranges. He says: now I need no iron, I have had my vitamins.",
+      "a": "Vitamin C cannot do the job of iron",
+      "no": {
+       "Oranges have no vitamins in them": "one-superfood",
+       "Nothing, one vitamin is enough": "one-fits-all"
+      }
+     },
+     {
+      "id": "small",
+      "show": "A nine-year-old needs about 8 milligrams of iron a day. That is less than a grain of rice weighs.",
+      "a": "A tiny bit can be very important",
+      "no": {
+       "Iron cannot be important": "needs-a-lot",
+       "It would be better to take a spoonful": "more-is-better"
+      }
+     },
+     {
+      "id": "gummy",
+      "show": "You find a bottle of vitamin gummies on the table. They look like candy.",
+      "a": "Leave them and tell a grown-up",
+      "no": {
+       "Take only one or two": "pills-like-food",
+       "Take them all, vitamins are healthy": "more-is-better"
+      }
+     },
+     {
+      "id": "store",
+      "show": "The body stores vitamins A and D. Much of the vitamin C it does not need leaves with urine.",
+      "a": "Vitamins A and D",
+      "no": {
+       "Only vitamin C": "one-fits-all",
+       "None, vitamins are always harmless": "more-is-better"
+      }
+     },
+     {
+      "id": "all",
+      "show": "An ad says: this one fruit has all you need.",
+      "a": "No food has everything",
+      "no": {
+       "True, if you eat enough of it": "one-superfood",
+       "True, all fruit has everything": "one-superfood"
+      }
+     },
+     {
+      "id": "energy",
+      "show": "A pill box says: gives energy. Vitamins hold no energy that the body can burn.",
+      "a": "They help the body use food",
+      "no": {
+       "They replace a whole meal": "pills-like-food",
+       "They work like sugar": "one-fits-all"
+      }
+     },
+     {
+      "id": "milk",
+      "show": "Nora cannot drink milk.",
+      "a": "Soy drink with added calcium",
+      "no": {
+       "From nowhere, only milk has it": "one-superfood",
+       "From a glass of plain apple juice": "wrong-food"
+      }
+     },
+     {
+      "id": "help",
+      "show": "Vitamin C helps the body to take in iron from plants.",
+      "a": "Beans with peppers",
+      "no": {
+       "Beans with plain noodles": "one-fits-all",
+       "Bread with butter": "wrong-food"
+      }
+     },
+     {
+      "id": "who",
+      "show": "A doctor tells Ben's family that Ben should take vitamin D for the winter. His friend wants some too.",
+      "a": "It was meant for Ben only",
+      "no": {
+       "Share, more people get strong": "pills-like-food",
+       "Take double, then it works for two": "more-is-better"
+      }
+     },
+     {
+      "id": "rock",
+      "show": "Plants take calcium and iron from the soil. Animals eat plants.",
+      "a": "From rock and soil",
+      "no": {
+       "From sunlight alone": "one-fits-all",
+       "From a pill factory": "pills-like-food"
+      }
+     },
+     {
+      "id": "swallow",
+      "show": "Your little cousin has eaten some of grandma's iron pills and feels fine.",
+      "a": "A grown-up calls Poison Help at once",
+      "no": {
+       "Wait until it hurts": "pills-like-food",
+       "Give a lot of milk and wait": "pills-like-food"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "radio-play",
+   "can": "explain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "calcium",
+      "b": "vitamin D",
+      "pt": "calcium is the building stuff, vitamin D helps the body take it in; without either one bones cannot grow well"
+     },
+     {
+      "a": "iron",
+      "b": "vitamin C",
+      "pt": "iron helps blood to carry oxygen; vitamin C helps the body to take in iron from plants, and heals cuts"
+     },
+     {
+      "a": "vitamin A",
+      "b": "vitamin K",
+      "pt": "A helps the eyes in dim light; K helps blood to stop flowing from a cut; neither can do the other's job"
+     }
+    ]
+   },
+   "materials": "nothing",
+   "setup": "one of you is {a}, the other is {b} | you meet in the blood and argue who is needed more",
+   "ask": "each says three sentences: what I do, where I come from, what goes wrong without me | facts to use: {pt} | then a third voice, the body, answers: why do I need both? | change parts and play it again | ask: which of you two is needed in the bigger amount? does that make it more important?",
+   "watch": [
+    {
+     "see": "finds that both are needed",
+     "means": "the point of the game",
+     "next": "ask: is there a pair that works together?"
+    },
+    {
+     "see": "makes up a job",
+     "means": "may mix up two of them",
+     "next": "look it up together in the lesson"
+    }
+   ],
+   "safety": "no talk of who in the family lacks what; worries belong to a doctor"
+  },
+  {
+   "id": "menu-for-a-guest",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "a guest who eats no meat",
+      "need": "iron and calcium",
+      "i": "lentils or beans with peppers; yogurt, or tofu set with calcium"
+     },
+     {
+      "g": "a guest who drinks no milk",
+      "need": "calcium and vitamin C",
+      "i": "soy drink with added calcium, canned fish with bones, kale; berries, orange or cabbage"
+     },
+     {
+      "g": "a guest who loves orange things",
+      "need": "vitamin A and iron",
+      "i": "carrot or pumpkin soup, sweet potato; beans or beef with it"
+     }
+    ]
+   },
+   "materials": "paper and pencils",
+   "setup": "say: tomorrow comes {g} | the menu should have foods known for {need}",
+   "ask": "your child draws breakfast, lunch and supper with foods that your family can get and likes | write at each food what it brings | ideas: {i} | ask: is there one food that would do it all? | ask: what would you change if two of these foods were not in the shop? | frozen and canned foods count too",
+   "watch": [
+    {
+     "see": "repeats one food all day",
+     "means": "may think one good food is enough",
+     "next": "ask: what is still missing?"
+    },
+    {
+     "see": "swaps foods when one is not there",
+     "means": "knows that there are many ways",
+     "next": "ask: which foods do people in other countries use for this?"
+    }
+   ],
+   "safety": "ask about food allergies before a real meal | no food is good or bad; no remarks about bodies or weight | cooking is a grown-up's job"
+  },
+  {
+   "id": "where-does-the-bottle-stand",
+   "can": "safe",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "A bottle of vitamin gummies stands open on the breakfast table. You are alone in the kitchen.",
+      "a": "do not touch or taste; call a grown-up, who puts it up high and out of sight"
+     },
+     {
+      "c": "Your little brother chews something, and beside him lies an open box of iron pills.",
+      "a": "shout for a grown-up at once, who calls Poison Help 1-800-222-1222, also if he looks well; no waiting, no making him throw up"
+     },
+     {
+      "c": "A friend at school offers you a vitamin: it makes you strong.",
+      "a": "say no, thank you, and tell a grown-up; medicine is only for the person it was given to"
+     }
+    ]
+   },
+   "materials": "paper with the number 1-800-222-1222, in large print, for the wall or the phone",
+   "setup": "sit down together, calm and with no pills in sight | read aloud: {c}",
+   "ask": "ask: what do you do first? what next? | good answer: {a} | ask: why are these no candy? | then your child says in one sentence what vitamins from food do that a pill cannot | save the number in your phone now, and hang the paper up",
+   "watch": [
+    {
+     "see": "would take only one",
+     "means": "thinks a little cannot hurt",
+     "next": "say: nobody can see how much is in it. always ask first"
+    },
+    {
+     "see": "tells a grown-up first",
+     "means": "just right",
+     "next": "ask: and if I am in the shower? practice: knock, shout, go to a neighbor or call"
+    }
+   ],
+   "safety": "vitamin and iron pills are medicine: only a grown-up gives them; the bottle stands up high and out of sight; if somebody swallowed some, or maybe did: call Poison Help 1-800-222-1222 at once, day or night, do not wait for signs, never make the person throw up; 911 if the person collapses, has a seizure, has trouble breathing or cannot be woken | show no real pills"
+  }
+ ],
+ "left_out": {
+  "plan a plate; food groups": "covered by healthy-foods-and-nutrition and food-groups-and-balanced-diet",
+  "signs of illness from lack": "only two mild clues; no scare, no diagnosis"
+ },
+ "sources": [
+  "https://medlineplus.gov/ency/article/002399.htm",
+  "https://medlineplus.gov/minerals.html",
+  "https://medlineplus.gov/ency/article/002422.htm",
+  "https://medlineplus.gov/ency/article/002412.htm",
+  "https://medlineplus.gov/potassium.html",
+  "https://medlineplus.gov/ency/article/002421.htm",
+  "https://www.poison.org/articles/iron-poisoning",
+  "https://medlineplus.gov/ency/article/002413.htm (opened by the checker: bananas and potatoes for potassium)"
+ ]
+}

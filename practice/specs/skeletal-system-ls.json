@@ -1,0 +1,724 @@
+{
+ "topic": "skeletal-system-ls",
+ "understand": {
+  "jobs": "bones hold up and move, guard soft parts, make blood cells and store minerals",
+  "alive": "bone is living tissue: it grows, mends and is rebuilt all life long",
+  "light": "many bones are hard outside and spongy or hollow inside: strong and yet light",
+  "grow": "long bones grow at plates of cartilage near their ends; when these turn hard, growing taller is over",
+  "team": "bones cannot move by themselves: muscles pull, joints let them turn",
+  "fit": "the shape of a bone fits its job, and the skeleton fits the life of the animal"
+ },
+ "can": {
+  "job": {
+   "claim": "recognize",
+   "does": "says which job of the skeleton something shows"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "puts mending, growing or moving in order"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains the shape or build of a bone by its job"
+  },
+  "tube": {
+   "claim": "explain",
+   "does": "tests which paper shape carries most and links it with bones"
+  },
+  "fit": {
+   "claim": "transfer",
+   "does": "plans a skeleton that fits the life of an animal"
+  }
+ },
+ "errors": {
+  "sees-only-the-frame": {
+   "looks": "puts everything under holding up and moving",
+   "suggests": "the frame is what one sees",
+   "next": "ask: what does it do for the brain? for the blood?"
+  },
+  "mixes-marrow-and-minerals": {
+   "looks": "mixes making blood cells and storing minerals",
+   "suggests": "both happen inside the bone, out of sight",
+   "next": "ask: is something new made here, or is something put away and taken out?"
+  },
+  "thinks-bone-is-dead": {
+   "looks": "treats bone like stone or wood",
+   "suggests": "bones in a museum are dry and dead",
+   "next": "ask: could a stone mend itself?"
+  },
+  "thinks-bones-move-themselves": {
+   "looks": "lets bones move by themselves",
+   "suggests": "one sees the bone move, not the muscle",
+   "next": "ask: who pulls?"
+  },
+  "thinks-solid-is-best": {
+   "looks": "takes heavy and solid for strong in every case",
+   "suggests": "thick things look strong",
+   "next": "ask: who has to carry it all day?"
+  },
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud together and say what makes it belong there"
+  },
+  "starts-at-the-end": {
+   "looks": "taps the steps in exactly the opposite order",
+   "suggests": "may be starting from the end, or may have read the question the other way round",
+   "next": "ask: where does the question begin?"
+  },
+  "swaps-two-steps": {
+   "looks": "has the steps in a mixed order",
+   "suggests": "may know the steps and not yet what leads to what; with three steps this can also be a guess",
+   "next": "tell the three as a short story and listen for what cannot come yet"
+  },
+  "picks-an-odd-reason": {
+   "looks": "gives a reason that does not fit",
+   "suggests": "may not link the part and its job yet",
+   "next": "ask: what would go wrong without it?"
+  }
+ },
+ "lines": {
+  "bonejob": "which job of the skeleton is this?",
+  "bonejob.guard": "hard bone stands between a soft part and a knock",
+  "bonejob.move": "the body gets its shape here, or a muscle uses the bone as a lever",
+  "bonejob.make": "red marrow inside some bones makes new blood cells",
+  "bonejob.store": "bone takes minerals in and gives them back when they are needed",
+  "mend": "a broken bone mends. tap in order, beginning with the break",
+  "mend.why": "clot, soft, hard, smooth; a cast only holds the parts still, the bone does the mending",
+  "grow": "how a leg bone gets longer. tap in order, beginning before birth",
+  "grow.why": "soft model, hard middle, growing plates, closed plates; then it gets no longer, but it is still rebuilt",
+  "kick": "a foot kicks a ball. tap in order, beginning in the brain",
+  "kick.why": "signal, muscle, bone, movement: the bone is the last to know",
+  "bonewhy.tube": "What is good about that?",
+  "bonewhy.tube.why": "the outside carries the most; the room inside holds marrow",
+  "bonewhy.ribs": "Why do the ribs not form a box?",
+  "bonewhy.ribs.why": "with each breath the cage gets wider; the brain needs no such room",
+  "bonewhy.bird": "Why?",
+  "bonewhy.bird.why": "the struts keep them stiff; divers such as penguins have more solid bones",
+  "bonewhy.spine": "What can you do because of that?",
+  "bonewhy.spine.why": "each joint moves only a little, but all together make a curve",
+  "bonewhy.cast": "What does the cast do?",
+  "bonewhy.cast.why": "the mending is done by living cells of the bone",
+  "bonewhy.baby": "Where did the others go?",
+  "bonewhy.baby.why": "the skull of a newborn, for example, is made of several plates that join later",
+  "bonewhy.space": "Why?",
+  "bonewhy.space.why": "bone answers to use; so astronauts exercise for about two hours a day",
+  "bonewhy.cartilage": "What would happen without it?",
+  "bonewhy.cartilage.why": "that hurts and makes a joint stiff; some older people have it",
+  "bonewhy.museum": "Is a bone in your leg like that?",
+  "bonewhy.museum.why": "living bone has cells, blood vessels and nerves; about a third of it is not mineral at all",
+  "bonewhy.leg": "What does the metal leg do?",
+  "bonewhy.leg.why": "it does one job of bones; her other bones do the rest; as she grows she gets a new one",
+  "bonewhy.diet": "Where does the body get it at once?",
+  "bonewhy.diet.why": "bone is a store; later, food fills it up again"
+ },
+ "tasks": [
+  {
+   "id": "four-jobs-of-bones",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 12,
+   "about": "story",
+   "gen": "sortInto",
+   "params": {
+    "ask": "bonejob",
+    "groups": {
+     "guard": "it guards a soft part",
+     "move": "it holds up or moves",
+     "make": "it makes blood cells",
+     "store": "it stores minerals"
+    },
+    "items": [
+     {
+      "t": "The skull surrounds the brain.",
+      "g": "guard",
+      "e": {
+       "move": "sees-only-the-frame",
+       "make": "wrong-group",
+       "store": "wrong-group"
+      }
+     },
+     {
+      "t": "Ribs form a cage around heart and lungs.",
+      "g": "guard",
+      "e": {
+       "move": "sees-only-the-frame",
+       "make": "wrong-group",
+       "store": "wrong-group"
+      }
+     },
+     {
+      "t": "Rings of the backbone surround the spinal cord.",
+      "g": "guard",
+      "e": {
+       "move": "sees-only-the-frame",
+       "make": "wrong-group",
+       "store": "wrong-group"
+      }
+     },
+     {
+      "t": "The eye sits in a hollow of bone.",
+      "g": "guard",
+      "e": {
+       "move": "sees-only-the-frame",
+       "make": "wrong-group",
+       "store": "wrong-group"
+      }
+     },
+     {
+      "t": "A tortoise pulls its head into its shell.",
+      "g": "guard",
+      "e": {
+       "move": "sees-only-the-frame",
+       "make": "wrong-group",
+       "store": "wrong-group"
+      }
+     },
+     {
+      "t": "The breastbone lies in front of the heart like a shield.",
+      "g": "guard",
+      "e": {
+       "move": "sees-only-the-frame",
+       "make": "wrong-group",
+       "store": "wrong-group"
+      }
+     },
+     {
+      "t": "Bony plates cover the back of an armadillo.",
+      "g": "guard",
+      "e": {
+       "move": "sees-only-the-frame",
+       "make": "wrong-group",
+       "store": "wrong-group"
+      }
+     },
+     {
+      "t": "The bowl of the hip bones holds the bladder safe.",
+      "g": "guard",
+      "e": {
+       "move": "sees-only-the-frame",
+       "make": "wrong-group",
+       "store": "wrong-group"
+      }
+     },
+     {
+      "t": "The thigh bone carries the weight of the body.",
+      "g": "move",
+      "e": {
+       "guard": "wrong-group",
+       "make": "wrong-group",
+       "store": "wrong-group"
+      }
+     },
+     {
+      "t": "The jaw bites into an apple.",
+      "g": "move",
+      "e": {
+       "guard": "wrong-group",
+       "make": "wrong-group",
+       "store": "wrong-group"
+      }
+     },
+     {
+      "t": "Finger bones close around a pencil.",
+      "g": "move",
+      "e": {
+       "guard": "wrong-group",
+       "make": "wrong-group",
+       "store": "wrong-group"
+      }
+     },
+     {
+      "t": "A bat spreads its wing on long finger bones.",
+      "g": "move",
+      "e": {
+       "guard": "wrong-group",
+       "make": "wrong-group",
+       "store": "wrong-group"
+      }
+     },
+     {
+      "t": "The calf muscle pulls on the heel bone, and the heel lifts.",
+      "g": "move",
+      "e": {
+       "guard": "wrong-group",
+       "make": "wrong-group",
+       "store": "wrong-group"
+      }
+     },
+     {
+      "t": "The backbone keeps the trunk upright.",
+      "g": "move",
+      "e": {
+       "guard": "wrong-group",
+       "make": "wrong-group",
+       "store": "wrong-group"
+      }
+     },
+     {
+      "t": "A monkey hangs from its tail bones.",
+      "g": "move",
+      "e": {
+       "guard": "wrong-group",
+       "make": "wrong-group",
+       "store": "wrong-group"
+      }
+     },
+     {
+      "t": "Two bones in the lower arm cross, and the palm turns down.",
+      "g": "move",
+      "e": {
+       "guard": "wrong-group",
+       "make": "wrong-group",
+       "store": "wrong-group"
+      }
+     },
+     {
+      "t": "The breastbone sends out fresh red cells.",
+      "g": "make",
+      "e": {
+       "store": "mixes-marrow-and-minerals",
+       "move": "sees-only-the-frame",
+       "guard": "wrong-group"
+      }
+     },
+     {
+      "t": "New white cells come out of the hip bone.",
+      "g": "make",
+      "e": {
+       "store": "mixes-marrow-and-minerals",
+       "move": "sees-only-the-frame",
+       "guard": "wrong-group"
+      }
+     },
+     {
+      "t": "Platelets are made in the marrow.",
+      "g": "make",
+      "e": {
+       "store": "mixes-marrow-and-minerals",
+       "move": "sees-only-the-frame",
+       "guard": "wrong-group"
+      }
+     },
+     {
+      "t": "After somebody has given blood, the marrow works hard.",
+      "g": "make",
+      "e": {
+       "store": "mixes-marrow-and-minerals",
+       "move": "sees-only-the-frame",
+       "guard": "wrong-group"
+      }
+     },
+     {
+      "t": "Worn-out red cells are replaced from inside the bones.",
+      "g": "make",
+      "e": {
+       "store": "mixes-marrow-and-minerals",
+       "move": "sees-only-the-frame",
+       "guard": "wrong-group"
+      }
+     },
+     {
+      "t": "A sick person gets healthy marrow from somebody else.",
+      "g": "make",
+      "e": {
+       "store": "mixes-marrow-and-minerals",
+       "move": "sees-only-the-frame",
+       "guard": "wrong-group"
+      }
+     },
+     {
+      "t": "In a baby, nearly all bones make blood.",
+      "g": "make",
+      "e": {
+       "store": "mixes-marrow-and-minerals",
+       "move": "sees-only-the-frame",
+       "guard": "wrong-group"
+      }
+     },
+     {
+      "t": "The marrow of a rib turns out millions of cells.",
+      "g": "make",
+      "e": {
+       "store": "mixes-marrow-and-minerals",
+       "move": "sees-only-the-frame",
+       "guard": "wrong-group"
+      }
+     },
+     {
+      "t": "Calcium from cheese is built into bone.",
+      "g": "store",
+      "e": {
+       "make": "mixes-marrow-and-minerals",
+       "move": "sees-only-the-frame",
+       "guard": "wrong-group"
+      }
+     },
+     {
+      "t": "The blood is short of calcium, and bone gives some off.",
+      "g": "store",
+      "e": {
+       "make": "mixes-marrow-and-minerals",
+       "move": "sees-only-the-frame",
+       "guard": "wrong-group"
+      }
+     },
+     {
+      "t": "Most of the calcium of a body lies in its bones.",
+      "g": "store",
+      "e": {
+       "make": "mixes-marrow-and-minerals",
+       "move": "sees-only-the-frame",
+       "guard": "wrong-group"
+      }
+     },
+     {
+      "t": "Phosphorus is put away in bone.",
+      "g": "store",
+      "e": {
+       "make": "mixes-marrow-and-minerals",
+       "move": "sees-only-the-frame",
+       "guard": "wrong-group"
+      }
+     },
+     {
+      "t": "A hen takes calcium out of her bones for an eggshell.",
+      "g": "store",
+      "e": {
+       "make": "mixes-marrow-and-minerals",
+       "move": "sees-only-the-frame",
+       "guard": "wrong-group"
+      }
+     },
+     {
+      "t": "A stag takes minerals from his ribs to grow antlers.",
+      "g": "store",
+      "e": {
+       "make": "mixes-marrow-and-minerals",
+       "move": "sees-only-the-frame",
+       "guard": "wrong-group"
+      }
+     },
+     {
+      "t": "Muscles need calcium, and it comes out of the bones overnight.",
+      "g": "store",
+      "e": {
+       "make": "mixes-marrow-and-minerals",
+       "move": "sees-only-the-frame",
+       "guard": "wrong-group"
+      }
+     },
+     {
+      "t": "Extra minerals from a good meal are put away for later.",
+      "g": "store",
+      "e": {
+       "make": "mixes-marrow-and-minerals",
+       "move": "sees-only-the-frame",
+       "guard": "wrong-group"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "mend-grow-move",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "about": "story",
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "mend",
+      "steps": [
+       "The bone breaks, and blood clots around it.",
+       "A soft bridge grows across the gap.",
+       "The bridge turns into hard bone.",
+       "The new bone is reshaped over months."
+      ]
+     },
+     {
+      "id": "grow",
+      "steps": [
+       "A small model of cartilage forms before birth.",
+       "The middle of the model turns into hard bone.",
+       "Plates near the ends add more and more length.",
+       "In the late teens the plates turn hard."
+      ]
+     },
+     {
+      "id": "kick",
+      "steps": [
+       "The brain decides to kick.",
+       "A signal runs down the nerves.",
+       "A thigh muscle gets shorter.",
+       "The muscle pulls on the shin bone.",
+       "The knee straightens, and the foot hits the ball."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-that-shape",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 10,
+   "about": "story",
+   "gen": "askAbout",
+   "params": {
+    "ask": "bonewhy",
+    "items": [
+     {
+      "id": "tube",
+      "show": "The shaft of a thigh bone is a tube, not a solid rod.",
+      "a": "Strong and still light",
+      "no": {
+       "Food can pass in it": "picks-an-odd-reason",
+       "A rod would bend more": "thinks-solid-is-best"
+      }
+     },
+     {
+      "id": "ribs",
+      "show": "The skull is a closed box. The ribs are a cage with gaps.",
+      "a": "The chest has to move.",
+      "no": {
+       "The heart needs light": "picks-an-odd-reason",
+       "Bone had run out": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "bird",
+      "show": "Many bones of a flying bird are hollow, with thin struts inside.",
+      "a": "Less weight to lift",
+      "no": {
+       "So that air can blow through and make its song": "picks-an-odd-reason",
+       "Birds are ill and have weak bones": "thinks-solid-is-best"
+      }
+     },
+     {
+      "id": "spine",
+      "show": "The backbone is made of many small bones, not of one long one.",
+      "a": "Bend and twist",
+      "no": {
+       "Grow a new one each year": "picks-an-odd-reason",
+       "Stand without any muscles": "thinks-bones-move-themselves"
+      }
+     },
+     {
+      "id": "cast",
+      "show": "An arm is in a cast for some weeks.",
+      "a": "It holds the parts still.",
+      "no": {
+       "It glues the bone": "thinks-bone-is-dead",
+       "It feeds the bone": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "baby",
+      "show": "A baby has about 270 bones, a grown-up about 206.",
+      "a": "They grew together.",
+      "no": {
+       "They fell out like milk teeth": "picks-an-odd-reason",
+       "They were used up as food": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "space",
+      "show": "Astronauts float for months. Their bones get weaker.",
+      "a": "The bones have too little to carry.",
+      "no": {
+       "Bones melt slowly where the air is thin": "picks-an-odd-reason",
+       "Bones are dead and cannot change in space": "thinks-bone-is-dead"
+      }
+     },
+     {
+      "id": "cartilage",
+      "show": "The ends of bones are covered with smooth cartilage.",
+      "a": "Bone would rub on bone.",
+      "no": {
+       "Bones would float off": "picks-an-odd-reason",
+       "The joint would melt": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "museum",
+      "show": "A dinosaur bone in a museum is dry and hard as stone.",
+      "a": "No, it is alive.",
+      "no": {
+       "Yes, only smaller": "thinks-bone-is-dead",
+       "Yes, but white": "thinks-bone-is-dead"
+      }
+     },
+     {
+      "id": "leg",
+      "show": "Ida was born with one short leg and wears a metal one for running.",
+      "a": "It carries and pushes like bone.",
+      "no": {
+       "It makes red blood cells for her body": "mixes-marrow-and-minerals",
+       "It grows along with her": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "diet",
+      "show": "The blood is a little short of calcium.",
+      "a": "Out of the bones",
+      "no": {
+       "Out of the air": "picks-an-odd-reason",
+       "Out of the red marrow cells": "mixes-marrow-and-minerals"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "paper-bones",
+   "can": "tube",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "shape": "a round tube against a flat strip folded four times",
+      "a": "roll one sheet into a round tube as wide as a soup can",
+      "b": "fold the other in half four times in the same direction, to a flat strip as high as the tube",
+      "res": "the strip tips over or bends at once, also when you hold it upright at first; the tube often holds several thin books",
+      "link": "the thigh bone is a tube as well"
+     },
+     {
+      "shape": "a round tube against a three-sided one",
+      "a": "roll one sheet into a round tube as wide as a soup can",
+      "b": "fold the other into three equal walls, a tube with corners, as high as the first",
+      "res": "most often the round one holds more; the other one gives way at its corners",
+      "link": "the shaft of the thigh bone is nearly round"
+     },
+     {
+      "shape": "one wide tube against seven thin ones",
+      "a": "roll one sheet into a round tube as wide as a soup can",
+      "b": "cut the other into seven strips as long as the tube is high, roll each to a thin tube, and tape them into a bundle",
+      "res": "it can go either way; the bundle does not buckle so soon",
+      "link": "the spongy ends of bones have many small struts"
+     }
+    ]
+   },
+   "materials": "two like sheets of paper, tape, some thin paperback books; for the version with seven tubes also scissors",
+   "setup": "compare {shape} | first bone: {a} | second bone: {b} | tape them and stand them on a low table or the floor",
+   "ask": "ask first: which one will carry more? why? | lay on one thin book at a time, flat, with both hands, and count | what may happen: {res} | ask: what has that to do with bones? ({link}) | ask: what can a real bone do that paper cannot? (mend, grow, get stronger by use)",
+   "watch": [
+    {
+     "see": "says: same paper, other shape, other strength",
+     "means": "may see that shape does the work",
+     "next": "ask: how would you build a leg for an elephant?"
+    },
+    {
+     "see": "gets another result than the one here",
+     "means": "often happens: a dent, a tilted book",
+     "next": "say: build it again and see if it comes out the same"
+    },
+    {
+     "see": "says solid would be strongest",
+     "means": "true for the same height with much more paper",
+     "next": "ask: and what would it weigh?"
+    }
+   ],
+   "safety": "thin, light books only, piled low; feet and faces away, hands off before it tips | scissors: a grown-up is there when they are used, blunt ones, sitting down"
+  },
+  {
+   "id": "a-skeleton-to-order",
+   "can": "fit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "an": "a bird that glides over the sea all day",
+      "need": "light, stiff bones; long wing bones; a large breastbone to hold the flying muscles",
+      "give": "it cannot carry much",
+      "real": "the albatross"
+     },
+     {
+      "an": "a slow animal that lives among hungry dogs",
+      "need": "a case of bone around the soft parts, with openings for head and legs",
+      "give": "it is heavy and slow",
+      "real": "the tortoise; its shell has grown together with ribs and backbone"
+     },
+     {
+      "an": "an animal as heavy as a truck that walks on land",
+      "need": "thick, straight legs like pillars, and broad feet",
+      "give": "it cannot jump",
+      "real": "the elephant"
+     },
+     {
+      "an": "an animal that digs tunnels with its hands",
+      "need": "short, thick arm bones and very broad hands; strong shoulders",
+      "give": "it is poor at running",
+      "real": "the mole"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "you are the builder; the order says: {an}",
+   "ask": "say: draw its skeleton. simple lines will do | ask: which bones must be strong? which long? which light? what has to be guarded? where must it bend? | after the drawing ask: what can it do well, and what did you have to give up for it? | the order needs: {need} | the price: {give} | ask: do you know a real animal like that? | one of them: {real} | ask: which bones of yours would be of no use to it?",
+   "watch": [
+    {
+     "see": "gives a reason for each bone",
+     "means": "may link shape and life",
+     "next": "ask: what if this animal had to live in water?"
+    },
+    {
+     "see": "makes all bones thick, so that nothing breaks",
+     "means": "thinks of strength only",
+     "next": "ask: how will it get off the ground, or get up?"
+    },
+    {
+     "see": "draws the muscles as well",
+     "means": "knows that bones do not move alone",
+     "next": "ask: where do they have to be tied on?"
+    },
+    {
+     "see": "tells about a broken bone of their own",
+     "means": "may be proud or still frightened",
+     "next": "listen; ask what helped"
+    }
+   ],
+   "safety": "drawing only; bones or dead animals found outside: do not touch, tell a grown-up"
+  }
+ ],
+ "left_out": {
+  "kinds of joints and which bone is where": "covered by skeletal-system-bones-and-joints",
+  "is bone alive": "covered by skeletal-system-bones-and-joints",
+  "chicken bones in vinegar": "raw animal parts carry germs",
+  "bones found outside": "not touched"
+ },
+ "sources": [
+  "https://training.seer.cancer.gov/anatomy/skeletal/",
+  "https://my.clevelandclinic.org/health/body/25176-bones",
+  "https://my.clevelandclinic.org/health/body/10040-spine-structure-and-function",
+  "https://www.nemours.org/kidshealth/parents/articles/bones-muscles-joints.html",
+  "https://www.rch.org.au/fracture-education/fracture_healing/",
+  "https://qrius.si.edu/taxonomy/term/12121",
+  "from memory: hens and stags take minerals from bone, astronauts, penguins, albatross, mole, what paper tubes hold",
+  "https://ucmp.berkeley.edu/anapsids/testudines/testudinesmm.html",
+  "https://www.nasa.gov/missions/station/iss-research/counteracting-bone-and-muscle-loss-in-microgravity/"
+ ]
+}

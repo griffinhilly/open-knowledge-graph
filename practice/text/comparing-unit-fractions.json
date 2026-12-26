@@ -1,0 +1,95 @@
+{
+ "title": "Which part is larger?",
+ "intro": "Your child is learning that the more equal parts one whole is cut into, the smaller each part is. This holds only for wholes of the same size.",
+ "errors": {
+  "bigger-bottom-is-bigger": {
+   "means": "A fraction like 1/8 is taken for more than 1/6. Your child may go by the size of the bottom number.",
+   "next": "Cut one strip into 6 parts and an equal one into 8, and compare one part of each."
+  },
+  "calls-them-equal": {
+   "means": "Two different amounts are called equal. Your child may go by a number that both share, or take close for equal.",
+   "next": "Work out both and write them side by side."
+  },
+  "more-sharers-get-more": {
+   "means": "The group with more friends is picked. Your child may go by the larger number.",
+   "next": "Act it out with one strip: cut it for 3, then for 5."
+  },
+  "looks-at-one-number": {
+   "means": "The choice goes by the ribbons alone or by the friends alone. Your child may leave the other number out.",
+   "next": "Share out one ribbon at a time. Ask, \"How many friends are there for each ribbon?\""
+  }
+ },
+ "tasks": {
+  "which-is-more": {
+   "title": "Which fraction is more",
+   "about": "This checks whether your child can pick the larger of two fractions."
+  },
+  "who-gets-the-longer-piece": {
+   "title": "Sharing ribbons",
+   "about": "This checks whether your child can tell who gets the longer piece when friends share ribbons."
+  },
+  "stairs-of-strips": {
+   "title": "Stairs of strips",
+   "materials": "Five paper strips, each 24 cm long, a ruler, a pencil and blunt scissors.",
+   "setup": "Cut a piece from each strip: 12 cm, 8 cm, 6 cm, 4 cm and 3 cm. Write 1/2, 1/3, 1/4, 1/6 and 1/8 on the pieces. Mix them, writing side down.",
+   "say": "Say, \"Build stairs, the longest step at the bottom.\" Then turn them over and ask, \"What do the numbers do while the steps get shorter? Why?\" Then ask, \"Where would {x} go?\" Answer: {a}. Ask, \"Could a step ever have length 0?\"",
+   "watch": [
+    {
+     "see": "Says that more parts make each part shorter.",
+     "means": "That is the heart of it.",
+     "next": "Ask, \"Which is shorter, 1/50 or 1/100?\""
+    },
+    {
+     "see": "Says the numbers go up as the steps go down, and no more.",
+     "means": "Your child sees the pattern. The reason is still open.",
+     "next": "Ask, \"What did we do to the strip to get 1/8?\""
+    },
+    {
+     "see": "Wants to put {x} in the wrong place.",
+     "means": "Your child may go by the size of the bottom number.",
+     "next": "Fold or draw it on a strip of 24 cm."
+    },
+    {
+     "see": "Says there is always a smaller one.",
+     "means": "That is a fine thought, and right.",
+     "next": "Ask, \"How would you make it?\""
+    }
+   ],
+   "safety": "Blunt scissors, used sitting down."
+  },
+  "how-many-fit-in": {
+   "title": "How many fit in",
+   "materials": "Paper, a pencil and a ruler.",
+   "setup": "Draw two bars under each other, each 24 cm long.",
+   "say": "Say, \"Color {b} of the upper bar.\" Before drawing, ask, \"How many pieces of size {s} fit into that? How do you know?\" Then draw them below and compare. Answer: {n}; {w} on these bars. Ask, \"Which one is more, then, {b} or {s}?\"",
+   "watch": [
+    {
+     "see": "Works it out from the bottom numbers and checks on the drawing.",
+     "means": "Your child may see how the parts lie in each other.",
+     "next": "Ask, \"Which other pairs fit without a gap?\""
+    },
+    {
+     "see": "Thinks {s} is more.",
+     "means": "Your child may go by the size of the bottom number.",
+     "next": "Ask, \"How many of them does it take to fill the whole bar?\""
+    },
+    {
+     "see": "Has paper too small for 24 cm.",
+     "means": "Turn it sideways, or take bars of 12 cm.",
+     "next": "With 12 cm bars, every length is half as long."
+    },
+    {
+     "see": "Knows the number without drawing.",
+     "means": "That is right.",
+     "next": "Ask for a drawing that would convince somebody."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "share": "All ribbons are equally long, and each group shares fairly. Who gets the longer piece? Tap one. Then tap the check mark.",
+  "share.a": "Find how many friends there are for each ribbon: 8 friends with 2 ribbons are 4 for each. The first group has fewer friends for each ribbon, so its pieces are longer.",
+  "share.b": "Find how many friends there are for each ribbon: 8 friends with 2 ribbons are 4 for each. The second group has fewer friends for each ribbon, so its pieces are longer.",
+  "share.s": "Find how many friends there are for each ribbon: 8 friends with 2 ribbons are 4 for each. Here both groups have the same number of friends for each ribbon."
+ }
+}

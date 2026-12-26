@@ -1,0 +1,1311 @@
+{
+ "topic": "adding-subtracting-decimals",
+ "understand": {
+  "places": "only like places can be put together: tenths with tenths, hundredths with hundredths",
+  "line": "when the points stand under one another, the places do too",
+  "zero": "a zero at the end changes nothing: 3.7 is 3.70; a whole number has a point too: 8 is 8.0",
+  "trade": "ten hundredths make a tenth, ten tenths make a one, just as with whole numbers",
+  "check": "adding back checks taking away"
+ },
+ "can": {
+  "sums": {
+   "claim": "produce",
+   "does": "adds and takes away decimals of different lengths"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "sees how a wrong sum came about"
+  },
+  "gap": {
+   "claim": "produce",
+   "does": "finds the missing part up to a whole number"
+  },
+  "tape": {
+   "claim": "transfer",
+   "does": "finds a place on a tape in meters"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "puts a wrong column right and gives the reason"
+  },
+  "near": {
+   "claim": "transfer",
+   "does": "chooses digits to come close to a number"
+  }
+ },
+ "errors": {
+  "pushes-to-the-right-edge": {
+   "looks": "works as if the last digits belonged under each other",
+   "suggests": "may write decimals like whole numbers",
+   "next": "write a zero, so that both have as many places; then points stand under points"
+  },
+  "adds-the-parts-apart": {
+   "looks": "adds the numbers after the point as if they were whole numbers",
+   "suggests": "may read 3.7 and 2.45 as \"7 and 45\"",
+   "next": "say it with places: 7 tenths are 70 hundredths"
+  },
+  "other-sum": {
+   "looks": "does the other sum",
+   "suggests": "may have read the sign wrongly",
+   "next": "point to the sign first"
+  },
+  "smaller-from-larger": {
+   "looks": "takes the smaller digit from the larger in each column",
+   "suggests": "may avoid the trade",
+   "next": "the top digit is too small: trade one of the next place for ten"
+  },
+  "copies-the-last-digit": {
+   "looks": "writes down the digit that has nothing above it",
+   "suggests": "may think that nothing is there to take away from",
+   "next": "there is a zero above it: trade one tenth for ten hundredths"
+  },
+  "forgets-the-trade": {
+   "looks": "one too large in a place",
+   "suggests": "may forget that one was traded",
+   "next": "cross out the digit when you trade and write the new one"
+  },
+  "uses-the-sign-it-sees": {
+   "looks": "adds, because it sees a plus",
+   "suggests": "may not see that a part is missing",
+   "next": "ask: is the missing part smaller than the whole?"
+  },
+  "leaves-the-end-out": {
+   "looks": "leaves out the part after the point",
+   "suggests": "may look at the whole numbers only",
+   "next": "go on from the first number: first to the next whole one"
+  },
+  "doubts-a-right-one": {
+   "looks": "says that a right sum is wrong",
+   "suggests": "may expect a mistake",
+   "next": "write both with two places and add"
+  },
+  "believes-a-wrong-one": {
+   "looks": "accepts a wrong sum",
+   "suggests": "may check the digits, not the size",
+   "next": "round first: about how much must it be?"
+  },
+  "takes-one-slip-for-the-other": {
+   "looks": "sees that it is wrong, not how",
+   "suggests": "half of the way",
+   "next": "try it: write the last digits under each other; does this answer come out?"
+  },
+  "one-whole-off": {
+   "looks": "the answer is one whole too large or too small",
+   "suggests": "may have traded or carried the same whole twice",
+   "next": "work backward from the answer: do you get the first number?"
+  },
+  "one-tenth-off": {
+   "looks": "the answer is one tenth too small",
+   "suggests": "may have traded one tenth too many",
+   "next": "add your answer to the first number: do you get the whole number?"
+  }
+ },
+ "lines": {
+  "sums.plus": "What is the answer?",
+  "sums.plus.why": "give both numbers as many places, with a zero if need be; point under point; then add column by column",
+  "sums.minus": "What is the answer?",
+  "sums.minus.why": "give both numbers as many places, with a zero if need be; point under point; trade where the top digit is too small",
+  "kim": "How did Kim get this answer?",
+  "kim.ok": "point under point: tenths with tenths, hundredths with hundredths",
+  "kim.edge": "Kim wrote the last digits under each other, so tenths got mixed with hundredths",
+  "kim.apart": "Kim added the parts after the point as if they were whole numbers, but tenths and hundredths are not the same size",
+  "gap.gap": "Which number is missing?",
+  "gap.gap.why": "go up to the next whole number first, then on; or take the known part away from the whole"
+ },
+ "tasks": [
+  {
+   "id": "different-lengths",
+   "can": "sums",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "sums",
+    "items": [
+     {
+      "id": "plus",
+      "show": "13.83 + 8.2",
+      "a": "22.03",
+      "no": {
+       "14.65": "pushes-to-the-right-edge",
+       "21.85": "adds-the-parts-apart"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "11.34 − 6.72",
+      "a": "4.62",
+      "no": {
+       "15.42": "smaller-from-larger",
+       "5.62": "forgets-the-trade"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "3.24 + 3.8",
+      "a": "7.04",
+      "no": {
+       "8.04": "one-whole-off",
+       "0.56": "other-sum"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "7.5 − 4.61",
+      "a": "2.89",
+      "no": {
+       "1.89": "one-whole-off",
+       "2.91": "copies-the-last-digit"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "12.1 + 8.99",
+      "a": "21.09",
+      "no": {
+       "10.2": "pushes-to-the-right-edge",
+       "3.11": "other-sum"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "9.1 − 6.08",
+      "a": "3.02",
+      "no": {
+       "3.18": "smaller-from-larger",
+       "15.18": "other-sum"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "12 + 5.2",
+      "a": "17.2",
+      "no": {
+       "6.4": "pushes-to-the-right-edge",
+       "6.8": "other-sum"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "12.26 − 1.8",
+      "a": "10.46",
+      "no": {
+       "11.46": "forgets-the-trade",
+       "9.46": "one-whole-off"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "14.8 + 7.67",
+      "a": "22.47",
+      "no": {
+       "21.75": "adds-the-parts-apart",
+       "23.47": "one-whole-off"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "13.04 − 3.93",
+      "a": "9.11",
+      "no": {
+       "10.91": "smaller-from-larger",
+       "10.11": "forgets-the-trade"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "10.3 + 6.32",
+      "a": "16.62",
+      "no": {
+       "7.35": "pushes-to-the-right-edge",
+       "16.35": "adds-the-parts-apart"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "13.6 − 4.28",
+      "a": "9.32",
+      "no": {
+       "11.48": "smaller-from-larger",
+       "9.48": "copies-the-last-digit"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "11 + 8.18",
+      "a": "19.18",
+      "no": {
+       "8.29": "pushes-to-the-right-edge",
+       "2.82": "other-sum"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "15 − 8.81",
+      "a": "6.19",
+      "no": {
+       "7.19": "forgets-the-trade",
+       "5.19": "one-whole-off"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "10.9 + 1.23",
+      "a": "12.13",
+      "no": {
+       "11.32": "adds-the-parts-apart",
+       "13.13": "one-whole-off"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "5 − 4.1",
+      "a": "0.9",
+      "no": {
+       "1.1": "smaller-from-larger",
+       "1.9": "forgets-the-trade"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "8.9 + 2.62",
+      "a": "11.52",
+      "no": {
+       "10.71": "adds-the-parts-apart",
+       "12.52": "one-whole-off"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "11.3 − 8.28",
+      "a": "3.02",
+      "no": {
+       "17.18": "smaller-from-larger",
+       "3.18": "copies-the-last-digit"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "12 + 1.85",
+      "a": "13.85",
+      "no": {
+       "1.97": "pushes-to-the-right-edge",
+       "10.15": "other-sum"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "13.94 − 6.4",
+      "a": "7.54",
+      "no": {
+       "13.54": "smaller-from-larger",
+       "20.34": "other-sum"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "10 + 4.7",
+      "a": "14.7",
+      "no": {
+       "5.7": "pushes-to-the-right-edge",
+       "5.3": "other-sum"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "10.71 − 3.25",
+      "a": "7.46",
+      "no": {
+       "13.54": "smaller-from-larger",
+       "13.96": "other-sum"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "6.7 + 2.09",
+      "a": "8.79",
+      "no": {
+       "2.76": "pushes-to-the-right-edge",
+       "8.16": "adds-the-parts-apart"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "7 − 4.31",
+      "a": "2.69",
+      "no": {
+       "3.69": "forgets-the-trade",
+       "1.69": "one-whole-off"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "12.4 + 1.27",
+      "a": "13.67",
+      "no": {
+       "2.51": "pushes-to-the-right-edge",
+       "13.31": "adds-the-parts-apart"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "11 − 4.62",
+      "a": "6.38",
+      "no": {
+       "7.38": "forgets-the-trade",
+       "5.38": "one-whole-off"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "10 + 2.67",
+      "a": "12.67",
+      "no": {
+       "2.77": "pushes-to-the-right-edge",
+       "7.33": "other-sum"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "6.9 − 3.26",
+      "a": "3.64",
+      "no": {
+       "3.76": "smaller-from-larger",
+       "10.16": "other-sum"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "11 + 3.1",
+      "a": "14.1",
+      "no": {
+       "4.2": "pushes-to-the-right-edge",
+       "7.9": "other-sum"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "10.27 − 3.08",
+      "a": "7.19",
+      "no": {
+       "13.21": "smaller-from-larger",
+       "13.35": "other-sum"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "8 + 7.5",
+      "a": "15.5",
+      "no": {
+       "8.3": "pushes-to-the-right-edge",
+       "0.5": "other-sum"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "10.1 − 2.52",
+      "a": "7.58",
+      "no": {
+       "6.58": "one-whole-off",
+       "7.62": "copies-the-last-digit"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "12.9 + 7.74",
+      "a": "20.64",
+      "no": {
+       "19.83": "adds-the-parts-apart",
+       "21.64": "one-whole-off"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "13.35 − 5.6",
+      "a": "7.75",
+      "no": {
+       "8.75": "forgets-the-trade",
+       "6.75": "one-whole-off"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "3.6 + 4.41",
+      "a": "8.01",
+      "no": {
+       "7.47": "adds-the-parts-apart",
+       "9.01": "one-whole-off"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "8.6 − 5.87",
+      "a": "2.73",
+      "no": {
+       "1.73": "one-whole-off",
+       "2.87": "copies-the-last-digit"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "12.5 + 2.16",
+      "a": "14.66",
+      "no": {
+       "3.41": "pushes-to-the-right-edge",
+       "14.21": "adds-the-parts-apart"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "9 − 4.07",
+      "a": "4.93",
+      "no": {
+       "5.07": "smaller-from-larger",
+       "5.93": "forgets-the-trade"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "15 + 1.12",
+      "a": "16.12",
+      "no": {
+       "1.27": "pushes-to-the-right-edge",
+       "13.88": "other-sum"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "7.58 − 1.9",
+      "a": "5.68",
+      "no": {
+       "6.68": "forgets-the-trade",
+       "4.68": "one-whole-off"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "10 + 2.1",
+      "a": "12.1",
+      "no": {
+       "3.1": "pushes-to-the-right-edge",
+       "7.9": "other-sum"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "14.8 − 7.14",
+      "a": "7.66",
+      "no": {
+       "13.74": "smaller-from-larger",
+       "7.74": "copies-the-last-digit"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "how-did-kim-get-it",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "kim",
+    "groups": {
+     "ok": "all right: points in line",
+     "edge": "last digits in line",
+     "apart": "added the two parts apart"
+    },
+    "items": [
+     {
+      "g": "ok",
+      "t": "3.1 + 3.93 = 7.03",
+      "e": {
+       "edge": "doubts-a-right-one",
+       "apart": "doubts-a-right-one"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "4.5 + 7.62 = 12.12",
+      "e": {
+       "edge": "doubts-a-right-one",
+       "apart": "doubts-a-right-one"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "2.1 + 2.29 = 4.39",
+      "e": {
+       "edge": "doubts-a-right-one",
+       "apart": "doubts-a-right-one"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "3.73 + 5.8 = 9.53",
+      "e": {
+       "edge": "doubts-a-right-one",
+       "apart": "doubts-a-right-one"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "4.73 + 2.1 = 6.83",
+      "e": {
+       "edge": "doubts-a-right-one",
+       "apart": "doubts-a-right-one"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "3.2 + 7.89 = 11.09",
+      "e": {
+       "edge": "doubts-a-right-one",
+       "apart": "doubts-a-right-one"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "6.21 + 2.2 = 8.41",
+      "e": {
+       "edge": "doubts-a-right-one",
+       "apart": "doubts-a-right-one"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "4.53 + 5.8 = 10.33",
+      "e": {
+       "edge": "doubts-a-right-one",
+       "apart": "doubts-a-right-one"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "3.6 + 5.38 = 8.98",
+      "e": {
+       "edge": "doubts-a-right-one",
+       "apart": "doubts-a-right-one"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "8.1 + 3.32 = 11.42",
+      "e": {
+       "edge": "doubts-a-right-one",
+       "apart": "doubts-a-right-one"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "6.31 + 7.3 = 13.61",
+      "e": {
+       "edge": "doubts-a-right-one",
+       "apart": "doubts-a-right-one"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "2.1 + 6.36 = 8.46",
+      "e": {
+       "edge": "doubts-a-right-one",
+       "apart": "doubts-a-right-one"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "2.2 + 4.63 = 6.83",
+      "e": {
+       "edge": "doubts-a-right-one",
+       "apart": "doubts-a-right-one"
+      }
+     },
+     {
+      "g": "edge",
+      "t": "8.1 + 7.38 = 8.19",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "apart": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "edge",
+      "t": "8.56 + 8.1 = 9.37",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "apart": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "edge",
+      "t": "8.25 + 1.2 = 8.37",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "apart": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "edge",
+      "t": "3.7 + 5.09 = 5.46",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "apart": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "edge",
+      "t": "5.23 + 5.4 = 5.77",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "apart": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "edge",
+      "t": "5.3 + 3.44 = 3.97",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "apart": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "edge",
+      "t": "4.13 + 3.3 = 4.46",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "apart": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "edge",
+      "t": "5.68 + 7.2 = 6.4",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "apart": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "edge",
+      "t": "5.3 + 8.75 = 9.28",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "apart": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "edge",
+      "t": "4.4 + 7.05 = 7.49",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "apart": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "edge",
+      "t": "8.3 + 7.62 = 8.45",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "apart": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "edge",
+      "t": "8.28 + 1.3 = 8.41",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "apart": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "edge",
+      "t": "3.9 + 5.69 = 6.08",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "apart": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "apart",
+      "t": "5.83 + 8.1 = 13.84",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "edge": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "apart",
+      "t": "6.7 + 4.49 = 10.56",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "edge": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "apart",
+      "t": "5.6 + 4.83 = 9.89",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "edge": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "apart",
+      "t": "3.13 + 1.4 = 4.17",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "edge": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "apart",
+      "t": "2.9 + 4.52 = 6.61",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "edge": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "apart",
+      "t": "8.22 + 8.6 = 16.28",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "edge": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "apart",
+      "t": "7.34 + 2.8 = 9.42",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "edge": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "apart",
+      "t": "8.5 + 8.56 = 16.61",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "edge": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "apart",
+      "t": "6.6 + 5.92 = 11.98",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "edge": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "apart",
+      "t": "8.7 + 6.51 = 14.58",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "edge": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "apart",
+      "t": "7.91 + 1.2 = 8.93",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "edge": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "apart",
+      "t": "4.34 + 4.5 = 8.39",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "edge": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "apart",
+      "t": "8.75 + 2.8 = 10.83",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "edge": "takes-one-slip-for-the-other"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "up-to-the-whole",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "gap",
+    "items": [
+     {
+      "id": "gap",
+      "show": "7.1 + ? = 13",
+      "a": "5.9",
+      "no": {
+       "4.9": "one-whole-off",
+       "5.8": "one-tenth-off"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "7.32 + ? = 10",
+      "a": "2.68",
+      "no": {
+       "1.68": "one-whole-off",
+       "2.58": "one-tenth-off"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "4.1 + ? = 8",
+      "a": "3.9",
+      "no": {
+       "2.9": "one-whole-off",
+       "3.8": "one-tenth-off"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "8.81 + ? = 14",
+      "a": "5.19",
+      "no": {
+       "4.19": "one-whole-off",
+       "5.09": "one-tenth-off"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "4.2 + ? = 8",
+      "a": "3.8",
+      "no": {
+       "2.8": "one-whole-off",
+       "3.7": "one-tenth-off"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "7.28 + ? = 9",
+      "a": "1.72",
+      "no": {
+       "0.72": "one-whole-off",
+       "1.62": "one-tenth-off"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "8.9 + ? = 11",
+      "a": "2.1",
+      "no": {
+       "2": "one-tenth-off",
+       "1.1": "one-whole-off"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "7.72 + ? = 12",
+      "a": "4.28",
+      "no": {
+       "3.28": "one-whole-off",
+       "4.18": "one-tenth-off"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "5.6 + ? = 10",
+      "a": "4.4",
+      "no": {
+       "3.4": "one-whole-off",
+       "4.3": "one-tenth-off"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "8.83 + ? = 13",
+      "a": "4.17",
+      "no": {
+       "3.17": "one-whole-off",
+       "4.07": "one-tenth-off"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "3.7 + ? = 7",
+      "a": "3.3",
+      "no": {
+       "2.3": "one-whole-off",
+       "3.2": "one-tenth-off"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "7.88 + ? = 13",
+      "a": "5.12",
+      "no": {
+       "6.12": "forgets-the-trade",
+       "20.88": "uses-the-sign-it-sees"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "2.4 + ? = 4",
+      "a": "1.6",
+      "no": {
+       "2": "leaves-the-end-out",
+       "0.6": "one-whole-off"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "2.31 + ? = 5",
+      "a": "2.69",
+      "no": {
+       "3": "leaves-the-end-out",
+       "7.31": "uses-the-sign-it-sees"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "5.8 + ? = 10",
+      "a": "4.2",
+      "no": {
+       "5.2": "forgets-the-trade",
+       "3.2": "one-whole-off"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "5.01 + ? = 10",
+      "a": "4.99",
+      "no": {
+       "5.99": "forgets-the-trade",
+       "15.01": "uses-the-sign-it-sees"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "4.4 + ? = 6",
+      "a": "1.6",
+      "no": {
+       "2": "leaves-the-end-out",
+       "0.6": "one-whole-off"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "6.58 + ? = 8",
+      "a": "1.42",
+      "no": {
+       "2.42": "forgets-the-trade",
+       "14.58": "uses-the-sign-it-sees"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "3.3 + ? = 5",
+      "a": "1.7",
+      "no": {
+       "2": "leaves-the-end-out",
+       "0.7": "one-whole-off"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "3.09 + ? = 7",
+      "a": "3.91",
+      "no": {
+       "4.91": "forgets-the-trade",
+       "10.09": "uses-the-sign-it-sees"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "2.1 + ? = 4",
+      "a": "1.9",
+      "no": {
+       "2": "leaves-the-end-out",
+       "0.9": "one-whole-off"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "2.04 + ? = 5",
+      "a": "2.96",
+      "no": {
+       "3": "leaves-the-end-out",
+       "7.04": "uses-the-sign-it-sees"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "2.9 + ? = 7",
+      "a": "4.1",
+      "no": {
+       "5.1": "forgets-the-trade",
+       "3.1": "one-whole-off"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "3.29 + ? = 9",
+      "a": "5.71",
+      "no": {
+       "6.71": "forgets-the-trade",
+       "12.29": "uses-the-sign-it-sees"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "7.1 + ? = 10",
+      "a": "2.9",
+      "no": {
+       "3": "leaves-the-end-out",
+       "1.9": "one-whole-off"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "3.62 + ? = 6",
+      "a": "2.38",
+      "no": {
+       "3": "leaves-the-end-out",
+       "9.62": "uses-the-sign-it-sees"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "1.9 + ? = 4",
+      "a": "2.1",
+      "no": {
+       "3.1": "forgets-the-trade",
+       "1.1": "one-whole-off"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "2.08 + ? = 5",
+      "a": "2.92",
+      "no": {
+       "3": "leaves-the-end-out",
+       "7.08": "uses-the-sign-it-sees"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "1.2 + ? = 7",
+      "a": "5.8",
+      "no": {
+       "6.8": "forgets-the-trade",
+       "4.8": "one-whole-off"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "4.88 + ? = 10",
+      "a": "5.12",
+      "no": {
+       "6.12": "forgets-the-trade",
+       "14.88": "uses-the-sign-it-sees"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "7.2 + ? = 12",
+      "a": "4.8",
+      "no": {
+       "5": "leaves-the-end-out",
+       "3.8": "one-whole-off"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "8.11 + ? = 11",
+      "a": "2.89",
+      "no": {
+       "3.89": "forgets-the-trade",
+       "19.11": "uses-the-sign-it-sees"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "2.3 + ? = 7",
+      "a": "4.7",
+      "no": {
+       "5": "leaves-the-end-out",
+       "3.7": "one-whole-off"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "where-does-the-car-stop",
+   "can": "tape",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "a toy car starts at the 0 and rolls 1.35 m; then you push it 0.8 m further",
+      "a": "2.15 m"
+     },
+     {
+      "q": "a toy car stands at 2.4 m; it rolls back 1.55 m",
+      "a": "0.85 m"
+     },
+     {
+      "q": "a toy car starts at the 0 and rolls 0.9 m; then you push it 0.75 m further",
+      "a": "1.65 m"
+     }
+    ]
+   },
+   "materials": "measuring tape with centimeters, laid out on the floor | a toy car | paper and pencil",
+   "setup": "say it, no written sum: {q}",
+   "ask": "ask: where will it stand, in meters? work it out first and lay a slip there | child moves the car and reads the tape | answer: {a} | ask: which digit tells the full tens of centimeters? why did you not add the last digits?",
+   "watch": [
+    {
+     "see": "writes 0.80 for 0.8",
+     "means": "makes the places match",
+     "next": "ask: how many centimeters is that?"
+    },
+    {
+     "see": "works in centimeters, then goes back to meters",
+     "means": "right, and a good check",
+     "next": "ask: how do the two ways look side by side?"
+    },
+    {
+     "see": "is off by a lot",
+     "means": "the points were not in line",
+     "next": "ask before the next one: about where must it be?"
+    },
+    {
+     "see": "is off by a centimeter or two",
+     "means": "moving a car is never exact",
+     "next": "read the tape at the same end of the car each time"
+    }
+   ],
+   "safety": "let the metal tape run back slowly; its edge and end can cut or pinch | take the tape off the floor after"
+  },
+  {
+   "id": "mend-the-column",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "9.087 + 15.31 = 10.618",
+      "a": "24.397: the last digits stood under each other"
+     },
+     {
+      "s": "5.3 − 1.84 = 3.54",
+      "a": "3.46: the 4 was copied down, though there is a 0 above it"
+     },
+     {
+      "s": "6 − 0.45 = 6.45",
+      "a": "5.55: 6 is 6.00; nothing was traded"
+     },
+     {
+      "s": "3.7 + 2.45 = 6.15",
+      "a": "right: 3.70 and 2.45"
+     }
+    ]
+   },
+   "materials": "squared paper: one digit in each square, the point on a line | pencil",
+   "setup": "write it down as if somebody handed it in: {s}",
+   "ask": "ask first: can the size be right? | then: write it in columns; where did it go wrong, or how do you know that it is right? | answer: {a} | ask: what would you say to this person?",
+   "watch": [
+    {
+     "see": "checks the size before the digits",
+     "means": "a strong habit",
+     "next": "ask: and when the size fits, can it still be wrong?"
+    },
+    {
+     "see": "adds zeros to make both the same length",
+     "means": "knows that the zero changes nothing",
+     "next": "ask: why may you put a zero there, but not before the 7 in 0.7?"
+    },
+    {
+     "see": "says only: line up the points",
+     "means": "has the rule; the reason is missing",
+     "next": "ask: what is mixed up when the points are not in line?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "as-near-as-you-can",
+   "can": "near",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "10",
+      "g": "_._ + _._ _"
+     },
+     {
+      "t": "5",
+      "g": "_._ _ − _._"
+     },
+     {
+      "t": "7",
+      "g": "_._ _ + _._"
+     }
+    ]
+   },
+   "materials": "digits 1 to 6 on six paper slips | paper and pencil for each player",
+   "setup": "both players write the frame: {g}",
+   "ask": "say: put five of the six digits into the frame, each once; who gets nearer to {t}? | both work it out and check each other | ask: which place did you fill first? why? | then: change one digit; can you get nearer still?",
+   "watch": [
+    {
+     "see": "fills the ones place first",
+     "means": "knows which place counts most",
+     "next": "ask: which digit matters least? why?"
+    },
+    {
+     "see": "tries at random",
+     "means": "fine for the first round",
+     "next": "ask: how much does the result change when you swap two tenths?"
+    },
+    {
+     "see": "makes a slip in the sum",
+     "means": "the other player may find it",
+     "next": "write the points under each other and fill up with a zero"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "estimating before the sum": "estimation-with-decimals"
+ },
+ "sources": [
+  "https://math.libretexts.org/Courses/Canada_College/Canada_College_SPARK_Club_Math_OER_for_Ravenswood_MS/02%3A_Fifth_Grade_Math/2.07%3A_Adding_Subtracting_and_Multiplying_Decimals/2.7.02%3A_Common_Mistakes_with_Adding_and_Subtracting_Decimals",
+  "https://arxiv.org/pdf/2601.03217"
+ ]
+}

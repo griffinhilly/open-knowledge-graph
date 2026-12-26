@@ -23,60 +23,80 @@ status: validated
 # Three-Digit Subtraction Without Regrouping
 
 ## Core Idea
-Subtract three-digit numbers by subtracting ones from ones, tens from tens, and hundreds from hundreds independently, without borrowing. This works when each digit in the minuend is greater than or equal to the digit below it.
+You take ones from ones, tens from tens and hundreds from hundreds. That works at once when there are enough in every place, as in 456 − 234 = 222. So look at each place first: are there enough? If one place has too few, you have to open something. That is another lesson.
 
 ## How It's Best Learned
-Use base-ten blocks to model subtraction in each place value separately. Problems like 456 - 234 show the process clearly without needing to regroup.
+1. Write 456 − 234. Before any work, ask, "Are there enough ones? Tens? Hundreds?"
+2. Your child works it out, 222, and checks with plus: 222 + 234 = 456.
+3. Write 456 − 238 and 456 − 264. Ask only, "Which place has too few?" In the first it is the ones, in the second the tens.
+4. Write 456 − 416 and ask, "How many tens are left?" The answer is 40, not 4.
+5. Change roles. Your child looks for two numbers where nothing has to be opened.
+
+If your child is stuck, cover two places and look at one.
 
 ## Common Misconceptions
-- Subtracting the smaller digit from the larger when they are not in the right order.
-- Forgetting to line up digits by place value.
+- Your child turns a place round when there are too few, so 456 − 238 becomes 222. Check with plus: 222 + 238 = 460, not 456.
+- Your child looks at the hundreds only. Point to each place and ask, "Enough?"
+- Your child leaves out a 0 that counts, so 456 − 416 becomes 4. Ask, "4 what?"
+- Your child writes zeros in front, so 734 − 730 becomes 004. They change nothing, so nobody writes them.
 
 ## Questions
 
 ```yaml
-- question: "You are about to subtract 456 − 234. How do you confirm this problem does NOT require regrouping before you calculate?"
+- question: "How can you see that nothing has to be opened in 456 − 234?"
   type: multiple-choice
   options:
-    - "Check that the total sum of all digits in 456 is greater than the total in 234"
-    - "Check each column separately: 6 ≥ 4 in the ones place, 5 ≥ 3 in the tens place, 4 ≥ 2 in the hundreds place — every top digit is greater than or equal to the digit below it"
-    - "Compare only the hundreds digits: since 4 > 2, the entire problem is safe"
-    - "Subtract left to right and see if any intermediate result is negative"
-  answer: 1
-  explanation: "The no-regrouping condition must be checked column by column, not globally. A problem only requires regrouping when a specific column has a top digit smaller than the bottom digit. Checking only the hundreds column (option C) misses potential regrouping in the tens or ones columns. Each column is independent, so each must be verified individually before subtracting."
+    - "In each place the upper digit is large enough"
+    - "The first number is larger than the second"
+    - "The hundreds are enough, since 4 is more than 2"
+    - "All the digits of 456 together make more than 9"
+  answer: 0
+  explanation: "6 and 4, 5 and 3, 4 and 2: there are enough each time. 456 − 278 begins with a larger number too, but its ones are too few."
 
-- question: "A student solves 735 − 423 by computing: ones column 5 − 3 = 2, tens column 3 − 2 = 1, hundreds column 7 − 4 = 3, writing the answer 312. Which correct principle did this approach use?"
+- question: "Which of these can you work out without opening a ten or a hundred?"
   type: multiple-choice
   options:
-    - "They subtracted the larger digit from the smaller wherever it appeared in each column"
-    - "They treated each place value column as an independent subtraction problem, combining results by position"
-    - "They borrowed from the hundreds column to complete the tens column"
-    - "They added all digits together before subtracting to simplify the problem"
+    - "735 − 418"
+    - "735 − 423"
+    - "735 − 452"
+    - "735 − 288"
   answer: 1
-  explanation: "The defining principle of column subtraction is that each place value column operates independently. The ones column produces the ones digit of the answer, the tens column produces the tens digit, and the hundreds column produces the hundreds digit — with no interaction between them (in the no-regrouping case). Understanding this column independence explains both why the method works and what condition (each top digit ≥ bottom digit) allows it to be applied directly."
+  explanation: "5 and 3, 3 and 2, 7 and 4: there are enough in every place, and 735 − 423 = 312. In the others the ones or the tens are too few."
 
-- question: "In three-digit subtraction without regrouping, the ones, tens, and hundreds columns are each solved independently — they do not affect each other."
+- question: "When every place has enough, you can work out each place by itself."
   type: true-false
   answer: true
-  explanation: "This is the organizing principle of column subtraction. When no regrouping is required, each column is a self-contained one-digit subtraction problem. The result of the ones column does not change the tens column, and vice versa. This independence is exactly what makes the procedure straightforward — it extends the same logic used for two-digit subtraction by simply adding one more column."
+  explanation: "In 456 − 234 you get 2 ones, 2 tens and 2 hundreds, so 222. No place needs anything from another one."
 
-- question: "You can always subtract any three-digit number from another three-digit number without regrouping."
+- question: "You can always take one three-digit number away from a larger one without opening anything."
   type: true-false
   answer: false
-  explanation: "No-regrouping subtraction only works when every digit in the top number (minuend) is greater than or equal to the corresponding digit in the bottom number (subtrahend), checked column by column. For example, 456 − 278 cannot be done without regrouping because the ones column has 6 − 8 (top digit is smaller). Problems in this topic are specifically constructed to satisfy the no-regrouping condition, but it is not universally true."
+  explanation: "It only works when there are enough in each place. In 456 − 278 the ones are too few, because you cannot take 8 away from 6."
 
-- question: "Why is it necessary to check each column individually before deciding whether a three-digit subtraction problem requires regrouping?"
+- question: "Why do you have to look at each place before you take away?"
   type: short-answer
-  answer: "Each column is an independent subtraction problem, and regrouping is triggered by a specific column — not the numbers as a whole. A problem like 735 − 423 passes the check in all three columns, but 735 − 478 fails in the ones column (5 < 8) even though the hundreds column is fine. Checking only one column or comparing the total numbers doesn't reveal which specific column requires regrouping. You have to inspect each place value independently."
-  explanation: "This column-by-column thinking reinforces the core principle that place value columns are independent. The habit of checking before subtracting builds number sense and prevents the common error of subtracting the smaller digit from the larger regardless of position (e.g., computing 8 − 5 instead of 5 − 8 in the ones column when the problem actually requires regrouping)."
+  answer: "One place can have too few although the others are fine. In 735 − 423 every place has enough. In 735 − 418 the hundreds and the tens are fine, but 5 ones are too few for 8."
+  explanation: "A large number in front does not tell you whether there are enough ones. If a place has too few, do not turn the digits round. You have to open something."
 ```
 
 ## Explainer
 
-You already know how to subtract numbers within 100 — subtracting ones from ones and tens from tens, each place value independently. Three-digit subtraction without regrouping extends that same idea by one more place: now you also subtract hundreds from hundreds. If you understood why 75 − 23 = 52 (5 ones minus 3 ones = 2 ones; 7 tens minus 2 tens = 5 tens), you already understand the logic of 475 − 223 = 252.
+To take away three-digit numbers, go place by place. Take ones from ones, tens from tens and hundreds from hundreds.
 
-**Place value** is the organizing principle. When you write 456 − 234 in columns, you are really writing three separate subtraction problems stacked on top of each other: 6 − 4 in the ones column, 5 − 3 in the tens column, and 4 − 2 in the hundreds column. Each column produces one digit of the answer, and the columns do not interfere with each other — as long as every digit in the top number is greater than or equal to the digit below it in the same column. That condition is what "without regrouping" means.
+Look at 456 − 234. In the ones, 6 − 4 = 2. In the tens, 5 − 3 = 2. In the hundreds, 4 − 2 = 2. The answer is 222.
 
-To know whether a problem requires regrouping, look at each column from right to left before you start. In 456 − 234: ones column has 6 ≥ 4 (fine), tens column has 5 ≥ 3 (fine), hundreds column has 4 ≥ 2 (fine). All columns are safe, so you can subtract straight down. If you saw 456 − 278 instead, the ones column would have 6 ≥ 8? No — that signals regrouping is needed. For now, every problem you practice has been set up so that check always passes.
+You can draw it. Draw 4 squares for the hundreds, 5 lines for the tens and 6 dots for the ones. Then cross out 2 squares, 3 lines and 4 dots. Count what is left.
 
-This topic is building toward the harder skill of **three-digit subtraction with regrouping** (borrowing), where a column does not have enough to subtract from. That skill is more complex, but it uses the same column structure. Getting comfortable with the no-regrouping version first means you know the framework before the exceptions are introduced. Think of these problems as the clean, predictable case that makes the messier case easier to understand when you reach it.
+Before you begin, look at each place. Ask yourself: is the upper digit as large as the lower one, or larger? If it is, there are enough.
+
+Now look at 456 − 238. The ones have too few, because you cannot take 8 away from 6.
+
+Look at 456 − 264. Here the tens have too few, because you cannot take 6 away from 5.
+
+Then you must not turn the digits round. You need to open a ten or a hundred.
+
+When two digits are equal, none are left in that place. Take 456 − 416 = 40. The 0 shows that no ones are left. You must write it.
+
+Now take 734 − 730 = 4. No hundreds are left and no tens are left. Zeros in front are not written, so you write only 4.
+
+When you are done, check with plus. Put the answer and what you took away together: 222 + 234 = 456. You get the number you started with, so it is right.

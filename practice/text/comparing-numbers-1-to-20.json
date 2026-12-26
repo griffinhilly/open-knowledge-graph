@@ -1,0 +1,116 @@
+{
+ "title": "Comparing numbers up to 20",
+ "intro": "Your child is learning to put <, > or = between two sides, and to read the line aloud. The equals sign says that both sides are the same amount.",
+ "errors": {
+  "misses-equal": {
+   "means": "Your child may not have worked out both sides.",
+   "next": "Work out each side and write the number under it."
+  },
+  "calls-them-equal": {
+   "means": "Your child may see the sign as a sign for work, not for the same amount.",
+   "next": "Ask, \"How much is the left side? How much is the right side?\""
+  },
+  "sign-the-other-way": {
+   "means": "Your child may know which is more, and not yet which way the sign goes.",
+   "next": "Point out that the wide side is at the larger number, then read the line aloud."
+  },
+  "reads-the-sign-backward": {
+   "means": "Your child may not know which way the sign goes.",
+   "next": "Show the wide side with your arms, then read from left to right."
+  },
+  "wants-a-sum-before-the-sign": {
+   "means": "Your child may think that the sign means: here comes the answer.",
+   "next": "Say \"is the same as\" instead of \"equals\"."
+  },
+  "takes-equal-for-next-to-each-other": {
+   "means": "Your child may not be minding what the sign says.",
+   "next": "Say \"is the same as\" and ask, \"Is that true?\""
+  },
+  "does-not-work-it-out": {
+   "means": "Your child may trust how the line looks.",
+   "next": "Work out each side together."
+  },
+  "reads-only-to-the-first-number": {
+   "means": "Your child may be reading only up to the first number after the sign.",
+   "next": "Cover the sign and ask, \"How much is on each side?\""
+  }
+ },
+ "tasks": {
+  "sums-on-both-sides": {
+   "title": "Sums on both sides",
+   "about": "This checks whether your child can put a sign between two sides."
+  },
+  "true-or-not-true": {
+   "title": "True or not true?",
+   "about": "This checks whether your child can tell if a line with a sign is true."
+  },
+  "your-arms-are-the-sign": {
+   "title": "Your arms are the sign",
+   "materials": "Two sheets of paper. Write {a} on one and {b} on the other, large, with a line under each number.",
+   "setup": "Lay {a} on the left and {b} on the right, with room for your child between them. Stand behind your child, so that you both see the same left.",
+   "say": "Say, \"Your arms are the sign. The wide side goes to the larger number. Your hands meet at the smaller one.\" Ask, \"How do you have to stand?\" Read it aloud together, from left to right. Then swap the two sheets and ask, \"What do your arms have to do now?\" Answer: {p}. The line is {s}. Read it as: {r}.",
+   "watch": [
+    {
+     "see": "Opens the arms to the smaller number.",
+     "means": "Your child may be mixing up the point and the wide side.",
+     "next": "Ask, \"Which number needs more room?\""
+    },
+    {
+     "see": "Shows it right and reads it from the right.",
+     "means": "Your child may not know where to begin.",
+     "next": "Put a finger at the left and read together."
+    },
+    {
+     "see": "Keeps the arms the same after the sheets change places.",
+     "means": "Your child may be going by the side, not by the number.",
+     "next": "Ask, \"Who gets the wide side now?\""
+    },
+    {
+     "see": "Makes both arms level for the same number.",
+     "means": "Your child sees what equals looks like.",
+     "next": "Ask, \"Can you find two more numbers for this sign?\""
+    }
+   ]
+  },
+  "make-it-the-same": {
+   "title": "Make it the same",
+   "materials": "Small paper squares: {b} for one row, {a} for the other, and as many more. Paper and pencil.",
+   "setup": "Lay a row of {a} squares and under it a row of {b}. Write {a} < {b}.",
+   "say": "Ask, \"How can you make both rows the same?\" Then, \"Find another way.\" And, \"Can you do it without adding any and without taking any off the table?\" Each time, write what is there now, with = between. Answer: add {d} to the short row, {v}. Or take {d} from the long row, {t}. The third way: {m}.",
+   "watch": [
+    {
+     "see": "Moves all {d} over.",
+     "means": "Then the other row is longer.",
+     "next": "Ask, \"Who has more now? How many should go over?\""
+    },
+    {
+     "see": "Counts both rows again after each change.",
+     "means": "Your child is being careful.",
+     "next": "Ask, \"Could you have known it before?\""
+    },
+    {
+     "see": "Finds one way and stops.",
+     "means": "One way is right already.",
+     "next": "Ask, \"What if you had no more squares to add?\""
+    },
+    {
+     "see": "Sees that moving only works when the difference can be shared in two.",
+     "means": "That is far ahead.",
+     "next": "Ask, \"Which other numbers work?\""
+    }
+   ],
+   "safety": "Small pieces are a choking risk for a child under 3 or one who mouths things. Count them out and back in."
+  }
+ },
+ "lines": {
+  "true": "Is this true? Tap one. Then tap the check mark.",
+  "true.yes.sign": "The wide side is at the larger number.",
+  "true.no.sign": "The wide side is at the smaller number, so the sign must be turned.",
+  "true.yes.same": "Both sides are the same number, and just that is what the sign says.",
+  "true.no.same": "The numbers are not the same.",
+  "true.yes.sum": "Both sides are the same amount.",
+  "true.no.sum": "Work out both sides. They are not the same amount.",
+  "true.yes": "Both sides fit the sign.",
+  "true.no": "The sides do not fit the sign."
+ }
+}

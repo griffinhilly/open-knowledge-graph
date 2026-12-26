@@ -1,0 +1,203 @@
+{
+ "title": "Making change",
+ "intro": "Your child is learning that change is the gap between the price and what was paid. You can find it by counting up from the price.",
+ "errors": {
+  "smaller-from-larger": {
+   "means": "Your child may be mixing up price and change, or writing the digits of the price straight down.",
+   "next": "Ask, \"What does the shop keep? What does the buyer get back?\""
+  },
+  "other-sum": {
+   "means": "Your child may have read past the sign and added the price to the payment.",
+   "next": "Ask, \"Can you get back more than you paid?\""
+  },
+  "forgets-the-broken-ten": {
+   "means": "Your child may be filling up the ones to ten and also the tens to a hundred, which gives ten too much.",
+   "next": "Check: 135 and 75, how much is that? For 200 − 135, the change is 65."
+  },
+  "ten-too-much": {
+   "means": "Your child may be filling up the ones to ten and also the tens to a hundred.",
+   "next": "Add price and change and ask, \"Is it 100?\""
+  },
+  "ten-too-little": {
+   "means": "Your child may have lost a ten while counting up.",
+   "next": "Add price and change and ask, \"Is it 100?\""
+  },
+  "gives-the-price": {
+   "means": "Your child may be mixing up price and change.",
+   "next": "Ask, \"What does the shop keep? What does the buyer get back?\""
+  },
+  "swaps-dime-and-nickel": {
+   "means": "Your child may be going by size. The nickel is larger and worth less.",
+   "next": "Say the worth of each coin while you point: 25, 10, 5, 1."
+  }
+ },
+ "tasks": {
+  "coins-for-the-change": {
+   "title": "Coins for the change",
+   "about": "This checks whether your child can find coins that make the change."
+  },
+  "back-from-two-dollars": {
+   "title": "Change from two dollars",
+   "about": "This checks whether your child can find the change from two dollars, in cents."
+  },
+  "up-or-take-away": {
+   "title": "Count up or take away?",
+   "materials": "Paper and pencil.",
+   "setup": "Two things in a play shop have made-up prices: one costs {p}¢, the other {q}¢. Each is paid with one dollar.",
+   "say": "Say, \"Do not work it out yet.\" Ask, \"For which one would you count up? For which one would you take away? Why?\" Then work both out. Check each one: are price and change together a dollar? Answer: {a}. The other way round is also right, only longer.",
+   "watch": [
+    {
+     "see": "Uses one way for both.",
+     "means": "That is right if the change is right.",
+     "next": "Do one of them the other way too and ask, \"Which was shorter?\""
+    },
+    {
+     "see": "Goes by how far the price is from a dollar.",
+     "means": "Your child may see the change as a gap.",
+     "next": "Ask, \"At which price would you change over?\""
+    },
+    {
+     "see": "Takes the dollar away from the price.",
+     "means": "Your child may be mixing up who gives and who gets.",
+     "next": "Play it once and ask, \"Who has the dollar at the start?\""
+    },
+    {
+     "see": "Leaves out the check.",
+     "means": "Your child may trust the first answer.",
+     "next": "Let your child pay the change back to the price."
+    }
+   ]
+  },
+  "two-dollars-on-the-table": {
+   "title": "Two dollars on the table",
+   "materials": "Paper and pencil.",
+   "setup": "A thing in a play shop costs {p}. It is paid with two $1 bills.",
+   "say": "First ask, \"Is the change more or less than one dollar? How can you tell?\" Then draw an empty line from {p} to $2 and jump up. Ask, \"How much is it? How can you check?\" Answer: {a}. The jumps are {u}.",
+   "watch": [
+    {
+     "see": "Works with one dollar only.",
+     "means": "Your child may not see that both bills were paid.",
+     "next": "Lay both bills down and ask, \"How much is there?\""
+    },
+    {
+     "see": "Says the change is one dollar and some more for a price above $1.",
+     "means": "Your child may be counting the dollars and the cents apart.",
+     "next": "Ask, \"How far is it from the price to $2?\""
+    },
+    {
+     "see": "Stops at the next ten cents.",
+     "means": "Your child may be losing track on the way.",
+     "next": "Write each jump above the line, then add the jumps."
+    },
+    {
+     "see": "Tells before working it out whether it is more than a dollar.",
+     "means": "Your child may see the size of the gap.",
+     "next": "Ask, \"Which price gives exactly one dollar back?\""
+    }
+   ]
+  },
+  "something-is-missing-in-the-drawer": {
+   "title": "Missing from the drawer",
+   "materials": "Coins, or paper rounds with 25¢, 10¢, 5¢ and 1¢ written on them. A paper dollar that you make yourselves.",
+   "setup": "Play shop: you buy something for {p}¢ and pay with the paper dollar. There are no {n} left in the drawer.",
+   "say": "Your child gives the change without {n}, counting up aloud from {p} to 100. Ask, \"How much is the change? Did it change because the {n} are gone? How would you do it if they were there?\" Answer: {ch}¢. One way without {n}: {a}. With all coins: {g}. Other coins are fine if they are worth {ch}¢.",
+   "watch": [
+    {
+     "see": "Says that there is no change without {n}.",
+     "means": "Your child may think one amount needs certain coins.",
+     "next": "Ask, \"Which coins could stand in for one of them?\""
+    },
+    {
+     "see": "Says the price once more with the first coin.",
+     "means": "Your child is counting the price as a step.",
+     "next": "Ask, \"How much is it once this coin lies there?\""
+    },
+    {
+     "see": "Reaches 100 and says the change is 100.",
+     "means": "Your child may be mixing up the end of the count and the change.",
+     "next": "Point to the coins on the table and ask, \"How much is that?\""
+    },
+    {
+     "see": "Swaps coins without starting again.",
+     "means": "Your child sees that the amount stays.",
+     "next": "Ask, \"How many coins fewer would it be with {n}?\""
+    }
+   ],
+   "safety": "Coins are a choking risk for a child under 3 or one who mouths things. Count them out and back in, and wash hands after. A swallowed coin, or maybe swallowed: call a doctor at once, also when your child seems fine. It could have been a button battery: emergency room at once. Trouble breathing, or cannot cough or talk: call 911 at once."
+  }
+ },
+ "lines": {
+  "back.p13": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p13.why": "13 and 7 is 20, and 80 more is 100. 7 + 80 = 87¢. That is 3 quarters, 1 dime, 2 pennies.",
+  "back.p15": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p15.why": "15 and 5 is 20, and 80 more is 100. 5 + 80 = 85¢. That is 3 quarters, 1 dime.",
+  "back.p16": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p16.why": "16 and 4 is 20, and 80 more is 100. 4 + 80 = 84¢. That is 3 quarters, 1 nickel, 4 pennies.",
+  "back.p17": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p17.why": "17 and 3 is 20, and 80 more is 100. 3 + 80 = 83¢. That is 3 quarters, 1 nickel, 3 pennies.",
+  "back.p21": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p21.why": "21 and 9 is 30, and 70 more is 100. 9 + 70 = 79¢. That is 3 quarters, 4 pennies.",
+  "back.p22": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p22.why": "22 and 8 is 30, and 70 more is 100. 8 + 70 = 78¢. That is 3 quarters, 3 pennies.",
+  "back.p23": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p23.why": "23 and 7 is 30, and 70 more is 100. 7 + 70 = 77¢. That is 3 quarters, 2 pennies.",
+  "back.p25": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p25.why": "25 and 5 is 30, and 70 more is 100. 5 + 70 = 75¢. That is 3 quarters.",
+  "back.p29": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p29.why": "29 and 1 is 30, and 70 more is 100. 1 + 70 = 71¢. That is 2 quarters, 2 dimes, 1 penny.",
+  "back.p31": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p31.why": "31 and 9 is 40, and 60 more is 100. 9 + 60 = 69¢. That is 2 quarters, 1 dime, 1 nickel, 4 pennies.",
+  "back.p33": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p33.why": "33 and 7 is 40, and 60 more is 100. 7 + 60 = 67¢. That is 2 quarters, 1 dime, 1 nickel, 2 pennies.",
+  "back.p36": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p36.why": "36 and 4 is 40, and 60 more is 100. 4 + 60 = 64¢. That is 2 quarters, 1 dime, 4 pennies.",
+  "back.p41": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p41.why": "41 and 9 is 50, and 50 more is 100. 9 + 50 = 59¢. That is 2 quarters, 1 nickel, 4 pennies.",
+  "back.p43": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p43.why": "43 and 7 is 50, and 50 more is 100. 7 + 50 = 57¢. That is 2 quarters, 1 nickel, 2 pennies.",
+  "back.p48": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p48.why": "48 and 2 is 50, and 50 more is 100. 2 + 50 = 52¢. That is 2 quarters, 2 pennies.",
+  "back.p49": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p49.why": "49 and 1 is 50, and 50 more is 100. 1 + 50 = 51¢. That is 2 quarters, 1 penny.",
+  "back.p51": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p51.why": "51 and 9 is 60, and 40 more is 100. 9 + 40 = 49¢. That is 1 quarter, 2 dimes, 4 pennies.",
+  "back.p52": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p52.why": "52 and 8 is 60, and 40 more is 100. 8 + 40 = 48¢. That is 1 quarter, 2 dimes, 3 pennies.",
+  "back.p55": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p55.why": "55 and 5 is 60, and 40 more is 100. 5 + 40 = 45¢. That is 1 quarter, 2 dimes.",
+  "back.p58": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p58.why": "58 and 2 is 60, and 40 more is 100. 2 + 40 = 42¢. That is 1 quarter, 1 dime, 1 nickel, 2 pennies.",
+  "back.p63": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p63.why": "63 and 7 is 70, and 30 more is 100. 7 + 30 = 37¢. That is 1 quarter, 1 dime, 2 pennies.",
+  "back.p72": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p72.why": "72 and 8 is 80, and 20 more is 100. 8 + 20 = 28¢. That is 1 quarter, 3 pennies.",
+  "back.p73": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p73.why": "73 and 7 is 80, and 20 more is 100. 7 + 20 = 27¢. That is 1 quarter, 2 pennies.",
+  "back.p74": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p74.why": "74 and 6 is 80, and 20 more is 100. 6 + 20 = 26¢. That is 1 quarter, 1 penny.",
+  "back.p75": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p75.why": "75 and 5 is 80, and 20 more is 100. 5 + 20 = 25¢. That is 1 quarter.",
+  "back.p76": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p76.why": "76 and 4 is 80, and 20 more is 100. 4 + 20 = 24¢. That is 2 dimes, 4 pennies.",
+  "back.p77": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p77.why": "77 and 3 is 80, and 20 more is 100. 3 + 20 = 23¢. That is 2 dimes, 3 pennies.",
+  "back.p78": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p78.why": "78 and 2 is 80, and 20 more is 100. 2 + 20 = 22¢. That is 2 dimes, 2 pennies.",
+  "back.p79": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p79.why": "79 and 1 is 80, and 20 more is 100. 1 + 20 = 21¢. That is 2 dimes, 1 penny.",
+  "back.p82": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p82.why": "82 and 8 is 90, and 10 more is 100. 8 + 10 = 18¢. That is 1 dime, 1 nickel, 3 pennies.",
+  "back.p85": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p85.why": "85 and 5 is 90, and 10 more is 100. 5 + 10 = 15¢. That is 1 dime, 1 nickel.",
+  "back.p91": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p91.why": "91 and 9 is 100, so the change is 9¢. That is 1 nickel, 4 pennies.",
+  "back.p92": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p92.why": "92 and 8 is 100, so the change is 8¢. That is 1 nickel, 3 pennies.",
+  "back.p93": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p93.why": "93 and 7 is 100, so the change is 7¢. That is 1 nickel, 2 pennies.",
+  "back.p94": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p94.why": "94 and 6 is 100, so the change is 6¢. That is 1 nickel, 1 penny.",
+  "back.p95": "Which coins are the right change? Tap one. Then tap the check mark.",
+  "back.p95.why": "95 and 5 is 100, so the change is 5¢. That is 1 nickel."
+ }
+}

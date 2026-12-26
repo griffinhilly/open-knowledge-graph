@@ -1,0 +1,889 @@
+{
+ "topic": "verb-tense-simple-past-present-future",
+ "understand": {
+  "three": "past tells of before now: we painted; present of now, of habits and of what is always true: we paint; future of later: we will paint, we are going to paint",
+  "present": "the present has three jobs: right now (the soup is hot), again and again (she runs every morning), always true (water freezes at 32 degrees Fahrenheit, 0 Celsius)",
+  "now": "for what somebody is doing just now, English mostly uses is with -ing: she is running; know, like, see, have stay simple: I know it",
+  "past": "-ed or a form of its own: painted, went",
+  "future": "the verb gets no ending for the future; will or going to helps, and the present with a time word works too: the bus leaves tomorrow",
+  "story": "people tell what happens in a book in the present: the fox steals the cheese"
+ },
+ "can": {
+  "when": {
+   "claim": "recognize",
+   "does": "finds the time word that the verb allows"
+  },
+  "jobs": {
+   "claim": "recognize",
+   "does": "tells the three jobs of the present apart"
+  },
+  "move": {
+   "claim": "produce",
+   "does": "moves one small story to another time"
+  },
+  "book": {
+   "claim": "transfer",
+   "does": "tells a book in the present and a day in the past"
+  }
+ },
+ "errors": {
+  "looks-like-now": {
+   "looks": "takes put or cut for the present",
+   "suggests": "these look the same in the past; with he or she the present has an s",
+   "next": "try he puts: is there an s here?"
+  },
+  "future-with-present-form": {
+   "looks": "says that leaves or is coming cannot go with tomorrow",
+   "suggests": "has learned: present form, present time",
+   "next": "say: the bus leaves tomorrow; it sounds right"
+  },
+  "mixes-before-and-after": {
+   "looks": "takes past for later or the other way",
+   "suggests": "may read only the noun",
+   "next": "point behind you for yesterday, ahead for tomorrow, and read again"
+  },
+  "state-is-now": {
+   "looks": "does not see that it is so at this moment",
+   "suggests": "may look for an action",
+   "next": "ask: is that so while I speak?"
+  },
+  "habit-for-now": {
+   "looks": "takes a habit for something that happens this minute, or the other way",
+   "suggests": "the present does both jobs",
+   "next": "ask: is she doing it while I speak?"
+  },
+  "truth-for-habit": {
+   "looks": "mixes up what somebody does often and what is always so",
+   "suggests": "both go on and on",
+   "next": "ask: could somebody decide to stop it?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-time-word",
+   "can": "when",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "when",
+    "groups": {
+     "y": "... yesterday.",
+     "n": "... at this very moment.",
+     "t": "... tomorrow."
+    },
+    "items": [
+     {
+      "t": "The bus left ___",
+      "g": "y",
+      "e": {
+       "n": "wrong-group",
+       "t": "mixes-before-and-after"
+      }
+     },
+     {
+      "t": "We painted the fence ___",
+      "g": "y",
+      "e": {
+       "n": "wrong-group",
+       "t": "mixes-before-and-after"
+      }
+     },
+     {
+      "t": "He put his bag away ___",
+      "g": "y",
+      "w": "same",
+      "e": {
+       "n": "looks-like-now",
+       "t": "mixes-before-and-after"
+      }
+     },
+     {
+      "t": "Omar found a coin ___",
+      "g": "y",
+      "e": {
+       "n": "wrong-group",
+       "t": "mixes-before-and-after"
+      }
+     },
+     {
+      "t": "It snowed ___",
+      "g": "y",
+      "e": {
+       "n": "wrong-group",
+       "t": "mixes-before-and-after"
+      }
+     },
+     {
+      "t": "She cut her own hair ___",
+      "g": "y",
+      "w": "same",
+      "e": {
+       "n": "looks-like-now",
+       "t": "mixes-before-and-after"
+      }
+     },
+     {
+      "t": "I was at the lake ___",
+      "g": "y",
+      "e": {
+       "n": "wrong-group",
+       "t": "mixes-before-and-after"
+      }
+     },
+     {
+      "t": "The twins ate all the plums ___",
+      "g": "y",
+      "e": {
+       "n": "wrong-group",
+       "t": "mixes-before-and-after"
+      }
+     },
+     {
+      "t": "He hit the ball over the roof ___",
+      "g": "y",
+      "w": "same",
+      "e": {
+       "n": "looks-like-now",
+       "t": "mixes-before-and-after"
+      }
+     },
+     {
+      "t": "Mei wrote to her aunt ___",
+      "g": "y",
+      "e": {
+       "n": "wrong-group",
+       "t": "mixes-before-and-after"
+      }
+     },
+     {
+      "t": "We had pancakes ___",
+      "g": "y",
+      "e": {
+       "n": "wrong-group",
+       "t": "mixes-before-and-after"
+      }
+     },
+     {
+      "t": "Nobody knew the answer ___",
+      "g": "y",
+      "e": {
+       "n": "wrong-group",
+       "t": "mixes-before-and-after"
+      }
+     },
+     {
+      "t": "The goat got out ___",
+      "g": "y",
+      "e": {
+       "n": "wrong-group",
+       "t": "mixes-before-and-after"
+      }
+     },
+     {
+      "t": "The wind shut the door ___",
+      "g": "y",
+      "w": "same",
+      "e": {
+       "n": "looks-like-now",
+       "t": "mixes-before-and-after"
+      }
+     },
+     {
+      "t": "I know the answer ___",
+      "g": "n",
+      "e": {
+       "y": "state-is-now",
+       "t": "state-is-now"
+      }
+     },
+     {
+      "t": "My feet are cold ___",
+      "g": "n",
+      "e": {
+       "y": "state-is-now",
+       "t": "state-is-now"
+      }
+     },
+     {
+      "t": "It is raining on our roof ___",
+      "g": "n",
+      "e": {
+       "y": "state-is-now",
+       "t": "state-is-now"
+      }
+     },
+     {
+      "t": "The baby is fast asleep ___",
+      "g": "n",
+      "e": {
+       "y": "state-is-now",
+       "t": "state-is-now"
+      }
+     },
+     {
+      "t": "I can hear an owl ___",
+      "g": "n",
+      "e": {
+       "y": "state-is-now",
+       "t": "state-is-now"
+      }
+     },
+     {
+      "t": "She looks very happy ___",
+      "g": "n",
+      "e": {
+       "y": "state-is-now",
+       "t": "state-is-now"
+      }
+     },
+     {
+      "t": "The soup smells good ___",
+      "g": "n",
+      "e": {
+       "y": "state-is-now",
+       "t": "state-is-now"
+      }
+     },
+     {
+      "t": "I need a drink of water ___",
+      "g": "n",
+      "e": {
+       "y": "state-is-now",
+       "t": "state-is-now"
+      }
+     },
+     {
+      "t": "We are standing in the rain ___",
+      "g": "n",
+      "e": {
+       "y": "state-is-now",
+       "t": "state-is-now"
+      }
+     },
+     {
+      "t": "There is a bird on your hat ___",
+      "g": "n",
+      "e": {
+       "y": "state-is-now",
+       "t": "state-is-now"
+      }
+     },
+     {
+      "t": "My tooth hurts ___",
+      "g": "n",
+      "e": {
+       "y": "state-is-now",
+       "t": "state-is-now"
+      }
+     },
+     {
+      "t": "I do not understand you ___",
+      "g": "n",
+      "e": {
+       "y": "state-is-now",
+       "t": "state-is-now"
+      }
+     },
+     {
+      "t": "The moon looks huge ___",
+      "g": "n",
+      "e": {
+       "y": "state-is-now",
+       "t": "state-is-now"
+      }
+     },
+     {
+      "t": "You are sitting on my scarf ___",
+      "g": "n",
+      "e": {
+       "y": "state-is-now",
+       "t": "state-is-now"
+      }
+     },
+     {
+      "t": "It will rain ___",
+      "g": "t",
+      "e": {
+       "y": "mixes-before-and-after",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "The bus leaves at noon ___",
+      "g": "t",
+      "w": "plan",
+      "e": {
+       "y": "mixes-before-and-after",
+       "n": "future-with-present-form"
+      }
+     },
+     {
+      "t": "We are going to paint the fence after lunch ___",
+      "g": "t",
+      "e": {
+       "y": "mixes-before-and-after",
+       "n": "future-with-present-form"
+      }
+     },
+     {
+      "t": "My cousins will come ___",
+      "g": "t",
+      "e": {
+       "y": "mixes-before-and-after",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "School starts again at eight ___",
+      "g": "t",
+      "w": "plan",
+      "e": {
+       "y": "mixes-before-and-after",
+       "n": "future-with-present-form"
+      }
+     },
+     {
+      "t": "I will call you ___",
+      "g": "t",
+      "e": {
+       "y": "mixes-before-and-after",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "She is going to write to her aunt at noon ___",
+      "g": "t",
+      "e": {
+       "y": "mixes-before-and-after",
+       "n": "future-with-present-form"
+      }
+     },
+     {
+      "t": "The shop will be closed ___",
+      "g": "t",
+      "e": {
+       "y": "mixes-before-and-after",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "Our train goes at six ___",
+      "g": "t",
+      "w": "plan",
+      "e": {
+       "y": "mixes-before-and-after",
+       "n": "future-with-present-form"
+      }
+     },
+     {
+      "t": "I promise that I will help you ___",
+      "g": "t",
+      "e": {
+       "y": "mixes-before-and-after",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "They are going to plant beans after school ___",
+      "g": "t",
+      "e": {
+       "y": "mixes-before-and-after",
+       "n": "future-with-present-form"
+      }
+     },
+     {
+      "t": "There will be cake ___",
+      "g": "t",
+      "e": {
+       "y": "mixes-before-and-after",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "Dad will cut my hair ___",
+      "g": "t",
+      "e": {
+       "y": "mixes-before-and-after",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "We will know the answer ___",
+      "g": "t",
+      "e": {
+       "y": "mixes-before-and-after",
+       "n": "wrong-group"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-jobs-of-the-present",
+   "can": "jobs",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "jobs",
+    "groups": {
+     "n": "what is going on right now",
+     "h": "what somebody does again and again",
+     "a": "what is always true"
+    },
+    "items": [
+     {
+      "t": "Shh, the baby is sleeping.",
+      "g": "n",
+      "e": {
+       "h": "habit-for-now"
+      }
+     },
+     {
+      "t": "Look, the kite is stuck in the tree!",
+      "g": "n",
+      "e": {
+       "h": "habit-for-now"
+      }
+     },
+     {
+      "t": "I hear somebody at the door.",
+      "g": "n",
+      "e": {
+       "h": "habit-for-now"
+      }
+     },
+     {
+      "t": "Wait, my shoe is untied.",
+      "g": "n",
+      "e": {
+       "h": "habit-for-now"
+      }
+     },
+     {
+      "t": "The pot is boiling over!",
+      "g": "n",
+      "e": {
+       "h": "habit-for-now"
+      }
+     },
+     {
+      "t": "Listen, she is singing.",
+      "g": "n",
+      "e": {
+       "h": "habit-for-now"
+      }
+     },
+     {
+      "t": "There is a wasp on your sleeve.",
+      "g": "n",
+      "e": {
+       "h": "habit-for-now"
+      }
+     },
+     {
+      "t": "I see a boat out there.",
+      "g": "n",
+      "e": {
+       "h": "habit-for-now"
+      }
+     },
+     {
+      "t": "Look, the bus is coming!",
+      "g": "n",
+      "e": {
+       "h": "habit-for-now"
+      }
+     },
+     {
+      "t": "We are lost.",
+      "g": "n",
+      "e": {
+       "h": "habit-for-now"
+      }
+     },
+     {
+      "t": "Help, I am stuck in this sweater!",
+      "g": "n",
+      "e": {
+       "h": "habit-for-now"
+      }
+     },
+     {
+      "t": "The cat is on the table again!",
+      "g": "n",
+      "e": {
+       "h": "habit-for-now"
+      }
+     },
+     {
+      "t": "My hands are sticky.",
+      "g": "n",
+      "e": {
+       "h": "habit-for-now"
+      }
+     },
+     {
+      "t": "You are standing on my foot.",
+      "g": "n",
+      "e": {
+       "h": "habit-for-now"
+      }
+     },
+     {
+      "t": "She runs every morning.",
+      "g": "h",
+      "e": {
+       "n": "habit-for-now",
+       "a": "truth-for-habit"
+      }
+     },
+     {
+      "t": "Omar drinks tea after lunch.",
+      "g": "h",
+      "e": {
+       "n": "habit-for-now",
+       "a": "truth-for-habit"
+      }
+     },
+     {
+      "t": "We visit Grandma on Sundays.",
+      "g": "h",
+      "e": {
+       "n": "habit-for-now",
+       "a": "truth-for-habit"
+      }
+     },
+     {
+      "t": "My brother bites his nails.",
+      "g": "h",
+      "e": {
+       "n": "habit-for-now",
+       "a": "truth-for-habit"
+      }
+     },
+     {
+      "t": "Dad sings in the shower.",
+      "g": "h",
+      "e": {
+       "n": "habit-for-now",
+       "a": "truth-for-habit"
+      }
+     },
+     {
+      "t": "I walk to school.",
+      "g": "h",
+      "e": {
+       "n": "habit-for-now",
+       "a": "truth-for-habit"
+      }
+     },
+     {
+      "t": "Our dog barks at the mail truck each day.",
+      "g": "h",
+      "e": {
+       "n": "habit-for-now",
+       "a": "truth-for-habit"
+      }
+     },
+     {
+      "t": "They play cards on rainy days.",
+      "g": "h",
+      "e": {
+       "n": "habit-for-now",
+       "a": "truth-for-habit"
+      }
+     },
+     {
+      "t": "My aunt works at night.",
+      "g": "h",
+      "e": {
+       "n": "habit-for-now",
+       "a": "truth-for-habit"
+      }
+     },
+     {
+      "t": "He always forgets his gloves.",
+      "g": "h",
+      "e": {
+       "n": "habit-for-now",
+       "a": "truth-for-habit"
+      }
+     },
+     {
+      "t": "We often eat rice.",
+      "g": "h",
+      "e": {
+       "n": "habit-for-now",
+       "a": "truth-for-habit"
+      }
+     },
+     {
+      "t": "The twins feed the hens before school.",
+      "g": "h",
+      "e": {
+       "n": "habit-for-now",
+       "a": "truth-for-habit"
+      }
+     },
+     {
+      "t": "Rosa plays the drums twice a week.",
+      "g": "h",
+      "e": {
+       "n": "habit-for-now",
+       "a": "truth-for-habit"
+      }
+     },
+     {
+      "t": "I read in bed most nights.",
+      "g": "h",
+      "e": {
+       "n": "habit-for-now",
+       "a": "truth-for-habit"
+      }
+     },
+     {
+      "t": "Water freezes at 0 degrees Celsius.",
+      "g": "a",
+      "e": {
+       "h": "truth-for-habit"
+      }
+     },
+     {
+      "t": "Two and two make four.",
+      "g": "a",
+      "e": {
+       "h": "truth-for-habit"
+      }
+     },
+     {
+      "t": "The sun is a star.",
+      "g": "a",
+      "e": {
+       "h": "truth-for-habit"
+      }
+     },
+     {
+      "t": "Spiders have eight legs.",
+      "g": "a",
+      "e": {
+       "h": "truth-for-habit"
+      }
+     },
+     {
+      "t": "A triangle has three sides.",
+      "g": "a",
+      "e": {
+       "h": "truth-for-habit"
+      }
+     },
+     {
+      "t": "Ice is frozen water.",
+      "g": "a",
+      "e": {
+       "h": "truth-for-habit"
+      }
+     },
+     {
+      "t": "The earth goes around the sun.",
+      "g": "a",
+      "e": {
+       "h": "truth-for-habit"
+      }
+     },
+     {
+      "t": "An hour has sixty minutes.",
+      "g": "a",
+      "e": {
+       "h": "truth-for-habit"
+      }
+     },
+     {
+      "t": "February comes after January.",
+      "g": "a",
+      "e": {
+       "h": "truth-for-habit"
+      }
+     },
+     {
+      "t": "Ten is more than nine.",
+      "g": "a",
+      "e": {
+       "h": "truth-for-habit"
+      }
+     },
+     {
+      "t": "Whales are mammals.",
+      "g": "a",
+      "e": {
+       "h": "truth-for-habit"
+      }
+     },
+     {
+      "t": "A week has seven days.",
+      "g": "a",
+      "e": {
+       "h": "truth-for-habit"
+      }
+     },
+     {
+      "t": "Iron is a metal.",
+      "g": "a",
+      "e": {
+       "h": "truth-for-habit"
+      }
+     },
+     {
+      "t": "Penguins are birds.",
+      "g": "a",
+      "e": {
+       "h": "truth-for-habit"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "move-the-story",
+   "can": "move",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Yesterday Lin went to the pond. She saw a frog and took a photo of it.",
+      "a": "every day Lin goes to the pond; she sees a frog and takes a photo of it",
+      "b": "tomorrow Lin will go to the pond; she will see a frog and take a photo of it"
+     },
+     {
+      "s": "Yesterday the bus broke down. We got out and pushed it.",
+      "a": "every day the bus breaks down; we get out and push it",
+      "b": "tomorrow the bus will break down; we will get out and push it"
+     },
+     {
+      "s": "Yesterday my brother cooked soup. It tasted like tea, and we ate it all.",
+      "a": "every day my brother cooks soup; it tastes like tea, and we eat it all",
+      "b": "tomorrow my brother will cook soup; it will taste like tea, and we will eat it all"
+     }
+    ]
+   },
+   "materials": "none; paper if you like",
+   "setup": "read aloud: {s}",
+   "ask": "child tells it as if it happened every day | one way: {a} | then as a plan or a guess about tomorrow | one way: {b} | ask: which words did you have to change? which one was the hardest? | ask: which of the three is the funniest? | then child tells you one, and you move it",
+   "watch": [
+    {
+     "see": "changes only the time word",
+     "means": "the verb must move with it",
+     "next": "say the first line together: every day Lin goes ..."
+    },
+    {
+     "see": "says will only once",
+     "means": "right: will can hold for both verbs: she will see a frog and take a photo",
+     "next": "fine, go on"
+    },
+    {
+     "see": "uses going to",
+     "means": "just as good",
+     "next": "ask: what is the difference for you?"
+    },
+    {
+     "see": "says goed or taked",
+     "means": "uses the main rule",
+     "next": "say it back: went, took"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "my-day-and-my-book",
+   "can": "book",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "a story that both of you know",
+      "e": "A fox sees a crow with cheese. It asks the crow to sing."
+     },
+     {
+      "b": "a film",
+      "e": "A girl finds a robot in the shed. Nobody believes her."
+     },
+     {
+      "b": "a picture book",
+      "e": "A bear wants to sleep. A mouse plays the drum."
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: tell me what happened to you this morning, in three sentences | then: tell me what happens in this: {b}",
+   "ask": "listen to the verbs | ask: in which time did you tell your morning? in which time the story? | say: many people tell what is in a book in the present, for it is there each time you open it | for example: {e} | child tells the story again in the past: does that work too? yes | ask: which one would you choose for the back of a book?",
+   "watch": [
+    {
+     "see": "tells both in the past",
+     "means": "quite right too",
+     "next": "read the back of a book together: which time does it use?"
+    },
+    {
+     "see": "uses the present for the book without noticing",
+     "means": "has heard it often",
+     "next": "point it out: you said the fox sees"
+    },
+    {
+     "see": "mixes both times in one story",
+     "means": "happens easily in talk",
+     "next": "let child choose one and tell it again"
+    },
+    {
+     "see": "tells the morning in the present, to make it lively",
+     "means": "tellers do that on purpose",
+     "next": "ask: how long can you keep it up?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "had, has, was with -ing": "verb-tense has them",
+  "staying in one time": "tense-consistency",
+  "forms such as went and gone": "irregular-verb-forms-common"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/grammar/verb_tenses/verb_tense_consistency.html",
+  "https://en.wikipedia.org/wiki/English_irregular_verbs"
+ ],
+ "lines": {
+  "when": "which words can end the sentence?",
+  "when.y": "the verb tells of something that is over",
+  "when.n": "the verb tells how it is at this moment",
+  "when.t": "the verb, with its helper or its plan, tells of something still to come",
+  "when.same": "this verb looks the same in the past; for now it would be another form or another sentence",
+  "when.plan": "the form is the present, and still it tells of a plan for later: buses, trains and schools go by plan",
+  "jobs": "each sentence is in the present; what does it tell?",
+  "jobs.n": "it is so while somebody says it, and it may soon be over",
+  "jobs.h": "a habit: it does not say that it happens at this very moment",
+  "jobs.a": "a fact: it does not depend on the day or on who does it"
+ }
+}

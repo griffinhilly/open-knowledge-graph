@@ -1,0 +1,97 @@
+{
+ "title": "Taking away across a zero",
+ "intro": "Your child is learning to take away when there are no tens to open: first a hundred is opened, then one of its tens. Minus and plus undo each other, so plus can check the answer.",
+ "errors": {
+  "smaller-from-larger": {
+   "means": "Your child may be turning a column round when the top digit is too small.",
+   "next": "Ask, \"Which number do you take away from?\" Check with plus: add the answer and what was taken away."
+  },
+  "forgets-the-broken-ten": {
+   "means": "Your child may leave 10 tens standing, though one was opened for the ones. For 400 − 163 that gives 247.",
+   "next": "Draw 10 lines and open one into dots. Ask, \"How many lines stay?\""
+  },
+  "other-sum": {
+   "means": "Your child may have read past the sign.",
+   "next": "Ask, \"Can the answer be larger than the number you started with?\""
+  },
+  "uses-the-sign-it-sees": {
+   "means": "Your child may be doing the sign in sight, though the start number is missing.",
+   "next": "Ask, \"Must the start number be larger or smaller than what is left?\""
+  },
+  "one-off": {
+   "means": "Your child may have lost count, or typed the wrong number.",
+   "next": "Work it out once more in another way."
+  }
+ },
+ "tasks": {
+  "no-tens-to-open": {
+   "title": "No tens to open",
+   "about": "This checks whether your child can take away when the tens are empty."
+  },
+  "how-many-were-there-at-first": {
+   "title": "How many at first?",
+   "about": "This checks whether your child can find the number that was there at first."
+  },
+  "prove-it-with-plus": {
+   "title": "Prove it with plus",
+   "materials": "Paper and pencil.",
+   "setup": "Write three take-aways that somebody else has worked out: {l}.",
+   "say": "Say, \"One of them is wrong. Find it, but do not take away, only add.\" Ask, \"Which numbers do you add? What must come out?\" Then work out the wrong one yourself. Ask, \"What may have happened there?\" Answer: {w} is wrong, because {c}. The right answer is {r}. What happened: {sl}.",
+   "watch": [
+    {
+     "see": "Works out all three again with minus.",
+     "means": "Your child may not trust the check.",
+     "next": "Say, \"Only plus is allowed. What goes with what?\""
+    },
+    {
+     "see": "Adds the first two numbers.",
+     "means": "Your child may not know which numbers belong together.",
+     "next": "Tell it as a story: something was taken away, so put it back."
+    },
+    {
+     "see": "Finds it by looking at the ones only.",
+     "means": "That is quick, but it does not find every slip.",
+     "next": "Ask, \"Could the ones be right and the hundreds wrong?\""
+    },
+    {
+     "see": "Says how the slip came about.",
+     "means": "Your child is thinking like a detective.",
+     "next": "Let your child make a set of three for you."
+    }
+   ],
+   "values": {
+    "735 − 218 = 517; 624 − 187 = 447; 503 − 246 = 257": "735 − 218 = 517, 624 − 187 = 447 and 503 − 246 = 257",
+    "812 − 345 = 467; 400 − 163 = 363; 671 − 290 = 381": "812 − 345 = 467, 400 − 163 = 363 and 671 − 290 = 381",
+    "900 − 475 = 425; 536 − 178 = 458; 724 − 361 = 363": "900 − 475 = 425, 536 − 178 = 458 and 724 − 361 = 363"
+   }
+  },
+  "down-past-the-full-hundred": {
+   "title": "Count down past a hundred",
+   "materials": "You need nothing. Keep paper and pencil within reach.",
+   "setup": "Do this on a walk or at the table, taking turns.",
+   "say": "Say, \"We count down from {s}, always {k} less. You say one number, I say the next.\" Go on for a while, past the full hundred. Then ask, \"Where did more than one digit change at once? Why there?\" Write down the two numbers next to each other. Answer: the count goes {l}. Look {x}: {y}.",
+   "watch": [
+    {
+     "see": "Stops at the full hundred.",
+     "means": "Your child may not know what comes below it.",
+     "next": "Ask, \"What is one less than ten? Ten less than a hundred?\""
+    },
+    {
+     "see": "Goes on with the wrong hundred, such as 390 and then 480.",
+     "means": "Your child may be losing the hundreds.",
+     "next": "Write the last three numbers down."
+    },
+    {
+     "see": "Can say where the 9 comes from.",
+     "means": "Your child understands what happens at a zero.",
+     "next": "Ask, \"What will happen at the next full hundred?\""
+    },
+    {
+     "see": "Counts down without trouble.",
+     "means": "Your child may be ready for more.",
+     "next": "Take a larger step, or start above a thousand."
+    }
+   ]
+  }
+ }
+}

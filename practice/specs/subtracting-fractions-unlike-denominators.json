@@ -1,0 +1,1311 @@
+{
+ "topic": "subtracting-fractions-unlike-denominators",
+ "understand": {
+  "same": "parts must be the same size before you can count them: cut both into like parts",
+  "keep": "cutting finer changes the name, not the amount: 3/4 is 9/12",
+  "top": "then only the top numbers are taken away; the bottom number is the size of a part",
+  "trade": "if the first fraction is too small, trade one whole for parts",
+  "size": "a difference can never be larger than the number you started with"
+ },
+ "can": {
+  "less": {
+   "claim": "produce",
+   "does": "takes away fractions and mixed numbers with unlike bottoms"
+  },
+  "half": {
+   "claim": "recognize",
+   "does": "judges whether the difference is more or less than a half"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "sees how a wrong answer came about"
+  },
+  "strips": {
+   "claim": "explain",
+   "does": "shows a difference with two strips and like parts"
+  },
+  "trade": {
+   "claim": "produce",
+   "does": "trades a whole on a drawing"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "finds how much more in a real story"
+  }
+ },
+ "errors": {
+  "takes-top-and-bottom-apart": {
+   "looks": "takes tops from tops and bottoms from bottoms",
+   "suggests": "may see a fraction as two separate numbers",
+   "next": "ask: can the answer be that large? lay two strips side by side"
+  },
+  "changes-the-bottom-only": {
+   "looks": "writes the new bottom but keeps the old tops",
+   "suggests": "may know the rule for the bottom, not what happens to the parts",
+   "next": "if you cut each part into 3, how many parts do you have now?"
+  },
+  "other-sum": {
+   "looks": "adds",
+   "suggests": "may have read the sign wrongly, or just learned adding",
+   "next": "point to the sign: more or less than before?"
+  },
+  "smaller-from-larger": {
+   "looks": "takes the smaller fraction from the larger, whichever comes first",
+   "suggests": "may avoid the trade",
+   "next": "the second fraction is larger: open one whole"
+  },
+  "forgets-the-trade": {
+   "looks": "one whole too many",
+   "suggests": "may forget that a whole was opened",
+   "next": "cross out the whole number when you trade and write one less"
+  },
+  "guesses-the-size": {
+   "looks": "is off with the size",
+   "suggests": "may not compare with a half",
+   "next": "ask of each number: is it near 0, near a half or near 1?"
+  },
+  "doubts-a-right-one": {
+   "looks": "says that a right answer is wrong",
+   "suggests": "may expect a mistake",
+   "next": "write both with the same bottom and check"
+  },
+  "believes-a-wrong-one": {
+   "looks": "accepts a wrong answer",
+   "suggests": "may not check the size",
+   "next": "ask: add it back: do you get the first number?"
+  },
+  "takes-one-slip-for-the-other": {
+   "looks": "sees that it is wrong, not how",
+   "suggests": "half of the way",
+   "next": "try it: take the bottoms apart; does this answer come out?"
+  },
+  "trades-twice": {
+   "looks": "the answer is one whole too small",
+   "suggests": "may have traded the same whole twice",
+   "next": "add back: do you get the first number?"
+  },
+  "loses-the-old-part": {
+   "looks": "opens one whole, but forgets the part that was there before",
+   "suggests": "may write only the parts of the opened whole",
+   "next": "ask: how many parts did you have before you opened the whole? put them together"
+  }
+ },
+ "lines": {
+  "less.less": "What is the answer?",
+  "less.less.why": "cut both into parts of the same size, so the bottoms are alike; then take the tops away",
+  "less.trade": "What is the answer?",
+  "less.trade.why": "make the bottoms alike; the first fraction is too small, so trade one whole for parts; then take away",
+  "half": "Do not work it out if you do not have to. How large is the difference?",
+  "half.lo": "compare with a half: the gap between the two is smaller than that",
+  "half.half": "write both with the same bottom: the gap is exactly a half",
+  "half.hi": "compare with a half: the gap between the two is larger than that",
+  "how": "How did somebody get this answer?",
+  "how.ok": "like parts first, then the tops: that is right",
+  "how.apart": "the bottoms were taken away too, as if a fraction were two separate numbers",
+  "how.bottom": "the bottom is new, but the tops are the old ones: more parts means more of them to count"
+ },
+ "tasks": [
+  {
+   "id": "make-the-parts-alike",
+   "can": "less",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "less",
+    "items": [
+     {
+      "id": "less",
+      "show": "2/3 − 4/9",
+      "a": "2/9",
+      "no": {
+       "2/6": "takes-top-and-bottom-apart",
+       "1 1/9": "other-sum"
+      }
+     },
+     {
+      "id": "less",
+      "show": "3/7 − 1/4",
+      "a": "5/28",
+      "no": {
+       "2/3": "takes-top-and-bottom-apart",
+       "2/28": "changes-the-bottom-only"
+      }
+     },
+     {
+      "id": "trade",
+      "show": "6 1/8 − 2 1/2",
+      "a": "3 5/8",
+      "no": {
+       "2 5/8": "trades-twice",
+       "3 1/2": "loses-the-old-part"
+      }
+     },
+     {
+      "id": "less",
+      "show": "5/7 − 1/2",
+      "a": "3/14",
+      "no": {
+       "4/14": "changes-the-bottom-only",
+       "1 3/14": "other-sum"
+      }
+     },
+     {
+      "id": "less",
+      "show": "10/11 − 1/2",
+      "a": "9/22",
+      "no": {
+       "9/9": "takes-top-and-bottom-apart",
+       "1 9/22": "other-sum"
+      }
+     },
+     {
+      "id": "trade",
+      "show": "3 1/2 − 1 2/3",
+      "a": "1 5/6",
+      "no": {
+       "5/6": "trades-twice",
+       "1 1/3": "loses-the-old-part"
+      }
+     },
+     {
+      "id": "less",
+      "show": "2/3 − 3/10",
+      "a": "11/30",
+      "no": {
+       "1/7": "takes-top-and-bottom-apart",
+       "29/30": "other-sum"
+      }
+     },
+     {
+      "id": "less",
+      "show": "5/6 − 1/4",
+      "a": "7/12",
+      "no": {
+       "4/2": "takes-top-and-bottom-apart",
+       "4/12": "changes-the-bottom-only"
+      }
+     },
+     {
+      "id": "trade",
+      "show": "7 1/4 − 4 2/3",
+      "a": "2 7/12",
+      "no": {
+       "1 7/12": "trades-twice",
+       "2 1/3": "loses-the-old-part"
+      }
+     },
+     {
+      "id": "less",
+      "show": "5/6 − 3/5",
+      "a": "7/30",
+      "no": {
+       "2/1": "takes-top-and-bottom-apart",
+       "1 13/30": "other-sum"
+      }
+     },
+     {
+      "id": "less",
+      "show": "4/7 − 1/3",
+      "a": "5/21",
+      "no": {
+       "3/21": "changes-the-bottom-only",
+       "19/21": "other-sum"
+      }
+     },
+     {
+      "id": "trade",
+      "show": "5 3/7 − 1 1/2",
+      "a": "3 13/14",
+      "no": {
+       "2 13/14": "trades-twice",
+       "3 1/2": "loses-the-old-part"
+      }
+     },
+     {
+      "id": "less",
+      "show": "3/5 − 2/7",
+      "a": "11/35",
+      "no": {
+       "1/2": "takes-top-and-bottom-apart",
+       "1/35": "changes-the-bottom-only"
+      }
+     },
+     {
+      "id": "less",
+      "show": "2/3 − 1/2",
+      "a": "1/6",
+      "no": {
+       "1/1": "takes-top-and-bottom-apart",
+       "1 1/6": "other-sum"
+      }
+     },
+     {
+      "id": "trade",
+      "show": "5 1/4 − 2 2/3",
+      "a": "2 7/12",
+      "no": {
+       "1 7/12": "trades-twice",
+       "2 1/3": "loses-the-old-part"
+      }
+     },
+     {
+      "id": "less",
+      "show": "3/4 − 2/5",
+      "a": "7/20",
+      "no": {
+       "1/20": "changes-the-bottom-only",
+       "1 3/20": "other-sum"
+      }
+     },
+     {
+      "id": "less",
+      "show": "1/2 − 2/11",
+      "a": "7/22",
+      "no": {
+       "1/9": "takes-top-and-bottom-apart",
+       "15/22": "other-sum"
+      }
+     },
+     {
+      "id": "trade",
+      "show": "4 2/3 − 1 3/4",
+      "a": "2 11/12",
+      "no": {
+       "3 1/12": "smaller-from-larger",
+       "3 11/12": "forgets-the-trade"
+      }
+     },
+     {
+      "id": "less",
+      "show": "3/4 − 2/3",
+      "a": "1/12",
+      "no": {
+       "1/1": "takes-top-and-bottom-apart",
+       "1 5/12": "other-sum"
+      }
+     },
+     {
+      "id": "less",
+      "show": "7/8 − 5/12",
+      "a": "11/24",
+      "no": {
+       "2/4": "takes-top-and-bottom-apart",
+       "1 7/24": "other-sum"
+      }
+     },
+     {
+      "id": "trade",
+      "show": "7 1/2 − 2 3/4",
+      "a": "4 3/4",
+      "no": {
+       "5 3/4": "forgets-the-trade",
+       "3 3/4": "trades-twice"
+      }
+     },
+     {
+      "id": "less",
+      "show": "5/6 − 3/4",
+      "a": "1/12",
+      "no": {
+       "2/2": "takes-top-and-bottom-apart",
+       "2/12": "changes-the-bottom-only"
+      }
+     },
+     {
+      "id": "less",
+      "show": "4/5 − 1/2",
+      "a": "3/10",
+      "no": {
+       "3/3": "takes-top-and-bottom-apart",
+       "1 3/10": "other-sum"
+      }
+     },
+     {
+      "id": "trade",
+      "show": "8 1/3 − 6 4/7",
+      "a": "1 16/21",
+      "no": {
+       "2 5/21": "smaller-from-larger",
+       "2 16/21": "forgets-the-trade"
+      }
+     },
+     {
+      "id": "less",
+      "show": "4/7 − 1/2",
+      "a": "1/14",
+      "no": {
+       "3/14": "changes-the-bottom-only",
+       "1 1/14": "other-sum"
+      }
+     },
+     {
+      "id": "less",
+      "show": "5/8 − 1/3",
+      "a": "7/24",
+      "no": {
+       "4/5": "takes-top-and-bottom-apart",
+       "4/24": "changes-the-bottom-only"
+      }
+     },
+     {
+      "id": "trade",
+      "show": "4 1/5 − 1 2/3",
+      "a": "2 8/15",
+      "no": {
+       "3 7/15": "smaller-from-larger",
+       "1 8/15": "trades-twice"
+      }
+     },
+     {
+      "id": "less",
+      "show": "1/2 − 2/9",
+      "a": "5/18",
+      "no": {
+       "1/7": "takes-top-and-bottom-apart",
+       "13/18": "other-sum"
+      }
+     },
+     {
+      "id": "less",
+      "show": "2/5 − 1/10",
+      "a": "3/10",
+      "no": {
+       "1/5": "takes-top-and-bottom-apart",
+       "1/10": "changes-the-bottom-only"
+      }
+     },
+     {
+      "id": "trade",
+      "show": "8 2/3 − 3 4/5",
+      "a": "4 13/15",
+      "no": {
+       "5 2/15": "smaller-from-larger",
+       "5 13/15": "forgets-the-trade"
+      }
+     },
+     {
+      "id": "less",
+      "show": "5/6 − 1/12",
+      "a": "3/4",
+      "no": {
+       "4/6": "takes-top-and-bottom-apart",
+       "4/12": "changes-the-bottom-only"
+      }
+     },
+     {
+      "id": "less",
+      "show": "4/5 − 3/10",
+      "a": "1/2",
+      "no": {
+       "1/5": "takes-top-and-bottom-apart",
+       "1/10": "changes-the-bottom-only"
+      }
+     },
+     {
+      "id": "trade",
+      "show": "7 1/3 − 1 3/7",
+      "a": "5 19/21",
+      "no": {
+       "6 19/21": "forgets-the-trade",
+       "4 19/21": "trades-twice"
+      }
+     },
+     {
+      "id": "less",
+      "show": "5/6 − 4/9",
+      "a": "7/18",
+      "no": {
+       "1/3": "takes-top-and-bottom-apart",
+       "1/18": "changes-the-bottom-only"
+      }
+     },
+     {
+      "id": "less",
+      "show": "2/3 − 1/9",
+      "a": "5/9",
+      "no": {
+       "1/6": "takes-top-and-bottom-apart",
+       "1/9": "changes-the-bottom-only"
+      }
+     },
+     {
+      "id": "trade",
+      "show": "5 1/5 − 2 1/3",
+      "a": "2 13/15",
+      "no": {
+       "3 2/15": "smaller-from-larger",
+       "3 13/15": "forgets-the-trade"
+      }
+     },
+     {
+      "id": "less",
+      "show": "3/4 − 1/9",
+      "a": "23/36",
+      "no": {
+       "2/5": "takes-top-and-bottom-apart",
+       "2/36": "changes-the-bottom-only"
+      }
+     },
+     {
+      "id": "less",
+      "show": "4/5 − 3/8",
+      "a": "17/40",
+      "no": {
+       "1/3": "takes-top-and-bottom-apart",
+       "1/40": "changes-the-bottom-only"
+      }
+     },
+     {
+      "id": "trade",
+      "show": "8 1/8 − 5 1/2",
+      "a": "2 5/8",
+      "no": {
+       "3 3/8": "smaller-from-larger",
+       "1 5/8": "trades-twice"
+      }
+     },
+     {
+      "id": "less",
+      "show": "2/3 − 1/8",
+      "a": "13/24",
+      "no": {
+       "1/5": "takes-top-and-bottom-apart",
+       "1/24": "changes-the-bottom-only"
+      }
+     },
+     {
+      "id": "less",
+      "show": "3/4 − 1/10",
+      "a": "13/20",
+      "no": {
+       "2/6": "takes-top-and-bottom-apart",
+       "2/20": "changes-the-bottom-only"
+      }
+     },
+     {
+      "id": "trade",
+      "show": "5 1/5 − 1 1/3",
+      "a": "3 13/15",
+      "no": {
+       "4 13/15": "forgets-the-trade",
+       "2 13/15": "trades-twice"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "more-or-less-than-a-half",
+   "can": "half",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "half",
+    "groups": {
+     "lo": "less than 1/2",
+     "half": "exactly 1/2",
+     "hi": "more than 1/2"
+    },
+    "items": [
+     {
+      "g": "lo",
+      "t": "5/7 − 1/3",
+      "e": {
+       "half": "guesses-the-size",
+       "hi": "takes-top-and-bottom-apart"
+      }
+     },
+     {
+      "g": "lo",
+      "t": "3/4 − 3/8",
+      "e": {
+       "half": "guesses-the-size",
+       "hi": "guesses-the-size"
+      }
+     },
+     {
+      "g": "lo",
+      "t": "8/12 − 1/4",
+      "e": {
+       "half": "guesses-the-size",
+       "hi": "takes-top-and-bottom-apart"
+      }
+     },
+     {
+      "g": "lo",
+      "t": "3/4 − 1/3",
+      "e": {
+       "half": "guesses-the-size",
+       "hi": "takes-top-and-bottom-apart"
+      }
+     },
+     {
+      "g": "lo",
+      "t": "3/4 − 2/5",
+      "e": {
+       "half": "guesses-the-size",
+       "hi": "takes-top-and-bottom-apart"
+      }
+     },
+     {
+      "g": "lo",
+      "t": "8/10 − 1/3",
+      "e": {
+       "half": "guesses-the-size",
+       "hi": "takes-top-and-bottom-apart"
+      }
+     },
+     {
+      "g": "lo",
+      "t": "8/12 − 2/9",
+      "e": {
+       "half": "guesses-the-size",
+       "hi": "takes-top-and-bottom-apart"
+      }
+     },
+     {
+      "g": "lo",
+      "t": "1/2 − 1/7",
+      "e": {
+       "half": "guesses-the-size",
+       "hi": "guesses-the-size"
+      }
+     },
+     {
+      "g": "lo",
+      "t": "2/3 − 2/10",
+      "e": {
+       "half": "guesses-the-size",
+       "hi": "guesses-the-size"
+      }
+     },
+     {
+      "g": "lo",
+      "t": "1/2 − 1/6",
+      "e": {
+       "half": "guesses-the-size",
+       "hi": "guesses-the-size"
+      }
+     },
+     {
+      "g": "lo",
+      "t": "8/11 − 1/3",
+      "e": {
+       "half": "guesses-the-size",
+       "hi": "takes-top-and-bottom-apart"
+      }
+     },
+     {
+      "g": "lo",
+      "t": "3/4 − 4/12",
+      "e": {
+       "half": "guesses-the-size",
+       "hi": "guesses-the-size"
+      }
+     },
+     {
+      "g": "half",
+      "t": "8/12 − 1/6",
+      "e": {
+       "lo": "guesses-the-size",
+       "hi": "takes-top-and-bottom-apart"
+      }
+     },
+     {
+      "g": "half",
+      "t": "6/9 − 1/6",
+      "e": {
+       "lo": "guesses-the-size",
+       "hi": "takes-top-and-bottom-apart"
+      }
+     },
+     {
+      "g": "half",
+      "t": "2/3 − 2/12",
+      "e": {
+       "lo": "takes-top-and-bottom-apart",
+       "hi": "guesses-the-size"
+      }
+     },
+     {
+      "g": "half",
+      "t": "5/6 − 1/3",
+      "e": {
+       "lo": "guesses-the-size",
+       "hi": "takes-top-and-bottom-apart"
+      }
+     },
+     {
+      "g": "half",
+      "t": "6/8 − 1/4",
+      "e": {
+       "lo": "guesses-the-size",
+       "hi": "takes-top-and-bottom-apart"
+      }
+     },
+     {
+      "g": "half",
+      "t": "2/3 − 1/6",
+      "e": {
+       "lo": "takes-top-and-bottom-apart",
+       "hi": "guesses-the-size"
+      }
+     },
+     {
+      "g": "half",
+      "t": "3/5 − 1/10",
+      "e": {
+       "lo": "takes-top-and-bottom-apart",
+       "hi": "guesses-the-size"
+      }
+     },
+     {
+      "g": "half",
+      "t": "10/12 − 1/3",
+      "e": {
+       "lo": "guesses-the-size",
+       "hi": "takes-top-and-bottom-apart"
+      }
+     },
+     {
+      "g": "half",
+      "t": "4/5 − 3/10",
+      "e": {
+       "lo": "takes-top-and-bottom-apart",
+       "hi": "guesses-the-size"
+      }
+     },
+     {
+      "g": "half",
+      "t": "9/10 − 2/5",
+      "e": {
+       "lo": "guesses-the-size",
+       "hi": "takes-top-and-bottom-apart"
+      }
+     },
+     {
+      "g": "half",
+      "t": "5/6 − 4/12",
+      "e": {
+       "lo": "takes-top-and-bottom-apart",
+       "hi": "guesses-the-size"
+      }
+     },
+     {
+      "g": "half",
+      "t": "9/12 − 1/4",
+      "e": {
+       "lo": "guesses-the-size",
+       "hi": "takes-top-and-bottom-apart"
+      }
+     },
+     {
+      "g": "hi",
+      "t": "8/10 − 1/6",
+      "e": {
+       "lo": "guesses-the-size",
+       "half": "guesses-the-size"
+      }
+     },
+     {
+      "g": "hi",
+      "t": "10/12 − 1/4",
+      "e": {
+       "lo": "guesses-the-size",
+       "half": "guesses-the-size"
+      }
+     },
+     {
+      "g": "hi",
+      "t": "7/9 − 1/4",
+      "e": {
+       "lo": "guesses-the-size",
+       "half": "guesses-the-size"
+      }
+     },
+     {
+      "g": "hi",
+      "t": "2/3 − 1/7",
+      "e": {
+       "lo": "takes-top-and-bottom-apart",
+       "half": "guesses-the-size"
+      }
+     },
+     {
+      "g": "hi",
+      "t": "3/4 − 2/9",
+      "e": {
+       "lo": "takes-top-and-bottom-apart",
+       "half": "guesses-the-size"
+      }
+     },
+     {
+      "g": "hi",
+      "t": "6/7 − 1/5",
+      "e": {
+       "lo": "guesses-the-size",
+       "half": "guesses-the-size"
+      }
+     },
+     {
+      "g": "hi",
+      "t": "4/6 − 1/10",
+      "e": {
+       "lo": "guesses-the-size",
+       "half": "guesses-the-size"
+      }
+     },
+     {
+      "g": "hi",
+      "t": "2/3 − 1/11",
+      "e": {
+       "lo": "takes-top-and-bottom-apart",
+       "half": "guesses-the-size"
+      }
+     },
+     {
+      "g": "hi",
+      "t": "2/3 − 1/8",
+      "e": {
+       "lo": "takes-top-and-bottom-apart",
+       "half": "guesses-the-size"
+      }
+     },
+     {
+      "g": "hi",
+      "t": "5/6 − 1/4",
+      "e": {
+       "lo": "guesses-the-size",
+       "half": "guesses-the-size"
+      }
+     },
+     {
+      "g": "hi",
+      "t": "3/4 − 1/5",
+      "e": {
+       "lo": "guesses-the-size",
+       "half": "guesses-the-size"
+      }
+     },
+     {
+      "g": "hi",
+      "t": "7/9 − 1/6",
+      "e": {
+       "lo": "guesses-the-size",
+       "half": "guesses-the-size"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "how-did-this-come-about",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "how",
+    "groups": {
+     "ok": "it is right",
+     "apart": "took the bottoms away too",
+     "bottom": "changed only the bottom"
+    },
+    "items": [
+     {
+      "g": "ok",
+      "t": "5/12 − 1/8 = 7/24",
+      "e": {
+       "apart": "doubts-a-right-one",
+       "bottom": "doubts-a-right-one"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "2/3 − 1/11 = 19/33",
+      "e": {
+       "apart": "doubts-a-right-one",
+       "bottom": "doubts-a-right-one"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "11/12 − 1/9 = 29/36",
+      "e": {
+       "apart": "doubts-a-right-one",
+       "bottom": "doubts-a-right-one"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "3/10 − 1/6 = 4/30",
+      "e": {
+       "apart": "doubts-a-right-one",
+       "bottom": "doubts-a-right-one"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "8/11 − 1/2 = 5/22",
+      "e": {
+       "apart": "doubts-a-right-one",
+       "bottom": "doubts-a-right-one"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "4/5 − 1/3 = 7/15",
+      "e": {
+       "apart": "doubts-a-right-one",
+       "bottom": "doubts-a-right-one"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "9/10 − 1/6 = 22/30",
+      "e": {
+       "apart": "doubts-a-right-one",
+       "bottom": "doubts-a-right-one"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "7/8 − 1/5 = 27/40",
+      "e": {
+       "apart": "doubts-a-right-one",
+       "bottom": "doubts-a-right-one"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "7/12 − 1/2 = 1/12",
+      "e": {
+       "apart": "doubts-a-right-one",
+       "bottom": "doubts-a-right-one"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "7/10 − 2/3 = 1/30",
+      "e": {
+       "apart": "doubts-a-right-one",
+       "bottom": "doubts-a-right-one"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "7/12 − 1/6 = 5/12",
+      "e": {
+       "apart": "doubts-a-right-one",
+       "bottom": "doubts-a-right-one"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "6/7 − 1/4 = 17/28",
+      "e": {
+       "apart": "doubts-a-right-one",
+       "bottom": "doubts-a-right-one"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "6/7 − 1/5 = 23/35",
+      "e": {
+       "apart": "doubts-a-right-one",
+       "bottom": "doubts-a-right-one"
+      }
+     },
+     {
+      "g": "apart",
+      "t": "7/10 − 1/3 = 6/7",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "bottom": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "apart",
+      "t": "7/10 − 1/4 = 6/6",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "bottom": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "apart",
+      "t": "7/8 − 1/6 = 6/2",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "bottom": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "apart",
+      "t": "2/3 − 1/5 = 1/2",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "bottom": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "apart",
+      "t": "7/8 − 1/3 = 6/5",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "bottom": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "apart",
+      "t": "3/8 − 1/4 = 2/4",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "bottom": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "apart",
+      "t": "7/8 − 2/5 = 5/3",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "bottom": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "apart",
+      "t": "3/4 − 2/9 = 1/5",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "bottom": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "apart",
+      "t": "2/3 − 1/10 = 1/7",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "bottom": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "apart",
+      "t": "3/4 − 1/10 = 2/6",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "bottom": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "apart",
+      "t": "7/9 − 1/3 = 6/6",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "bottom": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "apart",
+      "t": "5/6 − 3/5 = 2/1",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "bottom": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "apart",
+      "t": "3/7 − 1/5 = 2/2",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "bottom": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "bottom",
+      "t": "8/9 − 1/3 = 7/9",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "apart": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "bottom",
+      "t": "4/9 − 1/3 = 3/9",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "apart": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "bottom",
+      "t": "3/5 − 1/3 = 2/15",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "apart": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "bottom",
+      "t": "3/10 − 1/5 = 2/10",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "apart": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "bottom",
+      "t": "2/3 − 1/6 = 1/6",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "apart": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "bottom",
+      "t": "7/8 − 1/4 = 6/8",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "apart": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "bottom",
+      "t": "5/7 − 1/4 = 4/28",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "apart": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "bottom",
+      "t": "5/8 − 1/3 = 4/24",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "apart": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "bottom",
+      "t": "11/12 − 7/9 = 4/36",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "apart": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "bottom",
+      "t": "9/10 − 1/5 = 8/10",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "apart": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "bottom",
+      "t": "5/9 − 1/2 = 4/18",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "apart": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "bottom",
+      "t": "7/10 − 2/3 = 5/30",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "apart": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "g": "bottom",
+      "t": "5/6 − 2/5 = 3/30",
+      "e": {
+       "ok": "believes-a-wrong-one",
+       "apart": "takes-one-slip-for-the-other"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "two-strips-one-gap",
+   "can": "strips",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "3/4",
+      "b": "1/3",
+      "x": "5/12",
+      "g": "9 and 4 parts of 12"
+     },
+     {
+      "a": "5/6",
+      "b": "1/2",
+      "x": "1/3, or 2/6",
+      "g": "5 and 3 parts of 6"
+     },
+     {
+      "a": "2/3",
+      "b": "1/4",
+      "x": "5/12",
+      "g": "8 and 3 parts of 12"
+     }
+    ]
+   },
+   "materials": "two paper strips, each 24 cm long | ruler | crayon",
+   "setup": "child marks {a} of one strip and {b} of the other with a crayon, starting at the left end; lay one under the other",
+   "ask": "ask: where is the difference? about how large is it? | say: give it a name; into which small parts can we cut both strips, so that both marks lie on a line? | child draws these parts on both strips and counts | answer: {g}; the gap is {x} | ask: why could you not count before?",
+   "watch": [
+    {
+     "see": "finds a part that fits both marks",
+     "means": "sees what a common bottom is for",
+     "next": "ask: is there an even smaller part that would do?"
+    },
+    {
+     "see": "counts parts of different sizes",
+     "means": "may think that a part is a part",
+     "next": "lay one part of each strip side by side: are they alike?"
+    },
+    {
+     "see": "the marks do not quite meet the lines",
+     "means": "folding and drawing are never exact",
+     "next": "measure with the ruler: the strip is 24 cm"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "open-one-whole",
+   "can": "trade",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "3 1/4",
+      "b": "1 1/2",
+      "n": "1 3/4",
+      "h": "3 1/4 is 2 and 5/4"
+     },
+     {
+      "a": "4 1/6",
+      "b": "2 2/3",
+      "n": "1 1/2",
+      "h": "4 1/6 is 3 and 7/6; 2/3 is 4/6; 3/6 is a half"
+     },
+     {
+      "a": "5 1/3",
+      "b": "2 1/2",
+      "n": "2 5/6",
+      "h": "5 1/3 is 5 2/6, which is 4 and 8/6; a half is 3/6"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "child draws {a} pies or bars, wholes and part",
+   "ask": "say: {b} get eaten | ask before: about how much is left? | child cuts the drawing where needed and crosses out what is gone | ask: what did you have to do before you could take the part away? | answer: {n}; {h} | then child writes the same in numbers",
+   "watch": [
+    {
+     "see": "opens one whole and cuts it into parts",
+     "means": "has the idea of the trade",
+     "next": "ask: how is that like trading a ten?"
+    },
+    {
+     "see": "takes the smaller fraction from the larger one",
+     "means": "may turn the sum round",
+     "next": "show on the drawing: which part belongs to which number?"
+    },
+    {
+     "see": "takes ten parts for one whole",
+     "means": "may think of trading a ten",
+     "next": "ask: how many of these parts make one whole?"
+    },
+    {
+     "see": "crosses out right, writes it wrong",
+     "means": "the picture is ahead of the numbers",
+     "next": "write under each step of the drawing what happened"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "how-much-more",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "one shelf board is 1 1/2 meters long, the other 3/4 of a meter; how much longer is the first?",
+      "a": "3/4 of a meter"
+     },
+     {
+      "q": "the soup needs 7/8 of a liter of water; 1/4 of a liter is in the pot; how much is missing?",
+      "a": "5/8 of a liter"
+     },
+     {
+      "q": "Lin has walked 2 1/4 miles, Omar 1 5/8 miles; how much further has Lin walked?",
+      "a": "5/8 of a mile"
+     },
+     {
+      "q": "a jug is 3/4 full, then only 2/3 full; which part of the jug was poured out?",
+      "a": "1/12 of the jug"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "read it aloud: {q}",
+   "ask": "ask: which number is larger? how do you know? | then: about how large is the difference: tiny, about a half, about a whole? | child works it out, with a drawing if that helps | answer: {a} | ask: add it back: do you get the larger number?",
+   "watch": [
+    {
+     "see": "checks by adding back",
+     "means": "a safe check",
+     "next": "ask: could you have started with adding: how much is missing up to the larger one?"
+    },
+    {
+     "see": "takes the first number minus the second without looking",
+     "means": "here it works; not always",
+     "next": "ask: which one is larger?"
+    },
+    {
+     "see": "gives no unit",
+     "means": "then nobody knows of what",
+     "next": "ask: that much of what?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "like bottoms": "subtracting-fractions-like-denominators",
+  "adding": "adding-fractions-unlike-denominators"
+ },
+ "sources": [
+  "https://ctlm.uni.edu/sites/default/files/inline-files/check_your_understandingsubtracting_fractions_1.pdf"
+ ]
+}

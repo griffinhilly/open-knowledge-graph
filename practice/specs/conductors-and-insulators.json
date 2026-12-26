@@ -1,0 +1,799 @@
+{
+ "topic": "conductors-and-insulators",
+ "understand": {
+  "what": "a conductor lets electricity through easily, an insulator hardly at all",
+  "who": "metals are conductors; plastic, rubber, glass, china, dry wood and dry paper are insulators; so is still air",
+  "odd": "pencil lead (graphite) is no metal and conducts all the same; a metal thing with a coat of plastic or paint conducts only where it is bare",
+  "notsame": "not every metal is equally good: silver and copper are the best, iron is a good deal worse, some alloys worse still",
+  "water": "pure water hardly conducts; tap water, sweat and salt water do, because of what is dissolved in them: so nothing wet comes near electricity",
+  "cable": "a cord is both: metal inside to lead, plastic outside to keep it in",
+  "limits": "an insulator for a small battery is no protection against an outlet or a power line; nobody tests those"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "predicts which thing closes the gap"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "uses the idea on cords, gaps and wrong claims"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "finds the spot where a thing that fools the eye would conduct, with string for wires"
+  },
+  "model": {
+   "claim": "explain",
+   "does": "models a cord and says what each layer does"
+  },
+  "rules": {
+   "claim": "transfer",
+   "does": "turns the idea into the right thing to do"
+  }
+ },
+ "errors": {
+  "other-guess": {
+   "looks": "picks an answer that does not fit the story",
+   "suggests": "may be a guess, or a word that is new",
+   "next": "ask: which words in the story helped you?"
+  },
+  "shiny-or-metal": {
+   "looks": "takes a coated, painted or fake metal thing for a conductor",
+   "suggests": "it looks like metal",
+   "next": "ask: what does the wire really touch?"
+  },
+  "only-metal": {
+   "looks": "says only metals conduct",
+   "suggests": "nearly all conductors we meet are metals",
+   "next": "ask: what is in a pencil?"
+  },
+  "hard-conducts": {
+   "looks": "goes by hard, heavy or smooth",
+   "suggests": "glass and stone feel like metal",
+   "next": "ask: which of the hard things light the lamp?"
+  },
+  "misses-metal": {
+   "looks": "does not see that it is metal",
+   "suggests": "color or shape hides it",
+   "next": "ask: what is it made of?"
+  },
+  "metal-all-same": {
+   "looks": "says all metals conduct equally well",
+   "suggests": "the lamp lights with each of them",
+   "next": "ask: why are cords made of copper and not of iron?"
+  },
+  "feels-safe": {
+   "looks": "trusts gloves, shoes, dry hands or tape near an outlet or wire",
+   "suggests": "insulator sounds like safe",
+   "next": "say: that electricity can kill; keep away and tell a grown-up"
+  },
+  "water-is-safe": {
+   "looks": "forgets that water conducts",
+   "suggests": "water is no metal",
+   "next": "ask: what is dissolved in tap water?"
+  },
+  "used-up": {
+   "looks": "thinks a conductor makes or uses up the electricity",
+   "suggests": "words of daily life",
+   "next": "ask: where does it come from?"
+  }
+ },
+ "lines": {
+  "gap": "think of a loop of wire with a lamp in it; the loop has a gap, and this thing goes into the gap; what does the lamp do?",
+  "gap.y": "it is bare metal, and metals let electricity through easily",
+  "gap.n": "the wire touches a material that lets hardly any electricity through",
+  "gap.r1": "brass is a metal; its color does not matter",
+  "gap.r2": "here the wire touches the blade, and it is bare metal",
+  "gap.r3": "pencil lead is graphite, no metal, and still a conductor; the lamp may be a little dim",
+  "gap.r4": "metal is inside, but the wire touches only the plastic",
+  "gap.r5": "it only looks like metal",
+  "gap.r6": "paint is an insulator, though there is metal below",
+  "gap.r7": "the blade is metal, but the wire touches the handle",
+  "gap.r8": "the graphite is inside; the wire touches only paint and wood",
+  "ins.coat": "what would happen without the coats?",
+  "ins.coat.why": "then the current would take a short way past the lamp, get hot and could start a fire",
+  "ins.gloves": "may she touch it with the gloves?",
+  "ins.gloves.why": "only special tested gloves of electricians protect; electricity from an outlet can kill",
+  "ins.silver": "why are cords made of copper?",
+  "ins.silver.why": "copper is nearly as good and much cheaper",
+  "ins.iron": "which one lets more current through?",
+  "ins.iron.why": "copper lets it through about six times as easily as iron",
+  "ins.hands": "why?",
+  "ins.hands.why": "tap water and sweat hold dissolved salts and minerals, and those make them conduct",
+  "ins.pencil": "what does that show?",
+  "ins.pencil.why": "graphite is carbon, and a conductor",
+  "ins.switch": "why does the lamp go out?",
+  "ins.switch.why": "still air is an insulator; one small gap is enough",
+  "ins.clip": "why?",
+  "ins.clip.why": "the current must get to the bare metal",
+  "ins.storm": "what does that tell us?",
+  "ins.storm.why": "no insulator holds back everything; so go indoors when you hear thunder",
+  "ins.wire": "what is the right thing to do?",
+  "ins.wire.why": "nobody touches the cord or the plug; a grown-up switches off the breaker first",
+  "ins.bird": "what do you do?",
+  "ins.bird.why": "stay at least 35 feet away and call 911; dry wood and boots do not protect from such a line",
+  "ins.make": "is there a current in it?",
+  "ins.make.why": "a conductor only lets it through; the push comes from a battery or a power plant",
+  "ins.tower": "what are they for?",
+  "ins.tower.why": "china and glass are insulators; still, never climb a tower",
+  "ins.test": "what would you tell her?",
+  "ins.test.why": "she tested the paint and not the metal; and nothing ever goes near an outlet",
+  "ins.wood": "is a wooden stick safe near a real power line?",
+  "ins.wood.why": "a small battery pushes weakly; a power line pushes thousands of times harder, and wood is often damp",
+  "ins.key": "Why?",
+  "ins.key.why": "What counts is what the wire touches.",
+  "ins.ring": "What is the best guess?",
+  "ins.ring.why": "Bare metal would light the lamp. Looks can fool you.",
+  "ins.table": "What does this show?",
+  "ins.table.why": "The bigger the number, the more easily current gets through.",
+  "ins.puddle": "What do you do?",
+  "ins.puddle.why": "Tap water conducts. Nobody steps in. The power company cuts the power.",
+  "ins.branch": "Dry wood is an insulator. Is this branch safe?",
+  "ins.branch.why": "Rain water on wood conducts. Stay at least 35 feet away and call 911.",
+  "ins.carry": "Which part carries the current?",
+  "ins.carry.why": "Copper lets it through easily. Plastic holds it in.",
+  "ins.plug": "Why is the body plastic?",
+  "ins.plug.why": "Plastic holds the electricity back from the hand.",
+  "ins.core": "What carries the current?",
+  "ins.core.why": "Graphite is no metal, and it conducts all the same.",
+  "ins.inner": "Why does the lamp stay dark?",
+  "ins.inner.why": "Current needs a conductor all the way. One gap is enough."
+ },
+ "tasks": [
+  {
+   "id": "light-or-dark",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "gap",
+    "groups": {
+     "y": "it lights",
+     "n": "it stays dark"
+    },
+    "items": [
+     {
+      "t": "A steel spoon",
+      "g": "y",
+      "e": {
+       "n": "misses-metal"
+      }
+     },
+     {
+      "t": "A strip of kitchen foil",
+      "g": "y",
+      "e": {
+       "n": "misses-metal"
+      }
+     },
+     {
+      "t": "A copper wire with bare ends",
+      "g": "y",
+      "e": {
+       "n": "misses-metal"
+      }
+     },
+     {
+      "t": "A brass key",
+      "g": "y",
+      "e": {
+       "n": "misses-metal"
+      }
+     },
+     {
+      "t": "A steel paper clip",
+      "g": "y",
+      "e": {
+       "n": "misses-metal"
+      }
+     },
+     {
+      "t": "A silver ring",
+      "g": "y",
+      "e": {
+       "n": "misses-metal"
+      }
+     },
+     {
+      "t": "An iron nail, not rusty",
+      "g": "y",
+      "e": {
+       "n": "misses-metal"
+      }
+     },
+     {
+      "t": "A clean coin",
+      "g": "y",
+      "e": {
+       "n": "misses-metal"
+      }
+     },
+     {
+      "t": "A gold-colored brass bell",
+      "g": "y",
+      "e": {
+       "n": "misses-metal"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A bare aluminum tent peg",
+      "g": "y",
+      "e": {
+       "n": "misses-metal"
+      }
+     },
+     {
+      "t": "The steel blade of blunt school scissors",
+      "g": "y",
+      "e": {
+       "n": "misses-metal"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A zipper with metal teeth, closed",
+      "g": "y",
+      "e": {
+       "n": "misses-metal"
+      }
+     },
+     {
+      "t": "A thick, soft pencil lead, both ends touched",
+      "g": "y",
+      "e": {
+       "n": "only-metal"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A steel chain, pulled tight",
+      "g": "y",
+      "e": {
+       "n": "misses-metal"
+      }
+     },
+     {
+      "t": "A steel ruler with no paint",
+      "g": "y",
+      "e": {
+       "n": "misses-metal"
+      }
+     },
+     {
+      "t": "A plastic ruler",
+      "g": "n",
+      "e": {
+       "y": "hard-conducts"
+      }
+     },
+     {
+      "t": "A rubber eraser",
+      "g": "n",
+      "e": {
+       "y": "hard-conducts"
+      }
+     },
+     {
+      "t": "A dry wooden stick",
+      "g": "n",
+      "e": {
+       "y": "hard-conducts"
+      }
+     },
+     {
+      "t": "A glass marble",
+      "g": "n",
+      "e": {
+       "y": "hard-conducts"
+      }
+     },
+     {
+      "t": "A china plate",
+      "g": "n",
+      "e": {
+       "y": "hard-conducts"
+      }
+     },
+     {
+      "t": "A paper clip, touched only on its plastic coat",
+      "g": "n",
+      "e": {
+       "y": "shiny-or-metal"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A gray plastic fork that looks like steel",
+      "g": "n",
+      "e": {
+       "y": "shiny-or-metal"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A dry cotton string",
+      "g": "n",
+      "e": {
+       "y": "hard-conducts"
+      }
+     },
+     {
+      "t": "A smooth stone",
+      "g": "n",
+      "e": {
+       "y": "hard-conducts"
+      }
+     },
+     {
+      "t": "A sheet of dry paper",
+      "g": "n",
+      "e": {
+       "y": "hard-conducts"
+      }
+     },
+     {
+      "t": "A thickly painted toy car, touched on the paint",
+      "g": "n",
+      "e": {
+       "y": "shiny-or-metal"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A candle",
+      "g": "n",
+      "e": {
+       "y": "hard-conducts"
+      }
+     },
+     {
+      "t": "A leather belt, touched only on the leather",
+      "g": "n",
+      "e": {
+       "y": "hard-conducts"
+      }
+     },
+     {
+      "t": "A thick rubber band",
+      "g": "n",
+      "e": {
+       "y": "hard-conducts"
+      }
+     },
+     {
+      "t": "The plastic handle of a pair of scissors",
+      "g": "n",
+      "e": {
+       "y": "shiny-or-metal"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A wooden pencil, touched on its painted side",
+      "g": "n",
+      "e": {
+       "y": "shiny-or-metal"
+      },
+      "w": "r8"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "why-this-stuff-in-a-cable",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "ins",
+    "items": [
+     {
+      "id": "coat",
+      "show": "Two wires in one cord lie side by side. Each has its own plastic coat.",
+      "a": "The bare wires could touch.",
+      "no": {
+       "The wires would run out of electricity.": "used-up",
+       "Nothing, the coats are only for the color.": "other-guess"
+      }
+     },
+     {
+      "id": "gloves",
+      "show": "Rubber is an insulator. Lea has rubber gloves for washing up. She sees a broken wire.",
+      "a": "No, she tells a grown-up.",
+      "no": {
+       "Yes, rubber always protects.": "feels-safe",
+       "Yes, but only very quickly.": "feels-safe",
+       "Yes, with one hand.": "other-guess"
+      }
+     },
+     {
+      "id": "silver",
+      "show": "Silver leads electricity a little better than copper does.",
+      "a": "Silver costs far more.",
+      "no": {
+       "Silver is no metal at all.": "other-guess",
+       "Copper makes more electricity.": "used-up"
+      }
+     },
+     {
+      "id": "iron",
+      "show": "An iron wire and a copper wire are equally long and thick.",
+      "a": "The copper one",
+      "no": {
+       "Both the same, as metal is metal": "metal-all-same",
+       "The iron one, since it is harder": "hard-conducts"
+      }
+     },
+     {
+      "id": "hands",
+      "show": "The rule says: never touch a plug or a switch with wet hands.",
+      "a": "Water on skin helps electricity in.",
+      "no": {
+       "Water would make the plug too slippery to hold.": "other-guess",
+       "Pure water is the best conductor there is.": "water-is-safe"
+      }
+     },
+     {
+      "id": "pencil",
+      "show": "A lamp lights when a stick of graphite closes the gap.",
+      "a": "Not only metals conduct.",
+      "no": {
+       "Graphite must be a metal.": "only-metal",
+       "The lamp is broken.": "other-guess"
+      }
+     },
+     {
+      "id": "switch",
+      "show": "A switch is open. There is a thin gap of air in the loop.",
+      "a": "Air lets hardly any through.",
+      "no": {
+       "The current leaks into the room.": "other-guess",
+       "The battery is empty at that moment.": "used-up",
+       "The lamp is too warm.": "other-guess"
+      }
+     },
+     {
+      "id": "clip",
+      "show": "A colored paper clip closes the gap. The lamp stays dark. At its bare cut ends it works.",
+      "a": "The color coat is plastic.",
+      "no": {
+       "Colored metal does not conduct.": "shiny-or-metal",
+       "The clip has used up the current.": "used-up",
+       "The clip is too thin.": "other-guess"
+      }
+     },
+     {
+      "id": "storm",
+      "show": "Air is an insulator. Lightning goes through air all the same.",
+      "a": "A huge push can break through.",
+      "no": {
+       "Air is a good conductor after all.": "other-guess",
+       "Lightning is not electricity.": "other-guess"
+      }
+     },
+     {
+      "id": "wire",
+      "show": "Tim sees bare metal in the cord of a lamp that is plugged in.",
+      "a": "Stay away and call a grown-up",
+      "no": {
+       "Pull the plug out by the cord": "feels-safe",
+       "Put tape on it, as tape is plastic": "feels-safe",
+       "Leave it, as the lamp still works": "other-guess"
+      }
+     },
+     {
+      "id": "bird",
+      "show": "A power line has fallen on the street after a storm. A wooden broom stands near you.",
+      "a": "Stay far away and get help",
+      "no": {
+       "Push it off with the wooden broom": "feels-safe",
+       "Step over it with rubber boots on": "feels-safe"
+      }
+     },
+     {
+      "id": "make",
+      "show": "A copper wire lies alone on a table.",
+      "a": "No, nothing pushes the charges.",
+      "no": {
+       "Yes, a conductor always has a current.": "used-up",
+       "Yes, but it is weaker than in a cord.": "used-up",
+       "Yes, all the time.": "other-guess"
+      }
+     },
+     {
+      "id": "tower",
+      "show": "Power lines hang on tall metal towers. Between line and tower there are long china or glass pieces.",
+      "a": "They keep the current off the tower.",
+      "no": {
+       "They lead the current down the tower.": "other-guess",
+       "They make the line heavier in the wind.": "other-guess"
+      }
+     },
+     {
+      "id": "test",
+      "show": "Eva touches the wires to a painted metal car. The lamp stays dark. She writes: this metal is an insulator.",
+      "a": "Try a spot without paint",
+      "no": {
+       "Right, some metals do not conduct": "shiny-or-metal",
+       "Right, a car is an insulator": "shiny-or-metal",
+       "Use a bigger lamp": "other-guess"
+      }
+     },
+     {
+      "id": "wood",
+      "show": "A dry stick keeps the lamp dark.",
+      "a": "No, never",
+      "no": {
+       "Yes, wood is an insulator": "feels-safe",
+       "Yes, if it is long": "feels-safe"
+      }
+     },
+     {
+      "id": "key",
+      "show": "A key has a metal blade and a plastic head. The blade lights the lamp, the head does not.",
+      "a": "Plastic is an insulator, and metal is a conductor.",
+      "no": {
+       "The head is too thick for the current.": "hard-conducts",
+       "The blade makes its own current.": "used-up"
+      }
+     },
+     {
+      "id": "ring",
+      "show": "A ring looks like silver. A trained grown-up tests it bare in the gap, and the lamp stays dark.",
+      "a": "It is plastic that only looks like metal.",
+      "no": {
+       "It is silver, which stays dark.": "shiny-or-metal",
+       "It has used up the current.": "used-up"
+      }
+     },
+     {
+      "id": "table",
+      "show": "Numbers for how well they conduct: copper 60, aluminum 38, iron 10.",
+      "a": "All three conduct, but not equally well.",
+      "no": {
+       "All metals conduct equally well.": "metal-all-same",
+       "Iron does not conduct at all.": "other-guess"
+      }
+     },
+     {
+      "id": "puddle",
+      "show": "The cord of a lamp lies in a puddle on the floor. The lamp is plugged in.",
+      "a": "Stay out, leave the room and fetch a grown-up",
+      "no": {
+       "Wipe up the water with a towel": "water-is-safe",
+       "Pull out the plug with dry hands": "feels-safe"
+      }
+     },
+     {
+      "id": "branch",
+      "show": "After rain a wet branch hangs in a power line.",
+      "a": "No, stay far away: wet wood can conduct.",
+      "no": {
+       "Yes, wood is always safe.": "feels-safe",
+       "Yes, water is not a metal.": "water-is-safe"
+      }
+     },
+     {
+      "id": "carry",
+      "show": "A lamp cord is plastic outside and copper inside.",
+      "a": "The copper, all along the inside of the cord",
+      "no": {
+       "The plastic, as you can see it": "other-guess",
+       "Both parts carry equally much": "other-guess"
+      }
+     },
+     {
+      "id": "plug",
+      "show": "The prongs of a plug are metal. Its body is plastic.",
+      "a": "So that no current gets to the hand",
+      "no": {
+       "So that it makes more current": "used-up",
+       "So that it shines less": "other-guess"
+      }
+     },
+     {
+      "id": "core",
+      "show": "A trained grown-up tests a pencil sharpened at both ends. Each wire touches one gray tip. The lamp glows a little.",
+      "a": "The graphite core, from one tip to the other",
+      "no": {
+       "The wood, since it is hard": "hard-conducts",
+       "A metal wire hidden inside": "only-metal"
+      }
+     },
+     {
+      "id": "inner",
+      "show": "A lamp stays dark. An electrician finds that the copper inside its cord is broken in two.",
+      "a": "The gap in the copper stops the current.",
+      "no": {
+       "The cord has used up its power.": "used-up",
+       "The plastic has turned to metal.": "other-guess"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "the-tricky-ones",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "a wooden pencil sharpened at both ends by you, a plastic pen, a wooden stick",
+      "r": "pen and stick: dark everywhere; the pencil: dark on the wood, dim light from one gray tip to the other",
+      "why": "graphite conducts, though it is no metal"
+     },
+     {
+      "things": "a paper clip with a plastic coat, a plain steel clip, a rubber eraser",
+      "r": "the plain clip: light everywhere; the coated one: light only from one bare cut end to the other; the eraser: dark everywhere",
+      "why": "what counts is what the wire touches"
+     },
+     {
+      "things": "a toy car of metal with thick paint and a bare screw head, a steel spoon, a china cup",
+      "r": "the spoon: light everywhere; the car: dark on the paint, light only between bare spots of metal that are joined; the cup: dark everywhere",
+      "why": "paint is an insulator over a conductor"
+     }
+    ]
+   },
+   "materials": "two bits of string as long as a hand: they play the wires | a drawing of a lamp, one half yellow, one half black | things to look at: {things}",
+   "setup": "no battery, no real wire and no lamp: this is a thinking game | lay the things in a row on the table",
+   "ask": "say: the ends of the strings are wire ends. where would you put them so that the lamp lights? | your child lays both ends on a thing and points to yellow or black | ask: can you find another spot on the same thing where the answer changes? | answer: {r} | ask: what did the wire really touch? | answer: {why} | ask: what would you never test? | answer: anything at an outlet, a cord, a plug, a phone, or water",
+   "watch": [
+    {
+     "see": "looks for a bare spot on a coated thing",
+     "means": "knows that a coat can hide the metal",
+     "next": "ask: what is the coat on a wire for, then?"
+    },
+    {
+     "see": "says the whole thing is metal, so any spot will do",
+     "means": "looks at the thing and not at the spot",
+     "next": "ask: what lies between the string and the metal?"
+    },
+    {
+     "see": "says the pencil stays dark, as it is no metal",
+     "means": "nearly all conductors we meet are metals",
+     "next": "say: the gray tip is graphite; it is no metal and conducts"
+    },
+    {
+     "see": "wants to try it with a battery or at an outlet",
+     "means": "curious; at an outlet that is deadly",
+     "next": "say: never at an outlet: that electricity can kill; a real circuit is in the lesson Simple Circuits, built by a grown-up"
+    }
+   ],
+   "safety": "no battery, wire or lamp is used, and nothing goes near an outlet, a plug or a cord: that electricity can kill | you sharpen the pencil; its tips stay away from faces | string never goes around a neck; put it away after | clips and small things: choking risk for a child under 3 or one who mouths things; count them before and after"
+  },
+  {
+   "id": "cut-through-a-cable",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "two short bits of string for the wires",
+      "model": "a lamp cord with two wires"
+     },
+     {
+      "what": "three short bits of string for the wires",
+      "model": "a thick cord with three wires, as for a washing machine"
+     },
+     {
+      "what": "four short bits of string for the wires",
+      "model": "a charging cord with four thin wires"
+     }
+    ]
+   },
+   "materials": "playdough from a shop in three colors, or colored paper and glue | a table knife with no teeth, or a string of dough cut with a ruler | a picture of a cut cable | {what}",
+   "setup": "nobody cuts or opens a real cord, also not an old one; look at the picture only",
+   "ask": "your child builds {model}: metal in the middle, a coat round each wire, one more coat round all | cut the model across and draw what you see | ask: what is each layer made of in a real cord? what is it for? | say: now a mouse has bitten off the coat here: what can go wrong? what do we do? | answer: bare wires can touch each other or a hand; nobody touches it; a grown-up switches off the breaker first",
+   "watch": [
+    {
+     "see": "gives each wire a coat of its own",
+     "means": "sees that the two must not touch",
+     "next": "ask: what is the outer coat for, then?"
+    },
+    {
+     "see": "uses one coat for both wires",
+     "means": "they are in one cord",
+     "next": "ask: what would the two bare wires do in there?"
+    },
+    {
+     "see": "says the coat keeps the wire warm",
+     "means": "a coat does that for us",
+     "next": "ask: what must not get out here?"
+    },
+    {
+     "see": "wants to compare with a real cord",
+     "means": "a good wish",
+     "next": "say: we look at the picture; nobody cuts a cord"
+    }
+   ],
+   "safety": "no real cord, plug or outlet is touched or cut: that electricity can kill | playdough not for eating; many contain wheat: check for allergy; keep from pets; bits are a choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "is-that-safe",
+   "can": "rules",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Max says: I have rubber boots on, so I can lift the fallen wire off the path.",
+      "ans": "rubber is an insulator, but boots do not protect from a power line; stay at least 35 feet away and call 911"
+     },
+     {
+      "who": "Nora says: this cord has a split, but I will only touch the plastic.",
+      "ans": "plastic holds electricity back only where it is whole; a grown-up switches off the breaker first"
+     },
+     {
+      "who": "Omar says: water is not metal, so I can have the radio on the edge of the bathtub.",
+      "ans": "tap water conducts; nothing that is plugged in belongs near a bath"
+     },
+     {
+      "who": "Ida says: air is an insulator, so lightning cannot reach me under a tree.",
+      "ans": "air holds back a weak push, but lightning breaks through it; never stand under a tree, and go indoors when you hear thunder"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read it out: {who}",
+   "ask": "ask: what is right in it, and what is dangerous? | answer: {ans} | ask: what does the person do now? your child says it as a rule in one sentence | then your child invents one for you",
+   "watch": [
+    {
+     "see": "says: an insulator for a battery is not enough here",
+     "means": "has the most important point",
+     "next": "ask: what does a person with special training have that we have not?"
+    },
+    {
+     "see": "says it is fine, rubber is an insulator",
+     "means": "the science is right, the conclusion can kill",
+     "next": "say: household gloves and boots are not made for it; keep away"
+    },
+    {
+     "see": "is afraid of every battery",
+     "means": "careful",
+     "next": "say: one small battery cannot shock you; the wall is another thing"
+    },
+    {
+     "see": "knows whom to call",
+     "means": "good",
+     "next": "practice the words: what I see, where I am"
+    }
+   ],
+   "safety": "talk only | broken cord, bare wire, or water near electricity: nobody touches it, tell a grown-up; a person who is touching electricity: do not touch them, stay back, shout for a grown-up and call 911; fallen power line: at least 35 feet away, 911"
+  }
+ ],
+ "left_out": {
+  "heat": "conductors of heat are in heat-conduction-basics",
+  "both side by side": "pans, coats and cords in thermal-and-electrical-conductivity",
+  "circuits": "the loop itself is in simple-circuits"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Electrical_resistivity_and_conductivity",
+  "https://www.usgs.gov/special-topics/water-science-school/science/conductivity-electrical-conductance-and-water",
+  "https://www.cei.washington.edu/lesson-plans-resources/draw-a-circuit-fun-with-graphite",
+  "https://pz.harvard.edu/sites/default/files/SimpleCircuits.pdf (opened by an earlier research step for simple-circuits)"
+ ]
+}

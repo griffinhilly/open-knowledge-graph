@@ -1,0 +1,109 @@
+{
+ "title": "Staying in one time",
+ "intro": "Your child is learning to choose a time for a story and stay in it, unless there is a reason to change.",
+ "errors": {
+  "each-change-is-wrong": {
+   "means": "Your child has learned to stay in one time.",
+   "next": "Ask, \"Is one thing earlier, still true, or still to come?\""
+  },
+  "overlooks-the-jump": {
+   "means": "The story is clear without noticing the jump.",
+   "next": "Put a ring round all the verbs and read only them."
+  },
+  "sees-a-jump-too-many": {
+   "means": "Your child may take different verbs for different times, or may not know that \"went\" and \"saw\" are past forms.",
+   "next": "Read only the verbs and ask, \"Are all of them then, or all of them now?\""
+  },
+  "takes-one-that-fits": {
+   "means": "Your child may see only that something is odd.",
+   "next": "Read only the verbs, one after the other, and ask, \"Which one is out of step?\""
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups are not clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "taps-another-word": {
+   "means": "Your child may be guessing, or may not know the question yet.",
+   "next": "Read the sentence aloud and ask the question again, word by word."
+  }
+ },
+ "tasks": {
+  "stays-changes-or-jumps": {
+   "title": "Stays, changes or jumps?",
+   "about": "This checks whether your child can tell a jump with a reason from one without."
+  },
+  "which-verb-jumps": {
+   "title": "Which verb jumps?",
+   "about": "This checks whether your child can find the verb that jumps."
+  },
+  "move-the-whole-story": {
+   "title": "Move the whole story",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this story, or read it aloud: {x}",
+   "say": "Say, \"Put a ring round all the verbs.\" There are {k} of them. Then say, \"Now write or tell the story as if it were over long ago.\" The answer: {a} Your child reads only the verbs, one after the other. Ask, \"Is one out of step? Which story do you like better, now or then?\" Both are right. Last, your child adds a sentence that has a good reason to be in another time, such as something that is still so today.",
+   "watch": [
+    {
+     "see": "Misses one verb.",
+     "means": "That happens to every writer.",
+     "next": "Read only the verbs aloud."
+    },
+    {
+     "see": "Says \"falled\" or \"taked\".",
+     "means": "Your child is using the main rule.",
+     "next": "Say it back: \"fell\", \"took\"."
+    },
+    {
+     "see": "Mixes in \"had\", as in \"had lost\".",
+     "means": "That fits if it was even earlier.",
+     "next": "Ask, \"Earlier than what?\""
+    },
+    {
+     "see": "Chooses to stay in the present.",
+     "means": "Many good books do.",
+     "next": "Ask, \"How do you keep it up to the end?\""
+    }
+   ]
+  },
+  "what-did-they-say": {
+   "title": "What did they say?",
+   "materials": "Two toys, if you like.",
+   "setup": "Play {p} and say, \"{w}\"",
+   "say": "Your child phones somebody and tells what was said, beginning with these words: \"{p} said that...\" The usual way: {a}. Ask this: {q} Then your child begins with \"{p} says that...\" Ask, \"What changes now? Which one sounds better to you, and when?\" In most cases both are good English.",
+   "values": {
+    "and if Ben still sits there and waits for soup? then is works too": "And if Ben still sits there and waits for soup? Then \"is\" works too.",
+    "is it still so? then the present is fine, and many people prefer it": "Is it still so? Then the present is fine, and many people prefer it.",
+    "and if it is only four now? then she will come works too": "And if it is only four now? Then \"she will come\" works too."
+   },
+   "watch": [
+    {
+     "see": "Uses the very words, as in: Ben said, \"I am hungry.\"",
+     "means": "That is a good way, with marks for speech.",
+     "next": "Ask for the other way too."
+    },
+    {
+     "see": "Keeps the present each time.",
+     "means": "That is fine for what is still so.",
+     "next": "Ask, \"And if you tell it next year?\""
+    },
+    {
+     "see": "Changes \"I\" to \"he\", \"she\" or \"they\".",
+     "means": "Your child may see that the speaker has changed.",
+     "next": "Ask why."
+    },
+    {
+     "see": "Says that another language does it otherwise.",
+     "means": "Many languages keep the present here.",
+     "next": "Let your child tell you how it goes there."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "reason": "What do the verbs do? Tap one. Then tap the check mark.",
+  "reason.s": "All the verbs belong to the same time.",
+  "reason.c": "One thing is earlier, still true, or still to come, so the verb has to change.",
+  "reason.j": "All of it belongs to the same story and the same time, and one verb is out of step.",
+  "jump": "One verb is out of step with the others. Tap it. Then tap the check mark.",
+  "jump.why": "All the rest of the sentence belongs to one time. This verb belongs to another."
+ }
+}

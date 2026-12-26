@@ -1,0 +1,119 @@
+{
+ "title": "Estimating with decimals",
+ "intro": "Your child is learning to round decimals first and then work with the easy numbers. An estimate shows at once when the point sits in the wrong place.",
+ "errors": {
+  "does-not-trust-it": {
+   "means": "Your child may be expecting a mistake, or may have rounded wrongly.",
+   "next": "Round both numbers, work it out and ask, \"Is it near?\""
+  },
+  "misses-the-size": {
+   "means": "Your child may be looking at the digits only.",
+   "next": "Round both numbers first and ask, \"About how much must it be?\""
+  },
+  "wrong-direction": {
+   "means": "Your child may have mixed up too much and too little.",
+   "next": "Say the estimate aloud, then compare."
+  },
+  "one-place-off": {
+   "means": "Your child may have lost the size of the numbers.",
+   "next": "Say each number rounded to a whole one."
+  },
+  "other-sum": {
+   "means": "Your child may have read the sign wrongly.",
+   "next": "Point to the sign and ask your child to say what it means."
+  },
+  "uses-one-number-only": {
+   "means": "Your child may have taken only the first step.",
+   "next": "Now round the other number too, then work it out with both."
+  },
+  "looks-at-one-number": {
+   "means": "Your child may not be comparing how much each number changed.",
+   "next": "Write under each number how much was added or lost and ask, \"Which is more?\""
+  },
+  "treats-minus-like-plus": {
+   "means": "Your child may not see that a larger second number makes the result smaller.",
+   "next": "Try easy numbers: 10 less 4, and 10 less 5."
+  }
+ },
+ "tasks": {
+  "can-this-size-be-right": {
+   "title": "Can this size be right?",
+   "about": "This checks whether your child can see whether an answer can be right in size."
+  },
+  "about-how-much": {
+   "title": "About how much?",
+   "about": "This checks whether your child can find about how much it is."
+  },
+  "too-high-or-too-low": {
+   "title": "Too high or too low?",
+   "about": "This checks whether your child can say whether an estimate is too high or too low."
+  },
+  "is-the-money-enough": {
+   "title": "Is the money enough?",
+   "materials": "Paper slips with made-up prices ({p}) and four things to put them on.",
+   "setup": "Your child lays out a shop with the four price slips. Say, \"You have {m} and want all four.\"",
+   "say": "Ask, \"Is it enough? Do not add exactly. How can you be sure?\" One way: {r}. Then add exactly and compare. Answer: {x}. Ask, \"When you want to be sure, is it better to round up or to the nearest dollar?\"",
+   "watch": [
+    {
+     "see": "Rounds every price up to be on the safe side.",
+     "means": "Your child chooses the way that fits the purpose.",
+     "next": "Ask, \"When would rounding down be the safe way?\""
+    },
+    {
+     "see": "Rounds to the nearest dollar and is unsure at the end.",
+     "means": "That is good for \"about,\" not always for \"enough.\"",
+     "next": "Ask, \"How much could it be wrong, and which way?\""
+    },
+    {
+     "see": "Adds exactly in the head.",
+     "means": "That is right, only slower.",
+     "next": "Ask, \"Could you do it before the next person in the line?\""
+    }
+   ]
+  },
+  "who-lost-the-point": {
+   "title": "Who lost the point?",
+   "materials": "Paper, a pencil and a small paper dot for the point.",
+   "setup": "Write {s} and under it the digits {d}, with no point.",
+   "say": "Say, \"The digits are right, only the point got lost.\" Ask, \"Where does it go? Lay the paper dot there, with no exact sum.\" Answer: {a}. Ask, \"How did you know? What would the answer be if the dot were one place further to the right?\"",
+   "watch": [
+    {
+     "see": "Rounds, then lays the dot.",
+     "means": "Your child uses the estimate as a guard.",
+     "next": "Ask, \"Could there be two places that fit?\""
+    },
+    {
+     "see": "Counts places after the point in both numbers.",
+     "means": "That works for times sums only.",
+     "next": "Ask, \"Does that work for a sum with plus? Try it.\""
+    },
+    {
+     "see": "Puts the dot under the dots above.",
+     "means": "That works when adding, not when multiplying.",
+     "next": "Ask, \"About how much must it be?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "size": "Do not work it out exactly. Is the size right? Tap one. Then tap the check mark.",
+  "size.ok": "Round both numbers and work it out. The answer lies close to that.",
+  "size.lo": "Round both numbers and work it out. This answer is about ten times too small. The point sits in the wrong place.",
+  "size.hi": "Round both numbers and work it out. This answer is about ten times too large. The point sits in the wrong place.",
+  "about.plus": "About how much is it? Tap one. Then tap the check mark.",
+  "about.plus.why": "Round each number to the nearest whole one, then add.",
+  "about.minus": "About how much is it? Tap one. Then tap the check mark.",
+  "about.minus.why": "Round each number to the nearest whole one, then take away.",
+  "about.times": "About how much is it? Tap one. Then tap the check mark.",
+  "about.times.why": "Round each number to the nearest whole one, then multiply.",
+  "about.share": "About how much is it? Tap one. Then tap the check mark.",
+  "about.share.why": "Take whole numbers close by that divide with nothing left over.",
+  "dir": "Both numbers were rounded. Is the estimate too high or too low? Tap one. Then tap the check mark.",
+  "dir.up": "Both numbers were made larger, so the sum is too high.",
+  "dir.down": "Both numbers were made smaller, so the sum is too low.",
+  "dir.mix": "One went up and one went down. The larger change decides.",
+  "dir.minus": "Look at both changes. A larger first number makes the result too high. A larger second number makes it too low. The larger change decides.",
+  "dir.hi": "The changes add too much.",
+  "dir.lo": "The changes lose too much."
+ }
+}

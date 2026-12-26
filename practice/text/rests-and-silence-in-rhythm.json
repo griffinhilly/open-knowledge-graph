@@ -1,0 +1,119 @@
+{
+ "title": "Rests: silence in rhythm",
+ "intro": "Your child is learning that a rest is a silence with a fixed length, and that the beat goes on through it. A beat can be tapped, nodded or felt, so nobody has to hear it.",
+ "errors": {
+  "mixes-up-the-blocks": {
+   "means": "Your child may be mixing up the hanging block and the sitting block. They differ only in which side of the line they are on.",
+   "next": "The whole rest is heavy and hangs down. The half rest sits like a hat."
+  },
+  "mixes-up-the-lengths": {
+   "means": "These lengths may still be new to your child.",
+   "next": "Write the beats under the sign."
+  },
+  "counts-the-signs": {
+   "means": "Your child may be counting the signs before the rest, not the beats. A half note is one sign and two beats.",
+   "next": "Put up one finger for each beat."
+  },
+  "wrong-group": {
+   "means": "Your child picked a beat that has a sound and may have lost count.",
+   "next": "Tap the beat and say the row slowly."
+  }
+ },
+ "tasks": {
+  "which-rest-is-it": {
+   "title": "Which rest is it?",
+   "about": "This checks whether your child can tell the four rests by sign and length."
+  },
+  "on-which-beat-is-it-still": {
+   "title": "Where is the silence?",
+   "about": "This checks whether your child can find the silent beat in a row of notes."
+  },
+  "count-through-the-silence": {
+   "title": "Count through the silence",
+   "materials": "Nothing, or a table.",
+   "setup": "The row, with one beat for each, is: {row}.",
+   "say": "One of you keeps an even beat with a foot, a nod or a finger. Say, \"Play the row four times without a break. On beat {at} open your hands, and keep the beat going.\" Then try it the other way round, with the count only in your heads, and ask, \"Do we both come in together?\" Take a speed that suits your child.",
+   "watch": [
+    {
+     "see": "Opens the hands and comes in again on time.",
+     "means": "Your child counts through the silence.",
+     "next": "Leave the count away, or try two rests."
+    },
+    {
+     "see": "Comes in too soon.",
+     "means": "The silence feels longer than it is.",
+     "next": "Whisper the number of the silent beat, or press a finger on it."
+    },
+    {
+     "see": "Stops the foot, too.",
+     "means": "For your child the beat rests with the sound.",
+     "next": "Keep your foot going while your child only taps."
+    },
+    {
+     "see": "Would rather show it.",
+     "means": "A light, a flag or a step works, too.",
+     "next": "Let the rest be a stand-still."
+    }
+   ],
+   "safety": "Play softly and not close to anybody’s ear."
+  },
+  "the-rest-that-moves": {
+   "title": "The rest that moves",
+   "materials": "Three buttons or coins and two empty slips of paper.",
+   "setup": "Put a row of button, button, button, slip. A button is a sound and the slip is a rest. Each lasts one beat.",
+   "say": "\"Play it by {sound}, four times round. Move the slip one place and play again.\" Try all four places. Ask, \"Which one sounds finished? Which one makes you want to jump in? Which is the hardest?\" There is no best place. Then use two buttons and two slips and ask, \"Which places do you choose?\"",
+   "watch": [
+    {
+     "see": "Tells that it feels quite different.",
+     "means": "For your child the silence has a place, too.",
+     "next": "Ask, \"Which one fits a sneaking cat?\""
+    },
+    {
+     "see": "Plays three even taps wherever the slip is.",
+     "means": "Your child may be leaving out the silent beat.",
+     "next": "Touch the slip when its turn comes."
+    },
+    {
+     "see": "Finds the rest at the start hard.",
+     "means": "It is hard for nearly everybody.",
+     "next": "Breathe in on the rest, then play."
+    }
+   ],
+   "safety": "Play softly and not close to anybody’s ear. Buttons and coins are a choking risk for a child under 3 or one who mouths things."
+  },
+  "a-line-with-a-gap": {
+   "title": "A line with a gap",
+   "materials": "Nothing, or a table.",
+   "setup": "Say or sign this line: {line}.",
+   "say": "Where the dots are, wait one beat, then two, then none at all. Ask, \"Which gap suits it best?\" Tap the beat while you say it and ask, \"Does the beat go on through the gap?\" Then say, \"Make up a tapping pattern with a gap that surprises somebody. Play it to them and watch their face.\"",
+   "watch": [
+    {
+     "see": "Waits longer than anybody expects.",
+     "means": "Your child is using silence on purpose.",
+     "next": "Ask, \"How many beats was that?\""
+    },
+    {
+     "see": "Fills the gap with a giggle.",
+     "means": "Silence can be funny.",
+     "next": "Count it together."
+    },
+    {
+     "see": "Stammers or needs time.",
+     "means": "All the time is there. This game is about chosen gaps.",
+     "next": "Tap the line in place of saying it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "which": "A quarter note gets one beat here. Which rest is meant? Tap one. Then tap the check mark.",
+  "which.w": "A whole rest is the block that hangs under a line. It lasts four beats, or a full measure of silence.",
+  "which.h": "A half rest is the block that sits on a line. It is two beats of silence.",
+  "which.q": "A quarter rest is the zigzag. It is one beat of silence.",
+  "which.e": "An eighth rest is the slanted stroke with one hook. It is half a beat of silence.",
+  "still": "There are four beats. A quarter note gets one beat, and the REST lasts one beat. On which beat is it silent? Tap one. Then tap the check mark.",
+  "still.b2": "One beat goes by before the rest. Two eighth notes fill one beat together.",
+  "still.b3": "Two beats go by before the rest. A half note fills two beats by itself.",
+  "still.b4": "Three beats go by before the rest. Count beats, not signs."
+ }
+}

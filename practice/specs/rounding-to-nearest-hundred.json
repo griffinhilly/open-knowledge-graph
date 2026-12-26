@@ -1,0 +1,1121 @@
+{
+ "topic": "rounding-to-nearest-hundred",
+ "understand": {
+  "decide": "the tens digit decides, since it tells how far the number has come from one hundred to the next; the ones digit is too small to change that",
+  "middle": "a number that ends in 50 is as far from both hundreds; people agreed to go up",
+  "slips": "wrong answers have reasons: the ones digit was asked, a ten was given, zeros were just written",
+  "loss": "a number rounded to a hundred can be up to 50 away from the real one"
+ },
+ "can": {
+  "round": {
+   "claim": "produce",
+   "does": "rounds numbers with up to four digits to the nearest hundred"
+  },
+  "decide": {
+   "claim": "recognize",
+   "does": "tells when a hidden digit matters"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "names the slip behind a wrong answer"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "says why the ones digit does not matter"
+  },
+  "far": {
+   "claim": "transfer",
+   "does": "tells how far two rounded numbers can really be apart"
+  }
+ },
+ "errors": {
+  "goes-the-wrong-way": {
+   "looks": "takes the round number on the other side",
+   "suggests": "may always go up, may always go down, or not know which way the middle goes",
+   "next": "draw a line between the two round numbers, mark the middle, put the number in"
+  },
+  "misses-the-slip": {
+   "looks": "calls a wrong answer right",
+   "suggests": "may not have checked it",
+   "next": "find the two hundreds first, then look which is nearer"
+  },
+  "rounds-to-a-bigger-place": {
+   "looks": "rounds to a bigger place than asked",
+   "suggests": "may have read the question too fast",
+   "next": "say the place aloud, then count in steps of it: which two is the number between?"
+  },
+  "rounds-to-a-smaller-place": {
+   "looks": "rounds to a smaller place than asked",
+   "suggests": "may have read the question too fast",
+   "next": "say the place aloud, then count in steps of it: which two is the number between?"
+  },
+  "sees-a-slip-that-is-not-there": {
+   "looks": "calls a right answer wrong",
+   "suggests": "may not have checked the distance",
+   "next": "count from the number to both hundreds"
+  },
+  "takes-one-slip-for-another": {
+   "looks": "sees that it is wrong, but not what happened",
+   "suggests": "may not have tried each way",
+   "next": "do each slip yourself: which one gives this number?"
+  },
+  "thinks-it-must-be-known": {
+   "looks": "says that nobody can tell, though the digit in sight is enough",
+   "suggests": "may think that every digit counts",
+   "next": "try it with 0 in the empty place, then with 9"
+  },
+  "trusts-the-ones-digit": {
+   "looks": "lets the ones digit decide",
+   "suggests": "may use the rule for tens",
+   "next": "ask: how far is it to each hundred? which digit tells you most about that?"
+  },
+  "wrong-group": {
+   "looks": "picks a group that does not fit",
+   "suggests": "may be guessing, or may not know yet what the question means",
+   "next": "say in your own words what the question asks, then try one easy number"
+  }
+ },
+ "tasks": [
+  {
+   "id": "up-to-four-digits",
+   "can": "round",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "roundTo",
+   "params": {
+    "to": [
+     100
+    ],
+    "max": 9999
+   },
+   "items": 8
+  },
+  {
+   "id": "one-digit-is-hidden",
+   "can": "decide",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "hidden",
+    "groups": {
+     "low": "the lower hundred",
+     "high": "the higher hundred",
+     "open": "you cannot tell yet"
+    },
+    "items": [
+     {
+      "t": "34■",
+      "g": "low",
+      "e": {
+       "high": "goes-the-wrong-way",
+       "open": "thinks-it-must-be-known"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "62■",
+      "g": "low",
+      "e": {
+       "high": "goes-the-wrong-way",
+       "open": "thinks-it-must-be-known"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "81■",
+      "g": "low",
+      "e": {
+       "high": "goes-the-wrong-way",
+       "open": "thinks-it-must-be-known"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "23■",
+      "g": "low",
+      "e": {
+       "high": "goes-the-wrong-way",
+       "open": "thinks-it-must-be-known"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "54■",
+      "g": "low",
+      "e": {
+       "high": "goes-the-wrong-way",
+       "open": "thinks-it-must-be-known"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "73■",
+      "g": "low",
+      "e": {
+       "high": "goes-the-wrong-way",
+       "open": "thinks-it-must-be-known"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "92■",
+      "g": "low",
+      "e": {
+       "high": "goes-the-wrong-way",
+       "open": "thinks-it-must-be-known"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "35■",
+      "g": "high",
+      "e": {
+       "low": "goes-the-wrong-way",
+       "open": "thinks-it-must-be-known"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "68■",
+      "g": "high",
+      "e": {
+       "low": "goes-the-wrong-way",
+       "open": "thinks-it-must-be-known"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "47■",
+      "g": "high",
+      "e": {
+       "low": "goes-the-wrong-way",
+       "open": "thinks-it-must-be-known"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "16■",
+      "g": "high",
+      "e": {
+       "low": "goes-the-wrong-way",
+       "open": "thinks-it-must-be-known"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "85■",
+      "g": "high",
+      "e": {
+       "low": "goes-the-wrong-way",
+       "open": "thinks-it-must-be-known"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "29■",
+      "g": "high",
+      "e": {
+       "low": "goes-the-wrong-way",
+       "open": "thinks-it-must-be-known"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "97■",
+      "g": "high",
+      "e": {
+       "low": "goes-the-wrong-way",
+       "open": "thinks-it-must-be-known"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "■27",
+      "g": "low",
+      "e": {
+       "high": "trusts-the-ones-digit",
+       "open": "thinks-it-must-be-known"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "■48",
+      "g": "low",
+      "e": {
+       "high": "trusts-the-ones-digit",
+       "open": "thinks-it-must-be-known"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "■19",
+      "g": "low",
+      "e": {
+       "high": "trusts-the-ones-digit",
+       "open": "thinks-it-must-be-known"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "■36",
+      "g": "low",
+      "e": {
+       "high": "trusts-the-ones-digit",
+       "open": "thinks-it-must-be-known"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "■25",
+      "g": "low",
+      "e": {
+       "high": "trusts-the-ones-digit",
+       "open": "thinks-it-must-be-known"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "■72",
+      "g": "high",
+      "e": {
+       "low": "trusts-the-ones-digit",
+       "open": "thinks-it-must-be-known"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "■61",
+      "g": "high",
+      "e": {
+       "low": "trusts-the-ones-digit",
+       "open": "thinks-it-must-be-known"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "■83",
+      "g": "high",
+      "e": {
+       "low": "trusts-the-ones-digit",
+       "open": "thinks-it-must-be-known"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "■94",
+      "g": "high",
+      "e": {
+       "low": "trusts-the-ones-digit",
+       "open": "thinks-it-must-be-known"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "■53",
+      "g": "high",
+      "e": {
+       "low": "trusts-the-ones-digit",
+       "open": "thinks-it-must-be-known"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "3■4",
+      "g": "open",
+      "e": {
+       "low": "trusts-the-ones-digit",
+       "high": "wrong-group"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "6■9",
+      "g": "open",
+      "e": {
+       "low": "wrong-group",
+       "high": "trusts-the-ones-digit"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "8■2",
+      "g": "open",
+      "e": {
+       "low": "trusts-the-ones-digit",
+       "high": "wrong-group"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "1■7",
+      "g": "open",
+      "e": {
+       "low": "wrong-group",
+       "high": "trusts-the-ones-digit"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "5■1",
+      "g": "open",
+      "e": {
+       "low": "trusts-the-ones-digit",
+       "high": "wrong-group"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "4■8",
+      "g": "open",
+      "e": {
+       "low": "wrong-group",
+       "high": "trusts-the-ones-digit"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "7■6",
+      "g": "open",
+      "e": {
+       "low": "wrong-group",
+       "high": "trusts-the-ones-digit"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "2■3",
+      "g": "open",
+      "e": {
+       "low": "trusts-the-ones-digit",
+       "high": "wrong-group"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "7■■",
+      "g": "open",
+      "e": {
+       "low": "wrong-group",
+       "high": "wrong-group"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "3■■",
+      "g": "open",
+      "e": {
+       "low": "wrong-group",
+       "high": "wrong-group"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "9■■",
+      "g": "open",
+      "e": {
+       "low": "wrong-group",
+       "high": "wrong-group"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "5■■",
+      "g": "open",
+      "e": {
+       "low": "wrong-group",
+       "high": "wrong-group"
+      },
+      "w": "w35"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-happened-here",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "slip",
+    "groups": {
+     "ok": "it is right",
+     "ones": "the ones digit decided",
+     "ten": "rounded to ten, not hundred",
+     "zeros": "just wrote two zeros"
+    },
+    "items": [
+     {
+      "t": "275 → 300",
+      "g": "ok",
+      "e": {
+       "ones": "sees-a-slip-that-is-not-there",
+       "ten": "sees-a-slip-that-is-not-there",
+       "zeros": "sees-a-slip-that-is-not-there"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "847 → 800",
+      "g": "ok",
+      "e": {
+       "ones": "sees-a-slip-that-is-not-there",
+       "ten": "sees-a-slip-that-is-not-there",
+       "zeros": "sees-a-slip-that-is-not-there"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "159 → 200",
+      "g": "ok",
+      "e": {
+       "ones": "sees-a-slip-that-is-not-there",
+       "ten": "sees-a-slip-that-is-not-there",
+       "zeros": "sees-a-slip-that-is-not-there"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "192 → 200",
+      "g": "ok",
+      "e": {
+       "ones": "sees-a-slip-that-is-not-there",
+       "ten": "sees-a-slip-that-is-not-there",
+       "zeros": "sees-a-slip-that-is-not-there"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "725 → 700",
+      "g": "ok",
+      "e": {
+       "ones": "sees-a-slip-that-is-not-there",
+       "ten": "sees-a-slip-that-is-not-there",
+       "zeros": "sees-a-slip-that-is-not-there"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "656 → 700",
+      "g": "ok",
+      "e": {
+       "ones": "sees-a-slip-that-is-not-there",
+       "ten": "sees-a-slip-that-is-not-there",
+       "zeros": "sees-a-slip-that-is-not-there"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "525 → 500",
+      "g": "ok",
+      "e": {
+       "ones": "sees-a-slip-that-is-not-there",
+       "ten": "sees-a-slip-that-is-not-there",
+       "zeros": "sees-a-slip-that-is-not-there"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "142 → 100",
+      "g": "ok",
+      "e": {
+       "ones": "sees-a-slip-that-is-not-there",
+       "ten": "sees-a-slip-that-is-not-there",
+       "zeros": "sees-a-slip-that-is-not-there"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "353 → 400",
+      "g": "ok",
+      "e": {
+       "ones": "sees-a-slip-that-is-not-there",
+       "ten": "sees-a-slip-that-is-not-there",
+       "zeros": "sees-a-slip-that-is-not-there"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "868 → 900",
+      "g": "ok",
+      "e": {
+       "ones": "sees-a-slip-that-is-not-there",
+       "ten": "sees-a-slip-that-is-not-there",
+       "zeros": "sees-a-slip-that-is-not-there"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "718 → 800",
+      "g": "ones",
+      "e": {
+       "ok": "misses-the-slip",
+       "ten": "takes-one-slip-for-another",
+       "zeros": "takes-one-slip-for-another"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "615 → 700",
+      "g": "ones",
+      "e": {
+       "ok": "misses-the-slip",
+       "ten": "takes-one-slip-for-another",
+       "zeros": "takes-one-slip-for-another"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "916 → 1,000",
+      "g": "ones",
+      "e": {
+       "ok": "misses-the-slip",
+       "ten": "takes-one-slip-for-another",
+       "zeros": "takes-one-slip-for-another"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "219 → 300",
+      "g": "ones",
+      "e": {
+       "ok": "misses-the-slip",
+       "ten": "takes-one-slip-for-another",
+       "zeros": "takes-one-slip-for-another"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "815 → 900",
+      "g": "ones",
+      "e": {
+       "ok": "misses-the-slip",
+       "ten": "takes-one-slip-for-another",
+       "zeros": "takes-one-slip-for-another"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "435 → 500",
+      "g": "ones",
+      "e": {
+       "ok": "misses-the-slip",
+       "ten": "takes-one-slip-for-another",
+       "zeros": "takes-one-slip-for-another"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "225 → 300",
+      "g": "ones",
+      "e": {
+       "ok": "misses-the-slip",
+       "ten": "takes-one-slip-for-another",
+       "zeros": "takes-one-slip-for-another"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "637 → 700",
+      "g": "ones",
+      "e": {
+       "ok": "misses-the-slip",
+       "ten": "takes-one-slip-for-another",
+       "zeros": "takes-one-slip-for-another"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "817 → 900",
+      "g": "ones",
+      "e": {
+       "ok": "misses-the-slip",
+       "ten": "takes-one-slip-for-another",
+       "zeros": "takes-one-slip-for-another"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "926 → 1,000",
+      "g": "ones",
+      "e": {
+       "ok": "misses-the-slip",
+       "ten": "takes-one-slip-for-another",
+       "zeros": "takes-one-slip-for-another"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "475 → 480",
+      "g": "ten",
+      "e": {
+       "ok": "misses-the-slip",
+       "ones": "takes-one-slip-for-another",
+       "zeros": "takes-one-slip-for-another"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "466 → 470",
+      "g": "ten",
+      "e": {
+       "ok": "misses-the-slip",
+       "ones": "takes-one-slip-for-another",
+       "zeros": "takes-one-slip-for-another"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "769 → 770",
+      "g": "ten",
+      "e": {
+       "ok": "misses-the-slip",
+       "ones": "takes-one-slip-for-another",
+       "zeros": "takes-one-slip-for-another"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "463 → 460",
+      "g": "ten",
+      "e": {
+       "ok": "misses-the-slip",
+       "ones": "takes-one-slip-for-another",
+       "zeros": "takes-one-slip-for-another"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "865 → 870",
+      "g": "ten",
+      "e": {
+       "ok": "misses-the-slip",
+       "ones": "takes-one-slip-for-another",
+       "zeros": "takes-one-slip-for-another"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "958 → 960",
+      "g": "ten",
+      "e": {
+       "ok": "misses-the-slip",
+       "ones": "takes-one-slip-for-another",
+       "zeros": "takes-one-slip-for-another"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "528 → 530",
+      "g": "ten",
+      "e": {
+       "ok": "misses-the-slip",
+       "ones": "takes-one-slip-for-another",
+       "zeros": "takes-one-slip-for-another"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "468 → 470",
+      "g": "ten",
+      "e": {
+       "ok": "misses-the-slip",
+       "ones": "takes-one-slip-for-another",
+       "zeros": "takes-one-slip-for-another"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "973 → 970",
+      "g": "ten",
+      "e": {
+       "ok": "misses-the-slip",
+       "ones": "takes-one-slip-for-another",
+       "zeros": "takes-one-slip-for-another"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "286 → 290",
+      "g": "ten",
+      "e": {
+       "ok": "misses-the-slip",
+       "ones": "takes-one-slip-for-another",
+       "zeros": "takes-one-slip-for-another"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "966 → 900",
+      "g": "zeros",
+      "e": {
+       "ok": "misses-the-slip",
+       "ones": "takes-one-slip-for-another",
+       "ten": "takes-one-slip-for-another"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "598 → 500",
+      "g": "zeros",
+      "e": {
+       "ok": "misses-the-slip",
+       "ones": "takes-one-slip-for-another",
+       "ten": "takes-one-slip-for-another"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "399 → 300",
+      "g": "zeros",
+      "e": {
+       "ok": "misses-the-slip",
+       "ones": "takes-one-slip-for-another",
+       "ten": "takes-one-slip-for-another"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "796 → 700",
+      "g": "zeros",
+      "e": {
+       "ok": "misses-the-slip",
+       "ones": "takes-one-slip-for-another",
+       "ten": "takes-one-slip-for-another"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "285 → 200",
+      "g": "zeros",
+      "e": {
+       "ok": "misses-the-slip",
+       "ones": "takes-one-slip-for-another",
+       "ten": "takes-one-slip-for-another"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "676 → 600",
+      "g": "zeros",
+      "e": {
+       "ok": "misses-the-slip",
+       "ones": "takes-one-slip-for-another",
+       "ten": "takes-one-slip-for-another"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "387 → 300",
+      "g": "zeros",
+      "e": {
+       "ok": "misses-the-slip",
+       "ones": "takes-one-slip-for-another",
+       "ten": "takes-one-slip-for-another"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "775 → 700",
+      "g": "zeros",
+      "e": {
+       "ok": "misses-the-slip",
+       "ones": "takes-one-slip-for-another",
+       "ten": "takes-one-slip-for-another"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "295 → 200",
+      "g": "zeros",
+      "e": {
+       "ok": "misses-the-slip",
+       "ones": "takes-one-slip-for-another",
+       "ten": "takes-one-slip-for-another"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "887 → 800",
+      "g": "zeros",
+      "e": {
+       "ok": "misses-the-slip",
+       "ones": "takes-one-slip-for-another",
+       "ten": "takes-one-slip-for-another"
+      },
+      "w": "w39"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "cover-the-ones",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": 34,
+      "a": 340,
+      "b": 349,
+      "f": 347,
+      "all": "all ten go to 300"
+     },
+     {
+      "t": 65,
+      "a": 650,
+      "b": 659,
+      "f": 652,
+      "all": "all ten go to 700; 650 lies in the middle and goes up by agreement"
+     },
+     {
+      "t": 95,
+      "a": 950,
+      "b": 959,
+      "f": 954,
+      "all": "all ten go to 1,000; 950 lies in the middle and goes up by agreement"
+     },
+     {
+      "t": 72,
+      "a": 720,
+      "b": 729,
+      "f": 728,
+      "all": "all ten go to 700"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, a small slip of paper",
+   "setup": "write {t} and cover its place for the ones with the slip: only {t} can be seen, then a hidden digit",
+   "ask": "ask: can you round this number to the nearest hundred without seeing the last digit? | let your child write all ten numbers it could be | ask: do they all go to the same hundred? | then cover the tens digit of {f}: can you still tell? | answer: it is {a} to {b}, and {all}; with the tens digit hidden, {f} could be near either hundred",
+   "watch": [
+    {
+     "see": "tries the smallest and the largest number that fit",
+     "means": "may see that these two settle it for all ten",
+     "next": "ask: does that work for every number?"
+    },
+    {
+     "see": "says that nobody can know because a digit is hidden",
+     "means": "may think that each digit has the same say",
+     "next": "ask: how much can the last digit change? at most 9"
+    },
+    {
+     "see": "knows the rule about the tens digit, but not why",
+     "means": "may have learned the rule only",
+     "next": "write the ten numbers on a line between the two hundreds"
+    },
+    {
+     "see": "asks about the number that ends in 50",
+     "means": "a good question",
+     "next": "say: it is as far from both; people agreed to go up"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-round-numbers",
+   "can": "far",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "the way to Lakeside is",
+      "a": 300,
+      "y": "the way to Hilltown is",
+      "b": 500,
+      "u": "miles",
+      "d": 200,
+      "lo": 101,
+      "hi": 299,
+      "a1": 250,
+      "a2": 349,
+      "b1": 450,
+      "b2": 549
+     },
+     {
+      "x": "the way to the museum is",
+      "a": 100,
+      "y": "the way to the zoo is",
+      "b": 400,
+      "u": "miles",
+      "d": 300,
+      "lo": 201,
+      "hi": 399,
+      "a1": 50,
+      "a2": 149,
+      "b1": 350,
+      "b2": 449
+     },
+     {
+      "x": "the first book has",
+      "a": 200,
+      "y": "the second book has",
+      "b": 300,
+      "u": "pages",
+      "d": 100,
+      "lo": 1,
+      "hi": 199,
+      "a1": 150,
+      "a2": 249,
+      "b1": 250,
+      "b2": 349
+     },
+     {
+      "x": "the small box holds",
+      "a": 600,
+      "y": "the large box holds",
+      "b": 900,
+      "u": "beads",
+      "d": 300,
+      "lo": 201,
+      "hi": 399,
+      "a1": 550,
+      "a2": 649,
+      "b1": 850,
+      "b2": 949
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say: to the nearest hundred, {x} {a} {u} and {y} {b} {u}. These are only round numbers of whole {u}",
+   "ask": "ask: is the difference {d}? | what is the smallest it can really be? and the largest? | hint: write the smallest and the largest number for each | answer: the first is {a1} to {a2}, the second {b1} to {b2}; so the difference is {lo} at least and {hi} at most",
+   "watch": [
+    {
+     "see": "says {d} and is done",
+     "means": "may take a round number for the real one",
+     "next": "ask: could the first one be {a2}? what then?"
+    },
+    {
+     "see": "writes the ends of both and tries the pairs",
+     "means": "may see how far a round number can be from the real one",
+     "next": "ask: how far off can one single number be?"
+    },
+    {
+     "see": "takes one more than {a2} as the top end",
+     "means": "may forget that the middle goes up",
+     "next": "ask: to which hundred does the middle go?"
+    },
+    {
+     "see": "finds a difference between the two ends",
+     "means": "a true possible answer",
+     "next": "ask: can it be still less? still more?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the first and last number that round to a hundred; rounding twice; numbers in the news": "rounding-nearest-hundred-3rd",
+  "ten and hundred for one number": "rounding-whole-numbers-3rd"
+ },
+ "sources": [
+  "https://tasks.illustrativemathematics.org/content-standards/tasks/1807",
+  "https://www.ncetm.org.uk/media/plwiuq5p/pska-num-q7.pdf",
+  "https://doe.virginia.gov/home/showpublisheddocument/30476/638046499570600000 (summary only)"
+ ],
+ "lines": {
+  "hidden": "■ hides a digit. To which hundred does the number round?",
+  "hidden.low": "all numbers that fit are nearer to the lower hundred",
+  "hidden.high": "all numbers that fit go to the higher hundred",
+  "hidden.open": "some numbers that fit go down and others go up",
+  "hidden.w0": "it is 340 to 349; all of them are nearer to 300",
+  "hidden.w1": "it is 620 to 629; all of them are nearer to 600",
+  "hidden.w2": "it is 810 to 819; all of them are nearer to 800",
+  "hidden.w3": "it is 230 to 239; all of them are nearer to 200",
+  "hidden.w4": "it is 540 to 549; all of them are nearer to 500",
+  "hidden.w5": "it is 730 to 739; all of them are nearer to 700",
+  "hidden.w6": "it is 920 to 929; all of them are nearer to 900",
+  "hidden.w7": "it is 350 to 359; 350 is right in the middle and goes up by agreement, the others are nearer to 400",
+  "hidden.w8": "it is 680 to 689; all of them are nearer to 700",
+  "hidden.w9": "it is 470 to 479; all of them are nearer to 500",
+  "hidden.w10": "it is 160 to 169; all of them are nearer to 200",
+  "hidden.w11": "it is 850 to 859; 850 is right in the middle and goes up by agreement, the others are nearer to 900",
+  "hidden.w12": "it is 290 to 299; all of them are nearer to 300",
+  "hidden.w13": "it is 970 to 979; all of them are nearer to 1000",
+  "hidden.w14": "whatever the hundred is, the number is only 27 above it and 73 below the next one",
+  "hidden.w15": "whatever the hundred is, the number is only 48 above it and 52 below the next one",
+  "hidden.w16": "whatever the hundred is, the number is only 19 above it and 81 below the next one",
+  "hidden.w17": "whatever the hundred is, the number is only 36 above it and 64 below the next one",
+  "hidden.w18": "whatever the hundred is, the number is only 25 above it and 75 below the next one",
+  "hidden.w19": "whatever the hundred is, the number is 72 above it and only 28 below the next one",
+  "hidden.w20": "whatever the hundred is, the number is 61 above it and only 39 below the next one",
+  "hidden.w21": "whatever the hundred is, the number is 83 above it and only 17 below the next one",
+  "hidden.w22": "whatever the hundred is, the number is 94 above it and only 6 below the next one",
+  "hidden.w23": "whatever the hundred is, the number is 53 above it and only 47 below the next one",
+  "hidden.w24": "it could be 314, near 300, or 394, near 400; the tens digit is missing",
+  "hidden.w25": "it could be 619, near 600, or 699, near 700; the tens digit is missing",
+  "hidden.w26": "it could be 812, near 800, or 892, near 900; the tens digit is missing",
+  "hidden.w27": "it could be 117, near 100, or 197, near 200; the tens digit is missing",
+  "hidden.w28": "it could be 511, near 500, or 591, near 600; the tens digit is missing",
+  "hidden.w29": "it could be 418, near 400, or 498, near 500; the tens digit is missing",
+  "hidden.w30": "it could be 716, near 700, or 796, near 800; the tens digit is missing",
+  "hidden.w31": "it could be 213, near 200, or 293, near 300; the tens digit is missing",
+  "hidden.w32": "it could be 701 or 799; the tens digit is missing",
+  "hidden.w33": "it could be 301 or 399; the tens digit is missing",
+  "hidden.w34": "it could be 901 or 999; the tens digit is missing",
+  "hidden.w35": "it could be 501 or 599; the tens digit is missing",
+  "slip": "Somebody rounded to the nearest hundred. What happened?",
+  "slip.ok": "the nearer hundred was taken",
+  "slip.ones": "the ones digit was asked, and it says nothing about hundreds",
+  "slip.ten": "the answer is a ten, not a hundred",
+  "slip.zeros": "writing zeros always goes down, also when the hundred above is nearer",
+  "slip.w0": "275 is 25 from 300 and 75 from the other hundred",
+  "slip.w1": "847 is 47 from 800 and 53 from the other hundred",
+  "slip.w2": "159 is 41 from 200 and 59 from the other hundred",
+  "slip.w3": "192 is 8 from 200 and 92 from the other hundred",
+  "slip.w4": "725 is 25 from 700 and 75 from the other hundred",
+  "slip.w5": "656 is 44 from 700 and 56 from the other hundred",
+  "slip.w6": "525 is 25 from 500 and 75 from the other hundred",
+  "slip.w7": "142 is 42 from 100 and 58 from the other hundred",
+  "slip.w8": "353 is 47 from 400 and 53 from the other hundred",
+  "slip.w9": "868 is 32 from 900 and 68 from the other hundred",
+  "slip.w10": "the 8 at the end sent it up; but 718 is only 18 above 700, so it is 700",
+  "slip.w11": "the 5 at the end sent it up; but 615 is only 15 above 600, so it is 600",
+  "slip.w12": "the 6 at the end sent it up; but 916 is only 16 above 900, so it is 900",
+  "slip.w13": "the 9 at the end sent it up; but 219 is only 19 above 200, so it is 200",
+  "slip.w14": "the 5 at the end sent it up; but 815 is only 15 above 800, so it is 800",
+  "slip.w15": "the 5 at the end sent it up; but 435 is only 35 above 400, so it is 400",
+  "slip.w16": "the 5 at the end sent it up; but 225 is only 25 above 200, so it is 200",
+  "slip.w17": "the 7 at the end sent it up; but 637 is only 37 above 600, so it is 600",
+  "slip.w18": "the 7 at the end sent it up; but 817 is only 17 above 800, so it is 800",
+  "slip.w19": "the 6 at the end sent it up; but 926 is only 26 above 900, so it is 900",
+  "slip.w20": "480 is the nearest ten; the nearest hundred is 500",
+  "slip.w21": "470 is the nearest ten; the nearest hundred is 500",
+  "slip.w22": "770 is the nearest ten; the nearest hundred is 800",
+  "slip.w23": "460 is the nearest ten; the nearest hundred is 500",
+  "slip.w24": "870 is the nearest ten; the nearest hundred is 900",
+  "slip.w25": "960 is the nearest ten; the nearest hundred is 1000",
+  "slip.w26": "530 is the nearest ten; the nearest hundred is 500",
+  "slip.w27": "470 is the nearest ten; the nearest hundred is 500",
+  "slip.w28": "970 is the nearest ten; the nearest hundred is 1000",
+  "slip.w29": "290 is the nearest ten; the nearest hundred is 300",
+  "slip.w30": "the last two digits were swapped for zeros; but 966 is only 34 below 1000",
+  "slip.w31": "the last two digits were swapped for zeros; but 598 is only 2 below 600",
+  "slip.w32": "the last two digits were swapped for zeros; but 399 is only 1 below 400",
+  "slip.w33": "the last two digits were swapped for zeros; but 796 is only 4 below 800",
+  "slip.w34": "the last two digits were swapped for zeros; but 285 is only 15 below 300",
+  "slip.w35": "the last two digits were swapped for zeros; but 676 is only 24 below 700",
+  "slip.w36": "the last two digits were swapped for zeros; but 387 is only 13 below 400",
+  "slip.w37": "the last two digits were swapped for zeros; but 775 is only 25 below 800",
+  "slip.w38": "the last two digits were swapped for zeros; but 295 is only 5 below 300",
+  "slip.w39": "the last two digits were swapped for zeros; but 887 is only 13 below 900"
+ }
+}

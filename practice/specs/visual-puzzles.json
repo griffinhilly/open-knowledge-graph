@@ -1,0 +1,1033 @@
+{
+ "topic": "visual-puzzles",
+ "understand": {
+  "turn": "a piece may fit after a turn; if it needs a flip, it is another piece",
+  "both": "in a grid the rows and the columns each say something; the answer must keep both",
+  "mind": "picture the end first, then test it",
+  "no": "sometimes it cannot be done, and saying why is an answer too"
+ },
+ "can": {
+  "turn": {
+   "claim": "recognize",
+   "does": "finds the piece that fits when it is turned"
+  },
+  "grid": {
+   "claim": "recognize",
+   "does": "finds the hidden shape from rows and columns"
+  },
+  "rules": {
+   "claim": "recognize",
+   "does": "keeps two rules at once"
+  },
+  "cut": {
+   "claim": "produce",
+   "does": "makes many shapes from the same pieces"
+  },
+  "fold": {
+   "claim": "transfer",
+   "does": "sees the open sheet in the mind"
+  },
+  "cover": {
+   "claim": "explain",
+   "does": "covers a shape, or says why it cannot be done"
+  }
+ },
+ "errors": {
+  "breaks-the-column": {
+   "looks": "puts a shape in a column that has it already",
+   "suggests": "may look only from left to right",
+   "next": "read the column from top to bottom: which shape is missing?"
+  },
+  "breaks-the-row": {
+   "looks": "puts a shape in a row that has it already",
+   "suggests": "may look only up and down",
+   "next": "read the row aloud: which shape is missing?"
+  },
+  "guesses-between-two": {
+   "looks": "takes a shape that seems possible at first",
+   "suggests": "may stop before all hidden places are looked at",
+   "next": "find another hidden place that can be only one shape, then come back"
+  },
+  "misses-the-column-rule": {
+   "looks": "keeps what the row says and not what the column says",
+   "suggests": "may look only from left to right",
+   "next": "ask: what do all in this column have in common?"
+  },
+  "misses-the-row-rule": {
+   "looks": "keeps what the column says and not what the row says",
+   "suggests": "may look only up and down",
+   "next": "ask: what do all in this row have in common?"
+  },
+  "takes-a-flipped-one": {
+   "looks": "takes a mirror picture for a turned one",
+   "suggests": "may see the same parts and miss which side they are on",
+   "next": "trace it, spin the tracing flat on the table: does it fit?"
+  },
+  "takes-another-figure": {
+   "looks": "takes a figure that differs by one square",
+   "suggests": "may look at the rough shape only",
+   "next": "count the squares in each arm"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-piece-fits-when-turned",
+   "can": "turn",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "turnOrFlip",
+   "params": {
+    "ask": "turn"
+   },
+   "items": 8
+  },
+  {
+   "id": "once-in-each-row-and-column",
+   "can": "grid",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "grid",
+    "items": [
+     {
+      "id": "l0",
+      "show": "Row 1: star, circle, heart. Row 2: circle, ■, ■. Row 3: ?, star, circle.",
+      "a": "heart",
+      "no": {
+       "star": "breaks-the-row",
+       "circle": "breaks-the-row"
+      }
+     },
+     {
+      "id": "l1",
+      "show": "Row 1: circle, moon, heart. Row 2: ?, circle, ■. Row 3: ■, heart, ■.",
+      "a": "heart",
+      "no": {
+       "moon": "guesses-between-two",
+       "circle": "breaks-the-row"
+      }
+     },
+     {
+      "id": "l2",
+      "show": "Row 1: ■, circle, ■. Row 2: ■, ?, ■. Row 3: circle, moon, star.",
+      "a": "star",
+      "no": {
+       "circle": "breaks-the-column",
+       "moon": "breaks-the-column"
+      }
+     },
+     {
+      "id": "l3",
+      "show": "Row 1: ■, star, moon. Row 2: ?, moon, ■. Row 3: moon, square, star.",
+      "a": "star",
+      "no": {
+       "square": "guesses-between-two",
+       "moon": "breaks-the-row"
+      }
+     },
+     {
+      "id": "l4",
+      "show": "Row 1: square, circle, ■. Row 2: ■, heart, ■. Row 3: ?, square, circle.",
+      "a": "heart",
+      "no": {
+       "square": "breaks-the-row",
+       "circle": "breaks-the-row"
+      }
+     },
+     {
+      "id": "l5",
+      "show": "Row 1: star, ■, square. Row 2: ■, square, star. Row 3: ■, ?, ■.",
+      "a": "star",
+      "no": {
+       "heart": "guesses-between-two",
+       "square": "breaks-the-column"
+      }
+     },
+     {
+      "id": "l6",
+      "show": "Row 1: moon, ■, star. Row 2: ■, moon, heart. Row 3: heart, ?, moon.",
+      "a": "star",
+      "no": {
+       "moon": "breaks-the-row",
+       "heart": "breaks-the-row"
+      }
+     },
+     {
+      "id": "l7",
+      "show": "Row 1: ?, star, ■. Row 2: ■, circle, star. Row 3: ■, square, circle.",
+      "a": "circle",
+      "no": {
+       "star": "breaks-the-row",
+       "square": "guesses-between-two"
+      }
+     },
+     {
+      "id": "l8",
+      "show": "Row 1: ■, ■, heart. Row 2: square, ■, circle. Row 3: heart, ■, ?.",
+      "a": "square",
+      "no": {
+       "circle": "breaks-the-column",
+       "heart": "breaks-the-row"
+      }
+     },
+     {
+      "id": "l9",
+      "show": "Row 1: square, circle, moon. Row 2: ?, ■, square. Row 3: ■, square, circle.",
+      "a": "circle",
+      "no": {
+       "moon": "guesses-between-two",
+       "square": "breaks-the-row"
+      }
+     },
+     {
+      "id": "l10",
+      "show": "Row 1: ■, ■, star. Row 2: ?, star, circle. Row 3: ■, circle, heart.",
+      "a": "heart",
+      "no": {
+       "star": "breaks-the-row",
+       "circle": "breaks-the-row"
+      }
+     },
+     {
+      "id": "l11",
+      "show": "Row 1: ?, ■, moon. Row 2: moon, triangle, ■. Row 3: ■, ■, triangle.",
+      "a": "triangle",
+      "no": {
+       "moon": "breaks-the-row",
+       "circle": "guesses-between-two"
+      }
+     },
+     {
+      "id": "l12",
+      "show": "Row 1: ■, ■, circle. Row 2: ?, heart, star. Row 3: star, circle, heart.",
+      "a": "circle",
+      "no": {
+       "heart": "breaks-the-row",
+       "star": "breaks-the-row"
+      }
+     },
+     {
+      "id": "l13",
+      "show": "Row 1: triangle, ■, ■. Row 2: ■, triangle, ?. Row 3: star, square, triangle.",
+      "a": "star",
+      "no": {
+       "triangle": "breaks-the-row",
+       "square": "guesses-between-two"
+      }
+     },
+     {
+      "id": "l14",
+      "show": "Row 1: heart, ■, star. Row 2: ?, ■, circle. Row 3: circle, ■, ■.",
+      "a": "star",
+      "no": {
+       "circle": "breaks-the-row",
+       "heart": "breaks-the-column"
+      }
+     },
+     {
+      "id": "l15",
+      "show": "Row 1: ■, ?, heart. Row 2: moon, heart, square. Row 3: heart, ■, moon.",
+      "a": "moon",
+      "no": {
+       "square": "guesses-between-two",
+       "heart": "breaks-the-row"
+      }
+     },
+     {
+      "id": "l16",
+      "show": "Row 1: heart, ■, ■. Row 2: star, heart, ■. Row 3: square, star, ?.",
+      "a": "heart",
+      "no": {
+       "square": "breaks-the-row",
+       "star": "breaks-the-row"
+      }
+     },
+     {
+      "id": "l17",
+      "show": "Row 1: ?, ■, ■. Row 2: ■, circle, ■. Row 3: circle, star, triangle.",
+      "a": "star",
+      "no": {
+       "triangle": "guesses-between-two",
+       "circle": "breaks-the-column"
+      }
+     },
+     {
+      "id": "l18",
+      "show": "Row 1: triangle, square, heart. Row 2: heart, triangle, ?. Row 3: ■, ■, triangle.",
+      "a": "square",
+      "no": {
+       "triangle": "breaks-the-row",
+       "heart": "breaks-the-row"
+      }
+     },
+     {
+      "id": "l19",
+      "show": "Row 1: ?, triangle, ■. Row 2: ■, heart, triangle. Row 3: triangle, star, ■.",
+      "a": "heart",
+      "no": {
+       "star": "guesses-between-two",
+       "triangle": "breaks-the-row"
+      }
+     },
+     {
+      "id": "l20",
+      "show": "Row 1: ■, triangle, ?. Row 2: triangle, ■, moon. Row 3: square, ■, ■.",
+      "a": "square",
+      "no": {
+       "triangle": "breaks-the-row",
+       "moon": "breaks-the-column"
+      }
+     },
+     {
+      "id": "l21",
+      "show": "Row 1: star, ■, circle. Row 2: circle, star, triangle. Row 3: ■, ?, star.",
+      "a": "circle",
+      "no": {
+       "star": "breaks-the-row",
+       "triangle": "guesses-between-two"
+      }
+     },
+     {
+      "id": "l22",
+      "show": "Row 1: ■, moon, triangle. Row 2: ?, heart, moon. Row 3: ■, ■, heart.",
+      "a": "triangle",
+      "no": {
+       "moon": "breaks-the-row",
+       "heart": "breaks-the-row"
+      }
+     },
+     {
+      "id": "l23",
+      "show": "Row 1: ?, circle, ■. Row 2: circle, heart, ■. Row 3: ■, ■, circle.",
+      "a": "moon",
+      "no": {
+       "circle": "breaks-the-row",
+       "heart": "guesses-between-two"
+      }
+     },
+     {
+      "id": "l24",
+      "show": "Row 1: circle, square, triangle. Row 2: ■, ?, ■. Row 3: square, triangle, circle.",
+      "a": "circle",
+      "no": {
+       "square": "breaks-the-column",
+       "triangle": "breaks-the-column"
+      }
+     },
+     {
+      "id": "l25",
+      "show": "Row 1: heart, star, circle. Row 2: ■, ■, star. Row 3: ?, ■, heart.",
+      "a": "star",
+      "no": {
+       "circle": "guesses-between-two",
+       "heart": "breaks-the-row"
+      }
+     },
+     {
+      "id": "l26",
+      "show": "Row 1: ■, ■, circle. Row 2: ■, triangle, ■. Row 3: square, ?, triangle.",
+      "a": "circle",
+      "no": {
+       "triangle": "breaks-the-row",
+       "square": "breaks-the-row"
+      }
+     },
+     {
+      "id": "l27",
+      "show": "Row 1: square, ?, ■. Row 2: star, square, triangle. Row 3: triangle, ■, square.",
+      "a": "triangle",
+      "no": {
+       "star": "guesses-between-two",
+       "square": "breaks-the-row"
+      }
+     },
+     {
+      "id": "l28",
+      "show": "Row 1: circle, ?, ■. Row 2: triangle, star, ■. Row 3: star, ■, triangle.",
+      "a": "triangle",
+      "no": {
+       "star": "breaks-the-column",
+       "circle": "breaks-the-row"
+      }
+     },
+     {
+      "id": "l29",
+      "show": "Row 1: ■, ■, ?. Row 2: ■, heart, ■. Row 3: heart, moon, triangle.",
+      "a": "heart",
+      "no": {
+       "triangle": "breaks-the-column",
+       "moon": "guesses-between-two"
+      }
+     },
+     {
+      "id": "l30",
+      "show": "Row 1: triangle, star, heart. Row 2: ?, ■, ■. Row 3: star, heart, triangle.",
+      "a": "heart",
+      "no": {
+       "triangle": "breaks-the-column",
+       "star": "breaks-the-column"
+      }
+     },
+     {
+      "id": "l31",
+      "show": "Row 1: ■, circle, triangle. Row 2: ?, ■, circle. Row 3: ■, triangle, square.",
+      "a": "triangle",
+      "no": {
+       "square": "guesses-between-two",
+       "circle": "breaks-the-row"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "two-rules-at-once",
+   "can": "rules",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "rules",
+    "items": [
+     {
+      "id": "m0",
+      "show": "Row 1: one green circle, one red circle, one blue circle. Row 2: ?, three red circles, three blue circles. Row 3: two green circles, two red circles, two blue circles.",
+      "a": "three green circles",
+      "no": {
+       "one green circle": "misses-the-row-rule",
+       "three blue circles": "misses-the-column-rule"
+      }
+     },
+     {
+      "id": "m1",
+      "show": "Row 1: two small circles, two large circles, two huge circles. Row 2: ?, one large circle, one huge circle. Row 3: three small circles, three large circles, three huge circles.",
+      "a": "one small circle",
+      "no": {
+       "three small circles": "misses-the-row-rule",
+       "one large circle": "misses-the-column-rule"
+      }
+     },
+     {
+      "id": "m2",
+      "show": "Row 1: three circles, three stars, three squares. Row 2: one circle, one star, ?. Row 3: two circles, two stars, two squares.",
+      "a": "one square",
+      "no": {
+       "three squares": "misses-the-row-rule",
+       "one circle": "misses-the-column-rule"
+      }
+     },
+     {
+      "id": "m3",
+      "show": "Row 1: three green stars, one green star, two green stars. Row 2: three blue stars, one blue star, ?. Row 3: three red stars, one red star, two red stars.",
+      "a": "two blue stars",
+      "no": {
+       "two green stars": "misses-the-row-rule",
+       "three blue stars": "misses-the-column-rule"
+      }
+     },
+     {
+      "id": "m4",
+      "show": "Row 1: huge blue circle, small blue circle, large blue circle. Row 2: huge green circle, small green circle, large green circle. Row 3: huge red circle, ?, large red circle.",
+      "a": "small red circle",
+      "no": {
+       "small blue circle": "misses-the-row-rule",
+       "large red circle": "misses-the-column-rule"
+      }
+     },
+     {
+      "id": "m5",
+      "show": "Row 1: ?, red circle, red star. Row 2: blue square, blue circle, blue star. Row 3: green square, green circle, green star.",
+      "a": "red square",
+      "no": {
+       "blue square": "misses-the-row-rule",
+       "red star": "misses-the-column-rule"
+      }
+     },
+     {
+      "id": "m6",
+      "show": "Row 1: two small stars, three small stars, one small star. Row 2: two huge stars, ?, one huge star. Row 3: two large stars, three large stars, one large star.",
+      "a": "three huge stars",
+      "no": {
+       "three large stars": "misses-the-row-rule",
+       "one huge star": "misses-the-column-rule"
+      }
+     },
+     {
+      "id": "m7",
+      "show": "Row 1: large green circle, large blue circle, large red circle. Row 2: huge green circle, huge blue circle, ?. Row 3: small green circle, small blue circle, small red circle.",
+      "a": "huge red circle",
+      "no": {
+       "small red circle": "misses-the-row-rule",
+       "huge green circle": "misses-the-column-rule"
+      }
+     },
+     {
+      "id": "m8",
+      "show": "Row 1: large square, large circle, large star. Row 2: ?, huge circle, huge star. Row 3: small square, small circle, small star.",
+      "a": "huge square",
+      "no": {
+       "small square": "misses-the-row-rule",
+       "huge circle": "misses-the-column-rule"
+      }
+     },
+     {
+      "id": "m9",
+      "show": "Row 1: two stars, three stars, one star. Row 2: two squares, three squares, ?. Row 3: two circles, three circles, one circle.",
+      "a": "one square",
+      "no": {
+       "one circle": "misses-the-row-rule",
+       "two squares": "misses-the-column-rule"
+      }
+     },
+     {
+      "id": "m10",
+      "show": "Row 1: green circle, blue circle, red circle. Row 2: ?, blue star, red star. Row 3: green square, blue square, red square.",
+      "a": "green star",
+      "no": {
+       "green circle": "misses-the-row-rule",
+       "red star": "misses-the-column-rule"
+      }
+     },
+     {
+      "id": "m11",
+      "show": "Row 1: large square, huge square, small square. Row 2: large circle, huge circle, small circle. Row 3: large star, huge star, ?.",
+      "a": "small star",
+      "no": {
+       "small circle": "misses-the-row-rule",
+       "large star": "misses-the-column-rule"
+      }
+     },
+     {
+      "id": "m12",
+      "show": "Row 1: three red squares, three green squares, three blue squares. Row 2: ?, one green square, one blue square. Row 3: two red squares, two green squares, two blue squares.",
+      "a": "one red square",
+      "no": {
+       "three red squares": "misses-the-row-rule",
+       "one green square": "misses-the-column-rule"
+      }
+     },
+     {
+      "id": "m13",
+      "show": "Row 1: three small squares, three large squares, three huge squares. Row 2: one small square, one large square, one huge square. Row 3: two small squares, two large squares, ?.",
+      "a": "two huge squares",
+      "no": {
+       "three huge squares": "misses-the-row-rule",
+       "two small squares": "misses-the-column-rule"
+      }
+     },
+     {
+      "id": "m14",
+      "show": "Row 1: one square, ?, one circle. Row 2: two squares, two stars, two circles. Row 3: three squares, three stars, three circles.",
+      "a": "one star",
+      "no": {
+       "three stars": "misses-the-row-rule",
+       "one square": "misses-the-column-rule"
+      }
+     },
+     {
+      "id": "m15",
+      "show": "Row 1: one red circle, three red circles, two red circles. Row 2: one blue circle, three blue circles, two blue circles. Row 3: one green circle, ?, two green circles.",
+      "a": "three green circles",
+      "no": {
+       "three blue circles": "misses-the-row-rule",
+       "one green circle": "misses-the-column-rule"
+      }
+     },
+     {
+      "id": "m16",
+      "show": "Row 1: huge red square, small red square, large red square. Row 2: ?, small blue square, large blue square. Row 3: huge green square, small green square, large green square.",
+      "a": "huge blue square",
+      "no": {
+       "huge red square": "misses-the-row-rule",
+       "small blue square": "misses-the-column-rule"
+      }
+     },
+     {
+      "id": "m17",
+      "show": "Row 1: blue square, blue star, blue circle. Row 2: red square, red star, red circle. Row 3: green square, green star, ?.",
+      "a": "green circle",
+      "no": {
+       "red circle": "misses-the-row-rule",
+       "green star": "misses-the-column-rule"
+      }
+     },
+     {
+      "id": "m18",
+      "show": "Row 1: one large star, three large stars, two large stars. Row 2: one huge star, three huge stars, two huge stars. Row 3: ?, three small stars, two small stars.",
+      "a": "one small star",
+      "no": {
+       "one large star": "misses-the-row-rule",
+       "three small stars": "misses-the-column-rule"
+      }
+     },
+     {
+      "id": "m19",
+      "show": "Row 1: large green circle, large red circle, large blue circle. Row 2: huge green circle, huge red circle, huge blue circle. Row 3: small green circle, ?, small blue circle.",
+      "a": "small red circle",
+      "no": {
+       "huge red circle": "misses-the-row-rule",
+       "small blue circle": "misses-the-column-rule"
+      }
+     },
+     {
+      "id": "m20",
+      "show": "Row 1: small circle, small square, small star. Row 2: large circle, large square, large star. Row 3: huge circle, huge square, ?.",
+      "a": "huge star",
+      "no": {
+       "small star": "misses-the-row-rule",
+       "huge square": "misses-the-column-rule"
+      }
+     },
+     {
+      "id": "m21",
+      "show": "Row 1: two circles, three circles, one circle. Row 2: two stars, three stars, one star. Row 3: ?, three squares, one square.",
+      "a": "two squares",
+      "no": {
+       "two stars": "misses-the-row-rule",
+       "three squares": "misses-the-column-rule"
+      }
+     },
+     {
+      "id": "m22",
+      "show": "Row 1: green circle, red circle, blue circle. Row 2: green star, red star, ?. Row 3: green square, red square, blue square.",
+      "a": "blue star",
+      "no": {
+       "blue square": "misses-the-row-rule",
+       "red star": "misses-the-column-rule"
+      }
+     },
+     {
+      "id": "m23",
+      "show": "Row 1: large circle, huge circle, small circle. Row 2: large square, huge square, small square. Row 3: large star, ?, small star.",
+      "a": "huge star",
+      "no": {
+       "huge circle": "misses-the-row-rule",
+       "large star": "misses-the-column-rule"
+      }
+     },
+     {
+      "id": "m24",
+      "show": "Row 1: ?, two blue stars, two red stars. Row 2: three green stars, three blue stars, three red stars. Row 3: one green star, one blue star, one red star.",
+      "a": "two green stars",
+      "no": {
+       "one green star": "misses-the-row-rule",
+       "two red stars": "misses-the-column-rule"
+      }
+     },
+     {
+      "id": "m25",
+      "show": "Row 1: three huge squares, three large squares, three small squares. Row 2: two huge squares, two large squares, two small squares. Row 3: ?, one large square, one small square.",
+      "a": "one huge square",
+      "no": {
+       "three huge squares": "misses-the-row-rule",
+       "one large square": "misses-the-column-rule"
+      }
+     },
+     {
+      "id": "m26",
+      "show": "Row 1: one circle, one square, one star. Row 2: three circles, three squares, ?. Row 3: two circles, two squares, two stars.",
+      "a": "three stars",
+      "no": {
+       "two stars": "misses-the-row-rule",
+       "three circles": "misses-the-column-rule"
+      }
+     },
+     {
+      "id": "m27",
+      "show": "Row 1: one red square, two red squares, three red squares. Row 2: one green square, ?, three green squares. Row 3: one blue square, two blue squares, three blue squares.",
+      "a": "two green squares",
+      "no": {
+       "two blue squares": "misses-the-row-rule",
+       "three green squares": "misses-the-column-rule"
+      }
+     },
+     {
+      "id": "m28",
+      "show": "Row 1: large green circle, huge green circle, ?. Row 2: large blue circle, huge blue circle, small blue circle. Row 3: large red circle, huge red circle, small red circle.",
+      "a": "small green circle",
+      "no": {
+       "small red circle": "misses-the-row-rule",
+       "huge green circle": "misses-the-column-rule"
+      }
+     },
+     {
+      "id": "m29",
+      "show": "Row 1: green star, green circle, green square. Row 2: red star, red circle, red square. Row 3: ?, blue circle, blue square.",
+      "a": "blue star",
+      "no": {
+       "green star": "misses-the-row-rule",
+       "blue circle": "misses-the-column-rule"
+      }
+     },
+     {
+      "id": "m30",
+      "show": "Row 1: three huge squares, two huge squares, one huge square. Row 2: ?, two large squares, one large square. Row 3: three small squares, two small squares, one small square.",
+      "a": "three large squares",
+      "no": {
+       "three huge squares": "misses-the-row-rule",
+       "two large squares": "misses-the-column-rule"
+      }
+     },
+     {
+      "id": "m31",
+      "show": "Row 1: small red star, small blue star, small green star. Row 2: huge red star, huge blue star, huge green star. Row 3: large red star, large blue star, ?.",
+      "a": "large green star",
+      "no": {
+       "huge green star": "misses-the-row-rule",
+       "large blue star": "misses-the-column-rule"
+      }
+     },
+     {
+      "id": "m32",
+      "show": "Row 1: huge star, huge circle, huge square. Row 2: ?, small circle, small square. Row 3: large star, large circle, large square.",
+      "a": "small star",
+      "no": {
+       "huge star": "misses-the-row-rule",
+       "small circle": "misses-the-column-rule"
+      }
+     },
+     {
+      "id": "m33",
+      "show": "Row 1: two stars, one star, three stars. Row 2: two circles, ?, three circles. Row 3: two squares, one square, three squares.",
+      "a": "one circle",
+      "no": {
+       "one square": "misses-the-row-rule",
+       "two circles": "misses-the-column-rule"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "two-pieces-many-shapes",
+   "can": "cut",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a square",
+      "h": "once, from corner to corner",
+      "a": "the square again, a larger triangle, and a slanted shape with four sides, a parallelogram"
+     },
+     {
+      "s": "a rectangle, clearly longer than wide",
+      "h": "once, from corner to corner",
+      "a": "six: the rectangle, two different triangles, two different parallelograms, and a kite"
+     },
+     {
+      "s": "a square",
+      "h": "twice, from corner to corner both ways, into four triangles",
+      "a": "for example the square, a long rectangle, a large triangle and a parallelogram; there are more"
+     }
+    ]
+   },
+   "materials": "paper, a ruler, a pencil, blunt scissors",
+   "setup": "your child draws and cuts {s}, then cuts it {h}",
+   "ask": "say: lay the pieces together so that whole sides of the same length touch. How many different shapes can you make? draw each one | you may turn a piece and also flip it over | answer: {a}",
+   "watch": [
+    {
+     "see": "turns and flips a piece in the mind before laying it down",
+     "means": "may see the shape before it is there",
+     "next": "ask: draw the next one first, then test it"
+    },
+    {
+     "see": "only slides the pieces",
+     "means": "may not think of turning them over",
+     "next": "ask: what happens if you flip just one?"
+    },
+    {
+     "see": "makes the same shape twice, lying another way",
+     "means": "turned shapes count as the same here",
+     "next": "turn the sheet and compare"
+    },
+    {
+     "see": "finds the first shape again",
+     "means": "that counts too",
+     "next": "ask: which is the least like it?"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down | small paper pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "open-it-in-your-mind",
+   "can": "fold",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "in half once",
+      "c": "a small triangle out of the middle of the folded edge",
+      "a": "one hole in the middle",
+      "w": "the fold runs through it, so half of it was cut"
+     },
+     {
+      "f": "in half, and in half again the other way",
+      "c": "off the corner where the folds meet",
+      "a": "one hole in the middle",
+      "w": "that corner is the middle of the sheet"
+     },
+     {
+      "f": "in half, and in half again the other way",
+      "c": "a small triangle out of the middle of one folded edge",
+      "a": "two holes, on the same fold line, on both sides of the middle",
+      "w": "there are four layers, and each hole takes two of them"
+     },
+     {
+      "f": "in half, and in half again the other way",
+      "c": "off the corner where no fold is, only the four loose corners",
+      "a": "no hole, but all four corners of the sheet are gone",
+      "w": "the four loose corners lay on top of each other"
+     }
+    ]
+   },
+   "materials": "thin paper, a pencil, blunt scissors",
+   "setup": "your child folds a sheet {f}, then snips {c}",
+   "ask": "ask before opening: draw what the open sheet will look like. How many holes, and where? | then open it and compare | answer: {a}; {w}",
+   "watch": [
+    {
+     "see": "unfolds it in the mind, one fold at a time",
+     "means": "may follow each layer",
+     "next": "ask: and if you had folded once more?"
+    },
+    {
+     "see": "draws one hole for one snip",
+     "means": "may forget that the paper has layers",
+     "next": "count the layers at the place of the snip"
+    },
+    {
+     "see": "has the number right and the place wrong",
+     "means": "halfway there",
+     "next": "mark the snip on each layer as you open it"
+    },
+    {
+     "see": "is surprised and tries another one",
+     "means": "a very good way to learn it",
+     "next": "guess again before each opening"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down | small paper pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "cover-it-with-little-ls",
+   "can": "cover",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a rectangle of 2 by 3 squares",
+      "q": "then do 2 by 6 with what you found",
+      "a": "yes, 2 pieces; for 2 by 6 lay the same pair twice, 4 pieces"
+     },
+     {
+      "s": "a rectangle of 3 by 4 squares",
+      "q": "look for a smaller rectangle inside it",
+      "a": "yes, 4 pieces: it is two rectangles of 2 by 3"
+     },
+     {
+      "s": "a square of 3 by 3 squares",
+      "q": "if it does not work, say why",
+      "a": "no: the count fits, 3 pieces, but it cannot be done; there are 4 corners, and one L covers only one of them"
+     },
+     {
+      "s": "a square of 4 by 4 squares with one corner square cut off",
+      "q": "count the squares first",
+      "a": "yes, 5 pieces for 15 squares"
+     }
+    ]
+   },
+   "materials": "squared paper, a pencil, blunt scissors",
+   "setup": "your child cuts pieces of three squares in the shape of a small L | with squares of the same size your child also draws {s}",
+   "ask": "ask: can you cover it with the little L pieces, with no gap and none on top of another? how many will you need? think before you lay them | {q} | answer: {a}",
+   "watch": [
+    {
+     "see": "works out the number of pieces first",
+     "means": "may use the count before trying",
+     "next": "ask: does the right count prove that it works?"
+    },
+    {
+     "see": "begins in a corner and thinks about what is left",
+     "means": "may plan ahead",
+     "next": "ask: how many ways are there to fill that corner?"
+    },
+    {
+     "see": "gives up after one try",
+     "means": "most tries fail; that is normal",
+     "next": "begin at a corner and lay a different way"
+    },
+    {
+     "see": "says it cannot be done, and gives a reason",
+     "means": "the best kind of answer",
+     "next": "ask: have you tried every way to fill the corners?"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down | small paper pieces: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "telling a turn from a flip": "rotations-and-reflections",
+  "clues in words": "logical-puzzles",
+  "puzzles with more than one good answer": "odd-one-out"
+ },
+ "sources": [
+  "https://www.oise.utoronto.ca/robertson/lesson-plans/hole-punch-symmetry",
+  "https://news.fiu.edu/2025/even-before-they-can-read-young-children-are-visualizing-letters-and-other-objects-with-the-same-strategies-adults-use"
+ ],
+ "lines": {
+  "grid.l0": "Each shape stands once in every row and once in every column. What goes at the question mark?",
+  "grid.l0.why": "its row has star and circle, its column star and circle; only the heart is left",
+  "grid.l1": "Each shape stands once in every row and once in every column. What goes at the question mark?",
+  "grid.l1.why": "its row has circle, its column circle; fill the other hidden places first, and only the heart is left",
+  "grid.l2": "Each shape stands once in every row and once in every column. What goes at the question mark?",
+  "grid.l2.why": "its row has nothing in sight, its column circle and moon; only the star is left",
+  "grid.l3": "Each shape stands once in every row and once in every column. What goes at the question mark?",
+  "grid.l3.why": "its row has moon, its column moon; fill the other hidden places first, and only the star is left",
+  "grid.l4": "Each shape stands once in every row and once in every column. What goes at the question mark?",
+  "grid.l4.why": "its row has square and circle, its column square; only the heart is left",
+  "grid.l5": "Each shape stands once in every row and once in every column. What goes at the question mark?",
+  "grid.l5.why": "its row has nothing in sight, its column square; fill the other hidden places first, and only the star is left",
+  "grid.l6": "Each shape stands once in every row and once in every column. What goes at the question mark?",
+  "grid.l6.why": "its row has heart and moon, its column moon; only the star is left",
+  "grid.l7": "Each shape stands once in every row and once in every column. What goes at the question mark?",
+  "grid.l7.why": "its row has star, its column nothing in sight; fill the other hidden places first, and only the circle is left",
+  "grid.l8": "Each shape stands once in every row and once in every column. What goes at the question mark?",
+  "grid.l8.why": "its row has heart, its column heart and circle; only the square is left",
+  "grid.l9": "Each shape stands once in every row and once in every column. What goes at the question mark?",
+  "grid.l9.why": "its row has square, its column square; fill the other hidden places first, and only the circle is left",
+  "grid.l10": "Each shape stands once in every row and once in every column. What goes at the question mark?",
+  "grid.l10.why": "its row has star and circle, its column nothing in sight; only the heart is left",
+  "grid.l11": "Each shape stands once in every row and once in every column. What goes at the question mark?",
+  "grid.l11.why": "its row has moon, its column moon; fill the other hidden places first, and only the triangle is left",
+  "grid.l12": "Each shape stands once in every row and once in every column. What goes at the question mark?",
+  "grid.l12.why": "its row has heart and star, its column star; only the circle is left",
+  "grid.l13": "Each shape stands once in every row and once in every column. What goes at the question mark?",
+  "grid.l13.why": "its row has triangle, its column triangle; fill the other hidden places first, and only the star is left",
+  "grid.l14": "Each shape stands once in every row and once in every column. What goes at the question mark?",
+  "grid.l14.why": "its row has circle, its column heart and circle; only the star is left",
+  "grid.l15": "Each shape stands once in every row and once in every column. What goes at the question mark?",
+  "grid.l15.why": "its row has heart, its column heart; fill the other hidden places first, and only the moon is left",
+  "grid.l16": "Each shape stands once in every row and once in every column. What goes at the question mark?",
+  "grid.l16.why": "its row has square and star, its column nothing in sight; only the heart is left",
+  "grid.l17": "Each shape stands once in every row and once in every column. What goes at the question mark?",
+  "grid.l17.why": "its row has nothing in sight, its column circle; fill the other hidden places first, and only the star is left",
+  "grid.l18": "Each shape stands once in every row and once in every column. What goes at the question mark?",
+  "grid.l18.why": "its row has heart and triangle, its column heart and triangle; only the square is left",
+  "grid.l19": "Each shape stands once in every row and once in every column. What goes at the question mark?",
+  "grid.l19.why": "its row has triangle, its column triangle; fill the other hidden places first, and only the heart is left",
+  "grid.l20": "Each shape stands once in every row and once in every column. What goes at the question mark?",
+  "grid.l20.why": "its row has triangle, its column moon; only the square is left",
+  "grid.l21": "Each shape stands once in every row and once in every column. What goes at the question mark?",
+  "grid.l21.why": "its row has star, its column star; fill the other hidden places first, and only the circle is left",
+  "grid.l22": "Each shape stands once in every row and once in every column. What goes at the question mark?",
+  "grid.l22.why": "its row has heart and moon, its column nothing in sight; only the triangle is left",
+  "grid.l23": "Each shape stands once in every row and once in every column. What goes at the question mark?",
+  "grid.l23.why": "its row has circle, its column circle; fill the other hidden places first, and only the moon is left",
+  "grid.l24": "Each shape stands once in every row and once in every column. What goes at the question mark?",
+  "grid.l24.why": "its row has nothing in sight, its column square and triangle; only the circle is left",
+  "grid.l25": "Each shape stands once in every row and once in every column. What goes at the question mark?",
+  "grid.l25.why": "its row has heart, its column heart; fill the other hidden places first, and only the star is left",
+  "grid.l26": "Each shape stands once in every row and once in every column. What goes at the question mark?",
+  "grid.l26.why": "its row has square and triangle, its column triangle; only the circle is left",
+  "grid.l27": "Each shape stands once in every row and once in every column. What goes at the question mark?",
+  "grid.l27.why": "its row has square, its column square; fill the other hidden places first, and only the triangle is left",
+  "grid.l28": "Each shape stands once in every row and once in every column. What goes at the question mark?",
+  "grid.l28.why": "its row has circle, its column star; only the triangle is left",
+  "grid.l29": "Each shape stands once in every row and once in every column. What goes at the question mark?",
+  "grid.l29.why": "its row has nothing in sight, its column triangle; fill the other hidden places first, and only the heart is left",
+  "grid.l30": "Each shape stands once in every row and once in every column. What goes at the question mark?",
+  "grid.l30.why": "its row has nothing in sight, its column triangle and star; only the heart is left",
+  "grid.l31": "Each shape stands once in every row and once in every column. What goes at the question mark?",
+  "grid.l31.why": "its row has circle, its column nothing in sight; fill the other hidden places first, and only the triangle is left",
+  "rules.m0": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m0.why": "all in its row have the same number: three; all in its column have the same color: green",
+  "rules.m1": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m1.why": "all in its row have the same number: one; all in its column have the same size: small",
+  "rules.m2": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m2.why": "all in its row have the same number: one; all in its column have the same shape: square",
+  "rules.m3": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m3.why": "all in its row have the same color: blue; all in its column have the same number: two",
+  "rules.m4": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m4.why": "all in its row have the same color: red; all in its column have the same size: small",
+  "rules.m5": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m5.why": "all in its row have the same color: red; all in its column have the same shape: square",
+  "rules.m6": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m6.why": "all in its row have the same size: huge; all in its column have the same number: three",
+  "rules.m7": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m7.why": "all in its row have the same size: huge; all in its column have the same color: red",
+  "rules.m8": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m8.why": "all in its row have the same size: huge; all in its column have the same shape: square",
+  "rules.m9": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m9.why": "all in its row have the same shape: square; all in its column have the same number: one",
+  "rules.m10": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m10.why": "all in its row have the same shape: star; all in its column have the same color: green",
+  "rules.m11": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m11.why": "all in its row have the same shape: star; all in its column have the same size: small",
+  "rules.m12": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m12.why": "all in its row have the same number: one; all in its column have the same color: red",
+  "rules.m13": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m13.why": "all in its row have the same number: two; all in its column have the same size: huge",
+  "rules.m14": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m14.why": "all in its row have the same number: one; all in its column have the same shape: star",
+  "rules.m15": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m15.why": "all in its row have the same color: green; all in its column have the same number: three",
+  "rules.m16": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m16.why": "all in its row have the same color: blue; all in its column have the same size: huge",
+  "rules.m17": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m17.why": "all in its row have the same color: green; all in its column have the same shape: circle",
+  "rules.m18": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m18.why": "all in its row have the same size: small; all in its column have the same number: one",
+  "rules.m19": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m19.why": "all in its row have the same size: small; all in its column have the same color: red",
+  "rules.m20": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m20.why": "all in its row have the same size: huge; all in its column have the same shape: star",
+  "rules.m21": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m21.why": "all in its row have the same shape: square; all in its column have the same number: two",
+  "rules.m22": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m22.why": "all in its row have the same shape: star; all in its column have the same color: blue",
+  "rules.m23": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m23.why": "all in its row have the same shape: star; all in its column have the same size: huge",
+  "rules.m24": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m24.why": "all in its row have the same number: two; all in its column have the same color: green",
+  "rules.m25": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m25.why": "all in its row have the same number: one; all in its column have the same size: huge",
+  "rules.m26": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m26.why": "all in its row have the same number: three; all in its column have the same shape: star",
+  "rules.m27": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m27.why": "all in its row have the same color: green; all in its column have the same number: two",
+  "rules.m28": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m28.why": "all in its row have the same color: green; all in its column have the same size: small",
+  "rules.m29": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m29.why": "all in its row have the same color: blue; all in its column have the same shape: star",
+  "rules.m30": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m30.why": "all in its row have the same size: large; all in its column have the same number: three",
+  "rules.m31": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m31.why": "all in its row have the same size: large; all in its column have the same color: green",
+  "rules.m32": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m32.why": "all in its row have the same size: small; all in its column have the same shape: star",
+  "rules.m33": "In each row one thing stays the same, in each column another. What is missing?",
+  "rules.m33.why": "all in its row have the same shape: circle; all in its column have the same number: one"
+ }
+}

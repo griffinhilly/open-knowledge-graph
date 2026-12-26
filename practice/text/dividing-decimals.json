@@ -1,0 +1,133 @@
+{
+ "title": "Dividing decimals",
+ "intro": "Your child is learning that dividing by 0.3 asks how many times 0.3 fits. When both numbers get ten times as large, the piece fits just as often.",
+ "errors": {
+  "one-place-off": {
+   "means": "Your child may have changed one number only, or put the point in the wrong place.",
+   "next": "Multiply back and ask, \"Does it give the first number?\""
+  },
+  "multiplies-instead": {
+   "means": "Your child may not see that something is split or fitted in.",
+   "next": "Ask, \"How many times does the second number fit into the first?\""
+  },
+  "takes-away-instead": {
+   "means": "Your child may be stopping after one piece.",
+   "next": "Ask, \"How often can you take that piece away?\""
+  },
+  "thinks-both-changes-count": {
+   "means": "Your child may think that larger numbers give a larger answer.",
+   "next": "Think of a strip. A larger strip with pieces larger in the same way still gives as many pieces."
+  },
+  "misses-that-only-one-changed": {
+   "means": "Your child may be looking at the digits and not at the points.",
+   "next": "Compare the numbers one at a time and ask, \"Did both change?\""
+  },
+  "wrong-direction": {
+   "means": "Your child may think that a larger piece gives more pieces.",
+   "next": "Ask, \"Do larger pieces fit more often, or less often?\""
+  },
+  "turns-it-round": {
+   "means": "Your child may think that the smaller number, or the one named first, goes first.",
+   "next": "Ask, \"What is the whole that gets cut or shared?\""
+  },
+  "divides-instead": {
+   "means": "Your child may be expecting to divide on this page.",
+   "next": "Ask, \"Is something split here?\""
+  },
+  "adds-instead": {
+   "means": "Your child may be taking the first idea.",
+   "next": "Act the story out with easy whole numbers."
+  }
+ },
+ "tasks": {
+  "how-often-does-it-fit": {
+   "title": "How often does it fit?",
+   "about": "This checks whether your child can divide by whole numbers and by decimals."
+  },
+  "did-both-change": {
+   "title": "Did both change?",
+   "about": "This checks whether your child can tell what a change of one or both numbers does to the answer."
+  },
+  "which-line-fits": {
+   "title": "Which line fits?",
+   "about": "This checks whether your child can pick the line that fits a story."
+  },
+  "one-strip-two-units": {
+   "title": "One strip, two units",
+   "materials": "A paper strip or ribbon 1.2 m long, a tape measure and blunt scissors.",
+   "setup": "Say, \"This strip is 1.2 m long. We cut pieces of {p}.\"",
+   "say": "Before cutting ask, \"How many pieces will there be?\" Your child marks, cuts and counts. Answer: {n}. Say, \"Write it as a line with ÷, once in meters and once in centimeters: 120 cm and {c}.\" Ask, \"Why is the answer the same, though the numbers are larger?\" Then, \"What if I write 120 ÷ {p}, with the piece still in meters?\"",
+   "watch": [
+    {
+     "see": "Says that strip and piece both got 100 times as many, so it fits as often.",
+     "means": "Your child has the reason for moving both points.",
+     "next": "Ask, \"Could we use millimeters too?\""
+    },
+    {
+     "see": "Expects fewer pieces because of the point.",
+     "means": "Your child may think dividing makes smaller.",
+     "next": "Lay one piece along the strip and ask, \"How often does it fit?\""
+    },
+    {
+     "see": "Changes one number only.",
+     "means": "That is the usual slip.",
+     "next": "Ask, \"The strip is in centimeters and the piece in meters. Do they match?\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. Ribbon never goes around a neck. Put it away after."
+  },
+  "is-that-so": {
+   "title": "Is that so?",
+   "materials": "Paper and a pencil.",
+   "setup": "Read this out as if you had heard it somewhere: \"{s}\"",
+   "say": "Ask, \"Is that so? Show it with a drawing, a strip or numbers.\" Answer: {a}. Then your child makes up one for you, true or false.",
+   "watch": [
+    {
+     "see": "Shows it with \"how often does it fit.\"",
+     "means": "Your child thinks of the meaning and not only of a rule.",
+     "next": "Ask, \"What happens when you divide by 0.1?\""
+    },
+    {
+     "see": "Gives only the rule, \"Move both points.\"",
+     "means": "That is right, and the reason is still to come.",
+     "next": "Ask, \"Why may you do that?\""
+    },
+    {
+     "see": "Tests it with one example.",
+     "means": "One example can show that \"always\" is wrong, but not that it is right.",
+     "next": "Ask, \"Can you find one where it goes wrong?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "quo.whole": "What is the answer? Tap one. Then tap the check mark.",
+  "quo.whole.why": "Share as with whole numbers and keep the point above its place. Check by multiplying back.",
+  "quo.tenth": "What is the answer? Tap one. Then tap the check mark.",
+  "quo.tenth.why": "Make both numbers ten times as large, so that you divide by a whole number. The answer stays the same.",
+  "quo.hund": "What is the answer? Tap one. Then tap the check mark.",
+  "quo.hund.why": "Make both numbers a hundred times as large, so that you divide by a whole number. The answer stays the same.",
+  "same": "Compare the two answers, without working them out. Tap one. Then tap the check mark.",
+  "same.same": "Both numbers changed in the same way, so the piece fits just as often.",
+  "same.moreall": "Only the first number is ten times as large. The piece fits ten times as often.",
+  "same.smallpart": "Only the piece is ten times smaller. It fits ten times as often.",
+  "same.bigpart": "Only the piece is ten times as large. It fits only a tenth as often.",
+  "same.lessall": "Only the first number is ten times smaller. The piece fits only a tenth as often.",
+  "same.ten": "Only one number changed.",
+  "same.tenth": "Only one number changed.",
+  "story.cut": "Which line fits the story? Tap one. Then tap the check mark.",
+  "story.cut.why": "The story asks how many times one piece fits into the whole. Divide the whole by the piece.",
+  "story.pour": "Which line fits the story? Tap one. Then tap the check mark.",
+  "story.pour.why": "The story asks how many times the glass fits into the can. Divide the whole by one glass.",
+  "story.share": "Which line fits the story? Tap one. Then tap the check mark.",
+  "story.share.why": "These are fair shares. Divide the amount by the number of friends.",
+  "story.bags": "Which line fits the story? Tap one. Then tap the check mark.",
+  "story.bags.why": "It is the same amount again and again, so multiply.",
+  "story.longer": "Which line fits the story? Tap one. Then tap the check mark.",
+  "story.longer.why": "You compare two lengths, so take the shorter one away.",
+  "story.times": "Which line fits the story? Tap one. Then tap the check mark.",
+  "story.times.why": "It is the same way again and again, so multiply.",
+  "story.both": "Which line fits the story? Tap one. Then tap the check mark.",
+  "story.both.why": "Two lengths are put together, so add."
+ }
+}

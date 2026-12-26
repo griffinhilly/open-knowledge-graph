@@ -1,0 +1,193 @@
+{
+ "title": "Temperature and heat",
+ "intro": "Your child is learning that temperature says how hot something is, and that heat is energy on its way from the warmer thing to the cooler one.",
+ "errors": {
+  "other-guess": {
+   "means": "This may be a guess, or a word that is new to your child.",
+   "next": "Ask, \"Which words in the story helped you?\""
+  },
+  "cold-flows": {
+   "means": "We say the cold comes in, and your child may let the cold flow.",
+   "next": "Ask, \"Which one of them gets warmer? It is getting the heat.\""
+  },
+  "size-decides": {
+   "means": "A big thing has more of everything, and your child may let the heat go from big to small.",
+   "next": "Cover the size and look only at the two temperatures."
+  },
+  "flows-when-equal": {
+   "means": "Different materials may seem to your child to differ in warmth.",
+   "next": "Ask, \"Is there a difference between the two numbers?\""
+  },
+  "same-thing": {
+   "means": "Daily talk uses heat and temperature as one word, and your child may too.",
+   "next": "Ask, \"Does a thermometer tell how much there is?\""
+  },
+  "adds-up": {
+   "means": "Mixing adds amounts, so your child may add the temperatures too.",
+   "next": "Ask, \"Is lukewarm plus lukewarm hot?\""
+  },
+  "more-is-hotter": {
+   "means": "More of it has more energy, which is true, and your child may call it hotter.",
+   "next": "Ask, \"Take a cup out of the tub: is it cooler?\""
+  },
+  "touch-is-a-thermometer": {
+   "means": "The hand is the tool we always carry, and your child may trust it.",
+   "next": "Do the trick with three bowls."
+  },
+  "below-zero": {
+   "means": "Minus 10 looks bigger than minus 5, and your child may get lost below zero.",
+   "next": "Ask, \"Which day is colder?\""
+  }
+ },
+ "tasks": {
+  "which-way-does-heat-go": {
+   "title": "Which way does heat go?",
+   "about": "This checks whether your child can use two temperatures to say which way heat goes."
+  },
+  "heat-or-temperature": {
+   "title": "Heat or temperature?",
+   "about": "This checks whether your child can keep how hot and how much energy apart."
+  },
+  "three-bowls": {
+   "title": "Three bowls",
+   "materials": "You need three plastic bowls in a row with cool tap water, lukewarm water and warm tap water, a room or bath thermometer (digital or with colored liquid) and a towel.",
+   "setup": "You test the warm bowl on your wrist: warm, never hot. No ice goes in the cool one.",
+   "say": "Your child puts one hand in the cool bowl, one in the warm bowl, and counts slowly to 60. Then both hands go into the middle bowl. Ask, \"What does each hand say? Who is right?\" Now ask the thermometer. Say, \"{twist}\" Ask, \"What does skin really notice?\" Answer: whether heat comes in or goes out, and how fast.",
+   "watch": [
+    {
+     "see": "Says that heat goes out of one hand and into the other.",
+     "means": "Your child has the idea.",
+     "next": "Ask, \"Where else does your skin fool you like that?\""
+    },
+    {
+     "see": "Says the middle bowl is warm on one side.",
+     "means": "Your child trusts the hand.",
+     "next": "Stir, and swap the hands."
+    },
+    {
+     "see": "Feels no difference.",
+     "means": "The outer bowls were too much alike, or it was too short.",
+     "next": "Count to 60 once more with fresh water."
+    },
+    {
+     "see": "Wants hotter water.",
+     "means": "Your child thinks more is better.",
+     "next": "Say, \"Warm is enough. Hot water burns.\""
+    }
+   ],
+   "safety": "Warm water comes from the tap, and you test it on your wrist first: warm, never hot. Stay beside your child at the water, and empty every tub, bowl and cup at once after. Never leave the water standing alone: a small child can drown even in a little water. Wipe the wet floor. Use only a thermometer with colored alcohol or a digital one, no glass one with silver liquid: that is mercury. If one breaks: everyone and all pets leave the room at once, nobody walks through the drops, no child helps. A grown-up opens a window to the outside, shuts the door to the rest of the home, uses no vacuum and no broom, pours nothing down a drain, calls Poison Help 1-800-222-1222 and asks what to do."
+  },
+  "same-degrees-more-heat": {
+   "title": "Same degrees, more heat",
+   "materials": "You need a plastic cup and a big plastic bowl, lukewarm tap water, equal ice cubes and {tool}.",
+   "setup": "Fill the cup and the bowl from one jug, so that both have the same temperature. Check it with the hand or the thermometer.",
+   "say": "Ask, \"Which one is warmer?\" Neither is. Put {n} ice cubes in each at the same moment. Ask before, \"In which one will the ice be gone first? Which will be cooler at the end?\" Usual result: the ice goes sooner in the bowl, and the bowl stays warmer. Ask, \"Same degrees, so why?\" The bowl holds much more water and can give much more heat. Ask, \"Which would you use to thaw a big block of ice: a cup of hot tea or a tub of lukewarm water?\"",
+   "watch": [
+    {
+     "see": "Says same temperature, but more energy in the bowl.",
+     "means": "Your child keeps the two apart.",
+     "next": "Ask, \"Which of the two did the thermometer show?\""
+    },
+    {
+     "see": "Says the bowl was warmer.",
+     "means": "More seems hotter.",
+     "next": "Fill a cup from the bowl and measure both."
+    },
+    {
+     "see": "Sees that the ice in the cup does not melt completely.",
+     "means": "The water there has come down close to 0 °C.",
+     "next": "Ask, \"Why does nothing more happen quickly now?\""
+    },
+    {
+     "see": "Says the ice spread its cold.",
+     "means": "This is daily talk.",
+     "next": "Ask, \"Who lost energy, who got it?\""
+    }
+   ],
+   "safety": "Warm water comes from the tap, and you test it on your wrist first: warm, never hot. Stay beside your child at the water, and empty every tub, bowl and cup at once after. Never leave the water standing alone: a small child can drown even in a little water. Wipe the wet floor. Take ice from the freezer with a dry cloth or a spoon, not with a wet hand, and hold it only a moment in bare hands. Ice cubes are a choking risk for a child under 3 or one who mouths things. Use only a thermometer with colored alcohol or a digital one, no glass one with silver liquid: that is mercury. If one breaks: everyone and all pets leave the room at once, nobody walks through the drops, no child helps. A grown-up opens a window to the outside, shuts the door to the rest of the home, uses no vacuum and no broom, pours nothing down a drain, calls Poison Help 1-800-222-1222 and asks what to do."
+  },
+  "guess-the-mix": {
+   "title": "Guess the mix",
+   "materials": "You need plastic cups of one size, a plastic jug, cool tap water, warm tap water, a room or bath thermometer that may get wet and paper.",
+   "setup": "Measure the cool and the warm water first and write both numbers down. Work quickly, so that the warm water does not cool.",
+   "say": "Say, \"I mix {mix}. Write down your bet in degrees, before we measure.\" Stir and measure. Usual result: {r}, often a bit cooler, since jug and air get some of the heat. Ask, \"Could it ever be warmer than the warm water? Why not?\" Then your child invents a mix that should come out at a number you name.",
+   "watch": [
+    {
+     "see": "Bets nearer to the one there is more of.",
+     "means": "Your child counts amount and temperature.",
+     "next": "Ask, \"What would ten cups to one give?\""
+    },
+    {
+     "see": "Adds the two numbers.",
+     "means": "Mixing adds amounts.",
+     "next": "Ask, \"Is the mix hotter than the warm one?\" Feel it."
+    },
+    {
+     "see": "Always bets the middle.",
+     "means": "That is right for equal amounts.",
+     "next": "Try three cups to one."
+    },
+    {
+     "see": "Is off by a degree or two.",
+     "means": "This is normal: heat goes into the jug.",
+     "next": "Say, \"A bet that close is very good.\""
+    }
+   ],
+   "safety": "Warm water comes from the tap, and you test it on your wrist first: warm, never hot. Stay beside your child at the water, and empty every tub, bowl and cup at once after. Never leave the water standing alone: a small child can drown even in a little water. Wipe the wet floor. Use only a thermometer with colored alcohol or a digital one, no glass one with silver liquid: that is mercury. If one breaks: everyone and all pets leave the room at once, nobody walks through the drops, no child helps. A grown-up opens a window to the outside, shuts the door to the rest of the home, uses no vacuum and no broom, pours nothing down a drain, calls Poison Help 1-800-222-1222 and asks what to do."
+  }
+ },
+ "lines": {
+  "dir": "Two things touch. Which way does the heat go? Tap one. Then tap the check mark.",
+  "dir.a": "The first one is warmer. Size and stuff do not matter.",
+  "dir.b": "The second one is warmer. Size and stuff do not matter.",
+  "dir.0": "Both have the same temperature, so nothing flows.",
+  "hot.tub": "Which has the higher temperature? Tap one. Then tap the check mark.",
+  "hot.tub.why": "38 is 38. Temperature does not count how much there is.",
+  "hot.ice": "Which one melts more ice? Tap one. Then tap the check mark.",
+  "hot.ice.why": "The tub has so much more water that it can give much more energy.",
+  "hot.mix": "What will the thermometer show? Tap one. Then tap the check mark.",
+  "hot.mix.why": "The warm water gives, the cool water gets, and they meet in between.",
+  "hot.mix2": "And now? Tap one. Then tap the check mark.",
+  "hot.mix2.why": "There is no difference, so nothing flows. There is only more water.",
+  "hot.hands": "What do they feel? Tap one. Then tap the check mark.",
+  "hot.hands.why": "Skin notices whether heat comes in or goes out, not the temperature.",
+  "hot.cold": "What is going on? Tap one. Then tap the check mark.",
+  "hot.cold.why": "Your hand loses energy, the snow gets it and melts.",
+  "hot.spoon": "Which one has the lower temperature? Tap one. Then tap the check mark.",
+  "hot.spoon.why": "They only feel different: metal takes heat from your hand faster.",
+  "hot.end": "When does the heat stop flowing? Tap one. Then tap the check mark.",
+  "hot.end.why": "No difference, no flow.",
+  "hot.word": "Who uses the word heat as a scientist does? Tap one. Then tap the check mark.",
+  "hot.word.why": "Heat is energy on its way. 60 degrees is a temperature.",
+  "hot.fridge": "Does heat go from cool to warm by itself, then? Tap one. Then tap the check mark.",
+  "hot.fridge.why": "By itself heat goes only from warm to cool. The other way needs a machine that uses energy.",
+  "hot.snowman": "What is true in warm air? Tap one. Then tap the check mark.",
+  "hot.snowman.why": "The coat has no warmth of its own. It slows the heat that comes from the air.",
+  "hot.spark": "Which can warm a bathtub of water more? Tap one. Then tap the check mark.",
+  "hot.spark.why": "The spark is very hot and tiny, so it holds little energy. Still, sparks burn skin.",
+  "hot.zero": "Can the block give heat to the cube? Tap one. Then tap the check mark.",
+  "hot.zero.why": "Even ice has energy. What counts is the difference.",
+  "hot.half": "What is the temperature of the rest? Tap one. Then tap the check mark.",
+  "hot.half.why": "Half as much energy is left, but also half as much cocoa.",
+  "hot.fever": "Who gives more heat to a cool room, all in all? Tap one. Then tap the check mark.",
+  "hot.fever.why": "Equal temperature does not mean equal heat: the man is much bigger.",
+  "hot.pool": "Which one could melt a truckload of snow? Tap one. Then tap the check mark.",
+  "hot.pool.why": "The tea is hotter, but there is very little of it.",
+  "hot.scoop": "What does the thermometer show in the cup? Tap one. Then tap the check mark.",
+  "hot.scoop.why": "Temperature does not depend on how much there is.",
+  "hot.window": "What moves? Tap one. Then tap the check mark.",
+  "hot.window.why": "Heat goes from the warmer place to the cooler one.",
+  "hot.shade": "Which one is warmer? Tap one. Then tap the check mark.",
+  "hot.shade.why": "After a long time all things there are equally warm.",
+  "hot.three": "What comes out, about? Tap one. Then tap the check mark.",
+  "hot.three.why": "It lies in between, a quarter of the way down.",
+  "hot.freezers": "Which one is warmer? Tap one. Then tap the check mark.",
+  "hot.freezers.why": "Below zero the smaller number after the minus is warmer.",
+  "hot.hall": "How can they find out? Tap one. Then tap the check mark.",
+  "hot.hall.why": "Skin notices heat going in or out, not the temperature.",
+  "hot.slower": "What will the heat do? Tap one. Then tap the check mark.",
+  "hot.slower.why": "The difference drives the heat. No difference, no flow.",
+  "hot.report": "Is that a temperature, or is it heat? Tap one. Then tap the check mark.",
+  "hot.report.why": "Heat is energy on its way from warm to cool."
+ }
+}

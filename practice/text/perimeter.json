@@ -1,0 +1,137 @@
+{
+ "title": "Perimeter",
+ "intro": "Your child is learning that perimeter is the length of the whole edge of a shape, and that there is more than one way to write the sum. It differs from the space inside, and the whole way with the known sides gives the last side.",
+ "errors": {
+  "fills-it-instead": {
+   "means": "Your child may be mixing up the edge and the inside.",
+   "next": "Think of a fence and ask, \"Where does it stand?\""
+  },
+  "adds-two-sides": {
+   "means": "Your child may be stopping halfway around.",
+   "next": "Ask your child to write a number on all four sides, then add."
+  },
+  "takes-one-side-only": {
+   "means": "Your child may be forgetting the side across.",
+   "next": "Ask your child to write the known number on both sides."
+  },
+  "forgets-to-halve": {
+   "means": "Your child may not have shared out the rest.",
+   "next": "Two sides share what is left."
+  },
+  "stops-at-half-the-way": {
+   "means": "Your child may have taken only the first of two steps.",
+   "next": "Half the way is one long and one short side. Take the known one away."
+  },
+  "repeats-a-number": {
+   "means": "Your child may take all sides to be alike.",
+   "next": "Read it again and ask, \"Which side do we look for?\""
+  },
+  "mixes-edge-and-inside": {
+   "means": "Your child may know the line of numbers but not what it counts.",
+   "next": "Length times width counts squares inside. The way around adds sides."
+  },
+  "does-not-know-this-form": {
+   "means": "Your child may know only one way to write it.",
+   "next": "Work it out both ways and compare."
+  },
+  "misses-some-sides": {
+   "means": "Your child may see the right numbers and stop looking.",
+   "next": "Count how often the long side must be there, and the short one."
+  },
+  "leaves-a-side-out": {
+   "means": "Your child may have missed a side when taking them away.",
+   "next": "Ask your child to tick off each side while taking it away."
+  },
+  "takes-a-side-twice": {
+   "means": "Your child may be thinking of a rectangle, where each side comes twice.",
+   "next": "Draw the shape and ask, \"How often is this side there?\""
+  },
+  "stops-at-the-known-sides": {
+   "means": "Your child may have taken only the first of two steps.",
+   "next": "Now take this away from the whole way around."
+  },
+  "ten-off": {
+   "means": "Your child may have slipped with the tens.",
+   "next": "Add all the sides and ask, \"Do you get the whole way around?\""
+  }
+ },
+ "tasks": {
+  "around-with-large-numbers": {
+   "title": "Around with large numbers",
+   "about": "This checks whether your child can find the way around with two-digit sides."
+  },
+  "what-does-this-line-give": {
+   "title": "What does this line give?",
+   "about": "This checks whether your child can tell what a line of numbers gives: the way around, the space inside or neither."
+  },
+  "posts-for-a-fence": {
+   "title": "Posts for a fence",
+   "materials": "Squared paper where one square is 1 meter, and a pencil.",
+   "setup": "Say, \"A garden is {a}. A post stands on each corner, and then one every {s} all the way around.\"",
+   "say": "Ask, \"How many posts do we need? Guess, then plan it without drawing every post.\" Then draw it and check. Answer: {n} posts, since the way around is {p} meters. Then ask, \"The same fence, {p} meters, goes in one straight line with a post at both ends. How many posts now?\" Answer: {m}. Ask, \"Why one more?\"",
+   "watch": [
+    {
+     "see": "Says that in a ring the last gap ends at the first post.",
+     "means": "Your child has the reason.",
+     "next": "Ask, \"And for lamps around a pond?\""
+    },
+    {
+     "see": "Counts the corner posts twice.",
+     "means": "Your child may be working side by side.",
+     "next": "Color the corner posts, since each belongs to two sides."
+    },
+    {
+     "see": "Adds one more post in the ring.",
+     "means": "Your child is thinking of a straight fence.",
+     "next": "Draw it and ask, \"Where would the extra post go?\""
+    },
+    {
+     "see": "Uses the space inside.",
+     "means": "Your child may be multiplying out of habit.",
+     "next": "Ask, \"Where do the posts stand?\""
+    }
+   ]
+  },
+  "the-border-grows": {
+   "title": "The border grows",
+   "materials": "A paper rectangle 12 cm by 8 cm, a larger sheet, a ruler and glue.",
+   "setup": "Your child glues the rectangle on the larger sheet and draws a border {w} wide on all four sides.",
+   "say": "Say, \"The way around the picture is 40 cm.\" Before measuring ask, \"How much longer is the way around the outside of the border?\" Then work it out and measure. Answer: the outside is {o}, so the way around is {p}, which is {d} more. Ask, \"Where does the extra come from?\" Then ask, \"Would a larger picture get the same extra with this border?\" Answer: yes, only the corners add length. Each corner adds the width two times.",
+   "watch": [
+    {
+     "see": "Adds the border width four times.",
+     "means": "Your child may think of one bit for each side.",
+     "next": "Draw one side and ask, \"How much longer did it get, at its left end and at its right end?\""
+    },
+    {
+     "see": "Finds the extra at the corners.",
+     "means": "Your child sees where the length comes from.",
+     "next": "Ask, \"What if the border is only at the top and the bottom?\""
+    },
+    {
+     "see": "Thinks a larger picture gets more.",
+     "means": "That is a very common guess.",
+     "next": "Try it with a picture twice as long."
+    }
+   ]
+  },
+  "one-side-has-no-number": {
+   "title": "One side has no number",
+   "about": "This checks whether your child can find a side without a number in a rectangle and in other shapes."
+  }
+ },
+ "lines": {
+  "line": "A rectangle. What does this line of numbers give? Tap one. Then tap the check mark.",
+  "line.round": "Both sides are there two times. That is the whole way around.",
+  "line.in": "Length times width gives the squares inside.",
+  "line.rows": "These are full rows, and one more full row. Together that is length times width, the squares inside.",
+  "line.none": "Work it out. It is neither the way around nor the space inside.",
+  "line.half": "Each side is there only once. That is half the way around.",
+  "line.one": "One side is there twice, the other only once. A side is missing.",
+  "line.twice": "That is two times the squares inside, so it is neither.",
+  "side.rect": "How long is the side next to the known one? Tap one. Then tap the check mark.",
+  "side.rect.why": "The known side is there twice, so take it away twice. Two sides share what is left, so cut it in half.",
+  "side.shape": "How long is the last side? Tap one. Then tap the check mark.",
+  "side.shape.why": "Put the known sides together. Take them away from the whole way around."
+ }
+}

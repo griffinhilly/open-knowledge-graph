@@ -25,24 +25,35 @@ status: validated
 # Comparing Life Cycles
 
 ## Core Idea
-Different living things have different life cycles. Some are short (a fruit fly lives about 30 days) and some are long (a tortoise can live over 100 years). Some involve metamorphosis and some do not. Some animals lay eggs and some give birth to live young. But all life cycles share the same basic stages: begin, grow, reproduce, and begin again.
+Different living things have different life cycles. Some are fast: a fruit fly grows from egg to adult in about ten days when it is warm. Some are slow: a green sea turtle needs 25 years or more before it lays eggs. Some live a few weeks, and a giant tortoise can live over 100 years. Some involve metamorphosis and some do not. Some animals lay eggs and some give birth to live young. But all share the same round: begin, grow, have young, and begin again.
 
 ## How It's Best Learned
-Create life cycle diagrams for a butterfly, a chicken, a dog, a frog, and a sunflower. Line them up and discuss: What is the same? What is different? How long does each one take? Does the baby look like the adult?
+1. Pick two living things, such as a frog and a sunflower.
+2. Make a table with five questions. How does it begin? Does it change shape? How long until it is grown? How many young at a time? Who cares for them?
+3. Fill it in from a book, or with a grown-up online.
+4. Put a check mark where the two are the same.
+5. Add a third living thing that is as different as possible.
+6. Ask why. What would happen if a cod had only one egg?
+
+Look at wild animals and nests from a distance. Do not touch or take home.
+
+If you are stuck, take one question at a time, for one living thing at a time.
 
 ## Common Misconceptions
-- Children may think longer life cycles are "better" than shorter ones (each is adapted to the organism's environment).
-- Some children think all animals that lay eggs are birds (fish, reptiles, amphibians, and insects lay eggs too).
-- Children may not realize that the number of offspring varies hugely — a fish can lay thousands of eggs while an elephant has one baby at a time.
+- You may think a long life is better than a short one. Each way fits its place, and both kinds go on.
+- You may think all animals that lay eggs are birds. Fish, frogs, turtles, snakes and insects lay eggs, and so do two kinds of mammal, the platypus and the echidnas.
+- You may think all the young grow up. Most of the millions of cod eggs are eaten.
+- You may think plants have no life cycle. They do: seed, plant, flower, new seed.
+- You may think a mayfly lives one day. Its young stage in the water lasts about a year.
 
 ## Questions
 
 ```yaml
-- question: "A fruit fly's life cycle takes about 30 days. An elephant's takes about 70 years to reach full maturity. What is the same about both life cycles?"
+- question: "A fruit fly is grown in about ten days, an elephant in about ten years or more. What is the same in both life cycles?"
   type: multiple-choice
-  options: ["Nothing — they are completely different", "Both include the same basic stages: being born, growing, becoming an adult, and having offspring", "Both animals lay eggs", "Both animals go through metamorphosis"]
+  options: ["Both hatch from an egg with a shell", "Both begin, grow and have young", "Both change their shape in a pupa", "Both have one young at a time"]
   answer: 1
-  explanation: "Despite being wildly different in speed and detail, both life cycles follow the same pattern: the organism begins life, grows and develops, reaches adulthood, reproduces, and the next generation starts the cycle again. The basic plan is the same even though the details differ enormously."
+  explanation: "A fly hatches from an egg, has a pupa and has many young. An elephant is born alive and has one calf at a time. But both begin, grow up and have young, and then it starts again."
 
 - question: "All animals that lay eggs are birds."
   type: true-false
@@ -57,12 +68,14 @@ Create life cycle diagrams for a butterfly, a chicken, a dog, a frog, and a sunf
 
 ## Explainer
 
-Now that you know what life cycles are, let's compare some to see how different living things do things differently — and what they all have in common.
+A fruit fly goes from egg to adult in about ten days when it is warm. Then it lives for some weeks. A green sea turtle needs 25 years or more before it lays eggs.
 
-**Speed** varies enormously. A fruit fly goes from egg to adult in just about two weeks, and lives only about a month. A **chicken** hatches from an egg in 21 days and starts laying eggs of its own within 5-6 months. A **dog** is born live, grows up over about 1-2 years, and might live 10-15 years. A **human** takes about 18 years to grow up and can live 80 years or more. A **giant tortoise** can live over 150 years! The basic stages are the same, but the speed is completely different.
+Others have their own speed. A chicken hatches in 21 days and lays eggs of its own within 5 to 6 months. A dog grows up in about 1 to 2 years and might live 10 to 15 years. An elephant is grown after about ten years. A person takes about 18 years to grow up and can live 80 years or more. A giant tortoise can live over 100 years, perhaps over 150.
 
-**How life begins** is another big difference. Some animals hatch from **eggs** — birds, reptiles, fish, amphibians, and insects all start as eggs. Others are **born live** from their mother — most mammals, including humans, dogs, and whales. Plants begin as **seeds**. Each method works for the organism that uses it.
+Life begins in different ways. Birds start as eggs, and so do many reptiles, fish, amphibians and insects. Most mammals, such as people, dogs and whales, are born alive. Many plants begin as seeds.
 
-**Body changes** during growth also vary. Some animals look like miniature adults when they are born — a puppy looks like a small dog, a baby horse looks like a little horse. Others go through **metamorphosis** and look completely different at each stage — a caterpillar looks nothing like the butterfly it will become, and a tadpole looks nothing like a frog.
+Some young look like small adults. A puppy looks like a small dog, and a foal looks like a little horse. Others change their whole shape. This is called metamorphosis. A caterpillar looks nothing like a butterfly, and a tadpole looks nothing like a frog.
 
-**Number of offspring** is another striking difference. A mother **elephant** has one baby at a time and spends years raising it. A mother **sea turtle** lays about 100 eggs at once and leaves them to survive on their own. A **cod fish** can release millions of eggs. Generally, the more care a parent gives, the fewer offspring it has; the less care it gives, the more offspring it needs to make sure some survive. Despite all these differences, every life cycle follows the same circle: begin, grow, reproduce, begin again.
+The number of young differs too. An elephant mother has one calf at a time and guards it for years. A sea turtle lays about 100 eggs at once and leaves them. A cod can release millions of eggs. Most young cod are eaten. A few grow up, and that is enough.
+
+Much care for a few or little care for many: both ways work. And every life cycle goes the same round: begin, grow, have young, and begin again.

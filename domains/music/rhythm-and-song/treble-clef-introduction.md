@@ -25,7 +25,13 @@ status: draft
 The treble clef is a symbol at the beginning of a music staff that tells you which notes the lines and spaces represent. It is used for higher-pitched instruments and voices. The five lines and four spaces of the staff each represent a different note, and the treble clef assigns them specific letter names.
 
 ## How It's Best Learned
-Learn the line notes (E, G, B, D, F) using a mnemonic like "Every Good Boy Does Fine" and the space notes (F, A, C, E) which spell "FACE." Practice identifying notes on a large staff drawn on a whiteboard. Play note-naming games where children race to identify notes placed on the staff.
+Draw five lines and count them from the bottom. Draw the clef. It curls around line 2, and that line is G. Go up: the space above is A, the next line B, the next space C. Go down from G: F, E. Just below the staff is D, then middle C on its own little line.
+
+Learn two or three notes at a time and find them in a song that you like. As helpers, the spaces from the bottom spell F A C E, and you can make up your own saying for the lines E G B D F. Say the letters while your finger climbs, and take all the time you need.
+
+Big lines on the floor or lines that you can feel work well. Use tape on the floor, not string.
+
+If you are stuck, go back to the curl. That is G. Count from there.
 
 ## Common Misconceptions
 - Thinking the treble clef is the only clef; bass clef and other clefs exist for lower-pitched instruments.
@@ -35,11 +41,11 @@ Learn the line notes (E, G, B, D, F) using a mnemonic like "Every Good Boy Does 
 ## Questions
 
 ```yaml
-- question: "What does the treble clef tell you?"
+- question: "You see five lines, but no clef. What can you not know?"
   type: multiple-choice
-  options: ["How fast to play the music", "How loud to play the music", "Which notes the lines and spaces of the staff represent", "What instrument to play"]
-  answer: 2
-  explanation: "The treble clef is a symbol at the beginning of the staff that assigns specific letter names to the lines and spaces, telling you which notes they represent."
+  options: ["How many lines there are", "Which note is on which line", "Which of two notes stands higher", "Whether a note is on a line or in a space"]
+  answer: 1
+  explanation: "The clef gives the lines their names. The treble clef curls around the line of G. Which note is higher you can see without it."
 
 - question: "The treble clef is the only clef used in music."
   type: true-false
@@ -51,10 +57,10 @@ Learn the line notes (E, G, B, D, F) using a mnemonic like "Every Good Boy Does 
   answer: false
   explanation: "Notes sit both on the lines and in the spaces of the staff. Each line and each space represents a different note."
 
-- question: "What mnemonic can help you remember the line notes of the treble clef (E, G, B, D, F)?"
+- question: "What saying can help you remember the line notes E, G, B, D, F, from bottom to top?"
   type: short-answer
-  answer: "Every Good Boy Does Fine"
-  explanation: "A good answer gives the common mnemonic 'Every Good Boy Does Fine' where each word starts with the letter of a line note from bottom to top: E, G, B, D, F."
+  answer: "Every Good Boy Does Fine, or a saying of your own"
+  explanation: "Any saying is right if its words begin with E, G, B, D and F, in this order. One that you made up yourself counts, too."
 
 - question: "What do the space notes of the treble clef spell?"
   type: multiple-choice
@@ -65,10 +71,18 @@ Learn the line notes (E, G, B, D, F) using a mnemonic like "Every Good Boy Does 
 
 ## Explainer
 
-The **treble clef** is one of the first symbols you see when you look at a piece of sheet music. It is a fancy, curly symbol that sits at the very beginning of the **staff**, which is the set of five horizontal lines where music notes are written. The treble clef is like a key that unlocks the meaning of those lines and spaces, telling you which musical note each one represents.
+The **treble clef** is a curly sign at the start of a **staff**. A staff is five lines with four spaces between them. Count the lines from the bottom.
 
-The staff has **five lines** and **four spaces**, and each one stands for a different note. The notes on the lines, from bottom to top, are **E, G, B, D, F**. A popular way to remember them is the phrase **"Every Good Boy Does Fine."** The notes in the spaces, from bottom to top, are **F, A, C, E**, which is easy to remember because they spell the word **"FACE."** Together, these nine positions give you the notes you need to read melodies in the treble clef.
+The clef curls around line 2. A note on that line is called G. So you can always find G, and count from there.
 
-The treble clef is used for **higher-pitched** instruments and voices. If you play flute, violin, trumpet, or sing soprano or alto, you will read music in the treble clef. Lower-pitched instruments like the tuba, bass guitar, or cello often use the **bass clef** instead, which assigns different notes to the same lines and spaces. There are even other clefs for instruments that play in the middle range.
+Here is an example. Put your finger on G, on line 2. Go up one step, into the space above. That is A. One more step, onto line 3, is B. Now go back to G and step down into the space below. That is F.
 
-You do not need to memorize every note on the staff right away. Start by learning a few notes, like the ones around **middle C**, and practice naming them. Play note-naming games where you look at a note on the staff and say its letter name as fast as you can. With regular practice, reading notes will become as natural as reading letters in a book. The treble clef is your first step into the world of reading written music.
+The notes on the lines, from the bottom, are E, G, B, D, F. You can make up your own saying with words that begin with these letters.
+
+The notes in the spaces, from the bottom, are F, A, C, E. They spell the word FACE.
+
+Some notes sit outside the five lines. D is just below line 1. Middle C is below that, on its own short line.
+
+The treble clef is used for higher sounds. There is also a bass clef for lower sounds. It gives the same lines and spaces other names.
+
+You do not need to learn all the notes at once. Start with G and its neighbors. Say each letter while your finger climbs, and take your time.

@@ -1,0 +1,164 @@
+{
+ "title": "How much can dissolve?",
+ "intro": "Your child is learning that water can dissolve only so much of a stuff, and then the rest stays on the bottom. Water that is full like this is called saturated.",
+ "errors": {
+  "stir-harder": {
+   "means": "Your child may think stirring raises the limit, since stirring does help at first.",
+   "next": "Ask, \"Does stirring bring more water into the cup?\""
+  },
+  "forgets-the-water": {
+   "means": "Your child may look only at the spoons and forget that there is more water than one cup.",
+   "next": "Ask, \"How many cups are there? What can each one take?\""
+  },
+  "no-limit": {
+   "means": "Your child may think there is always room for more, since the first spoons vanish so easily.",
+   "next": "Add salt to one spoon of water and watch how soon it stops."
+  },
+  "all-the-same": {
+   "means": "Your child may think every stuff has the same limit, since they all look like white powder.",
+   "next": "Compare one spoon of water with salt and one with sugar."
+  },
+  "bottom-is-other-stuff": {
+   "means": "Your child may think the stuff on the bottom is a different one, since it does behave differently from the first spoons.",
+   "next": "Pour off the water and add fresh water. Ask, \"What happens to it?\""
+  },
+  "warm-does-all": {
+   "means": "Your child may think warmth always lets much more dissolve, which is true for sugar and many others.",
+   "next": "Say, \"Salt hardly cares. That is why we test each stuff.\""
+  },
+  "wrong-group": {
+   "means": "It may be a guess, or the groups may be new to your child.",
+   "next": "Read the reason together, then ask for one more thing that belongs in that group."
+  }
+ },
+ "tasks": {
+  "room-for-more": {
+   "title": "Room for more?",
+   "about": "This checks whether your child can use the limit of one cup to tell what happens in several."
+  },
+  "why-does-it-stop": {
+   "title": "Why does it stop?",
+   "about": "This checks whether your child can explain the limit and what changes it."
+  },
+  "find-the-limit": {
+   "title": "Find the limit",
+   "materials": "{need}, two clear plastic cups, a measuring cup, a teaspoon, a flat knife back or card to level it, and paper for tally marks.",
+   "setup": "Cup one: {a}. Cup two: {b}. Every spoon is leveled.",
+   "say": "Ask first, \"How many spoons will vanish in each?\" Write the bets. Add one spoon, stir until nothing is seen, and make a tally mark, then add the next. Stop when some still lies there after two minutes of stirring. Usual result: {r}. Ask, \"What does the water in the cup have now?\" Say the word saturated. Ask, \"Is the stuff on the bottom another stuff? How could you find out?\"",
+   "watch": [
+    {
+     "see": "Adds the next spoon before the last one is gone.",
+     "means": "Your child may be in a hurry.",
+     "next": "Say, \"The tally counts only what has vanished.\""
+    },
+    {
+     "see": "The water stays cloudy.",
+     "means": "Table salt often has a powder in it that keeps it loose. That is not the limit.",
+     "next": "Let it stand, and look at the grains on the bottom, not at the cloud."
+    },
+    {
+     "see": "Says that more stirring will do it.",
+     "means": "It is a fair idea to test.",
+     "next": "Stir for one more minute by the clock, then decide together."
+    },
+    {
+     "see": "Adds water to dissolve the rest.",
+     "means": "Your child has understood what the limit depends on.",
+     "next": "Ask, \"How much more water is needed for one more spoon?\""
+    }
+   ],
+   "safety": "Nobody drinks or tastes the salt water, since so much salt is harmful. Keep salt and salt water from small children and pets, and pour it away after. Keep it out of eyes and cuts. Use lukewarm water, never hot. Use plastic, not glass. Wipe up spills at once, because wet floors are slippery. Empty every cup and bowl after. Never leave water standing where a small child can reach it: a small child can drown even in a little water.",
+   "values": {
+    "about 13 level teaspoons of salt": "About 13 level teaspoons of salt",
+    "about 8 level teaspoons of salt": "About 8 level teaspoons of salt",
+    "2 level teaspoons of salt and 8 of sugar": "2 level teaspoons of salt and 8 of sugar",
+    "about 3 or 4 level teaspoons in the quarter cup, about 7 in the half cup: twice the water, twice the salt": "about 3 or 4 level teaspoons in the quarter cup and about 7 in the half cup, so twice the water takes twice the salt",
+    "nearly the same, about 3 or 4 level teaspoons each; in the lukewarm water it only goes faster": "nearly the same, about 3 or 4 level teaspoons each, and in the lukewarm water it only goes faster",
+    "not quite 1 level teaspoon of salt, but 6 or more of sugar; the sugar needs long stirring and the water gets thick": "not quite 1 level teaspoon of salt, but 6 or more of sugar, and the sugar needs long stirring and the water gets thick"
+   }
+  },
+  "bring-it-back": {
+   "title": "Bring it back",
+   "materials": "{cup}, a dark plastic plate (or dark paper under a clear one) and a calendar.",
+   "setup": "Your child pours a thin layer on the plate. Stand it high up in a dry, airy place. Use no heating.",
+   "say": "Ask first, \"On which day will the first crystal show?\" Mark it on the calendar. Look each day at the same time and draw what you see. Usual result: {r}. Ask, \"Why did it start just then?\" Answer: there was too little water left for all the salt. Look at the crystals together: many are small squares.",
+   "watch": [
+    {
+     "see": "Says the salt came from the air.",
+     "means": "The water was clear, so this seems to be new.",
+     "next": "Ask, \"What did we stir in at the start?\""
+    },
+    {
+     "see": "Links it to the limit.",
+     "means": "Your child is using the idea backward.",
+     "next": "Ask, \"How could you make the first crystal come sooner?\""
+    },
+    {
+     "see": "Sees only a white film, no squares.",
+     "means": "It dried fast.",
+     "next": "Try a slower place, or a deeper layer, and compare."
+    }
+   ],
+   "safety": "Nobody drinks or tastes the salt water, since so much salt is harmful. Keep salt and salt water from small children and pets, and pour it away after. Look, do not lick. Wash the plate well before food goes on it. Wipe up spills.",
+   "values": {
+    "salt water that is full: some salt is still on the bottom; pour off the clear part": "Salt water that is full, with some salt still on the bottom (pour off the clear part)",
+    "one level teaspoon of salt in a quarter cup of water": "One level teaspoon of salt in a quarter cup of water",
+    "two level teaspoons of salt in a quarter cup of water, half of it on a wide plate and half in a small cup": "Two level teaspoons of salt in a quarter cup of water (half of it on a wide plate and half in a small cup)",
+    "nothing to see at first; crystals come only when most of the water has left": "nothing to see at first, and crystals come only when most of the water has left",
+    "the plate is first: its water leaves faster": "the plate is first, because its water leaves faster"
+   }
+  },
+  "the-lemonade-stand": {
+   "title": "The lemonade stand",
+   "materials": "Paper and pencil.",
+   "setup": "Read it aloud: {p}",
+   "say": "Ask, \"What is going on? Is it the limit, or only the speed?\" Your child draws the cup or pond before and after. One answer: {a}. Ask, \"How could they test that with one spoon and one cup?\"",
+   "watch": [
+    {
+     "see": "Tells speed and limit apart.",
+     "means": "This is the hardest point here.",
+     "next": "Ask, \"Which of these change the limit: more stirring, more water, finer grains?\""
+    },
+    {
+     "see": "Says, \"Just stir harder.\"",
+     "means": "Stirring helps with speed only.",
+     "next": "Ask, \"What if nothing changes after an hour?\""
+    }
+   ],
+   "safety": "Use talk and drawing only. Warm syrup is a grown-up's job, because hot sugar burns badly.",
+   "values": {
+    "the sugar has not dissolved yet: cold water takes it up slowly; stir longer, use finer sugar, or let a grown-up make a syrup in warm water first": "the sugar has not dissolved yet, because cold water takes it up slowly, so stir longer, use finer sugar, or let a grown-up make a syrup in warm water first",
+    "take more water for the rest of the bag; stirring does not help. And saturated water would be far too salty for the fish": "take more water for the rest of the bag, because stirring does not help (and saturated water would be far too salty for the fish)",
+    "wait: sun and wind take the water away; when the rest is full, salt settles out": "wait, because sun and wind take the water away, and when the rest is full, salt settles out"
+   }
+  }
+ },
+ "lines": {
+  "sat": "You stir for a long time. What do you get? Tap one. Then tap the check mark.",
+  "sat.room": "The limit times the number of cups is more than the spoons that went in.",
+  "sat.full": "The limit times the number of cups is just the number of spoons.",
+  "sat.left": "More spoons went in than all the cups together can take.",
+  "satwhy.stir": "What would help? Tap one. Then tap the check mark.",
+  "satwhy.stir.why": "The water has all the salt it can take. Only more water makes room.",
+  "satwhy.sand": "What is most likely? Tap one. Then tap the check mark.",
+  "satwhy.sand.why": "Full of salt does not mean full of everything. Each stuff has its own limit.",
+  "satwhy.bottom": "What happens to the salt? Tap one. Then tap the check mark.",
+  "satwhy.bottom.why": "It was ordinary salt all the time. There was only no room left.",
+  "satwhy.table": "You have 50 grams of each. What dissolves fully in 100 grams of water? Tap one. Then tap the check mark.",
+  "satwhy.table.why": "50 is less than 200 but more than 36.",
+  "satwhy.warm": "What does this say about salt? Tap one. Then tap the check mark.",
+  "satwhy.warm.why": "With sugar it is different. There warm water takes clearly more.",
+  "satwhy.cool": "Where do the crystals come from? Tap one. Then tap the check mark.",
+  "satwhy.cool.why": "The sugar that the cold water has no room for comes out again.",
+  "satwhy.dry": "Why not on the first day? Tap one. Then tap the check mark.",
+  "satwhy.dry.why": "Crystals start when there is too little water left for all the salt.",
+  "satwhy.twice": "What do you need? Tap one. Then tap the check mark.",
+  "satwhy.twice.why": "Twice the salt needs twice the water.",
+  "satwhy.fine": "Which cup can take more salt in the end? Tap one. Then tap the check mark.",
+  "satwhy.fine.why": "Small grains only dissolve faster. It is the same stuff and the same water.",
+  "satwhy.sea": "What does that tell you about its water? Tap one. Then tap the check mark.",
+  "satwhy.sea.why": "When the water has all it can take, the rest comes out as crystals.",
+  "satwhy.look": "Which one was saturated? Tap one. Then tap the check mark.",
+  "satwhy.look.why": "One more spoon is the test. A full cup takes no more."
+ }
+}

@@ -1,0 +1,271 @@
+{
+ "title": "Taking mixtures apart",
+ "intro": "Your child is learning to part a mixture by finding one thing in which the parts differ. Then they pick the tool that uses it, such as a magnet or a sieve.",
+ "errors": {
+  "other-guess": {
+   "means": "This may be a guess, or a word that is new to your child.",
+   "next": "Ask, \"Which words in the story helped you?\""
+  },
+  "magnet-for-all-metal": {
+   "means": "Metal and magnet may go together in your child's mind.",
+   "next": "Ask, \"Does a magnet pull foil?\""
+  },
+  "sieve-by-weight": {
+   "means": "Your child may think a sieve sorts by weight, since big things are mostly heavier.",
+   "next": "Ask, \"Does a heavy steel bead go through a wide hole? Does a light foam ball?\""
+  },
+  "sieve-for-equal-size": {
+   "means": "The sieve is the tool your child knows, so it may get used on things of one size.",
+   "next": "Ask, \"Which of the two falls through, and which stays?\""
+  },
+  "misses-the-easy-way": {
+   "means": "Your child may not see yet how the two differ.",
+   "next": "Ask, \"Which is bigger? Is one of them iron?\""
+  },
+  "sieve-for-dissolved": {
+   "means": "A sieve holds back bits, and your child may think something dissolved is still in bits that big.",
+   "next": "Ask, \"How big are the bits of salt in salt water?\""
+  },
+  "wrong-layer": {
+   "means": "Your child may be starting from the bottom.",
+   "next": "Go down with your finger: too big? It stays. Smaller? On to the next."
+  },
+  "mixed-forever": {
+   "means": "Picking by hand may look hopeless to your child.",
+   "next": "Ask, \"In what do they differ?\""
+  }
+ },
+ "tasks": {
+  "magnet-sieve-or-neither": {
+   "title": "Magnet, sieve or neither?",
+   "about": "This checks whether your child can pick the tool that parts two things."
+  },
+  "tower-of-sieves": {
+   "title": "Tower of sieves",
+   "about": "This checks whether your child can say on which sieve a piece stops."
+  },
+  "plan-the-parting": {
+   "title": "Plan the parting",
+   "about": "This checks whether your child can plan how to take a mixture apart and say why it works."
+  },
+  "two-steps-three-parts": {
+   "title": "Two steps, three parts",
+   "materials": "You need a bowl with a mixture of {mix}, one magnet in one piece, too big to swallow, in a small zip bag of its own, a kitchen sieve or colander, plates, paper and a pencil.",
+   "setup": "You mix it. Your child writes the plan first: step, tool, what it uses.",
+   "say": "Say, \"I want all three back, each on its own plate.\" Ask first, \"In what do they differ: size, iron, floating?\" Your child follows the plan. One way: {way}. Ask, \"Would the other order work too? How many pieces went astray?\" Count them, or weigh each part.",
+   "watch": [
+    {
+     "see": "Names the difference before the tool.",
+     "means": "Your child plans like a scientist.",
+     "next": "Ask for a mixture that your two tools could not part."
+    },
+    {
+     "see": "Begins to pick by hand.",
+     "means": "It does work.",
+     "next": "Ask, \"And if it were a whole truck?\""
+    },
+    {
+     "see": "Uses the sieve and everything stays or falls through.",
+     "means": "The holes do not fit.",
+     "next": "Ask, \"How big must the holes be? Is there another sieve in the kitchen?\""
+    },
+    {
+     "see": "Wants the magnet to take the foil.",
+     "means": "Metal and magnet go together in the mind.",
+     "next": "Try it, then write a rule."
+    }
+   ],
+   "safety": "Small magnets are dangerous when swallowed: two or more can pull together through the gut and tear it. Use only magnets too big to swallow, in one piece, with nothing that can come loose. Never use magnet balls or a magnet out of a broken toy. Count them before and after, then put them out of reach. A magnet swallowed, or maybe swallowed, even one: emergency room at once, do not wait for signs. Say there that it may be a magnet. Give nothing to eat or drink, and do not make your child vomit. Poison Help: 1-800-222-1222. Call 911 if your child has trouble breathing. Keep magnets away from a pacemaker or other medical device, and from bank cards. Keep the magnet off phones, screens and watches. Clips, beans, pasta and beads are a choking risk for a child under 3 or one who mouths things, so count them before and after. Beans swell in a nose or ear: do not poke, get medical help at once. The zip bag is put away right after: no plastic bag near a face. Test food is thrown away, not eaten. No loose iron powder: it gets into eyes."
+  },
+  "build-a-sieve": {
+   "title": "Build a sieve",
+   "materials": "You need two paper or plastic cups or a sheet of thin card, a ruler, {mix} and a tray.",
+   "setup": "Your child measures five pieces of each kind with the ruler and draws a hole of the size it wants. You make the holes, all of one size, while your child keeps the hands away.",
+   "say": "Ask before, \"How wide must a hole be, so that it lets {small} through and holds {big} back? Say it in millimeters.\" Shake over the tray. Count, \"How many are in the wrong place?\" Ask, \"What will you change, the size or the number of holes?\" Build it once more, better. Ask, \"Does it go faster with more holes?\"",
+   "watch": [
+    {
+     "see": "Chooses a size between the two.",
+     "means": "Your child has the idea.",
+     "next": "Ask, \"Nearer to the small one or to the big one? Why?\""
+    },
+    {
+     "see": "Makes the hole just as wide as the small piece.",
+     "means": "It seems to fit.",
+     "next": "Try it: the pieces get stuck. Ask why."
+    },
+    {
+     "see": "Sees some small ones stay on top.",
+     "means": "They need shaking and time.",
+     "next": "Ask, \"How long must you shake?\" Count to twenty."
+    },
+    {
+     "see": "Sees some big ones fall through.",
+     "means": "They went thin side first, or a hole is torn.",
+     "next": "Ask, \"Which side of the bean did you measure?\""
+    }
+   ],
+   "safety": "You make the holes with a sharp pencil or scissors, on a table, away from hands. Beans, pasta, rice and beads are a choking risk for a child under 3 or one who mouths things, so count them before and after. Beans swell in a nose or ear: do not poke, get medical help at once."
+  },
+  "nobody-can-part-this": {
+   "title": "Nobody can part this",
+   "materials": "You need paper and a pencil.",
+   "setup": "Say, \"I have mixed {mix}. Magnet and sieve are no help.\"",
+   "say": "Ask, \"Why does the magnet not help? Why not the sieve? In what do the two differ all the same?\" One way: {way}. Then your child invents a mixture for you that is harder still, and must know an answer.",
+   "watch": [
+    {
+     "see": "Looks for another property: floating, dissolving, color, shape.",
+     "means": "Your child has the main idea.",
+     "next": "Ask, \"Which way would a machine use?\""
+    },
+    {
+     "see": "Says it is impossible.",
+     "means": "It looks so.",
+     "next": "Ask, \"How do you, with your eyes, tell the two apart?\""
+    },
+    {
+     "see": "Finds a way that is not on the card.",
+     "means": "That is very good.",
+     "next": "Think together: would it work with a bucketful?"
+    },
+    {
+     "see": "Uses a stronger magnet.",
+     "means": "Your child thinks strength helps.",
+     "next": "Ask, \"Is there any iron in it?\""
+    }
+   ],
+   "safety": "This is talk and drawing only. Nobody mixes cleaners or medicines, not even as an idea to try: bleach with another cleaner makes poison gas."
+  }
+ },
+ "lines": {
+  "tool": "Which tool parts these two? Tap one. Then tap the check mark.",
+  "tool.m": "One part is iron or steel that a magnet pulls, and the two are equally big.",
+  "tool.s": "One part is clearly smaller, and a magnet pulls neither of them.",
+  "tool.n": "A magnet pulls neither of them, and a sieve cannot hold back only one.",
+  "tool.r1": "Both are glass, but the beads are much smaller.",
+  "tool.r2": "Both are copper, and no magnet pulls it. The dust is much smaller.",
+  "tool.r3": "No magnet pulls brass. The pins are much thinner.",
+  "tool.r4": "The balls are light and big: a sieve goes by size, not by weight.",
+  "tool.r5": "The heavy ones fall through because they are small.",
+  "tool.r6": "The salt is in bits far smaller than any hole. Let the water dry up.",
+  "tool.r7": "A magnet pulls neither copper nor brass. Go by color.",
+  "tool.r8": "Only the color differs: pick by hand.",
+  "tool.r9": "Gold is not pulled by a magnet. It is much denser, so gold seekers wash the sand away.",
+  "tool.r10": "The color is dissolved.",
+  "tool.r11": "They differ in density: in water the wood floats.",
+  "tool.r12": "A magnet does not pull aluminum.",
+  "tool.r13": "The sugar is dissolved.",
+  "tool.r14": "A magnet pulls neither silver nor tin.",
+  "twr.l0": "Where does it end up? Tap one. Then tap the check mark.",
+  "twr.l0.why": "It is wider than the top holes, so it stays there.",
+  "twr.l1": "Where does it end up? Tap one. Then tap the check mark.",
+  "twr.l1.why": "It fits through 20 mm and not through 15 mm.",
+  "twr.l2": "Where does it end up? Tap one. Then tap the check mark.",
+  "twr.l2.why": "It fits through 12 and 10 mm and not through 4 mm.",
+  "twr.l3": "Where does it end up? Tap one. Then tap the check mark.",
+  "twr.l3.why": "It is narrower than all the holes. What it weighs does not matter.",
+  "twr.l4": "Where does it end up? Tap one. Then tap the check mark.",
+  "twr.l4.why": "It is wider than the top holes, so it stays there.",
+  "twr.l5": "Where does it end up? Tap one. Then tap the check mark.",
+  "twr.l5.why": "It fits through 20 mm and not through 15 mm.",
+  "twr.l6": "Where does it end up? Tap one. Then tap the check mark.",
+  "twr.l6.why": "It fits through 6 and 2 mm and not through 1 mm.",
+  "twr.l7": "Where does it end up? Tap one. Then tap the check mark.",
+  "twr.l7.why": "It is narrower than all the holes. What it weighs does not matter.",
+  "twr.l8": "Where does it end up? Tap one. Then tap the check mark.",
+  "twr.l8.why": "It is wider than the top holes, so it stays there.",
+  "twr.l9": "Where does it end up? Tap one. Then tap the check mark.",
+  "twr.l9.why": "It fits through 15 mm and not through 5 mm.",
+  "twr.l10": "Where does it end up? Tap one. Then tap the check mark.",
+  "twr.l10.why": "It fits through 20 and 5 mm and not through 4 mm.",
+  "twr.l11": "Where does it end up? Tap one. Then tap the check mark.",
+  "twr.l11.why": "It is narrower than all the holes. What it weighs does not matter.",
+  "twr.l12": "Where does it end up? Tap one. Then tap the check mark.",
+  "twr.l12.why": "It is wider than the top holes, so it stays there.",
+  "twr.l13": "Where does it end up? Tap one. Then tap the check mark.",
+  "twr.l13.why": "It fits through 15 mm and not through 8 mm.",
+  "twr.l14": "Where does it end up? Tap one. Then tap the check mark.",
+  "twr.l14.why": "It fits through 20 and 5 mm and not through 1 mm.",
+  "twr.l15": "Where does it end up? Tap one. Then tap the check mark.",
+  "twr.l15.why": "It is narrower than all the holes. What it weighs does not matter.",
+  "twr.l16": "Where does it end up? Tap one. Then tap the check mark.",
+  "twr.l16.why": "It is wider than the top holes, so it stays there.",
+  "twr.l17": "Where does it end up? Tap one. Then tap the check mark.",
+  "twr.l17.why": "It fits through 20 mm and not through 12 mm.",
+  "twr.l18": "Where does it end up? Tap one. Then tap the check mark.",
+  "twr.l18.why": "It fits through 8 and 5 mm and not through 4 mm.",
+  "twr.l19": "Where does it end up? Tap one. Then tap the check mark.",
+  "twr.l19.why": "It is narrower than all the holes. What it weighs does not matter.",
+  "twr.l20": "Where does it end up? Tap one. Then tap the check mark.",
+  "twr.l20.why": "It is wider than the top holes, so it stays there.",
+  "twr.l21": "Where does it end up? Tap one. Then tap the check mark.",
+  "twr.l21.why": "It fits through 20 mm and not through 6 mm.",
+  "twr.l22": "Where does it end up? Tap one. Then tap the check mark.",
+  "twr.l22.why": "It fits through 20 and 6 mm and not through 1 mm.",
+  "twr.l23": "Where does it end up? Tap one. Then tap the check mark.",
+  "twr.l23.why": "It is narrower than all the holes. What it weighs does not matter.",
+  "twr.l24": "Where does it end up? Tap one. Then tap the check mark.",
+  "twr.l24.why": "It is wider than the top holes, so it stays there.",
+  "twr.l25": "Where does it end up? Tap one. Then tap the check mark.",
+  "twr.l25.why": "It fits through 12 mm and not through 5 mm.",
+  "twr.l26": "Where does it end up? Tap one. Then tap the check mark.",
+  "twr.l26.why": "It fits through 8 and 3 mm and not through 2 mm.",
+  "twr.l27": "Where does it end up? Tap one. Then tap the check mark.",
+  "twr.l27.why": "It is narrower than all the holes. What it weighs does not matter.",
+  "twr.l28": "Where does it end up? Tap one. Then tap the check mark.",
+  "twr.l28.why": "It is wider than the top holes, so it stays there.",
+  "twr.l29": "Where does it end up? Tap one. Then tap the check mark.",
+  "twr.l29.why": "It fits through 12 mm and not through 6 mm.",
+  "twr.l30": "Where does it end up? Tap one. Then tap the check mark.",
+  "twr.l30.why": "It fits through 20 and 6 mm and not through 2 mm.",
+  "twr.l31": "Where does it end up? Tap one. Then tap the check mark.",
+  "twr.l31.why": "It is narrower than all the holes. What it weighs does not matter.",
+  "pln.three": "Which plan gets all three apart? Tap one. Then tap the check mark.",
+  "pln.three.why": "The sieve lets the sand through. The magnet takes the nails from the stones.",
+  "pln.weight": "Why? Tap one. Then tap the check mark.",
+  "pln.weight.why": "A sieve goes by size. A small light bead would fall through as well.",
+  "pln.hole": "Which holes do you need? Tap one. Then tap the check mark.",
+  "pln.hole.why": "Bigger than the rice, smaller than the beans. With 1 mm both stay on top, with 10 mm both fall through.",
+  "pln.small": "What is different about the lumps? Tap one. Then tap the check mark.",
+  "pln.small.why": "It is the same flour, stuck together in larger pieces.",
+  "pln.salty": "Is it still salty? Tap one. Then tap the check mark.",
+  "pln.salty.why": "Dissolved salt is in bits far smaller than any hole.",
+  "pln.foil": "What is left in the box? Tap one. Then tap the check mark.",
+  "pln.foil.why": "A magnet pulls steel, not aluminum.",
+  "pln.center": "Which cans fly up to it? Tap one. Then tap the check mark.",
+  "pln.center.why": "Steel is mostly iron. The aluminum cans go on and are taken out in another way.",
+  "pln.same": "Why does a sieve not help? Tap one. Then tap the check mark.",
+  "pln.same.why": "A sieve needs a difference in size.",
+  "pln.plastic": "Why the bag? Tap one. Then tap the check mark.",
+  "pln.plastic.why": "The pull goes through the bag. Take the magnet out, and nothing holds the clips.",
+  "pln.back": "Can they still be parted? Tap one. Then tap the check mark.",
+  "pln.back.why": "In a mixture every part stays what it is.",
+  "pln.order": "Which sieve goes on top? Tap one. Then tap the check mark.",
+  "pln.order.why": "With the fine one on top, pebbles and beans would both stay there.",
+  "pln.cork": "Which difference do you use? Tap one. Then tap the check mark.",
+  "pln.cork.why": "When size and magnet do not help, look for another difference.",
+  "pln.tea": "What goes through? Tap one. Then tap the check mark.",
+  "pln.tea.why": "Color and taste are dissolved and pass the holes. The leaves are too big.",
+  "pln.gold": "What will it pull? Tap one. Then tap the check mark.",
+  "pln.gold.why": "A magnet pulls neither brass nor copper. Pick by hand.",
+  "pln.garden": "Why the leaf? Tap one. Then tap the check mark.",
+  "pln.garden.why": "Light or heavy does not matter, only size.",
+  "pln.swap": "Does that work too? Tap one. Then tap the check mark.",
+  "pln.swap.why": "Here either order works. Each tool uses its own difference.",
+  "pln.marbles": "What can part them? Tap one. Then tap the check mark.",
+  "pln.marbles.why": "Look for the one thing in which they differ.",
+  "pln.four": "Which beads fall through? Tap one. Then tap the check mark.",
+  "pln.four.why": "Only what is narrower than the hole falls through.",
+  "pln.water": "What does the water do? Tap one. Then tap the check mark.",
+  "pln.water.why": "Now a filter can hold back the sand.",
+  "pln.shake": "What do you do? Tap one. Then tap the check mark.",
+  "pln.shake.why": "A grain falls only when it lies over a hole.",
+  "pln.mesh": "Which mesh could part them? Tap one. Then tap the check mark.",
+  "pln.mesh.why": "The holes must hold back the coarse grains.",
+  "pln.three2": "What does a magnet take out? Tap one. Then tap the check mark.",
+  "pln.three2.why": "A magnet does not pull copper or aluminum.",
+  "pln.ask": "What do you ask first? Tap one. Then tap the check mark.",
+  "pln.ask.why": "The difference tells you the tool.",
+  "pln.stack": "How do you stack them? Tap one. Then tap the check mark.",
+  "pln.stack.why": "With the fine one on top, nearly all of it would stay there."
+ }
+}

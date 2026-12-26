@@ -1,0 +1,677 @@
+{
+ "topic": "signs-of-chemical-change",
+ "understand": {
+  "what": "in a chemical change a new stuff forms",
+  "signs": "signs: gas bubbles without boiling, a color that nobody mixed in, a new smell, warmth or cold that nobody brought, light, a solid that shows up in a clear liquid",
+  "not-proof": "one sign is a hint and no proof: soda bubbles, mixed paint and a warm hand look like signs, and nothing new is made",
+  "test": "the question that decides: is there a stuff now that was not there before?",
+  "slow": "some changes are slow and quiet: rust, a browning apple"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells a real sign from a look-alike"
+  },
+  "weigh": {
+   "claim": "explain",
+   "does": "weighs clues instead of trusting one"
+  },
+  "try": {
+   "claim": "produce",
+   "does": "compares two mixtures and argues from what is new"
+  },
+  "slow": {
+   "claim": "explain",
+   "does": "tests what a slow chemical change needs"
+  },
+  "judge": {
+   "claim": "transfer",
+   "does": "judges reports that hold a false clue"
+  }
+ },
+ "errors": {
+  "one-sign-is-proof": {
+   "looks": "takes one sign for a proof",
+   "suggests": "the signs are often taught as a list",
+   "next": "ask: could it happen without any new stuff?"
+  },
+  "misses-new-stuff": {
+   "looks": "does not see that a new stuff has formed",
+   "suggests": "the change was slow, or there was no fizz",
+   "next": "ask: what is there now that was not there before?"
+  },
+  "mixing-is-reaction": {
+   "looks": "thinks mixing or dissolving makes a new stuff",
+   "suggests": "the look changes at once",
+   "next": "ask: could you get both back by drying or picking?"
+  },
+  "state-is-new-stuff": {
+   "looks": "thinks melting, freezing or boiling makes a new stuff",
+   "suggests": "it looks and feels quite different",
+   "next": "ask: what do you get when it cools again?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be a guess, or the groups are new",
+   "next": "read the reason together, then ask for one more thing that belongs there"
+  }
+ },
+ "lines": {
+  "chem": "is a new stuff made here?",
+  "chem.new": "afterward there is a stuff that was not there before",
+  "chem.not": "the stuff is the same as before; only its shape, its state or its place has changed, or things were just mixed",
+  "chem.r1": "air and apple juice have made a brown stuff",
+  "chem.r2": "the bubbles are a gas that was not there before: carbon dioxide",
+  "chem.r3": "the orange stuff is rust, made of iron, oxygen and water",
+  "chem.r4": "wax and air become water vapor and carbon dioxide",
+  "chem.r5": "germs have made acid in it",
+  "chem.r6": "the brown crust and the smell are new",
+  "chem.r7": "gas and a firm crumb have formed",
+  "chem.r8": "tiny living things make new stuffs from them",
+  "chem.r9": "the black coat is silver joined with sulfur from the air",
+  "chem.r10": "two liquids meet and make new stuffs, and light comes out",
+  "chem.r11": "wood and air become ash, water vapor and gases",
+  "chem.r12": "the green coat is made of copper and things from the air",
+  "chem.r13": "yeast eats sugar and gives off a gas",
+  "chem.r14": "cement and water make new crystals; it did not just dry",
+  "chem.r15": "the heat has changed the egg for good",
+  "chem.r16": "its starch becomes sugar, and dark stuffs form",
+  "chem.r17": "the gas was pressed into the drink before; now it only gets out",
+  "chem.r18": "the bubbles are water as a gas",
+  "chem.r19": "both paints are still there, side by side",
+  "chem.r20": "water from the air has become drops",
+  "chem.r21": "the ink spreads out; it is still ink",
+  "chem.r22": "it gets firm again when it cools",
+  "chem.r23": "it is dissolved and still there",
+  "chem.r24": "it is light again when it is dry",
+  "chem.r25": "each piece is still glass",
+  "chem.r26": "the wires are only hot; switched off they are as before",
+  "chem.r27": "it is the same perfume, now in the air",
+  "chem.r28": "ice is water",
+  "chem.r29": "rubbing makes warmth, and the skin stays skin",
+  "chem.r30": "the salt was in the water all the time",
+  "chem.r31": "they are pulled, and they stay the same metal",
+  "chem.r32": "a little of its own fat has come to the outside",
+  "clue.cold": "which clue is the strongest?",
+  "clue.cold.why": "the gas is a new stuff; the cold is a second hint",
+  "clue.soda": "what would you answer?",
+  "clue.soda.why": "the factory pressed the gas in; open the bottle and it comes out",
+  "clue.paint": "where did a new stuff form?",
+  "clue.paint.why": "paint is mixed: red and white are still there; rust was not there before",
+  "clue.salts": "is this a chemical change?",
+  "clue.salts.why": "getting colder is a hint, but no new stuff was made",
+  "clue.nofizz": "was there a chemical change?",
+  "clue.nofizz.why": "rust is a new stuff; slow changes give few signs at any one moment",
+  "clue.lemon": "what did the lemon juice do?",
+  "clue.lemon.why": "the brown stuff forms when air meets the cut apple; the sour juice holds that back",
+  "clue.solid": "why is that a strong clue?",
+  "clue.solid.why": "neither liquid had flakes in it; something new must have formed",
+  "clue.ice": "is it a new stuff?",
+  "clue.ice.why": "several changes in looks are still no proof",
+  "clue.toast": "which one has new stuffs in it?",
+  "clue.toast.why": "drying only takes water out; toasting makes a brown crust with a new smell",
+  "clue.ask": "which question helps most?",
+  "clue.ask.why": "a new stuff is what the word chemical change means; the signs are only hints",
+  "clue.bath": "what does this show?",
+  "clue.bath.why": "the gas has left, and what stays behind is not the old tablet"
+ },
+ "tasks": [
+  {
+   "id": "new-stuff-or-not",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "chem",
+    "groups": {
+     "new": "yes, a new stuff",
+     "not": "no, only a new look"
+    },
+    "items": [
+     {
+      "t": "A cut apple turns brown in the air.",
+      "g": "new",
+      "e": {
+       "not": "misses-new-stuff"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Baking soda fizzes in vinegar.",
+      "g": "new",
+      "e": {
+       "not": "misses-new-stuff"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A bike chain gets orange spots in the rain.",
+      "g": "new",
+      "e": {
+       "not": "misses-new-stuff"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A candle flame gives light and warmth.",
+      "g": "new",
+      "e": {
+       "not": "misses-new-stuff"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Milk left out smells sour.",
+      "g": "new",
+      "e": {
+       "not": "misses-new-stuff"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Bread gets brown and smells of toast.",
+      "g": "new",
+      "e": {
+       "not": "misses-new-stuff"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Cake batter rises and sets in the oven.",
+      "g": "new",
+      "e": {
+       "not": "misses-new-stuff"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Leaves rot to dark humus.",
+      "g": "new",
+      "e": {
+       "not": "misses-new-stuff"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A silver spoon gets a black coat.",
+      "g": "new",
+      "e": {
+       "not": "misses-new-stuff"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A glow stick lights up after it is bent.",
+      "g": "new",
+      "e": {
+       "not": "misses-new-stuff"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Wood in a campfire turns to ash.",
+      "g": "new",
+      "e": {
+       "not": "misses-new-stuff"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A copper roof turns green over many years.",
+      "g": "new",
+      "e": {
+       "not": "misses-new-stuff"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Yeast makes bubbles in bread dough.",
+      "g": "new",
+      "e": {
+       "not": "misses-new-stuff"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Wet cement gets hard in a closed bucket.",
+      "g": "new",
+      "e": {
+       "not": "misses-new-stuff"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "An egg white turns firm and white in the pan.",
+      "g": "new",
+      "e": {
+       "not": "misses-new-stuff"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A forgotten banana gets dark, soft and sweet.",
+      "g": "new",
+      "e": {
+       "not": "misses-new-stuff"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A soda bottle fizzes when it is opened.",
+      "g": "not",
+      "e": {
+       "new": "one-sign-is-proof"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Water bubbles in a kettle.",
+      "g": "not",
+      "e": {
+       "new": "one-sign-is-proof"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Blue and yellow paint make green.",
+      "g": "not",
+      "e": {
+       "new": "mixing-is-reaction"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A cold can gets wet on the outside.",
+      "g": "not",
+      "e": {
+       "new": "state-is-new-stuff"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A drop of ink colors a glass of water.",
+      "g": "not",
+      "e": {
+       "new": "mixing-is-reaction"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Butter runs in a warm room.",
+      "g": "not",
+      "e": {
+       "new": "state-is-new-stuff"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Sugar vanishes in cold tea.",
+      "g": "not",
+      "e": {
+       "new": "mixing-is-reaction"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A wet T-shirt looks darker.",
+      "g": "not",
+      "e": {
+       "new": "one-sign-is-proof"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Glass breaks with a loud crash.",
+      "g": "not",
+      "e": {
+       "new": "one-sign-is-proof"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The wires in a toaster glow red and get hot.",
+      "g": "not",
+      "e": {
+       "new": "one-sign-is-proof"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Perfume from an open bottle fills the room.",
+      "g": "not",
+      "e": {
+       "new": "one-sign-is-proof"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A pond gets a hard lid of ice.",
+      "g": "not",
+      "e": {
+       "new": "state-is-new-stuff"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Hands get warm when you rub them.",
+      "g": "not",
+      "e": {
+       "new": "one-sign-is-proof"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A puddle dries and leaves white salt.",
+      "g": "not",
+      "e": {
+       "new": "mixing-is-reaction"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Metal shavings jump to a magnet.",
+      "g": "not",
+      "e": {
+       "new": "one-sign-is-proof"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "A chocolate bar gets a pale film in the cupboard.",
+      "g": "not",
+      "e": {
+       "new": "one-sign-is-proof"
+      },
+      "w": "r32"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "weigh-the-clues",
+   "can": "weigh",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "clue",
+    "items": [
+     {
+      "id": "cold",
+      "show": "Baking soda is stirred into vinegar. It foams, and the cup feels cooler.",
+      "a": "A gas forms that was not there before",
+      "no": {
+       "The cup feels cooler": "one-sign-is-proof",
+       "The powder can no longer be seen": "mixing-is-reaction"
+      }
+     },
+     {
+      "id": "soda",
+      "show": "Lin says: my soda bubbles, so a new stuff is being made.",
+      "a": "The gas was in the bottle already",
+      "no": {
+       "Yes, bubbles are always a proof": "one-sign-is-proof",
+       "No, soda has no gas at all": "misses-new-stuff"
+      }
+     },
+     {
+      "id": "paint",
+      "show": "Red and white paint become pink. An iron gate becomes orange with rust.",
+      "a": "Only on the gate",
+      "no": {
+       "Only in the paint": "mixing-is-reaction",
+       "In both, as both changed color": "one-sign-is-proof"
+      }
+     },
+     {
+      "id": "salts",
+      "show": "Some salts make water ice cold while they dissolve. When the water dries up, the same salt is there again.",
+      "a": "No, the salt comes back",
+      "no": {
+       "Yes, for it got cold": "one-sign-is-proof",
+       "Yes, all dissolving is": "mixing-is-reaction"
+      }
+     },
+     {
+      "id": "nofizz",
+      "show": "An iron nail lies in the garden for a year. It never fizzed, glowed or smelled. Now it is brown and crumbly.",
+      "a": "Yes, a slow and quiet one",
+      "no": {
+       "No, since nothing fizzed": "misses-new-stuff",
+       "No, iron only gets dirty": "misses-new-stuff"
+      }
+     },
+     {
+      "id": "lemon",
+      "show": "Two apple halves. One was wiped with lemon juice. After an hour the plain one is brown and the other is pale.",
+      "a": "It slowed the change down",
+      "no": {
+       "It painted the apple white": "mixing-is-reaction",
+       "It took the apple out of the air for good": "one-sign-is-proof"
+      }
+     },
+     {
+      "id": "solid",
+      "show": "Two clear liquids are poured together by a teacher. White flakes show up at once and sink.",
+      "a": "A solid came out of two clear liquids",
+      "no": {
+       "White is always a new stuff": "one-sign-is-proof",
+       "Flakes always sink in the end": "one-sign-is-proof"
+      }
+     },
+     {
+      "id": "ice",
+      "show": "An ice pop melts. It is runny, warmer and looks quite different.",
+      "a": "No, freeze it and it is solid again",
+      "no": {
+       "Yes, because three things changed": "one-sign-is-proof",
+       "Yes, because melting makes juice out of ice": "state-is-new-stuff"
+      }
+     },
+     {
+      "id": "toast",
+      "show": "A slice of bread is dried for a day on a rack. Another slice is toasted. Both are hard.",
+      "a": "The toasted one",
+      "no": {
+       "The dried one": "mixing-is-reaction",
+       "Neither one": "misses-new-stuff"
+      }
+     },
+     {
+      "id": "ask",
+      "show": "You see a change and are not sure what kind it is.",
+      "a": "Is there a stuff that was not there before?",
+      "no": {
+       "Did it happen fast, and was it loud or bright?": "one-sign-is-proof",
+       "Did somebody stir it, or did it stand still all day?": "mixing-is-reaction"
+      }
+     },
+     {
+      "id": "bath",
+      "show": "A bath tablet fizzes in water. When all is dry, a white crust is left, but it does not fizz any more in water.",
+      "a": "The crust is another stuff",
+      "no": {
+       "The tablet was only dissolved": "mixing-is-reaction",
+       "The water has lost its fizz": "one-sign-is-proof"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "fizz-or-no-fizz",
+   "can": "try",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l1": "vinegar",
+      "l2": "water",
+      "s": "baking soda",
+      "r": "in vinegar it foams at once and the cup may feel cooler; in water it only gets cloudy and dissolves",
+      "q": "what is in the bubbles?",
+      "a": "carbon dioxide, a gas that was not there before"
+     },
+     {
+      "l1": "vinegar",
+      "l2": "vinegar",
+      "s": "baking soda in the first cup and salt in the second",
+      "r": "only the baking soda foams; the salt sinks and dissolves",
+      "q": "what does the second cup tell us?",
+      "a": "vinegar does not foam with everything; it takes both partners"
+     },
+     {
+      "l1": "lemon juice",
+      "l2": "cold milk",
+      "s": "baking soda",
+      "r": "the lemon juice foams at once; the milk hardly changes",
+      "q": "what do lemon juice and vinegar have in common?",
+      "a": "both are sour: acids foam with baking soda"
+     }
+    ]
+   },
+   "materials": "two wide, open plastic cups on a tray | two tablespoons of {l1} | two tablespoons of {l2} | one level teaspoon of powder for each cup: {s} | paper with two columns: before, after",
+   "setup": "you pour: {l1} in cup one, {l2} in cup two | the cups stay open the whole time, never a lid | faces stay back from the cups",
+   "ask": "ask before: write down what is there now: look, smell from a distance, how warm the cup feels | add {s} | usual result: {r} | ask: which signs did you see? | ask: is there a stuff now that was not there before? how do you know? | ask: {q} | answer: {a} | ask: which of the signs could also come without a new stuff?",
+   "watch": [
+    {
+     "see": "says: it bubbles, so it is chemical",
+     "means": "on the way: one sign is a hint",
+     "next": "ask: and a soda when you open it?"
+    },
+    {
+     "see": "talks about the gas as something new",
+     "means": "has the main idea",
+     "next": "ask: how could one show that the gas is not plain air? (a grown-up could show a video)"
+    },
+    {
+     "see": "wants to put a lid on",
+     "means": "it would be fun",
+     "next": "say no at once: the gas would burst the lid off"
+    }
+   ],
+   "safety": "only these kitchen things; nothing from the cleaning cupboard, never bleach or any other cleaner: with vinegar or lemon juice it can make poison gas | never close the cup or use a bottle or bag: the gas can burst it | you pour the vinegar; it stings: keep it away from eyes and sore skin | in an eye: rinse at once with lukewarm running water for at least 20 minutes and call Poison Help 1-800-222-1222; the same for lemon juice | nobody drinks or tastes; pour it all away with water after | milk allergy in the home: take a different version | wipe up spills"
+  },
+  {
+   "id": "brown-apple",
+   "can": "slow",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "wiped all over with lemon juice",
+      "r": "the plain one gets brown; the one with lemon stays pale for much longer",
+      "k": "sour juice slows the change down"
+     },
+     {
+      "b": "pressed flat under plastic wrap, with no air under it",
+      "r": "the wrapped one stays paler, except where air got in",
+      "k": "the change needs air"
+     },
+     {
+      "b": "put on a plate in the refrigerator",
+      "r": "both get brown; the cold one is usually slower",
+      "k": "cold slows this change down"
+     }
+    ]
+   },
+   "materials": "an apple, cut by you into slices just before you start | two plates | what the second slice needs: {b}",
+   "setup": "slice one lies open on a plate | slice two is {b} | write the time on paper",
+   "ask": "ask before: which one will be brown first? | look after ten minutes, thirty minutes and one hour, and color a small picture each time | usual result: {r} | ask: did somebody paint it? where does the brown come from? | answer: apple and air make a new brown stuff | ask: what did our test show? | {k} | ask: is the brown slice bad to eat? (no, freshly browned apple is fine, it only looks different)",
+   "watch": [
+    {
+     "see": "says it is dirty or rotten",
+     "means": "brown makes one think of rot",
+     "next": "say: rot needs germs and days; this takes minutes. what was new here? the air"
+    },
+    {
+     "see": "no slice gets brown",
+     "means": "some kinds of apple hardly brown",
+     "next": "take another kind, or wait longer; that is a result too"
+    },
+    {
+     "see": "names air as a partner",
+     "means": "has seen that a change can need something invisible",
+     "next": "ask: what else needs air to change? (iron, a flame)"
+    }
+   ],
+   "safety": "you cut the apple; the knife stays with you | check food allergies: apple can bother some people | lemon juice stings in eyes and on sore skin: rinse with a lot of water | eat test slices only if hands and plates were clean, and not for a child under 4 as raw pieces: choking | plastic wrap never over a face; throw it away after"
+  },
+  {
+   "id": "clue-files",
+   "can": "judge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "file": "The liquid in the glass bubbled when I opened the bottle. It stayed clear and tasted as always, says the owner.",
+      "v": "no new stuff: the gas was in the drink before",
+      "more": "what would have changed your mind?"
+     },
+     {
+      "file": "The white cup of cream turned light brown the moment I poured coffee in.",
+      "v": "no new stuff: two things were mixed",
+      "more": "how is this brown different from the brown of toast?"
+     },
+     {
+      "file": "In May the railing was gray and smooth. In October it was orange, rough and shed a powder.",
+      "v": "a new stuff: rust",
+      "more": "why did nobody see it happen?"
+     },
+     {
+      "file": "The dough was cold and flat at noon. At two it was twice as big, full of holes, and smelled a little like beer.",
+      "v": "new stuffs: yeast has made a gas and a new smell",
+      "more": "which two clues belong together here?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "you are the lab chief and read the file aloud: {file}",
+   "ask": "your child underlines or lists the clues and says for each: strong, weak or false | then the verdict: new stuff or not? | likely verdict: {v} | ask: {more} | then your child writes a tricky file for you, with one false clue in it",
+   "watch": [
+    {
+     "see": "gives a verdict after one clue",
+     "means": "may think a sign is a proof",
+     "next": "ask: can you think of the same clue without a new stuff?"
+    },
+    {
+     "see": "asks for more facts",
+     "means": "just what a scientist does",
+     "next": "ask: which test would you order?"
+    }
+   ],
+   "safety": "paper only: nothing is mixed, tasted or heated for this card"
+  }
+ ],
+ "left_out": {
+  "steel wool and rust": "the hands-on card stands in chemical-weathering",
+  "glow stick": "the liquid can leak from a cracked one; only named",
+  "matches, candles, fireworks": "no flame; only in words"
+ },
+ "sources": [
+  "https://edu.rsc.org/resources/introducing-chemical-reactions-beyond-appearances/4017789.article",
+  "https://teachchemistry.org/classroom-resources/kitchen-reaction (opened by the checker: baking soda and vinegar get colder)"
+ ]
+}

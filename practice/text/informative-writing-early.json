@@ -1,0 +1,157 @@
+{
+ "title": "Writing to tell what is so",
+ "intro": "Your child is learning that informative writing tells a reader what is so about a topic. Saying it, typing, recording, signing or drawing all count.",
+ "errors": {
+  "feeling-taken-for-fact": {
+   "means": "Your child may agree with the liking or the wish, so that it sounds true.",
+   "next": "Ask, \"How could somebody check that?\""
+  },
+  "once-taken-for-always": {
+   "means": "It is true, but it tells about one day.",
+   "next": "Ask, \"Does it tell about owls, or about that night?\""
+  },
+  "overlooks-a-fact": {
+   "means": "Your child may be looking at the surprise in it, not at what it says.",
+   "next": "Ask, \"Is it about all of them, and can it be looked up?\""
+  },
+  "follows-one-word": {
+   "means": "Names such as house mouse or tree frog hint at a home.",
+   "next": "Ask, \"What does the whole sentence tell you?\""
+  },
+  "wrong-box": {
+   "means": "Your child may have read only half.",
+   "next": "Say the heading as a question, such as \"What does it eat?\" Is that answered?"
+  },
+  "wants-another-cure": {
+   "means": "Your child may know the advice, but not yet where it helps.",
+   "next": "Point to the first sentence, then to each other one, and ask, \"What is it about?\""
+  },
+  "mixes-feeling-and-story": {
+   "means": "Both a feeling and a story tell about a person and not about the topic.",
+   "next": "Ask, \"Did something happen there on one day, or does somebody like or wish something?\""
+  }
+ },
+ "tasks": {
+  "teach-tell-or-feel": {
+   "title": "Fact, feeling or story?",
+   "about": "This checks whether your child can tell a fact about the topic from a feeling and from something that happened once."
+  },
+  "which-box": {
+   "title": "Which box?",
+   "about": "This checks whether your child can put a fact under the heading where a reader would look for it."
+  },
+  "what-does-it-need-most": {
+   "title": "What does it need most?",
+   "about": "This checks whether your child can find what a short text needs most."
+  },
+  "strips-that-find-their-box": {
+   "title": "Strips that find their heap",
+   "materials": "Paper strips, three sheets and a pencil.",
+   "setup": "Your child chooses {about}.",
+   "say": "Say, \"Tell me something that I may not know.\" Your child says facts, one for each strip, and your child or you write them down. With six strips or more, ask, \"Which ones belong together?\" Your child makes heaps and names each one. If your child is stuck, ask, \"{q}\" Then comes a first sentence that says what it is about, the heaps in turn, and a last sentence. Read it aloud and ask, \"Did I ever have to jump back?\" For a strip that you wonder about, ask, \"How do you know that?\" Mark it to look up together.",
+   "watch": [
+    {
+     "see": "Makes heaps that you would not have made, and can name them.",
+     "means": "More than one way is right.",
+     "next": "Ask, \"Which heap should a reader meet first?\""
+    },
+    {
+     "see": "Has one strip that fits nowhere.",
+     "means": "It may be the start of a new heap, or may be left out.",
+     "next": "Ask, \"Do you know a second fact of that kind?\""
+    },
+    {
+     "see": "Tells about one day, such as \"Once my rabbit ran off.\"",
+     "means": "That is a story strip.",
+     "next": "Say, \"That is good for a story. What is always so with rabbits?\""
+    },
+    {
+     "see": "Writes the strips in the order they came.",
+     "means": "That is very common when one begins.",
+     "next": "Lay the strips out again and move them by hand."
+    },
+    {
+     "see": "Talks a lot and does not want to write.",
+     "means": "The facts and the heaps are the skill here.",
+     "next": "You write, or your child records or signs it."
+    }
+   ],
+   "safety": "For looking something up online, a grown-up opens the page and stays near.",
+   "values": {
+    "what do you need? what do you do? what can go wrong?": "What do you need? What do you do? What can go wrong?",
+    "what does it look like? what does it need? where is it found?": "What does it look like? What does it need? Where is it found?",
+    "what are its parts? what is it for? how do you use it?": "What are its parts? What is it for? How do you use it?",
+    "who plays? what are the rules? how does it end?": "Who plays? What are the rules? How does it end?"
+   }
+  },
+  "the-same-facts-for-somebody-else": {
+   "title": "For somebody else",
+   "materials": "A short text that your child has made, or five facts about a thing at home.",
+   "setup": "Read the text together. The two readers are {one}, and {two}.",
+   "say": "Ask, \"What does the first reader have to be told? What does the second one know already?\" Your child says or writes the first three sentences for each. For you: {hint}. Read both. Ask, \"Did a fact become untrue on the way? Which word did you have to explain?\"",
+   "watch": [
+    {
+     "see": "Explains a word, such as \"A hub is the middle of the wheel.\"",
+     "means": "Your child is thinking of the reader.",
+     "next": "Ask, \"Which other word might be new?\""
+    },
+    {
+     "see": "Makes both sound the same.",
+     "means": "Your child knows it so well that nothing seems hard.",
+     "next": "Play the first reader and ask, \"What is that?\""
+    },
+    {
+     "see": "Makes one of them silly.",
+     "means": "Readers who know less are not silly.",
+     "next": "Say, \"This reader is clever and has just never seen one.\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "teach": "Somebody writes an informative text. It tells what is so. What is this sentence? Tap one. Then tap the check mark.",
+  "teach.f": "It tells what is so about the topic, and a reader can check it. It belongs in an informative text.",
+  "teach.l": "It tells what somebody likes, wishes or finds, not what is so. It belongs in an opinion or a letter.",
+  "teach.s": "It tells about one day or one moment. It belongs in a story.",
+  "box": "A page about animals has three boxes. Into which one does this fact go? Tap one. Then tap the check mark.",
+  "box.b": "It tells about the body: its parts, its shape or its color.",
+  "box.e": "It tells what the animal feeds on.",
+  "box.h": "It tells the place where the animal lives, sleeps or nests.",
+  "need.kite": "What does this text need most? Tap one. Then tap the check mark.",
+  "need.kite.why": "A reader has to guess that it is about kites.",
+  "need.lever": "What does this text need most? Tap one. Then tap the check mark.",
+  "need.lever.why": "Nobody is told what it is about: levers.",
+  "need.yeast": "What does this text need most? Tap one. Then tap the check mark.",
+  "need.yeast.why": "It always says \"it\". The word yeast is missing.",
+  "need.tide": "What does this text need most? Tap one. Then tap the check mark.",
+  "need.tide.why": "The reader is not told that it is about the tide.",
+  "need.owl": "What does this text need most? Tap one. Then tap the check mark.",
+  "need.owl.why": "Hunting and mice belong together. Soft feathers and quiet wings do, too. Here they take turns.",
+  "need.bike": "What does this text need most? Tap one. Then tap the check mark.",
+  "need.bike.why": "The parts belong together, and the care belongs together.",
+  "need.bean": "What does this text need most? Tap one. Then tap the check mark.",
+  "need.bean.why": "How a bean looks and how to grow it are mixed.",
+  "need.train": "What does this text need most? Tap one. Then tap the check mark.",
+  "need.train.why": "The rails belong together, and the people who work there belong together.",
+  "need.shark": "What does this text need most? Tap one. Then tap the check mark.",
+  "need.shark.why": "Scariest tells how somebody feels about sharks.",
+  "need.drum": "What does this text need most? Tap one. Then tap the check mark.",
+  "need.drum.why": "The wish is about the writer, not about drums.",
+  "need.tomato": "What does this text need most? Tap one. Then tap the check mark.",
+  "need.tomato.why": "Awful is what the writer finds. Others love tomatoes.",
+  "need.snow": "What does this text need most? Tap one. Then tap the check mark.",
+  "need.snow.why": "Nicer tells about the writer.",
+  "need.magnet": "What does this text need most? Tap one. Then tap the check mark.",
+  "need.magnet.why": "The reader is never told that it is about magnets.",
+  "need.umbrella": "What does this text need most? Tap one. Then tap the check mark.",
+  "need.umbrella.why": "The word umbrella is missing, so the reader has to guess.",
+  "need.rabbit": "What does this text need most? Tap one. Then tap the check mark.",
+  "need.rabbit.why": "Ears and tail belong together, and grass and hay belong together.",
+  "need.sail": "What does this text need most? Tap one. Then tap the check mark.",
+  "need.sail.why": "The parts of the boat belong together, and the rules on board belong together.",
+  "need.moss": "What does this text need most? Tap one. Then tap the check mark.",
+  "need.moss.why": "Nicer tells what the writer likes.",
+  "need.citybus": "What does this text need most? Tap one. Then tap the check mark.",
+  "need.citybus.why": "The best is what the writer finds. Others like the front."
+ }
+}

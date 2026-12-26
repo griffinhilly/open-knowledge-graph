@@ -1,0 +1,848 @@
+{
+ "topic": "energy-transfer",
+ "understand": {
+  "what": "energy goes from one thing to another: the giver has less after it, the taker more",
+  "ways": "it goes by a push or a hit, by light, by sound, and by warmth where things touch",
+  "no_touch": "touching is not needed: sunlight crosses empty space; sound needs air, water or something solid on its way",
+  "where_from": "energy never comes from nowhere: ask where it was before",
+  "where_to": "it is never used up: a ball that stops has given its energy away, as a little warmth and sound",
+  "blanket": "a blanket gives no energy; it slows the warmth that leaves your body",
+  "cold": "cold is not a thing that moves: when ice cools a drink, warmth goes from the drink to the ice"
+ },
+ "can": {
+  "way": {
+   "claim": "recognize",
+   "does": "names the main way in which energy goes across"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "says where energy came from and where it went"
+  },
+  "chain": {
+   "claim": "explain",
+   "does": "predicts and explains how energy runs through a row"
+  },
+  "trace": {
+   "claim": "explain",
+   "does": "measures bounces and says where the energy went"
+  },
+  "trace-back": {
+   "claim": "transfer",
+   "does": "follows energy back step by step"
+  }
+ },
+ "errors": {
+  "other-guess": {
+   "looks": "picks an answer that does not fit the story",
+   "suggests": "may be a guess, or a word that is new",
+   "next": "ask: which words in the story helped you?"
+  },
+  "from-nowhere": {
+   "looks": "says the energy just appears",
+   "suggests": "the giver is not in sight",
+   "next": "ask: what was moving, warm or shining before?"
+  },
+  "gone-for-good": {
+   "looks": "says the energy is used up or gone",
+   "suggests": "the motion has stopped",
+   "next": "rub your hands: where does the motion go?"
+  },
+  "must-touch": {
+   "looks": "thinks things must touch",
+   "suggests": "pushes are the best known way",
+   "next": "ask: how does the warmth of the Sun get here?"
+  },
+  "turned-round": {
+   "looks": "turns giver and taker round",
+   "suggests": "looks at the thing that is talked about first",
+   "next": "ask: who has less of it afterwards?"
+  },
+  "cold-moves": {
+   "looks": "says cold moves",
+   "suggests": "we say: shut the door, the cold comes in",
+   "next": "ask: what does the warm thing lose?"
+  },
+  "blanket-heats": {
+   "looks": "takes a blanket or a coat for a source of warmth",
+   "suggests": "it feels warm",
+   "next": "put a thermometer under an empty blanket"
+  },
+  "mixes-ways": {
+   "looks": "names another way than the main one",
+   "suggests": "often several ways work at once",
+   "next": "ask: did they touch? did you see light? did something shake?"
+  }
+ },
+ "lines": {
+  "way": "how does most of the energy get across here?",
+  "way.p": "something that moves pushes or hits another thing",
+  "way.l": "rays carry it, and nothing has to touch",
+  "way.s": "something shakes, and the shaking runs on through the air or a wall",
+  "way.w": "a warm thing touches a cooler one, and warmth goes over",
+  "way.r1": "the warm air goes up; what reaches your face from the side comes by rays",
+  "fol.ball": "why is it slow?",
+  "fol.ball.why": "what the second ball has got, the first one has lost",
+  "fol.stop": "where is its energy now?",
+  "fol.stop.why": "rubbing turned the motion into a little warmth, too little to feel",
+  "fol.bounce": "why?",
+  "fol.bounce.why": "you even hear part of it: the thud",
+  "fol.blanket": "where did the warmth come from?",
+  "fol.blanket.why": "you are the heater; the blanket slows the warmth on its way out",
+  "fol.ice": "what moves?",
+  "fol.ice.why": "the juice loses energy, the ice gets it and melts",
+  "fol.sun": "how can the Sun warm your skin?",
+  "fol.sun.why": "light needs nothing to travel in",
+  "fol.moon": "what does a second astronaut hear through the space between them?",
+  "fol.moon.why": "sound needs something to run through, and there is no air",
+  "fol.swing": "where did the energy come from first?",
+  "fol.swing.why": "food, muscles, push, swing: energy can be followed back",
+  "fol.row": "what went through the row?",
+  "fol.row.why": "each coin pushed the next; the middle ones hardly moved",
+  "fol.door": "how would a scientist put it?",
+  "fol.door.why": "warm air goes out and cooler air comes in; the room loses energy",
+  "fol.hands": "where does the warmth come from?",
+  "fol.hands.why": "motion turns into warmth where things rub",
+  "fol.lamp": "what does it give away?",
+  "fol.lamp.why": "it gets electrical energy and passes it on in two ways",
+  "fol.giver": "who gave energy, who got it?",
+  "fol.giver.why": "the one that is cooler afterwards has given",
+  "fol.perpetual": "what do you think?",
+  "fol.perpetual.why": "rubbing takes some of its energy at each round; look for a hidden battery",
+  "fol.same": "which one gives the sand more energy?",
+  "fol.same.why": "at the same speed the heavier one carries more energy",
+  "fol.stone": "How did energy get to the warm stone?",
+  "fol.stone.why": "Rays from the Sun carry energy through empty space.",
+  "fol.strip": "Why does it tremble?",
+  "fol.strip.why": "The speaker shakes the air, and the air shakes the strip.",
+  "fol.jacket": "What does it show in the morning?",
+  "fol.jacket.why": "A jacket gives no warmth. It only slows the warmth of a body.",
+  "fol.brake": "Where did the energy of motion go?",
+  "fol.brake.why": "Rubbing turns motion into warmth.",
+  "fol.pins": "Why is it slower now?",
+  "fol.pins.why": "The one that gives has less afterwards.",
+  "fol.snow": "Who gave energy, and who got it?",
+  "fol.snow.why": "Warmth goes from the warm hands into the snow.",
+  "fol.toy": "What will make it roll again?",
+  "fol.toy.why": "New energy must come from somewhere, here from a hand.",
+  "fol.wind": "Where does the energy of the light come from?",
+  "fol.wind.why": "Wind, wheel, wire, lamp: the energy can be followed back.",
+  "fol.table": "How did the energy go?",
+  "fol.table.why": "Warmth goes from the warmer thing into the cooler one."
+ },
+ "tasks": [
+  {
+   "id": "how-does-it-get-there",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "way",
+    "groups": {
+     "p": "by a push or a hit",
+     "l": "by light and other rays",
+     "s": "by sound",
+     "w": "by warmth where they touch"
+    },
+    "items": [
+     {
+      "t": "A bat sends a baseball flying",
+      "g": "p",
+      "e": {
+       "l": "mixes-ways",
+       "s": "mixes-ways",
+       "w": "mixes-ways"
+      }
+     },
+     {
+      "t": "One bowling pin knocks over the next",
+      "g": "p",
+      "e": {
+       "l": "mixes-ways",
+       "s": "mixes-ways",
+       "w": "mixes-ways"
+      }
+     },
+     {
+      "t": "You start a friend on a swing",
+      "g": "p",
+      "e": {
+       "l": "mixes-ways",
+       "s": "mixes-ways",
+       "w": "mixes-ways"
+      }
+     },
+     {
+      "t": "Wind turns a pinwheel",
+      "g": "p",
+      "e": {
+       "l": "mixes-ways",
+       "s": "mixes-ways",
+       "w": "mixes-ways"
+      }
+     },
+     {
+      "t": "A foot kicks a soccer ball",
+      "g": "p",
+      "e": {
+       "l": "mixes-ways",
+       "s": "mixes-ways",
+       "w": "mixes-ways"
+      }
+     },
+     {
+      "t": "A rolling shopping cart bumps an empty one",
+      "g": "p",
+      "e": {
+       "l": "mixes-ways",
+       "s": "mixes-ways",
+       "w": "mixes-ways"
+      }
+     },
+     {
+      "t": "Falling water turns a water wheel",
+      "g": "p",
+      "e": {
+       "l": "mixes-ways",
+       "s": "mixes-ways",
+       "w": "mixes-ways"
+      }
+     },
+     {
+      "t": "A hammer drives in a tent peg",
+      "g": "p",
+      "e": {
+       "l": "mixes-ways",
+       "s": "mixes-ways",
+       "w": "mixes-ways"
+      }
+     },
+     {
+      "t": "The Sun warms a stone wall",
+      "g": "l",
+      "e": {
+       "p": "must-touch",
+       "s": "mixes-ways",
+       "w": "must-touch"
+      }
+     },
+     {
+      "t": "A garden lamp charges in the sunshine",
+      "g": "l",
+      "e": {
+       "p": "must-touch",
+       "s": "mixes-ways",
+       "w": "must-touch"
+      }
+     },
+     {
+      "t": "A campfire warms your face from ten feet away",
+      "g": "l",
+      "e": {
+       "p": "must-touch",
+       "s": "mixes-ways",
+       "w": "must-touch"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A plant grows with what it gets from the Sun",
+      "g": "l",
+      "e": {
+       "p": "must-touch",
+       "s": "mixes-ways",
+       "w": "must-touch"
+      }
+     },
+     {
+      "t": "A flashlight makes a sticker glow in the dark later on",
+      "g": "l",
+      "e": {
+       "p": "must-touch",
+       "s": "mixes-ways",
+       "w": "must-touch"
+      }
+     },
+     {
+      "t": "Black paper gets warm on a sunny windowsill",
+      "g": "l",
+      "e": {
+       "p": "must-touch",
+       "s": "mixes-ways",
+       "w": "must-touch"
+      }
+     },
+     {
+      "t": "The Sun melts snow on a roof while the air is freezing",
+      "g": "l",
+      "e": {
+       "p": "must-touch",
+       "s": "mixes-ways",
+       "w": "must-touch"
+      }
+     },
+     {
+      "t": "A solar panel on a roof runs a fan",
+      "g": "l",
+      "e": {
+       "p": "must-touch",
+       "s": "mixes-ways",
+       "w": "must-touch"
+      }
+     },
+     {
+      "t": "A drum makes rice jump on a skin that it does not touch",
+      "g": "s",
+      "e": {
+       "p": "mixes-ways",
+       "l": "mixes-ways",
+       "w": "mixes-ways"
+      }
+     },
+     {
+      "t": "A passing plane makes the window pane buzz",
+      "g": "s",
+      "e": {
+       "p": "mixes-ways",
+       "l": "mixes-ways",
+       "w": "mixes-ways"
+      }
+     },
+     {
+      "t": "Your eardrum shakes when somebody whistles",
+      "g": "s",
+      "e": {
+       "p": "mixes-ways",
+       "l": "mixes-ways",
+       "w": "mixes-ways"
+      }
+     },
+     {
+      "t": "Thunder makes the cups rattle",
+      "g": "s",
+      "e": {
+       "p": "mixes-ways",
+       "l": "mixes-ways",
+       "w": "mixes-ways"
+      }
+     },
+     {
+      "t": "A loud speaker makes a paper strip tremble",
+      "g": "s",
+      "e": {
+       "p": "mixes-ways",
+       "l": "mixes-ways",
+       "w": "mixes-ways"
+      }
+     },
+     {
+      "t": "Knocks on a pipe reach a friend in the next room",
+      "g": "s",
+      "e": {
+       "p": "mixes-ways",
+       "l": "mixes-ways",
+       "w": "mixes-ways"
+      }
+     },
+     {
+      "t": "A singing whale is heard by another miles away",
+      "g": "s",
+      "e": {
+       "p": "mixes-ways",
+       "l": "mixes-ways",
+       "w": "mixes-ways"
+      }
+     },
+     {
+      "t": "A humming choir makes a guitar string tremble",
+      "g": "s",
+      "e": {
+       "p": "mixes-ways",
+       "l": "mixes-ways",
+       "w": "mixes-ways"
+      }
+     },
+     {
+      "t": "A cup of cocoa warms the hands around it",
+      "g": "w",
+      "e": {
+       "p": "mixes-ways",
+       "l": "mixes-ways",
+       "s": "mixes-ways"
+      }
+     },
+     {
+      "t": "A cool spoon gets warm in warm water",
+      "g": "w",
+      "e": {
+       "p": "mixes-ways",
+       "l": "mixes-ways",
+       "s": "mixes-ways"
+      }
+     },
+     {
+      "t": "A chair seat is warm after you get up",
+      "g": "w",
+      "e": {
+       "p": "mixes-ways",
+       "l": "mixes-ways",
+       "s": "mixes-ways"
+      }
+     },
+     {
+      "t": "An ice cube melts on a warm plate",
+      "g": "w",
+      "e": {
+       "p": "mixes-ways",
+       "l": "mixes-ways",
+       "s": "mixes-ways"
+      }
+     },
+     {
+      "t": "Bare feet cool down on a tile floor",
+      "g": "w",
+      "e": {
+       "p": "mixes-ways",
+       "l": "mixes-ways",
+       "s": "mixes-ways"
+      }
+     },
+     {
+      "t": "A cold pack takes warmth from a bumped knee",
+      "g": "w",
+      "e": {
+       "p": "mixes-ways",
+       "l": "mixes-ways",
+       "s": "mixes-ways"
+      }
+     },
+     {
+      "t": "A warm stone makes the towel around it warm",
+      "g": "w",
+      "e": {
+       "p": "mixes-ways",
+       "l": "mixes-ways",
+       "s": "mixes-ways"
+      }
+     },
+     {
+      "t": "A cat lies on your lap, and your legs get warm",
+      "g": "w",
+      "e": {
+       "p": "mixes-ways",
+       "l": "mixes-ways",
+       "s": "mixes-ways"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "follow-the-energy",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "fol",
+    "items": [
+     {
+      "id": "ball",
+      "show": "A rolling ball hits one that lies still. The second one rolls off. The first one is now slow.",
+      "a": "It gave energy to the other ball.",
+      "no": {
+       "Its energy is used up and gone.": "gone-for-good",
+       "The other ball was heavier than it.": "other-guess"
+      }
+     },
+     {
+      "id": "stop",
+      "show": "A toy car rolls over the rug and stops. It hit nothing.",
+      "a": "It has warmed car and rug a bit.",
+      "no": {
+       "Nowhere: energy ends when things stop.": "gone-for-good",
+       "Still in the car, waiting to go on again.": "other-guess",
+       "In the wheels alone.": "other-guess"
+      }
+     },
+     {
+      "id": "bounce",
+      "show": "A dropped ball never bounces back quite as high.",
+      "a": "Some energy left as warmth and sound.",
+      "no": {
+       "The ball gets tired from all the bouncing.": "gone-for-good",
+       "The floor pulls at the ball a little longer.": "other-guess",
+       "The air holds it up.": "other-guess"
+      }
+     },
+     {
+      "id": "blanket",
+      "show": "A bed is cool when you slip in. Ten minutes later it is cozy.",
+      "a": "From your own body",
+      "no": {
+       "From the thick blanket": "blanket-heats",
+       "From nowhere special": "from-nowhere"
+      }
+     },
+     {
+      "id": "ice",
+      "show": "Ice cubes cool a glass of juice.",
+      "a": "Warmth goes from the juice to the ice.",
+      "no": {
+       "Cold goes from the ice into the juice.": "cold-moves",
+       "Nothing moves, the ice is just cold.": "other-guess"
+      }
+     },
+     {
+      "id": "sun",
+      "show": "Between Sun and Earth there is nearly empty space.",
+      "a": "Its rays cross empty space.",
+      "no": {
+       "It cannot; only the air is warm.": "must-touch",
+       "Hot air blows over from the Sun.": "must-touch",
+       "The Moon sends it.": "other-guess"
+      }
+     },
+     {
+      "id": "moon",
+      "show": "An astronaut on the airless Moon claps two stones together.",
+      "a": "Nothing",
+      "no": {
+       "A loud crack, as on Earth": "other-guess",
+       "A soft crack, much later": "other-guess"
+      }
+     },
+     {
+      "id": "swing",
+      "show": "Tom swings high after five pushes from Ana. Ana is out of breath.",
+      "a": "From the food that Ana ate",
+      "no": {
+       "From the chains of the swing": "from-nowhere",
+       "From the seat of the swing": "from-nowhere",
+       "From the wind": "other-guess"
+      }
+     },
+     {
+      "id": "row",
+      "show": "Five coins lie in a row and touch. A sixth is flicked against one end. The coin at the far end slides off.",
+      "a": "Energy",
+      "no": {
+       "The sixth coin itself": "other-guess",
+       "Nothing at all": "from-nowhere"
+      }
+     },
+     {
+      "id": "door",
+      "show": "It is winter. Dad says: shut the door, you let the cold in.",
+      "a": "You let warmth out.",
+      "no": {
+       "You let cold stuff in.": "cold-moves",
+       "You make new cold here.": "cold-moves"
+      }
+     },
+     {
+      "id": "hands",
+      "show": "You rub your hands fast. They get warm.",
+      "a": "From the motion of your hands",
+      "no": {
+       "From the cold air around them": "other-guess",
+       "From nowhere, it just comes": "from-nowhere"
+      }
+     },
+     {
+      "id": "lamp",
+      "show": "A lamp is on. It shines, and it is warm.",
+      "a": "Light and warmth",
+      "no": {
+       "Only light": "other-guess",
+       "Nothing, it uses energy up": "gone-for-good"
+      }
+     },
+     {
+      "id": "giver",
+      "show": "A warm egg lies in cool water. After a while the egg is cooler and the water is warmer.",
+      "a": "The egg gave, the water got.",
+      "no": {
+       "The water gave, the egg got it.": "turned-round",
+       "Both of them got some energy.": "from-nowhere"
+      }
+     },
+     {
+      "id": "perpetual",
+      "show": "A man sells a toy that rolls round and round for ever, with no battery and no push.",
+      "a": "It must stop, or energy is fed in.",
+      "no": {
+       "It works, if the toy is built very well.": "from-nowhere",
+       "It works, since energy is never lost.": "other-guess"
+      }
+     },
+     {
+      "id": "same",
+      "show": "A slow truck and a slow bicycle, both at walking speed, roll against a pile of sand.",
+      "a": "The truck",
+      "no": {
+       "The bicycle": "other-guess",
+       "Both the same": "other-guess"
+      }
+     },
+     {
+      "id": "stone",
+      "show": "A stone in the sun is warm. A stone in the shade is cool.",
+      "a": "Sunlight carried it, and nothing had to touch.",
+      "no": {
+       "The stone made it by itself.": "from-nowhere",
+       "The Sun must have touched it.": "must-touch"
+      }
+     },
+     {
+      "id": "strip",
+      "show": "Low music plays. A thin paper strip in front of the speaker trembles.",
+      "a": "Sound carries energy to it through the air.",
+      "no": {
+       "The speaker touches the strip.": "must-touch",
+       "The strip has begun by itself.": "from-nowhere"
+      }
+     },
+     {
+      "id": "jacket",
+      "show": "A thermometer lies in an empty jacket all night.",
+      "a": "The same number as in the rest of the room",
+      "no": {
+       "A higher number, as jackets heat": "blanket-heats",
+       "A lower number than the room": "other-guess"
+      }
+     },
+     {
+      "id": "brake",
+      "show": "A bicycle brakes and stops. Its brakes are a little warm now.",
+      "a": "Into warming the brakes a little",
+      "no": {
+       "Nowhere, it was used up": "gone-for-good",
+       "Back into the rider": "other-guess"
+      }
+     },
+     {
+      "id": "pins",
+      "show": "A bowling ball hits the pins and rolls on more slowly.",
+      "a": "It gave some of its energy to the pins.",
+      "no": {
+       "The pins gave it some energy.": "turned-round",
+       "Some of its energy is gone.": "gone-for-good"
+      }
+     },
+     {
+      "id": "snow",
+      "show": "You form a snowball. Your hands get cold, and the snow gets wet.",
+      "a": "The hands gave it, and the snow got it.",
+      "no": {
+       "The snow gave it to the hands.": "turned-round",
+       "The snow gave cold to the hands.": "cold-moves"
+      }
+     },
+     {
+      "id": "toy",
+      "show": "A wind-up car stands still. A minute ago it was rolling.",
+      "a": "Somebody winds it up and gives it energy.",
+      "no": {
+       "It will start again by itself.": "from-nowhere",
+       "Nothing, energy cannot come back.": "gone-for-good"
+      }
+     },
+     {
+      "id": "wind",
+      "show": "Wind turns a big wheel, and a lamp in the town shines.",
+      "a": "From the moving air that turned the wheel",
+      "no": {
+       "From the lamp itself": "from-nowhere",
+       "From the wall of the house": "from-nowhere"
+      }
+     },
+     {
+      "id": "table",
+      "show": "A warm mug stands on a cool table. Later the table is warm under it.",
+      "a": "From the mug to the table, where they touch",
+      "no": {
+       "From the table to the mug": "turned-round",
+       "As light, through the air": "mixes-ways"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "coins-in-a-row",
+   "can": "chain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "twist": "I flick two coins together.",
+      "r": "two slide off at the far end"
+     },
+     {
+      "twist": "I flick one coin much harder.",
+      "r": "one slides off, farther and faster"
+     },
+     {
+      "twist": "there is a gap as wide as a finger in the middle.",
+      "r": "the coin beside the gap slides across it and hits the rest; less energy gets to the end"
+     }
+    ]
+   },
+   "materials": "7 equal coins, big ones such as quarters | a smooth table | a ruler to lay beside the row as a rail",
+   "setup": "five coins lie in a straight row and touch each other; fingers off the row",
+   "ask": "say: I flick one coin against this end. what will happen at the other end? | flick gently along the table: one coin slides off | now: {twist} what will happen? bet first | usual result: {r} | ask: did my coin run through the row? what did? | answer: energy; each coin pushed the next one | ask: where is the energy when all the coins lie still again? | answer: in a little warmth and sound",
+   "watch": [
+    {
+     "see": "says the push went through, not the coin",
+     "means": "has the idea",
+     "next": "ask: where was the energy before my finger moved?"
+    },
+    {
+     "see": "bets that the whole row slides",
+     "means": "feels likely",
+     "next": "look again, slowly: watch only the middle coin"
+    },
+    {
+     "see": "it does not work",
+     "means": "there is a gap, or the row is crooked",
+     "next": "push the row together along the ruler"
+    },
+    {
+     "see": "says the energy is gone",
+     "means": "nothing moves any more",
+     "next": "ask: did you hear it? rub a coin fast on cloth: what do you feel?"
+    }
+   ],
+   "safety": "a swallowed coin, or maybe swallowed: call a doctor at once, also when your child seems fine; trouble breathing: 911 | coins: choking risk for a child under 3 or one who mouths things; count them before and after | flick along the table, low and gently: no coin flies at a face"
+  },
+  {
+   "id": "where-did-the-bounce-go",
+   "can": "trace",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "floors": "a hard floor and a rug",
+      "r": "on the rug it bounces lower than on the hard floor"
+     },
+     {
+      "floors": "a hard floor and a folded towel",
+      "r": "on the towel it hardly bounces at all"
+     },
+     {
+      "floors": "a wooden floor and grass or a mat",
+      "r": "on grass or a mat it bounces much lower"
+     }
+    ]
+   },
+   "materials": "a soft ball as big as a fist or bigger | {floors} | a wall with marks every 10 centimeters on paper tape",
+   "setup": "you let the ball drop, with no push, from 100 centimeters; your child kneels a step away and reads the bounce",
+   "ask": "ask before: will it come back to 100? | drop it three times on each floor and write down the middle number | usual result: {r}; it never comes back to 100 | ask: some energy is missing in the bounce. where did it go? listen! | answer: into sound, and into warming ball and floor a little | ask: which floor took the most? how can you tell?",
+   "watch": [
+    {
+     "see": "says it went into the floor or into the sound",
+     "means": "follows the energy",
+     "next": "ask: what would the floor feel, if it could?"
+    },
+    {
+     "see": "says it is used up",
+     "means": "the usual word",
+     "next": "say: say it without that word: where is it?"
+    },
+    {
+     "see": "the numbers jump about",
+     "means": "a bounce is fast",
+     "next": "film it, or let the ball drop ten times"
+    },
+    {
+     "see": "pushes the ball down",
+     "means": "wants to see it higher",
+     "next": "ask: who gave it more energy now?"
+    }
+   ],
+   "safety": "drop, never throw; no ball near a stove, a glass or a lamp | clear the floor, and no climbing on chairs"
+  },
+  {
+   "id": "back-to-the-sun",
+   "can": "trace-back",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "end": "a kicked ball rolls",
+      "way": "ball, foot, muscles, breakfast, plants, Sun"
+     },
+     {
+      "end": "a lamp shines",
+      "way": "lamp, wire, power plant with a wind wheel, wind, air warmed by the Sun"
+     },
+     {
+      "end": "a cat purrs on the sofa",
+      "way": "purr, cat, cat food, animals, plants, Sun"
+     },
+     {
+      "end": "a sled slides down a hill",
+      "way": "sled, height of the hill, legs that pulled it up, food, plants, Sun"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write at the right edge of the paper: {end}",
+   "ask": "ask: where did this energy come from? and before that? | your child draws a box for each step and an arrow from giver to taker | go on until you reach the Sun, or something that you cannot follow | one good way back: {way} | ask: at which arrow does some warmth leak out? | answer: at nearly every one | ask: could we start from nothing?",
+   "watch": [
+    {
+     "see": "asks by itself: and before that?",
+     "means": "has the main idea",
+     "next": "ask for a second way back that is just as true"
+    },
+    {
+     "see": "stops at the outlet or the battery",
+     "means": "that is where we get it",
+     "next": "ask: how did it get in there?"
+    },
+    {
+     "see": "draws the arrows the wrong way",
+     "means": "starts from the thing named last",
+     "next": "ask: who has less afterwards? the arrow starts there"
+    },
+    {
+     "see": "does not know how a power plant works",
+     "means": "fair",
+     "next": "say: some burn gas or coal, some use wind, water, sunlight or uranium"
+    }
+   ],
+   "safety": "drawing only"
+  }
+ ],
+ "left_out": {
+  "forms of energy": "the names are in energy-forms-heat-light-sound",
+  "conduction": "how warmth runs along a spoon is in heat-conduction-basics"
+ },
+ "sources": [
+  "https://beyondpenguins.ehe.osu.edu/?p=2919",
+  "https://lecdem.physics.umd.edu/tools-and-resources/lecdem-blog/541-demo-highlight-newton-s-cradle-blog.html",
+  "the wrong idea that energy goes over only in a hit: cpp.edu grade 4 energy lesson (summary only)"
+ ]
+}

@@ -21,7 +21,10 @@
   // Both resolve true if they finished, false if something else took over.
   // A gap inside a spoken sequence. False when something else started speaking meanwhile, so the old sequence stops.
   const pause = async (ms) => { const me = turn; await wait(ms); return me === turn; };
-  function speak(text) { hush(); const me = turn; return new Promise((done) => { const S = window.speechSynthesis, over = () => done(me === turn); if (!S || !text) return over();
+  // On pages for learners who read alone (spec.learner "self") nothing is read aloud until the speaker button is tapped; the wait keeps the captions readable.
+  let alone = false, quiet = false;
+  async function speak(text) { if (!quiet) return say(text); hush(); return pause(Math.min(250 + String(text || '').length * 12, 1800)); }
+  function say(text) { hush(); const me = turn; return new Promise((done) => { const S = window.speechSynthesis, over = () => done(me === turn); if (!S || !text) return over();
     const u = new SpeechSynthesisUtterance(text); u.lang = 'en-US'; u.rate = .9; u.onend = u.onerror = over; S.speak(u); setTimeout(over, 1500 + text.length * 120); }); }
   async function tone(s) { hush(); const me = turn; ac = ac || new (window.AudioContext || window.webkitAudioContext)(); if (ac.state === 'suspended') await ac.resume();
     if (me !== turn) return false;
@@ -224,6 +227,15 @@
     } else { for (let i = 0; i < t.stim.seq.length; i++) { if (!live()) return; box.querySelector('.puppet').classList.toggle('look-here', i === t.answer); if (!await speak(String(t.stim.seq[i])) || !await pause(i === t.answer ? 900 : 200)) return; } }
   }
 
+  // A question does not come back until every other one the game can find has been seen (order of the options does not count).
+  const seenIn = {}, sameAs = (t) => JSON.stringify([t.stim, t.say.vars, (t.options || []).map((o) => JSON.stringify(o.value === undefined ? o : o.value)).sort()]);
+  function fresh(task) {
+    const seen = seenIn[task.id] = seenIn[task.id] || new Set(); let t, k;
+    for (let i = 0; i < 60; i++) { t = PG.gen(task.gen, task.params, nextSeed()); k = sameAs(t); if (!seen.has(k)) break; }
+    if (seen.has(k)) seen.clear();
+    seen.add(k); return t;
+  }
+
   // ---- a run of screen tasks
   function play(spec, text, shared, task) {
     const host = $('#player'), ui = shared.ui, log = []; let alive = true, shown = 0;
@@ -234,8 +246,8 @@
       host.replaceChildren(el('div', { class: 'stage' }, el('div', { class: 'big' }, '🌟'), el('button', { class: 'go', onclick: stop, 'aria-label': 'close' }, '✓')),
         el('details', { class: 'summary' }, el('summary', {}, ui.results), el('p', {}, `${v.right} / ${v.of}. ${ui['result.' + v.level]}`), e ? el('p', {}, `${fill(ui['result.pattern'], { hits: p.hits, of: p.of })} ${e.means} ${e.next}`) : null)); };
     const step = () => { if (!alive) return; if (log.length >= task.items || shown >= task.items * 2) return end();
-      const me = ++shown, t = PG.gen(task.gen, task.params, nextSeed()), box = el('div', { class: 'stim' }), caption = el('p', { class: 'caption' });
-      const here = () => alive && me === shown, line = (k, vars) => fill(k.startsWith('topic:') ? text.lines[k.slice(6)] : shared.say[k], vars || t.say.vars); let getter = null, answered = false, again = null;
+      const me = ++shown, t = fresh(task), box = el('div', { class: 'stim' }), caption = el('p', { class: 'caption' });
+      const here = () => alive && me === shown, line = (k, vars) => fill(k.startsWith('topic:') ? text.lines[k.slice(6)] : shared.say[k], vars || t.say.vars); let getter = null, answered = false, again = null; quiet = alone && !t.secret;
       const done = el('button', { class: 'go', disabled: true, 'aria-label': ui.done, onclick: () => ctx.submit() }, '✓');
       const ctx = { live: () => here() && !answered, ready: (g) => { getter = g; done.disabled = !g; },
         ask: async (k, then) => { again = async () => { caption.textContent = t.secret ? line(k, { [t.secret]: '🔊' }) : line(k); const ok = await speak(line(k)); if (ok && ctx.live() && then) await then(); }; await again(); },
@@ -247,7 +259,7 @@
           again = async () => { caption.textContent = ui.retry; if (await speak(ui.retry) && here()) await walk(t, box, r, line, here); }; again(); } };
       host.classList.toggle('reads', PG.readers.has(t.gen)); window.__task = t; window.__log = log; // read by the browser test
       host.replaceChildren(el('div', { class: 'bar' }, el('button', { onclick: stop, 'aria-label': 'close' }, '✕'), el('div', { class: 'pips' }, Array.from({ length: task.items }, (_, i) => el('i', { class: i < log.length ? 'on' : '' }))),
-        el('button', { class: 'again', 'aria-label': ui.again, onclick: () => again && again() }, '🔊')),
+        el('button', { class: 'again', 'aria-label': ui.again, onclick: async () => { if (!again) return; const was = quiet; quiet = false; await again(); if (here()) quiet = was; } }, '🔊')),
         el('div', { class: 'stage' }, box, el('div', { class: 'row' }, el('button', { class: 'skip', 'aria-label': ui.skip, onclick: () => { if (here()) step(); } }, '⏭'), done)), caption);
       hush(); RUN[t.stim.type](box, t, ctx); };
     step();
@@ -271,12 +283,15 @@
     try { [spec, text, shared] = await Promise.all([get(`specs/${topic}.json`), get(`text/${topic}.json`), get('text/_shared.json')]); }
     catch (e) { console.error(e); return main.append(el('p', {}, 'Practice for this topic is not ready yet.'), el('a', { href: `../topics/${topic}.html` }, 'Back to the topic')); }
     WORDS = text.words || {}; document.title = text.title + ' · Practice · Open Knowledge Graph';
+    alone = spec.learner === 'self'; if (alone) shared = { ...shared, ui: { ...shared.ui, ...shared.uiSelf } };
     const ui = shared.ui, by = (m) => spec.tasks.filter((t) => t.medium === m).sort((a, b) => a.level - b.level), screen = by('screen'), adult = by('adult');
     main.append(el('a', { class: 'back', href: `../topics/${topic}.html` }, '← ' + text.title), el('h1', {}, text.title), el('p', { class: 'intro' }, text.intro));
-    if (adult.length) main.append(el('h2', {}, ui.forAdult), ...adult.map((t) => card(t, text, ui)));
+    const cards = () => adult.length && main.append(el('h2', {}, ui.forAdult), ...adult.map((t) => card(t, text, ui)));
+    if (!alone) cards();
     const loud = screen.find((t) => t.gen === 'louder');
     if (screen.length) main.append(...[el('h2', {}, ui.forChild), loud ? el('p', { class: 'safety' }, ui.soundStart + ' ', el('button', { class: 'more', onclick: async () => { const [f] = loud.params.freqPairs[0]; if (await tone({ freq: f, dur: 1, db: -loud.params.gapDb })) { await wait(300); tone({ freq: f, dur: 1, db: 0 }); } } }, ui.soundCheck)) : null,
       el('div', { class: 'launch' }, screen.map((t) => el('div', { class: 'card' }, el('h3', {}, text.tasks[t.id].title), el('p', {}, text.tasks[t.id].about), el('button', { class: 'start', 'data-task': t.id, onclick: () => play(spec, text, shared, t) }, '▶'))))].filter(Boolean));
+    if (alone) cards();
     // A link to one task still needs a tap to start: browsers keep sound off until the page is touched.
     const auto = $(`[data-task="${(qs.get('task') || '').replace(/[^a-z0-9-]/g, '')}"]`); if (auto) { auto.scrollIntoView({ block: 'center' }); auto.focus(); }
     document.body.dataset.ready = '1';

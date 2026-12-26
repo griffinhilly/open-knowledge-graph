@@ -1,0 +1,263 @@
+{
+ "title": "Sequences and series",
+ "intro": "The child is learning that in a sequence the place counts, while in a set only what is in it counts. A series is what you write when you add the numbers of a sequence.",
+ "errors": {
+  "adds-one-too-few": {
+   "means": "The child may lose count, or skip the first one.",
+   "next": "Put a mark under each number you add."
+  },
+  "adds-one-too-many": {
+   "means": "The child may lose count.",
+   "next": "Put a mark under each number you add."
+  },
+  "adds-them-all": {
+   "means": "The child may read past how many are asked for.",
+   "next": "Put a mark under each number you add."
+  },
+  "counts-on-by-one": {
+   "means": "The child may not see the step.",
+   "next": "Write each step between the numbers."
+  },
+  "gives-the-last-number": {
+   "means": "The child may mix up the place and the sum.",
+   "next": "Ask, \"What does add mean here?\" Put plus signs between the numbers."
+  },
+  "gives-the-step": {
+   "means": "The child may stop when the step is found.",
+   "next": "Ask, \"Which number stands in the empty place?\""
+  },
+  "goes-the-wrong-way": {
+   "means": "The child may see the step, but not that the numbers get smaller.",
+   "next": "Read the row aloud and ask, \"Does it get larger or smaller?\""
+  },
+  "thinks-order-always-matters": {
+   "means": "The child may be thinking of a usual order.",
+   "next": "Swap two of them and ask, \"Is anything different?\""
+  },
+  "thinks-order-does-not-matter": {
+   "means": "The child may look only at what is there.",
+   "next": "Swap two of them and ask, \"Is it still the same?\""
+  },
+  "wrong-group": {
+   "means": "The child may be guessing, or may not know yet what the question means.",
+   "next": "Say in your own words what the question asks, then try one easy number."
+  }
+ },
+ "tasks": {
+  "down-the-stairs": {
+   "title": "Down the stairs",
+   "about": "In this game the child finds a missing number in a row that goes down."
+  },
+  "does-the-order-matter": {
+   "title": "Does the order matter?",
+   "about": "In this game the child tells whether the order changes something."
+  },
+  "add-the-first-ones": {
+   "title": "Add the first ones",
+   "about": "In this game the child adds the first numbers of a row."
+  },
+  "all-the-orders": {
+   "title": "All the orders",
+   "materials": "Slips of paper with {c}.",
+   "setup": "Lay the slips in a row.",
+   "say": "Say, \"This is one sequence. Make all the others that use each slip once, and write them down.\" Before that ask, \"How many will there be?\" Ask, \"How do you know that you have them all? How many sets are they?\" Answer: {n} sequences: {a}. There is only one set, since the same slips are in all of them.",
+   "watch": [
+    {
+     "see": "Keeps the first one still and changes the rest.",
+     "means": "The child may have a way that finds all of them.",
+     "next": "Ask, \"How many begin with each slip?\""
+    },
+    {
+     "see": "Writes the same one twice.",
+     "means": "The child may have no order yet.",
+     "next": "Read the list together and cross out twins."
+    },
+    {
+     "see": "Guesses the number of orders from the number of slips.",
+     "means": "The child may think only of who stands first.",
+     "next": "Lay them out and ask, \"Does the guess hold?\""
+    },
+    {
+     "see": "Says they are all the same.",
+     "means": "The child may be thinking of the set.",
+     "next": "Ask, \"Would you read them the same way aloud?\""
+    }
+   ],
+   "values": {
+    "357, 375, 537, 573, 735, 753, each read as three numbers": "357, 375, 537, 573, 735 and 753, each read as three numbers",
+    "ART, ATR, RAT, RTA, TAR, TRA; three of them are words": "ART, ATR, RAT, RTA, TAR and TRA, and three of them are words",
+    "AET, ATE, EAT, ETA, TAE, TEA; ATE, EAT and TEA are words": "AET, ATE, EAT, ETA, TAE and TEA, and ATE, EAT and TEA are words",
+    "blue first, blue in the middle, blue last; two slips that are alike make fewer orders": "blue first, blue in the middle and blue last, since two slips that are alike make fewer orders"
+   }
+  },
+  "from-both-ends": {
+   "title": "From both ends",
+   "materials": "Paper and a pencil.",
+   "setup": "Write: {r}. It is a row of {n} numbers with the same step.",
+   "say": "Ask, \"How much is it altogether? Guess first.\" Add the first and the last, then the second and the second to last, and ask, \"What do you notice?\" Ask, \"How many such pairs are there? Why do the pairs all make the same?\" Answer: {e}, always {q}. There are {p} pairs, and {p} × {q} = {t}.",
+   "watch": [
+    {
+     "see": "Says that one side goes up as much as the other goes down.",
+     "means": "The child may see why it works.",
+     "next": "Ask, \"Does it work for 1 + 2 + 4 + 8?\" It does not, since the steps differ."
+    },
+    {
+     "see": "Adds one by one.",
+     "means": "That is right too, but long.",
+     "next": "Ask, \"Which two make a round number?\""
+    },
+    {
+     "see": "Counts the pairs twice.",
+     "means": "The child may take as many pairs as numbers.",
+     "next": "Cross out each number once it is used."
+    },
+    {
+     "see": "Asks what happens with an odd number of numbers.",
+     "means": "That is a good question.",
+     "next": "Try 1 + 2 + 3 + 4 + 5. The one in the middle stays alone."
+    }
+   ]
+  },
+  "must-it-be-in-that-order": {
+   "title": "Must it be in order?",
+   "materials": "Slips of paper and a pencil.",
+   "setup": "Write each step on a slip and mix them: {s}.",
+   "say": "Ask, \"Which order works? Is there more than one?\" Find two steps that may trade places, and two that may not, and say why. Answer: {a}.",
+   "watch": [
+    {
+     "see": "Says why a step needs another one before it.",
+     "means": "The child may see what order is for.",
+     "next": "Ask, \"Which step needs the most others before it?\""
+    },
+    {
+     "see": "Gives the order as it is always done at home.",
+     "means": "A habit is not a must.",
+     "next": "Ask, \"What would go wrong the other way round?\""
+    },
+    {
+     "see": "Finds more than one order that works.",
+     "means": "That is right.",
+     "next": "Write them side by side."
+    },
+    {
+     "see": "Thinks that everything can be swapped.",
+     "means": "The child may not be acting it out.",
+     "next": "Play it with empty hands, step by step."
+    }
+   ],
+   "safety": "Only pretend. No food is needed.",
+   "values": {
+    "each sock comes before its own shoe; left and right may trade places": "each sock comes before its own shoe, and left and right may trade places",
+    "write, fold, put in, close must stay in this order; the address can be written at any time": "write, fold, put in and close must stay in this order, and the address can be written at any time",
+    "the bowl comes first of the three with cereal and milk, and eating is last; the spoon can come at any time before eating; cereal or milk first is a matter of taste": "of bowl, cereal and milk, the bowl comes first, and eating is last. The spoon can come at any time before eating. Cereal or milk first is a matter of taste"
+   }
+  }
+ },
+ "lines": {
+  "add.s0": "Add the first three numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s0.why": "16 + 21 + 26 = 63.",
+  "add.s1": "Add the first five numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s1.why": "9 + 13 + 17 + 21 + 25 = 85.",
+  "add.s2": "Add the first five numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s2.why": "17 + 14 + 11 + 8 + 5 = 55.",
+  "add.s3": "Add the first three numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s3.why": "3 + 8 + 13 = 24.",
+  "add.s4": "Add the first five numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s4.why": "17 + 22 + 27 + 32 + 37 = 135.",
+  "add.s5": "Add the first five numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s5.why": "14 + 24 + 34 + 44 + 54 = 170.",
+  "add.s6": "Add the first three numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s6.why": "18 + 21 + 24 = 63.",
+  "add.s7": "Add the first five numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s7.why": "9 + 16 + 23 + 30 + 37 = 115.",
+  "add.s8": "Add the first three numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s8.why": "11 + 9 + 7 = 27.",
+  "add.s9": "Add the first three numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s9.why": "4 + 6 + 8 = 18.",
+  "add.s10": "Add the first four numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s10.why": "14 + 16 + 18 + 20 = 68.",
+  "add.s11": "Add the first five numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s11.why": "7 + 9 + 11 + 13 + 15 = 55.",
+  "add.s12": "Add the first four numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s12.why": "10 + 14 + 18 + 22 = 64.",
+  "add.s13": "Add the first five numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s13.why": "9 + 11 + 13 + 15 + 17 = 65.",
+  "add.s14": "Add the first three numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s14.why": "17 + 23 + 29 = 69.",
+  "add.s15": "Add the first three numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s15.why": "12 + 15 + 18 = 45.",
+  "add.s16": "Add the first three numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s16.why": "12 + 22 + 32 = 66.",
+  "add.s17": "Add the first three numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s17.why": "1 + 8 + 15 = 24.",
+  "add.s18": "Add the first four numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s18.why": "5 + 8 + 11 + 14 = 38.",
+  "add.s19": "Add the first four numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s19.why": "1 + 8 + 15 + 22 = 46.",
+  "add.s20": "Add the first five numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s20.why": "13 + 18 + 23 + 28 + 33 = 115.",
+  "add.s21": "Add the first three numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s21.why": "5 + 8 + 11 = 24.",
+  "add.s22": "Add the first three numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s22.why": "1 + 5 + 9 = 15.",
+  "add.s23": "Add the first five numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s23.why": "8 + 15 + 22 + 29 + 36 = 110.",
+  "add.s24": "Add the first three numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s24.why": "1 + 11 + 21 = 33.",
+  "add.s25": "Add the first five numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s25.why": "14 + 17 + 20 + 23 + 26 = 100.",
+  "add.s26": "Add the first four numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s26.why": "12 + 10 + 8 + 6 = 36.",
+  "add.s27": "Add the first four numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s27.why": "12 + 15 + 18 + 21 = 66.",
+  "add.s28": "Add the first three numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s28.why": "17 + 22 + 27 = 66.",
+  "add.s29": "Add the first four numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s29.why": "2 + 7 + 12 + 17 = 38.",
+  "add.s30": "Add the first four numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s30.why": "11 + 14 + 17 + 20 = 62.",
+  "add.s31": "Add the first three numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s31.why": "10 + 15 + 20 = 45.",
+  "add.s32": "Add the first five numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s32.why": "15 + 13 + 11 + 9 + 7 = 55.",
+  "add.s33": "Add the first three numbers of this row. What do you get? Tap one. Then tap the check mark.",
+  "add.s33.why": "1 + 7 + 13 = 21.",
+  "order": "What if you change the order? Tap one. Then tap the check mark.",
+  "order.yes": "The order carries something.",
+  "order.no": "Only what is there counts.",
+  "order.w0": "Another order calls somebody else.",
+  "order.w1": "Rat and art are other words.",
+  "order.w2": "Another order is another tune.",
+  "order.w3": "7, 5, 3 is another sequence.",
+  "order.w4": "Shoes first, and the sock cannot go on.",
+  "order.w5": "321 is another number.",
+  "order.w6": "Another car is first.",
+  "order.w7": "The end would come before the beginning.",
+  "order.w8": "The cat sees the dog says something else.",
+  "order.w9": "Another order leads to another place.",
+  "order.w10": "Another order does not open it.",
+  "order.w11": "Another runner would win.",
+  "order.w12": "You cannot walk through first.",
+  "order.w13": "4 − 10 is something else.",
+  "order.w14": "Double, then add 1 gives another number.",
+  "order.w15": "Another order is another flag.",
+  "order.w16": "Once it is closed, the letter cannot go in.",
+  "order.w17": "The money stays the same.",
+  "order.w18": "7, 5, 3 is the same set.",
+  "order.w19": "The sum is 19 in any order.",
+  "order.w20": "It is the same bag of apples.",
+  "order.w21": "The same friends come.",
+  "order.w22": "You come home with the same things.",
+  "order.w23": "The same colors are there.",
+  "order.w24": "It makes 30 in any order.",
+  "order.w25": "It is the same class.",
+  "order.w26": "The same toppings are in it.",
+  "order.w27": "You hold the same cards.",
+  "order.w28": "It is the same collection.",
+  "order.w29": "It is the same team.",
+  "order.w30": "The same numbers are factors.",
+  "order.w31": "The same animals live there.",
+  "order.w32": "The same socks are there.",
+  "order.w33": "Together they weigh the same."
+ }
+}

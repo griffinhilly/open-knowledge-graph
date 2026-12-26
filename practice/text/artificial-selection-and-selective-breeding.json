@@ -1,0 +1,203 @@
+{
+ "title": "Selective breeding",
+ "intro": "Your child is learning how people change a kind of plant or animal by choosing which ones become parents, and how that differs from nature choosing or from changing just one living thing.",
+ "errors": {
+  "thinks-nature-plans": {
+   "means": "Your child may take nature for a breeder, or a breeder for nature, since both give the same kind of change.",
+   "next": "Ask, \"Did somebody want this and pick the parents?\""
+  },
+  "thinks-one-life-is-enough": {
+   "means": "Your child may think that what happens to one body is passed on.",
+   "next": "Ask, \"What would the young of this one be born like?\""
+  },
+  "thinks-breeders-can-make-anything": {
+   "means": "Your child may not see that there must be a difference to choose from.",
+   "next": "Ask, \"Which parents would you choose, if none of them has it?\""
+  },
+  "thinks-bred-means-better": {
+   "means": "Your child may see only what people like about a bred kind.",
+   "next": "Ask, \"Better for whom?\""
+  },
+  "mixes-breeding-with-the-lab": {
+   "means": "Your child may take breeding and changing DNA in a lab for the same, since people do both.",
+   "next": "Ask, \"What does the breeder do with the DNA?\" Nothing, the breeder only chooses the parents."
+  },
+  "goes-by-looks": {
+   "means": "Your child may be going by size and color.",
+   "next": "Ask, \"Could they have young together that can have young too?\""
+  },
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Read it aloud together and say what makes it belong there."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be mixing up two neighbors.",
+   "next": "Say in one sentence what each of the two does."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet, or tapped too fast.",
+   "next": "Find it in a picture or in the lesson and say its job aloud."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may be starting from the end, or may have read the question the other way round.",
+   "next": "Ask, \"Where does the question begin?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the steps and not yet what leads to what. With three steps this can also be a guess.",
+   "next": "Tell the steps as a short story and listen for what cannot come yet."
+  },
+  "picks-an-odd-reason": {
+   "means": "Your child may not link the part and its job yet.",
+   "next": "Ask, \"What would go wrong without it?\""
+  }
+ },
+ "tasks": {
+  "who-chose-the-parents": {
+   "title": "Who chose the parents?",
+   "about": "This checks whether your child can tell people choosing, nature choosing and a change in just one living thing apart."
+  },
+  "one-plant-six-vegetables": {
+   "title": "One plant, six vegetables",
+   "about": "This checks whether your child can say which part of one wild plant was bred larger."
+  },
+  "one-round-of-breeding": {
+   "title": "Steps of breeding",
+   "about": "This checks whether your child can put the steps of breeding in order."
+  },
+  "what-can-choosing-do": {
+   "title": "What can choosing do?",
+   "about": "This checks whether your child can say what choosing parents can and cannot do, and why."
+  },
+  "taller-every-round": {
+   "title": "Taller every round",
+   "materials": "Paper, a pencil and one die.",
+   "setup": "Write the first row, six plants: 8, 9, 10, 10, 11, 12. The average is 10. Your child is the breeder and picks two parents each round: {rule}.",
+   "say": "Ask, \"What will the average be after four rounds?\" Each parent gets three young, as tall as the parent, changed by the die: 1 two less, 2 one less, 3 and 4 no change, 5 one more, 6 two more. Write the new row, cross out the old one and pick again. For the average, add all six and divide by 6. Usual result: {res}. Ask, \"Did any plant get taller by itself?\" No, each was born that way. Then {more}",
+   "watch": [
+    {
+     "see": "Says that the choice did it, not the plants.",
+     "means": "Your child may see that the group changes and no single plant does.",
+     "next": "Ask, \"And what is the die for?\" It is for the differences. Without them there is nothing to choose."
+    },
+    {
+     "see": "Says the plants tried harder.",
+     "means": "Your child may think that a wish changes a body.",
+     "next": "Ask, \"Which plant in the row got a new height during its life?\""
+    },
+    {
+     "see": "Gets a result far from the usual one.",
+     "means": "That is luck, with only six plants.",
+     "next": "Say, \"That happens.\" Play it again and compare."
+    },
+    {
+     "see": "Has trouble with the average.",
+     "means": "Six numbers are a lot.",
+     "next": "Let your child compare the middle of the first and the last row by eye."
+    },
+    {
+     "see": "Asks whether people can be bred like this.",
+     "means": "That is a fair and serious question.",
+     "next": "Say, \"People are not bred. Each person decides about their own life. It was tried to decide for others, and it was a great wrong.\""
+    }
+   ],
+   "safety": "The die is a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "most often about 4, and hardly ever above 7; no height goes below 1": "most often about 4, and hardly ever above 7. No height goes below 1",
+    "what would happen in ten more rounds? (taller for some time; in real plants a limit comes)": "ask, \"What would happen in ten more rounds?\" Taller for some time. In real plants a limit comes.",
+    "who would want short plants? (short grain does not fall over in the wind)": "ask, \"Who would want short plants?\" Short grain does not fall over in the wind.",
+    "why did it wander without a choice? (by luck)": "ask, \"Why did it wander without a choice?\" By luck."
+   }
+  },
+  "orders-for-the-breeder": {
+   "title": "Orders for the breeder",
+   "materials": "Paper and a pencil.",
+   "setup": "Your child is a breeder, and a letter comes. Somebody orders {wish}.",
+   "say": "Ask, \"Can it work by choosing parents? Why?\" Answer: {work} Ask, \"Is it fair, to the animal above all? Who pays for it?\" Answer: {fair} Ask, \"What would you write back? What would you offer instead?\" One way: {other}",
+   "watch": [
+    {
+     "see": "Asks first whether there is a difference that is passed on.",
+     "means": "Your child may know what breeding needs.",
+     "next": "Ask, \"How could you find out, before you begin?\""
+    },
+    {
+     "see": "Says yes to every wish.",
+     "means": "Your child may trust the breeder with everything.",
+     "next": "Ask, \"Which two parents would you put together for that?\""
+    },
+    {
+     "see": "Thinks only of what people want.",
+     "means": "This often happens.",
+     "next": "Ask, \"What would the animal write in its own letter?\""
+    },
+    {
+     "see": "Has a dog with a flat face at home, and worries.",
+     "means": "Your child may be afraid for the dog.",
+     "next": "Say, \"Many do well. Keep the dog slim and cool, with short walks in the heat. If it breathes noisily or hard, ask an animal doctor.\""
+    }
+   ],
+   "safety": "This is talk and paper only.",
+   "values": {
+    "it would work: faces differ, and it is passed on": "It would work. Faces differ, and the difference is passed on.",
+    "no: such dogs can struggle for air, get too hot and sleep badly": "No. Such dogs can struggle for air, get too hot and sleep badly.",
+    "choose parents that breathe freely, also if the nose gets longer again": "Choose parents that breathe freely, also if the nose gets longer again.",
+    "it would work: some stay hard longer than others": "It would work. Some stay hard longer than others.",
+    "no animal is harmed, but taste can get lost if nobody chooses for it": "No animal is harmed, but taste can get lost if nobody chooses for it.",
+    "choose for both, or eat the soft ones near the place where they grow": "Choose for both, or eat the soft ones near the place where they grow.",
+    "not by choosing alone: there is no blue to choose from": "Not by choosing alone, since there is no blue to choose from.",
+    "nobody is harmed, it just does not work": "Nobody is harmed. It just does not work.",
+    "choose the deepest purple, or look for another kind of flower": "Choose the deepest purple, or look for another kind of flower.",
+    "partly: calm parents often have calmer pups, but how a dog is raised matters as well": "It works partly. Calm parents often have calmer pups, but how a dog is raised matters as well.",
+    "yes, if the parents are healthy and not close relatives": "Yes, if the parents are healthy and not close relatives.",
+    "also teach the dog kindly, and teach the children to leave a dog in peace": "Also teach the dog kindly, and teach the children to leave a dog in peace."
+   }
+  }
+ },
+ "lines": {
+  "chose": "What is going on here? Tap one. Then tap the check mark.",
+  "chose.people": "Somebody wants a feature and picks the parents that have it. This is selective breeding.",
+  "chose.nature": "Nobody picks parents. Those that suit the place leave more young.",
+  "chose.one": "The body of one living thing is changed. Its young are born as if nothing had happened.",
+  "chose.w1": "People gave the medicine, but nobody wanted or picked the tough germs.",
+  "chose.w2": "The birds choose here, not people. Nobody breeds them.",
+  "chose.w3": "The bees look for food. Nobody picks the parents of the next flowers.",
+  "mustard": "All six were bred from one wild plant. What did people get, when they chose for this? Tap one. Then tap the check mark.",
+  "mustard.flip": "What did people choose for, to get this one? Tap one. Then tap the check mark.",
+  "mustard.w1": "Kale is the one with big open leaves.",
+  "mustard.w2": "A cabbage is one huge bud, a short stem with its leaves folded tight.",
+  "mustard.w3": "The sprouts are side buds, one above each leaf.",
+  "mustard.w4": "The ball of kohlrabi is a swollen stem, not a root.",
+  "mustard.w5": "Broccoli is eaten before its buds open. Left alone, they turn into yellow flowers.",
+  "mustard.w6": "The white head of a cauliflower is made of flower stalks that stopped early.",
+  "mustard.why": "Say the name and the part of the plant together.",
+  "melon": "A grower wants sweeter melons. Begin with the first tasting. Tap them in order. Then tap the check mark.",
+  "melon.why": "Taste, choose, sow, grow, choose again. One round is not enough.",
+  "sheep-line": "A farmer wants softer wool. Begin with the wish. Tap them in order. Then tap the check mark.",
+  "sheep-line.why": "Wish, compare, pair, wait, and do it again with the young.",
+  "corn-line": "How did a wild grass become corn? Begin with the wild grass. Tap them in order. Then tap the check mark.",
+  "corn-line.why": "It took thousands of years, in what is now Mexico. Small ears with hard cases came first.",
+  "breed.purple": "What will come of it? Tap one. Then tap the check mark.",
+  "breed.purple.why": "Choosing needs a difference that is passed on. Without one there is nothing to choose.",
+  "breed.tails": "Why? Tap one. Then tap the check mark.",
+  "breed.tails.why": "A cut changes one body, not the DNA that goes to the young.",
+  "breed.face": "What does this show? Tap one. Then tap the check mark.",
+  "breed.face.why": "The short face leaves little room for air. People chose the look, and the trouble came with it.",
+  "breed.better": "Which dogs should have pups, if the dogs come first? Tap one. Then tap the check mark.",
+  "breed.better.why": "Trouble with breathing can be passed on, and so can free breathing. People can choose for health.",
+  "breed.alone": "What is most likely? Tap one. Then tap the check mark.",
+  "breed.alone.why": "The grains hardly come loose by themselves, so corn needs people to sow it.",
+  "breed.lab": "Is that selective breeding? Tap one. Then tap the check mark.",
+  "breed.lab.why": "A breeder never touches the DNA. The choice of parents does the work.",
+  "breed.copies": "What is the trouble? Tap one. Then tap the check mark.",
+  "breed.copies.why": "Copies carry the same DNA. One may stand taller in better soil, but that is not passed on.",
+  "breed.once": "What is most likely next year? Tap one. Then tap the check mark.",
+  "breed.once.why": "Each round moves the group a little. Large changes take many rounds.",
+  "breed.two-dogs": "How many species are they? Tap one. Then tap the check mark.",
+  "breed.two-dogs.why": "Breeds are kinds within one species. All of them come from wolves.",
+  "breed.field": "What is the danger? Tap one. Then tap the check mark.",
+  "breed.field.why": "Where all are alike, all are weak at the same point. So old kinds and wild plants are kept as well.",
+  "breed.taste": "What went wrong? Tap one. Then tap the check mark.",
+  "breed.taste.why": "You get what you choose for. What nobody looks at can be lost.",
+  "breed.darwin": "Which idea did this help him with? Tap one. Then tap the check mark.",
+  "breed.darwin.why": "Picking parents changes a kind a lot. So danger, food and weather can, without a plan."
+ }
+}

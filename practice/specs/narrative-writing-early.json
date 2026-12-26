@@ -1,0 +1,814 @@
+{
+ "topic": "narrative-writing-early",
+ "understand": {
+  "what": "a narrative tells what happened, to somebody, in an order a reader can follow; it may be true or made up",
+  "grows": "one thing leads to the next: something goes wrong or somebody wants something, they do something about it, and it turns out some way",
+  "words": "words such as then, meanwhile or the next day show the time; they help, but a list of and then is not yet a story",
+  "reader": "the reader was not there; write what they need to see it",
+  "free": "nobody has to write about their own life; a made-up story counts just as much",
+  "way": "saying it to somebody who writes, typing, speaking into a recorder, signing or drawing all count; spelling and handwriting are looked at another day"
+ },
+ "can": {
+  "part": {
+   "claim": "recognize",
+   "does": "tells the opening, the trouble and the ending of a story apart"
+  },
+  "order": {
+   "claim": "recognize",
+   "does": "puts events into the order in which they must have happened"
+  },
+  "grow": {
+   "claim": "explain",
+   "does": "finds the sentence that grows out of the trouble"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "makes a short story, on paper or in another way"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds with a reader where the story has a hole, and mends it"
+  }
+ },
+ "errors": {
+  "trouble-for-opening": {
+   "looks": "mixes up the opening and the trouble",
+   "suggests": "both come early in a story",
+   "next": "ask: has anything gone wrong yet?"
+  },
+  "trouble-for-ending": {
+   "looks": "mixes up the trouble and the ending",
+   "suggests": "may go by how exciting it is",
+   "next": "ask: is it settled, or does it still need an answer?"
+  },
+  "opening-for-ending": {
+   "looks": "mixes up the first and the last part",
+   "suggests": "both are calm",
+   "next": "ask: do we meet somebody here, or do we leave them?"
+  },
+  "ends-too-soon": {
+   "looks": "picks a sentence that jumps to the end",
+   "suggests": "may want it to turn out well quickly",
+   "next": "ask: how did they manage that? somebody has to do something first"
+  },
+  "nothing-to-do-with-it": {
+   "looks": "picks a sentence that has nothing to do with the trouble",
+   "suggests": "may be happy with any next sentence",
+   "next": "say both sentences with so between them"
+  },
+  "starts-at-the-end": {
+   "looks": "gives the order back to front",
+   "suggests": "may have mixed up which end to start from",
+   "next": "read the question again: which one comes first?"
+  },
+  "swaps-two-steps": {
+   "looks": "has two of the three in the wrong order",
+   "suggests": "may not have compared each pair",
+   "next": "take two at a time and ask: which of these comes first?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "opening-trouble-or-ending",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "part",
+    "groups": {
+     "o": "the opening",
+     "t": "the trouble",
+     "c": "the ending"
+    },
+    "items": [
+     {
+      "t": "In a house by the canal lived a very tidy giant.",
+      "g": "o",
+      "e": {
+       "t": "trouble-for-opening",
+       "c": "opening-for-ending"
+      }
+     },
+     {
+      "t": "Then the only bridge broke in two.",
+      "g": "t",
+      "e": {
+       "o": "trouble-for-opening",
+       "c": "trouble-for-ending"
+      }
+     },
+     {
+      "t": "From that day on, nobody laughed at the old boat.",
+      "g": "c",
+      "e": {
+       "t": "trouble-for-ending",
+       "o": "opening-for-ending"
+      }
+     },
+     {
+      "t": "There was once a baker who could not count.",
+      "g": "o",
+      "e": {
+       "t": "trouble-for-opening",
+       "c": "opening-for-ending"
+      }
+     },
+     {
+      "t": "But the box was locked, and the key was gone.",
+      "g": "t",
+      "e": {
+       "o": "trouble-for-opening",
+       "c": "trouble-for-ending"
+      }
+     },
+     {
+      "t": "And the key still hangs beside the door today.",
+      "g": "c",
+      "e": {
+       "t": "trouble-for-ending",
+       "o": "opening-for-ending"
+      }
+     },
+     {
+      "t": "Ola was nine and had never seen the sea.",
+      "g": "o",
+      "e": {
+       "t": "trouble-for-opening",
+       "c": "opening-for-ending"
+      }
+     },
+     {
+      "t": "Suddenly all the lights went out.",
+      "g": "t",
+      "e": {
+       "o": "trouble-for-opening",
+       "c": "trouble-for-ending"
+      }
+     },
+     {
+      "t": "So the giant had a friend at last.",
+      "g": "c",
+      "e": {
+       "t": "trouble-for-ending",
+       "o": "opening-for-ending"
+      }
+     },
+     {
+      "t": "High on a hill stood a clock with no hands.",
+      "g": "o",
+      "e": {
+       "t": "trouble-for-opening",
+       "c": "opening-for-ending"
+      }
+     },
+     {
+      "t": "Now the boat had a hole, and the shore was far.",
+      "g": "t",
+      "e": {
+       "o": "trouble-for-opening",
+       "c": "trouble-for-ending"
+      }
+     },
+     {
+      "t": "They walked home together, tired and happy.",
+      "g": "c",
+      "e": {
+       "t": "trouble-for-ending",
+       "o": "opening-for-ending"
+      }
+     },
+     {
+      "t": "Long ago a town had only one umbrella.",
+      "g": "o",
+      "e": {
+       "t": "trouble-for-opening",
+       "c": "opening-for-ending"
+      }
+     },
+     {
+      "t": "Just then the goat ate the map.",
+      "g": "t",
+      "e": {
+       "o": "trouble-for-opening",
+       "c": "trouble-for-ending"
+      }
+     },
+     {
+      "t": "Ever since, the town has had two bakers.",
+      "g": "c",
+      "e": {
+       "t": "trouble-for-ending",
+       "o": "opening-for-ending"
+      }
+     },
+     {
+      "t": "This is the story of a goat named Fred.",
+      "g": "o",
+      "e": {
+       "t": "trouble-for-opening",
+       "c": "opening-for-ending"
+      }
+     },
+     {
+      "t": "The door shut behind them and would not open.",
+      "g": "t",
+      "e": {
+       "o": "trouble-for-opening",
+       "c": "trouble-for-ending"
+      }
+     },
+     {
+      "t": "The clock was never late again.",
+      "g": "c",
+      "e": {
+       "t": "trouble-for-ending",
+       "o": "opening-for-ending"
+      }
+     },
+     {
+      "t": "Every morning old Mr. Lee walked to the harbor.",
+      "g": "o",
+      "e": {
+       "t": "trouble-for-opening",
+       "c": "opening-for-ending"
+      }
+     },
+     {
+      "t": "But on the day of the show the costume had vanished.",
+      "g": "t",
+      "e": {
+       "o": "trouble-for-opening",
+       "c": "trouble-for-ending"
+      }
+     },
+     {
+      "t": "After all that, soup had never tasted so good.",
+      "g": "c",
+      "e": {
+       "t": "trouble-for-ending",
+       "o": "opening-for-ending"
+      }
+     },
+     {
+      "t": "Two sisters shared a room, a bed and a bicycle.",
+      "g": "o",
+      "e": {
+       "t": "trouble-for-opening",
+       "c": "opening-for-ending"
+      }
+     },
+     {
+      "t": "The dough grew and grew, and nobody could stop it.",
+      "g": "t",
+      "e": {
+       "o": "trouble-for-opening",
+       "c": "trouble-for-ending"
+      }
+     },
+     {
+      "t": "Nobody ever found out who had sent the hat.",
+      "g": "c",
+      "e": {
+       "t": "trouble-for-ending",
+       "o": "opening-for-ending"
+      }
+     },
+     {
+      "t": "On the top floor there lived a quiet inventor.",
+      "g": "o",
+      "e": {
+       "t": "trouble-for-opening",
+       "c": "opening-for-ending"
+      }
+     },
+     {
+      "t": "At noon the last bus drove off without them.",
+      "g": "t",
+      "e": {
+       "o": "trouble-for-opening",
+       "c": "trouble-for-ending"
+      }
+     },
+     {
+      "t": "And that is how the goat came to live in the library.",
+      "g": "c",
+      "e": {
+       "t": "trouble-for-ending",
+       "o": "opening-for-ending"
+      }
+     },
+     {
+      "t": "Once a small robot worked in a big library.",
+      "g": "o",
+      "e": {
+       "t": "trouble-for-opening",
+       "c": "opening-for-ending"
+      }
+     },
+     {
+      "t": "But the wind tore the letter out of her hand.",
+      "g": "t",
+      "e": {
+       "o": "trouble-for-opening",
+       "c": "trouble-for-ending"
+      }
+     },
+     {
+      "t": "She put the map away; she would not need it any more.",
+      "g": "c",
+      "e": {
+       "t": "trouble-for-ending",
+       "o": "opening-for-ending"
+      }
+     },
+     {
+      "t": "At the edge of the woods lived a shy bear.",
+      "g": "o",
+      "e": {
+       "t": "trouble-for-opening",
+       "c": "opening-for-ending"
+      }
+     },
+     {
+      "t": "The robot turned left, and it should have turned right.",
+      "g": "t",
+      "e": {
+       "o": "trouble-for-opening",
+       "c": "trouble-for-ending"
+      }
+     },
+     {
+      "t": "By evening everything stood in its place again.",
+      "g": "c",
+      "e": {
+       "t": "trouble-for-ending",
+       "o": "opening-for-ending"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-happened-when",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 9,
+   "params": {
+    "lines": [
+     {
+      "id": "kite",
+      "steps": [
+       "Lena buys thin paper and two sticks.",
+       "She glues a kite together.",
+       "The kite climbs into the sky.",
+       "A strong wind snaps the line.",
+       "A farmer finds a kite among his cabbages."
+      ]
+     },
+     {
+      "id": "letter",
+      "steps": [
+       "Tom writes: I am coming on Sunday.",
+       "He seals the envelope.",
+       "The mail carrier rings at Aunt Rosa’s door.",
+       "Aunt Rosa cuts the envelope open.",
+       "She reads that Tom is coming."
+      ]
+     },
+     {
+      "id": "soup",
+      "steps": [
+       "Grandpa pulls carrots out of the ground.",
+       "He washes the mud off.",
+       "He cuts the clean carrots into slices.",
+       "The slices bubble in the pot.",
+       "Everybody scrapes the last drops from the bowls."
+      ]
+     },
+     {
+      "id": "snow",
+      "steps": [
+       "Snow falls all night long.",
+       "Kim rolls a big white belly.",
+       "The finished face gets a carrot nose.",
+       "The sun comes out, and the nose drops off.",
+       "Only a hat lies in the puddle."
+      ]
+     },
+     {
+      "id": "chick",
+      "steps": [
+       "A hen lays an egg in the straw.",
+       "A crack runs across the shell.",
+       "A wet chick climbs out.",
+       "Its feathers dry and turn fluffy.",
+       "The chick has become a hen with an egg of her own."
+      ]
+     },
+     {
+      "id": "book",
+      "steps": [
+       "Ida borrows a book about whales.",
+       "She leaves the book on the bus.",
+       "The driver finds a book on seat nine.",
+       "He carries it to the library after work.",
+       "The librarian puts the whales back on the shelf."
+      ]
+     },
+     {
+      "id": "noise",
+      "steps": [
+       "Omar falls asleep.",
+       "A loud bang wakes him.",
+       "He and his uncle creep to the kitchen.",
+       "They find a pot on the floor and a guilty cat.",
+       "They laugh and go back to bed."
+      ]
+     },
+     {
+      "id": "robot",
+      "steps": [
+       "The twins draw a plan for a robot.",
+       "They tape two boxes together.",
+       "They paint the boxes silver.",
+       "The silver robot stands in the school hall.",
+       "The judges give it a ribbon."
+      ]
+     },
+     {
+      "id": "seed",
+      "steps": [
+       "Bo pushes a seed into the soil.",
+       "A green tip looks out of the ground.",
+       "The stem is taller than the fence.",
+       "A big yellow flower opens.",
+       "Birds pick the ripe seeds out of the dry head."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-grows-out-of-it",
+   "can": "grow",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "grow",
+    "items": [
+     {
+      "id": "bridge",
+      "show": "The only bridge broke in two, and the doctor was on the other side.",
+      "a": "Mia ran to ask the ferryman for help.",
+      "no": {
+       "The doctor came, and all was well.": "ends-too-soon",
+       "Mia had brown shoes and liked pears.": "nothing-to-do-with-it"
+      }
+     },
+     {
+      "id": "box",
+      "show": "The box was locked, and the key was gone.",
+      "a": "Sam shook it and listened.",
+      "no": {
+       "Inside lay a silver whistle, just as he had hoped.": "ends-too-soon",
+       "It was a Tuesday in the month of May.": "nothing-to-do-with-it"
+      }
+     },
+     {
+      "id": "light",
+      "show": "All the lights went out in the middle of the puppet show.",
+      "a": "Kai clapped so that people could follow the sound.",
+      "no": {
+       "The next show was a great success with a full house.": "ends-too-soon",
+       "The puppets were made of wood.": "nothing-to-do-with-it"
+      }
+     },
+     {
+      "id": "goat",
+      "show": "The goat ate the map, and there were three paths.",
+      "a": "They asked the goat which one smelled of home.",
+      "no": {
+       "Soon they were home again and had pancakes for supper.": "ends-too-soon",
+       "Maps are printed on paper.": "nothing-to-do-with-it"
+      }
+     },
+     {
+      "id": "dough",
+      "show": "The dough grew and grew and pushed the door open.",
+      "a": "The baker rolled it into the street and called the neighbors.",
+      "no": {
+       "After that he always used less yeast, and all of his bread stayed in the oven.": "ends-too-soon",
+       "The baker’s sister played the flute.": "nothing-to-do-with-it"
+      }
+     },
+     {
+      "id": "hat",
+      "show": "The wind took the king’s hat and set it on a scarecrow.",
+      "a": "The king ran across the field in his socks.",
+      "no": {
+       "The king wore his hat again and was very glad of it.": "ends-too-soon",
+       "Scarecrows are often stuffed with straw.": "nothing-to-do-with-it"
+      }
+     },
+     {
+      "id": "bus",
+      "show": "The last bus drove off with Ella’s tuba on the back seat.",
+      "a": "Ella whistled for her cousin’s bicycle taxi.",
+      "no": {
+       "Ella played the tuba that same evening for the whole town.": "ends-too-soon",
+       "Buses have big tires.": "nothing-to-do-with-it"
+      }
+     },
+     {
+      "id": "clock",
+      "show": "Someone had stolen the hands of the town clock.",
+      "a": "Old Ada looked for footprints in the dust.",
+      "no": {
+       "The thief said sorry and gave them back.": "ends-too-soon",
+       "The town also had a pond.": "nothing-to-do-with-it"
+      }
+     },
+     {
+      "id": "bear",
+      "show": "The shy bear wanted a friend, but everybody ran away.",
+      "a": "He began to leave flowers at each door.",
+      "no": {
+       "So he had many friends and was never lonely again.": "ends-too-soon",
+       "Some bears are brown.": "nothing-to-do-with-it"
+      }
+     },
+     {
+      "id": "robot",
+      "show": "The robot had put all the books on the wrong shelves.",
+      "a": "It made a sign: Please tell me what you miss.",
+      "no": {
+       "Now every book stood in the right place.": "ends-too-soon",
+       "The library opened at nine.": "nothing-to-do-with-it"
+      }
+     },
+     {
+      "id": "song",
+      "show": "On the way to the contest the singer lost her voice.",
+      "a": "She drummed the tune on her suitcase.",
+      "no": {
+       "She won, and everyone cheered and threw flowers.": "ends-too-soon",
+       "Her suitcase was from Spain.": "nothing-to-do-with-it"
+      }
+     },
+     {
+      "id": "boots",
+      "show": "In the morning there was only one boot by the tent.",
+      "a": "Lou hopped along the tracks in the mud.",
+      "no": {
+       "With both boots on, Lou walked on.": "ends-too-soon",
+       "The tent was green with a zipper.": "nothing-to-do-with-it"
+      }
+     },
+     {
+      "id": "cake",
+      "show": "The cake for the queen slid off the cart and floated down the river.",
+      "a": "The cook asked the ferryman to row after it.",
+      "no": {
+       "The queen ate it and asked for more.": "ends-too-soon",
+       "The river was called the Linn.": "nothing-to-do-with-it"
+      }
+     },
+     {
+      "id": "bell",
+      "show": "A bird was asleep in the school bell, so nobody rang it.",
+      "a": "The teacher went from door to door with a drum.",
+      "no": {
+       "From then on everybody was on time again.": "ends-too-soon",
+       "The school was built of red bricks.": "nothing-to-do-with-it"
+      }
+     },
+     {
+      "id": "signs",
+      "show": "Snow had covered all the house numbers, and the mail carrier had ten letters.",
+      "a": "He read out the name on each letter in the street.",
+      "no": {
+       "Soon his bag was empty, and everybody had their mail.": "ends-too-soon",
+       "Snow is frozen water.": "nothing-to-do-with-it"
+      }
+     },
+     {
+      "id": "blue",
+      "show": "The last blue paint was gone, and the sky was only half done.",
+      "a": "She painted the other half at sunset, in orange.",
+      "no": {
+       "Everybody loved the finished picture, and it won a prize.": "ends-too-soon",
+       "Her brush had a wooden handle.": "nothing-to-do-with-it"
+      }
+     },
+     {
+      "id": "frogs",
+      "show": "The frog choir was to sing at eight, but the loudest frog had hiccups.",
+      "a": "They gave him the part of the drum.",
+      "no": {
+       "The concert was the best one of the whole year.": "ends-too-soon",
+       "Many frogs are green.": "nothing-to-do-with-it"
+      }
+     },
+     {
+      "id": "giant",
+      "show": "The giant could not fit through the door of his new friend.",
+      "a": "He lay down and looked in at the window.",
+      "no": {
+       "They sat inside and drank tea together until late.": "ends-too-soon",
+       "The friend had three spoons.": "nothing-to-do-with-it"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-sheets-one-story",
+   "can": "write",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a very old elevator",
+      "trouble": "it would like to see the garden"
+     },
+     {
+      "who": "a cook who is afraid of onions",
+      "trouble": "the queen orders onion soup"
+     },
+     {
+      "who": "two neighbors who share one ladder",
+      "trouble": "both need it at the same moment"
+     },
+     {
+      "who": "a snail who delivers mail",
+      "trouble": "the letter says: for today"
+     }
+    ]
+   },
+   "materials": "three sheets, a pencil",
+   "setup": "one idea to begin with: {who}; {trouble} | your child may take quite another one, made up or true",
+   "ask": "sheet one: who is it, and where? | sheet two: the trouble, and what they do about it, one try or two | sheet three: how it turns out | your child draws, tells, signs, types or writes; you may write down what your child says, word for word | your child reads or shows it to somebody | nobody corrects spelling today",
+   "watch": [
+    {
+     "see": "starts with a lot of talk about the place",
+     "means": "may still be looking for the trouble",
+     "next": "ask: and what does it want? what stands in the way?"
+    },
+    {
+     "see": "it ends after two sentences",
+     "means": "may be done; short stories count",
+     "next": "ask: what was the hardest moment? would you like to stay there a little longer?"
+    },
+    {
+     "see": "takes a story from a film or a book",
+     "means": "a usual way to begin",
+     "next": "ask: what is different in yours?"
+    },
+    {
+     "see": "it is about something sad or hard from real life",
+     "means": "may have chosen it",
+     "next": "listen; do not ask for more than your child wants to tell; the paper belongs to your child"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "where-did-you-get-lost",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "text": "He took it and ran. She was angry. Then it was on the roof.",
+      "hole": "who is he, who is she, and what is it? how did it come onto the roof?"
+     },
+     {
+      "text": "Nora had to be at the harbor at six. She waved to the ship from the deck of the ship.",
+      "hole": "how did she get there, and in time? is she on the ship or on land?"
+     },
+     {
+      "text": "The cake was for the mayor. We had nothing to give the mayor. The dog looked very pleased.",
+      "hole": "what happened to the cake? the dog is a hint; a reader may like to guess, but it must be possible"
+     }
+    ]
+   },
+   "materials": "paper and pencil; a story that your child has made, if there is one",
+   "setup": "read this aloud, twice: {text}",
+   "ask": "ask: what did you see in your head? where did you get lost? | for you, some holes: {hole} | your child mends it with as few words as possible | then the same with your child’s own story, if your child wants to: you say only what you saw and where you got lost, never good or bad | your child decides what to change",
+   "watch": [
+    {
+     "see": "adds a name and a reason",
+     "means": "thinks of somebody who was not there",
+     "next": "ask: which one word helped most?"
+    },
+    {
+     "see": "fills in the hole without noticing it: well, the dog ate it",
+     "means": "readers do that all the time",
+     "next": "ask: which words made you think so? is it fair to leave that to the reader?"
+    },
+    {
+     "see": "tells everything, from breakfast on",
+     "means": "may be afraid that something is missing",
+     "next": "ask: which sentence could go, and the story would still work?"
+    },
+    {
+     "see": "does not want to change the own story",
+     "means": "it is theirs",
+     "next": "mend only the one on this card"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "telling about own family, fears or a loss": "never asked for practice; made-up stories do the same work",
+  "retelling somebody else’s story": "story-retelling",
+  "telling a story aloud from three things": "storytelling-basics and beginning-middle-end",
+  "how to place quotation marks": "a writing topic of its own"
+ },
+ "sources": [
+  "https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/writing_pg_062612.pdf"
+ ],
+ "lines": {
+  "part": "where in a story does this sentence most likely belong?",
+  "part.o": "we meet somebody or a place, and nothing has gone wrong yet",
+  "part.t": "something goes wrong or stands in the way, and we want to know what they will do",
+  "part.c": "it is settled; it tells how things are now that it is over",
+  "kite": "a story about a kite. put its sentences in the order in which it must have happened",
+  "kite.why": "she needs paper to build it; it must fly before the wind can take it; and he can find it only after that",
+  "letter": "a story about a letter. put its sentences in the order in which it must have happened",
+  "letter.why": "a letter is written, closed, carried, opened and read",
+  "soup": "a story about soup. put its sentences in the order in which it must have happened",
+  "soup.why": "the carrots grow in the ground, are washed, cut and cooked, and then eaten",
+  "snow": "a story about a snowman. put its sentences in the order in which it must have happened",
+  "snow.why": "it needs snow, a body and then a face; the sun ends it",
+  "chick": "a story about a hen. put its sentences in the order in which it must have happened",
+  "chick.why": "an egg is laid, cracks and lets the chick out; it dries, and only a grown hen lays eggs",
+  "book": "a story about a library book. put its sentences in the order in which it must have happened",
+  "book.why": "it must be borrowed before it can be left, left before it is found, and found before it goes back",
+  "noise": "a story about a noise. put its sentences in the order in which it must have happened",
+  "noise.why": "he must sleep before he can wake, and the pot is found only when they look",
+  "robot": "a story about a cardboard robot. put its sentences in the order in which it must have happened",
+  "robot.why": "a plan, a body, paint on the body, then the show and the prize",
+  "seed": "a story about a sunflower. put its sentences in the order in which it must have happened",
+  "seed.why": "the seed sprouts, the plant grows, flowers, and only then has seeds to eat",
+  "grow.bridge": "here is a trouble. which sentence comes next, so that one thing leads to the other?",
+  "grow.bridge.why": "she does something about the broken bridge; how the doctor got across must be told",
+  "grow.box": "here is a trouble. which sentence comes next, so that one thing leads to the other?",
+  "grow.box.why": "he tries to find out more; how it was opened is still missing",
+  "grow.light": "here is a trouble. which sentence comes next, so that one thing leads to the other?",
+  "grow.light.why": "the dark makes him do it",
+  "grow.goat": "here is a trouble. which sentence comes next, so that one thing leads to the other?",
+  "grow.goat.why": "without a map they have to find another way",
+  "grow.dough": "here is a trouble. which sentence comes next, so that one thing leads to the other?",
+  "grow.dough.why": "he must do something with all that dough first",
+  "grow.hat": "here is a trouble. which sentence comes next, so that one thing leads to the other?",
+  "grow.hat.why": "he goes after it; that is the story",
+  "grow.bus": "here is a trouble. which sentence comes next, so that one thing leads to the other?",
+  "grow.bus.why": "she tries to catch up",
+  "grow.clock": "here is a trouble. which sentence comes next, so that one thing leads to the other?",
+  "grow.clock.why": "she looks for the thief; we want to know how",
+  "grow.bear": "here is a trouble. which sentence comes next, so that one thing leads to the other?",
+  "grow.bear.why": "he tries something because they run away",
+  "grow.robot": "here is a trouble. which sentence comes next, so that one thing leads to the other?",
+  "grow.robot.why": "it starts to mend its mistake",
+  "grow.song": "here is a trouble. which sentence comes next, so that one thing leads to the other?",
+  "grow.song.why": "with no voice she finds another way",
+  "grow.boots": "here is a trouble. which sentence comes next, so that one thing leads to the other?",
+  "grow.boots.why": "Lou follows a trace to find the other one",
+  "grow.cake": "here is a trouble. which sentence comes next, so that one thing leads to the other?",
+  "grow.cake.why": "he does something to get it back; how it ends is still open",
+  "grow.bell": "here is a trouble. which sentence comes next, so that one thing leads to the other?",
+  "grow.bell.why": "without a bell she needs another sound",
+  "grow.signs": "here is a trouble. which sentence comes next, so that one thing leads to the other?",
+  "grow.signs.why": "without the numbers he needs another way to find the right doors",
+  "grow.blue": "here is a trouble. which sentence comes next, so that one thing leads to the other?",
+  "grow.blue.why": "because the blue is gone she has a new idea",
+  "grow.frogs": "here is a trouble. which sentence comes next, so that one thing leads to the other?",
+  "grow.frogs.why": "they do something with the hiccups",
+  "grow.giant": "here is a trouble. which sentence comes next, so that one thing leads to the other?",
+  "grow.giant.why": "he looks for another way to be together"
+ }
+}

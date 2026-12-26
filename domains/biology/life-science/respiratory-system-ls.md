@@ -26,21 +26,33 @@ status: validated
 The respiratory system brings oxygen into the body and removes carbon dioxide. When you breathe in, air travels through the nose or mouth, down the trachea (windpipe), and into the lungs through branching airways called bronchi. Inside the lungs, air reaches tiny sacs called alveoli, where oxygen passes into the blood and carbon dioxide passes out. The diaphragm — a dome-shaped muscle beneath the lungs — drives breathing by contracting (pulling air in) and relaxing (pushing air out). Every cell in the body needs oxygen to convert food into energy, making the respiratory system essential for survival.
 
 ## How It's Best Learned
-Use a model of the lungs (a bell jar with balloons, or a plastic bottle with a balloon diaphragm) that a grown-up builds, works and puts away, because a balloon or a torn piece can choke a child, to show how the diaphragm's movement creates airflow. Have students look at two straws, a wide and a narrow one, and move a paper ball across the table with one or two gentle puffs through each: the narrow one takes more effort, as in a narrowed airway. Each child has their own straw. Nobody breathes only through a straw: it brings dizziness, and danger for a child with asthma. Trace the path of an oxygen molecule from nose to alveolus to blood to cell. Connect respiration to energy: cells need oxygen to release energy from food, and carbon dioxide is the waste product. Distinguish between breathing (the mechanical process) and cellular respiration (the chemical process inside cells).
+A grown-up can build a model of the lungs from a plastic bottle and a balloon, work it and put it away. You only watch, because a balloon or a torn piece can choke a child. Look at two straws, a wide and a narrow one. Move a paper ball across the table with one or two gentle puffs through each. The narrow one takes more effort, as in a narrowed airway. Use your own straw. Nobody shares one. You can also watch while somebody else puffs. That counts just as much. Nobody breathes only through a straw: it brings dizziness, and danger for a child with asthma. 
+
+1. Lay a hand on your belly and breathe quietly. What moves?
+2. Squeeze an empty plastic bottle without a cap and let go. Air goes out, then in. More room comes first, then the air.
+3. Follow one bit of oxygen with a finger: nose, windpipe, bronchi, air sac, blood, cell.
+4. Say for each event: is air moved, are gases swapped in the air sacs, or does a cell use oxygen?
+5. Work out how many liters of air a made-up person breathes in an hour, with 12 breaths of half a liter a minute.
+
+Nobody holds the breath, and nobody breathes into the bottle. The cap is a choking risk for a child under 3 or one who mouths things.
+
+If you are stuck, ask, "Where is the oxygen now?"
 
 ## Common Misconceptions
-- Thinking lungs pump air like the heart pumps blood — the lungs are passive; the diaphragm and rib muscles do the pumping.
-- Believing we breathe in only oxygen — air is about 78% nitrogen; only 21% is oxygen.
-- Confusing breathing with cellular respiration — breathing moves air in and out of the body; cellular respiration is the chemical process inside cells that uses oxygen to release energy from food.
+- You may think lungs pump by themselves. The diaphragm and the muscles between the ribs make the room. Then air flows in.
+- You may think we breathe in only oxygen. About one fifth of the air is oxygen, and most is nitrogen. Part of the oxygen even goes out again.
+- You may think breathing and cellular respiration are the same. Breathing moves air. Cells all over the body use the oxygen, in plants too.
+- You may think the body can store oxygen as it stores fat. It can hardly do so.
+- You may think we breathe faster because oxygen runs out. Mostly the brain answers to more carbon dioxide. Signals from moving arms and legs help.
 
 ## Questions
 
 ```yaml
-- question: "What is the main function of the alveoli in the lungs?"
+- question: "What happens in the tiny air sacs of the lungs?"
   type: multiple-choice
-  options: ["To filter dust from the air", "To warm the air before it enters the blood", "To exchange oxygen and carbon dioxide between air and blood", "To produce mucus that traps bacteria"]
+  options: ["Dust is filtered out of the air we breathe", "Cold air is warmed before it goes on", "Oxygen and carbon dioxide change places", "Sugar is burned to give the body energy"]
   answer: 2
-  explanation: "Alveoli are tiny air sacs at the ends of the smallest airways in the lungs. Their thin walls allow oxygen to pass from the air into the blood, and carbon dioxide to pass from the blood into the air. This gas exchange is the core function of the respiratory system."
+  explanation: "Their walls are only one cell thick. Oxygen passes into the blood and carbon dioxide passes out. Dust is caught higher up, and sugar is used in the cells."
 
 - question: "The lungs actively pump air in and out of the body like the heart pumps blood."
   type: true-false
@@ -55,10 +67,22 @@ Use a model of the lungs (a bell jar with balloons, or a plastic bottle with a b
 
 ## Explainer
 
-You breathe about 20,000 times a day, mostly without thinking about it. Each breath brings oxygen into your body and pushes carbon dioxide out. This exchange is critical because every cell in your body needs oxygen to release energy from food — a process called cellular respiration. Carbon dioxide is the waste product of that process, and it must be removed because too much of it makes the blood dangerously acidic.
+About 20,000 times a day you breathe, mostly without a thought. What for? Three things follow each other.
 
-When you inhale, the diaphragm — a large, dome-shaped muscle sitting just below your lungs — contracts and flattens out. This makes the chest cavity larger, which drops the air pressure inside your lungs below the pressure outside your body. Air rushes in through your nose or mouth, just as air rushes into a balloon when you stretch it open. The air travels down the trachea (windpipe), which splits into two bronchi — one for each lung. The bronchi branch into smaller and smaller tubes, like a tree's branches getting thinner and thinner, until the air reaches the alveoli.
+One, air moves. Your brain sends a signal. The diaphragm, a muscle under the lungs, tightens and gets flat. Your chest gets bigger, and air flows in through nose or mouth, windpipe and bronchi. When the diaphragm goes slack, the chest gets smaller and air flows out.
 
-Alveoli are the endpoint of the respiratory system — tiny, grape-like sacs where the real work happens. Your lungs contain about 300 million of them, giving them a combined surface area roughly the size of a tennis court. The walls of each alveolus are incredibly thin — just one cell thick — and they are surrounded by tiny blood vessels called capillaries. Oxygen from the inhaled air passes through the alveolar wall and into the blood, while carbon dioxide moves in the opposite direction, from the blood into the air inside the alveolus. When you exhale, the diaphragm relaxes, the chest cavity shrinks, and the carbon-dioxide-laden air is pushed out.
+A squeezed plastic bottle does the same when you let go. The lungs have no muscle for this of their own.
 
-The oxygen that enters the blood is picked up by red blood cells and carried to every cell in the body. There, it is used in cellular respiration to break down glucose (sugar from food) and release energy. The carbon dioxide produced during this process travels through the blood back to the lungs, where it is exhaled. This cycle — inhale oxygen, deliver it to cells, collect carbon dioxide, exhale it — runs nonstop every moment of your life. The respiratory system and circulatory system work as partners: the lungs handle the gas exchange, and the blood handles the delivery.
+Two, gases swap. At the ends of the tubes are hundreds of millions of tiny air sacs, the alveoli. Their walls are one cell thick, and fine blood vessels go around them. Oxygen goes into the blood, and carbon dioxide comes out.
+
+Three, cells use oxygen. Red blood cells bring it to each cell. There it helps to get energy from sugar. Carbon dioxide is left over, and the blood takes it back.
+
+Number three is called cellular respiration. Plants do it too.
+
+Air is about one fifth oxygen and nearly four fifths nitrogen.
+
+When you run, your muscles make more carbon dioxide. Your brain notices it. It also gets signals from your moving arms and legs. Then it orders faster breathing.
+
+The body can hardly store oxygen, so breathing goes on in your sleep.
+
+In asthma the small airways can get narrow. Medicine opens them again. Many people with asthma run, swim and sing. Follow your own plan, and tell a grown-up at once if breathing gets hard.

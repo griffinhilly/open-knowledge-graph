@@ -1,0 +1,1298 @@
+{
+ "topic": "whole-number-fractions",
+ "understand": {
+  "one": "4/4 is 1: all four fourths are one whole",
+  "more": "8/4 is 2, 12/4 is 3: every four fourths fill one more whole",
+  "zero": "0/4 is 0: no fourth at all",
+  "test": "a fraction is a whole number when the top can be shared out into full sets of the bottom, with nothing over"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "finds the whole number that a fraction equals"
+  },
+  "where": {
+   "claim": "recognize",
+   "does": "tells whether a fraction is below 1, a whole number, or past 1 and not whole"
+  },
+  "write": {
+   "claim": "recognize",
+   "does": "writes a whole number as a fraction"
+  },
+  "build": {
+   "claim": "explain",
+   "does": "puts fourths, thirds or sixths together to full wholes"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "judges a claim about fractions and whole numbers"
+  }
+ },
+ "errors": {
+  "one-off": {
+   "looks": "is one too many or too few",
+   "suggests": "may have lost count",
+   "next": "count again, a finger on each"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be guessing, or worked too fast",
+   "next": "say the reason for each group aloud, then try again"
+  },
+  "takes-the-bottom-away": {
+   "looks": "says 8/4 is 4",
+   "suggests": "may read the line as minus",
+   "next": "ask: how many fourths fill one whole? how many wholes do 8 fourths fill?"
+  },
+  "adds-instead": {
+   "looks": "adds top and bottom",
+   "suggests": "may know the numbers, not what the line between them asks",
+   "next": "draw a bar with that many parts and fill it"
+  },
+  "reads-the-top-only": {
+   "looks": "gives the top number",
+   "suggests": "may leave the bottom out",
+   "next": "ask: 8 of what?"
+  },
+  "reads-the-bottom-only": {
+   "looks": "gives the bottom number",
+   "suggests": "may leave the top out",
+   "next": "ask: how many of these parts do we have?"
+  },
+  "keeps-the-number-on-top": {
+   "looks": "writes 3/4 for 3",
+   "suggests": "may put the whole number on top as it is",
+   "next": "ask: how many fourths are in one whole? and in 3 wholes?"
+  },
+  "one-whole-off": {
+   "looks": "has one whole too many or too few",
+   "suggests": "may have lost count",
+   "next": "count by wholes, a finger for each"
+  },
+  "mixes-up-top-and-bottom": {
+   "looks": "thinks 3/4 is more than 1",
+   "suggests": "may mix up the two places",
+   "next": "draw 4 parts and color 3"
+  },
+  "thinks-fractions-stay-below-1": {
+   "looks": "puts 8/4 or 9/4 below 1",
+   "suggests": "may think that a fraction is always a part of one thing",
+   "next": "lay down fourths one by one: what happens after the fourth one?"
+  },
+  "misses-the-whole-number": {
+   "looks": "does not see that 8/4 comes out even",
+   "suggests": "may stop at more than 1",
+   "next": "make sets of four: is anything left over?"
+  },
+  "sees-large-numbers-as-whole": {
+   "looks": "calls 9/4 a whole number",
+   "suggests": "may go by the size of the numbers",
+   "next": "make sets of four: is anything left over?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-whole-number",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "name",
+    "items": [
+     {
+      "id": "is",
+      "show": "6/3",
+      "a": "2",
+      "no": {
+       "1": "one-off",
+       "3": "takes-the-bottom-away"
+      }
+     },
+     {
+      "id": "is",
+      "show": "4/4",
+      "a": "1",
+      "no": {
+       "2": "one-off",
+       "4": "reads-the-top-only"
+      }
+     },
+     {
+      "id": "is",
+      "show": "48/8",
+      "a": "6",
+      "no": {
+       "5": "one-off",
+       "56": "adds-instead"
+      }
+     },
+     {
+      "id": "is",
+      "show": "30/5",
+      "a": "6",
+      "no": {
+       "30": "reads-the-top-only",
+       "35": "adds-instead"
+      }
+     },
+     {
+      "id": "is",
+      "show": "15/3",
+      "a": "5",
+      "no": {
+       "3": "reads-the-bottom-only",
+       "4": "one-off"
+      }
+     },
+     {
+      "id": "is",
+      "show": "24/8",
+      "a": "3",
+      "no": {
+       "8": "reads-the-bottom-only",
+       "16": "takes-the-bottom-away"
+      }
+     },
+     {
+      "id": "is",
+      "show": "21/7",
+      "a": "3",
+      "no": {
+       "2": "one-off",
+       "21": "reads-the-top-only"
+      }
+     },
+     {
+      "id": "is",
+      "show": "42/6",
+      "a": "7",
+      "no": {
+       "6": "reads-the-bottom-only",
+       "8": "one-off"
+      }
+     },
+     {
+      "id": "is",
+      "show": "0/9",
+      "a": "0",
+      "no": {
+       "1": "one-off",
+       "9": "adds-instead"
+      }
+     },
+     {
+      "id": "is",
+      "show": "0/8",
+      "a": "0",
+      "no": {
+       "1": "one-off",
+       "8": "adds-instead"
+      }
+     },
+     {
+      "id": "is",
+      "show": "2/2",
+      "a": "1",
+      "no": {
+       "0": "takes-the-bottom-away",
+       "2": "reads-the-top-only"
+      }
+     },
+     {
+      "id": "is",
+      "show": "32/4",
+      "a": "8",
+      "no": {
+       "4": "reads-the-bottom-only",
+       "7": "one-off"
+      }
+     },
+     {
+      "id": "is",
+      "show": "16/2",
+      "a": "8",
+      "no": {
+       "2": "reads-the-bottom-only",
+       "7": "one-off"
+      }
+     },
+     {
+      "id": "is",
+      "show": "54/9",
+      "a": "6",
+      "no": {
+       "7": "one-off",
+       "9": "reads-the-bottom-only"
+      }
+     },
+     {
+      "id": "is",
+      "show": "5/5",
+      "a": "1",
+      "no": {
+       "0": "takes-the-bottom-away",
+       "10": "adds-instead"
+      }
+     },
+     {
+      "id": "is",
+      "show": "8/8",
+      "a": "1",
+      "no": {
+       "0": "takes-the-bottom-away",
+       "8": "reads-the-top-only"
+      }
+     },
+     {
+      "id": "is",
+      "show": "8/4",
+      "a": "2",
+      "no": {
+       "4": "takes-the-bottom-away",
+       "8": "reads-the-top-only"
+      }
+     },
+     {
+      "id": "is",
+      "show": "45/5",
+      "a": "9",
+      "no": {
+       "5": "reads-the-bottom-only",
+       "8": "one-off"
+      }
+     },
+     {
+      "id": "is",
+      "show": "14/7",
+      "a": "2",
+      "no": {
+       "3": "one-off",
+       "7": "takes-the-bottom-away"
+      }
+     },
+     {
+      "id": "is",
+      "show": "27/3",
+      "a": "9",
+      "no": {
+       "3": "reads-the-bottom-only",
+       "8": "one-off"
+      }
+     },
+     {
+      "id": "is",
+      "show": "56/8",
+      "a": "7",
+      "no": {
+       "6": "one-off",
+       "8": "reads-the-bottom-only"
+      }
+     },
+     {
+      "id": "is",
+      "show": "50/5",
+      "a": "10",
+      "no": {
+       "5": "reads-the-bottom-only",
+       "9": "one-off"
+      }
+     },
+     {
+      "id": "is",
+      "show": "9/9",
+      "a": "1",
+      "no": {
+       "0": "takes-the-bottom-away",
+       "9": "reads-the-top-only"
+      }
+     },
+     {
+      "id": "is",
+      "show": "16/4",
+      "a": "4",
+      "no": {
+       "12": "takes-the-bottom-away",
+       "16": "reads-the-top-only"
+      }
+     },
+     {
+      "id": "is",
+      "show": "12/2",
+      "a": "6",
+      "no": {
+       "2": "reads-the-bottom-only",
+       "5": "one-off"
+      }
+     },
+     {
+      "id": "is",
+      "show": "54/6",
+      "a": "9",
+      "no": {
+       "6": "reads-the-bottom-only",
+       "8": "one-off"
+      }
+     },
+     {
+      "id": "is",
+      "show": "20/5",
+      "a": "4",
+      "no": {
+       "3": "one-off",
+       "25": "adds-instead"
+      }
+     },
+     {
+      "id": "is",
+      "show": "0/4",
+      "a": "0",
+      "no": {
+       "1": "one-off",
+       "4": "adds-instead"
+      }
+     },
+     {
+      "id": "is",
+      "show": "16/8",
+      "a": "2",
+      "no": {
+       "1": "one-off",
+       "8": "takes-the-bottom-away"
+      }
+     },
+     {
+      "id": "is",
+      "show": "40/10",
+      "a": "4",
+      "no": {
+       "30": "takes-the-bottom-away",
+       "40": "reads-the-top-only"
+      }
+     },
+     {
+      "id": "is",
+      "show": "0/2",
+      "a": "0",
+      "no": {
+       "1": "one-off",
+       "2": "adds-instead"
+      }
+     },
+     {
+      "id": "is",
+      "show": "24/4",
+      "a": "6",
+      "no": {
+       "4": "reads-the-bottom-only",
+       "5": "one-off"
+      }
+     },
+     {
+      "id": "is",
+      "show": "35/5",
+      "a": "7",
+      "no": {
+       "5": "reads-the-bottom-only",
+       "6": "one-off"
+      }
+     },
+     {
+      "id": "is",
+      "show": "35/7",
+      "a": "5",
+      "no": {
+       "4": "one-off",
+       "42": "adds-instead"
+      }
+     },
+     {
+      "id": "is",
+      "show": "36/4",
+      "a": "9",
+      "no": {
+       "4": "reads-the-bottom-only",
+       "8": "one-off"
+      }
+     },
+     {
+      "id": "is",
+      "show": "6/6",
+      "a": "1",
+      "no": {
+       "0": "takes-the-bottom-away",
+       "2": "one-off"
+      }
+     },
+     {
+      "id": "is",
+      "show": "6/2",
+      "a": "3",
+      "no": {
+       "4": "takes-the-bottom-away",
+       "8": "adds-instead"
+      }
+     },
+     {
+      "id": "is",
+      "show": "7/1",
+      "a": "7",
+      "no": {
+       "6": "takes-the-bottom-away",
+       "8": "adds-instead"
+      }
+     },
+     {
+      "id": "is",
+      "show": "15/5",
+      "a": "3",
+      "no": {
+       "5": "reads-the-bottom-only",
+       "15": "reads-the-top-only"
+      }
+     },
+     {
+      "id": "is",
+      "show": "28/4",
+      "a": "7",
+      "no": {
+       "4": "reads-the-bottom-only",
+       "6": "one-off"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "below-at-or-past-a-whole",
+   "can": "where",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "where",
+    "groups": {
+     "less": "less than 1",
+     "whole": "a whole number",
+     "more": "more than 1, but not a whole number"
+    },
+    "items": [
+     {
+      "t": "3/4",
+      "g": "less",
+      "e": {
+       "whole": "wrong-group",
+       "more": "mixes-up-top-and-bottom"
+      }
+     },
+     {
+      "t": "5/6",
+      "g": "less",
+      "e": {
+       "whole": "wrong-group",
+       "more": "mixes-up-top-and-bottom"
+      }
+     },
+     {
+      "t": "7/8",
+      "g": "less",
+      "e": {
+       "whole": "wrong-group",
+       "more": "mixes-up-top-and-bottom"
+      }
+     },
+     {
+      "t": "2/3",
+      "g": "less",
+      "e": {
+       "whole": "wrong-group",
+       "more": "mixes-up-top-and-bottom"
+      }
+     },
+     {
+      "t": "9/10",
+      "g": "less",
+      "e": {
+       "whole": "wrong-group",
+       "more": "mixes-up-top-and-bottom"
+      }
+     },
+     {
+      "t": "1/5",
+      "g": "less",
+      "e": {
+       "whole": "wrong-group",
+       "more": "mixes-up-top-and-bottom"
+      }
+     },
+     {
+      "t": "4/9",
+      "g": "less",
+      "e": {
+       "whole": "wrong-group",
+       "more": "mixes-up-top-and-bottom"
+      }
+     },
+     {
+      "t": "11/12",
+      "g": "less",
+      "e": {
+       "whole": "wrong-group",
+       "more": "mixes-up-top-and-bottom"
+      }
+     },
+     {
+      "t": "5/8",
+      "g": "less",
+      "e": {
+       "whole": "wrong-group",
+       "more": "mixes-up-top-and-bottom"
+      }
+     },
+     {
+      "t": "3/10",
+      "g": "less",
+      "e": {
+       "whole": "wrong-group",
+       "more": "mixes-up-top-and-bottom"
+      }
+     },
+     {
+      "t": "6/7",
+      "g": "less",
+      "e": {
+       "whole": "wrong-group",
+       "more": "mixes-up-top-and-bottom"
+      }
+     },
+     {
+      "t": "1/2",
+      "g": "less",
+      "e": {
+       "whole": "wrong-group",
+       "more": "mixes-up-top-and-bottom"
+      }
+     },
+     {
+      "t": "4/4",
+      "g": "whole",
+      "e": {
+       "less": "thinks-fractions-stay-below-1",
+       "more": "misses-the-whole-number"
+      }
+     },
+     {
+      "t": "8/4",
+      "g": "whole",
+      "e": {
+       "less": "thinks-fractions-stay-below-1",
+       "more": "misses-the-whole-number"
+      }
+     },
+     {
+      "t": "6/3",
+      "g": "whole",
+      "e": {
+       "less": "thinks-fractions-stay-below-1",
+       "more": "misses-the-whole-number"
+      }
+     },
+     {
+      "t": "9/3",
+      "g": "whole",
+      "e": {
+       "less": "thinks-fractions-stay-below-1",
+       "more": "misses-the-whole-number"
+      }
+     },
+     {
+      "t": "12/4",
+      "g": "whole",
+      "e": {
+       "less": "thinks-fractions-stay-below-1",
+       "more": "misses-the-whole-number"
+      }
+     },
+     {
+      "t": "10/5",
+      "g": "whole",
+      "e": {
+       "less": "thinks-fractions-stay-below-1",
+       "more": "misses-the-whole-number"
+      }
+     },
+     {
+      "t": "7/7",
+      "g": "whole",
+      "e": {
+       "less": "thinks-fractions-stay-below-1",
+       "more": "misses-the-whole-number"
+      }
+     },
+     {
+      "t": "16/8",
+      "g": "whole",
+      "e": {
+       "less": "thinks-fractions-stay-below-1",
+       "more": "misses-the-whole-number"
+      }
+     },
+     {
+      "t": "15/5",
+      "g": "whole",
+      "e": {
+       "less": "thinks-fractions-stay-below-1",
+       "more": "misses-the-whole-number"
+      }
+     },
+     {
+      "t": "12/6",
+      "g": "whole",
+      "e": {
+       "less": "thinks-fractions-stay-below-1",
+       "more": "misses-the-whole-number"
+      }
+     },
+     {
+      "t": "6/2",
+      "g": "whole",
+      "e": {
+       "less": "thinks-fractions-stay-below-1",
+       "more": "misses-the-whole-number"
+      }
+     },
+     {
+      "t": "5/1",
+      "g": "whole",
+      "e": {
+       "less": "thinks-fractions-stay-below-1",
+       "more": "misses-the-whole-number"
+      }
+     },
+     {
+      "t": "20/10",
+      "g": "whole",
+      "e": {
+       "less": "thinks-fractions-stay-below-1",
+       "more": "misses-the-whole-number"
+      }
+     },
+     {
+      "t": "18/6",
+      "g": "whole",
+      "e": {
+       "less": "thinks-fractions-stay-below-1",
+       "more": "misses-the-whole-number"
+      }
+     },
+     {
+      "t": "5/4",
+      "g": "more",
+      "e": {
+       "less": "thinks-fractions-stay-below-1",
+       "whole": "sees-large-numbers-as-whole"
+      }
+     },
+     {
+      "t": "9/4",
+      "g": "more",
+      "e": {
+       "less": "thinks-fractions-stay-below-1",
+       "whole": "sees-large-numbers-as-whole"
+      }
+     },
+     {
+      "t": "7/3",
+      "g": "more",
+      "e": {
+       "less": "thinks-fractions-stay-below-1",
+       "whole": "sees-large-numbers-as-whole"
+      }
+     },
+     {
+      "t": "10/3",
+      "g": "more",
+      "e": {
+       "less": "thinks-fractions-stay-below-1",
+       "whole": "sees-large-numbers-as-whole"
+      }
+     },
+     {
+      "t": "13/4",
+      "g": "more",
+      "e": {
+       "less": "thinks-fractions-stay-below-1",
+       "whole": "sees-large-numbers-as-whole"
+      }
+     },
+     {
+      "t": "11/5",
+      "g": "more",
+      "e": {
+       "less": "thinks-fractions-stay-below-1",
+       "whole": "sees-large-numbers-as-whole"
+      }
+     },
+     {
+      "t": "9/8",
+      "g": "more",
+      "e": {
+       "less": "thinks-fractions-stay-below-1",
+       "whole": "sees-large-numbers-as-whole"
+      }
+     },
+     {
+      "t": "17/8",
+      "g": "more",
+      "e": {
+       "less": "thinks-fractions-stay-below-1",
+       "whole": "sees-large-numbers-as-whole"
+      }
+     },
+     {
+      "t": "16/5",
+      "g": "more",
+      "e": {
+       "less": "thinks-fractions-stay-below-1",
+       "whole": "sees-large-numbers-as-whole"
+      }
+     },
+     {
+      "t": "13/6",
+      "g": "more",
+      "e": {
+       "less": "thinks-fractions-stay-below-1",
+       "whole": "sees-large-numbers-as-whole"
+      }
+     },
+     {
+      "t": "7/2",
+      "g": "more",
+      "e": {
+       "less": "thinks-fractions-stay-below-1",
+       "whole": "sees-large-numbers-as-whole"
+      }
+     },
+     {
+      "t": "21/10",
+      "g": "more",
+      "e": {
+       "less": "thinks-fractions-stay-below-1",
+       "whole": "sees-large-numbers-as-whole"
+      }
+     },
+     {
+      "t": "15/7",
+      "g": "more",
+      "e": {
+       "less": "thinks-fractions-stay-below-1",
+       "whole": "sees-large-numbers-as-whole"
+      }
+     },
+     {
+      "t": "20/6",
+      "g": "more",
+      "e": {
+       "less": "thinks-fractions-stay-below-1",
+       "whole": "sees-large-numbers-as-whole"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "write-it-as-a-fraction",
+   "can": "write",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "write",
+    "items": [
+     {
+      "id": "as",
+      "show": "7 = ?/10",
+      "a": "70/10",
+      "no": {
+       "17/10": "adds-instead",
+       "60/10": "one-whole-off"
+      }
+     },
+     {
+      "id": "as",
+      "show": "2 = ?/6",
+      "a": "12/6",
+      "no": {
+       "8/6": "adds-instead",
+       "18/6": "one-whole-off"
+      }
+     },
+     {
+      "id": "as",
+      "show": "2 = ?/5",
+      "a": "10/5",
+      "no": {
+       "7/5": "adds-instead",
+       "15/5": "one-whole-off"
+      }
+     },
+     {
+      "id": "as",
+      "show": "4 = ?/3",
+      "a": "12/3",
+      "no": {
+       "7/3": "adds-instead",
+       "9/3": "one-whole-off"
+      }
+     },
+     {
+      "id": "as",
+      "show": "2 = ?/2",
+      "a": "4/2",
+      "no": {
+       "2/2": "keeps-the-number-on-top",
+       "6/2": "one-whole-off"
+      }
+     },
+     {
+      "id": "as",
+      "show": "3 = ?/7",
+      "a": "21/7",
+      "no": {
+       "10/7": "adds-instead",
+       "14/7": "one-whole-off"
+      }
+     },
+     {
+      "id": "as",
+      "show": "7 = ?/6",
+      "a": "42/6",
+      "no": {
+       "13/6": "adds-instead",
+       "36/6": "one-whole-off"
+      }
+     },
+     {
+      "id": "as",
+      "show": "7 = ?/9",
+      "a": "63/9",
+      "no": {
+       "7/9": "keeps-the-number-on-top",
+       "72/9": "one-whole-off"
+      }
+     },
+     {
+      "id": "as",
+      "show": "1 = ?/9",
+      "a": "9/9",
+      "no": {
+       "10/9": "adds-instead",
+       "18/9": "one-whole-off"
+      }
+     },
+     {
+      "id": "as",
+      "show": "5 = ?/5",
+      "a": "25/5",
+      "no": {
+       "10/5": "adds-instead",
+       "30/5": "one-whole-off"
+      }
+     },
+     {
+      "id": "as",
+      "show": "6 = ?/10",
+      "a": "60/10",
+      "no": {
+       "6/10": "keeps-the-number-on-top",
+       "16/10": "adds-instead"
+      }
+     },
+     {
+      "id": "as",
+      "show": "1 = ?/8",
+      "a": "8/8",
+      "no": {
+       "9/8": "adds-instead",
+       "16/8": "one-whole-off"
+      }
+     },
+     {
+      "id": "as",
+      "show": "5 = ?/8",
+      "a": "40/8",
+      "no": {
+       "5/8": "keeps-the-number-on-top",
+       "48/8": "one-whole-off"
+      }
+     },
+     {
+      "id": "as",
+      "show": "1 = ?/7",
+      "a": "7/7",
+      "no": {
+       "8/7": "adds-instead",
+       "14/7": "one-whole-off"
+      }
+     },
+     {
+      "id": "as",
+      "show": "5 = ?/10",
+      "a": "50/10",
+      "no": {
+       "5/10": "keeps-the-number-on-top",
+       "40/10": "one-whole-off"
+      }
+     },
+     {
+      "id": "as",
+      "show": "8 = ?/6",
+      "a": "48/6",
+      "no": {
+       "8/6": "keeps-the-number-on-top",
+       "54/6": "one-whole-off"
+      }
+     },
+     {
+      "id": "as",
+      "show": "3 = ?/4",
+      "a": "12/4",
+      "no": {
+       "3/4": "keeps-the-number-on-top",
+       "8/4": "one-whole-off"
+      }
+     },
+     {
+      "id": "as",
+      "show": "1 = ?/2",
+      "a": "2/2",
+      "no": {
+       "3/2": "adds-instead",
+       "4/2": "one-whole-off"
+      }
+     },
+     {
+      "id": "as",
+      "show": "5 = ?/2",
+      "a": "10/2",
+      "no": {
+       "7/2": "adds-instead",
+       "8/2": "one-whole-off"
+      }
+     },
+     {
+      "id": "as",
+      "show": "4 = ?/2",
+      "a": "8/2",
+      "no": {
+       "4/2": "keeps-the-number-on-top",
+       "10/2": "one-whole-off"
+      }
+     },
+     {
+      "id": "as",
+      "show": "1 = ?/4",
+      "a": "4/4",
+      "no": {
+       "5/4": "adds-instead",
+       "8/4": "one-whole-off"
+      }
+     },
+     {
+      "id": "as",
+      "show": "5 = ?/4",
+      "a": "20/4",
+      "no": {
+       "5/4": "keeps-the-number-on-top",
+       "16/4": "one-whole-off"
+      }
+     },
+     {
+      "id": "as",
+      "show": "6 = ?/5",
+      "a": "30/5",
+      "no": {
+       "6/5": "keeps-the-number-on-top",
+       "35/5": "one-whole-off"
+      }
+     },
+     {
+      "id": "as",
+      "show": "1 = ?/10",
+      "a": "10/10",
+      "no": {
+       "11/10": "adds-instead",
+       "20/10": "one-whole-off"
+      }
+     },
+     {
+      "id": "as",
+      "show": "3 = ?/3",
+      "a": "9/3",
+      "no": {
+       "3/3": "keeps-the-number-on-top",
+       "12/3": "one-whole-off"
+      }
+     },
+     {
+      "id": "as",
+      "show": "5 = ?/7",
+      "a": "35/7",
+      "no": {
+       "12/7": "adds-instead",
+       "28/7": "one-whole-off"
+      }
+     },
+     {
+      "id": "as",
+      "show": "1 = ?/6",
+      "a": "6/6",
+      "no": {
+       "7/6": "adds-instead",
+       "12/6": "one-whole-off"
+      }
+     },
+     {
+      "id": "as",
+      "show": "3 = ?/6",
+      "a": "18/6",
+      "no": {
+       "3/6": "keeps-the-number-on-top",
+       "24/6": "one-whole-off"
+      }
+     },
+     {
+      "id": "as",
+      "show": "8 = ?/10",
+      "a": "80/10",
+      "no": {
+       "8/10": "keeps-the-number-on-top",
+       "18/10": "adds-instead"
+      }
+     },
+     {
+      "id": "as",
+      "show": "1 = ?/5",
+      "a": "5/5",
+      "no": {
+       "6/5": "adds-instead",
+       "10/5": "one-whole-off"
+      }
+     },
+     {
+      "id": "as",
+      "show": "5 = ?/6",
+      "a": "30/6",
+      "no": {
+       "5/6": "keeps-the-number-on-top",
+       "24/6": "one-whole-off"
+      }
+     },
+     {
+      "id": "as",
+      "show": "1 = ?/3",
+      "a": "3/3",
+      "no": {
+       "4/3": "adds-instead",
+       "6/3": "one-whole-off"
+      }
+     },
+     {
+      "id": "as",
+      "show": "6 = ?/2",
+      "a": "12/2",
+      "no": {
+       "8/2": "adds-instead",
+       "14/2": "one-whole-off"
+      }
+     },
+     {
+      "id": "as",
+      "show": "3 = ?/8",
+      "a": "24/8",
+      "no": {
+       "3/8": "keeps-the-number-on-top",
+       "11/8": "adds-instead"
+      }
+     },
+     {
+      "id": "as",
+      "show": "4 = ?/4",
+      "a": "16/4",
+      "no": {
+       "8/4": "adds-instead",
+       "20/4": "one-whole-off"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "fill-the-wholes",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "fourths",
+      "n": "11",
+      "d": "4",
+      "w": "2",
+      "r": "3 fourths",
+      "more": "1 more"
+     },
+     {
+      "k": "fourths",
+      "n": "8",
+      "d": "4",
+      "w": "2",
+      "r": "nothing",
+      "more": "4 more"
+     },
+     {
+      "k": "thirds",
+      "n": "7",
+      "d": "3",
+      "w": "2",
+      "r": "1 third",
+      "more": "2 more"
+     },
+     {
+      "k": "halves",
+      "n": "6",
+      "d": "2",
+      "w": "3",
+      "r": "nothing",
+      "more": "2 more"
+     },
+     {
+      "k": "sixths",
+      "n": "13",
+      "d": "6",
+      "w": "2",
+      "r": "1 sixth",
+      "more": "5 more"
+     }
+    ]
+   },
+   "materials": "squared paper | pencil or crayon | blunt scissors",
+   "setup": "draw bars that are 12 squares long and cut them all into {k}, until you have {n} pieces | mix the pieces in a heap",
+   "ask": "say: here are {n} {k}. Guess: how many whole bars can we fill? | then your child fills whole bars, one after another | ask: how many are full? what is left? how do we write all the pieces as one fraction? | answer: {n}/{d}: {w} whole bars, and {r} left over | ask: how many more pieces would fill one more bar? | answer: {more}",
+   "watch": [
+    {
+     "see": "makes sets of {d} before laying them",
+     "means": "may see {n}/{d} as sets of {d}",
+     "next": "ask: how many wholes are 40 fourths?"
+    },
+    {
+     "see": "lays them all in one long row",
+     "means": "right too",
+     "next": "ask: where does each whole bar end?"
+    },
+    {
+     "see": "says that {n}/{d} cannot be, the top is too large",
+     "means": "may think that a fraction is always a part of one thing",
+     "next": "lay the pieces down: here they are"
+    },
+    {
+     "see": "thinks {n}/{d} is less than 1",
+     "means": "may go by the word fraction",
+     "next": "lay {d} pieces on one bar: is anything left?"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "would-you-believe-it",
+   "can": "claim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "says": "3/3, 7/7 and 100/100 are all the same number.",
+      "a": "yes: each is all the parts of one whole, so 1"
+     },
+     {
+      "says": "0/5 is 5, because there is nothing to take away.",
+      "a": "no: no fifth at all is 0"
+     },
+     {
+      "says": "A fraction is always less than 1.",
+      "a": "no: 4/4 is 1, 5/4 is more than 1"
+     },
+     {
+      "says": "6/1 is another way to write 6.",
+      "a": "yes: parts as large as the whole, six of them"
+     },
+     {
+      "says": "Every fraction with a large top number is a whole number.",
+      "a": "no: 9/4 is 2 wholes and 1 fourth"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read it out as if you had heard it somewhere, no hint in your face",
+   "ask": "say: somebody told me: {says} | ask: do you believe it? show me why, or why not | answer: {a} | then your child makes up one for you, true or false",
+   "watch": [
+    {
+     "see": "draws it or lays it out",
+     "means": "may have a way to check",
+     "next": "ask for one more example"
+    },
+    {
+     "see": "answers yes or no without a reason",
+     "means": "could be luck: only two answers",
+     "next": "ask: how would you show it to somebody who does not believe you?"
+    },
+    {
+     "see": "says that it is only a trick with numbers",
+     "means": "may not link the fraction to parts",
+     "next": "draw one whole bar and cut it"
+    },
+    {
+     "see": "divides the top by the bottom",
+     "means": "works each time",
+     "next": "ask: why does that tell the number of wholes?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "names such as 2 1/4": "mixed-numbers-and-improper-fractions",
+  "sharing several things": "fractions-as-division"
+ },
+ "sources": [
+  "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2013.00715/full",
+  "https://www.e-iji.net/dosyalar/iji_2019_2_26.pdf"
+ ],
+ "lines": {
+  "name.is": "Which whole number is this?",
+  "name.is.why": "the bottom number tells how many parts fill one whole; count how many full sets of that the top number holds | for example: 12/4: 12 ÷ 4 = 3 sets, so 3",
+  "write.as": "Which fraction is the same as this whole number?",
+  "write.as.why": "find how many parts one whole has, then take that many for each whole | for example: 3 wholes in fourths: 3 × 4 = 12, so 12/4",
+  "where": "Where does this fraction belong?",
+  "where.less": "the top number is smaller than the bottom number, so the parts do not fill one whole",
+  "where.whole": "the parts fill whole ones exactly, with nothing left over",
+  "where.more": "the parts fill at least one whole, and some are left that do not fill another one"
+ }
+}

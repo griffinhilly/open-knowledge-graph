@@ -1,0 +1,701 @@
+{
+ "topic": "learning-vocabulary-from-context",
+ "understand": {
+  "job": "when a story has a word that you do not know, look for the words nearby that lean on it",
+  "partner": "writers often say a thing twice in different words: the famished wolf was so hungry that ...",
+  "parts": "some words have a part that helps: un- can mean not, re- can mean again",
+  "trap": "uncle and ready only look as if they had such a part; take it off and see whether a word is left that fits",
+  "choose": "three ways: read on, work it out, or ask; which one is best depends on how much the word matters",
+  "way": "reading slowly or listening is fine; looking a word up is no failure"
+ },
+ "can": {
+  "partner": {
+   "claim": "recognize",
+   "does": "finds the word in the sentence that tells what the new word means"
+  },
+  "part": {
+   "claim": "recognize",
+   "does": "tells a real beginning such as un- or re- from letters that only look like it"
+  },
+  "story": {
+   "claim": "transfer",
+   "does": "works out words in an own book and checks them"
+  },
+  "act": {
+   "claim": "produce",
+   "does": "shows by acting what a word means in its sentence"
+  }
+ },
+ "errors": {
+  "taps-another-word": {
+   "looks": "taps a word that does not tell the meaning",
+   "suggests": "may choose the most interesting word",
+   "next": "put the tapped word in place of the new one: does the sentence still say the same?"
+  },
+  "taps-what-it-is-about": {
+   "looks": "taps the thing that the new word goes with",
+   "suggests": "close by: it tells what is meant, not what it is like",
+   "next": "ask: which word tells the same as the new one?"
+  },
+  "looks-like-a-part": {
+   "looks": "takes letters for a word part that are none",
+   "suggests": "the first letters look just the same",
+   "next": "cover them: is a word left? does it belong to the meaning?"
+  },
+  "overlooks-the-part": {
+   "looks": "does not see the part",
+   "suggests": "a long word can hide it",
+   "next": "cover the first two letters and read the rest"
+  },
+  "mixes-not-and-again": {
+   "looks": "takes un- for again or re- for not",
+   "suggests": "the two may be new",
+   "next": "unlucky: not lucky; refill: fill again"
+  }
+ },
+ "tasks": [
+  {
+   "id": "tap-the-partner",
+   "can": "partner",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "tapWord",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "partner",
+    "items": [
+     {
+      "s": "The FAMISHED wolf was so hungry that it ate grass.",
+      "a": "hungry",
+      "no": {
+       "wolf": "taps-what-it-is-about"
+      }
+     },
+     {
+      "s": "A VAST field can be so huge that you get lost.",
+      "a": "huge",
+      "no": {
+       "field": "taps-what-it-is-about"
+      }
+     },
+     {
+      "s": "The TIMID mouse was too shy to say hello.",
+      "a": "shy",
+      "no": {
+       "mouse": "taps-what-it-is-about"
+      }
+     },
+     {
+      "s": "His FURIOUS sister was still angry at supper.",
+      "a": "angry",
+      "no": {
+       "sister": "taps-what-it-is-about"
+      }
+     },
+     {
+      "s": "Eggs were SCARCE then, so rare that we shared one.",
+      "a": "rare",
+      "no": {
+       "Eggs": "taps-what-it-is-about"
+      }
+     },
+     {
+      "s": "She felt WEARY, too tired even to talk.",
+      "a": "tired"
+     },
+     {
+      "s": "The DAMP towel made my clean shirt wet.",
+      "a": "wet",
+      "no": {
+       "towel": "taps-what-it-is-about"
+      }
+     },
+     {
+      "s": "We were JUBILANT, happy like birds in spring.",
+      "a": "happy"
+     },
+     {
+      "s": "This ANCIENT tower is the old home of owls.",
+      "a": "old",
+      "no": {
+       "tower": "taps-what-it-is-about"
+      }
+     },
+     {
+      "s": "A SWIFT boat is fast, and ours won.",
+      "a": "fast",
+      "no": {
+       "boat": "taps-what-it-is-about"
+      }
+     },
+     {
+      "s": "Do not CONCEAL it; whoever hides things loses them.",
+      "a": "hides"
+     },
+     {
+      "s": "The GLOOMY cave was so dark that bats slept there.",
+      "a": "dark",
+      "no": {
+       "cave": "taps-what-it-is-about"
+      }
+     },
+     {
+      "s": "Will you ASSIST us? We helped your sister.",
+      "a": "helped"
+     },
+     {
+      "s": "The MINIATURE teapot was so tiny we needed a lens.",
+      "a": "tiny",
+      "no": {
+       "teapot": "taps-what-it-is-about"
+      }
+     },
+     {
+      "s": "This rope is STURDY; that strong one held a cow.",
+      "a": "strong",
+      "no": {
+       "rope": "taps-what-it-is-about"
+      }
+     },
+     {
+      "s": "The child began to WEEP and cried until noon.",
+      "a": "cried"
+     },
+     {
+      "s": "Her PECULIAR hat looked strange on the horse.",
+      "a": "strange",
+      "no": {
+       "hat": "taps-what-it-is-about"
+      }
+     },
+     {
+      "s": "The road was SLICK, and on slippery stones we fell.",
+      "a": "slippery",
+      "no": {
+       "road": "taps-what-it-is-about"
+      }
+     },
+     {
+      "s": "Please MEND my coat; Grandpa fixed yours last week.",
+      "a": "fixed",
+      "no": {
+       "coat": "taps-what-it-is-about"
+      }
+     },
+     {
+      "s": "The WEALTHY king, though rich, had holes in both socks.",
+      "a": "rich",
+      "no": {
+       "king": "taps-what-it-is-about"
+      }
+     },
+     {
+      "s": "A FEEBLE knock came, so weak that nobody heard.",
+      "a": "weak",
+      "no": {
+       "knock": "taps-what-it-is-about"
+      }
+     },
+     {
+      "s": "The soup was BLAND; such tasteless food needs salt.",
+      "a": "tasteless",
+      "no": {
+       "soup": "taps-what-it-is-about"
+      }
+     },
+     {
+      "s": "The FRAIL ladder was so breakable that nobody used it.",
+      "a": "breakable",
+      "no": {
+       "ladder": "taps-what-it-is-about"
+      }
+     },
+     {
+      "s": "The crowd grew SILENT, quiet as snow at night.",
+      "a": "quiet",
+      "no": {
+       "crowd": "taps-what-it-is-about"
+      }
+     },
+     {
+      "s": "They DEPART at six; the bus leaves from here.",
+      "a": "leaves",
+      "no": {
+       "bus": "taps-what-it-is-about"
+      }
+     },
+     {
+      "s": "She PONDERED it and thought until the candle went out.",
+      "a": "thought"
+     },
+     {
+      "s": "The puppy was DROWSY, so sleepy it fell over.",
+      "a": "sleepy",
+      "no": {
+       "puppy": "taps-what-it-is-about"
+      }
+     },
+     {
+      "s": "We found a CONCEALED door, hidden behind the clock.",
+      "a": "hidden",
+      "no": {
+       "door": "taps-what-it-is-about"
+      }
+     },
+     {
+      "s": "The test was SIMPLE; easy ones make me smile.",
+      "a": "easy",
+      "no": {
+       "test": "taps-what-it-is-about"
+      }
+     },
+     {
+      "s": "An ENTIRE cake is gone, the whole thing!",
+      "a": "whole",
+      "no": {
+       "cake": "taps-what-it-is-about"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "real-part-or-only-letters",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "part",
+    "groups": {
+     "un": "un- : it means not",
+     "re": "re- : it means again",
+     "no": "only letters"
+    },
+    "items": [
+     {
+      "t": "unhappy",
+      "g": "un",
+      "e": {
+       "re": "mixes-not-and-again",
+       "no": "overlooks-the-part"
+      }
+     },
+     {
+      "t": "reread",
+      "g": "re",
+      "e": {
+       "un": "mixes-not-and-again",
+       "no": "overlooks-the-part"
+      }
+     },
+     {
+      "t": "uncle",
+      "g": "no",
+      "e": {
+       "un": "looks-like-a-part",
+       "re": "looks-like-a-part"
+      }
+     },
+     {
+      "t": "unfair",
+      "g": "un",
+      "e": {
+       "re": "mixes-not-and-again",
+       "no": "overlooks-the-part"
+      }
+     },
+     {
+      "t": "refill",
+      "g": "re",
+      "e": {
+       "un": "mixes-not-and-again",
+       "no": "overlooks-the-part"
+      }
+     },
+     {
+      "t": "under",
+      "g": "no",
+      "e": {
+       "un": "looks-like-a-part",
+       "re": "looks-like-a-part"
+      }
+     },
+     {
+      "t": "unkind",
+      "g": "un",
+      "e": {
+       "re": "mixes-not-and-again",
+       "no": "overlooks-the-part"
+      }
+     },
+     {
+      "t": "rebuild",
+      "g": "re",
+      "e": {
+       "un": "mixes-not-and-again",
+       "no": "overlooks-the-part"
+      }
+     },
+     {
+      "t": "uniform",
+      "g": "no",
+      "e": {
+       "un": "looks-like-a-part",
+       "re": "looks-like-a-part"
+      }
+     },
+     {
+      "t": "unsafe",
+      "g": "un",
+      "e": {
+       "re": "mixes-not-and-again",
+       "no": "overlooks-the-part"
+      }
+     },
+     {
+      "t": "reheat",
+      "g": "re",
+      "e": {
+       "un": "mixes-not-and-again",
+       "no": "overlooks-the-part"
+      }
+     },
+     {
+      "t": "unicorn",
+      "g": "no",
+      "e": {
+       "un": "looks-like-a-part",
+       "re": "looks-like-a-part"
+      }
+     },
+     {
+      "t": "unclear",
+      "g": "un",
+      "e": {
+       "re": "mixes-not-and-again",
+       "no": "overlooks-the-part"
+      }
+     },
+     {
+      "t": "replay",
+      "g": "re",
+      "e": {
+       "un": "mixes-not-and-again",
+       "no": "overlooks-the-part"
+      }
+     },
+     {
+      "t": "union",
+      "g": "no",
+      "e": {
+       "un": "looks-like-a-part",
+       "re": "looks-like-a-part"
+      }
+     },
+     {
+      "t": "unlucky",
+      "g": "un",
+      "e": {
+       "re": "mixes-not-and-again",
+       "no": "overlooks-the-part"
+      }
+     },
+     {
+      "t": "repaint",
+      "g": "re",
+      "e": {
+       "un": "mixes-not-and-again",
+       "no": "overlooks-the-part"
+      }
+     },
+     {
+      "t": "unit",
+      "g": "no",
+      "e": {
+       "un": "looks-like-a-part",
+       "re": "looks-like-a-part"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "untrue",
+      "g": "un",
+      "e": {
+       "re": "mixes-not-and-again",
+       "no": "overlooks-the-part"
+      }
+     },
+     {
+      "t": "rewash",
+      "g": "re",
+      "e": {
+       "un": "mixes-not-and-again",
+       "no": "overlooks-the-part"
+      }
+     },
+     {
+      "t": "red",
+      "g": "no",
+      "e": {
+       "un": "looks-like-a-part",
+       "re": "looks-like-a-part"
+      }
+     },
+     {
+      "t": "unusual",
+      "g": "un",
+      "e": {
+       "re": "mixes-not-and-again",
+       "no": "overlooks-the-part"
+      }
+     },
+     {
+      "t": "reuse",
+      "g": "re",
+      "e": {
+       "un": "mixes-not-and-again",
+       "no": "overlooks-the-part"
+      }
+     },
+     {
+      "t": "rest",
+      "g": "no",
+      "e": {
+       "un": "looks-like-a-part",
+       "re": "looks-like-a-part"
+      }
+     },
+     {
+      "t": "uneven",
+      "g": "un",
+      "e": {
+       "re": "mixes-not-and-again",
+       "no": "overlooks-the-part"
+      }
+     },
+     {
+      "t": "retell",
+      "g": "re",
+      "e": {
+       "un": "mixes-not-and-again",
+       "no": "overlooks-the-part"
+      }
+     },
+     {
+      "t": "reptile",
+      "g": "no",
+      "e": {
+       "un": "looks-like-a-part",
+       "re": "looks-like-a-part"
+      }
+     },
+     {
+      "t": "unwell",
+      "g": "un",
+      "e": {
+       "re": "mixes-not-and-again",
+       "no": "overlooks-the-part"
+      }
+     },
+     {
+      "t": "rewrite",
+      "g": "re",
+      "e": {
+       "un": "mixes-not-and-again",
+       "no": "overlooks-the-part"
+      }
+     },
+     {
+      "t": "region",
+      "g": "no",
+      "e": {
+       "un": "looks-like-a-part",
+       "re": "looks-like-a-part"
+      }
+     },
+     {
+      "t": "unfinished",
+      "g": "un",
+      "e": {
+       "re": "mixes-not-and-again",
+       "no": "overlooks-the-part"
+      }
+     },
+     {
+      "t": "reopen",
+      "g": "re",
+      "e": {
+       "un": "mixes-not-and-again",
+       "no": "overlooks-the-part"
+      }
+     },
+     {
+      "t": "ready",
+      "g": "no",
+      "e": {
+       "un": "looks-like-a-part",
+       "re": "looks-like-a-part"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "unfriendly",
+      "g": "un",
+      "e": {
+       "re": "mixes-not-and-again",
+       "no": "overlooks-the-part"
+      }
+     },
+     {
+      "t": "restart",
+      "g": "re",
+      "e": {
+       "un": "mixes-not-and-again",
+       "no": "overlooks-the-part"
+      }
+     },
+     {
+      "t": "really",
+      "g": "no",
+      "e": {
+       "un": "looks-like-a-part",
+       "re": "looks-like-a-part"
+      },
+      "w": "w3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-words-from-my-book",
+   "can": "story",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "how": [
+      "while your child reads",
+      "while you read aloud and your child listens",
+      "while you both listen to a recorded story"
+     ],
+     "sign": [
+      "a slip of paper in the page",
+      "a note on a sheet: the word and the page or place"
+     ]
+    }
+   },
+   "materials": "a story that your child likes, slips of paper, a pencil | a dictionary, if you have one",
+   "setup": "{how}, mark words that are new: {sign} | three are enough; do not stop the story for them",
+   "ask": "at the end of the chapter go back to the three | for each: what happens there? which words nearby lean on it? does it have a part that you know? | your child says a meaning and puts it into the sentence | then check: ask, or look it up | ask: did you need this word to follow the story? | choose one of the three to use tomorrow",
+   "watch": [
+    {
+     "see": "says: I followed the story without it",
+     "means": "often true, and fine",
+     "next": "ask: what does the reader miss who skips it?"
+    },
+    {
+     "see": "the guess is near, not exact",
+     "means": "that is what the text can give",
+     "next": "say what is right in it, then add the rest"
+    },
+    {
+     "see": "finds no new word",
+     "means": "the book fits well, or your child reads over them",
+     "next": "choose one word yourself and ask for its meaning"
+    },
+    {
+     "see": "wants to stop at every word",
+     "means": "may be afraid of missing something",
+     "next": "say: finish the page; then we go back"
+    }
+   ],
+   "safety": "online dictionary: a grown-up opens the page and stays near"
+  },
+  {
+   "id": "act-it-from-the-sentence",
+   "can": "act",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "The old man hobbled to the door and held on to every chair.",
+      "word": "hobbled",
+      "mean": "walked with difficulty, unevenly"
+     },
+     {
+      "line": "Rosa beamed when she saw that her seed had sprouted.",
+      "word": "beamed",
+      "mean": "smiled all over her face"
+     },
+     {
+      "line": "The cat crouched behind the sofa, ready to jump.",
+      "word": "crouched",
+      "mean": "made itself low, with bent legs"
+     },
+     {
+      "line": "He shrugged. How should he know where the hat was?",
+      "word": "shrugged",
+      "mean": "lifted the shoulders to say: I do not know"
+     }
+    ]
+   },
+   "materials": "nothing",
+   "setup": "read aloud: {line} | the word: {word}",
+   "ask": "your child shows it, with the whole body, only the face, a hand or a toy | ask: which words in the sentence told you how to do it? | then you do it a little wrong on purpose; your child mends you | the meaning: {mean} | then your child says the word in a new sentence",
+   "watch": [
+    {
+     "see": "shows what fits the sentence",
+     "means": "has read the words around it",
+     "next": "ask: how would it look without the last part of the sentence?"
+    },
+    {
+     "see": "shows something else that fits, too",
+     "means": "the sentence allows it",
+     "next": "say: that fits; the word means something a little different"
+    },
+    {
+     "see": "does not want to act",
+     "means": "fine",
+     "next": "you act three ways, and your child chooses the right one"
+    }
+   ],
+   "safety": "clear the floor; sitting is just as good"
+  }
+ ],
+ "left_out": {
+  "made-up words and how sure one can be": "vocabulary-from-context and vocabulary-context-clues",
+  "unlock and undo, where un- turns a doing around": "a later page on word parts"
+ },
+ "sources": [
+  "https://www.readingrockets.org/blogs/shanahan-literacy/teaching-students-use-context (opened for the finished spec of vocabulary-context-clues, not again here)",
+  "https://www.readingrockets.org/topics/spelling-and-word-study/articles/root-words-roots-and-affixes (opened: un- means not, re- means again)",
+  "https://www.scholastic.com/content/dam/teachers/articles/migrated-files-in-body/prefixes.pdf (opened: take the letters away and see whether a known word is left; uncle; do not rely on word parts alone)"
+ ],
+ "lines": {
+  "partner": "one word is in capitals. which other word in the sentence tells what it means? tap it",
+  "partner.why": "the writer has said it twice; put the other word in place of the one in capitals, and the sentence still says the same",
+  "part": "look at the beginning of the word. what does it do?",
+  "part.un": "take un- away and a word is left; un- turns it around",
+  "part.re": "take re- away and a word is left; re- says that it is done once more",
+  "part.no": "take the first two letters away: no word is left that belongs to the meaning",
+  "part.w1": "it is a word, but a unit is not the opposite of it; the letters only look like the part",
+  "part.w2": "ady is no word; ready does not mean to do something again",
+  "part.w3": "ally is a word, but really has nothing to do with being an ally again; it comes from real"
+ }
+}

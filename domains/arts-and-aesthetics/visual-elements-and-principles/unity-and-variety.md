@@ -27,60 +27,80 @@ status: validated
 # Unity and Variety
 
 ## Core Idea
-Unity is the quality of wholeness or cohesion in a composition — the sense that all elements belong together and contribute to a single visual idea. Variety introduces differences within that unity to prevent monotony and sustain interest. The fundamental tension in composition is balancing unity (too much produces boredom) against variety (too much produces chaos). Devices for achieving unity include repetition of color, shape, or texture; proximity; continuation; and consistent value key. Variety is introduced through contrast, size change, and focal emphasis.
+Unity means that the parts of a picture look as if they belong together. They share something: a color, a shape, a size or a direction. Variety means that something is different, so that there is something to discover. Most pictures have both. How much of each depends on what you want: calm, lively or wild.
 
 ## How It's Best Learned
-Critique real artworks by asking: what creates unity here? What creates variety? Where does the balance tip toward chaos or boredom? Then revise a student composition that suffers from one extreme or the other.
+Cut or draw eight equal shapes and lay them in rows. That makes much unity. Use blunt scissors, sitting down. Paints, markers and glue are washable, not for eating, with the AP seal, no warning on the label and the words "conforms to ASTM D4236". No sprays. Now change one thing in some of the shapes, the color or the size. Look from a distance. Do they still belong together?
+
+Next change everything. What holds them together now? Go back until you like it. Then find the same in a blanket, a page of a book or a street. What is shared? What is different?
+
+Nobody can tell you the right amount, so say what you want the picture to be. You can hold the pencil in a hand, between your toes, in your mouth or in a holder. Thick crayons and big sheets are fine, and nobody judges how beautiful it is. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.
+
+If you are stuck, keep one thing the same, and change one other thing.
 
 ## Common Misconceptions
-- Unity means everything looks the same — true unity allows for significant variety as long as the elements relate cohesively to a controlling idea.
-- Variety is optional decoration — without variety, even a well-unified composition becomes static and forgettable.
+- Unity means that all is the same. It is enough that the parts share something.
+- Variety means anything goes. It is something different inside a family.
+- More variety is always better. A calm picture may need little.
+- There is one right amount. It depends on what you want to show.
 
 ## Questions
 
 ```yaml
-- question: "An artist paints a canvas filled with identical circles — same size, same color, same spacing, evenly distributed. Viewers find it flat and forgettable. What is the compositional diagnosis?"
+- question: "A sheet is full of equal red dots, in even rows. The artist wants one surprise, but it should stay one family. What fits?"
   type: multiple-choice
   options:
-    - "The composition lacks unity — the circles don't feel like they belong together"
-    - "The composition has unity but lacks variety — the sameness makes it static and gives the eye nothing to discover"
-    - "The composition has too much variety, which is overwhelming the viewer"
-    - "The composition lacks balance because the circles are distributed evenly"
+    - "More dots of the same kind"
+    - "One dot that is much bigger than the rest"
+    - "A new sheet with twelve quite different things on it"
+    - "A thicker frame around the whole sheet"
   answer: 1
-  explanation: "Perfect repetition without variation produces unity — everything coheres — but the absence of any variety removes the interest that holds attention. The eye has nothing to seek out, no focal point, no contrast, no visual surprise. The result is technically unified but dead. Adding even one significantly larger circle, or a change in value, would introduce enough variety to sustain engagement."
+  explanation: "It is still a red dot, so it belongs to the others, and yet it is different."
 
-- question: "A collage contains twelve unrelated objects in a dozen different colors, with no shared shapes, values, or directional forces. Viewers feel overwhelmed and confused. Which principle is violated?"
+- question: "You have glued twelve different things in twelve colors. You want them to look as if they belong together. What could you do?"
   type: multiple-choice
   options:
-    - "Variety — the artist used too many different elements when fewer would be more interesting"
-    - "Unity — without any cohesive quality connecting the elements, the composition feels like visual noise rather than a purposeful image"
-    - "Balance — the objects are not distributed evenly across the canvas"
-    - "Proportion — the objects vary too much in size relative to each other"
+    - "Add one more thing in a new color"
+    - "Give each of them the same blue edge"
+    - "Cut each one into another shape than before"
+    - "Turn the whole sheet upside down"
   answer: 1
-  explanation: "Maximum variety with no unifying principle produces chaos. Unity requires at least some shared quality — a repeated color, consistent value key, directional alignment, or proximity — that makes elements feel like they belong to the same composition. Without it, the viewer can find no resting point and no controlling idea to organize their perception."
+  explanation: "The blue edge is what they share. The same color, shape or direction can tie things together, too."
 
-- question: "A unified composition means all elements look the same — the same color, shape, and size."
+- question: "The parts of a picture belong together only if they are all exactly alike."
   type: true-false
   answer: false
-  explanation: "Unity means the elements feel cohesively related to a controlling idea, not that they are identical. Effective unity often allows significant variety — different sizes, colors, and shapes — as long as they share some quality (a repeated color accent, consistent value key, aligned edges, or proximity) that makes them feel like they belong together. Sameness is not unity; it is monotony."
+  explanation: "It is enough that they share something. Big and small ducks are one family, and different things in the same blue belong together, too."
 
-- question: "Without variety, even a well-unified composition can become static and fail to hold the viewer's attention."
+- question: "A row of equal waves can be just right for a calm picture."
   type: true-false
   answer: true
-  explanation: "Variety is not optional decoration — it is what gives the eye reasons to keep exploring. A composition that is coherent but has no points of difference, no focal emphasis, no contrast of size or value, offers the viewer nothing to discover after the first glance. Unity prevents chaos; variety prevents boredom. Both are essential."
+  explanation: "When all is alike, a picture looks calm. If you want surprise, change something. It depends on what you want."
 
-- question: "Why is the relationship between unity and variety described as a tension rather than one quality being simply better than the other?"
+- question: "How can a picture have unity and variety at the same time?"
   type: short-answer
-  answer: "Neither extreme succeeds. Too much unity with no variety produces monotony — the composition is coherent but static, with nothing to draw the eye or sustain interest. Too much variety with no unity produces chaos — the elements have no relationship to each other and the viewer cannot find coherence. Every successful composition must balance both: enough unity to feel whole, enough variety to remain alive."
-  explanation: "The word 'tension' captures that both forces are always active and pulling against each other. The artist's task is not to maximize one, but to find the point of productive balance — where the image feels inevitable (unified) and alive (varied) at the same time. This requires constantly asking both questions: Does everything belong? And does the eye have reasons to keep looking?"
+  answer: "One thing stays the same, such as the color, and another one changes, such as the size."
+  explanation: "Any example is right: a flock of the same bird in different sizes, or different animals in the same two colors."
 ```
 
 ## Explainer
 
-From your work with balance and contrast, you know how to distribute visual weight across a composition and how differences between elements create visual interest. Unity and variety represent the fundamental tension that governs how all those elements work together — or fail to. Think of it as a spectrum: at one extreme, a canvas painted entirely one shade of blue has perfect unity but zero variety, and it bores the viewer in seconds. At the other extreme, a collage of random clippings in every color, shape, and texture has maximum variety but no unity, and it overwhelms the viewer into confusion. Every successful composition lives somewhere between these extremes.
+Look at a family of ducks. All have the same shape, but one is big and some are small. You see at once that they belong together, and yet there is something to look at.
 
-**Unity** is achieved through devices that make elements feel related. The most powerful is **repetition**: when a curved shape appears in the outline of a vase, echoes in the arch of a doorway behind it, and recurs in the sweep of a draped cloth, those three disparate objects become a visual family. **Proximity** works similarly — elements placed near each other are perceived as belonging together, even if they differ in other ways. **Continuation** creates unity by aligning edges or directional forces so the eye flows smoothly from one element to the next. And a consistent **value key** (keeping most tones in the same range, whether predominantly light or predominantly dark) unifies the overall atmosphere.
+Belonging together is called **unity**. Being different is called **variety**.
 
-**Variety** is introduced through the same properties you studied in contrast: differences in size, shape, color, value, texture, and orientation. But variety is not the same as randomness. Effective variety is controlled — it introduces difference within a framework of relatedness. A composition of circles gains variety when one circle is significantly larger, or a different color, or placed in an unexpected position. The circle family provides unity; the differences within it provide variety. This is why pattern and repetition are listed among the prerequisites: you need to understand what "sameness" looks like before you can strategically break it.
+What can tie parts together? It can be the same color, the same shape, the same size or the same direction. Standing close to each other can do it, too.
 
-The practical test is intuitive but precise: look at a composition and ask two questions. First, does everything feel like it belongs in the same image? If not, unity is lacking — find the element that feels foreign and either integrate it (give it a shared color, value, or shape quality) or remove it. Second, does the image hold your attention for more than a moment? If not, variety is lacking — introduce a deliberate contrast or break in the prevailing visual logic to create a point of interest. The goal is a composition that feels both inevitable (nothing could be added or removed) and alive (the eye has reasons to keep exploring).
+What can make them different? Any of these can, when you change it.
+
+Here is a trick: keep one thing and change another. Draw all circles, but in many sizes. Or draw all sorts of things, but only in blue and white.
+
+When all is alike, a picture looks calm and even, like waves or tiles. When all is different, it looks lively and wild, like a fair. Both can be just right.
+
+Ask two things about your picture. Do the parts belong together as much as I want? Is there as much to discover as I want?
+
+If not, change one thing and look again.
+
+Other people may like another mix. You decide about your picture.
+
+You can hold the pencil in a hand, between your toes, in your mouth or in a holder. Thick crayons and big sheets are fine, and nobody judges how beautiful it is.

@@ -1,0 +1,939 @@
+{
+ "topic": "treble-clef-introduction",
+ "understand": {
+  "job": "five lines alone say no names; the clef at the front tells which line is which note",
+  "g": "the treble clef curls around line 2, and that line is G; from there one can count to all the others",
+  "order": "each step from line to space to line is the next letter; after G comes A again",
+  "count": "lines and spaces are counted from the bottom",
+  "beyond": "more notes stand above and below on short extra lines; middle C has one below the staff",
+  "others": "other clefs, such as the bass clef, give the lines other names",
+  "help": "counting from G always works; sayings are only a help; nobody is timed"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "names the lines and spaces with a treble clef"
+  },
+  "step": {
+   "claim": "explain",
+   "does": "counts up or down from a note that is known"
+  },
+  "read": {
+   "claim": "recognize",
+   "does": "reads a row of notes as letters"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "draws a staff with clef and notes in the right places"
+  },
+  "own": {
+   "claim": "transfer",
+   "does": "writes a word in notes for somebody to read"
+  }
+ },
+ "errors": {
+  "mixes-up-a-place": {
+   "looks": "reads one note as a neighbor or mixes up a line and a space",
+   "suggests": "they stand close together",
+   "next": "find line 2, that is G, and count from there"
+  },
+  "counts-the-start-too": {
+   "looks": "counts the note where one starts as the first step",
+   "suggests": "the start does not count",
+   "next": "put a finger on the start, then take the first step"
+  },
+  "goes-the-other-way": {
+   "looks": "goes down in place of up, or up in place of down",
+   "suggests": "the letters are more used to going forward",
+   "next": "say the letters while a finger climbs the staff"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a close neighbor of the right answer",
+   "suggests": "may be settling on the first one that seems to fit",
+   "next": "read all three, then try each one before choosing"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer the clue does not fit",
+   "suggests": "may be new, or a guess",
+   "next": "read the clue again and say in own words what it tells"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-its-name",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "ask": "name",
+    "pairs": [
+     {
+      "q": "on line 1",
+      "a": "E",
+      "near": [
+       "F",
+       "G"
+      ]
+     },
+     {
+      "q": "on line 2, where the clef curls",
+      "a": "G",
+      "near": [
+       "F",
+       "A"
+      ]
+     },
+     {
+      "q": "on line 3, the middle line",
+      "a": "B",
+      "near": [
+       "A",
+       "C"
+      ]
+     },
+     {
+      "q": "on line 4",
+      "a": "D",
+      "near": [
+       "C",
+       "E"
+      ]
+     },
+     {
+      "q": "in space 1",
+      "a": "F",
+      "near": [
+       "E",
+       "G"
+      ]
+     },
+     {
+      "q": "in space 2, just above line 2",
+      "a": "A",
+      "near": [
+       "G",
+       "B"
+      ]
+     },
+     {
+      "q": "in space 3, just above line 3",
+      "a": "C",
+      "near": [
+       "B",
+       "D"
+      ]
+     },
+     {
+      "q": "in space 4, just below line 5",
+      "a": "E",
+      "near": [
+       "D",
+       "F"
+      ]
+     },
+     {
+      "q": "on line 5, the top line",
+      "a": "F",
+      "near": [
+       "E",
+       "G"
+      ]
+     },
+     {
+      "q": "on the short extra line below the staff",
+      "a": "C",
+      "near": [
+       "D",
+       "E"
+      ],
+      "w": "p1"
+     },
+     {
+      "q": "just below line 1, with no extra line",
+      "a": "D",
+      "near": [
+       "C",
+       "E"
+      ]
+     },
+     {
+      "q": "just above line 5",
+      "a": "G",
+      "near": [
+       "F",
+       "A"
+      ]
+     },
+     {
+      "q": "in the space between line 1 and line 2",
+      "a": "F",
+      "near": [
+       "E",
+       "G"
+      ]
+     },
+     {
+      "q": "in the space between line 2 and line 3",
+      "a": "A",
+      "near": [
+       "G",
+       "B"
+      ]
+     },
+     {
+      "q": "in the space between line 3 and line 4",
+      "a": "C",
+      "near": [
+       "B",
+       "D"
+      ]
+     },
+     {
+      "q": "in the space between line 4 and line 5",
+      "a": "E",
+      "near": [
+       "D",
+       "F"
+      ]
+     },
+     {
+      "q": "on the lowest of the five lines",
+      "a": "E",
+      "near": [
+       "D",
+       "F"
+      ]
+     },
+     {
+      "q": "on the line just above the middle line",
+      "a": "D",
+      "near": [
+       "C",
+       "E"
+      ]
+     },
+     {
+      "q": "on the line just below the middle line",
+      "a": "G",
+      "near": [
+       "F",
+       "A"
+      ]
+     },
+     {
+      "q": "in the lowest of the four spaces",
+      "a": "F",
+      "near": [
+       "E",
+       "G"
+      ]
+     },
+     {
+      "q": "in the highest of the four spaces",
+      "a": "E",
+      "near": [
+       "D",
+       "F"
+      ]
+     },
+     {
+      "q": "on the highest of the five lines",
+      "a": "F",
+      "near": [
+       "E",
+       "G"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "up-and-down-the-letters",
+   "can": "step",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "step",
+    "items": [
+     {
+      "id": "f5d",
+      "show": "Start on F. Go down 5 steps.",
+      "a": "A",
+      "no": {
+       "B": "counts-the-start-too",
+       "D": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "g3d",
+      "show": "Start on G. Go down 3 steps.",
+      "a": "D",
+      "no": {
+       "E": "counts-the-start-too",
+       "C": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "a3d",
+      "show": "Start on A. Go down 3 steps.",
+      "a": "E",
+      "no": {
+       "F": "counts-the-start-too",
+       "D": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "e2d",
+      "show": "Start on E. Go down 2 steps.",
+      "a": "C",
+      "no": {
+       "D": "counts-the-start-too",
+       "G": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "g2d",
+      "show": "Start on G. Go down 2 steps.",
+      "a": "E",
+      "no": {
+       "F": "counts-the-start-too",
+       "B": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "c2d",
+      "show": "Start on C. Go down 2 steps.",
+      "a": "A",
+      "no": {
+       "B": "counts-the-start-too",
+       "E": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "f3u",
+      "show": "Start on F. Go up 3 steps.",
+      "a": "B",
+      "no": {
+       "A": "counts-the-start-too",
+       "C": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "b3d",
+      "show": "Start on B. Go down 3 steps.",
+      "a": "F",
+      "no": {
+       "G": "counts-the-start-too",
+       "E": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "d3d",
+      "show": "Start on D. Go down 3 steps.",
+      "a": "A",
+      "no": {
+       "B": "counts-the-start-too",
+       "G": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "e3d",
+      "show": "Start on E. Go down 3 steps.",
+      "a": "B",
+      "no": {
+       "C": "counts-the-start-too",
+       "A": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "d5u",
+      "show": "Start on D. Go up 5 steps.",
+      "a": "B",
+      "no": {
+       "A": "counts-the-start-too",
+       "F": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "d3u",
+      "show": "Start on D. Go up 3 steps.",
+      "a": "G",
+      "no": {
+       "F": "counts-the-start-too",
+       "A": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "c2u",
+      "show": "Start on C. Go up 2 steps.",
+      "a": "E",
+      "no": {
+       "D": "counts-the-start-too",
+       "A": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "c3u",
+      "show": "Start on C. Go up 3 steps.",
+      "a": "F",
+      "no": {
+       "E": "counts-the-start-too",
+       "G": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "g5d",
+      "show": "Start on G. Go down 5 steps.",
+      "a": "B",
+      "no": {
+       "C": "counts-the-start-too",
+       "E": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "a5u",
+      "show": "Start on A. Go up 5 steps.",
+      "a": "F",
+      "no": {
+       "E": "counts-the-start-too",
+       "C": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "b3u",
+      "show": "Start on B. Go up 3 steps.",
+      "a": "E",
+      "no": {
+       "D": "counts-the-start-too",
+       "F": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "f3d",
+      "show": "Start on F. Go down 3 steps.",
+      "a": "C",
+      "no": {
+       "D": "counts-the-start-too",
+       "B": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "f5u",
+      "show": "Start on F. Go up 5 steps.",
+      "a": "D",
+      "no": {
+       "C": "counts-the-start-too",
+       "A": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "g2u",
+      "show": "Start on G. Go up 2 steps.",
+      "a": "B",
+      "no": {
+       "A": "counts-the-start-too",
+       "E": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "g5u",
+      "show": "Start on G. Go up 5 steps.",
+      "a": "E",
+      "no": {
+       "D": "counts-the-start-too",
+       "B": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "b5u",
+      "show": "Start on B. Go up 5 steps.",
+      "a": "G",
+      "no": {
+       "F": "counts-the-start-too",
+       "D": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "b5d",
+      "show": "Start on B. Go down 5 steps.",
+      "a": "D",
+      "no": {
+       "E": "counts-the-start-too",
+       "G": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "f2d",
+      "show": "Start on F. Go down 2 steps.",
+      "a": "D",
+      "no": {
+       "E": "counts-the-start-too",
+       "A": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "a5d",
+      "show": "Start on A. Go down 5 steps.",
+      "a": "C",
+      "no": {
+       "D": "counts-the-start-too",
+       "F": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "a3u",
+      "show": "Start on A. Go up 3 steps.",
+      "a": "D",
+      "no": {
+       "C": "counts-the-start-too",
+       "E": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "c5u",
+      "show": "Start on C. Go up 5 steps.",
+      "a": "A",
+      "no": {
+       "G": "counts-the-start-too",
+       "E": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "c3d",
+      "show": "Start on C. Go down 3 steps.",
+      "a": "G",
+      "no": {
+       "A": "counts-the-start-too",
+       "F": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "d5d",
+      "show": "Start on D. Go down 5 steps.",
+      "a": "F",
+      "no": {
+       "G": "counts-the-start-too",
+       "B": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "a2d",
+      "show": "Start on A. Go down 2 steps.",
+      "a": "F",
+      "no": {
+       "G": "counts-the-start-too",
+       "C": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "c5d",
+      "show": "Start on C. Go down 5 steps.",
+      "a": "E",
+      "no": {
+       "F": "counts-the-start-too",
+       "A": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "a2u",
+      "show": "Start on A. Go up 2 steps.",
+      "a": "C",
+      "no": {
+       "B": "counts-the-start-too",
+       "F": "goes-the-other-way"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-word-is-it",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "word",
+    "items": [
+     {
+      "id": "wbag",
+      "show": "From left to right: line 3, space 2, line 2.",
+      "a": "BAG",
+      "no": {
+       "BAD": "mixes-up-a-place",
+       "BEG": "mixes-up-a-place"
+      }
+     },
+     {
+      "id": "wbed",
+      "show": "From left to right: line 3, space 4, line 4.",
+      "a": "BED",
+      "no": {
+       "BAD": "mixes-up-a-place",
+       "FED": "mixes-up-a-place"
+      }
+     },
+     {
+      "id": "wface",
+      "show": "From left to right: space 1, space 2, space 3, space 4.",
+      "a": "FACE",
+      "no": {
+       "CAFE": "mixes-up-a-place",
+       "FADE": "mixes-up-a-place"
+      }
+     },
+     {
+      "id": "wcage",
+      "show": "From left to right: space 3, space 2, line 2, line 1.",
+      "a": "CAGE",
+      "no": {
+       "CAFE": "mixes-up-a-place",
+       "EDGE": "mixes-up-a-place"
+      }
+     },
+     {
+      "id": "wbead",
+      "show": "From left to right: line 3, line 1, space 2, line 4.",
+      "a": "BEAD",
+      "no": {
+       "DEAF": "mixes-up-a-place",
+       "FEED": "mixes-up-a-place"
+      }
+     },
+     {
+      "id": "wdeaf",
+      "show": "From left to right: line 4, space 4, space 2, space 1.",
+      "a": "DEAF",
+      "no": {
+       "BEAD": "mixes-up-a-place",
+       "DEED": "mixes-up-a-place"
+      }
+     },
+     {
+      "id": "wedge",
+      "show": "From left to right: space 4, line 4, line 2, line 1.",
+      "a": "EDGE",
+      "no": {
+       "CAGE": "mixes-up-a-place",
+       "FEED": "mixes-up-a-place"
+      }
+     },
+     {
+      "id": "wace",
+      "show": "From left to right: space 2, space 3, space 4.",
+      "a": "ACE",
+      "no": {
+       "AGE": "mixes-up-a-place",
+       "FEE": "mixes-up-a-place"
+      }
+     },
+     {
+      "id": "wage",
+      "show": "From left to right: space 2, line 2, line 1.",
+      "a": "AGE",
+      "no": {
+       "ACE": "mixes-up-a-place",
+       "EGG": "mixes-up-a-place"
+      }
+     },
+     {
+      "id": "wcab",
+      "show": "From left to right: space 3, space 2, line 3.",
+      "a": "CAB",
+      "no": {
+       "DAB": "mixes-up-a-place",
+       "CAD": "mixes-up-a-place"
+      }
+     },
+     {
+      "id": "wfed",
+      "show": "From left to right: space 1, line 1, line 4.",
+      "a": "FED",
+      "no": {
+       "BED": "mixes-up-a-place",
+       "FEE": "mixes-up-a-place"
+      }
+     },
+     {
+      "id": "wfade",
+      "show": "From left to right: line 5, space 2, line 4, space 4.",
+      "a": "FADE",
+      "no": {
+       "FACE": "mixes-up-a-place",
+       "CAGE": "mixes-up-a-place"
+      }
+     },
+     {
+      "id": "wbeef",
+      "show": "From left to right: line 3, line 1, space 4, line 5.",
+      "a": "BEEF",
+      "no": {
+       "FEED": "mixes-up-a-place",
+       "BEAD": "mixes-up-a-place"
+      }
+     },
+     {
+      "id": "wdab",
+      "show": "From left to right: line 4, space 2, line 3.",
+      "a": "DAB",
+      "no": {
+       "CAB": "mixes-up-a-place",
+       "DAD": "mixes-up-a-place"
+      }
+     },
+     {
+      "id": "wegg",
+      "show": "From left to right: line 1, line 2, line 2.",
+      "a": "EGG",
+      "no": {
+       "AGE": "mixes-up-a-place",
+       "BEG": "mixes-up-a-place"
+      }
+     },
+     {
+      "id": "wcafe",
+      "show": "From left to right: space 3, space 2, space 1, line 1.",
+      "a": "CAFE",
+      "no": {
+       "CAGE": "mixes-up-a-place",
+       "FACE": "mixes-up-a-place"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-staff-of-my-own",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "G",
+      "where": "on line 2",
+      "b": "A",
+      "w2": "in the space above it"
+     },
+     {
+      "a": "G",
+      "where": "on line 2",
+      "b": "F",
+      "w2": "in the space below it"
+     },
+     {
+      "a": "E",
+      "where": "on line 1",
+      "b": "F",
+      "w2": "in the space above it"
+     },
+     {
+      "a": "B",
+      "where": "on line 3, the middle one",
+      "b": "C",
+      "w2": "in the space above it"
+     }
+    ]
+   },
+   "materials": "a large sheet, a ruler, a pencil; for big lines: a big sheet or tape on the floor, and a large jar lid as the note",
+   "setup": "your child draws five lines, as far apart as a finger is wide, or you draw them",
+   "ask": "number the lines from the bottom | put the clef at the front: a curl around line 2, then up over the top and down through it; it need not look like print | the curl says: here lives G | draw {a} {where}, then {b} {w2} | a note on a line has the line through its middle; a note in a space touches the lines above and below | a stem goes up on the right side of a low note, down on the left side of a high one; on line 3 it mostly goes down, but up is not wrong | say the letters while you climb",
+   "watch": [
+    {
+     "see": "counts from the bottom and starts at G",
+     "means": "has the anchor",
+     "next": "ask: where would the next G be?"
+    },
+    {
+     "see": "counts from the top",
+     "means": "a page is read from the top",
+     "next": "say: low notes live low; start at the ground floor"
+    },
+    {
+     "see": "the clef looks odd",
+     "means": "everybody’s does",
+     "next": "ask only: which line does it curl around?"
+    },
+    {
+     "see": "finger-wide lines are too narrow",
+     "means": "for feet, mouths or big crayons",
+     "next": "use a big sheet on the floor, or tape for the lines, and a large jar lid for the note"
+    }
+   ],
+   "safety": "the lid is too big to fit into a mouth, never a coin or a bottle cap: choking risk; tape on the floor, not string"
+  },
+  {
+   "id": "a-word-in-notes",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "word": [
+      "BAG",
+      "CAB",
+      "EGG",
+      "BED",
+      "FACE",
+      "BEAD",
+      "CAGE"
+     ]
+    }
+   },
+   "materials": "a staff on paper with a treble clef, a pencil; or a big staff on the floor and large jar lids as notes",
+   "setup": "the first word: {word}",
+   "ask": "your child writes it in notes, one after the other | you read it: I count from G ... | then you write one for your child | which letters can never be in such a word? why? | some letters have two places on the staff: find both E and both F | play or sing it if you can: every word is a small tune | nobody is timed",
+   "watch": [
+    {
+     "see": "counts from G each time",
+     "means": "a sure way",
+     "next": "ask: which ones do you know by now without counting?"
+    },
+    {
+     "see": "uses a saying for the lines",
+     "means": "helps many",
+     "next": "make up a new one together with words your child likes"
+    },
+    {
+     "see": "wants a letter such as S",
+     "means": "music has only A to G",
+     "next": "say: after G it begins again with A"
+    },
+    {
+     "see": "mirrors or swaps two notes",
+     "means": "common, and no sign of anything by itself",
+     "next": "number them, and point as you read"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "naming notes against the clock": "a race helps nobody to understand",
+  "bass clef": "bass-clef pages",
+  "reading high C and beyond": "only the notes next to the staff are named"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Clef",
+  "https://en.wikipedia.org/wiki/Stem_(music) (opened: stems on the middle line usually point down, may point either way)"
+ ],
+ "lines": {
+  "name": "a staff with a treble clef; lines and spaces are counted from the bottom. which note is it?",
+  "name.why": "line 2 is G, because the clef curls around it; count from there, line, space, line, one letter for each step",
+  "name.p1": "this one is middle C; the note between it and line 1 is D",
+  "step.f5d": "where do you arrive? one step is the next line or space, so the next letter",
+  "step.f5d.why": "F, E, D, C, B, A; the start is not a step, and G and A are neighbors",
+  "step.g3d": "where do you arrive? one step is the next line or space, so the next letter",
+  "step.g3d.why": "G, F, E, D; the start is not a step, and G and A are neighbors",
+  "step.a3d": "where do you arrive? one step is the next line or space, so the next letter",
+  "step.a3d.why": "A, G, F, E; the start is not a step, and G and A are neighbors",
+  "step.e2d": "where do you arrive? one step is the next line or space, so the next letter",
+  "step.e2d.why": "E, D, C; the start is not a step, and G and A are neighbors",
+  "step.g2d": "where do you arrive? one step is the next line or space, so the next letter",
+  "step.g2d.why": "G, F, E; the start is not a step, and G and A are neighbors",
+  "step.c2d": "where do you arrive? one step is the next line or space, so the next letter",
+  "step.c2d.why": "C, B, A; the start is not a step, and G and A are neighbors",
+  "step.f3u": "where do you arrive? one step is the next line or space, so the next letter",
+  "step.f3u.why": "F, G, A, B; the start is not a step, and G and A are neighbors",
+  "step.b3d": "where do you arrive? one step is the next line or space, so the next letter",
+  "step.b3d.why": "B, A, G, F; the start is not a step, and G and A are neighbors",
+  "step.d3d": "where do you arrive? one step is the next line or space, so the next letter",
+  "step.d3d.why": "D, C, B, A; the start is not a step, and G and A are neighbors",
+  "step.e3d": "where do you arrive? one step is the next line or space, so the next letter",
+  "step.e3d.why": "E, D, C, B; the start is not a step, and G and A are neighbors",
+  "step.d5u": "where do you arrive? one step is the next line or space, so the next letter",
+  "step.d5u.why": "D, E, F, G, A, B; the start is not a step, and G and A are neighbors",
+  "step.d3u": "where do you arrive? one step is the next line or space, so the next letter",
+  "step.d3u.why": "D, E, F, G; the start is not a step, and G and A are neighbors",
+  "step.c2u": "where do you arrive? one step is the next line or space, so the next letter",
+  "step.c2u.why": "C, D, E; the start is not a step, and G and A are neighbors",
+  "step.c3u": "where do you arrive? one step is the next line or space, so the next letter",
+  "step.c3u.why": "C, D, E, F; the start is not a step, and G and A are neighbors",
+  "step.g5d": "where do you arrive? one step is the next line or space, so the next letter",
+  "step.g5d.why": "G, F, E, D, C, B; the start is not a step, and G and A are neighbors",
+  "step.a5u": "where do you arrive? one step is the next line or space, so the next letter",
+  "step.a5u.why": "A, B, C, D, E, F; the start is not a step, and G and A are neighbors",
+  "step.b3u": "where do you arrive? one step is the next line or space, so the next letter",
+  "step.b3u.why": "B, C, D, E; the start is not a step, and G and A are neighbors",
+  "step.f3d": "where do you arrive? one step is the next line or space, so the next letter",
+  "step.f3d.why": "F, E, D, C; the start is not a step, and G and A are neighbors",
+  "step.f5u": "where do you arrive? one step is the next line or space, so the next letter",
+  "step.f5u.why": "F, G, A, B, C, D; the start is not a step, and G and A are neighbors",
+  "step.g2u": "where do you arrive? one step is the next line or space, so the next letter",
+  "step.g2u.why": "G, A, B; the start is not a step, and G and A are neighbors",
+  "step.g5u": "where do you arrive? one step is the next line or space, so the next letter",
+  "step.g5u.why": "G, A, B, C, D, E; the start is not a step, and G and A are neighbors",
+  "step.b5u": "where do you arrive? one step is the next line or space, so the next letter",
+  "step.b5u.why": "B, C, D, E, F, G; the start is not a step, and G and A are neighbors",
+  "step.b5d": "where do you arrive? one step is the next line or space, so the next letter",
+  "step.b5d.why": "B, A, G, F, E, D; the start is not a step, and G and A are neighbors",
+  "step.f2d": "where do you arrive? one step is the next line or space, so the next letter",
+  "step.f2d.why": "F, E, D; the start is not a step, and G and A are neighbors",
+  "step.a5d": "where do you arrive? one step is the next line or space, so the next letter",
+  "step.a5d.why": "A, G, F, E, D, C; the start is not a step, and G and A are neighbors",
+  "step.a3u": "where do you arrive? one step is the next line or space, so the next letter",
+  "step.a3u.why": "A, B, C, D; the start is not a step, and G and A are neighbors",
+  "step.c5u": "where do you arrive? one step is the next line or space, so the next letter",
+  "step.c5u.why": "C, D, E, F, G, A; the start is not a step, and G and A are neighbors",
+  "step.c3d": "where do you arrive? one step is the next line or space, so the next letter",
+  "step.c3d.why": "C, B, A, G; the start is not a step, and G and A are neighbors",
+  "step.d5d": "where do you arrive? one step is the next line or space, so the next letter",
+  "step.d5d.why": "D, C, B, A, G, F; the start is not a step, and G and A are neighbors",
+  "step.a2d": "where do you arrive? one step is the next line or space, so the next letter",
+  "step.a2d.why": "A, G, F; the start is not a step, and G and A are neighbors",
+  "step.c5d": "where do you arrive? one step is the next line or space, so the next letter",
+  "step.c5d.why": "C, B, A, G, F, E; the start is not a step, and G and A are neighbors",
+  "step.a2u": "where do you arrive? one step is the next line or space, so the next letter",
+  "step.a2u.why": "A, B, C; the start is not a step, and G and A are neighbors",
+  "word.wbag": "notes on a staff with a treble clef; lines and spaces are counted from the bottom. which word do they spell?",
+  "word.wbag.why": "line 3 B, space 2 A, line 2 G",
+  "word.wbed": "notes on a staff with a treble clef; lines and spaces are counted from the bottom. which word do they spell?",
+  "word.wbed.why": "line 3 B, space 4 E, line 4 D",
+  "word.wface": "notes on a staff with a treble clef; lines and spaces are counted from the bottom. which word do they spell?",
+  "word.wface.why": "space 1 F, space 2 A, space 3 C, space 4 E",
+  "word.wcage": "notes on a staff with a treble clef; lines and spaces are counted from the bottom. which word do they spell?",
+  "word.wcage.why": "space 3 C, space 2 A, line 2 G, line 1 E",
+  "word.wbead": "notes on a staff with a treble clef; lines and spaces are counted from the bottom. which word do they spell?",
+  "word.wbead.why": "line 3 B, line 1 E, space 2 A, line 4 D",
+  "word.wdeaf": "notes on a staff with a treble clef; lines and spaces are counted from the bottom. which word do they spell?",
+  "word.wdeaf.why": "line 4 D, space 4 E, space 2 A, space 1 F",
+  "word.wedge": "notes on a staff with a treble clef; lines and spaces are counted from the bottom. which word do they spell?",
+  "word.wedge.why": "space 4 E, line 4 D, line 2 G, line 1 E",
+  "word.wace": "notes on a staff with a treble clef; lines and spaces are counted from the bottom. which word do they spell?",
+  "word.wace.why": "space 2 A, space 3 C, space 4 E",
+  "word.wage": "notes on a staff with a treble clef; lines and spaces are counted from the bottom. which word do they spell?",
+  "word.wage.why": "space 2 A, line 2 G, line 1 E",
+  "word.wcab": "notes on a staff with a treble clef; lines and spaces are counted from the bottom. which word do they spell?",
+  "word.wcab.why": "space 3 C, space 2 A, line 3 B",
+  "word.wfed": "notes on a staff with a treble clef; lines and spaces are counted from the bottom. which word do they spell?",
+  "word.wfed.why": "space 1 F, line 1 E, line 4 D",
+  "word.wfade": "notes on a staff with a treble clef; lines and spaces are counted from the bottom. which word do they spell?",
+  "word.wfade.why": "line 5 F, space 2 A, line 4 D, space 4 E",
+  "word.wbeef": "notes on a staff with a treble clef; lines and spaces are counted from the bottom. which word do they spell?",
+  "word.wbeef.why": "line 3 B, line 1 E, space 4 E, line 5 F",
+  "word.wdab": "notes on a staff with a treble clef; lines and spaces are counted from the bottom. which word do they spell?",
+  "word.wdab.why": "line 4 D, space 2 A, line 3 B",
+  "word.wegg": "notes on a staff with a treble clef; lines and spaces are counted from the bottom. which word do they spell?",
+  "word.wegg.why": "line 1 E, line 2 G, line 2 G",
+  "word.wcafe": "notes on a staff with a treble clef; lines and spaces are counted from the bottom. which word do they spell?",
+  "word.wcafe.why": "space 3 C, space 2 A, space 1 F, line 1 E"
+ }
+}

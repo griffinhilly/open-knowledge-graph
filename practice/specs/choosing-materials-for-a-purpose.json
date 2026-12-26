@@ -1,0 +1,719 @@
+{
+ "topic": "choosing-materials-for-a-purpose",
+ "understand": {
+  "start": "write down what the thing must do, for whom and where, before you look at materials",
+  "fail": "a poor choice fails in its own way: water gets in, heat gets through, it cracks, it sags",
+  "trade": "every choice gives something up: price, weight, time it lasts, trash it leaves; so people who need different things choose differently",
+  "parts": "one thing can need different materials for its parts",
+  "test": "a fair test changes only the material; the numbers then help to choose"
+ },
+ "can": {
+  "fail": {
+   "claim": "explain",
+   "does": "says how a poor choice of material lets its user down"
+  },
+  "trade": {
+   "claim": "produce",
+   "does": "chooses inside a budget and says what is given up"
+  },
+  "test": {
+   "claim": "produce",
+   "does": "plans a fair test and chooses from the result"
+  },
+  "user": {
+   "claim": "transfer",
+   "does": "fits the material to the person"
+  }
+ },
+ "errors": {
+  "one-property-only": {
+   "looks": "looks at one property and forgets what else the job asks",
+   "suggests": "may stop at the first good point",
+   "next": "ask: what else must it do, all day long?"
+  },
+  "strongest-is-best": {
+   "looks": "takes the strongest, hardest or dearest one",
+   "suggests": "may think more is always better",
+   "next": "ask: what does this job not need at all?"
+  },
+  "mixes-the-failures": {
+   "looks": "names another way of failing",
+   "suggests": "the thing may be poor in more than one way, or the words are new",
+   "next": "ask: what happens in the first minute of use? act it out"
+  },
+  "unfair-test": {
+   "looks": "does not see that two things were changed at once",
+   "suggests": "may look only at the result",
+   "next": "ask: what else was different between the two?"
+  },
+  "ignores-the-user": {
+   "looks": "forgets who will use it",
+   "suggests": "may think of one user only",
+   "next": "ask: who holds it, and where?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be a guess, or the groups are new",
+   "next": "read the reason together, then ask for one more thing that belongs there"
+  }
+ },
+ "lines": {
+  "fail": "somebody made this out of the wrong stuff | what goes wrong?",
+  "fail.wet": "this stuff soaks up water or lets it through, and the job is a wet one",
+  "fail.heat": "metal, or one thin layer, passes heat along quickly, and this job is to slow heat down",
+  "fail.crack": "this stuff is brittle: it breaks from a knock or a bend instead of giving way",
+  "fail.sag": "this stuff is floppy, and the job needs something stiff",
+  "choose.bag": "which one fits?",
+  "choose.bag.why": "9 kilograms is more than paper can hold; a bag that tears is no bargain",
+  "choose.cup": "why might paper be a fair choice here?",
+  "choose.cup.why": "the job is short, outdoors and for many; for every day at home the answer would be another one",
+  "choose.fair": "does this show that wool is better?",
+  "choose.fair.why": "material and number of layers both changed, so nobody knows which one did it",
+  "choose.chair": "which one would you pick?",
+  "choose.chair.why": "strong enough is enough; after that the weight decides, for somebody has to carry it",
+  "choose.two": "why two materials?",
+  "choose.two.why": "the bottom must pass heat on, and the handle must hold it back",
+  "choose.spoon": "which one do the notes point to?",
+  "choose.spoon.why": "for this job hard is a bad point: a harder thing scratches a softer one",
+  "choose.who": "who is right?",
+  "choose.who.why": "there is no best material without a job and a person",
+  "choose.rope": "which point matters most?",
+  "choose.rope.why": "first ask what the place will do to the material",
+  "choose.pane": "why is that sensible?",
+  "choose.pane.why": "a window has to be clear, keep rain out and be made in big sheets at a fair price; more hardness adds nothing",
+  "choose.worn": "what did the first test leave out?",
+  "choose.worn.why": "a test should be like the real job, also in time",
+  "choose.fix": "what is the smartest change?",
+  "choose.fix.why": "shape counts too: a folded edge makes a thin sheet much stiffer",
+  "choose.sock": "can one material be best for both?",
+  "choose.sock.why": "they share one need and differ in another"
+ },
+ "tasks": [
+  {
+   "id": "how-does-it-fail",
+   "can": "fail",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "fail",
+    "groups": {
+     "wet": "water gets in",
+     "heat": "heat gets through",
+     "crack": "it cracks",
+     "sag": "it sags"
+    },
+    "items": [
+     {
+      "t": "Rain boots knitted from wool",
+      "g": "wet",
+      "e": {
+       "heat": "mixes-the-failures",
+       "crack": "mixes-the-failures",
+       "sag": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "A garden mailbox of cardboard",
+      "g": "wet",
+      "e": {
+       "heat": "mixes-the-failures",
+       "crack": "mixes-the-failures",
+       "sag": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "A shower curtain of paper towels",
+      "g": "wet",
+      "e": {
+       "heat": "mixes-the-failures",
+       "crack": "mixes-the-failures",
+       "sag": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "A bath boat of felt",
+      "g": "wet",
+      "e": {
+       "heat": "mixes-the-failures",
+       "crack": "mixes-the-failures",
+       "sag": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "A tent roof of loose cotton gauze",
+      "g": "wet",
+      "e": {
+       "heat": "mixes-the-failures",
+       "crack": "mixes-the-failures",
+       "sag": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "A bowl for cold soup, folded from newspaper",
+      "g": "wet",
+      "e": {
+       "heat": "mixes-the-failures",
+       "crack": "mixes-the-failures",
+       "sag": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "An umbrella of tissue paper",
+      "g": "wet",
+      "e": {
+       "heat": "mixes-the-failures",
+       "crack": "mixes-the-failures",
+       "sag": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "A dog house roof of thick cardboard",
+      "g": "wet",
+      "e": {
+       "heat": "mixes-the-failures",
+       "crack": "mixes-the-failures",
+       "sag": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "A swim bag of bath towel cloth",
+      "g": "wet",
+      "e": {
+       "heat": "mixes-the-failures",
+       "crack": "mixes-the-failures",
+       "sag": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "A cooking pot with a bare steel handle",
+      "g": "heat",
+      "e": {
+       "wet": "mixes-the-failures",
+       "crack": "mixes-the-failures",
+       "sag": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "Oven mitts sewn from foil",
+      "g": "heat",
+      "e": {
+       "wet": "mixes-the-failures",
+       "crack": "mixes-the-failures",
+       "sag": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "A picnic cooler with thin tin walls",
+      "g": "heat",
+      "e": {
+       "wet": "mixes-the-failures",
+       "crack": "mixes-the-failures",
+       "sag": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "A cocoa mug of thin steel, one layer",
+      "g": "heat",
+      "e": {
+       "wet": "mixes-the-failures",
+       "crack": "mixes-the-failures",
+       "sag": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "A copper knob on a pan lid",
+      "g": "heat",
+      "e": {
+       "wet": "mixes-the-failures",
+       "crack": "mixes-the-failures",
+       "sag": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "A thin iron tray as a mat under hot pans",
+      "g": "heat",
+      "e": {
+       "wet": "mixes-the-failures",
+       "crack": "mixes-the-failures",
+       "sag": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "A baking dish handle of bare aluminum",
+      "g": "heat",
+      "e": {
+       "wet": "mixes-the-failures",
+       "crack": "mixes-the-failures",
+       "sag": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "A winter hut with walls of sheet metal",
+      "g": "heat",
+      "e": {
+       "wet": "mixes-the-failures",
+       "crack": "mixes-the-failures",
+       "sag": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "An ice cream box of thin aluminum",
+      "g": "heat",
+      "e": {
+       "wet": "mixes-the-failures",
+       "crack": "mixes-the-failures",
+       "sag": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "A hammer head of glass",
+      "g": "crack",
+      "e": {
+       "wet": "mixes-the-failures",
+       "heat": "mixes-the-failures",
+       "sag": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "A jump rope of dry spaghetti",
+      "g": "crack",
+      "e": {
+       "wet": "mixes-the-failures",
+       "heat": "mixes-the-failures",
+       "sag": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "A baby plate of thin china",
+      "g": "crack",
+      "e": {
+       "wet": "mixes-the-failures",
+       "heat": "mixes-the-failures",
+       "sag": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "Shoe soles of window glass",
+      "g": "crack",
+      "e": {
+       "wet": "mixes-the-failures",
+       "heat": "mixes-the-failures",
+       "sag": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "A ruler of chalk",
+      "g": "crack",
+      "e": {
+       "wet": "mixes-the-failures",
+       "heat": "mixes-the-failures",
+       "sag": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "A dog toy of pottery",
+      "g": "crack",
+      "e": {
+       "wet": "mixes-the-failures",
+       "heat": "mixes-the-failures",
+       "sag": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "A bouncy ball of clay, baked hard",
+      "g": "crack",
+      "e": {
+       "wet": "mixes-the-failures",
+       "heat": "mixes-the-failures",
+       "sag": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "A bed spring of glass",
+      "g": "crack",
+      "e": {
+       "wet": "mixes-the-failures",
+       "heat": "mixes-the-failures",
+       "sag": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "A playground swing seat of roof tile",
+      "g": "crack",
+      "e": {
+       "wet": "mixes-the-failures",
+       "heat": "mixes-the-failures",
+       "sag": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "A bookshelf board of foam rubber",
+      "g": "sag",
+      "e": {
+       "wet": "mixes-the-failures",
+       "heat": "mixes-the-failures",
+       "crack": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "A walking stick of garden hose",
+      "g": "sag",
+      "e": {
+       "wet": "mixes-the-failures",
+       "heat": "mixes-the-failures",
+       "crack": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "A table top of stretched cloth",
+      "g": "sag",
+      "e": {
+       "wet": "mixes-the-failures",
+       "heat": "mixes-the-failures",
+       "crack": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "A ruler of yarn",
+      "g": "sag",
+      "e": {
+       "wet": "mixes-the-failures",
+       "heat": "mixes-the-failures",
+       "crack": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "Chair legs of bath sponge",
+      "g": "sag",
+      "e": {
+       "wet": "mixes-the-failures",
+       "heat": "mixes-the-failures",
+       "crack": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "A broomstick of rubber",
+      "g": "sag",
+      "e": {
+       "wet": "mixes-the-failures",
+       "heat": "mixes-the-failures",
+       "crack": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "A tent pole of soft string",
+      "g": "sag",
+      "e": {
+       "wet": "mixes-the-failures",
+       "heat": "mixes-the-failures",
+       "crack": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "A flagpole of rolled felt",
+      "g": "sag",
+      "e": {
+       "wet": "mixes-the-failures",
+       "heat": "mixes-the-failures",
+       "crack": "mixes-the-failures"
+      }
+     },
+     {
+      "t": "A lunch tray of thin rubber sheet",
+      "g": "sag",
+      "e": {
+       "wet": "mixes-the-failures",
+       "heat": "mixes-the-failures",
+       "crack": "mixes-the-failures"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "read-the-test",
+   "can": "trade",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "choose",
+    "items": [
+     {
+      "id": "bag",
+      "show": "Bag test (made-up numbers). Paper: holds 4 kilograms, costs 10 cents. Cloth: holds 12 kilograms, costs 2 dollars. You carry 9 kilograms of books every day.",
+      "a": "Cloth, it holds enough",
+      "no": {
+       "Paper, it is cheaper": "one-property-only",
+       "Either one will do the job": "one-property-only"
+      }
+     },
+     {
+      "id": "cup",
+      "show": "A cup for one party of 40 people in the park. Glass looks best. Paper is light and does not shatter. Steel lasts for years and costs much.",
+      "a": "Light, cheap and safe for one day",
+      "no": {
+       "Paper is the strongest of the three": "strongest-is-best",
+       "Paper lasts longer than steel": "one-property-only"
+      }
+     },
+     {
+      "id": "fair",
+      "show": "Wool was wrapped twice around one ice cube. Foil was wrapped once around another. The wool one lasted longer.",
+      "a": "No, the layers were not equal",
+      "no": {
+       "Yes, the wool ice cube won": "unfair-test",
+       "No, ice cannot be used in tests": "unfair-test"
+      }
+     },
+     {
+      "id": "chair",
+      "show": "A chair for the beach must be carried far. Oak is strong and heavy. Aluminum tubes are strong enough and light.",
+      "a": "Aluminum tubes",
+      "no": {
+       "Oak, as stronger is always better": "strongest-is-best",
+       "Oak, since weight does not matter": "one-property-only"
+      }
+     },
+     {
+      "id": "two",
+      "show": "A frying pan has a steel bottom and a wooden handle.",
+      "a": "Each part has its own job",
+      "no": {
+       "Steel was too dear for all of it": "one-property-only",
+       "Wood makes the food cook faster": "one-property-only"
+      }
+     },
+     {
+      "id": "spoon",
+      "show": "Three spoons for a nonstick pan. Steel: scratches the pan. Thin plastic: gets soft in the heat. Wood: does neither.",
+      "a": "Wood, it has no bad mark",
+      "no": {
+       "Steel, it is the hardest": "strongest-is-best",
+       "Thin plastic, it bends best": "one-property-only"
+      }
+     },
+     {
+      "id": "who",
+      "show": "Mia wants a light plastic plate. Her uncle wants a china plate that does not scratch. Both know that china can break.",
+      "a": "Both, they need different things",
+      "no": {
+       "Mia, as plastic is always best": "ignores-the-user",
+       "Her uncle, as china costs more": "strongest-is-best"
+      }
+     },
+     {
+      "id": "rope",
+      "show": "A rope will lie in sea water for a year. Cotton rope is soft in the hand and rots when wet. Nylon rope does not rot.",
+      "a": "What sea water does to it",
+      "no": {
+       "How soft it feels on day one": "one-property-only",
+       "Which color it has in the shop": "one-property-only"
+      }
+     },
+     {
+      "id": "pane",
+      "show": "A diamond is much harder than glass. Still, windows are made of glass.",
+      "a": "Glass is hard enough for this",
+      "no": {
+       "Diamond would let no light in": "one-property-only",
+       "Glass is harder when it is thin": "strongest-is-best"
+      }
+     },
+     {
+      "id": "worn",
+      "show": "A cardboard bird feeder worked well for a week. After two weeks of rain it fell apart.",
+      "a": "Weeks of wet weather",
+      "no": {
+       "The color of the cardboard": "one-property-only",
+       "How much birds weigh": "one-property-only"
+      }
+     },
+     {
+      "id": "fix",
+      "show": "A toy bridge of thin plastic holds the cars, but bends down in the middle.",
+      "a": "Fold the edges up to make it stiffer",
+      "no": {
+       "Buy a harder plastic of the same shape and paint it": "strongest-is-best",
+       "Use a heavier car": "one-property-only"
+      }
+     },
+     {
+      "id": "sock",
+      "show": "A sock should bend with the foot, take up sweat and not scratch. A shoe sole should bend, grip and keep out water.",
+      "a": "No, one takes up water and one must not",
+      "no": {
+       "Yes, both have to bend, and that settles it": "one-property-only",
+       "Yes, both are worn on the foot all day long": "ignores-the-user"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "quiet-box",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "stuff": "a thick towel, one sheet of kitchen foil and one sheet of newspaper",
+      "r": "the towel usually wins: soft, thick stuff swallows sound; one thin sheet does little",
+      "also": "be wiped clean every day"
+     },
+     {
+      "stuff": "one sheet of newspaper, five sheets of newspaper and a wool sweater",
+      "r": "more layers help a bit, and the thick wool usually helps most",
+      "also": "cost nothing"
+     },
+     {
+      "stuff": "bubble wrap, a bath towel and a sheet of cardboard",
+      "r": "the towel is usually the quietest; the others hold back less",
+      "also": "be light enough to carry"
+     }
+    ]
+   },
+   "materials": "a shoe box with a lid | a phone or a kitchen timer that plays the same soft tone | {stuff} | tape for marks on the floor | paper and pencil",
+   "setup": "say the job: a box that keeps a sound in | your child writes a bet: first, second, last | wrap the phone in one stuff at a time, close the box, always put it in the same place",
+   "ask": "ask first: what must be the same each time? | the tone, how loud it is, the box, the place, the room | your child walks away from the box until the tone cannot be heard any more, and marks the spot | the shorter the way, the better the stuff | usual result: {r} | ask: which would you choose if it also had to {also}? | then your child writes one line of advice: use ... because ...",
+   "watch": [
+    {
+     "see": "names two things to keep the same",
+     "means": "plans a fair test",
+     "next": "ask: what did we not keep the same? how could we do it better?"
+    },
+    {
+     "see": "chooses the hardest one",
+     "means": "may think strong means good at everything",
+     "next": "ask: what must it do here? does being hard help with that?"
+    },
+    {
+     "see": "two stuffs come out alike",
+     "means": "the marks are close, or the room is noisy",
+     "next": "ask: is no difference a result too? try each one twice more"
+    }
+   ],
+   "safety": "a soft tone, never held at an ear | your child walks, and does not walk backward | plastic such as bubble wrap never over a face | foil edges are sharp: fold them in | take the phone out right after: wrapped up it gets warm"
+  },
+  {
+   "id": "ten-points-to-spend",
+   "can": "trade",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "a school bag for heavy books and rainy days",
+      "list": "bag: paper 1 point, tears; cotton 4, strong, soaks up rain; coated nylon 7, strong, keeps rain out | straps: string 1, cuts into the shoulder; wide cotton 3; padded 6",
+      "one": "coated nylon and wide cotton straps, 10 points: dry books, less soft shoulders"
+     },
+     {
+      "job": "a bench for a park in a town with snow",
+      "list": "seat: untreated pine 2 points, rots in some years; oak 5, lasts long, heavy; steel 7, lasts, icy cold to sit on | legs: pine 1, rots in wet ground; concrete 3, heavy; steel 5",
+      "one": "oak seat and concrete legs, 8 points: heavy to move, but it stays there anyway"
+     },
+     {
+      "job": "a lunch box for a hiking trip",
+      "list": "box: cardboard 1 point, soft when wet; hard plastic 4, light; steel 7, tough, heavier | seal: none 0; rubber ring 3, keeps juice in; two rings and a clip 6",
+      "one": "hard plastic with a rubber ring, 7 points: light and tight, though it can crack in a fall"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say: you have ten points to build {job} | read the list aloud, or write it down: {list}",
+   "ask": "your child draws the thing, chooses one from each part and adds the points | ask: what did you give up to get this? | ask: who might choose differently, and why? | one good answer: {one} | others are fine when the reason fits the job | then take away three points: what would you change first?",
+   "watch": [
+    {
+     "see": "chooses by looks or by the highest price",
+     "means": "may not have asked yet what the job needs",
+     "next": "say: it is raining and you are late. what happens to it now?"
+    },
+    {
+     "see": "names what was given up",
+     "means": "sees that every choice has a price",
+     "next": "ask: how long would it have to last to be worth its points?"
+    },
+    {
+     "see": "goes over ten points",
+     "means": "a slip in adding, or everything seemed needed",
+     "next": "add again together; ask: which need is the least important?"
+    }
+   ],
+   "safety": "paper only: nothing is built or sat on"
+  },
+  {
+   "id": "one-thing-two-people",
+   "can": "user",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a drinking cup",
+      "a": "a hiker who carries everything",
+      "b": "a grandparent whose hands shake",
+      "ans": "hiker: light metal or plastic; grandparent: tough plastic, easy to grip, with two handles"
+     },
+     {
+      "thing": "a blanket",
+      "a": "somebody who sleeps outdoors in damp nights",
+      "b": "somebody whose skin itches from wool",
+      "ans": "outdoors: wool or fleece, for they still keep warm when a little damp; itchy skin: soft cotton or fleece"
+     },
+     {
+      "thing": "a chair",
+      "a": "a school with 300 pupils",
+      "b": "somebody who sits and reads for hours",
+      "ans": "school: hard plastic and steel, easy to wipe and stack; reader: wood or steel frame with foam and cloth"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "choose who speaks for whom: one of you is {a}, the other is {b} | both want {thing}",
+   "ask": "each of you tells the maker, in three sentences, what it must do and what must never happen | then change over: your child is the maker and names the material for each | possible answer: {ans} | ask: which property do both need? which one only you? | ask: is there one that would do for both? what would each give up?",
+   "watch": [
+    {
+     "see": "gives both the same",
+     "means": "may think of the thing and not of the person",
+     "next": "say one sentence as the other person: then I cannot use it, because ..."
+    },
+    {
+     "see": "invents a new material",
+     "means": "thinking like a maker",
+     "next": "ask: what must it be able to do? is there something that comes close?"
+    }
+   ],
+   "safety": "talk and drawing only"
+  }
+ ],
+ "left_out": {
+  "match a property to a job": "covered by choosing-materials",
+  "bending and breaking tests": "covered by materials-and-strength-testing",
+  "keeping a hot drink hot": "hot water is not for a child",
+  "wrapping ice": "the hands-on card stands in melting-and-freezing"
+ },
+ "sources": [
+  "https://www.sfi.ie/site-files/primary-science/media/pdfs/col/keeping_ice_lollies_cool.pdf (opened)",
+  "the numbers and points in the test tables are made up"
+ ]
+}

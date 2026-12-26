@@ -1,0 +1,159 @@
+{
+ "title": "Vitamins and minerals",
+ "intro": "Your child is learning that the body needs vitamins and minerals in small amounts and cannot do without them. Each has its own jobs, no one food has them all, and pills are medicine.",
+ "errors": {
+  "one-fits-all": {
+   "means": "Your child may think they can stand in for each other, since they are all called vitamins.",
+   "next": "Ask, \"Can a drummer play the flute part?\""
+  },
+  "more-is-better": {
+   "means": "Your child may think a double amount helps twice, which is true for many things.",
+   "next": "Ask, \"Is a plant twice as well with ten times the water?\""
+  },
+  "pills-like-food": {
+   "means": "Your child may think pills are food or candy, since some look and taste like candy.",
+   "next": "Say, \"They are medicine, and only a grown-up gives them.\""
+  },
+  "needs-a-lot": {
+   "means": "Your child may think important means that one needs a lot, since bones and blood seem big.",
+   "next": "Say, \"Iron for one day is less than a grain of rice weighs.\""
+  },
+  "wrong-food": {
+   "means": "Your child may link it to another food, since many foods hold several.",
+   "next": "Ask, \"Which one is it best known for?\" Say the reason."
+  },
+  "one-superfood": {
+   "means": "Your child may think one food has all of them, since some foods are praised like that.",
+   "next": "Ask, \"What does an orange not have?\" (Hardly any iron.)"
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be mixing up two that are alike.",
+   "next": "Put both side by side and ask, \"What does only this one do?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to your child, or a guess.",
+   "next": "Read the reason together and find it in the lesson."
+  },
+  "wrong-group": {
+   "means": "It may be a guess, or the groups may be new to your child.",
+   "next": "Read the reason together, then ask for one more thing that belongs in that group."
+  }
+ },
+ "tasks": {
+  "who-does-what": {
+   "title": "Who does what?",
+   "about": "This checks whether your child can link a clue to the vitamin or mineral."
+  },
+  "best-known-for": {
+   "title": "Best known for",
+   "about": "This checks whether your child can name what a food is well known for."
+  },
+  "vitamin-sense": {
+   "title": "Vitamin sense",
+   "about": "This checks whether your child can explain small amounts, variety and why more is not better."
+  },
+  "radio-play": {
+   "title": "Radio play",
+   "materials": "Nothing is needed.",
+   "setup": "One of you is {a}, the other is {b}. You meet in the blood and argue who is needed more.",
+   "say": "Each says three sentences: what I do, where I come from, what goes wrong without me. Facts to use: {pt}. Then a third voice, the body, answers, \"Why do I need both?\" Change parts and play it again. Ask, \"Which of you two is needed in the bigger amount? Does that make it more important?\"",
+   "watch": [
+    {
+     "see": "Finds that both are needed.",
+     "means": "That is the point of the game.",
+     "next": "Ask, \"Is there a pair that works together?\""
+    },
+    {
+     "see": "Makes up a job.",
+     "means": "Your child may be mixing up two of them.",
+     "next": "Look it up together in the lesson."
+    }
+   ],
+   "safety": "Do not talk about who in the family lacks what. Worries belong to a doctor.",
+   "values": {
+    "calcium is the building stuff, vitamin D helps the body take it in; without either one bones cannot grow well": "calcium is the building stuff and vitamin D helps the body take it in, and without either one bones cannot grow well",
+    "iron helps blood to carry oxygen; vitamin C helps the body to take in iron from plants, and heals cuts": "iron helps blood to carry oxygen, while vitamin C helps the body to take in iron from plants and heals cuts",
+    "A helps the eyes in dim light; K helps blood to stop flowing from a cut; neither can do the other's job": "A helps the eyes in dim light, K helps blood to stop flowing from a cut, and neither can do the other's job"
+   }
+  },
+  "menu-for-a-guest": {
+   "title": "Menu for a guest",
+   "materials": "Paper and pencils.",
+   "setup": "Say, \"Tomorrow comes {g}.\" The menu should have foods known for {need}.",
+   "say": "Your child draws breakfast, lunch and supper with foods that your family can get and likes. Write at each food what it brings. Ideas: {i}. Ask, \"Is there one food that would do it all? What would you change if two of these foods were not in the shop?\" Frozen and canned foods count too.",
+   "watch": [
+    {
+     "see": "Repeats one food all day.",
+     "means": "Your child may think one good food is enough.",
+     "next": "Ask, \"What is still missing?\""
+    },
+    {
+     "see": "Swaps foods when one is not there.",
+     "means": "Your child knows that there are many ways.",
+     "next": "Ask, \"Which foods do people in other countries use for this?\""
+    }
+   ],
+   "safety": "Ask about food allergies before a real meal. No food is good or bad, and make no remarks about bodies or weight. Cooking is a grown-up's job.",
+   "values": {
+    "lentils or beans with peppers; yogurt, or tofu set with calcium": "lentils or beans with peppers, and yogurt or tofu set with calcium",
+    "soy drink with added calcium, canned fish with bones, kale; berries, orange or cabbage": "soy drink with added calcium, canned fish with bones or kale, then berries, orange or cabbage",
+    "carrot or pumpkin soup, sweet potato; beans or beef with it": "carrot or pumpkin soup or sweet potato, with beans or beef"
+   }
+  },
+  "where-does-the-bottle-stand": {
+   "title": "Where does the bottle stand?",
+   "materials": "Paper with the number 1-800-222-1222 in large print, for the wall or the phone.",
+   "setup": "Sit down together, calm and with no pills in sight. Read aloud: {c}",
+   "say": "Ask, \"What do you do first? What next?\" A good answer: {a}. Ask, \"Why are these no candy?\" Then your child says in one sentence what vitamins from food do that a pill cannot. Save the number in your phone now, and hang the paper up.",
+   "watch": [
+    {
+     "see": "Would take only one.",
+     "means": "Your child thinks a little cannot hurt.",
+     "next": "Say, \"Nobody can see how much is in it. Always ask first.\""
+    },
+    {
+     "see": "Tells a grown-up first.",
+     "means": "That is just right.",
+     "next": "Ask, \"And if I am in the shower?\" Practice: knock, shout, go to a neighbor or call."
+    }
+   ],
+   "safety": "Vitamin and iron pills are medicine, and only a grown-up gives them. The bottle stands up high and out of sight. If somebody swallowed some, or maybe did, call Poison Help 1-800-222-1222 at once, day or night. Do not wait for signs, and never make the person throw up. Call 911 if the person collapses, has a seizure, has trouble breathing or cannot be woken. Show no real pills.",
+   "values": {
+    "do not touch or taste; call a grown-up, who puts it up high and out of sight": "do not touch or taste, and call a grown-up, who puts it up high and out of sight",
+    "shout for a grown-up at once, who calls Poison Help 1-800-222-1222, also if he looks well; no waiting, no making him throw up": "shout for a grown-up at once, who calls Poison Help 1-800-222-1222, also if he looks well, with no waiting and no making him throw up",
+    "say no, thank you, and tell a grown-up; medicine is only for the person it was given to": "say no, thank you, and tell a grown-up, because medicine is only for the person it was given to"
+   }
+  }
+ },
+ "lines": {
+  "vit": "Which vitamin or mineral is this? Tap one. Then tap the check mark.",
+  "vit.why": "Each vitamin and mineral has jobs of its own.",
+  "vitfood": "Many foods hold several. Which one of these four is it well known for? Tap one. Then tap the check mark.",
+  "vitfood.c": "Fresh fruit such as citrus and berries, and peppers and cabbage, are rich in vitamin C.",
+  "vitfood.ca": "Milk foods, small fish eaten with their bones, and foods with calcium added give much calcium.",
+  "vitfood.fe": "Beans, lentils, red meat and shellfish give much iron.",
+  "vitfood.a": "Dark orange vegetables hold a coloring that the body turns into vitamin A.",
+  "vsense.same": "What is wrong? Tap one. Then tap the check mark.",
+  "vsense.same.why": "Each has jobs of its own. Oranges hold hardly any iron.",
+  "vsense.small": "What does this show? Tap one. Then tap the check mark.",
+  "vsense.small.why": "Small amounts are enough, and large ones of iron are poison.",
+  "vsense.gummy": "What do you do? Tap one. Then tap the check mark.",
+  "vsense.gummy.why": "They are medicine. A grown-up gives them, and they belong up high and out of sight.",
+  "vsense.store": "Which can pile up if somebody takes too many pills? Tap one. Then tap the check mark.",
+  "vsense.store.why": "What is stored can add up to a harmful amount.",
+  "vsense.all": "What is a good answer? Tap one. Then tap the check mark.",
+  "vsense.all.why": "Milk has calcium but little iron. Lentils have iron but no vitamin B12. Together they do more.",
+  "vsense.energy": "So what do B vitamins do? Tap one. Then tap the check mark.",
+  "vsense.energy.why": "Energy comes from food. Some vitamins help to get it out.",
+  "vsense.milk": "Where else could calcium come from? Tap one. Then tap the check mark.",
+  "vsense.milk.why": "Kale, tofu set with calcium and canned fish with bones have it too. With an allergy her family and doctor plan it.",
+  "vsense.help": "Which meal uses that? Tap one. Then tap the check mark.",
+  "vsense.help.why": "Beans bring the iron, and peppers bring the vitamin C.",
+  "vsense.who": "What is right? Tap one. Then tap the check mark.",
+  "vsense.who.why": "Who needs a pill, and how much, is for a doctor and a grown-up to say.",
+  "vsense.rock": "Where do minerals come from in the first place? Tap one. Then tap the check mark.",
+  "vsense.rock.why": "Rock crumbles, water dissolves a little of it, and roots take it up.",
+  "vsense.swallow": "What must happen? Tap one. Then tap the check mark.",
+  "vsense.swallow.why": "The number is 1-800-222-1222, day and night. Do not wait for signs."
+ }
+}

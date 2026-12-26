@@ -1,0 +1,1227 @@
+{
+ "topic": "using-a-balance",
+ "understand": {
+  "level": "a balance is level when both sides hold equally much mass",
+  "add": "the mass of the thing is all the known masses together",
+  "way": "begin near your guess: too heavy, take some off; too light, add some",
+  "zero": "before you start: empty pans must be level, or the reading is wrong",
+  "both": "take the same away from both sides, and it stays level",
+  "moon": "on the Moon both sides get lighter alike, so the balance shows the same; a spring scale shows less there",
+  "float": "it needs gravity all the same: floating in a space station, a balance does not work"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "adds up the known masses, also when one lies beside the thing"
+  },
+  "steer": {
+   "claim": "recognize",
+   "does": "knows what to do next from the way the beam leans"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "finds what spoils a weighing and says why a balance compares"
+  },
+  "build": {
+   "claim": "transfer",
+   "does": "builds and checks a balance, then weighs with coins"
+  },
+  "puzzle": {
+   "claim": "produce",
+   "does": "plans which masses make a given mass"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds the fault in the notes of a weighing"
+  }
+ },
+ "errors": {
+  "other-guess": {
+   "looks": "picks an answer that does not fit the story",
+   "suggests": "may be a guess, or a word that is new",
+   "next": "ask: which words in the story helped you?"
+  },
+  "biggest-only": {
+   "looks": "takes only the biggest mass",
+   "suggests": "the biggest one stands out",
+   "next": "ask: which of them are holding the thing up?"
+  },
+  "forgets-one": {
+   "looks": "leaves out one of the masses",
+   "suggests": "a slip in adding",
+   "next": "touch each one as you add"
+  },
+  "counts-pieces": {
+   "looks": "counts the pieces instead of the grams",
+   "suggests": "counting comes first",
+   "next": "ask: is a 50 gram piece worth the same as a 1 gram piece?"
+  },
+  "which-way": {
+   "looks": "mixes up which side is heavier",
+   "suggests": "down looks like less",
+   "next": "ask: what does a seesaw do with the heavier child?"
+  },
+  "adds-when-too-heavy": {
+   "looks": "adds more to the side that is already down",
+   "suggests": "may look at the thing and not at the beam",
+   "next": "ask: which side is low now?"
+  },
+  "both-sides": {
+   "looks": "adds masses that lie on the side of the thing",
+   "suggests": "all the masses look alike",
+   "next": "ask: which ones help the thing, and which ones work against it?"
+  },
+  "moon-changes": {
+   "looks": "thinks the balance shows less on the Moon",
+   "suggests": "things weigh less there",
+   "next": "ask: do the brass masses get lighter there as well?"
+  },
+  "no-gravity-needed": {
+   "looks": "thinks a balance works anywhere",
+   "suggests": "the page used to say so",
+   "next": "ask: what pulls a pan down?"
+  },
+  "skips-zero": {
+   "looks": "starts with crooked pans",
+   "suggests": "wants to begin",
+   "next": "ask: is it level with nothing on it?"
+  }
+ },
+ "lines": {
+  "red.a0": "what is the mass of the pinecone?",
+  "red.a0.why": "200 + 20 + 10 = 230: all the masses on the right together",
+  "red.a1": "what is the mass of the toy car?",
+  "red.a1.why": "10 + 5 + 1 = 16: all the masses on the right together",
+  "red.a2": "what is the mass of the spoon?",
+  "red.a2.why": "50 + 20 + 10 + 1 = 81: all the masses on the right together",
+  "red.b3": "what is the mass of the cup?",
+  "red.b3.why": "right side: 100 + 2 + 1 = 103; take away the 5 grams that lie beside it: 98",
+  "red.a4": "what is the mass of the shell?",
+  "red.a4.why": "100 + 10 + 1 = 111: all the masses on the right together",
+  "red.a5": "what is the mass of the pencil box?",
+  "red.a5.why": "50 + 10 + 5 = 65: all the masses on the right together",
+  "red.a6": "what is the mass of the stone?",
+  "red.a6.why": "200 + 50 + 5 = 255: all the masses on the right together",
+  "red.b7": "what is the mass of the key ring?",
+  "red.b7.why": "right side: 100 + 50 + 2 = 152; take away the 10 grams that lie beside it: 142",
+  "red.a8": "what is the mass of the wooden block?",
+  "red.a8.why": "20 + 2 + 1 = 23: all the masses on the right together",
+  "red.a9": "what is the mass of the small book?",
+  "red.a9.why": "50 + 2 + 1 = 53: all the masses on the right together",
+  "red.a10": "what is the mass of the pinecone?",
+  "red.a10.why": "200 + 50 + 10 = 260: all the masses on the right together",
+  "red.b11": "what is the mass of the toy car?",
+  "red.b11.why": "right side: 100 + 50 + 10 + 5 = 165; take away the 2 grams that lie beside it: 163",
+  "red.a12": "what is the mass of the spoon?",
+  "red.a12.why": "20 + 5 + 1 = 26: all the masses on the right together",
+  "red.a13": "what is the mass of the cup?",
+  "red.a13.why": "100 + 2 + 1 = 103: all the masses on the right together",
+  "red.a14": "what is the mass of the shell?",
+  "red.a14.why": "200 + 20 + 10 + 2 = 232: all the masses on the right together",
+  "red.b15": "what is the mass of the pencil box?",
+  "red.b15.why": "right side: 100 + 50 + 10 + 1 = 161; take away the 2 grams that lie beside it: 159",
+  "red.a16": "what is the mass of the stone?",
+  "red.a16.why": "200 + 100 + 20 = 320: all the masses on the right together",
+  "red.a18": "what is the mass of the wooden block?",
+  "red.a18.why": "200 + 50 + 2 + 1 = 253: all the masses on the right together",
+  "red.b19": "what is the mass of the small book?",
+  "red.b19.why": "right side: 100 + 50 + 10 + 5 = 165; take away the 1 grams that lie beside it: 164",
+  "red.a20": "what is the mass of the pinecone?",
+  "red.a20.why": "200 + 20 + 2 = 222: all the masses on the right together",
+  "red.a21": "what is the mass of the toy car?",
+  "red.a21.why": "50 + 20 + 10 = 80: all the masses on the right together",
+  "red.a22": "what is the mass of the candle?",
+  "red.a22.why": "100 + 50 + 2 = 152: all the masses on the right together",
+  "red.b23": "what is the mass of the cup?",
+  "red.b23.why": "right side: 100 + 50 + 10 + 2 = 162; take away the 20 grams that lie beside it: 142",
+  "red.a24": "what is the mass of the shell?",
+  "red.a24.why": "200 + 100 + 50 + 10 = 360: all the masses on the right together",
+  "red.a26": "what is the mass of the stone?",
+  "red.a26.why": "50 + 20 + 10 + 2 = 82: all the masses on the right together",
+  "red.b27": "what is the mass of the key ring?",
+  "red.b27.why": "right side: 200 + 20 + 2 = 222; take away the 10 grams that lie beside it: 212",
+  "red.a28": "what is the mass of the wooden block?",
+  "red.a28.why": "10 + 5 + 2 = 17: all the masses on the right together",
+  "red.a29": "what is the mass of the small book?",
+  "red.a29.why": "200 + 5 + 1 = 206: all the masses on the right together",
+  "red.a30": "what is the mass of the pinecone?",
+  "red.a30.why": "5 + 2 + 1 = 8: all the masses on the right together",
+  "red.b31": "what is the mass of the toy car?",
+  "red.b31.why": "right side: 200 + 10 + 5 = 215; take away the 20 grams that lie beside it: 195",
+  "red.a32": "what is the mass of the spoon?",
+  "red.a32.why": "50 + 20 + 5 + 1 = 76: all the masses on the right together",
+  "red.a33": "what is the mass of the cup?",
+  "red.a33.why": "200 + 20 + 1 = 221: all the masses on the right together",
+  "red.a34": "what is the mass of the shell?",
+  "red.a34.why": "20 + 5 + 2 + 1 = 28: all the masses on the right together",
+  "red.b35": "what is the mass of the pencil box?",
+  "red.b35.why": "right side: 100 + 50 + 1 = 151; take away the 5 grams that lie beside it: 146",
+  "nxt": "the thing lies on the left, the known masses on the right; what do you do next?",
+  "nxt.a": "the thing is heavier than the masses so far, so its side is down",
+  "nxt.t": "the masses are heavier than the thing, so their side is down",
+  "nxt.r": "both sides are level, so they hold equally much",
+  "nxt.r1": "the arrow of this balance leans to the heavier side",
+  "nxt.r2": "the arrow of this balance leans to the heavier side",
+  "tru.zero": "what first?",
+  "tru.zero.why": "or the balance adds a mistake to every reading",
+  "tru.zero2": "how will your number be?",
+  "tru.zero2.why": "the right pan already has some help, so you need fewer masses there",
+  "tru.moon": "what happens there?",
+  "tru.moon.why": "gravity pulls six times less on both sides alike",
+  "tru.spring": "what does it show?",
+  "tru.spring.why": "a spring feels the pull of gravity, and that is weaker there",
+  "tru.station": "what does the balance do?",
+  "tru.station.why": "a balance needs something that pulls both pans down",
+  "tru.swap": "what should a good balance do?",
+  "tru.swap.why": "this is a good test: if it now leans, the balance is not fair",
+  "tru.finger": "what is wrong?",
+  "tru.finger.why": "wait until it rests by itself",
+  "tru.order": "which one do you try first?",
+  "tru.order.why": "begin near your guess; then the small ones do the rest",
+  "tru.both": "what now?",
+  "tru.both.why": "both sides have lost equally much",
+  "tru.between": "what do you write?",
+  "tru.between.why": "every tool has a smallest step; an honest note says so",
+  "tru.clay": "what happens?",
+  "tru.clay.why": "the shape has changed, not how much clay there is",
+  "tru.foam": "what does that tell you?",
+  "tru.foam.why": "a balance compares mass; it knows nothing about size",
+  "tru.hang": "is it fair?",
+  "tru.hang.why": "farther out counts more, as on a seesaw",
+  "tru.wind": "what do you do?",
+  "tru.wind.why": "moving air pushes the pans",
+  "tru.coins": "what is its mass?",
+  "tru.coins.why": "7 × 5 = 35; things of known mass can stand in for brass masses",
+  "tru.leaf": "What happens?",
+  "tru.leaf.why": "That side has more mass now.",
+  "tru.cup": "How much flour is there?",
+  "tru.cup.why": "200 − 60 = 140. The cup was weighed too.",
+  "tru.check": "How do you check it?",
+  "tru.check.why": "5 + 5 = 10, so both sides must hold equally much.",
+  "tru.rest": "When do you read it?",
+  "tru.rest.why": "While it moves, nobody can say which side is heavier.",
+  "tru.slope": "What do you do before you weigh?",
+  "tru.slope.why": "The empty pans must be level first.",
+  "tru.range": "What do you know about the thing?",
+  "tru.range.why": "50 grams were too light, and 60 grams were too heavy.",
+  "tru.lost": "Has the stone lost mass?",
+  "tru.lost.why": "Mass is how much matter there is. That is the same.",
+  "tru.nickels": "What is the mass of the toy?",
+  "tru.nickels.why": "4 × 5 = 20, and 20 + 2 = 22.",
+  "tru.orbit": "What is missing there?",
+  "tru.orbit.why": "Where everything floats, no pan goes down."
+ },
+ "tasks": [
+  {
+   "id": "read-the-balance",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "red",
+    "items": [
+     {
+      "id": "a0",
+      "show": "The balance is level. Left: a pinecone. Right: 200, 20, 10 grams.",
+      "a": "230 grams",
+      "no": {
+       "210 grams": "forgets-one",
+       "220 grams": "forgets-one"
+      }
+     },
+     {
+      "id": "a1",
+      "show": "The balance is level. Left: a toy car. Right: 10, 5, 1 grams.",
+      "a": "16 grams",
+      "no": {
+       "15 grams": "forgets-one",
+       "10 grams": "biggest-only"
+      }
+     },
+     {
+      "id": "a2",
+      "show": "The balance is level. Left: a spoon. Right: 50, 20, 10, 1 grams.",
+      "a": "81 grams",
+      "no": {
+       "80 grams": "forgets-one",
+       "91 grams": "other-guess"
+      }
+     },
+     {
+      "id": "b3",
+      "show": "The balance is level. Left: a cup and a mass of 5 grams. Right: 100, 2, 1 grams.",
+      "a": "98 grams",
+      "no": {
+       "103 grams": "both-sides",
+       "96 grams": "forgets-one"
+      }
+     },
+     {
+      "id": "a4",
+      "show": "The balance is level. Left: a shell. Right: 100, 10, 1 grams.",
+      "a": "111 grams",
+      "no": {
+       "110 grams": "forgets-one",
+       "101 grams": "forgets-one"
+      }
+     },
+     {
+      "id": "a5",
+      "show": "The balance is level. Left: a pencil box. Right: 50, 10, 5 grams.",
+      "a": "65 grams",
+      "no": {
+       "60 grams": "forgets-one",
+       "75 grams": "other-guess"
+      }
+     },
+     {
+      "id": "a6",
+      "show": "The balance is level. Left: a stone. Right: 200, 50, 5 grams.",
+      "a": "255 grams",
+      "no": {
+       "250 grams": "forgets-one",
+       "265 grams": "other-guess"
+      }
+     },
+     {
+      "id": "b7",
+      "show": "The balance is level. Left: a key ring and a mass of 10 grams. Right: 100, 50, 2 grams.",
+      "a": "142 grams",
+      "no": {
+       "152 grams": "both-sides",
+       "162 grams": "both-sides"
+      }
+     },
+     {
+      "id": "a8",
+      "show": "The balance is level. Left: a wooden block. Right: 20, 2, 1 grams.",
+      "a": "23 grams",
+      "no": {
+       "22 grams": "forgets-one",
+       "24 grams": "other-guess"
+      }
+     },
+     {
+      "id": "a9",
+      "show": "The balance is level. Left: a small book. Right: 50, 2, 1 grams.",
+      "a": "53 grams",
+      "no": {
+       "51 grams": "forgets-one",
+       "50 grams": "biggest-only"
+      }
+     },
+     {
+      "id": "a10",
+      "show": "The balance is level. Left: a pinecone. Right: 200, 50, 10 grams.",
+      "a": "260 grams",
+      "no": {
+       "250 grams": "forgets-one",
+       "200 grams": "biggest-only"
+      }
+     },
+     {
+      "id": "b11",
+      "show": "The balance is level. Left: a toy car and a mass of 2 grams. Right: 100, 50, 10, 5 grams.",
+      "a": "163 grams",
+      "no": {
+       "165 grams": "both-sides",
+       "158 grams": "forgets-one"
+      }
+     },
+     {
+      "id": "a12",
+      "show": "The balance is level. Left: a spoon. Right: 20, 5, 1 grams.",
+      "a": "26 grams",
+      "no": {
+       "25 grams": "forgets-one",
+       "20 grams": "biggest-only"
+      }
+     },
+     {
+      "id": "a13",
+      "show": "The balance is level. Left: a cup. Right: 100, 2, 1 grams.",
+      "a": "103 grams",
+      "no": {
+       "102 grams": "forgets-one",
+       "100 grams": "biggest-only"
+      }
+     },
+     {
+      "id": "a14",
+      "show": "The balance is level. Left: a shell. Right: 200, 20, 10, 2 grams.",
+      "a": "232 grams",
+      "no": {
+       "230 grams": "forgets-one",
+       "233 grams": "other-guess"
+      }
+     },
+     {
+      "id": "b15",
+      "show": "The balance is level. Left: a pencil box and a mass of 2 grams. Right: 100, 50, 10, 1 grams.",
+      "a": "159 grams",
+      "no": {
+       "161 grams": "both-sides",
+       "163 grams": "both-sides"
+      }
+     },
+     {
+      "id": "a16",
+      "show": "The balance is level. Left: a stone. Right: 200, 100, 20 grams.",
+      "a": "320 grams",
+      "no": {
+       "300 grams": "forgets-one",
+       "200 grams": "biggest-only"
+      }
+     },
+     {
+      "id": "a18",
+      "show": "The balance is level. Left: a wooden block. Right: 200, 50, 2, 1 grams.",
+      "a": "253 grams",
+      "no": {
+       "251 grams": "forgets-one",
+       "200 grams": "biggest-only"
+      }
+     },
+     {
+      "id": "b19",
+      "show": "The balance is level. Left: a small book and a mass of 1 gram. Right: 100, 50, 10, 5 grams.",
+      "a": "164 grams",
+      "no": {
+       "165 grams": "both-sides",
+       "159 grams": "forgets-one"
+      }
+     },
+     {
+      "id": "a20",
+      "show": "The balance is level. Left: a pinecone. Right: 200, 20, 2 grams.",
+      "a": "222 grams",
+      "no": {
+       "202 grams": "forgets-one",
+       "232 grams": "other-guess"
+      }
+     },
+     {
+      "id": "a21",
+      "show": "The balance is level. Left: a toy car. Right: 50, 20, 10 grams.",
+      "a": "80 grams",
+      "no": {
+       "60 grams": "forgets-one",
+       "90 grams": "other-guess"
+      }
+     },
+     {
+      "id": "a22",
+      "show": "The balance is level. Left: a candle. Right: 100, 50, 2 grams.",
+      "a": "152 grams",
+      "no": {
+       "102 grams": "forgets-one",
+       "100 grams": "biggest-only"
+      }
+     },
+     {
+      "id": "b23",
+      "show": "The balance is level. Left: a cup and a mass of 20 grams. Right: 100, 50, 10, 2 grams.",
+      "a": "142 grams",
+      "no": {
+       "162 grams": "both-sides",
+       "182 grams": "both-sides"
+      }
+     },
+     {
+      "id": "a24",
+      "show": "The balance is level. Left: a shell. Right: 200, 100, 50, 10 grams.",
+      "a": "360 grams",
+      "no": {
+       "350 grams": "forgets-one",
+       "310 grams": "forgets-one"
+      }
+     },
+     {
+      "id": "a26",
+      "show": "The balance is level. Left: a stone. Right: 50, 20, 10, 2 grams.",
+      "a": "82 grams",
+      "no": {
+       "72 grams": "forgets-one",
+       "92 grams": "other-guess"
+      }
+     },
+     {
+      "id": "b27",
+      "show": "The balance is level. Left: a key ring and a mass of 10 grams. Right: 200, 20, 2 grams.",
+      "a": "212 grams",
+      "no": {
+       "222 grams": "both-sides",
+       "210 grams": "forgets-one"
+      }
+     },
+     {
+      "id": "a28",
+      "show": "The balance is level. Left: a wooden block. Right: 10, 5, 2 grams.",
+      "a": "17 grams",
+      "no": {
+       "12 grams": "forgets-one",
+       "10 grams": "biggest-only"
+      }
+     },
+     {
+      "id": "a29",
+      "show": "The balance is level. Left: a small book. Right: 200, 5, 1 grams.",
+      "a": "206 grams",
+      "no": {
+       "205 grams": "forgets-one",
+       "200 grams": "biggest-only"
+      }
+     },
+     {
+      "id": "a30",
+      "show": "The balance is level. Left: a pinecone. Right: 5, 2, 1 grams.",
+      "a": "8 grams",
+      "no": {
+       "7 grams": "forgets-one",
+       "5 grams": "biggest-only"
+      }
+     },
+     {
+      "id": "b31",
+      "show": "The balance is level. Left: a toy car and a mass of 20 grams. Right: 200, 10, 5 grams.",
+      "a": "195 grams",
+      "no": {
+       "215 grams": "both-sides",
+       "235 grams": "both-sides"
+      }
+     },
+     {
+      "id": "a32",
+      "show": "The balance is level. Left: a spoon. Right: 50, 20, 5, 1 grams.",
+      "a": "76 grams",
+      "no": {
+       "71 grams": "forgets-one",
+       "86 grams": "other-guess"
+      }
+     },
+     {
+      "id": "a33",
+      "show": "The balance is level. Left: a cup. Right: 200, 20, 1 grams.",
+      "a": "221 grams",
+      "no": {
+       "201 grams": "forgets-one",
+       "200 grams": "biggest-only"
+      }
+     },
+     {
+      "id": "a34",
+      "show": "The balance is level. Left: a shell. Right: 20, 5, 2, 1 grams.",
+      "a": "28 grams",
+      "no": {
+       "23 grams": "forgets-one",
+       "38 grams": "other-guess"
+      }
+     },
+     {
+      "id": "b35",
+      "show": "The balance is level. Left: a pencil box and a mass of 5 grams. Right: 100, 50, 1 grams.",
+      "a": "146 grams",
+      "no": {
+       "151 grams": "both-sides",
+       "145 grams": "forgets-one"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "what-next",
+   "can": "steer",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "nxt",
+    "groups": {
+     "a": "put more on the right",
+     "t": "take some off the right",
+     "r": "nothing: add up and write it down"
+    },
+    "items": [
+     {
+      "t": "The left pan touches the table",
+      "g": "a",
+      "e": {
+       "t": "which-way",
+       "r": "other-guess"
+      }
+     },
+     {
+      "t": "The right pan hangs higher than the left one",
+      "g": "a",
+      "e": {
+       "t": "which-way",
+       "r": "other-guess"
+      }
+     },
+     {
+      "t": "The thing pulls its side down",
+      "g": "a",
+      "e": {
+       "t": "which-way",
+       "r": "other-guess"
+      }
+     },
+     {
+      "t": "With 20 grams the masses hang up in the air",
+      "g": "a",
+      "e": {
+       "t": "which-way",
+       "r": "other-guess"
+      }
+     },
+     {
+      "t": "You took off 5 grams, and the left pan sank",
+      "g": "a",
+      "e": {
+       "t": "which-way",
+       "r": "other-guess"
+      }
+     },
+     {
+      "t": "The beam slopes down toward the thing",
+      "g": "a",
+      "e": {
+       "t": "which-way",
+       "r": "other-guess"
+      }
+     },
+     {
+      "t": "You have only 1 gram on the right, and nothing moved up on the left",
+      "g": "a",
+      "e": {
+       "t": "which-way",
+       "r": "other-guess"
+      }
+     },
+     {
+      "t": "The side with the known masses is up",
+      "g": "a",
+      "e": {
+       "t": "which-way",
+       "r": "other-guess"
+      }
+     },
+     {
+      "t": "The left pan is still a finger lower",
+      "g": "a",
+      "e": {
+       "t": "which-way",
+       "r": "other-guess"
+      }
+     },
+     {
+      "t": "The thing wins against 50 grams",
+      "g": "a",
+      "e": {
+       "t": "which-way",
+       "r": "other-guess"
+      }
+     },
+     {
+      "t": "The arrow leans to the side of the thing",
+      "g": "a",
+      "e": {
+       "t": "which-way",
+       "r": "other-guess"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The right pan touches the table",
+      "g": "t",
+      "e": {
+       "a": "adds-when-too-heavy",
+       "r": "other-guess"
+      }
+     },
+     {
+      "t": "The left pan hangs higher than the right one",
+      "g": "t",
+      "e": {
+       "a": "adds-when-too-heavy",
+       "r": "other-guess"
+      }
+     },
+     {
+      "t": "The masses pull their side down",
+      "g": "t",
+      "e": {
+       "a": "adds-when-too-heavy",
+       "r": "other-guess"
+      }
+     },
+     {
+      "t": "With 50 grams the thing hangs up in the air",
+      "g": "t",
+      "e": {
+       "a": "adds-when-too-heavy",
+       "r": "other-guess"
+      }
+     },
+     {
+      "t": "You put on 10 grams more, and the right pan sank to the table",
+      "g": "t",
+      "e": {
+       "a": "adds-when-too-heavy",
+       "r": "other-guess"
+      }
+     },
+     {
+      "t": "The beam slopes down toward the masses",
+      "g": "t",
+      "e": {
+       "a": "adds-when-too-heavy",
+       "r": "other-guess"
+      }
+     },
+     {
+      "t": "The side with the thing is up",
+      "g": "t",
+      "e": {
+       "a": "adds-when-too-heavy",
+       "r": "other-guess"
+      }
+     },
+     {
+      "t": "The right pan is a finger too low",
+      "g": "t",
+      "e": {
+       "a": "adds-when-too-heavy",
+       "r": "other-guess"
+      }
+     },
+     {
+      "t": "20 grams win against the thing",
+      "g": "t",
+      "e": {
+       "a": "adds-when-too-heavy",
+       "r": "other-guess"
+      }
+     },
+     {
+      "t": "The thing goes up as soon as the last mass lies down",
+      "g": "t",
+      "e": {
+       "a": "adds-when-too-heavy",
+       "r": "other-guess"
+      }
+     },
+     {
+      "t": "The arrow leans to the side of the masses",
+      "g": "t",
+      "e": {
+       "a": "adds-when-too-heavy",
+       "r": "other-guess"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Both pans hang at the same height",
+      "g": "r",
+      "e": {
+       "a": "other-guess",
+       "t": "other-guess"
+      }
+     },
+     {
+      "t": "The beam is level, and it stays so",
+      "g": "r",
+      "e": {
+       "a": "other-guess",
+       "t": "other-guess"
+      }
+     },
+     {
+      "t": "The arrow stands in the middle and does not move",
+      "g": "r",
+      "e": {
+       "a": "other-guess",
+       "t": "other-guess"
+      }
+     },
+     {
+      "t": "Neither side is lower",
+      "g": "r",
+      "e": {
+       "a": "other-guess",
+       "t": "other-guess"
+      }
+     },
+     {
+      "t": "After the last 2 grams the beam came to rest, level",
+      "g": "r",
+      "e": {
+       "a": "other-guess",
+       "t": "other-guess"
+      }
+     },
+     {
+      "t": "The left pan is just as high as the right one",
+      "g": "r",
+      "e": {
+       "a": "other-guess",
+       "t": "other-guess"
+      }
+     },
+     {
+      "t": "A ruler held behind the pans touches both edges at one height",
+      "g": "r",
+      "e": {
+       "a": "other-guess",
+       "t": "other-guess"
+      }
+     },
+     {
+      "t": "The beam swung a little and came to rest in the middle",
+      "g": "r",
+      "e": {
+       "a": "other-guess",
+       "t": "other-guess"
+      }
+     },
+     {
+      "t": "You cannot see any slope, from the front or from behind",
+      "g": "r",
+      "e": {
+       "a": "other-guess",
+       "t": "other-guess"
+      }
+     },
+     {
+      "t": "Both pans are the width of one finger above the table",
+      "g": "r",
+      "e": {
+       "a": "other-guess",
+       "t": "other-guess"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "trust-the-balance",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "tru",
+    "items": [
+     {
+      "id": "zero",
+      "show": "Nothing lies on the pans, and the left one is lower.",
+      "a": "Make the empty pans level",
+      "no": {
+       "Start: the thing will even it out": "skips-zero",
+       "Put the thing on the right side": "skips-zero"
+      }
+     },
+     {
+      "id": "zero2",
+      "show": "The empty right pan hangs a little too low. You weigh a shell on the left all the same.",
+      "a": "Too small",
+      "no": {
+       "Too big": "which-way",
+       "Just right": "skips-zero"
+      }
+     },
+     {
+      "id": "moon",
+      "show": "A stone and 200 grams are level on Earth. You take balance, stone and masses to the Moon base.",
+      "a": "It is level again.",
+      "no": {
+       "The stone goes up.": "moon-changes",
+       "The masses go up.": "moon-changes"
+      }
+     },
+     {
+      "id": "spring",
+      "show": "On the Moon you hang the stone on a spring scale instead.",
+      "a": "Less than on Earth",
+      "no": {
+       "The same as on Earth": "moon-changes",
+       "Nothing at all": "moon-changes"
+      }
+     },
+     {
+      "id": "station",
+      "show": "In a space station everything floats. An astronaut lays a pen on one pan of a balance.",
+      "a": "Nothing: no side goes down.",
+      "no": {
+       "It shows the right mass, as it always does.": "no-gravity-needed",
+       "The side with the pen goes down at once.": "no-gravity-needed"
+      }
+     },
+     {
+      "id": "swap",
+      "show": "The balance is level. You swap the two sides: thing right, masses left.",
+      "a": "Be level again",
+      "no": {
+       "Lean to the right": "which-way",
+       "Lean to the left": "which-way"
+      }
+     },
+     {
+      "id": "finger",
+      "show": "Sam holds the pan with one finger to stop it from swinging and reads.",
+      "a": "His finger pushes on the pan.",
+      "no": {
+       "Nothing: a pan must never swing.": "other-guess",
+       "He should use two fingers.": "other-guess"
+      }
+     },
+     {
+      "id": "order",
+      "show": "You have 100, 50, 20, 10 and 5 grams. The thing feels like about 60 grams.",
+      "a": "50 grams",
+      "no": {
+       "5 grams": "other-guess",
+       "All of them at once": "other-guess"
+      }
+     },
+     {
+      "id": "both",
+      "show": "The balance is level. You take 10 grams from each side.",
+      "a": "It stays level.",
+      "no": {
+       "The left side sinks.": "which-way",
+       "The right side sinks.": "which-way"
+      }
+     },
+     {
+      "id": "between",
+      "show": "35 grams are too light, 36 grams are too heavy. You have no smaller masses.",
+      "a": "Between 35 and 36 grams",
+      "no": {
+       "Exactly 35 grams, it is nearly right": "other-guess",
+       "Nothing, the balance must be broken": "other-guess"
+      }
+     },
+     {
+      "id": "clay",
+      "show": "A clay ball and 80 grams are level. You roll the ball into a long snake and lay all of it back.",
+      "a": "It is still level.",
+      "no": {
+       "The snake is lighter.": "other-guess",
+       "The snake is heavier.": "other-guess"
+      }
+     },
+     {
+      "id": "foam",
+      "show": "A big block of foam and a small steel ball are level.",
+      "a": "Both have the same mass.",
+      "no": {
+       "Both take up equal room.": "other-guess",
+       "The foam is heavier.": "which-way"
+      }
+     },
+     {
+      "id": "hang",
+      "show": "A home-made balance hangs from a string. You add the same cup to both ends, but one cup hangs nearer to the middle.",
+      "a": "No, both must hang equally far out.",
+      "no": {
+       "Yes, as the two cups are equal in weight.": "skips-zero",
+       "Yes, once there is a thing in one cup.": "skips-zero"
+      }
+     },
+     {
+      "id": "wind",
+      "show": "The balance stands beside an open window and never comes to rest.",
+      "a": "Move it out of the wind",
+      "no": {
+       "Guess the middle and write it": "other-guess",
+       "Use much heavier masses": "other-guess"
+      }
+     },
+     {
+      "id": "coins",
+      "show": "A US nickel weighs 5 grams. A toy is level with 7 nickels.",
+      "a": "35 grams",
+      "no": {
+       "7 grams": "counts-pieces",
+       "12 grams": "other-guess"
+      }
+     },
+     {
+      "id": "leaf",
+      "show": "An apple and 150 grams are level. You lay a small stone beside the apple.",
+      "a": "The side with the apple goes down.",
+      "no": {
+       "The side with the masses sinks.": "which-way",
+       "Nothing, it was level.": "other-guess"
+      }
+     },
+     {
+      "id": "cup",
+      "show": "Flour lies in a cup on the left. The empty cup has 60 grams. With 200 grams on the right it is level.",
+      "a": "140 grams, as the cup has 60 of the 200",
+      "no": {
+       "200 grams, as it says on the right": "forgets-one",
+       "260 grams, as cup and flour count": "both-sides"
+      }
+     },
+     {
+      "id": "check",
+      "show": "You want to check a mass marked 10 grams. You have two pieces of 5 grams that are right.",
+      "a": "Lay it against both pieces: it must be level.",
+      "no": {
+       "Lay it against one of the pieces.": "counts-pieces",
+       "Look whether it is twice as big.": "other-guess"
+      }
+     },
+     {
+      "id": "rest",
+      "show": "The beam still swings slowly up and down.",
+      "a": "When it has come to rest all by itself",
+      "no": {
+       "When one pan is at the top": "which-way",
+       "Now, as it is nearly level": "skips-zero"
+      }
+     },
+     {
+      "id": "slope",
+      "show": "A balance stands on a sloping board.",
+      "a": "Move it to a level table and test it empty",
+      "no": {
+       "Put the thing on the higher side": "skips-zero",
+       "Begin, and add a few grams later": "skips-zero"
+      }
+     },
+     {
+      "id": "range",
+      "show": "With 50 grams the thing is low. With 60 grams the masses are low.",
+      "a": "It has more than 50 and less than 60 grams.",
+      "no": {
+       "It has 110 grams, 50 and 60 together.": "adds-when-too-heavy",
+       "It has less than 50 grams.": "which-way"
+      }
+     },
+     {
+      "id": "lost",
+      "show": "A spring scale shows less for a stone on the Moon than on Earth.",
+      "a": "No, only the pull on the stone is weaker.",
+      "no": {
+       "Yes, a part of it is gone.": "moon-changes",
+       "Yes, stones shrink there.": "moon-changes"
+      }
+     },
+     {
+      "id": "nickels",
+      "show": "A US nickel has 5 grams. A toy is level with 4 nickels and a piece of 2 grams.",
+      "a": "22 grams: 4 times 5, and 2 more",
+      "no": {
+       "20 grams: 4 times 5": "forgets-one",
+       "5 grams: there are 5 pieces": "counts-pieces"
+      }
+     },
+     {
+      "id": "orbit",
+      "show": "In a space station a balance does not work.",
+      "a": "Something that pulls the two pans down",
+      "no": {
+       "Known masses, since they vanish": "moon-changes",
+       "Nothing, it works just as well": "no-gravity-needed"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "hanger-balance",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "a pencil, a big eraser, a spoon",
+      "one": "the spoon",
+      "r": "a pencil about 5 grams, that is 1 nickel; a teaspoon often 20 to 30 grams"
+     },
+     {
+      "things": "a toy car, a glue stick, a small orange",
+      "one": "the toy car",
+      "r": "a small metal car about 35 to 40 grams, 7 or 8 nickels; for the orange you may need another way: ask how"
+     },
+     {
+      "things": "a crayon, a bar of soap, a sock",
+      "one": "the soap",
+      "r": "a crayon is about 1 nickel; a new bar of soap needs about 20, so count well or use a thing you have weighed already"
+     }
+    ]
+   },
+   "materials": "a clothes hanger with a notch or hook at each end | two equal light cups, such as paper cups | string, tape | US nickels, 5 grams each, or other equal things of known mass | things to weigh: {things} | a closet rod or a door knob on which the hanger can swing freely",
+   "setup": "you make two holes in each cup and tie on equally long strings; hang one cup at each end and hang the hanger up at the height of your child, over a rug",
+   "ask": "say: is it fair? test it empty | if one side is lower, stick a bit of tape on the higher cup until it is level | ask before: how many nickels will {one} need? | your child weighs, counts by fives and writes the grams | swap the sides: is it still level? | usual result: {r} | ask: why did we swap?",
+   "watch": [
+    {
+     "see": "checks the empty balance without being told",
+     "means": "has learned what matters most",
+     "next": "ask: what else could make it unfair?"
+    },
+    {
+     "see": "adds up 1, 2, 3 instead of 5, 10, 15",
+     "means": "counts coins, not grams",
+     "next": "ask: how many grams is one nickel?"
+    },
+    {
+     "see": "it never comes to rest",
+     "means": "the hanger rubs or the cups swing",
+     "next": "wait, or steady the cups and let go gently"
+    },
+    {
+     "see": "two weighings do not agree",
+     "means": "a hanger is a rough tool: one nickel more or less is normal",
+     "next": "say: about 25 grams; ask how one could do better"
+    }
+   ],
+   "safety": "coins and little things: choking risk for a child under 3 or one who mouths things; count them before and after | a swallowed coin, or maybe swallowed: call a doctor at once, also when your child seems fine; trouble breathing: 911 | string never around a neck, and put it away after; you make the holes | only light things: nothing that could fall on a foot; wire ends of a hanger away from eyes"
+  },
+  {
+   "id": "few-masses-many-weights",
+   "can": "puzzle",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "set": "1, 2, 5, 10, 20, 50",
+      "goal": "37, then 68",
+      "ans": "37 = 20 + 10 + 5 + 2; 68 = 50 + 10 + 5 + 2 + 1",
+      "hard": "18 with only two slips: 20 on the right, 2 on the left"
+     },
+     {
+      "set": "1, 2, 4, 8, 16, 32",
+      "goal": "21, then 50",
+      "ans": "21 = 16 + 4 + 1; 50 = 32 + 16 + 2",
+      "hard": "31 with only two slips: 32 on the right, 1 on the left"
+     },
+     {
+      "set": "1, 3, 9, 27",
+      "goal": "13, then 31",
+      "ans": "13 = 9 + 3 + 1; 31 = 27 + 3 + 1",
+      "hard": "every whole number up to 40 can be made, for example 2: 3 on the right, 1 on the left"
+     }
+    ]
+   },
+   "materials": "paper, scissors and a pencil | slips with the masses {set} grams, one of each",
+   "setup": "your child cuts the slips and draws a balance with two big pans",
+   "ask": "say: make {goal}. use as few slips as you can | lay them on the right pan | answer: {ans} | then harder: you may also put a slip on the left, beside the thing: what does it do there? | {hard} | ask: which masses can never be made with these slips? | then your child sets a puzzle for you",
+   "watch": [
+    {
+     "see": "starts with the biggest one that still fits",
+     "means": "a good plan that works every time",
+     "next": "ask: why does it work?"
+    },
+    {
+     "see": "tries at random",
+     "means": "fine to begin with",
+     "next": "ask: is it too much or too little now? which slip fixes that?"
+    },
+    {
+     "see": "puts a slip on the left and takes it away in the sum",
+     "means": "has understood that it works against the others",
+     "next": "ask for another one like it"
+    },
+    {
+     "see": "adds up all the slips on both sides",
+     "means": "all of them look alike",
+     "next": "ask: whom does the left slip help?"
+    }
+   ],
+   "safety": "scissors with round tips: sitting down, blades closed in the palm when carried, a grown-up in the room"
+  },
+  {
+   "id": "what-went-wrong",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "notes": "The empty balance leaned to the left. I put the shell on the left and 30 grams on the right, and it was level.",
+      "ans": "the left pan was too heavy before the start, so the shell has less than 30 grams"
+     },
+     {
+      "notes": "The stone was level with 50, 20 and 5 grams. So it has 50 grams.",
+      "ans": "all the masses count: 75 grams"
+     },
+     {
+      "notes": "I weighed the wet sponge and wrote: sponge 80 grams.",
+      "ans": "the water was weighed too; the sponge alone has less"
+     },
+     {
+      "notes": "The beam was still swinging, but in the middle it looked level. 40 grams.",
+      "ans": "it was not at rest; one cannot say whether it is too much or too little"
+     },
+     {
+      "notes": "I put the sugar in a cup on the left and 90 grams on the right. Level. So: sugar 90 grams.",
+      "ans": "the cup was weighed as well; weigh the empty cup and take that away"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read the notes of a careless helper: {notes}",
+   "ask": "ask: can we trust the number? what went wrong? | answer: {ans} | ask: is the number too big, too small, or can one not say? | then write three rules for the next helper",
+   "watch": [
+    {
+     "see": "says also which way the number is wrong",
+     "means": "thinks it through to the end",
+     "next": "ask: could one repair the number without weighing again?"
+    },
+    {
+     "see": "sees the fault but not what it does",
+     "means": "a good first step",
+     "next": "draw the balance and make one pan heavier"
+    },
+    {
+     "see": "says it is fine",
+     "means": "the note sounds busy and careful",
+     "next": "read the first sentence again: what was wrong before the weighing began?"
+    },
+    {
+     "see": "writes rules that are too short to follow",
+     "means": "knows it, and others do not",
+     "next": "you follow them to the letter"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "left_out": {
+  "units": "grams to kilograms in mass-grams-kilograms",
+  "mass or weight": "in mass-and-weight"
+ },
+ "sources": [
+  "https://pwg.gsfc.nasa.gov/stargaze/ILmass.htm",
+  "https://www.nsta.org/resources/science-101-do-balances-and-scales-determine-objects-mass-or-its-weight (summary only)"
+ ]
+}

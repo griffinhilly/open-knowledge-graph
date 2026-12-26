@@ -1,0 +1,187 @@
+{
+ "title": "Pollination and fertilization",
+ "intro": "Your child is learning how a flower makes seeds and fruit: pollen is carried, two cells join, and then the seed and fruit grow.",
+ "errors": {
+  "thinks-landing-is-joining": {
+   "means": "Your child may take pollen on the stigma for fertilization, since the two words are often used as one.",
+   "next": "Ask, \"Has the pollen met the egg yet? How far is it still?\""
+  },
+  "thinks-joining-is-carrying": {
+   "means": "Your child may take the joining of the cells for the carrying of pollen.",
+   "next": "Ask, \"Does this happen outside on the flower, or deep inside?\""
+  },
+  "thinks-the-fruit-comes-first": {
+   "means": "Your child may see the joining and the growing as one long step.",
+   "next": "Ask, \"What must have happened before a seed can begin?\""
+  },
+  "thinks-one-grain-does-all": {
+   "means": "Your child may not be counting one pollen grain for each seed.",
+   "next": "Ask, \"How many eggs are waiting in there?\""
+  },
+  "thinks-only-bees": {
+   "means": "Bees are in every story about pollen, so your child may think no plant can do without them.",
+   "next": "Ask, \"Who visits a grass flower?\""
+  },
+  "mixes-pollen-and-seed": {
+   "means": "Your child may take pollen for seeds, since both are small and both travel.",
+   "next": "Ask, \"Could a new plant come out of it by itself?\""
+  },
+  "thinks-any-pollen-fits": {
+   "means": "Your child may not know that the kinds must match.",
+   "next": "Ask, \"Would you expect a tulip with tomato seeds?\""
+  },
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Read it aloud together and say what makes it belong there."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be mixing up two neighbors.",
+   "next": "Say in one sentence what each of the two does."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet, or tapped too fast.",
+   "next": "Find it in a picture or in the lesson and say its job aloud."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may be starting from the end, or may have read the question the other way round.",
+   "next": "Ask, \"Where does the question begin?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the steps and not yet what leads to what. With three steps this can also be a guess.",
+   "next": "Tell the steps as a short story and listen for what cannot come yet."
+  },
+  "picks-an-odd-reason": {
+   "means": "Your child may not link the part and its job yet.",
+   "next": "Ask, \"What would go wrong without it?\""
+  }
+ },
+ "tasks": {
+  "which-of-the-three": {
+   "title": "Which of the three?",
+   "about": "This checks whether your child can tell pollination, fertilization and the growing of seed and fruit apart."
+  },
+  "from-dust-to-fruit": {
+   "title": "From pollen to fruit",
+   "about": "This checks whether your child can put the way from pollen to fruit in order."
+  },
+  "part-and-its-job": {
+   "title": "Flower part and its job",
+   "about": "This checks whether your child can link a part of the flower with its job or with what it becomes."
+  },
+  "why-is-there-no-seed": {
+   "title": "Why is there no seed?",
+   "about": "This checks whether your child can explain missing seeds and odd fruit."
+  },
+  "count-the-grains": {
+   "title": "Count the grains",
+   "materials": "The fruit, a plate, paper and a pencil.",
+   "setup": "Use {what}. How to open it: {cut}",
+   "say": "First ask, \"How many pollen grains did their work for this? Guess.\" Now {how}. Ask, \"So how many grains, at least? Why at least?\" More may have landed. It means this: {mean}. Ask, \"Which part of the flower are you holding?\" Answer: {part}.",
+   "watch": [
+    {
+     "see": "Says one grain for each seed.",
+     "means": "Your child may see that each seed is the child of its own two cells.",
+     "next": "Ask, \"So do all the seeds have the same two parents?\" They have the same mother plant, but perhaps different fathers."
+    },
+    {
+     "see": "Says one bee, so one grain.",
+     "means": "Your child is mixing the carrier with the load.",
+     "next": "Ask, \"How many grains sit on one fuzzy bee?\""
+    },
+    {
+     "see": "Finds no seeds, or very few.",
+     "means": "Some kinds are bred to have none, or the pod was picked young.",
+     "next": "Say so, and take another fruit."
+    },
+    {
+     "see": "Wants to eat it.",
+     "means": "That is fine, if it is washed and nobody is allergic.",
+     "next": "Put the apple seeds into the trash. They are not for eating."
+    }
+   ],
+   "safety": "A grown-up does all cutting. Wash the food before eating. Raw peas, corn kernels and hard pieces of apple are a choking risk for a child under 4. Check allergies.",
+   "values": {
+    "open it along the seam with the fingers": "Open it along the seam with the fingers.",
+    "pull back the leaves and the silks": "Pull back the leaves and the silks.",
+    "a grown-up cuts it": "A grown-up cuts it."
+   }
+  },
+  "where-did-it-stop": {
+   "title": "Where did it stop?",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw five boxes in a row: pollen leaves, pollen lands, tube grows, cells join, and seed and fruit grow. Read the case aloud: {case}.",
+   "say": "Say, \"Be the plant detective. How far did it get? Put a finger on the box.\" Ask, \"How do you know? What would you check first?\" One good answer: {stop}. Ask, \"What would you try?\" For example: {help}. Then ask, \"Can you invent a case that stops in another box, and let me find it?\"",
+   "watch": [
+    {
+     "see": "Names what must have worked before the stop.",
+     "means": "Your child may see the steps as a chain.",
+     "next": "Ask, \"And what would the next box need?\""
+    },
+    {
+     "see": "Says at once that bees are missing.",
+     "means": "That is the best-known reason.",
+     "next": "Say, \"Read it again. Were there bees?\""
+    },
+    {
+     "see": "Finds another reason than the one here.",
+     "means": "Your child may well be right.",
+     "next": "Ask, \"How could one test it?\""
+    },
+    {
+     "see": "Wants to go and try it on a real plant.",
+     "means": "That is a fine idea.",
+     "next": "Do it only with a grown-up and a plant that is known to be safe, and not with pollen allergy or asthma. Keep still and give way to bees."
+    }
+   ],
+   "safety": "This is talk and paper only."
+  }
+ },
+ "lines": {
+  "three": "What is happening here? Tap one. Then tap the check mark.",
+  "three.carry": "Pollen gets from an anther to a stigma. That is pollination.",
+  "three.join": "A sperm cell and an egg cell become one. That is fertilization.",
+  "three.grow": "The joining is over. Now the ovule turns into a seed and the ovary into fruit.",
+  "cherry": "From a cherry flower to a cherry. Begin with the bee. Tap them in order. Then tap the check mark.",
+  "cherry.why": "Landing, tube, arrival, joining, seed and fruit. Pollination is first, fertilization is fourth.",
+  "corn": "How does one corn kernel come about? Begin at the top of the plant. Tap them in order. Then tap the check mark.",
+  "corn.why": "Each silk leads to one place on the cob, so each kernel has its own pollen grain.",
+  "squash": "A gardener helps a squash. Begin with the brush. Tap them in order. Then tap the check mark.",
+  "squash.why": "A squash plant has two kinds of flower. The brush does what a bee does.",
+  "flowerpart": "Which part of the flower is it? Tap one. Then tap the check mark.",
+  "flowerpart.flip": "What fits this part? Tap one. Then tap the check mark.",
+  "flowerpart.w1": "The anther is the dusty tip that makes pollen.",
+  "flowerpart.w2": "This is the filament. The word means thread.",
+  "flowerpart.w3": "The stigma is the landing place on top.",
+  "flowerpart.w4": "The style is the way down for the pollen tube.",
+  "flowerpart.w5": "An ovule is a small bud with one egg cell in it.",
+  "flowerpart.w6": "The ovary is the swollen base that holds the ovules.",
+  "flowerpart.w7": "A petal is often bright. Wind flowers hardly need it.",
+  "flowerpart.w8": "A sepal is often green, the coat of the bud.",
+  "flowerpart.w9": "A pollen grain carries sperm cells. It is not a seed.",
+  "flowerpart.why": "Say the name and the job together.",
+  "noseed.gaps": "What went wrong there? Tap one. Then tap the check mark.",
+  "noseed.gaps.why": "Each silk leads to one kernel. Wind serves corn, and heat or drought can stop pollen.",
+  "noseed.lopsided": "Why is it flat there? Tap one. Then tap the check mark.",
+  "noseed.lopsided.why": "Growing seeds give the signal to the flesh around them to grow.",
+  "noseed.wrongkind": "What will grow? Tap one. Then tap the check mark.",
+  "noseed.wrongkind.why": "The pollen must be of the same or a very close kind.",
+  "noseed.landed": "What happened? Tap one. Then tap the check mark.",
+  "noseed.landed.why": "Landing is only the first step. The tube never reached the egg.",
+  "noseed.ten": "How many pollen grains did their work, at least? Tap one. Then tap the check mark.",
+  "noseed.ten.why": "There is one grain for each egg. Many more may have landed.",
+  "noseed.wheat": "What is true? Tap one. Then tap the check mark.",
+  "noseed.wheat.why": "Wheat, rice and corn use wind or their own pollen. Many fruits, nuts and seeds need animals.",
+  "noseed.wind": "Why is that enough? Tap one. Then tap the check mark.",
+  "noseed.wind.why": "Colors and scents call animals. Wind flowers make much pollen instead, as most goes astray.",
+  "noseed.pollen-seed": "What will come up? Tap one. Then tap the check mark.",
+  "noseed.pollen-seed.why": "Pollen only carries sperm cells. A seed holds a whole tiny plant.",
+  "noseed.fruit": "Which part of the flower were they? Tap one. Then tap the check mark.",
+  "noseed.fruit.why": "The ovary swells around the seeds. That is why there are seeds inside.",
+  "noseed.tent": "What do you expect? Tap one. Then tap the check mark.",
+  "noseed.tent.why": "Its pollen is heavy and sticky. Wind does not carry it to the other flowers.",
+  "noseed.beans": "Is that pollination? Tap one. Then tap the check mark.",
+  "noseed.beans.why": "The way was short, but it counts. Many plants can do it, others cannot.",
+  "noseed.orchard": "What do they want? Tap one. Then tap the check mark.",
+  "noseed.orchard.why": "Most kinds of almond tree need pollen from another kind of almond tree."
+ }
+}

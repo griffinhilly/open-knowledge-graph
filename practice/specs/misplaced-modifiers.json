@@ -1,0 +1,898 @@
+{
+ "topic": "misplaced-modifiers",
+ "understand": {
+  "near": "a reader ties a describing part to what stands beside it: I ate soup from a bowl that was too salty: a salty bowl?",
+  "opener": "a beginning such as Running for the bus belongs to the one named right after the comma: Running for the bus, my hat fell off: a running hat?",
+  "mend": "move the part to its word; or name the doer after the comma; or give the beginning its own doer: While I was running, my hat fell off",
+  "small": "only, almost and nearly change the meaning by their place: she almost dropped ten eggs; she dropped almost ten eggs",
+  "sense": "readers often guess right, and in talk nobody minds; in writing a careful order saves the guess",
+  "fixed": "some beginnings need no doer: generally speaking, to be honest"
+ },
+ "can": {
+  "spot": {
+   "claim": "recognize",
+   "does": "tells a clear sentence from two kinds of misplaced parts"
+  },
+  "tied": {
+   "claim": "recognize",
+   "does": "finds the word that the beginning is tied to"
+  },
+  "mend": {
+   "claim": "produce",
+   "does": "draws the silly picture and mends the sentence"
+  },
+  "small": {
+   "claim": "explain",
+   "does": "says what a small word does in two places"
+  }
+ },
+ "errors": {
+  "reads-what-is-meant": {
+   "looks": "calls it clear although it says something odd",
+   "suggests": "knows what is meant and reads that",
+   "next": "draw just what the words say"
+  },
+  "each-beginning-is-wrong": {
+   "looks": "calls each sentence with such a beginning wrong",
+   "suggests": "has learned to be careful with them",
+   "next": "ask: who is meant? is that one named in the beginning, or right after the comma?"
+  },
+  "mixes-the-two-kinds": {
+   "looks": "sees that it is odd, but not where",
+   "suggests": "may not yet look for the part",
+   "next": "ask: which words make you laugh? where do they stand?"
+  },
+  "taps-the-one-meant": {
+   "looks": "taps the one the writer meant",
+   "suggests": "reads for the sense",
+   "next": "ask: who or what stands right after the comma?"
+  },
+  "taps-inside-the-beginning": {
+   "looks": "taps a word in the beginning itself",
+   "suggests": "may not see where the beginning ends",
+   "next": "cover all up to the comma"
+  },
+  "taps-another-word": {
+   "looks": "taps some other word",
+   "suggests": "may be guessing, or may not know the question yet",
+   "next": "read the sentence aloud and ask the question again, word by word"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "clear-or-silly",
+   "can": "spot",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "spot",
+    "groups": {
+     "k": "clear",
+     "o": "the beginning is tied to the wrong one",
+     "p": "a later part is in the wrong place"
+    },
+    "items": [
+     {
+      "t": "Running for the bus, I lost my hat.",
+      "g": "k",
+      "e": {
+       "o": "each-beginning-is-wrong",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "Hungry and wet, the dog waited at the door.",
+      "g": "k",
+      "e": {
+       "o": "each-beginning-is-wrong",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "While we were eating, the lamp went out.",
+      "g": "k",
+      "e": {
+       "o": "each-beginning-is-wrong",
+       "p": "wrong-group"
+      },
+      "w": "named"
+     },
+     {
+      "t": "She drove to work almost every day.",
+      "g": "k",
+      "e": {
+       "o": "wrong-group",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "The girl in the red boots fed the goat.",
+      "g": "k",
+      "e": {
+       "o": "wrong-group",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "Covered in mud, the boys came home.",
+      "g": "k",
+      "e": {
+       "o": "each-beginning-is-wrong",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "With her new drum, Ana woke the whole street.",
+      "g": "k",
+      "e": {
+       "o": "each-beginning-is-wrong",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "I gave the bowl of soup to my uncle.",
+      "g": "k",
+      "e": {
+       "o": "wrong-group",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "After lunch, the twins went swimming.",
+      "g": "k",
+      "e": {
+       "o": "wrong-group",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "Climbing the stairs, Omar heard a noise.",
+      "g": "k",
+      "e": {
+       "o": "each-beginning-is-wrong",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "The kite with the long tail is for my sister.",
+      "g": "k",
+      "e": {
+       "o": "wrong-group",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "Too tired to talk, Grandpa fell asleep.",
+      "g": "k",
+      "e": {
+       "o": "each-beginning-is-wrong",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "When I opened the box, a moth flew out.",
+      "g": "k",
+      "e": {
+       "o": "each-beginning-is-wrong",
+       "p": "wrong-group"
+      },
+      "w": "named"
+     },
+     {
+      "t": "The man who sells plums has a parrot.",
+      "g": "k",
+      "e": {
+       "o": "wrong-group",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "We gave the horse water in a bucket.",
+      "g": "k",
+      "e": {
+       "o": "wrong-group",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "I ate soup that was too salty.",
+      "g": "k",
+      "e": {
+       "o": "wrong-group",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "I saw an owl that was hooting on the roof.",
+      "g": "k",
+      "e": {
+       "o": "wrong-group",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "Running for the bus, my hat fell off.",
+      "g": "o",
+      "e": {
+       "k": "reads-what-is-meant",
+       "p": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "Hungry and wet, the door stayed shut in front of us.",
+      "g": "o",
+      "e": {
+       "k": "reads-what-is-meant",
+       "p": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "While eating lunch, the lamp went out.",
+      "g": "o",
+      "e": {
+       "k": "reads-what-is-meant",
+       "p": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "Driving to work, a deer crossed the road.",
+      "g": "o",
+      "e": {
+       "k": "reads-what-is-meant",
+       "p": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "Covered in mud, the bath was just right for us.",
+      "g": "o",
+      "e": {
+       "k": "reads-what-is-meant",
+       "p": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "Climbing the stairs, the light went off.",
+      "g": "o",
+      "e": {
+       "k": "reads-what-is-meant",
+       "p": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "Washing the dishes, a cup broke.",
+      "g": "o",
+      "e": {
+       "k": "reads-what-is-meant",
+       "p": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "Too tired to talk, the bed looked good to me.",
+      "g": "o",
+      "e": {
+       "k": "reads-what-is-meant",
+       "p": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "Reading in bed, the cat jumped on my head.",
+      "g": "o",
+      "e": {
+       "k": "reads-what-is-meant",
+       "p": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "Opening the box, a moth flew out.",
+      "g": "o",
+      "e": {
+       "k": "reads-what-is-meant",
+       "p": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "Walking home, the rain began.",
+      "g": "o",
+      "e": {
+       "k": "reads-what-is-meant",
+       "p": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "Looking up, the stars were bright.",
+      "g": "o",
+      "e": {
+       "k": "reads-what-is-meant",
+       "p": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "Swimming in the lake, my towel blew away.",
+      "g": "o",
+      "e": {
+       "k": "reads-what-is-meant",
+       "p": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "After painting the fence, the rain came.",
+      "g": "o",
+      "e": {
+       "k": "reads-what-is-meant",
+       "p": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "She sold a lamp to a man with a green shade.",
+      "g": "p",
+      "e": {
+       "k": "reads-what-is-meant",
+       "o": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "I ate soup from a bowl that was too salty.",
+      "g": "p",
+      "e": {
+       "k": "reads-what-is-meant",
+       "o": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "We watched a whale from the boat that was blowing water.",
+      "g": "p",
+      "e": {
+       "k": "reads-what-is-meant",
+       "o": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "He gave plums to the twins in a paper bag.",
+      "g": "p",
+      "e": {
+       "k": "reads-what-is-meant",
+       "o": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "I found a letter under the bed that Grandma wrote.",
+      "g": "p",
+      "e": {
+       "k": "reads-what-is-meant",
+       "o": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "The dog barked at the truck with a bone in its mouth.",
+      "g": "p",
+      "e": {
+       "k": "reads-what-is-meant",
+       "o": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "We bought a kite for my sister with a long tail.",
+      "g": "p",
+      "e": {
+       "k": "reads-what-is-meant",
+       "o": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "I saw an owl on the roof that was hooting.",
+      "g": "p",
+      "e": {
+       "k": "reads-what-is-meant",
+       "o": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "They served cake to the guests on paper plates.",
+      "g": "p",
+      "e": {
+       "k": "reads-what-is-meant",
+       "o": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "He put the hat on the goat that he had knitted.",
+      "g": "p",
+      "e": {
+       "k": "reads-what-is-meant",
+       "o": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "We gave water to the horse in a bucket.",
+      "g": "p",
+      "e": {
+       "k": "reads-what-is-meant",
+       "o": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "The waiter brought soup to the man in a deep bowl.",
+      "g": "p",
+      "e": {
+       "k": "reads-what-is-meant",
+       "o": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "Rosa showed a picture to the teacher in a gold frame.",
+      "g": "p",
+      "e": {
+       "k": "reads-what-is-meant",
+       "o": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "The man waved to the cow on a red bike.",
+      "g": "p",
+      "e": {
+       "k": "reads-what-is-meant",
+       "o": "mixes-the-two-kinds"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-is-it-tied-to",
+   "can": "tied",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "tapWord",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "tied",
+    "items": [
+     {
+      "s": "Barking loudly, our neighbor's dog ran out.",
+      "a": "dog",
+      "no": {
+       "loudly": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Running late, my hat fell off.",
+      "a": "hat",
+      "no": {
+       "my": "taps-the-one-meant",
+       "Running": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Hungry and wet, two goats came home.",
+      "a": "goats",
+      "no": {
+       "wet": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Walking home, the rain surprised us.",
+      "a": "rain",
+      "no": {
+       "us": "taps-the-one-meant",
+       "home": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Old and rusty, that gate to our garden squeaks.",
+      "a": "gate",
+      "no": {
+       "rusty": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Singing softly, Rosa rocked the baby.",
+      "a": "Rosa",
+      "no": {
+       "softly": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Reading in bed, a moth landed on me.",
+      "a": "moth",
+      "no": {
+       "me": "taps-the-one-meant",
+       "bed": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Covered in jam, Dad's shirt went into the wash.",
+      "a": "shirt",
+      "no": {
+       "jam": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Tired of waiting, Omar went home.",
+      "a": "Omar",
+      "no": {
+       "waiting": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Climbing up, the ladder shook under him.",
+      "a": "ladder",
+      "no": {
+       "him": "taps-the-one-meant",
+       "Climbing": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Full of holes, this old boat sank.",
+      "a": "boat",
+      "no": {
+       "holes": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Eating lunch, a wasp stung Kofi.",
+      "a": "wasp",
+      "no": {
+       "Kofi": "taps-the-one-meant",
+       "lunch": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Proud of her drawing, Mei showed it to Grandma.",
+      "a": "Mei",
+      "no": {
+       "drawing": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Driving fast, a cow stopped our car.",
+      "a": "cow",
+      "no": {
+       "car": "taps-the-one-meant",
+       "fast": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Lost in the fog, three ships blew their horns.",
+      "a": "ships",
+      "no": {
+       "fog": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Looking out, the moon pleased me.",
+      "a": "moon",
+      "no": {
+       "me": "taps-the-one-meant",
+       "out": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Afraid of thunder, my aunt's cat hid.",
+      "a": "cat",
+      "no": {
+       "thunder": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Swimming far out, his towel blew away.",
+      "a": "towel",
+      "no": {
+       "his": "taps-the-one-meant",
+       "out": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Made of paper, the first bridge broke.",
+      "a": "bridge",
+      "no": {
+       "paper": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Laughing hard, tea ran down my chin.",
+      "a": "tea",
+      "no": {
+       "my": "taps-the-one-meant",
+       "hard": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Heavy and slow, the door fell shut.",
+      "a": "door",
+      "no": {
+       "slow": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Too hot to eat, our soup stood by the window.",
+      "a": "soup",
+      "no": {
+       "hot": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Too hungry for games, that bread smelled good to Sam.",
+      "a": "bread",
+      "no": {
+       "Sam": "taps-the-one-meant",
+       "games": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Painted green, the house of my uncle looks new.",
+      "a": "house",
+      "no": {
+       "green": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Waving goodbye, the train took Ana away.",
+      "a": "train",
+      "no": {
+       "Ana": "taps-the-one-meant",
+       "goodbye": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Asleep on a chair, Grandpa missed the news.",
+      "a": "Grandpa",
+      "no": {
+       "chair": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Crossing the bridge, a river roared below them.",
+      "a": "river",
+      "no": {
+       "them": "taps-the-one-meant",
+       "bridge": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Bored with chess, Lin built a robot.",
+      "a": "Lin",
+      "no": {
+       "chess": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Peeling onions, his eyes began to burn.",
+      "a": "eyes",
+      "no": {
+       "his": "taps-the-one-meant",
+       "onions": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Hidden under leaves, one small frog slept.",
+      "a": "frog",
+      "no": {
+       "leaves": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Whistling a tune, the bus passed Noor.",
+      "a": "bus",
+      "no": {
+       "Noor": "taps-the-one-meant",
+       "tune": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Wet to the skin, both boys laughed.",
+      "a": "boys",
+      "no": {
+       "skin": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Opening the box, dust made Zara sneeze.",
+      "a": "dust",
+      "no": {
+       "Zara": "taps-the-one-meant",
+       "box": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Happy at last, the giant with one shoe danced.",
+      "a": "giant",
+      "no": {
+       "last": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Riding my bike, a dog chased me.",
+      "a": "dog",
+      "no": {
+       "me": "taps-the-one-meant",
+       "bike": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Known for its cheese, this town has many cows.",
+      "a": "town",
+      "no": {
+       "cheese": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Washing up, a plate slipped from her hand.",
+      "a": "plate",
+      "no": {
+       "her": "taps-the-one-meant",
+       "up": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Deep in thought, the king of cards forgot supper.",
+      "a": "king",
+      "no": {
+       "thought": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Digging in sand, an old key turned up for us.",
+      "a": "key",
+      "no": {
+       "us": "taps-the-one-meant",
+       "sand": "taps-inside-the-beginning"
+      }
+     },
+     {
+      "s": "Heavy with snow, some branches cracked.",
+      "a": "branches",
+      "no": {
+       "snow": "taps-inside-the-beginning"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "draw-what-it-says",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "Running for the bus, my hat fell off.",
+      "p": "a hat with legs that runs for a bus",
+      "a": "While I was running for the bus, my hat fell off. / Running for the bus, I lost my hat."
+     },
+     {
+      "l": "He put the hat on the goat that he had knitted.",
+      "p": "a goat made of wool",
+      "a": "He put the hat that he had knitted on the goat."
+     },
+     {
+      "l": "We gave water to the horse in a bucket.",
+      "p": "a horse that sits in a bucket",
+      "a": "We gave the horse water in a bucket."
+     },
+     {
+      "l": "Reading in bed, the cat jumped on my head.",
+      "p": "a cat that reads in bed",
+      "a": "While I was reading in bed, the cat jumped on my head."
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {l}",
+   "ask": "say: draw just what the words say, not what the writer meant | the silly picture: {p} | then child mends the sentence so that the picture is a normal one | one way: {a} | ask: did you move a part, or did you name who did it? | then child writes a silly one for you to draw",
+   "watch": [
+    {
+     "see": "draws the normal picture",
+     "means": "reads what is meant, as all good readers do",
+     "next": "ask: who stands right after the comma? or: what stands just before the last part?"
+    },
+    {
+     "see": "mends it with two short sentences",
+     "means": "a good way",
+     "next": "ask: can you also do it in one?"
+    },
+    {
+     "see": "keeps the silly one",
+     "means": "jokes work like that",
+     "next": "ask: where would you want it, and where not?"
+    },
+    {
+     "see": "says that everybody understands it anyway",
+     "means": "often true",
+     "next": "ask: which one did you have to read twice?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "almost-in-two-places",
+   "can": "small",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "She almost dropped ten eggs.",
+      "b": "She dropped almost ten eggs.",
+      "n": "in the first no egg fell; in the second eight or nine did"
+     },
+     {
+      "a": "I nearly ate the whole pie.",
+      "b": "I ate nearly the whole pie.",
+      "n": "in the first the pie may still be whole; in the second little is left"
+     },
+     {
+      "a": "Nearly all of us laughed.",
+      "b": "All of us nearly laughed.",
+      "n": "in the first most of us did; in the second nobody did"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write both: {a} | {b}",
+   "ask": "child draws or plays both | ask: what is different? | answer: {n} | ask: which word does the small word lean on? | say: in talk many people put it in front of the verb and mean the other; the voice helps | child makes a pair of their own with only, almost, nearly or just",
+   "watch": [
+    {
+     "see": "says both are the same",
+     "means": "in talk they are often used alike",
+     "next": "ask: how many eggs are on the floor?"
+    },
+    {
+     "see": "sees both readings in one of them",
+     "means": "right, some keep two",
+     "next": "ask: how could you write it so that one is left?"
+    },
+    {
+     "see": "plays it with things",
+     "means": "the best proof",
+     "next": "use blocks or socks, not eggs"
+    },
+    {
+     "see": "puts the small word in a third place",
+     "means": "try it",
+     "next": "read it aloud: what does it say now?"
+    }
+   ],
+   "safety": "play it with blocks or socks"
+  }
+ ],
+ "left_out": {
+  "two pictures for one phrase": "prepositional-phrases has the card",
+  "moving only": "adjectives-and-adverbs has a card for it; here it is almost and nearly",
+  "hopefully at the start": "books of rules differ"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/mechanics/dangling_modifiers_and_how_to_correct_them.html",
+  "https://en.wikipedia.org/wiki/Dangling_modifier"
+ ],
+ "lines": {
+  "spot": "read it just as it stands: is it clear?",
+  "spot.k": "each part stands beside the word it belongs to",
+  "spot.o": "ask who or what the beginning is meant for; that one is not named right after the comma",
+  "spot.p": "the last part is tied to the word just before it, and it was meant for another",
+  "tied": "read it just as it stands, even if it is silly: who or what does the beginning tell about?",
+  "tied.why": "the beginning is tied to the one that the main part is about; is that silly here? then the sentence needs mending",
+  "spot.named": "the beginning itself names who does it, so nobody can be mixed up"
+ }
+}

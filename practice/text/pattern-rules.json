@@ -1,0 +1,273 @@
+{
+ "title": "Pattern rules",
+ "intro": "The child is learning to say a rule that settles every number in a row. A rule needs a start and a step, or a way to get each number from its place.",
+ "errors": {
+  "forgets-to-say-the-start": {
+   "means": "The child may have a start in mind and not say it.",
+   "next": "Begin at another number. Ask, \"Does it still fit the rule?\""
+  },
+  "looks-down-the-column": {
+   "means": "The child may not see that each row is a pair.",
+   "next": "Cover all rows but one. Ask, \"What turns the left number into the right one?\""
+  },
+  "loses-the-minus": {
+   "means": "The child may stop after the first half of the rule.",
+   "next": "Try the whole rule on place 1."
+  },
+  "misses-that-it-is-fixed": {
+   "means": "The child may not see that the words settle the start and the step.",
+   "next": "Try to write a second row that fits."
+  },
+  "one-off": {
+   "means": "The child may have miscounted.",
+   "next": "Check it the other way round."
+  },
+  "runs-it-the-wrong-way": {
+   "means": "The child may not see which side is missing.",
+   "next": "Ask, \"Is the missing number before or after the rule?\""
+  },
+  "swaps-the-two-numbers": {
+   "means": "The child may mix up which number is used again and again.",
+   "next": "Try the rule on place 1, then on place 2."
+  },
+  "takes-a-hint-for-a-rule": {
+   "means": "The child may think that a true remark tells every number.",
+   "next": "Write two different rows that both fit."
+  },
+  "takes-the-start-for-the-plus": {
+   "means": "The child may forget that place 1 already has one step in it.",
+   "next": "Try the rule on place 1. Ask, \"What comes out?\""
+  },
+  "turns-minus-into-plus": {
+   "means": "The child may read past the word \"minus\".",
+   "next": "Try the rule on place 1."
+  },
+  "uses-one-row-only": {
+   "means": "The child may not test the rule on every row.",
+   "next": "Say the rule aloud and try it on each row."
+  },
+  "wrong-group": {
+   "means": "The child may be guessing, or may not know yet what the question means.",
+   "next": "Say in your own words what the question asks, then try one easy number."
+  }
+ },
+ "tasks": {
+  "find-the-rule-of-the-table": {
+   "title": "Find the rule",
+   "about": "In this game the child finds the rule of a table and uses it both ways."
+  },
+  "rule-by-place": {
+   "title": "Rule by place",
+   "about": "In this game the child matches a rule by place with its row."
+  },
+  "is-the-rule-enough": {
+   "title": "Is the rule enough?",
+   "about": "In this game the child tells whether a rule settles the row."
+  },
+  "two-rows-for-a-loose-rule": {
+   "title": "Two rows, one rule",
+   "materials": "Paper and a pencil.",
+   "setup": "Write: {s}",
+   "say": "Say, \"This is meant to be a rule. Write two rows that both obey it, as different as you can.\" Ask, \"What does the rule not tell?\" Then say, \"Mend it so that only one row fits. Change as few words as you can.\" Answer: for example {a}. Mended: {m}",
+   "watch": [
+    {
+     "see": "Obeys every word and still makes an odd row.",
+     "means": "The child may see what a rule leaves open.",
+     "next": "Ask, \"What did you know that the words did not say?\""
+    },
+    {
+     "see": "Writes the row that was probably meant.",
+     "means": "The child may fill the gap without noticing.",
+     "next": "Ask, \"Could it also start at another number?\""
+    },
+    {
+     "see": "Mends it by writing the numbers down.",
+     "means": "That shows the row, not how it goes on.",
+     "next": "Ask, \"How does somebody find the tenth number?\""
+    },
+    {
+     "see": "Says a start and a step.",
+     "means": "That is enough for a row of this kind.",
+     "next": "Ask, \"What else could a rule use instead of a step?\""
+    }
+   ]
+  },
+  "do-they-say-the-same": {
+   "title": "Do they say the same?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write both rules: \"{p}\" and \"{q}\"",
+   "say": "Ask, \"Do these two rules make the same row? How can you find out?\" Write the first five numbers of each. Ask, \"Could they part later on? Why, or why not? Which one would you take to find the 30th number?\" Answer: {a}. Also, {w}.",
+   "watch": [
+    {
+     "see": "Writes both rows and compares.",
+     "means": "That is a good test for the first numbers.",
+     "next": "Ask, \"How do you know about the numbers you did not write?\""
+    },
+    {
+     "see": "Compares only the step.",
+     "means": "The child may forget the start.",
+     "next": "Ask, \"What is the first number of each?\""
+    },
+    {
+     "see": "Takes the rule by place for the 30th number.",
+     "means": "The child may see what that kind of rule is good for.",
+     "next": "Ask, \"When is the other kind easier?\""
+    },
+    {
+     "see": "Says that only one way of saying it can be right.",
+     "means": "The child may think that a row has just one rule.",
+     "next": "Find a third way to say it together."
+    }
+   ],
+   "values": {
+    "not the same: the first makes 5, 10, 15, 20, 25, the second 10, 15, 20, 25, 30": "they are not the same: the first makes 5, 10, 15, 20, 25 and the second 10, 15, 20, 25, 30",
+    "the step is the same, but the first number is not; 5 times the place alone would fit": "the step is the same, but the first number is not. 5 times the place alone would fit",
+    "the same row: 2, 5, 8, 11, 14": "they make the same row, 2, 5, 8, 11, 14",
+    "the same row: 7, 11, 15, 19, 23": "they make the same row, 7, 11, 15, 19, 23",
+    "the same row: 10, 12, 14, 16, 18": "they make the same row, 10, 12, 14, 16, 18"
+   }
+  },
+  "two-rows-in-one": {
+   "title": "Two rows in one",
+   "materials": "Paper and a pencil.",
+   "setup": "Write: {r}",
+   "say": "Ask, \"This looks wild. What happens at places 1, 3, 5? And at 2, 4, 6?\" Say, \"Write a rule that somebody else could use.\" Ask, \"Which number stands at place {n}?\" Answer: {a}. Place {n}: {v}. Then the child makes one for you.",
+   "watch": [
+    {
+     "see": "Takes the places apart in two groups.",
+     "means": "The child may look at the place and not only at the neighbor.",
+     "next": "Ask, \"How would three rows in one look?\""
+    },
+    {
+     "see": "Looks at the jumps only and finds no sense.",
+     "means": "The jumps go up and down here.",
+     "next": "Cover each second number with a finger."
+    },
+    {
+     "see": "Finds the rule and does not say where it starts.",
+     "means": "The child may know it and not say it.",
+     "next": "Use the rule exactly as it was said."
+    },
+    {
+     "see": "Finds a different rule that fits all the numbers shown.",
+     "means": "That is right too.",
+     "next": "Ask what comes next by each rule."
+    }
+   ],
+   "values": {
+    "odd places count 1, 2, 3; even places count 10, 20, 30": "odd places count 1, 2, 3, and even places count 10, 20, 30",
+    "odd places go up by 1 from 5; even places go down by 10 from 100": "odd places go up by 1 from 5, and even places go down by 10 from 100",
+    "odd places count by threes from 3; even places are always 3": "odd places count by threes from 3, and even places are always 3"
+   }
+  }
+ },
+ "lines": {
+  "place.b0": "Which rule makes this row? The place is 1 for the first number. Tap one. Then tap the check mark.",
+  "place.b0.why": "Place 1: 8 × 1 + 7 = 15. Place 2: 8 × 2 + 7 = 23.",
+  "place.a1": "Which row does this rule make? Tap one. Then tap the check mark.",
+  "place.a1.why": "Place 1: 4 × 1 − 2 = 2. Place 2: 4 × 2 − 2 = 6.",
+  "place.b2": "Which rule makes this row? The place is 1 for the first number. Tap one. Then tap the check mark.",
+  "place.b2.why": "Place 1: 8 × 1 + 9 = 17. Place 2: 8 × 2 + 9 = 25.",
+  "place.a3": "Which row does this rule make? Tap one. Then tap the check mark.",
+  "place.a3.why": "Place 1: 9 × 1 − 4 = 5. Place 2: 9 × 2 − 4 = 14.",
+  "place.b4": "Which rule makes this row? The place is 1 for the first number. Tap one. Then tap the check mark.",
+  "place.b4.why": "Place 1: 5 × 1 − 3 = 2. Place 2: 5 × 2 − 3 = 7.",
+  "place.a5": "Which row does this rule make? Tap one. Then tap the check mark.",
+  "place.a5.why": "Place 1: 4 × 1 + 6 = 10. Place 2: 4 × 2 + 6 = 14.",
+  "place.b6": "Which rule makes this row? The place is 1 for the first number. Tap one. Then tap the check mark.",
+  "place.b6.why": "Place 1: 8 × 1 − 1 = 7. Place 2: 8 × 2 − 1 = 15.",
+  "place.a7": "Which row does this rule make? Tap one. Then tap the check mark.",
+  "place.a7.why": "Place 1: 2 × 1 + 7 = 9. Place 2: 2 × 2 + 7 = 11.",
+  "place.b8": "Which rule makes this row? The place is 1 for the first number. Tap one. Then tap the check mark.",
+  "place.b8.why": "Place 1: 7 × 1 + 9 = 16. Place 2: 7 × 2 + 9 = 23.",
+  "place.a9": "Which row does this rule make? Tap one. Then tap the check mark.",
+  "place.a9.why": "Place 1: 9 × 1 − 1 = 8. Place 2: 9 × 2 − 1 = 17.",
+  "place.b10": "Which rule makes this row? The place is 1 for the first number. Tap one. Then tap the check mark.",
+  "place.b10.why": "Place 1: 9 × 1 + 3 = 12. Place 2: 9 × 2 + 3 = 21.",
+  "place.a11": "Which row does this rule make? Tap one. Then tap the check mark.",
+  "place.a11.why": "Place 1: 3 × 1 + 7 = 10. Place 2: 3 × 2 + 7 = 13.",
+  "place.b12": "Which rule makes this row? The place is 1 for the first number. Tap one. Then tap the check mark.",
+  "place.b12.why": "Place 1: 4 × 1 + 5 = 9. Place 2: 4 × 2 + 5 = 13.",
+  "place.a13": "Which row does this rule make? Tap one. Then tap the check mark.",
+  "place.a13.why": "Place 1: 8 × 1 + 6 = 14. Place 2: 8 × 2 + 6 = 22.",
+  "place.b14": "Which rule makes this row? The place is 1 for the first number. Tap one. Then tap the check mark.",
+  "place.b14.why": "Place 1: 8 × 1 + 4 = 12. Place 2: 8 × 2 + 4 = 20.",
+  "place.a15": "Which row does this rule make? Tap one. Then tap the check mark.",
+  "place.a15.why": "Place 1: 8 × 1 − 3 = 5. Place 2: 8 × 2 − 3 = 13.",
+  "place.b16": "Which rule makes this row? The place is 1 for the first number. Tap one. Then tap the check mark.",
+  "place.b16.why": "Place 1: 9 × 1 + 1 = 10. Place 2: 9 × 2 + 1 = 19.",
+  "place.a17": "Which row does this rule make? Tap one. Then tap the check mark.",
+  "place.a17.why": "Place 1: 4 × 1 + 7 = 11. Place 2: 4 × 2 + 7 = 15.",
+  "place.b18": "Which rule makes this row? The place is 1 for the first number. Tap one. Then tap the check mark.",
+  "place.b18.why": "Place 1: 3 × 1 + 2 = 5. Place 2: 3 × 2 + 2 = 8.",
+  "place.a19": "Which row does this rule make? Tap one. Then tap the check mark.",
+  "place.a19.why": "Place 1: 6 × 1 + 3 = 9. Place 2: 6 × 2 + 3 = 15.",
+  "place.b20": "Which rule makes this row? The place is 1 for the first number. Tap one. Then tap the check mark.",
+  "place.b20.why": "Place 1: 8 × 1 + 3 = 11. Place 2: 8 × 2 + 3 = 19.",
+  "place.a21": "Which row does this rule make? Tap one. Then tap the check mark.",
+  "place.a21.why": "Place 1: 7 × 1 + 8 = 15. Place 2: 7 × 2 + 8 = 22.",
+  "place.b22": "Which rule makes this row? The place is 1 for the first number. Tap one. Then tap the check mark.",
+  "place.b22.why": "Place 1: 6 × 1 − 2 = 4. Place 2: 6 × 2 − 2 = 10.",
+  "place.a23": "Which row does this rule make? Tap one. Then tap the check mark.",
+  "place.a23.why": "Place 1: 2 × 1 − 1 = 1. Place 2: 2 × 2 − 1 = 3.",
+  "place.b24": "Which rule makes this row? The place is 1 for the first number. Tap one. Then tap the check mark.",
+  "place.b24.why": "Place 1: 4 × 1 − 1 = 3. Place 2: 4 × 2 − 1 = 7.",
+  "place.a25": "Which row does this rule make? Tap one. Then tap the check mark.",
+  "place.a25.why": "Place 1: 6 × 1 − 4 = 2. Place 2: 6 × 2 − 4 = 8.",
+  "place.b26": "Which rule makes this row? The place is 1 for the first number. Tap one. Then tap the check mark.",
+  "place.b26.why": "Place 1: 3 × 1 + 6 = 9. Place 2: 3 × 2 + 6 = 12.",
+  "place.a27": "Which row does this rule make? Tap one. Then tap the check mark.",
+  "place.a27.why": "Place 1: 9 × 1 − 2 = 7. Place 2: 9 × 2 − 2 = 16.",
+  "place.b28": "Which rule makes this row? The place is 1 for the first number. Tap one. Then tap the check mark.",
+  "place.b28.why": "Place 1: 8 × 1 + 5 = 13. Place 2: 8 × 2 + 5 = 21.",
+  "place.a29": "Which row does this rule make? Tap one. Then tap the check mark.",
+  "place.a29.why": "Place 1: 6 × 1 + 7 = 13. Place 2: 6 × 2 + 7 = 19.",
+  "place.b30": "Which rule makes this row? The place is 1 for the first number. Tap one. Then tap the check mark.",
+  "place.b30.why": "Place 1: 5 × 1 + 6 = 11. Place 2: 5 × 2 + 6 = 16.",
+  "place.a31": "Which row does this rule make? Tap one. Then tap the check mark.",
+  "place.a31.why": "Place 1: 7 × 1 + 5 = 12. Place 2: 7 × 2 + 5 = 19.",
+  "place.b32": "Which rule makes this row? The place is 1 for the first number. Tap one. Then tap the check mark.",
+  "place.b32.why": "Place 1: 8 × 1 + 1 = 9. Place 2: 8 × 2 + 1 = 17.",
+  "place.a33": "Which row does this rule make? Tap one. Then tap the check mark.",
+  "place.a33.why": "Place 1: 5 × 1 − 1 = 4. Place 2: 5 × 2 − 1 = 9.",
+  "place.b34": "Which rule makes this row? The place is 1 for the first number. Tap one. Then tap the check mark.",
+  "place.b34.why": "Place 1: 5 × 1 + 1 = 6. Place 2: 5 × 2 + 1 = 11.",
+  "place.a35": "Which row does this rule make? Tap one. Then tap the check mark.",
+  "place.a35.why": "Place 1: 6 × 1 + 2 = 8. Place 2: 6 × 2 + 2 = 14.",
+  "enough": "How many rows fit this rule? Tap one. Then tap the check mark.",
+  "enough.one": "The words settle every number.",
+  "enough.many": "Two rows that differ both fit.",
+  "enough.w0": "Only this row fits: 3, 8, 13, and so on.",
+  "enough.w1": "3, 8, 13 fits, and so does 4, 9, 14.",
+  "enough.w2": "Only this row fits: 40, 36, 32, and so on.",
+  "enough.w3": "40, 36, 32 fits, and so does 30, 26, 22.",
+  "enough.w4": "Only this row fits: 4, 8, 12, and so on.",
+  "enough.w5": "4, 8, 12 fits, and so does 8, 16, 24.",
+  "enough.w6": "Only this row fits: 5, 10, 20, and so on.",
+  "enough.w7": "5, 10, 20 fits, and so does 3, 6, 12.",
+  "enough.w8": "Only this row fits: 4, 7, 10, and so on.",
+  "enough.w9": "4, 7, 10 fits, and so does 4, 7, 11.",
+  "enough.w10": "Only this row fits: 3, 6, 12, 24, and so on.",
+  "enough.w11": "4, 8, 12 fits, and so does 10, 11, 12.",
+  "enough.w12": "Only this row fits: 9, 19, 29, and so on.",
+  "enough.w13": "9, 19, 29 fits, and so does 19, 39, 59.",
+  "enough.w14": "Only this row fits: 1, 2, 4, 7, and so on.",
+  "enough.w15": "1, 2, 4, 7 fits, and so does 1, 3, 6, 10.",
+  "enough.w16": "Only this row fits: 1, 4, 9, and so on.",
+  "enough.w17": "1, 4, 9 fits, and so does 1, 2, 3.",
+  "enough.w18": "Only this row fits: 100, 90, 80, and so on.",
+  "enough.w19": "100, 90, 80 fits, and so does 100, 95, 90.",
+  "enough.w20": "Only this row fits: 2, 5, 6, 9, and so on.",
+  "enough.w21": "2, 5, 6, 9 fits, and so does 7, 10, 11, 14.",
+  "enough.w22": "Only this row fits: 5, 9, 13, and so on.",
+  "enough.w23": "9, 11, 13 fits, and so does 9, 13, 17.",
+  "enough.w24": "Only this row fits: 2, 4, 6, and so on.",
+  "enough.w25": "2, 4, 6 fits, and so does 2, 8, 10.",
+  "enough.w26": "Only this row fits: red, blue, blue, red, and so on.",
+  "enough.w27": "Red, blue, red, blue fits, and so does red, red, blue, blue.",
+  "enough.w28": "Only this row fits: 7, 7, 7, and so on.",
+  "enough.w29": "7, 7, 7 fits, and so does 2, 2, 2.",
+  "enough.w30": "Only this row fits: 7, 8, 9, and so on.",
+  "enough.w31": "6, 12, 18 fits, and so does 1, 7, 13."
+ }
+}

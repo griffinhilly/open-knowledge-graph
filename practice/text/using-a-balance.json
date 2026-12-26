@@ -1,0 +1,271 @@
+{
+ "title": "Using a balance",
+ "intro": "Your child is learning to find the mass of a thing with a balance: level the empty pans, add known masses until it is level, and add them up.",
+ "errors": {
+  "other-guess": {
+   "means": "This may be a guess, or a word that is new to your child.",
+   "next": "Ask, \"Which words in the story helped you?\""
+  },
+  "biggest-only": {
+   "means": "The biggest mass stands out, and your child may take only that one.",
+   "next": "Ask, \"Which of them are holding the thing up?\""
+  },
+  "forgets-one": {
+   "means": "This may be a slip in adding.",
+   "next": "Touch each one as you add."
+  },
+  "counts-pieces": {
+   "means": "Counting comes first, and your child may count the pieces instead of the grams.",
+   "next": "Ask, \"Is a 50 gram piece worth the same as a 1 gram piece?\""
+  },
+  "which-way": {
+   "means": "Down may look like less to your child.",
+   "next": "Ask, \"What does a seesaw do with the heavier child?\""
+  },
+  "adds-when-too-heavy": {
+   "means": "Your child may be looking at the thing and not at the beam.",
+   "next": "Ask, \"Which side is low now?\""
+  },
+  "both-sides": {
+   "means": "All the masses look alike, and your child may add the ones beside the thing.",
+   "next": "Ask, \"Which ones help the thing, and which ones work against it?\""
+  },
+  "moon-changes": {
+   "means": "Things weigh less on the Moon, so your child may think the balance shows less there.",
+   "next": "Ask, \"Do the brass masses get lighter there as well?\""
+  },
+  "no-gravity-needed": {
+   "means": "Your child may think a balance works anywhere.",
+   "next": "Ask, \"What pulls a pan down?\""
+  },
+  "skips-zero": {
+   "means": "Your child wants to begin and may start with crooked pans.",
+   "next": "Ask, \"Is it level with nothing on it?\""
+  }
+ },
+ "tasks": {
+  "read-the-balance": {
+   "title": "Read the balance",
+   "about": "This checks whether your child can find the mass of a thing from the known masses."
+  },
+  "what-next": {
+   "title": "What next?",
+   "about": "This checks whether your child can tell from the tilt what to do next."
+  },
+  "trust-the-balance": {
+   "title": "Trust the balance",
+   "about": "This checks whether your child can judge whether a weighing is fair."
+  },
+  "hanger-balance": {
+   "title": "Hanger balance",
+   "materials": "You need a clothes hanger with a notch or hook at each end, two equal light cups such as paper cups, string, tape, US nickels (5 grams each) or other equal things of known mass, things to weigh ({things}) and a closet rod or a door knob on which the hanger can swing freely.",
+   "setup": "You make two holes in each cup and tie on equally long strings. Hang one cup at each end and hang the hanger up at the height of your child, over a rug.",
+   "say": "Say, \"Is it fair? Test it empty.\" If one side is lower, stick a bit of tape on the higher cup until it is level. Ask before, \"How many nickels will {one} need?\" Your child weighs, counts by fives and writes the grams. Swap the sides: is it still level? Usual result: {r}. Ask, \"Why did we swap?\"",
+   "watch": [
+    {
+     "see": "Checks the empty balance without being told.",
+     "means": "Your child has learned what matters most.",
+     "next": "Ask, \"What else could make it unfair?\""
+    },
+    {
+     "see": "Adds up 1, 2, 3 instead of 5, 10, 15.",
+     "means": "Your child counts coins, not grams.",
+     "next": "Ask, \"How many grams is one nickel?\""
+    },
+    {
+     "see": "Sees that it never comes to rest.",
+     "means": "The hanger rubs or the cups swing.",
+     "next": "Wait, or steady the cups and let go gently."
+    },
+    {
+     "see": "Gets two weighings that do not agree.",
+     "means": "A hanger is a rough tool: one nickel more or less is normal.",
+     "next": "Say, \"About 25 grams.\" Ask how one could do better."
+    }
+   ],
+   "safety": "Coins and little things are a choking risk for a child under 3 or one who mouths things, so count them before and after. A swallowed coin, or maybe swallowed: call a doctor at once, also when your child seems fine. Trouble breathing: 911. String never goes around a neck, and put it away after. You make the holes. Weigh only light things, nothing that could fall on a foot. Keep the wire ends of a hanger away from eyes."
+  },
+  "few-masses-many-weights": {
+   "title": "Few masses, many weights",
+   "materials": "You need paper, scissors, a pencil and slips with the masses {set} grams, one of each.",
+   "setup": "Your child cuts the slips and draws a balance with two big pans.",
+   "say": "Say, \"Make {goal}. Use as few slips as you can, and lay them on the right pan.\" Answer: {ans}. Then go harder: \"You may also put a slip on the left, beside the thing. What does it do there?\" Example: {hard}. Ask, \"Which masses can never be made with these slips?\" Then your child sets a puzzle for you.",
+   "watch": [
+    {
+     "see": "Starts with the biggest one that still fits.",
+     "means": "This is a good plan that works every time.",
+     "next": "Ask, \"Why does it work?\""
+    },
+    {
+     "see": "Tries at random.",
+     "means": "That is fine to begin with.",
+     "next": "Ask, \"Is it too much or too little now? Which slip fixes that?\""
+    },
+    {
+     "see": "Puts a slip on the left and takes it away in the sum.",
+     "means": "Your child has understood that it works against the others.",
+     "next": "Ask for another one like it."
+    },
+    {
+     "see": "Adds up all the slips on both sides.",
+     "means": "All of them look alike.",
+     "next": "Ask, \"Whom does the left slip help?\""
+    }
+   ],
+   "safety": "Use scissors with round tips: sit down, carry them with the blades closed in the palm, and have a grown-up in the room."
+  },
+  "what-went-wrong": {
+   "title": "What went wrong?",
+   "materials": "You need paper and a pencil.",
+   "setup": "Read the notes of a careless helper: \"{notes}\"",
+   "say": "Ask, \"Can we trust the number? What went wrong?\" Answer: {ans}. Ask, \"Is the number too big, too small, or can one not say?\" Then write three rules for the next helper.",
+   "watch": [
+    {
+     "see": "Says also which way the number is wrong.",
+     "means": "Your child thinks it through to the end.",
+     "next": "Ask, \"Could one repair the number without weighing again?\""
+    },
+    {
+     "see": "Sees the fault but not what it does.",
+     "means": "This is a good first step.",
+     "next": "Draw the balance and make one pan heavier."
+    },
+    {
+     "see": "Says it is fine.",
+     "means": "The note sounds busy and careful.",
+     "next": "Read the first sentence again and ask, \"What was wrong before the weighing began?\""
+    },
+    {
+     "see": "Writes rules that are too short to follow.",
+     "means": "Your child knows it, and others do not.",
+     "next": "Follow them to the letter."
+    }
+   ],
+   "safety": "This uses paper only."
+  }
+ },
+ "lines": {
+  "red.a0": "What is the mass of the pinecone? Tap one. Then tap the check mark.",
+  "red.a0.why": "200 + 20 + 10 = 230: all the masses on the right together.",
+  "red.a1": "What is the mass of the toy car? Tap one. Then tap the check mark.",
+  "red.a1.why": "10 + 5 + 1 = 16: all the masses on the right together.",
+  "red.a2": "What is the mass of the spoon? Tap one. Then tap the check mark.",
+  "red.a2.why": "50 + 20 + 10 + 1 = 81: all the masses on the right together.",
+  "red.b3": "What is the mass of the cup? Tap one. Then tap the check mark.",
+  "red.b3.why": "The right side is 100 + 2 + 1 = 103. Take away the 5 grams that lie beside the thing: 98.",
+  "red.a4": "What is the mass of the shell? Tap one. Then tap the check mark.",
+  "red.a4.why": "100 + 10 + 1 = 111: all the masses on the right together.",
+  "red.a5": "What is the mass of the pencil box? Tap one. Then tap the check mark.",
+  "red.a5.why": "50 + 10 + 5 = 65: all the masses on the right together.",
+  "red.a6": "What is the mass of the stone? Tap one. Then tap the check mark.",
+  "red.a6.why": "200 + 50 + 5 = 255: all the masses on the right together.",
+  "red.b7": "What is the mass of the key ring? Tap one. Then tap the check mark.",
+  "red.b7.why": "The right side is 100 + 50 + 2 = 152. Take away the 10 grams that lie beside the thing: 142.",
+  "red.a8": "What is the mass of the wooden block? Tap one. Then tap the check mark.",
+  "red.a8.why": "20 + 2 + 1 = 23: all the masses on the right together.",
+  "red.a9": "What is the mass of the small book? Tap one. Then tap the check mark.",
+  "red.a9.why": "50 + 2 + 1 = 53: all the masses on the right together.",
+  "red.a10": "What is the mass of the pinecone? Tap one. Then tap the check mark.",
+  "red.a10.why": "200 + 50 + 10 = 260: all the masses on the right together.",
+  "red.b11": "What is the mass of the toy car? Tap one. Then tap the check mark.",
+  "red.b11.why": "The right side is 100 + 50 + 10 + 5 = 165. Take away the 2 grams that lie beside the thing: 163.",
+  "red.a12": "What is the mass of the spoon? Tap one. Then tap the check mark.",
+  "red.a12.why": "20 + 5 + 1 = 26: all the masses on the right together.",
+  "red.a13": "What is the mass of the cup? Tap one. Then tap the check mark.",
+  "red.a13.why": "100 + 2 + 1 = 103: all the masses on the right together.",
+  "red.a14": "What is the mass of the shell? Tap one. Then tap the check mark.",
+  "red.a14.why": "200 + 20 + 10 + 2 = 232: all the masses on the right together.",
+  "red.b15": "What is the mass of the pencil box? Tap one. Then tap the check mark.",
+  "red.b15.why": "The right side is 100 + 50 + 10 + 1 = 161. Take away the 2 grams that lie beside the thing: 159.",
+  "red.a16": "What is the mass of the stone? Tap one. Then tap the check mark.",
+  "red.a16.why": "200 + 100 + 20 = 320: all the masses on the right together.",
+  "red.a18": "What is the mass of the wooden block? Tap one. Then tap the check mark.",
+  "red.a18.why": "200 + 50 + 2 + 1 = 253: all the masses on the right together.",
+  "red.b19": "What is the mass of the small book? Tap one. Then tap the check mark.",
+  "red.b19.why": "The right side is 100 + 50 + 10 + 5 = 165. Take away the 1 gram that lies beside the thing: 164.",
+  "red.a20": "What is the mass of the pinecone? Tap one. Then tap the check mark.",
+  "red.a20.why": "200 + 20 + 2 = 222: all the masses on the right together.",
+  "red.a21": "What is the mass of the toy car? Tap one. Then tap the check mark.",
+  "red.a21.why": "50 + 20 + 10 = 80: all the masses on the right together.",
+  "red.a22": "What is the mass of the candle? Tap one. Then tap the check mark.",
+  "red.a22.why": "100 + 50 + 2 = 152: all the masses on the right together.",
+  "red.b23": "What is the mass of the cup? Tap one. Then tap the check mark.",
+  "red.b23.why": "The right side is 100 + 50 + 10 + 2 = 162. Take away the 20 grams that lie beside the thing: 142.",
+  "red.a24": "What is the mass of the shell? Tap one. Then tap the check mark.",
+  "red.a24.why": "200 + 100 + 50 + 10 = 360: all the masses on the right together.",
+  "red.a26": "What is the mass of the stone? Tap one. Then tap the check mark.",
+  "red.a26.why": "50 + 20 + 10 + 2 = 82: all the masses on the right together.",
+  "red.b27": "What is the mass of the key ring? Tap one. Then tap the check mark.",
+  "red.b27.why": "The right side is 200 + 20 + 2 = 222. Take away the 10 grams that lie beside the thing: 212.",
+  "red.a28": "What is the mass of the wooden block? Tap one. Then tap the check mark.",
+  "red.a28.why": "10 + 5 + 2 = 17: all the masses on the right together.",
+  "red.a29": "What is the mass of the small book? Tap one. Then tap the check mark.",
+  "red.a29.why": "200 + 5 + 1 = 206: all the masses on the right together.",
+  "red.a30": "What is the mass of the pinecone? Tap one. Then tap the check mark.",
+  "red.a30.why": "5 + 2 + 1 = 8: all the masses on the right together.",
+  "red.b31": "What is the mass of the toy car? Tap one. Then tap the check mark.",
+  "red.b31.why": "The right side is 200 + 10 + 5 = 215. Take away the 20 grams that lie beside the thing: 195.",
+  "red.a32": "What is the mass of the spoon? Tap one. Then tap the check mark.",
+  "red.a32.why": "50 + 20 + 5 + 1 = 76: all the masses on the right together.",
+  "red.a33": "What is the mass of the cup? Tap one. Then tap the check mark.",
+  "red.a33.why": "200 + 20 + 1 = 221: all the masses on the right together.",
+  "red.a34": "What is the mass of the shell? Tap one. Then tap the check mark.",
+  "red.a34.why": "20 + 5 + 2 + 1 = 28: all the masses on the right together.",
+  "red.b35": "What is the mass of the pencil box? Tap one. Then tap the check mark.",
+  "red.b35.why": "The right side is 100 + 50 + 1 = 151. Take away the 5 grams that lie beside the thing: 146.",
+  "nxt": "The thing lies on the left, the known masses on the right. What do you do next? Tap one. Then tap the check mark.",
+  "nxt.a": "The thing is heavier than the masses so far, so its side is down.",
+  "nxt.t": "The masses are heavier than the thing, so their side is down.",
+  "nxt.r": "Both sides are level, so they hold equally much.",
+  "nxt.r1": "The arrow of this balance leans to the heavier side.",
+  "nxt.r2": "The arrow of this balance leans to the heavier side.",
+  "tru.zero": "What first? Tap one. Then tap the check mark.",
+  "tru.zero.why": "Or the balance adds a mistake to every reading.",
+  "tru.zero2": "How will your number be? Tap one. Then tap the check mark.",
+  "tru.zero2.why": "The right pan already has some help, so you need fewer masses there.",
+  "tru.moon": "What happens there? Tap one. Then tap the check mark.",
+  "tru.moon.why": "Gravity pulls six times less on both sides alike.",
+  "tru.spring": "What does it show? Tap one. Then tap the check mark.",
+  "tru.spring.why": "A spring feels the pull of gravity, and that is weaker there.",
+  "tru.station": "What does the balance do? Tap one. Then tap the check mark.",
+  "tru.station.why": "A balance needs something that pulls both pans down.",
+  "tru.swap": "What should a good balance do? Tap one. Then tap the check mark.",
+  "tru.swap.why": "This is a good test: if it now leans, the balance is not fair.",
+  "tru.finger": "What is wrong? Tap one. Then tap the check mark.",
+  "tru.finger.why": "Wait until it rests by itself.",
+  "tru.order": "Which one do you try first? Tap one. Then tap the check mark.",
+  "tru.order.why": "Begin near your guess. Then the small ones do the rest.",
+  "tru.both": "What now? Tap one. Then tap the check mark.",
+  "tru.both.why": "Both sides have lost equally much.",
+  "tru.between": "What do you write? Tap one. Then tap the check mark.",
+  "tru.between.why": "Every tool has a smallest step. An honest note says so.",
+  "tru.clay": "What happens? Tap one. Then tap the check mark.",
+  "tru.clay.why": "The shape has changed, not how much clay there is.",
+  "tru.foam": "What does that tell you? Tap one. Then tap the check mark.",
+  "tru.foam.why": "A balance compares mass. It knows nothing about size.",
+  "tru.hang": "Is it fair? Tap one. Then tap the check mark.",
+  "tru.hang.why": "Farther out counts more, as on a seesaw.",
+  "tru.wind": "What do you do? Tap one. Then tap the check mark.",
+  "tru.wind.why": "Moving air pushes the pans.",
+  "tru.coins": "What is its mass? Tap one. Then tap the check mark.",
+  "tru.coins.why": "7 × 5 = 35. Things of known mass can stand in for brass masses.",
+  "tru.leaf": "What happens? Tap one. Then tap the check mark.",
+  "tru.leaf.why": "That side has more mass now.",
+  "tru.cup": "How much flour is there? Tap one. Then tap the check mark.",
+  "tru.cup.why": "200 − 60 = 140. The cup was weighed too.",
+  "tru.check": "How do you check it? Tap one. Then tap the check mark.",
+  "tru.check.why": "5 + 5 = 10, so both sides must hold equally much.",
+  "tru.rest": "When do you read it? Tap one. Then tap the check mark.",
+  "tru.rest.why": "While it moves, nobody can say which side is heavier.",
+  "tru.slope": "What do you do before you weigh? Tap one. Then tap the check mark.",
+  "tru.slope.why": "The empty pans must be level first.",
+  "tru.range": "What do you know about the thing? Tap one. Then tap the check mark.",
+  "tru.range.why": "50 grams were too light, and 60 grams were too heavy.",
+  "tru.lost": "Has the stone lost mass? Tap one. Then tap the check mark.",
+  "tru.lost.why": "Mass is how much matter there is. That is the same.",
+  "tru.nickels": "What is the mass of the toy? Tap one. Then tap the check mark.",
+  "tru.nickels.why": "4 × 5 = 20, and 20 + 2 = 22.",
+  "tru.orbit": "What is missing there? Tap one. Then tap the check mark.",
+  "tru.orbit.why": "Where everything floats, no pan goes down."
+ }
+}

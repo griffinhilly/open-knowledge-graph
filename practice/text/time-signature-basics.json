@@ -1,0 +1,123 @@
+{
+ "title": "Time signatures: how beats are grouped",
+ "intro": "Your child is learning that the two numbers at the start of a piece tell how the beats are grouped. A beat can be tapped, nodded or felt, so nobody has to hear it.",
+ "errors": {
+  "counts-the-signs": {
+   "means": "Your child may be counting the notes and rests, not the beats. A half note is one sign and two beats.",
+   "next": "Write the beats under each sign and add."
+  },
+  "wrong-group": {
+   "means": "Your child picked a measure that is too long or too short and may have lost count.",
+   "next": "Add again: a half note is 2, a quarter 1, two eighths 1 and a quarter rest 1."
+  },
+  "swaps-the-numbers": {
+   "means": "Both are just numbers to your child at first.",
+   "next": "The top tells how many, and the bottom tells of which kind."
+  },
+  "asks-too-much-of-it": {
+   "means": "Your child may think the time signature tells this, but other signs and words on the page do.",
+   "next": "Ask, \"Does it say how many beats, or which note?\""
+  },
+  "overlooks-what-it-tells": {
+   "means": "Your child may not know the word measure.",
+   "next": "A measure is what stands between two bar lines."
+  }
+ },
+ "tasks": {
+  "which-one-does-it-fill": {
+   "title": "Which does it fill?",
+   "about": "This checks whether your child can find the time signature that a full measure fits."
+  },
+  "who-tells-you-that": {
+   "title": "Which number tells you?",
+   "about": "This checks whether your child knows what each number tells and what neither one tells."
+  },
+  "where-is-the-strong-one": {
+   "title": "Find the strong beat",
+   "materials": "Nothing.",
+   "setup": "Sing, hum or play softly: {tune}. For you: count in {n}, \"{c}\"; {w}.",
+   "say": "First say, \"Just step, nod or tap an even beat.\" Then ask, \"Which beats want to be heavier?\" Your child stamps softly or opens their hands wide on those. Ask, \"How many beats from one heavy one to the next? Try to count it another way. What goes wrong?\" A child who does not hear it can feel it: tap it into the palm, ONE firmer than the others.",
+   "watch": [
+    {
+     "see": "Makes the ONE bigger without being told.",
+     "means": "Your child feels the group.",
+     "next": "Ask, \"Can you make only the ONE, and leave the others silent?\""
+    },
+    {
+     "see": "Makes every beat heavy.",
+     "means": "The beat is there, the group not yet.",
+     "next": "You do ONE, and your child does the others."
+    },
+    {
+     "see": "Counts four where you count two.",
+     "means": "Both can work, for two and two make four.",
+     "next": "Say, \"Yes. The heavy ones still match.\""
+    },
+    {
+     "see": "Does not know the song.",
+     "means": "Another one is just as good.",
+     "next": "Take one your child likes, and look for the heavy beats."
+    }
+   ],
+   "safety": "Play softly and not close to anybody’s ear."
+  },
+  "paper-measures": {
+   "title": "Paper measures",
+   "materials": "Paper strips of 4 cm for a quarter note, 8 cm for a half note and 2 cm for an eighth note, six of each. A pencil and a ruler.",
+   "setup": "Draw boxes that are {len} long. Each one is a measure of {n} beats, {sig}.",
+   "say": "\"Fill three boxes, each in another way, with nothing sticking out and no gap. A strip with a cross on it is a rest.\" Tap or say each box, with a bit more weight on beat one. Ask, \"Which box has the most strips? Does it last longer than the others? Can such a box be filled with half notes only? Try it.\"",
+   "watch": [
+    {
+     "see": "Fills them in different ways.",
+     "means": "Your child sees that the beats count, not the notes.",
+     "next": "Ask, \"How few strips can fill such a box?\""
+    },
+    {
+     "see": "Uses the same number of strips each time.",
+     "means": "Your child is counting strips.",
+     "next": "Lay a ruler beside the box and ask, \"How long is it?\""
+    },
+    {
+     "see": "Cannot cut or hold strips easily.",
+     "means": "Moving them is enough.",
+     "next": "You cut, or draw the boxes on squared paper."
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. Small strips are a choking risk for a child under 3 or one who mouths things."
+  },
+  "from-four-to-three": {
+   "title": "From four to three",
+   "materials": "Nothing.",
+   "setup": "Here is a measure of four beats: {row}.",
+   "say": "\"Play it four times, with ONE a little heavier. Now make it fit into three beats. What do you leave out or make shorter?\" Play the new one four times. Ask, \"Which one is better for walking, and which for swaying?\" Ask somebody to join in, and see where they put the heavy beat.",
+   "watch": [
+    {
+     "see": "Drops one beat and keeps the rest.",
+     "means": "That is one good way.",
+     "next": "Try another one and ask, \"Which beat could go instead?\""
+    },
+    {
+     "see": "Still counts to four.",
+     "means": "Four is what one meets most.",
+     "next": "Move in a triangle, one corner for each beat."
+    },
+    {
+     "see": "Says that it limps.",
+     "means": "Three feels different at first.",
+     "next": "Sway from side to side on each ONE."
+    }
+   ],
+   "safety": "Play softly and not close to anybody’s ear."
+  }
+ },
+ "lines": {
+  "fill": "Here is one full measure. Which time signature does it fit? Tap one. Then tap the check mark.",
+  "fill.t2": "The notes and rests add up to two beats.",
+  "fill.t3": "The notes and rests add up to three beats.",
+  "fill.t4": "The notes and rests add up to four beats.",
+  "tell": "A piece begins with a time signature such as 2/4, 3/4 or 4/4. What tells you this? Tap one. Then tap the check mark.",
+  "tell.top": "The top number tells how many beats there are in each measure.",
+  "tell.bot": "The bottom number names the kind of note that gets one beat. 4 stands for a quarter note.",
+  "tell.no": "The time signature only tells how beats are grouped. Words and other signs tell this, or nothing does."
+ }
+}

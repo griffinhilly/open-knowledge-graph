@@ -1,0 +1,159 @@
+{
+ "title": "Erosion by water",
+ "intro": "Your child is learning how moving water wears the land away and carries it off. Fast, deep water carries more and bigger pieces than slow, shallow water.",
+ "errors": {
+  "water-has-no-force": {
+   "means": "Your child may think water is too soft to move or wear stone, since water feels soft.",
+   "next": "Ask, \"What is in the brown water, and what does it rub on?\""
+  },
+  "only-floods": {
+   "means": "Your child may think that only floods wear the land, since floods are what people talk about.",
+   "next": "Ask, \"Is the river ever quite clear and still?\""
+  },
+  "valley-was-there": {
+   "means": "Your child may think the valley was there first and the river moved in. We only see the finished valley.",
+   "next": "Ask, \"Why does each layer on the left fit the one on the right?\""
+  },
+  "thinks-of-days": {
+   "means": "Your child may be thinking of days where it takes ages. A tray shows it in minutes.",
+   "next": "Ask, \"How many tray minutes would a canyon be?\""
+  },
+  "wrong-direction": {
+   "means": "Your child may think a change works the other way. It may also be a guess.",
+   "next": "Try both in a tray and compare the bowls."
+  },
+  "only-downward": {
+   "means": "Your child may think a river can only dig down, since pictures show deep canyons.",
+   "next": "Ask, \"What does the water do to the outside of a bend?\""
+  },
+  "wrong-group": {
+   "means": "It may be a guess, or the groups may be new to your child.",
+   "next": "Read the reason together, then ask for one more thing that belongs in that group."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have read the order from the other end.",
+   "next": "Ask, \"Which of these must be there before the others can happen?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the parts but not yet the order.",
+   "next": "Act it out or draw it, one step at a time."
+  }
+ },
+ "tasks": {
+  "more-or-less-soil": {
+   "title": "More soil or less?",
+   "about": "This checks whether your child can say if a change makes running water carry off more ground or less."
+  },
+  "river-reasons": {
+   "title": "Why does the river do that?",
+   "about": "This checks whether your child can explain how water shapes land."
+  },
+  "from-drop-to-river": {
+   "title": "From drop to river",
+   "about": "This checks whether your child can put the growth of a channel, and a grain's trip, in order."
+  },
+  "river-in-a-tray": {
+   "title": "A river in a tray",
+   "materials": "A long plastic tray or paint tray, damp play sand two fingers deep, books in a plastic bag, a plastic cup, water, a bowl under the low end, and two photos or drawings.",
+   "setup": "Today you change only this: {c}. Your child presses the sand flat the same way each time.",
+   "say": "Ask first, \"Which one will lose more sand? Draw where the water will go.\" Pour gently at the top, in one spot. Look, and take a photo or draw. Usual result: {r}. Compare the sand in the bowl. Ask, \"What did we keep the same?\" Ask, \"{q}\" Then ask, \"What is different in a real river?\" (Hard rock, and much more time.)",
+   "watch": [
+    {
+     "see": "The water sinks in and nothing moves.",
+     "means": "The sand is too dry or too deep.",
+     "next": "Wet all the sand first, then pour again."
+    },
+    {
+     "see": "Changes two things at once.",
+     "means": "Your child wants to see more.",
+     "next": "Ask, \"Which of the two made the difference? How would you find out?\""
+    },
+    {
+     "see": "Sees small stones left behind while sand goes.",
+     "means": "Your child is seeing sorting by size, a point many miss.",
+     "next": "Ask, \"What kind of water would it take to move these?\""
+    }
+   ],
+   "safety": "Do it outdoors or over a tub, away from any stream. Use clean play sand, and keep sand out of eyes. Pebbles are a choking risk for a child under 3 or one who mouths things. Keep sand out of the drain. Use plastic, not glass. Wipe up spills at once, because wet floors are slippery. Empty every cup and bowl after. Never leave water standing where a small child can reach it: a small child can drown even in a little water.",
+   "values": {
+    "the water bends round the pebbles; behind them sand stays": "the water bends round the pebbles, and behind them sand stays",
+    "with a groove the water stays together and digs in; without it the water spreads out first": "with a groove the water stays together and digs in, and without it the water spreads out first"
+   }
+  },
+  "traces-of-water": {
+   "title": "Traces of water",
+   "materials": "Paper and pencil.",
+   "setup": "Go when the rain is over and the ground is firm. Look at {where}.",
+   "say": "Ask, \"Where did water run? How do you know?\" Draw the place from above, with arrows for the way of the water. Look for {look}. Ask, \"Where was it fast, and where did it slow down? What lies there?\" Ask, \"What would you change so that less soil leaves this spot?\" Go back after the next rain and draw it again.",
+   "watch": [
+    {
+     "see": "Points to small stones left on top.",
+     "means": "Your child is reading a trace: the fine soil has gone.",
+     "next": "Ask, \"Where did the fine part go?\" Follow it downhill."
+    },
+    {
+     "see": "Finds nothing.",
+     "means": "Plants may cover the ground well.",
+     "next": "Ask, \"Why not here?\" That is a finding too."
+    }
+   ],
+   "safety": "Stay away from streams, ditches, storm drains and flooded streets during and after rain: the water rises fast, and fast water only 6 inches deep can knock over a grown-up. Never go beside any stream, river or shore without a grown-up beside your child. At cliffs, steep banks and quarries, stay well back from the edge and well away from the foot, with no climbing: they can break without warning. Take no soil from beside old painted walls or busy roads (lead), or places cats and dogs use. Use soil that is damp, not dusty. Keep it out of mouth and eyes, cover cuts, and wash hands after. Go indoors at the first thunder."
+  },
+  "the-river-in-court": {
+   "title": "The river in court",
+   "materials": "Paper for a list of evidence.",
+   "setup": "You are the river in court and say, \"{say}\" Your child is the judge.",
+   "say": "The judge asks the river three questions and may call a witness: a pebble, a fish or a rock layer. For you, what speaks against the river: {ev}. The judge gives a verdict with two reasons. Then change over: your child is the river and makes up an excuse.",
+   "watch": [
+    {
+     "see": "Uses a trace as evidence.",
+     "means": "Your child is arguing like a scientist.",
+     "next": "Ask, \"What would you see if the river were telling the truth?\""
+    },
+    {
+     "see": "Says, \"Because everybody knows it.\"",
+     "means": "There is no evidence yet.",
+     "next": "Ask, \"What could you show the court?\""
+    }
+   ],
+   "safety": "This one is talk only.",
+   "values": {
+    "the sand and stones it drags along; round pebbles; much time": "the sand and stones it drags along, round pebbles and much time",
+    "the same layers on both walls; brown water that carries land away": "the same layers on both walls, and brown water that carries land away",
+    "some mud always travels; floods do much more in a day, but quiet days count too": "some mud always travels, and floods do much more in a day, but quiet days count too",
+    "bends whose outer bank is steep and freshly cut; wide flat valley floors": "bends whose outer bank is steep and freshly cut, and wide flat valley floors"
+   }
+  }
+ },
+ "lines": {
+  "wash": "Does the running water now carry off more ground, or less? Tap one. Then tap the check mark.",
+  "wash.more": "Faster water, more water, or loose and open ground means that more is carried off.",
+  "wash.less": "Slower water, less water, or ground that is hard, held, covered or left in peace means that less is carried off.",
+  "river.stones": "What does the scratching? Tap one. Then tap the check mark.",
+  "river.stones.why": "The river drags sand and stones along its bed. They rub like sandpaper.",
+  "river.size": "Why could it move the stones? Tap one. Then tap the check mark.",
+  "river.size.why": "Fast, deep water can roll big stones. Slow water carries only fine bits.",
+  "river.layers": "What does this tell you? Tap one. Then tap the check mark.",
+  "river.layers.why": "The river has cut through the layers. The missing part was carried away.",
+  "river.wide": "How did it get so wide? Tap one. Then tap the check mark.",
+  "river.wide.why": "Rock falls from the walls and side streams cut in. The river takes the pieces away.",
+  "river.bend": "What happens there over the years? Tap one. Then tap the check mark.",
+  "river.bend.why": "Faster water takes more. So bends wander sideways and valleys get wider.",
+  "river.daily": "Does it still wear the land? Tap one. Then tap the check mark.",
+  "river.daily.why": "Some fine bits always travel. In high water it is many times more.",
+  "river.time": "Which is older? Tap one. Then tap the check mark.",
+  "river.time.why": "The rock must be there before a river can cut it.",
+  "river.rill": "Why are the channels wider further down? Tap one. Then tap the check mark.",
+  "river.rill.why": "Where channels meet, more water runs together and digs deeper.",
+  "river.brown": "What is the best guess? Tap one. Then tap the check mark.",
+  "river.brown.why": "Rain has washed soil into it, maybe far away. So a river can rise even under a blue sky.",
+  "river.slow": "What is wrong if you think real canyons form like that? Tap one. Then tap the check mark.",
+  "river.slow.why": "Loose sand gives way at once. A model shows how, but not how long.",
+  "river.bare": "What is most likely true for hill B? Tap one. Then tap the check mark.",
+  "river.bare.why": "Roots and leaves hold the soil. Bare soil is washed down.",
+  "drop-to-river": "It begins with rain on a bare hill. What is the order, from the smallest to the largest? Tap them in order. Then tap the check mark.",
+  "drop-to-river.why": "Water gathers on its way down. The more there is together, the deeper it digs.",
+  "a-grain-travels": "A crumb of rock sits on a mountain top. What happens on its way? Tap them in order. Then tap the check mark.",
+  "a-grain-travels.why": "Breaking comes before carrying. The crumb stops where the water stops."
+ }
+}

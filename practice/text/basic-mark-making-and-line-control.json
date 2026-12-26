@@ -1,0 +1,126 @@
+{
+ "title": "Drawing lines that go where you want",
+ "intro": "Your child is learning line control, which means that the line does what they had in mind. They can change the pressure, the speed, the direction and how much of the body moves.",
+ "errors": {
+  "small-for-a-long-one": {
+   "means": "Your child may want to draw a long line from the fingers, as one does in writing.",
+   "next": "Try it and ask, \"How far do you come before you must stop?\""
+  },
+  "big-for-a-small-one": {
+   "means": "Your child may have heard that artists draw with a sweep of the arm.",
+   "next": "Try it and ask, \"Can you stop in time?\""
+  },
+  "changes-something-else": {
+   "means": "This may be a guess.",
+   "next": "Change only one thing and draw the same line twice."
+  },
+  "blames-the-line-maker": {
+   "means": "Your child may have heard that a line that goes wrong shows a lack of talent.",
+   "next": "Ask, \"What did your hand do? What could it do in another way?\""
+  }
+ },
+ "tasks": {
+  "small-or-big-movement": {
+   "title": "Small or big movement?",
+   "about": "This checks whether your child can choose a small or a big movement for a line."
+  },
+  "what-would-you-change": {
+   "title": "What would you change?",
+   "about": "This checks whether your child can find the one thing to change when a line does not do what was meant."
+  },
+  "steer-to-the-dot": {
+   "title": "Steer to the dot",
+   "materials": "A large sheet, taped at the corners. A crayon, soft pencil or marker.",
+   "setup": "Make two dots, far apart.",
+   "say": "\"Draw from one dot to the other, {line}. Do it first in the air above the paper, then on it.\" Three times: {twist}. Your child marks the one that did what was planned. Ask, \"What did you do there that you did not do in the others?\" Then draw the same line once very slowly and once quickly, and ask, \"How do they differ?\" There is no better one.",
+   "watch": [
+    {
+     "see": "Tells what the hand did.",
+     "means": "Your child can use that again.",
+     "next": "Ask for the same line, only shorter."
+    },
+    {
+     "see": "Ends the line beside the dot.",
+     "means": "That is usual.",
+     "next": "Move the dots closer together."
+    },
+    {
+     "see": "Is unhappy with the wobble.",
+     "means": "Your child may think that lines have to be like print.",
+     "next": "Ask, \"What in the world looks like this line?\""
+    },
+    {
+     "see": "Draws with a foot or the mouth, or the paper has to stand up.",
+     "means": "Control looks the same: the line goes where it was meant to go.",
+     "next": "Find the best height and slope together."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Markers need the AP seal, no warning on the label and the words \"conforms to ASTM D4236\". Pencils point down when walking."
+  },
+  "five-lines-for-one-picture": {
+   "title": "Lines for one picture",
+   "materials": "Paper, and one pencil or crayon.",
+   "setup": "The picture is {thing}.",
+   "say": "\"First make five kinds of line on a scrap: thick, thin, fast, slow, broken, trembling, whatever you find.\" Ask, \"Which ones fit this picture? Draw it with only those. Tell somebody which line does which job.\" On another day, draw the same picture with quite other lines.",
+   "watch": [
+    {
+     "see": "Chooses a trembling line on purpose.",
+     "means": "The line does a job.",
+     "next": "Ask, \"Which other line would change the mood?\""
+    },
+    {
+     "see": "Uses one kind of line for all.",
+     "means": "That may be the plan.",
+     "next": "Ask, \"What is the heaviest thing in your picture?\""
+    },
+    {
+     "see": "Erases again and again.",
+     "means": "Your child is still searching.",
+     "next": "Say, \"Leave the old line and draw the new one beside it.\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "move": "Which movement suits this line better? Tap one. Then tap the check mark.",
+  "move.s": "The line is short or has to stop at an exact place. Small movements are easier to steer there.",
+  "move.b": "The line is long and sweeps. A small movement would run out halfway.",
+  "change.scratch": "The line does not do what was meant. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.scratch.why": "The fingers reach only a short way. A big movement gets to the end.",
+  "change.miss": "The line does not do what was meant. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.miss.why": "The hand tends to go where you look.",
+  "change.dark": "The line does not do what was meant. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.dark.why": "Less weight on the pencil leaves less color.",
+  "change.even": "The line does not do what was meant. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.even.why": "The weight changes along the line, not the speed.",
+  "change.break": "The line does not do what was meant. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.break.why": "Too much weight breaks the point. For a darker line take a softer pencil.",
+  "change.stiff": "The line does not do what was meant. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.stiff.why": "A quick flick bends and gets thin at its end.",
+  "change.corner": "The line does not do what was meant. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.corner.why": "With less speed you can stop and turn.",
+  "change.smudge": "The line does not do what was meant. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.smudge.why": "The sheet keeps your hand off the drawing. You need not change hands.",
+  "change.tired": "The line does not do what was meant. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.tired.why": "A tight hold makes your hand tired. A thicker pencil helps, too.",
+  "change.slip": "The line does not do what was meant. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.slip.why": "A fixed sheet leaves you free to draw.",
+  "change.parallel": "The line does not do what was meant. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.parallel.why": "The gap tells you at once when to steer.",
+  "change.tremble": "The line does not do what was meant. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.tremble.why": "Bark is rough. A trembling line shows it well.",
+  "change.pale": "The line does not do what was meant. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.pale.why": "More weight leaves more color.",
+  "change.past": "The line does not do what was meant. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.past.why": "A slow line is easier to stop.",
+  "change.blot": "The line does not do what was meant. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.blot.why": "A tiny mark needs a thin point and little movement.",
+  "change.round": "The line does not do what was meant. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.round.why": "A big movement can go around without a stop.",
+  "change.fur": "The line does not do what was meant. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.fur.why": "Fur is never all alike. Quick strokes get thin at the end.",
+  "change.again": "The line does not do what was meant. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.again.why": "Side by side you see what changed."
+ }
+}

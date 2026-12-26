@@ -80,12 +80,18 @@ Stuck? Draw dots and circle the one that the question is about.
 
 ## Explainer
 
-You know that sequences are ordered lists where position matters. Now you are going to develop the reasoning skill that works directly with positions: **ordinal reasoning** — thinking about first, second, third, before, after, and between.
+Some numbers tell **how many**. There are 5 cookies on the plate. Other numbers tell **which place**. This is the 3rd cookie in the row. Numbers for places are called **ordinal** numbers. Numbers for how many are called **cardinal** numbers.
 
-There are two ways to think about numbers. **Cardinal** numbers answer "how many?" — there are 5 cookies on the plate. **Ordinal** numbers answer "which position?" — this is the 3rd cookie in the row. They look similar (3 vs. 3rd), but they carry different information. Knowing there are 5 cookies tells you about quantity. Knowing which one is 3rd tells you about arrangement.
+3 and 3rd look alike, but they do not say the same thing. 3 cookies are three things. The 3rd cookie is one thing in place three.
 
-Ordinal reasoning shows up constantly in daily life. When you line up for lunch, you might be 4th in line — that tells you three people are ahead of you. When you read a story, you understand that events happen in order — the beginning comes before the middle, which comes before the end. When you follow a recipe, you know that mixing comes before baking. In every case, you are using ordinal reasoning: understanding position, order, and the relationships between positions.
+Here is an example. You are 4th in a lunch line. So 3 people are ahead of you. You are one person, in the fourth place.
 
-The vocabulary of ordinal reasoning includes **before**, **after**, and **between**. Tuesday comes before Wednesday, and Wednesday comes after Tuesday: both say the same. Wednesday is between Tuesday and Thursday. Before and after always need a partner: before what? From the 4th to the 9th place lie only 4 places between: 5, 6, 7, 8.
+The words **before**, **after** and **between** also tell about places. Tuesday comes before Wednesday. Wednesday comes after Tuesday. Both say the same. Wednesday is between Tuesday and Thursday.
 
-Ordinal reasoning is the foundation for two big ideas you will encounter soon. First, **cause and effect**: causes come before effects (ordinal relationship in time). Second, **algorithms**: some steps must come in a certain order, because one needs the other. Any time you need to think about what comes first, what comes next, and what depends on what, you are using ordinal reasoning.
+Before and after need a partner. Before what? After what?
+
+Be careful with between. From the 4th place to the 9th place, only 4 places lie between: 5, 6, 7 and 8.
+
+You use these ideas often. A story has a beginning, then a middle, then an end. In a recipe, mixing comes before baking.
+
+They will help you with two big ideas. In **cause and effect**, the cause comes before the effect. In an **algorithm**, a list of steps, some steps must come in a certain order, because one needs the other. So you ask: What comes first? What comes next? What needs what?

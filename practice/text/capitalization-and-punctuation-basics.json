@@ -1,0 +1,109 @@
+{
+ "title": "Capital letters and punctuation marks",
+ "intro": "Your child is learning where English puts capital letters and how marks show the reader where a thought stops and who is spoken to.",
+ "errors": {
+  "name-missed": {
+   "means": "Your child may hear the name as a common word.",
+   "next": "Ask, \"Is this the name of just one, or of any?\""
+  },
+  "important-so-capital": {
+   "means": "The word may feel important to your child, or it often stands beside a name.",
+   "next": "Ask, \"Could it be any of them?\""
+  },
+  "comma-overlooked": {
+   "means": "Your child may be reading over the comma.",
+   "next": "Make a real stop at the comma and ask, \"Whom do you look at?\""
+  },
+  "comma-imagined": {
+   "means": "Your child may expect somebody to be called.",
+   "next": "Read it in one breath and ask, \"Whom do we hear, help or paint?\""
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups are not clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "start-or-i-missed": {
+   "means": "Your child may look for names only.",
+   "next": "Ask, \"Does a sentence begin here, or is it the word I?\""
+  }
+ },
+ "tasks": {
+  "capital-or-small": {
+   "title": "Capital or small?",
+   "about": "This checks whether your child can decide from the words around it if a word is a name."
+  },
+  "spoken-to-or-about": {
+   "title": "Spoken to or about?",
+   "about": "This checks whether your child can tell by a comma if somebody is spoken to or spoken about."
+  },
+  "the-machine-that-lost-its-keys": {
+   "title": "The broken writing machine",
+   "materials": "Paper and two colored pencils.",
+   "setup": "Write this just as it stands: {b}",
+   "say": "Say, \"An old machine wrote this. Its keys for capitals and marks are broken.\" Your child reads it aloud and hears where one thought stops. Then your child puts in the end marks with one color and the capitals with the other. To check, look for {n}. One way to write it: {a} At each capital ask, \"A beginning, a name, or I?\"",
+   "watch": [
+    {
+     "see": "Gives \"aunt\" or \"summer\" a capital.",
+     "means": "These words stand near names.",
+     "next": "Ask, \"Is it a name, or a kind?\""
+    },
+    {
+     "see": "Sets a mark at another place that works.",
+     "means": "Some texts can be cut in two ways.",
+     "next": "Read it aloud and ask, \"Is each part whole?\""
+    },
+    {
+     "see": "Uses an exclamation point where you had a period.",
+     "means": "The writer chooses.",
+     "next": "Ask, \"How loud is it?\""
+    },
+    {
+     "see": "Forgets the capital after a mark.",
+     "means": "Your child may be busy with the mark.",
+     "next": "Go from mark to mark and ask, \"What comes next?\""
+    }
+   ]
+  },
+  "a-card-for-a-stranger": {
+   "title": "A card for a stranger",
+   "materials": "A card or paper and a pencil.",
+   "setup": "Choose this one together: {w}.",
+   "say": "Say, \"Write it so that somebody who does not know you understands it.\" It should tell this: {n}. For example: {e} Your child reads it with a finger. Ask, \"Is there a capital at each beginning and each name? A mark at each end?\" Then cover the marks and ask, \"What gets harder? Which mark would you miss the most?\" Use made-up names, as the safety line says.",
+   "values": {
+    "what should people do? thank them": "what people should do, and a thank you"
+   },
+   "watch": [
+    {
+     "see": "Writes all in capitals, like a sign.",
+     "means": "Signs often do that.",
+     "next": "Ask, \"And in a letter?\" There it can look like shouting."
+    },
+    {
+     "see": "Spells a word in an own way.",
+     "means": "Spelling is not the point here.",
+     "next": "Leave it, or help if your child asks."
+    },
+    {
+     "see": "Writes with the habits of another language.",
+     "means": "Days are small in Spanish, and nouns are large in German.",
+     "next": "Say, \"Each language has its custom. This one is English.\""
+    },
+    {
+     "see": "Leaves out the last mark.",
+     "means": "On many signs that is usual.",
+     "next": "Ask, \"Where is it needed?\""
+    }
+   ],
+   "safety": "Use made-up names in the card. Put no real address or phone number on a note that hangs outside."
+  }
+ },
+ "lines": {
+  "cap": "Does the word in brackets need a capital letter? Tap one. Then tap the check mark.",
+  "cap.c": "It is a name, the word \"I\", or the first word of a sentence.",
+  "cap.s": "It only says what kind of person, place, thing or time. It is no name and does not begin the sentence.",
+  "whom": "Is the person with the name spoken to, or spoken about? Tap one. Then tap the check mark.",
+  "whom.t": "The comma parts the name from the rest. Somebody calls this person by name.",
+  "whom.a": "There is no comma, so the name belongs to the verb. That is the one we hear, help, paint or call.",
+  "cap.word": "It is no name, and no sentence begins with it here. Of such small words, only \"I\" always has a capital."
+ }
+}

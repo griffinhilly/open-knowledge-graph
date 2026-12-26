@@ -1,0 +1,630 @@
+{
+ "topic": "fractions-halves-and-fourths-1st",
+ "understand": {
+  "two": "two equal parts are halves",
+  "three": "three equal parts are thirds",
+  "four": "four equal parts are fourths",
+  "equal": "pieces of different size are not halves, thirds or fourths just because of their number",
+  "more": "more people for the same thing means smaller parts",
+  "nest": "half of a half is a fourth"
+ },
+ "can": {
+  "cut": {
+   "claim": "recognize",
+   "does": "finds the shape cut into so many equal parts"
+  },
+  "name": {
+   "claim": "recognize",
+   "does": "names cut pieces: halves, thirds, fourths or none of these"
+  },
+  "share": {
+   "claim": "transfer",
+   "does": "shares one sheet fairly, also when more guests come"
+  },
+  "nest": {
+   "claim": "explain",
+   "does": "says why half of a half is a fourth"
+  }
+ },
+ "errors": {
+  "counts-the-parts-only": {
+   "looks": "takes a shape with the right number of parts, of different sizes",
+   "suggests": "may count the parts and not compare them",
+   "next": "lay one part on another: do they match?"
+  },
+  "counts-the-cuts": {
+   "looks": "takes the shape with one part too many",
+   "suggests": "may count the cuts, not the parts",
+   "next": "touch each part and count"
+  },
+  "miscounts-the-parts": {
+   "looks": "picks a wrong number of parts",
+   "suggests": "may have lost count, or looked only for equal parts",
+   "next": "count the parts aloud, a finger on each"
+  },
+  "misses-equal-ones": {
+   "looks": "calls two equal amounts different",
+   "suggests": "may go by the look of the numbers",
+   "next": "work out both and write them side by side"
+  },
+  "counts-the-pieces-only": {
+   "looks": "calls any 4 pieces fourths",
+   "suggests": "may count the pieces and not compare them",
+   "next": "lay the pieces on each other: are they the same size?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "cut-fairly",
+   "can": "cut",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "equalCuts",
+   "params": {
+    "parts": [
+     2,
+     4
+    ],
+    "shapes": [
+     "bar",
+     "circle"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-are-these-pieces",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "pieces",
+    "groups": {
+     "half": "halves",
+     "third": "thirds",
+     "fourth": "fourths",
+     "none": "none of these"
+    },
+    "items": [
+     {
+      "t": "1, 1 squares",
+      "g": "half",
+      "e": {
+       "third": "miscounts-the-parts",
+       "fourth": "miscounts-the-parts",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "2, 2 squares",
+      "g": "half",
+      "e": {
+       "third": "miscounts-the-parts",
+       "fourth": "miscounts-the-parts",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "3, 3 squares",
+      "g": "half",
+      "e": {
+       "third": "miscounts-the-parts",
+       "fourth": "miscounts-the-parts",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "4, 4 squares",
+      "g": "half",
+      "e": {
+       "third": "miscounts-the-parts",
+       "fourth": "miscounts-the-parts",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "5, 5 squares",
+      "g": "half",
+      "e": {
+       "third": "miscounts-the-parts",
+       "fourth": "miscounts-the-parts",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "6, 6 squares",
+      "g": "half",
+      "e": {
+       "third": "miscounts-the-parts",
+       "fourth": "miscounts-the-parts",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "7, 7 squares",
+      "g": "half",
+      "e": {
+       "third": "miscounts-the-parts",
+       "fourth": "miscounts-the-parts",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "8, 8 squares",
+      "g": "half",
+      "e": {
+       "third": "miscounts-the-parts",
+       "fourth": "miscounts-the-parts",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "9, 9 squares",
+      "g": "half",
+      "e": {
+       "third": "miscounts-the-parts",
+       "fourth": "miscounts-the-parts",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "10, 10 squares",
+      "g": "half",
+      "e": {
+       "third": "miscounts-the-parts",
+       "fourth": "miscounts-the-parts",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "1, 1, 1 squares",
+      "g": "third",
+      "e": {
+       "half": "miscounts-the-parts",
+       "fourth": "miscounts-the-parts",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "2, 2, 2 squares",
+      "g": "third",
+      "e": {
+       "half": "miscounts-the-parts",
+       "fourth": "miscounts-the-parts",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "3, 3, 3 squares",
+      "g": "third",
+      "e": {
+       "half": "miscounts-the-parts",
+       "fourth": "miscounts-the-parts",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "4, 4, 4 squares",
+      "g": "third",
+      "e": {
+       "half": "miscounts-the-parts",
+       "fourth": "miscounts-the-parts",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "5, 5, 5 squares",
+      "g": "third",
+      "e": {
+       "half": "miscounts-the-parts",
+       "fourth": "miscounts-the-parts",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "6, 6, 6 squares",
+      "g": "third",
+      "e": {
+       "half": "miscounts-the-parts",
+       "fourth": "miscounts-the-parts",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "7, 7, 7 squares",
+      "g": "third",
+      "e": {
+       "half": "miscounts-the-parts",
+       "fourth": "miscounts-the-parts",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "8, 8, 8 squares",
+      "g": "third",
+      "e": {
+       "half": "miscounts-the-parts",
+       "fourth": "miscounts-the-parts",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "9, 9, 9 squares",
+      "g": "third",
+      "e": {
+       "half": "miscounts-the-parts",
+       "fourth": "miscounts-the-parts",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "10, 10, 10 squares",
+      "g": "third",
+      "e": {
+       "half": "miscounts-the-parts",
+       "fourth": "miscounts-the-parts",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "1, 1, 1, 1 squares",
+      "g": "fourth",
+      "e": {
+       "half": "miscounts-the-parts",
+       "third": "miscounts-the-parts",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "2, 2, 2, 2 squares",
+      "g": "fourth",
+      "e": {
+       "half": "miscounts-the-parts",
+       "third": "miscounts-the-parts",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "3, 3, 3, 3 squares",
+      "g": "fourth",
+      "e": {
+       "half": "miscounts-the-parts",
+       "third": "miscounts-the-parts",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "4, 4, 4, 4 squares",
+      "g": "fourth",
+      "e": {
+       "half": "miscounts-the-parts",
+       "third": "miscounts-the-parts",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "5, 5, 5, 5 squares",
+      "g": "fourth",
+      "e": {
+       "half": "miscounts-the-parts",
+       "third": "miscounts-the-parts",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "6, 6, 6, 6 squares",
+      "g": "fourth",
+      "e": {
+       "half": "miscounts-the-parts",
+       "third": "miscounts-the-parts",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "7, 7, 7, 7 squares",
+      "g": "fourth",
+      "e": {
+       "half": "miscounts-the-parts",
+       "third": "miscounts-the-parts",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "8, 8, 8, 8 squares",
+      "g": "fourth",
+      "e": {
+       "half": "miscounts-the-parts",
+       "third": "miscounts-the-parts",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "9, 9, 9, 9 squares",
+      "g": "fourth",
+      "e": {
+       "half": "miscounts-the-parts",
+       "third": "miscounts-the-parts",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "10, 10, 10, 10 squares",
+      "g": "fourth",
+      "e": {
+       "half": "miscounts-the-parts",
+       "third": "miscounts-the-parts",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "4, 5 squares",
+      "g": "none",
+      "e": {
+       "half": "counts-the-pieces-only",
+       "third": "miscounts-the-parts",
+       "fourth": "miscounts-the-parts"
+      }
+     },
+     {
+      "t": "3, 1 squares",
+      "g": "none",
+      "e": {
+       "half": "counts-the-pieces-only",
+       "third": "miscounts-the-parts",
+       "fourth": "miscounts-the-parts"
+      }
+     },
+     {
+      "t": "6, 2 squares",
+      "g": "none",
+      "e": {
+       "half": "counts-the-pieces-only",
+       "third": "miscounts-the-parts",
+       "fourth": "miscounts-the-parts"
+      }
+     },
+     {
+      "t": "8, 7 squares",
+      "g": "none",
+      "e": {
+       "half": "counts-the-pieces-only",
+       "third": "miscounts-the-parts",
+       "fourth": "miscounts-the-parts"
+      }
+     },
+     {
+      "t": "2, 2, 3 squares",
+      "g": "none",
+      "e": {
+       "half": "miscounts-the-parts",
+       "third": "counts-the-pieces-only",
+       "fourth": "miscounts-the-parts"
+      }
+     },
+     {
+      "t": "4, 4, 5 squares",
+      "g": "none",
+      "e": {
+       "half": "miscounts-the-parts",
+       "third": "counts-the-pieces-only",
+       "fourth": "miscounts-the-parts"
+      }
+     },
+     {
+      "t": "1, 2, 3 squares",
+      "g": "none",
+      "e": {
+       "half": "miscounts-the-parts",
+       "third": "counts-the-pieces-only",
+       "fourth": "miscounts-the-parts"
+      }
+     },
+     {
+      "t": "3, 3, 1 squares",
+      "g": "none",
+      "e": {
+       "half": "miscounts-the-parts",
+       "third": "counts-the-pieces-only",
+       "fourth": "miscounts-the-parts"
+      }
+     },
+     {
+      "t": "5, 5, 2 squares",
+      "g": "none",
+      "e": {
+       "half": "miscounts-the-parts",
+       "third": "counts-the-pieces-only",
+       "fourth": "miscounts-the-parts"
+      }
+     },
+     {
+      "t": "2, 2, 2, 3 squares",
+      "g": "none",
+      "e": {
+       "half": "miscounts-the-parts",
+       "third": "miscounts-the-parts",
+       "fourth": "counts-the-pieces-only"
+      }
+     },
+     {
+      "t": "4, 4, 1, 1 squares",
+      "g": "none",
+      "e": {
+       "half": "miscounts-the-parts",
+       "third": "miscounts-the-parts",
+       "fourth": "counts-the-pieces-only"
+      }
+     },
+     {
+      "t": "3, 3, 3, 1 squares",
+      "g": "none",
+      "e": {
+       "half": "miscounts-the-parts",
+       "third": "miscounts-the-parts",
+       "fourth": "counts-the-pieces-only"
+      }
+     },
+     {
+      "t": "5, 5, 4, 4 squares",
+      "g": "none",
+      "e": {
+       "half": "miscounts-the-parts",
+       "third": "miscounts-the-parts",
+       "fourth": "counts-the-pieces-only"
+      }
+     },
+     {
+      "t": "2, 1, 2, 1 squares",
+      "g": "none",
+      "e": {
+       "half": "miscounts-the-parts",
+       "third": "miscounts-the-parts",
+       "fourth": "counts-the-pieces-only"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "more-guests-come",
+   "can": "share",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n1": "2 toys",
+      "b": "4 toys",
+      "p1": "one half",
+      "p2": "one fourth",
+      "x": "cut each half in half"
+     },
+     {
+      "n1": "1 toy",
+      "b": "2 toys",
+      "p1": "the whole sheet",
+      "p2": "one half",
+      "x": "cut the sheet in half"
+     },
+     {
+      "n1": "1 toy",
+      "b": "4 toys",
+      "p1": "the whole sheet",
+      "p2": "one fourth",
+      "x": "cut it in half, then each half in half"
+     },
+     {
+      "n1": "2 toys",
+      "b": "3 toys",
+      "p1": "one half",
+      "p2": "one third",
+      "x": "start again with a new sheet: thirds do not come out of two halves with one cut"
+     }
+    ]
+   },
+   "materials": "three paper sheets of the same size as blankets | four toys | pencil | blunt scissors",
+   "setup": "set out {n1} | one sheet is all the blanket there is",
+   "ask": "say: share the blanket fairly, all of it | ask: what part does each one get? | then more toys come: now there are {b} | say: share the whole blanket fairly among {b} | ask: what part does each get now? more or less than before? why? | answer: first {p1}, then {p2}; one way: {x}",
+   "watch": [
+    {
+     "see": "checks the pieces by laying one on another",
+     "means": "may know that fair means equal",
+     "next": "ask: what if one more came?"
+    },
+    {
+     "see": "gives out pieces of different size",
+     "means": "may count the pieces only",
+     "next": "let a toy complain: hers is bigger!"
+    },
+    {
+     "see": "says that each gets less because there are more to share",
+     "means": "the heart of it",
+     "next": "ask: and with ten toys?"
+    },
+    {
+     "see": "keeps some paper back",
+     "means": "a kind of fairness too, but not all is shared",
+     "next": "say: today nothing may be left over"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down"
+  },
+  {
+   "id": "half-of-a-half",
+   "can": "nest",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "a paper strip",
+      "t": "the strip"
+     },
+     {
+      "w": "a square sheet of paper",
+      "t": "the sheet"
+     },
+     {
+      "w": "a piece of string, about as long as your arm",
+      "t": "the string"
+     }
+    ]
+   },
+   "materials": "{w}",
+   "setup": "nothing to prepare",
+   "ask": "your child folds {t} in half and holds it shut | say: now fold it in half once more. Before you open it, how many parts will there be? | open and count | ask: so what is half of a half? how do you know? | answer: 4 equal parts; half of a half is one fourth",
+   "watch": [
+    {
+     "see": "says four before opening, and why",
+     "means": "may see that each half is cut in two",
+     "next": "ask: and if we fold it once more?"
+    },
+    {
+     "see": "says three",
+     "means": "very likely: one more fold, so one more part",
+     "next": "open it slowly, one fold at a time, and count"
+    },
+    {
+     "see": "says that a fourth is more than a half",
+     "means": "may go by the 4",
+     "next": "lay one part beside half of {t}"
+    },
+    {
+     "see": "knows it but cannot say why",
+     "means": "showing counts too",
+     "next": "say: show me the two pieces that the half turned into"
+    }
+   ],
+   "safety": "string: not around the neck, put it away after"
+  }
+ ],
+ "left_out": {
+  "the written fraction": "introduction-fractions-equal-parts",
+  "comparing halves of a large and a small thing": "fractions-halves-fourths-thirds-2nd"
+ },
+ "sources": [
+  "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2013.00715/full",
+  "https://www.e-iji.net/dosyalar/iji_2019_2_26.pdf"
+ ],
+ "lines": {
+  "pieces": "A strip was cut up. Here is how long each piece is. What are the pieces?",
+  "pieces.half": "two pieces, both the same size: halves",
+  "pieces.third": "three pieces, all the same size: thirds",
+  "pieces.fourth": "four pieces, all the same size: fourths",
+  "pieces.none": "the pieces are not all the same size"
+ }
+}

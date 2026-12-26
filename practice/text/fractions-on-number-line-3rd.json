@@ -1,0 +1,97 @@
+{
+ "title": "Fractions on a number line",
+ "intro": "Your child is learning that a fraction is a place on a number line. The bottom number counts equal steps from 0 to 1, not marks.",
+ "errors": {
+  "counts-the-marks": {
+   "means": "The marks are counted, not the steps. Your child may take each mark for one part.",
+   "next": "Hop from 0 with a finger and count the hops to 1."
+  },
+  "counts-from-the-wrong-end": {
+   "means": "The place is counted back from the far end. Your child may start at the nearer end.",
+   "next": "Ask, \"Where does the line begin?\""
+  },
+  "gives-the-count-only": {
+   "means": "A whole number is typed. Your child may count the steps and forget their size.",
+   "next": "Ask, \"How many steps make 1?\""
+  },
+  "compares-the-two-parts": {
+   "means": "When 2 parts of 6 are meant, the answer is 2/4. Your child may set one kind of part against the other kind.",
+   "next": "Count all the parts. That is the bottom number."
+  },
+  "takes-the-place-as-the-bottom": {
+   "means": "A dot at 4 cm is called 1/4. Your child may read the length as the bottom number.",
+   "next": "Ask, \"How many such pieces reach from 0 to 1?\""
+  }
+ },
+ "tasks": {
+  "read-the-dot": {
+   "title": "Read the dot",
+   "about": "This checks whether your child can name the fraction at a dot on a number line."
+  },
+  "what-part-of-the-way": {
+   "title": "What part of the way",
+   "about": "This checks whether your child can tell what part of the way from 0 to 1 a dot lies."
+  },
+  "where-is-one": {
+   "title": "Where is 1",
+   "materials": "Paper, a pencil and a ruler.",
+   "setup": "Draw a line about 20 cm long and write 0 at the left end. Make a mark {c} cm after 0 and write {f} under it.",
+   "say": "Say, \"This is a piece of a number line. Where is 1?\" Your child marks it and says how. Then check with the ruler. Answer: {one} cm from 0: {s}. Then ask, \"What lies one step after 1? How do we write it?\" Answer: {after}.",
+   "watch": [
+    {
+     "see": "Finds one step first, then counts up to the whole.",
+     "means": "Your child may know what both numbers say.",
+     "next": "Ask, \"Where is 1/2 on this line?\""
+    },
+    {
+     "see": "Puts 1 at the end of the paper.",
+     "means": "Your child may think that a line always ends at 1.",
+     "next": "Ask, \"How long is one step? How many steps make 1?\""
+    },
+    {
+     "see": "Takes {c} cm times the bottom number.",
+     "means": "That is {v}.",
+     "next": "Ask, \"How many steps lie between 0 and the mark?\""
+    },
+    {
+     "see": "Does it by eye and comes close.",
+     "means": "That is a good guess.",
+     "next": "Say, \"Now prove it with the ruler.\""
+    }
+   ]
+  },
+  "loading-bar": {
+   "title": "The loading bar",
+   "materials": "Paper, a pencil, a ruler, crayons and a paper strip exactly 12 cm long.",
+   "setup": "Draw a bar 12 cm long and color it from the left end to {c} cm. Write no numbers on it.",
+   "say": "Say, \"This is a loading bar on a screen.\" Ask, \"About what part has loaded? How did you guess?\" Then ask, \"How could you test it with the strip?\" One way: {s} and hold it under the bar. Answer: {f}. Then your child colors one for you to guess.",
+   "watch": [
+    {
+     "see": "Tests by folding and lines it up at the left end.",
+     "means": "Your child may see the fraction as a place on the way.",
+     "next": "Ask, \"How much is still to load?\""
+    },
+    {
+     "see": "Names the part that is not loaded.",
+     "means": "The numbers may be right, but it is the other part.",
+     "next": "Ask, \"Where does it start?\""
+    },
+    {
+     "see": "Gives a fraction close to it, such as 3/5 for 2/3.",
+     "means": "That is a good eye.",
+     "next": "Test both with a strip."
+    },
+    {
+     "see": "Says how many centimeters.",
+     "means": "That is a length, not yet a part.",
+     "next": "Ask, \"Out of how many?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "way.dot": "Which fraction is the dot on? Tap one. Then tap the check mark.",
+  "way.dot.why": "Find a step that fits exactly from 0 to the dot and from 0 to 1. The steps to 1 give the bottom number, and the steps to the dot give the top. For example, 8 cm of 12 cm is 2 steps of 4 cm out of 3, so 2/3."
+ }
+}

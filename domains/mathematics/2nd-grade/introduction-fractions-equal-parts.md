@@ -19,15 +19,24 @@ status: validated
 # Introduction to Fractions: Equal Parts
 
 ## Core Idea
-A fraction describes equal parts of a whole. To name a fraction, count the total number of equal parts (denominator) and how many parts are being considered (numerator). A shape divided into 4 equal parts, with 2 shaded, shows 2/4.
+A fraction names equal parts of a whole. The bottom number counts all the equal parts. The top number counts the ones you mean. A shape with 4 equal parts, 2 of them shaded, shows 2/4.
 
 ## How It's Best Learned
-Fold paper into equal parts (halves, thirds, fourths). Shade or color parts and describe what fraction is shaded. Use concrete objects that can be divided (pizza slices, chocolate bars) to build understanding.
+You need paper strips and sheets of different shapes, a pencil and crayons. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.
+
+1. Fold a strip in half, and in half again. Open it and look. Are the four parts all equal?
+2. Let your child color 3 parts and say, "Three of four equal parts." Write 3/4, with 4 below and 3 on top.
+3. Ask about the white part. It is 1 of 4, or 1/4.
+4. Do the same with a round sheet and a square one. The shapes differ, and the fraction is the same.
+5. Draw a strip with four unequal parts. Ask, "Is one of them 1/4 just because there are four?"
+
+If your child is stuck, count all the parts first. That is the bottom number. Then count the ones you mean.
 
 ## Common Misconceptions
-- Dividing a shape into parts but not making them equal.
-- Confusing the denominator with the number of parts being shaded.
-- Thinking fractions only relate to circles.
+- Your child may call any four parts fourths. Lay one on the other, because fourths must be equal.
+- Your child may write 3/1 for 3 colored and 1 white. The bottom number counts all the parts, colored ones too.
+- Your child may mix up top and bottom. The bottom says how many equal parts in all, and the top says how many you mean.
+- Your child may think fractions are only for circles. Strips, squares and sets of things have them too.
 
 ## Questions
 
@@ -40,41 +49,41 @@ Fold paper into equal parts (halves, thirds, fourths). Shade or color parts and 
     - "Yes — as long as there are 4 pieces total, any piece can be called one-fourth"
     - "No — fractions can only be used with rectangles and squares, not circles"
   answer: 1
-  explanation: "A fraction only has meaning when the whole is divided into EQUAL parts. 'One-fourth' means one of four equally-sized pieces — each piece must represent the same amount. If the pieces are different sizes, calling any one of them 'one-fourth' is inaccurate. The smallest piece is clearly less than a true quarter of the whole. The equal-parts requirement is not a technicality — it is what makes the fraction name meaningful."
+  explanation: "One fourth means one of four equal parts. These pieces have different sizes, and the smallest one is less than one fourth of the circle."
 
-- question: "A rectangle is divided into 6 equal parts, and 4 of them are shaded. Which fraction correctly describes the shaded area?"
+- question: "A rectangle is divided into 6 equal parts, and 4 of them are shaded. Which fraction is shaded?"
   type: multiple-choice
   options:
-    - "6/4 — because there are 6 parts total and 4 are shaded"
-    - "4/6 — because the whole has 6 equal parts and 4 of them are shaded"
-    - "2/6 — because 2 parts are not shaded"
-    - "4/4 — because 4 parts are shaded and each is being counted once"
+    - "6/4: all the parts on top, the shaded parts below"
+    - "4/6: the shaded parts on top, all parts below"
+    - "2/6: the white parts on top, all parts below"
+    - "4/2: the shaded parts on top, the white parts below"
   answer: 1
-  explanation: "The denominator (bottom number) is always the total number of equal parts the whole is divided into — here, 6. The numerator (top number) is how many of those parts you are describing — here, 4. So the shaded area is 4/6. The most common error is switching numerator and denominator or writing the count of unshaded parts instead."
+  explanation: "The bottom number counts all the equal parts, 6. The top number counts the shaded ones, 4. So it is 4/6, and 2/6 is the white part."
 
-- question: "The denominator of a fraction tells you how many equal parts the whole has been divided into."
+- question: "The bottom number of a fraction tells you how many equal parts the whole has."
   type: true-false
   answer: true
-  explanation: "The denominator (bottom number) always answers: 'into how many equal parts is the whole divided?' In 3/4, the whole is divided into 4 equal parts. In 2/6, it is divided into 6 equal parts. The numerator then counts how many of those parts you are describing. This top-bottom structure is the core of how fractions are read and written."
+  explanation: "In 3/4 the whole has 4 equal parts. In 2/6 it has 6. The top number tells how many of them you mean."
 
 - question: "You can write a fraction to describe any group of parts of a whole, even if the parts are not all the same size, as long as you count them correctly."
   type: true-false
   answer: false
-  explanation: "Fractions require equal parts. If the parts are unequal, the fraction name does not accurately represent the amount — a 'one-fourth' that is twice as big as another 'one-fourth' is not actually a fourth of anything. The equal-parts rule is what makes fractions fair and precise. Without it, the denominator becomes meaningless as a unit of measurement."
+  explanation: "The parts must be equal. If one piece is twice as big as another, they cannot both be one fourth of the same thing."
 
 - question: "Why must the parts of a whole be equal in order to use a fraction to describe them?"
   type: short-answer
-  answer: "A fraction is a way of saying 'this many parts out of this many total parts.' For that to accurately describe an amount, each part must represent the same quantity. If the parts are unequal, the fraction name doesn't tell you how much you actually have — a 'one-fourth' that is large is more than a 'one-fourth' that is small."
-  explanation: "The power of fractions is that they give precise information about quantity. '3/4 of a pizza' means something specific only if all four pieces are the same size. If pieces are unequal, 'three out of four pieces' could mean almost nothing or almost everything depending on which pieces. Equal parts are what make the denominator function as a reliable unit — like equal-length centimeters on a ruler."
+  answer: "A fraction tells how much you have. If the parts have different sizes, counting them does not tell how much it is. One piece could be large and another one small."
+  explanation: "3/4 of a pizza tells you something only if all four pieces are equal. If not, three pieces could be nearly all of it, or only a little."
 ```
 
 ## Explainer
 
-You already know how to cut a shape into equal parts — for example, folding a piece of paper so both halves are the same size. A **fraction** is simply the name we give to one or more of those equal parts when we want to describe how much of the whole we have.
+You already know how to cut a shape into equal parts. For example, you fold a sheet of paper so that both halves are the same size. A **fraction** is the name for one or more of these equal parts.
 
-A fraction is written as one number over another, like 3/4. The bottom number — the **denominator** — tells you how many equal parts the whole was divided into. The top number — the **numerator** — tells you how many of those parts you are talking about. So 3/4 means: the whole was split into 4 equal parts, and we have 3 of them.
+You write a fraction with one number above another, like 3/4. The bottom number is the **denominator**. It tells how many equal parts the whole has. The top number is the **numerator**. It tells how many of these parts you mean. So 3/4 means that the whole has 4 equal parts and we mean 3 of them.
 
-The equal-parts rule is what makes fractions work. If you cut a pizza into 4 slices but the slices are different sizes, calling one slice "one-fourth" would be misleading — because a fourth should always mean the same amount. Fractions are only fair and useful when the parts are truly equal. That is why your earlier work on partitioning shapes into equal parts is the direct foundation here.
+The parts must be equal. Say you cut a pizza into 4 slices of different sizes. Then you cannot call each slice one fourth. One fourth of a pizza is always the same amount of it. That is why you check first whether the parts are equal.
 
-Fractions appear on any whole that can be divided: a rectangle cut into thirds, a set of 6 stickers with 2 of them circled (2/6), a number line between 0 and 1 with marks at equal intervals. The shape of the whole changes, but the meaning of the fraction stays the same — denominator names the size of the part, numerator counts how many.
+Many things can be a whole. You can cut a rectangle into thirds. You can circle 2 of 6 stickers, which is 2/6. You can split the way from 0 to 1 on a number line into equal steps. The whole looks different each time, but the fraction means the same. The bottom number counts all the equal parts, and the top number counts the ones you mean.
 

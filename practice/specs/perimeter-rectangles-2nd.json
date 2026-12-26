@@ -1,0 +1,854 @@
+{
+ "topic": "perimeter-rectangles-2nd",
+ "understand": {
+  "pairs": "in a rectangle, sides across from each other are the same length",
+  "half": "one long side and one short side are half of the way around",
+  "twice": "so you measure two sides and take them twice",
+  "unit": "the answer is a length: say centimeters, inches or steps with the number"
+ },
+ "can": {
+  "small": {
+   "claim": "produce",
+   "does": "finds the way around a small rectangle"
+  },
+  "pairs": {
+   "claim": "recognize",
+   "does": "tells whether four sides can make a rectangle"
+  },
+  "half": {
+   "claim": "transfer",
+   "does": "goes from half the way to the whole way, and back"
+  },
+  "fold": {
+   "claim": "explain",
+   "does": "shows by folding why two measured sides are enough"
+  },
+  "string": {
+   "claim": "transfer",
+   "does": "finds the two halves on a real thing"
+  }
+ },
+ "errors": {
+  "fills-it-instead": {
+   "looks": "counts the squares inside",
+   "suggests": "may mix up the edge and the inside",
+   "next": "go along the edge with a finger: that is what we count"
+  },
+  "adds-two-sides": {
+   "looks": "adds two sides only",
+   "suggests": "may stop halfway around",
+   "next": "put a finger on a corner and go on until you are back"
+  },
+  "counts-corners-once": {
+   "looks": "four too few on squared paper",
+   "suggests": "may count squares along the edge; a corner square has two sides on the edge",
+   "next": "count the steps on the line, not the squares"
+  },
+  "counts-squares-outside": {
+   "looks": "four too many on squared paper",
+   "suggests": "may count a ring of squares outside",
+   "next": "count the steps on the line itself"
+  },
+  "shuts-the-square-out": {
+   "looks": "says that four equal sides cannot be a rectangle",
+   "suggests": "may think that a rectangle must have long and short sides",
+   "next": "a square has four square corners too, so it is a special rectangle"
+  },
+  "misses-the-matching-pairs": {
+   "looks": "says no though the sides across match",
+   "suggests": "may compare sides that meet, not sides across",
+   "next": "compare the 1st with the 3rd and the 2nd with the 4th"
+  },
+  "pairs-side-by-side": {
+   "looks": "takes two equal sides next to each other for a matching pair",
+   "suggests": "may only look for two and two",
+   "next": "the equal ones must lie across from each other: draw it"
+  },
+  "looks-at-one-pair-only": {
+   "looks": "stops after one matching pair",
+   "suggests": "may not check the other pair",
+   "next": "check both: 1st and 3rd, 2nd and 4th"
+  },
+  "stops-halfway": {
+   "looks": "gives the two sides only",
+   "suggests": "may forget the other long and short side",
+   "next": "go around with a finger: how much is left?"
+  },
+  "doubles-twice": {
+   "looks": "four times instead of two times",
+   "suggests": "may think of four sides and not see that two are in the number already",
+   "next": "the number already holds two sides: how often does it fit around?"
+  },
+  "adds-two": {
+   "looks": "adds 2 to the number",
+   "suggests": "may read \"two more sides\" as \"plus 2\"",
+   "next": "the other two sides are as long as the first two"
+  },
+  "repeats-a-number": {
+   "looks": "gives the number on the screen",
+   "suggests": "may have tapped too fast",
+   "next": "ask: is that all the way or half of it?"
+  },
+  "doubles-instead": {
+   "looks": "doubles when half is wanted",
+   "suggests": "may do the same step each time",
+   "next": "which is longer: the whole way, or one long and one short side?"
+  },
+  "takes-two-away": {
+   "looks": "takes 2 away",
+   "suggests": "may read \"two sides less\" as \"minus 2\"",
+   "next": "cut the way into two equal parts"
+  },
+  "halves-twice": {
+   "looks": "halves two times",
+   "suggests": "may have looked for one side of a square",
+   "next": "only two sides are asked, and that is one half"
+  }
+ },
+ "lines": {
+  "four": "Four sides, in order around the shape. Can they make a rectangle?",
+  "four.yes": "the sides across from each other match: 1st and 3rd, 2nd and 4th",
+  "four.no": "sides across from each other must match; here one pair does not",
+  "four.beside": "the equal sides lie next to each other; in a rectangle they lie across from each other",
+  "four.square": "all four are the same, so the sides across match too: that is a square, a special rectangle",
+  "half.all": "A rectangle. How far is it all the way around?",
+  "half.all.why": "one long and one short side are half the way; the other half is just as long",
+  "half.two": "A rectangle. How long are one long side and one short side together?",
+  "half.two.why": "one long and one short side are half the way around: cut the number in half"
+ },
+ "tasks": [
+  {
+   "id": "around-small-rectangles",
+   "can": "small",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "rect",
+   "params": {
+    "asks": [
+     "around"
+    ],
+    "as": [
+     "sides",
+     "grid"
+    ],
+    "side": [
+     2,
+     6
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "can-it-be-a-rectangle",
+   "can": "pairs",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "four",
+    "groups": {
+     "yes": "yes, it can",
+     "no": "no, it cannot"
+    },
+    "items": [
+     {
+      "g": "yes",
+      "t": "3 cm, 3 cm, 3 cm, 3 cm",
+      "e": {
+       "no": "shuts-the-square-out"
+      },
+      "w": "square"
+     },
+     {
+      "g": "yes",
+      "t": "5 cm, 5 cm, 5 cm, 5 cm",
+      "e": {
+       "no": "shuts-the-square-out"
+      },
+      "w": "square"
+     },
+     {
+      "g": "yes",
+      "t": "2 cm, 2 cm, 2 cm, 2 cm",
+      "e": {
+       "no": "shuts-the-square-out"
+      },
+      "w": "square"
+     },
+     {
+      "g": "yes",
+      "t": "6 cm, 7 cm, 6 cm, 7 cm",
+      "e": {
+       "no": "misses-the-matching-pairs"
+      },
+      "w": "yes"
+     },
+     {
+      "g": "yes",
+      "t": "6 cm, 2 cm, 6 cm, 2 cm",
+      "e": {
+       "no": "misses-the-matching-pairs"
+      },
+      "w": "yes"
+     },
+     {
+      "g": "yes",
+      "t": "4 cm, 3 cm, 4 cm, 3 cm",
+      "e": {
+       "no": "misses-the-matching-pairs"
+      },
+      "w": "yes"
+     },
+     {
+      "g": "yes",
+      "t": "2 cm, 5 cm, 2 cm, 5 cm",
+      "e": {
+       "no": "misses-the-matching-pairs"
+      },
+      "w": "yes"
+     },
+     {
+      "g": "yes",
+      "t": "7 cm, 2 cm, 7 cm, 2 cm",
+      "e": {
+       "no": "misses-the-matching-pairs"
+      },
+      "w": "yes"
+     },
+     {
+      "g": "yes",
+      "t": "8 cm, 7 cm, 8 cm, 7 cm",
+      "e": {
+       "no": "misses-the-matching-pairs"
+      },
+      "w": "yes"
+     },
+     {
+      "g": "yes",
+      "t": "3 cm, 6 cm, 3 cm, 6 cm",
+      "e": {
+       "no": "misses-the-matching-pairs"
+      },
+      "w": "yes"
+     },
+     {
+      "g": "yes",
+      "t": "9 cm, 2 cm, 9 cm, 2 cm",
+      "e": {
+       "no": "misses-the-matching-pairs"
+      },
+      "w": "yes"
+     },
+     {
+      "g": "yes",
+      "t": "4 cm, 9 cm, 4 cm, 9 cm",
+      "e": {
+       "no": "misses-the-matching-pairs"
+      },
+      "w": "yes"
+     },
+     {
+      "g": "yes",
+      "t": "7 cm, 8 cm, 7 cm, 8 cm",
+      "e": {
+       "no": "misses-the-matching-pairs"
+      },
+      "w": "yes"
+     },
+     {
+      "g": "yes",
+      "t": "3 cm, 2 cm, 3 cm, 2 cm",
+      "e": {
+       "no": "misses-the-matching-pairs"
+      },
+      "w": "yes"
+     },
+     {
+      "g": "yes",
+      "t": "6 cm, 9 cm, 6 cm, 9 cm",
+      "e": {
+       "no": "misses-the-matching-pairs"
+      },
+      "w": "yes"
+     },
+     {
+      "g": "yes",
+      "t": "3 cm, 8 cm, 3 cm, 8 cm",
+      "e": {
+       "no": "misses-the-matching-pairs"
+      },
+      "w": "yes"
+     },
+     {
+      "g": "yes",
+      "t": "9 cm, 6 cm, 9 cm, 6 cm",
+      "e": {
+       "no": "misses-the-matching-pairs"
+      },
+      "w": "yes"
+     },
+     {
+      "g": "yes",
+      "t": "8 cm, 6 cm, 8 cm, 6 cm",
+      "e": {
+       "no": "misses-the-matching-pairs"
+      },
+      "w": "yes"
+     },
+     {
+      "g": "no",
+      "t": "8 cm, 8 cm, 5 cm, 5 cm",
+      "e": {
+       "yes": "pairs-side-by-side"
+      },
+      "w": "beside"
+     },
+     {
+      "g": "no",
+      "t": "7 cm, 2 cm, 7 cm, 6 cm",
+      "e": {
+       "yes": "looks-at-one-pair-only"
+      },
+      "w": "no"
+     },
+     {
+      "g": "no",
+      "t": "6 cm, 6 cm, 6 cm, 9 cm",
+      "e": {
+       "yes": "looks-at-one-pair-only"
+      },
+      "w": "no"
+     },
+     {
+      "g": "no",
+      "t": "9 cm, 9 cm, 4 cm, 4 cm",
+      "e": {
+       "yes": "pairs-side-by-side"
+      },
+      "w": "beside"
+     },
+     {
+      "g": "no",
+      "t": "9 cm, 8 cm, 9 cm, 4 cm",
+      "e": {
+       "yes": "looks-at-one-pair-only"
+      },
+      "w": "no"
+     },
+     {
+      "g": "no",
+      "t": "7 cm, 7 cm, 7 cm, 2 cm",
+      "e": {
+       "yes": "looks-at-one-pair-only"
+      },
+      "w": "no"
+     },
+     {
+      "g": "no",
+      "t": "7 cm, 7 cm, 9 cm, 9 cm",
+      "e": {
+       "yes": "pairs-side-by-side"
+      },
+      "w": "beside"
+     },
+     {
+      "g": "no",
+      "t": "6 cm, 4 cm, 6 cm, 5 cm",
+      "e": {
+       "yes": "looks-at-one-pair-only"
+      },
+      "w": "no"
+     },
+     {
+      "g": "no",
+      "t": "2 cm, 2 cm, 2 cm, 3 cm",
+      "e": {
+       "yes": "looks-at-one-pair-only"
+      },
+      "w": "no"
+     },
+     {
+      "g": "no",
+      "t": "6 cm, 6 cm, 4 cm, 4 cm",
+      "e": {
+       "yes": "pairs-side-by-side"
+      },
+      "w": "beside"
+     },
+     {
+      "g": "no",
+      "t": "7 cm, 4 cm, 7 cm, 2 cm",
+      "e": {
+       "yes": "looks-at-one-pair-only"
+      },
+      "w": "no"
+     },
+     {
+      "g": "no",
+      "t": "8 cm, 8 cm, 8 cm, 5 cm",
+      "e": {
+       "yes": "looks-at-one-pair-only"
+      },
+      "w": "no"
+     },
+     {
+      "g": "no",
+      "t": "6 cm, 6 cm, 2 cm, 2 cm",
+      "e": {
+       "yes": "pairs-side-by-side"
+      },
+      "w": "beside"
+     },
+     {
+      "g": "no",
+      "t": "4 cm, 3 cm, 4 cm, 7 cm",
+      "e": {
+       "yes": "looks-at-one-pair-only"
+      },
+      "w": "no"
+     },
+     {
+      "g": "no",
+      "t": "5 cm, 5 cm, 5 cm, 6 cm",
+      "e": {
+       "yes": "looks-at-one-pair-only"
+      },
+      "w": "no"
+     },
+     {
+      "g": "no",
+      "t": "9 cm, 9 cm, 6 cm, 6 cm",
+      "e": {
+       "yes": "pairs-side-by-side"
+      },
+      "w": "beside"
+     },
+     {
+      "g": "no",
+      "t": "7 cm, 6 cm, 7 cm, 2 cm",
+      "e": {
+       "yes": "looks-at-one-pair-only"
+      },
+      "w": "no"
+     },
+     {
+      "g": "no",
+      "t": "2 cm, 2 cm, 2 cm, 6 cm",
+      "e": {
+       "yes": "looks-at-one-pair-only"
+      },
+      "w": "no"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "half-the-way-is-known",
+   "can": "half",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "half",
+    "items": [
+     {
+      "id": "two",
+      "show": "All the way around: 46 cm.",
+      "a": "23 cm",
+      "no": {
+       "46 cm": "repeats-a-number",
+       "92 cm": "doubles-instead"
+      }
+     },
+     {
+      "id": "all",
+      "show": "One long side and one short side together: 7 cm.",
+      "a": "14 cm",
+      "no": {
+       "7 cm": "stops-halfway",
+       "28 cm": "doubles-twice"
+      }
+     },
+     {
+      "id": "two",
+      "show": "All the way around: 42 cm.",
+      "a": "21 cm",
+      "no": {
+       "42 cm": "repeats-a-number",
+       "40 cm": "takes-two-away"
+      }
+     },
+     {
+      "id": "all",
+      "show": "One long side and one short side together: 17 cm.",
+      "a": "34 cm",
+      "no": {
+       "17 cm": "stops-halfway",
+       "19 cm": "adds-two"
+      }
+     },
+     {
+      "id": "two",
+      "show": "All the way around: 16 cm.",
+      "a": "8 cm",
+      "no": {
+       "32 cm": "doubles-instead",
+       "4 cm": "halves-twice"
+      }
+     },
+     {
+      "id": "all",
+      "show": "One long side and one short side together: 18 cm.",
+      "a": "36 cm",
+      "no": {
+       "18 cm": "stops-halfway",
+       "20 cm": "adds-two"
+      }
+     },
+     {
+      "id": "two",
+      "show": "All the way around: 48 cm.",
+      "a": "24 cm",
+      "no": {
+       "46 cm": "takes-two-away",
+       "12 cm": "halves-twice"
+      }
+     },
+     {
+      "id": "all",
+      "show": "One long side and one short side together: 23 cm.",
+      "a": "46 cm",
+      "no": {
+       "92 cm": "doubles-twice",
+       "25 cm": "adds-two"
+      }
+     },
+     {
+      "id": "two",
+      "show": "All the way around: 24 cm.",
+      "a": "12 cm",
+      "no": {
+       "24 cm": "repeats-a-number",
+       "48 cm": "doubles-instead"
+      }
+     },
+     {
+      "id": "all",
+      "show": "One long side and one short side together: 14 cm.",
+      "a": "28 cm",
+      "no": {
+       "14 cm": "stops-halfway",
+       "16 cm": "adds-two"
+      }
+     },
+     {
+      "id": "two",
+      "show": "All the way around: 36 cm.",
+      "a": "18 cm",
+      "no": {
+       "34 cm": "takes-two-away",
+       "9 cm": "halves-twice"
+      }
+     },
+     {
+      "id": "all",
+      "show": "One long side and one short side together: 6 cm.",
+      "a": "12 cm",
+      "no": {
+       "6 cm": "stops-halfway",
+       "8 cm": "adds-two"
+      }
+     },
+     {
+      "id": "two",
+      "show": "All the way around: 44 cm.",
+      "a": "22 cm",
+      "no": {
+       "44 cm": "repeats-a-number",
+       "88 cm": "doubles-instead"
+      }
+     },
+     {
+      "id": "all",
+      "show": "One long side and one short side together: 24 cm.",
+      "a": "48 cm",
+      "no": {
+       "24 cm": "stops-halfway",
+       "96 cm": "doubles-twice"
+      }
+     },
+     {
+      "id": "two",
+      "show": "All the way around: 34 cm.",
+      "a": "17 cm",
+      "no": {
+       "34 cm": "repeats-a-number",
+       "32 cm": "takes-two-away"
+      }
+     },
+     {
+      "id": "all",
+      "show": "One long side and one short side together: 11 cm.",
+      "a": "22 cm",
+      "no": {
+       "44 cm": "doubles-twice",
+       "13 cm": "adds-two"
+      }
+     },
+     {
+      "id": "two",
+      "show": "All the way around: 38 cm.",
+      "a": "19 cm",
+      "no": {
+       "76 cm": "doubles-instead",
+       "36 cm": "takes-two-away"
+      }
+     },
+     {
+      "id": "all",
+      "show": "One long side and one short side together: 15 cm.",
+      "a": "30 cm",
+      "no": {
+       "15 cm": "stops-halfway",
+       "17 cm": "adds-two"
+      }
+     },
+     {
+      "id": "two",
+      "show": "All the way around: 26 cm.",
+      "a": "13 cm",
+      "no": {
+       "26 cm": "repeats-a-number",
+       "52 cm": "doubles-instead"
+      }
+     },
+     {
+      "id": "all",
+      "show": "One long side and one short side together: 16 cm.",
+      "a": "32 cm",
+      "no": {
+       "16 cm": "stops-halfway",
+       "64 cm": "doubles-twice"
+      }
+     },
+     {
+      "id": "two",
+      "show": "All the way around: 10 cm.",
+      "a": "5 cm",
+      "no": {
+       "10 cm": "repeats-a-number",
+       "8 cm": "takes-two-away"
+      }
+     },
+     {
+      "id": "all",
+      "show": "One long side and one short side together: 5 cm.",
+      "a": "10 cm",
+      "no": {
+       "5 cm": "stops-halfway",
+       "7 cm": "adds-two"
+      }
+     },
+     {
+      "id": "two",
+      "show": "All the way around: 30 cm.",
+      "a": "15 cm",
+      "no": {
+       "60 cm": "doubles-instead",
+       "28 cm": "takes-two-away"
+      }
+     },
+     {
+      "id": "all",
+      "show": "One long side and one short side together: 19 cm.",
+      "a": "38 cm",
+      "no": {
+       "76 cm": "doubles-twice",
+       "21 cm": "adds-two"
+      }
+     },
+     {
+      "id": "two",
+      "show": "All the way around: 20 cm.",
+      "a": "10 cm",
+      "no": {
+       "20 cm": "repeats-a-number",
+       "5 cm": "halves-twice"
+      }
+     },
+     {
+      "id": "all",
+      "show": "One long side and one short side together: 13 cm.",
+      "a": "26 cm",
+      "no": {
+       "13 cm": "stops-halfway",
+       "15 cm": "adds-two"
+      }
+     },
+     {
+      "id": "two",
+      "show": "All the way around: 22 cm.",
+      "a": "11 cm",
+      "no": {
+       "44 cm": "doubles-instead",
+       "20 cm": "takes-two-away"
+      }
+     },
+     {
+      "id": "all",
+      "show": "One long side and one short side together: 8 cm.",
+      "a": "16 cm",
+      "no": {
+       "8 cm": "stops-halfway",
+       "10 cm": "adds-two"
+      }
+     },
+     {
+      "id": "two",
+      "show": "All the way around: 28 cm.",
+      "a": "14 cm",
+      "no": {
+       "28 cm": "repeats-a-number",
+       "7 cm": "halves-twice"
+      }
+     },
+     {
+      "id": "all",
+      "show": "One long side and one short side together: 10 cm.",
+      "a": "20 cm",
+      "no": {
+       "10 cm": "stops-halfway",
+       "40 cm": "doubles-twice"
+      }
+     },
+     {
+      "id": "two",
+      "show": "All the way around: 32 cm.",
+      "a": "16 cm",
+      "no": {
+       "64 cm": "doubles-instead",
+       "8 cm": "halves-twice"
+      }
+     },
+     {
+      "id": "all",
+      "show": "One long side and one short side together: 12 cm.",
+      "a": "24 cm",
+      "no": {
+       "12 cm": "stops-halfway",
+       "14 cm": "adds-two"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "fold-it-to-see",
+   "can": "fold",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a sheet of writing paper"
+     },
+     {
+      "p": "an envelope with nothing in it"
+     },
+     {
+      "p": "a page of newspaper"
+     }
+    ]
+   },
+   "materials": "a rectangle of paper: {p} | ruler with whole centimeters or inches | crayon",
+   "setup": "lay it flat | ask: how many sides does it have? how many do we have to measure?",
+   "ask": "child guesses, then folds it so that one long edge lies on the other long edge; opens it and does the same with the short edges | ask: what did the fold show? so how many sides must we measure? | child colors one long and one short side, measures these two to the nearest whole number and finds the way around | ask: how did you get from two sides to four? | check: measure the other two sides",
+   "watch": [
+    {
+     "see": "says: the sides across are the same, so I take each one twice",
+     "means": "has the reason, not only a rule",
+     "next": "ask: would two sides be enough for a triangle?"
+    },
+    {
+     "see": "measures all four sides",
+     "means": "right, only slower",
+     "next": "ask: which numbers came twice? why?"
+    },
+    {
+     "see": "adds the two measured sides and stops",
+     "means": "may stop halfway around",
+     "next": "go around the paper with a finger and say each number"
+    },
+    {
+     "see": "opposite sides differ a little",
+     "means": "measuring is never quite exact",
+     "next": "measure again from the 0 on the ruler"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "string-folded-in-half",
+   "can": "string",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "a book, lying shut"
+     },
+     {
+      "b": "a box lid"
+     },
+     {
+      "b": "a place mat with straight edges"
+     }
+    ]
+   },
+   "materials": "{b} | string | blunt scissors | tape",
+   "setup": "child lays string along the edge, once around, with a bit of tape at the corners; you cut it where it meets the start",
+   "ask": "say: this string is as long as the whole way around | ask before: if we fold the string in half, which sides will the half cover? | child tries it: start at a corner | answer: one long side and one short side | ask: and if we fold it once more: does a quarter of it fit one side? | answer: only when all four sides are the same length",
+   "watch": [
+    {
+     "see": "lays the half along one long and one short side",
+     "means": "sees that half the way is one of each",
+     "next": "ask: how can you find the way around with two measurements?"
+    },
+    {
+     "see": "thinks that half the string is the two long sides",
+     "means": "may think of opposite sides as one half",
+     "next": "try it: is the string long enough, or too short?"
+    },
+    {
+     "see": "the string ends a little off the corner",
+     "means": "string stretches and bends",
+     "next": "ask: which corner is it nearest to?"
+    }
+   ],
+   "safety": "string never around a neck; put it away after | blunt scissors, used sitting down"
+  }
+ ],
+ "left_out": {
+  "missing side, larger numbers": "perimeter",
+  "other shapes": "perimeter-understanding-2nd"
+ },
+ "sources": [
+  "https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=57309&section=3"
+ ]
+}

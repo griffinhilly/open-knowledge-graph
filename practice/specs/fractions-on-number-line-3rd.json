@@ -1,0 +1,604 @@
+{
+ "topic": "fractions-on-number-line-3rd",
+ "understand": {
+  "place": "a fraction is a place: 2/3 lies two thirds of the way from 0 to 1",
+  "steps": "the bottom number counts equal steps from 0 to 1, not marks",
+  "equal": "the steps must be equal",
+  "beyond": "the line goes on after 1, and so do fractions: 4/3 lies one third after 1"
+ },
+ "can": {
+  "dot": {
+   "claim": "produce",
+   "does": "reads a dot on a line cut into 2 to 6 steps"
+  },
+  "measure": {
+   "claim": "recognize",
+   "does": "names a place from its distance to 0"
+  },
+  "one": {
+   "claim": "explain",
+   "does": "finds 1 when only one fraction is given"
+  },
+  "bar": {
+   "claim": "transfer",
+   "does": "reads a loading bar as a fraction and tests it"
+  }
+ },
+ "errors": {
+  "counts-the-marks": {
+   "looks": "counts the marks and not the steps",
+   "suggests": "may take each mark for one part",
+   "next": "hop from 0 with a finger and count the hops to 1"
+  },
+  "counts-from-the-wrong-end": {
+   "looks": "counts back from the far end",
+   "suggests": "may start at the nearer end",
+   "next": "ask: where does the line begin?"
+  },
+  "gives-the-count-only": {
+   "looks": "types a whole number",
+   "suggests": "may count the steps and forget their size",
+   "next": "ask: how many steps make 1?"
+  },
+  "compares-the-two-parts": {
+   "looks": "writes 2/4 when 2 parts of 6 are meant",
+   "suggests": "may set one kind of part against the other kind",
+   "next": "count all the parts: that is the bottom number"
+  },
+  "takes-the-place-as-the-bottom": {
+   "looks": "says 1/4 because the dot lies at 4 cm",
+   "suggests": "may read the length as the bottom number",
+   "next": "ask: how many such pieces reach from 0 to 1?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-the-dot",
+   "can": "dot",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "fracLine",
+   "params": {
+    "parts": [
+     2,
+     6
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-part-of-the-way",
+   "can": "measure",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "way",
+    "items": [
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 9 cm long. The dot lies 3 cm from 0.",
+      "a": "1/3",
+      "no": {
+       "2/3": "counts-from-the-wrong-end",
+       "1/4": "counts-the-marks"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 6 cm long. The dot lies 1 cm from 0.",
+      "a": "1/6",
+      "no": {
+       "5/6": "counts-from-the-wrong-end",
+       "1/5": "compares-the-two-parts"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 24 cm long. The dot lies 21 cm from 0.",
+      "a": "7/8",
+      "no": {
+       "1/21": "takes-the-place-as-the-bottom",
+       "7/9": "counts-the-marks"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 24 cm long. The dot lies 16 cm from 0.",
+      "a": "2/3",
+      "no": {
+       "1/3": "counts-from-the-wrong-end",
+       "3/4": "counts-the-marks"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 24 cm long. The dot lies 12 cm from 0.",
+      "a": "1/2",
+      "no": {
+       "1/12": "takes-the-place-as-the-bottom",
+       "1/3": "counts-the-marks"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 18 cm long. The dot lies 15 cm from 0.",
+      "a": "5/6",
+      "no": {
+       "5/1": "compares-the-two-parts",
+       "6/7": "counts-the-marks"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 30 cm long. The dot lies 24 cm from 0.",
+      "a": "4/5",
+      "no": {
+       "1/24": "takes-the-place-as-the-bottom",
+       "4/6": "counts-the-marks"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 8 cm long. The dot lies 4 cm from 0.",
+      "a": "1/2",
+      "no": {
+       "1/1": "compares-the-two-parts",
+       "2/3": "counts-the-marks"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 8 cm long. The dot lies 2 cm from 0.",
+      "a": "1/4",
+      "no": {
+       "3/4": "counts-from-the-wrong-end",
+       "1/5": "counts-the-marks"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 8 cm long. The dot lies 7 cm from 0.",
+      "a": "7/8",
+      "no": {
+       "7/1": "compares-the-two-parts",
+       "7/9": "counts-the-marks"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 10 cm long. The dot lies 4 cm from 0.",
+      "a": "2/5",
+      "no": {
+       "2/3": "compares-the-two-parts",
+       "3/6": "counts-the-marks"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 16 cm long. The dot lies 14 cm from 0.",
+      "a": "7/8",
+      "no": {
+       "1/8": "counts-from-the-wrong-end",
+       "7/9": "counts-the-marks"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 6 cm long. The dot lies 2 cm from 0.",
+      "a": "1/3",
+      "no": {
+       "2/3": "counts-from-the-wrong-end",
+       "1/4": "counts-the-marks"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 30 cm long. The dot lies 20 cm from 0.",
+      "a": "2/3",
+      "no": {
+       "1/3": "counts-from-the-wrong-end",
+       "1/20": "takes-the-place-as-the-bottom"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 12 cm long. The dot lies 3 cm from 0.",
+      "a": "1/4",
+      "no": {
+       "3/4": "counts-from-the-wrong-end",
+       "2/5": "counts-the-marks"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 20 cm long. The dot lies 10 cm from 0.",
+      "a": "1/2",
+      "no": {
+       "1/1": "compares-the-two-parts",
+       "1/10": "takes-the-place-as-the-bottom"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 12 cm long. The dot lies 8 cm from 0.",
+      "a": "2/3",
+      "no": {
+       "1/3": "counts-from-the-wrong-end",
+       "2/4": "counts-the-marks"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 15 cm long. The dot lies 12 cm from 0.",
+      "a": "4/5",
+      "no": {
+       "4/1": "compares-the-two-parts",
+       "5/6": "counts-the-marks"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 20 cm long. The dot lies 5 cm from 0.",
+      "a": "1/4",
+      "no": {
+       "3/4": "counts-from-the-wrong-end",
+       "2/5": "counts-the-marks"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 16 cm long. The dot lies 10 cm from 0.",
+      "a": "5/8",
+      "no": {
+       "5/3": "compares-the-two-parts",
+       "5/9": "counts-the-marks"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 18 cm long. The dot lies 3 cm from 0.",
+      "a": "1/6",
+      "no": {
+       "1/3": "takes-the-place-as-the-bottom",
+       "2/7": "counts-the-marks"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 12 cm long. The dot lies 9 cm from 0.",
+      "a": "3/4",
+      "no": {
+       "1/4": "counts-from-the-wrong-end",
+       "3/5": "counts-the-marks"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 15 cm long. The dot lies 10 cm from 0.",
+      "a": "2/3",
+      "no": {
+       "1/10": "takes-the-place-as-the-bottom",
+       "3/4": "counts-the-marks"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 20 cm long. The dot lies 8 cm from 0.",
+      "a": "2/5",
+      "no": {
+       "1/8": "takes-the-place-as-the-bottom",
+       "2/6": "counts-the-marks"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 15 cm long. The dot lies 6 cm from 0.",
+      "a": "2/5",
+      "no": {
+       "3/5": "counts-from-the-wrong-end",
+       "2/3": "compares-the-two-parts"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 16 cm long. The dot lies 6 cm from 0.",
+      "a": "3/8",
+      "no": {
+       "3/5": "compares-the-two-parts",
+       "1/6": "takes-the-place-as-the-bottom"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 24 cm long. The dot lies 6 cm from 0.",
+      "a": "1/4",
+      "no": {
+       "1/6": "takes-the-place-as-the-bottom",
+       "1/5": "counts-the-marks"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 24 cm long. The dot lies 3 cm from 0.",
+      "a": "1/8",
+      "no": {
+       "1/7": "compares-the-two-parts",
+       "2/9": "counts-the-marks"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 8 cm long. The dot lies 3 cm from 0.",
+      "a": "3/8",
+      "no": {
+       "1/3": "takes-the-place-as-the-bottom",
+       "4/9": "counts-the-marks"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 15 cm long. The dot lies 9 cm from 0.",
+      "a": "3/5",
+      "no": {
+       "2/5": "counts-from-the-wrong-end",
+       "3/6": "counts-the-marks"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 10 cm long. The dot lies 6 cm from 0.",
+      "a": "3/5",
+      "no": {
+       "1/6": "takes-the-place-as-the-bottom",
+       "3/6": "counts-the-marks"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 15 cm long. The dot lies 5 cm from 0.",
+      "a": "1/3",
+      "no": {
+       "2/3": "counts-from-the-wrong-end",
+       "1/5": "takes-the-place-as-the-bottom"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 20 cm long. The dot lies 4 cm from 0.",
+      "a": "1/5",
+      "no": {
+       "4/5": "counts-from-the-wrong-end",
+       "2/6": "counts-the-marks"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 24 cm long. The dot lies 8 cm from 0.",
+      "a": "1/3",
+      "no": {
+       "1/8": "takes-the-place-as-the-bottom",
+       "1/4": "counts-the-marks"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 15 cm long. The dot lies 3 cm from 0.",
+      "a": "1/5",
+      "no": {
+       "1/3": "takes-the-place-as-the-bottom",
+       "1/6": "counts-the-marks"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 18 cm long. The dot lies 6 cm from 0.",
+      "a": "1/3",
+      "no": {
+       "2/3": "counts-from-the-wrong-end",
+       "1/2": "compares-the-two-parts"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 8 cm long. The dot lies 6 cm from 0.",
+      "a": "3/4",
+      "no": {
+       "1/4": "counts-from-the-wrong-end",
+       "1/6": "takes-the-place-as-the-bottom"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 30 cm long. The dot lies 10 cm from 0.",
+      "a": "1/3",
+      "no": {
+       "2/3": "counts-from-the-wrong-end",
+       "1/2": "compares-the-two-parts"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 16 cm long. The dot lies 8 cm from 0.",
+      "a": "1/2",
+      "no": {
+       "1/8": "takes-the-place-as-the-bottom",
+       "2/3": "counts-the-marks"
+      }
+     },
+     {
+      "id": "dot",
+      "show": "The line from 0 to 1 is 20 cm long. The dot lies 12 cm from 0.",
+      "a": "3/5",
+      "no": {
+       "3/2": "compares-the-two-parts",
+       "1/12": "takes-the-place-as-the-bottom"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "where-is-one",
+   "can": "one",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "1/3",
+      "c": "5",
+      "one": "15",
+      "s": "5 cm, three times",
+      "v": "right here, because the top is 1",
+      "after": "4/3"
+     },
+     {
+      "f": "2/3",
+      "c": "8",
+      "one": "12",
+      "s": "4 cm for one third; three of them",
+      "v": "too far: your child may read 2/3 as one part",
+      "after": "4/3"
+     },
+     {
+      "f": "3/4",
+      "c": "12",
+      "one": "16",
+      "s": "4 cm for one fourth; four of them",
+      "v": "too far: your child may read 3/4 as one part",
+      "after": "5/4"
+     },
+     {
+      "f": "2/5",
+      "c": "6",
+      "one": "15",
+      "s": "3 cm for one fifth; five of them",
+      "v": "too far: your child may read 2/5 as one part",
+      "after": "6/5"
+     },
+     {
+      "f": "1/4",
+      "c": "4",
+      "one": "16",
+      "s": "4 cm, four times",
+      "v": "right here, because the top is 1",
+      "after": "5/4"
+     }
+    ]
+   },
+   "materials": "paper and pencil | ruler",
+   "setup": "draw a line about 20 cm long, write 0 at the left end | make a mark {c} cm after 0 and write {f} under it",
+   "ask": "say: this is a piece of a number line. Where is 1? | your child marks it and says how | then check with the ruler | answer: {one} cm from 0: {s} | then: what lies one step after 1? how do we write it? | answer: {after}",
+   "watch": [
+    {
+     "see": "finds one step first, then counts up to the whole",
+     "means": "may know what both numbers say",
+     "next": "ask: where is 1/2 on this line?"
+    },
+    {
+     "see": "puts 1 at the end of the paper",
+     "means": "may think that a line always ends at 1",
+     "next": "ask: how long is one step? how many steps make 1?"
+    },
+    {
+     "see": "takes {c} cm times the bottom number",
+     "means": "{v}",
+     "next": "ask: how many steps lie between 0 and the mark?"
+    },
+    {
+     "see": "does it by eye and comes close",
+     "means": "a good guess",
+     "next": "say: now prove it with the ruler"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "loading-bar",
+   "can": "bar",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "6",
+      "f": "1/2",
+      "s": "fold the strip once"
+     },
+     {
+      "c": "4",
+      "f": "1/3",
+      "s": "fold the strip in thirds"
+     },
+     {
+      "c": "9",
+      "f": "3/4",
+      "s": "fold the strip in half twice"
+     },
+     {
+      "c": "8",
+      "f": "2/3",
+      "s": "fold the strip in thirds"
+     },
+     {
+      "c": "3",
+      "f": "1/4",
+      "s": "fold the strip in half twice"
+     }
+    ]
+   },
+   "materials": "paper and pencil | ruler | a paper strip exactly 12 cm long",
+   "setup": "draw a bar 12 cm long and color it from the left end to {c} cm | write no numbers on it",
+   "ask": "say: this is a loading bar on a screen | ask: about what part has loaded? how did you guess? | then: how could you test it with the strip? | one way: {s} and hold it under the bar | answer: {f} | then your child colors one for you to guess",
+   "watch": [
+    {
+     "see": "tests by folding and lines it up at the left end",
+     "means": "may see the fraction as a place on the way",
+     "next": "ask: how much is still to load?"
+    },
+    {
+     "see": "names the part that is not loaded",
+     "means": "right number, other part",
+     "next": "ask: where does it start?"
+    },
+    {
+     "see": "gives a fraction close to it, such as 3/5 for 2/3",
+     "means": "a good eye",
+     "next": "test both with a strip"
+    },
+    {
+     "see": "says how many centimeters",
+     "means": "a length, not yet a part",
+     "next": "ask: out of how many?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "past 1 and marks against steps": "fractions-on-number-line",
+  "comparing by place": "fractions-on-number-line-comparison-3rd"
+ },
+ "sources": [
+  "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2013.00715/full",
+  "https://merga.net.au/wp-content/uploads/DOCS/common/Uploaded%20files/Annual%20Conference%20Proceedings/2005%20Annual%20Conference%20Proceedings/Mitchell%20RP612005.pdf"
+ ],
+ "lines": {
+  "way.dot": "Which fraction is the dot on?",
+  "way.dot.why": "find a step that fits exactly from 0 to the dot and from 0 to 1; count the steps to 1, that is the bottom number; count the steps to the dot, that is the top number | for example: 8 cm of 12 cm: steps of 4 cm, 2 of 3, so 2/3"
+ }
+}

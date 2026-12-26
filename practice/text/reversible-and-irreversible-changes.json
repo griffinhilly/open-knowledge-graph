@@ -1,0 +1,181 @@
+{
+ "title": "Changes that can and cannot be undone",
+ "intro": "Your child is learning to ask two questions about a change: can I get the old thing back, and is there a new stuff now?",
+ "errors": {
+  "dissolved-is-gone": {
+   "means": "Your child may think dissolving cannot be undone, since nothing can be seen any more.",
+   "next": "Let a drop of salt water dry on a dark plate."
+  },
+  "looks-new-is-new": {
+   "means": "Your child may think a new look means a new stuff. Ice and water, or lump and powder, look quite different.",
+   "next": "Ask, \"Could cooling, drying or picking bring the old one back?\""
+  },
+  "thinks-it-can-go-back": {
+   "means": "Your child may think that this can be undone, since cooling or drying does undo many changes.",
+   "next": "Ask, \"What exactly would you do to it? Would the old stuff be there again?\""
+  },
+  "hard-means-never": {
+   "means": "Your child may take much work for impossible, since it would take very long.",
+   "next": "Ask, \"Could it be done with enough time?\""
+  },
+  "undone-in-looks-only": {
+   "means": "Your child may take looking alike for being the same again. Glue and paint hide a lot.",
+   "next": "Ask, \"Is it really the old one, or does it only look like it?\""
+  },
+  "wrong-group": {
+   "means": "It may be a guess, or the groups may be new to your child.",
+   "next": "Read the reason together, then ask for one more thing that belongs in that group."
+  },
+  "way-back-does-not-work": {
+   "means": "Your child may not know yet that dissolved salt goes through a filter.",
+   "next": "Let a drop of what ran through the filter dry on a dark plate."
+  }
+ },
+ "tasks": {
+  "can-it-go-back": {
+   "title": "Can it go back?",
+   "about": "This checks whether your child can tell changes that can be undone from changes that make a new stuff."
+  },
+  "two-questions": {
+   "title": "Two questions",
+   "about": "This checks whether your child can keep two questions apart: undone, and new stuff."
+  },
+  "undo-it": {
+   "title": "Undo it",
+   "materials": "What you need for today: {mess}.",
+   "setup": "You make the mess ready. Your child may look and ask, not taste.",
+   "say": "Say, \"This happened. Can you undo it?\" Ask first, \"What will you do, and what will you get back?\" Your child tries it, or starts it and waits. One way: {way}. What comes back: {back}. Ask, \"Is it exactly as before? What is different?\" Ask, \"Can you name a change in the kitchen that this trick would not undo?\"",
+   "watch": [
+    {
+     "see": "Gets the stuff back but not the shape.",
+     "means": "That is what undoing usually means.",
+     "next": "Ask, \"Which was more important here, the stuff or the shape?\""
+    },
+    {
+     "see": "Says that it is impossible.",
+     "means": "Your child may mean that it is much work.",
+     "next": "Ask, \"What is the smallest bit you could get back?\""
+    },
+    {
+     "see": "Wants to heat the salt water.",
+     "means": "Your child knows that warmth helps.",
+     "next": "Say, \"We use time instead of a stove.\" Ask, \"Where in the room does it dry fastest?\""
+    }
+   ],
+   "safety": "Use no stove and no flame. Nobody tastes, and salt and salt water are kept from small children and pets. Dry rice and beans are a choking risk for a child under 3 or one who mouths things. A bean in the nose or ear swells when damp: do not poke or rinse, and get medical help at once. Freeze water only in an open plastic cup, half full, never in glass or in a closed bottle. Wipe up spills.",
+   "values": {
+    "the salt; the water has gone into the air": "the salt, while the water has gone into the air",
+    "both, all of it": "both of them, all of it"
+   }
+  },
+  "breakfast-report": {
+   "title": "Change report",
+   "materials": "Paper with two columns, and a pencil.",
+   "setup": "Today the place is {place}. Sit or walk where you can see it. Nothing is heated for this.",
+   "say": "Your child finds three changes that can be undone and two that cannot, and writes or draws them. For each, ask, \"How would you undo it?\" or \"What is the new stuff?\" Some answers: {some}. Then find one that is hard to place, such as a torn bag, and ask, \"What makes it hard?\"",
+   "watch": [
+    {
+     "see": "Puts a torn or broken thing under for good.",
+     "means": "Your child is right in one way: the thing is lost.",
+     "next": "Ask, \"Is the stuff a new one?\" Then put it between the columns."
+    },
+    {
+     "see": "Gives a way back for each.",
+     "means": "Your child has the main idea.",
+     "next": "Ask, \"Which of these ways costs the most work?\""
+    }
+   ],
+   "safety": "Look only. Nobody goes near a hot stove, pan or toaster, since hot things are a grown-up's job. Outdoors, stay together and away from traffic, and touch no rusty or rotting things.",
+   "values": {
+    "can go back: butter goes soft, sugar in tea; for good: toast, a fried egg": "changes that can go back are butter going soft and sugar in tea, and changes for good are toast and a fried egg",
+    "can go back: a puddle dries or freezes, a gate opens; for good: a rusty chain, rotting leaves": "changes that can go back are a puddle that dries or freezes and a gate that opens, and changes for good are a rusty chain and rotting leaves",
+    "can go back: a wet towel, a fogged mirror, a squeezed sponge; for good: rust on a screw, a match that was burned": "changes that can go back are a wet towel, a fogged mirror and a squeezed sponge, and changes for good are rust on a screw and a match that was burned"
+   }
+  },
+  "answer-the-claim": {
+   "title": "Answer the claim",
+   "materials": "Paper and pencil.",
+   "setup": "Say, \"A friend says: {c}.\"",
+   "say": "Ask, \"Is that always so?\" Your child looks for one example that breaks the rule. A good one: {a}. Ask further: {more}. Your child writes the rule again so that it is true, for example with the word often.",
+   "watch": [
+    {
+     "see": "Finds an example that breaks the rule.",
+     "means": "Your child knows that one is enough.",
+     "next": "Ask, \"And one that fits the rule?\""
+    },
+    {
+     "see": "Says yes, always.",
+     "means": "The rule sounds sensible.",
+     "next": "Offer the example as a question: \"And what about this one?\""
+    }
+   ],
+   "safety": "Use talk only. Nothing is heated or tasted.",
+   "values": {
+    "which things does heat change for good? (egg, dough, meat)": "Which things does heat change for good? (Egg, dough, meat.)",
+    "what would be impossible, even in a year?": "What would be impossible, even in a year?",
+    "what weighs more, the water before or the water with the salt? (with the salt)": "What weighs more, the water before or the water with the salt? (With the salt.)"
+   }
+  }
+ },
+ "lines": {
+  "back": "Could you get the old stuff back at home, with time and care? Tap one. Then tap the check mark.",
+  "back.yes": "The stuff itself did not change, only its shape, its state or its place. So it can be brought back.",
+  "back.no": "A new stuff has formed. Cooling, drying or picking apart does not bring the old one back.",
+  "back.r1": "Let it stand in the room, and it is water again.",
+  "back.r2": "Nothing burned. When it cools it is hard wax again.",
+  "back.r3": "Let the water dry up, and the salt is there again.",
+  "back.r4": "When it cools it is hard chocolate again. The shape and shine may differ.",
+  "back.r5": "When the water has dried up, the sock is as before.",
+  "back.r6": "Picking them apart takes time, and it works.",
+  "back.r7": "Unfold it. It is the same sheet, with creases.",
+  "back.r8": "In the refrigerator it gets firm again.",
+  "back.r9": "When the water dries up, the sugar stays behind.",
+  "back.r10": "The dough is the same. You can roll another snake.",
+  "back.r11": "Let the sand settle, or pour it through a filter.",
+  "back.r12": "When it is warmer it is water again.",
+  "back.r13": "Let go, and it springs back.",
+  "back.r14": "A magnet or patient fingers get them out.",
+  "back.r15": "The drops dry up into the air again.",
+  "back.r16": "In a warmer room it runs again.",
+  "back.r17": "The water could freeze again. Only the shape is lost.",
+  "back.r18": "The brown crust is a new stuff. Cooling it does not make it bread again.",
+  "back.r19": "The wood became ash, smoke and gases.",
+  "back.r20": "Eggs and flour have changed for good and cannot be taken out again.",
+  "back.r21": "Cooling a fried egg does not make it runny again.",
+  "back.r22": "Rust is a new stuff made of iron, oxygen and water.",
+  "back.r23": "Tiny living things have turned it into other stuffs.",
+  "back.r24": "The burned stick has become black char, smoke and gases.",
+  "back.r25": "Germs have made acid out of the milk sugar.",
+  "back.r26": "The starch inside has been cooked and set. It does not go back into a hard kernel.",
+  "back.r27": "Living things in the soil have changed them into humus, the dark part of soil.",
+  "back.r28": "The brown outside is a new stuff.",
+  "back.r29": "The heat has changed the clay itself. Water does not make it soft again.",
+  "back.r30": "The cement and water have made new hard crystals.",
+  "back.r31": "The paper has become char, smoke and gases.",
+  "back.r32": "The peel has been changed into other stuffs.",
+  "back.r33": "The heat has made new stuffs with a new color and smell.",
+  "back.r34": "It has become water vapor and other gases.",
+  "undo.torn": "Which sentence fits? Tap one. Then tap the check mark.",
+  "undo.torn.why": "No new stuff was made. Even so nobody gets the old sheet back. So ask both questions.",
+  "undo.cup": "Is the change undone? Tap one. Then tap the check mark.",
+  "undo.cup.why": "Looking alike is not the same as being as before.",
+  "undo.salt": "How can Ben find out? Tap one. Then tap the check mark.",
+  "undo.salt.why": "The water leaves as a gas, and the salt stays. A filter would let the salt water through.",
+  "undo.mix": "Can the mixing be undone? Tap one. Then tap the check mark.",
+  "undo.mix.why": "Each grain is what it was. Slow is not the same as impossible.",
+  "undo.wax": "Which part can be used to make a candle again? Tap one. Then tap the check mark.",
+  "undo.wax.why": "The wax that ran only melted. The wax that burned has become gases.",
+  "undo.egg": "What is as before when it is cold? Tap one. Then tap the check mark.",
+  "undo.egg.why": "The butter melted and sets again. The egg has changed for good.",
+  "undo.ice": "What do you have? Tap one. Then tap the check mark.",
+  "undo.ice.why": "The stuff comes back. The shape comes back only in the same mold.",
+  "undo.rust": "Will that work? Tap one. Then tap the check mark.",
+  "undo.rust.why": "Freezing undoes melting, but the iron did not melt. It became rust.",
+  "undo.dough": "Can you get the dry flour back? Tap one. Then tap the check mark.",
+  "undo.dough.why": "The flour has taken up the water, and the yeast has eaten a part of it.",
+  "undo.sort": "Which one proves her wrong? Tap one. Then tap the check mark.",
+  "undo.sort.why": "It takes warmth to melt it, and it gets hard again. So heat alone does not decide.",
+  "undo.cold": "What does this tell you? Tap one. Then tap the check mark.",
+  "undo.cold.why": "Some changes for good are slow and quiet."
+ }
+}

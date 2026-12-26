@@ -1,0 +1,198 @@
+{
+ "title": "The treble clef",
+ "intro": "Your child is learning that the clef at the front of the five lines tells which line is which note. The treble clef curls around the line of G, and from there one can count to all the others.",
+ "errors": {
+  "mixes-up-a-place": {
+   "means": "The notes stand close together. Your child may be reading a neighbor, or mixing up a line and a space.",
+   "next": "Find line 2, which is G, and count from there."
+  },
+  "counts-the-start-too": {
+   "means": "Your child may be counting the starting note as the first step. The start does not count.",
+   "next": "Put a finger on the start, then take the first step."
+  },
+  "goes-the-other-way": {
+   "means": "The letters are more used to going forward, so your child may go up in place of down, or down in place of up.",
+   "next": "Say the letters while a finger climbs the staff."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be settling on the first one that seems to fit.",
+   "next": "Read all three, then try each one before choosing."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new, or a guess.",
+   "next": "Read the clue again and say in your own words what it tells."
+  }
+ },
+ "tasks": {
+  "what-is-its-name": {
+   "title": "What is its name?",
+   "about": "This checks whether your child can name the lines and spaces with a treble clef."
+  },
+  "up-and-down-the-letters": {
+   "title": "Up and down the letters",
+   "about": "This checks whether your child can count up or down from a note that is known."
+  },
+  "which-word-is-it": {
+   "title": "Which word is it?",
+   "about": "This checks whether your child can read a row of notes as letters."
+  },
+  "a-staff-of-my-own": {
+   "title": "A staff of my own",
+   "materials": "A large sheet, a ruler and a pencil. For big lines: a big sheet or tape on the floor, and a large jar lid as the note.",
+   "setup": "Your child draws five lines, as far apart as a finger is wide, or you draw them.",
+   "say": "\"Number the lines from the bottom. Put the clef at the front: a curl around line 2, then up over the top and down through it. It need not look like print. The curl says, here lives G. Draw {a} {where}, then {b} {w2}.\" A note on a line has the line through its middle. A note in a space touches the lines above and below. A stem goes up on the right side of a low note and down on the left side of a high one. On line 3 it mostly goes down, but up is not wrong. Say the letters while you climb.",
+   "watch": [
+    {
+     "see": "Counts from the bottom and starts at G.",
+     "means": "Your child has the anchor.",
+     "next": "Ask, \"Where would the next G be?\""
+    },
+    {
+     "see": "Counts from the top.",
+     "means": "A page is read from the top.",
+     "next": "Say, \"Low notes live low. Start at the ground floor.\""
+    },
+    {
+     "see": "Draws a clef that looks odd.",
+     "means": "Everybody’s does.",
+     "next": "Ask only, \"Which line does it curl around?\""
+    },
+    {
+     "see": "Finds finger-wide lines too narrow.",
+     "means": "They may be too narrow for feet, mouths or big crayons.",
+     "next": "Use a big sheet on the floor, or tape for the lines, and a large jar lid for the note."
+    }
+   ],
+   "safety": "Choose a lid that is too big to fit into a mouth, never a coin or a bottle cap: they are a choking risk. Use tape on the floor, not string."
+  },
+  "a-word-in-notes": {
+   "title": "A word in notes",
+   "materials": "A staff on paper with a treble clef, and a pencil. Or a big staff on the floor, and large jar lids as notes.",
+   "setup": "The first word is {word}.",
+   "say": "\"Write it in notes, one after the other.\" You read it aloud: \"I count from G ...\" Then write one for your child. Ask, \"Which letters can never be in such a word? Why?\" Some letters have two places on the staff, so find both E and both F. Play or sing it if you can. Every word is a small tune. Nobody is timed.",
+   "watch": [
+    {
+     "see": "Counts from G each time.",
+     "means": "That is a sure way.",
+     "next": "Ask, \"Which ones do you know by now without counting?\""
+    },
+    {
+     "see": "Uses a saying for the lines.",
+     "means": "That helps many.",
+     "next": "Make up a new one together with words your child likes."
+    },
+    {
+     "see": "Wants a letter such as S.",
+     "means": "Music has only A to G.",
+     "next": "Say, \"After G it begins again with A.\""
+    },
+    {
+     "see": "Mirrors or swaps two notes.",
+     "means": "This is common, and by itself it is no sign of anything.",
+     "next": "Number the notes, and point as you read."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "name": "Look at the staff with a treble clef. Count lines and spaces from the bottom. Which note is it? Tap one. Then tap the check mark.",
+  "name.why": "Line 2 is G, because the clef curls around it. Count from there, line, space, line, one letter for each step.",
+  "name.p1": "This one is middle C. The note between it and line 1 is D.",
+  "step.f5d": "Where do you arrive? One step is the next line or space, so the next letter. Tap one. Then tap the check mark.",
+  "step.f5d.why": "Count F, E, D, C, B, A. The start is not a step, and G and A are neighbors.",
+  "step.g3d": "Where do you arrive? One step is the next line or space, so the next letter. Tap one. Then tap the check mark.",
+  "step.g3d.why": "Count G, F, E, D. The start is not a step, and G and A are neighbors.",
+  "step.a3d": "Where do you arrive? One step is the next line or space, so the next letter. Tap one. Then tap the check mark.",
+  "step.a3d.why": "Count A, G, F, E. The start is not a step, and G and A are neighbors.",
+  "step.e2d": "Where do you arrive? One step is the next line or space, so the next letter. Tap one. Then tap the check mark.",
+  "step.e2d.why": "Count E, D, C. The start is not a step, and G and A are neighbors.",
+  "step.g2d": "Where do you arrive? One step is the next line or space, so the next letter. Tap one. Then tap the check mark.",
+  "step.g2d.why": "Count G, F, E. The start is not a step, and G and A are neighbors.",
+  "step.c2d": "Where do you arrive? One step is the next line or space, so the next letter. Tap one. Then tap the check mark.",
+  "step.c2d.why": "Count C, B, A. The start is not a step, and G and A are neighbors.",
+  "step.f3u": "Where do you arrive? One step is the next line or space, so the next letter. Tap one. Then tap the check mark.",
+  "step.f3u.why": "Count F, G, A, B. The start is not a step, and G and A are neighbors.",
+  "step.b3d": "Where do you arrive? One step is the next line or space, so the next letter. Tap one. Then tap the check mark.",
+  "step.b3d.why": "Count B, A, G, F. The start is not a step, and G and A are neighbors.",
+  "step.d3d": "Where do you arrive? One step is the next line or space, so the next letter. Tap one. Then tap the check mark.",
+  "step.d3d.why": "Count D, C, B, A. The start is not a step, and G and A are neighbors.",
+  "step.e3d": "Where do you arrive? One step is the next line or space, so the next letter. Tap one. Then tap the check mark.",
+  "step.e3d.why": "Count E, D, C, B. The start is not a step, and G and A are neighbors.",
+  "step.d5u": "Where do you arrive? One step is the next line or space, so the next letter. Tap one. Then tap the check mark.",
+  "step.d5u.why": "Count D, E, F, G, A, B. The start is not a step, and G and A are neighbors.",
+  "step.d3u": "Where do you arrive? One step is the next line or space, so the next letter. Tap one. Then tap the check mark.",
+  "step.d3u.why": "Count D, E, F, G. The start is not a step, and G and A are neighbors.",
+  "step.c2u": "Where do you arrive? One step is the next line or space, so the next letter. Tap one. Then tap the check mark.",
+  "step.c2u.why": "Count C, D, E. The start is not a step, and G and A are neighbors.",
+  "step.c3u": "Where do you arrive? One step is the next line or space, so the next letter. Tap one. Then tap the check mark.",
+  "step.c3u.why": "Count C, D, E, F. The start is not a step, and G and A are neighbors.",
+  "step.g5d": "Where do you arrive? One step is the next line or space, so the next letter. Tap one. Then tap the check mark.",
+  "step.g5d.why": "Count G, F, E, D, C, B. The start is not a step, and G and A are neighbors.",
+  "step.a5u": "Where do you arrive? One step is the next line or space, so the next letter. Tap one. Then tap the check mark.",
+  "step.a5u.why": "Count A, B, C, D, E, F. The start is not a step, and G and A are neighbors.",
+  "step.b3u": "Where do you arrive? One step is the next line or space, so the next letter. Tap one. Then tap the check mark.",
+  "step.b3u.why": "Count B, C, D, E. The start is not a step, and G and A are neighbors.",
+  "step.f3d": "Where do you arrive? One step is the next line or space, so the next letter. Tap one. Then tap the check mark.",
+  "step.f3d.why": "Count F, E, D, C. The start is not a step, and G and A are neighbors.",
+  "step.f5u": "Where do you arrive? One step is the next line or space, so the next letter. Tap one. Then tap the check mark.",
+  "step.f5u.why": "Count F, G, A, B, C, D. The start is not a step, and G and A are neighbors.",
+  "step.g2u": "Where do you arrive? One step is the next line or space, so the next letter. Tap one. Then tap the check mark.",
+  "step.g2u.why": "Count G, A, B. The start is not a step, and G and A are neighbors.",
+  "step.g5u": "Where do you arrive? One step is the next line or space, so the next letter. Tap one. Then tap the check mark.",
+  "step.g5u.why": "Count G, A, B, C, D, E. The start is not a step, and G and A are neighbors.",
+  "step.b5u": "Where do you arrive? One step is the next line or space, so the next letter. Tap one. Then tap the check mark.",
+  "step.b5u.why": "Count B, C, D, E, F, G. The start is not a step, and G and A are neighbors.",
+  "step.b5d": "Where do you arrive? One step is the next line or space, so the next letter. Tap one. Then tap the check mark.",
+  "step.b5d.why": "Count B, A, G, F, E, D. The start is not a step, and G and A are neighbors.",
+  "step.f2d": "Where do you arrive? One step is the next line or space, so the next letter. Tap one. Then tap the check mark.",
+  "step.f2d.why": "Count F, E, D. The start is not a step, and G and A are neighbors.",
+  "step.a5d": "Where do you arrive? One step is the next line or space, so the next letter. Tap one. Then tap the check mark.",
+  "step.a5d.why": "Count A, G, F, E, D, C. The start is not a step, and G and A are neighbors.",
+  "step.a3u": "Where do you arrive? One step is the next line or space, so the next letter. Tap one. Then tap the check mark.",
+  "step.a3u.why": "Count A, B, C, D. The start is not a step, and G and A are neighbors.",
+  "step.c5u": "Where do you arrive? One step is the next line or space, so the next letter. Tap one. Then tap the check mark.",
+  "step.c5u.why": "Count C, D, E, F, G, A. The start is not a step, and G and A are neighbors.",
+  "step.c3d": "Where do you arrive? One step is the next line or space, so the next letter. Tap one. Then tap the check mark.",
+  "step.c3d.why": "Count C, B, A, G. The start is not a step, and G and A are neighbors.",
+  "step.d5d": "Where do you arrive? One step is the next line or space, so the next letter. Tap one. Then tap the check mark.",
+  "step.d5d.why": "Count D, C, B, A, G, F. The start is not a step, and G and A are neighbors.",
+  "step.a2d": "Where do you arrive? One step is the next line or space, so the next letter. Tap one. Then tap the check mark.",
+  "step.a2d.why": "Count A, G, F. The start is not a step, and G and A are neighbors.",
+  "step.c5d": "Where do you arrive? One step is the next line or space, so the next letter. Tap one. Then tap the check mark.",
+  "step.c5d.why": "Count C, B, A, G, F, E. The start is not a step, and G and A are neighbors.",
+  "step.a2u": "Where do you arrive? One step is the next line or space, so the next letter. Tap one. Then tap the check mark.",
+  "step.a2u.why": "Count A, B, C. The start is not a step, and G and A are neighbors.",
+  "word.wbag": "Count lines and spaces from the bottom. Which word do these notes spell? Tap one. Then tap the check mark.",
+  "word.wbag.why": "Line 3 is B, space 2 is A, line 2 is G.",
+  "word.wbed": "Count lines and spaces from the bottom. Which word do these notes spell? Tap one. Then tap the check mark.",
+  "word.wbed.why": "Line 3 is B, space 4 is E, line 4 is D.",
+  "word.wface": "Count lines and spaces from the bottom. Which word do these notes spell? Tap one. Then tap the check mark.",
+  "word.wface.why": "Space 1 is F, space 2 is A, space 3 is C, space 4 is E.",
+  "word.wcage": "Count lines and spaces from the bottom. Which word do these notes spell? Tap one. Then tap the check mark.",
+  "word.wcage.why": "Space 3 is C, space 2 is A, line 2 is G, line 1 is E.",
+  "word.wbead": "Count lines and spaces from the bottom. Which word do these notes spell? Tap one. Then tap the check mark.",
+  "word.wbead.why": "Line 3 is B, line 1 is E, space 2 is A, line 4 is D.",
+  "word.wdeaf": "Count lines and spaces from the bottom. Which word do these notes spell? Tap one. Then tap the check mark.",
+  "word.wdeaf.why": "Line 4 is D, space 4 is E, space 2 is A, space 1 is F.",
+  "word.wedge": "Count lines and spaces from the bottom. Which word do these notes spell? Tap one. Then tap the check mark.",
+  "word.wedge.why": "Space 4 is E, line 4 is D, line 2 is G, line 1 is E.",
+  "word.wace": "Count lines and spaces from the bottom. Which word do these notes spell? Tap one. Then tap the check mark.",
+  "word.wace.why": "Space 2 is A, space 3 is C, space 4 is E.",
+  "word.wage": "Count lines and spaces from the bottom. Which word do these notes spell? Tap one. Then tap the check mark.",
+  "word.wage.why": "Space 2 is A, line 2 is G, line 1 is E.",
+  "word.wcab": "Count lines and spaces from the bottom. Which word do these notes spell? Tap one. Then tap the check mark.",
+  "word.wcab.why": "Space 3 is C, space 2 is A, line 3 is B.",
+  "word.wfed": "Count lines and spaces from the bottom. Which word do these notes spell? Tap one. Then tap the check mark.",
+  "word.wfed.why": "Space 1 is F, line 1 is E, line 4 is D.",
+  "word.wfade": "Count lines and spaces from the bottom. Which word do these notes spell? Tap one. Then tap the check mark.",
+  "word.wfade.why": "Line 5 is F, space 2 is A, line 4 is D, space 4 is E.",
+  "word.wbeef": "Count lines and spaces from the bottom. Which word do these notes spell? Tap one. Then tap the check mark.",
+  "word.wbeef.why": "Line 3 is B, line 1 is E, space 4 is E, line 5 is F.",
+  "word.wdab": "Count lines and spaces from the bottom. Which word do these notes spell? Tap one. Then tap the check mark.",
+  "word.wdab.why": "Line 4 is D, space 2 is A, line 3 is B.",
+  "word.wegg": "Count lines and spaces from the bottom. Which word do these notes spell? Tap one. Then tap the check mark.",
+  "word.wegg.why": "Line 1 is E, line 2 is G, line 2 is G.",
+  "word.wcafe": "Count lines and spaces from the bottom. Which word do these notes spell? Tap one. Then tap the check mark.",
+  "word.wcafe.why": "Space 3 is C, space 2 is A, space 1 is F, line 1 is E."
+ }
+}

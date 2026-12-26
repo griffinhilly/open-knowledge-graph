@@ -21,78 +21,90 @@ status: validated
 # Descriptive Writing - Early
 
 ## Core Idea
-Descriptive writing uses vivid language to paint a picture in the reader's mind. Young writers learn to add adjectives (descriptive words) and sensory details to make their writing more interesting. Instead of "I see a flower," a descriptive writer might write "I see a bright red flower with soft petals." Early descriptive writing focuses on using adjectives, sensory words (words describing how things look, sound, feel, taste, smell), and concrete details. This skill is foundational for all later writing.
+A description lets a reader see, hear or feel something that is not there. You do that with exact words and well-chosen details: not a flower, but a poppy with one torn petal. Details can come from what you see, hear, touch, smell or taste. You do not need many describing words. You need the ones that do some work.
 
 ## How It's Best Learned
-Provide sensory experiences: have children touch objects, smell, taste (safely), and listen, then describe what they experience. Use mentor sentences from picture books showing vivid description. Model adding adjectives and sensory details to simple sentences. Have children describe familiar objects (their pet, their favorite food, a toy) in detail. Create descriptive word walls with adjectives and sensory words. Celebrate detailed, vivid writing through sharing and positive feedback.
+Put a thing in front of you that you may handle, such as a shoe, a key ring or a shell. Look, touch and tap it, and say what you notice. Use the senses that you like to use. Do not taste it. Cross out what would be true of every shoe.
+
+Describe it to somebody who cannot see it, and let them draw or guess. Where the drawing went wrong, one exact word was missing. Find it. Write three sentences with the details that did the most work. Then do it with a place from memory or a made-up one.
+
+If you are stuck, ask: what is different about this one?
+
+Saying it to somebody who writes, typing, speaking into a recorder, signing or drawing all count. Spelling and handwriting are looked at another day.
 
 ## Common Misconceptions
-- Thinking that descriptive writing is only for poetry or fancy writing — description is essential to all writing that aims to engage readers.
-- Assuming young children will naturally use description without instruction — explicit teaching and modeling are necessary.
+- More adjectives make it better. Nice, big, good and old show nothing. One worn-down heel does.
+- Very makes it stronger. Tiny says more than very, very small.
+- Only stories need description. A note about a lost bag needs it, too.
+- I have to use all five senses. One or two are often enough, and people who do not see or hear describe just as well.
+- Every detail belongs in it. A steaming cup spoils a room that should look empty for years.
 
 ## Questions
 
 ```yaml
-- question: "Which sentence uses more descriptive language to help the reader picture the scene?"
+- question: "After which sentence could you draw the best picture?"
   type: multiple-choice
   options:
-    - "'I played in the park.'"
-    - "'I played tag in the sunny park, laughing with my friends.'"
-    - "'I went to a place and did something.'"
-    - "'The park is a place where people go.'"
+    - "I was at a really nice place, and it was very, very good there."
+    - "The slide ended in a deep puddle at the bottom."
+    - "The park is a place where a lot of people like to go."
+    - "I went somewhere and did something with some people I know."
   answer: 1
-  explanation: "The second option includes descriptive details: 'sunny' (what the park was like), 'tag' (what activity), 'laughing' (emotion/action detail), and 'my friends' (who). These details help the reader picture the scene vividly. The other options are vague or boring."
+  explanation: "Slide and puddle are things that you can see. Nice, good and something leave the page empty. Long is not the same as clear."
 
-- question: "A young writer writes 'I saw a cat.' To make this more descriptive, the student could:"
+- question: "You wrote: I saw a cat. Your friend wants to find that very cat. What should you add?"
   type: multiple-choice
   options:
-    - "Write more sentences instead of adding details"
-    - "Add adjectives describing the cat: 'I saw a fluffy, orange cat.'"
-    - "Change the topic entirely"
-    - "Use different punctuation"
+    - "A second sentence that says that you really saw it"
+    - "That it has a left ear with a tear in it"
+    - "That it was a cat with fur and four legs"
+    - "An exclamation point at the end"
   answer: 1
-  explanation: "Adjectives (fluffy, orange) are descriptive words that help the reader picture the cat. Adding sensory and descriptive details is the primary way to expand a simple sentence. More sentences, different topics, and different punctuation don't increase description."
+  explanation: "A torn left ear tells this cat from all others. Fur and four legs fit every cat."
 
-- question: "Sensory details in descriptive writing appeal to the reader's senses — sight, sound, touch, taste, and smell. Which sentence uses sensory details?"
+- question: "Which sentence tells how the apple felt in the hand?"
   type: multiple-choice
   options:
-    - "'The apple was a fruit.'"
-    - "'The apple was red and round.'"
-    - "'The sweet, crispy apple was cold and smooth under my fingers.'"
-    - "'I ate an apple.'"
-  answer: 2
-  explanation: "The third option appeals to multiple senses: sight (sweet — taste), touch (crispy — texture, cold — temperature, smooth — texture), and kinesthetic (under my fingers). Sensory language makes writing vivid. The other options are more factual and less descriptive."
+    - "The apple was red with yellow stripes."
+    - "The apple was cold and slippery to hold."
+    - "The apple cracked loudly when I bit into it."
+    - "The apple tasted sour, and a little like flowers."
+  answer: 1
+  explanation: "Cold and slippery are felt with the skin. Red is seen, cracked is heard and sour is tasted."
 
-- question: "Descriptive writing is important only for stories and creative writing, not for informational or practical writing."
+- question: "Only stories need good description."
   type: true-false
   answer: false
-  explanation: "Description enhances all writing. Even informational writing benefits from vivid, precise language. A scientific description of a creature, a directions-giving note, or a persuasive letter all use description to clarify and engage. Description is not optional; it's essential."
+  explanation: "A note about a lost bag needs it, and so does telling somebody the way. Which door? The blue one with the round window."
 
-- question: "Explain why having children write descriptions of familiar objects (like their pet or favorite food) is an effective way to develop descriptive writing skills."
+- question: "You want a friend to find your umbrella among ten others. What should you tell, and what can you leave out?"
   type: short-answer
-  answer: "Familiar objects are easy to observe and describe because children have sensory experience with them. A child knows what her pet looks like, feels like, sounds like. This reduces the cognitive load of finding things to describe and allows her to focus on the language use. Success with familiar objects builds confidence and skill that transfers to describing unfamiliar things."
-  explanation: "Scaffolding success is key. When a child has rich sensory and emotional experience with a topic, description flows more easily. Building skill with familiar topics is developmentally wise before moving to unfamiliar or abstract topics."
+  answer: "Tell what only yours has, such as a duck’s head on the handle. Leave out what all umbrellas have, such as that it opens."
+  explanation: "A good detail tells this one from the others. Any answer that says so is right."
 ```
 
 ## Explainer
 
-When you read a story and you can practically see the setting, feel the character's emotions, and hear the sounds around them, you're experiencing the power of **descriptive writing**. Descriptive writing uses precise, vivid language to help readers see, hear, feel, taste, and smell what the writer is describing. It's the opposite of bare, vague writing.
+A description puts a picture into the head of somebody who is not there.
 
-Compare: "I saw a dog" (vague) vs. "I saw a scruffy golden retriever bounding across the grass, his tail wagging wildly" (vivid). Both communicate that someone saw a dog, but the second helps you picture the scene. The first could be any dog; the second is a specific dog, and you can visualize it.
+Compare these two. I saw a dog. A dog with one ear up raced across the grass. In the second you can see which dog.
 
-Descriptive writing relies on several tools:
+You have some tools.
 
-**Adjectives** are descriptive words that modify nouns: "The soft, gray kitten purred" (soft, gray modify kitten).
+The first tool is exact names. Say poppy, not flower. Say ladder, not thing.
 
-**Sensory details** appeal to the five senses:
-- Sight: "The sunrise was pink and orange"
-- Sound: "The dog's bark was loud and sharp"
-- Touch: "The blanket was rough and scratchy"
-- Taste: "The lemon was sour and tangy"
-- Smell: "The flowers smelled sweet and fresh"
+The second tool is exact doing words. Say crept, sprinted or limped, not just went.
 
-**Specific nouns and verbs** are more vivid than general ones: "The golden retriever bounded" is more specific than "The dog ran." "Sprinted" is more specific than "went fast."
+The third tool is details from your senses. The squeak of a wet shoe is for hearing. A scratchy collar is for the skin. Or take the smell of burnt toast. Use the senses you like.
 
-For young writers, descriptive writing begins with oral description. A child touches sandpaper, a smooth stone, soft cotton, and describes the feel. She smells a lemon, a rose, and describes the smell. She tastes foods and describes the taste. These sensory experiences build vocabulary and understanding for describing in writing. Then, a teacher models adding adjectives to simple sentences: "The cat is soft" becomes "The soft, fluffy, orange cat is sleeping." The child practices with supported writing: describing a object with the teacher's guidance. Gradually, description becomes more automatic.
+The fourth tool is to compare: a lemon as yellow as a raincoat.
 
-Why teach descriptive writing to young children? Because description makes writing engaging and readers care about what they read. A list of facts is forgettable; a vivid description of the same facts stays with a reader. Description also helps readers understand — a clear, vivid description of a process or object is easier to understand than vague language. Descriptive writing is not a luxury skill; it's essential to writing that communicates clearly and engages readers.
+Then choose. What should my reader see? Keep the details that help, and leave out the others.
+
+Say a room should look as if nobody had been there for years. Dust on the chairs helps. A steaming cup of tea spoils it.
+
+Be careful with very, nice, good and big. Ask what somebody could draw after the sentence.
+
+Here is a test. Read it to a friend who draws what they hear. The gaps in the drawing show what is missing.
+
+You need description for stories. You also need it for a note about a lost bag, or for telling the way.

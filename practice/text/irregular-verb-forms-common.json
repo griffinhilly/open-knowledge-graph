@@ -1,0 +1,192 @@
+{
+ "title": "Common verbs with odd past forms",
+ "intro": "Your child is learning the past forms of verbs we use very often, and when to use the form that needs a helper, such as \"has gone\".",
+ "errors": {
+  "overlooks-the-helper": {
+   "means": "The helper may stand far from the gap. In some speech \"have went\" is usual.",
+   "next": "Look for has, have, had, was, were or been."
+  },
+  "every-had-is-a-helper": {
+   "means": "\"Had\" can also mean owned or was given, as in \"I had a cold\".",
+   "next": "Ask, \"Had what?\" If a thing follows, \"had\" works for itself."
+  },
+  "adds-ed": {
+   "means": "Your child is using the main rule, which is a good guess.",
+   "next": "Say it back in a sentence, such as \"Yes, we went there.\""
+  },
+  "other-form": {
+   "means": "Your child may know the forms and not yet when to use which.",
+   "next": "Say three lines: \"Today I go, yesterday I went, I have gone.\""
+  },
+  "sounds-like-sang": {
+   "means": "Your child is following \"sing, sang\", a sound guess.",
+   "next": "Say it back with \"brought\"."
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups are not clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "alone-or-with-a-helper": {
+   "title": "Alone or with a helper?",
+   "about": "This checks whether your child can tell when the form with a helper is needed."
+  },
+  "which-form-does-school-use": {
+   "title": "The school form",
+   "about": "This checks whether your child can choose the form that school English uses."
+  },
+  "the-day-everything-went-wrong": {
+   "title": "A story in the past",
+   "materials": "Four slips of paper with a verb on each.",
+   "setup": "Write these verbs on the slips, one each: {v}. Then say the beginning: \"{s}...\"",
+   "say": "Say, \"We take turns. Draw a slip and go on with the story. Your verb must come in, and it all happened in the past.\" At the end your child tells the story once more alone. Then ask this: {q} Your child answers with have or has, starting \"I have...\" Ask, \"Which form did you need now?\"",
+   "values": {
+    "have you ever broken something and laughed?": "Have you ever broken something and laughed?",
+    "have you ever forgotten your shoes?": "Have you ever forgotten your shoes?",
+    "what is the best thing that anybody has ever given you?": "What is the best thing that anybody has ever given you?"
+   },
+   "watch": [
+    {
+     "see": "Says \"goed\" or \"falled\".",
+     "means": "Your child is following the main rule.",
+     "next": "Go on, and say it back in your own next line, as in \"Yes, she fell.\""
+    },
+    {
+     "see": "Says \"I seen it\".",
+     "means": "This may be the way your family or place speaks, and it is no mistake there.",
+     "next": "Say, \"In school writing it is: I saw it, or I have seen it.\""
+    },
+    {
+     "see": "Tells it all in the present.",
+     "means": "Some tellers do that on purpose.",
+     "next": "Say, \"And now tell it as over. Start with yesterday.\""
+    },
+    {
+     "see": "Changes the form after \"have\".",
+     "means": "Your child may have both forms.",
+     "next": "Ask three more questions that start \"Have you ever...\""
+    }
+   ]
+  },
+  "teach-the-robot": {
+   "title": "Teach the robot",
+   "materials": "You need nothing.",
+   "setup": "Say this in the voice of a robot that is learning English: \"{r}\"",
+   "say": "Ask, \"Which rule did the robot use?\" It thought of these: {o}. School English says: {w}. Then ask, \"How can the robot know?\" The honest answer is that you cannot work it out. People heard it many times and kept it. The verbs we use most often are the ones that kept old forms. Then your child is the robot, and you are the teacher.",
+   "values": {
+    "have eaten, or: I ate": "I have eaten, or: I ate"
+   },
+   "watch": [
+    {
+     "see": "Says that the robot is stupid.",
+     "means": "Your child may think of it as a slip and not as a rule.",
+     "next": "Ask, \"What would be right if English had only one rule?\""
+    },
+    {
+     "see": "Finds the verb the robot thought of.",
+     "means": "Your child may see how such forms are made.",
+     "next": "Ask for a robot sentence with \"swim\"."
+    },
+    {
+     "see": "Says that people at home talk like the robot.",
+     "means": "Forms differ from place to place, and both ways follow rules.",
+     "next": "Say, \"At home and in a school text you may use different ones.\""
+    },
+    {
+     "see": "Asks who made it so.",
+     "means": "Nobody did. It grew over hundreds of years.",
+     "next": "Say that people say these words so often that the old form stayed."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "helper": "Which kind of form goes into the gap? Tap one. Then tap the check mark.",
+  "helper.a": "No helper goes with this verb here, so it is the form that stands alone.",
+  "helper.b": "A helper goes with it, such as has, have, had, is, are, was or been.",
+  "helper.had": "\"Had\" is no helper here, since it says that somebody had a thing. The second verb stands alone.",
+  "form.go": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.go.why": "It is go, went, gone. Here \"went\" stands alone.",
+  "form.see": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.see.why": "It is see, saw, seen. \"Have\" goes with \"seen\".",
+  "form.eat": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.eat.why": "It is eat, ate, eaten. \"Has\" goes with \"eaten\".",
+  "form.take": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.take.why": "It is take, took, taken. Here \"took\" stands alone.",
+  "form.come": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.come.why": "It is come, came, come. Here \"came\" stands alone.",
+  "form.do": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.do.why": "It is do, did, done. Here \"did\" stands alone.",
+  "form.give": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.give.why": "It is give, gave, given. Here \"gave\" stands alone.",
+  "form.make": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.make.why": "It is make, made, made.",
+  "form.say": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.say.why": "It is say, said, said.",
+  "form.think": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.think.why": "It is think, thought, thought.",
+  "form.bring": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.bring.why": "It is bring, brought, brought.",
+  "form.buy": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.buy.why": "It is buy, bought, bought.",
+  "form.catch": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.catch.why": "It is catch, caught, caught.",
+  "form.teach": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.teach.why": "It is teach, taught, taught.",
+  "form.run": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.run.why": "It is run, ran, run. Here \"ran\" stands alone.",
+  "form.sing": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.sing.why": "It is sing, sang, sung. \"Have\" goes with \"sung\".",
+  "form.swim": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.swim.why": "It is swim, swam, swum. \"Have\" goes with \"swum\".",
+  "form.drink": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.drink.why": "It is drink, drank, drunk. \"Has\" goes with \"drunk\".",
+  "form.begin": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.begin.why": "It is begin, began, begun. \"Had\" goes with \"begun\".",
+  "form.write": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.write.why": "It is write, wrote, written. \"Has\" goes with \"written\".",
+  "form.break": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.break.why": "It is break, broke, broken. Here \"broke\" stands alone.",
+  "form.speak": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.speak.why": "It is speak, spoke, spoken. \"Have\" goes with \"spoken\".",
+  "form.fall": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.fall.why": "It is fall, fell, fallen. \"Has\" goes with \"fallen\".",
+  "form.know": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.know.why": "It is know, knew, known. Here \"knew\" stands alone.",
+  "form.grow": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.grow.why": "It is grow, grew, grown. \"Has\" goes with \"grown\".",
+  "form.fly": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.fly.why": "It is fly, flew, flown. Here \"flew\" stands alone.",
+  "form.throw": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.throw.why": "It is throw, threw, thrown. Here \"threw\" stands alone.",
+  "form.wear": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.wear.why": "It is wear, wore, worn. Here \"wore\" stands alone.",
+  "form.tell": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.tell.why": "It is tell, told, told.",
+  "form.find": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.find.why": "It is find, found, found.",
+  "form.feel": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.feel.why": "It is feel, felt, felt.",
+  "form.keep": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.keep.why": "It is keep, kept, kept.",
+  "form.sleep": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.sleep.why": "It is sleep, slept, slept.",
+  "form.leave": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.leave.why": "It is leave, left, left.",
+  "form.put": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.put.why": "It is put, put, put. Nothing changes.",
+  "form.cut": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.cut.why": "It is cut, cut, cut. Nothing changes.",
+  "form.hit": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.hit.why": "It is hit, hit, hit. Nothing changes.",
+  "form.be": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.be.why": "With \"be\" it is \"I was\", \"you were\", \"we were\". With a helper it is \"been\".",
+  "form.have": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.have.why": "It is have, had, had.",
+  "form.stand": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.stand.why": "It is stand, stood, stood.",
+  "form.lose": "Which one does school English use here? Tap one. Then tap the check mark.",
+  "form.lose.why": "It is lose, lost, lost."
+ }
+}

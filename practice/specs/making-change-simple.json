@@ -1,0 +1,698 @@
+{
+ "topic": "making-change-simple",
+ "understand": {
+  "gap": "change is the gap between the price and what was paid",
+  "up": "count up from the price: first to the next ten, then on to 100",
+  "check": "price and change together make what was paid"
+ },
+ "can": {
+  "find": {
+   "claim": "produce",
+   "does": "finds the change from two dollars, in cents"
+  },
+  "coins": {
+   "claim": "produce",
+   "does": "finds coins that make the change"
+  },
+  "up": {
+   "claim": "explain",
+   "does": "counts up aloud while giving change, also when some coins are missing"
+  },
+  "choose": {
+   "claim": "explain",
+   "does": "chooses between counting up and taking away"
+  },
+  "two": {
+   "claim": "transfer",
+   "does": "gives change from two dollars"
+  }
+ },
+ "errors": {
+  "smaller-from-larger": {
+   "looks": "types the price itself, such as 135 for 200 − 135",
+   "suggests": "may mix up price and change, or write the digits of the price straight down",
+   "next": "ask: what does the shop keep? what does the buyer get back?"
+  },
+  "other-sum": {
+   "looks": "adds price and payment",
+   "suggests": "may have read past the sign",
+   "next": "ask: can you get back more than you paid?"
+  },
+  "forgets-the-broken-ten": {
+   "looks": "ten too much: 75 for 200 − 135",
+   "suggests": "may fill up the 5 to ten and also the 30 to a hundred",
+   "next": "check: 135 and 75, how much is that?"
+  },
+  "ten-too-much": {
+   "looks": "chooses coins that are ten cents too many",
+   "suggests": "may fill up the ones to ten and also the tens to a hundred",
+   "next": "add price and change: is it 100?"
+  },
+  "ten-too-little": {
+   "looks": "chooses coins that are ten cents too few",
+   "suggests": "may have lost a ten while counting up",
+   "next": "add price and change: is it 100?"
+  },
+  "gives-the-price": {
+   "looks": "chooses coins that are worth the price",
+   "suggests": "may mix up price and change",
+   "next": "ask: what does the shop keep? what does the buyer get back?"
+  },
+  "swaps-dime-and-nickel": {
+   "looks": "takes dimes for nickels and nickels for dimes",
+   "suggests": "may go by size: the nickel is larger and worth less",
+   "next": "say the worth of each coin while you point: 25, 10, 5, 1"
+  }
+ },
+ "lines": {
+  "back.p13": "which coins are the right change?",
+  "back.p13.why": "13 and 7 is 20, and 80 more is 100; 7 + 80 = 87¢; that is 3 quarters, 1 dime, 2 pennies",
+  "back.p15": "which coins are the right change?",
+  "back.p15.why": "15 and 5 is 20, and 80 more is 100; 5 + 80 = 85¢; that is 3 quarters, 1 dime",
+  "back.p16": "which coins are the right change?",
+  "back.p16.why": "16 and 4 is 20, and 80 more is 100; 4 + 80 = 84¢; that is 3 quarters, 1 nickel, 4 pennies",
+  "back.p17": "which coins are the right change?",
+  "back.p17.why": "17 and 3 is 20, and 80 more is 100; 3 + 80 = 83¢; that is 3 quarters, 1 nickel, 3 pennies",
+  "back.p21": "which coins are the right change?",
+  "back.p21.why": "21 and 9 is 30, and 70 more is 100; 9 + 70 = 79¢; that is 3 quarters, 4 pennies",
+  "back.p22": "which coins are the right change?",
+  "back.p22.why": "22 and 8 is 30, and 70 more is 100; 8 + 70 = 78¢; that is 3 quarters, 3 pennies",
+  "back.p23": "which coins are the right change?",
+  "back.p23.why": "23 and 7 is 30, and 70 more is 100; 7 + 70 = 77¢; that is 3 quarters, 2 pennies",
+  "back.p25": "which coins are the right change?",
+  "back.p25.why": "25 and 5 is 30, and 70 more is 100; 5 + 70 = 75¢; that is 3 quarters",
+  "back.p29": "which coins are the right change?",
+  "back.p29.why": "29 and 1 is 30, and 70 more is 100; 1 + 70 = 71¢; that is 2 quarters, 2 dimes, 1 penny",
+  "back.p31": "which coins are the right change?",
+  "back.p31.why": "31 and 9 is 40, and 60 more is 100; 9 + 60 = 69¢; that is 2 quarters, 1 dime, 1 nickel, 4 pennies",
+  "back.p33": "which coins are the right change?",
+  "back.p33.why": "33 and 7 is 40, and 60 more is 100; 7 + 60 = 67¢; that is 2 quarters, 1 dime, 1 nickel, 2 pennies",
+  "back.p36": "which coins are the right change?",
+  "back.p36.why": "36 and 4 is 40, and 60 more is 100; 4 + 60 = 64¢; that is 2 quarters, 1 dime, 4 pennies",
+  "back.p41": "which coins are the right change?",
+  "back.p41.why": "41 and 9 is 50, and 50 more is 100; 9 + 50 = 59¢; that is 2 quarters, 1 nickel, 4 pennies",
+  "back.p43": "which coins are the right change?",
+  "back.p43.why": "43 and 7 is 50, and 50 more is 100; 7 + 50 = 57¢; that is 2 quarters, 1 nickel, 2 pennies",
+  "back.p48": "which coins are the right change?",
+  "back.p48.why": "48 and 2 is 50, and 50 more is 100; 2 + 50 = 52¢; that is 2 quarters, 2 pennies",
+  "back.p49": "which coins are the right change?",
+  "back.p49.why": "49 and 1 is 50, and 50 more is 100; 1 + 50 = 51¢; that is 2 quarters, 1 penny",
+  "back.p51": "which coins are the right change?",
+  "back.p51.why": "51 and 9 is 60, and 40 more is 100; 9 + 40 = 49¢; that is 1 quarter, 2 dimes, 4 pennies",
+  "back.p52": "which coins are the right change?",
+  "back.p52.why": "52 and 8 is 60, and 40 more is 100; 8 + 40 = 48¢; that is 1 quarter, 2 dimes, 3 pennies",
+  "back.p55": "which coins are the right change?",
+  "back.p55.why": "55 and 5 is 60, and 40 more is 100; 5 + 40 = 45¢; that is 1 quarter, 2 dimes",
+  "back.p58": "which coins are the right change?",
+  "back.p58.why": "58 and 2 is 60, and 40 more is 100; 2 + 40 = 42¢; that is 1 quarter, 1 dime, 1 nickel, 2 pennies",
+  "back.p63": "which coins are the right change?",
+  "back.p63.why": "63 and 7 is 70, and 30 more is 100; 7 + 30 = 37¢; that is 1 quarter, 1 dime, 2 pennies",
+  "back.p72": "which coins are the right change?",
+  "back.p72.why": "72 and 8 is 80, and 20 more is 100; 8 + 20 = 28¢; that is 1 quarter, 3 pennies",
+  "back.p73": "which coins are the right change?",
+  "back.p73.why": "73 and 7 is 80, and 20 more is 100; 7 + 20 = 27¢; that is 1 quarter, 2 pennies",
+  "back.p74": "which coins are the right change?",
+  "back.p74.why": "74 and 6 is 80, and 20 more is 100; 6 + 20 = 26¢; that is 1 quarter, 1 penny",
+  "back.p75": "which coins are the right change?",
+  "back.p75.why": "75 and 5 is 80, and 20 more is 100; 5 + 20 = 25¢; that is 1 quarter",
+  "back.p76": "which coins are the right change?",
+  "back.p76.why": "76 and 4 is 80, and 20 more is 100; 4 + 20 = 24¢; that is 2 dimes, 4 pennies",
+  "back.p77": "which coins are the right change?",
+  "back.p77.why": "77 and 3 is 80, and 20 more is 100; 3 + 20 = 23¢; that is 2 dimes, 3 pennies",
+  "back.p78": "which coins are the right change?",
+  "back.p78.why": "78 and 2 is 80, and 20 more is 100; 2 + 20 = 22¢; that is 2 dimes, 2 pennies",
+  "back.p79": "which coins are the right change?",
+  "back.p79.why": "79 and 1 is 80, and 20 more is 100; 1 + 20 = 21¢; that is 2 dimes, 1 penny",
+  "back.p82": "which coins are the right change?",
+  "back.p82.why": "82 and 8 is 90, and 10 more is 100; 8 + 10 = 18¢; that is 1 dime, 1 nickel, 3 pennies",
+  "back.p85": "which coins are the right change?",
+  "back.p85.why": "85 and 5 is 90, and 10 more is 100; 5 + 10 = 15¢; that is 1 dime, 1 nickel",
+  "back.p91": "which coins are the right change?",
+  "back.p91.why": "91 and 9 is 100; 9¢; that is 1 nickel, 4 pennies",
+  "back.p92": "which coins are the right change?",
+  "back.p92.why": "92 and 8 is 100; 8¢; that is 1 nickel, 3 pennies",
+  "back.p93": "which coins are the right change?",
+  "back.p93.why": "93 and 7 is 100; 7¢; that is 1 nickel, 2 pennies",
+  "back.p94": "which coins are the right change?",
+  "back.p94.why": "94 and 6 is 100; 6¢; that is 1 nickel, 1 penny",
+  "back.p95": "which coins are the right change?",
+  "back.p95.why": "95 and 5 is 100; 5¢; that is 1 nickel"
+ },
+ "tasks": [
+  {
+   "id": "coins-for-the-change",
+   "can": "coins",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "back",
+    "items": [
+     {
+      "id": "p13",
+      "show": "Price 13¢. Paid with $1.",
+      "a": "3 quarters, 1 dime, 2 pennies",
+      "no": {
+       "3 quarters, 1 nickel, 2 pennies": "swaps-dime-and-nickel",
+       "3 quarters, 2 pennies": "ten-too-little"
+      }
+     },
+     {
+      "id": "p15",
+      "show": "Price 15¢. Paid with $1.",
+      "a": "3 quarters, 1 dime",
+      "no": {
+       "1 dime, 1 nickel": "gives-the-price",
+       "3 quarters": "ten-too-little"
+      }
+     },
+     {
+      "id": "p16",
+      "show": "Price 16¢. Paid with $1.",
+      "a": "3 quarters, 1 nickel, 4 pennies",
+      "no": {
+       "3 quarters, 1 dime, 4 pennies": "swaps-dime-and-nickel",
+       "2 quarters, 2 dimes, 4 pennies": "ten-too-little"
+      }
+     },
+     {
+      "id": "p17",
+      "show": "Price 17¢. Paid with $1.",
+      "a": "3 quarters, 1 nickel, 3 pennies",
+      "no": {
+       "3 quarters, 1 dime, 1 nickel, 3 pennies": "ten-too-much",
+       "3 quarters, 1 dime, 3 pennies": "swaps-dime-and-nickel"
+      }
+     },
+     {
+      "id": "p21",
+      "show": "Price 21¢. Paid with $1.",
+      "a": "3 quarters, 4 pennies",
+      "no": {
+       "3 quarters, 1 dime, 4 pennies": "ten-too-much",
+       "2 quarters, 1 dime, 1 nickel, 4 pennies": "ten-too-little"
+      }
+     },
+     {
+      "id": "p22",
+      "show": "Price 22¢. Paid with $1.",
+      "a": "3 quarters, 3 pennies",
+      "no": {
+       "3 quarters, 1 dime, 3 pennies": "ten-too-much",
+       "2 quarters, 1 dime, 1 nickel, 3 pennies": "ten-too-little"
+      }
+     },
+     {
+      "id": "p23",
+      "show": "Price 23¢. Paid with $1.",
+      "a": "3 quarters, 2 pennies",
+      "no": {
+       "3 quarters, 1 dime, 2 pennies": "ten-too-much",
+       "2 quarters, 1 dime, 1 nickel, 2 pennies": "ten-too-little"
+      }
+     },
+     {
+      "id": "p25",
+      "show": "Price 25¢. Paid with $1.",
+      "a": "3 quarters",
+      "no": {
+       "3 quarters, 1 dime": "ten-too-much",
+       "1 quarter": "gives-the-price"
+      }
+     },
+     {
+      "id": "p29",
+      "show": "Price 29¢. Paid with $1.",
+      "a": "2 quarters, 2 dimes, 1 penny",
+      "no": {
+       "1 quarter, 4 pennies": "gives-the-price",
+       "2 quarters, 1 dime, 1 penny": "ten-too-little"
+      }
+     },
+     {
+      "id": "p31",
+      "show": "Price 31¢. Paid with $1.",
+      "a": "2 quarters, 1 dime, 1 nickel, 4 pennies",
+      "no": {
+       "3 quarters, 4 pennies": "ten-too-much",
+       "2 quarters, 1 nickel, 4 pennies": "ten-too-little"
+      }
+     },
+     {
+      "id": "p33",
+      "show": "Price 33¢. Paid with $1.",
+      "a": "2 quarters, 1 dime, 1 nickel, 2 pennies",
+      "no": {
+       "3 quarters, 2 pennies": "ten-too-much",
+       "2 quarters, 1 nickel, 2 pennies": "ten-too-little"
+      }
+     },
+     {
+      "id": "p36",
+      "show": "Price 36¢. Paid with $1.",
+      "a": "2 quarters, 1 dime, 4 pennies",
+      "no": {
+       "2 quarters, 2 dimes, 4 pennies": "ten-too-much",
+       "2 quarters, 4 pennies": "ten-too-little"
+      }
+     },
+     {
+      "id": "p41",
+      "show": "Price 41¢. Paid with $1.",
+      "a": "2 quarters, 1 nickel, 4 pennies",
+      "no": {
+       "2 quarters, 1 dime, 1 nickel, 4 pennies": "ten-too-much",
+       "1 quarter, 1 dime, 1 nickel, 1 penny": "gives-the-price"
+      }
+     },
+     {
+      "id": "p43",
+      "show": "Price 43¢. Paid with $1.",
+      "a": "2 quarters, 1 nickel, 2 pennies",
+      "no": {
+       "2 quarters, 1 dime, 1 nickel, 2 pennies": "ten-too-much",
+       "1 quarter, 1 dime, 1 nickel, 3 pennies": "gives-the-price"
+      }
+     },
+     {
+      "id": "p48",
+      "show": "Price 48¢. Paid with $1.",
+      "a": "2 quarters, 2 pennies",
+      "no": {
+       "2 quarters, 1 dime, 2 pennies": "ten-too-much",
+       "1 quarter, 1 dime, 1 nickel, 2 pennies": "ten-too-little"
+      }
+     },
+     {
+      "id": "p49",
+      "show": "Price 49¢. Paid with $1.",
+      "a": "2 quarters, 1 penny",
+      "no": {
+       "1 quarter, 2 dimes, 4 pennies": "gives-the-price",
+       "1 quarter, 1 dime, 1 nickel, 1 penny": "ten-too-little"
+      }
+     },
+     {
+      "id": "p51",
+      "show": "Price 51¢. Paid with $1.",
+      "a": "1 quarter, 2 dimes, 4 pennies",
+      "no": {
+       "2 quarters, 1 nickel, 4 pennies": "ten-too-much",
+       "2 quarters, 1 penny": "gives-the-price"
+      }
+     },
+     {
+      "id": "p52",
+      "show": "Price 52¢. Paid with $1.",
+      "a": "1 quarter, 2 dimes, 3 pennies",
+      "no": {
+       "2 quarters, 2 pennies": "gives-the-price",
+       "1 quarter, 1 dime, 3 pennies": "ten-too-little"
+      }
+     },
+     {
+      "id": "p55",
+      "show": "Price 55¢. Paid with $1.",
+      "a": "1 quarter, 2 dimes",
+      "no": {
+       "2 quarters, 1 nickel": "ten-too-much",
+       "1 quarter, 1 dime": "ten-too-little"
+      }
+     },
+     {
+      "id": "p58",
+      "show": "Price 58¢. Paid with $1.",
+      "a": "1 quarter, 1 dime, 1 nickel, 2 pennies",
+      "no": {
+       "2 quarters, 2 pennies": "ten-too-much",
+       "2 quarters, 1 nickel, 3 pennies": "gives-the-price"
+      }
+     },
+     {
+      "id": "p63",
+      "show": "Price 63¢. Paid with $1.",
+      "a": "1 quarter, 1 dime, 2 pennies",
+      "no": {
+       "2 quarters, 1 dime, 3 pennies": "gives-the-price",
+       "1 quarter, 2 pennies": "ten-too-little"
+      }
+     },
+     {
+      "id": "p72",
+      "show": "Price 72¢. Paid with $1.",
+      "a": "1 quarter, 3 pennies",
+      "no": {
+       "1 quarter, 1 dime, 3 pennies": "ten-too-much",
+       "2 quarters, 2 dimes, 2 pennies": "gives-the-price"
+      }
+     },
+     {
+      "id": "p73",
+      "show": "Price 73¢. Paid with $1.",
+      "a": "1 quarter, 2 pennies",
+      "no": {
+       "2 quarters, 2 dimes, 3 pennies": "gives-the-price",
+       "1 dime, 1 nickel, 2 pennies": "ten-too-little"
+      }
+     },
+     {
+      "id": "p74",
+      "show": "Price 74¢. Paid with $1.",
+      "a": "1 quarter, 1 penny",
+      "no": {
+       "1 quarter, 1 dime, 1 penny": "ten-too-much",
+       "2 quarters, 2 dimes, 4 pennies": "gives-the-price"
+      }
+     },
+     {
+      "id": "p75",
+      "show": "Price 75¢. Paid with $1.",
+      "a": "1 quarter",
+      "no": {
+       "1 quarter, 1 dime": "ten-too-much",
+       "3 quarters": "gives-the-price"
+      }
+     },
+     {
+      "id": "p76",
+      "show": "Price 76¢. Paid with $1.",
+      "a": "2 dimes, 4 pennies",
+      "no": {
+       "3 quarters, 1 penny": "gives-the-price",
+       "1 dime, 4 pennies": "ten-too-little"
+      }
+     },
+     {
+      "id": "p77",
+      "show": "Price 77¢. Paid with $1.",
+      "a": "2 dimes, 3 pennies",
+      "no": {
+       "1 quarter, 1 nickel, 3 pennies": "ten-too-much",
+       "1 dime, 3 pennies": "ten-too-little"
+      }
+     },
+     {
+      "id": "p78",
+      "show": "Price 78¢. Paid with $1.",
+      "a": "2 dimes, 2 pennies",
+      "no": {
+       "1 quarter, 1 nickel, 2 pennies": "ten-too-much",
+       "1 dime, 2 pennies": "ten-too-little"
+      }
+     },
+     {
+      "id": "p79",
+      "show": "Price 79¢. Paid with $1.",
+      "a": "2 dimes, 1 penny",
+      "no": {
+       "2 nickels, 1 penny": "swaps-dime-and-nickel",
+       "1 dime, 1 penny": "ten-too-little"
+      }
+     },
+     {
+      "id": "p82",
+      "show": "Price 82¢. Paid with $1.",
+      "a": "1 dime, 1 nickel, 3 pennies",
+      "no": {
+       "1 quarter, 3 pennies": "ten-too-much",
+       "1 nickel, 3 pennies": "ten-too-little"
+      }
+     },
+     {
+      "id": "p85",
+      "show": "Price 85¢. Paid with $1.",
+      "a": "1 dime, 1 nickel",
+      "no": {
+       "1 quarter": "ten-too-much",
+       "1 nickel": "ten-too-little"
+      }
+     },
+     {
+      "id": "p91",
+      "show": "Price 91¢. Paid with $1.",
+      "a": "1 nickel, 4 pennies",
+      "no": {
+       "1 dime, 1 nickel, 4 pennies": "ten-too-much",
+       "3 quarters, 1 dime, 1 nickel, 1 penny": "gives-the-price"
+      }
+     },
+     {
+      "id": "p92",
+      "show": "Price 92¢. Paid with $1.",
+      "a": "1 nickel, 3 pennies",
+      "no": {
+       "3 quarters, 1 dime, 1 nickel, 2 pennies": "gives-the-price",
+       "1 dime, 3 pennies": "swaps-dime-and-nickel"
+      }
+     },
+     {
+      "id": "p93",
+      "show": "Price 93¢. Paid with $1.",
+      "a": "1 nickel, 2 pennies",
+      "no": {
+       "3 quarters, 1 dime, 1 nickel, 3 pennies": "gives-the-price",
+       "1 dime, 2 pennies": "swaps-dime-and-nickel"
+      }
+     },
+     {
+      "id": "p94",
+      "show": "Price 94¢. Paid with $1.",
+      "a": "1 nickel, 1 penny",
+      "no": {
+       "1 dime, 1 nickel, 1 penny": "ten-too-much",
+       "3 quarters, 1 dime, 1 nickel, 4 pennies": "gives-the-price"
+      }
+     },
+     {
+      "id": "p95",
+      "show": "Price 95¢. Paid with $1.",
+      "a": "1 nickel",
+      "no": {
+       "1 dime, 1 nickel": "ten-too-much",
+       "3 quarters, 2 dimes": "gives-the-price"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "back-from-two-dollars",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "params": {
+    "op": "-",
+    "a": [
+     200,
+     200
+    ],
+    "b": [
+     111,
+     194
+    ],
+    "trades": [
+     2,
+     2
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "up-or-take-away",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": 98,
+      "q": 12,
+      "a": "98: go up, 2¢ and you are there; 12: take away 12, 88¢ are left"
+     },
+     {
+      "p": 89,
+      "q": 25,
+      "a": "89: go up, 1 and 10, 11¢; 25: one quarter off a dollar, 75¢ are left"
+     },
+     {
+      "p": 95,
+      "q": 8,
+      "a": "95: go up, 5¢; 8: take away 8, 92¢ are left"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "two things in a play shop: one costs {p}¢, the other {q}¢ | each is paid with one dollar",
+   "ask": "say: do not work it out yet | ask: for which one would you count up? for which one would you take away? why? | then work both out | check each one: price and change together, is it a dollar? | answer: {a} | the other way round is also right, only longer",
+   "watch": [
+    {
+     "see": "uses one way for both",
+     "means": "is right if the change is right",
+     "next": "do one of them the other way too: which was shorter?"
+    },
+    {
+     "see": "goes by how far the price is from a dollar",
+     "means": "may see the change as a gap",
+     "next": "ask: at which price would you change over?"
+    },
+    {
+     "see": "takes the dollar away from the price",
+     "means": "may mix up who gives and who gets",
+     "next": "play it once: who has the dollar at the start?"
+    },
+    {
+     "see": "leaves out the check",
+     "means": "may trust the first answer",
+     "next": "let your child pay the change back to the price"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-dollars-on-the-table",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "$1.35",
+      "u": "5¢ to $1.40, 60¢ to $2",
+      "a": "65¢"
+     },
+     {
+      "p": "$1.82",
+      "u": "8¢ to $1.90, 10¢ to $2",
+      "a": "18¢"
+     },
+     {
+      "p": "$1.07",
+      "u": "3¢ to $1.10, 90¢ to $2",
+      "a": "93¢"
+     },
+     {
+      "p": "$0.60",
+      "u": "40¢ to $1, one dollar more to $2",
+      "a": "$1.40"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a thing in a play shop costs {p} | it is paid with two $1 bills",
+   "ask": "ask first: is the change more or less than one dollar? how can you tell? | then draw an empty line from {p} to $2 and jump up | ask: how much is it? how can you check? | answer: {a} | {u}",
+   "watch": [
+    {
+     "see": "works with one dollar only",
+     "means": "may not see that both bills were paid",
+     "next": "lay both bills down: how much is there?"
+    },
+    {
+     "see": "says the change is one dollar and some more for a price above $1",
+     "means": "may count the dollars and the cents apart",
+     "next": "ask: how far is it from the price to $2?"
+    },
+    {
+     "see": "stops at the next ten cents",
+     "means": "may lose track on the way",
+     "next": "write each jump above the line, then add the jumps"
+    },
+    {
+     "see": "tells before working it out whether it is more than a dollar",
+     "means": "may see the size of the gap",
+     "next": "ask: which price gives exactly one dollar back?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "something-is-missing-in-the-drawer",
+   "can": "up",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": 63,
+      "n": "dimes",
+      "ch": 37,
+      "a": "1 quarter, 2 nickels, 2 pennies",
+      "g": "1 quarter, 1 dime, 2 pennies"
+     },
+     {
+      "p": 42,
+      "n": "quarters",
+      "ch": 58,
+      "a": "5 dimes, 1 nickel, 3 pennies",
+      "g": "2 quarters, 1 nickel, 3 pennies"
+     },
+     {
+      "p": 65,
+      "n": "dimes",
+      "ch": 35,
+      "a": "1 quarter, 2 nickels",
+      "g": "1 quarter, 1 dime"
+     },
+     {
+      "p": 35,
+      "n": "quarters",
+      "ch": 65,
+      "a": "6 dimes, 1 nickel",
+      "g": "2 quarters, 1 dime, 1 nickel"
+     }
+    ]
+   },
+   "materials": "coins, or paper rounds with 25¢, 10¢, 5¢ and 1¢ written on them | a paper dollar you make yourselves",
+   "setup": "play shop: you buy something for {p}¢ and pay with the paper dollar | there are no {n} left in the drawer",
+   "ask": "your child gives the change without {n}, counting up aloud from {p} to 100 | ask: how much is the change? did it change because the {n} are gone? | then: how would you do it if they were there? | answer: {ch}¢ | one way without {n}: {a} | with all coins: {g} | other coins are fine if they are worth {ch}¢",
+   "watch": [
+    {
+     "see": "says that there is no change without {n}",
+     "means": "may think one amount needs certain coins",
+     "next": "ask: which coins could stand in for one of them?"
+    },
+    {
+     "see": "says the price once more with the first coin",
+     "means": "counts the price as a step",
+     "next": "ask: how much is it once this coin lies there?"
+    },
+    {
+     "see": "reaches 100 and says the change is 100",
+     "means": "may mix up the end of the count and the change",
+     "next": "point to the coins on the table: how much is that?"
+    },
+    {
+     "see": "swaps coins without starting again",
+     "means": "sees that the amount stays",
+     "next": "ask: how many coins fewer would it be with {n}?"
+    }
+   ],
+   "safety": "coins: choking risk for a child under 3 or one who mouths things; count them out and back in, wash hands after | a swallowed coin, or maybe swallowed: call a doctor at once, also when child seems fine | it could have been a button battery: emergency room at once | trouble breathing, or cannot cough or talk: call 911 at once"
+  }
+ ],
+ "left_out": {
+  "other payments than whole dollars; judging the seller": "making-change-transactions",
+  "counting a heap of coins": "counting-coins-and-bills",
+  "counting up aloud; change from 100 cents": "making-change-2nd"
+ },
+ "sources": [
+  "https://moneyinstructor.com/teaching/money-math/make-change-lesson-plan/"
+ ]
+}

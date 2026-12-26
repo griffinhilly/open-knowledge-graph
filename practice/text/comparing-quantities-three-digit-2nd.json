@@ -1,0 +1,131 @@
+{
+ "title": "Comparing amounts up to 999",
+ "intro": "Your child is learning to compare three-digit amounts: hundreds first, then tens, then ones. The same amount can also lie there in other pieces, such as 3 hundreds and 14 tens.",
+ "errors": {
+  "does-not-gather-the-pieces": {
+   "means": "Your child may not be trading ten tens for a hundred, or ten ones for a ten.",
+   "next": "Gather first: ten tens make a hundred. Ask, \"How many hundreds are there then?\""
+  },
+  "takes-near-for-the-same": {
+   "means": "Your child may be stopping at the first place that fits.",
+   "next": "Write both as numbers and compare all three places."
+  },
+  "does-not-measure-both": {
+   "means": "Your child may be looking at one pair only, or may have slipped in one gap.",
+   "next": "Write both gaps down, then compare them."
+  },
+  "goes-by-the-same-first-digit": {
+   "means": "Your child may think 310 and 350 must be closer together than 398 and 405, because they begin with the same digit.",
+   "next": "Count up from the smaller number to the larger one, in both pairs."
+  }
+ },
+ "tasks": {
+  "loose-pieces-against-a-number": {
+   "title": "Loose pieces",
+   "about": "This checks whether your child can compare amounts in loose pieces with a number."
+  },
+  "which-is-nearer": {
+   "title": "Which pair is closer together?",
+   "about": "This checks whether your child can work out two gaps and compare them."
+  },
+  "right-answer-poor-reason": {
+   "title": "Right answer, poor reason",
+   "materials": "Paper and pencil.",
+   "setup": "Write what Kim says: {s}.",
+   "say": "Ask, \"Is the answer right?\" Then, \"Is the reason good?\" Try the same reason on {p}. Answer: {v}. Then: {x}.",
+   "watch": [
+    {
+     "see": "Says it is right and stops.",
+     "means": "Your child may be looking at the answer only.",
+     "next": "Say, \"Now the reason. Would it also work for {p}?\""
+    },
+    {
+     "see": "Says all of it is wrong because the reason is odd.",
+     "means": "Your child may not be keeping answer and reason apart.",
+     "next": "Ask, \"Which of the two numbers is really more?\""
+    },
+    {
+     "see": "Finds two other numbers to test it.",
+     "means": "Your child may see how a reason is tested.",
+     "next": "Ask, \"Can you find two where it goes wrong?\""
+    },
+    {
+     "see": "Explains with hundreds, tens and ones.",
+     "means": "Your child may be using the places.",
+     "next": "Let your child make up a poor reason that gives a right answer."
+    }
+   ]
+  },
+  "sorted-like-words": {
+   "title": "Sorted like words",
+   "materials": "Paper and pencil.",
+   "setup": "Say, \"A computer sorted these numbers from the front, digit by digit, the way we sort words.\" Write them in this order: {c}.",
+   "say": "Ask, \"What do you find odd? What rule did the computer follow?\" Your child puts the numbers in order by size. Then ask, \"Where would the computer put {n}?\" Ask, \"Why is the rule good for words and bad for numbers?\" Answer: by size it is {r}. For the computer, {z}, whatever the length. It would put {n} {p}. For numbers, first look how many digits there are.",
+   "watch": [
+    {
+     "see": "Says the computer mixed them up.",
+     "means": "Your child may not be looking for the rule.",
+     "next": "Cover all but the first digit of each number and ask, \"What do you see?\""
+    },
+    {
+     "see": "Names the rule and can add one more number.",
+     "means": "Your child has understood it.",
+     "next": "Ask, \"What would the computer do with 1,000?\""
+    },
+    {
+     "see": "Orders by size at once.",
+     "means": "That is right. Now for the rule.",
+     "next": "Ask, \"How did the computer think?\""
+    },
+    {
+     "see": "Says 100 comes before 12 because it has zeros.",
+     "means": "Your child may not know what the zeros hold.",
+     "next": "Ask, \"How many tens are in 100?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "heap": "Which is more? Tap one. Then tap the check mark.",
+  "heap.first": "Gather the pieces: ten ones are a ten, ten tens a hundred. Then the first is more.",
+  "heap.second": "Gather the pieces: ten ones are a ten, ten tens a hundred. Then the second is more.",
+  "heap.same": "Gather the pieces: ten ones are a ten, ten tens a hundred. Then it is the same number.",
+  "gap": "In which pair are the two numbers closer together? Tap one. Then tap the check mark.",
+  "gap.n01": "From 381 to 408 it is 27. From 886 to 927 it is 41.",
+  "gap.n02": "From 623 to 678 it is 55. From 175 to 210 it is 35.",
+  "gap.n03": "From 489 to 503 it is 14. From 645 to 659 it is 14.",
+  "gap.n04": "From 408 to 439 it is 31. From 587 to 633 it is 46.",
+  "gap.n05": "From 726 to 763 it is 37. From 694 to 701 it is 7.",
+  "gap.n06": "From 197 to 221 it is 24. From 338 to 362 it is 24.",
+  "gap.n07": "From 109 to 124 it is 15. From 349 to 374 it is 25.",
+  "gap.n08": "From 268 to 315 it is 47. From 653 to 690 it is 37.",
+  "gap.n09": "From 330 to 359 it is 29. From 206 to 235 it is 29.",
+  "gap.n10": "From 476 to 500 it is 24. From 609 to 645 it is 36.",
+  "gap.n11": "From 198 to 244 it is 46. From 150 to 180 it is 30.",
+  "gap.n12": "From 763 to 799 it is 36. From 887 to 923 it is 36.",
+  "gap.n13": "From 889 to 896 it is 7. From 368 to 405 it is 37.",
+  "gap.n14": "From 886 to 932 it is 46. From 859 to 879 it is 20.",
+  "gap.n15": "From 289 to 310 it is 21. From 446 to 467 it is 21.",
+  "gap.n16": "From 283 to 319 it is 36. From 732 to 778 it is 46.",
+  "gap.n17": "From 225 to 248 it is 23. From 892 to 901 it is 9.",
+  "gap.n18": "From 550 to 567 it is 17. From 589 to 606 it is 17.",
+  "gap.n19": "From 768 to 800 it is 32. From 117 to 179 it is 62.",
+  "gap.n20": "From 175 to 207 it is 32. From 344 to 355 it is 11.",
+  "gap.n21": "From 249 to 269 it is 20. From 183 to 203 it is 20.",
+  "gap.n22": "From 129 to 151 it is 22. From 491 to 523 it is 32.",
+  "gap.n23": "From 460 to 511 it is 51. From 939 to 965 it is 26.",
+  "gap.n24": "From 148 to 162 it is 14. From 188 to 202 it is 14.",
+  "gap.n25": "From 658 to 671 it is 13. From 171 to 204 it is 33.",
+  "gap.n26": "From 139 to 167 it is 28. From 395 to 407 it is 12.",
+  "gap.n27": "From 287 to 307 it is 20. From 492 to 512 it is 20.",
+  "gap.n28": "From 802 to 826 it is 24. From 464 to 518 it is 54.",
+  "gap.n29": "From 584 to 618 it is 34. From 891 to 905 it is 14.",
+  "gap.n30": "From 320 to 327 it is 7. From 926 to 933 it is 7.",
+  "gap.n31": "From 885 to 912 it is 27. From 831 to 888 it is 57.",
+  "gap.n32": "From 321 to 362 it is 41. From 929 to 960 it is 31.",
+  "gap.n33": "From 491 to 506 it is 15. From 898 to 913 it is 15.",
+  "gap.n34": "From 299 to 319 it is 20. From 856 to 897 it is 41.",
+  "gap.n35": "From 540 to 561 it is 21. From 791 to 801 it is 10.",
+  "gap.n36": "From 388 to 416 it is 28. From 327 to 355 it is 28."
+ }
+}

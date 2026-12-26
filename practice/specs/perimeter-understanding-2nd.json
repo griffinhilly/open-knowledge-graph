@@ -1,0 +1,884 @@
+{
+ "topic": "perimeter-understanding-2nd",
+ "understand": {
+  "walk": "perimeter is how far it is along the edge, once all the way around, back to the start",
+  "any": "it works for every shape with straight sides: put all the sides together",
+  "edge": "lines inside the shape do not count",
+  "apart": "a shape with little room inside can have a long way around"
+ },
+ "can": {
+  "any": {
+   "claim": "produce",
+   "does": "adds all the sides of any shape"
+  },
+  "still": {
+   "claim": "transfer",
+   "does": "finds how far it still is when a part is walked"
+  },
+  "body": {
+   "claim": "produce",
+   "does": "walks an edge and says where it starts and ends"
+  },
+  "longer": {
+   "claim": "explain",
+   "does": "tells why a small shape can have the longer way around"
+  },
+  "counts": {
+   "claim": "explain",
+   "does": "says which lines belong to the way around"
+  }
+ },
+ "errors": {
+  "leaves-a-side-out": {
+   "looks": "the answer is one side too small",
+   "suggests": "may have missed a side",
+   "next": "touch each number as you add it; stop when you are back at the start"
+  },
+  "walks-past-the-start": {
+   "looks": "the answer is one side too large",
+   "suggests": "may have counted the first side again at the end",
+   "next": "mark the start; the walk ends there"
+  },
+  "stops-at-the-next-corner": {
+   "looks": "gives the way to the next corner only",
+   "suggests": "may read \"back\" as \"to a corner\"",
+   "next": "the walk ends where it began: put a finger there"
+  },
+  "gives-the-whole-way": {
+   "looks": "gives the whole way around",
+   "suggests": "took the first step of two",
+   "next": "some of the way is behind the ant: take it away"
+  },
+  "repeats-a-number": {
+   "looks": "gives the way the ant has walked already",
+   "suggests": "may have mixed up what is done and what is left",
+   "next": "ask: is this behind the ant or in front of it?"
+  }
+ },
+ "lines": {
+  "walk": "An ant walks along the edge, once around. How far?",
+  "walk.tri": "An ant walks along the edge, once around. How far does it walk?",
+  "walk.tri.why": "a triangle has three sides: put all three together; then the ant is back at the start",
+  "walk.more": "An ant walks along the edge, once around. How far does it walk?",
+  "walk.more.why": "put every side in once; count the sides and count your numbers: they must match",
+  "still.left": "How far is it still, until the ant is back at its start?",
+  "still.left.why": "find the whole way around first: all the sides together; then take away what the ant has walked"
+ },
+ "tasks": [
+  {
+   "id": "once-around-for-the-ant",
+   "can": "any",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "walk",
+    "items": [
+     {
+      "id": "tri",
+      "show": "A triangle: 2 cm, 6 cm, 5 cm.",
+      "a": "13 cm",
+      "no": {
+       "8 cm": "leaves-a-side-out",
+       "7 cm": "leaves-a-side-out"
+      }
+     },
+     {
+      "id": "more",
+      "show": "A shape with 4 sides: 5 cm, 3 cm, 9 cm, 6 cm.",
+      "a": "23 cm",
+      "no": {
+       "28 cm": "walks-past-the-start",
+       "31 cm": "walks-past-the-start"
+      }
+     },
+     {
+      "id": "more",
+      "show": "A shape with 5 sides: 4 cm, 6 cm, 4 cm, 2 cm, 7 cm.",
+      "a": "23 cm",
+      "no": {
+       "16 cm": "leaves-a-side-out",
+       "27 cm": "walks-past-the-start"
+      }
+     },
+     {
+      "id": "tri",
+      "show": "A triangle: 7 cm, 4 cm, 6 cm.",
+      "a": "17 cm",
+      "no": {
+       "11 cm": "leaves-a-side-out",
+       "24 cm": "walks-past-the-start"
+      }
+     },
+     {
+      "id": "more",
+      "show": "A shape with 4 sides: 3 cm, 8 cm, 2 cm, 8 cm.",
+      "a": "21 cm",
+      "no": {
+       "24 cm": "walks-past-the-start",
+       "32 cm": "walks-past-the-start"
+      }
+     },
+     {
+      "id": "more",
+      "show": "A shape with 6 sides: 5 cm, 7 cm, 2 cm, 2 cm, 7 cm, 5 cm.",
+      "a": "28 cm",
+      "no": {
+       "23 cm": "leaves-a-side-out",
+       "21 cm": "leaves-a-side-out"
+      }
+     },
+     {
+      "id": "tri",
+      "show": "A triangle: 5 cm, 4 cm, 6 cm.",
+      "a": "15 cm",
+      "no": {
+       "20 cm": "walks-past-the-start",
+       "24 cm": "walks-past-the-start"
+      }
+     },
+     {
+      "id": "more",
+      "show": "A shape with 4 sides: 9 cm, 2 cm, 5 cm, 5 cm.",
+      "a": "21 cm",
+      "no": {
+       "16 cm": "leaves-a-side-out",
+       "19 cm": "leaves-a-side-out"
+      }
+     },
+     {
+      "id": "more",
+      "show": "A shape with 5 sides: 5 cm, 5 cm, 7 cm, 6 cm, 2 cm.",
+      "a": "25 cm",
+      "no": {
+       "23 cm": "leaves-a-side-out",
+       "30 cm": "walks-past-the-start"
+      }
+     },
+     {
+      "id": "tri",
+      "show": "A triangle: 6 cm, 4 cm, 5 cm.",
+      "a": "15 cm",
+      "no": {
+       "10 cm": "leaves-a-side-out",
+       "11 cm": "leaves-a-side-out"
+      }
+     },
+     {
+      "id": "more",
+      "show": "A shape with 4 sides: 7 cm, 8 cm, 5 cm, 6 cm.",
+      "a": "26 cm",
+      "no": {
+       "33 cm": "walks-past-the-start",
+       "41 cm": "walks-past-the-start"
+      }
+     },
+     {
+      "id": "more",
+      "show": "A shape with 6 sides: 3 cm, 2 cm, 7 cm, 5 cm, 5 cm, 5 cm.",
+      "a": "27 cm",
+      "no": {
+       "22 cm": "leaves-a-side-out",
+       "30 cm": "walks-past-the-start"
+      }
+     },
+     {
+      "id": "tri",
+      "show": "A triangle: 8 cm, 6 cm, 9 cm.",
+      "a": "23 cm",
+      "no": {
+       "14 cm": "leaves-a-side-out",
+       "31 cm": "walks-past-the-start"
+      }
+     },
+     {
+      "id": "more",
+      "show": "A shape with 4 sides: 8 cm, 7 cm, 7 cm, 6 cm.",
+      "a": "28 cm",
+      "no": {
+       "22 cm": "leaves-a-side-out",
+       "21 cm": "leaves-a-side-out"
+      }
+     },
+     {
+      "id": "more",
+      "show": "A shape with 5 sides: 4 cm, 3 cm, 7 cm, 6 cm, 6 cm.",
+      "a": "26 cm",
+      "no": {
+       "30 cm": "walks-past-the-start",
+       "33 cm": "walks-past-the-start"
+      }
+     },
+     {
+      "id": "tri",
+      "show": "A triangle: 7 cm, 2 cm, 6 cm.",
+      "a": "15 cm",
+      "no": {
+       "22 cm": "walks-past-the-start",
+       "24 cm": "walks-past-the-start"
+      }
+     },
+     {
+      "id": "more",
+      "show": "A shape with 4 sides: 8 cm, 5 cm, 5 cm, 9 cm.",
+      "a": "27 cm",
+      "no": {
+       "18 cm": "leaves-a-side-out",
+       "22 cm": "leaves-a-side-out"
+      }
+     },
+     {
+      "id": "more",
+      "show": "A shape with 6 sides: 4 cm, 7 cm, 4 cm, 6 cm, 7 cm, 2 cm.",
+      "a": "30 cm",
+      "no": {
+       "28 cm": "leaves-a-side-out",
+       "34 cm": "walks-past-the-start"
+      }
+     },
+     {
+      "id": "tri",
+      "show": "A triangle: 9 cm, 9 cm, 3 cm.",
+      "a": "21 cm",
+      "no": {
+       "18 cm": "leaves-a-side-out",
+       "12 cm": "leaves-a-side-out"
+      }
+     },
+     {
+      "id": "more",
+      "show": "A shape with 4 sides: 8 cm, 8 cm, 3 cm, 4 cm.",
+      "a": "23 cm",
+      "no": {
+       "31 cm": "walks-past-the-start",
+       "39 cm": "walks-past-the-start"
+      }
+     },
+     {
+      "id": "more",
+      "show": "A shape with 5 sides: 6 cm, 4 cm, 2 cm, 6 cm, 6 cm.",
+      "a": "24 cm",
+      "no": {
+       "18 cm": "leaves-a-side-out",
+       "30 cm": "walks-past-the-start"
+      }
+     },
+     {
+      "id": "tri",
+      "show": "A triangle: 7 cm, 9 cm, 6 cm.",
+      "a": "22 cm",
+      "no": {
+       "16 cm": "leaves-a-side-out",
+       "29 cm": "walks-past-the-start"
+      }
+     },
+     {
+      "id": "more",
+      "show": "A shape with 4 sides: 6 cm, 4 cm, 8 cm, 6 cm.",
+      "a": "24 cm",
+      "no": {
+       "18 cm": "leaves-a-side-out",
+       "20 cm": "leaves-a-side-out"
+      }
+     },
+     {
+      "id": "more",
+      "show": "A shape with 6 sides: 2 cm, 6 cm, 7 cm, 2 cm, 7 cm, 5 cm.",
+      "a": "29 cm",
+      "no": {
+       "31 cm": "walks-past-the-start",
+       "37 cm": "walks-past-the-start"
+      }
+     },
+     {
+      "id": "tri",
+      "show": "A triangle: 9 cm, 3 cm, 7 cm.",
+      "a": "19 cm",
+      "no": {
+       "28 cm": "walks-past-the-start",
+       "31 cm": "walks-past-the-start"
+      }
+     },
+     {
+      "id": "more",
+      "show": "A shape with 4 sides: 9 cm, 6 cm, 2 cm, 6 cm.",
+      "a": "23 cm",
+      "no": {
+       "17 cm": "leaves-a-side-out",
+       "32 cm": "walks-past-the-start"
+      }
+     },
+     {
+      "id": "more",
+      "show": "A shape with 5 sides: 4 cm, 6 cm, 3 cm, 3 cm, 4 cm.",
+      "a": "20 cm",
+      "no": {
+       "16 cm": "leaves-a-side-out",
+       "14 cm": "leaves-a-side-out"
+      }
+     },
+     {
+      "id": "tri",
+      "show": "A triangle: 6 cm, 3 cm, 6 cm.",
+      "a": "15 cm",
+      "no": {
+       "9 cm": "leaves-a-side-out",
+       "12 cm": "leaves-a-side-out"
+      }
+     },
+     {
+      "id": "more",
+      "show": "A shape with 4 sides: 4 cm, 2 cm, 4 cm, 6 cm.",
+      "a": "16 cm",
+      "no": {
+       "20 cm": "walks-past-the-start",
+       "22 cm": "walks-past-the-start"
+      }
+     },
+     {
+      "id": "more",
+      "show": "A shape with 6 sides: 6 cm, 4 cm, 3 cm, 2 cm, 6 cm, 2 cm.",
+      "a": "23 cm",
+      "no": {
+       "21 cm": "leaves-a-side-out",
+       "29 cm": "walks-past-the-start"
+      }
+     },
+     {
+      "id": "tri",
+      "show": "A triangle: 4 cm, 7 cm, 8 cm.",
+      "a": "19 cm",
+      "no": {
+       "11 cm": "leaves-a-side-out",
+       "23 cm": "walks-past-the-start"
+      }
+     },
+     {
+      "id": "more",
+      "show": "A shape with 4 sides: 5 cm, 8 cm, 2 cm, 6 cm.",
+      "a": "21 cm",
+      "no": {
+       "15 cm": "leaves-a-side-out",
+       "13 cm": "leaves-a-side-out"
+      }
+     },
+     {
+      "id": "more",
+      "show": "A shape with 5 sides: 5 cm, 4 cm, 5 cm, 2 cm, 6 cm.",
+      "a": "22 cm",
+      "no": {
+       "27 cm": "walks-past-the-start",
+       "31 cm": "walks-past-the-start"
+      }
+     },
+     {
+      "id": "tri",
+      "show": "A triangle: 6 cm, 7 cm, 8 cm.",
+      "a": "21 cm",
+      "no": {
+       "27 cm": "walks-past-the-start",
+       "34 cm": "walks-past-the-start"
+      }
+     },
+     {
+      "id": "more",
+      "show": "A shape with 4 sides: 9 cm, 9 cm, 7 cm, 4 cm.",
+      "a": "29 cm",
+      "no": {
+       "25 cm": "leaves-a-side-out",
+       "20 cm": "leaves-a-side-out"
+      }
+     },
+     {
+      "id": "more",
+      "show": "A shape with 6 sides: 4 cm, 3 cm, 5 cm, 3 cm, 3 cm, 4 cm.",
+      "a": "22 cm",
+      "no": {
+       "18 cm": "leaves-a-side-out",
+       "26 cm": "walks-past-the-start"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "how-far-is-it-still",
+   "can": "still",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "still",
+    "items": [
+     {
+      "id": "left",
+      "show": "A triangle, every side 5 cm. The ant has walked 6 cm.",
+      "a": "9 cm",
+      "no": {
+       "15 cm": "gives-the-whole-way",
+       "6 cm": "repeats-a-number"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A square, every side 5 cm. The ant has walked 14 cm.",
+      "a": "6 cm",
+      "no": {
+       "20 cm": "gives-the-whole-way",
+       "14 cm": "repeats-a-number"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A shape with 5 sides, every side 5 cm. The ant has walked 14 cm.",
+      "a": "11 cm",
+      "no": {
+       "1 cm": "stops-at-the-next-corner",
+       "6 cm": "leaves-a-side-out"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A triangle, every side 6 cm. The ant has walked 13 cm.",
+      "a": "5 cm",
+      "no": {
+       "18 cm": "gives-the-whole-way",
+       "13 cm": "repeats-a-number"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A square, every side 6 cm. The ant has walked 13 cm.",
+      "a": "11 cm",
+      "no": {
+       "24 cm": "gives-the-whole-way",
+       "5 cm": "stops-at-the-next-corner"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A shape with 5 sides, every side 6 cm. The ant has walked 11 cm.",
+      "a": "19 cm",
+      "no": {
+       "30 cm": "gives-the-whole-way",
+       "13 cm": "leaves-a-side-out"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A triangle, every side 7 cm. The ant has walked 12 cm.",
+      "a": "9 cm",
+      "no": {
+       "12 cm": "repeats-a-number",
+       "2 cm": "stops-at-the-next-corner"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A square, every side 7 cm. The ant has walked 10 cm.",
+      "a": "18 cm",
+      "no": {
+       "4 cm": "stops-at-the-next-corner",
+       "11 cm": "leaves-a-side-out"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A shape with 5 sides, every side 7 cm. The ant has walked 25 cm.",
+      "a": "10 cm",
+      "no": {
+       "35 cm": "gives-the-whole-way",
+       "25 cm": "repeats-a-number"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A triangle, every side 8 cm. The ant has walked 9 cm.",
+      "a": "15 cm",
+      "no": {
+       "9 cm": "repeats-a-number",
+       "7 cm": "stops-at-the-next-corner"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A square, every side 8 cm. The ant has walked 23 cm.",
+      "a": "9 cm",
+      "no": {
+       "32 cm": "gives-the-whole-way",
+       "1 cm": "stops-at-the-next-corner"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A shape with 5 sides, every side 8 cm. The ant has walked 22 cm.",
+      "a": "18 cm",
+      "no": {
+       "2 cm": "stops-at-the-next-corner",
+       "10 cm": "leaves-a-side-out"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A triangle, every side 9 cm. The ant has walked 19 cm.",
+      "a": "8 cm",
+      "no": {
+       "27 cm": "gives-the-whole-way",
+       "19 cm": "repeats-a-number"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A square, every side 9 cm. The ant has walked 20 cm.",
+      "a": "16 cm",
+      "no": {
+       "36 cm": "gives-the-whole-way",
+       "20 cm": "repeats-a-number"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A shape with 5 sides, every side 9 cm. The ant has walked 16 cm.",
+      "a": "29 cm",
+      "no": {
+       "45 cm": "gives-the-whole-way",
+       "20 cm": "leaves-a-side-out"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A triangle, every side 10 cm. The ant has walked 17 cm.",
+      "a": "13 cm",
+      "no": {
+       "30 cm": "gives-the-whole-way",
+       "17 cm": "repeats-a-number"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A square, every side 10 cm. The ant has walked 14 cm.",
+      "a": "26 cm",
+      "no": {
+       "6 cm": "stops-at-the-next-corner",
+       "16 cm": "leaves-a-side-out"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A shape with 5 sides, every side 10 cm. The ant has walked 36 cm.",
+      "a": "14 cm",
+      "no": {
+       "50 cm": "gives-the-whole-way",
+       "36 cm": "repeats-a-number"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A triangle, every side 4 cm. The ant has walked 5 cm.",
+      "a": "7 cm",
+      "no": {
+       "5 cm": "repeats-a-number",
+       "3 cm": "stops-at-the-next-corner"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A square, every side 4 cm. The ant has walked 13 cm.",
+      "a": "3 cm",
+      "no": {
+       "16 cm": "gives-the-whole-way",
+       "13 cm": "repeats-a-number"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A shape with 5 sides, every side 4 cm. The ant has walked 11 cm.",
+      "a": "9 cm",
+      "no": {
+       "1 cm": "stops-at-the-next-corner",
+       "5 cm": "leaves-a-side-out"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A triangle, every side 12 cm. The ant has walked 26 cm.",
+      "a": "10 cm",
+      "no": {
+       "36 cm": "gives-the-whole-way",
+       "26 cm": "repeats-a-number"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A square, every side 12 cm. The ant has walked 26 cm.",
+      "a": "22 cm",
+      "no": {
+       "26 cm": "repeats-a-number",
+       "10 cm": "stops-at-the-next-corner"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A shape with 5 sides, every side 12 cm. The ant has walked 21 cm.",
+      "a": "39 cm",
+      "no": {
+       "60 cm": "gives-the-whole-way",
+       "27 cm": "leaves-a-side-out"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A triangle, every side 11 cm. The ant has walked 18 cm.",
+      "a": "15 cm",
+      "no": {
+       "18 cm": "repeats-a-number",
+       "4 cm": "stops-at-the-next-corner"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A square, every side 11 cm. The ant has walked 15 cm.",
+      "a": "29 cm",
+      "no": {
+       "7 cm": "stops-at-the-next-corner",
+       "18 cm": "leaves-a-side-out"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A shape with 5 sides, every side 11 cm. The ant has walked 40 cm.",
+      "a": "15 cm",
+      "no": {
+       "55 cm": "gives-the-whole-way",
+       "40 cm": "repeats-a-number"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A triangle, every side 3 cm. The ant has walked 4 cm.",
+      "a": "5 cm",
+      "no": {
+       "4 cm": "repeats-a-number",
+       "2 cm": "stops-at-the-next-corner"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A square, every side 3 cm. The ant has walked 10 cm.",
+      "a": "2 cm",
+      "no": {
+       "12 cm": "gives-the-whole-way",
+       "10 cm": "repeats-a-number"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A shape with 5 sides, every side 3 cm. The ant has walked 8 cm.",
+      "a": "7 cm",
+      "no": {
+       "1 cm": "stops-at-the-next-corner",
+       "4 cm": "leaves-a-side-out"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A triangle, every side 15 cm. The ant has walked 32 cm.",
+      "a": "13 cm",
+      "no": {
+       "45 cm": "gives-the-whole-way",
+       "32 cm": "repeats-a-number"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A square, every side 15 cm. The ant has walked 33 cm.",
+      "a": "27 cm",
+      "no": {
+       "60 cm": "gives-the-whole-way",
+       "12 cm": "stops-at-the-next-corner"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A shape with 5 sides, every side 15 cm. The ant has walked 26 cm.",
+      "a": "49 cm",
+      "no": {
+       "75 cm": "gives-the-whole-way",
+       "34 cm": "leaves-a-side-out"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "walk-the-tape",
+   "can": "body",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a triangle",
+      "n": "3"
+     },
+     {
+      "s": "a rectangle, longer than wide",
+      "n": "4"
+     },
+     {
+      "s": "a fat letter L",
+      "n": "6"
+     }
+    ]
+   },
+   "materials": "tape that comes off the floor easily | a free piece of floor | paper and pencil",
+   "setup": "you tape this shape on the floor, each side at least three of your child’s shoes long: {s} | choose a corner for the start and mark it",
+   "ask": "say: walk along the tape once around, heel to toe, and count your steps | ask before: which side will take the most steps? | child counts each side alone, you write the numbers | ask: how many steps is it all the way around? how do you know that you are done? | there should be {n} numbers | then: would it change if you started at another corner?",
+   "watch": [
+    {
+     "see": "adds all {n} numbers and stops at the start",
+     "means": "has the idea of once around",
+     "next": "ask: how many steps for two times around?"
+    },
+    {
+     "see": "goes on past the start",
+     "means": "may be counting, not looking for the start",
+     "next": "put a toy on the start corner"
+    },
+    {
+     "see": "steps across the inside",
+     "means": "may think of the space, not of the edge",
+     "next": "say: the ant may only walk on the tape"
+    },
+    {
+     "see": "gets another number the second time",
+     "means": "normal: steps are not all alike",
+     "next": "ask: what could we use that is always the same length?"
+    }
+   ],
+   "safety": "clear the floor around the tape; take the tape off afterward, since loose ends can trip somebody"
+  },
+  {
+   "id": "small-shape-long-walk",
+   "can": "longer",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a square, 4 by 4",
+      "b": "a comb: a bottom row of 5 squares, and on squares 1, 3 and 5 a tooth of 3 more squares each",
+      "x": "the square has 16 squares inside and 16 steps around; the comb has 14 inside and 30 around",
+      "y": "the comb"
+     },
+     {
+      "a": "a rectangle, 3 by 2",
+      "b": "a plus sign made of 5 squares",
+      "x": "the rectangle has 6 squares inside and 10 steps around; the plus sign has 5 inside and 12 around",
+      "y": "the plus sign"
+     },
+     {
+      "a": "a rectangle, 5 by 1",
+      "b": "stairs: 3 squares at the bottom, 2 on them, 1 on top, all starting at the left",
+      "x": "the rectangle has 5 squares inside and 12 steps around; the stairs have 6 inside and also 12 around",
+      "y": "neither: it is the same"
+     }
+    ]
+   },
+   "materials": "squared paper, large squares | two pencils of different colors",
+   "setup": "draw both on the lines: first {a}; second {b}",
+   "ask": "ask before counting: an ant walks around each one; which walk is longer? make a mark on your guess | then: go around with the colored pencil, one step for each side of a small square, and count | then count the squares inside | answer, the longer walk: {y} | {x} | ask: how can that be?",
+   "watch": [
+    {
+     "see": "says that bends make the edge longer, or that squares inside do not tell the walk",
+     "means": "keeps edge and inside apart",
+     "next": "ask: can you draw two shapes with 8 squares each, one with a short walk and one with a long walk?"
+    },
+    {
+     "see": "chooses the one that looks larger",
+     "means": "a very common first guess",
+     "next": "let the ant walk both, with a finger"
+    },
+    {
+     "see": "counts squares when you ask for steps",
+     "means": "may mix the inside with the edge",
+     "next": "say: a step is one side of a square, on the line"
+    },
+    {
+     "see": "misses steps inside a bend",
+     "means": "easy to do",
+     "next": "mark the start and color every step"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "does-this-line-count",
+   "can": "counts",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "a rectangle, with a line inside from corner to corner",
+      "a": "the slanted line does not count: it lies inside"
+     },
+     {
+      "d": "a square with a smaller square drawn inside it, not touching",
+      "a": "only the outer square counts for the way around the large one"
+     },
+     {
+      "d": "a house: a square with a pointed roof on it, and a line between them",
+      "a": "the line between house and roof does not count: it lies inside"
+     }
+    ]
+   },
+   "materials": "paper | pencil | ruler",
+   "setup": "draw this, about as large as your hand: {d}",
+   "ask": "say: Mia wants to know the way around the whole shape; she added every line she saw | ask: is that right? which lines would the ant walk on? | child goes over them in color | answer: {a} | then child draws a shape with a line that is only there to fool you",
+   "watch": [
+    {
+     "see": "colors only the outer edge and says why",
+     "means": "knows what the edge is",
+     "next": "ask: could a line inside ever be a part of the walk? around which shape?"
+    },
+    {
+     "see": "colors every line",
+     "means": "may take perimeter for all the lines of a drawing",
+     "next": "cut the shape out: what do your fingers feel when they go around?"
+    },
+    {
+     "see": "says that the inner line is the way around another, smaller shape",
+     "means": "true, and a good thought",
+     "next": "ask: around which shape would that be?"
+    }
+   ],
+   "safety": "if you cut the shape out: blunt scissors, sitting down; put them away after"
+  }
+ ],
+ "left_out": {
+  "rectangles on squared paper": "perimeter-finding-3rd",
+  "opposite sides are alike": "perimeter-rectangles-2nd"
+ },
+ "sources": [
+  "https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=57309&section=3"
+ ]
+}

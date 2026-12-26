@@ -1,0 +1,195 @@
+{
+ "title": "Letting heat and electricity through",
+ "intro": "Your child is learning that some materials let heat or electricity through easily and others hardly, and why makers put them side by side.",
+ "errors": {
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Ask, \"What made you choose that one?\""
+  },
+  "other-guess": {
+   "means": "This may be a guess, or a word that is new to your child.",
+   "next": "Ask, \"Which words in the story helped you?\""
+  },
+  "heat-or-current": {
+   "means": "Both use the word conductor, and your child may name heat for electricity or the other way round.",
+   "next": "Ask, \"What must get through here, or stay away?\""
+  },
+  "through-or-stop": {
+   "means": "Your child may be looking at the thing and not at the job of the part.",
+   "next": "Ask, \"What would go wrong if this part were made of the opposite?\""
+  },
+  "makes-warmth": {
+   "means": "A coat feels warm, and your child may think an insulator makes warmth or a conductor makes electricity.",
+   "next": "Put a thermometer in an empty mitten."
+  },
+  "stops-for-ever": {
+   "means": "A thermos seems to keep heat in for good.",
+   "next": "Ask, \"How is the drink the next day?\""
+  },
+  "only-warm-things": {
+   "means": "Blankets and coats come to mind, so your child may think insulators only keep things warm.",
+   "next": "Ask, \"Why is a cooler made of foam?\""
+  },
+  "metal-is-cold": {
+   "means": "Metal feels colder, and your child may take it to be colder than wood in the same room.",
+   "next": "Measure both with one thermometer."
+  },
+  "risks-it": {
+   "means": "Your child is curious and may want to try it near an outlet, a cord or a hot pan.",
+   "next": "Say, \"Never. Tell a grown-up. That electricity can kill.\""
+  }
+ },
+ "tasks": {
+  "what-is-this-part-for": {
+   "title": "What is this part for?",
+   "about": "This checks whether your child can say whether a part should let heat or electricity through or hold it back."
+  },
+  "both-kinds": {
+   "title": "Both kinds",
+   "about": "This checks whether your child can explain things where conductors and insulators work together."
+  },
+  "two-stuffs-one-thing": {
+   "title": "Two materials, one thing",
+   "materials": "You need paper, two colored pencils and a picture of {thing}, or the thing itself, cold and not plugged in, which you hold and your child only looks at.",
+   "setup": "Nothing is opened, bent or taken apart.",
+   "say": "Your child draws it large. Say, \"One color for what lets through, the other for what holds back.\" Ask for each colored part, \"Is it about heat or about electricity?\" Answer: {ans}. Ask, \"What would happen if you swapped the two colors?\" Then ask, \"Do you know another thing built like this?\"",
+   "watch": [
+    {
+     "see": "Says for each part both what and why.",
+     "means": "Your child thinks in jobs.",
+     "next": "Ask, \"Is there a part that does both jobs?\""
+    },
+    {
+     "see": "Mixes up heat and electricity.",
+     "means": "One word is used for both.",
+     "next": "Ask, \"What must not reach your hand here?\""
+    },
+    {
+     "see": "Says the plastic is there to look nice.",
+     "means": "That is also true.",
+     "next": "Ask, \"And if it were painted metal?\""
+    },
+    {
+     "see": "Wants to look inside.",
+     "means": "Your child is curious, and this is dangerous.",
+     "next": "Say, \"We use a picture. Nobody opens things that run on electricity.\""
+    }
+   ],
+   "safety": "Pictures are best. No cord, plug or outlet is touched, and nothing is opened: electricity from an outlet can kill. No hot pan, iron or stove: things are cold and put away."
+  },
+  "best-coat-for-a-cold-cup": {
+   "title": "Best coat for a cold cup",
+   "materials": "You need three equal plastic cups with lids, cold water with one ice cube in each, {coats}, tape and a kitchen or room thermometer that may get wet.",
+   "setup": "Wrap two cups, each in its own coat, sides and lid. The third stays bare. Same water, same ice, same place, lids on.",
+   "say": "Ask before, \"In which cup will the water be coldest after an hour?\" Measure at the start and after 30 and 60 minutes, and stir first. Usual result: {r}, and the bare cup is often the warmest. Ask, \"Which way did the heat go?\" From the room into the cup. Ask, \"Would the same coat be best for warm cocoa?\" Yes, it slows heat both ways.",
+   "watch": [
+    {
+     "see": "Says that heat came in, not that cold went out.",
+     "means": "Your child has the hardest idea.",
+     "next": "Ask, \"And with cocoa, which way does it go?\""
+    },
+    {
+     "see": "Bets that the wool will warm the water.",
+     "means": "This is the usual idea.",
+     "next": "Let the thermometer decide."
+    },
+    {
+     "see": "Finds the numbers nearly equal.",
+     "means": "Cups are small and an hour is short.",
+     "next": "Use thicker coats, or wait another half hour."
+    },
+    {
+     "see": "Says foil must be best, since it feels cold.",
+     "means": "Feeling cold and keeping cold are two things.",
+     "next": "Ask, \"Why does it feel cold? Where does the heat of your hand go?\""
+    }
+   ],
+   "safety": "Use only a thermometer with colored alcohol or a digital one, no glass one with silver liquid: that is mercury. If one breaks: everyone and all pets leave the room at once, nobody walks through the drops, no child helps. A grown-up opens a window to the outside, shuts the door to the rest of the home, uses no vacuum and no broom, pours nothing down a drain, calls Poison Help 1-800-222-1222 and asks what to do. Stay beside your child at the water, and empty every tub, bowl and cup at once after. Never leave the water standing alone: a small child can drown even in a little water. Wipe the wet floor. Take ice from the freezer with a dry cloth or a spoon, not with a wet hand, and hold it only a moment in bare hands. Ice cubes are a choking risk for a child under 3 or one who mouths things. Use scissors with round tips: sit down, carry them with the blades closed in the palm, and have a grown-up in the room. A kitchen thermometer can have a sharp tip: you hold it, your child reads."
+  },
+  "sell-me-the-right-stuff": {
+   "title": "Sell me the right stuff",
+   "materials": "You need paper and a pencil.",
+   "setup": "Say, \"Design {job}. You may use steel, copper, wood, plastic, rubber, foam, wool and glass.\"",
+   "say": "Your child draws it and writes a material on each part. Ask, \"Where must something get through? Where not? Heat or electricity?\" You play a worried buyer: \"{worry}\" One good answer: {ans}.",
+   "watch": [
+    {
+     "see": "Answers the worry with a material and its property.",
+     "means": "Your child can use the idea.",
+     "next": "Ask, \"What is bad about your choice?\" Every material has a weak side."
+    },
+    {
+     "see": "Uses metal everywhere.",
+     "means": "Metal is strong.",
+     "next": "Ask, \"Where will the hand be?\""
+    },
+    {
+     "see": "Forgets the air.",
+     "means": "Nobody sees it.",
+     "next": "Say, \"One more material is free: still air.\""
+    },
+    {
+     "see": "Wants to build it.",
+     "means": "That is fine for models.",
+     "next": "Build it from cardboard, with no heat and no battery."
+    }
+   ],
+   "safety": "This is drawing only: nothing is heated, and nothing is joined to a battery or an outlet."
+  }
+ },
+ "lines": {
+  "part": "What is the job of this part? Tap one. Then tap the check mark.",
+  "part.hc": "Metal passes heat on quickly, and here that is wanted.",
+  "part.hi": "The stuff, or the air in it, passes heat on only slowly.",
+  "part.ec": "Metal lets electricity through easily, and here that is wanted.",
+  "part.ei": "Plastic, rubber, glass and china let hardly any electricity through.",
+  "part.r1": "The gas between the panes passes heat on only slowly.",
+  "bth.cooler": "How can it do both? Tap one. Then tap the check mark.",
+  "bth.cooler.why": "Heat goes from warm to cool. Foam slows it, whichever way it goes.",
+  "bth.bench": "What does a thermometer show? Tap one. Then tap the check mark.",
+  "bth.bench.why": "Metal only feels colder, as it takes warmth away from your hand faster.",
+  "bth.cord": "What do you do? Tap one. Then tap the check mark.",
+  "bth.cord.why": "The coat was what held the electricity back. A bare wire can kill.",
+  "bth.thermos": "How is it the next evening? Tap one. Then tap the check mark.",
+  "bth.thermos.why": "An insulator slows heat. It does not stop it.",
+  "bth.pan": "Why not wood for both? Tap one. Then tap the check mark.",
+  "bth.pan.why": "The bottom should let heat through, the handle should not. And wood would burn.",
+  "bth.wool": "What does most of the work? Tap one. Then tap the check mark.",
+  "bth.wool.why": "Still air passes heat on very slowly.",
+  "bth.diamond": "What do we learn? Tap one. Then tap the check mark.",
+  "bth.diamond.why": "For metals they go together. Diamond is a famous exception.",
+  "bth.bulb": "What should she use? Tap one. Then tap the check mark.",
+  "bth.bulb.why": "Electricity needs a conductor all the way round.",
+  "bth.window": "Why? Tap one. Then tap the check mark.",
+  "bth.window.why": "Still air is a better insulator than glass.",
+  "bth.chip": "What is the block for? Tap one. Then tap the check mark.",
+  "bth.chip.why": "The metal takes the heat from the chip to the air.",
+  "bth.make": "What is wrong? Tap one. Then tap the check mark.",
+  "bth.make.why": "The electricity comes from a battery or a power plant.",
+  "bth.mug": "Why does that work so well? Tap one. Then tap the check mark.",
+  "bth.mug.why": "An empty gap has nothing in it that could pass the heat along.",
+  "bth.kettle": "Which two jobs does it do? Tap one. Then tap the check mark.",
+  "bth.kettle.why": "Plastic is an insulator for both.",
+  "bth.coats": "What do the two coats have in common? Tap one. Then tap the check mark.",
+  "bth.coats.why": "One holds electricity back, the other slows heat.",
+  "bth.iron": "What would a metal handle do? Tap one. Then tap the check mark.",
+  "bth.iron.why": "Metal passes heat on quickly. Plastic slows it.",
+  "bth.flask": "What do you say? Tap one. Then tap the check mark.",
+  "bth.flask.why": "It keeps cold drinks cold, too.",
+  "bth.mitt": "What do you tell him? Tap one. Then tap the check mark.",
+  "bth.mitt.why": "A mitt is made for heat. Electricity from an outlet can kill.",
+  "bth.days": "How is the milk at the end? Tap one. Then tap the check mark.",
+  "bth.days.why": "An insulator slows heat. It never stops it for good.",
+  "bth.copper": "Why is copper good for both? Tap one. Then tap the check mark.",
+  "bth.copper.why": "Most metals are conductors of both.",
+  "bth.pole": "What is their job? Tap one. Then tap the check mark.",
+  "bth.pole.why": "Glass is an insulator. Nobody climbs a tower.",
+  "bth.ofwhat": "What do you ask? Tap one. Then tap the check mark.",
+  "bth.ofwhat.why": "Diamond lets heat through very well, and electricity hardly at all.",
+  "bth.cups": "Which one do you take? Tap one. Then tap the check mark.",
+  "bth.cups.why": "Still air in foam is a very good insulator.",
+  "bth.body": "What if the body were metal as well? Tap one. Then tap the check mark.",
+  "bth.body.why": "The body must hold electricity back, so it is an insulator.",
+  "bth.peas": "What does the foam do? Tap one. Then tap the check mark.",
+  "bth.peas.why": "Heat goes from the warm air to the cold peas. Foam slows it."
+ }
+}

@@ -1,0 +1,1358 @@
+{
+ "topic": "writing-numerical-expressions",
+ "understand": {
+  "tell": "a line of numbers and signs tells what to do and in which order; you need not work it out",
+  "first": "what the words do first needs parentheses if the signs would do it later",
+  "none": "multiplying comes first anyway, so it needs none",
+  "from": "\"take 5 from 20\" starts with the 20",
+  "share": "3 × (12 + 8) is as much as 3 × 12 + 3 × 8: three times everything in the parentheses"
+ },
+ "can": {
+  "write": {
+   "claim": "produce",
+   "does": "finds the line that says what the words say"
+  },
+  "tell": {
+   "claim": "explain",
+   "does": "finds the words for a line"
+  },
+  "compare": {
+   "claim": "explain",
+   "does": "compares two lines without working them out"
+  },
+  "robot": {
+   "claim": "transfer",
+   "does": "gives orders so exact that a robot cannot go wrong"
+  },
+  "story": {
+   "claim": "transfer",
+   "does": "makes up a story for a line"
+  },
+  "big": {
+   "claim": "explain",
+   "does": "says how many times as large a line is, without working it out"
+  }
+ },
+ "errors": {
+  "leaves-the-parentheses-out": {
+   "looks": "writes the signs in the order of the words, without parentheses",
+   "suggests": "may think that a line is read from left to right",
+   "next": "ask: which part is done first if there are no parentheses?"
+  },
+  "puts-them-in-the-wrong-place": {
+   "looks": "puts parentheses around another part",
+   "suggests": "may know that they are needed, or may put them in every time",
+   "next": "underline what the words do first: only that goes inside"
+  },
+  "multiplies-one-only": {
+   "looks": "multiplies only one of the two numbers",
+   "suggests": "may stop at the first number",
+   "next": "ask: does the multiplying count for both?"
+  },
+  "mixes-up-the-numbers": {
+   "looks": "has a number in the wrong place",
+   "suggests": "may have read too fast",
+   "next": "touch each number in the words and in the line"
+  },
+  "turns-it-round": {
+   "looks": "writes the numbers of a minus the wrong way round",
+   "suggests": "may write them in the order of the words",
+   "next": "ask: which number do we start with, and which goes away?"
+  },
+  "does-not-see-the-parentheses": {
+   "looks": "reads the line as if there were no parentheses",
+   "suggests": "may see them as decoration",
+   "next": "cover all but the part in the parentheses: that is first"
+  },
+  "sees-parentheses-that-are-not-there": {
+   "looks": "reads the line as if there were parentheses",
+   "suggests": "may do the part it sees last, or adding, first",
+   "next": "multiplying first; plus and minus from left to right"
+  },
+  "reads-from-the-left": {
+   "looks": "reads from left to right",
+   "suggests": "may forget that multiplying goes first",
+   "next": "look for × before you begin"
+  },
+  "thinks-parentheses-do-nothing": {
+   "looks": "says that both are the same",
+   "suggests": "may see the same numbers and signs",
+   "next": "act it out: 3 bags with 5 nuts and 1 fig each, or 3 bags of 5 nuts and 1 fig"
+  },
+  "thinks-another-look-is-another-number": {
+   "looks": "says that one is more, though they are equal",
+   "suggests": "may compare how the lines look",
+   "next": "say what each line does: is anything added or left out?"
+  },
+  "compares-the-wrong-way": {
+   "looks": "sees the difference, but the wrong way",
+   "suggests": "may not ask what is multiplied or taken away",
+   "next": "try it with small, easy numbers"
+  }
+ },
+ "lines": {
+  "line.sumtimes": "Which line says the same?",
+  "line.sumtimes.why": "the adding comes first, so the sum needs parentheses",
+  "back.sumtimes": "Which words say the same?",
+  "line.timesadd": "Which line says the same?",
+  "line.timesadd.why": "the multiplying comes first anyway, so no parentheses are needed",
+  "back.timesadd": "Which words say the same?",
+  "line.diftimes": "Which line says the same?",
+  "line.diftimes.why": "the taking away comes first, so it needs parentheses",
+  "back.diftimes": "Which words say the same?",
+  "line.lesssum": "Which line says the same?",
+  "line.lesssum.why": "both numbers go away, so their sum stands in parentheses",
+  "back.lesssum": "Which words say the same?",
+  "line.lessless": "Which line says the same?",
+  "line.lessless.why": "plus and minus go from left to right, so no parentheses are needed",
+  "back.lessless": "Which words say the same?",
+  "line.lesstimes": "Which line says the same?",
+  "line.lesstimes.why": "the multiplying comes first anyway; the result is taken from the larger number",
+  "back.lesstimes": "Which words say the same?",
+  "back.sumtimes.why": "the parentheses come first: add, then multiply",
+  "back.timesadd.why": "no parentheses: the multiplying comes first",
+  "back.diftimes.why": "the parentheses come first: take away, then multiply",
+  "back.lesssum.why": "the parentheses come first: the sum is taken away as a whole",
+  "back.lessless.why": "plus and minus go from left to right",
+  "back.lesstimes.why": "no parentheses: the multiplying comes first, then its result is taken away",
+  "cmp": "Do not work them out. Which is more?",
+  "cmp.a": "look what the parentheses hold together, and what gets multiplied or taken away: the first ends up larger",
+  "cmp.b": "look what the parentheses hold together, and what gets multiplied or taken away: the second ends up larger",
+  "cmp.same": "written in another way, but the same is added, taken away or multiplied"
+ },
+ "tasks": [
+  {
+   "id": "from-words-to-signs",
+   "can": "write",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "line",
+    "items": [
+     {
+      "id": "sumtimes",
+      "show": "Add 2 and 9, then multiply by 5.",
+      "a": "(2 + 9) × 5",
+      "no": {
+       "(2 × 5) + 9": "multiplies-one-only",
+       "2 + 9 × 5": "leaves-the-parentheses-out"
+      }
+     },
+     {
+      "id": "timesadd",
+      "show": "Multiply 5 by 6, then add 8.",
+      "a": "5 × 6 + 8",
+      "no": {
+       "(5 + 8) × 6": "puts-them-in-the-wrong-place",
+       "5 + 8 × 6": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "diftimes",
+      "show": "Take 9 away from 26, then multiply by 3.",
+      "a": "(26 − 9) × 3",
+      "no": {
+       "(26 × 3) − 9": "multiplies-one-only",
+       "26 − 9 × 3": "leaves-the-parentheses-out"
+      }
+     },
+     {
+      "id": "lesssum",
+      "show": "Take the sum of 9 and 7 away from 19.",
+      "a": "19 − (9 + 7)",
+      "no": {
+       "9 + 7 − 19": "turns-it-round",
+       "19 − 9 + 7": "leaves-the-parentheses-out"
+      }
+     },
+     {
+      "id": "lessless",
+      "show": "Take 9 away from 22, then add 5.",
+      "a": "22 − 9 + 5",
+      "no": {
+       "(22 + 9) − 5": "mixes-up-the-numbers",
+       "(9 + 5) − 22": "turns-it-round"
+      }
+     },
+     {
+      "id": "lesstimes",
+      "show": "Take the product of 6 and 2 away from 32.",
+      "a": "32 − 6 × 2",
+      "no": {
+       "6 × (32 − 2)": "puts-them-in-the-wrong-place",
+       "(32 − 6) × 2": "puts-them-in-the-wrong-place"
+      }
+     },
+     {
+      "id": "sumtimes",
+      "show": "Multiply the sum of 9 and 3 by 6.",
+      "a": "(9 + 3) × 6",
+      "no": {
+       "(9 × 6) + 3": "multiplies-one-only",
+       "9 + 3 × 6": "leaves-the-parentheses-out"
+      }
+     },
+     {
+      "id": "timesadd",
+      "show": "Add 2 to the product of 7 and 6.",
+      "a": "7 × 6 + 2",
+      "no": {
+       "7 × (6 + 2)": "puts-them-in-the-wrong-place",
+       "(7 + 2) × 6": "puts-them-in-the-wrong-place"
+      }
+     },
+     {
+      "id": "diftimes",
+      "show": "4 times the difference between 16 and 5",
+      "a": "(16 − 5) × 4",
+      "no": {
+       "(16 × 4) − 5": "multiplies-one-only",
+       "16 − 5 × 4": "leaves-the-parentheses-out"
+      }
+     },
+     {
+      "id": "lesssum",
+      "show": "From 17, take away 5 and 4 together.",
+      "a": "17 − (5 + 4)",
+      "no": {
+       "(17 − 5) + 4": "puts-them-in-the-wrong-place",
+       "5 + 4 − 17": "turns-it-round"
+      }
+     },
+     {
+      "id": "lessless",
+      "show": "Add 5 to the difference between 24 and 7.",
+      "a": "24 − 7 + 5",
+      "no": {
+       "(7 + 5) − 24": "turns-it-round",
+       "24 − (7 + 5)": "puts-them-in-the-wrong-place"
+      }
+     },
+     {
+      "id": "lesstimes",
+      "show": "Multiply 5 by 4, then take the result away from 28.",
+      "a": "28 − 5 × 4",
+      "no": {
+       "(28 − 5) × 4": "puts-them-in-the-wrong-place",
+       "5 × 4 − 28": "turns-it-round"
+      }
+     },
+     {
+      "id": "sumtimes",
+      "show": "6 times the sum of 3 and 4",
+      "a": "(3 + 4) × 6",
+      "no": {
+       "3 + 4 × 6": "leaves-the-parentheses-out",
+       "(3 × 6) + 4": "multiplies-one-only"
+      }
+     },
+     {
+      "id": "timesadd",
+      "show": "5 more than 3 times 4",
+      "a": "3 × 4 + 5",
+      "no": {
+       "3 + 5 × 4": "mixes-up-the-numbers",
+       "(3 + 5) × 4": "puts-them-in-the-wrong-place"
+      }
+     },
+     {
+      "id": "diftimes",
+      "show": "Take 8 away from 20, then multiply by 2.",
+      "a": "(20 − 8) × 2",
+      "no": {
+       "20 − 8 × 2": "leaves-the-parentheses-out",
+       "(20 × 2) − 8": "multiplies-one-only"
+      }
+     },
+     {
+      "id": "lesssum",
+      "show": "Take the sum of 4 and 3 away from 12.",
+      "a": "12 − (4 + 3)",
+      "no": {
+       "4 + 3 − 12": "turns-it-round",
+       "(12 − 4) + 3": "puts-them-in-the-wrong-place"
+      }
+     },
+     {
+      "id": "lessless",
+      "show": "Take 5 away from 18, then add 4.",
+      "a": "18 − 5 + 4",
+      "no": {
+       "(5 + 4) − 18": "turns-it-round",
+       "(18 + 5) − 4": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "lesstimes",
+      "show": "Take the product of 9 and 4 away from 47.",
+      "a": "47 − 9 × 4",
+      "no": {
+       "9 × (47 − 4)": "puts-them-in-the-wrong-place",
+       "9 × 4 − 47": "turns-it-round"
+      }
+     },
+     {
+      "id": "sumtimes",
+      "show": "Add 2 and 5, then multiply by 6.",
+      "a": "(2 + 5) × 6",
+      "no": {
+       "2 + 5 × 6": "leaves-the-parentheses-out",
+       "(2 × 6) + 5": "multiplies-one-only"
+      }
+     },
+     {
+      "id": "timesadd",
+      "show": "Multiply 8 by 5, then add 7.",
+      "a": "8 × 5 + 7",
+      "no": {
+       "8 × (5 + 7)": "puts-them-in-the-wrong-place",
+       "(8 + 7) × 5": "puts-them-in-the-wrong-place"
+      }
+     },
+     {
+      "id": "diftimes",
+      "show": "3 times the difference between 16 and 2",
+      "a": "(16 − 2) × 3",
+      "no": {
+       "(16 × 3) − 2": "multiplies-one-only",
+       "16 − 2 × 3": "leaves-the-parentheses-out"
+      }
+     },
+     {
+      "id": "lesssum",
+      "show": "From 15, take away 4 and 3 together.",
+      "a": "15 − (4 + 3)",
+      "no": {
+       "(15 − 4) + 3": "puts-them-in-the-wrong-place",
+       "4 + 3 − 15": "turns-it-round"
+      }
+     },
+     {
+      "id": "lessless",
+      "show": "Add 2 to the difference between 17 and 7.",
+      "a": "17 − 7 + 2",
+      "no": {
+       "17 − (7 + 2)": "puts-them-in-the-wrong-place",
+       "(17 + 7) − 2": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "lesstimes",
+      "show": "Multiply 8 by 2, then take the result away from 26.",
+      "a": "26 − 8 × 2",
+      "no": {
+       "8 × (26 − 2)": "puts-them-in-the-wrong-place",
+       "8 × 2 − 26": "turns-it-round"
+      }
+     },
+     {
+      "id": "sumtimes",
+      "show": "Multiply the sum of 4 and 5 by 2.",
+      "a": "(4 + 5) × 2",
+      "no": {
+       "(4 × 2) + 5": "multiplies-one-only",
+       "4 + 5 × 2": "leaves-the-parentheses-out"
+      }
+     },
+     {
+      "id": "timesadd",
+      "show": "Add 3 to the product of 5 and 6.",
+      "a": "5 × 6 + 3",
+      "no": {
+       "5 + 3 × 6": "mixes-up-the-numbers",
+       "(5 + 3) × 6": "puts-them-in-the-wrong-place"
+      }
+     },
+     {
+      "id": "diftimes",
+      "show": "Take 8 away from 19, then multiply by 3.",
+      "a": "(19 − 8) × 3",
+      "no": {
+       "19 − 8 × 3": "leaves-the-parentheses-out",
+       "(19 × 3) − 8": "multiplies-one-only"
+      }
+     },
+     {
+      "id": "lesssum",
+      "show": "Take the sum of 8 and 5 away from 21.",
+      "a": "21 − (8 + 5)",
+      "no": {
+       "(21 − 8) + 5": "puts-them-in-the-wrong-place",
+       "8 + 5 − 21": "turns-it-round"
+      }
+     },
+     {
+      "id": "lessless",
+      "show": "Take 3 away from 19, then add 7.",
+      "a": "19 − 3 + 7",
+      "no": {
+       "(3 + 7) − 19": "turns-it-round",
+       "19 − (3 + 7)": "puts-them-in-the-wrong-place"
+      }
+     },
+     {
+      "id": "lesstimes",
+      "show": "Take the product of 2 and 6 away from 16.",
+      "a": "16 − 2 × 6",
+      "no": {
+       "2 × (16 − 6)": "puts-them-in-the-wrong-place",
+       "2 × 6 − 16": "turns-it-round"
+      }
+     },
+     {
+      "id": "sumtimes",
+      "show": "5 times the sum of 4 and 8",
+      "a": "(4 + 8) × 5",
+      "no": {
+       "4 + 8 × 5": "leaves-the-parentheses-out",
+       "(4 × 5) + 8": "multiplies-one-only"
+      }
+     },
+     {
+      "id": "timesadd",
+      "show": "4 more than 2 times 6",
+      "a": "2 × 6 + 4",
+      "no": {
+       "2 + 4 × 6": "mixes-up-the-numbers",
+       "(2 + 4) × 6": "puts-them-in-the-wrong-place"
+      }
+     },
+     {
+      "id": "diftimes",
+      "show": "4 times the difference between 22 and 6",
+      "a": "(22 − 6) × 4",
+      "no": {
+       "(22 × 4) − 6": "multiplies-one-only",
+       "22 − 6 × 4": "leaves-the-parentheses-out"
+      }
+     },
+     {
+      "id": "lesssum",
+      "show": "From 13, take away 6 and 4 together.",
+      "a": "13 − (6 + 4)",
+      "no": {
+       "6 + 4 − 13": "turns-it-round",
+       "13 − 6 + 4": "leaves-the-parentheses-out"
+      }
+     },
+     {
+      "id": "lessless",
+      "show": "Add 4 to the difference between 17 and 7.",
+      "a": "17 − 7 + 4",
+      "no": {
+       "(17 + 7) − 4": "mixes-up-the-numbers",
+       "(7 + 4) − 17": "turns-it-round"
+      }
+     },
+     {
+      "id": "lesstimes",
+      "show": "Multiply 8 by 4, then take the result away from 50.",
+      "a": "50 − 8 × 4",
+      "no": {
+       "8 × 4 − 50": "turns-it-round",
+       "(50 − 8) × 4": "puts-them-in-the-wrong-place"
+      }
+     },
+     {
+      "id": "sumtimes",
+      "show": "Add 6 and 4, then multiply by 2.",
+      "a": "(6 + 4) × 2",
+      "no": {
+       "(6 × 2) + 4": "multiplies-one-only",
+       "6 + 4 × 2": "leaves-the-parentheses-out"
+      }
+     },
+     {
+      "id": "timesadd",
+      "show": "Multiply 5 by 6, then add 9.",
+      "a": "5 × 6 + 9",
+      "no": {
+       "5 + 9 × 6": "mixes-up-the-numbers",
+       "(5 + 9) × 6": "puts-them-in-the-wrong-place"
+      }
+     },
+     {
+      "id": "diftimes",
+      "show": "Take 3 away from 20, then multiply by 5.",
+      "a": "(20 − 3) × 5",
+      "no": {
+       "(20 × 5) − 3": "multiplies-one-only",
+       "20 − (3 × 5)": "puts-them-in-the-wrong-place"
+      }
+     },
+     {
+      "id": "lesssum",
+      "show": "Take the sum of 7 and 5 away from 16.",
+      "a": "16 − (7 + 5)",
+      "no": {
+       "7 + 5 − 16": "turns-it-round",
+       "16 − 7 + 5": "leaves-the-parentheses-out"
+      }
+     },
+     {
+      "id": "lessless",
+      "show": "Take 7 away from 21, then add 9.",
+      "a": "21 − 7 + 9",
+      "no": {
+       "(21 + 7) − 9": "mixes-up-the-numbers",
+       "21 − (7 + 9)": "puts-them-in-the-wrong-place"
+      }
+     },
+     {
+      "id": "lesstimes",
+      "show": "Take the product of 2 and 5 away from 30.",
+      "a": "30 − 2 × 5",
+      "no": {
+       "2 × 5 − 30": "turns-it-round",
+       "2 × (30 − 5)": "puts-them-in-the-wrong-place"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "from-signs-to-words",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "back",
+    "items": [
+     {
+      "id": "sumtimes",
+      "show": "(3 + 8) × 6",
+      "a": "Add 3 and 8, then multiply by 6.",
+      "no": {
+       "Multiply 8 by 6, then add 3.": "does-not-see-the-parentheses",
+       "Multiply 3 by 6, then add 8.": "multiplies-one-only"
+      }
+     },
+     {
+      "id": "timesadd",
+      "show": "9 × 2 + 4",
+      "a": "Multiply 9 by 2, then add 4.",
+      "no": {
+       "Add 2 and 4, then multiply by 9.": "sees-parentheses-that-are-not-there",
+       "Add 9 and 4, then multiply by 2.": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "diftimes",
+      "show": "(20 − 9) × 6",
+      "a": "Take 9 from 20, then multiply by 6.",
+      "no": {
+       "Multiply 9 by 6, then take it from 20.": "does-not-see-the-parentheses",
+       "Multiply 20 by 6, then take away 9.": "multiplies-one-only"
+      }
+     },
+     {
+      "id": "lesssum",
+      "show": "11 − (4 + 5)",
+      "a": "Add 4 and 5, then take it from 11.",
+      "no": {
+       "Take 4 from 11, then add 5.": "does-not-see-the-parentheses",
+       "Add 11 and 4, then take away 5.": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "lessless",
+      "show": "11 − 6 + 3",
+      "a": "Take 6 from 11, then add 3.",
+      "no": {
+       "Add 6 and 3, then take it from 11.": "sees-parentheses-that-are-not-there",
+       "Take 3 from 11, then add 6.": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "lesstimes",
+      "show": "47 − 7 × 4",
+      "a": "Multiply 7 by 4, then take it from 47.",
+      "no": {
+       "Take 7 from 47, then multiply by 4.": "reads-from-the-left",
+       "Take 4 from 47, then multiply by 7.": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "sumtimes",
+      "show": "(8 + 7) × 2",
+      "a": "Add 8 and 7, then multiply by 2.",
+      "no": {
+       "Multiply 7 by 2, then add 8.": "does-not-see-the-parentheses",
+       "Multiply 8 by 2, then add 7.": "multiplies-one-only"
+      }
+     },
+     {
+      "id": "timesadd",
+      "show": "8 × 6 + 3",
+      "a": "Multiply 8 by 6, then add 3.",
+      "no": {
+       "Add 6 and 3, then multiply by 8.": "sees-parentheses-that-are-not-there",
+       "Add 8 and 3, then multiply by 6.": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "diftimes",
+      "show": "(16 − 8) × 2",
+      "a": "Take 8 from 16, then multiply by 2.",
+      "no": {
+       "Multiply 8 by 2, then take it from 16.": "does-not-see-the-parentheses",
+       "Multiply 16 by 2, then take away 8.": "multiplies-one-only"
+      }
+     },
+     {
+      "id": "lesssum",
+      "show": "16 − (2 + 6)",
+      "a": "Add 2 and 6, then take it from 16.",
+      "no": {
+       "Take 2 from 16, then add 6.": "does-not-see-the-parentheses",
+       "Add 16 and 2, then take away 6.": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "lessless",
+      "show": "24 − 9 + 4",
+      "a": "Take 9 from 24, then add 4.",
+      "no": {
+       "Add 9 and 4, then take it from 24.": "sees-parentheses-that-are-not-there",
+       "Take 4 from 24, then add 9.": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "lesstimes",
+      "show": "37 − 4 × 5",
+      "a": "Multiply 4 by 5, then take it from 37.",
+      "no": {
+       "Take 4 from 37, then multiply by 5.": "reads-from-the-left",
+       "Take 5 from 37, then multiply by 4.": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "sumtimes",
+      "show": "(8 + 5) × 6",
+      "a": "Add 8 and 5, then multiply by 6.",
+      "no": {
+       "Multiply 5 by 6, then add 8.": "does-not-see-the-parentheses",
+       "Multiply 8 by 6, then add 5.": "multiplies-one-only"
+      }
+     },
+     {
+      "id": "timesadd",
+      "show": "4 × 6 + 2",
+      "a": "Multiply 4 by 6, then add 2.",
+      "no": {
+       "Add 6 and 2, then multiply by 4.": "sees-parentheses-that-are-not-there",
+       "Add 4 and 2, then multiply by 6.": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "diftimes",
+      "show": "(22 − 5) × 2",
+      "a": "Take 5 from 22, then multiply by 2.",
+      "no": {
+       "Multiply 5 by 2, then take it from 22.": "does-not-see-the-parentheses",
+       "Multiply 22 by 2, then take away 5.": "multiplies-one-only"
+      }
+     },
+     {
+      "id": "lesssum",
+      "show": "16 − (4 + 8)",
+      "a": "Add 4 and 8, then take it from 16.",
+      "no": {
+       "Take 4 from 16, then add 8.": "does-not-see-the-parentheses",
+       "Add 16 and 4, then take away 8.": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "lessless",
+      "show": "19 − 9 + 8",
+      "a": "Take 9 from 19, then add 8.",
+      "no": {
+       "Add 9 and 8, then take it from 19.": "sees-parentheses-that-are-not-there",
+       "Take 8 from 19, then add 9.": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "lesstimes",
+      "show": "44 − 7 × 5",
+      "a": "Multiply 7 by 5, then take it from 44.",
+      "no": {
+       "Take 7 from 44, then multiply by 5.": "reads-from-the-left",
+       "Take 5 from 44, then multiply by 7.": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "sumtimes",
+      "show": "(3 + 9) × 2",
+      "a": "Add 3 and 9, then multiply by 2.",
+      "no": {
+       "Multiply 9 by 2, then add 3.": "does-not-see-the-parentheses",
+       "Multiply 3 by 2, then add 9.": "multiplies-one-only"
+      }
+     },
+     {
+      "id": "timesadd",
+      "show": "9 × 2 + 7",
+      "a": "Multiply 9 by 2, then add 7.",
+      "no": {
+       "Add 2 and 7, then multiply by 9.": "sees-parentheses-that-are-not-there",
+       "Add 9 and 7, then multiply by 2.": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "diftimes",
+      "show": "(26 − 8) × 4",
+      "a": "Take 8 from 26, then multiply by 4.",
+      "no": {
+       "Multiply 8 by 4, then take it from 26.": "does-not-see-the-parentheses",
+       "Multiply 26 by 4, then take away 8.": "multiplies-one-only"
+      }
+     },
+     {
+      "id": "lesssum",
+      "show": "23 − (7 + 6)",
+      "a": "Add 7 and 6, then take it from 23.",
+      "no": {
+       "Take 7 from 23, then add 6.": "does-not-see-the-parentheses",
+       "Add 23 and 7, then take away 6.": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "lessless",
+      "show": "12 − 2 + 5",
+      "a": "Take 2 from 12, then add 5.",
+      "no": {
+       "Add 2 and 5, then take it from 12.": "sees-parentheses-that-are-not-there",
+       "Take 5 from 12, then add 2.": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "lesstimes",
+      "show": "63 − 9 × 6",
+      "a": "Multiply 9 by 6, then take it from 63.",
+      "no": {
+       "Take 9 from 63, then multiply by 6.": "reads-from-the-left",
+       "Take 6 from 63, then multiply by 9.": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "sumtimes",
+      "show": "(3 + 5) × 6",
+      "a": "Add 3 and 5, then multiply by 6.",
+      "no": {
+       "Multiply 5 by 6, then add 3.": "does-not-see-the-parentheses",
+       "Multiply 3 by 6, then add 5.": "multiplies-one-only"
+      }
+     },
+     {
+      "id": "timesadd",
+      "show": "9 × 4 + 6",
+      "a": "Multiply 9 by 4, then add 6.",
+      "no": {
+       "Add 4 and 6, then multiply by 9.": "sees-parentheses-that-are-not-there",
+       "Add 9 and 6, then multiply by 4.": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "diftimes",
+      "show": "(15 − 3) × 6",
+      "a": "Take 3 from 15, then multiply by 6.",
+      "no": {
+       "Multiply 3 by 6, then take it from 15.": "does-not-see-the-parentheses",
+       "Multiply 15 by 6, then take away 3.": "multiplies-one-only"
+      }
+     },
+     {
+      "id": "lesssum",
+      "show": "13 − (2 + 9)",
+      "a": "Add 2 and 9, then take it from 13.",
+      "no": {
+       "Take 2 from 13, then add 9.": "does-not-see-the-parentheses",
+       "Add 13 and 2, then take away 9.": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "lessless",
+      "show": "20 − 3 + 7",
+      "a": "Take 3 from 20, then add 7.",
+      "no": {
+       "Add 3 and 7, then take it from 20.": "sees-parentheses-that-are-not-there",
+       "Take 7 from 20, then add 3.": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "lesstimes",
+      "show": "46 − 8 × 5",
+      "a": "Multiply 8 by 5, then take it from 46.",
+      "no": {
+       "Take 8 from 46, then multiply by 5.": "reads-from-the-left",
+       "Take 5 from 46, then multiply by 8.": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "sumtimes",
+      "show": "(4 + 7) × 2",
+      "a": "Add 4 and 7, then multiply by 2.",
+      "no": {
+       "Multiply 7 by 2, then add 4.": "does-not-see-the-parentheses",
+       "Multiply 4 by 2, then add 7.": "multiplies-one-only"
+      }
+     },
+     {
+      "id": "timesadd",
+      "show": "6 × 5 + 9",
+      "a": "Multiply 6 by 5, then add 9.",
+      "no": {
+       "Add 5 and 9, then multiply by 6.": "sees-parentheses-that-are-not-there",
+       "Add 6 and 9, then multiply by 5.": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "diftimes",
+      "show": "(14 − 3) × 4",
+      "a": "Take 3 from 14, then multiply by 4.",
+      "no": {
+       "Multiply 3 by 4, then take it from 14.": "does-not-see-the-parentheses",
+       "Multiply 14 by 4, then take away 3.": "multiplies-one-only"
+      }
+     },
+     {
+      "id": "lesssum",
+      "show": "18 − (3 + 8)",
+      "a": "Add 3 and 8, then take it from 18.",
+      "no": {
+       "Take 3 from 18, then add 8.": "does-not-see-the-parentheses",
+       "Add 18 and 3, then take away 8.": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "lessless",
+      "show": "9 − 4 + 3",
+      "a": "Take 4 from 9, then add 3.",
+      "no": {
+       "Add 4 and 3, then take it from 9.": "sees-parentheses-that-are-not-there",
+       "Take 3 from 9, then add 4.": "mixes-up-the-numbers"
+      }
+     },
+     {
+      "id": "lesstimes",
+      "show": "55 − 8 × 6",
+      "a": "Multiply 8 by 6, then take it from 55.",
+      "no": {
+       "Take 8 from 55, then multiply by 6.": "reads-from-the-left",
+       "Take 6 from 55, then multiply by 8.": "mixes-up-the-numbers"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "more-less-or-the-same",
+   "can": "compare",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "cmp",
+    "groups": {
+     "a": "the first is more",
+     "same": "both are the same",
+     "b": "the second is more"
+    },
+    "items": [
+     {
+      "g": "a",
+      "t": "30 − 9 + 7 and 30 − (9 + 7)",
+      "e": {
+       "same": "thinks-parentheses-do-nothing",
+       "b": "compares-the-wrong-way"
+      }
+     },
+     {
+      "g": "a",
+      "t": "(40 + 4) × 5 and 40 + 4 × 5",
+      "e": {
+       "same": "thinks-parentheses-do-nothing",
+       "b": "compares-the-wrong-way"
+      }
+     },
+     {
+      "g": "a",
+      "t": "20 − 8 + 7 and 20 − (8 + 7)",
+      "e": {
+       "same": "thinks-parentheses-do-nothing",
+       "b": "compares-the-wrong-way"
+      }
+     },
+     {
+      "g": "a",
+      "t": "5 × (80 + 9) and 5 × 80 + 9",
+      "e": {
+       "same": "thinks-parentheses-do-nothing",
+       "b": "compares-the-wrong-way"
+      }
+     },
+     {
+      "g": "a",
+      "t": "7 × 30 − 9 and 7 × (30 − 9)",
+      "e": {
+       "same": "thinks-parentheses-do-nothing",
+       "b": "compares-the-wrong-way"
+      }
+     },
+     {
+      "g": "a",
+      "t": "(80 + 4) × 3 and 80 + 4 × 3",
+      "e": {
+       "same": "thinks-parentheses-do-nothing",
+       "b": "compares-the-wrong-way"
+      }
+     },
+     {
+      "g": "a",
+      "t": "9 × (30 + 2) and 9 × 30 + 2",
+      "e": {
+       "same": "thinks-parentheses-do-nothing",
+       "b": "compares-the-wrong-way"
+      }
+     },
+     {
+      "g": "a",
+      "t": "50 − 5 + 2 and 50 − (5 + 2)",
+      "e": {
+       "same": "thinks-parentheses-do-nothing",
+       "b": "compares-the-wrong-way"
+      }
+     },
+     {
+      "g": "a",
+      "t": "40 − 5 + 3 and 40 − (5 + 3)",
+      "e": {
+       "same": "thinks-parentheses-do-nothing",
+       "b": "compares-the-wrong-way"
+      }
+     },
+     {
+      "g": "a",
+      "t": "(80 + 6) × 7 and 80 + 6 × 7",
+      "e": {
+       "same": "thinks-parentheses-do-nothing",
+       "b": "compares-the-wrong-way"
+      }
+     },
+     {
+      "g": "a",
+      "t": "(30 + 9) × 8 and 30 + 9 × 8",
+      "e": {
+       "same": "thinks-parentheses-do-nothing",
+       "b": "compares-the-wrong-way"
+      }
+     },
+     {
+      "g": "a",
+      "t": "(30 + 9) × 2 and 30 + 9 × 2",
+      "e": {
+       "same": "thinks-parentheses-do-nothing",
+       "b": "compares-the-wrong-way"
+      }
+     },
+     {
+      "g": "a",
+      "t": "30 − 4 + 2 and 30 − (4 + 2)",
+      "e": {
+       "same": "thinks-parentheses-do-nothing",
+       "b": "compares-the-wrong-way"
+      }
+     },
+     {
+      "g": "same",
+      "t": "(20 + 4) + 5 and 20 + (4 + 5)",
+      "e": {
+       "a": "thinks-another-look-is-another-number",
+       "b": "thinks-another-look-is-another-number"
+      }
+     },
+     {
+      "g": "same",
+      "t": "7 × (50 + 6) and 7 × 50 + 7 × 6",
+      "e": {
+       "a": "thinks-another-look-is-another-number",
+       "b": "thinks-another-look-is-another-number"
+      }
+     },
+     {
+      "g": "same",
+      "t": "5 × (80 + 2) and 5 × 80 + 5 × 2",
+      "e": {
+       "a": "thinks-another-look-is-another-number",
+       "b": "thinks-another-look-is-another-number"
+      }
+     },
+     {
+      "g": "same",
+      "t": "6 × 20 − 6 × 3 and 6 × (20 − 3)",
+      "e": {
+       "a": "thinks-another-look-is-another-number",
+       "b": "thinks-another-look-is-another-number"
+      }
+     },
+     {
+      "g": "same",
+      "t": "(50 + 7) + 2 and 50 + (7 + 2)",
+      "e": {
+       "a": "thinks-another-look-is-another-number",
+       "b": "thinks-another-look-is-another-number"
+      }
+     },
+     {
+      "g": "same",
+      "t": "7 × 20 + 7 × 6 and 7 × (20 + 6)",
+      "e": {
+       "a": "thinks-another-look-is-another-number",
+       "b": "thinks-another-look-is-another-number"
+      }
+     },
+     {
+      "g": "same",
+      "t": "20 − 4 − 7 and 20 − (4 + 7)",
+      "e": {
+       "a": "thinks-another-look-is-another-number",
+       "b": "thinks-another-look-is-another-number"
+      }
+     },
+     {
+      "g": "same",
+      "t": "4 × (20 + 2) and 4 × 20 + 4 × 2",
+      "e": {
+       "a": "thinks-another-look-is-another-number",
+       "b": "thinks-another-look-is-another-number"
+      }
+     },
+     {
+      "g": "same",
+      "t": "5 × (50 + 2) and 5 × 50 + 5 × 2",
+      "e": {
+       "a": "thinks-another-look-is-another-number",
+       "b": "thinks-another-look-is-another-number"
+      }
+     },
+     {
+      "g": "same",
+      "t": "(50 + 7) + 8 and 50 + (7 + 8)",
+      "e": {
+       "a": "thinks-another-look-is-another-number",
+       "b": "thinks-another-look-is-another-number"
+      }
+     },
+     {
+      "g": "same",
+      "t": "(86 + 6) × 8 and 8 × (86 + 6)",
+      "e": {
+       "a": "thinks-another-look-is-another-number",
+       "b": "thinks-another-look-is-another-number"
+      }
+     },
+     {
+      "g": "same",
+      "t": "8 × 50 + 8 × 9 and 8 × (50 + 9)",
+      "e": {
+       "a": "thinks-another-look-is-another-number",
+       "b": "thinks-another-look-is-another-number"
+      }
+     },
+     {
+      "g": "same",
+      "t": "5 × (50 − 4) and 5 × 50 − 5 × 4",
+      "e": {
+       "a": "thinks-another-look-is-another-number",
+       "b": "thinks-another-look-is-another-number"
+      }
+     },
+     {
+      "g": "b",
+      "t": "20 + 5 × 8 and (20 + 5) × 8",
+      "e": {
+       "same": "thinks-parentheses-do-nothing",
+       "a": "compares-the-wrong-way"
+      }
+     },
+     {
+      "g": "b",
+      "t": "60 − (8 + 5) and 60 − 8 + 5",
+      "e": {
+       "same": "thinks-parentheses-do-nothing",
+       "a": "compares-the-wrong-way"
+      }
+     },
+     {
+      "g": "b",
+      "t": "2 × 20 + 8 and 2 × (20 + 8)",
+      "e": {
+       "same": "thinks-parentheses-do-nothing",
+       "a": "compares-the-wrong-way"
+      }
+     },
+     {
+      "g": "b",
+      "t": "20 − (7 + 9) and 20 − 7 + 9",
+      "e": {
+       "same": "thinks-parentheses-do-nothing",
+       "a": "compares-the-wrong-way"
+      }
+     },
+     {
+      "g": "b",
+      "t": "30 + 9 × 4 and (30 + 9) × 4",
+      "e": {
+       "same": "thinks-parentheses-do-nothing",
+       "a": "compares-the-wrong-way"
+      }
+     },
+     {
+      "g": "b",
+      "t": "9 × 50 + 5 and 9 × (50 + 5)",
+      "e": {
+       "same": "thinks-parentheses-do-nothing",
+       "a": "compares-the-wrong-way"
+      }
+     },
+     {
+      "g": "b",
+      "t": "2 × 80 + 6 and 2 × (80 + 6)",
+      "e": {
+       "same": "thinks-parentheses-do-nothing",
+       "a": "compares-the-wrong-way"
+      }
+     },
+     {
+      "g": "b",
+      "t": "50 − (6 + 5) and 50 − 6 + 5",
+      "e": {
+       "same": "thinks-parentheses-do-nothing",
+       "a": "compares-the-wrong-way"
+      }
+     },
+     {
+      "g": "b",
+      "t": "30 − (4 + 5) and 30 − 4 + 5",
+      "e": {
+       "same": "thinks-parentheses-do-nothing",
+       "a": "compares-the-wrong-way"
+      }
+     },
+     {
+      "g": "b",
+      "t": "20 + 3 × 2 and (20 + 3) × 2",
+      "e": {
+       "same": "thinks-parentheses-do-nothing",
+       "a": "compares-the-wrong-way"
+      }
+     },
+     {
+      "g": "b",
+      "t": "5 × (30 − 7) and 5 × 30 − 7",
+      "e": {
+       "same": "thinks-parentheses-do-nothing",
+       "a": "compares-the-wrong-way"
+      }
+     },
+     {
+      "g": "b",
+      "t": "40 − (9 + 2) and 40 − 9 + 2",
+      "e": {
+       "same": "thinks-parentheses-do-nothing",
+       "a": "compares-the-wrong-way"
+      }
+     },
+     {
+      "g": "b",
+      "t": "2 × 60 + 8 and 2 × (60 + 8)",
+      "e": {
+       "same": "thinks-parentheses-do-nothing",
+       "a": "compares-the-wrong-way"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "orders-for-a-robot",
+   "can": "robot",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "add 8 and 7, then double it",
+      "r": "(8 + 7) × 2 is 30",
+      "f": "8 + 7 × 2 gives 22"
+     },
+     {
+      "w": "take 6 from 20, then halve it",
+      "r": "(20 − 6) ÷ 2 is 7",
+      "f": "20 − 6 ÷ 2 gives 17"
+     },
+     {
+      "w": "take 6 and 3 together away from 20",
+      "r": "20 − (6 + 3) is 11",
+      "f": "20 − 6 + 3 gives 17"
+     }
+    ]
+   },
+   "materials": "paper slips | pencil",
+   "setup": "you are the robot: you know only the rules: parentheses first, then × and ÷, then + and −, from left to right",
+   "ask": "say to your child: I should {w}; write me the order on one line, signs and numbers only | you do exactly what the line says, aloud, step by step | right: {r} | without parentheses: {f} | if the wrong number comes out: child mends the line | then child thinks of an order of its own",
+   "watch": [
+    {
+     "see": "puts parentheses around what comes first",
+     "means": "knows what they are for",
+     "next": "ask: when would the robot do it right without them?"
+    },
+    {
+     "see": "writes the words down from left to right",
+     "means": "the usual slip",
+     "next": "let the robot do it, and compare with what was meant"
+    },
+    {
+     "see": "writes the first result, then goes on",
+     "means": "may know the way, but in two lines",
+     "next": "ask: how can you say all that in one line, without working anything out?"
+    },
+    {
+     "see": "puts parentheses everywhere",
+     "means": "not wrong if they fit; too many hide what matters",
+     "next": "ask: which ones could go, and nothing would change?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-story-for-each-line",
+   "can": "story",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "3 × (5 + 4)",
+      "b": "3 × 5 + 4",
+      "x": "3 bags, each with 5 apples and 4 plums: 27",
+      "y": "3 bags of 5 apples, and 4 loose ones: 19"
+     },
+     {
+      "a": "5 × 3 + 2",
+      "b": "5 × (3 + 2)",
+      "x": "5 rows of 3 chairs and 2 more chairs: 17",
+      "y": "5 rows, each with 3 red and 2 blue chairs: 25"
+     },
+     {
+      "a": "4 × 6 − 5",
+      "b": "4 × (6 − 5)",
+      "x": "4 boxes of 6 eggs, and 5 eggs broke in all: 19",
+      "y": "4 boxes of 6 eggs, and 5 broke in each: 4"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "write both lines: {a} and {b}",
+   "ask": "say: same numbers, but not the same story | child tells or draws a story for each | one for the first: {x} | one for the second: {y} | ask: what do the parentheses mean in your story?",
+   "watch": [
+    {
+     "see": "the parentheses become \"in each\"",
+     "means": "reads them as one thing that belongs together",
+     "next": "ask: how would you change the story, to turn one line into the other?"
+    },
+    {
+     "see": "tells the same story for both",
+     "means": "may not see what the parentheses do",
+     "next": "draw the bags: what is inside, what is outside?"
+    },
+    {
+     "see": "works both out and stops",
+     "means": "the numbers are right; the meaning is missing",
+     "next": "ask: that many of what?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "how-many-times-as-large",
+   "can": "big",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "3 × (18,932 + 921)",
+      "o": "18,932 + 921",
+      "a": "3 times as large"
+     },
+     {
+      "l": "(4,507 − 688) ÷ 2",
+      "o": "4,507 − 688",
+      "a": "half as large"
+     },
+     {
+      "l": "(2,345 + 678) × 10",
+      "o": "2,345 + 678",
+      "a": "10 times as large"
+     },
+     {
+      "l": "7,219 + 386 + 5",
+      "o": "7,219 + 386",
+      "a": "not a number of times: it is 5 more"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "write {o}, and under it {l}",
+   "ask": "say: do not work anything out | ask: how do the two compare? how do you see that? | answer: the longer line is {a} | then child writes a line that is 4 times as large as this one, without working it out",
+   "watch": [
+    {
+     "see": "treats the part in the parentheses as one thing",
+     "means": "ready for letters in place of numbers",
+     "next": "ask: would that be so with any other numbers inside?"
+    },
+    {
+     "see": "starts to work it out",
+     "means": "may think a line is always a job to do",
+     "next": "cover the numbers inside with a finger: call it \"the heap\""
+    },
+    {
+     "see": "mixes up \"5 more\" and \"5 times\"",
+     "means": "very common",
+     "next": "ask: what happens to a heap of 10?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "working lines out": "evaluating-expressions-with-grouping and order-of-operations"
+ },
+ "sources": [
+  "https://tasks.illustrativemathematics.org/content-standards/5/OA/A/2/tasks/556.html"
+ ]
+}

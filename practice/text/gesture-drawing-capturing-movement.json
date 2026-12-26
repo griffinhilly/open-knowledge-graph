@@ -1,0 +1,104 @@
+{
+ "title": "Drawing movement",
+ "intro": "Your child is learning that a gesture drawing catches what a body is doing, not what it looks like. One long curve through the whole movement comes first, and the rest hangs on it.",
+ "errors": {
+  "thinks-it-can-stay": {
+   "means": "Your child may be looking at one part of the body only.",
+   "next": "Point to what carries the body. Ask, \"Could it stay like this?\""
+  },
+  "thinks-it-will-move": {
+   "means": "A bent back or a raised arm looks lively, so your child may take a steady body for a moving one.",
+   "next": "Ask, \"Is the middle of the body above the feet or the seat?\""
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have mixed up which end to start from.",
+   "next": "Read the question again and ask, \"Which one comes first?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may not have compared each pair.",
+   "next": "Take two at a time and ask, \"Which of these comes first?\""
+  }
+ },
+ "tasks": {
+  "which-moment-comes-first": {
+   "title": "Which moment comes first?",
+   "about": "This checks whether your child can put the moments of a movement in order."
+  },
+  "can-it-stay-like-this": {
+   "title": "Can it stay like this?",
+   "about": "This checks whether your child can tell a body that can stay from one that is about to move or fall."
+  },
+  "three-moments": {
+   "title": "Three moments",
+   "materials": "Paper, and a thick crayon or soft pencil.",
+   "setup": "The movement is {move}. The mover is {who}. Anybody else is asked first.",
+   "say": "The mover does it three times very slowly, and your child only watches. Ask, \"Which moment tells most: just before, in the middle, just after?\" Hold that moment only as long as is comfortable, or show it again and again. Your child draws one long curve through the whole movement, then the tilt of shoulders and hips, then where the weight is. Next come the moment before and the one after. Show the three sheets to somebody and ask, \"Which comes first?\"",
+   "watch": [
+    {
+     "see": "Draws a long curve that shows the direction.",
+     "means": "Your child has caught the movement.",
+     "next": "Ask, \"What if the curve were bent the other way?\""
+    },
+    {
+     "see": "Begins with the head and the face.",
+     "means": "That is how one often draws people.",
+     "next": "Say, \"Today no faces. Where does the whole body want to go?\""
+    },
+    {
+     "see": "Draws a figure that looks like a stick.",
+     "means": "It has the parts, not yet the swing.",
+     "next": "Draw only the long curve, five times."
+    },
+    {
+     "see": "The one who holds the pose gets tired.",
+     "means": "Nobody holds out for a drawing.",
+     "next": "Sit down and go on from memory."
+    }
+   ],
+   "safety": "Clear the floor. Stop at once when a pose hurts or wobbles. Nobody balances on a chair. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "five-lines-only": {
+   "title": "Five lines only",
+   "materials": "A big sheet and a thick crayon.",
+   "setup": "The movement is {move}. Here is how to see it: {src}.",
+   "say": "\"Draw five lines, no more. How long it takes does not matter. Line one runs through the whole body. Before each line, say what it is for. Then lay down the crayon and look.\" Do three or four of them, side by side. Ask, \"From which one can one tell what is going on?\" Show it to somebody without saying a word.",
+   "watch": [
+    {
+     "see": "Makes a drawing that somebody can read.",
+     "means": "Five lines were enough.",
+     "next": "Try it with three."
+    },
+    {
+     "see": "Wants more lines.",
+     "means": "Your child likes details.",
+     "next": "Make a second sheet where everything is allowed."
+    },
+    {
+     "see": "Draws from memory while you go on.",
+     "means": "Your child is seeing the movement, not only the shape.",
+     "next": "Ask, \"What surprised you when you looked again?\""
+    }
+   ],
+   "safety": "Clear the floor. A rope is held in the hands, never around a neck, and put away afterward. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "jump": "Somebody jumps over a puddle. Put the moments in order. Tap them in order. Then tap the check mark.",
+  "jump.why": "A body gathers itself, pushes off, flies, and catches its weight.",
+  "throw": "Somebody throws a ball. Put the moments in order. Tap them in order. Then tap the check mark.",
+  "throw.why": "The arm goes back before it can come forward, and it swings on after the ball has gone.",
+  "chair": "Somebody gets up from a chair. Put the moments in order. Tap them in order. Then tap the check mark.",
+  "chair.why": "The head must come forward over the feet before the seat can lift.",
+  "cat": "A cat jumps onto a wall. Put the moments in order. Tap them in order. Then tap the check mark.",
+  "cat.why": "It crouches, pushes, flies, and pulls the back legs up last.",
+  "wheel": "Somebody in a wheelchair starts to roll. Put the moments in order. Tap them in order. Then tap the check mark.",
+  "wheel.why": "The hands reach back, push forward, let go and reach back again.",
+  "kick": "Somebody kicks a ball. Put the moments in order. Tap them in order. Then tap the check mark.",
+  "kick.why": "The leg goes back, comes through and swings on.",
+  "water": "Somebody lifts a heavy bucket. Put the moments in order. Tap them in order. Then tap the check mark.",
+  "water.why": "The body goes down first. When the bucket hangs, the body leans the other way.",
+  "stay": "Here is a body in one moment, as in a photo. Could it stay like this for a while, or is it about to move or fall? Tap one. Then tap the check mark.",
+  "stay.y": "Its weight is held. Its middle is above or between what carries it, or the body lies or sits on it.",
+  "stay.n": "Nothing holds it there. It is in the air, or its middle is not above what carries it."
+ }
+}

@@ -1,0 +1,518 @@
+{
+ "topic": "building-a-reading-life",
+ "understand": {
+  "what": "a reading life is what, where, when and with whom you read, over years; it is yours",
+  "counts": "comics, facts, poems, recipes, the same book again, large print, braille and listening all count",
+  "fix": "when reading stops, there is often something in the way that one can change: no next book, noise, no light, tiny print",
+  "next": "it helps to have the next one ready",
+  "change": "tastes change; notes about books show how",
+  "no": "nobody counts minutes or pages, and nobody is compared",
+  "pause": "weeks without a book happen in most reading lives"
+ },
+ "can": {
+  "way": {
+   "claim": "recognize",
+   "does": "finds a step that fits what is in the way"
+  },
+  "notes": {
+   "claim": "explain",
+   "does": "reads out of somebody’s book notes what they may like, and what the notes do not show"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "sets up a small plan and changes it"
+  },
+  "look": {
+   "claim": "transfer",
+   "does": "looks back at own reading and decides what comes next"
+  }
+ },
+ "errors": {
+  "counts-instead-of-reading": {
+   "looks": "takes the number of books or their length for the main thing",
+   "suggests": "has often heard praise for it",
+   "next": "ask: what did they like in it?"
+  },
+  "reads-too-much-out-of-it": {
+   "looks": "says something that the notes do not show",
+   "suggests": "one note is quickly taken for a rule",
+   "next": "point to the note that says so"
+  },
+  "misses-the-pattern": {
+   "looks": "does not see what the liked ones share",
+   "suggests": "may look at one note only",
+   "next": "read only the liked ones aloud: what is in each of them?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a close neighbor of the right answer",
+   "suggests": "may be settling on the first one that seems to fit",
+   "next": "read all three, then try each one before choosing"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer the clue does not fit",
+   "suggests": "may be new, or a guess",
+   "next": "read the clue again and say in own words what it tells"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-could-help-here",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "ask": "way",
+    "pairs": [
+     {
+      "q": "People tell me about good books, and then I forget the titles.",
+      "a": "keep a list of books to try",
+      "near": [
+       "note a line about each book"
+      ]
+     },
+     {
+      "q": "We have no books at home that I like.",
+      "a": "get a library card with a grown-up",
+      "near": [
+       "keep a list of books to try"
+      ]
+     },
+     {
+      "q": "The TV is always on where I read.",
+      "a": "look for a quieter corner",
+      "near": [
+       "tie it to something you do each day"
+      ]
+     },
+     {
+      "q": "I like it, but on most days I forget about it.",
+      "a": "tie it to something you do each day",
+      "near": [
+       "put a bookmark in"
+      ]
+     },
+     {
+      "q": "The letters are too small for me, even in bright light.",
+      "a": "ask for large print",
+      "near": [
+       "get a brighter lamp"
+      ]
+     },
+     {
+      "q": "By day I read well, but in the evening I can hardly see the page.",
+      "a": "get a brighter lamp",
+      "near": [
+       "ask for large print"
+      ]
+     },
+     {
+      "q": "I am on page 40, and I still do not care what happens.",
+      "a": "stop and choose another one",
+      "near": [
+       "ask to borrow it for longer"
+      ]
+     },
+     {
+      "q": "I never find the page where I stopped.",
+      "a": "put a bookmark in",
+      "near": [
+       "note a line about each book"
+      ]
+     },
+     {
+      "q": "I love the story, and I want help with the hard lines as I read.",
+      "a": "read it with somebody",
+      "near": [
+       "listen to it"
+      ]
+     },
+     {
+      "q": "I would like to hear a story while I draw.",
+      "a": "listen to it",
+      "near": [
+       "read it with somebody"
+      ]
+     },
+     {
+      "q": "I am in the middle, and it is due back today.",
+      "a": "ask to borrow it for longer",
+      "near": [
+       "ask the librarian to send for it"
+      ]
+     },
+     {
+      "q": "Our library does not have the third book of the series.",
+      "a": "ask the librarian to send for it",
+      "near": [
+       "ask to borrow it for longer"
+      ]
+     },
+     {
+      "q": "Last year I read a funny one, but what was it called?",
+      "a": "note a line about each book",
+      "near": [
+       "put a bookmark in"
+      ]
+     },
+     {
+      "q": "I wait at bus stops a lot and have nothing to read with me.",
+      "a": "carry a thin book in your bag",
+      "near": [
+       "look for a quieter corner"
+      ]
+     },
+     {
+      "q": "I loved this book, and the writer has made others.",
+      "a": "look under the same name on the shelf",
+      "near": [
+       "keep a list of books to try"
+      ]
+     },
+     {
+      "q": "I want to read with my eyes, but it is hard for me to hold a book open.",
+      "a": "use a book stand",
+      "near": [
+       "listen to it"
+      ]
+     },
+     {
+      "q": "I have read all of mine. Lea would like them, and she has others.",
+      "a": "swap books with a friend",
+      "near": [
+       "get a library card with a grown-up"
+      ]
+     },
+     {
+      "q": "I want to talk about the ending, but nobody I know has read it.",
+      "a": "ask somebody to read the same book",
+      "near": [
+       "read it with somebody"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-the-notes-tell",
+   "can": "notes",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "notes",
+    "items": [
+     {
+      "id": "sea",
+      "show": "Whales: could not stop. The lighthouse: read it twice. The prince: gave up. Ships and storms: great.",
+      "a": "Mia likes books about the sea",
+      "no": {
+       "Mia likes every book": "misses-the-pattern",
+       "Mia cannot read long books": "reads-too-much-out-of-it"
+      }
+     },
+     {
+      "id": "funny",
+      "show": "The mad cook: laughed out loud. Ghost ship: too sad. Aunt Goose: so funny! The long winter: gave up.",
+      "a": "Ben likes to laugh",
+      "no": {
+       "Ben likes ships": "misses-the-pattern",
+       "Ben is afraid of ghosts": "reads-too-much-out-of-it"
+      }
+     },
+     {
+      "id": "pics",
+      "show": "Comic about bees: super. Novel about bees: gave up. Comic about Rome: again, please.",
+      "a": "Ada likes comics",
+      "no": {
+       "Ada likes bees best of all": "misses-the-pattern",
+       "Ada cannot read novels": "reads-too-much-out-of-it"
+      }
+     },
+     {
+      "id": "once",
+      "show": "The red kite: gave up on page 9. That is the only note.",
+      "a": "very little yet",
+      "no": {
+       "Omar does not like to read": "reads-too-much-out-of-it",
+       "Omar needs shorter books": "reads-too-much-out-of-it"
+      }
+     },
+     {
+      "id": "change",
+      "show": "In spring: dragons, dragons, dragons. In fall: how bridges stand, how clocks go.",
+      "a": "Lin now reads about how things work",
+      "no": {
+       "Lin was wrong to read about dragons": "reads-too-much-out-of-it",
+       "Lin still reads only about dragons": "misses-the-pattern"
+      }
+     },
+     {
+      "id": "many",
+      "show": "Kai: 12 thin books, forgot most. Jo: 1 thick book, tells everybody about it.",
+      "a": "they read in different ways",
+      "no": {
+       "Kai is the better reader": "counts-instead-of-reading",
+       "Jo is the better reader": "counts-instead-of-reading"
+      }
+     },
+     {
+      "id": "place",
+      "show": "At the kitchen table: two lines, then stopped. On the stairs: a whole chapter. On the stairs: a whole chapter.",
+      "a": "the stairs are a good place for Sam",
+      "no": {
+       "Sam should sit at the table and try harder": "reads-too-much-out-of-it",
+       "It makes no difference where Sam reads": "misses-the-pattern"
+      }
+     },
+     {
+      "id": "series",
+      "show": "Owl Street 1: good. Owl Street 2: good. Owl Street 3: I miss them already.",
+      "a": "Ida may like a fourth one",
+      "no": {
+       "Ida should not read series": "reads-too-much-out-of-it",
+       "Ida got bored in the end": "misses-the-pattern"
+      }
+     },
+     {
+      "id": "pause",
+      "show": "June: four books. July: none, we were at the lake. August: three books.",
+      "a": "Tom had a break and began again",
+      "no": {
+       "Tom failed in July": "counts-instead-of-reading",
+       "Tom has given up reading": "misses-the-pattern"
+      }
+     },
+     {
+      "id": "listen",
+      "show": "Read by myself: slow, tired. Heard on the bus: wonderful! Heard in bed: finished it.",
+      "a": "Rosa enjoys books by ear",
+      "no": {
+       "Rosa does not really read": "counts-instead-of-reading",
+       "Rosa does not like stories": "misses-the-pattern"
+      }
+     },
+     {
+      "id": "tip",
+      "show": "Tip from Lea: loved it. Tip from Lea: loved it. Pretty cover: gave up.",
+      "a": "Lea’s tips suit Max",
+      "no": {
+       "Covers always lie": "reads-too-much-out-of-it",
+       "Max likes any book": "misses-the-pattern"
+      }
+     },
+     {
+      "id": "again",
+      "show": "The tin man. The tin man again. The tin man, third time: found a joke I had missed.",
+      "a": "reading it again showed Eva something new",
+      "no": {
+       "Eva wasted her time": "counts-instead-of-reading",
+       "Eva forgets what she reads": "reads-too-much-out-of-it"
+      }
+     },
+     {
+      "id": "poems",
+      "show": "Poems about soup: read them to the cat. A long report: fell asleep. Poems about rain: know two by heart.",
+      "a": "Tess likes poems",
+      "no": {
+       "Tess likes reports best": "misses-the-pattern",
+       "Tess cannot read long texts": "reads-too-much-out-of-it"
+      }
+     },
+     {
+      "id": "supper",
+      "show": "Before school: too rushed. After supper: two chapters. After supper: one chapter.",
+      "a": "after supper suits Abe better",
+      "no": {
+       "Abe reads well at any time": "misses-the-pattern",
+       "Abe is lazy in the morning": "reads-too-much-out-of-it"
+      }
+     },
+     {
+      "id": "dino",
+      "show": "Dinosaur facts: wow! Dinosaur story: wow! Car facts: fine. Car story: fine.",
+      "a": "Nia likes dinosaurs more than cars",
+      "no": {
+       "Nia likes facts more than stories": "misses-the-pattern",
+       "Nia will never like a book about cars": "reads-too-much-out-of-it"
+      }
+     },
+     {
+      "id": "print",
+      "show": "Small print: stopped, eyes hurt. Large print: finished. Large print: finished.",
+      "a": "large print works well for Jon",
+      "no": {
+       "the size of the print does not matter to Jon": "misses-the-pattern",
+       "Jon does not try hard enough": "reads-too-much-out-of-it"
+      }
+     },
+     {
+      "id": "with",
+      "show": "Read with Uncle Bo: laughed a lot. Read alone: put it away. Read with Uncle Bo: asked for more.",
+      "a": "Pia enjoys reading with Uncle Bo",
+      "no": {
+       "Pia likes it best when she reads alone": "misses-the-pattern",
+       "Pia will never read alone": "reads-too-much-out-of-it"
+      }
+     },
+     {
+      "id": "guess",
+      "show": "Mystery one: guessed it early, loved it. Mystery two: could not guess it, loved it.",
+      "a": "Raj liked both of the mysteries",
+      "no": {
+       "Raj liked only the one that he guessed": "misses-the-pattern",
+       "Raj reads nothing but mysteries": "reads-too-much-out-of-it"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "if-then-plan",
+   "can": "plan",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "snag": "I am too tired in the evening",
+      "then": "I listen to a chapter, or I look at pictures"
+     },
+     {
+      "snag": "my book is at the other place",
+      "then": "a second book lives there"
+     },
+     {
+      "snag": "it is loud at home",
+      "then": "I go to the stairs, or put a blanket over the table"
+     },
+     {
+      "snag": "the book is boring",
+      "then": "I may stop, and the next one is ready"
+     }
+    ]
+   },
+   "materials": "a sheet of paper, a pencil",
+   "setup": "one snag as an example: {snag}",
+   "ask": "say: when and where would you like to read this week? it may be short | what could get in the way? | make two sentences: if ..., then ... | an idea for the example: {then} | the next book lies ready | after a week ask: what worked? change one thing | no counting, no prize, and a day without reading is nothing to make up for",
+   "watch": [
+    {
+     "see": "chooses comics, a catalog or a book for younger children",
+     "means": "all of it counts",
+     "next": "put it on the list"
+    },
+    {
+     "see": "the plan is far too big",
+     "means": "likes the idea",
+     "next": "say: what would be so easy that it nearly always works?"
+    },
+    {
+     "see": "does not want a plan",
+     "means": "plans do not suit everybody",
+     "next": "leave a book where your child often sits, and say nothing"
+    }
+   ],
+   "safety": "a blanket over a table: a corner stays open; no candle, no lamp under the cloth"
+  },
+  {
+   "id": "what-i-have-read-so-far",
+   "can": "look",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "as": [
+      "a path with stops",
+      "a shelf with drawn backs of books",
+      "a list with one word beside each",
+      "a recording in which your child tells it"
+     ]
+    }
+   },
+   "materials": "paper, pencils; a few of the books, if they are at hand",
+   "setup": "your child makes {as}: books that stayed in mind, read, heard or looked at",
+   "ask": "any order, as many as come | ask: which would you read again? which one would you no longer choose? | what do the ones you like have in common? | what would you like to know or to laugh about next? | put two or three titles or ideas on a list for later | you make one of your own, too, with a book that you gave up",
+   "watch": [
+    {
+     "see": "remembers the place or the person more than the book",
+     "means": "that is part of a reading life",
+     "next": "draw that in"
+    },
+    {
+     "see": "says: I have read nothing",
+     "means": "may think that only thick books count",
+     "next": "ask about comics, signs, games, songs, stories somebody told"
+    },
+    {
+     "see": "one kind only",
+     "means": "fine",
+     "next": "ask the librarian for three more of that kind, and one that is a little different"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "thirty or more statements in a game": "here a reader’s own choices cannot be right or wrong; what can be judged is which step fits a trouble and what notes show",
+  "how to choose one book": "choosing-books",
+  "what to do when stuck in a text": "reading-independently",
+  "stars, minutes and page counts": "they make a race of it"
+ },
+ "sources": [
+  "https://literacytrust.org.uk/blog/why-arent-children-reading-in-their-free-time/",
+  "https://literacytrust.org.uk/research-services/research-reports/children-and-young-peoples-reading-in-2024/"
+ ],
+ "lines": {
+  "way": "something is in the way of reading. which step fits this trouble?",
+  "way.why": "each step takes away one thing that is in the way; the others are good ideas for another trouble",
+  "notes.sea": "Mia’s notes about four books. what do they show?",
+  "notes.sea.why": "the three that she liked are all about the sea",
+  "notes.funny": "Ben’s notes about four books. what do they show?",
+  "notes.funny.why": "both that he liked made him laugh; that he fears ghosts is not in the notes",
+  "notes.pics": "Ada’s notes about three books. what do they show?",
+  "notes.pics.why": "she gave up one book about bees, too; both comics were a hit; why she stopped the novel is not said",
+  "notes.once": "Omar has made one note. what does it show?",
+  "notes.once.why": "one note is not a pattern",
+  "notes.change": "Lin’s notes of one year. what do they show?",
+  "notes.change.why": "tastes change; the first books were not a mistake",
+  "notes.many": "the notes of two friends. what do they show?",
+  "notes.many.why": "numbers and pages do not tell who reads better",
+  "notes.place": "Sam notes where he read. what does it show?",
+  "notes.place.why": "it went well on the stairs both times",
+  "notes.series": "Ida’s notes about three books. what do they show?",
+  "notes.series.why": "she misses the people in the books",
+  "notes.pause": "Tom’s notes of one summer. what do they show?",
+  "notes.pause.why": "breaks are part of a reading life",
+  "notes.listen": "Rosa’s notes. what do they show?",
+  "notes.listen.why": "listening to a book counts",
+  "notes.tip": "Max’s notes about three books. what do they show?",
+  "notes.tip.why": "two of two tips were right for him; one cover tells little",
+  "notes.again": "Eva’s notes. what do they show?",
+  "notes.again.why": "the third time she found a joke",
+  "notes.poems": "Tess’s notes about three books. what do they show?",
+  "notes.poems.why": "both times it was poems that she liked",
+  "notes.supper": "Abe notes when he read. what does it show?",
+  "notes.supper.why": "it went well after supper both times; why the morning is rushed is not said",
+  "notes.dino": "Nia’s notes about four books. what do they show?",
+  "notes.dino.why": "facts or story made no difference; the dinosaurs did",
+  "notes.print": "Jon’s notes about three books. what do they show?",
+  "notes.print.why": "he finished both books in large print",
+  "notes.with": "Pia’s notes about three evenings. what do they show?",
+  "notes.with.why": "both times with him went well; one time alone tells little",
+  "notes.guess": "Raj’s notes about two books. what do they show?",
+  "notes.guess.why": "he loved both, with or without a right guess"
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "title": "Saving the soil",
+ "intro": "Your child is learning that good soil grows very slowly and can be lost fast. Keeping it covered and slowing wind and water help to keep it.",
+ "errors": {
+  "soil-comes-back-fast": {
+   "means": "Your child may think new soil forms in a few years, since compost is ready in a year.",
+   "next": "Say, \"Compost feeds soil. The rock crumbs in soil take ages.\""
+  },
+  "soil-is-just-dirt": {
+   "means": "Your child may think soil has no use or life, since dirt is what one wipes off.",
+   "next": "Ask, \"Where does the wheat in bread stand?\""
+  },
+  "wrong-direction": {
+   "means": "Your child may think a step works the other way. It may also be a guess.",
+   "next": "Ask, \"Is the soil open or covered after this? Is the water slower or faster?\""
+  },
+  "only-water": {
+   "means": "Your child may be forgetting the wind, or forgetting the water. One of the two is better known.",
+   "next": "Ask, \"What would happen here on a dry, stormy day? And in a cloudburst?\""
+  },
+  "blames-one-thing": {
+   "means": "Your child may be giving one cause where two worked together, since one cause makes a simpler story.",
+   "next": "Ask, \"There were droughts before. Why was it so bad this time?\""
+  },
+  "wrong-group": {
+   "means": "It may be a guess, or the groups may be new to your child.",
+   "next": "Read the reason together, then ask for one more thing that belongs in that group."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be mixing up two that are alike.",
+   "next": "Put both side by side and ask, \"What does only this one do?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to your child, or a guess.",
+   "next": "Read the reason together and find it in the lesson."
+  }
+ },
+ "tasks": {
+  "safe-or-open": {
+   "title": "Safer or in danger?",
+   "about": "This checks whether your child can judge what a change does to the soil."
+  },
+  "which-way-is-it": {
+   "title": "Which way is it?",
+   "about": "This checks whether your child can link each way of protecting soil to what it does."
+  },
+  "why-soil-goes": {
+   "title": "Why soil goes",
+   "about": "This checks whether your child can explain why soil is lost and what it takes to save it."
+  },
+  "splash-paper": {
+   "title": "Splash paper",
+   "materials": "Two shallow plastic bowls with damp soil, filled to the rim, {cov}, two sheets of white paper, a plastic cup with a few small holes in the bottom (made by you), water and an old towel.",
+   "setup": "Go outdoors, or work on the towel. One bowl stays bare, and the other gets {cov}. Each bowl stands in the middle of its own sheet.",
+   "say": "Ask first, \"Draw how the paper will look.\" Your child pours half a cup of water into the cup with holes, held one arm high over the first bowl, then the same over the second. Usual result: {r}. Count or color the spots. Ask, \"How far did the farthest one fly? What in a forest does the job of the cover? Where near us is soil bare just now?\"",
+   "watch": [
+    {
+     "see": "Looks at the spots and not only at the water.",
+     "means": "Your child sees that the drop moves soil.",
+     "next": "Ask, \"On a slope, which way would more of the spots land?\""
+    },
+    {
+     "see": "There are no spots.",
+     "means": "The soil is too dry or the cup too low.",
+     "next": "Wet the soil well and hold the cup higher."
+    },
+    {
+     "see": "Has an idea for another cover.",
+     "means": "This is the best way on.",
+     "next": "Try it with the same amount of water and compare."
+    }
+   ],
+   "safety": "Take no soil from beside old painted walls or busy roads (lead), or places cats and dogs use. Use soil that is damp, not dusty. Keep it out of mouth and eyes, cover cuts, and wash hands after. Use leaves only from plants you know are safe. Stones are a choking risk for a child under 3 or one who mouths things. Use plastic, not glass. Wipe up spills at once, because wet floors are slippery. Empty every cup and bowl after. Never leave water standing where a small child can reach it: a small child can drown even in a little water."
+  },
+  "plan-a-farm": {
+   "title": "Plan a farm",
+   "materials": "A large sheet of paper and pencils, and five buttons or paper dots as coins.",
+   "setup": "Draw the land from above: {f}. Your child has five coins to spend. On offer: {g}.",
+   "say": "Ask first, \"Who will take the soil here, wind or water? From which side?\" Your child buys and draws the ways on the map. One good plan: {i}. Then you play the storm: say what comes, and your child shows what holds. Ask, \"What did you leave out? What would you do first with two more coins? Why do not all farmers do everything?\"",
+   "watch": [
+    {
+     "see": "Asks about wind and slope first.",
+     "means": "Your child begins with the cause.",
+     "next": "Ask, \"Which of these ways also helps the plants?\""
+    },
+    {
+     "see": "Buys the dearest thing.",
+     "means": "Your child may think it must be the best.",
+     "next": "Ask, \"Against whom does it help? Is that one here?\""
+    }
+   ],
+   "safety": "Buttons are a choking risk for a child under 3 or one who mouths things. Paper dots are too.",
+   "values": {
+    "plow across the slope, 1 coin; grass strips, 2; steps in the hill, 5; cover crop, 2": "plow across the slope (1 coin), grass strips (2), steps in the hill (5) and cover crop (2)",
+    "across the slope, grass strips and a cover crop: 5 coins; steps work best but take all the money": "plow across the slope, add grass strips and a cover crop, which makes 5 coins (steps work best but take all the money)",
+    "a row of trees, 3 coins; cover crop, 2; straw left on the field, 1; plow across the slope, 1": "a row of trees (3 coins), cover crop (2), straw left on the field (1) and plow across the slope (1)",
+    "straw and a cover crop now, and with 2 coins left save up for trees; plowing across a slope does nothing on flat land": "straw and a cover crop now, and with 2 coins left save up for trees (plowing across a slope does nothing on flat land)",
+    "a fence along the stream, 2 coins; change of meadow each week, 1; willows on the bank, 2; steps in the hill, 5": "a fence along the stream (2 coins), change of meadow each week (1), willows on the bank (2) and steps in the hill (5)",
+    "fence, change of meadow and willows: 5 coins": "fence, change of meadow and willows, which makes 5 coins"
+   }
+  },
+  "row-of-trees": {
+   "title": "A row of trees",
+   "materials": "A table, thirty bits of tissue paper as big as a fingernail (they are the soil), {b}, a stiff piece of cardboard and tape.",
+   "setup": "Tape a line on the table: this is the edge of the field. Lay the bits behind it. First use no barrier. Then put {b} on the line.",
+   "say": "Ask first, \"How many bits will leave the field?\" Your child waves the cardboard five times from the same place, once without the barrier and once with it. Count the bits that left. Usual result: {r}. Ask, \"Does the barrier stop the wind or slow it? How far behind it is the field safe? Where would you plant the next row? What else would hold the bits?\" (Dampness, roots.)",
+   "watch": [
+    {
+     "see": "Counts and compares.",
+     "means": "Your child is testing in a fair way.",
+     "next": "Ask, \"Did both waves have the same force? How could we check?\""
+    },
+    {
+     "see": "Blows with the mouth.",
+     "means": "It is quicker, but not the same each time.",
+     "next": "Say, \"Cardboard makes a steadier wind.\""
+    }
+   ],
+   "safety": "Use paper bits, not real soil or sand: those would fly into eyes. Bricks and paper bits are a choking risk for a child under 3 or one who mouths things. Use playdough from a shop, or a recipe that cooks the dough, never dough made with raw flour. It is not for eating. Many contain wheat, so check for allergy. Keep it from pets (salt). Pencils point down.",
+   "values": {
+    "bits just behind the wall stay; a little farther on the wind may come down again and swirl": "bits just behind the wall stay, and a little farther on the wind may come down again and swirl"
+   }
+  }
+ },
+ "lines": {
+  "soilsafe": "After this, is the soil safer or in more danger? Tap one. Then tap the check mark.",
+  "soilsafe.safe": "The soil is covered, held or left in peace, or wind and water are slowed down.",
+  "soilsafe.open": "The soil is bare, loose or dry, or water runs faster over it.",
+  "way": "Which way of protecting the soil is this? Tap one. Then tap the check mark.",
+  "way.why": "Each way slows the wind or the water, or keeps the soil covered.",
+  "way.windbreak": "Trees slow the air down behind them.",
+  "way.terraces": "On each flat step water stops and sinks in.",
+  "way.contour-plowing": "Each furrow, or plowed groove, is a tiny dam across the way of the water.",
+  "way.cover-crop": "Its roots and leaves hold the soil when no other plant stands there.",
+  "way.mulch": "It breaks the fall of the drops and keeps the soil damp.",
+  "way.crop-rotation": "Different plants use and give back different things, so the soil stays richer.",
+  "way.no-till": "Old roots and stalks stay in place and hold the soil.",
+  "way.grass-strips": "The stems slow the water, and it drops the soil there.",
+  "way.pasture-change": "The grass can grow again, and its roots stay alive.",
+  "soilgo.dust": "What caused the Dust Bowl, the great dust storms? Tap one. Then tap the check mark.",
+  "soilgo.dust.why": "Earlier droughts had come over grassland. Without the roots the dry soil flew away.",
+  "soilgo.slow": "What follows from this? Tap one. Then tap the check mark.",
+  "soilgo.slow.why": "For people a lost layer is gone. So it has to be protected.",
+  "soilgo.drops": "What does the straw do? Tap one. Then tap the check mark.",
+  "soilgo.drops.why": "Hard drops hit bare soil like tiny hammers and knock crumbs loose.",
+  "soilgo.hill": "Where does water run faster? Tap one. Then tap the check mark.",
+  "soilgo.hill.why": "Furrows that go down are ready-made channels. Across the hill each one holds water back.",
+  "soilgo.wind": "What does he forget? Tap one. Then tap the check mark.",
+  "soilgo.wind.why": "On flat, dry, bare land the wind takes the soil.",
+  "soilgo.trees": "What is the best reason? Tap one. Then tap the check mark.",
+  "soilgo.trees.why": "Each way of protecting soil has a price. Here the farmer gives up a strip to keep the rest.",
+  "soilgo.life": "In which one will beans grow better? Tap one. Then tap the check mark.",
+  "soilgo.life.why": "Living things and rotted plants feed the soil and help it hold water.",
+  "soilgo.feed": "What does compost, made of rotted plants, do? Tap one. Then tap the check mark.",
+  "soilgo.feed.why": "Compost helps a lot. But it cannot quickly replace a deep layer that was washed away.",
+  "soilgo.why": "What is a fair reason? Tap one. Then tap the check mark.",
+  "soilgo.why.why": "Most farmers do care. New seed, time and machines cost money, and results come slowly.",
+  "soilgo.stopped": "What do these have in common? Tap one. Then tap the check mark.",
+  "soilgo.stopped.why": "The drought ended by itself. These ways help the soil to get through the next one."
+ }
+}

@@ -19,61 +19,71 @@ status: validated
 # Powers of Ten
 
 ## Core Idea
-Powers of ten express repeated multiplication by 10 in compact form: 10^1 = 10, 10^2 = 100, 10^3 = 1,000, and so on. The exponent tells how many times 10 is multiplied by itself, which also equals the number of zeros in the result. This notation connects to place value: each place in our number system is a power of ten. Understanding powers of ten is the gateway to scientific notation, exponent rules, and a deeper understanding of why our number system works the way it does.
+10³ is a short way to write 10 × 10 × 10, which is three tens multiplied, or 1,000. The small raised number, the exponent, tells how many tens. So 10³ has 3 zeros, while 10¹ is 10 and 10⁰ is 1. Each place in a number is worth a power of ten, such as tens, hundreds or thousands. That means 5,000 is 5 × 10³.
 
 ## How It's Best Learned
-Build a powers-of-ten table and have students discover the pattern (each row is 10 times the previous). Connect to place value: the thousands place is 10^3, the hundreds place is 10^2, etc. Extend to negative exponents conceptually (10^0 = 1, and the pattern suggests 10^-1 = 0.1, though formal treatment comes later). Practice expressing large numbers using powers of ten.
+You need paper, a pencil and a ruler.
+
+1. Draw a ladder with 7 rungs and write 1 millimeter on the lowest.
+2. Each rung is ten times as long: 1 centimeter, 10 centimeters, 1 meter, then 10, 100 and 1,000 meters.
+3. Count steps. From 1 millimeter to 1 meter there are 3. So it is 10 × 10 × 10 = 10³ = 1,000 times as long.
+4. Write a table: 10³ = 1,000, 10² = 100, 10¹ = 10. Each line is the one above divided by 10. So what is 10⁰? It is 1.
+5. Write 50,000 with a power. It has 4 zeros, so it is 5 × 10⁴.
+6. How many hundreds are in 4,500? 45, because 45 × 100 = 4,500. How many thousands are in 30,000? 30.
+
+If you are stuck, write the tens out, one after another, and multiply.
 
 ## Common Misconceptions
-- Confusing 10^3 with 10 x 3 = 30 (multiplying by the exponent instead of using it as a repeat count).
-- Not recognizing that 10^1 = 10 and 10^0 = 1.
-- Thinking the exponent counts the zeros when the base is not 10.
+- You may read 10³ as 10 × 3. It is 10 × 10 × 10, which is 1,000 and not 30.
+- You may think 10⁰ is 0. Go down the row 100, 10, 1.
+- You may count all the digits of 1,000 and write 10⁴. Count the zeros: 3.
+- You may count zeros with other numbers. 2³ is 2 × 2 × 2 = 8, because zeros come only from tens.
 
 ## Questions
 
 ```yaml
-- question: "A student says '10 to the power of 4 equals 40, because 10 times 4 is 40.' What is the correct value of 10^4?"
+- question: "What is 10⁴?"
   type: multiple-choice
   options:
-    - "40 — multiply 10 by the exponent"
-    - "14 — add 10 and 4"
-    - "10,000 — multiply 10 by itself 4 times: 10 × 10 × 10 × 10"
-    - "1,000 — the exponent 4 means shift 3 places"
+    - "40: four times ten"
+    - "14: ten and four more"
+    - "10,000: four tens multiplied"
+    - "1,000: a number with four digits in it"
   answer: 2
-  explanation: "The exponent tells how many times 10 appears as a factor. 10^4 = 10 × 10 × 10 × 10 = 10,000. The most common misconception (option A) multiplies 10 by the exponent instead of using it as a repeat count. 10^4 has four zeros, giving 10,000 — not 40."
+  explanation: "10⁴ is 10 × 10 × 10 × 10. That is 10,000, with 4 zeros."
 
-- question: "What power of 10 corresponds to the thousands place in our place value system?"
+- question: "Which power of ten is the thousands place worth?"
   type: multiple-choice
   options:
-    - "10^1, because 1,000 has one comma"
-    - "10^4, because 1,000 has four digits"
-    - "10^3, because 1,000 = 10 × 10 × 10"
-    - "10^10, because it's the tens place times one hundred"
+    - "10¹, because 1,000 has one comma"
+    - "10⁴, because 1,000 has four digits"
+    - "10³, because 1,000 = 10 × 10 × 10"
+    - "10¹⁰, because it's the tens place times one hundred"
   answer: 2
-  explanation: "1,000 = 10 × 10 × 10 = 10^3. The exponent 3 equals the number of zeros in 1,000. In place value: ones = 10^0 = 1, tens = 10^1 = 10, hundreds = 10^2 = 100, thousands = 10^3 = 1,000. Each step left adds one to the exponent."
+  explanation: "1,000 is 10 × 10 × 10, three tens multiplied, so it is 10³. The ones are 10⁰, the tens 10¹, the hundreds 10² and the thousands 10³."
 
-- question: "10^2 = 20, because 10 times 2 equals 20."
+- question: "10² = 20, because 10 times 2 equals 20."
   type: true-false
   answer: false
-  explanation: "This is the most common error with powers of ten. 10^2 means 10 × 10 = 100, not 10 × 2 = 20. The exponent tells how many times 10 is used as a factor, not how many times 10 is multiplied by the exponent. 10^2 = 100, which has exactly 2 zeros."
+  explanation: "10² is 10 × 10 = 100. The small 2 tells how many tens to multiply. It does not mean times 2."
 
-- question: "The number of zeros in a power of ten equals the exponent."
+- question: "Take 1, 10, 100, 1,000 and so on. The number of zeros is the same as the small raised number."
   type: true-false
   answer: true
-  explanation: "10^1 = 10 (one zero), 10^2 = 100 (two zeros), 10^3 = 1,000 (three zeros), 10^4 = 10,000 (four zeros). This pattern holds because each multiplication by 10 appends one zero. It is a useful shortcut — but only because the base is 10. Don't apply this rule to powers of other bases."
+  explanation: "10⁰ = 1 has no zero, 10¹ = 10 has one, 10² = 100 has two and 10³ = 1,000 has three. Each time you multiply by 10, one more zero comes. It works only for ten."
 
-- question: "Why does the exponent in a power of ten equal the number of zeros in the result? Explain using 10^3 as an example."
+- question: "Why does 10³ have three zeros?"
   type: short-answer
-  answer: "Each time you multiply by 10, you append one zero to the result. 10^3 = 10 × 10 × 10: start with 10 (one zero), multiply by 10 to get 100 (two zeros), multiply by 10 again to get 1,000 (three zeros). The exponent counts how many times you multiplied by 10, which is exactly how many zeros accumulated."
-  explanation: "Students who only memorize 'count the zeros' can apply it mechanically but break down when asked why, or when the base changes. Understanding why the zeros accumulate builds the foundation for place-value shifts when multiplying or dividing by powers of ten — the next skill in the sequence."
+  answer: "10³ is 10 × 10 × 10. Start with 1. Times 10 gives 10, times 10 gives 100, times 10 gives 1,000. Each ten brings one zero."
+  explanation: "Three tens, three zeros. It works only for ten: 2³ is 8."
 ```
 
 ## Explainer
 
-You already understand decimal place value — that each place is worth ten times more than the place to its right — and you know your multiples of ten (10, 20, 30..., 100, 200...). **Powers of ten** give you a compact way to write numbers like 1,000 or 1,000,000 and to express why our number system works the way it does.
+You know that each place in a number is worth ten times the place to its right. **Powers of ten** are a short way to write 10, 100, 1,000 and so on. They save you from writing many zeros.
 
-The notation 10^3 means "10 multiplied by itself 3 times": 10 × 10 × 10 = 1,000. The small raised number is called the **exponent**, and it tells you how many times 10 appears as a factor. So 10^1 = 10, 10^2 = 100, 10^3 = 1,000, 10^4 = 10,000. Notice the pattern: the exponent also equals the number of zeros in the result. 10^3 has three zeros. 10^6 has six zeros. This shortcut works specifically because the base is 10 — don't try it with other bases.
+10³ means three tens multiplied: 10 × 10 × 10 = 1,000. The small raised number is called the **exponent**, and it tells you how many tens there are. So 10¹ = 10, 10² = 100, 10³ = 1,000 and 10⁴ = 10,000. The exponent is also the number of zeros: 10³ has three zeros and 10⁶ has six. This works for ten only.
 
-Now connect this to place value, which you already know. The ones place is 10^0 = 1. The tens place is 10^1 = 10. The hundreds place is 10^2 = 100. The thousands place is 10^3 = 1,000. Every time you move one place to the left, you multiply by 10 — which is exactly what adding 1 to the exponent does. Our entire number system is built on powers of ten stacked side by side. The digit 5 in 5,000 means 5 × 10^3; in 500 it means 5 × 10^2; in 50 it means 5 × 10^1.
+Every place in a number is worth a power of ten. The ones are 10⁰ = 1, the tens are 10¹ = 10, the hundreds are 10² = 100 and the thousands are 10³ = 1,000. One place to the left means times 10, so the exponent grows by 1. The 5 in 5,000 is worth 5 × 10³. In 500 it is worth 5 × 10², and in 50 it is worth 5 × 10¹.
 
-This matters practically because multiplying or dividing by a power of ten is just a matter of shifting digits left or right across the place-value positions. Multiplying 47 by 10^2 (= 100) gives 4,700 — the digits didn't change, but each one moved two places to the left. Understanding this prepares you for scientific notation (expressing very large or very small numbers compactly) and for multiplying and dividing decimals, where the same shifting logic applies in both directions.
+This helps you multiply. 47 × 10² is 47 × 100 = 4,700. The digits 4 and 7 are the same, but each one moved two places to the left. Later you will use powers of ten to write very large numbers in a short way, and to multiply and divide decimals.

@@ -1,0 +1,195 @@
+{
+ "title": "Flexible and brittle",
+ "intro": "Your child is learning what things do when they are bent: spring back, stay bent or break.",
+ "errors": {
+  "other-guess": {
+   "means": "This may be a guess, or a word that is new to your child.",
+   "next": "Ask, \"Which words in the story helped you?\""
+  },
+  "bends-means-springs": {
+   "means": "Rubber bands are the best known bendy thing, so your child may think whatever bends comes back.",
+   "next": "Ask, \"What does a twist tie do when you let go?\""
+  },
+  "thin-means-breaks": {
+   "means": "Thin things look weak, and your child may think they break.",
+   "next": "Ask, \"Does foil break when you fold it?\""
+  },
+  "misses-the-break": {
+   "means": "Your child may be thinking of a soft or fresh one.",
+   "next": "Ask, \"Is there a bend in it, or a crack?\""
+  },
+  "flexible-is-weak": {
+   "means": "Soft things are often both bendy and weak, and your child may take bendy for weak.",
+   "next": "Ask, \"What are the ropes of a bridge made of?\""
+  },
+  "brittle-is-useless": {
+   "means": "Broken things are a nuisance, so your child may take brittle for bad or weak.",
+   "next": "Ask, \"How much can a brick wall carry?\""
+  },
+  "brittle-is-hard": {
+   "means": "Glass and china are both brittle and hard, and your child may think the words mean one thing.",
+   "next": "Ask, \"Is a dry leaf hard?\""
+  },
+  "stuff-never-changes": {
+   "means": "We mostly see a material at one temperature, so your child may think it always behaves one way.",
+   "next": "Ask, \"What does chocolate do straight from the refrigerator?\""
+  }
+ },
+ "tasks": {
+  "spring-stay-or-snap": {
+   "title": "Spring, stay or snap?",
+   "about": "This checks whether your child can predict what a thing does after bending."
+  },
+  "bendy-or-brittle-why": {
+   "title": "Bendy or brittle, and why?",
+   "about": "This checks whether your child can tell bendy, springy, weak and hard apart and fit them to a job."
+  },
+  "bend-and-let-go": {
+   "title": "Bend and let go",
+   "materials": "You need only soft things without a sharp end: {things}. Also three sheets of paper marked: springs back, stays bent, creases or cracks.",
+   "setup": "Before touching it, your child says for each thing which sheet it belongs on.",
+   "say": "Say, \"Bend it slowly, low over the table, as far as a half circle. Then let go and count to five.\" Put it on the sheet that fits. Usual result: {r}. Ask, \"Which of these are flexible?\" All that bend without breaking, also those that stay bent. Ask, \"What would you make from each?\"",
+   "watch": [
+    {
+     "see": "Says flexible is not the same as springy.",
+     "means": "Your child has the main point.",
+     "next": "Ask for one more thing that stays bent."
+    },
+    {
+     "see": "Says only springy things are flexible.",
+     "means": "The word is often used that way.",
+     "next": "Ask, \"Did the foil break? Then it bent. What shall we call that?\""
+    },
+    {
+     "see": "Finds a thing that does a bit of both.",
+     "means": "This is very common: it comes back halfway.",
+     "next": "Make a fourth sheet: comes back a little."
+    },
+    {
+     "see": "Wants to bend sticks, rulers or pasta.",
+     "means": "Your child is curious about the snap.",
+     "next": "Say, \"Things that snap can throw bits into an eye. We only talk about those.\""
+    }
+   ],
+   "safety": "Bend nothing that snaps: no sticks, rulers, dry pasta, glass or hard plastic, since bits fly into eyes. No rubber bands near a face, and no wire with a sharp end. Hands low, faces back."
+  },
+  "same-stuff-now-brittle": {
+   "title": "Same material, now brittle",
+   "materials": "You need {fresh}, {dry}, two plates and a paper napkin.",
+   "setup": "Get ready ahead: {prep}.",
+   "say": "Ask first, \"Will both bend?\" Your child bends the first one slowly, low over the plate. Lay the napkin over the other one and have your child press down with a flat hand. Listen, then lift the napkin. Usual result: {r}. Ask, \"Is it still the same material? What has changed?\" Answer: {ans}. Ask, \"What else do you know that does this?\"",
+   "watch": [
+    {
+     "see": "Says what was lost or added, such as water or warmth.",
+     "means": "Your child is looking for a cause.",
+     "next": "Ask, \"Can we turn it back?\" Try."
+    },
+    {
+     "see": "Says it is a different thing now.",
+     "means": "It does behave differently.",
+     "next": "Ask, \"What did I add? Nothing. So what left?\""
+    },
+    {
+     "see": "Finds that the dry one still bends.",
+     "means": "It needs more time, or the air is damp.",
+     "next": "Leave it another day in a warm, dry place."
+    },
+    {
+     "see": "Says dry things are hard.",
+     "means": "Some are.",
+     "next": "Ask, \"Can you scratch it with a fingernail? So what is it, hard or brittle?\""
+    }
+   ],
+   "safety": "Press under a napkin with your face well back, so that no bits get into eyes. Nothing is snapped in the air. Test food is not eaten. Small dry bits are a choking risk for a child under 3 or one who mouths things. Wash hands."
+  },
+  "ask-the-inventor": {
+   "title": "Ask the inventor",
+   "materials": "You need paper and a pencil.",
+   "setup": "Say, \"You are the inventor. I want {thing}.\"",
+   "say": "Ask, \"Should it spring back, stay bent or break? In which part? Draw it and mark the parts.\" One good answer: {ans}. Then ask, \"What would go wrong with the opposite?\" Your child then gives you a thing to invent.",
+   "watch": [
+    {
+     "see": "Marks different parts with different answers.",
+     "means": "Your child sees that one thing can need both.",
+     "next": "Ask, \"What could each part be made of?\""
+    },
+    {
+     "see": "Chooses springy for all.",
+     "means": "Springy sounds best.",
+     "next": "Ask, \"Could you write on a springy table?\""
+    },
+    {
+     "see": "Finds a use for something that breaks.",
+     "means": "That is a fresh idea.",
+     "next": "Ask for one more: \"What else do we want to break?\""
+    },
+    {
+     "see": "Is stuck.",
+     "means": "The question is too open.",
+     "next": "Ask, \"What must it never do?\""
+    }
+   ],
+   "safety": "This is talk and drawing only: nothing is bent or broken."
+  }
+ },
+ "lines": {
+  "bnd": "A machine bends it slowly into a half circle and then lets go. What does it do? Tap one. Then tap the check mark.",
+  "bnd.e": "It bends without breaking and goes back to its old shape.",
+  "bnd.p": "It bends without breaking and keeps the new shape.",
+  "bnd.b": "It can hardly bend at all, so it cracks.",
+  "bnd.r1": "It is made to bend far and spring back.",
+  "bnd.r2": "The thin wire in it keeps the new shape.",
+  "bnd.r3": "The thin wire in it keeps the new shape.",
+  "bnd.r4": "It does bend a little at first. Long before a half circle it snaps.",
+  "bnd.r5": "Warm chocolate is soft. Frozen chocolate is brittle.",
+  "bnd.r6": "Wet clay bends. Baked clay does not.",
+  "flx.cable": "What does that show? Tap one. Then tap the check mark.",
+  "flx.cable.why": "Bending easily and breaking easily are two things.",
+  "flx.case": "Which one takes the knock better? Tap one. Then tap the check mark.",
+  "flx.case.why": "A case that gives makes the stop slower, so the knock is softer.",
+  "flx.leaf": "What is it? Tap one. Then tap the check mark.",
+  "flx.leaf.why": "Brittle: it breaks and does not bend. Hard: it is not easily scratched.",
+  "flx.tie": "Is it flexible? Tap one. Then tap the check mark.",
+  "flx.tie.why": "Flexible says only: bends without breaking. Springing back is called elastic.",
+  "flx.bread": "What has changed? Tap one. Then tap the check mark.",
+  "flx.bread.why": "The same material can turn from bendy to brittle when it dries.",
+  "flx.choc": "When does it work best? Tap one. Then tap the check mark.",
+  "flx.choc.why": "Cold chocolate is brittle and snaps along the lines. Warm chocolate bends and smears.",
+  "flx.brick": "What fits? Tap one. Then tap the check mark.",
+  "flx.brick.why": "A brittle thing can carry a lot of steady weight and still crack from a knock.",
+  "flx.hose": "What should it be made of? Tap one. Then tap the check mark.",
+  "flx.hose.why": "It has to bend often without cracking or staying flat.",
+  "flx.ruler": "Why? Tap one. Then tap the check mark.",
+  "flx.ruler.why": "The shape counts, not only the stuff.",
+  "flx.winter": "What may happen? Tap one. Then tap the check mark.",
+  "flx.winter.why": "Many plastics get brittle in the cold.",
+  "flx.snap": "Why do makers do that? Tap one. Then tap the check mark.",
+  "flx.snap.why": "Sometimes breaking is just what we want.",
+  "flx.clip": "What must you do? Tap one. Then tap the check mark.",
+  "flx.clip.why": "It stays as you bent it. It does not go back by itself.",
+  "flx.plate": "Why do we use them all the same? Tap one. Then tap the check mark.",
+  "flx.plate.why": "Brittle things can still be the right choice for a job.",
+  "flx.test": "Is the test fair? Tap one. Then tap the check mark.",
+  "flx.test.why": "To compare the stuff, both strips must be equally thick, long and wide.",
+  "flx.glasses": "Which material fits? Tap one. Then tap the check mark.",
+  "flx.glasses.why": "Springy means: it bends and comes back.",
+  "flx.rope": "What is the rope like? Tap one. Then tap the check mark.",
+  "flx.rope.why": "Bending easily does not make a thing weak.",
+  "flx.foil": "Which word fits? Tap one. Then tap the check mark.",
+  "flx.foil.why": "It stays bent, and it is flexible all the same.",
+  "flx.clay": "What has happened? Tap one. Then tap the check mark.",
+  "flx.clay.why": "A thing can change from bendy to brittle.",
+  "flx.pane": "What do you say about glass? Tap one. Then tap the check mark.",
+  "flx.pane.why": "Glass is stiff and clear. We only keep hard knocks away.",
+  "flx.cap": "Why is that good? Tap one. Then tap the check mark.",
+  "flx.cap.why": "Here the maker wants a part that breaks.",
+  "flx.sole": "What must it be able to do? Tap one. Then tap the check mark.",
+  "flx.sole.why": "Springy means: it bends and comes back.",
+  "flx.wire": "Why is copper handy here? Tap one. Then tap the check mark.",
+  "flx.wire.why": "Copper wire is flexible and stays bent.",
+  "flx.nail": "Which one is harder to scratch? Tap one. Then tap the check mark.",
+  "flx.nail.why": "Brittle is about breaking. Hard is about scratches.",
+  "flx.block": "Is it another kind of plastic? Tap one. Then tap the check mark.",
+  "flx.block.why": "The shape counts, not only the material."
+ }
+}

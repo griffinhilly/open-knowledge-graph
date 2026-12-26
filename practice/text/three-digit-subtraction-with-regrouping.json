@@ -1,0 +1,194 @@
+{
+ "title": "Taking away with opening",
+ "intro": "Your child is learning to take away three-digit numbers when a place has too few, by opening a ten or a hundred. Opening changes the pieces, not the number.",
+ "errors": {
+  "smaller-from-larger": {
+   "means": "Your child may be turning a column round when the top digit is too small.",
+   "next": "Ask, \"Which number do you take away from?\" Check with plus: add the answer and what was taken away."
+  },
+  "forgets-the-broken-ten": {
+   "means": "If there were too few ones, the opened ten may still be counted. If only the tens were short, it may be a slip of one in the tens.",
+   "next": "Check with plus, then go through the tens column again."
+  },
+  "other-sum": {
+   "means": "Your child may have read past the sign.",
+   "next": "Ask, \"Can the answer be larger than the number you started with?\""
+  },
+  "opens-in-the-wrong-place": {
+   "means": "Your child may be mixing up tens and ones.",
+   "next": "Go through the columns and ask, \"Where are there too few?\""
+  },
+  "opens-more-than-needed": {
+   "means": "Your child may open out of habit. The answer would still be right.",
+   "next": "Ask, \"Where are there really too few?\""
+  },
+  "opens-one-place-only": {
+   "means": "Your child may stop after the first place.",
+   "next": "Look at the tens again after one was opened."
+  }
+ },
+ "tasks": {
+  "open-one-time": {
+   "title": "Open one time",
+   "about": "This checks whether your child can take away with one opening."
+  },
+  "open-two-times": {
+   "title": "Open two times",
+   "about": "This checks whether your child can take away with two openings."
+  },
+  "open-only-what-you-must": {
+   "title": "Open only what you must",
+   "about": "This checks whether your child can choose what has to be opened."
+  },
+  "what-do-the-little-numbers-count": {
+   "title": "What do little numbers count?",
+   "materials": "Paper and pencil.",
+   "setup": "Your child works out {a} − {b} in columns and writes all the little numbers. If this way is new, do it together.",
+   "say": "Point to each little number and ask, \"What does this one count? Where did it come from?\" Then, \"Is it still {a} up there? How can you show that?\" Answer: {o}. {t}. {h}. Together, {m}: still {a}. The end is {r}.",
+   "watch": [
+    {
+     "see": "Says that you do it like that.",
+     "means": "Your child may know the steps and not the reason.",
+     "next": "Draw {a} with squares, lines and dots and open them step by step."
+    },
+    {
+     "see": "Says a 1 was put in front.",
+     "means": "Your child may see a digit, not ten pieces.",
+     "next": "Ask, \"Ten of what came in?\""
+    },
+    {
+     "see": "Calls it borrowing and asks when it is given back.",
+     "means": "The word misleads, because nothing is given back.",
+     "next": "Say, \"We only open a ten. It is still all there.\""
+    },
+    {
+     "see": "Writes no little numbers and is right.",
+     "means": "Your child may keep them in mind.",
+     "next": "Ask, \"What did you keep in mind?\""
+    }
+   ],
+   "values": {
+    "15 is the ones after a ten was opened": "15 counts the ones after a ten was opened",
+    "1 is the tens that were left, 11 is the tens after a hundred was opened": "1 counts the tens that were left, and 11 counts the tens after a hundred was opened",
+    "2 is the hundreds that are left": "2 counts the hundreds that are left",
+    "12 is the ones after a ten was opened": "12 counts the ones after a ten was opened",
+    "2 is the tens that were left, 12 is the tens after a hundred was opened": "2 counts the tens that were left, and 12 counts the tens after a hundred was opened",
+    "3 is the hundreds that are left": "3 counts the hundreds that are left",
+    "13 is the ones after a ten was opened": "13 counts the ones after a ten was opened",
+    "0 is the tens that were left, 10 is the tens after a hundred was opened": "0 counts the tens that were left, and 10 counts the tens after a hundred was opened",
+    "5 is the hundreds that are left": "5 counts the hundreds that are left",
+    "11 is the ones after a ten was opened": "11 counts the ones after a ten was opened",
+    "3 is the tens that were left, 13 is the tens after a hundred was opened": "3 counts the tens that were left, and 13 counts the tens after a hundred was opened",
+    "6 is the hundreds that are left": "6 counts the hundreds that are left"
+   }
+  },
+  "how-did-that-happen": {
+   "title": "How did that happen?",
+   "materials": "Paper and pencil.",
+   "setup": "Write {a} − {b} = {v}.",
+   "say": "Say, \"This is wrong. Prove it with plus.\" Then say, \"Play detective. How did somebody get {v}? Do it the way they did.\" Ask, \"How much is it off?\" Answer: {c}. The right answer is {r}. What happened: {w}. It is off by {d}.",
+   "watch": [
+    {
+     "see": "Only works out the right answer.",
+     "means": "Your child may not be thinking about how the slip came about.",
+     "next": "Ask, \"What do you have to do wrong to get just {v}?\""
+    },
+    {
+     "see": "Makes the very same slip on purpose.",
+     "means": "Your child understands it from the inside.",
+     "next": "Ask, \"What would you say to that person?\""
+    },
+    {
+     "see": "Says {v} looks fine.",
+     "means": "Your child may not be checking.",
+     "next": "Add {v} and {b}, and ask, \"What must come out?\""
+    },
+    {
+     "see": "Finds another way to get {v}.",
+     "means": "That can be right too.",
+     "next": "Ask, \"Which one do you think is more likely?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "open.u662n115": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u662n115.why": "2 ones are too few for 5, so open a ten. 5 tens are enough for 1.",
+  "open.u858n575": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u858n575.why": "8 ones are enough for 5. 5 tens are too few for 7, so open a hundred.",
+  "open.u942n176": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u942n176.why": "2 ones are too few for 6, so open a ten. 3 tens are too few for 7, so open a hundred too.",
+  "open.u797n619": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u797n619.why": "7 ones are too few for 9, so open a ten. 8 tens are enough for 1.",
+  "open.u638n143": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u638n143.why": "8 ones are enough for 3. 3 tens are too few for 4, so open a hundred.",
+  "open.u946n269": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u946n269.why": "6 ones are too few for 9, so open a ten. 3 tens are too few for 6, so open a hundred too.",
+  "open.u761n635": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u761n635.why": "1 one is too few for 5, so open a ten. 5 tens are enough for 3.",
+  "open.u529n141": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u529n141.why": "9 ones are enough for 1. 2 tens are too few for 4, so open a hundred.",
+  "open.u666n597": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u666n597.why": "6 ones are too few for 7, so open a ten. 5 tens are too few for 9, so open a hundred too.",
+  "open.u727n619": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u727n619.why": "7 ones are too few for 9, so open a ten. 1 ten is enough for 1.",
+  "open.u821n380": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u821n380.why": "1 one is enough for 0. 2 tens are too few for 8, so open a hundred.",
+  "open.u641n452": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u641n452.why": "1 one is too few for 2, so open a ten. 3 tens are too few for 5, so open a hundred too.",
+  "open.u841n115": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u841n115.why": "1 one is too few for 5, so open a ten. 3 tens are enough for 1.",
+  "open.u829n297": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u829n297.why": "9 ones are enough for 7. 2 tens are too few for 9, so open a hundred.",
+  "open.u921n189": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u921n189.why": "1 one is too few for 9, so open a ten. 1 ten is too few for 8, so open a hundred too.",
+  "open.u941n336": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u941n336.why": "1 one is too few for 6, so open a ten. 3 tens are enough for 3.",
+  "open.u733n362": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u733n362.why": "3 ones are enough for 2. 3 tens are too few for 6, so open a hundred.",
+  "open.u872n289": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u872n289.why": "2 ones are too few for 9, so open a ten. 6 tens are too few for 8, so open a hundred too.",
+  "open.u847n729": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u847n729.why": "7 ones are too few for 9, so open a ten. 3 tens are enough for 2.",
+  "open.u723n351": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u723n351.why": "3 ones are enough for 1. 2 tens are too few for 5, so open a hundred.",
+  "open.u823n328": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u823n328.why": "3 ones are too few for 8, so open a ten. 1 ten is too few for 2, so open a hundred too.",
+  "open.u662n154": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u662n154.why": "2 ones are too few for 4, so open a ten. 5 tens are enough for 5.",
+  "open.u727n544": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u727n544.why": "7 ones are enough for 4. 2 tens are too few for 4, so open a hundred.",
+  "open.u474n175": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u474n175.why": "4 ones are too few for 5, so open a ten. 6 tens are too few for 7, so open a hundred too.",
+  "open.u583n175": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u583n175.why": "3 ones are too few for 5, so open a ten. 7 tens are enough for 7.",
+  "open.u646n596": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u646n596.why": "6 ones are enough for 6. 4 tens are too few for 9, so open a hundred.",
+  "open.u662n187": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u662n187.why": "2 ones are too few for 7, so open a ten. 5 tens are too few for 8, so open a hundred too.",
+  "open.u582n147": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u582n147.why": "2 ones are too few for 7, so open a ten. 7 tens are enough for 4.",
+  "open.u852n492": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u852n492.why": "2 ones are enough for 2. 5 tens are too few for 9, so open a hundred.",
+  "open.u733n565": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u733n565.why": "3 ones are too few for 5, so open a ten. 2 tens are too few for 6, so open a hundred too.",
+  "open.u525n118": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u525n118.why": "5 ones are too few for 8, so open a ten. 1 ten is enough for 1.",
+  "open.u868n195": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u868n195.why": "8 ones are enough for 5. 6 tens are too few for 9, so open a hundred.",
+  "open.u641n265": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u641n265.why": "1 one is too few for 5, so open a ten. 3 tens are too few for 6, so open a hundred too.",
+  "open.u831n728": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u831n728.why": "1 one is too few for 8, so open a ten. 2 tens are enough for 2.",
+  "open.u723n482": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u723n482.why": "3 ones are enough for 2. 2 tens are too few for 8, so open a hundred.",
+  "open.u456n187": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u456n187.why": "6 ones are too few for 7, so open a ten. 4 tens are too few for 8, so open a hundred too.",
+  "open.u866n419": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u866n419.why": "6 ones are too few for 9, so open a ten. 5 tens are enough for 1.",
+  "open.u548n390": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u548n390.why": "8 ones are enough for 0. 4 tens are too few for 9, so open a hundred.",
+  "open.u695n596": "Open only what you must. Which pieces do you need? Tap one. Then tap the check mark.",
+  "open.u695n596.why": "5 ones are too few for 6, so open a ten. 8 tens are too few for 9, so open a hundred too."
+ }
+}

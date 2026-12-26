@@ -1,0 +1,677 @@
+{
+ "topic": "semicolons-and-colons",
+ "understand": {
+  "semi": "a semicolon joins two whole sentences that belong close together: the rain stopped; the birds sang",
+  "semitest": "could a period stand there? then a semicolon can too (outside of lists)",
+  "colon": "a colon says: here it comes; a list, a word or an explanation follows; in school writing a whole sentence stands before it: we need three things: rice, beans and salt",
+  "none": "no mark between a verb or a preposition and what belongs to it: we need rice, beans and salt",
+  "comma": "with and, but or so between two whole sentences the comma is usual",
+  "however": "however, therefore and then do not join two sentences like and; a semicolon or a period stands before them",
+  "more": "a semicolon also parts the items of a list that have commas inside; a colon stands in 8:15 and, in America, after Dear Ms. Lin in a formal letter",
+  "cap": "small or capital letter after a colon: books of rules differ",
+  "choice": "you can write well with few semicolons; a period is always possible"
+ },
+ "can": {
+  "mark": {
+   "claim": "recognize",
+   "does": "chooses semicolon, colon, comma or no mark by what stands on both sides"
+  },
+  "ready": {
+   "claim": "produce",
+   "does": "makes a colon sentence with a real surprise"
+  },
+  "close": {
+   "claim": "explain",
+   "does": "decides which two sentences are close enough for a semicolon, and says why"
+  },
+  "list": {
+   "claim": "transfer",
+   "does": "untangles a list with commas inside"
+  }
+ },
+ "errors": {
+  "colon-before-every-list": {
+   "looks": "puts a colon before each list",
+   "suggests": "has learned: a list takes a colon",
+   "next": "cover the list: is the rest a whole sentence?"
+  },
+  "semicolon-for-colon": {
+   "looks": "mixes up the two marks",
+   "suggests": "they look alike and have like names",
+   "next": "say: ; joins two sentences, : says here it comes"
+  },
+  "comma-alone": {
+   "looks": "puts only a comma between two whole sentences",
+   "suggests": "feels the pause",
+   "next": "could a period stand there? then a comma alone is too weak"
+  },
+  "heavy-mark-before-and": {
+   "looks": "puts a semicolon or a colon before and, but or so",
+   "suggests": "may think that two sentences always need the strong mark",
+   "next": "the small word joins them already; a comma is enough"
+  },
+  "mark-in-the-middle": {
+   "looks": "puts a mark where none belongs",
+   "suggests": "may hear a pause before the list",
+   "next": "read it aloud without a stop: does anything need parting?"
+  },
+  "no-mark-at-all": {
+   "looks": "puts nothing",
+   "suggests": "may not hear where a new part begins",
+   "next": "read the two sides alone"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "comma-before-the-list": {
+   "looks": "puts a comma where a colon announces the list",
+   "suggests": "feels the pause before the list",
+   "next": "say: the commas part the things in the list; which mark says that the list is coming?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-mark-goes-here",
+   "can": "mark",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mark",
+    "groups": {
+     "s": "a semicolon ;",
+     "c": "a colon :",
+     "k": "a comma ,",
+     "n": "no mark"
+    },
+    "items": [
+     {
+      "t": "The rain stopped _ the birds sang.",
+      "g": "s",
+      "e": {
+       "c": "semicolon-for-colon",
+       "k": "comma-alone",
+       "n": "no-mark-at-all"
+      }
+     },
+     {
+      "t": "Ana likes tea _ Omar likes milk.",
+      "g": "s",
+      "e": {
+       "c": "semicolon-for-colon",
+       "k": "comma-alone",
+       "n": "no-mark-at-all"
+      }
+     },
+     {
+      "t": "It was late _ however, nobody slept.",
+      "g": "s",
+      "w": "how",
+      "e": {
+       "c": "semicolon-for-colon",
+       "k": "comma-alone",
+       "n": "no-mark-at-all"
+      }
+     },
+     {
+      "t": "Cats climb trees _ dogs do not.",
+      "g": "s",
+      "e": {
+       "c": "semicolon-for-colon",
+       "k": "comma-alone",
+       "n": "no-mark-at-all"
+      }
+     },
+     {
+      "t": "My sister paints _ my brother cooks.",
+      "g": "s",
+      "e": {
+       "c": "semicolon-for-colon",
+       "k": "comma-alone",
+       "n": "no-mark-at-all"
+      }
+     },
+     {
+      "t": "The bus was full _ therefore, we walked.",
+      "g": "s",
+      "w": "how",
+      "e": {
+       "c": "semicolon-for-colon",
+       "k": "comma-alone",
+       "n": "no-mark-at-all"
+      }
+     },
+     {
+      "t": "I called you twice _ you did not hear me.",
+      "g": "s",
+      "e": {
+       "c": "semicolon-for-colon",
+       "k": "comma-alone",
+       "n": "no-mark-at-all"
+      }
+     },
+     {
+      "t": "The hill is steep _ the view is worth it.",
+      "g": "s",
+      "e": {
+       "c": "semicolon-for-colon",
+       "k": "comma-alone",
+       "n": "no-mark-at-all"
+      }
+     },
+     {
+      "t": "Some birds fly south _ others stay all winter.",
+      "g": "s",
+      "e": {
+       "c": "semicolon-for-colon",
+       "k": "comma-alone",
+       "n": "no-mark-at-all"
+      }
+     },
+     {
+      "t": "Rosa plays the drums _ her aunt built them.",
+      "g": "s",
+      "e": {
+       "c": "semicolon-for-colon",
+       "k": "comma-alone",
+       "n": "no-mark-at-all"
+      }
+     },
+     {
+      "t": "The soup was cold _ still, we ate it all.",
+      "g": "s",
+      "w": "how",
+      "e": {
+       "c": "semicolon-for-colon",
+       "k": "comma-alone",
+       "n": "no-mark-at-all"
+      }
+     },
+     {
+      "t": "We need three things _ rice, beans and salt.",
+      "g": "c",
+      "e": {
+       "s": "semicolon-for-colon",
+       "k": "comma-before-the-list",
+       "n": "no-mark-at-all"
+      }
+     },
+     {
+      "t": "Pack these for the trip _ a hat, a lamp and a rope.",
+      "g": "c",
+      "e": {
+       "s": "semicolon-for-colon",
+       "k": "comma-before-the-list",
+       "n": "no-mark-at-all"
+      }
+     },
+     {
+      "t": "I have three pets _ a cat, a dog and a goat.",
+      "g": "c",
+      "e": {
+       "s": "semicolon-for-colon",
+       "k": "comma-before-the-list",
+       "n": "no-mark-at-all"
+      }
+     },
+     {
+      "t": "Four people came _ Ana, Omar, Mei and Ben.",
+      "g": "c",
+      "e": {
+       "s": "semicolon-for-colon",
+       "k": "comma-before-the-list",
+       "n": "no-mark-at-all"
+      }
+     },
+     {
+      "t": "The flag has three colors _ red, green and white.",
+      "g": "c",
+      "e": {
+       "s": "semicolon-for-colon",
+       "k": "comma-before-the-list",
+       "n": "no-mark-at-all"
+      }
+     },
+     {
+      "t": "She plays three instruments _ drums, flute and harp.",
+      "g": "c",
+      "e": {
+       "s": "semicolon-for-colon",
+       "k": "comma-before-the-list",
+       "n": "no-mark-at-all"
+      }
+     },
+     {
+      "t": "Our shed is full of junk _ bikes, tires and old doors.",
+      "g": "c",
+      "e": {
+       "s": "semicolon-for-colon",
+       "k": "comma-before-the-list",
+       "n": "no-mark-at-all"
+      }
+     },
+     {
+      "t": "Bring one of these _ a pen, a pencil or a marker.",
+      "g": "c",
+      "e": {
+       "s": "semicolon-for-colon",
+       "k": "comma-before-the-list",
+       "n": "no-mark-at-all"
+      }
+     },
+     {
+      "t": "There are three rules _ knock, wait and be kind.",
+      "g": "c",
+      "e": {
+       "s": "semicolon-for-colon",
+       "k": "comma-before-the-list",
+       "n": "no-mark-at-all"
+      }
+     },
+     {
+      "t": "He speaks three languages _ English, Hindi and Greek.",
+      "g": "c",
+      "e": {
+       "s": "semicolon-for-colon",
+       "k": "comma-before-the-list",
+       "n": "no-mark-at-all"
+      }
+     },
+     {
+      "t": "My aunt sells hot drinks _ tea, coffee and cocoa.",
+      "g": "c",
+      "e": {
+       "s": "semicolon-for-colon",
+       "k": "comma-before-the-list",
+       "n": "no-mark-at-all"
+      }
+     },
+     {
+      "t": "The rain stopped _ and the birds began to sing.",
+      "g": "k",
+      "e": {
+       "s": "heavy-mark-before-and",
+       "c": "heavy-mark-before-and",
+       "n": "no-mark-at-all"
+      }
+     },
+     {
+      "t": "I knocked twice _ but nobody came.",
+      "g": "k",
+      "e": {
+       "s": "heavy-mark-before-and",
+       "c": "heavy-mark-before-and",
+       "n": "no-mark-at-all"
+      }
+     },
+     {
+      "t": "The shop was closed _ so we went home.",
+      "g": "k",
+      "e": {
+       "s": "heavy-mark-before-and",
+       "c": "heavy-mark-before-and",
+       "n": "no-mark-at-all"
+      }
+     },
+     {
+      "t": "We can walk _ or my uncle can drive us.",
+      "g": "k",
+      "e": {
+       "s": "heavy-mark-before-and",
+       "c": "heavy-mark-before-and",
+       "n": "no-mark-at-all"
+      }
+     },
+     {
+      "t": "The path was long _ but the view was good.",
+      "g": "k",
+      "e": {
+       "s": "heavy-mark-before-and",
+       "c": "heavy-mark-before-and",
+       "n": "no-mark-at-all"
+      }
+     },
+     {
+      "t": "Omar cooked the rice _ and Lin set the table.",
+      "g": "k",
+      "e": {
+       "s": "heavy-mark-before-and",
+       "c": "heavy-mark-before-and",
+       "n": "no-mark-at-all"
+      }
+     },
+     {
+      "t": "The baby was asleep _ so we whispered.",
+      "g": "k",
+      "e": {
+       "s": "heavy-mark-before-and",
+       "c": "heavy-mark-before-and",
+       "n": "no-mark-at-all"
+      }
+     },
+     {
+      "t": "It snowed all night _ and school was closed.",
+      "g": "k",
+      "e": {
+       "s": "heavy-mark-before-and",
+       "c": "heavy-mark-before-and",
+       "n": "no-mark-at-all"
+      }
+     },
+     {
+      "t": "The cake looked odd _ but it tasted wonderful.",
+      "g": "k",
+      "e": {
+       "s": "heavy-mark-before-and",
+       "c": "heavy-mark-before-and",
+       "n": "no-mark-at-all"
+      }
+     },
+     {
+      "t": "She lost her key _ so she rang the bell.",
+      "g": "k",
+      "e": {
+       "s": "heavy-mark-before-and",
+       "c": "heavy-mark-before-and",
+       "n": "no-mark-at-all"
+      }
+     },
+     {
+      "t": "You can stay here _ or you can come with us.",
+      "g": "k",
+      "e": {
+       "s": "heavy-mark-before-and",
+       "c": "heavy-mark-before-and",
+       "n": "no-mark-at-all"
+      }
+     },
+     {
+      "t": "We need _ rice, beans and salt.",
+      "g": "n",
+      "e": {
+       "s": "mark-in-the-middle",
+       "c": "colon-before-every-list",
+       "k": "mark-in-the-middle"
+      }
+     },
+     {
+      "t": "My favorite colors are _ red, green and blue.",
+      "g": "n",
+      "e": {
+       "s": "mark-in-the-middle",
+       "c": "colon-before-every-list",
+       "k": "mark-in-the-middle"
+      }
+     },
+     {
+      "t": "She plays _ the drums and the flute.",
+      "g": "n",
+      "e": {
+       "s": "mark-in-the-middle",
+       "c": "colon-before-every-list",
+       "k": "mark-in-the-middle"
+      }
+     },
+     {
+      "t": "The box is full of _ old hats and shoes.",
+      "g": "n",
+      "e": {
+       "s": "mark-in-the-middle",
+       "c": "colon-before-every-list",
+       "k": "mark-in-the-middle"
+      }
+     },
+     {
+      "t": "He is afraid of _ spiders and thunder.",
+      "g": "n",
+      "e": {
+       "s": "mark-in-the-middle",
+       "c": "colon-before-every-list",
+       "k": "mark-in-the-middle"
+      }
+     },
+     {
+      "t": "For lunch we had _ soup, bread and plums.",
+      "g": "n",
+      "e": {
+       "s": "mark-in-the-middle",
+       "c": "colon-before-every-list",
+       "k": "mark-in-the-middle"
+      }
+     },
+     {
+      "t": "I went to the shop with _ Ana, Ben and Mei.",
+      "g": "n",
+      "e": {
+       "s": "mark-in-the-middle",
+       "c": "colon-before-every-list",
+       "k": "mark-in-the-middle"
+      }
+     },
+     {
+      "t": "They sell things such as _ nails and rope.",
+      "g": "n",
+      "e": {
+       "s": "mark-in-the-middle",
+       "c": "colon-before-every-list",
+       "k": "mark-in-the-middle"
+      }
+     },
+     {
+      "t": "The winners were _ Kofi and Rosa.",
+      "g": "n",
+      "e": {
+       "s": "mark-in-the-middle",
+       "c": "colon-before-every-list",
+       "k": "mark-in-the-middle"
+      }
+     },
+     {
+      "t": "My aunt can speak _ Hindi and Greek.",
+      "g": "n",
+      "e": {
+       "s": "mark-in-the-middle",
+       "c": "colon-before-every-list",
+       "k": "mark-in-the-middle"
+      }
+     },
+     {
+      "t": "Please buy _ milk, eggs and flour.",
+      "g": "n",
+      "e": {
+       "s": "mark-in-the-middle",
+       "c": "colon-before-every-list",
+       "k": "mark-in-the-middle"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "here-it-comes",
+   "can": "ready",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "There was only one thing in the box",
+      "ex": "There was only one thing in the box: a tooth."
+     },
+     {
+      "b": "I know why the dog is happy",
+      "ex": "I know why the dog is happy: it has found the cheese."
+     },
+     {
+      "b": "The robot can say three words",
+      "ex": "The robot can say three words: yes, no and banana."
+     }
+    ]
+   },
+   "materials": "paper, a second sheet to cover with",
+   "setup": "write: {b}",
+   "ask": "say: a colon is like a drum roll: here it comes | child reads the beginning aloud, stops, and thinks of an end that nobody expects | writes the colon and the end | for example: {ex} | covers the end and lets somebody guess | then try it with a beginning that is not whole, such as The box is full of: does it need a drum roll? | then child makes three more for you",
+   "watch": [
+    {
+     "see": "begins with a whole sentence each time",
+     "means": "may have the rule",
+     "next": "ask: how do you test it? cover the end"
+    },
+    {
+     "see": "makes a capital after the colon",
+     "means": "some books of rules want that before a whole sentence, others do not",
+     "next": "choose one way for this text"
+    },
+    {
+     "see": "writes a semicolon",
+     "means": "the two are easily mixed up",
+     "next": "make up a picture for each: two dots are two eyes that look at what comes"
+    },
+    {
+     "see": "has a dash instead",
+     "means": "that is good too",
+     "next": "ask: which one is louder?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "close-or-far",
+   "can": "close",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "Ana sings. Omar plays the drums. We had soup at noon.",
+      "v": "Ana sings; Omar plays the drums: two that go side by side; the soup is another matter"
+     },
+     {
+      "a": "The storm is over. The sun is out. My shoes are blue.",
+      "v": "The storm is over; the sun is out: one goes with the other; the shoes are far off"
+     },
+     {
+      "a": "Goats climb. Cows do not. The barn is red.",
+      "v": "Goats climb; cows do not: each needs the other; the barn is another matter"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write the three sentences: {a}",
+   "ask": "say: you have one semicolon to spend; it is like a handshake between two whole sentences | child chooses which two shake hands, and says why | one view: {v} | read it aloud with the semicolon, with a period, and with and | ask: what is different? | say: nobody must use semicolons; many good writers seldom do",
+   "watch": [
+    {
+     "see": "chooses for a reason of their own",
+     "means": "if both sides are whole and there is a link, it is right",
+     "next": "ask: what do these two have to do with each other?"
+    },
+    {
+     "see": "puts a semicolon before and",
+     "means": "sometimes seen in long sentences; the comma is usual",
+     "next": "say: the and is the handshake already"
+    },
+    {
+     "see": "prefers the period",
+     "means": "always possible",
+     "next": "ask: where would you want the reader to go on faster?"
+    },
+    {
+     "see": "uses it everywhere at once",
+     "means": "has a new toy",
+     "next": "read it aloud; keep the best one"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-tangled-list",
+   "can": "list",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "We met Ana, a pilot, Ben, a cook, and Mei, a nurse.",
+      "n": "three",
+      "a": "We met Ana, a pilot; Ben, a cook; and Mei, a nurse.",
+      "o": "six"
+     },
+     {
+      "l": "They have lived in Lima, Peru, Accra, Ghana, and Paris, France.",
+      "n": "three towns",
+      "a": "They have lived in Lima, Peru; Accra, Ghana; and Paris, France.",
+      "o": "six places"
+     },
+     {
+      "l": "The shop is open on Monday, May 4, Tuesday, May 5, and Friday, May 8.",
+      "n": "three days",
+      "a": "The shop is open on Monday, May 4; Tuesday, May 5; and Friday, May 8.",
+      "o": "six dates"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {l}",
+   "ask": "ask: how many are there? a quick reader may say: {o} | in truth: {n} | say: the small commas are used up inside; we need a stronger mark between | child puts semicolons where one ends and the next begins | answer: {a} | ask: how else could you write it? two or three short sentences are fine too | then child makes a tangled list for you",
+   "watch": [
+    {
+     "see": "breaks it into short sentences",
+     "means": "often the best way",
+     "next": "ask: when would the list be better?"
+    },
+    {
+     "see": "changes all commas",
+     "means": "may not see which ones part the big items",
+     "next": "ring each whole item first"
+    },
+    {
+     "see": "counts right from the start",
+     "means": "knows the names",
+     "next": "use made-up names of towns: can a stranger still tell?"
+    },
+    {
+     "see": "leaves out the last semicolon before and",
+     "means": "some do; with commas inside it helps",
+     "next": "read it: could it be misread?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "capital after a colon": "books of rules differ, so it is not scored",
+  "a dash": "a matter of style",
+  "three dots, brackets": "not on this page"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Semicolon",
+  "https://en.wikipedia.org/wiki/Colon_(punctuation)",
+  "https://owl.purdue.edu/owl/general_writing/punctuation/independent_and_dependent_clauses/index.html"
+ ],
+ "lines": {
+  "mark": "by the usual school rule, which mark goes into the place of the line?",
+  "mark.s": "a whole sentence stands on each side, with no and, but or so between them",
+  "mark.c": "the part before it is a whole sentence, and the list that it promised follows",
+  "mark.k": "two whole sentences with a small joining word between them: a comma in front of it is usual",
+  "mark.n": "the first part is not finished yet; what follows belongs right to it",
+  "mark.how": "a new whole sentence begins here; words such as however, therefore and still do not join it as and or but do"
+ }
+}

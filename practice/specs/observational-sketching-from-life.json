@@ -1,0 +1,624 @@
+{
+ "topic": "observational-sketching-from-life",
+ "understand": {
+  "job": "a sketch from life is a note made by looking: it keeps what you want to remember",
+  "choose": "the world has too much in it; you decide what stays out",
+  "order": "look first, then the big shapes and how they stand to each other, then a few details where they matter",
+  "words": "words, arrows and numbers may stand in a sketch",
+  "look": "look more at the thing than at the paper",
+  "move": "when the thing moves or the light changes, begin another small sketch beside it",
+  "people": "no strangers and no photos of them; things, plants, animals from a distance, the view from a window, or somebody who has said yes",
+  "way": "you can hold the pencil in a hand, between the toes, in the mouth or in a holder; thick crayons and big sheets are fine; nobody judges how beautiful it is; those who see little can sketch by touch or draw what they hear"
+ },
+ "can": {
+  "early": {
+   "claim": "recognize",
+   "does": "tells what comes early in a sketch and what can wait"
+  },
+  "keep": {
+   "claim": "explain",
+   "does": "chooses what to keep for the use that the sketch is meant for"
+  },
+  "see": {
+   "claim": "produce",
+   "does": "sketches from life, big shapes first, with notes"
+  },
+  "memory": {
+   "claim": "transfer",
+   "does": "draws from memory, looks again and finds out what was missing"
+  }
+ },
+ "errors": {
+  "detail-too-early": {
+   "looks": "wants to begin with a detail",
+   "suggests": "the most interesting thing catches the eye",
+   "next": "ask: do you know yet how much room it gets?"
+  },
+  "big-shape-too-late": {
+   "looks": "wants to leave a big shape for later",
+   "suggests": "may take it for granted",
+   "next": "ask: what will the details stand on?"
+  },
+  "draws-everything": {
+   "looks": "wants to draw all of it",
+   "suggests": "may think that a good sketch is a full one",
+   "next": "ask: what do you need the sketch for?"
+  },
+  "keeps-the-wrong-thing": {
+   "looks": "keeps something that does not help this use",
+   "suggests": "may find it pretty",
+   "next": "read the use again: which mark would you miss tomorrow?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "early-or-later",
+   "can": "early",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "when",
+    "groups": {
+     "e": "early",
+     "l": "it can wait"
+    },
+    "items": [
+     {
+      "t": "how tall the door is compared with the house",
+      "g": "e",
+      "e": {
+       "l": "big-shape-too-late"
+      }
+     },
+     {
+      "t": "the pattern on the curtain",
+      "g": "l",
+      "e": {
+       "e": "detail-too-early"
+      }
+     },
+     {
+      "t": "the whole tree as one big egg shape",
+      "g": "e",
+      "e": {
+       "l": "big-shape-too-late"
+      }
+     },
+     {
+      "t": "the veins of one leaf",
+      "g": "l",
+      "e": {
+       "e": "detail-too-early"
+      }
+     },
+     {
+      "t": "where the ground meets the wall",
+      "g": "e",
+      "e": {
+       "l": "big-shape-too-late"
+      }
+     },
+     {
+      "t": "the bricks one by one",
+      "g": "l",
+      "e": {
+       "e": "detail-too-early"
+      }
+     },
+     {
+      "t": "how steep the roof is",
+      "g": "e",
+      "e": {
+       "l": "big-shape-too-late"
+      }
+     },
+     {
+      "t": "the whiskers of the dog",
+      "g": "l",
+      "e": {
+       "e": "detail-too-early"
+      }
+     },
+     {
+      "t": "the sleeping dog as one long bean",
+      "g": "e",
+      "e": {
+       "l": "big-shape-too-late"
+      }
+     },
+     {
+      "t": "the writing on the teapot",
+      "g": "l",
+      "e": {
+       "e": "detail-too-early"
+      }
+     },
+     {
+      "t": "how much of the sheet the teapot will fill",
+      "g": "e",
+      "e": {
+       "l": "big-shape-too-late"
+      }
+     },
+     {
+      "t": "where each nail in the bench sits",
+      "g": "l",
+      "e": {
+       "e": "detail-too-early"
+      }
+     },
+     {
+      "t": "whether the bench is wider than it is high",
+      "g": "e",
+      "e": {
+       "l": "big-shape-too-late"
+      }
+     },
+     {
+      "t": "which rung of the ladder has scratches",
+      "g": "l",
+      "e": {
+       "e": "detail-too-early"
+      }
+     },
+     {
+      "t": "the slant of the ladder",
+      "g": "e",
+      "e": {
+       "l": "big-shape-too-late"
+      }
+     },
+     {
+      "t": "the sticker on the box",
+      "g": "l",
+      "e": {
+       "e": "detail-too-early"
+      }
+     },
+     {
+      "t": "which of the two boxes is in front",
+      "g": "e",
+      "e": {
+       "l": "big-shape-too-late"
+      }
+     },
+     {
+      "t": "how many screws the bridge has",
+      "g": "l",
+      "e": {
+       "e": "detail-too-early"
+      }
+     },
+     {
+      "t": "the big curve of the bridge",
+      "g": "e",
+      "e": {
+       "l": "big-shape-too-late"
+      }
+     },
+     {
+      "t": "how the fringe of the lamp curls",
+      "g": "l",
+      "e": {
+       "e": "detail-too-early"
+      }
+     },
+     {
+      "t": "how far the lamp is from the window",
+      "g": "e",
+      "e": {
+       "l": "big-shape-too-late"
+      }
+     },
+     {
+      "t": "the holes for the laces",
+      "g": "l",
+      "e": {
+       "e": "detail-too-early"
+      }
+     },
+     {
+      "t": "the shoe as one wedge",
+      "g": "e",
+      "e": {
+       "l": "big-shape-too-late"
+      }
+     },
+     {
+      "t": "the shine on the chair leg",
+      "g": "l",
+      "e": {
+       "e": "detail-too-early"
+      }
+     },
+     {
+      "t": "the empty shape between the two chairs",
+      "g": "e",
+      "e": {
+       "l": "big-shape-too-late"
+      }
+     },
+     {
+      "t": "each blade of grass on the hill",
+      "g": "l",
+      "e": {
+       "e": "detail-too-early"
+      }
+     },
+     {
+      "t": "where the hill ends and the sky begins",
+      "g": "e",
+      "e": {
+       "l": "big-shape-too-late"
+      }
+     },
+     {
+      "t": "the knots in the fence boards",
+      "g": "l",
+      "e": {
+       "e": "detail-too-early"
+      }
+     },
+     {
+      "t": "the lean of the old fence",
+      "g": "e",
+      "e": {
+       "l": "big-shape-too-late"
+      }
+     },
+     {
+      "t": "where the crumbs beside the plate lie",
+      "g": "l",
+      "e": {
+       "e": "detail-too-early"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-the-note-for",
+   "can": "keep",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "keep",
+    "items": [
+     {
+      "id": "build",
+      "show": "You want to build a birdhouse like the one in the park.",
+      "a": "its shape, and which part is longer",
+      "no": {
+       "the clouds and the trees behind it as well": "draws-everything",
+       "the color of the bird that sits on it": "keeps-the-wrong-thing"
+      }
+     },
+     {
+      "id": "find",
+      "show": "You want to find the way back to a bench tomorrow.",
+      "a": "the big tree and the fork beside it",
+      "no": {
+       "every leaf and every pebble on the way": "draws-everything",
+       "the pattern in the wood of the bench": "keeps-the-wrong-thing"
+      }
+     },
+     {
+      "id": "leaf",
+      "show": "You want to look up which tree a leaf comes from.",
+      "a": "its outline and its edge",
+      "no": {
+       "the whole park with all its trees": "draws-everything",
+       "the hand that is holding it": "keeps-the-wrong-thing"
+      }
+     },
+     {
+      "id": "color",
+      "show": "You have only a pencil and want to paint the evening sky at home.",
+      "a": "where each color is, in words",
+      "no": {
+       "each cloud with all its little curls": "draws-everything",
+       "the number of windows in the house": "keeps-the-wrong-thing"
+      }
+     },
+     {
+      "id": "dog",
+      "show": "You want to remember how your dog curls up to sleep.",
+      "a": "the round shape of its back",
+      "no": {
+       "each hair from the nose to the tail": "draws-everything",
+       "the name on its collar": "keeps-the-wrong-thing"
+      }
+     },
+     {
+      "id": "shadow",
+      "show": "You want to find out how a shadow moves during the day.",
+      "a": "the shadow, with the time beside it",
+      "no": {
+       "the pole with every scratch in it": "draws-everything",
+       "a smiling sun in the corner": "keeps-the-wrong-thing"
+      }
+     },
+     {
+      "id": "room",
+      "show": "You want to try out whether a shelf fits beside the door.",
+      "a": "the door, the wall and their widths",
+      "no": {
+       "everything that lies in the room": "draws-everything",
+       "the picture that hangs by the bed": "keeps-the-wrong-thing"
+      }
+     },
+     {
+      "id": "plant",
+      "show": "You sketch a bean plant every Friday to see how it grows.",
+      "a": "its height, the leaves and the date",
+      "no": {
+       "the whole windowsill and the street behind it": "draws-everything",
+       "the label of the pot": "keeps-the-wrong-thing"
+      }
+     },
+     {
+      "id": "repair",
+      "show": "You take a block castle apart and want to build it again tomorrow.",
+      "a": "which block sits on which one",
+      "no": {
+       "the castle with the rug, the table and the lamp": "draws-everything",
+       "the face that is painted on one block": "keeps-the-wrong-thing"
+      }
+     },
+     {
+      "id": "mood",
+      "show": "You want to remember how lonely the bus stop looked in the rain.",
+      "a": "the small shelter and much empty space",
+      "no": {
+       "the whole timetable, line by line": "draws-everything",
+       "the number of the next bus": "keeps-the-wrong-thing"
+      }
+     },
+     {
+      "id": "duck",
+      "show": "The ducks on the pond do not hold still.",
+      "a": "one simple shape for each way they sit",
+      "no": {
+       "one duck with all of its feathers": "draws-everything",
+       "the bread that somebody has thrown": "keeps-the-wrong-thing"
+      }
+     },
+     {
+      "id": "tell",
+      "show": "You want to show a friend how funny the hat in the window was.",
+      "a": "the hat, and one thing beside it for its size",
+      "no": {
+       "the whole shop with its door and its sign": "draws-everything",
+       "the price of the hat": "keeps-the-wrong-thing"
+      }
+     },
+     {
+      "id": "cup",
+      "show": "You want to ask in a shop for a cup like Grandma’s.",
+      "a": "its shape, its handle and its height",
+      "no": {
+       "the kitchen with all its shelves and jars": "draws-everything",
+       "the tea that was left in it": "keeps-the-wrong-thing"
+      }
+     },
+     {
+      "id": "cloud",
+      "show": "You want to look up which kinds of cloud you saw.",
+      "a": "the outline of each kind, with the time",
+      "no": {
+       "the whole town under all of the clouds": "draws-everything",
+       "the color of the shoes that you wore": "keeps-the-wrong-thing"
+      }
+     },
+     {
+      "id": "game",
+      "show": "You want to set up your board game again just as it stood.",
+      "a": "where each piece stood on the board",
+      "no": {
+       "the table, the rug and all of the chairs": "draws-everything",
+       "the picture on the lid of the box": "keeps-the-wrong-thing"
+      }
+     },
+     {
+      "id": "tree",
+      "show": "You want to compare one tree in winter and in summer.",
+      "a": "the shape of the crown and the date",
+      "no": {
+       "each single twig, one after the other": "draws-everything",
+       "a bird that was just flying past": "keeps-the-wrong-thing"
+      }
+     },
+     {
+      "id": "seat",
+      "show": "You want to show Dad where in the hall you will sit.",
+      "a": "the stage, the door and your row",
+      "no": {
+       "all two hundred chairs, one by one": "draws-everything",
+       "the pattern on the curtain": "keeps-the-wrong-thing"
+      }
+     },
+     {
+      "id": "fold",
+      "show": "You want to fold the same paper boat again tomorrow.",
+      "a": "each fold in turn, with an arrow",
+      "no": {
+       "the whole desk with all that lies on it": "draws-everything",
+       "the words that are printed on the paper": "keeps-the-wrong-thing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "from-my-window",
+   "can": "see",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "the view from a window, only the part that you see through an empty paper frame",
+      "first": "the biggest shape and where the sky begins"
+     },
+     {
+      "what": "a shoe or a bag, just as it lies there",
+      "first": "the whole thing as one shape"
+     },
+     {
+      "what": "a plant in a pot",
+      "first": "pot and plant as two big shapes: which one is taller?"
+     },
+     {
+      "what": "a pet or a toy animal that is asleep",
+      "first": "the body as one bean or egg"
+     }
+    ]
+   },
+   "materials": "paper, a pencil; a sheet with a hole cut in it as a frame",
+   "setup": "the thing: {what} | your child sits comfortably; there is no hurry",
+   "ask": "only look at first: what do you see that you had not noticed before? | then lightly: {first} | compare: is this wider than that? hold up the pencil and measure along it, if you like | then two or three details that this thing cannot do without | write a word or an arrow where drawing is too slow | ask: what did you leave out on purpose?",
+   "watch": [
+    {
+     "see": "looks up again and again",
+     "means": "draws what is there",
+     "next": "ask: what surprised you?"
+    },
+    {
+     "see": "draws what one always draws: a house with a pointed roof",
+     "means": "draws from the head",
+     "next": "cover the paper: what shape does this roof have?"
+    },
+    {
+     "see": "one detail fills the page",
+     "means": "was the most interesting thing",
+     "next": "a fine drawing; make a second small one of the whole"
+    },
+    {
+     "see": "the thing moves or walks off",
+     "means": "that is life",
+     "next": "begin the next one beside it; it need not be finished"
+    },
+    {
+     "see": "sees little or not at all",
+     "means": "one can sketch by touch",
+     "next": "let one hand feel while the other one draws"
+    }
+   ],
+   "safety": "window closed or with a guard; nobody climbs or leans on the sill; no strangers are drawn or photographed | a pet that sleeps is left in peace | the frame is cut with blunt scissors, sitting down"
+  },
+  {
+   "id": "look-hide-draw",
+   "can": "memory",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a kitchen tool without a blade"
+     },
+     {
+      "thing": "a chair"
+     },
+     {
+      "thing": "a houseplant"
+     },
+     {
+      "thing": "your own shoe"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, a cloth to cover the thing",
+   "setup": "the thing: {thing}",
+   "ask": "look at it in peace; as long as you like | cover it, or turn around | draw it from memory | uncover it: what is as you remembered? what did you never notice? | put those into the same sheet with another color | cover it once more and draw it a second time | ask: what did you do with your eyes the second time? | you can do it, too, and compare what each of you missed",
+   "watch": [
+    {
+     "see": "the second one holds more",
+     "means": "has learned how to look",
+     "next": "try it again tomorrow without a look"
+    },
+    {
+     "see": "cannot remember much",
+     "means": "as with nearly everybody",
+     "next": "before covering, say three things aloud about it"
+    },
+    {
+     "see": "is annoyed about the mistakes",
+     "means": "may take it for a test",
+     "next": "show what you missed yourself"
+    },
+    {
+     "see": "describes it and does not draw",
+     "means": "looking is the skill here",
+     "next": "you draw what your child says"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "drawing one thing very exactly": "observational-drawing pages",
+  "bodies in motion": "gesture-drawing-capturing-movement",
+  "a clock": "the reason for speed is choosing; the use of the note does that, too",
+  "people in cafés and streets": "no strangers"
+ },
+ "sources": [
+  "https://artofsketching.com/sketching/"
+ ],
+ "lines": {
+  "when": "you sketch something from life and want all of it on the page. does this come early, or can it wait?",
+  "when.e": "it is a big shape, a place or a comparison; all the rest finds its place by it",
+  "when.l": "it is a small detail; it needs the big shapes first, and you may leave it out",
+  "keep.build": "you make a small sketch as a note. what must be in it?",
+  "keep.build.why": "for building you need shape and sizes",
+  "keep.find": "you make a small sketch as a note. what must be in it?",
+  "keep.find.why": "what one can see from far off shows the way",
+  "keep.leaf": "you make a small sketch as a note. what must be in it?",
+  "keep.leaf.why": "outline and edge tell one leaf from another",
+  "keep.color": "you make a small sketch as a note. what must be in it?",
+  "keep.color.why": "a word such as orange, with an arrow, keeps the color",
+  "keep.dog": "you make a small sketch as a note. what must be in it?",
+  "keep.dog.why": "the curl is what you want to keep",
+  "keep.shadow": "you make a small sketch as a note. what must be in it?",
+  "keep.shadow.why": "place and time are what you compare later",
+  "keep.room": "you make a small sketch as a note. what must be in it?",
+  "keep.room.why": "widths tell whether it fits",
+  "keep.plant": "you make a small sketch as a note. what must be in it?",
+  "keep.plant.why": "then the sketches can be compared",
+  "keep.repair": "you make a small sketch as a note. what must be in it?",
+  "keep.repair.why": "the order of the blocks is what you need for building",
+  "keep.mood": "you make a small sketch as a note. what must be in it?",
+  "keep.mood.why": "the empty space makes it look lonely",
+  "keep.duck": "you make a small sketch as a note. what must be in it?",
+  "keep.duck.why": "when it moves, you begin the next small shape",
+  "keep.tell": "you make a small sketch as a note. what must be in it?",
+  "keep.tell.why": "without something beside it nobody knows how big it is",
+  "keep.cup": "you make a small sketch as a note. what must be in it?",
+  "keep.cup.why": "shape and size tell this cup from others",
+  "keep.cloud": "you make a small sketch as a note. what must be in it?",
+  "keep.cloud.why": "the shape tells which kind it is",
+  "keep.game": "you make a small sketch as a note. what must be in it?",
+  "keep.game.why": "the places of the pieces are what you need",
+  "keep.tree": "you make a small sketch as a note. what must be in it?",
+  "keep.tree.why": "the same shape can be compared again later",
+  "keep.seat": "you make a small sketch as a note. what must be in it?",
+  "keep.seat.why": "the stage and the door show where your row is",
+  "keep.fold": "you make a small sketch as a note. what must be in it?",
+  "keep.fold.why": "the folds and their order make the boat"
+ }
+}

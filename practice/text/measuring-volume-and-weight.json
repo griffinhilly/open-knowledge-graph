@@ -1,0 +1,182 @@
+{
+ "title": "Measuring by cup and by scale",
+ "intro": "Your child is learning that volume says how much room something takes and weight says how heavy it is. A cup is always the same room, but what is in it does not always weigh the same.",
+ "errors": {
+  "cup-is-weight": {
+   "means": "Your child may think a cup of anything weighs the same, since the cup is the same.",
+   "next": "Weigh a cup of oats and a cup of water."
+  },
+  "forgets-the-bowl": {
+   "means": "Your child may be counting the bowl as food, since the scale shows one number for all.",
+   "next": "Ask, \"What does the empty bowl weigh? Is that food?\""
+  },
+  "adds-the-bowl": {
+   "means": "Your child may know that the bowl matters, but not which way.",
+   "next": "Ask, \"Is there more food or less than the scale shows?\""
+  },
+  "wrong-number-of-cups": {
+   "means": "Your child may have counted one cup too many or too few, or added. It can be a slip in counting.",
+   "next": "Draw the cups and write the grams into each."
+  },
+  "wrong-tool": {
+   "means": "Your child may know one tool only.",
+   "next": "Ask, \"Does it pour? Is there a gram number? Can you level it?\""
+  },
+  "wrong-group": {
+   "means": "It may be a guess, or the groups may be new to your child.",
+   "next": "Read the reason together, then ask for one more thing that belongs in that group."
+  },
+  "still-counts-the-bowl": {
+   "means": "Your child may not know yet that zero makes the scale forget the bowl.",
+   "next": "Put a bowl on, press zero and look together. Ask, \"What does the scale show now?\""
+  },
+  "not-what-is-missing": {
+   "means": "Your child may not have asked how much is still missing, and gives the whole amount or adds what is there.",
+   "next": "Ask, \"How much is there already? How much is still to come?\""
+  },
+  "slip-in-numbers": {
+   "means": "Your child is a little off, probably from a slip in taking away.",
+   "next": "Count up together from the smaller number to the bigger one."
+  },
+  "loose-or-packed": {
+   "means": "The words loose and packed may be new to your child.",
+   "next": "Press a level cup of oats down and top it up. Ask, \"What has changed?\""
+  },
+  "reads-from-above": {
+   "means": "Your child may not know that the line looks shifted when seen from above.",
+   "next": "Bend down together until the eye is level with the line, then look from above again."
+  },
+  "thick-is-heavy": {
+   "means": "Oil runs slowly, so it seems heavy. Your child may take thick for heavy, or doubt the measuring.",
+   "next": "Look at oil on water together. Ask, \"Which one is on top?\""
+  },
+  "all-recipes-alike": {
+   "means": "Your child may not have baked yet, and thinks a soup needs the same care as a cake.",
+   "next": "Ask, \"Can you add something to a soup at the end? And to a baked cake?\""
+  }
+ },
+ "tasks": {
+  "which-tool": {
+   "title": "Which tool?",
+   "about": "This checks whether your child can choose the tool from the thing and the unit."
+  },
+  "read-the-scale": {
+   "title": "Read the scale",
+   "about": "This checks whether your child can work with a bowl, the zero button and grams per cup."
+  },
+  "cup-or-gram": {
+   "title": "Cup or gram?",
+   "about": "This checks whether your child can explain why a cup is not always the same amount."
+  },
+  "five-times-one-cup": {
+   "title": "Five times one cup",
+   "materials": "A kitchen scale, a measuring cup (one cup or half a cup), {x}, a bowl, a flat knife back or a card for leveling, and paper with two columns: spooned and scooped.",
+   "setup": "You or your child press zero with the empty cup on the scale. Today use {x}.",
+   "say": "Ask first, \"Will it be the same number each time?\" Your child fills the cup five times by spoon and levels it, then five times by scooping and tapping, and writes each weight down. Usual result: {r}. Ask, \"Which column is closer together? How far apart are the lightest and the heaviest?\" The reason: {why}. Ask, \"For which things is a cup good enough?\"",
+   "watch": [
+    {
+     "see": "Writes down the differences.",
+     "means": "Your child sees that measuring always wobbles.",
+     "next": "Ask, \"How could we make the wobble smaller?\""
+    },
+    {
+     "see": "Forgets to level.",
+     "means": "The top looks nearly flat.",
+     "next": "Level it and weigh again. Ask, \"How many grams was the heap?\""
+    },
+    {
+     "see": "The scale shows a number with nothing on it.",
+     "means": "Zero was not pressed.",
+     "next": "Press zero and start again."
+    }
+   ],
+   "safety": "Use no raw flour for this: it can carry germs, and flour dust gets into eyes and noses. With clean hands and cups, the food can be used later. With a food allergy, choose another version. Wipe up spilled grains, which are slippery. A scale with a button battery must have its cover screwed shut. If a button battery is swallowed, or maybe swallowed, go to the emergency room at once.",
+   "values": {
+    "scooped and shaken cups are heavier than loosely spooned ones, often by 10 grams or more": "scooped and shaken cups are heavier than loosely spooned ones, often by 10 grams or more"
+   }
+  },
+  "recipe-in-grams": {
+   "title": "A recipe in grams",
+   "materials": "Paper and pencil, and a calculator to check, if you like.",
+   "setup": "Say, \"A cook in a country without cup measures asks for help.\" The recipe: {rec}. The chart, in grams: {ch}.",
+   "say": "Your child writes the recipe in grams and adds it up. Answer: {ans}. Ask, \"Which one is the heaviest? Is it also the one that takes the most room?\" Ask, \"The bowl weighs 400 grams. What will the scale show at the end if nobody presses zero?\" Ask, \"What else would you tell the cook?\" (How full, how packed.)",
+   "watch": [
+    {
+     "see": "Takes the biggest cup number for the heaviest.",
+     "means": "Your child is mixing up room and weight.",
+     "next": "Ask, \"What weighs more, two cups of oats or one cup of honey?\""
+    },
+    {
+     "see": "Finds half a cup by halving.",
+     "means": "Your child uses the chart well.",
+     "next": "Ask, \"And a quarter cup?\""
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "one cup: oats 89, honey 336, raisins 149": "one cup of oats is 89, one of honey 336 and one of raisins 149",
+    "one cup: rice 198, water 227, raisins 149": "one cup of rice is 198, one of water 227 and one of raisins 149",
+    "one cup: flour 120, sugar 198, cocoa 84": "one cup of flour is 120, one of sugar 198 and one of cocoa 84",
+    "178, 168 and 149 grams; together 495": "178, 168 and 149 grams, which is 495 together",
+    "198, 454 and about 75 grams; together about 727": "198, 454 and about 75 grams, which is about 727 together",
+    "360, 198 and 42 grams; together 600": "360, 198 and 42 grams, which is 600 together"
+   }
+  },
+  "zero-button-puzzle": {
+   "title": "The zero button puzzle",
+   "materials": "A kitchen scale, a light bowl or cup, dry rice and raisins, and paper.",
+   "setup": "Set the scale on a flat table. Write down each number as you go.",
+   "say": "Before each step ask, \"What will it show now?\" Then do it: {do}. At the end it shows {see}. Ask, \"{q}\" Answer: {a}. Then your child makes up a puzzle for you with the zero button.",
+   "watch": [
+    {
+     "see": "Expects 80 after the second zero.",
+     "means": "Your child thinks the scale adds everything up.",
+     "next": "Press zero again and watch. Ask, \"What has the scale forgotten?\""
+    },
+    {
+     "see": "Explains it as starting from here.",
+     "means": "Your child has the idea.",
+     "next": "Ask, \"How does this help when you bake in one bowl?\""
+    }
+   ],
+   "safety": "Dry rice and raisins are a choking risk for a child under 3 or one who mouths things. Raisins are harmful to dogs. A scale with a button battery must have its cover screwed shut. If a button battery is swallowed, or maybe swallowed, go to the emergency room at once.",
+   "values": {
+    "a minus number: the weight of the bowl": "a minus number, which is the weight of the bowl",
+    "zero was set with the bowl on; now the bowl is missing": "zero was set with the bowl on, and now the bowl is missing",
+    "80 grams: the second zero hid the first 50": "80 grams, because the second zero hid the first 50"
+   }
+  }
+ },
+ "lines": {
+  "mtool": "Which tool fits best? Tap one. Then tap the check mark.",
+  "mtool.scale": "Grams, ounces and pounds of solid things are weights. A scale also makes equal portions.",
+  "mtool.liquid": "It pours, and there is room above the line, so nothing spills.",
+  "mtool.dry": "These are dry grains and powders by the cup or spoon. Fill it and scrape the top flat.",
+  "gr.bowl": "How much is in the bowl? Tap one. Then tap the check mark.",
+  "gr.bowl.why": "Take the empty bowl off the number. The scale shows bowl and food together.",
+  "gr.zero": "How much food is in the bowl? Tap one. Then tap the check mark.",
+  "gr.zero.why": "After zero the scale no longer counts the bowl.",
+  "gr.more": "How much more has to go in? Tap one. Then tap the check mark.",
+  "gr.more.why": "It is what is needed minus what is there.",
+  "gr.cups": "How many grams is that? Tap one. Then tap the check mark.",
+  "gr.cups.why": "Take the grams of one cup as many times as there are cups.",
+  "cg.eq": "Which one is heavier? Tap one. Then tap the check mark.",
+  "cg.eq.why": "There is much air between oat flakes. A cup of water is more than twice as heavy.",
+  "cg.two": "Who has more sugar? Tap one. Then tap the check mark.",
+  "cg.two.why": "The cup is the same, but pressed powder has less air in it.",
+  "cg.best": "Which note helps most? Tap one. Then tap the check mark.",
+  "cg.best.why": "Grams do not change when flour is loose or packed.",
+  "cg.soup": "Where will you notice it more? Tap one. Then tap the check mark.",
+  "cg.soup.why": "Too much flour makes a cake dry and heavy. Soup forgives much.",
+  "cg.eye": "Which one counts? Tap one. Then tap the check mark.",
+  "cg.eye.why": "Set the cup on a flat table and bend down to it. From above the line looks wrong.",
+  "cg.oil": "What does that tell you? Tap one. Then tap the check mark.",
+  "cg.oil.why": "That is why oil floats on water. So not every liquid weighs the same as water.",
+  "cg.ounce": "Are these the same kind of ounce? Tap one. Then tap the check mark.",
+  "cg.ounce.why": "Fluid ounces are read on a cup. Ounces of a solid are read on a scale.",
+  "cg.honey": "What is a clever way? Tap one. Then tap the check mark.",
+  "cg.honey.why": "Press zero with the bowl on the scale. Then pour until it shows 100.",
+  "cg.brown": "What do you do? Tap one. Then tap the check mark.",
+  "cg.brown.why": "Packed means just that: pressed, then leveled. Here the recipe has counted on it."
+ }
+}

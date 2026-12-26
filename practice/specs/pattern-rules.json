@@ -1,0 +1,1032 @@
+{
+ "topic": "pattern-rules",
+ "understand": {
+  "whole": "a rule must settle every number: it needs a start and a step, or a way to get each number from its place",
+  "kinds": "a rule can go from one number to the next, or from the place to the number",
+  "same": "two rules can say the same in other words",
+  "loose": "a true remark, such as the numbers go up, is not yet a rule",
+  "test": "try a rule on places 1 and 2 and on a later one"
+ },
+ "can": {
+  "find": {
+   "claim": "produce",
+   "does": "finds the rule of a table and uses it both ways"
+  },
+  "place": {
+   "claim": "recognize",
+   "does": "matches a rule by place with its row"
+  },
+  "enough": {
+   "claim": "explain",
+   "does": "tells whether a rule settles the row"
+  },
+  "loose": {
+   "claim": "explain",
+   "does": "shows what a loose rule leaves open, and mends it"
+  },
+  "same": {
+   "claim": "explain",
+   "does": "tells whether two rules make the same row"
+  },
+  "mixed": {
+   "claim": "transfer",
+   "does": "finds a rule for two rows in one"
+  }
+ },
+ "errors": {
+  "forgets-to-say-the-start": {
+   "looks": "thinks the step alone is enough",
+   "suggests": "may have a start in mind and not say it",
+   "next": "begin at another number: does it still fit the rule?"
+  },
+  "looks-down-the-column": {
+   "looks": "goes on with the numbers in the column",
+   "suggests": "may not see that each row is a pair",
+   "next": "cover all rows but one: what turns the left number into the right one?"
+  },
+  "loses-the-minus": {
+   "looks": "does only the times part",
+   "suggests": "may stop after the first half of the rule",
+   "next": "try the whole rule on place 1"
+  },
+  "misses-that-it-is-fixed": {
+   "looks": "thinks other rows fit too",
+   "suggests": "may not see that the words settle the start and the step",
+   "next": "try to write a second row that fits"
+  },
+  "one-off": {
+   "looks": "is off by one",
+   "suggests": "may have miscounted",
+   "next": "check it the other way round"
+  },
+  "runs-it-the-wrong-way": {
+   "looks": "does the rule forward where it must go back",
+   "suggests": "may not see which side is missing",
+   "next": "ask: is the missing number before or after the rule?"
+  },
+  "swaps-the-two-numbers": {
+   "looks": "takes the times number for the plus number",
+   "suggests": "may mix up which number is used again and again",
+   "next": "try the rule on place 1, then on place 2"
+  },
+  "takes-a-hint-for-a-rule": {
+   "looks": "thinks that a true remark tells every number",
+   "suggests": "may not try to write the row from it",
+   "next": "write two different rows that both fit"
+  },
+  "takes-the-start-for-the-plus": {
+   "looks": "puts the first number of the row into the rule, or begins with the plus number",
+   "suggests": "may forget that place 1 already has one step in it",
+   "next": "try the rule on place 1: what comes out?"
+  },
+  "turns-minus-into-plus": {
+   "looks": "adds where the rule takes away",
+   "suggests": "may read past the word",
+   "next": "try the rule on place 1"
+  },
+  "uses-one-row-only": {
+   "looks": "takes the step from one row and adds it everywhere",
+   "suggests": "may not test the rule on every row",
+   "next": "say the rule aloud and try it on each row"
+  },
+  "wrong-group": {
+   "looks": "picks a group that does not fit",
+   "suggests": "may be guessing, or may not know yet what the question means",
+   "next": "say in your own words what the question asks, then try one easy number"
+  }
+ },
+ "tasks": [
+  {
+   "id": "find-the-rule-of-the-table",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "machine",
+   "params": {
+    "rules": [
+     "+",
+     "-",
+     "×"
+    ],
+    "by": [
+     6,
+     12
+    ],
+    "max": 120,
+    "ask": "any"
+   },
+   "items": 8
+  },
+  {
+   "id": "rule-by-place",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "place",
+    "items": [
+     {
+      "id": "b0",
+      "show": "15, 23, 31, 39, 47",
+      "a": "8 times the place, plus 7",
+      "no": {
+       "7 times the place, plus 8": "swaps-the-two-numbers",
+       "8 times the place, plus 15": "takes-the-start-for-the-plus"
+      }
+     },
+     {
+      "id": "a1",
+      "show": "4 times the place, minus 2.",
+      "a": "2, 6, 10, 14, 18",
+      "no": {
+       "6, 10, 14, 18, 22": "turns-minus-into-plus",
+       "4, 8, 12, 16, 20": "loses-the-minus"
+      }
+     },
+     {
+      "id": "b2",
+      "show": "17, 25, 33, 41, 49",
+      "a": "8 times the place, plus 9",
+      "no": {
+       "9 times the place, plus 8": "swaps-the-two-numbers",
+       "8 times the place, plus 17": "takes-the-start-for-the-plus"
+      }
+     },
+     {
+      "id": "a3",
+      "show": "9 times the place, minus 4.",
+      "a": "5, 14, 23, 32, 41",
+      "no": {
+       "13, 22, 31, 40, 49": "turns-minus-into-plus",
+       "9, 18, 27, 36, 45": "loses-the-minus"
+      }
+     },
+     {
+      "id": "b4",
+      "show": "2, 7, 12, 17, 22",
+      "a": "5 times the place, minus 3",
+      "no": {
+       "5 times the place, minus 2": "takes-the-start-for-the-plus",
+       "5 times the place, plus 3": "turns-minus-into-plus"
+      }
+     },
+     {
+      "id": "a5",
+      "show": "4 times the place, plus 6.",
+      "a": "10, 14, 18, 22, 26",
+      "no": {
+       "10, 16, 22, 28, 34": "swaps-the-two-numbers",
+       "6, 10, 14, 18, 22": "takes-the-start-for-the-plus"
+      }
+     },
+     {
+      "id": "b6",
+      "show": "7, 15, 23, 31, 39",
+      "a": "8 times the place, minus 1",
+      "no": {
+       "8 times the place, minus 7": "takes-the-start-for-the-plus",
+       "8 times the place, plus 1": "turns-minus-into-plus"
+      }
+     },
+     {
+      "id": "a7",
+      "show": "2 times the place, plus 7.",
+      "a": "9, 11, 13, 15, 17",
+      "no": {
+       "9, 16, 23, 30, 37": "swaps-the-two-numbers",
+       "7, 9, 11, 13, 15": "takes-the-start-for-the-plus"
+      }
+     },
+     {
+      "id": "b8",
+      "show": "16, 23, 30, 37, 44",
+      "a": "7 times the place, plus 9",
+      "no": {
+       "9 times the place, plus 7": "swaps-the-two-numbers",
+       "7 times the place, plus 16": "takes-the-start-for-the-plus"
+      }
+     },
+     {
+      "id": "a9",
+      "show": "9 times the place, minus 1.",
+      "a": "8, 17, 26, 35, 44",
+      "no": {
+       "10, 19, 28, 37, 46": "turns-minus-into-plus",
+       "9, 18, 27, 36, 45": "loses-the-minus"
+      }
+     },
+     {
+      "id": "b10",
+      "show": "12, 21, 30, 39, 48",
+      "a": "9 times the place, plus 3",
+      "no": {
+       "3 times the place, plus 9": "swaps-the-two-numbers",
+       "9 times the place, plus 12": "takes-the-start-for-the-plus"
+      }
+     },
+     {
+      "id": "a11",
+      "show": "3 times the place, plus 7.",
+      "a": "10, 13, 16, 19, 22",
+      "no": {
+       "10, 17, 24, 31, 38": "swaps-the-two-numbers",
+       "7, 10, 13, 16, 19": "takes-the-start-for-the-plus"
+      }
+     },
+     {
+      "id": "b12",
+      "show": "9, 13, 17, 21, 25",
+      "a": "4 times the place, plus 5",
+      "no": {
+       "5 times the place, plus 4": "swaps-the-two-numbers",
+       "4 times the place, plus 9": "takes-the-start-for-the-plus"
+      }
+     },
+     {
+      "id": "a13",
+      "show": "8 times the place, plus 6.",
+      "a": "14, 22, 30, 38, 46",
+      "no": {
+       "14, 20, 26, 32, 38": "swaps-the-two-numbers",
+       "6, 14, 22, 30, 38": "takes-the-start-for-the-plus"
+      }
+     },
+     {
+      "id": "b14",
+      "show": "12, 20, 28, 36, 44",
+      "a": "8 times the place, plus 4",
+      "no": {
+       "4 times the place, plus 8": "swaps-the-two-numbers",
+       "8 times the place, plus 12": "takes-the-start-for-the-plus"
+      }
+     },
+     {
+      "id": "a15",
+      "show": "8 times the place, minus 3.",
+      "a": "5, 13, 21, 29, 37",
+      "no": {
+       "11, 19, 27, 35, 43": "turns-minus-into-plus",
+       "8, 16, 24, 32, 40": "loses-the-minus"
+      }
+     },
+     {
+      "id": "b16",
+      "show": "10, 19, 28, 37, 46",
+      "a": "9 times the place, plus 1",
+      "no": {
+       "1 times the place, plus 9": "swaps-the-two-numbers",
+       "9 times the place, plus 10": "takes-the-start-for-the-plus"
+      }
+     },
+     {
+      "id": "a17",
+      "show": "4 times the place, plus 7.",
+      "a": "11, 15, 19, 23, 27",
+      "no": {
+       "11, 18, 25, 32, 39": "swaps-the-two-numbers",
+       "7, 11, 15, 19, 23": "takes-the-start-for-the-plus"
+      }
+     },
+     {
+      "id": "b18",
+      "show": "5, 8, 11, 14, 17",
+      "a": "3 times the place, plus 2",
+      "no": {
+       "2 times the place, plus 3": "swaps-the-two-numbers",
+       "3 times the place, plus 5": "takes-the-start-for-the-plus"
+      }
+     },
+     {
+      "id": "a19",
+      "show": "6 times the place, plus 3.",
+      "a": "9, 15, 21, 27, 33",
+      "no": {
+       "9, 12, 15, 18, 21": "swaps-the-two-numbers",
+       "3, 9, 15, 21, 27": "takes-the-start-for-the-plus"
+      }
+     },
+     {
+      "id": "b20",
+      "show": "11, 19, 27, 35, 43",
+      "a": "8 times the place, plus 3",
+      "no": {
+       "3 times the place, plus 8": "swaps-the-two-numbers",
+       "8 times the place, plus 11": "takes-the-start-for-the-plus"
+      }
+     },
+     {
+      "id": "a21",
+      "show": "7 times the place, plus 8.",
+      "a": "15, 22, 29, 36, 43",
+      "no": {
+       "15, 23, 31, 39, 47": "swaps-the-two-numbers",
+       "8, 15, 22, 29, 36": "takes-the-start-for-the-plus"
+      }
+     },
+     {
+      "id": "b22",
+      "show": "4, 10, 16, 22, 28",
+      "a": "6 times the place, minus 2",
+      "no": {
+       "6 times the place, minus 4": "takes-the-start-for-the-plus",
+       "6 times the place, plus 2": "turns-minus-into-plus"
+      }
+     },
+     {
+      "id": "a23",
+      "show": "2 times the place, minus 1.",
+      "a": "1, 3, 5, 7, 9",
+      "no": {
+       "3, 5, 7, 9, 11": "turns-minus-into-plus",
+       "2, 4, 6, 8, 10": "loses-the-minus"
+      }
+     },
+     {
+      "id": "b24",
+      "show": "3, 7, 11, 15, 19",
+      "a": "4 times the place, minus 1",
+      "no": {
+       "4 times the place, minus 3": "takes-the-start-for-the-plus",
+       "4 times the place, plus 1": "turns-minus-into-plus"
+      }
+     },
+     {
+      "id": "a25",
+      "show": "6 times the place, minus 4.",
+      "a": "2, 8, 14, 20, 26",
+      "no": {
+       "10, 16, 22, 28, 34": "turns-minus-into-plus",
+       "6, 12, 18, 24, 30": "loses-the-minus"
+      }
+     },
+     {
+      "id": "b26",
+      "show": "9, 12, 15, 18, 21",
+      "a": "3 times the place, plus 6",
+      "no": {
+       "6 times the place, plus 3": "swaps-the-two-numbers",
+       "3 times the place, plus 9": "takes-the-start-for-the-plus"
+      }
+     },
+     {
+      "id": "a27",
+      "show": "9 times the place, minus 2.",
+      "a": "7, 16, 25, 34, 43",
+      "no": {
+       "11, 20, 29, 38, 47": "turns-minus-into-plus",
+       "9, 18, 27, 36, 45": "loses-the-minus"
+      }
+     },
+     {
+      "id": "b28",
+      "show": "13, 21, 29, 37, 45",
+      "a": "8 times the place, plus 5",
+      "no": {
+       "5 times the place, plus 8": "swaps-the-two-numbers",
+       "8 times the place, plus 13": "takes-the-start-for-the-plus"
+      }
+     },
+     {
+      "id": "a29",
+      "show": "6 times the place, plus 7.",
+      "a": "13, 19, 25, 31, 37",
+      "no": {
+       "13, 20, 27, 34, 41": "swaps-the-two-numbers",
+       "7, 13, 19, 25, 31": "takes-the-start-for-the-plus"
+      }
+     },
+     {
+      "id": "b30",
+      "show": "11, 16, 21, 26, 31",
+      "a": "5 times the place, plus 6",
+      "no": {
+       "6 times the place, plus 5": "swaps-the-two-numbers",
+       "5 times the place, plus 11": "takes-the-start-for-the-plus"
+      }
+     },
+     {
+      "id": "a31",
+      "show": "7 times the place, plus 5.",
+      "a": "12, 19, 26, 33, 40",
+      "no": {
+       "12, 17, 22, 27, 32": "swaps-the-two-numbers",
+       "5, 12, 19, 26, 33": "takes-the-start-for-the-plus"
+      }
+     },
+     {
+      "id": "b32",
+      "show": "9, 17, 25, 33, 41",
+      "a": "8 times the place, plus 1",
+      "no": {
+       "1 times the place, plus 8": "swaps-the-two-numbers",
+       "8 times the place, plus 9": "takes-the-start-for-the-plus"
+      }
+     },
+     {
+      "id": "a33",
+      "show": "5 times the place, minus 1.",
+      "a": "4, 9, 14, 19, 24",
+      "no": {
+       "6, 11, 16, 21, 26": "turns-minus-into-plus",
+       "5, 10, 15, 20, 25": "loses-the-minus"
+      }
+     },
+     {
+      "id": "b34",
+      "show": "6, 11, 16, 21, 26",
+      "a": "5 times the place, plus 1",
+      "no": {
+       "1 times the place, plus 5": "swaps-the-two-numbers",
+       "5 times the place, plus 6": "takes-the-start-for-the-plus"
+      }
+     },
+     {
+      "id": "a35",
+      "show": "6 times the place, plus 2.",
+      "a": "8, 14, 20, 26, 32",
+      "no": {
+       "8, 10, 12, 14, 16": "swaps-the-two-numbers",
+       "2, 8, 14, 20, 26": "takes-the-start-for-the-plus"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "is-the-rule-enough",
+   "can": "enough",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "enough",
+    "groups": {
+     "one": "only one row",
+     "many": "more than one row"
+    },
+    "items": [
+     {
+      "t": "Start at 3. Add 5 each time.",
+      "g": "one",
+      "e": {
+       "many": "misses-that-it-is-fixed"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "Add 5 each time.",
+      "g": "many",
+      "e": {
+       "one": "forgets-to-say-the-start"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Start at 40. Take away 4 each time, down to 0.",
+      "g": "one",
+      "e": {
+       "many": "misses-that-it-is-fixed"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Take away 4 each time.",
+      "g": "many",
+      "e": {
+       "one": "forgets-to-say-the-start"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "4 times the place.",
+      "g": "one",
+      "e": {
+       "many": "misses-that-it-is-fixed"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "All numbers are in the 4 times table.",
+      "g": "many",
+      "e": {
+       "one": "takes-a-hint-for-a-rule"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Start at 5. Double each time.",
+      "g": "one",
+      "e": {
+       "many": "misses-that-it-is-fixed"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Double each time.",
+      "g": "many",
+      "e": {
+       "one": "forgets-to-say-the-start"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The first two are 4 and 7. The same is added each time.",
+      "g": "one",
+      "e": {
+       "many": "misses-that-it-is-fixed"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The first two are 4 and 7.",
+      "g": "many",
+      "e": {
+       "one": "takes-a-hint-for-a-rule"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The third number is 12. Each number is double the one before.",
+      "g": "one",
+      "e": {
+       "many": "misses-that-it-is-fixed"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The third number is 12.",
+      "g": "many",
+      "e": {
+       "one": "takes-a-hint-for-a-rule"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "10 times the place, take away 1.",
+      "g": "one",
+      "e": {
+       "many": "misses-that-it-is-fixed"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "All numbers end in 9.",
+      "g": "many",
+      "e": {
+       "one": "takes-a-hint-for-a-rule"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Start at 1. Add 1, then 2, then 3, always one more.",
+      "g": "one",
+      "e": {
+       "many": "misses-that-it-is-fixed"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Start at 1. Add a little more each time.",
+      "g": "many",
+      "e": {
+       "one": "takes-a-hint-for-a-rule"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The place times itself.",
+      "g": "one",
+      "e": {
+       "many": "misses-that-it-is-fixed"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Start at 1. The numbers get larger.",
+      "g": "many",
+      "e": {
+       "one": "takes-a-hint-for-a-rule"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Start at 100. Take away 10 each time, down to 0.",
+      "g": "one",
+      "e": {
+       "many": "misses-that-it-is-fixed"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Start at 100. Take away the same each time.",
+      "g": "many",
+      "e": {
+       "one": "takes-a-hint-for-a-rule"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Start at 2. Take turns: add 3, add 1, add 3, add 1.",
+      "g": "one",
+      "e": {
+       "many": "misses-that-it-is-fixed"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Take turns: add 3, add 1, add 3, add 1.",
+      "g": "many",
+      "e": {
+       "one": "forgets-to-say-the-start"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The second number is 9. Add 4 each time.",
+      "g": "one",
+      "e": {
+       "many": "misses-that-it-is-fixed"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Add an even number each time. Start at 9.",
+      "g": "many",
+      "e": {
+       "one": "takes-a-hint-for-a-rule"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "All even numbers from 2 on, in order.",
+      "g": "one",
+      "e": {
+       "many": "misses-that-it-is-fixed"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Only even numbers, getting larger.",
+      "g": "many",
+      "e": {
+       "one": "takes-a-hint-for-a-rule"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Red, blue, blue, again and again.",
+      "g": "one",
+      "e": {
+       "many": "misses-that-it-is-fixed"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Red and blue take turns in some way.",
+      "g": "many",
+      "e": {
+       "one": "takes-a-hint-for-a-rule"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Start at 7. Always 7.",
+      "g": "one",
+      "e": {
+       "many": "misses-that-it-is-fixed"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Always the same number.",
+      "g": "many",
+      "e": {
+       "one": "forgets-to-say-the-start"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "6 more than the place.",
+      "g": "one",
+      "e": {
+       "many": "misses-that-it-is-fixed"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Add 6 each time.",
+      "g": "many",
+      "e": {
+       "one": "forgets-to-say-the-start"
+      },
+      "w": "w31"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "two-rows-for-a-loose-rule",
+   "can": "loose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "The numbers go up.",
+      "a": "1, 2, 3, 4 and 5, 50, 51, 900",
+      "m": "Start at 1. Add 1 each time."
+     },
+     {
+      "s": "Add the same each time.",
+      "a": "0, 10, 20, 30 and 7, 8, 9, 10",
+      "m": "Start at 7. Add 10 each time."
+     },
+     {
+      "s": "Start at 6 and use only even numbers.",
+      "a": "6, 8, 10, 12 and 6, 100, 2, 44",
+      "m": "Start at 6. Add 2 each time."
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {s}",
+   "ask": "say: this is meant to be a rule. Write two rows that both do what it says and are as different as you can | ask: what does the rule not tell? | say: now mend it, so that only one row fits, and change as few words as you can | answer: for example {a}; mended: {m}",
+   "watch": [
+    {
+     "see": "obeys every word and still makes an odd row",
+     "means": "may see what a rule leaves open",
+     "next": "ask: what did you know that the words did not say?"
+    },
+    {
+     "see": "writes the row that was probably meant",
+     "means": "may fill the gap without noticing",
+     "next": "ask: could it also start at another number?"
+    },
+    {
+     "see": "mends it by writing the numbers down",
+     "means": "that shows the row, not how it goes on",
+     "next": "ask: how does somebody find the tenth number?"
+    },
+    {
+     "see": "says a start and a step",
+     "means": "that is enough for a row of this kind",
+     "next": "ask: what else could a rule use instead of a step?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "do-they-say-the-same",
+   "can": "same",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Start at 2. Add 3 each time.",
+      "q": "3 times the place, minus 1.",
+      "a": "the same row: 2, 5, 8, 11, 14",
+      "w": "both have step 3 and the same first number, so they can never part"
+     },
+     {
+      "p": "Start at 7. Add 4 each time.",
+      "q": "4 times the place, plus 3.",
+      "a": "the same row: 7, 11, 15, 19, 23",
+      "w": "both have step 4 and the same first number, so they can never part"
+     },
+     {
+      "p": "Start at 5. Add 5 each time.",
+      "q": "5 times the place, plus 5.",
+      "a": "not the same: the first makes 5, 10, 15, 20, 25, the second 10, 15, 20, 25, 30",
+      "w": "the step is the same, but the first number is not; 5 times the place alone would fit"
+     },
+     {
+      "p": "Start at 10. Add 2 each time.",
+      "q": "2 times the place, plus 8.",
+      "a": "the same row: 10, 12, 14, 16, 18",
+      "w": "both have step 2 and the same first number, so they can never part"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write both: {p} | {q}",
+   "ask": "ask: do these two rules make the same row? how can you find out? | write the first five numbers of each | ask: could they part later on? why, or why not? | then: which one would you take to find the 30th number? | answer: {a}; {w}",
+   "watch": [
+    {
+     "see": "writes both rows and compares",
+     "means": "a good test for the first numbers",
+     "next": "ask: how do you know about the numbers you did not write?"
+    },
+    {
+     "see": "compares only the step",
+     "means": "may forget the start",
+     "next": "ask: what is the first number of each?"
+    },
+    {
+     "see": "takes the rule by place for the 30th number",
+     "means": "may see what that kind of rule is good for",
+     "next": "ask: when is the other kind easier?"
+    },
+    {
+     "see": "says that only one way of saying it can be right",
+     "means": "may think that a row has just one rule",
+     "next": "find a third way to say it together"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-rows-in-one",
+   "can": "mixed",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "1, 10, 2, 20, 3, 30, 4, 40",
+      "a": "odd places count 1, 2, 3; even places count 10, 20, 30",
+      "n": 11,
+      "v": 6
+     },
+     {
+      "r": "5, 100, 6, 90, 7, 80, 8, 70",
+      "a": "odd places go up by 1 from 5; even places go down by 10 from 100",
+      "n": 10,
+      "v": 60
+     },
+     {
+      "r": "3, 3, 6, 3, 9, 3, 12, 3",
+      "a": "odd places count by threes from 3; even places are always 3",
+      "n": 13,
+      "v": 21
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {r}",
+   "ask": "ask: this looks wild. What happens at places 1, 3, 5? and at 2, 4, 6? | say: write a rule that somebody else could use | ask: which number stands at place {n}? | answer: {a}; place {n}: {v} | then your child makes one for you",
+   "watch": [
+    {
+     "see": "takes the places apart in two groups",
+     "means": "may look at the place and not only at the neighbor",
+     "next": "ask: how would three rows in one look?"
+    },
+    {
+     "see": "looks at the jumps only and finds no sense",
+     "means": "the jumps go up and down here",
+     "next": "cover each second number with a finger"
+    },
+    {
+     "see": "finds the rule and does not say where it starts",
+     "means": "may know it and not say it",
+     "next": "use the rule exactly as it was said"
+    },
+    {
+     "see": "finds a different rule that fits all the numbers shown",
+     "means": "right too",
+     "next": "ask what comes next by each rule"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "telling a rule to somebody who writes": "patterns-and-sequences",
+  "two steps in one machine": "growing-patterns",
+  "how the growth itself changes": "growing-patterns"
+ },
+ "sources": [
+  "https://merga.net.au/wp-content/uploads/DOCS/common/Uploaded%20files/Annual%20Conference%20Proceedings/2016%20Annual%20Conference%20Proceedings/Miller.pdf (opened; Year 3: step to step comes before the rule by step number)",
+  "https://merga.net.au/wp-content/uploads/DOCS/common/Uploaded%20files/Annual%20Conference%20Proceedings/2005%20Annual%20Conference%20Proceedings/Warren%20RP882005.pdf (opened; about nine and a half years old: children tend to look down the table, not across)"
+ ],
+ "lines": {
+  "place.b0": "Which rule makes this row? The place is 1 for the first number.",
+  "place.b0.why": "place 1: 8 × 1 + 7 = 15; place 2: 8 × 2 + 7 = 23",
+  "place.a1": "Which row does this rule make?",
+  "place.a1.why": "place 1: 4 × 1 − 2 = 2; place 2: 4 × 2 − 2 = 6",
+  "place.b2": "Which rule makes this row? The place is 1 for the first number.",
+  "place.b2.why": "place 1: 8 × 1 + 9 = 17; place 2: 8 × 2 + 9 = 25",
+  "place.a3": "Which row does this rule make?",
+  "place.a3.why": "place 1: 9 × 1 − 4 = 5; place 2: 9 × 2 − 4 = 14",
+  "place.b4": "Which rule makes this row? The place is 1 for the first number.",
+  "place.b4.why": "place 1: 5 × 1 − 3 = 2; place 2: 5 × 2 − 3 = 7",
+  "place.a5": "Which row does this rule make?",
+  "place.a5.why": "place 1: 4 × 1 + 6 = 10; place 2: 4 × 2 + 6 = 14",
+  "place.b6": "Which rule makes this row? The place is 1 for the first number.",
+  "place.b6.why": "place 1: 8 × 1 − 1 = 7; place 2: 8 × 2 − 1 = 15",
+  "place.a7": "Which row does this rule make?",
+  "place.a7.why": "place 1: 2 × 1 + 7 = 9; place 2: 2 × 2 + 7 = 11",
+  "place.b8": "Which rule makes this row? The place is 1 for the first number.",
+  "place.b8.why": "place 1: 7 × 1 + 9 = 16; place 2: 7 × 2 + 9 = 23",
+  "place.a9": "Which row does this rule make?",
+  "place.a9.why": "place 1: 9 × 1 − 1 = 8; place 2: 9 × 2 − 1 = 17",
+  "place.b10": "Which rule makes this row? The place is 1 for the first number.",
+  "place.b10.why": "place 1: 9 × 1 + 3 = 12; place 2: 9 × 2 + 3 = 21",
+  "place.a11": "Which row does this rule make?",
+  "place.a11.why": "place 1: 3 × 1 + 7 = 10; place 2: 3 × 2 + 7 = 13",
+  "place.b12": "Which rule makes this row? The place is 1 for the first number.",
+  "place.b12.why": "place 1: 4 × 1 + 5 = 9; place 2: 4 × 2 + 5 = 13",
+  "place.a13": "Which row does this rule make?",
+  "place.a13.why": "place 1: 8 × 1 + 6 = 14; place 2: 8 × 2 + 6 = 22",
+  "place.b14": "Which rule makes this row? The place is 1 for the first number.",
+  "place.b14.why": "place 1: 8 × 1 + 4 = 12; place 2: 8 × 2 + 4 = 20",
+  "place.a15": "Which row does this rule make?",
+  "place.a15.why": "place 1: 8 × 1 − 3 = 5; place 2: 8 × 2 − 3 = 13",
+  "place.b16": "Which rule makes this row? The place is 1 for the first number.",
+  "place.b16.why": "place 1: 9 × 1 + 1 = 10; place 2: 9 × 2 + 1 = 19",
+  "place.a17": "Which row does this rule make?",
+  "place.a17.why": "place 1: 4 × 1 + 7 = 11; place 2: 4 × 2 + 7 = 15",
+  "place.b18": "Which rule makes this row? The place is 1 for the first number.",
+  "place.b18.why": "place 1: 3 × 1 + 2 = 5; place 2: 3 × 2 + 2 = 8",
+  "place.a19": "Which row does this rule make?",
+  "place.a19.why": "place 1: 6 × 1 + 3 = 9; place 2: 6 × 2 + 3 = 15",
+  "place.b20": "Which rule makes this row? The place is 1 for the first number.",
+  "place.b20.why": "place 1: 8 × 1 + 3 = 11; place 2: 8 × 2 + 3 = 19",
+  "place.a21": "Which row does this rule make?",
+  "place.a21.why": "place 1: 7 × 1 + 8 = 15; place 2: 7 × 2 + 8 = 22",
+  "place.b22": "Which rule makes this row? The place is 1 for the first number.",
+  "place.b22.why": "place 1: 6 × 1 − 2 = 4; place 2: 6 × 2 − 2 = 10",
+  "place.a23": "Which row does this rule make?",
+  "place.a23.why": "place 1: 2 × 1 − 1 = 1; place 2: 2 × 2 − 1 = 3",
+  "place.b24": "Which rule makes this row? The place is 1 for the first number.",
+  "place.b24.why": "place 1: 4 × 1 − 1 = 3; place 2: 4 × 2 − 1 = 7",
+  "place.a25": "Which row does this rule make?",
+  "place.a25.why": "place 1: 6 × 1 − 4 = 2; place 2: 6 × 2 − 4 = 8",
+  "place.b26": "Which rule makes this row? The place is 1 for the first number.",
+  "place.b26.why": "place 1: 3 × 1 + 6 = 9; place 2: 3 × 2 + 6 = 12",
+  "place.a27": "Which row does this rule make?",
+  "place.a27.why": "place 1: 9 × 1 − 2 = 7; place 2: 9 × 2 − 2 = 16",
+  "place.b28": "Which rule makes this row? The place is 1 for the first number.",
+  "place.b28.why": "place 1: 8 × 1 + 5 = 13; place 2: 8 × 2 + 5 = 21",
+  "place.a29": "Which row does this rule make?",
+  "place.a29.why": "place 1: 6 × 1 + 7 = 13; place 2: 6 × 2 + 7 = 19",
+  "place.b30": "Which rule makes this row? The place is 1 for the first number.",
+  "place.b30.why": "place 1: 5 × 1 + 6 = 11; place 2: 5 × 2 + 6 = 16",
+  "place.a31": "Which row does this rule make?",
+  "place.a31.why": "place 1: 7 × 1 + 5 = 12; place 2: 7 × 2 + 5 = 19",
+  "place.b32": "Which rule makes this row? The place is 1 for the first number.",
+  "place.b32.why": "place 1: 8 × 1 + 1 = 9; place 2: 8 × 2 + 1 = 17",
+  "place.a33": "Which row does this rule make?",
+  "place.a33.why": "place 1: 5 × 1 − 1 = 4; place 2: 5 × 2 − 1 = 9",
+  "place.b34": "Which rule makes this row? The place is 1 for the first number.",
+  "place.b34.why": "place 1: 5 × 1 + 1 = 6; place 2: 5 × 2 + 1 = 11",
+  "place.a35": "Which row does this rule make?",
+  "place.a35.why": "place 1: 6 × 1 + 2 = 8; place 2: 6 × 2 + 2 = 14",
+  "enough": "How many rows fit this rule?",
+  "enough.one": "the words settle every number",
+  "enough.many": "two rows that differ both fit",
+  "enough.w0": "only this row fits: 3, 8, 13, and so on",
+  "enough.w1": "3, 8, 13 fits, and so does 4, 9, 14",
+  "enough.w2": "only this row fits: 40, 36, 32, and so on",
+  "enough.w3": "40, 36, 32 fits, and so does 30, 26, 22",
+  "enough.w4": "only this row fits: 4, 8, 12, and so on",
+  "enough.w5": "4, 8, 12 fits, and so does 8, 16, 24",
+  "enough.w6": "only this row fits: 5, 10, 20, and so on",
+  "enough.w7": "5, 10, 20 fits, and so does 3, 6, 12",
+  "enough.w8": "only this row fits: 4, 7, 10, and so on",
+  "enough.w9": "4, 7, 10 fits, and so does 4, 7, 11",
+  "enough.w10": "only this row fits: 3, 6, 12, 24, and so on",
+  "enough.w11": "4, 8, 12 fits, and so does 10, 11, 12",
+  "enough.w12": "only this row fits: 9, 19, 29, and so on",
+  "enough.w13": "9, 19, 29 fits, and so does 19, 39, 59",
+  "enough.w14": "only this row fits: 1, 2, 4, 7, and so on",
+  "enough.w15": "1, 2, 4, 7 fits, and so does 1, 3, 6, 10",
+  "enough.w16": "only this row fits: 1, 4, 9, and so on",
+  "enough.w17": "1, 4, 9 fits, and so does 1, 2, 3",
+  "enough.w18": "only this row fits: 100, 90, 80, and so on",
+  "enough.w19": "100, 90, 80 fits, and so does 100, 95, 90",
+  "enough.w20": "only this row fits: 2, 5, 6, 9, and so on",
+  "enough.w21": "2, 5, 6, 9 fits, and so does 7, 10, 11, 14",
+  "enough.w22": "only this row fits: 5, 9, 13, and so on",
+  "enough.w23": "9, 11, 13 fits, and so does 9, 13, 17",
+  "enough.w24": "only this row fits: 2, 4, 6, and so on",
+  "enough.w25": "2, 4, 6 fits, and so does 2, 8, 10",
+  "enough.w26": "only this row fits: red, blue, blue, red, and so on",
+  "enough.w27": "red, blue, red, blue fits, and so does red, red, blue, blue",
+  "enough.w28": "only this row fits: 7, 7, 7, and so on",
+  "enough.w29": "7, 7, 7 fits, and so does 2, 2, 2",
+  "enough.w30": "only this row fits: 7, 8, 9, and so on",
+  "enough.w31": "6, 12, 18 fits, and so does 1, 7, 13"
+ }
+}

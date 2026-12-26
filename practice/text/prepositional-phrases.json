@@ -1,0 +1,103 @@
+{
+ "title": "Prepositional phrases",
+ "intro": "Your child is learning about small groups such as \"on the shelf\" that begin with a preposition and tell which one, or how, when or where.",
+ "errors": {
+  "takes-it-for-how-or-where": {
+   "means": "Such phrases often sound like a place, even when they belong to a noun.",
+   "next": "Ask, for example, \"Which book?\" The answer is \"the book on the shelf\"."
+  },
+  "takes-it-for-which-one": {
+   "means": "Your child may be tying the phrase to the person or thing in the sentence.",
+   "next": "Ask, \"Does it tell which one? Or does it tell how, when or where it happens?\""
+  },
+  "to-is-always-a-preposition": {
+   "means": "Your child may look at \"to\" alone.",
+   "next": "Ask, \"Is the word after to a thing or a doing?\""
+  },
+  "to-with-a-noun-missed": {
+   "means": "Your child may think that \"to\" always goes with a verb.",
+   "next": "Ask, \"What comes after 'to': something that one does, or a person, a place or a thing?\""
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups are not clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "what-does-it-belong-to": {
+   "title": "What does it belong to?",
+   "about": "This checks whether your child can tell what the phrase belongs to."
+  },
+  "two-kinds-of-to": {
+   "title": "Two kinds of to",
+   "about": "This checks whether your child can tell \"to\" with a noun from \"to\" with a verb."
+  },
+  "move-it-about": {
+   "title": "Move it about",
+   "materials": "Strips of paper and a pencil.",
+   "setup": "Write this sentence: {l} Cut out this part: {p}.",
+   "say": "Say, \"Read the sentence without the part. Is it still whole?\" Your child puts the part in the front and reads it aloud. Ask, \"Does it still say the same?\" The answer: {a}. Ask, \"What does the part tell: which one, or how, when, where?\" Then your child writes a sentence with two such parts and tries all the places.",
+   "values": {
+    "it cannot: Of the pot the lid is hot is no English": "it cannot: \"Of the pot the lid is hot\" is not an English sentence"
+   },
+   "watch": [
+    {
+     "see": "Moves it and hears a new story.",
+     "means": "Your child may notice that a part takes hold of what stands beside it.",
+     "next": "Draw both stories."
+    },
+    {
+     "see": "Says each place is fine.",
+     "means": "Your child is reading for the words and not for the sense.",
+     "next": "Act it out and ask, \"Who has the drum?\""
+    },
+    {
+     "see": "Likes the one with the part in front.",
+     "means": "That order gives the part more weight.",
+     "next": "Ask, \"Where would a story begin like that?\""
+    },
+    {
+     "see": "Finds a sentence where nothing can move.",
+     "means": "Your child may see that the part belongs to a noun.",
+     "next": "Ask which noun."
+    }
+   ]
+  },
+  "two-pictures-one-line": {
+   "title": "Two pictures, one line",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this sentence: {l}",
+   "say": "Say, \"We each draw it without looking at the other paper.\" Compare the drawings and ask, \"Who is right?\" Both can be. The two pictures: {a}. Then say, \"Change the line so that only one picture fits.\" Ways to do it: {f}. Ask, \"What did you do? Did you move the part, or add a word?\"",
+   "watch": [
+    {
+     "see": "Sees only one picture.",
+     "means": "The first picture that comes is strong.",
+     "next": "Draw the other one yourself and ask, \"Does it fit the words?\""
+    },
+    {
+     "see": "Mends it by moving the part.",
+     "means": "Your child may know that place tells what it belongs to.",
+     "next": "Ask for the other picture too."
+    },
+    {
+     "see": "Mends it with \"who\" or \"that\".",
+     "means": "That is a good way.",
+     "next": "Ask which is shorter."
+    },
+    {
+     "see": "Does not like to draw.",
+     "means": "The drawing is only a help.",
+     "next": "Use toys."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "job": "What does the part in capitals tell? Tap one. Then tap the check mark.",
+  "job.n": "It belongs to the noun just before it. It says which one, or what kind.",
+  "job.v": "It belongs to the doing. It says how, when or where.",
+  "to": "What follows the word \"to\"? Tap one. Then tap the check mark.",
+  "to.p": "A person, a place, a thing or a number follows. \"To\" with its noun is a prepositional phrase.",
+  "to.i": "A verb follows, which is something that one does."
+ }
+}

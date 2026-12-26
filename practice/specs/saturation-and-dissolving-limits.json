@@ -1,0 +1,726 @@
+{
+ "topic": "saturation-and-dissolving-limits",
+ "understand": {
+  "limit": "a certain amount of water can dissolve only so much; then the rest stays on the bottom, however long you stir: the water is saturated",
+  "more": "twice the water dissolves twice as much; stirring only makes it quicker",
+  "stuff": "the limit is different for each stuff: about 200 grams of sugar but only about 36 grams of salt in 100 grams of water at room temperature",
+  "temp": "warm water dissolves clearly more sugar; for salt warmth changes almost nothing",
+  "back": "when the water cools or dries up, what it cannot hold comes out as crystals",
+  "same": "what lies on the bottom is the same stuff: add water and it dissolves too"
+ },
+ "can": {
+  "limit": {
+   "claim": "transfer",
+   "does": "uses the limit of one cup to tell what happens in several"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains the limit and what changes it"
+  },
+  "find": {
+   "claim": "produce",
+   "does": "finds a limit by counting and compares two of them"
+  },
+  "back": {
+   "claim": "explain",
+   "does": "predicts when crystals come out"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "uses the limit to solve a problem"
+  }
+ },
+ "errors": {
+  "stir-harder": {
+   "looks": "thinks stirring raises the limit",
+   "suggests": "stirring does help at first",
+   "next": "ask: does stirring bring more water into the cup?"
+  },
+  "forgets-the-water": {
+   "looks": "forgets that there is more water than one cup",
+   "suggests": "may look only at the spoons",
+   "next": "ask: how many cups are there? what can each one take?"
+  },
+  "no-limit": {
+   "looks": "thinks there is always room for more",
+   "suggests": "the first spoons vanish so easily",
+   "next": "add salt to one spoon of water: how soon does it stop?"
+  },
+  "all-the-same": {
+   "looks": "thinks every stuff has the same limit",
+   "suggests": "they all look like white powder",
+   "next": "compare one spoon of water with salt and one with sugar"
+  },
+  "bottom-is-other-stuff": {
+   "looks": "thinks the stuff on the bottom is a different one",
+   "suggests": "it does behave differently from the first spoons",
+   "next": "pour off the water, add fresh water: what happens to it?"
+  },
+  "warm-does-all": {
+   "looks": "thinks warmth always lets much more dissolve",
+   "suggests": "that is true for sugar and many others",
+   "next": "say: salt hardly cares; that is why we test each stuff"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be a guess, or the groups are new",
+   "next": "read the reason together, then ask for one more thing that belongs there"
+  }
+ },
+ "lines": {
+  "sat": "you stir for a long time | what do you get?",
+  "sat.room": "the limit times the number of cups is more than the spoons that went in",
+  "sat.full": "the limit times the number of cups is just the number of spoons",
+  "sat.left": "more spoons went in than all the cups together can take",
+  "satwhy.stir": "what would help?",
+  "satwhy.stir.why": "the water has all the salt it can take; only more water makes room",
+  "satwhy.sand": "what is most likely?",
+  "satwhy.sand.why": "full of salt does not mean full of everything: each stuff has its own limit",
+  "satwhy.bottom": "what happens to it?",
+  "satwhy.bottom.why": "it was ordinary salt all the time; there was only no room left",
+  "satwhy.table": "you have 50 grams of each. what dissolves fully in 100 grams of water?",
+  "satwhy.table.why": "50 is less than 200 but more than 36",
+  "satwhy.warm": "what does this say about salt?",
+  "satwhy.warm.why": "with sugar it is different: there warm water takes clearly more",
+  "satwhy.cool": "where do the crystals come from?",
+  "satwhy.cool.why": "the sugar that the cold water has no room for comes out again",
+  "satwhy.dry": "why not on the first day?",
+  "satwhy.dry.why": "crystals start when there is too little water left for all the salt",
+  "satwhy.twice": "what do you need?",
+  "satwhy.twice.why": "twice the salt needs twice the water",
+  "satwhy.fine": "which cup can take more salt in the end?",
+  "satwhy.fine.why": "small grains only dissolve faster; it is the same stuff and the same water",
+  "satwhy.sea": "what does that tell you about its water?",
+  "satwhy.sea.why": "when the water has all it can take, the rest comes out as crystals",
+  "satwhy.look": "which one was saturated?",
+  "satwhy.look.why": "one more spoon is the test: a full cup takes no more"
+ },
+ "tasks": [
+  {
+   "id": "room-for-more",
+   "can": "limit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "sat",
+    "groups": {
+     "room": "room for more",
+     "full": "exactly full, nothing left over",
+     "left": "some stays on the bottom"
+    },
+    "items": [
+     {
+      "t": "One cup can take 4 spoons. 4 spoons go into 2 cups.",
+      "g": "room",
+      "e": {
+       "full": "forgets-the-water",
+       "left": "wrong-group"
+      }
+     },
+     {
+      "t": "One cup can take 4 spoons. 5 spoons go into 2 cups.",
+      "g": "room",
+      "e": {
+       "full": "wrong-group",
+       "left": "forgets-the-water"
+      }
+     },
+     {
+      "t": "One cup can take 6 spoons. 16 spoons go into 3 cups.",
+      "g": "room",
+      "e": {
+       "full": "wrong-group",
+       "left": "forgets-the-water"
+      }
+     },
+     {
+      "t": "One cup can take 6 spoons. 2 spoons go into 1 cup.",
+      "g": "room",
+      "e": {
+       "full": "wrong-group",
+       "left": "wrong-group"
+      }
+     },
+     {
+      "t": "One cup can take 8 spoons. 6 spoons go into 1 cup.",
+      "g": "room",
+      "e": {
+       "full": "wrong-group",
+       "left": "wrong-group"
+      }
+     },
+     {
+      "t": "One cup can take 4 spoons. 2 spoons go into 1 cup.",
+      "g": "room",
+      "e": {
+       "full": "wrong-group",
+       "left": "wrong-group"
+      }
+     },
+     {
+      "t": "One cup can take 8 spoons. 5 spoons go into 1 cup.",
+      "g": "room",
+      "e": {
+       "full": "wrong-group",
+       "left": "wrong-group"
+      }
+     },
+     {
+      "t": "One cup can take 9 spoons. 8 spoons go into 1 cup.",
+      "g": "room",
+      "e": {
+       "full": "wrong-group",
+       "left": "wrong-group"
+      }
+     },
+     {
+      "t": "One cup can take 6 spoons. 10 spoons go into 2 cups.",
+      "g": "room",
+      "e": {
+       "full": "wrong-group",
+       "left": "forgets-the-water"
+      }
+     },
+     {
+      "t": "One cup can take 4 spoons. 7 spoons go into 2 cups.",
+      "g": "room",
+      "e": {
+       "full": "wrong-group",
+       "left": "forgets-the-water"
+      }
+     },
+     {
+      "t": "One cup can take 6 spoons. 15 spoons go into 3 cups.",
+      "g": "room",
+      "e": {
+       "full": "wrong-group",
+       "left": "forgets-the-water"
+      }
+     },
+     {
+      "t": "One cup can take 3 spoons. 3 spoons go into 2 cups.",
+      "g": "room",
+      "e": {
+       "full": "forgets-the-water",
+       "left": "wrong-group"
+      }
+     },
+     {
+      "t": "One cup can take 7 spoons. 13 spoons go into 2 cups.",
+      "g": "room",
+      "e": {
+       "full": "wrong-group",
+       "left": "forgets-the-water"
+      }
+     },
+     {
+      "t": "One cup can take 5 spoons. 2 spoons go into 1 cup.",
+      "g": "room",
+      "e": {
+       "full": "wrong-group",
+       "left": "wrong-group"
+      }
+     },
+     {
+      "t": "One cup can take 7 spoons. 14 spoons go into 2 cups.",
+      "g": "full",
+      "e": {
+       "room": "no-limit",
+       "left": "forgets-the-water"
+      }
+     },
+     {
+      "t": "One cup can take 5 spoons. 10 spoons go into 2 cups.",
+      "g": "full",
+      "e": {
+       "room": "no-limit",
+       "left": "forgets-the-water"
+      }
+     },
+     {
+      "t": "One cup can take 6 spoons. 6 spoons go into 1 cup.",
+      "g": "full",
+      "e": {
+       "room": "no-limit",
+       "left": "wrong-group"
+      }
+     },
+     {
+      "t": "One cup can take 8 spoons. 16 spoons go into 2 cups.",
+      "g": "full",
+      "e": {
+       "room": "no-limit",
+       "left": "forgets-the-water"
+      }
+     },
+     {
+      "t": "One cup can take 7 spoons. 7 spoons go into 1 cup.",
+      "g": "full",
+      "e": {
+       "room": "no-limit",
+       "left": "wrong-group"
+      }
+     },
+     {
+      "t": "One cup can take 3 spoons. 3 spoons go into 1 cup.",
+      "g": "full",
+      "e": {
+       "room": "no-limit",
+       "left": "wrong-group"
+      }
+     },
+     {
+      "t": "One cup can take 4 spoons. 8 spoons go into 2 cups.",
+      "g": "full",
+      "e": {
+       "room": "no-limit",
+       "left": "forgets-the-water"
+      }
+     },
+     {
+      "t": "One cup can take 9 spoons. 9 spoons go into 1 cup.",
+      "g": "full",
+      "e": {
+       "room": "no-limit",
+       "left": "wrong-group"
+      }
+     },
+     {
+      "t": "One cup can take 8 spoons. 24 spoons go into 3 cups.",
+      "g": "full",
+      "e": {
+       "room": "no-limit",
+       "left": "forgets-the-water"
+      }
+     },
+     {
+      "t": "One cup can take 9 spoons. 27 spoons go into 3 cups.",
+      "g": "full",
+      "e": {
+       "room": "no-limit",
+       "left": "forgets-the-water"
+      }
+     },
+     {
+      "t": "One cup can take 4 spoons. 4 spoons go into 1 cup.",
+      "g": "full",
+      "e": {
+       "room": "no-limit",
+       "left": "wrong-group"
+      }
+     },
+     {
+      "t": "One cup can take 3 spoons. 9 spoons go into 3 cups.",
+      "g": "full",
+      "e": {
+       "room": "no-limit",
+       "left": "forgets-the-water"
+      }
+     },
+     {
+      "t": "One cup can take 6 spoons. 12 spoons go into 2 cups.",
+      "g": "full",
+      "e": {
+       "room": "no-limit",
+       "left": "forgets-the-water"
+      }
+     },
+     {
+      "t": "One cup can take 4 spoons. 12 spoons go into 3 cups.",
+      "g": "full",
+      "e": {
+       "room": "no-limit",
+       "left": "forgets-the-water"
+      }
+     },
+     {
+      "t": "One cup can take 8 spoons. 9 spoons go into 1 cup.",
+      "g": "left",
+      "e": {
+       "room": "no-limit",
+       "full": "wrong-group"
+      }
+     },
+     {
+      "t": "One cup can take 7 spoons. 22 spoons go into 3 cups.",
+      "g": "left",
+      "e": {
+       "room": "no-limit",
+       "full": "wrong-group"
+      }
+     },
+     {
+      "t": "One cup can take 4 spoons. 7 spoons go into 1 cup.",
+      "g": "left",
+      "e": {
+       "room": "no-limit",
+       "full": "wrong-group"
+      }
+     },
+     {
+      "t": "One cup can take 5 spoons. 14 spoons go into 2 cups.",
+      "g": "left",
+      "e": {
+       "room": "no-limit",
+       "full": "wrong-group"
+      }
+     },
+     {
+      "t": "One cup can take 3 spoons. 5 spoons go into 1 cup.",
+      "g": "left",
+      "e": {
+       "room": "no-limit",
+       "full": "wrong-group"
+      }
+     },
+     {
+      "t": "One cup can take 3 spoons. 7 spoons go into 2 cups.",
+      "g": "left",
+      "e": {
+       "room": "no-limit",
+       "full": "wrong-group"
+      }
+     },
+     {
+      "t": "One cup can take 9 spoons. 10 spoons go into 1 cup.",
+      "g": "left",
+      "e": {
+       "room": "no-limit",
+       "full": "wrong-group"
+      }
+     },
+     {
+      "t": "One cup can take 9 spoons. 11 spoons go into 1 cup.",
+      "g": "left",
+      "e": {
+       "room": "no-limit",
+       "full": "wrong-group"
+      }
+     },
+     {
+      "t": "One cup can take 4 spoons. 14 spoons go into 3 cups.",
+      "g": "left",
+      "e": {
+       "room": "no-limit",
+       "full": "wrong-group"
+      }
+     },
+     {
+      "t": "One cup can take 4 spoons. 13 spoons go into 3 cups.",
+      "g": "left",
+      "e": {
+       "room": "no-limit",
+       "full": "wrong-group"
+      }
+     },
+     {
+      "t": "One cup can take 5 spoons. 6 spoons go into 1 cup.",
+      "g": "left",
+      "e": {
+       "room": "no-limit",
+       "full": "wrong-group"
+      }
+     },
+     {
+      "t": "One cup can take 5 spoons. 13 spoons go into 2 cups.",
+      "g": "left",
+      "e": {
+       "room": "no-limit",
+       "full": "wrong-group"
+      }
+     },
+     {
+      "t": "One cup can take 9 spoons. 29 spoons go into 3 cups.",
+      "g": "left",
+      "e": {
+       "room": "no-limit",
+       "full": "wrong-group"
+      }
+     },
+     {
+      "t": "One cup can take 9 spoons. 22 spoons go into 2 cups.",
+      "g": "left",
+      "e": {
+       "room": "no-limit",
+       "full": "wrong-group"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "why-does-it-stop",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "satwhy",
+    "items": [
+     {
+      "id": "stir",
+      "show": "Salt lies on the bottom of a cup of water. Ava stirs for an hour. The salt still lies there.",
+      "a": "Add more water",
+      "no": {
+       "Stir the other way round": "stir-harder",
+       "Use a bigger spoon": "stir-harder"
+      }
+     },
+     {
+      "id": "sand",
+      "show": "The water in a cup is saturated with salt. You stir in one spoon of sugar.",
+      "a": "Much of the sugar still dissolves",
+      "no": {
+       "No sugar at all can dissolve": "all-the-same",
+       "All the salt turns into sugar": "bottom-is-other-stuff"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "You pour the salt water off the salt that lay on the bottom. Then you add fresh water to that salt.",
+      "a": "It dissolves as the first spoons did",
+      "no": {
+       "Nothing, it is a kind that cannot dissolve": "bottom-is-other-stuff",
+       "It floats, since the water is fresh": "bottom-is-other-stuff"
+      }
+     },
+     {
+      "id": "table",
+      "show": "In 100 grams of water at room temperature: at most about 200 grams of sugar, or about 36 grams of salt.",
+      "a": "The sugar",
+      "no": {
+       "The salt": "all-the-same",
+       "Both of them": "no-limit"
+      }
+     },
+     {
+      "id": "warm",
+      "show": "In 100 grams of water at most this much salt dissolves. Ice cold: about 36 grams. Very warm, at 50 degrees Celsius: about 37 grams.",
+      "a": "Warmth changes its limit very little",
+      "no": {
+       "Warm water takes twice as much": "warm-does-all",
+       "Cold water takes no salt": "warm-does-all"
+      }
+     },
+     {
+      "id": "cool",
+      "show": "A cook dissolves as much sugar as possible in hot water. The next day the syrup is cold, and crystals sit in it.",
+      "a": "Cold water cannot hold so much sugar",
+      "no": {
+       "New sugar formed out of the air": "bottom-is-other-stuff",
+       "The water froze into sugar": "bottom-is-other-stuff"
+      }
+     },
+     {
+      "id": "dry",
+      "show": "A plate of salt water that is not saturated stands in a dry room. Slowly the water leaves. After two days the first crystals show.",
+      "a": "There was still enough water for the salt",
+      "no": {
+       "Salt needs two days to grow up": "bottom-is-other-stuff",
+       "The salt had left with the water": "no-limit"
+      }
+     },
+     {
+      "id": "twice",
+      "show": "A glass takes 7 spoons of salt. You want to dissolve 14 spoons.",
+      "a": "Two glasses of water",
+      "no": {
+       "One glass and twice the time": "stir-harder",
+       "One glass and a finer salt": "stir-harder"
+      }
+     },
+     {
+      "id": "fine",
+      "show": "Fine salt and coarse salt are stirred into two equal cups. The fine salt is gone sooner.",
+      "a": "Neither, the limit is equal",
+      "no": {
+       "The one with fine salt": "stir-harder",
+       "The one with coarse salt": "all-the-same"
+      }
+     },
+     {
+      "id": "sea",
+      "show": "The Dead Sea is so salty that salt settles on its floor and shore.",
+      "a": "It is full of salt",
+      "no": {
+       "It could still take much more": "no-limit",
+       "The salt there is a kind that cannot dissolve": "bottom-is-other-stuff"
+      }
+     },
+     {
+      "id": "look",
+      "show": "Two cups of clear water look alike. In cup A one more spoon of salt vanishes. In cup B it stays on the bottom.",
+      "a": "Cup B",
+      "no": {
+       "Cup A": "no-limit",
+       "Nobody can tell": "no-limit"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "find-the-limit",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a quarter cup of cool water and salt",
+      "b": "half a cup of cool water and salt",
+      "r": "about 3 or 4 level teaspoons in the quarter cup, about 7 in the half cup: twice the water, twice the salt",
+      "need": "about 13 level teaspoons of salt"
+     },
+     {
+      "a": "a quarter cup of water from the refrigerator and salt",
+      "b": "a quarter cup of lukewarm water and salt",
+      "r": "nearly the same, about 3 or 4 level teaspoons each; in the lukewarm water it only goes faster",
+      "need": "about 8 level teaspoons of salt"
+     },
+     {
+      "a": "one tablespoon of water and salt",
+      "b": "one tablespoon of water and sugar",
+      "r": "not quite 1 level teaspoon of salt, but 6 or more of sugar; the sugar needs long stirring and the water gets thick",
+      "need": "2 level teaspoons of salt and 8 of sugar"
+     }
+    ]
+   },
+   "materials": "{need} | two clear plastic cups | a measuring cup, a teaspoon, a flat knife back or card to level it | paper for tally marks",
+   "setup": "cup one: {a} | cup two: {b} | every spoon is leveled",
+   "ask": "ask before: how many spoons will vanish in each? write the bets | add one spoon, stir until nothing is seen, make a tally mark; then the next | stop when some still lies there after two minutes of stirring | usual result: {r} | ask: what does the water in the cup have now? say the word: saturated | ask: is the stuff on the bottom another stuff? how could you find out?",
+   "watch": [
+    {
+     "see": "adds the next spoon before the last one is gone",
+     "means": "may be in a hurry",
+     "next": "say: the tally counts only what has vanished"
+    },
+    {
+     "see": "the water stays cloudy",
+     "means": "table salt often has a powder in it that keeps it loose; that is not the limit",
+     "next": "let it stand: look at the grains on the bottom, not at the cloud"
+    },
+    {
+     "see": "says that more stirring will do it",
+     "means": "a fair idea to test",
+     "next": "stir for one more minute by the clock, then decide together"
+    },
+    {
+     "see": "adds water to dissolve the rest",
+     "means": "has understood what the limit depends on",
+     "next": "ask: how much more water is needed for one more spoon?"
+    }
+   ],
+   "safety": "nobody drinks or tastes the salt water: so much salt is harmful; keep salt and salt water from small children and pets, and pour it away after | keep it out of eyes and cuts | lukewarm, never hot | plastic, not glass | wipe up spills at once: wet floors are slippery | empty every cup and bowl after; never leave water standing where a small child can reach it: a small child can drown even in a little water"
+  },
+  {
+   "id": "bring-it-back",
+   "can": "back",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "cup": "salt water that is full: some salt is still on the bottom; pour off the clear part",
+      "r": "crystals show soon, often the next day, first at the rim"
+     },
+     {
+      "cup": "one level teaspoon of salt in a quarter cup of water",
+      "r": "nothing to see at first; crystals come only when most of the water has left"
+     },
+     {
+      "cup": "two level teaspoons of salt in a quarter cup of water, half of it on a wide plate and half in a small cup",
+      "r": "the plate is first: its water leaves faster"
+     }
+    ]
+   },
+   "materials": "{cup} | a dark plastic plate, or dark paper under a clear one | a calendar",
+   "setup": "your child pours a thin layer on the plate | stand it high up in a dry, airy place | no heating",
+   "ask": "ask before: on which day will the first crystal show? mark it on the calendar | look each day at the same time and draw what you see | usual result: {r} | ask: why did it start just then? | answer: there was too little water left for all the salt | look at the crystals: many are small squares",
+   "watch": [
+    {
+     "see": "says the salt came from the air",
+     "means": "the water was clear, so this seems to be new",
+     "next": "ask: what did we stir in at the start?"
+    },
+    {
+     "see": "links it to the limit",
+     "means": "uses the idea backward",
+     "next": "ask: how could you make the first crystal come sooner?"
+    },
+    {
+     "see": "only a white film, no squares",
+     "means": "it dried fast",
+     "next": "try a slower place, or a deeper layer, and compare"
+    }
+   ],
+   "safety": "nobody drinks or tastes the salt water: so much salt is harmful; keep salt and salt water from small children and pets, and pour it away after | look, do not lick; wash the plate well before food goes on it | wipe up spills"
+  },
+  {
+   "id": "the-lemonade-stand",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "At a stand the lemonade is ice cold. The sugar lies on the bottom, and the drink is not sweet enough.",
+      "a": "the sugar has not dissolved yet: cold water takes it up slowly; stir longer, use finer sugar, or let a grown-up make a syrup in warm water first"
+     },
+     {
+      "p": "In a fish tank for sea fish the owner needs very salty water. One bucket takes no more salt, and there is still half a bag left.",
+      "a": "take more water for the rest of the bag; stirring does not help. And saturated water would be far too salty for the fish"
+     },
+     {
+      "p": "A salt maker has a wide, flat pond of sea water. No salt can be seen. The maker wants salt without any machine.",
+      "a": "wait: sun and wind take the water away; when the rest is full, salt settles out"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read it aloud: {p}",
+   "ask": "ask: what is going on? is it the limit, or only the speed? | your child draws the cup or pond before and after | one answer: {a} | ask: how could they test that with one spoon and one cup?",
+   "watch": [
+    {
+     "see": "tells speed and limit apart",
+     "means": "the hardest point here",
+     "next": "ask: which of these change the limit: more stirring, more water, finer grains?"
+    },
+    {
+     "see": "says: just stir harder",
+     "means": "helps with speed only",
+     "next": "ask: what if nothing changes after an hour?"
+    }
+   ],
+   "safety": "talk and drawing only | warm syrup is a grown-up's job: hot sugar burns badly"
+  }
+ ],
+ "left_out": {
+  "rock candy from boiling syrup": "boiling sugar burns badly: only named as a grown-up's work",
+  "what dissolving is": "covered by dissolving-and-solutions"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Solubility_table (opened by the checker: salt 35.65 g at 0 °C, 35.89 at 20 °C, 36.69 at 50 °C)",
+  "https://chestofbooks.com/food/science/Experimental-Cookery/The-Solubility-Of-The-Sugars.html (opened by the checker: sugar 179 g at 0 °C, 204 g at 20 °C, 260 g at 50 °C in 100 g of water)",
+  "https://www.kingarthurbaking.com/learn/ingredient-weight-chart (opened: salt 18 g and sugar about 12 g in a tablespoon)"
+ ]
+}

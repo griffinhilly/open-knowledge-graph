@@ -1,0 +1,869 @@
+{
+ "topic": "paragraph-structure",
+ "understand": {
+  "jobs": "each sentence in a paragraph has a job: say the main idea, support it (a fact, a reason, an example), or lead on to what comes next",
+  "main": "the sentence with the main idea (topic sentence) is wide enough for all the others; it mostly comes first and can also stand in the middle or at the end",
+  "glue": "the sentences hold together by order, by linking words (however, as a result, for example), and by words that point back (it, this, these)",
+  "link": "as a result: this came of it; however: it goes the other way; for example: here is one case",
+  "not-all": "too many linking words sound stiff; often the order alone is enough"
+ },
+ "can": {
+  "main": {
+   "claim": "recognize",
+   "does": "finds the sentence that is wide enough for the others, wherever it stands"
+  },
+  "link": {
+   "claim": "recognize",
+   "does": "chooses the linking word by what the second sentence does"
+  },
+  "order": {
+   "claim": "explain",
+   "does": "puts mixed sentences in order and names the words that gave it away"
+  },
+  "claim": {
+   "claim": "produce",
+   "does": "builds a paragraph from one claim and supports it"
+  }
+ },
+ "errors": {
+  "first-is-main": {
+   "looks": "takes the first sentence for the main idea",
+   "suggests": "has learned that it stands there, which is mostly so",
+   "next": "ask of each: do the other two tell more about it?"
+  },
+  "takes-a-detail": {
+   "looks": "takes one of the details",
+   "suggests": "may like the most striking one",
+   "next": "ask: is there a sentence that both others belong to?"
+  },
+  "turn-or-result": {
+   "looks": "mixes up however and as a result",
+   "suggests": "may not ask what one would expect",
+   "next": "ask: would you expect that after the first sentence?"
+  },
+  "example-missed": {
+   "looks": "does not see that the second sentence is one case of the first",
+   "suggests": "an example and a result can look alike",
+   "next": "ask: is it one of them, or did it come of it?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-one-holds-the-others",
+   "can": "main",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "main",
+    "groups": {
+     "1": "the first",
+     "2": "the one in the middle",
+     "3": "the last"
+    },
+    "items": [
+     {
+      "t": "Ants are strong. One can carry a big leaf. Some drag dead beetles home.",
+      "g": "1",
+      "e": {
+       "2": "takes-a-detail",
+       "3": "takes-a-detail"
+      }
+     },
+     {
+      "t": "Our street is noisy. Trucks pass all night. Two dogs bark at them.",
+      "g": "1",
+      "e": {
+       "2": "takes-a-detail",
+       "3": "takes-a-detail"
+      }
+     },
+     {
+      "t": "Aunt Bea loves old things. Her radio has round knobs. Her phone has a dial.",
+      "g": "1",
+      "e": {
+       "2": "takes-a-detail",
+       "3": "takes-a-detail"
+      }
+     },
+     {
+      "t": "Rain helps the farm. It fills the pond. It wakes the seeds.",
+      "g": "1",
+      "e": {
+       "2": "takes-a-detail",
+       "3": "takes-a-detail"
+      }
+     },
+     {
+      "t": "The bus was a mess. Peels lay on the seats. The floor was sticky.",
+      "g": "1",
+      "e": {
+       "2": "takes-a-detail",
+       "3": "takes-a-detail"
+      }
+     },
+     {
+      "t": "Omar is a careful driver. He stops at each sign. He slows down near schools.",
+      "g": "1",
+      "e": {
+       "2": "takes-a-detail",
+       "3": "takes-a-detail"
+      }
+     },
+     {
+      "t": "Winter is hard for birds. Seeds are under the snow. The nights are long.",
+      "g": "1",
+      "e": {
+       "2": "takes-a-detail",
+       "3": "takes-a-detail"
+      }
+     },
+     {
+      "t": "Our school feels like a small town. It has a kitchen. It even has a post box.",
+      "g": "1",
+      "e": {
+       "2": "takes-a-detail",
+       "3": "takes-a-detail"
+      }
+     },
+     {
+      "t": "Noor's boat is full of tricks. The seats turn into beds. The table folds away.",
+      "g": "1",
+      "e": {
+       "2": "takes-a-detail",
+       "3": "takes-a-detail"
+      }
+     },
+     {
+      "t": "The play was funny. The king lost his pants. The horse sneezed.",
+      "g": "1",
+      "e": {
+       "2": "takes-a-detail",
+       "3": "takes-a-detail"
+      }
+     },
+     {
+      "t": "Bread can be made in many shapes. Some is flat. Some is braided.",
+      "g": "1",
+      "e": {
+       "2": "takes-a-detail",
+       "3": "takes-a-detail"
+      }
+     },
+     {
+      "t": "The hill is good for kites. The wind never stops. There are no trees.",
+      "g": "1",
+      "e": {
+       "2": "takes-a-detail",
+       "3": "takes-a-detail"
+      }
+     },
+     {
+      "t": "My twin cousins like different things. Lin plays chess. Mei climbs rocks.",
+      "g": "1",
+      "e": {
+       "2": "takes-a-detail",
+       "3": "takes-a-detail"
+      }
+     },
+     {
+      "t": "A river is a road, too. Boats bring sand. Rafts carry logs.",
+      "g": "1",
+      "e": {
+       "2": "takes-a-detail",
+       "3": "takes-a-detail"
+      }
+     },
+     {
+      "t": "Seeds are under the snow. Winter is hard for birds. The nights are long.",
+      "g": "2",
+      "e": {
+       "1": "first-is-main",
+       "3": "takes-a-detail"
+      }
+     },
+     {
+      "t": "Trucks pass all night. Our street is noisy. Two dogs bark at them.",
+      "g": "2",
+      "e": {
+       "1": "first-is-main",
+       "3": "takes-a-detail"
+      }
+     },
+     {
+      "t": "The eggs were gone by nine. The market sold out fast. By noon there was no bread.",
+      "g": "2",
+      "e": {
+       "1": "first-is-main",
+       "3": "takes-a-detail"
+      }
+     },
+     {
+      "t": "His hat is green. Kofi likes one color best. He even painted his door green.",
+      "g": "2",
+      "e": {
+       "1": "first-is-main",
+       "3": "takes-a-detail"
+      }
+     },
+     {
+      "t": "The slide has a crack. The playground needs help. One swing is missing.",
+      "g": "2",
+      "e": {
+       "1": "first-is-main",
+       "3": "takes-a-detail"
+      }
+     },
+     {
+      "t": "She hums on the bus. Rosa is always making music. She drums on her plate.",
+      "g": "2",
+      "e": {
+       "1": "first-is-main",
+       "3": "takes-a-detail"
+      }
+     },
+     {
+      "t": "Some guard sheep. Dogs can do many jobs. Others find lost people.",
+      "g": "2",
+      "e": {
+       "1": "first-is-main",
+       "3": "takes-a-detail"
+      }
+     },
+     {
+      "t": "The tent fell down. The trip went wrong. A goat ate the map.",
+      "g": "2",
+      "e": {
+       "1": "first-is-main",
+       "3": "takes-a-detail"
+      }
+     },
+     {
+      "t": "One sleeps in the sink. Our cats choose odd beds. The other likes the bread box.",
+      "g": "2",
+      "e": {
+       "1": "first-is-main",
+       "3": "takes-a-detail"
+      }
+     },
+     {
+      "t": "The bell is cracked. The old tower needs repair. Its steps are loose.",
+      "g": "2",
+      "e": {
+       "1": "first-is-main",
+       "3": "takes-a-detail"
+      }
+     },
+     {
+      "t": "In spring it has blossoms. The plum tree is good all year. In fall it gives fruit.",
+      "g": "2",
+      "e": {
+       "1": "first-is-main",
+       "3": "takes-a-detail"
+      }
+     },
+     {
+      "t": "He carries bags for Mr. Sosa. Ben is a kind neighbor. He waters Ana's plants.",
+      "g": "2",
+      "e": {
+       "1": "first-is-main",
+       "3": "takes-a-detail"
+      }
+     },
+     {
+      "t": "It has a drum to lend. Our library is full of surprises. It also lends cake pans.",
+      "g": "2",
+      "e": {
+       "1": "first-is-main",
+       "3": "takes-a-detail"
+      }
+     },
+     {
+      "t": "The soup was cold. Lunch was no success. The rice was burnt.",
+      "g": "2",
+      "e": {
+       "1": "first-is-main",
+       "3": "takes-a-detail"
+      }
+     },
+     {
+      "t": "The wind never stops. There are no trees. The hill is good for kites.",
+      "g": "3",
+      "e": {
+       "1": "first-is-main",
+       "2": "takes-a-detail"
+      }
+     },
+     {
+      "t": "Peels lay on the seats. The floor was sticky. The bus was a mess.",
+      "g": "3",
+      "e": {
+       "1": "first-is-main",
+       "2": "takes-a-detail"
+      }
+     },
+     {
+      "t": "Her radio has round knobs. Her phone has a dial. Aunt Bea loves old things.",
+      "g": "3",
+      "e": {
+       "1": "first-is-main",
+       "2": "takes-a-detail"
+      }
+     },
+     {
+      "t": "The roof leaks. Two windows are broken. The barn must be mended.",
+      "g": "3",
+      "e": {
+       "1": "first-is-main",
+       "2": "takes-a-detail"
+      }
+     },
+     {
+      "t": "The baby slept. The dog lay still. It was a quiet afternoon.",
+      "g": "3",
+      "e": {
+       "1": "first-is-main",
+       "2": "takes-a-detail"
+      }
+     },
+     {
+      "t": "He lost a glove on Monday. On Tuesday it was his bag. Sam loses everything.",
+      "g": "3",
+      "e": {
+       "1": "first-is-main",
+       "2": "takes-a-detail"
+      }
+     },
+     {
+      "t": "One is as big as a plate. Another fits on a pin. Moths come in many sizes.",
+      "g": "3",
+      "e": {
+       "1": "first-is-main",
+       "2": "takes-a-detail"
+      }
+     },
+     {
+      "t": "She fixed the lamp. Then she mended a chair. My aunt can repair anything.",
+      "g": "3",
+      "e": {
+       "1": "first-is-main",
+       "2": "takes-a-detail"
+      }
+     },
+     {
+      "t": "Nurses ride on it. Bakers take it at three. The night bus helps many workers.",
+      "g": "3",
+      "e": {
+       "1": "first-is-main",
+       "2": "takes-a-detail"
+      }
+     },
+     {
+      "t": "The paint is still wet. The door has no handle. The shed is not finished.",
+      "g": "3",
+      "e": {
+       "1": "first-is-main",
+       "2": "takes-a-detail"
+      }
+     },
+     {
+      "t": "Lin brought rice. Omar brought beans. Everybody helped with the party.",
+      "g": "3",
+      "e": {
+       "1": "first-is-main",
+       "2": "takes-a-detail"
+      }
+     },
+     {
+      "t": "The path is steep. The rocks are loose. The way up is not easy.",
+      "g": "3",
+      "e": {
+       "1": "first-is-main",
+       "2": "takes-a-detail"
+      }
+     },
+     {
+      "t": "It can be a boat. It can be a cave. A big box is a great toy.",
+      "g": "3",
+      "e": {
+       "1": "first-is-main",
+       "2": "takes-a-detail"
+      }
+     },
+     {
+      "t": "Grandpa tells jokes in it. Dad sings there. Our kitchen is a cheerful place.",
+      "g": "3",
+      "e": {
+       "1": "first-is-main",
+       "2": "takes-a-detail"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-link-fits",
+   "can": "link",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "link",
+    "groups": {
+     "r": "As a result",
+     "h": "However",
+     "e": "For example"
+    },
+    "items": [
+     {
+      "t": "Our bus broke down. ___, we came late.",
+      "g": "r",
+      "e": {
+       "h": "turn-or-result"
+      }
+     },
+     {
+      "t": "It had not rained for weeks. ___, the grass was brown.",
+      "g": "r",
+      "e": {
+       "h": "turn-or-result"
+      }
+     },
+     {
+      "t": "Nobody had shut the gate. ___, the goats got out.",
+      "g": "r",
+      "e": {
+       "h": "turn-or-result"
+      }
+     },
+     {
+      "t": "The baker was ill all week. ___, there was no fresh bread.",
+      "g": "r",
+      "e": {
+       "h": "turn-or-result"
+      }
+     },
+     {
+      "t": "The river rose in the night. ___, the road was closed.",
+      "g": "r",
+      "e": {
+       "h": "turn-or-result"
+      }
+     },
+     {
+      "t": "Mia practiced every day. ___, she played much better.",
+      "g": "r",
+      "e": {
+       "h": "turn-or-result"
+      }
+     },
+     {
+      "t": "The flashlight was left on for a week. ___, the battery was empty.",
+      "g": "r",
+      "e": {
+       "h": "turn-or-result"
+      }
+     },
+     {
+      "t": "Snow blocked the doors. ___, school stayed shut.",
+      "g": "r",
+      "e": {
+       "h": "turn-or-result"
+      }
+     },
+     {
+      "t": "We forgot to water the beans. ___, they dried up.",
+      "g": "r",
+      "e": {
+       "h": "turn-or-result"
+      }
+     },
+     {
+      "t": "The tent had a hole. ___, our blankets got wet.",
+      "g": "r",
+      "e": {
+       "h": "turn-or-result"
+      }
+     },
+     {
+      "t": "Everybody brought soup. ___, we had more than we could eat.",
+      "g": "r",
+      "e": {
+       "h": "turn-or-result"
+      }
+     },
+     {
+      "t": "The sign was upside down. ___, many people got lost.",
+      "g": "r",
+      "e": {
+       "h": "turn-or-result"
+      }
+     },
+     {
+      "t": "We planted these trees ten years ago. ___, there is shade now.",
+      "g": "r",
+      "e": {
+       "h": "turn-or-result"
+      }
+     },
+     {
+      "t": "The ice had melted. ___, nobody could skate.",
+      "g": "r",
+      "e": {
+       "h": "turn-or-result"
+      }
+     },
+     {
+      "t": "Our bus broke down. ___, we came on time.",
+      "g": "h",
+      "e": {
+       "r": "turn-or-result"
+      }
+     },
+     {
+      "t": "The cave looked empty. ___, a bat lived in it.",
+      "g": "h",
+      "e": {
+       "r": "turn-or-result"
+      }
+     },
+     {
+      "t": "Most owls hunt at night. ___, a few hunt by day.",
+      "g": "h",
+      "e": {
+       "r": "turn-or-result"
+      }
+     },
+     {
+      "t": "The soup looked odd. ___, it tasted good.",
+      "g": "h",
+      "e": {
+       "r": "turn-or-result"
+      }
+     },
+     {
+      "t": "We left very early. ___, we missed the train.",
+      "g": "h",
+      "e": {
+       "r": "turn-or-result"
+      }
+     },
+     {
+      "t": "My brother loves plums. ___, he cannot stand pears.",
+      "g": "h",
+      "e": {
+       "r": "turn-or-result"
+      }
+     },
+     {
+      "t": "The box is small. ___, it is very heavy.",
+      "g": "h",
+      "e": {
+       "r": "turn-or-result"
+      }
+     },
+     {
+      "t": "Many people like summer best. ___, my aunt prefers snow.",
+      "g": "h",
+      "e": {
+       "r": "turn-or-result"
+      }
+     },
+     {
+      "t": "The map showed a bridge. ___, there was none.",
+      "g": "h",
+      "e": {
+       "r": "turn-or-result"
+      }
+     },
+     {
+      "t": "I set two alarms. ___, I slept until ten.",
+      "g": "h",
+      "e": {
+       "r": "turn-or-result"
+      }
+     },
+     {
+      "t": "The film was very long. ___, nobody got bored.",
+      "g": "h",
+      "e": {
+       "r": "turn-or-result"
+      }
+     },
+     {
+      "t": "The dog looks fierce. ___, it is afraid of mice.",
+      "g": "h",
+      "e": {
+       "r": "turn-or-result"
+      }
+     },
+     {
+      "t": "Everybody expected rain. ___, the sky stayed blue.",
+      "g": "h",
+      "e": {
+       "r": "turn-or-result"
+      }
+     },
+     {
+      "t": "The bike is very old. ___, it has never broken down.",
+      "g": "h",
+      "e": {
+       "r": "turn-or-result"
+      }
+     },
+     {
+      "t": "Our bus is full of surprises. ___, there is a bell for the dog.",
+      "g": "e",
+      "e": {
+       "r": "example-missed",
+       "h": "example-missed"
+      }
+     },
+     {
+      "t": "Some birds cannot fly. ___, the ostrich can only run.",
+      "g": "e",
+      "e": {
+       "r": "example-missed",
+       "h": "example-missed"
+      }
+     },
+     {
+      "t": "My aunt has odd pets. ___, she keeps a snail named Bo.",
+      "g": "e",
+      "e": {
+       "r": "example-missed",
+       "h": "example-missed"
+      }
+     },
+     {
+      "t": "Our town has very old buildings. ___, the mill was built in 1790.",
+      "g": "e",
+      "e": {
+       "r": "example-missed",
+       "h": "example-missed"
+      }
+     },
+     {
+      "t": "Some animals sleep through the winter. ___, the groundhog does.",
+      "g": "e",
+      "e": {
+       "r": "example-missed",
+       "h": "example-missed"
+      }
+     },
+     {
+      "t": "One word can have two meanings. ___, a bat is an animal or a stick.",
+      "g": "e",
+      "e": {
+       "r": "example-missed",
+       "h": "example-missed"
+      }
+     },
+     {
+      "t": "We eat the roots of some plants. ___, a carrot is a root.",
+      "g": "e",
+      "e": {
+       "r": "example-missed",
+       "h": "example-missed"
+      }
+     },
+     {
+      "t": "People greet each other in many ways. ___, some bow.",
+      "g": "e",
+      "e": {
+       "r": "example-missed",
+       "h": "example-missed"
+      }
+     },
+     {
+      "t": "Some games need no toys at all. ___, tag needs only friends.",
+      "g": "e",
+      "e": {
+       "r": "example-missed",
+       "h": "example-missed"
+      }
+     },
+     {
+      "t": "Not all deserts are hot. ___, the Gobi has icy winters.",
+      "g": "e",
+      "e": {
+       "r": "example-missed",
+       "h": "example-missed"
+      }
+     },
+     {
+      "t": "English has words from many languages. ___, kindergarten comes from German.",
+      "g": "e",
+      "e": {
+       "r": "example-missed",
+       "h": "example-missed"
+      }
+     },
+     {
+      "t": "Some jobs are done at night. ___, many bakers start at two.",
+      "g": "e",
+      "e": {
+       "r": "example-missed",
+       "h": "example-missed"
+      }
+     },
+     {
+      "t": "Many tools have a handle. ___, a hammer has one.",
+      "g": "e",
+      "e": {
+       "r": "example-missed",
+       "h": "example-missed"
+      }
+     },
+     {
+      "t": "Small things can be strong. ___, an ant can lift a leaf.",
+      "g": "e",
+      "e": {
+       "r": "example-missed",
+       "h": "example-missed"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-gave-it-away",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "It was full of old letters. / One of them was from a ship. / We found a box under the stairs. / This one we read aloud.",
+      "a": "We found a box under the stairs. It was full of old letters. One of them was from a ship. This one we read aloud.",
+      "w": "it, them, this"
+     },
+     {
+      "m": "However, the second one held. / We wanted a bridge for our toy train. / The first bridge was made of paper, and it broke. / That was because it was folded.",
+      "a": "We wanted a bridge for our toy train. The first bridge was made of paper, and it broke. However, the second one held. That was because it was folded.",
+      "w": "the first, however, the second, that"
+     },
+     {
+      "m": "These need water every day. / In March we planted beans. / As a result, we take turns with the can. / Soon small green plants came up.",
+      "a": "In March we planted beans. Soon small green plants came up. These need water every day. As a result, we take turns with the can.",
+      "w": "soon, these, as a result"
+     }
+    ]
+   },
+   "materials": "four strips of paper",
+   "setup": "write one sentence on each strip and mix them; each / shows where a strip ends: {m}",
+   "ask": "child lays them in order and reads them aloud | the order that works: {a} | ask: which words told you? child rings the words that point back or link | words that help: {w} | then child takes one strip away: which one is missed the most? | child writes a fifth sentence that fits at the end",
+   "watch": [
+    {
+     "see": "goes by what happened and not by the words",
+     "means": "a good way too",
+     "next": "ask: and which word on the strip agrees with you?"
+    },
+    {
+     "see": "starts with a strip that says it or these",
+     "means": "may not look for what the word points to",
+     "next": "ask: what is it? where have we heard about it?"
+    },
+    {
+     "see": "finds another order that makes sense",
+     "means": "some paragraphs allow two",
+     "next": "read it aloud: does every pointing word still have something to point to?"
+    },
+    {
+     "see": "wants more linking words",
+     "means": "some writers put one into every sentence",
+     "next": "try it aloud: does it help, or is it in the way?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "says-who-show-me",
+   "can": "claim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Our street is a good place to live.",
+      "q": "what could somebody see there today?"
+     },
+     {
+      "c": "A bike is better than a car in a town.",
+      "q": "when is that so, and when not?"
+     },
+     {
+      "c": "Breakfast is the best meal.",
+      "q": "what makes it better than supper?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write this claim at the top: {c}",
+   "ask": "say: I do not believe it yet | child gives one fact, one example and one reason | each becomes a sentence under the claim | if stuck, ask: {q} | then child adds one sentence that leads on or rounds it off, if it needs one | reads it aloud; you stop at any sentence that does not help the claim | then change the claim to the opposite: which sentences must go? which one can stay?",
+   "watch": [
+    {
+     "see": "gives the same reason three times in other words",
+     "means": "may feel very sure",
+     "next": "ask: what would I see if I went there?"
+    },
+    {
+     "see": "says the opposite is true",
+     "means": "an honest view",
+     "next": "let child write that claim instead and support it"
+    },
+    {
+     "see": "puts the claim at the end",
+     "means": "that works: the reader finds out last",
+     "next": "read both ways aloud: which one is stronger here?"
+    },
+    {
+     "see": "has a sentence that would fit both claims",
+     "means": "such a sentence is often too general",
+     "next": "ask: what does it do here?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the sentence that does not belong": "paragraph-writing-intro has the game",
+  "transitions between paragraphs of an essay": "later",
+  "thesis statement": "essays come later"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/paragraphs_and_paragraphing/index.html",
+  "https://en.wikipedia.org/wiki/Topic_sentence"
+ ],
+ "lines": {
+  "main": "which sentence says the main idea?",
+  "main.1": "the other two tell more about the first one",
+  "main.2": "the first and the last one both belong to the one in the middle",
+  "main.3": "the two before it are details; the last one says what they show",
+  "link": "which linking words fit into the gap?",
+  "link.r": "the second sentence tells what came of the first",
+  "link.h": "the second sentence goes the other way from what the first one makes you expect",
+  "link.e": "the second sentence gives one case of what the first one says"
+ }
+}

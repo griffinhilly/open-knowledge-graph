@@ -1,0 +1,669 @@
+{
+ "topic": "subtraction-word-problems-2nd",
+ "understand": {
+  "three": "minus fits three kinds of story: something goes away, two amounts are compared, one part of a whole is missing",
+  "gone": "in a comparing story nothing goes away, and minus still fits",
+  "whole": "find the whole or the larger amount first; it comes first in the sum, wherever it stands in the story"
+ },
+ "can": {
+  "solve": {
+   "claim": "produce",
+   "does": "solves short stories told aloud"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "tells the three kinds of story apart"
+  },
+  "first": {
+   "claim": "explain",
+   "does": "puts the larger amount first and says why"
+  },
+  "turn": {
+   "claim": "transfer",
+   "does": "tells one kind of story as another kind"
+  },
+  "ask": {
+   "claim": "transfer",
+   "does": "finds questions for a story"
+  }
+ },
+ "errors": {
+  "follows-the-word": {
+   "looks": "does what a word seems to say: more means add, left means take away",
+   "suggests": "may take a word for the sign",
+   "next": "draw it: where is the number we look for?"
+  },
+  "other-way-round": {
+   "looks": "adds for minus, or takes away for plus",
+   "suggests": "may not picture the story",
+   "next": "ask: must the answer be larger or smaller than the first number?"
+  },
+  "one-off": {
+   "looks": "one too few or one too many",
+   "suggests": "may have lost count, or typed the wrong number",
+   "next": "work it out once more in another way"
+  },
+  "repeats-a-number": {
+   "looks": "repeats a number of the story",
+   "suggests": "may not have caught the question",
+   "next": "tell only the question again"
+  },
+  "sees-only-taking-away": {
+   "looks": "says that something goes away where nothing does",
+   "suggests": "may think minus always means taking away",
+   "next": "ask: who has less at the end than at the start? nobody?"
+  },
+  "misses-that-something-goes": {
+   "looks": "misses that something goes away",
+   "suggests": "may look at the numbers only",
+   "next": "play it with your fingers: what is different at the end?"
+  },
+  "mixes-comparing-and-parts": {
+   "looks": "takes two amounts for one whole, or one whole for two amounts",
+   "suggests": "may not see how many amounts there are",
+   "next": "ask: is it one heap in two parts, or two heaps side by side?"
+  }
+ },
+ "lines": {
+  "kind": "what kind of story is it?",
+  "kind.away": "something that was there is gone or used up at the end",
+  "kind.diff": "two amounts stand side by side; the question asks for the gap",
+  "kind.part": "it is one whole in two parts; one part is known, the other is asked for"
+ },
+ "tasks": [
+  {
+   "id": "listen-and-solve",
+   "can": "solve",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "storySum",
+   "params": {
+    "max": 99,
+    "only": [
+     "away-end",
+     "away-middle",
+     "both-part",
+     "compare-more",
+     "compare-fewer",
+     "compare-smaller",
+     "away-start",
+     "compare-bigger"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "gone-compared-or-the-other-part",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "away": "something goes away",
+     "diff": "two amounts are compared",
+     "part": "one part of a whole is asked for"
+    },
+    "items": [
+     {
+      "t": "53 birds sit on a roof. 26 fly off. How many still sit there?",
+      "g": "away",
+      "e": {
+       "diff": "misses-that-something-goes",
+       "part": "misses-that-something-goes"
+      }
+     },
+     {
+      "t": "Ben has 73 shells. Rosa has 38. How many more does Ben have?",
+      "g": "diff",
+      "e": {
+       "away": "sees-only-taking-away",
+       "part": "mixes-comparing-and-parts"
+      }
+     },
+     {
+      "t": "34 children are in the hall. 24 wear a hat. How many wear no hat?",
+      "g": "part",
+      "e": {
+       "away": "sees-only-taking-away",
+       "diff": "mixes-comparing-and-parts"
+      }
+     },
+     {
+      "t": "Leo had 62 beads. Some rolled away. Now 16 are there. How many rolled away?",
+      "g": "away",
+      "e": {
+       "diff": "misses-that-something-goes",
+       "part": "misses-that-something-goes"
+      }
+     },
+     {
+      "t": "A red rope is 32 inches long, a blue one 19 inches. How much longer is the red one?",
+      "g": "diff",
+      "e": {
+       "away": "sees-only-taking-away",
+       "part": "mixes-comparing-and-parts"
+      }
+     },
+     {
+      "t": "Omar has 55 marbles, red ones and blue ones. 17 are red. How many are blue?",
+      "g": "part",
+      "e": {
+       "away": "sees-only-taking-away",
+       "diff": "mixes-comparing-and-parts"
+      }
+     },
+     {
+      "t": "A jug held 42 cups of juice. 28 cups were drunk. How many cups are left?",
+      "g": "away",
+      "e": {
+       "diff": "misses-that-something-goes",
+       "part": "misses-that-something-goes"
+      }
+     },
+     {
+      "t": "One book has 34 pages, another one 74. How many fewer pages does the first one have?",
+      "g": "diff",
+      "e": {
+       "away": "sees-only-taking-away",
+       "part": "mixes-comparing-and-parts"
+      }
+     },
+     {
+      "t": "A shelf holds 60 books. 15 are about animals. How many are about other things?",
+      "g": "part",
+      "e": {
+       "away": "sees-only-taking-away",
+       "diff": "mixes-comparing-and-parts"
+      }
+     },
+     {
+      "t": "36 people were on a train. 25 got off and nobody got on. How many are on it now?",
+      "g": "away",
+      "e": {
+       "diff": "misses-that-something-goes",
+       "part": "misses-that-something-goes"
+      }
+     },
+     {
+      "t": "Mia jumped 51 inches, Omar jumped 66. How much farther did Omar jump?",
+      "g": "diff",
+      "e": {
+       "away": "sees-only-taking-away",
+       "part": "mixes-comparing-and-parts"
+      }
+     },
+     {
+      "t": "A class picks 37 apples into two bags. 15 are in the first bag. How many are in the second?",
+      "g": "part",
+      "e": {
+       "away": "sees-only-taking-away",
+       "diff": "mixes-comparing-and-parts"
+      }
+     },
+     {
+      "t": "Rosa cut 21 inches off a rope of 40 inches. How long is it now?",
+      "g": "away",
+      "e": {
+       "diff": "misses-that-something-goes",
+       "part": "misses-that-something-goes"
+      }
+     },
+     {
+      "t": "It is 44 degrees here and 32 degrees in the next town. How much warmer is it here?",
+      "g": "diff",
+      "e": {
+       "away": "sees-only-taking-away",
+       "part": "mixes-comparing-and-parts"
+      }
+     },
+     {
+      "t": "32 cars are parked. 19 are white. How many have another color?",
+      "g": "part",
+      "e": {
+       "away": "sees-only-taking-away",
+       "diff": "mixes-comparing-and-parts"
+      }
+     },
+     {
+      "t": "Sam has 66 shells. Mia has 26. How many more does Sam have?",
+      "g": "diff",
+      "e": {
+       "away": "sees-only-taking-away",
+       "part": "mixes-comparing-and-parts"
+      }
+     },
+     {
+      "t": "46 children are in the hall. 32 wear a hat. How many wear no hat?",
+      "g": "part",
+      "e": {
+       "away": "sees-only-taking-away",
+       "diff": "mixes-comparing-and-parts"
+      }
+     },
+     {
+      "t": "34 birds sit on a roof. 16 fly off. How many still sit there?",
+      "g": "away",
+      "e": {
+       "diff": "misses-that-something-goes",
+       "part": "misses-that-something-goes"
+      }
+     },
+     {
+      "t": "A red rope is 50 inches long, a blue one 28 inches. How much longer is the red one?",
+      "g": "diff",
+      "e": {
+       "away": "sees-only-taking-away",
+       "part": "mixes-comparing-and-parts"
+      }
+     },
+     {
+      "t": "Leo has 67 marbles, red ones and blue ones. 12 are red. How many are blue?",
+      "g": "part",
+      "e": {
+       "away": "sees-only-taking-away",
+       "diff": "mixes-comparing-and-parts"
+      }
+     },
+     {
+      "t": "Rosa had 56 beads. Some rolled away. Now 13 are there. How many rolled away?",
+      "g": "away",
+      "e": {
+       "diff": "misses-that-something-goes",
+       "part": "misses-that-something-goes"
+      }
+     },
+     {
+      "t": "One book has 34 pages, another one 55. How many fewer pages does the first one have?",
+      "g": "diff",
+      "e": {
+       "away": "sees-only-taking-away",
+       "part": "mixes-comparing-and-parts"
+      }
+     },
+     {
+      "t": "A shelf holds 43 books. 33 are about animals. How many are about other things?",
+      "g": "part",
+      "e": {
+       "away": "sees-only-taking-away",
+       "diff": "mixes-comparing-and-parts"
+      }
+     },
+     {
+      "t": "A jug held 60 cups of juice. 37 cups were drunk. How many cups are left?",
+      "g": "away",
+      "e": {
+       "diff": "misses-that-something-goes",
+       "part": "misses-that-something-goes"
+      }
+     },
+     {
+      "t": "Ana jumped 29 inches, Leo jumped 50. How much farther did Leo jump?",
+      "g": "diff",
+      "e": {
+       "away": "sees-only-taking-away",
+       "part": "mixes-comparing-and-parts"
+      }
+     },
+     {
+      "t": "A class picks 55 apples into two bags. 37 are in the first bag. How many are in the second?",
+      "g": "part",
+      "e": {
+       "away": "sees-only-taking-away",
+       "diff": "mixes-comparing-and-parts"
+      }
+     },
+     {
+      "t": "38 people were on a train. 12 got off and nobody got on. How many are on it now?",
+      "g": "away",
+      "e": {
+       "diff": "misses-that-something-goes",
+       "part": "misses-that-something-goes"
+      }
+     },
+     {
+      "t": "It is 72 degrees here and 59 degrees in the next town. How much warmer is it here?",
+      "g": "diff",
+      "e": {
+       "away": "sees-only-taking-away",
+       "part": "mixes-comparing-and-parts"
+      }
+     },
+     {
+      "t": "62 cars are parked. 51 are white. How many have another color?",
+      "g": "part",
+      "e": {
+       "away": "sees-only-taking-away",
+       "diff": "mixes-comparing-and-parts"
+      }
+     },
+     {
+      "t": "Omar cut 30 inches off a rope of 74 inches. How long is it now?",
+      "g": "away",
+      "e": {
+       "diff": "misses-that-something-goes",
+       "part": "misses-that-something-goes"
+      }
+     },
+     {
+      "t": "53 children are in the hall. 14 wear a hat. How many wear no hat?",
+      "g": "part",
+      "e": {
+       "away": "sees-only-taking-away",
+       "diff": "mixes-comparing-and-parts"
+      }
+     },
+     {
+      "t": "56 birds sit on a roof. 16 fly off. How many still sit there?",
+      "g": "away",
+      "e": {
+       "diff": "misses-that-something-goes",
+       "part": "misses-that-something-goes"
+      }
+     },
+     {
+      "t": "Ana has 64 shells. Leo has 49. How many more does Ana have?",
+      "g": "diff",
+      "e": {
+       "away": "sees-only-taking-away",
+       "part": "mixes-comparing-and-parts"
+      }
+     },
+     {
+      "t": "Ben has 63 marbles, red ones and blue ones. 54 are red. How many are blue?",
+      "g": "part",
+      "e": {
+       "away": "sees-only-taking-away",
+       "diff": "mixes-comparing-and-parts"
+      }
+     },
+     {
+      "t": "Mia had 69 beads. Some rolled away. Now 28 are there. How many rolled away?",
+      "g": "away",
+      "e": {
+       "diff": "misses-that-something-goes",
+       "part": "misses-that-something-goes"
+      }
+     },
+     {
+      "t": "A red rope is 55 inches long, a blue one 35 inches. How much longer is the red one?",
+      "g": "diff",
+      "e": {
+       "away": "sees-only-taking-away",
+       "part": "mixes-comparing-and-parts"
+      }
+     },
+     {
+      "t": "A shelf holds 38 books. 26 are about animals. How many are about other things?",
+      "g": "part",
+      "e": {
+       "away": "sees-only-taking-away",
+       "diff": "mixes-comparing-and-parts"
+      }
+     },
+     {
+      "t": "A jug held 60 cups of juice. 18 cups were drunk. How many cups are left?",
+      "g": "away",
+      "e": {
+       "diff": "misses-that-something-goes",
+       "part": "misses-that-something-goes"
+      }
+     },
+     {
+      "t": "One book has 35 pages, another one 45. How many fewer pages does the first one have?",
+      "g": "diff",
+      "e": {
+       "away": "sees-only-taking-away",
+       "part": "mixes-comparing-and-parts"
+      }
+     },
+     {
+      "t": "A class picks 77 apples into two bags. 58 are in the first bag. How many are in the second?",
+      "g": "part",
+      "e": {
+       "away": "sees-only-taking-away",
+       "diff": "mixes-comparing-and-parts"
+      }
+     },
+     {
+      "t": "56 people were on a train. 26 got off and nobody got on. How many are on it now?",
+      "g": "away",
+      "e": {
+       "diff": "misses-that-something-goes",
+       "part": "misses-that-something-goes"
+      }
+     },
+     {
+      "t": "Ben jumped 41 inches, Rosa jumped 68. How much farther did Rosa jump?",
+      "g": "diff",
+      "e": {
+       "away": "sees-only-taking-away",
+       "part": "mixes-comparing-and-parts"
+      }
+     },
+     {
+      "t": "71 cars are parked. 31 are white. How many have another color?",
+      "g": "part",
+      "e": {
+       "away": "sees-only-taking-away",
+       "diff": "mixes-comparing-and-parts"
+      }
+     },
+     {
+      "t": "Leo cut 34 inches off a rope of 59 inches. How long is it now?",
+      "g": "away",
+      "e": {
+       "diff": "misses-that-something-goes",
+       "part": "misses-that-something-goes"
+      }
+     },
+     {
+      "t": "It is 31 degrees here and 19 degrees in the next town. How much warmer is it here?",
+      "g": "diff",
+      "e": {
+       "away": "sees-only-taking-away",
+       "part": "mixes-comparing-and-parts"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-small-number-came-first",
+   "can": "first",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Lea has 17 beads. Tom has 28. How many fewer does Lea have?",
+      "x": "17 − 28",
+      "g": "28 − 17 = 11",
+      "c": "11 + 17 = 28"
+     },
+     {
+      "s": "On Monday 24 people came. On Tuesday 61 came. How many more came on Tuesday?",
+      "x": "24 − 61",
+      "g": "61 − 24 = 37",
+      "c": "37 + 24 = 61"
+     },
+     {
+      "s": "19 of the eggs are brown, the rest are white. There are 45 eggs. How many are white?",
+      "x": "19 − 45",
+      "g": "45 − 19 = 26",
+      "c": "26 + 19 = 45"
+     },
+     {
+      "s": "Leo gave away 26 cards. He had 73 before. How many does he have now?",
+      "x": "26 − 73",
+      "g": "73 − 26 = 47",
+      "c": "47 + 26 = 73"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read the story twice: {s} | somebody wrote: {x}",
+   "ask": "ask: why might somebody write it like that? | your child draws one bar for the larger amount or the whole, and marks the known part in it | ask: what does the sum have to look like? | work it out and check with plus | answer: {g} | check: {c}",
+   "watch": [
+    {
+     "see": "says the numbers must stand in the order of the story",
+     "means": "may read a story like a sum",
+     "next": "ask: from which amount can you take the other one?"
+    },
+    {
+     "see": "works out the right number and keeps the wrong sum",
+     "means": "may know the answer and not mind how it is written",
+     "next": "ask: start with the small one and take the large one away; do you have enough?"
+    },
+    {
+     "see": "draws the longer bar for the larger amount at once",
+     "means": "may see the story as two lengths",
+     "next": "ask: where in your drawing is the answer?"
+    },
+    {
+     "see": "counts up from the small number",
+     "means": "a good way",
+     "next": "ask: which minus sum has the same answer?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "same-numbers-another-kind-of-story",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Mia had 45 stamps and gave 18 away. How many are left?",
+      "k": "nothing goes away and two people are compared",
+      "ex": "Mia has 45 stamps, Ben has 18. How many more does Mia have?",
+      "a": 27
+     },
+     {
+      "s": "A green toy train is 52 blocks long, a blue one 37. How much longer is the green one?",
+      "k": "something is used up",
+      "ex": "There were 52 blocks. 37 were used for a tower. How many are left?",
+      "a": 15
+     },
+     {
+      "s": "63 children are in the yard. 29 play ball. How many do not?",
+      "k": "two amounts are compared",
+      "ex": "One school has 63 bikes, another 29. How many more does the first one have?",
+      "a": 34
+     },
+     {
+      "s": "There were 80 seeds. Birds ate 46. How many are left?",
+      "k": "one whole has two parts",
+      "ex": "80 seeds are in two bags. 46 are in one. How many are in the other?",
+      "a": 34
+     }
+    ]
+   },
+   "materials": "none | paper and pencil within reach",
+   "setup": "tell the story and let your child solve it: {s}",
+   "ask": "say: now tell a new story with the same two numbers and the same answer, but this time {k} | ask: is it still the same sum? why? | answer: {a} both times | an example: {ex}",
+   "watch": [
+    {
+     "see": "changes only the names",
+     "means": "may not see the kind of story yet",
+     "next": "ask: does something go away in your story?"
+    },
+    {
+     "see": "tells a story that needs plus",
+     "means": "may have lost the question",
+     "next": "solve it aloud: do you get {a}?"
+    },
+    {
+     "see": "tells a new kind of story with the same answer",
+     "means": "may see what the stories have in common",
+     "next": "ask: can you do the third kind too?"
+    },
+    {
+     "see": "says a comparing story is no minus story",
+     "means": "may think minus always means taking away",
+     "next": "draw both bars and cover the part they have in common: what is left?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-story-looks-for-its-question",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "A shelf holds 62 books. 27 are about animals.",
+      "q": "how many are not about animals? 62 − 27 = 35",
+      "n": "how old is the shelf?"
+     },
+     {
+      "s": "Ana jumped 41 inches, Leo 33 inches.",
+      "q": "how much farther did Ana jump? 41 − 33 = 8",
+      "n": "how high did they jump?"
+     },
+     {
+      "s": "A baker had 74 rolls. At noon 28 are left.",
+      "q": "how many were sold? 74 − 28 = 46",
+      "n": "what does a roll cost?"
+     }
+    ]
+   },
+   "materials": "none | paper and pencil within reach",
+   "setup": "tell: {s} | say: the question got lost",
+   "ask": "your child finds a question that needs minus, and solves it | then: a question that the story cannot answer | one that works: {q} | one that does not: {n}",
+   "watch": [
+    {
+     "see": "asks for the total where that makes sense",
+     "means": "a fair question, but it needs plus",
+     "next": "solve it, then ask for one that needs minus"
+    },
+    {
+     "see": "finds two different minus questions",
+     "means": "plays with the story freely",
+     "next": "ask: which one was harder to find?"
+    },
+    {
+     "see": "says that a story with two numbers can always be solved",
+     "means": "may not check what is known",
+     "next": "ask your own question that the story cannot answer: what are you missing?"
+    },
+    {
+     "see": "finds no question",
+     "means": "may need a start",
+     "next": "begin for them: how many more, how many are not, how many are gone"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which sum fits; plus stories": "addition-word-problems-2nd",
+  "two steps": "two-step-word-problems"
+ },
+ "sources": [
+  "https://www.khanacademy.org/standards/CCSS.Math/2.OA (summary only)",
+  "https://files.eric.ed.gov/fulltext/ED578875.pdf"
+ ]
+}

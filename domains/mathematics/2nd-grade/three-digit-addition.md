@@ -37,61 +37,79 @@ status: validated
 # Three-Digit Addition
 
 ## Core Idea
-Adding three-digit numbers extends the same column-by-column algorithm used for two-digit numbers: add ones, regroup if needed; add tens (including any carried ten), regroup if needed; add hundreds (including any carried hundred). A problem may require regrouping in one column, both columns, or neither. Understanding why regrouping occurs — not just the steps — is essential.
+You add three-digit numbers place by place: ones, tens, hundreds. If a place makes ten or more, ten of them become one of the next place. That can happen in no place, in one or in both: 364 + 278 = 642 needs two trades. A new ten can push the tens over ten as well, as in 178 + 125 = 303.
 
 ## How It's Best Learned
-Use base-ten blocks for the first examples, trading cubes for rods and rods for flats as needed. Then connect the blocks to the written algorithm step by step. Include examples with no regrouping, one regrouping, and two regroupings so students learn to check each column independently.
+1. Write 364 + 278. Before any work, ask, "Will the ones make ten or more? And the tens, with the new ten?"
+2. Your child works it out from the ones to the hundreds and writes the little numbers.
+3. Now try 178 + 125. 7 tens and 2 tens are only 9, but the new ten makes 10. So there are two trades.
+4. Do one sum in two ways. For 364 + 278, add 300 + 200, 60 + 70 and 4 + 8, then 500 + 130 + 12 = 642.
+5. Find the partner to a thousand: 375 + 625. The ones make 10, but the tens and hundreds only 9 each, because one more comes in.
+
+If your child is stuck, draw squares, lines and dots and ring ten of a kind.
 
 ## Common Misconceptions
-- Forgetting to carry from the tens column to the hundreds.
-- Carrying a digit but then not adding it in the next column.
-- Adding hundreds + tens + ones as if they are all the same place (treating 3-digit numbers as 3 separate single digits).
+- Your child looks at the tens before the new ten is in, as in 178 + 125. Ask, "What came over from the ones?"
+- Your child writes the little number and does not add it, so 364 + 278 becomes 542 when the new hundred is left out. Ask, "Which hundreds are there now?"
+- Your child makes ten in every place when looking for a partner to 1,000, such as 375 + 735. Add it up together: it is 1,110.
 
 ## Questions
 
 ```yaml
-- question: "A student solves 456 + 278 step by step. They correctly carry a 1 from the tens column but forget to add it when computing the hundreds column. What is wrong with their final answer?"
+- question: "Kim adds 456 + 278. Kim writes a little 1 above the hundreds and forgets to add it. What is wrong with the answer?"
   type: multiple-choice
   options:
-    - "The ones digit is wrong."
-    - "The tens digit is wrong."
-    - "The hundreds digit is 1 too small — one carried hundred was never added in."
-    - "Nothing — the carried digit from the tens column has no effect on the hundreds column."
+    - "The ones digit is wrong"
+    - "The tens digit is wrong"
+    - "The hundreds digit is 1 too small"
+    - "Nothing, since the little 1 does not count"
   answer: 2
-  explanation: "When the tens-column sum (including any carry from the ones) reaches 10 or more, you carry a 1 to the hundreds column. If you forget to add that carry in the hundreds column, your hundreds digit is 1 less than it should be, making the entire answer 100 short. This is the most common error in three-digit addition: the carry is generated but then dropped."
+  explanation: "The ones make 14. With the new ten the tens make 13, so a hundred goes over: 4 + 2 + 1 = 7. The answer is 734. Without the little 1 it would be 634, a hundred too small."
 
-- question: "In the problem 364 + 278, after adding the ones column (4 + 8 = 12), what does the carried '1' above the tens column actually represent?"
+- question: "You add 364 + 278. The ones make 12, and you write a little 1 above the tens. What is this 1 worth?"
   type: multiple-choice
   options:
-    - "A reminder note with no specific value."
-    - "One extra ten — because 12 ones equals 1 ten and 2 ones, and that ten must move to the tens column."
-    - "One extra hundred that needs to be added at the end."
-    - "An instruction to add 1 to every remaining column."
-  answer: 1
-  explanation: "When you add 4 + 8 = 12, you have 12 ones. That equals 1 ten and 2 ones. You record the 2 ones in the ones column and send the 1 ten to the tens column, where it belongs. The carried digit is a real place-value object — not an abstract bookkeeping mark. Understanding this is what lets you extend the algorithm to any number of columns."
+    - "Ten, because ten ones make a ten"
+    - "One, because it is a 1"
+    - "A hundred, because it comes to the left"
+    - "Nothing, it only helps you to remember"
+  answer: 0
+  explanation: "12 ones are 1 ten and 2 ones. The 2 stays with the ones and the ten goes to the tens."
 
-- question: "A three-digit addition problem can require regrouping in both the ones column and the tens column."
+- question: "One sum can need two trades, one in the ones and one in the tens."
   type: true-false
   answer: true
-  explanation: "When the ones-column sum is 10 or more, you carry a ten. When the tens-column sum (including any carry from ones) is also 10 or more, you carry a hundred into the hundreds column. Problems like 364 + 278 require two regroupings. Each column is evaluated independently — one carry does not prevent another."
+  explanation: "In 364 + 278 the ones make 12, so a ten goes over. Then the tens make 14, so a hundred goes over."
 
-- question: "If the ones column in a three-digit addition problem does not require regrouping, then the tens column will not require regrouping either."
+- question: "If the ones make less than ten, the tens make less than ten too."
   type: true-false
   answer: false
-  explanation: "The columns are independent. Whether the tens column requires regrouping depends on its own digit sums plus any carry from ones — not on what happened in the ones column. Even if the ones column sums cleanly (e.g., 2 + 3 = 5), the tens column could still sum to 10 or more (e.g., 7 + 8 = 15). You must evaluate each column on its own."
+  explanation: "Look at each place by itself. In 172 + 385 the ones make 7, but the tens make 15, so a hundred goes over."
 
-- question: "What does the carried digit actually represent in three-digit addition, and why must it be included in the next column?"
+- question: "What is the little 1 worth that you write above the tens? Why must you add it?"
   type: short-answer
-  answer: "The carried digit represents a real place-value group — a ten (or a hundred) — that was too large to stay in the current column. For example, if the ones column gives 14, that is 1 ten and 4 ones. The 4 stays in the ones place and the 1 ten must move left to the tens column because that is where tens belong. If you skip the carry, your answer is missing an entire group of ten (or hundred), making it 10 or 100 less than it should be."
-  explanation: "Students who treat the carry as a memorized rule often forget it or misplace it. Students who understand it as a real place-value group naturally carry it to the correct column and notice when they've forgotten — because the answer feels too small."
+  answer: "It is one ten. If the ones make 14, the 4 stays there, and ten of the ones become one ten. It belongs to the tens, so it is added there. Without it the answer is ten too small."
+  explanation: "Above the hundreds, the little 1 is a hundred. If you forget that one, the answer is a hundred too small."
 ```
 
 ## Explainer
 
-You already know how to add two-digit numbers with regrouping — for example, 47 + 38: you add the ones (7 + 8 = 15), write the 5, carry the 1 ten, then add the tens column (4 + 3 + 1 = 8). Three-digit addition is exactly the same process, just extended one column to the left. The algorithm doesn't change — it just has one more column to work through.
+To add three-digit numbers, you start with the ones. Then you add the tens, and then the hundreds.
 
-Take 364 + 278. Start at the **ones column**: 4 + 8 = 12. Write the 2, carry the 1 (one extra ten). Move to the **tens column**: 6 + 7 = 13, then add the carried 1 to get 14. Write the 4, carry the 1 (one extra hundred). Move to the **hundreds column**: 3 + 2 = 5, then add the carried 1 to get 6. Answer: 642. Notice that regrouping happened twice here — the ones pushed into the tens, and the tens pushed into the hundreds. Each column is independent; you only need to track what spills over into the next column to the left.
+If a place makes 10 or more, 10 of them become 1 of the next place. This can happen in no place, in one place or in two.
 
-The underlying logic is **place value**. When you write a 2 in the ones place and carry a 1, you're saying "I have 12 ones, which equals 1 ten and 2 ones — so I record 2 ones here and send 1 ten up to the tens column." The carried digit is never just a floating number; it represents a real group of ten (or a hundred) that belongs in the next column.
+Here is an example: 364 + 278.
 
-Problems can require regrouping in zero, one, or both columns — and you should check each column independently. Don't assume that because the ones column didn't regroup, the tens won't either. A useful habit: after completing the addition, verify by estimating (300 + 300 = 600, so 642 is reasonable). This extension of the algorithm to three digits is a direct preview of how the same method handles four-digit, five-digit, or any-digit addition — the process just keeps adding columns to the left.
+Ones: 4 + 8 = 12. Write 2. One new ten goes to the tens.
+
+Tens: 6 + 7 = 13, and 1 more makes 14. Write 4. One new hundred goes to the hundreds.
+
+Hundreds: 3 + 2 = 5, and 1 more makes 6.
+
+The answer is 642.
+
+The little 1 is real. It stands for a ten or a hundred.
+
+Always count the new ten before you decide. A new ten can make the tens reach 10.
+
+Check by rounding. 364 is about 400, and 278 is about 300. 400 + 300 = 700. 642 is near that.

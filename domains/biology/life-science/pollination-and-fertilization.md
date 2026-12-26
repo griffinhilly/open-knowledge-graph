@@ -25,42 +25,64 @@ status: validated
 # Pollination and Fertilization in Plants
 
 ## Core Idea
-Pollination is the transfer of pollen from the male part of a flower (anther) to the female part (stigma). This can happen through wind, water, or animal pollinators like bees, butterflies, and hummingbirds. After pollination, a pollen grain grows a tube down to the ovule, and a sperm cell travels through this tube to fertilize the egg cell. The fertilized egg develops into an embryo inside a seed, and the surrounding ovary develops into a fruit. Pollination is essential for seed production in flowering plants, and animal-plant pollination relationships are among the most important partnerships in nature.
+Pollination is the transfer of pollen from the male part of a flower (anther) to the female part (stigma). This can happen through wind, water, or animal pollinators like bees, butterflies, and hummingbirds. After pollination, a pollen grain grows a tube down to the ovule, and a sperm cell travels through this tube to fertilize the egg cell. The fertilized egg develops into a tiny new plant (embryo) inside a seed, and the surrounding ovary develops into a fruit. Pollination is essential for seed production in flowering plants, and animal-plant pollination relationships are among the most important partnerships in nature.
 
 ## How It's Best Learned
-Take apart a real flower with the fingers and a plastic knife, no blade; a grown-up cuts the ovary open. Use a tulip from a shop or a garden flower the grown-up knows is safe. Do not use a lily if a cat lives in any child's home: pollen, leaves and vase water can kill a cat in less than 3 days. Keep tulips away from pets too: they are poisonous to cats and dogs, the bulb most of all. For pollen allergy or asthma, use a photo or a paper model. Put nothing in the mouth, and wash hands. Then identify the stamens (male: anther + filament), pistil (female: stigma + style + ovary), petals, and sepals. Then trace the pollination process step by step: pollen grain lands on stigma → pollen tube grows down the style → sperm reaches the ovule → fertilization → seed develops. Show images of different pollinators (bees, butterflies, bats, hummingbirds) and the flowers adapted to attract them (colors, scents, shapes). Discuss wind-pollinated plants (grasses, many trees) and why they produce enormous amounts of pollen.
+Take apart a real flower with the fingers and a plastic knife, no blade; a grown-up cuts the ovary open. Use a tulip from a shop or a garden flower the grown-up knows is safe. Use no lily if a cat lives in your home or in the home of anybody who joins in: pollen, leaves and vase water can kill a cat in less than 3 days. Keep tulips away from pets too: they are poisonous to cats and dogs, the bulb most of all. For pollen allergy or asthma, use a photo or a paper model. Put nothing in the mouth, and wash hands. 
+
+1. Find the parts: petals and sepals, the anther with its pollen on a thin filament, the stigma, the style and the ovary.
+2. Follow one grain with a finger. It lands on the stigma, a tube grows down the style, the tube reaches an ovule, a sperm cell joins the egg cell, and seed and fruit grow.
+3. Say after each step whether it is pollination, fertilization or growing.
+4. Open a pea pod and count. Each pea needed its own grain of pollen.
+5. Compare a bright flower that animals visit with a grass flower that uses wind.
+
+If you are stuck, think of carried, joined and grown, and ask which of the three it is.
 
 ## Common Misconceptions
-- Confusing pollination with fertilization — pollination is the transfer of pollen to the stigma; fertilization is the fusion of sperm and egg, which happens after pollination.
-- Thinking only bees pollinate — many animals pollinate, including butterflies, moths, hummingbirds, bats, and even some lizards; wind and water also pollinate many plants.
-- Believing flowers exist to be beautiful for humans — flower colors, scents, and shapes evolved to attract specific pollinators, not for human enjoyment.
+- You may think pollination and fertilization are one thing. First pollen lands on the stigma. Later, deep inside, a sperm cell joins an egg cell.
+- You may think pollen is a kind of seed. It only carries sperm cells. Sown in soil, nothing grows.
+- You may think one grain makes a whole pod of peas. Each seed needs its own.
+- You may think only bees do it. Flies, moths, beetles, birds and bats do too, and so does wind. Some flowers use their own pollen.
+- You may think flowers are bright to please us. Colors and scents call animals.
 
 ## Questions
 
 ```yaml
-- question: "What is the difference between pollination and fertilization?"
+- question: "A grain of pollen has just landed on the stigma. What has happened so far?"
   type: multiple-choice
-  options: ["They are the same process", "Pollination is the transfer of pollen to the stigma; fertilization is the fusion of sperm and egg inside the ovule", "Pollination happens inside the seed; fertilization happens on the flower surface", "Pollination occurs only in wind-pollinated plants; fertilization occurs only in animal-pollinated plants"]
-  answer: 1
-  explanation: "Pollination and fertilization are two separate steps. Pollination is the physical transfer of pollen (which contains sperm cells) from the anther to the stigma. Fertilization happens afterward, when a pollen tube grows down to the ovule and a sperm cell fuses with the egg cell. Pollination must happen first for fertilization to follow."
+  options: ["Pollination and fertilization, both at once", "Fertilization, but no pollination yet", "Pollination, but no fertilization yet", "Neither of them, for the seed is missing"]
+  answer: 2
+  explanation: "Pollination is the carrying of pollen to the stigma. Fertilization comes later, when the tube has reached an ovule and a sperm cell joins the egg cell."
 
 - question: "Flowers evolved their colors and scents to be beautiful for humans."
   type: true-false
   answer: false
   explanation: "Flower colors, scents, and shapes evolved to attract pollinators, not to please humans. Bright red flowers attract hummingbirds. White, fragrant flowers that open at night attract moths. Flowers with strong, sweet scents attract bees. Humans happen to find many of these features attractive, but the evolutionary pressure was pollinator attraction, not human aesthetics."
 
-- question: "Explain why the decline of bee populations is a concern for food production."
+- question: "What would happen to our food if there were far fewer bees?"
   type: short-answer
-  answer: "Bees are the most important pollinators for many crops, including fruits, vegetables, and nuts. Without bees to transfer pollen from flower to flower, these plants cannot produce seeds or fruits. If bee populations decline significantly, many food crops would produce far less, threatening food supplies worldwide."
-  explanation: "About 75% of the world's flowering plants and about 35% of food crops depend on animal pollinators, especially bees. The relationship between flowering plants and their pollinators is a form of mutualism — both benefit — and disrupting it has direct consequences for human food systems."
+  answer: "Many fruits, nuts and seeds would become fewer and dearer, since these plants need animals to carry pollen. Wheat, rice and corn would still grow, for they use wind or their own pollen."
+  explanation: "About three out of four leading food crops depend at least partly on animals that carry pollen. Measured by weight, these crops give about a third of the harvest. Bees are the best known, but flies, beetles, birds and bats help too."
 ```
 
 ## Explainer
 
-Flowering plants have a problem: they are rooted in the ground and cannot move, yet they need to get their male reproductive cells (sperm, contained in pollen) to their female reproductive cells (eggs, inside the ovule). The solution is pollination — enlisting wind, water, or animals to carry pollen from one flower to another.
+A plant cannot walk to another plant. So how do its sperm cells reach the egg cells?
 
-A flower is a reproductive structure with specialized parts. The male parts are the stamens, each consisting of a filament (stalk) topped by an anther that produces pollen grains. The female part is the pistil, which has a sticky tip called the stigma (where pollen lands), a long tube called the style, and a swollen base called the ovary, which contains one or more ovules (each housing an egg cell). When a pollen grain lands on the stigma — whether blown by wind or carried by a bee — pollination has occurred.
+A flower has parts for this. The anther makes pollen. The stigma on top catches it. The style is the neck. The ovary at the base holds ovules, each with one egg cell.
 
-But pollination is not fertilization. After a pollen grain lands on the stigma, it germinates and grows a long pollen tube down through the style to reach the ovary. A sperm cell travels through this tube and fuses with the egg cell inside the ovule. This fusion — fertilization — produces a zygote that develops into an embryo. The ovule becomes a seed (embryo + food supply + seed coat), and the ovary develops into a fruit that surrounds and protects the seed. An apple, a tomato, a peach — each is a ripened ovary containing seeds.
+Step one is pollination. Wind, water or an animal carries pollen to a stigma of the same kind of plant.
 
-Many plants depend on animals for pollination, and the adaptations that attract specific pollinators are extraordinary. Bee-pollinated flowers tend to be brightly colored (blue, yellow, purple), sweet-smelling, and produce nectar as a reward. Hummingbird-pollinated flowers are often tubular and red (hummingbirds see red well but have little sense of smell). Bat-pollinated flowers open at night, are pale-colored, and have strong, musky scents. Wind-pollinated plants (grasses, oak trees, corn) do not need to attract animals, so their flowers are typically small, dull, and scentless — but they produce enormous quantities of pollen because wind dispersal is random and most grains will miss their target. The relationship between flowering plants and their pollinators is one of nature's great partnerships, shaped by millions of years of mutual adaptation.
+In step two, the grain grows a thin tube down the style. In corn the tube grows down the whole silk within about a day.
+
+Step three is fertilization. A sperm cell goes through the tube and joins the egg cell in an ovule. Now there is the first cell of a new plant.
+
+In step four, the ovule becomes a seed and the ovary becomes a fruit. A pea pod, a tomato and a peach were ovaries.
+
+Each seed needs its own grain. Growing seeds make the fruit around them grow. So an apple with no seeds on one side can stay flat there. Gaps in an ear of corn are silks that got no good pollen.
+
+It can stop at any step. The pollen may be of the wrong kind, or frost or great heat may get in the way.
+
+Bright flowers with scent call animals, which get nectar or pollen as food. Grasses, oaks and corn use wind. Their flowers are small and dull, but they make masses of pollen, for most of it goes astray.
+
+About three out of four leading food crops depend at least partly on animals. Wheat, rice and corn do not.

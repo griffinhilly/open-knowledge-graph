@@ -1,0 +1,733 @@
+{
+ "topic": "respiratory-system-ls",
+ "understand": {
+  "three": "three things follow each other: air moves in and out; gases change places in the air sacs; cells use the oxygen to get energy from food",
+  "room": "air flows in because the chest gets bigger, and out because it gets smaller; the lungs have no muscle for this of their own",
+  "drive": "the diaphragm does most of it; the brain sets the speed, mostly by the carbon dioxide in the blood",
+  "air": "air is about one fifth oxygen; most of it is nitrogen, which goes in and out unused",
+  "store": "the body can store hardly any oxygen, so breathing never stops"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "tells moving air, swapping gases and using oxygen apart"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "puts one breath, or a change of speed, in order"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "gives the reason for a change in breathing"
+  },
+  "room": {
+   "claim": "explain",
+   "does": "shows with a bottle why air flows"
+  },
+  "much": {
+   "claim": "produce",
+   "does": "works out how much air and oxygen goes in"
+  }
+ },
+ "errors": {
+  "thinks-breathing-is-all": {
+   "looks": "takes everything about oxygen for breathing",
+   "suggests": "the best-known part stands for the whole",
+   "next": "ask: where is the oxygen now: in the pipe, in the blood, or in a cell?"
+  },
+  "mixes-swap-and-use": {
+   "looks": "takes the swap in the air sacs for the use in the cells",
+   "suggests": "at both places oxygen goes in and carbon dioxide out",
+   "next": "ask: is this in the lungs, or far away in a muscle?"
+  },
+  "thinks-lungs-pull": {
+   "looks": "lets the lungs do the work of the muscles",
+   "suggests": "it feels like that",
+   "next": "ask: what gets bigger first, the chest or the air in it?"
+  },
+  "thinks-air-is-oxygen": {
+   "looks": "takes air for pure oxygen",
+   "suggests": "oxygen is the only part people talk about",
+   "next": "ask: what else is in the air?"
+  },
+  "thinks-oxygen-can-be-stored": {
+   "looks": "lets the body store oxygen for later",
+   "suggests": "food and fat can be stored",
+   "next": "ask: how long can one do without eating? and without breathing?"
+  },
+  "thinks-it-is-only-about-oxygen": {
+   "looks": "forgets the carbon dioxide",
+   "suggests": "may think only of what comes in",
+   "next": "ask: what has to get out?"
+  },
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud together and say what makes it belong there"
+  },
+  "starts-at-the-end": {
+   "looks": "taps the steps in exactly the opposite order",
+   "suggests": "may be starting from the end, or may have read the question the other way round",
+   "next": "ask: where does the question begin?"
+  },
+  "swaps-two-steps": {
+   "looks": "has the steps in a mixed order",
+   "suggests": "may know the steps and not yet what leads to what; with three steps this can also be a guess",
+   "next": "tell the three as a short story and listen for what cannot come yet"
+  },
+  "picks-an-odd-reason": {
+   "looks": "gives a reason that does not fit",
+   "suggests": "may not link the part and its job yet",
+   "next": "ask: what would go wrong without it?"
+  }
+ },
+ "lines": {
+  "threebreath": "which part of the story is this?",
+  "threebreath.air": "air is only moved here; that is breathing",
+  "threebreath.swap": "this happens in the lungs, between air and blood",
+  "threebreath.use": "this happens inside a cell: oxygen helps to get energy from food; it is called cellular respiration",
+  "breath-in": "one breath in. tap in order, beginning with the brain",
+  "breath-in.why": "the chest gets bigger before the air flows, not the other way round",
+  "breath-out": "one quiet breath out. tap in order, beginning with the diaphragm",
+  "breath-out.why": "at rest, breathing out needs hardly any work",
+  "faster": "why you breathe faster on the stairs. tap in order, beginning with the legs",
+  "faster.why": "the brain watches the carbon dioxide in the blood; signals from moving arms and legs help too",
+  "oxygen-way": "the way of one bit of oxygen. tap in order, beginning at the nose",
+  "oxygen-way.why": "air moves it as far as the air sac, blood takes it from there",
+  "breathwhy.bottle": "What is like that in you?",
+  "breathwhy.bottle.why": "more room comes first, then the air flows in; the diaphragm makes the room",
+  "breathwhy.mountain": "What does the body do first?",
+  "breathwhy.mountain.why": "more air each minute makes up for some of it; after days, the body also makes more red cells",
+  "breathwhy.sleep": "Who takes care of it?",
+  "breathwhy.sleep.why": "a part deep in the brain keeps the rhythm; when awake, you can change it for a while",
+  "breathwhy.store": "Why not?",
+  "breathwhy.store.why": "cells use it all the time, and blood holds only enough for a short while",
+  "breathwhy.air": "What is most of it?",
+  "breathwhy.air.why": "about 78 parts in 100 are nitrogen, about 21 oxygen; the nitrogen goes in and out unused",
+  "breathwhy.asthma": "What gets harder?",
+  "breathwhy.asthma.why": "his medicine makes the airways wider again; between attacks many people with asthma run, swim and sing",
+  "breathwhy.ribs": "How does the air get in now?",
+  "breathwhy.ribs.why": "both ways lead to the windpipe; the nose warms and cleans the air better",
+  "breathwhy.fire": "What is different in the cell?",
+  "breathwhy.fire.why": "the fuel is sugar from food; the energy comes in small steps",
+  "breathwhy.plant": "Do its cells use oxygen?",
+  "breathwhy.plant.why": "cellular respiration goes on in plant cells too; the air gets in through small pores",
+  "breathwhy.machine": "Which part does the machine do?",
+  "breathwhy.machine.why": "the swap in the air sacs and the use in the cells are still done by the body",
+  "breathwhy.back": "Why?",
+  "breathwhy.back.why": "about a quarter of the oxygen stays in the blood, the rest goes out again"
+ },
+ "tasks": [
+  {
+   "id": "air-swap-or-use",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 12,
+   "about": "story",
+   "gen": "sortInto",
+   "params": {
+    "ask": "threebreath",
+    "groups": {
+     "air": "air moves in or out",
+     "swap": "gases swap in the air sacs",
+     "use": "a cell uses oxygen"
+    },
+    "items": [
+     {
+      "t": "The diaphragm pulls down flat.",
+      "g": "air",
+      "e": {
+       "swap": "wrong-group",
+       "use": "thinks-breathing-is-all"
+      }
+     },
+     {
+      "t": "The ribs lift and the chest gets wider.",
+      "g": "air",
+      "e": {
+       "swap": "wrong-group",
+       "use": "thinks-breathing-is-all"
+      }
+     },
+     {
+      "t": "Air streams through the nose.",
+      "g": "air",
+      "e": {
+       "swap": "wrong-group",
+       "use": "thinks-breathing-is-all"
+      }
+     },
+     {
+      "t": "The windpipe leads air to both lungs.",
+      "g": "air",
+      "e": {
+       "swap": "wrong-group",
+       "use": "thinks-breathing-is-all"
+      }
+     },
+     {
+      "t": "Somebody sighs.",
+      "g": "air",
+      "e": {
+       "swap": "wrong-group",
+       "use": "thinks-breathing-is-all"
+      }
+     },
+     {
+      "t": "A sneeze blasts out dust.",
+      "g": "air",
+      "e": {
+       "swap": "wrong-group",
+       "use": "thinks-breathing-is-all"
+      }
+     },
+     {
+      "t": "The belly rises and falls in sleep.",
+      "g": "air",
+      "e": {
+       "swap": "wrong-group",
+       "use": "thinks-breathing-is-all"
+      }
+     },
+     {
+      "t": "The diaphragm goes slack, and air streams out.",
+      "g": "air",
+      "e": {
+       "swap": "wrong-group",
+       "use": "thinks-breathing-is-all"
+      }
+     },
+     {
+      "t": "Air branches into thinner and thinner tubes.",
+      "g": "air",
+      "e": {
+       "swap": "wrong-group",
+       "use": "thinks-breathing-is-all"
+      }
+     },
+     {
+      "t": "A singer takes in much air for a long note.",
+      "g": "air",
+      "e": {
+       "swap": "wrong-group",
+       "use": "thinks-breathing-is-all"
+      }
+     },
+     {
+      "t": "A hiccup makes the diaphragm jump.",
+      "g": "air",
+      "e": {
+       "swap": "wrong-group",
+       "use": "thinks-breathing-is-all"
+      }
+     },
+     {
+      "t": "Oxygen slips through a wall one cell thick into the blood.",
+      "g": "swap",
+      "e": {
+       "air": "thinks-breathing-is-all",
+       "use": "mixes-swap-and-use"
+      }
+     },
+     {
+      "t": "Carbon dioxide leaves the blood for the air.",
+      "g": "swap",
+      "e": {
+       "air": "thinks-breathing-is-all",
+       "use": "mixes-swap-and-use"
+      }
+     },
+     {
+      "t": "Dark blood turns bright red again in the lungs.",
+      "g": "swap",
+      "e": {
+       "air": "thinks-breathing-is-all",
+       "use": "mixes-swap-and-use"
+      }
+     },
+     {
+      "t": "Red cells pick up oxygen.",
+      "g": "swap",
+      "e": {
+       "air": "thinks-breathing-is-all",
+       "use": "mixes-swap-and-use"
+      }
+     },
+     {
+      "t": "A thin vessel wraps around a tiny air sac.",
+      "g": "swap",
+      "e": {
+       "air": "thinks-breathing-is-all",
+       "use": "mixes-swap-and-use"
+      }
+     },
+     {
+      "t": "Hundreds of millions of tiny bubbles give much room for trading.",
+      "g": "swap",
+      "e": {
+       "air": "thinks-breathing-is-all",
+       "use": "mixes-swap-and-use"
+      }
+     },
+     {
+      "t": "Blood drops its waste gas next to fresh air.",
+      "g": "swap",
+      "e": {
+       "air": "thinks-breathing-is-all",
+       "use": "mixes-swap-and-use"
+      }
+     },
+     {
+      "t": "Two gases pass each other, one in, one out.",
+      "g": "swap",
+      "e": {
+       "air": "thinks-breathing-is-all",
+       "use": "mixes-swap-and-use"
+      }
+     },
+     {
+      "t": "Smoke has ruined some air sacs, so less oxygen gets into the blood.",
+      "g": "swap",
+      "e": {
+       "air": "thinks-breathing-is-all",
+       "use": "mixes-swap-and-use"
+      }
+     },
+     {
+      "t": "Water in the air sacs keeps oxygen from getting into the blood.",
+      "g": "swap",
+      "e": {
+       "air": "thinks-breathing-is-all",
+       "use": "mixes-swap-and-use"
+      }
+     },
+     {
+      "t": "Blood leaves the lungs with a new load.",
+      "g": "swap",
+      "e": {
+       "air": "thinks-breathing-is-all",
+       "use": "mixes-swap-and-use"
+      }
+     },
+     {
+      "t": "A muscle gets energy from sugar with oxygen.",
+      "g": "use",
+      "e": {
+       "air": "thinks-breathing-is-all",
+       "swap": "mixes-swap-and-use"
+      }
+     },
+     {
+      "t": "A brain cell burns sugar, slowly and without a flame.",
+      "g": "use",
+      "e": {
+       "air": "thinks-breathing-is-all",
+       "swap": "mixes-swap-and-use"
+      }
+     },
+     {
+      "t": "Carbon dioxide is made in a skin cell.",
+      "g": "use",
+      "e": {
+       "air": "thinks-breathing-is-all",
+       "swap": "mixes-swap-and-use"
+      }
+     },
+     {
+      "t": "A toe cell takes oxygen in and puts it to work.",
+      "g": "use",
+      "e": {
+       "air": "thinks-breathing-is-all",
+       "swap": "mixes-swap-and-use"
+      }
+     },
+     {
+      "t": "In a liver cell, food and oxygen turn into energy, water and carbon dioxide.",
+      "g": "use",
+      "e": {
+       "air": "thinks-breathing-is-all",
+       "swap": "mixes-swap-and-use"
+      }
+     },
+     {
+      "t": "Working leg muscles make more waste gas and heat.",
+      "g": "use",
+      "e": {
+       "air": "thinks-breathing-is-all",
+       "swap": "mixes-swap-and-use"
+      }
+     },
+     {
+      "t": "A heart cell never stops needing oxygen for its work.",
+      "g": "use",
+      "e": {
+       "air": "thinks-breathing-is-all",
+       "swap": "mixes-swap-and-use"
+      }
+     },
+     {
+      "t": "Tiny power stations in a cell do their job.",
+      "g": "use",
+      "e": {
+       "air": "thinks-breathing-is-all",
+       "swap": "mixes-swap-and-use"
+      }
+     },
+     {
+      "t": "A root cell deep in the soil needs oxygen for energy.",
+      "g": "use",
+      "e": {
+       "air": "thinks-breathing-is-all",
+       "swap": "mixes-swap-and-use"
+      }
+     },
+     {
+      "t": "A yeast cell in dough uses sugar and oxygen to live.",
+      "g": "use",
+      "e": {
+       "air": "thinks-breathing-is-all",
+       "swap": "mixes-swap-and-use"
+      }
+     },
+     {
+      "t": "A fish muscle uses the oxygen that its gills took in.",
+      "g": "use",
+      "e": {
+       "air": "thinks-breathing-is-all",
+       "swap": "mixes-swap-and-use"
+      }
+     },
+     {
+      "t": "The muscles between the ribs make the chest wider.",
+      "g": "air",
+      "e": {
+       "swap": "wrong-group",
+       "use": "thinks-breathing-is-all"
+      }
+     },
+     {
+      "t": "The brain tells the diaphragm to tighten.",
+      "g": "air",
+      "e": {
+       "swap": "wrong-group",
+       "use": "thinks-breathing-is-all"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-breath-step-by-step",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "about": "story",
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "breath-in",
+      "steps": [
+       "The brain sends a signal.",
+       "The diaphragm tightens and flattens.",
+       "The chest gets bigger.",
+       "Air flows into the lungs.",
+       "Oxygen passes into the blood."
+      ]
+     },
+     {
+      "id": "breath-out",
+      "steps": [
+       "The diaphragm goes slack.",
+       "The chest gets smaller.",
+       "The air in the lungs is pressed together.",
+       "Air flows out through the nose."
+      ]
+     },
+     {
+      "id": "faster",
+      "steps": [
+       "Leg muscles work hard.",
+       "The muscles make more carbon dioxide.",
+       "Blood with more carbon dioxide passes the sensors.",
+       "The brain orders faster breathing.",
+       "More carbon dioxide leaves the lungs each minute."
+      ]
+     },
+     {
+      "id": "oxygen-way",
+      "steps": [
+       "nose",
+       "windpipe",
+       "one of the two bronchi",
+       "air sac",
+       "red blood cell",
+       "cell in a leg muscle"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-changes-the-breathing",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 10,
+   "about": "story",
+   "gen": "askAbout",
+   "params": {
+    "ask": "breathwhy",
+    "items": [
+     {
+      "id": "bottle",
+      "show": "You squeeze an empty plastic bottle and let go. It springs back, and air streams in.",
+      "a": "The chest gets bigger.",
+      "no": {
+       "The lungs suck by their own strength": "thinks-lungs-pull",
+       "The mouth pushes the air down": "thinks-lungs-pull"
+      }
+     },
+     {
+      "id": "mountain",
+      "show": "On a high mountain there is less oxygen in each breath.",
+      "a": "It breathes faster and deeper.",
+      "no": {
+       "It uses stored oxygen": "thinks-oxygen-can-be-stored",
+       "It breathes nitrogen": "thinks-air-is-oxygen"
+      }
+     },
+     {
+      "id": "sleep",
+      "show": "In deep sleep you breathe without thinking.",
+      "a": "The brain, by itself",
+      "no": {
+       "The lungs, like a heart": "thinks-lungs-pull",
+       "Nobody at all": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "store",
+      "show": "A camel can go long without water. No animal on land goes long without breathing.",
+      "a": "Oxygen can hardly be stored.",
+      "no": {
+       "Air leaks out again": "picks-an-odd-reason",
+       "Camels breathe by the hump": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "air",
+      "show": "You breathe in air.",
+      "a": "Nitrogen",
+      "no": {
+       "Oxygen": "thinks-air-is-oxygen",
+       "Carbon dioxide": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "asthma",
+      "show": "Omar has asthma. In an attack the small airways get narrow.",
+      "a": "Moving air through them",
+      "no": {
+       "Using sugar in cells": "thinks-breathing-is-all",
+       "Making new blood": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "ribs",
+      "show": "A bad cold fills the nose with mucus.",
+      "a": "Through the mouth",
+      "no": {
+       "Through the skin": "picks-an-odd-reason",
+       "It does not; the body uses its store": "thinks-oxygen-can-be-stored"
+      }
+     },
+     {
+      "id": "fire",
+      "show": "A candle and a cell both use oxygen and give off carbon dioxide.",
+      "a": "It is slow and has no flame.",
+      "no": {
+       "The cell needs no fuel at all, only air": "picks-an-odd-reason",
+       "The cell makes oxygen out of it": "thinks-it-is-only-about-oxygen"
+      }
+     },
+     {
+      "id": "plant",
+      "show": "A plant has no lungs.",
+      "a": "Yes, day and night",
+      "no": {
+       "No, plants need only carbon dioxide and nothing else": "mixes-swap-and-use",
+       "No, without lungs that cannot be": "thinks-breathing-is-all"
+      }
+     },
+     {
+      "id": "machine",
+      "show": "After an operation a machine breathes for a patient.",
+      "a": "It moves the air.",
+      "no": {
+       "It feeds the cells": "thinks-breathing-is-all",
+       "It makes sugar": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "back",
+      "show": "You breathe out. There is still oxygen in that air.",
+      "a": "Only a part is taken up.",
+      "no": {
+       "The body made it new": "thinks-it-is-only-about-oxygen",
+       "It was nitrogen": "thinks-air-is-oxygen"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "more-room-air-comes",
+   "can": "room",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "how": "lay the bottle on its side, with its mouth open",
+      "see": "at the squeeze the scrap flies off; when you let go it may twitch toward the mouth; if not, a wet finger there feels the air",
+      "like": "a quiet breath"
+     },
+     {
+      "how": "lay the bottle on its side and cover about half of its mouth with a thumb",
+      "see": "it takes longer until the bottle is round again, and there is a hiss",
+      "like": "airways that have become narrow, as in an asthma attack"
+     },
+     {
+      "how": "lay on its side a bottle in which a grown-up has made a small hole beforehand",
+      "see": "air goes in and out by the hole as well, so less comes through the mouth",
+      "like": "a chest that leaks after an injury: doctors close it, since the lung cannot fill well"
+     }
+    ]
+   },
+   "materials": "an empty plastic bottle that springs back after a squeeze, without its cap, a tiny scrap of tissue paper",
+   "setup": "{how} | lay the scrap on the table right at the mouth of the bottle",
+   "ask": "say: this is a chest. squeeze it, put the scrap back at the mouth, then let go | ask: which way did the air go each time? ({see}) | ask: what made the air move? (the room got smaller, then bigger) | ask: what makes room in your chest? lay a hand on your belly and breathe quietly | ask: what in a body is this like? ({like}) | ask: what is wrong with this model? (no hand squeezes a chest; there is no wall for swapping gases)",
+   "watch": [
+    {
+     "see": "says: more room first, then the air",
+     "means": "may see what drives the air",
+     "next": "ask: what would happen on the moon, with no air around?"
+    },
+    {
+     "see": "says the bottle sucks",
+     "means": "people talk like that",
+     "next": "ask: who pushes the air in? (the air outside)"
+    },
+    {
+     "see": "holds the breath or breathes very fast to try it",
+     "means": "curious",
+     "next": "say: just quiet breathing here; the bottle does the work"
+    },
+    {
+     "see": "wheezes or struggles for air, or lips look blue or gray with no crying fit just before",
+     "means": "an illness, not a feeling",
+     "next": "call 911 or your emergency number now if any of these: struggles for each breath | very tight wheeze | can barely speak or cry | blue or gray lips or face | hard to wake, passed out or stopped breathing | may have choked on something | began suddenly after a sting, a medicine or a food | go to the emergency room now if the wheeze is loud, the ribs pull in with each breath, or it gets worse | any other wheeze: call child's doctor now | use the medicine plan if child has one"
+    }
+   ],
+   "safety": "nobody holds the breath, nobody breathes through or into the bottle | paper scrap and cap: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "air-by-the-hour",
+   "can": "much",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a made-up grown-up asleep",
+      "n": "12",
+      "v": "half a liter",
+      "min": "6",
+      "h": "360",
+      "o": "about 72",
+      "tub": "more than two bathtubs"
+     },
+     {
+      "who": "a made-up grown-up reading",
+      "n": "16",
+      "v": "half a liter",
+      "min": "8",
+      "h": "480",
+      "o": "about 96",
+      "tub": "about three bathtubs"
+     },
+     {
+      "who": "a made-up grown-up walking uphill",
+      "n": "24",
+      "v": "one liter",
+      "min": "24",
+      "h": "1,440",
+      "o": "about 288",
+      "tub": "more than nine bathtubs"
+     }
+    ]
+   },
+   "materials": "paper, pencil, an empty half-liter or one-liter bottle to look at",
+   "setup": "this is about {who}: {n} breaths a minute, {v} of air each time | a bathtub holds about 150 liters",
+   "ask": "ask first: how much air is that in an hour? guess in bathtubs | work it out: {min} liters a minute, {h} liters an hour, {tub} | ask: is all of that oxygen? (no, about one fifth: {o} liters) | ask: does the body keep all the oxygen? (no, about a quarter of it) | ask: what goes out that did not come in? (carbon dioxide, and more water) | ask: what would change for a person who runs?",
+   "watch": [
+    {
+     "see": "finds a way of their own, such as ten breaths first",
+     "means": "thinks well with numbers",
+     "next": "ask: how could you check it?"
+    },
+    {
+     "see": "takes all of it for oxygen",
+     "means": "may think air is oxygen",
+     "next": "draw ten boxes: two are oxygen, nearly eight are nitrogen"
+    },
+    {
+     "see": "wants to count their own breaths",
+     "means": "counting changes the breath",
+     "next": "fine at rest, for fun; nobody compares, nobody holds the breath"
+    },
+    {
+     "see": "wheezes or struggles for air, or lips look blue or gray with no crying fit just before",
+     "means": "an illness, not a feeling",
+     "next": "call 911 or your emergency number now if any of these: struggles for each breath | very tight wheeze | can barely speak or cry | blue or gray lips or face | hard to wake, passed out or stopped breathing | may have choked on something | began suddenly after a sting, a medicine or a food | go to the emergency room now if the wheeze is loud, the ribs pull in with each breath, or it gets worse | any other wheeze: call child's doctor now | use the medicine plan if child has one"
+    }
+   ],
+   "safety": "made-up people only | no holding of the breath, no contest"
+  }
+ ],
+ "left_out": {
+  "order of the airways as its own game": "covered by respiratory-system-overview-hf",
+  "surface with cubes": "covered by respiratory-system-overview-hf",
+  "breaths before and after moving": "covered by respiratory-system-overview-hf",
+  "balloon model": "only a grown-up handles balloons; the bottle does the same",
+  "holding the breath": "never"
+ },
+ "sources": [
+  "https://www.nhlbi.nih.gov/health/lungs/respiratory-system",
+  "https://www.nhlbi.nih.gov/health/lungs/body-controls-breathing",
+  "https://www.nhlbi.nih.gov/health/lungs/breathing-benefits",
+  "https://my.clevelandclinic.org/health/body/8960-lungs",
+  "https://ventilator.course.uiowa.edu/node/61",
+  "https://www.nsta.org/lesson-plan/respiration (summary only: children take respiration for breathing)",
+  "from memory: a quarter of the oxygen is kept, one liter a breath uphill, a bathtub of 150 liters"
+ ]
+}

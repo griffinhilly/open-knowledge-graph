@@ -1,0 +1,138 @@
+{
+ "title": "The way food takes through the body",
+ "intro": "Your child is learning that the body breaks food into smaller and smaller bits, moves it along, and takes the useful part into the blood.",
+ "errors": {
+  "stomach-does-all": {
+   "means": "Your child may give the stomach every job, since the stomach is the part one feels.",
+   "next": "Ask, \"What is left to do after the stomach? Where does the blood come in?\""
+  },
+  "food-goes-through-helpers": {
+   "means": "Your child may send food through the liver or the pancreas, since pictures show them close to the tube.",
+   "next": "Trace the tube with a finger and ask, \"Does it go through the liver?\""
+  },
+  "just-falls-down": {
+   "means": "Your child may think food simply drops, since one eats sitting up.",
+   "next": "Ask, \"How do cows swallow with their heads down in the grass?\""
+  },
+  "mixes-the-jobs": {
+   "means": "Your child may be mixing up breaking, moving and taking in, which go on at once.",
+   "next": "Ask, \"Is it smaller now, farther along, or in the blood?\""
+  },
+  "size-by-name": {
+   "means": "Your child may be going by the word small. The name is misleading.",
+   "next": "Ask, \"Small in width or in length?\""
+  },
+  "wrong-group": {
+   "means": "It may be a guess, or the groups may be new to your child.",
+   "next": "Read the reason together, then ask for one more thing that belongs in that group."
+  }
+ },
+ "tasks": {
+  "three-jobs": {
+   "title": "Three jobs",
+   "about": "This checks whether your child can sort what the body does by its job."
+  },
+  "what-if-and-why": {
+   "title": "What if and why",
+   "about": "This checks whether your child can explain what each part adds."
+  },
+  "string-gut": {
+   "title": "A string gut",
+   "materials": "String or yarn, scissors for you, a tape measure, and tape and paper tags.",
+   "setup": "Say, \"These are about the lengths in a grown-up: {part}.\" You cut the string where your child has measured.",
+   "say": "Ask first, \"Where in this room will the end be?\" Measure, lay out and tag each part. Ask, \"{q}\" Answer: {a}. Ask, \"Why is it good that the way is so long?\" Answer: food stays longer, and more of it can pass into the blood. Wind the long string up until it fits on a plate.",
+   "watch": [
+    {
+     "see": "Thinks the small one is the short one.",
+     "means": "Your child is going by the name.",
+     "next": "Ask, \"Which string is thinner in the body?\" That is what the name means."
+    },
+    {
+     "see": "Says there is more time to take things in.",
+     "means": "Your child has the main idea.",
+     "next": "Ask, \"What else gives more room?\" (The tiny folds.)"
+    }
+   ],
+   "safety": "Never put string around a neck, and roll it up at once after. Keep the walkway free, since a string on the floor trips people. Keep it away from small children and pets."
+  },
+  "through-the-wall": {
+   "title": "Through the wall",
+   "materials": "Two sheets of paper, a pencil, and a hole punch for you.",
+   "setup": "You punch a few holes in one sheet. Say, \"This is the wall of the small intestine.\" On the other sheet your child draws {food}, as big as a cookie, and tears it out.",
+   "say": "Ask first, \"Will it fit through a hole?\" Your child tears it until ten bits have gone through. Ask, \"What had to happen first?\" Answer: it had to become tiny, and only then can food pass the wall into the blood. Ask, \"{q}\" Answer: {a}. Ask, \"What is not right in our model?\" (Real bits are far too small to see, and so are the ways through the real wall.)",
+   "watch": [
+    {
+     "see": "Folds or rolls a big piece to push it through.",
+     "means": "It is a clever trick with paper.",
+     "next": "Ask, \"Could a crumb of bread get into the blood like that?\""
+    },
+    {
+     "see": "Says the bits must be smaller than the holes.",
+     "means": "Your child has the main idea.",
+     "next": "Ask, \"What stays on this side, and where does it go?\""
+    }
+   ],
+   "safety": "The hole punch stays with you. Paper bits are a choking risk for a child under 3 or one who mouths things, so sweep them up after.",
+   "values": {
+    "who does the tearing in the body?": "Who does the tearing in the body?",
+    "where do the tiny bits go once they are through the wall?": "Where do the tiny bits go once they are through the wall?",
+    "much of the skin is fiber and stays too big. where does it go?": "Much of the skin is fiber and stays too big. Where does it go?"
+   }
+  },
+  "lunch-diary": {
+   "title": "Lunch diary",
+   "materials": "A paper strip as a time line, and a pencil.",
+   "setup": "Say, \"{meal} was eaten at {when}.\" Your child is the meal and writes the diary.",
+   "say": "Your child writes three entries: just after eating, some hours later, and {later}. Each one says: where am I? What happens to me? What do I look like? Likely for the last: {ans}. Ask, \"Who helped from outside the tube? Which part of you is now in a leg or in the brain?\" Say that times differ from person to person.",
+   "watch": [
+    {
+     "see": "Sends all of it out in the end.",
+     "means": "Your child is forgetting what the body has kept.",
+     "next": "Ask, \"What did the body get out of it?\""
+    },
+    {
+     "see": "Names liver, gallbladder or pancreas as helpers.",
+     "means": "Your child knows that food does not go through them.",
+     "next": "Ask, \"What did each of them send?\""
+    }
+   ],
+   "safety": "Talk about a made-up meal, not about how much anybody eats. For belly pain that is strong, does not go away or comes back often, or for blood in poop, call the doctor.",
+   "values": {
+    "a bean wrap": "A bean wrap",
+    "rice with vegetables": "Rice with vegetables",
+    "a bowl of oats": "A bowl of oats",
+    "much is still in the stomach, the first part is in the small intestine": "much is still in the stomach, and the first part is in the small intestine",
+    "most is in the small intestine or beyond; the gut works at night too": "most is in the small intestine or beyond, and the gut works at night too",
+    "the useful part has been in the blood for hours; the rest is in the large intestine or has already left": "the useful part has been in the blood for hours, and the rest is in the large intestine or has already left"
+   }
+  }
+ },
+ "lines": {
+  "digjob": "Which job is being done here? Tap one. Then tap the check mark.",
+  "digjob.break": "Food must become tiny before the blood can take it up.",
+  "digjob.move": "Muscles push the food from one part to the next.",
+  "digjob.in": "Tiny bits and water pass through the wall of the gut into the blood.",
+  "dig.flat": "What would change most? Tap one. Then tap the check mark.",
+  "dig.flat.why": "The tiny folds give a huge surface. For a grown-up's whole gut it is about half a badminton court.",
+  "dig.liver": "What is wrong with the drawing? Tap one. Then tap the check mark.",
+  "dig.liver.why": "The liver sends bile, a juice, into the small intestine. It works on what the blood brings from the gut.",
+  "dig.lunch": "Where is most of the lunch? Tap one. Then tap the check mark.",
+  "dig.lunch.why": "The stomach lets the food out bit by bit over some hours.",
+  "dig.name": "Which one is called the small intestine? Tap one. Then tap the check mark.",
+  "dig.name.why": "Small means narrow here, not short.",
+  "dig.gall": "How can that be? Tap one. Then tap the check mark.",
+  "dig.gall.why": "The gallbladder only stores bile. Without it bile runs straight into the gut.",
+  "dig.water": "What has happened? Tap one. Then tap the check mark.",
+  "dig.water.why": "The large intestine takes water into the body. When it goes through too fast, poop stays runny.",
+  "dig.blood": "What does it look like now? Tap one. Then tap the check mark.",
+  "dig.blood.why": "Only tiny building blocks can pass the wall of the gut.",
+  "dig.cow": "What moves the food? Tap one. Then tap the check mark.",
+  "dig.cow.why": "The same waves of muscle work in people.",
+  "dig.fiber": "What is fiber good for? Tap one. Then tap the check mark.",
+  "dig.fiber.why": "It holds water, keeps things soft and feeds helpful bacteria.",
+  "dig.juice": "How does the pancreas help? Tap one. Then tap the check mark.",
+  "dig.juice.why": "Its juices cut up starch, protein and fat.",
+  "dig.time": "Is somebody ill? Tap one. Then tap the check mark.",
+  "dig.time.why": "The trip differs from person to person. The skin of corn is fiber and passes through."
+ }
+}

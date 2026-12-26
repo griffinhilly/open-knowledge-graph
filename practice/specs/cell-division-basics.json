@@ -1,0 +1,714 @@
+{
+ "topic": "cell-division-basics",
+ "understand": {
+  "copy": "a cell copies its DNA first and then splits, so that each new cell gets a whole set",
+  "from": "new cells come only from cells; food gives the stuff to build with",
+  "why": "a body needs new cells to grow, to mend and to replace worn-out ones; for a living thing of one cell, dividing makes a new living thing",
+  "not_all": "things also get bigger with no new cells: water soaks in, air fills up, a muscle bulges",
+  "balance": "a grown body goes on dividing cells, about as many as it loses; some cells, such as most nerve cells, hardly divide any more"
+ },
+ "can": {
+  "need": {
+   "claim": "recognize",
+   "does": "tells changes made by new cells from other changes"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "puts one division, or the mending of a scrape, in order"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "gives the reason or works out the number"
+  },
+  "copy": {
+   "claim": "explain",
+   "does": "shows with strips why the copy comes before the split"
+  },
+  "balance": {
+   "claim": "transfer",
+   "does": "works out what happens to a body when cells are made and lost"
+  }
+ },
+ "errors": {
+  "thinks-all-swelling-is-growth": {
+   "looks": "takes swelling or stretching for new cells",
+   "suggests": "bigger looks like bigger",
+   "next": "ask: would it go back if the water or the air went out?"
+  },
+  "does-not-see-new-cells": {
+   "looks": "says nothing divided where a body grew or mended",
+   "suggests": "cells are too small to see",
+   "next": "ask: where did the extra stuff of the body come from?"
+  },
+  "thinks-copying-is-not-needed": {
+   "looks": "lets a cell split without a copy",
+   "suggests": "may think that DNA can be shared out like a cake",
+   "next": "ask: which page of a cookbook could you do without?"
+  },
+  "thinks-dna-is-shared-out": {
+   "looks": "halves the number at each split",
+   "suggests": "may forget the copy that comes first",
+   "next": "say: first two of everything, then one of each to each side"
+  },
+  "forgets-the-split": {
+   "looks": "gives the number after the copy, before the split",
+   "suggests": "stops halfway",
+   "next": "ask: and now there are two cells; who gets what?"
+  },
+  "thinks-cells-come-from-nothing": {
+   "looks": "lets food or a bandage turn into cells",
+   "suggests": "may not know that cells come from cells",
+   "next": "ask: what does food give, and who does the building?"
+  },
+  "thinks-dead-parts-divide": {
+   "looks": "lets cut hair or dead skin divide",
+   "suggests": "may not know which parts are alive",
+   "next": "ask: does a haircut hurt?"
+  },
+  "mixes-growth-and-new-life": {
+   "looks": "takes every division for a new living thing, or none",
+   "suggests": "may not yet tell one cell in a body from a whole living thing",
+   "next": "ask: can this cell live alone?"
+  },
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud together and say what makes it belong there"
+  },
+  "starts-at-the-end": {
+   "looks": "taps the steps in exactly the opposite order",
+   "suggests": "may be starting from the end, or may have read the question the other way round",
+   "next": "ask: where does the question begin?"
+  },
+  "swaps-two-steps": {
+   "looks": "has the steps in a mixed order",
+   "suggests": "may know the steps and not yet what leads to what; with three steps this can also be a guess",
+   "next": "tell the three as a short story and listen for what cannot come yet"
+  },
+  "picks-an-odd-reason": {
+   "looks": "gives a reason that does not fit",
+   "suggests": "may not link the part and its job yet",
+   "next": "ask: what would go wrong without it?"
+  }
+ },
+ "lines": {
+  "newcells": "has this happened because cells divided?",
+  "newcells.div": "more living stuff was built here, and that takes new cells",
+  "newcells.no": "it only swelled, stretched, moved or had more put on it; no new cells were needed",
+  "newcells.w1": "the cells divide at the root of the hair, under the skin",
+  "newcells.w2": "the cells divide at the root of the nail, under the skin",
+  "newcells.w3": "each bacterium divided, again and again",
+  "newcells.w4": "the cells soak up water and get bigger; there are not more of them yet",
+  "newcells.w5": "its cells filled up with water",
+  "newcells.w6": "the muscle gets shorter and thicker; nothing was added",
+  "one-splits": "one cell becomes two. tap the steps in order, beginning with the one cell",
+  "one-splits.why": "grow, copy, move apart, pinch, two cells: each has a whole set",
+  "scrape": "a scraped knee mends. tap the steps in order, beginning with the fall",
+  "scrape.why": "first a lid of dried blood, then new skin beneath it, then the lid is no longer needed",
+  "frog-egg": "from one cell to a tadpole. tap the steps in order, beginning with the egg",
+  "frog-egg.why": "one, two, many; then the cells begin to differ",
+  "divide.nocopy": "What is wrong with the two new cells?",
+  "divide.nocopy.why": "the set would be torn into two parts, and each cell needs all of it",
+  "divide.cat": "How many are in each new skin cell?",
+  "divide.cat.why": "each of the 38 is copied; at the split one of each goes to each side, so each cell has 38",
+  "divide.fly": "How many sets of 8 are in it now?",
+  "divide.fly.why": "after the copy there are two of each; at the split one of each goes to each side",
+  "divide.where": "Where do the new cells come from?",
+  "divide.where.why": "cells at the edge divide; food gives them the stuff to build with",
+  "divide.who": "Which one has made a new living thing?",
+  "divide.who.why": "each half of the bacterium lives alone; the new skin cell is a part of you",
+  "divide.nerve": "What does that show?",
+  "divide.nerve.why": "some cells divide all the time, some rarely, some no more; they are alive all the same",
+  "divide.gut": "Why not?",
+  "divide.gut.why": "cells deeper down divide day and night and push up",
+  "divide.red": "Where do they come from?",
+  "divide.red.why": "cells in the bone marrow divide, and some of their offspring turn into red cells",
+  "divide.stop": "What is good about that?",
+  "divide.stop.why": "cells get signals that say when there are enough; without them a lump would grow",
+  "divide.hair": "Where was it made longer?",
+  "divide.hair.why": "the hair you see is dead; the cells that make it divide in the skin",
+  "divide.frog": "How can that be?",
+  "divide.frog.why": "at first the big egg is only divided up; the young one grows bigger later, when it eats",
+  "divide.two-rounds": "How many are there now?",
+  "divide.two-rounds.why": "one, two, four: at each step every cell becomes two"
+ },
+ "tasks": [
+  {
+   "id": "new-cells-or-not",
+   "can": "need",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 14,
+   "about": "story",
+   "gen": "sortInto",
+   "params": {
+    "ask": "newcells",
+    "groups": {
+     "div": "yes, cells have divided",
+     "no": "no, something else"
+    },
+    "items": [
+     {
+      "t": "Skin closes over a scraped knee.",
+      "g": "div",
+      "e": {
+       "no": "does-not-see-new-cells"
+      }
+     },
+     {
+      "t": "A broken arm bone has mended.",
+      "g": "div",
+      "e": {
+       "no": "does-not-see-new-cells"
+      }
+     },
+     {
+      "t": "A puppy is a big dog a year later.",
+      "g": "div",
+      "e": {
+       "no": "does-not-see-new-cells"
+      }
+     },
+     {
+      "t": "A root has pushed deep into the soil since spring.",
+      "g": "div",
+      "e": {
+       "no": "does-not-see-new-cells"
+      }
+     },
+     {
+      "t": "A tree trunk has one more ring than last year.",
+      "g": "div",
+      "e": {
+       "no": "does-not-see-new-cells"
+      }
+     },
+     {
+      "t": "Hair is longer than last month.",
+      "g": "div",
+      "e": {
+       "no": "does-not-see-new-cells"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A clipped fingernail is long again.",
+      "g": "div",
+      "e": {
+       "no": "does-not-see-new-cells"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A spot of mold on bread is twice as wide today.",
+      "g": "div",
+      "e": {
+       "no": "does-not-see-new-cells"
+      }
+     },
+     {
+      "t": "One yeast cell has become a thousand.",
+      "g": "div",
+      "e": {
+       "no": "does-not-see-new-cells"
+      }
+     },
+     {
+      "t": "A lizard has a new tail.",
+      "g": "div",
+      "e": {
+       "no": "does-not-see-new-cells"
+      }
+     },
+     {
+      "t": "A tadpole has got legs.",
+      "g": "div",
+      "e": {
+       "no": "does-not-see-new-cells"
+      }
+     },
+     {
+      "t": "Milk with a spoon of yogurt in it is full of bacteria by morning.",
+      "g": "div",
+      "e": {
+       "no": "does-not-see-new-cells"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A cut twig in a jar has roots now.",
+      "g": "div",
+      "e": {
+       "no": "does-not-see-new-cells"
+      }
+     },
+     {
+      "t": "Worn-out blood cells have been replaced.",
+      "g": "div",
+      "e": {
+       "no": "does-not-see-new-cells"
+      }
+     },
+     {
+      "t": "A chick has formed inside an egg.",
+      "g": "div",
+      "e": {
+       "no": "does-not-see-new-cells"
+      }
+     },
+     {
+      "t": "A thin green film of algae covers the whole pond now.",
+      "g": "div",
+      "e": {
+       "no": "does-not-see-new-cells"
+      }
+     },
+     {
+      "t": "The rubbed-off skin on a heel is there again.",
+      "g": "div",
+      "e": {
+       "no": "does-not-see-new-cells"
+      }
+     },
+     {
+      "t": "A dry sponge gets fat in water.",
+      "g": "no",
+      "e": {
+       "div": "thinks-all-swelling-is-growth"
+      }
+     },
+     {
+      "t": "A balloon gets round and tight.",
+      "g": "no",
+      "e": {
+       "div": "thinks-all-swelling-is-growth"
+      }
+     },
+     {
+      "t": "Dry beans swell up in a bowl overnight.",
+      "g": "no",
+      "e": {
+       "div": "thinks-all-swelling-is-growth"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A limp plant stands up again an hour after watering.",
+      "g": "no",
+      "e": {
+       "div": "thinks-all-swelling-is-growth"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "An arm muscle bulges when the arm bends.",
+      "g": "no",
+      "e": {
+       "div": "thinks-all-swelling-is-growth"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The chest gets wider with a deep breath.",
+      "g": "no",
+      "e": {
+       "div": "thinks-all-swelling-is-growth"
+      }
+     },
+     {
+      "t": "The black dot in an eye gets bigger in the dark.",
+      "g": "no",
+      "e": {
+       "div": "thinks-all-swelling-is-growth"
+      }
+     },
+     {
+      "t": "Goose bumps show up on a cold arm.",
+      "g": "no",
+      "e": {
+       "div": "thinks-all-swelling-is-growth"
+      }
+     },
+     {
+      "t": "A snowball gets fatter as it rolls.",
+      "g": "no",
+      "e": {
+       "div": "thinks-all-swelling-is-growth"
+      }
+     },
+     {
+      "t": "An icicle is longer than yesterday.",
+      "g": "no",
+      "e": {
+       "div": "thinks-all-swelling-is-growth"
+      }
+     },
+     {
+      "t": "A salt crystal grows in a drying bowl.",
+      "g": "no",
+      "e": {
+       "div": "thinks-all-swelling-is-growth"
+      }
+     },
+     {
+      "t": "A frightened cat looks twice as big.",
+      "g": "no",
+      "e": {
+       "div": "thinks-all-swelling-is-growth"
+      }
+     },
+     {
+      "t": "Cheeks turn red in the wind.",
+      "g": "no",
+      "e": {
+       "div": "thinks-all-swelling-is-growth"
+      }
+     },
+     {
+      "t": "A puffer fish blows itself up.",
+      "g": "no",
+      "e": {
+       "div": "thinks-all-swelling-is-growth"
+      }
+     },
+     {
+      "t": "Fingertips get wrinkles in the bath.",
+      "g": "no",
+      "e": {
+       "div": "thinks-all-swelling-is-growth"
+      }
+     },
+     {
+      "t": "A sand dune is higher after a storm.",
+      "g": "no",
+      "e": {
+       "div": "thinks-all-swelling-is-growth"
+      }
+     },
+     {
+      "t": "A snake is thick in the middle after a meal.",
+      "g": "no",
+      "e": {
+       "div": "thinks-all-swelling-is-growth"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "copy-split-mend",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "about": "story",
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "one-splits",
+      "steps": [
+       "The cell takes in food and gets bigger.",
+       "Its DNA is copied.",
+       "The two sets of DNA move to opposite sides.",
+       "The middle of the cell gets narrow.",
+       "Two cells lie side by side."
+      ]
+     },
+     {
+      "id": "scrape",
+      "steps": [
+       "Blood runs out of the scrape.",
+       "The blood clots and dries to a scab.",
+       "Skin cells under the scab divide and close the gap.",
+       "The scab falls off."
+      ]
+     },
+     {
+      "id": "frog-egg",
+      "steps": [
+       "A frog egg is one single cell.",
+       "Two cells lie side by side in the jelly.",
+       "A ball of many small cells has formed.",
+       "Groups of cells take on different jobs.",
+       "A tadpole swims out of the jelly."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-copy-why-split",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 10,
+   "about": "story",
+   "gen": "askAbout",
+   "params": {
+    "ask": "divide",
+    "items": [
+     {
+      "id": "nocopy",
+      "show": "A cell splits in two without copying its DNA first.",
+      "a": "Each lacks some instructions.",
+      "no": {
+       "Nothing, DNA fills itself up": "thinks-copying-is-not-needed",
+       "They are too light": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "cat",
+      "show": "A skin cell of a cat holds 38 chromosomes, the packs of its DNA. It copies them and splits.",
+      "a": "38",
+      "no": {
+       "19": "thinks-dna-is-shared-out",
+       "76": "forgets-the-split"
+      }
+     },
+     {
+      "id": "fly",
+      "show": "A body cell of a fruit fly holds 8 chromosomes. It has just copied them, but it has not split yet.",
+      "a": "Two",
+      "no": {
+       "One": "thinks-copying-is-not-needed",
+       "Half a set": "thinks-dna-is-shared-out"
+      }
+     },
+     {
+      "id": "where",
+      "show": "New skin grows over a scrape.",
+      "a": "From skin cells next to it",
+      "no": {
+       "From food, turned to skin": "thinks-cells-come-from-nothing",
+       "From the bandage": "thinks-cells-come-from-nothing"
+      }
+     },
+     {
+      "id": "who",
+      "show": "A bacterium in a pond divides. A skin cell in your arm divides.",
+      "a": "The bacterium",
+      "no": {
+       "The skin cell": "mixes-growth-and-new-life",
+       "Neither of them": "mixes-growth-and-new-life"
+      }
+     },
+     {
+      "id": "nerve",
+      "show": "Most nerve cells in the brain of a grown-up never divide again.",
+      "a": "Not all cells keep dividing.",
+      "no": {
+       "The brain of a grown-up is not alive": "picks-an-odd-reason",
+       "They wait until nobody is looking": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "gut",
+      "show": "The cells that line your gut live less than a week. Yet the lining has no holes.",
+      "a": "New ones take their place.",
+      "no": {
+       "The dead ones come back to life": "thinks-cells-come-from-nothing",
+       "The others stretch over your whole life": "does-not-see-new-cells"
+      }
+     },
+     {
+      "id": "red",
+      "show": "Your red blood cells have no nucleus and cannot divide. Still you get new ones all the time.",
+      "a": "From other cells, in the marrow",
+      "no": {
+       "From red cells that split in half": "picks-an-odd-reason",
+       "From the red color in tomatoes and beets": "thinks-cells-come-from-nothing"
+      }
+     },
+     {
+      "id": "stop",
+      "show": "A wound has closed. The skin cells at its edge now divide more slowly.",
+      "a": "The skin stays flat.",
+      "no": {
+       "It can never mend again": "picks-an-odd-reason",
+       "The DNA is spared": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "hair",
+      "show": "You get a haircut, and it does not hurt. A month later the hair is longer.",
+      "a": "At the root, in the skin",
+      "no": {
+       "At the tip, at the cut": "thinks-dead-parts-divide",
+       "All along the hair": "thinks-dead-parts-divide"
+      }
+     },
+     {
+      "id": "frog",
+      "show": "A frog egg is one large cell. It splits into 2, 4, 8 and more. The ball is still no bigger than the egg was.",
+      "a": "The cells get smaller each time.",
+      "no": {
+       "It is still only one cell": "does-not-see-new-cells",
+       "The others swam away": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "two-rounds",
+      "show": "One yeast cell divides. Then all the cells there are divide once more.",
+      "a": "Four",
+      "no": {
+       "Three": "picks-an-odd-reason",
+       "Two": "does-not-see-new-cells"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "copy-then-split",
+   "can": "copy",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a fruit fly",
+      "n": "8",
+      "half": "4",
+      "two": "16",
+      "all": "32"
+     },
+     {
+      "who": "a pea plant",
+      "n": "14",
+      "half": "7",
+      "two": "28",
+      "all": "56"
+     },
+     {
+      "who": "an onion",
+      "n": "16",
+      "half": "8",
+      "two": "32",
+      "all": "64"
+     }
+    ]
+   },
+   "materials": "paper cut into strips as long as a finger, pencil, two plates",
+   "setup": "one plate is a cell of {who} | write the numbers 1 to {n} on strips, one on each | each strip is a chromosome, a pack of DNA with its own instructions",
+   "ask": "say: this cell is in a hurry and splits without copying. share the strips between two plates | ask: what is missing? ({half} on each plate, {half} lacking) | put them all back | ask: what has to happen first? (copy each strip: {two} now) | split again so that each plate has every number from 1 to {n} | ask: how can you check? (lay them in a row) | ask: how many strips after one more round? ({all}, on four plates)",
+   "watch": [
+    {
+     "see": "copies first, and checks each number",
+     "means": "may see what the copy is for",
+     "next": "ask: what if one strip was copied with a mistake? (the new cell carries the mistake on)"
+    },
+    {
+     "see": "gives each plate the right count, but some numbers twice",
+     "means": "goes by how many, not by which",
+     "next": "ask: which instruction does this cell lack?"
+    },
+    {
+     "see": "says each new cell gets half",
+     "means": "may be thinking of egg and sperm cells",
+     "next": "say: right for those; cells that build a body get the whole set"
+    },
+    {
+     "see": "finds it long",
+     "means": "it is a lot of writing",
+     "next": "share the writing, or use the numbers 1 to 6 for a made-up animal"
+    }
+   ],
+   "safety": "paper scraps: choking risk for a child under 3 or one who mouths things; a grown-up is there when scissors are used, blunt ones, sitting down"
+  },
+  {
+   "id": "made-and-lost",
+   "can": "balance",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a puppy",
+      "start": "20",
+      "plus": "6",
+      "minus": "2",
+      "res": "24, 28, 32, 36",
+      "mean": "more are made than lost: the body grows",
+      "q": "what would make the dog stop growing one day? (as many lost as made)"
+     },
+     {
+      "who": "a grown dog",
+      "start": "20",
+      "plus": "4",
+      "minus": "4",
+      "res": "20, 20, 20, 20",
+      "mean": "as many are made as lost: it stays the same size, but it is always partly new",
+      "q": "do its cells still divide? (yes, every day)"
+     },
+     {
+      "who": "a patch of skin after a scrape; there should be 20",
+      "start": "8",
+      "plus": "5",
+      "minus": "2",
+      "res": "11, 14, 17, 20",
+      "mean": "for a time more are made than lost, until the gap is closed",
+      "q": "what should happen after that? (as many made as lost again)"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw {start} small circles: the cells of {who} | the real numbers are far larger, billions a day in a person",
+   "ask": "say: each day {plus} new cells are made and {minus} are worn out: draw the new ones and cross out the old ones | ask before: how many will there be after four days? | do the four days | answer: {res} | ask: what does that mean for the body? | {mean} | then ask: {q}",
+   "watch": [
+    {
+     "see": "says: it depends on both, the made and the lost",
+     "means": "may see the balance",
+     "next": "ask: how many must be made each day if 9 are lost?"
+    },
+    {
+     "see": "thinks that cells only divide in children",
+     "means": "growing is the best-known reason",
+     "next": "ask: where does new skin come from when a grown-up has a scrape?"
+    },
+    {
+     "see": "asks what happens if cells do not stop dividing",
+     "means": "a deep question; may have heard of cancer",
+     "next": "say: that can happen; it is one way people get ill, nobody gets it from doing something bad, and it is not catching; doctors have ways to treat it; ask: are you thinking of somebody?"
+    },
+    {
+     "see": "loses count",
+     "means": "crossing out is messy",
+     "next": "write the number of each day beside the picture"
+    }
+   ],
+   "safety": "talk and paper only"
+  }
+ ],
+ "left_out": {
+  "counting 1, 2, 4, 8 up to a thousand": "covered by single-celled-organisms",
+  "the names of the stages of mitosis": "come later",
+  "egg and sperm cells": "covered by animal-reproduction-basics and what-is-heredity",
+  "how to treat a cut": "first-aid-basics"
+ },
+ "sources": [
+  "https://www.genome.gov/genetics-glossary/Mitosis",
+  "https://medlineplus.gov/ency/patientinstructions/000741.htm",
+  "https://www.scientificamerican.com/article/our-bodies-replace-billions-of-cells-every-day/",
+  "https://my.clevelandclinic.org/health/body/25176-bones",
+  "https://nsta.org/lesson-plan/whale-and-shrew (summary only: children think larger animals have larger cells)",
+  "https://open.library.ubc.ca/cIRcle/collections/831/items/1.0302399 (summary only: few pupils link growth with dividing cells)",
+  "https://extension.illinois.edu/blogs/illinois-nutrition-edition/2016-09-16-how-important-2-hour-rule (opened: double in as little as 20 minutes; two hours)"
+ ]
+}

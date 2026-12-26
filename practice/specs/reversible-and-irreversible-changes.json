@@ -1,0 +1,693 @@
+{
+ "topic": "reversible-and-irreversible-changes",
+ "understand": {
+  "ask": "two questions: can I get the old thing back? is there a new stuff now?",
+  "back": "can be undone: melting, freezing, dissolving, drying, bending soft things, mixing things that can be picked apart",
+  "new": "cannot be undone at home: burning, baking, frying an egg, rusting, rotting: a new stuff has formed",
+  "between": "torn paper and a broken cup are still paper and china, yet nobody gets the old sheet or cup back: hard to undo is not the same as a new stuff",
+  "effort": "getting back can take work and time"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells changes that can be undone from changes that make a new stuff"
+  },
+  "think": {
+   "claim": "explain",
+   "does": "keeps the two questions apart: undone, and new stuff"
+  },
+  "do": {
+   "claim": "produce",
+   "does": "finds a way back and says what came back"
+  },
+  "spot": {
+   "claim": "transfer",
+   "does": "finds both kinds of change in a real place and gives reasons"
+  },
+  "tell": {
+   "claim": "explain",
+   "does": "corrects a rule that is only half true"
+  }
+ },
+ "errors": {
+  "dissolved-is-gone": {
+   "looks": "thinks dissolving cannot be undone",
+   "suggests": "nothing can be seen any more",
+   "next": "let a drop of salt water dry on a dark plate"
+  },
+  "looks-new-is-new": {
+   "looks": "thinks a new look means a new stuff",
+   "suggests": "ice and water, or lump and powder, look quite different",
+   "next": "ask: could cooling, drying or picking bring the old one back?"
+  },
+  "thinks-it-can-go-back": {
+   "looks": "thinks that this can be undone",
+   "suggests": "cooling or drying does undo many changes",
+   "next": "ask: what exactly would you do to it? would the old stuff be there again?"
+  },
+  "hard-means-never": {
+   "looks": "takes much work for impossible",
+   "suggests": "it would take very long",
+   "next": "ask: could it be done with enough time?"
+  },
+  "undone-in-looks-only": {
+   "looks": "takes looking alike for being the same again",
+   "suggests": "glue and paint hide a lot",
+   "next": "ask: is it really the old one, or does it only look like it?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be a guess, or the groups are new",
+   "next": "read the reason together, then ask for one more thing that belongs there"
+  },
+  "way-back-does-not-work": {
+   "looks": "chooses a way that leaves the salt in the water",
+   "suggests": "may not know yet that dissolved salt goes through a filter",
+   "next": "let a drop of what ran through the filter dry on a dark plate"
+  }
+ },
+ "lines": {
+  "back": "could you get the old stuff back at home, with time and care?",
+  "back.yes": "the stuff itself did not change, only its shape, its state or its place; so it can be brought back",
+  "back.no": "a new stuff has formed; cooling, drying or picking apart does not bring the old one back",
+  "back.r1": "let it stand in the room, and it is water again",
+  "back.r2": "nothing burned: when it cools it is hard wax again",
+  "back.r3": "let the water dry up, and the salt is there again",
+  "back.r4": "when it cools it is hard chocolate again; the shape and shine may differ",
+  "back.r5": "when the water has dried up, the sock is as before",
+  "back.r6": "picking them apart takes time, and it works",
+  "back.r7": "unfold it: it is the same sheet, with creases",
+  "back.r8": "in the refrigerator it gets firm again",
+  "back.r9": "when the water dries up, the sugar stays behind",
+  "back.r10": "the dough is the same: roll another snake",
+  "back.r11": "let the sand settle, or pour it through a filter",
+  "back.r12": "when it is warmer it is water again",
+  "back.r13": "let go, and it springs back",
+  "back.r14": "a magnet or patient fingers get them out",
+  "back.r15": "the drops dry up into the air again",
+  "back.r16": "in a warmer room it runs again",
+  "back.r17": "the water could freeze again; only the shape is lost",
+  "back.r18": "the brown crust is a new stuff; cooling it does not make it bread again",
+  "back.r19": "the wood became ash, smoke and gases",
+  "back.r20": "eggs and flour have changed for good and cannot be taken out again",
+  "back.r21": "cooling a fried egg does not make it runny again",
+  "back.r22": "rust is a new stuff made of iron, oxygen and water",
+  "back.r23": "tiny living things have turned it into other stuffs",
+  "back.r24": "the burned stick has become black char, smoke and gases",
+  "back.r25": "germs have made acid out of the milk sugar",
+  "back.r26": "the starch inside has been cooked and set; it does not go back into a hard kernel",
+  "back.r27": "living things in the soil have changed them into humus",
+  "back.r28": "the brown outside is a new stuff",
+  "back.r29": "the heat has changed the clay itself; water does not make it soft again",
+  "back.r30": "the cement and water have made new hard crystals",
+  "back.r31": "the paper has become char, smoke and gases",
+  "back.r32": "the peel has been changed into other stuffs",
+  "back.r33": "the heat has made new stuffs with a new color and smell",
+  "back.r34": "it has become water vapor and other gases",
+  "undo.torn": "which sentence fits?",
+  "undo.torn.why": "no new stuff was made; even so nobody gets the old sheet back; so ask both questions",
+  "undo.cup": "is the change undone?",
+  "undo.cup.why": "looking alike is not the same as being as before",
+  "undo.salt": "how can he find out?",
+  "undo.salt.why": "the water leaves as a gas, and the salt stays; a filter would let the salt water through",
+  "undo.mix": "can the mixing be undone?",
+  "undo.mix.why": "each grain is what it was; slow is not the same as impossible",
+  "undo.wax": "which part can be used to make a candle again?",
+  "undo.wax.why": "the wax that ran only melted; the wax that burned has become gases",
+  "undo.egg": "what is as before when it is cold?",
+  "undo.egg.why": "the butter melted and sets again; the egg has changed for good",
+  "undo.ice": "what do you have?",
+  "undo.ice.why": "the stuff comes back; the shape comes back only in the same mold",
+  "undo.rust": "will that work?",
+  "undo.rust.why": "freezing undoes melting, but the iron did not melt; it became rust",
+  "undo.dough": "can you get the dry flour back?",
+  "undo.dough.why": "the flour has taken up the water, and the yeast has eaten a part of it",
+  "undo.sort": "which one proves her wrong?",
+  "undo.sort.why": "it takes warmth to melt it, and it gets hard again; so heat alone does not decide",
+  "undo.cold": "what does this tell you?",
+  "undo.cold.why": "some changes for good are slow and quiet"
+ },
+ "tasks": [
+  {
+   "id": "can-it-go-back",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "back",
+    "groups": {
+     "yes": "yes, it can go back",
+     "no": "no, there is a new stuff"
+    },
+    "items": [
+     {
+      "t": "Water in a tray becomes ice.",
+      "g": "yes",
+      "e": {
+       "no": "looks-new-is-new"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A candle end left in the sun goes soft and runs.",
+      "g": "yes",
+      "e": {
+       "no": "looks-new-is-new"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Salt is stirred in water until none can be seen.",
+      "g": "yes",
+      "e": {
+       "no": "dissolved-is-gone"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A chocolate bar melts in a warm pocket.",
+      "g": "yes",
+      "e": {
+       "no": "looks-new-is-new"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A wool sock is soaked in the rain.",
+      "g": "yes",
+      "e": {
+       "no": "looks-new-is-new"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Red and blue beads are poured together in one jar.",
+      "g": "yes",
+      "e": {
+       "no": "hard-means-never"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A paper boat is folded.",
+      "g": "yes",
+      "e": {
+       "no": "looks-new-is-new"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Butter goes soft on a hot day.",
+      "g": "yes",
+      "e": {
+       "no": "looks-new-is-new"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Sugar dissolves in cold tea.",
+      "g": "yes",
+      "e": {
+       "no": "dissolved-is-gone"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A playdough snake is rolled up as a ball.",
+      "g": "yes",
+      "e": {
+       "no": "looks-new-is-new"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Sand gets into a bucket of water.",
+      "g": "yes",
+      "e": {
+       "no": "hard-means-never"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A puddle freezes over at night.",
+      "g": "yes",
+      "e": {
+       "no": "looks-new-is-new"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A sponge is squeezed flat in your hand.",
+      "g": "yes",
+      "e": {
+       "no": "looks-new-is-new"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Steel paper clips get mixed with dry rice.",
+      "g": "yes",
+      "e": {
+       "no": "hard-means-never"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A bathroom mirror fogs up.",
+      "g": "yes",
+      "e": {
+       "no": "looks-new-is-new"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Honey gets thick in a cold room.",
+      "g": "yes",
+      "e": {
+       "no": "looks-new-is-new"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A snowman turns into a wet spot.",
+      "g": "yes",
+      "e": {
+       "no": "looks-new-is-new"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Bread turns to toast.",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-can-go-back"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A log burns to ash in a fireplace.",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-can-go-back"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Cake batter bakes in an oven.",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-can-go-back"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A raw egg is fried until it is firm.",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-can-go-back"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "An iron nail left in the rain gets rusty.",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-can-go-back"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "An apple core rots in the compost.",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-can-go-back"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A match is struck and burns down.",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-can-go-back"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Milk goes sour on the counter.",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-can-go-back"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Popcorn pops.",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-can-go-back"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Leaves on the ground turn to dark crumbs over years.",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-can-go-back"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A pancake turns brown in the pan.",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-can-go-back"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Clay is baked rock hard in a very hot kiln.",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-can-go-back"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Cement is mixed with water and sets.",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-can-go-back"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Paper in a campfire turns black.",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-can-go-back"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "A banana peel turns brown and slimy.",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-can-go-back"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "Meat is roasted until it is brown.",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-can-go-back"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "Gasoline burns in a car engine.",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-can-go-back"
+      },
+      "w": "r34"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "two-questions",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "undo",
+    "items": [
+     {
+      "id": "torn",
+      "show": "A sheet of paper is torn into forty bits.",
+      "a": "Still paper, but the sheet is lost",
+      "no": {
+       "A new stuff has formed, so it is not paper now": "looks-new-is-new",
+       "Glue makes it the very same sheet again": "undone-in-looks-only"
+      }
+     },
+     {
+      "id": "cup",
+      "show": "A china cup breaks. It is glued so well that nobody sees the crack.",
+      "a": "No, glue holds pieces together now",
+      "no": {
+       "Yes, it looks just as it did before": "undone-in-looks-only",
+       "No, the china became another stuff": "looks-new-is-new"
+      }
+     },
+     {
+      "id": "salt",
+      "show": "Ben stirs salt into water. He says: the salt is gone for good.",
+      "a": "Let the water dry up",
+      "no": {
+       "Stir for much longer": "way-back-does-not-work",
+       "Pour it through a coffee filter": "way-back-does-not-work"
+      }
+     },
+     {
+      "id": "mix",
+      "show": "Two pounds of rice and lentils got mixed. It would take a day to pick them apart.",
+      "a": "Yes, it is only a lot of work",
+      "no": {
+       "No, it takes much too long": "hard-means-never",
+       "No, it is a new food now": "looks-new-is-new"
+      }
+     },
+     {
+      "id": "wax",
+      "show": "A birthday candle burns for five minutes. Some wax ran down and got hard. The candle is shorter.",
+      "a": "The wax that ran down",
+      "no": {
+       "The wax that burned": "thinks-it-can-go-back",
+       "Neither of them": "looks-new-is-new"
+      }
+     },
+     {
+      "id": "egg",
+      "show": "A grown-up melts butter and fries an egg in it. Then everything cools down.",
+      "a": "Only the butter gets firm again",
+      "no": {
+       "Only the egg gets runny again": "thinks-it-can-go-back",
+       "Both are as before": "thinks-it-can-go-back"
+      }
+     },
+     {
+      "id": "ice",
+      "show": "An ice cube melts in a cup. You freeze the cup again.",
+      "a": "The same water, in a new shape",
+      "no": {
+       "The very same cube with its corners": "undone-in-looks-only",
+       "A new kind of ice": "looks-new-is-new"
+      }
+     },
+     {
+      "id": "rust",
+      "show": "A bike chain is rusty. Someone puts it in the freezer to get the old chain back.",
+      "a": "No, rust is a new stuff",
+      "no": {
+       "Yes, cold undoes what warmth did": "thinks-it-can-go-back",
+       "Yes, if it stays in long enough": "hard-means-never"
+      }
+     },
+     {
+      "id": "dough",
+      "show": "Flour, water and yeast are mixed. One hour later the dough has risen. It has not been baked.",
+      "a": "No, not with kitchen tools",
+      "no": {
+       "Yes, by waiting one more hour": "thinks-it-can-go-back",
+       "Yes, with a coarse sieve": "thinks-it-can-go-back"
+      }
+     },
+     {
+      "id": "sort",
+      "show": "Zoe sorts changes into two boxes: with heat, without heat. She says: the heat box cannot be undone.",
+      "a": "Melting chocolate",
+      "no": {
+       "Baking bread": "thinks-it-can-go-back",
+       "Burning wood": "thinks-it-can-go-back"
+      }
+     },
+     {
+      "id": "cold",
+      "show": "Iron rusts and milk goes sour without anybody heating them.",
+      "a": "New stuffs can form without a fire",
+      "no": {
+       "Both can be undone, for nothing was heated": "thinks-it-can-go-back",
+       "Both only changed their color": "looks-new-is-new"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "undo-it",
+   "can": "do",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mess": "a level teaspoon of salt stirred into three tablespoons of water",
+      "way": "pour it on a flat plate and let it dry for some days",
+      "back": "the salt; the water has gone into the air"
+     },
+     {
+      "mess": "a cup of dry rice with twenty dry beans in it",
+      "way": "fingers, or a sieve whose holes let only the rice through",
+      "back": "both, all of it"
+     },
+     {
+      "mess": "a sheet of paper folded four times",
+      "way": "unfold it and press it under a heavy book",
+      "back": "the paper, though creases stay"
+     },
+     {
+      "mess": "half a cup of water frozen in an open plastic cup",
+      "way": "let it stand in the room",
+      "back": "the water, all of it"
+     }
+    ]
+   },
+   "materials": "what you need for today: {mess}",
+   "setup": "you make the mess ready | your child may look and ask, not taste",
+   "ask": "say: this happened. can you undo it? | ask first: what will you do, and what will you get back? | your child tries it, or starts it and waits | one way: {way} | what comes back: {back} | ask: is it exactly as before? what is different? | ask: name a change in the kitchen that this trick would not undo",
+   "watch": [
+    {
+     "see": "gets the stuff back but not the shape",
+     "means": "that is what undoing usually means",
+     "next": "ask: which was more important here, the stuff or the shape?"
+    },
+    {
+     "see": "says that it is impossible",
+     "means": "may mean that it is much work",
+     "next": "ask: what is the smallest bit you could get back?"
+    },
+    {
+     "see": "wants to heat the salt water",
+     "means": "knows that warmth helps",
+     "next": "say: we use time instead of a stove. where in the room does it dry fastest?"
+    }
+   ],
+   "safety": "no stove and no flame | nobody tastes; salt and salt water kept from small children and pets | dry rice and beans: choking risk for a child under 3 or one who mouths things; a bean in the nose or ear swells when damp: do not poke or rinse, get medical help at once | freeze water only in an open plastic cup, half full, never in glass or in a closed bottle | wipe up spills"
+  },
+  {
+   "id": "breakfast-report",
+   "can": "spot",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "breakfast",
+      "some": "can go back: butter goes soft, sugar in tea; for good: toast, a fried egg"
+     },
+     {
+      "place": "a walk on the street",
+      "some": "can go back: a puddle dries or freezes, a gate opens; for good: a rusty chain, rotting leaves"
+     },
+     {
+      "place": "the bathroom",
+      "some": "can go back: a wet towel, a fogged mirror, a squeezed sponge; for good: rust on a screw, a match that was burned"
+     }
+    ]
+   },
+   "materials": "paper with two columns | a pencil",
+   "setup": "today the place is: {place} | sit or walk where you can see it; nothing is heated for this",
+   "ask": "your child finds three changes that can be undone and two that cannot, and writes or draws them | for each ask: how would you undo it? or: what is the new stuff? | some answers: {some} | then find one that is hard to place, such as a torn bag | ask: what makes it hard?",
+   "watch": [
+    {
+     "see": "puts a torn or broken thing under for good",
+     "means": "right in one way: the thing is lost",
+     "next": "ask: is the stuff a new one? then put it between the columns"
+    },
+    {
+     "see": "gives a way back for each",
+     "means": "has the main idea",
+     "next": "ask: which of these ways costs the most work?"
+    }
+   ],
+   "safety": "look only: nobody goes near a hot stove, pan or toaster; hot things are a grown-up's job | outdoors: stay together, away from traffic; touch no rusty or rotting things"
+  },
+  {
+   "id": "answer-the-claim",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "if it looks different, it is a new stuff",
+      "a": "ice looks different from water and is still water",
+      "more": "a white powder and a sugar cube"
+     },
+     {
+      "c": "heating always changes things for good",
+      "a": "chocolate, butter and ice melt and get hard again",
+      "more": "which things does heat change for good? (egg, dough, meat)"
+     },
+     {
+      "c": "if it takes a whole day to undo, it cannot be undone",
+      "a": "picking rice and beans apart is slow, but each grain is as before",
+      "more": "what would be impossible, even in a year?"
+     },
+     {
+      "c": "when salt dissolves it is gone",
+      "a": "let the water dry up and the salt is there again",
+      "more": "what weighs more, the water before or the water with the salt? (with the salt)"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say: a friend says: {c}",
+   "ask": "ask: is that always so? | your child looks for one example that breaks the rule | a good one: {a} | ask further: {more} | your child writes the rule again so that it is true, for example with the word: often",
+   "watch": [
+    {
+     "see": "finds an example that breaks the rule",
+     "means": "knows that one is enough",
+     "next": "ask: and one that fits the rule?"
+    },
+    {
+     "see": "says yes, always",
+     "means": "the rule sounds sensible",
+     "next": "offer the example as a question: and what about this one?"
+    }
+   ],
+   "safety": "talk only: nothing is heated or tasted"
+  }
+ ],
+ "left_out": {
+  "melting chocolate or butter on a stove": "no heat for a child",
+  "burning paper": "no flame; only in words",
+  "baking soda and vinegar": "used in signs-of-chemical-change"
+ },
+ "sources": [
+  "https://edu.rsc.org/resources/introducing-chemical-reactions-beyond-appearances/4017789.article",
+  "https://edu.rsc.org/resources/chemical-misconceptions-ii-changes-in-chemistry/1085.article (summary only)"
+ ]
+}

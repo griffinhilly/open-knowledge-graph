@@ -29,15 +29,24 @@ status: validated
 # Comparing and Ordering Decimals
 
 ## Core Idea
-Comparing decimals uses the same left-to-right, place-by-place strategy as comparing whole numbers, but students must resist the temptation to judge by the number of digits. 0.5 > 0.38 because 5 tenths > 3 tenths, even though 38 > 5 as whole numbers. Appending trailing zeros (rewriting 0.5 as 0.50) can make comparisons clearer by aligning place values. Students should be able to compare any two decimals through thousandths using <, >, and =, and order sets of decimals from least to greatest or greatest to least.
+To compare decimals, start at the left: first the wholes, then tenths, then hundredths, then thousandths. The first place where they differ decides, so 0.5 is more than 0.38, because 5 tenths beat 3. How many digits there are does not matter. Zeros at the end change nothing, so 0.5 = 0.50, and you may write them to make both equally long.
 
 ## How It's Best Learned
-Use place-value charts side by side, comparing digit by digit from left to right. 10x10 grids (hundredths grids) make the comparison visual. Practice with carefully chosen pairs: same whole-number part but different decimal parts, different lengths, trailing zeros. Always connect back to the meaning: "5 tenths versus 3 tenths and 8 hundredths."
+You need slips of paper with the digits 0 to 9, paper, a pencil and a friend.
+
+1. Write 0.5 and 0.38 under each other, point under point. Compare 5 tenths and 3 tenths: 0.5 is more.
+2. Write a zero: 0.50 and 0.38. That is 50 hundredths and 38 hundredths. It fits.
+3. Play a game. Each of you draws 0. and three empty places. Turn up a digit and write it into one place at once. Do three rounds. The larger number wins.
+4. Ask yourself where you put a 9, and where a 0.
+5. Line up these from small to large: 0.09, 0.3, 0.35, 0.4, 0.402 and 0.6.
+
+If you are stuck, write zeros at the end until all are equally long. Then read them as thousandths.
 
 ## Common Misconceptions
-- Thinking longer decimals are always larger (0.125 > 0.9 because 125 > 9).
-- Thinking shorter decimals are always larger (the opposite error, overgeneralizing that "fewer places means bigger").
-- Not recognizing that trailing zeros do not change value (0.50 = 0.5).
+- You may take the longer one for the larger. 0.125 is less than 0.9, because 125 thousandths are less than 900.
+- You may take the shorter one for the larger. 0.4 is less than 0.45.
+- You may think 0.50 is more than 0.5. The zero at the end adds nothing.
+- You may start at the right end. Start at the left, and the first difference decides.
 
 ## Questions
 
@@ -50,40 +59,44 @@ Use place-value charts side by side, comparing digit by digit from left to right
     - "They are equal — both have digits in the tenths and hundredths places"
     - "0.35 — because it has more decimal digits"
   answer: 1
-  explanation: "Compare digit by digit from left to right. Both numbers have 0 in the ones place (tied). In the tenths place, 0.4 has a 4 and 0.35 has a 3. Since 4 tenths > 3 tenths, 0.4 is larger — the comparison is decided right there, before we even look at the hundredths. Option A is the classic mistake: treating the decimal digits as a whole number (35 > 4) and ignoring place value."
+  explanation: "Start at the left. Both have 0 wholes. Then compare the tenths: 4 is more than 3, so 0.4 is more. The 5 in the hundredths does not matter any more."
 
-- question: "A student argues: '0.125 must be bigger than 0.9 because 125 is much greater than 9.' How do you respond?"
+- question: "Somebody says: 0.125 is more than 0.9, because 125 is more than 9. What do you say?"
   type: multiple-choice
   options:
-    - "The student is correct — 125 > 9, so 0.125 > 0.9"
-    - "The student is wrong — 0.9 is greater because 9 tenths > 1 tenth, and the comparison ends at the tenths place"
-    - "You need to find a common denominator before you can compare"
-    - "They are equal because both are less than 1"
+    - "Right: three digits are always more than one digit"
+    - "Wrong: 9 tenths are more than 1 tenth"
+    - "You cannot compare them, because they have different lengths"
+    - "They are equal"
   answer: 1
-  explanation: "The student is applying the 'longer means bigger' misconception. Compare by place value: in the tenths place, 0.9 has 9 and 0.125 has 1. Since 9 tenths > 1 tenth, 0.9 is larger immediately. Rewriting both with trailing zeros confirms: 0.900 vs. 0.125 — 900 thousandths vs. 125 thousandths. The number of decimal digits is irrelevant; only the place value of the first differing digit determines which is larger."
+  explanation: "Compare the tenths: 9 against 1. Or write 0.900 and 0.125, which is 900 thousandths against 125."
 
 - question: "A decimal with more digits after the decimal point is always greater than a decimal with fewer digits."
   type: true-false
   answer: false
-  explanation: "This is one of the two most common decimal misconceptions. 0.9 has one decimal place; 0.125 has three. Yet 0.9 > 0.125, because 9 tenths > 1 tenth. The number of digits after the decimal point tells you the smallest place value represented, not the size of the number. Only the leftmost differing digit determines which decimal is larger."
+  explanation: "0.125 has more digits than 0.9, but 0.9 is more, because 9 tenths are more than 1 tenth. The number of digits does not tell the size."
 
 - question: "Rewriting 0.5 as 0.50 changes the value of the number."
   type: true-false
   answer: false
-  explanation: "Trailing zeros after the last nonzero decimal digit do not change the value. 0.50 means '50 hundredths,' and 50 hundredths = 5 tenths = 0.5. The value is identical. Appending trailing zeros is a useful technique for comparing decimals because it aligns place values and makes the comparison look like a whole-number comparison (e.g., 0.50 vs. 0.38 becomes '50 hundredths vs. 38 hundredths')."
+  explanation: "0.50 is 50 hundredths, and that is the same as 5 tenths. A zero at the end changes nothing. You may write it to compare: 0.50 and 0.38 are 50 and 38 hundredths."
 
-- question: "Why can't you compare decimals simply by treating all the digits after the decimal point as a whole number (e.g., concluding that 0.125 > 0.9 because 125 > 9)?"
+- question: "Somebody says: 0.125 is more than 0.9, because 125 is more than 9. Why can you not compare decimals like that?"
   type: short-answer
-  answer: "Because the digits after the decimal point represent different place values (tenths, hundredths, thousandths), not a single number. 0.9 means 9 tenths, and 0.125 means 1 tenth + 2 hundredths + 5 thousandths. The first decimal digit represents tenths for both, so you compare those first. Comparing '125 vs. 9' ignores place value entirely — it is like comparing the number 125 to 9 when you should be comparing 900 thousandths to 125 thousandths."
-  explanation: "The left-to-right, place-by-place strategy works because each position has a fixed, decreasing value (tenths > hundredths > thousandths). Once you find the first place where the digits differ, the comparison is decided — everything to the right is irrelevant, just as when comparing 847 and 823 you know 847 > 823 as soon as you see the tens digits (4 > 2)."
+  answer: "The digits stand in different places. The 9 is 9 tenths, but the 125 is 125 thousandths. 9 tenths are 900 thousandths, so 0.9 is more."
+  explanation: "Compare from the left, place by place, and stop at the first difference. It is the same with 847 and 823: the tens, 4 and 2, decide."
 ```
 
 ## Explainer
 
-You've learned how the decimal place-value system works — tenths, hundredths, thousandths extending the whole-number system to the right of the decimal point — and you know how to read and write decimals. You've also compared whole numbers before. Comparing decimals uses the exact same strategy as comparing whole numbers: start from the leftmost digit and work right until you find a place where the digits differ.
+You know how to read and write decimals, and you have compared whole numbers before. With decimals you also start at the left and work to the right. You look for the first place where the two numbers differ. That place decides.
 
-The algorithm is: align the decimal points, then compare digit by digit from left to right. For 0.5 and 0.38, the tenths digits are 5 vs. 3. Since 5 > 3, we know 0.5 > 0.38 immediately — the hundredths digit of 0.38 is irrelevant because the comparison was already decided at the tenths place. A useful technique is **appending trailing zeros**: rewrite 0.5 as 0.50 so both numbers have digits in the same place-value positions. Now the comparison reads "50 hundredths versus 38 hundredths," which looks exactly like comparing 50 and 38 as whole numbers. The trailing zero doesn't change the value, but it makes the alignment visible and explicit.
+Put the decimal points under each other. Then compare one digit at a time. Take 0.5 and 0.38. The tenths are 5 and 3. Since 5 is more than 3, 0.5 is more than 0.38. The 8 in the hundredths does not matter, because the tenths have already decided.
 
-The most seductive mistake is judging by digit count: "0.125 has three decimal places, so it must be bigger than 0.9 which has only one." This reverses the truth. Rewrite 0.9 as 0.900 — that's 900 thousandths versus 125 thousandths. The connection to your prerequisite on fractions and decimals makes this concrete: 0.9 = 9/10 and 0.125 = 125/1000. Converting to a common denominator (thousandths) gives 900/1000 vs. 125/1000 — 0.9 is clearly larger. The number of digits after the decimal point tells you nothing about size on its own; only the place-value of the leading differing digit matters.
+You may write zeros at the end. So 0.5 becomes 0.50. Now you compare 50 hundredths with 38 hundredths. The zero does not change the number. It only helps you line up the places.
 
-Ordering a set of decimals from least to greatest follows the same logic extended to multiple numbers: compare whole-number parts first (any decimal ≥ 1 is greater than any decimal < 1), then tenths, then hundredths, and so on until all ties are broken. Numbers that differ only in trailing zeros are equal (0.50 = 0.500 = 0.5). Fluency here supports every operation with decimals that follows — adding, subtracting, rounding, multiplying — because all of them depend on understanding what the digits in each place actually represent.
+The trickiest mistake is to count the digits. It can seem that 0.125 must be bigger than 0.9, because it is longer. But write 0.9 as 0.900. That is 900 thousandths, and 0.125 is 125 thousandths. So 0.9 is larger. As fractions, they are 9/10 and 125/1000. The number of digits after the point does not tell you the size.
+
+To put many decimals in order, compare the whole numbers first. A decimal that is 1 or more is larger than one that is less than 1. Then compare the tenths, then the hundredths, and so on. Numbers that differ only in zeros at the end are equal: 0.50, 0.500 and 0.5 are the same.
+
+This helps you later when you add, subtract, multiply and round decimals.

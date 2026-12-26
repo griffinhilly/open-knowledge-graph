@@ -24,60 +24,81 @@ status: validated
 # Misplaced and Dangling Modifiers
 
 ## Core Idea
-A misplaced modifier is positioned too far from the word it modifies, causing ambiguity or unintended meaning (She almost drove her children to school every day). A dangling modifier lacks a logical subject in the sentence to attach to (Running down the street, the bus drove past me). Both errors violate the proximity principle: modifiers must be placed as close as possible to the words they modify.
+A describing part is tied to the words beside it. In the wrong place it says something silly, as in “We gave water to the horse in a bucket.” A beginning such as “Running for the bus” belongs to the one named right after the comma. In “Running for the bus, my hat fell off”, does a hat run? Move the part, or name the one who does it.
 
 ## How It's Best Learned
-Collect comic or absurd examples of misplaced modifiers to make the error memorable. Practice correcting dangling modifiers by identifying the implied subject and rewriting to make it explicit.
+1. Read a sentence and draw just what it says.
+2. Is the picture silly? Find the part that does it.
+3. Move that part to the word it belongs to.
+4. For a beginning with a comma, ask who does this. Is that one named right after the comma?
+5. Collect silly sentences from ads and signs.
+6. Try “almost” in two places: “She almost dropped ten eggs.” “She dropped almost ten eggs.”
+
+If you are stuck, say it in two short sentences. Then join them again.
 
 ## Common Misconceptions
-- Believing that readers will 'figure out' the intended meaning, ignoring that professional writing standards prohibit the ambiguity.
-- Treating all introductory participial phrases as dangling without checking whether the implied subject matches the sentence subject.
+- You know what you mean, so you do not see what your sentence says. Your reader does. Draw just the words.
+- You think each beginning with -ing is wrong. “Running for the bus, I lost my hat” is fine.
+- You only move the beginning to the end: “My hat fell off, running for the bus.” The hat still runs. Name the runner.
+- You think “only” is always in the right place in front of the verb. Its place can change the meaning.
+- You mend a sentence that nobody can misread. There is no need, for clear is the goal.
 
 ## Questions
 
 ```yaml
-- question: "Which sentence contains a misplaced modifier?"
+- question: "Which sentence says something silly?"
   type: multiple-choice
   options:
-    - "She carefully folded the letter."
-    - "Running late, Maria rushed to catch the bus."
-    - "He almost read the entire book yesterday."
-    - "The professor explained the theorem clearly."
-  answer: 2
-  explanation: "'Almost' is misplaced. As written, it modifies 'read,' suggesting he nearly read but did not. The intended meaning is 'He read almost the entire book' — 'almost' should modify 'entire book.' This is the classic misplaced adverb: positioned near the wrong word, it changes the meaning. The fix is purely a matter of repositioning, not rewording."
+    - "She folded the letter with care."
+    - "We gave water to the horse in a bucket."
+    - "Running late, Mia took the bus."
+    - "The man with the parrot sells plums in the market."
+  answer: 1
+  explanation: "The horse seems to stand in a bucket. Better: “We gave the horse water in a bucket.”"
 
-- question: "Which sentence contains a dangling modifier?"
+- question: "Which beginning is tied to the wrong one?"
   type: multiple-choice
   options:
-    - "Walking down the street, I noticed the new shop."
-    - "Excited about the promotion, James called his family."
-    - "Having finished the report, the printer was used to make copies."
-    - "The old building, renovated last year, now houses a café."
-  answer: 2
-  explanation: "'Having finished the report' implies a person who finished the report. But the subject of the main clause is 'the printer' — printers do not finish reports. The modifier dangles because its implied actor is absent from the sentence. Fixed: 'Having finished the report, she used the printer to make copies.' In options A and B, the implied subject of the opening phrase correctly matches the main clause subject."
+    - "Climbing the stairs, the light went off."
+    - "Walking home, I saw a fox."
+    - "Full of joy, Ben called his aunt."
+    - "Covered in mud, the two boys came home at last."
+  answer: 0
+  explanation: "The light does not climb stairs. Write: “While I was climbing the stairs, the light went off.”"
 
-- question: "A dangling modifier can usually be corrected simply by moving it closer to the word it is supposed to modify."
+- question: "“Running for the bus, my hat fell off.” It helps to move the beginning to the end."
   type: true-false
   answer: false
-  explanation: "False. A dangling modifier lacks a logical subject in the sentence — the intended actor either does not appear or is not the grammatical subject. Repositioning alone will not fix it because there is no correct position without restructuring. You must either rewrite the main clause so the correct subject appears, or restructure the opening phrase into a full subordinate clause."
+  explanation: "In “My hat fell off, running for the bus”, the hat still runs. The runner must be named."
 
-- question: "The sentence 'She only eats salad on Fridays' has a potential modifier problem because 'only' is ambiguous about what it modifies."
+- question: "“She almost dropped ten eggs” and “She dropped almost ten eggs” say the same."
   type: true-false
-  answer: true
-  explanation: "True. 'Only' could mean she does nothing except eat salad on Fridays (only eats), or that Friday is the unique day she eats salad (eats only on Fridays). The intended meaning determines the correct placement. Proximity governs what 'only' modifies, so its position must match its intended target: 'She eats salad only on Fridays' if the point is about days."
+  answer: false
+  explanation: "In the first no egg fell. In the second eight or nine did."
 
-- question: "Why does English grammar attach a modifier to the nearest available noun rather than to the intended one? What is the practical consequence for writers?"
+- question: "Mend it: “I ate soup from a bowl that was too salty.”"
   type: short-answer
-  answer: "English grammar uses proximity to determine modifier attachment: readers automatically connect a modifier to the closest plausible noun or phrase, not to the one the writer intended. Writers who rely on readers to 'figure out' the intended meaning will produce ambiguous or absurd sentences — because grammatical proximity, not authorial intent, governs interpretation. Writers must place modifiers immediately adjacent to what they modify."
-  explanation: "This is why modifier errors are structural problems, not style choices. A reader cannot know what was intended — they can only follow the grammar as written. The habit of asking 'what does this modifier literally attach to?' — reading your own sentences as a stranger would — is the diagnostic skill that reveals misplacement before readers encounter it."
+  answer: "“The soup in my bowl was too salty.” Or: “The soup was too salty. I ate it from a bowl.”"
+  explanation: "“Too salty” must stand beside the soup."
 ```
 
 ## Explainer
 
-From your study of adjectives, adverbs, and prepositional phrases, you know that modifiers add information about other words. The central rule of modifier placement follows directly from this: a modifier must sit as close as possible to the word it describes. Proximity is how readers decode which word a modifier belongs to. When a modifier is too far from its intended target, readers attach it to the nearest available noun instead — and the result is often absurd or ambiguous. This proximity principle is not a stylistic preference; it is how the grammar of English actually works.
+Read this: **We gave water to the horse in a bucket.** You know what is meant, and still you see a horse in a bucket.
 
-A **misplaced modifier** is a modifier that has physically ended up near the wrong word. The classic example: "She almost drove her children to school every day." The word "almost" modifies "drove," suggesting she nearly drove but didn't — probably not the intended meaning. Moved to its correct position, the sentence becomes "She drove her children to school almost every day." The modifier itself hasn't changed; only its position has. Another well-known type is the "squinting modifier," one that could plausibly modify either the phrase before it or the phrase after it: "Students who practice often improve." Does "often" describe practicing or improving? The ambiguity is resolved only by repositioning.
+A describing part takes hold of what stands beside it. You can mend this one by moving a part: **We gave the horse water in a bucket.**
 
-A **dangling modifier** is more structurally serious. A dangling modifier lacks a logical subject in the sentence — the word it should modify either doesn't appear or isn't the sentence's actual grammatical subject. "Running down the street, the bus drove past me" implies that the bus was running. The participial phrase "running down the street" needs a subject to modify, and by default attaches to the main clause's subject: "the bus." The fix requires either rewriting the main clause to make the correct subject explicit ("Running down the street, I watched the bus drive past me") or restructuring entirely ("As I ran down the street, the bus drove past me"). The test for a dangling modifier: ask who or what is doing the action in the opening phrase. If that actor is not the subject of the main clause, the modifier dangles.
+A beginning with a comma is tied to the one who comes next: **Running for the bus, my hat fell off.** Moving does not help here, for the runner is not named.
 
-The practical skill here is learning to slow down and read sentences as a stranger would — not as someone who already knows what was meant. Writers usually understand their own sentences, which makes their own errors invisible to them. Training yourself to ask "what does this modifier literally attach to?" at each sentence level is the habit that separates clean, professional prose from writing that requires extra effort to decode.
+There are two ways to mend it:
+
+- **Running for the bus, I lost my hat.**
+- **While I was running for the bus, my hat fell off.**
+
+This one is fine as it is: **Covered in mud, the boys came home.**
+
+Small words count too. If **she almost dropped ten eggs**, none fell. If **she dropped almost ten eggs**, there is a big mess.
+
+Most readers guess right, and in talk nobody minds. Some beginnings need nobody at all, such as **generally speaking** or **to be honest**.
+
+In writing, you are not there to explain. So read your text as a stranger who takes each word as it stands.

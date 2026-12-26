@@ -1,0 +1,713 @@
+{
+ "topic": "dependent-clauses",
+ "understand": {
+  "what": "a dependent clause has its own subject and verb and still leans on another part: because it rained; that bit me; what she said",
+  "jobs": "it does one of three jobs: it tells when, why or if (adverb clause); it tells about a person or a thing (adjective or relative clause); it stands where a thing could stand (noun clause)",
+  "job-not-word": "the first word does not decide the job: when we moved here, I was six; the day when we moved; I know when the bus comes",
+  "signal": "a small word mostly begins it: because, when, if, who, which, that, what; that can be left out: the cake (that) you baked; I know (that) you are right",
+  "alone": "in talk it can be an answer by itself: why? because it rained; in school writing it leans on a sentence"
+ },
+ "can": {
+  "job": {
+   "claim": "recognize",
+   "does": "tells what job the clause does"
+  },
+  "word": {
+   "claim": "recognize",
+   "does": "finds the word that ties the clause to the rest"
+  },
+  "which": {
+   "claim": "produce",
+   "does": "describes one thing among many with who, that or which"
+  },
+  "thing": {
+   "claim": "transfer",
+   "does": "puts a whole clause where a thing could stand"
+  }
+ },
+ "errors": {
+  "goes-by-the-first-word": {
+   "looks": "sorts by the word when, where, who or that and not by the job",
+   "suggests": "may have learned a list of words",
+   "next": "ask: what does this part tell? when it was, which one, or what somebody knows?"
+  },
+  "tells-about-the-noun-missed": {
+   "looks": "does not see that the part belongs to the person or thing before it",
+   "suggests": "may read the sentence as one long line",
+   "next": "cover the part: which question is left open: which one?"
+  },
+  "taps-another-word": {
+   "looks": "taps some other word",
+   "suggests": "may be guessing, or may not know the question yet",
+   "next": "read the sentence aloud and ask the question again, word by word"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-job-does-it-do",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "job",
+    "groups": {
+     "v": "tells when, why or if",
+     "a": "tells about a person or thing",
+     "n": "stands where a thing could stand"
+    },
+    "items": [
+     {
+      "t": "WHEN THE BELL RANG, we ran out.",
+      "g": "v",
+      "e": {
+       "a": "goes-by-the-first-word",
+       "n": "goes-by-the-first-word"
+      }
+     },
+     {
+      "t": "We stayed in BECAUSE IT RAINED.",
+      "g": "v",
+      "e": {
+       "a": "goes-by-the-first-word",
+       "n": "goes-by-the-first-word"
+      }
+     },
+     {
+      "t": "IF YOU ARE COLD, shut the window.",
+      "g": "v",
+      "e": {
+       "a": "goes-by-the-first-word",
+       "n": "goes-by-the-first-word"
+      }
+     },
+     {
+      "t": "Call me BEFORE YOU LEAVE.",
+      "g": "v",
+      "e": {
+       "a": "goes-by-the-first-word",
+       "n": "goes-by-the-first-word"
+      }
+     },
+     {
+      "t": "The baby slept WHILE WE COOKED.",
+      "g": "v",
+      "e": {
+       "a": "goes-by-the-first-word",
+       "n": "goes-by-the-first-word"
+      }
+     },
+     {
+      "t": "She waited UNTIL THE BUS CAME.",
+      "g": "v",
+      "e": {
+       "a": "goes-by-the-first-word",
+       "n": "goes-by-the-first-word"
+      }
+     },
+     {
+      "t": "AFTER THE GAME ENDED, it snowed.",
+      "g": "v",
+      "e": {
+       "a": "goes-by-the-first-word",
+       "n": "goes-by-the-first-word"
+      }
+     },
+     {
+      "t": "You cannot go in UNLESS YOU HAVE A TICKET.",
+      "g": "v",
+      "e": {
+       "a": "goes-by-the-first-word",
+       "n": "goes-by-the-first-word"
+      }
+     },
+     {
+      "t": "SINCE YOU ASKED, I will tell you.",
+      "g": "v",
+      "e": {
+       "a": "goes-by-the-first-word",
+       "n": "goes-by-the-first-word"
+      }
+     },
+     {
+      "t": "We left AS SOON AS WE COULD.",
+      "g": "v",
+      "e": {
+       "a": "goes-by-the-first-word",
+       "n": "goes-by-the-first-word"
+      }
+     },
+     {
+      "t": "WHEN IT IS DARK, the owl calls.",
+      "g": "v",
+      "e": {
+       "a": "goes-by-the-first-word",
+       "n": "goes-by-the-first-word"
+      }
+     },
+     {
+      "t": "I was six WHEN WE MOVED HERE.",
+      "g": "v",
+      "e": {
+       "a": "goes-by-the-first-word",
+       "n": "goes-by-the-first-word"
+      }
+     },
+     {
+      "t": "BECAUSE THE ROAD WAS ICY, we walked slowly.",
+      "g": "v",
+      "e": {
+       "a": "goes-by-the-first-word",
+       "n": "goes-by-the-first-word"
+      }
+     },
+     {
+      "t": "ONCE THE PAINT DRIES, we can play.",
+      "g": "v",
+      "e": {
+       "a": "goes-by-the-first-word",
+       "n": "goes-by-the-first-word"
+      }
+     },
+     {
+      "t": "The dog THAT BIT ME ran off.",
+      "g": "a",
+      "e": {
+       "v": "tells-about-the-noun-missed",
+       "n": "tells-about-the-noun-missed"
+      }
+     },
+     {
+      "t": "The girl WHO WON THE RACE is my cousin.",
+      "g": "a",
+      "e": {
+       "v": "tells-about-the-noun-missed",
+       "n": "tells-about-the-noun-missed"
+      }
+     },
+     {
+      "t": "I lost the key THAT OPENS THIS DOOR.",
+      "g": "a",
+      "e": {
+       "v": "tells-about-the-noun-missed",
+       "n": "tells-about-the-noun-missed"
+      }
+     },
+     {
+      "t": "The soup THAT DAD MADE is gone.",
+      "g": "a",
+      "e": {
+       "v": "tells-about-the-noun-missed",
+       "n": "tells-about-the-noun-missed"
+      }
+     },
+     {
+      "t": "We met a man WHO TRAINS OWLS.",
+      "g": "a",
+      "e": {
+       "v": "tells-about-the-noun-missed",
+       "n": "tells-about-the-noun-missed"
+      }
+     },
+     {
+      "t": "The house WHERE WE LIVED has a red door.",
+      "g": "a",
+      "e": {
+       "v": "tells-about-the-noun-missed",
+       "n": "tells-about-the-noun-missed"
+      }
+     },
+     {
+      "t": "My aunt, WHO LIVES IN PERU, called us.",
+      "g": "a",
+      "e": {
+       "v": "tells-about-the-noun-missed",
+       "n": "tells-about-the-noun-missed"
+      }
+     },
+     {
+      "t": "The day WHEN WE MOVED was hot.",
+      "g": "a",
+      "e": {
+       "v": "tells-about-the-noun-missed",
+       "n": "tells-about-the-noun-missed"
+      }
+     },
+     {
+      "t": "The boy WHOSE HAT BLEW AWAY laughed.",
+      "g": "a",
+      "e": {
+       "v": "tells-about-the-noun-missed",
+       "n": "tells-about-the-noun-missed"
+      }
+     },
+     {
+      "t": "The cake YOU BAKED was great.",
+      "g": "a",
+      "e": {
+       "v": "tells-about-the-noun-missed",
+       "n": "tells-about-the-noun-missed"
+      }
+     },
+     {
+      "t": "I know the woman WHO DRIVES THIS BUS.",
+      "g": "a",
+      "e": {
+       "v": "tells-about-the-noun-missed",
+       "n": "tells-about-the-noun-missed"
+      }
+     },
+     {
+      "t": "The box, WHICH WAS EMPTY, fell over.",
+      "g": "a",
+      "e": {
+       "v": "tells-about-the-noun-missed",
+       "n": "tells-about-the-noun-missed"
+      }
+     },
+     {
+      "t": "These are the shoes THAT I WANTED.",
+      "g": "a",
+      "e": {
+       "v": "tells-about-the-noun-missed",
+       "n": "tells-about-the-noun-missed"
+      }
+     },
+     {
+      "t": "The bird THAT WOKE US sang again.",
+      "g": "a",
+      "e": {
+       "v": "tells-about-the-noun-missed",
+       "n": "tells-about-the-noun-missed"
+      }
+     },
+     {
+      "t": "I know THAT YOU ARE RIGHT.",
+      "g": "n",
+      "e": {
+       "v": "goes-by-the-first-word",
+       "a": "goes-by-the-first-word"
+      }
+     },
+     {
+      "t": "WHAT SHE SAID surprised us.",
+      "g": "n",
+      "e": {
+       "v": "goes-by-the-first-word",
+       "a": "goes-by-the-first-word"
+      }
+     },
+     {
+      "t": "I forgot WHERE THE KEY IS.",
+      "g": "n",
+      "e": {
+       "v": "goes-by-the-first-word",
+       "a": "goes-by-the-first-word"
+      }
+     },
+     {
+      "t": "Nobody knows WHEN THE BUS COMES.",
+      "g": "n",
+      "e": {
+       "v": "goes-by-the-first-word",
+       "a": "goes-by-the-first-word"
+      }
+     },
+     {
+      "t": "She told me WHO LIVES THERE.",
+      "g": "n",
+      "e": {
+       "v": "goes-by-the-first-word",
+       "a": "goes-by-the-first-word"
+      }
+     },
+     {
+      "t": "We forgot THAT IT WAS MONDAY.",
+      "g": "n",
+      "e": {
+       "v": "goes-by-the-first-word",
+       "a": "goes-by-the-first-word"
+      }
+     },
+     {
+      "t": "WHAT YOU COOKED smelled good.",
+      "g": "n",
+      "e": {
+       "v": "goes-by-the-first-word",
+       "a": "goes-by-the-first-word"
+      }
+     },
+     {
+      "t": "He asked WHY THE DOOR WAS OPEN.",
+      "g": "n",
+      "e": {
+       "v": "goes-by-the-first-word",
+       "a": "goes-by-the-first-word"
+      }
+     },
+     {
+      "t": "Do you remember WHERE WE MET?",
+      "g": "n",
+      "e": {
+       "v": "goes-by-the-first-word",
+       "a": "goes-by-the-first-word"
+      }
+     },
+     {
+      "t": "She thinks THAT OWLS ARE WISE.",
+      "g": "n",
+      "e": {
+       "v": "goes-by-the-first-word",
+       "a": "goes-by-the-first-word"
+      }
+     },
+     {
+      "t": "I can guess WHAT YOU WANT.",
+      "g": "n",
+      "e": {
+       "v": "goes-by-the-first-word",
+       "a": "goes-by-the-first-word"
+      }
+     },
+     {
+      "t": "I know YOU LIKE SOUP.",
+      "g": "n",
+      "e": {
+       "v": "wrong-group",
+       "a": "wrong-group"
+      }
+     },
+     {
+      "t": "I did not see WHO CAME IN.",
+      "g": "n",
+      "e": {
+       "v": "goes-by-the-first-word",
+       "a": "goes-by-the-first-word"
+      }
+     },
+     {
+      "t": "WHO BROKE THE CUP is not important.",
+      "g": "n",
+      "e": {
+       "v": "goes-by-the-first-word",
+       "a": "goes-by-the-first-word"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-word-that-ties",
+   "can": "word",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "tapWord",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "tie",
+    "items": [
+     {
+      "s": "We ate soup because it was cold.",
+      "a": "because"
+     },
+     {
+      "s": "She smiled when the music began.",
+      "a": "when"
+     },
+     {
+      "s": "If you are thirsty, take some water.",
+      "a": "If"
+     },
+     {
+      "s": "Although he was tired, Omar danced.",
+      "a": "Although"
+     },
+     {
+      "s": "Wait here until I call you.",
+      "a": "until"
+     },
+     {
+      "s": "The boy who sings next door moved away.",
+      "a": "who"
+     },
+     {
+      "s": "I found the book that you wanted.",
+      "a": "that"
+     },
+     {
+      "s": "Nobody knows where our goat sleeps.",
+      "a": "where"
+     },
+     {
+      "s": "Unless it snows, we will walk.",
+      "a": "Unless"
+     },
+     {
+      "s": "They whispered while the baby slept.",
+      "a": "while"
+     },
+     {
+      "s": "Mia read after everyone went to bed.",
+      "a": "after"
+     },
+     {
+      "s": "Wash your hands before you eat.",
+      "a": "before"
+     },
+     {
+      "s": "Can you tell me why he laughed?",
+      "a": "why"
+     },
+     {
+      "s": "The path, which was steep, led home.",
+      "a": "which"
+     },
+     {
+      "s": "I remember what Grandpa said.",
+      "a": "what"
+     },
+     {
+      "s": "Since we moved, I walk to school.",
+      "a": "Since"
+     },
+     {
+      "s": "Before the sun rose, we left.",
+      "a": "Before"
+     },
+     {
+      "s": "He fell asleep although the drums were loud.",
+      "a": "although"
+     },
+     {
+      "s": "We heard that school is closed.",
+      "a": "that"
+     },
+     {
+      "s": "A neighbor whose cat vanished asked us.",
+      "a": "whose"
+     },
+     {
+      "s": "Ask her how this machine works.",
+      "a": "how"
+     },
+     {
+      "s": "Because my shoe broke, I hopped.",
+      "a": "Because"
+     },
+     {
+      "s": "Once the paint dries, we can play.",
+      "a": "Once"
+     },
+     {
+      "s": "Take a coat if you feel cold.",
+      "a": "if"
+     },
+     {
+      "s": "When Rosa laughs, everybody joins in.",
+      "a": "When"
+     },
+     {
+      "s": "The woman who fixed our roof waved.",
+      "a": "who"
+     },
+     {
+      "s": "It was dark when they arrived.",
+      "a": "when"
+     },
+     {
+      "s": "I wonder whether they heard us.",
+      "a": "whether"
+     },
+     {
+      "s": "Until the rain stops, stay inside.",
+      "a": "Until"
+     },
+     {
+      "s": "This is the shop where Dad works.",
+      "a": "where"
+     },
+     {
+      "s": "The cup that fell was empty.",
+      "a": "that"
+     },
+     {
+      "s": "You will miss it unless we hurry.",
+      "a": "unless"
+     },
+     {
+      "s": "After lunch ended, both teams rested.",
+      "a": "After"
+     },
+     {
+      "s": "While I cook, please set the table.",
+      "a": "While"
+     },
+     {
+      "s": "She said that her tooth hurt.",
+      "a": "that"
+     },
+     {
+      "s": "Guess who knocked at our door.",
+      "a": "who"
+     },
+     {
+      "s": "The goats ran because somebody opened their gate.",
+      "a": "because"
+     },
+     {
+      "s": "Show me what you drew.",
+      "a": "what"
+     },
+     {
+      "s": "We can start since all are here.",
+      "a": "since"
+     },
+     {
+      "s": "The bench, which Omar built, is strong.",
+      "a": "which"
+     },
+     {
+      "s": "Let us know when you land.",
+      "a": "when"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-one-that",
+   "can": "which",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "six spoons, forks and cups",
+      "ex": "the spoon that has a scratch; the cup that you drank from",
+      "n": "things that"
+     },
+     {
+      "t": "six toys",
+      "ex": "the bear that lost an eye; the car that has no wheels",
+      "n": "toys that"
+     },
+     {
+      "t": "a picture with many people in it",
+      "ex": "the man who holds the umbrella; the girl whose hat is red",
+      "n": "people who"
+     }
+    ]
+   },
+   "materials": "{t}",
+   "setup": "lay them where both of you can see them: {t}",
+   "ask": "child picks one in secret and describes it with who, that, which or whose, no pointing | for example: {ex} | you find it | ask: which words told me which one? | say only that part alone: does it say enough? | then you describe and child finds | last: draw {n} do something silly",
+   "watch": [
+    {
+     "see": "says the red one",
+     "means": "short and good; it needs no clause",
+     "next": "ask: and if there were two red ones?"
+    },
+    {
+     "see": "says the bear what lost an eye",
+     "means": "some people say it so at home",
+     "next": "say: in school writing: that lost an eye"
+    },
+    {
+     "see": "leaves that out: the cup you drank from",
+     "means": "right and good English",
+     "next": "ask: where could that stand?"
+    },
+    {
+     "see": "makes a whole new sentence: it lost an eye",
+     "means": "says the same with two sentences",
+     "next": "help to join: the bear that ..."
+    }
+   ],
+   "safety": "small parts are kept from children under 3 and from anybody who mouths things"
+  },
+  {
+   "id": "i-know-what-you-want",
+   "can": "thing",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "I know",
+      "ex": "I know what you want; I know where the cat is; I know that it is late"
+     },
+     {
+      "b": "Tell me",
+      "ex": "tell me why you laugh; tell me who came"
+     },
+     {
+      "b": "Nobody knows",
+      "ex": "nobody knows what is in the box; nobody knows how the cat got in"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say, and stop: {b} ...",
+   "ask": "child finishes it with one word for a thing: this, the answer, a secret | then with a whole small sentence in that place | for example: {ex} | in turns: who can find the funniest? each must still make sense | ask: what stands now where the one word stood? | then turn it: what you want is ...: child finishes that",
+   "watch": [
+    {
+     "see": "puts in only things: I know the song",
+     "means": "right; that is the first step",
+     "next": "help: I know what ..."
+    },
+    {
+     "see": "says I know where is the cat",
+     "means": "uses the order of a question",
+     "next": "say it back: where the cat is; the question goes: where is the cat?"
+    },
+    {
+     "see": "makes a very long one",
+     "means": "one clause inside another: fine",
+     "next": "ask: how many verbs can you find?"
+    },
+    {
+     "see": "says something true and private",
+     "means": "the game invites it",
+     "next": "go on lightly; do not press; say that made-up ones are welcome"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "alone or waiting": "independent-clauses has the game",
+  "which joining word fits": "subordinating-conjunctions",
+  "that or which": "style guides differ"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Dependent_clause",
+  "https://owl.purdue.edu/owl/general_writing/punctuation/independent_and_dependent_clauses/index.html"
+ ],
+ "lines": {
+  "job": "what does the part in capitals do?",
+  "job.v": "it tells about the whole happening: when, why, or on what condition",
+  "job.a": "it stands right after a noun and tells more about it, or which one is meant",
+  "job.n": "put the word this in its place, and the sentence still works",
+  "tie": "one part of this sentence leans on the rest; tap the small word that ties it on",
+  "tie.why": "this word begins the part that cannot stand alone"
+ }
+}

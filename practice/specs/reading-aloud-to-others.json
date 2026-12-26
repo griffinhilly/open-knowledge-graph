@@ -1,0 +1,662 @@
+{
+ "topic": "reading-aloud-to-others",
+ "understand": {
+  "job": "reading aloud is for a listener: it is done well when they can follow and like to stay",
+  "prep": "look through it first: who speaks, which word is hard, where is a good place to stop",
+  "voices": "words inside the quotation marks belong to the one who speaks, the others to the storyteller; a different voice is a choice, a small pause will do",
+  "listener": "watch the listener: they may ask, move, look at the picture or have had enough",
+  "slip": "everybody stumbles; say it again or go on",
+  "way": "signing a story, telling it from the pictures or reading one line of a pair all count; a stammer is no mistake; nobody is timed"
+ },
+ "can": {
+  "who": {
+   "claim": "recognize",
+   "does": "knows who speaks each part, so that the listener can follow"
+  },
+  "care": {
+   "claim": "explain",
+   "does": "chooses what helps this listener now"
+  },
+  "ready": {
+   "claim": "produce",
+   "does": "gets a page ready and reads it to somebody"
+  },
+  "both": {
+   "claim": "transfer",
+   "does": "fits one text to two listeners"
+  }
+ },
+ "errors": {
+  "takes-the-one-named": {
+   "looks": "takes the one whose name is in the words for the speaker",
+   "suggests": "the name stands out",
+   "next": "ask: who opens the mouth here?"
+  },
+  "storyteller-for-speaker": {
+   "looks": "gives spoken words to the storyteller, or the other way round",
+   "suggests": "may read over the marks",
+   "next": "look for the small marks: where do they open, where do they close?"
+  },
+  "wrong-speaker": {
+   "looks": "mixes up the two speakers",
+   "suggests": "may have lost the thread",
+   "next": "read the words after the closing mark"
+  },
+  "goes-on-regardless": {
+   "looks": "reads on although the listener is lost",
+   "suggests": "may think that the reader’s job is to get to the end",
+   "next": "ask: for whom is this read?"
+  },
+  "ashamed-of-a-slip": {
+   "looks": "stops or says sorry a lot because of a slip",
+   "suggests": "may think that it has to be perfect",
+   "next": "ask: what would the listener like now?"
+  },
+  "scolds-the-listener": {
+   "looks": "wants the listener to sit still or be quiet",
+   "suggests": "may take it as not listening",
+   "next": "ask: can one listen and move?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "whose-voice-is-it",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whose",
+    "groups": {
+     "n": "the storyteller",
+     "b": "the bear",
+     "m": "the mouse"
+    },
+    "items": [
+     {
+      "t": "“Who is there?” *asked the bear.*",
+      "g": "n",
+      "e": {
+       "b": "storyteller-for-speaker",
+       "m": "storyteller-for-speaker"
+      }
+     },
+     {
+      "t": "“*Mouse, is that you?*” asked the bear.",
+      "g": "b",
+      "e": {
+       "n": "storyteller-for-speaker",
+       "m": "takes-the-one-named"
+      }
+     },
+     {
+      "t": "“*Bear, wake up!*” cried the mouse.",
+      "g": "m",
+      "e": {
+       "n": "storyteller-for-speaker",
+       "b": "takes-the-one-named"
+      }
+     },
+     {
+      "t": "*The mouse knocked again.* “It is me!”",
+      "g": "n",
+      "e": {
+       "b": "storyteller-for-speaker",
+       "m": "storyteller-for-speaker"
+      }
+     },
+     {
+      "t": "“*I was asleep,*” growled the bear.",
+      "g": "b",
+      "e": {
+       "n": "storyteller-for-speaker",
+       "m": "wrong-speaker"
+      }
+     },
+     {
+      "t": "“*It is only me,*” said the mouse.",
+      "g": "m",
+      "e": {
+       "n": "storyteller-for-speaker",
+       "b": "wrong-speaker"
+      }
+     },
+     {
+      "t": "“Hush,” *said the mouse,* “he is asleep.”",
+      "g": "n",
+      "e": {
+       "b": "storyteller-for-speaker",
+       "m": "storyteller-for-speaker"
+      }
+     },
+     {
+      "t": "“*Come in, mouse,*” said the bear.",
+      "g": "b",
+      "e": {
+       "n": "storyteller-for-speaker",
+       "m": "takes-the-one-named"
+      }
+     },
+     {
+      "t": "The mouse asked, “*Are you a real bear?*”",
+      "g": "m",
+      "e": {
+       "n": "storyteller-for-speaker",
+       "b": "takes-the-one-named"
+      }
+     },
+     {
+      "t": "*The bear rubbed his eyes.* “Is it spring?”",
+      "g": "n",
+      "e": {
+       "b": "storyteller-for-speaker",
+       "m": "storyteller-for-speaker"
+      }
+     },
+     {
+      "t": "The bear yawned. “*Is it spring?*”",
+      "g": "b",
+      "e": {
+       "n": "storyteller-for-speaker",
+       "m": "wrong-speaker"
+      }
+     },
+     {
+      "t": "“*I have brought cheese,*” the mouse said.",
+      "g": "m",
+      "e": {
+       "n": "storyteller-for-speaker",
+       "b": "wrong-speaker"
+      }
+     },
+     {
+      "t": "“Not yet,” *the mouse whispered.*",
+      "g": "n",
+      "e": {
+       "b": "storyteller-for-speaker",
+       "m": "storyteller-for-speaker"
+      }
+     },
+     {
+      "t": "The bear shouted, “*Mouse, look at the snow!*”",
+      "g": "b",
+      "e": {
+       "n": "storyteller-for-speaker",
+       "m": "takes-the-one-named"
+      }
+     },
+     {
+      "t": "“*Good morning, bear,*” squeaked the mouse.",
+      "g": "m",
+      "e": {
+       "n": "storyteller-for-speaker",
+       "b": "takes-the-one-named"
+      }
+     },
+     {
+      "t": "*The bear looked for his hat.*",
+      "g": "n",
+      "e": {
+       "b": "storyteller-for-speaker",
+       "m": "storyteller-for-speaker"
+      }
+     },
+     {
+      "t": "“*My hat,*” said the bear, “is too small.”",
+      "g": "b",
+      "e": {
+       "n": "storyteller-for-speaker",
+       "m": "wrong-speaker"
+      }
+     },
+     {
+      "t": "The mouse sneezed. “*It is cold in here.*”",
+      "g": "m",
+      "e": {
+       "n": "storyteller-for-speaker",
+       "b": "wrong-speaker"
+      }
+     },
+     {
+      "t": "“My cheese!” *cried the mouse, and ran.*",
+      "g": "n",
+      "e": {
+       "b": "storyteller-for-speaker",
+       "m": "storyteller-for-speaker"
+      }
+     },
+     {
+      "t": "“*A mouse has eaten it,*” the bear said.",
+      "g": "b",
+      "e": {
+       "n": "storyteller-for-speaker",
+       "m": "takes-the-one-named"
+      }
+     },
+     {
+      "t": "“*What big paws, bear!*” said the mouse.",
+      "g": "m",
+      "e": {
+       "n": "storyteller-for-speaker",
+       "b": "takes-the-one-named"
+      }
+     },
+     {
+      "t": "*Nobody said a word.*",
+      "g": "n",
+      "e": {
+       "b": "storyteller-for-speaker",
+       "m": "storyteller-for-speaker"
+      }
+     },
+     {
+      "t": "Said the bear: “*I am hungry.*”",
+      "g": "b",
+      "e": {
+       "n": "storyteller-for-speaker",
+       "m": "wrong-speaker"
+      }
+     },
+     {
+      "t": "“Oh,” said the mouse, “*I forgot the bread.*”",
+      "g": "m",
+      "e": {
+       "n": "storyteller-for-speaker",
+       "b": "wrong-speaker"
+      }
+     },
+     {
+      "t": "“Good night, mouse,” *growled the bear.*",
+      "g": "n",
+      "e": {
+       "b": "storyteller-for-speaker",
+       "m": "storyteller-for-speaker"
+      }
+     },
+     {
+      "t": "“*Do not be afraid, mouse,*” whispered the bear.",
+      "g": "b",
+      "e": {
+       "n": "storyteller-for-speaker",
+       "m": "takes-the-one-named"
+      }
+     },
+     {
+      "t": "The mouse called, “*The bear is awake!*”",
+      "g": "m",
+      "e": {
+       "n": "storyteller-for-speaker",
+       "b": "takes-the-one-named"
+      }
+     },
+     {
+      "t": "*The mouse thought: he is very big.*",
+      "g": "n",
+      "e": {
+       "b": "storyteller-for-speaker",
+       "m": "storyteller-for-speaker"
+      }
+     },
+     {
+      "t": "“Well,” said the bear, “*let us have soup.*”",
+      "g": "b",
+      "e": {
+       "n": "storyteller-for-speaker",
+       "m": "wrong-speaker"
+      }
+     },
+     {
+      "t": "“*May I stay?*” asked the mouse.",
+      "g": "m",
+      "e": {
+       "n": "storyteller-for-speaker",
+       "b": "wrong-speaker"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-would-the-listener-like",
+   "can": "care",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "listener",
+    "items": [
+     {
+      "id": "point",
+      "show": "Your little cousin points at the picture and says, “Dog!”",
+      "a": "Look at the dog together with her",
+      "no": {
+       "Read on, or you will never finish": "goes-on-regardless",
+       "Tell her not to interrupt": "scolds-the-listener"
+      }
+     },
+     {
+      "id": "slip",
+      "show": "You say horse. It says house, and the sentence makes no sense now.",
+      "a": "Say the sentence once more",
+      "no": {
+       "Close the book and say sorry": "ashamed-of-a-slip",
+       "Go on and hope that nobody noticed it": "goes-on-regardless"
+      }
+     },
+     {
+      "id": "tiny",
+      "show": "You leave out the word the. The sentence is still clear.",
+      "a": "Just go on; it is still clear",
+      "no": {
+       "Start the page again from the top": "ashamed-of-a-slip",
+       "Stop and explain your mistake to everybody": "ashamed-of-a-slip"
+      }
+     },
+     {
+      "id": "wriggle",
+      "show": "A small boy walks around while you read, and he laughs at the right places.",
+      "a": "Let him walk around while you read",
+      "no": {
+       "Wait until he sits still": "scolds-the-listener",
+       "Stop, since he is not listening": "scolds-the-listener"
+      }
+     },
+     {
+      "id": "enough",
+      "show": "Your listener looks away, yawns and says that she wants to play.",
+      "a": "Stop here and go on another day",
+      "no": {
+       "Read faster to reach the end": "goes-on-regardless",
+       "Tell her that it is rude to yawn": "scolds-the-listener"
+      }
+     },
+     {
+      "id": "far",
+      "show": "An old neighbor puts a hand behind his ear and leans forward.",
+      "a": "Sit closer and speak clearly",
+      "no": {
+       "Read on in the same way": "goes-on-regardless",
+       "Shout every word at him": "goes-on-regardless"
+      }
+     },
+     {
+      "id": "see",
+      "show": "You read to somebody who cannot see the pictures. The joke is only in the picture.",
+      "a": "Say in words what the picture shows",
+      "no": {
+       "Laugh and turn the page": "goes-on-regardless",
+       "Leave out this page and say nothing": "goes-on-regardless"
+      }
+     },
+     {
+      "id": "deaf",
+      "show": "Your friend is deaf and looks at your hands and your face.",
+      "a": "Tell it with signs, face and pictures",
+      "no": {
+       "Read louder than usual": "goes-on-regardless",
+       "Hold the book in front of your face": "goes-on-regardless"
+      }
+     },
+     {
+      "id": "name",
+      "show": "A name is so long that you do not know how to say it.",
+      "a": "Say it as well as you can and go on",
+      "no": {
+       "Stop the story and give up": "ashamed-of-a-slip",
+       "Turn back to the first page": "ashamed-of-a-slip"
+      }
+     },
+     {
+      "id": "scary",
+      "show": "It gets scary, and your little brother holds on to your sleeve.",
+      "a": "Ask if you should go on",
+      "no": {
+       "Make the voice even scarier": "goes-on-regardless",
+       "Tell him that big boys are not afraid": "scolds-the-listener"
+      }
+     },
+     {
+      "id": "ask",
+      "show": "In the middle of a sentence somebody asks, “Who is Otto?”",
+      "a": "Finish the sentence and tell it",
+      "no": {
+       "Say that questions come at the end": "scolds-the-listener",
+       "Read on without a word": "goes-on-regardless"
+      }
+     },
+     {
+      "id": "stam",
+      "show": "You get stuck on a sound, as you often do. Your listener waits.",
+      "a": "Take your time and go on",
+      "no": {
+       "Give the book away for good": "ashamed-of-a-slip",
+       "Rush through the rest without a stop": "goes-on-regardless"
+      }
+     },
+     {
+      "id": "along",
+      "show": "One line comes back on each page, and the little ones whisper it along.",
+      "a": "Stop before it and let them say it",
+      "no": {
+       "Ask them to be quiet until the end": "scolds-the-listener",
+       "Read that line faster than they can": "goes-on-regardless"
+      }
+     },
+     {
+      "id": "dusk",
+      "show": "It has grown so dark that the others cannot see the pictures.",
+      "a": "Turn on a lamp before you go on",
+      "no": {
+       "Go on, since you can still see": "goes-on-regardless",
+       "Tell them to look a bit harder": "scolds-the-listener"
+      }
+     },
+     {
+      "id": "anvil",
+      "show": "The story says anvil. Your listener frowns at the word.",
+      "a": "Say in a few words what it is",
+      "no": {
+       "Act as if you had not noticed": "goes-on-regardless",
+       "Say that everybody knows that": "scolds-the-listener"
+      }
+     },
+     {
+      "id": "stuck",
+      "show": "Two pages stuck together. Suddenly the wolf is gone, and nobody knows why.",
+      "a": "Go back and read the missing page",
+      "no": {
+       "Read on as if nothing had happened": "goes-on-regardless",
+       "Say sorry and put the book away": "ashamed-of-a-slip"
+      }
+     },
+     {
+      "id": "soft",
+      "show": "Your voice has become soft, and the ones at the back lean forward.",
+      "a": "Take a breath and speak up a little",
+      "no": {
+       "Look only at the page and read on": "goes-on-regardless",
+       "Stop, since you are no good at this": "ashamed-of-a-slip"
+      }
+     },
+     {
+      "id": "late",
+      "show": "A friend comes in when you are in the middle of the story.",
+      "a": "Tell in one sentence what has happened",
+      "no": {
+       "Go on without looking up": "goes-on-regardless",
+       "Tell your friend to wait outside until the end": "scolds-the-listener"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "get-a-page-ready",
+   "can": "ready",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "to": "a younger child",
+      "tip": "hold the book so that both can see; let them turn the page"
+     },
+     {
+      "to": "a grown-up who is cooking or resting",
+      "tip": "they cannot see the pictures: say what matters in them"
+     },
+     {
+      "to": "a soft toy or a pet that likes to lie near you",
+      "tip": "a listener who never minds a slip; let the pet come and go"
+     },
+     {
+      "to": "somebody on the phone",
+      "tip": "leave a little more time between the parts"
+     }
+    ]
+   },
+   "materials": "a book or a page that your child likes; easy is best | small slips of paper",
+   "setup": "the listener: {to}",
+   "ask": "first your child looks through the page alone: who speaks? which word is hard? where would a stop be good? a slip marks each place | reads it once to the wall | then to the listener | for you: {tip} | afterward ask the listener: what do you remember best? | ask your child: what would you do in another way?",
+   "watch": [
+    {
+     "see": "stops at the marks and looks up",
+     "means": "reads for the listener",
+     "next": "ask: where did they lean forward?"
+    },
+    {
+     "see": "reads very fast",
+     "means": "may be excited or want to be done",
+     "next": "say: put the finger on the slip and breathe there"
+    },
+    {
+     "see": "uses no different voices",
+     "means": "that is a choice; a clear voice is enough",
+     "next": "nothing to mend"
+    },
+    {
+     "see": "would rather sign it, tell it or read by turns",
+     "means": "all of these share the story",
+     "next": "take every other page"
+    },
+    {
+     "see": "does not want to be recorded",
+     "means": "fine",
+     "next": "leave it out"
+    }
+   ],
+   "safety": "a pet that eats, sleeps or walks away is left alone; keep your face away from it | phone: only somebody whom you have called for your child"
+  },
+  {
+   "id": "two-listeners-one-page",
+   "can": "both",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "somebody of four who loves to join in",
+      "two": "somebody of ten who has heard it before",
+      "idea": "the first one says the line that comes again and again; the second one gets a new voice for the villain, or reads a part"
+     },
+     {
+      "one": "somebody who is very sleepy",
+      "two": "somebody who has just come in from a game",
+      "idea": "softer and slower for the first; for the second a stop just before the exciting place"
+     },
+     {
+      "one": "somebody who is still learning your language",
+      "two": "somebody who knows it well",
+      "idea": "point, show and repeat for the first; for the second keep the long sentences"
+     }
+    ]
+   },
+   "materials": "one page of a story",
+   "setup": "the listeners: {one}; {two} | you play both of them, one after the other",
+   "ask": "your child reads the same page to each of you | ask before: what will you do in another way? | for you: {idea} | afterward, as the listener, say one thing that helped you | ask your child: what stayed the same?",
+   "watch": [
+    {
+     "see": "changes pace, voice or the places to stop",
+     "means": "thinks of the listener",
+     "next": "ask: how did you notice what I needed?"
+    },
+    {
+     "see": "reads it the same way twice",
+     "means": "may be busy with the words",
+     "next": "choose an easier page"
+    },
+    {
+     "see": "makes one listener silly",
+     "means": "may be playing",
+     "next": "say: this listener is clever and just tired"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which word to stress, and pauses": "reading-fluency",
+  "choosing a mood for the voice": "reading-fluency-basics",
+  "recording as a duty": "some do not like to hear themselves"
+ },
+ "sources": [
+  "https://www.scholastic.com/parents/books-and-reading/raise-a-reader-blog/siblings-reading-together.html"
+ ],
+ "lines": {
+  "whose": "a story with a bear and a mouse. who says the part between the stars?",
+  "whose.n": "it stands outside the quotation marks, so the storyteller says it, also when it tells about the bear or the mouse",
+  "whose.b": "it stands inside the quotation marks, and the words around it show that the bear is speaking",
+  "whose.m": "it stands inside the quotation marks, and the words around it show that the mouse is speaking",
+  "listener.point": "you are reading to somebody. what helps this listener most?",
+  "listener.point.why": "talking about the picture is part of it",
+  "listener.slip": "you are reading to somebody. what helps this listener most?",
+  "listener.slip.why": "the listener needs the right word to follow; slips are normal",
+  "listener.tiny": "you are reading to somebody. what helps this listener most?",
+  "listener.tiny.why": "the listener has lost nothing",
+  "listener.wriggle": "you are reading to somebody. what helps this listener most?",
+  "listener.wriggle.why": "he laughs, so he is listening",
+  "listener.enough": "you are reading to somebody. what helps this listener most?",
+  "listener.enough.why": "a story can wait; she decides, too",
+  "listener.far": "you are reading to somebody. what helps this listener most?",
+  "listener.far.why": "near and clear helps more than loud",
+  "listener.see": "you are reading to somebody. what helps this listener most?",
+  "listener.see.why": "otherwise the listener misses the joke",
+  "listener.deaf": "you are reading to somebody. what helps this listener most?",
+  "listener.deaf.why": "your friend listens with the eyes",
+  "listener.name": "you are reading to somebody. what helps this listener most?",
+  "listener.name.why": "the story goes on; you can ask about the name later",
+  "listener.scary": "you are reading to somebody. what helps this listener most?",
+  "listener.scary.why": "some like it, some do not; he can tell you",
+  "listener.ask": "you are reading to somebody. what helps this listener most?",
+  "listener.ask.why": "without Otto they cannot follow",
+  "listener.stam": "you are reading to somebody. what helps this listener most?",
+  "listener.stam.why": "whoever stammers can read a story well; a good listener waits",
+  "listener.along": "you are reading to somebody. what helps this listener most?",
+  "listener.along.why": "saying it along is a way of listening",
+  "listener.dusk": "you are reading to somebody. what helps this listener most?",
+  "listener.dusk.why": "they want to see the pictures, too",
+  "listener.anvil": "you are reading to somebody. what helps this listener most?",
+  "listener.anvil.why": "one unknown word can close the door to the story; an anvil is the iron block of a blacksmith",
+  "listener.stuck": "you are reading to somebody. what helps this listener most?",
+  "listener.stuck.why": "with the missing page they can follow again",
+  "listener.soft": "you are reading to somebody. what helps this listener most?",
+  "listener.soft.why": "they lean forward because they want to hear it",
+  "listener.late": "you are reading to somebody. what helps this listener most?",
+  "listener.late.why": "one sentence is enough to follow the rest"
+ }
+}

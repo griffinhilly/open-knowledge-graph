@@ -1,0 +1,340 @@
+{
+ "title": "Odd one out",
+ "intro": "The child is learning to give a reason that is true of the one that was picked and of no other. Often each one can be the odd one out, with another reason.",
+ "errors": {
+  "does-not-check-the-one": {
+   "means": "The child may test only the others.",
+   "next": "Ask first, \"Is it true of this one?\""
+  },
+  "does-not-check-the-others": {
+   "means": "The child may test the reason only on the one that was picked.",
+   "next": "Go through the others. Ask, \"Does it fit one of them too?\""
+  },
+  "misses-the-rule": {
+   "means": "The child may not test each one.",
+   "next": "Try the rule on each one, from left to right."
+  },
+  "rejects-a-good-reason": {
+   "means": "The child may have another reason in mind and think there can be only one.",
+   "next": "Ask, \"Is it true of this one, and of no other?\""
+  },
+  "takes-a-false-reason": {
+   "means": "The child may not test the reason on that one.",
+   "next": "Ask, \"Is it true of this one?\""
+  },
+  "takes-a-reason-that-fits-two": {
+   "means": "The child may not go through all of them.",
+   "next": "Test the reason on each one."
+  },
+  "wrong-group": {
+   "means": "The child may be guessing, or may not know yet what the question means.",
+   "next": "Say in your own words what the question asks, then try one easy number."
+  }
+ },
+ "tasks": {
+  "one-breaks-the-rule": {
+   "title": "One breaks the rule",
+   "about": "In this game the child finds the one that breaks a named rule."
+  },
+  "is-that-a-good-reason": {
+   "title": "Is that a good reason?",
+   "about": "In this game the child judges whether a reason is good."
+  },
+  "true-only-for-this-one": {
+   "title": "True only for this one",
+   "about": "In this game the child picks the reason that is true of one only."
+  },
+  "everyone-gets-a-turn": {
+   "title": "Everyone gets a turn",
+   "materials": "Paper and a pencil.",
+   "setup": "Write: {s}.",
+   "say": "Say, \"Any of these can be the odd one out. Find a reason for each, something that is true only for that one.\" Take turns. The other one tests each reason on all four. Some that work: {a}.",
+   "watch": [
+    {
+     "see": "Tests a reason on the other three without being asked.",
+     "means": "The child may know what makes a reason good.",
+     "next": "Ask, \"Can you find a second reason for the same one?\""
+    },
+    {
+     "see": "Gives a reason that fits two of them.",
+     "means": "This is the usual slip.",
+     "next": "Say, \"Try it on the others.\""
+    },
+    {
+     "see": "Says it looks different.",
+     "means": "The child may feel something and not find the words yet.",
+     "next": "Ask, \"What do the other three have that this one has not?\""
+    },
+    {
+     "see": "Finds a reason that is not on this list.",
+     "means": "It is right, if it is true of that one only.",
+     "next": "Test it together."
+    }
+   ],
+   "values": {
+    "9: only one with one digit; 16: only even one; 25: only one in the 5 times table; 43: only one that is not a number times itself": "9 is the only one with one digit, 16 the only even one, 25 the only one in the 5 times table, and 43 the only one that is not a number times itself",
+    "2: only even one; 15: only one under 20 with two digits; or the only one in both the 3 and the 5 times table; 27: only one that is over 10 and not in the 5 times table; 35: only one in the 7 times table": "2 is the only even one. 15 is the only one under 20 with two digits, or the only one in both the 3 and the 5 times table. 27 is the only one that is over 10 and not in the 5 times table. 35 is the only one in the 7 times table",
+    "6: only one with one digit; 11: only prime number; 20: only one in the 5 times table; 33: only one over 30": "6 is the only one with one digit, 11 the only prime number, 20 the only one in the 5 times table, and 33 the only one over 30"
+   }
+  },
+  "four-things-from-the-room": {
+   "title": "Four things from home",
+   "materials": "Four things from the home, for example {t}.",
+   "setup": "Lay the four in a row.",
+   "say": "Say, \"We each choose, in secret, one that does not belong with the others, and write down why.\" Compare. Ask, \"Can we both be right? How do we test it? Can you find a reason for one that nobody chose?\" One way: {a}.",
+   "watch": [
+    {
+     "see": "Says why, and tests it on the other three.",
+     "means": "The reason is what counts, not the choice.",
+     "next": "Ask, \"Which reason tells most about the things?\""
+    },
+    {
+     "see": "Thinks that only one choice can be right.",
+     "means": "The child may know such puzzles from tests.",
+     "next": "Ask, \"Is my reason true of any other?\""
+    },
+    {
+     "see": "Goes by liking.",
+     "means": "This says something about the child, not about the thing.",
+     "next": "Ask, \"What could anybody check who comes in?\""
+    },
+    {
+     "see": "Chooses the same with another reason.",
+     "means": "That is fine. One thing can stand out in many ways.",
+     "next": "Collect all reasons for it."
+    }
+   ],
+   "values": {
+    "the sock is the only soft one; the pencil is the only one that writes": "the sock is the only soft one, and the pencil is the only one that writes",
+    "the ball is the only one that rolls in every direction; the book is the only one with pages": "the ball is the only one that rolls in every direction, and the book is the only one with pages",
+    "the scarf is the only one with no opening to put a part of the body in; the hat is the only one worn on the head alone": "the scarf is the only one with no opening to put a part of the body in, and the hat is the only one worn on the head alone"
+   }
+  },
+  "change-one-to-fit": {
+   "title": "Change one to fit",
+   "materials": "Paper and a pencil.",
+   "setup": "Write: {s}.",
+   "say": "Ask, \"All but one follow this rule: {r}. Which one does not?\" Say, \"Change it as little as you can, so that it fits. Then add a fifth that fits, and a sixth that does not, for me to find.\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Changes just one thing and tests again.",
+     "means": "The child may know the rule well enough to build with it.",
+     "next": "Ask, \"Is there another small change that works?\""
+    },
+    {
+     "see": "Swaps it for something quite new.",
+     "means": "It fits, but the task was a small change.",
+     "next": "Ask, \"What is wrong with the old one, exactly?\""
+    },
+    {
+     "see": "Changes one that did fit.",
+     "means": "The child may not have found the odd one.",
+     "next": "Test each one again, aloud."
+    },
+    {
+     "see": "Makes a tricky sixth one.",
+     "means": "The child is thinking about what fools people.",
+     "next": "Ask, \"What makes it tricky?\""
+    }
+   ],
+   "values": {
+    "in the 9 times table": "it is in the 9 times table",
+    "reads the same from both ends": "it reads the same from both ends",
+    "in the 8 times table": "it is in the 8 times table",
+    "56; the nearest that fits is 54": "56, and the nearest number that fits is 54",
+    "table; for example change it to a new word such as kayak, since no change of one letter helps": "table. No change of one letter helps, so change it to a new word, for example kayak",
+    "52; 48 and 56 are just as near": "52, and 48 and 56 are just as near"
+   }
+  }
+ },
+ "lines": {
+  "holds": "Is that a good reason for this one? Tap one. Then tap the check mark.",
+  "holds.ok": "It is true of that one and of no other.",
+  "holds.two": "Another one has it too.",
+  "holds.false": "It is not true of that one.",
+  "holds.w0": "It is not true of 79. It is true of 9.",
+  "holds.w1": "It is not true of 48. It is true of 91.",
+  "holds.w2": "It is true of 8, but of 2 too.",
+  "holds.w3": "It is true of 7, and of none of the others.",
+  "holds.w4": "It is true of 84, and of none of the others.",
+  "holds.w5": "It is not true of 59. It is true of 35.",
+  "holds.w6": "It is true of 58, but of 78 too.",
+  "holds.w7": "It is not true of 11. It is true of 4.",
+  "holds.w8": "It is true of 20, and of none of the others.",
+  "holds.w9": "It is not true of 56. It is true of 5.",
+  "holds.w10": "It is true of 63, but of 15 too.",
+  "holds.w11": "It is not true of 37. It is true of 46.",
+  "holds.w12": "It is not true of 59. It is true of 16.",
+  "holds.w13": "It is true of 54, and of none of the others.",
+  "holds.w14": "It is not true of 71. It is true of 80.",
+  "holds.w15": "It is true of 89, and of none of the others.",
+  "holds.w16": "It is true of 84, but of 57 too.",
+  "holds.w17": "It is not true of 32. It is true of 89.",
+  "holds.w18": "It is true of 60, but of 4 too.",
+  "holds.w19": "It is true of 81, but of 9 too.",
+  "holds.w20": "It is true of 90, and of none of the others.",
+  "holds.w21": "It is not true of 66. It is true of 65.",
+  "holds.w22": "It is true of 30, but of 3 too.",
+  "holds.w23": "It is not true of 4. It is true of 77.",
+  "holds.w24": "It is true of 13, but of 8 too.",
+  "holds.w25": "It is true of 81, and of none of the others.",
+  "holds.w26": "It is true of 79, and of none of the others.",
+  "holds.w27": "It is true of 11, but of 44 too.",
+  "holds.w28": "It is not true of 25. It is true of 9.",
+  "holds.w29": "It is true of 64, but of 98 too.",
+  "holds.w30": "It is true of 11, and of none of the others.",
+  "holds.w31": "It is true of 53, but of 73 too.",
+  "holds.w32": "It is true of 90, but of 40 too.",
+  "holds.w33": "It is true of 84, and of none of the others.",
+  "holds.w34": "It is true of 31, and of none of the others.",
+  "holds.w35": "It is true of 11, and of none of the others.",
+  "holds.w36": "It is true of 76, and of none of the others.",
+  "holds.w37": "It is true of 70, but of 21 too.",
+  "holds.w38": "It is not true of 2. It is true of 80.",
+  "holds.w39": "Owl, bat and bee have wings.",
+  "holds.w40": "Bats have skin on their wings, bees have thin clear wings, cats have fur.",
+  "holds.w41": "The cat is a mammal too.",
+  "holds.w42": "A bee has six legs. The cat has four.",
+  "holds.w43": "One eats with or from the others.",
+  "holds.w44": "The spoon has one too.",
+  "holds.w45": "Plate has five letters. Fork has four.",
+  "holds.w46": "All the others have corners.",
+  "holds.w47": "The triangle and the star have them too.",
+  "holds.w48": "A triangle has three sides. The square has four.",
+  "holds.w49": "Snow and hail are frozen water, rain is water.",
+  "holds.w50": "Snow and hail fall from clouds too.",
+  "holds.w51": "That is hail.",
+  "rule.r0": "Three of these are in the 3 times table. Which one is not? Tap one. Then tap the check mark.",
+  "rule.r0.why": "11 ÷ 3 leaves 2. The others leave nothing.",
+  "rule.r1": "Three of these are in the 4 times table. Which one is not? Tap one. Then tap the check mark.",
+  "rule.r1.why": "54 ÷ 4 leaves 2. The others leave nothing.",
+  "rule.r2": "Three of these are in the 6 times table. Which one is not? Tap one. Then tap the check mark.",
+  "rule.r2.why": "40 ÷ 6 leaves 4. The others leave nothing.",
+  "rule.r3": "Three of these are in the 7 times table. Which one is not? Tap one. Then tap the check mark.",
+  "rule.r3.why": "43 ÷ 7 leaves 1. The others leave nothing.",
+  "rule.r4": "Three of these are in the 8 times table. Which one is not? Tap one. Then tap the check mark.",
+  "rule.r4.why": "38 ÷ 8 leaves 6. The others leave nothing.",
+  "rule.r5": "Three of these are in the 9 times table. Which one is not? Tap one. Then tap the check mark.",
+  "rule.r5.why": "40 ÷ 9 leaves 4. The others leave nothing.",
+  "rule.r6": "Three of these are even. Which one is not? Tap one. Then tap the check mark.",
+  "rule.r6.why": "73 ends in 3. The others end in 4 and 6.",
+  "rule.r7": "Three of these are odd. Which one is not? Tap one. Then tap the check mark.",
+  "rule.r7.why": "78 ends in 8. The others end in 1 and 3 and 5.",
+  "rule.r8": "Three of these are in the 3 times table. Which one is not? Tap one. Then tap the check mark.",
+  "rule.r8.why": "20 ÷ 3 leaves 2. The others leave nothing.",
+  "rule.r9": "Three of these are in the 4 times table. Which one is not? Tap one. Then tap the check mark.",
+  "rule.r9.why": "22 ÷ 4 leaves 2. The others leave nothing.",
+  "rule.r10": "Three of these are in the 6 times table. Which one is not? Tap one. Then tap the check mark.",
+  "rule.r10.why": "26 ÷ 6 leaves 2. The others leave nothing.",
+  "rule.r11": "Three of these are in the 7 times table. Which one is not? Tap one. Then tap the check mark.",
+  "rule.r11.why": "36 ÷ 7 leaves 1. The others leave nothing.",
+  "rule.r12": "Three of these are in the 8 times table. Which one is not? Tap one. Then tap the check mark.",
+  "rule.r12.why": "69 ÷ 8 leaves 5. The others leave nothing.",
+  "rule.r13": "Three of these are in the 9 times table. Which one is not? Tap one. Then tap the check mark.",
+  "rule.r13.why": "48 ÷ 9 leaves 3. The others leave nothing.",
+  "rule.r14": "Three of these are even. Which one is not? Tap one. Then tap the check mark.",
+  "rule.r14.why": "93 ends in 3. The others end in 2 and 6 and 8.",
+  "rule.r15": "Three of these are odd. Which one is not? Tap one. Then tap the check mark.",
+  "rule.r15.why": "90 ends in 0. The others end in 5 and 7 and 9.",
+  "rule.r16": "Three of these are in the 3 times table. Which one is not? Tap one. Then tap the check mark.",
+  "rule.r16.why": "22 ÷ 3 leaves 1. The others leave nothing.",
+  "rule.r17": "Three of these are in the 4 times table. Which one is not? Tap one. Then tap the check mark.",
+  "rule.r17.why": "14 ÷ 4 leaves 2. The others leave nothing.",
+  "rule.r18": "Three of these are in the 6 times table. Which one is not? Tap one. Then tap the check mark.",
+  "rule.r18.why": "38 ÷ 6 leaves 2. The others leave nothing.",
+  "rule.r19": "Three of these are in the 7 times table. Which one is not? Tap one. Then tap the check mark.",
+  "rule.r19.why": "32 ÷ 7 leaves 4. The others leave nothing.",
+  "rule.r20": "Three of these are in the 8 times table. Which one is not? Tap one. Then tap the check mark.",
+  "rule.r20.why": "76 ÷ 8 leaves 4. The others leave nothing.",
+  "rule.r21": "Three of these are in the 9 times table. Which one is not? Tap one. Then tap the check mark.",
+  "rule.r21.why": "51 ÷ 9 leaves 6. The others leave nothing.",
+  "rule.r22": "Three of these are even. Which one is not? Tap one. Then tap the check mark.",
+  "rule.r22.why": "79 ends in 9. The others end in 0 and 2 and 6.",
+  "rule.r23": "Three of these are odd. Which one is not? Tap one. Then tap the check mark.",
+  "rule.r23.why": "68 ends in 8. The others end in 3 and 7 and 9.",
+  "rule.r24": "Three of these are in the 3 times table. Which one is not? Tap one. Then tap the check mark.",
+  "rule.r24.why": "35 ÷ 3 leaves 2. The others leave nothing.",
+  "rule.r25": "Three of these are in the 4 times table. Which one is not? Tap one. Then tap the check mark.",
+  "rule.r25.why": "42 ÷ 4 leaves 2. The others leave nothing.",
+  "rule.r26": "Three of these are in the 6 times table. Which one is not? Tap one. Then tap the check mark.",
+  "rule.r26.why": "32 ÷ 6 leaves 2. The others leave nothing.",
+  "rule.r27": "Three of these are in the 7 times table. Which one is not? Tap one. Then tap the check mark.",
+  "rule.r27.why": "82 ÷ 7 leaves 5. The others leave nothing.",
+  "rule.r28": "Three of these are in the 8 times table. Which one is not? Tap one. Then tap the check mark.",
+  "rule.r28.why": "66 ÷ 8 leaves 2. The others leave nothing.",
+  "rule.r29": "Three of these are in the 9 times table. Which one is not? Tap one. Then tap the check mark.",
+  "rule.r29.why": "98 ÷ 9 leaves 8. The others leave nothing.",
+  "rule.r30": "Three of these are even. Which one is not? Tap one. Then tap the check mark.",
+  "rule.r30.why": "81 ends in 1. The others end in 2 and 4 and 8.",
+  "rule.r31": "Three of these are odd. Which one is not? Tap one. Then tap the check mark.",
+  "rule.r31.why": "86 ends in 6. The others end in 1 and 5 and 9.",
+  "why.o0": "Somebody picks 7. Which reason is true only for 7? Tap one. Then tap the check mark.",
+  "why.o0.why": "That is true of 7 and of no other here. The reason \"the only one not in the 4 times table\" fits 70 too. The reason \"the only one in the 3 times table\" is not true of 7.",
+  "why.o1": "Somebody picks 27. Which reason is true only for 27? Tap one. Then tap the check mark.",
+  "why.o1.why": "That is true of 27 and of no other here. The reason \"the only one with two digits\" fits 55 too. The reason \"the only one over 50\" is not true of 27.",
+  "why.o2": "Somebody picks 16. Which reason is true only for 16? Tap one. Then tap the check mark.",
+  "why.o2.why": "That is true of 16 and of no other here. The reason \"the only one not in the 3 times table\" fits 32 too. The reason \"the only odd number\" is not true of 16.",
+  "why.o3": "Somebody picks 5. Which reason is true only for 5? Tap one. Then tap the check mark.",
+  "why.o3.why": "That is true of 5 and of no other here. The reason \"the only one not in the 4 times table\" fits 95 too. The reason \"the only one that is a number times itself\" is not true of 5.",
+  "why.o4": "Somebody picks 86. Which reason is true only for 86? Tap one. Then tap the check mark.",
+  "why.o4.why": "That is true of 86 and of no other here. The reason \"the only one not in the 4 times table\" fits 31 too. The reason \"the only one that is a number times itself\" is not true of 86.",
+  "why.o5": "Somebody picks 88. Which reason is true only for 88? Tap one. Then tap the check mark.",
+  "why.o5.why": "That is true of 88 and of no other here. The reason \"the only one over 50\" fits 63 too. The reason \"the only one not in the 4 times table\" is not true of 88.",
+  "why.o6": "Somebody picks 93. Which reason is true only for 93? Tap one. Then tap the check mark.",
+  "why.o6.why": "That is true of 93 and of no other here. The reason \"the only one over 50\" fits 71 too. The reason \"the only even number\" is not true of 93.",
+  "why.o7": "Somebody picks 44. Which reason is true only for 44? Tap one. Then tap the check mark.",
+  "why.o7.why": "That is true of 44 and of no other here. The reason \"the only one with two digits\" fits 52 too. The reason \"the only prime number\" is not true of 44.",
+  "why.o8": "Somebody picks 15. Which reason is true only for 15? Tap one. Then tap the check mark.",
+  "why.o8.why": "That is true of 15 and of no other here. The reason \"the only one in the 3 times table\" fits 24 too. The reason \"the only one that is a number times itself\" is not true of 15.",
+  "why.o9": "Somebody picks 68. Which reason is true only for 68? Tap one. Then tap the check mark.",
+  "why.o9.why": "That is true of 68 and of no other here. The reason \"the only one with two digits\" fits 45 too. The reason \"the only one that is a number times itself\" is not true of 68.",
+  "why.o10": "Somebody picks 81. Which reason is true only for 81? Tap one. Then tap the check mark.",
+  "why.o10.why": "That is true of 81 and of no other here. The reason \"the only one in the 3 times table\" fits 15 too. The reason \"the only one under 20\" is not true of 81.",
+  "why.o11": "Somebody picks 84. Which reason is true only for 84? Tap one. Then tap the check mark.",
+  "why.o11.why": "That is true of 84 and of no other here. The reason \"the only one in the 7 times table\" fits 7 too. The reason \"the only one with two equal digits\" is not true of 84.",
+  "why.o12": "Somebody picks 96. Which reason is true only for 96? Tap one. Then tap the check mark.",
+  "why.o12.why": "That is true of 96 and of no other here. The reason \"the only one in the 3 times table\" fits 78 too. The reason \"the only prime number\" is not true of 96.",
+  "why.o13": "Somebody picks 81. Which reason is true only for 81? Tap one. Then tap the check mark.",
+  "why.o13.why": "That is true of 81 and of no other here. The reason \"the only one in the 3 times table\" fits 99 too. The reason \"the only one with one digit\" is not true of 81.",
+  "why.o14": "Somebody picks 17. Which reason is true only for 17? Tap one. Then tap the check mark.",
+  "why.o14.why": "That is true of 17 and of no other here. The reason \"the only one not in the 4 times table\" fits 87 too. The reason \"the only one in the 3 times table\" is not true of 17.",
+  "why.o15": "Somebody picks 76. Which reason is true only for 76? Tap one. Then tap the check mark.",
+  "why.o15.why": "That is true of 76 and of no other here. The reason \"the only one with two digits\" fits 15 too. The reason \"the only prime number\" is not true of 76.",
+  "why.o16": "Somebody picks 42. Which reason is true only for 42? Tap one. Then tap the check mark.",
+  "why.o16.why": "That is true of 42 and of no other here. The reason \"the only one with two digits\" fits 85 too. The reason \"the only one with one digit\" is not true of 42.",
+  "why.o17": "Somebody picks 29. Which reason is true only for 29? Tap one. Then tap the check mark.",
+  "why.o17.why": "That is true of 29 and of no other here. The reason \"the only one not in the 4 times table\" fits 33 too. The reason \"the only one in the 7 times table\" is not true of 29.",
+  "why.o18": "Somebody picks 9. Which reason is true only for 9? Tap one. Then tap the check mark.",
+  "why.o18.why": "That is true of 9 and of no other here. The reason \"the only one not in the 4 times table\" fits 26 too. The reason \"the only prime number\" is not true of 9.",
+  "why.o19": "Somebody picks 37. Which reason is true only for 37? Tap one. Then tap the check mark.",
+  "why.o19.why": "That is true of 37 and of no other here. The reason \"the only one not in the 3 times table\" fits 38 too. The reason \"the only one with two equal digits\" is not true of 37.",
+  "why.o20": "Somebody picks 81. Which reason is true only for 81? Tap one. Then tap the check mark.",
+  "why.o20.why": "That is true of 81 and of no other here. The reason \"the only odd number\" fits 5 too. The reason \"the only one with one digit\" is not true of 81.",
+  "why.o21": "Somebody picks 7. Which reason is true only for 7? Tap one. Then tap the check mark.",
+  "why.o21.why": "That is true of 7 and of no other here. The reason \"the only odd number\" fits 27 too. The reason \"the only even number\" is not true of 7.",
+  "why.o22": "Somebody picks 31. Which reason is true only for 31? Tap one. Then tap the check mark.",
+  "why.o22.why": "That is true of 31 and of no other here. The reason \"the only one not in the 4 times table\" fits 22 too. The reason \"the only one under 20\" is not true of 31.",
+  "why.o23": "Somebody picks 45. Which reason is true only for 45? Tap one. Then tap the check mark.",
+  "why.o23.why": "That is true of 45 and of no other here. The reason \"the only one not in the 4 times table\" fits 85 too. The reason \"the only prime number\" is not true of 45.",
+  "why.o24": "Somebody picks 22. Which reason is true only for 22? Tap one. Then tap the check mark.",
+  "why.o24.why": "That is true of 22 and of no other here. The reason \"the only one not in the 3 times table\" fits 41 too. The reason \"the only one over 50\" is not true of 22.",
+  "why.o25": "Somebody picks 42. Which reason is true only for 42? Tap one. Then tap the check mark.",
+  "why.o25.why": "That is true of 42 and of no other here. The reason \"the only even number\" fits 68 too. The reason \"the only one over 50\" is not true of 42.",
+  "why.o26": "Somebody picks 47. Which reason is true only for 47? Tap one. Then tap the check mark.",
+  "why.o26.why": "That is true of 47 and of no other here. The reason \"the only one not in the 4 times table\" fits 35 too. The reason \"the only even number\" is not true of 47.",
+  "why.o27": "Somebody picks 76. Which reason is true only for 76? Tap one. Then tap the check mark.",
+  "why.o27.why": "That is true of 76 and of no other here. The reason \"the only one over 50\" fits 55 too. The reason \"the only one in the 5 times table\" is not true of 76.",
+  "why.o28": "Somebody picks 44. Which reason is true only for 44? Tap one. Then tap the check mark.",
+  "why.o28.why": "That is true of 44 and of no other here. The reason \"the only one not in the 3 times table\" fits 2 too. The reason \"the only one in the 5 times table\" is not true of 44.",
+  "why.o29": "Somebody picks 25. Which reason is true only for 25? Tap one. Then tap the check mark.",
+  "why.o29.why": "That is true of 25 and of no other here. The reason \"the only one not in the 3 times table\" fits 29 too. The reason \"the only one with two equal digits\" is not true of 25.",
+  "why.o30": "Somebody picks 36. Which reason is true only for 36? Tap one. Then tap the check mark.",
+  "why.o30.why": "That is true of 36 and of no other here. The reason \"the only one with two digits\" fits 40 too. The reason \"the only one over 50\" is not true of 36.",
+  "why.o31": "Somebody picks 2. Which reason is true only for 2? Tap one. Then tap the check mark.",
+  "why.o31.why": "That is true of 2 and of no other here. The reason \"the only one not in the 4 times table\" fits 61 too. The reason \"the only one in the 7 times table\" is not true of 2.",
+  "why.o32": "Somebody picks 14. Which reason is true only for 14? Tap one. Then tap the check mark.",
+  "why.o32.why": "That is true of 14 and of no other here. The reason \"the only one not in the 3 times table\" fits 34 too. The reason \"the only one that is a number times itself\" is not true of 14.",
+  "why.o33": "Somebody picks 54. Which reason is true only for 54? Tap one. Then tap the check mark.",
+  "why.o33.why": "That is true of 54 and of no other here. The reason \"the only one not in the 4 times table\" fits 65 too. The reason \"the only one with one digit\" is not true of 54."
+ }
+}

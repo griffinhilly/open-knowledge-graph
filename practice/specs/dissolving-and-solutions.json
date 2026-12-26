@@ -1,0 +1,869 @@
+{
+ "topic": "dissolving-and-solutions",
+ "understand": {
+  "what": "dissolving: a substance breaks up into bits too small to see, and they spread evenly through the liquid",
+  "still": "it is still there: the weight counts both, and it is left behind when the water dries up",
+  "names": "solute: what dissolves; solvent: what it dissolves in; solution: the two together",
+  "clear": "a solution is clear, though it may have a color; cloudy water with bits that settle is no solution",
+  "melt": "melting needs only warmth; dissolving needs a second substance, the liquid",
+  "speed": "warm water, stirring and small grains make it faster; sugar dissolves without stirring too, only slowly",
+  "not_all": "sand, oil, wax and flour do not dissolve in water"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "tells what dissolves in water from what only gets wet or cloudy"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "says what has become of a dissolved substance"
+  },
+  "race": {
+   "claim": "explain",
+   "does": "runs a fair race and says what made the difference"
+  },
+  "spread": {
+   "claim": "explain",
+   "does": "watches a substance spread without stirring and draws where the bits are"
+  },
+  "words": {
+   "claim": "explain",
+   "does": "tells melting from dissolving with a reason"
+  }
+ },
+ "errors": {
+  "other-guess": {
+   "looks": "picks an answer that does not fit the story",
+   "suggests": "may be a guess, or a word that is new",
+   "next": "ask: which words in the story helped you?"
+  },
+  "gone-when-dissolved": {
+   "looks": "says it is gone, or weighs nothing",
+   "suggests": "it cannot be seen any more",
+   "next": "let a spoonful of the water dry on a dark plate"
+  },
+  "melts-not-dissolves": {
+   "looks": "calls dissolving melting",
+   "suggests": "one in four pupils in one study used the two words for the same",
+   "next": "ask: did it get warm, or did it get wet?"
+  },
+  "cloudy-is-dissolved": {
+   "looks": "takes cloudy water for a solution",
+   "suggests": "the powder has spread all over",
+   "next": "let the cup stand for an hour: what lies at the bottom?"
+  },
+  "everything-dissolves": {
+   "looks": "thinks stirring long enough dissolves anything",
+   "suggests": "stirring helps with sugar",
+   "next": "ask: does the sand on a beach dissolve in the waves?"
+  },
+  "must-be-a-powder": {
+   "looks": "says it does not dissolve because it is big, liquid or colored",
+   "suggests": "most things we dissolve are white grains",
+   "next": "ask: and if we crushed it, or waited a day?"
+  },
+  "stirring-does-it": {
+   "looks": "thinks nothing dissolves without stirring",
+   "suggests": "we always stir",
+   "next": "lay a sugar cube in still water and look again in half an hour"
+  },
+  "swaps-the-names": {
+   "looks": "mixes up solute and solvent",
+   "suggests": "the words differ by a few letters",
+   "next": "ask: which one is there more of, and which one seems to go away?"
+  }
+ },
+ "lines": {
+  "dis": "you stir a little of it into a big cup of lukewarm water and wait an hour; has it dissolved?",
+  "dis.y": "it broke up into bits too small to see, and the water stays clear",
+  "dis.n": "it is still there in bits or drops that you can see, floating or at the bottom",
+  "dis.r1": "it dissolves, and its color spreads as well; clear does not mean without color",
+  "dis.r2": "honey is mostly sugars, and they spread through the water",
+  "dis.r3": "syrup is sugar in water; it only gets thinner",
+  "dis.r4": "cotton candy is thin threads of sugar",
+  "dis.r5": "the color spreads evenly; the water is colored and still clear",
+  "dis.r6": "candy is mostly sugar",
+  "dis.r7": "it is one big sugar crystal",
+  "dis.r8": "candy is mostly sugar; big pieces only take longer",
+  "dis.r9": "the water gets cloudy, and the flour settles; the bits only float about",
+  "dis.r10": "it breaks into drops and gathers on top again",
+  "dis.r11": "the water turns milky, and the chalk settles",
+  "dis.r12": "the water turns brown, and the mud settles",
+  "dis.r13": "the grains float and sink; you can see them in the water",
+  "dis.r14": "in cool or lukewarm water it only floats about and settles",
+  "dis.r15": "butter is mostly fat, and fat does not dissolve in water",
+  "sol.n0": "how many grams are in the cup now?",
+  "sol.n0.why": "200 + 15 = 215: what dissolves still counts in the weight",
+  "sol.n1": "how many grams are in the cup now?",
+  "sol.n1.why": "150 + 30 = 180: what dissolves still counts in the weight",
+  "sol.n2": "how many grams are in the cup now?",
+  "sol.n2.why": "500 + 40 = 540: what dissolves still counts in the weight",
+  "sol.n3": "how many grams are in the cup now?",
+  "sol.n3.why": "100 + 5 = 105: what dissolves still counts in the weight",
+  "sol.n4": "how many grams are in the cup now?",
+  "sol.n4.why": "250 + 20 = 270: what dissolves still counts in the weight",
+  "sol.n5": "how many grams are in the cup now?",
+  "sol.n5.why": "300 + 45 = 345: what dissolves still counts in the weight",
+  "sol.n6": "how many grams are in the cup now?",
+  "sol.n6.why": "1000 + 90 = 1090: what dissolves still counts in the weight",
+  "sol.n7": "how many grams are in the cup now?",
+  "sol.n7.why": "400 + 25 = 425: what dissolves still counts in the weight",
+  "sol.ice": "why only one?",
+  "sol.ice.why": "melting takes only warmth; dissolving takes a second substance",
+  "sol.still": "what happened?",
+  "sol.still.why": "stirring makes it faster; it is not what makes sugar dissolve",
+  "sol.warm": "where is the sugar gone from sight first?",
+  "sol.warm.why": "warmer water moves faster and takes the sugar apart faster",
+  "sol.names": "which one is the solute?",
+  "sol.names.why": "the solute is what dissolves; water is the solvent; both together are the solution",
+  "sol.back": "what is left?",
+  "sol.back.why": "only the water goes into the air; the salt stays behind",
+  "sol.red": "is it a solution?",
+  "sol.red.why": "clear means you can see through it; the color is spread evenly",
+  "sol.mud": "was it dissolved?",
+  "sol.mud.why": "what is dissolved does not settle",
+  "sol.sip": "how do you find out which is which?",
+  "sol.sip.why": "the water goes into the air; the salt stays behind as a white spot",
+  "sol.sand": "what will he find?",
+  "sol.sand.why": "sand does not dissolve in water, however long you stir",
+  "sol.crush": "which dissolves faster?",
+  "sol.crush.why": "loose grains touch much more water at once",
+  "sol.oil": "why does soap help?",
+  "sol.oil.why": "oil does not dissolve in water; soap can hold tiny oil drops in it",
+  "sol.even": "which cup has more sugar?",
+  "sol.even.why": "in a solution the bits are spread evenly",
+  "sol.crust": "What is the crust?",
+  "sol.crust.why": "The water went into the air, and the sugar stayed.",
+  "sol.chalk": "What is true?",
+  "sol.chalk.why": "What is dissolved stays spread out and does not settle.",
+  "sol.sea": "Is there salt in it?",
+  "sol.sea.why": "Dissolved salt cannot be seen. It is left when the water dries.",
+  "sol.names2": "What is the water called here?",
+  "sol.names2.why": "Salt is the solute. Salt and water together are the solution.",
+  "sol.sooner": "What helps?",
+  "sol.sooner.why": "Small grains, stirring and warmth all make it faster.",
+  "sol.nospoon": "What do you say?",
+  "sol.nospoon.why": "Water takes the salt apart by itself. Stirring only helps.",
+  "sol.lump": "What happens?",
+  "sol.lump.why": "Big pieces dissolve too. They only take longer.",
+  "sol.butter": "Why is that not dissolving?",
+  "sol.butter.why": "Melting takes only warmth. Dissolving takes a liquid as well."
+ },
+ "tasks": [
+  {
+   "id": "does-it-dissolve",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "dis",
+    "groups": {
+     "y": "yes, it has dissolved",
+     "n": "no, it has not"
+    },
+    "items": [
+     {
+      "t": "White sugar",
+      "g": "y",
+      "e": {
+       "n": "must-be-a-powder"
+      }
+     },
+     {
+      "t": "Table salt",
+      "g": "y",
+      "e": {
+       "n": "must-be-a-powder"
+      }
+     },
+     {
+      "t": "Brown sugar",
+      "g": "y",
+      "e": {
+       "n": "must-be-a-powder"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A sugar cube",
+      "g": "y",
+      "e": {
+       "n": "must-be-a-powder"
+      }
+     },
+     {
+      "t": "Coarse sea salt",
+      "g": "y",
+      "e": {
+       "n": "must-be-a-powder"
+      }
+     },
+     {
+      "t": "Baking soda",
+      "g": "y",
+      "e": {
+       "n": "must-be-a-powder"
+      }
+     },
+     {
+      "t": "A spoonful of honey",
+      "g": "y",
+      "e": {
+       "n": "must-be-a-powder"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Maple syrup",
+      "g": "y",
+      "e": {
+       "n": "must-be-a-powder"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A pinch of cotton candy",
+      "g": "y",
+      "e": {
+       "n": "must-be-a-powder"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A drop of food coloring",
+      "g": "y",
+      "e": {
+       "n": "must-be-a-powder"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Rock salt for icy roads, one small lump",
+      "g": "y",
+      "e": {
+       "n": "must-be-a-powder"
+      }
+     },
+     {
+      "t": "Crushed candy cane",
+      "g": "y",
+      "e": {
+       "n": "must-be-a-powder"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Lemonade powder made of sugar, acid and color",
+      "g": "y",
+      "e": {
+       "n": "must-be-a-powder"
+      }
+     },
+     {
+      "t": "Epsom salt for a bath",
+      "g": "y",
+      "e": {
+       "n": "must-be-a-powder"
+      }
+     },
+     {
+      "t": "A crumb of rock candy",
+      "g": "y",
+      "e": {
+       "n": "must-be-a-powder"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A piece of clear hard candy",
+      "g": "y",
+      "e": {
+       "n": "must-be-a-powder"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Clean sand",
+      "g": "n",
+      "e": {
+       "y": "everything-dissolves"
+      }
+     },
+     {
+      "t": "Wheat flour",
+      "g": "n",
+      "e": {
+       "y": "cloudy-is-dissolved"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Cooking oil",
+      "g": "n",
+      "e": {
+       "y": "everything-dissolves"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Ground pepper",
+      "g": "n",
+      "e": {
+       "y": "everything-dissolves"
+      }
+     },
+     {
+      "t": "Crushed chalk",
+      "g": "n",
+      "e": {
+       "y": "cloudy-is-dissolved"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Garden mud",
+      "g": "n",
+      "e": {
+       "y": "cloudy-is-dissolved"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Dry rice",
+      "g": "n",
+      "e": {
+       "y": "everything-dissolves"
+      }
+     },
+     {
+      "t": "Crumbs of candle wax",
+      "g": "n",
+      "e": {
+       "y": "everything-dissolves"
+      }
+     },
+     {
+      "t": "Sawdust",
+      "g": "n",
+      "e": {
+       "y": "everything-dissolves"
+      }
+     },
+     {
+      "t": "Cinnamon",
+      "g": "n",
+      "e": {
+       "y": "cloudy-is-dissolved"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Tiny plastic beads",
+      "g": "n",
+      "e": {
+       "y": "everything-dissolves"
+      }
+     },
+     {
+      "t": "A steel paper clip",
+      "g": "n",
+      "e": {
+       "y": "everything-dissolves"
+      }
+     },
+     {
+      "t": "Corn starch",
+      "g": "n",
+      "e": {
+       "y": "cloudy-is-dissolved"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Small pebbles",
+      "g": "n",
+      "e": {
+       "y": "everything-dissolves"
+      }
+     },
+     {
+      "t": "Butter, a small lump",
+      "g": "n",
+      "e": {
+       "y": "everything-dissolves"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Crushed dry leaves",
+      "g": "n",
+      "e": {
+       "y": "everything-dissolves"
+      }
+     },
+     {
+      "t": "Glitter",
+      "g": "n",
+      "e": {
+       "y": "everything-dissolves"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "where-did-it-go",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "sol",
+    "items": [
+     {
+      "id": "n0",
+      "show": "200 grams of water. You stir in 15 grams of sugar until the water is clear.",
+      "a": "215 grams",
+      "no": {
+       "200 grams": "gone-when-dissolved",
+       "185 grams": "other-guess"
+      }
+     },
+     {
+      "id": "n1",
+      "show": "150 grams of water. You stir in 30 grams of salt until the water is clear.",
+      "a": "180 grams",
+      "no": {
+       "150 grams": "gone-when-dissolved",
+       "120 grams": "other-guess"
+      }
+     },
+     {
+      "id": "n2",
+      "show": "500 grams of water. You stir in 40 grams of sugar until the water is clear.",
+      "a": "540 grams",
+      "no": {
+       "500 grams": "gone-when-dissolved",
+       "460 grams": "other-guess"
+      }
+     },
+     {
+      "id": "n3",
+      "show": "100 grams of water. You stir in 5 grams of salt until the water is clear.",
+      "a": "105 grams",
+      "no": {
+       "100 grams": "gone-when-dissolved",
+       "95 grams": "other-guess"
+      }
+     },
+     {
+      "id": "n4",
+      "show": "250 grams of water. You stir in 20 grams of sugar until the water is clear.",
+      "a": "270 grams",
+      "no": {
+       "250 grams": "gone-when-dissolved",
+       "230 grams": "other-guess"
+      }
+     },
+     {
+      "id": "n5",
+      "show": "300 grams of water. You stir in 45 grams of salt until the water is clear.",
+      "a": "345 grams",
+      "no": {
+       "300 grams": "gone-when-dissolved",
+       "255 grams": "other-guess"
+      }
+     },
+     {
+      "id": "n6",
+      "show": "1000 grams of water. You stir in 90 grams of sugar until the water is clear.",
+      "a": "1090 grams",
+      "no": {
+       "1000 grams": "gone-when-dissolved",
+       "910 grams": "other-guess"
+      }
+     },
+     {
+      "id": "n7",
+      "show": "400 grams of water. You stir in 25 grams of salt until the water is clear.",
+      "a": "425 grams",
+      "no": {
+       "400 grams": "gone-when-dissolved",
+       "375 grams": "other-guess"
+      }
+     },
+     {
+      "id": "ice",
+      "show": "An ice cube lies on a dry plate. A sugar cube lies on another dry plate. After two hours one is a puddle.",
+      "a": "Ice melts; sugar needs water to dissolve.",
+      "no": {
+       "Sugar melts too, but it takes a whole day more.": "melts-not-dissolves",
+       "Ice dissolves faster than a cube of sugar does.": "melts-not-dissolves",
+       "The ice was much older.": "other-guess"
+      }
+     },
+     {
+      "id": "still",
+      "show": "A sugar cube lies in a cup of water. Nobody stirs. The next day the cube cannot be seen.",
+      "a": "It dissolved, only slowly.",
+      "no": {
+       "It sank into the wall of the cup.": "stirring-does-it",
+       "It cannot be, as nobody stirred.": "stirring-does-it",
+       "It melted away.": "other-guess"
+      }
+     },
+     {
+      "id": "warm",
+      "show": "Two equal spoons of sugar go into two equal cups of water. One is cool, one is lukewarm.",
+      "a": "In the lukewarm one",
+      "no": {
+       "In the cool one, since cold is stronger": "other-guess",
+       "In both at exactly the same moment": "other-guess",
+       "In neither one": "other-guess"
+      }
+     },
+     {
+      "id": "names",
+      "show": "You stir a spoon of salt into a big cup of water.",
+      "a": "The salt",
+      "no": {
+       "The water": "swaps-the-names",
+       "The salt water": "swaps-the-names",
+       "Both": "other-guess"
+      }
+     },
+     {
+      "id": "back",
+      "show": "Salt water stands in a flat dish by the window for a week.",
+      "a": "White salt crystals",
+      "no": {
+       "Nothing, the salt went off with the water": "gone-when-dissolved",
+       "A thin layer of salty ice": "other-guess",
+       "Plain water": "other-guess"
+      }
+     },
+     {
+      "id": "red",
+      "show": "Ben drops red food coloring into water and stirs. The water is red, and he can read a page through it.",
+      "a": "Yes, clear can have a color.",
+      "no": {
+       "No, a solution has no color.": "cloudy-is-dissolved",
+       "No, since the color can be seen.": "cloudy-is-dissolved"
+      }
+     },
+     {
+      "id": "mud",
+      "show": "Lea stirs mud into water. It is brown all over. An hour later there is mud on the bottom.",
+      "a": "No, it only floated about.",
+      "no": {
+       "Yes, as the water was brown.": "cloudy-is-dissolved",
+       "Yes, but then it froze solid.": "other-guess",
+       "Yes, all of it.": "other-guess"
+      }
+     },
+     {
+      "id": "sip",
+      "show": "Two cups stand on a bench. One holds water, one holds salt water. Nobody tastes in science.",
+      "a": "Let a drop of each dry on a dark plate.",
+      "no": {
+       "You cannot, as the salt is gone.": "gone-when-dissolved",
+       "Stir both and see which one stays clear.": "cloudy-is-dissolved",
+       "Look which one is bluer.": "other-guess"
+      }
+     },
+     {
+      "id": "sand",
+      "show": "Tom stirs sand in water for an hour.",
+      "a": "The sand is still there.",
+      "no": {
+       "All of it has dissolved.": "everything-dissolves",
+       "It has melted into water.": "melts-not-dissolves"
+      }
+     },
+     {
+      "id": "crush",
+      "show": "A sugar cube and a spoon of loose sugar weigh the same. Both go into water at the same time.",
+      "a": "The loose sugar",
+      "no": {
+       "The cube, as it is in one piece": "other-guess",
+       "Neither, as they weigh the same": "other-guess",
+       "The heavier one": "other-guess"
+      }
+     },
+     {
+      "id": "oil",
+      "show": "Oil has made a spot on a shirt. Water alone does not take it out.",
+      "a": "It holds on to oil and to water.",
+      "no": {
+       "It turns the oil into plain water.": "gone-when-dissolved",
+       "It makes the water a lot colder.": "other-guess"
+      }
+     },
+     {
+      "id": "even",
+      "show": "Sugar has dissolved in a jug of water. You pour two cups, one from the top and one from the bottom.",
+      "a": "Both have the same",
+      "no": {
+       "The one from the bottom": "gone-when-dissolved",
+       "The one from the top": "other-guess",
+       "Nobody can tell": "other-guess"
+      }
+     },
+     {
+      "id": "crust",
+      "show": "A dish of sugar water dries up by the window. A white crust is left.",
+      "a": "The sugar that was dissolved in the water",
+      "no": {
+       "Water that has dried hard": "gone-when-dissolved",
+       "New sugar made by the sun": "gone-when-dissolved"
+      }
+     },
+     {
+      "id": "chalk",
+      "show": "Chalk dust makes water milky. An hour later a white layer lies at the bottom.",
+      "a": "The chalk did not dissolve, it only floated about.",
+      "no": {
+       "The chalk dissolved while it was milky.": "cloudy-is-dissolved",
+       "The chalk melted and then froze.": "melts-not-dissolves"
+      }
+     },
+     {
+      "id": "sea",
+      "show": "Clean sea water in a cup looks as clear as tap water.",
+      "a": "Yes, in bits that are far too small to see",
+      "no": {
+       "No, or else I would see it": "gone-when-dissolved",
+       "No, salt makes water cloudy": "cloudy-is-dissolved"
+      }
+     },
+     {
+      "id": "names2",
+      "show": "Salt has dissolved in a cup of water.",
+      "a": "The solvent, as the salt dissolves in it",
+      "no": {
+       "The solute, as it is wet": "swaps-the-names",
+       "The solution, by itself": "swaps-the-names"
+      }
+     },
+     {
+      "id": "sooner",
+      "show": "You want a sugar cube to dissolve sooner.",
+      "a": "Crush it, stir, and use lukewarm water",
+      "no": {
+       "Leave it on a warm, dry plate": "melts-not-dissolves",
+       "Use water with ice in it": "other-guess"
+      }
+     },
+     {
+      "id": "nospoon",
+      "show": "Kai says: without a spoon salt cannot dissolve.",
+      "a": "It can, only it takes a good deal longer.",
+      "no": {
+       "Right, the stirring does it.": "stirring-does-it",
+       "Right, first it has to melt.": "melts-not-dissolves"
+      }
+     },
+     {
+      "id": "lump",
+      "show": "A clear lump of salt as big as a thumb lies in a big tub of water for many days.",
+      "a": "It gets smaller and at last cannot be seen.",
+      "no": {
+       "It stays, as it is no powder.": "must-be-a-powder",
+       "It stays, as nobody stirs.": "stirring-does-it"
+      }
+     },
+     {
+      "id": "butter",
+      "show": "Butter gets runny on a warm, dry plate.",
+      "a": "There is no liquid that the butter goes into.",
+      "no": {
+       "Butter is too yellow for that.": "other-guess",
+       "It is, as it becomes liquid.": "melts-not-dissolves"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "which-one-first",
+   "can": "race",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sugar": "two sugar cubes, one of them crushed by you in a folded paper",
+      "a": "the whole cube, no stirring",
+      "b": "the crushed cube, no stirring",
+      "same": "water, sugar, no stirring",
+      "r": "the crushed one is gone first"
+     },
+     {
+      "sugar": "two equal spoons of sugar",
+      "a": "stir gently all the time",
+      "b": "do not touch it",
+      "same": "water, sugar, grains",
+      "r": "the stirred one is gone first; the other one takes far longer"
+     },
+     {
+      "sugar": "two sugar cubes",
+      "a": "cool water from the tap",
+      "b": "lukewarm water, tested by you",
+      "same": "amount of water, cube, no stirring",
+      "r": "the one in lukewarm water is gone first"
+     }
+    ]
+   },
+   "materials": "two clear plastic cups with equally much water | {sugar} | a spoon | a clock",
+   "setup": "cup A: {a} | cup B: {b}",
+   "ask": "ask before: in which cup will the sugar be gone from sight first? why? | start both at the same moment; look from the side | what is the same in both? {same} | usual result: {r} | ask: is the sugar gone? how could we show that it is there? | nobody tastes; let a spoonful dry on a dark plate for a few days",
+   "watch": [
+    {
+     "see": "names the one thing that was different",
+     "means": "has the idea of a fair test",
+     "next": "ask: what could we change next?"
+    },
+    {
+     "see": "says the sugar melted",
+     "means": "many people say so",
+     "next": "lay a sugar cube on a dry plate: does it melt there?"
+    },
+    {
+     "see": "both take equally long",
+     "means": "the difference between the cups was too small",
+     "next": "make it bigger: more stirring, smaller grains"
+    },
+    {
+     "see": "says it is gone",
+     "means": "it looks so",
+     "next": "ask: would the cup weigh more now, or as much as before?"
+    }
+   ],
+   "safety": "stay beside your child at the water; empty every tub, bowl and cup at once after | never leave the water standing alone: a small child can drown even in a little water | wipe the wet floor | lukewarm water at most, never hot | plastic cups, not glass | nobody tastes or drinks a test: pour the sugar water away"
+  },
+  {
+   "id": "watch-it-spread",
+   "can": "spread",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "more": [
+      "what would be the same with a big cube of salt, and what would be different?",
+      "how will the plate look tomorrow, when the water has dried up?",
+      "where will the last bit of sugar be when all of it is dissolved?"
+     ]
+    }
+   },
+   "materials": "a flat white plate | a little cool water, just enough to cover its middle | two sugar cubes | food coloring | paper and pencil",
+   "setup": "you put one drop of food coloring on each cube and let it soak in for a minute | your child lays them on the plate, far apart | nobody stirs, and nobody bumps the table",
+   "ask": "ask before: what will we see in five minutes? | look and draw at the start, after 2 and after 5 minutes | usual result: the cube falls apart, and the color creeps outward with the sugar | ask: who moves it, if nobody stirs? | answer: the tiny bits of water never keep still, and they carry the sugar with them | ask: {more}",
+   "watch": [
+    {
+     "see": "says the water takes the cube apart",
+     "means": "has the idea of a solvent",
+     "next": "ask: what would oil do to the cube?"
+    },
+    {
+     "see": "says it is melting",
+     "means": "the cube does get soft and flat",
+     "next": "ask: is it warm? put a dry cube beside it to compare"
+    },
+    {
+     "see": "draws bigger bits far away",
+     "means": "draws what can be seen",
+     "next": "ask: how big can a bit be that nobody sees?"
+    },
+    {
+     "see": "the colors meet in a sharp line",
+     "means": "that happens and is pretty",
+     "next": "ask: will the line still be there in an hour?"
+    }
+   ],
+   "safety": "stay beside your child at the water; empty every tub, bowl and cup at once after | never leave the water standing alone: a small child can drown even in a little water | wipe the wet floor | nobody tastes or drinks a test | food coloring stains: old clothes, newspaper under it | sugar cubes: choking risk for a child under 3 or one who mouths things; count them before and after"
+  },
+  {
+   "id": "dissolved-or-melted",
+   "can": "words",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "My sugar cube melted in the cool lemonade.",
+      "ans": "no, it dissolved: it went into the lemonade; the drink was cool"
+     },
+     {
+      "claim": "The ice cube dissolved on the warm plate.",
+      "ans": "no, it melted: only warmth was needed, and it became water"
+     },
+     {
+      "claim": "The butter dissolved on my warm toast.",
+      "ans": "no, it melted; the bread soaked it up"
+     },
+     {
+      "claim": "The candy melted in my mouth.",
+      "ans": "mostly it dissolved: it is sugar, and your mouth is wet; a mouth is not nearly hot enough to melt hard candy"
+     },
+     {
+      "claim": "The chocolate melted in my hand.",
+      "ans": "yes, melted is right: it got warm, and there was no liquid"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say: a friend writes to us: {claim}",
+   "ask": "ask: is melting the right word here? what is the test? | the test: is there a second substance that it goes into, or is it only getting warm? | answer: {ans} | write the sentence so that it is true | then your child makes up a sentence for you, right or wrong",
+   "watch": [
+    {
+     "see": "asks for the second substance, the liquid",
+     "means": "has the difference",
+     "next": "ask: can a thing do both at once? think of ice in lemonade: it melts"
+    },
+    {
+     "see": "goes by hot or cold only",
+     "means": "warm water helps sugar, so the two get mixed up",
+     "next": "ask: does sugar go away in cold water too?"
+    },
+    {
+     "see": "says it does not matter",
+     "means": "in the kitchen it hardly does",
+     "next": "ask: when would it matter? think of a road with ice and salt"
+    },
+    {
+     "see": "is unsure about the last one",
+     "means": "some cases are hard",
+     "next": "draw what is there before and after"
+    }
+   ],
+   "safety": "talk and drawing only: nothing is heated and nobody tastes"
+  }
+ ],
+ "left_out": {
+  "how much goes in": "in saturation-and-dissolving-limits",
+  "parting salt and sand": "in pure-substances-and-mixtures"
+ },
+ "sources": [
+  "https://arbs.nzcer.org.nz/node/7346",
+  "https://edu.rsc.org/resources/students-ideas-about-changes-of-state-beyond-appearances/4017768.article",
+  "https://engineeringtoolbox.com/melting-points-solids-d_148.html"
+ ]
+}

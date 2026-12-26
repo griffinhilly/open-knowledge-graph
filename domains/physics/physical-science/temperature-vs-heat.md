@@ -21,30 +21,39 @@ status: validated
 # Temperature vs. Heat
 
 ## Core Idea
-Temperature and heat are related but not the same thing. Temperature measures how hot or cold something is — it tells you how fast the particles inside are moving. Heat is the energy that flows from a warmer object to a cooler one. A cup of hot cocoa has a high temperature, and when you hold it, heat flows from the cup into your hands. Heat always flows from hot to cold, never the other way around.
+Temperature and heat are related but not the same thing. Temperature measures how hot or cold something is — it tells you how fast the particles inside are moving. Heat is the energy that flows from a warmer object to a cooler one. A cup of hot cocoa has a high temperature, and when you hold it, heat flows from the cup into your hands. By itself, heat always goes from the warmer thing to the cooler one, and it stops when both are equally warm.
 
 ## How It's Best Learned
-Put one hand in warm water and the other in cold water, then put both in lukewarm water to feel the difference in heat flow. Use thermometers to measure the temperature of water as you add ice and watch heat transfer. Discuss why a metal spoon in hot soup feels hotter than a wooden spoon at the same temperature.
+A grown-up is beside you at the water and stays.
+
+1. Set out three bowls: cool, lukewarm and warm. A grown-up tests the warm one: warm, never hot. Put one hand in the cool bowl and one in the warm bowl, and count to 60. Then put both into the middle one. One hand says warm, the other says cool, and the thermometer says one number. So skin does not feel the temperature: it feels heat going in or out.
+2. Fill a cup and a big bowl from one jug, so both have the same temperature. Put two ice cubes in each. The ice goes first in the bowl, because more water can give more heat.
+3. Mix one cup of cool and one cup of warm water. Bet first: it comes out in between.
+
+Stuck? Ask: which one is getting warmer? Heat is going into it.
+
+Empty every bowl at once after, and wipe the floor. Ice cubes are a choking risk for a child under 3 or one who mouths things. Use only a thermometer with colored alcohol or a digital one, no glass one with silver liquid: that is mercury. If one breaks: everyone and all pets leave the room at once, nobody walks through the drops, no child helps. A grown-up opens a window to the outside, shuts the door to the rest of the home, uses no vacuum and no broom, pours nothing down a drain, calls Poison Help 1-800-222-1222 and asks what to do.
 
 ## Common Misconceptions
 - Temperature and heat are the same thing. (Temperature is a measurement of particle speed; heat is energy flowing between objects of different temperatures.)
-- Cold objects have no heat energy. (Even cold objects have thermal energy — their particles are still moving, just more slowly.)
-- A bigger object is always hotter. (A large bathtub of lukewarm water has more total heat energy than a small cup of boiling water, but the cup has a higher temperature.)
+- Cold objects have no energy. (Even in ice the particles move, only less.)
+- Cold flows out of the ice. (Heat flows into the ice.)
+- A bigger object is always hotter. (A bathtub of lukewarm water holds more thermal energy than a small cup of very hot water, but the cup has the higher temperature.)
 - Heat flows from bigger objects to smaller ones. (Heat flows from hotter objects to cooler ones, regardless of size.)
 
 ## Questions
 
 ```yaml
-- question: "What is the difference between temperature and heat?"
+- question: "A thermometer in a bowl of soup shows 60 °C. What does the number tell you?"
   type: multiple-choice
-  options: ["There is no difference", "Temperature measures particle speed; heat is energy flowing between objects", "Heat is measured with a thermometer; temperature is not", "Temperature is for liquids; heat is for solids"]
+  options: ["How much heat there is in all of the soup together", "How hot the soup in the bowl is right now", "How much heat goes from the soup to the bowl", "How long the soup will stay warm on the table"]
   answer: 1
-  explanation: "Temperature tells you how fast particles are moving (how hot or cold something is). Heat is the energy that transfers from a warmer object to a cooler one."
+  explanation: "The number is the temperature, and it would be the same for one spoonful. Heat is the energy that goes over to cooler things, such as the bowl."
 
 - question: "Heat always flows from a warmer object to a cooler object."
   type: true-false
   answer: true
-  explanation: "Heat energy naturally flows from regions of higher temperature to regions of lower temperature until both reach the same temperature."
+  explanation: "By itself heat goes from the warmer thing to the cooler one until both are equally warm. A refrigerator can move it the other way, but only with a motor."
 
 - question: "If you put a metal spoon in a cup of hot soup, which direction does the heat flow?"
   type: short-answer
@@ -57,6 +66,6 @@ People use the words "heat" and "temperature" as if they mean the same thing, bu
 
 **Heat** is something different — it is the energy that flows from one object to another because of a temperature difference. When you hold a cup of hot cocoa, heat flows from the hot cup into your cooler hands. When you put an ice cube in a glass of water, heat flows from the warmer water into the colder ice, melting it. Heat always moves in one direction: from hotter to cooler. It never flows the other way on its own.
 
-Here is a tricky example that shows the difference. Imagine a swimming pool and a cup of boiling water. The boiling water has a much higher temperature — its particles are moving very fast. But the swimming pool, even at a comfortable 80 degrees, contains far more total **heat energy** because there are trillions more water molecules in the pool, each carrying some energy. Temperature is about the average speed of particles. Total heat energy depends on both the temperature and the amount of material.
+Here is a tricky example that shows the difference. Picture a swimming pool at 80 degrees Fahrenheit and a cup of very hot tea. The tea has the higher temperature: on average its particles move faster. The pool holds far more **thermal energy**, the energy of all its moving particles together, because there is so much more water. So a pool could melt a truckload of ice, and the tea could not. Temperature is the average, thermal energy is all of it together, and heat is the part that goes over to something cooler.
 
 When a hot object and a cold object are placed together, heat flows from the hot one to the cold one until they reach the same temperature. This is called **thermal equilibrium**. Your body uses this principle all the time. You feel cold on a winter day because heat is flowing from your warm body into the cold air. You feel warm by a fire because heat flows from the fire to your cooler skin. Understanding the difference between temperature and heat is the key to understanding how heating, cooling, and insulation work.

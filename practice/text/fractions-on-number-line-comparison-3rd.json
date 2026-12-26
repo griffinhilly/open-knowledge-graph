@@ -1,0 +1,157 @@
+{
+ "title": "Comparing fractions on a number line",
+ "intro": "Your child is learning that the fraction farther to the right is more. Two lines can be compared only if 0 and 1 lie equally far apart on both.",
+ "errors": {
+  "bigger-bottom-is-bigger": {
+   "means": "A fraction like 1/8 is taken for more than 1/6. Your child may go by the size of the bottom number.",
+   "next": "Cut one strip into 6 parts and an equal one into 8, and compare one part of each."
+  },
+  "calls-them-equal": {
+   "means": "Two different amounts are called equal. Your child may go by a number that both share, or take close for equal.",
+   "next": "Work out both and write them side by side."
+  },
+  "misses-equal-ones": {
+   "means": "Two equal amounts are called different. Your child may go by the look of the numbers.",
+   "next": "Work out both and write them side by side."
+  },
+  "bigger-numbers-are-bigger": {
+   "means": "A fraction like 5/12 is taken for more than 1/2. Your child may go by the size of the numbers.",
+   "next": "Give both the same steps. Ask, \"How many of twelve is 1/2?\""
+  },
+  "smaller-numbers-are-bigger": {
+   "means": "The answer takes 1/2 for more than 5/8. Your child may think that small numbers always win with fractions.",
+   "next": "Give both the same steps. Ask, \"How many of eight is 1/2?\""
+  },
+  "compares-the-wrong-way": {
+   "means": "The one that lies farther left is picked. Your child may mix up left and right, or less and more.",
+   "next": "Ask, \"Which one is closer to 0?\""
+  },
+  "upside-down-view": {
+   "means": "The fraction is put as far from 1 as it is from 0. Your child may count from the wrong end.",
+   "next": "Ask, \"Is it closer to 0 or to 1?\""
+  },
+  "misses-the-quarter": {
+   "means": "The fraction is put into another quarter. Your child may not compare with one half first.",
+   "next": "Ask, \"Is the top more or less than half of the bottom?\""
+  }
+ },
+ "tasks": {
+  "farther-right-or-same-point": {
+   "title": "Farther right",
+   "about": "This checks whether your child can tell which fraction lies farther right, or if both are on one point."
+  },
+  "which-quarter-of-the-line": {
+   "title": "Which quarter",
+   "about": "This checks whether your child can tell in which quarter of the line a fraction lies."
+  },
+  "two-lines-under-each-other": {
+   "title": "Two number lines",
+   "materials": "Paper, a pencil and a ruler.",
+   "setup": "Draw two lines, one right under the other, each 12 cm long, with 0 and 1 at the ends.",
+   "say": "Say, \"With the ruler, cut the upper line into {p} and the lower one into {q}.\" Then, \"Find {a} above and {b} below.\" Ask, \"Which one is more? How do you see it?\" Answer: {x}. Hold the ruler upright across both lines to check. Then ask, \"Which marks stand exactly under each other? What does that mean?\" Answer: {m}. 0 and 1 always meet. Marks that meet are two names for one number.",
+   "watch": [
+    {
+     "see": "Puts the ruler across both and compares the places.",
+     "means": "Your child may read size from place.",
+     "next": "Ask, \"Would it work if the lower line were longer?\""
+    },
+    {
+     "see": "Counts marks and says the higher count is more.",
+     "means": "Your child may read the top numbers only.",
+     "next": "Ask, \"How far from 0 is each?\""
+    },
+    {
+     "see": "Cuts the line into too many or too few steps.",
+     "means": "Your child may count marks and not steps.",
+     "next": "Count the steps from 0 to 1 aloud."
+    },
+    {
+     "see": "Finds marks that meet and calls the fractions equal.",
+     "means": "That is right.",
+     "next": "Ask, \"Why do these two names mean the same number?\""
+    }
+   ]
+  },
+  "is-that-a-fair-comparison": {
+   "title": "A fair comparison",
+   "materials": "Paper, a pencil and a ruler.",
+   "setup": "Get ready to read it out as if you had heard it somewhere.",
+   "say": "Say, \"Somebody says: {says}\" Ask, \"Is that a good comparison?\" Let your child draw it. Answer: {a}.",
+   "watch": [
+    {
+     "see": "Asks how long the lines are, or draws them equally long.",
+     "means": "Your child may know that both need the same whole.",
+     "next": "Ask, \"What else must be equal?\""
+    },
+    {
+     "see": "Judges the result and not the way.",
+     "means": "This is common.",
+     "next": "Ask, \"Is the reason good as well?\""
+    },
+    {
+     "see": "Answers yes or no only.",
+     "means": "It could be luck.",
+     "next": "Ask, \"How would you show it?\""
+    },
+    {
+     "see": "Draws the steps uneven.",
+     "means": "Drawing by hand does that.",
+     "next": "Let your child use the ruler, or fold a strip."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "right": "Which one lies farther to the right on the number line? Tap one. Then tap the check mark.",
+  "right.a": "Give both the same steps. The first one lies more steps from 0.",
+  "right.b": "Give both the same steps. The second one lies more steps from 0.",
+  "right.s": "Give both the same steps. They lie at the same step.",
+  "zone": "Where on the number line does this fraction lie? Tap one. Then tap the check mark.",
+  "zone.q1": "4 times the top number is still less than the bottom number. So it is less than 1/4.",
+  "zone.q2": "2 times the top is less than the bottom, so it is less than 1/2. 4 times the top is more than the bottom, so it is more than 1/4.",
+  "zone.q3": "2 times the top is more than the bottom, so it is more than 1/2. More than a fourth of the parts are missing, so it is less than 3/4.",
+  "zone.q4": "Fewer than a fourth of the parts are missing, so it is more than 3/4.",
+  "right.w0": "On a line with 20 equal steps from 0 to 1, 9/10 lies at step 18 and 3/4 at step 15.",
+  "right.w1": "On a line with 24 equal steps from 0 to 1, 4/8 lies at step 12 and 4/12 at step 8.",
+  "right.w2": "On a line with 8 equal steps from 0 to 1, 2/4 lies at step 4 and 3/8 at step 3.",
+  "right.w3": "On a line with 12 equal steps from 0 to 1, 6/12 lies at step 6 and 1/6 at step 2.",
+  "right.w4": "On a line with 8 equal steps from 0 to 1, 2/4 lies at step 4 and 6/8 at step 6.",
+  "right.w5": "On a line with 24 equal steps from 0 to 1, 4/8 lies at step 12 and 3/6 at step 12.",
+  "right.w6": "On a line with 24 equal steps from 0 to 1, 4/6 lies at step 16 and 3/8 at step 9.",
+  "right.w7": "On a line with 20 equal steps from 0 to 1, 2/4 lies at step 10 and 2/5 at step 8.",
+  "right.w8": "On a line with 12 equal steps from 0 to 1, 2/6 lies at step 4 and 6/12 at step 6.",
+  "right.w9": "On a line with 6 equal steps from 0 to 1, 3/6 lies at step 3 and 1/3 at step 2.",
+  "right.w10": "On a line with 12 equal steps from 0 to 1, 2/12 lies at step 2 and 3/6 at step 6.",
+  "right.w11": "On a line with 12 equal steps from 0 to 1, 1/4 lies at step 3 and 1/3 at step 4.",
+  "right.w12": "On a line with 20 equal steps from 0 to 1, 3/4 lies at step 15 and 8/10 at step 16.",
+  "right.w13": "On a line with 24 equal steps from 0 to 1, 4/6 lies at step 16 and 5/8 at step 15.",
+  "right.w14": "On a line with 8 equal steps from 0 to 1, 4/8 lies at step 4 and 2/4 at step 4.",
+  "right.w15": "On a line with 24 equal steps from 0 to 1, 1/8 lies at step 3 and 3/12 at step 6.",
+  "right.w16": "On a line with 12 equal steps from 0 to 1, 5/6 lies at step 10 and 11/12 at step 11.",
+  "right.w17": "On a line with 24 equal steps from 0 to 1, 3/8 lies at step 9 and 2/12 at step 4.",
+  "right.w18": "On a line with 12 equal steps from 0 to 1, 5/12 lies at step 5 and 1/4 at step 3.",
+  "right.w19": "On a line with 8 equal steps from 0 to 1, 1/4 lies at step 2 and 1/8 at step 1.",
+  "right.w20": "On a line with 24 equal steps from 0 to 1, 5/8 lies at step 15 and 3/6 at step 12.",
+  "right.w21": "On a line with 12 equal steps from 0 to 1, 8/12 lies at step 8 and 2/3 at step 8.",
+  "right.w22": "On a line with 24 equal steps from 0 to 1, 7/8 lies at step 21 and 7/12 at step 14.",
+  "right.w23": "On a line with 8 equal steps from 0 to 1, 1/2 lies at step 4 and 3/8 at step 3.",
+  "right.w24": "On a line with 10 equal steps from 0 to 1, 2/10 lies at step 2 and 1/2 at step 5.",
+  "right.w25": "On a line with 24 equal steps from 0 to 1, 5/8 lies at step 15 and 2/3 at step 16.",
+  "right.w26": "On a line with 12 equal steps from 0 to 1, 1/12 lies at step 1 and 1/3 at step 4.",
+  "right.w27": "On a line with 24 equal steps from 0 to 1, 4/8 lies at step 12 and 5/6 at step 20.",
+  "right.w28": "On a line with 12 equal steps from 0 to 1, 8/12 lies at step 8 and 4/6 at step 8.",
+  "right.w29": "On a line with 10 equal steps from 0 to 1, 1/5 lies at step 2 and 1/2 at step 5.",
+  "right.w30": "On a line with 6 equal steps from 0 to 1, 1/6 lies at step 1 and 1/3 at step 2.",
+  "right.w31": "On a line with 12 equal steps from 0 to 1, 2/6 lies at step 4 and 2/4 at step 6.",
+  "right.w32": "On a line with 8 equal steps from 0 to 1, 4/8 lies at step 4 and 1/2 at step 4.",
+  "right.w33": "On a line with 24 equal steps from 0 to 1, 6/12 lies at step 12 and 4/8 at step 12.",
+  "right.w34": "On a line with 8 equal steps from 0 to 1, 6/8 lies at step 6 and 3/4 at step 6.",
+  "right.w35": "On a line with 10 equal steps from 0 to 1, 4/10 lies at step 4 and 2/5 at step 4.",
+  "right.w36": "On a line with 4 equal steps from 0 to 1, 1/2 lies at step 2 and 2/4 at step 2.",
+  "right.w37": "On a line with 12 equal steps from 0 to 1, 3/4 lies at step 9 and 9/12 at step 9.",
+  "right.w38": "On a line with 10 equal steps from 0 to 1, 1/5 lies at step 2 and 2/10 at step 2.",
+  "right.w39": "On a line with 8 equal steps from 0 to 1, 2/8 lies at step 2 and 1/4 at step 2.",
+  "right.w40": "On a line with 24 equal steps from 0 to 1, 3/12 lies at step 6 and 2/8 at step 6.",
+  "right.w41": "On a line with 12 equal steps from 0 to 1, 4/12 lies at step 4 and 1/3 at step 4."
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "title": "Dependent clauses",
+ "intro": "Your child is learning about parts of a sentence that have their own subject and verb and still lean on another part, such as \"because it rained\".",
+ "errors": {
+  "goes-by-the-first-word": {
+   "means": "Your child may have learned a list of words.",
+   "next": "Ask, \"What does this part tell? When it was, which one, or what somebody knows?\""
+  },
+  "tells-about-the-noun-missed": {
+   "means": "Your child may read the sentence as one long line.",
+   "next": "Cover the part and ask, \"Which question is left open? Which one?\""
+  },
+  "taps-another-word": {
+   "means": "Your child may be guessing, or may not know the question yet.",
+   "next": "Read the sentence aloud and ask the question again, word by word."
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups are not clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "what-job-does-it-do": {
+   "title": "What job does it do?",
+   "about": "This checks whether your child can tell what job the clause does."
+  },
+  "the-word-that-ties": {
+   "title": "The word that ties",
+   "about": "This checks whether your child can find the word that ties the clause to the rest."
+  },
+  "the-one-that": {
+   "title": "The one that...",
+   "materials": "You need {t}.",
+   "setup": "Put this where both of you can see it well: {t}.",
+   "say": "Say, \"Pick one in secret. Describe it with who, that, which or whose. No pointing.\" For example: {ex}. You find it. Ask, \"Which words told me which one?\" Say only that part alone and ask, \"Does it say enough?\" Then you describe and your child finds. Last, say, \"Draw {n} do something silly.\"",
+   "watch": [
+    {
+     "see": "Says \"the red one\".",
+     "means": "That is short and good. It needs no clause.",
+     "next": "Ask, \"And if there were two red ones?\""
+    },
+    {
+     "see": "Says \"the bear what lost an eye\".",
+     "means": "Some people say it so at home.",
+     "next": "Say, \"In school writing it is: the bear that lost an eye.\""
+    },
+    {
+     "see": "Leaves \"that\" out, as in \"the cup you drank from\".",
+     "means": "That is right and good English.",
+     "next": "Ask, \"Where could 'that' stand?\""
+    },
+    {
+     "see": "Makes a whole new sentence, such as \"It lost an eye.\"",
+     "means": "Your child says the same with two sentences.",
+     "next": "Help to join them: \"the bear that...\""
+    }
+   ],
+   "safety": "Keep small parts from children under 3 and from anybody who mouths things."
+  },
+  "i-know-what-you-want": {
+   "title": "I know what you want",
+   "materials": "You need nothing.",
+   "setup": "Say this, and stop: \"{b}...\"",
+   "say": "Say, \"Finish it with one word for a thing, such as this, the answer or a secret. Now finish it with a whole small sentence in that place.\" For example: {ex}. Take turns. Ask, \"Who can find the funniest? Each one must still make sense. What stands now where the one word stood?\" Then turn it round: say \"What you want is...\" and your child finishes it.",
+   "watch": [
+    {
+     "see": "Puts in only things, as in \"I know the song\".",
+     "means": "That is right. It is the first step.",
+     "next": "Help with \"I know what...\""
+    },
+    {
+     "see": "Says \"I know where is the cat\".",
+     "means": "Your child is using the order of a question.",
+     "next": "Say it back: \"I know where the cat is.\" The question goes: \"Where is the cat?\""
+    },
+    {
+     "see": "Makes a very long one.",
+     "means": "One clause inside another is fine.",
+     "next": "Ask, \"How many verbs can you find?\""
+    },
+    {
+     "see": "Says something true and private.",
+     "means": "The game invites it.",
+     "next": "Go on lightly and do not press. Say that made-up ones are welcome."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "job": "What does the part in capitals do? Tap one. Then tap the check mark.",
+  "job.v": "It tells about the whole happening: when, why, or on what condition.",
+  "job.a": "It stands right after a noun and tells more about it, or which one is meant.",
+  "job.n": "Put the word \"this\" in its place, and the sentence still works.",
+  "tie": "One part of this sentence leans on the rest. Tap the small word that ties it on. Then tap the check mark.",
+  "tie.why": "This word begins the part that cannot stand alone."
+ }
+}

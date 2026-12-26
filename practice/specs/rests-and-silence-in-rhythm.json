@@ -1,0 +1,785 @@
+{
+ "topic": "rests-and-silence-in-rhythm",
+ "understand": {
+  "job": "a rest is a silence with a fixed length; the beat goes on through it",
+  "lengths": "a quarter rest lasts as long as a quarter note, a half rest as long as a half note, and so on",
+  "signs": "whole rest: a block that hangs under a line; half rest: a block that sits on a line; quarter rest: a zigzag; eighth rest: a slanted stroke with one hook",
+  "measure": "the whole rest is also used for a full measure of silence, however many beats it has",
+  "place": "moving a rest changes the rhythm although nothing else has changed",
+  "count": "whoever counts through the rest comes in at the right moment",
+  "way": "clapping, tapping a foot, nodding, a light switched on and off or a hand on the table that shakes all show a beat; nobody has to hear it"
+ },
+ "can": {
+  "sign": {
+   "claim": "recognize",
+   "does": "tells the four rests by sign and length"
+  },
+  "find": {
+   "claim": "recognize",
+   "does": "finds the silent beat in a row of notes"
+  },
+  "keep": {
+   "claim": "produce",
+   "does": "keeps the beat through a rest and comes in again"
+  },
+  "move": {
+   "claim": "explain",
+   "does": "moves a rest and tells what changes"
+  },
+  "place": {
+   "claim": "transfer",
+   "does": "uses silence in an own pattern"
+  }
+ },
+ "errors": {
+  "mixes-up-the-blocks": {
+   "looks": "mixes up the hanging and the sitting block",
+   "suggests": "they differ only in which side of the line they are on",
+   "next": "whole: heavy, hangs down; half: sits like a hat"
+  },
+  "mixes-up-the-lengths": {
+   "looks": "mixes up two lengths",
+   "suggests": "may still be new",
+   "next": "write the beats under the sign"
+  },
+  "counts-the-signs": {
+   "looks": "counts the signs before the rest, not the beats",
+   "suggests": "a half note is one sign and two beats",
+   "next": "one finger for each beat"
+  },
+  "wrong-group": {
+   "looks": "picks a beat that has a sound",
+   "suggests": "may have lost count",
+   "next": "tap the beat and say the row slowly"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-rest-is-it",
+   "can": "sign",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "which",
+    "groups": {
+     "w": "a whole rest",
+     "h": "a half rest",
+     "q": "a quarter rest",
+     "e": "an eighth rest"
+    },
+    "items": [
+     {
+      "t": "a small block that hangs under a line",
+      "g": "w",
+      "e": {
+       "h": "mixes-up-the-blocks",
+       "q": "mixes-up-the-lengths",
+       "e": "mixes-up-the-lengths"
+      }
+     },
+     {
+      "t": "a small block that sits on a line",
+      "g": "h",
+      "e": {
+       "w": "mixes-up-the-blocks",
+       "q": "mixes-up-the-lengths",
+       "e": "mixes-up-the-lengths"
+      }
+     },
+     {
+      "t": "a zigzag that stands upright",
+      "g": "q",
+      "e": {
+       "h": "mixes-up-the-lengths",
+       "e": "mixes-up-the-lengths",
+       "w": "mixes-up-the-lengths"
+      }
+     },
+     {
+      "t": "a slanted stroke with one hook",
+      "g": "e",
+      "e": {
+       "q": "mixes-up-the-lengths",
+       "h": "mixes-up-the-lengths",
+       "w": "mixes-up-the-lengths"
+      }
+     },
+     {
+      "t": "like a bat asleep: a block upside down from a line",
+      "g": "w",
+      "e": {
+       "h": "mixes-up-the-blocks",
+       "q": "mixes-up-the-lengths",
+       "e": "mixes-up-the-lengths"
+      }
+     },
+     {
+      "t": "like a hat on a table: a block on top of a line",
+      "g": "h",
+      "e": {
+       "w": "mixes-up-the-blocks",
+       "q": "mixes-up-the-lengths",
+       "e": "mixes-up-the-lengths"
+      }
+     },
+     {
+      "t": "like a small flash of lightning",
+      "g": "q",
+      "e": {
+       "h": "mixes-up-the-lengths",
+       "e": "mixes-up-the-lengths",
+       "w": "mixes-up-the-lengths"
+      }
+     },
+     {
+      "t": "it looks a little like the number 7",
+      "g": "e",
+      "e": {
+       "q": "mixes-up-the-lengths",
+       "h": "mixes-up-the-lengths",
+       "w": "mixes-up-the-lengths"
+      }
+     },
+     {
+      "t": "it is silent for four beats",
+      "g": "w",
+      "e": {
+       "h": "mixes-up-the-blocks",
+       "q": "mixes-up-the-lengths",
+       "e": "mixes-up-the-lengths"
+      }
+     },
+     {
+      "t": "it is silent for two beats",
+      "g": "h",
+      "e": {
+       "w": "mixes-up-the-blocks",
+       "q": "mixes-up-the-lengths",
+       "e": "mixes-up-the-lengths"
+      }
+     },
+     {
+      "t": "it is silent for one beat",
+      "g": "q",
+      "e": {
+       "h": "mixes-up-the-lengths",
+       "e": "mixes-up-the-lengths",
+       "w": "mixes-up-the-lengths"
+      }
+     },
+     {
+      "t": "it is silent for half a beat",
+      "g": "e",
+      "e": {
+       "q": "mixes-up-the-lengths",
+       "h": "mixes-up-the-lengths",
+       "w": "mixes-up-the-lengths"
+      }
+     },
+     {
+      "t": "as long as two half rests",
+      "g": "w",
+      "e": {
+       "h": "mixes-up-the-blocks",
+       "q": "mixes-up-the-lengths",
+       "e": "mixes-up-the-lengths"
+      }
+     },
+     {
+      "t": "as long as two quarter rests",
+      "g": "h",
+      "e": {
+       "w": "mixes-up-the-blocks",
+       "q": "mixes-up-the-lengths",
+       "e": "mixes-up-the-lengths"
+      }
+     },
+     {
+      "t": "as long as two eighth rests",
+      "g": "q",
+      "e": {
+       "h": "mixes-up-the-lengths",
+       "e": "mixes-up-the-lengths",
+       "w": "mixes-up-the-lengths"
+      }
+     },
+     {
+      "t": "two of them fill one beat",
+      "g": "e",
+      "e": {
+       "q": "mixes-up-the-lengths",
+       "h": "mixes-up-the-lengths",
+       "w": "mixes-up-the-lengths"
+      }
+     },
+     {
+      "t": "it also stands for a full measure of silence",
+      "g": "w",
+      "e": {
+       "h": "mixes-up-the-blocks",
+       "q": "mixes-up-the-lengths",
+       "e": "mixes-up-the-lengths"
+      }
+     },
+     {
+      "t": "two of them are as long as four beats",
+      "g": "h",
+      "e": {
+       "w": "mixes-up-the-blocks",
+       "q": "mixes-up-the-lengths",
+       "e": "mixes-up-the-lengths"
+      }
+     },
+     {
+      "t": "four of them are as long as four beats",
+      "g": "q",
+      "e": {
+       "h": "mixes-up-the-lengths",
+       "e": "mixes-up-the-lengths",
+       "w": "mixes-up-the-lengths"
+      }
+     },
+     {
+      "t": "four of them fill two beats",
+      "g": "e",
+      "e": {
+       "q": "mixes-up-the-lengths",
+       "h": "mixes-up-the-lengths",
+       "w": "mixes-up-the-lengths"
+      }
+     },
+     {
+      "t": "silent as long as a whole note sounds",
+      "g": "w",
+      "e": {
+       "h": "mixes-up-the-blocks",
+       "q": "mixes-up-the-lengths",
+       "e": "mixes-up-the-lengths"
+      }
+     },
+     {
+      "t": "silent as long as a half note sounds",
+      "g": "h",
+      "e": {
+       "w": "mixes-up-the-blocks",
+       "q": "mixes-up-the-lengths",
+       "e": "mixes-up-the-lengths"
+      }
+     },
+     {
+      "t": "silent as long as a quarter note sounds",
+      "g": "q",
+      "e": {
+       "h": "mixes-up-the-lengths",
+       "e": "mixes-up-the-lengths",
+       "w": "mixes-up-the-lengths"
+      }
+     },
+     {
+      "t": "silent as long as an eighth note sounds",
+      "g": "e",
+      "e": {
+       "q": "mixes-up-the-lengths",
+       "h": "mixes-up-the-lengths",
+       "w": "mixes-up-the-lengths"
+      }
+     },
+     {
+      "t": "four quarter rests are as long",
+      "g": "w",
+      "e": {
+       "h": "mixes-up-the-blocks",
+       "q": "mixes-up-the-lengths",
+       "e": "mixes-up-the-lengths"
+      }
+     },
+     {
+      "t": "four eighth rests are as long",
+      "g": "h",
+      "e": {
+       "w": "mixes-up-the-blocks",
+       "q": "mixes-up-the-lengths",
+       "e": "mixes-up-the-lengths"
+      }
+     },
+     {
+      "t": "half as long as a half rest",
+      "g": "q",
+      "e": {
+       "h": "mixes-up-the-lengths",
+       "e": "mixes-up-the-lengths",
+       "w": "mixes-up-the-lengths"
+      }
+     },
+     {
+      "t": "half as long as a quarter rest",
+      "g": "e",
+      "e": {
+       "q": "mixes-up-the-lengths",
+       "h": "mixes-up-the-lengths",
+       "w": "mixes-up-the-lengths"
+      }
+     },
+     {
+      "t": "a block with the line on top of it",
+      "g": "w",
+      "e": {
+       "h": "mixes-up-the-blocks",
+       "q": "mixes-up-the-lengths",
+       "e": "mixes-up-the-lengths"
+      }
+     },
+     {
+      "t": "a block with the line below it",
+      "g": "h",
+      "e": {
+       "w": "mixes-up-the-blocks",
+       "q": "mixes-up-the-lengths",
+       "e": "mixes-up-the-lengths"
+      }
+     },
+     {
+      "t": "a wavy sign with neither block nor flag",
+      "g": "q",
+      "e": {
+       "h": "mixes-up-the-lengths",
+       "e": "mixes-up-the-lengths",
+       "w": "mixes-up-the-lengths"
+      }
+     },
+     {
+      "t": "a thin stroke with one small flag at the top",
+      "g": "e",
+      "e": {
+       "q": "mixes-up-the-lengths",
+       "h": "mixes-up-the-lengths",
+       "w": "mixes-up-the-lengths"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "on-which-beat-is-it-still",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "still",
+    "groups": {
+     "b2": "on beat 2",
+     "b3": "on beat 3",
+     "b4": "on beat 4"
+    },
+    "items": [
+     {
+      "t": "eighth, eighth, REST, eighth, eighth, quarter",
+      "g": "b2",
+      "e": {
+       "b3": "counts-the-signs",
+       "b4": "wrong-group"
+      }
+     },
+     {
+      "t": "half, REST, quarter",
+      "g": "b3",
+      "e": {
+       "b2": "counts-the-signs",
+       "b4": "wrong-group"
+      }
+     },
+     {
+      "t": "quarter, quarter, quarter, REST",
+      "g": "b4",
+      "e": {
+       "b2": "wrong-group",
+       "b3": "wrong-group"
+      }
+     },
+     {
+      "t": "quarter, REST, half",
+      "g": "b2",
+      "e": {
+       "b3": "wrong-group",
+       "b4": "wrong-group"
+      }
+     },
+     {
+      "t": "eighth, eighth, eighth, eighth, REST, eighth, eighth",
+      "g": "b3",
+      "e": {
+       "b2": "wrong-group",
+       "b4": "wrong-group"
+      }
+     },
+     {
+      "t": "eighth, eighth, quarter, eighth, eighth, REST",
+      "g": "b4",
+      "e": {
+       "b2": "wrong-group",
+       "b3": "wrong-group"
+      }
+     },
+     {
+      "t": "eighth, eighth, REST, quarter, eighth, eighth",
+      "g": "b2",
+      "e": {
+       "b3": "counts-the-signs",
+       "b4": "wrong-group"
+      }
+     },
+     {
+      "t": "half, REST, eighth, eighth",
+      "g": "b3",
+      "e": {
+       "b2": "counts-the-signs",
+       "b4": "wrong-group"
+      }
+     },
+     {
+      "t": "quarter, eighth, eighth, quarter, REST",
+      "g": "b4",
+      "e": {
+       "b2": "wrong-group",
+       "b3": "wrong-group"
+      }
+     },
+     {
+      "t": "quarter, REST, quarter, quarter",
+      "g": "b2",
+      "e": {
+       "b3": "wrong-group",
+       "b4": "wrong-group"
+      }
+     },
+     {
+      "t": "quarter, quarter, REST, eighth, eighth",
+      "g": "b3",
+      "e": {
+       "b2": "wrong-group",
+       "b4": "wrong-group"
+      }
+     },
+     {
+      "t": "quarter, eighth, eighth, eighth, eighth, REST",
+      "g": "b4",
+      "e": {
+       "b2": "wrong-group",
+       "b3": "wrong-group"
+      }
+     },
+     {
+      "t": "quarter, REST, eighth, eighth, quarter",
+      "g": "b2",
+      "e": {
+       "b3": "wrong-group",
+       "b4": "wrong-group"
+      }
+     },
+     {
+      "t": "quarter, eighth, eighth, REST, quarter",
+      "g": "b3",
+      "e": {
+       "b2": "wrong-group",
+       "b4": "counts-the-signs"
+      }
+     },
+     {
+      "t": "half, quarter, REST",
+      "g": "b4",
+      "e": {
+       "b2": "wrong-group",
+       "b3": "counts-the-signs"
+      }
+     },
+     {
+      "t": "quarter, REST, eighth, eighth, eighth, eighth",
+      "g": "b2",
+      "e": {
+       "b3": "wrong-group",
+       "b4": "wrong-group"
+      }
+     },
+     {
+      "t": "eighth, eighth, quarter, REST, quarter",
+      "g": "b3",
+      "e": {
+       "b2": "wrong-group",
+       "b4": "counts-the-signs"
+      }
+     },
+     {
+      "t": "eighth, eighth, eighth, eighth, quarter, REST",
+      "g": "b4",
+      "e": {
+       "b2": "wrong-group",
+       "b3": "wrong-group"
+      }
+     },
+     {
+      "t": "eighth, eighth, REST, half",
+      "g": "b2",
+      "e": {
+       "b3": "counts-the-signs",
+       "b4": "wrong-group"
+      }
+     },
+     {
+      "t": "quarter, eighth, eighth, REST, eighth, eighth",
+      "g": "b3",
+      "e": {
+       "b2": "wrong-group",
+       "b4": "counts-the-signs"
+      }
+     },
+     {
+      "t": "eighth, eighth, half, REST",
+      "g": "b4",
+      "e": {
+       "b2": "wrong-group",
+       "b3": "wrong-group"
+      }
+     },
+     {
+      "t": "eighth, eighth, REST, quarter, quarter",
+      "g": "b2",
+      "e": {
+       "b3": "counts-the-signs",
+       "b4": "wrong-group"
+      }
+     },
+     {
+      "t": "quarter, quarter, REST, quarter",
+      "g": "b3",
+      "e": {
+       "b2": "wrong-group",
+       "b4": "wrong-group"
+      }
+     },
+     {
+      "t": "eighth, eighth, eighth, eighth, eighth, eighth, REST",
+      "g": "b4",
+      "e": {
+       "b2": "wrong-group",
+       "b3": "wrong-group"
+      }
+     },
+     {
+      "t": "quarter, REST, quarter, eighth, eighth",
+      "g": "b2",
+      "e": {
+       "b3": "wrong-group",
+       "b4": "wrong-group"
+      }
+     },
+     {
+      "t": "eighth, eighth, quarter, REST, eighth, eighth",
+      "g": "b3",
+      "e": {
+       "b2": "wrong-group",
+       "b4": "counts-the-signs"
+      }
+     },
+     {
+      "t": "half, eighth, eighth, REST",
+      "g": "b4",
+      "e": {
+       "b2": "wrong-group",
+       "b3": "wrong-group"
+      }
+     },
+     {
+      "t": "eighth, eighth, REST, eighth, eighth, eighth, eighth",
+      "g": "b2",
+      "e": {
+       "b3": "counts-the-signs",
+       "b4": "wrong-group"
+      }
+     },
+     {
+      "t": "eighth, eighth, eighth, eighth, REST, quarter",
+      "g": "b3",
+      "e": {
+       "b2": "wrong-group",
+       "b4": "wrong-group"
+      }
+     },
+     {
+      "t": "quarter, half, REST",
+      "g": "b4",
+      "e": {
+       "b2": "wrong-group",
+       "b3": "counts-the-signs"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "count-through-the-silence",
+   "can": "keep",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "row": "tap, tap, tap, rest",
+      "at": "4"
+     },
+     {
+      "row": "tap, rest, tap, tap",
+      "at": "2"
+     },
+     {
+      "row": "tap, tap, rest, tap",
+      "at": "3"
+     },
+     {
+      "row": "rest, tap, tap, tap",
+      "at": "1"
+     }
+    ]
+   },
+   "materials": "nothing, or a table",
+   "setup": "the row, one beat each: {row}",
+   "ask": "one of you keeps an even beat with a foot, a nod or a finger | your child plays the row four times without a break | on beat {at} the hands open, and the beat goes on | then the other way round: the count only in your heads; do you both come in together? | take a speed that suits your child",
+   "watch": [
+    {
+     "see": "opens the hands and comes in again on time",
+     "means": "counts through the silence",
+     "next": "leave the count away, or try two rests"
+    },
+    {
+     "see": "comes in too soon",
+     "means": "the silence feels longer than it is",
+     "next": "whisper the number of the silent beat, or press a finger on it"
+    },
+    {
+     "see": "stops the foot, too",
+     "means": "the beat rests with the sound",
+     "next": "you keep the foot going, your child only taps"
+    },
+    {
+     "see": "would rather show it",
+     "means": "a light, a flag or a step works, too",
+     "next": "let the rest be a stand-still"
+    }
+   ],
+   "safety": "play softly and not close to anybody’s ear"
+  },
+  {
+   "id": "the-rest-that-moves",
+   "can": "move",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "sound": [
+      "tapping the table",
+      "patting your knees",
+      "saying ta",
+      "stepping in place"
+     ]
+    }
+   },
+   "materials": "three buttons or coins and two empty slips of paper",
+   "setup": "put four of them in a row: button, button, button, slip | a button is a sound, the slip is a rest; each lasts one beat",
+   "ask": "play it by {sound}, four times round | move the slip one place and play again | try all four places | ask: which one sounds as if it were finished? which one makes you want to jump in? which one is the hardest? | there is no best place | then two buttons and two slips: which places do you choose?",
+   "watch": [
+    {
+     "see": "tells that it feels quite different",
+     "means": "the silence has a place, too",
+     "next": "ask: which one fits a sneaking cat?"
+    },
+    {
+     "see": "plays three even taps wherever the slip is",
+     "means": "may leave out the silent beat",
+     "next": "touch the slip when its turn comes"
+    },
+    {
+     "see": "the rest at the start is hard",
+     "means": "it is for nearly everybody",
+     "next": "breathe in on the rest, then play"
+    }
+   ],
+   "safety": "play softly and not close to anybody’s ear | buttons and coins: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "a-line-with-a-gap",
+   "can": "place",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "line": [
+      "I opened the door, and there was ... nothing",
+      "who has eaten the last ... pancake",
+      "one step, two steps ... stop",
+      "and the winner is ... the snail"
+     ]
+    }
+   },
+   "materials": "nothing, or a table",
+   "setup": "say or sign the line: {line}",
+   "ask": "where the dots are, wait one beat, then two, then none at all | which gap suits it best? | tap the beat while you say it: does it go on through the gap? | then make up a tapping pattern with a gap that surprises somebody | play it to them and watch their face",
+   "watch": [
+    {
+     "see": "waits longer than anybody expects",
+     "means": "uses silence on purpose",
+     "next": "ask: how many beats was that?"
+    },
+    {
+     "see": "fills the gap with a giggle",
+     "means": "silence can be funny",
+     "next": "count it together"
+    },
+    {
+     "see": "stammers or needs time",
+     "means": "all the time is there; this is about chosen gaps",
+     "next": "tap the line in place of saying it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "note lengths": "basic-rhythm-notation",
+  "rests with dots, and rests of many measures": "later pages",
+  "pauses held as long as one likes": "not a counted rest"
+ },
+ "sources": [
+  "https://www.dummies.com/article/how-to-observe-rests-in-piano-playing-148117",
+  "https://www.dummies.com/article/how-to-read-the-rests-in-music-197957",
+  "https://hellomusictheory.com/learn/rests/ (opened: whole rest hangs, half rest sits, eighth rest like a 7; whole rest for a full bar also in 2/4 and 3/4)",
+  "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Music_Fundamentals_(Ewell_and_Schmidt-Jones)/02%3A_Rhythm_and_Meter/2.02%3A_Duration_-_Rest_Length (opened: a whole rest may mean rest for the entire measure)"
+ ],
+ "lines": {
+  "which": "a quarter note gets one beat here. which rest is meant?",
+  "which.w": "the block that hangs under a line; four beats, or a full measure of silence",
+  "which.h": "the block that sits on a line; two beats of silence",
+  "which.q": "the zigzag; one beat of silence",
+  "which.e": "the slanted stroke with one hook; half a beat of silence",
+  "still": "four beats; a quarter note gets one beat, and the REST lasts one beat. on which beat is it silent?",
+  "still.b2": "one beat goes by before the rest; two eighth notes fill one beat together",
+  "still.b3": "two beats go by before the rest; a half note fills two beats by itself",
+  "still.b4": "three beats go by before the rest; count beats, not signs"
+ }
+}

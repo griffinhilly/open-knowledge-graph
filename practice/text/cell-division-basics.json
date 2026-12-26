@@ -1,0 +1,172 @@
+{
+ "title": "Cell division",
+ "intro": "Your child is learning that one cell copies its DNA and splits into two, and that a body needs new cells to grow, to mend and to replace worn-out ones.",
+ "errors": {
+  "thinks-all-swelling-is-growth": {
+   "means": "Your child may take swelling or stretching for new cells, since bigger looks like bigger.",
+   "next": "Ask, \"Would it go back if the water or the air went out?\""
+  },
+  "does-not-see-new-cells": {
+   "means": "Your child may not picture cells that are too small to see.",
+   "next": "Ask, \"Where did the extra stuff of the body come from?\""
+  },
+  "thinks-copying-is-not-needed": {
+   "means": "Your child may think that DNA can be shared out like a cake.",
+   "next": "Ask, \"Which page of a cookbook could you do without?\""
+  },
+  "thinks-dna-is-shared-out": {
+   "means": "Your child may forget the copy that comes first.",
+   "next": "Say, \"First two of everything, then one of each to each side.\""
+  },
+  "forgets-the-split": {
+   "means": "Your child may have stopped halfway, after the copy.",
+   "next": "Ask, \"And now there are two cells. Who gets what?\""
+  },
+  "thinks-cells-come-from-nothing": {
+   "means": "Your child may not know that cells come from cells.",
+   "next": "Ask, \"What does food give, and who does the building?\""
+  },
+  "thinks-dead-parts-divide": {
+   "means": "Your child may not know which parts are alive.",
+   "next": "Ask, \"Does a haircut hurt?\""
+  },
+  "mixes-growth-and-new-life": {
+   "means": "Your child may not yet tell one cell in a body from a whole living thing.",
+   "next": "Ask, \"Can this cell live alone?\""
+  },
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Read it aloud together and say what makes it belong there."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may be starting from the end, or may have read the question the other way round.",
+   "next": "Ask, \"Where does the question begin?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the steps and not yet what leads to what. With three steps this can also be a guess.",
+   "next": "Tell the steps as a short story and listen for what cannot come yet."
+  },
+  "picks-an-odd-reason": {
+   "means": "Your child may not link the part and its job yet.",
+   "next": "Ask, \"What would go wrong without it?\""
+  }
+ },
+ "tasks": {
+  "new-cells-or-not": {
+   "title": "New cells or not?",
+   "about": "This checks whether your child can tell changes made by new cells from other changes."
+  },
+  "copy-split-mend": {
+   "title": "Copy, split, mend",
+   "about": "This checks whether your child can put one division, or the mending of a scrape, in order."
+  },
+  "why-copy-why-split": {
+   "title": "Why copy, why split?",
+   "about": "This checks whether your child can give the reason or work out the number."
+  },
+  "copy-then-split": {
+   "title": "Copy, then split",
+   "materials": "Paper cut into strips as long as a finger, a pencil and two plates.",
+   "setup": "One plate is a cell of {who}. Write the numbers 1 to {n} on strips, one on each. Each strip is a chromosome, a pack of DNA with its own instructions.",
+   "say": "Say, \"This cell is in a hurry and splits without copying. Share the strips between two plates.\" Ask, \"What is missing?\" Each plate has {half} and lacks {half}. Put them all back. Ask, \"What has to happen first?\" Copy each strip, which makes {two}. Split again so that each plate has every number from 1 to {n}. Ask, \"How can you check?\" Lay them in a row. Ask, \"How many strips after one more round?\" There are {all}, on four plates.",
+   "watch": [
+    {
+     "see": "Copies first, and checks each number.",
+     "means": "Your child may see what the copy is for.",
+     "next": "Ask, \"What if one strip was copied with a mistake?\" The new cell carries the mistake on."
+    },
+    {
+     "see": "Gives each plate the right count, but some numbers twice.",
+     "means": "Your child is going by how many, not by which.",
+     "next": "Ask, \"Which instruction does this cell lack?\""
+    },
+    {
+     "see": "Says each new cell gets half.",
+     "means": "Your child may be thinking of egg and sperm cells.",
+     "next": "Say, \"That is right for those. Cells that build a body get the whole set.\""
+    },
+    {
+     "see": "Finds it long.",
+     "means": "It is a lot of writing.",
+     "next": "Share the writing, or use the numbers 1 to 6 for a made-up animal."
+    }
+   ],
+   "safety": "Paper scraps are a choking risk for a child under 3 or one who mouths things. A grown-up is there when scissors are used, blunt ones, sitting down."
+  },
+  "made-and-lost": {
+   "title": "Made and lost",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw {start} small circles. They are the cells of {who}. The real numbers are far larger, billions a day in a person.",
+   "say": "Say, \"Each day {plus} new cells are made and {minus} are worn out. Draw the new ones and cross out the old ones.\" Before you start, ask, \"How many will there be after four days?\" Do the four days. Answer: {res}. Ask, \"What does that mean for the body?\" It means this: {mean}. Then {q}",
+   "watch": [
+    {
+     "see": "Says it depends on both, the made and the lost.",
+     "means": "Your child may see the balance.",
+     "next": "Ask, \"How many must be made each day if 9 are lost?\""
+    },
+    {
+     "see": "Thinks that cells only divide in children.",
+     "means": "Growing is the best-known reason.",
+     "next": "Ask, \"Where does new skin come from when a grown-up has a scrape?\""
+    },
+    {
+     "see": "Asks what happens if cells do not stop dividing.",
+     "means": "That is a deep question. Your child may have heard of cancer.",
+     "next": "Say, \"That can happen. It is one way people get ill. Nobody gets it from doing something bad, and it is not catching. Doctors have ways to treat it.\" Ask, \"Are you thinking of somebody?\""
+    },
+    {
+     "see": "Loses count.",
+     "means": "Crossing out is messy.",
+     "next": "Write the number of each day beside the picture."
+    }
+   ],
+   "safety": "This is talk and paper only.",
+   "values": {
+    "what would make the dog stop growing one day? (as many lost as made)": "ask, \"What would make the dog stop growing one day?\" It stops when as many cells are lost as are made.",
+    "do its cells still divide? (yes, every day)": "ask, \"Do its cells still divide?\" Yes, they do, every day.",
+    "what should happen after that? (as many made as lost again)": "ask, \"What should happen after that?\" As many are made as are lost again."
+   }
+  }
+ },
+ "lines": {
+  "newcells": "Has this happened because cells divided? Tap one. Then tap the check mark.",
+  "newcells.div": "More living stuff was built here, and that takes new cells.",
+  "newcells.no": "It only swelled, stretched, moved or had more put on it. No new cells were needed.",
+  "newcells.w1": "The cells divide at the root of the hair, under the skin.",
+  "newcells.w2": "The cells divide at the root of the nail, under the skin.",
+  "newcells.w3": "Each bacterium divided, again and again.",
+  "newcells.w4": "The cells soak up water and get bigger. There are not more of them yet.",
+  "newcells.w5": "Its cells filled up with water.",
+  "newcells.w6": "The muscle gets shorter and thicker. Nothing was added.",
+  "one-splits": "One cell becomes two. Begin with the one cell. Tap them in order. Then tap the check mark.",
+  "one-splits.why": "Grow, copy, move apart, pinch, two cells. Each has a whole set.",
+  "scrape": "A scraped knee mends. Begin with the fall. Tap them in order. Then tap the check mark.",
+  "scrape.why": "First comes a lid of dried blood, then new skin beneath it. Then the lid is no longer needed.",
+  "frog-egg": "From one cell to a tadpole. Begin with the egg. Tap them in order. Then tap the check mark.",
+  "frog-egg.why": "One, two, many. Then the cells begin to differ.",
+  "divide.nocopy": "What is wrong with the two new cells? Tap one. Then tap the check mark.",
+  "divide.nocopy.why": "The set would be torn into two parts, and each cell needs all of it.",
+  "divide.cat": "How many are in each new skin cell? Tap one. Then tap the check mark.",
+  "divide.cat.why": "Each of the 38 is copied. One of each goes to each side, so each has 38.",
+  "divide.fly": "How many sets of 8 are in it now? Tap one. Then tap the check mark.",
+  "divide.fly.why": "After the copy there are two of each. At the split one of each goes to each side.",
+  "divide.where": "Where do the new cells come from? Tap one. Then tap the check mark.",
+  "divide.where.why": "Cells at the edge divide. Food gives them the stuff to build with.",
+  "divide.who": "Which one has made a new living thing? Tap one. Then tap the check mark.",
+  "divide.who.why": "Each half of the bacterium lives alone. The new skin cell is a part of you.",
+  "divide.nerve": "What does that show? Tap one. Then tap the check mark.",
+  "divide.nerve.why": "Some cells divide all the time, some rarely, some no more. They are alive all the same.",
+  "divide.gut": "Why not? Tap one. Then tap the check mark.",
+  "divide.gut.why": "Cells deeper down divide day and night and push up.",
+  "divide.red": "Where do they come from? Tap one. Then tap the check mark.",
+  "divide.red.why": "Cells in the bone marrow divide, and some of their offspring turn into red cells.",
+  "divide.stop": "What is good about that? Tap one. Then tap the check mark.",
+  "divide.stop.why": "Cells get signals that say when there are enough. Without them a lump would grow.",
+  "divide.hair": "Where was it made longer? Tap one. Then tap the check mark.",
+  "divide.hair.why": "The hair you see is dead. The cells that make it divide in the skin.",
+  "divide.frog": "How can that be? Tap one. Then tap the check mark.",
+  "divide.frog.why": "At first the big egg is only divided up. The young one grows bigger later, when it eats.",
+  "divide.two-rounds": "How many are there now? Tap one. Then tap the check mark.",
+  "divide.two-rounds.why": "One, two, four. At each step every cell becomes two."
+ }
+}

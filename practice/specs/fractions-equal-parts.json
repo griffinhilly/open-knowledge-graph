@@ -1,0 +1,868 @@
+{
+ "topic": "fractions-equal-parts",
+ "understand": {
+  "equal": "equal parts cover the same amount, they need not have the same shape",
+  "bottom": "the bottom number counts all the equal parts of the whole",
+  "top": "the top number counts the parts we mean",
+  "size": "with uneven parts, counting pieces does not tell the fraction; you must measure"
+ },
+ "can": {
+  "size": {
+   "claim": "recognize",
+   "does": "finds what part of a sheet one piece covers"
+  },
+  "three": {
+   "claim": "recognize",
+   "does": "tells whether a sheet shows 3/4, does not, or leaves it open"
+  },
+  "shape": {
+   "claim": "explain",
+   "does": "shows that parts of different shape can be equal"
+  },
+  "number": {
+   "claim": "explain",
+   "does": "says what each number of a fraction counts"
+  }
+ },
+ "errors": {
+  "one-part-off": {
+   "looks": "is one part too many or too few",
+   "suggests": "may have lost count",
+   "next": "draw it and touch each part"
+  },
+  "misses-equal-ones": {
+   "looks": "calls two equal amounts different",
+   "suggests": "may go by the look of the numbers",
+   "next": "work out both and write them side by side"
+  },
+  "counts-the-white-parts": {
+   "looks": "calls the sheet 3/4 colored when 3/4 of it is white",
+   "suggests": "may look at the white part",
+   "next": "ask: which part is colored?"
+  },
+  "compares-the-two-parts": {
+   "looks": "writes 2/4 when 2 parts of 6 are meant",
+   "suggests": "may set one kind of part against the other kind",
+   "next": "count all the parts: that is the bottom number"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be guessing, or worked too fast",
+   "next": "say the reason for each group aloud, then try again"
+  },
+  "counts-the-parts-only": {
+   "looks": "takes a shape with the right number of parts, of different sizes",
+   "suggests": "may count the parts and not compare them",
+   "next": "lay one part on another: do they match?"
+  },
+  "takes-the-squares-as-the-bottom": {
+   "looks": "says 1/6 because the piece covers 6 squares",
+   "suggests": "may take the size of the piece for the number of pieces",
+   "next": "ask: how many such pieces fill the whole sheet?"
+  },
+  "compares-with-the-rest": {
+   "looks": "counts how often the piece fits into the rest",
+   "suggests": "may leave the piece itself out",
+   "next": "count again, the piece too"
+  },
+  "doubts-equal-parts": {
+   "looks": "says you cannot tell though the parts are equal",
+   "suggests": "may think that only a drawing can tell",
+   "next": "draw it from the words"
+  },
+  "counts-only-one-number": {
+   "looks": "sees a 3 or a 4 and says 3/4",
+   "suggests": "may look at one number only",
+   "next": "say both numbers: how many in all, how many colored?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-part-does-it-cover",
+   "can": "size",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "cover",
+    "items": [
+     {
+      "id": "part",
+      "show": "A sheet has 32 small squares. One part of it covers 4 squares.",
+      "a": "1/8",
+      "no": {
+       "1/7": "compares-with-the-rest",
+       "1/9": "one-part-off"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 54 small squares. One part of it covers 6 squares.",
+      "a": "1/9",
+      "no": {
+       "1/6": "takes-the-squares-as-the-bottom",
+       "1/8": "compares-with-the-rest"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 21 small squares. One part of it covers 7 squares.",
+      "a": "1/3",
+      "no": {
+       "1/7": "takes-the-squares-as-the-bottom",
+       "1/4": "one-part-off"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 10 small squares. One part of it covers 5 squares.",
+      "a": "1/2",
+      "no": {
+       "1/5": "takes-the-squares-as-the-bottom",
+       "1/3": "one-part-off"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 56 small squares. One part of it covers 7 squares.",
+      "a": "1/8",
+      "no": {
+       "1/7": "takes-the-squares-as-the-bottom",
+       "1/9": "one-part-off"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 35 small squares. One part of it covers 7 squares.",
+      "a": "1/5",
+      "no": {
+       "1/7": "takes-the-squares-as-the-bottom",
+       "1/4": "compares-with-the-rest"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 30 small squares. One part of it covers 3 squares.",
+      "a": "1/10",
+      "no": {
+       "1/3": "takes-the-squares-as-the-bottom",
+       "1/9": "compares-with-the-rest"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 30 small squares. One part of it covers 10 squares.",
+      "a": "1/3",
+      "no": {
+       "1/10": "takes-the-squares-as-the-bottom",
+       "1/4": "one-part-off"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 45 small squares. One part of it covers 9 squares.",
+      "a": "1/5",
+      "no": {
+       "1/9": "takes-the-squares-as-the-bottom",
+       "1/6": "one-part-off"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 12 small squares. One part of it covers 3 squares.",
+      "a": "1/4",
+      "no": {
+       "1/3": "takes-the-squares-as-the-bottom",
+       "1/5": "one-part-off"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 24 small squares. One part of it covers 8 squares.",
+      "a": "1/3",
+      "no": {
+       "1/8": "takes-the-squares-as-the-bottom",
+       "1/2": "compares-with-the-rest"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 42 small squares. One part of it covers 7 squares.",
+      "a": "1/6",
+      "no": {
+       "1/7": "takes-the-squares-as-the-bottom",
+       "1/5": "compares-with-the-rest"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 10 small squares. One part of it covers 2 squares.",
+      "a": "1/5",
+      "no": {
+       "1/2": "takes-the-squares-as-the-bottom",
+       "1/4": "compares-with-the-rest"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 20 small squares. One part of it covers 4 squares.",
+      "a": "1/5",
+      "no": {
+       "1/4": "takes-the-squares-as-the-bottom",
+       "1/6": "one-part-off"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 36 small squares. One part of it covers 9 squares.",
+      "a": "1/4",
+      "no": {
+       "1/9": "takes-the-squares-as-the-bottom",
+       "1/5": "one-part-off"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 40 small squares. One part of it covers 4 squares.",
+      "a": "1/10",
+      "no": {
+       "1/4": "takes-the-squares-as-the-bottom",
+       "1/9": "compares-with-the-rest"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 20 small squares. One part of it covers 2 squares.",
+      "a": "1/10",
+      "no": {
+       "1/2": "takes-the-squares-as-the-bottom",
+       "1/9": "compares-with-the-rest"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 24 small squares. One part of it covers 4 squares.",
+      "a": "1/6",
+      "no": {
+       "1/4": "takes-the-squares-as-the-bottom",
+       "1/5": "compares-with-the-rest"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 20 small squares. One part of it covers 5 squares.",
+      "a": "1/4",
+      "no": {
+       "1/5": "takes-the-squares-as-the-bottom",
+       "1/3": "compares-with-the-rest"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 42 small squares. One part of it covers 6 squares.",
+      "a": "1/7",
+      "no": {
+       "1/6": "takes-the-squares-as-the-bottom",
+       "1/8": "one-part-off"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 36 small squares. One part of it covers 4 squares.",
+      "a": "1/9",
+      "no": {
+       "1/4": "takes-the-squares-as-the-bottom",
+       "1/8": "compares-with-the-rest"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 12 small squares. One part of it covers 2 squares.",
+      "a": "1/6",
+      "no": {
+       "1/2": "takes-the-squares-as-the-bottom",
+       "1/5": "compares-with-the-rest"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 50 small squares. One part of it covers 5 squares.",
+      "a": "1/10",
+      "no": {
+       "1/5": "takes-the-squares-as-the-bottom",
+       "1/9": "compares-with-the-rest"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 32 small squares. One part of it covers 8 squares.",
+      "a": "1/4",
+      "no": {
+       "1/8": "takes-the-squares-as-the-bottom",
+       "1/5": "one-part-off"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 16 small squares. One part of it covers 8 squares.",
+      "a": "1/2",
+      "no": {
+       "1/8": "takes-the-squares-as-the-bottom",
+       "1/3": "one-part-off"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 48 small squares. One part of it covers 6 squares.",
+      "a": "1/8",
+      "no": {
+       "1/7": "compares-with-the-rest",
+       "1/9": "one-part-off"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 40 small squares. One part of it covers 10 squares.",
+      "a": "1/4",
+      "no": {
+       "1/10": "takes-the-squares-as-the-bottom",
+       "1/5": "one-part-off"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 18 small squares. One part of it covers 6 squares.",
+      "a": "1/3",
+      "no": {
+       "1/6": "takes-the-squares-as-the-bottom",
+       "1/4": "one-part-off"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 27 small squares. One part of it covers 9 squares.",
+      "a": "1/3",
+      "no": {
+       "1/9": "takes-the-squares-as-the-bottom",
+       "1/4": "one-part-off"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 8 small squares. One part of it covers 4 squares.",
+      "a": "1/2",
+      "no": {
+       "1/4": "takes-the-squares-as-the-bottom",
+       "1/3": "one-part-off"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 54 small squares. One part of it covers 9 squares.",
+      "a": "1/6",
+      "no": {
+       "1/9": "takes-the-squares-as-the-bottom",
+       "1/5": "compares-with-the-rest"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 35 small squares. One part of it covers 5 squares.",
+      "a": "1/7",
+      "no": {
+       "1/5": "takes-the-squares-as-the-bottom",
+       "1/6": "compares-with-the-rest"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 6 small squares. One part of it covers 2 squares.",
+      "a": "1/3",
+      "no": {
+       "1/2": "takes-the-squares-as-the-bottom",
+       "1/4": "one-part-off"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 18 small squares. One part of it covers 2 squares.",
+      "a": "1/9",
+      "no": {
+       "1/2": "takes-the-squares-as-the-bottom",
+       "1/8": "compares-with-the-rest"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 48 small squares. One part of it covers 8 squares.",
+      "a": "1/6",
+      "no": {
+       "1/8": "takes-the-squares-as-the-bottom",
+       "1/7": "one-part-off"
+      }
+     },
+     {
+      "id": "part",
+      "show": "A sheet has 20 small squares. One part of it covers 10 squares.",
+      "a": "1/2",
+      "no": {
+       "1/10": "takes-the-squares-as-the-bottom",
+       "1/3": "one-part-off"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "does-it-show-three-fourths",
+   "can": "three",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "show",
+    "groups": {
+     "yes": "yes",
+     "no": "no",
+     "open": "you cannot tell"
+    },
+    "items": [
+     {
+      "t": "4 equal parts, 3 colored",
+      "g": "yes",
+      "e": {
+       "no": "misses-equal-ones",
+       "open": "doubts-equal-parts"
+      },
+      "w": "yes"
+     },
+     {
+      "t": "8 equal parts, 6 colored",
+      "g": "yes",
+      "e": {
+       "no": "misses-equal-ones",
+       "open": "doubts-equal-parts"
+      },
+      "w": "yes"
+     },
+     {
+      "t": "12 equal parts, 9 colored",
+      "g": "yes",
+      "e": {
+       "no": "misses-equal-ones",
+       "open": "doubts-equal-parts"
+      },
+      "w": "yes"
+     },
+     {
+      "t": "16 equal parts, 12 colored",
+      "g": "yes",
+      "e": {
+       "no": "misses-equal-ones",
+       "open": "doubts-equal-parts"
+      },
+      "w": "yes"
+     },
+     {
+      "t": "20 equal parts, 15 colored",
+      "g": "yes",
+      "e": {
+       "no": "misses-equal-ones",
+       "open": "doubts-equal-parts"
+      },
+      "w": "yes"
+     },
+     {
+      "t": "24 equal parts, 18 colored",
+      "g": "yes",
+      "e": {
+       "no": "misses-equal-ones",
+       "open": "doubts-equal-parts"
+      },
+      "w": "yes"
+     },
+     {
+      "t": "28 equal parts, 21 colored",
+      "g": "yes",
+      "e": {
+       "no": "misses-equal-ones",
+       "open": "doubts-equal-parts"
+      },
+      "w": "yes"
+     },
+     {
+      "t": "32 equal parts, 24 colored",
+      "g": "yes",
+      "e": {
+       "no": "misses-equal-ones",
+       "open": "doubts-equal-parts"
+      },
+      "w": "yes"
+     },
+     {
+      "t": "36 equal parts, 27 colored",
+      "g": "yes",
+      "e": {
+       "no": "misses-equal-ones",
+       "open": "doubts-equal-parts"
+      },
+      "w": "yes"
+     },
+     {
+      "t": "40 equal parts, 30 colored",
+      "g": "yes",
+      "e": {
+       "no": "misses-equal-ones",
+       "open": "doubts-equal-parts"
+      },
+      "w": "yes"
+     },
+     {
+      "t": "44 equal parts, 33 colored",
+      "g": "yes",
+      "e": {
+       "no": "misses-equal-ones",
+       "open": "doubts-equal-parts"
+      },
+      "w": "yes"
+     },
+     {
+      "t": "48 equal parts, 36 colored",
+      "g": "yes",
+      "e": {
+       "no": "misses-equal-ones",
+       "open": "doubts-equal-parts"
+      },
+      "w": "yes"
+     },
+     {
+      "t": "4 equal parts, 1 colored",
+      "g": "no",
+      "e": {
+       "yes": "counts-the-white-parts",
+       "open": "doubts-equal-parts"
+      }
+     },
+     {
+      "t": "7 equal parts, 3 colored",
+      "g": "no",
+      "e": {
+       "yes": "compares-the-two-parts",
+       "open": "doubts-equal-parts"
+      }
+     },
+     {
+      "t": "8 equal parts, 4 colored",
+      "g": "no",
+      "e": {
+       "yes": "counts-only-one-number",
+       "open": "doubts-equal-parts"
+      }
+     },
+     {
+      "t": "6 equal parts, 3 colored",
+      "g": "no",
+      "e": {
+       "yes": "counts-only-one-number",
+       "open": "doubts-equal-parts"
+      }
+     },
+     {
+      "t": "8 equal parts, 3 colored",
+      "g": "no",
+      "e": {
+       "yes": "counts-only-one-number",
+       "open": "doubts-equal-parts"
+      }
+     },
+     {
+      "t": "12 equal parts, 3 colored",
+      "g": "no",
+      "e": {
+       "yes": "counts-only-one-number",
+       "open": "doubts-equal-parts"
+      }
+     },
+     {
+      "t": "14 equal parts, 6 colored",
+      "g": "no",
+      "e": {
+       "yes": "compares-the-two-parts",
+       "open": "doubts-equal-parts"
+      }
+     },
+     {
+      "t": "12 equal parts, 8 colored",
+      "g": "no",
+      "e": {
+       "yes": "wrong-group",
+       "open": "doubts-equal-parts"
+      }
+     },
+     {
+      "t": "16 equal parts, 8 colored",
+      "g": "no",
+      "e": {
+       "yes": "wrong-group",
+       "open": "doubts-equal-parts"
+      }
+     },
+     {
+      "t": "16 equal parts, 4 colored",
+      "g": "no",
+      "e": {
+       "yes": "counts-the-white-parts",
+       "open": "doubts-equal-parts"
+      }
+     },
+     {
+      "t": "5 equal parts, 4 colored",
+      "g": "no",
+      "e": {
+       "yes": "counts-only-one-number",
+       "open": "doubts-equal-parts"
+      }
+     },
+     {
+      "t": "10 equal parts, 3 colored",
+      "g": "no",
+      "e": {
+       "yes": "counts-only-one-number",
+       "open": "doubts-equal-parts"
+      }
+     },
+     {
+      "t": "4 parts, some large, some small, 3 colored",
+      "g": "open",
+      "e": {
+       "yes": "counts-the-parts-only",
+       "no": "counts-the-parts-only"
+      }
+     },
+     {
+      "t": "4 parts, some large, some small, 1 colored",
+      "g": "open",
+      "e": {
+       "yes": "wrong-group",
+       "no": "counts-the-parts-only"
+      }
+     },
+     {
+      "t": "8 parts, some large, some small, 6 colored",
+      "g": "open",
+      "e": {
+       "yes": "counts-the-parts-only",
+       "no": "counts-the-parts-only"
+      }
+     },
+     {
+      "t": "4 parts, some large, some small, 2 colored",
+      "g": "open",
+      "e": {
+       "yes": "wrong-group",
+       "no": "counts-the-parts-only"
+      }
+     },
+     {
+      "t": "12 parts, some large, some small, 9 colored",
+      "g": "open",
+      "e": {
+       "yes": "counts-the-parts-only",
+       "no": "counts-the-parts-only"
+      }
+     },
+     {
+      "t": "3 parts, some large, some small, 1 colored",
+      "g": "open",
+      "e": {
+       "yes": "wrong-group",
+       "no": "counts-the-parts-only"
+      }
+     },
+     {
+      "t": "8 parts, some large, some small, 3 colored",
+      "g": "open",
+      "e": {
+       "yes": "wrong-group",
+       "no": "counts-the-parts-only"
+      }
+     },
+     {
+      "t": "5 parts, some large, some small, 4 colored",
+      "g": "open",
+      "e": {
+       "yes": "wrong-group",
+       "no": "counts-the-parts-only"
+      }
+     },
+     {
+      "t": "16 parts, some large, some small, 12 colored",
+      "g": "open",
+      "e": {
+       "yes": "counts-the-parts-only",
+       "no": "counts-the-parts-only"
+      }
+     },
+     {
+      "t": "6 parts, some large, some small, 3 colored",
+      "g": "open",
+      "e": {
+       "yes": "wrong-group",
+       "no": "counts-the-parts-only"
+      }
+     },
+     {
+      "t": "20 parts, some large, some small, 15 colored",
+      "g": "open",
+      "e": {
+       "yes": "counts-the-parts-only",
+       "no": "counts-the-parts-only"
+      }
+     },
+     {
+      "t": "7 parts, some large, some small, 3 colored",
+      "g": "open",
+      "e": {
+       "yes": "wrong-group",
+       "no": "counts-the-parts-only"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "fourths-that-look-different",
+   "can": "shape",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "Is the triangle as much as the small square?",
+      "test": "cut the triangle from the middle of its slanted side straight to the middle of its longer straight edge; turn the small bit and lay both on the square"
+     },
+     {
+      "q": "Are all four really fourths?",
+      "test": "fold the sheet down the middle: the squares together cover as much as the triangles together, and each pair is a pair of equals"
+     },
+     {
+      "q": "A friend says the triangles are bigger, they are longer. Is that so?",
+      "test": "cut the triangle from the middle of its slanted side straight to the middle of its longer straight edge; turn the small bit and lay both on the square"
+     }
+    ]
+   },
+   "materials": "two square sheets of paper of the same size | pencil | blunt scissors",
+   "setup": "fold one sheet in half and open it; cut along the fold | cut one half into two small squares | cut the other half from corner to corner into two triangles | the other sheet stays whole, to lay the pieces on",
+   "ask": "your child lays the four pieces on the whole sheet, until it is covered | ask: {q} | let your child find a way to test it | one test: {test} | answer: each piece is one fourth: four pieces, all with the same amount of paper",
+   "watch": [
+    {
+     "see": "cuts and lays pieces on each other to compare",
+     "means": "may know that equal means the same amount",
+     "next": "ask: can you cut a sheet into fourths in one more way?"
+    },
+    {
+     "see": "says no, they do not look alike",
+     "means": "may take equal for the same shape",
+     "next": "do the test together"
+    },
+    {
+     "see": "says yes at once because there are four pieces",
+     "means": "right here, but the reason would fail for uneven pieces",
+     "next": "cut a sheet into four uneven pieces: are those fourths too?"
+    },
+    {
+     "see": "the pieces do not fit quite",
+     "means": "cutting by hand does that",
+     "next": "a hair off does not matter"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down"
+  },
+  {
+   "id": "what-does-each-number-count",
+   "can": "number",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "says": "In 5/8, the 8 tells how many parts are white.",
+      "a": "no: the 8 counts all the parts, the colored ones too; 3 are white"
+     },
+     {
+      "says": "In 3/4, the 3 tells how many parts we mean.",
+      "a": "yes"
+     },
+     {
+      "says": "This sheet has four parts, so each part is one fourth, even if one is huge.",
+      "a": "no: only four equal parts are fourths"
+     },
+     {
+      "says": "Six parts of eight equal ones and three parts of four equal ones can be the same amount.",
+      "a": "yes, of the same sheet: each fourth is two eighths"
+     },
+     {
+      "says": "In 2/6, you may color any two of the six parts.",
+      "a": "yes: all six are equal, so it does not matter which"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read it out as if you had heard it somewhere, no hint in your face",
+   "ask": "say: somebody told me: {says} | ask: is that so? draw something that shows it | answer: {a} | then your child makes up one for you, right or wrong",
+   "watch": [
+    {
+     "see": "draws it, counts, and then decides",
+     "means": "may have a way to check",
+     "next": "ask for a second drawing that shows the same"
+    },
+    {
+     "see": "answers yes or no without a reason",
+     "means": "could be luck: only two answers",
+     "next": "ask: how would you show it to somebody who does not believe you?"
+    },
+    {
+     "see": "takes the bottom number for the white parts",
+     "means": "a common slip",
+     "next": "color some parts, then count all of them together"
+    },
+    {
+     "see": "draws uneven parts",
+     "means": "drawing by hand does that",
+     "next": "ask: how did you mean them?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "naming a colored part": "introduction-fractions-equal-parts",
+  "comparing 1/8 and 1/4": "comparing-unit-fractions"
+ },
+ "sources": [
+  "https://merga.net.au/wp-content/uploads/DOCS/common/Uploaded%20files/Annual%20Conference%20Proceedings/2005%20Annual%20Conference%20Proceedings/Mitchell%20RP612005.pdf",
+  "https://www.e-iji.net/dosyalar/iji_2019_2_26.pdf"
+ ],
+ "lines": {
+  "cover.part": "What part of the sheet is it?",
+  "cover.part.why": "ask how many such parts fill the whole sheet; that is the bottom number | for example: 24 squares, 6 in one part: 4 parts fill the sheet, so one part is 1/4",
+  "show": "Is exactly 3/4 of the sheet colored?",
+  "show.yes": "put the parts into 4 equal groups: 3 of the 4 groups are colored",
+  "show.no": "the parts are equal, but the colored ones are not 3 out of every 4",
+  "show.open": "the parts are not equal, so counting them does not tell how much is colored; you would have to measure"
+ }
+}

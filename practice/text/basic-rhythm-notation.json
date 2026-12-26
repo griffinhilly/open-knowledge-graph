@@ -1,0 +1,105 @@
+{
+ "title": "Reading rhythm notes",
+ "intro": "Your child is learning that the shape of a note shows how long the sound lasts compared with the others. A beat can be clapped, tapped, nodded or felt, so nobody has to hear it.",
+ "errors": {
+  "one-step-off": {
+   "means": "Your child may be mixing up neighbors, one twice or half as long as the other. Their shapes differ in one thing only.",
+   "next": "Look at the head, then for a stem, then for a flag."
+  },
+  "mixes-up-lengths": {
+   "means": "These notes are far apart in length. They may be new to your child.",
+   "next": "Put four quarter notes under a whole note and count."
+  },
+  "counts-the-notes": {
+   "means": "Your child may be counting notes, not beats. A half note is one sign but takes two beats.",
+   "next": "Put a finger down for each beat, not for each note."
+  },
+  "counts-the-last-one-in": {
+   "means": "Your child has found where the last note ends.",
+   "next": "Ask, \"When does it begin?\""
+  },
+  "wrong-group": {
+   "means": "Your child may have lost count.",
+   "next": "Count again slowly, tapping each beat."
+  }
+ },
+ "tasks": {
+  "which-note-is-it": {
+   "title": "Which note is it?",
+   "about": "This checks whether your child can tell whole, half, quarter and eighth notes by shape and by length."
+  },
+  "where-does-the-last-one-begin": {
+   "title": "Where does it begin?",
+   "about": "This checks whether your child can count on which beat a note begins."
+  },
+  "write-down-what-i-play": {
+   "title": "Write down my rhythm",
+   "materials": "Paper and pencil. Or four cards, each with one of the four note shapes, for a child who would rather not write.",
+   "setup": "Count to four softly and evenly, again and again. Keep the beat with a foot or a hand.",
+   "say": "Hum, or slide a finger along the table, for {row}. It goes: {c}. Clapping does not show how long a sound lasts, so hum it, sing it on la or draw it out with your hand. Play it as often as your child asks. Your child writes the notes, or puts down cards with the four shapes. Then your child plays you one, and you write.",
+   "watch": [
+    {
+     "see": "Writes the right shapes.",
+     "means": "Your child hears or sees lengths and knows the signs.",
+     "next": "Make a row with one more note."
+    },
+    {
+     "see": "Writes the right number of notes, all alike.",
+     "means": "Your child notices how many, not yet how long.",
+     "next": "Do only the longest one again and ask, \"How many beats does it go on?\""
+    },
+    {
+     "see": "Mixes up hollow and filled heads.",
+     "means": "The signs are still new.",
+     "next": "Lay the four shapes on the table, longest on the left."
+    },
+    {
+     "see": "Follows better with the eyes or the skin.",
+     "means": "That is just as good.",
+     "next": "Draw the length in the air, or tap it into your child's palm."
+    }
+   ],
+   "safety": "Play softly and not close to anybody’s ear."
+  },
+  "which-row-was-it": {
+   "title": "Which row was it?",
+   "materials": "Paper and pencil. Or note cards to lay out in rows, for a child who would rather not draw.",
+   "setup": "Your child draws three rows of notes: {a}; then {b}; then {c}.",
+   "say": "Check together that each row fills four beats. One of you chooses a row secretly and plays it: hum, sing, stroke the table or show it with a hand that travels. The other points to the row. Ask, \"Which beat gave it away?\" Change places. The player also makes a new row.",
+   "watch": [
+    {
+     "see": "Points and can tell why.",
+     "means": "Your child reads while the sound goes by.",
+     "next": "Make two rows that differ in one beat only."
+    },
+    {
+     "see": "Needs to hear it again.",
+     "means": "That is normal. Play it as often as you like.",
+     "next": "Keep the same speed."
+    },
+    {
+     "see": "Plays it unevenly.",
+     "means": "The beat may have slipped.",
+     "next": "One keeps the beat while the other plays."
+    },
+    {
+     "see": "Draws a row that does not fill four beats.",
+     "means": "It is a slip in adding.",
+     "next": "Write the beats under each note."
+    }
+   ],
+   "safety": "Play softly and not close to anybody’s ear."
+  }
+ },
+ "lines": {
+  "which": "A quarter note gets one beat here. Which note is meant? Tap one. Then tap the check mark.",
+  "which.w": "A whole note has a hollow head and no stem. It lasts four beats.",
+  "which.h": "A half note has a hollow head with a stem. It lasts two beats.",
+  "which.q": "A quarter note has a filled head with a plain stem. It lasts one beat.",
+  "which.e": "An eighth note has a filled head, a stem and one flag or beam. It lasts half a beat.",
+  "last": "A quarter note gets one beat, and the first note begins on beat 1. On which beat does the last note begin? Tap one. Then tap the check mark.",
+  "last.b2": "The notes before the last one fill one beat. Two eighth notes fill one beat together.",
+  "last.b3": "The notes before the last one fill two beats. A half note fills two beats by itself.",
+  "last.b4": "The notes before the last one fill three beats. Count the beats, not the notes."
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "title": "Sketching from life",
+ "intro": "Your child is learning that a sketch from life is a note made by looking. It keeps what they want to remember, and they decide what stays out.",
+ "errors": {
+  "detail-too-early": {
+   "means": "The most interesting thing catches the eye, so your child wants to begin there.",
+   "next": "Ask, \"Do you know yet how much room it gets?\""
+  },
+  "big-shape-too-late": {
+   "means": "Your child may take the big shape for granted.",
+   "next": "Ask, \"What will the details stand on?\""
+  },
+  "draws-everything": {
+   "means": "Your child may think that a good sketch is a full one.",
+   "next": "Ask, \"What do you need the sketch for?\""
+  },
+  "keeps-the-wrong-thing": {
+   "means": "Your child may find it pretty, though it does not help this use.",
+   "next": "Read the use again and ask, \"Which mark would you miss tomorrow?\""
+  }
+ },
+ "tasks": {
+  "early-or-later": {
+   "title": "Early or later?",
+   "about": "This checks whether your child can tell what comes early in a sketch and what can wait."
+  },
+  "what-is-the-note-for": {
+   "title": "What is the note for?",
+   "about": "This checks whether your child can choose what to keep for the use that the sketch is meant for."
+  },
+  "from-my-window": {
+   "title": "Sketch what you see",
+   "materials": "Paper and a pencil. A sheet with a hole cut in it, as a frame.",
+   "setup": "Sketch this: {what}. Your child sits comfortably, and there is no hurry.",
+   "say": "\"Only look at first. What do you see that you had not noticed before?\" Then say, \"Lightly now: {first}.\" Ask, \"Is this wider than that?\" Your child may hold up the pencil and measure along it. Then draw two or three details that this thing cannot do without. Write a word or an arrow where drawing is too slow. Ask, \"What did you leave out on purpose?\"",
+   "watch": [
+    {
+     "see": "Looks up again and again.",
+     "means": "Your child draws what is there.",
+     "next": "Ask, \"What surprised you?\""
+    },
+    {
+     "see": "Draws what one always draws, such as a house with a pointed roof.",
+     "means": "Your child is drawing from the head.",
+     "next": "Cover the paper and ask, \"What shape does this roof have?\""
+    },
+    {
+     "see": "Fills the page with one detail.",
+     "means": "It was the most interesting thing.",
+     "next": "It is a fine drawing. Make a second small one of the whole."
+    },
+    {
+     "see": "The thing moves or walks off.",
+     "means": "That is life.",
+     "next": "Begin the next one beside it. The first need not be finished."
+    },
+    {
+     "see": "Sees little or not at all.",
+     "means": "One can sketch by touch.",
+     "next": "Let one hand feel while the other one draws."
+    }
+   ],
+   "safety": "Keep the window closed or with a guard. Nobody climbs or leans on the sill. No strangers are drawn or photographed. A pet that sleeps is left in peace. The frame is cut with blunt scissors, sitting down."
+  },
+  "look-hide-draw": {
+   "title": "Look, hide, draw",
+   "materials": "Paper, a pencil and a cloth to cover the thing.",
+   "setup": "The thing is {thing}.",
+   "say": "\"Look at it in peace, as long as you like.\" Cover it, or your child turns around. \"Draw it from memory.\" Uncover it and ask, \"What is as you remembered? What did you never notice?\" Put those into the same sheet with another color. Cover it once more and draw it a second time. Ask, \"What did you do with your eyes the second time?\" You can do it, too, and compare what each of you missed.",
+   "watch": [
+    {
+     "see": "The second drawing holds more.",
+     "means": "Your child has learned how to look.",
+     "next": "Try it again tomorrow without a look first."
+    },
+    {
+     "see": "Cannot remember much.",
+     "means": "That is so for nearly everybody.",
+     "next": "Before covering, say three things aloud about it."
+    },
+    {
+     "see": "Is annoyed about the mistakes.",
+     "means": "Your child may take it for a test.",
+     "next": "Show what you missed yourself."
+    },
+    {
+     "see": "Describes it and does not draw.",
+     "means": "Looking is the skill here.",
+     "next": "You draw what your child says."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "when": "You sketch something from life and want all of it on the page. Does this come early, or can it wait? Tap one. Then tap the check mark.",
+  "when.e": "It is a big shape, a place or a comparison. All the rest finds its place by it.",
+  "when.l": "It is a small detail. It needs the big shapes first, and you may leave it out.",
+  "keep.build": "You make a small sketch as a note. What must be in it? Tap one. Then tap the check mark.",
+  "keep.build.why": "For building you need shape and sizes.",
+  "keep.find": "You make a small sketch as a note. What must be in it? Tap one. Then tap the check mark.",
+  "keep.find.why": "What one can see from far off shows the way.",
+  "keep.leaf": "You make a small sketch as a note. What must be in it? Tap one. Then tap the check mark.",
+  "keep.leaf.why": "Outline and edge tell one leaf from another.",
+  "keep.color": "You make a small sketch as a note. What must be in it? Tap one. Then tap the check mark.",
+  "keep.color.why": "A word such as orange, with an arrow, keeps the color.",
+  "keep.dog": "You make a small sketch as a note. What must be in it? Tap one. Then tap the check mark.",
+  "keep.dog.why": "The curl is what you want to keep.",
+  "keep.shadow": "You make a small sketch as a note. What must be in it? Tap one. Then tap the check mark.",
+  "keep.shadow.why": "Place and time are what you compare later.",
+  "keep.room": "You make a small sketch as a note. What must be in it? Tap one. Then tap the check mark.",
+  "keep.room.why": "Widths tell whether it fits.",
+  "keep.plant": "You make a small sketch as a note. What must be in it? Tap one. Then tap the check mark.",
+  "keep.plant.why": "Then the sketches can be compared.",
+  "keep.repair": "You make a small sketch as a note. What must be in it? Tap one. Then tap the check mark.",
+  "keep.repair.why": "The order of the blocks is what you need for building.",
+  "keep.mood": "You make a small sketch as a note. What must be in it? Tap one. Then tap the check mark.",
+  "keep.mood.why": "The empty space makes it look lonely.",
+  "keep.duck": "You make a small sketch as a note. What must be in it? Tap one. Then tap the check mark.",
+  "keep.duck.why": "When it moves, you begin the next small shape.",
+  "keep.tell": "You make a small sketch as a note. What must be in it? Tap one. Then tap the check mark.",
+  "keep.tell.why": "Without something beside it, nobody knows how big it is.",
+  "keep.cup": "You make a small sketch as a note. What must be in it? Tap one. Then tap the check mark.",
+  "keep.cup.why": "Shape and size tell this cup from others.",
+  "keep.cloud": "You make a small sketch as a note. What must be in it? Tap one. Then tap the check mark.",
+  "keep.cloud.why": "The shape tells which kind it is.",
+  "keep.game": "You make a small sketch as a note. What must be in it? Tap one. Then tap the check mark.",
+  "keep.game.why": "The places of the pieces are what you need.",
+  "keep.tree": "You make a small sketch as a note. What must be in it? Tap one. Then tap the check mark.",
+  "keep.tree.why": "The same shape can be compared again later.",
+  "keep.seat": "You make a small sketch as a note. What must be in it? Tap one. Then tap the check mark.",
+  "keep.seat.why": "The stage and the door show where your row is.",
+  "keep.fold": "You make a small sketch as a note. What must be in it? Tap one. Then tap the check mark.",
+  "keep.fold.why": "The folds and their order make the boat."
+ }
+}

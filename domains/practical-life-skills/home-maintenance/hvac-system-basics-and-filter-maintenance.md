@@ -18,59 +18,86 @@ status: validated
 # HVAC System Basics and Filter Maintenance
 
 ## Core Idea
-HVAC systems (heating, ventilation, air conditioning) maintain comfortable indoor temperature and air quality. The system includes a furnace, air conditioner, ductwork, and filters. Changing filters regularly is the most important homeowner task, improving air quality and efficiency while being simple and safe.
+HVAC is short for heating, ventilation and air conditioning: the machines that warm, cool and move the air in a building. In many homes the air goes round: a fan pulls it out of the rooms, a filter catches the dust, the machine warms or cools it, and ducts bring it back. A full filter or a blocked vent slows the air down, and then the rooms do not get warm or cool. Your job is to notice and to tell, a grown-up changes the filter with the system switched off, and a technician does the rest. Some homes have radiators, a stove or a heat pump instead.
 
 ## How It's Best Learned
-Locate your furnace, air handler, or HVAC unit. Identify the air filter and its size rating. Practice removing and installing a new filter under adult supervision. Set a reminder to check filters monthly.
+1. Go through your home with a grown-up. Look for places where air or warmth comes in: vents, radiators, a stove.
+2. Hold a strip of tissue paper a step away from a vent. Does the air blow or pull? Push nothing into it.
+3. Draw a map with arrows for the way of the air.
+4. Look for things in the way: a bed, a rug, toys. Move the light ones. A grown-up moves the heavy ones.
+5. On paper, draw two filters, one clean and one full of dust. Draw arrows for the air through each. Through which one does less air get, and what happens to the rooms?
+6. When a grown-up says that the filter is changed, write the date on the calendar.
+
+You open no furnace, panel or vent, and you keep away from the outdoor unit. Radiators and stoves can burn: look, do not touch.
+
+If a carbon monoxide alarm sounds: Everyone goes out to fresh air at once, also when nobody feels ill. Then call 911 from outside. Go back only when the responders say so.
+
+If there is a smell of gas (rotten eggs) or a hiss: Everyone goes out at once. Touch no switch, light no flame, use no phone inside. Call 911 or the gas company from well away outside. Go back only when they say so.
+
+If you are stuck, follow the air with your finger. Where does it go next?
 
 ## Common Misconceptions
-Filter changes are a professional job. (This is a simple five-minute task any homeowner can do.) All filters are the same. (Filters come in different sizes and efficiency ratings.)
+- "A higher number on the thermostat heats faster." Most systems are only on or off, so it just runs longer.
+- "The system blows in new air all the time." Mostly it is the air of the rooms, going round.
+- "Only a technician can change a filter." A grown-up at home can, with the system switched off. Children do not.
+- "All filters are the same." They have different sizes and are more or less dense. The old frame or the maker tells which one fits.
+- "You would smell carbon monoxide." It has no smell. Only an alarm finds it in time.
 
 ## Questions
 
 ```yaml
-- question: "A homeowner notices their home isn't heating well and energy bills have risen. They haven't changed the HVAC filter in 8 months. What is the most likely cause of both problems?"
+- question: "The rooms stay chilly and the furnace runs all day. Nobody has changed the filter for eight months. What should a grown-up check first?"
   type: multiple-choice
   options:
-    - "The furnace is too old and needs replacement"
-    - "A clogged filter is restricting airflow, making the blower work harder and reducing heating efficiency"
-    - "The thermostat is set too low"
-    - "HVAC filters only affect air quality, not heating performance"
+    - "Whether the furnace is too old and has to be replaced this week"
+    - "Whether the filter in its slot has by now filled up with dust"
+    - "Whether the thermostat is set to the highest number it can show"
+    - "Whether all windows are clean, so that more sunshine gets in"
   answer: 1
-  explanation: "A severely clogged filter restricts the airflow the blower pulls through the return duct. With less airflow, the system must run longer to reach the target temperature (higher energy bills), and less conditioned air reaches rooms (poor heating). The blower motor also works harder against the restriction, increasing wear. This is why filter changes — simple and inexpensive — are the single most impactful homeowner maintenance task."
+  explanation: "A full filter lets little air through, so the machine runs longer and less warm air reaches the rooms. A grown-up switches the system off and puts in a new one. If that does not help, a technician looks."
 
-- question: "Which part of the HVAC cycle does the air filter protect beyond just air quality?"
+- question: "The filter makes the air cleaner. What else does it do?"
   type: multiple-choice
   options:
-    - "It cools the refrigerant before it enters the compressor"
-    - "It captures particles before they can coat heating/cooling coils and clog the blower, preventing mechanical strain and overheating"
-    - "It regulates the thermostat signal to prevent overheating"
-    - "It adds humidity to the air before it reaches the ducts"
+    - "It cools the liquid in the unit that stands outdoors"
+    - "It keeps the dust out of the fan and out of the furnace"
+    - "It tells the thermostat when the room is warm enough"
+    - "It makes the air damp before it goes into the ducts"
   answer: 1
-  explanation: "The filter sits in the air return path — all air coming back from living spaces passes through it before reaching the mechanical components. Without a clean filter, dust coats the heating/cooling coils (reducing efficiency), clogs the blower wheel (straining the motor), and in severe cases can cause the heat exchanger to overheat (risking cracks that leak carbon monoxide) or cooling coils to freeze. Filter maintenance is equipment protection as much as air quality management."
+  explanation: "All air from the rooms goes through the filter first. Without it dust would settle on the fan and the coils, and the machine would work badly."
 
-- question: "A higher MERV-rated filter always provides better performance than a lower MERV-rated filter."
+- question: "The densest filter is the best one for every system."
   type: true-false
   answer: false
-  explanation: "Higher MERV filters capture smaller particles, which is better for air quality, but they also restrict airflow more because the denser filter material is harder for the blower to pull air through. An excessively high MERV filter in a system not designed for it can reduce airflow enough to cause the same problems as a clogged filter — strained motor, poor conditioning, and potentially frozen coils. For most homes, MERV 8–11 balances filtration effectiveness against airflow restriction."
+  explanation: "A very dense filter catches smaller dust, but it also holds back more air. Some systems cannot push enough air through it. The maker of the system says which kind fits."
 
-- question: "Changing an HVAC filter is a task that requires a professional and should not be attempted by a homeowner."
+- question: "A grown-up at home can change the filter without a technician."
   type: true-false
-  answer: false
-  explanation: "Filter changes are explicitly a homeowner task — a five-minute job that requires no tools or technical knowledge beyond locating the filter, noting its size (printed on the cardboard frame), and sliding in a replacement. This is one of the most common misconceptions that leads people to neglect the most important maintenance task. Professional servicing is needed for other HVAC work (refrigerant handling, coil cleaning, heat exchanger inspection), but not filter replacement."
+  answer: true
+  explanation: "The grown-up switches the system off, looks up the size on the old frame, slides the new one in with the arrow along the flow of the air, and switches it on again. Your part: write down the date when the grown-up tells you that it is done. Gas, wires and the inside of the machine are for a technician."
 
-- question: "How does a clogged HVAC filter lead to problems beyond just dirty air? Explain the chain of effects."
+- question: "How can a full filter make a room cold?"
   type: short-answer
-  answer: "A clogged filter restricts the airflow the blower pulls through the return duct. With less airflow, the blower motor works harder (higher energy use, increased wear), less conditioned air reaches rooms (poor heating or cooling), and mechanical components are stressed — insufficient airflow over heating coils can cause overheating and heat exchanger cracks (a carbon monoxide risk), while insufficient airflow over cooling coils can cause them to freeze. A simple dirty filter cascades into mechanical damage, safety risks, and efficiency loss."
-  explanation: "This cascade is why filter maintenance has an outsized impact relative to its simplicity. The filter is not just an air quality accessory — it is a critical component in the system's airflow and thermal management. Regular changes prevent a sequence of increasingly serious and expensive failures."
+  answer: "Little air gets through the full filter. So less warm air reaches the room, though the furnace runs."
+  explanation: "The fan works harder and the machine wears out sooner. It can even get too hot. That is why the filter is looked at each month. A furnace that burns gas or oil also needs a yearly check and a carbon monoxide alarm. If it sounds, everyone goes out at once and calls 911 from outside."
 ```
 
 ## Explainer
 
-**HVAC** stands for heating, ventilation, and air conditioning — three functions that are often handled by a single integrated system in a modern home. From your study of home structure and systems, you know that a house has mechanical systems running through it: electrical, plumbing, and HVAC. The HVAC system is how your home controls the temperature and air quality of every room through a network of **ducts** that deliver conditioned air and return stale air back to be treated again.
+HVAC stands for heating, ventilation and air conditioning. Ventilation means moving air.
 
-The basic cycle works like this: a **blower fan** inside the air handler draws air from the living space back through **return ducts** — the large grilles you see on walls or ceilings. That air passes through the **filter**, where particles are captured, then flows over the heating element (a gas burner or electric resistance coil) or cooling element (refrigerant coils that absorb heat), and is pushed through **supply ducts** back into each room. In summer, the system runs the compressor and refrigerant cycle to remove heat from indoor air; in winter, the furnace adds heat. The thermostat simply signals the system to run until the target temperature is reached, then shuts it off.
+Think of the air as a traveler that goes round and round. It leaves the room through a large grille. It goes through the filter and past the fan. It is warmed or cooled, and it comes back through ducts, which are pipes for air, and vents.
 
-The **air filter** is the single most important maintenance item because it protects both air quality and equipment. A dirty, clogged filter forces the blower to work harder to pull air through it, reducing airflow, straining the motor, and in severe cases causing the heat exchanger to overheat or the cooling coils to freeze. Most filters should be checked monthly and replaced every 1–3 months depending on household factors: a home with pets and allergies may need monthly changes; a small apartment with no pets might go 3 months. Filters are rated by **MERV** (Minimum Efficiency Reporting Value): higher MERV ratings capture smaller particles but also restrict airflow more. For most homes, MERV 8–11 strikes the right balance. Before buying a replacement, check the filter currently installed — its dimensions are printed on the cardboard frame.
+The filter is a frame with folded cloth or paper. It catches dust, so that the machine stays clean.
 
-Beyond filters, the main homeowner maintenance tasks are: keeping the area around the outdoor **condenser unit** (the large box outside) clear of vegetation and debris, ensuring supply and return vents inside the home are unblocked by furniture, and scheduling a professional tune-up every 1–2 years. A technician checks refrigerant levels, cleans coils, inspects the heat exchanger for cracks (a cracked heat exchanger can leak carbon monoxide), and tests electrical connections. HVAC systems typically last 15–25 years; regular maintenance is what gets you to the upper end of that range.
+In winter a furnace or a heat pump warms the air. In summer an air conditioner carries warmth from inside to the box outdoors. That is why the box blows out warm air.
+
+The thermostat is the switch. It compares the room with the number that was set. Too cold means on, and warm enough means off. A higher number does not heat faster. It only runs longer.
+
+A full filter, a sofa on a vent or too many closed vents slow the air. A grown-up looks at the filter each month when the system runs a lot.
+
+Whose job is what? You keep vents free, listen and tell. A grown-up switches the system off, changes the filter and keeps leaves and weeds away from the outdoor unit. A technician checks the machine, gas, wires and cooling liquid, best once a year.
+
+A furnace that burns gas or oil can make carbon monoxide, a gas that nobody can see or smell. So homes have alarms. If one sounds: Everyone goes out to fresh air at once, also when nobody feels ill. Then call 911 from outside. Go back only when the responders say so.
+
+Not every home has ducts. Radiators, stoves and warm floors do the job too.

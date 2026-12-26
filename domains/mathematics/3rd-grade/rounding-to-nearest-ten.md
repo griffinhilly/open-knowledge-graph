@@ -25,27 +25,36 @@ status: validated
 # Rounding to the Nearest Ten
 
 ## Core Idea
-Rounding to the nearest ten means replacing a number with the closest multiple of 10. For example, 47 rounds to 50 because 47 is closer to 50 than to 40. The rule: look at the ones digit — if it is 5 or more, round up; if it is 4 or fewer, round down. Numbers ending in exactly 5 round up by convention.
+The nearest ten is the ten with the shortest way from your number. 47 is 3 steps from 50 and 7 steps from 40, so 47 rounds to 50. For a quick way, look at the ones digit: with 1 to 4 you go to the ten below, with 6 to 9 to the ten above, and with 0 the number is a ten already and stays. A 5 lies in the middle, just as far from both tens, and people agreed to go up. One ten stands for many numbers: 75 to 84 all round to 80.
 
 ## How It's Best Learned
-Open number lines showing two neighboring tens with the target number placed between them make rounding visual. Students mark the number and identify which ten it is closer to. Avoid introducing the rule before the concept.
+1. Draw a line. Write 60 at one end and 70 at the other, and mark the middle, 65.
+2. Put 63 on the line. Count the steps to each end: 3 steps to 60 and 7 steps to 70. The shorter way goes to 60.
+3. Do it again with 118. It lies between 110 and 120.
+4. Take a number with a surprise. 297 lies between 290 and 300, so it rounds to 300.
+5. Go backward. Write all ten numbers that round to 80, from 75 to 84.
+6. Now try without a line and look at the ones digit.
+
+If you are stuck, say the two tens around the number. Then ask which way is shorter.
 
 ## Common Misconceptions
-- Students sometimes round down when the ones digit is 5 (should round up).
-- Rounding 95 to the nearest ten produces 100, not 90 — students may be surprised the digit in the tens place changes.
+- You may think that a number that begins with the same digits must be nearest. But 268 is nearer to 270 than 275 is. Count the steps.
+- You may think that 95 rounds to 90 because the 9 must stay. 95 lies between 90 and 100, right in the middle. By the agreement it goes to 100.
+- You may think that 5 is nearer to the ten above. It is just as far from both, and going up is an agreement.
+- You may think that a long number needs more work. For 4,268 only the two tens around it matter: 4,260 and 4,270.
 
 ## Questions
 
 ```yaml
-- question: "A student is rounding 95 to the nearest ten. She reasons: 'the tens digit is 9, so I keep the tens digit and change the ones digit to 0 — the answer is 90.' What is wrong with this reasoning?"
+- question: "Mia rounds 95 to the nearest ten. She says: the 9 must stay, so it is 90. What is right?"
   type: multiple-choice
   options:
-    - "Nothing — 90 is the correct answer"
-    - "She should round to 100 because the ones digit is 5, so she rounds up, which carries into the hundreds place"
-    - "She should always round to the lower ten when the tens digit is 9"
-    - "95 cannot be rounded because it ends in 5"
-  answer: 1
-  explanation: "Rounding means finding the closest multiple of 10. On a number line, 95 sits exactly halfway between 90 and 100. By convention, when a number is exactly halfway, we round up — so 95 rounds to 100. Mechanically: the ones digit is 5, so round up. 'Rounding up' from 95 means the ones digit becomes 0 and the tens digit increases by 1 — but 9 tens + 1 = 10 tens, which carries into the hundreds place, giving 100. The tens digit does change in this case."
+    - "100, since 95 is in the middle and we agreed to go up"
+    - "90, because the first digit of a number must always stay the same"
+    - "90, because 95 is nearer to 90 than it is to 100"
+    - "95, because a number that ends in 5 cannot be rounded"
+  answer: 0
+  explanation: "95 is 5 steps from 90 and 5 steps from 100. It is in the middle, and people agreed to go up from there. So it rounds to 100, and the first digit changes."
 
 - question: "A student rounds every number in this list to the nearest ten: 23, 45, 78, 51, 95. Which numbers round to 50?"
   type: multiple-choice
@@ -55,31 +64,37 @@ Open number lines showing two neighboring tens with the target number placed bet
     - "45, 51, and 23"
     - "51 only"
   answer: 1
-  explanation: "45 rounds up to 50 (ones digit is 5, round up). 51 rounds down to 50 (ones digit is 1, less than 5, so round down to the lower ten, which is 50). 23 rounds to 20 (ones digit 3, round down). 78 rounds to 80 (ones digit 8, round up). 95 rounds to 100 (ones digit 5, round up — carries into hundreds). So both 45 and 51 round to 50."
+  explanation: "45 is right in the middle, so it goes up to 50. 51 is only 1 step from 50, so it rounds to 50 too. 23 goes to 20, 78 goes to 80 and 95 goes to 100."
 
-- question: "The rule 'if the ones digit is 5 or more, round up' is just a trick teachers invented — it has no mathematical reason behind it."
+- question: "45 rounds to 50 because 45 is nearer to 50 than to 40."
   type: true-false
   answer: false
-  explanation: "The rule follows directly from measuring distance on the number line. Any number with a ones digit of 5–9 is at least halfway from the lower ten to the upper ten, meaning the upper ten is as close or closer. The ones digit tells you exactly how far you've traveled past the lower ten: a ones digit of 5 means exactly halfway (round up by convention); 6–9 means past halfway (upper ten is closer). The rule is a shortcut for this distance logic, not an arbitrary convention."
+  explanation: "45 is 5 steps from 40 and 5 steps from 50, so it is just as near to both. People agreed to go up from the middle, so that everybody gets the same answer."
 
 - question: "47 is closer to 50 than to 40 on the number line."
   type: true-false
   answer: true
-  explanation: "47 is 7 units above 40 and only 3 units below 50. Since 3 < 7, 47 is closer to 50 — so it rounds up to 50. The ones digit of 7 confirms this: any ones digit of 5 or more means the number is at least halfway to the upper ten, so the upper ten is closer."
+  explanation: "47 is 7 steps from 40 and only 3 steps from 50. The shorter way goes to 50, so 47 rounds to 50."
 
-- question: "Why does looking at the ones digit tell you which ten to round to?"
+- question: "Why does the ones digit tell you which ten to round to?"
   type: short-answer
-  answer: "The ones digit tells you how far the number has traveled past the lower ten. If the ones digit is 0–4, you haven't reached the halfway point (5), so the lower ten is closer and you round down. If the ones digit is 5–9, you're at or past the halfway point, so the upper ten is as close or closer and you round up. The ones digit is a shortcut for measuring distance between two neighboring tens."
-  explanation: "Understanding the ones digit as a distance measure — not just a digit to look up in a rule — is what lets students handle edge cases like 95 correctly. Rather than memorizing exceptions, they can reason: 95 is 5 past 90 and only 5 below 100 — equidistant, so by convention round up to 100."
+  answer: "The ones digit tells how many steps the number is past the ten below. With 1, 2, 3 or 4 it is before the middle, so the ten below is nearer. With 6, 7, 8 or 9 it is past the middle, so the ten above is nearer. With 5 it is in the middle, and people agreed to go up. With 0 it is a ten already."
+  explanation: "Think of a line from 40 to 50 with the middle at 45. The ones digit shows where you stand on it."
 ```
 
 ## Explainer
 
-Rounding is about choosing the best approximate value for a number when you do not need or want an exact answer. Every whole number lives between two neighboring multiples of ten. The number 47, for example, sits between 40 and 50. Rounding to the nearest ten means picking whichever of those two neighbors is closer. Because 47 is 7 away from 40 but only 3 away from 50, it is closer to 50 — so it rounds to 50. Your prerequisite knowledge of the **number line** makes this visual: place 47 on a number line with 40 on the left and 50 on the right, and you can see it is nearer the right.
+A round number is easier to say and to use. You might say "about 50 people" instead of "47 people".
 
-The ones digit is your shortcut for making that distance judgment without actually measuring. The ones digit tells you how far you have traveled *past* the lower ten. A ones digit of 0, 1, 2, 3, or 4 means you are less than halfway to the next ten — so the lower ten is closer, and you round down. A ones digit of 5, 6, 7, 8, or 9 means you are at least halfway — so the upper ten is closer (or equally close), and you round up. The rule "5 and above round up" is not arbitrary; it follows directly from measuring distance.
+Every number that is not a ten lies between two tens. 47 lies between 40 and 50. Count the steps. It is 7 steps back to 40 and 3 steps on to 50. The shorter way wins, so 47 rounds to 50. Now try 43. It is 3 steps to 40 and 7 steps to 50, so 43 rounds to 40.
 
-Place value — your main prerequisite — is what the rounding result is built from. When you round 47 to 50, you are changing the ones digit to 0 and increasing the tens digit by 1. When you round 43 to 40, you are changing the ones digit to 0 and keeping the tens digit the same. The tens digit is the only digit that matters in the result; all smaller digits become zero. This is exactly what "rounding to the nearest ten" means: you are replacing a precise number with the closest number that has a zero in the ones place.
+The ones digit tells you the steps from the ten below, so it gives you a quick way. 1, 2, 3 and 4 are before the middle. 6, 7, 8 and 9 are past it.
 
-One edge case deserves attention: what happens when rounding causes the tens digit to change in an unexpected way? Consider 95. The ones digit is 5, so you round up. The next ten up from 95 is 100, so 95 rounds to 100, not 90. The tens digit becomes 10, which carries over into a new hundreds digit. This surprises students, but the number line confirms it: 95 is exactly halfway between 90 and 100, and by convention we choose the upper neighbor. The same carry mechanism you know from addition applies here too.
+5 is right in the middle. 45 is 5 steps from 40 and 5 steps from 50, so measuring cannot decide. People agreed to go up, so that everybody gets the same answer. 45 rounds to 50.
+
+Here is a surprise. 297 is 3 steps from 300 and 7 steps from 290. It rounds to 300, and all its digits change.
+
+Long numbers work the same way. 4,268 lies between 4,260 and 4,270, and it rounds to 4,270. The 4 and the 2 have no say.
+
+Now go backward. Which whole numbers round to 80? They are 75, 76, 77, 78, 79, 80, 81, 82, 83 and 84. Ten numbers share one round name. So when you hear "about 80", it may be any of these.
 

@@ -1,0 +1,113 @@
+{
+ "title": "Making clear who \"it\" or \"they\" means",
+ "intro": "Your child is learning that a pronoun points back to somebody or something, and that a reader must be able to find it without guessing.",
+ "errors": {
+  "does-not-see-the-second": {
+   "means": "The first picture in your child's head may hide the other one.",
+   "next": "Ask, \"Could it also be the other one?\" Then draw it."
+  },
+  "fills-the-gap": {
+   "means": "Your child may fill in the missing thing without noticing, as we all do in talk.",
+   "next": "Say, \"Put your finger on the word that it means.\""
+  },
+  "sees-trouble-everywhere": {
+   "means": "Your child may count the nouns and not ask for the sense.",
+   "next": "Ask, for example, \"Can a gate run to a dog?\""
+  },
+  "nearest-noun": {
+   "means": "The nearest noun is often right, but not always.",
+   "next": "Put it in place of the pronoun, read it, and ask, \"Does it make sense?\""
+  },
+  "first-noun": {
+   "means": "The first noun is often right, but not always.",
+   "next": "Put it in place of the pronoun, read it, and ask, \"Does it make sense?\""
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups are not clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "taps-another-word": {
+   "means": "Your child may be guessing, or may not know the question yet.",
+   "next": "Read the sentence aloud and ask the question again, word by word."
+  }
+ },
+ "tasks": {
+  "can-you-tell-for-sure": {
+   "title": "Can you tell for sure?",
+   "about": "This checks whether your child can judge if a reader can tell what a pronoun means."
+  },
+  "what-does-it-mean-here": {
+   "title": "What does it mean here?",
+   "about": "This checks whether your child can find what a pronoun means by the sense of the sentence."
+  },
+  "two-ways-to-mend-it": {
+   "title": "Two ways to mend it",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this sentence: {l}",
+   "say": "Ask, \"What happened?\" You say one thing that it could mean, and your child finds the other. Your child writes the sentence once so that only the first meaning fits, and once so that only the second does. One way: {a} The other: {b}. Ask, \"What did you do: name it again, turn it round, or let the person speak?\" Then ask, \"Which one sounds best?\"",
+   "watch": [
+    {
+     "see": "Says that everybody knows what is meant.",
+     "means": "The writer always knows, but the reader was not there.",
+     "next": "Say, \"Draw both.\" Then ask, \"Which one did I see?\""
+    },
+    {
+     "see": "Names each thing each time.",
+     "means": "That is clear, and a little stiff.",
+     "next": "Ask, \"Where could a pronoun come back without trouble?\""
+    },
+    {
+     "see": "Uses the words of the speaker.",
+     "means": "That is often the shortest way.",
+     "next": "Show the marks for speech."
+    },
+    {
+     "see": "Asks why the sentence says \"they\" for Alex.",
+     "means": "Some people use \"they\" for themselves. It can also mean one person whom you do not know.",
+     "next": "Say so plainly. Using the name again makes it clear."
+    }
+   ]
+  },
+  "who-is-they": {
+   "title": "Who is \"they\"?",
+   "materials": "You need nothing.",
+   "setup": "Say this fast, as if you were on the phone: \"{b}\"",
+   "say": "Say, \"You are the listener. Ask me all that is not clear.\" For example: {q} You make up the answers. Then your child tells the whole story again so that somebody who was not there can follow. Ask, \"How many pronouns could stay?\" Then your child phones you with a riddle of that kind.",
+   "values": {
+    "where? who said it? what was closed? who gave what to whom?": "Where? Who said it? What was closed? Who gave what to whom?",
+    "who took what? what broke? who had to do what?": "Who took what? What broke? Who had to do what?",
+    "who told whom? what was it? whose was it?": "Who told whom? What was it? Whose was it?"
+   },
+   "watch": [
+    {
+     "see": "Fills it in without asking.",
+     "means": "We all do that in talk.",
+     "next": "Ask, \"How do you know?\" Then give another answer."
+    },
+    {
+     "see": "Keeps some pronouns.",
+     "means": "That is good. Once somebody is named, a pronoun is fine.",
+     "next": "Ask, \"When does it get unclear again?\""
+    },
+    {
+     "see": "Uses only names.",
+     "means": "That is clear, but heavy.",
+     "next": "Read it aloud and change two back."
+    },
+    {
+     "see": "Laughs at a mix-up that comes out.",
+     "means": "Your child may enjoy how much hangs on one small word.",
+     "next": "Write the funniest one down."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "clear": "What does the word in capitals mean? Can you tell for sure? Tap one. Then tap the check mark.",
+  "clear.c": "Only one person or thing named before it makes sense in its place.",
+  "clear.t": "Put either one in its place. Both make sense.",
+  "clear.n": "Put your finger on the word it means. It is not there, so you can only guess.",
+  "find": "Tap the word that the pronoun in capitals stands for. Then tap the check mark.",
+  "find.why": "Put this word in place of the pronoun. Only then does the sentence make sense."
+ }
+}

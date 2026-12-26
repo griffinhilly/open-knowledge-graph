@@ -18,29 +18,40 @@ status: validated
 # Flexibility and Brittleness
 
 ## Core Idea
-Flexibility is how easily a material bends without breaking. Brittleness is the opposite — a brittle material breaks or shatters instead of bending. A rubber band is flexible: you can stretch and bend it many times and it bounces back. A cracker is brittle: bend it and it snaps in half. Most materials fall somewhere between very flexible and very brittle. Knowing whether a material is flexible or brittle helps you predict how it will behave when force is applied to it.
+Flexibility is how easily a material bends without breaking. Brittleness is the opposite — a brittle material breaks or shatters instead of bending. A rubber band is flexible: it bends and springs back. A strip of foil is flexible too: it bends and stays bent. Neither one breaks. A cracker is brittle: bend it and it snaps in half. Most materials fall somewhere between very flexible and very brittle. Knowing whether a material is flexible or brittle helps you predict how it will behave when force is applied to it.
 
 ## How It's Best Learned
-Give students a variety of materials to bend: a rubber band, a pipe cleaner, a dry spaghetti noodle, a plastic ruler, a wooden popsicle stick, and a cracker. Have them rank materials from most flexible to most brittle and discuss which ones bounced back to their original shape and which ones broke.
+First rule: bend only soft things with your hands. Sticks, rulers, dry pasta, glass and hard plastic snap, and bits can fly into an eye.
+
+1. Bend these slowly, low over the table, then let go: a strip of foil, a sponge, a sheet of paper, a roll of playdough.
+2. Sort them: springs back, stays bent, comes back a little.
+3. Take a fresh slice of bread and one that has dried for two days. Bend the fresh one. Lay a napkin over the dry one and press it on a plate: it cracks.
+4. Talk about things you do not test: chalk, a window pane, a steel cable, an icicle. Would each bend, stay bent or break?
+5. Look for jobs. Where must a thing bend, and where should it break?
+
+Stuck? Ask only: is there a bend or a crack?
+
+Keep your face back and your hands low. Test food is not eaten. Wash hands. Small bits are a choking risk for a child under 3 or one who mouths things. No rubber band goes near a face.
 
 ## Common Misconceptions
 - Thinking flexible materials are always weak (steel cables are flexible and extremely strong).
 - Believing brittle materials are always hard (a dry leaf is brittle but not hard).
 - Assuming flexibility means the material will return to its original shape (some bend and stay bent).
-- Confusing softness with flexibility — a sponge is soft but does not bend the way a wire does.
+- Thinking soft and flexible are the same (a steel spring is flexible and not soft; a dry leaf is soft to scratch and not flexible).
+- Thinking a material always behaves in one way (fresh bread bends, dry bread cracks).
 
 ## Questions
 
 ```yaml
-- question: "You try to bend a dry spaghetti noodle and it snaps in half. What property does this demonstrate?"
+- question: "A cook bends a dry noodle, and it snaps. Which property is that?"
   type: multiple-choice
   options:
-    - "Flexibility — the noodle bent before it broke"
-    - "Brittleness — the noodle broke instead of bending"
-    - "Hardness — the noodle resisted your force"
-    - "Strength — the noodle was too strong to bend"
+    - "Flexibility: it bent well before it broke"
+    - "Brittleness: it broke and did not bend"
+    - "Hardness: it pushed back against the hand"
+    - "Strength: it was far too strong to be bent"
   answer: 1
-  explanation: "The dry spaghetti noodle is brittle. When you applied force, it broke instead of bending. A flexible material would have curved without snapping. Brittleness means a material fractures under stress rather than deforming."
+  explanation: "A brittle thing cracks after hardly any bending. A cooked noodle is flexible: it bends without breaking."
 
 - question: "All flexible materials will return to their original shape after being bent."
   type: true-false
@@ -55,12 +66,12 @@ Give students a variety of materials to bend: a rubber band, a pipe cleaner, a d
 
 ## Explainer
 
-Pick up a rubber band and bend it. It curves easily and springs right back. Now pick up a dry cracker and try to bend it. It snaps. These two materials respond to force in completely different ways, and the properties that describe this difference are **flexibility** and **brittleness**.
+Bend a sponge: it curves and springs right back. Now lay a dry cracker on a plate, put a napkin over it and press: it cracks. These two materials respond to force in completely different ways, and the properties that describe this difference are **flexibility** and **brittleness**.
 
 A **flexible** material bends without breaking. Rubber bands, plastic bags, fabric, and copper wire are all flexible. You can curve, twist, or fold them, and they either bounce back to their original shape or stay in the new shape — but they do not snap. Some flexible materials are **elastic**, meaning they return to their original form after being stretched or bent (like a rubber band). Others are **plastic** in the science sense, meaning they stay in whatever new shape you give them (like a bent paper clip).
 
-A **brittle** material breaks or shatters instead of bending. Crackers, glass, chalk, dry pasta, and thin ice are brittle. Apply a bending force, and instead of curving, the material fractures — often suddenly. Brittleness is not the same as weakness. Glass is actually a strong material in many ways, but it is brittle: it handles steady pressure well but shatters under sudden impact.
+A **brittle** material breaks or shatters instead of bending. Crackers, glass, chalk, dry pasta, and thin ice are brittle. Apply a bending force, and instead of curving, the material fractures — often suddenly. Brittleness is not the same as weakness. Glass carries steady weight well, but it is brittle: a knock shatters it. Never test that. Brittle is not the same as hard either: a dry leaf is brittle and easy to scratch.
 
-Temperature can change how flexible or brittle a material is. Think about chocolate. A warm piece of chocolate bends softly. A frozen piece of chocolate snaps like a cracker. The material is the same, but temperature shifted it from flexible toward brittle. Many plastics work this way too — a plastic bottle is flexible at room temperature but becomes brittle if you freeze it.
+Temperature can change how flexible or brittle a material is. Think about chocolate. A warm piece of chocolate bends softly. A frozen piece of chocolate snaps like a cracker. The material is the same, but temperature shifted it from flexible toward brittle. Many plastics work this way too — some that bend in summer get stiff and crack more easily in hard frost.
 
-Engineers and designers think about flexibility and brittleness constantly. Car bumpers are made of flexible materials so they absorb impacts instead of shattering. Eyeglass frames are flexible so they bend when you sit on them instead of snapping. But sometimes brittleness is wanted — a cracker is supposed to break when you bite it, and a ceramic plate is supposed to be rigid and hold its shape rather than flopping around. The right property depends entirely on the job the material needs to do.
+Engineers and designers think about flexibility and brittleness constantly. Car bumpers are made of flexible materials so they absorb impacts instead of shattering. Some glasses have springy frames that bend and come back. But sometimes brittleness is wanted — a cracker is supposed to break when you bite it, and a ceramic plate is supposed to be rigid and hold its shape rather than flopping around. The right property depends entirely on the job the material needs to do.

@@ -26,48 +26,73 @@ status: validated
 # Paragraph Structure: Topic Sentence, Support, Transition
 
 ## Core Idea
-A well-formed paragraph develops a single controlling idea, announced in a topic sentence, through supporting sentences that provide evidence, explanation, or detail, and closed with a concluding or transitional sentence. Coherence within a paragraph is achieved through logical ordering, pronoun reference, and transitional expressions. The paragraph is the primary unit of organization above the sentence in academic and professional writing.
+A paragraph makes one point, and each sentence in it has a job. One sentence says the main idea, and it mostly comes first. Others support it with a fact, a reason or an example. The last one can round it off or lead on. The order and small linking words such as “however” and “as a result” hold them together.
 
 ## How It's Best Learned
-Deconstruct published paragraphs by identifying and labeling each sentence's function (topic, evidence, analysis, transition). Then construct original paragraphs from a claim plus a set of provided supporting details.
+1. Take a paragraph from a book about animals or machines. Find the sentence that the others belong to.
+2. Beside each other sentence, write what it does: gives a fact, a reason or an example, or leads on.
+3. Put a ring round the words that link, such as “it”, “this”, “however”, “for example” and “as a result”.
+4. Now build your own. Write one claim, then three sentences that would convince a friend.
+5. Read it aloud and take out each sentence that does not help.
+
+If you are stuck, ask as a friend would: “Says who? Show me one!”
 
 ## Common Misconceptions
-- Placing the topic sentence last or omitting it, producing a paragraph that feels like a puzzle with the answer hidden.
-- Confusing a topic sentence with a thesis statement; the topic sentence controls a paragraph, while a thesis controls an entire essay.
+- You think the main idea must come first. Mostly it does, but it can wait until the end if you want to lead up to it.
+- You say the main idea three times and call that support. Give a fact or an example.
+- You put a linking word into each sentence. Use one where the reader needs it.
+- You write “however” where nothing turns. Keep it for a turn.
+- You start with “it” or “this”, and nobody knows what is meant. Name the thing first.
 
 ## Questions
 
 ```yaml
-- question: "A writer drafts this paragraph opening: 'The experiment produced three unexpected results. First, the reaction was faster at lower temperatures. Second, the yield increased when the catalyst was removed. Finally, the product was colorless rather than yellow.' What function does the first sentence serve?"
+- question: "“Trucks pass all night. Two dogs bark at them. Our street is noisy.” Which sentence says the main idea?"
   type: multiple-choice
   options:
-    - "It is a transitional sentence linking to the previous paragraph."
-    - "It is the topic sentence, announcing the controlling idea of the paragraph."
-    - "It is a thesis statement controlling the entire essay."
-    - "It is a supporting sentence providing specific evidence."
-  answer: 1
-  explanation: "The first sentence announces the single controlling idea — that there were three unexpected results — and the remaining sentences support it with specifics. This is the classic function of a topic sentence: it frames what the paragraph will prove or explain, so the reader knows what to expect."
+    - "the first"
+    - "the second"
+    - "the third"
+    - "none of them"
+  answer: 2
+  explanation: "Trucks and dogs are two examples of the noise. Here the main idea comes last."
 
-- question: "A topic sentence and a thesis statement serve the same organizational function, just at different scales."
+- question: "The main idea of a paragraph must always be in the first sentence."
   type: true-false
   answer: false
-  explanation: "While both announce a controlling idea, they are not simply scaled versions of each other. A thesis controls an entire essay and often previews the main argumentative moves across multiple paragraphs. A topic sentence controls a single paragraph and must be supportable within that paragraph's scope. Treating them as identical leads to either overly narrow thesis statements or overreaching topic sentences."
+  explanation: "It is mostly there, and that helps the reader. But it can come later."
 
-- question: "What is the difference between a paragraph that has supporting sentences and one that has coherence?"
+- question: "A paragraph has good facts, and still nobody can follow it. What may be wrong?"
   type: short-answer
-  answer: "Supporting sentences provide the evidence or detail needed, but coherence means those sentences are logically ordered and linguistically connected — through transitional words, pronoun reference, and consistent tense — so the reader can follow the reasoning without confusion."
-  explanation: "You can have all the right content but still produce an incoherent paragraph if the sentences jump between ideas, use unclear pronoun references, or shift tense unexpectedly. Coherence is about the flow and logical linkage between sentences, not just the presence of relevant information."
+  answer: "The order may jump, or it may not be clear what words such as “it” and “this” point to, or a link such as “however” is missing."
+  explanation: "Good facts are not enough. The reader must see how they belong together."
 ```
 
 ## Explainer
 
-A paragraph is not simply a cluster of sentences about the same general topic. It is a unit of argument: one claim, developed and supported, delivered so a reader can follow from beginning to end without confusion. The three structural components — topic sentence, supporting sentences, and a closing or transitional sentence — each do a specific job, and understanding those jobs is the key to writing paragraphs that actually persuade.
+A paragraph is like a small team: every sentence has a job.
 
-The **topic sentence** announces the controlling idea of the paragraph. It tells the reader what single point the paragraph will make. A good topic sentence is specific enough to be supported within a paragraph but not so narrow that it reduces to a single fact. "The French Revolution had many causes" is too broad; "The bread shortages of 1788 intensified popular resentment toward the monarchy" is specific enough to develop. Position matters too: most academic paragraphs place the topic sentence first, giving the reader a frame before the evidence arrives. Burying it at the end — like a mystery novel's reveal — makes paragraphs harder to follow and signals weak organization.
+One sentence gives the main idea: **Our street is noisy.** It is called the **topic sentence**. The others must belong to it.
 
-The **supporting sentences** do the work of the paragraph. They provide evidence, explanation, examples, or analysis that make the topic sentence credible. Each supporting sentence should connect back to the topic sentence — not to a tangential idea, and not to a different claim. A common structural test: after drafting supporting sentences, ask whether each one would make sense if the topic sentence changed. If a sentence survives any topic sentence, it probably does not belong in the paragraph.
+They can support it in different ways:
 
-**Coherence** is what separates a paragraph that has all the right content from one a reader can actually follow. Coherence is produced by three mechanisms working together: logical ordering (move from general to specific, or from claim to evidence to analysis), transitional expressions (words like "however," "as a result," and "in particular" signal logical relationships), and pronoun reference (each pronoun should clearly point to a noun phrase already established). Tense consistency, which you've practiced separately, is a fourth contributor — shifting tenses mid-paragraph creates a disorienting effect.
+- a **fact**: Trucks pass all night.
+- an **example**: Last night I woke up twice.
+- a **reason**: The street leads to the harbor.
 
-One persistent confusion: a topic sentence is not the same as a thesis statement. A thesis controls the entire essay and previews its major argumentative moves; a topic sentence controls a single paragraph. Treating them as the same leads to paragraphs that try to prove too much, or to thesis statements so narrow they belong inside a body paragraph. Keep the scopes distinct: thesis for the essay, topic sentence for the paragraph.
+The main idea mostly comes first, so that the reader knows what to look for. It can also stand at the end. Then you give the details first and say what they show.
+
+A reader can follow when each sentence grows out of the one before.
+
+Some words point back: **it, this, these**. Look back and ask if it is clear what they mean.
+
+Linking words help too. They are also called **transitions**. **As a result** says that this came of it. **However** says that now it turns. **For example** says that here is one case.
+
+Do not put one everywhere. Often the order is enough.
+
+A last sentence can round the paragraph off or lead to the next one. You do not always need it.
+
+Test your work. Read the main sentence, and then each other one. Does it help?
+
+Stay in one time, such as the past, unless you have a reason to change.
 

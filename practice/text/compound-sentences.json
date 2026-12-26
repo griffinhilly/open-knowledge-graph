@@ -1,0 +1,105 @@
+{
+ "title": "Compound sentences",
+ "intro": "Your child is learning that a compound sentence joins two or more whole sentences as equals, and that the joining word tells how they belong together.",
+ "errors": {
+  "joining-word-means-two": {
+   "means": "Your child may look at the joining word and not at both sides.",
+   "next": "Cover the left side and ask, \"Can the rest stand alone?\""
+  },
+  "misses-the-second-doer": {
+   "means": "Your child may read on without a stop.",
+   "next": "Ask, \"Who does what after the joining word?\""
+  },
+  "so-for-but": {
+   "means": "Your child may not yet ask what one would expect.",
+   "next": "Ask, \"Is that what you would expect, or is it a surprise?\""
+  },
+  "misses-the-choice": {
+   "means": "Your child may not hear that there is a choice, or a warning.",
+   "next": "For a choice, ask, \"Which of the two?\" For a warning, say it with \"if not\"."
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups are not clear yet.",
+   "next": "Do two together, and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "two-sentences-or-one": {
+   "title": "Two sentences or one?",
+   "about": "This checks whether your child can tell two joined sentences from one sentence with joined words."
+  },
+  "so-but-or": {
+   "title": "So, but or or",
+   "about": "This checks whether your child can choose so, but or or by what the two halves say to each other."
+  },
+  "too-many-ands": {
+   "title": "Too many ands",
+   "materials": "Paper, a pencil, scissors and tape.",
+   "setup": "Write this on one long strip: {x}",
+   "say": "Say, \"Read it aloud in one breath.\" Your child sits down with the scissors and cuts it at each \"and\" that stands between two whole sentences. Then say, \"Lay the parts down and join them again. Put a period here, or 'but' or 'so' there. An 'and' may stay.\" One way: {g} Your child reads the new one aloud. Ask, \"Which new joining word tells the listener the most?\"",
+   "watch": [
+    {
+     "see": "Cuts at each \"and\", also inside a part.",
+     "means": "Your child may be going by the word.",
+     "next": "Ask of each part, \"Can it stand alone?\""
+    },
+    {
+     "see": "Takes every \"and\" away.",
+     "means": "That is allowed, though it may sound choppy.",
+     "next": "Read it aloud and ask, \"Which two belong close together?\""
+    },
+    {
+     "see": "Likes the long one.",
+     "means": "In talk, and in some stories, a long chain is fun and is done on purpose.",
+     "next": "Ask, \"When would you want it?\""
+    },
+    {
+     "see": "Finds a joining word that you did not think of.",
+     "means": "Your child may hear how the halves belong together.",
+     "next": "Use it, and ask what it says."
+    }
+   ],
+   "safety": "Your child is sitting down with the scissors."
+  },
+  "is-the-rule-right": {
+   "title": "Is the rule right?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this sentence: {l}",
+   "say": "Say, \"Somebody told me this. {c} Is that so? Show it with this sentence.\" The test is to cut at the joining word and read each side alone. The answer is {a}. Your child makes one more sentence that proves it. Ask, \"How would you say the rule so that it is true?\"",
+   "watch": [
+    {
+     "see": "Tests both sides aloud.",
+     "means": "Your child may hold the main idea.",
+     "next": "Ask for a sentence where only one side can stand."
+    },
+    {
+     "see": "Goes by the length.",
+     "means": "Long sentences are often compound, but not always.",
+     "next": "Say, \"Write the shortest compound sentence you can.\""
+    },
+    {
+     "see": "Says that an order such as \"Hurry\" cannot stand alone.",
+     "means": "It can, since \"you\" is meant.",
+     "next": "Say \"Hurry!\" to your child and ask, \"Is it clear?\""
+    },
+    {
+     "see": "Agrees with everything you say.",
+     "means": "Your child may think a rule must be right.",
+     "next": "Say that this person is often wrong and sometimes right."
+    }
+   ],
+   "values": {
+    "no: at each cut one side is no sentence; Ana alone, or danced alone": "no: at each cut, one side cannot stand alone. At the first it is \"Ana\", and at the second it is \"danced\""
+   }
+  }
+ },
+ "lines": {
+  "kind": "What does the word in capitals join? A comma may be missing on purpose. Tap one. Then tap the check mark.",
+  "kind.c": "Cut at the word in capitals. Each side can stand alone as a sentence.",
+  "kind.o": "Cut at the word in capitals. One side cannot stand alone.",
+  "word": "Which word joins the two halves best? Tap one. Then tap the check mark.",
+  "word.s": "The second half tells what came of the first. Or it tells what to do because of it.",
+  "word.b": "The second half goes the other way from what one would expect or wish.",
+  "word.o": "It gives a choice, or it warns what will happen if not."
+ }
+}

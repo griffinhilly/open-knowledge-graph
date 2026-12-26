@@ -1,0 +1,555 @@
+{
+ "topic": "three-digit-addition-no-regrouping",
+ "understand": {
+  "like": "hundreds go with hundreds, tens with tens, ones with ones",
+  "end": "a shorter number is lined up at its ones, not at the front",
+  "free": "when no place reaches ten, you may start with any place"
+ },
+ "can": {
+  "short": {
+   "claim": "produce",
+   "does": "adds a shorter number to a three-digit number"
+  },
+  "parts": {
+   "claim": "recognize",
+   "does": "finds a sum written by places"
+  },
+  "gap": {
+   "claim": "produce",
+   "does": "finds a missing number in a sum"
+  },
+  "zero": {
+   "claim": "explain",
+   "does": "adds numbers with empty places and shows them"
+  },
+  "why": {
+   "claim": "transfer",
+   "does": "explains a pattern with the places"
+  }
+ },
+ "errors": {
+  "other-sum": {
+   "looks": "takes away instead of adding",
+   "suggests": "may have read past the sign",
+   "next": "point to the sign and say aloud what it asks"
+  },
+  "mixes-up-near-ones": {
+   "looks": "puts a digit in another place, such as tens for ones",
+   "suggests": "may add the digits and lose track of what they stand for",
+   "next": "say it in full: how many hundreds, tens and ones?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes an answer that belongs to a very different question",
+   "suggests": "may guess",
+   "next": "work it out on paper first, then look at the choices"
+  },
+  "uses-the-sign-it-sees": {
+   "looks": "does the sign in sight with the two numbers in sight",
+   "suggests": "may not see that a part is missing",
+   "next": "put your answer in the empty place and read the whole line aloud: is it true?"
+  },
+  "one-off": {
+   "looks": "one too few or one too many",
+   "suggests": "may have lost count, or typed the wrong number",
+   "next": "work it out once more in another way"
+  }
+ },
+ "lines": {
+  "apart": "which one is the same amount, sorted by places?",
+  "apart.why": "add hundreds to hundreds, tens to tens, ones to ones"
+ },
+ "tasks": [
+  {
+   "id": "a-shorter-number-joins",
+   "can": "short",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "params": {
+    "op": "+",
+    "a": [
+     201,
+     880
+    ],
+    "b": [
+     3,
+     98
+    ],
+    "trades": [
+     0,
+     0
+    ],
+    "max": 999
+   },
+   "items": 8
+  },
+  {
+   "id": "sorted-by-places",
+   "can": "parts",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "apart",
+    "pairs": [
+     {
+      "q": "413 + 532",
+      "a": "900 + 40 + 5",
+      "near": [
+       "900 + 50 + 4",
+       "400 + 90 + 5"
+      ]
+     },
+     {
+      "q": "811 + 143",
+      "a": "900 + 50 + 4",
+      "near": [
+       "900 + 40 + 5",
+       "400 + 90 + 5"
+      ]
+     },
+     {
+      "q": "221 + 274",
+      "a": "400 + 90 + 5",
+      "near": [
+       "900 + 40 + 5",
+       "900 + 50 + 4"
+      ]
+     },
+     {
+      "q": "225 + 171",
+      "a": "300 + 90 + 6",
+      "near": [
+       "300 + 60 + 9",
+       "900 + 30 + 6"
+      ]
+     },
+     {
+      "q": "138 + 231",
+      "a": "300 + 60 + 9",
+      "near": [
+       "300 + 90 + 6",
+       "900 + 30 + 6"
+      ]
+     },
+     {
+      "q": "321 + 615",
+      "a": "900 + 30 + 6",
+      "near": [
+       "300 + 90 + 6",
+       "300 + 60 + 9"
+      ]
+     },
+     {
+      "q": "473 + 214",
+      "a": "600 + 80 + 7",
+      "near": [
+       "600 + 70 + 8",
+       "800 + 60 + 7"
+      ]
+     },
+     {
+      "q": "467 + 211",
+      "a": "600 + 70 + 8",
+      "near": [
+       "600 + 80 + 7",
+       "800 + 60 + 7"
+      ]
+     },
+     {
+      "q": "514 + 353",
+      "a": "800 + 60 + 7",
+      "near": [
+       "600 + 80 + 7",
+       "600 + 70 + 8"
+      ]
+     },
+     {
+      "q": "515 + 182",
+      "a": "600 + 90 + 7",
+      "near": [
+       "600 + 70 + 9",
+       "900 + 60 + 7"
+      ]
+     },
+     {
+      "q": "441 + 238",
+      "a": "600 + 70 + 9",
+      "near": [
+       "600 + 90 + 7",
+       "900 + 60 + 7"
+      ]
+     },
+     {
+      "q": "125 + 842",
+      "a": "900 + 60 + 7",
+      "near": [
+       "600 + 90 + 7",
+       "600 + 70 + 9"
+      ]
+     },
+     {
+      "q": "231 + 528",
+      "a": "700 + 50 + 9",
+      "near": [
+       "700 + 90 + 5",
+       "500 + 70 + 9"
+      ]
+     },
+     {
+      "q": "613 + 182",
+      "a": "700 + 90 + 5",
+      "near": [
+       "700 + 50 + 9",
+       "500 + 70 + 9"
+      ]
+     },
+     {
+      "q": "167 + 412",
+      "a": "500 + 70 + 9",
+      "near": [
+       "700 + 50 + 9",
+       "700 + 90 + 5"
+      ]
+     },
+     {
+      "q": "351 + 136",
+      "a": "400 + 80 + 7",
+      "near": [
+       "400 + 70 + 8",
+       "800 + 40 + 7"
+      ]
+     },
+     {
+      "q": "314 + 164",
+      "a": "400 + 70 + 8",
+      "near": [
+       "400 + 80 + 7",
+       "800 + 40 + 7"
+      ]
+     },
+     {
+      "q": "231 + 616",
+      "a": "800 + 40 + 7",
+      "near": [
+       "400 + 80 + 7",
+       "400 + 70 + 8"
+      ]
+     },
+     {
+      "q": "412 + 481",
+      "a": "800 + 90 + 3",
+      "near": [
+       "800 + 30 + 9",
+       "900 + 80 + 3"
+      ]
+     },
+     {
+      "q": "624 + 215",
+      "a": "800 + 30 + 9",
+      "near": [
+       "800 + 90 + 3",
+       "900 + 80 + 3"
+      ]
+     },
+     {
+      "q": "431 + 552",
+      "a": "900 + 80 + 3",
+      "near": [
+       "800 + 90 + 3",
+       "800 + 30 + 9"
+      ]
+     },
+     {
+      "q": "141 + 544",
+      "a": "600 + 80 + 5",
+      "near": [
+       "600 + 50 + 8",
+       "800 + 60 + 5"
+      ]
+     },
+     {
+      "q": "145 + 513",
+      "a": "600 + 50 + 8",
+      "near": [
+       "600 + 80 + 5",
+       "800 + 60 + 5"
+      ]
+     },
+     {
+      "q": "423 + 442",
+      "a": "800 + 60 + 5",
+      "near": [
+       "600 + 80 + 5",
+       "600 + 50 + 8"
+      ]
+     },
+     {
+      "q": "311 + 326",
+      "a": "600 + 30 + 7",
+      "near": [
+       "600 + 70 + 3",
+       "300 + 60 + 7"
+      ]
+     },
+     {
+      "q": "412 + 261",
+      "a": "600 + 70 + 3",
+      "near": [
+       "600 + 30 + 7",
+       "300 + 60 + 7"
+      ]
+     },
+     {
+      "q": "121 + 246",
+      "a": "300 + 60 + 7",
+      "near": [
+       "600 + 30 + 7",
+       "600 + 70 + 3"
+      ]
+     },
+     {
+      "q": "461 + 323",
+      "a": "700 + 80 + 4",
+      "near": [
+       "700 + 40 + 8",
+       "800 + 70 + 4"
+      ]
+     },
+     {
+      "q": "213 + 535",
+      "a": "700 + 40 + 8",
+      "near": [
+       "700 + 80 + 4",
+       "800 + 70 + 4"
+      ]
+     },
+     {
+      "q": "531 + 343",
+      "a": "800 + 70 + 4",
+      "near": [
+       "700 + 80 + 4",
+       "700 + 40 + 8"
+      ]
+     },
+     {
+      "q": "615 + 222",
+      "a": "800 + 30 + 7",
+      "near": [
+       "800 + 70 + 3",
+       "300 + 80 + 7"
+      ]
+     },
+     {
+      "q": "632 + 241",
+      "a": "800 + 70 + 3",
+      "near": [
+       "800 + 30 + 7",
+       "300 + 80 + 7"
+      ]
+     },
+     {
+      "q": "244 + 143",
+      "a": "300 + 80 + 7",
+      "near": [
+       "800 + 30 + 7",
+       "800 + 70 + 3"
+      ]
+     },
+     {
+      "q": "631 + 112",
+      "a": "700 + 40 + 3",
+      "near": [
+       "700 + 30 + 4",
+       "400 + 70 + 3"
+      ]
+     },
+     {
+      "q": "312 + 422",
+      "a": "700 + 30 + 4",
+      "near": [
+       "700 + 40 + 3",
+       "400 + 70 + 3"
+      ]
+     },
+     {
+      "q": "151 + 322",
+      "a": "400 + 70 + 3",
+      "near": [
+       "700 + 40 + 3",
+       "700 + 30 + 4"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-number-is-hidden",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "calc",
+   "params": {
+    "op": "+",
+    "a": [
+     110,
+     760
+    ],
+    "b": [
+     110,
+     730
+    ],
+    "trades": [
+     0,
+     0
+    ],
+    "max": 999,
+    "empty": "any"
+   },
+   "items": 8
+  },
+  {
+   "id": "empty-places",
+   "can": "zero",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 304,
+      "b": 52,
+      "s": 356,
+      "d": "3 squares, 5 lines, 6 dots",
+      "z": "there are no tens in 304"
+     },
+     {
+      "a": 240,
+      "b": 135,
+      "s": 375,
+      "d": "3 squares, 7 lines, 5 dots",
+      "z": "there are no ones in 240"
+     },
+     {
+      "a": 500,
+      "b": 67,
+      "s": 567,
+      "d": "5 squares, 6 lines, 7 dots",
+      "z": "there are no tens and no ones in 500"
+     },
+     {
+      "a": 403,
+      "b": 206,
+      "s": 609,
+      "d": "6 squares, 9 dots",
+      "z": "neither number has any tens"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "agree how to draw numbers: a square is a hundred, a line is a ten, a dot is a one",
+   "ask": "child draws {a} and next to it {b} | ask: how many squares, lines and dots are there together? so which number is it? | then write the two numbers one below the other so that the same kinds stand together | ask: where in the drawing do you see the zero? | answer: {d}: {s} | {z}",
+   "watch": [
+    {
+     "see": "writes the shorter number too far to the left",
+     "means": "may start every number at the front",
+     "next": "compare with the drawing: are these tens or hundreds?"
+    },
+    {
+     "see": "leaves the zero out in the answer or in the number",
+     "means": "may think that zero is nothing",
+     "next": "read aloud what is written: how many hundreds?"
+    },
+    {
+     "see": "counts all the pieces as one number",
+     "means": "may not keep the kinds apart",
+     "next": "ask: is a square worth as much as a dot?"
+    },
+    {
+     "see": "says the answer before drawing",
+     "means": "may work with the places in the head",
+     "next": "ask: how can the drawing prove it?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "forward-and-backward",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 123,
+      "r": 321,
+      "s": 444
+     },
+     {
+      "n": 241,
+      "r": 142,
+      "s": 383
+     },
+     {
+      "n": 412,
+      "r": 214,
+      "s": 626
+     },
+     {
+      "n": 231,
+      "r": 132,
+      "s": 363
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {n}",
+   "ask": "say: now write it backward and add the two numbers | ask: what do you notice about the total? read it from both ends | then your child tries other numbers with small digits | ask: why does this happen? | then try 582 and its backward number: what is different? | answer: {n} + {r} = {s}, the same from both ends | why: the first and the last place add the same two digits | 582 + 285 = 867: the tens make 16, so a trade upsets it",
+   "watch": [
+    {
+     "see": "thinks it always works",
+     "means": "may trust a few examples",
+     "next": "try 582: what happens in the tens?"
+    },
+    {
+     "see": "finds that the hundreds and the ones add the same two digits",
+     "means": "has found the reason",
+     "next": "ask: and what does the middle do?"
+    },
+    {
+     "see": "turns the number round wrongly, such as 132 for 123",
+     "means": "may swap only two digits",
+     "next": "read it from the back, one digit at a time"
+    },
+    {
+     "see": "goes on with a number that did not work",
+     "means": "a good idea: often it works after a few more rounds",
+     "next": "do it together; there is more of it on the page on adding large numbers"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "finding the slip; tens first or ones first": "two-digit-addition-no-regrouping-2nd",
+  "trades": "three-digit-addition-with-regrouping"
+ },
+ "sources": [
+  "https://files.eric.ed.gov/fulltext/ED578875.pdf",
+  "https://karenfusonmath.net/wp-content/uploads/2023/06/47-MD-Methods-Conceptual-Structures-JRME-1997.pdf"
+ ]
+}

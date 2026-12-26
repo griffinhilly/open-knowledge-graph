@@ -26,28 +26,38 @@ status: validated
 # Growing Patterns
 
 ## Core Idea
-A growing pattern is a sequence where each step is larger than the one before, following a consistent rule. Unlike repeating patterns (which cycle through the same unit), growing patterns build on themselves — each step adds new elements. A staircase that gains one block per step, an L-shape that extends by one tile on each arm, or a number sequence that increases by a fixed amount are all growing patterns. Analyzing how and why a pattern grows connects visual reasoning to numerical reasoning and lays the groundwork for understanding functions.
+A growing pattern gets larger at each step, by a rule. Look at the jumps between the steps: they can be the same each time, larger each time or smaller each time. A picture shows you what is new and what stays. With the step number you can find a far step without all the steps before it.
 
 ## How It's Best Learned
-Build growing patterns with physical tiles or blocks so students can see each step. Use a table to record the step number and the count of tiles at each step. Ask: "How many tiles were added this step? Is it the same amount each time?" Have students predict the count at step 10 or step 20 using their rule. Draw the pattern on grid paper to make the growth visible. Compare growing patterns with different rates of growth (add 1 each time vs. add 3 each time).
+1. Draw a pool of 1 square with a row of tiles all around it. That takes 8 tiles.
+2. Do it with a pool of 2 by 2, then 3 by 3. They take 12 and 16 tiles.
+3. Write a table with the step number and the number of tiles.
+4. Write the jumps: 4 and 4.
+5. Color what stays the same, the four corners.
+6. Say step 10 without drawing it. 4 sides of 10 and 4 corners make 44.
+7. Fold a sheet again and again and count the layers: 1, 2, 4, 8. What do the jumps do?
+
+If you are stuck, write the jump between each two numbers.
 
 ## Common Misconceptions
-- Confusing growing patterns with repeating patterns — a growing pattern does not cycle back; it keeps getting bigger.
-- Assuming all growing patterns add the same amount each step — some growing patterns add more and more each step (e.g., 1, 3, 6, 10 adds 2, then 3, then 4).
-- Not seeing the connection between the visual growth and the number pattern — the number of tiles added corresponds to the numerical rule.
+- You may think that every pattern grows by the same. 1, 3, 6, 10 has the jumps 2, 3 and 4.
+- You may look at the numbers and not at the jumps. 5, 14, 21, 26 grows by less each time: 9, 7, 5.
+- You may add the last jump again. After 1, 3, 6, 10 comes 15, with a jump of 5.
+- You may double step 5 to get step 10. Pool 5 has 24 tiles and pool 10 has 44, not 48, because the corners are there only once.
+- You may take the number of jumps for the step number. Step 1 has no jump before it.
 
 ## Questions
 
 ```yaml
-- question: "A staircase pattern has 1 block at step 1, 3 blocks at step 2, 6 blocks at step 3, and 10 blocks at step 4. How many blocks are added at each step?"
+- question: "Stairs of blocks: 1, 3, 6, 10. How many blocks are added each time?"
   type: multiple-choice
   options:
-    - "2 blocks added each step"
-    - "3 blocks added each step"
-    - "The amount added increases: 2, then 3, then 4"
-    - "The amount added decreases each step"
+    - "always 2 blocks, as at the start"
+    - "always 3 blocks, as in the middle"
+    - "2, then 3, then 4"
+    - "4, then 3, then 2"
   answer: 2
-  explanation: "From step 1 to 2: 3-1=2 blocks added. From step 2 to 3: 6-3=3 blocks added. From step 3 to 4: 10-6=4 blocks added. The amount added is increasing by 1 each time (2, 3, 4, so the next step adds 5). This is a non-constant growth rate, which is different from patterns that add the same amount each step. These are called triangular numbers."
+  explanation: "3 − 1 = 2, 6 − 3 = 3, 10 − 6 = 4. Each jump is one larger. The next number is 10 + 5 = 15."
 
 - question: "A growing pattern adds 4 tiles at each step. Step 1 has 4 tiles. How many tiles does step 7 have?"
   type: multiple-choice
@@ -57,25 +67,35 @@ Build growing patterns with physical tiles or blocks so students can see each st
     - "32 tiles"
     - "16 tiles"
   answer: 1
-  explanation: "If step 1 has 4 tiles and each step adds 4 more: step 2 has 8, step 3 has 12, step 4 has 16, step 5 has 20, step 6 has 24, step 7 has 28. Alternatively, step n has 4n tiles, so step 7 = 4 x 7 = 28 tiles. The position rule (4 times the step number) gets you there without listing every step."
+  explanation: "The number of tiles is 4 times the step number. For step 7 that is 4 × 7 = 28."
 
 - question: "A repeating pattern and a growing pattern are the same thing because both follow rules."
   type: true-false
   answer: false
-  explanation: "Both follow rules, but they are fundamentally different types. A repeating pattern cycles through the same unit over and over (circle-square-circle-square — no step is bigger than another). A growing pattern gets larger at each step (1 tile, 3 tiles, 5 tiles, 7 tiles — each step has more). The rule for a repeating pattern says 'what to cycle'; the rule for a growing pattern says 'how much to add each step.'"
+  explanation: "Red, blue, red, blue comes again and again and does not get larger. 1, 3, 5, 7 gets larger at each step."
 
-- question: "Why is it useful to record a growing pattern in a table with step numbers and tile counts?"
+- question: "A pool of 1 by 1 needs 8 tiles around it, 2 by 2 needs 12, 3 by 3 needs 16. How many does 10 by 10 need, and why?"
   type: short-answer
-  answer: "A table organizes the data so you can see the numerical relationship clearly. By putting step numbers in one column and tile counts in another, you can spot the rule: is the count increasing by the same amount? Is it doubling? Is it connected to the step number by a formula? The table converts a visual pattern into a numerical one, making it easier to find the rule and predict future steps. It also prepares you for graphing and function tables in later math."
-  explanation: "The table is a bridge between the visual and the abstract. When students see 'step 1 → 3, step 2 → 5, step 3 → 7,' they can spot 'add 2 each time' more easily than by counting tiles in increasingly complex figures. This is also the format of input-output tables, which are a stepping stone to understanding functions."
+  answer: "44. Each of the four sides has 10 tiles, that is 40, and there are 4 corners."
+  explanation: "You could also start at 8 and add 4 nine times: 8 + 36 = 44."
 ```
 
 ## Explainer
 
-You have been working with repeating patterns (circle-square-circle-square) and number patterns (3, 6, 9, 12). Now you are going to explore a special kind of pattern that does something different: it **grows**. Each step is bigger than the one before, and the way it grows follows a rule.
+A wall that repeats red, blue, red, blue does not grow. Stairs do.
 
-Imagine building a staircase out of blocks. Step 1 is just 1 block. Step 2 adds a column of 2 blocks next to it, making 3 blocks total. Step 3 adds a column of 3, making 6 total. You can see the staircase getting taller and wider — that is a growing pattern. The visual growth (the staircase shape getting bigger) connects to a number pattern (1, 3, 6, 10...) and a growth rule (each step adds one more block than the previous step added).
+Build stairs of blocks and count: 1, 3, 6, 10. Each time you add one more block than before. Write the jumps under the numbers: 2, 3, 4. So the next jump is 5, and the next number is 15.
 
-The simplest growing patterns add the same amount each step. If you build with square tiles and add 2 tiles at each step, you get: 2, 4, 6, 8, 10. The growth is constant — the pattern gets bigger by the same amount every time. But some growing patterns are more interesting: they add more and more each step. The staircase pattern adds 2, then 3, then 4, then 5. The growth itself is growing. These patterns produce numbers that increase faster and faster.
+Some patterns grow by the same each time. 8, 12, 16 always grows by 4.
 
-To analyze a growing pattern, make a **table** with two columns: the step number and the count. Then look at the differences between consecutive counts. If the differences are constant (always +3), you have a simple growing pattern. If the differences change in a regular way (increasing by 1 each time), you have a more complex pattern with its own rule. Either way, the table turns a visual pattern into a number pattern, making the rule easier to spot. This table-based analysis — looking at inputs, outputs, and the relationship between them — is exactly what you will do later with functions and equations.
+Some grow by less each time. 5, 14, 21, 26 has the jumps 9, 7, 5. It still gets larger.
+
+Some double: 1, 2, 4, 8, 16. Each jump is as large as the number before it.
+
+Think of tiles around a square pool. Why does the number grow by 4? Each of the four sides gets one more tile, and the corners stay. So for any pool you take 4 times the width and 4 more. Pool 10 has 44 tiles.
+
+This rule has two steps, times and then plus. Test it on step 1: 4 × 1 + 4 = 8.
+
+You can go backward too. Which pool needs 60 tiles? Take away the 4 corners, which leaves 56. 56 ÷ 4 = 14.
+
+Not every number comes up. 61 tiles never fit exactly.

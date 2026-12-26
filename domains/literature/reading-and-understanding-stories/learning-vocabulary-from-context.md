@@ -18,29 +18,33 @@ status: draft
 # Vocabulary from Context
 
 ## Core Idea
-When you come across a word you do not know, the words and sentences around it -- the context -- can help you figure out what it means. If a sentence says "The famished wolf ate everything in sight," you can guess that "famished" means very hungry because of what the wolf does. Using context clues to figure out new words is one of the most powerful ways to build your vocabulary as a reader.
+When you come across a word you do not know, the words and sentences around it -- the context -- can help you figure out what it means. If a sentence says "The famished wolf ate everything in sight," you can guess that "famished" means very hungry because of what the wolf does. The text often gives a clue, but not always. You know a word better each time you meet it, and asking or looking it up helps, too.
 
 ## How It's Best Learned
-When you find an unfamiliar word, read the whole sentence and the sentences around it. Ask: What clues do the surrounding words give me? Make a guess, then check a dictionary to see how close you were. Keep a list of new words you have figured out from context and review them regularly.
+Read the new word itself, all its letters. Go on to the end of the sentence, and one further. It is fine to listen instead. Look for a partner: another word or a deed that tells the same.
+
+Now look at the word. Is there a part that you know, as in unlucky? Say what the word means and try it in the sentence. Later ask or look it up, and see what was right in your guess. If you look it up online, a grown-up opens the page and stays near.
+
+If nothing helps, go on if you can follow the story, and ask if you cannot. Use a new word the next day. Nobody has to keep a list.
 
 ## Common Misconceptions
-- Thinking you should stop and look up every unfamiliar word immediately; trying to figure it out from context first builds a stronger skill.
+- Thinking you should stop and look up every unfamiliar word at once. Read to the end of the sentence first. If you cannot follow, look it up or ask. Both are good reading.
 - Believing context always gives you the exact meaning; sometimes you get a general idea, and that is often enough to keep reading.
 - Assuming good readers never encounter unfamiliar words; even the best readers regularly meet new words and use context to understand them.
 
 ## Questions
 
 ```yaml
-- question: "What does **context** mean when reading?"
+- question: "What is the context of a word?"
   type: multiple-choice
-  options: ["The author's birthday", "The words and sentences around a word that give you clues to its meaning", "The book's publication date", "How many pages the book has"]
-  answer: 1
-  explanation: "Context is the surrounding information that helps you figure out what a word means."
+  options: ["The words and sentences that stand around it", "The first letter and the last letter of the word", "The place where it stands in a dictionary", "The number of times that it is in the book"]
+  answer: 0
+  explanation: "The text around a word can give a clue to its meaning."
 
-- question: "You should look up every new word in a dictionary while reading."
+- question: "You have to look up every new word before you may read on."
   type: true-false
   answer: false
-  explanation: "False. Often the context gives you clues. Looking up every word can interrupt your reading. Learn to use context first."
+  explanation: "Often you can follow without it, or the text tells you enough. Look it up when you need it or when you are curious. Both are good reading."
 
 - question: "If a book says 'The timid mouse hid under the table, afraid of the cat,' what might **timid** mean?"
   type: multiple-choice
@@ -64,8 +68,8 @@ When you find an unfamiliar word, read the whole sentence and the sentences arou
 
 When you are reading and come across a word you do not know, you do not always need a dictionary. You can be a **detective** and look for clues in the words around it. These clues are called **context clues**, and they help you figure out what the word means.
 
-Context clues work in many ways. Sometimes the author gives you a **definition nearby**. For example: "The arid desert, with almost no water, stretched for miles." The phrase "with almost no water" tells you that arid means dry. Sometimes the author **shows you what the word means through actions**. If a book says "The boy was irate and threw his toy across the room," you can guess that irate means very angry because of what he did. Sometimes **examples help**. "Reptiles like snakes, lizards, and turtles all have scales" tells you that reptiles are cold-blooded animals with scales.
+Context clues work in many ways. Sometimes the author gives you a **definition nearby**. For example: "The arid desert, with almost no water, stretched for miles." The phrase "with almost no water" tells you that arid means dry. Sometimes the author **shows you what the word means through actions**. If a book says "The boy was irate and threw his toy across the room," you can guess that irate means very angry because of what he did. Sometimes **examples help**. "Reptiles like snakes, lizards and turtles all have scales" tells you that reptiles are animals such as these, and that they have scales. It does not tell you more than that.
 
-You can also use what you already know about words. If you know that "un-" means not, and you see "unhappy," you can figure out it means not happy. If you know "re-" means again, and you see "reread," you know it means read again. These **word parts** (called prefixes and suffixes) are tools you carry with you as a reader.
+You can also use what you already know about words. If you know that "un-" means not, and you see "unhappy," you can figure out it means not happy. If you know "re-" means again, and you see "reread," you know it means read again. These **word parts** are tools you carry with you as a reader. A part at the front is called a prefix, and one at the end a suffix. Be careful: uncle and ready only look as if they had such a part. Take the letters away and see whether a word is left that fits the meaning.
 
-Using context is **faster and more natural** than stopping to look up every word. It keeps you in the flow of the story, and it builds your independence as a reader. Of course, if you try all these strategies and still have no idea what a word means, then check a dictionary. But most of the time, the context around the word gives you enough of a clue to keep reading and enjoying the story. The more you practice looking for context clues, the stronger your vocabulary becomes without even trying.
+Using context keeps you in the story. Sometimes the text tells a lot, and sometimes nothing at all. When you cannot follow, ask or look it up. Good readers do that, too. A word seldom stays after one meeting. It stays when you meet it again and use it.

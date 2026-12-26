@@ -1,0 +1,578 @@
+{
+ "topic": "comparing-unit-fractions",
+ "understand": {
+  "why": "the more equal parts one whole is cut into, the smaller each part",
+  "rule": "with 1 on top, the larger bottom number means the smaller fraction",
+  "whole": "this holds only for wholes of the same size",
+  "fit": "1/6 fits twice into 1/3, because each third can be cut into two sixths"
+ },
+ "can": {
+  "pick": {
+   "claim": "recognize",
+   "does": "picks the larger or smaller of two fractions with the same top"
+  },
+  "share": {
+   "claim": "transfer",
+   "does": "tells which group gets longer pieces"
+  },
+  "stairs": {
+   "claim": "explain",
+   "does": "explains the order of unit strips"
+  },
+  "fit": {
+   "claim": "explain",
+   "does": "finds how often a small unit fraction fits into a larger one"
+  }
+ },
+ "errors": {
+  "bigger-bottom-is-bigger": {
+   "looks": "takes 1/8 for more than 1/6",
+   "suggests": "may go by the size of the bottom number",
+   "next": "cut one strip into 6 and an equal one into 8, compare one part of each"
+  },
+  "calls-them-equal": {
+   "looks": "calls two different amounts equal",
+   "suggests": "may go by a number that both share, or take close for equal",
+   "next": "work out both and write them side by side"
+  },
+  "more-sharers-get-more": {
+   "looks": "picks the group with more friends",
+   "suggests": "may go by the larger number",
+   "next": "act it out with one strip: cut it for 3, then for 5"
+  },
+  "looks-at-one-number": {
+   "looks": "goes by the ribbons or by the friends alone",
+   "suggests": "may leave the other number out",
+   "next": "share out one ribbon at a time: how many friends are there for each ribbon?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-is-more",
+   "can": "pick",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "fracMore",
+   "params": {
+    "kinds": [
+     "bottom"
+    ],
+    "max": 12
+   },
+   "items": 9
+  },
+  {
+   "id": "who-gets-the-longer-piece",
+   "can": "share",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "share",
+    "groups": {
+     "a": "the first group",
+     "b": "the second group",
+     "s": "both the same"
+    },
+    "items": [
+     {
+      "t": "First: 3 friends share 1 ribbon. Second: 5 friends share 1 ribbon.",
+      "g": "a",
+      "e": {
+       "b": "more-sharers-get-more",
+       "s": "calls-them-equal"
+      }
+     },
+     {
+      "t": "First: 2 friends share 1 ribbon. Second: 6 friends share 1 ribbon.",
+      "g": "a",
+      "e": {
+       "b": "more-sharers-get-more",
+       "s": "calls-them-equal"
+      }
+     },
+     {
+      "t": "First: 4 friends share 1 ribbon. Second: 7 friends share 1 ribbon.",
+      "g": "a",
+      "e": {
+       "b": "more-sharers-get-more",
+       "s": "calls-them-equal"
+      }
+     },
+     {
+      "t": "First: 8 friends share 1 ribbon. Second: 9 friends share 1 ribbon.",
+      "g": "a",
+      "e": {
+       "b": "more-sharers-get-more",
+       "s": "calls-them-equal"
+      }
+     },
+     {
+      "t": "First: 3 friends share 1 ribbon. Second: 10 friends share 1 ribbon.",
+      "g": "a",
+      "e": {
+       "b": "more-sharers-get-more",
+       "s": "calls-them-equal"
+      }
+     },
+     {
+      "t": "First: 5 friends share 1 ribbon. Second: 6 friends share 1 ribbon.",
+      "g": "a",
+      "e": {
+       "b": "more-sharers-get-more",
+       "s": "calls-them-equal"
+      }
+     },
+     {
+      "t": "First: 6 friends share 2 ribbons. Second: 4 friends share 1 ribbon.",
+      "g": "a",
+      "e": {
+       "b": "looks-at-one-number",
+       "s": "calls-them-equal"
+      }
+     },
+     {
+      "t": "First: 8 friends share 2 ribbons. Second: 6 friends share 1 ribbon.",
+      "g": "a",
+      "e": {
+       "b": "looks-at-one-number",
+       "s": "calls-them-equal"
+      }
+     },
+     {
+      "t": "First: 10 friends share 2 ribbons. Second: 8 friends share 1 ribbon.",
+      "g": "a",
+      "e": {
+       "b": "looks-at-one-number",
+       "s": "calls-them-equal"
+      }
+     },
+     {
+      "t": "First: 6 friends share 3 ribbons. Second: 3 friends share 1 ribbon.",
+      "g": "a",
+      "e": {
+       "b": "looks-at-one-number",
+       "s": "calls-them-equal"
+      }
+     },
+     {
+      "t": "First: 9 friends share 3 ribbons. Second: 5 friends share 1 ribbon.",
+      "g": "a",
+      "e": {
+       "b": "looks-at-one-number",
+       "s": "calls-them-equal"
+      }
+     },
+     {
+      "t": "First: 12 friends share 3 ribbons. Second: 5 friends share 1 ribbon.",
+      "g": "a",
+      "e": {
+       "b": "looks-at-one-number",
+       "s": "calls-them-equal"
+      }
+     },
+     {
+      "t": "First: 12 friends share 4 ribbons. Second: 4 friends share 1 ribbon.",
+      "g": "a",
+      "e": {
+       "b": "looks-at-one-number",
+       "s": "calls-them-equal"
+      }
+     },
+     {
+      "t": "First: 8 friends share 4 ribbons. Second: 6 friends share 2 ribbons.",
+      "g": "a",
+      "e": {
+       "b": "looks-at-one-number",
+       "s": "calls-them-equal"
+      }
+     },
+     {
+      "t": "First: 10 friends share 5 ribbons. Second: 6 friends share 2 ribbons.",
+      "g": "a",
+      "e": {
+       "b": "looks-at-one-number",
+       "s": "calls-them-equal"
+      }
+     },
+     {
+      "t": "First: 12 friends share 2 ribbons. Second: 7 friends share 1 ribbon.",
+      "g": "a",
+      "e": {
+       "b": "looks-at-one-number",
+       "s": "calls-them-equal"
+      }
+     },
+     {
+      "t": "First: 5 friends share 1 ribbon. Second: 2 friends share 1 ribbon.",
+      "g": "b",
+      "e": {
+       "a": "more-sharers-get-more",
+       "s": "calls-them-equal"
+      }
+     },
+     {
+      "t": "First: 4 friends share 1 ribbon. Second: 3 friends share 1 ribbon.",
+      "g": "b",
+      "e": {
+       "a": "more-sharers-get-more",
+       "s": "calls-them-equal"
+      }
+     },
+     {
+      "t": "First: 10 friends share 1 ribbon. Second: 4 friends share 1 ribbon.",
+      "g": "b",
+      "e": {
+       "a": "more-sharers-get-more",
+       "s": "calls-them-equal"
+      }
+     },
+     {
+      "t": "First: 8 friends share 1 ribbon. Second: 6 friends share 1 ribbon.",
+      "g": "b",
+      "e": {
+       "a": "more-sharers-get-more",
+       "s": "calls-them-equal"
+      }
+     },
+     {
+      "t": "First: 8 friends share 1 ribbon. Second: 7 friends share 1 ribbon.",
+      "g": "b",
+      "e": {
+       "a": "more-sharers-get-more",
+       "s": "calls-them-equal"
+      }
+     },
+     {
+      "t": "First: 9 friends share 1 ribbon. Second: 5 friends share 1 ribbon.",
+      "g": "b",
+      "e": {
+       "a": "more-sharers-get-more",
+       "s": "calls-them-equal"
+      }
+     },
+     {
+      "t": "First: 3 friends share 1 ribbon. Second: 4 friends share 2 ribbons.",
+      "g": "b",
+      "e": {
+       "a": "looks-at-one-number",
+       "s": "calls-them-equal"
+      }
+     },
+     {
+      "t": "First: 5 friends share 1 ribbon. Second: 6 friends share 2 ribbons.",
+      "g": "b",
+      "e": {
+       "a": "looks-at-one-number",
+       "s": "calls-them-equal"
+      }
+     },
+     {
+      "t": "First: 5 friends share 1 ribbon. Second: 8 friends share 2 ribbons.",
+      "g": "b",
+      "e": {
+       "a": "looks-at-one-number",
+       "s": "calls-them-equal"
+      }
+     },
+     {
+      "t": "First: 6 friends share 1 ribbon. Second: 10 friends share 2 ribbons.",
+      "g": "b",
+      "e": {
+       "a": "looks-at-one-number",
+       "s": "calls-them-equal"
+      }
+     },
+     {
+      "t": "First: 4 friends share 1 ribbon. Second: 6 friends share 3 ribbons.",
+      "g": "b",
+      "e": {
+       "a": "looks-at-one-number",
+       "s": "calls-them-equal"
+      }
+     },
+     {
+      "t": "First: 4 friends share 1 ribbon. Second: 9 friends share 3 ribbons.",
+      "g": "b",
+      "e": {
+       "a": "looks-at-one-number",
+       "s": "calls-them-equal"
+      }
+     },
+     {
+      "t": "First: 6 friends share 1 ribbon. Second: 12 friends share 3 ribbons.",
+      "g": "b",
+      "e": {
+       "a": "looks-at-one-number",
+       "s": "calls-them-equal"
+      }
+     },
+     {
+      "t": "First: 8 friends share 2 ribbons. Second: 12 friends share 4 ribbons.",
+      "g": "b",
+      "e": {
+       "a": "looks-at-one-number",
+       "s": "calls-them-equal"
+      }
+     },
+     {
+      "t": "First: 9 friends share 3 ribbons. Second: 8 friends share 4 ribbons.",
+      "g": "b",
+      "e": {
+       "a": "more-sharers-get-more",
+       "s": "calls-them-equal"
+      }
+     },
+     {
+      "t": "First: 9 friends share 1 ribbon. Second: 12 friends share 2 ribbons.",
+      "g": "b",
+      "e": {
+       "a": "looks-at-one-number",
+       "s": "calls-them-equal"
+      }
+     },
+     {
+      "t": "First: 6 friends share 2 ribbons. Second: 3 friends share 1 ribbon.",
+      "g": "s",
+      "e": {
+       "b": "looks-at-one-number",
+       "a": "more-sharers-get-more"
+      }
+     },
+     {
+      "t": "First: 2 friends share 1 ribbon. Second: 8 friends share 4 ribbons.",
+      "g": "s",
+      "e": {
+       "b": "more-sharers-get-more",
+       "a": "looks-at-one-number"
+      }
+     },
+     {
+      "t": "First: 8 friends share 2 ribbons. Second: 4 friends share 1 ribbon.",
+      "g": "s",
+      "e": {
+       "b": "looks-at-one-number",
+       "a": "more-sharers-get-more"
+      }
+     },
+     {
+      "t": "First: 5 friends share 1 ribbon. Second: 10 friends share 2 ribbons.",
+      "g": "s",
+      "e": {
+       "b": "more-sharers-get-more",
+       "a": "looks-at-one-number"
+      }
+     },
+     {
+      "t": "First: 9 friends share 3 ribbons. Second: 3 friends share 1 ribbon.",
+      "g": "s",
+      "e": {
+       "b": "looks-at-one-number",
+       "a": "more-sharers-get-more"
+      }
+     },
+     {
+      "t": "First: 4 friends share 1 ribbon. Second: 12 friends share 3 ribbons.",
+      "g": "s",
+      "e": {
+       "b": "more-sharers-get-more",
+       "a": "looks-at-one-number"
+      }
+     },
+     {
+      "t": "First: 6 friends share 3 ribbons. Second: 2 friends share 1 ribbon.",
+      "g": "s",
+      "e": {
+       "b": "looks-at-one-number",
+       "a": "more-sharers-get-more"
+      }
+     },
+     {
+      "t": "First: 6 friends share 2 ribbons. Second: 9 friends share 3 ribbons.",
+      "g": "s",
+      "e": {
+       "b": "more-sharers-get-more",
+       "a": "looks-at-one-number"
+      }
+     },
+     {
+      "t": "First: 6 friends share 1 ribbon. Second: 12 friends share 2 ribbons.",
+      "g": "s",
+      "e": {
+       "b": "more-sharers-get-more",
+       "a": "looks-at-one-number"
+      }
+     },
+     {
+      "t": "First: 4 friends share 2 ribbons. Second: 10 friends share 5 ribbons.",
+      "g": "s",
+      "e": {
+       "b": "more-sharers-get-more",
+       "a": "looks-at-one-number"
+      }
+     },
+     {
+      "t": "First: 8 friends share 2 ribbons. Second: 12 friends share 3 ribbons.",
+      "g": "s",
+      "e": {
+       "b": "more-sharers-get-more",
+       "a": "looks-at-one-number"
+      }
+     },
+     {
+      "t": "First: 12 friends share 4 ribbons. Second: 6 friends share 2 ribbons.",
+      "g": "s",
+      "e": {
+       "b": "looks-at-one-number",
+       "a": "more-sharers-get-more"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "stairs-of-strips",
+   "can": "stairs",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "1/5",
+      "a": "between 1/4 and 1/6"
+     },
+     {
+      "x": "1/10",
+      "a": "after 1/8, it is the shortest"
+     },
+     {
+      "x": "1/7",
+      "a": "between 1/6 and 1/8"
+     },
+     {
+      "x": "1/12",
+      "a": "after 1/8, it is the shortest"
+     }
+    ]
+   },
+   "materials": "five paper strips, each 24 cm long | ruler | pencil | blunt scissors",
+   "setup": "cut a piece from each strip: 12 cm, 8 cm, 6 cm, 4 cm and 3 cm; write 1/2, 1/3, 1/4, 1/6 and 1/8 on the pieces | mix them, writing side down",
+   "ask": "say: build stairs, the longest step at the bottom | then turn them over | ask: what do the numbers do while the steps get shorter? why? | then: where would {x} go? | answer: {a} | ask: could a step ever have length 0?",
+   "watch": [
+    {
+     "see": "says that more parts make each part shorter",
+     "means": "the heart of it",
+     "next": "ask: which is shorter, 1/50 or 1/100?"
+    },
+    {
+     "see": "says the numbers go up as the steps go down, and no more",
+     "means": "sees the pattern, the reason is open",
+     "next": "ask: what did we do to the strip to get 1/8?"
+    },
+    {
+     "see": "wants to put {x} in the wrong place",
+     "means": "may go by the size of the bottom number",
+     "next": "fold or draw it on a strip of 24 cm"
+    },
+    {
+     "see": "says there is always a smaller one",
+     "means": "a fine thought, and right",
+     "next": "ask: how would you make it?"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down"
+  },
+  {
+   "id": "how-many-fit-in",
+   "can": "fit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "1/2",
+      "s": "1/8",
+      "n": "4",
+      "w": "12 cm and 3 cm"
+     },
+     {
+      "b": "1/3",
+      "s": "1/6",
+      "n": "2",
+      "w": "8 cm and 4 cm"
+     },
+     {
+      "b": "1/4",
+      "s": "1/8",
+      "n": "2",
+      "w": "6 cm and 3 cm"
+     },
+     {
+      "b": "1/2",
+      "s": "1/6",
+      "n": "3",
+      "w": "12 cm and 4 cm"
+     },
+     {
+      "b": "1/3",
+      "s": "1/12",
+      "n": "4",
+      "w": "8 cm and 2 cm"
+     }
+    ]
+   },
+   "materials": "paper and pencil | ruler",
+   "setup": "draw two bars under each other, each 24 cm long",
+   "ask": "say: color {b} of the upper bar | ask before drawing: how many pieces of size {s} fit into that? how do you know? | then draw them below and compare | answer: {n}; {w} on these bars | ask: which one is more, then, {b} or {s}?",
+   "watch": [
+    {
+     "see": "works it out from the bottom numbers and checks on the drawing",
+     "means": "may see how the parts lie in each other",
+     "next": "ask: which other pairs fit without a gap?"
+    },
+    {
+     "see": "thinks {s} is more",
+     "means": "may go by the size of the bottom number",
+     "next": "ask: how many of them does it take to fill the whole bar?"
+    },
+    {
+     "see": "the paper is too small for 24 cm",
+     "means": "turn it sideways, or take bars of 12 cm",
+     "next": "then every length is half as long"
+    },
+    {
+     "see": "knows the number without drawing",
+     "means": "right",
+     "next": "ask for a drawing that would convince somebody"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "order in a row and on a line": "comparing-unit-fractions-3rd",
+  "different top numbers": "comparing-fractions"
+ },
+ "sources": [
+  "https://files.eric.ed.gov/fulltext/EJ1139514.pdf"
+ ],
+ "lines": {
+  "share": "All ribbons are equally long, and each group shares fairly. Who gets the longer piece?",
+  "share.a": "find how many friends there are for each ribbon: 8 friends with 2 ribbons are 4 for each ribbon | the first group has fewer friends for each ribbon, so its pieces are longer",
+  "share.b": "find how many friends there are for each ribbon: 8 friends with 2 ribbons are 4 for each ribbon | the second group has fewer friends for each ribbon, so its pieces are longer",
+  "share.s": "find how many friends there are for each ribbon: 8 friends with 2 ribbons are 4 for each ribbon | here both groups have the same number of friends for each ribbon"
+ }
+}

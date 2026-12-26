@@ -1,0 +1,119 @@
+{
+ "title": "Ordering numbers up to 20",
+ "intro": "Your child is learning to put numbers in order. In an ordered list every step goes the same way, up or down.",
+ "errors": {
+  "starts-at-the-end": {
+   "means": "Your child may be mixing up smallest first and largest first.",
+   "next": "Ask, \"Which one goes first today?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may be looking at the first digit only, so that 12 comes before 5.",
+   "next": "Find each number on a number line."
+  },
+  "mixes-up-and-down": {
+   "means": "Your child may be reading from the right, or mixing up the words.",
+   "next": "Point to the first number, then to the next, and ask, \"Larger or smaller?\""
+  },
+  "goes-by-the-first-digit": {
+   "means": "Your child may take 12 for less than 9 because it starts with 1.",
+   "next": "Find both on the number line."
+  },
+  "looks-at-the-ends-only": {
+   "means": "Your child may be checking only the ends.",
+   "next": "Go from neighbor to neighbor and ask, \"Up, down, up?\""
+  }
+ },
+ "tasks": {
+  "three-numbers-up-or-down": {
+   "title": "Three numbers in order",
+   "about": "This checks whether your child can put three numbers in order, up or down."
+  },
+  "up-down-or-mixed": {
+   "title": "Up, down or mixed?",
+   "about": "This checks whether your child can tell whether a list goes up, goes down or is mixed."
+  },
+  "the-machine-sees-only-two": {
+   "title": "The machine sees two",
+   "materials": "Four paper cards with the numbers {m}, with a line under each number. A sheet of paper with a window cut or folded, so that just two cards show.",
+   "setup": "Lay the cards in a row, from your child's left to right: {m}. Lay the sheet with the window over the first two.",
+   "say": "Say, \"This machine can see only two cards at a time. If the left one is larger, it changes the two. If not, it leaves them.\" Move the window one card on each time. At the end, start again at the left. Your child is the machine and says what it does. Stop when it goes through once without a change. Ask, \"Is the row in order now? How does the machine know, though it never saw all four?\" Answer: in the end the row is {e}. After each round it is {t}. That is {n} changes in all.",
+   "watch": [
+    {
+     "see": "Changes two cards that are in order already.",
+     "means": "Your child may think the machine must always change.",
+     "next": "Read the rule again: only if the left one is larger."
+    },
+    {
+     "see": "Sees the end from the start and wants to skip.",
+     "means": "Your child may see all four at once.",
+     "next": "Say, \"You can. The machine cannot. What must it do?\""
+    },
+    {
+     "see": "Stops after the first round.",
+     "means": "Your child may think once is enough.",
+     "next": "Go through again and ask, \"Is there a change?\""
+    },
+    {
+     "see": "Says that when no two neighbors are wrong, the row is right.",
+     "means": "Your child has found why it works.",
+     "next": "Try it with five cards."
+    }
+   ],
+   "safety": "Paper cards are not for a child who mouths things. A grown-up cuts the window."
+  },
+  "short-words-long-words": {
+   "title": "Short words, long words",
+   "materials": "Paper and pencil.",
+   "setup": "Write these words large, one on each piece of paper: {w}.",
+   "say": "Ask, \"Which word do you think is the shortest? The longest? No counting yet.\" Then your child counts the letters in each word and writes the number on it. Lay them in order, the fewest letters first. Then turn the whole row around and ask, \"What stays the same? What changes?\" Ask, \"Is the longest word also the largest animal?\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Goes by how wide the word was written.",
+     "means": "Your child may be looking at the length on paper.",
+     "next": "Count the letters."
+    },
+    {
+     "see": "Counts a letter twice.",
+     "means": "Your child may be losing the place.",
+     "next": "Put a dot under each letter while counting."
+    },
+    {
+     "see": "Puts {x} the wrong way round.",
+     "means": "Your child may be looking at the last digit.",
+     "next": "Find both on the number line."
+    },
+    {
+     "see": "Wants to add another word.",
+     "means": "Your child is using the order.",
+     "next": "Ask, \"Where does your word go? Does anything have to move?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "way": "Read the list from left to right. What do the numbers do? Tap one. Then tap the check mark.",
+  "way.up": "Each number is larger than the one before.",
+  "way.down": "Each number is smaller than the one before.",
+  "way.mix": "At one place it goes up, at another it goes down.",
+  "up1": "Put the three numbers in order, the smallest first. Tap them in order. Then tap the check mark.",
+  "up1.why": "On a number line each next number stands farther toward 20.",
+  "down1": "Put the three numbers in order, the largest first. Tap them in order. Then tap the check mark.",
+  "down1.why": "On a number line each next number stands farther toward 0.",
+  "up2": "Put the three numbers in order, the smallest first. Tap them in order. Then tap the check mark.",
+  "up2.why": "On a number line each next number stands farther toward 20.",
+  "down2": "Put the three numbers in order, the largest first. Tap them in order. Then tap the check mark.",
+  "down2.why": "On a number line each next number stands farther toward 0.",
+  "up3": "Put the three numbers in order, the smallest first. Tap them in order. Then tap the check mark.",
+  "up3.why": "On a number line each next number stands farther toward 20.",
+  "down3": "Put the three numbers in order, the largest first. Tap them in order. Then tap the check mark.",
+  "down3.why": "On a number line each next number stands farther toward 0.",
+  "up4": "Put the three numbers in order, the smallest first. Tap them in order. Then tap the check mark.",
+  "up4.why": "On a number line each next number stands farther toward 20.",
+  "down4": "Put the three numbers in order, the largest first. Tap them in order. Then tap the check mark.",
+  "down4.why": "On a number line each next number stands farther toward 0.",
+  "up5": "Put the three numbers in order, the smallest first. Tap them in order. Then tap the check mark.",
+  "up5.why": "On a number line each next number stands farther toward 20.",
+  "down5": "Put the three numbers in order, the largest first. Tap them in order. Then tap the check mark.",
+  "down5.why": "On a number line each next number stands farther toward 0."
+ }
+}

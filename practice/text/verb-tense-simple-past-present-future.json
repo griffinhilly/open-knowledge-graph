@@ -1,0 +1,112 @@
+{
+ "title": "Past, present and future",
+ "intro": "Your child is learning how the verb helps to tell when something happens, and that the present has more than one job.",
+ "errors": {
+  "looks-like-now": {
+   "means": "\"Put\" and \"cut\" look the same in the past, so your child may take them for the present.",
+   "next": "Try \"he puts\" and ask, \"Is there an s here?\""
+  },
+  "future-with-present-form": {
+   "means": "Your child has learned that the present form goes with the present time.",
+   "next": "Say, \"The bus leaves tomorrow.\" It sounds right."
+  },
+  "mixes-before-and-after": {
+   "means": "Your child may read only the noun and take past for later, or the other way.",
+   "next": "Point behind you for yesterday and ahead for tomorrow, and read again."
+  },
+  "state-is-now": {
+   "means": "Your child may look for an action and not see that it is so at this moment.",
+   "next": "Ask, \"Is that so while I speak?\""
+  },
+  "habit-for-now": {
+   "means": "The present does both jobs, so a habit and this minute can look alike.",
+   "next": "Ask, \"Is it going on while I speak?\""
+  },
+  "truth-for-habit": {
+   "means": "Both go on and on, what somebody does often and what is always so.",
+   "next": "Ask, \"Could somebody decide to stop it?\""
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups are not clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "which-time-word": {
+   "title": "Which time word?",
+   "about": "This checks whether your child can find the time word that the verb allows."
+  },
+  "three-jobs-of-the-present": {
+   "title": "Three jobs of the present",
+   "about": "This checks whether your child can tell the three jobs of the present apart."
+  },
+  "move-the-story": {
+   "title": "Move the story",
+   "materials": "Nothing is needed. Use paper if you like.",
+   "setup": "Read this aloud: {s}",
+   "say": "Your child tells it as if it happened every day. One way: {a}. Then your child tells it as a plan or a guess about tomorrow. One way: {b}. Ask, \"Which words did you have to change? Which one was the hardest? Which of the three is the funniest?\" Then your child tells you a story, and you move it.",
+   "watch": [
+    {
+     "see": "Changes only the time word.",
+     "means": "The verb must move with it.",
+     "next": "Say the first line together: \"Every day Lin goes...\""
+    },
+    {
+     "see": "Says \"will\" only once.",
+     "means": "That is right. One \"will\" can hold for both verbs, as in \"She will see a frog and take a photo.\"",
+     "next": "Say, \"Fine,\" and go on."
+    },
+    {
+     "see": "Uses \"going to\".",
+     "means": "That is just as good.",
+     "next": "Ask, \"What is the difference for you?\""
+    },
+    {
+     "see": "Says \"goed\" or \"taked\".",
+     "means": "Your child is using the main rule.",
+     "next": "Say it back: \"went\", \"took\"."
+    }
+   ]
+  },
+  "my-day-and-my-book": {
+   "title": "My day and my book",
+   "materials": "Nothing is needed.",
+   "setup": "Say, \"Tell me what happened to you this morning, in three sentences.\" Then say, \"Tell me what happens in this: {b}.\"",
+   "say": "Listen to the verbs. Ask, \"In which time did you tell your morning? In which time did you tell the story?\" Say, \"Many people tell what is in a book in the present, for it is there each time you open it.\" Here is an example. {e} Your child tells the story again in the past. It works that way too. Ask, \"Which one would you choose for the back of a book?\"",
+   "watch": [
+    {
+     "see": "Tells both in the past.",
+     "means": "That is quite right too.",
+     "next": "Read the back of a book together and see which time it uses."
+    },
+    {
+     "see": "Uses the present for the book without noticing.",
+     "means": "Your child has heard it often.",
+     "next": "Point it out: \"You said the fox sees.\""
+    },
+    {
+     "see": "Mixes both times in one story.",
+     "means": "That happens easily in talk.",
+     "next": "Let your child choose one and tell it again."
+    },
+    {
+     "see": "Tells the morning in the present, to make it lively.",
+     "means": "People who tell stories do that on purpose.",
+     "next": "Ask, \"How long can you keep it up?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "when": "Which words can end the sentence? Tap one. Then tap the check mark.",
+  "when.y": "The verb tells of something that is over.",
+  "when.n": "The verb tells how it is at this moment.",
+  "when.t": "The verb, with its helper or its plan, tells of something still to come.",
+  "when.same": "This verb looks the same in the past. For now it would be another form or another sentence.",
+  "when.plan": "The form is the present, and still it tells of a plan for later. Buses, trains and schools go by plan.",
+  "jobs": "Each sentence is in the present. What does it tell? Tap one. Then tap the check mark.",
+  "jobs.n": "It is so while somebody says it, and it may soon be over.",
+  "jobs.h": "It is a habit. It does not say that it happens at this very moment.",
+  "jobs.a": "It is a fact. It does not depend on the day or on who does it."
+ }
+}

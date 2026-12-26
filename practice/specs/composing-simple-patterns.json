@@ -1,0 +1,681 @@
+{
+ "topic": "composing-simple-patterns",
+ "understand": {
+  "job": "composing means making own music by choosing sounds and silences and their order",
+  "tools": "do it again, change a bit, or bring something new: with these three one can build a whole piece",
+  "keep": "change one thing at a time and compare; keep the one you like",
+  "plan": "a rule that you set yourself can help you begin; you may break it on purpose",
+  "taste": "which version is better is your choice; somebody else may choose another",
+  "way": "clapping, tapping a foot, nodding, a light switched on and off or a hand on the table that shakes all show a beat; nobody has to hear it; any sound maker, voice, body or hand will do"
+ },
+ "can": {
+  "hear": {
+   "claim": "recognize",
+   "does": "tells whether the second part repeats, ends in another way or begins anew"
+  },
+  "rule": {
+   "claim": "recognize",
+   "does": "finds the pattern that keeps to a rule"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "builds a short piece from repeating and changing"
+  },
+  "change": {
+   "claim": "explain",
+   "does": "changes one thing and says what it does"
+  },
+  "share": {
+   "claim": "transfer",
+   "does": "writes a piece so that somebody else can play it"
+  }
+ },
+ "errors": {
+  "misses-the-change": {
+   "looks": "takes two parts for the same that are not",
+   "suggests": "may have compared only the beginning",
+   "next": "go step by step with two fingers, one on each part"
+  },
+  "sees-a-change-that-is-not-there": {
+   "looks": "finds a change where there is none",
+   "suggests": "may have slipped by one place",
+   "next": "put one part under the other"
+  },
+  "looks-at-the-wrong-end": {
+   "looks": "mixes up a new beginning and a new ending",
+   "suggests": "may have noticed only that they share a piece",
+   "next": "ask: is the first sound the same?"
+  },
+  "wrong-group": {
+   "looks": "picks another kind of change",
+   "suggests": "may be a guess",
+   "next": "compare the first sound, then the last"
+  },
+  "forgets-one-rule": {
+   "looks": "keeps one rule and not the other",
+   "suggests": "two rules at once are a lot",
+   "next": "check one rule, then go back for the other"
+  },
+  "does-not-add-up": {
+   "looks": "keeps both rules, but has five beats",
+   "suggests": "may have counted sounds and not beats",
+   "next": "write 2 over each long one and 1 over the others"
+  }
+ },
+ "tasks": [
+  {
+   "id": "again-or-new",
+   "can": "hear",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "again",
+    "groups": {
+     "same": "it repeats the first",
+     "start": "it begins the same and ends in another way",
+     "nw": "it begins in another way"
+    },
+    "items": [
+     {
+      "t": "short rest long / short rest long",
+      "g": "same",
+      "e": {
+       "start": "sees-a-change-that-is-not-there",
+       "nw": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "t": "short short short rest / short short long",
+      "g": "start",
+      "e": {
+       "same": "misses-the-change",
+       "nw": "looks-at-the-wrong-end"
+      }
+     },
+     {
+      "t": "short rest short short / rest short short short",
+      "g": "nw",
+      "e": {
+       "same": "misses-the-change",
+       "start": "looks-at-the-wrong-end"
+      }
+     },
+     {
+      "t": "short short long / short short long",
+      "g": "same",
+      "e": {
+       "start": "sees-a-change-that-is-not-there",
+       "nw": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "t": "short short short short / short short long",
+      "g": "start",
+      "e": {
+       "same": "misses-the-change",
+       "nw": "looks-at-the-wrong-end"
+      }
+     },
+     {
+      "t": "long rest short / short short rest short",
+      "g": "nw",
+      "e": {
+       "same": "misses-the-change",
+       "start": "looks-at-the-wrong-end"
+      }
+     },
+     {
+      "t": "short rest short short / short rest short short",
+      "g": "same",
+      "e": {
+       "start": "sees-a-change-that-is-not-there",
+       "nw": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "t": "rest short long / rest short short short",
+      "g": "start",
+      "e": {
+       "same": "misses-the-change",
+       "nw": "looks-at-the-wrong-end"
+      }
+     },
+     {
+      "t": "long rest short / rest short long",
+      "g": "nw",
+      "e": {
+       "same": "misses-the-change",
+       "start": "wrong-group"
+      }
+     },
+     {
+      "t": "rest short long / rest short long",
+      "g": "same",
+      "e": {
+       "start": "sees-a-change-that-is-not-there",
+       "nw": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "t": "short short long / short short short short",
+      "g": "start",
+      "e": {
+       "same": "misses-the-change",
+       "nw": "looks-at-the-wrong-end"
+      }
+     },
+     {
+      "t": "rest short long / short long rest",
+      "g": "nw",
+      "e": {
+       "same": "misses-the-change",
+       "start": "wrong-group"
+      }
+     },
+     {
+      "t": "short long rest / short long rest",
+      "g": "same",
+      "e": {
+       "start": "sees-a-change-that-is-not-there",
+       "nw": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "t": "short short short rest / short short rest short",
+      "g": "start",
+      "e": {
+       "same": "misses-the-change",
+       "nw": "looks-at-the-wrong-end"
+      }
+     },
+     {
+      "t": "short short rest short / long rest short",
+      "g": "nw",
+      "e": {
+       "same": "misses-the-change",
+       "start": "looks-at-the-wrong-end"
+      }
+     },
+     {
+      "t": "short short rest short / short short rest short",
+      "g": "same",
+      "e": {
+       "start": "sees-a-change-that-is-not-there",
+       "nw": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "t": "short rest long / short rest short short",
+      "g": "start",
+      "e": {
+       "same": "misses-the-change",
+       "nw": "looks-at-the-wrong-end"
+      }
+     },
+     {
+      "t": "rest short long / long rest short",
+      "g": "nw",
+      "e": {
+       "same": "misses-the-change",
+       "start": "wrong-group"
+      }
+     },
+     {
+      "t": "rest long short / rest long short",
+      "g": "same",
+      "e": {
+       "start": "sees-a-change-that-is-not-there",
+       "nw": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "t": "short long short / short long rest",
+      "g": "start",
+      "e": {
+       "same": "misses-the-change",
+       "nw": "looks-at-the-wrong-end"
+      }
+     },
+     {
+      "t": "rest short short short / short rest short short",
+      "g": "nw",
+      "e": {
+       "same": "misses-the-change",
+       "start": "looks-at-the-wrong-end"
+      }
+     },
+     {
+      "t": "long short rest / long short rest",
+      "g": "same",
+      "e": {
+       "start": "sees-a-change-that-is-not-there",
+       "nw": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "t": "short long rest / short long short",
+      "g": "start",
+      "e": {
+       "same": "misses-the-change",
+       "nw": "looks-at-the-wrong-end"
+      }
+     },
+     {
+      "t": "short rest short short / long rest short",
+      "g": "nw",
+      "e": {
+       "same": "misses-the-change",
+       "start": "looks-at-the-wrong-end"
+      }
+     },
+     {
+      "t": "long short short / long short short",
+      "g": "same",
+      "e": {
+       "start": "sees-a-change-that-is-not-there",
+       "nw": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "t": "long short short / long short rest",
+      "g": "start",
+      "e": {
+       "same": "misses-the-change",
+       "nw": "looks-at-the-wrong-end"
+      }
+     },
+     {
+      "t": "short short rest short / rest long short",
+      "g": "nw",
+      "e": {
+       "same": "misses-the-change",
+       "start": "looks-at-the-wrong-end"
+      }
+     },
+     {
+      "t": "short long short / short long short",
+      "g": "same",
+      "e": {
+       "start": "sees-a-change-that-is-not-there",
+       "nw": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "t": "short short short rest / short short short short",
+      "g": "start",
+      "e": {
+       "same": "misses-the-change",
+       "nw": "looks-at-the-wrong-end"
+      }
+     },
+     {
+      "t": "long rest short / rest long short",
+      "g": "nw",
+      "e": {
+       "same": "misses-the-change",
+       "start": "looks-at-the-wrong-end"
+      }
+     },
+     {
+      "t": "short rest long / rest long short",
+      "g": "nw",
+      "e": {
+       "same": "misses-the-change",
+       "start": "wrong-group"
+      }
+     },
+     {
+      "t": "short rest long / long short rest",
+      "g": "nw",
+      "e": {
+       "same": "misses-the-change",
+       "start": "wrong-group"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-one-keeps-the-rule",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "rule",
+    "items": [
+     {
+      "id": "r0",
+      "show": "Four beats. It begins with a rest. It ends with a long sound.",
+      "a": "rest short long",
+      "no": {
+       "rest rest short short": "forgets-one-rule",
+       "rest short short long": "does-not-add-up"
+      }
+     },
+     {
+      "id": "r1",
+      "show": "Four beats. It begins with a long sound. It has exactly one rest.",
+      "a": "long rest short",
+      "no": {
+       "long rest rest": "forgets-one-rule",
+       "long short rest short": "does-not-add-up"
+      }
+     },
+     {
+      "id": "r2",
+      "show": "Four beats. It has no rest. It begins and ends in the same way.",
+      "a": "short short short short",
+      "no": {
+       "rest short short rest": "forgets-one-rule",
+       "short short long short": "does-not-add-up"
+      }
+     },
+     {
+      "id": "r3",
+      "show": "Four beats. It begins with a long sound. It ends with a rest.",
+      "a": "long rest rest",
+      "no": {
+       "short rest rest rest": "forgets-one-rule",
+       "long short rest rest": "does-not-add-up"
+      }
+     },
+     {
+      "id": "r4",
+      "show": "Four beats. It has exactly one rest. It has two short sounds side by side.",
+      "a": "short short rest short",
+      "no": {
+       "short long rest": "forgets-one-rule",
+       "short short rest short short": "does-not-add-up"
+      }
+     },
+     {
+      "id": "r5",
+      "show": "Four beats. It ends with a long sound. It has two short sounds side by side.",
+      "a": "short short long",
+      "no": {
+       "short rest short short": "forgets-one-rule",
+       "short short short long": "does-not-add-up"
+      }
+     },
+     {
+      "id": "r6",
+      "show": "Four beats. It begins with a rest. It has two short sounds side by side.",
+      "a": "rest rest short short",
+      "no": {
+       "short short short rest": "forgets-one-rule",
+       "rest short short short short": "does-not-add-up"
+      }
+     },
+     {
+      "id": "r7",
+      "show": "Four beats. It ends with a long sound. It has exactly one rest.",
+      "a": "short rest long",
+      "no": {
+       "short short rest short": "forgets-one-rule",
+       "rest short short long": "does-not-add-up"
+      }
+     },
+     {
+      "id": "r8",
+      "show": "Four beats. It begins with a long sound. It has two short sounds side by side.",
+      "a": "long short short",
+      "no": {
+       "long short rest": "forgets-one-rule",
+       "long short short short": "does-not-add-up"
+      }
+     },
+     {
+      "id": "r9",
+      "show": "Four beats. It has no rest. It ends with a long sound.",
+      "a": "short short long",
+      "no": {
+       "rest short long": "forgets-one-rule",
+       "short short short long": "does-not-add-up"
+      }
+     },
+     {
+      "id": "r10",
+      "show": "Four beats. It begins and ends in the same way. It has exactly one rest.",
+      "a": "short short rest short",
+      "no": {
+       "short rest rest short": "forgets-one-rule",
+       "short short short rest short": "does-not-add-up"
+      }
+     },
+     {
+      "id": "r11",
+      "show": "Four beats. It ends with a rest. It has two short sounds side by side.",
+      "a": "short short short rest",
+      "no": {
+       "short rest rest rest": "forgets-one-rule",
+       "short short short rest rest": "does-not-add-up"
+      }
+     },
+     {
+      "id": "r12",
+      "show": "Four beats. It begins with a long sound. It has no rest.",
+      "a": "long short short",
+      "no": {
+       "short short short short": "forgets-one-rule",
+       "long short short short": "does-not-add-up"
+      }
+     },
+     {
+      "id": "r13",
+      "show": "Four beats. It begins and ends in the same way. It has two short sounds side by side.",
+      "a": "rest short short rest",
+      "no": {
+       "rest short rest rest": "forgets-one-rule",
+       "short short rest short short": "does-not-add-up"
+      }
+     },
+     {
+      "id": "r14",
+      "show": "Four beats. It has no rest. It has two short sounds side by side.",
+      "a": "long short short",
+      "no": {
+       "short short short rest": "forgets-one-rule",
+       "short short short long": "does-not-add-up"
+      }
+     },
+     {
+      "id": "r15",
+      "show": "Four beats. It has exactly one rest. It begins and ends in the same way.",
+      "a": "short short rest short",
+      "no": {
+       "short long short": "forgets-one-rule",
+       "short short short rest short": "does-not-add-up"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "again-again-change-again",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "plan": [
+      "A, A, B, A",
+      "A, B, A, B",
+      "A, A, A, B",
+      "A, B, B, A"
+     ],
+     "with": [
+      "knees and table",
+      "two sounds of your voice",
+      "a box and a pencil",
+      "big and small movements, with no sound at all"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "the plan: {plan} | the sounds: {with}",
+   "ask": "make up a short pattern that you can remember; call it A | make up another one that is different; call it B | play the plan | listen, watch or feel: would you like B to come later, or more often? | change the plan if you like | draw your own signs for A and B so that you find it again tomorrow",
+   "watch": [
+    {
+     "see": "invents a sound that is not on the list",
+     "means": "that is composing",
+     "next": "ask how it should be written"
+    },
+    {
+     "see": "A is a little different each time",
+     "means": "may be too long to remember",
+     "next": "make it shorter"
+    },
+    {
+     "see": "wants to play it over and over",
+     "means": "the piece is becoming firm",
+     "next": "be the audience"
+    },
+    {
+     "see": "says: I cannot do music",
+     "means": "may have heard that",
+     "next": "say: choose two sounds; that is the first step"
+    }
+   ],
+   "safety": "play softly and not close to anybody’s ear"
+  },
+  {
+   "id": "one-change-two-versions",
+   "can": "change",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "what": [
+      "put a rest where there was a sound",
+      "make the last sound long",
+      "play one part much softer",
+      "swap the first two sounds",
+      "leave out one sound",
+      "play one part with another sound maker"
+     ]
+    }
+   },
+   "materials": "your pattern from before, or a new one",
+   "setup": "the one change: {what}",
+   "ask": "play your pattern as it is | then with this one change | play both again | which one do you like for the beginning, which one for the end? | why? | keep both; write or draw them side by side | you may ask somebody else, but you decide",
+   "watch": [
+    {
+     "see": "likes the first one better",
+     "means": "trying it was still worth it",
+     "next": "ask: what did the change take away?"
+    },
+    {
+     "see": "changes many things at once",
+     "means": "has many ideas",
+     "next": "say: one now, the next one after it"
+    },
+    {
+     "see": "has no reason: it is just nicer",
+     "means": "that is allowed",
+     "next": "ask: more calm or more funny?"
+    }
+   ],
+   "safety": "play softly and not close to anybody’s ear"
+  },
+  {
+   "id": "can-somebody-else-play-it",
+   "can": "share",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "sign": [
+      "long and short lines",
+      "big and small dots",
+      "colors",
+      "the notes that you know"
+     ]
+    }
+   },
+   "materials": "paper, pencils or crayons",
+   "setup": "your child writes own pattern with {sign}",
+   "ask": "somebody else plays it from the paper, without a hint | your child listens or watches: is it what you meant? | where it went another way, ask: what was missing on the paper? | your child changes the paper, not the player | sometimes the mistake is nicer: ask whether to keep it",
+   "watch": [
+    {
+     "see": "adds a sign for how long or how soft",
+     "means": "thinks of the player",
+     "next": "ask: how does the player know how fast?"
+    },
+    {
+     "see": "explains it by voice",
+     "means": "the paper does not say it yet",
+     "next": "say: put into a sign what you just told me"
+    },
+    {
+     "see": "is cross with the player",
+     "means": "the piece matters to your child",
+     "next": "say: the paper is still being mended, nobody did wrong"
+    }
+   ],
+   "safety": "play softly and not close to anybody’s ear | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "which pattern is better": "taste",
+  "high and low": "pages about melody",
+  "finding and completing a given pattern": "the pattern pages in mathematics and the rhythm page before this one"
+ },
+ "sources": [
+  "https://drum.lib.umd.edu/handle/1903/7174 (abstract read: seven-year-olds made variations and changed them)"
+ ],
+ "lines": {
+  "again": "two parts of a rhythm, with a / between them. what does the second part do?",
+  "again.same": "each sound is the same, in the same order",
+  "again.start": "the first sounds are the same, the last one is not",
+  "again.nw": "the very first sound is different",
+  "rule.r0": "a long sound lasts two beats, a short sound and a rest last one beat each. which rhythm keeps to this plan?",
+  "rule.r0.why": "it fits both rules and fills four beats: a long one counts two, a short one and a rest count one each",
+  "rule.r1": "a long sound lasts two beats, a short sound and a rest last one beat each. which rhythm keeps to this plan?",
+  "rule.r1.why": "it fits both rules and fills four beats: a long one counts two, a short one and a rest count one each",
+  "rule.r2": "a long sound lasts two beats, a short sound and a rest last one beat each. which rhythm keeps to this plan?",
+  "rule.r2.why": "it fits both rules and fills four beats: a long one counts two, a short one and a rest count one each",
+  "rule.r3": "a long sound lasts two beats, a short sound and a rest last one beat each. which rhythm keeps to this plan?",
+  "rule.r3.why": "it fits both rules and fills four beats: a long one counts two, a short one and a rest count one each",
+  "rule.r4": "a long sound lasts two beats, a short sound and a rest last one beat each. which rhythm keeps to this plan?",
+  "rule.r4.why": "it fits both rules and fills four beats: a long one counts two, a short one and a rest count one each",
+  "rule.r5": "a long sound lasts two beats, a short sound and a rest last one beat each. which rhythm keeps to this plan?",
+  "rule.r5.why": "it fits both rules and fills four beats: a long one counts two, a short one and a rest count one each",
+  "rule.r6": "a long sound lasts two beats, a short sound and a rest last one beat each. which rhythm keeps to this plan?",
+  "rule.r6.why": "it fits both rules and fills four beats: a long one counts two, a short one and a rest count one each",
+  "rule.r7": "a long sound lasts two beats, a short sound and a rest last one beat each. which rhythm keeps to this plan?",
+  "rule.r7.why": "it fits both rules and fills four beats: a long one counts two, a short one and a rest count one each",
+  "rule.r8": "a long sound lasts two beats, a short sound and a rest last one beat each. which rhythm keeps to this plan?",
+  "rule.r8.why": "it fits both rules and fills four beats: a long one counts two, a short one and a rest count one each",
+  "rule.r9": "a long sound lasts two beats, a short sound and a rest last one beat each. which rhythm keeps to this plan?",
+  "rule.r9.why": "it fits both rules and fills four beats: a long one counts two, a short one and a rest count one each",
+  "rule.r10": "a long sound lasts two beats, a short sound and a rest last one beat each. which rhythm keeps to this plan?",
+  "rule.r10.why": "it fits both rules and fills four beats: a long one counts two, a short one and a rest count one each",
+  "rule.r11": "a long sound lasts two beats, a short sound and a rest last one beat each. which rhythm keeps to this plan?",
+  "rule.r11.why": "it fits both rules and fills four beats: a long one counts two, a short one and a rest count one each",
+  "rule.r12": "a long sound lasts two beats, a short sound and a rest last one beat each. which rhythm keeps to this plan?",
+  "rule.r12.why": "it fits both rules and fills four beats: a long one counts two, a short one and a rest count one each",
+  "rule.r13": "a long sound lasts two beats, a short sound and a rest last one beat each. which rhythm keeps to this plan?",
+  "rule.r13.why": "it fits both rules and fills four beats: a long one counts two, a short one and a rest count one each",
+  "rule.r14": "a long sound lasts two beats, a short sound and a rest last one beat each. which rhythm keeps to this plan?",
+  "rule.r14.why": "it fits both rules and fills four beats: a long one counts two, a short one and a rest count one each",
+  "rule.r15": "a long sound lasts two beats, a short sound and a rest last one beat each. which rhythm keeps to this plan?",
+  "rule.r15.why": "it fits both rules and fills four beats: a long one counts two, a short one and a rest count one each"
+ }
+}

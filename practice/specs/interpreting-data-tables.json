@@ -1,0 +1,1356 @@
+{
+ "topic": "interpreting-data-tables",
+ "understand": {
+  "two": "every number has two names: the one of its row and the one of its column",
+  "head": "the headings tell what is counted and in what unit: 4 \"in hundreds\" is 400",
+  "add": "going along a row and going down a column answer different questions",
+  "open": "a table tells only what is in it; the reason or the next day is not there",
+  "make": "a good table lets somebody else find a number quickly"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "finds, adds and compares numbers in a table"
+  },
+  "head": {
+   "claim": "produce",
+   "does": "uses the heading before giving a number"
+  },
+  "says": {
+   "claim": "recognize",
+   "does": "tells whether a table says something, says the opposite or does not tell"
+  },
+  "time": {
+   "claim": "transfer",
+   "does": "plans with a timetable"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "makes a table from mixed notes"
+  },
+  "hidden": {
+   "claim": "explain",
+   "does": "says why numbers without headings tell nothing"
+  }
+ },
+ "errors": {
+  "reads-the-wrong-row": {
+   "looks": "gives a number from another row",
+   "suggests": "may have slipped to the next line",
+   "next": "lay a ruler under the row"
+  },
+  "reads-the-wrong-column": {
+   "looks": "gives a number from another column",
+   "suggests": "may have slipped sideways",
+   "next": "go down from the heading with a finger"
+  },
+  "swaps-row-and-column": {
+   "looks": "takes the first name for the column and the second for the row",
+   "suggests": "may count places instead of reading the names",
+   "next": "read both names at the number you found"
+  },
+  "adds-the-other-way": {
+   "looks": "adds along the row where the column is wanted, or the other way",
+   "suggests": "may not ask what belongs together",
+   "next": "say what each number tells: do all of them belong to the question?"
+  },
+  "leaves-one-out": {
+   "looks": "leaves one number out",
+   "suggests": "may stop too early",
+   "next": "count: how many numbers must you add?"
+  },
+  "adds-instead": {
+   "looks": "adds where another step is wanted",
+   "suggests": "may take the first idea",
+   "next": "say the question in your own words"
+  },
+  "reads-one-number-only": {
+   "looks": "gives the larger number, not the difference",
+   "suggests": "took the first step of two",
+   "next": "now compare it with the other one"
+  },
+  "skips-the-heading": {
+   "looks": "gives the number as it stands",
+   "suggests": "may not read the heading",
+   "next": "read the heading aloud: what does a 4 mean here?"
+  },
+  "one-place-off": {
+   "looks": "ten times too large or too small",
+   "suggests": "may have slipped with the zeros",
+   "next": "a hundred has two zeros, a thousand three"
+  },
+  "reads-the-wrong-number": {
+   "looks": "uses a number that belongs to something else",
+   "suggests": "may have slipped to the next name",
+   "next": "point to the name, then to its number"
+  },
+  "reads-it-wrongly": {
+   "looks": "takes true for false, or false for true",
+   "suggests": "may have read another row or slipped in the sum",
+   "next": "write the numbers for the claim side by side"
+  },
+  "does-not-work-it-out": {
+   "looks": "says that the table does not tell, though it does",
+   "suggests": "may look for the claim word for word",
+   "next": "some things must be worked out: add or compare"
+  },
+  "reads-more-than-is-there": {
+   "looks": "believes something that is not in the table",
+   "suggests": "may use what is likely",
+   "next": "ask: which number tells you that?"
+  },
+  "takes-not-told-for-wrong": {
+   "looks": "calls it wrong because it is not there",
+   "suggests": "may think that what is not told is not so",
+   "next": "ask: does a number speak against it?"
+  }
+ },
+ "lines": {
+  "read.cell": "Find the number that is wanted.",
+  "read.cell.why": "first find the row by its name, then the thing you need in that row",
+  "read.row": "Find the number that is wanted.",
+  "read.row.why": "stay in this one row and add all its numbers",
+  "read.col": "Find the number that is wanted.",
+  "read.col.why": "take this one thing from every row and add the numbers",
+  "read.more": "Find the number that is wanted.",
+  "read.more.why": "take the same thing from both rows, then the smaller away from the larger",
+  "head.hundred": "How many is that really?",
+  "head.hundred.why": "the heading says \"in hundreds\": each number counts hundreds",
+  "head.thousand": "How many is that really?",
+  "head.thousand.why": "the heading says \"in thousands\": each number counts thousands",
+  "head.each": "How many is that really?",
+  "head.each.why": "the numbers under the days count boxes: multiply by the eggs in each box",
+  "head.day": "How many is that really?",
+  "head.day.why": "the number is for one day: multiply by the number of days",
+  "claim": "What does the table say about the claim?",
+  "claim.yes": "read or work out the numbers: the claim fits",
+  "claim.not": "read or work out the numbers: they say something else",
+  "claim.open": "no number in the table tells it; it may be so or not"
+ },
+ "tasks": [
+  {
+   "id": "row-then-column",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "read",
+    "items": [
+     {
+      "id": "cell",
+      "show": "Rain in mm. Ulm: April 89, May 55, June 34. Bree: April 39, May 83, June 76. Tarn: April 25, May 21, June 38. Wanted: Bree, April.",
+      "a": "39 mm",
+      "no": {
+       "89 mm": "reads-the-wrong-row",
+       "55 mm": "swaps-row-and-column"
+      }
+     },
+     {
+      "id": "row",
+      "show": "Books lent. Monday: stories 25, science 33, comics 13. Tuesday: stories 10, science 28, comics 27. Friday: stories 21, science 26, comics 40. Wanted: all of Tuesday together.",
+      "a": "65 books",
+      "no": {
+       "87 books": "adds-the-other-way",
+       "38 books": "leaves-one-out"
+      }
+     },
+     {
+      "id": "col",
+      "show": "Plants sold. May: roses 32, herbs 53, cacti 44. June: roses 13, herbs 26, cacti 52. July: roses 31, herbs 38, cacti 29. Wanted: cacti, all months together.",
+      "a": "125 plants",
+      "no": {
+       "98 plants": "adds-the-other-way",
+       "76 plants": "reads-the-wrong-column"
+      }
+     },
+     {
+      "id": "more",
+      "show": "Plants sold. May: roses 50, herbs 19, cacti 39. June: roses 9, herbs 59, cacti 54. July: roses 47, herbs 56, cacti 28. Wanted: cacti, how much more for June than for May.",
+      "a": "15 plants",
+      "no": {
+       "93 plants": "adds-instead",
+       "54 plants": "reads-one-number-only"
+      }
+     },
+     {
+      "id": "cell",
+      "show": "Rain in mm. Ulm: April 72, May 55, June 83. Bree: April 63, May 51, June 42. Tarn: April 44, May 52, June 45. Wanted: Ulm, May.",
+      "a": "55 mm",
+      "no": {
+       "51 mm": "reads-the-wrong-row",
+       "83 mm": "reads-the-wrong-column"
+      }
+     },
+     {
+      "id": "row",
+      "show": "Plants sold. May: roses 6, herbs 11, cacti 51. June: roses 46, herbs 55, cacti 21. July: roses 43, herbs 47, cacti 10. Wanted: all of July together.",
+      "a": "100 plants",
+      "no": {
+       "82 plants": "adds-the-other-way",
+       "68 plants": "reads-the-wrong-row"
+      }
+     },
+     {
+      "id": "col",
+      "show": "Books lent. Monday: stories 21, science 11, comics 29. Tuesday: stories 20, science 8, comics 6. Friday: stories 40, science 14, comics 34. Wanted: comics, all days together.",
+      "a": "69 books",
+      "no": {
+       "88 books": "adds-the-other-way",
+       "81 books": "reads-the-wrong-column"
+      }
+     },
+     {
+      "id": "more",
+      "show": "Books lent. Monday: stories 20, science 39, comics 38. Tuesday: stories 22, science 10, comics 9. Friday: stories 13, science 16, comics 27. Wanted: science, how much more for Friday than for Tuesday.",
+      "a": "6 books",
+      "no": {
+       "26 books": "adds-instead",
+       "9 books": "reads-the-wrong-column"
+      }
+     },
+     {
+      "id": "cell",
+      "show": "Plants sold. May: roses 53, herbs 13, cacti 45. June: roses 51, herbs 7, cacti 6. July: roses 23, herbs 34, cacti 35. Wanted: May, cacti.",
+      "a": "45 plants",
+      "no": {
+       "6 plants": "reads-the-wrong-row",
+       "13 plants": "reads-the-wrong-column"
+      }
+     },
+     {
+      "id": "row",
+      "show": "Rain in mm. Ulm: April 25, May 89, June 47. Bree: April 67, May 27, June 28. Tarn: April 44, May 34, June 69. Wanted: all of Bree together.",
+      "a": "122 mm",
+      "no": {
+       "150 mm": "adds-the-other-way",
+       "161 mm": "reads-the-wrong-row"
+      }
+     },
+     {
+      "id": "col",
+      "show": "Plants sold. May: roses 55, herbs 13, cacti 29. June: roses 60, herbs 41, cacti 54. July: roses 5, herbs 19, cacti 7. Wanted: herbs, all months together.",
+      "a": "73 plants",
+      "no": {
+       "155 plants": "adds-the-other-way",
+       "54 plants": "leaves-one-out"
+      }
+     },
+     {
+      "id": "more",
+      "show": "Books lent. Monday: stories 14, science 40, comics 32. Tuesday: stories 5, science 28, comics 23. Friday: stories 31, science 25, comics 30. Wanted: science, how much more for Monday than for Tuesday.",
+      "a": "12 books",
+      "no": {
+       "68 books": "adds-instead",
+       "40 books": "reads-one-number-only"
+      }
+     },
+     {
+      "id": "cell",
+      "show": "Rain in mm. Ulm: April 43, May 81, June 74. Bree: April 64, May 90, June 65. Tarn: April 86, May 61, June 53. Wanted: Bree, June.",
+      "a": "65 mm",
+      "no": {
+       "53 mm": "reads-the-wrong-row",
+       "90 mm": "reads-the-wrong-column"
+      }
+     },
+     {
+      "id": "row",
+      "show": "Books lent. Monday: stories 27, science 18, comics 25. Tuesday: stories 14, science 8, comics 36. Friday: stories 13, science 22, comics 23. Wanted: all of Monday together.",
+      "a": "70 books",
+      "no": {
+       "54 books": "adds-the-other-way",
+       "58 books": "reads-the-wrong-row"
+      }
+     },
+     {
+      "id": "col",
+      "show": "Plants sold. May: roses 34, herbs 60, cacti 41. June: roses 49, herbs 26, cacti 11. July: roses 39, herbs 54, cacti 46. Wanted: herbs, all months together.",
+      "a": "140 plants",
+      "no": {
+       "86 plants": "adds-the-other-way",
+       "98 plants": "reads-the-wrong-column"
+      }
+     },
+     {
+      "id": "more",
+      "show": "Rain in mm. Ulm: April 28, May 33, June 24. Bree: April 46, May 59, June 39. Tarn: April 25, May 68, June 60. Wanted: June, how much more for Tarn than for Ulm.",
+      "a": "36 mm",
+      "no": {
+       "84 mm": "adds-instead",
+       "60 mm": "reads-one-number-only"
+      }
+     },
+     {
+      "id": "cell",
+      "show": "Cars counted. North Road: red 19, white 10, blue 9. Mill Road: red 15, white 14, blue 37. Park Road: red 35, white 7, blue 39. Wanted: North Road, white.",
+      "a": "10 cars",
+      "no": {
+       "7 cars": "reads-the-wrong-row",
+       "19 cars": "reads-the-wrong-column"
+      }
+     },
+     {
+      "id": "row",
+      "show": "Rain in mm. Ulm: April 68, May 49, June 50. Bree: April 75, May 34, June 62. Tarn: April 39, May 83, June 53. Wanted: all of Ulm together.",
+      "a": "167 mm",
+      "no": {
+       "182 mm": "adds-the-other-way",
+       "117 mm": "leaves-one-out"
+      }
+     },
+     {
+      "id": "col",
+      "show": "Rain in mm. Ulm: April 31, May 89, June 47. Bree: April 82, May 73, June 61. Tarn: April 49, May 80, June 81. Wanted: June, all towns together.",
+      "a": "189 mm",
+      "no": {
+       "210 mm": "adds-the-other-way",
+       "242 mm": "reads-the-wrong-column"
+      }
+     },
+     {
+      "id": "more",
+      "show": "Books lent. Monday: stories 23, science 35, comics 32. Tuesday: stories 8, science 26, comics 31. Friday: stories 18, science 37, comics 22. Wanted: science, how much more for Monday than for Tuesday.",
+      "a": "9 books",
+      "no": {
+       "61 books": "adds-instead",
+       "15 books": "reads-the-wrong-column"
+      }
+     },
+     {
+      "id": "cell",
+      "show": "Rain in mm. Ulm: April 90, May 31, June 60. Bree: April 34, May 20, June 69. Tarn: April 72, May 24, June 56. Wanted: Ulm, June.",
+      "a": "60 mm",
+      "no": {
+       "56 mm": "reads-the-wrong-row",
+       "90 mm": "reads-the-wrong-column"
+      }
+     },
+     {
+      "id": "row",
+      "show": "Rain in mm. Ulm: April 57, May 60, June 58. Bree: April 68, May 90, June 34. Tarn: April 65, May 75, June 24. Wanted: all of Ulm together.",
+      "a": "175 mm",
+      "no": {
+       "190 mm": "adds-the-other-way",
+       "192 mm": "reads-the-wrong-row"
+      }
+     },
+     {
+      "id": "col",
+      "show": "Rain in mm. Ulm: April 81, May 59, June 75. Bree: April 48, May 78, June 35. Tarn: April 88, May 23, June 52. Wanted: April, all towns together.",
+      "a": "217 mm",
+      "no": {
+       "215 mm": "adds-the-other-way",
+       "162 mm": "reads-the-wrong-column"
+      }
+     },
+     {
+      "id": "more",
+      "show": "Cars counted. North Road: red 40, white 20, blue 25. Mill Road: red 30, white 16, blue 27. Park Road: red 18, white 29, blue 15. Wanted: red, how much more for North Road than for Park Road.",
+      "a": "22 cars",
+      "no": {
+       "58 cars": "adds-instead",
+       "9 cars": "reads-the-wrong-column"
+      }
+     },
+     {
+      "id": "cell",
+      "show": "Rain in mm. Ulm: April 38, May 88, June 23. Bree: April 44, May 82, June 26. Tarn: April 25, May 62, June 72. Wanted: Bree, April.",
+      "a": "44 mm",
+      "no": {
+       "25 mm": "reads-the-wrong-row",
+       "88 mm": "swaps-row-and-column"
+      }
+     },
+     {
+      "id": "row",
+      "show": "Books lent. Monday: stories 5, science 19, comics 35. Tuesday: stories 23, science 16, comics 27. Friday: stories 18, science 17, comics 28. Wanted: all of Monday together.",
+      "a": "59 books",
+      "no": {
+       "46 books": "adds-the-other-way",
+       "66 books": "reads-the-wrong-row"
+      }
+     },
+     {
+      "id": "col",
+      "show": "Cars counted. North Road: red 33, white 6, blue 39. Mill Road: red 38, white 21, blue 32. Park Road: red 14, white 10, blue 18. Wanted: red, all roads together.",
+      "a": "85 cars",
+      "no": {
+       "78 cars": "adds-the-other-way",
+       "37 cars": "reads-the-wrong-column"
+      }
+     },
+     {
+      "id": "more",
+      "show": "Rain in mm. Ulm: April 25, May 50, June 72. Bree: April 41, May 56, June 71. Tarn: April 47, May 49, June 26. Wanted: May, how much more for Bree than for Ulm.",
+      "a": "6 mm",
+      "no": {
+       "106 mm": "adds-instead",
+       "56 mm": "reads-one-number-only"
+      }
+     },
+     {
+      "id": "cell",
+      "show": "Plants sold. May: roses 42, herbs 29, cacti 12. June: roses 38, herbs 22, cacti 39. July: roses 51, herbs 45, cacti 5. Wanted: July, roses.",
+      "a": "51 plants",
+      "no": {
+       "42 plants": "reads-the-wrong-row",
+       "12 plants": "swaps-row-and-column"
+      }
+     },
+     {
+      "id": "row",
+      "show": "Rain in mm. Ulm: April 67, May 32, June 40. Bree: April 51, May 46, June 90. Tarn: April 80, May 69, June 39. Wanted: all of Tarn together.",
+      "a": "188 mm",
+      "no": {
+       "169 mm": "adds-the-other-way",
+       "139 mm": "reads-the-wrong-row"
+      }
+     },
+     {
+      "id": "col",
+      "show": "Books lent. Monday: stories 14, science 35, comics 32. Tuesday: stories 33, science 21, comics 25. Friday: stories 26, science 38, comics 37. Wanted: comics, all days together.",
+      "a": "94 books",
+      "no": {
+       "101 books": "adds-the-other-way",
+       "57 books": "leaves-one-out"
+      }
+     },
+     {
+      "id": "more",
+      "show": "Cars counted. North Road: red 6, white 40, blue 26. Mill Road: red 38, white 33, blue 22. Park Road: red 29, white 23, blue 8. Wanted: blue, how much more for North Road than for Park Road.",
+      "a": "18 cars",
+      "no": {
+       "34 cars": "adds-instead",
+       "26 cars": "reads-one-number-only"
+      }
+     },
+     {
+      "id": "cell",
+      "show": "Books lent. Monday: stories 11, science 12, comics 37. Tuesday: stories 10, science 18, comics 35. Friday: stories 23, science 8, comics 33. Wanted: Tuesday, comics.",
+      "a": "35 books",
+      "no": {
+       "10 books": "reads-the-wrong-column",
+       "8 books": "swaps-row-and-column"
+      }
+     },
+     {
+      "id": "row",
+      "show": "Cars counted. North Road: red 5, white 7, blue 31. Mill Road: red 27, white 36, blue 6. Park Road: red 20, white 12, blue 25. Wanted: all of Mill Road together.",
+      "a": "69 cars",
+      "no": {
+       "55 cars": "adds-the-other-way",
+       "57 cars": "reads-the-wrong-row"
+      }
+     },
+     {
+      "id": "col",
+      "show": "Books lent. Monday: stories 36, science 11, comics 39. Tuesday: stories 21, science 34, comics 13. Friday: stories 38, science 10, comics 7. Wanted: science, all days together.",
+      "a": "55 books",
+      "no": {
+       "68 books": "adds-the-other-way",
+       "45 books": "leaves-one-out"
+      }
+     },
+     {
+      "id": "more",
+      "show": "Plants sold. May: roses 37, herbs 50, cacti 35. June: roses 26, herbs 49, cacti 18. July: roses 6, herbs 45, cacti 10. Wanted: cacti, how much more for May than for June.",
+      "a": "17 plants",
+      "no": {
+       "53 plants": "adds-instead",
+       "35 plants": "reads-one-number-only"
+      }
+     },
+     {
+      "id": "cell",
+      "show": "Plants sold. May: roses 31, herbs 44, cacti 36. June: roses 11, herbs 48, cacti 32. July: roses 50, herbs 13, cacti 43. Wanted: June, cacti.",
+      "a": "32 plants",
+      "no": {
+       "36 plants": "reads-the-wrong-row",
+       "48 plants": "reads-the-wrong-column"
+      }
+     },
+     {
+      "id": "row",
+      "show": "Cars counted. North Road: red 40, white 28, blue 27. Mill Road: red 10, white 24, blue 17. Park Road: red 31, white 19, blue 38. Wanted: all of Park Road together.",
+      "a": "88 cars",
+      "no": {
+       "82 cars": "adds-the-other-way",
+       "51 cars": "reads-the-wrong-row"
+      }
+     },
+     {
+      "id": "col",
+      "show": "Plants sold. May: roses 28, herbs 51, cacti 12. June: roses 33, herbs 9, cacti 54. July: roses 55, herbs 14, cacti 49. Wanted: cacti, all months together.",
+      "a": "115 plants",
+      "no": {
+       "74 plants": "reads-the-wrong-column",
+       "66 plants": "leaves-one-out"
+      }
+     },
+     {
+      "id": "more",
+      "show": "Plants sold. May: roses 27, herbs 46, cacti 55. June: roses 38, herbs 9, cacti 37. July: roses 53, herbs 25, cacti 50. Wanted: herbs, how much more for May than for July.",
+      "a": "21 plants",
+      "no": {
+       "71 plants": "adds-instead",
+       "46 plants": "reads-one-number-only"
+      }
+     },
+     {
+      "id": "cell",
+      "show": "Cars counted. North Road: red 9, white 6, blue 23. Mill Road: red 8, white 14, blue 20. Park Road: red 19, white 33, blue 15. Wanted: Mill Road, blue.",
+      "a": "20 cars",
+      "no": {
+       "23 cars": "reads-the-wrong-row",
+       "14 cars": "reads-the-wrong-column"
+      }
+     },
+     {
+      "id": "row",
+      "show": "Plants sold. May: roses 46, herbs 21, cacti 56. June: roses 14, herbs 57, cacti 36. July: roses 25, herbs 49, cacti 32. Wanted: all of May together.",
+      "a": "123 plants",
+      "no": {
+       "85 plants": "adds-the-other-way",
+       "106 plants": "reads-the-wrong-row"
+      }
+     },
+     {
+      "id": "col",
+      "show": "Books lent. Monday: stories 19, science 24, comics 6. Tuesday: stories 7, science 20, comics 25. Friday: stories 10, science 35, comics 21. Wanted: stories, all days together.",
+      "a": "36 books",
+      "no": {
+       "49 books": "adds-the-other-way",
+       "79 books": "reads-the-wrong-column"
+      }
+     },
+     {
+      "id": "more",
+      "show": "Cars counted. North Road: red 37, white 10, blue 5. Mill Road: red 7, white 33, blue 39. Park Road: red 36, white 20, blue 40. Wanted: white, how much more for Mill Road than for North Road.",
+      "a": "23 cars",
+      "no": {
+       "43 cars": "adds-instead",
+       "33 cars": "reads-one-number-only"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "read-the-heading-first",
+   "can": "head",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "head",
+    "items": [
+     {
+      "id": "hundred",
+      "show": "Visitors, in hundreds. Zoo 5, museum 20, park 17. Wanted: the park.",
+      "a": "1,700 visitors",
+      "no": {
+       "17 visitors": "skips-the-heading",
+       "17,000 visitors": "one-place-off"
+      }
+     },
+     {
+      "id": "thousand",
+      "show": "Letters carried, in thousands. Monday 23, Tuesday 4, Friday 17. Wanted: Friday.",
+      "a": "17,000 letters",
+      "no": {
+       "170,000 letters": "one-place-off",
+       "23,000 letters": "reads-the-wrong-number"
+      }
+     },
+     {
+      "id": "each",
+      "show": "Eggs in each box 12. Boxes: Monday 6, Tuesday 17, Friday 22. Wanted: the eggs on Friday.",
+      "a": "264 eggs",
+      "no": {
+       "22 eggs": "skips-the-heading",
+       "34 eggs": "adds-instead"
+      }
+     },
+     {
+      "id": "day",
+      "show": "Bread, loaves a day. May: 8 on each of 6 days. June: 19 on each of 3 days. Wanted: all of May.",
+      "a": "48 loaves",
+      "no": {
+       "14 loaves": "adds-instead",
+       "57 loaves": "reads-the-wrong-number"
+      }
+     },
+     {
+      "id": "hundred",
+      "show": "Visitors, in hundreds. Zoo 15, museum 2, park 24. Wanted: the museum.",
+      "a": "200 visitors",
+      "no": {
+       "2,000 visitors": "one-place-off",
+       "1,500 visitors": "reads-the-wrong-number"
+      }
+     },
+     {
+      "id": "thousand",
+      "show": "Letters carried, in thousands. Monday 7, Tuesday 11, Friday 28. Wanted: Tuesday.",
+      "a": "11,000 letters",
+      "no": {
+       "11 letters": "skips-the-heading",
+       "1,100 letters": "one-place-off"
+      }
+     },
+     {
+      "id": "each",
+      "show": "Eggs in each box 10. Boxes: Monday 3, Tuesday 12, Friday 21. Wanted: the eggs on Monday.",
+      "a": "30 eggs",
+      "no": {
+       "13 eggs": "adds-instead",
+       "120 eggs": "reads-the-wrong-number"
+      }
+     },
+     {
+      "id": "day",
+      "show": "Bread, loaves a day. May: 3 on each of 6 days. June: 12 on each of 5 days. Wanted: all of May.",
+      "a": "18 loaves",
+      "no": {
+       "3 loaves": "skips-the-heading",
+       "15 loaves": "reads-the-wrong-number"
+      }
+     },
+     {
+      "id": "hundred",
+      "show": "Visitors, in hundreds. Zoo 30, museum 7, park 12. Wanted: the zoo.",
+      "a": "3,000 visitors",
+      "no": {
+       "30 visitors": "skips-the-heading",
+       "300 visitors": "one-place-off"
+      }
+     },
+     {
+      "id": "thousand",
+      "show": "Letters carried, in thousands. Monday 2, Tuesday 15, Friday 24. Wanted: Friday.",
+      "a": "24,000 letters",
+      "no": {
+       "24 letters": "skips-the-heading",
+       "240,000 letters": "one-place-off"
+      }
+     },
+     {
+      "id": "each",
+      "show": "Eggs in each box 12. Boxes: Monday 7, Tuesday 19, Friday 30. Wanted: the eggs on Friday.",
+      "a": "360 eggs",
+      "no": {
+       "42 eggs": "adds-instead",
+       "228 eggs": "reads-the-wrong-number"
+      }
+     },
+     {
+      "id": "day",
+      "show": "Bread, loaves a day. May: 4 on each of 6 days. June: 14 on each of 7 days. Wanted: all of June.",
+      "a": "98 loaves",
+      "no": {
+       "14 loaves": "skips-the-heading",
+       "21 loaves": "adds-instead"
+      }
+     },
+     {
+      "id": "hundred",
+      "show": "Visitors, in hundreds. Zoo 24, museum 6, park 18. Wanted: the park.",
+      "a": "1,800 visitors",
+      "no": {
+       "18,000 visitors": "one-place-off",
+       "2,400 visitors": "reads-the-wrong-number"
+      }
+     },
+     {
+      "id": "thousand",
+      "show": "Letters carried, in thousands. Monday 4, Tuesday 26, Friday 14. Wanted: Tuesday.",
+      "a": "26,000 letters",
+      "no": {
+       "26 letters": "skips-the-heading",
+       "260,000 letters": "one-place-off"
+      }
+     },
+     {
+      "id": "each",
+      "show": "Eggs in each box 12. Boxes: Monday 8, Tuesday 16, Friday 29. Wanted: the eggs on Friday.",
+      "a": "348 eggs",
+      "no": {
+       "41 eggs": "adds-instead",
+       "192 eggs": "reads-the-wrong-number"
+      }
+     },
+     {
+      "id": "day",
+      "show": "Bread, loaves a day. May: 20 on each of 6 days. June: 19 on each of 7 days. Wanted: all of May.",
+      "a": "120 loaves",
+      "no": {
+       "133 loaves": "reads-the-wrong-number",
+       "140 loaves": "reads-the-wrong-number"
+      }
+     },
+     {
+      "id": "hundred",
+      "show": "Visitors, in hundreds. Zoo 13, museum 5, park 30. Wanted: the zoo.",
+      "a": "1,300 visitors",
+      "no": {
+       "13 visitors": "skips-the-heading",
+       "13,000 visitors": "one-place-off"
+      }
+     },
+     {
+      "id": "thousand",
+      "show": "Letters carried, in thousands. Monday 23, Tuesday 16, Friday 6. Wanted: Tuesday.",
+      "a": "16,000 letters",
+      "no": {
+       "160,000 letters": "one-place-off",
+       "23,000 letters": "reads-the-wrong-number"
+      }
+     },
+     {
+      "id": "each",
+      "show": "Eggs in each box 6. Boxes: Monday 3, Tuesday 28, Friday 11. Wanted: the eggs on Monday.",
+      "a": "18 eggs",
+      "no": {
+       "168 eggs": "reads-the-wrong-number",
+       "66 eggs": "reads-the-wrong-number"
+      }
+     },
+     {
+      "id": "day",
+      "show": "Bread, loaves a day. May: 2 on each of 6 days. June: 19 on each of 5 days. Wanted: all of June.",
+      "a": "95 loaves",
+      "no": {
+       "24 loaves": "adds-instead",
+       "114 loaves": "reads-the-wrong-number"
+      }
+     },
+     {
+      "id": "hundred",
+      "show": "Visitors, in hundreds. Zoo 25, museum 4, park 12. Wanted: the zoo.",
+      "a": "2,500 visitors",
+      "no": {
+       "25 visitors": "skips-the-heading",
+       "250 visitors": "one-place-off"
+      }
+     },
+     {
+      "id": "thousand",
+      "show": "Letters carried, in thousands. Monday 9, Tuesday 11, Friday 22. Wanted: Tuesday.",
+      "a": "11,000 letters",
+      "no": {
+       "11 letters": "skips-the-heading",
+       "1,100 letters": "one-place-off"
+      }
+     },
+     {
+      "id": "each",
+      "show": "Eggs in each box 10. Boxes: Monday 7, Tuesday 11, Friday 23. Wanted: the eggs on Tuesday.",
+      "a": "110 eggs",
+      "no": {
+       "21 eggs": "adds-instead",
+       "230 eggs": "reads-the-wrong-number"
+      }
+     },
+     {
+      "id": "day",
+      "show": "Bread, loaves a day. May: 26 on each of 9 days. June: 16 on each of 3 days. Wanted: all of May.",
+      "a": "234 loaves",
+      "no": {
+       "26 loaves": "skips-the-heading",
+       "35 loaves": "adds-instead"
+      }
+     },
+     {
+      "id": "hundred",
+      "show": "Visitors, in hundreds. Zoo 7, museum 19, park 20. Wanted: the museum.",
+      "a": "1,900 visitors",
+      "no": {
+       "19 visitors": "skips-the-heading",
+       "19,000 visitors": "one-place-off"
+      }
+     },
+     {
+      "id": "thousand",
+      "show": "Letters carried, in thousands. Monday 8, Tuesday 18, Friday 28. Wanted: Monday.",
+      "a": "8,000 letters",
+      "no": {
+       "80,000 letters": "one-place-off",
+       "18,000 letters": "reads-the-wrong-number"
+      }
+     },
+     {
+      "id": "each",
+      "show": "Eggs in each box 10. Boxes: Monday 20, Tuesday 16, Friday 9. Wanted: the eggs on Monday.",
+      "a": "200 eggs",
+      "no": {
+       "30 eggs": "adds-instead",
+       "160 eggs": "reads-the-wrong-number"
+      }
+     },
+     {
+      "id": "day",
+      "show": "Bread, loaves a day. May: 26 on each of 7 days. June: 18 on each of 3 days. Wanted: all of June.",
+      "a": "54 loaves",
+      "no": {
+       "182 loaves": "reads-the-wrong-number",
+       "126 loaves": "reads-the-wrong-number"
+      }
+     },
+     {
+      "id": "hundred",
+      "show": "Visitors, in hundreds. Zoo 5, museum 15, park 30. Wanted: the park.",
+      "a": "3,000 visitors",
+      "no": {
+       "30 visitors": "skips-the-heading",
+       "30,000 visitors": "one-place-off"
+      }
+     },
+     {
+      "id": "thousand",
+      "show": "Letters carried, in thousands. Monday 15, Tuesday 3, Friday 28. Wanted: Monday.",
+      "a": "15,000 letters",
+      "no": {
+       "15 letters": "skips-the-heading",
+       "150,000 letters": "one-place-off"
+      }
+     },
+     {
+      "id": "each",
+      "show": "Eggs in each box 10. Boxes: Monday 24, Tuesday 19, Friday 3. Wanted: the eggs on Friday.",
+      "a": "30 eggs",
+      "no": {
+       "240 eggs": "reads-the-wrong-number",
+       "190 eggs": "reads-the-wrong-number"
+      }
+     },
+     {
+      "id": "day",
+      "show": "Bread, loaves a day. May: 26 on each of 7 days. June: 17 on each of 2 days. Wanted: all of June.",
+      "a": "34 loaves",
+      "no": {
+       "19 loaves": "adds-instead",
+       "182 loaves": "reads-the-wrong-number"
+      }
+     },
+     {
+      "id": "hundred",
+      "show": "Visitors, in hundreds. Zoo 15, museum 6, park 24. Wanted: the museum.",
+      "a": "600 visitors",
+      "no": {
+       "6,000 visitors": "one-place-off",
+       "1,500 visitors": "reads-the-wrong-number"
+      }
+     },
+     {
+      "id": "thousand",
+      "show": "Letters carried, in thousands. Monday 3, Tuesday 18, Friday 28. Wanted: Friday.",
+      "a": "28,000 letters",
+      "no": {
+       "28 letters": "skips-the-heading",
+       "2,800 letters": "one-place-off"
+      }
+     },
+     {
+      "id": "each",
+      "show": "Eggs in each box 12. Boxes: Monday 28, Tuesday 14, Friday 9. Wanted: the eggs on Tuesday.",
+      "a": "168 eggs",
+      "no": {
+       "26 eggs": "adds-instead",
+       "336 eggs": "reads-the-wrong-number"
+      }
+     },
+     {
+      "id": "day",
+      "show": "Bread, loaves a day. May: 4 on each of 3 days. June: 21 on each of 2 days. Wanted: all of June.",
+      "a": "42 loaves",
+      "no": {
+       "21 loaves": "skips-the-heading",
+       "23 loaves": "adds-instead"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "does-the-table-say-so",
+   "can": "says",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "claim",
+    "groups": {
+     "yes": "the table says so",
+     "not": "the table says otherwise",
+     "open": "the table does not tell"
+    },
+    "items": [
+     {
+      "g": "yes",
+      "t": "Sold. Monday: pens 17, cards 27. Tuesday: pens 11, cards 8. Claim: more pens were sold on Monday than on Tuesday.",
+      "e": {
+       "not": "reads-it-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "not",
+      "t": "Sold. Monday: pens 14, cards 27. Tuesday: pens 23, cards 9. Claim: more pens were sold on Monday than on Tuesday.",
+      "e": {
+       "yes": "reads-it-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "Sold. Monday: pens 6, cards 18. Tuesday: pens 5, cards 20. Claim: on Tuesday more cards than pens were sold.",
+      "e": {
+       "not": "reads-it-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "not",
+      "t": "Sold. Monday: pens 8, cards 24. Tuesday: pens 19, cards 16. Claim: on Tuesday more cards than pens were sold.",
+      "e": {
+       "yes": "reads-it-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "Sold. Monday: pens 19, cards 10. Tuesday: pens 30, cards 21. Claim: 31 cards were sold in all.",
+      "e": {
+       "not": "reads-it-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "not",
+      "t": "Sold. Monday: pens 9, cards 30. Tuesday: pens 17, cards 13. Claim: 26 cards were sold in all.",
+      "e": {
+       "yes": "reads-it-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "Sold. Monday: pens 17, cards 24. Tuesday: pens 22, cards 14. Claim: on Monday 41 things were sold in all.",
+      "e": {
+       "not": "reads-it-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "not",
+      "t": "Sold. Monday: pens 27, cards 14. Tuesday: pens 28, cards 18. Claim: on Monday 55 things were sold in all.",
+      "e": {
+       "yes": "reads-it-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "Sold. Monday: pens 12, cards 16. Tuesday: pens 14, cards 19. Claim: the difference between pens and cards on Tuesday is 5.",
+      "e": {
+       "not": "reads-it-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "not",
+      "t": "Sold. Monday: pens 30, cards 26. Tuesday: pens 23, cards 15. Claim: the difference between pens and cards on Tuesday is 7.",
+      "e": {
+       "yes": "reads-it-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "Sold. Monday: pens 10, cards 5. Tuesday: pens 24, cards 28. Claim: more was sold on Tuesday than on Monday.",
+      "e": {
+       "not": "reads-it-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "not",
+      "t": "Sold. Monday: pens 7, cards 15. Tuesday: pens 9, cards 26. Claim: more was sold on Monday than on Tuesday.",
+      "e": {
+       "yes": "reads-it-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "Sold. Monday: pens 14, cards 27. Tuesday: pens 23, cards 9. Claim: more pens were sold on Tuesday than on Monday.",
+      "e": {
+       "not": "reads-it-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "not",
+      "t": "Sold. Monday: pens 21, cards 12. Tuesday: pens 16, cards 25. Claim: more pens were sold on Tuesday than on Monday.",
+      "e": {
+       "yes": "reads-it-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "Sold. Monday: pens 8, cards 24. Tuesday: pens 19, cards 16. Claim: on Tuesday more pens than cards were sold.",
+      "e": {
+       "not": "reads-it-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "not",
+      "t": "Sold. Monday: pens 17, cards 27. Tuesday: pens 11, cards 8. Claim: more pens were sold on Tuesday than on Monday.",
+      "e": {
+       "yes": "reads-it-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "Sold. Monday: pens 9, cards 30. Tuesday: pens 17, cards 13. Claim: 43 cards were sold in all.",
+      "e": {
+       "not": "reads-it-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "not",
+      "t": "Sold. Monday: pens 6, cards 18. Tuesday: pens 5, cards 20. Claim: on Tuesday more pens than cards were sold.",
+      "e": {
+       "yes": "reads-it-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "Sold. Monday: pens 27, cards 14. Tuesday: pens 28, cards 18. Claim: on Monday 41 things were sold in all.",
+      "e": {
+       "not": "reads-it-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "not",
+      "t": "Sold. Monday: pens 19, cards 10. Tuesday: pens 30, cards 21. Claim: 49 cards were sold in all.",
+      "e": {
+       "yes": "reads-it-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "Sold. Monday: pens 30, cards 26. Tuesday: pens 23, cards 15. Claim: the difference between pens and cards on Tuesday is 8.",
+      "e": {
+       "not": "reads-it-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "not",
+      "t": "Sold. Monday: pens 17, cards 24. Tuesday: pens 22, cards 14. Claim: on Monday 39 things were sold in all.",
+      "e": {
+       "yes": "reads-it-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "Sold. Monday: pens 7, cards 15. Tuesday: pens 9, cards 26. Claim: more was sold on Tuesday than on Monday.",
+      "e": {
+       "not": "reads-it-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "not",
+      "t": "Sold. Monday: pens 12, cards 16. Tuesday: pens 14, cards 19. Claim: the difference between pens and cards on Tuesday is 2.",
+      "e": {
+       "yes": "reads-it-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "Sold. Monday: pens 21, cards 12. Tuesday: pens 16, cards 25. Claim: more pens were sold on Monday than on Tuesday.",
+      "e": {
+       "not": "reads-it-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "not",
+      "t": "Sold. Monday: pens 10, cards 5. Tuesday: pens 24, cards 28. Claim: more was sold on Monday than on Tuesday.",
+      "e": {
+       "yes": "reads-it-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "open",
+      "t": "Sold. Monday: pens 17, cards 27. Tuesday: pens 11, cards 8. Claim: 4 of the cards sold on Monday were red.",
+      "e": {
+       "yes": "reads-more-than-is-there",
+       "not": "takes-not-told-for-wrong"
+      }
+     },
+     {
+      "g": "open",
+      "t": "Sold. Monday: pens 6, cards 18. Tuesday: pens 5, cards 20. Claim: on Wednesday 17 pens were sold.",
+      "e": {
+       "yes": "reads-more-than-is-there",
+       "not": "takes-not-told-for-wrong"
+      }
+     },
+     {
+      "g": "open",
+      "t": "Sold. Monday: pens 19, cards 10. Tuesday: pens 30, cards 21. Claim: 9 people bought pens on Monday.",
+      "e": {
+       "yes": "reads-more-than-is-there",
+       "not": "takes-not-told-for-wrong"
+      }
+     },
+     {
+      "g": "open",
+      "t": "Sold. Monday: pens 17, cards 24. Tuesday: pens 22, cards 14. Claim: on Wednesday more pens were sold than on Tuesday.",
+      "e": {
+       "yes": "reads-more-than-is-there",
+       "not": "takes-not-told-for-wrong"
+      }
+     },
+     {
+      "g": "open",
+      "t": "Sold. Monday: pens 12, cards 16. Tuesday: pens 14, cards 19. Claim: 6 of the cards sold on Tuesday were sold before noon.",
+      "e": {
+       "yes": "reads-more-than-is-there",
+       "not": "takes-not-told-for-wrong"
+      }
+     },
+     {
+      "g": "open",
+      "t": "Sold. Monday: pens 10, cards 5. Tuesday: pens 24, cards 28. Claim: pens cost more than cards.",
+      "e": {
+       "yes": "reads-more-than-is-there",
+       "not": "takes-not-told-for-wrong"
+      }
+     },
+     {
+      "g": "open",
+      "t": "Sold. Monday: pens 14, cards 27. Tuesday: pens 23, cards 9. Claim: 20 pens are left on Tuesday evening.",
+      "e": {
+       "yes": "reads-more-than-is-there",
+       "not": "takes-not-told-for-wrong"
+      }
+     },
+     {
+      "g": "open",
+      "t": "Sold. Monday: pens 8, cards 24. Tuesday: pens 19, cards 16. Claim: the same people came on both days.",
+      "e": {
+       "yes": "reads-more-than-is-there",
+       "not": "takes-not-told-for-wrong"
+      }
+     },
+     {
+      "g": "open",
+      "t": "Sold. Monday: pens 9, cards 30. Tuesday: pens 17, cards 13. Claim: the difference between the prices of pens and cards is 2.",
+      "e": {
+       "yes": "reads-more-than-is-there",
+       "not": "takes-not-told-for-wrong"
+      }
+     },
+     {
+      "g": "open",
+      "t": "Sold. Monday: pens 27, cards 14. Tuesday: pens 28, cards 18. Claim: 30 cards were in the shop on Monday morning.",
+      "e": {
+       "yes": "reads-more-than-is-there",
+       "not": "takes-not-told-for-wrong"
+      }
+     },
+     {
+      "g": "open",
+      "t": "Sold. Monday: pens 30, cards 26. Tuesday: pens 23, cards 15. Claim: more people came on Tuesday than on Monday.",
+      "e": {
+       "yes": "reads-more-than-is-there",
+       "not": "takes-not-told-for-wrong"
+      }
+     },
+     {
+      "g": "open",
+      "t": "Sold. Monday: pens 21, cards 12. Tuesday: pens 16, cards 25. Claim: 10 of the pens sold on Monday were blue.",
+      "e": {
+       "yes": "reads-more-than-is-there",
+       "not": "takes-not-told-for-wrong"
+      }
+     },
+     {
+      "g": "open",
+      "t": "Sold. Monday: pens 7, cards 15. Tuesday: pens 9, cards 26. Claim: more cards than pens were sold on Sunday.",
+      "e": {
+       "yes": "reads-more-than-is-there",
+       "not": "takes-not-told-for-wrong"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "catch-the-bus",
+   "can": "time",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "You are at the school at 3:15 and want to go to the lake. Which bus, and when are you there?",
+      "a": "bus 2: from the school at 3:20, at the lake at 3:45"
+     },
+     {
+      "q": "You must be at the pool by 3:30. Which is the last bus from the station?",
+      "a": "bus 1, at 3:00: it is at the pool at 3:25; bus 2 gets there at 3:35"
+     },
+     {
+      "q": "How long is the ride from the station to the lake? Is it the same for every bus?",
+      "a": "35 minutes with each of the three"
+     }
+    ]
+   },
+   "materials": "paper | pencil | ruler",
+   "setup": "draw this table. Columns: bus 1, bus 2, bus 3. Rows: station 3:00, 3:10, 3:30; school 3:10, 3:20, 3:40; pool 3:25, 3:35, 3:55; lake 3:35, 3:45, 4:05",
+   "ask": "read it out: {q} | child finds it and shows the way with two fingers, one along the row, one down the column | answer: {a} | ask: how did you know where to begin? | then child asks you something about the same table",
+   "watch": [
+    {
+     "see": "finds the row and the column by their names",
+     "means": "reads the table as it is meant",
+     "next": "ask: what would a fourth bus look like, if it left at 4:00?"
+    },
+    {
+     "see": "reads along the row for one bus",
+     "means": "here one bus is a column",
+     "next": "go down with one finger: one bus, all its stops"
+    },
+    {
+     "see": "takes the nearest time, also one that has passed",
+     "means": "may look for close numbers",
+     "next": "ask: can you still catch that bus?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "from-notes-to-a-table",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "Monday 4 sparrows and a robin; Tuesday 2 robins, 3 crows; Wednesday 5 sparrows, 1 crow, no robin",
+      "q": "how many robins in all? (3)",
+      "z": "3 days and 3 kinds of birds"
+     },
+     {
+      "n": "on the red shelf 6 cups, 2 bowls; blue shelf 4 plates, 3 cups; white shelf 5 bowls, 1 cup, 7 plates",
+      "q": "how many cups in all? (10)",
+      "z": "3 shelves and 3 kinds of things"
+     }
+    ]
+   },
+   "materials": "paper | pencil | ruler",
+   "setup": "read out or write down these notes, just as they are: {n}",
+   "ask": "say: make a table, so that anybody can find a number at once | ask: what goes along the top? what down the side? what do you write where nothing was counted? | there are {z} | test it: {q} | ask: what is easier to see now than in the notes?",
+   "watch": [
+    {
+     "see": "plans rows and columns before writing",
+     "means": "sees two ways to sort at once",
+     "next": "ask: could you turn the table, rows for columns? is it still right?"
+    },
+    {
+     "see": "makes a list with one way only",
+     "means": "a table with two ways is harder; that is common",
+     "next": "ask: where would I look for one kind on one day?"
+    },
+    {
+     "see": "leaves places empty",
+     "means": "then nobody knows: none, or not counted?",
+     "next": "ask: what does an empty place tell me? write 0 where there were none"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-headings-are-gone",
+   "can": "hidden",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "12, 15, 9 in the top row; 30, 28, 31 in the bottom row",
+      "u": "days with rain and days in the month? points and minutes?"
+     },
+     {
+      "t": "7, 8, 7 in the top row; 5, 4, 5 in the bottom row",
+      "u": "time of sunrise and of sunset? eggs and boxes?"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "draw a table with two rows and three columns and only these numbers: {t}",
+   "ask": "ask: what does this table tell? | child finds two stories that both fit and writes headings with units for each | some ideas: {u} | ask: did a number change? what did? | then: which question can you answer now that you could not before?",
+   "watch": [
+    {
+     "see": "writes headings with a unit",
+     "means": "knows where the meaning sits",
+     "next": "ask: what else should somebody know: where, when, who counted?"
+    },
+    {
+     "see": "says that the numbers tell nothing",
+     "means": "just so",
+     "next": "ask: what is the least you would have to add?"
+    },
+    {
+     "see": "finds one story and stops",
+     "means": "may think that there is one right answer",
+     "next": "say: I think it is about soup; can that be, too?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "tallies and bars": "data-analysis-word-problems-3rd",
+  "mean, median and mode": "mean-median-mode"
+ },
+ "sources": [
+  "https://fpce.uc.pt/iase-web/icots/11/proceedings/pdfs/ICOTS11_124_GUIMARES.pdf"
+ ]
+}

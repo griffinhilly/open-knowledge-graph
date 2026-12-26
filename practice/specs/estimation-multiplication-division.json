@@ -1,0 +1,1136 @@
+{
+ "topic": "estimation-multiplication-division",
+ "understand": {
+  "times": "for times, round the long number to a ten: 7 × 28 is about 7 × 30",
+  "div": "for dividing, look for a number close by into which the small one fits: 185 ÷ 6 is about 180 ÷ 6",
+  "groups": "rounding changes every group, so 7 groups of 30 have 7 × 2 too many",
+  "proof": "close to the estimate does not prove that an answer is right"
+ },
+ "can": {
+  "tens": {
+   "claim": "produce",
+   "does": "divides full tens"
+  },
+  "prod": {
+   "claim": "recognize",
+   "does": "finds the estimate of a product"
+  },
+  "div": {
+   "claim": "recognize",
+   "does": "finds an easy division close by"
+  },
+  "repair": {
+   "claim": "explain",
+   "does": "gets from the estimate to the exact answer"
+  },
+  "proof": {
+   "claim": "explain",
+   "does": "says why close is not proof"
+  },
+  "story": {
+   "claim": "transfer",
+   "does": "estimates how many in a story"
+  }
+ },
+ "errors": {
+  "does-not-divide-evenly": {
+   "looks": "takes a number that leaves a rest",
+   "suggests": "may round to the nearest ten out of habit",
+   "next": "try it: does the small number fit in with nothing left?"
+  },
+  "goes-the-wrong-way": {
+   "looks": "takes the round number on the other side",
+   "suggests": "may always go up, may always go down, or not know which way the middle goes",
+   "next": "draw a line between the two round numbers, mark the middle, put the number in"
+  },
+  "one-group-off": {
+   "looks": "has one group too many or too few",
+   "suggests": "may lose count of the groups",
+   "next": "count the groups again, one finger for each"
+  },
+  "one-zero-too-few": {
+   "looks": "has ten times too little",
+   "suggests": "may multiply only the digits and forget that one of them is tens",
+   "next": "say it with words: 7 times 3 tens is 21 tens"
+  },
+  "one-zero-too-many": {
+   "looks": "has ten times too much",
+   "suggests": "may add a zero for the ten and another one",
+   "next": "ask: is it near 7 times 30 or 7 times 300?"
+  },
+  "repeats-a-number": {
+   "looks": "gives a number that is in the question",
+   "suggests": "may not know how to begin",
+   "next": "draw it, or say it as a story"
+  },
+  "takes-away-instead": {
+   "looks": "takes away once instead of dividing",
+   "suggests": "may see ÷ as minus",
+   "next": "ask: how many times does the small number fit in?"
+  },
+  "too-far-away": {
+   "looks": "takes an easy number that is far from the real one",
+   "suggests": "may look only for an easy number",
+   "next": "ask: is there an easy number closer by?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "divide-the-round-number",
+   "can": "tens",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "params": {
+    "op": "÷",
+    "a": [
+     2,
+     9
+    ],
+    "b": [
+     3,
+     9
+    ],
+    "of10": 10
+   },
+   "items": 8
+  },
+  {
+   "id": "nearest-to-the-answer",
+   "can": "prod",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "prod",
+    "items": [
+     {
+      "id": "m0",
+      "show": "5 × 63",
+      "a": "300",
+      "no": {
+       "350": "goes-the-wrong-way",
+       "3,000": "one-zero-too-many"
+      }
+     },
+     {
+      "id": "m1",
+      "show": "4 × 63",
+      "a": "240",
+      "no": {
+       "24": "one-zero-too-few",
+       "280": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "m2",
+      "show": "9 × 38",
+      "a": "360",
+      "no": {
+       "270": "goes-the-wrong-way",
+       "36": "one-zero-too-few"
+      }
+     },
+     {
+      "id": "m3",
+      "show": "6 × 21",
+      "a": "120",
+      "no": {
+       "180": "goes-the-wrong-way",
+       "1,200": "one-zero-too-many"
+      }
+     },
+     {
+      "id": "m4",
+      "show": "9 × 34",
+      "a": "270",
+      "no": {
+       "27": "one-zero-too-few",
+       "360": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "m5",
+      "show": "7 × 19",
+      "a": "140",
+      "no": {
+       "70": "goes-the-wrong-way",
+       "14": "one-zero-too-few"
+      }
+     },
+     {
+      "id": "m6",
+      "show": "4 × 42",
+      "a": "160",
+      "no": {
+       "200": "goes-the-wrong-way",
+       "1,600": "one-zero-too-many"
+      }
+     },
+     {
+      "id": "m7",
+      "show": "6 × 76",
+      "a": "480",
+      "no": {
+       "420": "goes-the-wrong-way",
+       "4,800": "one-zero-too-many"
+      }
+     },
+     {
+      "id": "m8",
+      "show": "7 × 66",
+      "a": "490",
+      "no": {
+       "420": "goes-the-wrong-way",
+       "49": "one-zero-too-few"
+      }
+     },
+     {
+      "id": "m9",
+      "show": "5 × 83",
+      "a": "400",
+      "no": {
+       "450": "goes-the-wrong-way",
+       "4,000": "one-zero-too-many"
+      }
+     },
+     {
+      "id": "m10",
+      "show": "4 × 89",
+      "a": "360",
+      "no": {
+       "320": "goes-the-wrong-way",
+       "3,600": "one-zero-too-many"
+      }
+     },
+     {
+      "id": "m11",
+      "show": "6 × 89",
+      "a": "540",
+      "no": {
+       "480": "goes-the-wrong-way",
+       "54": "one-zero-too-few"
+      }
+     },
+     {
+      "id": "m12",
+      "show": "9 × 53",
+      "a": "450",
+      "no": {
+       "540": "goes-the-wrong-way",
+       "4,500": "one-zero-too-many"
+      }
+     },
+     {
+      "id": "m13",
+      "show": "9 × 69",
+      "a": "630",
+      "no": {
+       "540": "goes-the-wrong-way",
+       "6,300": "one-zero-too-many"
+      }
+     },
+     {
+      "id": "m14",
+      "show": "3 × 89",
+      "a": "270",
+      "no": {
+       "240": "goes-the-wrong-way",
+       "27": "one-zero-too-few"
+      }
+     },
+     {
+      "id": "m15",
+      "show": "3 × 84",
+      "a": "240",
+      "no": {
+       "270": "goes-the-wrong-way",
+       "2,400": "one-zero-too-many"
+      }
+     },
+     {
+      "id": "m16",
+      "show": "5 × 84",
+      "a": "400",
+      "no": {
+       "40": "one-zero-too-few",
+       "450": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "m17",
+      "show": "7 × 58",
+      "a": "420",
+      "no": {
+       "350": "goes-the-wrong-way",
+       "42": "one-zero-too-few"
+      }
+     },
+     {
+      "id": "m18",
+      "show": "4 × 32",
+      "a": "120",
+      "no": {
+       "160": "goes-the-wrong-way",
+       "1,200": "one-zero-too-many"
+      }
+     },
+     {
+      "id": "m19",
+      "show": "9 × 74",
+      "a": "630",
+      "no": {
+       "63": "one-zero-too-few",
+       "720": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "m20",
+      "show": "9 × 67",
+      "a": "630",
+      "no": {
+       "540": "goes-the-wrong-way",
+       "63": "one-zero-too-few"
+      }
+     },
+     {
+      "id": "m21",
+      "show": "8 × 64",
+      "a": "480",
+      "no": {
+       "560": "goes-the-wrong-way",
+       "4,800": "one-zero-too-many"
+      }
+     },
+     {
+      "id": "m22",
+      "show": "9 × 86",
+      "a": "810",
+      "no": {
+       "720": "goes-the-wrong-way",
+       "8,100": "one-zero-too-many"
+      }
+     },
+     {
+      "id": "m23",
+      "show": "3 × 29",
+      "a": "90",
+      "no": {
+       "60": "goes-the-wrong-way",
+       "9": "one-zero-too-few"
+      }
+     },
+     {
+      "id": "m24",
+      "show": "7 × 33",
+      "a": "210",
+      "no": {
+       "280": "goes-the-wrong-way",
+       "2,100": "one-zero-too-many"
+      }
+     },
+     {
+      "id": "m25",
+      "show": "3 × 54",
+      "a": "150",
+      "no": {
+       "15": "one-zero-too-few",
+       "180": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "m26",
+      "show": "3 × 58",
+      "a": "180",
+      "no": {
+       "150": "goes-the-wrong-way",
+       "18": "one-zero-too-few"
+      }
+     },
+     {
+      "id": "m27",
+      "show": "6 × 74",
+      "a": "420",
+      "no": {
+       "480": "goes-the-wrong-way",
+       "4,200": "one-zero-too-many"
+      }
+     },
+     {
+      "id": "m28",
+      "show": "9 × 84",
+      "a": "720",
+      "no": {
+       "72": "one-zero-too-few",
+       "810": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "m29",
+      "show": "5 × 46",
+      "a": "250",
+      "no": {
+       "200": "goes-the-wrong-way",
+       "25": "one-zero-too-few"
+      }
+     },
+     {
+      "id": "m30",
+      "show": "5 × 24",
+      "a": "100",
+      "no": {
+       "150": "goes-the-wrong-way",
+       "1,000": "one-zero-too-many"
+      }
+     },
+     {
+      "id": "m31",
+      "show": "4 × 57",
+      "a": "240",
+      "no": {
+       "200": "goes-the-wrong-way",
+       "2,400": "one-zero-too-many"
+      }
+     },
+     {
+      "id": "m32",
+      "show": "6 × 19",
+      "a": "120",
+      "no": {
+       "60": "goes-the-wrong-way",
+       "12": "one-zero-too-few"
+      }
+     },
+     {
+      "id": "m33",
+      "show": "4 × 23",
+      "a": "80",
+      "no": {
+       "120": "goes-the-wrong-way",
+       "800": "one-zero-too-many"
+      }
+     },
+     {
+      "id": "m34",
+      "show": "5 × 57",
+      "a": "300",
+      "no": {
+       "250": "goes-the-wrong-way",
+       "3,000": "one-zero-too-many"
+      }
+     },
+     {
+      "id": "m35",
+      "show": "6 × 27",
+      "a": "180",
+      "no": {
+       "120": "goes-the-wrong-way",
+       "18": "one-zero-too-few"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "an-easy-number-close-by",
+   "can": "div",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "div",
+    "items": [
+     {
+      "id": "d0",
+      "show": "491 ÷ 6",
+      "a": "480 ÷ 6",
+      "no": {
+       "490 ÷ 6": "does-not-divide-evenly",
+       "500 ÷ 6": "does-not-divide-evenly"
+      }
+     },
+     {
+      "id": "d1",
+      "show": "646 ÷ 9",
+      "a": "630 ÷ 9",
+      "no": {
+       "600 ÷ 9": "does-not-divide-evenly",
+       "650 ÷ 9": "does-not-divide-evenly"
+      }
+     },
+     {
+      "id": "d2",
+      "show": "245 ÷ 6",
+      "a": "240 ÷ 6",
+      "no": {
+       "200 ÷ 6": "does-not-divide-evenly",
+       "180 ÷ 6": "too-far-away"
+      }
+     },
+     {
+      "id": "d3",
+      "show": "202 ÷ 9",
+      "a": "180 ÷ 9",
+      "no": {
+       "200 ÷ 9": "does-not-divide-evenly",
+       "270 ÷ 9": "too-far-away"
+      }
+     },
+     {
+      "id": "d4",
+      "show": "188 ÷ 7",
+      "a": "210 ÷ 7",
+      "no": {
+       "190 ÷ 7": "does-not-divide-evenly",
+       "280 ÷ 7": "too-far-away"
+      }
+     },
+     {
+      "id": "d5",
+      "show": "199 ÷ 7",
+      "a": "210 ÷ 7",
+      "no": {
+       "200 ÷ 7": "does-not-divide-evenly",
+       "140 ÷ 7": "too-far-away"
+      }
+     },
+     {
+      "id": "d6",
+      "show": "503 ÷ 8",
+      "a": "480 ÷ 8",
+      "no": {
+       "500 ÷ 8": "does-not-divide-evenly",
+       "560 ÷ 8": "too-far-away"
+      }
+     },
+     {
+      "id": "d7",
+      "show": "478 ÷ 9",
+      "a": "450 ÷ 9",
+      "no": {
+       "360 ÷ 9": "too-far-away",
+       "480 ÷ 9": "does-not-divide-evenly"
+      }
+     },
+     {
+      "id": "d8",
+      "show": "643 ÷ 9",
+      "a": "630 ÷ 9",
+      "no": {
+       "600 ÷ 9": "does-not-divide-evenly",
+       "540 ÷ 9": "too-far-away"
+      }
+     },
+     {
+      "id": "d9",
+      "show": "654 ÷ 9",
+      "a": "630 ÷ 9",
+      "no": {
+       "650 ÷ 9": "does-not-divide-evenly",
+       "700 ÷ 9": "does-not-divide-evenly"
+      }
+     },
+     {
+      "id": "d10",
+      "show": "666 ÷ 8",
+      "a": "640 ÷ 8",
+      "no": {
+       "560 ÷ 8": "too-far-away",
+       "670 ÷ 8": "does-not-divide-evenly"
+      }
+     },
+     {
+      "id": "d11",
+      "show": "431 ÷ 9",
+      "a": "450 ÷ 9",
+      "no": {
+       "430 ÷ 9": "does-not-divide-evenly",
+       "400 ÷ 9": "does-not-divide-evenly"
+      }
+     },
+     {
+      "id": "d12",
+      "show": "575 ÷ 9",
+      "a": "540 ÷ 9",
+      "no": {
+       "580 ÷ 9": "does-not-divide-evenly",
+       "600 ÷ 9": "does-not-divide-evenly"
+      }
+     },
+     {
+      "id": "d13",
+      "show": "648 ÷ 7",
+      "a": "630 ÷ 7",
+      "no": {
+       "600 ÷ 7": "does-not-divide-evenly",
+       "650 ÷ 7": "does-not-divide-evenly"
+      }
+     },
+     {
+      "id": "d14",
+      "show": "198 ÷ 7",
+      "a": "210 ÷ 7",
+      "no": {
+       "200 ÷ 7": "does-not-divide-evenly",
+       "140 ÷ 7": "too-far-away"
+      }
+     },
+     {
+      "id": "d15",
+      "show": "333 ÷ 8",
+      "a": "320 ÷ 8",
+      "no": {
+       "330 ÷ 8": "does-not-divide-evenly",
+       "400 ÷ 8": "too-far-away"
+      }
+     },
+     {
+      "id": "d16",
+      "show": "461 ÷ 9",
+      "a": "450 ÷ 9",
+      "no": {
+       "360 ÷ 9": "too-far-away",
+       "460 ÷ 9": "does-not-divide-evenly"
+      }
+     },
+     {
+      "id": "d17",
+      "show": "291 ÷ 8",
+      "a": "320 ÷ 8",
+      "no": {
+       "290 ÷ 8": "does-not-divide-evenly",
+       "300 ÷ 8": "does-not-divide-evenly"
+      }
+     },
+     {
+      "id": "d18",
+      "show": "512 ÷ 7",
+      "a": "490 ÷ 7",
+      "no": {
+       "510 ÷ 7": "does-not-divide-evenly",
+       "500 ÷ 7": "does-not-divide-evenly"
+      }
+     },
+     {
+      "id": "d19",
+      "show": "611 ÷ 7",
+      "a": "630 ÷ 7",
+      "no": {
+       "610 ÷ 7": "does-not-divide-evenly",
+       "700 ÷ 7": "too-far-away"
+      }
+     },
+     {
+      "id": "d20",
+      "show": "184 ÷ 7",
+      "a": "210 ÷ 7",
+      "no": {
+       "180 ÷ 7": "does-not-divide-evenly",
+       "200 ÷ 7": "does-not-divide-evenly"
+      }
+     },
+     {
+      "id": "d21",
+      "show": "332 ÷ 8",
+      "a": "320 ÷ 8",
+      "no": {
+       "330 ÷ 8": "does-not-divide-evenly",
+       "400 ÷ 8": "too-far-away"
+      }
+     },
+     {
+      "id": "d22",
+      "show": "151 ÷ 7",
+      "a": "140 ÷ 7",
+      "no": {
+       "70 ÷ 7": "too-far-away",
+       "150 ÷ 7": "does-not-divide-evenly"
+      }
+     },
+     {
+      "id": "d23",
+      "show": "431 ÷ 6",
+      "a": "420 ÷ 6",
+      "no": {
+       "400 ÷ 6": "does-not-divide-evenly",
+       "360 ÷ 6": "too-far-away"
+      }
+     },
+     {
+      "id": "d24",
+      "show": "572 ÷ 9",
+      "a": "540 ÷ 9",
+      "no": {
+       "570 ÷ 9": "does-not-divide-evenly",
+       "600 ÷ 9": "does-not-divide-evenly"
+      }
+     },
+     {
+      "id": "d25",
+      "show": "639 ÷ 7",
+      "a": "630 ÷ 7",
+      "no": {
+       "600 ÷ 7": "does-not-divide-evenly",
+       "640 ÷ 7": "does-not-divide-evenly"
+      }
+     },
+     {
+      "id": "d26",
+      "show": "463 ÷ 6",
+      "a": "480 ÷ 6",
+      "no": {
+       "460 ÷ 6": "does-not-divide-evenly",
+       "420 ÷ 6": "too-far-away"
+      }
+     },
+     {
+      "id": "d27",
+      "show": "471 ÷ 9",
+      "a": "450 ÷ 9",
+      "no": {
+       "470 ÷ 9": "does-not-divide-evenly",
+       "500 ÷ 9": "does-not-divide-evenly"
+      }
+     },
+     {
+      "id": "d28",
+      "show": "235 ÷ 9",
+      "a": "270 ÷ 9",
+      "no": {
+       "240 ÷ 9": "does-not-divide-evenly",
+       "360 ÷ 9": "too-far-away"
+      }
+     },
+     {
+      "id": "d29",
+      "show": "401 ÷ 6",
+      "a": "420 ÷ 6",
+      "no": {
+       "400 ÷ 6": "does-not-divide-evenly",
+       "360 ÷ 6": "too-far-away"
+      }
+     },
+     {
+      "id": "d30",
+      "show": "264 ÷ 7",
+      "a": "280 ÷ 7",
+      "no": {
+       "300 ÷ 7": "does-not-divide-evenly",
+       "350 ÷ 7": "too-far-away"
+      }
+     },
+     {
+      "id": "d31",
+      "show": "373 ÷ 7",
+      "a": "350 ÷ 7",
+      "no": {
+       "280 ÷ 7": "too-far-away",
+       "370 ÷ 7": "does-not-divide-evenly"
+      }
+     },
+     {
+      "id": "d32",
+      "show": "133 ÷ 6",
+      "a": "120 ÷ 6",
+      "no": {
+       "100 ÷ 6": "does-not-divide-evenly",
+       "60 ÷ 6": "too-far-away"
+      }
+     },
+     {
+      "id": "d33",
+      "show": "233 ÷ 7",
+      "a": "210 ÷ 7",
+      "no": {
+       "230 ÷ 7": "does-not-divide-evenly",
+       "280 ÷ 7": "too-far-away"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "from-about-to-exact",
+   "can": "repair",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 7,
+      "b": 28,
+      "B": 30,
+      "e": 210,
+      "g": "too many",
+      "d": 2,
+      "k": 14,
+      "s": "210 − 14 = 196"
+     },
+     {
+      "a": 6,
+      "b": 39,
+      "B": 40,
+      "e": 240,
+      "g": "too many",
+      "d": 1,
+      "k": 6,
+      "s": "240 − 6 = 234"
+     },
+     {
+      "a": 8,
+      "b": 42,
+      "B": 40,
+      "e": 320,
+      "g": "too few",
+      "d": 2,
+      "k": 16,
+      "s": "320 + 16 = 336"
+     },
+     {
+      "a": 4,
+      "b": 53,
+      "B": 50,
+      "e": 200,
+      "g": "too few",
+      "d": 3,
+      "k": 12,
+      "s": "200 + 12 = 212"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {a} × {b} and under it {a} × {B} = {e}",
+   "ask": "ask: {B} is not {b}. So what did we do to each of the {a} groups? | draw {a} long bars if that helps | ask: is {e} too much or too little? by how much? | can you get the exact answer from the estimate? | answer: each group has {d} {g}, that is {a} × {d} = {k} altogether; {s}",
+   "watch": [
+    {
+     "see": "says that every group changed",
+     "means": "may see the groups behind the sum",
+     "next": "ask: what if we had rounded {a} instead?"
+    },
+    {
+     "see": "takes away or adds only {d}",
+     "means": "may forget that there are {a} groups",
+     "next": "draw one bar for each group and mark the change on each"
+    },
+    {
+     "see": "works out {a} × {b} in another way",
+     "means": "right, a good check",
+     "next": "compare the two ways"
+    },
+    {
+     "see": "goes the wrong way with the repair",
+     "means": "may not see whether the estimate was too high",
+     "next": "ask: is {B} more or less than {b}?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "close-but-is-it-right",
+   "can": "proof",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 6,
+      "b": 38,
+      "w": 238,
+      "B": 40,
+      "e": 240,
+      "p": "6 × 30 = 180, 6 × 8 = 48, together 228"
+     },
+     {
+      "a": 7,
+      "b": 46,
+      "w": 342,
+      "B": 50,
+      "e": 350,
+      "p": "7 × 40 = 280, 7 × 6 = 42, together 322"
+     },
+     {
+      "a": 8,
+      "b": 29,
+      "w": 242,
+      "B": 30,
+      "e": 240,
+      "p": "8 × 20 = 160, 8 × 9 = 72, together 232"
+     },
+     {
+      "a": 9,
+      "b": 47,
+      "w": 447,
+      "B": 50,
+      "e": 450,
+      "p": "9 × 40 = 360, 9 × 7 = 63, together 423"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {a} × {b} = {w}",
+   "ask": "ask: is this about right? estimate | ask: so is it right? how could you find out for sure? | answer: the estimate is {a} × {B} = {e}, and {w} is close to it; still it is wrong: {p}",
+   "watch": [
+    {
+     "see": "says it is right because it is close",
+     "means": "may take close for proof",
+     "next": "ask: how many numbers are close to {e}?"
+    },
+    {
+     "see": "splits {b} into tens and ones",
+     "means": "a sure way",
+     "next": "ask: what is an estimate good for then?"
+    },
+    {
+     "see": "sees at once that the last digit cannot be right, when that is so",
+     "means": "a clever check",
+     "next": "ask: does that check always help?"
+    },
+    {
+     "see": "works it out in another right way",
+     "means": "right too",
+     "next": "ask your child to show each step"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "about-how-many",
+   "can": "story",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "A book has 185 pages, and you read 6 pages a day",
+      "q": "about how many days",
+      "e": "180 ÷ 6 = 30",
+      "x": "185 ÷ 6 = 30, 5 left",
+      "y": "so 31 days, with 5 pages on the last one",
+      "lo": "too low, since 180 is less than 185"
+     },
+     {
+      "s": "259 eggs go into boxes of 8",
+      "q": "about how many full boxes",
+      "e": "240 ÷ 8 = 30",
+      "x": "259 ÷ 8 = 32, 3 left",
+      "y": "so 32 full boxes",
+      "lo": "too low, since 240 is less than 259"
+     },
+     {
+      "s": "A string of 152 inches is cut into 7-inch pieces",
+      "q": "about how many pieces",
+      "e": "140 ÷ 7 = 20",
+      "x": "152 ÷ 7 = 21, 5 left",
+      "y": "so 21 pieces",
+      "lo": "too low, since 140 is less than 152"
+     },
+     {
+      "s": "235 chairs stand in rows of 8",
+      "q": "about how many full rows",
+      "e": "240 ÷ 8 = 30",
+      "x": "235 ÷ 8 = 29, 3 left",
+      "y": "so 29 full rows",
+      "lo": "too high, since 240 is more than 235"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "tell: {s}",
+   "ask": "ask: {q}? find an easy number close by | ask: is that a bit too high or too low? | then find it exactly and say what happens to the rest | answer: {e}; {lo} | exactly {x}, {y}",
+   "watch": [
+    {
+     "see": "chooses a number that the small one fits into",
+     "means": "may see that dividing asks for another kind of round number",
+     "next": "ask: why not the nearest ten?"
+    },
+    {
+     "see": "rounds to the nearest ten and gets stuck",
+     "means": "a habit from times and plus",
+     "next": "count by the small number: which full tens do you meet?"
+    },
+    {
+     "see": "chooses another easy number close by",
+     "means": "fine, if the division comes out",
+     "next": "compare how close the two are"
+    },
+    {
+     "see": "forgets the rest at the end",
+     "means": "may stop when the sum is done",
+     "next": "ask: what about the ones that are left?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "two numbers with two digits each": "multi-digit-multiplication",
+  "other ways to estimate": "estimation-strategies"
+ },
+ "sources": [
+  "https://math.libretexts.org/Courses/Santa_Ana_College/Mathematics_Concepts_and_Skills_for_Elementary_School_Teachers/04%3A_Strengthening_Number_Sense_-_Strategies_Algorithms_and_Estimation/4.01%3A_Fluent_and_Flexible-_Mental_Math_and_Estimation_for_Problem_Solvers",
+  "https://merga.net.au/wp-content/uploads/DOCS/common/Uploaded%20files/Annual%20Conference%20Proceedings/2008%20Annual%20Conference%20Proceedings/Downton%20RP172008.pdf",
+  "https://www.learnalberta.ca/content/mepg5/html/pg5_estimationstrategies/pdf/pg5_estimationstrategies.pdf (summary only)"
+ ],
+ "lines": {
+  "prod.m0": "Which number is nearest to the exact answer?",
+  "prod.m0.why": "63 is close to 60, and 5 × 60 = 300; the exact answer is 315",
+  "prod.m1": "Which number is nearest to the exact answer?",
+  "prod.m1.why": "63 is close to 60, and 4 × 60 = 240; the exact answer is 252",
+  "prod.m2": "Which number is nearest to the exact answer?",
+  "prod.m2.why": "38 is close to 40, and 9 × 40 = 360; the exact answer is 342",
+  "prod.m3": "Which number is nearest to the exact answer?",
+  "prod.m3.why": "21 is close to 20, and 6 × 20 = 120; the exact answer is 126",
+  "prod.m4": "Which number is nearest to the exact answer?",
+  "prod.m4.why": "34 is close to 30, and 9 × 30 = 270; the exact answer is 306",
+  "prod.m5": "Which number is nearest to the exact answer?",
+  "prod.m5.why": "19 is close to 20, and 7 × 20 = 140; the exact answer is 133",
+  "prod.m6": "Which number is nearest to the exact answer?",
+  "prod.m6.why": "42 is close to 40, and 4 × 40 = 160; the exact answer is 168",
+  "prod.m7": "Which number is nearest to the exact answer?",
+  "prod.m7.why": "76 is close to 80, and 6 × 80 = 480; the exact answer is 456",
+  "prod.m8": "Which number is nearest to the exact answer?",
+  "prod.m8.why": "66 is close to 70, and 7 × 70 = 490; the exact answer is 462",
+  "prod.m9": "Which number is nearest to the exact answer?",
+  "prod.m9.why": "83 is close to 80, and 5 × 80 = 400; the exact answer is 415",
+  "prod.m10": "Which number is nearest to the exact answer?",
+  "prod.m10.why": "89 is close to 90, and 4 × 90 = 360; the exact answer is 356",
+  "prod.m11": "Which number is nearest to the exact answer?",
+  "prod.m11.why": "89 is close to 90, and 6 × 90 = 540; the exact answer is 534",
+  "prod.m12": "Which number is nearest to the exact answer?",
+  "prod.m12.why": "53 is close to 50, and 9 × 50 = 450; the exact answer is 477",
+  "prod.m13": "Which number is nearest to the exact answer?",
+  "prod.m13.why": "69 is close to 70, and 9 × 70 = 630; the exact answer is 621",
+  "prod.m14": "Which number is nearest to the exact answer?",
+  "prod.m14.why": "89 is close to 90, and 3 × 90 = 270; the exact answer is 267",
+  "prod.m15": "Which number is nearest to the exact answer?",
+  "prod.m15.why": "84 is close to 80, and 3 × 80 = 240; the exact answer is 252",
+  "prod.m16": "Which number is nearest to the exact answer?",
+  "prod.m16.why": "84 is close to 80, and 5 × 80 = 400; the exact answer is 420",
+  "prod.m17": "Which number is nearest to the exact answer?",
+  "prod.m17.why": "58 is close to 60, and 7 × 60 = 420; the exact answer is 406",
+  "prod.m18": "Which number is nearest to the exact answer?",
+  "prod.m18.why": "32 is close to 30, and 4 × 30 = 120; the exact answer is 128",
+  "prod.m19": "Which number is nearest to the exact answer?",
+  "prod.m19.why": "74 is close to 70, and 9 × 70 = 630; the exact answer is 666",
+  "prod.m20": "Which number is nearest to the exact answer?",
+  "prod.m20.why": "67 is close to 70, and 9 × 70 = 630; the exact answer is 603",
+  "prod.m21": "Which number is nearest to the exact answer?",
+  "prod.m21.why": "64 is close to 60, and 8 × 60 = 480; the exact answer is 512",
+  "prod.m22": "Which number is nearest to the exact answer?",
+  "prod.m22.why": "86 is close to 90, and 9 × 90 = 810; the exact answer is 774",
+  "prod.m23": "Which number is nearest to the exact answer?",
+  "prod.m23.why": "29 is close to 30, and 3 × 30 = 90; the exact answer is 87",
+  "prod.m24": "Which number is nearest to the exact answer?",
+  "prod.m24.why": "33 is close to 30, and 7 × 30 = 210; the exact answer is 231",
+  "prod.m25": "Which number is nearest to the exact answer?",
+  "prod.m25.why": "54 is close to 50, and 3 × 50 = 150; the exact answer is 162",
+  "prod.m26": "Which number is nearest to the exact answer?",
+  "prod.m26.why": "58 is close to 60, and 3 × 60 = 180; the exact answer is 174",
+  "prod.m27": "Which number is nearest to the exact answer?",
+  "prod.m27.why": "74 is close to 70, and 6 × 70 = 420; the exact answer is 444",
+  "prod.m28": "Which number is nearest to the exact answer?",
+  "prod.m28.why": "84 is close to 80, and 9 × 80 = 720; the exact answer is 756",
+  "prod.m29": "Which number is nearest to the exact answer?",
+  "prod.m29.why": "46 is close to 50, and 5 × 50 = 250; the exact answer is 230",
+  "prod.m30": "Which number is nearest to the exact answer?",
+  "prod.m30.why": "24 is close to 20, and 5 × 20 = 100; the exact answer is 120",
+  "prod.m31": "Which number is nearest to the exact answer?",
+  "prod.m31.why": "57 is close to 60, and 4 × 60 = 240; the exact answer is 228",
+  "prod.m32": "Which number is nearest to the exact answer?",
+  "prod.m32.why": "19 is close to 20, and 6 × 20 = 120; the exact answer is 114",
+  "prod.m33": "Which number is nearest to the exact answer?",
+  "prod.m33.why": "23 is close to 20, and 4 × 20 = 80; the exact answer is 92",
+  "prod.m34": "Which number is nearest to the exact answer?",
+  "prod.m34.why": "57 is close to 60, and 5 × 60 = 300; the exact answer is 285",
+  "prod.m35": "Which number is nearest to the exact answer?",
+  "prod.m35.why": "27 is close to 30, and 6 × 30 = 180; the exact answer is 162",
+  "div.d0": "You want to divide by 6 in your head. Which number close to 491 makes it easy?",
+  "div.d0.why": "6 goes into 480 just 80 times, and 480 is close to 491",
+  "div.d1": "You want to divide by 9 in your head. Which number close to 646 makes it easy?",
+  "div.d1.why": "9 goes into 630 just 70 times, and 630 is close to 646",
+  "div.d2": "You want to divide by 6 in your head. Which number close to 245 makes it easy?",
+  "div.d2.why": "6 goes into 240 just 40 times, and 240 is close to 245",
+  "div.d3": "You want to divide by 9 in your head. Which number close to 202 makes it easy?",
+  "div.d3.why": "9 goes into 180 just 20 times, and 180 is close to 202",
+  "div.d4": "You want to divide by 7 in your head. Which number close to 188 makes it easy?",
+  "div.d4.why": "7 goes into 210 just 30 times, and 210 is close to 188",
+  "div.d5": "You want to divide by 7 in your head. Which number close to 199 makes it easy?",
+  "div.d5.why": "7 goes into 210 just 30 times, and 210 is close to 199",
+  "div.d6": "You want to divide by 8 in your head. Which number close to 503 makes it easy?",
+  "div.d6.why": "8 goes into 480 just 60 times, and 480 is close to 503",
+  "div.d7": "You want to divide by 9 in your head. Which number close to 478 makes it easy?",
+  "div.d7.why": "9 goes into 450 just 50 times, and 450 is close to 478",
+  "div.d8": "You want to divide by 9 in your head. Which number close to 643 makes it easy?",
+  "div.d8.why": "9 goes into 630 just 70 times, and 630 is close to 643",
+  "div.d9": "You want to divide by 9 in your head. Which number close to 654 makes it easy?",
+  "div.d9.why": "9 goes into 630 just 70 times, and 630 is close to 654",
+  "div.d10": "You want to divide by 8 in your head. Which number close to 666 makes it easy?",
+  "div.d10.why": "8 goes into 640 just 80 times, and 640 is close to 666",
+  "div.d11": "You want to divide by 9 in your head. Which number close to 431 makes it easy?",
+  "div.d11.why": "9 goes into 450 just 50 times, and 450 is close to 431",
+  "div.d12": "You want to divide by 9 in your head. Which number close to 575 makes it easy?",
+  "div.d12.why": "9 goes into 540 just 60 times, and 540 is close to 575",
+  "div.d13": "You want to divide by 7 in your head. Which number close to 648 makes it easy?",
+  "div.d13.why": "7 goes into 630 just 90 times, and 630 is close to 648",
+  "div.d14": "You want to divide by 7 in your head. Which number close to 198 makes it easy?",
+  "div.d14.why": "7 goes into 210 just 30 times, and 210 is close to 198",
+  "div.d15": "You want to divide by 8 in your head. Which number close to 333 makes it easy?",
+  "div.d15.why": "8 goes into 320 just 40 times, and 320 is close to 333",
+  "div.d16": "You want to divide by 9 in your head. Which number close to 461 makes it easy?",
+  "div.d16.why": "9 goes into 450 just 50 times, and 450 is close to 461",
+  "div.d17": "You want to divide by 8 in your head. Which number close to 291 makes it easy?",
+  "div.d17.why": "8 goes into 320 just 40 times, and 320 is close to 291",
+  "div.d18": "You want to divide by 7 in your head. Which number close to 512 makes it easy?",
+  "div.d18.why": "7 goes into 490 just 70 times, and 490 is close to 512",
+  "div.d19": "You want to divide by 7 in your head. Which number close to 611 makes it easy?",
+  "div.d19.why": "7 goes into 630 just 90 times, and 630 is close to 611",
+  "div.d20": "You want to divide by 7 in your head. Which number close to 184 makes it easy?",
+  "div.d20.why": "7 goes into 210 just 30 times, and 210 is close to 184",
+  "div.d21": "You want to divide by 8 in your head. Which number close to 332 makes it easy?",
+  "div.d21.why": "8 goes into 320 just 40 times, and 320 is close to 332",
+  "div.d22": "You want to divide by 7 in your head. Which number close to 151 makes it easy?",
+  "div.d22.why": "7 goes into 140 just 20 times, and 140 is close to 151",
+  "div.d23": "You want to divide by 6 in your head. Which number close to 431 makes it easy?",
+  "div.d23.why": "6 goes into 420 just 70 times, and 420 is close to 431",
+  "div.d24": "You want to divide by 9 in your head. Which number close to 572 makes it easy?",
+  "div.d24.why": "9 goes into 540 just 60 times, and 540 is close to 572",
+  "div.d25": "You want to divide by 7 in your head. Which number close to 639 makes it easy?",
+  "div.d25.why": "7 goes into 630 just 90 times, and 630 is close to 639",
+  "div.d26": "You want to divide by 6 in your head. Which number close to 463 makes it easy?",
+  "div.d26.why": "6 goes into 480 just 80 times, and 480 is close to 463",
+  "div.d27": "You want to divide by 9 in your head. Which number close to 471 makes it easy?",
+  "div.d27.why": "9 goes into 450 just 50 times, and 450 is close to 471",
+  "div.d28": "You want to divide by 9 in your head. Which number close to 235 makes it easy?",
+  "div.d28.why": "9 goes into 270 just 30 times, and 270 is close to 235",
+  "div.d29": "You want to divide by 6 in your head. Which number close to 401 makes it easy?",
+  "div.d29.why": "6 goes into 420 just 70 times, and 420 is close to 401",
+  "div.d30": "You want to divide by 7 in your head. Which number close to 264 makes it easy?",
+  "div.d30.why": "7 goes into 280 just 40 times, and 280 is close to 264",
+  "div.d31": "You want to divide by 7 in your head. Which number close to 373 makes it easy?",
+  "div.d31.why": "7 goes into 350 just 50 times, and 350 is close to 373",
+  "div.d32": "You want to divide by 6 in your head. Which number close to 133 makes it easy?",
+  "div.d32.why": "6 goes into 120 just 20 times, and 120 is close to 133",
+  "div.d33": "You want to divide by 7 in your head. Which number close to 233 makes it easy?",
+  "div.d33.why": "7 goes into 210 just 30 times, and 210 is close to 233"
+ }
+}

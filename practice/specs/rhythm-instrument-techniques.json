@@ -1,0 +1,617 @@
+{
+ "topic": "rhythm-instrument-techniques",
+ "understand": {
+  "job": "the same thing sounds different when you hold it, strike it or stop it in another way",
+  "ring": "a thing rings on when it can shake freely; a hand, a cloth or a beater that stays on it stops it",
+  "three": "what you can change: where you strike, with what, how firmly, and how you hold it",
+  "loose": "a loose hold lets the beater bounce off",
+  "soft": "soft is as good as loud; hard blows can break a thing and hurt ears",
+  "taste": "there are many good ways; which one is right depends on the sound that you want",
+  "way": "a foot, an elbow, a strap that holds the beater or a bigger handle work, too; a hand on the drum feels what the ear hears"
+ },
+ "can": {
+  "ring": {
+   "claim": "recognize",
+   "does": "tells what lets a thing ring on and what stops it"
+  },
+  "choose": {
+   "claim": "explain",
+   "does": "chooses what to change for the sound that is wanted"
+  },
+  "try": {
+   "claim": "produce",
+   "does": "changes one thing at a time and tells what happens"
+  },
+  "piece": {
+   "claim": "transfer",
+   "does": "uses three sounds of one thing in a short piece"
+  }
+ },
+ "errors": {
+  "overlooks-the-touch": {
+   "looks": "does not notice that something touches it",
+   "suggests": "may look only at how it is struck",
+   "next": "ask: is anything lying on it or holding it while it sounds?"
+  },
+  "thinks-it-is-stopped": {
+   "looks": "thinks that it is stopped although it is free",
+   "suggests": "may take a soft stroke for a short sound",
+   "next": "soft and short are two things: try it"
+  },
+  "harder-is-the-answer": {
+   "looks": "wants to strike harder",
+   "suggests": "often the first idea",
+   "next": "ask: what else could you change?"
+  },
+  "changes-the-wrong-thing": {
+   "looks": "changes something that does not lead to this sound",
+   "suggests": "may be a guess",
+   "next": "try both ways, softly"
+  }
+ },
+ "tasks": [
+  {
+   "id": "rings-on-or-stops-short",
+   "can": "ring",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "ring",
+    "groups": {
+     "r": "it rings on",
+     "s": "it stops short"
+    },
+    "items": [
+     {
+      "t": "The triangle hangs from a string and is struck once.",
+      "g": "r",
+      "e": {
+       "s": "thinks-it-is-stopped"
+      }
+     },
+     {
+      "t": "The triangle lies in a closed fist and is struck.",
+      "g": "s",
+      "e": {
+       "r": "overlooks-the-touch"
+      }
+     },
+     {
+      "t": "The beater taps the metal bar and bounces off at once.",
+      "g": "r",
+      "e": {
+       "s": "thinks-it-is-stopped"
+      }
+     },
+     {
+      "t": "The beater is pressed down and stays on the metal bar.",
+      "g": "s",
+      "e": {
+       "r": "overlooks-the-touch"
+      }
+     },
+     {
+      "t": "The cymbal stands free and is tapped very softly.",
+      "g": "r",
+      "e": {
+       "s": "thinks-it-is-stopped"
+      }
+     },
+     {
+      "t": "She taps the cymbal and grabs its edge.",
+      "g": "s",
+      "e": {
+       "r": "overlooks-the-touch"
+      }
+     },
+     {
+      "t": "She holds the bell by its handle and swings it.",
+      "g": "r",
+      "e": {
+       "s": "thinks-it-is-stopped"
+      }
+     },
+     {
+      "t": "He rings the bell with his whole hand around the metal.",
+      "g": "s",
+      "e": {
+       "r": "overlooks-the-touch"
+      }
+     },
+     {
+      "t": "He taps the hanging spoon and moves his hand away.",
+      "g": "r",
+      "e": {
+       "s": "thinks-it-is-stopped"
+      }
+     },
+     {
+      "t": "The spoon lies flat on a towel and is tapped.",
+      "g": "s",
+      "e": {
+       "r": "overlooks-the-touch"
+      }
+     },
+     {
+      "t": "The wooden bar lies on two strips of felt near its ends.",
+      "g": "r",
+      "e": {
+       "s": "thinks-it-is-stopped"
+      }
+     },
+     {
+      "t": "A finger rests on the middle of the wooden bar.",
+      "g": "s",
+      "e": {
+       "r": "overlooks-the-touch"
+      }
+     },
+     {
+      "t": "The gong hangs still, and a soft beater touches it once.",
+      "g": "r",
+      "e": {
+       "s": "thinks-it-is-stopped"
+      }
+     },
+     {
+      "t": "She strikes the gong and leans her arm on it.",
+      "g": "s",
+      "e": {
+       "r": "overlooks-the-touch"
+      }
+     },
+     {
+      "t": "Finger cymbals are held by their loops and tapped together.",
+      "g": "r",
+      "e": {
+       "s": "thinks-it-is-stopped"
+      }
+     },
+     {
+      "t": "Finger cymbals are clapped together and held shut.",
+      "g": "s",
+      "e": {
+       "r": "overlooks-the-touch"
+      }
+     },
+     {
+      "t": "The drum stands on its legs, and the stick jumps back up.",
+      "g": "r",
+      "e": {
+       "s": "thinks-it-is-stopped"
+      }
+     },
+     {
+      "t": "A thick cloth lies on the drum while he plays.",
+      "g": "s",
+      "e": {
+       "r": "overlooks-the-touch"
+      }
+     },
+     {
+      "t": "She strikes the hanging triangle, and the stick jumps away.",
+      "g": "r",
+      "e": {
+       "s": "thinks-it-is-stopped"
+      }
+     },
+     {
+      "t": "The triangle is struck while two fingers hold its side.",
+      "g": "s",
+      "e": {
+       "r": "overlooks-the-touch"
+      }
+     },
+     {
+      "t": "He plucks the string and leaves it alone.",
+      "g": "r",
+      "e": {
+       "s": "thinks-it-is-stopped"
+      }
+     },
+     {
+      "t": "He plucks the string and lays his palm on it.",
+      "g": "s",
+      "e": {
+       "r": "overlooks-the-touch"
+      }
+     },
+     {
+      "t": "The pot lid is held by its knob and tapped with a spoon.",
+      "g": "r",
+      "e": {
+       "s": "thinks-it-is-stopped"
+      }
+     },
+     {
+      "t": "The pot lid lies on a sweater and is tapped.",
+      "g": "s",
+      "e": {
+       "r": "overlooks-the-touch"
+      }
+     },
+     {
+      "t": "The wind chime hangs free, and the wind makes its pipes tap.",
+      "g": "r",
+      "e": {
+       "s": "thinks-it-is-stopped"
+      }
+     },
+     {
+      "t": "The wind chime is wrapped in a scarf and shaken.",
+      "g": "s",
+      "e": {
+       "r": "overlooks-the-touch"
+      }
+     },
+     {
+      "t": "She strums the guitar and lifts her fingers off.",
+      "g": "r",
+      "e": {
+       "s": "thinks-it-is-stopped"
+      }
+     },
+     {
+      "t": "She strums the guitar and puts her hand flat on the strings.",
+      "g": "s",
+      "e": {
+       "r": "overlooks-the-touch"
+      }
+     },
+     {
+      "t": "He taps the bar very softly, right in the middle.",
+      "g": "r",
+      "e": {
+       "s": "thinks-it-is-stopped"
+      }
+     },
+     {
+      "t": "He strikes the bar hard and holds it tight.",
+      "g": "s",
+      "e": {
+       "r": "overlooks-the-touch"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-would-you-change",
+   "can": "choose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "change",
+    "items": [
+     {
+      "id": "long",
+      "show": "You hold the metal of the triangle, and it goes clack. You want it to ring on.",
+      "a": "hold it by its string",
+      "no": {
+       "strike it much harder": "harder-is-the-answer",
+       "lay it on the table": "changes-the-wrong-thing"
+      }
+     },
+     {
+      "id": "short",
+      "show": "The cymbal rings on and on. You want it to stop with the music.",
+      "a": "touch its edge with your hand",
+      "no": {
+       "strike it once more": "changes-the-wrong-thing",
+       "strike it harder next time": "harder-is-the-answer"
+      }
+     },
+     {
+      "id": "mellow",
+      "show": "The wooden bars sound sharp and clicky. You want them to sound rounder.",
+      "a": "take a softer beater",
+      "no": {
+       "use the wooden end of the stick": "changes-the-wrong-thing",
+       "play them harder": "harder-is-the-answer"
+      }
+     },
+     {
+      "id": "thin",
+      "show": "On a hand drum you want a high, thin sound.",
+      "a": "tap close to the rim",
+      "no": {
+       "tap in the middle with your palm": "changes-the-wrong-thing",
+       "hit it as hard as you can": "harder-is-the-answer"
+      }
+     },
+     {
+      "id": "deep",
+      "show": "On a hand drum you want a deep, low sound.",
+      "a": "tap nearer the middle",
+      "no": {
+       "tap the wooden rim": "changes-the-wrong-thing",
+       "hit it as hard as you can": "harder-is-the-answer"
+      }
+     },
+     {
+      "id": "blur",
+      "show": "Your triangle still rings when the next sound comes. You want short, single sounds.",
+      "a": "hold the metal for a moment after each stroke",
+      "no": {
+       "strike it a little harder each time": "harder-is-the-answer",
+       "hang it from a longer string": "changes-the-wrong-thing"
+      }
+     },
+     {
+      "id": "bounce",
+      "show": "Your stick sticks to the drum, and the sound is dull.",
+      "a": "hold it more loosely",
+      "no": {
+       "press it down more": "changes-the-wrong-thing",
+       "hit harder": "harder-is-the-answer"
+      }
+     },
+     {
+      "id": "cover",
+      "show": "Your drum covers the voice of the singer.",
+      "a": "play with your fingertips",
+      "no": {
+       "take a bigger stick": "changes-the-wrong-thing",
+       "sing louder and hit harder, too": "harder-is-the-answer"
+      }
+     },
+     {
+      "id": "hands",
+      "show": "The stick keeps slipping out of your hand.",
+      "a": "wrap the handle to make it thicker",
+      "no": {
+       "squeeze it until your hand hurts": "harder-is-the-answer",
+       "hold it at the very tip": "changes-the-wrong-thing"
+      }
+     },
+     {
+      "id": "cord",
+      "show": "One bar of the xylophone sounds dull. You struck it just over the cord.",
+      "a": "strike it in the middle",
+      "no": {
+       "strike the same place harder": "harder-is-the-answer",
+       "hold the bar with your other hand": "changes-the-wrong-thing"
+      }
+     },
+     {
+      "id": "tired",
+      "show": "After a minute your arm is tired and the beat wobbles.",
+      "a": "make your moves smaller",
+      "no": {
+       "grip the stick tighter": "harder-is-the-answer",
+       "lift the stick higher each time": "changes-the-wrong-thing"
+      }
+     },
+     {
+      "id": "room",
+      "show": "In the small room the big drum hurts your ears.",
+      "a": "stop and use a soft beater",
+      "no": {
+       "go on until you are used to it": "changes-the-wrong-thing",
+       "play faster so that it is over": "changes-the-wrong-thing"
+      }
+     },
+     {
+      "id": "lid",
+      "show": "The pot lid goes thud. You hold it flat against your chest.",
+      "a": "hold it only by its knob",
+      "no": {
+       "strike it harder with the spoon": "harder-is-the-answer",
+       "press it closer to you": "changes-the-wrong-thing"
+      }
+     },
+     {
+      "id": "light",
+      "show": "The triangle is too loud for a quiet song.",
+      "a": "take a thinner, lighter beater",
+      "no": {
+       "take the thickest beater you have": "changes-the-wrong-thing",
+       "let all the others play harder, too": "harder-is-the-answer"
+      }
+     },
+     {
+      "id": "stays",
+      "show": "The bar of the xylophone rings only for a moment, since your stick stays on it.",
+      "a": "let the stick jump back up at once",
+      "no": {
+       "lean on the stick a little longer": "changes-the-wrong-thing",
+       "strike the bar as hard as you can": "harder-is-the-answer"
+      }
+     },
+     {
+      "id": "towel",
+      "show": "The metal spoon goes clunk. It lies on a thick towel.",
+      "a": "let it hang freely from a string",
+      "no": {
+       "put a second towel under it": "changes-the-wrong-thing",
+       "tap it with much more force": "harder-is-the-answer"
+      }
+     },
+     {
+      "id": "soft",
+      "show": "You want the cymbal to ring on, but softly.",
+      "a": "tap it lightly and leave it alone",
+      "no": {
+       "tap it and grab its edge": "changes-the-wrong-thing",
+       "hit it hard so that it rings longer": "harder-is-the-answer"
+      }
+     },
+     {
+      "id": "thump",
+      "show": "A pencil on a cardboard box sounds sharp and clicky. You want a soft thump.",
+      "a": "tap it with a sock over your hand",
+      "no": {
+       "tap it with a metal spoon": "changes-the-wrong-thing",
+       "hit it harder with the pencil": "harder-is-the-answer"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-thing-changed",
+   "can": "try",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a cardboard box",
+      "a": "in the middle of the lid",
+      "b": "close to the edge"
+     },
+     {
+      "thing": "a plastic tub, upside down on the table",
+      "a": "with a fingertip",
+      "b": "with a sock over your hand"
+     },
+     {
+      "thing": "a pot lid, held by its knob",
+      "a": "with a wooden spoon",
+      "b": "with a wooden spoon wrapped in a cloth"
+     },
+     {
+      "thing": "a metal spoon that hangs from a string",
+      "a": "while it hangs free",
+      "b": "while two fingers hold the metal"
+     },
+     {
+      "thing": "a table",
+      "a": "with the flat hand",
+      "b": "with one knuckle"
+     }
+    ]
+   },
+   "materials": "the thing: {thing}",
+   "setup": "you will play it {a}, and then {b} | ask first: will the two sound alike? what do you expect?",
+   "ask": "play it softly {a}, then {b}, three times each | what is different: high or low, long or short, sharp or round? | a hand on the thing feels how long it shakes | then your child changes one more thing and guesses first | which sound would be good for rain, which for steps?",
+   "watch": [
+    {
+     "see": "guesses, tries and compares",
+     "means": "that is how players find their sounds",
+     "next": "ask: which one thing did you change?"
+    },
+    {
+     "see": "changes two things at once",
+     "means": "then nobody knows which one did it",
+     "next": "go back to the first way and change one"
+    },
+    {
+     "see": "gets louder and louder",
+     "means": "loud is fun",
+     "next": "say: how soft can it be and still be there?"
+    },
+    {
+     "see": "plays with a foot, an elbow or a strapped beater",
+     "means": "the sound does not care",
+     "next": "find the best height for the thing together"
+    }
+   ],
+   "safety": "play softly and not close to anybody’s ear | the string is never put around a neck or a finger; put it away afterward | no thing that can break"
+  },
+  {
+   "id": "three-sounds-from-one-thing",
+   "can": "piece",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "scene": [
+      "somebody walks, stops and knocks",
+      "rain begins and ends",
+      "a train comes and goes",
+      "a cat sneaks, then jumps"
+     ]
+    }
+   },
+   "materials": "one box, tub or drum",
+   "setup": "an idea: {scene}",
+   "ask": "find three different sounds on one thing: another place, another part of your hand, a held or a free sound | put them in an order that fits the idea | play it to somebody without saying what it is | ask what they imagined; anything is right | have one sound that is longer and one that is shorter",
+   "watch": [
+    {
+     "see": "finds many sounds",
+     "means": "has understood that one thing can do a lot",
+     "next": "ask: how will you write them down?"
+    },
+    {
+     "see": "all three are loud",
+     "means": "may not have tried soft ones yet",
+     "next": "ask for one that only the two of you can hear"
+    },
+    {
+     "see": "the listener imagines something else",
+     "means": "music does not say it exactly",
+     "next": "ask: what made you think so?"
+    }
+   ],
+   "safety": "play softly and not close to anybody’s ear"
+  }
+ ],
+ "left_out": {
+  "names of the instruments": "classroom-instruments pages",
+  "the one right hold": "players and schools differ, and hands do, too",
+  "why center and edge sound different": "physics of sound"
+ },
+ "sources": [
+  "https://theinstrumentalist.com/september-2017/proper-playing-areas/",
+  "https://www.nidcd.nih.gov/health/noise-induced-hearing-loss",
+  "https://www.x8drums.com/blog/five-hand-drum-finger-techniques/ (opened: low sound a little off the center, higher sound near the edge)",
+  "https://texasbandmasters.org/wp-content/uploads/2024/08/Playing-Accessory-Percussion-Correctly.pdf (opened: a smaller triangle beater gives a smaller sound; for a shaker it says to use the arm to throw the beads, while other pages name the wrist, so no shaker rule is given here)"
+ ],
+ "lines": {
+  "ring": "somebody plays like this. does the sound ring on, or does it stop short?",
+  "ring.r": "nothing rests on the part that shakes, so it can go on shaking",
+  "ring.s": "something touches the part that shakes and stays there, and that stops the shaking",
+  "change.long": "you want another sound. what is worth trying first?",
+  "change.long.why": "in the hand it cannot shake freely",
+  "change.short": "you want another sound. what is worth trying first?",
+  "change.short.why": "a hand stops the shaking",
+  "change.mellow": "you want another sound. what is worth trying first?",
+  "change.mellow.why": "a soft head strikes without the click",
+  "change.thin": "you want another sound. what is worth trying first?",
+  "change.thin.why": "near the rim many drums sound higher and thinner",
+  "change.deep": "you want another sound. what is worth trying first?",
+  "change.deep.why": "nearer the middle it sounds lower; louder is not lower",
+  "change.blur": "you want another sound. what is worth trying first?",
+  "change.blur.why": "a hand on the metal stops the shaking before the next stroke",
+  "change.bounce": "you want another sound. what is worth trying first?",
+  "change.bounce.why": "in a loose hold it can jump back",
+  "change.cover": "you want another sound. what is worth trying first?",
+  "change.cover.why": "fingertips are softer than a stick",
+  "change.hands": "something is in the way when you play. what is worth trying first?",
+  "change.hands.why": "a thick, soft handle needs less force",
+  "change.cord": "you want another sound. what is worth trying first?",
+  "change.cord.why": "over the cord the bar hardly shakes",
+  "change.tired": "something is in the way when you play. what is worth trying first?",
+  "change.tired.why": "small moves cost less strength",
+  "change.room": "something is wrong here. what do you do first?",
+  "change.room.why": "ears do not get used to it; too loud can harm them",
+  "change.lid": "you want another sound. what is worth trying first?",
+  "change.lid.why": "against your chest it cannot shake freely",
+  "change.light": "you want another sound. what is worth trying first?",
+  "change.light.why": "a smaller beater makes a smaller sound",
+  "change.stays": "you want another sound. what is worth trying first?",
+  "change.stays.why": "a stick that stays on the bar stops the shaking",
+  "change.towel": "you want another sound. what is worth trying first?",
+  "change.towel.why": "the towel stops the shaking; on a string it shakes freely",
+  "change.soft": "you want another sound. what is worth trying first?",
+  "change.soft.why": "a light tap is soft, and nothing stops the ringing",
+  "change.thump": "you want another sound. what is worth trying first?",
+  "change.thump.why": "something soft strikes without the click"
+ }
+}

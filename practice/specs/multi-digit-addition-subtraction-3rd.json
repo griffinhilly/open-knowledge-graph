@@ -1,0 +1,803 @@
+{
+ "topic": "multi-digit-addition-subtraction-3rd",
+ "understand": {
+  "line": "ones under ones, tens under tens, hundreds under hundreds",
+  "trade": "ten of a kind become one of the next kind; one can be opened into ten of the kind below; the amount stays the same",
+  "slips": "wrong answers have reasons, and an estimate or a check finds them",
+  "choose": "columns always work; for some numbers the head is quicker"
+ },
+ "can": {
+  "plus": {
+   "claim": "produce",
+   "does": "adds with one or two trades up to 999"
+  },
+  "minus": {
+   "claim": "produce",
+   "does": "takes away with one or two trades"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "names the slip in a wrong sum"
+  },
+  "zeros": {
+   "claim": "explain",
+   "does": "trades across zeros and says why the amount stays"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "chooses a way that suits the numbers"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "plans with place value"
+  }
+ },
+ "errors": {
+  "distrusts-a-right-answer": {
+   "looks": "calls a right answer wrong",
+   "suggests": "may not have checked it",
+   "next": "work it out in another way"
+  },
+  "forgets-the-broken-ten": {
+   "looks": "opens a ten and still counts it",
+   "suggests": "may forget that a ten was used",
+   "next": "cross out the ten when it is opened and write what is left"
+  },
+  "forgets-the-new-ten": {
+   "looks": "leaves out the ten that came from the ones, or the hundred that came from the tens",
+   "suggests": "may write only the last digit of each column and lose the rest",
+   "next": "do it with tens and ones drawn: where did the ten ones go?"
+  },
+  "misses-a-wrong-answer": {
+   "looks": "calls a wrong answer right",
+   "suggests": "may not have checked it",
+   "next": "estimate first, or check it the other way round"
+  },
+  "mixes-up-the-slips": {
+   "looks": "sees that it is wrong, but not what happened",
+   "suggests": "may not have tried each slip",
+   "next": "do each slip yourself: which one gives this number?"
+  },
+  "other-sum": {
+   "looks": "adds for take away, or the other way round",
+   "suggests": "may not look at the sign",
+   "next": "say the sum aloud before starting"
+  },
+  "smaller-from-larger": {
+   "looks": "takes the small digit from the large one, whichever stands on top",
+   "suggests": "may think that the top digit always has enough",
+   "next": "ask: you have 3 ones and must give 7; what can you do?"
+  },
+  "writes-both-digits": {
+   "looks": "writes a number such as 12 in one column",
+   "suggests": "may not know that a column holds just one digit",
+   "next": "ask: how many tens and ones is 12?"
+  },
+  "wrong-group": {
+   "looks": "picks a group that does not fit",
+   "suggests": "may be guessing, or may not know yet what the question means",
+   "next": "say in your own words what the question asks, then try one easy number"
+  }
+ },
+ "tasks": [
+  {
+   "id": "add-with-new-tens",
+   "can": "plus",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "params": {
+    "op": "+",
+    "a": [
+     125,
+     689
+    ],
+    "b": [
+     48,
+     389
+    ],
+    "trades": [
+     1,
+     2
+    ],
+    "max": 999
+   },
+   "items": 8
+  },
+  {
+   "id": "take-away-and-open",
+   "can": "minus",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "calc",
+   "params": {
+    "op": "-",
+    "a": [
+     211,
+     985
+    ],
+    "b": [
+     67,
+     688
+    ],
+    "trades": [
+     1,
+     2
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-happened-here",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "slip",
+    "groups": {
+     "ok": "it is right",
+     "lined": "lined up at the wrong end",
+     "lost": "lost a new ten or hundred",
+     "small": "small digit from the large one"
+    },
+    "items": [
+     {
+      "t": "509 + 154 = 653",
+      "g": "lost",
+      "e": {
+       "ok": "misses-a-wrong-answer",
+       "lined": "mixes-up-the-slips",
+       "small": "mixes-up-the-slips"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "238 − 86 = 152",
+      "g": "ok",
+      "e": {
+       "lined": "distrusts-a-right-answer",
+       "lost": "distrusts-a-right-answer",
+       "small": "distrusts-a-right-answer"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "271 − 27 = 1",
+      "g": "lined",
+      "e": {
+       "ok": "misses-a-wrong-answer",
+       "lost": "mixes-up-the-slips",
+       "small": "mixes-up-the-slips"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "745 + 37 = 782",
+      "g": "ok",
+      "e": {
+       "lined": "distrusts-a-right-answer",
+       "lost": "distrusts-a-right-answer",
+       "small": "distrusts-a-right-answer"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "324 − 59 = 335",
+      "g": "small",
+      "e": {
+       "ok": "misses-a-wrong-answer",
+       "lined": "mixes-up-the-slips",
+       "lost": "mixes-up-the-slips"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "775 + 42 = 817",
+      "g": "ok",
+      "e": {
+       "lined": "distrusts-a-right-answer",
+       "lost": "distrusts-a-right-answer",
+       "small": "distrusts-a-right-answer"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "717 + 92 = 809",
+      "g": "ok",
+      "e": {
+       "lined": "distrusts-a-right-answer",
+       "lost": "distrusts-a-right-answer",
+       "small": "distrusts-a-right-answer"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "683 + 222 = 905",
+      "g": "ok",
+      "e": {
+       "lined": "distrusts-a-right-answer",
+       "lost": "distrusts-a-right-answer",
+       "small": "distrusts-a-right-answer"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "782 + 44 = 726",
+      "g": "lost",
+      "e": {
+       "ok": "misses-a-wrong-answer",
+       "lined": "mixes-up-the-slips",
+       "small": "mixes-up-the-slips"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "771 − 75 = 696",
+      "g": "ok",
+      "e": {
+       "lined": "distrusts-a-right-answer",
+       "lost": "distrusts-a-right-answer",
+       "small": "distrusts-a-right-answer"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "496 + 92 = 488",
+      "g": "lost",
+      "e": {
+       "ok": "misses-a-wrong-answer",
+       "lined": "mixes-up-the-slips",
+       "small": "mixes-up-the-slips"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "484 + 156 = 640",
+      "g": "ok",
+      "e": {
+       "lined": "distrusts-a-right-answer",
+       "lost": "distrusts-a-right-answer",
+       "small": "distrusts-a-right-answer"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "722 − 25 = 703",
+      "g": "small",
+      "e": {
+       "ok": "misses-a-wrong-answer",
+       "lined": "mixes-up-the-slips",
+       "lost": "mixes-up-the-slips"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "304 + 56 = 350",
+      "g": "lost",
+      "e": {
+       "ok": "misses-a-wrong-answer",
+       "lined": "mixes-up-the-slips",
+       "small": "mixes-up-the-slips"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "326 − 173 = 253",
+      "g": "small",
+      "e": {
+       "ok": "misses-a-wrong-answer",
+       "lined": "mixes-up-the-slips",
+       "lost": "mixes-up-the-slips"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "399 + 181 = 470",
+      "g": "lost",
+      "e": {
+       "ok": "misses-a-wrong-answer",
+       "lined": "mixes-up-the-slips",
+       "small": "mixes-up-the-slips"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "637 + 63 = 690",
+      "g": "lost",
+      "e": {
+       "ok": "misses-a-wrong-answer",
+       "lined": "mixes-up-the-slips",
+       "small": "mixes-up-the-slips"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "473 − 27 = 454",
+      "g": "small",
+      "e": {
+       "ok": "misses-a-wrong-answer",
+       "lined": "mixes-up-the-slips",
+       "lost": "mixes-up-the-slips"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "713 − 41 = 672",
+      "g": "ok",
+      "e": {
+       "lined": "distrusts-a-right-answer",
+       "lost": "distrusts-a-right-answer",
+       "small": "distrusts-a-right-answer"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "721 − 64 = 657",
+      "g": "ok",
+      "e": {
+       "lined": "distrusts-a-right-answer",
+       "lost": "distrusts-a-right-answer",
+       "small": "distrusts-a-right-answer"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "383 + 37 = 753",
+      "g": "lined",
+      "e": {
+       "ok": "misses-a-wrong-answer",
+       "lost": "mixes-up-the-slips",
+       "small": "mixes-up-the-slips"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "376 − 238 = 138",
+      "g": "ok",
+      "e": {
+       "lined": "distrusts-a-right-answer",
+       "lost": "distrusts-a-right-answer",
+       "small": "distrusts-a-right-answer"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "788 + 27 = 705",
+      "g": "lost",
+      "e": {
+       "ok": "misses-a-wrong-answer",
+       "lined": "mixes-up-the-slips",
+       "small": "mixes-up-the-slips"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "651 − 165 = 514",
+      "g": "small",
+      "e": {
+       "ok": "misses-a-wrong-answer",
+       "lined": "mixes-up-the-slips",
+       "lost": "mixes-up-the-slips"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "282 + 65 = 932",
+      "g": "lined",
+      "e": {
+       "ok": "misses-a-wrong-answer",
+       "lost": "mixes-up-the-slips",
+       "small": "mixes-up-the-slips"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "343 − 89 = 346",
+      "g": "small",
+      "e": {
+       "ok": "misses-a-wrong-answer",
+       "lined": "mixes-up-the-slips",
+       "lost": "mixes-up-the-slips"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "592 − 98 = 506",
+      "g": "small",
+      "e": {
+       "ok": "misses-a-wrong-answer",
+       "lined": "mixes-up-the-slips",
+       "lost": "mixes-up-the-slips"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "279 + 37 = 649",
+      "g": "lined",
+      "e": {
+       "ok": "misses-a-wrong-answer",
+       "lost": "mixes-up-the-slips",
+       "small": "mixes-up-the-slips"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "658 − 39 = 268",
+      "g": "lined",
+      "e": {
+       "ok": "misses-a-wrong-answer",
+       "lost": "mixes-up-the-slips",
+       "small": "mixes-up-the-slips"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "767 + 28 = 785",
+      "g": "lost",
+      "e": {
+       "ok": "misses-a-wrong-answer",
+       "lined": "mixes-up-the-slips",
+       "small": "mixes-up-the-slips"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "637 − 45 = 187",
+      "g": "lined",
+      "e": {
+       "ok": "misses-a-wrong-answer",
+       "lost": "mixes-up-the-slips",
+       "small": "mixes-up-the-slips"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "309 + 36 = 669",
+      "g": "lined",
+      "e": {
+       "ok": "misses-a-wrong-answer",
+       "lost": "mixes-up-the-slips",
+       "small": "mixes-up-the-slips"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "624 + 97 = 611",
+      "g": "lost",
+      "e": {
+       "ok": "misses-a-wrong-answer",
+       "lined": "mixes-up-the-slips",
+       "small": "mixes-up-the-slips"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "746 + 87 = 723",
+      "g": "lost",
+      "e": {
+       "ok": "misses-a-wrong-answer",
+       "lined": "mixes-up-the-slips",
+       "small": "mixes-up-the-slips"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "587 − 59 = 532",
+      "g": "small",
+      "e": {
+       "ok": "misses-a-wrong-answer",
+       "lined": "mixes-up-the-slips",
+       "lost": "mixes-up-the-slips"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "248 − 64 = 224",
+      "g": "small",
+      "e": {
+       "ok": "misses-a-wrong-answer",
+       "lined": "mixes-up-the-slips",
+       "lost": "mixes-up-the-slips"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "672 − 138 = 546",
+      "g": "small",
+      "e": {
+       "ok": "misses-a-wrong-answer",
+       "lined": "mixes-up-the-slips",
+       "lost": "mixes-up-the-slips"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "382 + 42 = 802",
+      "g": "lined",
+      "e": {
+       "ok": "misses-a-wrong-answer",
+       "lost": "mixes-up-the-slips",
+       "small": "mixes-up-the-slips"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "534 − 41 = 124",
+      "g": "lined",
+      "e": {
+       "ok": "misses-a-wrong-answer",
+       "lost": "mixes-up-the-slips",
+       "small": "mixes-up-the-slips"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "525 − 32 = 205",
+      "g": "lined",
+      "e": {
+       "ok": "misses-a-wrong-answer",
+       "lost": "mixes-up-the-slips",
+       "small": "mixes-up-the-slips"
+      },
+      "w": "w39"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "nothing-there-to-open",
+   "can": "zeros",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 400,
+      "b": 167,
+      "x": 233,
+      "h": 4,
+      "h1": 3,
+      "a1": 399,
+      "b1": 166
+     },
+     {
+      "a": 600,
+      "b": 238,
+      "x": 362,
+      "h": 6,
+      "h1": 5,
+      "a1": 599,
+      "b1": 237
+     },
+     {
+      "a": 500,
+      "b": 74,
+      "x": 426,
+      "h": 5,
+      "h1": 4,
+      "a1": 499,
+      "b1": 73
+     },
+     {
+      "a": 700,
+      "b": 456,
+      "x": 244,
+      "h": 7,
+      "h1": 6,
+      "a1": 699,
+      "b1": 455
+     }
+    ]
+   },
+   "materials": "paper and pencil, a toy bank with paper bills of 100, 10 and 1 that you draw yourselves",
+   "setup": "draw {h} bills of 100 and lay them out: that is {a}",
+   "ask": "say: give me {b} | ask: you have no tens and no ones; what can you do? | your child trades one hundred for ten tens, then one ten for ten ones | ask: what lies there now? is it still {a}? | then finish and write it down in columns | answer: {h1} hundreds, 9 tens and 10 ones are still {a}; {a} − {b} = {x} | then try: {a1} − {b1}; ask: why does that give the same, with no trades at all?",
+   "watch": [
+    {
+     "see": "trades in two steps and says that the amount stays the same",
+     "means": "may see what the little numbers in the columns mean",
+     "next": "ask: where do the nines come from?"
+    },
+    {
+     "see": "opens the hundred and takes ten ones at once",
+     "means": "leaves 90 behind",
+     "next": "say: count what lies there; is it still {a}?"
+    },
+    {
+     "see": "takes the zeros away from the digits below",
+     "means": "the small digit from the large one again",
+     "next": "ask: you have 0 ones and must give some; what can you do?"
+    },
+    {
+     "see": "likes the trick with one less on both",
+     "means": "a good way; the distance between the numbers stays the same",
+     "next": "show both numbers on a line and move them one step"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "columns-or-in-your-head",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "503 − 498",
+      "x": 5,
+      "h": "count up from 498: 2 to 500, 3 more to 503",
+      "w": "taking away in columns needs two trades here"
+     },
+     {
+      "s": "398 + 275",
+      "x": 673,
+      "h": "398 is nearly 400: 400 + 275 = 675, take 2 back",
+      "w": "in columns there are two new tens or hundreds to look after"
+     },
+     {
+      "s": "684 − 231",
+      "x": 453,
+      "h": "each column has enough, so columns are quick",
+      "w": "nothing has to be opened"
+     },
+     {
+      "s": "425 + 175",
+      "x": 600,
+      "h": "25 and 75 make 100, 400 and 100 make 500, and 100 more",
+      "w": "in columns the same comes out, only slower"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {s}",
+   "ask": "ask: before you start: is this one easy in the head, or do you want columns? why? | do it that way, then in the other way too | ask: which was quicker? which was safer? | answer: {x}; one good way: {h}; {w}",
+   "watch": [
+    {
+     "see": "looks at the numbers before choosing",
+     "means": "may choose a way and not just use a habit",
+     "next": "ask: make up a sum for which columns are better"
+    },
+    {
+     "see": "always takes columns",
+     "means": "a safe way, sometimes a long one",
+     "next": "show one step on a number line"
+    },
+    {
+     "see": "gets two different answers",
+     "means": "a good moment to look for the slip",
+     "next": "ask: which one is near your estimate?"
+    },
+    {
+     "see": "finds another good way",
+     "means": "right too",
+     "next": "let your child explain it to you"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "six-cards-two-numbers",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "the sum is as large as possible",
+      "a": "1,173, for example 642 + 531; 6 and 5 are the hundreds, 4 and 3 the tens"
+     },
+     {
+      "g": "the sum is as small as possible",
+      "a": "381, for example 135 + 246; 1 and 2 are the hundreds, 3 and 4 the tens"
+     },
+     {
+      "g": "the difference is as small as possible",
+      "a": "47: 412 − 365; the hundreds are neighbors, then the larger number goes on small and the smaller one goes on large"
+     }
+    ]
+   },
+   "materials": "six slips of paper with the digits 1 to 6",
+   "setup": "mix the slips and lay them out",
+   "ask": "say: make two numbers with three digits each, using every digit once, so that {g} | try, work it out, then try to beat it | ask: how did you choose where the large digits go? | answer: {a}",
+   "watch": [
+    {
+     "see": "puts the digits by the place they are worth most in",
+     "means": "may use place value to plan",
+     "next": "ask: could you swap two digits and get the same?"
+    },
+    {
+     "see": "tries at random and keeps the best",
+     "means": "a fine start",
+     "next": "ask: what did the good ones have in common?"
+    },
+    {
+     "see": "makes a slip in the sum",
+     "means": "the plan may still be right",
+     "next": "check the sum the other way round"
+    },
+    {
+     "see": "finds a pair that nobody expected",
+     "means": "may be the best one; the results decide",
+     "next": "ask: which digits may change places without changing the result?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "two digits": "regrouping-addition-trading-ones-for-tens, regrouping-subtraction-trading-tens-for-ones",
+  "stories": "multi-step-word-problems-addition-subtraction-3rd"
+ },
+ "sources": [
+  "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2020.537531/full",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC2788949 (summary only)"
+ ],
+ "lines": {
+  "slip": "What happened here?",
+  "slip.ok": "the check fits",
+  "slip.lined": "ones must stand under ones",
+  "slip.lost": "ten of a kind go to the next column",
+  "slip.small": "open the next ten or hundred when there are not enough",
+  "slip.w0": "the columns were added one by one and what went over ten was dropped; the answer is 663",
+  "slip.w1": "152 + 86 = 238, so it fits",
+  "slip.w2": "27 was written under the first digits of 271, as if it were 270; the answer is 244",
+  "slip.w3": "782 − 37 = 745, so it fits",
+  "slip.w4": "in more than one column the lower digit was larger, and the two were turned round; the answer is 265",
+  "slip.w5": "817 − 42 = 775, so it fits",
+  "slip.w6": "809 − 92 = 717, so it fits",
+  "slip.w7": "905 − 222 = 683, so it fits",
+  "slip.w8": "the columns were added one by one and what went over ten was dropped; the answer is 826",
+  "slip.w9": "696 + 75 = 771, so it fits",
+  "slip.w10": "the columns were added one by one and what went over ten was dropped; the answer is 588",
+  "slip.w11": "640 − 156 = 484, so it fits",
+  "slip.w12": "in one column the lower digit was larger, and the two were turned round; the answer is 697",
+  "slip.w13": "the columns were added one by one and what went over ten was dropped; the answer is 360",
+  "slip.w14": "in one column the lower digit was larger, and the two were turned round; the answer is 153",
+  "slip.w15": "the columns were added one by one and what went over ten was dropped; the answer is 580",
+  "slip.w16": "the columns were added one by one and what went over ten was dropped; the answer is 700",
+  "slip.w17": "in one column the lower digit was larger, and the two were turned round; the answer is 446",
+  "slip.w18": "672 + 41 = 713, so it fits",
+  "slip.w19": "657 + 64 = 721, so it fits",
+  "slip.w20": "37 was written under the first digits of 383, as if it were 370; the answer is 420",
+  "slip.w21": "138 + 238 = 376, so it fits",
+  "slip.w22": "the columns were added one by one and what went over ten was dropped; the answer is 815",
+  "slip.w23": "in more than one column the lower digit was larger, and the two were turned round; the answer is 486",
+  "slip.w24": "65 was written under the first digits of 282, as if it were 650; the answer is 347",
+  "slip.w25": "in more than one column the lower digit was larger, and the two were turned round; the answer is 254",
+  "slip.w26": "in one column the lower digit was larger, and the two were turned round; the answer is 494",
+  "slip.w27": "37 was written under the first digits of 279, as if it were 370; the answer is 316",
+  "slip.w28": "39 was written under the first digits of 658, as if it were 390; the answer is 619",
+  "slip.w29": "the columns were added one by one and what went over ten was dropped; the answer is 795",
+  "slip.w30": "45 was written under the first digits of 637, as if it were 450; the answer is 592",
+  "slip.w31": "36 was written under the first digits of 309, as if it were 360; the answer is 345",
+  "slip.w32": "the columns were added one by one and what went over ten was dropped; the answer is 721",
+  "slip.w33": "the columns were added one by one and what went over ten was dropped; the answer is 833",
+  "slip.w34": "in one column the lower digit was larger, and the two were turned round; the answer is 528",
+  "slip.w35": "in one column the lower digit was larger, and the two were turned round; the answer is 184",
+  "slip.w36": "in one column the lower digit was larger, and the two were turned round; the answer is 534",
+  "slip.w37": "42 was written under the first digits of 382, as if it were 420; the answer is 424",
+  "slip.w38": "41 was written under the first digits of 534, as if it were 410; the answer is 493",
+  "slip.w39": "32 was written under the first digits of 525, as if it were 320; the answer is 493"
+ }
+}

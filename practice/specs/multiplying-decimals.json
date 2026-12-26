@@ -1,0 +1,1040 @@
+{
+ "topic": "multiplying-decimals",
+ "understand": {
+  "why": "2.4 is 24 tenths and 1.3 is 13 tenths; tenths of tenths are hundredths, so 312 hundredths, 3.12",
+  "count": "the product has as many places as both factors together, before you drop zeros at the end",
+  "size": "times a number below 1 makes a positive number smaller",
+  "check": "a rough guess first shows where the point can be"
+ },
+ "can": {
+  "size": {
+   "claim": "recognize",
+   "does": "tells the size of a product before reckoning"
+  },
+  "point": {
+   "claim": "recognize",
+   "does": "puts the point into a product when the digits are known"
+  },
+  "grid": {
+   "claim": "explain",
+   "does": "shows on squared paper why tenths times tenths are hundredths"
+  },
+  "shop": {
+   "claim": "transfer",
+   "does": "works out prices and lengths, and checks them roughly"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "finds the slip in worked answers"
+  }
+ },
+ "errors": {
+  "lines-up-the-points": {
+   "looks": "keeps as many places as the longer factor",
+   "suggests": "may use the rule for adding decimals; a well-known slip",
+   "next": "guess first: is 2.4 × 1.3 closer to 3 or to 30?"
+  },
+  "forgets-the-point": {
+   "looks": "leaves the point out",
+   "suggests": "may stop after the whole numbers",
+   "next": "guess first: about how large must it be?"
+  },
+  "one-place-too-many": {
+   "looks": "counts one place too many",
+   "suggests": "may have counted a zero before the point",
+   "next": "touch the digits after the points and count"
+  },
+  "two-places-too-many": {
+   "looks": "counts two places too many",
+   "suggests": "may have multiplied the places, or counted the digits before the point too",
+   "next": "touch the digits after the points and count"
+  },
+  "one-place-too-few": {
+   "looks": "counts one place too few",
+   "suggests": "may count the places of one factor only",
+   "next": "touch the digits after the points and count"
+  },
+  "expects-times-to-grow": {
+   "looks": "expects too much",
+   "suggests": "may think that times always makes more; most middle school students in one study did",
+   "next": "ask: half of 6, is that more or less than 6?"
+  },
+  "makes-it-too-small": {
+   "looks": "expects too little",
+   "suggests": "may think that a point always makes it small",
+   "next": "round both to numbers that are easy, then multiply"
+  }
+ },
+ "tasks": [
+  {
+   "id": "about-how-large",
+   "can": "size",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "size",
+    "groups": {
+     "low": "less than 1",
+     "mid": "between 1 and 10",
+     "high": "more than 10"
+    },
+    "items": [
+     {
+      "t": "0.28 × 0.6",
+      "g": "low",
+      "e": {
+       "mid": "expects-times-to-grow",
+       "high": "expects-times-to-grow"
+      }
+     },
+     {
+      "t": "6 × 0.08",
+      "g": "low",
+      "e": {
+       "mid": "expects-times-to-grow",
+       "high": "expects-times-to-grow"
+      }
+     },
+     {
+      "t": "5.5 × 0.13",
+      "g": "low",
+      "e": {
+       "mid": "expects-times-to-grow",
+       "high": "expects-times-to-grow"
+      }
+     },
+     {
+      "t": "0.9 × 0.47",
+      "g": "low",
+      "e": {
+       "mid": "expects-times-to-grow",
+       "high": "expects-times-to-grow"
+      }
+     },
+     {
+      "t": "0.2 × 0.44",
+      "g": "low",
+      "e": {
+       "mid": "expects-times-to-grow",
+       "high": "expects-times-to-grow"
+      }
+     },
+     {
+      "t": "0.59 × 0.8",
+      "g": "low",
+      "e": {
+       "mid": "expects-times-to-grow",
+       "high": "expects-times-to-grow"
+      }
+     },
+     {
+      "t": "0.5 × 0.5",
+      "g": "low",
+      "e": {
+       "mid": "expects-times-to-grow",
+       "high": "expects-times-to-grow"
+      }
+     },
+     {
+      "t": "0.6 × 0.36",
+      "g": "low",
+      "e": {
+       "mid": "expects-times-to-grow",
+       "high": "expects-times-to-grow"
+      }
+     },
+     {
+      "t": "0.45 × 1.5",
+      "g": "low",
+      "e": {
+       "mid": "expects-times-to-grow",
+       "high": "expects-times-to-grow"
+      }
+     },
+     {
+      "t": "0.05 × 0.6",
+      "g": "low",
+      "e": {
+       "mid": "expects-times-to-grow",
+       "high": "expects-times-to-grow"
+      }
+     },
+     {
+      "t": "0.76 × 0.83",
+      "g": "low",
+      "e": {
+       "mid": "expects-times-to-grow",
+       "high": "expects-times-to-grow"
+      }
+     },
+     {
+      "t": "0.12 × 1",
+      "g": "low",
+      "e": {
+       "mid": "expects-times-to-grow",
+       "high": "expects-times-to-grow"
+      }
+     },
+     {
+      "t": "0.36 × 0.8",
+      "g": "low",
+      "e": {
+       "mid": "expects-times-to-grow",
+       "high": "expects-times-to-grow"
+      }
+     },
+     {
+      "t": "0.12 × 14",
+      "g": "mid",
+      "e": {
+       "low": "makes-it-too-small",
+       "high": "expects-times-to-grow"
+      }
+     },
+     {
+      "t": "6.9 × 0.6",
+      "g": "mid",
+      "e": {
+       "low": "makes-it-too-small",
+       "high": "expects-times-to-grow"
+      }
+     },
+     {
+      "t": "0.32 × 9.2",
+      "g": "mid",
+      "e": {
+       "low": "makes-it-too-small",
+       "high": "expects-times-to-grow"
+      }
+     },
+     {
+      "t": "5.5 × 0.8",
+      "g": "mid",
+      "e": {
+       "low": "makes-it-too-small",
+       "high": "expects-times-to-grow"
+      }
+     },
+     {
+      "t": "7.4 × 0.8",
+      "g": "mid",
+      "e": {
+       "low": "makes-it-too-small",
+       "high": "expects-times-to-grow"
+      }
+     },
+     {
+      "t": "31 × 0.1",
+      "g": "mid",
+      "e": {
+       "low": "makes-it-too-small",
+       "high": "expects-times-to-grow"
+      }
+     },
+     {
+      "t": "2.4 × 0.8",
+      "g": "mid",
+      "e": {
+       "low": "makes-it-too-small",
+       "high": "expects-times-to-grow"
+      }
+     },
+     {
+      "t": "5.8 × 0.8",
+      "g": "mid",
+      "e": {
+       "low": "makes-it-too-small",
+       "high": "expects-times-to-grow"
+      }
+     },
+     {
+      "t": "2.4 × 0.78",
+      "g": "mid",
+      "e": {
+       "low": "makes-it-too-small",
+       "high": "expects-times-to-grow"
+      }
+     },
+     {
+      "t": "2.3 × 0.96",
+      "g": "mid",
+      "e": {
+       "low": "makes-it-too-small",
+       "high": "expects-times-to-grow"
+      }
+     },
+     {
+      "t": "0.11 × 30",
+      "g": "mid",
+      "e": {
+       "low": "makes-it-too-small",
+       "high": "expects-times-to-grow"
+      }
+     },
+     {
+      "t": "6.8 × 0.95",
+      "g": "mid",
+      "e": {
+       "low": "makes-it-too-small",
+       "high": "expects-times-to-grow"
+      }
+     },
+     {
+      "t": "8.8 × 0.52",
+      "g": "mid",
+      "e": {
+       "low": "makes-it-too-small",
+       "high": "expects-times-to-grow"
+      }
+     },
+     {
+      "t": "13 × 7.5",
+      "g": "high",
+      "e": {
+       "low": "makes-it-too-small",
+       "mid": "makes-it-too-small"
+      }
+     },
+     {
+      "t": "2.7 × 23",
+      "g": "high",
+      "e": {
+       "low": "makes-it-too-small",
+       "mid": "makes-it-too-small"
+      }
+     },
+     {
+      "t": "0.8 × 31",
+      "g": "high",
+      "e": {
+       "low": "makes-it-too-small",
+       "mid": "makes-it-too-small"
+      }
+     },
+     {
+      "t": "5 × 9.6",
+      "g": "high",
+      "e": {
+       "low": "makes-it-too-small",
+       "mid": "makes-it-too-small"
+      }
+     },
+     {
+      "t": "5 × 6.2",
+      "g": "high",
+      "e": {
+       "low": "makes-it-too-small",
+       "mid": "makes-it-too-small"
+      }
+     },
+     {
+      "t": "0.87 × 40",
+      "g": "high",
+      "e": {
+       "low": "makes-it-too-small",
+       "mid": "makes-it-too-small"
+      }
+     },
+     {
+      "t": "0.78 × 23",
+      "g": "high",
+      "e": {
+       "low": "makes-it-too-small",
+       "mid": "makes-it-too-small"
+      }
+     },
+     {
+      "t": "20 × 0.7",
+      "g": "high",
+      "e": {
+       "low": "makes-it-too-small",
+       "mid": "makes-it-too-small"
+      }
+     },
+     {
+      "t": "36 × 4.5",
+      "g": "high",
+      "e": {
+       "low": "makes-it-too-small",
+       "mid": "makes-it-too-small"
+      }
+     },
+     {
+      "t": "34 × 2.2",
+      "g": "high",
+      "e": {
+       "low": "makes-it-too-small",
+       "mid": "makes-it-too-small"
+      }
+     },
+     {
+      "t": "7.8 × 1.9",
+      "g": "high",
+      "e": {
+       "low": "makes-it-too-small",
+       "mid": "makes-it-too-small"
+      }
+     },
+     {
+      "t": "17 × 0.91",
+      "g": "high",
+      "e": {
+       "low": "makes-it-too-small",
+       "mid": "makes-it-too-small"
+      }
+     },
+     {
+      "t": "0.92 × 22",
+      "g": "high",
+      "e": {
+       "low": "makes-it-too-small",
+       "mid": "makes-it-too-small"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "where-does-the-point-go",
+   "can": "point",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "digits",
+    "items": [
+     {
+      "id": "point",
+      "show": "11 × 7 = 77, so 1.1 × 0.7 = ?",
+      "a": "0.77",
+      "no": {
+       "77": "forgets-the-point",
+       "0.077": "one-place-too-many"
+      }
+     },
+     {
+      "id": "point",
+      "show": "41 × 14 = 574, so 4.1 × 1.4 = ?",
+      "a": "5.74",
+      "no": {
+       "574": "forgets-the-point",
+       "57.4": "lines-up-the-points"
+      }
+     },
+     {
+      "id": "point",
+      "show": "14 × 16 = 224, so 14 × 0.16 = ?",
+      "a": "2.24",
+      "no": {
+       "0.224": "one-place-too-many",
+       "0.0224": "two-places-too-many"
+      }
+     },
+     {
+      "id": "point",
+      "show": "24 × 16 = 384, so 2.4 × 1.6 = ?",
+      "a": "3.84",
+      "no": {
+       "38.4": "lines-up-the-points",
+       "0.0384": "two-places-too-many"
+      }
+     },
+     {
+      "id": "point",
+      "show": "26 × 13 = 338, so 2.6 × 0.13 = ?",
+      "a": "0.338",
+      "no": {
+       "0.0338": "one-place-too-many",
+       "0.00338": "two-places-too-many"
+      }
+     },
+     {
+      "id": "point",
+      "show": "23 × 8 = 184, so 2.3 × 0.8 = ?",
+      "a": "1.84",
+      "no": {
+       "184": "forgets-the-point",
+       "18.4": "lines-up-the-points"
+      }
+     },
+     {
+      "id": "point",
+      "show": "15 × 9 = 135, so 15 × 0.9 = ?",
+      "a": "13.5",
+      "no": {
+       "135": "forgets-the-point",
+       "0.135": "two-places-too-many"
+      }
+     },
+     {
+      "id": "point",
+      "show": "8 × 11 = 88, so 0.8 × 1.1 = ?",
+      "a": "0.88",
+      "no": {
+       "0.088": "one-place-too-many",
+       "0.0088": "two-places-too-many"
+      }
+     },
+     {
+      "id": "point",
+      "show": "3 × 15 = 45, so 0.03 × 1.5 = ?",
+      "a": "0.045",
+      "no": {
+       "45": "forgets-the-point",
+       "0.45": "lines-up-the-points"
+      }
+     },
+     {
+      "id": "point",
+      "show": "32 × 7 = 224, so 0.32 × 0.7 = ?",
+      "a": "0.224",
+      "no": {
+       "224": "forgets-the-point",
+       "0.00224": "two-places-too-many"
+      }
+     },
+     {
+      "id": "point",
+      "show": "28 × 19 = 532, so 2.8 × 0.19 = ?",
+      "a": "0.532",
+      "no": {
+       "0.0532": "one-place-too-many",
+       "0.00532": "two-places-too-many"
+      }
+     },
+     {
+      "id": "point",
+      "show": "37 × 2 = 74, so 0.37 × 0.2 = ?",
+      "a": "0.074",
+      "no": {
+       "74": "forgets-the-point",
+       "0.74": "lines-up-the-points"
+      }
+     },
+     {
+      "id": "point",
+      "show": "38 × 8 = 304, so 3.8 × 0.08 = ?",
+      "a": "0.304",
+      "no": {
+       "304": "forgets-the-point",
+       "0.00304": "two-places-too-many"
+      }
+     },
+     {
+      "id": "point",
+      "show": "39 × 18 = 702, so 3.9 × 1.8 = ?",
+      "a": "7.02",
+      "no": {
+       "702": "forgets-the-point",
+       "70.2": "lines-up-the-points"
+      }
+     },
+     {
+      "id": "point",
+      "show": "3 × 13 = 39, so 0.3 × 1.3 = ?",
+      "a": "0.39",
+      "no": {
+       "0.039": "one-place-too-many",
+       "0.0039": "two-places-too-many"
+      }
+     },
+     {
+      "id": "point",
+      "show": "27 × 6 = 162, so 27 × 0.6 = ?",
+      "a": "16.2",
+      "no": {
+       "162": "forgets-the-point",
+       "1.62": "one-place-too-many"
+      }
+     },
+     {
+      "id": "point",
+      "show": "11 × 2 = 22, so 0.11 × 0.2 = ?",
+      "a": "0.022",
+      "no": {
+       "22": "forgets-the-point",
+       "0.22": "lines-up-the-points"
+      }
+     },
+     {
+      "id": "point",
+      "show": "46 × 11 = 506, so 0.46 × 1.1 = ?",
+      "a": "0.506",
+      "no": {
+       "0.0506": "one-place-too-many",
+       "0.00506": "two-places-too-many"
+      }
+     },
+     {
+      "id": "point",
+      "show": "34 × 14 = 476, so 3.4 × 1.4 = ?",
+      "a": "4.76",
+      "no": {
+       "476": "forgets-the-point",
+       "0.476": "one-place-too-many"
+      }
+     },
+     {
+      "id": "point",
+      "show": "24 × 12 = 288, so 2.4 × 0.12 = ?",
+      "a": "0.288",
+      "no": {
+       "0.0288": "one-place-too-many",
+       "0.00288": "two-places-too-many"
+      }
+     },
+     {
+      "id": "point",
+      "show": "7 × 15 = 105, so 0.07 × 1.5 = ?",
+      "a": "0.105",
+      "no": {
+       "105": "forgets-the-point",
+       "1.05": "lines-up-the-points"
+      }
+     },
+     {
+      "id": "point",
+      "show": "38 × 2 = 76, so 0.38 × 0.2 = ?",
+      "a": "0.076",
+      "no": {
+       "76": "forgets-the-point",
+       "0.0076": "one-place-too-many"
+      }
+     },
+     {
+      "id": "point",
+      "show": "14 × 17 = 238, so 1.4 × 1.7 = ?",
+      "a": "2.38",
+      "no": {
+       "238": "forgets-the-point",
+       "23.8": "lines-up-the-points"
+      }
+     },
+     {
+      "id": "point",
+      "show": "45 × 15 = 675, so 4.5 × 0.15 = ?",
+      "a": "0.675",
+      "no": {
+       "0.0675": "one-place-too-many",
+       "0.00675": "two-places-too-many"
+      }
+     },
+     {
+      "id": "point",
+      "show": "28 × 17 = 476, so 2.8 × 1.7 = ?",
+      "a": "4.76",
+      "no": {
+       "476": "forgets-the-point",
+       "0.476": "one-place-too-many"
+      }
+     },
+     {
+      "id": "point",
+      "show": "4 × 3 = 12, so 0.4 × 0.3 = ?",
+      "a": "0.12",
+      "no": {
+       "0.012": "one-place-too-many",
+       "0.0012": "two-places-too-many"
+      }
+     },
+     {
+      "id": "point",
+      "show": "38 × 3 = 114, so 38 × 0.3 = ?",
+      "a": "11.4",
+      "no": {
+       "114": "forgets-the-point",
+       "1.14": "one-place-too-many"
+      }
+     },
+     {
+      "id": "point",
+      "show": "47 × 7 = 329, so 4.7 × 0.7 = ?",
+      "a": "3.29",
+      "no": {
+       "329": "forgets-the-point",
+       "32.9": "lines-up-the-points"
+      }
+     },
+     {
+      "id": "point",
+      "show": "13 × 11 = 143, so 1.3 × 1.1 = ?",
+      "a": "1.43",
+      "no": {
+       "143": "forgets-the-point",
+       "14.3": "lines-up-the-points"
+      }
+     },
+     {
+      "id": "point",
+      "show": "7 × 16 = 112, so 0.7 × 0.16 = ?",
+      "a": "0.112",
+      "no": {
+       "0.0112": "one-place-too-many",
+       "0.00112": "two-places-too-many"
+      }
+     },
+     {
+      "id": "point",
+      "show": "7 × 18 = 126, so 0.7 × 0.18 = ?",
+      "a": "0.126",
+      "no": {
+       "1.26": "lines-up-the-points",
+       "0.0126": "one-place-too-many"
+      }
+     },
+     {
+      "id": "point",
+      "show": "46 × 13 = 598, so 0.46 × 1.3 = ?",
+      "a": "0.598",
+      "no": {
+       "598": "forgets-the-point",
+       "5.98": "lines-up-the-points"
+      }
+     },
+     {
+      "id": "point",
+      "show": "42 × 14 = 588, so 4.2 × 0.14 = ?",
+      "a": "0.588",
+      "no": {
+       "0.0588": "one-place-too-many",
+       "0.00588": "two-places-too-many"
+      }
+     },
+     {
+      "id": "point",
+      "show": "22 × 13 = 286, so 2.2 × 1.3 = ?",
+      "a": "2.86",
+      "no": {
+       "286": "forgets-the-point",
+       "28.6": "lines-up-the-points"
+      }
+     },
+     {
+      "id": "point",
+      "show": "16 × 14 = 224, so 0.16 × 1.4 = ?",
+      "a": "0.224",
+      "no": {
+       "2.24": "lines-up-the-points",
+       "0.00224": "two-places-too-many"
+      }
+     },
+     {
+      "id": "point",
+      "show": "32 × 2 = 64, so 3.2 × 0.2 = ?",
+      "a": "0.64",
+      "no": {
+       "0.064": "one-place-too-many",
+       "0.0064": "two-places-too-many"
+      }
+     },
+     {
+      "id": "point",
+      "show": "41 × 8 = 328, so 4.1 × 0.08 = ?",
+      "a": "0.328",
+      "no": {
+       "328": "forgets-the-point",
+       "0.0328": "one-place-too-many"
+      }
+     },
+     {
+      "id": "point",
+      "show": "9 × 2 = 18, so 9 × 0.2 = ?",
+      "a": "1.8",
+      "no": {
+       "0.18": "one-place-too-many",
+       "0.018": "two-places-too-many"
+      }
+     },
+     {
+      "id": "point",
+      "show": "31 × 7 = 217, so 3.1 × 0.07 = ?",
+      "a": "0.217",
+      "no": {
+       "217": "forgets-the-point",
+       "2.17": "lines-up-the-points"
+      }
+     },
+     {
+      "id": "point",
+      "show": "47 × 17 = 799, so 0.47 × 1.7 = ?",
+      "a": "0.799",
+      "no": {
+       "799": "forgets-the-point",
+       "0.0799": "one-place-too-many"
+      }
+     },
+     {
+      "id": "point",
+      "show": "41 × 11 = 451, so 4.1 × 1.1 = ?",
+      "a": "4.51",
+      "no": {
+       "451": "forgets-the-point",
+       "45.1": "lines-up-the-points"
+      }
+     },
+     {
+      "id": "point",
+      "show": "9 × 7 = 63, so 0.09 × 0.7 = ?",
+      "a": "0.063",
+      "no": {
+       "0.0063": "one-place-too-many",
+       "0.00063": "two-places-too-many"
+      }
+     },
+     {
+      "id": "point",
+      "show": "27 × 17 = 459, so 2.7 × 0.17 = ?",
+      "a": "0.459",
+      "no": {
+       "459": "forgets-the-point",
+       "4.59": "lines-up-the-points"
+      }
+     },
+     {
+      "id": "point",
+      "show": "19 × 18 = 342, so 1.9 × 1.8 = ?",
+      "a": "3.42",
+      "no": {
+       "342": "forgets-the-point",
+       "0.342": "one-place-too-many"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "tenths-of-tenths",
+   "can": "grid",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "1.2",
+      "b": "0.3",
+      "h": "12",
+      "k": "3",
+      "w": "36",
+      "z": "0.36"
+     },
+     {
+      "a": "0.8",
+      "b": "0.7",
+      "h": "8",
+      "k": "7",
+      "w": "56",
+      "z": "0.56"
+     },
+     {
+      "a": "1.5",
+      "b": "0.6",
+      "h": "15",
+      "k": "6",
+      "w": "90",
+      "z": "0.90, or 0.9"
+     },
+     {
+      "a": "1.4",
+      "b": "1.2",
+      "h": "14",
+      "k": "12",
+      "w": "168",
+      "z": "1.68"
+     }
+    ]
+   },
+   "materials": "squared paper | pencil | crayon",
+   "setup": "draw a big square 10 squares wide and 10 high: that is 1 whole. So each side is 1, and one small square is one hundredth",
+   "ask": "say: draw a rectangle {a} long and {b} high in the same measure, and color it | ask: how many small squares are that? what is one small square worth? | answer: {h} squares by {k} squares, {w} hundredths: {z} | then: why are there two places after the point?",
+   "watch": [
+    {
+     "see": "says that a tenth of a tenth is a hundredth",
+     "means": "the heart of it",
+     "next": "ask: and tenths times hundredths?"
+    },
+    {
+     "see": "takes one small square for a tenth",
+     "means": "a common mix-up",
+     "next": "ask: how many small squares fill the whole?"
+    },
+    {
+     "see": "gives the number of squares only",
+     "means": "half the way",
+     "next": "ask: {w} what?"
+    },
+    {
+     "see": "works it out by rule and checks on the paper",
+     "means": "good",
+     "next": "ask: does the rule fit here?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "at-the-market",
+   "can": "shop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "1.5 pounds of clay at $2.40 a pound",
+      "g": "more than $2.40, less than $4.80",
+      "z": "$3.60",
+      "q": "3.6",
+      "c": "6",
+      "v": "pound"
+     },
+     {
+      "w": "0.8 pounds of nails at $3.50 a pound",
+      "g": "a little less than $3.50",
+      "z": "$2.80",
+      "q": "2.8",
+      "c": "8",
+      "v": "pound"
+     },
+     {
+      "w": "2.5 yards of cloth at $4.20 a yard",
+      "g": "between $8.40 and $12.60",
+      "z": "$10.50",
+      "q": "10.5",
+      "c": "5",
+      "v": "yard"
+     },
+     {
+      "w": "0.4 meters of rope at $1.50 a meter",
+      "g": "less than half of $1.50",
+      "z": "$0.60",
+      "q": "0.6",
+      "c": "6",
+      "v": "meter"
+     },
+     {
+      "w": "3.2 meters of tape at $0.75 a meter",
+      "g": "less than $3.20 and more than half of it, $1.60",
+      "z": "$2.40",
+      "q": "2.4",
+      "c": "4",
+      "v": "meter"
+     }
+    ]
+   },
+   "materials": "paper and pencil | a calculator, if you like",
+   "setup": "write down: {w}",
+   "ask": "ask: about how much will it cost? between which two amounts? | then work it out | answer: {g}; exactly {z} | ask: does it fit your guess? what would you have noticed if the point were one place off?",
+   "watch": [
+    {
+     "see": "finds two amounts that it must lie between",
+     "means": "may use the size to check",
+     "next": "ask: what would twice as much cost?"
+    },
+    {
+     "see": "expects it to cost more than one {v} does, or is surprised that it does not",
+     "means": "may expect times always to make more",
+     "next": "ask: did you buy more or less than one whole {v}?"
+    },
+    {
+     "see": "writes {q} for {z}",
+     "means": "right, money is only written with two places",
+     "next": "ask: how many cents is the {c} after the point?"
+    },
+    {
+     "see": "multiplies first and guesses afterwards",
+     "means": "the guess then helps no more",
+     "next": "next time: guess first, and write it down"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "is-the-point-right",
+   "can": "slip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "0.6 × 0.04 = 0.24",
+      "a": "no: 0.24 is about a fourth, but 0.04 is tiny and we take a part of it; 0.024"
+     },
+     {
+      "s": "2.4 × 1.3 = 31.2",
+      "a": "no: about 2 × 1 to 3 × 2, so between 2 and 6; 3.12"
+     },
+     {
+      "s": "0.5 × 8.6 = 4.3",
+      "a": "yes: half of 8.6; 430 hundredths, the zero at the end is dropped"
+     },
+     {
+      "s": "1.1 × 1.1 = 1.1",
+      "a": "no: a tenth more than 1.1; 1.21"
+     },
+     {
+      "s": "0.2 × 0.3 = 0.6",
+      "a": "no: a part of 0.3 is less than 0.3; 0.06"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write down: {s}",
+   "ask": "ask: can that be right? do not work it out at once: is it about the right size? | then: show me how you know | answer: {a}",
+   "watch": [
+    {
+     "see": "compares with one of the two numbers first",
+     "means": "may look at the size before the digits",
+     "next": "ask: is times 0.9 more or less than times 1?"
+    },
+    {
+     "see": "counts places",
+     "means": "right, unless a zero was dropped at the end",
+     "next": "try it on 0.5 × 8.6"
+    },
+    {
+     "see": "says yes because the digits are right",
+     "means": "the digits are only half",
+     "next": "ask: is it more or less than the first number?"
+    },
+    {
+     "see": "does not know how large it should be",
+     "means": "may work with digits only",
+     "next": "replace one factor by 1 and compare"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "times 10, 100, 1,000": "multiplying-dividing-by-powers-of-ten",
+  "fractions times fractions": "multiplying-fractions"
+ },
+ "sources": [
+  "https://eprints.whiterose.ac.uk/103138/1/Decimal_DOE_MS_with_tables_7_14_16.pdf"
+ ],
+ "lines": {
+  "size": "Do not work it out. About how large is it?",
+  "size.low": "round both to easy numbers; a part of a small number stays below 1",
+  "size.mid": "round both to easy numbers and multiply; it comes out between 1 and 10",
+  "size.high": "round both to easy numbers and multiply; it comes out above 10",
+  "digits.point": "The digits are worked out. What is the answer?",
+  "digits.point.why": "count the places after the point in both numbers together; the answer has that many | check with the size: a rough guess must fit | for example: 24 × 13 = 312; 2.4 × 1.3 has two places, so 3.12"
+ }
+}

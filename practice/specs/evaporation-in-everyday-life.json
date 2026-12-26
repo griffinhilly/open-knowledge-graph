@@ -1,0 +1,724 @@
+{
+ "topic": "evaporation-in-everyday-life",
+ "understand": {
+  "what": "at the top of a liquid, bits of it leave into the air as a gas nobody can see; this happens at any temperature, not only when it boils",
+  "where": "the water is in the air now; it was not destroyed, and the sun did not suck it up",
+  "speed": "faster: warmer, more wind, spread out wider, drier air; slower: cooler, still air, heaped up, damp air; a tight lid stops the loss",
+  "left": "only the water leaves; salt, sugar and dirt stay behind",
+  "cool": "drying takes warmth along: that is why wet skin feels cool"
+ },
+ "can": {
+  "speed": {
+   "claim": "transfer",
+   "does": "says what a change does to drying"
+  },
+  "where": {
+   "claim": "explain",
+   "does": "explains drying without boiling, vanishing or a thirsty sun"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "plans how to dry something fast and explains each step"
+  },
+  "cool": {
+   "claim": "explain",
+   "does": "feels that drying takes warmth away and uses it"
+  },
+  "left": {
+   "claim": "explain",
+   "does": "reads a slow change from marks and says what stays behind"
+  }
+ },
+ "errors": {
+  "water-is-gone": {
+   "looks": "thinks the water stopped existing",
+   "suggests": "what cannot be seen seems to be nowhere",
+   "next": "hold a cold cup in a warm room: where do the drops on the outside come from?"
+  },
+  "must-boil": {
+   "looks": "thinks water must be hot or boiling to become a gas",
+   "suggests": "steam over a pot is the best-known case",
+   "next": "ask: did the wet floor boil?"
+  },
+  "sun-does-it-all": {
+   "looks": "gives the sun as the only cause",
+   "suggests": "puddles do dry fastest in the sun",
+   "next": "ask: how does hair dry at night?"
+  },
+  "soaked-in-only": {
+   "looks": "says that it soaked in or ran away",
+   "suggests": "often a part of the truth, for soil or cloth",
+   "next": "ask: and from a plastic plate?"
+  },
+  "goes-by-amount": {
+   "looks": "looks only at how much water there is",
+   "suggests": "more water does take longer when all else is the same",
+   "next": "ask: how much of it touches the air?"
+  },
+  "wrong-way-round": {
+   "looks": "thinks a change works the other way",
+   "suggests": "may be a guess",
+   "next": "try it with two wet spots on a plate"
+  },
+  "everything-leaves": {
+   "looks": "thinks what was in the water leaves with it",
+   "suggests": "the whole drop seems to go",
+   "next": "let a drop of salty water dry and look closely"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be a guess, or the groups are new",
+   "next": "read the reason together, then ask for one more thing that belongs there"
+  }
+ },
+ "lines": {
+  "dry": "this is done to something wet | will it dry faster, slower or just the same?",
+  "dry.fast": "warmth, wind, dry air and more open surface all speed drying up",
+  "dry.slow": "cold, still or damp air and a small open surface slow drying down",
+  "dry.same": "this changes nothing that drying depends on",
+  "dry.r1": "more of the wet part touches the air",
+  "dry.r2": "moving air carries the damp air away and brings drier air",
+  "dry.r3": "warmer water lets go of more bits each minute",
+  "dry.r4": "dry air can take up a lot more water",
+  "dry.r5": "less of the wet part touches the air",
+  "dry.r6": "the damp air stays put over the wet place, so less can leave",
+  "dry.r7": "the air there already has much water in it",
+  "dry.r8": "in the cold fewer bits leave each minute",
+  "evap.night": "what does this show?",
+  "evap.night.why": "sunshine only speeds drying up; it goes on in the dark too",
+  "evap.plate": "where is the water?",
+  "evap.plate.why": "plastic soaks up nothing; the water is in the air, spread out so finely that nobody can see it",
+  "evap.juice": "why is it sticky?",
+  "evap.juice.why": "only the water becomes a gas; what was dissolved in it stays",
+  "evap.lid": "why does the lid matter?",
+  "evap.lid.why": "water still leaves the surface, but it stays under the lid and turns back into drops",
+  "evap.pool": "why?",
+  "evap.pool.why": "the water that leaves takes warmth along; sweat cools you in the same way",
+  "evap.same": "which one is empty first?",
+  "evap.same.why": "in the pan much more water touches the air",
+  "evap.winter": "can that be?",
+  "evap.winter.why": "some water leaves at any temperature; wind helps",
+  "evap.salt": "what is left in the bowl?",
+  "evap.salt.why": "the salt cannot leave as a gas in the shade or in the sun",
+  "evap.dryer": "what does the blowing do?",
+  "evap.dryer.why": "still air fills up with damp, and then drying slows down",
+  "evap.sweat": "on which day does sweat cool you better?",
+  "evap.sweat.why": "sweat cools only when it leaves the skin, and in dry air it leaves faster",
+  "evap.fair": "what is wrong with her test?",
+  "evap.fair.why": "two things changed at once: the place and the amount of water"
+ },
+ "tasks": [
+  {
+   "id": "faster-or-slower",
+   "can": "speed",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "dry",
+    "groups": {
+     "fast": "faster",
+     "slow": "slower",
+     "same": "just the same"
+    },
+    "items": [
+     {
+      "t": "A bunched-up towel is spread over two chairs.",
+      "g": "fast",
+      "e": {
+       "slow": "wrong-way-round",
+       "same": "wrong-way-round"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The breeze picks up around the laundry line.",
+      "g": "fast",
+      "e": {
+       "slow": "wrong-way-round",
+       "same": "wrong-way-round"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Wet mittens move from the cold hall to a warm room.",
+      "g": "fast",
+      "e": {
+       "slow": "wrong-way-round",
+       "same": "wrong-way-round"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A puddle is swept out into a thin film.",
+      "g": "fast",
+      "e": {
+       "slow": "wrong-way-round",
+       "same": "wrong-way-round"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "You wave cardboard over a wet painting.",
+      "g": "fast",
+      "e": {
+       "slow": "wrong-way-round",
+       "same": "wrong-way-round"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Clouds move away and sun falls on the wet deck.",
+      "g": "fast",
+      "e": {
+       "slow": "wrong-way-round",
+       "same": "wrong-way-round"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A wet tent is taken out of its bag and put up.",
+      "g": "fast",
+      "e": {
+       "slow": "wrong-way-round",
+       "same": "wrong-way-round"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The windows are opened on a dry day after mopping.",
+      "g": "fast",
+      "e": {
+       "slow": "wrong-way-round",
+       "same": "wrong-way-round"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "You comb wet hair apart instead of leaving it in a knot.",
+      "g": "fast",
+      "e": {
+       "slow": "wrong-way-round",
+       "same": "wrong-way-round"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Water goes from a narrow glass into a flat tray.",
+      "g": "fast",
+      "e": {
+       "slow": "wrong-way-round",
+       "same": "wrong-way-round"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A wet shoe has its tongue pulled open.",
+      "g": "fast",
+      "e": {
+       "slow": "wrong-way-round",
+       "same": "wrong-way-round"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A damp cloth is moved from a foggy porch to a dry room.",
+      "g": "fast",
+      "e": {
+       "slow": "wrong-way-round",
+       "same": "wrong-way-round"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Wet socks are rolled into a ball.",
+      "g": "slow",
+      "e": {
+       "fast": "wrong-way-round",
+       "same": "wrong-way-round"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The wind around the laundry line dies down.",
+      "g": "slow",
+      "e": {
+       "fast": "wrong-way-round",
+       "same": "wrong-way-round"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Fog rolls in over the wet laundry.",
+      "g": "slow",
+      "e": {
+       "fast": "wrong-way-round",
+       "same": "wrong-way-round"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The wet cloth is moved into the cool cellar.",
+      "g": "slow",
+      "e": {
+       "fast": "wrong-way-round",
+       "same": "wrong-way-round"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Four wet towels are hung on top of one another.",
+      "g": "slow",
+      "e": {
+       "fast": "wrong-way-round",
+       "same": "wrong-way-round"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Water goes from a flat tray into a narrow glass.",
+      "g": "slow",
+      "e": {
+       "fast": "wrong-way-round",
+       "same": "wrong-way-round"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A wet bathing suit stays inside a closed bag.",
+      "g": "slow",
+      "e": {
+       "fast": "wrong-way-round",
+       "same": "wrong-way-round"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Laundry hangs in a bathroom full of shower mist.",
+      "g": "slow",
+      "e": {
+       "fast": "wrong-way-round",
+       "same": "wrong-way-round"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The heating goes off while the paint is still wet.",
+      "g": "slow",
+      "e": {
+       "fast": "wrong-way-round",
+       "same": "wrong-way-round"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A plate is laid loosely on a bowl of water.",
+      "g": "slow",
+      "e": {
+       "fast": "wrong-way-round",
+       "same": "wrong-way-round"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Shade falls on the last puddle in the yard.",
+      "g": "slow",
+      "e": {
+       "fast": "wrong-way-round",
+       "same": "wrong-way-round"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The wet raincoat is stuffed under a pile of coats.",
+      "g": "slow",
+      "e": {
+       "fast": "wrong-way-round",
+       "same": "wrong-way-round"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "You count to a hundred beside the wet cloth.",
+      "g": "same",
+      "e": {
+       "fast": "wrong-way-round",
+       "slow": "wrong-way-round"
+      }
+     },
+     {
+      "t": "The towel hangs with its label on the left.",
+      "g": "same",
+      "e": {
+       "fast": "wrong-way-round",
+       "slow": "wrong-way-round"
+      }
+     },
+     {
+      "t": "Someone takes a photo of the puddle.",
+      "g": "same",
+      "e": {
+       "fast": "wrong-way-round",
+       "slow": "wrong-way-round"
+      }
+     },
+     {
+      "t": "A name is written beside the wet spot.",
+      "g": "same",
+      "e": {
+       "fast": "wrong-way-round",
+       "slow": "wrong-way-round"
+      }
+     },
+     {
+      "t": "The plate of water is turned halfway round.",
+      "g": "same",
+      "e": {
+       "fast": "wrong-way-round",
+       "slow": "wrong-way-round"
+      }
+     },
+     {
+      "t": "The puddle gets a funny name.",
+      "g": "same",
+      "e": {
+       "fast": "wrong-way-round",
+       "slow": "wrong-way-round"
+      }
+     },
+     {
+      "t": "A friend tells the wet mittens a story.",
+      "g": "same",
+      "e": {
+       "fast": "wrong-way-round",
+       "slow": "wrong-way-round"
+      }
+     },
+     {
+      "t": "A red clothespin takes the place of a blue one.",
+      "g": "same",
+      "e": {
+       "fast": "wrong-way-round",
+       "slow": "wrong-way-round"
+      }
+     },
+     {
+      "t": "You draw the wet towel in your notebook.",
+      "g": "same",
+      "e": {
+       "fast": "wrong-way-round",
+       "slow": "wrong-way-round"
+      }
+     },
+     {
+      "t": "The wet tray is moved from the desk to the shelf beside it.",
+      "g": "same",
+      "e": {
+       "fast": "wrong-way-round",
+       "slow": "wrong-way-round"
+      }
+     },
+     {
+      "t": "You look at the wet floor every five minutes.",
+      "g": "same",
+      "e": {
+       "fast": "wrong-way-round",
+       "slow": "wrong-way-round"
+      }
+     },
+     {
+      "t": "The wet painting gets a title.",
+      "g": "same",
+      "e": {
+       "fast": "wrong-way-round",
+       "slow": "wrong-way-round"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "where-is-the-water",
+   "can": "where",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "evap",
+    "items": [
+     {
+      "id": "night",
+      "show": "You wash a T-shirt in the evening and hang it in a dark room. In the morning it is dry.",
+      "a": "Water can leave without sunshine",
+      "no": {
+       "Somebody must have ironed it in the night": "sun-does-it-all",
+       "The water boiled away while it was dark": "must-boil"
+      }
+     },
+     {
+      "id": "plate",
+      "show": "A spoonful of water is spread on a plastic plate. The next day the plate is dry.",
+      "a": "Mixed into the air as a gas",
+      "no": {
+       "Soaked into the plastic": "soaked-in-only",
+       "Nowhere, it stopped existing": "water-is-gone"
+      }
+     },
+     {
+      "id": "juice",
+      "show": "Some juice is spilled on a counter and left there. Later the spot is dry and sticky.",
+      "a": "The water left and the sugar stayed",
+      "no": {
+       "The air put sugar on the counter": "everything-leaves",
+       "Dry water is always sticky": "everything-leaves"
+      }
+     },
+     {
+      "id": "lid",
+      "show": "Two cups have the same water. One has a tight lid. After a week the open one is lower. The one with the lid is as before.",
+      "a": "The damp air cannot get away",
+      "no": {
+       "The lid keeps the water from boiling": "must-boil",
+       "The lid makes the water heavier": "goes-by-amount"
+      }
+     },
+     {
+      "id": "pool",
+      "show": "You step out of a pool on a warm, windy day and feel cold, though the air is warm.",
+      "a": "Drying takes warmth from your skin",
+      "no": {
+       "Wind is always colder than water": "wrong-way-round",
+       "The water on you starts to freeze": "wrong-way-round"
+      }
+     },
+     {
+      "id": "same",
+      "show": "One cup of water is poured into a pan. One cup stays in a tall jar. Both stand side by side.",
+      "a": "The pan",
+      "no": {
+       "The jar, because it is taller": "goes-by-amount",
+       "Both at once, it is one cup each": "goes-by-amount"
+      }
+     },
+     {
+      "id": "winter",
+      "show": "It is 40 degrees Fahrenheit outside. That is cold but above freezing. A dry wind blows, and the wet street dries.",
+      "a": "Yes, only more slowly than in summer",
+      "no": {
+       "No, cold water stays where it is": "must-boil",
+       "No, only the sun can dry a street": "sun-does-it-all"
+      }
+     },
+     {
+      "id": "salt",
+      "show": "A bowl of sea water dries up in the shade.",
+      "a": "A crust of salt",
+      "no": {
+       "Nothing at all": "everything-leaves",
+       "A little sea water that never dries": "water-is-gone"
+      }
+     },
+     {
+      "id": "dryer",
+      "show": "A clothes dryer turns the clothes and blows warm air through them. Its warm air alone would not be enough if it stood still.",
+      "a": "It takes the damp air away",
+      "no": {
+       "It sucks the drops into the wall": "soaked-in-only",
+       "It makes the clothes boil": "must-boil"
+      }
+     },
+     {
+      "id": "sweat",
+      "show": "Two days are equally hot. One is damp, one is dry. You sweat the same on both.",
+      "a": "On the dry day",
+      "no": {
+       "On the damp day": "wrong-way-round",
+       "It makes no difference": "wrong-way-round"
+      }
+     },
+     {
+      "id": "fair",
+      "show": "Lea dries one cloth in the sun and one in the shade. The sunny one was wrung out harder.",
+      "a": "The cloths were not equally wet",
+      "no": {
+       "Cloths cannot be used for a test": "goes-by-amount",
+       "Shade does not dry anything": "sun-does-it-all"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-fastest-way-to-dry-it",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "two washcloths of the same kind",
+      "rule": "no sunshine allowed",
+      "idea": "spread wide, waving cardboard, a room with dry air"
+     },
+     {
+      "thing": "two paper towels from the same roll",
+      "rule": "nobody may touch or fan them once the clock runs",
+      "idea": "hung up flat in a warm, airy place, with both sides free"
+     },
+     {
+      "thing": "two old cotton socks from one pair",
+      "rule": "they must stay in the same room",
+      "idea": "pulled open with a cardboard tube inside, so that air reaches the inside too"
+     }
+    ]
+   },
+   "materials": "{thing} | a bowl of cool water | a clock | a piece of cardboard | paper and pencil",
+   "setup": "both are dipped in the same water and wrung the same way | one is only laid down in a heap: that is the one to beat | the rule of the game: {rule}",
+   "ask": "your child plans first and writes what will be done and why it should help | start the clock | feel both every fifteen minutes | ask: which of your steps helped most? how could we find out? | some good ideas: {idea} | to find out, change only one step the next time | ask: where is the water now?",
+   "watch": [
+    {
+     "see": "wants to heat it with a hair dryer or on a heater",
+     "means": "knows that warmth helps",
+     "next": "say: those are off limits: cloth on a heater can catch fire, and cords and wet hands do not go together. what else helps?"
+    },
+    {
+     "see": "changes one thing at a time",
+     "means": "thinks like a scientist",
+     "next": "ask: what would you test next?"
+    },
+    {
+     "see": "says the water is gone",
+     "means": "may mean that it cannot be seen",
+     "next": "ask: if it is in the air, how could we get some back? a very cold cup shows it"
+    }
+   ],
+   "safety": "nothing on heaters, stoves or lamps | no hair dryer, no electric fan: wet hands and cords do not go together | hang things on a chair or rack, no loose cord | plastic, not glass | wipe up spills at once: wet floors are slippery | empty every cup and bowl after; never leave water standing where a small child can reach it: a small child can drown even in a little water"
+  },
+  {
+   "id": "cool-spot",
+   "can": "cool",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "do": "wet one fingertip and keep the other dry, then wave both hands",
+      "r": "the wet finger feels cooler",
+      "use": "why does a dog hang its tongue out?",
+      "a": "water dries from the tongue and takes warmth along"
+     },
+     {
+      "do": "paint a wet spot on the back of one hand with a wet finger, then fan both hands with cardboard",
+      "r": "the wet spot feels cooler, and more so in the wind",
+      "use": "why does a coat help even when a wet person is out of the rain?",
+      "a": "it keeps the wind off, so that less water dries and less warmth is lost"
+     },
+     {
+      "do": "lay one damp and one dry paper towel over your two forearms and wait two minutes",
+      "r": "the damp side feels cooler all the time, while a dry one feels the same as before",
+      "use": "why do people in hot, dry places hang wet cloths in a window?",
+      "a": "the air that blows through is cooled as the cloth dries"
+     }
+    ]
+   },
+   "materials": "water that has stood in the room for an hour, so that it is no colder than the room | a paper towel | a piece of cardboard",
+   "setup": "first both of you check that the water is not cold: dip a finger | then {do}",
+   "ask": "ask before: will you feel a difference? | usual result: {r} | ask: the water was as warm as the room, so who took the warmth? | answer: the water that left as a gas took it along | ask: {use} | answer: {a}",
+   "watch": [
+    {
+     "see": "says the water was cold",
+     "means": "the first thing most people think",
+     "next": "let the water stand longer and feel it again; then try the wet spot without wind and with wind"
+    },
+    {
+     "see": "links it to sweat",
+     "means": "uses the idea on the body",
+     "next": "ask: why does sweat cool less on a damp day?"
+    },
+    {
+     "see": "feels no difference",
+     "means": "the air may be damp or still",
+     "next": "fan harder, or try in another room"
+    }
+   ],
+   "safety": "stop when your child feels cold | wipe up drips: slippery"
+  },
+  {
+   "id": "two-cups-for-a-week",
+   "can": "left",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "an open cup",
+      "b": "the same cup with plastic wrap held tight by tape",
+      "r": "the open one sinks day by day; the covered one hardly changes, and drops hang under its lid",
+      "q": "why does the water in the covered cup not run out?"
+     },
+     {
+      "a": "a narrow open cup",
+      "b": "a wide open bowl with just as much water",
+      "r": "the bowl is empty long before the cup",
+      "q": "both lost water only from the top. what is different about their tops?"
+     },
+     {
+      "a": "an open cup of plain water",
+      "b": "an open cup with a level teaspoon of salt stirred in",
+      "r": "both sink; when they are dry, only the salty one has a white crust",
+      "q": "which part of the salt water went into the air?"
+     }
+    ]
+   },
+   "materials": "{a} | {b} | half a cup of water for each | tape and a pencil, or a marker for the outside | a calendar",
+   "setup": "fill both to the same height or with the same half cup | mark the water line on the outside with tape | stand them side by side, high up where nobody bumps into them",
+   "ask": "ask before: where will the lines be in a week? | each day at the same time your child marks the line and writes the date | usual result: {r} | ask: {q} | ask: on which days did it sink most? what was the weather like?",
+   "watch": [
+    {
+     "see": "marks the guess before looking",
+     "means": "learns to bet first and look after",
+     "next": "ask: how sure are you, from one to five?"
+    },
+    {
+     "see": "says somebody drank it",
+     "means": "a sensible guess until it is ruled out",
+     "next": "ask: how could we make sure that nobody did?"
+    },
+    {
+     "see": "hardly any change",
+     "means": "the room is cool or damp",
+     "next": "move both cups to a warmer, airy spot and go on"
+    }
+   ],
+   "safety": "the plastic wrap: you put it on and throw it away after; never over a face | nobody drinks from the cups; keep them from small children and pets | plastic, not glass | wipe up spills at once: wet floors are slippery | empty every cup and bowl after; never leave water standing where a small child can reach it: a small child can drown even in a little water"
+  }
+ ],
+ "left_out": {
+  "thin water on a plate against an egg cup; two cloths": "covered by water-as-solid-liquid-gas",
+  "cotton sock against polyester sock": "covered by natural-and-synthetic-materials",
+  "wet thermometer": "covered by humidity-and-precipitation",
+  "electric fan or heater": "a cord and wet hands do not belong together; a piece of cardboard makes wind"
+ },
+ "sources": [
+  "https://arbs.nzcer.org.nz/resources/where-did-water-go-ii",
+  "https://www.usgs.gov/special-topics/water-science-school/science/water-cycle"
+ ]
+}

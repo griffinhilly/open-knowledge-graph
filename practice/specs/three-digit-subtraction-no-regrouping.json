@@ -1,0 +1,625 @@
+{
+ "topic": "three-digit-subtraction-no-regrouping",
+ "understand": {
+  "each": "look at every column: is there enough on top? a large number in front does not help the ones",
+  "same": "the same digit twice leaves 0",
+  "zero": "a 0 inside or at the end of the answer holds a place; a 0 at the front holds nothing"
+ },
+ "can": {
+  "take": {
+   "claim": "produce",
+   "does": "takes away place by place"
+  },
+  "look": {
+   "claim": "recognize",
+   "does": "sees which column has too few"
+  },
+  "zero": {
+   "claim": "explain",
+   "does": "tells which zeros to write"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "plans in a take-away game"
+  }
+ },
+ "errors": {
+  "smaller-from-larger": {
+   "looks": "takes the smaller digit from the larger in every column",
+   "suggests": "may turn a column round when the top digit is too small",
+   "next": "ask: which number do you take away from? check with plus: answer and what was taken away"
+  },
+  "forgets-the-broken-ten": {
+   "looks": "the answer is exactly ten too large",
+   "suggests": "may have opened a ten and still counted it; or a slip of one in the tens column",
+   "next": "cross out the ten when you open it; check with plus"
+  },
+  "other-sum": {
+   "looks": "adds instead of taking away",
+   "suggests": "may have read past the sign",
+   "next": "ask: can the answer be larger than the number you started with?"
+  },
+  "opens-for-nothing": {
+   "looks": "sees too few where there is enough",
+   "suggests": "may think that the top digit must be larger; the same is enough",
+   "next": "ask: may you take 5 away from 5? what is left?"
+  },
+  "looks-at-the-front-only": {
+   "looks": "says that all is fine",
+   "suggests": "may look at the hundreds only",
+   "next": "go through all three columns with a finger"
+  },
+  "names-the-wrong-column": {
+   "looks": "sees that something is missing, but in the wrong column",
+   "suggests": "may mix up tens and ones",
+   "next": "cover the other columns and look at one after the other"
+  }
+ },
+ "lines": {
+  "col": "look at each column as it stands; where is the top digit too small?",
+  "col.none": "in each column the top digit is as large as the one that is taken away, or larger",
+  "col.ones": "hundreds and tens are fine, but there are too few ones",
+  "col.tens": "hundreds and ones are fine, but there are too few tens"
+ },
+ "tasks": [
+  {
+   "id": "place-by-place",
+   "can": "take",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "params": {
+    "op": "-",
+    "a": [
+     230,
+     989
+    ],
+    "b": [
+     11,
+     870
+    ],
+    "trades": [
+     0,
+     0
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-column-has-too-few",
+   "can": "look",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "col",
+    "groups": {
+     "none": "nowhere, all is fine",
+     "ones": "in the ones",
+     "tens": "in the tens"
+    },
+    "items": [
+     {
+      "t": "746 − 241",
+      "g": "none",
+      "e": {
+       "ones": "opens-for-nothing",
+       "tens": "opens-for-nothing"
+      }
+     },
+     {
+      "t": "972 − 739",
+      "g": "ones",
+      "e": {
+       "none": "looks-at-the-front-only",
+       "tens": "names-the-wrong-column"
+      }
+     },
+     {
+      "t": "535 − 280",
+      "g": "tens",
+      "e": {
+       "none": "looks-at-the-front-only",
+       "ones": "names-the-wrong-column"
+      }
+     },
+     {
+      "t": "685 − 153",
+      "g": "none",
+      "e": {
+       "ones": "opens-for-nothing",
+       "tens": "opens-for-nothing"
+      }
+     },
+     {
+      "t": "683 − 375",
+      "g": "ones",
+      "e": {
+       "none": "looks-at-the-front-only",
+       "tens": "names-the-wrong-column"
+      }
+     },
+     {
+      "t": "967 − 471",
+      "g": "tens",
+      "e": {
+       "none": "looks-at-the-front-only",
+       "ones": "names-the-wrong-column"
+      }
+     },
+     {
+      "t": "759 − 357",
+      "g": "none",
+      "e": {
+       "ones": "opens-for-nothing",
+       "tens": "opens-for-nothing"
+      }
+     },
+     {
+      "t": "794 − 139",
+      "g": "ones",
+      "e": {
+       "none": "looks-at-the-front-only",
+       "tens": "names-the-wrong-column"
+      }
+     },
+     {
+      "t": "879 − 396",
+      "g": "tens",
+      "e": {
+       "none": "looks-at-the-front-only",
+       "ones": "names-the-wrong-column"
+      }
+     },
+     {
+      "t": "838 − 218",
+      "g": "none",
+      "e": {
+       "ones": "opens-for-nothing",
+       "tens": "opens-for-nothing"
+      }
+     },
+     {
+      "t": "575 − 126",
+      "g": "ones",
+      "e": {
+       "none": "looks-at-the-front-only",
+       "tens": "names-the-wrong-column"
+      }
+     },
+     {
+      "t": "808 − 230",
+      "g": "tens",
+      "e": {
+       "none": "looks-at-the-front-only",
+       "ones": "names-the-wrong-column"
+      }
+     },
+     {
+      "t": "417 − 212",
+      "g": "none",
+      "e": {
+       "ones": "opens-for-nothing",
+       "tens": "opens-for-nothing"
+      }
+     },
+     {
+      "t": "870 − 656",
+      "g": "ones",
+      "e": {
+       "none": "looks-at-the-front-only",
+       "tens": "names-the-wrong-column"
+      }
+     },
+     {
+      "t": "851 − 660",
+      "g": "tens",
+      "e": {
+       "none": "looks-at-the-front-only",
+       "ones": "names-the-wrong-column"
+      }
+     },
+     {
+      "t": "676 − 441",
+      "g": "none",
+      "e": {
+       "ones": "opens-for-nothing",
+       "tens": "opens-for-nothing"
+      }
+     },
+     {
+      "t": "475 − 309",
+      "g": "ones",
+      "e": {
+       "none": "looks-at-the-front-only",
+       "tens": "names-the-wrong-column"
+      }
+     },
+     {
+      "t": "746 − 651",
+      "g": "tens",
+      "e": {
+       "none": "looks-at-the-front-only",
+       "ones": "names-the-wrong-column"
+      }
+     },
+     {
+      "t": "778 − 673",
+      "g": "none",
+      "e": {
+       "ones": "opens-for-nothing",
+       "tens": "opens-for-nothing"
+      }
+     },
+     {
+      "t": "860 − 325",
+      "g": "ones",
+      "e": {
+       "none": "looks-at-the-front-only",
+       "tens": "names-the-wrong-column"
+      }
+     },
+     {
+      "t": "658 − 284",
+      "g": "tens",
+      "e": {
+       "none": "looks-at-the-front-only",
+       "ones": "names-the-wrong-column"
+      }
+     },
+     {
+      "t": "881 − 261",
+      "g": "none",
+      "e": {
+       "ones": "opens-for-nothing",
+       "tens": "opens-for-nothing"
+      }
+     },
+     {
+      "t": "383 − 169",
+      "g": "ones",
+      "e": {
+       "none": "looks-at-the-front-only",
+       "tens": "names-the-wrong-column"
+      }
+     },
+     {
+      "t": "645 − 175",
+      "g": "tens",
+      "e": {
+       "none": "looks-at-the-front-only",
+       "ones": "names-the-wrong-column"
+      }
+     },
+     {
+      "t": "816 − 306",
+      "g": "none",
+      "e": {
+       "ones": "opens-for-nothing",
+       "tens": "opens-for-nothing"
+      }
+     },
+     {
+      "t": "985 − 676",
+      "g": "ones",
+      "e": {
+       "none": "looks-at-the-front-only",
+       "tens": "names-the-wrong-column"
+      }
+     },
+     {
+      "t": "979 − 399",
+      "g": "tens",
+      "e": {
+       "none": "looks-at-the-front-only",
+       "ones": "names-the-wrong-column"
+      }
+     },
+     {
+      "t": "789 − 220",
+      "g": "none",
+      "e": {
+       "ones": "opens-for-nothing",
+       "tens": "opens-for-nothing"
+      }
+     },
+     {
+      "t": "671 − 416",
+      "g": "ones",
+      "e": {
+       "none": "looks-at-the-front-only",
+       "tens": "names-the-wrong-column"
+      }
+     },
+     {
+      "t": "600 − 510",
+      "g": "tens",
+      "e": {
+       "none": "looks-at-the-front-only",
+       "ones": "names-the-wrong-column"
+      }
+     },
+     {
+      "t": "365 − 164",
+      "g": "none",
+      "e": {
+       "ones": "opens-for-nothing",
+       "tens": "opens-for-nothing"
+      }
+     },
+     {
+      "t": "593 − 156",
+      "g": "ones",
+      "e": {
+       "none": "looks-at-the-front-only",
+       "tens": "names-the-wrong-column"
+      }
+     },
+     {
+      "t": "321 − 270",
+      "g": "tens",
+      "e": {
+       "none": "looks-at-the-front-only",
+       "ones": "names-the-wrong-column"
+      }
+     },
+     {
+      "t": "625 − 205",
+      "g": "none",
+      "e": {
+       "ones": "opens-for-nothing",
+       "tens": "opens-for-nothing"
+      }
+     },
+     {
+      "t": "450 − 307",
+      "g": "ones",
+      "e": {
+       "none": "looks-at-the-front-only",
+       "tens": "names-the-wrong-column"
+      }
+     },
+     {
+      "t": "609 − 453",
+      "g": "tens",
+      "e": {
+       "none": "looks-at-the-front-only",
+       "ones": "names-the-wrong-column"
+      }
+     },
+     {
+      "t": "417 − 207",
+      "g": "none",
+      "e": {
+       "ones": "opens-for-nothing",
+       "tens": "opens-for-nothing"
+      }
+     },
+     {
+      "t": "923 − 704",
+      "g": "ones",
+      "e": {
+       "none": "looks-at-the-front-only",
+       "tens": "names-the-wrong-column"
+      }
+     },
+     {
+      "t": "635 − 190",
+      "g": "tens",
+      "e": {
+       "none": "looks-at-the-front-only",
+       "ones": "names-the-wrong-column"
+      }
+     },
+     {
+      "t": "429 − 311",
+      "g": "none",
+      "e": {
+       "ones": "opens-for-nothing",
+       "tens": "opens-for-nothing"
+      }
+     },
+     {
+      "t": "560 − 248",
+      "g": "ones",
+      "e": {
+       "none": "looks-at-the-front-only",
+       "tens": "names-the-wrong-column"
+      }
+     },
+     {
+      "t": "869 − 186",
+      "g": "tens",
+      "e": {
+       "none": "looks-at-the-front-only",
+       "ones": "names-the-wrong-column"
+      }
+     },
+     {
+      "t": "756 − 251",
+      "g": "none",
+      "e": {
+       "ones": "opens-for-nothing",
+       "tens": "opens-for-nothing"
+      }
+     },
+     {
+      "t": "851 − 423",
+      "g": "ones",
+      "e": {
+       "none": "looks-at-the-front-only",
+       "tens": "names-the-wrong-column"
+      }
+     },
+     {
+      "t": "805 − 455",
+      "g": "tens",
+      "e": {
+       "none": "looks-at-the-front-only",
+       "ones": "names-the-wrong-column"
+      }
+     },
+     {
+      "t": "988 − 417",
+      "g": "none",
+      "e": {
+       "ones": "opens-for-nothing",
+       "tens": "opens-for-nothing"
+      }
+     },
+     {
+      "t": "970 − 402",
+      "g": "ones",
+      "e": {
+       "none": "looks-at-the-front-only",
+       "tens": "names-the-wrong-column"
+      }
+     },
+     {
+      "t": "736 − 476",
+      "g": "tens",
+      "e": {
+       "none": "looks-at-the-front-only",
+       "ones": "names-the-wrong-column"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-zeros-do-you-write",
+   "can": "zero",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 456,
+      "b": 416,
+      "w": "4",
+      "r": 40,
+      "y": "40: 4 tens are left, and no ones: the 0 holds the place of the ones"
+     },
+     {
+      "a": 629,
+      "b": 229,
+      "w": "4",
+      "r": 400,
+      "y": "400: 4 hundreds are left, no tens and no ones: two zeros hold their places"
+     },
+     {
+      "a": 587,
+      "b": 537,
+      "w": "5",
+      "r": 50,
+      "y": "50: 5 tens are left, and no ones: the 0 holds the place of the ones"
+     },
+     {
+      "a": 734,
+      "b": 730,
+      "w": "004",
+      "r": 4,
+      "y": "4: 4 ones are left and nothing else; zeros at the front change nothing, so nobody writes them"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {a} − {b} | somebody says: that is {w}",
+   "ask": "ask: can you say it better? how many hundreds, tens and ones are left? | then: which zeros do you have to write, and which not? | your child makes up another one where the answer needs a zero | answer: {r} | {y}",
+   "watch": [
+    {
+     "see": "leaves out a zero at the end",
+     "means": "may think that zero is nothing",
+     "next": "ask: is it tens that are left, or ones?"
+    },
+    {
+     "see": "writes zeros at the front too",
+     "means": "the amount is right, only nobody writes it so",
+     "next": "ask: does this zero change the number? and the one at the end?"
+    },
+    {
+     "see": "says that 0 cannot be an answer",
+     "means": "may not have met 6 − 6 in a column",
+     "next": "take six fingers away from six"
+    },
+    {
+     "see": "makes up a good one of their own",
+     "means": "knows how a zero comes about",
+     "next": "ask: can you make one with two zeros?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "nobody-may-open",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 987,
+      "g": "whoever makes the last possible move wins",
+      "q": "which place is a good one to use up?"
+     },
+     {
+      "n": 899,
+      "g": "whoever cannot move loses the round",
+      "q": "which place is a good one to use up?"
+     },
+     {
+      "n": 976,
+      "g": "you play together: get as near to 0 as you can before you are stuck",
+      "q": "what do large digits do well at first?"
+     }
+    ]
+   },
+   "materials": "nine paper slips with the digits 1 to 9, a line under 6 and 9 | paper and pencil",
+   "setup": "write {n} | slips face down, mixed again after each turn | the rule: {g}",
+   "ask": "in turn: turn over a slip, choose a place, and take that many hundreds, tens or ones away; but only if there are enough in that place, for nobody may open anything | write each new number | who cannot use the slip in any place is stuck, and the round is over | ask in between: {q}",
+   "watch": [
+    {
+     "see": "always uses the hundreds",
+     "means": "may not plan yet",
+     "next": "ask: what will you do when a 9 comes?"
+    },
+    {
+     "see": "takes 5 ones although there are only 3",
+     "means": "may not check the column",
+     "next": "point to it: are there enough?"
+    },
+    {
+     "see": "keeps one place full on purpose",
+     "means": "plans ahead",
+     "next": "ask: which slip are you waiting for?"
+    },
+    {
+     "see": "writes the new number with another place changed too",
+     "means": "may lose track",
+     "next": "say it: only the tens change now"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "checking with plus": "three-digit-subtraction",
+  "opening": "three-digit-subtraction-with-regrouping"
+ },
+ "sources": [
+  "https://files.eric.ed.gov/fulltext/ED578875.pdf"
+ ]
+}

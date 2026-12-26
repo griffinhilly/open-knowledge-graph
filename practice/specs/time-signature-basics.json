@@ -1,0 +1,790 @@
+{
+ "topic": "time-signature-basics",
+ "understand": {
+  "job": "the time signature tells how the beats are grouped",
+  "top": "in 2/4, 3/4 and 4/4 the top number tells how many beats a measure has",
+  "bottom": "the bottom number names a kind of note: 4 is a quarter note",
+  "one": "beat one of each measure is usually the strongest: ONE two three, ONE two three",
+  "not": "it does not tell speed, loudness or mood; it is not a fraction",
+  "full": "notes and rests together fill the measure; there may be more notes than beats or fewer",
+  "more": "there are others, such as 6/8, counted as two big beats of three; a tune may also begin with a shorter measure",
+  "way": "clapping, tapping a foot, nodding, a light switched on and off or a hand on the table that shakes all show a beat; nobody has to hear it"
+ },
+ "can": {
+  "fill": {
+   "claim": "recognize",
+   "does": "finds the time signature that a full measure fits"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "knows what each number tells and what neither tells"
+  },
+  "feel": {
+   "claim": "produce",
+   "does": "shows the strong beat of a tune with sound or movement"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "fills measures of a given length"
+  },
+  "change": {
+   "claim": "transfer",
+   "does": "makes a pattern of four into a pattern of three"
+  }
+ },
+ "errors": {
+  "counts-the-signs": {
+   "looks": "counts the notes and rests, not the beats",
+   "suggests": "a half note is one sign and two beats",
+   "next": "write the beats under each sign and add"
+  },
+  "wrong-group": {
+   "looks": "picks a measure that is too long or too short",
+   "suggests": "may have lost count",
+   "next": "add again: half 2, quarter 1, two eighths 1, quarter rest 1"
+  },
+  "swaps-the-numbers": {
+   "looks": "mixes up the top and the bottom number",
+   "suggests": "both are just numbers at first",
+   "next": "top: how many; bottom: of which kind"
+  },
+  "asks-too-much-of-it": {
+   "looks": "thinks that the time signature tells it",
+   "suggests": "other signs and words on the page tell that",
+   "next": "ask: does it say how many beats, or which note?"
+  },
+  "overlooks-what-it-tells": {
+   "looks": "thinks that it does not tell it",
+   "suggests": "may not know the word measure",
+   "next": "a measure is what stands between two bar lines"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-one-does-it-fill",
+   "can": "fill",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "fill",
+    "groups": {
+     "t2": "2/4",
+     "t3": "3/4",
+     "t4": "4/4"
+    },
+    "items": [
+     {
+      "t": "eighth, eighth, quarter rest",
+      "g": "t2",
+      "e": {
+       "t3": "counts-the-signs",
+       "t4": "wrong-group"
+      }
+     },
+     {
+      "t": "eighth, eighth, quarter rest, quarter",
+      "g": "t3",
+      "e": {
+       "t2": "wrong-group",
+       "t4": "counts-the-signs"
+      }
+     },
+     {
+      "t": "half, quarter rest, quarter",
+      "g": "t4",
+      "e": {
+       "t2": "wrong-group",
+       "t3": "counts-the-signs"
+      }
+     },
+     {
+      "t": "eighth, eighth, quarter",
+      "g": "t2",
+      "e": {
+       "t3": "counts-the-signs",
+       "t4": "wrong-group"
+      }
+     },
+     {
+      "t": "quarter rest, quarter, eighth, eighth",
+      "g": "t3",
+      "e": {
+       "t2": "wrong-group",
+       "t4": "counts-the-signs"
+      }
+     },
+     {
+      "t": "quarter rest, half, quarter",
+      "g": "t4",
+      "e": {
+       "t2": "wrong-group",
+       "t3": "counts-the-signs"
+      }
+     },
+     {
+      "t": "eighth, eighth, eighth, eighth",
+      "g": "t2",
+      "e": {
+       "t3": "wrong-group",
+       "t4": "counts-the-signs"
+      }
+     },
+     {
+      "t": "half, quarter rest",
+      "g": "t3",
+      "e": {
+       "t2": "counts-the-signs",
+       "t4": "wrong-group"
+      }
+     },
+     {
+      "t": "quarter rest, quarter, half",
+      "g": "t4",
+      "e": {
+       "t2": "wrong-group",
+       "t3": "counts-the-signs"
+      }
+     },
+     {
+      "t": "quarter rest, eighth, eighth",
+      "g": "t2",
+      "e": {
+       "t3": "counts-the-signs",
+       "t4": "wrong-group"
+      }
+     },
+     {
+      "t": "eighth, eighth, quarter, quarter rest",
+      "g": "t3",
+      "e": {
+       "t2": "wrong-group",
+       "t4": "counts-the-signs"
+      }
+     },
+     {
+      "t": "quarter, quarter rest, half",
+      "g": "t4",
+      "e": {
+       "t2": "wrong-group",
+       "t3": "counts-the-signs"
+      }
+     },
+     {
+      "t": "quarter, eighth, eighth",
+      "g": "t2",
+      "e": {
+       "t3": "counts-the-signs",
+       "t4": "wrong-group"
+      }
+     },
+     {
+      "t": "eighth, eighth, quarter, quarter",
+      "g": "t3",
+      "e": {
+       "t2": "wrong-group",
+       "t4": "counts-the-signs"
+      }
+     },
+     {
+      "t": "quarter, half, quarter",
+      "g": "t4",
+      "e": {
+       "t2": "wrong-group",
+       "t3": "counts-the-signs"
+      }
+     },
+     {
+      "t": "quarter rest, quarter",
+      "g": "t2",
+      "e": {
+       "t3": "wrong-group",
+       "t4": "wrong-group"
+      }
+     },
+     {
+      "t": "half, quarter",
+      "g": "t3",
+      "e": {
+       "t2": "counts-the-signs",
+       "t4": "wrong-group"
+      }
+     },
+     {
+      "t": "half, quarter, quarter rest",
+      "g": "t4",
+      "e": {
+       "t2": "wrong-group",
+       "t3": "counts-the-signs"
+      }
+     },
+     {
+      "t": "half",
+      "g": "t2",
+      "e": {
+       "t3": "wrong-group",
+       "t4": "wrong-group"
+      }
+     },
+     {
+      "t": "quarter, eighth, eighth, quarter rest",
+      "g": "t3",
+      "e": {
+       "t2": "wrong-group",
+       "t4": "counts-the-signs"
+      }
+     },
+     {
+      "t": "quarter, quarter, half",
+      "g": "t4",
+      "e": {
+       "t2": "wrong-group",
+       "t3": "counts-the-signs"
+      }
+     },
+     {
+      "t": "quarter, quarter rest",
+      "g": "t2",
+      "e": {
+       "t3": "wrong-group",
+       "t4": "wrong-group"
+      }
+     },
+     {
+      "t": "quarter, quarter rest, eighth, eighth",
+      "g": "t3",
+      "e": {
+       "t2": "wrong-group",
+       "t4": "counts-the-signs"
+      }
+     },
+     {
+      "t": "half, half",
+      "g": "t4",
+      "e": {
+       "t2": "counts-the-signs",
+       "t3": "wrong-group"
+      }
+     },
+     {
+      "t": "quarter, quarter",
+      "g": "t2",
+      "e": {
+       "t3": "wrong-group",
+       "t4": "wrong-group"
+      }
+     },
+     {
+      "t": "eighth, eighth, half",
+      "g": "t3",
+      "e": {
+       "t2": "wrong-group",
+       "t4": "wrong-group"
+      }
+     },
+     {
+      "t": "quarter, quarter, quarter rest, quarter",
+      "g": "t4",
+      "e": {
+       "t2": "wrong-group",
+       "t3": "wrong-group"
+      }
+     },
+     {
+      "t": "eighth, eighth, eighth, eighth, quarter rest",
+      "g": "t3",
+      "e": {
+       "t2": "wrong-group",
+       "t4": "wrong-group"
+      }
+     },
+     {
+      "t": "half, quarter, eighth, eighth",
+      "g": "t4",
+      "e": {
+       "t2": "wrong-group",
+       "t3": "wrong-group"
+      }
+     },
+     {
+      "t": "quarter, eighth, eighth, eighth, eighth",
+      "g": "t3",
+      "e": {
+       "t2": "wrong-group",
+       "t4": "wrong-group"
+      }
+     },
+     {
+      "t": "quarter, quarter, eighth, eighth, quarter",
+      "g": "t4",
+      "e": {
+       "t2": "wrong-group",
+       "t3": "wrong-group"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-tells-you-that",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "tell",
+    "groups": {
+     "top": "the top number",
+     "bot": "the bottom number",
+     "no": "neither of them"
+    },
+    "items": [
+     {
+      "t": "how many beats a measure has",
+      "g": "top",
+      "e": {
+       "bot": "swaps-the-numbers",
+       "no": "overlooks-what-it-tells"
+      }
+     },
+     {
+      "t": "which kind of note gets one beat",
+      "g": "bot",
+      "e": {
+       "top": "swaps-the-numbers",
+       "no": "overlooks-what-it-tells"
+      }
+     },
+     {
+      "t": "how fast the music goes",
+      "g": "no",
+      "e": {
+       "top": "asks-too-much-of-it",
+       "bot": "asks-too-much-of-it"
+      }
+     },
+     {
+      "t": "how far you count before you start again at one",
+      "g": "top",
+      "e": {
+       "bot": "swaps-the-numbers",
+       "no": "overlooks-what-it-tells"
+      }
+     },
+     {
+      "t": "that a quarter note is counted as one",
+      "g": "bot",
+      "e": {
+       "top": "swaps-the-numbers",
+       "no": "overlooks-what-it-tells"
+      }
+     },
+     {
+      "t": "how loud you should play",
+      "g": "no",
+      "e": {
+       "top": "asks-too-much-of-it",
+       "bot": "asks-too-much-of-it"
+      }
+     },
+     {
+      "t": "that a new measure begins after three beats",
+      "g": "top",
+      "e": {
+       "bot": "swaps-the-numbers",
+       "no": "overlooks-what-it-tells"
+      }
+     },
+     {
+      "t": "whether you count in quarter notes or in half notes",
+      "g": "bot",
+      "e": {
+       "top": "swaps-the-numbers",
+       "no": "overlooks-what-it-tells"
+      }
+     },
+     {
+      "t": "which instrument should play",
+      "g": "no",
+      "e": {
+       "top": "asks-too-much-of-it",
+       "bot": "asks-too-much-of-it"
+      }
+     },
+     {
+      "t": "that beat one comes back after two beats",
+      "g": "top",
+      "e": {
+       "bot": "swaps-the-numbers",
+       "no": "overlooks-what-it-tells"
+      }
+     },
+     {
+      "t": "what sort of note the beat is written with",
+      "g": "bot",
+      "e": {
+       "top": "swaps-the-numbers",
+       "no": "overlooks-what-it-tells"
+      }
+     },
+     {
+      "t": "whether the tune goes up or down",
+      "g": "no",
+      "e": {
+       "top": "asks-too-much-of-it",
+       "bot": "asks-too-much-of-it"
+      }
+     },
+     {
+      "t": "whether you count to three or to four",
+      "g": "top",
+      "e": {
+       "bot": "swaps-the-numbers",
+       "no": "overlooks-what-it-tells"
+      }
+     },
+     {
+      "t": "that one tap of the foot is a quarter note",
+      "g": "bot",
+      "e": {
+       "top": "swaps-the-numbers",
+       "no": "overlooks-what-it-tells"
+      }
+     },
+     {
+      "t": "how long the whole piece takes",
+      "g": "no",
+      "e": {
+       "top": "asks-too-much-of-it",
+       "bot": "asks-too-much-of-it"
+      }
+     },
+     {
+      "t": "that there are four beats between two bar lines",
+      "g": "top",
+      "e": {
+       "bot": "swaps-the-numbers",
+       "no": "overlooks-what-it-tells"
+      }
+     },
+     {
+      "t": "which note is meant by one beat",
+      "g": "bot",
+      "e": {
+       "top": "swaps-the-numbers",
+       "no": "overlooks-what-it-tells"
+      }
+     },
+     {
+      "t": "who wrote the piece",
+      "g": "no",
+      "e": {
+       "top": "asks-too-much-of-it",
+       "bot": "asks-too-much-of-it"
+      }
+     },
+     {
+      "t": "how many taps of the foot make one measure",
+      "g": "top",
+      "e": {
+       "bot": "swaps-the-numbers",
+       "no": "overlooks-what-it-tells"
+      }
+     },
+     {
+      "t": "that the beat is not written as an eighth note",
+      "g": "bot",
+      "e": {
+       "top": "swaps-the-numbers",
+       "no": "overlooks-what-it-tells"
+      }
+     },
+     {
+      "t": "whether the piece is sad or happy",
+      "g": "no",
+      "e": {
+       "top": "asks-too-much-of-it",
+       "bot": "asks-too-much-of-it"
+      }
+     },
+     {
+      "t": "whether it is ONE two or ONE two three",
+      "g": "top",
+      "e": {
+       "bot": "swaps-the-numbers",
+       "no": "overlooks-what-it-tells"
+      }
+     },
+     {
+      "t": "the name of the note that lasts one beat",
+      "g": "bot",
+      "e": {
+       "top": "swaps-the-numbers",
+       "no": "overlooks-what-it-tells"
+      }
+     },
+     {
+      "t": "on which note the tune begins",
+      "g": "no",
+      "e": {
+       "top": "asks-too-much-of-it",
+       "bot": "asks-too-much-of-it"
+      }
+     },
+     {
+      "t": "that a measure ends after beat four",
+      "g": "top",
+      "e": {
+       "bot": "swaps-the-numbers",
+       "no": "overlooks-what-it-tells"
+      }
+     },
+     {
+      "t": "how one single beat is written down",
+      "g": "bot",
+      "e": {
+       "top": "swaps-the-numbers",
+       "no": "overlooks-what-it-tells"
+      }
+     },
+     {
+      "t": "how many verses the song has",
+      "g": "no",
+      "e": {
+       "top": "asks-too-much-of-it",
+       "bot": "asks-too-much-of-it"
+      }
+     },
+     {
+      "t": "how many quarter notes would fill a measure",
+      "g": "top",
+      "e": {
+       "bot": "swaps-the-numbers",
+       "no": "overlooks-what-it-tells"
+      }
+     },
+     {
+      "t": "that the count goes in quarter notes",
+      "g": "bot",
+      "e": {
+       "top": "swaps-the-numbers",
+       "no": "overlooks-what-it-tells"
+      }
+     },
+     {
+      "t": "whether you should sing or hum it",
+      "g": "no",
+      "e": {
+       "top": "asks-too-much-of-it",
+       "bot": "asks-too-much-of-it"
+      }
+     },
+     {
+      "t": "which note is the highest one",
+      "g": "no",
+      "e": {
+       "top": "asks-too-much-of-it",
+       "bot": "asks-too-much-of-it"
+      }
+     },
+     {
+      "t": "how many notes the whole tune has",
+      "g": "no",
+      "e": {
+       "top": "asks-too-much-of-it",
+       "bot": "asks-too-much-of-it"
+      }
+     },
+     {
+      "t": "whether three or four quarter notes fill a measure",
+      "g": "top",
+      "e": {
+       "bot": "swaps-the-numbers",
+       "no": "overlooks-what-it-tells"
+      }
+     },
+     {
+      "t": "whether the beat is a quarter note or a half note",
+      "g": "bot",
+      "e": {
+       "top": "swaps-the-numbers",
+       "no": "overlooks-what-it-tells"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-is-the-strong-one",
+   "can": "feel",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tune": "Twinkle, Twinkle, Little Star",
+      "n": "four",
+      "c": "ONE two three four",
+      "w": "it falls on twin- and on lit-"
+     },
+     {
+      "tune": "Take Me Out to the Ball Game",
+      "n": "three",
+      "c": "ONE two three",
+      "w": "it falls on take, on out, on ball"
+     },
+     {
+      "tune": "Row, Row, Row Your Boat, sung slowly with one step for each row",
+      "n": "two",
+      "c": "ONE two",
+      "w": "it falls on the first row, on the third row and on gent-; written notes often show it as 6/8, two big beats of three"
+     }
+    ]
+   },
+   "materials": "nothing",
+   "setup": "sing, hum or play softly: {tune} | for you: count in {n}: {c}; {w}",
+   "ask": "first just step, nod or tap an even beat | then ask: which beats want to be heavier? stamp softly or open your hands wide on those | how many beats from one heavy one to the next? | try to count it another way: what goes wrong? | somebody who does not hear it feels it: tap it into the palm, ONE firmer than the others",
+   "watch": [
+    {
+     "see": "makes the ONE bigger by itself",
+     "means": "feels the group",
+     "next": "ask: can you make only the ONE, and leave the others silent?"
+    },
+    {
+     "see": "makes every beat heavy",
+     "means": "the beat is there, the group not yet",
+     "next": "you do ONE, your child does the others"
+    },
+    {
+     "see": "counts four where you count two",
+     "means": "both can work, for two and two make four",
+     "next": "say: yes; the heavy ones still match"
+    },
+    {
+     "see": "does not know the song",
+     "means": "another one is just as good",
+     "next": "take one your child likes, and look for the heavy beats"
+    }
+   ],
+   "safety": "play softly and not close to anybody’s ear"
+  },
+  {
+   "id": "paper-measures",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "two",
+      "sig": "2/4",
+      "len": "8 cm"
+     },
+     {
+      "n": "three",
+      "sig": "3/4",
+      "len": "12 cm"
+     },
+     {
+      "n": "four",
+      "sig": "4/4",
+      "len": "16 cm"
+     }
+    ]
+   },
+   "materials": "paper strips of 4 cm for a quarter note, 8 cm for a half note and 2 cm for an eighth note, six of each; a pencil and a ruler",
+   "setup": "draw boxes that are {len} long; each one is a measure of {n} beats, {sig}",
+   "ask": "your child fills three boxes, each in another way, with nothing sticking out and no gap | a strip with a cross on it is a rest | tap or say each box; a bit more weight on beat one | ask: which box has the most strips? does it last longer than the others? | then: can such a box be filled with half notes only? try it",
+   "watch": [
+    {
+     "see": "fills them in different ways",
+     "means": "sees that the beats count, not the notes",
+     "next": "ask: how few strips can fill such a box?"
+    },
+    {
+     "see": "uses the same number of strips each time",
+     "means": "counts strips",
+     "next": "lay a ruler beside it: how long is it?"
+    },
+    {
+     "see": "cannot cut or hold strips easily",
+     "means": "moving them is enough",
+     "next": "you cut, or draw the boxes on squared paper"
+    }
+   ],
+   "safety": "blunt scissors, sitting down; small strips: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "from-four-to-three",
+   "can": "change",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "row": [
+      "tap, tap, clap, rest",
+      "a hum or a slide of the hand over two beats, tap, tap",
+      "tap, tap-tap, tap, clap"
+     ]
+    }
+   },
+   "materials": "nothing",
+   "setup": "a measure of four beats: {row}",
+   "ask": "play it four times, ONE a little heavier | now make it fit into three beats: what do you leave out or make shorter? | play the new one four times | which one is better for walking, which one for swaying? | ask somebody to join in, and see where they put the heavy beat",
+   "watch": [
+    {
+     "see": "drops one beat and keeps the rest",
+     "means": "one good way",
+     "next": "try another one: which beat could go instead?"
+    },
+    {
+     "see": "still counts to four",
+     "means": "four is what one meets most",
+     "next": "move in a triangle, one corner for each beat"
+    },
+    {
+     "see": "says that it limps",
+     "means": "three feels different at first",
+     "next": "sway from side to side on each ONE"
+    }
+   ],
+   "safety": "play softly and not close to anybody’s ear"
+  }
+ ],
+ "left_out": {
+  "6/8 in the games": "there the top number is not the number of big beats",
+  "a first measure that is not full": "named, not asked",
+  "speed": "tempo pages"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Time_signature",
+  "https://en.wikipedia.org/wiki/Musical_note"
+ ],
+ "lines": {
+  "fill": "one full measure. which time signature does it fit?",
+  "fill.t2": "the notes and rests add up to two beats",
+  "fill.t3": "the notes and rests add up to three beats",
+  "fill.t4": "the notes and rests add up to four beats",
+  "tell": "a piece begins with a time signature such as 2/4, 3/4 or 4/4. what tells you this?",
+  "tell.top": "it tells how many beats there are in each measure",
+  "tell.bot": "it names the kind of note that gets one beat; 4 stands for a quarter note",
+  "tell.no": "the time signature only tells how beats are grouped; words and other signs tell this, or nothing does"
+ }
+}

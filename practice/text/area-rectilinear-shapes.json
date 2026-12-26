@@ -1,0 +1,131 @@
+{
+ "title": "Area of L shapes and other stepped shapes",
+ "intro": "Your child is learning to find the space inside shapes made of rectangles, by cutting them apart or by taking away from a full rectangle. A side with no number can be found from the sides across from it.",
+ "errors": {
+  "adds-instead": {
+   "means": "Your child may add because two numbers are there.",
+   "next": "Ask, \"Which of these is the whole width? The step is only a part of it.\""
+  },
+  "copies-a-side": {
+   "means": "Your child may think that sides which look alike are alike.",
+   "next": "Draw it, write the numbers on and ask, \"Which one is still empty?\""
+  },
+  "adds-the-missing-part": {
+   "means": "Your child may add out of habit.",
+   "next": "Ask, \"Can the shape be larger than the full rectangle?\""
+  },
+  "forgets-the-missing-part": {
+   "means": "Your child may have taken only the first of two steps.",
+   "next": "Color the part that is gone and ask your child to take it away."
+  },
+  "gives-the-missing-part": {
+   "means": "Your child may have answered another question.",
+   "next": "Ask, \"Is that the shape, or the hole?\""
+  },
+  "takes-it-off-the-sides": {
+   "means": "Your child may think that one times sum does it all.",
+   "next": "Draw it. A whole strip is then missing on both sides."
+  },
+  "doubts-a-good-cut": {
+   "means": "Your child may know only one place to cut.",
+   "next": "Draw it. The cut can go across or up and down."
+  },
+  "misses-the-overlap": {
+   "means": "Your child may be checking only the first product.",
+   "next": "Color both parts and ask, \"Is a place colored twice?\""
+  },
+  "misses-the-gap": {
+   "means": "Your child may check only that the numbers appear.",
+   "next": "Color both parts and ask, \"Is a place still white?\""
+  },
+  "mixes-too-much-and-too-little": {
+   "means": "Your child may see that it is wrong, but not yet in which way.",
+   "next": "Compare with the full rectangle less the corner."
+  },
+  "one-off": {
+   "means": "Your child may have counted up and also counted the start.",
+   "next": "Add the answer to the known part and ask, \"Do you get the whole side?\""
+  }
+ },
+ "tasks": {
+  "the-side-without-a-number": {
+   "title": "The side without a number",
+   "about": "This checks whether your child can find the length of a side that has no number."
+  },
+  "take-away-what-is-gone": {
+   "title": "Take away what is gone",
+   "about": "This checks whether your child can take a missing corner or a hole away from the full rectangle."
+  },
+  "do-the-two-parts-fit": {
+   "title": "Do the two parts fit?",
+   "about": "This checks whether your child can tell whether a cut into two parts fits, counts a part twice or leaves one out."
+  },
+  "floor-plan-of-a-home": {
+   "title": "Floor plan of a home",
+   "materials": "Squared paper where one square is 1 meter, a pencil and a ruler.",
+   "setup": "Say, \"Draw the plan of a small home, all in one piece: {d}.\"",
+   "say": "Your child draws the outer walls only, not the line between the rooms, and writes a length on every wall. Ask, \"Which walls had no number? How did you find it?\" Then ask, \"How much floor is there in all?\" Answer: {a}. Then your child adds one more room and asks you for the new space.",
+   "watch": [
+    {
+     "see": "Finds a wall length by taking away.",
+     "means": "Your child uses the sides across.",
+     "next": "Ask, \"How can you check it with the walls on the other side?\""
+    },
+    {
+     "see": "Measures or counts squares for the missing wall.",
+     "means": "That is right on squared paper.",
+     "next": "Ask, \"And if there were no squares?\""
+    },
+    {
+     "see": "Counts the shared wall as extra space.",
+     "means": "Your child may be adding lengths and spaces.",
+     "next": "Ask, \"Is a line any floor?\""
+    },
+    {
+     "see": "Multiplies the longest by the widest.",
+     "means": "Your child has taken the full rectangle.",
+     "next": "Color what is outside the home."
+    }
+   ]
+  },
+  "one-shape-three-ways": {
+   "title": "One shape, three ways",
+   "materials": "Squared paper and three colors.",
+   "setup": "Draw this on the lines, or let your child draw it: {d}.",
+   "say": "Say, \"Find the space inside in three different ways, and write each one as a line of numbers.\" Answer: {a}. Ask, \"Which way was quickest? Why must all three give the same number?\"",
+   "watch": [
+    {
+     "see": "Finds a way with taking away.",
+     "means": "Your child sees the full rectangle around the shape.",
+     "next": "Ask, \"When is that easier than adding?\""
+    },
+    {
+     "see": "Gets two different numbers.",
+     "means": "One of the parts has a wrong side, or lies on another part.",
+     "next": "Color the parts and ask, \"Is any square colored twice, or white?\""
+    },
+    {
+     "see": "Stops after one way.",
+     "means": "Your child may think that one is enough.",
+     "next": "Ask, \"Where else could you cut?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "step.wide": "How wide is the part that sticks out below? Tap one. Then tap the check mark.",
+  "step.wide.why": "The bottom is as long as the top and the part that sticks out together. Take the top away.",
+  "step.high": "How high is the step between the right side and the top? Tap one. Then tap the check mark.",
+  "step.high.why": "The left side is as high as the right side and the step together. Take the right side away.",
+  "step.back": "How wide is the part of the lower step that you can stand on? Tap one. Then tap the check mark.",
+  "step.back.why": "The bottom is as wide as both parts together. Take the upper step away.",
+  "less.corner": "How much space does the rest have? Tap one. Then tap the check mark.",
+  "less.corner.why": "Take the corner away from the full rectangle. Both are length times width.",
+  "less.hole": "How much space does the frame itself have, without the hole? Tap one. Then tap the check mark.",
+  "less.hole.why": "Take the hole away from the full rectangle. Both are length times width.",
+  "split": "An L is a rectangle with one corner gone. Do these two parts fit? Tap one. Then tap the check mark.",
+  "split.fits": "The two parts cover the L, with no overlap and no gap.",
+  "split.twice": "One part was not made shorter after the cut. So some of the L is counted twice.",
+  "split.out": "The two parts do not reach every corner of the L. A piece stays white."
+ }
+}

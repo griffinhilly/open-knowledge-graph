@@ -23,32 +23,36 @@ status: draft
 Building a reading life means making reading a regular, enjoyable part of who you are. It means having books you are excited to read next, knowing what kinds of stories you love, having places and times where you like to read, and being part of a community of readers who share and discuss books. A reading life is not about how fast you read or how hard the books are -- it is about finding joy and meaning in stories.
 
 ## How It's Best Learned
-Create a "to be read" list of books you want to read next. Set a daily reading time, even if it is short. Visit a library regularly and explore new sections. Talk about books with friends and family. Reflect on how your reading tastes have changed since you started reading on your own.
+Think of the last thing you liked to read or hear. What was good about it? Then have the next one ready: ask a friend, a librarian or a grown-up.
+
+Choose a place and a time that are easy. Short is fine. Say what could get in the way, like this: if ..., then ... When a book does not suit you, stop it. Now and then note a title and one word about it. After some months, look at what you like now.
+
+If there are no books at home, a library lends them for nothing. Go with a grown-up. If print is hard work, large print, braille, comics and recordings are reading, too. After a week without a book, just begin again.
 
 ## Common Misconceptions
-- Thinking a reading life means reading all the time; even a few minutes of daily reading builds a strong habit.
+- Thinking a reading life means reading all the time. It can be a few minutes now and then, and weeks without a book happen.
 - Believing you have to like every book you read; part of building a reading life is learning what works for you and what does not.
 - Assuming your reading life will look like someone else's; everyone's relationship with books is unique, and that is what makes it personal.
 
 ## Questions
 
 ```yaml
-- question: "What does it mean to have a 'reading life'?"
+- question: "Whose reading life is a real one: Ann reads comics in bed. Bo listens to stories on the bus. Cy reads thick novels."
   type: multiple-choice
-  options: ["Reading only textbooks for school", "Making reading a regular, important part of your life", "Reading as fast as possible", "Reading only one genre forever"]
+  options: ["Only the one of Cy, who reads thick novels", "Those of all three, Ann, Bo and Cy", "Only those of Ann and Cy, since listening is not reading", "None, for nobody has said how many pages they read"]
   answer: 1
-  explanation: "A reading life means reading is something you do and enjoy regularly—it is part of who you are."
+  explanation: "A reading life is what you like to read or hear, when and where. Comics, listening and novels all count, and nobody counts pages."
 
 - question: "You should only read books you are assigned in school."
   type: true-false
   answer: false
   explanation: "False. Reading for pleasure and choice is important. Your reading life includes books you pick yourself, not just school assignments."
 
-- question: "Which habit helps you build a reading life?"
+- question: "You like to read, but on most days you forget it. What could help?"
   type: multiple-choice
-  options: ["Reading whenever you feel forced to", "Setting aside time each day to read", "Only reading long books", "Avoiding your favorite authors"]
+  options: ["Choose a much longer book", "Pick a moment, such as right after supper", "Wait until you feel a great wish to read again", "Count your pages and compare them with a friend"]
   answer: 1
-  explanation: "Building a habit of daily reading helps create a reading life that is rewarding and natural."
+  explanation: "A fixed moment, such as after supper, reminds you. Length and counting do not. A missed day is nothing to make up for."
 
 - question: "To have a reading life, you must read the same genre your whole life."
   type: true-false
@@ -64,10 +68,18 @@ Create a "to be read" list of books you want to read next. Set a daily reading t
 
 ## Explainer
 
-A **reading life** is the story of all the books you read, the characters you meet, and the worlds you explore over many years. It is not just about finishing school assignments or reading when you are forced to. It is about making reading a choice, a habit, and something that brings you joy. Your reading life is unique to you—no two people have the same one because no two people read the same books in the same order or have the same feelings about them.
+A **reading life** is what you read or hear, when and where. It is yours, so it does not have to look like anybody else’s.
 
-Building a reading life means finding time and space for books. Maybe you read before bed, or during lunch, or on weekend mornings. Maybe you have a cozy reading corner with a blanket and a light. Maybe you read at the library or under a tree in the park. **The where and when are less important than the fact that you do it regularly**. When reading becomes part of your routine, like brushing your teeth or eating breakfast, it becomes a natural part of who you are.
+You choose where. It might be in bed, in a corner or in the park. You choose when. It might be after supper or on a free morning. A fixed moment makes it easier to begin.
 
-Your reading life also changes and grows as you grow. At age 7, you might love picture books and easy chapter books. At 10, you might be devouring adventure series and mysteries. At 15, you might discover fantasy epics or realistic fiction about your own age. Your tastes, your speed, and your interests will all shift. This is not a problem—it is the beauty of a reading life. **You are always learning, always discovering, always growing**.
+You choose what. Stories, facts, comics and picture books all count, at every age. Listening counts, too.
 
-As you build your reading life, keep track of books you have loved. Make a list, give them ratings, write a sentence about why you liked them. Share your reading with friends and family. Ask for book recommendations as gifts. Spend time in libraries and bookstores. Visit author websites or read interviews. The more you invest in your reading life, the richer it becomes. Years from now, the books you read in childhood will still be part of who you are.
+Here is an example. Ann likes comics. She reads them in bed after supper. One week she does not read at all. Later she just begins again. Then she hears a story about dragons and wants more like it.
+
+Pauses are normal. There is nothing to make up for.
+
+Your tastes may change. You can also go back to an old favorite. If a book does not suit you, you may stop it.
+
+If you like, keep a list of titles with a word about each. You can tell somebody about a book, or ask what they liked.
+
+A library lends books, comics and recordings for nothing. Go there with a grown-up, and ask the librarian what you might like next.

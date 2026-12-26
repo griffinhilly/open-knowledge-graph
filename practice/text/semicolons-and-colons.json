@@ -1,0 +1,141 @@
+{
+ "title": "Semicolons and colons",
+ "intro": "Your child is learning two marks. A semicolon joins two whole sentences that belong close together, and a colon says that something is coming.",
+ "errors": {
+  "colon-before-every-list": {
+   "means": "Your child has learned that a list takes a colon.",
+   "next": "Cover the list and ask, \"Is the rest a whole sentence?\""
+  },
+  "semicolon-for-colon": {
+   "means": "The two marks look alike and have similar names.",
+   "next": "Say, \"A semicolon joins two sentences. A colon tells us that something is coming.\""
+  },
+  "comma-alone": {
+   "means": "Your child feels the pause.",
+   "next": "Ask, \"Could a period stand there?\" If it could, a comma alone is too weak."
+  },
+  "heavy-mark-before-and": {
+   "means": "Your child may think that two sentences always need the strong mark.",
+   "next": "Show that the small word joins them already, so a comma is enough."
+  },
+  "mark-in-the-middle": {
+   "means": "Your child may hear a pause before the list.",
+   "next": "Read it aloud without a stop and ask, \"Does anything need parting?\""
+  },
+  "no-mark-at-all": {
+   "means": "Your child may not hear where a new part begins.",
+   "next": "Read the two sides alone."
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups are not clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "comma-before-the-list": {
+   "means": "Your child feels the pause before the list.",
+   "next": "Say, \"The commas part the things in the list. Which mark says that the list is coming?\""
+  }
+ },
+ "tasks": {
+  "which-mark-goes-here": {
+   "title": "Which mark goes here?",
+   "about": "This checks whether your child can choose a semicolon, a colon, a comma or no mark by what stands on both sides."
+  },
+  "here-it-comes": {
+   "title": "Here it comes",
+   "materials": "Paper, and a second sheet to cover with.",
+   "setup": "Write this beginning: {b}",
+   "say": "Say, \"A colon is like a drum roll. It says, 'Here it comes!'\" Your child reads the beginning aloud, stops, and thinks of an end that nobody expects. Then your child writes the colon and the end. Here is an example. {ex} Your child covers the end and lets somebody guess. Then try a beginning that is not whole, such as \"The box is full of\". Ask, \"Does it need a drum roll?\" Then your child makes three more for you.",
+   "watch": [
+    {
+     "see": "Begins with a whole sentence each time.",
+     "means": "Your child may have the rule.",
+     "next": "Ask, \"How do you test it?\" Then cover the end."
+    },
+    {
+     "see": "Makes a capital after the colon.",
+     "means": "Some books of rules want that before a whole sentence, and others do not.",
+     "next": "Choose one way for this text."
+    },
+    {
+     "see": "Writes a semicolon.",
+     "means": "The two are easy to mix up.",
+     "next": "Make up a picture to remember them by. The two dots of a colon can be eyes that look at what comes."
+    },
+    {
+     "see": "Has a dash instead.",
+     "means": "That is good too.",
+     "next": "Ask, \"Which one is louder?\""
+    }
+   ]
+  },
+  "close-or-far": {
+   "title": "Close or far?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write these three sentences. {a}",
+   "say": "Say, \"You have one semicolon to spend. It is like a handshake between two whole sentences.\" Your child chooses which two shake hands, and says why. Here is one view. {v}. Read it aloud with the semicolon, with a period, and with \"and\". Ask, \"What is different?\" Say, \"Nobody must use semicolons. Many good writers seldom do.\"",
+   "watch": [
+    {
+     "see": "Chooses for a reason of their own.",
+     "means": "If both sides are whole and there is a link, it is right.",
+     "next": "Ask, \"What do these two have to do with each other?\""
+    },
+    {
+     "see": "Puts a semicolon before \"and\".",
+     "means": "This is sometimes seen in long sentences, but the comma is usual.",
+     "next": "Say, \"The word 'and' is the handshake already.\""
+    },
+    {
+     "see": "Prefers the period.",
+     "means": "A period is always possible here.",
+     "next": "Ask, \"Where would you want the reader to go on faster?\""
+    },
+    {
+     "see": "Uses the mark everywhere at once.",
+     "means": "Your child has a new toy.",
+     "next": "Read it aloud and keep the best one."
+    }
+   ],
+   "values": {
+    "Ana sings; Omar plays the drums: two that go side by side; the soup is another matter": "\"Ana sings; Omar plays the drums.\" These two go side by side, and the soup is another matter",
+    "The storm is over; the sun is out: one goes with the other; the shoes are far off": "\"The storm is over; the sun is out.\" One goes with the other, and the shoes are far off",
+    "Goats climb; cows do not: each needs the other; the barn is another matter": "\"Goats climb; cows do not.\" Each needs the other, and the barn is another matter"
+   }
+  },
+  "the-tangled-list": {
+   "title": "The tangled list",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this sentence. {l}",
+   "say": "Ask, \"How many are there?\" A quick reader may say {o}, but there are only {n}. Say, \"The small commas are used up inside. We need a stronger mark between.\" Your child puts semicolons where one ends and the next begins. Here is the answer. {a} Ask, \"How else could you write it?\" Two or three short sentences are fine too. Then your child makes a tangled list for you.",
+   "watch": [
+    {
+     "see": "Breaks it into short sentences.",
+     "means": "That is often the best way.",
+     "next": "Ask, \"When would the list be better?\""
+    },
+    {
+     "see": "Changes all the commas.",
+     "means": "Your child may not see which ones part the big items.",
+     "next": "Put a ring round each whole item first."
+    },
+    {
+     "see": "Counts right from the start.",
+     "means": "Your child knows the names.",
+     "next": "Use made-up names of towns and ask, \"Can a stranger still tell?\""
+    },
+    {
+     "see": "Leaves out the last semicolon before \"and\".",
+     "means": "Some writers do. With commas inside, the mark helps.",
+     "next": "Read it and ask, \"Could somebody read this the wrong way?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "mark": "By the usual school rule, which mark goes into the place of the line? Tap one. Then tap the check mark.",
+  "mark.s": "A whole sentence stands on each side, with no \"and\", \"but\" or \"so\" between them.",
+  "mark.c": "The part before it is a whole sentence, and the list that it promised follows.",
+  "mark.k": "There are two whole sentences with a small joining word between them. A comma in front of that word is usual.",
+  "mark.n": "The first part is not finished yet. What follows belongs right to it.",
+  "mark.how": "A new whole sentence begins here. \"However\", \"therefore\" and \"still\" do not join as \"and\" does."
+ }
+}

@@ -21,33 +21,39 @@ status: draft
 # Time Signature Basics
 
 ## Core Idea
-A time signature is two numbers stacked at the beginning of a piece of music. The top number tells you how many beats are in each measure, and the bottom number tells you what kind of note gets one beat. In 4/4 time, there are four beats per measure and a quarter note gets one beat. In 3/4 time, there are three beats per measure, giving music a waltz-like feel.
+A time signature is two numbers, one above the other, at the beginning of a piece. It tells how the beats are grouped. The top number tells how many, and the bottom one tells which kind of note. In 4/4 there are four beats in each measure, and a quarter note gets one beat. In 3/4 there are three, as in a waltz. Some others, such as 6/8, are counted in bigger beats. You will meet them later.
 
 ## How It's Best Learned
-Clap along to music in 4/4 time, accenting beat one of every group of four. Then try 3/4 time, accenting beat one of every group of three. Listen to examples of each and feel how the grouping of beats changes the character of the music.
+Choose a song that you like and tap an even beat. Find the beats that feel heavier and make a bigger movement there. Count from one heavy beat to the next: ONE two three four, or ONE two three.
+
+Sway to a tune in three, then march to one in four. What is different? Draw boxes for measures and fill each one with notes that make three beats, then four. Look at the two numbers in a song sheet. How many beats? Which note?
+
+Play softly and not close to anybody’s ear. Clapping, tapping a foot, nodding, a light switched on and off or a hand on the table that shakes all show a beat. Nobody has to hear it.
+
+If you are stuck, try both. Count in three, then in four, and see where ONE keeps landing on a heavy beat.
 
 ## Common Misconceptions
 - Thinking the time signature tells you how fast the music goes; that is tempo, not time signature.
 - Believing 4/4 is the only time signature; 3/4, 2/4, and 6/8 are all common.
-- Confusing the top number with how many notes are in a measure; it is how many beats, which can contain multiple notes.
+- The top number is not how many notes there are. In 4/4 one whole note fills a measure, and so do eight eighth notes. It is not a fraction either: 3/4 is not three quarters of something.
 
 ## Questions
 
 ```yaml
-- question: What does a time signature in music tell you?
+- question: What does 3/4 at the beginning of a song tell you?
   type: multiple-choice
   options:
-  - What key the song is in
-  - How many beats are in each measure and what kind of note gets one beat
-  - How fast to play the song
-  - What instrument to use
-  answer: 1
-  explanation: The time signature is written as two numbers. The top tells you how many beats, the bottom tells you what kind of note gets one beat.
+  - That it has three verses and four lines
+  - That it should be played fairly fast
+  - That there are three beats in each measure
+  - That it is three quarters as long as other songs of its kind
+  answer: 2
+  explanation: The 3 tells how many beats, and the 4 that a quarter note gets one beat. It is no fraction and says nothing about speed.
 
-- question: A measure is a group of beats that repeats throughout a song.
+- question: In 4/4 a measure can be full with only one note in it.
   type: true-false
   answer: true
-  explanation: Yes! Measures group beats together in a regular pattern. If the time signature says 4/4, each measure has exactly four beats.
+  explanation: A whole note lasts four beats and fills it. The beats count, not the notes. By the way, a song may begin with a measure that is not full.
 
 - question: In 4/4 time, how many beats are in each measure?
   type: multiple-choice
@@ -74,6 +80,6 @@ Clap along to music in 4/4 time, accenting beat one of every group of four. Then
 
 A **time signature** is a pair of numbers written at the beginning of a song that tells you how the beats are organized. The top number tells you how many beats are in each **measure** (also called a bar). The bottom number tells you what kind of note gets one beat. So if you see 4/4 (which is very common), it means four beats per measure, and a quarter note gets one beat. If you see 3/4, it means three beats per measure, and a quarter note gets one beat. This might seem complicated, but once you understand it, it makes music much easier to read and play!
 
-Measures are the way musicians organize music into groups. Instead of thinking of a song as one long stream of beats, you break it into chunks (measures) with a specific number of beats in each one. This is helpful because it creates a repeating pattern. When you clap or tap your foot to music, you're probably naturally grouping the beats into measures. Many songs use 4/4 because it feels balanced—one-TWO-three-FOUR, one-TWO-three-FOUR. Other songs use 3/4, which feels like a waltz (one-TWO-three, one-TWO-three), or 2/4, which feels bouncy and quick.
+Measures are the way musicians organize music into groups. Instead of thinking of a song as one long stream of beats, you break it into chunks (measures) with a specific number of beats in each one. This is helpful because it creates a repeating pattern. When you clap or tap your foot to music, you're probably naturally grouping the beats into measures. Many songs are in 4/4: ONE-two-three-four, with a little weight on three, too. A waltz is in 3/4: ONE-two-three, ONE-two-three. A march can be in 2/4: ONE-two, ONE-two. It can be slow or fast.
 
-Understanding time signature helps you know what to expect in a song and makes it easier to stay with the rhythm. When you know the time signature, your body can anticipate where the strong beats are and where things are about to reset. This is why marching bands and orchestras all follow the same time signature—it lets them move together as one group. Learning time signatures is learning the grammar of music rhythm!
+Understanding time signature helps you know what to expect in a song and makes it easier to stay with the rhythm. When you know the time signature, your body can anticipate where the strong beats are and where things are about to reset. The players of a band all count the same beats in a piece, and so they stay together. Learning time signatures is learning the grammar of music rhythm!

@@ -1,0 +1,109 @@
+{
+ "title": "Direct and indirect objects",
+ "intro": "Your child is learning that a verb can have no object, one or two: the thing that is given or done to, and the one who gets it.",
+ "errors": {
+  "time-or-place-counted": {
+   "means": "Your child may count each part after the verb.",
+   "next": "Ask, for example, \"Sneezed what? Is there an answer?\""
+  },
+  "misses-an-object": {
+   "means": "Your child may stop at the first noun.",
+   "next": "Ask, \"Gave what?\" and then, \"To whom?\""
+  },
+  "takes-the-receiver": {
+   "means": "The one who gets it often stands right behind the verb.",
+   "next": "Ask, \"What goes from hand to hand?\""
+  },
+  "takes-the-doer": {
+   "means": "Your child may look for the most important person.",
+   "next": "Ask, \"Who does it? And what is it that is given, told or made?\""
+  },
+  "takes-the-time": {
+   "means": "Your child may take the last word.",
+   "next": "Ask, \"Is that a thing that somebody got?\""
+  },
+  "taps-another-word": {
+   "means": "Your child may be guessing, or may not know the question yet.",
+   "next": "Read the sentence aloud and ask the question again, word by word."
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups are not clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "how-many-objects": {
+   "title": "How many objects?",
+   "about": "This checks whether your child can count the objects of a verb."
+  },
+  "what-changes-hands": {
+   "title": "What changes hands?",
+   "about": "This checks whether your child can find what is given, told or made, wherever it stands."
+  },
+  "the-robot-takes-orders": {
+   "title": "The robot takes orders",
+   "materials": "Three toys, a spoon, a hat and a ball.",
+   "setup": "Say, \"I am the robot. I do only what the words say.\" The verbs to use are {v}.",
+   "say": "Say, \"Give me an order with one who gets something and one thing.\" For example: {ex}. Now and then ask, \"Who gets what?\" Then you ask the robot question: \"{w}. What would the robot do now?\" Act it out. Ask, \"How does the listener know who gets it?\" It is the order of the words, or the word 'to'. Then trade places. Throw only soft things, and never near lamps.",
+   "watch": [
+    {
+     "see": "Says \"the spoon to the bear\" and no verb.",
+     "means": "The order is clear in play.",
+     "next": "Ask, \"Which verb? Give, throw, show?\""
+    },
+    {
+     "see": "Uses \"to\" each time.",
+     "means": "That is right too.",
+     "next": "Ask, \"Can you say it without 'to'?\""
+    },
+    {
+     "see": "Says \"give it him\" or \"give me it\".",
+     "means": "This is said in parts of Britain and elsewhere.",
+     "next": "The way that is clear everywhere is \"give it to him\"."
+    },
+    {
+     "see": "Laughs at the mixed-up order and explains it.",
+     "means": "Your child may see that place carries the meaning.",
+     "next": "Ask for a new mix-up."
+    }
+   ],
+   "safety": "Use only soft things for throwing. No throwing near lamps."
+  },
+  "small-words-for-both": {
+   "title": "Small words for both",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this sentence: {l}",
+   "say": "Say, \"First put a small word for the thing. Then put one for the one who gets it.\" The answers: {a}. Then say, \"Now use a small word for both.\" The clear way: {b}. Ask, \"Which part had to move? Which word came in?\" The small word for a person is the one that person uses, and here you may choose. Then your child writes one for you.",
+   "watch": [
+    {
+     "see": "Says \"she gave him it\".",
+     "means": "Some people say so.",
+     "next": "Ask, \"Which way is easier to hear?\" Then say, \"She gave it to him.\""
+    },
+    {
+     "see": "Puts \"for\" where \"to\" fits.",
+     "means": "\"Send\", \"give\" and \"show\" go with \"to\". \"Make\", \"buy\" and \"find\" go with \"for\".",
+     "next": "Try both aloud."
+    },
+    {
+     "see": "Changes the doer too.",
+     "means": "That is fine.",
+     "next": "Ask, \"How many small words are there now?\""
+    },
+    {
+     "see": "Loses track of who got it.",
+     "means": "Three small words in a row are hard to follow.",
+     "next": "Act it out with toys."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "count": "How many objects does the verb have? Tap one. Then tap the check mark.",
+  "count.0": "Ask what or whom after the verb. There is no answer. Any words after it only tell when, where or how.",
+  "count.1": "There is one answer to what or whom, and nobody is named who gets it.",
+  "count.2": "One names what it is, and the other names who gets it.",
+  "what": "Tap the thing that is given, sent, shown, told or made. That is the direct object. Then tap the check mark.",
+  "what.why": "Ask what after the verb. This word answers it, and the other one is who gets it."
+ }
+}

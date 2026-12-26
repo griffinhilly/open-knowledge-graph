@@ -1,0 +1,854 @@
+{
+ "topic": "flexibility-and-brittleness",
+ "understand": {
+  "three": "bend a thing and let go: it springs back (elastic), stays bent (plastic), or breaks (brittle)",
+  "flexible": "flexible means it bends without breaking; it need not spring back",
+  "notweak": "flexible is not weak: a steel cable bends and holds a bridge; brittle is not weak either: brick and glass carry much when pressed",
+  "nothard": "brittle is not the same as hard: a dry leaf is brittle and soft to scratch",
+  "shape": "thin things bend more easily than thick ones of the same material: a thin steel strip springs, a steel beam hardly moves",
+  "change": "cold or drying can make a bendy thing brittle: chocolate, bread, clay, some plastics",
+  "job": "neither is better: a hose must bend, a cracker should snap"
+ },
+ "can": {
+  "predict": {
+   "claim": "recognize",
+   "does": "predicts what a thing does after bending"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "tells bendy, springy, weak and hard apart, and fits them to a job"
+  },
+  "test": {
+   "claim": "recognize",
+   "does": "bends soft things gently and sorts them by what they do after"
+  },
+  "change": {
+   "claim": "explain",
+   "does": "shows that one material can be bendy or brittle"
+  },
+  "job": {
+   "claim": "transfer",
+   "does": "chooses bendy, springy or brittle for a job"
+  }
+ },
+ "errors": {
+  "other-guess": {
+   "looks": "picks an answer that does not fit the story",
+   "suggests": "may be a guess, or a word that is new",
+   "next": "ask: which words in the story helped you?"
+  },
+  "bends-means-springs": {
+   "looks": "thinks everything that bends comes back",
+   "suggests": "rubber bands are the best known bendy thing",
+   "next": "ask: what does a twist tie do when you let go?"
+  },
+  "thin-means-breaks": {
+   "looks": "says it breaks, though it only bends",
+   "suggests": "thin things look weak",
+   "next": "ask: does foil break when you fold it?"
+  },
+  "misses-the-break": {
+   "looks": "says it bends, though it snaps",
+   "suggests": "may think of a soft or fresh one",
+   "next": "ask: is there a bend in it, or a crack?"
+  },
+  "flexible-is-weak": {
+   "looks": "takes bendy for weak",
+   "suggests": "soft things often are both",
+   "next": "ask: what are the ropes of a bridge made of?"
+  },
+  "brittle-is-useless": {
+   "looks": "takes brittle for bad or weak",
+   "suggests": "broken things are a nuisance",
+   "next": "ask: how much can a brick wall carry?"
+  },
+  "brittle-is-hard": {
+   "looks": "takes brittle for hard",
+   "suggests": "glass and china are both",
+   "next": "ask: is a dry leaf hard?"
+  },
+  "stuff-never-changes": {
+   "looks": "thinks a material always behaves in one way",
+   "suggests": "we mostly see it at one temperature",
+   "next": "ask: what does chocolate do straight from the refrigerator?"
+  }
+ },
+ "lines": {
+  "bnd": "a machine bends it slowly into a half circle and then lets go; what does it do?",
+  "bnd.e": "it bends without breaking and goes back to its old shape",
+  "bnd.p": "it bends without breaking and keeps the new shape",
+  "bnd.b": "it can hardly bend at all, so it cracks",
+  "bnd.r1": "it is made to bend far and spring back",
+  "bnd.r2": "the thin wire in it keeps the new shape",
+  "bnd.r3": "the thin wire in it keeps the new shape",
+  "bnd.r4": "it does bend a little at first; long before a half circle it snaps",
+  "bnd.r5": "warm chocolate is soft; frozen chocolate is brittle",
+  "bnd.r6": "wet clay bends; baked clay does not",
+  "flx.cable": "what does that show?",
+  "flx.cable.why": "bending easily and breaking easily are two things",
+  "flx.case": "which one takes the knock better?",
+  "flx.case.why": "a case that gives makes the stop slower, so the phone gets a softer knock",
+  "flx.leaf": "what is it?",
+  "flx.leaf.why": "brittle: it breaks and does not bend; hard: it is not easily scratched",
+  "flx.tie": "is it flexible?",
+  "flx.tie.why": "flexible says only: bends without breaking; springing back is called elastic",
+  "flx.bread": "what has changed?",
+  "flx.bread.why": "the same material can turn from bendy to brittle when it dries",
+  "flx.choc": "when does it work best?",
+  "flx.choc.why": "cold chocolate is brittle and snaps along the lines; warm chocolate bends and smears",
+  "flx.brick": "what fits?",
+  "flx.brick.why": "a brittle thing can carry a lot of steady weight and still crack from a knock",
+  "flx.hose": "what should it be made of?",
+  "flx.hose.why": "it has to bend often without cracking or staying flat",
+  "flx.ruler": "why?",
+  "flx.ruler.why": "the shape counts, not only the stuff",
+  "flx.winter": "what may happen?",
+  "flx.winter.why": "many plastics get brittle in the cold",
+  "flx.snap": "why do makers do that?",
+  "flx.snap.why": "sometimes breaking is just what we want",
+  "flx.clip": "what must you do?",
+  "flx.clip.why": "it stays as you bent it; it does not go back by itself",
+  "flx.plate": "why do we use them all the same?",
+  "flx.plate.why": "brittle things can still be the right choice for a job",
+  "flx.test": "is the test fair?",
+  "flx.test.why": "to compare the stuff, both strips must be equally thick, long and wide",
+  "flx.glasses": "which material fits?",
+  "flx.glasses.why": "springy means: it bends and comes back",
+  "flx.rope": "What is the rope like?",
+  "flx.rope.why": "Bending easily does not make a thing weak.",
+  "flx.foil": "Which word fits?",
+  "flx.foil.why": "It stays bent, and it is flexible all the same.",
+  "flx.clay": "What has happened?",
+  "flx.clay.why": "A thing can change from bendy to brittle.",
+  "flx.pane": "What do you say about glass?",
+  "flx.pane.why": "Glass is stiff and clear. We only keep hard knocks away.",
+  "flx.cap": "Why is that good?",
+  "flx.cap.why": "Here the maker wants a part that breaks.",
+  "flx.sole": "What must it be able to do?",
+  "flx.sole.why": "Springy means: it bends and comes back.",
+  "flx.wire": "Why is copper handy here?",
+  "flx.wire.why": "Copper wire is flexible and stays bent.",
+  "flx.nail": "Which one is harder to scratch?",
+  "flx.nail.why": "Brittle is about breaking. Hard is about scratches.",
+  "flx.block": "Is it another kind of plastic?",
+  "flx.block.why": "The shape counts, not only the material."
+ },
+ "tasks": [
+  {
+   "id": "spring-stay-or-snap",
+   "can": "predict",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "bnd",
+    "groups": {
+     "e": "it springs back",
+     "p": "it stays bent",
+     "b": "it breaks"
+    },
+    "items": [
+     {
+      "t": "A rubber band",
+      "g": "e",
+      "e": {
+       "p": "other-guess",
+       "b": "thin-means-breaks"
+      }
+     },
+     {
+      "t": "A foam sponge",
+      "g": "e",
+      "e": {
+       "p": "other-guess",
+       "b": "thin-means-breaks"
+      }
+     },
+     {
+      "t": "A bicycle tube",
+      "g": "e",
+      "e": {
+       "p": "other-guess",
+       "b": "thin-means-breaks"
+      }
+     },
+     {
+      "t": "A swim noodle made of foam",
+      "g": "e",
+      "e": {
+       "p": "other-guess",
+       "b": "thin-means-breaks"
+      }
+     },
+     {
+      "t": "A hair tie",
+      "g": "e",
+      "e": {
+       "p": "other-guess",
+       "b": "thin-means-breaks"
+      }
+     },
+     {
+      "t": "The rubber sole of a running shoe",
+      "g": "e",
+      "e": {
+       "p": "other-guess",
+       "b": "thin-means-breaks"
+      }
+     },
+     {
+      "t": "A silicone baking mat",
+      "g": "e",
+      "e": {
+       "p": "other-guess",
+       "b": "thin-means-breaks"
+      }
+     },
+     {
+      "t": "A rubber boot",
+      "g": "e",
+      "e": {
+       "p": "other-guess",
+       "b": "thin-means-breaks"
+      }
+     },
+     {
+      "t": "A yoga mat",
+      "g": "e",
+      "e": {
+       "p": "other-guess",
+       "b": "thin-means-breaks"
+      }
+     },
+     {
+      "t": "A long, thin fishing rod",
+      "g": "e",
+      "e": {
+       "p": "other-guess",
+       "b": "thin-means-breaks"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A swim cap made of rubber",
+      "g": "e",
+      "e": {
+       "p": "other-guess",
+       "b": "thin-means-breaks"
+      }
+     },
+     {
+      "t": "A steel paper clip",
+      "g": "p",
+      "e": {
+       "e": "bends-means-springs",
+       "b": "thin-means-breaks"
+      }
+     },
+     {
+      "t": "A strip of kitchen foil",
+      "g": "p",
+      "e": {
+       "e": "bends-means-springs",
+       "b": "thin-means-breaks"
+      }
+     },
+     {
+      "t": "A pipe cleaner",
+      "g": "p",
+      "e": {
+       "e": "bends-means-springs",
+       "b": "thin-means-breaks"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A roll of modeling clay",
+      "g": "p",
+      "e": {
+       "e": "bends-means-springs",
+       "b": "thin-means-breaks"
+      }
+     },
+     {
+      "t": "A piece of copper wire",
+      "g": "p",
+      "e": {
+       "e": "bends-means-springs",
+       "b": "thin-means-breaks"
+      }
+     },
+     {
+      "t": "A twist tie from a bread bag",
+      "g": "p",
+      "e": {
+       "e": "bends-means-springs",
+       "b": "thin-means-breaks"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A roll of playdough",
+      "g": "p",
+      "e": {
+       "e": "bends-means-springs",
+       "b": "thin-means-breaks"
+      }
+     },
+     {
+      "t": "A wire coat hanger",
+      "g": "p",
+      "e": {
+       "e": "bends-means-springs",
+       "b": "thin-means-breaks"
+      }
+     },
+     {
+      "t": "A string of bread dough",
+      "g": "p",
+      "e": {
+       "e": "bends-means-springs",
+       "b": "thin-means-breaks"
+      }
+     },
+     {
+      "t": "A roll of wet potter's clay",
+      "g": "p",
+      "e": {
+       "e": "bends-means-springs",
+       "b": "thin-means-breaks"
+      }
+     },
+     {
+      "t": "The soft metal nose strip of a dust mask",
+      "g": "p",
+      "e": {
+       "e": "bends-means-springs",
+       "b": "thin-means-breaks"
+      }
+     },
+     {
+      "t": "A stick of chalk",
+      "g": "b",
+      "e": {
+       "e": "misses-the-break",
+       "p": "misses-the-break"
+      }
+     },
+     {
+      "t": "A stick of dry spaghetti",
+      "g": "b",
+      "e": {
+       "e": "misses-the-break",
+       "p": "misses-the-break"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A crisp cracker",
+      "g": "b",
+      "e": {
+       "e": "misses-the-break",
+       "p": "misses-the-break"
+      }
+     },
+     {
+      "t": "A glass tube at room temperature",
+      "g": "b",
+      "e": {
+       "e": "misses-the-break",
+       "p": "misses-the-break"
+      }
+     },
+     {
+      "t": "A candy cane",
+      "g": "b",
+      "e": {
+       "e": "misses-the-break",
+       "p": "misses-the-break"
+      }
+     },
+     {
+      "t": "A potato chip",
+      "g": "b",
+      "e": {
+       "e": "misses-the-break",
+       "p": "misses-the-break"
+      }
+     },
+     {
+      "t": "A clay roof tile",
+      "g": "b",
+      "e": {
+       "e": "misses-the-break",
+       "p": "misses-the-break"
+      }
+     },
+     {
+      "t": "An icicle",
+      "g": "b",
+      "e": {
+       "e": "misses-the-break",
+       "p": "misses-the-break"
+      }
+     },
+     {
+      "t": "A crisp cookie",
+      "g": "b",
+      "e": {
+       "e": "misses-the-break",
+       "p": "misses-the-break"
+      }
+     },
+     {
+      "t": "A bar of chocolate straight from the freezer",
+      "g": "b",
+      "e": {
+       "e": "stuff-never-changes",
+       "p": "stuff-never-changes"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A roll of clay that was baked in an oven",
+      "g": "b",
+      "e": {
+       "e": "stuff-never-changes",
+       "p": "stuff-never-changes"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A dry leaf that has lain in the sun for weeks",
+      "g": "b",
+      "e": {
+       "e": "misses-the-break",
+       "p": "misses-the-break"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "bendy-or-brittle-why",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "flx",
+    "items": [
+     {
+      "id": "cable",
+      "show": "A bridge hangs on steel cables. The cables sway a little in the wind and hold thousands of cars.",
+      "a": "Bendy things can be strong.",
+      "no": {
+       "Bendy things are always weak.": "flexible-is-weak",
+       "The cables are made of rubber.": "other-guess",
+       "Steel is never strong.": "other-guess"
+      }
+     },
+     {
+      "id": "case",
+      "show": "A phone falls. One case gives a little, one is stiff and cracks.",
+      "a": "The one that gives",
+      "no": {
+       "The stiff one, as it is harder": "brittle-is-hard",
+       "Both do it equally well": "other-guess"
+      }
+     },
+     {
+      "id": "leaf",
+      "show": "A dry leaf crumbles between your fingers. You can also scratch it with a fingernail.",
+      "a": "Brittle, but not hard",
+      "no": {
+       "Hard, as it breaks so easily": "brittle-is-hard",
+       "Bendy, as leaves are thin": "thin-means-breaks",
+       "Hard and bendy": "other-guess"
+      }
+     },
+     {
+      "id": "tie",
+      "show": "You bend a twist tie round a bag and let go. It stays.",
+      "a": "Yes, it bent and did not break.",
+      "no": {
+       "No, a flexible thing must spring back.": "bends-means-springs",
+       "No, as metal is never flexible at all.": "other-guess",
+       "No, it is too thin.": "other-guess"
+      }
+     },
+     {
+      "id": "bread",
+      "show": "A fresh slice of bread folds. The same slice, dried for two days, cracks.",
+      "a": "It lost water and became brittle.",
+      "no": {
+       "It was brittle from the very beginning.": "stuff-never-changes",
+       "It became softer than it had been before.": "other-guess",
+       "It is no longer bread.": "other-guess"
+      }
+     },
+     {
+      "id": "choc",
+      "show": "You want to break a chocolate bar into neat squares.",
+      "a": "When it is cold",
+      "no": {
+       "When it lay in the sun": "stuff-never-changes",
+       "It makes no difference": "stuff-never-changes",
+       "When wet": "other-guess"
+      }
+     },
+     {
+      "id": "brick",
+      "show": "A brick wall carries a whole house. A brick that falls on stone cracks.",
+      "a": "Brittle, and good for being pressed",
+      "no": {
+       "Bendy, or else it would not carry so much": "brittle-is-useless",
+       "Weak, since it can crack when it falls": "brittle-is-useless",
+       "Bendy and soft": "other-guess"
+      }
+     },
+     {
+      "id": "hose",
+      "show": "A garden hose must go round corners and keep its shape after.",
+      "a": "Something that bends and springs back",
+      "no": {
+       "Something brittle, since hard things last longest": "brittle-is-hard",
+       "Something that stays bent, such as thick kitchen foil": "bends-means-springs"
+      }
+     },
+     {
+      "id": "ruler",
+      "show": "A thin steel strip bends like a grass blade. A thick steel beam hardly moves.",
+      "a": "Thick things are harder to bend.",
+      "no": {
+       "They are made of two different metals.": "other-guess",
+       "The beam is brittle, the strip is not.": "brittle-is-hard"
+      }
+     },
+     {
+      "id": "winter",
+      "show": "A plastic bucket stood outside in hard frost. It was bendy in summer. Now somebody kicks it.",
+      "a": "It may crack.",
+      "no": {
+       "It bends, as it always did.": "stuff-never-changes",
+       "It turns to rubber.": "other-guess"
+      }
+     },
+     {
+      "id": "snap",
+      "show": "A paper milk carton has a line of tiny holes. A cracker packet has a thin line to tear.",
+      "a": "So that it breaks where it should",
+      "no": {
+       "So that it never breaks at all": "brittle-is-useless",
+       "So that it bends like rubber when you pull": "bends-means-springs"
+      }
+     },
+     {
+      "id": "clip",
+      "show": "You bend a paper clip into a hook. Later you want it straight again.",
+      "a": "Bend it back yourself",
+      "no": {
+       "Wait until it springs back": "bends-means-springs",
+       "Nothing, it cannot be bent": "thin-means-breaks"
+      }
+     },
+     {
+      "id": "plate",
+      "show": "Dinner plates are made of baked clay. They break when they fall.",
+      "a": "They stay stiff and are hard to scratch.",
+      "no": {
+       "They bend a little under the heavy food.": "misses-the-break",
+       "They are springy, and so they last forever.": "bends-means-springs"
+      }
+     },
+     {
+      "id": "test",
+      "show": "Ana bends a thin strip of card and a thick strip of foam. The card creases. She says: card is less bendy than foam.",
+      "a": "No, one strip was thicker.",
+      "no": {
+       "Yes, both of them were bent.": "other-guess",
+       "Yes, as the card has a crease.": "other-guess"
+      }
+     },
+     {
+      "id": "glasses",
+      "show": "The frame of a pair of glasses should stand being sat on and go back to its shape.",
+      "a": "One that is springy",
+      "no": {
+       "One that is brittle, like china": "brittle-is-hard",
+       "One that stays bent, like foil": "bends-means-springs"
+      }
+     },
+     {
+      "id": "rope",
+      "show": "A rope hangs limp in your hand. The same rope pulls a truck.",
+      "a": "Flexible, and very strong all the same",
+      "no": {
+       "Flexible, and therefore weak": "flexible-is-weak",
+       "Brittle, as it is so strong": "brittle-is-hard"
+      }
+     },
+     {
+      "id": "foil",
+      "show": "A thin sheet of foil is folded in half. It has a crease now and no tear.",
+      "a": "Flexible, as it bent and did not break",
+      "no": {
+       "Brittle, since it is so thin": "thin-means-breaks",
+       "Springy, since it folds": "bends-means-springs"
+      }
+     },
+     {
+      "id": "clay",
+      "show": "Wet clay bends in the hand. After baking, a knock cracks it.",
+      "a": "Drying and baking have made it brittle.",
+      "no": {
+       "Nothing, clay is always brittle.": "stuff-never-changes",
+       "The heat has made it springy.": "bends-means-springs"
+      }
+     },
+     {
+      "id": "pane",
+      "show": "A window pane keeps out wind and rain for years. A ball cracks it.",
+      "a": "It is brittle, and still right for this job.",
+      "no": {
+       "It is brittle, so it is useless.": "brittle-is-useless",
+       "It is bendy, or it would last.": "misses-the-break"
+      }
+     },
+     {
+      "id": "cap",
+      "show": "The ring under a new bottle cap breaks when you first turn the cap.",
+      "a": "You can see whether somebody opened it before.",
+      "no": {
+       "It is bad: things should never break.": "brittle-is-useless",
+       "The ring springs back and shuts it.": "bends-means-springs"
+      }
+     },
+     {
+      "id": "sole",
+      "show": "The sole of a running shoe bends at every step.",
+      "a": "Bend easily and go back to its shape each time",
+      "no": {
+       "Stay bent after the first step": "other-guess",
+       "Crack a little at each step": "brittle-is-useless"
+      }
+     },
+     {
+      "id": "wire",
+      "show": "A worker bends copper wire round a corner of a wall.",
+      "a": "It bends and then stays where it was put.",
+      "no": {
+       "It springs back to be straight.": "bends-means-springs",
+       "It snaps right at the corner.": "thin-means-breaks"
+      }
+     },
+     {
+      "id": "nail",
+      "show": "A dry leaf crumbles. A steel nail does not.",
+      "a": "The nail: brittle does not mean hard.",
+      "no": {
+       "The leaf, since it breaks.": "brittle-is-hard",
+       "The leaf, since it is dry.": "brittle-is-hard"
+      }
+     },
+     {
+      "id": "block",
+      "show": "A long, thin plastic strip bends. A short, thick block of the same plastic does not.",
+      "a": "No, a thick, short piece is harder to bend.",
+      "no": {
+       "Yes, one is brittle, one is not.": "brittle-is-hard",
+       "Yes, plastic is never bendy.": "other-guess"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "bend-and-let-go",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "a sheet of paper towel tube cut open, a strip of foil, a sponge, a cotton cloth",
+      "r": "the sponge springs back; foil stays; the card from the tube comes back partly or creases; the cloth just hangs"
+     },
+     {
+      "things": "a roll of shop playdough, a silicone spatula or cup, a strip of thin card, a strip of felt",
+      "r": "the silicone springs back; playdough stays; card comes back partly or creases; felt hangs or comes back a little"
+     },
+     {
+      "things": "a strip of foil folded four times, a foam mat or shoe insole, a sheet of paper, a strip of soft leather or a belt",
+      "r": "foam springs back; foil stays; paper comes back when bent and stays when creased; leather comes back slowly"
+     }
+    ]
+   },
+   "materials": "only soft things without a sharp end: {things} | three sheets of paper marked: springs back, stays bent, creases or cracks",
+   "setup": "your child says for each one which sheet it belongs on, before touching it",
+   "ask": "say: bend it slowly, low over the table, as far as a half circle; then let go and count to five | put it on the sheet that fits | usual result: {r} | ask: which of these are flexible? | answer: all that bend without breaking, also those that stay bent | ask: what would you make from each?",
+   "watch": [
+    {
+     "see": "says flexible is not the same as springy",
+     "means": "has the main point",
+     "next": "ask for one more thing that stays bent"
+    },
+    {
+     "see": "says only springy things are flexible",
+     "means": "the word is often used that way",
+     "next": "ask: did the foil break? then it bent: what shall we call that?"
+    },
+    {
+     "see": "a thing does a bit of both",
+     "means": "very common: it comes back halfway",
+     "next": "make a fourth sheet: comes back a little"
+    },
+    {
+     "see": "wants to bend sticks, rulers or pasta",
+     "means": "curious about the snap",
+     "next": "say: things that snap can throw bits into an eye; we only talk about those"
+    }
+   ],
+   "safety": "nothing that snaps: no sticks, rulers, dry pasta, glass or hard plastic; bits fly into eyes | no rubber bands near a face; no wire with a sharp end | hands low, faces back"
+  },
+  {
+   "id": "same-stuff-now-brittle",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "fresh": "a fresh slice of soft bread",
+      "dry": "a slice of the same bread that has dried on a plate for two days",
+      "prep": "put the second slice out two days before, uncovered",
+      "r": "the fresh one folds, the dry one cracks",
+      "ans": "the dry one has lost its water"
+     },
+     {
+      "fresh": "a green leaf, just picked, from a plant you know is safe",
+      "dry": "a leaf of the same plant that has dried for a week",
+      "prep": "pick the second leaf a week before and leave it in a dry place",
+      "r": "the fresh one bends, the dry one crumbles",
+      "ans": "the dry one has lost its water"
+     },
+     {
+      "fresh": "a square of chocolate that has lain in the warm room",
+      "dry": "a square of the same chocolate straight from the refrigerator",
+      "prep": "keep one square in the room for an hour, the other one in the refrigerator",
+      "r": "the warm one gives and smears, the cold one cracks",
+      "ans": "the cold one has lost warmth, and nothing else"
+     }
+    ]
+   },
+   "materials": "{fresh} | {dry} | two plates | a paper napkin",
+   "setup": "{prep}",
+   "ask": "ask before: will both bend? | your child bends the first one slowly, low over the plate | the other one: lay the napkin over it and press down with a flat hand; listen, then lift the napkin | usual result: {r} | ask: is it still the same material? what has changed? | answer: {ans} | ask: what else do you know that does this?",
+   "watch": [
+    {
+     "see": "says what was lost or added: water, warmth",
+     "means": "looks for a cause",
+     "next": "ask: can we turn it back? try"
+    },
+    {
+     "see": "says it is a different thing now",
+     "means": "it does behave differently",
+     "next": "ask: what did I add? nothing: so what left?"
+    },
+    {
+     "see": "the dry one still bends",
+     "means": "it needs more time, or the air is damp",
+     "next": "leave it another day in a warm, dry place"
+    },
+    {
+     "see": "says dry things are hard",
+     "means": "some are",
+     "next": "ask: can you scratch it with a fingernail? so what is it, hard or brittle?"
+    }
+   ],
+   "safety": "pressed under a napkin, face well back: no bits in eyes; nothing is snapped in the air | test food is not eaten; small dry bits: choking risk for a child under 3 or one who mouths things | wash hands"
+  },
+  {
+   "id": "ask-the-inventor",
+   "can": "job",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a shoe for a runner",
+      "ans": "the sole springs back; the tips of the laces stay stiff"
+     },
+     {
+      "thing": "a seal that shows whether a jar has been opened",
+      "ans": "it must break or tear at the first turn"
+     },
+     {
+      "thing": "a holder for a phone, to be shaped by hand",
+      "ans": "the arm stays bent, the feet do not slip"
+     },
+     {
+      "thing": "a stick of chalk for a sidewalk",
+      "ans": "it must rub off, so it is soft and brittle; make it thick so that it does not snap at once"
+     },
+     {
+      "thing": "a helmet",
+      "ans": "the inside is crushed by the knock and gives; after a crash it is not used again"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say: you are the inventor. I want {thing}",
+   "ask": "ask: should it spring back, stay bent or break? in which part? draw it and mark the parts | one good answer: {ans} | then ask: what would go wrong with the opposite? | then your child gives you a thing to invent",
+   "watch": [
+    {
+     "see": "marks different parts with different answers",
+     "means": "sees that one thing can need both",
+     "next": "ask: what could each part be made of?"
+    },
+    {
+     "see": "chooses springy for all",
+     "means": "springy sounds best",
+     "next": "ask: could you write on a springy table?"
+    },
+    {
+     "see": "finds a use for something that breaks",
+     "means": "a fresh idea",
+     "next": "ask for one more: what else do we want to break?"
+    },
+    {
+     "see": "is stuck",
+     "means": "too open",
+     "next": "ask: what must it never do?"
+    }
+   ],
+   "safety": "talk and drawing only: nothing is bent or broken"
+  }
+ ],
+ "left_out": {
+  "pulling and loads": "in materials-and-strength-testing",
+  "stiffness by folding": "in properties-of-solids"
+ },
+ "sources": [
+  "https://courses.ems.psu.edu/matse81/book/export/html/2098",
+  "https://courses.ems.psu.edu/matse81/node/2106"
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "title": "Choosing the right material",
+ "intro": "Your child is learning to say what a thing must do before choosing what to make it from. A poor choice fails in its own way, and every choice gives something up.",
+ "errors": {
+  "one-property-only": {
+   "means": "Your child may be looking at one property and forgetting what else the job asks. It is easy to stop at the first good point.",
+   "next": "Ask, \"What else must it do, all day long?\""
+  },
+  "strongest-is-best": {
+   "means": "Your child may think more is always better, and takes the strongest, hardest or dearest one.",
+   "next": "Ask, \"What does this job not need at all?\""
+  },
+  "mixes-the-failures": {
+   "means": "Your child may be naming another way of failing. The thing may be poor in more than one way, or the words are new.",
+   "next": "Ask, \"What happens in the first minute of use?\" Act it out."
+  },
+  "unfair-test": {
+   "means": "Your child may not see that two things were changed at once, and may look only at the result.",
+   "next": "Ask, \"What else was different between the two?\""
+  },
+  "ignores-the-user": {
+   "means": "Your child may be forgetting who will use it, or thinking of one user only.",
+   "next": "Ask, \"Who holds it, and where?\""
+  },
+  "wrong-group": {
+   "means": "It may be a guess, or the groups may be new to your child.",
+   "next": "Read the reason together, then ask for one more thing that belongs in that group."
+  }
+ },
+ "tasks": {
+  "how-does-it-fail": {
+   "title": "How does it fail?",
+   "about": "This checks whether your child can say how a poor choice of material lets its user down."
+  },
+  "read-the-test": {
+   "title": "Read the test",
+   "about": "This checks whether your child can choose inside a budget and say what is given up."
+  },
+  "quiet-box": {
+   "title": "The quiet box",
+   "materials": "A shoe box with a lid, a phone or a kitchen timer that plays the same soft tone, {stuff}, tape for marks on the floor, and paper and pencil.",
+   "setup": "Say the job: a box that keeps a sound in. Your child writes a bet: first, second, last. Wrap the phone in one stuff at a time, close the box and always put it in the same place.",
+   "say": "Ask first, \"What must be the same each time?\" (The tone, how loud it is, the box, the place, the room.) Your child walks away from the box until the tone cannot be heard any more, and marks the spot. The shorter the way, the better the stuff. Usual result: {r}. Ask, \"Which would you choose if it also had to {also}?\" Then your child writes one line of advice: use ... because ...",
+   "watch": [
+    {
+     "see": "Names two things to keep the same.",
+     "means": "Your child is planning a fair test.",
+     "next": "Ask, \"What did we not keep the same? How could we do it better?\""
+    },
+    {
+     "see": "Chooses the hardest one.",
+     "means": "Your child may think strong means good at everything.",
+     "next": "Ask, \"What must it do here? Does being hard help with that?\""
+    },
+    {
+     "see": "Two stuffs come out alike.",
+     "means": "The marks are close, or the room is noisy.",
+     "next": "Ask, \"Is no difference a result too?\" Try each one twice more."
+    }
+   ],
+   "safety": "Use a soft tone, and never hold it at an ear. Your child walks, and does not walk backward. Plastic such as bubble wrap never goes over a face. Foil edges are sharp, so fold them in. Take the phone out right after, because wrapped up it gets warm.",
+   "values": {
+    "the towel usually wins: soft, thick stuff swallows sound; one thin sheet does little": "the towel usually wins, because soft, thick stuff swallows sound, and one thin sheet does little",
+    "more layers help a bit, and the thick wool usually helps most": "more layers help a bit, and the thick wool usually helps most",
+    "the towel is usually the quietest; the others hold back less": "the towel is usually the quietest, and the others hold back less"
+   }
+  },
+  "ten-points-to-spend": {
+   "title": "Ten points to spend",
+   "materials": "Paper and pencil.",
+   "setup": "Say, \"You have ten points to build {job}.\" Read the list aloud, or write it down: {list}.",
+   "say": "Your child draws the thing, chooses one from each part and adds the points. Ask, \"What did you give up to get this? Who might choose differently, and why?\" One good answer: {one}. Others are fine when the reason fits the job. Then take away three points and ask, \"What would you change first?\"",
+   "watch": [
+    {
+     "see": "Chooses by looks or by the highest price.",
+     "means": "Your child may not have asked yet what the job needs.",
+     "next": "Say, \"It is raining and you are late. What happens to it now?\""
+    },
+    {
+     "see": "Names what was given up.",
+     "means": "Your child sees that every choice has a price.",
+     "next": "Ask, \"How long would it have to last to be worth its points?\""
+    },
+    {
+     "see": "Goes over ten points.",
+     "means": "It is a slip in adding, or everything seemed needed.",
+     "next": "Add again together and ask, \"Which need is the least important?\""
+    }
+   ],
+   "safety": "Use paper only. Nothing is built or sat on.",
+   "values": {
+    "bag: paper 1 point, tears; cotton 4, strong, soaks up rain; coated nylon 7, strong, keeps rain out | straps: string 1, cuts into the shoulder; wide cotton 3; padded 6": "For the bag: paper (1 point, tears), cotton (4, strong, soaks up rain) or coated nylon (7, strong, keeps rain out). For the straps: string (1, cuts into the shoulder), wide cotton (3) or padded (6)",
+    "seat: untreated pine 2 points, rots in some years; oak 5, lasts long, heavy; steel 7, lasts, icy cold to sit on | legs: pine 1, rots in wet ground; concrete 3, heavy; steel 5": "For the seat: untreated pine (2 points, rots in some years), oak (5, lasts long, heavy) or steel (7, lasts, icy cold to sit on). For the legs: pine (1, rots in wet ground), concrete (3, heavy) or steel (5)",
+    "box: cardboard 1 point, soft when wet; hard plastic 4, light; steel 7, tough, heavier | seal: none 0; rubber ring 3, keeps juice in; two rings and a clip 6": "For the box: cardboard (1 point, soft when wet), hard plastic (4, light) or steel (7, tough, heavier). For the seal: none (0), rubber ring (3, keeps juice in) or two rings and a clip (6)",
+    "coated nylon and wide cotton straps, 10 points: dry books, less soft shoulders": "coated nylon and wide cotton straps for 10 points, which means dry books and less soft shoulders",
+    "oak seat and concrete legs, 8 points: heavy to move, but it stays there anyway": "an oak seat and concrete legs for 8 points, heavy to move, but it stays there anyway",
+    "hard plastic with a rubber ring, 7 points: light and tight, though it can crack in a fall": "hard plastic with a rubber ring for 7 points, light and tight, though it can crack in a fall"
+   }
+  },
+  "one-thing-two-people": {
+   "title": "One thing, two people",
+   "materials": "Paper and pencil.",
+   "setup": "Choose who speaks for whom: one of you is {a}, the other is {b}. Both want {thing}.",
+   "say": "Each of you tells the maker, in three sentences, what it must do and what must never happen. Then change over: your child is the maker and names the material for each. Possible answer: {ans}. Ask, \"Which property do both need? Which one only you? Is there one that would do for both? What would each give up?\"",
+   "watch": [
+    {
+     "see": "Gives both the same.",
+     "means": "Your child may be thinking of the thing and not of the person.",
+     "next": "Say one sentence as the other person: \"Then I cannot use it, because ...\""
+    },
+    {
+     "see": "Invents a new material.",
+     "means": "Your child is thinking like a maker.",
+     "next": "Ask, \"What must it be able to do? Is there something that comes close?\""
+    }
+   ],
+   "safety": "Use talk and drawing only.",
+   "values": {
+    "hiker: light metal or plastic; grandparent: tough plastic, easy to grip, with two handles": "for the hiker, light metal or plastic, and for the grandparent, tough plastic, easy to grip, with two handles",
+    "outdoors: wool or fleece, for they still keep warm when a little damp; itchy skin: soft cotton or fleece": "for outdoors, wool or fleece, since they still keep warm when a little damp, and for itchy skin, soft cotton or fleece",
+    "school: hard plastic and steel, easy to wipe and stack; reader: wood or steel frame with foam and cloth": "for the school, hard plastic and steel, easy to wipe and stack, and for the reader, a wood or steel frame with foam and cloth"
+   }
+  }
+ },
+ "lines": {
+  "fail": "Somebody made this out of the wrong stuff. What goes wrong? Tap one. Then tap the check mark.",
+  "fail.wet": "This stuff soaks up water or lets it through, and the job is a wet one.",
+  "fail.heat": "Metal, or one thin layer, passes heat along quickly. This job is to slow heat down.",
+  "fail.crack": "This stuff is brittle. It breaks from a knock or a bend instead of giving way.",
+  "fail.sag": "This stuff is floppy, and the job needs something stiff.",
+  "choose.bag": "Which one fits? Tap one. Then tap the check mark.",
+  "choose.bag.why": "9 kilograms is more than paper can hold. A bag that tears is no bargain.",
+  "choose.cup": "Why might paper be a fair choice here? Tap one. Then tap the check mark.",
+  "choose.cup.why": "The job is short, outdoors and for many. For every day at home the answer would be another one.",
+  "choose.fair": "Does this show that wool is better? Tap one. Then tap the check mark.",
+  "choose.fair.why": "The material and the number of layers both changed. So nobody knows which one did it.",
+  "choose.chair": "Which one would you pick? Tap one. Then tap the check mark.",
+  "choose.chair.why": "Strong enough is enough. After that the weight decides, since somebody has to carry it.",
+  "choose.two": "Why two materials? Tap one. Then tap the check mark.",
+  "choose.two.why": "The bottom must pass heat on, and the handle must hold it back.",
+  "choose.spoon": "Which one do the notes point to? Tap one. Then tap the check mark.",
+  "choose.spoon.why": "For this job hard is a bad point. A harder thing scratches a softer one.",
+  "choose.who": "Who is right? Tap one. Then tap the check mark.",
+  "choose.who.why": "There is no best material without a job and a person.",
+  "choose.rope": "Which point matters most? Tap one. Then tap the check mark.",
+  "choose.rope.why": "First ask what the place will do to the material.",
+  "choose.pane": "Why is that sensible? Tap one. Then tap the check mark.",
+  "choose.pane.why": "A window has to be clear, keep rain out and be made in big sheets at a fair price. More hardness adds nothing.",
+  "choose.worn": "What did the first test leave out? Tap one. Then tap the check mark.",
+  "choose.worn.why": "A test should be like the real job, also in time.",
+  "choose.fix": "What is the smartest change? Tap one. Then tap the check mark.",
+  "choose.fix.why": "Shape counts too. A folded edge makes a thin sheet much stiffer.",
+  "choose.sock": "Can one material be best for both? Tap one. Then tap the check mark.",
+  "choose.sock.why": "They share one need and differ in another."
+ }
+}

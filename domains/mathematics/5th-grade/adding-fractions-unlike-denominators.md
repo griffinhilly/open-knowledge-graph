@@ -29,15 +29,25 @@ status: validated
 # Adding Fractions with Unlike Denominators
 
 ## Core Idea
-To add fractions with different denominators, you must first rewrite them as equivalent fractions with a common denominator. 1/3 + 1/4: the least common denominator of 3 and 4 is 12, so 1/3 = 4/12 and 1/4 = 3/12, giving 4/12 + 3/12 = 7/12. The key insight is that you cannot add fractions measured in different-sized units -- thirds and fourths are different units, just as you cannot add 3 feet and 4 inches without converting. Finding the least common multiple of the denominators gives the most efficient common denominator, though any common multiple works.
+You can add fractions only when their parts have the same size. Thirds and fourths have different sizes, so give both the same bottom number first. For 1/3 + 1/4, twelfths fit both: 1/3 = 4/12 and 1/4 = 3/12. Now count them: 4/12 + 3/12 = 7/12. Any number that both bottom numbers fit into will do. The smallest one gives the least work.
 
 ## How It's Best Learned
-Use visual models first: overlay fraction strips of thirds and fourths to see that twelfths is the common subdivision. Practice finding least common multiples before applying to fraction addition. Work through many examples with different denominator pairs. Simplify results. Extend to mixed numbers once fluent with proper fractions.
+You need squared paper, a pencil and two crayons. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.
+
+1. For 1/3 + 1/4, draw a rectangle 3 squares by 4. Its 12 squares are one whole.
+2. Color 1/3 of it, which is 4 squares. Color 1/4 of it in the other color, on 3 other squares.
+3. Count all the colored squares: 7 of 12, or 7/12. The parts have one size now, so you can count them.
+4. Write it: 4/12 + 3/12 = 7/12.
+5. Guess before the next one. Is 3/4 + 5/8 less than 1, or more? Each is more than one half, so the sum is more.
+6. Find a bottom number that fits both. For 1/4 + 1/6, count in sixes: 6, 12. You find 12 when you count in fours, too.
+
+If you are stuck, draw it. You can also multiply the two bottom numbers. That always fits, and you can make the numbers smaller at the end.
 
 ## Common Misconceptions
-- Adding numerators and denominators separately (1/3 + 1/4 = 2/7).
-- Using a common denominator but forgetting to adjust the numerators.
-- Always multiplying the two denominators instead of finding the least common multiple (works but produces larger numbers than necessary).
+- You may add the tops and the bottoms. 1/3 + 1/4 is not 2/7, because 2/7 is even less than 1/3.
+- You may change the bottom number and leave the top. 1/3 is 4/12, not 1/12.
+- You may think only the smallest common bottom number is right. 24 works for fourths and sixths too, and 12 is just less work.
+- You may take a number that fits only one. You reach 18 when you count in sixes, but not when you count in fours.
 
 ## Questions
 
@@ -46,27 +56,27 @@ Use visual models first: overlay fraction strips of thirds and fourths to see th
   type: multiple-choice
   options: ["2/5", "2/6", "5/6", "1/6"]
   answer: 2
-  explanation: "The least common denominator of 2 and 3 is 6. Rewrite: 1/2 = 3/6 and 1/3 = 2/6. Add: 3/6 + 2/6 = 5/6. The answer 2/5 is the classic 'add across' error — adding numerators (1+1=2) and denominators (2+3=5) separately, which is always wrong."
+  explanation: "Halves and thirds both fit into sixths: 1/2 = 3/6 and 1/3 = 2/6. Together that is 5/6. If you got 2/5, you added the tops and the bottoms. But 2/5 is even less than the 1/2 you started with."
 
-- question: "When finding a common denominator for 1/4 + 1/6, you must use 24 as the denominator."
+- question: "You want to add 1/4 + 1/6. The only bottom number you can use for both is 24."
   type: true-false
   answer: false
-  explanation: "Any common multiple of 4 and 6 works. The least common multiple is 12, not 24. Using 12 gives 3/12 + 2/12 = 5/12 directly. Using 24 also works (6/24 + 4/24 = 10/24 = 5/12), but requires simplifying afterward. The LCD is preferred for efficiency, not required for correctness."
+  explanation: "12 works too, because 4 and 6 both fit into it: 3/12 + 2/12 = 5/12. With 24 you get 6/24 + 4/24 = 10/24, which is the same amount. 12 is just less work."
 
-- question: "A student adds 2/3 + 1/4 and writes 3/7. What mistake did they make, and what is the correct answer?"
+- question: "Somebody adds 2/3 + 1/4 and writes 3/7. What went wrong, and what is the right answer?"
   type: short-answer
-  answer: "They added numerators and denominators separately (2+1=3, 3+4=7). The correct answer is 11/12: convert to twelfths (2/3 = 8/12, 1/4 = 3/12), then add numerators: 8/12 + 3/12 = 11/12."
-  explanation: "Fractions can only be added when they represent same-sized pieces. The denominator names the size of the piece — thirds and fourths are different sizes. You must first rewrite both fractions with a common denominator before adding. The 3/7 error is the most common fraction mistake and always produces a wrong answer."
+  answer: "The tops and the bottoms were added: 2 + 1 = 3 and 3 + 4 = 7. The right answer is 11/12, because 2/3 = 8/12 and 1/4 = 3/12, and 8/12 + 3/12 = 11/12."
+  explanation: "Thirds and fourths have different sizes, so you cannot just count them together. A quick test helps: 3/7 is less than 1/2, but 2/3 alone is already more than 1/2."
 ```
 
 ## Explainer
 
-You already know how to add fractions with the same denominator: 3/8 + 2/8 = 5/8. The denominator names what kind of piece you have — eighths — and you simply count them. The challenge with unlike denominators is that you're combining pieces of different sizes. Trying to add thirds and fourths directly is like trying to add 3 feet and 4 inches: the units don't match, so you can't just count.
+You know how to add fractions with the same bottom number, the **denominator**: 3/8 + 2/8 = 5/8. All the parts are eighths, so you just count them. Now the parts have different sizes. If you count thirds and fourths together, it is like counting 3 feet and 4 inches as 7. The parts must have the same size first.
 
-The fix is to rewrite both fractions so they use the same-sized pieces. For 1/3 + 1/4, you need a number that is both a multiple of 3 and a multiple of 4. List multiples of each: multiples of 3 are 3, 6, 9, **12**, 15...; multiples of 4 are 4, 8, **12**, 16... The least common multiple is 12, so use 12 as your common denominator.
+So give both fractions the same bottom number. For 1/3 + 1/4, look for a number that you reach when you count in threes and also when you count in fours. In threes: 3, 6, 9, **12**, 15. In fours: 4, 8, **12**, 16. The first number in both rows is 12, so use twelfths.
 
-Now apply equivalent fractions. To convert 1/3 to twelfths, ask: 3 × ? = 12? The answer is 4, so multiply numerator and denominator by 4: 1/3 = 4/12. For 1/4: 4 × ? = 12? Multiply by 3: 1/4 = 3/12. Now add: 4/12 + 3/12 = 7/12. The pieces are the same size, so the numerators can be added directly.
+Now change both into twelfths. 3 × 4 = 12, so multiply the top and the bottom of 1/3 by 4: 1/3 = 4/12. 4 × 3 = 12, so multiply the top and the bottom of 1/4 by 3: 1/4 = 3/12. Now add: 4/12 + 3/12 = 7/12. All the parts have the same size, so you can count them.
 
-A shortcut that always works: multiply the two denominators to get a common denominator. For 1/3 + 1/4, use 3 × 4 = 12, which happens to be the LCD here. But for 1/4 + 1/6, the product is 24, while the LCD is only 12 — using 12 keeps numbers smaller and often avoids simplifying at the end. Either approach gives the correct answer; the LCD is more efficient.
+There is a way that always works: multiply the two bottom numbers. For 1/3 + 1/4 that is 3 × 4 = 12. For 1/4 + 1/6 it is 24, but 12 is enough there. Both give the right answer. The smaller number is less work, and you have less to simplify at the end.
 
-The most important thing to avoid: **never add the denominators**. The answer to 1/3 + 1/4 is not 2/7. Imagine eating one slice from a 3-slice pizza and one slice from a 4-slice pizza. You now have 2 slices, but you don't have 2 slices of a 7-slice pizza — the pieces are different sizes. The denominator describes the size of each piece; it is not a number to be added.
+Watch out for one slip: **never add the bottom numbers**. 1/3 + 1/4 is not 2/7. Think of two equal pizzas, one cut into 3 slices and one into 4. Take one slice of each. You have 2 slices, but they are not 2 slices of a pizza cut into 7. The bottom number tells the size of the parts, so you do not add it.

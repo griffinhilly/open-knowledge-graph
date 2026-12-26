@@ -1,0 +1,1070 @@
+{
+ "topic": "money-word-problems",
+ "understand": {
+  "story": "the story tells what to do, not a single word: has more can ask for minus, has left can ask for plus",
+  "steps": "some questions need two sums; the first answer is not yet the end",
+  "unit": "dollars and cents do not go into one sum until both are written the same way: $2 is 200¢",
+  "fit": "an answer can be worked out right and still answer another question"
+ },
+ "can": {
+  "steps": {
+   "claim": "recognize",
+   "does": "tells whether a story needs plus, minus or two steps"
+  },
+  "unit": {
+   "claim": "produce",
+   "does": "works with dollars and cents in one story"
+  },
+  "fit": {
+   "claim": "explain",
+   "does": "finds which question a wrong answer would fit"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "makes up stories for a price list"
+  }
+ },
+ "errors": {
+  "follows-the-word": {
+   "looks": "goes by one word: left, more or together",
+   "suggests": "may take a word for the sign",
+   "next": "tell the story again without numbers: what happens to the money?"
+  },
+  "takes-away-instead": {
+   "looks": "takes away where two amounts belong together",
+   "suggests": "may not picture the story",
+   "next": "draw a bar for each amount: where is the answer?"
+  },
+  "adds-instead": {
+   "looks": "adds where the answer must be smaller",
+   "suggests": "may add whenever two numbers are there",
+   "next": "ask: should the answer be more or less than the first number?"
+  },
+  "makes-one-step-too-many": {
+   "looks": "thinks that two steps are needed",
+   "suggests": "may expect a trap",
+   "next": "ask: what do we know? what is asked? is one sum enough?"
+  },
+  "stops-after-one-step": {
+   "looks": "stops after the first sum",
+   "suggests": "may take the first answer for the end",
+   "next": "read the question again: does this number answer it?"
+  },
+  "takes-dollars-for-cents": {
+   "looks": "adds dollars to cents as if both were cents",
+   "suggests": "may look at the numbers only",
+   "next": "say each amount with its unit; change the dollars into cents"
+  },
+  "takes-cents-for-dollars": {
+   "looks": "adds cents to dollars as if both were dollars",
+   "suggests": "may look at the numbers only",
+   "next": "ask: can a small card cost that much?"
+  },
+  "writes-the-cents-down": {
+   "looks": "takes one dollar off and writes the spent cents behind the point",
+   "suggests": "may not open a dollar into 100 cents",
+   "next": "ask: a dollar is open, some cents are spent: how many are left of the 100?"
+  },
+  "leaves-the-cents-out": {
+   "looks": "forgets the cents behind the point",
+   "suggests": "may read only the dollars",
+   "next": "read the amount aloud: so many dollars and so many cents"
+  },
+  "one-dollar-off": {
+   "looks": "one dollar too much or too little",
+   "suggests": "may miscount the dollars",
+   "next": "count the dollars once more"
+  }
+ },
+ "lines": {
+  "steps": "what do you have to do with the numbers?",
+  "steps.both": "two prices are put together: one sum, plus",
+  "steps.before": "what was spent goes back to what is left: one sum, plus",
+  "steps.dearer": "the bowl costs as much as the cup, and some more: one sum, plus",
+  "steps.cheaper": "the top costs less than the ball: one sum, minus",
+  "steps.short": "the gap between the money in hand and the price: one sum, minus",
+  "steps.other": "one part of the whole price is known, the other part is asked for: one sum, minus",
+  "steps.change": "add the two prices, then take that off the dollar; or take one price off after the other: two steps both ways",
+  "steps.inout": "money comes in and money goes out: two steps",
+  "steps.need": "add what is there, then find the gap to a dollar: two steps",
+  "steps.twice": "first find the second price, then put the two prices together: two steps",
+  "mix.k0n5n80n75": "dollars and cents in one story; what is right?",
+  "mix.k0n5n80n75.why": "5 dollars and 80 cents: $5.80",
+  "mix.k1n6n80n70": "dollars and cents in one story; what is right?",
+  "mix.k1n6n80n70.why": "open one dollar into 100 cents: 100 − 80 = 20, so $5.20",
+  "mix.k2n6n80n10": "dollars and cents in one story; what is right?",
+  "mix.k2n6n80n10.why": "cents to cents: 10 + 80 = 90; the 6 dollars stay: $6.90",
+  "mix.k3n6n50n55": "dollars and cents in one story; what is right?",
+  "mix.k3n6n50n55.why": "cents from cents: 55 − 50 = 5; the 6 dollars stay: $6.05",
+  "mix.k0n5n45n30": "dollars and cents in one story; what is right?",
+  "mix.k0n5n45n30.why": "5 dollars and 45 cents: $5.45",
+  "mix.k1n7n75n55": "dollars and cents in one story; what is right?",
+  "mix.k1n7n75n55.why": "open one dollar into 100 cents: 100 − 75 = 25, so $6.25",
+  "mix.k2n7n25n30": "dollars and cents in one story; what is right?",
+  "mix.k2n7n25n30.why": "cents to cents: 30 + 25 = 55; the 7 dollars stay: $7.55",
+  "mix.k3n3n25n40": "dollars and cents in one story; what is right?",
+  "mix.k3n3n25n40.why": "cents from cents: 40 − 25 = 15; the 3 dollars stay: $3.15",
+  "mix.k0n5n70n35": "dollars and cents in one story; what is right?",
+  "mix.k0n5n70n35.why": "5 dollars and 70 cents: $5.70",
+  "mix.k1n3n70n35": "dollars and cents in one story; what is right?",
+  "mix.k1n3n70n35.why": "open one dollar into 100 cents: 100 − 70 = 30, so $2.30",
+  "mix.k2n4n50n5": "dollars and cents in one story; what is right?",
+  "mix.k2n4n50n5.why": "cents to cents: 5 + 50 = 55; the 4 dollars stay: $4.55",
+  "mix.k3n2n20n25": "dollars and cents in one story; what is right?",
+  "mix.k3n2n20n25.why": "cents from cents: 25 − 20 = 5; the 2 dollars stay: $2.05",
+  "mix.k0n7n75n45": "dollars and cents in one story; what is right?",
+  "mix.k0n7n75n45.why": "7 dollars and 75 cents: $7.75",
+  "mix.k1n2n20n10": "dollars and cents in one story; what is right?",
+  "mix.k1n2n20n10.why": "open one dollar into 100 cents: 100 − 20 = 80, so $1.80",
+  "mix.k2n5n25n40": "dollars and cents in one story; what is right?",
+  "mix.k2n5n25n40.why": "cents to cents: 40 + 25 = 65; the 5 dollars stay: $5.65",
+  "mix.k3n7n35n70": "dollars and cents in one story; what is right?",
+  "mix.k3n7n35n70.why": "cents from cents: 70 − 35 = 35; the 7 dollars stay: $7.35",
+  "mix.k0n6n45n75": "dollars and cents in one story; what is right?",
+  "mix.k0n6n45n75.why": "6 dollars and 45 cents: $6.45",
+  "mix.k1n3n80n10": "dollars and cents in one story; what is right?",
+  "mix.k1n3n80n10.why": "open one dollar into 100 cents: 100 − 80 = 20, so $2.20",
+  "mix.k2n4n30n40": "dollars and cents in one story; what is right?",
+  "mix.k2n4n30n40.why": "cents to cents: 40 + 30 = 70; the 4 dollars stay: $4.70",
+  "mix.k3n6n35n55": "dollars and cents in one story; what is right?",
+  "mix.k3n6n35n55.why": "cents from cents: 55 − 35 = 20; the 6 dollars stay: $6.20",
+  "mix.k0n2n55n5": "dollars and cents in one story; what is right?",
+  "mix.k0n2n55n5.why": "2 dollars and 55 cents: $2.55",
+  "mix.k1n2n65n5": "dollars and cents in one story; what is right?",
+  "mix.k1n2n65n5.why": "open one dollar into 100 cents: 100 − 65 = 35, so $1.35",
+  "mix.k2n5n30n35": "dollars and cents in one story; what is right?",
+  "mix.k2n5n30n35.why": "cents to cents: 35 + 30 = 65; the 5 dollars stay: $5.65",
+  "mix.k3n5n45n60": "dollars and cents in one story; what is right?",
+  "mix.k3n5n45n60.why": "cents from cents: 60 − 45 = 15; the 5 dollars stay: $5.15",
+  "mix.k0n7n75n20": "dollars and cents in one story; what is right?",
+  "mix.k0n7n75n20.why": "3 dollars and 65 cents: $3.65",
+  "mix.k1n5n75n25": "dollars and cents in one story; what is right?",
+  "mix.k1n5n75n25.why": "open one dollar into 100 cents: 100 − 75 = 25, so $4.25",
+  "mix.k2n2n70n15": "dollars and cents in one story; what is right?",
+  "mix.k2n2n70n15.why": "cents to cents: 15 + 70 = 85; the 2 dollars stay: $2.85",
+  "mix.k3n7n40n60": "dollars and cents in one story; what is right?",
+  "mix.k3n7n40n60.why": "cents from cents: 60 − 40 = 20; the 7 dollars stay: $7.20",
+  "mix.k0n5n75n40": "dollars and cents in one story; what is right?",
+  "mix.k0n5n75n40.why": "5 dollars and 75 cents: $5.75",
+  "mix.k1n7n55n40": "dollars and cents in one story; what is right?",
+  "mix.k1n7n55n40.why": "open one dollar into 100 cents: 100 − 55 = 45, so $6.45",
+  "mix.k2n7n50n20": "dollars and cents in one story; what is right?",
+  "mix.k2n7n50n20.why": "cents to cents: 20 + 50 = 70; the 7 dollars stay: $7.70",
+  "mix.k3n6n15n45": "dollars and cents in one story; what is right?",
+  "mix.k3n6n15n45.why": "cents from cents: 45 − 15 = 30; the 6 dollars stay: $6.30",
+  "mix.k0n6n15n75": "dollars and cents in one story; what is right?",
+  "mix.k0n6n15n75.why": "6 dollars and 15 cents: $6.15",
+  "mix.k1n7n80n35": "dollars and cents in one story; what is right?",
+  "mix.k1n7n80n35.why": "open one dollar into 100 cents: 100 − 80 = 20, so $6.20",
+  "mix.k2n4n35n40": "dollars and cents in one story; what is right?",
+  "mix.k2n4n35n40.why": "cents to cents: 40 + 35 = 75; the 4 dollars stay: $4.75",
+  "mix.k3n2n35n70": "dollars and cents in one story; what is right?",
+  "mix.k3n2n35n70.why": "cents from cents: 70 − 35 = 35; the 2 dollars stay: $2.35"
+ },
+ "tasks": [
+  {
+   "id": "plus-minus-or-two-steps",
+   "can": "steps",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "steps",
+    "groups": {
+     "add": "one sum: plus",
+     "take": "one sum: minus",
+     "two": "two steps"
+    },
+    "items": [
+     {
+      "t": "A pen costs 70¢. A card costs $1. What do the two cost together?",
+      "g": "add",
+      "e": {
+       "take": "takes-away-instead",
+       "two": "makes-one-step-too-many"
+      },
+      "w": "both"
+     },
+     {
+      "t": "Ben pays 50¢ and has 15¢ left. How much did Ben have before?",
+      "g": "add",
+      "e": {
+       "take": "follows-the-word",
+       "two": "makes-one-step-too-many"
+      },
+      "w": "before"
+     },
+     {
+      "t": "A cup costs 45¢. A bowl costs 25¢ more. What does the bowl cost?",
+      "g": "add",
+      "e": {
+       "take": "takes-away-instead",
+       "two": "makes-one-step-too-many"
+      },
+      "w": "dearer"
+     },
+     {
+      "t": "A ball costs 75¢. A top costs 30¢ less. What does the top cost?",
+      "g": "take",
+      "e": {
+       "add": "adds-instead",
+       "two": "makes-one-step-too-many"
+      },
+      "w": "cheaper"
+     },
+     {
+      "t": "A kite costs $1. Rosa has 40¢. How much more does Rosa need?",
+      "g": "take",
+      "e": {
+       "add": "follows-the-word",
+       "two": "makes-one-step-too-many"
+      },
+      "w": "short"
+     },
+     {
+      "t": "A pen and a card cost $1 together. The pen costs 65¢. What does the card cost?",
+      "g": "take",
+      "e": {
+       "add": "follows-the-word",
+       "two": "makes-one-step-too-many"
+      },
+      "w": "other"
+     },
+     {
+      "t": "A pen costs 20¢, a card 25¢. Lina buys both and pays with $1. What comes back?",
+      "g": "two",
+      "e": {
+       "add": "stops-after-one-step",
+       "take": "stops-after-one-step"
+      },
+      "w": "change"
+     },
+     {
+      "t": "Sam has 60¢, gets 70¢ more and then spends 40¢. How much is left?",
+      "g": "two",
+      "e": {
+       "add": "stops-after-one-step",
+       "take": "stops-after-one-step"
+      },
+      "w": "inout"
+     },
+     {
+      "t": "A ball costs $1. Ana has 45¢ and finds 25¢. How much is still missing?",
+      "g": "two",
+      "e": {
+       "add": "stops-after-one-step",
+       "take": "stops-after-one-step"
+      },
+      "w": "need"
+     },
+     {
+      "t": "A pen costs 30¢, a card 90¢, a cup 45¢. What do the pen and the card cost together?",
+      "g": "add",
+      "e": {
+       "take": "takes-away-instead",
+       "two": "makes-one-step-too-many"
+      },
+      "w": "both"
+     },
+     {
+      "t": "Mia pays 30¢ and has 85¢ left. How much did Mia have before?",
+      "g": "add",
+      "e": {
+       "take": "follows-the-word",
+       "two": "makes-one-step-too-many"
+      },
+      "w": "before"
+     },
+     {
+      "t": "A cup costs 60¢, a pen 20¢. A bowl costs 40¢ more than the cup. What does the bowl cost?",
+      "g": "add",
+      "e": {
+       "take": "takes-away-instead",
+       "two": "makes-one-step-too-many"
+      },
+      "w": "dearer"
+     },
+     {
+      "t": "A ball costs 50¢, a pen 35¢. A top costs 30¢ less than the ball. What does the top cost?",
+      "g": "take",
+      "e": {
+       "add": "adds-instead",
+       "two": "makes-one-step-too-many"
+      },
+      "w": "cheaper"
+     },
+     {
+      "t": "A kite costs 45¢. Omar has 15¢. How much more does Omar need?",
+      "g": "take",
+      "e": {
+       "add": "follows-the-word",
+       "two": "makes-one-step-too-many"
+      },
+      "w": "short"
+     },
+     {
+      "t": "A pen and a card cost 85¢ together. The pen costs 60¢. What does the card cost?",
+      "g": "take",
+      "e": {
+       "add": "follows-the-word",
+       "two": "makes-one-step-too-many"
+      },
+      "w": "other"
+     },
+     {
+      "t": "A pen costs 20¢, a card 40¢. Sam buys both and pays with $1. What comes back?",
+      "g": "two",
+      "e": {
+       "add": "stops-after-one-step",
+       "take": "stops-after-one-step"
+      },
+      "w": "change"
+     },
+     {
+      "t": "A cup costs 45¢. A bowl costs 25¢ more. What do the two cost together?",
+      "g": "two",
+      "e": {
+       "add": "stops-after-one-step",
+       "take": "stops-after-one-step"
+      },
+      "w": "twice"
+     },
+     {
+      "t": "A ball costs $1. Ben has 20¢ and finds 25¢. How much is still missing?",
+      "g": "two",
+      "e": {
+       "add": "stops-after-one-step",
+       "take": "stops-after-one-step"
+      },
+      "w": "need"
+     },
+     {
+      "t": "A pen costs 35¢. A card costs 25¢. What do the two cost together?",
+      "g": "add",
+      "e": {
+       "take": "takes-away-instead",
+       "two": "makes-one-step-too-many"
+      },
+      "w": "both"
+     },
+     {
+      "t": "Leo pays 85¢ for a pen and has 65¢ left. A card costs 30¢. How much did Leo have before?",
+      "g": "add",
+      "e": {
+       "take": "follows-the-word",
+       "two": "makes-one-step-too-many"
+      },
+      "w": "before"
+     },
+     {
+      "t": "A cup costs 35¢. A bowl costs 15¢ more. What does the bowl cost?",
+      "g": "add",
+      "e": {
+       "take": "takes-away-instead",
+       "two": "makes-one-step-too-many"
+      },
+      "w": "dearer"
+     },
+     {
+      "t": "A ball costs $1. A top costs 15¢ less. What does the top cost?",
+      "g": "take",
+      "e": {
+       "add": "adds-instead",
+       "two": "makes-one-step-too-many"
+      },
+      "w": "cheaper"
+     },
+     {
+      "t": "A kite costs 90¢, a ball 75¢. Lina has 15¢. How much more does Lina need for the kite?",
+      "g": "take",
+      "e": {
+       "add": "follows-the-word",
+       "two": "makes-one-step-too-many"
+      },
+      "w": "short"
+     },
+     {
+      "t": "A pen and a card cost 85¢ together, a cup costs 60¢. The pen costs 15¢. What does the card cost?",
+      "g": "take",
+      "e": {
+       "add": "follows-the-word",
+       "two": "makes-one-step-too-many"
+      },
+      "w": "other"
+     },
+     {
+      "t": "A pen costs 55¢, a card 35¢. Ben buys both and pays with $1. What comes back?",
+      "g": "two",
+      "e": {
+       "add": "stops-after-one-step",
+       "take": "stops-after-one-step"
+      },
+      "w": "change"
+     },
+     {
+      "t": "A ball costs 75¢. A top costs 30¢ less. What do the two cost together?",
+      "g": "two",
+      "e": {
+       "add": "stops-after-one-step",
+       "take": "stops-after-one-step"
+      },
+      "w": "twice"
+     },
+     {
+      "t": "A cup costs 35¢. A bowl costs 20¢ more. What do the two cost together?",
+      "g": "two",
+      "e": {
+       "add": "stops-after-one-step",
+       "take": "stops-after-one-step"
+      },
+      "w": "twice"
+     },
+     {
+      "t": "A pen costs 60¢. A card costs 35¢. What do the two cost together?",
+      "g": "add",
+      "e": {
+       "take": "takes-away-instead",
+       "two": "makes-one-step-too-many"
+      },
+      "w": "both"
+     },
+     {
+      "t": "Omar pays 45¢ and has $1 left. How much did Omar have before?",
+      "g": "add",
+      "e": {
+       "take": "follows-the-word",
+       "two": "makes-one-step-too-many"
+      },
+      "w": "before"
+     },
+     {
+      "t": "A cup costs 55¢. A bowl costs 50¢ more. What does the bowl cost?",
+      "g": "add",
+      "e": {
+       "take": "takes-away-instead",
+       "two": "makes-one-step-too-many"
+      },
+      "w": "dearer"
+     },
+     {
+      "t": "A ball costs 45¢. A top costs 15¢ less. What does the top cost?",
+      "g": "take",
+      "e": {
+       "add": "adds-instead",
+       "two": "makes-one-step-too-many"
+      },
+      "w": "cheaper"
+     },
+     {
+      "t": "A kite costs 85¢. Ana has 25¢. How much more does Ana need?",
+      "g": "take",
+      "e": {
+       "add": "follows-the-word",
+       "two": "makes-one-step-too-many"
+      },
+      "w": "short"
+     },
+     {
+      "t": "A pen and a card cost 65¢ together. The pen costs 35¢. What does the card cost?",
+      "g": "take",
+      "e": {
+       "add": "follows-the-word",
+       "two": "makes-one-step-too-many"
+      },
+      "w": "other"
+     },
+     {
+      "t": "A pen costs 40¢, a card 15¢. Mia buys both and pays with $1. What comes back?",
+      "g": "two",
+      "e": {
+       "add": "stops-after-one-step",
+       "take": "stops-after-one-step"
+      },
+      "w": "change"
+     },
+     {
+      "t": "A ball costs 60¢. A top costs 25¢ less. What do the two cost together?",
+      "g": "two",
+      "e": {
+       "add": "stops-after-one-step",
+       "take": "stops-after-one-step"
+      },
+      "w": "twice"
+     },
+     {
+      "t": "A ball costs $1. Rosa has 20¢ and finds 40¢. How much is still missing?",
+      "g": "two",
+      "e": {
+       "add": "stops-after-one-step",
+       "take": "stops-after-one-step"
+      },
+      "w": "need"
+     },
+     {
+      "t": "A pen costs 80¢, a card 25¢, a ball 95¢. What do the pen and the card cost together?",
+      "g": "add",
+      "e": {
+       "take": "takes-away-instead",
+       "two": "makes-one-step-too-many"
+      },
+      "w": "both"
+     },
+     {
+      "t": "Lina pays 20¢ and has 30¢ left. How much did Lina have before?",
+      "g": "add",
+      "e": {
+       "take": "follows-the-word",
+       "two": "makes-one-step-too-many"
+      },
+      "w": "before"
+     },
+     {
+      "t": "A cup costs $1. A bowl costs 55¢ more. What does the bowl cost?",
+      "g": "add",
+      "e": {
+       "take": "takes-away-instead",
+       "two": "makes-one-step-too-many"
+      },
+      "w": "dearer"
+     },
+     {
+      "t": "A ball costs 80¢. A top costs 40¢ less. What does the top cost?",
+      "g": "take",
+      "e": {
+       "add": "adds-instead",
+       "two": "makes-one-step-too-many"
+      },
+      "w": "cheaper"
+     },
+     {
+      "t": "A kite costs 80¢, a ball 70¢. Ben has 60¢. How much more does Ben need for the kite?",
+      "g": "take",
+      "e": {
+       "add": "follows-the-word",
+       "two": "makes-one-step-too-many"
+      },
+      "w": "short"
+     },
+     {
+      "t": "A pen and a card cost 90¢ together. The pen costs 45¢. What does the card cost?",
+      "g": "take",
+      "e": {
+       "add": "follows-the-word",
+       "two": "makes-one-step-too-many"
+      },
+      "w": "other"
+     },
+     {
+      "t": "A pen costs 15¢, a card 35¢. Leo buys both and pays with $1. What comes back?",
+      "g": "two",
+      "e": {
+       "add": "stops-after-one-step",
+       "take": "stops-after-one-step"
+      },
+      "w": "change"
+     },
+     {
+      "t": "Rosa has 70¢, gets 20¢ more and then spends 40¢. How much is left?",
+      "g": "two",
+      "e": {
+       "add": "stops-after-one-step",
+       "take": "stops-after-one-step"
+      },
+      "w": "inout"
+     },
+     {
+      "t": "A cup costs 30¢. A bowl costs 15¢ more. What do the two cost together?",
+      "g": "two",
+      "e": {
+       "add": "stops-after-one-step",
+       "take": "stops-after-one-step"
+      },
+      "w": "twice"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "dollars-and-cents-in-one-story",
+   "can": "unit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "mix",
+    "items": [
+     {
+      "id": "k0n5n80n75",
+      "show": "A book costs $5. A sticker costs 80¢. What do both cost?",
+      "a": "$5.80",
+      "no": {
+       "85¢": "takes-dollars-for-cents",
+       "$85": "takes-cents-for-dollars"
+      }
+     },
+     {
+      "id": "k1n6n80n70",
+      "show": "Ben has $6 and spends 80¢. How much is left?",
+      "a": "$5.20",
+      "no": {
+       "$6.80": "adds-instead",
+       "$5.80": "writes-the-cents-down"
+      }
+     },
+     {
+      "id": "k2n6n80n10",
+      "show": "A toy costs $6.10. A card costs 80¢. What do both cost?",
+      "a": "$6.90",
+      "no": {
+       "$6.80": "leaves-the-cents-out",
+       "$5.90": "one-dollar-off"
+      }
+     },
+     {
+      "id": "k3n6n50n55",
+      "show": "Leo has $6.55 and spends 50¢. How much is left?",
+      "a": "$6.05",
+      "no": {
+       "$5.50": "leaves-the-cents-out",
+       "$5.05": "one-dollar-off"
+      }
+     },
+     {
+      "id": "k0n5n45n30",
+      "show": "A book costs $5. A sticker costs 45¢. What do both cost?",
+      "a": "$5.45",
+      "no": {
+       "$50": "takes-cents-for-dollars",
+       "$6.45": "one-dollar-off"
+      }
+     },
+     {
+      "id": "k1n7n75n55",
+      "show": "Omar has $7 and spends 75¢. How much is left?",
+      "a": "$6.25",
+      "no": {
+       "$6.75": "writes-the-cents-down",
+       "$5.25": "one-dollar-off"
+      }
+     },
+     {
+      "id": "k2n7n25n30",
+      "show": "A toy costs $7.30. A card costs 25¢. What do both cost?",
+      "a": "$7.55",
+      "no": {
+       "$7.25": "leaves-the-cents-out",
+       "$6.55": "one-dollar-off"
+      }
+     },
+     {
+      "id": "k3n3n25n40",
+      "show": "Sam has $3.40 and spends 25¢. How much is left?",
+      "a": "$3.15",
+      "no": {
+       "$2.75": "leaves-the-cents-out",
+       "$4.15": "one-dollar-off"
+      }
+     },
+     {
+      "id": "k0n5n70n35",
+      "show": "A book costs $5. A sticker costs 70¢. What do both cost?",
+      "a": "$5.70",
+      "no": {
+       "$75": "takes-cents-for-dollars",
+       "$6.70": "one-dollar-off"
+      }
+     },
+     {
+      "id": "k1n3n70n35",
+      "show": "Ben has $3 and spends 70¢. How much is left?",
+      "a": "$2.30",
+      "no": {
+       "$2.70": "writes-the-cents-down",
+       "$3.30": "one-dollar-off"
+      }
+     },
+     {
+      "id": "k2n4n50n5",
+      "show": "A toy costs $4.05. A card costs 50¢. What do both cost?",
+      "a": "$4.55",
+      "no": {
+       "$4.50": "leaves-the-cents-out",
+       "$3.55": "one-dollar-off"
+      }
+     },
+     {
+      "id": "k3n2n20n25",
+      "show": "Leo has $2.25 and spends 20¢. How much is left?",
+      "a": "$2.05",
+      "no": {
+       "$2.45": "adds-instead",
+       "$1.05": "one-dollar-off"
+      }
+     },
+     {
+      "id": "k0n7n75n45",
+      "show": "A book costs $7. A sticker costs 75¢. What do both cost?",
+      "a": "$7.75",
+      "no": {
+       "$82": "takes-cents-for-dollars",
+       "$8.75": "one-dollar-off"
+      }
+     },
+     {
+      "id": "k1n2n20n10",
+      "show": "Omar has $2 and spends 20¢. How much is left?",
+      "a": "$1.80",
+      "no": {
+       "$1.20": "writes-the-cents-down",
+       "$0.80": "one-dollar-off"
+      }
+     },
+     {
+      "id": "k2n5n25n40",
+      "show": "A toy costs $5.40. A card costs 25¢. What do both cost?",
+      "a": "$5.65",
+      "no": {
+       "$5.25": "leaves-the-cents-out",
+       "$6.65": "one-dollar-off"
+      }
+     },
+     {
+      "id": "k3n7n35n70",
+      "show": "Sam has $7.70 and spends 35¢. How much is left?",
+      "a": "$7.35",
+      "no": {
+       "$8.05": "adds-instead",
+       "$8.35": "one-dollar-off"
+      }
+     },
+     {
+      "id": "k0n6n45n75",
+      "show": "A book costs $6. A sticker costs 45¢. What do both cost?",
+      "a": "$6.45",
+      "no": {
+       "51¢": "takes-dollars-for-cents",
+       "$5.45": "one-dollar-off"
+      }
+     },
+     {
+      "id": "k1n3n80n10",
+      "show": "Ben has $3 and spends 80¢. How much is left?",
+      "a": "$2.20",
+      "no": {
+       "$2.80": "writes-the-cents-down",
+       "$1.20": "one-dollar-off"
+      }
+     },
+     {
+      "id": "k2n4n30n40",
+      "show": "A toy costs $4.40. A card costs 30¢. What do both cost?",
+      "a": "$4.70",
+      "no": {
+       "$34.40": "takes-cents-for-dollars",
+       "$3.70": "one-dollar-off"
+      }
+     },
+     {
+      "id": "k3n6n35n55",
+      "show": "Leo has $6.55 and spends 35¢. How much is left?",
+      "a": "$6.20",
+      "no": {
+       "$6.90": "adds-instead",
+       "$7.20": "one-dollar-off"
+      }
+     },
+     {
+      "id": "k0n2n55n5",
+      "show": "A book costs $2. A sticker costs 55¢. What do both cost?",
+      "a": "$2.55",
+      "no": {
+       "57¢": "takes-dollars-for-cents",
+       "$1.55": "one-dollar-off"
+      }
+     },
+     {
+      "id": "k1n2n65n5",
+      "show": "Omar has $2 and spends 65¢. How much is left?",
+      "a": "$1.35",
+      "no": {
+       "$1.65": "writes-the-cents-down",
+       "$0.35": "one-dollar-off"
+      }
+     },
+     {
+      "id": "k2n5n30n35",
+      "show": "A toy costs $5.35. A card costs 30¢. What do both cost?",
+      "a": "$5.65",
+      "no": {
+       "$35.35": "takes-cents-for-dollars",
+       "$6.65": "one-dollar-off"
+      }
+     },
+     {
+      "id": "k3n5n45n60",
+      "show": "Sam has $5.60 and spends 45¢. How much is left?",
+      "a": "$5.15",
+      "no": {
+       "$4.55": "leaves-the-cents-out",
+       "$4.15": "one-dollar-off"
+      }
+     },
+     {
+      "id": "k0n7n75n20",
+      "show": "A book costs $3. A sticker costs 65¢. What do both cost?",
+      "a": "$3.65",
+      "no": {
+       "$68": "takes-cents-for-dollars",
+       "$4.65": "one-dollar-off"
+      }
+     },
+     {
+      "id": "k1n5n75n25",
+      "show": "Ben has $5 and spends 75¢. How much is left?",
+      "a": "$4.25",
+      "no": {
+       "$4.75": "writes-the-cents-down",
+       "$3.25": "one-dollar-off"
+      }
+     },
+     {
+      "id": "k2n2n70n15",
+      "show": "A toy costs $2.15. A card costs 70¢. What do both cost?",
+      "a": "$2.85",
+      "no": {
+       "$2.70": "leaves-the-cents-out",
+       "$1.85": "one-dollar-off"
+      }
+     },
+     {
+      "id": "k3n7n40n60",
+      "show": "Leo has $7.60 and spends 40¢. How much is left?",
+      "a": "$7.20",
+      "no": {
+       "$6.60": "leaves-the-cents-out",
+       "$6.20": "one-dollar-off"
+      }
+     },
+     {
+      "id": "k0n5n75n40",
+      "show": "A book costs $5. A sticker costs 75¢. What do both cost?",
+      "a": "$5.75",
+      "no": {
+       "80¢": "takes-dollars-for-cents",
+       "$80": "takes-cents-for-dollars"
+      }
+     },
+     {
+      "id": "k1n7n55n40",
+      "show": "Omar has $7 and spends 55¢. How much is left?",
+      "a": "$6.45",
+      "no": {
+       "$7.55": "adds-instead",
+       "$7.45": "one-dollar-off"
+      }
+     },
+     {
+      "id": "k2n7n50n20",
+      "show": "A toy costs $7.20. A card costs 50¢. What do both cost?",
+      "a": "$7.70",
+      "no": {
+       "$7.50": "leaves-the-cents-out",
+       "$6.70": "one-dollar-off"
+      }
+     },
+     {
+      "id": "k3n6n15n45",
+      "show": "Sam has $6.45 and spends 15¢. How much is left?",
+      "a": "$6.30",
+      "no": {
+       "$6.60": "adds-instead",
+       "$7.30": "one-dollar-off"
+      }
+     },
+     {
+      "id": "k0n6n15n75",
+      "show": "A book costs $6. A sticker costs 15¢. What do both cost?",
+      "a": "$6.15",
+      "no": {
+       "$7.15": "one-dollar-off",
+       "$5.15": "one-dollar-off"
+      }
+     },
+     {
+      "id": "k1n7n80n35",
+      "show": "Ben has $7 and spends 80¢. How much is left?",
+      "a": "$6.20",
+      "no": {
+       "$6.80": "writes-the-cents-down",
+       "$5.20": "one-dollar-off"
+      }
+     },
+     {
+      "id": "k2n4n35n40",
+      "show": "A toy costs $4.40. A card costs 35¢. What do both cost?",
+      "a": "$4.75",
+      "no": {
+       "$39.40": "takes-cents-for-dollars",
+       "$5.75": "one-dollar-off"
+      }
+     },
+     {
+      "id": "k3n2n35n70",
+      "show": "Leo has $2.70 and spends 35¢. How much is left?",
+      "a": "$2.35",
+      "no": {
+       "$1.65": "leaves-the-cents-out",
+       "$1.35": "one-dollar-off"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-question-does-it-answer",
+   "can": "fit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Tom has $1. He buys a sticker for 35¢ and a bookmark for 40¢. How much is left?",
+      "k": "75¢",
+      "f": "not yet. 75¢ answers this: how much do the two things cost together? The right answer is 25¢.",
+      "a": "25¢"
+     },
+     {
+      "s": "Rosa has $1. She buys a stamp for 45¢ and a card for 30¢. How much is left?",
+      "k": "25¢",
+      "f": "yes. The two things cost 75¢, and from $1 that leaves 25¢.",
+      "a": "25¢"
+     },
+     {
+      "s": "A kite costs 90¢. Leo has 35¢ and finds 20¢. How much is still missing?",
+      "k": "55¢",
+      "f": "not yet. 55¢ answers this: how much does Leo have now? The right answer is 35¢.",
+      "a": "35¢"
+     },
+     {
+      "s": "A bowl costs 80¢. A cup costs 25¢ less. What do the two cost together?",
+      "k": "55¢",
+      "f": "not yet. 55¢ answers this: what does the cup cost? The right answer is $1.35.",
+      "a": "$1.35"
+     },
+     {
+      "s": "A ball costs 70¢. A top costs 15¢ less. What does the top cost?",
+      "k": "55¢",
+      "f": "yes. 70 − 15 = 55, and the question asks for nothing else.",
+      "a": "55¢"
+     },
+     {
+      "s": "Three stamps cost 20¢ each. Mia pays with $1. What comes back?",
+      "k": "80¢",
+      "f": "not yet. 80¢ answers this: what comes back when Mia buys one stamp? The right answer is 40¢.",
+      "a": "40¢"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read it out twice: {s} | Kim says: {k}",
+   "ask": "ask: is that the answer? | then: what does {k} tell us in this story? | if something is still to do, finish it | answer: {f}",
+   "watch": [
+    {
+     "see": "says it is wrong and starts again from the beginning",
+     "means": "may not see what Kim already has",
+     "next": "ask: what does Kim know now? is anything still to do?"
+    },
+    {
+     "see": "says yes because the sum is right",
+     "means": "may check the sum only, not the question",
+     "next": "read only the last sentence of the story again: does {k} answer it?"
+    },
+    {
+     "see": "says what {k} stands for in the story",
+     "means": "gives each number its meaning",
+     "next": "let your child write a name next to each number"
+    },
+    {
+     "see": "finds {a} in another way",
+     "means": "is right",
+     "next": "ask: which numbers did you meet on your way?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-story-from-the-price-list",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "where you must put two prices together",
+      "ex": "Ana buys the pencil and the card. What does she pay? 35 + 45 = 80, so 80¢"
+     },
+     {
+      "k": "that asks how much more one thing costs than another",
+      "ex": "how much more is the ball than the card? 80 − 45 = 35, so 35¢"
+     },
+     {
+      "k": "where somebody pays with $1 and gets change",
+      "ex": "Ben buys the whistle with $1. What comes back? 100 − 65 = 35, so 35¢"
+     },
+     {
+      "k": "that needs two steps",
+      "ex": "Mia buys the pencil and the card with $1. What comes back? 35 + 45 = 80, 100 − 80 = 20, so 20¢"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write a price list for a made-up shop: pencil 35¢, card 45¢, whistle 65¢, ball 80¢ | the people in the stories are made up too",
+   "ask": "say: make up a story {k} | your child tells it, with a question at the end | you solve it and are wrong once on purpose: can your child catch it? | an example: {ex}",
+   "watch": [
+    {
+     "see": "tells a story without a question",
+     "means": "may think the numbers are enough",
+     "next": "ask: what do you want to know from me?"
+    },
+    {
+     "see": "uses a different kind of story than you asked for",
+     "means": "may still be a good story",
+     "next": "solve it, then ask: how would you change it so that it fits?"
+    },
+    {
+     "see": "checks your wrong answer with the story, not only with the sum",
+     "means": "may ask whether an answer makes sense",
+     "next": "ask: what would you say if I ended up richer after buying?"
+    },
+    {
+     "see": "puts in a price nobody needs",
+     "means": "a good trap",
+     "next": "solve it and say which number you left out"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "finding change, coins": "making-change-simple and making-change-transactions",
+  "stories without money": "subtraction-word-problems-2nd and two-step-word-problems"
+ },
+ "sources": [
+  "https://www.teachingwithkayleeb.com/two-step-word-problems-how-to-best-teach-them-with-addition-and-subtraction-equations/",
+  "https://files.eric.ed.gov/fulltext/ED578875.pdf"
+ ]
+}

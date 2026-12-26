@@ -21,61 +21,77 @@ status: validated
 # Fractions of Sets and Comparing Non-Unit Fractions
 
 ## Core Idea
-A fraction can describe a part of a group (set). For example, 2/3 of 6 objects means 4 objects. Comparing fractions with the same denominator (e.g., 2/4 vs. 3/4) is straightforward: the one with more parts is larger.
+A fraction can tell about a part of a set, so 2/3 of 6 things are 4 things. Of one and the same set, 3/4 is more than 2/4, because you take three groups and not two. With two sets of different size, work out both numbers: 1/2 of 14 is 7, but 3/4 of 8 is only 6. So ask each time: a fraction of how many?
 
 ## How It's Best Learned
-Give the learner 12 counters. They find 1/3 of 12 by sorting the counters into 3 equal groups of 4, then find 2/3 by pushing 2 of the groups together, for 8. Next they find 1/4, 2/4 and 3/4 of 12 (3, 6 and 9) and line the results up, so they see that more fourths means more counters.
+You need 24 paper counters or buttons, paper and a pencil. Counters and buttons are a choking risk for a child under 3 or one who mouths things.
+
+1. Take one set of 12. Find 1/4, 2/4 and 3/4 of it: 3, 6 and 9. The piles grow by one group each time.
+2. Now use two sets. Which is more, 1/2 of 14 or 3/4 of 8? Guess first.
+3. Work out both: 7 and 6.
+4. Find two that are the same. 1/3 of 18 and 3/5 of 10 are both 6.
+5. Make up a pair where the smaller fraction gives the larger pile.
+
+If you are stuck, work out one pile and write its number down. Then do the other. Compare only the two numbers at the end.
 
 ## Common Misconceptions
-- To find 2/3 of 12, you divide 12 by 2. (The denominator sets the number of equal groups, so 12 ÷ 3 = 4 in each group. The numerator says to take 2 of those groups, which is 8.)
+- To find 2/3 of 12, you divide 12 by 2. (The bottom number tells how many equal groups, so 12 ÷ 3 = 4 in each group. The top number says to take 2 of those groups, which is 8.)
 - 2/3 of a set means 2 objects. (It means 2 of 3 equal groups. In a set of 12 objects, that is 8.)
 - 3/4 of 8 and 3/4 of 20 are the same amount. (A fraction of a set depends on the size of the set: 3/4 of 8 is 6, but 3/4 of 20 is 15.)
 
 ## Questions
 
 ```yaml
-- question: "A student says '3/8 is bigger than 3/4 because 8 is bigger than 4.' What misunderstanding does this reveal?"
+- question: "Two sets have 16 counters each. Somebody says: 3/8 of 16 is more than 3/4 of 16, because 8 is more than 4. What is wrong?"
   type: multiple-choice
   options:
-    - "The student forgot to find a common numerator before comparing"
-    - "The student compared the denominators correctly but forgot to consider the numerators"
-    - "The student confused the roles of numerator and denominator — a larger denominator means each piece is smaller, so 3/8 has smaller pieces than 3/4, making 3/8 the lesser fraction"
-    - "The student made an arithmetic error in the comparison"
+    - "Nothing: larger numbers always give the larger pile"
+    - "The top numbers should have been different, so it cannot be compared"
+    - "Eighths are smaller groups than fourths: 6 counters against 12"
+    - "You must first add the 3 and the 8, and then the 3 and the 4, to compare them"
   answer: 2
-  explanation: "This is the most common fraction misconception: treating a larger denominator as meaning a larger fraction. The denominator defines the size of each equal piece — dividing a whole into 8 parts gives smaller pieces than dividing it into 4 parts. So 3/8 means 3 small pieces, while 3/4 means 3 larger pieces. Since the numerators are equal, 3/4 is greater. The denominator is not a count; it is the unit size. Larger denominator = smaller unit size."
+  explanation: "16 ÷ 8 = 2, so three groups are 6. 16 ÷ 4 = 4, so three groups are 12. More groups means smaller groups."
 
-- question: "To find 3/4 of 20, which process correctly applies the two roles of the numerator and denominator?"
+- question: "How do you find 3/4 of 20?"
   type: multiple-choice
   options:
-    - "Multiply 20 × 4, then divide by 3"
-    - "Divide 20 by 3 to form groups, then multiply by 4"
-    - "Divide 20 by 4 (the denominator sets the group size), then multiply by 3 (the numerator picks how many groups): 5 × 3 = 15"
-    - "Subtract 4 from 20 and add 3 to the result"
+    - "20 × 4 = 80, then shared by 3"
+    - "20 ÷ 3, then take 4 of these groups"
+    - "20 ÷ 4 = 5, then 3 groups of 5: 15"
+    - "20 − 4 = 16, and then 3 more are added: 19"
   answer: 2
-  explanation: "The two-step method follows directly from the two roles in a fraction. The denominator (4) tells you how many equal groups to create: 20 ÷ 4 = 5 per group. The numerator (3) tells you how many of those groups to take: 3 × 5 = 15. The denominator acts first as a divisor (it divides the set), and the numerator acts second as a multiplier (it selects how many parts). Option A reverses the roles: 20 × 4 = 80, and 80 ÷ 3 is not even a whole number, so it cannot give 15."
+  explanation: "The 4 tells how many equal groups there are, with 5 in each. The 3 tells how many groups you take, which gives 15."
 
-- question: "When two fractions have the same denominator, the fraction with the larger numerator is always the larger fraction."
+- question: "Two fractions of the same whole have the same bottom number. The one with the larger top number is larger."
   type: true-false
   answer: true
-  explanation: "When denominators match, every piece in both fractions is the same size — the denominator has established an identical unit. The only remaining question is how many of those same-sized pieces each fraction has, which is exactly what the numerator counts. 5/8 > 3/8 because both fractions use eighth-sized pieces, and 5 eighths is more than 3 eighths. This comparison rule — 'same denominator, compare numerators' — is reliable precisely because the unit size is held constant."
+  explanation: "With the same bottom number, all the parts have the same size. So you only count them. 5/8 is more than 3/8, because five of these parts are more than three."
 
-- question: "In a fraction, the denominator tells you how many pieces you have, and the numerator tells you how big each piece is."
+- question: "The bottom number of a fraction tells how many parts you take, and the top number tells how many equal parts there are."
   type: true-false
   answer: false
-  explanation: "This reverses the two roles. The denominator defines the unit — it tells you the size of each equal piece (how many equal parts the whole is divided into). The numerator counts how many of those units you have. Think of it as: denominator = size of piece, numerator = number of pieces. So in 3/4, the 4 means each piece is one-quarter-sized, and the 3 means you have three of those quarter-sized pieces. Keeping these roles distinct is foundational for all future fraction work, including addition and multiplication."
+  explanation: "It is the other way around. In 3/4, the 4 tells that there are 4 equal parts. The 3 tells that you take three of them."
 
-- question: "In the fraction 3/4, what does the denominator (4) tell you, and what does the numerator (3) tell you? How do these two roles work together when you find 3/4 of a set of 20 objects?"
+- question: "What does the 4 tell you in 3/4, and what does the 3 tell you? How do you use both to find 3/4 of 20 things?"
   type: short-answer
-  answer: "The denominator (4) defines the unit — it tells you to divide the set into 4 equal groups, making each group the 'one-fourth' unit. The numerator (3) counts how many of those units you take. Working together on 20 objects: first, 20 ÷ 4 = 5 objects per group (the denominator creates equal groups); then, 3 × 5 = 15 objects (the numerator selects 3 of those groups). The denominator answers 'how big is one part?'; the numerator answers 'how many parts do I want?'"
-  explanation: "This two-role framework is the key insight that makes fractions logical rather than arbitrary. The denominator is always doing a dividing job (setting the unit), and the numerator is always doing a counting job (selecting units). When comparing fractions with equal denominators, the denominator has already fixed the unit — so you only need to compare numerators. When finding a fraction of a set, the denominator divides first, and the numerator multiplies second. Both operations follow from understanding these two distinct roles."
+  answer: "The 4 tells me to make 4 equal groups: 20 ÷ 4 = 5 in each. The 3 tells me to take 3 of these groups: 3 × 5 = 15."
+  explanation: "The bottom number says how many groups. The top number says how many of them you take."
 ```
 
 ## Explainer
 
-You've already worked with fractions of a set — finding 1/3 of 12 marbles by dividing the total into 3 equal groups and taking 1 of them. Now you're extending that to **non-unit fractions**: fractions where the numerator is greater than 1, like 2/3, 3/4, or 5/6. The process is the same — you still divide the set into equal groups first — but now you take more than one group.
+You can find a fraction of a set. The bottom number says how many equal groups to make. The top number says how many of those groups to take.
 
-Here's the two-step method. To find 2/3 of 12: first, the denominator (3) tells you how many equal groups to make — divide 12 into 3 groups of 4. Second, the numerator (2) tells you how many of those groups to take — take 2 groups of 4, which is 8. So 2/3 of 12 = 8. Notice that 1/3 of 12 is 4 (one group), and 2/3 is just double that — 8. The fraction acts like an instruction: split into this many groups, then select this many of them.
+For one and the same set, the larger fraction is more. Take a set of 16. 3/8 of 16 is 6, and 3/4 of 16 is 12.
 
-Comparing fractions with the **same denominator** is now straightforward because the denominator sets the "size" of each piece. If two fractions have the same denominator, every piece is the same size — the only difference is how many pieces you have. So 3/4 vs. 2/4: both use quarter-sized pieces; 3/4 just has one more piece, so it's larger. When denominators match, comparing numerators tells you everything.
+Sets of different size are compared by how many you get. Here is an example. Which is more, 1/2 of 14 or 3/4 of 8?
 
-This rule breaks down when denominators are different, which is why same-denominator comparison is the starting point rather than the whole story. But for now, the key idea to carry forward is that a fraction has two jobs: the **denominator** defines the unit (the size of each equal part), and the **numerator** counts how many of those units you have. Keeping those two roles distinct — size vs. count — is the foundation for all future fraction work.
+For the first pile, make 2 equal groups out of 14. Each group has 7. Take 1 group. That is 7.
+
+For the second pile, make 4 equal groups out of 8. Each group has 2. Take 3 groups. That is 6.
+
+Now compare the two numbers. 7 is more than 6. So 1/2 of 14 is more than 3/4 of 8.
+
+Did that surprise you? 3/4 is the larger fraction, but it was taken from a smaller set. How much you get depends on the fraction and on the size of the set.
+
+So when you compare, ask each time: a fraction of how many? Work out one pile and write its number down. Then work out the other. Compare only the two numbers at the end.

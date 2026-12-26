@@ -19,59 +19,81 @@ status: validated
 # Multi-Step Word Problems
 
 ## Core Idea
-Solve problems requiring multiple operations. Read carefully, identify what's given and what to find, break into steps, solve each step, and check. Example: 'Sarah has 25 apples. She buys 18 more. Then gives 20 to a friend. How many left?'
+Some stories need two sums, one after the other. The first answer is not the end: it is a number that the second sum needs. Ask first what you must find out before you can answer. Some stories do not tell enough, and some tell more than you need.
 
 ## How It's Best Learned
-Draw pictures or use objects to model. Write equations for each step. Verify reasonableness.
+1. Read the story to the end. Cover the numbers and tell what happens.
+2. Say the question in your own words.
+3. Ask what you must find out first, and write it as a question.
+4. Do the first sum and write what the number counts, such as 43 shells.
+5. Do the second sum.
+6. Read the question again. Did you answer it? Can it be right?
+7. Write your own story for 45 + 18 and then − 20.
+
+If you are stuck, draw a bar or a line and show each thing that happens.
 
 ## Common Misconceptions
-Not reading carefully; performing wrong operations; forgetting a step; not checking.
+- You may stop after the first sum. The number is right, but it is not what was asked.
+- You may go by one word. Sam has 38 stamps, 9 more than Omar. Omar has 38 − 9 = 29, not 47.
+- You may use every number. If a story asks how heavy two bags are, the weight of the table does not matter.
+- You may start to add although something is not told. A pen was bought, but the price is missing.
+- You may think that the steps must always stay in order. + 38 and − 15 give the same end either way. Only the story can forbid it: a bus with 20 people cannot let 35 get off.
 
 ## Questions
 
 ```yaml
-- question: "A school had 125 students. Then 38 new students joined. Then 15 students moved away. A student writes the equation 125 − 38 + 15. What is wrong?"
+- question: "A school has 125 children. 38 come, then 15 leave. Which sum fits?"
   type: multiple-choice
   options:
-    - "Nothing — addition and subtraction can be done in any order."
-    - "The operations are reversed: students joining should be addition (+38), and students moving away should be subtraction (−15). The correct expression is 125 + 38 − 15."
-    - "This problem requires multiplication, not addition and subtraction."
-    - "You cannot mix addition and subtraction in the same equation."
-  answer: 1
-  explanation: "Reading carefully reveals what each event means as an operation. Students 'joining' increases the total (addition). Students 'moving away' decreases the total (subtraction). Writing 125 − 38 + 15 reverses those operations, giving 102 instead of the correct answer 148. This is a reading error, not an arithmetic error — the key skill in multi-step problems is correctly translating each event into the right operation before calculating."
+    - "125 − 38 + 15"
+    - "125 − 38 − 15"
+    - "125 + 38 + 15"
+    - "125 + 38 − 15"
+  answer: 3
+  explanation: "38 come, so there are more: 163. 15 leave, so there are fewer: 148."
 
-- question: "Why should you write down an intermediate answer after completing each step in a multi-step problem?"
+- question: "Ana has 64 cards. Leo has 18 fewer. How many do they have together? What must you find out first?"
   type: multiple-choice
   options:
-    - "Because the rules of arithmetic require it."
-    - "Because the answer from one step becomes the starting number for the next step — recording it creates a clear handoff and a checkpoint where you can verify reasonableness before continuing."
-    - "Because teachers want to see your work written out."
-    - "Because each step's answer is a final answer to a separate problem."
-  answer: 1
-  explanation: "In multi-step problems, the output of one step is the input of the next. Recording the intermediate answer makes that handoff explicit and gives you a natural checkpoint: does this intermediate value make sense before I proceed? Students who try to chain all steps in their head in one go frequently lose track and make errors that are hard to locate."
+    - "how many cards Ana has at the start"
+    - "how many cards Ana would have without 18 of them and Leo"
+    - "how many cards Leo has"
+    - "how much 64 + 18 is"
+  answer: 2
+  explanation: "You need Leo first: 64 − 18 = 46. Then 64 + 46 = 110 cards together."
 
-- question: "In a multi-step word problem, checking whether your final answer is reasonable can catch errors where you used the right arithmetic but applied the operations in the wrong order."
+- question: "Ben has 48 cards, gets 12 and gives 20 away. The answer 80 can be right."
   type: true-false
-  answer: true
-  explanation: "A reasonableness check is the last line of defense against procedural errors. If a problem involves a student who started with 48 cards, gained some, then gave some away, an answer of 200 is obviously unreasonable given the numbers involved — even if the individual arithmetic steps were correct. Reasonableness checking catches order-of-operations errors that the arithmetic itself won't flag."
+  answer: false
+  explanation: "He gave away more than he got. So he must have fewer than 48. 48 + 12 = 60, and 60 − 20 = 40. The 80 comes from adding all three."
 
 - question: "A multi-step word problem always requires exactly two steps — one addition and one subtraction."
   type: true-false
   answer: false
-  explanation: "Multi-step problems can have any number of steps, and the operations can be any combination of addition and subtraction (or, in later grades, multiplication and division). The defining feature is simply that the problem cannot be solved with a single operation. The number and type of steps depends entirely on the events described in the problem."
+  explanation: "A story can have two steps or more, with plus or minus in any order. Both steps can be plus, as in 45 + 12 + 8."
 
-- question: "How do you decide which operation (addition or subtraction) to use for each step in a multi-step word problem?"
+- question: "Sam has 38 stamps. That is 9 more than Omar has. Why is 38 + 9 wrong for Omar?"
   type: short-answer
-  answer: "Look at what is happening in each event of the story. If something is being gained, added, combined, or increased — use addition. If something is being lost, used up, given away, or decreased — use subtraction. Reading each sentence and asking 'does this make the total bigger or smaller?' helps assign the right operation before calculating. Drawing a quick picture of each event can also make it visible whether the amount is growing or shrinking."
-  explanation: "This is the translation skill at the heart of word problems. The arithmetic itself is straightforward; the challenge is mapping real-world language ('joined,' 'spent,' 'gave away') onto mathematical operations. Building this careful, event-by-event reading habit is what makes multi-step problems consistently solvable."
+  answer: "Sam has more, so Omar has fewer. Omar has 38 − 9 = 29. The word more tells about Sam, not about Omar."
+  explanation: "Check: Omar has 29, and 9 more are 38. That is what Sam has."
 ```
 
 ## Explainer
 
-A **multi-step word problem** is really just a story where something changes more than once, and your job is to track all those changes accurately. You already know how to add and subtract multi-digit numbers — the new challenge is figuring out *which* operations to perform, *in what order*, and *why*. The arithmetic itself is not the hard part; the hard part is translating a real-world situation into a sequence of math steps.
+Here is a story. Mia has 45 shells, finds 18 more and gives 20 away. How many does she have now?
 
-Here is how to approach any multi-step problem systematically. First, read the whole problem before writing anything. Understand what is happening: who has what, what changes, and what you ultimately need to find. Then re-read and identify the **known quantities** (the numbers the problem gives you) and the **unknown** (what you are solving for). In the example "Sarah has 25 apples. She buys 18 more. Then gives 20 to a friend. How many left?" — the knowns are 25, 18, and 20; the unknown is the final count. Notice that three separate events happen, so three separate calculations are needed.
+Two things happen, so there are two sums. 45 + 18 = 63, then 63 − 20 = 43. 63 is the number in the middle. It is not the answer.
 
-Now break the story into **individual steps**, one event at a time. Step 1: Sarah starts with 25 and gains 18, so 25 + 18 = 43. Step 2: she gives away 20, so 43 − 20 = 23. Each step produces an intermediate answer that feeds into the next step — the output of step 1 becomes the input of step 2. Writing a separate equation for each step, rather than cramming everything into one line, makes it much easier to track your work and catch errors. Drawing a quick picture or a "before/after" diagram also helps you see whether you should be adding (something is gained) or subtracting (something is lost or given away).
+Sometimes the middle question is hidden. Ana has 64 cards and Leo has 18 fewer. How many do they have together? First you need Leo's cards: 64 − 18 = 46. Then 64 + 46 = 110.
 
-Finally, always **check your answer for reasonableness**. Before you commit to "23 apples," ask: does that make sense? Sarah started with 25, gained some, then gave some away. Ending with fewer than 25 is plausible. Ending with, say, 200 would not make sense given the numbers in the problem. Checking reasonableness catches the most common error — using the right arithmetic but in the wrong order — and it is a habit that makes you a stronger problem-solver at every level of mathematics.
+There may be two ways. A ribbon is 150 inches long, and 48 inches are cut off, then 37. You can take them away one after the other, or add 48 + 37 = 85 first. Both end at 65.
+
+Words can fool you. "9 more" does not always mean plus. Ask who has more.
+
+Count what you need, not the numbers you see. A story may tell the weight of the table when nobody asks for it.
+
+Sometimes a number is missing. Leo has 60 cents and buys a pen. How much is left? Nobody can know without the price.
+
+Could the answer be right? Mia found 18 and gave 20, so she must have 2 fewer than at the start. 45 − 2 = 43.
+
+The end is the same if you give first and find later, as long as there is enough to give.

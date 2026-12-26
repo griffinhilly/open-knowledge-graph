@@ -1,0 +1,155 @@
+{
+ "title": "Making your own rhythm patterns",
+ "intro": "Your child is learning to make music by choosing sounds and silences and their order. Any sound maker, voice, body or hand will do, and a beat can be shown so that nobody has to hear it.",
+ "errors": {
+  "misses-the-change": {
+   "means": "Your child may have compared only the beginning.",
+   "next": "Go step by step with two fingers, one on each part."
+  },
+  "sees-a-change-that-is-not-there": {
+   "means": "Your child may have slipped by one place.",
+   "next": "Put one part under the other."
+  },
+  "looks-at-the-wrong-end": {
+   "means": "Your child may have noticed only that the two parts share a piece.",
+   "next": "Ask, \"Is the first sound the same?\""
+  },
+  "wrong-group": {
+   "means": "This may be a guess.",
+   "next": "Compare the first sound, then the last."
+  },
+  "forgets-one-rule": {
+   "means": "Your child may be keeping one rule and not the other. Two rules at once are a lot.",
+   "next": "Check one rule, then go back for the other."
+  },
+  "does-not-add-up": {
+   "means": "The rhythm keeps both rules but has five beats. Your child may have counted sounds and not beats.",
+   "next": "Write 2 over each long one and 1 over the others."
+  }
+ },
+ "tasks": {
+  "again-or-new": {
+   "title": "Again or new?",
+   "about": "This checks whether your child can tell if a second part repeats, ends in another way or begins anew."
+  },
+  "which-one-keeps-the-rule": {
+   "title": "Keep the rule",
+   "about": "This checks whether your child can find the pattern that keeps to a rule."
+  },
+  "again-again-change-again": {
+   "title": "Again, again, change",
+   "materials": "Paper and pencil.",
+   "setup": "The plan is {plan}, and the sounds are {with}.",
+   "say": "\"Make up a short pattern that you can remember. We call it A. Make up another one that is different. We call it B. Now play the plan.\" Listen, watch or feel. Ask, \"Would you like B to come later, or more often? Change the plan if you like. Draw your own signs for A and B, so you find it again tomorrow.\"",
+   "watch": [
+    {
+     "see": "Invents a sound that is not on the list.",
+     "means": "That is composing.",
+     "next": "Ask how it should be written."
+    },
+    {
+     "see": "Plays A a little differently each time.",
+     "means": "The pattern may be too long to remember.",
+     "next": "Make it shorter."
+    },
+    {
+     "see": "Wants to play it over and over.",
+     "means": "The piece is becoming firm.",
+     "next": "Be the audience."
+    },
+    {
+     "see": "Says, \"I cannot do music.\"",
+     "means": "Your child may have heard that said.",
+     "next": "Say, \"Choose two sounds. That is the first step.\""
+    }
+   ],
+   "safety": "Play softly and not close to anybody’s ear."
+  },
+  "one-change-two-versions": {
+   "title": "One change, two versions",
+   "materials": "Your child's pattern from before, or a new one.",
+   "setup": "The one change is this: {what}.",
+   "say": "\"Play your pattern as it is. Then play it with this one change. Play both again. Which one do you like for the beginning, and which for the end? Why?\" Keep both, and write or draw them side by side. Your child may ask somebody else, but your child decides.",
+   "watch": [
+    {
+     "see": "Likes the first one better.",
+     "means": "Trying the change was still worth it.",
+     "next": "Ask, \"What did the change take away?\""
+    },
+    {
+     "see": "Changes many things at once.",
+     "means": "Your child has many ideas.",
+     "next": "Say, \"One now, the next one after it.\""
+    },
+    {
+     "see": "Has no reason and says it is just nicer.",
+     "means": "That is allowed.",
+     "next": "Ask, \"Is it more calm or more funny?\""
+    }
+   ],
+   "safety": "Play softly and not close to anybody’s ear."
+  },
+  "can-somebody-else-play-it": {
+   "title": "Can somebody else play it?",
+   "materials": "Paper, and pencils or crayons.",
+   "setup": "Your child writes down their own pattern with {sign}.",
+   "say": "Somebody else plays it from the paper, without a hint. Ask your child to listen or watch: \"Is it what you meant?\" Where it went another way, ask, \"What was missing on the paper?\" Your child changes the paper, not the player. Sometimes the mistake is nicer. Ask whether to keep it.",
+   "watch": [
+    {
+     "see": "Adds a sign for how long or how soft.",
+     "means": "Your child is thinking of the player.",
+     "next": "Ask, \"How does the player know how fast?\""
+    },
+    {
+     "see": "Explains it by voice.",
+     "means": "The paper does not say it yet.",
+     "next": "Say, \"Put into a sign what you just told me.\""
+    },
+    {
+     "see": "Is cross with the player.",
+     "means": "The piece matters to your child.",
+     "next": "Say, \"The paper is still being mended. Nobody did wrong.\""
+    }
+   ],
+   "safety": "Play softly and not close to anybody’s ear. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "again": "There are two parts of a rhythm, with a / between them. What does the second part do? Tap one. Then tap the check mark.",
+  "again.same": "Each sound is the same, in the same order.",
+  "again.start": "The first sounds are the same, but the last one is not.",
+  "again.nw": "The very first sound is different.",
+  "rule.r0": "A long sound lasts two beats. A short sound and a rest last one beat each. Which rhythm keeps to this plan? Tap one. Then tap the check mark.",
+  "rule.r0.why": "It fits both rules and fills four beats. A long one counts two, a short one and a rest count one each.",
+  "rule.r1": "A long sound lasts two beats. A short sound and a rest last one beat each. Which rhythm keeps to this plan? Tap one. Then tap the check mark.",
+  "rule.r1.why": "It fits both rules and fills four beats. A long one counts two, a short one and a rest count one each.",
+  "rule.r2": "A long sound lasts two beats. A short sound and a rest last one beat each. Which rhythm keeps to this plan? Tap one. Then tap the check mark.",
+  "rule.r2.why": "It fits both rules and fills four beats. A long one counts two, a short one and a rest count one each.",
+  "rule.r3": "A long sound lasts two beats. A short sound and a rest last one beat each. Which rhythm keeps to this plan? Tap one. Then tap the check mark.",
+  "rule.r3.why": "It fits both rules and fills four beats. A long one counts two, a short one and a rest count one each.",
+  "rule.r4": "A long sound lasts two beats. A short sound and a rest last one beat each. Which rhythm keeps to this plan? Tap one. Then tap the check mark.",
+  "rule.r4.why": "It fits both rules and fills four beats. A long one counts two, a short one and a rest count one each.",
+  "rule.r5": "A long sound lasts two beats. A short sound and a rest last one beat each. Which rhythm keeps to this plan? Tap one. Then tap the check mark.",
+  "rule.r5.why": "It fits both rules and fills four beats. A long one counts two, a short one and a rest count one each.",
+  "rule.r6": "A long sound lasts two beats. A short sound and a rest last one beat each. Which rhythm keeps to this plan? Tap one. Then tap the check mark.",
+  "rule.r6.why": "It fits both rules and fills four beats. A long one counts two, a short one and a rest count one each.",
+  "rule.r7": "A long sound lasts two beats. A short sound and a rest last one beat each. Which rhythm keeps to this plan? Tap one. Then tap the check mark.",
+  "rule.r7.why": "It fits both rules and fills four beats. A long one counts two, a short one and a rest count one each.",
+  "rule.r8": "A long sound lasts two beats. A short sound and a rest last one beat each. Which rhythm keeps to this plan? Tap one. Then tap the check mark.",
+  "rule.r8.why": "It fits both rules and fills four beats. A long one counts two, a short one and a rest count one each.",
+  "rule.r9": "A long sound lasts two beats. A short sound and a rest last one beat each. Which rhythm keeps to this plan? Tap one. Then tap the check mark.",
+  "rule.r9.why": "It fits both rules and fills four beats. A long one counts two, a short one and a rest count one each.",
+  "rule.r10": "A long sound lasts two beats. A short sound and a rest last one beat each. Which rhythm keeps to this plan? Tap one. Then tap the check mark.",
+  "rule.r10.why": "It fits both rules and fills four beats. A long one counts two, a short one and a rest count one each.",
+  "rule.r11": "A long sound lasts two beats. A short sound and a rest last one beat each. Which rhythm keeps to this plan? Tap one. Then tap the check mark.",
+  "rule.r11.why": "It fits both rules and fills four beats. A long one counts two, a short one and a rest count one each.",
+  "rule.r12": "A long sound lasts two beats. A short sound and a rest last one beat each. Which rhythm keeps to this plan? Tap one. Then tap the check mark.",
+  "rule.r12.why": "It fits both rules and fills four beats. A long one counts two, a short one and a rest count one each.",
+  "rule.r13": "A long sound lasts two beats. A short sound and a rest last one beat each. Which rhythm keeps to this plan? Tap one. Then tap the check mark.",
+  "rule.r13.why": "It fits both rules and fills four beats. A long one counts two, a short one and a rest count one each.",
+  "rule.r14": "A long sound lasts two beats. A short sound and a rest last one beat each. Which rhythm keeps to this plan? Tap one. Then tap the check mark.",
+  "rule.r14.why": "It fits both rules and fills four beats. A long one counts two, a short one and a rest count one each.",
+  "rule.r15": "A long sound lasts two beats. A short sound and a rest last one beat each. Which rhythm keeps to this plan? Tap one. Then tap the check mark.",
+  "rule.r15.why": "It fits both rules and fills four beats. A long one counts two, a short one and a rest count one each."
+ }
+}

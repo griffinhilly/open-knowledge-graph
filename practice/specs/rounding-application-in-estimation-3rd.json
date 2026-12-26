@@ -1,0 +1,1178 @@
+{
+ "topic": "rounding-application-in-estimation-3rd",
+ "understand": {
+  "first": "round first, then add or take away; an exact answer that is rounded afterwards checks nothing",
+  "close": "an estimate is close, not equal; a large gap means that something went wrong",
+  "way": "both up: the sum is too high; both down: too low; one up and one down: compare the changes",
+  "limit": "a wrong answer that is close slips through"
+ },
+ "can": {
+  "round": {
+   "claim": "produce",
+   "does": "adds and takes away full tens"
+  },
+  "fit": {
+   "claim": "recognize",
+   "does": "finds the sum in which both numbers are rounded to tens"
+  },
+  "high": {
+   "claim": "explain",
+   "does": "tells whether an estimate is too high or too low"
+  },
+  "check": {
+   "claim": "explain",
+   "does": "uses an estimate to catch a wrong answer"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "estimates in a real question"
+  }
+ },
+ "errors": {
+  "forgets-the-broken-ten": {
+   "looks": "opens a ten and still counts it",
+   "suggests": "may forget that a ten was used",
+   "next": "cross out the ten when it is opened and write what is left"
+  },
+  "forgets-the-new-ten": {
+   "looks": "leaves out the ten that came from the ones, or the hundred that came from the tens",
+   "suggests": "may write only the last digit of each column and lose the rest",
+   "next": "do it with tens and ones drawn: where did the ten ones go?"
+  },
+  "misses-a-difference": {
+   "looks": "says it is the same though it is not",
+   "suggests": "may not compare how much each number changed",
+   "next": "write beside each number how much was added or taken"
+  },
+  "other-sum": {
+   "looks": "adds for take away, or the other way round",
+   "suggests": "may not look at the sign",
+   "next": "say the sum aloud before starting"
+  },
+  "rounds-both-the-wrong-way": {
+   "looks": "rounds both numbers to the farther ten",
+   "suggests": "may just write a zero for the last digit, or always go up",
+   "next": "round each number alone first and write it down"
+  },
+  "rounds-one-the-wrong-way": {
+   "looks": "rounds one of the numbers to the farther ten",
+   "suggests": "may always go up or always go down",
+   "next": "round each number alone first and write it down"
+  },
+  "rounds-to-hundreds": {
+   "looks": "rounds to hundreds, not to tens",
+   "suggests": "may have read the question too fast",
+   "next": "ask: which two tens is the number between?"
+  },
+  "smaller-from-larger": {
+   "looks": "takes the small digit from the large one, whichever stands on top",
+   "suggests": "may think that the top digit always has enough",
+   "next": "ask: you have 3 ones and must give 7; what can you do?"
+  },
+  "stops-at-one-number": {
+   "looks": "looks at only one of the two numbers",
+   "suggests": "may forget that the second one was rounded too",
+   "next": "write beside each number how much was added or taken"
+  },
+  "thinks-an-estimate-always-differs": {
+   "looks": "does not see that the two changes cancel",
+   "suggests": "may think that an estimate is never exact",
+   "next": "write beside each number how much was added or taken"
+  },
+  "turns-high-and-low-round": {
+   "looks": "says too high for too low, or the other way round",
+   "suggests": "may know that both were rounded, but not which way",
+   "next": "ask: did the first number go up or down? and the second?"
+  },
+  "writes-both-digits": {
+   "looks": "writes a number such as 12 in one column",
+   "suggests": "may not know that a column holds just one digit",
+   "next": "ask: how many tens and ones is 12?"
+  },
+  "wrong-group": {
+   "looks": "picks a group that does not fit",
+   "suggests": "may be guessing, or may not know yet what the question means",
+   "next": "say in your own words what the question asks, then try one easy number"
+  }
+ },
+ "tasks": [
+  {
+   "id": "add-the-round-numbers",
+   "can": "round",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "params": {
+    "op": [
+     "+",
+     "-"
+    ],
+    "a": [
+     4,
+     38
+    ],
+    "b": [
+     3,
+     29
+    ],
+    "of10": 10,
+    "max": 600
+   },
+   "items": 8
+  },
+  {
+   "id": "which-estimate-fits",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "fit",
+    "items": [
+     {
+      "id": "s0",
+      "show": "671 − 279",
+      "a": "670 − 280 = 390",
+      "no": {
+       "680 − 270 = 410": "rounds-both-the-wrong-way",
+       "680 − 280 = 400": "rounds-one-the-wrong-way"
+      }
+     },
+     {
+      "id": "s1",
+      "show": "609 + 177",
+      "a": "610 + 180 = 790",
+      "no": {
+       "600 + 170 = 770": "rounds-both-the-wrong-way",
+       "600 + 200 = 800": "rounds-to-hundreds"
+      }
+     },
+     {
+      "id": "s2",
+      "show": "686 − 257",
+      "a": "690 − 260 = 430",
+      "no": {
+       "680 − 260 = 420": "rounds-one-the-wrong-way",
+       "700 − 300 = 400": "rounds-to-hundreds"
+      }
+     },
+     {
+      "id": "s3",
+      "show": "341 + 174",
+      "a": "340 + 170 = 510",
+      "no": {
+       "350 + 170 = 520": "rounds-one-the-wrong-way",
+       "350 + 180 = 530": "rounds-both-the-wrong-way"
+      }
+     },
+     {
+      "id": "s4",
+      "show": "672 − 194",
+      "a": "670 − 190 = 480",
+      "no": {
+       "670 − 200 = 470": "rounds-one-the-wrong-way",
+       "680 − 190 = 490": "rounds-one-the-wrong-way"
+      }
+     },
+     {
+      "id": "s5",
+      "show": "639 + 133",
+      "a": "640 + 130 = 770",
+      "no": {
+       "600 + 100 = 700": "rounds-to-hundreds",
+       "630 + 130 = 760": "rounds-one-the-wrong-way"
+      }
+     },
+     {
+      "id": "s6",
+      "show": "686 − 219",
+      "a": "690 − 220 = 470",
+      "no": {
+       "690 − 210 = 480": "rounds-one-the-wrong-way",
+       "700 − 200 = 500": "rounds-to-hundreds"
+      }
+     },
+     {
+      "id": "s7",
+      "show": "573 + 238",
+      "a": "570 + 240 = 810",
+      "no": {
+       "570 + 230 = 800": "rounds-one-the-wrong-way",
+       "580 + 240 = 820": "rounds-one-the-wrong-way"
+      }
+     },
+     {
+      "id": "s8",
+      "show": "658 − 243",
+      "a": "660 − 240 = 420",
+      "no": {
+       "650 − 240 = 410": "rounds-one-the-wrong-way",
+       "650 − 250 = 400": "rounds-both-the-wrong-way"
+      }
+     },
+     {
+      "id": "s9",
+      "show": "513 + 268",
+      "a": "510 + 270 = 780",
+      "no": {
+       "520 + 270 = 790": "rounds-one-the-wrong-way",
+       "500 + 300 = 800": "rounds-to-hundreds"
+      }
+     },
+     {
+      "id": "s10",
+      "show": "632 − 163",
+      "a": "630 − 160 = 470",
+      "no": {
+       "630 − 170 = 460": "rounds-one-the-wrong-way",
+       "640 − 160 = 480": "rounds-one-the-wrong-way"
+      }
+     },
+     {
+      "id": "s11",
+      "show": "509 + 119",
+      "a": "510 + 120 = 630",
+      "no": {
+       "500 + 120 = 620": "rounds-one-the-wrong-way",
+       "500 + 100 = 600": "rounds-to-hundreds"
+      }
+     },
+     {
+      "id": "s12",
+      "show": "293 − 128",
+      "a": "290 − 130 = 160",
+      "no": {
+       "300 − 100 = 200": "rounds-to-hundreds",
+       "300 − 120 = 180": "rounds-both-the-wrong-way"
+      }
+     },
+     {
+      "id": "s13",
+      "show": "627 + 144",
+      "a": "630 + 140 = 770",
+      "no": {
+       "620 + 140 = 760": "rounds-one-the-wrong-way",
+       "630 + 150 = 780": "rounds-one-the-wrong-way"
+      }
+     },
+     {
+      "id": "s14",
+      "show": "234 − 161",
+      "a": "230 − 160 = 70",
+      "no": {
+       "230 − 170 = 60": "rounds-one-the-wrong-way",
+       "200 − 200 = 0": "rounds-to-hundreds"
+      }
+     },
+     {
+      "id": "s15",
+      "show": "321 + 151",
+      "a": "320 + 150 = 470",
+      "no": {
+       "330 + 150 = 480": "rounds-one-the-wrong-way",
+       "300 + 200 = 500": "rounds-to-hundreds"
+      }
+     },
+     {
+      "id": "s16",
+      "show": "634 − 261",
+      "a": "630 − 260 = 370",
+      "no": {
+       "600 − 300 = 300": "rounds-to-hundreds",
+       "640 − 260 = 380": "rounds-one-the-wrong-way"
+      }
+     },
+     {
+      "id": "s17",
+      "show": "546 + 247",
+      "a": "550 + 250 = 800",
+      "no": {
+       "540 + 250 = 790": "rounds-one-the-wrong-way",
+       "500 + 200 = 700": "rounds-to-hundreds"
+      }
+     },
+     {
+      "id": "s18",
+      "show": "322 − 136",
+      "a": "320 − 140 = 180",
+      "no": {
+       "330 − 140 = 190": "rounds-one-the-wrong-way",
+       "300 − 100 = 200": "rounds-to-hundreds"
+      }
+     },
+     {
+      "id": "s19",
+      "show": "568 + 219",
+      "a": "570 + 220 = 790",
+      "no": {
+       "560 + 210 = 770": "rounds-both-the-wrong-way",
+       "600 + 200 = 800": "rounds-to-hundreds"
+      }
+     },
+     {
+      "id": "s20",
+      "show": "328 − 257",
+      "a": "330 − 260 = 70",
+      "no": {
+       "320 − 260 = 60": "rounds-one-the-wrong-way",
+       "300 − 300 = 0": "rounds-to-hundreds"
+      }
+     },
+     {
+      "id": "s21",
+      "show": "311 + 141",
+      "a": "310 + 140 = 450",
+      "no": {
+       "320 + 150 = 470": "rounds-both-the-wrong-way",
+       "320 + 140 = 460": "rounds-one-the-wrong-way"
+      }
+     },
+     {
+      "id": "s22",
+      "show": "412 − 284",
+      "a": "410 − 280 = 130",
+      "no": {
+       "400 − 300 = 100": "rounds-to-hundreds",
+       "420 − 280 = 140": "rounds-one-the-wrong-way"
+      }
+     },
+     {
+      "id": "s23",
+      "show": "308 + 216",
+      "a": "310 + 220 = 530",
+      "no": {
+       "300 + 210 = 510": "rounds-both-the-wrong-way",
+       "300 + 220 = 520": "rounds-one-the-wrong-way"
+      }
+     },
+     {
+      "id": "s24",
+      "show": "454 − 133",
+      "a": "450 − 130 = 320",
+      "no": {
+       "500 − 100 = 400": "rounds-to-hundreds",
+       "460 − 130 = 330": "rounds-one-the-wrong-way"
+      }
+     },
+     {
+      "id": "s25",
+      "show": "639 + 261",
+      "a": "640 + 260 = 900",
+      "no": {
+       "630 + 260 = 890": "rounds-one-the-wrong-way",
+       "640 + 270 = 910": "rounds-one-the-wrong-way"
+      }
+     },
+     {
+      "id": "s26",
+      "show": "409 − 141",
+      "a": "410 − 140 = 270",
+      "no": {
+       "400 − 150 = 250": "rounds-both-the-wrong-way",
+       "400 − 140 = 260": "rounds-one-the-wrong-way"
+      }
+     },
+     {
+      "id": "s27",
+      "show": "674 + 289",
+      "a": "670 + 290 = 960",
+      "no": {
+       "680 + 290 = 970": "rounds-one-the-wrong-way",
+       "700 + 300 = 1,000": "rounds-to-hundreds"
+      }
+     },
+     {
+      "id": "s28",
+      "show": "538 − 257",
+      "a": "540 − 260 = 280",
+      "no": {
+       "500 − 300 = 200": "rounds-to-hundreds",
+       "540 − 250 = 290": "rounds-one-the-wrong-way"
+      }
+     },
+     {
+      "id": "s29",
+      "show": "387 + 176",
+      "a": "390 + 180 = 570",
+      "no": {
+       "380 + 180 = 560": "rounds-one-the-wrong-way",
+       "380 + 170 = 550": "rounds-both-the-wrong-way"
+      }
+     },
+     {
+      "id": "s30",
+      "show": "541 − 287",
+      "a": "540 − 290 = 250",
+      "no": {
+       "550 − 290 = 260": "rounds-one-the-wrong-way",
+       "550 − 280 = 270": "rounds-both-the-wrong-way"
+      }
+     },
+     {
+      "id": "s31",
+      "show": "263 + 186",
+      "a": "260 + 190 = 450",
+      "no": {
+       "260 + 180 = 440": "rounds-one-the-wrong-way",
+       "300 + 200 = 500": "rounds-to-hundreds"
+      }
+     },
+     {
+      "id": "s32",
+      "show": "638 − 191",
+      "a": "640 − 190 = 450",
+      "no": {
+       "630 − 190 = 440": "rounds-one-the-wrong-way",
+       "630 − 200 = 430": "rounds-both-the-wrong-way"
+      }
+     },
+     {
+      "id": "s33",
+      "show": "408 + 173",
+      "a": "410 + 170 = 580",
+      "no": {
+       "400 + 200 = 600": "rounds-to-hundreds",
+       "410 + 180 = 590": "rounds-one-the-wrong-way"
+      }
+     },
+     {
+      "id": "s34",
+      "show": "558 − 118",
+      "a": "560 − 120 = 440",
+      "no": {
+       "550 − 120 = 430": "rounds-one-the-wrong-way",
+       "600 − 100 = 500": "rounds-to-hundreds"
+      }
+     },
+     {
+      "id": "s35",
+      "show": "629 + 146",
+      "a": "630 + 150 = 780",
+      "no": {
+       "600 + 100 = 700": "rounds-to-hundreds",
+       "620 + 150 = 770": "rounds-one-the-wrong-way"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "too-high-or-too-low",
+   "can": "high",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "high",
+    "groups": {
+     "high": "too high",
+     "low": "too low",
+     "same": "just the same"
+    },
+    "items": [
+     {
+      "t": "78 + 92",
+      "g": "same",
+      "e": {
+       "high": "thinks-an-estimate-always-differs",
+       "low": "thinks-an-estimate-always-differs"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "86 + 96",
+      "g": "high",
+      "e": {
+       "low": "turns-high-and-low-round",
+       "same": "misses-a-difference"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "86 + 81",
+      "g": "high",
+      "e": {
+       "low": "stops-at-one-number",
+       "same": "misses-a-difference"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "99 + 44",
+      "g": "low",
+      "e": {
+       "high": "stops-at-one-number",
+       "same": "misses-a-difference"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "33 + 78",
+      "g": "low",
+      "e": {
+       "high": "stops-at-one-number",
+       "same": "misses-a-difference"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "59 + 39",
+      "g": "high",
+      "e": {
+       "low": "turns-high-and-low-round",
+       "same": "misses-a-difference"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "32 + 89",
+      "g": "low",
+      "e": {
+       "high": "stops-at-one-number",
+       "same": "misses-a-difference"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "26 + 97",
+      "g": "high",
+      "e": {
+       "low": "turns-high-and-low-round",
+       "same": "misses-a-difference"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "71 + 78",
+      "g": "high",
+      "e": {
+       "low": "stops-at-one-number",
+       "same": "misses-a-difference"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "99 + 41",
+      "g": "same",
+      "e": {
+       "high": "thinks-an-estimate-always-differs",
+       "low": "thinks-an-estimate-always-differs"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "22 + 88",
+      "g": "same",
+      "e": {
+       "high": "thinks-an-estimate-always-differs",
+       "low": "thinks-an-estimate-always-differs"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "29 + 28",
+      "g": "high",
+      "e": {
+       "low": "turns-high-and-low-round",
+       "same": "misses-a-difference"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "51 + 97",
+      "g": "high",
+      "e": {
+       "low": "stops-at-one-number",
+       "same": "misses-a-difference"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "62 + 77",
+      "g": "high",
+      "e": {
+       "low": "stops-at-one-number",
+       "same": "misses-a-difference"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "96 + 46",
+      "g": "high",
+      "e": {
+       "low": "turns-high-and-low-round",
+       "same": "misses-a-difference"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "58 + 84",
+      "g": "low",
+      "e": {
+       "high": "stops-at-one-number",
+       "same": "misses-a-difference"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "21 + 31",
+      "g": "low",
+      "e": {
+       "high": "turns-high-and-low-round",
+       "same": "misses-a-difference"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "79 + 56",
+      "g": "high",
+      "e": {
+       "low": "turns-high-and-low-round",
+       "same": "misses-a-difference"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "73 + 91",
+      "g": "low",
+      "e": {
+       "high": "turns-high-and-low-round",
+       "same": "misses-a-difference"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "31 + 53",
+      "g": "low",
+      "e": {
+       "high": "turns-high-and-low-round",
+       "same": "misses-a-difference"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "86 + 57",
+      "g": "high",
+      "e": {
+       "low": "turns-high-and-low-round",
+       "same": "misses-a-difference"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "24 + 29",
+      "g": "low",
+      "e": {
+       "high": "stops-at-one-number",
+       "same": "misses-a-difference"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "93 + 34",
+      "g": "low",
+      "e": {
+       "high": "turns-high-and-low-round",
+       "same": "misses-a-difference"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "72 + 34",
+      "g": "low",
+      "e": {
+       "high": "turns-high-and-low-round",
+       "same": "misses-a-difference"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "29 + 23",
+      "g": "low",
+      "e": {
+       "high": "stops-at-one-number",
+       "same": "misses-a-difference"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "21 + 48",
+      "g": "high",
+      "e": {
+       "low": "stops-at-one-number",
+       "same": "misses-a-difference"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "47 + 27",
+      "g": "high",
+      "e": {
+       "low": "turns-high-and-low-round",
+       "same": "misses-a-difference"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "81 + 69",
+      "g": "same",
+      "e": {
+       "high": "thinks-an-estimate-always-differs",
+       "low": "thinks-an-estimate-always-differs"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "71 + 74",
+      "g": "low",
+      "e": {
+       "high": "turns-high-and-low-round",
+       "same": "misses-a-difference"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "64 + 32",
+      "g": "low",
+      "e": {
+       "high": "turns-high-and-low-round",
+       "same": "misses-a-difference"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "22 + 73",
+      "g": "low",
+      "e": {
+       "high": "turns-high-and-low-round",
+       "same": "misses-a-difference"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "36 + 38",
+      "g": "high",
+      "e": {
+       "low": "turns-high-and-low-round",
+       "same": "misses-a-difference"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "52 + 33",
+      "g": "low",
+      "e": {
+       "high": "turns-high-and-low-round",
+       "same": "misses-a-difference"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "22 + 28",
+      "g": "same",
+      "e": {
+       "high": "thinks-an-estimate-always-differs",
+       "low": "thinks-an-estimate-always-differs"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "48 + 21",
+      "g": "high",
+      "e": {
+       "low": "stops-at-one-number",
+       "same": "misses-a-difference"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "82 + 98",
+      "g": "same",
+      "e": {
+       "high": "thinks-an-estimate-always-differs",
+       "low": "thinks-an-estimate-always-differs"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "97 + 83",
+      "g": "same",
+      "e": {
+       "high": "thinks-an-estimate-always-differs",
+       "low": "thinks-an-estimate-always-differs"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "78 + 52",
+      "g": "same",
+      "e": {
+       "high": "thinks-an-estimate-always-differs",
+       "low": "thinks-an-estimate-always-differs"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "43 + 57",
+      "g": "same",
+      "e": {
+       "high": "thinks-an-estimate-always-differs",
+       "low": "thinks-an-estimate-always-differs"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "63 + 87",
+      "g": "same",
+      "e": {
+       "high": "thinks-an-estimate-always-differs",
+       "low": "thinks-an-estimate-always-differs"
+      },
+      "w": "w39"
+     },
+     {
+      "t": "64 + 66",
+      "g": "same",
+      "e": {
+       "high": "thinks-an-estimate-always-differs",
+       "low": "thinks-an-estimate-always-differs"
+      },
+      "w": "w40"
+     },
+     {
+      "t": "86 + 24",
+      "g": "same",
+      "e": {
+       "high": "thinks-an-estimate-always-differs",
+       "low": "thinks-an-estimate-always-differs"
+      },
+      "w": "w41"
+     },
+     {
+      "t": "56 + 94",
+      "g": "same",
+      "e": {
+       "high": "thinks-an-estimate-always-differs",
+       "low": "thinks-an-estimate-always-differs"
+      },
+      "w": "w42"
+     },
+     {
+      "t": "38 + 72",
+      "g": "same",
+      "e": {
+       "high": "thinks-an-estimate-always-differs",
+       "low": "thinks-an-estimate-always-differs"
+      },
+      "w": "w43"
+     },
+     {
+      "t": "51 + 39",
+      "g": "same",
+      "e": {
+       "high": "thinks-an-estimate-always-differs",
+       "low": "thinks-an-estimate-always-differs"
+      },
+      "w": "w44"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-estimate-is-watching",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "47 + 38 = 715",
+      "e": "50 + 40 = 90",
+      "x": 85,
+      "h": "5 and 7 were written side by side: 7 + 8 = 15 and 4 + 3 = 7",
+      "v": "625 away, so something went wrong"
+     },
+     {
+      "s": "62 − 29 = 47",
+      "e": "60 − 30 = 30",
+      "x": 33,
+      "h": "the small digit was taken from the large one: 9 − 2 = 7, 6 − 2 = 4",
+      "v": "17 away, so something went wrong"
+     },
+     {
+      "s": "148 + 236 = 284",
+      "e": "150 + 240 = 390",
+      "x": 384,
+      "h": "the hundred of 148 was lost",
+      "v": "106 away, so something went wrong"
+     },
+     {
+      "s": "47 + 38 = 83",
+      "e": "50 + 40 = 90",
+      "x": 85,
+      "h": "7 + 8 was taken for 13",
+      "v": "only 7 away; the estimate cannot catch this one"
+     },
+     {
+      "s": "503 − 198 = 495",
+      "e": "500 − 200 = 300",
+      "x": 305,
+      "h": "the small digit was taken from the large one: 8 − 3 = 5, 9 − 0 = 9, 5 − 1 = 4",
+      "v": "195 away, so something went wrong"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {s}",
+   "ask": "say: do not work it out yet. Round both numbers to the nearest ten and find an estimate | ask: can the answer be right? | then: work it out exactly. What went wrong? | answer: the estimate is {e}; the written answer is {v} | rounding two numbers to tens moves the answer by 10 at most | exactly {x}: {h}",
+   "watch": [
+    {
+     "see": "finds the estimate first and compares",
+     "means": "may use an estimate as a check",
+     "next": "ask: could a wrong answer slip through this check?"
+    },
+    {
+     "see": "works it out exactly at once",
+     "means": "right, but the quick check is the skill here",
+     "next": "say: three seconds, only round numbers"
+    },
+    {
+     "see": "trusts an answer because it is close",
+     "means": "close only means that it can be right",
+     "next": "ask: how could you be sure?"
+    },
+    {
+     "see": "says the estimate must be wrong because it differs",
+     "means": "may expect the two to be equal",
+     "next": "ask: what did we change when we rounded?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "about-is-enough",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "A train trip takes 78 minutes, then a bus ride 43 minutes",
+      "q": "about how many minutes is that",
+      "e": "80 + 40 = 120",
+      "x": 121,
+      "d": "too low",
+      "k": 1
+     },
+     {
+      "w": "A school has 412 children; 187 of them come by bus",
+      "q": "about how many do not come by bus",
+      "e": "410 − 190 = 220",
+      "x": 225,
+      "d": "too low",
+      "k": 5
+     },
+     {
+      "w": "A film is 96 minutes long; 52 minutes are over",
+      "q": "about how many minutes are left",
+      "e": "100 − 50 = 50",
+      "x": 44,
+      "d": "too high",
+      "k": 6
+     },
+     {
+      "w": "One box holds 57 cards and another box 68",
+      "q": "about how many cards are there",
+      "e": "60 + 70 = 130",
+      "x": 125,
+      "d": "too high",
+      "k": 5
+     },
+     {
+      "w": "A shelf had 283 books; 146 of them are lent out",
+      "q": "about how many are still there",
+      "e": "280 − 150 = 130",
+      "x": 137,
+      "d": "too low",
+      "k": 7
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "tell: {w}",
+   "ask": "ask: {q}? round to the nearest ten and say it fast | then: is your estimate too high or too low? how do you know without the exact answer? | now work it out | answer: {e}; exactly {x}; the estimate is {d} by {k} | then your child finds a question at home where about is enough",
+   "watch": [
+    {
+     "see": "says the way each number was changed",
+     "means": "may see why the estimate lies above or below",
+     "next": "ask: with take away, what does it do when the second number goes up?"
+    },
+    {
+     "see": "works out the exact answer, then rounds it",
+     "means": "that cannot check anything",
+     "next": "ask: how would you do it if you were in a hurry?"
+    },
+    {
+     "see": "uses other easy numbers close by",
+     "means": "also a good estimate",
+     "next": "ask: is it closer? was it as fast?"
+    },
+    {
+     "see": "is not sure whether the estimate is too high or too low",
+     "means": "with plus both numbers push the same way; with take away a larger second number leaves less",
+     "next": "try it with 10 take away 3 and 10 take away 4"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "is it enough money": "rounding-nearest-ten-3rd",
+  "other ways to estimate": "estimation-strategies",
+  "products": "estimation-multiplication-division"
+ },
+ "sources": [
+  "https://www.ncetm.org.uk/media/plwiuq5p/pska-num-q7.pdf",
+  "https://math.libretexts.org/Courses/Santa_Ana_College/Mathematics_Concepts_and_Skills_for_Elementary_School_Teachers/04%3A_Strengthening_Number_Sense_-_Strategies_Algorithms_and_Estimation/4.01%3A_Fluent_and_Flexible-_Mental_Math_and_Estimation_for_Problem_Solvers",
+  "https://doe.virginia.gov/home/showpublisheddocument/30476/638046499570600000 (summary only)"
+ ],
+ "lines": {
+  "high": "Round both numbers to the nearest ten and add. How is that estimate?",
+  "high.high": "more was added by rounding than taken away",
+  "high.low": "more was taken away by rounding than added",
+  "high.same": "what one number gained, the other lost",
+  "high.w0": "78 goes 2 up and the other, 92, goes 2 down; the estimate is 170, the exact sum 170",
+  "high.w1": "86 goes 4 up, 96 goes 4 up; the estimate is 190, the exact sum 182",
+  "high.w2": "86 goes 4 up and the other, 81, goes 1 down; the estimate is 170, the exact sum 167",
+  "high.w3": "99 goes 1 up and the other, 44, goes 4 down; the estimate is 140, the exact sum 143",
+  "high.w4": "33 goes 3 down and the other, 78, goes 2 up; the estimate is 110, the exact sum 111",
+  "high.w5": "59 goes 1 up, 39 goes 1 up; the estimate is 100, the exact sum 98",
+  "high.w6": "32 goes 2 down and the other, 89, goes 1 up; the estimate is 120, the exact sum 121",
+  "high.w7": "26 goes 4 up, 97 goes 3 up; the estimate is 130, the exact sum 123",
+  "high.w8": "71 goes 1 down and the other, 78, goes 2 up; the estimate is 150, the exact sum 149",
+  "high.w9": "99 goes 1 up and the other, 41, goes 1 down; the estimate is 140, the exact sum 140",
+  "high.w10": "22 goes 2 down and the other, 88, goes 2 up; the estimate is 110, the exact sum 110",
+  "high.w11": "29 goes 1 up, 28 goes 2 up; the estimate is 60, the exact sum 57",
+  "high.w12": "51 goes 1 down and the other, 97, goes 3 up; the estimate is 150, the exact sum 148",
+  "high.w13": "62 goes 2 down and the other, 77, goes 3 up; the estimate is 140, the exact sum 139",
+  "high.w14": "96 goes 4 up, 46 goes 4 up; the estimate is 150, the exact sum 142",
+  "high.w15": "58 goes 2 up and the other, 84, goes 4 down; the estimate is 140, the exact sum 142",
+  "high.w16": "21 goes 1 down, 31 goes 1 down; the estimate is 50, the exact sum 52",
+  "high.w17": "79 goes 1 up, 56 goes 4 up; the estimate is 140, the exact sum 135",
+  "high.w18": "73 goes 3 down, 91 goes 1 down; the estimate is 160, the exact sum 164",
+  "high.w19": "31 goes 1 down, 53 goes 3 down; the estimate is 80, the exact sum 84",
+  "high.w20": "86 goes 4 up, 57 goes 3 up; the estimate is 150, the exact sum 143",
+  "high.w21": "24 goes 4 down and the other, 29, goes 1 up; the estimate is 50, the exact sum 53",
+  "high.w22": "93 goes 3 down, 34 goes 4 down; the estimate is 120, the exact sum 127",
+  "high.w23": "72 goes 2 down, 34 goes 4 down; the estimate is 100, the exact sum 106",
+  "high.w24": "29 goes 1 up and the other, 23, goes 3 down; the estimate is 50, the exact sum 52",
+  "high.w25": "21 goes 1 down and the other, 48, goes 2 up; the estimate is 70, the exact sum 69",
+  "high.w26": "47 goes 3 up, 27 goes 3 up; the estimate is 80, the exact sum 74",
+  "high.w27": "81 goes 1 down and the other, 69, goes 1 up; the estimate is 150, the exact sum 150",
+  "high.w28": "71 goes 1 down, 74 goes 4 down; the estimate is 140, the exact sum 145",
+  "high.w29": "64 goes 4 down, 32 goes 2 down; the estimate is 90, the exact sum 96",
+  "high.w30": "22 goes 2 down, 73 goes 3 down; the estimate is 90, the exact sum 95",
+  "high.w31": "36 goes 4 up, 38 goes 2 up; the estimate is 80, the exact sum 74",
+  "high.w32": "52 goes 2 down, 33 goes 3 down; the estimate is 80, the exact sum 85",
+  "high.w33": "22 goes 2 down and the other, 28, goes 2 up; the estimate is 50, the exact sum 50",
+  "high.w34": "48 goes 2 up and the other, 21, goes 1 down; the estimate is 70, the exact sum 69",
+  "high.w35": "82 goes 2 down and the other, 98, goes 2 up; the estimate is 180, the exact sum 180",
+  "high.w36": "97 goes 3 up and the other, 83, goes 3 down; the estimate is 180, the exact sum 180",
+  "high.w37": "78 goes 2 up and the other, 52, goes 2 down; the estimate is 130, the exact sum 130",
+  "high.w38": "43 goes 3 down and the other, 57, goes 3 up; the estimate is 100, the exact sum 100",
+  "high.w39": "63 goes 3 down and the other, 87, goes 3 up; the estimate is 150, the exact sum 150",
+  "high.w40": "64 goes 4 down and the other, 66, goes 4 up; the estimate is 130, the exact sum 130",
+  "high.w41": "86 goes 4 up and the other, 24, goes 4 down; the estimate is 110, the exact sum 110",
+  "high.w42": "56 goes 4 up and the other, 94, goes 4 down; the estimate is 150, the exact sum 150",
+  "high.w43": "38 goes 2 up and the other, 72, goes 2 down; the estimate is 110, the exact sum 110",
+  "high.w44": "51 goes 1 down and the other, 39, goes 1 up; the estimate is 90, the exact sum 90",
+  "fit.s0": "Which one rounds each number to the nearest ten?",
+  "fit.s0.why": "671 goes to 670 and 279 to 280",
+  "fit.s1": "Which one rounds each number to the nearest ten?",
+  "fit.s1.why": "609 goes to 610 and 177 to 180",
+  "fit.s2": "Which one rounds each number to the nearest ten?",
+  "fit.s2.why": "686 goes to 690 and 257 to 260",
+  "fit.s3": "Which one rounds each number to the nearest ten?",
+  "fit.s3.why": "341 goes to 340 and 174 to 170",
+  "fit.s4": "Which one rounds each number to the nearest ten?",
+  "fit.s4.why": "672 goes to 670 and 194 to 190",
+  "fit.s5": "Which one rounds each number to the nearest ten?",
+  "fit.s5.why": "639 goes to 640 and 133 to 130",
+  "fit.s6": "Which one rounds each number to the nearest ten?",
+  "fit.s6.why": "686 goes to 690 and 219 to 220",
+  "fit.s7": "Which one rounds each number to the nearest ten?",
+  "fit.s7.why": "573 goes to 570 and 238 to 240",
+  "fit.s8": "Which one rounds each number to the nearest ten?",
+  "fit.s8.why": "658 goes to 660 and 243 to 240",
+  "fit.s9": "Which one rounds each number to the nearest ten?",
+  "fit.s9.why": "513 goes to 510 and 268 to 270",
+  "fit.s10": "Which one rounds each number to the nearest ten?",
+  "fit.s10.why": "632 goes to 630 and 163 to 160",
+  "fit.s11": "Which one rounds each number to the nearest ten?",
+  "fit.s11.why": "509 goes to 510 and 119 to 120",
+  "fit.s12": "Which one rounds each number to the nearest ten?",
+  "fit.s12.why": "293 goes to 290 and 128 to 130",
+  "fit.s13": "Which one rounds each number to the nearest ten?",
+  "fit.s13.why": "627 goes to 630 and 144 to 140",
+  "fit.s14": "Which one rounds each number to the nearest ten?",
+  "fit.s14.why": "234 goes to 230 and 161 to 160",
+  "fit.s15": "Which one rounds each number to the nearest ten?",
+  "fit.s15.why": "321 goes to 320 and 151 to 150",
+  "fit.s16": "Which one rounds each number to the nearest ten?",
+  "fit.s16.why": "634 goes to 630 and 261 to 260",
+  "fit.s17": "Which one rounds each number to the nearest ten?",
+  "fit.s17.why": "546 goes to 550 and 247 to 250",
+  "fit.s18": "Which one rounds each number to the nearest ten?",
+  "fit.s18.why": "322 goes to 320 and 136 to 140",
+  "fit.s19": "Which one rounds each number to the nearest ten?",
+  "fit.s19.why": "568 goes to 570 and 219 to 220",
+  "fit.s20": "Which one rounds each number to the nearest ten?",
+  "fit.s20.why": "328 goes to 330 and 257 to 260",
+  "fit.s21": "Which one rounds each number to the nearest ten?",
+  "fit.s21.why": "311 goes to 310 and 141 to 140",
+  "fit.s22": "Which one rounds each number to the nearest ten?",
+  "fit.s22.why": "412 goes to 410 and 284 to 280",
+  "fit.s23": "Which one rounds each number to the nearest ten?",
+  "fit.s23.why": "308 goes to 310 and 216 to 220",
+  "fit.s24": "Which one rounds each number to the nearest ten?",
+  "fit.s24.why": "454 goes to 450 and 133 to 130",
+  "fit.s25": "Which one rounds each number to the nearest ten?",
+  "fit.s25.why": "639 goes to 640 and 261 to 260",
+  "fit.s26": "Which one rounds each number to the nearest ten?",
+  "fit.s26.why": "409 goes to 410 and 141 to 140",
+  "fit.s27": "Which one rounds each number to the nearest ten?",
+  "fit.s27.why": "674 goes to 670 and 289 to 290",
+  "fit.s28": "Which one rounds each number to the nearest ten?",
+  "fit.s28.why": "538 goes to 540 and 257 to 260",
+  "fit.s29": "Which one rounds each number to the nearest ten?",
+  "fit.s29.why": "387 goes to 390 and 176 to 180",
+  "fit.s30": "Which one rounds each number to the nearest ten?",
+  "fit.s30.why": "541 goes to 540 and 287 to 290",
+  "fit.s31": "Which one rounds each number to the nearest ten?",
+  "fit.s31.why": "263 goes to 260 and 186 to 190",
+  "fit.s32": "Which one rounds each number to the nearest ten?",
+  "fit.s32.why": "638 goes to 640 and 191 to 190",
+  "fit.s33": "Which one rounds each number to the nearest ten?",
+  "fit.s33.why": "408 goes to 410 and 173 to 170",
+  "fit.s34": "Which one rounds each number to the nearest ten?",
+  "fit.s34.why": "558 goes to 560 and 118 to 120",
+  "fit.s35": "Which one rounds each number to the nearest ten?",
+  "fit.s35.why": "629 goes to 630 and 146 to 150"
+ }
+}

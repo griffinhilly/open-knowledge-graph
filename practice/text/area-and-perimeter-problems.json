@@ -1,0 +1,116 @@
+{
+ "title": "Area or perimeter?",
+ "intro": "Your child is learning to ask first whether a thing follows the edge or covers the surface. An edge is counted in meters and a surface in square meters.",
+ "errors": {
+  "covers-it-instead": {
+   "means": "Your child may be taking the first sum that comes to mind.",
+   "next": "Ask, \"Does it lie along the edge, or does it cover?\""
+  },
+  "goes-around-instead": {
+   "means": "Your child may be thinking of the edge.",
+   "next": "Ask, \"What gets covered? How many squares of 1 meter?\""
+  },
+  "adds-two-sides": {
+   "means": "Your child may be stopping halfway around, or may not know what to do.",
+   "next": "Draw the rectangle and write a number on all four sides."
+  },
+  "forgets-the-free-part": {
+   "means": "Your child may have the first step right and left out the last.",
+   "next": "Read the last sentence again and ask, \"What gets nothing?\""
+  },
+  "adds-the-free-part": {
+   "means": "Your child may think that one more thing means more.",
+   "next": "Ask, \"Does it need more because of this part, or less?\""
+  },
+  "uses-every-number": {
+   "means": "Your child may think that all numbers must be used.",
+   "next": "Cross out the number, read again and ask, \"Can you still answer?\""
+  }
+ },
+ "tasks": {
+  "how-much-is-needed": {
+   "title": "How much is needed?",
+   "about": "This checks whether your child can find the amount in a story, with its unit."
+  },
+  "one-number-too-many": {
+   "title": "One number too many",
+   "about": "This checks whether your child can pick the line that fits and leave out a number that does not matter."
+  },
+  "a-room-for-a-toy": {
+   "title": "A room for a toy",
+   "materials": "A large sheet of paper, a ruler, colored paper or old wrapping paper, string or a paper strip, glue and blunt scissors.",
+   "setup": "Your child draws the floor of a room for a toy, {r}, with a door {d} wide.",
+   "say": "Before cutting ask, \"What do you need for the carpet, and what for the strip along the walls? Write a shopping list, number and unit.\" Answer: the carpet is {a}. The walls are {p} around, and less the door that is {e}. Your child cuts both and tries them. Ask, \"Did you buy enough? What was too much?\"",
+   "watch": [
+    {
+     "see": "Writes square cm for one and cm for the other.",
+     "means": "Your child keeps the two apart.",
+     "next": "Ask, \"What would happen if you read the units the wrong way round in the shop?\""
+    },
+    {
+     "see": "Uses one number for both.",
+     "means": "Your child may not see two questions.",
+     "next": "Lay a finger on the wall line, then a flat hand on the floor."
+    },
+    {
+     "see": "Forgets the door.",
+     "means": "That is easy to miss.",
+     "next": "Put the strip down and look at the door."
+    },
+    {
+     "see": "Cuts a carpet that is too small in one direction.",
+     "means": "The number can be right and the shape wrong.",
+     "next": "Ask, \"Is it the same space, cut in another shape?\""
+    }
+   ],
+   "safety": "String never goes around a neck. Put it away after. Use blunt scissors, sitting down."
+  },
+  "the-wrong-order": {
+   "title": "The wrong order",
+   "materials": "Paper and a pencil.",
+   "setup": "Read this out: {s}.",
+   "say": "Ask, \"Is the order right? What does this number really tell?\" Make a small drawing. Answer: {a}. Ask, \"What would happen on the day it arrives?\" Here is what happens: {n}. Then ask, \"What could you ask yourself next time, before you order?\"",
+   "watch": [
+    {
+     "see": "Finds what the wrong number stands for.",
+     "means": "Your child reads the mistake and not only the answer.",
+     "next": "Ask, \"Which question would that number answer?\""
+    },
+    {
+     "see": "Works out the right number only.",
+     "means": "That is half of the job.",
+     "next": "Ask, \"Where could the other number have come from?\""
+    },
+    {
+     "see": "Says a right order is wrong.",
+     "means": "Your child may expect a mistake each time.",
+     "next": "Ask, \"How could you show that it is right?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "need.fence": "How much fence is needed? Tap one. Then tap the check mark.",
+  "need.fence.why": "A fence stands on the edge. Add all four sides.",
+  "need.gate": "How much fence is needed? Tap one. Then tap the check mark.",
+  "need.gate.why": "The fence stands on the edge. Add all four sides, then take the gate away.",
+  "need.lights": "How long must the string of lights be? Tap one. Then tap the check mark.",
+  "need.lights.why": "The lights follow the edge. Add all four sides.",
+  "need.carpet": "How much carpet is needed? Tap one. Then tap the check mark.",
+  "need.carpet.why": "Carpet covers the whole floor. It is length times width, in square meters.",
+  "need.grass": "How much grass is needed? Tap one. Then tap the check mark.",
+  "need.grass.why": "Grass covers the whole field. It is length times width, in square meters.",
+  "need.bed": "How much ground gets stone? Tap one. Then tap the check mark.",
+  "need.bed.why": "Stone covers the ground. Find length times width, then take away the bed, which is length times width too.",
+  "need.trim": "How much wood strip is needed? Tap one. Then tap the check mark.",
+  "need.trim.why": "The strip follows the walls. Add all four, then take the door away.",
+  "fit.hedge": "Which line tells how long the hedge is? Tap one. Then tap the check mark.",
+  "fit.hedge.why": "The hedge follows the edge, so add all four sides. How high it is does not matter here.",
+  "fit.pool": "Which line tells how large the cover is? Tap one. Then tap the check mark.",
+  "fit.pool.why": "The cover lies on the top, so it is length times width. How deep the water is does not matter.",
+  "fit.ribbon": "Which line tells how long the ribbon is? Tap one. Then tap the check mark.",
+  "fit.ribbon.why": "The ribbon follows the edge, so add all four sides. How wide it is does not matter.",
+  "fit.paint": "Which line tells how much wall is painted? Tap one. Then tap the check mark.",
+  "fit.paint.why": "Paint covers the wall, so it is length times height. How many colors does not matter."
+ }
+}

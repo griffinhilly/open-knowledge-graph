@@ -21,59 +21,75 @@ status: validated
 # Comparing and Ordering Three-Digit Quantities
 
 ## Core Idea
-When comparing three-digit numbers, look at the hundreds place first. If they're equal, look at the tens place; if still equal, look at the ones place. You can represent comparisons with symbols (<, >, =) or ordered lists (least to greatest).
+To compare three-digit numbers, look at the hundreds first. If they are the same, look at the tens. If those are the same too, look at the ones. You can write it with a sign: <, > or =. You can also put many numbers in order, from least to greatest.
 
 ## How It's Best Learned
-Use base-ten blocks to visually compare quantities. Practice comparing numbers without blocks, verifying answers with blocks. Order sets of numbers and explain the reasoning.
+1. Write 389 and 459. Ask, "Which is more? Which place tells you?"
+2. Ask, "Which of the two is nearer to 400?" Count the steps together: 11 from 389, and 59 from 459. The first digit does not tell you what is near. Then ask which pair is closer together, 398 and 405 or 310 and 350. From 398 to 405 it is 7, and from 310 to 350 it is 40. So the first pair is closer, although its numbers begin with different digits.
+3. Draw 3 squares and 14 lines. A square is a hundred and a line is a ten. Write 430 beside the drawing and ask, "Which is more?" Ten lines make a square, so the drawing shows 440.
+4. Do it again with 2 squares, 9 lines and 15 dots. That is 305.
+5. Write 100, 12, 120, 2, 35. Say that a computer sorted them like words. Your child finds its rule, then sorts them by size.
+
+If your child is stuck, go back to one pair. Write one number under the other, ones under ones, and cover all but the hundreds.
 
 ## Common Misconceptions
-- Comparing based on the count of digits rather than place value.
-- Confusing which symbol means 'greater than' or 'less than'.
-- Not checking all place values systematically.
+- Your child goes by the largest digit and says 299 is more than 301 because of the nines. Ask, "How many full hundreds has each one?"
+- Your child compares the tens although the hundreds differ. Cover the tens and ones and ask again.
+- Your child counts only the squares in a drawing, so 3 hundreds and 14 tens looks like less than 430. Ring ten tens first.
+- Your child thinks 459 is nearer to 400 than 389, because it begins with 4. Count the steps together.
+- Your child turns the sign round. Show that the wide side is at the larger number.
 
 ## Questions
 
 ```yaml
-- question: "A student compares 482 and 479 and concludes '479 is greater because 79 is greater than 82.' What error did the student make?"
+- question: "Sam says: 398 is more than 412, because 98 is more than 12. What did Sam overlook?"
   type: multiple-choice
   options:
-    - "No error — comparing the last two digits is a valid method for three-digit numbers"
-    - "The student compared the tens and ones digits while ignoring the hundreds; since both numbers have the same hundreds digit (4), you compare the tens: 8 > 7, so 482 > 479"
-    - "The student should have compared the ones digits first, then moved left"
-    - "The student should have added all the digits in each number before comparing"
+    - "The hundreds: 4 hundreds are more than 3"
+    - "Nothing, because 98 is more than 12"
+    - "The ones: they have to be compared first"
+    - "That all the digits must be added up first"
+  answer: 0
+  explanation: "412 has 4 hundreds and 398 has only 3. 98 more cannot make up for a whole hundred, so 412 is more."
+
+- question: "You put 523, 532 and 519 in order. All three have 5 hundreds. Where do you look next?"
+  type: multiple-choice
+  options:
+    - "At the ones: 3, 2 and 9"
+    - "At the tens: there are 2, 3 and 1"
+    - "At the largest digit of all, the 9"
+    - "Nowhere, because they are equal"
   answer: 1
-  explanation: "The correct method is left-to-right comparison: hundreds first, then tens (only if hundreds tie), then ones (only if tens also tie). Both numbers have 4 hundreds, so move to the tens: 8 tens vs. 7 tens — 8 wins, so 482 > 479. Comparing the two-digit endings (82 vs. 79) looks plausible because it gives the right answer here — but it breaks down with other numbers and misunderstands why place value works the way it does."
+  explanation: "The hundreds are the same, so the tens decide: 1, 2 and 3 tens. The order is 519, 523, 532."
 
-- question: "You need to order 523, 532, and 519 from least to greatest. What is the correct first step?"
-  type: multiple-choice
-  options:
-    - "Compare the ones digits of all three numbers first, since they differ the most"
-    - "Add all the digits of each number and compare the sums"
-    - "Compare the hundreds digits; if equal, compare tens digits; if still equal, compare ones digits"
-    - "Look for the largest individual digit anywhere in any of the numbers"
-  answer: 2
-  explanation: "Always start at the leftmost (most powerful) digit — the hundreds place. All three numbers have 5 hundreds, so move to the tens: 2 vs. 3 vs. 1. Ordering by tens gives 519 (1 ten) < 523 (2 tens) < 532 (3 tens). The ones digits never need to be compared here because the tens already differentiate all three. Starting at the ones digit (option A) would give a wrong ordering in many cases."
-
-- question: "When comparing 347 and 291, it is necessary to look at the tens and ones digits to determine which number is greater."
+- question: "To compare 347 and 291, you have to look at the tens and the ones too."
   type: true-false
   answer: false
-  explanation: "The hundreds digit is decisive: 3 hundreds vs. 2 hundreds — 3 wins, so 347 > 291 immediately. You never need to look at the tens or ones digits because no combination of tens and ones in a three-digit number can compensate for a deficit of one full hundred. (The maximum value of the tens and ones places combined is 99, which is less than 100.) You stop as soon as you find a differing digit, moving left to right."
+  explanation: "3 hundreds are more than 2 hundreds, so 347 is more. Tens and ones together make 99 at most. That is never as much as a hundred."
 
-- question: "The symbol < always points toward the smaller number in a comparison."
+- question: "The point of the sign < is at the smaller number."
   type: true-false
   answer: true
-  explanation: "The < and > symbols both 'open' toward the larger value, meaning the pointed tip aims at the smaller one. In 318 < 472, the tip of < points at 318 (the smaller number) and opens toward 472 (the larger). One memory trick: the symbol is like a hungry mouth that eats the bigger number — it always opens toward the greater value, with the tip pointing at the lesser."
+  explanation: "The wide side is at the larger number, and the point is at the smaller one. In 318 < 472 the point is at 318."
 
-- question: "Explain why you always start comparing at the hundreds place (leftmost digit) when comparing three-digit numbers. What would go wrong if you started with the ones place instead?"
+- question: "Why do you look at the hundreds first? What can go wrong if you begin with the ones?"
   type: short-answer
-  answer: "The hundreds place is the most powerful: a single hundred is worth more than any possible combination of tens and ones (the max is 9 tens + 9 ones = 99, which is less than 100). If one number has more hundreds than another, it is automatically greater — no other digits matter. Starting with the ones place gives the wrong result whenever the higher-place digits differ. For example, comparing 700 and 199 by ones digits gives 0 vs. 9, incorrectly suggesting 199 is greater."
-  explanation: "Place value is a positional system where each position to the left is worth 10 times more than the position to the right. Comparison must proceed from most valuable to least valuable because the higher place will always override whatever the lower places say. This same logic extends to larger numbers: you always compare digits left to right, stopping the moment you find a position where the digits differ."
+  answer: "One hundred is more than all the tens and ones together, because they make 99 at most. So the number with more hundreds is larger. If you begin with the ones, 199 looks larger than 700, because 9 is more than 0."
+  explanation: "Go from the left and stop at the first place that differs. It works the same way for longer numbers."
 ```
 
 ## Explainer
 
-You already know how place value works: in a three-digit number like 352, the 3 stands for 3 hundreds (300), the 5 stands for 5 tens (50), and the 2 stands for 2 ones (2). Comparing two numbers is really asking: which one represents a bigger total? The smartest way to find out is to start with the most powerful digit — the **hundreds place** — because a single hundred is worth more than all nine tens and nine ones combined (100 > 99).
+A three-digit number has **hundreds**, **tens** and **ones**. To compare two numbers, look at the hundreds first. One hundred is more than 9 tens and 9 ones together.
 
-Here is the rule: **look left first**. Compare the hundreds digits of the two numbers. If one is larger, that number is greater — and you are done. You never even need to look at the tens or ones. For example, 472 vs. 318: 4 hundreds beats 3 hundreds, so 472 > 318, full stop. Only when the hundreds digits are *equal* do you need to move right and compare the tens digits. And only if the tens are also equal do you look at the ones.
+Here is an example. Compare 472 and 318. 472 has 4 hundreds. 318 has 3 hundreds. So 472 > 318. You do not need to look further.
 
-The **symbols** <, >, and = are shorthand for this comparison. The symbol always "opens toward" the larger number — think of it as a hungry mouth eating the bigger meal. So 472 > 318 means "472 is greater than 318." You can flip it and write 318 < 472 — same relationship, different direction. When you need to **order** several numbers — say, from least to greatest — you apply this same left-to-right comparison repeatedly, like sorting a hand of cards by color first, then by value within each color. Start by sorting on hundreds, then break ties with tens, then with ones. The result is a line of numbers from smallest to largest, each one checked systematically against its neighbors.
+Are the hundreds the same? Then look at the tens. Are the tens the same too? Then look at the ones.
+
+The wide side of < and > is at the larger number. 472 > 318 and 318 < 472 say the same.
+
+Sometimes a number lies in other pieces, such as 3 hundreds and 14 tens. Ten tens make a hundred. So that is 440. Gather first, then compare.
+
+"Which is nearer?" is not the same as "Which is more?" From 389 to 400 is 11 steps. From 400 to 459 is 59 steps. So 389 is nearer to 400, but 459 is more.
+
+To order many numbers, first count their digits. Then look at hundreds, tens and ones.

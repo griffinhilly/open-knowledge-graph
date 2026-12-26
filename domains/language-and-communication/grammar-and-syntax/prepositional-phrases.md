@@ -25,62 +25,79 @@ status: validated
 # Prepositional Phrases
 
 ## Core Idea
-A prepositional phrase consists of a preposition followed by a noun phrase (its object), and functions as either an adjective or adverb within a sentence. Adjective prepositional phrases modify nouns (the book on the shelf); adverb prepositional phrases modify verbs or adjectives (She ran with great speed). They add detail about location, time, manner, and other relationships.
+A prepositional phrase begins with a word such as on, in, with, after or to and goes on to a noun, or a word that stands for one, as in “on the shelf” or “with her”. It can tell which one: “the book on the shelf”. It can tell how, when or where: “We sleep on the train.” In “to swim” there is no such phrase, for “swim” is a verb.
 
 ## How It's Best Learned
-Bracket prepositional phrases in complex sentences, then determine whether each modifies a noun or verb. Practice moving adverb prepositional phrases to different positions to see how sentence rhythm changes.
+1. Take a sentence. Put brackets round each small group that begins with on, in, of, with, after or to and ends with a noun or a word such as me.
+2. Read it without the groups: “The box (of plums) is heavy.”
+3. Ask of each group: which one? Or how, when or where?
+4. Move a group to the front: “On Mondays we eat soup.” Which groups can move, and which cannot?
+5. Look at to. Is it “to school” or “to swim”?
+
+If you are stuck, look for the noun where the group ends. Ask “on what”, “with what” or “after what”.
 
 ## Common Misconceptions
-- Mistaking the object of a preposition for the sentence subject.
-- Confusing infinitive phrases (to run) with prepositional phrases beginning with to.
+- You take the noun inside the group for the one the sentence is about. In “The box of plums is heavy”, it is the box, not the plums.
+- You take “to swim” for such a group. In “to swim”, a verb comes after to.
+- You stop too early. “On the old shelf by the door” has two groups.
+- You think it always tells a place. “With joy” tells how, and “after lunch” tells when.
+- You let the group stand far from its noun, and the reader ties it to the wrong one. Keep the two together.
 
 ## Questions
 
 ```yaml
-- question: "In the sentence 'The box of chocolates are on the table,' why is the verb incorrect?"
+- question: "“The box of plums is heavy.” What is heavy?"
   type: multiple-choice
   options:
-    - "Because 'chocolates' is plural, so 'are' is correct — it agrees with 'chocolates'"
-    - "Because 'box' is the true subject, and 'of chocolates' is a prepositional phrase modifying it — the verb should be 'is' to match the singular subject 'box'"
-    - "Because the entire prepositional phrase 'of chocolates' should be removed"
-    - "Because 'on the table' already makes the verb unnecessary"
-  answer: 1
-  explanation: "'Of chocolates' is a prepositional phrase — 'of' is the preposition and 'chocolates' is its object. The object of a preposition is never the sentence's subject. The actual subject is 'box' (singular), so the verb must be 'is.' This is the most common subject-verb agreement trap: the noun closest to the verb is the object of a preposition, not the subject. Mentally bracketing [of chocolates] reveals 'The box ... is on the table.'"
+    - "the box"
+    - "the plums"
+    - "the word “of”"
+    - "nobody can tell"
+  answer: 0
+  explanation: "“Of plums” only tells what kind of box it is."
 
-- question: "In the sentence 'She arrived after the long meeting,' what role does the prepositional phrase 'after the long meeting' play?"
+- question: "“She came home after the long game.” What does “after the long game” tell?"
   type: multiple-choice
   options:
-    - "Adjective — it modifies the noun 'meeting'"
-    - "Adverb — it modifies the verb 'arrived' by telling when"
-    - "Subject — 'meeting' is what the sentence is about"
-    - "Adjective — it modifies the noun 'She'"
-  answer: 1
-  explanation: "To identify a prepositional phrase's function, ask what word it modifies. 'After the long meeting' does not describe a noun — it tells us when she arrived, which modifies the verb 'arrived.' When a prepositional phrase answers how, when, where, or why about a verb, it is functioning as an adverb. If it answered 'which one?' or 'what kind?' about a noun, it would be functioning as an adjective."
+    - "which home"
+    - "what kind of game"
+    - "who she is"
+    - "when she came"
+  answer: 3
+  explanation: "It belongs to “came” and tells when."
 
-- question: "In 'The students near the window worked quietly,' the subject of the sentence is 'window.'"
+- question: "“The students near the window worked quietly.” The sentence says that the window worked."
   type: true-false
   answer: false
-  explanation: "'Window' is the object of the preposition 'near' — it is part of the prepositional phrase 'near the window,' which modifies the noun 'students.' The object of a preposition can never be the subject of the sentence. The actual subject is 'students,' which is why the verb is 'worked' (plural)."
+  explanation: "“Near the window” only tells which students."
 
-- question: "A prepositional phrase can function as an adjective when it modifies a noun, and as an adverb when it modifies a verb or adjective."
+- question: "In “I want to swim”, the words “to swim” are a prepositional phrase."
   type: true-false
-  answer: true
-  explanation: "This is the core rule of prepositional phrase function. 'The book on the shelf' — 'on the shelf' modifies the noun 'book' (adjective function, answers 'which book?'). 'She sang with great feeling' — 'with great feeling' modifies the verb 'sang' (adverb function, answers 'how?'). The same structural form serves both roles depending on what it attaches to."
+  answer: false
+  explanation: "“Swim” is a verb here. In “to the lake” a noun follows, and that is one."
 
-- question: "Why is it useful to identify and mentally remove prepositional phrases when checking subject-verb agreement?"
+- question: "What does “under the table” tell in “The dog under the table is Pip”? And in “The dog hid under the table”?"
   type: short-answer
-  answer: "Prepositional phrases often appear between a sentence's subject and its verb and contain nouns that can be mistaken for the subject. Removing them isolates the true subject, making it clear which noun the verb must agree with. For example, 'The pile of old newspapers [was/were] left on the porch' — removing 'of old newspapers' reveals the subject is 'pile' (singular), so the correct verb is 'was.'"
-  explanation: "The object of a preposition is never the grammatical subject, but its proximity to the verb creates a strong pull toward incorrect agreement. The bracket-and-remove technique breaks that pull by making the subject-verb relationship visible without interference from the prepositional phrase."
+  answer: "In the first it tells which dog. In the second it tells where the dog hid."
+  explanation: "The same group can do both jobs. Ask what it belongs to."
 ```
 
 ## Explainer
 
-You already know what prepositions are and what noun phrases are — a **prepositional phrase** (PP) combines them: a preposition followed by a noun phrase that serves as its object. The preposition expresses a relationship (location, direction, time, manner, purpose), and the noun phrase names the thing involved in that relationship. "On the shelf," "after dinner," "with remarkable speed" — each is a preposition plus its object, forming a unit.
+**On the shelf**, **after lunch** and **with a key** are each a small word and a noun. In place of the noun there can be a word that stands for one, such as **me** or **her**: **to me, with her**. Such a group is a **prepositional phrase**.
 
-That unit always plays one of two roles in a sentence. If it modifies a **noun**, it functions as an adjective and answers *which one?* or *what kind?*: "The book **on the shelf**" tells you which book. If it modifies a **verb, adjective, or whole clause**, it functions as an adverb and answers *how?*, *when?*, *where?*, or *why?*: "She ran **with great speed**" tells you how she ran. Identifying the function is simply a matter of asking what the PP is attached to.
+The small word tells how the noun hangs together with the rest.
 
-Position matters for adjective PPs: they must stay close to the noun they modify or the sentence becomes ambiguous. "I saw the man with binoculars" is a famous example — did the man have binoculars, or did I? The PP "with binoculars" drifts away from its intended noun and accidentally latches onto the wrong one. This is why misplaced modifiers (a topic this one builds toward) are so often prepositional phrases.
+**Job one: which one?** In **the book on the shelf** and **the girl with the drum**, the phrase stands right behind its noun.
 
-The most consequential downstream consequence of PPs is their effect on **subject-verb agreement**. Because PPs frequently appear between a subject and its verb, they tempt writers to match the verb to the nearest noun rather than the actual subject: "The box of chocolates **is** here" — the subject is *box*, not *chocolates*, even though *chocolates* is closer to the verb. The prepositional phrase "of chocolates" is a modifier, not the subject. Learning to bracket and mentally remove PPs is the single most reliable technique for avoiding this agreement error.
+**Job two: how, when or where?** In **She sang with joy** and **After lunch we slept**, it tells about the doing. It can often move: **We slept after lunch.**
 
-A practical habit: when you encounter a noun followed by "of," "in," "on," "from," "with," or "by," immediately ask whether that noun is the subject or merely the object of a preposition. If it is the object of a preposition, it cannot be the subject. Developing this reflex will serve you in every sentence that involves description, qualification, or detail — which is nearly every sentence worth writing.
+The same words can do both jobs. **The dog under the table is Pip. The dog hid under the table.**
+
+Look at **to**. **To school, to Ana** and **to the lake** are such groups. **To swim** and **to read** are not, for **swim** and **read** are verbs here.
+
+**The box of plums is heavy.** What is heavy? The box. The noun inside the group does not decide.
+
+Read a sentence once without the groups. The bare bones are left.
+
+**I saw the giant with the telescope.** Who has it? Both can be. You can move the group, or say **the giant who had a telescope**.

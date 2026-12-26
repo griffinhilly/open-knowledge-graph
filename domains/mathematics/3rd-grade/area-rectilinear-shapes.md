@@ -23,47 +23,57 @@ status: validated
 # Area of Rectilinear Shapes
 
 ## Core Idea
-Rectilinear shapes are polygons with all right angles — L-shapes, T-shapes, and other stepped figures. Their area is found by decomposing (breaking apart) the shape into non-overlapping rectangles, finding each rectangle's area, and adding the parts together. Alternatively, students can find the area of a larger containing rectangle and subtract the missing piece.
+An L, a T and a flight of stairs have only square corners, and they are made of rectangles. You can cut such a shape into rectangles that do not overlap and leave nothing out, find the area of each and add. Or you can find the full rectangle around the shape and take away what is missing. A side without a number can be found from the sides across from it.
 
 ## How It's Best Learned
-Draw dashed lines on L-shapes to show the decomposition. Have students label the dimensions of each resulting rectangle, calculate each area, and add. Comparing the 'add parts' and 'subtract missing piece' strategies builds flexibility.
+1. Draw an L on squared paper. Make it 10 wide and 8 high, with a corner 4 wide and 3 high gone.
+2. Write a number on every side. Find the missing ones: 10 less 4 is 6, and 8 less 3 is 5.
+3. Draw one line that cuts it into two rectangles. Color them in two colors. No place may have both colors, and none may stay white.
+4. Multiply for each part and add: 8 × 6 = 48 and 5 × 4 = 20, which makes 68 squares.
+5. Check with the full rectangle: 10 × 8 = 80, less 4 × 3 = 12, is 68 too.
+6. Draw the plan of a small home and find its floor space.
+
+If you are stuck, write the numbers on the drawing before you multiply. Ask which sides lie across from the empty one.
 
 ## Common Misconceptions
-- Forgetting to find missing side lengths before calculating area.
-- Adding both the part areas and the total area (double-counting).
+- You guess a side because it looks long. Work it out from the sides across from it.
+- You keep the full side after the cut. For the L of 10 by 8, 8 × 6 + 5 × 10 counts a part twice, since the second part is only 4 wide.
+- You leave a piece out. Color the parts and look for white.
+- You add the corner that is gone. 80 + 12 is larger than the full rectangle, and that cannot be.
+- You take the missing lengths off both sides first. 6 × 5 = 30 loses two whole strips, so take away only the corner.
 
 ## Questions
 
 ```yaml
-- question: "A student calculates the area of an L-shaped figure. The bounding rectangle (the smallest rectangle that surrounds the L) would be 10 × 8 = 80 square units. The rectangular notch cut from the corner is 4 × 3 = 12 square units. The student writes 80 + 12 = 92 square units as the answer. What went wrong?"
+- question: "An L is a rectangle of 10 by 8 squares with a corner of 4 by 3 squares cut out. Kim writes 80 + 12 = 92. What went wrong?"
   type: multiple-choice
   options:
-    - "The student should have multiplied both areas together instead"
-    - "The student added the notch area instead of subtracting it — the notch is the part that is missing, so it must be removed from the total"
-    - "The subtraction method does not work for L-shapes; only splitting into rectangles is valid"
-    - "The student calculated the bounding rectangle incorrectly"
+    - "Nothing: the two numbers must be added"
+    - "The corner is gone, so you take the 12 away"
+    - "The full rectangle has 36 squares, not 80"
+    - "You may only split an L; you may not take a piece away"
   answer: 1
-  explanation: "The subtraction strategy works by finding the area of the large containing rectangle, then removing the area of the missing piece. The notch is not part of the shape — it is a chunk that was cut away — so its area must be subtracted, not added. 80 − 12 = 68 square units is the correct answer. Adding the notch is a common error that results from misunderstanding what the notch represents: a missing piece, not an extra piece."
+  explanation: "The L cannot be larger than the full rectangle. 80 less 12 is 68 squares."
 
-- question: "When decomposing an L-shape into two rectangles to find total area, a student gets the wrong answer even though her multiplication is correct. What is the most likely cause?"
+- question: "You split an L into two rectangles. You multiply without a slip, but the area is wrong. What is the most likely reason?"
   type: multiple-choice
   options:
-    - "She should have used addition instead of multiplication for each rectangle's area"
-    - "She forgot to add the two rectangle areas at the end"
-    - "She used incorrect side lengths for the component rectangles, likely because she did not figure out the missing dimensions first"
-    - "L-shapes cannot be decomposed into exactly two rectangles"
-  answer: 2
-  explanation: "Correct multiplication is only useful if the dimensions fed into it are correct. The critical prerequisite step is determining any missing side lengths from the labeled dimensions. In rectilinear shapes, opposite sides along any straight line must total the same amount, which is how missing lengths are derived. Skipping this step means the rectangle dimensions are wrong, and even perfect multiplication produces the wrong area."
+    - "An L can never be split into two rectangles"
+    - "One of the two parts has a wrong side length"
+    - "You should have added the sides of each part"
+    - "You should have multiplied the two areas with each other"
+  answer: 1
+  explanation: "After the cut a side is often shorter than before. Find the lengths without a number first."
 
 - question: "To find the area of a rectilinear shape, you must always split it into rectangles and add the parts — the subtraction method is not a valid alternative."
   type: true-false
   answer: false
   explanation: "Both strategies are equally valid and always produce the same answer. The 'add the parts' method decomposes the shape into non-overlapping rectangles, computes each area, and sums them. The 'subtract the missing piece' method computes the area of a bounding rectangle and subtracts the rectangular notch. The choice between them depends on which side lengths are easier to work with — not on which method is more correct."
 
-- question: "In a rectilinear shape, you can calculate any missing side length by looking at the dimensions on the opposite side of the figure."
+- question: "In an L, only one of the sides that run across has no number. You can find it from the other two."
   type: true-false
   answer: true
-  explanation: "Because all angles in a rectilinear shape are right angles, every horizontal span must be accounted for by horizontal dimensions, and every vertical span by vertical dimensions. Opposite sides along a straight run must sum to the same total. This means any unlabeled side length can be found by subtracting the labeled partial lengths on the same side from the total length given on the opposite side."
+  explanation: "An L has three sides that run across. The long one is as long as the two short ones together. So if the long one is 10 and one short one is 4, the other is 6."
 
 - question: "Why is finding the missing side lengths the most critical step when calculating the area of an L-shaped figure?"
   type: short-answer
@@ -73,10 +83,16 @@ Draw dashed lines on L-shapes to show the decomposition. Have students label the
 
 ## Explainer
 
-You already know two things: how to find the area of a rectangle using length × width, and that area counts the unit squares covering a surface. Now you will combine those skills to tackle shapes that aren't simple rectangles — the L-shapes, T-shapes, and stepped figures called **rectilinear shapes**. The key insight is that every rectilinear shape is secretly several rectangles stuck together.
+An L, a T and a flight of stairs have only square corners. You can cut shapes like these into rectangles. Find the area of each rectangle, then add.
 
-Take an L-shape. It looks like a single irregular polygon, but draw one dashed line in the right place and it splits cleanly into two rectangles. Find each rectangle's dimensions, compute each area (length × width), and add the two results. The total area equals the sum of its parts. The tricky step is determining **missing side lengths** — the dimensions that aren't directly labeled on the figure. Because all angles in a rectilinear shape are right angles, every missing length can be calculated by looking at what's on the opposite side: sides facing each other along a straight line must add up to the same total.
+Here is an example. An L is 9 cm wide at the bottom and 4 cm wide at the top. It is 6 cm high on the left and 2 cm high on the right.
 
-A second strategy sometimes saves work: **subtraction**. Imagine drawing the smallest possible rectangle that completely surrounds the L-shape — a large rectangle with a rectangular notch cut out of one corner. Calculate the big rectangle's area, then calculate the notch's area, and subtract. Both the "add the pieces" method and the "subtract the missing chunk" method always produce the same answer. Choosing between them is just a matter of which side lengths are easier to work with on a given problem.
+The step is not marked. The sides across from each other must come to the same length, so the step is 9 − 4 = 5 cm wide.
 
-The deeper idea here is **decomposition**: when a shape seems too complicated, break it into simpler pieces you already know how to handle, solve each piece, then recombine. This strategy — reduce a hard problem to a collection of easy ones — extends far beyond geometry. It appears in every branch of mathematics and is one of the most important problem-solving habits you can build.
+Now draw one line straight down from the inside corner. The left part is 4 cm wide and 6 cm high: 4 × 6 = 24 square cm. The right part is 5 cm wide and 2 cm high: 5 × 2 = 10 square cm. Together that is 34 square cm.
+
+After you cut, check each part. Does it still have the full side, or only a piece of it?
+
+You can also take away. A full rectangle around this L is 9 cm by 6 cm, which is 54 square cm. The missing corner is 5 cm by 4 cm, which is 20 square cm. 54 − 20 = 34 square cm. Both ways give the same number.
+
+A shape with a hole, like a picture frame, works this way too. Take the full rectangle and take away the hole.

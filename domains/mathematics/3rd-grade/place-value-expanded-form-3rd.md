@@ -17,61 +17,79 @@ status: validated
 # Place Value and Expanded Form
 
 ## Core Idea
-Three-digit numbers can be written in expanded form to show the value of each digit. For example, 234 = 200 + 30 + 4. This makes clear that the 2 represents 200, not just 2.
+You can pull a number apart: 347 = 300 + 40 + 7. The 3 is worth 300, the 4 is worth 40 and the 7 is worth 7. In 305 there are no tens, and the 0 must stay in the number, or it would be 35. There are other ways to split it too, such as 347 = 200 + 140 + 7, since the parts only have to add up.
 
 ## How It's Best Learned
-Have learners build 234 with base-ten blocks (2 hundreds flats, 3 tens rods, 4 ones cubes) and write one addend for each kind of block: 200 + 30 + 4. Then build 305, which has no rods, and write 300 + 0 + 5. Place-value cards for 200, 30 and 4 that stack into 234 let learners pull a number apart and put it back together.
+1. Make paper cards. The card for 300 is the longest, the one for 40 is shorter and the one for 7 the shortest. Use blunt scissors, sitting down.
+2. Lay them on top of each other, right ends together, and read 347.
+3. Pull them apart and write 300 + 40 + 7.
+4. Take the 40 away and read again: 307.
+5. Mix the parts, 7 + 300 + 40, and put the number together.
+6. Split 243 in other ways: 200 + 30 + 13, and 100 + 140 + 3.
+7. Use one. For 243 − 18, start from 200 + 30 + 13. It is easy, and you get 225.
+
+If you are stuck, add the parts, one after another. Do you get the number?
 
 ## Common Misconceptions
-- The expanded form of 234 is 2 + 3 + 4. (Each addend keeps its place value: 200 + 30 + 4. The sum 2 + 3 + 4 is only 9.)
-- A zero in a number does nothing, so 305 means the same as 35. (The zero shows there are no tens and keeps the 3 in the hundreds place: 305 = 300 + 0 + 5, while 35 = 30 + 5.)
-- 400 + 7 is written as 47. (There are no tens, so a zero holds the tens place: 400 + 7 = 407.)
+- You may think that 347 is 3 + 4 + 7. That makes only 14.
+- You may write 400 + 7 as 47. There are no tens, so write a 0 there: 407.
+- You may write 300 + 40 + 7 as 300407. Put the parts together so that the zeros are covered.
+- You may go by the order. 7 + 300 + 40 is 347 too, not 734.
+- You may think that there is only one way. 347 is also 200 + 140 + 7 and 340 + 7.
 
 ## Questions
 
 ```yaml
-- question: "What is the value of the digit 5 in the number 532?"
+- question: "What is the 5 in 532 worth?"
   type: multiple-choice
   options:
-    - "5, because 5 is the digit itself"
-    - "50, because 5 is in the tens place"
-    - "500, because 5 is in the hundreds place"
-    - "5,000, because it is the leading digit"
-  answer: 2
-  explanation: "In 532, the 5 is in the hundreds place, so its value is 5 × 100 = 500. The digit 5 looks the same everywhere, but its position determines what it is worth. Position is everything in a place value system. If the 5 were in the tens place (as in 253), it would be worth 50; in the ones place (as in 235), it would be worth just 5. Expanded form makes this visible: 532 = 500 + 30 + 2."
+    - "5, because it is the digit 5"
+    - "530, because the 3 comes right after it"
+    - "50, because it stands at the left end"
+    - "500, because it counts hundreds"
+  answer: 3
+  explanation: "The 5 stands in the hundreds place. Five hundreds are 500. In 253 the same digit is worth 50."
 
-- question: "What is the correct expanded form of 305, and what does the zero in the tens place tell you?"
+- question: "Which number is 300 + 5?"
   type: multiple-choice
   options:
-    - "300 + 50 + 0 — the zero holds the ones place and 5 is in the tens place"
-    - "300 + 0 + 5 — the zero means there are no tens; the 5 is in the ones place"
-    - "30 + 5 — zeros can be dropped from expanded form because they add nothing"
-    - "300 + 5 — the zero is just a placeholder and doesn't affect other digits' values"
-  answer: 1
-  explanation: "305 = 300 + 0 + 5. The zero in the tens place is critical: it shows that there are no tens in this number. Without the zero, 305 and 35 would look the same in some notations — the zero holds the tens place so that the 3 stays in the hundreds position and the 5 stays in the ones position. Expanded form for 305 is written as 300 + 0 + 5, making explicit that the tens value is 0 × 10 = 0."
+    - "35"
+    - "350"
+    - "305"
+    - "3,005"
+  answer: 2
+  explanation: "There are 3 hundreds, no tens and 5 ones. The 0 shows that there are no tens. Without it you would read 35."
 
 - question: "The digit 7 represents a different value in 70 than it does in 700."
   type: true-false
   answer: true
-  explanation: "True. In 70, the 7 is in the tens place, so it is worth 7 × 10 = 70. In 700, the 7 is in the hundreds place, so it is worth 7 × 100 = 700. The same digit, placed in different positions, represents quantities ten times apart. This is the fundamental principle of the place value system: position determines value. Expanded form makes both values visible: 70 = 70 + 0, and 700 = 700 + 0 + 0."
+  explanation: "In 70 the 7 counts tens, so it is worth 70. In 700 it counts hundreds, so it is worth 700. That is ten times as much."
 
 - question: "In the number 234, the digit 2 has a value of 2."
   type: true-false
   answer: false
-  explanation: "False. In 234, the digit 2 is in the hundreds place, so its value is 2 × 100 = 200. The digit 2 represents two hundred, not two. Students who say 'the 2 is worth 2' are reading the digit without considering its position. Expanded form — 234 = 200 + 30 + 4 — makes this explicit. The whole point of expanded form is to reveal what each digit is actually worth based on where it sits."
+  explanation: "The 2 counts hundreds, so it is worth 200. You can see it when you write 234 = 200 + 30 + 4."
 
-- question: "Explain why expanded form is more than just a notation exercise — how does understanding expanded form connect to doing addition with multi-digit numbers?"
+- question: "Is 347 = 200 + 140 + 7 right? How can you tell?"
   type: short-answer
-  answer: "Expanded form reveals that multi-digit addition is really place-by-place addition. When you add 234 + 153, you are adding the hundreds (200 + 100 = 300), the tens (30 + 50 = 80), and the ones (4 + 3 = 7) separately, then combining: 300 + 80 + 7 = 387. Every column in the standard addition algorithm corresponds to one position in expanded form."
-  explanation: "The column-by-column structure of the standard addition algorithm is directly an application of expanded form: you add the ones column, then the tens column, then the hundreds column — each column corresponds to one addend in the expanded representation. Understanding expanded form prevents students from treating multi-digit numbers as sequences of unrelated digits. It shows that 234 is not 'two, three, four' but 'two hundred plus thirty plus four' — a sum whose parts can be operated on independently and then recombined."
+  answer: "Yes. 200 + 140 = 340, and 340 + 7 = 347. One hundred was moved to the tens; the amount stays the same."
+  explanation: "A number can be split in many ways. The parts must add up to it."
 ```
 
 ## Explainer
 
-You already understand that three-digit numbers have a hundreds place, a tens place, and a ones place. **Expanded form** is simply a way of writing a number so that the full value of each digit is visible, rather than compressed into a single string. Writing 234 as 200 + 30 + 4 unpacks the number: the 2 is worth two hundred, the 3 is worth thirty, and the 4 is worth four.
+A number is written short: 347 is three hundreds, four tens and seven ones. Written long, it is 300 + 40 + 7.
 
-The value of a digit depends entirely on its **position**. The same digit 5 means something completely different depending on where it sits: 5 in the ones place is just five, but 5 in the tens place is fifty, and 5 in the hundreds place is five hundred. Expanded form makes these hidden positional values explicit by writing them out as separate addends.
+The place tells the worth. The 5 in 532 is 500, in 253 it is 50 and in 325 it is 5.
 
-A useful way to build expanded form is to identify each digit and multiply it by its place value: 2 is in the hundreds place, so its value is 2 × 100 = 200. The 3 is in the tens place, so its value is 3 × 10 = 30. The 4 is in the ones place, so its value is 4 × 1 = 4. Writing all three gives the expanded form: 200 + 30 + 4. Going the other direction — collapsing expanded form back into a number — is simply addition: 200 + 30 + 4 = 234.
+A place may be empty. 305 has no tens. Long, it is 300 + 0 + 5, or just 300 + 5. Short, you must write the 0, or it would be 35.
 
-Expanded form is not just a notation exercise. It is the foundation of how multi-digit addition and subtraction work. When you add 234 + 153, you are really adding 200 + 100 = 300 in the hundreds, 30 + 50 = 80 in the tens, and 4 + 3 = 7 in the ones, then combining: 300 + 80 + 7 = 387. Every algorithm for adding or subtracting large numbers is secretly expanded form in action.
+With a thousand it is the same: 4,062 = 4,000 + 60 + 2.
+
+The parts may stand in any order. Look at what each one is worth, not at where it stands.
+
+There are other ways to split. Take one hundred and make it ten tens: 347 = 200 + 140 + 7. Or take a ten and make it ten ones: 347 = 300 + 30 + 17. Check by adding. If the sum is 347, the split is right.
+
+What is this good for? It helps with adding. For 234 + 153, take 200 + 100, 30 + 50 and 4 + 3. That is 300 + 80 + 7 = 387.
+
+It helps with taking away too. For 243 − 18, split 243 into 200 + 30 + 13. Now there are enough ones. 13 − 8 = 5 and 30 − 10 = 20, so the answer is 225.

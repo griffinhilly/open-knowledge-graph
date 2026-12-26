@@ -1,0 +1,1311 @@
+{
+ "topic": "mean-median-mode",
+ "understand": {
+  "mean": "mean: share out all of it so that everyone has the same; add up, then divide by how many",
+  "median": "median: put the numbers in order and take the one in the middle; with two in the middle, the number halfway between",
+  "mode": "mode: the number that comes most often; there can be none, one, two or more",
+  "far": "one number far away pulls the mean, but hardly the median",
+  "choose": "which one tells most depends on the question"
+ },
+ "can": {
+  "find": {
+   "claim": "produce",
+   "does": "finds mean, median and mode of a short row"
+  },
+  "modes": {
+   "claim": "recognize",
+   "does": "tells whether there is no mode, one or two"
+  },
+  "change": {
+   "claim": "explain",
+   "does": "says what one changed number does to mean and median"
+  },
+  "level": {
+   "claim": "explain",
+   "does": "shows the mean by leveling towers"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "chooses the one that answers a real question"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "makes a row of numbers to order"
+  }
+ },
+ "errors": {
+  "mixes-up-the-names": {
+   "looks": "gives one of the others",
+   "suggests": "may know how, but not which name belongs to it",
+   "next": "say: median, middle; mode, most often; mean, fair shares"
+  },
+  "forgets-to-share": {
+   "looks": "gives the total",
+   "suggests": "took the first step of two",
+   "next": "now share it: how many numbers are there?"
+  },
+  "takes-the-largest": {
+   "looks": "gives the largest number",
+   "suggests": "may read \"most\" as \"largest\"",
+   "next": "mode asks: which one comes most often?"
+  },
+  "does-not-put-in-order": {
+   "looks": "takes the middle of the row as it stands",
+   "suggests": "may forget to put the numbers in order",
+   "next": "write them from smallest to largest first"
+  },
+  "thinks-there-is-always-one": {
+   "looks": "finds a mode where nothing repeats",
+   "suggests": "may think there must always be one",
+   "next": "ask: does any number come more often than the others?"
+  },
+  "overlooks-a-repeat": {
+   "looks": "misses a number that comes again",
+   "suggests": "may not have put them in order",
+   "next": "put them in order: equal ones then stand side by side"
+  },
+  "counts-every-repeat": {
+   "looks": "counts each number that repeats",
+   "suggests": "may not compare how often",
+   "next": "only the ones that come most often count"
+  },
+  "stops-at-the-first": {
+   "looks": "names one mode where there are two",
+   "suggests": "may stop after the first",
+   "next": "ask: does another number come just as often?"
+  },
+  "thinks-the-middle-moves-too": {
+   "looks": "says that the median changes too",
+   "suggests": "may think that every change moves everything",
+   "next": "put them in order again: which one is in the middle?"
+  },
+  "does-not-order-again": {
+   "looks": "says that only the mean changes",
+   "suggests": "may not have put them in order again",
+   "next": "put them in order again: which one is in the middle now?"
+  },
+  "overlooks-the-total": {
+   "looks": "says nothing changes",
+   "suggests": "may look only at the middle",
+   "next": "ask: is the total still the same?"
+  },
+  "does-not-balance": {
+   "looks": "says that something changes",
+   "suggests": "may see two changes and not that they cancel out",
+   "next": "one went up by as much as the other went down: is the total the same?"
+  },
+  "counts-how-often": {
+   "looks": "one number comes two times: says there are two modes",
+   "suggests": "may count how often it comes, not how many modes",
+   "next": "ask: which number is it? name the mode; how many did you name?"
+  }
+ },
+ "lines": {
+  "find.mean": "What is the mean?",
+  "find.mean.why": "add all the numbers, then divide by how many there are: fair shares",
+  "find.median": "What is the median?",
+  "find.median.why": "put the numbers in order; the one in the middle is the median",
+  "find.middle2": "What is the median?",
+  "find.middle2.why": "put them in order; two stand in the middle, so take the number halfway between",
+  "find.mode": "What is the mode?",
+  "find.mode.why": "the mode is the number that comes most often",
+  "modes": "How many modes does this row have?",
+  "modes.none": "no number comes more often than another: there is no mode",
+  "modes.one": "just one number comes most often",
+  "modes.most": "more than one number repeats, but only one of them comes most often",
+  "modes.two": "two numbers come equally often, and more often than the rest: both are modes",
+  "change": "What changes?",
+  "change.mean": "the total changes, so the mean does too; in order, the same number is still in the middle",
+  "change.both": "the total changes, and in order another number is now in the middle",
+  "change.none": "one went down by as much as the other went up: the total stays, and the middle one too"
+ },
+ "tasks": [
+  {
+   "id": "three-questions-one-row",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "find",
+    "items": [
+     {
+      "id": "mean",
+      "show": "Minutes a bus was late: 10, 1, 10, 5, 8, 5, 10.",
+      "a": "7 minutes",
+      "no": {
+       "8 minutes": "mixes-up-the-names",
+       "10 minutes": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "median",
+      "show": "Birds seen each day: 5, 12, 11, 14, 6, 5, 10.",
+      "a": "10 birds",
+      "no": {
+       "14 birds": "does-not-put-in-order",
+       "9 birds": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "mode",
+      "show": "Pages read each day: 9, 5, 3, 9, 4.",
+      "a": "9 pages",
+      "no": {
+       "5 pages": "mixes-up-the-names",
+       "6 pages": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "middle2",
+      "show": "Minutes a bus was late: 3, 9, 13, 3.",
+      "a": "6 minutes",
+      "no": {
+       "11 minutes": "does-not-put-in-order",
+       "7 minutes": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "mean",
+      "show": "Beans in each pod: 3, 12, 4, 3, 1, 11, 8.",
+      "a": "6 beans",
+      "no": {
+       "4 beans": "mixes-up-the-names",
+       "42 beans": "forgets-to-share"
+      }
+     },
+     {
+      "id": "median",
+      "show": "Minutes a bus was late: 11, 14, 6, 14, 5.",
+      "a": "11 minutes",
+      "no": {
+       "6 minutes": "does-not-put-in-order",
+       "10 minutes": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "mode",
+      "show": "Letters in each word: 6, 12, 4, 4, 9.",
+      "a": "4 letters",
+      "no": {
+       "12 letters": "takes-the-largest",
+       "6 letters": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "middle2",
+      "show": "Minutes a bus was late: 14, 4, 6, 8.",
+      "a": "7 minutes",
+      "no": {
+       "5 minutes": "does-not-put-in-order",
+       "8 minutes": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "mean",
+      "show": "Pages read each day: 10, 11, 5, 2, 2.",
+      "a": "6 pages",
+      "no": {
+       "5 pages": "mixes-up-the-names",
+       "2 pages": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "median",
+      "show": "Birds seen each day: 12, 6, 3, 9, 3, 3, 13.",
+      "a": "6 birds",
+      "no": {
+       "9 birds": "does-not-put-in-order",
+       "7 birds": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "mode",
+      "show": "Pages read each day: 9, 5, 9, 8, 10, 6, 2.",
+      "a": "9 pages",
+      "no": {
+       "10 pages": "takes-the-largest",
+       "8 pages": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "middle2",
+      "show": "Beans in each pod: 6, 11, 1, 10.",
+      "a": "8 beans",
+      "no": {
+       "6 beans": "does-not-put-in-order",
+       "7 beans": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "mean",
+      "show": "Beans in each pod: 7, 1, 9, 12, 9, 3, 8.",
+      "a": "7 beans",
+      "no": {
+       "8 beans": "mixes-up-the-names",
+       "9 beans": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "median",
+      "show": "Pages read each day: 7, 8, 8, 8, 3, 2, 6.",
+      "a": "7 pages",
+      "no": {
+       "8 pages": "does-not-put-in-order",
+       "6 pages": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "mode",
+      "show": "Birds seen each day: 6, 13, 5, 7, 4, 8, 13.",
+      "a": "13 birds",
+      "no": {
+       "7 birds": "mixes-up-the-names",
+       "8 birds": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "middle2",
+      "show": "Millimeters of rain each day: 1, 7, 1, 11, 1, 3.",
+      "a": "2 mm",
+      "no": {
+       "6 mm": "does-not-put-in-order",
+       "4 mm": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "mean",
+      "show": "Letters in each word: 4, 12, 2, 1, 13, 12, 5.",
+      "a": "7 letters",
+      "no": {
+       "5 letters": "mixes-up-the-names",
+       "12 letters": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "median",
+      "show": "Minutes a bus was late: 14, 10, 2, 3, 11, 13, 3.",
+      "a": "10 minutes",
+      "no": {
+       "3 minutes": "does-not-put-in-order",
+       "8 minutes": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "mode",
+      "show": "Letters in each word: 12, 2, 5, 4, 2.",
+      "a": "2 letters",
+      "no": {
+       "12 letters": "takes-the-largest",
+       "4 letters": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "middle2",
+      "show": "Beans in each pod: 5, 11, 11, 1.",
+      "a": "8 beans",
+      "no": {
+       "11 beans": "does-not-put-in-order",
+       "7 beans": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "mean",
+      "show": "Millimeters of rain each day: 6, 12, 14, 8, 13, 9, 8.",
+      "a": "10 mm",
+      "no": {
+       "9 mm": "mixes-up-the-names",
+       "8 mm": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "median",
+      "show": "Millimeters of rain each day: 3, 7, 13, 3, 4.",
+      "a": "4 mm",
+      "no": {
+       "13 mm": "does-not-put-in-order",
+       "6 mm": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "mode",
+      "show": "Beans in each pod: 12, 9, 12, 11, 13, 1, 5.",
+      "a": "12 beans",
+      "no": {
+       "13 beans": "takes-the-largest",
+       "11 beans": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "middle2",
+      "show": "Millimeters of rain each day: 1, 13, 12, 2, 11, 9.",
+      "a": "10 mm",
+      "no": {
+       "7 mm": "does-not-put-in-order",
+       "8 mm": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "mean",
+      "show": "Pages read each day: 2, 13, 4, 5, 12, 13, 14.",
+      "a": "9 pages",
+      "no": {
+       "12 pages": "mixes-up-the-names",
+       "13 pages": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "median",
+      "show": "Letters in each word: 6, 11, 6, 10, 7.",
+      "a": "7 letters",
+      "no": {
+       "6 letters": "does-not-put-in-order",
+       "8 letters": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "mode",
+      "show": "Minutes a bus was late: 10, 12, 12, 5, 1.",
+      "a": "12 minutes",
+      "no": {
+       "10 minutes": "mixes-up-the-names",
+       "8 minutes": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "middle2",
+      "show": "Birds seen each day: 2, 12, 2, 4.",
+      "a": "3 birds",
+      "no": {
+       "7 birds": "does-not-put-in-order",
+       "5 birds": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "mean",
+      "show": "Millimeters of rain each day: 9, 12, 11, 6, 14, 2, 2.",
+      "a": "8 mm",
+      "no": {
+       "9 mm": "mixes-up-the-names",
+       "2 mm": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "median",
+      "show": "Pages read each day: 3, 11, 10, 6, 6, 14, 13.",
+      "a": "10 pages",
+      "no": {
+       "6 pages": "does-not-put-in-order",
+       "9 pages": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "mode",
+      "show": "Pages read each day: 9, 2, 8, 13, 12, 10, 2.",
+      "a": "2 pages",
+      "no": {
+       "13 pages": "takes-the-largest",
+       "8 pages": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "middle2",
+      "show": "Minutes a bus was late: 7, 14, 3, 5, 12, 1.",
+      "a": "6 minutes",
+      "no": {
+       "4 minutes": "does-not-put-in-order",
+       "7 minutes": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "mean",
+      "show": "Pages read each day: 10, 5, 3, 1, 1.",
+      "a": "4 pages",
+      "no": {
+       "3 pages": "mixes-up-the-names",
+       "1 page": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "median",
+      "show": "Beans in each pod: 9, 8, 13, 8, 12.",
+      "a": "9 beans",
+      "no": {
+       "13 beans": "does-not-put-in-order",
+       "10 beans": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "mode",
+      "show": "Letters in each word: 9, 10, 4, 9, 2, 5, 3.",
+      "a": "9 letters",
+      "no": {
+       "10 letters": "takes-the-largest",
+       "5 letters": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "middle2",
+      "show": "Minutes a bus was late: 9, 13, 3, 11.",
+      "a": "10 minutes",
+      "no": {
+       "8 minutes": "does-not-put-in-order",
+       "9 minutes": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "mean",
+      "show": "Millimeters of rain each day: 9, 13, 3, 13, 2.",
+      "a": "8 mm",
+      "no": {
+       "9 mm": "mixes-up-the-names",
+       "13 mm": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "median",
+      "show": "Minutes a bus was late: 13, 4, 4, 12, 2, 10, 11.",
+      "a": "10 minutes",
+      "no": {
+       "12 minutes": "does-not-put-in-order",
+       "8 minutes": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "mode",
+      "show": "Minutes a bus was late: 9, 13, 3, 13, 12.",
+      "a": "13 minutes",
+      "no": {
+       "12 minutes": "mixes-up-the-names",
+       "10 minutes": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "middle2",
+      "show": "Millimeters of rain each day: 3, 2, 14, 9.",
+      "a": "6 mm",
+      "no": {
+       "8 mm": "does-not-put-in-order",
+       "7 mm": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "mean",
+      "show": "Millimeters of rain each day: 14, 6, 5, 1, 14.",
+      "a": "8 mm",
+      "no": {
+       "6 mm": "mixes-up-the-names",
+       "14 mm": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "median",
+      "show": "Minutes a bus was late: 14, 12, 1, 3, 8, 14, 11.",
+      "a": "11 minutes",
+      "no": {
+       "3 minutes": "does-not-put-in-order",
+       "9 minutes": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "mode",
+      "show": "Minutes a bus was late: 10, 2, 13, 3, 2.",
+      "a": "2 minutes",
+      "no": {
+       "13 minutes": "takes-the-largest",
+       "3 minutes": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "middle2",
+      "show": "Letters in each word: 5, 7, 3, 13.",
+      "a": "6 letters",
+      "no": {
+       "5 letters": "does-not-put-in-order",
+       "7 letters": "mixes-up-the-names"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "none-one-or-two",
+   "can": "modes",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "modes",
+    "groups": {
+     "none": "no mode",
+     "one": "one mode",
+     "two": "two modes"
+    },
+    "items": [
+     {
+      "g": "none",
+      "t": "10, 9, 5, 3, 1, 6, 7",
+      "e": {
+       "one": "thinks-there-is-always-one",
+       "two": "thinks-there-is-always-one"
+      }
+     },
+     {
+      "g": "none",
+      "t": "4, 1, 6, 9, 12",
+      "e": {
+       "one": "thinks-there-is-always-one",
+       "two": "thinks-there-is-always-one"
+      }
+     },
+     {
+      "g": "none",
+      "t": "2, 12, 9, 1, 8, 7",
+      "e": {
+       "one": "thinks-there-is-always-one",
+       "two": "thinks-there-is-always-one"
+      }
+     },
+     {
+      "g": "none",
+      "t": "3, 7, 8, 2, 1, 10, 9",
+      "e": {
+       "one": "thinks-there-is-always-one",
+       "two": "thinks-there-is-always-one"
+      }
+     },
+     {
+      "g": "none",
+      "t": "12, 1, 4, 2, 8, 3, 6, 11",
+      "e": {
+       "one": "thinks-there-is-always-one",
+       "two": "thinks-there-is-always-one"
+      }
+     },
+     {
+      "g": "none",
+      "t": "6, 1, 12, 8, 3",
+      "e": {
+       "one": "thinks-there-is-always-one",
+       "two": "thinks-there-is-always-one"
+      }
+     },
+     {
+      "g": "none",
+      "t": "8, 6, 7, 4, 1",
+      "e": {
+       "one": "thinks-there-is-always-one",
+       "two": "thinks-there-is-always-one"
+      }
+     },
+     {
+      "g": "none",
+      "t": "10, 5, 7, 2, 9, 4",
+      "e": {
+       "one": "thinks-there-is-always-one",
+       "two": "thinks-there-is-always-one"
+      }
+     },
+     {
+      "g": "none",
+      "t": "6, 9, 5, 4, 11, 7, 8",
+      "e": {
+       "one": "thinks-there-is-always-one",
+       "two": "thinks-there-is-always-one"
+      }
+     },
+     {
+      "g": "none",
+      "t": "2, 6, 4, 10, 8",
+      "e": {
+       "one": "thinks-there-is-always-one",
+       "two": "thinks-there-is-always-one"
+      }
+     },
+     {
+      "g": "none",
+      "t": "9, 5, 7, 10, 1, 11, 8",
+      "e": {
+       "one": "thinks-there-is-always-one",
+       "two": "thinks-there-is-always-one"
+      }
+     },
+     {
+      "g": "none",
+      "t": "7, 3, 2, 10, 12, 6",
+      "e": {
+       "one": "thinks-there-is-always-one",
+       "two": "thinks-there-is-always-one"
+      }
+     },
+     {
+      "g": "one",
+      "t": "2, 7, 2, 5, 6, 11, 9, 8",
+      "e": {
+       "none": "overlooks-a-repeat",
+       "two": "counts-how-often"
+      }
+     },
+     {
+      "g": "one",
+      "t": "8, 2, 9, 4, 4, 4, 1, 1",
+      "w": "most",
+      "e": {
+       "none": "overlooks-a-repeat",
+       "two": "counts-every-repeat"
+      }
+     },
+     {
+      "g": "one",
+      "t": "10, 4, 9, 9, 11, 9, 9, 10",
+      "w": "most",
+      "e": {
+       "none": "overlooks-a-repeat",
+       "two": "counts-every-repeat"
+      }
+     },
+     {
+      "g": "one",
+      "t": "5, 11, 2, 10, 11",
+      "e": {
+       "none": "overlooks-a-repeat",
+       "two": "counts-how-often"
+      }
+     },
+     {
+      "g": "one",
+      "t": "3, 10, 1, 7, 10",
+      "e": {
+       "none": "overlooks-a-repeat",
+       "two": "counts-how-often"
+      }
+     },
+     {
+      "g": "one",
+      "t": "12, 3, 12, 12, 2, 11, 8, 11",
+      "w": "most",
+      "e": {
+       "none": "overlooks-a-repeat",
+       "two": "counts-every-repeat"
+      }
+     },
+     {
+      "g": "one",
+      "t": "9, 11, 12, 8, 8",
+      "e": {
+       "none": "overlooks-a-repeat",
+       "two": "counts-how-often"
+      }
+     },
+     {
+      "g": "one",
+      "t": "3, 8, 7, 6, 11, 8",
+      "e": {
+       "none": "overlooks-a-repeat",
+       "two": "counts-how-often"
+      }
+     },
+     {
+      "g": "one",
+      "t": "5, 11, 1, 3, 9, 1, 5, 5",
+      "w": "most",
+      "e": {
+       "none": "overlooks-a-repeat",
+       "two": "counts-every-repeat"
+      }
+     },
+     {
+      "g": "one",
+      "t": "8, 11, 4, 11, 11, 9, 4, 10",
+      "w": "most",
+      "e": {
+       "none": "overlooks-a-repeat",
+       "two": "counts-every-repeat"
+      }
+     },
+     {
+      "g": "one",
+      "t": "5, 2, 4, 11, 10, 4",
+      "e": {
+       "none": "overlooks-a-repeat",
+       "two": "counts-how-often"
+      }
+     },
+     {
+      "g": "one",
+      "t": "12, 9, 5, 9, 10",
+      "e": {
+       "none": "overlooks-a-repeat",
+       "two": "counts-how-often"
+      }
+     },
+     {
+      "g": "two",
+      "t": "12, 4, 12, 7, 3, 4, 10",
+      "e": {
+       "one": "stops-at-the-first",
+       "none": "overlooks-a-repeat"
+      }
+     },
+     {
+      "g": "two",
+      "t": "6, 12, 11, 4, 11, 5, 1, 1",
+      "e": {
+       "one": "stops-at-the-first",
+       "none": "overlooks-a-repeat"
+      }
+     },
+     {
+      "g": "two",
+      "t": "2, 11, 8, 12, 10, 2, 7, 11",
+      "e": {
+       "one": "stops-at-the-first",
+       "none": "overlooks-a-repeat"
+      }
+     },
+     {
+      "g": "two",
+      "t": "7, 6, 9, 5, 9, 5",
+      "e": {
+       "one": "stops-at-the-first",
+       "none": "overlooks-a-repeat"
+      }
+     },
+     {
+      "g": "two",
+      "t": "1, 5, 8, 5, 2, 5, 1, 1",
+      "e": {
+       "one": "stops-at-the-first",
+       "none": "overlooks-a-repeat"
+      }
+     },
+     {
+      "g": "two",
+      "t": "3, 1, 1, 11, 3, 10",
+      "e": {
+       "one": "stops-at-the-first",
+       "none": "overlooks-a-repeat"
+      }
+     },
+     {
+      "g": "two",
+      "t": "8, 5, 2, 1, 11, 2, 10, 8",
+      "e": {
+       "one": "stops-at-the-first",
+       "none": "overlooks-a-repeat"
+      }
+     },
+     {
+      "g": "two",
+      "t": "12, 3, 7, 4, 6, 2, 6, 7",
+      "e": {
+       "one": "stops-at-the-first",
+       "none": "overlooks-a-repeat"
+      }
+     },
+     {
+      "g": "two",
+      "t": "9, 5, 9, 8, 8, 7",
+      "e": {
+       "one": "stops-at-the-first",
+       "none": "overlooks-a-repeat"
+      }
+     },
+     {
+      "g": "two",
+      "t": "6, 4, 8, 8, 6, 2, 9, 10",
+      "e": {
+       "one": "stops-at-the-first",
+       "none": "overlooks-a-repeat"
+      }
+     },
+     {
+      "g": "two",
+      "t": "6, 9, 2, 9, 1, 2, 8",
+      "e": {
+       "one": "stops-at-the-first",
+       "none": "overlooks-a-repeat"
+      }
+     },
+     {
+      "g": "two",
+      "t": "3, 4, 3, 12, 5, 12, 10, 9",
+      "e": {
+       "one": "stops-at-the-first",
+       "none": "overlooks-a-repeat"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "one-number-changes",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "change",
+    "groups": {
+     "mean": "only the mean",
+     "both": "mean and median",
+     "none": "neither of them"
+    },
+    "items": [
+     {
+      "g": "mean",
+      "t": "2, 8, 10, 11, 12: the 12 becomes 17",
+      "e": {
+       "both": "thinks-the-middle-moves-too",
+       "none": "overlooks-the-total"
+      }
+     },
+     {
+      "g": "both",
+      "t": "2, 8, 10, 11, 12: the 10 becomes 19",
+      "e": {
+       "mean": "does-not-order-again",
+       "none": "overlooks-the-total"
+      }
+     },
+     {
+      "g": "none",
+      "t": "2, 8, 10, 11, 12: the 2 becomes 1, the 11 becomes 12",
+      "e": {
+       "mean": "does-not-balance",
+       "both": "does-not-balance"
+      }
+     },
+     {
+      "g": "mean",
+      "t": "4, 7, 9, 12, 13: the 4 becomes 3, the 13 becomes 17",
+      "e": {
+       "both": "thinks-the-middle-moves-too",
+       "none": "overlooks-the-total"
+      }
+     },
+     {
+      "g": "both",
+      "t": "4, 7, 9, 12, 13: the 4 becomes 16, the 13 becomes 12",
+      "e": {
+       "mean": "does-not-order-again",
+       "none": "overlooks-the-total"
+      }
+     },
+     {
+      "g": "none",
+      "t": "4, 7, 9, 12, 13: the 4 becomes 2, the 13 becomes 15",
+      "e": {
+       "mean": "does-not-balance",
+       "both": "does-not-balance"
+      }
+     },
+     {
+      "g": "mean",
+      "t": "3, 4, 6, 9, 12: the 4 becomes 3, the 9 becomes 12",
+      "e": {
+       "both": "thinks-the-middle-moves-too",
+       "none": "overlooks-the-total"
+      }
+     },
+     {
+      "g": "both",
+      "t": "3, 4, 6, 9, 12: the 6 becomes 16, the 9 becomes 8",
+      "e": {
+       "mean": "does-not-order-again",
+       "none": "overlooks-the-total"
+      }
+     },
+     {
+      "g": "none",
+      "t": "3, 4, 6, 9, 12: the 3 becomes 2, the 9 becomes 10",
+      "e": {
+       "mean": "does-not-balance",
+       "both": "does-not-balance"
+      }
+     },
+     {
+      "g": "mean",
+      "t": "2, 4, 8, 10, 13: the 2 becomes 1",
+      "e": {
+       "both": "thinks-the-middle-moves-too",
+       "none": "overlooks-the-total"
+      }
+     },
+     {
+      "g": "both",
+      "t": "2, 4, 8, 10, 13: the 2 becomes 20",
+      "e": {
+       "mean": "does-not-order-again",
+       "none": "overlooks-the-total"
+      }
+     },
+     {
+      "g": "none",
+      "t": "2, 4, 8, 10, 13: the 2 becomes 0, the 13 becomes 15",
+      "e": {
+       "mean": "does-not-balance",
+       "both": "does-not-balance"
+      }
+     },
+     {
+      "g": "mean",
+      "t": "3, 5, 9, 10, 14: the 3 becomes 2, the 14 becomes 18",
+      "e": {
+       "both": "thinks-the-middle-moves-too",
+       "none": "overlooks-the-total"
+      }
+     },
+     {
+      "g": "both",
+      "t": "3, 5, 9, 10, 14: the 3 becomes 17, the 14 becomes 13",
+      "e": {
+       "mean": "does-not-order-again",
+       "none": "overlooks-the-total"
+      }
+     },
+     {
+      "g": "none",
+      "t": "3, 5, 9, 10, 14: the 3 becomes 2, the 10 becomes 11",
+      "e": {
+       "mean": "does-not-balance",
+       "both": "does-not-balance"
+      }
+     },
+     {
+      "g": "mean",
+      "t": "2, 6, 7, 11, 13: the 6 becomes 5, the 11 becomes 14",
+      "e": {
+       "both": "thinks-the-middle-moves-too",
+       "none": "overlooks-the-total"
+      }
+     },
+     {
+      "g": "both",
+      "t": "2, 6, 7, 11, 13: the 7 becomes 17, the 11 becomes 10",
+      "e": {
+       "mean": "does-not-order-again",
+       "none": "overlooks-the-total"
+      }
+     },
+     {
+      "g": "none",
+      "t": "2, 6, 7, 11, 13: the 2 becomes 0, the 13 becomes 15",
+      "e": {
+       "mean": "does-not-balance",
+       "both": "does-not-balance"
+      }
+     },
+     {
+      "g": "mean",
+      "t": "4, 5, 8, 12, 15: the 15 becomes 20",
+      "e": {
+       "both": "thinks-the-middle-moves-too",
+       "none": "overlooks-the-total"
+      }
+     },
+     {
+      "g": "both",
+      "t": "4, 5, 8, 12, 15: the 8 becomes 22",
+      "e": {
+       "mean": "does-not-order-again",
+       "none": "overlooks-the-total"
+      }
+     },
+     {
+      "g": "none",
+      "t": "4, 5, 8, 12, 15: the 4 becomes 3, the 12 becomes 13",
+      "e": {
+       "mean": "does-not-balance",
+       "both": "does-not-balance"
+      }
+     },
+     {
+      "g": "mean",
+      "t": "3, 6, 10, 13, 14: the 3 becomes 2, the 14 becomes 18",
+      "e": {
+       "both": "thinks-the-middle-moves-too",
+       "none": "overlooks-the-total"
+      }
+     },
+     {
+      "g": "both",
+      "t": "3, 6, 10, 13, 14: the 3 becomes 17, the 14 becomes 13",
+      "e": {
+       "mean": "does-not-order-again",
+       "none": "overlooks-the-total"
+      }
+     },
+     {
+      "g": "none",
+      "t": "3, 6, 10, 13, 14: the 3 becomes 1, the 14 becomes 16",
+      "e": {
+       "mean": "does-not-balance",
+       "both": "does-not-balance"
+      }
+     },
+     {
+      "g": "mean",
+      "t": "2, 5, 7, 9, 12: the 5 becomes 4, the 9 becomes 12",
+      "e": {
+       "both": "thinks-the-middle-moves-too",
+       "none": "overlooks-the-total"
+      }
+     },
+     {
+      "g": "both",
+      "t": "2, 5, 7, 9, 12: the 7 becomes 16, the 9 becomes 8",
+      "e": {
+       "mean": "does-not-order-again",
+       "none": "overlooks-the-total"
+      }
+     },
+     {
+      "g": "none",
+      "t": "2, 5, 7, 9, 12: the 2 becomes 1, the 9 becomes 10",
+      "e": {
+       "mean": "does-not-balance",
+       "both": "does-not-balance"
+      }
+     },
+     {
+      "g": "mean",
+      "t": "5, 6, 9, 11, 14: the 5 becomes 4",
+      "e": {
+       "both": "thinks-the-middle-moves-too",
+       "none": "overlooks-the-total"
+      }
+     },
+     {
+      "g": "both",
+      "t": "5, 6, 9, 11, 14: the 5 becomes 21",
+      "e": {
+       "mean": "does-not-order-again",
+       "none": "overlooks-the-total"
+      }
+     },
+     {
+      "g": "none",
+      "t": "5, 6, 9, 11, 14: the 5 becomes 3, the 14 becomes 16",
+      "e": {
+       "mean": "does-not-balance",
+       "both": "does-not-balance"
+      }
+     },
+     {
+      "g": "mean",
+      "t": "4, 6, 11, 13, 15: the 4 becomes 3, the 15 becomes 19",
+      "e": {
+       "both": "thinks-the-middle-moves-too",
+       "none": "overlooks-the-total"
+      }
+     },
+     {
+      "g": "both",
+      "t": "4, 6, 11, 13, 15: the 4 becomes 18, the 15 becomes 14",
+      "e": {
+       "mean": "does-not-order-again",
+       "none": "overlooks-the-total"
+      }
+     },
+     {
+      "g": "none",
+      "t": "4, 6, 11, 13, 15: the 4 becomes 3, the 13 becomes 14",
+      "e": {
+       "mean": "does-not-balance",
+       "both": "does-not-balance"
+      }
+     },
+     {
+      "g": "mean",
+      "t": "3, 7, 8, 12, 14: the 7 becomes 6, the 12 becomes 15",
+      "e": {
+       "both": "thinks-the-middle-moves-too",
+       "none": "overlooks-the-total"
+      }
+     },
+     {
+      "g": "both",
+      "t": "3, 7, 8, 12, 14: the 8 becomes 18, the 12 becomes 11",
+      "e": {
+       "mean": "does-not-order-again",
+       "none": "overlooks-the-total"
+      }
+     },
+     {
+      "g": "none",
+      "t": "3, 7, 8, 12, 14: the 3 becomes 1, the 14 becomes 16",
+      "e": {
+       "mean": "does-not-balance",
+       "both": "does-not-balance"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "level-the-towers",
+   "can": "level",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "2, 7, 5 and 2",
+      "m": "4",
+      "n": "16 cubes on 4 towers"
+     },
+     {
+      "t": "2, 2, 6, 3 and 7",
+      "m": "4",
+      "n": "20 cubes on 5 towers"
+     },
+     {
+      "t": "9, 3 and 3",
+      "m": "5",
+      "n": "15 cubes on 3 towers"
+     }
+    ]
+   },
+   "materials": "about 20 blocks or cubes that stack",
+   "setup": "child builds towers of {t}",
+   "ask": "say: make them all the same height; take no cube away and add none | ask before: how high will they be? | answer: {m}: {n} | ask: how could you find out with numbers, without moving a cube? | then: now build other towers with the same mean",
+   "watch": [
+    {
+     "see": "moves cubes from the high towers to the low ones",
+     "means": "sees the mean as fair shares",
+     "next": "ask: could the mean ever be higher than the highest tower?"
+    },
+    {
+     "see": "pulls all down and deals them out",
+     "means": "the same idea, with adding and dividing",
+     "next": "ask: what did you do first, and then?"
+    },
+    {
+     "see": "guesses the height that comes most often",
+     "means": "may be thinking of the mode",
+     "next": "ask: will that be the same when all are level?"
+    }
+   ],
+   "safety": "small cubes: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "which-one-would-you-tell",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "a shop sold shoes of these sizes: 36, 37, 37, 37, 38, 38, 42; which size should it order most of?",
+      "a": "the mode, 37, since more people bought it than any other size; the median is 37 here too, but the middle size need not be the one bought most often; nobody needs the mean size of about 37.86"
+     },
+     {
+      "d": "a bus was late by 0, 1, 2, 1, 0, 2 and 50 minutes; how late is it on a usual day?",
+      "a": "the median, 1 minute: the one bad day pulls the mean up to 8 minutes"
+     },
+     {
+      "d": "four friends picked 2, 7, 3 and 4 baskets of apples and want to share them fairly; how many baskets does each get?",
+      "a": "the mean, 4 baskets: sharing fairly is just what the mean does"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "read it aloud and write down the numbers: {d}",
+   "ask": "child finds mean, median and mode, as far as there is one | ask: which of them answers the question? why not the others? | answer: {a} | then: make up a question for which another one would be the best",
+   "watch": [
+    {
+     "see": "asks what the number is needed for",
+     "means": "just the right start",
+     "next": "ask: which one would the bus company like to print? why?"
+    },
+    {
+     "see": "always takes the mean",
+     "means": "the one that is known best",
+     "next": "ask: on how many days was the bus that late?"
+    },
+    {
+     "see": "chooses another one and has a good reason",
+     "means": "can be right: listen to the reason",
+     "next": "ask: what would somebody learn from it, and what not?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-row-made-to-order",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "five numbers with median 6 and mean 6",
+      "x": "3, 6, 6, 6, 9"
+     },
+     {
+      "o": "five numbers with mode 5 and mean 7",
+      "x": "4, 5, 5, 9, 12"
+     },
+     {
+      "o": "five numbers with no mode and median 3",
+      "x": "6, 1, 3, 2, 8"
+     },
+     {
+      "o": "five numbers with mode 8 and median 6",
+      "x": "1, 4, 6, 8, 8"
+     }
+    ]
+   },
+   "materials": "five paper slips | pencil",
+   "setup": "say: write a number on each slip, so that you get {o}",
+   "ask": "child lays the slips in order and tries | one of many: {x} | ask: how can you check it? | then: change two slips so that all still fits",
+   "watch": [
+    {
+     "see": "lays the middle slip first",
+     "means": "uses what the median says",
+     "next": "ask: which slips may you change without moving the median?"
+    },
+    {
+     "see": "moves one up and another down by as much",
+     "means": "knows how the mean stays",
+     "next": "ask: would that also work with three slips?"
+    },
+    {
+     "see": "finds a different row from the example",
+     "means": "there are many right ones",
+     "next": "check it together: order, middle, total, most often"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "an X for each thing": "line-plot-measurements",
+  "reading numbers from a table": "interpreting-data-tables"
+ },
+ "sources": [
+  "https://arxiv.org/pdf/2004.10302"
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "title": "Ways to estimate",
+ "intro": "The child is learning several ways to find an answer that is about right, such as rounding or keeping the first digits. The numbers and the use decide which way is good.",
+ "errors": {
+  "forgets-the-broken-ten": {
+   "means": "The child may forget that a ten was used.",
+   "next": "Cross out the ten when it is opened and write what is left."
+  },
+  "forgets-the-new-ten": {
+   "means": "The child may write only the last digit of each column and lose the rest.",
+   "next": "Draw it with tens and ones. Ask, \"Where did the ten ones go?\""
+  },
+  "front-for-rounding": {
+   "means": "The child may see zeros and think of rounding.",
+   "next": "Round each number. Ask, \"Do you get the same as here?\""
+  },
+  "misses-the-cluster": {
+   "means": "The child may not notice the × sign.",
+   "next": "Ask, \"Where did all the numbers go?\""
+  },
+  "misses-the-easy-pair": {
+   "means": "The child may be looking only at how far the number moved.",
+   "next": "Ask, \"Does the small number fit into it with nothing left?\""
+  },
+  "other-sum": {
+   "means": "The child may not have looked at the sign.",
+   "next": "Say the sum aloud before starting."
+  },
+  "plays-it-the-wrong-way": {
+   "means": "The child may go by a rule and not think about what must not happen.",
+   "next": "Ask, \"What would be bad here, too much or too little? Which way avoids it?\""
+  },
+  "rounding-for-front": {
+   "means": "The child may not check where a number went up.",
+   "next": "Look for a first digit that changed."
+  },
+  "smaller-from-larger": {
+   "means": "The child may think that the top digit always has enough.",
+   "next": "Ask, \"You have 3 ones and must give 7. What can you do?\""
+  },
+  "takes-another-way": {
+   "means": "The child may not know the names yet.",
+   "next": "Ask what happened to each number."
+  },
+  "writes-both-digits": {
+   "means": "The child may not know that a column holds just one digit.",
+   "next": "Ask, \"How many tens and ones is 12?\""
+  },
+  "wrong-group": {
+   "means": "The child may be guessing, or may not know yet what the question means.",
+   "next": "Say in your own words what the question asks, then try one easy number."
+  }
+ },
+ "tasks": {
+  "hundreds-in-the-head": {
+   "title": "Hundreds in your head",
+   "about": "In this game the child adds and takes away full hundreds."
+  },
+  "which-way-was-it": {
+   "title": "Which way was it?",
+   "about": "In this game the child tells how an estimate was made."
+  },
+  "on-the-safe-side": {
+   "title": "On the safe side",
+   "about": "In this game the child rounds to the safe side."
+  },
+  "three-ways-for-one-sum": {
+   "title": "Three ways for one sum",
+   "materials": "Paper and a pencil.",
+   "setup": "Write: {s}.",
+   "say": "Say, \"Estimate it in three ways. Round to the nearest hundred, or the nearest ten for two digits. Keep only the first digits. Use one number for all if they are close together.\" Ask, \"Which was quickest? Which comes nearest?\" Now work it out. Rounding: {a}. First digits: {b}. One number for all: {c}. Exactly {x}: {w}.",
+   "watch": [
+    {
+     "see": "Says which way suits these numbers and why.",
+     "means": "The child may be choosing a way and not just using a habit.",
+     "next": "Say, \"Make up numbers for which another way is better.\""
+    },
+    {
+     "see": "Uses the same way each time.",
+     "means": "The child may know only one.",
+     "next": "Do one of the others together."
+    },
+    {
+     "see": "Thinks the nearest estimate is always the best.",
+     "means": "It may also take longest.",
+     "next": "Ask, \"What if you had only three seconds?\""
+    },
+    {
+     "see": "Finds one more way.",
+     "means": "That is good, if it is close and quick.",
+     "next": "Let the child explain it and try it on other numbers."
+    }
+   ],
+   "values": {
+    "one number for all is quickest; rounding gives the same here; first digits only is too low": "one number for all is quickest, rounding gives the same here, and first digits only is too low",
+    "rounding is close and quick; first digits only is far too low": "rounding is close and quick, and first digits only is far too low",
+    "the three are not all close to one number": "not a good way here, because the three are not all close to one number",
+    "the three are far apart": "not a good way here, because the three are far apart"
+   }
+  },
+  "mend-the-first-guess": {
+   "title": "Mend the first guess",
+   "materials": "Paper and a pencil.",
+   "setup": "Write: {s}.",
+   "say": "Say, \"Keep only the first digits: {f}.\" Ask, \"Is that too high or too low? How do you know?\" Then ask, \"You left out {r}. About how much is that together?\" Put it back. Answer: too low, since something was left out of each number. The rest is about {m}, so the sum is about {t}. Exactly it is {x}.",
+   "watch": [
+    {
+     "see": "Sees that this way is always too low for plus.",
+     "means": "The child may know what it does.",
+     "next": "Ask, \"And when you keep first digits in a product?\""
+    },
+    {
+     "see": "Rounds the rest and adds it.",
+     "means": "The child may see that a rough guess can be mended.",
+     "next": "Ask, \"How close do you need it?\""
+    },
+    {
+     "see": "Adds the rest exactly.",
+     "means": "Then it is the exact answer, not an estimate.",
+     "next": "Ask, \"How could you do it faster?\""
+    },
+    {
+     "see": "Starts again with rounding.",
+     "means": "That is a fine way too.",
+     "next": "Compare the two."
+    }
+   ]
+  },
+  "count-one-square": {
+   "title": "Count one part",
+   "materials": "A sheet of paper, a pencil and a ruler.",
+   "setup": "The child makes a great many small dots all over the sheet, at least a hundred, {how}.",
+   "say": "Ask, \"About how many dots are there? Guess first.\" Then fold or draw the sheet into {k} equal parts. Count the dots in one part and use that for the whole sheet. Ask, \"Is it a good part to count?\" Count one more and compare. Answer: dots in one part times {k}. Note that {note}.",
+   "watch": [
+    {
+     "see": "Picks a part with a usual number of dots.",
+     "means": "The child may see that one part must stand for all.",
+     "next": "Ask, \"What if we had taken the emptiest one?\""
+    },
+    {
+     "see": "Counts all the dots.",
+     "means": "That is right, but slow.",
+     "next": "Ask, \"And if they were birds in the sky?\""
+    },
+    {
+     "see": "Gets two different answers from two parts.",
+     "means": "That happens. The dots are not even.",
+     "next": "Ask, \"What number lies between the two?\""
+    },
+    {
+     "see": "Guesses and does not count a part.",
+     "means": "Nobody can check a guess like that.",
+     "next": "Say, \"Show me how you get to your number.\""
+    }
+   ],
+   "values": {
+    "one part alone can be far off here; take a full one and an empty one and use a number between them": "one part alone can be far off here. Take a full one and an empty one and use a number between them",
+    "one part tells little here; count a full one, a half full one and an empty one and use a number between them": "one part tells little here. Count a full one, a half full one and an empty one and use a number between them"
+   }
+  }
+ },
+ "lines": {
+  "way": "How was this estimate made? Tap one. Then tap the check mark.",
+  "way.round": "A number went to its nearest round number.",
+  "way.front": "Only the first digits were kept.",
+  "way.clus": "One number stands for all of them.",
+  "way.easy": "A number was changed so that nothing is left over.",
+  "way.w0": "Both numbers went to the nearest hundred. Keeping only the first digits would give 600 and 500.",
+  "way.w1": "Both numbers went to the nearest hundred. Keeping only the first digits would give 800 and 400.",
+  "way.w2": "Both numbers went to the nearest hundred. Keeping only the first digits would give 600 and 400.",
+  "way.w3": "Both numbers went to the nearest hundred. Keeping only the first digits would give 400 and 200.",
+  "way.w4": "Both numbers went to the nearest hundred. Keeping only the first digits would give 800 and 400.",
+  "way.w5": "Both numbers went to the nearest hundred. Keeping only the first digits would give 700 and 200.",
+  "way.w6": "Both numbers went to the nearest hundred. Keeping only the first digits would give 800 and 500.",
+  "way.w7": "Both numbers went to the nearest hundred. Keeping only the first digits would give 800 and 200.",
+  "way.w8": "Both numbers went to the nearest hundred. Keeping only the first digits would give 500 and 400.",
+  "way.w9": "Both numbers went to the nearest hundred. Keeping only the first digits would give 700 and 100.",
+  "way.w10": "The first digits stay and the rest turns to zeros. Rounding would give 500 and 300.",
+  "way.w11": "The first digits stay and the rest turns to zeros. Rounding would give 500 and 200.",
+  "way.w12": "The first digits stay and the rest turns to zeros. Rounding would give 900 and 400.",
+  "way.w13": "The first digits stay and the rest turns to zeros. Rounding would give 400 and 300.",
+  "way.w14": "The first digits stay and the rest turns to zeros. Rounding would give 900 and 600.",
+  "way.w15": "The first digits stay and the rest turns to zeros. Rounding would give 700 and 400.",
+  "way.w16": "The first digits stay and the rest turns to zeros. Rounding would give 800 and 400.",
+  "way.w17": "The first digits stay and the rest turns to zeros. Rounding would give 600 and 500.",
+  "way.w18": "The first digits stay and the rest turns to zeros. Rounding would give 800 and 700.",
+  "way.w19": "The first digits stay and the rest turns to zeros. Rounding would give 500 and 300.",
+  "way.w20": "All 4 numbers are close to 50, so 50 stands for each of them.",
+  "way.w21": "All 3 numbers are close to 20, so 20 stands for each of them.",
+  "way.w22": "All 4 numbers are close to 80, so 80 stands for each of them.",
+  "way.w23": "All 3 numbers are close to 300, so 300 stands for each of them.",
+  "way.w24": "All 4 numbers are close to 40, so 40 stands for each of them.",
+  "way.w25": "All 3 numbers are close to 70, so 70 stands for each of them.",
+  "way.w26": "All 3 numbers are close to 200, so 200 stands for each of them.",
+  "way.w27": "All 4 numbers are close to 90, so 90 stands for each of them.",
+  "way.w28": "All 3 numbers are close to 60, so 60 stands for each of them.",
+  "way.w29": "All 4 numbers are close to 30, so 30 stands for each of them.",
+  "way.w30": "7 goes into 140 exactly 20 times. 153 was not rounded to the nearest ten, it was changed to fit.",
+  "way.w31": "6 goes into 180 exactly 30 times. 185 was not rounded to the nearest ten, it was changed to fit.",
+  "way.w32": "8 goes into 240 exactly 30 times. 259 was not rounded to the nearest ten, it was changed to fit.",
+  "way.w33": "9 goes into 360 exactly 40 times. 343 was not rounded to the nearest ten, it was changed to fit.",
+  "way.w34": "4 goes into 120 exactly 30 times. 131 was not rounded to the nearest ten, it was changed to fit.",
+  "way.w35": "7 goes into 280 exactly 40 times. 293 was not rounded to the nearest ten, it was changed to fit.",
+  "way.w36": "6 goes into 420 exactly 70 times. 437 was not rounded to the nearest ten, it was changed to fit.",
+  "way.w37": "8 goes into 560 exactly 70 times. 571 was not rounded to the nearest ten, it was changed to fit.",
+  "way.w38": "3 goes into 270 exactly 90 times. 281 was not rounded to the nearest ten, it was changed to fit.",
+  "way.w39": "9 goes into 180 exactly 20 times. 205 was not rounded to the nearest ten, it was changed to fit.",
+  "safe": "You want to be on the safe side. Which way do you round? Tap one. Then tap the check mark.",
+  "safe.up": "What you need must not be taken too low.",
+  "safe.down": "What you have must not be taken too high.",
+  "safe.w0": "If you take the prices too low, you may stand there with too little money.",
+  "safe.w1": "If you count too few guests, somebody has no chair.",
+  "safe.w2": "If you allow too little time, you miss the train.",
+  "safe.w3": "If you take the weights too low, the load may be over the limit.",
+  "safe.w4": "If you take the lengths too low, the cloth is too short.",
+  "safe.w5": "If you count too few guests, somebody has no cup.",
+  "safe.w6": "If you take the wall too small, the paint runs out.",
+  "safe.w7": "If you count too few children, somebody has no seat.",
+  "safe.w8": "If you take the sides too short, the ribbon does not go round.",
+  "safe.w9": "If you take the weights too low, the suitcase may be over 50 pounds.",
+  "safe.w10": "If you allow too little time, the show starts before you are done.",
+  "safe.w11": "If you take the lengths too short, a shelf may stick out of the car.",
+  "safe.w12": "If you take the film too small, it may not fit after all.",
+  "safe.w13": "If you take the floor too small, there are too few tiles.",
+  "safe.w14": "If you take too little for each dog, the food runs out before the week ends.",
+  "safe.w15": "If you take the truck too light, it may be over the limit.",
+  "safe.w16": "If you hope for too much, you may not have the money for the ball.",
+  "safe.w17": "If you count too many apples, you promise a pie that you cannot bake.",
+  "safe.w18": "If you take the time too long, the battery may stop before you are done.",
+  "safe.w19": "If you think you have more water than you do, you may run out on the way.",
+  "safe.w20": "If you take the ribbon too long, it may not go round after all.",
+  "safe.w21": "If you think you have more time than you do, the model stays unfinished.",
+  "safe.w22": "If you think there is more tape than there is, it runs out before you are done.",
+  "safe.w23": "If you count too many helpers, some of the work is left undone.",
+  "safe.w24": "If you think you have more paint than you do, part of the door stays bare.",
+  "safe.w25": "If you take the savings too high, you may not be able to pay for the trip.",
+  "safe.w26": "If you think there is more gas than there is, the car may stop on the way.",
+  "safe.w27": "If you think you have more beans than you do, you promise a soup that you cannot cook.",
+  "safe.w28": "If you take the free space too large, some books may not fit.",
+  "safe.w29": "If you think there is more food than there is, the bag is empty before the week ends.",
+  "safe.w30": "If you think you have more wool than you do, the hat stays unfinished.",
+  "safe.w31": "If you take the room too large, somebody has no place for a tent.",
+  "way.w40": "347 went to the nearest ten. 6 does not go into 350 with nothing left over.",
+  "way.w41": "587 went to the nearest ten. 8 does not go into 590 with nothing left over.",
+  "way.w42": "167 went to the nearest ten. 4 does not go into 170 with nothing left over.",
+  "way.w43": "48 went to the nearest ten. Keeping only the first digit would give 40.",
+  "way.w44": "78 went to the nearest ten. Keeping only the first digit would give 70.",
+  "way.w45": "29 went to the nearest ten. Keeping only the first digit would give 20.",
+  "way.w46": "The first digit stays and the rest turns to zero. Rounding would give 90.",
+  "way.w47": "The first digit stays and the rest turns to zero. Rounding would give 70.",
+  "way.w48": "The first digit stays and the rest turns to zero. Rounding would give 40."
+ }
+}

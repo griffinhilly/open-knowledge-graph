@@ -26,60 +26,83 @@ status: validated
 # Tense Consistency and Sequence of Tenses
 
 ## Core Idea
-Tense consistency requires that a writer maintain a consistent time frame throughout a piece of writing unless a deliberate shift is needed. The sequence of tenses governs how the tense of a dependent clause relates to the tense of its main clause (She said that she was leaving vs. She says that she is leaving). Unnecessary tense shifts are a common source of reader confusion in student writing.
+When you tell a story, choose a time, now or then, and stay in it. Change only for a reason, when something was earlier, is still so or is still to come. A jump without a reason makes your reader stop: “Omar opened the door, sees a goat and laughed.” To find the jump, read only the verbs.
 
 ## How It's Best Learned
-Edit passages with intentional tense errors, identifying each shift as either justified (a genuine change in time frame) or erroneous. Practice transforming present-tense narratives to past tense and vice versa to build flexibility.
+1. Put a ring round all the verbs in a text of yours.
+2. Read only those, one after the other, such as “opened, sees, laughed”.
+3. At each change, ask if there is a reason. Is it earlier, still so or still to come?
+4. If there is no reason, change that one verb.
+5. For practice, tell a small story in the present, and then tell it in the past.
+
+If you are stuck, put “yesterday” in front of each sentence about the past. Does the verb fit?
 
 ## Common Misconceptions
-- Shifting from past to present tense mid-paragraph when recounting a story without intending to use the 'historical present.'
-- Applying tense sequence rules for indirect speech incorrectly when the reporting verb is in the past.
+- You begin with “yesterday” and slip into the present when the story gets exciting. Decide on one.
+- You make all verbs the same, also when there is a reason to change. Both are right in “My aunt lives in Peru. She moved there long ago.”
+- You think a story must be in the past. The present is fine if you keep it up.
+- You think “She said that she is ill” is always wrong. It is fine when she is still ill.
+- You forget the odd verbs, as in “He took his boots and goes out.” Write “went”.
 
 ## Questions
 
 ```yaml
-- question: "A student writes: 'Maya walked into the classroom. She looks nervous. She sat down quickly.' What is the error?"
+- question: "“Maya walked in. She looks nervous. She sat down.” Which verb is out of step?"
   type: multiple-choice
   options:
-    - "There is no error — shifting tenses is always allowed in narrative writing"
-    - "An unjustified shift from past tense to present tense mid-narrative, then back to past"
-    - "The sentences are too short to maintain tense consistency"
-    - "The past tense verbs 'walked' and 'sat' should be replaced with past perfect 'had walked' and 'had sat'"
+    - "walked"
+    - "looks"
+    - "sat"
+    - "none of them"
   answer: 1
-  explanation: "'Walked' and 'sat' are past tense; 'looks' switches to present tense without reason. This is accidental drift — the writer didn't intend to use the historical present, so the shift just confuses the reader's sense of when events occur. All three verbs should be in the same past tense: walked, looked, sat. Tense shifts are only acceptable when they reflect a genuine change in time frame."
+  explanation: "“Walked” and “sat” are past. So write “looked”."
 
-- question: "A student writes: 'He claimed he has seen the accident.' What is the correct sequence-of-tenses form?"
+- question: "Which change of time has a good reason?"
   type: multiple-choice
   options:
-    - "He claimed he has seen the accident — no change needed"
-    - "He claimed he had seen the accident — the subordinate tense must backshift"
-    - "He claimed he sees the accident — reporting verbs trigger present tense"
-    - "He claims he has seen the accident — the main verb should match the subordinate tense"
+    - "We found a cave and go in."
+    - "The bus had left before we came."
+    - "The wind blew, and the tent shakes."
+    - "I opened the box, and a moth flies out."
   answer: 1
-  explanation: "When the reporting verb ('claimed') is in the past tense, the subordinate clause must backshift one step: present perfect 'has seen' becomes past perfect 'had seen.' Using 'has seen' after a past reporting verb is a sequence-of-tenses error. The rule: past main verb → backshift the subordinate tense. Present main verb ('claims') → no backshift needed ('claims he has seen' is correct)."
+  explanation: "The bus left earlier, and “had” shows it."
 
-- question: "Using the historical present tense — narrating past events as if they're happening now — is an acceptable stylistic choice as long as it is maintained consistently throughout the passage."
+- question: "You may tell a whole story in the present, as if it happened now."
   type: true-false
   answer: true
-  explanation: "The historical present ('Caesar crosses the Rubicon') is a legitimate technique that creates immediacy and vividness. It is not an error. The requirement is consistency: once you choose the historical present for a passage, every verb in that passage must follow suit. Mixing historical present with past tense within the same passage creates the exact confusion that tense consistency rules are designed to prevent."
+  explanation: "Many books do. Keep it up to the end."
 
-- question: "An unexpected shift from past to present tense mid-paragraph generally signals a deliberate stylistic choice by the writer."
+- question: "All the verbs in a text must be in the same time."
   type: true-false
   answer: false
-  explanation: "Most mid-paragraph tense shifts in student writing are accidental — the writer drifts into present tense because it feels vivid in the moment, not because they intended a stylistic effect. A deliberate choice (like switching to the historical present) should be established clearly at the start of a passage and maintained consistently. Random mid-sentence or mid-paragraph shifts without clear purpose are errors, not style."
+  explanation: "Both are right in “My aunt lives in Peru. She moved there long ago.”"
 
-- question: "What is a practical method for checking tense consistency when revising a draft?"
+- question: "How can you find a verb that jumps in your own text?"
   type: short-answer
-  answer: "Scan all the verbs in the passage in sequence and ask whether they tell a coherent temporal story. Identify every shift and ask whether it reflects a genuine change in time frame. Align every verb to the established tense frame, adjusting sequence-of-tenses constructions (backshifting) where needed."
-  explanation: "Isolating the verbs removes distraction and makes tense patterns visible. When you see the verb sequence all at once — walked, said, runs, turned — the unjustified 'runs' stands out immediately. This targeted revision strategy is faster and more reliable than rereading the full draft looking for a feeling of inconsistency."
+  answer: "Put a ring round all the verbs, read only them, and ask at each change if there is a reason."
+  explanation: "In “opened, sees, laughed”, the word “sees” stands out."
 ```
 
 ## Explainer
 
-You already know that verb tense locates events in time — past, present, or future — and that English has a rich system for expressing not just when something happened but its relationship to other events. Tense consistency takes this one step further: it asks you to maintain a stable temporal frame across an entire piece of writing, so that the reader never has to stop and recalibrate their sense of "when."
+Read this: **Omar opened the door, sees a goat and laughed.** One verb is out of step: **sees**.
 
-The core principle is simple: **pick a time frame and stay in it unless you have a reason to leave**. If you are narrating a past event, every verb in that narrative should be in past tense unless you are describing something that happened even earlier (past perfect: *had arrived*), something still ongoing (past progressive: *was running*), or genuinely stepping outside the narrative frame. The error most writers make is not a principled shift — it's accidental drift. A writer starts a story in past tense, gets absorbed in the action, and slides into present tense mid-paragraph because the historical present feels vivid in the moment. The result is a reader who stumbles: "Wait, are we in the past or the present now?"
+A story has its time, and the reader stands in it with you.
 
-**Sequence of tenses** is the more formal side of tense consistency, governing how tenses in dependent clauses align with the main clause. When the main (reporting) verb is in the past, the subordinate clause follows: "She said she *was* tired" (not "is"), "He claimed he *had* seen it" (not "has seen"). This is called **backshifting** — tenses in reported speech shift one step back in time relative to the main verb. The present *is* becomes past *was*; the present perfect *has seen* becomes past perfect *had seen*. When the main verb is in the present, no backshift occurs: "She says she *is* tired." The mistake is mixing these — using a present-tense reporting verb with backshifted subordinate clauses, or a past reporting verb with unshifted ones.
+You can tell it as over: **Omar opened the door, saw a goat and laughed.** You can tell it as now: **Omar opens the door, sees a goat and laughs.** Both are good. Choose one.
 
-The practical test for any draft is to scan the verbs alone, in sequence, and ask: does this tell a coherent temporal story? If the tenses jump without cause — past to present to past — something needs repair. Not every shift is wrong: the **historical present** (narrating past events as if they're happening now: "Caesar crosses the Rubicon") is a legitimate stylistic choice, but once you choose it, consistency demands you maintain it throughout that passage. The revision strategy is to choose the appropriate frame, locate every verb in the problem section, and align each one to that frame — adjusting sequence-of-tenses constructions accordingly.
+Some changes have a reason:
+
+- **Earlier:** The goat had eaten the beans.
+- **Still so:** My aunt lives in Peru. She moved there long ago.
+- **Still to come:** We ate all the bread, so I will buy more.
+
+Why do we jump? The story gets exciting, and we feel as if it happened now. In talk, people do it on purpose.
+
+When you tell what somebody said, **Ben said that he was hungry** is the usual way. **Ben said that he is hungry** is fine if he still is.
+
+Facts can stay in the present: **She told us that whales breathe air.**
+
+To check your own text, put a ring round the verbs and read only them.
+
+Other languages have other habits. Some mark the time once and not in each verb. School English marks it each time.

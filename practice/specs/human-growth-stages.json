@@ -1,0 +1,758 @@
+{
+ "topic": "human-growth-stages",
+ "understand": {
+  "three": "three kinds of change: the body grows and changes by itself; people learn by doing; and people agree on some steps, such as when school starts or who may vote",
+  "speed": "the order is much alike for many people, but the time differs a lot, and not everybody does each thing",
+  "never": "change does not stop when one is grown: people learn and bodies change all life long",
+  "edges": "the stages have no sharp edges; they are names that people gave",
+  "adult": "being grown up does not mean having children; some do, some do not"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells a change of the body, something learned and something agreed on apart"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "puts small steps on the way in order"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "gives a reason in a made-up case"
+  },
+  "place": {
+   "claim": "transfer",
+   "does": "plans a place that works for people of each stage"
+  },
+  "say": {
+   "claim": "transfer",
+   "does": "says the same thing so that people of different ages can use it"
+  },
+  "mine": {
+   "claim": "produce",
+   "does": "shows how something was learned"
+  }
+ },
+ "errors": {
+  "thinks-skills-come-by-themselves": {
+   "looks": "takes something learned for something the body does alone",
+   "suggests": "it may look as if it just came one day",
+   "next": "ask: would it come without ever trying?"
+  },
+  "thinks-rules-are-nature": {
+   "looks": "takes a rule of people for a change of the body",
+   "suggests": "birthdays feel like nature",
+   "next": "ask: is it the same in all countries?"
+  },
+  "thinks-growing-is-learned": {
+   "looks": "takes a change of the body for something learned",
+   "suggests": "may think that one can practice it",
+   "next": "ask: could you practice getting taller?"
+  },
+  "thinks-all-go-at-one-speed": {
+   "looks": "takes one timetable for all",
+   "suggests": "may compare with others",
+   "next": "say: bodies have their own clocks, and early is not better"
+  },
+  "thinks-grown-means-finished": {
+   "looks": "thinks nothing changes after growing up",
+   "suggests": "the change is slow and hard to see",
+   "next": "ask: what might a grandparent learn this year?"
+  },
+  "thinks-size-tells-age": {
+   "looks": "reads age or ability from size",
+   "suggests": "larger ones are often older",
+   "next": "ask: who do you know in a story who is small and old?"
+  },
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud together and say what makes it belong there"
+  },
+  "starts-at-the-end": {
+   "looks": "taps the steps in exactly the opposite order",
+   "suggests": "may be starting from the end, or may have read the question the other way round",
+   "next": "ask: where does the question begin?"
+  },
+  "swaps-two-steps": {
+   "looks": "has the steps in a mixed order",
+   "suggests": "may know the steps and not yet what leads to what; with three steps this can also be a guess",
+   "next": "tell the three as a short story and listen for what cannot come yet"
+  },
+  "picks-an-odd-reason": {
+   "looks": "gives a reason that does not fit",
+   "suggests": "may not link the part and its job yet",
+   "next": "ask: what would go wrong without it?"
+  }
+ },
+ "lines": {
+  "whatkind": "what kind of change is this?",
+  "whatkind.body": "nobody has to practice it; the body does it in its own time",
+  "whatkind.learned": "it takes trying, showing and practice",
+  "whatkind.agreed": "it is a rule or a custom; elsewhere, or long ago, it can be different",
+  "talk": "on the way to talking, for many people. tap in order, beginning with the newborn",
+  "talk.why": "each step uses the one before; some people talk with signs or a device, and the steps are much alike",
+  "hands": "what hands can do, for many people. tap in order, beginning with the baby",
+  "hands.why": "from the whole hand to the fingertips; not every hand works alike, and there are other ways to write",
+  "teeth-shoes": "one made-up life. tap in order, beginning with the youngest",
+  "teeth-shoes.why": "baby, child, late teens, grown up; the years differ a lot from one person to the next",
+  "move": "on the way to walking, for many people. tap in order, beginning with the youngest",
+  "move.why": "some skip crawling, some walk early or late, and some get around on wheels all their life",
+  "grow.taller": "What does that tell you?",
+  "grow.taller.why": "people of one age differ a lot, and it says nothing about what they can do",
+  "grow.wheel": "Which stage of life is Sam in?",
+  "grow.wheel.why": "a stage is about age, not about one skill; people do things in different ways",
+  "grow.adult": "Is he an adult?",
+  "grow.adult.why": "grown people can live in many ways; some have children, some do not",
+  "grow.piano": "What do you think?",
+  "grow.piano.why": "it may take her more time, but learning does not stop",
+  "grow.vote": "Why is it not the same?",
+  "grow.vote.why": "laws differ from place to place; bodies do not follow laws",
+  "grow.talkless": "What is the crying good for?",
+  "grow.talkless.why": "crying is the first way to say: I need something",
+  "grow.early": "What is true?",
+  "grow.early.why": "these changes begin years apart in people of the same age; questions: ask a grown-up you trust, or a doctor",
+  "grow.edge": "What will be different in the morning?",
+  "grow.edge.why": "the names of the stages have no sharp edges; change is slow",
+  "grow.teen": "What follows from that?",
+  "grow.teen.why": "the brain ripens until the middle or late twenties; planning ahead gets easier",
+  "grow.old": "What helps to keep them strong?",
+  "grow.old.why": "bodies answer to use at every age",
+  "grow.back": "Is she a toddler now?",
+  "grow.back.why": "a skill can be lost and learned again; the person keeps the years they have lived"
+ },
+ "tasks": [
+  {
+   "id": "body-learned-agreed",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 12,
+   "about": "story",
+   "gen": "sortInto",
+   "params": {
+    "ask": "whatkind",
+    "groups": {
+     "body": "the body changes by itself",
+     "learned": "something learned",
+     "agreed": "something people agreed on"
+    },
+    "items": [
+     {
+      "t": "At about six, the first milk teeth get loose.",
+      "g": "body",
+      "e": {
+       "learned": "thinks-growing-is-learned",
+       "agreed": "wrong-group"
+      }
+     },
+     {
+      "t": "The bones of the legs get longer.",
+      "g": "body",
+      "e": {
+       "learned": "thinks-growing-is-learned",
+       "agreed": "wrong-group"
+      }
+     },
+     {
+      "t": "A teenager's voice gets deeper.",
+      "g": "body",
+      "e": {
+       "learned": "thinks-growing-is-learned",
+       "agreed": "wrong-group"
+      }
+     },
+     {
+      "t": "At 50, somebody finds gray hairs.",
+      "g": "body",
+      "e": {
+       "learned": "thinks-growing-is-learned",
+       "agreed": "wrong-group"
+      }
+     },
+     {
+      "t": "Skin gets lines and wrinkles.",
+      "g": "body",
+      "e": {
+       "learned": "thinks-growing-is-learned",
+       "agreed": "wrong-group"
+      }
+     },
+     {
+      "t": "Somebody can no longer get into last year's shoes.",
+      "g": "body",
+      "e": {
+       "learned": "thinks-growing-is-learned",
+       "agreed": "wrong-group"
+      }
+     },
+     {
+      "t": "The brain goes on ripening until after 20.",
+      "g": "body",
+      "e": {
+       "learned": "thinks-growing-is-learned",
+       "agreed": "wrong-group"
+      }
+     },
+     {
+      "t": "Soft parts of the bones turn hard.",
+      "g": "body",
+      "e": {
+       "learned": "thinks-growing-is-learned",
+       "agreed": "wrong-group"
+      }
+     },
+     {
+      "t": "Near the end of the teens, bodies stop getting taller.",
+      "g": "body",
+      "e": {
+       "learned": "thinks-growing-is-learned",
+       "agreed": "wrong-group"
+      }
+     },
+     {
+      "t": "New teeth come up at the back of the mouth.",
+      "g": "body",
+      "e": {
+       "learned": "thinks-growing-is-learned",
+       "agreed": "wrong-group"
+      }
+     },
+     {
+      "t": "Hair begins to grow under the arms.",
+      "g": "body",
+      "e": {
+       "learned": "thinks-growing-is-learned",
+       "agreed": "wrong-group"
+      }
+     },
+     {
+      "t": "A person can read a menu.",
+      "g": "learned",
+      "e": {
+       "body": "thinks-skills-come-by-themselves",
+       "agreed": "wrong-group"
+      }
+     },
+     {
+      "t": "Somebody ties a bow without looking.",
+      "g": "learned",
+      "e": {
+       "body": "thinks-skills-come-by-themselves",
+       "agreed": "wrong-group"
+      }
+     },
+     {
+      "t": "A toddler says cup and gets a cup.",
+      "g": "learned",
+      "e": {
+       "body": "thinks-skills-come-by-themselves",
+       "agreed": "wrong-group"
+      }
+     },
+     {
+      "t": "At 15, somebody can cook soup for four.",
+      "g": "learned",
+      "e": {
+       "body": "thinks-skills-come-by-themselves",
+       "agreed": "wrong-group"
+      }
+     },
+     {
+      "t": "A grandmother can use a new phone.",
+      "g": "learned",
+      "e": {
+       "body": "thinks-skills-come-by-themselves",
+       "agreed": "wrong-group"
+      }
+     },
+     {
+      "t": "Somebody can swim across a pool.",
+      "g": "learned",
+      "e": {
+       "body": "thinks-skills-come-by-themselves",
+       "agreed": "wrong-group"
+      }
+     },
+     {
+      "t": "A girl can write her name.",
+      "g": "learned",
+      "e": {
+       "body": "thinks-skills-come-by-themselves",
+       "agreed": "wrong-group"
+      }
+     },
+     {
+      "t": "A man of 50 can play the drums since last year.",
+      "g": "learned",
+      "e": {
+       "body": "thinks-skills-come-by-themselves",
+       "agreed": "wrong-group"
+      }
+     },
+     {
+      "t": "A boy can wait for his turn in a game.",
+      "g": "learned",
+      "e": {
+       "body": "thinks-skills-come-by-themselves",
+       "agreed": "wrong-group"
+      }
+     },
+     {
+      "t": "Somebody can sign a whole story with their hands.",
+      "g": "learned",
+      "e": {
+       "body": "thinks-skills-come-by-themselves",
+       "agreed": "wrong-group"
+      }
+     },
+     {
+      "t": "A person can find the way home with a map.",
+      "g": "learned",
+      "e": {
+       "body": "thinks-skills-come-by-themselves",
+       "agreed": "wrong-group"
+      }
+     },
+     {
+      "t": "At 18, people may vote in many countries.",
+      "g": "agreed",
+      "e": {
+       "body": "thinks-rules-are-nature",
+       "learned": "wrong-group"
+      }
+     },
+     {
+      "t": "At a certain age, school begins.",
+      "g": "agreed",
+      "e": {
+       "body": "thinks-rules-are-nature",
+       "learned": "wrong-group"
+      }
+     },
+     {
+      "t": "From a certain birthday on, people may drive a car.",
+      "g": "agreed",
+      "e": {
+       "body": "thinks-rules-are-nature",
+       "learned": "wrong-group"
+      }
+     },
+     {
+      "t": "A person gets a card with a photo and a number.",
+      "g": "agreed",
+      "e": {
+       "body": "thinks-rules-are-nature",
+       "learned": "wrong-group"
+      }
+     },
+     {
+      "t": "People over 65 pay less at the museum.",
+      "g": "agreed",
+      "e": {
+       "body": "thinks-rules-are-nature",
+       "learned": "wrong-group"
+      }
+     },
+     {
+      "t": "A festival is held for all who turn 20 this year.",
+      "g": "agreed",
+      "e": {
+       "body": "thinks-rules-are-nature",
+       "learned": "wrong-group"
+      }
+     },
+     {
+      "t": "From this birthday on, a person counts as grown up by law.",
+      "g": "agreed",
+      "e": {
+       "body": "thinks-rules-are-nature",
+       "learned": "wrong-group"
+      }
+     },
+     {
+      "t": "A ride is open only to people over 12.",
+      "g": "agreed",
+      "e": {
+       "body": "thinks-rules-are-nature",
+       "learned": "wrong-group"
+      }
+     },
+     {
+      "t": "Workers stop working at a set age and get a pension.",
+      "g": "agreed",
+      "e": {
+       "body": "thinks-rules-are-nature",
+       "learned": "wrong-group"
+      }
+     },
+     {
+      "t": "Somebody under six can ride the bus for free.",
+      "g": "agreed",
+      "e": {
+       "body": "thinks-rules-are-nature",
+       "learned": "wrong-group"
+      }
+     },
+     {
+      "t": "A team is only for players under ten.",
+      "g": "agreed",
+      "e": {
+       "body": "thinks-rules-are-nature",
+       "learned": "wrong-group"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "small-steps",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 8,
+   "about": "story",
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "talk",
+      "steps": [
+       "cries",
+       "babbles: ba ba ba",
+       "says one word at a time",
+       "puts two words together",
+       "tells a short story"
+      ]
+     },
+     {
+      "id": "hands",
+      "steps": [
+       "holds on to a finger that touches the palm",
+       "rakes up food with the whole hand",
+       "picks up a crumb with thumb and one finger",
+       "scribbles with a crayon",
+       "writes letters with a pencil"
+      ]
+     },
+     {
+      "id": "teeth-shoes",
+      "steps": [
+       "the first tooth comes through",
+       "the first milk tooth falls out",
+       "the last growth of the bones ends",
+       "the first gray hair shows"
+      ]
+     },
+     {
+      "id": "move",
+      "steps": [
+       "lifts the head for a moment",
+       "sits without help",
+       "pulls up to stand at a chair",
+       "takes some steps alone"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-would-you-say",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 10,
+   "about": "story",
+   "gen": "askAbout",
+   "params": {
+    "ask": "grow",
+    "items": [
+     {
+      "id": "taller",
+      "show": "Ana and Ben are both eight. Ana is a head taller.",
+      "a": "Their bodies have their own clocks.",
+      "no": {
+       "Ben did something wrong": "thinks-all-go-at-one-speed",
+       "Ana must be smarter": "thinks-size-tells-age"
+      }
+     },
+     {
+      "id": "wheel",
+      "show": "Sam is ten and gets around in a wheelchair. Sam has never walked.",
+      "a": "Childhood, like others of ten",
+      "no": {
+       "The toddler stage, when many learn to walk": "thinks-all-go-at-one-speed",
+       "No stage fits": "thinks-all-go-at-one-speed"
+      }
+     },
+     {
+      "id": "adult",
+      "show": "Mr. Park is 45 and has no children.",
+      "a": "Yes",
+      "no": {
+       "No, not until he has one": "thinks-rules-are-nature",
+       "Only half": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "piano",
+      "show": "Rosa is 70 and has started to play the piano.",
+      "a": "People can learn at any age.",
+      "no": {
+       "She will soon stop": "thinks-grown-means-finished",
+       "She is a child again": "thinks-grown-means-finished"
+      }
+     },
+     {
+      "id": "vote",
+      "show": "In one country people may vote at 16, in another at 18.",
+      "a": "People made the rule.",
+      "no": {
+       "Bodies ripen later in one country": "thinks-rules-are-nature",
+       "Somebody miscounted": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "talkless",
+      "show": "A baby cannot say what is wrong. It cries.",
+      "a": "It calls somebody.",
+      "no": {
+       "It makes the bones grow longer": "picks-an-odd-reason",
+       "It is naughty": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "early",
+      "show": "Two girls are eleven. One body has begun to change toward grown-up, the other has not.",
+      "a": "Both can be healthy.",
+      "no": {
+       "The first has won": "thinks-all-go-at-one-speed",
+       "The other is ill": "thinks-all-go-at-one-speed"
+      }
+     },
+     {
+      "id": "edge",
+      "show": "Tomorrow Jo turns 13.",
+      "a": "Hardly anything in the body",
+      "no": {
+       "Jo will be a new person with a deep voice": "thinks-rules-are-nature",
+       "Jo will have forgotten childhood": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "teen",
+      "show": "Max is 15 and as tall as many grown-ups. His brain is still ripening.",
+      "a": "Tall does not mean finished.",
+      "no": {
+       "He knows as much as any grown-up, for they are the same size": "thinks-size-tells-age",
+       "His head must still get much larger": "thinks-size-tells-age"
+      }
+     },
+     {
+      "id": "old",
+      "show": "Old people often have thinner bones and less muscle.",
+      "a": "Moving, as well as one can",
+      "no": {
+       "Sitting still": "thinks-grown-means-finished",
+       "Nothing at all helps": "thinks-grown-means-finished"
+      }
+     },
+     {
+      "id": "back",
+      "show": "Lin is 40 and could speak well. After an illness she has to learn many words again.",
+      "a": "No, she is a grown-up who relearns.",
+      "no": {
+       "Yes, whoever has to learn to talk is a toddler, at any age": "thinks-all-go-at-one-speed",
+       "Yes, the stages run backward after an illness": "thinks-all-go-at-one-speed"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-place-for-everyone",
+   "can": "place",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "spot": "a playground",
+      "few": "swings with and without a back, a path for wheels, a bench in the shade, something hard for teenagers",
+      "miss": "teenagers and old people"
+     },
+     {
+      "spot": "a waiting room",
+      "few": "a corner on the floor for toddlers, chairs with arms to push up from, room for a wheelchair, large signs, a plug for a phone",
+      "miss": "people who cannot read the signs yet, or no longer"
+     },
+     {
+      "spot": "a library",
+      "few": "low shelves, books with large letters, a quiet table for teenagers, a rug for babies, a ramp",
+      "miss": "babies, who also like books"
+     }
+    ]
+   },
+   "materials": "large paper, pencil",
+   "setup": "plan {spot} for five made-up people: a baby of eight months, a toddler, a child of nine, a teenager, somebody of eighty",
+   "ask": "say: each of the five must have a good hour here | ask for each: what can this person do by now? what is hard? what do they need? | your child draws one thing for each, such as {few} | often forgotten: {miss} | then say: one of the five uses a wheelchair. what do you change? could you know that from the age? (no)",
+   "watch": [
+    {
+     "see": "thinks from what the person can do and wants",
+     "means": "may see the stage from the inside",
+     "next": "ask: what would the teenager say about your plan?"
+    },
+    {
+     "see": "gives the old person only a chair",
+     "means": "may see only what gets harder",
+     "next": "ask: what could they be very good at?"
+    },
+    {
+     "see": "leaves the teenager out",
+     "means": "often happens in real plans too",
+     "next": "ask: where do teenagers go in our town?"
+    },
+    {
+     "see": "tells about a baby or a grandparent at home",
+     "means": "may know a lot",
+     "next": "listen; do not ask further if your child does not want to"
+    }
+   ],
+   "safety": "a plan on paper only, nothing is built"
+  },
+  {
+   "id": "one-message-four-ages",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "msg": "we have to leave in ten minutes",
+      "tod": "show the shoes: shoes on! then we go. ten minutes mean nothing yet",
+      "child": "we go in ten minutes. finish your page and put on your shoes",
+      "teen": "the bus leaves at 4:15. can you be at the door by five past?",
+      "old": "we leave at five past four, if that is good for you. do you need anything?"
+     },
+     {
+      "msg": "do not touch the stove, it is hot",
+      "tod": "stop! hot! and carry them away; words alone are not enough",
+      "child": "the stove is hot, also when it no longer glows. stay behind this line",
+      "teen": "the burner stays hot for a while after it is off. turn the handles in",
+      "old": "careful, I have just used the left burner"
+     },
+     {
+      "msg": "the cat is ill and needs quiet",
+      "tod": "cat sleeps. shh. and go to another room together",
+      "child": "the cat is ill. noise frightens her, so we play next door today",
+      "teen": "the vet says no noise until Friday. could you use headphones?",
+      "old": "the cat is ill, so we keep the radio low. would you like to sit with her?"
+     }
+    ]
+   },
+   "materials": "nothing",
+   "setup": "the message is: {msg}",
+   "ask": "say: tell this to a toddler, to somebody of your age, to a teenager and to somebody of eighty. I play them one by one | possible ways: toddler: {tod} | your age: {child} | teenager: {teen} | eighty: {old} | ask: what did you change? what stayed the same? (the truth, and being kind)",
+   "watch": [
+    {
+     "see": "changes how much is said, and keeps the truth",
+     "means": "may think about what the other one can use",
+     "next": "ask: what if the toddler cannot hear?"
+    },
+    {
+     "see": "talks to the old person like to a toddler",
+     "means": "often heard, and not kind",
+     "next": "ask: what does somebody of eighty know that you do not?"
+    },
+    {
+     "see": "says the same to all four",
+     "means": "may not have met many ages",
+     "next": "play the toddler and do not understand a word"
+    }
+   ],
+   "safety": "only talk, no real stove"
+  },
+  {
+   "id": "how-i-learned-it",
+   "can": "mine",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "ask1": "something you can do now and could not do a year ago",
+      "more": "who or what helped?"
+     },
+     {
+      "ask1": "something you are learning right now and that is still hard",
+      "more": "what gets easier already?"
+     },
+     {
+      "ask1": "something you could teach me",
+      "more": "where do most people get stuck?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, if you like",
+   "setup": "pick this, small things count as well: {ask1}",
+   "ask": "say: show it or tell me | ask: which steps were there on the way? draw them as stairs, three to five of them | ask: {more} | ask: did your body have to change for it, or did you have to practice, or both? | then I tell you something that I am learning myself",
+   "watch": [
+    {
+     "see": "finds small steps",
+     "means": "may see how learning goes",
+     "next": "ask: what will the next stair be?"
+    },
+    {
+     "see": "says: I cannot do anything new",
+     "means": "may be tired, or be comparing",
+     "next": "name one small thing that you have seen; leave it there"
+    },
+    {
+     "see": "compares with a brother, sister or friend",
+     "means": "easy to do",
+     "next": "say: this is about your stairs only"
+    }
+   ],
+   "safety": "nothing dangerous is shown"
+  }
+ ],
+ "left_out": {
+  "family photos, birth stories, grandparent interviews": "not every child has or knows these; no family history is asked",
+  "measuring children": "covered without comparing by growth-spurts",
+  "stages in order and where the line is": "covered by stages-of-life",
+  "details of puberty": "covered by growth-spurts and puberty pages"
+ },
+ "sources": [
+  "https://www.cdc.gov/act-early/milestones/9-months.html",
+  "https://www.cdc.gov/act-early/milestones/1-year.html",
+  "https://www.cdc.gov/act-early/milestones/18-months.html",
+  "https://www.cdc.gov/act-early/milestones/2-years.html",
+  "https://www.cdc.gov/act-early/milestones/5-years.html",
+  "https://www.nimh.nih.gov/health/publications/the-teen-brain-7-things-to-know",
+  "https://www.healthychildren.org/English/ages-stages/gradeschool/puberty/Pages/Physical-Development-Whats-Normal-Whats-Not.aspx",
+  "https://medlineplus.gov/ency/article/002456.htm",
+  "https://medlineplus.gov/ency/article/004012.htm",
+  "from memory: voting at 16 in some countries"
+ ]
+}

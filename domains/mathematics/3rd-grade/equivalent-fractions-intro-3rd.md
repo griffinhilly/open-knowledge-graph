@@ -21,60 +21,70 @@ status: validated
 # Equivalent Fractions Introduction
 
 ## Core Idea
-Different fractions can represent the same amount: 1/2 = 2/4 = 3/6. Visual area models and number lines show why this is true—the total shaded area is the same even though we divide the whole into different numbers of parts.
+One amount can have more than one fraction name, so 1/2 = 2/4 = 3/6. If you cut each part in two, you have twice as many parts, each half as large, and the amount stays. On a number line, such fractions lie on the same point.
 
 ## How It's Best Learned
-Use folded strips or area diagrams to show that 1/2 of a rectangle equals 2/4 of the same rectangle. Extend with thirds and sixths. Use pattern blocks if available.
+You need an empty egg carton for 12, washed, or a drawing with 2 rows of 6 places. You also need 12 buttons, which are a choking risk for a child under 3 or one who mouths things.
+
+1. Fill 6 places. That is 6 of 12, or 6/12. Look again: the box has two halves and one is full, 1/2. You may also see pairs: 3 of 6 pairs, 3/6.
+2. Fill 4 places: 4/12. Draw lines around the groups to see 2/6 and 1/3.
+3. Fill 5 places: 5/12. It has no other name with a smaller bottom number.
+4. Color one half of a paper strip, then fold it again. Now you see 2/4. Did the colored part grow?
+5. List names for one half. What do they all have in common? The top is half of the bottom.
+
+If you are stuck, make the groups first, all of one size. Then count the full groups and all the groups.
 
 ## Common Misconceptions
-- Believing different fractions must be different amounts.
-- Not recognizing equivalent fractions when denominators change (e.g., thinking 1/2 ≠ 2/4).
+- You may think other numbers must mean another amount. Color one half, fold again and look.
+- You may think 3/6 is more than 1/2 because its numbers are larger. It has more parts, but smaller ones.
+- You may change only the bottom number. 1/2 is not 1/4, because the top changes as well.
+- You may add the same number to top and bottom. 1/2 is not 2/3, as strips will show you.
 
 ## Questions
 
 ```yaml
-- question: "A student folds a paper strip in half and shades one part (1/2). Then they fold the same strip in half again, creating four equal sections. The shaded portion now covers 2 of the 4 sections. What does this demonstrate?"
+- question: "You color one half of a strip. Then you fold it again, and 2 of 4 parts are colored. What does that show?"
   type: multiple-choice
   options:
-    - "The shaded portion grew when the strip was folded again, so 2/4 is greater than 1/2"
-    - "1/2 and 2/4 are equivalent fractions — different names for the same amount of paper"
-    - "Fractions always change value whenever the denominator changes"
-    - "The folding tore the strip, so the two fractions now represent different amounts"
+    - "The colored part has grown, because 2/4 has larger numbers than 1/2"
+    - "1/2 and 2/4 are two names for the same amount of paper"
+    - "The colored part has become smaller, because each part is now smaller"
+    - "The strip is no longer one whole"
   answer: 1
-  explanation: "No paper was added or removed — the shaded region is physically unchanged. Folding again only changed how many equal parts the strip is divided into. So 1/2 and 2/4 name the same amount. This is the definition of equivalent fractions: different-looking expressions that represent the same quantity."
+  explanation: "No paper was added or taken away. Only the number of parts changed, and their size."
 
-- question: "Which of the following is an equivalent fraction for 1/3?"
+- question: "Which fraction is another name for 1/3?"
   type: multiple-choice
   options:
-    - "2/3 — double the numerator only"
-    - "1/6 — because 6 is a multiple of 3"
-    - "2/6 — multiply both numerator and denominator by 2"
-    - "3/1 — flip the fraction"
+    - "2/3: take twice as many parts of the same size"
+    - "1/6: cut the parts in two, take one"
+    - "2/6: cut each part in two, take two"
+    - "3/1: turn the fraction upside down"
   answer: 2
-  explanation: "To create an equivalent fraction, you must multiply (or divide) BOTH the numerator and denominator by the same number. 1/3 × (2/2) = 2/6. Option A doubles only the numerator, making the fraction larger (2/3 ≠ 1/3). Option B (1/6) is actually smaller than 1/3. Option D creates a completely different number."
+  explanation: "Cut each third in two and you have 6 parts. The one third is now two of them, 2/6. 1/6 is only half of it."
 
 - question: "1/2 and 3/6 represent the same amount, even though they look different."
   type: true-false
   answer: true
-  explanation: "3/6 = 1/2 because 3 ÷ 3 = 1 and 6 ÷ 3 = 2 — dividing both by 3 reduces 3/6 to 1/2. Equivalently, 1/2 × (3/3) = 3/6. These fractions look different but name the same point on the number line and the same portion of any equal whole."
+  explanation: "Cut each half into 3 equal parts and you have 6 parts. The one half is now three of them, 3/6. Both are on the same point of the number line."
 
-- question: "When you convert a fraction to an equivalent fraction, both the number of pieces and the size of each piece stay the same."
+- question: "You go from 1/2 to 2/4. The number of pieces and the size of each piece stay the same."
   type: true-false
   answer: false
-  explanation: "When creating an equivalent fraction, the number of pieces changes AND the size of each piece changes — but they change proportionally, so the total amount stays the same. Going from 1/2 to 2/4: you now have twice as many pieces (2 instead of 1), but each piece is half as large. The changes cancel out, preserving the total amount. What stays the same is the value, not the pieces themselves."
+  explanation: "You have twice as many pieces, 2 and not 1. Each piece is half as large. So both have changed, but the amount is the same."
 
-- question: "Explain why multiplying both the numerator and denominator of a fraction by the same number does not change the fraction's value."
+- question: "You multiply the top and the bottom of a fraction by the same number, for example by 3. Why does the amount stay the same?"
   type: short-answer
-  answer: "Multiplying the denominator by a number cuts each piece into that many smaller pieces — increasing the total count. Multiplying the numerator by the same number takes that many of the new smaller pieces. The two changes cancel: you have more pieces, but each is proportionally smaller, so the shaded amount is unchanged. For example, 1/2 × (3/3) = 3/6: the whole is now cut into 6 pieces instead of 2, but you take 3 of them — still exactly half."
-  explanation: "This is equivalent to multiplying by 1 (since any number divided by itself equals 1). Multiplying a fraction by 1 cannot change its value. The key insight is that changing the 'unit size' (how big each piece is) and the 'unit count' (how many pieces you take) by the same factor leaves the total amount invariant."
+  answer: "Each part is cut into 3 smaller ones. So there are 3 times as many parts in the whole, and 3 times as many of them are yours. From 1/2 you get 3/6. The parts are smaller, but the amount is the same."
+  explanation: "Try it with a strip. Color one half and then cut both halves into 3 equal parts. Nothing was added to the color and nothing was taken away."
 ```
 
 ## Explainer
 
-You have placed fractions on a number line and know that 1/2 sits exactly halfway between 0 and 1. Here is a surprising fact: that same location has other names. The point you labeled 1/2 can equally be called 2/4, or 3/6, or 4/8. These are **equivalent fractions** — different-looking expressions that point to exactly the same amount.
+You know that 1/2 lies just in the middle between 0 and 1 on a number line. Here is a surprise: that point has other names too. You can call it 2/4, 3/6 or 4/8. Fractions that name the same amount are called **equivalent fractions**.
 
-Think about folding a paper strip. Fold it once in half and shade one part: that's 1/2. Now fold the same strip in half again, creating four equal sections. You haven't added or removed any paper — the shaded region is unchanged — but it now covers 2 of the 4 sections. So 1/2 = 2/4. Fold once more to make eighths: the shaded portion covers 4 of 8 sections, giving 4/8. The fraction looks different each time because you changed the number of pieces, but the actual amount of paper shaded never moved.
+Fold a paper strip in half and color one part. That is 1/2. Now fold it in half again and open it. You see four equal parts, and 2 of them are colored. No paper was added or taken away. So 1/2 = 2/4. Fold it once more and you see eighths. Now 4 of 8 parts are colored, 4/8. The number of parts changed each time, but the colored paper stayed the same.
 
-The number line makes this vivid in a different way. Divide the segment from 0 to 1 into 2 equal parts: 1/2 is the first mark. Now divide the same segment into 4 equal parts: 2/4 is the second mark. Both marks land on the identical spot, because both fractions name the same distance from 0.
+You can see it on a number line too. Split the way from 0 to 1 into 2 equal steps, and 1/2 is the first mark. Split the same way into 4 equal steps, and 2/4 is the second mark. Both marks are on the same point, equally far from 0.
 
-What changes when fractions are equivalent is not the **amount** but the **unit size** — the size of each individual piece. Going from 1/2 to 2/4 means cutting each half into two smaller pieces. You now have twice as many pieces, but each is half as large, so the total is identical. This pattern — multiplying both the top and bottom number by the same amount leaves the fraction's value unchanged — is a foundational idea that will power fraction addition, simplification, and eventually all of algebra.
+So what changes, and what stays? When you go from 1/2 to 2/4, you cut each half into two smaller parts. You have twice as many parts, and each is half as large. The amount stays. That is why you may multiply the top and the bottom by the same number. You will need this later, when you add fractions.

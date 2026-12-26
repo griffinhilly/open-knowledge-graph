@@ -30,64 +30,81 @@ status: validated
 
 ## Core Idea
 
-Rounding replaces a number with a nearby "simpler" number -- typically one ending in zeros. To round 3,472 to the nearest hundred, identify that it falls between 3,400 and 3,500, then determine which is closer (3,500, because 72 > 50). Rounding is the foundation of estimation: the ability to quickly determine an approximate answer to check whether an exact answer is reasonable.
+You can round to any place: ten, hundred, thousand or ten thousand. Find the two round numbers your number lies between, and the middle: 3,472 lies between 3,400 and 3,500, and the middle is 3,450. Past the middle you go up, before it you go down, and right in the middle people agreed to go up. So 3,472 is 3,470, 3,500 or 3,000, as rough or as fine as you like. A round number in the news stands for many real numbers.
 
 ## How It's Best Learned
 
-Use number lines to make "which is closer?" visual and concrete. Place the number on a number line between the two rounding candidates. This builds intuition for the midpoint rule (5 rounds up) without reducing rounding to a mechanical procedure. Practice with real contexts: "about how many people attended?" "roughly how much will this cost?"
+1. Write 23,486 and four places: ten, hundred, thousand and ten thousand.
+2. For each place, write the two round numbers around it and the middle.
+3. Round it. You get 23,490, 23,500, 23,000 and 20,000.
+4. Start each time from 23,486, never from the round number before.
+5. Go backward. A number is about 7,000, to the nearest thousand. The smallest it can be is 6,500, and the largest whole number is 7,499.
+6. Look for large numbers in the news and ask how exact each one is.
+
+If you are stuck, say the place. Count in steps of it, and stop when you have gone past the number.
 
 ## Common Misconceptions
 
-- Rounding digit-by-digit sequentially (rounding 449 to the nearest hundred by first rounding to 450, then to 500) instead of looking directly at the hundreds place.
-- Not understanding what "to the nearest ten/hundred/thousand" means -- which place value is being targeted.
+- You may round step by step, from 6,473 to 6,500 and then to 7,000. But 6,473 is 473 from 6,000 and 527 from 7,000, so to the nearest thousand it is 6,000. Take one step, from the real number.
+- You may think that the largest digit decides. Only the digit to the right of the place shows the side.
+- You may think that about 7,000 means exactly 7,000. To the nearest thousand it can be anything from 6,500 to 7,499.
+- You may forget the zeros. 23,486 to the nearest thousand is 23,000, not 23.
 
 ## Questions
 
 ```yaml
-- question: "Two students round 449 to the nearest hundred. Student A rounds 449 → 450 → 500 (two steps). Student B looks at the tens digit (4) and rounds directly to 400. Which student is correct?"
+- question: "What is 449 to the nearest hundred?"
   type: multiple-choice
   options:
-    - "Student A — working through smaller place values first is more careful and accurate"
-    - "Student B — look directly at the digit immediately to the right of the target place and ignore everything else"
-    - "Both students are correct; chaining and direct rounding give the same answer"
-    - "Neither — 449 rounds to 450 when rounding to the nearest hundred"
-  answer: 1
-  explanation: "Student B is correct. To round 449 to the nearest hundred, look only at the tens digit: it is 4. Since 4 < 5, round down to 400. Student A's chaining method gives the wrong answer: first rounding 449 to 450 changes the tens digit from 4 to 5, and then the second step rounds up to 500 — but the original number (449) is closer to 400 than to 500. Chaining corrupts the answer by using a modified digit instead of the original."
+    - "500, because 449 is about 450, and 450 goes up to 500"
+    - "450, the nearest round number"
+    - "400, because 449 is before the middle, 450"
+    - "500, because its last digit is a nine and that is large"
+  answer: 2
+  explanation: "The middle between 400 and 500 is 450. 449 is just before it. It is 49 from 400 and 51 from 500. Do not go to 450 first; start from the real number."
 
-- question: "Before computing 5,738 + 2,491, you want to estimate the answer to check your work. What is the best approach?"
+- question: "You round 5,738 + 2,491 to thousands. Which sum do you add in your head?"
   type: multiple-choice
   options:
-    - "Calculate the exact answer first, then round it to estimate"
-    - "Round both numbers to the nearest thousand first, then add: 6,000 + 2,000 = 8,000"
-    - "Round only the larger number to the nearest thousand: 6,000 + 2,491 ≈ 8,491"
-    - "Average the two numbers and double the result"
+    - "5,000 + 2,000 = 7,000"
+    - "6,000 + 2,000 = 8,000"
+    - "6,000 + 3,000 = 9,000"
+    - "5,700 + 2,500 = 8,200"
   answer: 1
-  explanation: "For a quick estimate, round both numbers to the nearest thousand: 5,738 ≈ 6,000 and 2,491 ≈ 2,000, giving 8,000. This tells you immediately that the exact answer should be close to 8,000. If you get 72,290 on a calculator, you know something went wrong — a calculation error or misplaced digit. Rounding before calculating gives you a sanity-check target; the point of estimation is speed and reasonableness, not precision."
+  explanation: "5,738 is past the middle 5,500, so it goes to 6,000. 2,491 is before the middle 2,500, so it goes to 2,000. The exact sum is 8,229."
 
 - question: "When rounding 3,472 to the nearest hundred, you should consider both the tens digit and the ones digit to decide whether to round up or down."
   type: true-false
   answer: false
-  explanation: "Only the digit immediately to the right of the target place matters. To round to the nearest hundred, look at the tens digit only (7 in this case). Since 7 ≥ 5, round up to 3,500. The ones digit (2) is irrelevant — you do not look at it. This single-digit rule is what makes rounding fast. Looking at multiple digits (or chaining) introduces errors rather than accuracy."
+  explanation: "The 7 tens are enough. 3,472 is past the middle, 3,450, so it rounds to 3,500. The 2 changes nothing."
 
-- question: "Rounding is most useful as a way to check whether a calculated answer is in the right ballpark, rather than as a way to find an exact answer."
+- question: "A paper says about 7,000 people came, to the nearest thousand. It may have been 6,600 people."
   type: true-false
   answer: true
-  explanation: "Rounding is an approximation tool, not a precision tool. Its power is in estimation: by quickly rounding numbers before or after a calculation, you can verify that an exact answer is reasonable. If 4,872 + 3,215 is estimated at about 8,000 and your calculator shows 8,087, that's plausible. If it shows 80,870, something went wrong. Estimation via rounding is how mathematicians, engineers, and shoppers sanity-check their arithmetic without needing to recompute everything from scratch."
+  explanation: "6,600 is past the middle 6,500, so it rounds to 7,000. All whole numbers from 6,500 to 7,499 do."
 
-- question: "Explain the 'chaining' mistake in rounding and why it gives the wrong answer. What should you do instead?"
+- question: "Why is it wrong to round 449 to 450 first and then to the hundred?"
   type: short-answer
-  answer: "Chaining means rounding in multiple steps — for example, rounding 449 to the nearest hundred by first rounding to 450 (nearest ten), then rounding 450 to 500. This is wrong because the second step uses the already-modified number (450) instead of the original (449). The tens digit in 449 is 4, which correctly rounds down to 400. But after chaining to 450, the tens digit is now 5, which rounds up to 500 — the wrong answer. The correct approach: identify the target place, look only at the digit immediately to its right, and round in one step."
-  explanation: "Chaining feels more careful but actually introduces error. It modifies a digit before using it to make the rounding decision. The rule is simple and one-step: identify the target place value, look at the single digit to its right, apply the rule (≥5 rounds up, <5 rounds down), and replace all digits to the right of the target place with zeros. One look, one decision."
+  answer: "The second step starts from 450 and not from the real number. 450 goes up to 500. But 449 is nearer to 400: it is 49 away from 400 and 51 away from 500."
+  explanation: "Each time you round, you move a little. Two moves in the same direction can take you past the middle. So always start from the real number."
 ```
 
 ## Explainer
 
-You already know place value — that each digit in a number has a position (ones, tens, hundreds, thousands) and that position determines its value. You have also practiced rounding to the nearest ten and nearest hundred. Now you are generalizing that skill to any place value and developing the mental model that makes all rounding click into place.
+The same idea works for every place, however long the number is.
 
-The core idea of rounding is: **replace a number with the nearest "round" number at a given place value**. A round number is one where all digits below the target place are zero — 500, 3,400, 28,000. Rounding asks, "Which round number is this closest to?" To round 3,472 to the nearest hundred, the candidates are 3,400 and 3,500. The number sits between them. To decide which is closer, you only need to look at the **digit directly to the right of the target place** — the tens digit, which is 7. Since 7 ≥ 5, you round up to 3,500. If the tens digit were 4 or less, you would round down to 3,400.
+Take 23,486 to the nearest thousand. It lies between 23,000 and 24,000. The middle is 23,500. 23,486 is a little before it, so it rounds to 23,000.
 
-The number line makes this visual. Plot 3,472 between 3,400 and 3,500. The midpoint is 3,450. Since 3,472 > 3,450, it is closer to 3,500. The "5 rounds up" rule is simply a convention for handling the exact midpoint (3,450 itself) — in everyday use, the midpoint is rare, but the convention is: if the digit to the right equals 5, round up.
+Now take it to the nearest hundred. It lies between 23,400 and 23,500. The middle is 23,450. The number is past it, so it rounds to 23,500.
 
-The critical mistake to avoid is **chaining**: do not round 3,472 to 3,470 first and then to 3,500. Look directly at the place you are targeting (hundreds) and the one digit immediately to its right (tens). Ignore everything else. Rounding 449 to the nearest hundred: look at the tens digit (4). Since 4 < 5, round down: 400. Do not first round to 450 — that changes the answer because you are using an already-modified digit.
+Here is a quick way. Put a line under the place. Look at the one digit to its right. With 0 to 4 you keep the digit of the place. With 5 to 9 it goes up. Then write zeros after it.
 
-Rounding becomes practically powerful as an **estimation tool**. Before computing 3,472 + 5,819, round both to the nearest thousand: 3,000 + 6,000 = 9,000. The exact answer should be close to 9,000 — if your calculator shows 93,291, you know immediately something went wrong. Estimation is how mathematicians, engineers, and shoppers sanity-check their work, and rounding is the foundation of fast, reliable estimation.
+Why is one digit enough? It already tells you whether the middle is reached.
+
+The middle itself is a tie. People agreed to go up, so 23,500 to the nearest thousand is 24,000.
+
+Do not round what is rounded already. 449 to the nearest hundred gives 400. If you go by way of 450, you get 500, which is farther away.
+
+Now go backward. A story says that about 7,000 people came, to the nearest thousand. The real number may be 6,500, or 7,499, or any number between. So 500 people more or less can hide behind a round number.
+
+Round numbers are good for telling and for a quick check. 5,738 + 2,491 is about 6,000 + 2,000 = 8,000. Exactly, it is 8,229.

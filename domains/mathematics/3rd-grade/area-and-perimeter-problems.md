@@ -28,37 +28,49 @@ status: validated
 # Area and Perimeter Problem Solving
 
 ## Core Idea
-Students solve real-world problems involving both area and perimeter, recognizing which measurement is appropriate for a given situation. Area answers 'how much space?' (flooring, painting), while perimeter answers 'how far around?' (fencing, framing). Two rectangles can have the same perimeter but different areas, and vice versa.
+In a story, first ask: does the thing follow the edge, or does it cover the surface? A fence or a frame follows the edge, so you add the sides, and the answer is in meters. Carpet, paint or grass covers the surface, so you take length times width, and the answer is in square meters. Sometimes a part is free, such as a gate or a flower bed. Take it away at the end.
 
 ## How It's Best Learned
-Present real-world contexts: 'How much carpet do you need?' vs. 'How much baseboard trim?' Give students rectangular outlines and have them compute both measures, then explore what changes when you rearrange the same perimeter.
+1. Read the story. Draw the rectangle and write the numbers on it.
+2. Show it with your hand. Does it go along the edge, like your finger? Or does it lie on the inside, like your flat palm?
+3. Write the unit first: m for an edge, square m for a surface.
+4. Cross out numbers you do not need. How high a hedge is does not change how long it is.
+5. Work it out. Then read the last sentence again. Is a gate, a door or a flower bed left out?
+6. Furnish a room for a toy. Make a carpet and a strip along the walls, and write a shopping list.
+
+Never put string around your neck, and put it away after. Use blunt scissors, sitting down.
+
+If you are stuck, act it out. Where would the thing lie?
 
 ## Common Misconceptions
-- Mixing up area and perimeter formulas or concepts is the most common error.
-- Students often assume that same perimeter means same area, or vice versa.
+- You do the first sum that comes to mind. Ask what the thing does: a room of 5 m by 4 m needs 18 m of strip along the walls, but 20 square m of carpet.
+- You add only two sides. 5 + 4 is half of the way around, so go on to the other two.
+- You use every number in the story. Cross out what does not matter: how deep a pool is does not change its cover.
+- You forget the gate or the door. Read again: 18 m around, less 1 m for the door, is 17 m.
+- You think the same fence always holds the same space. Draw 1 by 9 and 5 by 5: both need 20 m of fence, but they hold 9 and 25 square m.
 
 ## Questions
 
 ```yaml
-- question: "A farmer has 24 meters of fencing and wants to make the biggest rectangular garden possible. A neighbor says, 'It doesn't matter how you shape it — all rectangles with the same perimeter have the same area.' Is the neighbor right?"
+- question: "A farmer has 24 meters of fence for a garden with four square corners. A neighbor says that every shape gives the same space. Is that right?"
   type: multiple-choice
   options:
-    - "Yes — same perimeter always means same area for rectangles"
-    - "No — a 1×11 rectangle and a 6×6 rectangle both have perimeter 24, but areas of 11 and 36 square meters respectively"
-    - "No — but only if one rectangle is a square and the other isn't"
-    - "Yes — area and perimeter are always equal for the same shape"
+    - "Yes, the same fence always holds the same space"
+    - "No, 1 by 11 holds 11 square m and 6 by 6 holds 36"
+    - "No, but every shape other than a square holds the same"
+    - "Yes, since the way around and the space are the same thing"
   answer: 1
-  explanation: "This is the central misconception this topic addresses: perimeter and area are independent. With 24 meters of fencing you could make a 1×11 rectangle (area = 11 m²), a 4×8 rectangle (area = 32 m²), or a 6×6 square (area = 36 m²) — all with perimeter 24, but wildly different areas. The neighbor is wrong, and recognizing this independence is the key insight."
+  explanation: "1 + 11 + 1 + 11 and 6 + 6 + 6 + 6 are both 24 meters, but the spaces are 11 and 36 square meters. A garden of 4 by 8 has 24 meters around too and holds 32."
 
-- question: "You are buying baseboard trim to run along the bottom of the walls of a rectangular room that is 5 meters long and 4 meters wide. Which calculation gives you the right amount to buy?"
+- question: "A strip of wood goes along the foot of all four walls of a room, 5 m by 4 m. Do not take anything off for the door. How much strip is that?"
   type: multiple-choice
   options:
-    - "5 × 4 = 20 square meters — you need to cover the floor surface"
-    - "(5 + 4) × 2 = 18 meters — you need the total length around the walls"
-    - "5 + 4 = 9 meters — you need the length and width added once"
-    - "5 × 4 × 2 = 40 — you need double the area"
+    - "20 square m, because 5 × 4 is 20"
+    - "18 m, because (5 + 4) × 2 is 18"
+    - "9 m, because 5 + 4 is 9"
+    - "40 square m, because 5 × 4 × 2 is 40"
   answer: 1
-  explanation: "Baseboard trim runs along the edge of the room, so you need the perimeter — the total distance around all four walls. Area (length × width) measures how much surface is covered, which is what you'd need for flooring or carpet. Asking 'edge or surface?' is the fastest way to choose: trim is an edge problem, so perimeter is correct."
+  explanation: "The strip follows the edge: 5 + 4 + 5 + 4 is 18 m. 20 square m is the floor. 9 m is only half of the way."
 
 - question: "If two rectangles have the same area, they must also have the same perimeter."
   type: true-false
@@ -73,15 +85,21 @@ Present real-world contexts: 'How much carpet do you need?' vs. 'How much basebo
 - question: "Explain why two different rectangles can have the same perimeter but different areas. Use a specific numerical example to support your answer."
   type: short-answer
   answer: "Perimeter and area measure different things — perimeter is the total length around the outside edge, while area is the amount of surface inside. You can rearrange the same boundary length into different shapes, changing how much space is enclosed. For example, both a 2×8 rectangle and a 5×5 square have perimeter 20 units, but their areas are 16 and 25 square units respectively. The boundary stayed the same; the interior space changed."
-  explanation: "The independence of area and perimeter surprises most students because they assume 'bigger boundary = more space inside.' But a long, thin rectangle can have a huge perimeter while enclosing very little area. This insight is practically important: a farmer with a fixed amount of fencing wants the shape that maximizes enclosed area, which requires understanding that the two measures are not locked together."
+  explanation: "A longer way around does not have to mean more space inside. A long, thin rectangle can have a long way around and very little space inside. This matters in real life: a farmer with a certain amount of fence may want the shape with the most space inside."
 ```
 
 ## Explainer
 
-You already know how to calculate the area of a rectangle (length × width) and the perimeter (the total distance around the outside). Now the skill is knowing *which one to use* when a real situation calls for measurement — and understanding that they measure completely different things about the same shape.
+In a story about a shape, first ask: does the thing follow the edge, or does it cover the surface?
 
-Think of **perimeter** as a fence and **area** as carpet. If you're buying fencing to go around a garden, you need to know the total length of the boundary — that's perimeter. If you're buying carpet for a room, you need to know how much surface is covered — that's area. The fence question is about the edge; the carpet question is about the inside. Asking yourself "edge or surface?" is the fastest way to decide which formula to use.
+A fence follows the edge, so you need the perimeter. Carpet covers the inside, so you need the area.
 
-The most important — and surprising — insight at this level is that perimeter and area are *independent*. Two rectangles can have the exact same perimeter but very different areas. Imagine you have 20 meters of fencing and want to make a rectangular pen. You could make it 1 × 9 (area = 9 square meters), or 2 × 8 (area = 16), or 4 × 6 (area = 24), or 5 × 5 (area = 25). Same fencing, wildly different amounts of space inside. This is why you always need to read a word problem carefully — the question itself tells you which measurement matters.
+The unit helps you. An edge is measured in meters or feet. A surface is measured in square meters or square feet. If your unit does not fit the question, you have probably answered another question.
 
-When solving area and perimeter word problems, build a habit of three steps: (1) sketch the shape and label what you know, (2) identify the question — edge or surface, (3) choose the right formula and check that your units match the question. Area answers come in **square units** (square feet, cm²) because you're counting squares that fill a surface. Perimeter answers come in plain units (feet, cm) because you're measuring a length. If your units don't match the question, you've likely used the wrong formula.
+Here is an example. You have 20 meters of fence for a pen with four square corners. A pen of 1 by 9 meters holds 9 square meters. A pen of 2 by 8 holds 16 square meters. A pen of 4 by 6 holds 24 square meters. A pen of 5 by 5 holds 25 square meters. The fence is the same, but the space inside is not.
+
+Some stories hold a number that you do not need. A hedge 2 meters high goes around a garden of 9 m by 6 m. It is 9 + 6 + 9 + 6 = 30 m long. The 2 meters do not matter.
+
+Some stories leave a part free. A garden needs 30 m of fence, but the gate is 2 m wide. You need 30 − 2 = 28 m.
+
+So read the story, draw it, and write the numbers on your drawing. Then ask: edge or surface?

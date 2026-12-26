@@ -1,0 +1,157 @@
+{
+ "title": "The circulatory system",
+ "intro": "Your child is learning how the heart, the vessels and the blood carry oxygen and food to every part of the body and take waste away.",
+ "errors": {
+  "mixes-the-two-sides": {
+   "means": "Your child may be swapping the two sides. On pictures the right side is drawn on the left.",
+   "next": "Say, \"The picture looks at you. Its right hand is across from your left one.\""
+  },
+  "thinks-one-pump": {
+   "means": "Your child may see the heart as one single bag, since it looks like one lump.",
+   "next": "Ask, \"Why must blood pass the heart twice on one round?\""
+  },
+  "thinks-blood-is-used-up": {
+   "means": "Your child may be thinking of blood like food or fuel that runs out.",
+   "next": "Ask, \"What is dropped off, and what comes back?\""
+  },
+  "thinks-red-cells-do-all": {
+   "means": "Your child may know the red cells best and give them every job.",
+   "next": "Ask, \"Who fights germs? Who closes a hole?\""
+  },
+  "mixes-parts-of-blood": {
+   "means": "The names may still be new to your child.",
+   "next": "Ask, \"Fighter, plug or river: which one is it?\""
+  },
+  "thinks-everywhere-the-same": {
+   "means": "Your child may picture a flow that never changes.",
+   "next": "Ask, \"Why do cheeks get red when somebody runs?\""
+  },
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Read it aloud together and say what makes it belong there."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may be starting from the end, or may have read the question the other way round.",
+   "next": "Ask, \"Where does the question begin?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the steps and not yet what leads to what. With three steps this can also be a guess.",
+   "next": "Tell the steps as a short story and listen for what cannot come yet."
+  },
+  "picks-an-odd-reason": {
+   "means": "Your child may not link the part and its job yet.",
+   "next": "Ask, \"What would go wrong without it?\""
+  }
+ },
+ "tasks": {
+  "which-part-of-the-blood": {
+   "title": "Which part of the blood?",
+   "about": "This checks whether your child can say which part of the blood does a job."
+  },
+  "through-the-four-rooms": {
+   "title": "Through the four rooms",
+   "about": "This checks whether your child can put the way through the heart in order."
+  },
+  "why-is-it-built-like-that": {
+   "title": "Why is it built that way?",
+   "about": "This checks whether your child can give the reason for how heart, vessels and blood are built."
+  },
+  "scoop-by-scoop": {
+   "title": "Scoop by scoop",
+   "materials": "Two plastic bowls, water, a tablespoon or a small measuring cup, a small plastic cup, a tray or towel and paper.",
+   "setup": "Fill one bowl. Mark a small cup at 70 milliliters (5 tablespoons are a little more). About that much leaves one side of the heart at one beat of a resting grown-up.",
+   "say": "Say, \"This heart belongs to {who}: {b} beats a minute. Be the heart. Move ten cups to the other bowl, no hurry.\" That was 700 milliliters. Ask, \"How much would a whole minute be?\" Answer: {calc}, which is {l}. Ask, \"Where does so much come from?\" The same blood comes round again and again. Ask, \"Who does the same work on the other side?\" The right side does, to the lungs.",
+   "watch": [
+    {
+     "see": "Says it must be the same blood going round.",
+     "means": "Your child may see the circle.",
+     "next": "Ask, \"About how long does one drop need for a round, then?\" At rest it is about a minute."
+    },
+    {
+     "see": "Thinks the heart makes the blood.",
+     "means": "Pumping and making are easily mixed.",
+     "next": "Ask, \"Where did the water in your cup come from?\""
+    },
+    {
+     "see": "Tries to keep up with a real pulse.",
+     "means": "Nobody can, and that is the point.",
+     "next": "Say, \"Ten cups are enough.\""
+    },
+    {
+     "see": "Has trouble with the numbers.",
+     "means": "The numbers are large.",
+     "next": "Draw ten cups as one bottle. For one minute, draw {bot} bottles."
+    }
+   ],
+   "safety": "Use plastic, not glass. Use lukewarm water, never hot. Wipe wet floors, since a wet floor is slippery. Stay beside your child and empty every bowl at once after."
+  },
+  "who-gets-the-blood": {
+   "title": "Who gets the blood?",
+   "materials": "20 paper scraps or dried beans, paper and a pencil.",
+   "setup": "Draw a body with six fields. Lay out 20 scraps as blood: brain 3, heart muscle 1, leg muscles 4, gut 5, skin 2, kidneys 4, and 1 for the rest. Now {sit}.",
+   "say": "Say, \"You direct the blood, and there are only these 20.\" At each move ask, \"Who needs more now? Who can wait?\" A good answer: more to {plus}. Less to {minus}. Ask, \"Who must never run short?\" The brain and the heart muscle. Ask, \"What could one see or feel from outside?\" Possible answer: {sign}.",
+   "watch": [
+    {
+     "see": "Takes from one part to give to another.",
+     "means": "Your child may see that there is a limit.",
+     "next": "Ask, \"And what if all of them want more at once?\""
+    },
+    {
+     "see": "Takes blood from the brain.",
+     "means": "Your child may think of thinking as rest.",
+     "next": "Say, \"The brain always gets its share. With too little, a person faints.\""
+    },
+    {
+     "see": "Wants to feel their own pulse.",
+     "means": "That is a nice idea.",
+     "next": "At rest, your child can lay two fingers on the wrist below the thumb. It is for feeling, not comparing."
+    },
+    {
+     "see": "Worries about their own heart or that of somebody else.",
+     "means": "Your child may know somebody who is ill.",
+     "next": "Listen and ask what they have heard. Answer truthfully and shortly."
+    }
+   ],
+   "safety": "Beans and scraps are a choking risk for a child under 3 or one who mouths things. The numbers are only a game, not measured."
+  }
+ },
+ "lines": {
+  "bloodjob": "Which part of the blood does this, or is like this? Tap one. Then tap the check mark.",
+  "bloodjob.red": "Red cells carry oxygen, and some of the carbon dioxide.",
+  "bloodjob.white": "White cells find and fight germs.",
+  "bloodjob.platelets": "Platelets stick together and close holes.",
+  "bloodjob.plasma": "Plasma is the liquid. Things float or are dissolved in it.",
+  "right-side": "Blood comes from the leg, short of oxygen. Begin in the leg. Tap them in order. Then tap the check mark.",
+  "right-side.why": "The right side takes in used blood and sends it to the lungs.",
+  "left-side": "Blood has fresh oxygen. Begin in the lungs. Tap them in order. Then tap the check mark.",
+  "left-side.why": "The left side takes in fresh blood and sends it to the whole body.",
+  "one-beat": "What does one heartbeat do? Begin with the filling. Tap them in order. Then tap the check mark.",
+  "one-beat.why": "Fill, squeeze above, squeeze below, out. Then the heart rests for a moment.",
+  "all-the-way": "One whole round. Begin in the lower right room. Tap them in order. Then tap the check mark.",
+  "all-the-way.why": "Blood passes the heart twice a round: to the lungs, then to the body.",
+  "heartwhy.thick": "Why? Tap one. Then tap the check mark.",
+  "heartwhy.thick.why": "The right side pushes only as far as the lungs, next door.",
+  "heartwhy.valve": "What happens at each beat? Tap one. Then tap the check mark.",
+  "heartwhy.valve.why": "Valves are doors that open one way only. Doctors can mend or replace many of them.",
+  "heartwhy.hole": "What mixes there? Tap one. Then tap the check mark.",
+  "heartwhy.hole.why": "Small holes often close by themselves. Doctors can close many others.",
+  "heartwhy.own": "What are they for? Tap one. Then tap the check mark.",
+  "heartwhy.own.why": "The wall is too thick to be fed from inside. So clean arteries matter for the heart too.",
+  "heartwhy.run": "What does the muscle get by that? Tap one. Then tap the check mark.",
+  "heartwhy.run.why": "The same blood comes round more often.",
+  "heartwhy.cheeks": "What is the blood doing in the skin? Tap one. Then tap the check mark.",
+  "heartwhy.cheeks.why": "The vessels in the skin open wide, and warmth leaves the body.",
+  "heartwhy.fingers": "Why does the body let that happen? Tap one. Then tap the check mark.",
+  "heartwhy.fingers.why": "Less blood goes to the skin. Warm gloves help.",
+  "heartwhy.blue": "What color is the blood in them? Tap one. Then tap the check mark.",
+  "heartwhy.blue.why": "The picture uses blue so that one can tell the two ways apart.",
+  "heartwhy.fish": "What is different in you? Tap one. Then tap the check mark.",
+  "heartwhy.fish.why": "You have two pumps in one heart. The second push gets blood all the way to the toes.",
+  "heartwhy.giving": "Where does it come from? Tap one. Then tap the check mark.",
+  "heartwhy.giving.why": "New cells come from the marrow in the bones, the liquid from drinks and food.",
+  "heartwhy.slow": "Why can 50 be enough? Tap one. Then tap the check mark.",
+  "heartwhy.slow.why": "Training makes the heart stronger. A pulse differs from person to person.",
+  "bloodjob.w1": "Red cells are small, flat and soft, and there are trillions of them.",
+  "bloodjob.w2": "Red cells wear out after about four months. The bone marrow makes new ones."
+ }
+}

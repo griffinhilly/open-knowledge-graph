@@ -1,0 +1,787 @@
+{
+ "topic": "soil-conservation",
+ "understand": {
+  "slow": "good soil grows very slowly: a layer as thick as a coin can take a human lifetime or more; a storm can take it in a day",
+  "hold": "roots hold, leaves and straw break the drops, stems slow wind and water",
+  "ways": "ways to protect it: keep it covered, plow across the slope, build steps, plant rows of trees, change the crops",
+  "dust": "the Dust Bowl of the 1930s: plowed-up grassland and a long drought together",
+  "price": "each way costs something: work, money or space; that is why it is not done everywhere"
+ },
+ "can": {
+  "judge": {
+   "claim": "transfer",
+   "does": "judges what a change does to the soil"
+  },
+  "ways": {
+   "claim": "recognize",
+   "does": "links each way of protecting soil to what it does"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains why soil is lost and what it takes to save it"
+  },
+  "see": {
+   "claim": "explain",
+   "does": "shows what drops do and what stops them"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "plans protection for a field with limited means"
+  },
+  "wind": {
+   "claim": "produce",
+   "does": "tests how a barrier changes the wind behind it"
+  }
+ },
+ "errors": {
+  "soil-comes-back-fast": {
+   "looks": "thinks new soil forms in a few years",
+   "suggests": "compost is ready in a year",
+   "next": "say: compost feeds soil; the rock crumbs in it take ages"
+  },
+  "soil-is-just-dirt": {
+   "looks": "thinks soil has no use or life",
+   "suggests": "dirt is what one wipes off",
+   "next": "ask: where does the wheat in bread stand?"
+  },
+  "wrong-direction": {
+   "looks": "thinks a step works the other way",
+   "suggests": "may be a guess",
+   "next": "ask: is the soil open or covered after this? is the water slower or faster?"
+  },
+  "only-water": {
+   "looks": "forgets the wind, or forgets the water",
+   "suggests": "one of the two is better known",
+   "next": "ask: what would happen here on a dry, stormy day? and in a cloudburst?"
+  },
+  "blames-one-thing": {
+   "looks": "gives one cause where two worked together",
+   "suggests": "one cause makes a simpler story",
+   "next": "ask: there were droughts before. why was it so bad this time?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be a guess, or the groups are new",
+   "next": "read the reason together, then ask for one more thing that belongs there"
+  },
+  "mixes-up-near-ones": {
+   "looks": "chooses one that is close to the right one",
+   "suggests": "may mix up two that are alike",
+   "next": "put both side by side and ask: what does only this one do?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses one that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "read the reason together and find it in the lesson"
+  }
+ },
+ "lines": {
+  "soilsafe": "after this, is the soil safer or in more danger?",
+  "soilsafe.safe": "the soil is covered, held or left in peace, or wind and water are slowed down",
+  "soilsafe.open": "the soil is bare, loose or dry, or water runs faster over it",
+  "way": "which way of protecting the soil is this?",
+  "way.why": "each way slows the wind or the water, or keeps the soil covered",
+  "way.windbreak": "trees slow the air down behind them",
+  "way.terraces": "on each flat step water stops and sinks in",
+  "way.contour-plowing": "each furrow is a tiny dam across the way of the water",
+  "way.cover-crop": "its roots and leaves hold the soil when no other plant stands there",
+  "way.mulch": "it breaks the fall of the drops and keeps the soil damp",
+  "way.crop-rotation": "different plants use and give back different things, so the soil stays richer",
+  "way.no-till": "old roots and stalks stay in place and hold the soil",
+  "way.grass-strips": "the stems slow the water, and it drops the soil there",
+  "way.pasture-change": "the grass can grow again, and its roots stay alive",
+  "soilgo.dust": "what caused the Dust Bowl?",
+  "soilgo.dust.why": "earlier droughts had come over grassland; without the roots the dry soil flew away",
+  "soilgo.slow": "what follows from this?",
+  "soilgo.slow.why": "for people a lost layer is gone; so it has to be protected",
+  "soilgo.drops": "what does the straw do?",
+  "soilgo.drops.why": "hard drops hit bare soil like tiny hammers and knock crumbs loose",
+  "soilgo.hill": "where does water run faster?",
+  "soilgo.hill.why": "furrows that go down are ready-made channels; across the hill each one holds water back",
+  "soilgo.wind": "what does he forget?",
+  "soilgo.wind.why": "on flat, dry, bare land the wind takes the soil",
+  "soilgo.trees": "what is the best reason?",
+  "soilgo.trees.why": "each way of protecting soil has a price; here the farmer gives up a strip to keep the rest",
+  "soilgo.life": "in which one will beans grow better?",
+  "soilgo.life.why": "living things and rotted plants feed the soil and help it hold water",
+  "soilgo.feed": "what does compost do?",
+  "soilgo.feed.why": "compost helps a lot; it cannot quickly replace a deep layer that was washed away",
+  "soilgo.why": "what is a fair reason?",
+  "soilgo.why.why": "most farmers do care; new seed, time and machines cost money, and results come slowly",
+  "soilgo.stopped": "what do these have in common?",
+  "soilgo.stopped.why": "the drought ended by itself; these ways help the soil to get through the next one"
+ },
+ "tasks": [
+  {
+   "id": "safe-or-open",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "soilsafe",
+    "groups": {
+     "safe": "safer",
+     "open": "in more danger"
+    },
+    "items": [
+     {
+      "t": "Clover is sown right after the wheat is cut.",
+      "g": "safe",
+      "e": {
+       "open": "wrong-direction"
+      }
+     },
+     {
+      "t": "Straw is left lying on the field all winter.",
+      "g": "safe",
+      "e": {
+       "open": "wrong-direction"
+      }
+     },
+     {
+      "t": "A row of trees is planted on the windy side.",
+      "g": "safe",
+      "e": {
+       "open": "wrong-direction"
+      }
+     },
+     {
+      "t": "The farmer plows across the slope.",
+      "g": "safe",
+      "e": {
+       "open": "wrong-direction"
+      }
+     },
+     {
+      "t": "A steep hill is built into flat steps.",
+      "g": "safe",
+      "e": {
+       "open": "wrong-direction"
+      }
+     },
+     {
+      "t": "Grass strips are left between the rows of corn.",
+      "g": "safe",
+      "e": {
+       "open": "wrong-direction"
+      }
+     },
+     {
+      "t": "Reeds and willows grow along the ditch.",
+      "g": "safe",
+      "e": {
+       "open": "wrong-direction"
+      }
+     },
+     {
+      "t": "Seeds go into thin slits instead of a plowed field.",
+      "g": "safe",
+      "e": {
+       "open": "wrong-direction"
+      }
+     },
+     {
+      "t": "The cows move to a new meadow before it is bare.",
+      "g": "safe",
+      "e": {
+       "open": "wrong-direction"
+      }
+     },
+     {
+      "t": "Wood chips are spread under the playground bushes.",
+      "g": "safe",
+      "e": {
+       "open": "wrong-direction"
+      }
+     },
+     {
+      "t": "A bare bank is planted with creeping plants.",
+      "g": "safe",
+      "e": {
+       "open": "wrong-direction"
+      }
+     },
+     {
+      "t": "Compost is worked in, so that crumbs stick together.",
+      "g": "safe",
+      "e": {
+       "open": "wrong-direction"
+      }
+     },
+     {
+      "t": "Hikers are led along a boardwalk.",
+      "g": "safe",
+      "e": {
+       "open": "wrong-direction"
+      }
+     },
+     {
+      "t": "Burned hills are covered with straw before the rain.",
+      "g": "safe",
+      "e": {
+       "open": "wrong-direction"
+      }
+     },
+     {
+      "t": "A low stone wall stops the water halfway down.",
+      "g": "safe",
+      "e": {
+       "open": "wrong-direction"
+      }
+     },
+     {
+      "t": "Young trees are planted where the old ones were cut.",
+      "g": "safe",
+      "e": {
+       "open": "wrong-direction"
+      }
+     },
+     {
+      "t": "The field lies bare from fall to spring.",
+      "g": "open",
+      "e": {
+       "safe": "wrong-direction"
+      }
+     },
+     {
+      "t": "All bushes between two fields are pulled out.",
+      "g": "open",
+      "e": {
+       "safe": "wrong-direction"
+      }
+     },
+     {
+      "t": "The farmer plows straight down the slope.",
+      "g": "open",
+      "e": {
+       "safe": "wrong-direction"
+      }
+     },
+     {
+      "t": "Sheep eat the grass down to the roots.",
+      "g": "open",
+      "e": {
+       "safe": "wrong-direction"
+      }
+     },
+     {
+      "t": "Every leaf is raked off the garden bed for winter.",
+      "g": "open",
+      "e": {
+       "safe": "wrong-direction"
+      }
+     },
+     {
+      "t": "A long drought dries out a plowed plain.",
+      "g": "open",
+      "e": {
+       "safe": "wrong-direction"
+      }
+     },
+     {
+      "t": "Dirt bikes cut a new track up the hill.",
+      "g": "open",
+      "e": {
+       "safe": "wrong-direction"
+      }
+     },
+     {
+      "t": "The forest on a steep slope is cut all at once.",
+      "g": "open",
+      "e": {
+       "safe": "wrong-direction"
+      }
+     },
+     {
+      "t": "Dry soil is ground to fine powder by many passes.",
+      "g": "open",
+      "e": {
+       "safe": "wrong-direction"
+      }
+     },
+     {
+      "t": "A roof pipe pours onto a bare bed.",
+      "g": "open",
+      "e": {
+       "safe": "wrong-direction"
+      }
+     },
+     {
+      "t": "Topsoil is piled up without a cover for months.",
+      "g": "open",
+      "e": {
+       "safe": "wrong-direction"
+      }
+     },
+     {
+      "t": "Old prairie grass is plowed under for one more crop.",
+      "g": "open",
+      "e": {
+       "safe": "wrong-direction"
+      }
+     },
+     {
+      "t": "The stone walls of the old steps fall in.",
+      "g": "open",
+      "e": {
+       "safe": "wrong-direction"
+      }
+     },
+     {
+      "t": "A builder clears the whole lot long before he builds.",
+      "g": "open",
+      "e": {
+       "safe": "wrong-direction"
+      }
+     },
+     {
+      "t": "The same corn is grown each year, and stalks are taken away.",
+      "g": "open",
+      "e": {
+       "safe": "wrong-direction"
+      }
+     },
+     {
+      "t": "People take a short cut across the wet lawn all winter.",
+      "g": "open",
+      "e": {
+       "safe": "wrong-direction"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-way-is-it",
+   "can": "ways",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "way",
+    "pairs": [
+     {
+      "q": "Rows of trees that make the storm weaker over a field",
+      "a": "windbreak",
+      "near": [
+       "cover crop",
+       "mulch"
+      ],
+      "w": "windbreak"
+     },
+     {
+      "q": "Flat steps cut into a steep hill",
+      "a": "terraces",
+      "near": [
+       "contour plowing",
+       "grass strips"
+      ],
+      "w": "terraces"
+     },
+     {
+      "q": "Furrows that run around the hill at one height",
+      "a": "contour plowing",
+      "near": [
+       "terraces",
+       "grass strips"
+      ],
+      "w": "contour-plowing"
+     },
+     {
+      "q": "Clover or rye that grows only to protect the ground between two harvests",
+      "a": "cover crop",
+      "near": [
+       "crop rotation",
+       "mulch"
+      ],
+      "w": "cover-crop"
+     },
+     {
+      "q": "Dead leaves, straw or wood chips spread over the ground",
+      "a": "mulch",
+      "near": [
+       "cover crop",
+       "no-till"
+      ],
+      "w": "mulch"
+     },
+     {
+      "q": "Beans this year, wheat the next, clover after that",
+      "a": "crop rotation",
+      "near": [
+       "cover crop",
+       "no-till"
+      ],
+      "w": "crop-rotation"
+     },
+     {
+      "q": "Seeds go into narrow slits, and the field is never turned over",
+      "a": "no-till",
+      "near": [
+       "contour plowing",
+       "mulch"
+      ],
+      "w": "no-till"
+     },
+     {
+      "q": "Green bands between the rows, where runoff drops its mud",
+      "a": "grass strips",
+      "near": [
+       "terraces",
+       "windbreak"
+      ],
+      "w": "grass-strips"
+     },
+     {
+      "q": "Sheep and cows are moved on before the meadow is eaten bare",
+      "a": "pasture change",
+      "near": [
+       "crop rotation",
+       "cover crop"
+      ],
+      "w": "pasture-change"
+     },
+     {
+      "q": "A tall hedge on the stormy side of a field",
+      "a": "windbreak",
+      "near": [
+       "cover crop",
+       "mulch"
+      ],
+      "w": "windbreak"
+     },
+     {
+      "q": "Rice grows on broad stairs built up a mountainside",
+      "a": "terraces",
+      "near": [
+       "contour plowing",
+       "grass strips"
+      ],
+      "w": "terraces"
+     },
+     {
+      "q": "The tractor drives around the hill, never up and down it",
+      "a": "contour plowing",
+      "near": [
+       "terraces",
+       "grass strips"
+      ],
+      "w": "contour-plowing"
+     },
+     {
+      "q": "Rye is sown after the harvest, though nobody plans to eat it",
+      "a": "cover crop",
+      "near": [
+       "crop rotation",
+       "mulch"
+      ],
+      "w": "cover-crop"
+     },
+     {
+      "q": "A gardener lays old straw between the bean plants",
+      "a": "mulch",
+      "near": [
+       "cover crop",
+       "no-till"
+      ],
+      "w": "mulch"
+     },
+     {
+      "q": "Each field gets another plant than last year",
+      "a": "crop rotation",
+      "near": [
+       "cover crop",
+       "no-till"
+      ],
+      "w": "crop-rotation"
+     },
+     {
+      "q": "The plow stays in the barn, and old stalks stand where they grew",
+      "a": "no-till",
+      "near": [
+       "contour plowing",
+       "mulch"
+      ],
+      "w": "no-till"
+     },
+     {
+      "q": "Long bands of turf cross the cornfield and catch the mud",
+      "a": "grass strips",
+      "near": [
+       "terraces",
+       "windbreak"
+      ],
+      "w": "grass-strips"
+     },
+     {
+      "q": "The herd moves each week, so that the old meadow can grow back",
+      "a": "pasture change",
+      "near": [
+       "crop rotation",
+       "cover crop"
+      ],
+      "w": "pasture-change"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "why-soil-goes",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "soilgo",
+    "items": [
+     {
+      "id": "dust",
+      "show": "Plains, 1930s. For ages deep grass roots had held the soil. Farmers plowed the grass up for wheat. Then years with very little rain came, and storms.",
+      "a": "Bare fields and drought together",
+      "no": {
+       "The drought, and nothing else": "blames-one-thing",
+       "The plows, in any kind of weather": "blames-one-thing"
+      }
+     },
+     {
+      "id": "slow",
+      "show": "One inch of good topsoil needs hundreds of years to form. A cloudburst can take as much from a bare slope in a day.",
+      "a": "It is better to keep it than to wait",
+      "no": {
+       "It will be back by next summer": "soil-comes-back-fast",
+       "One inch does not matter": "soil-is-just-dirt"
+      }
+     },
+     {
+      "id": "drops",
+      "show": "White paper lies beside a bare bed in the rain. It is full of mud spots. Beside a bed with straw it stays clean.",
+      "a": "It breaks the fall of the drops",
+      "no": {
+       "It makes fewer drops fall": "wrong-direction",
+       "It drinks up all the mud": "wrong-direction"
+      }
+     },
+     {
+      "id": "hill",
+      "show": "Field A: furrows run down the hill. Field B: furrows run across it. It rains.",
+      "a": "In field A",
+      "no": {
+       "In field B": "wrong-direction",
+       "Equally fast in both": "wrong-direction"
+      }
+     },
+     {
+      "id": "wind",
+      "show": "A farmer has flat land without any slope. He says: my soil cannot be lost.",
+      "a": "The wind",
+      "no": {
+       "Water running downhill": "only-water",
+       "Nothing, he is right": "only-water"
+      }
+     },
+     {
+      "id": "trees",
+      "show": "A row of trees takes up space where wheat could grow. Still, the farmer plants it.",
+      "a": "It saves more soil than it costs",
+      "no": {
+       "Wheat grows best in the shade": "wrong-direction",
+       "Trees turn into soil within a year": "soil-comes-back-fast"
+      }
+     },
+     {
+      "id": "life",
+      "show": "Two pots have the same crumbs of rock. In one there are also rotted leaves, worms and tiny living things.",
+      "a": "In the one with rotted leaves",
+      "no": {
+       "In the one with rock crumbs only": "soil-is-just-dirt",
+       "There is no difference": "soil-is-just-dirt"
+      }
+     },
+     {
+      "id": "feed",
+      "show": "A girl puts compost on her garden every year.",
+      "a": "It feeds the soil that is there",
+      "no": {
+       "It makes a new hill of soil each year": "soil-comes-back-fast",
+       "It lets the rain run off faster": "wrong-direction"
+      }
+     },
+     {
+      "id": "why",
+      "show": "Covered soil is safer. Still, some fields lie bare in winter.",
+      "a": "Seeds and work cost money",
+      "no": {
+       "Farmers do not care about soil": "soil-is-just-dirt",
+       "Bare soil holds best of all": "wrong-direction"
+      }
+     },
+     {
+      "id": "stopped",
+      "show": "After the Dust Bowl people planted grass and rows of trees, plowed across the slope and changed crops.",
+      "a": "They hold or cover the soil",
+      "no": {
+       "They bring more rain clouds": "blames-one-thing",
+       "They make soil in a week": "soil-comes-back-fast"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "splash-paper",
+   "can": "see",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "cov": "dead leaves or straw",
+      "r": "the paper beside the bare soil gets many mud spots, the other one few"
+     },
+     {
+      "cov": "a piece of thin cloth laid on top",
+      "r": "the cloth catches the splash; the soil under it stays in place"
+     },
+     {
+      "cov": "small stones side by side",
+      "r": "fewer spots, though drops still hit between the stones"
+     }
+    ]
+   },
+   "materials": "two shallow plastic bowls with damp soil, filled to the rim | {cov} | two sheets of white paper | a plastic cup with a few small holes in the bottom, made by you | water | an old towel",
+   "setup": "outdoors, or on the towel | one bowl stays bare, the other gets: {cov} | each bowl stands in the middle of its own sheet",
+   "ask": "ask before: draw how the paper will look | your child pours half a cup of water into the cup with holes, held one arm high over the first bowl, then the same over the second | usual result: {r} | count or color the spots | ask: how far did the farthest one fly? | ask: what in a forest does the job of the cover? | ask: where near us is soil bare just now?",
+   "watch": [
+    {
+     "see": "looks at the spots and not only at the water",
+     "means": "sees that the drop moves soil",
+     "next": "ask: on a slope, which way would more of the spots land?"
+    },
+    {
+     "see": "no spots",
+     "means": "the soil is too dry or the cup too low",
+     "next": "wet the soil well and hold the cup higher"
+    },
+    {
+     "see": "has an idea for another cover",
+     "means": "the best way on",
+     "next": "try it with the same amount of water and compare"
+    }
+   ],
+   "safety": "no soil from beside old painted walls or busy roads (lead), or places cats and dogs use; damp, not dusty; keep it out of mouth and eyes; cover cuts; wash hands after | leaves only from plants you know are safe | stones: choking risk for a child under 3 or one who mouths things | plastic, not glass | wipe up spills at once: wet floors are slippery | empty every cup and bowl after; never leave water standing where a small child can reach it: a small child can drown even in a little water"
+  },
+  {
+   "id": "plan-a-farm",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "a steep hill with heavy rain in spring",
+      "g": "plow across the slope, 1 coin; grass strips, 2; steps in the hill, 5; cover crop, 2",
+      "i": "across the slope, grass strips and a cover crop: 5 coins; steps work best but take all the money"
+     },
+     {
+      "f": "a flat, dry plain with strong wind",
+      "g": "a row of trees, 3 coins; cover crop, 2; straw left on the field, 1; plow across the slope, 1",
+      "i": "straw and a cover crop now, and with 2 coins left save up for trees; plowing across a slope does nothing on flat land"
+     },
+     {
+      "f": "a meadow with twenty hungry goats beside a stream",
+      "g": "a fence along the stream, 2 coins; change of meadow each week, 1; willows on the bank, 2; steps in the hill, 5",
+      "i": "fence, change of meadow and willows: 5 coins"
+     }
+    ]
+   },
+   "materials": "a large sheet of paper and pencils | five buttons or paper dots as coins",
+   "setup": "draw the land from above: {f} | your child has five coins to spend | on offer: {g}",
+   "ask": "ask first: who will take the soil here, wind or water? from which side? | your child buys and draws the ways on the map | one good plan: {i} | then you play the storm: say what comes, and your child shows what holds | ask: what did you leave out? what would you do first with two more coins? | ask: why do not all farmers do everything?",
+   "watch": [
+    {
+     "see": "asks about wind and slope first",
+     "means": "begins with the cause",
+     "next": "ask: which of these ways also helps the plants?"
+    },
+    {
+     "see": "buys the dearest thing",
+     "means": "may think it must be the best",
+     "next": "ask: against whom does it help? is that one here?"
+    }
+   ],
+   "safety": "buttons: choking risk for a child under 3 or one who mouths things; paper dots do too"
+  },
+  {
+   "id": "row-of-trees",
+   "can": "wind",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "a solid wall of building bricks",
+      "r": "bits just behind the wall stay; a little farther on the wind may come down again and swirl"
+     },
+     {
+      "b": "a row of pencils stuck in playdough, with gaps",
+      "r": "the wind is weaker for a longer way behind it, and fewer bits move"
+     },
+     {
+      "b": "two rows of pencils stuck in playdough, one behind the other",
+      "r": "most of the bits behind them stay"
+     }
+    ]
+   },
+   "materials": "a table | thirty bits of tissue paper as big as a fingernail: they are the soil | {b} | a stiff piece of cardboard | tape",
+   "setup": "tape a line on the table: the edge of the field | lay the bits behind it | first no barrier, then: {b}, on the line",
+   "ask": "ask before: how many bits will leave the field? | your child waves the cardboard five times from the same place, once without and once with the barrier | count the bits that left | usual result: {r} | ask: does the barrier stop the wind or slow it? | ask: how far behind it is the field safe? where would you plant the next row? | ask: what else would hold the bits? (dampness, roots)",
+   "watch": [
+    {
+     "see": "counts and compares",
+     "means": "tests in a fair way",
+     "next": "ask: did both waves have the same force? how could we check?"
+    },
+    {
+     "see": "blows with the mouth",
+     "means": "quicker, but not the same each time",
+     "next": "say: cardboard makes a steadier wind"
+    }
+   ],
+   "safety": "paper bits, not real soil or sand: those would fly into eyes | bricks and paper bits: choking risk for a child under 3 or one who mouths things | playdough from a shop, or a recipe that cooks the dough; never dough made with raw flour; not for eating; many contain wheat: check for allergy; keep from pets (salt) | pencils point down"
+  }
+ ],
+ "left_out": {
+  "bare tray against covered tray": "covered by erosion-and-weathering-basics (save-the-slope)",
+  "layers of soil": "covered by layers-of-soil",
+  "a farm visit": "only named"
+ },
+ "sources": [
+  "https://www.pbs.org/wgbh/americanexperience/features/dustbowl-drought",
+  "https://www.fao.org/newsroom/detail/Soils-are-endangered-but-the-degradation-can-be-rolled-back/",
+  "NRCS Texas fact sheet: about 500 years for one inch of topsoil (search summary only; the page came up empty); other estimates 200 to 1,000 years",
+  "https://www.nps.gov/subjects/geology/aeolian-landforms.htm",
+  "https://www.scientificamerican.com/article/a-case-for-no-till-farmin/ (opened by the checker: 300 to 850 years for an inch in one study, 700 to 1,500 in another) ; https://www.nrdc.org/stories/soil-erosion-101 (opened: several hundred years)"
+ ]
+}

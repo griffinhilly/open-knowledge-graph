@@ -1,0 +1,148 @@
+{
+ "title": "Volume with unit cubes",
+ "intro": "Your child is learning that volume tells how many cubes of the same size fill a solid shape, the hidden ones too. A shape made of blocks can be split into parts, or found by taking a piece away from a full block.",
+ "errors": {
+  "counts-the-towers": {
+   "means": "Your child may be taking each number for one cube.",
+   "next": "Build one tower and ask, \"How many cubes are in it?\""
+  },
+  "counts-one-row": {
+   "means": "Your child may be stopping after the first row.",
+   "next": "Ask your child to touch every number of the plan."
+  },
+  "fills-the-whole-box": {
+   "means": "Your child may use length times width times height for every building.",
+   "next": "Ask, \"Is every place that high?\""
+  },
+  "forgets-hidden-ones": {
+   "means": "Your child may be leaving out cubes that stand behind others.",
+   "next": "Go tower by tower, from the bottom up."
+  },
+  "takes-the-seam-away": {
+   "means": "Your child may think that the cubes where blocks touch belong to both.",
+   "next": "A cube is in one block or in the other. Where the blocks touch, only faces meet."
+  },
+  "leaves-a-block-out": {
+   "means": "Your child may have done the first step only.",
+   "next": "Read again and ask, \"How many blocks are there?\""
+  },
+  "adds-the-sides": {
+   "means": "Your child may not know what the numbers do.",
+   "next": "Build the bottom layer first and ask, \"How many cubes?\""
+  },
+  "takes-the-bottom-layer-only": {
+   "means": "Your child may be working as with flat shapes.",
+   "next": "Ask, \"How many layers does each block have?\""
+  },
+  "adds-the-missing-piece": {
+   "means": "Your child may add out of habit.",
+   "next": "Ask, \"Does it have more cubes now, or fewer?\""
+  },
+  "forgets-the-missing-piece": {
+   "means": "Your child may have done the first step only.",
+   "next": "Some cubes are gone. Ask your child to take them away."
+  },
+  "gives-the-missing-piece": {
+   "means": "Your child may have answered another question.",
+   "next": "Ask, \"What is left?\""
+  },
+  "counts-the-empty-place": {
+   "means": "Your child may be counting every place as a tower.",
+   "next": "Ask, \"How high is the tower where the 0 stands?\""
+  },
+  "counts-the-seam-twice": {
+   "means": "Your child may be counting the cubes that touch for both blocks.",
+   "next": "Pull the blocks apart and ask, \"How many cubes has each one alone?\""
+  }
+ },
+ "tasks": {
+  "read-the-tower-plan": {
+   "title": "Read the tower plan",
+   "about": "This checks whether your child can read a plan of towers and find the number of cubes."
+  },
+  "put-on-or-take-out": {
+   "title": "Put on or take out",
+   "about": "This checks whether your child can put blocks together or take a piece out."
+  },
+  "build-it-from-the-plan": {
+   "title": "Build it from the plan",
+   "materials": "About 15 cubes of the same size (wooden cubes, or cubes folded from paper) and squared paper.",
+   "setup": "Write this plan in squares: {p}. Each number is a tower, seen from above.",
+   "say": "Say, \"Build it.\" Ask, \"How many cubes did you need? Could you know before you build?\" Answer: {n}. Ask, \"Which cubes can I not see from the front?\" Then your child builds something new behind a book and writes the plan. You build from the plan alone, and you compare.",
+   "watch": [
+    {
+     "see": "Adds the numbers first, then builds.",
+     "means": "Your child reads the plan.",
+     "next": "Ask, \"Could another building have the same number of cubes?\""
+    },
+    {
+     "see": "Counts the cubes that can be seen.",
+     "means": "The hidden ones are easy to miss.",
+     "next": "Take the building apart, tower by tower."
+    },
+    {
+     "see": "Turns front and back round.",
+     "means": "The count stays right, but the building is turned.",
+     "next": "Write \"front\" on your side of the paper."
+    }
+   ],
+   "safety": "Small cubes are a choking risk for a child under 3 or one who mouths things."
+  },
+  "two-cuts-one-building": {
+   "title": "Two cuts, one building",
+   "materials": "About 20 cubes of the same size and a strip of paper.",
+   "setup": "Your child builds this: {b}.",
+   "say": "Say, \"Put the paper strip where you would cut it into two plain blocks.\" Ask, \"How many cubes in each? How many in all?\" Then put it back and cut it another way, up and down in place of across. Answer: {n} in all, as {w}. Ask, \"Why does the number stay?\"",
+   "watch": [
+    {
+     "see": "Says that no cube came and none went away.",
+     "means": "Your child has the reason.",
+     "next": "Ask, \"Could we cut it into three blocks?\""
+    },
+    {
+     "see": "Counts the cubes at the cut two times.",
+     "means": "Your child may think they belong to both blocks.",
+     "next": "Pull the blocks apart and ask, \"Which block does this cube sit in?\""
+    },
+    {
+     "see": "Takes away the cubes at the cut.",
+     "means": "Your child may have heard that something is counted double there.",
+     "next": "Count all cubes one by one and compare."
+    }
+   ],
+   "safety": "Small cubes are a choking risk for a child under 3 or one who mouths things."
+  },
+  "the-ones-nobody-sees": {
+   "title": "The ones nobody sees",
+   "materials": "Cubes of the same size, or paper and a pencil to draw the layers.",
+   "setup": "Say, \"A block of {b} cubes is dipped into paint, the underside too. Then it falls apart.\"",
+   "say": "Ask, \"How many cubes are there in all? How many have no paint at all? Guess, then draw each layer or build it.\" Answer: {n} in all. No paint on {i}. Ask, \"Where in the block are they?\" Then ask, \"What must a block be like so that some stay clean?\"",
+   "watch": [
+    {
+     "see": "Draws the layers one by one.",
+     "means": "Your child sees the block from inside.",
+     "next": "Ask, \"How many have paint on just one side?\""
+    },
+    {
+     "see": "Says that every cube gets paint.",
+     "means": "Your child may be counting only what can be seen.",
+     "next": "Take off the top layer and ask, \"Is there one in the middle?\""
+    },
+    {
+     "see": "Counts the outside squares and calls them cubes.",
+     "means": "Your child may be counting sides, not cubes.",
+     "next": "Ask, \"A cube at a corner shows three sides. Is it three cubes?\""
+    }
+   ],
+   "safety": "Small cubes are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "plan.plan": "Cube towers, seen from above. Each number tells how high a tower is. How many cubes in all? Tap one. Then tap the check mark.",
+  "plan.plan.why": "Each number is a tower. Put all the numbers together. A 0 is an empty place.",
+  "two.join": "How many cubes in all? Tap one. Then tap the check mark.",
+  "two.join.why": "Find each block: one layer, times the number of layers. Then add. Where they touch, no cube is lost.",
+  "two.out": "How many cubes are left? Tap one. Then tap the check mark.",
+  "two.out.why": "Find the full block, then find the piece. Take the piece away."
+ }
+}

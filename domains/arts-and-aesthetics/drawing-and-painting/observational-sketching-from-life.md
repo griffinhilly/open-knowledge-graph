@@ -24,53 +24,85 @@ status: validated
 # Observational Sketching from Life
 
 ## Core Idea
-Sketching from direct observation trains your eye to see actual proportions, overlap, and spatial relationships rather than relying on memory or assumptions. Speed is key—aim for quick notation of major shapes and relationships in 5–15 minutes rather than finished detail. This develops visual memory, hand-eye coordination, and the ability to extract essential structure from complex subjects.
+Sketching from life means drawing something that is really in front of you. You look closely, draw the big shapes first and add only a few details. A sketch is a note. It keeps what you want to remember, and leaves out the rest. It does not have to be finished or neat, and you may write words into it.
+
+## How It's Best Learned
+
+Choose something that is there: a shoe, a plant or the view from a window. Look at it before you draw, and find something that you had not noticed. Lightly draw the biggest shapes. What is wider? What is higher?
+
+Look up often, and draw what you see, not what you know. Add two or three details that matter, and write a word where drawing takes too long. If it moves, begin a new small one beside it.
+
+Draw people only if they have said yes, and do not draw or photograph strangers. At a window, keep it closed or with a guard. Nobody climbs or leans on the sill.
+
+You can hold the pencil in a hand, between your toes, in your mouth or in a holder. Thick crayons and big sheets are fine, and nobody judges how beautiful it is.
+
+If you are stuck, look through a small paper frame and draw only what is inside.
+
+## Common Misconceptions
+
+- A sketch must be finished. It is a note.
+- More details make it better. Keep what you need.
+- I know what a chair looks like, so I need not look. Look, and you will find something new.
+- One must be quick. You may take your time, and when things move, draw many small ones.
+- A crooked line has to be erased. Draw a better one beside it.
 
 ## Questions
 
 ```yaml
-- question: "A student has 5 minutes to sketch a busy street scene. They spend the first 4 minutes carefully rendering the brick texture on one building facade. When time runs out, they have one detailed wall but no sense of the street, figures, or spatial relationships. What should they have done instead?"
+- question: "You want to sketch the view from your window. You have drawn each brick of one wall, and now there is no room for the rest. What can you do next time?"
   type: multiple-choice
   options:
-    - "Chosen a simpler subject with fewer competing details"
-    - "Started with the lightest possible marks to establish the large shapes and their spatial relationships first, then selectively added detail"
-    - "Spent the full 5 minutes on the most interesting part of the scene rather than attempting the whole thing"
-    - "Drawn in pen so each mark would count more"
-  answer: 1
-  explanation: "A life sketch is a visual note, not a detailed rendering. The job of the first marks is to establish the largest shapes and their relationships — the overall proportions, major angles, and spatial arrangement. Detail is added last and selectively, only in the focal area. A sketch that captures the whole scene's structure in 5 minutes is far more valuable than one that renders a fragment while losing the composition entirely."
+    - "Give the big shapes their place first"
+    - "Choose a sharper pencil for the bricks"
+    - "Draw the bricks of all the other houses, too"
+    - "Look at the wall for a shorter time"
+  answer: 0
+  explanation: "When the big shapes have their place, you can see how much room is left. Then choose a few bricks, or none."
 
-- question: "What are the two most important capacities that regular life sketching builds, according to this topic?"
+- question: "Why may you leave things out of a sketch?"
   type: multiple-choice
   options:
-    - "Technical precision and rendering speed"
-    - "Visual memory and editorial judgment"
-    - "Fine motor control and color sensitivity"
-    - "Perspective accuracy and anatomical knowledge"
-  answer: 1
-  explanation: "Life sketching uniquely develops visual memory (the brain catalogues thousands of observed shapes, poses, and spatial relationships that can later be drawn from imagination) and editorial judgment (the ability to look at a complex scene and instantly identify what is essential and what is noise). These two capacities cannot be developed in the same way through studio exercises, because studio subjects are controlled and static."
+    - "Because drawing them would be against the rules"
+    - "Because nobody will ever look at it"
+    - "Because it is a note of what matters to you"
+    - "Because small things cannot be drawn with a pencil at all"
+  answer: 2
+  explanation: "If you want to build a birdhouse, you need its shape and sizes, not the clouds. For a picture of the sky it is the other way round."
 
-- question: "A life sketch that accurately captures the tilt of a figure's posture and the spatial relationship between objects in a scene is more valuable than a sketch that renders every detail of one object while losing the sense of space."
+- question: "You may write words and arrows into a sketch."
   type: true-false
   answer: true
-  explanation: "This reflects the 'visual note' model of life sketching. The large relationships — proportion, overlap, spatial arrangement, posture — are the essence of what a sketch is recording. Detail without structure produces a fragment; structure without detail produces a readable composition. The goal of life sketching is to extract the essential structure, and getting that right is the primary success criterion."
+  explanation: "Orange here, or twice as wide as high, can say in a moment what is slow to draw."
 
-- question: "Regular life sketching mainly improves how accurately you can copy what you see in front of you. It has little direct effect on your ability to draw from imagination."
+- question: "Sketching real things can also help when you draw from your head."
   type: true-false
-  answer: false
-  explanation: "This is a misconception. One of the two core purposes of life sketching is building visual memory — the mental library of observed shapes, poses, perspectives, and spatial relationships. The more you sketch from life, the more accurately you can draw from imagination, because your brain has catalogued real-world observations to draw on. Life sketching and imaginative drawing are directly connected."
+  answer: true
+  explanation: "Whoever has looked closely at many chairs remembers more about chairs."
 
-- question: "Why should you begin a life sketch with the lightest possible marks rather than committing to dark, defined lines immediately? What does starting light allow that diving into detail does not?"
+- question: "Why can it help to begin with light lines?"
   type: short-answer
-  answer: "Light initial marks let you establish the large structure — overall proportions, major shapes, spatial relationships — before committing to any position. If a proportion is wrong, light marks can be adjusted or ignored; dark committed lines cannot. Starting light also means that even if time runs out, you have a readable composition rather than a detailed fragment. It keeps your options open until the large structure is confirmed correct."
-  explanation: "This 'stages of commitment' approach reflects how expert draftspeople work. The sequence — ghost lines for structure, then darker marks for key edges, then selective rendering — matches the hierarchy of importance: large relationships matter most, fine detail matters least. Beginning with detail reverses this priority and leaves no time or flexibility to correct foundational errors."
+  answer: "You can see whether everything has room and change it, before you draw firmly."
+  explanation: "A light line is easy to leave or to draw over. When you already know what you want, you can begin firmly."
 ```
 
 ## Explainer
 
-You have already developed basic mark-making control and practiced observational drawing exercises. **Sketching from life** takes those skills out of the controlled exercise setting and applies them to the messy, complex, constantly changing real world. The subject does not hold still. The light shifts. There are a thousand details competing for your attention. The core skill here is learning to make fast, decisive choices about what matters and what to leave out.
+A sketch from life is a note made by looking. Somebody who takes notes does not write down every word. In the same way, you need not draw every leaf.
 
-The biggest mental shift is accepting that a life sketch is not a finished drawing — it is a **visual note**. Just as written notes capture the essential points of a lecture rather than transcribing every word, a sketch captures the essential structure of a scene rather than rendering every detail. You are training yourself to see the large relationships first: the overall proportions, the major angles, the way shapes overlap to create depth. A five-minute sketch of a café scene that accurately captures the tilt of a figure's posture and the spatial relationship between tables is more valuable than a labored drawing that gets every coffee cup right but loses the sense of space.
+First ask: what do I want to remember? It may be the shape of a birdhouse, the curl of a sleeping dog or the colors of the sky.
 
-The practical method is to work in **stages of commitment**. Start with the lightest possible marks — ghost lines that establish the biggest shapes and their positions relative to each other. Check proportions at this stage by measuring with your pencil held at arm's length or by comparing the relative sizes of shapes (is the doorway taller or shorter than the figure standing next to it?). Once the large structure is correct, you can darken key edges, add the most important value relationships, and selectively render details only in the focal area. This approach means that even if you run out of time, you have a sketch that reads as a complete composition rather than a detailed fragment.
+Then look. Your head tells you what a chair looks like. Your eyes tell you what this one looks like.
 
-Regular life sketching builds two capacities that studio exercises alone cannot. First, it develops **visual memory** — the more you sketch from life, the more accurately you can draw from imagination later, because your brain has catalogued thousands of observed shapes, poses, and spatial relationships. Second, it builds **editorial judgment** — the ability to look at a complex scene and instantly identify what is essential and what is noise. This judgment is the foundation of strong composition and confident drawing, and it only comes from repeated practice with real subjects under time pressure.
+Draw the big shapes first, and lightly. A tree can be an egg, and a dog can be a bean.
+
+Compare as you go. Is the door taller than the fence? You can hold up your pencil, shut one eye and mark the length with your thumb.
+
+Then add a few details where they matter. The rest stays empty. Words help, too: orange, rough, three times as long.
+
+Things move. When they do, begin another small sketch. Six half ones on a page are fine.
+
+What is it for? You see more and you remember more. You can use it later when you draw from your head.
+
+What can you draw? Try things at home, plants or the view from a window. Draw people only when they have said yes. Strangers are not drawn or photographed.
+
+You can hold the pencil in a hand, between your toes, in your mouth or in a holder. Thick crayons and big sheets are fine, and nobody judges how beautiful it is.

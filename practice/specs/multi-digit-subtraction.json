@@ -1,0 +1,532 @@
+{
+ "topic": "multi-digit-subtraction",
+ "understand": {
+  "chain": "when several zeros stand in a row, go left to the first digit that is not 0, open it, and pass it on: every zero on the way becomes a 9",
+  "gap": "a difference is a gap; move both numbers by the same amount and the gap stays",
+  "up": "you can also count up from the smaller number; that always works"
+ },
+ "can": {
+  "chain": {
+   "claim": "produce",
+   "does": "takes away across several zeros"
+  },
+  "big": {
+   "claim": "produce",
+   "does": "takes away long numbers"
+  },
+  "shift": {
+   "claim": "explain",
+   "does": "changes a sum into an easier one with the same answer"
+  },
+  "years": {
+   "claim": "transfer",
+   "does": "finds how long ago something was"
+  },
+  "play": {
+   "claim": "transfer",
+   "does": "takes away and adds with care to find a pattern"
+  }
+ },
+ "errors": {
+  "smaller-from-larger": {
+   "looks": "takes the smaller digit from the larger in every column",
+   "suggests": "may turn a column round when the top digit is too small",
+   "next": "ask: which number do you take away from? check with plus: answer and what was taken away"
+  },
+  "forgets-the-broken-ten": {
+   "looks": "the answer is exactly ten too large",
+   "suggests": "in a chain of zeros: may leave 10 in the tens, though one ten was opened for the ones",
+   "next": "write the 9s down; check with plus"
+  },
+  "other-sum": {
+   "looks": "adds instead of taking away",
+   "suggests": "may have read past the sign",
+   "next": "ask: can the answer be larger than the number you started with?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "moves only one of the two numbers, or moves them apart",
+   "suggests": "may think: one less here, so one more there",
+   "next": "try it with small numbers: 10 − 4 and 9 − 3; what about 9 − 5?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes an answer that belongs to a very different question",
+   "suggests": "may guess",
+   "next": "work it out on paper first, then look at the choices"
+  }
+ },
+ "lines": {
+  "move": "which one has the same answer and no zeros to cross?",
+  "move.why": "both numbers go down by 1, so the gap between them stays the same"
+ },
+ "tasks": [
+  {
+   "id": "three-zeros-in-a-row",
+   "can": "chain",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "calc",
+   "params": {
+    "op": "-",
+    "a": [
+     7000,
+     7009
+    ],
+    "b": [
+     1234,
+     5789
+    ],
+    "trades": [
+     3,
+     3
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "long-numbers",
+   "can": "big",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "params": {
+    "op": "-",
+    "a": [
+     21000,
+     96000
+    ],
+    "b": [
+     3200,
+     18900
+    ],
+    "trades": [
+     2,
+     4
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-same-gap-made-easy",
+   "can": "shift",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "matchUp",
+   "params": {
+    "ask": "move",
+    "pairs": [
+     {
+      "q": "4,000 − 805",
+      "a": "3,999 − 804",
+      "near": [
+       "3,999 − 805",
+       "3,999 − 806"
+      ]
+     },
+     {
+      "q": "4,000 − 806",
+      "a": "3,999 − 805",
+      "near": [
+       "3,999 − 804",
+       "3,999 − 806"
+      ]
+     },
+     {
+      "q": "4,000 − 807",
+      "a": "3,999 − 806",
+      "near": [
+       "3,999 − 804",
+       "3,999 − 805"
+      ]
+     },
+     {
+      "q": "5,000 − 2,335",
+      "a": "4,999 − 2,334",
+      "near": [
+       "4,999 − 2,335",
+       "4,999 − 2,336"
+      ]
+     },
+     {
+      "q": "5,000 − 2,336",
+      "a": "4,999 − 2,335",
+      "near": [
+       "4,999 − 2,334",
+       "4,999 − 2,336"
+      ]
+     },
+     {
+      "q": "5,000 − 2,337",
+      "a": "4,999 − 2,336",
+      "near": [
+       "4,999 − 2,334",
+       "4,999 − 2,335"
+      ]
+     },
+     {
+      "q": "7,000 − 2,173",
+      "a": "6,999 − 2,172",
+      "near": [
+       "6,999 − 2,173",
+       "6,999 − 2,174"
+      ]
+     },
+     {
+      "q": "7,000 − 2,174",
+      "a": "6,999 − 2,173",
+      "near": [
+       "6,999 − 2,172",
+       "6,999 − 2,174"
+      ]
+     },
+     {
+      "q": "7,000 − 2,175",
+      "a": "6,999 − 2,174",
+      "near": [
+       "6,999 − 2,172",
+       "6,999 − 2,173"
+      ]
+     },
+     {
+      "q": "10,000 − 3,564",
+      "a": "9,999 − 3,563",
+      "near": [
+       "9,999 − 3,564",
+       "9,999 − 3,565"
+      ]
+     },
+     {
+      "q": "10,000 − 3,565",
+      "a": "9,999 − 3,564",
+      "near": [
+       "9,999 − 3,563",
+       "9,999 − 3,565"
+      ]
+     },
+     {
+      "q": "10,000 − 3,566",
+      "a": "9,999 − 3,565",
+      "near": [
+       "9,999 − 3,563",
+       "9,999 − 3,564"
+      ]
+     },
+     {
+      "q": "20,000 − 11,673",
+      "a": "19,999 − 11,672",
+      "near": [
+       "19,999 − 11,673",
+       "19,999 − 11,674"
+      ]
+     },
+     {
+      "q": "20,000 − 11,674",
+      "a": "19,999 − 11,673",
+      "near": [
+       "19,999 − 11,672",
+       "19,999 − 11,674"
+      ]
+     },
+     {
+      "q": "20,000 − 11,675",
+      "a": "19,999 − 11,674",
+      "near": [
+       "19,999 − 11,672",
+       "19,999 − 11,673"
+      ]
+     },
+     {
+      "q": "60,000 − 23,606",
+      "a": "59,999 − 23,605",
+      "near": [
+       "59,999 − 23,606",
+       "59,999 − 23,607"
+      ]
+     },
+     {
+      "q": "60,000 − 23,607",
+      "a": "59,999 − 23,606",
+      "near": [
+       "59,999 − 23,605",
+       "59,999 − 23,607"
+      ]
+     },
+     {
+      "q": "60,000 − 23,608",
+      "a": "59,999 − 23,607",
+      "near": [
+       "59,999 − 23,605",
+       "59,999 − 23,606"
+      ]
+     },
+     {
+      "q": "8,000 − 2,163",
+      "a": "7,999 − 2,162",
+      "near": [
+       "7,999 − 2,163",
+       "7,999 − 2,164"
+      ]
+     },
+     {
+      "q": "8,000 − 2,164",
+      "a": "7,999 − 2,163",
+      "near": [
+       "7,999 − 2,162",
+       "7,999 − 2,164"
+      ]
+     },
+     {
+      "q": "8,000 − 2,165",
+      "a": "7,999 − 2,164",
+      "near": [
+       "7,999 − 2,162",
+       "7,999 − 2,163"
+      ]
+     },
+     {
+      "q": "3,000 − 905",
+      "a": "2,999 − 904",
+      "near": [
+       "2,999 − 905",
+       "2,999 − 906"
+      ]
+     },
+     {
+      "q": "3,000 − 906",
+      "a": "2,999 − 905",
+      "near": [
+       "2,999 − 904",
+       "2,999 − 906"
+      ]
+     },
+     {
+      "q": "3,000 − 907",
+      "a": "2,999 − 906",
+      "near": [
+       "2,999 − 904",
+       "2,999 − 905"
+      ]
+     },
+     {
+      "q": "6,000 − 4,006",
+      "a": "5,999 − 4,005",
+      "near": [
+       "5,999 − 4,006",
+       "5,999 − 4,007"
+      ]
+     },
+     {
+      "q": "6,000 − 4,007",
+      "a": "5,999 − 4,006",
+      "near": [
+       "5,999 − 4,005",
+       "5,999 − 4,007"
+      ]
+     },
+     {
+      "q": "6,000 − 4,008",
+      "a": "5,999 − 4,007",
+      "near": [
+       "5,999 − 4,005",
+       "5,999 − 4,006"
+      ]
+     },
+     {
+      "q": "9,000 − 4,053",
+      "a": "8,999 − 4,052",
+      "near": [
+       "8,999 − 4,053",
+       "8,999 − 4,054"
+      ]
+     },
+     {
+      "q": "9,000 − 4,054",
+      "a": "8,999 − 4,053",
+      "near": [
+       "8,999 − 4,052",
+       "8,999 − 4,054"
+      ]
+     },
+     {
+      "q": "9,000 − 4,055",
+      "a": "8,999 − 4,054",
+      "near": [
+       "8,999 − 4,052",
+       "8,999 − 4,053"
+      ]
+     },
+     {
+      "q": "30,000 − 6,943",
+      "a": "29,999 − 6,942",
+      "near": [
+       "29,999 − 6,943",
+       "29,999 − 6,944"
+      ]
+     },
+     {
+      "q": "30,000 − 6,944",
+      "a": "29,999 − 6,943",
+      "near": [
+       "29,999 − 6,942",
+       "29,999 − 6,944"
+      ]
+     },
+     {
+      "q": "30,000 − 6,945",
+      "a": "29,999 − 6,944",
+      "near": [
+       "29,999 − 6,942",
+       "29,999 − 6,943"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "how-long-ago",
+   "can": "years",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "y": 1969,
+      "w": "people walked on the Moon for the first time",
+      "s": "1 to 1970, 30 to 2000, 26 to 2026",
+      "a": 57
+     },
+     {
+      "y": 1903,
+      "w": "the Wright brothers flew an airplane with an engine",
+      "s": "7 to 1910, 90 to 2000, 26 to 2026",
+      "a": 123
+     },
+     {
+      "y": 1776,
+      "w": "the Declaration of Independence was signed",
+      "s": "4 to 1780, 20 to 1800, 200 to 2000, 26 to 2026",
+      "a": 250
+     },
+     {
+      "y": 1886,
+      "w": "the Statue of Liberty was unveiled in New York",
+      "s": "4 to 1890, 10 to 1900, 100 to 2000, 26 to 2026",
+      "a": 140
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write this year, and {y}: in that year {w}",
+   "ask": "ask: how many years ago was that? | your child finds it by counting up on an empty line, from {y} to this year | then check with a take-away in columns | ask: which way was easier for you? | answer for 2026: {a} years | jumps: {s} | in a later year add the years since 2026",
+   "watch": [
+    {
+     "see": "writes the earlier year on top",
+     "means": "may go by what came first",
+     "next": "ask: which number is larger?"
+    },
+    {
+     "see": "says it depends on whether the day has come yet this year",
+     "means": "true: before that day it is one year less",
+     "next": "say: we count from year to year here"
+    },
+    {
+     "see": "takes one jump too long and goes past",
+     "means": "may lose track",
+     "next": "write the number under each mark"
+    },
+    {
+     "see": "chooses another year that matters to a story or a book",
+     "means": "uses it freely",
+     "next": "let your child ask you the question"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "always-the-same-end",
+   "can": "play",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 742,
+      "r": 247,
+      "d": 495,
+      "b": 594
+     },
+     {
+      "n": 851,
+      "r": 158,
+      "d": 693,
+      "b": 396
+     },
+     {
+      "n": 963,
+      "r": 369,
+      "d": 594,
+      "b": 495
+     },
+     {
+      "n": 621,
+      "r": 126,
+      "d": 495,
+      "b": 594
+     }
+    ]
+   },
+   "materials": "paper and pencil for two",
+   "setup": "write {n}",
+   "ask": "say: turn it round and take the smaller number from the larger | turn the answer round too, and now add | your child does it with {n}; you do it with another number: three digits, the first at least 2 larger than the last | compare | ask: what do you notice? does it happen again? | answer: {n} − {r} = {d} | {d} + {b} = 1,089 | it is always 1,089",
+   "watch": [
+    {
+     "see": "gets something else than 1,089",
+     "means": "one opening may have been lost",
+     "next": "check the take-away with plus"
+    },
+    {
+     "see": "takes a number whose first and last digit differ by only 1",
+     "means": "then 99 comes out; write it as 099, turned round 990",
+     "next": "99 + 990 is 1,089 too"
+    },
+    {
+     "see": "takes a number such as 747",
+     "means": "then 0 comes out: both ends are the same",
+     "next": "ask: why does nothing stay?"
+    },
+    {
+     "see": "sees that the middle digit after taking away is always 9",
+     "means": "a good find",
+     "next": "ask: what do the first and the last digit of that number make together?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "one zero": "three-digit-subtraction",
+  "which slip": "three-digit-subtraction-with-regrouping"
+ },
+ "sources": [
+  "https://files.eric.ed.gov/fulltext/ED578875.pdf",
+  "https://karenfusonmath.net/wp-content/uploads/2023/06/47-MD-Methods-Conceptual-Structures-JRME-1997.pdf",
+  "https://en.wikipedia.org/wiki/Apollo_11",
+  "https://en.wikipedia.org/wiki/Wright_Flyer",
+  "https://en.wikipedia.org/wiki/United_States_Declaration_of_Independence",
+  "https://en.wikipedia.org/wiki/Statue_of_Liberty"
+ ]
+}

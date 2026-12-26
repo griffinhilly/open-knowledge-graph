@@ -1,0 +1,130 @@
+{
+ "title": "Area as multiplication",
+ "intro": "Your child is learning that a rectangle is filled by rows that are all alike, so rows times tiles in a row counts them all. The answer is in square units.",
+ "errors": {
+  "adds-instead": {
+   "means": "Your child may be thinking of the edge.",
+   "next": "Ask, \"How many tiles are in the second row? And the third?\""
+  },
+  "counts-what-lies-there": {
+   "means": "Your child may not see the empty places.",
+   "next": "Draw the empty places as squares."
+  },
+  "gives-the-rest": {
+   "means": "Your child may have answered another question.",
+   "next": "Read it again together. It asks about the whole floor."
+  },
+  "one-row-too-many": {
+   "means": "Your child may be counting the first row twice.",
+   "next": "Count the rows again: the first row, then one for each tile below it."
+  },
+  "leaves-the-first-row-out": {
+   "means": "Your child may be counting only the rows below the first one.",
+   "next": "Ask, \"How many rows are there with the first one?\""
+  },
+  "gives-the-whole-floor": {
+   "means": "Your child may have taken only the first of two steps.",
+   "next": "Some tiles lie there already. Ask your child to take them away."
+  },
+  "takes-the-corner-twice": {
+   "means": "Your child may be taking the corner tile away twice.",
+   "next": "The corner tile is in the row and in the column, but it is one tile."
+  },
+  "takes-away-instead": {
+   "means": "Your child may not see rows.",
+   "next": "Ask, \"How many rows of that length make all the tiles?\""
+  },
+  "multiplies-again": {
+   "means": "Your child may multiply whenever it is about area.",
+   "next": "All the tiles are counted already. Ask, \"How many times does one row fit?\""
+  },
+  "repeats-a-number": {
+   "means": "Your child may have tapped too fast.",
+   "next": "Read again and ask, \"What is asked, rows or tiles?\""
+  },
+  "one-row-off": {
+   "means": "Your child may have slipped in the times table.",
+   "next": "Multiply back and compare."
+  },
+  "adds-one-tile-only": {
+   "means": "Your child may take a row for one thing.",
+   "next": "Draw the new row and ask, \"How many tiles lie in it?\""
+  },
+  "adds-the-wrong-side": {
+   "means": "Your child may be mixing up rows and tiles in a row.",
+   "next": "Ask, \"How many tiles lie in one row?\""
+  }
+ },
+ "tasks": {
+  "one-row-one-column": {
+   "title": "One row, one column",
+   "about": "This checks whether your child can find the whole number of tiles from one row and one column."
+  },
+  "how-many-rows-and-one-more": {
+   "title": "Rows, and one more",
+   "about": "This checks whether your child can find the number of rows from all the tiles, and what one more row adds."
+  },
+  "only-a-few-sheets": {
+   "title": "Only a few sheets",
+   "materials": "10 to 15 sheets of paper, all the same size. Also {t}.",
+   "setup": "Say, \"We want to know how many sheets would cover it, but we do not have enough sheets to cover it.\"",
+   "say": "Ask, \"How can we find out with only these?\" Let your child try. One way is to lay one row along the long side and one column along the short side, then multiply. Ask, \"What do you do with the strip at the end that is too narrow for a sheet?\" Then turn the sheets the other way and find out again. Ask, \"Is the number about the same?\"",
+   "watch": [
+    {
+     "see": "Lays one row and one column and multiplies.",
+     "means": "Your child sees that all rows are alike.",
+     "next": "Ask, \"How do you know what the middle looks like without laying it?\""
+    },
+    {
+     "see": "Moves the sheets on and counts them all.",
+     "means": "That is right, and counting comes before multiplying.",
+     "next": "Ask, \"How many are in each row? Could you stop earlier?\""
+    },
+    {
+     "see": "Adds the row and the column.",
+     "means": "Your child may be thinking of the edge.",
+     "next": "Ask, \"How many sheets would lie in the second row?\""
+    },
+    {
+     "see": "Leaves gaps or lets sheets overlap.",
+     "means": "Then the number does not fit.",
+     "next": "Ask, \"Does every sheet show in full, with no gaps between?\""
+    }
+   ],
+   "safety": "Pick up the sheets from the floor after, since paper slides underfoot."
+  },
+  "is-one-product-enough": {
+   "title": "Is one times sum enough?",
+   "materials": "Squared paper and a pencil.",
+   "setup": "Draw this on the lines: {s}.",
+   "say": "Say, \"Leo says that length times width always works.\" Ask, \"Does one times sum give the space inside here? How can you tell from the rows?\" Answer: {a}. Then your child draws one shape where it works and one where it does not.",
+   "watch": [
+    {
+     "see": "Looks whether all rows are alike.",
+     "means": "Your child has the reason.",
+     "next": "Ask, \"Which other shape has rows that are all alike?\""
+    },
+    {
+     "see": "Multiplies the longest by the widest.",
+     "means": "Your child may be using the rule without looking.",
+     "next": "Draw the full rectangle around it and ask, \"What is too much?\""
+    },
+    {
+     "see": "Counts squares one by one.",
+     "means": "That is right, and safe for odd shapes.",
+     "next": "Ask, \"Where could you use a times sum for a part of it?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "floor.full": "The floor is a rectangle. How many tiles cover the whole floor? Tap one. Then tap the check mark.",
+  "floor.full.why": "Every row is like the first row. Count the rows: the first one, and one for each tile below it. Then multiply.",
+  "floor.left": "The floor is a rectangle. How many tiles are still missing? Tap one. Then tap the check mark.",
+  "floor.left.why": "Find the whole floor first. Then take away the tiles that lie there, and count the corner tile once.",
+  "side.rows": "How many rows are there? Tap one. Then tap the check mark.",
+  "side.rows.why": "Rows times tiles in a row makes all the tiles. So divide all the tiles by the tiles in one row.",
+  "side.next": "How many tiles are there now? Tap one. Then tap the check mark.",
+  "side.next.why": "All rows are alike. Divide to find one row, then add one more row."
+ }
+}

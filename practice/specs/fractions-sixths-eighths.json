@@ -1,0 +1,589 @@
+{
+ "topic": "fractions-sixths-eighths",
+ "understand": {
+  "count": "3/8 is three parts of size 1/8",
+  "size": "of the same whole, an eighth is smaller than a sixth",
+  "inch": "between two inch numbers many rulers have 8 equal steps, each 1/8 inch",
+  "beat": "eight eighth notes last as long as one whole note"
+ },
+ "can": {
+  "colored": {
+   "claim": "produce",
+   "does": "writes colored sixths, sevenths and eighths as a fraction"
+  },
+  "inch": {
+   "claim": "recognize",
+   "does": "reads a length in eighths of an inch"
+  },
+  "ruler": {
+   "claim": "transfer",
+   "does": "measures small things to the nearest eighth of an inch"
+  },
+  "beat": {
+   "claim": "transfer",
+   "does": "finds how many eighths are missing to a full bar"
+  }
+ },
+ "errors": {
+  "compares-the-two-parts": {
+   "looks": "writes 2/4 when 2 parts of 6 are meant",
+   "suggests": "may set one kind of part against the other kind",
+   "next": "count all the parts: that is the bottom number"
+  },
+  "counts-the-white-parts": {
+   "looks": "writes the white parts on top",
+   "suggests": "may not see which parts are meant",
+   "next": "touch the colored ones and count"
+  },
+  "upside-down": {
+   "looks": "writes the two numbers in each other's place",
+   "suggests": "may know both numbers, not their places",
+   "next": "say: bottom, all the equal parts; top, the ones we mean"
+  },
+  "counts-the-marks": {
+   "looks": "counts the marks and not the steps",
+   "suggests": "may take each mark for one part",
+   "next": "hop from 0 with a finger and count the hops to 1"
+  },
+  "counts-from-the-wrong-end": {
+   "looks": "counts back from the far end",
+   "suggests": "may start at the nearer end",
+   "next": "ask: where does the line begin?"
+  },
+  "takes-the-next-inch": {
+   "looks": "writes the inch that comes after",
+   "suggests": "may read the nearest number and not the last one passed",
+   "next": "ask: which number did the line pass last?"
+  },
+  "thinks-an-inch-has-ten-steps": {
+   "looks": "writes tenths for the small steps",
+   "suggests": "may know the centimeter side, where 10 steps lie between two numbers",
+   "next": "count the steps from 0 to 1 inch"
+  }
+ },
+ "tasks": [
+  {
+   "id": "sixths-to-eighths",
+   "can": "colored",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "shaded",
+   "params": {
+    "parts": [
+     6,
+     8
+    ],
+    "shapes": [
+     "bar",
+     "circle"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "where-does-the-line-end",
+   "can": "inch",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "inch",
+    "items": [
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 6 small steps after 3.",
+      "a": "3 6/8 inches",
+      "no": {
+       "3 6/7 inches": "counts-the-marks",
+       "3 6/10 inches": "thinks-an-inch-has-ten-steps"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 5 small steps after 5.",
+      "a": "5 5/8 inches",
+      "no": {
+       "5 5/7 inches": "counts-the-marks",
+       "6 5/8 inches": "takes-the-next-inch"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 2 small steps after 2.",
+      "a": "2 2/8 inches",
+      "no": {
+       "3 2/8 inches": "takes-the-next-inch",
+       "2 6/8 inches": "counts-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 7 small steps after 6.",
+      "a": "6 7/8 inches",
+      "no": {
+       "6 1/8 inches": "counts-from-the-wrong-end",
+       "6 7/10 inches": "thinks-an-inch-has-ten-steps"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 5 small steps after 6.",
+      "a": "6 5/8 inches",
+      "no": {
+       "7 5/8 inches": "takes-the-next-inch",
+       "6 3/8 inches": "counts-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 5 small steps after 0.",
+      "a": "5/8 inch",
+      "no": {
+       "3/8 inch": "counts-from-the-wrong-end",
+       "5/10 inch": "thinks-an-inch-has-ten-steps"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 6 small steps after 1.",
+      "a": "1 6/8 inches",
+      "no": {
+       "1 6/7 inches": "counts-the-marks",
+       "1 2/8 inches": "counts-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 7 small steps after 7.",
+      "a": "7 7/8 inches",
+      "no": {
+       "7 1/8 inches": "counts-from-the-wrong-end",
+       "7 7/10 inches": "thinks-an-inch-has-ten-steps"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 2 small steps after 1.",
+      "a": "1 2/8 inches",
+      "no": {
+       "2 2/8 inches": "takes-the-next-inch",
+       "1 6/8 inches": "counts-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 5 small steps after 2.",
+      "a": "2 5/8 inches",
+      "no": {
+       "3 5/8 inches": "takes-the-next-inch",
+       "2 5/10 inches": "thinks-an-inch-has-ten-steps"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 2 small steps after 7.",
+      "a": "7 2/8 inches",
+      "no": {
+       "7 2/7 inches": "counts-the-marks",
+       "8 2/8 inches": "takes-the-next-inch"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 3 small steps after 5.",
+      "a": "5 3/8 inches",
+      "no": {
+       "5 5/8 inches": "counts-from-the-wrong-end",
+       "5 3/10 inches": "thinks-an-inch-has-ten-steps"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 1 small step after 0.",
+      "a": "1/8 inch",
+      "no": {
+       "1/7 inch": "counts-the-marks",
+       "7/8 inch": "counts-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 7 small steps after 1.",
+      "a": "1 7/8 inches",
+      "no": {
+       "1 1/8 inches": "counts-from-the-wrong-end",
+       "1 7/10 inches": "thinks-an-inch-has-ten-steps"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 3 small steps after 1.",
+      "a": "1 3/8 inches",
+      "no": {
+       "1 3/7 inches": "counts-the-marks",
+       "2 3/8 inches": "takes-the-next-inch"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 3 small steps after 6.",
+      "a": "6 3/8 inches",
+      "no": {
+       "7 3/8 inches": "takes-the-next-inch",
+       "6 3/10 inches": "thinks-an-inch-has-ten-steps"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 3 small steps after 2.",
+      "a": "2 3/8 inches",
+      "no": {
+       "3 3/8 inches": "takes-the-next-inch",
+       "2 5/8 inches": "counts-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 1 small step after 4.",
+      "a": "4 1/8 inches",
+      "no": {
+       "4 7/8 inches": "counts-from-the-wrong-end",
+       "4 1/10 inches": "thinks-an-inch-has-ten-steps"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 2 small steps after 6.",
+      "a": "6 2/8 inches",
+      "no": {
+       "6 6/8 inches": "counts-from-the-wrong-end",
+       "6 2/10 inches": "thinks-an-inch-has-ten-steps"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 1 small step after 6.",
+      "a": "6 1/8 inches",
+      "no": {
+       "6 1/7 inches": "counts-the-marks",
+       "7 1/8 inches": "takes-the-next-inch"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 5 small steps after 3.",
+      "a": "3 5/8 inches",
+      "no": {
+       "3 3/8 inches": "counts-from-the-wrong-end",
+       "3 5/10 inches": "thinks-an-inch-has-ten-steps"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 6 small steps after 4.",
+      "a": "4 6/8 inches",
+      "no": {
+       "4 2/8 inches": "counts-from-the-wrong-end",
+       "4 6/10 inches": "thinks-an-inch-has-ten-steps"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 1 small step after 7.",
+      "a": "7 1/8 inches",
+      "no": {
+       "7 7/8 inches": "counts-from-the-wrong-end",
+       "7 1/10 inches": "thinks-an-inch-has-ten-steps"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 7 small steps after 3.",
+      "a": "3 7/8 inches",
+      "no": {
+       "3 1/8 inches": "counts-from-the-wrong-end",
+       "3 7/10 inches": "thinks-an-inch-has-ten-steps"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 3 small steps after 7.",
+      "a": "7 3/8 inches",
+      "no": {
+       "7 3/7 inches": "counts-the-marks",
+       "7 5/8 inches": "counts-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 6 small steps after 7.",
+      "a": "7 6/8 inches",
+      "no": {
+       "7 2/8 inches": "counts-from-the-wrong-end",
+       "7 6/10 inches": "thinks-an-inch-has-ten-steps"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 3 small steps after 4.",
+      "a": "4 3/8 inches",
+      "no": {
+       "4 5/8 inches": "counts-from-the-wrong-end",
+       "4 3/10 inches": "thinks-an-inch-has-ten-steps"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 3 small steps after 0.",
+      "a": "3/8 inch",
+      "no": {
+       "3/7 inch": "counts-the-marks",
+       "1 3/8 inches": "takes-the-next-inch"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 2 small steps after 3.",
+      "a": "3 2/8 inches",
+      "no": {
+       "3 6/8 inches": "counts-from-the-wrong-end",
+       "3 2/10 inches": "thinks-an-inch-has-ten-steps"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 3 small steps after 3.",
+      "a": "3 3/8 inches",
+      "no": {
+       "3 3/7 inches": "counts-the-marks",
+       "4 3/8 inches": "takes-the-next-inch"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 5 small steps after 1.",
+      "a": "1 5/8 inches",
+      "no": {
+       "1 3/8 inches": "counts-from-the-wrong-end",
+       "1 5/10 inches": "thinks-an-inch-has-ten-steps"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 1 small step after 2.",
+      "a": "2 1/8 inches",
+      "no": {
+       "2 1/7 inches": "counts-the-marks",
+       "2 7/8 inches": "counts-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 1 small step after 5.",
+      "a": "5 1/8 inches",
+      "no": {
+       "6 1/8 inches": "takes-the-next-inch",
+       "5 1/10 inches": "thinks-an-inch-has-ten-steps"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 6 small steps after 5.",
+      "a": "5 6/8 inches",
+      "no": {
+       "5 2/8 inches": "counts-from-the-wrong-end",
+       "5 6/10 inches": "thinks-an-inch-has-ten-steps"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 5 small steps after 4.",
+      "a": "4 5/8 inches",
+      "no": {
+       "4 3/8 inches": "counts-from-the-wrong-end",
+       "4 5/10 inches": "thinks-an-inch-has-ten-steps"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 5 small steps after 7.",
+      "a": "7 5/8 inches",
+      "no": {
+       "7 3/8 inches": "counts-from-the-wrong-end",
+       "7 5/10 inches": "thinks-an-inch-has-ten-steps"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 2 small steps after 0.",
+      "a": "2/8 inch",
+      "no": {
+       "6/8 inch": "counts-from-the-wrong-end",
+       "2/10 inch": "thinks-an-inch-has-ten-steps"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 1 small step after 3.",
+      "a": "3 1/8 inches",
+      "no": {
+       "3 1/7 inches": "counts-the-marks",
+       "3 7/8 inches": "counts-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 2 small steps after 5.",
+      "a": "5 2/8 inches",
+      "no": {
+       "6 2/8 inches": "takes-the-next-inch",
+       "5 6/8 inches": "counts-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The line starts at 0 and ends 2 small steps after 4.",
+      "a": "4 2/8 inches",
+      "no": {
+       "4 6/8 inches": "counts-from-the-wrong-end",
+       "4 2/10 inches": "thinks-an-inch-has-ten-steps"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "to-the-nearest-eighth",
+   "can": "ruler",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "a paper clip, a key and a spoon"
+     },
+     {
+      "things": "an eraser, a pencil and a playing card"
+     },
+     {
+      "things": "three pencils of different length"
+     },
+     {
+      "things": "a bottle cap, a spoon and an envelope"
+     }
+    ]
+   },
+   "materials": "a ruler with inches, 8 small steps in each inch | {things} | paper and pencil",
+   "setup": "look at the ruler together: between 0 and 1, are there 8 small steps? With 16, take every second mark | no such ruler: use one from a printed page, or draw an inch as 8 squares on squared paper and measure in that",
+   "ask": "say: put these in order by length, just by eye | then measure each one, to the nearest small step, and write it down | ask: were you right? how much longer is the longest than the shortest? | check: your child measures again from the other end of the thing",
+   "watch": [
+    {
+     "see": "starts at the 0 line, which may not be the end of the ruler",
+     "means": "may know where a measure begins",
+     "next": "ask: how many eighths is that in all?"
+    },
+    {
+     "see": "starts at 1",
+     "means": "the length comes out one inch too long",
+     "next": "ask: where does the ruler begin to count?"
+    },
+    {
+     "see": "counts the long mark in the middle as something else",
+     "means": "may be thrown by marks of different height",
+     "next": "say: every step counts the same, long mark or short"
+    },
+    {
+     "see": "says 2 1/2 for 2 4/8",
+     "means": "right, the same length",
+     "next": "ask: how many eighths are in the half?"
+    }
+   ],
+   "safety": "paper clips, bottle caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "fill-the-bar",
+   "can": "beat",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "3",
+      "m": "5"
+     },
+     {
+      "n": "6",
+      "m": "2"
+     },
+     {
+      "n": "1",
+      "m": "7"
+     },
+     {
+      "n": "5",
+      "m": "3"
+     },
+     {
+      "n": "2",
+      "m": "6"
+     },
+     {
+      "n": "4",
+      "m": "4"
+     }
+    ]
+   },
+   "materials": "nothing",
+   "setup": "count slowly and evenly from 1 to 8, again and again; each number is one eighth of the bar, all 8 are one whole note",
+   "ask": "say: I clap on the first ones, you clap on all the rest of the 8 | you clap {n}, one on each number, your child claps the rest while you count on | ask: which part of the bar did I clap? which part did you? | answer: {n}/8 and {m}/8, together 8/8, one whole bar | then your child begins and you fill up",
+   "watch": [
+    {
+     "see": "comes in on time and names both parts",
+     "means": "may see {n}/8 and {m}/8 as one whole",
+     "next": "ask: how many eighths are one half of the bar?"
+    },
+    {
+     "see": "claps on until 8 but does not know the number",
+     "means": "the ear is ahead of the count",
+     "next": "clap again, counting only the claps on fingers"
+    },
+    {
+     "see": "claps {n} too",
+     "means": "may copy you",
+     "next": "say the numbers aloud and point at your child when it is time"
+    },
+    {
+     "see": "says that 4/8 is one half of the bar",
+     "means": "right",
+     "next": "ask: how do you know?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "one sixth and one eighth, making them": "unit-fractions-sixths-eighths-3rd",
+  "comparing": "comparing-unit-fractions"
+ },
+ "sources": [
+  "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2013.00715/full",
+  "https://files.eric.ed.gov/fulltext/EJ1139514.pdf"
+ ],
+ "lines": {
+  "inch.ends": "On this ruler there are 8 equal small steps from one inch to the next. How long is the line?",
+  "inch.ends.why": "each small step is 1/8 inch; take the last whole inch, then count the steps after it | for example: 5 steps after 2 is 2 5/8 inches"
+ }
+}

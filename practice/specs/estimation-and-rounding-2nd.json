@@ -1,0 +1,1096 @@
+{
+ "topic": "estimation-and-rounding-2nd",
+ "understand": {
+  "zone": "round first and you know about where the answer must lie; an answer far away from there has a slip in it",
+  "limit": "an estimate finds big slips, not small ones: 312 + 489 = 811 looks fine and is ten too large",
+  "two": "one number can be rounded in two ways: 347 is about 350 and about 300, and both are right"
+ },
+ "can": {
+  "round": {
+   "claim": "produce",
+   "does": "rounds to the place that is asked for"
+  },
+  "judge": {
+   "claim": "transfer",
+   "does": "uses an estimate to judge an answer"
+  },
+  "guess": {
+   "claim": "transfer",
+   "does": "estimates a large number of real things"
+  },
+  "how": {
+   "claim": "recognize",
+   "does": "tells to which place a number was rounded"
+  },
+  "back": {
+   "claim": "transfer",
+   "does": "finds numbers behind a rounded number"
+  }
+ },
+ "errors": {
+  "goes-the-wrong-way": {
+   "looks": "takes the ten or hundred on the other side",
+   "suggests": "may always go down, always go up, or not know that the middle goes up",
+   "next": "draw a line between the two and mark the middle"
+  },
+  "rounds-to-a-smaller-place": {
+   "looks": "gives a full ten where a full hundred is asked",
+   "suggests": "may round to another place than asked",
+   "next": "read the question again: which steps do we count in?"
+  },
+  "rounds-to-a-bigger-place": {
+   "looks": "rounds to a larger place than asked",
+   "suggests": "may round to another place than asked",
+   "next": "read the question again: which steps do we count in?"
+  },
+  "misses-the-slip": {
+   "looks": "says that an answer far off can be right",
+   "suggests": "may not have rounded first",
+   "next": "round both numbers and work with them: is the answer near?"
+  },
+  "sees-a-slip-that-is-not-there": {
+   "looks": "says that a right answer is far off",
+   "suggests": "may have rounded wrongly or read past the sign",
+   "next": "round both numbers and say the sign aloud"
+  },
+  "turns-the-direction-round": {
+   "looks": "sees that it is off, but says the wrong side",
+   "suggests": "may mix up too small and too large",
+   "next": "put the estimate and the answer on a line: which is farther right?"
+  },
+  "mixes-tens-and-hundreds": {
+   "looks": "names the other place",
+   "suggests": "may not know what a full ten and a full hundred look like",
+   "next": "ask: what does the rounded number end in?"
+  },
+  "calls-it-wrong": {
+   "looks": "calls a right rounding wrong",
+   "suggests": "may know only one kind of rounding",
+   "next": "ask: between which two full tens, or full hundreds, does it lie?"
+  },
+  "misses-the-wrong-way": {
+   "looks": "names a place although it went to the farther side",
+   "suggests": "may look at the zeros only",
+   "next": "draw both neighbors on a line: which is nearer?"
+  }
+ },
+ "lines": {
+  "fit": "do not work it out; round to hundreds first: can this answer be right?",
+  "fit.plus.low": "round both numbers and add them: the answer given lies far below that",
+  "fit.plus.ok": "round both numbers and add them: the answer given is close to that; this one is also exactly right",
+  "fit.plus.high": "round both numbers and add them: the answer given lies far above that",
+  "fit.minus.low": "round both numbers and take away: the answer given lies far below that",
+  "fit.minus.ok": "round both numbers and take away: the answer given is close to that; this one is also exactly right",
+  "fit.minus.high": "round both numbers and take away: the answer given lies far above that",
+  "how": "how was the first number rounded?",
+  "how.ten": "it went to the nearest full ten",
+  "how.hun": "it went to the nearest full hundred",
+  "how.bad": "it went to the neighbor that is farther away"
+ },
+ "tasks": [
+  {
+   "id": "tens-or-hundreds",
+   "can": "round",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "roundTo",
+   "params": {
+    "to": [
+     10,
+     100
+    ],
+    "max": 999
+   },
+   "items": 8
+  },
+  {
+   "id": "how-was-it-rounded",
+   "can": "how",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "how",
+    "groups": {
+     "ten": "to the nearest ten",
+     "hun": "to the nearest hundred",
+     "bad": "wrongly"
+    },
+    "items": [
+     {
+      "t": "221 → 220",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-tens-and-hundreds",
+       "bad": "calls-it-wrong"
+      }
+     },
+     {
+      "t": "655 → 700",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-tens-and-hundreds",
+       "bad": "calls-it-wrong"
+      }
+     },
+     {
+      "t": "353 → 360",
+      "g": "bad",
+      "e": {
+       "ten": "misses-the-wrong-way",
+       "hun": "misses-the-wrong-way"
+      }
+     },
+     {
+      "t": "683 → 680",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-tens-and-hundreds",
+       "bad": "calls-it-wrong"
+      }
+     },
+     {
+      "t": "784 → 800",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-tens-and-hundreds",
+       "bad": "calls-it-wrong"
+      }
+     },
+     {
+      "t": "333 → 400",
+      "g": "bad",
+      "e": {
+       "ten": "misses-the-wrong-way",
+       "hun": "misses-the-wrong-way"
+      }
+     },
+     {
+      "t": "481 → 480",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-tens-and-hundreds",
+       "bad": "calls-it-wrong"
+      }
+     },
+     {
+      "t": "219 → 200",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-tens-and-hundreds",
+       "bad": "calls-it-wrong"
+      }
+     },
+     {
+      "t": "678 → 670",
+      "g": "bad",
+      "e": {
+       "ten": "misses-the-wrong-way",
+       "hun": "misses-the-wrong-way"
+      }
+     },
+     {
+      "t": "914 → 910",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-tens-and-hundreds",
+       "bad": "calls-it-wrong"
+      }
+     },
+     {
+      "t": "841 → 800",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-tens-and-hundreds",
+       "bad": "calls-it-wrong"
+      }
+     },
+     {
+      "t": "268 → 260",
+      "g": "bad",
+      "e": {
+       "ten": "misses-the-wrong-way",
+       "hun": "misses-the-wrong-way"
+      }
+     },
+     {
+      "t": "879 → 880",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-tens-and-hundreds",
+       "bad": "calls-it-wrong"
+      }
+     },
+     {
+      "t": "405 → 400",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-tens-and-hundreds",
+       "bad": "calls-it-wrong"
+      }
+     },
+     {
+      "t": "627 → 700",
+      "g": "bad",
+      "e": {
+       "ten": "misses-the-wrong-way",
+       "hun": "misses-the-wrong-way"
+      }
+     },
+     {
+      "t": "543 → 540",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-tens-and-hundreds",
+       "bad": "calls-it-wrong"
+      }
+     },
+     {
+      "t": "865 → 900",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-tens-and-hundreds",
+       "bad": "calls-it-wrong"
+      }
+     },
+     {
+      "t": "773 → 780",
+      "g": "bad",
+      "e": {
+       "ten": "misses-the-wrong-way",
+       "hun": "misses-the-wrong-way"
+      }
+     },
+     {
+      "t": "439 → 440",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-tens-and-hundreds",
+       "bad": "calls-it-wrong"
+      }
+     },
+     {
+      "t": "884 → 900",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-tens-and-hundreds",
+       "bad": "calls-it-wrong"
+      }
+     },
+     {
+      "t": "414 → 420",
+      "g": "bad",
+      "e": {
+       "ten": "misses-the-wrong-way",
+       "hun": "misses-the-wrong-way"
+      }
+     },
+     {
+      "t": "431 → 430",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-tens-and-hundreds",
+       "bad": "calls-it-wrong"
+      }
+     },
+     {
+      "t": "323 → 300",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-tens-and-hundreds",
+       "bad": "calls-it-wrong"
+      }
+     },
+     {
+      "t": "852 → 800",
+      "g": "bad",
+      "e": {
+       "ten": "misses-the-wrong-way",
+       "hun": "misses-the-wrong-way"
+      }
+     },
+     {
+      "t": "966 → 970",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-tens-and-hundreds",
+       "bad": "calls-it-wrong"
+      }
+     },
+     {
+      "t": "333 → 300",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-tens-and-hundreds",
+       "bad": "calls-it-wrong"
+      }
+     },
+     {
+      "t": "946 → 940",
+      "g": "bad",
+      "e": {
+       "ten": "misses-the-wrong-way",
+       "hun": "misses-the-wrong-way"
+      }
+     },
+     {
+      "t": "706 → 710",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-tens-and-hundreds",
+       "bad": "calls-it-wrong"
+      }
+     },
+     {
+      "t": "474 → 500",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-tens-and-hundreds",
+       "bad": "calls-it-wrong"
+      }
+     },
+     {
+      "t": "489 → 480",
+      "g": "bad",
+      "e": {
+       "ten": "misses-the-wrong-way",
+       "hun": "misses-the-wrong-way"
+      }
+     },
+     {
+      "t": "378 → 380",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-tens-and-hundreds",
+       "bad": "calls-it-wrong"
+      }
+     },
+     {
+      "t": "611 → 600",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-tens-and-hundreds",
+       "bad": "calls-it-wrong"
+      }
+     },
+     {
+      "t": "625 → 700",
+      "g": "bad",
+      "e": {
+       "ten": "misses-the-wrong-way",
+       "hun": "misses-the-wrong-way"
+      }
+     },
+     {
+      "t": "427 → 430",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-tens-and-hundreds",
+       "bad": "calls-it-wrong"
+      }
+     },
+     {
+      "t": "252 → 300",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-tens-and-hundreds",
+       "bad": "calls-it-wrong"
+      }
+     },
+     {
+      "t": "384 → 390",
+      "g": "bad",
+      "e": {
+       "ten": "misses-the-wrong-way",
+       "hun": "misses-the-wrong-way"
+      }
+     },
+     {
+      "t": "379 → 380",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-tens-and-hundreds",
+       "bad": "calls-it-wrong"
+      }
+     },
+     {
+      "t": "245 → 200",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-tens-and-hundreds",
+       "bad": "calls-it-wrong"
+      }
+     },
+     {
+      "t": "724 → 730",
+      "g": "bad",
+      "e": {
+       "ten": "misses-the-wrong-way",
+       "hun": "misses-the-wrong-way"
+      }
+     },
+     {
+      "t": "693 → 690",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-tens-and-hundreds",
+       "bad": "calls-it-wrong"
+      }
+     },
+     {
+      "t": "647 → 600",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-tens-and-hundreds",
+       "bad": "calls-it-wrong"
+      }
+     },
+     {
+      "t": "964 → 900",
+      "g": "bad",
+      "e": {
+       "ten": "misses-the-wrong-way",
+       "hun": "misses-the-wrong-way"
+      }
+     },
+     {
+      "t": "916 → 920",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-tens-and-hundreds",
+       "bad": "calls-it-wrong"
+      }
+     },
+     {
+      "t": "191 → 200",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-tens-and-hundreds",
+       "bad": "calls-it-wrong"
+      }
+     },
+     {
+      "t": "289 → 280",
+      "g": "bad",
+      "e": {
+       "ten": "misses-the-wrong-way",
+       "hun": "misses-the-wrong-way"
+      }
+     },
+     {
+      "t": "375 → 380",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-tens-and-hundreds",
+       "bad": "calls-it-wrong"
+      }
+     },
+     {
+      "t": "342 → 300",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-tens-and-hundreds",
+       "bad": "calls-it-wrong"
+      }
+     },
+     {
+      "t": "326 → 320",
+      "g": "bad",
+      "e": {
+       "ten": "misses-the-wrong-way",
+       "hun": "misses-the-wrong-way"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "can-that-be-right",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "fit",
+    "groups": {
+     "low": "no, far too small",
+     "ok": "yes, it can be right",
+     "high": "no, far too large"
+    },
+    "items": [
+     {
+      "t": "135 + 852 = 717",
+      "g": "low",
+      "e": {
+       "ok": "misses-the-slip",
+       "high": "turns-the-direction-round"
+      },
+      "w": "plus.low"
+     },
+     {
+      "t": "489 + 134 = 623",
+      "g": "ok",
+      "e": {
+       "low": "sees-a-slip-that-is-not-there",
+       "high": "sees-a-slip-that-is-not-there"
+      },
+      "w": "plus.ok"
+     },
+     {
+      "t": "266 + 198 = 764",
+      "g": "high",
+      "e": {
+       "low": "turns-the-direction-round",
+       "ok": "misses-the-slip"
+      },
+      "w": "plus.high"
+     },
+     {
+      "t": "432 + 524 = 92",
+      "g": "low",
+      "e": {
+       "ok": "misses-the-slip",
+       "high": "turns-the-direction-round"
+      },
+      "w": "plus.low"
+     },
+     {
+      "t": "281 + 677 = 958",
+      "g": "ok",
+      "e": {
+       "low": "sees-a-slip-that-is-not-there",
+       "high": "sees-a-slip-that-is-not-there"
+      },
+      "w": "plus.ok"
+     },
+     {
+      "t": "444 + 189 = 6,333",
+      "g": "high",
+      "e": {
+       "low": "turns-the-direction-round",
+       "ok": "misses-the-slip"
+      },
+      "w": "plus.high"
+     },
+     {
+      "t": "651 − 242 = 40",
+      "g": "low",
+      "e": {
+       "ok": "misses-the-slip",
+       "high": "turns-the-direction-round"
+      },
+      "w": "minus.low"
+     },
+     {
+      "t": "773 − 194 = 579",
+      "g": "ok",
+      "e": {
+       "low": "sees-a-slip-that-is-not-there",
+       "high": "sees-a-slip-that-is-not-there"
+      },
+      "w": "minus.ok"
+     },
+     {
+      "t": "634 − 218 = 644",
+      "g": "high",
+      "e": {
+       "low": "turns-the-direction-round",
+       "ok": "misses-the-slip"
+      },
+      "w": "minus.high"
+     },
+     {
+      "t": "469 − 213 = 25",
+      "g": "low",
+      "e": {
+       "ok": "misses-the-slip",
+       "high": "turns-the-direction-round"
+      },
+      "w": "minus.low"
+     },
+     {
+      "t": "571 − 148 = 423",
+      "g": "ok",
+      "e": {
+       "low": "sees-a-slip-that-is-not-there",
+       "high": "sees-a-slip-that-is-not-there"
+      },
+      "w": "minus.ok"
+     },
+     {
+      "t": "382 − 212 = 594",
+      "g": "high",
+      "e": {
+       "low": "turns-the-direction-round",
+       "ok": "misses-the-slip"
+      },
+      "w": "minus.high"
+     },
+     {
+      "t": "451 + 373 = 78",
+      "g": "low",
+      "e": {
+       "ok": "misses-the-slip",
+       "high": "turns-the-direction-round"
+      },
+      "w": "plus.low"
+     },
+     {
+      "t": "632 + 127 = 759",
+      "g": "ok",
+      "e": {
+       "low": "sees-a-slip-that-is-not-there",
+       "high": "sees-a-slip-that-is-not-there"
+      },
+      "w": "plus.ok"
+     },
+     {
+      "t": "128 + 546 = 974",
+      "g": "high",
+      "e": {
+       "low": "turns-the-direction-round",
+       "ok": "misses-the-slip"
+      },
+      "w": "plus.high"
+     },
+     {
+      "t": "375 + 616 = 241",
+      "g": "low",
+      "e": {
+       "ok": "misses-the-slip",
+       "high": "turns-the-direction-round"
+      },
+      "w": "plus.low"
+     },
+     {
+      "t": "389 + 238 = 627",
+      "g": "ok",
+      "e": {
+       "low": "sees-a-slip-that-is-not-there",
+       "high": "sees-a-slip-that-is-not-there"
+      },
+      "w": "plus.ok"
+     },
+     {
+      "t": "468 + 232 = 7,008",
+      "g": "high",
+      "e": {
+       "low": "turns-the-direction-round",
+       "ok": "misses-the-slip"
+      },
+      "w": "plus.high"
+     },
+     {
+      "t": "753 − 323 = 43",
+      "g": "low",
+      "e": {
+       "ok": "misses-the-slip",
+       "high": "turns-the-direction-round"
+      },
+      "w": "minus.low"
+     },
+     {
+      "t": "879 − 358 = 521",
+      "g": "ok",
+      "e": {
+       "low": "sees-a-slip-that-is-not-there",
+       "high": "sees-a-slip-that-is-not-there"
+      },
+      "w": "minus.ok"
+     },
+     {
+      "t": "759 − 524 = 769",
+      "g": "high",
+      "e": {
+       "low": "turns-the-direction-round",
+       "ok": "misses-the-slip"
+      },
+      "w": "minus.high"
+     },
+     {
+      "t": "727 − 416 = 31",
+      "g": "low",
+      "e": {
+       "ok": "misses-the-slip",
+       "high": "turns-the-direction-round"
+      },
+      "w": "minus.low"
+     },
+     {
+      "t": "392 − 219 = 173",
+      "g": "ok",
+      "e": {
+       "low": "sees-a-slip-that-is-not-there",
+       "high": "sees-a-slip-that-is-not-there"
+      },
+      "w": "minus.ok"
+     },
+     {
+      "t": "511 − 191 = 702",
+      "g": "high",
+      "e": {
+       "low": "turns-the-direction-round",
+       "ok": "misses-the-slip"
+      },
+      "w": "minus.high"
+     },
+     {
+      "t": "347 + 174 = 173",
+      "g": "low",
+      "e": {
+       "ok": "misses-the-slip",
+       "high": "turns-the-direction-round"
+      },
+      "w": "plus.low"
+     },
+     {
+      "t": "297 + 648 = 945",
+      "g": "ok",
+      "e": {
+       "low": "sees-a-slip-that-is-not-there",
+       "high": "sees-a-slip-that-is-not-there"
+      },
+      "w": "plus.ok"
+     },
+     {
+      "t": "555 + 135 = 990",
+      "g": "high",
+      "e": {
+       "low": "turns-the-direction-round",
+       "ok": "misses-the-slip"
+      },
+      "w": "plus.high"
+     },
+     {
+      "t": "317 + 576 = 259",
+      "g": "low",
+      "e": {
+       "ok": "misses-the-slip",
+       "high": "turns-the-direction-round"
+      },
+      "w": "plus.low"
+     },
+     {
+      "t": "252 + 631 = 883",
+      "g": "ok",
+      "e": {
+       "low": "sees-a-slip-that-is-not-there",
+       "high": "sees-a-slip-that-is-not-there"
+      },
+      "w": "plus.ok"
+     },
+     {
+      "t": "453 + 537 = 9,908",
+      "g": "high",
+      "e": {
+       "low": "turns-the-direction-round",
+       "ok": "misses-the-slip"
+      },
+      "w": "plus.high"
+     },
+     {
+      "t": "867 − 595 = 27",
+      "g": "low",
+      "e": {
+       "ok": "misses-the-slip",
+       "high": "turns-the-direction-round"
+      },
+      "w": "minus.low"
+     },
+     {
+      "t": "641 − 416 = 225",
+      "g": "ok",
+      "e": {
+       "low": "sees-a-slip-that-is-not-there",
+       "high": "sees-a-slip-that-is-not-there"
+      },
+      "w": "minus.ok"
+     },
+     {
+      "t": "481 − 225 = 491",
+      "g": "high",
+      "e": {
+       "low": "turns-the-direction-round",
+       "ok": "misses-the-slip"
+      },
+      "w": "minus.high"
+     },
+     {
+      "t": "873 − 178 = 69",
+      "g": "low",
+      "e": {
+       "ok": "misses-the-slip",
+       "high": "turns-the-direction-round"
+      },
+      "w": "minus.low"
+     },
+     {
+      "t": "852 − 651 = 201",
+      "g": "ok",
+      "e": {
+       "low": "sees-a-slip-that-is-not-there",
+       "high": "sees-a-slip-that-is-not-there"
+      },
+      "w": "minus.ok"
+     },
+     {
+      "t": "473 − 274 = 747",
+      "g": "high",
+      "e": {
+       "low": "turns-the-direction-round",
+       "ok": "misses-the-slip"
+      },
+      "w": "minus.high"
+     },
+     {
+      "t": "534 + 327 = 207",
+      "g": "low",
+      "e": {
+       "ok": "misses-the-slip",
+       "high": "turns-the-direction-round"
+      },
+      "w": "plus.low"
+     },
+     {
+      "t": "454 + 375 = 829",
+      "g": "ok",
+      "e": {
+       "low": "sees-a-slip-that-is-not-there",
+       "high": "sees-a-slip-that-is-not-there"
+      },
+      "w": "plus.ok"
+     },
+     {
+      "t": "174 + 452 = 926",
+      "g": "high",
+      "e": {
+       "low": "turns-the-direction-round",
+       "ok": "misses-the-slip"
+      },
+      "w": "plus.high"
+     },
+     {
+      "t": "515 + 372 = 143",
+      "g": "low",
+      "e": {
+       "ok": "misses-the-slip",
+       "high": "turns-the-direction-round"
+      },
+      "w": "plus.low"
+     },
+     {
+      "t": "419 + 226 = 645",
+      "g": "ok",
+      "e": {
+       "low": "sees-a-slip-that-is-not-there",
+       "high": "sees-a-slip-that-is-not-there"
+      },
+      "w": "plus.ok"
+     },
+     {
+      "t": "127 + 653 = 7,804",
+      "g": "high",
+      "e": {
+       "low": "turns-the-direction-round",
+       "ok": "misses-the-slip"
+      },
+      "w": "plus.high"
+     },
+     {
+      "t": "868 − 338 = 53",
+      "g": "low",
+      "e": {
+       "ok": "misses-the-slip",
+       "high": "turns-the-direction-round"
+      },
+      "w": "minus.low"
+     },
+     {
+      "t": "681 − 311 = 370",
+      "g": "ok",
+      "e": {
+       "low": "sees-a-slip-that-is-not-there",
+       "high": "sees-a-slip-that-is-not-there"
+      },
+      "w": "minus.ok"
+     },
+     {
+      "t": "587 − 427 = 597",
+      "g": "high",
+      "e": {
+       "low": "turns-the-direction-round",
+       "ok": "misses-the-slip"
+      },
+      "w": "minus.high"
+     },
+     {
+      "t": "819 − 378 = 44",
+      "g": "low",
+      "e": {
+       "ok": "misses-the-slip",
+       "high": "turns-the-direction-round"
+      },
+      "w": "minus.low"
+     },
+     {
+      "t": "782 − 574 = 208",
+      "g": "ok",
+      "e": {
+       "low": "sees-a-slip-that-is-not-there",
+       "high": "sees-a-slip-that-is-not-there"
+      },
+      "w": "minus.ok"
+     },
+     {
+      "t": "614 − 339 = 953",
+      "g": "high",
+      "e": {
+       "low": "turns-the-direction-round",
+       "ok": "misses-the-slip"
+      },
+      "w": "minus.high"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "about-how-many",
+   "can": "guess",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "the words on one page of a book",
+      "o": "the words in one full line",
+      "m": "the lines on the page"
+     },
+     {
+      "t": "the small squares on a sheet of squared paper",
+      "o": "the squares in one row",
+      "m": "the rows"
+     },
+     {
+      "t": "the letters on a page of a picture book",
+      "o": "the letters in one full line",
+      "m": "the lines on the page"
+     }
+    ]
+   },
+   "materials": "for this one: {t} | paper and pencil | a calculator if you like",
+   "setup": "look at it for a moment, no counting",
+   "ask": "both of you guess first and write it down: how many are {t}? | then count {o} and round to the nearest ten | count {m} | add the rounded number once for each of them, counting on in steps or with the calculator | ask: how near was your guess? | ask: is this the exact number? why not? | say it with about: about ...",
+   "watch": [
+    {
+     "see": "wants to count every single one",
+     "means": "may not trust an estimate",
+     "next": "say: we only want to know about how many; is it nearer to 100 or to 500?"
+    },
+    {
+     "see": "gives an exact-sounding number, such as 243",
+     "means": "may not see that the count was rounded",
+     "next": "ask: could it be 240 or 250 just as well?"
+    },
+    {
+     "see": "says that short lines or empty places make it less",
+     "means": "sees where the estimate is off",
+     "next": "ask: is our number too large or too small, then?"
+    },
+    {
+     "see": "changes the first guess afterward",
+     "means": "may think a guess must be right",
+     "next": "say: a guess shows what we thought before; leave it there"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-reports-one-number",
+   "can": "back",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": 300,
+      "t": 350,
+      "a": "345 to 349",
+      "x": 345,
+      "k": 5
+     },
+     {
+      "h": 400,
+      "t": 380,
+      "a": "375 to 384",
+      "x": 375,
+      "k": 10
+     },
+     {
+      "h": 500,
+      "t": 450,
+      "a": "450 to 454",
+      "x": 450,
+      "k": 5
+     },
+     {
+      "h": 200,
+      "t": 250,
+      "a": "245 to 249",
+      "x": 245,
+      "k": 5
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "tell: two people counted the visitors of a fair, and both counted right | one says: about {h} | the other says: about {t}",
+   "ask": "ask: can both be right about the same day? how? | then: which number may they have counted? find one that fits both, then all of them | answer: one rounded to the nearest hundred, the other to the nearest ten | such as {x} | all that fit: {a}, that is {k} numbers",
+   "watch": [
+    {
+     "see": "says one of them must be wrong",
+     "means": "may think a number has only one rounded number",
+     "next": "round 347 to the nearest ten, then to the nearest hundred"
+    },
+    {
+     "see": "names a number that fits only one report",
+     "means": "may have checked only one of the two",
+     "next": "round it to the nearest ten, then to the nearest hundred: does it fit both?"
+    },
+    {
+     "see": "finds one number and tries its neighbors",
+     "means": "searches in order",
+     "next": "ask: how do you know where to stop?"
+    },
+    {
+     "see": "asks which report is better",
+     "means": "a good question",
+     "next": "ask: which one is nearer to the real number? when is that important?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "close to the middle; the first and last number that round to a hundred": "rounding-nearest-hundred-3rd",
+  "is it enough money": "rounding-nearest-ten-3rd",
+  "two-digit estimates, too much or too little, about or exact": "estimation-addition-subtraction-2nd"
+ },
+ "sources": [
+  "https://www.themathdoctors.org/rounding-to-the-nearest-the-basics/"
+ ]
+}

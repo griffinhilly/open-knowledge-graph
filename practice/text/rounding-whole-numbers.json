@@ -1,0 +1,246 @@
+{
+ "title": "Rounding to any place",
+ "intro": "The child is learning to round to a named place: find the two round numbers around the number and take the nearer one. Right in the middle, people agreed to go up.",
+ "errors": {
+  "goes-the-wrong-way": {
+   "means": "The child may always go up or always go down, or may not know which way the middle goes.",
+   "next": "Draw a line between the two round numbers, mark the middle and put the number in."
+  },
+  "goes-to-another-round-number": {
+   "means": "The child may be looking at the first digits only.",
+   "next": "Find the two round numbers on both sides and the middle between them."
+  },
+  "just-below-the-middle": {
+   "means": "The child may not have found the middle.",
+   "next": "Work out the middle, then see on which side the number lies."
+  },
+  "just-over-the-middle": {
+   "means": "The child may not have found the middle.",
+   "next": "Work out the middle, then see on which side the number lies."
+  },
+  "rounds-to-a-bigger-place": {
+   "means": "The child may have read the question too fast.",
+   "next": "Say the place aloud, then count in steps of it. Ask, \"Which two is the number between?\""
+  },
+  "rounds-to-a-smaller-place": {
+   "means": "The child may have read the question too fast.",
+   "next": "Say the place aloud, then count in steps of it. Ask, \"Which two is the number between?\""
+  }
+ },
+ "tasks": {
+  "any-place-you-like": {
+   "title": "Any place you like",
+   "about": "In this game the child rounds to the nearest hundred, thousand or ten thousand."
+  },
+  "one-number-four-places": {
+   "title": "One number, four places",
+   "about": "In this game the child finds the answer for the place that is asked."
+  },
+  "what-was-it-really": {
+   "title": "What was it really?",
+   "about": "In this game the child finds the exact number that a round one can stand for."
+  },
+  "how-many-hide-behind-it": {
+   "title": "How many hide behind it?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write: {t}, rounded to the nearest {p}.",
+   "say": "Ask, \"Which is the smallest whole number that rounds to it? The largest? How many whole numbers is that altogether?\" Then ask for a guess: \"How many would it be with the next bigger place?\" Answer: {a} to {b}, that is {k} numbers. With the next bigger place it is ten times as many, {q}.",
+   "watch": [
+    {
+     "see": "Takes away the ends and is one short.",
+     "means": "This is a common slip. Both ends count.",
+     "next": "Try a small case. Ask, \"How many numbers are there from 3 to 5?\""
+    },
+    {
+     "see": "Starts one after {a}.",
+     "means": "The child may forget that the middle goes up by agreement.",
+     "next": "Ask, \"How far is {a} from both round numbers?\""
+    },
+    {
+     "see": "Sees that the number of them is the size of the step.",
+     "means": "The child may see what rounding does.",
+     "next": "Ask, \"How much do we lose when we round to thousands?\""
+    },
+    {
+     "see": "Writes them all.",
+     "means": "That is fine for tens, and long for the rest.",
+     "next": "Ask, \"Can you find it from the two ends?\""
+    }
+   ]
+  },
+  "write-the-headline": {
+   "title": "Write the headline",
+   "materials": "Paper and a pencil.",
+   "setup": "Tell this: {n} {w}.",
+   "say": "Say, \"Write three headlines, each with another round number: to the nearest hundred, thousand and ten thousand.\" Ask, \"How far is each one from the real number? Which would you print, and why?\" Answer: {b}, {d} and {e}. {d} is off by {y}, and {e} by {x}.",
+   "watch": [
+    {
+     "see": "Rounds one after the other, from {b} on.",
+     "means": "The child may be using the last answer and not the real number.",
+     "next": "Say, \"Start again from {n}.\""
+    },
+    {
+     "see": "Chooses one and gives a reason.",
+     "means": "The child may see that shorter also means less exact.",
+     "next": "Ask, \"Who would need the exact number?\""
+    },
+    {
+     "see": "Mixes up the places.",
+     "means": "The child may not be sure of the names.",
+     "next": "Write the names of the places above the digits."
+    },
+    {
+     "see": "Says \"about\" in the headline.",
+     "means": "That is a good idea, since the number is not exact.",
+     "next": "Ask, \"What would happen without that word?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "about.b0": "It is about 7,100, rounded to the nearest hundred. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b0.why": "From 7,050 to 7,149 everything rounds to 7,100.",
+  "about.b1": "It is about 19,000, rounded to the nearest thousand. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b1.why": "From 18,500 to 19,499 everything rounds to 19,000.",
+  "about.b2": "It is about 110,000, rounded to the nearest ten thousand. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b2.why": "From 105,000 to 114,999 everything rounds to 110,000.",
+  "about.b3": "It is about 3,200, rounded to the nearest hundred. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b3.why": "From 3,150 to 3,249 everything rounds to 3,200.",
+  "about.b4": "It is about 65,000, rounded to the nearest thousand. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b4.why": "From 64,500 to 65,499 everything rounds to 65,000.",
+  "about.b5": "It is about 90,000, rounded to the nearest ten thousand. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b5.why": "From 85,000 to 94,999 everything rounds to 90,000.",
+  "about.b6": "It is about 5,300, rounded to the nearest hundred. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b6.why": "From 5,250 to 5,349 everything rounds to 5,300.",
+  "about.b7": "It is about 17,000, rounded to the nearest thousand. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b7.why": "From 16,500 to 17,499 everything rounds to 17,000.",
+  "about.b8": "It is about 50,000, rounded to the nearest ten thousand. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b8.why": "From 45,000 to 54,999 everything rounds to 50,000.",
+  "about.b9": "It is about 3,400, rounded to the nearest hundred. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b9.why": "From 3,350 to 3,449 everything rounds to 3,400.",
+  "about.b10": "It is about 38,000, rounded to the nearest thousand. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b10.why": "From 37,500 to 38,499 everything rounds to 38,000.",
+  "about.b11": "It is about 40,000, rounded to the nearest ten thousand. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b11.why": "From 35,000 to 44,999 everything rounds to 40,000.",
+  "about.b12": "It is about 6,200, rounded to the nearest hundred. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b12.why": "From 6,150 to 6,249 everything rounds to 6,200. 6,150 is the middle and goes up by agreement.",
+  "about.b13": "It is about 22,000, rounded to the nearest thousand. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b13.why": "From 21,500 to 22,499 everything rounds to 22,000. 21,500 is the middle and goes up by agreement.",
+  "about.b14": "It is about 170,000, rounded to the nearest ten thousand. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b14.why": "From 165,000 to 174,999 everything rounds to 170,000. 165,000 is the middle and goes up by agreement.",
+  "about.b15": "It is about 2,800, rounded to the nearest hundred. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b15.why": "From 2,750 to 2,849 everything rounds to 2,800. 2,750 is the middle and goes up by agreement.",
+  "about.b16": "It is about 75,000, rounded to the nearest thousand. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b16.why": "From 74,500 to 75,499 everything rounds to 75,000. 74,500 is the middle and goes up by agreement.",
+  "about.b17": "It is about 100,000, rounded to the nearest ten thousand. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b17.why": "From 95,000 to 104,999 everything rounds to 100,000. 95,000 is the middle and goes up by agreement.",
+  "about.b18": "It is about 4,700, rounded to the nearest hundred. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b18.why": "From 4,650 to 4,749 everything rounds to 4,700.",
+  "about.b19": "It is about 33,000, rounded to the nearest thousand. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b19.why": "From 32,500 to 33,499 everything rounds to 33,000.",
+  "about.b20": "It is about 30,000, rounded to the nearest ten thousand. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b20.why": "From 25,000 to 34,999 everything rounds to 30,000.",
+  "about.b21": "It is about 6,900, rounded to the nearest hundred. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b21.why": "From 6,850 to 6,949 everything rounds to 6,900.",
+  "about.b22": "It is about 24,000, rounded to the nearest thousand. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b22.why": "From 23,500 to 24,499 everything rounds to 24,000.",
+  "about.b23": "It is about 60,000, rounded to the nearest ten thousand. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b23.why": "From 55,000 to 64,999 everything rounds to 60,000.",
+  "about.b24": "It is about 2,100, rounded to the nearest hundred. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b24.why": "From 2,050 to 2,149 everything rounds to 2,100.",
+  "about.b25": "It is about 59,000, rounded to the nearest thousand. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b25.why": "From 58,500 to 59,499 everything rounds to 59,000.",
+  "about.b26": "It is about 130,000, rounded to the nearest ten thousand. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b26.why": "From 125,000 to 134,999 everything rounds to 130,000.",
+  "about.b27": "It is about 4,800, rounded to the nearest hundred. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b27.why": "From 4,750 to 4,849 everything rounds to 4,800.",
+  "about.b28": "It is about 84,000, rounded to the nearest thousand. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b28.why": "From 83,500 to 84,499 everything rounds to 84,000.",
+  "about.b29": "It is about 70,000, rounded to the nearest ten thousand. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b29.why": "From 65,000 to 74,999 everything rounds to 70,000.",
+  "about.b30": "It is about 5,500, rounded to the nearest hundred. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b30.why": "From 5,450 to 5,549 everything rounds to 5,500. 5,450 is the middle and goes up by agreement.",
+  "about.b31": "It is about 52,000, rounded to the nearest thousand. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b31.why": "From 51,500 to 52,499 everything rounds to 52,000. 51,500 is the middle and goes up by agreement.",
+  "about.b32": "It is about 140,000, rounded to the nearest ten thousand. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b32.why": "From 135,000 to 144,999 everything rounds to 140,000. 135,000 is the middle and goes up by agreement.",
+  "about.b33": "It is about 8,100, rounded to the nearest hundred. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b33.why": "From 8,050 to 8,149 everything rounds to 8,100. 8,050 is the middle and goes up by agreement.",
+  "about.b34": "It is about 47,000, rounded to the nearest thousand. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b34.why": "From 46,500 to 47,499 everything rounds to 47,000. 46,500 is the middle and goes up by agreement.",
+  "about.b35": "It is about 120,000, rounded to the nearest ten thousand. Which could be the exact number? Tap one. Then tap the check mark.",
+  "about.b35.why": "From 115,000 to 124,999 everything rounds to 120,000. 115,000 is the middle and goes up by agreement.",
+  "places.p0": "What is it to the nearest ten? Tap one. Then tap the check mark.",
+  "places.p0.why": "It lies between 15,260 and 15,270. The middle is 15,265, and the number is past it.",
+  "places.p1": "What is it to the nearest hundred? Tap one. Then tap the check mark.",
+  "places.p1.why": "It lies between 87,300 and 87,400. The middle is 87,350, and the number is below it.",
+  "places.p2": "What is it to the nearest thousand? Tap one. Then tap the check mark.",
+  "places.p2.why": "It lies between 52,000 and 53,000. The middle is 52,500, and the number is past it.",
+  "places.p3": "What is it to the nearest ten thousand? Tap one. Then tap the check mark.",
+  "places.p3.why": "It lies between 30,000 and 40,000. The middle is 35,000, and the number is past it.",
+  "places.p4": "What is it to the nearest ten? Tap one. Then tap the check mark.",
+  "places.p4.why": "It lies between 43,520 and 43,530. The middle is 43,525, and the number is past it.",
+  "places.p5": "What is it to the nearest hundred? Tap one. Then tap the check mark.",
+  "places.p5.why": "It lies between 18,700 and 18,800. The middle is 18,750, and the number is below it.",
+  "places.p6": "What is it to the nearest thousand? Tap one. Then tap the check mark.",
+  "places.p6.why": "It lies between 16,000 and 17,000. The middle is 16,500, and the number is past it.",
+  "places.p7": "What is it to the nearest ten thousand? Tap one. Then tap the check mark.",
+  "places.p7.why": "It lies between 80,000 and 90,000. The middle is 85,000, and the number is below it.",
+  "places.p8": "What is it to the nearest ten? Tap one. Then tap the check mark.",
+  "places.p8.why": "It lies between 26,150 and 26,160. The middle is 26,155, and the number is below it.",
+  "places.p9": "What is it to the nearest hundred? Tap one. Then tap the check mark.",
+  "places.p9.why": "It lies between 21,800 and 21,900. The middle is 21,850, and the number is past it.",
+  "places.p10": "What is it to the nearest thousand? Tap one. Then tap the check mark.",
+  "places.p10.why": "It lies between 52,000 and 53,000. The middle is 52,500, and the number is below it.",
+  "places.p11": "What is it to the nearest ten thousand? Tap one. Then tap the check mark.",
+  "places.p11.why": "It lies between 40,000 and 50,000. The middle is 45,000, and the number is below it.",
+  "places.p12": "What is it to the nearest ten? Tap one. Then tap the check mark.",
+  "places.p12.why": "It lies between 27,160 and 27,170. The middle is 27,165, and the number is below it.",
+  "places.p13": "What is it to the nearest hundred? Tap one. Then tap the check mark.",
+  "places.p13.why": "It lies between 23,400 and 23,500. The middle is 23,450, and the number is past it.",
+  "places.p14": "What is it to the nearest thousand? Tap one. Then tap the check mark.",
+  "places.p14.why": "It lies between 82,000 and 83,000. The middle is 82,500, and the number is below it.",
+  "places.p15": "What is it to the nearest ten thousand? Tap one. Then tap the check mark.",
+  "places.p15.why": "It lies between 70,000 and 80,000. The middle is 75,000, and the number is below it.",
+  "places.p16": "What is it to the nearest ten? Tap one. Then tap the check mark.",
+  "places.p16.why": "It lies between 48,150 and 48,160. The middle is 48,155, and the number is below it.",
+  "places.p17": "What is it to the nearest hundred? Tap one. Then tap the check mark.",
+  "places.p17.why": "It lies between 67,100 and 67,200. The middle is 67,150, and the number is below it.",
+  "places.p18": "What is it to the nearest thousand? Tap one. Then tap the check mark.",
+  "places.p18.why": "It lies between 53,000 and 54,000. The middle is 53,500, and the number is below it.",
+  "places.p19": "What is it to the nearest ten thousand? Tap one. Then tap the check mark.",
+  "places.p19.why": "It lies between 60,000 and 70,000. The middle is 65,000, and the number is below it.",
+  "places.p20": "What is it to the nearest ten? Tap one. Then tap the check mark.",
+  "places.p20.why": "It lies between 27,940 and 27,950. The middle is 27,945, and the number is past it.",
+  "places.p21": "What is it to the nearest hundred? Tap one. Then tap the check mark.",
+  "places.p21.why": "It lies between 68,200 and 68,300. The middle is 68,250, and the number is below it.",
+  "places.p22": "What is it to the nearest thousand? Tap one. Then tap the check mark.",
+  "places.p22.why": "It lies between 27,000 and 28,000. The middle is 27,500, and the number is below it.",
+  "places.p23": "What is it to the nearest ten thousand? Tap one. Then tap the check mark.",
+  "places.p23.why": "It lies between 10,000 and 20,000. The middle is 15,000, and the number is past it.",
+  "places.p24": "What is it to the nearest ten? Tap one. Then tap the check mark.",
+  "places.p24.why": "It lies between 58,430 and 58,440. The middle is 58,435, and the number is past it.",
+  "places.p25": "What is it to the nearest hundred? Tap one. Then tap the check mark.",
+  "places.p25.why": "It lies between 48,300 and 48,400. The middle is 48,350, and the number is below it.",
+  "places.p26": "What is it to the nearest thousand? Tap one. Then tap the check mark.",
+  "places.p26.why": "It lies between 85,000 and 86,000. The middle is 85,500, and the number is past it.",
+  "places.p27": "What is it to the nearest ten thousand? Tap one. Then tap the check mark.",
+  "places.p27.why": "It lies between 50,000 and 60,000. The middle is 55,000, and the number is past it.",
+  "places.p28": "What is it to the nearest ten? Tap one. Then tap the check mark.",
+  "places.p28.why": "It lies between 16,940 and 16,950. The middle is 16,945, and the number is past it.",
+  "places.p29": "What is it to the nearest hundred? Tap one. Then tap the check mark.",
+  "places.p29.why": "It lies between 38,100 and 38,200. The middle is 38,150, and the number is below it.",
+  "places.p30": "What is it to the nearest thousand? Tap one. Then tap the check mark.",
+  "places.p30.why": "It lies between 93,000 and 94,000. The middle is 93,500, and the number is past it.",
+  "places.p31": "What is it to the nearest ten thousand? Tap one. Then tap the check mark.",
+  "places.p31.why": "It lies between 20,000 and 30,000. The middle is 25,000, and the number is below it.",
+  "places.p32": "What is it to the nearest ten? Tap one. Then tap the check mark.",
+  "places.p32.why": "It lies between 91,340 and 91,350. The middle is 91,345, and the number is below it.",
+  "places.p33": "What is it to the nearest hundred? Tap one. Then tap the check mark.",
+  "places.p33.why": "It lies between 36,200 and 36,300. The middle is 36,250, and the number is below it.",
+  "places.p34": "What is it to the nearest thousand? Tap one. Then tap the check mark.",
+  "places.p34.why": "It lies between 62,000 and 63,000. The middle is 62,500, and the number is below it.",
+  "places.p35": "What is it to the nearest ten thousand? Tap one. Then tap the check mark.",
+  "places.p35.why": "It lies between 70,000 and 80,000. The middle is 75,000, and the number is past it."
+ }
+}

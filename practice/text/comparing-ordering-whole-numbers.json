@@ -1,0 +1,126 @@
+{
+ "title": "Comparing and ordering large numbers",
+ "intro": "Your child is learning to tell which of two large numbers is larger, and to put several in order. More digits means a larger number. With the same number of digits, the first difference from the left settles it.",
+ "errors": {
+  "misses-equal": {
+   "means": "Your child may not be comparing all the places.",
+   "next": "Go through both numbers together, digit by digit."
+  },
+  "calls-them-equal": {
+   "means": "Your child may be looking at the first digits only.",
+   "next": "Go on to the right until two digits differ."
+  },
+  "sign-the-other-way": {
+   "means": "Your child may have compared single digits, or turned the sign.",
+   "next": "Say it aloud: is more than, is less than. The wide side is at the larger number."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have read past which number comes first.",
+   "next": "Read the question again and ask, \"Which one goes first?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may be losing a zero, or not counting the digits.",
+   "next": "Read each number aloud, then write them one below the other, ones under ones."
+  },
+  "loses-a-place": {
+   "means": "Your child may write a zero too many or too few. Forty thousand two hundred is 40,200, not 40,020.",
+   "next": "Write the words as digits. After the comma there are always three places."
+  },
+  "turns-more-and-less-round": {
+   "means": "Your child may be going by how long the words are.",
+   "next": "Write both in digits and count the places."
+  }
+ },
+ "tasks": {
+  "five-to-seven-digits": {
+   "title": "Signs between long numbers",
+   "about": "This checks whether your child can put the right sign between long numbers."
+  },
+  "zeros-in-the-middle": {
+   "title": "Zeros in the middle",
+   "about": "This checks whether your child can order numbers with zeros and of different lengths."
+  },
+  "words-against-digits": {
+   "title": "Words against digits",
+   "about": "This checks whether your child can compare a number in words with one in digits."
+  },
+  "an-empty-line-to-a-hundred-thousand": {
+   "title": "An empty number line",
+   "materials": "A strip of paper as long as your arm, and a pencil.",
+   "setup": "Write 0 at the left end and 100,000 at the right end, with nothing between.",
+   "say": "Say, \"Put a mark where {n} belongs. Your best guess counts.\" Ask, \"What helped you?\" Then ask, \"And where is {m}?\" Check by folding the strip in the middle, which is 50,000. Answer: {n} is {a}. {m} is {h}.",
+   "watch": [
+    {
+     "see": "Puts {w} much too far to the right.",
+     "means": "Your child may be going by the digits, or by how long the number is.",
+     "next": "Ask, \"About how many times does {w} fit into 100,000?\""
+    },
+    {
+     "see": "Spaces 1,000, 10,000 and 100,000 evenly.",
+     "means": "This is common, because each looks like one step more.",
+     "next": "Fold the strip and ask, \"Where is half?\""
+    },
+    {
+     "see": "Uses the middle or the ends to find a place.",
+     "means": "Your child is thinking about how far it is.",
+     "next": "Ask, \"What lies halfway between 0 and your mark?\""
+    },
+    {
+     "see": "Is a finger or two off.",
+     "means": "That is close enough.",
+     "next": "Ask, \"Is it more or less than you marked?\""
+    }
+   ]
+  },
+  "is-the-larger-number-more": {
+   "title": "Is larger always more?",
+   "materials": "You need nothing.",
+   "setup": "Name two numbers: {x}.",
+   "say": "Ask, \"Which number is larger?\" Then ask, \"Does the larger one mean more of something?\" Ask, \"What else could you ask here that turns out differently?\" Then hunt together for three numbers near you. Is each an amount, a place in a row, or only a name? Answer: {a}. For example, you could ask about {y}.",
+   "watch": [
+    {
+     "see": "Says larger always means more.",
+     "means": "Your child may take every number for an amount.",
+     "next": "Ask, \"More of what?\""
+    },
+    {
+     "see": "Says a number can show a place in a row.",
+     "means": "Your child sees a third kind.",
+     "next": "Ask, \"Which house numbers come one after the other in your street?\""
+    },
+    {
+     "see": "Finds a number that is hard to sort.",
+     "means": "That is good, because there are such numbers.",
+     "next": "Say what speaks for each side."
+    },
+    {
+     "see": "Asks whether one could add two bus numbers.",
+     "means": "That is a good test.",
+     "next": "Ask, \"What would the answer tell you?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "row1": "Put the three numbers in order, the least first. Tap them in order. Then tap the check mark.",
+  "row1.why": "Fewer digits means less. With the same number of digits, go from the left to the first place that differs.",
+  "row2": "Put the three numbers in order, the greatest first. Tap them in order. Then tap the check mark.",
+  "row2.why": "Fewer digits means less. With the same number of digits, go from the left to the first place that differs.",
+  "row3": "Put the three numbers in order, the least first. Tap them in order. Then tap the check mark.",
+  "row3.why": "Fewer digits means less. With the same number of digits, go from the left to the first place that differs.",
+  "row4": "Put the three numbers in order, the greatest first. Tap them in order. Then tap the check mark.",
+  "row4.why": "Fewer digits means less. With the same number of digits, go from the left to the first place that differs.",
+  "row5": "Put the three numbers in order, the least first. Tap them in order. Then tap the check mark.",
+  "row5.why": "Fewer digits means less. With the same number of digits, go from the left to the first place that differs.",
+  "row6": "Put the three numbers in order, the greatest first. Tap them in order. Then tap the check mark.",
+  "row6.why": "Fewer digits means less. With the same number of digits, go from the left to the first place that differs.",
+  "row7": "Put the three numbers in order, the least first. Tap them in order. Then tap the check mark.",
+  "row7.why": "Fewer digits means less. With the same number of digits, go from the left to the first place that differs.",
+  "row8": "Put the three numbers in order, the greatest first. Tap them in order. Then tap the check mark.",
+  "row8.why": "Fewer digits means less. With the same number of digits, go from the left to the first place that differs.",
+  "words": "Which number is larger? Tap one. Then tap the check mark.",
+  "words.first": "Write the words in digits, with three places after the comma. Then the first is larger.",
+  "words.second": "Write the words in digits, with three places after the comma. Then the second is larger.",
+  "words.same": "Write the words in digits, with three places after the comma. It is the same number."
+ }
+}

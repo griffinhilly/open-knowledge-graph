@@ -1,0 +1,1192 @@
+{
+ "topic": "area-rectilinear-shapes",
+ "understand": {
+  "find": "a side with no number can be found from the sides across from it",
+  "cut": "cut the shape into rectangles that do not overlap and leave nothing out, then add",
+  "less": "or take the full rectangle around it and take away what is missing",
+  "same": "every fair way gives the same number of square units"
+ },
+ "can": {
+  "side": {
+   "claim": "produce",
+   "does": "finds the length of a side that has no number"
+  },
+  "less": {
+   "claim": "produce",
+   "does": "takes a missing corner or a hole away from the full rectangle"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "tells whether a cut into two products fits, counts a part twice or leaves one out"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "finds the floor space of a home drawn as a plan"
+  },
+  "ways": {
+   "claim": "explain",
+   "does": "finds one shape in three ways"
+  }
+ },
+ "errors": {
+  "adds-instead": {
+   "looks": "adds the two lengths",
+   "suggests": "may add because two numbers are there",
+   "next": "ask: which of these is the whole width? the step is only a part of it"
+  },
+  "copies-a-side": {
+   "looks": "gives a number that stands in the text",
+   "suggests": "may think that sides which look alike are alike",
+   "next": "draw it and write the numbers on: which one is still empty?"
+  },
+  "adds-the-missing-part": {
+   "looks": "adds the piece that is gone",
+   "suggests": "may add out of habit",
+   "next": "ask: can the shape be larger than the full rectangle?"
+  },
+  "forgets-the-missing-part": {
+   "looks": "gives the full rectangle",
+   "suggests": "took the first step of two",
+   "next": "color the part that is gone: take it away"
+  },
+  "gives-the-missing-part": {
+   "looks": "gives the piece that is gone",
+   "suggests": "answered another question",
+   "next": "ask: is that the shape, or the hole?"
+  },
+  "takes-it-off-the-sides": {
+   "looks": "takes the lengths off the sides first, then multiplies",
+   "suggests": "may think that one times sum does it all",
+   "next": "draw it: a whole strip is then missing on both sides"
+  },
+  "doubts-a-good-cut": {
+   "looks": "says that a good cut is wrong",
+   "suggests": "may know only one place to cut",
+   "next": "draw it: the cut can go across or up and down"
+  },
+  "misses-the-overlap": {
+   "looks": "does not see that the parts lie on top of each other",
+   "suggests": "may check only the first product",
+   "next": "color both parts: is a place colored twice?"
+  },
+  "misses-the-gap": {
+   "looks": "does not see that a part is left out",
+   "suggests": "may check only that the numbers appear",
+   "next": "color both parts: is a place still white?"
+  },
+  "mixes-too-much-and-too-little": {
+   "looks": "sees that it is wrong, not in which way",
+   "suggests": "half of the way",
+   "next": "compare with the full rectangle less the corner"
+  },
+  "one-off": {
+   "looks": "one too few or too many",
+   "suggests": "may have counted up and also counted the start",
+   "next": "add the answer to the known part: do you get the whole side?"
+  }
+ },
+ "lines": {
+  "step.wide": "How wide is the part that sticks out below?",
+  "step.wide.why": "the bottom is as long as the top and the part that sticks out together: take the top away",
+  "step.high": "How high is the step between the right side and the top?",
+  "step.high.why": "the left side is as high as the right side and the step together: take the right side away",
+  "step.back": "How wide is the part of the lower step that you can stand on?",
+  "step.back.why": "the bottom is as wide as both parts together: take the upper step away",
+  "less.corner": "How much space does the rest have?",
+  "less.corner.why": "full rectangle, less the corner; both are length times width",
+  "less.hole": "How much space does the frame itself have, without the hole?",
+  "less.hole.why": "full rectangle, less the hole; both are length times width",
+  "split": "An L: a rectangle with one corner gone. Do these two parts fit?",
+  "split.fits": "the two parts cover the L, with no overlap and no gap",
+  "split.twice": "one part was not made shorter after the cut, so some of the L is counted twice",
+  "split.out": "the two parts do not reach every corner of the L: a piece stays white"
+ },
+ "tasks": [
+  {
+   "id": "the-side-without-a-number",
+   "can": "side",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "step",
+    "items": [
+     {
+      "id": "wide",
+      "show": "An L is 8 cm wide at the bottom and 6 cm wide at the top.",
+      "a": "2 cm",
+      "no": {
+       "14 cm": "adds-instead",
+       "6 cm": "copies-a-side"
+      }
+     },
+     {
+      "id": "high",
+      "show": "An L is 11 cm high on the left and 3 cm high on the right.",
+      "a": "8 cm",
+      "no": {
+       "7 cm": "one-off",
+       "9 cm": "one-off"
+      }
+     },
+     {
+      "id": "back",
+      "show": "Stairs with two steps are 10 cm wide at the bottom. The upper step is 2 cm wide.",
+      "a": "8 cm",
+      "no": {
+       "2 cm": "copies-a-side",
+       "7 cm": "one-off"
+      }
+     },
+     {
+      "id": "wide",
+      "show": "An L is 7 cm wide at the bottom and 5 cm wide at the top.",
+      "a": "2 cm",
+      "no": {
+       "12 cm": "adds-instead",
+       "1 cm": "one-off"
+      }
+     },
+     {
+      "id": "high",
+      "show": "An L is 13 cm high on the left and 5 cm high on the right.",
+      "a": "8 cm",
+      "no": {
+       "18 cm": "adds-instead",
+       "13 cm": "copies-a-side"
+      }
+     },
+     {
+      "id": "back",
+      "show": "Stairs with two steps are 11 cm wide at the bottom. The upper step is 3 cm wide.",
+      "a": "8 cm",
+      "no": {
+       "14 cm": "adds-instead",
+       "3 cm": "copies-a-side"
+      }
+     },
+     {
+      "id": "wide",
+      "show": "An L is 11 cm wide at the bottom and 7 cm wide at the top.",
+      "a": "4 cm",
+      "no": {
+       "18 cm": "adds-instead",
+       "7 cm": "copies-a-side"
+      }
+     },
+     {
+      "id": "high",
+      "show": "An L is 7 cm high on the left and 3 cm high on the right.",
+      "a": "4 cm",
+      "no": {
+       "10 cm": "adds-instead",
+       "5 cm": "one-off"
+      }
+     },
+     {
+      "id": "back",
+      "show": "Stairs with two steps are 7 cm wide at the bottom. The upper step is 2 cm wide.",
+      "a": "5 cm",
+      "no": {
+       "2 cm": "copies-a-side",
+       "4 cm": "one-off"
+      }
+     },
+     {
+      "id": "wide",
+      "show": "An L is 12 cm wide at the bottom and 2 cm wide at the top.",
+      "a": "10 cm",
+      "no": {
+       "2 cm": "copies-a-side",
+       "9 cm": "one-off"
+      }
+     },
+     {
+      "id": "high",
+      "show": "An L is 11 cm high on the left and 6 cm high on the right.",
+      "a": "5 cm",
+      "no": {
+       "17 cm": "adds-instead",
+       "4 cm": "one-off"
+      }
+     },
+     {
+      "id": "back",
+      "show": "Stairs with two steps are 8 cm wide at the bottom. The upper step is 5 cm wide.",
+      "a": "3 cm",
+      "no": {
+       "13 cm": "adds-instead",
+       "5 cm": "copies-a-side"
+      }
+     },
+     {
+      "id": "wide",
+      "show": "An L is 8 cm wide at the bottom and 5 cm wide at the top.",
+      "a": "3 cm",
+      "no": {
+       "13 cm": "adds-instead",
+       "2 cm": "one-off"
+      }
+     },
+     {
+      "id": "high",
+      "show": "An L is 6 cm high on the left and 2 cm high on the right.",
+      "a": "4 cm",
+      "no": {
+       "2 cm": "copies-a-side",
+       "3 cm": "one-off"
+      }
+     },
+     {
+      "id": "back",
+      "show": "Stairs with two steps are 6 cm wide at the bottom. The upper step is 4 cm wide.",
+      "a": "2 cm",
+      "no": {
+       "10 cm": "adds-instead",
+       "4 cm": "copies-a-side"
+      }
+     },
+     {
+      "id": "wide",
+      "show": "An L is 6 cm wide at the bottom and 4 cm wide at the top.",
+      "a": "2 cm",
+      "no": {
+       "10 cm": "adds-instead",
+       "1 cm": "one-off"
+      }
+     },
+     {
+      "id": "high",
+      "show": "An L is 15 cm high on the left and 12 cm high on the right.",
+      "a": "3 cm",
+      "no": {
+       "12 cm": "copies-a-side",
+       "2 cm": "one-off"
+      }
+     },
+     {
+      "id": "back",
+      "show": "Stairs with two steps are 8 cm wide at the bottom. The upper step is 2 cm wide.",
+      "a": "6 cm",
+      "no": {
+       "2 cm": "copies-a-side",
+       "5 cm": "one-off"
+      }
+     },
+     {
+      "id": "wide",
+      "show": "An L is 15 cm wide at the bottom and 12 cm wide at the top.",
+      "a": "3 cm",
+      "no": {
+       "27 cm": "adds-instead",
+       "4 cm": "one-off"
+      }
+     },
+     {
+      "id": "high",
+      "show": "An L is 12 cm high on the left and 5 cm high on the right.",
+      "a": "7 cm",
+      "no": {
+       "5 cm": "copies-a-side",
+       "6 cm": "one-off"
+      }
+     },
+     {
+      "id": "back",
+      "show": "Stairs with two steps are 12 cm wide at the bottom. The upper step is 2 cm wide.",
+      "a": "10 cm",
+      "no": {
+       "14 cm": "adds-instead",
+       "2 cm": "copies-a-side"
+      }
+     },
+     {
+      "id": "wide",
+      "show": "An L is 9 cm wide at the bottom and 2 cm wide at the top.",
+      "a": "7 cm",
+      "no": {
+       "2 cm": "copies-a-side",
+       "6 cm": "one-off"
+      }
+     },
+     {
+      "id": "high",
+      "show": "An L is 13 cm high on the left and 2 cm high on the right.",
+      "a": "11 cm",
+      "no": {
+       "15 cm": "adds-instead",
+       "13 cm": "copies-a-side"
+      }
+     },
+     {
+      "id": "back",
+      "show": "Stairs with two steps are 8 cm wide at the bottom. The upper step is 6 cm wide.",
+      "a": "2 cm",
+      "no": {
+       "14 cm": "adds-instead",
+       "6 cm": "copies-a-side"
+      }
+     },
+     {
+      "id": "wide",
+      "show": "An L is 8 cm wide at the bottom and 3 cm wide at the top.",
+      "a": "5 cm",
+      "no": {
+       "3 cm": "copies-a-side",
+       "4 cm": "one-off"
+      }
+     },
+     {
+      "id": "high",
+      "show": "An L is 9 cm high on the left and 6 cm high on the right.",
+      "a": "3 cm",
+      "no": {
+       "15 cm": "adds-instead",
+       "2 cm": "one-off"
+      }
+     },
+     {
+      "id": "back",
+      "show": "Stairs with two steps are 7 cm wide at the bottom. The upper step is 5 cm wide.",
+      "a": "2 cm",
+      "no": {
+       "12 cm": "adds-instead",
+       "1 cm": "one-off"
+      }
+     },
+     {
+      "id": "wide",
+      "show": "An L is 13 cm wide at the bottom and 5 cm wide at the top.",
+      "a": "8 cm",
+      "no": {
+       "5 cm": "copies-a-side",
+       "7 cm": "one-off"
+      }
+     },
+     {
+      "id": "high",
+      "show": "An L is 8 cm high on the left and 5 cm high on the right.",
+      "a": "3 cm",
+      "no": {
+       "13 cm": "adds-instead",
+       "5 cm": "copies-a-side"
+      }
+     },
+     {
+      "id": "back",
+      "show": "Stairs with two steps are 12 cm wide at the bottom. The upper step is 5 cm wide.",
+      "a": "7 cm",
+      "no": {
+       "5 cm": "copies-a-side",
+       "6 cm": "one-off"
+      }
+     },
+     {
+      "id": "wide",
+      "show": "An L is 13 cm wide at the bottom and 4 cm wide at the top.",
+      "a": "9 cm",
+      "no": {
+       "17 cm": "adds-instead",
+       "4 cm": "copies-a-side"
+      }
+     },
+     {
+      "id": "high",
+      "show": "An L is 10 cm high on the left and 3 cm high on the right.",
+      "a": "7 cm",
+      "no": {
+       "3 cm": "copies-a-side",
+       "6 cm": "one-off"
+      }
+     },
+     {
+      "id": "back",
+      "show": "Stairs with two steps are 9 cm wide at the bottom. The upper step is 3 cm wide.",
+      "a": "6 cm",
+      "no": {
+       "12 cm": "adds-instead",
+       "7 cm": "one-off"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "take-away-what-is-gone",
+   "can": "less",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "less",
+    "items": [
+     {
+      "id": "hole",
+      "show": "A frame, 8 cm by 8 cm outside. The hole in it is 3 cm by 5 cm.",
+      "a": "49 square cm",
+      "no": {
+       "79 square cm": "adds-the-missing-part",
+       "64 square cm": "forgets-the-missing-part"
+      }
+     },
+     {
+      "id": "corner",
+      "show": "A rectangle, 8 cm by 6 cm. A corner, 3 cm by 3 cm, is cut off.",
+      "a": "39 square cm",
+      "no": {
+       "57 square cm": "adds-the-missing-part",
+       "9 square cm": "gives-the-missing-part"
+      }
+     },
+     {
+      "id": "hole",
+      "show": "A frame, 10 cm by 9 cm outside. The hole in it is 6 cm by 7 cm.",
+      "a": "48 square cm",
+      "no": {
+       "42 square cm": "gives-the-missing-part",
+       "8 square cm": "takes-it-off-the-sides"
+      }
+     },
+     {
+      "id": "corner",
+      "show": "A rectangle, 8 cm by 9 cm. A corner, 2 cm by 6 cm, is cut off.",
+      "a": "60 square cm",
+      "no": {
+       "84 square cm": "adds-the-missing-part",
+       "72 square cm": "forgets-the-missing-part"
+      }
+     },
+     {
+      "id": "hole",
+      "show": "A frame, 8 cm by 5 cm outside. The hole in it is 5 cm by 2 cm.",
+      "a": "30 square cm",
+      "no": {
+       "50 square cm": "adds-the-missing-part",
+       "10 square cm": "gives-the-missing-part"
+      }
+     },
+     {
+      "id": "corner",
+      "show": "A rectangle, 6 cm by 5 cm. A corner, 2 cm by 2 cm, is cut off.",
+      "a": "26 square cm",
+      "no": {
+       "4 square cm": "gives-the-missing-part",
+       "12 square cm": "takes-it-off-the-sides"
+      }
+     },
+     {
+      "id": "hole",
+      "show": "A frame, 9 cm by 7 cm outside. The hole in it is 4 cm by 4 cm.",
+      "a": "47 square cm",
+      "no": {
+       "79 square cm": "adds-the-missing-part",
+       "63 square cm": "forgets-the-missing-part"
+      }
+     },
+     {
+      "id": "corner",
+      "show": "A rectangle, 12 cm by 6 cm. A corner, 2 cm by 2 cm, is cut off.",
+      "a": "68 square cm",
+      "no": {
+       "76 square cm": "adds-the-missing-part",
+       "4 square cm": "gives-the-missing-part"
+      }
+     },
+     {
+      "id": "hole",
+      "show": "A frame, 8 cm by 7 cm outside. The hole in it is 5 cm by 4 cm.",
+      "a": "36 square cm",
+      "no": {
+       "20 square cm": "gives-the-missing-part",
+       "9 square cm": "takes-it-off-the-sides"
+      }
+     },
+     {
+      "id": "corner",
+      "show": "A rectangle, 12 cm by 10 cm. A corner, 6 cm by 8 cm, is cut off.",
+      "a": "72 square cm",
+      "no": {
+       "168 square cm": "adds-the-missing-part",
+       "120 square cm": "forgets-the-missing-part"
+      }
+     },
+     {
+      "id": "hole",
+      "show": "A frame, 9 cm by 6 cm outside. The hole in it is 3 cm by 2 cm.",
+      "a": "48 square cm",
+      "no": {
+       "60 square cm": "adds-the-missing-part",
+       "6 square cm": "gives-the-missing-part"
+      }
+     },
+     {
+      "id": "corner",
+      "show": "A rectangle, 8 cm by 9 cm. A corner, 3 cm by 3 cm, is cut off.",
+      "a": "63 square cm",
+      "no": {
+       "9 square cm": "gives-the-missing-part",
+       "30 square cm": "takes-it-off-the-sides"
+      }
+     },
+     {
+      "id": "hole",
+      "show": "A frame, 10 cm by 7 cm outside. The hole in it is 7 cm by 3 cm.",
+      "a": "49 square cm",
+      "no": {
+       "91 square cm": "adds-the-missing-part",
+       "70 square cm": "forgets-the-missing-part"
+      }
+     },
+     {
+      "id": "corner",
+      "show": "A rectangle, 10 cm by 9 cm. A corner, 7 cm by 5 cm, is cut off.",
+      "a": "55 square cm",
+      "no": {
+       "125 square cm": "adds-the-missing-part",
+       "35 square cm": "gives-the-missing-part"
+      }
+     },
+     {
+      "id": "hole",
+      "show": "A frame, 6 cm by 7 cm outside. The hole in it is 2 cm by 5 cm.",
+      "a": "32 square cm",
+      "no": {
+       "10 square cm": "gives-the-missing-part",
+       "8 square cm": "takes-it-off-the-sides"
+      }
+     },
+     {
+      "id": "corner",
+      "show": "A rectangle, 8 cm by 10 cm. A corner, 2 cm by 8 cm, is cut off.",
+      "a": "64 square cm",
+      "no": {
+       "96 square cm": "adds-the-missing-part",
+       "80 square cm": "forgets-the-missing-part"
+      }
+     },
+     {
+      "id": "hole",
+      "show": "A frame, 6 cm by 8 cm outside. The hole in it is 2 cm by 2 cm.",
+      "a": "44 square cm",
+      "no": {
+       "52 square cm": "adds-the-missing-part",
+       "4 square cm": "gives-the-missing-part"
+      }
+     },
+     {
+      "id": "corner",
+      "show": "A rectangle, 12 cm by 5 cm. A corner, 4 cm by 2 cm, is cut off.",
+      "a": "52 square cm",
+      "no": {
+       "8 square cm": "gives-the-missing-part",
+       "24 square cm": "takes-it-off-the-sides"
+      }
+     },
+     {
+      "id": "hole",
+      "show": "A frame, 12 cm by 5 cm outside. The hole in it is 5 cm by 2 cm.",
+      "a": "50 square cm",
+      "no": {
+       "70 square cm": "adds-the-missing-part",
+       "60 square cm": "forgets-the-missing-part"
+      }
+     },
+     {
+      "id": "corner",
+      "show": "A rectangle, 9 cm by 8 cm. A corner, 5 cm by 4 cm, is cut off.",
+      "a": "52 square cm",
+      "no": {
+       "92 square cm": "adds-the-missing-part",
+       "20 square cm": "gives-the-missing-part"
+      }
+     },
+     {
+      "id": "hole",
+      "show": "A frame, 9 cm by 9 cm outside. The hole in it is 3 cm by 7 cm.",
+      "a": "60 square cm",
+      "no": {
+       "21 square cm": "gives-the-missing-part",
+       "12 square cm": "takes-it-off-the-sides"
+      }
+     },
+     {
+      "id": "corner",
+      "show": "A rectangle, 11 cm by 6 cm. A corner, 4 cm by 4 cm, is cut off.",
+      "a": "50 square cm",
+      "no": {
+       "82 square cm": "adds-the-missing-part",
+       "66 square cm": "forgets-the-missing-part"
+      }
+     },
+     {
+      "id": "hole",
+      "show": "A frame, 10 cm by 8 cm outside. The hole in it is 4 cm by 6 cm.",
+      "a": "56 square cm",
+      "no": {
+       "104 square cm": "adds-the-missing-part",
+       "24 square cm": "gives-the-missing-part"
+      }
+     },
+     {
+      "id": "corner",
+      "show": "A rectangle, 9 cm by 9 cm. A corner, 5 cm by 3 cm, is cut off.",
+      "a": "66 square cm",
+      "no": {
+       "15 square cm": "gives-the-missing-part",
+       "24 square cm": "takes-it-off-the-sides"
+      }
+     },
+     {
+      "id": "hole",
+      "show": "A frame, 9 cm by 8 cm outside. The hole in it is 2 cm by 2 cm.",
+      "a": "68 square cm",
+      "no": {
+       "76 square cm": "adds-the-missing-part",
+       "72 square cm": "forgets-the-missing-part"
+      }
+     },
+     {
+      "id": "corner",
+      "show": "A rectangle, 7 cm by 10 cm. A corner, 3 cm by 3 cm, is cut off.",
+      "a": "61 square cm",
+      "no": {
+       "79 square cm": "adds-the-missing-part",
+       "9 square cm": "gives-the-missing-part"
+      }
+     },
+     {
+      "id": "hole",
+      "show": "A frame, 10 cm by 7 cm outside. The hole in it is 6 cm by 5 cm.",
+      "a": "40 square cm",
+      "no": {
+       "30 square cm": "gives-the-missing-part",
+       "8 square cm": "takes-it-off-the-sides"
+      }
+     },
+     {
+      "id": "corner",
+      "show": "A rectangle, 11 cm by 6 cm. A corner, 8 cm by 2 cm, is cut off.",
+      "a": "50 square cm",
+      "no": {
+       "82 square cm": "adds-the-missing-part",
+       "66 square cm": "forgets-the-missing-part"
+      }
+     },
+     {
+      "id": "hole",
+      "show": "A frame, 9 cm by 9 cm outside. The hole in it is 4 cm by 2 cm.",
+      "a": "73 square cm",
+      "no": {
+       "89 square cm": "adds-the-missing-part",
+       "8 square cm": "gives-the-missing-part"
+      }
+     },
+     {
+      "id": "corner",
+      "show": "A rectangle, 7 cm by 8 cm. A corner, 4 cm by 5 cm, is cut off.",
+      "a": "36 square cm",
+      "no": {
+       "20 square cm": "gives-the-missing-part",
+       "9 square cm": "takes-it-off-the-sides"
+      }
+     },
+     {
+      "id": "hole",
+      "show": "A frame, 7 cm by 9 cm outside. The hole in it is 2 cm by 2 cm.",
+      "a": "59 square cm",
+      "no": {
+       "67 square cm": "adds-the-missing-part",
+       "63 square cm": "forgets-the-missing-part"
+      }
+     },
+     {
+      "id": "corner",
+      "show": "A rectangle, 12 cm by 6 cm. A corner, 3 cm by 2 cm, is cut off.",
+      "a": "66 square cm",
+      "no": {
+       "78 square cm": "adds-the-missing-part",
+       "6 square cm": "gives-the-missing-part"
+      }
+     },
+     {
+      "id": "hole",
+      "show": "A frame, 6 cm by 10 cm outside. The hole in it is 3 cm by 8 cm.",
+      "a": "36 square cm",
+      "no": {
+       "24 square cm": "gives-the-missing-part",
+       "6 square cm": "takes-it-off-the-sides"
+      }
+     },
+     {
+      "id": "corner",
+      "show": "A rectangle, 7 cm by 9 cm. A corner, 4 cm by 7 cm, is cut off.",
+      "a": "35 square cm",
+      "no": {
+       "91 square cm": "adds-the-missing-part",
+       "63 square cm": "forgets-the-missing-part"
+      }
+     },
+     {
+      "id": "hole",
+      "show": "A frame, 12 cm by 8 cm outside. The hole in it is 8 cm by 4 cm.",
+      "a": "64 square cm",
+      "no": {
+       "128 square cm": "adds-the-missing-part",
+       "16 square cm": "takes-it-off-the-sides"
+      }
+     },
+     {
+      "id": "corner",
+      "show": "A rectangle, 11 cm by 7 cm. A corner, 7 cm by 5 cm, is cut off.",
+      "a": "42 square cm",
+      "no": {
+       "35 square cm": "gives-the-missing-part",
+       "8 square cm": "takes-it-off-the-sides"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "do-the-two-parts-fit",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "split",
+    "groups": {
+     "fits": "they fit",
+     "twice": "a part is counted twice",
+     "out": "a part is left out"
+    },
+    "items": [
+     {
+      "g": "fits",
+      "t": "10 wide, 8 high. Gone: 6 wide, 2 high. 8 × 4 + 6 × 6",
+      "e": {
+       "twice": "doubts-a-good-cut",
+       "out": "doubts-a-good-cut"
+      }
+     },
+     {
+      "g": "fits",
+      "t": "12 wide, 5 high. Gone: 4 wide, 2 high. 12 × 3 + 8 × 2",
+      "e": {
+       "twice": "doubts-a-good-cut",
+       "out": "doubts-a-good-cut"
+      }
+     },
+     {
+      "g": "fits",
+      "t": "7 wide, 9 high. Gone: 5 wide, 4 high. 9 × 2 + 5 × 5",
+      "e": {
+       "twice": "doubts-a-good-cut",
+       "out": "doubts-a-good-cut"
+      }
+     },
+     {
+      "g": "fits",
+      "t": "11 wide, 5 high. Gone: 9 wide, 2 high. 11 × 3 + 2 × 2",
+      "e": {
+       "twice": "doubts-a-good-cut",
+       "out": "doubts-a-good-cut"
+      }
+     },
+     {
+      "g": "fits",
+      "t": "10 wide, 9 high. Gone: 8 wide, 2 high. 9 × 2 + 7 × 8",
+      "e": {
+       "twice": "doubts-a-good-cut",
+       "out": "doubts-a-good-cut"
+      }
+     },
+     {
+      "g": "fits",
+      "t": "12 wide, 10 high. Gone: 5 wide, 4 high. 12 × 6 + 7 × 4",
+      "e": {
+       "twice": "doubts-a-good-cut",
+       "out": "doubts-a-good-cut"
+      }
+     },
+     {
+      "g": "fits",
+      "t": "9 wide, 7 high. Gone: 5 wide, 2 high. 7 × 4 + 5 × 5",
+      "e": {
+       "twice": "doubts-a-good-cut",
+       "out": "doubts-a-good-cut"
+      }
+     },
+     {
+      "g": "fits",
+      "t": "12 wide, 10 high. Gone: 4 wide, 8 high. 12 × 2 + 8 × 8",
+      "e": {
+       "twice": "doubts-a-good-cut",
+       "out": "doubts-a-good-cut"
+      }
+     },
+     {
+      "g": "fits",
+      "t": "7 wide, 9 high. Gone: 4 wide, 2 high. 9 × 3 + 7 × 4",
+      "e": {
+       "twice": "doubts-a-good-cut",
+       "out": "doubts-a-good-cut"
+      }
+     },
+     {
+      "g": "fits",
+      "t": "8 wide, 7 high. Gone: 3 wide, 4 high. 8 × 3 + 5 × 4",
+      "e": {
+       "twice": "doubts-a-good-cut",
+       "out": "doubts-a-good-cut"
+      }
+     },
+     {
+      "g": "fits",
+      "t": "11 wide, 6 high. Gone: 5 wide, 4 high. 6 × 6 + 2 × 5",
+      "e": {
+       "twice": "doubts-a-good-cut",
+       "out": "doubts-a-good-cut"
+      }
+     },
+     {
+      "g": "fits",
+      "t": "8 wide, 6 high. Gone: 3 wide, 2 high. 8 × 4 + 5 × 2",
+      "e": {
+       "twice": "doubts-a-good-cut",
+       "out": "doubts-a-good-cut"
+      }
+     },
+     {
+      "g": "fits",
+      "t": "10 wide, 8 high. Gone: 4 wide, 3 high. 8 × 6 + 5 × 4",
+      "e": {
+       "twice": "doubts-a-good-cut",
+       "out": "doubts-a-good-cut"
+      }
+     },
+     {
+      "g": "twice",
+      "t": "11 wide, 9 high. Gone: 5 wide, 7 high. 9 × 6 + 2 × 11",
+      "e": {
+       "fits": "misses-the-overlap",
+       "out": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "g": "twice",
+      "t": "8 wide, 6 high. Gone: 2 wide, 4 high. 8 × 2 + 6 × 6",
+      "e": {
+       "fits": "misses-the-overlap",
+       "out": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "g": "twice",
+      "t": "12 wide, 6 high. Gone: 7 wide, 2 high. 6 × 5 + 4 × 12",
+      "e": {
+       "fits": "misses-the-overlap",
+       "out": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "g": "twice",
+      "t": "10 wide, 9 high. Gone: 8 wide, 4 high. 10 × 5 + 2 × 9",
+      "e": {
+       "fits": "misses-the-overlap",
+       "out": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "g": "twice",
+      "t": "12 wide, 7 high. Gone: 2 wide, 4 high. 7 × 10 + 3 × 12",
+      "e": {
+       "fits": "misses-the-overlap",
+       "out": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "g": "twice",
+      "t": "10 wide, 8 high. Gone: 2 wide, 6 high. 10 × 2 + 8 × 8",
+      "e": {
+       "fits": "misses-the-overlap",
+       "out": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "g": "twice",
+      "t": "11 wide, 9 high. Gone: 3 wide, 7 high. 9 × 8 + 2 × 11",
+      "e": {
+       "fits": "misses-the-overlap",
+       "out": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "g": "twice",
+      "t": "10 wide, 5 high. Gone: 7 wide, 3 high. 10 × 2 + 3 × 5",
+      "e": {
+       "fits": "misses-the-overlap",
+       "out": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "g": "twice",
+      "t": "11 wide, 9 high. Gone: 2 wide, 5 high. 9 × 9 + 4 × 11",
+      "e": {
+       "fits": "misses-the-overlap",
+       "out": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "g": "twice",
+      "t": "11 wide, 10 high. Gone: 2 wide, 4 high. 11 × 6 + 9 × 10",
+      "e": {
+       "fits": "misses-the-overlap",
+       "out": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "g": "twice",
+      "t": "11 wide, 6 high. Gone: 3 wide, 2 high. 6 × 8 + 4 × 11",
+      "e": {
+       "fits": "misses-the-overlap",
+       "out": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "g": "twice",
+      "t": "7 wide, 10 high. Gone: 4 wide, 3 high. 7 × 7 + 3 × 10",
+      "e": {
+       "fits": "misses-the-overlap",
+       "out": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "g": "twice",
+      "t": "11 wide, 6 high. Gone: 5 wide, 4 high. 6 × 6 + 2 × 11",
+      "e": {
+       "fits": "misses-the-overlap",
+       "out": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "g": "out",
+      "t": "9 wide, 8 high. Gone: 6 wide, 3 high. 3 × 3 + 6 × 5",
+      "e": {
+       "fits": "misses-the-gap",
+       "twice": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "g": "out",
+      "t": "12 wide, 8 high. Gone: 5 wide, 6 high. 7 × 2 + 5 × 2",
+      "e": {
+       "fits": "misses-the-gap",
+       "twice": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "g": "out",
+      "t": "7 wide, 9 high. Gone: 5 wide, 4 high. 2 × 4 + 5 × 5",
+      "e": {
+       "fits": "misses-the-gap",
+       "twice": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "g": "out",
+      "t": "11 wide, 8 high. Gone: 4 wide, 2 high. 7 × 6 + 4 × 6",
+      "e": {
+       "fits": "misses-the-gap",
+       "twice": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "g": "out",
+      "t": "12 wide, 10 high. Gone: 7 wide, 4 high. 5 × 4 + 7 × 6",
+      "e": {
+       "fits": "misses-the-gap",
+       "twice": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "g": "out",
+      "t": "11 wide, 9 high. Gone: 5 wide, 4 high. 6 × 5 + 5 × 5",
+      "e": {
+       "fits": "misses-the-gap",
+       "twice": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "g": "out",
+      "t": "11 wide, 7 high. Gone: 4 wide, 3 high. 7 × 3 + 4 × 4",
+      "e": {
+       "fits": "misses-the-gap",
+       "twice": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "g": "out",
+      "t": "6 wide, 8 high. Gone: 2 wide, 5 high. 4 × 3 + 2 × 3",
+      "e": {
+       "fits": "misses-the-gap",
+       "twice": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "g": "out",
+      "t": "9 wide, 5 high. Gone: 3 wide, 2 high. 6 × 2 + 3 × 3",
+      "e": {
+       "fits": "misses-the-gap",
+       "twice": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "g": "out",
+      "t": "9 wide, 6 high. Gone: 5 wide, 4 high. 4 × 2 + 5 × 2",
+      "e": {
+       "fits": "misses-the-gap",
+       "twice": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "g": "out",
+      "t": "12 wide, 6 high. Gone: 5 wide, 4 high. 7 × 4 + 5 × 2",
+      "e": {
+       "fits": "misses-the-gap",
+       "twice": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "g": "out",
+      "t": "9 wide, 5 high. Gone: 4 wide, 3 high. 5 × 2 + 4 × 2",
+      "e": {
+       "fits": "misses-the-gap",
+       "twice": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "g": "out",
+      "t": "8 wide, 7 high. Gone: 2 wide, 3 high. 6 × 3 + 2 × 4",
+      "e": {
+       "fits": "misses-the-gap",
+       "twice": "mixes-too-much-and-too-little"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "floor-plan-of-a-home",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "a room 6 m by 5 m, and joined to its long side a room 4 m by 3 m",
+      "a": "42 square m: 30 and 12"
+     },
+     {
+      "d": "a room 7 m by 4 m, and joined to it a hall 3 m by 3 m",
+      "a": "37 square m: 28 and 9"
+     },
+     {
+      "d": "a hall 8 m by 3 m, and joined to it a room 5 m by 2 m",
+      "a": "34 square m: 24 and 10"
+     }
+    ]
+   },
+   "materials": "squared paper: one square is 1 meter | pencil | ruler",
+   "setup": "say: draw the plan of a small home, all in one piece: {d}",
+   "ask": "child draws the outer walls only, not the line between the rooms, and writes a length on every wall | ask: which walls had no number? how did you find it? | then: how much floor is there in all? | answer: {a} | then child adds one more room and asks you for the new space",
+   "watch": [
+    {
+     "see": "finds a wall length by taking away",
+     "means": "uses the sides across",
+     "next": "ask: how can you check it with the walls on the other side?"
+    },
+    {
+     "see": "measures or counts squares for the missing wall",
+     "means": "right on squared paper",
+     "next": "ask: and if there were no squares?"
+    },
+    {
+     "see": "counts the shared wall as extra space",
+     "means": "may add lengths and spaces",
+     "next": "ask: is a line any floor?"
+    },
+    {
+     "see": "multiplies the longest by the widest",
+     "means": "takes the full rectangle",
+     "next": "color what is outside the home"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-shape-three-ways",
+   "can": "ways",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "a fat T: a bar 9 squares wide and 2 high, and under its middle a leg 3 wide and 4 high",
+      "a": "30 squares: 18 and 12; or 18, 6 and 6 with cuts up and down; or 54 less two corners of 12 each"
+     },
+     {
+      "d": "a fat U: 8 squares wide and 6 high, with a gap 4 wide and 3 deep in the middle of the top",
+      "a": "36 squares: 48 less 12; or 24 below, and 6 and 6 for the two arms; or two arms of 12 and 12, and 12 between them"
+     }
+    ]
+   },
+   "materials": "squared paper | three colors",
+   "setup": "draw this on the lines, or let your child draw it: {d}",
+   "ask": "say: find the space inside in three different ways, and write each one as a line of numbers | answer: {a} | ask: which way was quickest? why must all three give the same number?",
+   "watch": [
+    {
+     "see": "finds a way with taking away",
+     "means": "sees the full rectangle around the shape",
+     "next": "ask: when is that easier than adding?"
+    },
+    {
+     "see": "gets two different numbers",
+     "means": "one of the parts has a wrong side, or lies on another part",
+     "next": "color the parts: is any square colored twice, or white?"
+    },
+    {
+     "see": "stops after one way",
+     "means": "may think that one is enough",
+     "next": "ask: where else could you cut?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "joining two rectangles by counting": "area-of-irregular-shapes-3rd",
+  "the way around a stepped shape": "perimeter-finding-3rd"
+ },
+ "sources": [
+  "https://im.kendallhunt.com/k5/teachers/grade-3/unit-2/lesson-14/lesson.html",
+  "https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=57309&section=3"
+ ]
+}

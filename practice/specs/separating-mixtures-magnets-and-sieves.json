@@ -1,0 +1,1222 @@
+{
+ "topic": "separating-mixtures-magnets-and-sieves",
+ "understand": {
+  "idea": "to part a mixture, look for one thing in which the parts differ, and choose the tool that uses it",
+  "magnet": "a magnet takes out what is pulled: iron, most steel; the rest stays",
+  "sieve": "a sieve parts by size, not by weight: what is smaller than the holes falls through",
+  "hole": "the hole must be bigger than the one part and smaller than the other",
+  "stack": "several sieves, widest holes on top, sort into several sizes",
+  "limits": "equal size: no sieve helps; no iron: no magnet helps; salt in water goes through any sieve",
+  "order": "with three parts you need two steps, one tool after the other"
+ },
+ "can": {
+  "choose": {
+   "claim": "recognize",
+   "does": "chooses the tool by the difference between the parts"
+  },
+  "sizes": {
+   "claim": "produce",
+   "does": "follows a piece through sieves with different holes"
+  },
+  "reason": {
+   "claim": "transfer",
+   "does": "plans one or two steps and says why they work"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "plans and does a parting in two steps"
+  },
+  "build": {
+   "claim": "transfer",
+   "does": "chooses a hole size and tests it"
+  },
+  "explain": {
+   "claim": "explain",
+   "does": "finds the difference that helps when magnet and sieve fail"
+  }
+ },
+ "errors": {
+  "other-guess": {
+   "looks": "picks an answer that does not fit the story",
+   "suggests": "may be a guess, or a word that is new",
+   "next": "ask: which words in the story helped you?"
+  },
+  "magnet-for-all-metal": {
+   "looks": "takes a magnet for aluminum, copper or brass",
+   "suggests": "metal and magnet go together in the mind",
+   "next": "ask: does a magnet pull foil?"
+  },
+  "sieve-by-weight": {
+   "looks": "thinks a sieve sorts by weight",
+   "suggests": "big things are mostly heavier",
+   "next": "ask: does a heavy steel bead go through a wide hole? does a light foam ball?"
+  },
+  "sieve-for-equal-size": {
+   "looks": "would sieve things of equal size",
+   "suggests": "the sieve is the tool one knows",
+   "next": "ask: which of the two falls through, and which stays?"
+  },
+  "misses-the-easy-way": {
+   "looks": "says neither tool helps, though one does",
+   "suggests": "may not see how the two differ",
+   "next": "ask: which is bigger? is one of them iron?"
+  },
+  "sieve-for-dissolved": {
+   "looks": "would sieve out something dissolved",
+   "suggests": "a sieve holds back bits",
+   "next": "ask: how big are the bits of salt in salt water?"
+  },
+  "wrong-layer": {
+   "looks": "puts the piece on the wrong sieve",
+   "suggests": "may start from the bottom",
+   "next": "go down with your finger: too big? it stays. smaller? on to the next"
+  },
+  "mixed-forever": {
+   "looks": "thinks mixed things cannot be parted",
+   "suggests": "picking by hand looks hopeless",
+   "next": "ask: in what do they differ?"
+  }
+ },
+ "lines": {
+  "tool": "which tool parts these two?",
+  "tool.m": "one part is iron or steel that a magnet pulls, and the two are equally big",
+  "tool.s": "one part is clearly smaller, and a magnet pulls neither of them",
+  "tool.n": "a magnet pulls neither of them, and a sieve cannot hold back only one",
+  "tool.r1": "both are glass, but the beads are much smaller",
+  "tool.r2": "both are copper, and no magnet pulls it; the dust is much smaller",
+  "tool.r3": "no magnet pulls brass; the pins are much thinner",
+  "tool.r4": "the balls are light and big: a sieve goes by size, not by weight",
+  "tool.r5": "the heavy ones fall through because they are small",
+  "tool.r6": "the salt is in bits far smaller than any hole; let the water dry up",
+  "tool.r7": "a magnet pulls neither copper nor brass; go by color",
+  "tool.r8": "only the color differs: pick by hand",
+  "tool.r9": "gold is not pulled by a magnet; it is much denser, so gold seekers wash the sand away",
+  "tool.r10": "the color is dissolved",
+  "tool.r11": "they differ in density: in water the wood floats",
+  "tool.r12": "a magnet does not pull aluminum",
+  "tool.r13": "the sugar is dissolved",
+  "tool.r14": "a magnet pulls neither silver nor tin",
+  "twr.l0": "where does it end up?",
+  "twr.l0.why": "it is wider than the top holes, so it stays there",
+  "twr.l1": "where does it end up?",
+  "twr.l1.why": "it fits through 20 mm and not through 15 mm",
+  "twr.l2": "where does it end up?",
+  "twr.l2.why": "it fits through 12 and 10 mm and not through 4 mm",
+  "twr.l3": "where does it end up?",
+  "twr.l3.why": "it is narrower than all the holes; what it weighs does not matter",
+  "twr.l4": "where does it end up?",
+  "twr.l4.why": "it is wider than the top holes, so it stays there",
+  "twr.l5": "where does it end up?",
+  "twr.l5.why": "it fits through 20 mm and not through 15 mm",
+  "twr.l6": "where does it end up?",
+  "twr.l6.why": "it fits through 6 and 2 mm and not through 1 mm",
+  "twr.l7": "where does it end up?",
+  "twr.l7.why": "it is narrower than all the holes; what it weighs does not matter",
+  "twr.l8": "where does it end up?",
+  "twr.l8.why": "it is wider than the top holes, so it stays there",
+  "twr.l9": "where does it end up?",
+  "twr.l9.why": "it fits through 15 mm and not through 5 mm",
+  "twr.l10": "where does it end up?",
+  "twr.l10.why": "it fits through 20 and 5 mm and not through 4 mm",
+  "twr.l11": "where does it end up?",
+  "twr.l11.why": "it is narrower than all the holes; what it weighs does not matter",
+  "twr.l12": "where does it end up?",
+  "twr.l12.why": "it is wider than the top holes, so it stays there",
+  "twr.l13": "where does it end up?",
+  "twr.l13.why": "it fits through 15 mm and not through 8 mm",
+  "twr.l14": "where does it end up?",
+  "twr.l14.why": "it fits through 20 and 5 mm and not through 1 mm",
+  "twr.l15": "where does it end up?",
+  "twr.l15.why": "it is narrower than all the holes; what it weighs does not matter",
+  "twr.l16": "where does it end up?",
+  "twr.l16.why": "it is wider than the top holes, so it stays there",
+  "twr.l17": "where does it end up?",
+  "twr.l17.why": "it fits through 20 mm and not through 12 mm",
+  "twr.l18": "where does it end up?",
+  "twr.l18.why": "it fits through 8 and 5 mm and not through 4 mm",
+  "twr.l19": "where does it end up?",
+  "twr.l19.why": "it is narrower than all the holes; what it weighs does not matter",
+  "twr.l20": "where does it end up?",
+  "twr.l20.why": "it is wider than the top holes, so it stays there",
+  "twr.l21": "where does it end up?",
+  "twr.l21.why": "it fits through 20 mm and not through 6 mm",
+  "twr.l22": "where does it end up?",
+  "twr.l22.why": "it fits through 20 and 6 mm and not through 1 mm",
+  "twr.l23": "where does it end up?",
+  "twr.l23.why": "it is narrower than all the holes; what it weighs does not matter",
+  "twr.l24": "where does it end up?",
+  "twr.l24.why": "it is wider than the top holes, so it stays there",
+  "twr.l25": "where does it end up?",
+  "twr.l25.why": "it fits through 12 mm and not through 5 mm",
+  "twr.l26": "where does it end up?",
+  "twr.l26.why": "it fits through 8 and 3 mm and not through 2 mm",
+  "twr.l27": "where does it end up?",
+  "twr.l27.why": "it is narrower than all the holes; what it weighs does not matter",
+  "twr.l28": "where does it end up?",
+  "twr.l28.why": "it is wider than the top holes, so it stays there",
+  "twr.l29": "where does it end up?",
+  "twr.l29.why": "it fits through 12 mm and not through 6 mm",
+  "twr.l30": "where does it end up?",
+  "twr.l30.why": "it fits through 20 and 6 mm and not through 2 mm",
+  "twr.l31": "where does it end up?",
+  "twr.l31.why": "it is narrower than all the holes; what it weighs does not matter",
+  "pln.three": "which plan gets all three apart?",
+  "pln.three.why": "the sieve lets the sand through; the magnet takes the nails from the stones",
+  "pln.weight": "why?",
+  "pln.weight.why": "a sieve goes by size; a small light bead would fall through as well",
+  "pln.hole": "which holes do you need?",
+  "pln.hole.why": "bigger than the rice, smaller than the beans; with 1 mm both stay on top, with 10 mm both fall through",
+  "pln.small": "what is different about the lumps?",
+  "pln.small.why": "it is the same flour, stuck together in larger pieces",
+  "pln.salty": "is it still salty?",
+  "pln.salty.why": "dissolved salt is in bits far smaller than any hole",
+  "pln.foil": "what is left in the box?",
+  "pln.foil.why": "a magnet pulls steel, not aluminum",
+  "pln.center": "which cans fly up to it?",
+  "pln.center.why": "steel is mostly iron; the aluminum cans go on and are taken out in another way",
+  "pln.same": "why does a sieve not help?",
+  "pln.same.why": "a sieve needs a difference in size",
+  "pln.plastic": "why the bag?",
+  "pln.plastic.why": "the pull goes through the bag; take the magnet out, and nothing holds the clips",
+  "pln.back": "can they still be parted?",
+  "pln.back.why": "in a mixture every part stays what it is",
+  "pln.order": "which sieve goes on top?",
+  "pln.order.why": "with the fine one on top, pebbles and beans would both stay there",
+  "pln.cork": "which difference do you use?",
+  "pln.cork.why": "when size and magnet do not help, look for another difference",
+  "pln.tea": "what goes through?",
+  "pln.tea.why": "color and taste are dissolved and pass the holes; the leaves are too big",
+  "pln.gold": "what will it pull?",
+  "pln.gold.why": "a magnet pulls neither brass nor copper; pick by hand",
+  "pln.garden": "why the leaf?",
+  "pln.garden.why": "light or heavy does not matter, only size",
+  "pln.swap": "Does that work too?",
+  "pln.swap.why": "Here either order works. Each tool uses its own difference.",
+  "pln.marbles": "What can part them?",
+  "pln.marbles.why": "Look for the one thing in which they differ.",
+  "pln.four": "Which beads fall through?",
+  "pln.four.why": "Only what is narrower than the hole falls through.",
+  "pln.water": "What does the water do?",
+  "pln.water.why": "Now a filter can hold back the sand.",
+  "pln.shake": "What do you do?",
+  "pln.shake.why": "A grain falls only when it lies over a hole.",
+  "pln.mesh": "Which mesh could part them?",
+  "pln.mesh.why": "The holes must hold back the coarse grains.",
+  "pln.three2": "What does a magnet take out?",
+  "pln.three2.why": "A magnet does not pull copper or aluminum.",
+  "pln.ask": "What do you ask first?",
+  "pln.ask.why": "The difference tells you the tool.",
+  "pln.stack": "How do you stack them?",
+  "pln.stack.why": "With the fine one on top, nearly all of it would stay there."
+ },
+ "tasks": [
+  {
+   "id": "magnet-sieve-or-neither",
+   "can": "choose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "tool",
+    "groups": {
+     "m": "a magnet",
+     "s": "a sieve",
+     "n": "neither one"
+    },
+    "items": [
+     {
+      "t": "Steel clips and plastic clips of one size",
+      "g": "m",
+      "e": {
+       "s": "sieve-for-equal-size",
+       "n": "misses-the-easy-way"
+      }
+     },
+     {
+      "t": "Steel screws and brass screws, all equally big",
+      "g": "m",
+      "e": {
+       "s": "sieve-for-equal-size",
+       "n": "misses-the-easy-way"
+      }
+     },
+     {
+      "t": "Iron nails and wooden pegs of the same size",
+      "g": "m",
+      "e": {
+       "s": "sieve-for-equal-size",
+       "n": "misses-the-easy-way"
+      }
+     },
+     {
+      "t": "Steel cans and aluminum cans, all equally big",
+      "g": "m",
+      "e": {
+       "s": "sieve-for-equal-size",
+       "n": "misses-the-easy-way"
+      }
+     },
+     {
+      "t": "Iron powder and black sand with no iron, equally fine",
+      "g": "m",
+      "e": {
+       "s": "sieve-for-equal-size",
+       "n": "misses-the-easy-way"
+      }
+     },
+     {
+      "t": "Steel balls and glass marbles of one size",
+      "g": "m",
+      "e": {
+       "s": "sieve-for-equal-size",
+       "n": "misses-the-easy-way"
+      }
+     },
+     {
+      "t": "Steel washers and copper washers, equally big",
+      "g": "m",
+      "e": {
+       "s": "sieve-for-equal-size",
+       "n": "misses-the-easy-way"
+      }
+     },
+     {
+      "t": "Iron beads and clay beads of one size",
+      "g": "m",
+      "e": {
+       "s": "sieve-for-equal-size",
+       "n": "misses-the-easy-way"
+      }
+     },
+     {
+      "t": "Steel thumbtacks and bits of cork as big as they are",
+      "g": "m",
+      "e": {
+       "s": "sieve-for-equal-size",
+       "n": "misses-the-easy-way"
+      }
+     },
+     {
+      "t": "Steel nuts and hazelnuts, all equally big",
+      "g": "m",
+      "e": {
+       "s": "sieve-for-equal-size",
+       "n": "misses-the-easy-way"
+      }
+     },
+     {
+      "t": "Iron bolts and aluminum bolts of the same size",
+      "g": "m",
+      "e": {
+       "s": "sieve-for-equal-size",
+       "n": "misses-the-easy-way"
+      }
+     },
+     {
+      "t": "Flour and dry beans",
+      "g": "s",
+      "e": {
+       "m": "magnet-for-all-metal",
+       "n": "misses-the-easy-way"
+      }
+     },
+     {
+      "t": "Sand and pebbles",
+      "g": "s",
+      "e": {
+       "m": "magnet-for-all-metal",
+       "n": "misses-the-easy-way"
+      }
+     },
+     {
+      "t": "Sugar and walnuts",
+      "g": "s",
+      "e": {
+       "m": "magnet-for-all-metal",
+       "n": "misses-the-easy-way"
+      }
+     },
+     {
+      "t": "Salt and dry pasta",
+      "g": "s",
+      "e": {
+       "m": "magnet-for-all-metal",
+       "n": "misses-the-easy-way"
+      }
+     },
+     {
+      "t": "Rice and big beans",
+      "g": "s",
+      "e": {
+       "m": "magnet-for-all-metal",
+       "n": "misses-the-easy-way"
+      }
+     },
+     {
+      "t": "Fine soil and stones",
+      "g": "s",
+      "e": {
+       "m": "magnet-for-all-metal",
+       "n": "misses-the-easy-way"
+      }
+     },
+     {
+      "t": "Glass beads and glass marbles",
+      "g": "s",
+      "e": {
+       "m": "magnet-for-all-metal",
+       "n": "misses-the-easy-way"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Copper coins and copper dust",
+      "g": "s",
+      "e": {
+       "m": "magnet-for-all-metal",
+       "n": "misses-the-easy-way"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Brass pins as thin as hairs and brass knobs",
+      "g": "s",
+      "e": {
+       "m": "magnet-for-all-metal",
+       "n": "misses-the-easy-way"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Small lentils and big foam balls",
+      "g": "s",
+      "e": {
+       "m": "magnet-for-all-metal",
+       "n": "sieve-by-weight"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Heavy little glass beads and light big corks",
+      "g": "s",
+      "e": {
+       "m": "magnet-for-all-metal",
+       "n": "sieve-by-weight"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Salt that is dissolved in water",
+      "g": "n",
+      "e": {
+       "m": "magnet-for-all-metal",
+       "s": "sieve-for-dissolved"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "White sugar and white salt, equally fine",
+      "g": "n",
+      "e": {
+       "m": "magnet-for-all-metal",
+       "s": "sieve-for-equal-size"
+      }
+     },
+     {
+      "t": "Copper coins and brass coins of one size",
+      "g": "n",
+      "e": {
+       "m": "magnet-for-all-metal",
+       "s": "sieve-for-equal-size"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Red beads and blue beads of one size",
+      "g": "n",
+      "e": {
+       "m": "magnet-for-all-metal",
+       "s": "sieve-for-equal-size"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Gold dust and sand grains of one size",
+      "g": "n",
+      "e": {
+       "m": "magnet-for-all-metal",
+       "s": "sieve-for-equal-size"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Food coloring in water",
+      "g": "n",
+      "e": {
+       "m": "magnet-for-all-metal",
+       "s": "sieve-for-dissolved"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Wooden beads and glass beads of one size",
+      "g": "n",
+      "e": {
+       "m": "magnet-for-all-metal",
+       "s": "sieve-for-equal-size"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Aluminum cans and plastic bottles of one size",
+      "g": "n",
+      "e": {
+       "m": "magnet-for-all-metal",
+       "s": "sieve-for-equal-size"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Sugar stirred into tea",
+      "g": "n",
+      "e": {
+       "m": "magnet-for-all-metal",
+       "s": "sieve-for-dissolved"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Green peas and green clay balls, equally big",
+      "g": "n",
+      "e": {
+       "m": "magnet-for-all-metal",
+       "s": "sieve-for-equal-size"
+      }
+     },
+     {
+      "t": "Silver rings and tin rings of one size",
+      "g": "n",
+      "e": {
+       "m": "magnet-for-all-metal",
+       "s": "sieve-for-equal-size"
+      },
+      "w": "r14"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "tower-of-sieves",
+   "can": "sizes",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "twr",
+    "items": [
+     {
+      "id": "l0",
+      "show": "Three sieves stand on a tray. Holes: top 15 mm, middle 12 mm, bottom 4 mm. A clay ball is 17.5 mm wide. Everything gets a good shake.",
+      "a": "On the top sieve",
+      "no": {
+       "On the middle sieve": "wrong-layer",
+       "On the bottom sieve": "wrong-layer"
+      }
+     },
+     {
+      "id": "l1",
+      "show": "Three sieves stand on a tray. Holes: top 20 mm, middle 15 mm, bottom 2 mm. A steel ball is 15.5 mm wide. Everything gets a good shake.",
+      "a": "On the middle sieve",
+      "no": {
+       "On the top sieve": "wrong-layer",
+       "In the tray below": "wrong-layer"
+      }
+     },
+     {
+      "id": "l2",
+      "show": "Three sieves stand on a tray. Holes: top 12 mm, middle 10 mm, bottom 4 mm. A steel ball is 8.5 mm wide. Everything gets a good shake.",
+      "a": "On the bottom sieve",
+      "no": {
+       "In the tray below": "wrong-layer",
+       "On the top sieve": "wrong-layer"
+      }
+     },
+     {
+      "id": "l3",
+      "show": "Three sieves stand on a tray. Holes: top 12 mm, middle 4 mm, bottom 3 mm. A round pebble is 2 mm wide. Everything gets a good shake.",
+      "a": "In the tray below",
+      "no": {
+       "On the bottom sieve": "wrong-layer",
+       "On the middle sieve": "wrong-layer"
+      }
+     },
+     {
+      "id": "l4",
+      "show": "Three sieves stand on a tray. Holes: top 15 mm, middle 3 mm, bottom 1 mm. A round pebble is 20 mm wide. Everything gets a good shake.",
+      "a": "On the top sieve",
+      "no": {
+       "On the middle sieve": "wrong-layer",
+       "In the tray below": "wrong-layer"
+      }
+     },
+     {
+      "id": "l5",
+      "show": "Three sieves stand on a tray. Holes: top 20 mm, middle 15 mm, bottom 8 mm. A foam ball is 18.5 mm wide. Everything gets a good shake.",
+      "a": "On the middle sieve",
+      "no": {
+       "On the top sieve": "wrong-layer",
+       "In the tray below": "wrong-layer"
+      }
+     },
+     {
+      "id": "l6",
+      "show": "Three sieves stand on a tray. Holes: top 6 mm, middle 2 mm, bottom 1 mm. A steel ball is 1.5 mm wide. Everything gets a good shake.",
+      "a": "On the bottom sieve",
+      "no": {
+       "In the tray below": "wrong-layer",
+       "On the middle sieve": "wrong-layer"
+      }
+     },
+     {
+      "id": "l7",
+      "show": "Three sieves stand on a tray. Holes: top 20 mm, middle 8 mm, bottom 5 mm. A foam ball is 3.5 mm wide. Everything gets a good shake.",
+      "a": "In the tray below",
+      "no": {
+       "On the bottom sieve": "wrong-layer",
+       "On the top sieve": "wrong-layer"
+      }
+     },
+     {
+      "id": "l8",
+      "show": "Three sieves stand on a tray. Holes: top 15 mm, middle 12 mm, bottom 8 mm. A clay ball is 19 mm wide. Everything gets a good shake.",
+      "a": "On the top sieve",
+      "no": {
+       "On the middle sieve": "wrong-layer",
+       "On the bottom sieve": "wrong-layer"
+      }
+     },
+     {
+      "id": "l9",
+      "show": "Three sieves stand on a tray. Holes: top 15 mm, middle 5 mm, bottom 3 mm. A foam ball is 10.5 mm wide. Everything gets a good shake.",
+      "a": "On the middle sieve",
+      "no": {
+       "On the bottom sieve": "wrong-layer",
+       "On the top sieve": "wrong-layer"
+      }
+     },
+     {
+      "id": "l10",
+      "show": "Three sieves stand on a tray. Holes: top 20 mm, middle 5 mm, bottom 4 mm. A round pebble is 4.5 mm wide. Everything gets a good shake.",
+      "a": "On the bottom sieve",
+      "no": {
+       "In the tray below": "wrong-layer",
+       "On the middle sieve": "wrong-layer"
+      }
+     },
+     {
+      "id": "l11",
+      "show": "Three sieves stand on a tray. Holes: top 20 mm, middle 10 mm, bottom 2 mm. A round pebble is 1 mm wide. Everything gets a good shake.",
+      "a": "In the tray below",
+      "no": {
+       "On the bottom sieve": "wrong-layer",
+       "On the top sieve": "wrong-layer"
+      }
+     },
+     {
+      "id": "l12",
+      "show": "Three sieves stand on a tray. Holes: top 8 mm, middle 5 mm, bottom 1 mm. A round pebble is 15 mm wide. Everything gets a good shake.",
+      "a": "On the top sieve",
+      "no": {
+       "On the middle sieve": "wrong-layer",
+       "On the bottom sieve": "wrong-layer"
+      }
+     },
+     {
+      "id": "l13",
+      "show": "Three sieves stand on a tray. Holes: top 15 mm, middle 8 mm, bottom 6 mm. A clay ball is 12.5 mm wide. Everything gets a good shake.",
+      "a": "On the middle sieve",
+      "no": {
+       "On the bottom sieve": "wrong-layer",
+       "On the top sieve": "wrong-layer"
+      }
+     },
+     {
+      "id": "l14",
+      "show": "Three sieves stand on a tray. Holes: top 20 mm, middle 5 mm, bottom 1 mm. A round pebble is 1.5 mm wide. Everything gets a good shake.",
+      "a": "On the bottom sieve",
+      "no": {
+       "On the middle sieve": "wrong-layer",
+       "On the top sieve": "wrong-layer"
+      }
+     },
+     {
+      "id": "l15",
+      "show": "Three sieves stand on a tray. Holes: top 8 mm, middle 5 mm, bottom 4 mm. A clay ball is 2.5 mm wide. Everything gets a good shake.",
+      "a": "In the tray below",
+      "no": {
+       "On the bottom sieve": "wrong-layer",
+       "On the middle sieve": "wrong-layer"
+      }
+     },
+     {
+      "id": "l16",
+      "show": "Three sieves stand on a tray. Holes: top 20 mm, middle 15 mm, bottom 6 mm. A steel ball is 22.5 mm wide. Everything gets a good shake.",
+      "a": "On the top sieve",
+      "no": {
+       "On the middle sieve": "wrong-layer",
+       "In the tray below": "wrong-layer"
+      }
+     },
+     {
+      "id": "l17",
+      "show": "Three sieves stand on a tray. Holes: top 20 mm, middle 12 mm, bottom 8 mm. A foam ball is 13 mm wide. Everything gets a good shake.",
+      "a": "On the middle sieve",
+      "no": {
+       "On the top sieve": "wrong-layer",
+       "On the bottom sieve": "wrong-layer"
+      }
+     },
+     {
+      "id": "l18",
+      "show": "Three sieves stand on a tray. Holes: top 8 mm, middle 5 mm, bottom 4 mm. A clay ball is 4.5 mm wide. Everything gets a good shake.",
+      "a": "On the bottom sieve",
+      "no": {
+       "On the middle sieve": "wrong-layer",
+       "On the top sieve": "wrong-layer"
+      }
+     },
+     {
+      "id": "l19",
+      "show": "Three sieves stand on a tray. Holes: top 12 mm, middle 6 mm, bottom 1 mm. A foam ball is 0.5 mm wide. Everything gets a good shake.",
+      "a": "In the tray below",
+      "no": {
+       "On the bottom sieve": "wrong-layer",
+       "On the top sieve": "wrong-layer"
+      }
+     },
+     {
+      "id": "l20",
+      "show": "Three sieves stand on a tray. Holes: top 15 mm, middle 8 mm, bottom 3 mm. A clay ball is 16 mm wide. Everything gets a good shake.",
+      "a": "On the top sieve",
+      "no": {
+       "On the middle sieve": "wrong-layer",
+       "In the tray below": "wrong-layer"
+      }
+     },
+     {
+      "id": "l21",
+      "show": "Three sieves stand on a tray. Holes: top 20 mm, middle 6 mm, bottom 5 mm. A steel ball is 18 mm wide. Everything gets a good shake.",
+      "a": "On the middle sieve",
+      "no": {
+       "On the bottom sieve": "wrong-layer",
+       "In the tray below": "wrong-layer"
+      }
+     },
+     {
+      "id": "l22",
+      "show": "Three sieves stand on a tray. Holes: top 20 mm, middle 6 mm, bottom 1 mm. A steel ball is 3.5 mm wide. Everything gets a good shake.",
+      "a": "On the bottom sieve",
+      "no": {
+       "In the tray below": "wrong-layer",
+       "On the top sieve": "wrong-layer"
+      }
+     },
+     {
+      "id": "l23",
+      "show": "Three sieves stand on a tray. Holes: top 20 mm, middle 6 mm, bottom 3 mm. A clay ball is 1.5 mm wide. Everything gets a good shake.",
+      "a": "In the tray below",
+      "no": {
+       "On the bottom sieve": "wrong-layer",
+       "On the top sieve": "wrong-layer"
+      }
+     },
+     {
+      "id": "l24",
+      "show": "Three sieves stand on a tray. Holes: top 8 mm, middle 5 mm, bottom 2 mm. A foam ball is 8.5 mm wide. Everything gets a good shake.",
+      "a": "On the top sieve",
+      "no": {
+       "On the middle sieve": "wrong-layer",
+       "On the bottom sieve": "wrong-layer"
+      }
+     },
+     {
+      "id": "l25",
+      "show": "Three sieves stand on a tray. Holes: top 12 mm, middle 5 mm, bottom 4 mm. A clay ball is 10.5 mm wide. Everything gets a good shake.",
+      "a": "On the middle sieve",
+      "no": {
+       "On the bottom sieve": "wrong-layer",
+       "In the tray below": "wrong-layer"
+      }
+     },
+     {
+      "id": "l26",
+      "show": "Three sieves stand on a tray. Holes: top 8 mm, middle 3 mm, bottom 2 mm. A foam ball is 2.5 mm wide. Everything gets a good shake.",
+      "a": "On the bottom sieve",
+      "no": {
+       "In the tray below": "wrong-layer",
+       "On the top sieve": "wrong-layer"
+      }
+     },
+     {
+      "id": "l27",
+      "show": "Three sieves stand on a tray. Holes: top 20 mm, middle 10 mm, bottom 4 mm. A round seed is 3.5 mm wide. Everything gets a good shake.",
+      "a": "In the tray below",
+      "no": {
+       "On the bottom sieve": "wrong-layer",
+       "On the middle sieve": "wrong-layer"
+      }
+     },
+     {
+      "id": "l28",
+      "show": "Three sieves stand on a tray. Holes: top 20 mm, middle 10 mm, bottom 4 mm. A round seed is 24.5 mm wide. Everything gets a good shake.",
+      "a": "On the top sieve",
+      "no": {
+       "On the middle sieve": "wrong-layer",
+       "On the bottom sieve": "wrong-layer"
+      }
+     },
+     {
+      "id": "l29",
+      "show": "Three sieves stand on a tray. Holes: top 12 mm, middle 6 mm, bottom 4 mm. A round seed is 11 mm wide. Everything gets a good shake.",
+      "a": "On the middle sieve",
+      "no": {
+       "On the top sieve": "wrong-layer",
+       "In the tray below": "wrong-layer"
+      }
+     },
+     {
+      "id": "l30",
+      "show": "Three sieves stand on a tray. Holes: top 20 mm, middle 6 mm, bottom 2 mm. A round seed is 4.5 mm wide. Everything gets a good shake.",
+      "a": "On the bottom sieve",
+      "no": {
+       "In the tray below": "wrong-layer",
+       "On the top sieve": "wrong-layer"
+      }
+     },
+     {
+      "id": "l31",
+      "show": "Three sieves stand on a tray. Holes: top 12 mm, middle 10 mm, bottom 5 mm. A steel ball is 3 mm wide. Everything gets a good shake.",
+      "a": "In the tray below",
+      "no": {
+       "On the bottom sieve": "wrong-layer",
+       "On the top sieve": "wrong-layer"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "plan-the-parting",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "pln",
+    "items": [
+     {
+      "id": "three",
+      "show": "Iron nails, small stones as big as the nails, and fine sand are mixed.",
+      "a": "Sieve, then magnet",
+      "no": {
+       "Sieve, then sieve again": "sieve-for-equal-size",
+       "Magnet, and nothing else": "misses-the-easy-way",
+       "Magnet, twice": "other-guess"
+      }
+     },
+     {
+      "id": "weight",
+      "show": "A light foam ball and a heavy small steel bead go onto a sieve. Only the bead falls through.",
+      "a": "It is smaller than the hole.",
+      "no": {
+       "It is heavier than the foam ball.": "sieve-by-weight",
+       "Metal always goes through a sieve.": "sieve-by-weight"
+      }
+     },
+     {
+      "id": "hole",
+      "show": "Rice is 2 mm thick, beans are 8 mm thick.",
+      "a": "5 mm",
+      "no": {
+       "1 mm": "wrong-layer",
+       "10 mm": "wrong-layer"
+      }
+     },
+     {
+      "id": "small",
+      "show": "A cook sieves flour. Little lumps stay on the mesh.",
+      "a": "They are bigger.",
+      "no": {
+       "They are heavier flour.": "sieve-by-weight",
+       "They are made of iron.": "other-guess",
+       "They are wet.": "other-guess"
+      }
+     },
+     {
+      "id": "salty",
+      "show": "Sea water runs through a very fine sieve.",
+      "a": "Yes, all of it",
+      "no": {
+       "No, the salt stays in the sieve": "sieve-for-dissolved",
+       "Only half as salty": "sieve-for-dissolved"
+      }
+     },
+     {
+      "id": "foil",
+      "show": "Bits of foil and bits of steel wire lie in a box. A magnet goes over them.",
+      "a": "The foil",
+      "no": {
+       "Nothing, both are metal": "magnet-for-all-metal",
+       "The steel wire": "magnet-for-all-metal"
+      }
+     },
+     {
+      "id": "center",
+      "show": "At a recycling center cans go by on a belt under a big magnet.",
+      "a": "Steel cans",
+      "no": {
+       "Aluminum cans": "magnet-for-all-metal",
+       "All the cans": "magnet-for-all-metal"
+      }
+     },
+     {
+      "id": "same",
+      "show": "Sand and iron powder are equally fine.",
+      "a": "Both fall through, or both stay.",
+      "no": {
+       "A sieve works only with wet things.": "other-guess",
+       "Iron is too heavy for a sieve.": "sieve-by-weight"
+      }
+     },
+     {
+      "id": "plastic",
+      "show": "A magnet in a plastic bag is moved through a mix of clips and rice. Then somebody turns the bag inside out over a bowl.",
+      "a": "The clips drop off when it is gone.",
+      "no": {
+       "The magnet pulls harder through plastic.": "other-guess",
+       "The rice sticks to a magnet with no bag.": "other-guess"
+      }
+     },
+     {
+      "id": "back",
+      "show": "You shake sand and pebbles together for an hour.",
+      "a": "Yes, each has kept its size.",
+      "no": {
+       "No, after an hour they are one thing.": "mixed-forever",
+       "Only if you add water and heat them.": "mixed-forever",
+       "No, never.": "other-guess"
+      }
+     },
+     {
+      "id": "order",
+      "show": "Pebbles 9 mm, beans 6 mm and rice 2 mm are mixed. You have a sieve with 7 mm holes and one with 4 mm.",
+      "a": "The one with 7 mm holes",
+      "no": {
+       "The one with 4 mm holes": "wrong-layer",
+       "It makes no difference at all": "wrong-layer",
+       "Neither one": "other-guess"
+      }
+     },
+     {
+      "id": "cork",
+      "show": "Cork bits and stones of one size are mixed. You have a tub of water.",
+      "a": "One floats, one sinks.",
+      "no": {
+       "One is bigger than the other.": "sieve-for-equal-size",
+       "One is pulled by a magnet.": "magnet-for-all-metal"
+      }
+     },
+     {
+      "id": "tea",
+      "show": "Tea leaves swim in the pot. The tea runs through a strainer into the cup.",
+      "a": "Water with the tea color",
+      "no": {
+       "Only water, clear as glass": "sieve-for-dissolved",
+       "The leaves, without water": "other-guess"
+      }
+     },
+     {
+      "id": "gold",
+      "show": "A box holds brass keys and copper coins. Somebody brings a strong magnet.",
+      "a": "Neither of them",
+      "no": {
+       "Only the brass keys": "magnet-for-all-metal",
+       "All of it": "magnet-for-all-metal"
+      }
+     },
+     {
+      "id": "garden",
+      "show": "A gardener shakes soil through a wire mesh. Stones stay on top, and so does a dry, light leaf.",
+      "a": "It is wider than the holes.",
+      "no": {
+       "It is lighter than the soil.": "sieve-by-weight",
+       "It clings to the stones.": "other-guess"
+      }
+     },
+     {
+      "id": "swap",
+      "show": "Steel clips, beans and salt are mixed. Somebody uses first the magnet, then the sieve.",
+      "a": "Yes: clips come out, then the salt falls through.",
+      "no": {
+       "No, a sieve must always be first.": "misses-the-easy-way",
+       "No, three things stay mixed.": "mixed-forever"
+      }
+     },
+     {
+      "id": "marbles",
+      "show": "Green and white glass marbles of one size are mixed.",
+      "a": "Your eyes and hands, as the colors differ",
+      "no": {
+       "A sieve with the right holes": "sieve-for-equal-size",
+       "A magnet, if it is strong": "magnet-for-all-metal"
+      }
+     },
+     {
+      "id": "four",
+      "show": "A sieve has holes of 4 mm. Round beads of 3 mm and of 5 mm go on it.",
+      "a": "The beads that are 3 mm wide, and only those",
+      "no": {
+       "The heavy beads of both sizes": "sieve-by-weight",
+       "The beads that are 5 mm wide": "wrong-layer"
+      }
+     },
+     {
+      "id": "water",
+      "show": "Sand and salt are equally fine. Somebody stirs the mix into water.",
+      "a": "It dissolves the salt and leaves the sand.",
+      "no": {
+       "It dissolves the sand and the salt.": "sieve-for-dissolved",
+       "It turns them into one new thing.": "mixed-forever"
+      }
+     },
+     {
+      "id": "shake",
+      "show": "Some rice still lies on the sieve, though each grain is smaller than the holes.",
+      "a": "Shake longer, so that each grain finds a hole",
+      "no": {
+       "Press a weight on the rice": "sieve-by-weight",
+       "Hold a magnet under the sieve": "magnet-for-all-metal"
+      }
+     },
+     {
+      "id": "mesh",
+      "show": "Coarse sand and fine sand both fall through a mesh.",
+      "a": "One with smaller holes than this one",
+      "no": {
+       "One with much wider holes": "wrong-layer",
+       "One made of heavier wire": "sieve-by-weight"
+      }
+     },
+     {
+      "id": "three2",
+      "show": "Bits of copper, aluminum and iron lie in a box, all equally big.",
+      "a": "The iron bits; the other two stay behind",
+      "no": {
+       "All three, since all are metal": "magnet-for-all-metal",
+       "The heaviest of the three": "other-guess"
+      }
+     },
+     {
+      "id": "ask",
+      "show": "You have a mixture and do not know yet which tool to take.",
+      "a": "In what are the parts different from each other?",
+      "no": {
+       "Which of my tools is the strongest one?": "other-guess",
+       "Which of the parts weighs the most?": "sieve-by-weight"
+      }
+     },
+     {
+      "id": "stack",
+      "show": "You have a sieve with wide holes and one with fine holes. You want to sort gravel into three sizes at once.",
+      "a": "The wide holes above, and the fine ones below",
+      "no": {
+       "The fine holes above the wide ones": "wrong-layer",
+       "It does not matter at all": "wrong-layer"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "two-steps-three-parts",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mix": "steel paper clips, dry beans and salt",
+      "way": "the sieve lets the salt through; then the magnet takes the clips from the beans"
+     },
+     {
+      "mix": "steel paper clips, big dry pasta and rice",
+      "way": "a colander with holes for the rice; then the magnet takes the clips"
+     },
+     {
+      "mix": "steel paper clips, bits of foil folded small and sugar",
+      "way": "the sieve lets the sugar through; the magnet takes the clips and leaves the foil"
+     }
+    ]
+   },
+   "materials": "a bowl with a mixture of {mix} | one magnet in one piece, too big to swallow, in a small zip bag of its own | a kitchen sieve or colander | plates | paper and pencil",
+   "setup": "you mix it; your child writes the plan first: step, tool, what it uses",
+   "ask": "say: I want all three back, each on its own plate | ask first: in what do they differ: size, iron, floating? | your child follows the plan | one way: {way} | ask: would the other order work too? | then: how many pieces went astray? count them, or weigh each part",
+   "watch": [
+    {
+     "see": "names the difference before the tool",
+     "means": "plans like a scientist",
+     "next": "ask for a mixture that your two tools could not part"
+    },
+    {
+     "see": "begins to pick by hand",
+     "means": "it does work",
+     "next": "ask: and if it were a whole truck?"
+    },
+    {
+     "see": "uses the sieve and everything stays or falls through",
+     "means": "the holes do not fit",
+     "next": "ask: how big must the holes be? is there another sieve in the kitchen?"
+    },
+    {
+     "see": "wants the magnet to take the foil",
+     "means": "metal and magnet go together in the mind",
+     "next": "try it, then write a rule"
+    }
+   ],
+   "safety": "small magnets are dangerous when swallowed: two or more can pull together through the gut and tear it | use only magnets too big to swallow, in one piece, with nothing that can come loose; never magnet balls or a magnet out of a broken toy | count them before and after, then put them out of reach | swallowed, or maybe swallowed, even one: emergency room at once, do not wait for signs; say there that it may be a magnet; nothing to eat or drink, do not make child vomit; Poison Help 1-800-222-1222; 911 if child has trouble breathing | keep magnets away from a pacemaker or other medical device, and from bank cards | keep the magnet off phones, screens and watches | clips, beans, pasta and beads: choking risk for a child under 3 or one who mouths things; count them before and after | beans swell in a nose or ear: do not poke, get medical help at once | the zip bag is put away right after: no plastic bag near a face | test food is thrown away, not eaten | no loose iron powder: it gets into eyes"
+  },
+  {
+   "id": "build-a-sieve",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mix": "dry rice and dry beans",
+      "small": "rice",
+      "big": "the beans"
+     },
+     {
+      "mix": "dry lentils and big dry pasta",
+      "small": "lentils",
+      "big": "the pasta"
+     },
+     {
+      "mix": "dry rice and dry chickpeas",
+      "small": "the rice",
+      "big": "the chickpeas"
+     }
+    ]
+   },
+   "materials": "two paper or plastic cups or a sheet of thin card | a ruler | {mix} | a tray",
+   "setup": "your child measures five pieces of each kind with the ruler and draws a hole of the size it wants; you make the holes, all of one size, while your child keeps the hands away",
+   "ask": "ask before: how wide must a hole be, so that it lets {small} through and holds {big} back? say it in millimeters | shake over the tray | count: how many are in the wrong place? | ask: what will you change, the size or the number of holes? | build it once more, better | ask: does it go faster with more holes?",
+   "watch": [
+    {
+     "see": "chooses a size between the two",
+     "means": "has the idea",
+     "next": "ask: nearer to the small one or to the big one? why?"
+    },
+    {
+     "see": "makes the hole just as wide as the small piece",
+     "means": "it seems to fit",
+     "next": "try it: they get stuck; ask why"
+    },
+    {
+     "see": "some small ones stay on top",
+     "means": "they need shaking and time",
+     "next": "ask: how long must you shake? count to twenty"
+    },
+    {
+     "see": "some big ones fall through",
+     "means": "thin side first, or a torn hole",
+     "next": "ask: which side of the bean did you measure?"
+    }
+   ],
+   "safety": "you make the holes with a sharp pencil or scissors, on a table, away from hands | beans, pasta, rice and beads: choking risk for a child under 3 or one who mouths things; count them before and after | beans swell in a nose or ear: do not poke, get medical help at once"
+  },
+  {
+   "id": "nobody-can-part-this",
+   "can": "explain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mix": "sugar and sand, equally fine",
+      "way": "stir into water: the sugar dissolves, the sand does not; filter it"
+     },
+     {
+      "mix": "wooden beads and glass beads of one size",
+      "way": "put them in water: wood floats, glass sinks"
+     },
+     {
+      "mix": "red and yellow bottle caps",
+      "way": "sort by color, with the eyes or with a camera"
+     },
+     {
+      "mix": "marbles and dice of the same width",
+      "way": "tilt the tray: marbles roll, dice stay"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say: I have mixed {mix}. magnet and sieve are no help",
+   "ask": "ask: why does the magnet not help? why not the sieve? | ask: in what do the two differ all the same? | one way: {way} | then your child invents a mixture for you that is harder still, and must know an answer",
+   "watch": [
+    {
+     "see": "looks for another property: floating, dissolving, color, shape",
+     "means": "has the main idea",
+     "next": "ask: which way would a machine use?"
+    },
+    {
+     "see": "says it is impossible",
+     "means": "it looks so",
+     "next": "ask: how do you, with your eyes, tell the two apart?"
+    },
+    {
+     "see": "finds a way that is not on my list",
+     "means": "very good",
+     "next": "think together: would it work with a bucketful?"
+    },
+    {
+     "see": "uses a stronger magnet",
+     "means": "thinks strength helps",
+     "next": "ask: is there any iron in it?"
+    }
+   ],
+   "safety": "talk and drawing only: nobody mixes cleaners or medicines, not even as an idea to try; bleach with another cleaner makes poison gas"
+  }
+ ],
+ "left_out": {
+  "filter and evaporate": "in separating-mixtures-filtering-evaporating",
+  "salt and sand": "in pure-substances-and-mixtures"
+ },
+ "sources": [
+  "https://terpconnect.umd.edu/~wbreslyn/magnets/is-nickel-magnetic.html",
+  "https://edu.rsc.org/cpd/mixtures-and-solutions/3008735.article (opened by an earlier research step for pure-substances-and-mixtures)",
+  "https://en.wikipedia.org/wiki/Materials_recovery_facility"
+ ]
+}

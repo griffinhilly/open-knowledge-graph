@@ -80,12 +80,16 @@ Stuck? Go backward one link at a time, and say because at each step.
 
 ## Explainer
 
-You have learned about if-then statements — connections between a condition and a result. Now imagine linking several if-then statements end to end, where the result of one becomes the condition for the next. That is a **cause-and-effect chain**.
+You know if-then steps. If one thing happens, then another thing happens. Now put some of these steps in a row. What happens in one step starts the next one. That is a **cause-and-effect chain**.
 
-Here is an example from everyday life. If you leave the fridge open, the food gets warm. If the food gets warm, it spoils. If the food spoils, you have to throw it away. The chain: leaving the fridge open → food gets warm → food spoils → throw it away. Notice how the final outcome (throwing away food) is far removed from the initial cause (leaving the fridge open). Without the chain, you might not see the connection. With the chain, the logic is clear.
+Here is an example. You leave the fridge open. So the food gets warm. So the food spoils. So you have to throw it away.
 
-Each link is an if-then step. Close the fridge before the food gets warm, and the chain is broken: nothing has to be thrown away. So you can help at any link, not only at the first. But look for a second cause, too. Food can also spoil because it is too old.
+Look how far the end is from the start. An open fridge and food in the trash may not seem to belong together. The chain shows how they do.
 
-Cause-and-effect chains also teach you to look beyond the obvious. When the floor is dirty, you might blame the person who tracked mud inside. But the chain might be: it rained → the yard got muddy → the dog ran through the mud → the dog came inside → the floor got dirty. The "cause" of the dirty floor is not just the dog — it is a chain of events starting with rain. Tracing the full chain gives you a deeper understanding than stopping at the most recent cause.
+You can break a chain. Close the fridge before the food gets warm, and nothing has to be thrown away. So you can help at any link, not only at the first one. But look for a second cause, too. Food can also spoil because it is too old.
 
-One important warning: just because events happen in sequence does not mean they are causally connected. The rooster crows, then the sun rises — but the rooster does not cause the sunrise. A real cause-and-effect chain requires a **mechanism** — a logical reason why each event leads to the next. Building the habit of asking "why does A lead to B?" — not just "does A come before B?" — is the difference between logical reasoning and superstition.
+Look back past the last step. The floor is dirty. Did the dog do it? Think of the whole chain. It rained. So the yard got muddy. The dog ran through the mud. Then it came inside. So the floor got dirty. The chain starts with the rain.
+
+Be careful. One thing can come before another and not cause it. The rooster crows, and then the sun rises. But the rooster does not make the sun rise.
+
+So do not only ask, "Did this come first?" Ask, "How does this make that happen?"

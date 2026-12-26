@@ -1,0 +1,101 @@
+{
+ "title": "Times and divided by 10, 100 and 1,000",
+ "intro": "Your child is learning that the digits of a number move places when you multiply or divide by 10, 100 or 1,000.",
+ "errors": {
+  "one-place-off": {
+   "means": "The answer is ten times too large or too small. Your child may have moved one place too many or too few.",
+   "next": "Say what each digit is worth before and after."
+  },
+  "two-places-off": {
+   "means": "The digits are moved two places too far or not far enough. Your child may not count the zeros.",
+   "next": "Count the zeros of 10, 100 or 1,000: one place for each."
+  },
+  "goes-the-wrong-way": {
+   "means": "The digits are moved the wrong way. Your child may not ask first whether the number gets larger or smaller.",
+   "next": "Ask, \"Will it be more or less than before?\""
+  },
+  "writes-zeros-at-the-end": {
+   "means": "The answer has zeros written at the end, such as 3.4700 for 3.47 × 100. Your child may use the rule for whole numbers.",
+   "next": "Ask, \"Is 3.4700 more than 3.47?\""
+  },
+  "adds-instead": {
+   "means": "The number 100 gets added. Your child may see the sign and work too fast.",
+   "next": "Ask, \"A hundred of them, or a hundred more?\""
+  }
+ },
+ "tasks": {
+  "times-and-divided": {
+   "title": "Times and divided",
+   "about": "This checks whether your child can multiply and divide by 10, 100 and 1,000."
+  },
+  "what-was-done-to-it": {
+   "title": "What was done",
+   "about": "This checks whether your child can tell what was done to one number to get another."
+  },
+  "slide-the-digits": {
+   "title": "Slide the digits",
+   "materials": "Paper, a pencil and small paper slips.",
+   "setup": "Draw seven columns: thousands, hundreds, tens, ones, tenths, hundredths, thousandths. Draw a thick point between ones and tenths that never moves. Write each digit of {n} on a slip and lay the slips in their columns.",
+   "say": "Say, \"Now {m1}. Slide all the digits together.\" Ask, \"How far, and which way? Why? Which columns need a zero?\" Read the new number. Then say, \"From there, {m2}.\" Answer: {r1}, then {r2}. Ask, \"What could you do in one step to get from the start to the end?\" Answer: {s}.",
+   "watch": [
+    {
+     "see": "Asks first whether it gets larger or smaller.",
+     "means": "That is a good habit.",
+     "next": "Ask, \"What would two slides to the left do?\""
+    },
+    {
+     "see": "Moves the point and not the digits.",
+     "means": "The result is the same.",
+     "next": "Ask, \"What is this digit worth now, and before?\""
+    },
+    {
+     "see": "Slides only the first digit.",
+     "means": "Your child may see single digits and not the number.",
+     "next": "Push all the slips with a ruler."
+    },
+    {
+     "see": "Leaves a column empty between a digit and the point.",
+     "means": "That place needs a zero.",
+     "next": "Read it aloud and ask, \"What would be missing?\""
+    }
+   ],
+   "safety": "Small slips are a choking risk for a child under 3 or one who mouths things."
+  },
+  "there-and-back-again": {
+   "title": "True or not",
+   "materials": "Paper and a pencil.",
+   "setup": "Get ready to read it out as if you had heard it somewhere.",
+   "say": "Say, \"Somebody says: {says}\" Ask, \"Is that so? Try it out on paper.\" Answer: {a}. Then your child makes up one for you, right or wrong.",
+   "watch": [
+    {
+     "see": "Tries it on a number of their own.",
+     "means": "Your child may have a way to check.",
+     "next": "Ask, \"Does it work for 0.07 too?\""
+    },
+    {
+     "see": "Answers yes or no without a reason.",
+     "means": "It could be luck, with only two answers.",
+     "next": "Ask, \"How would you show it to somebody who does not believe you?\""
+    },
+    {
+     "see": "Is not sure which way.",
+     "means": "This is common.",
+     "next": "Ask, \"Will it be more or less than at the start?\""
+    },
+    {
+     "see": "Says that every shift needs a zero.",
+     "means": "A zero is needed only where a place stays empty.",
+     "next": "Write it into the chart."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "ten.times": "How much is it? Tap one. Then tap the check mark.",
+  "ten.times.why": "Every digit moves left, one place for each zero of 10, 100 or 1,000, so the number gets larger. An empty place before the point gets a zero. For example, 3.47 × 100 = 347. 10¹ is 10, 10² is 100 and 10³ is 1,000.",
+  "ten.over": "How much is it? Tap one. Then tap the check mark.",
+  "ten.over.why": "Every digit moves right, one place for each zero of 10, 100 or 1,000, so the number gets smaller. An empty place after the point gets a zero. For example, 36.5 ÷ 100 = 0.365. 10¹ is 10, 10² is 100 and 10³ is 1,000.",
+  "ten.did": "What was done to the first number to get the second? Tap one. Then tap the check mark.",
+  "ten.did.why": "Larger means times, and smaller means divided. Count how many places the digits moved: 1 place is 10, 2 places are 100, 3 places are 1,000."
+ }
+}

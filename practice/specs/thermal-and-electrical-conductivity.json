@@ -1,0 +1,880 @@
+{
+ "topic": "thermal-and-electrical-conductivity",
+ "understand": {
+  "two": "a conductor lets something through easily, an insulator hardly; say of what: heat or electricity",
+  "metal": "metals let both through well; plastic, rubber, dry wood, wool and foam let hardly any of both through",
+  "job": "makers put both side by side: metal where it should go through, plastic or wood where it should not",
+  "not_make": "a conductor does not make heat or electricity, and an insulator does not make warmth: both only decide how fast it passes",
+  "slow": "no insulator stops heat for good; it only slows it",
+  "air": "still air is one of the best insulators; foam, wool and feathers work because they hold air",
+  "odd": "a few materials go their own way: diamond lets heat through better than copper does, and electricity hardly at all",
+  "outlet": "with electricity from an outlet nobody tests anything: it can kill"
+ },
+ "can": {
+  "job": {
+   "claim": "transfer",
+   "does": "says for each part what it lets through or holds back"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "explains a design, a feeling or a test with letting through and holding back"
+  },
+  "draw": {
+   "claim": "transfer",
+   "does": "finds conductor and insulator side by side and says why each is there"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "runs a fair test of insulators with cold water"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "chooses materials for a design and defends them"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "ask: what made you choose that one?"
+  },
+  "other-guess": {
+   "looks": "picks an answer that does not fit the story",
+   "suggests": "may be a guess, or a word that is new",
+   "next": "ask: which words in the story helped you?"
+  },
+  "heat-or-current": {
+   "looks": "names the other one: heat for electricity or the other way round",
+   "suggests": "both use the word conductor",
+   "next": "ask: what must get through here, or stay away?"
+  },
+  "through-or-stop": {
+   "looks": "says it lets through where it should hold back, or the other way round",
+   "suggests": "looks at the thing and not at the job of the part",
+   "next": "ask: what would go wrong if this part were made of the opposite?"
+  },
+  "makes-warmth": {
+   "looks": "thinks an insulator makes warmth, or a conductor makes electricity",
+   "suggests": "a coat feels warm",
+   "next": "put a thermometer in an empty mitten"
+  },
+  "stops-for-ever": {
+   "looks": "thinks an insulator stops heat completely",
+   "suggests": "a thermos seems to do so",
+   "next": "ask: how is the drink the next day?"
+  },
+  "only-warm-things": {
+   "looks": "thinks insulators are only for keeping things warm",
+   "suggests": "blankets and coats come to mind",
+   "next": "ask: why is a cooler made of foam?"
+  },
+  "metal-is-cold": {
+   "looks": "takes metal for colder than wood in the same room",
+   "suggests": "it feels colder",
+   "next": "measure both with one thermometer"
+  },
+  "risks-it": {
+   "looks": "would try something out near an outlet, a cord or a hot pan",
+   "suggests": "curious",
+   "next": "say: never; tell a grown-up; that electricity can kill"
+  }
+ },
+ "lines": {
+  "part": "what is the job of this part?",
+  "part.hc": "metal passes heat on quickly, and here that is wanted",
+  "part.hi": "the stuff, or the air in it, passes heat on only slowly",
+  "part.ec": "metal lets electricity through easily, and here that is wanted",
+  "part.ei": "plastic, rubber, glass and china let hardly any electricity through",
+  "part.r1": "the gas between the panes passes heat on only slowly",
+  "bth.cooler": "how can it do both?",
+  "bth.cooler.why": "heat goes from warm to cool; foam slows it, whichever way it goes",
+  "bth.bench": "what does a thermometer show?",
+  "bth.bench.why": "metal only feels colder, as it takes warmth away from your hand faster",
+  "bth.cord": "what do you do?",
+  "bth.cord.why": "the coat was what held the electricity back; it can kill",
+  "bth.thermos": "how is it the next evening?",
+  "bth.thermos.why": "an insulator slows heat; it does not stop it",
+  "bth.pan": "why not wood for both?",
+  "bth.pan.why": "the bottom should let heat through, the handle should not; and wood would burn",
+  "bth.wool": "what does most of the work?",
+  "bth.wool.why": "still air passes heat on very slowly",
+  "bth.diamond": "what do we learn?",
+  "bth.diamond.why": "for metals they go together; diamond is a famous exception",
+  "bth.bulb": "what should she use?",
+  "bth.bulb.why": "electricity needs a conductor all the way round",
+  "bth.window": "why?",
+  "bth.window.why": "still air is a better insulator than glass",
+  "bth.chip": "what is the block for?",
+  "bth.chip.why": "the metal takes the heat from the chip to the air",
+  "bth.make": "what is wrong?",
+  "bth.make.why": "the electricity comes from a battery or a power plant",
+  "bth.mug": "why does that work so well?",
+  "bth.mug.why": "an empty gap has nothing in it that could pass the heat along",
+  "bth.kettle": "Which two jobs does it do?",
+  "bth.kettle.why": "Plastic is an insulator for both.",
+  "bth.coats": "What do the two coats have in common?",
+  "bth.coats.why": "One holds electricity back, the other slows heat.",
+  "bth.iron": "What would a metal handle do?",
+  "bth.iron.why": "Metal passes heat on quickly. Plastic slows it.",
+  "bth.flask": "What do you say?",
+  "bth.flask.why": "It keeps cold drinks cold, too.",
+  "bth.mitt": "What do you tell him?",
+  "bth.mitt.why": "A mitt is made for heat. Electricity from an outlet can kill.",
+  "bth.days": "How is the milk at the end?",
+  "bth.days.why": "An insulator slows heat. It never stops it for good.",
+  "bth.copper": "Why is copper good for both?",
+  "bth.copper.why": "Most metals are conductors of both.",
+  "bth.pole": "What is their job?",
+  "bth.pole.why": "Glass is an insulator. Nobody climbs a tower.",
+  "bth.ofwhat": "What do you ask?",
+  "bth.ofwhat.why": "Diamond lets heat through very well, and electricity hardly at all.",
+  "bth.cups": "Which one do you take?",
+  "bth.cups.why": "Still air in foam is a very good insulator.",
+  "bth.body": "What if the body were metal as well?",
+  "bth.body.why": "The body must hold electricity back, so it is an insulator.",
+  "bth.peas": "What does the foam do?",
+  "bth.peas.why": "Heat goes from the warm air to the cold peas. Foam slows it."
+ },
+ "tasks": [
+  {
+   "id": "what-is-this-part-for",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "part",
+    "groups": {
+     "hc": "to let heat through",
+     "hi": "to slow heat down",
+     "ec": "to let electricity through",
+     "ei": "to hold electricity back"
+    },
+    "items": [
+     {
+      "t": "The metal bottom of a soup pot",
+      "g": "hc",
+      "e": {
+       "hi": "through-or-stop",
+       "ec": "heat-or-current",
+       "ei": "wrong-group"
+      }
+     },
+     {
+      "t": "The metal plate under a clothes iron",
+      "g": "hc",
+      "e": {
+       "hi": "through-or-stop",
+       "ec": "heat-or-current",
+       "ei": "wrong-group"
+      }
+     },
+     {
+      "t": "The metal ribs of a room radiator",
+      "g": "hc",
+      "e": {
+       "hi": "through-or-stop",
+       "ec": "heat-or-current",
+       "ei": "wrong-group"
+      }
+     },
+     {
+      "t": "The metal tray that is made to thaw frozen fish",
+      "g": "hc",
+      "e": {
+       "hi": "through-or-stop",
+       "ec": "heat-or-current",
+       "ei": "wrong-group"
+      }
+     },
+     {
+      "t": "The thin metal tip of a cooking thermometer",
+      "g": "hc",
+      "e": {
+       "hi": "through-or-stop",
+       "ec": "heat-or-current",
+       "ei": "wrong-group"
+      }
+     },
+     {
+      "t": "The metal block that carries warmth away from a computer chip",
+      "g": "hc",
+      "e": {
+       "hi": "through-or-stop",
+       "ec": "heat-or-current",
+       "ei": "wrong-group"
+      }
+     },
+     {
+      "t": "The metal wall between ice water and juice in a drink cooler",
+      "g": "hc",
+      "e": {
+       "hi": "through-or-stop",
+       "ec": "heat-or-current",
+       "ei": "wrong-group"
+      }
+     },
+     {
+      "t": "The metal pan in a waffle maker",
+      "g": "hc",
+      "e": {
+       "hi": "through-or-stop",
+       "ec": "heat-or-current",
+       "ei": "wrong-group"
+      }
+     },
+     {
+      "t": "The wooden handle of a pan",
+      "g": "hi",
+      "e": {
+       "hc": "through-or-stop",
+       "ei": "heat-or-current",
+       "ec": "wrong-group"
+      }
+     },
+     {
+      "t": "The wool in a winter hat",
+      "g": "hi",
+      "e": {
+       "hc": "through-or-stop",
+       "ei": "heat-or-current",
+       "ec": "wrong-group"
+      }
+     },
+     {
+      "t": "The foam in the walls of a picnic cooler",
+      "g": "hi",
+      "e": {
+       "hc": "through-or-stop",
+       "ei": "heat-or-current",
+       "ec": "wrong-group"
+      }
+     },
+     {
+      "t": "The thick cloth of an oven mitt",
+      "g": "hi",
+      "e": {
+       "hc": "through-or-stop",
+       "ei": "heat-or-current",
+       "ec": "wrong-group"
+      }
+     },
+     {
+      "t": "The cardboard sleeve on a paper cup of cocoa",
+      "g": "hi",
+      "e": {
+       "hc": "through-or-stop",
+       "ei": "heat-or-current",
+       "ec": "wrong-group"
+      }
+     },
+     {
+      "t": "The feathers in a sleeping bag",
+      "g": "hi",
+      "e": {
+       "hc": "through-or-stop",
+       "ei": "heat-or-current",
+       "ec": "wrong-group"
+      }
+     },
+     {
+      "t": "The two window panes with a gap between them",
+      "g": "hi",
+      "e": {
+       "hc": "through-or-stop",
+       "ei": "heat-or-current",
+       "ec": "wrong-group"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The fluffy layer in the wall of a house",
+      "g": "hi",
+      "e": {
+       "hc": "through-or-stop",
+       "ei": "heat-or-current",
+       "ec": "wrong-group"
+      }
+     },
+     {
+      "t": "The cork mat under a hot dish",
+      "g": "hi",
+      "e": {
+       "hc": "through-or-stop",
+       "ei": "heat-or-current",
+       "ec": "wrong-group"
+      }
+     },
+     {
+      "t": "The copper inside a lamp cord",
+      "g": "ec",
+      "e": {
+       "ei": "through-or-stop",
+       "hc": "heat-or-current",
+       "hi": "wrong-group"
+      }
+     },
+     {
+      "t": "The metal strips in a flashlight that touch the battery",
+      "g": "ec",
+      "e": {
+       "ei": "through-or-stop",
+       "hc": "heat-or-current",
+       "hi": "wrong-group"
+      }
+     },
+     {
+      "t": "The thin metal lines on a computer board",
+      "g": "ec",
+      "e": {
+       "ei": "through-or-stop",
+       "hc": "heat-or-current",
+       "hi": "wrong-group"
+      }
+     },
+     {
+      "t": "The metal prongs of a plug",
+      "g": "ec",
+      "e": {
+       "ei": "through-or-stop",
+       "hc": "heat-or-current",
+       "hi": "wrong-group"
+      }
+     },
+     {
+      "t": "The metal foot of a light bulb",
+      "g": "ec",
+      "e": {
+       "ei": "through-or-stop",
+       "hc": "heat-or-current",
+       "hi": "wrong-group"
+      }
+     },
+     {
+      "t": "The aluminum wires high up between two towers",
+      "g": "ec",
+      "e": {
+       "ei": "through-or-stop",
+       "hc": "heat-or-current",
+       "hi": "wrong-group"
+      }
+     },
+     {
+      "t": "The metal springs that hold the batteries in a toy",
+      "g": "ec",
+      "e": {
+       "ei": "through-or-stop",
+       "hc": "heat-or-current",
+       "hi": "wrong-group"
+      }
+     },
+     {
+      "t": "The metal tip inside a phone cable plug",
+      "g": "ec",
+      "e": {
+       "ei": "through-or-stop",
+       "hc": "heat-or-current",
+       "hi": "wrong-group"
+      }
+     },
+     {
+      "t": "The plastic coat around a wire",
+      "g": "ei",
+      "e": {
+       "ec": "through-or-stop",
+       "hi": "heat-or-current",
+       "hc": "wrong-group"
+      }
+     },
+     {
+      "t": "The plastic plate over a wall outlet",
+      "g": "ei",
+      "e": {
+       "ec": "through-or-stop",
+       "hi": "heat-or-current",
+       "hc": "wrong-group"
+      }
+     },
+     {
+      "t": "The china bells that hold a power line on its pole",
+      "g": "ei",
+      "e": {
+       "ec": "through-or-stop",
+       "hi": "heat-or-current",
+       "hc": "wrong-group"
+      }
+     },
+     {
+      "t": "The plastic body of a plug",
+      "g": "ei",
+      "e": {
+       "ec": "through-or-stop",
+       "hi": "heat-or-current",
+       "hc": "wrong-group"
+      }
+     },
+     {
+      "t": "The rubber skin around a thick outdoor cord",
+      "g": "ei",
+      "e": {
+       "ec": "through-or-stop",
+       "hi": "heat-or-current",
+       "hc": "wrong-group"
+      }
+     },
+     {
+      "t": "The plastic cover of a light switch",
+      "g": "ei",
+      "e": {
+       "ec": "through-or-stop",
+       "hi": "heat-or-current",
+       "hc": "wrong-group"
+      }
+     },
+     {
+      "t": "The glass disks between a tower and its power line",
+      "g": "ei",
+      "e": {
+       "ec": "through-or-stop",
+       "hi": "heat-or-current",
+       "hc": "wrong-group"
+      }
+     },
+     {
+      "t": "The plastic tape a trained electrician winds round a joint of two wires",
+      "g": "ei",
+      "e": {
+       "ec": "through-or-stop",
+       "hi": "heat-or-current",
+       "hc": "wrong-group"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "both-kinds",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "bth",
+    "items": [
+     {
+      "id": "cooler",
+      "show": "A foam cooler keeps cocoa warm in winter and ice cream cold in summer.",
+      "a": "It slows heat in both directions.",
+      "no": {
+       "It makes warmth in winter and cold in summer.": "makes-warmth",
+       "It only works for one; the other is luck.": "only-warm-things",
+       "It is always cold.": "other-guess"
+      }
+     },
+     {
+      "id": "bench",
+      "show": "A metal bench and a wooden bench stood side by side in the shade all day.",
+      "a": "The same for both",
+      "no": {
+       "Less for the metal": "metal-is-cold",
+       "Less for the wood": "other-guess"
+      }
+     },
+     {
+      "id": "cord",
+      "show": "You see bare metal where the coat of a lamp cord has split.",
+      "a": "Keep away and tell a grown-up",
+      "no": {
+       "Wrap some paper round the bare spot": "risks-it",
+       "Push the plastic back over it quickly": "risks-it",
+       "Look at it from close by": "risks-it"
+      }
+     },
+     {
+      "id": "thermos",
+      "show": "Cocoa was put into a very good thermos at 80 °C in the morning.",
+      "a": "Much cooler than it was",
+      "no": {
+       "Still 80 °C, nothing gets out": "stops-for-ever",
+       "Hotter, as a thermos warms": "makes-warmth",
+       "Ice cold and solid": "other-guess"
+      }
+     },
+     {
+      "id": "pan",
+      "show": "A pan is steel. Its handle is wood.",
+      "a": "Wood would pass on too little heat.",
+      "no": {
+       "Wood is much too heavy for a whole pan.": "other-guess",
+       "Wood would make the food too hot at once.": "through-or-stop",
+       "Wood is too shiny.": "other-guess"
+      }
+     },
+     {
+      "id": "wool",
+      "show": "Wool threads by themselves are not so special. A fluffy sweater is warm all the same.",
+      "a": "The air held between the threads",
+      "no": {
+       "The color of the wool it is made of": "other-guess",
+       "Warmth that the sheep has left in it": "makes-warmth",
+       "The buttons": "other-guess"
+      }
+     },
+     {
+      "id": "diamond",
+      "show": "A table says: copper lets heat through well and electricity well. Diamond lets heat through even better, but electricity hardly at all.",
+      "a": "The two need not go together.",
+      "no": {
+       "Diamond must be a kind of metal.": "other-guess",
+       "What passes heat always passes electricity.": "heat-or-current",
+       "Diamond is soft.": "other-guess"
+      }
+     },
+     {
+      "id": "bulb",
+      "show": "Toy maker Ida uses plastic for the strips that join battery and lamp. The lamp stays dark.",
+      "a": "Metal strips",
+      "no": {
+       "Thicker plastic strips": "through-or-stop",
+       "Strips of warm wool": "heat-or-current",
+       "Paper": "other-guess"
+      }
+     },
+     {
+      "id": "window",
+      "show": "Two thin panes with air between them keep a room warmer than one pane that is just as thick.",
+      "a": "The air slows the heat.",
+      "no": {
+       "Two panes let in more sun.": "other-guess",
+       "The air between is warm by itself.": "makes-warmth",
+       "Glass is warm.": "other-guess"
+      }
+     },
+     {
+      "id": "chip",
+      "show": "A computer chip gets hot. A block of metal sits on it, with thin ribs in the air.",
+      "a": "It leads the heat away.",
+      "no": {
+       "It keeps the chip nice and warm.": "through-or-stop",
+       "It brings the chip more electricity.": "heat-or-current"
+      }
+     },
+     {
+      "id": "make",
+      "show": "Jon says: copper is a good conductor, so it makes a lot of electricity.",
+      "a": "It only lets electricity through.",
+      "no": {
+       "It makes some, but only a very little bit.": "makes-warmth",
+       "Nothing: that is what a conductor does.": "makes-warmth"
+      }
+     },
+     {
+      "id": "mug",
+      "show": "A mug has two steel walls with nothing at all between them, not even air.",
+      "a": "Heat finds hardly any way across.",
+      "no": {
+       "Steel on its own is a poor conductor.": "through-or-stop",
+       "The empty gap is cold and stays cold.": "other-guess"
+      }
+     },
+     {
+      "id": "kettle",
+      "show": "The handle of an electric kettle is made of plastic.",
+      "a": "It slows heat and holds electricity back.",
+      "no": {
+       "It heats the water and keeps it hot.": "makes-warmth",
+       "It lets heat and electricity through.": "through-or-stop"
+      }
+     },
+     {
+      "id": "coats",
+      "show": "A wire has a plastic coat. In winter you wear a wool coat.",
+      "a": "Both hold something back.",
+      "no": {
+       "Both of them make warmth.": "makes-warmth",
+       "Both of them hold back electricity only.": "heat-or-current"
+      }
+     },
+     {
+      "id": "iron",
+      "show": "A clothes iron has a metal plate and a plastic handle.",
+      "a": "It would let the heat through.",
+      "no": {
+       "It would slow the heat even more.": "through-or-stop",
+       "It would keep the hand cold.": "metal-is-cold"
+      }
+     },
+     {
+      "id": "flask",
+      "show": "Somebody says: a thermos is only good for hot drinks.",
+      "a": "Not so: it slows heat going in as well.",
+      "no": {
+       "Right, it can only keep things warm.": "only-warm-things",
+       "Right, a thermos makes warmth.": "makes-warmth"
+      }
+     },
+     {
+      "id": "mitt",
+      "show": "An oven mitt slows heat. Tom thinks it also protects from a bare wire.",
+      "a": "It does not: keep away and tell a grown-up.",
+      "no": {
+       "It does, since cloth is an insulator.": "risks-it",
+       "It does, if you are quick.": "risks-it"
+      }
+     },
+     {
+      "id": "days",
+      "show": "Milk stands in a closed cooler with ice for a week in summer. Nobody adds new ice.",
+      "a": "Warm, as heat got in slowly all the time",
+      "no": {
+       "Cold, as foam stops all heat": "stops-for-ever",
+       "Frozen, as foam makes cold": "other-guess"
+      }
+     },
+     {
+      "id": "copper",
+      "show": "Some pans have a copper bottom. Cords have copper inside.",
+      "a": "It lets heat and electricity through easily.",
+      "no": {
+       "It makes heat and electricity.": "makes-warmth",
+       "It holds heat and electricity back.": "through-or-stop"
+      }
+     },
+     {
+      "id": "pole",
+      "show": "Glass disks hang between a power line and its tower.",
+      "a": "To hold electricity back",
+      "no": {
+       "To keep the tower warm in winter": "heat-or-current",
+       "To lead electricity into the tower": "through-or-stop"
+      }
+     },
+     {
+      "id": "ofwhat",
+      "show": "A friend says: this stone is a good conductor. It is a diamond.",
+      "a": "A conductor of what: heat or electricity?",
+      "no": {
+       "How can a stone be made of metal?": "other-guess",
+       "How warm does the stone make you?": "makes-warmth"
+      }
+     },
+     {
+      "id": "cups",
+      "show": "Cocoa should stay warm. You may choose a cup of foam or a cup of thin steel.",
+      "a": "The foam one: the air in it slows the heat",
+      "no": {
+       "The steel one: metal slows the heat": "through-or-stop",
+       "Either: both cups are cool now": "metal-is-cold"
+      }
+     },
+     {
+      "id": "body",
+      "show": "The prongs of a plug are metal, and its body is plastic.",
+      "a": "Electricity could reach the hand that holds it.",
+      "no": {
+       "Nothing, as metal feels cool and safe.": "metal-is-cold",
+       "The plug would stay cooler and work better.": "heat-or-current"
+      }
+     },
+     {
+      "id": "peas",
+      "show": "You carry frozen peas home in a bag with a foam layer. It is a warm day.",
+      "a": "It slows the heat.",
+      "no": {
+       "It makes cold and gives it to the peas.": "other-guess",
+       "Nothing, foam only keeps things warm.": "only-warm-things"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "two-stuffs-one-thing",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a saucepan",
+      "ans": "metal bottom and wall let heat through; handle and knob of wood or plastic slow it down"
+     },
+     {
+      "thing": "a lamp with its cord",
+      "ans": "copper inside the cord lets electricity through; the plastic coat and the plug body hold it back"
+     },
+     {
+      "thing": "an electric kettle",
+      "ans": "metal near the heater lets heat through; the plastic handle slows heat and holds electricity back as well"
+     },
+     {
+      "thing": "a flashlight",
+      "ans": "metal strips and springs let electricity through; the plastic body holds it back"
+     },
+     {
+      "thing": "a lunch bag with a silver lining",
+      "ans": "the foam layer slows heat; there is no electricity in it"
+     }
+    ]
+   },
+   "materials": "paper and two colored pencils | a picture of {thing}, or the thing itself, cold and not plugged in, which you hold and your child only looks at",
+   "setup": "nothing is opened, bent or taken apart",
+   "ask": "your child draws it large | one color: lets through; the other color: holds back | for each colored part: is it about heat or about electricity? | answer: {ans} | ask: what would happen if you swapped the two colors? | then ask: do you know another thing built like this?",
+   "watch": [
+    {
+     "see": "says for each part both what and why",
+     "means": "thinks in jobs",
+     "next": "ask: is there a part that does both jobs?"
+    },
+    {
+     "see": "mixes up heat and electricity",
+     "means": "one word is used for both",
+     "next": "ask: what must not reach your hand here?"
+    },
+    {
+     "see": "says the plastic is there to look nice",
+     "means": "that is also true",
+     "next": "ask: and if it were painted metal?"
+    },
+    {
+     "see": "wants to look inside",
+     "means": "curious, and dangerous",
+     "next": "say: we use a picture; nobody opens things that run on electricity"
+    }
+   ],
+   "safety": "pictures are best; no cord, plug or outlet is touched, and nothing is opened: electricity from an outlet can kill | no hot pan, iron or stove: things are cold and put away"
+  },
+  {
+   "id": "best-coat-for-a-cold-cup",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "coats": "a wool sock and one layer of kitchen foil",
+      "r": "the sock keeps it colder than the foil"
+     },
+     {
+      "coats": "bubble wrap and a sheet of newspaper",
+      "r": "bubble wrap is mostly a little better, as it holds more air"
+     },
+     {
+      "coats": "a thick towel and a thin cotton cloth",
+      "r": "the thick towel keeps it colder"
+     }
+    ]
+   },
+   "materials": "three equal plastic cups with lids | cold water with one ice cube in each | {coats} | tape | a kitchen or room thermometer that may get wet",
+   "setup": "wrap two cups, each in its own coat, sides and lid; the third stays bare | same water, same ice, same place, lids on",
+   "ask": "ask before: in which cup will the water be coldest after an hour? | measure at the start and after 30 and 60 minutes; stir first | usual result: {r}; the bare cup is often the warmest | ask: which way did the heat go? | answer: from the room into the cup | ask: would the same coat be best for warm cocoa? | answer: yes; it slows heat both ways",
+   "watch": [
+    {
+     "see": "says that heat came in, not that cold went out",
+     "means": "has the hardest idea",
+     "next": "ask: and with cocoa, which way does it go?"
+    },
+    {
+     "see": "bets that the wool will warm the water",
+     "means": "the usual idea",
+     "next": "let the thermometer decide"
+    },
+    {
+     "see": "the numbers are nearly equal",
+     "means": "cups are small and an hour is short",
+     "next": "use thicker coats, or wait another half hour"
+    },
+    {
+     "see": "says foil must be best, since it feels cold",
+     "means": "feels cold and keeps cold are two things",
+     "next": "ask: why does it feel cold? where does the heat of your hand go?"
+    }
+   ],
+   "safety": "only a thermometer with colored alcohol or a digital one, no glass one with silver liquid: that is mercury; if one breaks: everyone and all pets leave the room at once, nobody walks through the drops, no child helps; a grown-up opens a window to the outside, shuts the door to the rest of the home, uses no vacuum and no broom, pours nothing down a drain, calls Poison Help 1-800-222-1222 and asks what to do | stay beside your child at the water; empty every tub, bowl and cup at once after | never leave the water standing alone: a small child can drown even in a little water | wipe the wet floor | ice: from the freezer with a dry cloth or a spoon, not with a wet hand; only a moment in bare hands; ice cubes are a choking risk for a child under 3 or one who mouths things | scissors with round tips: sitting down, blades closed in the palm when carried, a grown-up in the room | a kitchen thermometer can have a sharp tip: you hold it, your child reads"
+  },
+  {
+   "id": "sell-me-the-right-stuff",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "a soup spoon for a baby sister who hates hot handles",
+      "worry": "will the handle get hot?",
+      "ans": "a handle of wood or plastic, which passes heat on slowly"
+     },
+     {
+      "job": "a box that brings ice cream to school",
+      "worry": "it is a hot day",
+      "ans": "thick foam walls and a tight lid; still air inside the foam slows the heat"
+     },
+     {
+      "job": "a flashlight for a rainy camp",
+      "worry": "will the lamp really light?",
+      "ans": "metal all the way from battery to lamp and back; plastic or rubber outside"
+     },
+     {
+      "job": "a doghouse for a cold winter",
+      "worry": "the dog has no heater",
+      "ans": "two wooden walls with foam or straw between them: they slow the warmth of the dog on its way out"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say: design {job}. you may use: steel, copper, wood, plastic, rubber, foam, wool, glass",
+   "ask": "your child draws it and writes a material on each part | ask: where must something get through? where not? heat or electricity? | you play a worried buyer: {worry} | one good answer: {ans}",
+   "watch": [
+    {
+     "see": "answers the worry with a material and its property",
+     "means": "can use the idea",
+     "next": "ask: what is bad about your choice? every stuff has a weak side"
+    },
+    {
+     "see": "uses metal everywhere",
+     "means": "metal is strong",
+     "next": "ask: where will the hand be?"
+    },
+    {
+     "see": "forgets the air",
+     "means": "nobody sees it",
+     "next": "say: one more stuff is free: still air"
+    },
+    {
+     "see": "wants to build it",
+     "means": "fine for models",
+     "next": "build it from cardboard, with no heat and no battery"
+    }
+   ],
+   "safety": "drawing only: nothing is heated, and nothing is joined to a battery or an outlet"
+  }
+ ],
+ "left_out": {
+  "building a circuit": "in simple-circuits",
+  "how heat passes along": "in heat-conduction-basics"
+ },
+ "sources": [
+  "https://beyondpenguins.ehe.osu.edu/?p=2919",
+  "https://en.wikipedia.org/wiki/List_of_thermal_conductivities",
+  "https://en.wikipedia.org/wiki/Electrical_resistivity_and_conductivity",
+  "https://serc.carleton.edu/sp/mnstep/activities/34783.html"
+ ]
+}

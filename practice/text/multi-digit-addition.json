@@ -1,0 +1,103 @@
+{
+ "title": "Adding long numbers",
+ "intro": "Your child is learning to add long numbers, lined up at the ones. Every column works the same way: with ten or more, ten are traded for one in the next place.",
+ "errors": {
+  "forgets-the-new-ten": {
+   "means": "Your child may be dropping the traded ones.",
+   "next": "Write each traded 1 small above the next column, and add it at once."
+  },
+  "writes-both-digits": {
+   "means": "Your child may be adding each column by itself and not trading.",
+   "next": "Ask, \"How many hundreds, tens and ones does your answer have? Can it be that large?\""
+  },
+  "other-sum": {
+   "means": "Your child may have read past the sign.",
+   "next": "Point to the sign and say aloud what it asks."
+  },
+  "misses-the-slip": {
+   "means": "Your child may not have checked.",
+   "next": "Round both numbers first and ask, \"About how much must it be?\" Then check the ones."
+  },
+  "sees-a-slip-that-is-not-there": {
+   "means": "Your child may have lost a trade while checking.",
+   "next": "Work it out on paper, one column at a time."
+  },
+  "takes-one-slip-for-the-other": {
+   "means": "Your child may see only that the number looks odd.",
+   "next": "Make each slip yourself and ask, \"Which one gives just this number?\""
+  }
+ },
+ "tasks": {
+  "a-long-and-a-shorter-number": {
+   "title": "Long and shorter numbers",
+   "about": "This checks whether your child can add long numbers of different length."
+  },
+  "what-went-wrong": {
+   "title": "What went wrong?",
+   "about": "This checks whether your child can name the slip in a long sum."
+  },
+  "hidden-digits-in-a-sum": {
+   "title": "Hidden digits",
+   "materials": "Paper and pencil.",
+   "setup": "Write this in columns, ones under ones: {p}.",
+   "say": "Ask, \"Which hidden digit can you find first? Why that one?\" Go on column by column, and do not forget the trades. Then check the whole sum. Your child hides three digits in a sum for you. Answer: {a}. A start: {h}.",
+   "watch": [
+    {
+     "see": "Starts at the front.",
+     "means": "Your child may be reading a sum like a word.",
+     "next": "Ask, \"Which column depends on no other one?\""
+    },
+    {
+     "see": "Finds a digit that fits and forgets the traded 1.",
+     "means": "Your child may see each column alone.",
+     "next": "Check the whole sum and ask, \"Is it right?\""
+    },
+    {
+     "see": "Thinks that there are several answers.",
+     "means": "That is a good question. Here there is only one.",
+     "next": "Try another digit there and ask, \"Does it still work?\""
+    },
+    {
+     "see": "Hides digits so that more than one answer fits.",
+     "means": "This happens easily.",
+     "next": "Ask, \"How could you make sure that only one fits?\""
+    }
+   ]
+  },
+  "turn-round-and-add": {
+   "title": "Turn around and add",
+   "materials": "Paper and pencil.",
+   "setup": "Write {n}.",
+   "say": "Say, \"Write it backward and add the two.\" Does the total read the same from both ends? If not, do it again with the total. Before you start, bet how many rounds it will take. Then try another number with two digits. Answer: it takes {k} rounds: {t}. Nearly all numbers with two digits get there in 6 rounds or fewer. 89 and 98 take 24, so leave those two out.",
+   "watch": [
+    {
+     "see": "Lines the numbers up at the front.",
+     "means": "With the same length it does no harm, though later it might.",
+     "next": "Ask, \"Where do the ones stand?\""
+    },
+    {
+     "see": "Gets another total.",
+     "means": "One lost trade changes everything after it.",
+     "next": "Go back to the first round where you differ."
+    },
+    {
+     "see": "Asks whether it always ends.",
+     "means": "That is a real question. For some numbers, such as 196, nobody has found an end.",
+     "next": "Say that people have let computers look for it."
+    },
+    {
+     "see": "Wants to stop after two long sums.",
+     "means": "Long sums are tiring.",
+     "next": "Take turns, one round each."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "slip": "Somebody worked this out. Is it right? Tap one. Then tap the check mark.",
+  "slip.ok": "It is lined up at the ones, and every trade is counted.",
+  "slip.left": "The shorter number was pushed to the left. So it counted ten or a hundred times too much.",
+  "slip.lost": "Each column was added by itself. The traded ones never came to the next column.",
+  "slip.digit": "A column had ten or more. The front digit of its total was written down, and the last one went on. It must be the other way round."
+ }
+}

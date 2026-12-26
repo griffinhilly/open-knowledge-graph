@@ -15,39 +15,49 @@ status: validated
 # Volume with Unit Cubes and Composite Figures
 
 ## Core Idea
-Not all solids are simple rectangular prisms. L-shaped rooms, buildings with additions, and other real-world objects can be decomposed into two or more rectangular prisms, and the total volume is the sum of the individual volumes. This mirrors the way composite areas are found by decomposing into rectangles. Students also practice finding volumes by counting unit cubes in irregular arrangements, which reinforces the meaning of volume as "how many unit cubes fit inside." Understanding volume additivity (total volume = sum of non-overlapping parts) is a powerful problem-solving tool.
+Volume tells how many cubes of the same size fill a solid shape, the hidden cubes too. A shape made of blocks can be split into plain blocks: find each one and add. Where two blocks touch, no cube is lost and none is counted twice. If a piece is missing, find the full block and take the piece away.
 
 ## How It's Best Learned
-Build composite shapes from unit cubes and practice counting. Then introduce decomposition: "Can you split this L-shape into two rectangular prisms? What are the dimensions of each?" Show that there are multiple valid decompositions and they all give the same total. Practice with drawings where students label dimensions and compute each part's volume.
+1. Write a plan of towers in squares: back row 3, 1, 2 and front row 1, 0, 2. Say how many cubes it needs before you build.
+2. Build it with cubes and count. There are 9.
+3. Build an L. Make a flat block 4 long, 2 wide and 1 high. On its left end, add 2 more layers of 2 by 2.
+4. Split it one way: 8 cubes and 8 cubes. Put it back and split it another way: 12 and 4. Both make 16 cubes.
+5. Take a piece out of a full block and find what is left.
+6. If you have no cubes, draw the layers on squared paper.
+
+Small cubes are a choking risk for a child under 3 or one who mouths things.
+
+If you are stuck, take the building apart, tower by tower, and count.
 
 ## Common Misconceptions
-- Double-counting cubes at the junction of two prisms.
-- Choosing an invalid decomposition where the pieces overlap.
-- Using incorrect dimensions for one of the component prisms.
-- Subtracting volumes when they should be adding (or vice versa, depending on the problem setup).
+- You count only the cubes you can see. Some stand behind or under others, so go tower by tower.
+- You count the squares on the outside. A corner cube shows three sides, but it is one cube.
+- You take away the cubes at the place where two blocks touch. Only faces touch there, and each cube belongs to one block.
+- You let two parts overlap when you split, so some cubes are counted twice. Pull the parts apart to see.
+- You use length times width times height for the whole building. Check first whether every place is that high.
 
 ## Questions
 
 ```yaml
-- question: "An L-shaped room is split vertically into two rectangular prisms: Prism A (4×3×2 m) and Prism B (2×3×2 m). A classmate instead splits it horizontally into Prism C (6×3×1 m) and Prism D (6×3×1 m). Which decomposition gives the correct total volume?"
+- question: "A building of cubes is split in two ways. First way: 4 by 3 by 2 and 2 by 3 by 1. Second way: 6 by 3 by 1 and 4 by 3 by 1. Which way gives the right number of cubes?"
   type: multiple-choice
   options:
-    - "Only the vertical split is correct — you must cut along the longest dimension"
-    - "Only the horizontal split is correct — horizontal layers match the unit-cube counting method"
-    - "Both decompositions are correct and will give the same total volume"
-    - "Neither is correct — you need to find the one decomposition the problem intends"
+    - "Only the first way, since you must cut up and down"
+    - "Only the second way, since layers lie flat"
+    - "Both ways, and the number is the same"
+    - "Neither, because an L cannot be split"
   answer: 2
-  explanation: "Volume additivity means any valid decomposition into non-overlapping rectangular prisms produces the same total. The vertical split gives 24 + 12 = 36 m³; the horizontal split gives 18 + 18 = 36 m³. If two valid decompositions give different answers, you've made an arithmetic error, not a conceptual one. The existence of multiple valid cuts is a feature of the method, not a problem."
+  explanation: "24 cubes and 6 cubes make 30. 18 and 12 make 30 cubes too. The cubes stay the same, wherever you cut."
 
-- question: "A student finds the volume of a composite figure by computing Prism A (volume 30) + Prism B (volume 20), but the correct answer is 42. What error most likely explains the discrepancy?"
+- question: "Two blocks stand side by side and touch. One has 30 cubes, the other 20. How many cubes are there in all?"
   type: multiple-choice
   options:
-    - "The student used the wrong formula for one of the prisms"
-    - "The student double-counted the layer of cubes shared at the seam between the two prisms"
-    - "The student forgot to include one of the two prisms"
-    - "The student measured height instead of width for one prism"
-  answer: 1
-  explanation: "30 + 20 = 50, not 42, which means the student overcounted by 8. The most characteristic error in decomposition is double-counting the layer of cubes at the boundary where two prisms meet. Those cubes lie on the shared face — they belong to one prism or the other, not both. The seam is a shared face, not a shared volume. If the shared face is 2×4, its layer of cubes has volume 8 — exactly the overcounting here."
+    - "50, since each cube is in one block only"
+    - "42, since the cubes at the seam count only once"
+    - "600, since you multiply the two blocks"
+    - "58, since the cubes at the seam count for both blocks"
+  answer: 0
+  explanation: "Where the blocks touch, two faces meet, but no cube is shared. So add: 30 + 20 = 50 cubes. Cubes are counted twice only if you let two parts overlap."
 
 - question: "If you decompose a composite shape into non-overlapping rectangular prisms in two different ways, both valid, you will get the same total volume."
   type: true-false
@@ -59,18 +69,24 @@ Build composite shapes from unit cubes and practice counting. Then introduce dec
   answer: false
   explanation: "Most composite shapes can be cut in multiple valid ways. An L-shape can be cut vertically or horizontally into two rectangular prisms. Both cuts are valid, and both give the same total volume. The key constraint is that the pieces must be non-overlapping and together fill the original shape. 'Correct' means satisfying that constraint — there is no unique correct cut."
 
-- question: "Why does decomposing a composite figure into non-overlapping rectangular prisms always give the correct total volume, no matter how many pieces you use or where you make the cuts?"
+- question: "Why do you always get the same number of cubes, no matter how you split a building into blocks?"
   type: short-answer
-  answer: "Because volume is additive over non-overlapping regions. If two regions share no interior points, the volume of their union equals the sum of their individual volumes. This principle means you can partition a complex shape into any number of simpler pieces — as long as the pieces cover the whole shape without overlapping — and sum their volumes to get the total."
-  explanation: "This is the same additivity principle that lets you find the area of an L-shaped figure by adding the areas of two rectangles. Volume extends this into three dimensions. The formula l×w×h works for each rectangular piece; adding those products works because each cubic unit in the composite shape belongs to exactly one piece. Double-counting (overlapping pieces) is the only failure mode — it violates the 'non-overlapping' requirement."
+  answer: "Because splitting adds no cube and takes none away. Each cube is in just one part, so the parts together have all the cubes."
+  explanation: "It goes wrong only if two parts overlap, or if a part is left out."
 ```
 
 ## Explainer
 
-You already know that the volume of a rectangular prism equals length × width × height (or equivalently, the area of the base times the height). You also understand volume as the count of unit cubes that pack into a space. This lesson extends both ideas to shapes that aren't simple boxes.
+Fill a box with cubes of the same size. The number of cubes is its volume.
 
-The central strategy is **decomposition**: if a shape can't be measured as one rectangular prism, break it into two (or more) rectangular prisms that together fill the same space without overlap. The total volume is the sum of the parts. This works because of **volume additivity** — the same principle that lets you add areas of sub-rectangles to find the area of an L-shaped figure, just extended into three dimensions.
+You can also build towers and draw a plan of them, seen from above. Each number tells how many cubes high a tower is. A plan with back row 3, 1, 2 and front row 1, 0, 2 needs 9 cubes. The 0 is an empty place. The hidden cubes count too.
 
-Consider an L-shaped room. You can slice it horizontally or vertically into two rectangular pieces. Each piece has its own length, width, and height, which you can read from the labeled diagram. Compute each piece's volume using l × w × h, then add them. Importantly, there's usually more than one valid way to make the cut — but every valid decomposition gives the same total. If your two answers from two different cuts don't match, you've made an arithmetic error, not a conceptual one.
+An L shape is not a plain block, so split it into two plain blocks. Here is an example. A flat block 4 long, 2 wide and 1 high has 8 cubes. On its left end stand 2 more layers of 2 by 2, which are 8 more. Together that is 16 cubes.
 
-The unit-cube counting version reinforces why the formula works: layer by layer, each horizontal layer of the composite shape is filled with a certain number of cubes, and the total is the sum across all layers. When the shape is irregular, you count layer by layer rather than applying the formula directly. Both methods — formula-based decomposition and direct cube counting — rest on the same foundational idea: **volume is additive over non-overlapping regions**. The two most dangerous errors to avoid are double-counting cubes at the seam where your two prisms meet (they share a face, not a volume) and using the wrong dimensions for one of the component prisms after making your cut. Label every dimension explicitly before computing.
+You can cut it another way. A tower 2 by 2 by 3 has 12 cubes, and the rest, 2 by 2 by 1, has 4. That is 16 again.
+
+Where the parts touch, only faces meet. No cube is shared. The parts must not overlap, and nothing may be left out.
+
+Taking away works too. A full block of 4 by 3 by 3 has 36 cubes. Without a piece of 2 by 3 by 1, it has 30.
+
+Now picture a block of 3 by 3 by 3. It has one cube in the middle that nobody can see.

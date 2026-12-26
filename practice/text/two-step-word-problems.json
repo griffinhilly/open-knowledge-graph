@@ -1,0 +1,299 @@
+{
+ "title": "Two-step stories",
+ "intro": "Your child is learning to solve stories that need two sums. In the middle hides a question that nobody asks aloud, and it comes first.",
+ "errors": {
+  "names-the-last-question": {
+   "means": "Your child may be jumping to the end.",
+   "next": "Ask, \"Can you know that right away? What is missing?\""
+  },
+  "names-something-not-needed": {
+   "means": "Your child may not see the way to the end.",
+   "next": "Ask, \"Would that number bring you closer?\""
+  },
+  "stops-after-one-step": {
+   "means": "Your child may be taking the number in the middle for the answer.",
+   "next": "Read the last sentence again and ask, \"Does this number answer it?\""
+  },
+  "second-step-the-wrong-way": {
+   "means": "Your child may be keeping the sign of the first step.",
+   "next": "Play the second part of the story and ask, \"More or fewer?\""
+  },
+  "first-step-the-wrong-way": {
+   "means": "Your child may not be picturing who has how many.",
+   "next": "Draw the first part only and ask, \"More or fewer?\""
+  },
+  "adds-everything": {
+   "means": "Your child may add whenever numbers are there.",
+   "next": "Tell the story without numbers and ask, \"What goes, what comes?\""
+  },
+  "adds-the-two-numbers": {
+   "means": "Your child may add whenever numbers are there.",
+   "next": "Ask, \"Is the second number what the other person has, or how much fewer?\""
+  },
+  "stops-after-taking-one-away": {
+   "means": "Your child may be forgetting the second part.",
+   "next": "Ask, \"Has all that was read been taken off?\""
+  },
+  "ten-off": {
+   "means": "Your child may have lost or added a ten.",
+   "next": "Work out each step once more."
+  },
+  "both-signs-wrong": {
+   "means": "Your child may not be picturing the story.",
+   "next": "Play it with your fingers and ask, \"More or fewer? And then?\""
+  },
+  "first-sign-wrong": {
+   "means": "Your child may have started at the end of the story.",
+   "next": "Tell only what happens first and ask, \"More or fewer?\""
+  },
+  "second-sign-wrong": {
+   "means": "Your child may be keeping the first sign for all of it.",
+   "next": "Tell only what happens next and ask, \"More or fewer?\""
+  },
+  "names-what-is-told": {
+   "means": "Your child may be taking a number that the story tells already.",
+   "next": "Ask, \"Do we know that already, or do we have to work it out?\""
+  },
+  "follows-the-word": {
+   "means": "Your child may be taking one word, such as more or loses, for the sign.",
+   "next": "Draw a bar for each amount and ask, \"Who has more?\" or, \"Was that before or after?\""
+  }
+ },
+ "tasks": {
+  "the-hidden-question": {
+   "title": "The hidden question",
+   "about": "This checks whether your child can find the hidden question."
+  },
+  "both-steps": {
+   "title": "Both steps",
+   "about": "This checks whether your child can work out both steps."
+  },
+  "which-two-signs": {
+   "title": "Which two signs?",
+   "about": "This checks whether your child can choose the two signs for a story, also when a word points the wrong way."
+  },
+  "one-more-thing-happens": {
+   "title": "One more thing happens",
+   "materials": "You need nothing. Keep paper and pencil within reach.",
+   "setup": "Tell this: {s}",
+   "say": "Say, \"The story goes on. One more thing happens, and at the end there are {t}.\" Your child tells what happened. Then your child makes a story with two steps for you. Answer: {x}.",
+   "watch": [
+    {
+     "see": "Changes the first part of the story.",
+     "means": "Your child may not be starting from the number in the middle.",
+     "next": "Say, \"This has happened already. What happens next?\""
+    },
+    {
+     "see": "Says a number, but not whether it comes or goes.",
+     "means": "Your child may do the sum and lose the story.",
+     "next": "Ask, \"What happened to them?\""
+    },
+    {
+     "see": "Goes from the middle number to {t} and tells it as a story.",
+     "means": "Your child is joining two steps.",
+     "next": "Ask, \"Could two more things happen and still end at {t}?\""
+    },
+    {
+     "see": "Is off by ten.",
+     "means": "Your child may have slipped in the sum.",
+     "next": "Go through the whole story from the start."
+    }
+   ]
+  },
+  "one-after-the-other-or-both-at-once": {
+   "title": "One by one, or together",
+   "materials": "Paper and pencil.",
+   "setup": "Tell this: {s} Ana takes one amount off after the other. Ben first puts together what goes away.",
+   "say": "Your child does it both ways. Ask, \"Is the end the same? Why?\" Ask, \"What does the number in the middle count for Ana? And for Ben? Which way is easier with these numbers?\" Answer: for Ana, {p}. For Ben, {q}.",
+   "watch": [
+    {
+     "see": "Says that Ben is wrong, because the story has no plus.",
+     "means": "Your child may tie the sign to the word.",
+     "next": "Draw a bar and mark both pieces that go away, side by side."
+    },
+    {
+     "see": "Puts together the two amounts and stops.",
+     "means": "Your child may be taking the number in the middle for the answer.",
+     "next": "Read the question again and ask, \"Is that what is left?\""
+    },
+    {
+     "see": "Can say that {m1} is what is left after the first time and {m2} is all that goes away.",
+     "means": "Your child is giving the middle number its meaning.",
+     "next": "Ask, \"Which other story could Ben do in his way?\""
+    },
+    {
+     "see": "Likes one way better.",
+     "means": "Both are right.",
+     "next": "Change the numbers so that the other way is easier."
+    }
+   ],
+   "values": {
+    "86 − 23 = 63, 63 − 17 = 46": "86 − 23 = 63 and then 63 − 17 = 46",
+    "23 + 17 = 40, 86 − 40 = 46": "23 + 17 = 40 and then 86 − 40 = 46",
+    "72 − 14 = 58, 58 − 26 = 32": "72 − 14 = 58 and then 58 − 26 = 32",
+    "14 + 26 = 40, 72 − 40 = 32": "14 + 26 = 40 and then 72 − 40 = 32",
+    "95 − 38 = 57, 57 − 12 = 45": "95 − 38 = 57 and then 57 − 12 = 45",
+    "38 + 12 = 50, 95 − 50 = 45": "38 + 12 = 50 and then 95 − 50 = 45",
+    "64 − 19 = 45, 45 − 21 = 24": "64 − 19 = 45 and then 45 − 21 = 24",
+    "19 + 21 = 40, 64 − 40 = 24": "19 + 21 = 40 and then 64 − 40 = 24"
+   }
+  }
+ },
+ "lines": {
+  "first.f1": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f1.why": "36 − 16 = 20. Then go on with 20.",
+  "first.f2": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f2.why": "25 + 22 = 47. Then take the used ones off.",
+  "first.f3": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f3.why": "56 + 12 = 68. Then add both people.",
+  "first.f4": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f4.why": "31 + 24 = 55. Then take off what they give away.",
+  "first.f5": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f5.why": "44 + 21 = 65. Then take that off all the pages.",
+  "first.f6": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f6.why": "47 − 18 = 29. Then take the red ones off.",
+  "first.f7": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f7.why": "45 + 22 = 67. Then go on with 67.",
+  "first.f8": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f8.why": "40 − 26 = 14. Then compare the red and the blue ones.",
+  "first.f9": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f9.why": "46 − 25 = 21. Then add both people.",
+  "first.f10": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f10.why": "44 + 39 = 83. Then go on to Ben's book.",
+  "first.f11": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f11.why": "51 − 14 = 37. Then add both people.",
+  "first.f12": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f12.why": "72 − 40 = 32. Then take the picture pages off.",
+  "first.f13": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f13.why": "50 − 23 = 27. Then go on with 27.",
+  "first.f14": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f14.why": "27 + 17 = 44. Then take the used ones off.",
+  "first.f15": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f15.why": "28 + 35 = 63. Then take off what they give away.",
+  "first.f16": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f16.why": "60 − 35 = 25. Then compare the two people.",
+  "first.f17": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f17.why": "63 − 21 = 42. Then take the red ones off.",
+  "first.f18": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f18.why": "29 + 20 = 49. Then take that off all the pages.",
+  "first.f19": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f19.why": "52 + 24 = 76. Then go on with 76.",
+  "first.f20": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f20.why": "53 − 34 = 19. Then compare the red and the blue ones.",
+  "first.f21": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f21.why": "32 + 28 = 60. Then add both people.",
+  "first.f22": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f22.why": "88 − 51 = 37. Then take the picture pages off.",
+  "first.f23": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f23.why": "46 − 29 = 17. Then add both people.",
+  "first.f24": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f24.why": "53 − 16 = 37. Then add both people.",
+  "first.f25": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f25.why": "44 − 15 = 29. Then go on with 29.",
+  "first.f26": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f26.why": "54 + 23 = 77. Then take the used ones off.",
+  "first.f27": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f27.why": "42 + 19 = 61. Then take off what they give away.",
+  "first.f28": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f28.why": "36 + 25 = 61. Then go on to Leo's book.",
+  "first.f29": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f29.why": "58 − 26 = 32. Then take the red ones off.",
+  "first.f30": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f30.why": "55 − 32 = 23. Then compare the two people.",
+  "first.f31": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f31.why": "38 + 19 = 57. Then go on with 57.",
+  "first.f32": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f32.why": "61 − 41 = 20. Then compare the red and the blue ones.",
+  "first.f33": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f33.why": "45 − 19 = 26. Then add both people.",
+  "first.f34": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f34.why": "44 + 29 = 73. Then add both people.",
+  "first.f35": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f35.why": "32 + 28 = 60. Then go on with 60.",
+  "first.f36": "There is a hidden question in the middle. What do you find out first? Tap one. Then tap the check mark.",
+  "first.f36.why": "61 − 24 = 37. Then go on with 37.",
+  "end.e1": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e1.why": "First 51 + 28 = 79. Then 51 + 79 = 130.",
+  "end.e2": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e2.why": "First 42 − 15 = 27. Then 42 + 27 = 69.",
+  "end.e3": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e3.why": "First 51 + 14 = 65. Then 84 − 65 = 19.",
+  "end.e4": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e4.why": "First 36 − 17 = 19. Then 19 + 18 = 37.",
+  "end.e5": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e5.why": "First 53 + 12 = 65. Then 65 − 26 = 39.",
+  "end.e6": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e6.why": "First 26 + 27 = 53. Then 26 + 53 = 79.",
+  "end.e7": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e7.why": "First 51 − 17 = 34. Then 51 + 34 = 85.",
+  "end.e8": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e8.why": "First 45 + 27 = 72. Then 95 − 72 = 23.",
+  "end.e9": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e9.why": "First 49 − 14 = 35. Then 35 + 12 = 47.",
+  "end.e10": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e10.why": "First 54 + 23 = 77. Then 77 − 26 = 51.",
+  "end.e11": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e11.why": "First 44 + 25 = 69. Then 44 + 69 = 113.",
+  "end.e12": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e12.why": "First 39 − 14 = 25. Then 39 + 25 = 64.",
+  "end.e13": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e13.why": "First 24 + 11 = 35. Then 54 − 35 = 19.",
+  "end.e14": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e14.why": "First 48 − 13 = 35. Then 35 + 23 = 58.",
+  "end.e15": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e15.why": "First 44 + 11 = 55. Then 55 − 16 = 39.",
+  "end.e16": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e16.why": "First 26 + 22 = 48. Then 26 + 48 = 74.",
+  "end.e17": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e17.why": "First 56 − 21 = 35. Then 56 + 35 = 91.",
+  "end.e18": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e18.why": "First 58 + 15 = 73. Then 102 − 73 = 29.",
+  "end.e19": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e19.why": "First 51 − 27 = 24. Then 24 + 18 = 42.",
+  "end.e20": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e20.why": "First 24 + 24 = 48. Then 48 − 29 = 19.",
+  "end.e21": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e21.why": "First 33 + 24 = 57. Then 33 + 57 = 90.",
+  "end.e22": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e22.why": "First 31 − 17 = 14. Then 31 + 14 = 45.",
+  "end.e23": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e23.why": "First 30 + 20 = 50. Then 71 − 50 = 21.",
+  "end.e24": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e24.why": "First 45 − 19 = 26. Then 26 + 29 = 55.",
+  "end.e25": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e25.why": "First 27 + 24 = 51. Then 51 − 13 = 38.",
+  "end.e26": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e26.why": "First 55 + 27 = 82. Then 55 + 82 = 137.",
+  "end.e27": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e27.why": "First 39 − 18 = 21. Then 39 + 21 = 60.",
+  "end.e28": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e28.why": "First 32 + 26 = 58. Then 81 − 58 = 23.",
+  "end.e29": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e29.why": "First 46 − 19 = 27. Then 27 + 11 = 38.",
+  "end.e30": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e30.why": "First 33 + 12 = 45. Then 45 − 29 = 16.",
+  "end.e31": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e31.why": "First 25 + 23 = 48. Then 25 + 48 = 73.",
+  "end.e32": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e32.why": "First 50 − 29 = 21. Then 50 + 21 = 71.",
+  "end.e33": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e33.why": "First 52 + 14 = 66. Then 84 − 66 = 18.",
+  "end.e34": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e34.why": "First 56 − 24 = 32. Then 32 + 26 = 58.",
+  "end.e35": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e35.why": "First 57 + 17 = 74. Then 74 − 11 = 63.",
+  "end.e36": "Work it out in two steps. What is the answer? Tap one. Then tap the check mark.",
+  "end.e36.why": "First 50 + 23 = 73. Then 50 + 73 = 123.",
+  "signs": "Which two signs does the story need, in order? Tap one. Then tap the check mark.",
+  "signs.pp": "More comes, and more comes again.",
+  "signs.pm": "First more comes, then something goes.",
+  "signs.mp": "First something goes, then more comes.",
+  "signs.mm": "Something goes, and something goes again.",
+  "signs.lostback": "Go back from the end. What went away is put back, so plus both times.",
+  "signs.foundback": "Go back from the end. What came in is taken off again, so minus both times.",
+  "signs.fewerfinds": "The other person has more than the first, so plus. Then more comes, so plus again.",
+  "signs.fewergives": "The other person has more than the first, so plus. Then something goes, so minus.",
+  "signs.morefinds": "The other person has fewer than the first, so minus. Then more comes, so plus.",
+  "signs.moreloses": "The other person has fewer than the first, so minus. Then something goes, so minus again."
+ }
+}

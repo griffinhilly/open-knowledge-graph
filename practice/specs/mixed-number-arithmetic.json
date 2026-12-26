@@ -1,0 +1,1372 @@
+{
+ "topic": "mixed-number-arithmetic",
+ "understand": {
+  "sign": "adding and taking away need like parts; multiplying and dividing do not",
+  "forms": "2 3/4 and 11/4 are the same number; take the form that is easier",
+  "cross": "when you multiply mixed numbers piece by piece there are four pieces, not two",
+  "trade": "trade a whole when the first fraction is smaller than the second",
+  "guess": "whole numbers close by tell you about how large the answer must be"
+ },
+ "can": {
+  "four": {
+   "claim": "produce",
+   "does": "works with the same kind of numbers and all four signs"
+  },
+  "trade": {
+   "claim": "recognize",
+   "does": "sees before starting whether a whole must be traded"
+  },
+  "story": {
+   "claim": "recognize",
+   "does": "picks the operation that fits a story"
+  },
+  "shelf": {
+   "claim": "transfer",
+   "does": "plans cuts from a board"
+  },
+  "recipe": {
+   "claim": "transfer",
+   "does": "makes a recipe larger and smaller"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "finds the one answer that can be right, and what went wrong with the others"
+  }
+ },
+ "errors": {
+  "adds-top-and-bottom": {
+   "looks": "adds tops and bottoms of the fractions",
+   "suggests": "may see a fraction as two numbers",
+   "next": "make the parts alike first; then only the tops are added"
+  },
+  "loses-a-whole": {
+   "looks": "one whole too few",
+   "suggests": "the parts made more than one whole, and it got lost",
+   "next": "ask: how many wholes are in the parts?"
+  },
+  "other-sum": {
+   "looks": "does another operation",
+   "suggests": "may have read the sign wrongly",
+   "next": "say the sign aloud first"
+  },
+  "smaller-from-larger": {
+   "looks": "takes the smaller fraction from the larger, whichever comes first",
+   "suggests": "may avoid the trade",
+   "next": "the second fraction is larger: open one whole"
+  },
+  "forgets-the-trade": {
+   "looks": "one whole too many",
+   "suggests": "may forget that a whole was opened",
+   "next": "cross out the whole number and write one less"
+  },
+  "works-with-the-wholes-only": {
+   "looks": "leaves the fractions out",
+   "suggests": "may think that they are too small to matter",
+   "next": "round first: is the answer near your guess?"
+  },
+  "multiplies-parts-separately": {
+   "looks": "multiplies wholes with wholes and fractions with fractions only",
+   "suggests": "may use the way for adding",
+   "next": "draw a rectangle: it has four pieces"
+  },
+  "turns-it-round": {
+   "looks": "divides the wrong way round",
+   "suggests": "may turn the first fraction instead of the second",
+   "next": "ask: how many times does the second fit into the first?"
+  },
+  "forgets-to-turn-the-second": {
+   "looks": "multiplies the two numbers",
+   "suggests": "may forget the last part of the rule",
+   "next": "ask: is the second number larger than 1? then dividing makes less"
+  },
+  "looks-at-the-top-numbers": {
+   "looks": "goes by the top numbers",
+   "suggests": "may not see that the parts differ in size",
+   "next": "compare each fraction with a half, or make the parts alike"
+  },
+  "does-not-compare-the-parts": {
+   "looks": "is wrong about the trade",
+   "suggests": "may not have compared the fractions",
+   "next": "cover the wholes: is the first fraction large enough?"
+  },
+  "adds-instead": {
+   "looks": "adds",
+   "suggests": "may take the first idea",
+   "next": "act the story out with easy whole numbers"
+  },
+  "takes-away-instead": {
+   "looks": "takes away",
+   "suggests": "may follow a word",
+   "next": "act the story out with easy whole numbers"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "may take the first idea",
+   "next": "act the story out with easy whole numbers"
+  },
+  "divides-instead": {
+   "looks": "divides",
+   "suggests": "may take the first idea",
+   "next": "act the story out with easy whole numbers"
+  },
+  "takes-the-larger-bottom": {
+   "looks": "takes the fraction with the larger bottom for the larger one",
+   "suggests": "may think that more parts means larger parts",
+   "next": "draw both strips: which part is larger, a half or a sixth?"
+  }
+ },
+ "lines": {
+  "four.plus": "What is the answer?",
+  "four.plus.why": "make the parts alike and add them; add the wholes; if the parts make a whole, it goes to the wholes",
+  "four.minus": "What is the answer?",
+  "four.minus.why": "make the parts alike; if the first part is too small, trade one whole; then take away",
+  "four.times": "What is the answer?",
+  "four.times.why": "write both as one fraction; top times top, bottom times bottom",
+  "four.share": "What is the answer?",
+  "four.share.why": "write both as one fraction; turn the second one upside down and multiply",
+  "trade": "Do you have to trade a whole?",
+  "trade.yes": "the first fraction is smaller than the second, so a whole must be opened",
+  "trade.no": "the first fraction is large enough, so no whole has to be opened",
+  "story.cut": "Which line fits?",
+  "story.cut.why": "how many times does a piece fit into the whole: divide",
+  "story.area": "Which line fits?",
+  "story.area.why": "space of a rectangle: length times width",
+  "story.left": "Which line fits?",
+  "story.left.why": "a part is taken away",
+  "story.both": "Which line fits?",
+  "story.both.why": "two amounts are put together",
+  "story.batch": "Which line fits?",
+  "story.batch.why": "the same amount for every batch: multiply",
+  "story.more": "Which line fits?",
+  "story.more.why": "two lengths are compared: take the shorter away",
+  "story.speed": "Which line fits?",
+  "story.speed.why": "share the miles among the hours: divide",
+  "story.fill": "Which line fits?",
+  "story.fill.why": "more is added to what is there"
+ },
+ "tasks": [
+  {
+   "id": "four-signs",
+   "can": "four",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "four",
+    "items": [
+     {
+      "id": "plus",
+      "show": "3 1/6 + 2 3/4",
+      "a": "5 11/12",
+      "no": {
+       "5 2/5": "adds-top-and-bottom",
+       "8 17/24": "other-sum"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "3 1/6 − 2 1/2",
+      "a": "2/3",
+      "no": {
+       "1 1/3": "smaller-from-larger",
+       "1 2/3": "forgets-the-trade"
+      }
+     },
+     {
+      "id": "times",
+      "show": "5 3/4 × 2 1/3",
+      "a": "13 5/12",
+      "no": {
+       "10": "works-with-the-wholes-only",
+       "10 1/4": "multiplies-parts-separately"
+      }
+     },
+     {
+      "id": "share",
+      "show": "5 1/3 ÷ 2 1/3",
+      "a": "2 2/7",
+      "no": {
+       "3": "other-sum",
+       "12 4/9": "forgets-to-turn-the-second"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "5 2/3 + 2 3/4",
+      "a": "8 5/12",
+      "no": {
+       "7 5/7": "adds-top-and-bottom",
+       "15 7/12": "other-sum"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "4 3/4 − 3 1/4",
+      "a": "1 1/2",
+      "no": {
+       "1": "works-with-the-wholes-only",
+       "8": "other-sum"
+      }
+     },
+     {
+      "id": "times",
+      "show": "2 1/3 × 1 3/4",
+      "a": "4 1/12",
+      "no": {
+       "2": "works-with-the-wholes-only",
+       "2 1/4": "multiplies-parts-separately"
+      }
+     },
+     {
+      "id": "share",
+      "show": "4 1/4 ÷ 2 1/2",
+      "a": "1 7/10",
+      "no": {
+       "10/17": "turns-it-round",
+       "10 5/8": "forgets-to-turn-the-second"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "3 1/2 + 2 1/2",
+      "a": "6",
+      "no": {
+       "5": "loses-a-whole",
+       "5 1/2": "adds-top-and-bottom"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "2 1/3 − 1 2/3",
+      "a": "2/3",
+      "no": {
+       "1 1/3": "smaller-from-larger",
+       "1 2/3": "forgets-the-trade"
+      }
+     },
+     {
+      "id": "times",
+      "show": "2 2/3 × 1 1/2",
+      "a": "4",
+      "no": {
+       "2 1/3": "multiplies-parts-separately",
+       "4 1/6": "other-sum"
+      }
+     },
+     {
+      "id": "share",
+      "show": "4 1/4 ÷ 1 1/4",
+      "a": "3 2/5",
+      "no": {
+       "3": "other-sum",
+       "5/17": "turns-it-round"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "5 1/3 + 3 1/2",
+      "a": "8 5/6",
+      "no": {
+       "8 2/5": "adds-top-and-bottom",
+       "18 2/3": "other-sum"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "4 3/4 − 2 2/3",
+      "a": "2 1/12",
+      "no": {
+       "2": "works-with-the-wholes-only",
+       "7 5/12": "other-sum"
+      }
+     },
+     {
+      "id": "times",
+      "show": "4 1/2 × 3 3/4",
+      "a": "16 7/8",
+      "no": {
+       "12": "works-with-the-wholes-only",
+       "12 3/8": "multiplies-parts-separately"
+      }
+     },
+     {
+      "id": "share",
+      "show": "4 1/2 ÷ 1 1/4",
+      "a": "3 3/5",
+      "no": {
+       "5/18": "turns-it-round",
+       "5 5/8": "forgets-to-turn-the-second"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "3 1/2 + 3 1/4",
+      "a": "6 3/4",
+      "no": {
+       "6 1/3": "adds-top-and-bottom",
+       "11 3/8": "other-sum"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "5 2/3 − 3 1/4",
+      "a": "2 5/12",
+      "no": {
+       "2": "works-with-the-wholes-only",
+       "8 11/12": "other-sum"
+      }
+     },
+     {
+      "id": "times",
+      "show": "4 1/2 × 1 1/3",
+      "a": "6",
+      "no": {
+       "4": "works-with-the-wholes-only",
+       "4 1/6": "multiplies-parts-separately"
+      }
+     },
+     {
+      "id": "share",
+      "show": "4 1/2 ÷ 1 1/2",
+      "a": "3",
+      "no": {
+       "1/3": "turns-it-round",
+       "6 3/4": "forgets-to-turn-the-second"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "3 1/2 + 1 3/4",
+      "a": "5 1/4",
+      "no": {
+       "4 2/3": "adds-top-and-bottom",
+       "4 1/4": "loses-a-whole"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "5 1/2 − 3 3/4",
+      "a": "1 3/4",
+      "no": {
+       "2 1/4": "smaller-from-larger",
+       "9 1/4": "other-sum"
+      }
+     },
+     {
+      "id": "times",
+      "show": "4 5/6 × 1 1/2",
+      "a": "7 1/4",
+      "no": {
+       "4": "works-with-the-wholes-only",
+       "4 5/12": "multiplies-parts-separately"
+      }
+     },
+     {
+      "id": "share",
+      "show": "1 1/2 ÷ 1 1/3",
+      "a": "1 1/8",
+      "no": {
+       "8/9": "turns-it-round",
+       "1/6": "other-sum"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "3 1/3 + 1 2/3",
+      "a": "5",
+      "no": {
+       "4 1/2": "adds-top-and-bottom",
+       "5 5/9": "other-sum"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "3 1/2 − 1 3/4",
+      "a": "1 3/4",
+      "no": {
+       "2 1/4": "smaller-from-larger",
+       "5 1/4": "other-sum"
+      }
+     },
+     {
+      "id": "times",
+      "show": "1 2/3 × 1 1/2",
+      "a": "2 1/2",
+      "no": {
+       "1": "works-with-the-wholes-only",
+       "1 1/3": "multiplies-parts-separately"
+      }
+     },
+     {
+      "id": "share",
+      "show": "5 2/3 ÷ 1 1/3",
+      "a": "4 1/4",
+      "no": {
+       "7 5/9": "forgets-to-turn-the-second",
+       "4 1/3": "other-sum"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "4 5/6 + 2 2/3",
+      "a": "7 1/2",
+      "no": {
+       "6 7/9": "adds-top-and-bottom",
+       "12 8/9": "other-sum"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "3 3/4 − 2 1/2",
+      "a": "1 1/4",
+      "no": {
+       "1": "works-with-the-wholes-only",
+       "6 1/4": "other-sum"
+      }
+     },
+     {
+      "id": "times",
+      "show": "4 1/3 × 1 1/3",
+      "a": "5 7/9",
+      "no": {
+       "4": "works-with-the-wholes-only",
+       "4 1/9": "multiplies-parts-separately"
+      }
+     },
+     {
+      "id": "share",
+      "show": "4 1/2 ÷ 2 1/4",
+      "a": "2",
+      "no": {
+       "1/2": "turns-it-round",
+       "10 1/8": "forgets-to-turn-the-second"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "5 1/4 + 2 1/2",
+      "a": "7 3/4",
+      "no": {
+       "7 1/3": "adds-top-and-bottom",
+       "2 3/4": "other-sum"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "5 5/6 − 3 1/2",
+      "a": "2 1/3",
+      "no": {
+       "2": "works-with-the-wholes-only",
+       "9 1/3": "other-sum"
+      }
+     },
+     {
+      "id": "times",
+      "show": "5 3/4 × 1 1/2",
+      "a": "8 5/8",
+      "no": {
+       "5 3/8": "multiplies-parts-separately",
+       "7 1/4": "other-sum"
+      }
+     },
+     {
+      "id": "share",
+      "show": "4 2/3 ÷ 1 2/3",
+      "a": "2 4/5",
+      "no": {
+       "5/14": "turns-it-round",
+       "7 7/9": "forgets-to-turn-the-second"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "5 1/2 + 3 3/4",
+      "a": "9 1/4",
+      "no": {
+       "8 2/3": "adds-top-and-bottom",
+       "20 5/8": "other-sum"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "5 1/2 − 1 1/4",
+      "a": "4 1/4",
+      "no": {
+       "4": "works-with-the-wholes-only",
+       "6 3/4": "other-sum"
+      }
+     },
+     {
+      "id": "times",
+      "show": "2 1/2 × 1 2/3",
+      "a": "4 1/6",
+      "no": {
+       "2": "works-with-the-wholes-only",
+       "2 1/3": "multiplies-parts-separately"
+      }
+     },
+     {
+      "id": "share",
+      "show": "3 1/2 ÷ 2 1/2",
+      "a": "1 2/5",
+      "no": {
+       "5/7": "turns-it-round",
+       "8 3/4": "forgets-to-turn-the-second"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "1 5/6 + 1 1/4",
+      "a": "3 1/12",
+      "no": {
+       "2 3/5": "adds-top-and-bottom",
+       "2 1/12": "loses-a-whole"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "3 2/3 − 1 1/2",
+      "a": "2 1/6",
+      "no": {
+       "2": "works-with-the-wholes-only",
+       "5 1/6": "other-sum"
+      }
+     },
+     {
+      "id": "times",
+      "show": "5 1/2 × 3 2/3",
+      "a": "20 1/6",
+      "no": {
+       "15 1/3": "multiplies-parts-separately",
+       "9 1/6": "other-sum"
+      }
+     },
+     {
+      "id": "share",
+      "show": "5 2/3 ÷ 3 2/3",
+      "a": "1 6/11",
+      "no": {
+       "11/17": "turns-it-round",
+       "20 7/9": "forgets-to-turn-the-second"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "trade-or-not",
+   "can": "trade",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "trade",
+    "groups": {
+     "yes": "yes, trade one",
+     "no": "no need"
+    },
+    "items": [
+     {
+      "g": "yes",
+      "t": "7 1/3 − 2 1/2",
+      "e": {
+       "no": "looks-at-the-top-numbers"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "8 2/5 − 1 1/2",
+      "e": {
+       "no": "looks-at-the-top-numbers"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "8 1/8 − 1 1/6",
+      "e": {
+       "no": "looks-at-the-top-numbers"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "6 1/3 − 2 3/5",
+      "e": {
+       "no": "does-not-compare-the-parts"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "7 1/4 − 1 2/3",
+      "e": {
+       "no": "takes-the-larger-bottom"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "6 1/8 − 1 2/3",
+      "e": {
+       "no": "takes-the-larger-bottom"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "9 1/3 − 1 1/2",
+      "e": {
+       "no": "looks-at-the-top-numbers"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "6 1/5 − 2 2/3",
+      "e": {
+       "no": "takes-the-larger-bottom"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "3 1/6 − 1 1/2",
+      "e": {
+       "no": "looks-at-the-top-numbers"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "6 3/5 − 1 2/3",
+      "e": {
+       "no": "looks-at-the-top-numbers"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "3 1/2 − 2 3/5",
+      "e": {
+       "no": "does-not-compare-the-parts"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "6 1/3 − 1 1/2",
+      "e": {
+       "no": "looks-at-the-top-numbers"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "7 1/5 − 2 1/4",
+      "e": {
+       "no": "looks-at-the-top-numbers"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "3 1/3 − 2 1/2",
+      "e": {
+       "no": "looks-at-the-top-numbers"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "7 1/3 − 1 1/2",
+      "e": {
+       "no": "looks-at-the-top-numbers"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "9 1/3 − 1 3/4",
+      "e": {
+       "no": "does-not-compare-the-parts"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "4 1/3 − 2 5/6",
+      "e": {
+       "no": "does-not-compare-the-parts"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "5 1/2 − 2 3/4",
+      "e": {
+       "no": "does-not-compare-the-parts"
+      }
+     },
+     {
+      "g": "no",
+      "t": "6 3/4 − 2 1/3",
+      "e": {
+       "yes": "does-not-compare-the-parts"
+      }
+     },
+     {
+      "g": "no",
+      "t": "5 1/2 − 2 1/6",
+      "e": {
+       "yes": "takes-the-larger-bottom"
+      }
+     },
+     {
+      "g": "no",
+      "t": "9 1/3 − 2 1/4",
+      "e": {
+       "yes": "takes-the-larger-bottom"
+      }
+     },
+     {
+      "g": "no",
+      "t": "4 1/2 − 2 1/4",
+      "e": {
+       "yes": "takes-the-larger-bottom"
+      }
+     },
+     {
+      "g": "no",
+      "t": "8 2/5 − 1 1/8",
+      "e": {
+       "yes": "takes-the-larger-bottom"
+      }
+     },
+     {
+      "g": "no",
+      "t": "7 1/2 − 2 3/8",
+      "e": {
+       "yes": "looks-at-the-top-numbers"
+      }
+     },
+     {
+      "g": "no",
+      "t": "9 1/2 − 1 2/5",
+      "e": {
+       "yes": "looks-at-the-top-numbers"
+      }
+     },
+     {
+      "g": "no",
+      "t": "5 3/4 − 1 2/3",
+      "e": {
+       "yes": "does-not-compare-the-parts"
+      }
+     },
+     {
+      "g": "no",
+      "t": "6 5/6 − 1 3/5",
+      "e": {
+       "yes": "does-not-compare-the-parts"
+      }
+     },
+     {
+      "g": "no",
+      "t": "9 4/5 − 2 3/4",
+      "e": {
+       "yes": "does-not-compare-the-parts"
+      }
+     },
+     {
+      "g": "no",
+      "t": "6 3/4 − 1 3/5",
+      "e": {
+       "yes": "takes-the-larger-bottom"
+      }
+     },
+     {
+      "g": "no",
+      "t": "8 1/2 − 2 2/5",
+      "e": {
+       "yes": "looks-at-the-top-numbers"
+      }
+     },
+     {
+      "g": "no",
+      "t": "6 3/4 − 1 1/8",
+      "e": {
+       "yes": "takes-the-larger-bottom"
+      }
+     },
+     {
+      "g": "no",
+      "t": "4 2/3 − 2 3/5",
+      "e": {
+       "yes": "looks-at-the-top-numbers"
+      }
+     },
+     {
+      "g": "no",
+      "t": "4 1/2 − 2 1/6",
+      "e": {
+       "yes": "takes-the-larger-bottom"
+      }
+     },
+     {
+      "g": "no",
+      "t": "8 3/5 − 2 1/4",
+      "e": {
+       "yes": "does-not-compare-the-parts"
+      }
+     },
+     {
+      "g": "no",
+      "t": "7 7/8 − 2 1/2",
+      "e": {
+       "yes": "does-not-compare-the-parts"
+      }
+     },
+     {
+      "g": "no",
+      "t": "8 3/4 − 2 3/5",
+      "e": {
+       "yes": "takes-the-larger-bottom"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "which-sign-fits",
+   "can": "story",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "story",
+    "items": [
+     {
+      "id": "cut",
+      "show": "A board is 6 3/4 m long. Pieces of 2 1/4 m are cut from it. How many pieces fit?",
+      "a": "6 3/4 ÷ 2 1/4",
+      "no": {
+       "6 3/4 − 2 1/4": "takes-away-instead",
+       "6 3/4 × 2 1/4": "multiplies-instead"
+      }
+     },
+     {
+      "id": "area",
+      "show": "A garden bed is 4 3/4 m long and 1 3/4 m wide. How much space does it have?",
+      "a": "4 3/4 × 1 3/4",
+      "no": {
+       "4 3/4 + 1 3/4": "adds-instead",
+       "4 3/4 ÷ 1 3/4": "divides-instead"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A rope is 6 1/2 m long. 2 1/4 m are cut off. How much is left?",
+      "a": "6 1/2 − 2 1/4",
+      "no": {
+       "6 1/2 ÷ 2 1/4": "divides-instead",
+       "6 1/2 + 2 1/4": "adds-instead"
+      }
+     },
+     {
+      "id": "both",
+      "show": "One pot holds 6 1/4 L, another 1 1/4 L. How much do they hold together?",
+      "a": "6 1/4 + 1 1/4",
+      "no": {
+       "6 1/4 × 1 1/4": "multiplies-instead",
+       "6 1/4 − 1 1/4": "takes-away-instead"
+      }
+     },
+     {
+      "id": "batch",
+      "show": "One batch of dough takes 2 1/2 cups of flour. How much flour do 6 3/4 batches take?",
+      "a": "6 3/4 × 2 1/2",
+      "no": {
+       "6 3/4 + 2 1/2": "adds-instead",
+       "6 3/4 ÷ 2 1/2": "divides-instead"
+      }
+     },
+     {
+      "id": "more",
+      "show": "One path is 4 1/2 miles long, another 2 3/4 miles. How much longer is the first?",
+      "a": "4 1/2 − 2 3/4",
+      "no": {
+       "4 1/2 ÷ 2 3/4": "divides-instead",
+       "4 1/2 + 2 3/4": "adds-instead"
+      }
+     },
+     {
+      "id": "speed",
+      "show": "A boat trip of 7 1/2 miles takes 1 1/2 hours. How many miles is that in one hour?",
+      "a": "7 1/2 ÷ 1 1/2",
+      "no": {
+       "7 1/2 − 1 1/2": "takes-away-instead",
+       "7 1/2 × 1 1/2": "multiplies-instead"
+      }
+     },
+     {
+      "id": "fill",
+      "show": "There are 2 1/2 cups of rice in a jar. 3 3/4 cups are poured in. How much is in it now?",
+      "a": "3 3/4 + 2 1/2",
+      "no": {
+       "3 3/4 × 2 1/2": "multiplies-instead",
+       "3 3/4 − 2 1/2": "takes-away-instead"
+      }
+     },
+     {
+      "id": "cut",
+      "show": "A board is 12 1/2 m long. Pieces of 2 1/2 m are cut from it. How many pieces fit?",
+      "a": "12 1/2 ÷ 2 1/2",
+      "no": {
+       "12 1/2 − 2 1/2": "takes-away-instead",
+       "12 1/2 × 2 1/2": "multiplies-instead"
+      }
+     },
+     {
+      "id": "area",
+      "show": "A garden bed is 3 1/2 m long and 1 1/2 m wide. How much space does it have?",
+      "a": "3 1/2 × 1 1/2",
+      "no": {
+       "3 1/2 + 1 1/2": "adds-instead",
+       "3 1/2 ÷ 1 1/2": "divides-instead"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A rope is 5 1/4 m long. 1 1/2 m are cut off. How much is left?",
+      "a": "5 1/4 − 1 1/2",
+      "no": {
+       "5 1/4 ÷ 1 1/2": "divides-instead",
+       "5 1/4 + 1 1/2": "adds-instead"
+      }
+     },
+     {
+      "id": "both",
+      "show": "One pot holds 5 1/2 L, another 2 1/2 L. How much do they hold together?",
+      "a": "5 1/2 + 2 1/2",
+      "no": {
+       "5 1/2 × 2 1/2": "multiplies-instead",
+       "5 1/2 − 2 1/2": "takes-away-instead"
+      }
+     },
+     {
+      "id": "batch",
+      "show": "One batch of dough takes 1 1/2 cups of flour. How much flour do 3 1/2 batches take?",
+      "a": "3 1/2 × 1 1/2",
+      "no": {
+       "3 1/2 + 1 1/2": "adds-instead",
+       "3 1/2 ÷ 1 1/2": "divides-instead"
+      }
+     },
+     {
+      "id": "more",
+      "show": "One path is 3 3/4 miles long, another 2 1/2 miles. How much longer is the first?",
+      "a": "3 3/4 − 2 1/2",
+      "no": {
+       "3 3/4 ÷ 2 1/2": "divides-instead",
+       "3 3/4 + 2 1/2": "adds-instead"
+      }
+     },
+     {
+      "id": "speed",
+      "show": "A boat trip of 8 1/4 miles takes 2 3/4 hours. How many miles is that in one hour?",
+      "a": "8 1/4 ÷ 2 3/4",
+      "no": {
+       "8 1/4 − 2 3/4": "takes-away-instead",
+       "8 1/4 × 2 3/4": "multiplies-instead"
+      }
+     },
+     {
+      "id": "fill",
+      "show": "There are 2 1/2 cups of rice in a jar. 3 1/2 cups are poured in. How much is in it now?",
+      "a": "3 1/2 + 2 1/2",
+      "no": {
+       "3 1/2 × 2 1/2": "multiplies-instead",
+       "3 1/2 − 2 1/2": "takes-away-instead"
+      }
+     },
+     {
+      "id": "cut",
+      "show": "A board is 7 1/2 m long. Pieces of 2 1/2 m are cut from it. How many pieces fit?",
+      "a": "7 1/2 ÷ 2 1/2",
+      "no": {
+       "7 1/2 − 2 1/2": "takes-away-instead",
+       "7 1/2 × 2 1/2": "multiplies-instead"
+      }
+     },
+     {
+      "id": "area",
+      "show": "A garden bed is 3 1/4 m long and 1 1/2 m wide. How much space does it have?",
+      "a": "3 1/4 × 1 1/2",
+      "no": {
+       "3 1/4 + 1 1/2": "adds-instead",
+       "3 1/4 ÷ 1 1/2": "divides-instead"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A rope is 4 1/4 m long. 1 1/2 m are cut off. How much is left?",
+      "a": "4 1/4 − 1 1/2",
+      "no": {
+       "4 1/4 ÷ 1 1/2": "divides-instead",
+       "4 1/4 + 1 1/2": "adds-instead"
+      }
+     },
+     {
+      "id": "both",
+      "show": "One pot holds 6 1/2 L, another 1 1/2 L. How much do they hold together?",
+      "a": "6 1/2 + 1 1/2",
+      "no": {
+       "6 1/2 × 1 1/2": "multiplies-instead",
+       "6 1/2 − 1 1/2": "takes-away-instead"
+      }
+     },
+     {
+      "id": "batch",
+      "show": "One batch of dough takes 1 1/2 cups of flour. How much flour do 6 1/2 batches take?",
+      "a": "6 1/2 × 1 1/2",
+      "no": {
+       "6 1/2 + 1 1/2": "adds-instead",
+       "6 1/2 ÷ 1 1/2": "divides-instead"
+      }
+     },
+     {
+      "id": "more",
+      "show": "One path is 3 3/4 miles long, another 2 3/4 miles. How much longer is the first?",
+      "a": "3 3/4 − 2 3/4",
+      "no": {
+       "3 3/4 ÷ 2 3/4": "divides-instead",
+       "3 3/4 + 2 3/4": "adds-instead"
+      }
+     },
+     {
+      "id": "speed",
+      "show": "A boat trip of 8 3/4 miles takes 1 3/4 hours. How many miles is that in one hour?",
+      "a": "8 3/4 ÷ 1 3/4",
+      "no": {
+       "8 3/4 − 1 3/4": "takes-away-instead",
+       "8 3/4 × 1 3/4": "multiplies-instead"
+      }
+     },
+     {
+      "id": "fill",
+      "show": "There are 2 1/2 cups of rice in a jar. 6 1/2 cups are poured in. How much is in it now?",
+      "a": "6 1/2 + 2 1/2",
+      "no": {
+       "6 1/2 × 2 1/2": "multiplies-instead",
+       "6 1/2 − 2 1/2": "takes-away-instead"
+      }
+     },
+     {
+      "id": "cut",
+      "show": "A board is 7 1/2 m long. Pieces of 1 1/2 m are cut from it. How many pieces fit?",
+      "a": "7 1/2 ÷ 1 1/2",
+      "no": {
+       "7 1/2 − 1 1/2": "takes-away-instead",
+       "7 1/2 × 1 1/2": "multiplies-instead"
+      }
+     },
+     {
+      "id": "area",
+      "show": "A garden bed is 5 1/2 m long and 2 1/2 m wide. How much space does it have?",
+      "a": "5 1/2 × 2 1/2",
+      "no": {
+       "5 1/2 + 2 1/2": "adds-instead",
+       "5 1/2 ÷ 2 1/2": "divides-instead"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A rope is 6 3/4 m long. 2 3/4 m are cut off. How much is left?",
+      "a": "6 3/4 − 2 3/4",
+      "no": {
+       "6 3/4 ÷ 2 3/4": "divides-instead",
+       "6 3/4 + 2 3/4": "adds-instead"
+      }
+     },
+     {
+      "id": "both",
+      "show": "One pot holds 6 1/2 L, another 2 1/2 L. How much do they hold together?",
+      "a": "6 1/2 + 2 1/2",
+      "no": {
+       "6 1/2 × 2 1/2": "multiplies-instead",
+       "6 1/2 − 2 1/2": "takes-away-instead"
+      }
+     },
+     {
+      "id": "batch",
+      "show": "One batch of dough takes 2 3/4 cups of flour. How much flour do 4 1/2 batches take?",
+      "a": "4 1/2 × 2 3/4",
+      "no": {
+       "4 1/2 + 2 3/4": "adds-instead",
+       "4 1/2 ÷ 2 3/4": "divides-instead"
+      }
+     },
+     {
+      "id": "more",
+      "show": "One path is 6 1/2 miles long, another 2 1/2 miles. How much longer is the first?",
+      "a": "6 1/2 − 2 1/2",
+      "no": {
+       "6 1/2 ÷ 2 1/2": "divides-instead",
+       "6 1/2 + 2 1/2": "adds-instead"
+      }
+     },
+     {
+      "id": "speed",
+      "show": "A boat trip of 7 1/2 miles takes 1 1/4 hours. How many miles is that in one hour?",
+      "a": "7 1/2 ÷ 1 1/4",
+      "no": {
+       "7 1/2 − 1 1/4": "takes-away-instead",
+       "7 1/2 × 1 1/4": "multiplies-instead"
+      }
+     },
+     {
+      "id": "fill",
+      "show": "There are 1 1/2 cups of rice in a jar. 5 1/4 cups are poured in. How much is in it now?",
+      "a": "5 1/4 + 1 1/2",
+      "no": {
+       "5 1/4 × 1 1/2": "multiplies-instead",
+       "5 1/4 − 1 1/2": "takes-away-instead"
+      }
+     },
+     {
+      "id": "cut",
+      "show": "A board is 8 3/4 m long. Pieces of 1 1/4 m are cut from it. How many pieces fit?",
+      "a": "8 3/4 ÷ 1 1/4",
+      "no": {
+       "8 3/4 − 1 1/4": "takes-away-instead",
+       "8 3/4 × 1 1/4": "multiplies-instead"
+      }
+     },
+     {
+      "id": "area",
+      "show": "A garden bed is 3 1/2 m long and 2 1/2 m wide. How much space does it have?",
+      "a": "3 1/2 × 2 1/2",
+      "no": {
+       "3 1/2 + 2 1/2": "adds-instead",
+       "3 1/2 ÷ 2 1/2": "divides-instead"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A rope is 6 3/4 m long. 1 3/4 m are cut off. How much is left?",
+      "a": "6 3/4 − 1 3/4",
+      "no": {
+       "6 3/4 ÷ 1 3/4": "divides-instead",
+       "6 3/4 + 1 3/4": "adds-instead"
+      }
+     },
+     {
+      "id": "both",
+      "show": "One pot holds 5 1/4 L, another 1 1/2 L. How much do they hold together?",
+      "a": "5 1/4 + 1 1/2",
+      "no": {
+       "5 1/4 × 1 1/2": "multiplies-instead",
+       "5 1/4 − 1 1/2": "takes-away-instead"
+      }
+     },
+     {
+      "id": "batch",
+      "show": "One batch of dough takes 1 1/2 cups of flour. How much flour do 4 1/2 batches take?",
+      "a": "4 1/2 × 1 1/2",
+      "no": {
+       "4 1/2 + 1 1/2": "adds-instead",
+       "4 1/2 ÷ 1 1/2": "divides-instead"
+      }
+     },
+     {
+      "id": "more",
+      "show": "One path is 4 3/4 miles long, another 2 1/2 miles. How much longer is the first?",
+      "a": "4 3/4 − 2 1/2",
+      "no": {
+       "4 3/4 ÷ 2 1/2": "divides-instead",
+       "4 3/4 + 2 1/2": "adds-instead"
+      }
+     },
+     {
+      "id": "speed",
+      "show": "A boat trip of 13 3/4 miles takes 2 3/4 hours. How many miles is that in one hour?",
+      "a": "13 3/4 ÷ 2 3/4",
+      "no": {
+       "13 3/4 − 2 3/4": "takes-away-instead",
+       "13 3/4 × 2 3/4": "multiplies-instead"
+      }
+     },
+     {
+      "id": "fill",
+      "show": "There are 1 1/4 cups of rice in a jar. 4 1/2 cups are poured in. How much is in it now?",
+      "a": "4 1/2 + 1 1/4",
+      "no": {
+       "4 1/2 × 1 1/4": "multiplies-instead",
+       "4 1/2 − 1 1/4": "takes-away-instead"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "two-shelves-from-one-board",
+   "can": "shelf",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "8 1/2 feet",
+      "s": "2 3/4 feet",
+      "r": "3 feet",
+      "y": "yes: 3 feet are left, and that is more than 2 3/4"
+     },
+     {
+      "b": "10 1/4 feet",
+      "s": "3 1/2 feet",
+      "r": "3 1/4 feet",
+      "y": "no: 3 1/4 feet are left, and that is less than 3 1/2"
+     },
+     {
+      "b": "6 feet",
+      "s": "1 3/4 feet",
+      "r": "2 1/2 feet",
+      "y": "yes: 2 1/2 feet are left"
+     }
+    ]
+   },
+   "materials": "paper | pencil | ruler",
+   "setup": "child draws the board as a long bar: {b}",
+   "ask": "say: two shelves, each {s} long, are cut from it | ask: about how much is left? then work it out | answer: {r} | ask: is there enough for a third shelf? | answer: {y} | ask: did you take away two times, or first add the two shelves? do both give the same?",
+   "watch": [
+    {
+     "see": "rounds to whole feet first",
+     "means": "has a guess to check with",
+     "next": "ask: is what is really left a little more or a little less?"
+    },
+    {
+     "see": "adds the two shelves first",
+     "means": "just as good",
+     "next": "ask: which way had the easier numbers?"
+    },
+    {
+     "see": "gets stuck at the fraction",
+     "means": "a whole must be opened",
+     "next": "draw the last foot of the board, cut into fourths"
+    }
+   ],
+   "safety": "a drawing, no saw"
+  },
+  {
+   "id": "more-guests-fewer-guests",
+   "can": "recipe",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "i": "2 1/4 cups of flour",
+      "u": "4 1/2 cups",
+      "m": "3 3/8 cups",
+      "d": "1 1/8 cups"
+     },
+     {
+      "i": "1 1/2 cups of milk",
+      "u": "3 cups",
+      "m": "2 1/4 cups",
+      "d": "3/4 cup"
+     }
+    ]
+   },
+   "materials": "paper | pencil | measuring cups to look at, if you have them",
+   "setup": "write: the recipe for 4 people takes {i}",
+   "ask": "ask: how much for 8 people? for 6? for 2? guess each time first | answer: 8 people {u}, 6 people {m}, 2 people {d} | ask: which sign did you use each time? could you find the amount for 6 from the ones for 4 and for 2?",
+   "watch": [
+    {
+     "see": "finds 6 people as 4 and 2 together",
+     "means": "a clever way with adding only",
+     "next": "ask: and for 10 people?"
+    },
+    {
+     "see": "halves the whole and the part separately, and loses something",
+     "means": "half of 1 is a half",
+     "next": "draw the cups and cut each one in half"
+    },
+    {
+     "see": "adds 2 cups for 2 more people",
+     "means": "may add in place of multiplying",
+     "next": "ask: how much is it for one person?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-of-three-can-be-right",
+   "can": "judge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "2 3/4 × 1 1/2",
+      "x": "2 3/8, 4 1/8 and 8 1/4",
+      "a": "4 1/8: near 3 times 1 1/2",
+      "w": "2 3/8 has only 2 times 1 and 3/4 times 1/2; 8 1/4 is twice as much"
+     },
+     {
+      "q": "4 1/3 − 1 3/4",
+      "x": "3 7/12, 2 7/12 and 6 1/12",
+      "a": "2 7/12: near 4 less 2",
+      "w": "3 7/12 forgot the trade; 6 1/12 was added"
+     },
+     {
+      "q": "4 1/2 ÷ 1 1/2",
+      "x": "3, 1/3 and 6 3/4",
+      "a": "3: 1 1/2 fits three times",
+      "w": "1/3 is turned round; 6 3/4 was multiplied"
+     },
+     {
+      "q": "3 2/3 + 1 1/2",
+      "x": "4 3/5, 4 1/6 and 5 1/6",
+      "a": "5 1/6: near 4 and 1 1/2, a little less",
+      "w": "4 3/5 added tops and bottoms; 4 1/6 lost a whole"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "write {q} and the three answers: {x}",
+   "ask": "say: only one can be right | ask: which ones can you cross out without working it out? why? | then work it out | answer: {a} | ask: what did the other two people do? | {w}",
+   "watch": [
+    {
+     "see": "crosses out by size",
+     "means": "uses the guess as a guard",
+     "next": "ask: could two answers both have the right size?"
+    },
+    {
+     "see": "works it out first",
+     "means": "right; then the guess is the check",
+     "next": "ask: how could you have seen it sooner?"
+    },
+    {
+     "see": "finds the wrong ones, not the reason",
+     "means": "the reason is the harder part",
+     "next": "try it: add the tops and the bottoms; what comes out?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "multiplying in four pieces": "multiplying-mixed-numbers",
+  "taking away unlike fractions": "subtracting-fractions-unlike-denominators"
+ },
+ "sources": [
+  "https://ctlm.uni.edu/sites/default/files/inline-files/check_your_understandingsubtracting_fractions_1.pdf"
+ ]
+}

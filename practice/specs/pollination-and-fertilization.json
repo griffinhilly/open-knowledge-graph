@@ -1,0 +1,919 @@
+{
+ "topic": "pollination-and-fertilization",
+ "understand": {
+  "three": "three things follow each other: pollen is carried to the stigma; a sperm cell joins an egg cell; seed and fruit grow",
+  "tube": "a pollen grain on the stigma grows a thin tube down to an ovule, and sperm cells travel through it",
+  "parts": "the ovule becomes the seed, the ovary around it becomes the fruit",
+  "count": "each seed needs a pollen grain of its own",
+  "fail": "pollen on the stigma is no promise: it can be the wrong kind, too dry or too cold, and no seed forms",
+  "food": "about three out of four leading food crops give more or better food with the help of animals; wheat, rice and corn use wind or their own pollen"
+ },
+ "can": {
+  "step": {
+   "claim": "recognize",
+   "does": "tells pollination, fertilization and the growing of seed and fruit apart"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "puts the way from pollen to fruit in order"
+  },
+  "part": {
+   "claim": "recognize",
+   "does": "links a part of the flower with its job or with what it becomes"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains missing seeds and odd fruit"
+  },
+  "count": {
+   "claim": "explain",
+   "does": "reads from seeds how many pollen grains did their work"
+  },
+  "trouble": {
+   "claim": "transfer",
+   "does": "finds the step at which it stopped"
+  }
+ },
+ "errors": {
+  "thinks-landing-is-joining": {
+   "looks": "takes pollen on the stigma for fertilization",
+   "suggests": "the two words are often used as one",
+   "next": "ask: has the pollen met the egg yet? how far is it still?"
+  },
+  "thinks-joining-is-carrying": {
+   "looks": "takes the joining of the cells for the carrying of pollen",
+   "suggests": "the two words are often used as one",
+   "next": "ask: does this happen outside on the flower, or deep inside?"
+  },
+  "thinks-the-fruit-comes-first": {
+   "looks": "mixes the joining with what grows after it",
+   "suggests": "may see one long step",
+   "next": "ask: what must have happened before a seed can begin?"
+  },
+  "thinks-one-grain-does-all": {
+   "looks": "lets one pollen grain make all the seeds",
+   "suggests": "may not count",
+   "next": "ask: how many eggs are waiting in there?"
+  },
+  "thinks-only-bees": {
+   "looks": "says no plant can do without bees",
+   "suggests": "bees are in every story about it",
+   "next": "ask: who visits a grass flower?"
+  },
+  "mixes-pollen-and-seed": {
+   "looks": "takes pollen for seeds",
+   "suggests": "both are small and both travel",
+   "next": "ask: could a new plant come out of it by itself?"
+  },
+  "thinks-any-pollen-fits": {
+   "looks": "lets pollen of any plant work",
+   "suggests": "may not know that the kinds must match",
+   "next": "ask: would you expect a tulip with tomato seeds?"
+  },
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud together and say what makes it belong there"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close in place or job",
+   "suggests": "may mix up two neighbors",
+   "next": "say in one sentence what each of the two does"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name far from the clue",
+   "suggests": "may not know this one yet, or tapped too fast",
+   "next": "find it in a picture or in the lesson and say its job aloud"
+  },
+  "starts-at-the-end": {
+   "looks": "taps the steps in exactly the opposite order",
+   "suggests": "may be starting from the end, or may have read the question the other way round",
+   "next": "ask: where does the question begin?"
+  },
+  "swaps-two-steps": {
+   "looks": "has the steps in a mixed order",
+   "suggests": "may know the steps and not yet what leads to what; with three steps this can also be a guess",
+   "next": "tell the three as a short story and listen for what cannot come yet"
+  },
+  "picks-an-odd-reason": {
+   "looks": "gives a reason that does not fit",
+   "suggests": "may not link the part and its job yet",
+   "next": "ask: what would go wrong without it?"
+  }
+ },
+ "lines": {
+  "three": "what is happening here?",
+  "three.carry": "pollen gets from an anther to a stigma; that is pollination",
+  "three.join": "a sperm cell and an egg cell become one; that is fertilization",
+  "three.grow": "the joining is over; now the ovule turns into a seed and the ovary into a fruit",
+  "cherry": "from a cherry flower to a cherry. tap the steps in order, beginning with the bee",
+  "cherry.why": "landing, tube, arrival, joining, seed and fruit: pollination is the first, fertilization the fourth",
+  "corn": "how one corn kernel comes about. tap in order, beginning at the top of the plant",
+  "corn.why": "each silk leads to one place on the cob, so each kernel has its own grain of pollen",
+  "squash": "a gardener helps a squash. tap in order, beginning with the brush",
+  "squash.why": "a squash plant has two kinds of flower; the brush does what a bee does",
+  "flowerpart": "which part of the flower is it?",
+  "flowerpart.flip": "what fits this part?",
+  "flowerpart.w1": "anther: the dusty tip that makes pollen",
+  "flowerpart.w2": "filament: the word means thread",
+  "flowerpart.w3": "stigma: the landing place on top",
+  "flowerpart.w4": "style: the way down for the pollen tube",
+  "flowerpart.w5": "ovule: a small bud with one egg cell in it",
+  "flowerpart.w6": "ovary: the swollen base that holds the ovules",
+  "flowerpart.w7": "petal: often bright; wind flowers hardly need it",
+  "flowerpart.w8": "sepal: often green, the coat of the bud",
+  "flowerpart.w9": "pollen grain: a carrier of sperm cells, not a seed",
+  "flowerpart.why": "say the name and the job together",
+  "noseed.gaps": "What went wrong there?",
+  "noseed.gaps.why": "each silk leads to one kernel; corn is served by wind; heat and drought can also stop the pollen",
+  "noseed.lopsided": "Why is it flat there?",
+  "noseed.lopsided.why": "growing seeds give the signal to the flesh around them to grow",
+  "noseed.wrongkind": "What will grow?",
+  "noseed.wrongkind.why": "the pollen must be of the same or a very close kind",
+  "noseed.landed": "What happened?",
+  "noseed.landed.why": "landing is only the first step; the tube never reached the egg",
+  "noseed.ten": "How many pollen grains did their work, at least?",
+  "noseed.ten.why": "one grain for each egg; many more may have landed",
+  "noseed.wheat": "What is true?",
+  "noseed.wheat.why": "wheat, rice and corn use wind or their own pollen; many fruits, nuts and seeds need animals",
+  "noseed.wind": "Why is that enough?",
+  "noseed.wind.why": "colors and scents call animals; wind flowers make much pollen instead, as most of it goes astray",
+  "noseed.pollen-seed": "What will come up?",
+  "noseed.pollen-seed.why": "pollen only carries sperm cells; a seed holds a whole tiny plant",
+  "noseed.fruit": "Which part of the flower were they?",
+  "noseed.fruit.why": "the ovary swells around the seeds; that is why there are seeds inside",
+  "noseed.tent": "What do you expect?",
+  "noseed.tent.why": "its pollen is heavy and sticky; wind does not carry it to the other flowers",
+  "noseed.beans": "Is that pollination?",
+  "noseed.beans.why": "the way was short, but it counts; many plants can do it, others cannot",
+  "noseed.orchard": "What do they want?",
+  "noseed.orchard.why": "most kinds of almond tree need pollen from another kind of almond tree"
+ },
+ "tasks": [
+  {
+   "id": "which-of-the-three",
+   "can": "step",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 12,
+   "about": "story",
+   "gen": "sortInto",
+   "params": {
+    "ask": "three",
+    "groups": {
+     "carry": "pollen is carried",
+     "join": "two cells join",
+     "grow": "seed or fruit grows"
+    },
+    "items": [
+     {
+      "t": "A bee brushes yellow dust onto a sticky tip.",
+      "g": "carry",
+      "e": {
+       "join": "thinks-landing-is-joining",
+       "grow": "wrong-group"
+      }
+     },
+     {
+      "t": "Wind blows dust from corn tassels onto the silks.",
+      "g": "carry",
+      "e": {
+       "join": "thinks-landing-is-joining",
+       "grow": "wrong-group"
+      }
+     },
+     {
+      "t": "A bat with a dusty face visits the next cactus flower.",
+      "g": "carry",
+      "e": {
+       "join": "thinks-landing-is-joining",
+       "grow": "wrong-group"
+      }
+     },
+     {
+      "t": "A hummingbird brings grains on its head from bloom to bloom.",
+      "g": "carry",
+      "e": {
+       "join": "thinks-landing-is-joining",
+       "grow": "wrong-group"
+      }
+     },
+     {
+      "t": "A gardener dabs a squash flower with a soft brush.",
+      "g": "carry",
+      "e": {
+       "join": "thinks-landing-is-joining",
+       "grow": "wrong-group"
+      }
+     },
+     {
+      "t": "A moth leaves grains on a white flower at night.",
+      "g": "carry",
+      "e": {
+       "join": "thinks-landing-is-joining",
+       "grow": "wrong-group"
+      }
+     },
+     {
+      "t": "Dust from a birch lands on the flower of another birch.",
+      "g": "carry",
+      "e": {
+       "join": "thinks-landing-is-joining",
+       "grow": "wrong-group"
+      }
+     },
+     {
+      "t": "A pea flower drops its dust on its own stigma, still closed.",
+      "g": "carry",
+      "e": {
+       "join": "thinks-landing-is-joining",
+       "grow": "wrong-group"
+      }
+     },
+     {
+      "t": "A beetle walks over a stigma with grains on its legs.",
+      "g": "carry",
+      "e": {
+       "join": "thinks-landing-is-joining",
+       "grow": "wrong-group"
+      }
+     },
+     {
+      "t": "Grass dust drifts across a field and is caught by feathery tips.",
+      "g": "carry",
+      "e": {
+       "join": "thinks-landing-is-joining",
+       "grow": "wrong-group"
+      }
+     },
+     {
+      "t": "A fly creeps into a cocoa flower and leaves a few grains behind.",
+      "g": "carry",
+      "e": {
+       "join": "thinks-landing-is-joining",
+       "grow": "wrong-group"
+      }
+     },
+     {
+      "t": "A sperm cell meets the egg in an ovule.",
+      "g": "join",
+      "e": {
+       "carry": "thinks-joining-is-carrying",
+       "grow": "thinks-the-fruit-comes-first"
+      }
+     },
+     {
+      "t": "Out of two cells comes the first cell of a new plant.",
+      "g": "join",
+      "e": {
+       "carry": "thinks-joining-is-carrying",
+       "grow": "thinks-the-fruit-comes-first"
+      }
+     },
+     {
+      "t": "Deep in the ovary, two cells become one.",
+      "g": "join",
+      "e": {
+       "carry": "thinks-joining-is-carrying",
+       "grow": "thinks-the-fruit-comes-first"
+      }
+     },
+     {
+      "t": "The tube has arrived, and its sperm reaches the egg.",
+      "g": "join",
+      "e": {
+       "carry": "thinks-joining-is-carrying",
+       "grow": "thinks-the-fruit-comes-first"
+      }
+     },
+     {
+      "t": "The DNA of two parents comes together in one cell.",
+      "g": "join",
+      "e": {
+       "carry": "thinks-joining-is-carrying",
+       "grow": "thinks-the-fruit-comes-first"
+      }
+     },
+     {
+      "t": "In the ovule of a pea, sperm and egg melt together.",
+      "g": "join",
+      "e": {
+       "carry": "thinks-joining-is-carrying",
+       "grow": "thinks-the-fruit-comes-first"
+      }
+     },
+     {
+      "t": "At the lower end of a silk, the egg of one future kernel gets its sperm.",
+      "g": "join",
+      "e": {
+       "carry": "thinks-joining-is-carrying",
+       "grow": "thinks-the-fruit-comes-first"
+      }
+     },
+     {
+      "t": "Something happens that no eye can see: a new plant begins as one cell.",
+      "g": "join",
+      "e": {
+       "carry": "thinks-joining-is-carrying",
+       "grow": "thinks-the-fruit-comes-first"
+      }
+     },
+     {
+      "t": "An egg cell in a cherry flower is no longer alone.",
+      "g": "join",
+      "e": {
+       "carry": "thinks-joining-is-carrying",
+       "grow": "thinks-the-fruit-comes-first"
+      }
+     },
+     {
+      "t": "The egg of a sunflower takes in one sperm cell.",
+      "g": "join",
+      "e": {
+       "carry": "thinks-joining-is-carrying",
+       "grow": "thinks-the-fruit-comes-first"
+      }
+     },
+     {
+      "t": "Half of the instructions from each parent become a full set.",
+      "g": "join",
+      "e": {
+       "carry": "thinks-joining-is-carrying",
+       "grow": "thinks-the-fruit-comes-first"
+      }
+     },
+     {
+      "t": "The base of a cherry flower swells and turns green.",
+      "g": "grow",
+      "e": {
+       "join": "thinks-the-fruit-comes-first",
+       "carry": "wrong-group"
+      }
+     },
+     {
+      "t": "An ovule gets a hard coat.",
+      "g": "grow",
+      "e": {
+       "join": "thinks-the-fruit-comes-first",
+       "carry": "wrong-group"
+      }
+     },
+     {
+      "t": "A tiny plant forms, with a store of food around it.",
+      "g": "grow",
+      "e": {
+       "join": "thinks-the-fruit-comes-first",
+       "carry": "wrong-group"
+      }
+     },
+     {
+      "t": "A pea pod gets longer and its peas rounder.",
+      "g": "grow",
+      "e": {
+       "join": "thinks-the-fruit-comes-first",
+       "carry": "wrong-group"
+      }
+     },
+     {
+      "t": "Petals fall, and a small green tomato is left.",
+      "g": "grow",
+      "e": {
+       "join": "thinks-the-fruit-comes-first",
+       "carry": "wrong-group"
+      }
+     },
+     {
+      "t": "A pumpkin gets heavier from week to week.",
+      "g": "grow",
+      "e": {
+       "join": "thinks-the-fruit-comes-first",
+       "carry": "wrong-group"
+      }
+     },
+     {
+      "t": "Corn kernels fill up with milky juice.",
+      "g": "grow",
+      "e": {
+       "join": "thinks-the-fruit-comes-first",
+       "carry": "wrong-group"
+      }
+     },
+     {
+      "t": "An apple turns from sour to sweet.",
+      "g": "grow",
+      "e": {
+       "join": "thinks-the-fruit-comes-first",
+       "carry": "wrong-group"
+      }
+     },
+     {
+      "t": "The ovary wall becomes the soft flesh of a peach.",
+      "g": "grow",
+      "e": {
+       "join": "thinks-the-fruit-comes-first",
+       "carry": "wrong-group"
+      }
+     },
+     {
+      "t": "Under a wilted poppy, a round box full of grains ripens.",
+      "g": "grow",
+      "e": {
+       "join": "thinks-the-fruit-comes-first",
+       "carry": "wrong-group"
+      }
+     },
+     {
+      "t": "A bean seed dries and rattles in its pod.",
+      "g": "grow",
+      "e": {
+       "join": "thinks-the-fruit-comes-first",
+       "carry": "wrong-group"
+      }
+     },
+     {
+      "t": "A grain with two sperm cells inside lands on a stigma.",
+      "g": "carry",
+      "e": {
+       "join": "thinks-landing-is-joining",
+       "grow": "wrong-group"
+      }
+     },
+     {
+      "t": "The first cell of a new plant has become many cells.",
+      "g": "grow",
+      "e": {
+       "join": "thinks-the-fruit-comes-first",
+       "carry": "wrong-group"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "from-dust-to-fruit",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "about": "story",
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "cherry",
+      "steps": [
+       "A bee leaves a pollen grain on the stigma.",
+       "The grain grows a tube down the style.",
+       "The tube reaches an ovule.",
+       "A sperm cell joins the egg cell.",
+       "The ovule becomes a seed, and the fruit swells around it."
+      ]
+     },
+     {
+      "id": "corn",
+      "steps": [
+       "The tassel lets its pollen go.",
+       "Wind drops a grain on a silk.",
+       "A tube grows down inside the silk.",
+       "Sperm and egg join at the lower end.",
+       "A kernel fills up on the cob."
+      ]
+     },
+     {
+      "id": "squash",
+      "steps": [
+       "A brush picks up pollen in a flower without a small squash.",
+       "The brush dabs it on the stigma of another flower.",
+       "Tubes grow down to the ovules.",
+       "Sperm cells join egg cells.",
+       "The small squash under the flower grows large."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "part-and-its-job",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "about": "story",
+   "gen": "matchUp",
+   "params": {
+    "ask": "flowerpart",
+    "pairs": [
+     {
+      "q": "It makes the pollen.",
+      "a": "anther",
+      "near": [
+       "filament",
+       "ovary"
+      ],
+      "w": "w1"
+     },
+     {
+      "q": "Its dust sticks to the legs of a bee.",
+      "a": "anther",
+      "near": [
+       "stigma",
+       "petal"
+      ],
+      "w": "w1"
+     },
+     {
+      "q": "It is the thin stalk that holds the pollen maker up.",
+      "a": "filament",
+      "near": [
+       "style",
+       "sepal"
+      ],
+      "w": "w2"
+     },
+     {
+      "q": "It is sticky or feathery and catches pollen.",
+      "a": "stigma",
+      "near": [
+       "anther",
+       "style"
+      ],
+      "w": "w3"
+     },
+     {
+      "q": "The tube of a pollen grain begins here.",
+      "a": "stigma",
+      "near": [
+       "anther",
+       "ovule"
+      ],
+      "w": "w3"
+     },
+     {
+      "q": "It is the neck between the landing place and the ovary.",
+      "a": "style",
+      "near": [
+       "filament",
+       "sepal"
+      ],
+      "w": "w4"
+     },
+     {
+      "q": "It becomes the seed.",
+      "a": "ovule",
+      "near": [
+       "ovary",
+       "anther"
+      ],
+      "w": "w5"
+     },
+     {
+      "q": "It holds one egg cell.",
+      "a": "ovule",
+      "near": [
+       "ovary",
+       "pollen grain"
+      ],
+      "w": "w5"
+     },
+     {
+      "q": "It becomes the fruit.",
+      "a": "ovary",
+      "near": [
+       "ovule",
+       "petal"
+      ],
+      "w": "w6"
+     },
+     {
+      "q": "A pea pod was once this part.",
+      "a": "ovary",
+      "near": [
+       "ovule",
+       "petal"
+      ],
+      "w": "w6"
+     },
+     {
+      "q": "Its color and scent call animals.",
+      "a": "petal",
+      "near": [
+       "stigma",
+       "sepal"
+      ],
+      "w": "w7"
+     },
+     {
+      "q": "It wraps the bud before the flower opens.",
+      "a": "sepal",
+      "near": [
+       "petal",
+       "ovary"
+      ],
+      "w": "w8"
+     },
+     {
+      "q": "It is tiny, and carries sperm cells.",
+      "a": "pollen grain",
+      "near": [
+       "ovule",
+       "anther"
+      ],
+      "w": "w9"
+     },
+     {
+      "q": "It lifts the dusty tip up to where a bee brushes past.",
+      "a": "filament",
+      "near": [
+       "style",
+       "petal"
+      ],
+      "w": "w2"
+     },
+     {
+      "q": "It is often green and sits just below the petals.",
+      "a": "sepal",
+      "near": [
+       "ovary",
+       "filament"
+      ],
+      "w": "w8"
+     },
+     {
+      "q": "Wind or a bee brings it from flower to flower.",
+      "a": "pollen grain",
+      "near": [
+       "ovule",
+       "petal"
+      ],
+      "w": "w9"
+     }
+    ],
+    "flip": true
+   }
+  },
+  {
+   "id": "why-is-there-no-seed",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 10,
+   "about": "story",
+   "gen": "askAbout",
+   "params": {
+    "ask": "noseed",
+    "items": [
+     {
+      "id": "gaps",
+      "show": "An ear of corn has gaps where kernels are missing.",
+      "a": "Those silks got no good pollen.",
+      "no": {
+       "Somebody sowed too few kernels in spring": "mixes-pollen-and-seed",
+       "Bees came too late": "thinks-only-bees"
+      }
+     },
+     {
+      "id": "lopsided",
+      "show": "An apple is round on one side and flat on the other. There are no seeds on the flat side.",
+      "a": "Seeds help the flesh to grow.",
+      "no": {
+       "It fell on that side": "picks-an-odd-reason",
+       "That side had two bees": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "wrongkind",
+      "show": "A bee carries tulip pollen onto a tomato flower.",
+      "a": "Nothing from that pollen",
+      "no": {
+       "A tomato with tulip petals on it": "thinks-any-pollen-fits",
+       "A tulip with small tomatoes": "thinks-any-pollen-fits"
+      }
+     },
+     {
+      "id": "landed",
+      "show": "Pollen has landed on a stigma. That night there is a hard frost, and the flower dies.",
+      "a": "Pollination, but no more",
+      "no": {
+       "Pollination and fertilization, but no fruit": "thinks-landing-is-joining",
+       "Fertilization only": "thinks-joining-is-carrying"
+      }
+     },
+     {
+      "id": "ten",
+      "show": "There are ten ripe seeds in a pod.",
+      "a": "Ten",
+      "no": {
+       "One": "thinks-one-grain-does-all",
+       "None, for the bee did it": "thinks-one-grain-does-all"
+      }
+     },
+     {
+      "id": "wheat",
+      "show": "Lee says: with no bees there would be nothing left to eat.",
+      "a": "Less fruit and nuts, but still grain",
+      "no": {
+       "Nothing at all would grow": "thinks-only-bees",
+       "Nothing would change": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "wind",
+      "show": "Oak flowers are small, green and without scent.",
+      "a": "Wind needs no invitation.",
+      "no": {
+       "Oaks have no pollen": "picks-an-odd-reason",
+       "Bees like green best": "thinks-only-bees"
+      }
+     },
+     {
+      "id": "pollen-seed",
+      "show": "Mia puts pollen into good soil and waters it.",
+      "a": "Nothing",
+      "no": {
+       "A small flower, after some weeks": "mixes-pollen-and-seed",
+       "A seed, and later a fruit": "mixes-pollen-and-seed"
+      }
+     },
+     {
+      "id": "fruit",
+      "show": "A tomato, a pumpkin and a peach",
+      "a": "The ovary",
+      "no": {
+       "The petals, rolled up tight": "does-not-know-it-yet",
+       "Pollen": "mixes-pollen-and-seed"
+      }
+     },
+     {
+      "id": "tent",
+      "show": "A net keeps all insects off a pumpkin plant. It has large yellow flowers.",
+      "a": "Flowers, but no pumpkins",
+      "no": {
+       "Even more pumpkins": "picks-an-odd-reason",
+       "Pumpkins, no flowers": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "beans",
+      "show": "A bean flower uses its own pollen before it opens.",
+      "a": "Yes, pollen reached a stigma.",
+      "no": {
+       "No, for that you need two flowers and a bee": "thinks-only-bees",
+       "No, it is fertilization only, for nothing was carried": "thinks-landing-is-joining"
+      }
+     },
+     {
+      "id": "orchard",
+      "show": "Farmers put beehives into almond orchards just when the trees bloom.",
+      "a": "More almonds",
+      "no": {
+       "Fewer flowers on the trees": "picks-an-odd-reason",
+       "Leaves that stay on all winter": "picks-an-odd-reason"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "count-the-grains",
+   "can": "count",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "a pea pod or a snap pea",
+      "cut": "open it along the seam with the fingers",
+      "how": "count the round peas and also the tiny flat ones",
+      "mean": "each round pea had its own pollen grain; the flat ones were ovules whose egg got no sperm, or that stopped growing",
+      "part": "the pod is the ovary; at one end you can often see the dry rest of the flower"
+     },
+     {
+      "what": "an ear of corn, best in its husk",
+      "cut": "pull back the leaves and the silks",
+      "how": "count the kernels in one row, then count the rows, and multiply",
+      "mean": "each kernel had its own silk and its own grain, blown there by wind; gaps are places that were missed",
+      "part": "each kernel is a whole small fruit"
+     },
+     {
+      "what": "an apple, cut across the middle",
+      "cut": "a grown-up cuts it",
+      "how": "count the dark seeds in the star, and look for flat, empty ones",
+      "mean": "each full seed had its own grain, most likely brought by a bee",
+      "part": "the core is the ovary; most of the flesh grew from the base of the flower around it"
+     }
+    ]
+   },
+   "materials": "the fruit, a plate, paper and pencil",
+   "setup": "use {what} | how to open it: {cut}",
+   "ask": "ask first: how many pollen grains did their work for this? guess | now {how} | ask: so how many grains, at least? why at least? (more may have landed) | it means: {mean} | ask: which part of the flower are you holding? ({part})",
+   "watch": [
+    {
+     "see": "says: one grain for each seed",
+     "means": "may see that each seed is the child of its own two cells",
+     "next": "ask: so do all the seeds have the same two parents? (the same mother plant, but perhaps different fathers)"
+    },
+    {
+     "see": "says one bee, so one grain",
+     "means": "mixes the carrier with the load",
+     "next": "ask: how many grains sit on one fuzzy bee?"
+    },
+    {
+     "see": "finds no seeds, or very few",
+     "means": "some kinds are bred to have none, or the pod was picked young",
+     "next": "say so, and take another fruit"
+    },
+    {
+     "see": "wants to eat it",
+     "means": "fine, if it is washed and nobody is allergic",
+     "next": "apple seeds go into the trash, they are not for eating"
+    }
+   ],
+   "safety": "a grown-up does all cutting | wash the food before eating | raw peas, corn kernels and hard pieces of apple are a choking risk for a child under 4 | check allergies"
+  },
+  {
+   "id": "where-did-it-stop",
+   "can": "trouble",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "a greenhouse full of tomato flowers, no wind, no insects; hardly any tomatoes",
+      "stop": "at the first step: the pollen stays in the anthers",
+      "help": "shake the flowers a little, or let bumblebees in"
+     },
+     {
+      "case": "a cherry tree full of bees and blossom; the only cherry far and wide; no cherries",
+      "stop": "between landing and joining: many cherry trees cannot use their own pollen",
+      "help": "plant a second kind of cherry that blooms at the same time"
+     },
+     {
+      "case": "corn in a very hot, dry July; much dust in the air; ears with only a few kernels",
+      "stop": "at the start of the tube: the pollen or the silks dried up",
+      "help": "water in time, or sow so that it blooms before the greatest heat"
+     },
+     {
+      "case": "a pumpkin plant whose tiny pumpkins turn yellow and fall off after the bloom",
+      "stop": "at the first step: too little pollen came to the flowers",
+      "help": "plant flowers for bees nearby, or carry pollen with a soft brush in the morning"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw five boxes in a row: pollen leaves | pollen lands | tube grows | cells join | seed and fruit grow | read the case aloud: {case}",
+   "ask": "say: be the plant detective. how far did it get? put a finger on the box | ask: how do you know? what would you check first? | one good answer: {stop} | ask: what would you try? | for example: {help} | then ask: invent a case that stops in another box, and let me find it",
+   "watch": [
+    {
+     "see": "names what must have worked before the stop",
+     "means": "may see the steps as a chain",
+     "next": "ask: and what would the next box need?"
+    },
+    {
+     "see": "says at once that bees are missing",
+     "means": "the best-known reason",
+     "next": "ask: read it again. were there bees?"
+    },
+    {
+     "see": "finds another reason than the one here",
+     "means": "may well be right",
+     "next": "ask: how could one test it?"
+    },
+    {
+     "see": "wants to go and try it on a real plant",
+     "means": "a fine idea",
+     "next": "only with a grown-up and a plant that is known to be safe; not with pollen allergy or asthma; keep still and give way to bees"
+    }
+   ],
+   "safety": "talk and paper only"
+  }
+ ],
+ "left_out": {
+  "taking a flower apart": "covered by flowers-and-pollination",
+  "wind or animal, which flower for whom": "covered by flowers-and-pollination",
+  "is it a fruit?": "covered by fruits-and-seed-dispersal",
+  "touching pollen or catching bees": "allergy and stings"
+ },
+ "sources": [
+  "https://www.agry.purdue.edu/ext/corn/News/timeless/Silks.html",
+  "https://www.fao.org/pollination/about/en",
+  "https://www.fda.gov/animal-veterinary/animal-health-literacy/lovely-lilies-and-curious-cats-dangerous-combination"
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "title": "A reading life",
+ "intro": "Your child is learning that a reading life is what, where, when and with whom they read, over years. It is their own, and when reading stops there is often something in the way that one can change.",
+ "errors": {
+  "counts-instead-of-reading": {
+   "means": "Your child may take the number of books or their length for the main thing, perhaps after often hearing praise for it.",
+   "next": "Ask, \"What did they like in it?\""
+  },
+  "reads-too-much-out-of-it": {
+   "means": "One note is quickly taken for a rule, so your child may say something that the notes do not show.",
+   "next": "Point to the note that says so."
+  },
+  "misses-the-pattern": {
+   "means": "Your child may be looking at one note only.",
+   "next": "Read only the liked ones aloud and ask, \"What is in each of them?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be settling on the first one that seems to fit.",
+   "next": "Read all three, then try each one before choosing."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new, or a guess.",
+   "next": "Read the clue again and say in your own words what it tells."
+  }
+ },
+ "tasks": {
+  "what-could-help-here": {
+   "title": "What could help here?",
+   "about": "This checks whether your child can find a step that fits what is in the way of reading."
+  },
+  "what-the-notes-tell": {
+   "title": "What do the notes tell?",
+   "about": "This checks whether your child can read out of somebody’s book notes what they may like, and what the notes do not show."
+  },
+  "if-then-plan": {
+   "title": "An if-then plan",
+   "materials": "A sheet of paper and a pencil.",
+   "setup": "Here is one snag as an example: {snag}.",
+   "say": "Say, \"When and where would you like to read this week? It may be short.\" Ask, \"What could get in the way?\" Make two sentences: \"If ..., then ...\" An idea for the example: {then}. The next book lies ready. After a week ask, \"What worked?\" and change one thing. No counting and no prize. A day without reading is nothing to make up for.",
+   "watch": [
+    {
+     "see": "Chooses comics, a catalog or a book for younger children.",
+     "means": "All of it counts.",
+     "next": "Put it on the list."
+    },
+    {
+     "see": "Makes a plan that is far too big.",
+     "means": "Your child likes the idea.",
+     "next": "Ask, \"What would be so easy that it nearly always works?\""
+    },
+    {
+     "see": "Does not want a plan.",
+     "means": "Plans do not suit everybody.",
+     "next": "Leave a book where your child often sits, and say nothing."
+    }
+   ],
+   "safety": "With a blanket over a table, a corner stays open. No candle and no lamp under the cloth."
+  },
+  "what-i-have-read-so-far": {
+   "title": "What I have read",
+   "materials": "Paper and pencils. A few of the books, if they are at hand.",
+   "setup": "Your child makes {as}, showing books that stayed in mind, whether read, heard or looked at.",
+   "say": "Any order, as many as come. Ask, \"Which would you read again? Which one would you no longer choose? What do the ones you like have in common? What would you like to know or to laugh about next?\" Put two or three titles or ideas on a list for later. You make one of your own, too, with a book that you gave up.",
+   "watch": [
+    {
+     "see": "Remembers the place or the person more than the book.",
+     "means": "That is part of a reading life.",
+     "next": "Draw that in."
+    },
+    {
+     "see": "Says, \"I have read nothing.\"",
+     "means": "Your child may think that only thick books count.",
+     "next": "Ask about comics, signs, games, songs and stories somebody told."
+    },
+    {
+     "see": "Has one kind only.",
+     "means": "That is fine.",
+     "next": "Ask the librarian for three more of that kind, and one that is a little different."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "way": "Something is in the way of reading. Which step fits this trouble? Tap one. Then tap the check mark.",
+  "way.why": "Each step takes away one thing that is in the way. The others are good ideas for another trouble.",
+  "notes.sea": "Here are Mia’s notes about four books. What do they show? Tap one. Then tap the check mark.",
+  "notes.sea.why": "The three that she liked are all about the sea.",
+  "notes.funny": "Here are Ben’s notes about four books. What do they show? Tap one. Then tap the check mark.",
+  "notes.funny.why": "Both that he liked made him laugh. That he fears ghosts is not in the notes.",
+  "notes.pics": "Here are Ada’s notes about three books. What do they show? Tap one. Then tap the check mark.",
+  "notes.pics.why": "Both comics were a hit, and one of them was about bees. She gave up a novel about bees, and why is not said.",
+  "notes.once": "Omar has made one note. What does it show? Tap one. Then tap the check mark.",
+  "notes.once.why": "One note is not a pattern.",
+  "notes.change": "Here are Lin’s notes of one year. What do they show? Tap one. Then tap the check mark.",
+  "notes.change.why": "Tastes change. The first books were not a mistake.",
+  "notes.many": "Here are the notes of two friends. What do they show? Tap one. Then tap the check mark.",
+  "notes.many.why": "Numbers and pages do not tell who reads better.",
+  "notes.place": "Sam notes where he read. What does it show? Tap one. Then tap the check mark.",
+  "notes.place.why": "It went well on the stairs both times.",
+  "notes.series": "Here are Ida’s notes about three books. What do they show? Tap one. Then tap the check mark.",
+  "notes.series.why": "She misses the people in the books.",
+  "notes.pause": "Here are Tom’s notes of one summer. What do they show? Tap one. Then tap the check mark.",
+  "notes.pause.why": "Breaks are part of a reading life.",
+  "notes.listen": "Here are Rosa’s notes. What do they show? Tap one. Then tap the check mark.",
+  "notes.listen.why": "Listening to a book counts.",
+  "notes.tip": "Here are Max’s notes about three books. What do they show? Tap one. Then tap the check mark.",
+  "notes.tip.why": "Two of two tips were right for him. One cover tells little.",
+  "notes.again": "Here are Eva’s notes. What do they show? Tap one. Then tap the check mark.",
+  "notes.again.why": "The third time she found a joke.",
+  "notes.poems": "Here are Tess’s notes about three books. What do they show? Tap one. Then tap the check mark.",
+  "notes.poems.why": "Both times it was poems that she liked.",
+  "notes.supper": "Abe notes when he read. What does it show? Tap one. Then tap the check mark.",
+  "notes.supper.why": "It went well after supper both times. Why the morning is rushed is not said.",
+  "notes.dino": "Here are Nia’s notes about four books. What do they show? Tap one. Then tap the check mark.",
+  "notes.dino.why": "Facts or story made no difference. The dinosaurs did.",
+  "notes.print": "Here are Jon’s notes about three books. What do they show? Tap one. Then tap the check mark.",
+  "notes.print.why": "He finished both books in large print.",
+  "notes.with": "Here are Pia’s notes about three evenings. What do they show? Tap one. Then tap the check mark.",
+  "notes.with.why": "Both times with him went well. One time alone tells little.",
+  "notes.guess": "Here are Raj’s notes about two books. What do they show? Tap one. Then tap the check mark.",
+  "notes.guess.why": "He loved both, with or without a right guess."
+ }
+}

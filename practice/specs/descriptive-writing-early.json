@@ -1,0 +1,976 @@
+{
+ "topic": "descriptive-writing-early",
+ "understand": {
+  "job": "a description lets somebody who is not there see, hear or feel the thing",
+  "exact": "one exact word or one well-chosen detail does more than a row of words such as nice, big, good",
+  "senses": "eyes, ears, skin, nose and tongue all find details; you need not use them all, and nobody needs all of them to describe well",
+  "aim": "choose the details that make the picture you want; leave out the others",
+  "any": "reports, directions and letters need description too",
+  "way": "saying it to somebody who writes, typing, speaking into a recorder, signing or drawing all count; spelling and handwriting are looked at another day"
+ },
+ "can": {
+  "sense": {
+   "claim": "recognize",
+   "does": "tells which sense a detail speaks to"
+  },
+  "exact": {
+   "claim": "recognize",
+   "does": "finds the one word that says it exactly"
+  },
+  "choose": {
+   "claim": "explain",
+   "does": "picks the detail that makes the picture the writer wants"
+  },
+  "say": {
+   "claim": "produce",
+   "does": "describes a thing so that another person can find or draw it"
+  },
+  "two": {
+   "claim": "transfer",
+   "does": "describes one place in two moods without saying the mood"
+  }
+ },
+ "errors": {
+  "goes-by-the-thing": {
+   "looks": "picks the sense that one uses most with that thing",
+   "suggests": "may think of the thing, not of the words",
+   "next": "read only the describing words: do you see, hear, feel, smell or taste that?"
+  },
+  "wrong-sense": {
+   "looks": "picks a sense that the words do not speak to",
+   "suggests": "may be a guess",
+   "next": "shut your eyes: would you still notice it?"
+  },
+  "more-words-is-better": {
+   "looks": "picks the sentence with a heap of common describing words",
+   "suggests": "may have learned that adjectives make it good",
+   "next": "ask: what can you draw after this sentence?"
+  },
+  "another-picture": {
+   "looks": "picks a clear detail that makes a different picture",
+   "suggests": "the detail is good, but not for this aim",
+   "next": "read the aim again: does this detail help it?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a close neighbor of the right answer",
+   "suggests": "may be settling on the first one that seems to fit",
+   "next": "read all three, then try each one before choosing"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer the clue does not fit",
+   "suggests": "may be new, or a guess",
+   "next": "read the clue again and say in own words what it tells"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-sense-finds-it",
+   "can": "sense",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "sense",
+    "groups": {
+     "s": "seeing",
+     "h": "hearing",
+     "f": "feeling with the skin",
+     "n": "smelling or tasting"
+    },
+    "items": [
+     {
+      "t": "a lemon as yellow as a raincoat",
+      "g": "s",
+      "e": {
+       "h": "wrong-sense",
+       "f": "wrong-sense",
+       "n": "goes-by-the-thing"
+      }
+     },
+     {
+      "t": "the squeak of a wet shoe",
+      "g": "h",
+      "e": {
+       "s": "wrong-sense",
+       "f": "goes-by-the-thing",
+       "n": "wrong-sense"
+      }
+     },
+     {
+      "t": "sand that is gritty between the toes",
+      "g": "f",
+      "e": {
+       "s": "goes-by-the-thing",
+       "h": "wrong-sense",
+       "n": "wrong-sense"
+      }
+     },
+     {
+      "t": "a whiff of burnt toast",
+      "g": "n",
+      "e": {
+       "s": "goes-by-the-thing",
+       "h": "wrong-sense",
+       "f": "wrong-sense"
+      }
+     },
+     {
+      "t": "a bell with green spots",
+      "g": "s",
+      "e": {
+       "h": "goes-by-the-thing",
+       "f": "wrong-sense",
+       "n": "wrong-sense"
+      }
+     },
+     {
+      "t": "a crunch with every bite of toast",
+      "g": "h",
+      "e": {
+       "s": "wrong-sense",
+       "f": "wrong-sense",
+       "n": "goes-by-the-thing"
+      }
+     },
+     {
+      "t": "a peach as fuzzy as a tennis ball",
+      "g": "f",
+      "e": {
+       "s": "wrong-sense",
+       "h": "wrong-sense",
+       "n": "goes-by-the-thing"
+      }
+     },
+     {
+      "t": "milk that has turned sour",
+      "g": "n",
+      "e": {
+       "s": "goes-by-the-thing",
+       "h": "wrong-sense",
+       "f": "wrong-sense"
+      }
+     },
+     {
+      "t": "a pale stripe on the drum",
+      "g": "s",
+      "e": {
+       "h": "goes-by-the-thing",
+       "f": "wrong-sense",
+       "n": "wrong-sense"
+      }
+     },
+     {
+      "t": "gravel that crackles under the tires",
+      "g": "h",
+      "e": {
+       "s": "goes-by-the-thing",
+       "f": "wrong-sense",
+       "n": "wrong-sense"
+      }
+     },
+     {
+      "t": "the scratchy collar of a sweater",
+      "g": "f",
+      "e": {
+       "s": "goes-by-the-thing",
+       "h": "wrong-sense",
+       "n": "wrong-sense"
+      }
+     },
+     {
+      "t": "the bitter peel of an orange",
+      "g": "n",
+      "e": {
+       "s": "goes-by-the-thing",
+       "h": "wrong-sense",
+       "f": "wrong-sense"
+      }
+     },
+     {
+      "t": "soup with orange circles of fat on it",
+      "g": "s",
+      "e": {
+       "h": "wrong-sense",
+       "f": "wrong-sense",
+       "n": "goes-by-the-thing"
+      }
+     },
+     {
+      "t": "soup that goes plop in the pot",
+      "g": "h",
+      "e": {
+       "s": "wrong-sense",
+       "f": "wrong-sense",
+       "n": "goes-by-the-thing"
+      }
+     },
+     {
+      "t": "a slippery bar of soap",
+      "g": "f",
+      "e": {
+       "s": "wrong-sense",
+       "h": "wrong-sense",
+       "n": "goes-by-the-thing"
+      }
+     },
+     {
+      "t": "a musty old coat",
+      "g": "n",
+      "e": {
+       "s": "wrong-sense",
+       "h": "wrong-sense",
+       "f": "goes-by-the-thing"
+      }
+     },
+     {
+      "t": "a crooked fence",
+      "g": "s",
+      "e": {
+       "h": "wrong-sense",
+       "f": "wrong-sense",
+       "n": "wrong-sense"
+      }
+     },
+     {
+      "t": "the hum of a refrigerator",
+      "g": "h",
+      "e": {
+       "s": "goes-by-the-thing",
+       "f": "wrong-sense",
+       "n": "wrong-sense"
+      }
+     },
+     {
+      "t": "an ice-cold doorknob",
+      "g": "f",
+      "e": {
+       "s": "goes-by-the-thing",
+       "h": "wrong-sense",
+       "n": "wrong-sense"
+      }
+     },
+     {
+      "t": "tea that is much too sweet",
+      "g": "n",
+      "e": {
+       "s": "wrong-sense",
+       "h": "wrong-sense",
+       "f": "goes-by-the-thing"
+      }
+     },
+     {
+      "t": "a glittering puddle",
+      "g": "s",
+      "e": {
+       "h": "wrong-sense",
+       "f": "goes-by-the-thing",
+       "n": "wrong-sense"
+      }
+     },
+     {
+      "t": "a door that groans",
+      "g": "h",
+      "e": {
+       "s": "goes-by-the-thing",
+       "f": "wrong-sense",
+       "n": "wrong-sense"
+      }
+     },
+     {
+      "t": "dough that sticks to your fingers",
+      "g": "f",
+      "e": {
+       "s": "wrong-sense",
+       "h": "wrong-sense",
+       "n": "goes-by-the-thing"
+      }
+     },
+     {
+      "t": "the sharp scent of onions",
+      "g": "n",
+      "e": {
+       "s": "goes-by-the-thing",
+       "h": "wrong-sense",
+       "f": "wrong-sense"
+      }
+     },
+     {
+      "t": "smoke that curls like a snail",
+      "g": "s",
+      "e": {
+       "h": "wrong-sense",
+       "f": "wrong-sense",
+       "n": "goes-by-the-thing"
+      }
+     },
+     {
+      "t": "leaves that rustle",
+      "g": "h",
+      "e": {
+       "s": "goes-by-the-thing",
+       "f": "wrong-sense",
+       "n": "wrong-sense"
+      }
+     },
+     {
+      "t": "a prickly blanket",
+      "g": "f",
+      "e": {
+       "s": "goes-by-the-thing",
+       "h": "wrong-sense",
+       "n": "wrong-sense"
+      }
+     },
+     {
+      "t": "a salty pretzel",
+      "g": "n",
+      "e": {
+       "s": "goes-by-the-thing",
+       "h": "wrong-sense",
+       "f": "wrong-sense"
+      }
+     },
+     {
+      "t": "a spotted, lopsided cake",
+      "g": "s",
+      "e": {
+       "h": "wrong-sense",
+       "f": "wrong-sense",
+       "n": "goes-by-the-thing"
+      }
+     },
+     {
+      "t": "a clatter from the kitchen",
+      "g": "h",
+      "e": {
+       "s": "wrong-sense",
+       "f": "wrong-sense",
+       "n": "goes-by-the-thing"
+      }
+     },
+     {
+      "t": "a damp, clammy towel",
+      "g": "f",
+      "e": {
+       "s": "goes-by-the-thing",
+       "h": "wrong-sense",
+       "n": "wrong-sense"
+      }
+     },
+     {
+      "t": "the stink of old socks",
+      "g": "n",
+      "e": {
+       "s": "wrong-sense",
+       "h": "wrong-sense",
+       "f": "goes-by-the-thing"
+      }
+     },
+     {
+      "t": "a guitar with a scratched, dull front",
+      "g": "s",
+      "e": {
+       "h": "goes-by-the-thing",
+       "f": "wrong-sense",
+       "n": "wrong-sense"
+      }
+     },
+     {
+      "t": "the hiss of rain on the pond",
+      "g": "h",
+      "e": {
+       "s": "wrong-sense",
+       "f": "goes-by-the-thing",
+       "n": "wrong-sense"
+      }
+     },
+     {
+      "t": "the smooth side of a shell",
+      "g": "f",
+      "e": {
+       "s": "goes-by-the-thing",
+       "h": "wrong-sense",
+       "n": "wrong-sense"
+      }
+     },
+     {
+      "t": "bland rice without salt",
+      "g": "n",
+      "e": {
+       "s": "goes-by-the-thing",
+       "h": "wrong-sense",
+       "f": "wrong-sense"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-word-that-says-it",
+   "can": "exact",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "ask": "exact",
+    "pairs": [
+     {
+      "q": "walked slowly and on tiptoe, so that nobody would hear",
+      "a": "crept",
+      "near": [
+       "strolled",
+       "marched"
+      ]
+     },
+     {
+      "q": "walked in an easy way, with plenty of time",
+      "a": "strolled",
+      "near": [
+       "crept",
+       "marched"
+      ]
+     },
+     {
+      "q": "walked with firm, even steps, like a band",
+      "a": "marched",
+      "near": [
+       "strolled",
+       "limped"
+      ]
+     },
+     {
+      "q": "walked badly, because one foot hurt",
+      "a": "limped",
+      "near": [
+       "crept",
+       "stumbled"
+      ]
+     },
+     {
+      "q": "nearly fell, because a foot caught on something",
+      "a": "stumbled",
+      "near": [
+       "limped",
+       "skidded"
+      ]
+     },
+     {
+      "q": "ran as fast as possible for a short way",
+      "a": "sprinted",
+      "near": [
+       "strolled",
+       "leapt"
+      ]
+     },
+     {
+      "q": "slid sideways on something slippery",
+      "a": "skidded",
+      "near": [
+       "stumbled",
+       "leapt"
+      ]
+     },
+     {
+      "q": "went up and far forward in one big jump",
+      "a": "leapt",
+      "near": [
+       "sprinted",
+       "skidded"
+      ]
+     },
+     {
+      "q": "spoke with breath only, very softly",
+      "a": "whispered",
+      "near": [
+       "muttered",
+       "shouted"
+      ]
+     },
+     {
+      "q": "spoke low and unclearly, half to oneself",
+      "a": "muttered",
+      "near": [
+       "whispered",
+       "groaned"
+      ]
+     },
+     {
+      "q": "called out as loudly as one can",
+      "a": "shouted",
+      "near": [
+       "muttered",
+       "giggled"
+      ]
+     },
+     {
+      "q": "laughed in small, silly bursts",
+      "a": "giggled",
+      "near": [
+       "sobbed",
+       "shouted"
+      ]
+     },
+     {
+      "q": "cried hard, catching one’s breath",
+      "a": "sobbed",
+      "near": [
+       "giggled",
+       "groaned"
+      ]
+     },
+     {
+      "q": "made one long, deep sound of pain",
+      "a": "groaned",
+      "near": [
+       "sobbed",
+       "muttered"
+      ]
+     },
+     {
+      "q": "took a very quick look",
+      "a": "glanced",
+      "near": [
+       "stared",
+       "peered"
+      ]
+     },
+     {
+      "q": "looked for a long time without a blink",
+      "a": "stared",
+      "near": [
+       "glanced",
+       "peered"
+      ]
+     },
+     {
+      "q": "looked hard, because it was difficult to see",
+      "a": "peered",
+      "near": [
+       "glanced",
+       "stared"
+      ]
+     },
+     {
+      "q": "took hold suddenly and roughly",
+      "a": "snatched",
+      "near": [
+       "stroked",
+       "nudged"
+      ]
+     },
+     {
+      "q": "ran a gentle hand over it",
+      "a": "stroked",
+      "near": [
+       "snatched",
+       "nudged"
+      ]
+     },
+     {
+      "q": "gave a small push with an elbow",
+      "a": "nudged",
+      "near": [
+       "snatched",
+       "stroked"
+      ]
+     }
+    ],
+    "flip": true
+   }
+  },
+  {
+   "id": "the-detail-that-does-the-job",
+   "can": "choose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "job",
+    "items": [
+     {
+      "id": "empty",
+      "show": "You want the reader to see: nobody has been in this room for years.",
+      "a": "Dust lay thick on the chairs and on the stopped clock.",
+      "no": {
+       "It was a very big, old, strange and quite unusual room.": "more-words-is-better",
+       "A cup of tea stood steaming on the table.": "another-picture"
+      }
+     },
+     {
+      "id": "cold",
+      "show": "You want the reader to feel: it is bitterly cold.",
+      "a": "My wet scarf had frozen stiff.",
+      "no": {
+       "It was really, really bad and horrible weather.": "more-words-is-better",
+       "The puddles steamed in the sun.": "another-picture"
+      }
+     },
+     {
+      "id": "old",
+      "show": "You want the reader to see: these boots have walked a long way.",
+      "a": "The heels were worn down to one side.",
+      "no": {
+       "They were nice, great, interesting brown boots.": "more-words-is-better",
+       "The price tag still hung from one of the laces.": "another-picture"
+      }
+     },
+     {
+      "id": "small",
+      "show": "You want the reader to see: the dog is tiny.",
+      "a": "He slept in a teacup and could still turn around.",
+      "no": {
+       "He was a super, amazing, cute and lovely little dog.": "more-words-is-better",
+       "He pulled the sled up the hill.": "another-picture"
+      }
+     },
+     {
+      "id": "loud",
+      "show": "You want the reader to hear: the market is noisy.",
+      "a": "Even the parrot had to shout to be heard.",
+      "no": {
+       "It was a very, very busy and interesting place.": "more-words-is-better",
+       "You could hear a coin roll away.": "another-picture"
+      }
+     },
+     {
+      "id": "lost",
+      "show": "Help somebody find your bag among twenty bags.",
+      "a": "It is blue, and one strap is mended with red thread.",
+      "no": {
+       "It is a really nice, normal, good bag, not too big, and I like it a lot.": "more-words-is-better",
+       "It has a zipper and two straps, as bags do.": "another-picture"
+      }
+     },
+     {
+      "id": "hurry",
+      "show": "You want the reader to see: she left in a hurry.",
+      "a": "Her toast was half eaten, and one sock lay by the door.",
+      "no": {
+       "She was a very quick and really busy sort of person.": "more-words-is-better",
+       "Her bed was made without a crease.": "another-picture"
+      }
+     },
+     {
+      "id": "soup",
+      "show": "You want the reader to know: the soup is too hot to eat.",
+      "a": "Steam fogged up his glasses.",
+      "no": {
+       "It was an incredibly delicious and wonderful soup.": "more-words-is-better",
+       "He gulped it down in four big spoonfuls.": "another-picture"
+      }
+     },
+     {
+      "id": "calm",
+      "show": "You want the reader to see: the lake is perfectly still.",
+      "a": "The clouds lay in it like in a mirror.",
+      "no": {
+       "It was a beautiful, pretty, lovely, blue lake.": "more-words-is-better",
+       "Foam flew over the edge of the pier.": "another-picture"
+      }
+     },
+     {
+      "id": "bird",
+      "show": "A friend wants to know which bird you saw.",
+      "a": "Black, with a bright yellow beak.",
+      "no": {
+       "A really beautiful, small, special and interesting one with feathers.": "more-words-is-better",
+       "It had two wings and a tail.": "another-picture"
+      }
+     },
+     {
+      "id": "hungry",
+      "show": "You want the reader to see: the twins are very hungry.",
+      "a": "They ate the crumbs off the tablecloth, too.",
+      "no": {
+       "They were very, very, extremely and totally hungry.": "more-words-is-better",
+       "They pushed their plates away half full.": "another-picture"
+      }
+     },
+     {
+      "id": "steep",
+      "show": "You want the reader to see: the path is steep.",
+      "a": "Each time we let go, the wheelbarrow rolled back down.",
+      "no": {
+       "It was a difficult, bad, awful, long path.": "more-words-is-better",
+       "A marble would have stayed where you laid it.": "another-picture"
+      }
+     },
+     {
+      "id": "heavy",
+      "show": "You want the reader to feel: the box is heavy.",
+      "a": "It took three of us to get it up one step.",
+      "no": {
+       "It was a very, very big and really awful box.": "more-words-is-better",
+       "A breeze pushed it along the table.": "another-picture"
+      }
+     },
+     {
+      "id": "dark",
+      "show": "You want the reader to see: the cellar is dark.",
+      "a": "I found the wall only with my fingertips.",
+      "no": {
+       "It was a strange, scary, weird and awful cellar.": "more-words-is-better",
+       "Sunlight fell on every shelf.": "another-picture"
+      }
+     },
+     {
+      "id": "over",
+      "show": "You want the reader to see: the party is over.",
+      "a": "Only crumbs and one torn paper hat were left.",
+      "no": {
+       "It was a super, great, amazing and very nice party.": "more-words-is-better",
+       "The first guests were just ringing the bell.": "another-picture"
+      }
+     },
+     {
+      "id": "quiet",
+      "show": "You want the reader to hear: the library is quiet.",
+      "a": "You could hear a page being turned two rooms away.",
+      "no": {
+       "It was a nice, good and very pleasant library.": "more-words-is-better",
+       "Somebody was drilling a hole into the wall.": "another-picture"
+      }
+     },
+     {
+      "id": "ripe",
+      "show": "You want the reader to feel: the pear is very ripe.",
+      "a": "My thumb sank into it, and juice ran out.",
+      "no": {
+       "It was a wonderful, tasty, lovely, great pear.": "more-words-is-better",
+       "It lay in my hand as hard as a stone.": "another-picture"
+      }
+     },
+     {
+      "id": "locker",
+      "show": "Help somebody find your key among ten keys.",
+      "a": "It is the short one with a dent in its round head.",
+      "no": {
+       "It is a very good, useful, normal, nice little key.": "more-words-is-better",
+       "It is made of metal and opens a door.": "another-picture"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-it-from-my-words",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "set": "six pencils or pens",
+      "no": "the color"
+     },
+     {
+      "set": "six spoons or other kitchen things without a blade",
+      "no": "what it is for"
+     },
+     {
+      "set": "six stones, leaves or buttons",
+      "no": "the size"
+     },
+     {
+      "set": "six socks",
+      "no": "the color"
+     }
+    ]
+   },
+   "materials": "{set}, side by side",
+   "setup": "your child secretly chooses one | rule: do not say {no}",
+   "ask": "your child describes it, by voice, in writing or by signing, until you can point to it | you say only: I still see two that fit | then: which of your words did the most work? | swap: you describe, your child finds",
+   "watch": [
+    {
+     "see": "says what the others do not have",
+     "means": "has found the detail that counts",
+     "next": "choose six things that are more alike"
+    },
+    {
+     "see": "says: it is nice, it is normal",
+     "means": "words that fit all of them",
+     "next": "ask: which of the six is not normal, then?"
+    },
+    {
+     "see": "points or shows",
+     "means": "may know it and look for the word",
+     "next": "offer two words: is it bent or straight?"
+    },
+    {
+     "see": "describes by touch or by sound",
+     "means": "just as good; some people always do",
+     "next": "try the next one with eyes shut, both of you"
+    }
+   ],
+   "safety": "only leaves that you know are safe; wash hands after stones and leaves | buttons and small stones: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "strike-out-three-words",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "text": "It was a nice, big, good, old house with a very, very strange door.",
+      "ex": "The door of the house was round and no higher than my knee."
+     },
+     {
+      "text": "We had really great food and it was super good and nice.",
+      "ex": "We had corn that dripped with butter."
+     },
+     {
+      "text": "The very interesting man wore an unusual, special, funny coat.",
+      "ex": "The man wore a coat made of maps."
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write large: {text}",
+   "ask": "read it aloud | each of you draws in a few lines what you see, or tells it, before you see or hear the other one | compare: which things did the text not tell? | your child strikes out three words that do no work | then puts in one detail that somebody could draw | one of many ways: {ex} | read both aloud",
+   "watch": [
+    {
+     "see": "puts in one thing that can be drawn",
+     "means": "one detail in place of many words",
+     "next": "ask: could one exact doing word help as well?"
+    },
+    {
+     "see": "adds five new describing words",
+     "means": "more may feel like better",
+     "next": "say: you may keep only one; which one?"
+    },
+    {
+     "see": "likes the first text better",
+     "means": "may enjoy the sound of it",
+     "next": "ask: what do you see when you hear it?"
+    },
+    {
+     "see": "the two drawings do not look alike",
+     "means": "that is the point of the test",
+     "next": "ask: which word would have made them more alike?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-place-two-moods",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "a bus stop",
+      "a kitchen",
+      "an empty playground",
+      "a staircase"
+     ],
+     "a": [
+      "somebody who is looking forward to something",
+      "somebody who has all the time in the world"
+     ],
+     "b": [
+      "somebody who is tired",
+      "somebody who is in a great hurry"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "the place: {place}; the real one, or in your head | two people pass through it: {a}; {b}",
+   "ask": "your child makes two or three sentences for each of them: what does this one notice there? | rule: do not say how they feel | read them to somebody, who guesses which is which | ask: which detail gave it away? | both see the same place: what did you leave out for each?",
+   "watch": [
+    {
+     "see": "chooses different details for each",
+     "means": "shows it by what the person notices",
+     "next": "ask: could one and the same thing be in both, seen in two ways?"
+    },
+    {
+     "see": "writes: she was tired",
+     "means": "says it straight; fine elsewhere",
+     "next": "ask: what does a tired person look at first? the bench?"
+    },
+    {
+     "see": "the listener guesses wrong",
+     "means": "the details would fit both",
+     "next": "swap one detail and try another listener"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "tasting or smelling as a task": "allergies and not everybody can; words and things on a table are enough",
+  "what an adjective is": "adjectives-and-adverbs",
+  "describing people": "bodies are not described for practice"
+ },
+ "sources": [
+  "https://www.readingrockets.org/classroom/classroom-strategies/descriptive-writing",
+  "https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/writing_pg_062612.pdf"
+ ],
+ "lines": {
+  "sense": "which sense does this detail speak to?",
+  "sense.s": "the words tell what one can see: color, shape, light or movement",
+  "sense.h": "the words tell about a sound",
+  "sense.f": "the words tell how it feels on the skin: rough, smooth, wet, warm or cold",
+  "sense.n": "the words tell about a smell or a taste",
+  "exact": "which one word says this exactly?",
+  "exact.why": "the other words tell of another way of doing it; try the sentence with each word",
+  "exact.flip": "what does this word say?",
+  "job.empty": "which sentence helps most?",
+  "job.empty.why": "thick dust shows the years; a steaming cup shows that somebody was just here",
+  "job.cold": "which sentence helps most?",
+  "job.cold.why": "a frozen scarf shows the cold without the word",
+  "job.old": "which sentence helps most?",
+  "job.old.why": "worn heels show the walking; a price tag shows new boots",
+  "job.small": "which sentence helps most?",
+  "job.small.why": "we know how big a teacup is",
+  "job.loud": "which sentence helps most?",
+  "job.loud.why": "a parrot that has to shout shows how loud it is",
+  "job.lost": "which sentence helps most?",
+  "job.lost.why": "red thread is what the other bags do not have",
+  "job.hurry": "which sentence helps most?",
+  "job.hurry.why": "half-eaten toast and a lost sock show that there was no time",
+  "job.soup": "which sentence helps most?",
+  "job.soup.why": "steam on his glasses shows the heat; nobody gulps down soup that is too hot",
+  "job.calm": "which sentence helps most?",
+  "job.calm.why": "only still water works as a mirror",
+  "job.bird": "which sentence helps most?",
+  "job.bird.why": "color and beak tell it from other birds; all birds have wings",
+  "job.hungry": "which sentence helps most?",
+  "job.hungry.why": "what they do shows it better than three times very",
+  "job.steep": "which sentence helps most?",
+  "job.steep.why": "on a level path a wheelbarrow stays where it is, and so does a marble",
+  "job.heavy": "which sentence helps most?",
+  "job.heavy.why": "three people for one step show the weight",
+  "job.dark": "which sentence helps most?",
+  "job.dark.why": "whoever has to feel for the wall cannot see it",
+  "job.over": "which sentence helps most?",
+  "job.over.why": "what is left over shows that everybody has gone",
+  "job.quiet": "which sentence helps most?",
+  "job.quiet.why": "only where it is quiet can one hear a page from so far off",
+  "job.ripe": "which sentence helps most?",
+  "job.ripe.why": "a soft pear full of juice is ripe; a hard one is not yet",
+  "job.locker": "which sentence helps most?",
+  "job.locker.why": "the dent is what the other keys do not have"
+ }
+}

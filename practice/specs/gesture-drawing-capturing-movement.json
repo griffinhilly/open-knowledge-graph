@@ -1,0 +1,495 @@
+{
+ "topic": "gesture-drawing-capturing-movement",
+ "understand": {
+  "job": "a gesture drawing catches what a body is doing, not what it looks like",
+  "line": "one long curve through the whole movement comes first; the rest hangs on it",
+  "weight": "when the middle of the body is not above what carries it, the body is about to move or to fall",
+  "before": "one moment of a movement tells what came before and what comes next; you choose which one to draw",
+  "few": "few lines are enough; fingers and faces can wait",
+  "time": "short time is only a help for leaving things out; five lines are as good a limit, and nobody is hurried",
+  "ask": "whoever is drawn is asked first; a toy, a cartoon figure or your own shadow will do",
+  "way": "you can hold the pencil in a hand, between the toes, in the mouth or in a holder; thick crayons and big sheets are fine; nobody judges how beautiful it is; people who sit, roll or use crutches move in lines that are just as good to draw"
+ },
+ "can": {
+  "order": {
+   "claim": "recognize",
+   "does": "puts the moments of a movement in order"
+  },
+  "stay": {
+   "claim": "recognize",
+   "does": "tells a body that can stay from one that is about to move or fall"
+  },
+  "catch": {
+   "claim": "produce",
+   "does": "catches a movement in few lines"
+  },
+  "moments": {
+   "claim": "explain",
+   "does": "chooses the moment that tells most"
+  }
+ },
+ "errors": {
+  "thinks-it-can-stay": {
+   "looks": "takes a body that is about to move for one that can stay",
+   "suggests": "may look at one part only",
+   "next": "point to what carries the body; ask: could it stay like this?"
+  },
+  "thinks-it-will-move": {
+   "looks": "takes a steady body for one that is moving",
+   "suggests": "a bent back or a raised arm looks lively",
+   "next": "ask: is the middle of the body above the feet or the seat?"
+  },
+  "starts-at-the-end": {
+   "looks": "gives the order back to front",
+   "suggests": "may have mixed up which end to start from",
+   "next": "read the question again: which one comes first?"
+  },
+  "swaps-two-steps": {
+   "looks": "has two of the three in the wrong order",
+   "suggests": "may not have compared each pair",
+   "next": "take two at a time and ask: which of these comes first?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-moment-comes-first",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "stepOrder",
+   "items": 9,
+   "params": {
+    "lines": [
+     {
+      "id": "jump",
+      "steps": [
+       "The knees bend and the arms swing back.",
+       "The legs push, and the toes leave the ground.",
+       "The whole body is in the air above the water.",
+       "One heel meets the far side.",
+       "The knees give, and the arms come down."
+      ]
+     },
+     {
+      "id": "throw",
+      "steps": [
+       "The hand holds the ball in front of the chest.",
+       "The arm reaches far back, and the body turns with it.",
+       "The elbow comes forward past the ear.",
+       "The fingers open, and the ball flies.",
+       "The empty arm swings down across the body."
+      ]
+     },
+     {
+      "id": "chair",
+      "steps": [
+       "The back leans on the chair.",
+       "The feet slide back under the seat.",
+       "The head comes forward over the knees.",
+       "The seat lifts off, and the back is still bent.",
+       "The body stands tall."
+      ]
+     },
+     {
+      "id": "cat",
+      "steps": [
+       "The cat sits below the wall and looks up.",
+       "It crouches low, its back legs folded.",
+       "It stretches long in the air.",
+       "The front paws reach the top.",
+       "The back legs are pulled up, and the tail follows."
+      ]
+     },
+     {
+      "id": "wheel",
+      "steps": [
+       "The hands take hold of the rims far back.",
+       "The upper body leans forward, and the arms push.",
+       "The hands let go in front, near the knees.",
+       "The chair rolls, and both arms swing free."
+      ]
+     },
+     {
+      "id": "kick",
+      "steps": [
+       "One foot is planted beside the ball.",
+       "The other leg is far behind the body.",
+       "The foot meets the ball.",
+       "The ball is gone, and the leg swings high in front."
+      ]
+     },
+     {
+      "id": "water",
+      "steps": [
+       "The bucket stands on the ground beside a straight body.",
+       "The knees bend, and a hand takes the handle.",
+       "The legs push, and the arm is pulled long.",
+       "The bucket hangs, and the body leans to the other side."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "can-it-stay-like-this",
+   "can": "stay",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "stay",
+    "groups": {
+     "y": "it could stay",
+     "n": "it is about to move or fall"
+    },
+    "items": [
+     {
+      "t": "a girl sits on the floor with her arms around her knees",
+      "g": "y",
+      "e": {
+       "n": "thinks-it-will-move"
+      }
+     },
+     {
+      "t": "a runner with both feet off the ground",
+      "g": "n",
+      "e": {
+       "y": "thinks-it-can-stay"
+      }
+     },
+     {
+      "t": "a man leans his back on a wall, both feet out in front",
+      "g": "y",
+      "e": {
+       "n": "thinks-it-will-move"
+      }
+     },
+     {
+      "t": "a skater whose upper body is far out in front of her skates",
+      "g": "n",
+      "e": {
+       "y": "thinks-it-can-stay"
+      }
+     },
+     {
+      "t": "a dog lies on its side with its legs stretched",
+      "g": "y",
+      "e": {
+       "n": "thinks-it-will-move"
+      }
+     },
+     {
+      "t": "a man leans back, his heels on the floor, with nothing behind him",
+      "g": "n",
+      "e": {
+       "y": "thinks-it-can-stay"
+      }
+     },
+     {
+      "t": "a woman stands on one leg, the foot right under her belly",
+      "g": "y",
+      "e": {
+       "n": "thinks-it-will-move"
+      }
+     },
+     {
+      "t": "a dog in the air, its eyes on a stick",
+      "g": "n",
+      "e": {
+       "y": "thinks-it-can-stay"
+      }
+     },
+     {
+      "t": "a boy rests on his hands and knees",
+      "g": "y",
+      "e": {
+       "n": "thinks-it-will-move"
+      }
+     },
+     {
+      "t": "a girl on tiptoe, her chest far in front of her toes",
+      "g": "n",
+      "e": {
+       "y": "thinks-it-can-stay"
+      }
+     },
+     {
+      "t": "a guard stands with both feet wide apart",
+      "g": "y",
+      "e": {
+       "n": "thinks-it-will-move"
+      }
+     },
+     {
+      "t": "a boy halfway down onto a chair, his seat behind his heels",
+      "g": "n",
+      "e": {
+       "y": "thinks-it-can-stay"
+      }
+     },
+     {
+      "t": "an old man sits bent over his stick",
+      "g": "y",
+      "e": {
+       "n": "thinks-it-will-move"
+      }
+     },
+     {
+      "t": "a goalkeeper flat in the air beside the post",
+      "g": "n",
+      "e": {
+       "y": "thinks-it-can-stay"
+      }
+     },
+     {
+      "t": "a bird sits on a branch with its wings folded",
+      "g": "y",
+      "e": {
+       "n": "thinks-it-will-move"
+      }
+     },
+     {
+      "t": "a cyclist who leans far to one side in a curve",
+      "g": "n",
+      "e": {
+       "y": "thinks-it-can-stay"
+      }
+     },
+     {
+      "t": "a baby lies on its belly with its head up",
+      "g": "y",
+      "e": {
+       "n": "thinks-it-will-move"
+      }
+     },
+     {
+      "t": "a dancer with one foot down and her body far out to the left",
+      "g": "n",
+      "e": {
+       "y": "thinks-it-can-stay"
+      }
+     },
+     {
+      "t": "a rider in a wheelchair rests both hands in the lap",
+      "g": "y",
+      "e": {
+       "n": "thinks-it-will-move"
+      }
+     },
+     {
+      "t": "a bird with its feet just off the branch",
+      "g": "n",
+      "e": {
+       "y": "thinks-it-can-stay"
+      }
+     },
+     {
+      "t": "a cook stands and stirs, feet apart",
+      "g": "y",
+      "e": {
+       "n": "thinks-it-will-move"
+      }
+     },
+     {
+      "t": "a girl who has just let go of the bar, high above the mat",
+      "g": "n",
+      "e": {
+       "y": "thinks-it-can-stay"
+      }
+     },
+     {
+      "t": "a monkey sits on a branch with its tail around it",
+      "g": "y",
+      "e": {
+       "n": "thinks-it-will-move"
+      }
+     },
+     {
+      "t": "a waiter who has slipped, one leg up, both arms high",
+      "g": "n",
+      "e": {
+       "y": "thinks-it-can-stay"
+      }
+     },
+     {
+      "t": "a cat sits with its tail around its paws",
+      "g": "y",
+      "e": {
+       "n": "thinks-it-will-move"
+      }
+     },
+     {
+      "t": "a cat in the air between two walls",
+      "g": "n",
+      "e": {
+       "y": "thinks-it-can-stay"
+      }
+     },
+     {
+      "t": "a girl sits on a bench and lets her legs dangle",
+      "g": "y",
+      "e": {
+       "n": "thinks-it-will-move"
+      }
+     },
+     {
+      "t": "a skateboarder with all four wheels off the ground",
+      "g": "n",
+      "e": {
+       "y": "thinks-it-can-stay"
+      }
+     },
+     {
+      "t": "a gardener squats with both feet flat, arms forward",
+      "g": "y",
+      "e": {
+       "n": "thinks-it-will-move"
+      }
+     },
+     {
+      "t": "a jumper with bent knees above the sand",
+      "g": "n",
+      "e": {
+       "y": "thinks-it-can-stay"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-moments",
+   "can": "moments",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "move": "putting on a jacket",
+      "who": "you"
+     },
+     {
+      "move": "sitting down on a chair",
+      "who": "you"
+     },
+     {
+      "move": "throwing a rolled-up sock",
+      "who": "you, or your child in front of a mirror"
+     },
+     {
+      "move": "a jump",
+      "who": "a toy figure with joints, moved by hand"
+     }
+    ]
+   },
+   "materials": "paper, a thick crayon or soft pencil",
+   "setup": "the movement: {move} | who does it: {who}; anybody else is asked first",
+   "ask": "do it three times very slowly, and your child only watches | then ask: which moment tells most? just before, in the middle, just after? | hold that moment for as long as is comfortable, or show it again and again | your child draws first one long curve through the whole movement, then the tilt of shoulders and hips, then where the weight is | next the moment before it and the one after it | show the three sheets to somebody: which comes first?",
+   "watch": [
+    {
+     "see": "the long curve shows the direction",
+     "means": "has caught the movement",
+     "next": "ask: what if the curve were bent the other way?"
+    },
+    {
+     "see": "begins with the head and the face",
+     "means": "that is how one often draws people",
+     "next": "say: today no faces; where does the whole body want to go?"
+    },
+    {
+     "see": "the figure looks like a stick",
+     "means": "has the parts, not yet the swing",
+     "next": "draw only the long curve, five times"
+    },
+    {
+     "see": "the one who holds the pose gets tired",
+     "means": "nobody holds out for a drawing",
+     "next": "sit down and go on from memory"
+    }
+   ],
+   "safety": "clear the floor; stop at once when a pose hurts or wobbles; nobody balances on a chair | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "five-lines-only",
+   "can": "catch",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "move": [
+      "somebody sweeping the floor",
+      "somebody reaching up high",
+      "somebody rolling a ball",
+      "somebody hugging a big pillow",
+      "somebody pulling a rope"
+     ],
+     "src": [
+      "you do it slowly, again and again",
+      "your child does it, feels where it pulls, and then draws it",
+      "your child’s own shadow on a wall"
+     ]
+    }
+   },
+   "materials": "a big sheet, a thick crayon",
+   "setup": "the movement: {move} | {src}",
+   "ask": "five lines, no more; how long it takes does not matter | line one runs through the whole body | say before each line: what is this line for? | lay down the crayon and look | do three or four of them, one beside the other | ask: from which one can one tell what is going on? show it to somebody without saying a word",
+   "watch": [
+    {
+     "see": "somebody can tell what it is",
+     "means": "five lines were enough",
+     "next": "try it with three"
+    },
+    {
+     "see": "wants more lines",
+     "means": "likes details",
+     "next": "make a second sheet where everything is allowed"
+    },
+    {
+     "see": "draws from memory while you go on",
+     "means": "is seeing the movement, not only the shape",
+     "next": "ask: what surprised you when you looked again?"
+    }
+   ],
+   "safety": "clear the floor | a rope is held in the hands, never around a neck, and put away afterward | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "one line for a pose that is held": "gesture-drawing-basics",
+  "short times as a rule": "a limit of five lines does the same and hurries nobody",
+  "drawing people in the street": "only those who were asked"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Contrapposto",
+  "https://line-of-action.com/gesture-basics-1-line-of-action"
+ ],
+ "lines": {
+  "jump": "somebody jumps over a puddle. put the moments in order",
+  "jump.why": "a body gathers itself, pushes off, flies, and catches its weight",
+  "throw": "somebody throws a ball. put the moments in order",
+  "throw.why": "the arm goes back before it can come forward, and it swings on after the ball has gone",
+  "chair": "somebody gets up from a chair. put the moments in order",
+  "chair.why": "the head must come forward over the feet before the seat can lift",
+  "cat": "a cat jumps onto a wall. put the moments in order",
+  "cat.why": "it crouches, pushes, flies, and pulls the back legs up last",
+  "wheel": "somebody in a wheelchair starts to roll. put the moments in order",
+  "wheel.why": "the hands reach back, push forward, let go and reach back again",
+  "kick": "somebody kicks a ball. put the moments in order",
+  "kick.why": "the leg goes back, comes through and swings on",
+  "water": "somebody lifts a heavy bucket. put the moments in order",
+  "water.why": "the body goes down first; when the bucket hangs, the body leans the other way",
+  "stay": "a body in one moment, seen as a photo. could it stay like this for a while, or is it about to move or fall?",
+  "stay.y": "its weight is held: its middle is above or between what carries it, or the body lies or sits on it",
+  "stay.n": "nothing holds it there: it is in the air, or its middle is not above what carries it"
+ }
+}

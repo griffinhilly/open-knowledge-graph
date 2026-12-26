@@ -1,0 +1,892 @@
+{
+ "topic": "heat-conduction-basics",
+ "understand": {
+  "what": "conduction: heat goes through a thing, or into a thing that it touches, with no stuff moving along",
+  "how": "fast particles bump into slower neighbors and pass energy on; the particles themselves stay about where they are",
+  "metal": "metals are quick because they have free electrons that carry the energy along",
+  "slow": "wood, plastic, cloth and above all still air are slow",
+  "feel": "in one room metal and wood have the same temperature; metal feels colder, as it takes heat from the hand faster; metal warmer than the hand feels hotter",
+  "depends": "thicker walls slow it, thin ones let it through sooner; a bigger difference in temperature drives it faster"
+ },
+ "can": {
+  "predict": {
+   "claim": "recognize",
+   "does": "predicts whether the far side warms up soon"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "explains feelings and designs by how fast heat passes"
+  },
+  "order": {
+   "claim": "recognize",
+   "does": "puts the steps of conduction in order"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "explains why ice melts faster on the thing that feels colder"
+  },
+  "model": {
+   "claim": "explain",
+   "does": "plays how heat passes along and says what the play shows"
+  },
+  "thermometer": {
+   "claim": "explain",
+   "does": "tests whether warm clothes are warm by themselves"
+  }
+ },
+ "errors": {
+  "other-guess": {
+   "looks": "picks an answer that does not fit the story",
+   "suggests": "may be a guess, or a word that is new",
+   "next": "ask: which words in the story helped you?"
+  },
+  "metal-is-colder": {
+   "looks": "says metal is colder by nature",
+   "suggests": "it feels so",
+   "next": "lay a thermometer on both for ten minutes"
+  },
+  "slow-is-quick": {
+   "looks": "expects the heat to run quickly through wood, plastic or air",
+   "suggests": "the warm end looks near",
+   "next": "ask: which spoon handle warms up first?"
+  },
+  "quick-is-slow": {
+   "looks": "expects metal to keep the heat back",
+   "suggests": "metal feels cold",
+   "next": "ask: why is the bottom of a pan made of metal?"
+  },
+  "makes-heat": {
+   "looks": "says the thing makes heat",
+   "suggests": "wool and mittens feel warm",
+   "next": "put a thermometer in an empty mitten"
+  },
+  "stuff-travels": {
+   "looks": "says bits of the hot thing travel along",
+   "suggests": "something must move, so it seems",
+   "next": "play the chain of people: who walks?"
+  },
+  "cold-travels": {
+   "looks": "says cold goes along",
+   "suggests": "daily talk",
+   "next": "ask: which end loses heat?"
+  },
+  "starts-at-the-end": {
+   "looks": "starts with the last step",
+   "suggests": "begins with what one sees or feels",
+   "next": "ask: what had to be there first?"
+  },
+  "swaps-two-steps": {
+   "looks": "swaps two steps that follow each other",
+   "suggests": "close; both happen quickly",
+   "next": "ask: which of these two makes the other one happen?"
+  }
+ },
+ "lines": {
+  "far": "one side is kept warm; is the other side soon warm too?",
+  "far.q": "metal passes heat on quickly",
+  "far.s": "this stuff, or the air in it, passes heat on slowly",
+  "far.r1": "it is iron, a metal; a thick pan needs a little longer",
+  "trv.particles": "what went along the rod?",
+  "trv.particles.why": "the particles shake in their places and bump their neighbors; in a metal, free electrons help",
+  "trv.tile": "why do the tiles feel colder?",
+  "trv.tile.why": "both have the temperature of the room",
+  "trv.hotday": "which one feels hotter?",
+  "trv.hotday.why": "now the gate is warmer than the hand, and metal brings heat to the hand faster",
+  "trv.ice": "which one melts first?",
+  "trv.ice.why": "metal feels colder, but it brings the heat of the room to the ice faster",
+  "trv.thermo": "what does it show?",
+  "trv.thermo.why": "wool makes no heat, it only slows it",
+  "trv.air": "what helps?",
+  "trv.air.why": "still air passes heat on very slowly",
+  "trv.handle": "what does the wood do?",
+  "trv.handle.why": "wood passes heat on slowly; a grip can still get hot after a long time, so grown-ups use mitts",
+  "trv.time": "why?",
+  "trv.time.why": "even in metal the heat goes step by step",
+  "trv.thick": "which cocoa stays warm longer?",
+  "trv.thick.why": "the longer the way through the wall, the slower the heat gets out",
+  "trv.bird": "why does it fluff up its feathers?",
+  "trv.bird.why": "still air is one of the slowest conductors",
+  "trv.sun": "is that conduction?",
+  "trv.sun.why": "conduction needs contact; the Sun warms by rays",
+  "trv.both": "how does it end?",
+  "trv.both.why": "heat goes over until there is no difference",
+  "trv.foil": "what do you say?",
+  "trv.foil.why": "metal passes the heat of the air on to the ice; a thick wool sock slows it",
+  "trv.spoonsoup": "in which order do the handles warm up?",
+  "trv.spoonsoup.why": "metals differ among themselves as well",
+  "trv.igloo": "why is it less cold inside?",
+  "trv.igloo.why": "the people are the heaters; the air in the snow slows the loss",
+  "c1": "a spoon in warm water: put it in order",
+  "c1.why": "heat goes step by step from the warm end to the cool end",
+  "c2": "a cold hand and a warm mug: put it in order",
+  "c2.why": "heat goes over until there is no difference",
+  "c3": "an ice cube on a metal tray: put it in order",
+  "c3.why": "the metal keeps bringing heat from all sides",
+  "c4": "bare feet on tiles: put it in order",
+  "c4.why": "what you feel is the heat going out",
+  "c5": "a pan on a stove, with a grown-up cooking: put it in order",
+  "c5.why": "metal is chosen so that this goes quickly",
+  "c6": "an ice pack on a bumped knee: put it in order",
+  "c6.why": "the cloth slows the heat, so that the skin does not get too cold",
+  "trv.blanket": "How warm is the blanket?",
+  "trv.blanket.why": "Wool makes no heat. Things in one room get equally warm.",
+  "trv.stick": "What happens at the other end?",
+  "trv.stick.why": "Wood passes heat on very slowly.",
+  "trv.bigger": "Which handle warms up faster?",
+  "trv.bigger.why": "A bigger difference in temperature drives the heat faster.",
+  "trv.shake": "What do the particles at that end do?",
+  "trv.shake.why": "The energy goes on. The particles stay about where they are.",
+  "trv.rolls": "Which one cools first?",
+  "trv.rolls.why": "Metal leads heat away quickly. The towel slows it.",
+  "trv.pebble": "What has happened?",
+  "trv.pebble.why": "Heat goes from the warmer thing into the cooler one.",
+  "trv.knob": "Why two materials?",
+  "trv.knob.why": "Heat should get into the food, not to the hand.",
+  "trv.roof": "What may be the reason?",
+  "trv.roof.why": "Thick, airy layers under a roof slow the heat.",
+  "trv.water": "Why?",
+  "trv.water.why": "Both have 20 °C. Still air is a very slow conductor.",
+  "c7": "warm soup in a cool bowl: put it in order",
+  "c7.why": "heat goes from the soup through the wall to the hands",
+  "c8": "a cold bottle in a warm room: put it in order",
+  "c8.why": "heat goes from the warm room through the metal into the cold water"
+ },
+ "tasks": [
+  {
+   "id": "warm-at-the-far-end",
+   "can": "predict",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "far",
+    "groups": {
+     "q": "soon warm",
+     "s": "stays cool for long"
+    },
+    "items": [
+     {
+      "t": "A steel teaspoon, its bowl in warm water",
+      "g": "q",
+      "e": {
+       "s": "quick-is-slow"
+      }
+     },
+     {
+      "t": "A sheet of kitchen foil on a warm plate",
+      "g": "q",
+      "e": {
+       "s": "quick-is-slow"
+      }
+     },
+     {
+      "t": "A thin copper cup with warm tea in it",
+      "g": "q",
+      "e": {
+       "s": "quick-is-slow"
+      }
+     },
+     {
+      "t": "An aluminum drink can with warm water in it",
+      "g": "q",
+      "e": {
+       "s": "quick-is-slow"
+      }
+     },
+     {
+      "t": "A silver fork, its points in warm sauce",
+      "g": "q",
+      "e": {
+       "s": "quick-is-slow"
+      }
+     },
+     {
+      "t": "The flat metal lid on a jar of warm soup",
+      "g": "q",
+      "e": {
+       "s": "quick-is-slow"
+      }
+     },
+     {
+      "t": "A copper rod, one end in a warm hand",
+      "g": "q",
+      "e": {
+       "s": "quick-is-slow"
+      }
+     },
+     {
+      "t": "A steel ruler flat on a warm radiator, felt from above",
+      "g": "q",
+      "e": {
+       "s": "quick-is-slow"
+      }
+     },
+     {
+      "t": "A brass key held at one end in warm water",
+      "g": "q",
+      "e": {
+       "s": "quick-is-slow"
+      }
+     },
+     {
+      "t": "An iron pan, warmed from below",
+      "g": "q",
+      "e": {
+       "s": "quick-is-slow"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A gold ring with warm water on the inside",
+      "g": "q",
+      "e": {
+       "s": "quick-is-slow"
+      }
+     },
+     {
+      "t": "A tin cookie cutter, its edge in warm water",
+      "g": "q",
+      "e": {
+       "s": "quick-is-slow"
+      }
+     },
+     {
+      "t": "An aluminum tray on a warm table, felt from above",
+      "g": "q",
+      "e": {
+       "s": "quick-is-slow"
+      }
+     },
+     {
+      "t": "A bicycle bell of steel in a warm hand",
+      "g": "q",
+      "e": {
+       "s": "quick-is-slow"
+      }
+     },
+     {
+      "t": "A steel bowl of warm water, felt from outside",
+      "g": "q",
+      "e": {
+       "s": "quick-is-slow"
+      }
+     },
+     {
+      "t": "A thin metal thimble with a warm finger in it",
+      "g": "q",
+      "e": {
+       "s": "quick-is-slow"
+      }
+     },
+     {
+      "t": "A wooden spoon, its bowl in warm water",
+      "g": "s",
+      "e": {
+       "q": "slow-is-quick"
+      }
+     },
+     {
+      "t": "A plastic comb, its teeth in warm water",
+      "g": "s",
+      "e": {
+       "q": "slow-is-quick"
+      }
+     },
+     {
+      "t": "A thick wool mitten with a warm hand in it",
+      "g": "s",
+      "e": {
+       "q": "slow-is-quick"
+      }
+     },
+     {
+      "t": "A cork mat under a warm dish",
+      "g": "s",
+      "e": {
+       "q": "slow-is-quick"
+      }
+     },
+     {
+      "t": "A foam cup with warm cocoa in it",
+      "g": "s",
+      "e": {
+       "q": "slow-is-quick"
+      }
+     },
+     {
+      "t": "A chopstick, one end in warm soup",
+      "g": "s",
+      "e": {
+       "q": "slow-is-quick"
+      }
+     },
+     {
+      "t": "A down jacket on a warm body",
+      "g": "s",
+      "e": {
+       "q": "slow-is-quick"
+      }
+     },
+     {
+      "t": "A folded towel on a warm radiator",
+      "g": "s",
+      "e": {
+       "q": "slow-is-quick"
+      }
+     },
+     {
+      "t": "A rubber boot with a warm foot in it",
+      "g": "s",
+      "e": {
+       "q": "slow-is-quick"
+      }
+     },
+     {
+      "t": "A slice of bread on a warm plate",
+      "g": "s",
+      "e": {
+       "q": "slow-is-quick"
+      }
+     },
+     {
+      "t": "A picnic cooler with warm rolls inside",
+      "g": "s",
+      "e": {
+       "q": "slow-is-quick"
+      }
+     },
+     {
+      "t": "A thick book on a warm windowsill",
+      "g": "s",
+      "e": {
+       "q": "slow-is-quick"
+      }
+     },
+     {
+      "t": "A window with two panes and a gap, in a warm room",
+      "g": "s",
+      "e": {
+       "q": "slow-is-quick"
+      }
+     },
+     {
+      "t": "A cardboard sleeve round a warm cup",
+      "g": "s",
+      "e": {
+       "q": "slow-is-quick"
+      }
+     },
+     {
+      "t": "A straw roof with a warm room below",
+      "g": "s",
+      "e": {
+       "q": "slow-is-quick"
+      }
+     },
+     {
+      "t": "A fluffy rug on a floor with warm pipes",
+      "g": "s",
+      "e": {
+       "q": "slow-is-quick"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "how-it-travels",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "trv",
+    "items": [
+     {
+      "id": "particles",
+      "show": "One end of a metal rod is warm. Soon the other end is warm.",
+      "a": "Energy, passed from neighbor to neighbor",
+      "no": {
+       "The hot particles, all the way to the end": "stuff-travels",
+       "A thin stream of hot air inside the metal": "stuff-travels",
+       "Water from the warm end": "other-guess"
+      }
+     },
+     {
+      "id": "tile",
+      "show": "A tile floor and a rug lie in the same room.",
+      "a": "They take heat from your feet faster.",
+      "no": {
+       "They have a lower temperature than the rug.": "metal-is-colder",
+       "They send more cold up into your feet.": "cold-travels",
+       "Tiles are wet inside.": "other-guess"
+      }
+     },
+     {
+      "id": "hotday",
+      "show": "It is 45 °C in a desert. A metal gate and a wooden gate stand in the shade.",
+      "a": "The metal one",
+      "no": {
+       "The wooden one, as metal is always cool": "metal-is-colder",
+       "Both the same, as both have 45 °C": "other-guess",
+       "Neither": "other-guess"
+      }
+     },
+     {
+      "id": "ice",
+      "show": "Two equal ice cubes: one lies on a metal tray, one on a wooden board. Both have lain in the room.",
+      "a": "The one on metal",
+      "no": {
+       "The one on wood, as metal is colder": "metal-is-colder",
+       "Both, as it is the same room": "other-guess",
+       "Neither one": "other-guess"
+      }
+     },
+     {
+      "id": "thermo",
+      "show": "Your thermometer lies in a wool mitten all night. The room has 19 °C.",
+      "a": "19 °C",
+      "no": {
+       "24 °C": "makes-heat",
+       "37 °C": "makes-heat"
+      }
+     },
+     {
+      "id": "air",
+      "show": "Two thin sweaters are often warmer than one thick one of the same wool.",
+      "a": "The air between them",
+      "no": {
+       "The color of the outer one": "other-guess",
+       "Wool makes more heat when doubled": "makes-heat",
+       "The buttons": "other-guess"
+      }
+     },
+     {
+      "id": "handle",
+      "show": "A pan has a long steel handle with a wooden grip.",
+      "a": "It slows the heat on its way to the hand.",
+      "no": {
+       "It cools the steel handle all the way down.": "cold-travels",
+       "It stops every bit of the heat for good.": "other-guess"
+      }
+     },
+     {
+      "id": "time",
+      "show": "A steel spoon stands in warm water. After one second the top feels just as before.",
+      "a": "Heat needs some time to get there.",
+      "no": {
+       "Steel does not let any heat through.": "quick-is-slow",
+       "The heat must be gone from the water.": "other-guess"
+      }
+     },
+     {
+      "id": "thick",
+      "show": "Two foam cups hold equally warm cocoa. One wall is thin, one thick.",
+      "a": "In the thick one",
+      "no": {
+       "In the thin one": "other-guess",
+       "It makes no difference": "other-guess"
+      }
+     },
+     {
+      "id": "bird",
+      "show": "On a frosty day a sparrow looks like a ball.",
+      "a": "To hold more still air",
+      "no": {
+       "To look bigger and scare the cold away": "cold-travels",
+       "Fluffy feathers make their own heat": "makes-heat",
+       "To fly faster": "other-guess"
+      }
+     },
+     {
+      "id": "sun",
+      "show": "Sunlight crosses empty space and warms your face.",
+      "a": "No, nothing touches.",
+      "no": {
+       "Yes, all heat is conduction.": "other-guess",
+       "Yes, it runs through space.": "stuff-travels"
+      }
+     },
+     {
+      "id": "both",
+      "show": "A warm stone lies on a cool stone for a very long time, well wrapped.",
+      "a": "Both are equally warm.",
+      "no": {
+       "The cool one is now the warmer one.": "other-guess",
+       "The first is ice cold, the second hot.": "other-guess"
+      }
+     },
+     {
+      "id": "foil",
+      "show": "Lu wants to carry an ice pop home. She wraps it in thin foil only.",
+      "a": "Foil lets the heat in: use wool.",
+      "no": {
+       "Good, as foil feels cold and keeps it cold.": "metal-is-colder",
+       "Use nothing, as wool would warm it up.": "makes-heat"
+      }
+     },
+     {
+      "id": "spoonsoup",
+      "show": "Three spoons stand in one cup: silver, steel, plastic. Silver passes heat on far better than steel.",
+      "a": "Silver, steel, plastic",
+      "no": {
+       "Plastic, steel, silver": "slow-is-quick",
+       "Steel, plastic, silver": "other-guess"
+      }
+     },
+     {
+      "id": "igloo",
+      "show": "The wall of an igloo is packed snow with much air in it. A person sits inside.",
+      "a": "The wall lets warmth out slowly.",
+      "no": {
+       "Snow gives off warmth of its own.": "makes-heat",
+       "The wall sends the cold outside.": "cold-travels"
+      }
+     },
+     {
+      "id": "blanket",
+      "show": "A wool blanket has lain on a wooden bench indoors all day. Nobody has touched it.",
+      "a": "As warm as the bench and the room",
+      "no": {
+       "Warmer than the bench": "makes-heat",
+       "Colder than the room": "other-guess"
+      }
+     },
+     {
+      "id": "stick",
+      "show": "You hold one end of a long wooden stick in your warm hand.",
+      "a": "It stays about as cool as it was before.",
+      "no": {
+       "It gets warm after a moment.": "slow-is-quick",
+       "It gets colder than before.": "cold-travels"
+      }
+     },
+     {
+      "id": "bigger",
+      "show": "One steel spoon stands in lukewarm water, an equal one in warmer water.",
+      "a": "The one in the warmer water: more difference",
+      "no": {
+       "The one in the lukewarm water": "other-guess",
+       "Both of them equally fast": "other-guess"
+      }
+     },
+     {
+      "id": "shake",
+      "show": "One end of a cold rod is warmed.",
+      "a": "They shake more and bump into their neighbors.",
+      "no": {
+       "They run along to the cold end.": "stuff-travels",
+       "They melt and flow along.": "stuff-travels"
+      }
+     },
+     {
+      "id": "rolls",
+      "show": "Two warm rolls: one is wrapped in a towel, one lies on a cool metal tray.",
+      "a": "The one on the tray, as metal takes its heat",
+      "no": {
+       "The one in the towel, as cloth cools": "slow-is-quick",
+       "The one in the towel, as metal stops heat": "quick-is-slow"
+      }
+     },
+     {
+      "id": "pebble",
+      "show": "You hold a cool pebble. After a while it is warm.",
+      "a": "Heat went from your hand into the pebble.",
+      "no": {
+       "Cold went out into your hand.": "cold-travels",
+       "The pebble has made heat.": "makes-heat"
+      }
+     },
+     {
+      "id": "knob",
+      "show": "A pot has a copper bottom and a plastic knob on its lid.",
+      "a": "Copper passes heat on fast, and plastic slowly.",
+      "no": {
+       "Copper makes heat, and plastic makes cold.": "makes-heat",
+       "Copper keeps the heat out of the pot.": "quick-is-slow"
+      }
+     },
+     {
+      "id": "roof",
+      "show": "Snow stays on one roof and melts on the next one. Both houses are heated alike.",
+      "a": "The snowy roof lets less heat out of the house.",
+      "no": {
+       "The snowy roof makes cold by itself.": "cold-travels",
+       "The snowy roof is made of metal.": "quick-is-slow"
+      }
+     },
+     {
+      "id": "water",
+      "show": "Air of 20 °C feels fine. Water of 20 °C feels cold.",
+      "a": "Water takes heat from your skin faster than air.",
+      "no": {
+       "Water is always colder than air.": "metal-is-colder",
+       "Water sends cold into your skin.": "cold-travels"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "put-the-chain-in-order",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "c1",
+      "steps": [
+       "The spoon is put into warm water",
+       "The lowest part of the spoon gets warm",
+       "Fast particles there bump into slower neighbors",
+       "The middle of the spoon gets warm",
+       "The top of the handle feels warm"
+      ]
+     },
+     {
+      "id": "c2",
+      "steps": [
+       "A cold hand takes hold of a warm mug",
+       "The outer skin of the hand gets warm",
+       "The warmth goes deeper into the fingers",
+       "Hand and mug are equally warm",
+       "No more heat goes over"
+      ]
+     },
+     {
+      "id": "c3",
+      "steps": [
+       "An ice cube is laid on a metal tray",
+       "Heat goes from the metal into the lowest layer of ice",
+       "The lowest layer turns to water",
+       "Only a puddle is left"
+      ]
+     },
+     {
+      "id": "c4",
+      "steps": [
+       "You step from the rug on the tiles",
+       "Heat goes from your soles into the tiles",
+       "Your soles cool down",
+       "Nerves in the skin tell the brain",
+       "You say: that is cold!"
+      ]
+     },
+     {
+      "id": "c5",
+      "steps": [
+       "The stove is turned on",
+       "The underside of the pan gets hot",
+       "The heat goes through the metal",
+       "The inside of the pan gets hot",
+       "The pancake turns brown"
+      ]
+     },
+     {
+      "id": "c6",
+      "steps": [
+       "You bump your knee",
+       "A grown-up lays a wrapped ice pack on it",
+       "Heat goes from the skin through the cloth into the ice",
+       "The skin gets cool",
+       "After ten minutes the pack is taken off"
+      ]
+     },
+     {
+      "id": "c7",
+      "steps": [
+       "Warm soup is poured into a cool bowl",
+       "The inner side of the bowl gets warm",
+       "Heat goes on through the wall of the bowl",
+       "The outer side of the bowl feels warm",
+       "Your hands around the bowl get warm"
+      ]
+     },
+     {
+      "id": "c8",
+      "steps": [
+       "A cold metal bottle is put in a warm room",
+       "The outer side of the metal gets warmer",
+       "Heat goes on through the metal",
+       "The water next to the metal gets warmer",
+       "All the water is as warm as the room"
+      ]
+     }
+    ]
+   },
+   "items": 5
+  },
+  {
+   "id": "cold-metal-quick-ice",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "plates": "a metal baking sheet and a wooden cutting board",
+      "quick": "metal"
+     },
+     {
+      "plates": "a metal pan, cold from the cupboard, and a plastic cutting board",
+      "quick": "metal"
+     },
+     {
+      "plates": "a metal tray and a thick book in a plastic bag that you put on",
+      "quick": "metal"
+     }
+    ]
+   },
+   "materials": "{plates} | two equal ice cubes | a clock | a towel",
+   "setup": "both have lain in the same room for at least two hours, out of the sun; lay them side by side on the towel",
+   "ask": "your child lays one palm on each | ask: which one feels colder? on which one will the ice melt first? | lay on the ice at the same moment | usual result: it melts much faster on the {quick}, though that one feels colder | ask: how can that be? | answer: both have the temperature of the room; {quick} passes heat on faster, out of your hand and into the ice | ask: what would you put under ice cream to keep it cold?",
+   "watch": [
+    {
+     "see": "says same temperature, only faster",
+     "means": "has the hardest idea",
+     "next": "ask: which one would feel hotter, if both lay in the desert?"
+    },
+    {
+     "see": "bets on wood or plastic, because metal is cold",
+     "means": "nearly everybody does",
+     "next": "let the ice decide; then ask for the reason again"
+    },
+    {
+     "see": "says metal makes heat",
+     "means": "looks only at the ice",
+     "next": "lay a thermometer on both"
+    },
+    {
+     "see": "the difference is small",
+     "means": "the metal is very thin and gets cold itself",
+     "next": "take a thicker or bigger metal piece"
+    }
+   ],
+   "safety": "ice: from the freezer with a dry cloth or a spoon, not with a wet hand; only a moment in bare hands; ice cubes are a choking risk for a child under 3 or one who mouths things | wipe up the melt water at once: wet floors are slippery | nothing from a hot oven or stove, and no sharp edges"
+  },
+  {
+   "id": "people-chain",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "wood: everybody waits three slow counts before tapping",
+      "ans": "it is the same way, only much slower"
+     },
+     {
+      "case": "metal: one extra person runs along the row and taps everybody",
+      "ans": "the runner is like the free electrons in metal: energy gets to the end much faster"
+     },
+     {
+      "case": "air: everybody stands two arms apart, so that they seldom reach each other",
+      "ans": "in air the particles are far apart and meet less often, so heat passes slowly"
+     }
+    ]
+   },
+   "materials": "three to six people, or five toy figures in a row on the table",
+   "setup": "stand in a row, an arm apart, feet still; each person is a particle",
+   "ask": "say: the first one gets warm and begins to sway; then the next one is tapped on the shoulder and sways too | ask: what went along the row? did anybody walk? | now play {case} | ask: what is different? | answer: {ans} | ask: what is wrong with our play? | answer: real particles are far too small to see, and there are more of them than anyone can count",
+   "watch": [
+    {
+     "see": "says the swaying went along, not the people",
+     "means": "has the idea",
+     "next": "ask: what is the swaying in a real spoon?"
+    },
+    {
+     "see": "walks to the other end",
+     "means": "thinks the hot bits travel",
+     "next": "say: feet stay glued to the floor; try it again"
+    },
+    {
+     "see": "says the first one must stop swaying",
+     "means": "thinks of handing over a thing",
+     "next": "ask: in a spoon that stays in warm water, does the lower end cool down?"
+    },
+    {
+     "see": "asks what is quick in metal",
+     "means": "a very good question",
+     "next": "say: metal has tiny carriers, the electrons, that run along between the particles"
+    }
+   ],
+   "safety": "taps on the shoulder, no shoving; clear the floor around the row"
+  },
+  {
+   "id": "does-wool-make-warmth",
+   "can": "thermometer",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "wrap": "a thick wool sock"
+     },
+     {
+      "wrap": "a down jacket"
+     },
+     {
+      "wrap": "a fluffy winter hat"
+     }
+    ]
+   },
+   "materials": "two equal room thermometers, or one used twice, digital or with colored liquid | {wrap} | a clock",
+   "setup": "the thermometers lie side by side in the same room until both show the same number",
+   "ask": "say: I put one into {wrap} and leave the other one bare. what will they show after half an hour? | your child writes down a bet | read both | usual result: the same number, give or take a degree | ask: so why is {wrap} warm when you wear it? | answer: you are the heater, and it slows your heat on its way out | ask: what would happen to an ice cube in there?",
+   "watch": [
+    {
+     "see": "says you are the heater",
+     "means": "has the idea",
+     "next": "ask: what does a blanket do for a stone?"
+    },
+    {
+     "see": "bets a higher number",
+     "means": "the usual idea, also among grown-ups",
+     "next": "wait longer, all night if need be, and read again"
+    },
+    {
+     "see": "the wrapped one is a little higher",
+     "means": "warm hands have touched it",
+     "next": "leave it alone for an hour"
+    },
+    {
+     "see": "says the thermometer is broken",
+     "means": "the result does not fit the idea",
+     "next": "hold it in the hand for a minute: does it climb?"
+    }
+   ],
+   "safety": "only a thermometer with colored alcohol or a digital one, no glass one with silver liquid: that is mercury; if one breaks: everyone and all pets leave the room at once, nobody walks through the drops, no child helps; a grown-up opens a window to the outside, shuts the door to the rest of the home, uses no vacuum and no broom, pours nothing down a drain, calls Poison Help 1-800-222-1222 and asks what to do"
+  }
+ ],
+ "left_out": {
+  "both kinds": "heat and electricity side by side are in thermal-and-electrical-conductivity",
+  "direction": "which way heat goes is in temperature-vs-heat"
+ },
+ "sources": [
+  "https://beyondpenguins.ehe.osu.edu/?p=2919",
+  "https://en.wikipedia.org/wiki/List_of_thermal_conductivities",
+  "https://arbs.nzcer.org.nz/node/7346"
+ ]
+}

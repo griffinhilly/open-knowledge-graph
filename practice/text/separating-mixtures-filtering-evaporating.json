@@ -1,0 +1,171 @@
+{
+ "title": "Taking mixtures apart",
+ "intro": "Your child is learning to take a mixture apart by finding a way its parts differ, such as size, dissolving or drying up. Clear water from a filter is still not safe to drink.",
+ "errors": {
+  "filter-catches-all": {
+   "means": "Your child may think a filter holds back what is dissolved, since a filter does make muddy water clearer.",
+   "next": "Let a drop of the filtered salt water dry. Ask, \"What is left?\""
+  },
+  "dries-what-could-be-filtered": {
+   "means": "Your child may wait for the water to go where a filter would do. It works too, but it takes days and the water is lost.",
+   "next": "Ask, \"Can you see bits in it? Are they bigger than the holes?\""
+  },
+  "no-water-here": {
+   "means": "Your child may be looking for water where the mixture is dry, and may not have read what is mixed.",
+   "next": "Ask, \"Is there any water in this mix?\""
+  },
+  "clear-is-clean": {
+   "means": "Your child may think clear water is safe to drink, since dirt can be seen and germs cannot.",
+   "next": "Ask, \"What could be in it that the eye cannot see?\""
+  },
+  "it-is-gone": {
+   "means": "Your child may think a part has vanished, since what cannot be seen seems to be lost.",
+   "next": "Ask, \"Where was it last? Where could it have gone?\""
+  },
+  "wrong-order": {
+   "means": "Your child may see only one step at a time, and chooses a step that comes too early or too late.",
+   "next": "Ask, \"What would happen to the other parts if you did this now?\""
+  },
+  "wrong-group": {
+   "means": "It may be a guess, or the groups may be new to your child.",
+   "next": "Read the reason together, then ask for one more thing that belongs in that group."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have read the order from the other end.",
+   "next": "Ask, \"Which of these must be there before the others can happen?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the parts but not yet the order.",
+   "next": "Act it out or draw it, one step at a time."
+  },
+  "forgets-the-surface": {
+   "means": "Your child may look at how much water there is, and not at how much of it touches the air.",
+   "next": "Ask, \"How much of the water touches the air in each?\""
+  }
+ },
+ "tasks": {
+  "which-way-out": {
+   "title": "Which way out?",
+   "about": "This checks whether your child can choose the way that fits the mixture."
+  },
+  "what-went-through": {
+   "title": "What went through?",
+   "about": "This checks whether your child can say where each part is after a step."
+  },
+  "one-step-after-another": {
+   "title": "One step after another",
+   "about": "This checks whether your child can put the steps of a separation in order."
+  },
+  "filter-race": {
+   "title": "Filter race",
+   "materials": "Two clear plastic cups for the drips, {f1}, {f2}, a funnel or a plastic cup with a hole in the bottom (made by you), a jug with four cups of cold water and two spoons of garden soil, and a clock.",
+   "setup": "Stir the soil water before each pour. Your child pours the same amount into each filter, slowly.",
+   "say": "Ask first, \"Which one gives the clearest water? Which one is fastest?\" Measure the time and hold the cups against white paper. Usual result: {r}. Ask, \"Which one would you choose, and for what?\" Ask, \"Is the clear water clean? How would we know?\" Answer: no, a filter like this lets germs and dissolved things through. Ask, \"What could your filter never catch?\"",
+   "watch": [
+    {
+     "see": "Wants to drink the clear water.",
+     "means": "Clear looks clean.",
+     "next": "Say, \"We never drink this. Germs are too small to see and go through the paper.\""
+    },
+    {
+     "see": "Says the best filter is the slowest one.",
+     "means": "Your child has seen that finer holes let less through.",
+     "next": "Ask, \"What would a town with a million people need?\""
+    },
+    {
+     "see": "The water runs over the edge.",
+     "means": "It was poured too fast.",
+     "next": "Pour a little at a time and mark the cup for a fair test."
+    }
+   ],
+   "safety": "Filtered water is not drinking water: nobody drinks or tastes it, however clear it looks. Germs and dissolved things go through the filter. Take no soil from beside old painted walls or busy roads (lead), or places cats and dogs use, and wash hands after. The soil water goes on a flower bed, not down the drain. Use clean play sand, and keep sand out of eyes. Use plastic, not glass. Wipe up spills at once, because wet floors are slippery. Empty every cup and bowl after. Never leave water standing where a small child can reach it: a small child can drown even in a little water.",
+   "values": {
+    "both hold the soil crumbs; the towel is often faster and lets a little more through": "both hold the soil crumbs, and the towel is often faster and lets a little more through",
+    "the sand catches much before it reaches the paper; the first water may carry dust out of the sand itself": "the sand catches much before it reaches the paper, though the first water may carry dust out of the sand itself"
+   }
+  },
+  "color-and-paper": {
+   "title": "Color and paper",
+   "materials": "Half a cup of cool water, {x}, a paper coffee filter, a clear plastic cup, and a white and a dark plastic plate.",
+   "setup": "Stir {x} into the water until you see no bits. Your child pours it through the filter into the cup.",
+   "say": "Ask first, \"What will be in the paper, and what in the cup? Draw your guess.\" Look at the paper and at the cup: {go}. Ask, \"Did the filter catch it? How can we find out without tasting?\" Put one spoonful of the drips on a plate and leave it for a day or two. What stays: {back}. Ask, \"So which way gets a dissolved thing back?\"",
+   "watch": [
+    {
+     "see": "Says the paper caught it, for nothing can be seen.",
+     "means": "It is a fair guess.",
+     "next": "Let the drop dry. That is the test."
+    },
+    {
+     "see": "The paper itself is colored.",
+     "means": "The wet paper has soaked up some water with color in it.",
+     "next": "Rinse a bit of water through, and the color goes on into the cup."
+    },
+    {
+     "see": "Plans the drop test alone.",
+     "means": "Your child can check an idea.",
+     "next": "Ask, \"What would plain distilled water leave?\""
+    }
+   ],
+   "safety": "Nobody drinks or tastes the drips, and you keep them from small children and pets. Food coloring stains. Wash the plates well before food goes on them. Use plastic, not glass. Wipe up spills at once, because wet floors are slippery. Empty every cup and bowl after. Never leave water standing where a small child can reach it: a small child can drown even in a little water."
+  },
+  "the-mix-up-at-the-shop": {
+   "title": "The mix-up at the shop",
+   "materials": "Paper and pencil.",
+   "setup": "Say, \"At a shop this got mixed up: {mix}.\" Nothing is really mixed for this card.",
+   "say": "Ask, \"In what do the parts differ? Size, floating, dissolving, pull to a magnet?\" Your child draws the plan as boxes with arrows, and each arrow gets the name of the step. One plan: {plan}. Ask, \"What would go wrong if you changed two steps round?\" Last, say that {odd}.",
+   "watch": [
+    {
+     "see": "Finds another plan.",
+     "means": "There is often more than one.",
+     "next": "Ask, \"Which plan needs fewer steps?\""
+    },
+    {
+     "see": "Begins with the filter while all is dry.",
+     "means": "Your child may think filter always comes first.",
+     "next": "Ask, \"What goes through a filter? Do we have any liquid yet?\""
+    }
+   ],
+   "safety": "Use paper only, with no tacks and no sawdust.",
+   "values": {
+    "a magnet for the thumbtacks, then a sieve: the sugar falls through, the peas stay": "a magnet for the thumbtacks, then a sieve, so that the sugar falls through and the peas stay",
+    "water: the salt dissolves, the sawdust does not; a filter keeps it; the salty water dries up": "water first, since the salt dissolves and the sawdust does not, then a filter that keeps the sawdust, and the salty water dries up",
+    "a sieve for the gravel, water for the sugar, a filter for the sand, then dry the sugar water": "a sieve for the gravel, water for the sugar, a filter for the sand, then drying the sugar water",
+    "water: cork floats and is scooped off, pebbles sink, the salt dissolves; pour off the water and let it dry": "water, where cork floats and is scooped off, pebbles sink and the salt dissolves, then pouring off the water and letting it dry",
+    "the shop throws the food away all the same: a tack could be left in it": "the shop throws the food away all the same, because a tack could be left in it",
+    "dirty sugar would go to the trash, but it shows the way": "dirty sugar would go to the trash, but the plan shows the way"
+   }
+  }
+ },
+ "lines": {
+  "sep": "You want this thing out. Which way fits best? Tap one. Then tap the check mark.",
+  "sep.f": "The bits are bigger than the holes, so they stay behind while the liquid runs through.",
+  "sep.d": "It is dissolved and would run through a filter. When the water leaves, it stays behind.",
+  "sep.n": "No liquid is in this mix. The parts differ in size, look or pull to a magnet.",
+  "thru.salt": "Where is the salt now? Tap one. Then tap the check mark.",
+  "thru.salt.why": "Dissolved salt is far finer than the holes in the paper.",
+  "thru.clear": "May you drink it? Tap one. Then tap the check mark.",
+  "thru.clear.why": "Germs are far too small to see, and a paper filter lets them through. Only a grown-up decides what is drinking water.",
+  "thru.both": "What does Ida get? Tap one. Then tap the check mark.",
+  "thru.both.why": "Both stay behind when the water leaves. She should filter first.",
+  "thru.where": "Where is the water? Tap one. Then tap the check mark.",
+  "thru.where.why": "The water left as a gas. To keep it one would have to catch it on something cold.",
+  "thru.holes": "What happens? Tap one. Then tap the check mark.",
+  "thru.holes.why": "What counts is the size of the bits next to the size of the holes.",
+  "thru.mud": "Why is the water still cloudy? Tap one. Then tap the check mark.",
+  "thru.mud.why": "Clay bits can be smaller than the holes. A finer filter or long waiting helps, and it still is not for drinking.",
+  "thru.sugar": "What should Sam do instead? Tap one. Then tap the check mark.",
+  "thru.sugar.why": "The sugar is dissolved and goes through each time. When the water dries up, the sugar stays.",
+  "thru.fast": "Where is the salt dry first? Tap one. Then tap the check mark.",
+  "thru.fast.why": "On the tray much more water touches the air.",
+  "thru.three": "Which plan gives all three? Tap one. Then tap the check mark.",
+  "thru.three.why": "The magnet takes the iron while it is dry. Then the salt dissolves, the filter keeps the sand, and drying gives the salt.",
+  "thru.plant": "Why is the last step needed? Tap one. Then tap the check mark.",
+  "thru.plant.why": "Settling and sand take out dirt. Germs need a treatment of their own.",
+  "thru.proof": "How can you tell them apart? Tap one. Then tap the check mark.",
+  "thru.proof.why": "Only the salt water leaves a white spot.",
+  "sand-and-salt": "You begin with sand and salt, mixed and dry. What is the order? Tap them in order. Then tap the check mark.",
+  "sand-and-salt.why": "Water takes the salt along through the filter, and the sand stays. Then the water dries up.",
+  "town-water": "Dirty water comes from the river. How does it become tap water? Tap them in order. Then tap the check mark.",
+  "town-water.why": "Big things go out before fine ones. The germs are dealt with last, just before people get it."
+ }
+}

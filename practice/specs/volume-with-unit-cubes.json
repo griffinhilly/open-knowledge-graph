@@ -1,0 +1,941 @@
+{
+ "topic": "volume-with-unit-cubes",
+ "understand": {
+  "count": "volume tells how many cubes of the same size fill a solid shape, the hidden ones too",
+  "high": "a plan seen from above with a number for each tower tells everything",
+  "split": "any shape made of blocks can be split; put the parts together and you have the whole",
+  "seam": "where two blocks touch, no cube is lost and none belongs to both",
+  "less": "you can also take a full block and take away what is missing"
+ },
+ "can": {
+  "plan": {
+   "claim": "produce",
+   "does": "reads a plan of towers and finds the number of cubes"
+  },
+  "parts": {
+   "claim": "produce",
+   "does": "puts blocks together or takes a piece out"
+  },
+  "build": {
+   "claim": "transfer",
+   "does": "builds from a plan and draws a plan of a building"
+  },
+  "cuts": {
+   "claim": "explain",
+   "does": "cuts one building in two ways and says why the number stays"
+  },
+  "hidden": {
+   "claim": "explain",
+   "does": "finds how many cubes nobody can see"
+  }
+ },
+ "errors": {
+  "counts-the-towers": {
+   "looks": "counts the towers, not the cubes",
+   "suggests": "may take each number for one cube",
+   "next": "build one tower: how many cubes are in it?"
+  },
+  "counts-one-row": {
+   "looks": "counts the back row only",
+   "suggests": "may stop after the first row",
+   "next": "touch every number of the plan"
+  },
+  "fills-the-whole-box": {
+   "looks": "counts as if all towers were as high as the highest",
+   "suggests": "may use length times width times height for every building",
+   "next": "ask: is every place that high?"
+  },
+  "forgets-hidden-ones": {
+   "looks": "some cubes too few",
+   "suggests": "may leave out cubes that stand behind others",
+   "next": "go tower by tower, from the bottom up"
+  },
+  "takes-the-seam-away": {
+   "looks": "takes the cubes at the seam away",
+   "suggests": "may think that they belong to both blocks",
+   "next": "a cube is in one block or in the other: where the blocks touch, only faces meet"
+  },
+  "leaves-a-block-out": {
+   "looks": "gives the first block only",
+   "suggests": "the first step is right",
+   "next": "read again: how many blocks are there?"
+  },
+  "adds-the-sides": {
+   "looks": "adds all the lengths",
+   "suggests": "may not know what the numbers do",
+   "next": "build the bottom layer first: how many cubes?"
+  },
+  "takes-the-bottom-layer-only": {
+   "looks": "counts one layer of each block",
+   "suggests": "may work as with flat shapes",
+   "next": "ask: how many layers does each block have?"
+  },
+  "adds-the-missing-piece": {
+   "looks": "adds the piece that was taken out",
+   "suggests": "may add out of habit",
+   "next": "ask: does it have more cubes now, or fewer?"
+  },
+  "forgets-the-missing-piece": {
+   "looks": "gives the full block",
+   "suggests": "the first step is right",
+   "next": "some cubes are gone: take them away"
+  },
+  "gives-the-missing-piece": {
+   "looks": "gives the piece that is gone",
+   "suggests": "answered another question",
+   "next": "ask: what is left?"
+  },
+  "counts-the-empty-place": {
+   "looks": "counts the 0 as one cube",
+   "suggests": "may count every place as a tower",
+   "next": "ask: how high is the tower where the 0 stands?"
+  },
+  "counts-the-seam-twice": {
+   "looks": "adds the cubes at the seam once more",
+   "suggests": "may count the cubes that touch for both blocks",
+   "next": "pull the blocks apart: how many cubes has each one alone?"
+  }
+ },
+ "lines": {
+  "plan.plan": "Cube towers, seen from above. Each number tells how many cubes high the tower is. How many cubes in all?",
+  "plan.plan.why": "each number is a tower: put all the numbers together; 0 is an empty place",
+  "two.join": "How many cubes in all?",
+  "two.join.why": "find each block: one layer, times the number of layers; then add; where they touch, no cube is lost",
+  "two.out": "How many cubes are left?",
+  "two.out.why": "find the full block, find the piece, take the piece away"
+ },
+ "tasks": [
+  {
+   "id": "read-the-tower-plan",
+   "can": "plan",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "plan",
+    "items": [
+     {
+      "id": "plan",
+      "show": "Back row: 2, 4. Front row: 0, 1.",
+      "a": "7 cubes",
+      "no": {
+       "3 cubes": "counts-the-towers",
+       "6 cubes": "forgets-hidden-ones"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 1, 2, 4. Front row: 2, 2, 3.",
+      "a": "14 cubes",
+      "no": {
+       "24 cubes": "fills-the-whole-box",
+       "7 cubes": "counts-one-row"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 4, 1, 1. Front row: 3, 3, 2.",
+      "a": "14 cubes",
+      "no": {
+       "6 cubes": "counts-the-towers",
+       "9 cubes": "forgets-hidden-ones"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 4, 1. Front row: 3, 3.",
+      "a": "11 cubes",
+      "no": {
+       "16 cubes": "fills-the-whole-box",
+       "5 cubes": "counts-one-row"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 3, 1, 4. Front row: 2, 0, 2.",
+      "a": "12 cubes",
+      "no": {
+       "24 cubes": "fills-the-whole-box",
+       "13 cubes": "counts-the-empty-place"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 1, 3, 2. Front row: 1, 1, 1.",
+      "a": "9 cubes",
+      "no": {
+       "6 cubes": "counts-the-towers",
+       "18 cubes": "fills-the-whole-box"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 1, 4. Front row: 0, 3.",
+      "a": "8 cubes",
+      "no": {
+       "16 cubes": "fills-the-whole-box",
+       "9 cubes": "counts-the-empty-place"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 2, 1, 2. Front row: 3, 3, 3.",
+      "a": "14 cubes",
+      "no": {
+       "9 cubes": "forgets-hidden-ones",
+       "5 cubes": "counts-one-row"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 1, 4, 1. Front row: 0, 2, 0.",
+      "a": "8 cubes",
+      "no": {
+       "4 cubes": "counts-the-towers",
+       "10 cubes": "counts-the-empty-place"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 2, 1. Front row: 3, 3.",
+      "a": "9 cubes",
+      "no": {
+       "6 cubes": "forgets-hidden-ones",
+       "3 cubes": "counts-one-row"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 1, 2, 2. Front row: 0, 3, 3.",
+      "a": "11 cubes",
+      "no": {
+       "18 cubes": "fills-the-whole-box",
+       "12 cubes": "counts-the-empty-place"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 1, 2, 3. Front row: 2, 0, 0.",
+      "a": "8 cubes",
+      "no": {
+       "4 cubes": "counts-the-towers",
+       "7 cubes": "forgets-hidden-ones"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 4, 3. Front row: 1, 3.",
+      "a": "11 cubes",
+      "no": {
+       "4 cubes": "counts-the-towers",
+       "16 cubes": "fills-the-whole-box"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 1, 1, 2. Front row: 3, 3, 1.",
+      "a": "11 cubes",
+      "no": {
+       "8 cubes": "forgets-hidden-ones",
+       "4 cubes": "counts-one-row"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 4, 3, 3. Front row: 3, 2, 3.",
+      "a": "18 cubes",
+      "no": {
+       "6 cubes": "counts-the-towers",
+       "24 cubes": "fills-the-whole-box"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 3, 2. Front row: 3, 0.",
+      "a": "8 cubes",
+      "no": {
+       "5 cubes": "forgets-hidden-ones",
+       "9 cubes": "counts-the-empty-place"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 2, 3, 1. Front row: 3, 1, 0.",
+      "a": "10 cubes",
+      "no": {
+       "18 cubes": "fills-the-whole-box",
+       "11 cubes": "counts-the-empty-place"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 4, 3, 1. Front row: 2, 0, 0.",
+      "a": "10 cubes",
+      "no": {
+       "4 cubes": "counts-the-towers",
+       "12 cubes": "counts-the-empty-place"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 2, 4. Front row: 2, 1.",
+      "a": "9 cubes",
+      "no": {
+       "4 cubes": "counts-the-towers",
+       "6 cubes": "forgets-hidden-ones"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 4, 4, 2. Front row: 1, 0, 2.",
+      "a": "13 cubes",
+      "no": {
+       "24 cubes": "fills-the-whole-box",
+       "14 cubes": "counts-the-empty-place"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 4, 1, 2. Front row: 1, 3, 0.",
+      "a": "11 cubes",
+      "no": {
+       "9 cubes": "forgets-hidden-ones",
+       "7 cubes": "counts-one-row"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 3, 1. Front row: 3, 2.",
+      "a": "9 cubes",
+      "no": {
+       "4 cubes": "counts-the-towers",
+       "5 cubes": "forgets-hidden-ones"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 2, 4, 3. Front row: 2, 3, 3.",
+      "a": "17 cubes",
+      "no": {
+       "6 cubes": "counts-the-towers",
+       "24 cubes": "fills-the-whole-box"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 3, 3, 1. Front row: 3, 3, 0.",
+      "a": "13 cubes",
+      "no": {
+       "18 cubes": "fills-the-whole-box",
+       "14 cubes": "counts-the-empty-place"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 4, 1. Front row: 2, 1.",
+      "a": "8 cubes",
+      "no": {
+       "4 cubes": "counts-the-towers",
+       "5 cubes": "forgets-hidden-ones"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 4, 2, 2. Front row: 3, 3, 2.",
+      "a": "16 cubes",
+      "no": {
+       "24 cubes": "fills-the-whole-box",
+       "8 cubes": "counts-one-row"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 1, 1, 1. Front row: 3, 1, 2.",
+      "a": "9 cubes",
+      "no": {
+       "6 cubes": "counts-the-towers",
+       "3 cubes": "counts-one-row"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 1, 3. Front row: 2, 2.",
+      "a": "8 cubes",
+      "no": {
+       "5 cubes": "forgets-hidden-ones",
+       "12 cubes": "fills-the-whole-box"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 3, 4, 1. Front row: 3, 2, 1.",
+      "a": "14 cubes",
+      "no": {
+       "8 cubes": "forgets-hidden-ones",
+       "24 cubes": "fills-the-whole-box"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 3, 4, 1. Front row: 0, 1, 0.",
+      "a": "9 cubes",
+      "no": {
+       "24 cubes": "fills-the-whole-box",
+       "11 cubes": "counts-the-empty-place"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 4, 1. Front row: 2, 0.",
+      "a": "7 cubes",
+      "no": {
+       "3 cubes": "counts-the-towers",
+       "5 cubes": "forgets-hidden-ones"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 1, 1, 1. Front row: 2, 0, 0.",
+      "a": "5 cubes",
+      "no": {
+       "7 cubes": "counts-the-empty-place",
+       "3 cubes": "counts-one-row"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 4, 4, 1. Front row: 0, 2, 3.",
+      "a": "14 cubes",
+      "no": {
+       "11 cubes": "forgets-hidden-ones",
+       "9 cubes": "counts-one-row"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 1, 3. Front row: 2, 3.",
+      "a": "9 cubes",
+      "no": {
+       "4 cubes": "counts-the-towers",
+       "5 cubes": "forgets-hidden-ones"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 3, 2, 2. Front row: 3, 1, 1.",
+      "a": "12 cubes",
+      "no": {
+       "6 cubes": "counts-the-towers",
+       "18 cubes": "fills-the-whole-box"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "Back row: 3, 2, 3. Front row: 2, 1, 1.",
+      "a": "12 cubes",
+      "no": {
+       "6 cubes": "counts-the-towers",
+       "18 cubes": "fills-the-whole-box"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "put-on-or-take-out",
+   "can": "parts",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "two",
+    "items": [
+     {
+      "id": "out",
+      "show": "A full block of 4 by 4 by 4 cubes. A piece of 1 by 4 by 4 cubes is taken out.",
+      "a": "48 cubes",
+      "no": {
+       "80 cubes": "adds-the-missing-piece",
+       "64 cubes": "forgets-the-missing-piece"
+      }
+     },
+     {
+      "id": "join",
+      "show": "Two blocks are put together: 3 by 4 by 2 cubes and 1 by 4 by 1 cubes.",
+      "a": "28 cubes",
+      "no": {
+       "24 cubes": "takes-the-seam-away",
+       "32 cubes": "counts-the-seam-twice"
+      }
+     },
+     {
+      "id": "out",
+      "show": "A full block of 6 by 2 by 4 cubes. A piece of 2 by 2 by 4 cubes is taken out.",
+      "a": "32 cubes",
+      "no": {
+       "16 cubes": "gives-the-missing-piece",
+       "20 cubes": "adds-the-sides"
+      }
+     },
+     {
+      "id": "join",
+      "show": "Two blocks are put together: 6 by 3 by 2 cubes and 3 by 3 by 2 cubes.",
+      "a": "54 cubes",
+      "no": {
+       "36 cubes": "leaves-a-block-out",
+       "27 cubes": "takes-the-bottom-layer-only"
+      }
+     },
+     {
+      "id": "out",
+      "show": "A full block of 4 by 3 by 3 cubes. A piece of 2 by 3 by 1 cubes is taken out.",
+      "a": "30 cubes",
+      "no": {
+       "42 cubes": "adds-the-missing-piece",
+       "6 cubes": "gives-the-missing-piece"
+      }
+     },
+     {
+      "id": "join",
+      "show": "Two blocks are put together: 4 by 2 by 3 cubes and 1 by 2 by 3 cubes.",
+      "a": "30 cubes",
+      "no": {
+       "24 cubes": "takes-the-seam-away",
+       "36 cubes": "counts-the-seam-twice"
+      }
+     },
+     {
+      "id": "out",
+      "show": "A full block of 3 by 4 by 3 cubes. A piece of 2 by 4 by 2 cubes is taken out.",
+      "a": "20 cubes",
+      "no": {
+       "52 cubes": "adds-the-missing-piece",
+       "36 cubes": "forgets-the-missing-piece"
+      }
+     },
+     {
+      "id": "join",
+      "show": "Two blocks are put together: 5 by 4 by 3 cubes and 1 by 4 by 1 cubes.",
+      "a": "64 cubes",
+      "no": {
+       "68 cubes": "counts-the-seam-twice",
+       "72 cubes": "fills-the-whole-box"
+      }
+     },
+     {
+      "id": "out",
+      "show": "A full block of 6 by 3 by 2 cubes. A piece of 3 by 3 by 1 cubes is taken out.",
+      "a": "27 cubes",
+      "no": {
+       "9 cubes": "gives-the-missing-piece",
+       "18 cubes": "adds-the-sides"
+      }
+     },
+     {
+      "id": "join",
+      "show": "Two blocks are put together: 5 by 2 by 4 cubes and 1 by 2 by 4 cubes.",
+      "a": "48 cubes",
+      "no": {
+       "40 cubes": "takes-the-seam-away",
+       "12 cubes": "takes-the-bottom-layer-only"
+      }
+     },
+     {
+      "id": "out",
+      "show": "A full block of 3 by 4 by 2 cubes. A piece of 2 by 4 by 1 cubes is taken out.",
+      "a": "16 cubes",
+      "no": {
+       "24 cubes": "forgets-the-missing-piece",
+       "8 cubes": "gives-the-missing-piece"
+      }
+     },
+     {
+      "id": "join",
+      "show": "Two blocks are put together: 3 by 3 by 3 cubes and 1 by 3 by 1 cubes.",
+      "a": "30 cubes",
+      "no": {
+       "33 cubes": "counts-the-seam-twice",
+       "36 cubes": "fills-the-whole-box"
+      }
+     },
+     {
+      "id": "out",
+      "show": "A full block of 5 by 2 by 4 cubes. A piece of 3 by 2 by 1 cubes is taken out.",
+      "a": "34 cubes",
+      "no": {
+       "46 cubes": "adds-the-missing-piece",
+       "17 cubes": "adds-the-sides"
+      }
+     },
+     {
+      "id": "join",
+      "show": "Two blocks are put together: 6 by 2 by 2 cubes and 1 by 2 by 2 cubes.",
+      "a": "28 cubes",
+      "no": {
+       "24 cubes": "takes-the-seam-away",
+       "14 cubes": "takes-the-bottom-layer-only"
+      }
+     },
+     {
+      "id": "out",
+      "show": "A full block of 3 by 2 by 3 cubes. A piece of 2 by 2 by 1 cubes is taken out.",
+      "a": "14 cubes",
+      "no": {
+       "22 cubes": "adds-the-missing-piece",
+       "18 cubes": "forgets-the-missing-piece"
+      }
+     },
+     {
+      "id": "join",
+      "show": "Two blocks are put together: 6 by 2 by 3 cubes and 1 by 2 by 3 cubes.",
+      "a": "42 cubes",
+      "no": {
+       "48 cubes": "counts-the-seam-twice",
+       "17 cubes": "adds-the-sides"
+      }
+     },
+     {
+      "id": "out",
+      "show": "A full block of 4 by 2 by 2 cubes. A piece of 1 by 2 by 1 cubes is taken out.",
+      "a": "14 cubes",
+      "no": {
+       "2 cubes": "gives-the-missing-piece",
+       "12 cubes": "adds-the-sides"
+      }
+     },
+     {
+      "id": "join",
+      "show": "Two blocks are put together: 5 by 4 by 4 cubes and 4 by 4 by 2 cubes.",
+      "a": "112 cubes",
+      "no": {
+       "120 cubes": "counts-the-seam-twice",
+       "144 cubes": "fills-the-whole-box"
+      }
+     },
+     {
+      "id": "out",
+      "show": "A full block of 4 by 4 by 2 cubes. A piece of 2 by 4 by 1 cubes is taken out.",
+      "a": "24 cubes",
+      "no": {
+       "40 cubes": "adds-the-missing-piece",
+       "32 cubes": "forgets-the-missing-piece"
+      }
+     },
+     {
+      "id": "join",
+      "show": "Two blocks are put together: 3 by 2 by 3 cubes and 1 by 2 by 2 cubes.",
+      "a": "22 cubes",
+      "no": {
+       "8 cubes": "takes-the-bottom-layer-only",
+       "24 cubes": "fills-the-whole-box"
+      }
+     },
+     {
+      "id": "out",
+      "show": "A full block of 3 by 2 by 3 cubes. A piece of 1 by 2 by 2 cubes is taken out.",
+      "a": "14 cubes",
+      "no": {
+       "4 cubes": "gives-the-missing-piece",
+       "13 cubes": "adds-the-sides"
+      }
+     },
+     {
+      "id": "join",
+      "show": "Two blocks are put together: 6 by 2 by 4 cubes and 4 by 2 by 4 cubes.",
+      "a": "80 cubes",
+      "no": {
+       "72 cubes": "takes-the-seam-away",
+       "48 cubes": "leaves-a-block-out"
+      }
+     },
+     {
+      "id": "out",
+      "show": "A full block of 4 by 4 by 3 cubes. A piece of 1 by 4 by 2 cubes is taken out.",
+      "a": "40 cubes",
+      "no": {
+       "48 cubes": "forgets-the-missing-piece",
+       "8 cubes": "gives-the-missing-piece"
+      }
+     },
+     {
+      "id": "join",
+      "show": "Two blocks are put together: 3 by 4 by 3 cubes and 2 by 4 by 1 cubes.",
+      "a": "44 cubes",
+      "no": {
+       "48 cubes": "counts-the-seam-twice",
+       "60 cubes": "fills-the-whole-box"
+      }
+     },
+     {
+      "id": "out",
+      "show": "A full block of 4 by 3 by 4 cubes. A piece of 3 by 3 by 1 cubes is taken out.",
+      "a": "39 cubes",
+      "no": {
+       "57 cubes": "adds-the-missing-piece",
+       "48 cubes": "forgets-the-missing-piece"
+      }
+     },
+     {
+      "id": "join",
+      "show": "Two blocks are put together: 4 by 3 by 2 cubes and 3 by 3 by 2 cubes.",
+      "a": "42 cubes",
+      "no": {
+       "24 cubes": "leaves-a-block-out",
+       "21 cubes": "takes-the-bottom-layer-only"
+      }
+     },
+     {
+      "id": "out",
+      "show": "A full block of 5 by 4 by 2 cubes. A piece of 3 by 4 by 1 cubes is taken out.",
+      "a": "28 cubes",
+      "no": {
+       "52 cubes": "adds-the-missing-piece",
+       "19 cubes": "adds-the-sides"
+      }
+     },
+     {
+      "id": "join",
+      "show": "Two blocks are put together: 5 by 3 by 3 cubes and 2 by 3 by 3 cubes.",
+      "a": "63 cubes",
+      "no": {
+       "72 cubes": "counts-the-seam-twice",
+       "45 cubes": "leaves-a-block-out"
+      }
+     },
+     {
+      "id": "out",
+      "show": "A full block of 3 by 3 by 2 cubes. A piece of 1 by 3 by 1 cubes is taken out.",
+      "a": "15 cubes",
+      "no": {
+       "3 cubes": "gives-the-missing-piece",
+       "13 cubes": "adds-the-sides"
+      }
+     },
+     {
+      "id": "join",
+      "show": "Two blocks are put together: 3 by 2 by 4 cubes and 2 by 2 by 4 cubes.",
+      "a": "40 cubes",
+      "no": {
+       "32 cubes": "takes-the-seam-away",
+       "24 cubes": "leaves-a-block-out"
+      }
+     },
+     {
+      "id": "out",
+      "show": "A full block of 3 by 3 by 3 cubes. A piece of 2 by 3 by 1 cubes is taken out.",
+      "a": "21 cubes",
+      "no": {
+       "33 cubes": "adds-the-missing-piece",
+       "27 cubes": "forgets-the-missing-piece"
+      }
+     },
+     {
+      "id": "join",
+      "show": "Two blocks are put together: 6 by 2 by 3 cubes and 4 by 2 by 1 cubes.",
+      "a": "44 cubes",
+      "no": {
+       "46 cubes": "counts-the-seam-twice",
+       "60 cubes": "fills-the-whole-box"
+      }
+     },
+     {
+      "id": "out",
+      "show": "A full block of 3 by 4 by 2 cubes. A piece of 1 by 4 by 2 cubes is taken out.",
+      "a": "16 cubes",
+      "no": {
+       "24 cubes": "forgets-the-missing-piece",
+       "8 cubes": "gives-the-missing-piece"
+      }
+     },
+     {
+      "id": "join",
+      "show": "Two blocks are put together: 5 by 3 by 4 cubes and 3 by 3 by 3 cubes.",
+      "a": "87 cubes",
+      "no": {
+       "96 cubes": "counts-the-seam-twice",
+       "60 cubes": "leaves-a-block-out"
+      }
+     },
+     {
+      "id": "out",
+      "show": "A full block of 5 by 3 by 2 cubes. A piece of 3 by 3 by 1 cubes is taken out.",
+      "a": "21 cubes",
+      "no": {
+       "9 cubes": "gives-the-missing-piece",
+       "17 cubes": "adds-the-sides"
+      }
+     },
+     {
+      "id": "join",
+      "show": "Two blocks are put together: 6 by 4 by 2 cubes and 3 by 4 by 1 cubes.",
+      "a": "60 cubes",
+      "no": {
+       "64 cubes": "counts-the-seam-twice",
+       "72 cubes": "fills-the-whole-box"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "build-it-from-the-plan",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "back row 3, 1, 2; front row 1, 0, 2",
+      "n": "9"
+     },
+     {
+      "p": "back row 2, 3, 2; front row 1, 2, 0",
+      "n": "10"
+     },
+     {
+      "p": "back row 4, 1; middle row 2, 1; front row 1, 1",
+      "n": "10"
+     }
+    ]
+   },
+   "materials": "about 15 cubes of the same size: wooden cubes, or cubes folded from paper | squared paper",
+   "setup": "write the plan in squares: {p} | each number is a tower, seen from above",
+   "ask": "say: build it | ask: how many cubes did you need? could you know before you build? | answer: {n} | ask: which cubes can I not see from the front? | then child builds something new behind a book and writes the plan; you build from the plan alone; compare",
+   "watch": [
+    {
+     "see": "adds the numbers first, then builds",
+     "means": "reads the plan",
+     "next": "ask: could another building have the same number of cubes?"
+    },
+    {
+     "see": "counts the cubes that can be seen",
+     "means": "the hidden ones are easy to miss",
+     "next": "take the building apart, tower by tower"
+    },
+    {
+     "see": "turns front and back round",
+     "means": "the count stays right, the building is turned",
+     "next": "write \"front\" on your side of the paper"
+    }
+   ],
+   "safety": "small cubes: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "two-cuts-one-building",
+   "can": "cuts",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "a flat block, 4 long, 2 wide, 1 high; on its left end stand 2 more layers of 2 by 2",
+      "n": "16",
+      "w": "8 and 8; or 12 and 4"
+     },
+     {
+      "b": "a flat block, 5 long, 2 wide, 1 high; on its left end stand 2 more layers of 2 by 2",
+      "n": "18",
+      "w": "10 and 8; or 12 and 6"
+     },
+     {
+      "b": "a flat block, 3 long, 3 wide, 1 high; along its back edge stand 2 more layers of 3 by 1",
+      "n": "15",
+      "w": "9 and 6; or 9 and 6 again, cut the other way"
+     }
+    ]
+   },
+   "materials": "about 20 cubes of the same size | a strip of paper",
+   "setup": "child builds: {b}",
+   "ask": "say: put the paper strip where you would cut it into two plain blocks | ask: how many cubes in each? how many in all? | then: put it back and cut it another way, up and down in place of across | answer: {n} in all; {w} | ask: why does the number stay?",
+   "watch": [
+    {
+     "see": "says: no cube came and none went away",
+     "means": "has the reason",
+     "next": "ask: could we cut it into three blocks?"
+    },
+    {
+     "see": "counts the cubes at the cut two times",
+     "means": "may think they belong to both blocks",
+     "next": "pull the blocks apart: which block does this cube sit in?"
+    },
+    {
+     "see": "takes away the cubes at the cut",
+     "means": "has heard that something is counted double there",
+     "next": "count all cubes one by one and compare"
+    }
+   ],
+   "safety": "small cubes: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "the-ones-nobody-sees",
+   "can": "hidden",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "3 by 3 by 3",
+      "n": "27",
+      "i": "1"
+     },
+     {
+      "b": "4 by 3 by 3",
+      "n": "36",
+      "i": "2"
+     },
+     {
+      "b": "3 by 3 by 2",
+      "n": "18",
+      "i": "0: with two layers every cube is on the outside"
+     }
+    ]
+   },
+   "materials": "cubes of the same size, or paper and pencil to draw the layers",
+   "setup": "say: a block of {b} cubes is dipped into paint, the underside too; then it falls apart",
+   "ask": "ask: how many cubes are there in all? how many have no paint at all? guess, then draw each layer or build it | answer: {n} in all; no paint on: {i} | ask: where in the block are they? | then: what must a block be like so that some stay clean?",
+   "watch": [
+    {
+     "see": "draws the layers one by one",
+     "means": "sees the block from inside",
+     "next": "ask: how many have paint on just one side?"
+    },
+    {
+     "see": "says that every cube gets paint",
+     "means": "may count only what can be seen",
+     "next": "take off the top layer: is there one in the middle?"
+    },
+    {
+     "see": "counts the outside squares and calls them cubes",
+     "means": "may count sides, not cubes",
+     "next": "ask: a cube at a corner shows three sides: is it three cubes?"
+    }
+   ],
+   "safety": "small cubes: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "length times width times height, in cubic cm": "volume-of-rectangular-prisms",
+  "water in a jug": "measuring-volume"
+ },
+ "sources": [
+  "https://crdg.hawaii.edu/developing-teacher-expertise-mathematics/modules/facilitator-resources/facilitator-geometric-measurement-resources/Session8/resources/s08_slides_3-per-page-2.pdf"
+ ]
+}

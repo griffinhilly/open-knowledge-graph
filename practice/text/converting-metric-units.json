@@ -1,0 +1,123 @@
+{
+ "title": "Changing metric units",
+ "intro": "Your child is learning to change metric amounts from one unit to another by multiplying or dividing by 10, 100 or 1,000. A smaller unit gives a larger number, and a larger unit a smaller one.",
+ "errors": {
+  "one-place-off": {
+   "means": "Your child may be counting the places wrong.",
+   "next": "Say first how many small ones make one large one, then count its zeros."
+  },
+  "keeps-the-number": {
+   "means": "Your child may think that only the name changes.",
+   "next": "Think of the things and ask, \"Is one of them as long as the other?\""
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may be moving the point without asking which unit is larger.",
+   "next": "Ask, \"Will I need more of the new unit, or fewer?\""
+  },
+  "adds-or-takes-instead": {
+   "means": "Your child may know the number, but not what to do with it.",
+   "next": "Draw one large unit filled with small ones, then a second one."
+  },
+  "looks-at-the-numbers-only": {
+   "means": "Your child may not be looking at the units.",
+   "next": "Bring both to the same unit first."
+  },
+  "slips-in-the-change": {
+   "means": "Your child may have changed the unit with one place too many or too few.",
+   "next": "Write both in the smaller unit, then compare."
+  }
+ },
+ "tasks": {
+  "with-a-point-both-ways": {
+   "title": "With a point, both ways",
+   "about": "This checks whether your child can change decimal amounts to a smaller or a larger unit."
+  },
+  "two-jumps-at-once": {
+   "title": "Two jumps at once",
+   "about": "This checks whether your child can change over two units at once."
+  },
+  "which-is-more": {
+   "title": "Which is more?",
+   "about": "This checks whether your child can compare amounts in different units."
+  },
+  "labels-from-the-kitchen": {
+   "title": "Labels from the kitchen",
+   "materials": "This: {k}, with the amount printed on each. Also paper and a pencil.",
+   "setup": "Your child finds the metric amount on each label and writes it down.",
+   "say": "Say, \"Write each amount in the other unit: {u}.\" First ask, \"Will the number get larger or smaller?\" For example, {x}. Then ask, \"Which one holds the most? Put them in order.\" Ask, \"Why do you think the packet uses this unit and not the other?\"",
+   "watch": [
+    {
+     "see": "Says which way before working it out.",
+     "means": "Your child has the direction.",
+     "next": "Ask, \"How many of these make 3 of the large unit?\""
+    },
+    {
+     "see": "Moves the point the wrong way.",
+     "means": "Your child may be following a rule without a picture.",
+     "next": "Ask, \"Is this packet more than one of the large unit, or less?\""
+    },
+    {
+     "see": "Drops the zero behind the point.",
+     "means": "That is easy to do: 45 mL is 0.045 L, not 0.45 L.",
+     "next": "Write the places as columns: tenths, hundredths, thousandths."
+    }
+   ]
+  },
+  "which-way-does-the-point-go": {
+   "title": "Which way does the point go?",
+   "materials": "Paper, a pencil and a ruler.",
+   "setup": "Write on a slip of paper: {s}.",
+   "say": "Before any sum ask, \"Can that be? Think of a real thing.\" One to think of: {r}. Then ask, \"What went wrong, or how do you know that it is right?\" Answer: {a}. Ask, \"How do you find out which way the point goes, without a rule?\"",
+   "watch": [
+    {
+     "see": "Thinks of the real size first.",
+     "means": "That is the best check there is.",
+     "next": "Ask, \"What in this room is about that long or heavy?\""
+    },
+    {
+     "see": "Says that a larger unit gives a smaller number.",
+     "means": "Your child has the reason for the direction.",
+     "next": "Ask, \"And how many places?\""
+    },
+    {
+     "see": "Counts the places right, but goes the wrong way.",
+     "means": "Two questions got mixed.",
+     "next": "Ask them one at a time: \"More or fewer?\" Then, \"How many zeros?\""
+    }
+   ]
+  },
+  "one-recipe-three-kinds-of-numbers": {
+   "title": "One story, mixed units",
+   "materials": "Paper and a pencil.",
+   "setup": "Read this out, slowly, twice: {q}",
+   "say": "Ask, \"Which unit will you take for all of them? Why this one?\" Your child changes every amount, then works it out. Answer: {a}. Ask, \"What would come out if you added the bare numbers?\"",
+   "watch": [
+    {
+     "see": "Brings all to one unit first.",
+     "means": "Your child is ready for real problems.",
+     "next": "Ask, \"Would the other unit have been easier?\""
+    },
+    {
+     "see": "Adds the bare numbers.",
+     "means": "That is the usual slip.",
+     "next": "Point to two of them and ask of each, \"That many what?\""
+    },
+    {
+     "see": "Chooses the small unit to get rid of the points.",
+     "means": "That is a clever choice.",
+     "next": "Ask, \"How do you say the answer in the large unit?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "conv.down": "Which number belongs there? Tap one. Then tap the check mark.",
+  "conv.down.why": "The new unit is smaller, so you need more of them. Multiply by how many small ones make one large one.",
+  "conv.up": "Which number belongs there? Tap one. Then tap the check mark.",
+  "conv.up.why": "The new unit is larger, so you need fewer. Divide by how many small ones make one large one.",
+  "more": "Which is more? Tap one. Then tap the check mark.",
+  "more.a": "Bring both to the smaller unit. Then the first amount is more.",
+  "more.b": "Bring both to the smaller unit. Then the second amount is more.",
+  "more.same": "Bring both to the smaller unit. They are the same amount."
+ }
+}

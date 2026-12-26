@@ -1,0 +1,817 @@
+{
+ "topic": "prepositional-phrases",
+ "understand": {
+  "what": "a prepositional phrase is a preposition with the noun phrase that follows it: on the shelf, after lunch, with a key",
+  "jobs": "it can tell more about a person or a thing (the book on the shelf), or how, when or where something happens (we sleep on the train)",
+  "to": "to with a noun is such a phrase: to school; to with a verb is not: to swim",
+  "subject": "the noun inside the phrase is not the one the sentence is about: the box of plums is heavy",
+  "move": "a phrase that tells when or where can often move to the front; one that belongs to a noun stays beside it",
+  "two": "sometimes both readings work: I saw the man with the telescope"
+ },
+ "can": {
+  "job": {
+   "claim": "recognize",
+   "does": "tells what the phrase belongs to"
+  },
+  "to": {
+   "claim": "recognize",
+   "does": "tells to with a noun from to with a verb"
+  },
+  "move": {
+   "claim": "explain",
+   "does": "moves the phrase and hears what changes"
+  },
+  "draw": {
+   "claim": "transfer",
+   "does": "draws two pictures for one sentence and mends it"
+  }
+ },
+ "errors": {
+  "takes-it-for-how-or-where": {
+   "looks": "says it tells about the doing, though it belongs to a noun",
+   "suggests": "such phrases often sound like a place",
+   "next": "ask: which book? the book on the shelf"
+  },
+  "takes-it-for-which-one": {
+   "looks": "ties it to the noun before it",
+   "suggests": "may tie it to the person or thing in the sentence",
+   "next": "ask: does it tell which one? or how, when or where it happens?"
+  },
+  "to-is-always-a-preposition": {
+   "looks": "calls to swim a prepositional phrase",
+   "suggests": "may look at to alone",
+   "next": "ask: is the word after to a thing or a doing?"
+  },
+  "to-with-a-noun-missed": {
+   "looks": "takes a noun for a verb",
+   "suggests": "may think that to always goes with a verb",
+   "next": "ask: what comes after to: something that one does, or a person, a place or a thing?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-it-belong-to",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "job",
+    "groups": {
+     "n": "which person or thing, or what kind",
+     "v": "how, when or where it happens"
+    },
+    "items": [
+     {
+      "t": "The book ON THE SHELF is mine.",
+      "g": "n",
+      "e": {
+       "v": "takes-it-for-how-or-where"
+      }
+     },
+     {
+      "t": "The girl WITH THE DRUM waved.",
+      "g": "n",
+      "e": {
+       "v": "takes-it-for-how-or-where"
+      }
+     },
+     {
+      "t": "We live in the house BY THE BRIDGE.",
+      "g": "n",
+      "e": {
+       "v": "takes-it-for-how-or-where"
+      }
+     },
+     {
+      "t": "The man IN THE RED HAT laughed.",
+      "g": "n",
+      "e": {
+       "v": "takes-it-for-how-or-where"
+      }
+     },
+     {
+      "t": "I lost the key TO THE SHED.",
+      "g": "n",
+      "e": {
+       "v": "takes-it-for-how-or-where"
+      }
+     },
+     {
+      "t": "The top OF THE HILL was white.",
+      "g": "n",
+      "e": {
+       "v": "takes-it-for-how-or-where"
+      }
+     },
+     {
+      "t": "A bag OF APPLES fell over.",
+      "g": "n",
+      "e": {
+       "v": "takes-it-for-how-or-where"
+      }
+     },
+     {
+      "t": "The dog UNDER THE TABLE is Pip.",
+      "g": "n",
+      "e": {
+       "v": "takes-it-for-how-or-where"
+      }
+     },
+     {
+      "t": "My friend FROM PERU called.",
+      "g": "n",
+      "e": {
+       "v": "takes-it-for-how-or-where"
+      }
+     },
+     {
+      "t": "Have you read the story ABOUT THE FOX?",
+      "g": "n",
+      "e": {
+       "v": "takes-it-for-how-or-where"
+      }
+     },
+     {
+      "t": "The path THROUGH THE WOODS is steep.",
+      "g": "n",
+      "e": {
+       "v": "takes-it-for-how-or-where"
+      }
+     },
+     {
+      "t": "The soup IN THIS BOWL is cold.",
+      "g": "n",
+      "e": {
+       "v": "takes-it-for-how-or-where"
+      }
+     },
+     {
+      "t": "A cup WITHOUT A HANDLE is hard to hold.",
+      "g": "n",
+      "e": {
+       "v": "takes-it-for-how-or-where"
+      }
+     },
+     {
+      "t": "The bird ON THE WIRE sang.",
+      "g": "n",
+      "e": {
+       "v": "takes-it-for-how-or-where"
+      }
+     },
+     {
+      "t": "The shop NEAR OUR SCHOOL sells bread.",
+      "g": "n",
+      "e": {
+       "v": "takes-it-for-how-or-where"
+      }
+     },
+     {
+      "t": "I know the name OF THAT TREE.",
+      "g": "n",
+      "e": {
+       "v": "takes-it-for-how-or-where"
+      }
+     },
+     {
+      "t": "The boy BETWEEN THE TWINS is Kofi.",
+      "g": "n",
+      "e": {
+       "v": "takes-it-for-how-or-where"
+      }
+     },
+     {
+      "t": "The road TO THE LAKE was closed.",
+      "g": "n",
+      "e": {
+       "v": "takes-it-for-how-or-where"
+      }
+     },
+     {
+      "t": "She wore a coat WITH BIG BUTTONS.",
+      "g": "n",
+      "e": {
+       "v": "takes-it-for-how-or-where"
+      }
+     },
+     {
+      "t": "The picture ABOVE THE DOOR is old.",
+      "g": "n",
+      "e": {
+       "v": "takes-it-for-how-or-where"
+      }
+     },
+     {
+      "t": "Who ate the last piece OF THE PIE?",
+      "g": "n",
+      "e": {
+       "v": "takes-it-for-how-or-where"
+      }
+     },
+     {
+      "t": "ON MONDAY we bake bread.",
+      "g": "v",
+      "e": {
+       "n": "takes-it-for-which-one"
+      }
+     },
+     {
+      "t": "The girl sang WITH JOY all day.",
+      "g": "v",
+      "e": {
+       "n": "takes-it-for-which-one"
+      }
+     },
+     {
+      "t": "We always meet BY THE BRIDGE.",
+      "g": "v",
+      "e": {
+       "n": "takes-it-for-which-one"
+      }
+     },
+     {
+      "t": "The man slept IN THE TRAIN.",
+      "g": "v",
+      "e": {
+       "n": "takes-it-for-which-one"
+      }
+     },
+     {
+      "t": "IN THE MORNING it snowed.",
+      "g": "v",
+      "e": {
+       "n": "takes-it-for-which-one"
+      }
+     },
+     {
+      "t": "She ran UP THE HILL.",
+      "g": "v",
+      "e": {
+       "n": "takes-it-for-which-one"
+      }
+     },
+     {
+      "t": "The apples fell INTO THE MUD.",
+      "g": "v",
+      "e": {
+       "n": "takes-it-for-which-one"
+      }
+     },
+     {
+      "t": "The dog hid UNDER THE TABLE all night.",
+      "g": "v",
+      "e": {
+       "n": "takes-it-for-which-one"
+      }
+     },
+     {
+      "t": "We walked FOR TWO HOURS without a stop.",
+      "g": "v",
+      "e": {
+       "n": "takes-it-for-which-one"
+      }
+     },
+     {
+      "t": "The bus stopped WITHOUT A SOUND.",
+      "g": "v",
+      "e": {
+       "n": "takes-it-for-which-one"
+      }
+     },
+     {
+      "t": "AFTER LUNCH we slept.",
+      "g": "v",
+      "e": {
+       "n": "takes-it-for-which-one"
+      }
+     },
+     {
+      "t": "It rolled THROUGH THE GATE.",
+      "g": "v",
+      "e": {
+       "n": "takes-it-for-which-one"
+      }
+     },
+     {
+      "t": "The bird flew OVER THE ROOF.",
+      "g": "v",
+      "e": {
+       "n": "takes-it-for-which-one"
+      }
+     },
+     {
+      "t": "He opened it WITH A KEY yesterday.",
+      "g": "v",
+      "e": {
+       "n": "takes-it-for-which-one"
+      }
+     },
+     {
+      "t": "The bell rings AT NOON every day.",
+      "g": "v",
+      "e": {
+       "n": "takes-it-for-which-one"
+      }
+     },
+     {
+      "t": "We swam ACROSS THE POND.",
+      "g": "v",
+      "e": {
+       "n": "takes-it-for-which-one"
+      }
+     },
+     {
+      "t": "DURING THE STORM nobody spoke.",
+      "g": "v",
+      "e": {
+       "n": "takes-it-for-which-one"
+      }
+     },
+     {
+      "t": "The cat jumped OFF THE BED.",
+      "g": "v",
+      "e": {
+       "n": "takes-it-for-which-one"
+      }
+     },
+     {
+      "t": "They came BY BOAT last week.",
+      "g": "v",
+      "e": {
+       "n": "takes-it-for-which-one"
+      }
+     },
+     {
+      "t": "The goats ran TOWARD THE BARN.",
+      "g": "v",
+      "e": {
+       "n": "takes-it-for-which-one"
+      }
+     },
+     {
+      "t": "She waited NEAR THE DOOR.",
+      "g": "v",
+      "e": {
+       "n": "takes-it-for-which-one"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-kinds-of-to",
+   "can": "to",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "to",
+    "groups": {
+     "p": "a noun: a prepositional phrase",
+     "i": "a verb: no prepositional phrase"
+    },
+    "items": [
+     {
+      "t": "We walk TO SCHOOL.",
+      "g": "p",
+      "e": {
+       "i": "to-with-a-noun-missed"
+      }
+     },
+     {
+      "t": "She gave the cup TO ANA.",
+      "g": "p",
+      "e": {
+       "i": "to-with-a-noun-missed"
+      }
+     },
+     {
+      "t": "The bus goes TO THE LAKE.",
+      "g": "p",
+      "e": {
+       "i": "to-with-a-noun-missed"
+      }
+     },
+     {
+      "t": "I wrote TO MY AUNT.",
+      "g": "p",
+      "e": {
+       "i": "to-with-a-noun-missed"
+      }
+     },
+     {
+      "t": "Take this TO THE KITCHEN.",
+      "g": "p",
+      "e": {
+       "i": "to-with-a-noun-missed"
+      }
+     },
+     {
+      "t": "He talks TO HIS PLANTS.",
+      "g": "p",
+      "e": {
+       "i": "to-with-a-noun-missed"
+      }
+     },
+     {
+      "t": "It is far TO THE MOON.",
+      "g": "p",
+      "e": {
+       "i": "to-with-a-noun-missed"
+      }
+     },
+     {
+      "t": "We listened TO THE RAIN.",
+      "g": "p",
+      "e": {
+       "i": "to-with-a-noun-missed"
+      }
+     },
+     {
+      "t": "The road TO TOWN is closed.",
+      "g": "p",
+      "e": {
+       "i": "to-with-a-noun-missed"
+      }
+     },
+     {
+      "t": "Come TO THE WINDOW.",
+      "g": "p",
+      "e": {
+       "i": "to-with-a-noun-missed"
+      }
+     },
+     {
+      "t": "Be kind TO THE DOG.",
+      "g": "p",
+      "e": {
+       "i": "to-with-a-noun-missed"
+      }
+     },
+     {
+      "t": "TO MY SURPRISE, it worked.",
+      "g": "p",
+      "e": {
+       "i": "to-with-a-noun-missed"
+      }
+     },
+     {
+      "t": "She sang TO THE BABY.",
+      "g": "p",
+      "e": {
+       "i": "to-with-a-noun-missed"
+      }
+     },
+     {
+      "t": "The key TO THE SHED is lost.",
+      "g": "p",
+      "e": {
+       "i": "to-with-a-noun-missed"
+      }
+     },
+     {
+      "t": "They flew TO PERU.",
+      "g": "p",
+      "e": {
+       "i": "to-with-a-noun-missed"
+      }
+     },
+     {
+      "t": "I said hello TO THE DRIVER.",
+      "g": "p",
+      "e": {
+       "i": "to-with-a-noun-missed"
+      }
+     },
+     {
+      "t": "Throw it TO OMAR.",
+      "g": "p",
+      "e": {
+       "i": "to-with-a-noun-missed"
+      }
+     },
+     {
+      "t": "The cat ran TO THE DOOR.",
+      "g": "p",
+      "e": {
+       "i": "to-with-a-noun-missed"
+      }
+     },
+     {
+      "t": "He goes TO THE DENTIST today.",
+      "g": "p",
+      "e": {
+       "i": "to-with-a-noun-missed"
+      }
+     },
+     {
+      "t": "We counted from one TO TEN.",
+      "g": "p",
+      "e": {
+       "i": "to-with-a-noun-missed"
+      }
+     },
+     {
+      "t": "Nobody came TO THE GAME.",
+      "g": "p",
+      "e": {
+       "i": "to-with-a-noun-missed"
+      }
+     },
+     {
+      "t": "I want TO SWIM.",
+      "g": "i",
+      "e": {
+       "p": "to-is-always-a-preposition"
+      }
+     },
+     {
+      "t": "She likes TO READ.",
+      "g": "i",
+      "e": {
+       "p": "to-is-always-a-preposition"
+      }
+     },
+     {
+      "t": "We went out TO PLAY.",
+      "g": "i",
+      "e": {
+       "p": "to-is-always-a-preposition"
+      }
+     },
+     {
+      "t": "TO WIN, you must practice.",
+      "g": "i",
+      "e": {
+       "p": "to-is-always-a-preposition"
+      }
+     },
+     {
+      "t": "It began TO RAIN.",
+      "g": "i",
+      "e": {
+       "p": "to-is-always-a-preposition"
+      }
+     },
+     {
+      "t": "He forgot TO CALL Ana.",
+      "g": "i",
+      "e": {
+       "p": "to-is-always-a-preposition"
+      }
+     },
+     {
+      "t": "I hope TO SEE you.",
+      "g": "i",
+      "e": {
+       "p": "to-is-always-a-preposition"
+      }
+     },
+     {
+      "t": "They need TO REST.",
+      "g": "i",
+      "e": {
+       "p": "to-is-always-a-preposition"
+      }
+     },
+     {
+      "t": "It is hard TO WAIT.",
+      "g": "i",
+      "e": {
+       "p": "to-is-always-a-preposition"
+      }
+     },
+     {
+      "t": "We stopped TO EAT.",
+      "g": "i",
+      "e": {
+       "p": "to-is-always-a-preposition"
+      }
+     },
+     {
+      "t": "She learned TO SKATE.",
+      "g": "i",
+      "e": {
+       "p": "to-is-always-a-preposition"
+      }
+     },
+     {
+      "t": "It is time TO LEAVE.",
+      "g": "i",
+      "e": {
+       "p": "to-is-always-a-preposition"
+      }
+     },
+     {
+      "t": "Omar tried TO HELP.",
+      "g": "i",
+      "e": {
+       "p": "to-is-always-a-preposition"
+      }
+     },
+     {
+      "t": "I am ready TO GO.",
+      "g": "i",
+      "e": {
+       "p": "to-is-always-a-preposition"
+      }
+     },
+     {
+      "t": "The baby wants TO SLEEP.",
+      "g": "i",
+      "e": {
+       "p": "to-is-always-a-preposition"
+      }
+     },
+     {
+      "t": "TO BAKE BREAD, you need flour.",
+      "g": "i",
+      "e": {
+       "p": "to-is-always-a-preposition"
+      }
+     },
+     {
+      "t": "He ran TO CATCH the bus.",
+      "g": "i",
+      "e": {
+       "p": "to-is-always-a-preposition"
+      }
+     },
+     {
+      "t": "Do you want TO SEE THE GOAT?",
+      "g": "i",
+      "e": {
+       "p": "to-is-always-a-preposition"
+      }
+     },
+     {
+      "t": "I have nothing TO WEAR.",
+      "g": "i",
+      "e": {
+       "p": "to-is-always-a-preposition"
+      }
+     },
+     {
+      "t": "We hope TO WIN THE GAME.",
+      "g": "i",
+      "e": {
+       "p": "to-is-always-a-preposition"
+      }
+     },
+     {
+      "t": "My job is TO FEED THE HENS.",
+      "g": "i",
+      "e": {
+       "p": "to-is-always-a-preposition"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "move-it-about",
+   "can": "move",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "We eat soup on Mondays.",
+      "p": "on Mondays",
+      "a": "it can: On Mondays we eat soup; it tells when"
+     },
+     {
+      "l": "The girl with the drum waved.",
+      "p": "with the drum",
+      "a": "not well: With the drum the girl waved: now she waves with the drum in her hand"
+     },
+     {
+      "l": "The cat slept under the bed all day.",
+      "p": "under the bed",
+      "a": "it can: Under the bed the cat slept all day; it sounds like a story"
+     },
+     {
+      "l": "The lid of the pot is hot.",
+      "p": "of the pot",
+      "a": "it cannot: Of the pot the lid is hot is no English"
+     }
+    ]
+   },
+   "materials": "strips of paper, a pencil",
+   "setup": "write the sentence and cut this part out: {l} | the part: {p}",
+   "ask": "child reads the sentence without the part: is it still whole? | puts the part in the front and reads it aloud | ask: does it still say the same? | answer: {a} | ask: what does the part tell: which one, or how, when, where? | then child writes a sentence with two such parts and tries all the places",
+   "watch": [
+    {
+     "see": "moves it and hears a new story",
+     "means": "may notice that a part takes hold of what stands beside it",
+     "next": "draw both stories"
+    },
+    {
+     "see": "says each place is fine",
+     "means": "reads for the words and not for the sense",
+     "next": "act it out: who has the drum?"
+    },
+    {
+     "see": "likes the one with the part in front",
+     "means": "it gives the part more weight",
+     "next": "ask: where would a story begin like that?"
+    },
+    {
+     "see": "finds a sentence where nothing can move",
+     "means": "may see that the part belongs to a noun",
+     "next": "ask which noun"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-pictures-one-line",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "I saw the giant with the telescope.",
+      "a": "I look through the telescope; the giant holds it",
+      "f": "With the telescope I saw the giant; I saw the giant who had a telescope"
+     },
+     {
+      "l": "The goat chased the boy in the red boots.",
+      "a": "the boy wears the boots; the goat does",
+      "f": "The goat in the red boots chased the boy; the goat chased the boy who wore red boots"
+     },
+     {
+      "l": "She painted the horse in the kitchen.",
+      "a": "she stood in the kitchen and painted; the horse stands in the kitchen",
+      "f": "In the kitchen she painted the horse; she painted the horse that stood in the kitchen"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {l}",
+   "ask": "each of you draws it without looking at the other paper | compare | ask: who is right? both can be | the two pictures: {a} | child changes the line so that only one picture fits | ways: {f} | ask: what did you do: move the part, or add a word?",
+   "watch": [
+    {
+     "see": "sees only one picture",
+     "means": "the first one that comes is strong",
+     "next": "draw the other one yourself and ask: does it fit the words?"
+    },
+    {
+     "see": "mends it by moving the part",
+     "means": "may know that place tells what it belongs to",
+     "next": "ask for the other picture too"
+    },
+    {
+     "see": "mends it with who or that",
+     "means": "a good way",
+     "next": "ask which is shorter"
+    },
+    {
+     "see": "does not like to draw",
+     "means": "the drawing is only a help",
+     "next": "use toys"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "where, when, which way": "prepositions-location-time-direction has it",
+  "is or are after such a phrase": "subject-verb-agreement has two games for it"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Adpositional_phrase",
+  "https://owl.purdue.edu/owl/general_writing/grammar/prepositions/index.html"
+ ],
+ "lines": {
+  "job": "what does the part in capitals tell?",
+  "job.n": "it belongs to the noun just before it: which one, or what kind?",
+  "job.v": "it belongs to the doing: how, when or where?",
+  "to": "what follows the word to?",
+  "to.p": "a person, a place, a thing or a number follows: to with its noun is a prepositional phrase",
+  "to.i": "a verb follows: something that one does"
+ }
+}

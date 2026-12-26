@@ -1,0 +1,955 @@
+{
+ "topic": "perimeter",
+ "understand": {
+  "all": "perimeter is the length of the whole edge, whatever the shape",
+  "forms": "9 + 4 + 9 + 4, 2 × 9 + 2 × 4 and (9 + 4) × 2 say the same thing in three ways",
+  "inside": "9 × 4 answers another question: how many squares fit inside",
+  "back": "from the whole way and the known sides you can find the last side; in a rectangle the known side is there twice",
+  "loop": "along a closed way there are as many posts as gaps"
+ },
+ "can": {
+  "large": {
+   "claim": "produce",
+   "does": "finds the way around with two-digit sides"
+  },
+  "back": {
+   "claim": "produce",
+   "does": "finds a side without a number in a rectangle and in other shapes"
+  },
+  "lines": {
+   "claim": "recognize",
+   "does": "tells what a line of numbers gives: the way around, the space inside or neither"
+  },
+  "posts": {
+   "claim": "transfer",
+   "does": "uses the way around to plan posts"
+  },
+  "border": {
+   "claim": "explain",
+   "does": "says why a border adds the same length to every picture"
+  }
+ },
+ "errors": {
+  "fills-it-instead": {
+   "looks": "multiplies the two sides",
+   "suggests": "may mix up the edge and the inside",
+   "next": "think of a fence: where does it stand?"
+  },
+  "adds-two-sides": {
+   "looks": "adds two sides only",
+   "suggests": "may stop halfway around",
+   "next": "write a number on all four sides, then add"
+  },
+  "takes-one-side-only": {
+   "looks": "takes the known side away once",
+   "suggests": "may forget the side across",
+   "next": "write the known number on both sides"
+  },
+  "forgets-to-halve": {
+   "looks": "gives the two missing sides together",
+   "suggests": "did not share the rest",
+   "next": "two sides share what is left"
+  },
+  "stops-at-half-the-way": {
+   "looks": "gives half the way around",
+   "suggests": "took the first step of two",
+   "next": "half the way is one long and one short side: take the known one away"
+  },
+  "repeats-a-number": {
+   "looks": "gives the known side",
+   "suggests": "may take all sides to be alike",
+   "next": "read it again: which side do we look for?"
+  },
+  "mixes-edge-and-inside": {
+   "looks": "takes one for the other",
+   "suggests": "may know the line, not what it counts",
+   "next": "length times width counts squares inside; the way around adds sides"
+  },
+  "does-not-know-this-form": {
+   "looks": "says neither, though the line is right",
+   "suggests": "may know only one way to write it",
+   "next": "work it out both ways and compare"
+  },
+  "misses-some-sides": {
+   "looks": "accepts a line that leaves sides out or takes too much",
+   "suggests": "may see the right numbers and stop looking",
+   "next": "count: how often must the long side be there? and the short one?"
+  },
+  "leaves-a-side-out": {
+   "looks": "forgets to take one known side away",
+   "suggests": "may have missed a side",
+   "next": "tick off each side as you take it away"
+  },
+  "takes-a-side-twice": {
+   "looks": "takes one known side away two times",
+   "suggests": "may think of a rectangle, where each side comes twice",
+   "next": "draw the shape: how often is this side there?"
+  },
+  "stops-at-the-known-sides": {
+   "looks": "gives the known sides together",
+   "suggests": "took the first step of two",
+   "next": "now take this away from the whole way around"
+  },
+  "ten-off": {
+   "looks": "the answer is ten too small or too large",
+   "suggests": "may have slipped with the tens",
+   "next": "add all the sides: do you get the whole way around?"
+  }
+ },
+ "lines": {
+  "line": "A rectangle. What does this line of numbers give?",
+  "line.round": "both sides are there two times: that is the whole way around",
+  "line.in": "length times width: the squares inside",
+  "line.rows": "full rows, and one more full row: together that is length times width, the squares inside",
+  "line.none": "work it out: it is neither the way around nor the space inside",
+  "line.half": "each side is there only once: half the way around",
+  "line.one": "one side is there twice, the other only once: a side is missing",
+  "line.twice": "that is two times the squares inside, so it is neither",
+  "side.rect": "How long is the side next to the known one?",
+  "side.rect.why": "the known side is there twice: take it away twice; two sides share what is left, so halve it",
+  "side.shape": "How long is the last side?",
+  "side.shape.why": "put the known sides together and take them away from the whole way around"
+ },
+ "tasks": [
+  {
+   "id": "around-with-large-numbers",
+   "can": "large",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "rect",
+   "params": {
+    "asks": [
+     "around"
+    ],
+    "as": [
+     "sides"
+    ],
+    "side": [
+     26,
+     75
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-side-has-no-number",
+   "can": "back",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "side",
+    "items": [
+     {
+      "id": "rect",
+      "show": "A rectangle. All the way around: 120 cm. One side: 19 cm.",
+      "a": "41 cm",
+      "no": {
+       "51 cm": "ten-off",
+       "82 cm": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "shape",
+      "show": "A triangle. All the way around: 43 feet. Two sides: 18 and 12 feet.",
+      "a": "13 feet",
+      "no": {
+       "3 feet": "ten-off",
+       "31 feet": "leaves-a-side-out"
+      }
+     },
+     {
+      "id": "shape",
+      "show": "A shape with 4 sides. All the way around: 64 feet. Three sides: 17, 16 and 12 feet.",
+      "a": "19 feet",
+      "no": {
+       "9 feet": "ten-off",
+       "45 feet": "stops-at-the-known-sides"
+      }
+     },
+     {
+      "id": "rect",
+      "show": "A rectangle. All the way around: 84 feet. One side: 10 feet.",
+      "a": "32 feet",
+      "no": {
+       "10 feet": "repeats-a-number",
+       "42 feet": "stops-at-half-the-way"
+      }
+     },
+     {
+      "id": "shape",
+      "show": "A shape with 4 sides. All the way around: 96 cm. Three sides: 11, 20 and 28 cm.",
+      "a": "37 cm",
+      "no": {
+       "9 cm": "takes-a-side-twice",
+       "27 cm": "ten-off"
+      }
+     },
+     {
+      "id": "shape",
+      "show": "A shape with 5 sides. All the way around: 125 feet. Four sides: 23, 17, 32 and 22 feet.",
+      "a": "31 feet",
+      "no": {
+       "14 feet": "takes-a-side-twice",
+       "21 feet": "ten-off"
+      }
+     },
+     {
+      "id": "rect",
+      "show": "A rectangle. All the way around: 90 cm. One side: 19 cm.",
+      "a": "26 cm",
+      "no": {
+       "19 cm": "repeats-a-number",
+       "16 cm": "ten-off"
+      }
+     },
+     {
+      "id": "shape",
+      "show": "A shape with 5 sides. All the way around: 120 cm. Four sides: 29, 31, 13 and 28 cm.",
+      "a": "19 cm",
+      "no": {
+       "29 cm": "repeats-a-number",
+       "50 cm": "leaves-a-side-out"
+      }
+     },
+     {
+      "id": "shape",
+      "show": "A triangle. All the way around: 86 feet. Two sides: 30 and 27 feet.",
+      "a": "29 feet",
+      "no": {
+       "57 feet": "stops-at-the-known-sides",
+       "39 feet": "ten-off"
+      }
+     },
+     {
+      "id": "rect",
+      "show": "A rectangle. All the way around: 80 feet. One side: 21 feet.",
+      "a": "19 feet",
+      "no": {
+       "9 feet": "ten-off",
+       "40 feet": "stops-at-half-the-way"
+      }
+     },
+     {
+      "id": "shape",
+      "show": "A triangle. All the way around: 95 cm. Two sides: 29 and 28 cm.",
+      "a": "38 cm",
+      "no": {
+       "28 cm": "repeats-a-number",
+       "10 cm": "takes-a-side-twice"
+      }
+     },
+     {
+      "id": "shape",
+      "show": "A shape with 4 sides. All the way around: 72 cm. Three sides: 11, 12 and 28 cm.",
+      "a": "21 cm",
+      "no": {
+       "11 cm": "repeats-a-number",
+       "10 cm": "takes-a-side-twice"
+      }
+     },
+     {
+      "id": "rect",
+      "show": "A rectangle. All the way around: 58 m. One side: 9 m.",
+      "a": "20 m",
+      "no": {
+       "10 m": "ten-off",
+       "9 m": "repeats-a-number"
+      }
+     },
+     {
+      "id": "shape",
+      "show": "A shape with 4 sides. All the way around: 99 feet. Three sides: 11, 27 and 29 feet.",
+      "a": "32 feet",
+      "no": {
+       "61 feet": "leaves-a-side-out",
+       "42 feet": "ten-off"
+      }
+     },
+     {
+      "id": "shape",
+      "show": "A shape with 5 sides. All the way around: 89 cm. Four sides: 8, 11, 25 and 23 cm.",
+      "a": "22 cm",
+      "no": {
+       "45 cm": "leaves-a-side-out",
+       "67 cm": "stops-at-the-known-sides"
+      }
+     },
+     {
+      "id": "rect",
+      "show": "A rectangle. All the way around: 154 cm. One side: 32 cm.",
+      "a": "45 cm",
+      "no": {
+       "77 cm": "stops-at-half-the-way",
+       "90 cm": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "shape",
+      "show": "A shape with 5 sides. All the way around: 106 m. Four sides: 18, 27, 10 and 31 m.",
+      "a": "20 m",
+      "no": {
+       "10 m": "repeats-a-number",
+       "47 m": "leaves-a-side-out"
+      }
+     },
+     {
+      "id": "shape",
+      "show": "A triangle. All the way around: 78 cm. Two sides: 29 and 19 cm.",
+      "a": "30 cm",
+      "no": {
+       "11 cm": "takes-a-side-twice",
+       "49 cm": "leaves-a-side-out"
+      }
+     },
+     {
+      "id": "rect",
+      "show": "A rectangle. All the way around: 128 cm. One side: 30 cm.",
+      "a": "34 cm",
+      "no": {
+       "30 cm": "repeats-a-number",
+       "24 cm": "ten-off"
+      }
+     },
+     {
+      "id": "shape",
+      "show": "A triangle. All the way around: 62 cm. Two sides: 14 and 23 cm.",
+      "a": "25 cm",
+      "no": {
+       "48 cm": "leaves-a-side-out",
+       "35 cm": "ten-off"
+      }
+     },
+     {
+      "id": "shape",
+      "show": "A shape with 4 sides. All the way around: 78 feet. Three sides: 12, 18 and 28 feet.",
+      "a": "20 feet",
+      "no": {
+       "32 feet": "leaves-a-side-out",
+       "58 feet": "stops-at-the-known-sides"
+      }
+     },
+     {
+      "id": "rect",
+      "show": "A rectangle. All the way around: 170 feet. One side: 42 feet.",
+      "a": "43 feet",
+      "no": {
+       "86 feet": "forgets-to-halve",
+       "85 feet": "stops-at-half-the-way"
+      }
+     },
+     {
+      "id": "shape",
+      "show": "A shape with 4 sides. All the way around: 86 m. Three sides: 25, 26 and 20 m.",
+      "a": "15 m",
+      "no": {
+       "5 m": "ten-off",
+       "35 m": "leaves-a-side-out"
+      }
+     },
+     {
+      "id": "shape",
+      "show": "A shape with 5 sides. All the way around: 92 feet. Four sides: 11, 14, 16 and 17 feet.",
+      "a": "34 feet",
+      "no": {
+       "18 feet": "takes-a-side-twice",
+       "58 feet": "stops-at-the-known-sides"
+      }
+     },
+     {
+      "id": "rect",
+      "show": "A rectangle. All the way around: 46 feet. One side: 11 feet.",
+      "a": "12 feet",
+      "no": {
+       "2 feet": "ten-off",
+       "35 feet": "takes-one-side-only"
+      }
+     },
+     {
+      "id": "shape",
+      "show": "A shape with 5 sides. All the way around: 104 feet. Four sides: 26, 11, 10 and 27 feet.",
+      "a": "30 feet",
+      "no": {
+       "19 feet": "takes-a-side-twice",
+       "20 feet": "ten-off"
+      }
+     },
+     {
+      "id": "shape",
+      "show": "A triangle. All the way around: 80 m. Two sides: 27 and 16 m.",
+      "a": "37 m",
+      "no": {
+       "10 m": "takes-a-side-twice",
+       "27 m": "repeats-a-number"
+      }
+     },
+     {
+      "id": "rect",
+      "show": "A rectangle. All the way around: 104 cm. One side: 37 cm.",
+      "a": "15 cm",
+      "no": {
+       "52 cm": "stops-at-half-the-way",
+       "25 cm": "ten-off"
+      }
+     },
+     {
+      "id": "shape",
+      "show": "A triangle. All the way around: 74 feet. Two sides: 23 and 27 feet.",
+      "a": "24 feet",
+      "no": {
+       "14 feet": "ten-off",
+       "51 feet": "leaves-a-side-out"
+      }
+     },
+     {
+      "id": "shape",
+      "show": "A shape with 4 sides. All the way around: 77 cm. Three sides: 11, 13 and 29 cm.",
+      "a": "24 cm",
+      "no": {
+       "11 cm": "takes-a-side-twice",
+       "53 cm": "stops-at-the-known-sides"
+      }
+     },
+     {
+      "id": "rect",
+      "show": "A rectangle. All the way around: 124 feet. One side: 26 feet.",
+      "a": "36 feet",
+      "no": {
+       "26 feet": "repeats-a-number",
+       "72 feet": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "shape",
+      "show": "A shape with 4 sides. All the way around: 92 feet. Three sides: 15, 23 and 24 feet.",
+      "a": "30 feet",
+      "no": {
+       "6 feet": "takes-a-side-twice",
+       "20 feet": "ten-off"
+      }
+     },
+     {
+      "id": "shape",
+      "show": "A shape with 5 sides. All the way around: 128 cm. Four sides: 32, 29, 19 and 13 cm.",
+      "a": "35 cm",
+      "no": {
+       "25 cm": "ten-off",
+       "22 cm": "takes-a-side-twice"
+      }
+     },
+     {
+      "id": "rect",
+      "show": "A rectangle. All the way around: 122 m. One side: 21 m.",
+      "a": "40 m",
+      "no": {
+       "30 m": "ten-off",
+       "21 m": "repeats-a-number"
+      }
+     },
+     {
+      "id": "shape",
+      "show": "A shape with 5 sides. All the way around: 103 m. Four sides: 25, 31, 13 and 24 m.",
+      "a": "10 m",
+      "no": {
+       "93 m": "stops-at-the-known-sides",
+       "41 m": "leaves-a-side-out"
+      }
+     },
+     {
+      "id": "shape",
+      "show": "A triangle. All the way around: 62 cm. Two sides: 23 and 11 cm.",
+      "a": "28 cm",
+      "no": {
+       "39 cm": "leaves-a-side-out",
+       "38 cm": "ten-off"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-does-this-line-give",
+   "can": "lines",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "line",
+    "groups": {
+     "round": "the way around",
+     "in": "the space inside",
+     "none": "neither of these"
+    },
+    "items": [
+     {
+      "g": "round",
+      "t": "14 m by 11 m: 2 × 14 + 2 × 11",
+      "e": {
+       "in": "mixes-edge-and-inside",
+       "none": "does-not-know-this-form"
+      }
+     },
+     {
+      "g": "round",
+      "t": "8 m by 5 m: (8 + 5) × 2",
+      "e": {
+       "in": "mixes-edge-and-inside",
+       "none": "does-not-know-this-form"
+      }
+     },
+     {
+      "g": "round",
+      "t": "8 m by 5 m: 8 + 5 + 8 + 5",
+      "e": {
+       "in": "mixes-edge-and-inside",
+       "none": "does-not-know-this-form"
+      }
+     },
+     {
+      "g": "round",
+      "t": "8 m by 4 m: 8 + 8 + 4 + 4",
+      "e": {
+       "in": "mixes-edge-and-inside",
+       "none": "does-not-know-this-form"
+      }
+     },
+     {
+      "g": "round",
+      "t": "10 m by 5 m: 2 × 10 + 2 × 5",
+      "e": {
+       "in": "mixes-edge-and-inside",
+       "none": "does-not-know-this-form"
+      }
+     },
+     {
+      "g": "round",
+      "t": "11 m by 6 m: (11 + 6) × 2",
+      "e": {
+       "in": "mixes-edge-and-inside",
+       "none": "does-not-know-this-form"
+      }
+     },
+     {
+      "g": "round",
+      "t": "7 m by 6 m: 7 + 6 + 7 + 6",
+      "e": {
+       "in": "mixes-edge-and-inside",
+       "none": "does-not-know-this-form"
+      }
+     },
+     {
+      "g": "round",
+      "t": "5 m by 3 m: 5 + 5 + 3 + 3",
+      "e": {
+       "in": "mixes-edge-and-inside",
+       "none": "does-not-know-this-form"
+      }
+     },
+     {
+      "g": "round",
+      "t": "8 m by 6 m: 2 × 8 + 2 × 6",
+      "e": {
+       "in": "mixes-edge-and-inside",
+       "none": "does-not-know-this-form"
+      }
+     },
+     {
+      "g": "round",
+      "t": "9 m by 8 m: (9 + 8) × 2",
+      "e": {
+       "in": "mixes-edge-and-inside",
+       "none": "does-not-know-this-form"
+      }
+     },
+     {
+      "g": "round",
+      "t": "7 m by 3 m: 7 + 3 + 7 + 3",
+      "e": {
+       "in": "mixes-edge-and-inside",
+       "none": "does-not-know-this-form"
+      }
+     },
+     {
+      "g": "round",
+      "t": "12 m by 6 m: 12 + 12 + 6 + 6",
+      "e": {
+       "in": "mixes-edge-and-inside",
+       "none": "does-not-know-this-form"
+      }
+     },
+     {
+      "g": "round",
+      "t": "5 m by 2 m: 2 × 5 + 2 × 2",
+      "e": {
+       "in": "mixes-edge-and-inside",
+       "none": "does-not-know-this-form"
+      }
+     },
+     {
+      "g": "in",
+      "t": "10 m by 7 m: 10 × 7",
+      "e": {
+       "round": "mixes-edge-and-inside",
+       "none": "does-not-know-this-form"
+      }
+     },
+     {
+      "g": "in",
+      "t": "12 m by 11 m: 11 × 12",
+      "e": {
+       "round": "mixes-edge-and-inside",
+       "none": "does-not-know-this-form"
+      }
+     },
+     {
+      "g": "in",
+      "t": "11 m by 5 m: 10 × 5 + 5",
+      "e": {
+       "round": "mixes-edge-and-inside",
+       "none": "does-not-know-this-form"
+      },
+      "w": "rows"
+     },
+     {
+      "g": "in",
+      "t": "7 m by 4 m: 7 × 3 + 7",
+      "e": {
+       "round": "mixes-edge-and-inside",
+       "none": "does-not-know-this-form"
+      },
+      "w": "rows"
+     },
+     {
+      "g": "in",
+      "t": "14 m by 12 m: 14 × 12",
+      "e": {
+       "round": "mixes-edge-and-inside",
+       "none": "does-not-know-this-form"
+      }
+     },
+     {
+      "g": "in",
+      "t": "6 m by 2 m: 2 × 6",
+      "e": {
+       "round": "mixes-edge-and-inside",
+       "none": "does-not-know-this-form"
+      }
+     },
+     {
+      "g": "in",
+      "t": "6 m by 5 m: 5 × 5 + 5",
+      "e": {
+       "round": "mixes-edge-and-inside",
+       "none": "does-not-know-this-form"
+      },
+      "w": "rows"
+     },
+     {
+      "g": "in",
+      "t": "13 m by 7 m: 13 × 6 + 13",
+      "e": {
+       "round": "mixes-edge-and-inside",
+       "none": "does-not-know-this-form"
+      },
+      "w": "rows"
+     },
+     {
+      "g": "in",
+      "t": "14 m by 11 m: 14 × 11",
+      "e": {
+       "round": "mixes-edge-and-inside",
+       "none": "does-not-know-this-form"
+      }
+     },
+     {
+      "g": "in",
+      "t": "14 m by 3 m: 3 × 14",
+      "e": {
+       "round": "mixes-edge-and-inside",
+       "none": "does-not-know-this-form"
+      }
+     },
+     {
+      "g": "in",
+      "t": "10 m by 4 m: 9 × 4 + 4",
+      "e": {
+       "round": "mixes-edge-and-inside",
+       "none": "does-not-know-this-form"
+      },
+      "w": "rows"
+     },
+     {
+      "g": "in",
+      "t": "11 m by 8 m: 11 × 7 + 11",
+      "e": {
+       "round": "mixes-edge-and-inside",
+       "none": "does-not-know-this-form"
+      },
+      "w": "rows"
+     },
+     {
+      "g": "in",
+      "t": "14 m by 9 m: 14 × 9",
+      "e": {
+       "round": "mixes-edge-and-inside",
+       "none": "does-not-know-this-form"
+      }
+     },
+     {
+      "g": "none",
+      "t": "14 m by 13 m: 14 + 13",
+      "e": {
+       "round": "misses-some-sides",
+       "in": "mixes-edge-and-inside"
+      },
+      "w": "half"
+     },
+     {
+      "g": "none",
+      "t": "6 m by 4 m: 2 × 6 + 4",
+      "e": {
+       "round": "misses-some-sides",
+       "in": "mixes-edge-and-inside"
+      },
+      "w": "one"
+     },
+     {
+      "g": "none",
+      "t": "13 m by 8 m: 13 + 8 × 2",
+      "e": {
+       "round": "misses-some-sides",
+       "in": "mixes-edge-and-inside"
+      },
+      "w": "one"
+     },
+     {
+      "g": "none",
+      "t": "7 m by 5 m: 7 × 5 × 2",
+      "e": {
+       "round": "misses-some-sides",
+       "in": "mixes-edge-and-inside"
+      },
+      "w": "twice"
+     },
+     {
+      "g": "none",
+      "t": "8 m by 6 m: 8 + 6",
+      "e": {
+       "round": "misses-some-sides",
+       "in": "mixes-edge-and-inside"
+      },
+      "w": "half"
+     },
+     {
+      "g": "none",
+      "t": "11 m by 9 m: 2 × 11 + 9",
+      "e": {
+       "round": "misses-some-sides",
+       "in": "mixes-edge-and-inside"
+      },
+      "w": "one"
+     },
+     {
+      "g": "none",
+      "t": "5 m by 4 m: 5 + 4 × 2",
+      "e": {
+       "round": "misses-some-sides",
+       "in": "mixes-edge-and-inside"
+      },
+      "w": "one"
+     },
+     {
+      "g": "none",
+      "t": "10 m by 2 m: 10 × 2 × 2",
+      "e": {
+       "round": "misses-some-sides",
+       "in": "mixes-edge-and-inside"
+      },
+      "w": "twice"
+     },
+     {
+      "g": "none",
+      "t": "8 m by 3 m: 8 + 3",
+      "e": {
+       "round": "misses-some-sides",
+       "in": "mixes-edge-and-inside"
+      },
+      "w": "half"
+     },
+     {
+      "g": "none",
+      "t": "10 m by 2 m: 2 × 10 + 2",
+      "e": {
+       "round": "misses-some-sides",
+       "in": "mixes-edge-and-inside"
+      },
+      "w": "one"
+     },
+     {
+      "g": "none",
+      "t": "12 m by 11 m: 12 + 11 × 2",
+      "e": {
+       "round": "misses-some-sides",
+       "in": "mixes-edge-and-inside"
+      },
+      "w": "one"
+     },
+     {
+      "g": "none",
+      "t": "8 m by 4 m: 8 × 4 × 2",
+      "e": {
+       "round": "misses-some-sides",
+       "in": "mixes-edge-and-inside"
+      },
+      "w": "twice"
+     },
+     {
+      "g": "none",
+      "t": "12 m by 4 m: 12 + 4",
+      "e": {
+       "round": "misses-some-sides",
+       "in": "mixes-edge-and-inside"
+      },
+      "w": "half"
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "posts-for-a-fence",
+   "can": "posts",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "6 meters by 4 meters",
+      "s": "2 meters",
+      "p": "20",
+      "n": "10",
+      "m": "11"
+     },
+     {
+      "a": "9 meters by 6 meters",
+      "s": "3 meters",
+      "p": "30",
+      "n": "10",
+      "m": "11"
+     },
+     {
+      "a": "10 meters by 5 meters",
+      "s": "5 meters",
+      "p": "30",
+      "n": "6",
+      "m": "7"
+     },
+     {
+      "a": "12 meters by 8 meters",
+      "s": "4 meters",
+      "p": "40",
+      "n": "10",
+      "m": "11"
+     }
+    ]
+   },
+   "materials": "squared paper: one square is 1 meter | pencil",
+   "setup": "say: a garden is {a}; a post stands on each corner, and then one every {s} all the way around",
+   "ask": "ask: how many posts do we need? guess, then plan it without drawing every post | then draw it and check | answer: {n} posts, since the way around is {p} meters | then: the same fence, {p} meters, in one straight line with a post at both ends: how many now? | answer: {m} | ask: why one more?",
+   "watch": [
+    {
+     "see": "says: in a ring the last gap ends at the first post",
+     "means": "has the reason",
+     "next": "ask: and for lamps around a pond?"
+    },
+    {
+     "see": "counts the corner posts twice",
+     "means": "may work side by side",
+     "next": "color the corner posts: each belongs to two sides"
+    },
+    {
+     "see": "adds one more post in the ring",
+     "means": "thinks of a straight fence",
+     "next": "draw it: where would the extra post go?"
+    },
+    {
+     "see": "uses the space inside",
+     "means": "may multiply out of habit",
+     "next": "ask: where do the posts stand?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-border-grows",
+   "can": "border",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "1 cm",
+      "o": "14 cm by 10 cm",
+      "p": "48 cm",
+      "d": "8 cm"
+     },
+     {
+      "w": "2 cm",
+      "o": "16 cm by 12 cm",
+      "p": "56 cm",
+      "d": "16 cm"
+     },
+     {
+      "w": "3 cm",
+      "o": "18 cm by 14 cm",
+      "p": "64 cm",
+      "d": "24 cm"
+     }
+    ]
+   },
+   "materials": "a paper rectangle, 12 cm by 8 cm | a larger sheet | ruler | glue",
+   "setup": "child glues the rectangle on the larger sheet and draws a border {w} wide on all four sides",
+   "ask": "say: the way around the picture is 40 cm | ask before measuring: how much longer is the way around the outside of the border? | then work it out and measure | answer: the outside is {o}, so the way around is {p}: {d} more | ask: where does the extra come from? | then: would a larger picture get the same extra with this border? | answer: yes, only the corners add length: each corner adds the width two times",
+   "watch": [
+    {
+     "see": "adds the border width four times",
+     "means": "may think of one bit for each side",
+     "next": "draw one side: how much longer did it get, at its left end and at its right end?"
+    },
+    {
+     "see": "finds the extra at the corners",
+     "means": "sees where the length comes from",
+     "next": "ask: what if the border is only at the top and the bottom?"
+    },
+    {
+     "see": "thinks a larger picture gets more",
+     "means": "a very common guess",
+     "next": "try it with a picture twice as long"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "missing sides in stepped shapes": "area-rectilinear-shapes",
+  "choosing edge or inside in stories": "area-and-perimeter-problems"
+ },
+ "sources": [
+  "https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=57309&section=3"
+ ]
+}

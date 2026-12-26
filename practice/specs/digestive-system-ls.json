@@ -1,0 +1,829 @@
+{
+ "topic": "digestive-system-ls",
+ "understand": {
+  "two": "food is broken down in two ways: into smaller bits (teeth, churning) and into other stuff (juices with enzymes)",
+  "why": "only very small parts, such as sugar, get through the wall of the gut into the blood",
+  "where": "most is taken up in the small intestine; its folds and villi give it a very large surface",
+  "help": "liver, gallbladder and pancreas send juices; food never passes through them",
+  "rest": "fiber is not broken down by our juices; the large intestine takes back water"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells breaking into bits, turning into other stuff and mere moving apart"
+  },
+  "helper": {
+   "claim": "recognize",
+   "does": "links helper and job"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "gives the reason for how the system works"
+  },
+  "folds": {
+   "claim": "explain",
+   "does": "shows with paper what folds are good for"
+  },
+  "trace": {
+   "claim": "transfer",
+   "does": "follows the parts of a meal to where each is broken down and taken up"
+  }
+ },
+ "errors": {
+  "thinks-small-bits-are-new-stuff": {
+   "looks": "takes smaller bits for new stuff",
+   "suggests": "mush looks quite different",
+   "next": "ask: is crushed ice still water?"
+  },
+  "thinks-juice-only-cuts": {
+   "looks": "takes the work of a juice for cutting into bits",
+   "suggests": "may think of juice as a small knife",
+   "next": "ask: does the bread still taste the same afterwards?"
+  },
+  "thinks-moving-is-digesting": {
+   "looks": "takes pushing, storing or taking up for digesting",
+   "suggests": "it all happens in the same tube",
+   "next": "ask: is the food different afterwards, or only somewhere else?"
+  },
+  "thinks-the-stomach-does-all": {
+   "looks": "gives every job to the stomach",
+   "suggests": "one feels it, and people say stomach for the whole belly",
+   "next": "ask: where does the sugar get into the blood?"
+  },
+  "thinks-food-goes-through-helpers": {
+   "looks": "sends food through liver or pancreas",
+   "suggests": "they are drawn close to the gut",
+   "next": "ask: does the food go there, or does a juice come from there?"
+  },
+  "thinks-fiber-is-useless": {
+   "looks": "takes fiber for useless",
+   "suggests": "may have heard: it comes out again",
+   "next": "ask: what does it do on the way?"
+  },
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud together and say what makes it belong there"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close in place or job",
+   "suggests": "may mix up two neighbors",
+   "next": "say in one sentence what each of the two does"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name far from the clue",
+   "suggests": "may not know this one yet, or tapped too fast",
+   "next": "find it in a picture or in the lesson and say its job aloud"
+  },
+  "picks-an-odd-reason": {
+   "looks": "gives a reason that does not fit",
+   "suggests": "may not link the part and its job yet",
+   "next": "ask: what would go wrong without it?"
+  }
+ },
+ "lines": {
+  "digest": "what happens to the food here?",
+  "digest.bits": "the bits are smaller, but they are still the same stuff; this is mechanical digestion",
+  "digest.other": "a juice takes it apart into new, simpler stuff; this is chemical digestion",
+  "digest.moved": "it is only somewhere else afterwards; nothing is broken down here",
+  "guthelp": "whose job is this?",
+  "guthelp.w1": "saliva: spit, with an enzyme for starch",
+  "guthelp.w2": "epiglottis: a flap at the top of the windpipe",
+  "guthelp.w3": "stomach acid: sour juice; slime guards the stomach from it",
+  "guthelp.w4": "bile: made in the liver, helps with fat",
+  "guthelp.w5": "gallbladder: a small bag under the liver",
+  "guthelp.w6": "liver: large, on the right under the ribs; food itself never goes in",
+  "guthelp.w7": "pancreas: behind the stomach; its juice works in the small intestine",
+  "guthelp.w8": "villi: millions of them line the small intestine",
+  "guthelp.w9": "gut bacteria: most of them do us good; they also make some vitamins",
+  "guthelp.why": "say the name and the job together",
+  "gutwhy.cube": "Which one do the juices finish first?",
+  "gutwhy.cube.why": "many small bits have more outside for the juice to work on",
+  "gutwhy.acid": "What gets harder then?",
+  "gutwhy.acid.why": "the enzyme of the stomach needs the acid; the small intestine can do much of the work later",
+  "gutwhy.nogall": "What is different now?",
+  "gutwhy.nogall.why": "the bag only kept the bile; very fat meals can be harder for a while",
+  "gutwhy.tube": "What is left out?",
+  "gutwhy.tube.why": "stomach and gut do the rest as always; many people eat this way",
+  "gutwhy.space": "How does the food reach the stomach?",
+  "gutwhy.space.why": "the esophagus squeezes behind each swallow; no falling is needed",
+  "gutwhy.fiber": "So what is it good for?",
+  "gutwhy.fiber.why": "it holds water, makes waste soft, and feeds the bacteria in the large intestine",
+  "gutwhy.rush": "What will it be like?",
+  "gutwhy.rush.why": "there was no time to take the water back; so drinking matters with diarrhea",
+  "gutwhy.blood": "What happens to the sugar next?",
+  "gutwhy.blood.why": "through the villi into the blood, and with it first to the liver and then to all cells",
+  "gutwhy.small": "Why is it called the small intestine?",
+  "gutwhy.small.why": "it is about as wide as a thumb; the large intestine is shorter and wider",
+  "gutwhy.hurt": "Why does it not digest itself?",
+  "gutwhy.hurt.why": "the lining makes thick slime and also renews itself every few days",
+  "gutwhy.gum": "What has happened?",
+  "gutwhy.gum.why": "the enzyme in saliva works on starch, and starch chains are made of sugar",
+  "gutwhy.milk": "What may a glass of milk do?",
+  "gutwhy.milk.why": "the sugar stays in the gut, and bacteria make gas from it; this is common in grown-ups",
+  "guthelp.w10": "the esophagus is the tube from the throat to the stomach; its muscles push",
+  "guthelp.w11": "the stomach is a bag of strong muscle; it kneads the food with its sour juice",
+  "guthelp.w12": "the large intestine comes last; it takes water back and keeps the waste"
+ },
+ "tasks": [
+  {
+   "id": "bits-stuff-or-moving",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 12,
+   "about": "story",
+   "gen": "sortInto",
+   "params": {
+    "ask": "digest",
+    "groups": {
+     "bits": "it gets into smaller bits",
+     "other": "it turns into other stuff",
+     "moved": "it is moved, kept or taken up"
+    },
+    "items": [
+     {
+      "t": "Front teeth bite off a piece of pear.",
+      "g": "bits",
+      "e": {
+       "other": "thinks-small-bits-are-new-stuff",
+       "moved": "wrong-group"
+      }
+     },
+     {
+      "t": "Back teeth grind a nut.",
+      "g": "bits",
+      "e": {
+       "other": "thinks-small-bits-are-new-stuff",
+       "moved": "wrong-group"
+      }
+     },
+     {
+      "t": "The tongue squashes soft banana.",
+      "g": "bits",
+      "e": {
+       "other": "thinks-small-bits-are-new-stuff",
+       "moved": "wrong-group"
+      }
+     },
+     {
+      "t": "The stomach kneads a lump of bread until it falls apart.",
+      "g": "bits",
+      "e": {
+       "other": "thinks-small-bits-are-new-stuff",
+       "moved": "wrong-group"
+      }
+     },
+     {
+      "t": "A baby mashes a soft pea with its gums.",
+      "g": "bits",
+      "e": {
+       "other": "thinks-small-bits-are-new-stuff",
+       "moved": "wrong-group"
+      }
+     },
+     {
+      "t": "Pointed teeth tear at a crust.",
+      "g": "bits",
+      "e": {
+       "other": "thinks-small-bits-are-new-stuff",
+       "moved": "wrong-group"
+      }
+     },
+     {
+      "t": "A cow chews her grass a second time.",
+      "g": "bits",
+      "e": {
+       "other": "thinks-small-bits-are-new-stuff",
+       "moved": "wrong-group"
+      }
+     },
+     {
+      "t": "A hen has no teeth. Small stones in her stomach grind the grain.",
+      "g": "bits",
+      "e": {
+       "other": "thinks-small-bits-are-new-stuff",
+       "moved": "wrong-group"
+      }
+     },
+     {
+      "t": "A carrot becomes a hundred crumbs in the mouth.",
+      "g": "bits",
+      "e": {
+       "other": "thinks-small-bits-are-new-stuff",
+       "moved": "wrong-group"
+      }
+     },
+     {
+      "t": "The gut squeezes from both sides, and a clump falls apart.",
+      "g": "bits",
+      "e": {
+       "other": "thinks-small-bits-are-new-stuff",
+       "moved": "wrong-group"
+      }
+     },
+     {
+      "t": "Lettuce is chewed to shreds.",
+      "g": "bits",
+      "e": {
+       "other": "thinks-small-bits-are-new-stuff",
+       "moved": "wrong-group"
+      }
+     },
+     {
+      "t": "Saliva turns starch from bread into sugar.",
+      "g": "other",
+      "e": {
+       "bits": "thinks-juice-only-cuts",
+       "moved": "wrong-group"
+      }
+     },
+     {
+      "t": "A juice in the stomach takes egg protein apart.",
+      "g": "other",
+      "e": {
+       "bits": "thinks-juice-only-cuts",
+       "moved": "wrong-group"
+      }
+     },
+     {
+      "t": "Juice from the pancreas splits oil.",
+      "g": "other",
+      "e": {
+       "bits": "thinks-juice-only-cuts",
+       "moved": "wrong-group"
+      }
+     },
+     {
+      "t": "The sugar in milk is split into two simpler sugars.",
+      "g": "other",
+      "e": {
+       "bits": "thinks-juice-only-cuts",
+       "moved": "wrong-group"
+      }
+     },
+     {
+      "t": "Long chains of rice starch end up as simple sugar.",
+      "g": "other",
+      "e": {
+       "bits": "thinks-juice-only-cuts",
+       "moved": "wrong-group"
+      }
+     },
+     {
+      "t": "Bean protein is taken apart into amino acids.",
+      "g": "other",
+      "e": {
+       "bits": "thinks-juice-only-cuts",
+       "moved": "wrong-group"
+      }
+     },
+     {
+      "t": "A cracker tastes sweet after a long time in the mouth.",
+      "g": "other",
+      "e": {
+       "bits": "thinks-juice-only-cuts",
+       "moved": "wrong-group"
+      }
+     },
+     {
+      "t": "Butter fat becomes fatty acids.",
+      "g": "other",
+      "e": {
+       "bits": "thinks-juice-only-cuts",
+       "moved": "wrong-group"
+      }
+     },
+     {
+      "t": "A spider spits juice on a fly, and its inside turns to soup.",
+      "g": "other",
+      "e": {
+       "bits": "thinks-juice-only-cuts",
+       "moved": "wrong-group"
+      }
+     },
+     {
+      "t": "In the small intestine the last starch becomes sugar.",
+      "g": "other",
+      "e": {
+       "bits": "thinks-juice-only-cuts",
+       "moved": "wrong-group"
+      }
+     },
+     {
+      "t": "An enzyme cuts fish protein into short pieces.",
+      "g": "other",
+      "e": {
+       "bits": "thinks-juice-only-cuts",
+       "moved": "wrong-group"
+      }
+     },
+     {
+      "t": "Muscles push a swallow down to the stomach.",
+      "g": "moved",
+      "e": {
+       "bits": "thinks-moving-is-digesting",
+       "other": "thinks-moving-is-digesting"
+      }
+     },
+     {
+      "t": "Sugar passes through the wall of the gut into the blood.",
+      "g": "moved",
+      "e": {
+       "bits": "thinks-moving-is-digesting",
+       "other": "thinks-moving-is-digesting"
+      }
+     },
+     {
+      "t": "The large intestine takes back water.",
+      "g": "moved",
+      "e": {
+       "bits": "thinks-moving-is-digesting",
+       "other": "thinks-moving-is-digesting"
+      }
+     },
+     {
+      "t": "Fiber travels on into the large intestine.",
+      "g": "moved",
+      "e": {
+       "bits": "thinks-moving-is-digesting",
+       "other": "thinks-moving-is-digesting"
+      }
+     },
+     {
+      "t": "A gate lets a little mush out of the stomach.",
+      "g": "moved",
+      "e": {
+       "bits": "thinks-moving-is-digesting",
+       "other": "thinks-moving-is-digesting"
+      }
+     },
+     {
+      "t": "Blood carries amino acids to the liver.",
+      "g": "moved",
+      "e": {
+       "bits": "thinks-moving-is-digesting",
+       "other": "thinks-moving-is-digesting"
+      }
+     },
+     {
+      "t": "Waste is kept at the end of the gut until it is time.",
+      "g": "moved",
+      "e": {
+       "bits": "thinks-moving-is-digesting",
+       "other": "thinks-moving-is-digesting"
+      }
+     },
+     {
+      "t": "Water goes into the blood just as it is.",
+      "g": "moved",
+      "e": {
+       "bits": "thinks-moving-is-digesting",
+       "other": "thinks-moving-is-digesting"
+      }
+     },
+     {
+      "t": "A swallow slides past the shut windpipe.",
+      "g": "moved",
+      "e": {
+       "bits": "thinks-moving-is-digesting",
+       "other": "thinks-moving-is-digesting"
+      }
+     },
+     {
+      "t": "The skin of a corn kernel passes through and comes out whole.",
+      "g": "moved",
+      "e": {
+       "bits": "thinks-moving-is-digesting",
+       "other": "thinks-moving-is-digesting"
+      }
+     },
+     {
+      "t": "Vitamins slip through the thin wall of the gut.",
+      "g": "moved",
+      "e": {
+       "bits": "thinks-moving-is-digesting",
+       "other": "thinks-moving-is-digesting"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "helpers-of-the-gut",
+   "can": "helper",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "about": "story",
+   "gen": "matchUp",
+   "params": {
+    "ask": "guthelp",
+    "pairs": [
+     {
+      "q": "beginning to turn starch into sugar while you chew",
+      "a": "saliva",
+      "near": [
+       "bile",
+       "stomach acid"
+      ],
+      "w": "w1"
+     },
+     {
+      "q": "making dry bread slippery for a swallow",
+      "a": "saliva",
+      "near": [
+       "bile",
+       "stomach acid"
+      ],
+      "w": "w1"
+     },
+     {
+      "q": "shutting the windpipe when you swallow",
+      "a": "epiglottis",
+      "near": [
+       "gallbladder",
+       "villi"
+      ],
+      "w": "w2"
+     },
+     {
+      "q": "killing many germs in the food",
+      "a": "stomach acid",
+      "near": [
+       "saliva",
+       "bile"
+      ],
+      "w": "w3"
+     },
+     {
+      "q": "being sour, and helping to take protein apart",
+      "a": "stomach acid",
+      "near": [
+       "saliva",
+       "bile"
+      ],
+      "w": "w3"
+     },
+     {
+      "q": "breaking large drops of fat into tiny ones, like dish soap",
+      "a": "bile",
+      "near": [
+       "saliva",
+       "stomach acid"
+      ],
+      "w": "w4"
+     },
+     {
+      "q": "keeping bile until fat arrives",
+      "a": "gallbladder",
+      "near": [
+       "pancreas",
+       "liver"
+      ],
+      "w": "w5"
+     },
+     {
+      "q": "making bile, and sorting what the blood brings from the gut",
+      "a": "liver",
+      "near": [
+       "pancreas",
+       "gallbladder"
+      ],
+      "w": "w6"
+     },
+     {
+      "q": "sending out one juice for starch, protein and fat",
+      "a": "pancreas",
+      "near": [
+       "liver",
+       "gallbladder"
+      ],
+      "w": "w7"
+     },
+     {
+      "q": "standing close together like tiny fingers and taking up sugar",
+      "a": "villi",
+      "near": [
+       "gut bacteria",
+       "epiglottis"
+      ],
+      "w": "w8"
+     },
+     {
+      "q": "making the small intestine as fuzzy as a towel inside",
+      "a": "villi",
+      "near": [
+       "gut bacteria",
+       "gallbladder"
+      ],
+      "w": "w8"
+     },
+     {
+      "q": "feeding on the fiber that our own juices leave",
+      "a": "gut bacteria",
+      "near": [
+       "villi",
+       "saliva"
+      ],
+      "w": "w9"
+     },
+     {
+      "q": "squeezing behind each bite on its way from the throat",
+      "a": "esophagus",
+      "near": [
+       "epiglottis",
+       "stomach"
+      ],
+      "w": "w10"
+     },
+     {
+      "q": "churning a meal for some hours",
+      "a": "stomach",
+      "near": [
+       "esophagus",
+       "large intestine"
+      ],
+      "w": "w11"
+     },
+     {
+      "q": "taking back water near the end",
+      "a": "large intestine",
+      "near": [
+       "stomach",
+       "villi"
+      ],
+      "w": "w12"
+     },
+     {
+      "q": "keeping waste until you go to the toilet",
+      "a": "large intestine",
+      "near": [
+       "stomach",
+       "gallbladder"
+      ],
+      "w": "w12"
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-does-it-work-like-that",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 10,
+   "about": "story",
+   "gen": "askAbout",
+   "params": {
+    "ask": "gutwhy",
+    "items": [
+     {
+      "id": "cube",
+      "show": "Two like pieces of cheese: one is swallowed nearly whole, the other is chewed well.",
+      "a": "The chewed one",
+      "no": {
+       "The whole one, for it is in one place": "picks-an-odd-reason",
+       "Both at the same time": "thinks-small-bits-are-new-stuff"
+      }
+     },
+     {
+      "id": "acid",
+      "show": "Medicine makes the acid in a stomach weaker for a while.",
+      "a": "Breaking down protein",
+      "no": {
+       "Chewing bread": "picks-an-odd-reason",
+       "Swallowing water": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "nogall",
+      "show": "A man has had his gallbladder taken out. His liver still makes bile.",
+      "a": "Bile drips in all the time.",
+      "no": {
+       "He can eat no food": "thinks-food-goes-through-helpers",
+       "Food enters the liver": "thinks-food-goes-through-helpers"
+      }
+     },
+     {
+      "id": "tube",
+      "show": "Noor gets liquid food through a small tube into the stomach.",
+      "a": "Chewing and swallowing",
+      "no": {
+       "All of digestion": "thinks-the-stomach-does-all",
+       "The small intestine": "thinks-the-stomach-does-all"
+      }
+     },
+     {
+      "id": "space",
+      "show": "An astronaut floats upside down and eats.",
+      "a": "Muscles push it along.",
+      "no": {
+       "It falls down slowly": "picks-an-odd-reason",
+       "Water washes it down": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "fiber",
+      "show": "Our juices cannot break down the fiber in beans and whole bread.",
+      "a": "It keeps the rest moving.",
+      "no": {
+       "For nothing at all": "thinks-fiber-is-useless",
+       "It turns to sugar in the stomach": "thinks-the-stomach-does-all"
+      }
+     },
+     {
+      "id": "rush",
+      "show": "Waste rushes through the large intestine much too fast.",
+      "a": "Watery",
+      "no": {
+       "Hard and dry": "picks-an-odd-reason",
+       "Full of whole meals": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "blood",
+      "show": "A bite of bread has become sugar in the small intestine.",
+      "a": "It goes into the blood.",
+      "no": {
+       "Back to the stomach": "thinks-the-stomach-does-all",
+       "It goes into the liver through the tube": "thinks-food-goes-through-helpers"
+      }
+     },
+     {
+      "id": "small",
+      "show": "It is about 20 feet long in a grown-up, longer than a car.",
+      "a": "It is thin.",
+      "no": {
+       "It does only a small part of the work": "thinks-the-stomach-does-all",
+       "It is short in children": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "hurt",
+      "show": "The stomach is made of living tissue, and it holds acid.",
+      "a": "Slime covers its wall.",
+      "no": {
+       "The acid knows what is food": "picks-an-odd-reason",
+       "It does, each day": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "gum",
+      "show": "Pia chews one piece of bread for a very long time. It begins to taste sweet.",
+      "a": "Starch has become sugar.",
+      "no": {
+       "The bread is now smaller bread": "thinks-juice-only-cuts",
+       "Sugar came up from the stomach": "thinks-the-stomach-does-all"
+      }
+     },
+     {
+      "id": "milk",
+      "show": "Some people make little of the enzyme that splits the sugar in milk.",
+      "a": "It may cause gas and pain.",
+      "no": {
+       "It turns to stone": "picks-an-odd-reason",
+       "It gives them twice the sugar": "picks-an-odd-reason"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "folds-in-a-short-wall",
+   "can": "folds",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "len": "40",
+      "x": "twice",
+      "more": "and if each fold had small folds of its own?"
+     },
+     {
+      "len": "60",
+      "x": "three times",
+      "more": "where else have you seen this trick? (a towel, a radiator, gills)"
+     },
+     {
+      "len": "100",
+      "x": "five times",
+      "more": "villi and tiny hairs give at least 60 times as much wall. how long would a smooth gut have to be, instead of 20 feet? (60 times 20 is 1,200 feet)"
+     }
+    ]
+   },
+   "materials": "paper, scissors, tape, ruler, pencil",
+   "setup": "cut two strips two fingers wide, with a line at every centimeter: one 20 centimeters long, one {len} (tape pieces together) | each field takes up one crumb of sugar at a time",
+   "ask": "lay the short strip flat on a line of 20 centimeters. ask: how many crumbs at once? (20) | say: get the long strip into the same room, without cutting it (fold it like a fan, stand it on edge) | ask: how many fields now? ({len}, that is {x} as many) | ask: what has that to do with the small intestine? (its wall has folds, on them villi, on these still smaller hairs) | then ask: {more}",
+   "watch": [
+    {
+     "see": "says: more surface, so more gets in at the same time",
+     "means": "may see what folds are for",
+     "next": "ask: why does the stomach not need as many?"
+    },
+    {
+     "see": "says: the gut is longer because of folds",
+     "means": "mixes length and surface",
+     "next": "run a finger along the wall, then along all the folds"
+    },
+    {
+     "see": "counts only the tops of the folds",
+     "means": "may not see that both sides count",
+     "next": "unfold it and count again"
+    }
+   ],
+   "safety": "scissors: a grown-up is there when they are used, blunt ones, sitting down | paper scraps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "one-meal-four-ways",
+   "can": "trace",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "meal": "a cheese sandwich with butter, and an apple",
+      "st": "the bread",
+      "pr": "the cheese",
+      "fa": "the cheese and the butter",
+      "fi": "the peel of the apple, and whole bread"
+     },
+     {
+      "meal": "rice with beans and some oil",
+      "st": "the rice, and the beans too",
+      "pr": "the beans",
+      "fa": "the oil",
+      "fi": "the skins of the beans"
+     },
+     {
+      "meal": "noodles with egg and tomato sauce",
+      "st": "the noodles",
+      "pr": "the egg",
+      "fa": "the yolk, and oil in the sauce",
+      "fi": "the skins and seeds of the tomatoes"
+     }
+    ]
+   },
+   "materials": "paper, four colored pencils",
+   "setup": "draw the tube: mouth, stomach, small intestine, large intestine; beside it liver, gallbladder, pancreas | the meal is {meal}",
+   "ask": "ask: what in it is mostly starch, protein, fat, fiber? one answer: starch: {st}; protein: {pr}; fat: {fa}; fiber: {fi} | give each a color and draw its way. ask at each stop: what happens here, and who helps? | starch: from the mouth on, sugar in the end | protein: from the stomach on, amino acids in the end | fat: in the small intestine, with bile and pancreas juice | fiber: right through and out | ask: which color never goes into the blood?",
+   "watch": [
+    {
+     "see": "puts a different start for each color",
+     "means": "may see that each part of food has its own place",
+     "next": "ask: which one has to wait longest for its juice?"
+    },
+    {
+     "see": "draws the way through the liver",
+     "means": "it is close by on pictures",
+     "next": "ask: does food go in, or does juice come out?"
+    },
+    {
+     "see": "calls a food good or bad",
+     "means": "often heard",
+     "next": "say: this is about where it goes; bodies use all kinds of food"
+    },
+    {
+     "see": "does not want to talk about food",
+     "means": "may be hard for your child",
+     "next": "stop there; if eating or their body is a worry for them, talk to their doctor"
+    }
+   ],
+   "safety": "drawing only, nobody has to eat anything | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "order of the organs": "covered by my-stomach-digests-food",
+  "a sugar cube whole and crushed": "covered by my-stomach-digests-food",
+  "drinking upside down": "choking",
+  "a bag with bread and orange juice or vinegar": "shows little that is true of a stomach",
+  "weight and diets": "not here"
+ },
+ "sources": [
+  "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+  "https://my.clevelandclinic.org/health/body/22135-small-intestine",
+  "https://www.nemours.org/kidshealth/parents/articles/digestive-system.html",
+  "https://www.eduhk.hk/apfslt/download/v13_issue2_files/artun.pdf (summary only: pupils mix up the two kinds of digestion)",
+  "from memory: life without a gallbladder, weaker acid, lactase, gizzard stones, spider juice",
+  "https://my.clevelandclinic.org/health/diseases/7317-lactose-intolerance",
+  "https://www.discovermagazine.com/the-care-and-feeding-of-astronauts-2507",
+  "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=111126 (opened: villi 6.5 times, tiny hairs 13 times, together about 85; the study itself, https://pubmed.ncbi.nlm.nih.gov/24694282/, says 60 to 120: summary only)"
+ ]
+}

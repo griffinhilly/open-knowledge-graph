@@ -26,61 +26,71 @@ status: validated
 # Multiplying Decimals
 
 ## Core Idea
-Multiplying decimals follows the whole-number multiplication algorithm, with a rule for placing the decimal point in the product: the number of decimal places in the product equals the total number of decimal places in both factors. 2.4 x 1.3 = 3.12 (one decimal place + one decimal place = two decimal places in the product). This rule works because 2.4 x 1.3 is equivalent to (24 x 13) / 100 -- each factor was multiplied by 10 to remove the decimal, so the product must be divided by 10 x 10 = 100. Understanding this connection to place value and powers of ten prevents the rule from being arbitrary.
+To multiply decimals, multiply the digits as whole numbers and then put the point in: 24 × 13 = 312, so 2.4 × 1.3 = 3.12. The answer has as many places after the point as both numbers together. That is because 2.4 is 24 tenths, 1.3 is 13 tenths, and tenths of tenths are hundredths: 312 hundredths. A rough guess first tells you where the point can be. Times a number less than 1 makes a positive number smaller.
 
 ## How It's Best Learned
-Start with estimation: 2.4 x 1.3 should be close to 2 x 1 = 2 (and indeed 3.12 is close). Use area models with decimal side lengths. Show the connection explicitly: multiply as whole numbers, then adjust by counting decimal places. Practice with factors that have different numbers of decimal places. Always estimate first to check that the decimal point placement makes sense.
+You need squared paper, a pencil and a crayon. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.
+
+1. Draw a square 10 by 10. That is 1 whole, and one little square is one hundredth.
+2. Draw a rectangle 1.2 long and 0.3 high. That is 12 squares by 3 squares. Count 36 hundredths, or 0.36.
+3. Write it: 12 × 3 = 36. One place and one place make two places.
+4. Before the next one, guess. 2.4 × 1.3 is more than 2 × 1 and less than 3 × 2.
+5. Then work out 24 × 13 = 312 and put in the point: 3.12. Does it fit?
+6. Try 0.5 × 8.6. You get 430 hundredths, 4.30 or 4.3. Count places before you drop the zero.
+
+If you are stuck, ask first: more or less than 1? More or less than 10?
 
 ## Common Misconceptions
-- Aligning decimal points as in addition (this is wrong for multiplication).
-- Miscounting decimal places in the product.
-- Not estimating, so failing to catch gross errors (e.g., placing the decimal point to get 31.2 instead of 3.12).
+- You may line up the points as in adding and keep one place. 2.4 × 1.3 is not 31.2, because it must be between 2 and 6.
+- You may count the places of only one number. Count both.
+- You may expect more each time. 0.2 × 0.3 is 0.06, because a part of 0.3 is less than 0.3.
+- You may drop a zero too early. For 0.5 × 8.6, 5 × 86 = 430. Put the point in first, 4.30, then drop the zero.
 
 ## Questions
 
 ```yaml
-- question: "A student calculates 0.6 × 0.04 by multiplying 6 × 4 = 24 and then writing 0.24 as the answer. Is this correct?"
+- question: "Somebody works out 0.6 × 0.04: 6 × 4 = 24, so 0.24. Is that right?"
   type: multiple-choice
   options:
-    - "Yes — multiply the digits and keep the decimal between the two digits"
-    - "No — the decimal point should be aligned with the factors, just like in addition"
-    - "No — there are three total decimal places in the factors (1 + 2), so the answer should be 0.024"
-    - "Yes — when both factors are less than 1, the product is always between them"
+    - "Yes: the digits are right, and that is what counts"
+    - "No: the points must stand under each other: 2.4"
+    - "No: it must have three places after the point: 0.024"
+    - "Yes: both are less than 1, so the answer is less than 1 as well"
   answer: 2
-  explanation: "0.6 has 1 decimal place and 0.04 has 2 decimal places — a total of 3. So the product of the digits (24) must have 3 decimal places: 0.024. The answer 0.24 only has 2 decimal places, which means the student miscounted. A quick estimate confirms: 0.6 × 0.04 ≈ 0.6 × 0 = near-zero, and 0.024 is much closer to zero than 0.24."
+  explanation: "0.6 has one place and 0.04 has two, three together. Also, 0.6 of a number is less than the number, so the answer is less than 0.04."
 
-- question: "Why does the total number of decimal places in the factors equal the number of decimal places in the product?"
+- question: "Why does 2.4 × 1.3 have two places after the point?"
   type: multiple-choice
   options:
-    - "It is a rule that must be memorized — there is no underlying reason"
-    - "Because each decimal factor is a whole number divided by a power of 10, so the product must be divided by the product of those same powers of 10"
-    - "Because decimal points always shift right during multiplication"
-    - "Because the denominators of fractions are always added together when multiplying"
+    - "There is no reason; it is a rule you have to learn"
+    - "Tenths times tenths are hundredths"
+    - "The larger number always decides how many places there are"
+    - "Two numbers, two places"
   answer: 1
-  explanation: "2.4 = 24 ÷ 10 and 1.3 = 13 ÷ 10, so 2.4 × 1.3 = (24 × 13) ÷ (10 × 10) = 312 ÷ 100 = 3.12. Dividing by 100 means moving the decimal point two places left — which is exactly the same as counting two total decimal places. The rule isn't arbitrary; it's a shorthand for this powers-of-ten reasoning. Understanding the 'why' lets you handle unusual cases like 0.003 × 0.002 confidently."
+  explanation: "2.4 is 24 ÷ 10 and 1.3 is 13 ÷ 10. So the answer is 312 ÷ 100, which is 3.12."
 
-- question: "When multiplying decimals, you should align the decimal points, just as you do when adding or subtracting decimals."
+- question: "When you multiply decimals, you must write the points under each other, as you do for adding."
   type: true-false
   answer: false
-  explanation: "Aligning decimal points is the rule for addition and subtraction, not multiplication. When multiplying, you ignore the decimal points entirely, multiply the digits as whole numbers, then count the total decimal places in the factors and place the decimal point that many positions from the right in the product. Applying the addition rule to multiplication is one of the most common errors students make."
+  explanation: "You line up the points for adding and subtracting, so that tenths stand under tenths. For multiplying, work with the digits as whole numbers. Then count the places after the point in both numbers together."
 
 - question: "For 2.4 × 1.3, the correct product has two decimal places because each factor has one decimal place."
   type: true-false
   answer: true
-  explanation: "One decimal place (in 2.4) plus one decimal place (in 1.3) equals two decimal places in the product. So 24 × 13 = 312 becomes 3.12. You can verify with estimation: 2.4 × 1.3 ≈ 2 × 1 = 2, and 3.12 is close to 2, confirming the decimal placement. If you'd placed it as 31.2 or 0.312, estimation would immediately flag the error."
+  explanation: "One place in 2.4 and one place in 1.3 make two places. So 24 × 13 = 312 becomes 3.12. The answer is more than 2 × 1 = 2 and less than 3 × 2 = 6. So 3.12 fits, and 31.2 and 0.312 do not."
 
-- question: "Explain why 0.6 × 0.04 = 0.024 using the logic of powers of ten, rather than just applying the decimal-place counting rule."
+- question: "Why is 0.6 × 0.04 = 0.024? Explain it without the rule of counting places."
   type: short-answer
-  answer: "0.6 is the same as 6 ÷ 10, and 0.04 is the same as 4 ÷ 100. So 0.6 × 0.04 = (6 ÷ 10) × (4 ÷ 100) = (6 × 4) ÷ (10 × 100) = 24 ÷ 1000 = 0.024. Dividing by 1000 moves the decimal point three places to the left, which is equivalent to counting three total decimal places in the original factors (1 from 0.6, plus 2 from 0.04). The counting rule is just a shortcut for this reasoning."
-  explanation: "Students who only memorize 'count the decimal places' are helpless when they miscount. Students who understand the powers-of-ten reasoning can reconstruct the rule from scratch — and can estimate to verify: 0.6 × 0.04 is roughly 0.6 × 0 = near zero, so an answer in the thousandths range (0.024) makes sense, while 0.24 or 24 clearly do not."
+  answer: "0.6 is 6 ÷ 10 and 0.04 is 4 ÷ 100. So the answer is 6 × 4 = 24, divided by 10 and then by 100. That is 24 ÷ 1,000 = 0.024."
+  explanation: "If you forget how to count places, remember that tenths times hundredths gives thousandths. Also, 0.6 of 0.04 is less than 0.04, so 0.024 fits and 0.24 does not."
 ```
 
 ## Explainer
 
-You already know two things that unlock decimal multiplication: multi-digit whole-number multiplication and decimal place value. The strategy is to use the whole-number algorithm you know — and then figure out where the decimal point belongs in the answer using place value reasoning.
+You can multiply whole numbers, and you know the places of a decimal. That is all you need. Multiply the digits as whole numbers first, and then find out where the point goes.
 
-Here's the key idea: every decimal can be converted into a whole number by multiplying by a power of ten. The decimal 2.4 is just 24 ÷ 10. The decimal 1.3 is just 13 ÷ 10. So 2.4 × 1.3 is the same as (24 ÷ 10) × (13 ÷ 10) = (24 × 13) ÷ 100. You can compute 24 × 13 = 312 using your standard algorithm, then divide by 100 to get 3.12. Dividing by 100 moves the decimal point two places to the left — which is exactly the same as counting two total decimal places in the original factors (one in 2.4, one in 1.3).
+Why does this work? 2.4 is 24 ÷ 10, and 1.3 is 13 ÷ 10. So 2.4 × 1.3 is 24 × 13, divided by 10 and by 10 again. That is 312 ÷ 100 = 3.12. When you divide by 100, every digit moves two places to the right. That gives two places after the point, one for each number.
 
-This is the **decimal place rule**: count the total number of digits to the right of the decimal point in all the factors, and place the decimal point that many places from the right in the product. 2.4 × 1.3: one decimal place + one decimal place = two decimal places in the answer, so 312 becomes 3.12. For 0.6 × 0.04: one place + two places = three decimal places, so 6 × 4 = 24 becomes 0.024. The rule isn't magic — it's a shortcut for the "multiply by powers of ten, then divide back" reasoning above.
+So here is the **rule for the point**. Count the places after the point in both numbers together. The answer has that many. 2.4 × 1.3 has one place and one place, so 312 becomes 3.12. 0.6 × 0.04 has one place and two places, so 24 becomes 0.024. You write a zero in front of the 24 to fill the three places.
 
-Always **estimate first**. Before you even start the multiplication, round each factor to the nearest whole number and multiply: 2.4 × 1.3 ≈ 2 × 1 = 2, so the answer should be close to 2. When you get 3.12, it passes the check. If you accidentally placed the decimal point to get 31.2, estimation immediately reveals the error — 31.2 is nowhere near 2. This habit catches the most common mistake (off-by-a-factor-of-10 decimal placement) before it costs you points. Estimation is not a backup plan; it is the first step.
+Always **guess first**. Find two easy numbers the answer must lie between. 2.4 × 1.3 is more than 2 × 1 = 2 and less than 3 × 2 = 6. So 3.12 fits, and 31.2 does not. With numbers below 1, whole numbers do not help. But 0.4 × 0.3 is less than half of 0.3. So 0.12 fits and 1.2 does not.

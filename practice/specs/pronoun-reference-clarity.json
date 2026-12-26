@@ -1,0 +1,828 @@
+{
+ "topic": "pronoun-reference-clarity",
+ "understand": {
+  "what": "a pronoun points back to somebody or something; the reader must find it without guessing",
+  "two": "two could be meant: the plate fell on the cup, and it broke",
+  "none": "nothing there to point to: she is a drummer, and we hear it at night; what is heard is not named",
+  "mend": "name the thing again, or turn the sentence round, or give the words of the speaker",
+  "sense": "often the sense makes it clear: Omar dropped the cup, and it broke; that is fine",
+  "this": "this and which may point to a whole idea; in talk and in much good writing that is usual; in a report a noun helps: this noise",
+  "they": "they can mean one person; if it could also mean a group, use the name"
+ },
+ "can": {
+  "clear": {
+   "claim": "recognize",
+   "does": "judges if a reader can tell what a pronoun means"
+  },
+  "find": {
+   "claim": "recognize",
+   "does": "finds what a pronoun means by the sense of the sentence"
+  },
+  "mend": {
+   "claim": "produce",
+   "does": "mends a sentence for each of its two meanings"
+  },
+  "report": {
+   "claim": "transfer",
+   "does": "helps a lost listener"
+  }
+ },
+ "errors": {
+  "does-not-see-the-second": {
+   "looks": "calls a sentence clear although two could be meant",
+   "suggests": "the first picture in the head hides the other",
+   "next": "ask: could it also be the other one? draw it"
+  },
+  "fills-the-gap": {
+   "looks": "does not notice that the thing is never named",
+   "suggests": "fills it in without noticing, as we all do in talk",
+   "next": "ask: put your finger on the word that it means"
+  },
+  "sees-trouble-everywhere": {
+   "looks": "calls a clear one unclear",
+   "suggests": "may count the nouns and not ask for the sense",
+   "next": "ask: can a gate run to a dog?"
+  },
+  "nearest-noun": {
+   "looks": "takes the noun that stands nearest",
+   "suggests": "often right, not always",
+   "next": "put it in place of the pronoun and read: does it make sense?"
+  },
+  "first-noun": {
+   "looks": "takes the first noun",
+   "suggests": "often right, not always",
+   "next": "put it in place of the pronoun and read: does it make sense?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "taps-another-word": {
+   "looks": "taps some other word",
+   "suggests": "may be guessing, or may not know the question yet",
+   "next": "read the sentence aloud and ask the question again, word by word"
+  }
+ },
+ "tasks": [
+  {
+   "id": "can-you-tell-for-sure",
+   "can": "clear",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "clear",
+    "groups": {
+     "c": "yes, only one thing fits",
+     "t": "no, two could be meant",
+     "n": "no, it is never named"
+    },
+    "items": [
+     {
+      "t": "The cup fell, and IT broke.",
+      "g": "c",
+      "e": {
+       "t": "sees-trouble-everywhere",
+       "n": "sees-trouble-everywhere"
+      }
+     },
+     {
+      "t": "I called my aunt, but SHE was out.",
+      "g": "c",
+      "e": {
+       "t": "sees-trouble-everywhere",
+       "n": "sees-trouble-everywhere"
+      }
+     },
+     {
+      "t": "The dogs saw the gate and ran to IT.",
+      "g": "c",
+      "e": {
+       "t": "sees-trouble-everywhere",
+       "n": "sees-trouble-everywhere"
+      }
+     },
+     {
+      "t": "We picked plums and ate THEM.",
+      "g": "c",
+      "e": {
+       "t": "sees-trouble-everywhere",
+       "n": "sees-trouble-everywhere"
+      }
+     },
+     {
+      "t": "My shoes are wet. THEY need a day in the sun.",
+      "g": "c",
+      "e": {
+       "t": "sees-trouble-everywhere",
+       "n": "sees-trouble-everywhere"
+      }
+     },
+     {
+      "t": "The goat ate the leaves because THEY smelled sweet.",
+      "g": "c",
+      "e": {
+       "t": "sees-trouble-everywhere",
+       "n": "sees-trouble-everywhere"
+      }
+     },
+     {
+      "t": "Two boys found a key. IT was rusty.",
+      "g": "c",
+      "e": {
+       "t": "sees-trouble-everywhere",
+       "n": "sees-trouble-everywhere"
+      }
+     },
+     {
+      "t": "When the owl wakes up, IT calls.",
+      "g": "c",
+      "e": {
+       "t": "sees-trouble-everywhere",
+       "n": "sees-trouble-everywhere"
+      }
+     },
+     {
+      "t": "I read the book and gave IT back.",
+      "g": "c",
+      "e": {
+       "t": "sees-trouble-everywhere",
+       "n": "sees-trouble-everywhere"
+      }
+     },
+     {
+      "t": "Our neighbors moved, but THEY still visit us.",
+      "g": "c",
+      "e": {
+       "t": "sees-trouble-everywhere",
+       "n": "sees-trouble-everywhere"
+      }
+     },
+     {
+      "t": "The moon rose, and we watched IT.",
+      "g": "c",
+      "e": {
+       "t": "sees-trouble-everywhere",
+       "n": "sees-trouble-everywhere"
+      }
+     },
+     {
+      "t": "The twins lost a ball, and now THEY want a new one.",
+      "g": "c",
+      "e": {
+       "t": "sees-trouble-everywhere",
+       "n": "sees-trouble-everywhere"
+      }
+     },
+     {
+      "t": "The window was stuck, but Lin opened IT.",
+      "g": "c",
+      "e": {
+       "t": "sees-trouble-everywhere",
+       "n": "sees-trouble-everywhere"
+      }
+     },
+     {
+      "t": "We fed the hens before THEY went to sleep.",
+      "g": "c",
+      "e": {
+       "t": "sees-trouble-everywhere",
+       "n": "sees-trouble-everywhere"
+      }
+     },
+     {
+      "t": "The plate fell on the cup, and IT broke.",
+      "g": "t",
+      "e": {
+       "c": "does-not-see-the-second"
+      }
+     },
+     {
+      "t": "Ana told Mia that SHE had won.",
+      "g": "t",
+      "e": {
+       "c": "does-not-see-the-second"
+      }
+     },
+     {
+      "t": "The dog chased the cat until IT was tired.",
+      "g": "t",
+      "e": {
+       "c": "does-not-see-the-second"
+      }
+     },
+     {
+      "t": "Take the lamp off the shelf and clean IT.",
+      "g": "t",
+      "e": {
+       "c": "does-not-see-the-second"
+      }
+     },
+     {
+      "t": "The boys met the girls when THEY came home.",
+      "g": "t",
+      "e": {
+       "c": "does-not-see-the-second"
+      }
+     },
+     {
+      "t": "The car hit the gate, and IT was damaged.",
+      "g": "t",
+      "e": {
+       "c": "does-not-see-the-second"
+      }
+     },
+     {
+      "t": "Ben waved to Omar, and HE laughed.",
+      "g": "t",
+      "e": {
+       "c": "does-not-see-the-second"
+      }
+     },
+     {
+      "t": "We took the cups off the trays and washed THEM.",
+      "g": "t",
+      "e": {
+       "c": "does-not-see-the-second"
+      }
+     },
+     {
+      "t": "My aunt wrote to my sister when SHE was ill.",
+      "g": "t",
+      "e": {
+       "c": "does-not-see-the-second"
+      }
+     },
+     {
+      "t": "The bus passed a truck, and then IT stopped.",
+      "g": "t",
+      "e": {
+       "c": "does-not-see-the-second"
+      }
+     },
+     {
+      "t": "The cats watched the birds while THEY ate.",
+      "g": "t",
+      "e": {
+       "c": "does-not-see-the-second"
+      }
+     },
+     {
+      "t": "Put the egg next to the apple and draw IT.",
+      "g": "t",
+      "e": {
+       "c": "does-not-see-the-second"
+      }
+     },
+     {
+      "t": "Mom told Grandma that SHE should rest.",
+      "g": "t",
+      "e": {
+       "c": "does-not-see-the-second"
+      }
+     },
+     {
+      "t": "The king met the giant, and HE was angry.",
+      "g": "t",
+      "e": {
+       "c": "does-not-see-the-second"
+      }
+     },
+     {
+      "t": "My aunt is a baker, and I want to learn IT.",
+      "g": "n",
+      "e": {
+       "c": "fills-the-gap"
+      }
+     },
+     {
+      "t": "We went to the zoo, but THEY were all asleep.",
+      "g": "n",
+      "e": {
+       "c": "fills-the-gap"
+      }
+     },
+     {
+      "t": "She is a swimmer, but I am afraid of IT.",
+      "g": "n",
+      "e": {
+       "c": "fills-the-gap"
+      }
+     },
+     {
+      "t": "We looked into the nest, but THEY had flown.",
+      "g": "n",
+      "e": {
+       "c": "fills-the-gap"
+      }
+     },
+     {
+      "t": "He fished all day and ate THEM at night.",
+      "g": "n",
+      "e": {
+       "c": "fills-the-gap"
+      }
+     },
+     {
+      "t": "Omar is a painter. IT hangs in our hall.",
+      "g": "n",
+      "e": {
+       "c": "fills-the-gap"
+      }
+     },
+     {
+      "t": "The barn is quiet, for THEY sleep.",
+      "g": "n",
+      "e": {
+       "c": "fills-the-gap"
+      }
+     },
+     {
+      "t": "Rosa is a drummer, and we hear IT at night.",
+      "g": "n",
+      "e": {
+       "c": "fills-the-gap"
+      }
+     },
+     {
+      "t": "I looked in the pantry, but THEY were gone.",
+      "g": "n",
+      "e": {
+       "c": "fills-the-gap"
+      }
+     },
+     {
+      "t": "My cousin keeps bees. IT tastes sweet.",
+      "g": "n",
+      "e": {
+       "c": "fills-the-gap"
+      }
+     },
+     {
+      "t": "We were hungry in the orchard, so we picked THEM.",
+      "g": "n",
+      "e": {
+       "c": "fills-the-gap"
+      }
+     },
+     {
+      "t": "He writes every day and sends THEM to a paper.",
+      "g": "n",
+      "e": {
+       "c": "fills-the-gap"
+      }
+     },
+     {
+      "t": "Kofi is a gardener and gave me three of THEM.",
+      "g": "n",
+      "e": {
+       "c": "fills-the-gap"
+      }
+     },
+     {
+      "t": "She knitted all winter and gave THEM to us.",
+      "g": "n",
+      "e": {
+       "c": "fills-the-gap"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-it-mean-here",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "tapWord",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "find",
+    "items": [
+     {
+      "s": "When Omar dropped the cup, IT broke.",
+      "a": "cup",
+      "no": {
+       "Omar": "first-noun"
+      }
+     },
+     {
+      "s": "My dog found a ball and hid IT.",
+      "a": "ball",
+      "no": {
+       "dog": "first-noun"
+      }
+     },
+     {
+      "s": "The nail tore my coat because IT was sharp.",
+      "a": "nail",
+      "no": {
+       "coat": "nearest-noun"
+      }
+     },
+     {
+      "s": "The nail tore my coat because IT was made of thin cloth.",
+      "a": "coat",
+      "no": {
+       "nail": "first-noun"
+      }
+     },
+     {
+      "s": "Our boat hit a rock, but IT did not sink.",
+      "a": "boat",
+      "no": {
+       "rock": "nearest-noun"
+      }
+     },
+     {
+      "s": "The ball broke a window because IT flew too fast.",
+      "a": "ball",
+      "no": {
+       "window": "nearest-noun"
+      }
+     },
+     {
+      "s": "My suitcase would not fit in the car because IT was big.",
+      "a": "suitcase",
+      "no": {
+       "car": "nearest-noun"
+      }
+     },
+     {
+      "s": "The hens ate seeds because THEY were hungry.",
+      "a": "hens",
+      "no": {
+       "seeds": "nearest-noun"
+      }
+     },
+     {
+      "s": "We ate the plums because THEY were ripe.",
+      "a": "plums"
+     },
+     {
+      "s": "The cat climbed a tree and slept in IT.",
+      "a": "tree",
+      "no": {
+       "cat": "first-noun"
+      }
+     },
+     {
+      "s": "My sister lost a tooth and kept IT.",
+      "a": "tooth",
+      "no": {
+       "sister": "first-noun"
+      }
+     },
+     {
+      "s": "The kite caught in a tree, and IT tore.",
+      "a": "kite",
+      "no": {
+       "tree": "nearest-noun"
+      }
+     },
+     {
+      "s": "Two foxes stole eggs and broke THEM.",
+      "a": "eggs",
+      "no": {
+       "foxes": "first-noun"
+      }
+     },
+     {
+      "s": "The farmers sold their goats because THEY needed money.",
+      "a": "farmers",
+      "no": {
+       "goats": "nearest-noun"
+      }
+     },
+     {
+      "s": "Several birds left the wires when THEY heard us.",
+      "a": "birds",
+      "no": {
+       "wires": "nearest-noun"
+      }
+     },
+     {
+      "s": "A bee sat on the flower and drank from IT.",
+      "a": "flower",
+      "no": {
+       "bee": "first-noun"
+      }
+     },
+     {
+      "s": "Two boys washed the pots until THEY shone.",
+      "a": "pots",
+      "no": {
+       "boys": "first-noun"
+      }
+     },
+     {
+      "s": "Two boys washed the pots until THEY were tired.",
+      "a": "boys",
+      "no": {
+       "pots": "nearest-noun"
+      }
+     },
+     {
+      "s": "The soup was in a bowl, and we ate IT.",
+      "a": "soup",
+      "no": {
+       "bowl": "nearest-noun"
+      }
+     },
+     {
+      "s": "Rosa put the letter in a box and locked IT.",
+      "a": "box",
+      "no": {
+       "letter": "first-noun",
+       "Rosa": "first-noun"
+      }
+     },
+     {
+      "s": "Rosa took the letter from its box and read IT.",
+      "a": "letter",
+      "no": {
+       "box": "nearest-noun"
+      }
+     },
+     {
+      "s": "The snow covered our roof until IT melted.",
+      "a": "snow",
+      "no": {
+       "roof": "nearest-noun"
+      }
+     },
+     {
+      "s": "The horse pulled its cart until IT needed rest.",
+      "a": "horse",
+      "no": {
+       "cart": "nearest-noun"
+      }
+     },
+     {
+      "s": "The horse pulled my cart until IT lost one wheel.",
+      "a": "cart",
+      "no": {
+       "horse": "first-noun"
+      }
+     },
+     {
+      "s": "The river ran past a mill and turned ITS wheel.",
+      "a": "mill",
+      "no": {
+       "river": "first-noun"
+      }
+     },
+     {
+      "s": "Our bus climbed the hill, but IT ran out of gas.",
+      "a": "bus",
+      "no": {
+       "hill": "nearest-noun"
+      }
+     },
+     {
+      "s": "The wind took my hat and dropped IT in mud.",
+      "a": "hat",
+      "no": {
+       "wind": "first-noun"
+      }
+     },
+     {
+      "s": "Trees hid the houses because THEY had many leaves.",
+      "a": "Trees",
+      "no": {
+       "houses": "nearest-noun"
+      }
+     },
+     {
+      "s": "Trees hid the houses because THEY were so low.",
+      "a": "houses",
+      "no": {
+       "Trees": "first-noun"
+      }
+     },
+     {
+      "s": "The baby threw a spoon, and Dad caught IT.",
+      "a": "spoon",
+      "no": {
+       "baby": "first-noun",
+       "Dad": "nearest-noun"
+      }
+     },
+     {
+      "s": "An apple fell on the drum, and IT went boom.",
+      "a": "drum",
+      "no": {
+       "apple": "first-noun"
+      }
+     },
+     {
+      "s": "The worm crawled into an apple and ate IT.",
+      "a": "apple",
+      "no": {
+       "worm": "first-noun"
+      }
+     },
+     {
+      "s": "Six ducks crossed the roads before THEY swam away.",
+      "a": "ducks",
+      "no": {
+       "roads": "nearest-noun"
+      }
+     },
+     {
+      "s": "Mei drew a dragon and colored IT green.",
+      "a": "dragon",
+      "no": {
+       "Mei": "first-noun"
+      }
+     },
+     {
+      "s": "My clock fell off the wall because IT was heavy.",
+      "a": "clock",
+      "no": {
+       "wall": "nearest-noun"
+      }
+     },
+     {
+      "s": "Ben kicked the ball into a hedge and lost IT.",
+      "a": "ball",
+      "no": {
+       "Ben": "first-noun",
+       "hedge": "nearest-noun"
+      }
+     },
+     {
+      "s": "Several children fed the ponies until THEY had no more carrots.",
+      "a": "children",
+      "no": {
+       "ponies": "nearest-noun"
+      }
+     },
+     {
+      "s": "The key was in a drawer, but IT did not fit any lock.",
+      "a": "key",
+      "no": {
+       "drawer": "nearest-noun"
+      }
+     },
+     {
+      "s": "Grandpa planted a seed, and IT grew.",
+      "a": "seed",
+      "no": {
+       "Grandpa": "first-noun"
+      }
+     },
+     {
+      "s": "Some mice ran from the cats because THEY were afraid.",
+      "a": "mice",
+      "no": {
+       "cats": "nearest-noun"
+      }
+     },
+     {
+      "s": "Some mice ran from the cats because THEY looked hungry.",
+      "a": "cats",
+      "no": {
+       "mice": "first-noun"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-ways-to-mend-it",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "The plate fell on the cup, and it broke.",
+      "a": "the plate broke when it fell on the cup",
+      "b": "the cup broke when the plate fell on it"
+     },
+     {
+      "l": "Ana told Mia that she had won.",
+      "a": "Ana said to Mia: I have won!",
+      "b": "Ana said to Mia: You have won!"
+     },
+     {
+      "l": "Take the lamp off the shelf and clean it.",
+      "a": "clean the lamp after you take it off the shelf",
+      "b": "clean the shelf after you take the lamp off"
+     },
+     {
+      "l": "Alex met the twins when they came home.",
+      "a": "when Alex came home, Alex met the twins",
+      "b": "when the twins came home, Alex met them"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {l}",
+   "ask": "ask: what happened? you say one thing, child finds the other | child writes it once so that only the first meaning fits, once so that only the second does | one way: {a} | the other: {b} | ask: what did you do: name it again, turn it round, or let the person speak? | ask: which one sounds best?",
+   "watch": [
+    {
+     "see": "says that everybody knows what is meant",
+     "means": "the writer always knows; the reader was not there",
+     "next": "ask: draw both; which one did I see?"
+    },
+    {
+     "see": "names each thing each time",
+     "means": "clear, a little stiff",
+     "next": "ask: where could a pronoun come back without trouble?"
+    },
+    {
+     "see": "uses the words of the speaker",
+     "means": "often the shortest way",
+     "next": "show the marks for speech"
+    },
+    {
+     "see": "asks why they for Alex",
+     "means": "some people use they for themselves; it can also mean one person whom you do not know",
+     "next": "say so plainly; the name again makes it clear"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "who-is-they",
+   "can": "report",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "We went there, and they said it was closed, so she gave it to him.",
+      "q": "where? who said it? what was closed? who gave what to whom?"
+     },
+     {
+      "b": "They took it, and then it broke, and he had to do it again.",
+      "q": "who took what? what broke? who had to do what?"
+     },
+     {
+      "b": "She told her that it was hers.",
+      "q": "who told whom? what was it? whose was it?"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say it fast, as if on the phone: {b}",
+   "ask": "child is the listener and asks all that is not clear | for example: {q} | you make up the answers | child tells the whole story again so that somebody who was not there can follow | count: how many pronouns could stay? | then child phones you with a riddle of that kind",
+   "watch": [
+    {
+     "see": "fills it in without asking",
+     "means": "we do that in talk all the time",
+     "next": "ask: how do you know? then give another answer"
+    },
+    {
+     "see": "keeps some pronouns",
+     "means": "good: once somebody is named, a pronoun is fine",
+     "next": "ask: when does it get unclear again?"
+    },
+    {
+     "see": "uses only names",
+     "means": "clear, but heavy",
+     "next": "read it aloud and change two back"
+    },
+    {
+     "see": "laughs at a mix-up that comes out",
+     "means": "may enjoy how much hangs on one small word",
+     "next": "write the funniest one down"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "he, she or they: which one matches": "pronoun-agreement has it",
+  "which for a whole idea": "usual in good writing; books of rules differ"
+ },
+ "sources": [
+  "https://hamilton.edu/style/pronoun-reference"
+ ],
+ "lines": {
+  "clear": "what does the word in capitals mean: can you tell for sure?",
+  "clear.c": "only one person or thing named before it makes sense in its place",
+  "clear.t": "put either one in its place: both make sense",
+  "clear.n": "put your finger on the word it means: it is not there; you can only guess",
+  "find": "tap the word that the pronoun in capitals stands for",
+  "find.why": "put this word in place of the pronoun: only here does the sentence make sense"
+ }
+}

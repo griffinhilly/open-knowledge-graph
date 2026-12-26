@@ -1,0 +1,167 @@
+{
+ "title": "Reading data tables",
+ "intro": "Your child is learning that every number in a table has two names, the one of its row and the one of its column. The headings tell what is counted, and a table tells only what is in it.",
+ "errors": {
+  "reads-the-wrong-row": {
+   "means": "Your child may have slipped to the next line.",
+   "next": "Lay a ruler under the row."
+  },
+  "reads-the-wrong-column": {
+   "means": "Your child may have slipped sideways.",
+   "next": "Go down from the heading with a finger."
+  },
+  "swaps-row-and-column": {
+   "means": "Your child may be counting places instead of reading the names.",
+   "next": "Read both names at the number your child found."
+  },
+  "adds-the-other-way": {
+   "means": "Your child may not be asking what belongs together.",
+   "next": "Say what each number tells and ask, \"Do all of them belong to the question?\""
+  },
+  "leaves-one-out": {
+   "means": "Your child may be stopping too early.",
+   "next": "Ask, \"How many numbers must you add?\""
+  },
+  "adds-instead": {
+   "means": "Your child may be taking the first idea.",
+   "next": "Ask your child to say the question in their own words."
+  },
+  "reads-one-number-only": {
+   "means": "Your child may have taken only the first of two steps.",
+   "next": "Now compare it with the other number."
+  },
+  "skips-the-heading": {
+   "means": "Your child may not be reading the heading.",
+   "next": "Read the heading aloud and ask, \"What does a 4 mean here?\""
+  },
+  "one-place-off": {
+   "means": "Your child may have slipped with the zeros.",
+   "next": "A hundred has two zeros, a thousand three."
+  },
+  "reads-the-wrong-number": {
+   "means": "Your child may have slipped to the next name.",
+   "next": "Point to the name, then to its number."
+  },
+  "reads-it-wrongly": {
+   "means": "Your child may have read another row or slipped in the sum.",
+   "next": "Write the numbers for the claim side by side."
+  },
+  "does-not-work-it-out": {
+   "means": "Your child may be looking for the claim word for word.",
+   "next": "Some things must be worked out. Add or compare together."
+  },
+  "reads-more-than-is-there": {
+   "means": "Your child may be using what is likely.",
+   "next": "Ask, \"Which number tells you that?\""
+  },
+  "takes-not-told-for-wrong": {
+   "means": "Your child may think that what is not told is not so.",
+   "next": "Ask, \"Does a number speak against it?\""
+  }
+ },
+ "tasks": {
+  "row-then-column": {
+   "title": "Row, then column",
+   "about": "This checks whether your child can find, add and compare numbers in a table."
+  },
+  "read-the-heading-first": {
+   "title": "Read the heading first",
+   "about": "This checks whether your child uses the heading before giving a number."
+  },
+  "does-the-table-say-so": {
+   "title": "Does the table say so?",
+   "about": "This checks whether your child can tell whether a table says something, says the opposite or does not tell."
+  },
+  "catch-the-bus": {
+   "title": "Catch the bus",
+   "materials": "Paper, a pencil and a ruler.",
+   "setup": "Draw this table. Columns: bus 1, bus 2, bus 3. Rows: station 3:00, 3:10, 3:30; school 3:10, 3:20, 3:40; pool 3:25, 3:35, 3:55; lake 3:35, 3:45, 4:05.",
+   "say": "Read this out: \"{q}\" Your child finds it and shows the way with two fingers, one along the row and one down the column. Answer: {a}. Ask, \"How did you know where to begin?\" Then your child asks you something about the same table.",
+   "watch": [
+    {
+     "see": "Finds the row and the column by their names.",
+     "means": "Your child reads the table as it is meant.",
+     "next": "Ask, \"What would a fourth bus look like, if it left at 4:00?\""
+    },
+    {
+     "see": "Reads along the row for one bus.",
+     "means": "Here one bus is a column.",
+     "next": "Go down with one finger to see one bus and all its stops."
+    },
+    {
+     "see": "Takes the nearest time, also one that has passed.",
+     "means": "Your child may be looking for close numbers.",
+     "next": "Ask, \"Can you still catch that bus?\""
+    }
+   ]
+  },
+  "from-notes-to-a-table": {
+   "title": "From notes to a table",
+   "materials": "Paper, a pencil and a ruler.",
+   "setup": "Read out or write down these notes, just as they are: {n}.",
+   "say": "Say, \"Make a table, so that anybody can find a number at once.\" Ask, \"What goes along the top? What goes down the side? What do you write where nothing was counted?\" There are {z}. Test it by asking, \"{q}\" Then ask, \"What is easier to see now than in the notes?\"",
+   "watch": [
+    {
+     "see": "Plans rows and columns before writing.",
+     "means": "Your child sees two ways to sort at once.",
+     "next": "Ask, \"Could you turn the table, rows for columns? Is it still right?\""
+    },
+    {
+     "see": "Makes a list with one way only.",
+     "means": "A table with two ways is harder, and this is common.",
+     "next": "Ask, \"Where would I look for one kind in one place or on one day?\""
+    },
+    {
+     "see": "Leaves places empty.",
+     "means": "Then nobody knows if there were none or if nobody counted.",
+     "next": "Ask, \"What does an empty place tell me?\" Write 0 where there were none."
+    }
+   ]
+  },
+  "the-headings-are-gone": {
+   "title": "The headings are gone",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw a table with two rows and three columns and only these numbers: {t}.",
+   "say": "Ask, \"What does this table tell?\" Your child finds two stories that both fit and writes headings with units for each. Some ideas: {u} Ask, \"Did a number change? What did?\" Then ask, \"Which question can you answer now that you could not before?\"",
+   "watch": [
+    {
+     "see": "Writes headings with a unit.",
+     "means": "Your child knows where the meaning sits.",
+     "next": "Ask, \"What else should somebody know: where, when, who counted?\""
+    },
+    {
+     "see": "Says that the numbers tell nothing.",
+     "means": "Just so.",
+     "next": "Ask, \"What is the least you would have to add?\""
+    },
+    {
+     "see": "Finds one story and stops.",
+     "means": "Your child may think that there is one right answer.",
+     "next": "Say, \"I think it is about soup. Can that be, too?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "read.cell": "Find the number that is wanted. Tap one. Then tap the check mark.",
+  "read.cell.why": "First find the row by its name, then the thing you need in that row.",
+  "read.row": "Find the number that is wanted. Tap one. Then tap the check mark.",
+  "read.row.why": "Stay in this one row and add all its numbers.",
+  "read.col": "Find the number that is wanted. Tap one. Then tap the check mark.",
+  "read.col.why": "Take this one thing from every row and add the numbers.",
+  "read.more": "Find the number that is wanted. Tap one. Then tap the check mark.",
+  "read.more.why": "Take the same thing from both rows, then take the smaller away from the larger.",
+  "head.hundred": "How many is that really? Tap one. Then tap the check mark.",
+  "head.hundred.why": "The heading says \"in hundreds,\" so each number counts hundreds.",
+  "head.thousand": "How many is that really? Tap one. Then tap the check mark.",
+  "head.thousand.why": "The heading says \"in thousands,\" so each number counts thousands.",
+  "head.each": "How many is that really? Tap one. Then tap the check mark.",
+  "head.each.why": "The numbers under the days count boxes. Multiply by the eggs in each box.",
+  "head.day": "How many is that really? Tap one. Then tap the check mark.",
+  "head.day.why": "The number is for one day. Multiply by the number of days.",
+  "claim": "What does the table say about the claim? Tap one. Then tap the check mark.",
+  "claim.yes": "Read or work out the numbers. The claim fits.",
+  "claim.not": "Read or work out the numbers. They say something else.",
+  "claim.open": "No number in the table tells it. It may be so or not."
+ }
+}

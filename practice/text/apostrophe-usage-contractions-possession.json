@@ -1,0 +1,114 @@
+{
+ "title": "Apostrophes: short forms and owners",
+ "intro": "Your child is learning the two main jobs of an apostrophe. It stands where letters were left out, as in \"don't\", and it shows who something belongs to, as in \"the dog's bowl\".",
+ "errors": {
+  "mark-for-many": {
+   "means": "Your child may think that each s at the end needs an apostrophe.",
+   "next": "Ask, \"Does something belong to them here?\""
+  },
+  "owner-without-mark": {
+   "means": "You cannot hear the mark, so it is easy to leave out.",
+   "next": "Ask, \"Whose is it?\""
+  },
+  "one-or-many-owners": {
+   "means": "Your child may not yet write the owner down first.",
+   "next": "Ask, \"Who owns it?\" Write that word, and only then add the mark."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be guessing.",
+   "next": "Look at the right one together and use it in a sentence."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may know the pair, but not yet which is which.",
+   "next": "Say both in a sentence and ask what changes."
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups are not clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "where-does-the-mark-go": {
+   "title": "Where does it go?",
+   "about": "This checks whether your child can decide between s, apostrophe with s, and s with apostrophe."
+  },
+  "short-and-long": {
+   "title": "Short and long forms",
+   "about": "This checks whether your child can match short forms and long forms."
+  },
+  "fold-the-letters-away": {
+   "title": "Fold the letters away",
+   "materials": "A strip of paper and a pencil.",
+   "setup": "Write this in big letters on the strip: {l}",
+   "say": "Ask, \"Say it fast, as you would in talk. What goes missing?\" Then say, \"Fold that part of the strip away so it is hidden: {f}. Write the mark on the fold.\" The answer is {r}. Have your child unfold the strip to bring the long form back. Then ask, \"Can you make a strip for me with other words?\"",
+   "values": {
+    "wi": "the letters w and i",
+    "ha": "the letters h and a"
+   },
+   "watch": [
+    {
+     "see": "Puts the mark between the two words and not in the gap.",
+     "means": "Your child may see the mark as a sign for two words.",
+     "next": "Open the fold and ask, \"Which letters went away?\" The mark stands there."
+    },
+    {
+     "see": "Hides other letters than you said.",
+     "means": "The ear is a guide, and spelling is a habit.",
+     "next": "Look it up together."
+    },
+    {
+     "see": "Asks about \"won't\" or \"ain't\".",
+     "means": "\"Won't\" is an old form with a changed vowel. \"Ain't\" is common in talk in many places and is not used in most school writing.",
+     "next": "Say so, and write both on a list of odd ones."
+    },
+    {
+     "see": "Gets it right and finds more.",
+     "means": "Your child may see what the mark is for.",
+     "next": "Ask for one with two letters gone and one with a single letter gone."
+    }
+   ]
+  },
+  "help-the-sign-painter": {
+   "title": "Help the sign painter",
+   "materials": "Paper and a thick pencil.",
+   "setup": "Write this large, like a sign: {s}",
+   "say": "Say, \"The painter asks: is my sign right?\" Your child checks each s at the end of a word. Is it only more than one, or does something belong to somebody? Answer: {a}. The reason: {y}. Your child tells the painter kindly and paints a better sign if it needs one. Then look for a real sign with an apostrophe and ask, \"Which job does it do?\"",
+   "values": {
+    "it is right as it is": "the sign is right as it is"
+   },
+   "watch": [
+    {
+     "see": "Takes all apostrophes away.",
+     "means": "Your child may have learned \"when in doubt, none\".",
+     "next": "At each one ask, \"Whose is it? Is a letter gone?\""
+    },
+    {
+     "see": "Puts an apostrophe before each s.",
+     "means": "This is the most common slip on real signs.",
+     "next": "Ask, \"What belongs to the apples?\""
+    },
+    {
+     "see": "Finds a shop name with no mark.",
+     "means": "Many shops leave it out on purpose. A name is up to its owner.",
+     "next": "Say, \"Names may do as they like. Our sentences follow the rule.\""
+    },
+    {
+     "see": "Says why the sign is right or wrong.",
+     "means": "Your child may have the two jobs clear.",
+     "next": "Ask your child to paint a sign with one slip for you."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "place": "How does the word at the front go into the gap? Tap one. Then tap the check mark.",
+  "place.n": "It only means more than one. Nothing belongs to them here.",
+  "place.a": "Write the owner first. Then add the mark and an s.",
+  "place.p": "There is more than one owner, and that word ends in s already. Add only the mark.",
+  "place.irr": "This word already means many and has no s at the end. So it takes the mark and then an s.",
+  "short": "Which one is the short form? Tap one. Then tap the check mark.",
+  "short.why": "The mark stands where letters were left out.",
+  "short.flip": "Which one is the long form? Tap one. Then tap the check mark.",
+  "short.wont": "This is a very old surprise. \"Will not\" became \"won't\", with an o. Here more changed than letters left out."
+ }
+}

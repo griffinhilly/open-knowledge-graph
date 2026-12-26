@@ -1,0 +1,111 @@
+{
+ "title": "Fractions of a set",
+ "intro": "Your child is learning to use fractions for a set of things. That includes naming a part of the set and finding the whole set from one part.",
+ "errors": {
+  "compares-the-two-parts": {
+   "means": "When 2 parts of 6 are meant, the answer is 2/4. Your child may set one kind of part against the other kind.",
+   "next": "Count all the parts. That is the bottom number."
+  },
+  "forgets-the-top-number": {
+   "means": "A fraction like 2/3 is treated as if it were 1/3. Your child may use the bottom number only.",
+   "next": "Ask, \"How many groups lie here? How many are in one group?\""
+  },
+  "adds-instead": {
+   "means": "The bottom number gets added. Your child may know the numbers, not what to do with them.",
+   "next": "Draw as many circles as the bottom number says and fill in what you know."
+  },
+  "gives-the-hidden-part": {
+   "means": "The answer is the number of hidden things, not the whole set. Your child may have missed the word all.",
+   "next": "Ask, \"And with the ones that you can see?\""
+  },
+  "one-group-off": {
+   "means": "The answer has one group too many or too few. Your child may have lost count of the groups.",
+   "next": "Draw the groups and count them."
+  },
+  "takes-the-count-as-the-bottom": {
+   "means": "With 6 red things, the answer is 1/6. Your child may put the number of things under the 1.",
+   "next": "Ask, \"How many groups of that size are in the set?\""
+  },
+  "gives-the-other-part": {
+   "means": "The part that is not red gets named. Your child may have taken the wrong pile.",
+   "next": "Ask, \"Which ones do we want?\""
+  },
+  "takes-the-group-size-as-the-bottom": {
+   "means": "The size of a group goes below the line. Your child may mix up how many groups and how many in a group.",
+   "next": "Draw the groups and ask, \"How many are there?\""
+  }
+ },
+ "tasks": {
+  "how-many-in-the-whole-set": {
+   "title": "The whole set",
+   "about": "This checks whether your child can find how many are in the whole set from one part of it."
+  },
+  "what-part-is-red": {
+   "title": "What part is red",
+   "about": "This checks whether your child can name what part of a set is red."
+  },
+  "what-is-in-the-bag": {
+   "title": "What is in the bag",
+   "materials": "{w} counters, all the same, a bag you cannot see through and paper.",
+   "setup": "Your child looks away. Put {h} counters into the bag and lay {s} on the table.",
+   "say": "Say, \"This is {f} of all my counters. The rest are in the bag.\" Ask, \"How many are in the bag? How do you know?\" Then look and count. Answer: {h} in the bag, {w} in all; one part is {q}. Then your child hides some for you.",
+   "watch": [
+    {
+     "see": "Finds one part first, then all the parts.",
+     "means": "Your child may know what the fraction says about the whole set.",
+     "next": "Ask, \"And if I took one part away?\""
+    },
+    {
+     "see": "Says {s} are hidden too.",
+     "means": "Your child may take it for half.",
+     "next": "Draw one circle for each part and fill in what lies here."
+    },
+    {
+     "see": "Gives {w} for the bag.",
+     "means": "That is all of them, the table too.",
+     "next": "Ask, \"How many of those can you see?\""
+    },
+    {
+     "see": "Shakes or feels the bag.",
+     "means": "That is a clever way, but not with fractions.",
+     "next": "Say, \"First a number, then we shake.\""
+    }
+   ],
+   "safety": "Counters are a choking risk for a child under 3 or one who mouths things."
+  },
+  "make-a-puzzle-for-me": {
+   "title": "Make me a puzzle",
+   "materials": "Paper and a pencil.",
+   "setup": "There is nothing to get ready.",
+   "say": "Say, \"Make up a puzzle for me about {p}, with a fraction in it, that comes out in whole things.\" Solve it aloud, and once make a slip: stop after one part, or name the other part. Ask, \"Did I do it right?\" One that works: {x}",
+   "watch": [
+    {
+     "see": "Checks before telling that it comes out even.",
+     "means": "Your child may know what the set must be like.",
+     "next": "Ask, \"Can you change one number so that it still works?\""
+    },
+    {
+     "see": "Makes a puzzle that does not come out even.",
+     "means": "That is very likely the first time.",
+     "next": "Solve it with drawn dots together. Ask, \"Which number would work?\""
+    },
+    {
+     "see": "Catches your slip and says what is missing.",
+     "means": "Your child may know both steps.",
+     "next": "Ask, \"How did you notice?\""
+    },
+    {
+     "see": "Tells a story with no question.",
+     "means": "That is a start.",
+     "next": "Ask, \"What could one want to know?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "bag.whole": "How many are in the whole set? Tap one. Then tap the check mark.",
+  "bag.whole.why": "First find one part: share what you see into as many groups as the top number says. Then take as many of these groups as the bottom number says. For example, if 6 are 2/3, one third is 3, so the whole is 3 × 3 = 9.",
+  "part.red": "What part of them is red? Tap one. Then tap the check mark.",
+  "part.red.why": "Find a group size that fits into the red ones and into the whole set, and count the groups. For example, with 6 of 24, groups of 6 give 1 red group of 4, so 1/4."
+ }
+}

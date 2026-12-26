@@ -1,0 +1,708 @@
+{
+ "topic": "water-cycle-connection",
+ "understand": {
+  "drive": "two things keep the water moving: the sun lifts it into the air, and gravity pulls it down again",
+  "changes": "evaporation: liquid to gas; condensation: gas to liquid; freezing; melting; each one happens somewhere in the cycle all the time",
+  "ways": "there is no one circle: water can stay in the sea or in ice for a very long time, sink into the ground, or go back up right away",
+  "left": "when sea water evaporates, the salt stays behind: rain is not salty",
+  "cloud": "a cloud is made of tiny drops or bits of ice, not of gas; the gas cannot be seen"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "names the change of state behind a scene"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains what drives the cycle and what it leaves behind"
+  },
+  "path": {
+   "claim": "explain",
+   "does": "plays many different paths of one drop and compares them"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds what is wrong or missing in a picture of the cycle"
+  },
+  "home": {
+   "claim": "transfer",
+   "does": "follows real rain from one place near home"
+  }
+ },
+ "errors": {
+  "mixes-the-changes": {
+   "looks": "names another change of state",
+   "suggests": "the four names are easy to swap",
+   "next": "ask: what was it before, what is it now: ice, liquid or gas?"
+  },
+  "cloud-is-gas": {
+   "looks": "thinks clouds, mist or steam that can be seen are gas",
+   "suggests": "they float as gas does",
+   "next": "ask: can you see the air in this room? so can you see a gas like this?"
+  },
+  "one-fixed-circle": {
+   "looks": "thinks each drop goes round in the same circle",
+   "suggests": "pictures show one ring of arrows",
+   "next": "ask: what else could happen to this drop?"
+  },
+  "salt-goes-along": {
+   "looks": "thinks salt or dirt goes up with the water",
+   "suggests": "it was all mixed before",
+   "next": "let a spoon of salty water dry: what is left on the plate?"
+  },
+  "stops-sometimes": {
+   "looks": "thinks the cycle stops at night, in winter or over land",
+   "suggests": "pictures show the sun and the sea",
+   "next": "ask: where is it day now? where is it warm?"
+  },
+  "water-is-made": {
+   "looks": "thinks water is made new or used up",
+   "suggests": "puddles vanish and rain seems to come from nowhere",
+   "next": "ask: where was this water yesterday?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be a guess, or the groups are new",
+   "next": "read the reason together, then ask for one more thing that belongs there"
+  }
+ },
+ "lines": {
+  "wchange": "what is the water doing here?",
+  "wchange.ev": "liquid water leaves into the air as a gas that nobody can see",
+  "wchange.co": "water from the air cools and becomes tiny drops",
+  "wchange.fr": "liquid water gets so cold that it becomes solid",
+  "wchange.me": "ice gets warm enough to become liquid",
+  "wc.salt": "why is rain not salty?",
+  "wc.salt.why": "when water evaporates, the salt stays in the sea",
+  "wc.sun": "what would happen to the water cycle?",
+  "wc.sun.why": "the warmth of the sun turns water into gas and also drives the wind",
+  "wc.down": "what do all three have in common?",
+  "wc.down.why": "the sun does the lifting, gravity does the way down",
+  "wc.see": "what is the white stuff?",
+  "wc.see.why": "water as a gas cannot be seen; what you see are drops",
+  "wc.night": "is the water cycle at rest?",
+  "wc.night.why": "somewhere the sun always shines, and wind and gravity work at night too; even snow slowly gives water to the air",
+  "wc.drop": "which one may be back in the air today?",
+  "wc.drop.why": "each drop has its own path; in a glacier water can stay for hundreds of years or more",
+  "wc.tree": "where does the water come from?",
+  "wc.tree.why": "roots take water from the soil, and leaves give it to the air",
+  "wc.new": "what would you answer?",
+  "wc.new.why": "clouds are drops that come from water in the air, and that water came up from the ground and the sea",
+  "wc.ground": "where does its water come from?",
+  "wc.ground.why": "rain that sank in weeks or months ago comes out again in springs and brooks",
+  "wc.dirt": "what is left on the street?",
+  "wc.dirt.why": "only the water leaves; so the water that rises is clean, though rain can pick up dust on its way down",
+  "wc.heavy": "why does it not drop at once?",
+  "wc.heavy.why": "tiny drops sink so slowly that rising air holds them up; only when they join do they fall as rain"
+ },
+ "tasks": [
+  {
+   "id": "which-change",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "wchange",
+    "groups": {
+     "ev": "evaporation: liquid to gas",
+     "co": "condensation: gas to liquid",
+     "fr": "freezing: liquid to ice",
+     "me": "melting: ice to liquid"
+    },
+    "items": [
+     {
+      "t": "The street dries after a shower.",
+      "g": "ev",
+      "e": {
+       "co": "mixes-the-changes",
+       "fr": "mixes-the-changes",
+       "me": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "A salt pond shrinks in the wind.",
+      "g": "ev",
+      "e": {
+       "co": "mixes-the-changes",
+       "fr": "mixes-the-changes",
+       "me": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "Your sweat is gone after a rest.",
+      "g": "ev",
+      "e": {
+       "co": "mixes-the-changes",
+       "fr": "mixes-the-changes",
+       "me": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "Mopped tiles are dry again by noon.",
+      "g": "ev",
+      "e": {
+       "co": "mixes-the-changes",
+       "fr": "mixes-the-changes",
+       "me": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "A bucket of water in the yard is lower after a hot week.",
+      "g": "ev",
+      "e": {
+       "co": "mixes-the-changes",
+       "fr": "mixes-the-changes",
+       "me": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "A wet leaf dries in the breeze.",
+      "g": "ev",
+      "e": {
+       "co": "mixes-the-changes",
+       "fr": "mixes-the-changes",
+       "me": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "The sea gives water to the air all day.",
+      "g": "ev",
+      "e": {
+       "co": "mixes-the-changes",
+       "fr": "mixes-the-changes",
+       "me": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "Damp soil gets pale and dusty.",
+      "g": "ev",
+      "e": {
+       "co": "mixes-the-changes",
+       "fr": "mixes-the-changes",
+       "me": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "Wet footprints by the pool fade away.",
+      "g": "ev",
+      "e": {
+       "co": "mixes-the-changes",
+       "fr": "mixes-the-changes",
+       "me": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "A cloud forms over a hill.",
+      "g": "co",
+      "e": {
+       "ev": "mixes-the-changes",
+       "fr": "mixes-the-changes",
+       "me": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "Dew shows up on a spider web.",
+      "g": "co",
+      "e": {
+       "ev": "mixes-the-changes",
+       "fr": "mixes-the-changes",
+       "me": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "Fog settles in a cool valley.",
+      "g": "co",
+      "e": {
+       "ev": "mixes-the-changes",
+       "fr": "mixes-the-changes",
+       "me": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "Glasses go white in a warm kitchen.",
+      "g": "co",
+      "e": {
+       "ev": "mixes-the-changes",
+       "fr": "mixes-the-changes",
+       "me": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "Drops gather on a cold water pipe.",
+      "g": "co",
+      "e": {
+       "ev": "mixes-the-changes",
+       "fr": "mixes-the-changes",
+       "me": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "Your breath shows as a puff on a cold day.",
+      "g": "co",
+      "e": {
+       "ev": "mixes-the-changes",
+       "fr": "mixes-the-changes",
+       "me": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "The bathroom window goes blind after a shower.",
+      "g": "co",
+      "e": {
+       "ev": "mixes-the-changes",
+       "fr": "mixes-the-changes",
+       "me": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "A cold jug gets wet on the outside.",
+      "g": "co",
+      "e": {
+       "ev": "mixes-the-changes",
+       "fr": "mixes-the-changes",
+       "me": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "Mist hangs over a warm lake at dawn.",
+      "g": "co",
+      "e": {
+       "ev": "mixes-the-changes",
+       "fr": "mixes-the-changes",
+       "me": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "A lake gets a hard lid in deep winter.",
+      "g": "fr",
+      "e": {
+       "ev": "mixes-the-changes",
+       "co": "mixes-the-changes",
+       "me": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "Drops on a roof edge grow into icicles.",
+      "g": "fr",
+      "e": {
+       "ev": "mixes-the-changes",
+       "co": "mixes-the-changes",
+       "me": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "A puddle turns slippery overnight.",
+      "g": "fr",
+      "e": {
+       "ev": "mixes-the-changes",
+       "co": "mixes-the-changes",
+       "me": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "Rain on a cold road becomes a glassy layer.",
+      "g": "fr",
+      "e": {
+       "ev": "mixes-the-changes",
+       "co": "mixes-the-changes",
+       "me": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "A garden hose is stiff after a cold night.",
+      "g": "fr",
+      "e": {
+       "ev": "mixes-the-changes",
+       "co": "mixes-the-changes",
+       "me": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "Cloud drops high up become hard balls of hail.",
+      "g": "fr",
+      "e": {
+       "ev": "mixes-the-changes",
+       "co": "mixes-the-changes",
+       "me": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "A waterfall stands still in the coldest month.",
+      "g": "fr",
+      "e": {
+       "ev": "mixes-the-changes",
+       "co": "mixes-the-changes",
+       "me": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "Sea water near the pole gets a crust.",
+      "g": "fr",
+      "e": {
+       "ev": "mixes-the-changes",
+       "co": "mixes-the-changes",
+       "me": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "Water in a rock crack gets hard and pushes.",
+      "g": "fr",
+      "e": {
+       "ev": "mixes-the-changes",
+       "co": "mixes-the-changes",
+       "me": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "A snowman gets smaller and wetter.",
+      "g": "me",
+      "e": {
+       "ev": "mixes-the-changes",
+       "co": "mixes-the-changes",
+       "fr": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "A mountain stream swells in spring.",
+      "g": "me",
+      "e": {
+       "ev": "mixes-the-changes",
+       "co": "mixes-the-changes",
+       "fr": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "The end of a glacier drips in summer.",
+      "g": "me",
+      "e": {
+       "ev": "mixes-the-changes",
+       "co": "mixes-the-changes",
+       "fr": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "Icicles drip in the noon sun.",
+      "g": "me",
+      "e": {
+       "ev": "mixes-the-changes",
+       "co": "mixes-the-changes",
+       "fr": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "Hail on the lawn turns to drops.",
+      "g": "me",
+      "e": {
+       "ev": "mixes-the-changes",
+       "co": "mixes-the-changes",
+       "fr": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "The ice on a pond gets thin and wet.",
+      "g": "me",
+      "e": {
+       "ev": "mixes-the-changes",
+       "co": "mixes-the-changes",
+       "fr": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "Snow on your sleeve becomes a wet spot.",
+      "g": "me",
+      "e": {
+       "ev": "mixes-the-changes",
+       "co": "mixes-the-changes",
+       "fr": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "Slush on the road becomes a puddle.",
+      "g": "me",
+      "e": {
+       "ev": "mixes-the-changes",
+       "co": "mixes-the-changes",
+       "fr": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "An iceberg shrinks as it drifts south.",
+      "g": "me",
+      "e": {
+       "ev": "mixes-the-changes",
+       "co": "mixes-the-changes",
+       "fr": "mixes-the-changes"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "follow-the-water",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "wc",
+    "items": [
+     {
+      "id": "salt",
+      "show": "The sea is salty. Rain comes mostly from the sea.",
+      "a": "Only the water goes up",
+      "no": {
+       "The clouds filter the salt out": "salt-goes-along",
+       "Salt melts high up in the sky": "salt-goes-along"
+      }
+     },
+     {
+      "id": "sun",
+      "show": "Think of a world without any sunshine, dark and cold for ever.",
+      "a": "It would almost stop",
+      "no": {
+       "It would go on, as wind does it all": "stops-sometimes",
+       "It would run faster in the cold": "stops-sometimes"
+      }
+     },
+     {
+      "id": "down",
+      "show": "Rain falls, brooks run downhill, water sinks into the ground.",
+      "a": "Gravity pulls the water down",
+      "no": {
+       "The sun pushes the water down": "one-fixed-circle",
+       "The sea sucks the water in": "one-fixed-circle"
+      }
+     },
+     {
+      "id": "see",
+      "show": "Over a warm lake you see white mist.",
+      "a": "Tiny drops of liquid water",
+      "no": {
+       "Water as a gas": "cloud-is-gas",
+       "Smoke from the lake": "cloud-is-gas"
+      }
+     },
+     {
+      "id": "night",
+      "show": "It is night over your town, and it is winter.",
+      "a": "No, it goes on day and night",
+      "no": {
+       "Yes, until the sun is up": "stops-sometimes",
+       "Yes, until spring comes": "stops-sometimes"
+      }
+     },
+     {
+      "id": "drop",
+      "show": "Two drops fall from one cloud. One lands on a warm street, one on a glacier.",
+      "a": "The one on the street",
+      "no": {
+       "The one on the glacier": "one-fixed-circle",
+       "Neither, each needs a year": "one-fixed-circle"
+      }
+     },
+     {
+      "id": "tree",
+      "show": "On a hot day much water goes into the air above a forest. There is no lake near it.",
+      "a": "From the leaves and the ground",
+      "no": {
+       "From the sun": "water-is-made",
+       "It must come from a hidden sea": "stops-sometimes"
+      }
+     },
+     {
+      "id": "new",
+      "show": "A friend says: rain is new water, made in the clouds.",
+      "a": "It was in a sea, lake or leaf before",
+      "no": {
+       "Yes, clouds make fresh water out of air": "water-is-made",
+       "Yes, but only in a thunderstorm": "water-is-made"
+      }
+     },
+     {
+      "id": "ground",
+      "show": "It has not rained for weeks. The brook still runs.",
+      "a": "Out of the ground, bit by bit",
+      "no": {
+       "It makes its own water": "water-is-made",
+       "From the clouds overhead, unseen": "one-fixed-circle"
+      }
+     },
+     {
+      "id": "dirt",
+      "show": "A puddle with dust in it dries up.",
+      "a": "The dust",
+      "no": {
+       "Dusty water": "salt-goes-along",
+       "Nothing at all": "salt-goes-along"
+      }
+     },
+     {
+      "id": "heavy",
+      "show": "A white cloud one kilometer long, wide and high holds about 500 tons of water.",
+      "a": "Its drops are tiny and spread out",
+      "no": {
+       "Clouds weigh nothing at all": "cloud-is-gas",
+       "It is tied to the wind": "cloud-is-gas"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "roll-a-drop",
+   "can": "path",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "start": "the sea",
+      "q": "why were you stuck in the sea so often?",
+      "a": "most of the water on Earth is there, and most rain falls there too"
+     },
+     {
+      "start": "the ice on a mountain",
+      "q": "what had to happen before you could leave?",
+      "a": "the ice had to melt; in real ice that can take hundreds of years"
+     },
+     {
+      "start": "a cloud",
+      "q": "how many ways lead out of the cloud?",
+      "a": "rain on the sea, rain on land, snow on a mountain"
+     }
+    ]
+   },
+   "materials": "a die | a large sheet of paper with seven fields: sea, air, cloud, land, river, underground, ice | a button as the drop | paper for the diary",
+   "setup": "write the rules on the fields | sea: 1 to 4 stay, 5 or 6 into the air | air: 1 or 2 stay, 3 to 6 cloud | cloud: 1 to 4 sea, 5 land, 6 ice | land: 1 or 2 underground, 3 or 4 river, 5 or 6 air | river: 1 to 5 sea, 6 air | underground: 1 to 5 stay, 6 river | ice: 1 to 5 stay, 6 river | the drop starts in: {start}",
+   "ask": "roll twelve times, move, and write one line for each move: where am I, and what changed me? | words to use: evaporate, condense, melt, freeze, fall, flow | then the other one plays from the same field | compare the two diaries: same start, same path? | ask: {q} | answer: {a} | ask: which arrow would you add to make the game more real?",
+   "watch": [
+    {
+     "see": "is annoyed at being stuck",
+     "means": "real drops are stuck for a long time too",
+     "next": "ask: which field held you longest? is it so in the real world?"
+    },
+    {
+     "see": "uses the words for the changes",
+     "means": "links the names to the paths",
+     "next": "ask: which change needs warmth, and which one cooling?"
+    },
+    {
+     "see": "says one drop goes everywhere in one circle",
+     "means": "the usual picture shows that",
+     "next": "lay the diaries side by side: is there one circle?"
+    }
+   ],
+   "safety": "die and button: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "fix-the-picture",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pic": "a sun, a sea, one cloud, rain on the sea; arrows in a ring",
+      "miss": "land: rivers, plants, ice and water underground; much rain does fall on the sea, so the ring is right but not the whole story"
+     },
+     {
+      "pic": "arrows from the sea to the cloud with the word: steam, and boiling bubbles in the sea",
+      "miss": "the sea does not boil: water leaves its top at any temperature, as a gas nobody can see"
+     },
+     {
+      "pic": "a cloud full of blue water like a bag with a hole in it",
+      "miss": "a cloud is no bag: it is made of tiny drops; when they join and get heavy, they fall"
+     },
+     {
+      "pic": "a mountain with rain; all the water runs over the ground to the sea",
+      "miss": "a part sinks into the ground, a part is taken up by roots, a part dries up at once"
+     }
+    ]
+   },
+   "materials": "paper and pencils",
+   "setup": "you draw it quickly, just as told: {pic}",
+   "ask": "say: this was in an old book. what would you change? | your child mends it, adds arrows and names | what may be said: {miss} | ask: where does the sun do the work, and where does gravity? color these arrows in two colors | ask: what can no picture show well? (how long each part takes)",
+   "watch": [
+    {
+     "see": "adds only more rain",
+     "means": "sees the way down best",
+     "next": "ask: how does the water get up again?"
+    },
+    {
+     "see": "colors the arrows by sun and gravity",
+     "means": "sees what drives the cycle",
+     "next": "ask: which arrow has the most water?"
+    }
+   ],
+   "safety": "pencils: sitting down"
+  },
+  {
+   "id": "where-does-our-rain-go",
+   "can": "home",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "spot": "the roof of the building",
+      "path": "roof, gutter, pipe, then a drain or the lawn; from there a brook, a river, the sea, or into the ground"
+     },
+     {
+      "spot": "a parking lot or a street",
+      "path": "it can hardly sink in: it runs to a storm drain, in many places straight to a brook; a part dries up"
+     },
+     {
+      "spot": "a patch of grass or a park",
+      "path": "most of it sinks in: roots take some, some goes deeper; little runs off"
+     }
+    ]
+   },
+   "materials": "paper and pencil | a map of the town, on paper or on a screen",
+   "setup": "look at {spot} from a window or from a dry path, after the rain and not during it",
+   "ask": "ask: a drop lands there. draw its way for as long as you can | a likely path: {path} | find the next brook, river or lake on the map | ask: where could the drop leave the path and go back into the air? | ask: what does it pick up on its way? (oil, leaves, trash) | ask: what could people do so that more of it sinks in?",
+   "watch": [
+    {
+     "see": "stops the drawing at the drain",
+     "means": "what is under the street is out of sight",
+     "next": "say: the pipe goes on. where do you think it comes out?"
+    },
+    {
+     "see": "draws a branch back to the sky",
+     "means": "sees that there are many paths",
+     "next": "ask: on which day would that branch be thickest?"
+    }
+   ],
+   "safety": "stay away from storm drains, ditches, brooks and flooded streets during and after rain: the water rises fast, and fast water only 6 inches deep can knock over a grown-up | stay together, away from traffic | indoors at the first thunder"
+  }
+ ],
+ "left_out": {
+  "a water cycle in a box; the order from sea to river": "covered by water-cycle-basics",
+  "names for rain, sleet and hail": "covered by humidity-and-precipitation",
+  "how much water people can use": "covered by water-as-a-resource"
+ },
+ "sources": [
+  "https://www.usgs.gov/special-topics/water-science-school/science/water-cycle",
+  "https://www.usgs.gov/special-topics/water-science-school/science/evaporation-and-water-cycle",
+  "https://www.usgs.gov/water-science-school/science/how-much-does-a-cloud-weigh",
+  "https://arbs.nzcer.org.nz/resources/where-did-water-go-ii"
+ ]
+}

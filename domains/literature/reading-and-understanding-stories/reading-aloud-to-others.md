@@ -21,10 +21,16 @@ status: draft
 # Reading Aloud to Others
 
 ## Core Idea
-Once you can read on your own, you can read stories aloud to other people -- a younger sibling, a friend, or a family member. Reading aloud means using your voice to bring a story to life, with expression, pacing, and different voices for different characters. It is the reverse of being read to, and it shows how far you have come as a reader while sharing the gift of stories with someone else.
+Once you can read on your own, you can read stories aloud to other people -- a younger sibling, a friend, or a family member. Reading aloud means sharing a story so that a listener can follow and enjoy it. You can slow down, stop for a moment and, if you like, give each character a voice. It is the reverse of being read to, and it shows how far you have come as a reader while sharing the gift of stories with someone else.
 
 ## How It's Best Learned
-Choose a favorite book and practice reading a page or two out loud. Try using different voices for different characters and pausing at exciting moments. Read to a younger child or a pet and notice how they respond. Record yourself reading and listen back to hear how you sound.
+Choose a short text that you like and that is easy for you. Look through it first. Who speaks? Which word is hard? Put a small slip where you want to stop. Then read it once alone.
+
+Sit so that your listener can see you and the pictures. Read, and look up now and then. Do they follow? If you stumble, say it again if it matters, or go on.
+
+You may give the bear a deep voice, or read all of it in your own. You can sign a story, take turns page by page or tell it from the pictures. Stammering is no mistake, so take your time.
+
+If you are stuck, take an easier book. Books for little ones are good for this.
 
 ## Common Misconceptions
 - Thinking you have to be a perfect reader to read aloud; everyone stumbles over words sometimes, and that is part of the experience.
@@ -34,22 +40,22 @@ Choose a favorite book and practice reading a page or two out loud. Try using di
 ## Questions
 
 ```yaml
-- question: "What is one benefit of reading aloud to others?"
+- question: "You read a picture book to your little cousin. How can you tell that it goes well?"
   type: multiple-choice
-  options: ["It wastes time", "It helps others enjoy the story and brings the words to life with your voice", "It is embarrassing", "There is no reason to read aloud"]
-  answer: 1
-  explanation: "Reading aloud shares stories and helps listeners hear the emotion and pace of the words."
+  options: ["She follows the story and wants to stay", "You reached the last page in less than five minutes", "You did not make a single mistake on any page", "She sat still and did not say one word"]
+  answer: 0
+  explanation: "Reading aloud is for the listener. Little ones may talk, point and move. Slips do not matter much."
 
 - question: "You should always read as fast as possible when reading aloud."
   type: true-false
   answer: false
   explanation: "False. Reading aloud should be clear and expressive, with good pacing so listeners understand and enjoy."
 
-- question: "How should your voice change when reading aloud?"
+- question: "A bear and a mouse talk in your story. What helps a listener to know who is speaking?"
   type: multiple-choice
-  options: ["Stay exactly the same for every character", "Change tone, speed, and expression to match the story—scary parts slower, happy parts brighter", "Speak in a whisper", "Never change anything"]
+  options: ["The same speed on every page of the book", "A small change of voice, or a short stop", "Reading the bear’s words much louder than all the rest", "Leaving out the words said the bear"]
   answer: 1
-  explanation: "Your voice should reflect the mood and characters, making the story come alive for listeners."
+  explanation: "You may use two voices, or just stop for a moment. The words said the bear help, too, so keep them."
 
 - question: "Reading aloud is only for young children, not for older kids or adults."
   type: true-false
@@ -65,10 +71,20 @@ Choose a favorite book and practice reading a page or two out loud. Try using di
 
 ## Explainer
 
-**Reading aloud** is sharing a story with others by speaking the words and bringing them to life with your voice. When you read a picture book to a younger sibling, or a chapter aloud to friends, you are doing more than moving your eyes across the page. You are a **performer and a guide** helping listeners experience the story. Your voice, your pace, your expression—all of these matter.
+**Reading aloud** is sharing a story with somebody. It is for the listener.
 
-Reading aloud well takes practice. You learn to **slow down for important moments** so listeners have time to understand and feel the emotion. You speed up during exciting parts to build suspense. You use different voices for different characters—maybe a gruff voice for a villain, a high voice for a child character, a calm voice for a wise character. You pause for effect. You let your excitement or sadness show through your voice. All of this helps listeners fall into the story and care about what happens.
+Look through the story first. See who speaks and which words are hard. Then, when you read, slow down where something important happens. That gives your listener time.
 
-People love being read to because **listening is a different experience than reading alone**. The reader's voice guides you. You do not have to imagine the pacing yourself; the reader creates it for you. You can focus on enjoying the story without the effort of reading the words. Audiobooks are popular for this reason—listeners of every age like being read to while they drive, exercise, or do other things.
+When somebody else starts to speak, you can change your voice. You can also just stop for a moment.
 
-When you read aloud to others, you are building a **shared experience**. You laugh together at funny parts. You gasp together at scary parts. You discuss what you think will happen next. Reading aloud creates community and deepens your relationship with the story. As you practice reading aloud, you become more comfortable with your voice, more confident as a reader, and better at understanding how stories are meant to sound. Try it—pick a favorite passage and read it aloud to someone. You might discover you love reading aloud.
+Look up now and then. Is your listener still with you? Do they want to see the picture?
+
+Here is an example. Your story has a bear and a mouse. You read the bear a bit lower and the mouse a bit higher. Before the bear opens the door, you stop for a moment. You look up. Your listener is waiting, so you go on slowly.
+
+Slips are normal. Everyone stumbles over words sometimes. If it matters, say the words again. If it does not, go on. Stammering is no mistake, so take your time.
+
+You do not have to use different voices. Your own voice is fine.
+
+There are other ways to share a story, too. You can sign it, or tell it from the pictures. You can take turns page by page.
+
+Start with a short story that is easy for you and that you like.

@@ -1,0 +1,763 @@
+{
+ "topic": "basic-rhythm-notation",
+ "understand": {
+  "job": "the shape of a note shows how long the sound lasts compared with the others",
+  "shapes": "whole: hollow head, no stem; half: hollow head with a stem; quarter: filled head with a stem; eighth: filled head, stem and one flag, or a beam to its neighbor",
+  "halves": "each one lasts half as long as the one before",
+  "beat": "here a quarter note gets one beat; that is common, not always so",
+  "speed": "the shape does not tell how fast the beat goes",
+  "notpitch": "high or low is shown by where the note stands on a staff",
+  "way": "clapping, tapping a foot, nodding, a light switched on and off or a hand on the table that shakes all show a beat; nobody has to hear it"
+ },
+ "can": {
+  "value": {
+   "claim": "recognize",
+   "does": "tells whole, half, quarter and eighth notes by shape and by length"
+  },
+  "count": {
+   "claim": "recognize",
+   "does": "counts on which beat a note begins"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes down a short rhythm that somebody plays"
+  },
+  "message": {
+   "claim": "transfer",
+   "does": "plays a rhythm from the page, and finds which of several was played"
+  }
+ },
+ "errors": {
+  "one-step-off": {
+   "looks": "picks the neighbor: twice or half as long",
+   "suggests": "the shapes differ in one thing only",
+   "next": "look at the head, then for a stem, then for a flag"
+  },
+  "mixes-up-lengths": {
+   "looks": "mixes up two notes that are far apart",
+   "suggests": "may be new",
+   "next": "put four quarter notes under a whole note and count"
+  },
+  "counts-the-notes": {
+   "looks": "counts the notes, not the beats",
+   "suggests": "a half note is one sign, but takes two beats",
+   "next": "put a finger down for each beat, not for each note"
+  },
+  "counts-the-last-one-in": {
+   "looks": "adds the beats of the last note, too",
+   "suggests": "has found where it ends",
+   "next": "ask: when does it begin?"
+  },
+  "wrong-group": {
+   "looks": "picks a beat that does not fit",
+   "suggests": "may have lost count",
+   "next": "count again slowly, tapping each beat"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-note-is-it",
+   "can": "value",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "which",
+    "groups": {
+     "w": "a whole note",
+     "h": "a half note",
+     "q": "a quarter note",
+     "e": "an eighth note"
+    },
+    "items": [
+     {
+      "t": "a hollow head and nothing else",
+      "g": "w",
+      "e": {
+       "h": "one-step-off",
+       "q": "mixes-up-lengths",
+       "e": "mixes-up-lengths"
+      }
+     },
+     {
+      "t": "a hollow head with a stem",
+      "g": "h",
+      "e": {
+       "w": "one-step-off",
+       "q": "one-step-off",
+       "e": "mixes-up-lengths"
+      }
+     },
+     {
+      "t": "a filled head with a plain stem",
+      "g": "q",
+      "e": {
+       "h": "one-step-off",
+       "e": "one-step-off",
+       "w": "mixes-up-lengths"
+      }
+     },
+     {
+      "t": "a filled head, a stem and one flag",
+      "g": "e",
+      "e": {
+       "q": "one-step-off",
+       "h": "mixes-up-lengths",
+       "w": "mixes-up-lengths"
+      }
+     },
+     {
+      "t": "it has no stem at all",
+      "g": "w",
+      "e": {
+       "h": "one-step-off",
+       "q": "mixes-up-lengths",
+       "e": "mixes-up-lengths"
+      }
+     },
+     {
+      "t": "the inside of its head is white, and it has a stem",
+      "g": "h",
+      "e": {
+       "w": "one-step-off",
+       "q": "one-step-off",
+       "e": "mixes-up-lengths"
+      }
+     },
+     {
+      "t": "its head is black, and its stem has no flag",
+      "g": "q",
+      "e": {
+       "h": "one-step-off",
+       "e": "one-step-off",
+       "w": "mixes-up-lengths"
+      }
+     },
+     {
+      "t": "two black heads, their stems joined by one beam",
+      "g": "e",
+      "e": {
+       "q": "one-step-off",
+       "h": "mixes-up-lengths",
+       "w": "mixes-up-lengths"
+      }
+     },
+     {
+      "t": "its sound lasts four beats",
+      "g": "w",
+      "e": {
+       "h": "one-step-off",
+       "q": "mixes-up-lengths",
+       "e": "mixes-up-lengths"
+      }
+     },
+     {
+      "t": "its sound lasts two beats",
+      "g": "h",
+      "e": {
+       "w": "one-step-off",
+       "q": "one-step-off",
+       "e": "mixes-up-lengths"
+      }
+     },
+     {
+      "t": "its sound lasts one beat",
+      "g": "q",
+      "e": {
+       "h": "one-step-off",
+       "e": "one-step-off",
+       "w": "mixes-up-lengths"
+      }
+     },
+     {
+      "t": "its sound lasts half a beat",
+      "g": "e",
+      "e": {
+       "q": "one-step-off",
+       "h": "mixes-up-lengths",
+       "w": "mixes-up-lengths"
+      }
+     },
+     {
+      "t": "as long as two half notes",
+      "g": "w",
+      "e": {
+       "h": "one-step-off",
+       "q": "mixes-up-lengths",
+       "e": "mixes-up-lengths"
+      }
+     },
+     {
+      "t": "as long as two quarter notes",
+      "g": "h",
+      "e": {
+       "w": "one-step-off",
+       "q": "one-step-off",
+       "e": "mixes-up-lengths"
+      }
+     },
+     {
+      "t": "as long as two eighth notes",
+      "g": "q",
+      "e": {
+       "h": "one-step-off",
+       "e": "one-step-off",
+       "w": "mixes-up-lengths"
+      }
+     },
+     {
+      "t": "two of them fill a quarter note",
+      "g": "e",
+      "e": {
+       "q": "one-step-off",
+       "h": "mixes-up-lengths",
+       "w": "mixes-up-lengths"
+      }
+     },
+     {
+      "t": "as long as four quarter notes",
+      "g": "w",
+      "e": {
+       "h": "one-step-off",
+       "q": "mixes-up-lengths",
+       "e": "mixes-up-lengths"
+      }
+     },
+     {
+      "t": "as long as four eighth notes",
+      "g": "h",
+      "e": {
+       "w": "one-step-off",
+       "q": "one-step-off",
+       "e": "mixes-up-lengths"
+      }
+     },
+     {
+      "t": "four of them fill a whole note",
+      "g": "q",
+      "e": {
+       "h": "one-step-off",
+       "e": "one-step-off",
+       "w": "mixes-up-lengths"
+      }
+     },
+     {
+      "t": "four of them fill a half note",
+      "g": "e",
+      "e": {
+       "q": "one-step-off",
+       "h": "mixes-up-lengths",
+       "w": "mixes-up-lengths"
+      }
+     },
+     {
+      "t": "it begins on beat 1 and fills beats 1, 2, 3 and 4",
+      "g": "w",
+      "e": {
+       "h": "one-step-off",
+       "q": "mixes-up-lengths",
+       "e": "mixes-up-lengths"
+      }
+     },
+     {
+      "t": "it begins on beat 1 and is over when beat 3 begins",
+      "g": "h",
+      "e": {
+       "w": "one-step-off",
+       "q": "one-step-off",
+       "e": "mixes-up-lengths"
+      }
+     },
+     {
+      "t": "it begins on beat 1 and is over when beat 2 begins",
+      "g": "q",
+      "e": {
+       "h": "one-step-off",
+       "e": "one-step-off",
+       "w": "mixes-up-lengths"
+      }
+     },
+     {
+      "t": "it begins on beat 1 and is over before beat 2 begins",
+      "g": "e",
+      "e": {
+       "q": "one-step-off",
+       "h": "mixes-up-lengths",
+       "w": "mixes-up-lengths"
+      }
+     },
+     {
+      "t": "twice as long as a half note",
+      "g": "w",
+      "e": {
+       "h": "one-step-off",
+       "q": "mixes-up-lengths",
+       "e": "mixes-up-lengths"
+      }
+     },
+     {
+      "t": "two of them fill a whole note",
+      "g": "h",
+      "e": {
+       "w": "one-step-off",
+       "q": "one-step-off",
+       "e": "mixes-up-lengths"
+      }
+     },
+     {
+      "t": "two of them fill a half note",
+      "g": "q",
+      "e": {
+       "h": "one-step-off",
+       "e": "one-step-off",
+       "w": "mixes-up-lengths"
+      }
+     },
+     {
+      "t": "eight of them fill a whole note",
+      "g": "e",
+      "e": {
+       "q": "one-step-off",
+       "h": "mixes-up-lengths",
+       "w": "mixes-up-lengths"
+      }
+     },
+     {
+      "t": "eight eighth notes fit into it",
+      "g": "w",
+      "e": {
+       "h": "one-step-off",
+       "q": "mixes-up-lengths",
+       "e": "mixes-up-lengths"
+      }
+     },
+     {
+      "t": "twice as long as a quarter note",
+      "g": "h",
+      "e": {
+       "w": "one-step-off",
+       "q": "one-step-off",
+       "e": "mixes-up-lengths"
+      }
+     },
+     {
+      "t": "half as long as a half note",
+      "g": "q",
+      "e": {
+       "h": "one-step-off",
+       "e": "one-step-off",
+       "w": "mixes-up-lengths"
+      }
+     },
+     {
+      "t": "half as long as a quarter note",
+      "g": "e",
+      "e": {
+       "q": "one-step-off",
+       "h": "mixes-up-lengths",
+       "w": "mixes-up-lengths"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-does-the-last-one-begin",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "last",
+    "groups": {
+     "b2": "on beat 2",
+     "b3": "on beat 3",
+     "b4": "on beat 4"
+    },
+    "items": [
+     {
+      "t": "eighth, eighth, quarter",
+      "g": "b2",
+      "e": {
+       "b3": "counts-the-notes",
+       "b4": "wrong-group"
+      }
+     },
+     {
+      "t": "quarter, eighth, eighth, quarter",
+      "g": "b3",
+      "e": {
+       "b2": "wrong-group",
+       "b4": "counts-the-notes"
+      }
+     },
+     {
+      "t": "eighth, eighth, eighth, eighth, quarter, quarter",
+      "g": "b4",
+      "e": {
+       "b2": "wrong-group",
+       "b3": "wrong-group"
+      }
+     },
+     {
+      "t": "eighth, eighth, half",
+      "g": "b2",
+      "e": {
+       "b3": "counts-the-notes",
+       "b4": "counts-the-last-one-in"
+      }
+     },
+     {
+      "t": "quarter, quarter, quarter",
+      "g": "b3",
+      "e": {
+       "b2": "wrong-group",
+       "b4": "counts-the-last-one-in"
+      }
+     },
+     {
+      "t": "quarter, eighth, eighth, eighth, eighth, half",
+      "g": "b4",
+      "e": {
+       "b2": "wrong-group",
+       "b3": "wrong-group"
+      }
+     },
+     {
+      "t": "quarter, quarter",
+      "g": "b2",
+      "e": {
+       "b3": "counts-the-last-one-in",
+       "b4": "wrong-group"
+      }
+     },
+     {
+      "t": "quarter, eighth, eighth, half",
+      "g": "b3",
+      "e": {
+       "b2": "wrong-group",
+       "b4": "counts-the-notes"
+      }
+     },
+     {
+      "t": "quarter, eighth, eighth, quarter, quarter",
+      "g": "b4",
+      "e": {
+       "b2": "wrong-group",
+       "b3": "wrong-group"
+      }
+     },
+     {
+      "t": "quarter, half",
+      "g": "b2",
+      "e": {
+       "b3": "wrong-group",
+       "b4": "counts-the-last-one-in"
+      }
+     },
+     {
+      "t": "half, half",
+      "g": "b3",
+      "e": {
+       "b2": "counts-the-notes",
+       "b4": "wrong-group"
+      }
+     },
+     {
+      "t": "quarter, quarter, eighth, eighth, quarter",
+      "g": "b4",
+      "e": {
+       "b2": "wrong-group",
+       "b3": "wrong-group"
+      }
+     },
+     {
+      "t": "quarter, whole",
+      "g": "b2",
+      "e": {
+       "b3": "wrong-group",
+       "b4": "wrong-group"
+      }
+     },
+     {
+      "t": "eighth, eighth, quarter, quarter",
+      "g": "b3",
+      "e": {
+       "b2": "wrong-group",
+       "b4": "counts-the-notes"
+      }
+     },
+     {
+      "t": "quarter, quarter, quarter, quarter",
+      "g": "b4",
+      "e": {
+       "b2": "wrong-group",
+       "b3": "wrong-group"
+      }
+     },
+     {
+      "t": "eighth, eighth, whole",
+      "g": "b2",
+      "e": {
+       "b3": "counts-the-notes",
+       "b4": "wrong-group"
+      }
+     },
+     {
+      "t": "quarter, quarter, half",
+      "g": "b3",
+      "e": {
+       "b2": "wrong-group",
+       "b4": "wrong-group"
+      }
+     },
+     {
+      "t": "eighth, eighth, quarter, half",
+      "g": "b3",
+      "e": {
+       "b2": "wrong-group",
+       "b4": "counts-the-notes"
+      }
+     },
+     {
+      "t": "quarter, eighth, eighth, eighth, eighth, quarter",
+      "g": "b4",
+      "e": {
+       "b2": "wrong-group",
+       "b3": "wrong-group"
+      }
+     },
+     {
+      "t": "eighth, eighth, eighth, eighth, quarter",
+      "g": "b3",
+      "e": {
+       "b2": "wrong-group",
+       "b4": "counts-the-last-one-in"
+      }
+     },
+     {
+      "t": "half, eighth, eighth, half",
+      "g": "b4",
+      "e": {
+       "b2": "wrong-group",
+       "b3": "wrong-group"
+      }
+     },
+     {
+      "t": "half, quarter",
+      "g": "b3",
+      "e": {
+       "b2": "counts-the-notes",
+       "b4": "counts-the-last-one-in"
+      }
+     },
+     {
+      "t": "eighth, eighth, eighth, eighth, half",
+      "g": "b3",
+      "e": {
+       "b2": "wrong-group",
+       "b4": "wrong-group"
+      }
+     },
+     {
+      "t": "quarter, half, quarter",
+      "g": "b4",
+      "e": {
+       "b2": "wrong-group",
+       "b3": "counts-the-notes"
+      }
+     },
+     {
+      "t": "quarter, quarter, eighth, eighth, half",
+      "g": "b4",
+      "e": {
+       "b2": "wrong-group",
+       "b3": "wrong-group"
+      }
+     },
+     {
+      "t": "eighth, eighth, quarter, quarter, quarter",
+      "g": "b4",
+      "e": {
+       "b2": "wrong-group",
+       "b3": "wrong-group"
+      }
+     },
+     {
+      "t": "half, eighth, eighth, quarter",
+      "g": "b4",
+      "e": {
+       "b2": "wrong-group",
+       "b3": "wrong-group"
+      }
+     },
+     {
+      "t": "quarter, eighth",
+      "g": "b2",
+      "e": {
+       "b3": "wrong-group",
+       "b4": "wrong-group"
+      }
+     },
+     {
+      "t": "eighth, eighth, eighth",
+      "g": "b2",
+      "e": {
+       "b3": "counts-the-notes",
+       "b4": "wrong-group"
+      }
+     },
+     {
+      "t": "half, whole",
+      "g": "b3",
+      "e": {
+       "b2": "counts-the-notes",
+       "b4": "wrong-group"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "write-down-what-i-play",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "row": "quarter, quarter, half",
+      "c": "1, 2, 3 and hold through 4"
+     },
+     {
+      "row": "half, quarter, quarter",
+      "c": "1 and hold through 2, then 3, 4"
+     },
+     {
+      "row": "eighth, eighth, quarter, half",
+      "c": "1-and, 2, 3 and hold through 4"
+     },
+     {
+      "row": "quarter, eighth, eighth, quarter, quarter",
+      "c": "1, 2-and, 3, 4"
+     },
+     {
+      "row": "quarter, half, quarter",
+      "c": "1, 2 and hold through 3, then 4"
+     }
+    ]
+   },
+   "materials": "paper and pencil; or four cards, each with one of the four note shapes, for a child who would rather not write",
+   "setup": "count to four softly and evenly, again and again; a foot or a hand keeps the beat",
+   "ask": "you hum or slide a finger along the table for: {row} | it goes: {c} | clapping does not show how long a sound lasts, so hum it, sing it on la or draw it out with your hand | play it as often as your child asks | your child writes the notes, or puts down cards with the four shapes | then your child plays you one, and you write",
+   "watch": [
+    {
+     "see": "writes the right shapes",
+     "means": "hears or sees lengths and knows the signs",
+     "next": "make a row with one more note"
+    },
+    {
+     "see": "writes the right number of notes, all alike",
+     "means": "notices how many, not yet how long",
+     "next": "do only the longest one again: how many beats does it go on?"
+    },
+    {
+     "see": "mixes up hollow and filled",
+     "means": "the signs are still new",
+     "next": "lay the four shapes on the table, longest on the left"
+    },
+    {
+     "see": "follows better with the eyes or the skin",
+     "means": "just as good",
+     "next": "draw the length in the air, or tap it into the palm"
+    }
+   ],
+   "safety": "play softly and not close to anybody’s ear"
+  },
+  {
+   "id": "which-row-was-it",
+   "can": "message",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "half, half",
+      "b": "half, quarter, quarter",
+      "c": "quarter, quarter, half"
+     },
+     {
+      "a": "quarter, quarter, quarter, quarter",
+      "b": "quarter, quarter, half",
+      "c": "quarter, half, quarter"
+     },
+     {
+      "a": "eighth, eighth, quarter, half",
+      "b": "quarter, eighth, eighth, half",
+      "c": "half, quarter, eighth, eighth"
+     }
+    ]
+   },
+   "materials": "paper and pencil; or note cards to lay out in rows, for a child who would rather not draw",
+   "setup": "your child draws three rows of notes: {a} / {b} / {c}",
+   "ask": "each row fills four beats; check that together | one of you chooses a row secretly and plays it: hum, sing, stroke the table or show it with a hand that travels | the other points to the row | ask: which beat gave it away? | change places; the player also makes a new row",
+   "watch": [
+    {
+     "see": "points and can tell why",
+     "means": "reads while the sound goes by",
+     "next": "make two rows that differ in one beat only"
+    },
+    {
+     "see": "needs to hear it again",
+     "means": "normal; play it as often as you like",
+     "next": "keep the same speed"
+    },
+    {
+     "see": "plays it unevenly",
+     "means": "the beat may have slipped",
+     "next": "one keeps the beat, the other plays"
+    },
+    {
+     "see": "row does not fill four beats",
+     "means": "a slip in adding",
+     "next": "write the beats under each note"
+    }
+   ],
+   "safety": "play softly and not close to anybody’s ear"
+  }
+ ],
+ "left_out": {
+  "rests": "rests-and-silence-in-rhythm",
+  "measures and time signatures": "time-signature-basics",
+  "dots and ties, and beats that are not a quarter": "later pages"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Musical_note",
+  "https://en.wikipedia.org/wiki/Notehead"
+ ],
+ "lines": {
+  "which": "a quarter note gets one beat here. which note is meant?",
+  "which.w": "hollow head, no stem; it lasts four beats",
+  "which.h": "hollow head with a stem; it lasts two beats",
+  "which.q": "filled head with a plain stem; it lasts one beat",
+  "which.e": "filled head, stem and one flag or beam; it lasts half a beat",
+  "last": "a row of notes; a quarter note gets one beat, and the first note begins on beat 1. on which beat does the last note begin?",
+  "last.b2": "the notes before it fill one beat; two eighth notes fill one beat together",
+  "last.b3": "the notes before it fill two beats; a half note fills two beats by itself",
+  "last.b4": "the notes before it fill three beats; count the beats, not the notes"
+ }
+}

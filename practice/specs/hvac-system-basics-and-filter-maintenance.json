@@ -1,0 +1,713 @@
+{
+ "topic": "hvac-system-basics-and-filter-maintenance",
+ "understand": {
+  "letters": "HVAC: heating, ventilation (moving air), air conditioning",
+  "loop": "the air goes round: out of the room, through the filter, past the fan, warmed or cooled, back to the room",
+  "thermostat": "the thermostat only switches the system on and off; a higher number does not heat faster",
+  "block": "a blocked vent or a full filter: less air moves, the rooms stay too cold or too warm, the machine works harder",
+  "who": "you notice and tell; a grown-up does the filter with the system switched off; a technician does the rest",
+  "co": "a furnace that burns gas or oil can make carbon monoxide: alarms, a yearly check, and out at once when an alarm sounds"
+ },
+ "can": {
+  "who": {
+   "claim": "transfer",
+   "does": "knows whose job it is"
+  },
+  "loop": {
+   "claim": "explain",
+   "does": "puts the round trip of the air in order"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains what the system does and what gets in its way"
+  },
+  "map": {
+   "claim": "produce",
+   "does": "maps the way of the air at home"
+  },
+  "play": {
+   "claim": "explain",
+   "does": "acts out how a thermostat switches"
+  },
+  "solve": {
+   "claim": "transfer",
+   "does": "goes from a sign to a likely cause and to the right person"
+  }
+ },
+ "errors": {
+  "child-does-too-much": {
+   "looks": "gives you a job that belongs to a grown-up or a technician",
+   "suggests": "wants to help",
+   "next": "ask: does a cover have to come off? is there gas, power or a fan? then it is not for you"
+  },
+  "needs-an-expert-for-all": {
+   "looks": "calls a technician for a thing that a grown-up at home can do",
+   "suggests": "careful, but not needed here",
+   "next": "ask: does it need special tools, or gas and wires? if not, a grown-up can do it"
+  },
+  "too-small-a-job-for-you": {
+   "looks": "leaves to others what you can do well",
+   "suggests": "may not see that noticing is a job",
+   "next": "ask: could you do this with your eyes, ears or voice only?"
+  },
+  "higher-is-faster": {
+   "looks": "thinks a higher number heats faster",
+   "suggests": "it works like that with a faucet",
+   "next": "ask: does a light get brighter if you press the switch harder?"
+  },
+  "makes-new-air": {
+   "looks": "thinks the system pumps in new air all the time",
+   "suggests": "air comes out of a vent",
+   "next": "ask: where does the air go in? look for the large grille"
+  },
+  "blames-the-machine": {
+   "looks": "thinks at once that the machine is broken",
+   "suggests": "the cause may be small and near",
+   "next": "ask: what could be in the way of the air?"
+  },
+  "waits-at-an-alarm": {
+   "looks": "waits, looks for the cause or phones from inside",
+   "suggests": "may think there is time, or that one has to be sure first",
+   "next": "say: out first, then call. no looking round"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be a guess, or the groups are new",
+   "next": "read the reason together, then ask for one more thing that belongs there"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in backward order",
+   "suggests": "may have read the order from the other end",
+   "next": "ask: which of these must be there before the others can happen?"
+  },
+  "swaps-two-steps": {
+   "looks": "two steps have changed places",
+   "suggests": "may know the parts but not yet the order",
+   "next": "act it out or draw it, one step at a time"
+  },
+  "gives-the-filter-another-job": {
+   "looks": "gives the filter a job it does not have",
+   "suggests": "may not know yet what a filter holds back",
+   "next": "ask: what is in the folds of an old filter? where would that be without a filter?"
+  }
+ },
+ "lines": {
+  "hjob": "whose job is this?",
+  "hjob.you": "it takes only eyes, ears, a pencil or your voice, and no cover comes off",
+  "hjob.adult": "a grown-up can do this at home; where a cover comes off or a fan could start, the system is switched off first",
+  "hjob.tech": "gas, wires, cooling liquid or the inside of the machine need training and special tools",
+  "winter": "winter: the air sets out from a chilly room | what is the order?",
+  "winter.why": "the filter comes before the fan and the furnace, so that no dust gets into the machine",
+  "thermostat": "the heat goes on by itself, and later off | what is the order?",
+  "thermostat.why": "the thermostat compares the room with the number you set, and only switches on or off",
+  "hv.fast": "what happens?",
+  "hv.fast.why": "most furnaces are either on or off; with 85 it just does not stop at 68",
+  "hv.sofa": "what is the likeliest reason?",
+  "hv.sofa.why": "the other rooms are warm, so the machine works; the air cannot get out into this one",
+  "hv.grille": "what is it?",
+  "hv.grille.why": "the system takes the air of the room, warms or cools it, and sends it back",
+  "hv.alarm": "what do you do?",
+  "hv.alarm.why": "this gas cannot be seen or smelled and can kill within minutes; the responders say when you may go back in",
+  "hv.summer": "where does that warmth come from?",
+  "hv.summer.why": "an air conditioner carries warmth from inside to outside",
+  "hv.before": "why there?",
+  "hv.before.why": "dust on the fan and the coils makes them work badly; the rooms get cleaner air too",
+  "hv.gray": "what should be tried first?",
+  "hv.gray.why": "a full filter lets little air through; the grown-up switches the system off first",
+  "hv.close": "why is that often no good idea?",
+  "hv.close.why": "the system is built for a certain flow of air; too many closed vents strain it; ask a technician",
+  "hv.year": "what is the most important reason?",
+  "hv.year.why": "a crack or a blocked chimney pipe can let carbon monoxide into the home",
+  "hv.none": "is something missing?",
+  "hv.none.why": "radiators, stoves, heat pumps and floor heating do the job as well",
+  "hv.smell": "what comes first?",
+  "hv.smell.why": "a spark from a switch or a phone can light the gas; the call is made from well away outside"
+ },
+ "tasks": [
+  {
+   "id": "whose-job",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "hjob",
+    "groups": {
+     "you": "yours: look, listen, tell",
+     "adult": "a grown-up's at home",
+     "tech": "a technician's"
+    },
+    "items": [
+     {
+      "t": "Keep toys off the floor vent",
+      "g": "you",
+      "e": {
+       "adult": "too-small-a-job-for-you",
+       "tech": "needs-an-expert-for-all"
+      }
+     },
+     {
+      "t": "Tell somebody that one room stays cold",
+      "g": "you",
+      "e": {
+       "adult": "too-small-a-job-for-you",
+       "tech": "needs-an-expert-for-all"
+      }
+     },
+     {
+      "t": "Draw a map of all vents at home",
+      "g": "you",
+      "e": {
+       "adult": "too-small-a-job-for-you",
+       "tech": "needs-an-expert-for-all"
+      }
+     },
+     {
+      "t": "Say that the machine makes a new noise",
+      "g": "you",
+      "e": {
+       "adult": "too-small-a-job-for-you",
+       "tech": "needs-an-expert-for-all"
+      }
+     },
+     {
+      "t": "Feel from a step away if air comes out",
+      "g": "you",
+      "e": {
+       "adult": "too-small-a-job-for-you",
+       "tech": "needs-an-expert-for-all"
+      }
+     },
+     {
+      "t": "Read the number on the thermostat",
+      "g": "you",
+      "e": {
+       "adult": "too-small-a-job-for-you",
+       "tech": "needs-an-expert-for-all"
+      }
+     },
+     {
+      "t": "Write the filter date on the calendar",
+      "g": "you",
+      "e": {
+       "adult": "too-small-a-job-for-you",
+       "tech": "needs-an-expert-for-all"
+      }
+     },
+     {
+      "t": "Say that a room feels stuffy",
+      "g": "you",
+      "e": {
+       "adult": "too-small-a-job-for-you",
+       "tech": "needs-an-expert-for-all"
+      }
+     },
+     {
+      "t": "Keep your blanket from hanging over a vent",
+      "g": "you",
+      "e": {
+       "adult": "too-small-a-job-for-you",
+       "tech": "needs-an-expert-for-all"
+      }
+     },
+     {
+      "t": "Note at what time the heat goes on",
+      "g": "you",
+      "e": {
+       "adult": "too-small-a-job-for-you",
+       "tech": "needs-an-expert-for-all"
+      }
+     },
+     {
+      "t": "Shut the front door so that the warm air stays in",
+      "g": "you",
+      "e": {
+       "adult": "too-small-a-job-for-you",
+       "tech": "needs-an-expert-for-all"
+      }
+     },
+     {
+      "t": "Slide a new filter into its slot",
+      "g": "adult",
+      "e": {
+       "you": "child-does-too-much",
+       "tech": "needs-an-expert-for-all"
+      }
+     },
+     {
+      "t": "Switch the system off before the filter comes out",
+      "g": "adult",
+      "e": {
+       "you": "child-does-too-much",
+       "tech": "needs-an-expert-for-all"
+      }
+     },
+     {
+      "t": "Buy a filter of the right size",
+      "g": "adult",
+      "e": {
+       "you": "child-does-too-much",
+       "tech": "needs-an-expert-for-all"
+      }
+     },
+     {
+      "t": "Pull weeds beside the switched-off outdoor unit",
+      "g": "adult",
+      "e": {
+       "you": "child-does-too-much",
+       "tech": "needs-an-expert-for-all"
+      }
+     },
+     {
+      "t": "Vacuum the dust off a vent cover",
+      "g": "adult",
+      "e": {
+       "you": "child-does-too-much",
+       "tech": "needs-an-expert-for-all"
+      }
+     },
+     {
+      "t": "Move a heavy sofa away from a vent",
+      "g": "adult",
+      "e": {
+       "you": "child-does-too-much",
+       "tech": "needs-an-expert-for-all"
+      }
+     },
+     {
+      "t": "Put a new battery in the smoke alarm",
+      "g": "adult",
+      "e": {
+       "you": "child-does-too-much",
+       "tech": "needs-an-expert-for-all"
+      }
+     },
+     {
+      "t": "Clear snow away from the pipe outside",
+      "g": "adult",
+      "e": {
+       "you": "child-does-too-much",
+       "tech": "needs-an-expert-for-all"
+      }
+     },
+     {
+      "t": "Press the test button of the alarm on the ceiling",
+      "g": "adult",
+      "e": {
+       "you": "child-does-too-much",
+       "tech": "needs-an-expert-for-all"
+      }
+     },
+     {
+      "t": "Put new batteries in the thermostat",
+      "g": "adult",
+      "e": {
+       "you": "child-does-too-much",
+       "tech": "needs-an-expert-for-all"
+      }
+     },
+     {
+      "t": "Phone for the yearly check",
+      "g": "adult",
+      "e": {
+       "you": "child-does-too-much",
+       "tech": "needs-an-expert-for-all"
+      }
+     },
+     {
+      "t": "Look for cracks inside the furnace",
+      "g": "tech",
+      "e": {
+       "you": "child-does-too-much",
+       "adult": "child-does-too-much"
+      }
+     },
+     {
+      "t": "Refill the cooling liquid",
+      "g": "tech",
+      "e": {
+       "you": "child-does-too-much",
+       "adult": "child-does-too-much"
+      }
+     },
+     {
+      "t": "Repair the gas burner",
+      "g": "tech",
+      "e": {
+       "you": "child-does-too-much",
+       "adult": "child-does-too-much"
+      }
+     },
+     {
+      "t": "Replace a burned wire",
+      "g": "tech",
+      "e": {
+       "you": "child-does-too-much",
+       "adult": "child-does-too-much"
+      }
+     },
+     {
+      "t": "Take the big fan apart",
+      "g": "tech",
+      "e": {
+       "you": "child-does-too-much",
+       "adult": "child-does-too-much"
+      }
+     },
+     {
+      "t": "Measure the gases in the chimney pipe",
+      "g": "tech",
+      "e": {
+       "you": "child-does-too-much",
+       "adult": "child-does-too-much"
+      }
+     },
+     {
+      "t": "Seal a leak in the cooling pipes",
+      "g": "tech",
+      "e": {
+       "you": "child-does-too-much",
+       "adult": "child-does-too-much"
+      }
+     },
+     {
+      "t": "Clean the coils deep inside",
+      "g": "tech",
+      "e": {
+       "you": "child-does-too-much",
+       "adult": "child-does-too-much"
+      }
+     },
+     {
+      "t": "Install a new furnace",
+      "g": "tech",
+      "e": {
+       "you": "child-does-too-much",
+       "adult": "child-does-too-much"
+      }
+     },
+     {
+      "t": "Find out why the fuse blows each time",
+      "g": "tech",
+      "e": {
+       "you": "child-does-too-much",
+       "adult": "child-does-too-much"
+      }
+     },
+     {
+      "t": "Test the safety switch of the burner",
+      "g": "tech",
+      "e": {
+       "you": "child-does-too-much",
+       "adult": "child-does-too-much"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "round-trip-of-the-air",
+   "can": "loop",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "winter",
+      "steps": [
+       "Cool air leaves the room through a large grille.",
+       "The filter catches its dust.",
+       "The fan pushes the air on.",
+       "The furnace warms it.",
+       "It travels through ducts under the floor.",
+       "It comes out of a vent into the room."
+      ]
+     },
+     {
+      "id": "thermostat",
+      "steps": [
+       "The room cools down below the set number.",
+       "The thermostat notices it.",
+       "It sends a signal to the furnace.",
+       "Warm air flows into the room.",
+       "The room reaches the set number.",
+       "The thermostat switches the heat off."
+      ]
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "air-detective",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "hv",
+    "items": [
+     {
+      "id": "fast",
+      "show": "It is 60 degrees Fahrenheit inside. The family wants 68. Their furnace knows only on and off. Sam sets the thermostat to 85 to get there sooner.",
+      "a": "It heats no faster, only longer",
+      "no": {
+       "The room is at 68 twice as soon": "higher-is-faster",
+       "The furnace burns hotter than before": "higher-is-faster"
+      }
+     },
+     {
+      "id": "sofa",
+      "show": "Three rooms are warm. In the fourth a sofa stands on the floor vent, and it is cold there.",
+      "a": "The sofa blocks the air",
+      "no": {
+       "The furnace is broken": "blames-the-machine",
+       "The thermostat is set too low for all": "blames-the-machine"
+      }
+     },
+     {
+      "id": "grille",
+      "show": "On the wall is a large grille. A strip of tissue paper is pulled toward it.",
+      "a": "The way back to the machine",
+      "no": {
+       "A vent where warm air comes out": "makes-new-air",
+       "A window for fresh air from outdoors": "makes-new-air"
+      }
+     },
+     {
+      "id": "alarm",
+      "show": "The carbon monoxide alarm sounds. Nobody smells anything, and all feel well.",
+      "a": "Everyone goes out at once, then 911",
+      "no": {
+       "Look first where it comes from": "waits-at-an-alarm",
+       "Wait until somebody feels ill": "waits-at-an-alarm"
+      }
+     },
+     {
+      "id": "summer",
+      "show": "In summer the same vents blow cool air. The box outdoors blows out warm air.",
+      "a": "Out of the rooms",
+      "no": {
+       "From the sun on the box only": "makes-new-air",
+       "From the furnace in the cellar": "blames-the-machine"
+      }
+     },
+     {
+      "id": "before",
+      "show": "The filter sits before the fan and the furnace, not after them.",
+      "a": "So that dust stays out of the machine",
+      "no": {
+       "So that the air gets warmer in it": "gives-the-filter-another-job",
+       "So that it is easier to see from the room": "gives-the-filter-another-job"
+      }
+     },
+     {
+      "id": "gray",
+      "show": "The filter is thick with gray dust. All rooms get little air, and the machine runs all day.",
+      "a": "A grown-up puts in a new filter",
+      "no": {
+       "You pull the old one out": "child-does-too-much",
+       "The family buys a new furnace": "blames-the-machine"
+      }
+     },
+     {
+      "id": "close",
+      "show": "The family closes the vents in many rooms to save money.",
+      "a": "It gets harder for the fan to push the air",
+      "no": {
+       "The closed rooms get far too warm": "makes-new-air",
+       "The thermostat then shows a wrong number": "blames-the-machine"
+      }
+     },
+     {
+      "id": "year",
+      "show": "A gas furnace works well. Still, a technician comes once a year.",
+      "a": "To find a danger that nobody can see",
+      "no": {
+       "To make it heat faster": "higher-is-faster",
+       "To clean the outside of its case": "needs-an-expert-for-all"
+      }
+     },
+     {
+      "id": "none",
+      "show": "Lia's home has a stove for heat and no ducts at all. It has fans in the windows.",
+      "a": "No, homes are heated in many ways",
+      "no": {
+       "Yes, each home needs a furnace": "blames-the-machine",
+       "Yes, without ducts there is no air": "makes-new-air"
+      }
+     },
+     {
+      "id": "smell",
+      "show": "You smell gas, like rotten eggs, near the furnace.",
+      "a": "Everyone leaves, and touches no switch",
+      "no": {
+       "Switch on the light to see better": "waits-at-an-alarm",
+       "Phone from the kitchen right away": "waits-at-an-alarm"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "air-map",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "home": "a home with ducts and vents",
+      "look": "small vents that blow and one or more large grilles that pull; toys, rugs or beds in the way",
+      "ask2": "which vent is farthest from the machine? is its air as strong?"
+     },
+     {
+      "home": "a home with radiators, a stove or floor heating",
+      "look": "where the warmth comes from, where windows and doors let air in or out, things that stand before a radiator",
+      "ask2": "which wall is the coldest? why might radiators often stand under windows?"
+     },
+     {
+      "home": "a home with a unit in the window or on the wall",
+      "look": "where air goes in, where it comes out, curtains that hang before it",
+      "ask2": "what has to be outdoors, and why?"
+     }
+    ]
+   },
+   "materials": "paper and pencils in two colors | a strip of tissue paper as long as a hand",
+   "setup": "walk through together; choose what fits you: {home}",
+   "ask": "your child draws the rooms and marks where air or warmth comes in and where air goes back | hold the tissue strip a step away from a vent: does it blow away or get pulled? | look for: {look} | ask: {ask2} | ask: what is one thing that we could move so that the air has a free way? | you move heavy things",
+   "watch": [
+    {
+     "see": "finds a vent that is covered",
+     "means": "a real help",
+     "next": "ask: what will change in this room now? check tomorrow"
+    },
+    {
+     "see": "marks all vents as blowing",
+     "means": "the way back is easy to miss",
+     "next": "ask: if air only came in, where would it all go? look for a large grille"
+    }
+   ],
+   "safety": "look only: nobody opens the furnace, a panel or a vent; the outdoor unit has a sharp, fast fan and live wires: hands and sticks stay away | nothing is pushed into a vent, not even paper | radiators and stoves can burn: look, do not touch | carbon monoxide alarm: everyone goes out to fresh air at once, also when nobody feels ill; then call 911 from outside; go back only when the responders say so"
+  },
+  {
+   "id": "be-the-thermostat",
+   "can": "play",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "set": "68",
+      "nums": "64, 66, 68, 69, 67, 66",
+      "ans": "on, on, off, off, on, on",
+      "q": "a visitor turns you up to 80. what changes in your work?",
+      "a": "nothing in how hard it heats; you just call: on, for longer"
+     },
+     {
+      "set": "20 degrees Celsius",
+      "nums": "17, 19, 21, 22, 20, 18",
+      "ans": "on, on, off, off, off, on",
+      "q": "somebody opens the window in winter. what will you do?",
+      "a": "you call: on, again and again, and much heat is lost"
+     },
+     {
+      "set": "75, in summer, with cooling",
+      "nums": "80, 77, 75, 73, 76, 78",
+      "ans": "on, on, off, off, on, on",
+      "q": "what is the other way round now?",
+      "a": "cooling goes on when it is too warm, not when it is too cold"
+     }
+    ]
+   },
+   "materials": "paper with the set number on it | slips with the numbers",
+   "setup": "your child is the thermostat, you are the furnace or the cooling | set number: {set} | rule in winter: below the set number say on, at it or above say off; in summer above it say on, at it or below say off",
+   "ask": "you call out how warm the room is: {nums} | your child says on or off, and you start to blow or stop | answers: {ans} | ask: how hard did you blow each time? always the same | ask: {q} | answer: {a} | then change over",
+   "watch": [
+    {
+     "see": "wants the furnace to blow harder for a bigger gap",
+     "means": "the most common idea about thermostats",
+     "next": "say: my furnace knows only on and off. what can you change then? the time"
+    },
+    {
+     "see": "switches on and off at each small step",
+     "means": "follows the rule closely",
+     "next": "say: real ones wait a little on purpose, so that the machine does not start all the time"
+    }
+   ],
+   "safety": "play only; at home a grown-up sets the thermostat"
+  },
+  {
+   "id": "help-desk",
+   "can": "solve",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "call": "Hello, my bedroom is freezing, but the hall is warm. My bed has a new place by the wall.",
+      "ans": "maybe the bed stands on the vent; a grown-up moves it"
+     },
+     {
+      "call": "Hello, all rooms are chilly. The machine runs and runs. I cannot remember any new filter this year.",
+      "ans": "maybe the filter is full; a grown-up switches the system off and changes it; if that does not help: a technician"
+     },
+     {
+      "call": "Hello, an alarm is beeping loudly in the cellar. It says CO. I am in the kitchen.",
+      "ans": "no questions: everyone out at once, call 911 from outside, and go back only when the responders say so"
+     },
+     {
+      "call": "Hello, our outdoor box makes a scraping noise, and there are branches against it.",
+      "ans": "stay away from it; a grown-up switches it off, then clears the branches; if it still scrapes: a technician"
+     }
+    ]
+   },
+   "materials": "paper as a note pad",
+   "setup": "you call the help desk, your child answers | say: {call}",
+   "ask": "your child asks two questions, then names a likely cause and whose job it is | one good answer: {ans} | ask: what would you check first, because it is easy and safe? | ask: which calls must not wait? | say the words for the alarm together: out first, then call",
+   "watch": [
+    {
+     "see": "asks since when, and in which rooms",
+     "means": "searches step by step",
+     "next": "ask: what does each answer rule out?"
+    },
+    {
+     "see": "asks questions at the alarm call",
+     "means": "polite, but too slow",
+     "next": "play it again: the first word is: out"
+    }
+   ],
+   "safety": "carbon monoxide alarm: everyone goes out to fresh air at once, also when nobody feels ill; then call 911 from outside; go back only when the responders say so | smell of gas: everyone goes out at once; touch no switch, light no flame, use no phone inside; call 911 or the gas company from well away outside; go back only when they say so | play only: nobody opens or switches anything"
+  }
+ ],
+ "left_out": {
+  "when to change the filter; which filter fits": "covered by hvac-filter-maintenance",
+  "opening the unit, taking the filter out": "a grown-up's job, with the system switched off"
+ },
+ "sources": [
+  "https://www.energy.gov/sites/prod/files/guide_to_home_heating_cooling.pdf",
+  "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers",
+  "https://www.trane.com/residential/en/resources/thermostat-hvac-myths/ (opened by the checker: a higher setting does not heat faster; energy.gov page is gone)"
+ ]
+}

@@ -20,26 +20,38 @@ status: validated
 # Comparing Unit Fractions
 
 ## Core Idea
-When comparing unit fractions, the one with fewer parts (larger pieces) is greater: 1/2 > 1/3 > 1/4 > 1/6 > 1/8. The denominator and value are inversely related.
+Of the same whole, the more equal parts there are, the smaller each part is: 1/2 > 1/3 > 1/4 > 1/6 > 1/8. On a number line, 1/8 lies closer to 0 than 1/4.
 
 ## How It's Best Learned
-Draw or fold fractions to compare visually. Use number lines to order fractions.
+You need a paper strip 60 centimeters long (tape two together), a ruler and a pencil.
+
+1. This strip is your line from 0 to 1. Write 0 at one end and 1 at the other.
+2. Find 1/2. It lies at 30 centimeters, because 60 ÷ 2 = 30.
+3. Work out 1/3, 1/4, 1/5 and 1/6 the same way. You get 20, 15, 12 and 10 centimeters.
+4. Mark them all. Which lies closest to 0?
+5. Write three such fractions on slips, for example 1/9, 1/4 and 1/7. Put them in order from small to large: 1/9, 1/7, 1/4.
+6. Check on the line, or say why: more parts make shorter steps.
+
+If you are stuck, compare only two at a time. Ask which bottom number has more parts.
 
 ## Common Misconceptions
-Thinking 1/8 > 1/4 because 8 > 4; not recognizing the inverse relationship.
+- You may think 1/8 is more than 1/4 because 8 is more. The 8 tells how many share, not how much you get.
+- You may put 1/6 at 6 centimeters on a 60 centimeter line. The 6 is the number of steps, and one step is 60 ÷ 6 = 10.
+- You may get two right and the third wrong. Compare each with its neighbor.
+- You may start at the large end when the smallest was asked for first. Read the task again.
 
 ## Questions
 
 ```yaml
-- question: "A student claims '1/8 is bigger than 1/4 because 8 is bigger than 4.' What is wrong with this reasoning?"
+- question: "Somebody says: 1/8 is more than 1/4, because 8 is more than 4. What is wrong?"
   type: multiple-choice
   options:
-    - "Nothing is wrong — 8 is bigger than 4, so 1/8 should be bigger than 1/4"
-    - "The student confused the numerators and denominators — she should compare 1 and 1 instead"
-    - "The denominator tells how many equal pieces the whole is divided into — more pieces means each piece is smaller, so 1/8 is actually less than 1/4"
-    - "The student is correct for fractions greater than 1 but wrong for unit fractions"
+    - "Nothing: a larger number always means a larger fraction"
+    - "Only the top numbers matter, and both are 1, so they are equal"
+    - "Eight parts share the whole, so each is smaller than a fourth"
+    - "It is wrong for these two but right for all other fractions with 1 on top"
   answer: 2
-  explanation: "The denominator counts the number of equal shares the whole has been split into — not how much you have. The numerator (1) tells you how many shares you get. More shares (larger denominator) means each share is smaller. A pizza cut into 8 slices gives you a much smaller 1-share than a pizza cut into 4 slices. Applying whole-number intuition ('bigger number = more') to denominators is the core misconception."
+  explanation: "The 8 tells how many equal parts share the whole. More parts make smaller parts, so 1/8 is less than 1/4."
 
 - question: "Two friends each receive one slice of the same-sized pizza. Anya's pizza was cut into 6 equal slices; Benny's was cut into 3 equal slices. Who got more pizza?"
   type: multiple-choice
@@ -49,30 +61,36 @@ Thinking 1/8 > 1/4 because 8 > 4; not recognizing the inverse relationship.
     - "They got the same amount, since each received exactly one slice"
     - "It depends on the diameter of each pizza"
   answer: 1
-  explanation: "Same-sized pizza, different number of cuts. Benny's pizza was divided into only 3 pieces, making each piece 1/3 of the whole. Anya's was cut into 6 pieces, making each piece only 1/6 of the whole. 1/3 > 1/6. Option C is the tempting wrong answer — 'one slice is one slice' — but it ignores that slices differ in size depending on how many there are."
+  explanation: "The pizzas are the same size. Three slices share the one, and six share the other. So 1/3 is more than 1/6. Both friends got one slice, but the slices are not the same size."
 
 - question: "1/6 is greater than 1/3 because the pizza cut into sixths has more pieces."
   type: true-false
   answer: false
-  explanation: "More pieces means each piece is smaller, not larger. 1/6 < 1/3. The correct ordering is 1/3 > 1/6: the pizza cut into only 3 pieces gives larger individual slices than one cut into 6. Counting the total number of pieces and confusing it with the size of one piece is the central misconception for this topic."
+  explanation: "More pieces of the same pizza means smaller pieces. So 1/6 is less than 1/3."
 
-- question: "When comparing unit fractions, the fraction with the smallest denominator is always the greatest."
+- question: "Several fractions have a 1 on top and belong to the same whole. The one with the smallest bottom number is the largest."
   type: true-false
   answer: true
-  explanation: "1/2 > 1/3 > 1/4 > 1/6 > 1/8. The smallest denominator (2) produces the largest pieces, so 1/2 is the greatest unit fraction. This inverse relationship holds whenever the numerators are equal — which they always are for unit fractions (numerator = 1)."
+  explanation: "1/2 > 1/3 > 1/4 > 1/6 > 1/8. With the smallest bottom number, the fewest parts share the whole, so each part is the largest."
 
-- question: "Why does a larger denominator make a unit fraction smaller, not bigger? Explain using the idea of equal sharing."
+- question: "Two fractions have a 1 on top. Why is the one with the larger bottom number smaller? Think of sharing."
   type: short-answer
-  answer: "The denominator counts how many equal pieces the whole is divided into. You always receive exactly 1 piece (numerator = 1). When the whole is cut into more pieces, each piece must be smaller to keep the pieces equal. So a larger denominator means more, smaller pieces — and 1 small piece is less than 1 large piece."
-  explanation: "This is an inverse relationship: as the denominator increases, the size of each equal share decreases. Visualizing it with a folded strip of paper or pizza makes the relationship concrete: folding once gives halves (large), folding twice gives quarters (smaller), folding three times gives eighths (smaller still)."
+  answer: "The bottom number tells how many share the whole equally. When more share the same thing, each one gets less. So one part of eight is less than one part of four."
+  explanation: "More parts of the same strip means that each one is smaller."
 ```
 
 ## Explainer
 
-You've already worked with unit fractions — fractions where the numerator is 1, like 1/2, 1/3, 1/4, 1/6, and 1/8. Now you're comparing them. The most important idea here runs against intuition: **a larger denominator means a smaller fraction**. Understanding why requires thinking about what the denominator actually tells you.
+You know fractions with 1 on top, such as 1/2, 1/4 and 1/6. Now you will compare them. Of the same whole, the more equal parts there are, the smaller each part is.
 
-Imagine one pizza cut into 2 equal slices versus the same pizza cut into 8 equal slices. One slice of the 2-slice pizza (that's 1/2) is enormous. One slice of the 8-slice pizza (that's 1/8) is tiny. Same whole pizza — but the more pieces you cut it into, the smaller each piece becomes. The denominator counts the number of equal parts; more parts means each part is smaller.
+Here is an example. Draw a line 60 centimeters long. Write 0 at the left end and 1 at the right end. Which is more, 1/4 or 1/6?
 
-This is an **inverse relationship**: as the denominator gets bigger, the unit fraction gets smaller. Ordered from greatest to least: 1/2 > 1/3 > 1/4 > 1/6 > 1/8. You can see this on a number line — 1/2 lands halfway to 1, while 1/8 lands just a short way from 0. You can also see it with fraction bars or folded paper: fold once to get halves (big pieces), fold again to get quarters (smaller), fold again to get eighths (tiny).
+For 1/4, cut the line into 4 equal steps. 60 ÷ 4 = 15, so 1/4 lies at 15 centimeters.
 
-The trap most students fall into is treating the denominator like a regular counting number: "8 is bigger than 4, so 1/8 should be bigger than 1/4." This logic works for whole numbers but breaks for fractions. The denominator tells you how many equal shares to divide into — not how much you have. You always have exactly 1 share; the question is how big each share is. Bigger denominator, smaller share.
+For 1/6, cut the same line into 6 equal steps. 60 ÷ 6 = 10, so 1/6 lies at 10 centimeters.
+
+The mark for 1/6 lies closer to 0. So 1/6 is smaller than 1/4, even though 6 is more than 4. The 6 does not tell how much you get. It tells how many equal parts share the line.
+
+You can put three fractions in order the same way. Take 1/4, 1/9 and 1/7. Nine parts are the most, so 1/9 is the smallest. Four parts are the fewest, so 1/4 is the largest. From small to large they go 1/9, 1/7, 1/4.
+
+Before you answer, read the question again. Does it ask for the smallest first, or the largest first? Also check that the fractions are parts of the same whole.

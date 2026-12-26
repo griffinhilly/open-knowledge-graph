@@ -1,0 +1,200 @@
+{
+ "title": "Conductors and insulators",
+ "intro": "Your child is learning which materials let electricity through easily and which hardly let it through, and what that means for staying safe.",
+ "errors": {
+  "other-guess": {
+   "means": "This may be a guess, or a word that is new to your child.",
+   "next": "Ask, \"Which words in the story helped you?\""
+  },
+  "shiny-or-metal": {
+   "means": "The thing looks like metal, so your child may take a coated, painted or fake one for a conductor.",
+   "next": "Ask, \"What does the wire really touch?\""
+  },
+  "only-metal": {
+   "means": "Your child may think only metals conduct, since nearly all conductors we meet are metals.",
+   "next": "Ask, \"What is in a pencil?\""
+  },
+  "hard-conducts": {
+   "means": "Your child may be going by hard or smooth, since glass and stone feel like metal.",
+   "next": "Ask, \"Which of the hard things light the lamp?\""
+  },
+  "misses-metal": {
+   "means": "The color or shape may hide from your child that it is metal.",
+   "next": "Ask, \"What is it made of?\""
+  },
+  "metal-all-same": {
+   "means": "Your child may think all metals conduct equally well, since the lamp lights with each.",
+   "next": "Ask, \"Why are cords made of copper and not of iron?\""
+  },
+  "feels-safe": {
+   "means": "Your child may trust gloves, shoes, dry hands or tape, because insulator sounds like safe.",
+   "next": "Say, \"That electricity can kill. Keep away and tell a grown-up.\""
+  },
+  "water-is-safe": {
+   "means": "Water is no metal, so your child may forget that it conducts.",
+   "next": "Ask, \"What is dissolved in tap water?\""
+  },
+  "used-up": {
+   "means": "Words from daily life may lead your child to think a conductor makes or uses up electricity.",
+   "next": "Ask, \"Where does it come from?\""
+  }
+ },
+ "tasks": {
+  "light-or-dark": {
+   "title": "Light or dark?",
+   "about": "This checks whether your child can predict which thing closes the gap."
+  },
+  "why-this-stuff-in-a-cable": {
+   "title": "Why this stuff?",
+   "about": "This checks whether your child can use the idea on cords, gaps and wrong claims."
+  },
+  "the-tricky-ones": {
+   "title": "The tricky ones",
+   "materials": "You need two bits of string as long as a hand (they play the wires), a drawing of a lamp with one half yellow and one half black, and things to look at: {things}.",
+   "setup": "There is no battery, no real wire and no lamp: this is a thinking game. Lay the things in a row on the table.",
+   "say": "Say, \"The ends of the strings are wire ends. Where would you put them so that the lamp lights?\" Your child lays both ends on a thing and points to yellow or black. Ask, \"Can you find another spot on the same thing where the answer changes?\" Answer: {r}. Ask, \"What did the wire really touch?\" Answer: {why}. Ask, \"What would you never test?\" Answer: anything at an outlet, a cord, a plug, a phone, or water.",
+   "watch": [
+    {
+     "see": "Looks for a bare spot on a coated thing.",
+     "means": "Your child knows that a coat can hide the metal.",
+     "next": "Ask, \"What is the coat on a wire for, then?\""
+    },
+    {
+     "see": "Says the whole thing is metal, so any spot will do.",
+     "means": "Your child is looking at the thing and not at the spot.",
+     "next": "Ask, \"What lies between the string and the metal?\""
+    },
+    {
+     "see": "Says the pencil stays dark, as it is no metal.",
+     "means": "Nearly all conductors we meet are metals.",
+     "next": "Say, \"The gray tip is graphite. It is no metal and conducts.\""
+    },
+    {
+     "see": "Wants to try it with a battery or at an outlet.",
+     "means": "Your child is curious. At an outlet that is deadly.",
+     "next": "Say, \"Never at an outlet: that electricity can kill.\" A real circuit is in the lesson Simple Circuits, built by a grown-up."
+    }
+   ],
+   "safety": "No battery, wire or lamp is used, and nothing goes near an outlet, a plug or a cord: that electricity can kill. You sharpen the pencil, and its tips stay away from faces. String never goes around a neck, and put it away after. Clips and small things are a choking risk for a child under 3 or one who mouths things, so count them before and after."
+  },
+  "cut-through-a-cable": {
+   "title": "Cut through a cable",
+   "materials": "You need playdough from a shop in three colors, or colored paper and glue, a table knife with no teeth (or a string of dough cut with a ruler), a picture of a cut cable and {what}.",
+   "setup": "Nobody cuts or opens a real cord, also not an old one. Look at the picture only.",
+   "say": "Your child builds {model}: metal in the middle, a coat round each wire and one more coat round all. Cut the model across and draw what you see. Ask, \"What is each layer made of in a real cord, and what is it for?\" Say, \"A mouse has bitten off the coat here. What can go wrong? What do we do?\" Bare wires can touch each other or a hand. Nobody touches it, and a grown-up switches off the breaker first.",
+   "watch": [
+    {
+     "see": "Gives each wire a coat of its own.",
+     "means": "Your child sees that the two must not touch.",
+     "next": "Ask, \"What is the outer coat for, then?\""
+    },
+    {
+     "see": "Uses one coat for both wires.",
+     "means": "They are in one cord, after all.",
+     "next": "Ask, \"What would the two bare wires do in there?\""
+    },
+    {
+     "see": "Says the coat keeps the wire warm.",
+     "means": "A coat does that for us.",
+     "next": "Ask, \"What must not get out here?\""
+    },
+    {
+     "see": "Wants to compare with a real cord.",
+     "means": "That is a good wish.",
+     "next": "Say, \"We look at the picture. Nobody cuts a cord.\""
+    }
+   ],
+   "safety": "No real cord, plug or outlet is touched or cut: that electricity can kill. Playdough is not for eating, and many contain wheat: check for allergy. Keep it from pets. Bits are a choking risk for a child under 3 or one who mouths things."
+  },
+  "is-that-safe": {
+   "title": "Is that safe?",
+   "materials": "You need paper and a pencil.",
+   "setup": "Read it out: \"{who}\"",
+   "say": "Ask, \"What is right in it, and what is dangerous?\" Answer: {ans}. Ask, \"What does the person do now?\" Your child says it as a rule in one sentence, then invents one for you.",
+   "watch": [
+    {
+     "see": "Says that an insulator for a battery is not enough here.",
+     "means": "Your child has the most important point.",
+     "next": "Ask, \"What does a person with special training have that we have not?\""
+    },
+    {
+     "see": "Says it is fine, since rubber is an insulator.",
+     "means": "The science is right, and the conclusion can kill.",
+     "next": "Say, \"Household gloves and boots are not made for it. Keep away.\""
+    },
+    {
+     "see": "Is afraid of every battery.",
+     "means": "Your child is careful.",
+     "next": "Say, \"One small battery cannot shock you. The wall is another thing.\""
+    },
+    {
+     "see": "Knows whom to call.",
+     "means": "That is good.",
+     "next": "Practice the words: what I see, where I am."
+    }
+   ],
+   "safety": "This is talk only. Broken cord, bare wire, or water near electricity: nobody touches it, tell a grown-up. A person who is touching electricity: do not touch them, stay back, shout for a grown-up and call 911. Fallen power line: stay at least 35 feet away and call 911."
+  }
+ },
+ "lines": {
+  "gap": "Think of a loop of wire with a lamp in it. The loop has a gap, and this thing goes into the gap. What does the lamp do? Tap one. Then tap the check mark.",
+  "gap.y": "It is bare metal, and metals let electricity through easily.",
+  "gap.n": "The wire touches a material that lets hardly any electricity through.",
+  "gap.r1": "Brass is a metal. Its color does not matter.",
+  "gap.r2": "Here the wire touches the blade, and it is bare metal.",
+  "gap.r3": "Pencil lead is graphite. It is no metal and still conducts. The lamp may be dim.",
+  "gap.r4": "Metal is inside, but the wire touches only the plastic.",
+  "gap.r5": "It only looks like metal.",
+  "gap.r6": "Paint is an insulator, though there is metal below.",
+  "gap.r7": "The blade is metal, but the wire touches the handle.",
+  "gap.r8": "The graphite is inside. The wire touches only paint and wood.",
+  "ins.coat": "What would happen without the coats? Tap one. Then tap the check mark.",
+  "ins.coat.why": "The current would take a short way past the lamp. It could start a fire.",
+  "ins.gloves": "May she touch it with the gloves? Tap one. Then tap the check mark.",
+  "ins.gloves.why": "Only electricians' special tested gloves protect. Electricity from an outlet can kill.",
+  "ins.silver": "Why are cords made of copper? Tap one. Then tap the check mark.",
+  "ins.silver.why": "Copper is nearly as good and much cheaper.",
+  "ins.iron": "Which one lets more current through? Tap one. Then tap the check mark.",
+  "ins.iron.why": "Copper lets it through about six times as easily as iron.",
+  "ins.hands": "Why? Tap one. Then tap the check mark.",
+  "ins.hands.why": "Tap water and sweat hold salts and minerals. Those make them conduct.",
+  "ins.pencil": "What does that show? Tap one. Then tap the check mark.",
+  "ins.pencil.why": "Graphite is carbon, and a conductor.",
+  "ins.switch": "Why does the lamp go out? Tap one. Then tap the check mark.",
+  "ins.switch.why": "Still air is an insulator. One small gap is enough.",
+  "ins.clip": "Why? Tap one. Then tap the check mark.",
+  "ins.clip.why": "The current must get to the bare metal.",
+  "ins.storm": "What does that tell us? Tap one. Then tap the check mark.",
+  "ins.storm.why": "No insulator holds back everything. So go indoors when you hear thunder.",
+  "ins.wire": "What is the right thing to do? Tap one. Then tap the check mark.",
+  "ins.wire.why": "Nobody touches the cord or the plug. A grown-up switches off the breaker first.",
+  "ins.bird": "What do you do? Tap one. Then tap the check mark.",
+  "ins.bird.why": "Stay at least 35 feet away and call 911. Dry wood and boots do not protect from such a line.",
+  "ins.make": "Is there a current in it? Tap one. Then tap the check mark.",
+  "ins.make.why": "A conductor only lets it through. The push comes from a battery or power plant.",
+  "ins.tower": "What are they for? Tap one. Then tap the check mark.",
+  "ins.tower.why": "China and glass are insulators. Still, never climb a tower.",
+  "ins.test": "What would you tell her? Tap one. Then tap the check mark.",
+  "ins.test.why": "She tested the paint and not the metal. And nothing ever goes near an outlet.",
+  "ins.wood": "Is a wooden stick safe near a real power line? Tap one. Then tap the check mark.",
+  "ins.wood.why": "A small battery pushes weakly. A power line pushes thousands of times harder, and wood is often damp.",
+  "ins.key": "Why? Tap one. Then tap the check mark.",
+  "ins.key.why": "What counts is what the wire touches.",
+  "ins.ring": "What is the best guess? Tap one. Then tap the check mark.",
+  "ins.ring.why": "Bare metal would light the lamp. Looks can fool you.",
+  "ins.table": "What does this show? Tap one. Then tap the check mark.",
+  "ins.table.why": "The bigger the number, the more easily current gets through.",
+  "ins.puddle": "What do you do? Tap one. Then tap the check mark.",
+  "ins.puddle.why": "Tap water conducts. Nobody steps in. The power company cuts the power.",
+  "ins.branch": "Dry wood is an insulator. Is this branch safe? Tap one. Then tap the check mark.",
+  "ins.branch.why": "Rain water on wood conducts. Stay at least 35 feet away and call 911.",
+  "ins.carry": "Which part carries the current? Tap one. Then tap the check mark.",
+  "ins.carry.why": "Copper lets it through easily. Plastic holds it in.",
+  "ins.plug": "Why is the body plastic? Tap one. Then tap the check mark.",
+  "ins.plug.why": "Plastic holds the electricity back from the hand.",
+  "ins.core": "What carries the current? Tap one. Then tap the check mark.",
+  "ins.core.why": "Graphite is no metal, and it conducts all the same.",
+  "ins.inner": "Why does the lamp stay dark? Tap one. Then tap the check mark.",
+  "ins.inner.why": "Current needs a conductor all the way. One gap is enough."
+ }
+}

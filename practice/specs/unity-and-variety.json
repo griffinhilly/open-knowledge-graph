@@ -1,0 +1,763 @@
+{
+ "topic": "unity-and-variety",
+ "understand": {
+  "unity": "unity: the parts of a picture look as if they belong together, because they share something: a color, a shape, a size, a direction or a place close to each other",
+  "variety": "variety: something is different, so that the eye finds something new",
+  "both": "most pictures use both; how much of each is up to the plan and to taste",
+  "calm": "a row of equal things can be calm on purpose, a wild mix can be wild on purpose",
+  "tool": "keep one thing the same and change another; that gives both at once",
+  "way": "you can hold the pencil in a hand, between the toes, in the mouth or in a holder; thick crayons and big sheets are fine; nobody judges how beautiful it is"
+ },
+ "can": {
+  "what": {
+   "claim": "recognize",
+   "does": "finds what the parts share and what is different"
+  },
+  "change": {
+   "claim": "explain",
+   "does": "chooses one change for more unity or more variety"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes a picture with one thing the same and one thing changing"
+  },
+  "see": {
+   "claim": "transfer",
+   "does": "finds both in things at home and tells how"
+  }
+ },
+ "errors": {
+  "names-what-is-shared": {
+   "looks": "names something that all three share",
+   "suggests": "may have been looking for what is the same",
+   "next": "read only that word in each of the three: is it ever another one?"
+  },
+  "misses-the-difference": {
+   "looks": "thinks that all are alike",
+   "suggests": "may have read over one word",
+   "next": "go through color, size and shape one by one"
+  },
+  "sees-one-that-is-not-there": {
+   "looks": "finds a difference where there is none",
+   "suggests": "may have expected one",
+   "next": "put a finger under each of the three"
+  },
+  "goes-the-other-way": {
+   "looks": "makes a change that leads away from the wish",
+   "suggests": "may have mixed up the two words",
+   "next": "unity: more alike; variety: more different"
+  },
+  "overdoes-it": {
+   "looks": "changes everything at once",
+   "suggests": "a big change seems to be a strong one",
+   "next": "ask: what still ties it together, or what is still new?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-brings-the-variety",
+   "can": "what",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "vary",
+    "groups": {
+     "c": "the color",
+     "s": "the size",
+     "h": "the shape",
+     "n": "nothing: all are alike"
+    },
+    "items": [
+     {
+      "t": "small red triangle, small yellow triangle, small red triangle",
+      "g": "c",
+      "e": {
+       "s": "names-what-is-shared",
+       "h": "names-what-is-shared",
+       "n": "misses-the-difference"
+      }
+     },
+     {
+      "t": "small blue square, small blue square, big blue square",
+      "g": "s",
+      "e": {
+       "c": "names-what-is-shared",
+       "h": "names-what-is-shared",
+       "n": "misses-the-difference"
+      }
+     },
+     {
+      "t": "big green triangle, big green circle, big green triangle",
+      "g": "h",
+      "e": {
+       "c": "names-what-is-shared",
+       "s": "names-what-is-shared",
+       "n": "misses-the-difference"
+      }
+     },
+     {
+      "t": "big yellow square, big yellow square, big yellow square",
+      "g": "n",
+      "e": {
+       "c": "sees-one-that-is-not-there",
+       "s": "sees-one-that-is-not-there",
+       "h": "sees-one-that-is-not-there"
+      }
+     },
+     {
+      "t": "big red star, big blue star, big red star",
+      "g": "c",
+      "e": {
+       "s": "names-what-is-shared",
+       "h": "names-what-is-shared",
+       "n": "misses-the-difference"
+      }
+     },
+     {
+      "t": "small green square, big green square, big green square",
+      "g": "s",
+      "e": {
+       "c": "names-what-is-shared",
+       "h": "names-what-is-shared",
+       "n": "misses-the-difference"
+      }
+     },
+     {
+      "t": "big red square, big red triangle, big red triangle",
+      "g": "h",
+      "e": {
+       "c": "names-what-is-shared",
+       "s": "names-what-is-shared",
+       "n": "misses-the-difference"
+      }
+     },
+     {
+      "t": "big yellow star, big yellow star, big yellow star",
+      "g": "n",
+      "e": {
+       "c": "sees-one-that-is-not-there",
+       "s": "sees-one-that-is-not-there",
+       "h": "sees-one-that-is-not-there"
+      }
+     },
+     {
+      "t": "big green circle, big green circle, big blue circle",
+      "g": "c",
+      "e": {
+       "s": "names-what-is-shared",
+       "h": "names-what-is-shared",
+       "n": "misses-the-difference"
+      }
+     },
+     {
+      "t": "small yellow star, small yellow star, big yellow star",
+      "g": "s",
+      "e": {
+       "c": "names-what-is-shared",
+       "h": "names-what-is-shared",
+       "n": "misses-the-difference"
+      }
+     },
+     {
+      "t": "small yellow square, small yellow star, small yellow star",
+      "g": "h",
+      "e": {
+       "c": "names-what-is-shared",
+       "s": "names-what-is-shared",
+       "n": "misses-the-difference"
+      }
+     },
+     {
+      "t": "small blue square, small blue square, small blue square",
+      "g": "n",
+      "e": {
+       "c": "sees-one-that-is-not-there",
+       "s": "sees-one-that-is-not-there",
+       "h": "sees-one-that-is-not-there"
+      }
+     },
+     {
+      "t": "big red square, big green square, big red square",
+      "g": "c",
+      "e": {
+       "s": "names-what-is-shared",
+       "h": "names-what-is-shared",
+       "n": "misses-the-difference"
+      }
+     },
+     {
+      "t": "small green star, big green star, big green star",
+      "g": "s",
+      "e": {
+       "c": "names-what-is-shared",
+       "h": "names-what-is-shared",
+       "n": "misses-the-difference"
+      }
+     },
+     {
+      "t": "small red square, small red square, small red triangle",
+      "g": "h",
+      "e": {
+       "c": "names-what-is-shared",
+       "s": "names-what-is-shared",
+       "n": "misses-the-difference"
+      }
+     },
+     {
+      "t": "small red circle, small red circle, small red circle",
+      "g": "n",
+      "e": {
+       "c": "sees-one-that-is-not-there",
+       "s": "sees-one-that-is-not-there",
+       "h": "sees-one-that-is-not-there"
+      }
+     },
+     {
+      "t": "small yellow triangle, small yellow triangle, small blue triangle",
+      "g": "c",
+      "e": {
+       "s": "names-what-is-shared",
+       "h": "names-what-is-shared",
+       "n": "misses-the-difference"
+      }
+     },
+     {
+      "t": "big blue triangle, small blue triangle, big blue triangle",
+      "g": "s",
+      "e": {
+       "c": "names-what-is-shared",
+       "h": "names-what-is-shared",
+       "n": "misses-the-difference"
+      }
+     },
+     {
+      "t": "big blue triangle, big blue star, big blue triangle",
+      "g": "h",
+      "e": {
+       "c": "names-what-is-shared",
+       "s": "names-what-is-shared",
+       "n": "misses-the-difference"
+      }
+     },
+     {
+      "t": "small blue circle, small blue circle, small blue circle",
+      "g": "n",
+      "e": {
+       "c": "sees-one-that-is-not-there",
+       "s": "sees-one-that-is-not-there",
+       "h": "sees-one-that-is-not-there"
+      }
+     },
+     {
+      "t": "big red star, big yellow star, big yellow star",
+      "g": "c",
+      "e": {
+       "s": "names-what-is-shared",
+       "h": "names-what-is-shared",
+       "n": "misses-the-difference"
+      }
+     },
+     {
+      "t": "big blue circle, small blue circle, small blue circle",
+      "g": "s",
+      "e": {
+       "c": "names-what-is-shared",
+       "h": "names-what-is-shared",
+       "n": "misses-the-difference"
+      }
+     },
+     {
+      "t": "small blue triangle, small blue triangle, small blue circle",
+      "g": "h",
+      "e": {
+       "c": "names-what-is-shared",
+       "s": "names-what-is-shared",
+       "n": "misses-the-difference"
+      }
+     },
+     {
+      "t": "small red star, small red star, small red star",
+      "g": "n",
+      "e": {
+       "c": "sees-one-that-is-not-there",
+       "s": "sees-one-that-is-not-there",
+       "h": "sees-one-that-is-not-there"
+      }
+     },
+     {
+      "t": "big blue circle, big blue circle, big green circle",
+      "g": "c",
+      "e": {
+       "s": "names-what-is-shared",
+       "h": "names-what-is-shared",
+       "n": "misses-the-difference"
+      }
+     },
+     {
+      "t": "big blue square, small blue square, big blue square",
+      "g": "s",
+      "e": {
+       "c": "names-what-is-shared",
+       "h": "names-what-is-shared",
+       "n": "misses-the-difference"
+      }
+     },
+     {
+      "t": "small blue square, small blue circle, small blue circle",
+      "g": "h",
+      "e": {
+       "c": "names-what-is-shared",
+       "s": "names-what-is-shared",
+       "n": "misses-the-difference"
+      }
+     },
+     {
+      "t": "big blue triangle, big blue triangle, big blue triangle",
+      "g": "n",
+      "e": {
+       "c": "sees-one-that-is-not-there",
+       "s": "sees-one-that-is-not-there",
+       "h": "sees-one-that-is-not-there"
+      }
+     },
+     {
+      "t": "small red star, small green star, small green star",
+      "g": "c",
+      "e": {
+       "s": "names-what-is-shared",
+       "h": "names-what-is-shared",
+       "n": "misses-the-difference"
+      }
+     },
+     {
+      "t": "big red star, big red star, small red star",
+      "g": "s",
+      "e": {
+       "c": "names-what-is-shared",
+       "h": "names-what-is-shared",
+       "n": "misses-the-difference"
+      }
+     },
+     {
+      "t": "big yellow circle, big yellow star, big yellow star",
+      "g": "h",
+      "e": {
+       "c": "names-what-is-shared",
+       "s": "names-what-is-shared",
+       "n": "misses-the-difference"
+      }
+     },
+     {
+      "t": "big red triangle, big red triangle, big red triangle",
+      "g": "n",
+      "e": {
+       "c": "sees-one-that-is-not-there",
+       "s": "sees-one-that-is-not-there",
+       "h": "sees-one-that-is-not-there"
+      }
+     },
+     {
+      "t": "big green square, big blue square, big blue square",
+      "g": "c",
+      "e": {
+       "s": "names-what-is-shared",
+       "h": "names-what-is-shared",
+       "n": "misses-the-difference"
+      }
+     },
+     {
+      "t": "big green circle, small green circle, small green circle",
+      "g": "s",
+      "e": {
+       "c": "names-what-is-shared",
+       "h": "names-what-is-shared",
+       "n": "misses-the-difference"
+      }
+     },
+     {
+      "t": "big yellow circle, big yellow circle, big yellow triangle",
+      "g": "h",
+      "e": {
+       "c": "names-what-is-shared",
+       "s": "names-what-is-shared",
+       "n": "misses-the-difference"
+      }
+     },
+     {
+      "t": "small yellow circle, small yellow circle, small yellow circle",
+      "g": "n",
+      "e": {
+       "c": "sees-one-that-is-not-there",
+       "s": "sees-one-that-is-not-there",
+       "h": "sees-one-that-is-not-there"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-change-for-the-wish",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "wish",
+    "items": [
+     {
+      "id": "dots",
+      "show": "Twelve equal red dots. The wish: one surprise, but still one family.",
+      "a": "make one of the dots much bigger",
+      "no": {
+       "add one more equal red dot": "goes-the-other-way",
+       "swap all dots for twelve different things": "overdoes-it"
+      }
+     },
+     {
+      "id": "clips",
+      "show": "Ten cut-out things in ten colors. The wish: they should belong together.",
+      "a": "give all of them the same blue edge",
+      "no": {
+       "add an eleventh thing in a new color": "goes-the-other-way",
+       "cut each one into another shape": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "fish",
+      "show": "Eight equal fish, all swim to the right. The wish: a little story.",
+      "a": "let one of the fish turn and swim back",
+      "no": {
+       "add two more fish that swim to the right": "goes-the-other-way",
+       "turn each fish into another animal": "overdoes-it"
+      }
+     },
+     {
+      "id": "houses",
+      "show": "A street of houses, each quite different. The wish: one street, not a heap.",
+      "a": "give all of them the same kind of roof",
+      "no": {
+       "make their windows all different, too": "goes-the-other-way",
+       "draw one and the same house ten times": "overdoes-it"
+      }
+     },
+     {
+      "id": "quilt",
+      "show": "A quilt with equal gray squares. The wish: a little livelier, but still calm.",
+      "a": "make some of the squares a soft light blue",
+      "no": {
+       "sew on more squares in the same gray": "goes-the-other-way",
+       "use a new color, shape and size for each patch": "overdoes-it"
+      }
+     },
+     {
+      "id": "band",
+      "show": "A poster with five kinds of letters. The wish: it should look like one poster.",
+      "a": "use one kind of letter in two sizes",
+      "no": {
+       "add a sixth kind of letter": "goes-the-other-way",
+       "give each word its own color as well": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "trees",
+      "show": "A wood of equal straight trees. The wish: it should look more like a real wood.",
+      "a": "draw some of them thicker or bent",
+      "no": {
+       "copy the same tree once more": "goes-the-other-way",
+       "put a ship, a clock and a shoe between them": "overdoes-it"
+      }
+     },
+     {
+      "id": "cards",
+      "show": "Four birthday cards from one maker, all quite different. The wish: one sees who made them.",
+      "a": "put the same small star on each card",
+      "no": {
+       "use new paper and new pens for each": "goes-the-other-way",
+       "make all four exactly the same": "overdoes-it"
+      }
+     },
+     {
+      "id": "mask",
+      "show": "Six masks with the same face. The wish: six people of one family.",
+      "a": "give each one a mouth of its own, and keep the rest",
+      "no": {
+       "paint all six once more in the same way": "goes-the-other-way",
+       "make each from other stuff in another size and color": "overdoes-it"
+      }
+     },
+     {
+      "id": "stripes",
+      "show": "A scarf with stripes in seven colors. The wish: quieter.",
+      "a": "use only three of the seven colors",
+      "no": {
+       "add dots between the stripes": "goes-the-other-way",
+       "give each stripe its own width as well": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "calm",
+      "show": "A picture for falling asleep: ten equal soft waves. The wish: keep it calm.",
+      "a": "leave the waves just as they are now",
+      "no": {
+       "put a red lightning bolt in the middle": "goes-the-other-way",
+       "make each wave another color": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "wild",
+      "show": "A carnival picture with all sorts of colors and shapes. The wish: as wild as can be.",
+      "a": "leave it all just as it is now",
+      "no": {
+       "paint all of it in one color": "goes-the-other-way",
+       "line up all the shapes by size": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "boats",
+      "show": "Nine equal white boats in a row. The wish: one boat is the hero.",
+      "a": "paint one of the sails bright red",
+      "no": {
+       "add a tenth white boat to the row": "goes-the-other-way",
+       "swap them for a car, a hat and a fish": "overdoes-it"
+      }
+     },
+     {
+      "id": "frames",
+      "show": "Six photos on a wall, big and small, old and new. The wish: they look like one group.",
+      "a": "give all six the same kind of frame",
+      "no": {
+       "hang up two more of another size": "goes-the-other-way",
+       "hang the same photo six times": "overdoes-it"
+      }
+     },
+     {
+      "id": "tiles",
+      "show": "A floor of equal white tiles. The wish: a bit of life, but still one floor.",
+      "a": "lay a few of the tiles in pale green",
+      "no": {
+       "lay more tiles in the same white": "goes-the-other-way",
+       "use another stuff, size and color for each": "overdoes-it"
+      }
+     },
+     {
+      "id": "flock",
+      "show": "Ten birds in ten shapes and colors. The wish: one flock.",
+      "a": "let all of them fly the same way",
+      "no": {
+       "give each bird another kind of hat": "goes-the-other-way",
+       "make them all one and the same bird": "overdoes-it"
+      }
+     },
+     {
+      "id": "table",
+      "show": "Plates in five colors, and each cup is different. The wish: a calmer table.",
+      "a": "use plates and cups in one color",
+      "no": {
+       "add napkins in three new colors": "goes-the-other-way",
+       "put a different toy beside each plate": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "balloons",
+      "show": "A card with ten equal blue balloons. The wish: the eye goes to one place.",
+      "a": "paint one of the balloons yellow",
+      "no": {
+       "draw five more equal blue balloons": "goes-the-other-way",
+       "turn each balloon into another thing": "overdoes-it"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-stays-one-changes",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "same": [
+      "the shape",
+      "the color",
+      "the direction, all tilted the same way"
+     ],
+     "ch": [
+      "the size",
+      "the pattern inside",
+      "the distance from one to the next"
+     ]
+    }
+   },
+   "materials": "paper, crayons or scraps of paper and a glue stick",
+   "setup": "one thing stays the same: {same} | one thing changes: {ch}",
+   "ask": "choose something to make at least eight of: leaves, windows, fish, blots, letters | make them by your rule | lay down the crayon and look from a distance: do they belong together? where does the eye go? | now break the rule at one single place | do you like it better with or without the break? you decide | keep both, if you want to",
+   "watch": [
+    {
+     "see": "breaks the rule at a place that matters",
+     "means": "uses the difference on purpose",
+     "next": "ask: what would happen with three breaks?"
+    },
+    {
+     "see": "likes it best with no break at all",
+     "means": "calm is a choice",
+     "next": "ask: for which place would that be good?"
+    },
+    {
+     "see": "changes everything",
+     "means": "has fun",
+     "next": "ask: is there one thing that all of them share?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk for a child under 3 or one who mouths things | blunt scissors, sitting down | paints, markers and glue: washable, not for eating, with the AP seal, no warning on the label and the words \"conforms to ASTM D4236\"; no sprays"
+  },
+  {
+   "id": "what-ties-it-together",
+   "can": "see",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a blanket, a rug or a scarf"
+     },
+     {
+      "thing": "the plates and bowls on the shelf; you take them down"
+     },
+     {
+      "thing": "a page in a picture book"
+     },
+     {
+      "thing": "the shoes by the door"
+     }
+    ]
+   },
+   "materials": "nothing, or paper and pencil",
+   "setup": "look at: {thing}",
+   "ask": "what do the parts share? color, shape, size, stuff, direction, place | what is different? | cover one part with your hand: is something missing? | what would you change so that it holds together more? and so that there is more to discover? | each of you says one thing that you would leave just as it is | you may think differently about it",
+   "watch": [
+    {
+     "see": "names what is shared and what is not",
+     "means": "sees both at once",
+     "next": "ask: which of the two is stronger here?"
+    },
+    {
+     "see": "says only: it is nice",
+     "means": "a start",
+     "next": "ask: what would have to go for you to like it less?"
+    },
+    {
+     "see": "finds unity in a heap of shoes",
+     "means": "they do share something",
+     "next": "ask: what would make it one family?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-family-of-monsters",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "tie": [
+      "the same kind of eyes",
+      "the same stripes",
+      "the same two colors",
+      "the same funny hat"
+     ]
+    }
+   },
+   "materials": "paper, crayons",
+   "setup": "what ties the family together: {tie}",
+   "ask": "draw five monsters; they share this one thing, and otherwise each one is as different as you like | show them to somebody: can they tell what makes them a family? | then draw a guest who does not belong to it | what must the guest be like so that one sees it at once?",
+   "watch": [
+    {
+     "see": "the guest differs in just the one thing",
+     "means": "has found what unity hangs on",
+     "next": "ask: could the guest join the family with one change?"
+    },
+    {
+     "see": "all five are nearly the same",
+     "means": "plays it safe",
+     "next": "say: one of them is huge, one is thin as a thread"
+    },
+    {
+     "see": "asks whether it is good",
+     "means": "may want praise",
+     "next": "ask back: what do you want one to notice first?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "how much is right": "plan and taste; never scored",
+  "balance and contrast": "own pages",
+  "value and continuation as words": "too much for one page; direction and place are enough"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf",
+  "https://www.purchase.edu/live/files/3467-activity-principles-of-art-unity-and-variety"
+ ],
+ "lines": {
+  "vary": "three shapes in a row. what makes them different?",
+  "vary.c": "one color is different; size and shape are shared and hold the row together",
+  "vary.s": "one size is different; color and shape are shared and hold the row together",
+  "vary.h": "one shape is different; color and size are shared and hold the row together",
+  "vary.n": "color, size and shape are all the same: much unity, no variety",
+  "wish.dots": "somebody has a wish for a picture. which one change leads there?",
+  "wish.dots.why": "it is still a red dot, and yet it stands out",
+  "wish.clips": "somebody has a wish for a picture. which one change leads there?",
+  "wish.clips.why": "the blue edge is what they share",
+  "wish.fish": "somebody has a wish for a picture. which one change leads there?",
+  "wish.fish.why": "they are the same fish, and one goes its own way",
+  "wish.houses": "somebody has a wish for a picture. which one change leads there?",
+  "wish.houses.why": "the roofs tie them together, and each stays itself",
+  "wish.quilt": "somebody has a wish for a picture. which one change leads there?",
+  "wish.quilt.why": "the squares stay; only one thing changes",
+  "wish.band": "somebody has a wish for a picture. which one change leads there?",
+  "wish.band.why": "one kind of letter holds it together; two sizes keep it lively",
+  "wish.trees": "somebody has a wish for a picture. which one change leads there?",
+  "wish.trees.why": "they are still trees, but no two are quite alike",
+  "wish.cards": "somebody has a wish for a picture. which one change leads there?",
+  "wish.cards.why": "the star is shared, all the rest may differ",
+  "wish.mask": "somebody has a wish for a picture. which one change leads there?",
+  "wish.mask.why": "eyes and nose are shared, the mouth is new",
+  "wish.stripes": "somebody has a wish for a picture. which one change leads there?",
+  "wish.stripes.why": "fewer differences look quieter",
+  "wish.calm": "somebody has a wish for a picture. which one change leads there?",
+  "wish.calm.why": "here the sameness does the job",
+  "wish.wild": "somebody has a wish for a picture. which one change leads there?",
+  "wish.wild.why": "here the mix does the job",
+  "wish.boats": "somebody has a wish for a picture. which one change leads there?",
+  "wish.boats.why": "it is still one of the boats, and only its color is new",
+  "wish.frames": "somebody has a wish for a picture. which one change leads there?",
+  "wish.frames.why": "the frames are what they share",
+  "wish.tiles": "somebody has a wish for a picture. which one change leads there?",
+  "wish.tiles.why": "the shape and size stay, and one color is new",
+  "wish.flock": "somebody has a wish for a picture. which one change leads there?",
+  "wish.flock.why": "the direction is what they share",
+  "wish.table": "somebody has a wish for a picture. which one change leads there?",
+  "wish.table.why": "fewer differences look calmer",
+  "wish.balloons": "somebody has a wish for a picture. which one change leads there?",
+  "wish.balloons.why": "one is different, and so one looks there first"
+ }
+}

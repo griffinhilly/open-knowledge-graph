@@ -1,0 +1,904 @@
+{
+ "topic": "area-and-perimeter-problems",
+ "understand": {
+  "ask": "first ask what the thing does: does it follow the edge, or does it cover?",
+  "unit": "an edge is counted in meters, a surface in square meters: the unit tells you if you answered the right question",
+  "extra": "a story can hold numbers that you do not need",
+  "less": "a gate, a door or a flower bed is taken away at the end"
+ },
+ "can": {
+  "need": {
+   "claim": "produce",
+   "does": "finds the amount in a story, with its unit"
+  },
+  "line": {
+   "claim": "recognize",
+   "does": "picks the line that fits and leaves out a number that does not matter"
+  },
+  "shop": {
+   "claim": "transfer",
+   "does": "plans edge and surface for a toy room"
+  },
+  "fault": {
+   "claim": "explain",
+   "does": "finds out what went wrong with an order"
+  }
+ },
+ "errors": {
+  "covers-it-instead": {
+   "looks": "multiplies where the edge is wanted",
+   "suggests": "may take the first sum that comes to mind",
+   "next": "ask: does it lie along the edge, or does it cover?"
+  },
+  "goes-around-instead": {
+   "looks": "adds the sides where the surface is wanted",
+   "suggests": "may think of the edge",
+   "next": "ask: what gets covered? how many squares of 1 meter?"
+  },
+  "adds-two-sides": {
+   "looks": "adds two sides only",
+   "suggests": "may stop halfway around, or not know what to do",
+   "next": "draw the rectangle and write a number on all four sides"
+  },
+  "forgets-the-free-part": {
+   "looks": "leaves out the last step",
+   "suggests": "the first step is right",
+   "next": "read the last sentence again: what gets nothing?"
+  },
+  "adds-the-free-part": {
+   "looks": "adds the free part",
+   "suggests": "may think that one more thing means more",
+   "next": "ask: does it need more because of this part, or less?"
+  },
+  "uses-every-number": {
+   "looks": "puts every number of the story into the sum",
+   "suggests": "may think that all numbers must be used",
+   "next": "cross out the number and read again: can you still answer?"
+  }
+ },
+ "lines": {
+  "need.fence": "How much fence is needed?",
+  "need.fence.why": "a fence stands on the edge: add all four sides",
+  "need.gate": "How much fence is needed?",
+  "need.gate.why": "the fence stands on the edge: add all four sides, then take the gate away",
+  "need.lights": "How long must the string of lights be?",
+  "need.lights.why": "the lights follow the edge: add all four sides",
+  "need.carpet": "How much carpet is needed?",
+  "need.carpet.why": "carpet covers the whole floor: length times width, in square meters",
+  "need.grass": "How much grass is needed?",
+  "need.grass.why": "grass covers the whole field: length times width, in square meters",
+  "need.bed": "How much ground gets stone?",
+  "need.bed.why": "stone covers the ground: length times width, then take away the bed, which is length times width too",
+  "need.trim": "How much wood strip is needed?",
+  "need.trim.why": "the strip follows the walls: add all four, then take the door away",
+  "fit.hedge": "Which line tells how long the hedge is?",
+  "fit.hedge.why": "the hedge follows the edge: all four sides; how high it is does not matter here",
+  "fit.pool": "Which line tells how large the cover is?",
+  "fit.pool.why": "the cover lies on the top: length times width; how deep the water is does not matter",
+  "fit.ribbon": "Which line tells how long the ribbon is?",
+  "fit.ribbon.why": "the ribbon follows the edge: all four sides; how wide it is does not matter",
+  "fit.paint": "Which line tells how much wall is painted?",
+  "fit.paint.why": "paint covers the wall: length times height; how many colors does not matter"
+ },
+ "tasks": [
+  {
+   "id": "how-much-is-needed",
+   "can": "need",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "need",
+    "items": [
+     {
+      "id": "fence",
+      "show": "A garden, 7 m by 4 m, gets a fence all around.",
+      "a": "22 m",
+      "no": {
+       "28 square m": "covers-it-instead",
+       "11 m": "adds-two-sides"
+      }
+     },
+     {
+      "id": "gate",
+      "show": "A yard, 6 m by 4 m, gets a fence all around. The gate, 3 m wide, needs no fence.",
+      "a": "17 m",
+      "no": {
+       "20 m": "forgets-the-free-part",
+       "24 square m": "covers-it-instead"
+      }
+     },
+     {
+      "id": "lights",
+      "show": "Lights go along all four edges of a flat roof, 10 m by 5 m.",
+      "a": "30 m",
+      "no": {
+       "50 square m": "covers-it-instead",
+       "15 m": "adds-two-sides"
+      }
+     },
+     {
+      "id": "carpet",
+      "show": "A room, 9 m by 7 m, gets carpet from wall to wall.",
+      "a": "63 square m",
+      "no": {
+       "32 m": "goes-around-instead",
+       "16 square m": "adds-two-sides"
+      }
+     },
+     {
+      "id": "grass",
+      "show": "A field, 10 m by 5 m, is covered with new grass.",
+      "a": "50 square m",
+      "no": {
+       "30 m": "goes-around-instead",
+       "15 square m": "adds-two-sides"
+      }
+     },
+     {
+      "id": "bed",
+      "show": "A yard, 9 m by 8 m, is paved with stone. A flower bed, 3 m by 2 m, stays free.",
+      "a": "66 square m",
+      "no": {
+       "72 square m": "forgets-the-free-part",
+       "34 m": "goes-around-instead"
+      }
+     },
+     {
+      "id": "trim",
+      "show": "A strip of wood runs along the foot of all walls. The room is 7 m by 6 m. The door, 1 m wide, gets none.",
+      "a": "25 m",
+      "no": {
+       "26 m": "forgets-the-free-part",
+       "42 square m": "covers-it-instead"
+      }
+     },
+     {
+      "id": "fence",
+      "show": "A garden, 12 m by 9 m, gets a fence all around.",
+      "a": "42 m",
+      "no": {
+       "108 square m": "covers-it-instead",
+       "21 m": "adds-two-sides"
+      }
+     },
+     {
+      "id": "gate",
+      "show": "A yard, 6 m by 5 m, gets a fence all around. The gate, 3 m wide, needs no fence.",
+      "a": "19 m",
+      "no": {
+       "22 m": "forgets-the-free-part",
+       "25 m": "adds-the-free-part"
+      }
+     },
+     {
+      "id": "lights",
+      "show": "Lights go along all four edges of a flat roof, 9 m by 8 m.",
+      "a": "34 m",
+      "no": {
+       "72 square m": "covers-it-instead",
+       "17 m": "adds-two-sides"
+      }
+     },
+     {
+      "id": "carpet",
+      "show": "A room, 11 m by 3 m, gets carpet from wall to wall.",
+      "a": "33 square m",
+      "no": {
+       "28 m": "goes-around-instead",
+       "14 square m": "adds-two-sides"
+      }
+     },
+     {
+      "id": "grass",
+      "show": "A field, 9 m by 8 m, is covered with new grass.",
+      "a": "72 square m",
+      "no": {
+       "34 m": "goes-around-instead",
+       "17 square m": "adds-two-sides"
+      }
+     },
+     {
+      "id": "bed",
+      "show": "A yard, 11 m by 5 m, is paved with stone. A flower bed, 3 m by 3 m, stays free.",
+      "a": "46 square m",
+      "no": {
+       "55 square m": "forgets-the-free-part",
+       "64 square m": "adds-the-free-part"
+      }
+     },
+     {
+      "id": "trim",
+      "show": "A strip of wood runs along the foot of all walls. The room is 12 m by 6 m. The door, 1 m wide, gets none.",
+      "a": "35 m",
+      "no": {
+       "36 m": "forgets-the-free-part",
+       "72 square m": "covers-it-instead"
+      }
+     },
+     {
+      "id": "fence",
+      "show": "A garden, 11 m by 10 m, gets a fence all around.",
+      "a": "42 m",
+      "no": {
+       "110 square m": "covers-it-instead",
+       "21 m": "adds-two-sides"
+      }
+     },
+     {
+      "id": "gate",
+      "show": "A yard, 7 m by 4 m, gets a fence all around. The gate, 2 m wide, needs no fence.",
+      "a": "20 m",
+      "no": {
+       "22 m": "forgets-the-free-part",
+       "28 square m": "covers-it-instead"
+      }
+     },
+     {
+      "id": "lights",
+      "show": "Lights go along all four edges of a flat roof, 12 m by 9 m.",
+      "a": "42 m",
+      "no": {
+       "108 square m": "covers-it-instead",
+       "21 m": "adds-two-sides"
+      }
+     },
+     {
+      "id": "carpet",
+      "show": "A room, 9 m by 8 m, gets carpet from wall to wall.",
+      "a": "72 square m",
+      "no": {
+       "34 m": "goes-around-instead",
+       "17 square m": "adds-two-sides"
+      }
+     },
+     {
+      "id": "grass",
+      "show": "A field, 12 m by 10 m, is covered with new grass.",
+      "a": "120 square m",
+      "no": {
+       "44 m": "goes-around-instead",
+       "22 square m": "adds-two-sides"
+      }
+     },
+     {
+      "id": "bed",
+      "show": "A yard, 6 m by 4 m, is paved with stone. A flower bed, 2 m by 2 m, stays free.",
+      "a": "20 square m",
+      "no": {
+       "24 square m": "forgets-the-free-part",
+       "28 square m": "adds-the-free-part"
+      }
+     },
+     {
+      "id": "trim",
+      "show": "A strip of wood runs along the foot of all walls. The room is 12 m by 10 m. The door, 1 m wide, gets none.",
+      "a": "43 m",
+      "no": {
+       "44 m": "forgets-the-free-part",
+       "120 square m": "covers-it-instead"
+      }
+     },
+     {
+      "id": "fence",
+      "show": "A garden, 11 m by 4 m, gets a fence all around.",
+      "a": "30 m",
+      "no": {
+       "44 square m": "covers-it-instead",
+       "15 m": "adds-two-sides"
+      }
+     },
+     {
+      "id": "gate",
+      "show": "A yard, 8 m by 6 m, gets a fence all around. The gate, 1 m wide, needs no fence.",
+      "a": "27 m",
+      "no": {
+       "28 m": "forgets-the-free-part",
+       "29 m": "adds-the-free-part"
+      }
+     },
+     {
+      "id": "lights",
+      "show": "Lights go along all four edges of a flat roof, 12 m by 10 m.",
+      "a": "44 m",
+      "no": {
+       "120 square m": "covers-it-instead",
+       "22 m": "adds-two-sides"
+      }
+     },
+     {
+      "id": "carpet",
+      "show": "A room, 8 m by 6 m, gets carpet from wall to wall.",
+      "a": "48 square m",
+      "no": {
+       "28 m": "goes-around-instead",
+       "14 square m": "adds-two-sides"
+      }
+     },
+     {
+      "id": "grass",
+      "show": "A field, 7 m by 4 m, is covered with new grass.",
+      "a": "28 square m",
+      "no": {
+       "22 m": "goes-around-instead",
+       "11 square m": "adds-two-sides"
+      }
+     },
+     {
+      "id": "bed",
+      "show": "A yard, 6 m by 5 m, is paved with stone. A flower bed, 4 m by 4 m, stays free.",
+      "a": "14 square m",
+      "no": {
+       "30 square m": "forgets-the-free-part",
+       "22 m": "goes-around-instead"
+      }
+     },
+     {
+      "id": "trim",
+      "show": "A strip of wood runs along the foot of all walls. The room is 10 m by 7 m. The door, 1 m wide, gets none.",
+      "a": "33 m",
+      "no": {
+       "34 m": "forgets-the-free-part",
+       "70 square m": "covers-it-instead"
+      }
+     },
+     {
+      "id": "fence",
+      "show": "A garden, 12 m by 10 m, gets a fence all around.",
+      "a": "44 m",
+      "no": {
+       "120 square m": "covers-it-instead",
+       "22 m": "adds-two-sides"
+      }
+     },
+     {
+      "id": "gate",
+      "show": "A yard, 12 m by 4 m, gets a fence all around. The gate, 3 m wide, needs no fence.",
+      "a": "29 m",
+      "no": {
+       "32 m": "forgets-the-free-part",
+       "48 square m": "covers-it-instead"
+      }
+     },
+     {
+      "id": "lights",
+      "show": "Lights go along all four edges of a flat roof, 8 m by 5 m.",
+      "a": "26 m",
+      "no": {
+       "40 square m": "covers-it-instead",
+       "13 m": "adds-two-sides"
+      }
+     },
+     {
+      "id": "carpet",
+      "show": "A room, 8 m by 5 m, gets carpet from wall to wall.",
+      "a": "40 square m",
+      "no": {
+       "26 m": "goes-around-instead",
+       "13 square m": "adds-two-sides"
+      }
+     },
+     {
+      "id": "grass",
+      "show": "A field, 7 m by 6 m, is covered with new grass.",
+      "a": "42 square m",
+      "no": {
+       "26 m": "goes-around-instead",
+       "13 square m": "adds-two-sides"
+      }
+     },
+     {
+      "id": "bed",
+      "show": "A yard, 10 m by 8 m, is paved with stone. A flower bed, 4 m by 7 m, stays free.",
+      "a": "52 square m",
+      "no": {
+       "80 square m": "forgets-the-free-part",
+       "108 square m": "adds-the-free-part"
+      }
+     },
+     {
+      "id": "trim",
+      "show": "A strip of wood runs along the foot of all walls. The room is 7 m by 4 m. The door, 1 m wide, gets none.",
+      "a": "21 m",
+      "no": {
+       "22 m": "forgets-the-free-part",
+       "28 square m": "covers-it-instead"
+      }
+     },
+     {
+      "id": "fence",
+      "show": "A garden, 12 m by 4 m, gets a fence all around.",
+      "a": "32 m",
+      "no": {
+       "48 square m": "covers-it-instead",
+       "16 m": "adds-two-sides"
+      }
+     },
+     {
+      "id": "gate",
+      "show": "A yard, 8 m by 7 m, gets a fence all around. The gate, 3 m wide, needs no fence.",
+      "a": "27 m",
+      "no": {
+       "30 m": "forgets-the-free-part",
+       "56 square m": "covers-it-instead"
+      }
+     },
+     {
+      "id": "lights",
+      "show": "Lights go along all four edges of a flat roof, 11 m by 9 m.",
+      "a": "40 m",
+      "no": {
+       "99 square m": "covers-it-instead",
+       "20 m": "adds-two-sides"
+      }
+     },
+     {
+      "id": "carpet",
+      "show": "A room, 12 m by 9 m, gets carpet from wall to wall.",
+      "a": "108 square m",
+      "no": {
+       "42 m": "goes-around-instead",
+       "21 square m": "adds-two-sides"
+      }
+     },
+     {
+      "id": "grass",
+      "show": "A field, 9 m by 6 m, is covered with new grass.",
+      "a": "54 square m",
+      "no": {
+       "30 m": "goes-around-instead",
+       "15 square m": "adds-two-sides"
+      }
+     },
+     {
+      "id": "bed",
+      "show": "A yard, 10 m by 8 m, is paved with stone. A flower bed, 7 m by 3 m, stays free.",
+      "a": "59 square m",
+      "no": {
+       "80 square m": "forgets-the-free-part",
+       "36 m": "goes-around-instead"
+      }
+     },
+     {
+      "id": "trim",
+      "show": "A strip of wood runs along the foot of all walls. The room is 10 m by 6 m. The door, 1 m wide, gets none.",
+      "a": "31 m",
+      "no": {
+       "32 m": "forgets-the-free-part",
+       "60 square m": "covers-it-instead"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-number-too-many",
+   "can": "line",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "fit",
+    "items": [
+     {
+      "id": "hedge",
+      "show": "A garden is 5 m by 4 m. A hedge, 3 m high, grows on all its edges.",
+      "a": "2 × 5 + 2 × 4",
+      "no": {
+       "5 + 4 + 3": "uses-every-number",
+       "5 × 4 × 3": "uses-every-number"
+      }
+     },
+     {
+      "id": "pool",
+      "show": "A pool is 7 m by 4 m and 3 m deep. A cover lies flat on the water.",
+      "a": "7 × 4",
+      "no": {
+       "7 + 4": "adds-two-sides",
+       "(7 + 4) × 2": "goes-around-instead"
+      }
+     },
+     {
+      "id": "ribbon",
+      "show": "A cloth is 11 m by 4 m. A ribbon, 3 cm wide, is sewn along all its edges.",
+      "a": "2 × 11 + 2 × 4",
+      "no": {
+       "(11 + 4 + 3) × 2": "uses-every-number",
+       "11 × 4": "covers-it-instead"
+      }
+     },
+     {
+      "id": "paint",
+      "show": "A wall is 10 m long and 9 m high. It gets 4 different colors, side by side.",
+      "a": "10 × 9",
+      "no": {
+       "10 + 9": "adds-two-sides",
+       "(10 + 9) × 2": "goes-around-instead"
+      }
+     },
+     {
+      "id": "hedge",
+      "show": "A garden is 11 m by 7 m. A hedge, 3 m high, grows on all its edges.",
+      "a": "11 + 7 + 11 + 7",
+      "no": {
+       "11 + 7": "adds-two-sides",
+       "11 × 7": "covers-it-instead"
+      }
+     },
+     {
+      "id": "pool",
+      "show": "A pool is 6 m by 5 m and 2 m deep. A cover lies flat on the water.",
+      "a": "6 × 5",
+      "no": {
+       "(6 + 5) × 2": "goes-around-instead",
+       "2 × 6 + 2 × 5": "goes-around-instead"
+      }
+     },
+     {
+      "id": "ribbon",
+      "show": "A cloth is 8 m by 3 m. A ribbon, 4 cm wide, is sewn along all its edges.",
+      "a": "8 + 3 + 8 + 3",
+      "no": {
+       "(8 + 3 + 4) × 2": "uses-every-number",
+       "8 × 3": "covers-it-instead"
+      }
+     },
+     {
+      "id": "paint",
+      "show": "A wall is 12 m long and 6 m high. It gets 3 different colors, side by side.",
+      "a": "12 × 6",
+      "no": {
+       "12 + 6 + 3": "uses-every-number",
+       "12 + 6": "adds-two-sides"
+      }
+     },
+     {
+      "id": "hedge",
+      "show": "A garden is 10 m by 4 m. A hedge, 3 m high, grows on all its edges.",
+      "a": "(10 + 4) × 2",
+      "no": {
+       "10 + 4": "adds-two-sides",
+       "10 × 4": "covers-it-instead"
+      }
+     },
+     {
+      "id": "pool",
+      "show": "A pool is 7 m by 5 m and 3 m deep. A cover lies flat on the water.",
+      "a": "7 × 5",
+      "no": {
+       "7 + 5": "adds-two-sides",
+       "(7 + 5) × 2": "goes-around-instead"
+      }
+     },
+     {
+      "id": "ribbon",
+      "show": "A cloth is 8 m by 6 m. A ribbon, 4 cm wide, is sewn along all its edges.",
+      "a": "(8 + 6) × 2",
+      "no": {
+       "(8 + 6 + 4) × 2": "uses-every-number",
+       "8 × 6": "covers-it-instead"
+      }
+     },
+     {
+      "id": "paint",
+      "show": "A wall is 12 m long and 3 m high. It gets 4 different colors, side by side.",
+      "a": "12 × 3",
+      "no": {
+       "12 + 3": "adds-two-sides",
+       "(12 + 3) × 2": "goes-around-instead"
+      }
+     },
+     {
+      "id": "hedge",
+      "show": "A garden is 9 m by 6 m. A hedge, 2 m high, grows on all its edges.",
+      "a": "2 × 9 + 2 × 6",
+      "no": {
+       "9 + 6 + 2": "uses-every-number",
+       "9 × 6": "covers-it-instead"
+      }
+     },
+     {
+      "id": "pool",
+      "show": "A pool is 11 m by 4 m and 3 m deep. A cover lies flat on the water.",
+      "a": "11 × 4",
+      "no": {
+       "11 + 4": "adds-two-sides",
+       "(11 + 4) × 2": "goes-around-instead"
+      }
+     },
+     {
+      "id": "ribbon",
+      "show": "A cloth is 12 m by 11 m. A ribbon, 3 cm wide, is sewn along all its edges.",
+      "a": "2 × 12 + 2 × 11",
+      "no": {
+       "(12 + 11 + 3) × 2": "uses-every-number",
+       "12 × 11": "covers-it-instead"
+      }
+     },
+     {
+      "id": "paint",
+      "show": "A wall is 5 m long and 3 m high. It gets 2 different colors, side by side.",
+      "a": "5 × 3",
+      "no": {
+       "5 + 3": "adds-two-sides",
+       "(5 + 3) × 2": "goes-around-instead"
+      }
+     },
+     {
+      "id": "hedge",
+      "show": "A garden is 11 m by 5 m. A hedge, 4 m high, grows on all its edges.",
+      "a": "11 + 5 + 11 + 5",
+      "no": {
+       "11 + 5 + 4": "uses-every-number",
+       "11 × 5": "covers-it-instead"
+      }
+     },
+     {
+      "id": "pool",
+      "show": "A pool is 6 m by 4 m and 2 m deep. A cover lies flat on the water.",
+      "a": "6 × 4",
+      "no": {
+       "6 + 4": "adds-two-sides",
+       "(6 + 4) × 2": "goes-around-instead"
+      }
+     },
+     {
+      "id": "ribbon",
+      "show": "A cloth is 8 m by 7 m. A ribbon, 3 cm wide, is sewn along all its edges.",
+      "a": "8 + 7 + 8 + 7",
+      "no": {
+       "(8 + 7 + 3) × 2": "uses-every-number",
+       "8 × 7": "covers-it-instead"
+      }
+     },
+     {
+      "id": "paint",
+      "show": "A wall is 6 m long and 4 m high. It gets 2 different colors, side by side.",
+      "a": "6 × 4",
+      "no": {
+       "6 + 4": "adds-two-sides",
+       "(6 + 4) × 2": "goes-around-instead"
+      }
+     },
+     {
+      "id": "hedge",
+      "show": "A garden is 9 m by 8 m. A hedge, 3 m high, grows on all its edges.",
+      "a": "(9 + 8) × 2",
+      "no": {
+       "9 + 8 + 3": "uses-every-number",
+       "9 × 8": "covers-it-instead"
+      }
+     },
+     {
+      "id": "pool",
+      "show": "A pool is 10 m by 5 m and 4 m deep. A cover lies flat on the water.",
+      "a": "10 × 5",
+      "no": {
+       "10 + 5": "adds-two-sides",
+       "(10 + 5) × 2": "goes-around-instead"
+      }
+     },
+     {
+      "id": "ribbon",
+      "show": "A cloth is 12 m by 7 m. A ribbon, 2 cm wide, is sewn along all its edges.",
+      "a": "(12 + 7) × 2",
+      "no": {
+       "(12 + 7 + 2) × 2": "uses-every-number",
+       "12 × 7": "covers-it-instead"
+      }
+     },
+     {
+      "id": "paint",
+      "show": "A wall is 5 m long and 4 m high. It gets 2 different colors, side by side.",
+      "a": "5 × 4",
+      "no": {
+       "5 + 4": "adds-two-sides",
+       "(5 + 4) × 2": "goes-around-instead"
+      }
+     },
+     {
+      "id": "hedge",
+      "show": "A garden is 7 m by 3 m. A hedge, 2 m high, grows on all its edges.",
+      "a": "2 × 7 + 2 × 3",
+      "no": {
+       "7 + 3 + 2": "uses-every-number",
+       "7 × 3": "covers-it-instead"
+      }
+     },
+     {
+      "id": "pool",
+      "show": "A pool is 12 m by 10 m and 2 m deep. A cover lies flat on the water.",
+      "a": "12 × 10",
+      "no": {
+       "12 + 10": "adds-two-sides",
+       "(12 + 10) × 2": "goes-around-instead"
+      }
+     },
+     {
+      "id": "ribbon",
+      "show": "A cloth is 10 m by 6 m. A ribbon, 4 cm wide, is sewn along all its edges.",
+      "a": "2 × 10 + 2 × 6",
+      "no": {
+       "(10 + 6 + 4) × 2": "uses-every-number",
+       "10 × 6": "covers-it-instead"
+      }
+     },
+     {
+      "id": "paint",
+      "show": "A wall is 7 m long and 3 m high. It gets 2 different colors, side by side.",
+      "a": "7 × 3",
+      "no": {
+       "7 + 3": "adds-two-sides",
+       "(7 + 3) × 2": "goes-around-instead"
+      }
+     },
+     {
+      "id": "hedge",
+      "show": "A garden is 7 m by 5 m. A hedge, 2 m high, grows on all its edges.",
+      "a": "7 + 5 + 7 + 5",
+      "no": {
+       "7 + 5 + 2": "uses-every-number",
+       "7 × 5": "covers-it-instead"
+      }
+     },
+     {
+      "id": "pool",
+      "show": "A pool is 9 m by 6 m and 3 m deep. A cover lies flat on the water.",
+      "a": "9 × 6",
+      "no": {
+       "9 + 6": "adds-two-sides",
+       "(9 + 6) × 2": "goes-around-instead"
+      }
+     },
+     {
+      "id": "ribbon",
+      "show": "A cloth is 9 m by 8 m. A ribbon, 2 cm wide, is sewn along all its edges.",
+      "a": "9 + 8 + 9 + 8",
+      "no": {
+       "(9 + 8 + 2) × 2": "uses-every-number",
+       "9 × 8": "covers-it-instead"
+      }
+     },
+     {
+      "id": "paint",
+      "show": "A wall is 6 m long and 4 m high. It gets 3 different colors, side by side.",
+      "a": "6 × 4",
+      "no": {
+       "6 + 4": "adds-two-sides",
+       "(6 + 4) × 2": "goes-around-instead"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "a-room-for-a-toy",
+   "can": "shop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "40 cm by 30 cm",
+      "p": "140 cm",
+      "a": "1,200 square cm",
+      "d": "10 cm",
+      "e": "130 cm"
+     },
+     {
+      "r": "36 cm by 24 cm",
+      "p": "120 cm",
+      "a": "864 square cm",
+      "d": "8 cm",
+      "e": "112 cm"
+     },
+     {
+      "r": "30 cm by 20 cm",
+      "p": "100 cm",
+      "a": "600 square cm",
+      "d": "5 cm",
+      "e": "95 cm"
+     }
+    ]
+   },
+   "materials": "a large sheet of paper | ruler | colored paper or old wrapping paper | string or a paper strip | glue | blunt scissors",
+   "setup": "child draws the floor of a room for a toy: {r}, with a door {d} wide",
+   "ask": "ask before cutting: what do you need for the carpet, and what for the strip along the walls? write a shopping list, number and unit | answer: carpet {a}; walls {p} around, less the door: {e} | child cuts both and tries them | ask: did you buy enough? what was too much?",
+   "watch": [
+    {
+     "see": "writes square cm for one and cm for the other",
+     "means": "keeps the two apart",
+     "next": "ask: what would happen if you read the units the wrong way round in the shop?"
+    },
+    {
+     "see": "uses one number for both",
+     "means": "may not see two questions",
+     "next": "lay a finger on the wall line, then a flat hand on the floor"
+    },
+    {
+     "see": "forgets the door",
+     "means": "easy to miss",
+     "next": "put the strip down and look at the door"
+    },
+    {
+     "see": "cuts a carpet that is too small in one direction",
+     "means": "the number can be right and the shape wrong",
+     "next": "ask: is it the same space, cut in another shape?"
+    }
+   ],
+   "safety": "string never around a neck; put it away after | blunt scissors, used sitting down"
+  },
+  {
+   "id": "the-wrong-order",
+   "can": "fault",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a room 5 m by 4 m needs a strip along the walls; Ben ordered 20 m",
+      "a": "it needs 18 m; 20 is the floor, 5 times 4, in square meters",
+      "n": "2 m are left over: a small mistake that could go unnoticed"
+     },
+     {
+      "s": "a floor 8 m by 5 m needs carpet; Ana ordered 26 square m",
+      "a": "it needs 40 square m; 26 is the way around",
+      "n": "14 square m are missing"
+     },
+     {
+      "s": "a garden 9 m by 6 m needs a fence; Lin ordered 15 m",
+      "a": "it needs 30 m; 15 is one long and one short side",
+      "n": "half of the fence is missing"
+     },
+     {
+      "s": "a wall 6 m long and 3 m high gets paint; Tom ordered paint for 18 square m",
+      "a": "right: 6 times 3 is 18",
+      "n": "nothing is missing"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "read it out: {s}",
+   "ask": "ask: is the order right? what does this number really tell? | make a small drawing | answer: {a} | ask: what would happen on the day it arrives? | {n} | then: what could you ask yourself next time, before you order?",
+   "watch": [
+    {
+     "see": "finds what the wrong number stands for",
+     "means": "reads the mistake, not only the answer",
+     "next": "ask: which question would that number answer?"
+    },
+    {
+     "see": "works out the right number only",
+     "means": "half of the job",
+     "next": "ask: where could the other number have come from?"
+    },
+    {
+     "see": "says a right order is wrong",
+     "means": "may expect a mistake each time",
+     "next": "ask: how could you show that it is right?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "jobs without numbers": "perimeter-finding-3rd",
+  "same edge, other space": "area-and-perimeter-relationship-3rd"
+ },
+ "sources": [
+  "https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=57309&section=3"
+ ]
+}

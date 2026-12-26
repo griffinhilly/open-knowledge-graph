@@ -1,0 +1,211 @@
+{
+ "title": "What a magnet pulls",
+ "intro": "Your child is learning which things a magnet pulls, and what a test with a magnet can and cannot tell.",
+ "errors": {
+  "other-guess": {
+   "means": "This may be a guess, or a word that is new to your child.",
+   "next": "Ask, \"Which words in the story helped you?\""
+  },
+  "all-metals": {
+   "means": "The best known metal is steel, and your child may think every metal is pulled.",
+   "next": "Ask, \"What does a magnet do with kitchen foil?\""
+  },
+  "misses-iron": {
+   "means": "Steel, cast iron or paint hide the name, and your child may miss that there is iron in it.",
+   "next": "Ask, \"What is steel mostly made of?\""
+  },
+  "sure-too-soon": {
+   "means": "The thing looks like one your child knows, so it seems sure without a test.",
+   "next": "Ask, \"Which two metals could it be made of?\""
+  },
+  "test-everything": {
+   "means": "Your child is being careful, which is good, though here the material settles it.",
+   "next": "Ask, \"Does it say what it is made of?\""
+  },
+  "name-fools": {
+   "means": "Names such as tin can or nickel sound like the answer.",
+   "next": "Ask, \"What is it really made of?\""
+  },
+  "not-metal": {
+   "means": "Your child may be thinking of weight or of glue.",
+   "next": "Ask, \"Is there any metal in it?\""
+  },
+  "big-magnet": {
+   "means": "A bigger magnet does pull harder on iron, and your child may think it pulls other materials too.",
+   "next": "Ask, \"Would ten magnets pull a wooden spoon?\""
+  }
+ },
+ "tasks": {
+  "pulled-not-or-test-it": {
+   "title": "Pulled, not or test?",
+   "about": "This checks whether your child can say what a magnet pulls, and when only a test can tell."
+  },
+  "what-does-the-magnet-tell": {
+   "title": "What does it tell?",
+   "about": "This checks whether your child can draw the right conclusion from a magnet test."
+  },
+  "hidden-metal": {
+   "title": "Hidden metal",
+   "materials": "You need one magnet in one piece, too big to swallow, four equal envelopes, {things}, a pencil and paper.",
+   "setup": "Put one thing flat into each envelope, seal it and number it. Keep a secret list. Your child may not press, bend or shake them.",
+   "say": "Ask, \"Which envelopes hold something with iron in it? How can you find out without opening?\" Your child moves the magnet slowly along the outside and writes yes or no. Open them and compare. Answer: {ans}. Ask, \"What does a no tell you?\" Only that it is not plain iron or steel that magnets pull. It can still be metal.",
+   "watch": [
+    {
+     "see": "Says a no can still be metal.",
+     "means": "Your child reads the test rightly.",
+     "next": "Ask, \"How could you tell foil from paper, then?\""
+    },
+    {
+     "see": "Feels with the fingers first.",
+     "means": "That is clever, and another test.",
+     "next": "Say, \"Today the magnet alone.\""
+    },
+    {
+     "see": "Finds nothing where the clip is.",
+     "means": "There is too much paper, or the magnet is weak.",
+     "next": "Go more slowly, or use a thinner envelope."
+    },
+    {
+     "see": "Says all metals will be found.",
+     "means": "This is the usual idea.",
+     "next": "Open the one with foil and test it bare."
+    }
+   ],
+   "safety": "Small magnets are dangerous when swallowed: two or more can pull together through the gut and tear it. Use only magnets too big to swallow, in one piece, with nothing that can come loose. Never use magnet balls or a magnet out of a broken toy. Count them before and after, then put them out of reach. A magnet swallowed, or maybe swallowed, even one: emergency room at once, do not wait for signs. Say there that it may be a magnet. Give nothing to eat or drink, and do not make your child vomit. Poison Help: 1-800-222-1222. Call 911 if your child has trouble breathing. Keep magnets away from a pacemaker or other medical device, and from bank cards. Keep the magnet off phones, screens and watches. Clips and coins are a choking risk for a child under 3 or one who mouths things, so count them before and after."
+  },
+  "sure-or-test": {
+   "title": "Sure or test?",
+   "materials": "You need one magnet in one piece, too big to swallow, and {place}.",
+   "setup": "Draw three columns: surely yes, surely no, must test.",
+   "say": "Say, \"Do not test yet. Put each thing into a column and say why.\" Then test all of them. Ask, \"Was a sure one wrong? What fooled you?\" A hint: {hint}. Ask, \"Which things look alike and still do different things?\"",
+   "watch": [
+    {
+     "see": "Puts most metal things under must test.",
+     "means": "Your child has learned that looks do not settle it.",
+     "next": "Ask, \"Which ones can you be sure about, and why?\""
+    },
+    {
+     "see": "Puts all metal under yes.",
+     "means": "This is the usual idea.",
+     "next": "Test foil or a penny first."
+    },
+    {
+     "see": "Sees a spoon pulled at the handle and hardly at the bowl.",
+     "means": "The shape and working of the steel can change it.",
+     "next": "Write down both."
+    },
+    {
+     "see": "Is upset about a wrong bet.",
+     "means": "Bets are there to be tested.",
+     "next": "Say, \"The wrong ones teach us most.\""
+    }
+   ],
+   "safety": "Small magnets are dangerous when swallowed: two or more can pull together through the gut and tear it. Use only magnets too big to swallow, in one piece, with nothing that can come loose. Never use magnet balls or a magnet out of a broken toy. Count them before and after, then put them out of reach. A magnet swallowed, or maybe swallowed, even one: emergency room at once, do not wait for signs. Say there that it may be a magnet. Give nothing to eat or drink, and do not make your child vomit. Poison Help: 1-800-222-1222. Call 911 if your child has trouble breathing. Keep magnets away from a pacemaker or other medical device, and from bank cards. Keep the magnet off phones, screens and watches. No knives, tools or cans with sharp rims, nothing that is plugged in and nothing from a hot stove. Coins, keys and other little things are a choking risk for a child under 3 or one who mouths things, so count them before and after."
+  },
+  "mend-the-magnet-rule": {
+   "title": "Mend the magnet rule",
+   "materials": "You need one magnet in one piece, too big to swallow, and {need}.",
+   "setup": "Read it out: \"{claim}\"",
+   "say": "Ask, \"Is that right? Find one test that breaks the rule.\" Do the test with {need}. Then write the rule so that it is true. One good answer: {good}.",
+   "watch": [
+    {
+     "see": "Finds a thing that breaks the rule.",
+     "means": "One case against is enough.",
+     "next": "Ask, \"Does your new rule stand all our tests?\""
+    },
+    {
+     "see": "Says it worked with a spoon.",
+     "means": "One case for it does not make a rule.",
+     "next": "Ask, \"What would show that it is wrong?\""
+    },
+    {
+     "see": "Makes the rule so careful that it says nothing.",
+     "means": "That is a nice try.",
+     "next": "Ask, \"What does it tell us about a nail?\""
+    },
+    {
+     "see": "Is stuck.",
+     "means": "Your child does not know where to look.",
+     "next": "Point at the test things and say, \"One of these breaks it.\""
+    }
+   ],
+   "safety": "Small magnets are dangerous when swallowed: two or more can pull together through the gut and tear it. Use only magnets too big to swallow, in one piece, with nothing that can come loose. Never use magnet balls or a magnet out of a broken toy. Count them before and after, then put them out of reach. A magnet swallowed, or maybe swallowed, even one: emergency room at once, do not wait for signs. Say there that it may be a magnet. Give nothing to eat or drink, and do not make your child vomit. Poison Help: 1-800-222-1222. Call 911 if your child has trouble breathing. Keep magnets away from a pacemaker or other medical device, and from bank cards. Keep the magnet off phones, screens and watches. Clips and coins are a choking risk for a child under 3 or one who mouths things, so count them before and after."
+  }
+ },
+ "lines": {
+  "mgm": "You know only what is written here. Will a magnet pull it? Tap one. Then tap the check mark.",
+  "mgm.y": "It is iron, or steel that magnets pull, or nickel or cobalt.",
+  "mgm.n": "There is no iron, nickel or cobalt in it that a magnet could pull.",
+  "mgm.t": "It could be made of a metal that is pulled or of one that is not.",
+  "mgm.r1": "Nickel is one of the three metals that are pulled.",
+  "mgm.r2": "Cobalt is one of the three metals that are pulled.",
+  "mgm.r3": "Cast iron is mostly iron.",
+  "mgm.r4": "The pull goes through paint.",
+  "mgm.r5": "The pull goes through paper.",
+  "mgm.r6": "The pull goes through plastic.",
+  "mgm.r7": "Under the rust there is iron.",
+  "mgm.r8": "Unlike poles pull each other. The free magnet turns until they meet.",
+  "mgm.r9": "Brass is copper and zinc.",
+  "mgm.r10": "Three quarters of it is copper. Mixed like that, the nickel is not pulled.",
+  "mgm.r11": "It is zinc with a thin copper coat.",
+  "mgm.r12": "Some stainless steel is pulled, some is not.",
+  "mgm.r13": "Food cans are often steel, drink cans often aluminum.",
+  "mgm.r14": "Some coins are steel inside, others copper.",
+  "mgm.r15": "Keys can be brass with a coat, or steel.",
+  "mgm.r16": "Zippers can be brass, aluminum, steel or plastic.",
+  "mgm.r17": "Some stainless steel is pulled, some is not.",
+  "mgm.r18": "Buttons can be steel, zinc or aluminum.",
+  "mgm.r19": "Rulers can be steel or aluminum.",
+  "mgm.r20": "The body can be steel or zinc.",
+  "mgm.r21": "Under the color there can be steel, brass or zinc.",
+  "mgm.r22": "Jar lids are mostly steel, yogurt lids mostly aluminum.",
+  "tel.sticks": "What do you know now? Tap one. Then tap the check mark.",
+  "tel.sticks.why": "Only these three common metals are pulled. The test does not say how much.",
+  "tel.not": "What could it be? Tap one. Then tap the check mark.",
+  "tel.not.why": "Many metals are not pulled either, so it could still be metal.",
+  "tel.cans": "What are they? Tap one. Then tap the check mark.",
+  "tel.cans.why": "Recycling plants use this to part steel cans from aluminum cans.",
+  "tel.nickel": "Why not? Tap one. Then tap the check mark.",
+  "tel.nickel.why": "One part nickel in three parts copper is no longer pulled.",
+  "tel.tin": "How can that be? Tap one. Then tap the check mark.",
+  "tel.tin.why": "The name comes from the very thin tin coat. Underneath is steel.",
+  "tel.big": "What will he see? Tap one. Then tap the check mark.",
+  "tel.big.why": "The material decides, not the size of the magnet.",
+  "tel.glue": "What shows that it has not? Tap one. Then tap the check mark.",
+  "tel.glue.why": "Glue has to touch. A magnet pulls through paper and across a gap.",
+  "tel.paint": "How can you find out? Tap one. Then tap the check mark.",
+  "tel.paint.why": "The pull goes through paint. If it holds, there is iron below.",
+  "tel.fork": "What does that show? Tap one. Then tap the check mark.",
+  "tel.fork.why": "Stainless steel is an alloy. Some recipes are pulled and some are not.",
+  "tel.most": "How many of them does a magnet pull? Tap one. Then tap the check mark.",
+  "tel.most.why": "Iron, nickel and cobalt. Most metals are not pulled.",
+  "tel.bridge": "What is likely? Tap one. Then tap the check mark.",
+  "tel.bridge.why": "The magnet tells you where iron is and where not.",
+  "tel.sand": "What is in the grains? Tap one. Then tap the check mark.",
+  "tel.sand.why": "Some sand has grains with iron in them.",
+  "tel.gold": "What do you know? Tap one. Then tap the check mark.",
+  "tel.gold.why": "Gold is not pulled, so there must be some iron, nickel or cobalt in it.",
+  "tel.gold2": "Is that a proof? Tap one. Then tap the check mark.",
+  "tel.gold2.why": "The test can rule gold out, but it cannot prove it.",
+  "tel.wood": "What is the best guess? Tap one. Then tap the check mark.",
+  "tel.wood.why": "Wood is never pulled. There must be iron near the surface.",
+  "tel.screw": "What is the best guess? Tap one. Then tap the check mark.",
+  "tel.screw.why": "Brass is copper and zinc, and it is not pulled.",
+  "tel.locker": "What do you know about the locker? Tap one. Then tap the check mark.",
+  "tel.locker.why": "The pull goes through paper and paint.",
+  "tel.spoons": "What do you say? Tap one. Then tap the check mark.",
+  "tel.spoons.why": "Spoons can be steel, silver, wood or plastic.",
+  "tel.gap": "What holds the clip up? Tap one. Then tap the check mark.",
+  "tel.gap.why": "A magnet pulls without touching.",
+  "tel.bar": "What do you say? Tap one. Then tap the check mark.",
+  "tel.bar.why": "Three common metals are pulled, and so is most steel.",
+  "tel.washer": "What does it move? Tap one. Then tap the check mark.",
+  "tel.washer.why": "A penny is zinc and copper. The pull goes through paper.",
+  "tel.letter": "Why does it hold? Tap one. Then tap the check mark.",
+  "tel.letter.why": "Plastic is not pulled. The magnet pulls the steel.",
+  "tel.strong": "What happens? Tap one. Then tap the check mark.",
+  "tel.strong.why": "A stronger magnet pulls iron harder. It does not pull more materials.",
+  "tel.nothing": "What do you say? Tap one. Then tap the check mark.",
+  "tel.nothing.why": "Most metals are not pulled."
+ }
+}

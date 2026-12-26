@@ -1,0 +1,965 @@
+{
+ "topic": "fractions-of-a-set-3rd",
+ "understand": {
+  "back": "if 1/4 of a set is 5 things, the whole set is 4 groups of 5",
+  "name": "6 of 24 is 1/4, because 24 is 4 groups of 6",
+  "group": "one part of a set is a group, not one thing",
+  "divide": "1/4 of a set is the set divided by 4"
+ },
+ "can": {
+  "whole": {
+   "claim": "recognize",
+   "does": "finds the whole set when one part of it is known"
+  },
+  "name": {
+   "claim": "recognize",
+   "does": "names the part of a set that is red"
+  },
+  "bag": {
+   "claim": "explain",
+   "does": "works out how many are hidden, and tells how"
+  },
+  "story": {
+   "claim": "produce",
+   "does": "makes up a question of this kind"
+  }
+ },
+ "errors": {
+  "compares-the-two-parts": {
+   "looks": "writes 2/4 when 2 parts of 6 are meant",
+   "suggests": "may set one kind of part against the other kind",
+   "next": "count all the parts: that is the bottom number"
+  },
+  "forgets-the-top-number": {
+   "looks": "treats 2/3 as if it were 1/3",
+   "suggests": "may use the bottom number only",
+   "next": "ask: how many groups lie here? how many are in one group?"
+  },
+  "adds-instead": {
+   "looks": "adds the bottom number",
+   "suggests": "may know the numbers, not what to do with them",
+   "next": "draw as many circles as the bottom number says and fill in what you know"
+  },
+  "gives-the-hidden-part": {
+   "looks": "gives the things that are hidden, not the whole set",
+   "suggests": "may have missed the word all",
+   "next": "ask: and with the ones that you can see?"
+  },
+  "one-group-off": {
+   "looks": "has one group too many or too few",
+   "suggests": "may have lost count of the groups",
+   "next": "draw the groups and count them"
+  },
+  "takes-the-count-as-the-bottom": {
+   "looks": "says 1/6 because 6 are red",
+   "suggests": "may put the number of things under the 1",
+   "next": "ask: how many groups of that size are in the set?"
+  },
+  "gives-the-other-part": {
+   "looks": "names the part that is not red",
+   "suggests": "may have taken the wrong pile",
+   "next": "ask: which ones do we want?"
+  },
+  "takes-the-group-size-as-the-bottom": {
+   "looks": "puts the size of a group below",
+   "suggests": "may mix up how many groups and how many in a group",
+   "next": "draw the groups: how many are there?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-many-in-the-whole-set",
+   "can": "whole",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "bag",
+    "items": [
+     {
+      "id": "whole",
+      "show": "3 cards, that is 1/6 of the set, lie on the table. The rest are in the box.",
+      "a": "18",
+      "no": {
+       "15": "gives-the-hidden-part",
+       "21": "one-group-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "8 stickers, that is 1/4 of the set, lie on the table. The rest are in the box.",
+      "a": "32",
+      "no": {
+       "12": "adds-instead",
+       "24": "gives-the-hidden-part"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "3 buttons, that is 1/8 of the set, are in the open. The rest are hidden in a bag.",
+      "a": "24",
+      "no": {
+       "21": "gives-the-hidden-part",
+       "27": "one-group-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "14 buttons, that is 2/3 of the set, lie on the table. The rest are in the box.",
+      "a": "21",
+      "no": {
+       "42": "forgets-the-top-number",
+       "28": "one-group-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "6 buttons, that is 1/5 of the set, are in the open. The rest are hidden in a bag.",
+      "a": "30",
+      "no": {
+       "11": "adds-instead",
+       "24": "gives-the-hidden-part"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "7 shells, that is 1/2 of the set, are in the open. The rest are hidden in a bag.",
+      "a": "14",
+      "no": {
+       "9": "adds-instead",
+       "21": "one-group-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "8 cards, that is 1/5 of the set, are in the open. The rest are hidden in a bag.",
+      "a": "40",
+      "no": {
+       "13": "adds-instead",
+       "32": "gives-the-hidden-part"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "5 cards, that is 1/7 of the set, are in the open. The rest are hidden in a bag.",
+      "a": "35",
+      "no": {
+       "12": "adds-instead",
+       "40": "one-group-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "21 buttons, that is 3/4 of the set, lie on the table. The rest are in the box.",
+      "a": "28",
+      "no": {
+       "84": "forgets-the-top-number",
+       "35": "one-group-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "21 cards, that is 3/7 of the set, lie on the table. The rest are in the box.",
+      "a": "49",
+      "no": {
+       "147": "forgets-the-top-number",
+       "56": "one-group-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "6 marbles, that is 3/5 of the set, are in the open. The rest are hidden in a bag.",
+      "a": "10",
+      "no": {
+       "11": "adds-instead",
+       "12": "one-group-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "5 buttons, that is 1/2 of the set, lie on the table. The rest are in the box.",
+      "a": "10",
+      "no": {
+       "7": "adds-instead",
+       "15": "one-group-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "6 buttons, that is 2/7 of the set, lie on the table. The rest are in the box.",
+      "a": "21",
+      "no": {
+       "13": "adds-instead",
+       "15": "gives-the-hidden-part"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "9 marbles, that is 3/7 of the set, lie on the table. The rest are in the box.",
+      "a": "21",
+      "no": {
+       "16": "adds-instead",
+       "24": "one-group-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "4 shells, that is 1/5 of the set, lie on the table. The rest are in the box.",
+      "a": "20",
+      "no": {
+       "9": "adds-instead",
+       "16": "gives-the-hidden-part"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "6 marbles, that is 1/7 of the set, are in the open. The rest are hidden in a bag.",
+      "a": "42",
+      "no": {
+       "13": "adds-instead",
+       "48": "one-group-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "10 stickers, that is 2/3 of the set, are in the open. The rest are hidden in a bag.",
+      "a": "15",
+      "no": {
+       "30": "forgets-the-top-number",
+       "20": "one-group-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "6 cards, that is 3/7 of the set, lie on the table. The rest are in the box.",
+      "a": "14",
+      "no": {
+       "42": "forgets-the-top-number",
+       "16": "one-group-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "5 stickers, that is 1/3 of the set, are in the open. The rest are hidden in a bag.",
+      "a": "15",
+      "no": {
+       "10": "gives-the-hidden-part",
+       "20": "one-group-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "6 marbles, that is 3/4 of the set, are in the open. The rest are hidden in a bag.",
+      "a": "8",
+      "no": {
+       "10": "adds-instead",
+       "24": "forgets-the-top-number"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "3 marbles, that is 1/5 of the set, lie on the table. The rest are in the box.",
+      "a": "15",
+      "no": {
+       "8": "adds-instead",
+       "12": "gives-the-hidden-part"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "4 shells, that is 2/5 of the set, are in the open. The rest are hidden in a bag.",
+      "a": "10",
+      "no": {
+       "20": "forgets-the-top-number",
+       "12": "one-group-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "4 shells, that is 2/7 of the set, lie on the table. The rest are in the box.",
+      "a": "14",
+      "no": {
+       "28": "forgets-the-top-number",
+       "11": "adds-instead"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "9 shells, that is 3/5 of the set, lie on the table. The rest are in the box.",
+      "a": "15",
+      "no": {
+       "45": "forgets-the-top-number",
+       "18": "one-group-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "12 buttons, that is 3/4 of the set, are in the open. The rest are hidden in a bag.",
+      "a": "16",
+      "no": {
+       "4": "gives-the-hidden-part",
+       "20": "one-group-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "9 cards, that is 3/8 of the set, are in the open. The rest are hidden in a bag.",
+      "a": "24",
+      "no": {
+       "72": "forgets-the-top-number",
+       "27": "one-group-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "12 buttons, that is 2/7 of the set, lie on the table. The rest are in the box.",
+      "a": "42",
+      "no": {
+       "19": "adds-instead",
+       "30": "gives-the-hidden-part"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "6 shells, that is 3/8 of the set, lie on the table. The rest are in the box.",
+      "a": "16",
+      "no": {
+       "14": "adds-instead",
+       "10": "gives-the-hidden-part"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "6 buttons, that is 2/5 of the set, lie on the table. The rest are in the box.",
+      "a": "15",
+      "no": {
+       "30": "forgets-the-top-number",
+       "9": "gives-the-hidden-part"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "5 stickers, that is 1/6 of the set, lie on the table. The rest are in the box.",
+      "a": "30",
+      "no": {
+       "25": "gives-the-hidden-part",
+       "35": "one-group-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "21 shells, that is 3/5 of the set, lie on the table. The rest are in the box.",
+      "a": "35",
+      "no": {
+       "105": "forgets-the-top-number",
+       "42": "one-group-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "15 buttons, that is 3/7 of the set, are in the open. The rest are hidden in a bag.",
+      "a": "35",
+      "no": {
+       "22": "adds-instead",
+       "20": "gives-the-hidden-part"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "12 shells, that is 2/3 of the set, are in the open. The rest are hidden in a bag.",
+      "a": "18",
+      "no": {
+       "36": "forgets-the-top-number",
+       "24": "one-group-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "4 shells, that is 1/7 of the set, are in the open. The rest are hidden in a bag.",
+      "a": "28",
+      "no": {
+       "11": "adds-instead",
+       "24": "gives-the-hidden-part"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "12 cards, that is 2/5 of the set, lie on the table. The rest are in the box.",
+      "a": "30",
+      "no": {
+       "18": "gives-the-hidden-part",
+       "36": "one-group-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "15 buttons, that is 3/5 of the set, lie on the table. The rest are in the box.",
+      "a": "25",
+      "no": {
+       "75": "forgets-the-top-number",
+       "30": "one-group-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "2 shells, that is 1/4 of the set, lie on the table. The rest are in the box.",
+      "a": "8",
+      "no": {
+       "6": "adds-instead",
+       "10": "one-group-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "16 shells, that is 2/3 of the set, are in the open. The rest are hidden in a bag.",
+      "a": "24",
+      "no": {
+       "19": "adds-instead",
+       "32": "one-group-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "24 marbles, that is 3/7 of the set, are in the open. The rest are hidden in a bag.",
+      "a": "56",
+      "no": {
+       "168": "forgets-the-top-number",
+       "64": "one-group-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "15 buttons, that is 3/8 of the set, lie on the table. The rest are in the box.",
+      "a": "40",
+      "no": {
+       "23": "adds-instead",
+       "45": "one-group-off"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-part-is-red",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "part",
+    "items": [
+     {
+      "id": "red",
+      "show": "There are 20 buttons. 15 of them are red.",
+      "a": "3/4",
+      "no": {
+       "3/1": "compares-the-two-parts",
+       "1/5": "takes-the-group-size-as-the-bottom"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 14 stickers. 4 of them are red.",
+      "a": "2/7",
+      "no": {
+       "2/5": "compares-the-two-parts",
+       "5/7": "gives-the-other-part"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 15 marbles. 5 of them are red.",
+      "a": "1/3",
+      "no": {
+       "1/5": "takes-the-count-as-the-bottom",
+       "1/2": "compares-the-two-parts"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 16 buttons. 4 of them are red.",
+      "a": "1/4",
+      "no": {
+       "1/3": "compares-the-two-parts",
+       "3/4": "gives-the-other-part"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 28 shells. 12 of them are red.",
+      "a": "3/7",
+      "no": {
+       "1/12": "takes-the-count-as-the-bottom",
+       "1/4": "takes-the-group-size-as-the-bottom"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 32 marbles. 28 of them are red.",
+      "a": "7/8",
+      "no": {
+       "1/28": "takes-the-count-as-the-bottom",
+       "1/4": "takes-the-group-size-as-the-bottom"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 10 cards. 2 of them are red.",
+      "a": "1/5",
+      "no": {
+       "1/4": "compares-the-two-parts",
+       "4/5": "gives-the-other-part"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 21 stickers. 9 of them are red.",
+      "a": "3/7",
+      "no": {
+       "3/4": "compares-the-two-parts",
+       "1/3": "takes-the-group-size-as-the-bottom"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 40 marbles. 15 of them are red.",
+      "a": "3/8",
+      "no": {
+       "1/15": "takes-the-count-as-the-bottom",
+       "1/5": "takes-the-group-size-as-the-bottom"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 6 stickers. 4 of them are red.",
+      "a": "2/3",
+      "no": {
+       "2/1": "compares-the-two-parts",
+       "1/3": "gives-the-other-part"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 28 cards. 16 of them are red.",
+      "a": "4/7",
+      "no": {
+       "1/16": "takes-the-count-as-the-bottom",
+       "3/7": "gives-the-other-part"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 32 cards. 20 of them are red.",
+      "a": "5/8",
+      "no": {
+       "5/3": "compares-the-two-parts",
+       "1/4": "takes-the-group-size-as-the-bottom"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 30 buttons. 5 of them are red.",
+      "a": "1/6",
+      "no": {
+       "1/5": "takes-the-count-as-the-bottom",
+       "5/6": "gives-the-other-part"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 10 marbles. 4 of them are red.",
+      "a": "2/5",
+      "no": {
+       "2/3": "compares-the-two-parts",
+       "1/2": "takes-the-group-size-as-the-bottom"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 40 marbles. 25 of them are red.",
+      "a": "5/8",
+      "no": {
+       "1/25": "takes-the-count-as-the-bottom",
+       "1/5": "takes-the-group-size-as-the-bottom"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 32 buttons. 12 of them are red.",
+      "a": "3/8",
+      "no": {
+       "3/5": "compares-the-two-parts",
+       "5/8": "gives-the-other-part"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 16 buttons. 14 of them are red.",
+      "a": "7/8",
+      "no": {
+       "7/1": "compares-the-two-parts",
+       "1/8": "gives-the-other-part"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 24 marbles. 21 of them are red.",
+      "a": "7/8",
+      "no": {
+       "1/21": "takes-the-count-as-the-bottom",
+       "1/3": "takes-the-group-size-as-the-bottom"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 18 stickers. 15 of them are red.",
+      "a": "5/6",
+      "no": {
+       "1/15": "takes-the-count-as-the-bottom",
+       "1/3": "takes-the-group-size-as-the-bottom"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 21 buttons. 15 of them are red.",
+      "a": "5/7",
+      "no": {
+       "5/2": "compares-the-two-parts",
+       "1/3": "takes-the-group-size-as-the-bottom"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 32 cards. 4 of them are red.",
+      "a": "1/8",
+      "no": {
+       "1/4": "takes-the-count-as-the-bottom",
+       "1/7": "compares-the-two-parts"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 28 cards. 20 of them are red.",
+      "a": "5/7",
+      "no": {
+       "5/2": "compares-the-two-parts",
+       "1/4": "takes-the-group-size-as-the-bottom"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 28 shells. 8 of them are red.",
+      "a": "2/7",
+      "no": {
+       "2/5": "compares-the-two-parts",
+       "5/7": "gives-the-other-part"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 35 marbles. 20 of them are red.",
+      "a": "4/7",
+      "no": {
+       "3/7": "gives-the-other-part",
+       "1/5": "takes-the-group-size-as-the-bottom"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 24 stickers. 3 of them are red.",
+      "a": "1/8",
+      "no": {
+       "1/3": "takes-the-count-as-the-bottom",
+       "7/8": "gives-the-other-part"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 40 shells. 35 of them are red.",
+      "a": "7/8",
+      "no": {
+       "7/1": "compares-the-two-parts",
+       "1/5": "takes-the-group-size-as-the-bottom"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 30 buttons. 25 of them are red.",
+      "a": "5/6",
+      "no": {
+       "1/25": "takes-the-count-as-the-bottom",
+       "1/5": "takes-the-group-size-as-the-bottom"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 28 shells. 4 of them are red.",
+      "a": "1/7",
+      "no": {
+       "1/6": "compares-the-two-parts",
+       "6/7": "gives-the-other-part"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 16 marbles. 10 of them are red.",
+      "a": "5/8",
+      "no": {
+       "1/10": "takes-the-count-as-the-bottom",
+       "5/3": "compares-the-two-parts"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 15 shells. 6 of them are red.",
+      "a": "2/5",
+      "no": {
+       "1/6": "takes-the-count-as-the-bottom",
+       "1/3": "takes-the-group-size-as-the-bottom"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 21 buttons. 3 of them are red.",
+      "a": "1/7",
+      "no": {
+       "1/6": "compares-the-two-parts",
+       "6/7": "gives-the-other-part"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 21 shells. 6 of them are red.",
+      "a": "2/7",
+      "no": {
+       "1/6": "takes-the-count-as-the-bottom",
+       "2/5": "compares-the-two-parts"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 20 stickers. 5 of them are red.",
+      "a": "1/4",
+      "no": {
+       "1/5": "takes-the-count-as-the-bottom",
+       "1/3": "compares-the-two-parts"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 35 shells. 15 of them are red.",
+      "a": "3/7",
+      "no": {
+       "1/15": "takes-the-count-as-the-bottom",
+       "1/5": "takes-the-group-size-as-the-bottom"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 16 cards. 12 of them are red.",
+      "a": "3/4",
+      "no": {
+       "1/12": "takes-the-count-as-the-bottom",
+       "1/4": "gives-the-other-part"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 12 stickers. 9 of them are red.",
+      "a": "3/4",
+      "no": {
+       "3/1": "compares-the-two-parts",
+       "1/3": "takes-the-group-size-as-the-bottom"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 10 marbles. 6 of them are red.",
+      "a": "3/5",
+      "no": {
+       "1/6": "takes-the-count-as-the-bottom",
+       "1/2": "takes-the-group-size-as-the-bottom"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 16 shells. 2 of them are red.",
+      "a": "1/8",
+      "no": {
+       "1/7": "compares-the-two-parts",
+       "7/8": "gives-the-other-part"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 35 cards. 10 of them are red.",
+      "a": "2/7",
+      "no": {
+       "2/5": "compares-the-two-parts",
+       "5/7": "gives-the-other-part"
+      }
+     },
+     {
+      "id": "red",
+      "show": "There are 21 shells. 18 of them are red.",
+      "a": "6/7",
+      "no": {
+       "1/18": "takes-the-count-as-the-bottom",
+       "6/1": "compares-the-two-parts"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-is-in-the-bag",
+   "can": "bag",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "1/3",
+      "s": "4",
+      "h": "8",
+      "w": "12",
+      "q": "4"
+     },
+     {
+      "f": "1/4",
+      "s": "3",
+      "h": "9",
+      "w": "12",
+      "q": "3"
+     },
+     {
+      "f": "2/3",
+      "s": "6",
+      "h": "3",
+      "w": "9",
+      "q": "3"
+     },
+     {
+      "f": "3/4",
+      "s": "6",
+      "h": "2",
+      "w": "8",
+      "q": "2"
+     },
+     {
+      "f": "2/5",
+      "s": "4",
+      "h": "6",
+      "w": "10",
+      "q": "2"
+     }
+    ]
+   },
+   "materials": "{w} counters, all the same | a bag you cannot see through | paper",
+   "setup": "your child looks away | put {h} counters into the bag and lay {s} on the table",
+   "ask": "say: this is {f} of all my counters. The rest are in the bag | ask: how many are in the bag? how do you know? | then look and count | answer: {h} in the bag, {w} in all; one part is {q} | then your child hides some for you",
+   "watch": [
+    {
+     "see": "finds one part first, then all the parts",
+     "means": "may know what the fraction says about the whole set",
+     "next": "ask: and if I took one part away?"
+    },
+    {
+     "see": "says {s} are hidden too",
+     "means": "may take it for half",
+     "next": "draw one circle for each part and fill in what lies here"
+    },
+    {
+     "see": "gives {w} for the bag",
+     "means": "that is all of them, the table too",
+     "next": "ask: how many of those can you see?"
+    },
+    {
+     "see": "shakes or feels the bag",
+     "means": "a clever way, but not with fractions",
+     "next": "say: first a number, then we shake"
+    }
+   ],
+   "safety": "counters: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "make-a-puzzle-for-me",
+   "can": "story",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a class and its hats",
+      "x": "there are 20 children; 1/4 wear a hat; how many hats?"
+     },
+     {
+      "p": "a shelf of books",
+      "x": "6 books lie on the floor, that is 1/5 of them; how many books are there?"
+     },
+     {
+      "p": "a game with cards",
+      "x": "there are 18 cards; 12 are face up; what part is that?"
+     },
+     {
+      "p": "a parking lot",
+      "x": "3/4 of the 16 places are taken; how many are free?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "nothing to prepare",
+   "ask": "say: make up a puzzle for me about {p}, with a fraction in it, that comes out in whole things | you solve it aloud, and once you make a slip: you stop after one part, or name the other part | ask: did I do it right? | one that works: {x}",
+   "watch": [
+    {
+     "see": "checks before telling that it comes out even",
+     "means": "may know what the set must be like",
+     "next": "ask: change one number so that it still works"
+    },
+    {
+     "see": "the puzzle does not come out even",
+     "means": "very likely the first time",
+     "next": "solve it with drawn dots together: which number would work?"
+    },
+    {
+     "see": "catches your slip and says what is missing",
+     "means": "may know both steps",
+     "next": "ask: how did you notice?"
+    },
+    {
+     "see": "tells a story with no question",
+     "means": "a start",
+     "next": "ask: what could one want to know?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "several parts, worked out": "fractions-of-a-set",
+  "two sets side by side": "fractions-of-a-set-comparison-3rd"
+ },
+ "sources": [
+  "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2013.00715/full"
+ ],
+ "lines": {
+  "bag.whole": "How many are in the whole set?",
+  "bag.whole.why": "find one part: share what you see into as many groups as the top number says; then take as many of these groups as the bottom number says | for example: 6 are 2/3, one third is 3, so the whole is 3 × 3 = 9",
+  "part.red": "What part of them is red?",
+  "part.red.why": "find a group size that fits into the red ones and into the whole set; count the groups | for example: 6 of 24: groups of 6, 1 group of 4, so 1/4"
+ }
+}

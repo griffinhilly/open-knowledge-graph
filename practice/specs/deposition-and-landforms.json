@@ -1,0 +1,713 @@
+{
+ "topic": "deposition-and-landforms",
+ "understand": {
+  "why": "whoever carries, drops it when the force gets less: water and wind slow down, ice melts",
+  "order": "big, heavy bits come down first, the finest last and farthest",
+  "forms": "delta, sandbar, floodplain: river; dune: wind; moraine and lone boulder: ice; beach: waves",
+  "again": "what was dropped can be picked up again; beaches and dunes move",
+  "read": "the size of the bits tells how strong the water or wind was"
+ },
+ "can": {
+  "forms": {
+   "claim": "recognize",
+   "does": "tells who dropped the material"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "links dropping to slowing down and to the size of the bits"
+  },
+  "order": {
+   "claim": "explain",
+   "does": "orders what settles from a slowing river"
+  },
+  "try": {
+   "claim": "produce",
+   "does": "builds a landform and predicts where it grows"
+  },
+  "read": {
+   "claim": "explain",
+   "does": "reads the speed of water from layers"
+  },
+  "trace": {
+   "claim": "transfer",
+   "does": "finds small places of dropping near home"
+  }
+ },
+ "errors": {
+  "names-another-builder": {
+   "looks": "names another force",
+   "suggests": "the forms are new, or two forces work close together",
+   "next": "ask: what was moving here, and where did it slow down?"
+  },
+  "light-first": {
+   "looks": "thinks fine bits come down first",
+   "suggests": "may think of small things as weak",
+   "next": "shake a jar with sand and soil: what lies at the bottom after a minute?"
+  },
+  "drops-at-random": {
+   "looks": "thinks it drops things anywhere",
+   "suggests": "does not link dropping to slowing",
+   "next": "ask: what changed for the water just here?"
+  },
+  "stays-forever": {
+   "looks": "thinks land that was built stays as it is",
+   "suggests": "maps look fixed",
+   "next": "ask: what does the next storm do to the beach?"
+  },
+  "faster-drops-more": {
+   "looks": "thinks fast water drops more",
+   "suggests": "fast water does carry more",
+   "next": "ask: when do you put a heavy bag down: while you run or when you are tired?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be a guess, or the groups are new",
+   "next": "read the reason together, then ask for one more thing that belongs there"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in backward order",
+   "suggests": "may have read the order from the other end",
+   "next": "ask: which of these must be there before the others can happen?"
+  },
+  "swaps-two-steps": {
+   "looks": "two steps have changed places",
+   "suggests": "may know the parts but not yet the order",
+   "next": "act it out or draw it, one step at a time"
+  }
+ },
+ "lines": {
+  "built": "who put this down here?",
+  "built.river": "running water slowed down here and let go of its sand or mud",
+  "built.wind": "moving air slowed down and dropped dry, fine grains",
+  "built.ice": "ice carried stones and mud of all sizes and dropped them when it melted",
+  "built.waves": "waves push sand, pebbles, shells and seaweed up the shore and move them along the coast",
+  "drop.first": "what stops first?",
+  "drop.first.why": "the heaviest pieces need the strongest push; as soon as the water slows, they stay behind",
+  "drop.far": "where do you expect the finest mud?",
+  "drop.far.why": "fine mud floats on for a long time and settles only in very slow water",
+  "drop.bend": "where does a sandbank grow?",
+  "drop.bend.why": "slow water lets the sand go",
+  "drop.delta": "why does land grow just there?",
+  "drop.delta.why": "without speed the water cannot carry; layer upon layer builds up a delta",
+  "drop.dune": "where does the sand pile up?",
+  "drop.dune.why": "behind the bush the air is slower; that is how many dunes begin",
+  "drop.layers": "what did the water do here over time?",
+  "drop.layers.why": "gravel needs fast water, mud settles only when it is nearly still",
+  "drop.beach": "where was the sand?",
+  "drop.beach.why": "big waves pull sand out, gentle waves push it back; a beach is always moving",
+  "drop.dam": "why?",
+  "drop.dam.why": "the still water of the lake lets the sand sink; so less of it reaches the sea",
+  "drop.ice": "why is nothing sorted?",
+  "drop.ice.why": "water and wind drop things by weight; melting ice lets go of everything at once",
+  "drop.farm": "what is the good side of the floods?",
+  "drop.farm.why": "water that spreads over the land slows down and drops fine mud, which is good for plants",
+  "drop.move": "where will the dune be in ten years?",
+  "drop.move.why": "grains go up the gentle side and slide down the steep one; so the whole dune creeps on",
+  "settling": "a wild river gets slower and slower | what does it drop first, next and after that?",
+  "settling.why": "the bigger the piece, the more push it needs; so the biggest stop first and the fine mud last",
+  "delta-grows": "soil from a hill becomes new land | what is the order?",
+  "delta-grows.why": "first it must be carried; it is dropped where the water stops, and only then can the pile grow"
+ },
+ "tasks": [
+  {
+   "id": "who-built-it",
+   "can": "forms",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "built",
+    "groups": {
+     "river": "a river",
+     "wind": "the wind",
+     "ice": "a glacier",
+     "waves": "sea waves"
+    },
+    "items": [
+     {
+      "t": "A delta like a fan at the mouth of the Nile",
+      "g": "river",
+      "e": {
+       "wind": "names-another-builder",
+       "ice": "names-another-builder",
+       "waves": "names-another-builder"
+      }
+     },
+     {
+      "t": "A gravel bar on the inside of a bend",
+      "g": "river",
+      "e": {
+       "wind": "names-another-builder",
+       "ice": "names-another-builder",
+       "waves": "names-another-builder"
+      }
+     },
+     {
+      "t": "Fine mud on the fields after high water",
+      "g": "river",
+      "e": {
+       "wind": "names-another-builder",
+       "ice": "names-another-builder",
+       "waves": "names-another-builder"
+      }
+     },
+     {
+      "t": "A muddy flat plain along both banks",
+      "g": "river",
+      "e": {
+       "wind": "names-another-builder",
+       "ice": "names-another-builder",
+       "waves": "names-another-builder"
+      }
+     },
+     {
+      "t": "A sandy island in the middle of the current",
+      "g": "river",
+      "e": {
+       "wind": "names-another-builder",
+       "ice": "names-another-builder",
+       "waves": "names-another-builder"
+      }
+     },
+     {
+      "t": "A fan of gravel where a mountain brook reaches flat land",
+      "g": "river",
+      "e": {
+       "wind": "names-another-builder",
+       "ice": "names-another-builder",
+       "waves": "names-another-builder"
+      }
+     },
+     {
+      "t": "A layer of mud behind a new dam",
+      "g": "river",
+      "e": {
+       "wind": "names-another-builder",
+       "ice": "names-another-builder",
+       "waves": "names-another-builder"
+      }
+     },
+     {
+      "t": "Rich black soil beside the Mississippi",
+      "g": "river",
+      "e": {
+       "wind": "names-another-builder",
+       "ice": "names-another-builder",
+       "waves": "names-another-builder"
+      }
+     },
+     {
+      "t": "A dune in the Sahara",
+      "g": "wind",
+      "e": {
+       "river": "names-another-builder",
+       "ice": "names-another-builder",
+       "waves": "names-another-builder"
+      }
+     },
+     {
+      "t": "A sand pile on the calm side of a fence",
+      "g": "wind",
+      "e": {
+       "river": "names-another-builder",
+       "ice": "names-another-builder",
+       "waves": "names-another-builder"
+      }
+     },
+     {
+      "t": "Fine yellow dust, meters thick, far from any water",
+      "g": "wind",
+      "e": {
+       "river": "names-another-builder",
+       "ice": "names-another-builder",
+       "waves": "names-another-builder"
+      }
+     },
+     {
+      "t": "A ridge of dry sand far behind the beach",
+      "g": "wind",
+      "e": {
+       "river": "names-another-builder",
+       "ice": "names-another-builder",
+       "waves": "names-another-builder"
+      }
+     },
+     {
+      "t": "Dust on a windowsill after a dry storm",
+      "g": "wind",
+      "e": {
+       "river": "names-another-builder",
+       "ice": "names-another-builder",
+       "waves": "names-another-builder"
+      }
+     },
+     {
+      "t": "A row of crescent-shaped sand hills",
+      "g": "wind",
+      "e": {
+       "river": "names-another-builder",
+       "ice": "names-another-builder",
+       "waves": "names-another-builder"
+      }
+     },
+     {
+      "t": "Sand drifts across a desert road",
+      "g": "wind",
+      "e": {
+       "river": "names-another-builder",
+       "ice": "names-another-builder",
+       "waves": "names-another-builder"
+      }
+     },
+     {
+      "t": "Ripples on top of a dry sand hill",
+      "g": "wind",
+      "e": {
+       "river": "names-another-builder",
+       "ice": "names-another-builder",
+       "waves": "names-another-builder"
+      }
+     },
+     {
+      "t": "A lone boulder on a flat field, far from any mountain",
+      "g": "ice",
+      "e": {
+       "river": "names-another-builder",
+       "wind": "names-another-builder",
+       "waves": "names-another-builder"
+      }
+     },
+     {
+      "t": "A ridge of clay, sand and boulders across a valley",
+      "g": "ice",
+      "e": {
+       "river": "names-another-builder",
+       "wind": "names-another-builder",
+       "waves": "names-another-builder"
+      }
+     },
+     {
+      "t": "A mixed heap of rubble in front of blue ice",
+      "g": "ice",
+      "e": {
+       "river": "names-another-builder",
+       "wind": "names-another-builder",
+       "waves": "names-another-builder"
+      }
+     },
+     {
+      "t": "A curved wall of rubble at the end of a U-shaped valley",
+      "g": "ice",
+      "e": {
+       "river": "names-another-builder",
+       "wind": "names-another-builder",
+       "waves": "names-another-builder"
+      }
+     },
+     {
+      "t": "Stones with scratches, stuck in thick clay",
+      "g": "ice",
+      "e": {
+       "river": "names-another-builder",
+       "wind": "names-another-builder",
+       "waves": "names-another-builder"
+      }
+     },
+     {
+      "t": "Rubble strips along both sides of a U-shaped valley",
+      "g": "ice",
+      "e": {
+       "river": "names-another-builder",
+       "wind": "names-another-builder",
+       "waves": "names-another-builder"
+      }
+     },
+     {
+      "t": "Low hills of clay and stones left in the far north",
+      "g": "ice",
+      "e": {
+       "river": "names-another-builder",
+       "wind": "names-another-builder",
+       "waves": "names-another-builder"
+      }
+     },
+     {
+      "t": "A block from Canada in a field in Ohio",
+      "g": "ice",
+      "e": {
+       "river": "names-another-builder",
+       "wind": "names-another-builder",
+       "waves": "names-another-builder"
+      }
+     },
+     {
+      "t": "A sandy beach in a bay",
+      "g": "waves",
+      "e": {
+       "river": "names-another-builder",
+       "wind": "names-another-builder",
+       "ice": "names-another-builder"
+      }
+     },
+     {
+      "t": "A long strip of sand that grows along the shore",
+      "g": "waves",
+      "e": {
+       "river": "names-another-builder",
+       "wind": "names-another-builder",
+       "ice": "names-another-builder"
+      }
+     },
+     {
+      "t": "A bank of round pebbles above the tide line",
+      "g": "waves",
+      "e": {
+       "river": "names-another-builder",
+       "wind": "names-another-builder",
+       "ice": "names-another-builder"
+      }
+     },
+     {
+      "t": "A line of shells along the shore",
+      "g": "waves",
+      "e": {
+       "river": "names-another-builder",
+       "wind": "names-another-builder",
+       "ice": "names-another-builder"
+      }
+     },
+     {
+      "t": "A sandbar just off the beach",
+      "g": "waves",
+      "e": {
+       "river": "names-another-builder",
+       "wind": "names-another-builder",
+       "ice": "names-another-builder"
+      }
+     },
+     {
+      "t": "Seaweed and sand in a line after high tide",
+      "g": "waves",
+      "e": {
+       "river": "names-another-builder",
+       "wind": "names-another-builder",
+       "ice": "names-another-builder"
+      }
+     },
+     {
+      "t": "A beach that is back in summer after winter storms",
+      "g": "waves",
+      "e": {
+       "river": "names-another-builder",
+       "wind": "names-another-builder",
+       "ice": "names-another-builder"
+      }
+     },
+     {
+      "t": "A sand spit that closes off part of a bay",
+      "g": "waves",
+      "e": {
+       "river": "names-another-builder",
+       "wind": "names-another-builder",
+       "ice": "names-another-builder"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "where-does-it-stop",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "drop",
+    "items": [
+     {
+      "id": "first",
+      "show": "A mountain brook full of boulders, sand and mud reaches flat land.",
+      "a": "The boulders",
+      "no": {
+       "The mud": "light-first",
+       "All of it at once": "light-first"
+      }
+     },
+     {
+      "id": "far",
+      "show": "You take three samples along a river: near the mountains, halfway, near the sea.",
+      "a": "Near the sea",
+      "no": {
+       "Near the mountains": "light-first",
+       "Halfway": "light-first"
+      }
+     },
+     {
+      "id": "bend",
+      "show": "In a bend the water runs fast outside and slowly inside.",
+      "a": "On the inside",
+      "no": {
+       "On the outside": "faster-drops-more",
+       "In the middle, always": "drops-at-random"
+      }
+     },
+     {
+      "id": "delta",
+      "show": "A muddy river flows into a still lake.",
+      "a": "The river loses its speed",
+      "no": {
+       "The lake pushes mud up from below": "drops-at-random",
+       "The river gets faster in the lake": "faster-drops-more"
+      }
+     },
+     {
+      "id": "dune",
+      "show": "Wind blows sand over a beach. A bush stands in the way.",
+      "a": "Behind the bush, out of the wind",
+      "no": {
+       "High up on its branches": "drops-at-random",
+       "Nowhere, for wind never drops sand": "faster-drops-more"
+      }
+     },
+     {
+      "id": "layers",
+      "show": "A slice of ground shows: gravel at the bottom, sand above it, fine mud on top.",
+      "a": "It got slower and slower",
+      "no": {
+       "It got faster and faster": "faster-drops-more",
+       "It stayed the same all the time": "light-first"
+      }
+     },
+     {
+      "id": "beach",
+      "show": "After a winter storm half the beach is gone. In summer much of it is back.",
+      "a": "Mostly in the shallow sea nearby",
+      "no": {
+       "It had stopped existing": "stays-forever",
+       "High up in the clouds": "drops-at-random"
+      }
+     },
+     {
+      "id": "dam",
+      "show": "A dam is built across a river. Years later the beaches at its mouth get smaller.",
+      "a": "The sand stays behind the dam",
+      "no": {
+       "The dam sends too much sand": "faster-drops-more",
+       "Beaches always shrink with age": "stays-forever"
+      }
+     },
+     {
+      "id": "ice",
+      "show": "A ridge holds clay, sand and boulders, all mixed up.",
+      "a": "Ice dropped it all when it melted",
+      "no": {
+       "Wind mixed it afterward": "names-another-builder",
+       "Slow water put it there": "names-another-builder"
+      }
+     },
+     {
+      "id": "farm",
+      "show": "For thousands of years people have farmed on flat land beside rivers, in spite of floods.",
+      "a": "They leave fresh, rich mud",
+      "no": {
+       "They wash all stones uphill": "drops-at-random",
+       "They keep the river straight": "stays-forever"
+      }
+     },
+     {
+      "id": "move",
+      "show": "A dune has a gentle side and a steep side. Wind blows up the gentle side.",
+      "a": "Further on, the way the wind blows",
+      "no": {
+       "In the same place, for sand is heavy": "stays-forever",
+       "Further back, against the wind": "drops-at-random"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "heavy-to-light",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "settling",
+      "steps": [
+       "big boulders",
+       "stones as big as a fist",
+       "gravel",
+       "sand",
+       "fine mud"
+      ]
+     },
+     {
+      "id": "delta-grows",
+      "steps": [
+       "Rain loosens soil on a hill.",
+       "Brooks carry the soil to a big river.",
+       "The river flows into the still sea.",
+       "Mud and sand sink to the sea floor.",
+       "The pile grows until it reaches the surface.",
+       "Plants take root on the new land."
+      ]
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "build-a-delta",
+   "can": "try",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "pour slowly",
+      "d": "pour the same amount fast",
+      "r": "the slow pour makes a small, neat fan; the fast one pushes sand farther out"
+     },
+     {
+      "c": "one river that ends in the lake",
+      "d": "a second groove beside the first",
+      "r": "two fans grow and may join into one"
+     },
+     {
+      "c": "a shallow lake, one finger deep",
+      "d": "a deeper lake, three fingers deep",
+      "r": "in the shallow lake the fan soon reaches the surface; in the deep one it stays under water longer"
+     }
+    ]
+   },
+   "materials": "a long plastic tray | damp play sand in the upper half, the lower half left empty for the lake | a book in a plastic bag under the sandy end | a plastic cup and water | a pencil",
+   "setup": "your child draws a river groove in the sand down to the lake | you fill the lake | first try: {c}; second try: {d}",
+   "ask": "ask before: where will the sand come to rest? mark the place outside the tray with tape | pour at the top of the groove | look from above and draw the shape | usual result: {r} | ask: what happens to the speed of the water at the edge of the lake? | ask: where in the world have you seen this shape on a map? (the Nile, the Mississippi) | ask: what would happen to it if somebody built a dam above?",
+   "watch": [
+    {
+     "see": "says the sand stops because the water stops",
+     "means": "has the main idea",
+     "next": "ask: what comes down first, and what goes farthest?"
+    },
+    {
+     "see": "the banks fall in",
+     "means": "the groove is too deep or the sand too wet",
+     "next": "press the sand down and draw a flatter groove"
+    },
+    {
+     "see": "no fan can be seen",
+     "means": "too little sand was carried",
+     "next": "pour three more cups in the same groove"
+    }
+   ],
+   "safety": "outdoors or over a tub, away from any stream | clean play sand; keep it out of eyes and drains | plastic, not glass | wipe up spills at once: wet floors are slippery | empty every cup and bowl after; never leave water standing where a small child can reach it: a small child can drown even in a little water"
+  },
+  {
+   "id": "layers-in-a-jar",
+   "can": "read",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "a spoon of small gravel, a spoon of sand and a spoon of garden soil",
+      "r": "gravel at the bottom, then sand, then fine soil; the water stays cloudy for hours or days, and some plant bits float",
+      "q": "which layer would you find in a fast brook?"
+     },
+     {
+      "m": "a spoon of sand and a spoon of garden soil; an hour later one more spoon of each, poured in gently",
+      "r": "sand, fine soil, sand, fine soil: two floods, two sets of layers",
+      "q": "how could somebody count old floods in a slice of ground?"
+     }
+    ]
+   },
+   "materials": "a tall clear plastic jar with a tight lid, three quarters full of water | {m} | tape and a pencil",
+   "setup": "all of it goes in, lid on tight | your child shakes ten times, sets the jar down and does not move it any more | with a second helping: open the lid gently, pour, do not shake",
+   "ask": "ask before: draw the layers you expect | look after one minute, ten minutes, one hour and the next day; mark the top of each layer with tape | usual result: {r} | ask: which bits came down first? why? | ask: when is a river like the jar just after shaking, and when like the jar an hour later? | ask: {q}",
+   "watch": [
+    {
+     "see": "says small ones fall first",
+     "means": "may mix up small and quick",
+     "next": "drop a pebble and a pinch of soil in a cup of water at the same moment"
+    },
+    {
+     "see": "expects clear water after ten minutes",
+     "means": "sand is that fast, clay is not",
+     "next": "say: the finest bits need days. what does that say about the sea near a river mouth?"
+    }
+   ],
+   "safety": "no soil from beside old painted walls or busy roads (lead), or places cats and dogs use; damp, not dusty; keep it out of mouth and eyes; cover cuts; wash hands after | gravel: choking risk for a child under 3 or one who mouths things | nobody drinks it; pour it on a flower bed, not down the drain | plastic, not glass | wipe up spills at once: wet floors are slippery | empty every cup and bowl after; never leave water standing where a small child can reach it: a small child can drown even in a little water"
+  },
+  {
+   "id": "sand-detective",
+   "can": "trace",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "a gutter edge, a sidewalk or a yard after the rain is over",
+      "find": "little fans of sand where the ground gets flat; leaves and grit in front of a twig"
+     },
+     {
+      "place": "a windy corner of a yard or a building",
+      "find": "dust and dry leaves where the wall breaks the wind"
+     },
+     {
+      "place": "a map or pictures from above on a screen",
+      "find": "a delta, islands in a river, light sand on the inside of bends, long sand strips along a coast"
+     }
+    ]
+   },
+   "materials": "paper and pencil | if you like, a camera",
+   "setup": "choose: {place}",
+   "ask": "ask: where does stuff lie that was not born here? | ask for each find: who carried it? what made the carrier slow down just here? | possible finds: {find} | draw one of them with an arrow for the flow | ask: what will be left after the next storm?",
+   "watch": [
+    {
+     "see": "finds the thing that slowed the flow",
+     "means": "sees the cause",
+     "next": "ask: could you make a new pile by laying a stick here? try it and look next week"
+    },
+    {
+     "see": "says somebody swept it there",
+     "means": "may be true",
+     "next": "ask: how could we tell a broom from the wind?"
+    }
+   ],
+   "safety": "stay off the road and away from storm drains, ditches and streams: after rain the water rises fast | never climb or dig in dunes, sand heaps or steep banks: they can slide and bury a person; holes in sand no deeper than the knees of the smallest person | touch no trash or broken glass; wash hands after | do not rub eyes when dust flies"
+  }
+ ],
+ "left_out": {
+  "break, carry or drop": "covered by erosion-and-weathering-basics",
+  "climbing or digging in dunes": "sand can slide and bury; pictures and a tray do"
+ },
+ "sources": [
+  "https://www.nps.gov/subjects/geology/fluvial-landforms.htm",
+  "https://www.nps.gov/subjects/geology/aeolian-landforms.htm",
+  "https://beyondpenguins.ehe.osu.edu/?p=1768",
+  "https://nsidc.org/learn/parts-cryosphere/glaciers/science-glaciers"
+ ]
+}

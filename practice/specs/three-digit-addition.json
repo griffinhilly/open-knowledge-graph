@@ -1,0 +1,690 @@
+{
+ "topic": "three-digit-addition",
+ "understand": {
+  "look": "look at the ones and at the tens before you add: how many trades will come?",
+  "chain": "a new ten can push nine tens over the edge: 7 tens and 2 tens are 9, and one more makes a hundred",
+  "same": "adding by places from the left and adding in columns are the same sum, written in another order"
+ },
+ "can": {
+  "add": {
+   "claim": "produce",
+   "does": "adds three-digit numbers of any kind"
+  },
+  "see": {
+   "claim": "recognize",
+   "does": "sees how many trades will come"
+  },
+  "map": {
+   "claim": "explain",
+   "does": "finds the parts of one way in the other way"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "finds the partner to a thousand and says why it works"
+  }
+ },
+ "errors": {
+  "forgets-the-new-ten": {
+   "looks": "adds each column, but no new ten or hundred goes on to the next place",
+   "suggests": "may drop it, or may not know where it belongs",
+   "next": "say the ones as tens and ones: 12 ones are 1 ten and 2 ones; where does the ten go?"
+  },
+  "writes-both-digits": {
+   "looks": "writes a two-digit number into one column",
+   "suggests": "may add each column by itself and not trade",
+   "next": "ask: how many hundreds, tens and ones does your answer have? can it be that large?"
+  },
+  "other-sum": {
+   "looks": "takes away instead of adding",
+   "suggests": "may have read past the sign",
+   "next": "point to the sign and say aloud what it asks"
+  },
+  "sees-a-trade-too-soon": {
+   "looks": "expects a trade where there is none",
+   "suggests": "may take 9 for enough, or count one trade twice",
+   "next": "say the sum of each place aloud: is it ten or more?"
+  },
+  "overlooks-a-trade": {
+   "looks": "misses a place that makes ten or more",
+   "suggests": "may look at one place only",
+   "next": "go through ones and tens, one after the other"
+  },
+  "misses-the-chain": {
+   "looks": "sees the new ten, but not that it fills up the tens",
+   "suggests": "may add up the tens without the new one",
+   "next": "ask: how many tens are there with the new ten?"
+  }
+ },
+ "lines": {
+  "count": "how many times will you trade ten for one? do not work it out",
+  "count.none": "ones and tens both stay below ten",
+  "count.one": "only one place makes ten or more: the ones or the tens",
+  "count.two": "ones and tens both make ten or more",
+  "count.chain": "the tens alone make only 9, but the new ten from the ones fills them up to ten: two trades"
+ },
+ "tasks": [
+  {
+   "id": "how-many-trades",
+   "can": "see",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "count",
+    "groups": {
+     "none": "not at all",
+     "one": "one time",
+     "two": "two times"
+    },
+    "items": [
+     {
+      "t": "561 + 132",
+      "g": "none",
+      "e": {
+       "one": "sees-a-trade-too-soon",
+       "two": "sees-a-trade-too-soon"
+      },
+      "w": "none"
+     },
+     {
+      "t": "553 + 162",
+      "g": "one",
+      "e": {
+       "none": "overlooks-a-trade",
+       "two": "sees-a-trade-too-soon"
+      },
+      "w": "one"
+     },
+     {
+      "t": "498 + 207",
+      "g": "two",
+      "e": {
+       "none": "overlooks-a-trade",
+       "one": "misses-the-chain"
+      },
+      "w": "chain"
+     },
+     {
+      "t": "161 + 724",
+      "g": "none",
+      "e": {
+       "one": "sees-a-trade-too-soon",
+       "two": "sees-a-trade-too-soon"
+      },
+      "w": "none"
+     },
+     {
+      "t": "337 + 229",
+      "g": "one",
+      "e": {
+       "none": "overlooks-a-trade",
+       "two": "sees-a-trade-too-soon"
+      },
+      "w": "one"
+     },
+     {
+      "t": "468 + 198",
+      "g": "two",
+      "e": {
+       "none": "overlooks-a-trade",
+       "one": "overlooks-a-trade"
+      },
+      "w": "two"
+     },
+     {
+      "t": "151 + 441",
+      "g": "none",
+      "e": {
+       "one": "sees-a-trade-too-soon",
+       "two": "sees-a-trade-too-soon"
+      },
+      "w": "none"
+     },
+     {
+      "t": "331 + 597",
+      "g": "one",
+      "e": {
+       "none": "overlooks-a-trade",
+       "two": "sees-a-trade-too-soon"
+      },
+      "w": "one"
+     },
+     {
+      "t": "506 + 299",
+      "g": "two",
+      "e": {
+       "none": "overlooks-a-trade",
+       "one": "misses-the-chain"
+      },
+      "w": "chain"
+     },
+     {
+      "t": "302 + 404",
+      "g": "none",
+      "e": {
+       "one": "sees-a-trade-too-soon",
+       "two": "sees-a-trade-too-soon"
+      },
+      "w": "none"
+     },
+     {
+      "t": "234 + 649",
+      "g": "one",
+      "e": {
+       "none": "overlooks-a-trade",
+       "two": "sees-a-trade-too-soon"
+      },
+      "w": "one"
+     },
+     {
+      "t": "259 + 465",
+      "g": "two",
+      "e": {
+       "none": "overlooks-a-trade",
+       "one": "overlooks-a-trade"
+      },
+      "w": "two"
+     },
+     {
+      "t": "685 + 314",
+      "g": "none",
+      "e": {
+       "one": "sees-a-trade-too-soon",
+       "two": "sees-a-trade-too-soon"
+      },
+      "w": "none"
+     },
+     {
+      "t": "153 + 351",
+      "g": "one",
+      "e": {
+       "none": "overlooks-a-trade",
+       "two": "sees-a-trade-too-soon"
+      },
+      "w": "one"
+     },
+     {
+      "t": "124 + 578",
+      "g": "two",
+      "e": {
+       "none": "overlooks-a-trade",
+       "one": "misses-the-chain"
+      },
+      "w": "chain"
+     },
+     {
+      "t": "447 + 322",
+      "g": "none",
+      "e": {
+       "one": "sees-a-trade-too-soon",
+       "two": "sees-a-trade-too-soon"
+      },
+      "w": "none"
+     },
+     {
+      "t": "566 + 317",
+      "g": "one",
+      "e": {
+       "none": "overlooks-a-trade",
+       "two": "sees-a-trade-too-soon"
+      },
+      "w": "one"
+     },
+     {
+      "t": "299 + 333",
+      "g": "two",
+      "e": {
+       "none": "overlooks-a-trade",
+       "one": "overlooks-a-trade"
+      },
+      "w": "two"
+     },
+     {
+      "t": "161 + 334",
+      "g": "none",
+      "e": {
+       "one": "sees-a-trade-too-soon",
+       "two": "sees-a-trade-too-soon"
+      },
+      "w": "none"
+     },
+     {
+      "t": "411 + 392",
+      "g": "one",
+      "e": {
+       "none": "overlooks-a-trade",
+       "two": "sees-a-trade-too-soon"
+      },
+      "w": "one"
+     },
+     {
+      "t": "339 + 165",
+      "g": "two",
+      "e": {
+       "none": "overlooks-a-trade",
+       "one": "misses-the-chain"
+      },
+      "w": "chain"
+     },
+     {
+      "t": "141 + 343",
+      "g": "none",
+      "e": {
+       "one": "sees-a-trade-too-soon",
+       "two": "sees-a-trade-too-soon"
+      },
+      "w": "none"
+     },
+     {
+      "t": "408 + 318",
+      "g": "one",
+      "e": {
+       "none": "overlooks-a-trade",
+       "two": "sees-a-trade-too-soon"
+      },
+      "w": "one"
+     },
+     {
+      "t": "257 + 694",
+      "g": "two",
+      "e": {
+       "none": "overlooks-a-trade",
+       "one": "overlooks-a-trade"
+      },
+      "w": "two"
+     },
+     {
+      "t": "272 + 321",
+      "g": "none",
+      "e": {
+       "one": "sees-a-trade-too-soon",
+       "two": "sees-a-trade-too-soon"
+      },
+      "w": "none"
+     },
+     {
+      "t": "353 + 484",
+      "g": "one",
+      "e": {
+       "none": "overlooks-a-trade",
+       "two": "sees-a-trade-too-soon"
+      },
+      "w": "one"
+     },
+     {
+      "t": "316 + 184",
+      "g": "two",
+      "e": {
+       "none": "overlooks-a-trade",
+       "one": "misses-the-chain"
+      },
+      "w": "chain"
+     },
+     {
+      "t": "303 + 392",
+      "g": "none",
+      "e": {
+       "one": "sees-a-trade-too-soon",
+       "two": "sees-a-trade-too-soon"
+      },
+      "w": "none"
+     },
+     {
+      "t": "219 + 126",
+      "g": "one",
+      "e": {
+       "none": "overlooks-a-trade",
+       "two": "sees-a-trade-too-soon"
+      },
+      "w": "one"
+     },
+     {
+      "t": "379 + 231",
+      "g": "two",
+      "e": {
+       "none": "overlooks-a-trade",
+       "one": "overlooks-a-trade"
+      },
+      "w": "two"
+     },
+     {
+      "t": "171 + 421",
+      "g": "none",
+      "e": {
+       "one": "sees-a-trade-too-soon",
+       "two": "sees-a-trade-too-soon"
+      },
+      "w": "none"
+     },
+     {
+      "t": "375 + 392",
+      "g": "one",
+      "e": {
+       "none": "overlooks-a-trade",
+       "two": "sees-a-trade-too-soon"
+      },
+      "w": "one"
+     },
+     {
+      "t": "168 + 736",
+      "g": "two",
+      "e": {
+       "none": "overlooks-a-trade",
+       "one": "misses-the-chain"
+      },
+      "w": "chain"
+     },
+     {
+      "t": "122 + 376",
+      "g": "none",
+      "e": {
+       "one": "sees-a-trade-too-soon",
+       "two": "sees-a-trade-too-soon"
+      },
+      "w": "none"
+     },
+     {
+      "t": "304 + 539",
+      "g": "one",
+      "e": {
+       "none": "overlooks-a-trade",
+       "two": "sees-a-trade-too-soon"
+      },
+      "w": "one"
+     },
+     {
+      "t": "186 + 627",
+      "g": "two",
+      "e": {
+       "none": "overlooks-a-trade",
+       "one": "overlooks-a-trade"
+      },
+      "w": "two"
+     },
+     {
+      "t": "572 + 226",
+      "g": "none",
+      "e": {
+       "one": "sees-a-trade-too-soon",
+       "two": "sees-a-trade-too-soon"
+      },
+      "w": "none"
+     },
+     {
+      "t": "221 + 587",
+      "g": "one",
+      "e": {
+       "none": "overlooks-a-trade",
+       "two": "sees-a-trade-too-soon"
+      },
+      "w": "one"
+     },
+     {
+      "t": "134 + 468",
+      "g": "two",
+      "e": {
+       "none": "overlooks-a-trade",
+       "one": "misses-the-chain"
+      },
+      "w": "chain"
+     },
+     {
+      "t": "233 + 521",
+      "g": "none",
+      "e": {
+       "one": "sees-a-trade-too-soon",
+       "two": "sees-a-trade-too-soon"
+      },
+      "w": "none"
+     },
+     {
+      "t": "639 + 158",
+      "g": "one",
+      "e": {
+       "none": "overlooks-a-trade",
+       "two": "sees-a-trade-too-soon"
+      },
+      "w": "one"
+     },
+     {
+      "t": "199 + 255",
+      "g": "two",
+      "e": {
+       "none": "overlooks-a-trade",
+       "one": "overlooks-a-trade"
+      },
+      "w": "two"
+     },
+     {
+      "t": "537 + 461",
+      "g": "none",
+      "e": {
+       "one": "sees-a-trade-too-soon",
+       "two": "sees-a-trade-too-soon"
+      },
+      "w": "none"
+     },
+     {
+      "t": "193 + 634",
+      "g": "one",
+      "e": {
+       "none": "overlooks-a-trade",
+       "two": "sees-a-trade-too-soon"
+      },
+      "w": "one"
+     },
+     {
+      "t": "458 + 142",
+      "g": "two",
+      "e": {
+       "none": "overlooks-a-trade",
+       "one": "misses-the-chain"
+      },
+      "w": "chain"
+     },
+     {
+      "t": "161 + 633",
+      "g": "none",
+      "e": {
+       "one": "sees-a-trade-too-soon",
+       "two": "sees-a-trade-too-soon"
+      },
+      "w": "none"
+     },
+     {
+      "t": "127 + 647",
+      "g": "one",
+      "e": {
+       "none": "overlooks-a-trade",
+       "two": "sees-a-trade-too-soon"
+      },
+      "w": "one"
+     },
+     {
+      "t": "167 + 559",
+      "g": "two",
+      "e": {
+       "none": "overlooks-a-trade",
+       "one": "overlooks-a-trade"
+      },
+      "w": "two"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "all-kinds-mixed",
+   "can": "add",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "calc",
+   "params": {
+    "op": "+",
+    "a": [
+     112,
+     489
+    ],
+    "b": [
+     410,
+     870
+    ],
+    "trades": [
+     0,
+     2
+    ],
+    "max": 999
+   },
+   "items": 8
+  },
+  {
+   "id": "two-ways-one-sum",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 364,
+      "b": 278,
+      "h": 500,
+      "t": 130,
+      "o": 12,
+      "s": 642
+     },
+     {
+      "a": 187,
+      "b": 125,
+      "h": 200,
+      "t": 100,
+      "o": 12,
+      "s": 312
+     },
+     {
+      "a": 456,
+      "b": 278,
+      "h": 600,
+      "t": 120,
+      "o": 14,
+      "s": 734
+     },
+     {
+      "a": 239,
+      "b": 384,
+      "h": 500,
+      "t": 110,
+      "o": 13,
+      "s": 623
+     }
+    ]
+   },
+   "materials": "paper and pencil for two",
+   "setup": "both of you work out {a} + {b} | you: from the left, {h}, then {t}, then {o}, and add these three | your child: in columns, from the ones",
+   "ask": "compare | ask: do we have the same? | then: where is my {o} in your work? where is my {t}? | ask: what is your little 1 in my way of doing it? | answer: {s} | the {o} is the ones column: its last digit stands below, its ten is the little 1 over the tens",
+   "watch": [
+    {
+     "see": "says the ways have nothing to do with each other",
+     "means": "may see columns as digits, not as amounts",
+     "next": "ask: how many ones did we both have at first?"
+    },
+    {
+     "see": "shows that the {t} are the tens before the new ten comes in",
+     "means": "connects both ways",
+     "next": "ask: and where do the tens come together in my way?"
+    },
+    {
+     "see": "gets another total",
+     "means": "may have lost a trade",
+     "next": "compare with the three parts: which part is missing?"
+    },
+    {
+     "see": "likes one way better",
+     "means": "both are fine",
+     "next": "ask: which one would you take without paper?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "partners-to-a-thousand",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 375,
+      "b": 625,
+      "d": "ones 5 and 5 make 10, tens 7 and 2 make 9, hundreds 3 and 6 make 9",
+      "u": "5 to 380, 20 to 400, 600 to 1,000"
+     },
+     {
+      "a": 248,
+      "b": 752,
+      "d": "ones 8 and 2 make 10, tens 4 and 5 make 9, hundreds 2 and 7 make 9",
+      "u": "2 to 250, 50 to 300, 700 to 1,000"
+     },
+     {
+      "a": 460,
+      "b": 540,
+      "d": "no ones; tens 6 and 4 make 10, hundreds 4 and 5 make 9",
+      "u": "40 to 500, 500 to 1,000"
+     },
+     {
+      "a": 709,
+      "b": 291,
+      "d": "ones 9 and 1 make 10, tens 0 and 9 make 9, hundreds 7 and 2 make 9",
+      "u": "1 to 710, 90 to 800, 200 to 1,000"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {a} + ? = 1,000",
+   "ask": "ask: which number makes it a thousand? go up in jumps if you like | then write both numbers one below the other and add them in columns | ask: what do the ones make? the tens? the hundreds? why not ten each time? | then your child finds the partner of another number with this trick | answer: {b} | jumps: {u} | {d}",
+   "watch": [
+    {
+     "see": "makes ten in every place",
+     "means": "then the total is too large by 100 or more",
+     "next": "add it up: where do the traded ones go?"
+    },
+    {
+     "see": "sees that the tens and hundreds need only 9, because one more comes in",
+     "means": "has found the reason",
+     "next": "ask: which numbers have partners that end in 0?"
+    },
+    {
+     "see": "goes up in jumps and is right",
+     "means": "a safe way",
+     "next": "ask: can you see the partner without jumping?"
+    },
+    {
+     "see": "is off by ten or a hundred",
+     "means": "one trade too many or too few",
+     "next": "check with columns"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "finding the lost trade": "three-digit-addition-with-regrouping",
+  "numbers of different length": "three-digit-addition-no-regrouping and multi-digit-addition",
+  "numbers from digit cards": "multi-digit-addition-subtraction-3rd"
+ },
+ "sources": [
+  "https://files.eric.ed.gov/fulltext/ED578875.pdf",
+  "https://karenfusonmath.net/wp-content/uploads/2023/06/47-MD-Methods-Conceptual-Structures-JRME-1997.pdf"
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "title": "Minus stories",
+ "intro": "Your child is learning that minus fits three kinds of story: something goes away, two amounts are compared, or one part of a whole is missing.",
+ "errors": {
+  "follows-the-word": {
+   "means": "Your child may be taking a word, such as more or left, for the sign.",
+   "next": "Draw it and ask, \"Where is the number we look for?\""
+  },
+  "other-way-round": {
+   "means": "Your child may not be picturing the story.",
+   "next": "Ask, \"Must the answer be larger or smaller than the first number?\""
+  },
+  "one-off": {
+   "means": "Your child may have lost count, or typed the wrong number.",
+   "next": "Work it out once more in another way."
+  },
+  "repeats-a-number": {
+   "means": "Your child may not have caught the question.",
+   "next": "Tell only the question again."
+  },
+  "sees-only-taking-away": {
+   "means": "Your child may think minus always means taking away.",
+   "next": "Ask, \"Who has less at the end than at the start? Nobody?\""
+  },
+  "misses-that-something-goes": {
+   "means": "Your child may be looking at the numbers only.",
+   "next": "Play it with your fingers and ask, \"What is different at the end?\""
+  },
+  "mixes-comparing-and-parts": {
+   "means": "Your child may not see how many amounts there are.",
+   "next": "Ask, \"Is it one heap in two parts, or two heaps side by side?\""
+  }
+ },
+ "tasks": {
+  "listen-and-solve": {
+   "title": "Listen and solve",
+   "about": "This checks whether your child can solve short stories told aloud."
+  },
+  "gone-compared-or-the-other-part": {
+   "title": "Which kind of story?",
+   "about": "This checks whether your child can tell the three kinds of story apart."
+  },
+  "the-small-number-came-first": {
+   "title": "The small number first",
+   "materials": "Paper and pencil.",
+   "setup": "Read the story twice: {s} Then say, \"Somebody wrote {x}.\"",
+   "say": "Ask, \"Why might somebody write it like that?\" Your child draws one bar for the larger amount or the whole, and marks the known part in it. Ask, \"What does the sum have to look like?\" Work it out and check with plus. Answer: {g}. Check: {c}.",
+   "watch": [
+    {
+     "see": "Says the numbers must stand in the order of the story.",
+     "means": "Your child may be reading a story like a sum.",
+     "next": "Ask, \"From which amount can you take the other one?\""
+    },
+    {
+     "see": "Works out the right number and keeps the wrong sum.",
+     "means": "Your child may know the answer and not mind how it is written.",
+     "next": "Ask, \"Start with the small one and take the large one away. Do you have enough?\""
+    },
+    {
+     "see": "Draws the longer bar for the larger amount at once.",
+     "means": "Your child may see the story as two lengths.",
+     "next": "Ask, \"Where in your drawing is the answer?\""
+    },
+    {
+     "see": "Counts up from the small number.",
+     "means": "That is a good way.",
+     "next": "Ask, \"Which minus sum has the same answer?\""
+    }
+   ]
+  },
+  "same-numbers-another-kind-of-story": {
+   "title": "Same numbers, new story",
+   "materials": "You need nothing. Keep paper and pencil within reach.",
+   "setup": "Tell the story and let your child solve it: {s}",
+   "say": "Say, \"Now tell a new story with the same two numbers and the same answer. This time, {k}.\" Ask, \"Is it still the same sum? Why?\" Answer: {a} both times. An example: {ex}",
+   "watch": [
+    {
+     "see": "Changes only the names.",
+     "means": "Your child may not see the kind of story yet.",
+     "next": "Ask, \"Does something go away in your story?\""
+    },
+    {
+     "see": "Tells a story that needs plus.",
+     "means": "Your child may have lost the question.",
+     "next": "Solve it aloud and ask, \"Do you get {a}?\""
+    },
+    {
+     "see": "Tells a new kind of story with the same answer.",
+     "means": "Your child may see what the stories have in common.",
+     "next": "Ask, \"Can you do the third kind too?\""
+    },
+    {
+     "see": "Says a comparing story is no minus story.",
+     "means": "Your child may think minus always means taking away.",
+     "next": "Draw both bars, cover the part they have in common and ask, \"What is left?\""
+    }
+   ],
+   "values": {
+    "nothing goes away and two people are compared": "nothing may go away, and you compare two people"
+   }
+  },
+  "a-story-looks-for-its-question": {
+   "title": "Find the lost question",
+   "materials": "You need nothing. Keep paper and pencil within reach.",
+   "setup": "Tell this: {s} Then say, \"The question got lost.\"",
+   "say": "Your child finds a question that needs minus, and solves it. Then your child finds a question that the story cannot answer. One that works: {q}. One that does not: {n}",
+   "watch": [
+    {
+     "see": "Asks for the total where that makes sense.",
+     "means": "It is a fair question, but it needs plus.",
+     "next": "Solve it, then ask for one that needs minus."
+    },
+    {
+     "see": "Finds two different minus questions.",
+     "means": "Your child is playing with the story freely.",
+     "next": "Ask, \"Which one was harder to find?\""
+    },
+    {
+     "see": "Says that a story with two numbers can always be solved.",
+     "means": "Your child may not be checking what is known.",
+     "next": "Ask your own question that the story cannot answer, then ask, \"What are you missing?\""
+    },
+    {
+     "see": "Finds no question.",
+     "means": "Your child may need a start.",
+     "next": "Begin the question: how many more, how many are not, how many are gone."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "kind": "What kind of story is it? Tap one. Then tap the check mark.",
+  "kind.away": "Something that was there is gone or used up at the end.",
+  "kind.diff": "Two amounts stand side by side. The question asks for the gap.",
+  "kind.part": "It is one whole in two parts. One part is known, the other is asked for."
+ }
+}

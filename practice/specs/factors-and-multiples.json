@@ -1,0 +1,1140 @@
+{
+ "topic": "factors-and-multiples",
+ "understand": {
+  "words": "4 is a factor of 20 and 20 is a multiple of 4: one fact, seen from both ends",
+  "pair": "factors come in pairs that multiply to the number; try 1, 2, 3 in order until the pairs turn round",
+  "ends": "1 and the number itself are always factors; the number is also its own first multiple",
+  "endless": "a number has only so many factors, but its multiples never end",
+  "common": "any two numbers share the factor 1 and often more, and any two share multiples"
+ },
+ "can": {
+  "pair": {
+   "claim": "produce",
+   "does": "finds the partner of a factor"
+  },
+  "words": {
+   "claim": "recognize",
+   "does": "tells factor, multiple or neither"
+  },
+  "list": {
+   "claim": "recognize",
+   "does": "finds what is missing in a list of factors"
+  },
+  "rect": {
+   "claim": "explain",
+   "does": "finds all pairs and says why there are no more"
+  },
+  "common": {
+   "claim": "transfer",
+   "does": "finds a common multiple in a story"
+  },
+  "share": {
+   "claim": "transfer",
+   "does": "finds common factors in a story"
+  }
+ },
+ "errors": {
+  "does-not-go-in": {
+   "looks": "takes a number that leaves a rest",
+   "suggests": "may not have tried the division",
+   "next": "divide by it: is anything left over?"
+  },
+  "misses-the-link": {
+   "looks": "says neither, though one number goes into the other",
+   "suggests": "may not know this fact yet",
+   "next": "count by the smaller number: do you land on the larger one?"
+  },
+  "one-off": {
+   "looks": "is off by one",
+   "suggests": "may have miscounted",
+   "next": "check it the other way round"
+  },
+  "sees-a-link-that-is-not-there": {
+   "looks": "says factor or multiple though the division leaves a rest",
+   "suggests": "may go by the look, such as the same last digit",
+   "next": "divide: is anything left over?"
+  },
+  "swaps-factor-and-multiple": {
+   "looks": "says multiple for factor, or factor for multiple",
+   "suggests": "may mix up the two words",
+   "next": "a factor goes into the number; a multiple is what you reach when you count by the number"
+  },
+  "uses-the-sign-it-sees": {
+   "looks": "does what the sign says with the two numbers in sight",
+   "suggests": "may not see which number is missing",
+   "next": "say it as a story, then try the answer in the empty place"
+  },
+  "wrong-group": {
+   "looks": "picks a group that does not fit",
+   "suggests": "may be guessing, or may not know yet what the question means",
+   "next": "say in your own words what the question asks, then try one easy number"
+  }
+ },
+ "tasks": [
+  {
+   "id": "the-other-half-of-the-pair",
+   "can": "pair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "params": {
+    "op": "×",
+    "a": [
+     3,
+     12
+    ],
+    "b": [
+     3,
+     9
+    ],
+    "empty": "second"
+   },
+   "items": 8
+  },
+  {
+   "id": "factor-multiple-or-neither",
+   "can": "words",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "link",
+    "groups": {
+     "f": "a factor of it",
+     "m": "a multiple of it",
+     "n": "neither of them"
+    },
+    "items": [
+     {
+      "t": "What is 6 to 42?",
+      "g": "f",
+      "e": {
+       "m": "swaps-factor-and-multiple",
+       "n": "misses-the-link"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "What is 4 to 36?",
+      "g": "f",
+      "e": {
+       "m": "swaps-factor-and-multiple",
+       "n": "misses-the-link"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "What is 8 to 48?",
+      "g": "f",
+      "e": {
+       "m": "swaps-factor-and-multiple",
+       "n": "misses-the-link"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "What is 3 to 51?",
+      "g": "f",
+      "e": {
+       "m": "swaps-factor-and-multiple",
+       "n": "misses-the-link"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "What is 7 to 84?",
+      "g": "f",
+      "e": {
+       "m": "swaps-factor-and-multiple",
+       "n": "misses-the-link"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "What is 12 to 60?",
+      "g": "f",
+      "e": {
+       "m": "swaps-factor-and-multiple",
+       "n": "misses-the-link"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "What is 9 to 72?",
+      "g": "f",
+      "e": {
+       "m": "swaps-factor-and-multiple",
+       "n": "misses-the-link"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "What is 5 to 95?",
+      "g": "f",
+      "e": {
+       "m": "swaps-factor-and-multiple",
+       "n": "misses-the-link"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "What is 2 to 74?",
+      "g": "f",
+      "e": {
+       "m": "swaps-factor-and-multiple",
+       "n": "misses-the-link"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "What is 15 to 60?",
+      "g": "f",
+      "e": {
+       "m": "swaps-factor-and-multiple",
+       "n": "misses-the-link"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "What is 11 to 66?",
+      "g": "f",
+      "e": {
+       "m": "swaps-factor-and-multiple",
+       "n": "misses-the-link"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "What is 1 to 29?",
+      "g": "f",
+      "e": {
+       "m": "swaps-factor-and-multiple",
+       "n": "misses-the-link"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "What is 13 to 39?",
+      "g": "f",
+      "e": {
+       "m": "swaps-factor-and-multiple",
+       "n": "misses-the-link"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "What is 56 to 7?",
+      "g": "m",
+      "e": {
+       "f": "swaps-factor-and-multiple",
+       "n": "misses-the-link"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "What is 54 to 9?",
+      "g": "m",
+      "e": {
+       "f": "swaps-factor-and-multiple",
+       "n": "misses-the-link"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "What is 84 to 6?",
+      "g": "m",
+      "e": {
+       "f": "swaps-factor-and-multiple",
+       "n": "misses-the-link"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "What is 64 to 4?",
+      "g": "m",
+      "e": {
+       "f": "swaps-factor-and-multiple",
+       "n": "misses-the-link"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "What is 88 to 8?",
+      "g": "m",
+      "e": {
+       "f": "swaps-factor-and-multiple",
+       "n": "misses-the-link"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "What is 57 to 3?",
+      "g": "m",
+      "e": {
+       "f": "swaps-factor-and-multiple",
+       "n": "misses-the-link"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "What is 65 to 5?",
+      "g": "m",
+      "e": {
+       "f": "swaps-factor-and-multiple",
+       "n": "misses-the-link"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "What is 84 to 12?",
+      "g": "m",
+      "e": {
+       "f": "swaps-factor-and-multiple",
+       "n": "misses-the-link"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "What is 94 to 2?",
+      "g": "m",
+      "e": {
+       "f": "swaps-factor-and-multiple",
+       "n": "misses-the-link"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "What is 42 to 14?",
+      "g": "m",
+      "e": {
+       "f": "swaps-factor-and-multiple",
+       "n": "misses-the-link"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "What is 100 to 25?",
+      "g": "m",
+      "e": {
+       "f": "swaps-factor-and-multiple",
+       "n": "misses-the-link"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "What is 34 to 1?",
+      "g": "m",
+      "e": {
+       "f": "swaps-factor-and-multiple",
+       "n": "misses-the-link"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "What is 108 to 9?",
+      "g": "m",
+      "e": {
+       "f": "swaps-factor-and-multiple",
+       "n": "misses-the-link"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "What is 6 to 46?",
+      "g": "n",
+      "e": {
+       "f": "sees-a-link-that-is-not-there",
+       "m": "sees-a-link-that-is-not-there"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "What is 4 to 34?",
+      "g": "n",
+      "e": {
+       "f": "sees-a-link-that-is-not-there",
+       "m": "sees-a-link-that-is-not-there"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "What is 8 to 54?",
+      "g": "n",
+      "e": {
+       "f": "sees-a-link-that-is-not-there",
+       "m": "sees-a-link-that-is-not-there"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "What is 3 to 43?",
+      "g": "n",
+      "e": {
+       "f": "sees-a-link-that-is-not-there",
+       "m": "sees-a-link-that-is-not-there"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "What is 7 to 57?",
+      "g": "n",
+      "e": {
+       "f": "sees-a-link-that-is-not-there",
+       "m": "sees-a-link-that-is-not-there"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "What is 9 to 49?",
+      "g": "n",
+      "e": {
+       "f": "sees-a-link-that-is-not-there",
+       "m": "sees-a-link-that-is-not-there"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "What is 5 to 52?",
+      "g": "n",
+      "e": {
+       "f": "sees-a-link-that-is-not-there",
+       "m": "sees-a-link-that-is-not-there"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "What is 6 to 44?",
+      "g": "n",
+      "e": {
+       "f": "sees-a-link-that-is-not-there",
+       "m": "sees-a-link-that-is-not-there"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "What is 27 to 7?",
+      "g": "n",
+      "e": {
+       "f": "sees-a-link-that-is-not-there",
+       "m": "sees-a-link-that-is-not-there"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "What is 49 to 9?",
+      "g": "n",
+      "e": {
+       "f": "sees-a-link-that-is-not-there",
+       "m": "sees-a-link-that-is-not-there"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "What is 38 to 8?",
+      "g": "n",
+      "e": {
+       "f": "sees-a-link-that-is-not-there",
+       "m": "sees-a-link-that-is-not-there"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "What is 56 to 6?",
+      "g": "n",
+      "e": {
+       "f": "sees-a-link-that-is-not-there",
+       "m": "sees-a-link-that-is-not-there"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "What is 62 to 4?",
+      "g": "n",
+      "e": {
+       "f": "sees-a-link-that-is-not-there",
+       "m": "sees-a-link-that-is-not-there"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "What is 53 to 3?",
+      "g": "n",
+      "e": {
+       "f": "sees-a-link-that-is-not-there",
+       "m": "sees-a-link-that-is-not-there"
+      },
+      "w": "w39"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-is-missing",
+   "can": "list",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "miss",
+    "items": [
+     {
+      "id": "n12",
+      "show": "1, 2, 3, 6, 12",
+      "a": "4",
+      "no": {
+       "5": "does-not-go-in",
+       "8": "does-not-go-in"
+      }
+     },
+     {
+      "id": "n16",
+      "show": "1, 2, 8, 16",
+      "a": "4",
+      "no": {
+       "3": "does-not-go-in",
+       "5": "does-not-go-in"
+      }
+     },
+     {
+      "id": "n18",
+      "show": "1, 2, 3, 9, 18",
+      "a": "6",
+      "no": {
+       "5": "does-not-go-in",
+       "7": "does-not-go-in"
+      }
+     },
+     {
+      "id": "n20",
+      "show": "1, 2, 4, 10, 20",
+      "a": "5",
+      "no": {
+       "6": "does-not-go-in",
+       "8": "does-not-go-in"
+      }
+     },
+     {
+      "id": "n24",
+      "show": "1, 2, 3, 4, 6, 12, 24",
+      "a": "8",
+      "no": {
+       "7": "does-not-go-in",
+       "9": "does-not-go-in"
+      }
+     },
+     {
+      "id": "n28",
+      "show": "1, 2, 4, 7, 28",
+      "a": "14",
+      "no": {
+       "13": "does-not-go-in",
+       "11": "does-not-go-in"
+      }
+     },
+     {
+      "id": "n30",
+      "show": "1, 2, 3, 6, 10, 15, 30",
+      "a": "5",
+      "no": {
+       "7": "does-not-go-in",
+       "9": "does-not-go-in"
+      }
+     },
+     {
+      "id": "n32",
+      "show": "1, 2, 8, 16, 32",
+      "a": "4",
+      "no": {
+       "3": "does-not-go-in",
+       "5": "does-not-go-in"
+      }
+     },
+     {
+      "id": "n36",
+      "show": "1, 2, 3, 4, 6, 9, 18, 36",
+      "a": "12",
+      "no": {
+       "11": "does-not-go-in",
+       "8": "does-not-go-in"
+      }
+     },
+     {
+      "id": "n40",
+      "show": "1, 2, 4, 8, 10, 20, 40",
+      "a": "5",
+      "no": {
+       "6": "does-not-go-in",
+       "9": "does-not-go-in"
+      }
+     },
+     {
+      "id": "n42",
+      "show": "1, 2, 3, 6, 7, 21, 42",
+      "a": "14",
+      "no": {
+       "13": "does-not-go-in",
+       "15": "does-not-go-in"
+      }
+     },
+     {
+      "id": "n44",
+      "show": "1, 2, 4, 11, 44",
+      "a": "22",
+      "no": {
+       "21": "does-not-go-in",
+       "19": "does-not-go-in"
+      }
+     },
+     {
+      "id": "n45",
+      "show": "1, 3, 5, 15, 45",
+      "a": "9",
+      "no": {
+       "10": "does-not-go-in",
+       "12": "does-not-go-in"
+      }
+     },
+     {
+      "id": "n48",
+      "show": "1, 2, 3, 4, 8, 12, 16, 24, 48",
+      "a": "6",
+      "no": {
+       "5": "does-not-go-in",
+       "7": "does-not-go-in"
+      }
+     },
+     {
+      "id": "n50",
+      "show": "1, 2, 5, 25, 50",
+      "a": "10",
+      "no": {
+       "9": "does-not-go-in",
+       "7": "does-not-go-in"
+      }
+     },
+     {
+      "id": "n52",
+      "show": "1, 2, 4, 26, 52",
+      "a": "13",
+      "no": {
+       "14": "does-not-go-in",
+       "16": "does-not-go-in"
+      }
+     },
+     {
+      "id": "n54",
+      "show": "1, 2, 3, 6, 9, 27, 54",
+      "a": "18",
+      "no": {
+       "17": "does-not-go-in",
+       "19": "does-not-go-in"
+      }
+     },
+     {
+      "id": "n56",
+      "show": "1, 2, 4, 7, 14, 28, 56",
+      "a": "8",
+      "no": {
+       "6": "does-not-go-in",
+       "3": "does-not-go-in"
+      }
+     },
+     {
+      "id": "n60",
+      "show": "1, 2, 3, 5, 6, 10, 12, 15, 20, 30, 60",
+      "a": "4",
+      "no": {
+       "7": "does-not-go-in",
+       "9": "does-not-go-in"
+      }
+     },
+     {
+      "id": "n63",
+      "show": "1, 3, 9, 21, 63",
+      "a": "7",
+      "no": {
+       "6": "does-not-go-in",
+       "8": "does-not-go-in"
+      }
+     },
+     {
+      "id": "n64",
+      "show": "1, 2, 4, 16, 32, 64",
+      "a": "8",
+      "no": {
+       "7": "does-not-go-in",
+       "5": "does-not-go-in"
+      }
+     },
+     {
+      "id": "n66",
+      "show": "1, 2, 3, 11, 22, 33, 66",
+      "a": "6",
+      "no": {
+       "7": "does-not-go-in",
+       "9": "does-not-go-in"
+      }
+     },
+     {
+      "id": "n68",
+      "show": "1, 4, 17, 34, 68",
+      "a": "2",
+      "no": {
+       "3": "does-not-go-in",
+       "5": "does-not-go-in"
+      }
+     },
+     {
+      "id": "n70",
+      "show": "1, 2, 5, 7, 14, 35, 70",
+      "a": "10",
+      "no": {
+       "9": "does-not-go-in",
+       "6": "does-not-go-in"
+      }
+     },
+     {
+      "id": "n72",
+      "show": "1, 2, 3, 4, 6, 8, 12, 18, 24, 36, 72",
+      "a": "9",
+      "no": {
+       "10": "does-not-go-in",
+       "13": "does-not-go-in"
+      }
+     },
+     {
+      "id": "n75",
+      "show": "1, 3, 5, 15, 75",
+      "a": "25",
+      "no": {
+       "24": "does-not-go-in",
+       "26": "does-not-go-in"
+      }
+     },
+     {
+      "id": "n76",
+      "show": "1, 2, 4, 38, 76",
+      "a": "19",
+      "no": {
+       "18": "does-not-go-in",
+       "16": "does-not-go-in"
+      }
+     },
+     {
+      "id": "n78",
+      "show": "1, 2, 3, 13, 26, 39, 78",
+      "a": "6",
+      "no": {
+       "7": "does-not-go-in",
+       "9": "does-not-go-in"
+      }
+     },
+     {
+      "id": "n80",
+      "show": "1, 2, 4, 5, 8, 10, 16, 40, 80",
+      "a": "20",
+      "no": {
+       "19": "does-not-go-in",
+       "21": "does-not-go-in"
+      }
+     },
+     {
+      "id": "n81",
+      "show": "1, 3, 9, 81",
+      "a": "27",
+      "no": {
+       "26": "does-not-go-in",
+       "24": "does-not-go-in"
+      }
+     },
+     {
+      "id": "n84",
+      "show": "1, 2, 3, 4, 6, 7, 12, 14, 21, 42, 84",
+      "a": "28",
+      "no": {
+       "29": "does-not-go-in",
+       "31": "does-not-go-in"
+      }
+     },
+     {
+      "id": "n88",
+      "show": "1, 2, 8, 11, 22, 44, 88",
+      "a": "4",
+      "no": {
+       "3": "does-not-go-in",
+       "5": "does-not-go-in"
+      }
+     },
+     {
+      "id": "n90",
+      "show": "1, 2, 3, 5, 6, 9, 10, 15, 30, 45, 90",
+      "a": "18",
+      "no": {
+       "17": "does-not-go-in",
+       "14": "does-not-go-in"
+      }
+     },
+     {
+      "id": "n96",
+      "show": "1, 2, 3, 4, 6, 8, 16, 24, 32, 48, 96",
+      "a": "12",
+      "no": {
+       "13": "does-not-go-in",
+       "15": "does-not-go-in"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "all-the-rectangles",
+   "can": "rect",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 24,
+      "k": 4,
+      "p": "1 by 24, 2 by 12, 3 by 8, 4 by 6",
+      "f": "1, 2, 3, 4, 6, 8, 12, 24",
+      "s": "no rectangle is a square, so the factors come in pairs of two different numbers"
+     },
+     {
+      "n": 36,
+      "k": 5,
+      "p": "1 by 36, 2 by 18, 3 by 12, 4 by 9, 6 by 6",
+      "f": "1, 2, 3, 4, 6, 9, 12, 18, 36",
+      "s": "36 is 6 × 6, so one rectangle is a square and gives only one factor"
+     },
+     {
+      "n": 18,
+      "k": 3,
+      "p": "1 by 18, 2 by 9, 3 by 6",
+      "f": "1, 2, 3, 6, 9, 18",
+      "s": "no rectangle is a square, so the factors come in pairs of two different numbers"
+     },
+     {
+      "n": 16,
+      "k": 3,
+      "p": "1 by 16, 2 by 8, 4 by 4",
+      "f": "1, 2, 4, 8, 16",
+      "s": "16 is 4 × 4, so one rectangle is a square and gives only one factor"
+     }
+    ]
+   },
+   "materials": "squared paper, a pencil",
+   "setup": "say: draw every rectangle that has exactly {n} squares; turned ones count as the same",
+   "ask": "ask: how do you go about it, so that you miss none? | write the two sides of each | ask: when can you stop looking? | then write all factors of {n} in a row | answer: {k} rectangles: {p}; factors {f}; {s}",
+   "watch": [
+    {
+     "see": "tries 1, 2, 3 in order and stops when the sides trade places",
+     "means": "may have a way that finds all of them",
+     "next": "ask: why can nothing new come after that?"
+    },
+    {
+     "see": "leaves out the long thin one",
+     "means": "may forget 1 and the number itself",
+     "next": "ask: what about just one row?"
+    },
+    {
+     "see": "finds some at random",
+     "means": "may be right and still miss one",
+     "next": "make a list: does 1 work? 2? 3?"
+    },
+    {
+     "see": "draws a rectangle with a square too many",
+     "means": "a slip in counting, not in the idea",
+     "next": "multiply the sides to check"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-lamps-that-blink",
+   "can": "common",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 6,
+      "b": 8,
+      "x": "6, 12, 18, 24, 30",
+      "y": "8, 16, 24, 32",
+      "m": 24,
+      "z": 48,
+      "w": "answer: no, 24 is less than 6 × 8 = 48"
+     },
+     {
+      "a": 4,
+      "b": 10,
+      "x": "4, 8, 12, 16, 20, 24",
+      "y": "10, 20, 30",
+      "m": 20,
+      "z": 40,
+      "w": "answer: no, 20 is less than 4 × 10 = 40"
+     },
+     {
+      "a": 9,
+      "b": 6,
+      "x": "9, 18, 27",
+      "y": "6, 12, 18, 24",
+      "m": 18,
+      "z": 36,
+      "w": "answer: no, 18 is less than 9 × 6 = 54"
+     },
+     {
+      "a": 5,
+      "b": 7,
+      "x": "5, 10, 15, 20, 25, 30, 35, 40",
+      "y": "7, 14, 21, 28, 35, 42",
+      "m": 35,
+      "z": 70,
+      "w": "answer: here it is, but every 4 and every 10 seconds makes 20, not 40"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "tell: one lamp blinks every {a} seconds, another every {b} seconds; now they blink together",
+   "ask": "ask: when will they blink together again? how can you find out without waiting? | answer: the first at {x}; the second at {y}; both at {m} seconds | then ask: and the time after that? {z} | ask: is it always the two numbers multiplied? {w}",
+   "watch": [
+    {
+     "see": "writes both lists and looks for the first number in both",
+     "means": "may see a common multiple",
+     "next": "ask: which numbers will be in both lists later on?"
+    },
+    {
+     "see": "multiplies the two and is done",
+     "means": "that is always a time when both blink, but not always the first",
+     "next": "look for an earlier one in the lists"
+    },
+    {
+     "see": "adds the two numbers",
+     "means": "may only do something with them",
+     "next": "ask: does the first lamp blink then?"
+    },
+    {
+     "see": "acts it out by tapping",
+     "means": "a fine way to begin",
+     "next": "let each of you tap one lamp and count aloud together"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "bags-that-are-all-alike",
+   "can": "share",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 18,
+      "b": 24,
+      "x": "apples",
+      "y": "pears",
+      "c": "1, 2, 3, 6",
+      "g": 6,
+      "e": "3 apples and 4 pears"
+     },
+     {
+      "a": 20,
+      "b": 30,
+      "x": "red beads",
+      "y": "blue beads",
+      "c": "1, 2, 5, 10",
+      "g": 10,
+      "e": "2 red beads and 3 blue beads"
+     },
+     {
+      "a": 28,
+      "b": 42,
+      "x": "pencils",
+      "y": "stickers",
+      "c": "1, 2, 7, 14",
+      "g": 14,
+      "e": "2 pencils and 3 stickers"
+     },
+     {
+      "a": 12,
+      "b": 30,
+      "x": "oranges",
+      "y": "plums",
+      "c": "1, 2, 3, 6",
+      "g": 6,
+      "e": "2 oranges and 5 plums"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "tell: you have {a} {x} and {b} {y}; you make bags that are all just alike, and nothing is left over",
+   "ask": "ask: how many bags can you make? find all the answers | ask: what is the largest number of bags, and what is in each? | answer: {c} bags are possible; at most {g}, each with {e}",
+   "watch": [
+    {
+     "see": "looks for numbers that go into both",
+     "means": "may see common factors in a real job",
+     "next": "ask: why can it not be more than {g}?"
+    },
+    {
+     "see": "finds one answer and stops",
+     "means": "right so far",
+     "next": "ask: could it be more bags? fewer?"
+    },
+    {
+     "see": "makes bags that come out for only one of the two things",
+     "means": "may check just one number",
+     "next": "ask: and what happens with the other one?"
+    },
+    {
+     "see": "halves both again and again",
+     "means": "a good way, if nothing is left out",
+     "next": "ask: can you also split into threes, fives or sevens?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "numbers with only two factors": "prime-and-composite-numbers",
+  "what is left over": "division-with-remainders-3rd"
+ },
+ "sources": [
+  "https://mrbartonmaths.com/prime-number-probing-questions/",
+  "https://www.doe.virginia.gov/home/showpublisheddocument/63727/638893730727430000 (summary only)"
+ ],
+ "lines": {
+  "link": "What is the first number to the second?",
+  "link.f": "the first number goes into the second with nothing left",
+  "link.m": "counting by the second number, you reach the first",
+  "link.n": "dividing the larger by the smaller leaves a rest",
+  "link.w0": "6 × 7 = 42, so 6 goes into 42 with nothing left",
+  "link.w1": "4 × 9 = 36, so 4 goes into 36 with nothing left",
+  "link.w2": "8 × 6 = 48, so 8 goes into 48 with nothing left",
+  "link.w3": "3 × 17 = 51, so 3 goes into 51 with nothing left",
+  "link.w4": "7 × 12 = 84, so 7 goes into 84 with nothing left",
+  "link.w5": "12 × 5 = 60, so 12 goes into 60 with nothing left",
+  "link.w6": "9 × 8 = 72, so 9 goes into 72 with nothing left",
+  "link.w7": "5 × 19 = 95, so 5 goes into 95 with nothing left",
+  "link.w8": "2 × 37 = 74, so 2 goes into 74 with nothing left",
+  "link.w9": "15 × 4 = 60, so 15 goes into 60 with nothing left",
+  "link.w10": "11 × 6 = 66, so 11 goes into 66 with nothing left",
+  "link.w11": "1 × 29 = 29, so 1 goes into 29 with nothing left",
+  "link.w12": "13 × 3 = 39, so 13 goes into 39 with nothing left",
+  "link.w13": "7 × 8 = 56, so you reach 56 when you count by 7",
+  "link.w14": "9 × 6 = 54, so you reach 54 when you count by 9",
+  "link.w15": "6 × 14 = 84, so you reach 84 when you count by 6",
+  "link.w16": "4 × 16 = 64, so you reach 64 when you count by 4",
+  "link.w17": "8 × 11 = 88, so you reach 88 when you count by 8",
+  "link.w18": "3 × 19 = 57, so you reach 57 when you count by 3",
+  "link.w19": "5 × 13 = 65, so you reach 65 when you count by 5",
+  "link.w20": "12 × 7 = 84, so you reach 84 when you count by 12",
+  "link.w21": "2 × 47 = 94, so you reach 94 when you count by 2",
+  "link.w22": "14 × 3 = 42, so you reach 42 when you count by 14",
+  "link.w23": "25 × 4 = 100, so you reach 100 when you count by 25",
+  "link.w24": "1 × 34 = 34, so you reach 34 when you count by 1",
+  "link.w25": "9 × 12 = 108, so you reach 108 when you count by 9",
+  "link.w26": "46 ÷ 6 leaves 4",
+  "link.w27": "34 ÷ 4 leaves 2",
+  "link.w28": "54 ÷ 8 leaves 6",
+  "link.w29": "43 ÷ 3 leaves 1",
+  "link.w30": "57 ÷ 7 leaves 1",
+  "link.w31": "49 ÷ 9 leaves 4",
+  "link.w32": "52 ÷ 5 leaves 2",
+  "link.w33": "44 ÷ 6 leaves 2",
+  "link.w34": "27 ÷ 7 leaves 6",
+  "link.w35": "49 ÷ 9 leaves 4",
+  "link.w36": "38 ÷ 8 leaves 6",
+  "link.w37": "56 ÷ 6 leaves 2",
+  "link.w38": "62 ÷ 4 leaves 2",
+  "link.w39": "53 ÷ 3 leaves 2",
+  "miss.n12": "One factor of 12 is missing here. Which one?",
+  "miss.n12.why": "4 × 3 = 12; 3 is there, its partner is not",
+  "miss.n16": "One factor of 16 is missing here. Which one?",
+  "miss.n16.why": "4 × 4 = 16; 4 is its own partner",
+  "miss.n18": "One factor of 18 is missing here. Which one?",
+  "miss.n18.why": "6 × 3 = 18; 3 is there, its partner is not",
+  "miss.n20": "One factor of 20 is missing here. Which one?",
+  "miss.n20.why": "5 × 4 = 20; 4 is there, its partner is not",
+  "miss.n24": "One factor of 24 is missing here. Which one?",
+  "miss.n24.why": "8 × 3 = 24; 3 is there, its partner is not",
+  "miss.n28": "One factor of 28 is missing here. Which one?",
+  "miss.n28.why": "14 × 2 = 28; 2 is there, its partner is not",
+  "miss.n30": "One factor of 30 is missing here. Which one?",
+  "miss.n30.why": "5 × 6 = 30; 6 is there, its partner is not",
+  "miss.n32": "One factor of 32 is missing here. Which one?",
+  "miss.n32.why": "4 × 8 = 32; 8 is there, its partner is not",
+  "miss.n36": "One factor of 36 is missing here. Which one?",
+  "miss.n36.why": "12 × 3 = 36; 3 is there, its partner is not",
+  "miss.n40": "One factor of 40 is missing here. Which one?",
+  "miss.n40.why": "5 × 8 = 40; 8 is there, its partner is not",
+  "miss.n42": "One factor of 42 is missing here. Which one?",
+  "miss.n42.why": "14 × 3 = 42; 3 is there, its partner is not",
+  "miss.n44": "One factor of 44 is missing here. Which one?",
+  "miss.n44.why": "22 × 2 = 44; 2 is there, its partner is not",
+  "miss.n45": "One factor of 45 is missing here. Which one?",
+  "miss.n45.why": "9 × 5 = 45; 5 is there, its partner is not",
+  "miss.n48": "One factor of 48 is missing here. Which one?",
+  "miss.n48.why": "6 × 8 = 48; 8 is there, its partner is not",
+  "miss.n50": "One factor of 50 is missing here. Which one?",
+  "miss.n50.why": "10 × 5 = 50; 5 is there, its partner is not",
+  "miss.n52": "One factor of 52 is missing here. Which one?",
+  "miss.n52.why": "13 × 4 = 52; 4 is there, its partner is not",
+  "miss.n54": "One factor of 54 is missing here. Which one?",
+  "miss.n54.why": "18 × 3 = 54; 3 is there, its partner is not",
+  "miss.n56": "One factor of 56 is missing here. Which one?",
+  "miss.n56.why": "8 × 7 = 56; 7 is there, its partner is not",
+  "miss.n60": "One factor of 60 is missing here. Which one?",
+  "miss.n60.why": "4 × 15 = 60; 15 is there, its partner is not",
+  "miss.n63": "One factor of 63 is missing here. Which one?",
+  "miss.n63.why": "7 × 9 = 63; 9 is there, its partner is not",
+  "miss.n64": "One factor of 64 is missing here. Which one?",
+  "miss.n64.why": "8 × 8 = 64; 8 is its own partner",
+  "miss.n66": "One factor of 66 is missing here. Which one?",
+  "miss.n66.why": "6 × 11 = 66; 11 is there, its partner is not",
+  "miss.n68": "One factor of 68 is missing here. Which one?",
+  "miss.n68.why": "2 × 34 = 68; 34 is there, its partner is not",
+  "miss.n70": "One factor of 70 is missing here. Which one?",
+  "miss.n70.why": "10 × 7 = 70; 7 is there, its partner is not",
+  "miss.n72": "One factor of 72 is missing here. Which one?",
+  "miss.n72.why": "9 × 8 = 72; 8 is there, its partner is not",
+  "miss.n75": "One factor of 75 is missing here. Which one?",
+  "miss.n75.why": "25 × 3 = 75; 3 is there, its partner is not",
+  "miss.n76": "One factor of 76 is missing here. Which one?",
+  "miss.n76.why": "19 × 4 = 76; 4 is there, its partner is not",
+  "miss.n78": "One factor of 78 is missing here. Which one?",
+  "miss.n78.why": "6 × 13 = 78; 13 is there, its partner is not",
+  "miss.n80": "One factor of 80 is missing here. Which one?",
+  "miss.n80.why": "20 × 4 = 80; 4 is there, its partner is not",
+  "miss.n81": "One factor of 81 is missing here. Which one?",
+  "miss.n81.why": "27 × 3 = 81; 3 is there, its partner is not",
+  "miss.n84": "One factor of 84 is missing here. Which one?",
+  "miss.n84.why": "28 × 3 = 84; 3 is there, its partner is not",
+  "miss.n88": "One factor of 88 is missing here. Which one?",
+  "miss.n88.why": "4 × 22 = 88; 22 is there, its partner is not",
+  "miss.n90": "One factor of 90 is missing here. Which one?",
+  "miss.n90.why": "18 × 5 = 90; 5 is there, its partner is not",
+  "miss.n96": "One factor of 96 is missing here. Which one?",
+  "miss.n96.why": "12 × 8 = 96; 8 is there, its partner is not"
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "title": "Writing lines of numbers and signs",
+ "intro": "Your child is learning that a line of numbers and signs tells what to do and in which order, without being worked out. Parentheses are needed when the words do first what the signs would do later.",
+ "errors": {
+  "leaves-the-parentheses-out": {
+   "means": "Your child may think that a line is read from left to right.",
+   "next": "Ask, \"Which part is done first if there are no parentheses?\""
+  },
+  "puts-them-in-the-wrong-place": {
+   "means": "Your child may know that parentheses are needed, or may put them in every time.",
+   "next": "Underline what the words do first. Only that goes inside."
+  },
+  "multiplies-one-only": {
+   "means": "Your child may be stopping at the first number.",
+   "next": "Ask, \"Does the multiplying count for both?\""
+  },
+  "mixes-up-the-numbers": {
+   "means": "Your child may have read too fast.",
+   "next": "Touch each number in the words and in the line."
+  },
+  "turns-it-round": {
+   "means": "Your child may write the numbers in the order of the words.",
+   "next": "Ask, \"Which number do we start with, and which goes away?\""
+  },
+  "does-not-see-the-parentheses": {
+   "means": "Your child may see the parentheses as decoration.",
+   "next": "Cover all but the part in the parentheses. That is first."
+  },
+  "sees-parentheses-that-are-not-there": {
+   "means": "Your child may do the part seen last, or the adding, first.",
+   "next": "Multiplying comes first, then plus and minus from left to right."
+  },
+  "reads-from-the-left": {
+   "means": "Your child may forget that multiplying goes first.",
+   "next": "Look for × before you begin."
+  },
+  "thinks-parentheses-do-nothing": {
+   "means": "Your child may see the same numbers and signs.",
+   "next": "Act it out: 3 bags with 5 nuts and 1 fig each, or 3 bags of 5 nuts and 1 fig."
+  },
+  "thinks-another-look-is-another-number": {
+   "means": "Your child may be comparing how the lines look.",
+   "next": "Say what each line does and ask, \"Is anything added or left out?\""
+  },
+  "compares-the-wrong-way": {
+   "means": "Your child may not be asking what is multiplied or taken away.",
+   "next": "Try it with small, easy numbers."
+  }
+ },
+ "tasks": {
+  "from-words-to-signs": {
+   "title": "From words to signs",
+   "about": "This checks whether your child can find the line that says what the words say."
+  },
+  "from-signs-to-words": {
+   "title": "From signs to words",
+   "about": "This checks whether your child can find the words for a line."
+  },
+  "more-less-or-the-same": {
+   "title": "More, less or the same",
+   "about": "This checks whether your child can compare two lines without working them out."
+  },
+  "orders-for-a-robot": {
+   "title": "Orders for a robot",
+   "materials": "Paper slips and a pencil.",
+   "setup": "You are the robot, and you know only these rules: parentheses first, then × and ÷, then + and −, from left to right.",
+   "say": "Say, \"I should {w}. Write me the order on one line, signs and numbers only.\" Do exactly what the line says, aloud, step by step. Right: {r}. Without parentheses: {f}. If the wrong number comes out, your child mends the line. Then your child thinks of an order.",
+   "watch": [
+    {
+     "see": "Puts parentheses around what comes first.",
+     "means": "Your child knows what they are for.",
+     "next": "Ask, \"When would the robot do it right without them?\""
+    },
+    {
+     "see": "Writes the words down from left to right.",
+     "means": "That is the usual slip.",
+     "next": "Let the robot do it, and compare with what was meant."
+    },
+    {
+     "see": "Writes the first result, then goes on.",
+     "means": "Your child may know the way, but in two lines.",
+     "next": "Ask, \"How can you say all that in one line, without working anything out?\""
+    },
+    {
+     "see": "Puts parentheses everywhere.",
+     "means": "It is not wrong if they fit, but too many hide what matters.",
+     "next": "Ask, \"Which ones could go, and nothing would change?\""
+    }
+   ]
+  },
+  "a-story-for-each-line": {
+   "title": "A story for each line",
+   "materials": "Paper and a pencil.",
+   "setup": "Write both lines: {a} and {b}.",
+   "say": "Say, \"Same numbers, but not the same story.\" Your child tells or draws a story for each. One for the first line is {x}. One for the second is {y}. Ask, \"What do the parentheses mean in your story?\"",
+   "watch": [
+    {
+     "see": "Turns the parentheses into \"in each.\"",
+     "means": "Your child reads them as one thing that belongs together.",
+     "next": "Ask, \"How would you change the story, to turn one line into the other?\""
+    },
+    {
+     "see": "Tells the same story for both.",
+     "means": "Your child may not see what the parentheses do.",
+     "next": "Draw the bags and ask, \"What is inside, and what is outside?\""
+    },
+    {
+     "see": "Works both out and stops.",
+     "means": "The numbers are right, and the meaning is missing.",
+     "next": "Ask, \"That many of what?\""
+    }
+   ]
+  },
+  "how-many-times-as-large": {
+   "title": "How many times as large?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {o}, and under it {l}.",
+   "say": "Say, \"Do not work anything out.\" Ask, \"How do the two compare? How do you see that?\" Answer for the longer line: {a}. Then your child writes a line that is 4 times as large as this one, without working it out.",
+   "watch": [
+    {
+     "see": "Treats the part in the parentheses as one thing.",
+     "means": "Your child is ready for letters in place of numbers.",
+     "next": "Ask, \"Would that be so with any other numbers inside?\""
+    },
+    {
+     "see": "Starts to work it out.",
+     "means": "Your child may think a line is always a job to do.",
+     "next": "Cover the numbers inside with a finger and call it \"the heap.\""
+    },
+    {
+     "see": "Mixes up \"5 more\" and \"5 times.\"",
+     "means": "That is very common.",
+     "next": "Ask, \"What happens to a heap of 10?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "line.sumtimes": "Which line says the same? Tap one. Then tap the check mark.",
+  "line.timesadd": "Which line says the same? Tap one. Then tap the check mark.",
+  "line.diftimes": "Which line says the same? Tap one. Then tap the check mark.",
+  "line.lesssum": "Which line says the same? Tap one. Then tap the check mark.",
+  "line.lessless": "Which line says the same? Tap one. Then tap the check mark.",
+  "line.lesstimes": "Which line says the same? Tap one. Then tap the check mark.",
+  "back.sumtimes": "Which words say the same? Tap one. Then tap the check mark.",
+  "back.timesadd": "Which words say the same? Tap one. Then tap the check mark.",
+  "back.diftimes": "Which words say the same? Tap one. Then tap the check mark.",
+  "back.lesssum": "Which words say the same? Tap one. Then tap the check mark.",
+  "back.lessless": "Which words say the same? Tap one. Then tap the check mark.",
+  "back.lesstimes": "Which words say the same? Tap one. Then tap the check mark.",
+  "line.sumtimes.why": "The adding comes first, so the sum needs parentheses.",
+  "line.timesadd.why": "The multiplying comes first anyway, so no parentheses are needed.",
+  "line.diftimes.why": "The taking away comes first, so it needs parentheses.",
+  "line.lesssum.why": "Both numbers go away, so their sum stands in parentheses.",
+  "line.lessless.why": "Plus and minus go from left to right, so no parentheses are needed.",
+  "line.lesstimes.why": "The multiplying comes first anyway. The result is taken from the larger number.",
+  "back.sumtimes.why": "The parentheses come first: add, then multiply.",
+  "back.timesadd.why": "There are no parentheses, so the multiplying comes first.",
+  "back.diftimes.why": "The parentheses come first: take away, then multiply.",
+  "back.lesssum.why": "The parentheses come first. The sum is taken away as a whole.",
+  "back.lessless.why": "Plus and minus go from left to right.",
+  "back.lesstimes.why": "There are no parentheses. The multiplying comes first, then its result is taken away.",
+  "cmp": "Do not work them out. Which is more? Tap one. Then tap the check mark.",
+  "cmp.a": "Look at what the parentheses hold together, and at what gets multiplied or taken away. The first line ends up larger.",
+  "cmp.b": "Look at what the parentheses hold together, and at what gets multiplied or taken away. The second line ends up larger.",
+  "cmp.same": "It is written in another way, but the same is added, taken away or multiplied."
+ }
+}

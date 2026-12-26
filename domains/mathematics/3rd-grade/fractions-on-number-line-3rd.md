@@ -19,28 +19,39 @@ status: validated
 # Fractions on a Number Line
 
 ## Core Idea
-Fractions are located between 0 and 1 on a number line. For halves: mark 0, 1/2, 1. For thirds: mark 0, 1/3, 2/3, 1. Equal spacing ensures accurate representation.
+A fraction is a number with its own place on the number line. For fourths, split the way from 0 to 1 into 4 equal steps, and 3/4 is 3 steps from 0. The steps must be equal. 4/4 is 1. On this page you look at the way from 0 to 1, but fractions go on after 1, and 5/4 is one step past it.
 
 ## How It's Best Learned
-Draw number lines carefully with equal spacing. Use rulers or folded paper for accuracy.
+You need squared paper or a ruler, a paper strip and a pencil.
+
+1. Draw a line 12 centimeters long. Write 0 and 1 at the ends.
+2. Where is 3/4? 12 ÷ 4 = 3, so each step is 3 centimeters. Three steps make 9 centimeters.
+3. Now go back. A dot lies 8 centimeters from 0. What part of the way is that? It is 8 of 12, or 2/3.
+4. Fold a strip as long as the line into thirds. Hold it under the line to check.
+5. Try a harder one. A mark 5 centimeters after 0 is 1/3. Where is 1? Three such steps make 15 centimeters.
+
+If you are stuck, count the steps between the marks, not the marks. Start at 0.
 
 ## Common Misconceptions
-Unequal spacing; misplacing fractions; not recognizing that fractions are between 0 and 1.
+- You may make unequal steps. Measure or fold.
+- You may count the marks, starting with the 0. Count the steps instead.
+- You may count from the 1. A fraction tells how far it is from 0.
+- You may think all fractions lie between 0 and 1. 4/4 is 1, and 5/4 lies past it.
 
 ## Questions
 
 ```yaml
-- question: "A student draws a number line from 0 to 1 and wants to place 1/2. She divides the space into 2 parts but makes one part bigger than the other. Where will her 1/2 mark end up?"
+- question: "Somebody splits the way from 0 to 1 into 2 parts, one longer than the other, and writes 1/2 at the split. Where is that mark?"
   type: multiple-choice
   options:
-    - "Exactly halfway — the fraction 1/2 always lands in the middle no matter what"
-    - "In the wrong place — unequal parts mean the mark won't represent the true halfway point"
-    - "The mark will be correct as long as it is between 0 and 1"
-    - "It doesn't matter where 1/2 is placed as long as it's to the right of 0"
+    - "Just in the middle: 1/2 is the middle by its name"
+    - "Not in the middle, so it is not the place of 1/2"
+    - "In the right place, as long as it is somewhere between 0 and 1"
+    - "Past the 1"
   answer: 1
-  explanation: "Equal spacing is the critical requirement. The fraction 1/2 means one of two EQUAL parts. If the parts are unequal, the dividing mark doesn't land halfway — it represents some other fraction, not 1/2. The visual location only correctly represents a fraction when the segments are truly equal. This is why using a ruler or folded paper to create equal divisions is so important."
+  explanation: "1/2 is one of two equal steps. Unequal steps put the mark at another number."
 
-- question: "When placing the fraction 3/5 on a number line from 0 to 1, what does the denominator (5) tell you to do?"
+- question: "You want to place 3/5 on a number line from 0 to 1. What does the 5 tell you to do?"
   type: multiple-choice
   options:
     - "Place the mark 5 units past 0"
@@ -48,28 +59,28 @@ Unequal spacing; misplacing fractions; not recognizing that fractions are betwee
     - "Place the mark 3 spaces to the right of the number 5"
     - "Make 3 marks and label the last one 5"
   answer: 1
-  explanation: "The denominator tells you the total number of equal parts to divide the 0-to-1 segment into. For fifths, you create 5 equal parts — making 4 division marks between 0 and 1. The numerator (3) then tells you which mark to use: the third one. On a number line, the denominator is a 'how many equal pieces' instruction, and the numerator is a 'which piece' instruction."
+  explanation: "The bottom number tells how many equal parts to make between 0 and 1. For fifths, that is 5 parts. The top number tells how many of these steps to go from 0, so 3/5 is at the end of the third step."
 
 - question: "On a number line, 1/2 is located to the right of 1/3, which means 1/2 is greater than 1/3."
   type: true-false
   answer: true
-  explanation: "On a number line, numbers farther to the right are always larger. 1/2 sits exactly halfway between 0 and 1. 1/3 sits one-third of the way between 0 and 1 — closer to 0. So 1/2 is to the right of 1/3, confirming that 1/2 > 1/3. This is one of the powerful things about the number line: it makes fraction comparisons visual and immediate, even when thinking about pizza slices doesn't make the comparison obvious."
+  explanation: "Farther right means more. 1/2 lies in the middle between 0 and 1. 1/3 is only the first of three equal steps, so it lies closer to 0."
 
 - question: "To place the fraction 1/3 on a number line from 0 to 1, you divide the space into 3 equal parts and place the mark at the third division point."
   type: true-false
   answer: false
-  explanation: "The third division point from 0 is 3/3, which equals 1 — a whole number, not 1/3. The mark for 1/3 goes at the FIRST division point after 0. When you divide 0 to 1 into three equal parts, you create marks at 1/3, 2/3, and 3/3 (=1). The numerator tells you which mark: 1/3 is the first, 2/3 is the second, and 3/3 is the third (landing on 1)."
+  explanation: "The third mark is 3/3, which is 1. For 1/3 you go only one step from 0, so it is at the first mark."
 
 - question: "Why must the parts be equal when placing a fraction on a number line, and what goes wrong if they aren't?"
   type: short-answer
-  answer: "A fraction represents a specific distance from zero — exactly that fraction of the total distance from 0 to 1. If the parts aren't equal, the mark lands at a different distance than intended, representing a different fraction. Unequal parts mean the visual location is simply wrong — it no longer shows the fraction you were trying to place."
-  explanation: "Fractions on a number line are precise locations, not approximate zones. 1/2 means exactly halfway, no more and no less. This is fundamentally different from thinking of fractions as 'roughly half a pizza' — on a number line, precision is required, which is why this representation builds a more rigorous understanding of what fractions actually are."
+  answer: "A fraction tells how far it is from 0. If the steps are not equal, the mark lands too far left or too far right. Then it is the place of another number."
+  explanation: "1/2 lies just in the middle between 0 and 1. If one step is longer than the other, the mark between them is not in the middle, so it is not 1/2."
 ```
 
 ## Explainer
 
-You already know that fractions like 1/2, 1/3, and 1/4 represent parts of a whole. Now you are placing them on a number line — and this changes how you think about them in an important way. On a number line, a fraction is not a piece of a shape; it is a **location**, a specific distance from zero. This is a deeper understanding of what fractions are: they are numbers, just like 1, 2, or 5.
+You know fractions as parts of a thing, such as 1/2 of a strip. On a number line, a fraction is a place. It tells how far you are from 0. So a fraction is a number, just like 1, 2 or 5.
 
-To place 1/2 on a number line from 0 to 1, you divide the segment between 0 and 1 into 2 **equal parts**. The equal part requirement is critical — if the parts are unequal, your fraction placement will be wrong. The point exactly halfway between 0 and 1 is 1/2. For thirds, divide the segment into 3 equal parts: the first mark is 1/3, the second is 2/3, and the third lands on 1. Notice that 3/3 equals 1 — the fraction's numerator matching the denominator always lands exactly on the whole number.
+To find the place of 1/2, split the way from 0 to 1 into 2 **equal parts**. The mark in the middle is 1/2. For thirds, make 3 equal parts. The first mark is 1/3, the second is 2/3, and the third is 1. So 3/3 is the same as 1. That is true whenever the top and the bottom number are the same (and not 0).
 
-A useful trick is to fold a strip of paper to create equal divisions, then lay it under your number line to mark the points accurately. This makes the equal-spacing requirement physical and concrete. Once you can place unit fractions confidently, the number line becomes a powerful tool for comparing fractions: a fraction farther to the right is always larger. 1/2 sits farther right than 1/3, so 1/2 > 1/3 — something that is not always obvious when you are thinking about pizza slices, but is immediately visible on a number line.
+Here is a trick. Cut a strip of paper as long as the way from 0 to 1. Fold it into equal parts and lay it under the line. Now you can mark the places. The number line also helps you compare. The fraction farther to the right is more. 1/2 lies farther right than 1/3, so 1/2 > 1/3.

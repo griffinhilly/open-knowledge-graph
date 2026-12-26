@@ -22,14 +22,24 @@ status: validated
 # Estimation with Decimals
 
 ## Core Idea
-Estimation with decimals means rounding decimal numbers before performing arithmetic to get a quick, approximate answer. For example, to estimate 4.78 + 3.14, round each to the nearest whole number (5 + 3 = 8) or nearest tenth (4.8 + 3.1 = 7.9). This skill helps students check whether their exact answers are reasonable — if you compute 4.78 + 3.14 and get 79.2, an estimate of 8 immediately flags the error. Estimation is also valuable when exact answers are unnecessary, such as budgeting at a grocery store or approximating measurements.
+Estimating means you round the numbers first and then work with the easy ones. So 4.78 + 3.14 is about 5 + 3, which is about 8. If your exact answer is 79.2, you see at once that the point is in the wrong place. Often "about" is all you need.
 
 ## How It's Best Learned
-Start with money contexts: "About how much will these three items cost?" before calculating exactly. Practice estimating sums, differences, and products by rounding to different places (nearest whole number, nearest tenth) and comparing the estimate to the exact answer to build number sense.
+1. Say the rounded numbers aloud. 6.93 × 2.1 is about 7 × 2.
+2. Write "about 14" before you work it out.
+3. Work it out: 14.553. Compare. It is near 14, so the point is in the right place.
+4. Look which way you rounded. In a sum, both up means the estimate is too high. Both down means it is too low.
+5. When you take away, a larger second number makes the estimate too low.
+6. When you want to be sure that your money is enough, round every price up.
+
+If you are stuck, round to whole numbers and forget the rest until the end.
 
 ## Common Misconceptions
-- Thinking estimation is "wrong" or sloppy — it is a deliberate strategy, not a lack of precision.
-- Rounding all numbers the same direction (always up or always down), which can systematically inflate or deflate the estimate instead of balancing rounding errors.
+- You think that an estimate is a wrong answer. It is a fast answer to "about how much?" and a guard for the exact one.
+- You round after the exact sum, and then it guards nothing. Round first.
+- You think the estimate must be equal to the answer. Near is enough.
+- You believe any answer with the right digits. 14553 can be 1.4553, 14.553 or 145.53, and only the size tells which.
+- You round prices to the nearest dollar when the money must be enough. $3.20, $5.40, $6.30 and $4.40 look like 18 dollars, but they are $19.30. Round every price up.
 
 ## Questions
 
@@ -42,40 +52,48 @@ Start with money contexts: "About how much will these three items cost?" before 
     - "Estimation cannot be used to check multiplication, only addition"
     - "They should have rounded to the nearest tenth for a more reliable estimate"
   answer: 1
-  explanation: "The estimate of 14 creates a 'target neighborhood.' An exact answer of 145.53 is ten times too large, which signals a misplaced decimal point. Estimation's primary purpose is catching errors of this magnitude — it does not give the right answer, it tells you whether your answer is in the right ballpark. Options A and C misunderstand this function."
+  explanation: "The estimate says that the answer is about 14. 145.53 is about ten times as large, so the decimal point has probably slipped by one place. Rounding changes an answer only a little, never ten times. An estimate does not give the exact answer, but it shows whether the size can be right."
 
-- question: "When estimating 3.47 + 8.62, a student always rounds both numbers up to get 4 + 9 = 13. The exact answer is 12.09. What is the problem with always rounding the same direction?"
+- question: "Lin estimates 3.47 + 8.62 and rounds both numbers up: 4 + 9 = 13. How does 13 compare with the exact sum?"
   type: multiple-choice
   options:
-    - "Nothing — any consistent rounding method produces a valid estimate"
-    - "The estimate will always be lower than the exact answer"
-    - "The estimate consistently overcounts, missing the error-cancellation benefit of mixed rounding"
-    - "Rounding to whole numbers is too imprecise for addition problems"
-  answer: 2
-  explanation: "When you round 3.47 up to 4 (+0.53 error) and 8.62 up to 9 (+0.38 error), both errors push the estimate high, giving 13 instead of 12.09. If instead you round 3.47 up to 4 but 8.62 down to 9 — well, 8.62 rounds naturally to 9 — a better example is 3.47+8.32: rounding 3.47 up (+0.53) and 8.32 down (−0.32) means the errors partially cancel, giving a closer estimate. Mixing directions reduces systematic bias in your estimates."
+    - "It is too low, because rounding loses something"
+    - "It is too high, because both numbers got larger"
+    - "It is exactly right, because both went the same way"
+    - "You cannot know without working it out"
+  answer: 1
+  explanation: "3.47 became 0.53 larger and 8.62 became 0.38 larger, so the estimate is too high. The exact sum is 12.09. Rounding 3.47 to the nearest whole number gives 3, and 3 + 9 = 12 is nearer."
 
 - question: "Estimation with decimals is most useful for catching major errors like misplaced decimal points, not for producing exact answers."
   type: true-false
   answer: true
-  explanation: "Correct. The explainer describes estimation as producing a 'target neighborhood' to verify against. If your computed answer falls far outside that neighborhood (e.g., 79.2 when the estimate is 8), a significant error — most likely a decimal point mistake — has occurred. Estimation deliberately trades precision for speed and is not designed to replace exact computation."
+  explanation: "An estimate tells about how large the answer must be. 79.2 is far from 8, so the point has slipped. For the exact answer you still have to work it out."
 
-- question: "Rounding all numbers up is the safest estimation strategy because it guarantees the estimate will never be lower than the true answer."
+- question: "You want to be sure that your money is enough for four things. Then it is a good plan to round every price up."
   type: true-false
-  answer: false
-  explanation: "Always rounding up produces a consistently inflated estimate, which is actually less accurate than mixed rounding. The best estimates mix rounding directions so that upward rounding errors partially cancel downward ones. A 'safe' strategy that is systematically high misleads you just as much as one that is systematically low — both pull the estimate away from the true value."
+  answer: true
+  explanation: "If the rounded-up prices fit, the real ones fit too, since they are lower. For the question of about how much, rounding to the nearest dollar comes closer."
 
-- question: "Why does mixing rounding directions (some numbers round up, some down) produce a better estimate than always rounding in the same direction?"
+- question: "Why is the estimate of a sum often nearer when one number is rounded up and the other down?"
   type: short-answer
-  answer: "When some numbers round up and others round down, the overestimates and underestimates partially cancel each other, keeping the total estimate close to the true value. Always rounding in one direction stacks errors together, pushing the estimate consistently above or below the exact answer."
-  explanation: "This is the principle of error cancellation. In 4.78 + 3.14, rounding 4.78 up to 5 adds +0.22 to the estimate, while rounding 3.14 down to 3 subtracts −0.14. Net error: only +0.08. The estimate of 8 is very close to the exact 7.92 because the errors partially offset. If both had been rounded up (5 + 4 = 9), the estimate would overshoot by nearly 1."
+  answer: "What is added on one side is partly lost on the other."
+  explanation: "In 4.78 + 3.14, rounding to 5 and 3 adds 0.22 on one side and takes away 0.14 on the other, so 8 is only 0.08 too high. The exact sum is 7.92. Rounding both up gives 9, which is 1.08 too high, a little more than 1."
 ```
 
 ## Explainer
 
-You already know how to round decimal numbers — moving a decimal like 3.67 to the nearest tenth gives 3.7, or to the nearest whole number gives 4. You also know how to add and subtract decimals exactly. **Estimation with decimals** combines those two skills: round first, then compute with the simpler numbers. The goal is to get an answer that is close enough to be useful without doing the full calculation.
+You can round decimals already. Estimating means you round first and then work.
 
-The most important use case is **reasonableness checking**. Decimal arithmetic is error-prone because of the decimal point — slide it one place and your answer is off by a factor of ten. Before you even start computing 4.78 + 3.14, spend two seconds estimating: "About 5 plus 3 is about 8." Now if your pencil-and-paper work produces 79.2, you know instantly that something went wrong — the answer should be near 8, not near 80. The estimate does not give you the right answer; it gives you a target neighborhood to verify against.
+With plus: 4.78 + 3.14 is about 5 + 3 = 8. The exact sum is 7.92.
 
-The choice of **which place to round to** depends on context. For grocery store totals, rounding to the nearest dollar (whole number) is fast and accurate enough: \$4.78 rounds to \$5, \$3.14 rounds to \$3, estimate is \$8. For a science measurement where tenths matter, round to the nearest tenth instead. There is no single correct rounding place — match the precision of your estimate to the precision the situation requires.
+With times: 6.93 × 2.1 is about 7 × 2 = 14. The exact answer is 14.553.
 
-Watch out for the direction of your rounding errors. If you always round up, your estimate will consistently be higher than the exact answer. If you always round down, it will be lower. The best estimates mix rounding directions — some numbers round up, some down — so the errors partially cancel out, producing an estimate closer to the true value. For example, in 4.78 + 3.14, rounding 4.78 up to 5 introduces a small overcount (+0.22), while rounding 3.14 down to 3 introduces a small undercount (−0.14). The errors partially cancel, and the estimate of 8 is very close to the exact 7.92. Being aware of rounding direction makes you a smarter estimator, not just a faster one.
+With divided by: 24.4 ÷ 4 is about 24 ÷ 4 = 6. Choose numbers close by that divide well. The exact answer is 6.1.
+
+An estimate guards your answer. If you get 79.2 for 4.78 + 3.14, the point has slipped, because the answer must be near 8.
+
+Which way is the estimate off? In a sum, if both numbers went up, it is too high. If both went down, it is too low. If one went up and one went down, the larger change decides.
+
+Taking away is different. 9.3 − 3.8 is about 9 − 4 = 5. The first number got smaller, and you took away more. So 5 is too low. The exact answer is 5.5.
+
+How you round depends on what you need it for. To be sure in a shop, round up. To know about how much, round to the nearest.

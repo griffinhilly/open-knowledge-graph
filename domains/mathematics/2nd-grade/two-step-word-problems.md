@@ -31,61 +31,80 @@ status: validated
 # Two-Step Word Problems
 
 ## Core Idea
-A two-step word problem requires two separate calculations to find the answer. For example: 'Maria had 45 stickers. She gave 18 to a friend and then bought 12 more. How many does she have now?' — requires first subtracting (45 − 18 = 27), then adding (27 + 12 = 39). Students must identify what is known, what is asked, and plan the two operations before computing.
+Some stories need two sums, one after the other. There are 45 birds, 18 fly off, then 12 come. First 45 − 18 = 27, then 27 + 12 = 39. The number in the middle, 27, answers a hidden question: how many were there after some flew off? Say your plan first: first I will, then I will.
 
 ## How It's Best Learned
-Teach students to underline key information and write a plan: 'First I will… then I will…' Draw a bar model or tape diagram to represent the problem structure. Have students write intermediate answers and label them so the sequence of steps is visible.
+1. Tell a story: 45 birds, 18 fly off, then 12 come. Ask only, "First more or fewer? And then?"
+2. Your child names the two signs, minus and plus, before working anything out.
+3. Ask for the hidden question: "What must we know first?"
+4. Your child works out both steps and writes a word beside the number in the middle: 27 birds stayed.
+5. Tell this one: 86 stickers, 23 are used today and 17 tomorrow. Do it one after the other. Then do both at once: 23 + 17 = 40 and 86 − 40 = 46.
+6. End with a story of one step only, so that your child has to look.
+
+If your child is stuck, play only the first half of the story, then stop and write the number down.
 
 ## Common Misconceptions
-- Solving only one of the two required steps.
-- Choosing the wrong operations — addition when subtraction is needed, or vice versa.
-- Losing track of intermediate results when not writing them down.
+- Your child stops after the first step. Read the question again and ask, "Does 27 answer it?"
+- Your child keeps the first sign for both steps. At the second event ask, "More or fewer now?"
+- Your child puts together two amounts that go away and stops there. Ask, "What does 40 count?" It counts the used ones, not those that are left.
+- Your child goes by one word. Leo has 48 cards, and that is 15 more than Ana has. So Ana has fewer, and you take away: 48 − 15 = 33. Ask, "Who has more?"
+- Your child loses the number in the middle. Have them write it down with a word beside it.
 
 ## Questions
 
 ```yaml
-- question: "A baker made 48 muffins. She sold 23 in the morning and then baked 15 more. A student writes: 48 − 23 = 25 and stops. What is wrong?"
+- question: "There are 48 muffins. 23 are sold, then 15 more are baked. Leo writes 48 − 23 = 25 and stops. What is missing?"
   type: multiple-choice
   options:
-    - "The student chose the wrong operation — it should be 48 + 23 first"
-    - "The student found only the intermediate result; the second step (adding 15 more muffins) was never completed"
-    - "The student used the wrong numbers — the 15 and 23 should be added first"
-    - "Nothing is wrong — 25 is the correct final answer"
-  answer: 1
-  explanation: "The problem has two events: selling 23 muffins (subtraction) and then baking 15 more (addition). The student completed only the first operation and stopped. The intermediate result — 25 muffins remaining after the morning sale — is not the final answer. The second step (25 + 15 = 40) must still be done. This is the most common error in two-step problems: stopping after the first calculation."
-
-- question: "In the muffin problem above, what does the number 25 represent?"
-  type: multiple-choice
-  options:
-    - "The final answer — how many muffins the baker has at the end"
-    - "The total number of muffins sold and baked combined"
-    - "An intermediate result — muffins remaining after the morning sale, which becomes the starting number for step two"
-    - "The number of muffins baked in the second batch"
+    - "Nothing, because 25 is the answer"
+    - "He must first add 23 and 15 and stop there"
+    - "The 15 new muffins have not been added yet"
+    - "He should have added the 23 muffins, not taken them away"
   answer: 2
-  explanation: "An intermediate result is an answer to the first step that is not the final answer — it is the starting point for the second step. Identifying it correctly is what makes two-step problems work. In this problem, 25 is the number of muffins left after selling 23; it is not a final answer but a necessary stepping stone to find how many remain after baking 15 more."
+  explanation: "25 is only the number in the middle. Then 25 + 15 = 40 muffins."
 
-- question: "In a two-step word problem, the answer to the first step becomes the starting number for the second step."
+- question: "There are 48 muffins. 23 are sold, then 15 more are baked. You work out 48 − 23 = 25. What does the 25 tell you?"
+  type: multiple-choice
+  options:
+    - "How many there are at the very end"
+    - "How many muffins were baked the second time"
+    - "How many muffins were baked and sold in all"
+    - "How many there are just before the baking"
+  answer: 3
+  explanation: "25 are left after the selling. The new ones are not in it yet. At the end there are 25 + 15 = 40."
+
+- question: "There are 86 stickers. 23 are used today and 17 tomorrow. You may add 23 and 17 first and then take that away once."
   type: true-false
   answer: true
-  explanation: "This is the defining feature of a two-step problem. The two operations are chained: you use the result of step one as input for step two. In the playground example (45 students, 18 go inside, 12 come back out), you cannot compute the final count until you first know how many stayed when 18 left. That intermediate result (27) feeds directly into the second operation."
+  explanation: "23 + 17 = 40 and 86 − 40 = 46. One after the other gives the same: 86 − 23 = 63 and 63 − 17 = 46."
 
-- question: "If a word problem contains two numbers, it must be a two-step problem."
+- question: "If there are two numbers in a story, it always needs two steps."
   type: true-false
   answer: false
-  explanation: "The number of numbers in a problem does not determine whether it is one-step or two-step. A one-step problem like 'Maria has 45 stickers and gives 18 away — how many does she have?' contains two numbers but requires only one operation. What makes a problem two-step is that two separate operations are needed to find the answer, not how many numbers appear in the story."
+  explanation: "Maria has 45 stickers and gives 18 away. How many are left? Two numbers stand there, and one step is enough: 45 − 18 = 27. What counts is how many things you have to find out."
 
-- question: "Why is writing out the intermediate result (the answer to step one) important when solving a two-step word problem?"
+- question: "Why is it good to write down the number in the middle?"
   type: short-answer
-  answer: "The intermediate result is the answer to the first step and the starting number for the second step. Writing it down makes the chain of reasoning visible and prevents errors: you can check that step one is right before using it in step two. Students who do both steps mentally often lose track of the intermediate result, use the wrong number in step two, or confuse it with the final answer."
-  explanation: "Externalizing the intermediate result is a study habit that scales to more complex problems. Tape diagrams and bar models work on the same principle — they make the problem's structure visible before any calculation happens. The written intermediate answer is not just bookkeeping; it is evidence that the student correctly identified what the first step was asking for."
+  answer: "It is the answer to the first step, and the second step starts with it. If you write it down with a word beside it, you do not lose it, and you do not take it for the end."
+  explanation: "You can also check the first step before you go on."
 ```
 
 ## Explainer
 
-You already know how to solve one-step word problems — you read the situation, figure out whether to add or subtract, and compute. A **two-step word problem** is simply two of those problems chained together. The answer to the first step becomes the starting point for the second step. The trick is recognizing that two separate questions are hiding inside one story.
+Some stories need two sums, one after the other. These are **two-step word problems**.
 
-Consider this problem: "There are 45 students on the playground. 18 go inside for lunch, then 12 more come out to play. How many students are on the playground now?" You can't answer this in one operation. First you have to find how many remained after 18 left (45 − 18 = 27), then find how many there are after 12 more arrived (27 + 12 = 39). The 27 is an **intermediate result** — it is not the final answer, but you must find it before you can take the next step.
+Here is an example. There are 45 students on the playground. 18 go inside for lunch. Then 12 more come out. How many are on the playground now?
 
-The most important habit is to make your plan before you calculate. Ask yourself: what happens first in the story? What happens second? Write it out: "First: subtract 18 from 45. Then: add 12 to the result." Many students rush to compute and end up solving only one step, or picking the wrong operations. Slowing down to identify the two actions in the story — and the order they happen — prevents most errors.
+First make a plan. Some go, so first take away. Then more come, so add.
 
-Drawing a **tape diagram** or bar model is a powerful way to see the structure. Draw a bar for the starting amount, show what is removed or added in step one, and then show what changes in step two. The visual makes it obvious how the two operations fit together. As you encounter more complex problems, this habit of mapping the story before computing becomes even more valuable.
+Step one: 45 − 18 = 27. That is how many were left after some went in.
+
+Step two: 27 + 12 = 39. Now 39 students are on the playground.
+
+27 is the number in the middle. It is not the answer yet. Write it down with a word beside it.
+
+One word does not tell you to add or take away. Leo has 48 cards. That is 15 more than Ana has. So Ana has fewer: 48 − 15 = 33.
+
+A bar can help. Draw one bar for all of it. Mark what goes or comes.
+
+At the end, read the question again. Does your number answer it?

@@ -1,0 +1,252 @@
+{
+ "title": "Factors and multiples",
+ "intro": "The child is learning that a factor goes into a number with nothing left, and a multiple is what you reach by counting. 4 is a factor of 20, and 20 is a multiple of 4.",
+ "errors": {
+  "does-not-go-in": {
+   "means": "The child may not have tried the division.",
+   "next": "Divide by it. Ask, \"Is anything left over?\""
+  },
+  "misses-the-link": {
+   "means": "The child may not know this fact yet.",
+   "next": "Count by the smaller number. Ask, \"Do you land on the larger one?\""
+  },
+  "one-off": {
+   "means": "The child may have miscounted.",
+   "next": "Check it the other way round."
+  },
+  "sees-a-link-that-is-not-there": {
+   "means": "The child may go by the look, such as the same last digit.",
+   "next": "Divide. Ask, \"Is anything left over?\""
+  },
+  "swaps-factor-and-multiple": {
+   "means": "The child may be mixing up the two words.",
+   "next": "A factor goes into the number. A multiple is what you reach when you count by the number."
+  },
+  "uses-the-sign-it-sees": {
+   "means": "The child may not see which number is missing.",
+   "next": "Say it as a story, then try the answer in the empty place."
+  },
+  "wrong-group": {
+   "means": "The child may be guessing, or may not know yet what the question means.",
+   "next": "Say in your own words what the question asks, then try one easy number."
+  }
+ },
+ "tasks": {
+  "the-other-half-of-the-pair": {
+   "title": "The other half",
+   "about": "In this game the child finds the partner of a factor."
+  },
+  "factor-multiple-or-neither": {
+   "title": "Factor, multiple or neither",
+   "about": "In this game the child tells factor, multiple or neither."
+  },
+  "one-is-missing": {
+   "title": "One is missing",
+   "about": "In this game the child finds what is missing in a list of factors."
+  },
+  "all-the-rectangles": {
+   "title": "All the rectangles",
+   "materials": "Squared paper and a pencil.",
+   "setup": "Say, \"Draw every rectangle that has exactly {n} squares. Turned ones count as the same.\"",
+   "say": "Ask, \"How do you go about it, so that you miss none?\" Have the child write the two sides of each. Ask, \"When can you stop looking?\" Then write all factors of {n} in a row. Answer: {k} rectangles: {p}. The factors are {f}. Also, {s}.",
+   "watch": [
+    {
+     "see": "Tries 1, 2, 3 in order and stops when the sides trade places.",
+     "means": "The child may have a way that finds all of them.",
+     "next": "Ask, \"Why can nothing new come after that?\""
+    },
+    {
+     "see": "Leaves out the long thin one.",
+     "means": "The child may forget 1 and the number itself.",
+     "next": "Ask, \"What about just one row?\""
+    },
+    {
+     "see": "Finds some at random.",
+     "means": "The child may be right and still miss one.",
+     "next": "Make a list. Ask, \"Does 1 work? 2? 3?\""
+    },
+    {
+     "see": "Draws a rectangle with one square too many.",
+     "means": "This is a slip in counting, not in the idea.",
+     "next": "Multiply the sides to check."
+    }
+   ]
+  },
+  "two-lamps-that-blink": {
+   "title": "Two blinking lamps",
+   "materials": "Paper and a pencil.",
+   "setup": "Tell this: one lamp blinks every {a} seconds, another every {b} seconds. Now they blink together.",
+   "say": "Ask, \"When will they blink together again? How can you find out without waiting?\" Answer: the first at {x}, the second at {y}, both at {m} seconds. Then ask, \"And the time after that?\" It is {z}. Ask, \"Is it always the two numbers multiplied?\" {w}.",
+   "watch": [
+    {
+     "see": "Writes both lists and looks for the first number in both.",
+     "means": "The child may see a common multiple.",
+     "next": "Ask, \"Which numbers will be in both lists later on?\""
+    },
+    {
+     "see": "Multiplies the two and is done.",
+     "means": "That is always a time when both blink, but not always the first.",
+     "next": "Look for an earlier one in the lists."
+    },
+    {
+     "see": "Adds the two numbers.",
+     "means": "The child may only be doing something with them.",
+     "next": "Ask, \"Does the first lamp blink then?\""
+    },
+    {
+     "see": "Acts it out by tapping.",
+     "means": "That is a fine way to begin.",
+     "next": "Let each of you tap one lamp and count aloud together."
+    }
+   ],
+   "values": {
+    "answer: no, 24 is less than 6 × 8 = 48": "Answer: no, 24 is less than 6 × 8 = 48",
+    "answer: no, 20 is less than 4 × 10 = 40": "Answer: no, 20 is less than 4 × 10 = 40",
+    "answer: no, 18 is less than 9 × 6 = 54": "Answer: no, 18 is less than 9 × 6 = 54",
+    "answer: here it is, but every 4 and every 10 seconds makes 20, not 40": "Answer: here it is, but lamps that blink every 4 and every 10 seconds meet at 20, not at 40"
+   }
+  },
+  "bags-that-are-all-alike": {
+   "title": "Bags that are alike",
+   "materials": "Paper and a pencil.",
+   "setup": "Tell this: you have {a} {x} and {b} {y}. You make bags that are all just alike, and nothing is left over.",
+   "say": "Ask, \"How many bags can you make? Find all the answers.\" Then ask, \"What is the largest number of bags, and what is in each?\" Answer: {c} bags are possible. At most {g}, each with {e}.",
+   "watch": [
+    {
+     "see": "Looks for numbers that go into both.",
+     "means": "The child may see common factors in a real job.",
+     "next": "Ask, \"Why can it not be more than {g}?\""
+    },
+    {
+     "see": "Finds one answer and stops.",
+     "means": "That is right so far.",
+     "next": "Ask, \"Could it be more bags? Fewer?\""
+    },
+    {
+     "see": "Makes bags that come out for only one of the two things.",
+     "means": "The child may be checking just one number.",
+     "next": "Ask, \"And what happens with the other one?\""
+    },
+    {
+     "see": "Halves both again and again.",
+     "means": "That is a good way, if nothing is left out.",
+     "next": "Ask, \"Can you also split into threes, fives or sevens?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "link": "Is the first number a factor of the second, a multiple of it, or neither? Tap one. Then tap the check mark.",
+  "link.f": "The first number goes into the second with nothing left.",
+  "link.m": "Counting by the second number, you reach the first.",
+  "link.n": "Dividing the larger by the smaller leaves some over.",
+  "link.w0": "6 × 7 = 42, so 6 goes into 42 with nothing left.",
+  "link.w1": "4 × 9 = 36, so 4 goes into 36 with nothing left.",
+  "link.w2": "8 × 6 = 48, so 8 goes into 48 with nothing left.",
+  "link.w3": "3 × 17 = 51, so 3 goes into 51 with nothing left.",
+  "link.w4": "7 × 12 = 84, so 7 goes into 84 with nothing left.",
+  "link.w5": "12 × 5 = 60, so 12 goes into 60 with nothing left.",
+  "link.w6": "9 × 8 = 72, so 9 goes into 72 with nothing left.",
+  "link.w7": "5 × 19 = 95, so 5 goes into 95 with nothing left.",
+  "link.w8": "2 × 37 = 74, so 2 goes into 74 with nothing left.",
+  "link.w9": "15 × 4 = 60, so 15 goes into 60 with nothing left.",
+  "link.w10": "11 × 6 = 66, so 11 goes into 66 with nothing left.",
+  "link.w11": "1 × 29 = 29, so 1 goes into 29 with nothing left.",
+  "link.w12": "13 × 3 = 39, so 13 goes into 39 with nothing left.",
+  "link.w13": "7 × 8 = 56, so you reach 56 when you count by 7.",
+  "link.w14": "9 × 6 = 54, so you reach 54 when you count by 9.",
+  "link.w15": "6 × 14 = 84, so you reach 84 when you count by 6.",
+  "link.w16": "4 × 16 = 64, so you reach 64 when you count by 4.",
+  "link.w17": "8 × 11 = 88, so you reach 88 when you count by 8.",
+  "link.w18": "3 × 19 = 57, so you reach 57 when you count by 3.",
+  "link.w19": "5 × 13 = 65, so you reach 65 when you count by 5.",
+  "link.w20": "12 × 7 = 84, so you reach 84 when you count by 12.",
+  "link.w21": "2 × 47 = 94, so you reach 94 when you count by 2.",
+  "link.w22": "14 × 3 = 42, so you reach 42 when you count by 14.",
+  "link.w23": "25 × 4 = 100, so you reach 100 when you count by 25.",
+  "link.w24": "1 × 34 = 34, so you reach 34 when you count by 1.",
+  "link.w25": "9 × 12 = 108, so you reach 108 when you count by 9.",
+  "link.w26": "46 ÷ 6 leaves 4.",
+  "link.w27": "34 ÷ 4 leaves 2.",
+  "link.w28": "54 ÷ 8 leaves 6.",
+  "link.w29": "43 ÷ 3 leaves 1.",
+  "link.w30": "57 ÷ 7 leaves 1.",
+  "link.w31": "49 ÷ 9 leaves 4.",
+  "link.w32": "52 ÷ 5 leaves 2.",
+  "link.w33": "44 ÷ 6 leaves 2.",
+  "link.w34": "27 ÷ 7 leaves 6.",
+  "link.w35": "49 ÷ 9 leaves 4.",
+  "link.w36": "38 ÷ 8 leaves 6.",
+  "link.w37": "56 ÷ 6 leaves 2.",
+  "link.w38": "62 ÷ 4 leaves 2.",
+  "link.w39": "53 ÷ 3 leaves 2.",
+  "miss.n12": "One factor of 12 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n12.why": "4 × 3 = 12. 3 is there, its partner is not.",
+  "miss.n16": "One factor of 16 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n16.why": "4 × 4 = 16. 4 is its own partner.",
+  "miss.n18": "One factor of 18 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n18.why": "6 × 3 = 18. 3 is there, its partner is not.",
+  "miss.n20": "One factor of 20 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n20.why": "5 × 4 = 20. 4 is there, its partner is not.",
+  "miss.n24": "One factor of 24 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n24.why": "8 × 3 = 24. 3 is there, its partner is not.",
+  "miss.n28": "One factor of 28 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n28.why": "14 × 2 = 28. 2 is there, its partner is not.",
+  "miss.n30": "One factor of 30 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n30.why": "5 × 6 = 30. 6 is there, its partner is not.",
+  "miss.n32": "One factor of 32 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n32.why": "4 × 8 = 32. 8 is there, its partner is not.",
+  "miss.n36": "One factor of 36 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n36.why": "12 × 3 = 36. 3 is there, its partner is not.",
+  "miss.n40": "One factor of 40 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n40.why": "5 × 8 = 40. 8 is there, its partner is not.",
+  "miss.n42": "One factor of 42 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n42.why": "14 × 3 = 42. 3 is there, its partner is not.",
+  "miss.n44": "One factor of 44 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n44.why": "22 × 2 = 44. 2 is there, its partner is not.",
+  "miss.n45": "One factor of 45 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n45.why": "9 × 5 = 45. 5 is there, its partner is not.",
+  "miss.n48": "One factor of 48 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n48.why": "6 × 8 = 48. 8 is there, its partner is not.",
+  "miss.n50": "One factor of 50 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n50.why": "10 × 5 = 50. 5 is there, its partner is not.",
+  "miss.n52": "One factor of 52 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n52.why": "13 × 4 = 52. 4 is there, its partner is not.",
+  "miss.n54": "One factor of 54 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n54.why": "18 × 3 = 54. 3 is there, its partner is not.",
+  "miss.n56": "One factor of 56 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n56.why": "8 × 7 = 56. 7 is there, its partner is not.",
+  "miss.n60": "One factor of 60 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n60.why": "4 × 15 = 60. 15 is there, its partner is not.",
+  "miss.n63": "One factor of 63 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n63.why": "7 × 9 = 63. 9 is there, its partner is not.",
+  "miss.n64": "One factor of 64 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n64.why": "8 × 8 = 64. 8 is its own partner.",
+  "miss.n66": "One factor of 66 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n66.why": "6 × 11 = 66. 11 is there, its partner is not.",
+  "miss.n68": "One factor of 68 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n68.why": "2 × 34 = 68. 34 is there, its partner is not.",
+  "miss.n70": "One factor of 70 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n70.why": "10 × 7 = 70. 7 is there, its partner is not.",
+  "miss.n72": "One factor of 72 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n72.why": "9 × 8 = 72. 8 is there, its partner is not.",
+  "miss.n75": "One factor of 75 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n75.why": "25 × 3 = 75. 3 is there, its partner is not.",
+  "miss.n76": "One factor of 76 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n76.why": "19 × 4 = 76. 4 is there, its partner is not.",
+  "miss.n78": "One factor of 78 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n78.why": "6 × 13 = 78. 13 is there, its partner is not.",
+  "miss.n80": "One factor of 80 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n80.why": "20 × 4 = 80. 4 is there, its partner is not.",
+  "miss.n81": "One factor of 81 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n81.why": "27 × 3 = 81. 3 is there, its partner is not.",
+  "miss.n84": "One factor of 84 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n84.why": "28 × 3 = 84. 3 is there, its partner is not.",
+  "miss.n88": "One factor of 88 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n88.why": "4 × 22 = 88. 22 is there, its partner is not.",
+  "miss.n90": "One factor of 90 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n90.why": "18 × 5 = 90. 5 is there, its partner is not.",
+  "miss.n96": "One factor of 96 is missing here. Which one? Tap one. Then tap the check mark.",
+  "miss.n96.why": "12 × 8 = 96. 8 is there, its partner is not."
+ }
+}

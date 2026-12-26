@@ -1,0 +1,721 @@
+{
+ "topic": "three-digit-subtraction-with-regrouping",
+ "understand": {
+  "same": "opening changes the pieces, not the number: 325 is also 2 hundreds, 11 tens and 15 ones",
+  "little": "each little number above the columns counts something you could draw",
+  "less": "a place that gives one away has one fewer; forget that, and the answer is 10 or 100 too large"
+ },
+ "can": {
+  "once": {
+   "claim": "produce",
+   "does": "takes away with one opening"
+  },
+  "twice": {
+   "claim": "produce",
+   "does": "takes away with two openings"
+  },
+  "little": {
+   "claim": "explain",
+   "does": "says what each little number counts"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "finds how a wrong answer came about"
+  },
+  "pieces": {
+   "claim": "explain",
+   "does": "chooses what has to be opened"
+  }
+ },
+ "errors": {
+  "smaller-from-larger": {
+   "looks": "takes the smaller digit from the larger in every column",
+   "suggests": "may turn a column round when the top digit is too small",
+   "next": "ask: which number do you take away from? check with plus: answer and what was taken away"
+  },
+  "forgets-the-broken-ten": {
+   "looks": "the answer is exactly ten too large",
+   "suggests": "if there were too few ones, the opened ten may still be counted; if only the tens were short, it may be a slip of one in the tens",
+   "next": "check with plus, then go through the tens column again"
+  },
+  "other-sum": {
+   "looks": "adds instead of taking away",
+   "suggests": "may have read past the sign",
+   "next": "ask: can the answer be larger than the number you started with?"
+  },
+  "opens-in-the-wrong-place": {
+   "looks": "opens where there is enough, and not where something is missing",
+   "suggests": "may mix up tens and ones",
+   "next": "go through the columns: where are there too few?"
+  },
+  "opens-more-than-needed": {
+   "looks": "opens a ten and a hundred, and one was enough",
+   "suggests": "the answer would still be right; may open out of habit",
+   "next": "ask: where are there really too few?"
+  },
+  "opens-one-place-only": {
+   "looks": "opens one place, and another one still has too few",
+   "suggests": "may stop after the first",
+   "next": "look at the tens again after one was opened"
+  }
+ },
+ "lines": {
+  "open.u662n115": "open only what you must; which pieces do you need?",
+  "open.u662n115.why": "2 ones are too few for 5, so open a ten; 5 tens are enough for 1",
+  "open.u858n575": "open only what you must; which pieces do you need?",
+  "open.u858n575.why": "8 ones are enough for 5; 5 tens are too few for 7, so open a hundred",
+  "open.u942n176": "open only what you must; which pieces do you need?",
+  "open.u942n176.why": "2 ones are too few for 6, so open a ten; 3 tens are too few for 7, so open a hundred too",
+  "open.u797n619": "open only what you must; which pieces do you need?",
+  "open.u797n619.why": "7 ones are too few for 9, so open a ten; 8 tens are enough for 1",
+  "open.u638n143": "open only what you must; which pieces do you need?",
+  "open.u638n143.why": "8 ones are enough for 3; 3 tens are too few for 4, so open a hundred",
+  "open.u946n269": "open only what you must; which pieces do you need?",
+  "open.u946n269.why": "6 ones are too few for 9, so open a ten; 3 tens are too few for 6, so open a hundred too",
+  "open.u761n635": "open only what you must; which pieces do you need?",
+  "open.u761n635.why": "1 ones are too few for 5, so open a ten; 5 tens are enough for 3",
+  "open.u529n141": "open only what you must; which pieces do you need?",
+  "open.u529n141.why": "9 ones are enough for 1; 2 tens are too few for 4, so open a hundred",
+  "open.u666n597": "open only what you must; which pieces do you need?",
+  "open.u666n597.why": "6 ones are too few for 7, so open a ten; 5 tens are too few for 9, so open a hundred too",
+  "open.u727n619": "open only what you must; which pieces do you need?",
+  "open.u727n619.why": "7 ones are too few for 9, so open a ten; 1 tens are enough for 1",
+  "open.u821n380": "open only what you must; which pieces do you need?",
+  "open.u821n380.why": "1 ones are enough for 0; 2 tens are too few for 8, so open a hundred",
+  "open.u641n452": "open only what you must; which pieces do you need?",
+  "open.u641n452.why": "1 ones are too few for 2, so open a ten; 3 tens are too few for 5, so open a hundred too",
+  "open.u841n115": "open only what you must; which pieces do you need?",
+  "open.u841n115.why": "1 ones are too few for 5, so open a ten; 3 tens are enough for 1",
+  "open.u829n297": "open only what you must; which pieces do you need?",
+  "open.u829n297.why": "9 ones are enough for 7; 2 tens are too few for 9, so open a hundred",
+  "open.u921n189": "open only what you must; which pieces do you need?",
+  "open.u921n189.why": "1 ones are too few for 9, so open a ten; 1 tens are too few for 8, so open a hundred too",
+  "open.u941n336": "open only what you must; which pieces do you need?",
+  "open.u941n336.why": "1 ones are too few for 6, so open a ten; 3 tens are enough for 3",
+  "open.u733n362": "open only what you must; which pieces do you need?",
+  "open.u733n362.why": "3 ones are enough for 2; 3 tens are too few for 6, so open a hundred",
+  "open.u872n289": "open only what you must; which pieces do you need?",
+  "open.u872n289.why": "2 ones are too few for 9, so open a ten; 6 tens are too few for 8, so open a hundred too",
+  "open.u847n729": "open only what you must; which pieces do you need?",
+  "open.u847n729.why": "7 ones are too few for 9, so open a ten; 3 tens are enough for 2",
+  "open.u723n351": "open only what you must; which pieces do you need?",
+  "open.u723n351.why": "3 ones are enough for 1; 2 tens are too few for 5, so open a hundred",
+  "open.u823n328": "open only what you must; which pieces do you need?",
+  "open.u823n328.why": "3 ones are too few for 8, so open a ten; 1 tens are too few for 2, so open a hundred too",
+  "open.u662n154": "open only what you must; which pieces do you need?",
+  "open.u662n154.why": "2 ones are too few for 4, so open a ten; 5 tens are enough for 5",
+  "open.u727n544": "open only what you must; which pieces do you need?",
+  "open.u727n544.why": "7 ones are enough for 4; 2 tens are too few for 4, so open a hundred",
+  "open.u474n175": "open only what you must; which pieces do you need?",
+  "open.u474n175.why": "4 ones are too few for 5, so open a ten; 6 tens are too few for 7, so open a hundred too",
+  "open.u583n175": "open only what you must; which pieces do you need?",
+  "open.u583n175.why": "3 ones are too few for 5, so open a ten; 7 tens are enough for 7",
+  "open.u646n596": "open only what you must; which pieces do you need?",
+  "open.u646n596.why": "6 ones are enough for 6; 4 tens are too few for 9, so open a hundred",
+  "open.u662n187": "open only what you must; which pieces do you need?",
+  "open.u662n187.why": "2 ones are too few for 7, so open a ten; 5 tens are too few for 8, so open a hundred too",
+  "open.u582n147": "open only what you must; which pieces do you need?",
+  "open.u582n147.why": "2 ones are too few for 7, so open a ten; 7 tens are enough for 4",
+  "open.u852n492": "open only what you must; which pieces do you need?",
+  "open.u852n492.why": "2 ones are enough for 2; 5 tens are too few for 9, so open a hundred",
+  "open.u733n565": "open only what you must; which pieces do you need?",
+  "open.u733n565.why": "3 ones are too few for 5, so open a ten; 2 tens are too few for 6, so open a hundred too",
+  "open.u525n118": "open only what you must; which pieces do you need?",
+  "open.u525n118.why": "5 ones are too few for 8, so open a ten; 1 tens are enough for 1",
+  "open.u868n195": "open only what you must; which pieces do you need?",
+  "open.u868n195.why": "8 ones are enough for 5; 6 tens are too few for 9, so open a hundred",
+  "open.u641n265": "open only what you must; which pieces do you need?",
+  "open.u641n265.why": "1 ones are too few for 5, so open a ten; 3 tens are too few for 6, so open a hundred too",
+  "open.u831n728": "open only what you must; which pieces do you need?",
+  "open.u831n728.why": "1 ones are too few for 8, so open a ten; 2 tens are enough for 2",
+  "open.u723n482": "open only what you must; which pieces do you need?",
+  "open.u723n482.why": "3 ones are enough for 2; 2 tens are too few for 8, so open a hundred",
+  "open.u456n187": "open only what you must; which pieces do you need?",
+  "open.u456n187.why": "6 ones are too few for 7, so open a ten; 4 tens are too few for 8, so open a hundred too",
+  "open.u866n419": "open only what you must; which pieces do you need?",
+  "open.u866n419.why": "6 ones are too few for 9, so open a ten; 5 tens are enough for 1",
+  "open.u548n390": "open only what you must; which pieces do you need?",
+  "open.u548n390.why": "8 ones are enough for 0; 4 tens are too few for 9, so open a hundred",
+  "open.u695n596": "open only what you must; which pieces do you need?",
+  "open.u695n596.why": "5 ones are too few for 6, so open a ten; 8 tens are too few for 9, so open a hundred too"
+ },
+ "tasks": [
+  {
+   "id": "open-one-time",
+   "can": "once",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "calc",
+   "params": {
+    "op": "-",
+    "a": [
+     210,
+     980
+    ],
+    "b": [
+     105,
+     690
+    ],
+    "trades": [
+     1,
+     1
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "open-two-times",
+   "can": "twice",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "calc",
+   "params": {
+    "op": "-",
+    "a": [
+     311,
+     980
+    ],
+    "b": [
+     125,
+     688
+    ],
+    "trades": [
+     2,
+     2
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "open-only-what-you-must",
+   "can": "pieces",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "open",
+    "items": [
+     {
+      "id": "u662n115",
+      "show": "662 − 115",
+      "a": "6 hundreds, 5 tens, 12 ones",
+      "no": {
+       "5 hundreds, 16 tens, 2 ones": "opens-in-the-wrong-place",
+       "5 hundreds, 15 tens, 12 ones": "opens-more-than-needed"
+      }
+     },
+     {
+      "id": "u858n575",
+      "show": "858 − 575",
+      "a": "7 hundreds, 15 tens, 8 ones",
+      "no": {
+       "8 hundreds, 4 tens, 18 ones": "opens-in-the-wrong-place",
+       "7 hundreds, 14 tens, 18 ones": "opens-more-than-needed"
+      }
+     },
+     {
+      "id": "u942n176",
+      "show": "942 − 176",
+      "a": "8 hundreds, 13 tens, 12 ones",
+      "no": {
+       "9 hundreds, 3 tens, 12 ones": "opens-one-place-only",
+       "8 hundreds, 14 tens, 2 ones": "opens-one-place-only"
+      }
+     },
+     {
+      "id": "u797n619",
+      "show": "797 − 619",
+      "a": "7 hundreds, 8 tens, 17 ones",
+      "no": {
+       "6 hundreds, 19 tens, 7 ones": "opens-in-the-wrong-place",
+       "6 hundreds, 18 tens, 17 ones": "opens-more-than-needed"
+      }
+     },
+     {
+      "id": "u638n143",
+      "show": "638 − 143",
+      "a": "5 hundreds, 13 tens, 8 ones",
+      "no": {
+       "6 hundreds, 2 tens, 18 ones": "opens-in-the-wrong-place",
+       "5 hundreds, 12 tens, 18 ones": "opens-more-than-needed"
+      }
+     },
+     {
+      "id": "u946n269",
+      "show": "946 − 269",
+      "a": "8 hundreds, 13 tens, 16 ones",
+      "no": {
+       "9 hundreds, 3 tens, 16 ones": "opens-one-place-only",
+       "8 hundreds, 14 tens, 6 ones": "opens-one-place-only"
+      }
+     },
+     {
+      "id": "u761n635",
+      "show": "761 − 635",
+      "a": "7 hundreds, 5 tens, 11 ones",
+      "no": {
+       "6 hundreds, 16 tens, 1 one": "opens-in-the-wrong-place",
+       "6 hundreds, 15 tens, 11 ones": "opens-more-than-needed"
+      }
+     },
+     {
+      "id": "u529n141",
+      "show": "529 − 141",
+      "a": "4 hundreds, 12 tens, 9 ones",
+      "no": {
+       "5 hundreds, 1 ten, 19 ones": "opens-in-the-wrong-place",
+       "4 hundreds, 11 tens, 19 ones": "opens-more-than-needed"
+      }
+     },
+     {
+      "id": "u666n597",
+      "show": "666 − 597",
+      "a": "5 hundreds, 15 tens, 16 ones",
+      "no": {
+       "6 hundreds, 5 tens, 16 ones": "opens-one-place-only",
+       "5 hundreds, 16 tens, 6 ones": "opens-one-place-only"
+      }
+     },
+     {
+      "id": "u727n619",
+      "show": "727 − 619",
+      "a": "7 hundreds, 1 ten, 17 ones",
+      "no": {
+       "6 hundreds, 12 tens, 7 ones": "opens-in-the-wrong-place",
+       "6 hundreds, 11 tens, 17 ones": "opens-more-than-needed"
+      }
+     },
+     {
+      "id": "u821n380",
+      "show": "821 − 380",
+      "a": "7 hundreds, 12 tens, 1 one",
+      "no": {
+       "8 hundreds, 1 ten, 11 ones": "opens-in-the-wrong-place",
+       "7 hundreds, 11 tens, 11 ones": "opens-more-than-needed"
+      }
+     },
+     {
+      "id": "u641n452",
+      "show": "641 − 452",
+      "a": "5 hundreds, 13 tens, 11 ones",
+      "no": {
+       "6 hundreds, 3 tens, 11 ones": "opens-one-place-only",
+       "5 hundreds, 14 tens, 1 one": "opens-one-place-only"
+      }
+     },
+     {
+      "id": "u841n115",
+      "show": "841 − 115",
+      "a": "8 hundreds, 3 tens, 11 ones",
+      "no": {
+       "7 hundreds, 14 tens, 1 one": "opens-in-the-wrong-place",
+       "7 hundreds, 13 tens, 11 ones": "opens-more-than-needed"
+      }
+     },
+     {
+      "id": "u829n297",
+      "show": "829 − 297",
+      "a": "7 hundreds, 12 tens, 9 ones",
+      "no": {
+       "8 hundreds, 1 ten, 19 ones": "opens-in-the-wrong-place",
+       "7 hundreds, 11 tens, 19 ones": "opens-more-than-needed"
+      }
+     },
+     {
+      "id": "u921n189",
+      "show": "921 − 189",
+      "a": "8 hundreds, 11 tens, 11 ones",
+      "no": {
+       "9 hundreds, 1 ten, 11 ones": "opens-one-place-only",
+       "8 hundreds, 12 tens, 1 one": "opens-one-place-only"
+      }
+     },
+     {
+      "id": "u941n336",
+      "show": "941 − 336",
+      "a": "9 hundreds, 3 tens, 11 ones",
+      "no": {
+       "8 hundreds, 14 tens, 1 one": "opens-in-the-wrong-place",
+       "8 hundreds, 13 tens, 11 ones": "opens-more-than-needed"
+      }
+     },
+     {
+      "id": "u733n362",
+      "show": "733 − 362",
+      "a": "6 hundreds, 13 tens, 3 ones",
+      "no": {
+       "7 hundreds, 2 tens, 13 ones": "opens-in-the-wrong-place",
+       "6 hundreds, 12 tens, 13 ones": "opens-more-than-needed"
+      }
+     },
+     {
+      "id": "u872n289",
+      "show": "872 − 289",
+      "a": "7 hundreds, 16 tens, 12 ones",
+      "no": {
+       "8 hundreds, 6 tens, 12 ones": "opens-one-place-only",
+       "7 hundreds, 17 tens, 2 ones": "opens-one-place-only"
+      }
+     },
+     {
+      "id": "u847n729",
+      "show": "847 − 729",
+      "a": "8 hundreds, 3 tens, 17 ones",
+      "no": {
+       "7 hundreds, 14 tens, 7 ones": "opens-in-the-wrong-place",
+       "7 hundreds, 13 tens, 17 ones": "opens-more-than-needed"
+      }
+     },
+     {
+      "id": "u723n351",
+      "show": "723 − 351",
+      "a": "6 hundreds, 12 tens, 3 ones",
+      "no": {
+       "7 hundreds, 1 ten, 13 ones": "opens-in-the-wrong-place",
+       "6 hundreds, 11 tens, 13 ones": "opens-more-than-needed"
+      }
+     },
+     {
+      "id": "u823n328",
+      "show": "823 − 328",
+      "a": "7 hundreds, 11 tens, 13 ones",
+      "no": {
+       "8 hundreds, 1 ten, 13 ones": "opens-one-place-only",
+       "7 hundreds, 12 tens, 3 ones": "opens-one-place-only"
+      }
+     },
+     {
+      "id": "u662n154",
+      "show": "662 − 154",
+      "a": "6 hundreds, 5 tens, 12 ones",
+      "no": {
+       "5 hundreds, 16 tens, 2 ones": "opens-in-the-wrong-place",
+       "5 hundreds, 15 tens, 12 ones": "opens-more-than-needed"
+      }
+     },
+     {
+      "id": "u727n544",
+      "show": "727 − 544",
+      "a": "6 hundreds, 12 tens, 7 ones",
+      "no": {
+       "7 hundreds, 1 ten, 17 ones": "opens-in-the-wrong-place",
+       "6 hundreds, 11 tens, 17 ones": "opens-more-than-needed"
+      }
+     },
+     {
+      "id": "u474n175",
+      "show": "474 − 175",
+      "a": "3 hundreds, 16 tens, 14 ones",
+      "no": {
+       "4 hundreds, 6 tens, 14 ones": "opens-one-place-only",
+       "3 hundreds, 17 tens, 4 ones": "opens-one-place-only"
+      }
+     },
+     {
+      "id": "u583n175",
+      "show": "583 − 175",
+      "a": "5 hundreds, 7 tens, 13 ones",
+      "no": {
+       "4 hundreds, 18 tens, 3 ones": "opens-in-the-wrong-place",
+       "4 hundreds, 17 tens, 13 ones": "opens-more-than-needed"
+      }
+     },
+     {
+      "id": "u646n596",
+      "show": "646 − 596",
+      "a": "5 hundreds, 14 tens, 6 ones",
+      "no": {
+       "6 hundreds, 3 tens, 16 ones": "opens-in-the-wrong-place",
+       "5 hundreds, 13 tens, 16 ones": "opens-more-than-needed"
+      }
+     },
+     {
+      "id": "u662n187",
+      "show": "662 − 187",
+      "a": "5 hundreds, 15 tens, 12 ones",
+      "no": {
+       "6 hundreds, 5 tens, 12 ones": "opens-one-place-only",
+       "5 hundreds, 16 tens, 2 ones": "opens-one-place-only"
+      }
+     },
+     {
+      "id": "u582n147",
+      "show": "582 − 147",
+      "a": "5 hundreds, 7 tens, 12 ones",
+      "no": {
+       "4 hundreds, 18 tens, 2 ones": "opens-in-the-wrong-place",
+       "4 hundreds, 17 tens, 12 ones": "opens-more-than-needed"
+      }
+     },
+     {
+      "id": "u852n492",
+      "show": "852 − 492",
+      "a": "7 hundreds, 15 tens, 2 ones",
+      "no": {
+       "8 hundreds, 4 tens, 12 ones": "opens-in-the-wrong-place",
+       "7 hundreds, 14 tens, 12 ones": "opens-more-than-needed"
+      }
+     },
+     {
+      "id": "u733n565",
+      "show": "733 − 565",
+      "a": "6 hundreds, 12 tens, 13 ones",
+      "no": {
+       "7 hundreds, 2 tens, 13 ones": "opens-one-place-only",
+       "6 hundreds, 13 tens, 3 ones": "opens-one-place-only"
+      }
+     },
+     {
+      "id": "u525n118",
+      "show": "525 − 118",
+      "a": "5 hundreds, 1 ten, 15 ones",
+      "no": {
+       "4 hundreds, 12 tens, 5 ones": "opens-in-the-wrong-place",
+       "4 hundreds, 11 tens, 15 ones": "opens-more-than-needed"
+      }
+     },
+     {
+      "id": "u868n195",
+      "show": "868 − 195",
+      "a": "7 hundreds, 16 tens, 8 ones",
+      "no": {
+       "8 hundreds, 5 tens, 18 ones": "opens-in-the-wrong-place",
+       "7 hundreds, 15 tens, 18 ones": "opens-more-than-needed"
+      }
+     },
+     {
+      "id": "u641n265",
+      "show": "641 − 265",
+      "a": "5 hundreds, 13 tens, 11 ones",
+      "no": {
+       "6 hundreds, 3 tens, 11 ones": "opens-one-place-only",
+       "5 hundreds, 14 tens, 1 one": "opens-one-place-only"
+      }
+     },
+     {
+      "id": "u831n728",
+      "show": "831 − 728",
+      "a": "8 hundreds, 2 tens, 11 ones",
+      "no": {
+       "7 hundreds, 13 tens, 1 one": "opens-in-the-wrong-place",
+       "7 hundreds, 12 tens, 11 ones": "opens-more-than-needed"
+      }
+     },
+     {
+      "id": "u723n482",
+      "show": "723 − 482",
+      "a": "6 hundreds, 12 tens, 3 ones",
+      "no": {
+       "7 hundreds, 1 ten, 13 ones": "opens-in-the-wrong-place",
+       "6 hundreds, 11 tens, 13 ones": "opens-more-than-needed"
+      }
+     },
+     {
+      "id": "u456n187",
+      "show": "456 − 187",
+      "a": "3 hundreds, 14 tens, 16 ones",
+      "no": {
+       "4 hundreds, 4 tens, 16 ones": "opens-one-place-only",
+       "3 hundreds, 15 tens, 6 ones": "opens-one-place-only"
+      }
+     },
+     {
+      "id": "u866n419",
+      "show": "866 − 419",
+      "a": "8 hundreds, 5 tens, 16 ones",
+      "no": {
+       "7 hundreds, 16 tens, 6 ones": "opens-in-the-wrong-place",
+       "7 hundreds, 15 tens, 16 ones": "opens-more-than-needed"
+      }
+     },
+     {
+      "id": "u548n390",
+      "show": "548 − 390",
+      "a": "4 hundreds, 14 tens, 8 ones",
+      "no": {
+       "5 hundreds, 3 tens, 18 ones": "opens-in-the-wrong-place",
+       "4 hundreds, 13 tens, 18 ones": "opens-more-than-needed"
+      }
+     },
+     {
+      "id": "u695n596",
+      "show": "695 − 596",
+      "a": "5 hundreds, 18 tens, 15 ones",
+      "no": {
+       "6 hundreds, 8 tens, 15 ones": "opens-one-place-only",
+       "5 hundreds, 19 tens, 5 ones": "opens-one-place-only"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-do-the-little-numbers-count",
+   "can": "little",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 325,
+      "b": 148,
+      "r": 177,
+      "o": "15 is the ones after a ten was opened",
+      "t": "1 is the tens that were left, 11 is the tens after a hundred was opened",
+      "h": "2 is the hundreds that are left",
+      "m": "2 hundreds, 11 tens, 15 ones"
+     },
+     {
+      "a": 432,
+      "b": 175,
+      "r": 257,
+      "o": "12 is the ones after a ten was opened",
+      "t": "2 is the tens that were left, 12 is the tens after a hundred was opened",
+      "h": "3 is the hundreds that are left",
+      "m": "3 hundreds, 12 tens, 12 ones"
+     },
+     {
+      "a": 613,
+      "b": 284,
+      "r": 329,
+      "o": "13 is the ones after a ten was opened",
+      "t": "0 is the tens that were left, 10 is the tens after a hundred was opened",
+      "h": "5 is the hundreds that are left",
+      "m": "5 hundreds, 10 tens, 13 ones"
+     },
+     {
+      "a": 741,
+      "b": 356,
+      "r": 385,
+      "o": "11 is the ones after a ten was opened",
+      "t": "3 is the tens that were left, 13 is the tens after a hundred was opened",
+      "h": "6 is the hundreds that are left",
+      "m": "6 hundreds, 13 tens, 11 ones"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "your child works out {a} − {b} in columns and writes all the little numbers | if this way is new, do it together",
+   "ask": "point to each little number and ask: what does this one count? where did it come from? | then: is it still {a} up there? how can you show that? | answer: {o} | {t} | {h} | together {m}: still {a} | the end: {r}",
+   "watch": [
+    {
+     "see": "says that you do it like that",
+     "means": "may know the steps and not the reason",
+     "next": "draw {a} with squares, lines and dots and open them step by step"
+    },
+    {
+     "see": "says a 1 was put in front",
+     "means": "may see a digit, not ten pieces",
+     "next": "ask: ten of what came in?"
+    },
+    {
+     "see": "calls it borrowing and asks when it is given back",
+     "means": "the word misleads: nothing is given back",
+     "next": "say: we only open a ten; it is still all there"
+    },
+    {
+     "see": "writes no little numbers and is right",
+     "means": "may keep it in mind",
+     "next": "ask: what did you keep in mind?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "how-did-that-happen",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 325,
+      "b": 148,
+      "v": 277,
+      "c": "277 + 148 = 425, not 325",
+      "r": 177,
+      "w": "a hundred was opened for ten tens, and still counted",
+      "d": 100
+     },
+     {
+      "a": 432,
+      "b": 175,
+      "v": 343,
+      "c": "343 + 175 = 518, not 432",
+      "r": 257,
+      "w": "in the ones and the tens the small digit was taken from the large one",
+      "d": 86
+     },
+     {
+      "a": 613,
+      "b": 284,
+      "v": 339,
+      "c": "339 + 284 = 623, not 613",
+      "r": 329,
+      "w": "a ten was opened for ten ones, and still counted",
+      "d": 10
+     },
+     {
+      "a": 741,
+      "b": 356,
+      "v": 485,
+      "c": "485 + 356 = 841, not 741",
+      "r": 385,
+      "w": "a hundred was opened for ten tens, and still counted",
+      "d": 100
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {a} − {b} = {v}",
+   "ask": "say: this is wrong; prove it with plus | then: play detective; how did somebody get {v}? do it the way they did | ask: how much is it off? | answer: {c} | right: {r} | {w} | off by {d}",
+   "watch": [
+    {
+     "see": "only works out the right answer",
+     "means": "may not think about how the slip came about",
+     "next": "ask: what do you have to do wrong to get just {v}?"
+    },
+    {
+     "see": "makes the very same slip on purpose",
+     "means": "understands it from the inside",
+     "next": "ask: what would you say to that person?"
+    },
+    {
+     "see": "says {v} looks fine",
+     "means": "may not check",
+     "next": "add {v} and {b}: what must come out?"
+    },
+    {
+     "see": "finds another way to get {v}",
+     "means": "can be right too",
+     "next": "ask: which one do you think is more likely?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "empty tens": "three-digit-subtraction",
+  "one opening with two digits": "regrouping-subtraction-trading-tens-for-ones",
+  "are these pieces still that number": "three-digit-number-decomposition"
+ },
+ "sources": [
+  "https://files.eric.ed.gov/fulltext/ED578875.pdf",
+  "https://karenfusonmath.net/wp-content/uploads/2023/06/47-MD-Methods-Conceptual-Structures-JRME-1997.pdf"
+ ]
+}

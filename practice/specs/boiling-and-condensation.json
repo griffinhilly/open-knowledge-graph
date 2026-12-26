@@ -1,0 +1,837 @@
+{
+ "topic": "boiling-and-condensation",
+ "understand": {
+  "boil": "boiling: a liquid turns to gas all through, and bubbles of that gas rise and burst; at the seaside water does it at 100 °C (212 °F)",
+  "bubbles": "the big bubbles in boiling water are water vapor, not air; the tiny ones that sit on the wall long before are air",
+  "flat": "while water boils, it gets no hotter: the heat goes into turning it to gas",
+  "high": "high on a mountain water boils cooler: about 95 °C at 5,000 feet",
+  "evaporate": "evaporation is quieter: it happens only at the top of the liquid, and at any temperature",
+  "condense": "condensation: a gas cools and becomes liquid; drops on a cold can come from the air",
+  "cloud": "water vapor cannot be seen; the white cloud over a kettle is tiny drops; both burn badly"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "tells boiling, evaporation and condensation apart"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "says where water went or came from, and reads a boiling table"
+  },
+  "weigh": {
+   "claim": "explain",
+   "does": "shows with a scale that the drops come from the air"
+  },
+  "graph": {
+   "claim": "explain",
+   "does": "draws a heating table and says why it goes flat"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "answers a wrong sentence with a reason"
+  }
+ },
+ "errors": {
+  "other-guess": {
+   "looks": "picks an answer that does not fit the story",
+   "suggests": "may be a guess, or a word that is new",
+   "next": "ask: which words in the story helped you?"
+  },
+  "boils-when-it-dries": {
+   "looks": "takes any drying for boiling",
+   "suggests": "both turn water into gas",
+   "next": "ask: are there bubbles all through it? is it hot?"
+  },
+  "boiling-is-only-drying": {
+   "looks": "takes boiling for quiet drying",
+   "suggests": "may have missed the bubbles",
+   "next": "ask: does it happen only at the top, or deep inside as well?"
+  },
+  "drops-go-the-wrong-way": {
+   "looks": "mixes up liquid to gas with gas to liquid",
+   "suggests": "the two words are new",
+   "next": "ask: were there drops before, or only after?"
+  },
+  "leaks-through": {
+   "looks": "says the water came through the glass or can",
+   "suggests": "the water is close to the cold drink; a common idea up to age 15",
+   "next": "color the drink: are the drops colored?"
+  },
+  "bubbles-are-air": {
+   "looks": "says the bubbles are air, heat or nothing",
+   "suggests": "most bubbles we know are air; common up to age 17",
+   "next": "ask: what is there so much of in the pot that it can fill bubbles for ten minutes?"
+  },
+  "hotter-and-hotter": {
+   "looks": "thinks boiling water gets hotter and hotter",
+   "suggests": "a bigger flame feels like more heat in the water",
+   "next": "draw the numbers from the table: where does the line go flat?"
+  },
+  "steam-is-seen": {
+   "looks": "takes the white cloud for the gas",
+   "suggests": "people call the cloud steam",
+   "next": "ask: can you see the air? water vapor is just as clear"
+  },
+  "water-is-gone": {
+   "looks": "says the water is gone for good",
+   "suggests": "it cannot be seen any more",
+   "next": "hold on: where could it turn up again?"
+  },
+  "close-to-the-steam": {
+   "looks": "does not know that steam burns",
+   "suggests": "the cloud looks soft",
+   "next": "say: steam burns worse than hot water; stay away and tell a grown-up"
+  }
+ },
+ "lines": {
+  "chg": "what is happening here?",
+  "chg.b": "gas forms deep inside the liquid, and bubbles of it rise",
+  "chg.e": "the liquid turns to gas quietly, only at its surface; it needs no boiling",
+  "chg.c": "a gas in the air gets cold and turns to drops",
+  "chg.r1": "high up, water boils at a lower temperature",
+  "chg.r2": "also cold water dries up, only more slowly",
+  "chg.r3": "moist air cools until tiny drops form in it",
+  "chg.r4": "the vapor from the spout cools in the air and turns to tiny drops",
+  "boi.can": "where do they come from?",
+  "boi.can.why": "the drops are clear and not red; vapor in the air cooled on the can",
+  "boi.bubbles": "what is in them?",
+  "boi.bubbles.why": "the water at the bottom turns to gas; there is not nearly so much air in it",
+  "boi.tiny": "what are they?",
+  "boi.tiny.why": "cold water holds some air; when it warms up, the air comes out",
+  "boi.table": "what will the next number be?",
+  "boi.table.why": "boiling water stays at its boiling point; more heat only makes more gas",
+  "boi.flame": "what changes?",
+  "boi.flame.why": "more heat turns more water to gas each minute; the temperature stays",
+  "boi.mountain": "which potatoes take longer?",
+  "boi.mountain.why": "boiling water in the mountains is less hot, so it cooks more slowly",
+  "boi.cloud": "where is the gas?",
+  "boi.cloud.why": "water vapor cannot be seen; the cloud is tiny drops. both burn: stay away from a kettle",
+  "boi.empty": "where is the water?",
+  "boi.empty.why": "all of it turned to vapor; it is still water",
+  "boi.kettle": "what do you do?",
+  "boi.kettle.why": "steam burns worse than hot water; a grown-up turns it off",
+  "boi.bottle": "what are the 2 grams?",
+  "boi.bottle.why": "if it had leaked, bottle and drops together would still weigh 540 grams",
+  "boi.dry": "why?",
+  "boi.dry.why": "drops need water vapor in the air around the can",
+  "boi.mirror": "what did the fog do?",
+  "boi.mirror.why": "the tiny drops evaporated into the drier air; the change goes both ways",
+  "boi.pair": "what is the opposite of boiling?",
+  "boi.pair.why": "boiling turns liquid to gas, condensation turns gas to liquid",
+  "boi.lid": "how did they get up there?",
+  "boi.lid.why": "the lid is cooler than the vapor, so the vapor turns back to drops",
+  "boi.same": "what is the same in both?",
+  "boi.same.why": "both make vapor; only boiling makes bubbles all through",
+  "boi.window": "Where did the water come from?",
+  "boi.window.why": "The room air holds water vapor. On the cold glass it turns to drops.",
+  "boi.breath": "What is the cloud made of?",
+  "boi.breath.why": "Vapor cannot be seen. In cold air it turns to tiny drops.",
+  "boi.plate": "Why?",
+  "boi.plate.why": "Evaporation happens only at the surface. A wide surface makes it faster.",
+  "boi.extra": "What does the extra heat do?",
+  "boi.extra.why": "Boiling water stays at its boiling point until it is gone.",
+  "boi.nobubbles": "What is that called?",
+  "boi.nobubbles.why": "Boiling makes bubbles all through. Evaporation is quiet.",
+  "boi.dew": "How did the water get there?",
+  "boi.dew.why": "That is dew. It is condensation, as on a cold can.",
+  "boi.friend": "What do you say?",
+  "boi.friend.why": "The air holds more water vapor. On the cold can it turns to drops.",
+  "boi.socks": "Where did the water from the socks go?",
+  "boi.socks.why": "First it evaporated. On the cold glass it condensed.",
+  "boi.ninety": "Can that be true?",
+  "boi.ninety.why": "High up the air presses less, so bubbles form sooner."
+ },
+ "tasks": [
+  {
+   "id": "boil-dry-or-condense",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "chg",
+    "groups": {
+     "b": "boiling",
+     "e": "evaporation",
+     "c": "condensation"
+    },
+    "items": [
+     {
+      "t": "Big bubbles rise all through a pot of hot water",
+      "g": "b",
+      "e": {
+       "e": "boiling-is-only-drying",
+       "c": "drops-go-the-wrong-way"
+      }
+     },
+     {
+      "t": "Soup on the stove bubbles from the bottom up",
+      "g": "b",
+      "e": {
+       "e": "boiling-is-only-drying",
+       "c": "drops-go-the-wrong-way"
+      }
+     },
+     {
+      "t": "A kettle reaches 100 °C, and the water in it tumbles and bubbles",
+      "g": "b",
+      "e": {
+       "e": "boiling-is-only-drying",
+       "c": "drops-go-the-wrong-way"
+      }
+     },
+     {
+      "t": "On a high mountain, water at 90 °C is full of rising bubbles",
+      "g": "b",
+      "e": {
+       "e": "boiling-is-only-drying",
+       "c": "drops-go-the-wrong-way"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Deep in the hot water, liquid turns to gas and pushes up",
+      "g": "b",
+      "e": {
+       "e": "boiling-is-only-drying",
+       "c": "drops-go-the-wrong-way"
+      }
+     },
+     {
+      "t": "Water for noodles tumbles, and bubbles burst at the top",
+      "g": "b",
+      "e": {
+       "e": "boiling-is-only-drying",
+       "c": "drops-go-the-wrong-way"
+      }
+     },
+     {
+      "t": "In a factory, a tank of hot juice bubbles from top to bottom",
+      "g": "b",
+      "e": {
+       "e": "boiling-is-only-drying",
+       "c": "drops-go-the-wrong-way"
+      }
+     },
+     {
+      "t": "A cook sees large bubbles come up in the middle of the pot",
+      "g": "b",
+      "e": {
+       "e": "boiling-is-only-drying",
+       "c": "drops-go-the-wrong-way"
+      }
+     },
+     {
+      "t": "Hot syrup foams as the water inside it turns to bubbles of gas",
+      "g": "b",
+      "e": {
+       "e": "boiling-is-only-drying",
+       "c": "drops-go-the-wrong-way"
+      }
+     },
+     {
+      "t": "In a power plant, water gets so hot that it bubbles all through",
+      "g": "b",
+      "e": {
+       "e": "boiling-is-only-drying",
+       "c": "drops-go-the-wrong-way"
+      }
+     },
+     {
+      "t": "A geyser throws out water that bubbled up deep in hot rock",
+      "g": "b",
+      "e": {
+       "e": "boiling-is-only-drying",
+       "c": "drops-go-the-wrong-way"
+      }
+     },
+     {
+      "t": "A puddle gets smaller in the sun",
+      "g": "e",
+      "e": {
+       "b": "boils-when-it-dries",
+       "c": "drops-go-the-wrong-way"
+      }
+     },
+     {
+      "t": "Wet hair dries in the wind",
+      "g": "e",
+      "e": {
+       "b": "boils-when-it-dries",
+       "c": "drops-go-the-wrong-way"
+      }
+     },
+     {
+      "t": "Laundry dries on a line in winter",
+      "g": "e",
+      "e": {
+       "b": "boils-when-it-dries",
+       "c": "drops-go-the-wrong-way"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A glass of water is less full after a week",
+      "g": "e",
+      "e": {
+       "b": "boils-when-it-dries",
+       "c": "drops-go-the-wrong-way"
+      }
+     },
+     {
+      "t": "Sweat dries on your arm",
+      "g": "e",
+      "e": {
+       "b": "boils-when-it-dries",
+       "c": "drops-go-the-wrong-way"
+      }
+     },
+     {
+      "t": "Wet footprints fade from the floor",
+      "g": "e",
+      "e": {
+       "b": "boils-when-it-dries",
+       "c": "drops-go-the-wrong-way"
+      }
+     },
+     {
+      "t": "A damp towel is dry the next morning",
+      "g": "e",
+      "e": {
+       "b": "boils-when-it-dries",
+       "c": "drops-go-the-wrong-way"
+      }
+     },
+     {
+      "t": "The dog bowl is half empty, and nobody drank",
+      "g": "e",
+      "e": {
+       "b": "boils-when-it-dries",
+       "c": "drops-go-the-wrong-way"
+      }
+     },
+     {
+      "t": "A lake sinks a little in a dry, windy month",
+      "g": "e",
+      "e": {
+       "b": "boils-when-it-dries",
+       "c": "drops-go-the-wrong-way"
+      }
+     },
+     {
+      "t": "Washed plates dry in the rack",
+      "g": "e",
+      "e": {
+       "b": "boils-when-it-dries",
+       "c": "drops-go-the-wrong-way"
+      }
+     },
+     {
+      "t": "Rain dries off a warm road",
+      "g": "e",
+      "e": {
+       "b": "boils-when-it-dries",
+       "c": "drops-go-the-wrong-way"
+      }
+     },
+     {
+      "t": "The mirror fogs up while somebody showers",
+      "g": "c",
+      "e": {
+       "b": "other-guess",
+       "e": "drops-go-the-wrong-way"
+      }
+     },
+     {
+      "t": "A can from the refrigerator gets wet on the outside",
+      "g": "c",
+      "e": {
+       "b": "other-guess",
+       "e": "drops-go-the-wrong-way"
+      }
+     },
+     {
+      "t": "Glasses fog when you come in from the cold",
+      "g": "c",
+      "e": {
+       "b": "other-guess",
+       "e": "drops-go-the-wrong-way"
+      }
+     },
+     {
+      "t": "Your breath makes a small cloud on a cold day",
+      "g": "c",
+      "e": {
+       "b": "other-guess",
+       "e": "drops-go-the-wrong-way"
+      }
+     },
+     {
+      "t": "Dew lies on the grass early in the morning",
+      "g": "c",
+      "e": {
+       "b": "other-guess",
+       "e": "drops-go-the-wrong-way"
+      }
+     },
+     {
+      "t": "Drops hang under the lid of a warm lunch box",
+      "g": "c",
+      "e": {
+       "b": "other-guess",
+       "e": "drops-go-the-wrong-way"
+      }
+     },
+     {
+      "t": "A cold window gets wet on the inside",
+      "g": "c",
+      "e": {
+       "b": "other-guess",
+       "e": "drops-go-the-wrong-way"
+      }
+     },
+     {
+      "t": "High up, moist air cools and a cloud forms",
+      "g": "c",
+      "e": {
+       "b": "other-guess",
+       "e": "drops-go-the-wrong-way"
+      }
+     },
+     {
+      "t": "Fog comes up over a cold lake",
+      "g": "c",
+      "e": {
+       "b": "other-guess",
+       "e": "drops-go-the-wrong-way"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A white cloud appears a little above the spout of a kettle",
+      "g": "c",
+      "e": {
+       "b": "other-guess",
+       "e": "drops-go-the-wrong-way"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The car windows fog up from the breath of five people",
+      "g": "c",
+      "e": {
+       "b": "other-guess",
+       "e": "drops-go-the-wrong-way"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-happened-to-the-water",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "boi",
+    "items": [
+     {
+      "id": "can",
+      "show": "A can of red juice stands on the table, fresh from the refrigerator. Clear drops sit on the outside.",
+      "a": "From the air in the room",
+      "no": {
+       "From the juice, through the metal": "leaks-through",
+       "From the cold that comes out of the can": "leaks-through",
+       "From a tiny hole": "other-guess"
+      }
+     },
+     {
+      "id": "bubbles",
+      "show": "Water has been boiling in a pot for five minutes. Large bubbles come up.",
+      "a": "Water, as a gas",
+      "no": {
+       "Air from the room": "bubbles-are-air",
+       "Nothing at all": "bubbles-are-air"
+      }
+     },
+     {
+      "id": "tiny",
+      "show": "Water is getting warm, far below boiling. Tiny bubbles sit still on the wall of the pot.",
+      "a": "Air that was in the water",
+      "no": {
+       "Water that is boiling already": "boils-when-it-dries",
+       "Heat that has turned into a ball": "bubbles-are-air",
+       "Bits of dust": "other-guess"
+      }
+     },
+     {
+      "id": "table",
+      "show": "Notes of a cook, minute by minute: 60, 75, 90, 100, 100 °C.",
+      "a": "100 °C",
+      "no": {
+       "115 °C": "hotter-and-hotter",
+       "125 °C": "hotter-and-hotter"
+      }
+     },
+     {
+      "id": "flame",
+      "show": "Water boils gently. The cook turns the stove up as high as it goes.",
+      "a": "It boils away faster.",
+      "no": {
+       "The water gets much hotter.": "hotter-and-hotter",
+       "Nothing changes at all.": "other-guess",
+       "It stops boiling.": "other-guess"
+      }
+     },
+     {
+      "id": "mountain",
+      "show": "At the seaside water boils at 100 °C. In a mountain town it boils at 95 °C.",
+      "a": "Those in the mountains",
+      "no": {
+       "Those by the sea": "hotter-and-hotter",
+       "Neither, boiling is boiling": "other-guess"
+      }
+     },
+     {
+      "id": "cloud",
+      "show": "Right at the spout of a kettle the air looks clear. A little higher there is a white cloud.",
+      "a": "In the clear part",
+      "no": {
+       "In the white cloud": "steam-is-seen",
+       "There is none": "steam-is-seen"
+      }
+     },
+     {
+      "id": "empty",
+      "show": "A pot of water was forgotten on the stove. Now the pot is dry.",
+      "a": "In the air, as a gas",
+      "no": {
+       "It burned up like wood.": "water-is-gone",
+       "It soaked into the metal pot.": "leaks-through"
+      }
+     },
+     {
+      "id": "kettle",
+      "show": "You see a kettle that steams by itself in the kitchen.",
+      "a": "Stay away and call a grown-up",
+      "no": {
+       "Nothing: steam is only warm air": "close-to-the-steam",
+       "Nothing: water cannot burn you": "close-to-the-steam"
+      }
+     },
+     {
+      "id": "bottle",
+      "show": "A cold, closed bottle weighs 540 grams. After an hour on the table it is wet outside and weighs 542 grams.",
+      "a": "Water from the air",
+      "no": {
+       "Cold that has turned into water": "leaks-through",
+       "Water that leaked out of the bottle": "leaks-through"
+      }
+     },
+     {
+      "id": "dry",
+      "show": "In a hot desert with very dry air, a cold can stays nearly dry outside.",
+      "a": "There is little vapor in the air.",
+      "no": {
+       "The can is made of better metal there.": "leaks-through",
+       "Cold drinks do not get warm in a desert.": "other-guess"
+      }
+     },
+     {
+      "id": "mirror",
+      "show": "The mirror is fogged after a shower. You open the door, and it clears.",
+      "a": "It turned to gas again.",
+      "no": {
+       "It went into the mirror glass.": "leaks-through",
+       "It was gone from the world for good.": "water-is-gone",
+       "It turned to ice.": "other-guess"
+      }
+     },
+     {
+      "id": "pair",
+      "show": "Ice melts, and water freezes. These two are opposites.",
+      "a": "Condensation",
+      "no": {
+       "Evaporation of a puddle": "drops-go-the-wrong-way",
+       "Freezing": "other-guess"
+      }
+     },
+     {
+      "id": "lid",
+      "show": "Water boils in a glass pot with a lid. Drops run down from the lid.",
+      "a": "Vapor rose and cooled on the lid.",
+      "no": {
+       "The water splashed up every single time.": "other-guess",
+       "The lid is made of a metal that sweats.": "leaks-through"
+      }
+     },
+     {
+      "id": "same",
+      "show": "A puddle dries at 15 °C. A pot of water boils at 100 °C.",
+      "a": "Liquid water turns to gas.",
+      "no": {
+       "Bubbles rise from the bottom.": "boils-when-it-dries",
+       "The water has to be very hot.": "boils-when-it-dries"
+      }
+     },
+     {
+      "id": "window",
+      "show": "On a cold morning a window is wet on the inside. It is shut and has no crack.",
+      "a": "From the air in the room, which met cold glass",
+      "no": {
+       "From outside, through the glass": "leaks-through",
+       "From the cold in the glass": "leaks-through"
+      }
+     },
+     {
+      "id": "breath",
+      "show": "You breathe out on a frosty day and see a small cloud.",
+      "a": "Tiny drops of water from your breath",
+      "no": {
+       "Water vapor that you can see": "steam-is-seen",
+       "Smoke from your lungs": "other-guess"
+      }
+     },
+     {
+      "id": "plate",
+      "show": "You put a spoon of water in a cup and a spoon of water on a flat plate. The plate dries first.",
+      "a": "On the plate more of the water touches the air.",
+      "no": {
+       "The water on the plate boiled.": "boils-when-it-dries",
+       "The plate soaked it up.": "leaks-through"
+      }
+     },
+     {
+      "id": "extra",
+      "show": "By the sea a pot boils for ten more minutes on full heat.",
+      "a": "It turns more water into gas, still at 100 °C.",
+      "no": {
+       "It heats the water to 150 °C.": "hotter-and-hotter",
+       "It fills the water with air.": "bubbles-are-air"
+      }
+     },
+     {
+      "id": "nobubbles",
+      "show": "A puddle dries on a cool day. There are no bubbles in it.",
+      "a": "Evaporation: only the top turns to gas",
+      "no": {
+       "Boiling, but very slowly": "boils-when-it-dries",
+       "Condensation of the puddle": "drops-go-the-wrong-way"
+      }
+     },
+     {
+      "id": "dew",
+      "show": "The grass is wet at sunrise. No rain fell in the night.",
+      "a": "Vapor from the air cooled on the cold grass.",
+      "no": {
+       "The blades of grass leaked.": "leaks-through",
+       "The cold turned into water.": "leaks-through"
+      }
+     },
+     {
+      "id": "friend",
+      "show": "You wipe the drops off a cold can. A friend says: now it will stay dry.",
+      "a": "It gets wet again while it is still cold.",
+      "no": {
+       "Right, all the drops are used up.": "water-is-gone",
+       "Right, the can has no more to leak.": "leaks-through"
+      }
+     },
+     {
+      "id": "socks",
+      "show": "Many wet socks dry in a small closed room. The cold window gets wet.",
+      "a": "Into the air, and then onto the cold window",
+      "no": {
+       "Nowhere, it is gone for good": "water-is-gone",
+       "Into the floor of the room": "other-guess"
+      }
+     },
+     {
+      "id": "ninety",
+      "show": "A cook high on a mountain says: my water is boiling, and it is only 90 °C.",
+      "a": "Yes, high up water boils at a lower temperature.",
+      "no": {
+       "No, it must first reach 100 °C.": "hotter-and-hotter",
+       "No, that is only drying.": "boiling-is-only-drying"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "the-bottle-gains-weight",
+   "can": "weigh",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "where": [
+      "in the kitchen",
+      "in the warmest room",
+      "on a shaded table outdoors"
+     ]
+    }
+   },
+   "materials": "a small closed plastic bottle, full, that has been in the refrigerator overnight | a kitchen scale that shows single grams | a towel | paper and pencil",
+   "setup": "dry the bottle well and weigh it at once; write the number down | leave it standing on the scale or on a dry plate {where}",
+   "ask": "ask before: in half an hour, will it weigh more, less or the same? why? | weigh it again with the drops still on it | usual result: 1 to 3 grams more on a damp day, nothing you can measure when the air is dry | ask: what came to the bottle, and from where? | then wipe it dry and weigh again: about the first number | ask: so could the water have come from inside? | answer: no; the bottle has lost nothing, so the drops came from the air",
+   "watch": [
+    {
+     "see": "says: if it leaked, the weight would stay the same",
+     "means": "uses the scale as proof",
+     "next": "ask: how could you show the same with colored water?"
+    },
+    {
+     "see": "says cold turned into water",
+     "means": "a common idea",
+     "next": "ask: how much does cold weigh? put a warm bottle beside it and compare"
+    },
+    {
+     "see": "no drops, no change",
+     "means": "the air is dry, as in a heated room in winter",
+     "next": "try near the kitchen or bathroom after a shower, with the water off, or on another day"
+    },
+    {
+     "see": "the number went down",
+     "means": "drops ran off the scale, or the bottle was wet at the start",
+     "next": "dry it well and start again"
+    }
+   ],
+   "safety": "plastic, not glass | keep the scale dry: a plastic lid under the bottle | wipe the wet table and floor"
+  },
+  {
+   "id": "the-line-that-goes-flat",
+   "can": "graph",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "town": "a town by the sea",
+      "nums": "20, 40, 60, 80, 100, 100, 100",
+      "ans": "100 °C"
+     },
+     {
+      "town": "a mountain town at 5,000 feet",
+      "nums": "15, 35, 55, 75, 95, 95, 95",
+      "ans": "about 95 °C"
+     },
+     {
+      "town": "a mountain hut at 10,000 feet",
+      "nums": "10, 30, 50, 70, 90, 90, 90",
+      "ans": "about 90 °C"
+     }
+    ]
+   },
+   "materials": "squared paper, a ruler, a pencil",
+   "setup": "no water and no stove: the numbers come from a notebook | say: a grown-up wrote these down in {town}, one number each minute: {nums}",
+   "ask": "your child draws the points: minutes along the bottom, temperature up the side; then joins them | ask: where does the line go flat? what is the water doing there? | ask: the stove was on all the time; where did the heat go? | answer: into turning liquid to gas | ask: at which temperature does water boil there? | answer: {ans} | then ask: where would the next three points be?",
+   "watch": [
+    {
+     "see": "goes on flat",
+     "means": "knows that boiling water gets no hotter",
+     "next": "ask: when would the line stop? when the pot is empty"
+    },
+    {
+     "see": "lets the line climb on",
+     "means": "more heat, more hot: it sounds right",
+     "next": "ask: what else does the heat do in the pot, besides warming?"
+    },
+    {
+     "see": "says the thermometer broke",
+     "means": "a good doubt",
+     "next": "ask: how could one test that?"
+    },
+    {
+     "see": "is surprised that it is not 100 °C",
+     "means": "has learned one number for all places",
+     "next": "say: high up the air presses less, so bubbles form sooner"
+    }
+   ],
+   "safety": "paper only: nobody measures at a stove; boiling water and steam burn"
+  },
+  {
+   "id": "mend-what-they-say",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "The bubbles in boiling water are full of air.",
+      "good": "a little air comes out early; the big bubbles are water as a gas",
+      "more": "why does the pot get empty, then?"
+     },
+     {
+      "claim": "My cold cup leaks. It is all wet outside.",
+      "good": "water vapor from the air turned to drops on the cold cup",
+      "more": "how could the friend test it with colored water?"
+     },
+     {
+      "claim": "If I boil the water for an hour, it gets as hot as an oven.",
+      "good": "it stays at its boiling point, about 100 °C, until it has all boiled away",
+      "more": "where does the heat go?"
+     },
+     {
+      "claim": "I can see the gas: it is the white cloud over the pot.",
+      "good": "the gas cannot be seen; the cloud is tiny drops of water",
+      "more": "where have you seen a small cloud from your own mouth?"
+     }
+    ]
+   },
+   "materials": "paper and pencil for a drawing",
+   "setup": "read it out as if a friend had said it: {claim}",
+   "ask": "ask: is that right? how would you explain it to the friend? draw it if you like | one good answer: {good} | ask: {more}",
+   "watch": [
+    {
+     "see": "says what changes into what",
+     "means": "has the idea of liquid and gas",
+     "next": "ask: and which way back?"
+    },
+    {
+     "see": "says only: that is wrong",
+     "means": "feels it, and cannot say it yet",
+     "next": "ask: what would you draw to show it?"
+    },
+    {
+     "see": "agrees with the friend",
+     "means": "most people think so for years",
+     "next": "read the good answer together, then let your child tell it to somebody else"
+    },
+    {
+     "see": "wants to try it at the stove",
+     "means": "curious, and dangerous",
+     "next": "say no and why: steam burns; use a video"
+    }
+   ],
+   "safety": "talk and drawing only: no stove, no kettle, no steam"
+  }
+ ],
+ "left_out": {
+  "water cycle": "in water-cycle-basics",
+  "freezing and melting": "in melting-and-freezing"
+ },
+ "sources": [
+  "https://edu.rsc.org/resources/students-ideas-about-changes-of-state-beyond-appearances/4017768.article",
+  "https://www.usgs.gov/special-topics/water-science-school/science/condensation-and-water-cycle",
+  "https://www.engineeringtoolbox.com/boiling-points-water-altitude-d_1344.html"
+ ]
+}

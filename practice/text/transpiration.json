@@ -1,0 +1,214 @@
+{
+ "title": "Transpiration: how water leaves a plant",
+ "intro": "Your child is learning that water leaves a plant through tiny pores in its leaves, and that this pulls more water up from the roots.",
+ "errors": {
+  "thinks-damp-air-dries": {
+   "means": "Your child may think that more water around means more water moving. Many older pupils think so too.",
+   "next": "Ask, \"Does washing dry faster on a foggy day?\""
+  },
+  "thinks-dry-soil-speeds-it-up": {
+   "means": "Your child may mix up needing water and losing it.",
+   "next": "Ask, \"What could a plant do to save the little it has?\""
+  },
+  "turns-it-round": {
+   "means": "Your child may be thinking of the plant getting water, not losing it.",
+   "next": "Ask, \"Would wet washing dry faster or slower like that?\""
+  },
+  "thinks-roots-pump": {
+   "means": "Your child may know pumps as the way to lift water. Roots push a little, but not enough for a tall tree.",
+   "next": "Ask, \"What happens to a chain if you pull at the top?\""
+  },
+  "thinks-it-is-only-waste": {
+   "means": "Losing water sounds bad, so your child may see only a loss.",
+   "next": "Ask, \"What comes in while the pores are open?\""
+  },
+  "mixes-with-drips": {
+   "means": "Water on a leaf looks like water from a leaf.",
+   "next": "Ask, \"Did it come out of the pores as vapor?\""
+  },
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Read it aloud together and say what makes it belong there."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may be starting from the end, or may have read the question the other way round.",
+   "next": "Ask, \"Where does the question begin?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the steps and not yet what leads to what. With three steps this can also be a guess.",
+   "next": "Tell the steps as a short story and listen for what cannot come yet."
+  },
+  "picks-an-odd-reason": {
+   "means": "Your child may not link the part and its job yet.",
+   "next": "Ask, \"What would go wrong without it?\""
+  },
+  "counts-the-lines": {
+   "means": "Your child may be overlooking the numbers at the side.",
+   "next": "Ask, \"How much is one step worth here?\""
+  },
+  "adds-instead": {
+   "means": "Your child may have read the question as \"together\".",
+   "next": "Ask, \"How much longer is one than the other?\""
+  },
+  "reads-one-bar": {
+   "means": "Your child may stop after the first step.",
+   "next": "Ask, \"And what does the other one have?\""
+  },
+  "one-line-off": {
+   "means": "Your child may slip along the line.",
+   "next": "Lay a sheet of paper level with the top of the bar."
+  },
+  "leaves-a-bar-out": {
+   "means": "Your child may lose track.",
+   "next": "Tick off each bar when it is added."
+  },
+  "reads-the-wrong-bar": {
+   "means": "Your child may mix up the names.",
+   "next": "Put a finger on the name first, then go up."
+  }
+ },
+ "tasks": {
+  "faster-or-slower": {
+   "title": "More water or less?",
+   "about": "This checks whether your child can say whether a change makes more or less water leave."
+  },
+  "the-way-of-the-water": {
+   "title": "The way of the water",
+   "about": "This checks whether your child can put the way of the water, or the closing of the pores, in order."
+  },
+  "what-is-it-good-for": {
+   "title": "What is it good for?",
+   "about": "This checks whether your child can explain the pull, the price and the use."
+  },
+  "grams-in-one-day": {
+   "title": "Grams in one day",
+   "about": "This checks whether your child can read and compare water losses in a bar graph."
+  },
+  "leaves-or-no-leaves": {
+   "title": "Leaves or no leaves",
+   "materials": "Three like clear plastic cups, narrow ones if you can, water, kitchen foil, tape, a pencil and two like leafy stems of mint or basil from a shop. For the damp air question, also a large clear plastic box.",
+   "setup": "The question is: {ques} Fill the cups to the same height, cover each with foil with one small hole and mark the water line on tape. Stems go through the holes. First cup: {a}. Second cup: {b}. Third cup: water only, {c}. Leave them two or three days, away from the edge.",
+   "say": "Ask, \"Which will lose the most? Why?\" Mark the line each day. Ask, \"What is the third cup for?\" It shows what dries up with no plant. After some days: {res}. Ask, \"What does that tell you?\" It tells that {mean}.",
+   "watch": [
+    {
+     "see": "Takes off what the third cup lost before comparing.",
+     "means": "Your child may see what a control is good for.",
+     "next": "Ask, \"What if the third cup lost as much as the others?\""
+    },
+    {
+     "see": "Says the leaves suck the water.",
+     "means": "That is close. They pull because water leaves them.",
+     "next": "Ask, \"Where is that water now? Why can we not see it?\""
+    },
+    {
+     "see": "Gets the result the other way round, or no difference.",
+     "means": "A stem may be weak or cut off, a cup cracked, or it may be chance.",
+     "next": "Say, \"That is a result too.\" Look for the reason and do it again."
+    },
+    {
+     "see": "Wants to use a flower from the garden.",
+     "means": "It may be poisonous.",
+     "next": "Stay with herbs from a shop."
+    }
+   ],
+   "safety": "Use only plants you know are safe. Put nothing in the mouth, and wash hands after. Use plastic cups, no glass. Wipe up spills. Do not drink the water, and pour it away afterwards. Use no plastic bags, and put nothing over a face.",
+   "values": {
+    "do leaves make a stem drink more?": "Do leaves make a stem drink more?",
+    "does still, damp air slow it down?": "Does still, damp air slow it down?",
+    "does wind speed it up?": "Does wind speed it up?"
+   }
+  },
+  "leaf-of-a-dry-place": {
+   "title": "A leaf for a dry place",
+   "materials": "Two like sheets of paper towel, water and two plates. For one version, a plastic box with a lid.",
+   "setup": "Wet both sheets, lay one on the other and press gently, so that both are equally wet. Lay the first flat on a plate. The second is {b}. Leave them side by side for some hours. Thick paper may need until the next day.",
+   "say": "Say, \"Both are leaves with the same amount of water.\" Ask, \"Which will dry first? Why?\" Feel them every hour. The flat one most often dries first. Ask, \"Which plant could use the trick of the second one?\" In nature: {real}. Ask, \"It saves water, so why do not all plants do it?\" The price: {price}.",
+   "watch": [
+    {
+     "see": "Names what is saved and what it costs.",
+     "means": "Your child may see that each shape is a trade.",
+     "next": "Ask, \"In which month would the desert leaf be a bad idea?\""
+    },
+    {
+     "see": "Says the plant chose the shape.",
+     "means": "Plants do not decide.",
+     "next": "Say, \"Over a very long time, those that saved water left more seed.\""
+    },
+    {
+     "see": "Thinks that the paper is just like a leaf.",
+     "means": "A model shows only one side.",
+     "next": "Ask, \"What can a leaf do that paper cannot?\" It can close its pores and get new water from below."
+    }
+   ],
+   "safety": "Wipe up spills, since a wet floor is slippery. Use no plastic bags, and put nothing over a face."
+  }
+ },
+ "lines": {
+  "rate": "Does more or less water leave the plant now? Tap one. Then tap the check mark.",
+  "rate.more": "Warm, dry, moving air and open pores take more water away.",
+  "rate.less": "Cool, damp or still air, closed pores or fewer leaves keep water in.",
+  "rate.w1": "Warm water turns to vapor faster.",
+  "rate.w2": "Wind carries the damp air away from the leaf.",
+  "rate.w3": "Dry air can take up more vapor.",
+  "rate.w4": "Most plants open their pores in the light.",
+  "rate.w5": "More leaves have more pores.",
+  "rate.w6": "Dry air can take up more vapor.",
+  "rate.w7": "In the box the air was full of vapor.",
+  "rate.w8": "Moving air carries the damp air away.",
+  "rate.w9": "With water in the soil the plant can afford open pores.",
+  "rate.w10": "Light makes the pores open.",
+  "rate.w11": "Dry air can take up more vapor.",
+  "rate.w12": "More leaves have more pores.",
+  "rate.w13": "A cactus does it the other way round: open at night, closed by day.",
+  "rate.w14": "Moving air carries the damp air away.",
+  "rate.w15": "Warm water turns to vapor faster.",
+  "rate.w16": "The damp air leaves, and dry air comes in.",
+  "rate.w17": "Damp air can hardly take up more vapor.",
+  "rate.w18": "Most plants close their pores in the dark.",
+  "rate.w19": "Closed pores keep the last water in.",
+  "rate.w20": "Without leaves hardly any pores are left.",
+  "rate.w21": "Damp air stays around the leaf like a blanket.",
+  "rate.w22": "The air in the box fills up with vapor.",
+  "rate.w23": "Cool water turns to vapor more slowly.",
+  "rate.w24": "Damp air stays caught in the roll.",
+  "rate.w25": "Fewer leaves have fewer pores.",
+  "rate.w26": "A cactus does it the other way round: open at night, closed by day.",
+  "rate.w27": "Damp air stays around the leaves.",
+  "rate.w28": "Damp air can hardly take up more vapor.",
+  "rate.w29": "Fewer leaves have fewer pores.",
+  "rate.w30": "Cooler leaves lose less water.",
+  "rate.w31": "Most plants close their pores in the dark.",
+  "rate.w32": "Damp air can hardly take up more vapor.",
+  "up-the-tree": "The way of one drop, from the soil to the sky. Begin in the soil. Tap them in order. Then tap the check mark.",
+  "up-the-tree.why": "Root, stem, vein, vapor, pore. What leaves at the top makes room for the next.",
+  "pull": "Why does the water move? Begin at the top. Tap them in order. Then tap the check mark.",
+  "pull.why": "The pull begins at the top. The bits of water cling to each other like a chain.",
+  "dry-day": "A hot, dry day. Begin with the morning. Tap them in order. Then tap the check mark.",
+  "dry-day.why": "Closing the pores saves water, but it has a price.",
+  "pores.pump": "What does most of the work? Tap one. Then tap the check mark.",
+  "pores.pump.why": "Each bit of water that leaves pulls the next one up. Roots cannot push that high.",
+  "pores.close": "What does that cost? Tap one. Then tap the check mark.",
+  "pores.close.why": "Carbon dioxide comes in through the same pores.",
+  "pores.cool": "Why? Tap one. Then tap the check mark.",
+  "pores.cool.why": "The same happens on your skin when sweat dries.",
+  "pores.cactus": "What does it gain? Tap one. Then tap the check mark.",
+  "pores.cactus.why": "The night air is cooler and damper. It stores the carbon dioxide for the day.",
+  "pores.bag": "Where does most of the water come from? Tap one. Then tap the check mark.",
+  "pores.bag.why": "The foil keeps the water of the soil back, so the plant must have given it off.",
+  "pores.dew": "What is the water on the car? Tap one. Then tap the check mark.",
+  "pores.dew.why": "Vapor in the air turned to drops on the cold metal. A wet leaf alone proves nothing.",
+  "pores.waste": "Is that pure waste? Tap one. Then tap the check mark.",
+  "pores.waste.why": "It lifts water and minerals and cools the leaf. Open pores also let carbon dioxide in.",
+  "pores.forest": "What may change in the air nearby? Tap one. Then tap the check mark.",
+  "pores.forest.why": "Trees bring water from deep in the soil into the air.",
+  "pores.move": "Why? Tap one. Then tap the check mark.",
+  "pores.move.why": "Moving breaks many fine roots, so for some days little water comes in.",
+  "pores.wilt": "What happened? Tap one. Then tap the check mark.",
+  "pores.wilt.why": "In the cool evening the roots catch up.",
+  "pores.puddle": "Which one is transpiration? Tap one. Then tap the check mark.",
+  "pores.puddle.why": "In both, water turns to vapor. Transpiration is the word for a living plant.",
+  "water-bars.read": "Four made-up plants: grams of water lost in one day. How many did {a} lose? Type the answer.",
+  "water-bars.more": "Four made-up plants: grams of water lost in one day. How many more did {a} lose than {b}? Type the answer.",
+  "water-bars.all": "Four made-up plants: grams of water lost in one day. How many did all four lose together? Type the answer."
+ }
+}

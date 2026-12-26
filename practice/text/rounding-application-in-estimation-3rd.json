@@ -1,0 +1,268 @@
+{
+ "title": "Estimating with round numbers",
+ "intro": "The child is learning to round first and then add or take away, to get an answer that is about right. A large gap between estimate and exact answer means that something went wrong.",
+ "errors": {
+  "forgets-the-broken-ten": {
+   "means": "The child may forget that a ten was used.",
+   "next": "Cross out the ten when it is opened and write what is left."
+  },
+  "forgets-the-new-ten": {
+   "means": "The child may write only the last digit of each column and lose the rest.",
+   "next": "Draw it with tens and ones. Ask, \"Where did the ten ones go?\""
+  },
+  "misses-a-difference": {
+   "means": "The child may not compare how much each number changed.",
+   "next": "Write beside each number how much was added or taken."
+  },
+  "other-sum": {
+   "means": "The child may not have looked at the sign.",
+   "next": "Say the sum aloud before starting."
+  },
+  "rounds-both-the-wrong-way": {
+   "means": "The child may just write a zero for the last digit, or may always go up.",
+   "next": "Round each number alone first and write it down."
+  },
+  "rounds-one-the-wrong-way": {
+   "means": "The child may always go up or always go down.",
+   "next": "Round each number alone first and write it down."
+  },
+  "rounds-to-hundreds": {
+   "means": "The child may have read the question too fast.",
+   "next": "Ask, \"Which two tens is the number between?\""
+  },
+  "smaller-from-larger": {
+   "means": "The child may think that the top digit always has enough.",
+   "next": "Ask, \"You have 3 ones and must give 7. What can you do?\""
+  },
+  "stops-at-one-number": {
+   "means": "The child may forget that the second number was rounded too.",
+   "next": "Write beside each number how much was added or taken."
+  },
+  "thinks-an-estimate-always-differs": {
+   "means": "The child may think that an estimate is never exact.",
+   "next": "Write beside each number how much was added or taken."
+  },
+  "turns-high-and-low-round": {
+   "means": "The child may know that both were rounded, but not which way.",
+   "next": "Ask, \"Did the first number go up or down? And the second?\""
+  },
+  "writes-both-digits": {
+   "means": "The child may not know that a column holds just one digit.",
+   "next": "Ask, \"How many tens and ones is 12?\""
+  },
+  "wrong-group": {
+   "means": "The child may be guessing, or may not know yet what the question means.",
+   "next": "Say in your own words what the question asks, then try one easy number."
+  }
+ },
+ "tasks": {
+  "add-the-round-numbers": {
+   "title": "Add the round numbers",
+   "about": "In this game the child adds and takes away full tens."
+  },
+  "which-estimate-fits": {
+   "title": "Which estimate fits?",
+   "about": "In this game the child finds the sum in which both numbers are rounded to tens."
+  },
+  "too-high-or-too-low": {
+   "title": "Too high or too low?",
+   "about": "In this game the child tells whether an estimate is too high or too low."
+  },
+  "the-estimate-is-watching": {
+   "title": "The estimate is watching",
+   "materials": "Paper and a pencil.",
+   "setup": "Write: {s}.",
+   "say": "Say, \"Do not work it out yet. Round both numbers to the nearest ten and find an estimate.\" Ask, \"Can the answer be right?\" Then work it out exactly and ask, \"What went wrong?\" Answer: the estimate is {e}, and the written answer is {v}. Rounding two numbers to tens moves the answer by 10 at most. Exactly {x}: {h}.",
+   "watch": [
+    {
+     "see": "Finds the estimate first and compares.",
+     "means": "The child may be using an estimate as a check.",
+     "next": "Ask, \"Could a wrong answer slip through this check?\""
+    },
+    {
+     "see": "Works it out exactly at once.",
+     "means": "That is right, but the quick check is the skill here.",
+     "next": "Say, \"Three seconds, only round numbers.\""
+    },
+    {
+     "see": "Trusts an answer because it is close.",
+     "means": "Close only means that it can be right.",
+     "next": "Ask, \"How could you be sure?\""
+    },
+    {
+     "see": "Says the estimate must be wrong because it differs.",
+     "means": "The child may expect the two to be equal.",
+     "next": "Ask, \"What did we change when we rounded?\""
+    }
+   ],
+   "values": {
+    "625 away, so something went wrong": "625 away from the estimate, so something went wrong",
+    "17 away, so something went wrong": "17 away from the estimate, so something went wrong",
+    "106 away, so something went wrong": "106 away from the estimate, so something went wrong",
+    "195 away, so something went wrong": "195 away from the estimate, so something went wrong",
+    "only 7 away; the estimate cannot catch this one": "only 7 away from the estimate, so the estimate cannot catch this one",
+    "5 and 7 were written side by side: 7 + 8 = 15 and 4 + 3 = 7": "7 + 8 = 15 and 4 + 3 = 7 were written side by side",
+    "the small digit was taken from the large one: 9 − 2 = 7, 6 − 2 = 4": "the small digit was taken from the large one, as in 9 − 2 = 7, and 6 − 2 = 4",
+    "the small digit was taken from the large one: 8 − 3 = 5, 9 − 0 = 9, 5 − 1 = 4": "the small digit was taken from the large one, as in 8 − 3 = 5, 9 − 0 = 9 and 5 − 1 = 4"
+   }
+  },
+  "about-is-enough": {
+   "title": "About is enough",
+   "materials": "Paper and a pencil.",
+   "setup": "Tell this: {w}.",
+   "say": "Ask, \"{q}?\" Have the child round to the nearest ten and say it fast. Then ask, \"Is your estimate too high or too low? How do you know without the exact answer?\" Now work it out. Answer: {e}. Exactly {x}. The estimate is {d} by {k}. Then the child finds a question at home where about is enough.",
+   "watch": [
+    {
+     "see": "Says the way each number was changed.",
+     "means": "The child may see why the estimate lies above or below.",
+     "next": "Ask, \"With take away, what does it do when the second number goes up?\""
+    },
+    {
+     "see": "Works out the exact answer, then rounds it.",
+     "means": "That cannot check anything.",
+     "next": "Ask, \"How would you do it if you were in a hurry?\""
+    },
+    {
+     "see": "Uses other easy numbers close by.",
+     "means": "That is also a good estimate.",
+     "next": "Ask, \"Is it closer? Was it as fast?\""
+    },
+    {
+     "see": "Is not sure whether the estimate is too high or too low.",
+     "means": "With plus both numbers push the same way. With take away a larger second number leaves less.",
+     "next": "Try it with 10 take away 3 and 10 take away 4."
+    }
+   ],
+   "values": {
+    "about how many minutes is that": "About how many minutes is that",
+    "about how many do not come by bus": "About how many do not come by bus",
+    "about how many minutes are left": "About how many minutes are left",
+    "about how many cards are there": "About how many cards are there",
+    "about how many are still there": "About how many are still there"
+   }
+  }
+ },
+ "lines": {
+  "high": "Round both numbers to the nearest ten and add. How is that estimate? Tap one. Then tap the check mark.",
+  "high.high": "More was added by rounding than taken away.",
+  "high.low": "More was taken away by rounding than added.",
+  "high.same": "What one number gained, the other lost.",
+  "high.w0": "78 goes 2 up and 92 goes 2 down. The estimate is 170, the exact sum 170.",
+  "high.w1": "86 goes 4 up, 96 goes 4 up. The estimate is 190, the exact sum 182.",
+  "high.w2": "86 goes 4 up and 81 goes 1 down. The estimate is 170, the exact sum 167.",
+  "high.w3": "99 goes 1 up and 44 goes 4 down. The estimate is 140, the exact sum 143.",
+  "high.w4": "33 goes 3 down and the other, 78, goes 2 up. The estimate is 110, the exact sum 111.",
+  "high.w5": "59 goes 1 up, 39 goes 1 up. The estimate is 100, the exact sum 98.",
+  "high.w6": "32 goes 2 down and the other, 89, goes 1 up. The estimate is 120, the exact sum 121.",
+  "high.w7": "26 goes 4 up, 97 goes 3 up. The estimate is 130, the exact sum 123.",
+  "high.w8": "71 goes 1 down and the other, 78, goes 2 up. The estimate is 150, the exact sum 149.",
+  "high.w9": "99 goes 1 up and 41 goes 1 down. The estimate is 140, the exact sum 140.",
+  "high.w10": "22 goes 2 down and the other, 88, goes 2 up. The estimate is 110, the exact sum 110.",
+  "high.w11": "29 goes 1 up, 28 goes 2 up. The estimate is 60, the exact sum 57.",
+  "high.w12": "51 goes 1 down and the other, 97, goes 3 up. The estimate is 150, the exact sum 148.",
+  "high.w13": "62 goes 2 down and the other, 77, goes 3 up. The estimate is 140, the exact sum 139.",
+  "high.w14": "96 goes 4 up, 46 goes 4 up. The estimate is 150, the exact sum 142.",
+  "high.w15": "58 goes 2 up and 84 goes 4 down. The estimate is 140, the exact sum 142.",
+  "high.w16": "21 goes 1 down, 31 goes 1 down. The estimate is 50, the exact sum 52.",
+  "high.w17": "79 goes 1 up, 56 goes 4 up. The estimate is 140, the exact sum 135.",
+  "high.w18": "73 goes 3 down, 91 goes 1 down. The estimate is 160, the exact sum 164.",
+  "high.w19": "31 goes 1 down, 53 goes 3 down. The estimate is 80, the exact sum 84.",
+  "high.w20": "86 goes 4 up, 57 goes 3 up. The estimate is 150, the exact sum 143.",
+  "high.w21": "24 goes 4 down and the other, 29, goes 1 up. The estimate is 50, the exact sum 53.",
+  "high.w22": "93 goes 3 down, 34 goes 4 down. The estimate is 120, the exact sum 127.",
+  "high.w23": "72 goes 2 down, 34 goes 4 down. The estimate is 100, the exact sum 106.",
+  "high.w24": "29 goes 1 up and 23 goes 3 down. The estimate is 50, the exact sum 52.",
+  "high.w25": "21 goes 1 down and the other, 48, goes 2 up. The estimate is 70, the exact sum 69.",
+  "high.w26": "47 goes 3 up, 27 goes 3 up. The estimate is 80, the exact sum 74.",
+  "high.w27": "81 goes 1 down and the other, 69, goes 1 up. The estimate is 150, the exact sum 150.",
+  "high.w28": "71 goes 1 down, 74 goes 4 down. The estimate is 140, the exact sum 145.",
+  "high.w29": "64 goes 4 down, 32 goes 2 down. The estimate is 90, the exact sum 96.",
+  "high.w30": "22 goes 2 down, 73 goes 3 down. The estimate is 90, the exact sum 95.",
+  "high.w31": "36 goes 4 up, 38 goes 2 up. The estimate is 80, the exact sum 74.",
+  "high.w32": "52 goes 2 down, 33 goes 3 down. The estimate is 80, the exact sum 85.",
+  "high.w33": "22 goes 2 down and the other, 28, goes 2 up. The estimate is 50, the exact sum 50.",
+  "high.w34": "48 goes 2 up and 21 goes 1 down. The estimate is 70, the exact sum 69.",
+  "high.w35": "82 goes 2 down and the other, 98, goes 2 up. The estimate is 180, the exact sum 180.",
+  "high.w36": "97 goes 3 up and 83 goes 3 down. The estimate is 180, the exact sum 180.",
+  "high.w37": "78 goes 2 up and 52 goes 2 down. The estimate is 130, the exact sum 130.",
+  "high.w38": "43 goes 3 down and the other, 57, goes 3 up. The estimate is 100, the exact sum 100.",
+  "high.w39": "63 goes 3 down and the other, 87, goes 3 up. The estimate is 150, the exact sum 150.",
+  "high.w40": "64 goes 4 down and the other, 66, goes 4 up. The estimate is 130, the exact sum 130.",
+  "high.w41": "86 goes 4 up and 24 goes 4 down. The estimate is 110, the exact sum 110.",
+  "high.w42": "56 goes 4 up and 94 goes 4 down. The estimate is 150, the exact sum 150.",
+  "high.w43": "38 goes 2 up and 72 goes 2 down. The estimate is 110, the exact sum 110.",
+  "high.w44": "51 goes 1 down and the other, 39, goes 1 up. The estimate is 90, the exact sum 90.",
+  "fit.s0": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s0.why": "671 goes to 670 and 279 goes to 280.",
+  "fit.s1": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s1.why": "609 goes to 610 and 177 goes to 180.",
+  "fit.s2": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s2.why": "686 goes to 690 and 257 goes to 260.",
+  "fit.s3": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s3.why": "341 goes to 340 and 174 goes to 170.",
+  "fit.s4": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s4.why": "672 goes to 670 and 194 goes to 190.",
+  "fit.s5": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s5.why": "639 goes to 640 and 133 goes to 130.",
+  "fit.s6": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s6.why": "686 goes to 690 and 219 goes to 220.",
+  "fit.s7": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s7.why": "573 goes to 570 and 238 goes to 240.",
+  "fit.s8": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s8.why": "658 goes to 660 and 243 goes to 240.",
+  "fit.s9": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s9.why": "513 goes to 510 and 268 goes to 270.",
+  "fit.s10": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s10.why": "632 goes to 630 and 163 goes to 160.",
+  "fit.s11": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s11.why": "509 goes to 510 and 119 goes to 120.",
+  "fit.s12": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s12.why": "293 goes to 290 and 128 goes to 130.",
+  "fit.s13": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s13.why": "627 goes to 630 and 144 goes to 140.",
+  "fit.s14": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s14.why": "234 goes to 230 and 161 goes to 160.",
+  "fit.s15": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s15.why": "321 goes to 320 and 151 goes to 150.",
+  "fit.s16": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s16.why": "634 goes to 630 and 261 goes to 260.",
+  "fit.s17": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s17.why": "546 goes to 550 and 247 goes to 250.",
+  "fit.s18": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s18.why": "322 goes to 320 and 136 goes to 140.",
+  "fit.s19": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s19.why": "568 goes to 570 and 219 goes to 220.",
+  "fit.s20": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s20.why": "328 goes to 330 and 257 goes to 260.",
+  "fit.s21": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s21.why": "311 goes to 310 and 141 goes to 140.",
+  "fit.s22": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s22.why": "412 goes to 410 and 284 goes to 280.",
+  "fit.s23": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s23.why": "308 goes to 310 and 216 goes to 220.",
+  "fit.s24": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s24.why": "454 goes to 450 and 133 goes to 130.",
+  "fit.s25": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s25.why": "639 goes to 640 and 261 goes to 260.",
+  "fit.s26": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s26.why": "409 goes to 410 and 141 goes to 140.",
+  "fit.s27": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s27.why": "674 goes to 670 and 289 goes to 290.",
+  "fit.s28": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s28.why": "538 goes to 540 and 257 goes to 260.",
+  "fit.s29": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s29.why": "387 goes to 390 and 176 goes to 180.",
+  "fit.s30": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s30.why": "541 goes to 540 and 287 goes to 290.",
+  "fit.s31": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s31.why": "263 goes to 260 and 186 goes to 190.",
+  "fit.s32": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s32.why": "638 goes to 640 and 191 goes to 190.",
+  "fit.s33": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s33.why": "408 goes to 410 and 173 goes to 170.",
+  "fit.s34": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s34.why": "558 goes to 560 and 118 goes to 120.",
+  "fit.s35": "Which one rounds each number to the nearest ten? Tap one. Then tap the check mark.",
+  "fit.s35.why": "629 goes to 630 and 146 goes to 150."
+ }
+}

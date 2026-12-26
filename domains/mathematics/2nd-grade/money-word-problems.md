@@ -33,61 +33,80 @@ status: validated
 # Money Word Problems
 
 ## Core Idea
-Money word problems apply addition and subtraction skills in real-world shopping and spending contexts. Problems may ask: how much does it cost to buy two items? How much change is received? Can a purchase be made with a given amount? Students must identify the relevant quantities, choose the correct operation, compute accurately, and interpret the result in context.
+A money story tells you some amounts and asks for another one. First find out what the question wants to know. Then think: do two amounts come together, or do you need what is left or how much more? Keep dollars and cents apart: $1.25 is 1 dollar and 25 cents, that is 125¢. At the end ask yourself, can that be?
 
 ## How It's Best Learned
-Use familiar scenarios: school store, vending machine, toy shop. Require students to write an equation before computing. Discuss whether the answer is reasonable: 'If a book costs $4 and I have $3, can I buy it?' Extend to two-step problems once one-step is solid.
+1. Write a small price list for a made-up shop: ball 85¢, pencil 40¢, card $1.10. Do not talk about your family's own money.
+2. Tell a story without a question: Tom has $2 and buys the ball. Your child finds questions that fit.
+3. For each question ask, "One sum or two? Plus or minus? Why?"
+4. When dollars and cents are mixed, write the dollars as cents. $1.10 is 110¢, and 110 + 40 = 150, that is $1.50.
+5. Change roles. Your child makes up a story from the list and you solve it, once with a slip.
+
+If your child is stuck, tell the story again without numbers. Ask, "Does something come together, or go?"
 
 ## Common Misconceptions
-- Choosing addition when subtraction is needed (or vice versa) without reading carefully.
-- Ignoring cents in the problem (treating $1.25 as 1).
-- Not labeling the answer with the correct units (dollars vs. cents).
+- Your child goes by one word. "The ball costs 45¢ more than the pencil" sounds like adding, but the question can be what the pencil costs. Draw two bars.
+- Your child mixes dollars and cents, so $1 and 25¢ becomes 26. Write both as cents: 100 + 25 = 125.
+- Your child stops after the first step. Read the question once more and ask, "Is that what it asks?"
+- Your child writes a number without ¢ or $. Ask, "75 what?"
 
 ## Questions
 
 ```yaml
-- question: "Maya has $0.75. She earns $0.40 doing chores. How much does she have now? Which operation should you use?"
+- question: "Maya spent 40¢ and has 75¢ left. How much did she have before? What do you do?"
   type: multiple-choice
   options:
-    - "Subtraction — she used effort to earn the money, so some is spent"
-    - "Addition — money is coming in, so the total increases"
-    - "Multiplication — she might do chores multiple times"
-    - "Division — the earnings should be split between savings and spending"
-  answer: 1
-  explanation: "The word 'earns' signals that money is being received — the total goes up. The correct operation is addition: $0.75 + $0.40 = $1.15. The key step is identifying the action in the story: earning/receiving/getting → add; spending/buying/paying → subtract. Option A is a classic confusion between the effort described in the story and the mathematical direction of the money."
+    - "Take away, because she spent something"
+    - "Nothing, because 75¢ is already the answer"
+    - "Add, because both parts were there before"
+    - "Take away, because the story says she has some left"
+  answer: 2
+  explanation: "What she spent and what is left were together before: 40 + 75 = 115, so $1.15. The word spent does not tell you to take away."
 
-- question: "Tom has $1.00. He buys a sticker for $0.35 and a bookmark for $0.40. A student writes $1.00 + $0.35 + $0.40 = $1.75 and says Tom now has $1.75. What error did the student make?"
+- question: "Tom has $1.00 and buys a sticker for 35¢ and a bookmark for 40¢. Kim says: now he has $1.75. What is the slip?"
   type: multiple-choice
   options:
-    - "Used the wrong operation — Tom is spending money, so the costs should be subtracted from his starting amount, not added"
-    - "Added the numbers in the wrong order"
-    - "Made an arithmetic mistake (the correct sum is $1.65, not $1.75)"
-    - "Forgot to include the $1.00 starting amount"
-  answer: 0
-  explanation: "The story says Tom is buying things — money is going out. The correct approach is to find the total cost ($0.35 + $0.40 = $0.75) and then subtract it from the starting amount ($1.00 − $0.75 = $0.25). Adding the prices to the starting amount instead of subtracting them is the most common operation-choice error in money word problems. A reasonableness check — 'Can buying things make you richer?' — immediately flags this as wrong."
+    - "Kim forgot that Tom had $1.00 before"
+    - "There is no slip, because $1.75 is right"
+    - "Kim took away the two prices in the wrong order"
+    - "Kim added the prices that Tom has paid"
+  answer: 3
+  explanation: "What he pays goes away: 35 + 40 = 75 and 100 − 75 = 25, so 25¢ are left. After buying something he cannot have more."
 
-- question: "If you start a money word problem with $2.00 and the story says you spent some money, but your answer comes out to $2.50, something has gone wrong."
+- question: "You have $2.00 and spend some of it. Your answer says that $2.50 is left. There must be a slip."
   type: true-false
   answer: true
-  explanation: "Spending money reduces your total — you cannot end up with more than you started with. An answer of $2.50 when you started with $2.00 and spent money is a clear sign you added when you should have subtracted. Checking reasonableness — asking 'Does this answer make sense given the story?' — is as important as the arithmetic itself."
+  explanation: "After spending, you have less than before. $2.50 is more than $2.00, so that cannot be. You may have added where you had to take away."
 
-- question: "The words 'earns,' 'receives,' and 'gets' in a money word problem usually signal that you should subtract."
+- question: "If the word spends stands in a money story, you always have to take away."
   type: true-false
   answer: false
-  explanation: "These words signal addition — money is coming in. Words that signal subtraction are 'spends,' 'buys,' 'pays,' and 'costs.' Mixing these up is the most common operation-selection error. Building a habit of identifying the action word before choosing an operation helps prevent this mistake."
+  explanation: "It depends on the question. Ana spends 30¢ and then 45¢. How much in all? You add: 30 + 45 = 75, so 75¢."
 
-- question: "What two questions should you ask before doing any calculation in a money word problem, and why do they help?"
+- question: "Which two questions do you ask before you work out a money story?"
   type: short-answer
-  answer: "'What do I know?' (identifying the given amounts) and 'What am I trying to find?' (identifying the unknown). These questions help because they force you to read the problem carefully, separate the relevant numbers from the story details, and identify whether the situation involves money coming in (add) or going out (subtract) — before you pick up a pencil to calculate."
-  explanation: "Many errors in word problems come from jumping straight to calculation without understanding the situation. Asking these two questions creates a brief planning pause that connects the math to the real-world story, helping students choose the right operation and avoid treating all numbers in a problem as things to be added together."
+  answer: "What do I know? What do I want to find out? Then I see which amounts I need, and whether they come together or one goes away."
+  explanation: "Many slips happen when you start working at once. The two questions make you look at the story first."
 ```
 
 ## Explainer
 
-You already know how to make change — that means you know how to figure out how much money is left over after a purchase. Money word problems take that skill into story situations. The math is still addition and subtraction; the challenge is reading carefully to figure out which one to use and what the numbers represent.
+A money story tells you some amounts and asks for another one.
 
-A good strategy is to ask two questions before you calculate anything: "What do I know?" and "What am I trying to find?" In a problem like "Mia has $0.85 and buys a pencil for $0.30. How much does she have left?" the action is spending — money goes away — so you subtract: $0.85 − $0.30 = $0.55. But if the problem says "Mia has $0.30 and gets $0.55 more," money is coming in, so you add. The words "spends," "buys," and "costs" usually signal subtraction; "earns," "gets," "receives," and "saves" usually signal addition.
+Ask two things first. What do I know? What does the question ask?
 
-The trickiest money problems are the **two-step** kind, where you have to do two calculations. For example: "Tom has $1.00. He buys a sticker for $0.35 and a bookmark for $0.40. How much does he have left?" First add the costs ($0.35 + $0.40 = $0.75), then subtract from the starting amount ($1.00 − $0.75 = $0.25). Breaking a two-step problem into two separate equations, one at a time, prevents confusion.
+Then picture the story. Do two amounts come together? Or do you need what is left, or how much more? One word does not tell you to add or take away.
 
-Always check whether your answer makes sense. If you start with $1.00 and buy two items, you should have less than $1.00 left — if your answer is greater than $1.00, something went wrong. This habit of **estimating and checking reasonableness** is one of the most valuable skills in math, and money problems are great practice because the real-world context makes it obvious when an answer is nonsensical.
+Some stories need two steps.
+
+Here is an example. Tom has $1.00. He buys a sticker for 35¢ and a bookmark for 40¢. How much does he have left?
+
+First put the two prices together: 35 + 40 = 75. Tom spends 75¢.
+
+Then take that away from his dollar. A dollar is 100¢. 100 − 75 = 25. Tom has 25¢ left.
+
+Is the question what he spent or what he has left? It asks what is left.
+
+Keep dollars and cents apart. If one amount is in dollars and one is in cents, write both in cents first. $1.10 is 110¢.
+
+At the end ask, "Can that be?" Tom started with $1.00 and bought things. So he must have less than $1.00 now.

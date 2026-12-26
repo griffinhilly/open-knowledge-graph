@@ -1,0 +1,200 @@
+{
+ "title": "Money stories",
+ "intro": "Your child is learning to solve stories about money. The story tells what to do, not a single word in it, and some questions need two sums.",
+ "errors": {
+  "follows-the-word": {
+   "means": "Your child may be taking a word, such as left, more or together, for the sign.",
+   "next": "Tell the story again without numbers and ask, \"What happens to the money?\""
+  },
+  "takes-away-instead": {
+   "means": "Your child may not be picturing the story.",
+   "next": "Draw a bar for each amount and ask, \"Where is the answer?\""
+  },
+  "adds-instead": {
+   "means": "Your child may add whenever two numbers are there.",
+   "next": "Ask, \"Should the answer be more or less than the first number?\""
+  },
+  "makes-one-step-too-many": {
+   "means": "Your child may be expecting a trap.",
+   "next": "Ask, \"What do we know? What is asked? Is one sum enough?\""
+  },
+  "stops-after-one-step": {
+   "means": "Your child may be taking the first answer for the end.",
+   "next": "Read the question again and ask, \"Does this number answer it?\""
+  },
+  "takes-dollars-for-cents": {
+   "means": "Your child may be looking at the numbers only.",
+   "next": "Say each amount with its unit, and change the dollars into cents."
+  },
+  "takes-cents-for-dollars": {
+   "means": "Your child may be looking at the numbers only.",
+   "next": "Ask, \"Can a small card cost that much?\""
+  },
+  "writes-the-cents-down": {
+   "means": "Your child may not be opening a dollar into 100 cents.",
+   "next": "Ask, \"A dollar is open and some cents are spent. How many of the 100 are left?\""
+  },
+  "leaves-the-cents-out": {
+   "means": "Your child may be reading only the dollars.",
+   "next": "Read the amount aloud: so many dollars and so many cents."
+  },
+  "one-dollar-off": {
+   "means": "Your child may have miscounted the dollars.",
+   "next": "Count the dollars once more."
+  }
+ },
+ "tasks": {
+  "plus-minus-or-two-steps": {
+   "title": "Plus, minus or two steps",
+   "about": "This checks whether your child can tell whether a story needs plus, minus or two steps."
+  },
+  "dollars-and-cents-in-one-story": {
+   "title": "Dollars and cents together",
+   "about": "This checks whether your child can work with dollars and cents in one story."
+  },
+  "which-question-does-it-answer": {
+   "title": "Which question is answered?",
+   "materials": "Paper and pencil.",
+   "setup": "Read it out twice: {s} Then say, \"Kim says: {k}.\"",
+   "say": "Ask, \"Is that the answer?\" Then ask, \"What does {k} tell us in this story?\" If something is still to do, your child finishes it. Answer: {f}",
+   "watch": [
+    {
+     "see": "Says it is wrong and starts again from the beginning.",
+     "means": "Your child may not see what Kim already has.",
+     "next": "Ask, \"What does Kim know now? Is anything still to do?\""
+    },
+    {
+     "see": "Says yes because the sum is right.",
+     "means": "Your child may be checking the sum only, and not the question.",
+     "next": "Read only the last sentence of the story again. Ask, \"Does {k} answer it?\""
+    },
+    {
+     "see": "Says what {k} stands for in the story.",
+     "means": "Your child is giving each number its meaning.",
+     "next": "Let your child write a name next to each number."
+    },
+    {
+     "see": "Finds {a} in another way.",
+     "means": "That is right.",
+     "next": "Ask, \"Which numbers did you meet on your way?\""
+    }
+   ]
+  },
+  "a-story-from-the-price-list": {
+   "title": "Stories from a price list",
+   "materials": "Paper and pencil.",
+   "setup": "Write a price list for a made-up shop: pencil 35¢, card 45¢, whistle 65¢, ball 80¢. The people in the stories are made up too.",
+   "say": "Say, \"Make up a story {k}.\" Your child tells it, with a question at the end. Solve it and be wrong once on purpose. Can your child catch it? An example: {ex}.",
+   "watch": [
+    {
+     "see": "Tells a story without a question.",
+     "means": "Your child may think the numbers are enough.",
+     "next": "Ask, \"What do you want to know from me?\""
+    },
+    {
+     "see": "Tells a different kind of story than you asked for.",
+     "means": "It may still be a good story.",
+     "next": "Solve it, then ask, \"How would you change it so that it fits?\""
+    },
+    {
+     "see": "Checks your wrong answer with the story, not only with the sum.",
+     "means": "Your child may be asking whether an answer makes sense.",
+     "next": "Ask, \"What would you say if I ended up richer after buying?\""
+    },
+    {
+     "see": "Puts in a price nobody needs.",
+     "means": "That is a good trap.",
+     "next": "Solve it and say which number you left out."
+    }
+   ],
+   "values": {
+    "Ana buys the pencil and the card. What does she pay? 35 + 45 = 80, so 80¢": "Ana buys the pencil and the card. What does Ana pay? 35 + 45 = 80, so 80¢"
+   }
+  }
+ },
+ "lines": {
+  "steps": "What do you have to do with the numbers? Tap one. Then tap the check mark.",
+  "steps.both": "Two prices are put together. That is one sum, plus.",
+  "steps.before": "What was spent goes back to what is left. That is one sum, plus.",
+  "steps.dearer": "The bowl costs as much as the cup, and some more. One sum, plus.",
+  "steps.cheaper": "The top costs less than the ball. That is one sum, minus.",
+  "steps.short": "Find the gap between the money in hand and the price. One sum, minus.",
+  "steps.other": "One part of the whole price is known. For the other part: one sum, minus.",
+  "steps.change": "Add the two prices, then take that off the dollar. Or take one price off after the other. Two steps both ways.",
+  "steps.inout": "Money comes in and money goes out. That is two steps.",
+  "steps.need": "Add what is there, then find the gap to a dollar. Two steps.",
+  "mix.k0n5n80n75": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k0n5n80n75.why": "5 dollars and 80 cents make $5.80.",
+  "mix.k1n6n80n70": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k1n6n80n70.why": "Open one dollar into 100 cents. 100 − 80 = 20, so it is $5.20.",
+  "mix.k2n6n80n10": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k2n6n80n10.why": "Cents to cents: 10 + 80 = 90. The 6 dollars stay, so $6.90.",
+  "mix.k3n6n50n55": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k3n6n50n55.why": "Cents from cents: 55 − 50 = 5. The 6 dollars stay, so $6.05.",
+  "mix.k0n5n45n30": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k0n5n45n30.why": "5 dollars and 45 cents make $5.45.",
+  "mix.k1n7n75n55": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k1n7n75n55.why": "Open one dollar into 100 cents. 100 − 75 = 25, so it is $6.25.",
+  "mix.k2n7n25n30": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k2n7n25n30.why": "Cents to cents: 30 + 25 = 55. The 7 dollars stay, so $7.55.",
+  "mix.k3n3n25n40": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k3n3n25n40.why": "Cents from cents: 40 − 25 = 15. The 3 dollars stay, so $3.15.",
+  "mix.k0n5n70n35": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k0n5n70n35.why": "5 dollars and 70 cents make $5.70.",
+  "mix.k1n3n70n35": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k1n3n70n35.why": "Open one dollar into 100 cents. 100 − 70 = 30, so it is $2.30.",
+  "mix.k2n4n50n5": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k2n4n50n5.why": "Cents to cents: 5 + 50 = 55. The 4 dollars stay, so $4.55.",
+  "mix.k3n2n20n25": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k3n2n20n25.why": "Cents from cents: 25 − 20 = 5. The 2 dollars stay, so $2.05.",
+  "mix.k0n7n75n45": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k0n7n75n45.why": "7 dollars and 75 cents make $7.75.",
+  "mix.k1n2n20n10": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k1n2n20n10.why": "Open one dollar into 100 cents. 100 − 20 = 80, so it is $1.80.",
+  "mix.k2n5n25n40": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k2n5n25n40.why": "Cents to cents: 40 + 25 = 65. The 5 dollars stay, so $5.65.",
+  "mix.k3n7n35n70": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k3n7n35n70.why": "Cents from cents: 70 − 35 = 35. The 7 dollars stay, so $7.35.",
+  "mix.k0n6n45n75": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k0n6n45n75.why": "6 dollars and 45 cents make $6.45.",
+  "mix.k1n3n80n10": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k1n3n80n10.why": "Open one dollar into 100 cents. 100 − 80 = 20, so it is $2.20.",
+  "mix.k2n4n30n40": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k2n4n30n40.why": "Cents to cents: 40 + 30 = 70. The 4 dollars stay, so $4.70.",
+  "mix.k3n6n35n55": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k3n6n35n55.why": "Cents from cents: 55 − 35 = 20. The 6 dollars stay, so $6.20.",
+  "mix.k0n2n55n5": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k0n2n55n5.why": "2 dollars and 55 cents make $2.55.",
+  "mix.k1n2n65n5": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k1n2n65n5.why": "Open one dollar into 100 cents. 100 − 65 = 35, so it is $1.35.",
+  "mix.k2n5n30n35": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k2n5n30n35.why": "Cents to cents: 35 + 30 = 65. The 5 dollars stay, so $5.65.",
+  "mix.k3n5n45n60": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k3n5n45n60.why": "Cents from cents: 60 − 45 = 15. The 5 dollars stay, so $5.15.",
+  "mix.k0n7n75n20": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k0n7n75n20.why": "3 dollars and 65 cents make $3.65.",
+  "mix.k1n5n75n25": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k1n5n75n25.why": "Open one dollar into 100 cents. 100 − 75 = 25, so it is $4.25.",
+  "mix.k2n2n70n15": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k2n2n70n15.why": "Cents to cents: 15 + 70 = 85. The 2 dollars stay, so $2.85.",
+  "mix.k3n7n40n60": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k3n7n40n60.why": "Cents from cents: 60 − 40 = 20. The 7 dollars stay, so $7.20.",
+  "mix.k0n5n75n40": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k0n5n75n40.why": "5 dollars and 75 cents make $5.75.",
+  "mix.k1n7n55n40": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k1n7n55n40.why": "Open one dollar into 100 cents. 100 − 55 = 45, so it is $6.45.",
+  "mix.k2n7n50n20": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k2n7n50n20.why": "Cents to cents: 20 + 50 = 70. The 7 dollars stay, so $7.70.",
+  "mix.k3n6n15n45": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k3n6n15n45.why": "Cents from cents: 45 − 15 = 30. The 6 dollars stay, so $6.30.",
+  "mix.k0n6n15n75": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k0n6n15n75.why": "6 dollars and 15 cents make $6.15.",
+  "mix.k1n7n80n35": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k1n7n80n35.why": "Open one dollar into 100 cents. 100 − 80 = 20, so it is $6.20.",
+  "mix.k2n4n35n40": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k2n4n35n40.why": "Cents to cents: 40 + 35 = 75. The 4 dollars stay, so $4.75.",
+  "mix.k3n2n35n70": "Dollars and cents in one story. What is right? Tap one. Then tap the check mark.",
+  "mix.k3n2n35n70.why": "Cents from cents: 70 − 35 = 35. The 2 dollars stay, so $2.35.",
+  "steps.twice": "First find the second price. Then put the two prices together. That is two steps."
+ }
+}

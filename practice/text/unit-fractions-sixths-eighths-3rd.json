@@ -1,0 +1,101 @@
+{
+ "title": "One sixth and one eighth",
+ "intro": "Your child is learning about one sixth and one eighth. Six sixths or eight eighths fill one whole, and an eighth is smaller than a sixth of the same whole.",
+ "errors": {
+  "counts-the-parts-only": {
+   "means": "A shape with the right number of parts, of different sizes, is accepted. Your child may count the parts and not compare them.",
+   "next": "Lay one part on another and ask, \"Do they match?\""
+  },
+  "counts-the-cuts": {
+   "means": "The shape picked has one part too many. Your child may count the cuts, not the parts.",
+   "next": "Touch each part and count."
+  },
+  "miscounts-the-parts": {
+   "means": "A wrong number of parts gets picked. Your child may have lost count, or looked only for equal parts.",
+   "next": "Count the parts aloud, with a finger on each."
+  },
+  "one-part-off": {
+   "means": "The answer is one part too many or too few. Your child may have lost count.",
+   "next": "Draw it and touch each part."
+  },
+  "adds-instead": {
+   "means": "The two numbers get added. Your child may know the numbers, not what to do with them.",
+   "next": "Draw the whole strip with all its parts and write the length into each."
+  },
+  "mixes-sixths-and-eighths": {
+   "means": "The answer uses 8 parts for sixths, or 6 for eighths. Your child may mix up the two names.",
+   "next": "Say it slowly: \"A sixth, one of six.\""
+  }
+ },
+ "tasks": {
+  "find-the-fair-cut": {
+   "title": "Find the fair cut",
+   "about": "This checks whether your child can pick the shape cut into equal sixths or eighths."
+  },
+  "how-long-is-the-whole-strip": {
+   "title": "The whole strip",
+   "about": "This checks whether your child can find the length of a whole strip from one sixth or one eighth."
+  },
+  "make-sixths-without-a-ruler": {
+   "title": "Sixths without a ruler",
+   "materials": "A paper strip about 24 cm long, and a pencil.",
+   "setup": "There is nothing to get ready.",
+   "say": "Say, \"Fold the strip {a}. Now fold it {b}.\" Before opening, ask, \"How many parts will there be? Why?\" Open it, draw a line on every fold and count. Answer: {n}, because {x}. Then ask, \"What is one part called? Write it.\"",
+   "watch": [
+    {
+     "see": "Says {n} before opening and tells why.",
+     "means": "Your child may see that every part was cut into {k}.",
+     "next": "Ask, \"How could you get 12 parts?\""
+    },
+    {
+     "see": "Adds the folds.",
+     "means": "Your child may count folds and not parts.",
+     "next": "Open one fold at a time: each part turns into {k}."
+    },
+    {
+     "see": "Gets uneven thirds.",
+     "means": "Thirds are hard to fold.",
+     "next": "Roll the strip loosely into three layers, move until the edges meet, then press."
+    },
+    {
+     "see": "Names one part {n}.",
+     "means": "Your child may take the count for the name.",
+     "next": "Say, \"One of {n} equal parts. How do we write that?\""
+    }
+   ]
+  },
+  "measure-with-a-sixth-and-an-eighth": {
+   "title": "Measure with two pieces",
+   "materials": "Two paper strips, each 24 cm long, a ruler, blunt scissors and {thing}.",
+   "setup": "Cut one strip into 6 equal pieces of 4 cm and the other into 8 equal pieces of 3 cm. Write 1/6 or 1/8 on each piece.",
+   "say": "Before starting, ask, \"Will it take more sixths or more eighths to get along {thing}? Why?\" Lay the pieces end to end beside it, first the sixths, then the eighths. Ask, \"How long is it in sixths of the strip? In eighths?\" Answer: more eighths than sixths, or just as many if it is short, because an eighth is the smaller piece.",
+   "watch": [
+    {
+     "see": "Says before measuring that the smaller piece is needed more often.",
+     "means": "Your child may see how the size and the number go together.",
+     "next": "Ask, \"And with twelfths?\""
+    },
+    {
+     "see": "Expects more sixths.",
+     "means": "Your child may think that the larger piece gives the larger number.",
+     "next": "Let your child measure, then ask, \"What made it turn out so?\""
+    },
+    {
+     "see": "Leaves gaps or lets pieces overlap.",
+     "means": "The count comes out wrong.",
+     "next": "Push the pieces together until they just touch."
+    },
+    {
+     "see": "Finds it does not come out even.",
+     "means": "That is normal.",
+     "next": "Say, \"A bit more than four, or almost five.\""
+    }
+   ],
+   "safety": "Blunt scissors, used sitting down."
+  }
+ },
+ "lines": {
+  "strip.whole": "How long is the whole strip? Tap one. Then tap the check mark.",
+  "strip.whole.why": "Six sixths make the whole, and so do eight eighths. Take the length of one part that many times. For example, if one eighth is 5 inches, 8 × 5 = 40 inches."
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "title": "Mean, median and mode",
+ "intro": "Your child is learning three ways to tell what is usual in a row of numbers: share it all out fairly, take the middle one, or take the one that comes most often. Which one tells most depends on the question.",
+ "errors": {
+  "mixes-up-the-names": {
+   "means": "Your child may know how, but not which name belongs to it.",
+   "next": "Say, \"Median is the middle, mode comes most often, mean is fair shares.\""
+  },
+  "forgets-to-share": {
+   "means": "Your child may have taken only the first of two steps.",
+   "next": "Now share it. Ask, \"How many numbers are there?\""
+  },
+  "takes-the-largest": {
+   "means": "Your child may read \"most\" as \"largest.\"",
+   "next": "Mode asks which one comes most often."
+  },
+  "does-not-put-in-order": {
+   "means": "Your child may be forgetting to put the numbers in order.",
+   "next": "Write them from smallest to largest first."
+  },
+  "thinks-there-is-always-one": {
+   "means": "Your child may think there must always be a mode.",
+   "next": "Ask, \"Does any number come more often than the others?\""
+  },
+  "overlooks-a-repeat": {
+   "means": "Your child may not have put them in order.",
+   "next": "Put them in order, so that equal ones stand side by side."
+  },
+  "counts-every-repeat": {
+   "means": "Your child may not be comparing how often each comes.",
+   "next": "Only the ones that come most often count."
+  },
+  "stops-at-the-first": {
+   "means": "Your child may stop after the first.",
+   "next": "Ask, \"Does another number come just as often?\""
+  },
+  "thinks-the-middle-moves-too": {
+   "means": "Your child may think that every change moves everything.",
+   "next": "Put them in order again and ask, \"Which one is in the middle?\""
+  },
+  "does-not-order-again": {
+   "means": "Your child may not have put them in order again.",
+   "next": "Put them in order again and ask, \"Which one is in the middle now?\""
+  },
+  "overlooks-the-total": {
+   "means": "Your child may be looking only at the middle.",
+   "next": "Ask, \"Is the total still the same?\""
+  },
+  "does-not-balance": {
+   "means": "Your child may see two changes and not that they cancel out.",
+   "next": "One went up by as much as the other went down. Ask, \"Is the total the same?\""
+  },
+  "counts-how-often": {
+   "means": "Your child may be counting how often a number comes, not how many modes there are.",
+   "next": "Ask, \"Which number is it? Name the mode. How many did you name?\""
+  }
+ },
+ "tasks": {
+  "three-questions-one-row": {
+   "title": "Three questions, one row",
+   "about": "This checks whether your child can find the mean, median and mode of a short row."
+  },
+  "none-one-or-two": {
+   "title": "None, one or two?",
+   "about": "This checks whether your child can tell whether there is no mode, one or two."
+  },
+  "one-number-changes": {
+   "title": "One number changes",
+   "about": "This checks whether your child can say what one changed number does to the mean and the median."
+  },
+  "level-the-towers": {
+   "title": "Level the towers",
+   "materials": "About 20 blocks or cubes that stack.",
+   "setup": "Your child builds towers of {t}.",
+   "say": "Say, \"Make them all the same height. Take no cube away and add none.\" First ask, \"How high will they be?\" Answer: {m}, since there are {n}. Ask, \"How could you find out with numbers, without moving a cube?\" Then build other towers with the same mean.",
+   "watch": [
+    {
+     "see": "Moves cubes from the high towers to the low ones.",
+     "means": "Your child sees the mean as fair shares.",
+     "next": "Ask, \"Could the mean ever be higher than the highest tower?\""
+    },
+    {
+     "see": "Pulls all down and deals them out.",
+     "means": "It is the same idea, with adding and dividing.",
+     "next": "Ask, \"What did you do first, and then?\""
+    },
+    {
+     "see": "Guesses the height that comes most often.",
+     "means": "Your child may be thinking of the mode.",
+     "next": "Ask, \"Will that be the same when all are level?\""
+    }
+   ],
+   "safety": "Small cubes are a choking risk for a child under 3 or one who mouths things."
+  },
+  "which-one-would-you-tell": {
+   "title": "Which one would you tell?",
+   "materials": "Paper and a pencil.",
+   "setup": "Read this aloud and write down the numbers: {d}.",
+   "say": "Your child finds the mean, median and mode, as far as there is one. Ask, \"Which of them answers the question? Why not the others?\" Answer: {a}. Then your child makes up a question for which another one would be the best.",
+   "watch": [
+    {
+     "see": "Asks what the number is needed for.",
+     "means": "That is just the right start.",
+     "next": "Ask, \"Which one would a bus company like to print? Why?\""
+    },
+    {
+     "see": "Always takes the mean.",
+     "means": "It is the one that is known best.",
+     "next": "Try the bus row and ask, \"On how many days was the bus that late?\""
+    },
+    {
+     "see": "Chooses another one and has a good reason.",
+     "means": "That can be right, so listen to the reason.",
+     "next": "Ask, \"What would somebody learn from it, and what not?\""
+    }
+   ]
+  },
+  "a-row-made-to-order": {
+   "title": "A row made to order",
+   "materials": "Five paper slips and a pencil.",
+   "setup": "Say, \"Write a number on each slip, so that you get {o}.\"",
+   "say": "Your child lays the slips in order and tries. One of many answers is {x}. Ask, \"How can you check it?\" Then ask your child to change two slips so that all still fits.",
+   "watch": [
+    {
+     "see": "Lays the middle slip first.",
+     "means": "Your child uses what the median says.",
+     "next": "Ask, \"Which slips may you change without moving the median?\""
+    },
+    {
+     "see": "Moves one up and another down by as much.",
+     "means": "Your child knows how the mean stays.",
+     "next": "Ask, \"Would that also work with three slips?\""
+    },
+    {
+     "see": "Finds a different row from the example.",
+     "means": "There are many right ones.",
+     "next": "Check it together: order, middle, total, most often."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "find.mean": "What is the mean? Tap one. Then tap the check mark.",
+  "find.mean.why": "Add all the numbers, then divide by how many there are. These are fair shares.",
+  "find.median": "What is the median? Tap one. Then tap the check mark.",
+  "find.median.why": "Put the numbers in order. The one in the middle is the median.",
+  "find.middle2": "What is the median? Tap one. Then tap the check mark.",
+  "find.middle2.why": "Put them in order. Two stand in the middle, so take the number halfway between.",
+  "find.mode": "What is the mode? Tap one. Then tap the check mark.",
+  "find.mode.why": "The mode is the number that comes most often.",
+  "modes": "How many modes does this row have? Tap one. Then tap the check mark.",
+  "modes.none": "No number comes more often than another, so there is no mode.",
+  "modes.one": "Just one number comes most often.",
+  "modes.most": "More than one number repeats, but only one of them comes most often.",
+  "modes.two": "Two numbers come equally often, and more often than the rest. Both are modes.",
+  "change": "What changes? Tap one. Then tap the check mark.",
+  "change.mean": "The total changes, so the mean does too. In order, the same number is still in the middle.",
+  "change.both": "The total changes, and in order another number is now in the middle.",
+  "change.none": "One went down by as much as the other went up. The total stays, and the middle one too."
+ }
+}

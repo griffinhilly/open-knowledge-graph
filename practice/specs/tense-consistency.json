@@ -1,0 +1,865 @@
+{
+ "topic": "tense-consistency",
+ "understand": {
+  "stay": "choose the time of your story and stay in it, unless you have a reason to change",
+  "reason": "good reasons: something was earlier (the bus had left), is still so (my aunt lives in Peru), or is still to come",
+  "jump": "a jump with no reason makes the reader stop: Omar opened the door, sees a goat and laughed",
+  "choice": "a whole story may be told in the past or in the present; both are fine",
+  "said": "she said that she was ill is the usual way; she said that she is ill is fine too when it is still so; facts can stay in the present: he said that ice floats",
+  "talk": "in talk people jump on purpose to make it lively: so I open the door, and he says ..."
+ },
+ "can": {
+  "reason": {
+   "claim": "recognize",
+   "does": "tells a jump with a reason from one without"
+  },
+  "find": {
+   "claim": "recognize",
+   "does": "finds the verb that jumps"
+  },
+  "whole": {
+   "claim": "produce",
+   "does": "moves a whole story to the other time and catches each verb"
+  },
+  "said": {
+   "claim": "explain",
+   "does": "tells on what somebody said and knows when both forms are fine"
+  }
+ },
+ "errors": {
+  "each-change-is-wrong": {
+   "looks": "calls each change a mistake",
+   "suggests": "has learned: stay in one time",
+   "next": "ask: is one thing earlier, still true, or still to come?"
+  },
+  "overlooks-the-jump": {
+   "looks": "does not see the jump",
+   "suggests": "the story is clear without it",
+   "next": "ring all the verbs and read only them"
+  },
+  "sees-a-jump-too-many": {
+   "looks": "sees a jump where all verbs stay in one time",
+   "suggests": "may take different verbs for different times, or not know that went and saw are past forms",
+   "next": "read only the verbs: are all of them then, or all of them now?"
+  },
+  "takes-one-that-fits": {
+   "looks": "taps a verb that fits the others",
+   "suggests": "may see only that something is odd",
+   "next": "read only the verbs, one after the other: which one is out of step?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "taps-another-word": {
+   "looks": "taps some other word",
+   "suggests": "may be guessing, or may not know the question yet",
+   "next": "read the sentence aloud and ask the question again, word by word"
+  }
+ },
+ "tasks": [
+  {
+   "id": "stays-changes-or-jumps",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "reason",
+    "groups": {
+     "s": "they stay in one time",
+     "c": "they change, with a good reason",
+     "j": "one jumps for no reason"
+    },
+    "items": [
+     {
+      "t": "We climbed the hill, saw the sea and shouted.",
+      "g": "s",
+      "e": {
+       "c": "sees-a-jump-too-many",
+       "j": "sees-a-jump-too-many"
+      }
+     },
+     {
+      "t": "I opened the box, a moth flew out, and I jumped.",
+      "g": "s",
+      "e": {
+       "c": "sees-a-jump-too-many",
+       "j": "sees-a-jump-too-many"
+      }
+     },
+     {
+      "t": "The fox sees the cheese and sings a song.",
+      "g": "s",
+      "e": {
+       "c": "sees-a-jump-too-many",
+       "j": "sees-a-jump-too-many"
+      }
+     },
+     {
+      "t": "Omar knocked, but nobody answered, so he went home.",
+      "g": "s",
+      "e": {
+       "c": "sees-a-jump-too-many",
+       "j": "sees-a-jump-too-many"
+      }
+     },
+     {
+      "t": "She runs every day and sleeps well.",
+      "g": "s",
+      "e": {
+       "c": "sees-a-jump-too-many",
+       "j": "sees-a-jump-too-many"
+      }
+     },
+     {
+      "t": "It rained, so we stayed in.",
+      "g": "s",
+      "e": {
+       "c": "sees-a-jump-too-many",
+       "j": "sees-a-jump-too-many"
+      }
+     },
+     {
+      "t": "The bus stopped, a goat got on, and we laughed.",
+      "g": "s",
+      "e": {
+       "c": "sees-a-jump-too-many",
+       "j": "sees-a-jump-too-many"
+      }
+     },
+     {
+      "t": "My aunt bakes bread and sells it.",
+      "g": "s",
+      "e": {
+       "c": "sees-a-jump-too-many",
+       "j": "sees-a-jump-too-many"
+      }
+     },
+     {
+      "t": "We found a cave and went in.",
+      "g": "s",
+      "e": {
+       "c": "sees-a-jump-too-many",
+       "j": "sees-a-jump-too-many"
+      }
+     },
+     {
+      "t": "The owl wakes up, stretches and calls.",
+      "g": "s",
+      "e": {
+       "c": "sees-a-jump-too-many",
+       "j": "sees-a-jump-too-many"
+      }
+     },
+     {
+      "t": "Dad cooked rice while we swept the floor.",
+      "g": "s",
+      "e": {
+       "c": "sees-a-jump-too-many",
+       "j": "sees-a-jump-too-many"
+      }
+     },
+     {
+      "t": "The wind blew, and the tent shook.",
+      "g": "s",
+      "e": {
+       "c": "sees-a-jump-too-many",
+       "j": "sees-a-jump-too-many"
+      }
+     },
+     {
+      "t": "He puts on his boots and goes out.",
+      "g": "s",
+      "e": {
+       "c": "sees-a-jump-too-many",
+       "j": "sees-a-jump-too-many"
+      }
+     },
+     {
+      "t": "Lin laughed when the king lost his pants.",
+      "g": "s",
+      "e": {
+       "c": "sees-a-jump-too-many",
+       "j": "sees-a-jump-too-many"
+      }
+     },
+     {
+      "t": "My aunt lives in Peru. She moved there long ago.",
+      "g": "c",
+      "e": {
+       "s": "overlooks-the-jump",
+       "j": "each-change-is-wrong"
+      }
+     },
+     {
+      "t": "I lost a glove yesterday, so my hand is cold now.",
+      "g": "c",
+      "e": {
+       "s": "overlooks-the-jump",
+       "j": "each-change-is-wrong"
+      }
+     },
+     {
+      "t": "We learned that whales breathe air.",
+      "g": "c",
+      "e": {
+       "s": "overlooks-the-jump",
+       "j": "each-change-is-wrong"
+      }
+     },
+     {
+      "t": "The bus had left before we came.",
+      "g": "c",
+      "e": {
+       "s": "overlooks-the-jump",
+       "j": "each-change-is-wrong"
+      }
+     },
+     {
+      "t": "I was tired this morning, so I slept, and now I feel fine.",
+      "g": "c",
+      "e": {
+       "s": "overlooks-the-jump",
+       "j": "each-change-is-wrong"
+      }
+     },
+     {
+      "t": "Omar planted this tree, and it still grows.",
+      "g": "c",
+      "e": {
+       "s": "overlooks-the-jump",
+       "j": "each-change-is-wrong"
+      }
+     },
+     {
+      "t": "We ate all the bread, so I will buy more.",
+      "g": "c",
+      "e": {
+       "s": "overlooks-the-jump",
+       "j": "each-change-is-wrong"
+      }
+     },
+     {
+      "t": "She says that she was ill last week.",
+      "g": "c",
+      "e": {
+       "s": "overlooks-the-jump",
+       "j": "each-change-is-wrong"
+      }
+     },
+     {
+      "t": "This bridge is old. The Romans built it.",
+      "g": "c",
+      "e": {
+       "s": "overlooks-the-jump",
+       "j": "each-change-is-wrong"
+      }
+     },
+     {
+      "t": "Mei fell and hurt her foot, so she will not play tomorrow.",
+      "g": "c",
+      "e": {
+       "s": "overlooks-the-jump",
+       "j": "each-change-is-wrong"
+      }
+     },
+     {
+      "t": "When I was small, I feared dogs. Now I have two.",
+      "g": "c",
+      "e": {
+       "s": "overlooks-the-jump",
+       "j": "each-change-is-wrong"
+      }
+     },
+     {
+      "t": "My great-aunt wrote this song, and we still sing it.",
+      "g": "c",
+      "e": {
+       "s": "overlooks-the-jump",
+       "j": "each-change-is-wrong"
+      }
+     },
+     {
+      "t": "We are late because the car broke down.",
+      "g": "c",
+      "e": {
+       "s": "overlooks-the-jump",
+       "j": "each-change-is-wrong"
+      }
+     },
+     {
+      "t": "Ben got up late and forgot his lunch, so he is eating mine.",
+      "g": "c",
+      "e": {
+       "s": "overlooks-the-jump",
+       "j": "each-change-is-wrong"
+      }
+     },
+     {
+      "t": "We climbed the hill, see the sea and shouted.",
+      "g": "j",
+      "e": {
+       "s": "overlooks-the-jump"
+      }
+     },
+     {
+      "t": "I opened the box, a moth flies out, and I jumped.",
+      "g": "j",
+      "e": {
+       "s": "overlooks-the-jump"
+      }
+     },
+     {
+      "t": "The fox sees the cheese, sang a song and runs off.",
+      "g": "j",
+      "e": {
+       "s": "overlooks-the-jump"
+      }
+     },
+     {
+      "t": "Omar knocked, but nobody answers, so he went home.",
+      "g": "j",
+      "e": {
+       "s": "overlooks-the-jump"
+      }
+     },
+     {
+      "t": "Yesterday she runs home and ate lunch.",
+      "g": "j",
+      "e": {
+       "s": "overlooks-the-jump"
+      }
+     },
+     {
+      "t": "It rained, so we stay in and played cards.",
+      "g": "j",
+      "e": {
+       "s": "overlooks-the-jump"
+      }
+     },
+     {
+      "t": "The bus stopped, a goat gets on, and we laughed.",
+      "g": "j",
+      "e": {
+       "s": "overlooks-the-jump"
+      }
+     },
+     {
+      "t": "Last week my aunt bakes bread and sold it.",
+      "g": "j",
+      "e": {
+       "s": "overlooks-the-jump"
+      }
+     },
+     {
+      "t": "We found a cave, go in and saw a bat.",
+      "g": "j",
+      "e": {
+       "s": "overlooks-the-jump"
+      }
+     },
+     {
+      "t": "The owl wakes up, stretched and calls.",
+      "g": "j",
+      "e": {
+       "s": "overlooks-the-jump"
+      }
+     },
+     {
+      "t": "Dad cooked rice while we sweep the floor.",
+      "g": "j",
+      "e": {
+       "s": "overlooks-the-jump"
+      }
+     },
+     {
+      "t": "The wind blew, the tent shakes, and we woke up.",
+      "g": "j",
+      "e": {
+       "s": "overlooks-the-jump"
+      }
+     },
+     {
+      "t": "He took his boots, goes out and shut the door.",
+      "g": "j",
+      "e": {
+       "s": "overlooks-the-jump"
+      }
+     },
+     {
+      "t": "Lin laughed when the king loses his pants.",
+      "g": "j",
+      "e": {
+       "s": "overlooks-the-jump"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-verb-jumps",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "tapWord",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "jump",
+    "items": [
+     {
+      "s": "We climbed a hill, rested and eat lunch.",
+      "a": "eat",
+      "no": {
+       "climbed": "takes-one-that-fits",
+       "rested": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "Omar opened the door, sees a goat and laughed.",
+      "a": "sees",
+      "no": {
+       "opened": "takes-one-that-fits",
+       "laughed": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "She runs home, fed the hens and slept.",
+      "a": "runs",
+      "no": {
+       "fed": "takes-one-that-fits",
+       "slept": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "Yesterday Dad bakes a cake and burned it.",
+      "a": "bakes",
+      "no": {
+       "burned": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "The owl wakes, stretches and called.",
+      "a": "called",
+      "no": {
+       "wakes": "takes-one-that-fits",
+       "stretches": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "Mia found a key, hides it and smiled.",
+      "a": "hides",
+      "no": {
+       "found": "takes-one-that-fits",
+       "smiled": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "The bus stopped, a goat gets on, and everybody cheered.",
+      "a": "gets",
+      "no": {
+       "stopped": "takes-one-that-fits",
+       "cheered": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "Nowadays he gets up, feeds his cat and walked to school.",
+      "a": "walked",
+      "no": {
+       "gets": "takes-one-that-fits",
+       "feeds": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "Last night the wind howled, doors slam and dogs barked.",
+      "a": "slam",
+      "no": {
+       "howled": "takes-one-that-fits",
+       "barked": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "The fox sees some cheese, sang and wins it.",
+      "a": "sang",
+      "no": {
+       "sees": "takes-one-that-fits",
+       "wins": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "I dropped my cup, cried out and jump back.",
+      "a": "jump",
+      "no": {
+       "dropped": "takes-one-that-fits",
+       "cried": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "They sing, danced and played until midnight.",
+      "a": "sing",
+      "no": {
+       "danced": "takes-one-that-fits",
+       "played": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "Kofi packs a bag, waved and left.",
+      "a": "packs",
+      "no": {
+       "waved": "takes-one-that-fits",
+       "left": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "On Sundays we still visit Grandma and ate soup.",
+      "a": "ate",
+      "no": {
+       "visit": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "When the rain began, Lin closes her window and sat down.",
+      "a": "closes",
+      "no": {
+       "began": "takes-one-that-fits",
+       "sat": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "A king lost his crown, the queen giggles, and everybody stared.",
+      "a": "giggles",
+      "no": {
+       "lost": "takes-one-that-fits",
+       "stared": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "Rosa sat down, plays her drum and sang.",
+      "a": "plays",
+      "no": {
+       "sat": "takes-one-that-fits",
+       "sang": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "Mateo picks plums, washed them and made jam.",
+      "a": "picks",
+      "no": {
+       "washed": "takes-one-that-fits",
+       "made": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "Our dog barks, jumps and licked my face.",
+      "a": "licked",
+      "no": {
+       "barks": "takes-one-that-fits",
+       "jumps": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "These days she works at night and slept all day.",
+      "a": "slept",
+      "no": {
+       "works": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "Last summer we swim, fished and sailed.",
+      "a": "swim",
+      "no": {
+       "fished": "takes-one-that-fits",
+       "sailed": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "Ben knocked, nobody answers, and he went home.",
+      "a": "answers",
+      "no": {
+       "knocked": "takes-one-that-fits",
+       "went": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "Ice cracked, water rose, and we run away.",
+      "a": "run",
+      "no": {
+       "cracked": "takes-one-that-fits",
+       "rose": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "My aunt tells jokes, sings and danced at parties.",
+      "a": "danced",
+      "no": {
+       "tells": "takes-one-that-fits",
+       "sings": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "The tent fell, Sam laughs, and it poured.",
+      "a": "laughs",
+      "no": {
+       "fell": "takes-one-that-fits",
+       "poured": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "In 1990 my uncle buys a boat and named it Duck.",
+      "a": "buys",
+      "no": {
+       "named": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "Noor looks up, saw a comet and shouted.",
+      "a": "looks",
+      "no": {
+       "saw": "takes-one-that-fits",
+       "shouted": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "We washed the pots, dry them and went to bed.",
+      "a": "dry",
+      "no": {
+       "washed": "takes-one-that-fits",
+       "went": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "Tomorrow we will pack, leave early and stopped for lunch.",
+      "a": "stopped",
+      "no": {
+       "pack": "takes-one-that-fits",
+       "leave": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "The baby smiles, claps and threw a spoon.",
+      "a": "threw",
+      "no": {
+       "smiles": "takes-one-that-fits",
+       "claps": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "Two days ago I write a letter and mailed it.",
+      "a": "write",
+      "no": {
+       "mailed": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "Grandpa told a story, winks and fell asleep.",
+      "a": "winks",
+      "no": {
+       "told": "takes-one-that-fits",
+       "fell": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "The goats got out, eat Mom's beans and ran off.",
+      "a": "eat",
+      "no": {
+       "got": "takes-one-that-fits",
+       "ran": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "He always forgets his hat, sighs and ran back.",
+      "a": "ran",
+      "no": {
+       "forgets": "takes-one-that-fits",
+       "sighs": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "First the lights went out, then somebody screams, and we froze.",
+      "a": "screams",
+      "no": {
+       "went": "takes-one-that-fits",
+       "froze": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "Zara drew a map, follows it and found the cave.",
+      "a": "follows",
+      "no": {
+       "drew": "takes-one-that-fits",
+       "found": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "Last week it snows, and all schools closed.",
+      "a": "snows",
+      "no": {
+       "closed": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "The play begins, a bell rings and lights dimmed.",
+      "a": "dimmed",
+      "no": {
+       "begins": "takes-one-that-fits",
+       "rings": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "They came in, sit down and ordered tea.",
+      "a": "sit",
+      "no": {
+       "came": "takes-one-that-fits",
+       "ordered": "takes-one-that-fits"
+      }
+     },
+     {
+      "s": "Fatima won a prize, thanked us and bows.",
+      "a": "bows",
+      "no": {
+       "won": "takes-one-that-fits",
+       "thanked": "takes-one-that-fits"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "move-the-whole-story",
+   "can": "whole",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "The bear wakes up and smells honey. It climbs the tree, slips and falls into the pond. The bees laugh.",
+      "a": "The bear woke up and smelled honey. It climbed the tree, slipped and fell into the pond. The bees laughed.",
+      "k": "six"
+     },
+     {
+      "x": "Kofi hears a noise and takes his lamp. He opens the shed. A goat stands there and eats his hat.",
+      "a": "Kofi heard a noise and took his lamp. He opened the shed. A goat stood there and ate his hat.",
+      "k": "five"
+     },
+     {
+      "x": "The queen loses her crown. She looks under the bed and finds a dragon. It wears the crown and sings.",
+      "a": "The queen lost her crown. She looked under the bed and found a dragon. It wore the crown and sang.",
+      "k": "five"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write it, or read it aloud: {x}",
+   "ask": "child rings all the verbs; there are {k} | then writes or tells it as if it were over long ago | answer: {a} | reads only the verbs, one after the other: is one out of step? | ask: which story do you like better, now or then? both are right | last: child adds a sentence that has a good reason to be in another time, for example something that is still so today",
+   "watch": [
+    {
+     "see": "misses one verb",
+     "means": "happens to every writer",
+     "next": "read only the verbs aloud"
+    },
+    {
+     "see": "says falled or taked",
+     "means": "uses the main rule",
+     "next": "say it back: fell, took"
+    },
+    {
+     "see": "mixes in had: had lost",
+     "means": "fits if it was even earlier",
+     "next": "ask: earlier than what?"
+    },
+    {
+     "see": "chooses to stay in the present",
+     "means": "many good books do",
+     "next": "ask: how do you keep it up to the end?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-did-they-say",
+   "can": "said",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "I am hungry.",
+      "p": "Ben",
+      "a": "Ben said that he was hungry (Ben uses he)",
+      "q": "and if Ben still sits there and waits for soup? then is works too"
+     },
+     {
+      "w": "Ice floats.",
+      "p": "the teacher",
+      "a": "the teacher said that ice floats, or floated",
+      "q": "is it still so? then the present is fine, and many people prefer it"
+     },
+     {
+      "w": "I will come at six.",
+      "p": "Aunt Bea",
+      "a": "Aunt Bea said that she would come at six (she uses she)",
+      "q": "and if it is only four now? then she will come works too"
+     }
+    ]
+   },
+   "materials": "two toys if you like",
+   "setup": "play {p}; say: {w}",
+   "ask": "child phones somebody and tells what was said, beginning with: {p} said that ... | the usual way: {a} | ask: {q} | then child begins with: {p} says that ...: what changes now? | ask: which one sounds better to you, and when? | in most cases both are good English",
+   "watch": [
+    {
+     "see": "uses the very words: Ben said: I am hungry",
+     "means": "a good way, with marks for speech",
+     "next": "ask for the other way too"
+    },
+    {
+     "see": "keeps the present each time",
+     "means": "fine for what is still so",
+     "next": "ask: and if you tell it next year?"
+    },
+    {
+     "see": "changes I to he, she or they",
+     "means": "may see that the speaker has changed",
+     "next": "ask why"
+    },
+    {
+     "see": "another language does it otherwise",
+     "means": "many languages keep the present here",
+     "next": "let child tell you how it goes there"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "forms for one sentence": "verb-tense and verb-tense-simple-past-present-future",
+  "names such as past perfect": "the use comes first"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/grammar/verb_tenses/verb_tense_consistency.html",
+  "https://en.wikipedia.org/wiki/Sequence_of_tenses"
+ ],
+ "lines": {
+  "reason": "what do the verbs do?",
+  "reason.s": "all the verbs belong to the same time",
+  "reason.c": "one thing is earlier, still true, or still to come, so the verb has to change",
+  "reason.j": "all of it belongs to the same story and the same time, and one verb is out of step",
+  "jump": "one verb is out of step with the others; tap it",
+  "jump.why": "all the rest of the sentence belongs to one time; this verb belongs to another"
+ }
+}

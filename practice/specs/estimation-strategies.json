@@ -1,0 +1,1194 @@
+{
+ "topic": "estimation-strategies",
+ "understand": {
+  "many": "there are several ways: round, keep the first digits, one number for all, change a number so that a division comes out",
+  "choose": "the numbers and the use decide which way is good",
+  "safe": "when something must be enough, round what you need up and what you have down",
+  "mend": "a first guess can be mended by looking at what was left out"
+ },
+ "can": {
+  "add": {
+   "claim": "produce",
+   "does": "adds and takes away full hundreds"
+  },
+  "name": {
+   "claim": "recognize",
+   "does": "tells how an estimate was made"
+  },
+  "safe": {
+   "claim": "transfer",
+   "does": "rounds to the safe side"
+  },
+  "compare": {
+   "claim": "explain",
+   "does": "compares ways for the same sum"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "says why first digits alone are too low, and mends it"
+  },
+  "big": {
+   "claim": "transfer",
+   "does": "estimates a large number from a part"
+  }
+ },
+ "errors": {
+  "forgets-the-broken-ten": {
+   "looks": "opens a ten and still counts it",
+   "suggests": "may forget that a ten was used",
+   "next": "cross out the ten when it is opened and write what is left"
+  },
+  "forgets-the-new-ten": {
+   "looks": "leaves out the ten that came from the ones, or the hundred that came from the tens",
+   "suggests": "may write only the last digit of each column and lose the rest",
+   "next": "do it with tens and ones drawn: where did the ten ones go?"
+  },
+  "front-for-rounding": {
+   "looks": "says rounding where only the first digits were kept",
+   "suggests": "may see zeros and think of rounding",
+   "next": "round each number: do you get the same as here?"
+  },
+  "misses-the-cluster": {
+   "looks": "does not see that one number stands for all",
+   "suggests": "may not notice the ×",
+   "next": "ask: where did all the numbers go?"
+  },
+  "misses-the-easy-pair": {
+   "looks": "does not see that a number was changed so that the division comes out",
+   "suggests": "may look only at how far the number moved",
+   "next": "ask: does the small number fit into it with nothing left?"
+  },
+  "other-sum": {
+   "looks": "adds for take away, or the other way round",
+   "suggests": "may not look at the sign",
+   "next": "say the sum aloud before starting"
+  },
+  "plays-it-the-wrong-way": {
+   "looks": "rounds to the side where it can go wrong",
+   "suggests": "may go by a rule and not think what must not happen",
+   "next": "ask: what would be bad here, too much or too little? which way avoids it?"
+  },
+  "rounding-for-front": {
+   "looks": "says first digits only, where the numbers were rounded",
+   "suggests": "may not check where a number went up",
+   "next": "look for a first digit that changed"
+  },
+  "smaller-from-larger": {
+   "looks": "takes the small digit from the large one, whichever stands on top",
+   "suggests": "may think that the top digit always has enough",
+   "next": "ask: you have 3 ones and must give 7; what can you do?"
+  },
+  "takes-another-way": {
+   "looks": "takes one way of estimating for another",
+   "suggests": "may not know the names yet",
+   "next": "ask what happened to each number"
+  },
+  "writes-both-digits": {
+   "looks": "writes a number such as 12 in one column",
+   "suggests": "may not know that a column holds just one digit",
+   "next": "ask: how many tens and ones is 12?"
+  },
+  "wrong-group": {
+   "looks": "picks a group that does not fit",
+   "suggests": "may be guessing, or may not know yet what the question means",
+   "next": "say in your own words what the question asks, then try one easy number"
+  }
+ },
+ "tasks": [
+  {
+   "id": "hundreds-in-the-head",
+   "can": "add",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "params": {
+    "op": [
+     "+",
+     "-"
+    ],
+    "a": [
+     12,
+     88
+    ],
+    "b": [
+     11,
+     79
+    ],
+    "of10": 100,
+    "max": 9900
+   },
+   "items": 8
+  },
+  {
+   "id": "which-way-was-it",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "way",
+    "groups": {
+     "round": "rounding",
+     "front": "first digits only",
+     "clus": "one number for all",
+     "easy": "an easy division"
+    },
+    "items": [
+     {
+      "t": "665 − 554 is about 700 − 600",
+      "g": "round",
+      "e": {
+       "front": "rounding-for-front",
+       "clus": "takes-another-way",
+       "easy": "takes-another-way"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "879 + 498 is about 900 + 500",
+      "g": "round",
+      "e": {
+       "front": "rounding-for-front",
+       "clus": "takes-another-way",
+       "easy": "takes-another-way"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "683 − 451 is about 700 − 500",
+      "g": "round",
+      "e": {
+       "front": "rounding-for-front",
+       "clus": "takes-another-way",
+       "easy": "takes-another-way"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "499 + 266 is about 500 + 300",
+      "g": "round",
+      "e": {
+       "front": "rounding-for-front",
+       "clus": "takes-another-way",
+       "easy": "takes-another-way"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "883 − 454 is about 900 − 500",
+      "g": "round",
+      "e": {
+       "front": "rounding-for-front",
+       "clus": "takes-another-way",
+       "easy": "takes-another-way"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "763 + 278 is about 800 + 300",
+      "g": "round",
+      "e": {
+       "front": "rounding-for-front",
+       "clus": "takes-another-way",
+       "easy": "takes-another-way"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "876 − 552 is about 900 − 600",
+      "g": "round",
+      "e": {
+       "front": "rounding-for-front",
+       "clus": "takes-another-way",
+       "easy": "takes-another-way"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "879 + 267 is about 900 + 300",
+      "g": "round",
+      "e": {
+       "front": "rounding-for-front",
+       "clus": "takes-another-way",
+       "easy": "takes-another-way"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "568 − 465 is about 600 − 500",
+      "g": "round",
+      "e": {
+       "front": "rounding-for-front",
+       "clus": "takes-another-way",
+       "easy": "takes-another-way"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "760 + 194 is about 800 + 200",
+      "g": "round",
+      "e": {
+       "front": "rounding-for-front",
+       "clus": "takes-another-way",
+       "easy": "takes-another-way"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "461 − 286 is about 400 − 200",
+      "g": "front",
+      "e": {
+       "round": "front-for-rounding",
+       "clus": "takes-another-way",
+       "easy": "takes-another-way"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "491 + 179 is about 400 + 100",
+      "g": "front",
+      "e": {
+       "round": "front-for-rounding",
+       "clus": "takes-another-way",
+       "easy": "takes-another-way"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "883 − 363 is about 800 − 300",
+      "g": "front",
+      "e": {
+       "round": "front-for-rounding",
+       "clus": "takes-another-way",
+       "easy": "takes-another-way"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "362 + 251 is about 300 + 200",
+      "g": "front",
+      "e": {
+       "round": "front-for-rounding",
+       "clus": "takes-another-way",
+       "easy": "takes-another-way"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "879 − 575 is about 800 − 500",
+      "g": "front",
+      "e": {
+       "round": "front-for-rounding",
+       "clus": "takes-another-way",
+       "easy": "takes-another-way"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "696 + 363 is about 600 + 300",
+      "g": "front",
+      "e": {
+       "round": "front-for-rounding",
+       "clus": "takes-another-way",
+       "easy": "takes-another-way"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "771 − 359 is about 700 − 300",
+      "g": "front",
+      "e": {
+       "round": "front-for-rounding",
+       "clus": "takes-another-way",
+       "easy": "takes-another-way"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "551 + 457 is about 500 + 400",
+      "g": "front",
+      "e": {
+       "round": "front-for-rounding",
+       "clus": "takes-another-way",
+       "easy": "takes-another-way"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "792 − 676 is about 700 − 600",
+      "g": "front",
+      "e": {
+       "round": "front-for-rounding",
+       "clus": "takes-another-way",
+       "easy": "takes-another-way"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "480 + 292 is about 400 + 200",
+      "g": "front",
+      "e": {
+       "round": "front-for-rounding",
+       "clus": "takes-another-way",
+       "easy": "takes-another-way"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "48 + 51 + 53 + 47 is about 4 × 50",
+      "g": "clus",
+      "e": {
+       "round": "misses-the-cluster",
+       "front": "misses-the-cluster",
+       "easy": "misses-the-cluster"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "21 + 19 + 22 is about 3 × 20",
+      "g": "clus",
+      "e": {
+       "round": "misses-the-cluster",
+       "front": "misses-the-cluster",
+       "easy": "misses-the-cluster"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "78 + 82 + 81 + 79 is about 4 × 80",
+      "g": "clus",
+      "e": {
+       "round": "misses-the-cluster",
+       "front": "misses-the-cluster",
+       "easy": "misses-the-cluster"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "296 + 306 + 302 is about 3 × 300",
+      "g": "clus",
+      "e": {
+       "round": "misses-the-cluster",
+       "front": "misses-the-cluster",
+       "easy": "misses-the-cluster"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "42 + 39 + 41 + 37 is about 4 × 40",
+      "g": "clus",
+      "e": {
+       "round": "misses-the-cluster",
+       "front": "misses-the-cluster",
+       "easy": "misses-the-cluster"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "69 + 68 + 73 is about 3 × 70",
+      "g": "clus",
+      "e": {
+       "round": "misses-the-cluster",
+       "front": "misses-the-cluster",
+       "easy": "misses-the-cluster"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "205 + 197 + 194 is about 3 × 200",
+      "g": "clus",
+      "e": {
+       "round": "misses-the-cluster",
+       "front": "misses-the-cluster",
+       "easy": "misses-the-cluster"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "91 + 88 + 92 + 93 is about 4 × 90",
+      "g": "clus",
+      "e": {
+       "round": "misses-the-cluster",
+       "front": "misses-the-cluster",
+       "easy": "misses-the-cluster"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "59 + 62 + 58 is about 3 × 60",
+      "g": "clus",
+      "e": {
+       "round": "misses-the-cluster",
+       "front": "misses-the-cluster",
+       "easy": "misses-the-cluster"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "31 + 32 + 29 + 28 is about 4 × 30",
+      "g": "clus",
+      "e": {
+       "round": "misses-the-cluster",
+       "front": "misses-the-cluster",
+       "easy": "misses-the-cluster"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "153 ÷ 7 is about 140 ÷ 7",
+      "g": "easy",
+      "e": {
+       "round": "misses-the-easy-pair",
+       "front": "misses-the-easy-pair",
+       "clus": "misses-the-easy-pair"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "185 ÷ 6 is about 180 ÷ 6",
+      "g": "easy",
+      "e": {
+       "round": "misses-the-easy-pair",
+       "front": "misses-the-easy-pair",
+       "clus": "misses-the-easy-pair"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "259 ÷ 8 is about 240 ÷ 8",
+      "g": "easy",
+      "e": {
+       "round": "misses-the-easy-pair",
+       "front": "misses-the-easy-pair",
+       "clus": "misses-the-easy-pair"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "343 ÷ 9 is about 360 ÷ 9",
+      "g": "easy",
+      "e": {
+       "round": "misses-the-easy-pair",
+       "front": "misses-the-easy-pair",
+       "clus": "misses-the-easy-pair"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "131 ÷ 4 is about 120 ÷ 4",
+      "g": "easy",
+      "e": {
+       "round": "misses-the-easy-pair",
+       "front": "misses-the-easy-pair",
+       "clus": "misses-the-easy-pair"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "293 ÷ 7 is about 280 ÷ 7",
+      "g": "easy",
+      "e": {
+       "round": "misses-the-easy-pair",
+       "front": "misses-the-easy-pair",
+       "clus": "misses-the-easy-pair"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "437 ÷ 6 is about 420 ÷ 6",
+      "g": "easy",
+      "e": {
+       "round": "misses-the-easy-pair",
+       "front": "misses-the-easy-pair",
+       "clus": "misses-the-easy-pair"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "571 ÷ 8 is about 560 ÷ 8",
+      "g": "easy",
+      "e": {
+       "round": "misses-the-easy-pair",
+       "front": "misses-the-easy-pair",
+       "clus": "misses-the-easy-pair"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "281 ÷ 3 is about 270 ÷ 3",
+      "g": "easy",
+      "e": {
+       "round": "misses-the-easy-pair",
+       "front": "misses-the-easy-pair",
+       "clus": "misses-the-easy-pair"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "205 ÷ 9 is about 180 ÷ 9",
+      "g": "easy",
+      "e": {
+       "round": "misses-the-easy-pair",
+       "front": "misses-the-easy-pair",
+       "clus": "misses-the-easy-pair"
+      },
+      "w": "w39"
+     },
+     {
+      "t": "347 ÷ 6 is about 350 ÷ 6",
+      "g": "round",
+      "e": {
+       "front": "rounding-for-front",
+       "clus": "takes-another-way",
+       "easy": "takes-another-way"
+      },
+      "w": "w40"
+     },
+     {
+      "t": "587 ÷ 8 is about 590 ÷ 8",
+      "g": "round",
+      "e": {
+       "front": "rounding-for-front",
+       "clus": "takes-another-way",
+       "easy": "takes-another-way"
+      },
+      "w": "w41"
+     },
+     {
+      "t": "167 ÷ 4 is about 170 ÷ 4",
+      "g": "round",
+      "e": {
+       "front": "rounding-for-front",
+       "clus": "takes-another-way",
+       "easy": "takes-another-way"
+      },
+      "w": "w42"
+     },
+     {
+      "t": "4 × 48 is about 4 × 50",
+      "g": "round",
+      "e": {
+       "front": "rounding-for-front",
+       "clus": "takes-another-way",
+       "easy": "takes-another-way"
+      },
+      "w": "w43"
+     },
+     {
+      "t": "3 × 78 is about 3 × 80",
+      "g": "round",
+      "e": {
+       "front": "rounding-for-front",
+       "clus": "takes-another-way",
+       "easy": "takes-another-way"
+      },
+      "w": "w44"
+     },
+     {
+      "t": "6 × 29 is about 6 × 30",
+      "g": "round",
+      "e": {
+       "front": "rounding-for-front",
+       "clus": "takes-another-way",
+       "easy": "takes-another-way"
+      },
+      "w": "w45"
+     },
+     {
+      "t": "7 × 86 is about 7 × 80",
+      "g": "front",
+      "e": {
+       "round": "front-for-rounding",
+       "clus": "takes-another-way",
+       "easy": "takes-another-way"
+      },
+      "w": "w46"
+     },
+     {
+      "t": "5 × 67 is about 5 × 60",
+      "g": "front",
+      "e": {
+       "round": "front-for-rounding",
+       "clus": "takes-another-way",
+       "easy": "takes-another-way"
+      },
+      "w": "w47"
+     },
+     {
+      "t": "8 × 39 is about 8 × 30",
+      "g": "front",
+      "e": {
+       "round": "front-for-rounding",
+       "clus": "takes-another-way",
+       "easy": "takes-another-way"
+      },
+      "w": "w48"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "on-the-safe-side",
+   "can": "safe",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "safe",
+    "groups": {
+     "up": "up",
+     "down": "down"
+    },
+    "items": [
+     {
+      "t": "You buy 4 things. Will your money be enough? Round each price …",
+      "g": "up",
+      "e": {
+       "down": "plays-it-the-wrong-way"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "Guests come. Will there be enough chairs? Round the number of guests …",
+      "g": "up",
+      "e": {
+       "down": "plays-it-the-wrong-way"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "You must catch a train. When do you leave? Round the time for the way …",
+      "g": "up",
+      "e": {
+       "down": "plays-it-the-wrong-way"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "An elevator has a limit. Is the load safe? Round each weight …",
+      "g": "up",
+      "e": {
+       "down": "plays-it-the-wrong-way"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "You sew a curtain. How much cloth do you buy? Round each length …",
+      "g": "up",
+      "e": {
+       "down": "plays-it-the-wrong-way"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Each guest gets a cup. How many cups do you buy? Round the number of guests …",
+      "g": "up",
+      "e": {
+       "down": "plays-it-the-wrong-way"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "You paint a wall. How much paint do you need? Round the size of the wall …",
+      "g": "up",
+      "e": {
+       "down": "plays-it-the-wrong-way"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A class goes by bus. Are there enough seats? Round the number of children …",
+      "g": "up",
+      "e": {
+       "down": "plays-it-the-wrong-way"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "You wrap a present. How much ribbon do you cut? Round each side …",
+      "g": "up",
+      "e": {
+       "down": "plays-it-the-wrong-way"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A suitcase may weigh 50 pounds. Is it light enough? Round each weight …",
+      "g": "up",
+      "e": {
+       "down": "plays-it-the-wrong-way"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Homework, then a show at 6. When do you start? Round the time for the homework …",
+      "g": "up",
+      "e": {
+       "down": "plays-it-the-wrong-way"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "You buy shelves. Will they fit in the car? Round each length …",
+      "g": "up",
+      "e": {
+       "down": "plays-it-the-wrong-way"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A film must fit on your tablet. Is there room? Round the size of the film …",
+      "g": "up",
+      "e": {
+       "down": "plays-it-the-wrong-way"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Tiles for a floor. How many boxes do you order? Round the size of the floor …",
+      "g": "up",
+      "e": {
+       "down": "plays-it-the-wrong-way"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Dogs get food for a week. How much do you buy? Round what each dog eats …",
+      "g": "up",
+      "e": {
+       "down": "plays-it-the-wrong-way"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "A bridge has a limit. May the truck cross? Round the weight of the truck …",
+      "g": "up",
+      "e": {
+       "down": "plays-it-the-wrong-way"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "You sell cards to buy a ball. Will you earn enough? Round what you may earn …",
+      "g": "down",
+      "e": {
+       "up": "plays-it-the-wrong-way"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "You have apples for pies. How many pies can you promise? Round the number of apples …",
+      "g": "down",
+      "e": {
+       "up": "plays-it-the-wrong-way"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A battery is half full. Will it last? Round the time it still runs …",
+      "g": "down",
+      "e": {
+       "up": "plays-it-the-wrong-way"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Water for a hike is in your bottles. Is it enough? Round the water you have …",
+      "g": "down",
+      "e": {
+       "up": "plays-it-the-wrong-way"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "You have a ribbon. Does it go round the box? Round the length of the ribbon …",
+      "g": "down",
+      "e": {
+       "up": "plays-it-the-wrong-way"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "You have free time today. Can you finish the model? Round the free time …",
+      "g": "down",
+      "e": {
+       "up": "plays-it-the-wrong-way"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A roll of tape is nearly used up. Is it enough? Round the tape that is left …",
+      "g": "down",
+      "e": {
+       "up": "plays-it-the-wrong-way"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Friends said they may help. Will there be enough hands? Round the number of helpers …",
+      "g": "down",
+      "e": {
+       "up": "plays-it-the-wrong-way"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "You have some paint left. Will it cover the door? Round the paint you have …",
+      "g": "down",
+      "e": {
+       "up": "plays-it-the-wrong-way"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Your savings must pay for a trip. Can you go? Round the savings …",
+      "g": "down",
+      "e": {
+       "up": "plays-it-the-wrong-way"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A tank has some gas. Will the car get home? Round the gas in the tank …",
+      "g": "down",
+      "e": {
+       "up": "plays-it-the-wrong-way"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Beans in a sack. How many soups can you promise? Round the beans you have …",
+      "g": "down",
+      "e": {
+       "up": "plays-it-the-wrong-way"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A shelf has free space. Will the new books fit? Round the free space …",
+      "g": "down",
+      "e": {
+       "up": "plays-it-the-wrong-way"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A bag of dog food must last a week. Is it enough? Round the food in the bag …",
+      "g": "down",
+      "e": {
+       "up": "plays-it-the-wrong-way"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "You have wool left. Is it enough for a hat? Round the wool you have …",
+      "g": "down",
+      "e": {
+       "up": "plays-it-the-wrong-way"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "A field has room for tents. How many can you invite? Round the free room …",
+      "g": "down",
+      "e": {
+       "up": "plays-it-the-wrong-way"
+      },
+      "w": "w31"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "three-ways-for-one-sum",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "48 + 51 + 53 + 47",
+      "a": "50 + 50 + 50 + 50 = 200",
+      "b": "40 + 50 + 50 + 40 = 180",
+      "x": 199,
+      "w": "one number for all is quickest; rounding gives the same here; first digits only is too low",
+      "c": "4 × 50 = 200"
+     },
+     {
+      "s": "287 + 412 + 395",
+      "a": "300 + 400 + 400 = 1,100",
+      "b": "200 + 400 + 300 = 900",
+      "x": "1,094",
+      "w": "rounding is close and quick; first digits only is far too low",
+      "c": "the three are not all close to one number"
+     },
+     {
+      "s": "612 + 305 + 104",
+      "a": "600 + 300 + 100 = 1,000",
+      "b": "600 + 300 + 100 = 1,000",
+      "x": "1,021",
+      "w": "rounding and first digits give the same here, since each number lies just above a hundred",
+      "c": "the three are far apart"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {s}",
+   "ask": "say: estimate it in three ways: round to the nearest hundred, or to the nearest ten if the numbers have two digits; keep only the first digits; use one number for all if they are close together | ask: which was quickest? which comes nearest? now work it out | answer: rounding {a}; first digits {b}; one number for all: {c} | exactly {x}: {w}",
+   "watch": [
+    {
+     "see": "says which way suits these numbers and why",
+     "means": "may choose a way and not just use a habit",
+     "next": "ask: make up numbers for which another way is better"
+    },
+    {
+     "see": "uses the same way each time",
+     "means": "may know only one",
+     "next": "do one of the others together"
+    },
+    {
+     "see": "thinks the nearest estimate is always the best",
+     "means": "it may also take longest",
+     "next": "ask: what if you had only three seconds?"
+    },
+    {
+     "see": "finds one more way",
+     "means": "good, if it is close and quick",
+     "next": "let your child explain it and try it on other numbers"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "mend-the-first-guess",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "487 + 312",
+      "f": "400 + 300 = 700",
+      "r": "87 and 12",
+      "m": 100,
+      "t": 800,
+      "x": 799
+     },
+     {
+      "s": "268 + 427",
+      "f": "200 + 400 = 600",
+      "r": "68 and 27",
+      "m": 100,
+      "t": 700,
+      "x": 695
+     },
+     {
+      "s": "591 + 356",
+      "f": "500 + 300 = 800",
+      "r": "91 and 56",
+      "m": 150,
+      "t": 950,
+      "x": 947
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {s}",
+   "ask": "say: keep only the first digits: {f} | ask: is that too high or too low? how do you know? | then: look at what you left out, {r}: about how much is that together? put it back | answer: too low, since something was left out of each number; the rest is about {m}, so about {t}; exactly {x}",
+   "watch": [
+    {
+     "see": "sees that this way is always too low for plus",
+     "means": "may know what it does",
+     "next": "ask: and when you keep first digits in a product?"
+    },
+    {
+     "see": "rounds the rest and adds it",
+     "means": "may see that a rough guess can be mended",
+     "next": "ask: how close do you need it?"
+    },
+    {
+     "see": "adds the rest exactly",
+     "means": "then it is the exact answer, not an estimate",
+     "next": "ask: how could you do it faster?"
+    },
+    {
+     "see": "starts again with rounding",
+     "means": "a fine way too",
+     "next": "compare the two"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "count-one-square",
+   "can": "big",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "how": "spread as evenly as possible",
+      "k": 8,
+      "note": "one part is enough when the dots lie evenly"
+     },
+     {
+      "how": "with more dots at one end than at the other",
+      "k": 8,
+      "note": "one part alone can be far off here; take a full one and an empty one and use a number between them"
+     },
+     {
+      "how": "in a few thick clumps, with bare paper between them",
+      "k": 8,
+      "note": "one part tells little here; count a full one, a half full one and an empty one and use a number between them"
+     }
+    ]
+   },
+   "materials": "a sheet of paper, a pencil, a ruler",
+   "setup": "your child makes a great many small dots all over the sheet, at least a hundred, {how}",
+   "ask": "ask: about how many dots are there? guess first | then: fold or draw the sheet into {k} equal parts, count the dots in one part and use that for the whole sheet | ask: is it a good part to count? count one more and compare | answer: dots in one part times {k}; {note}",
+   "watch": [
+    {
+     "see": "picks a part with a usual number of dots",
+     "means": "may see that one part must stand for all",
+     "next": "ask: what if we had taken the emptiest one?"
+    },
+    {
+     "see": "counts all the dots",
+     "means": "right, but slow",
+     "next": "ask: and if they were birds in the sky?"
+    },
+    {
+     "see": "gets two different answers from two parts",
+     "means": "that happens; the dots are not even",
+     "next": "ask: what number lies between the two?"
+    },
+    {
+     "see": "guesses and does not count a part",
+     "means": "a guess has no reason one can check",
+     "next": "say: show me how you get to your number"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "an easy division close by": "estimation-multiplication-division",
+  "rounding itself": "rounding-whole-numbers",
+  "too high or too low with two-digit numbers": "rounding-application-in-estimation-3rd"
+ },
+ "sources": [
+  "https://math.libretexts.org/Courses/Santa_Ana_College/Mathematics_Concepts_and_Skills_for_Elementary_School_Teachers/04%3A_Strengthening_Number_Sense_-_Strategies_Algorithms_and_Estimation/4.01%3A_Fluent_and_Flexible-_Mental_Math_and_Estimation_for_Problem_Solvers",
+  "https://www.learnalberta.ca/content/mepg5/html/pg5_estimationstrategies/pdf/pg5_estimationstrategies.pdf (summary only)"
+ ],
+ "lines": {
+  "way": "How was this estimate made?",
+  "way.round": "a number went to its nearest round number",
+  "way.front": "only the first digits were kept",
+  "way.clus": "one number stands for all of them",
+  "way.easy": "a number was changed so that nothing is left over",
+  "way.w0": "both numbers went to the nearest hundred; keeping only the first digits would give 600 and 500",
+  "way.w1": "both numbers went to the nearest hundred; keeping only the first digits would give 800 and 400",
+  "way.w2": "both numbers went to the nearest hundred; keeping only the first digits would give 600 and 400",
+  "way.w3": "both numbers went to the nearest hundred; keeping only the first digits would give 400 and 200",
+  "way.w4": "both numbers went to the nearest hundred; keeping only the first digits would give 800 and 400",
+  "way.w5": "both numbers went to the nearest hundred; keeping only the first digits would give 700 and 200",
+  "way.w6": "both numbers went to the nearest hundred; keeping only the first digits would give 800 and 500",
+  "way.w7": "both numbers went to the nearest hundred; keeping only the first digits would give 800 and 200",
+  "way.w8": "both numbers went to the nearest hundred; keeping only the first digits would give 500 and 400",
+  "way.w9": "both numbers went to the nearest hundred; keeping only the first digits would give 700 and 100",
+  "way.w10": "the first digits stay and the rest turns to zeros; rounding would give 500 and 300",
+  "way.w11": "the first digits stay and the rest turns to zeros; rounding would give 500 and 200",
+  "way.w12": "the first digits stay and the rest turns to zeros; rounding would give 900 and 400",
+  "way.w13": "the first digits stay and the rest turns to zeros; rounding would give 400 and 300",
+  "way.w14": "the first digits stay and the rest turns to zeros; rounding would give 900 and 600",
+  "way.w15": "the first digits stay and the rest turns to zeros; rounding would give 700 and 400",
+  "way.w16": "the first digits stay and the rest turns to zeros; rounding would give 800 and 400",
+  "way.w17": "the first digits stay and the rest turns to zeros; rounding would give 600 and 500",
+  "way.w18": "the first digits stay and the rest turns to zeros; rounding would give 800 and 700",
+  "way.w19": "the first digits stay and the rest turns to zeros; rounding would give 500 and 300",
+  "way.w20": "all 4 numbers are close to 50, so 50 stands for each of them",
+  "way.w21": "all 3 numbers are close to 20, so 20 stands for each of them",
+  "way.w22": "all 4 numbers are close to 80, so 80 stands for each of them",
+  "way.w23": "all 3 numbers are close to 300, so 300 stands for each of them",
+  "way.w24": "all 4 numbers are close to 40, so 40 stands for each of them",
+  "way.w25": "all 3 numbers are close to 70, so 70 stands for each of them",
+  "way.w26": "all 3 numbers are close to 200, so 200 stands for each of them",
+  "way.w27": "all 4 numbers are close to 90, so 90 stands for each of them",
+  "way.w28": "all 3 numbers are close to 60, so 60 stands for each of them",
+  "way.w29": "all 4 numbers are close to 30, so 30 stands for each of them",
+  "way.w30": "7 goes into 140 just 20 times; 153 was not rounded to the nearest ten, it was changed to fit",
+  "way.w31": "6 goes into 180 just 30 times; 185 was not rounded to the nearest ten, it was changed to fit",
+  "way.w32": "8 goes into 240 just 30 times; 259 was not rounded to the nearest ten, it was changed to fit",
+  "way.w33": "9 goes into 360 just 40 times; 343 was not rounded to the nearest ten, it was changed to fit",
+  "way.w34": "4 goes into 120 just 30 times; 131 was not rounded to the nearest ten, it was changed to fit",
+  "way.w35": "7 goes into 280 just 40 times; 293 was not rounded to the nearest ten, it was changed to fit",
+  "way.w36": "6 goes into 420 just 70 times; 437 was not rounded to the nearest ten, it was changed to fit",
+  "way.w37": "8 goes into 560 just 70 times; 571 was not rounded to the nearest ten, it was changed to fit",
+  "way.w38": "3 goes into 270 just 90 times; 281 was not rounded to the nearest ten, it was changed to fit",
+  "way.w39": "9 goes into 180 just 20 times; 205 was not rounded to the nearest ten, it was changed to fit",
+  "safe": "You want to be on the safe side. Which way do you round?",
+  "safe.up": "what you need must not be taken too low",
+  "safe.down": "what you have must not be taken too high",
+  "safe.w0": "if you take the prices too low, you may stand there with too little money",
+  "safe.w1": "if you count too few guests, somebody has no chair",
+  "safe.w2": "if you allow too little time, you miss the train",
+  "safe.w3": "if you take the weights too low, the load may be over the limit",
+  "safe.w4": "if you take the lengths too low, the cloth is too short",
+  "safe.w5": "if you count too few guests, somebody has no cup",
+  "safe.w6": "if you take the wall too small, the paint runs out",
+  "safe.w7": "if you count too few children, somebody has no seat",
+  "safe.w8": "if you take the sides too short, the ribbon does not go round",
+  "safe.w9": "if you take the weights too low, the suitcase may be over 50 pounds",
+  "safe.w10": "if you allow too little time, the show starts before you are done",
+  "safe.w11": "if you take the lengths too short, a shelf may stick out of the car",
+  "safe.w12": "if you take the film too small, it may not fit after all",
+  "safe.w13": "if you take the floor too small, there are too few tiles",
+  "safe.w14": "if you take too little for each dog, the food runs out before the week ends",
+  "safe.w15": "if you take the truck too light, it may be over the limit",
+  "safe.w16": "if you hope for too much, you may not have the money for the ball",
+  "safe.w17": "if you count too many apples, you promise a pie that you cannot bake",
+  "safe.w18": "if you take the time too long, the battery may stop before you are done",
+  "safe.w19": "if you think you have more water than you do, you may run out on the way",
+  "safe.w20": "if you take the ribbon too long, it may not go round after all",
+  "safe.w21": "if you think you have more time than you do, the model stays unfinished",
+  "safe.w22": "if you think there is more tape than there is, it runs out before you are done",
+  "safe.w23": "if you count too many helpers, some of the work is left undone",
+  "safe.w24": "if you think you have more paint than you do, part of the door stays bare",
+  "safe.w25": "if you take the savings too high, you may not be able to pay for the trip",
+  "safe.w26": "if you think there is more gas than there is, the car may stop on the way",
+  "safe.w27": "if you think you have more beans than you do, you promise a soup that you cannot cook",
+  "safe.w28": "if you take the free space too large, some books may not fit",
+  "safe.w29": "if you think there is more food than there is, the bag is empty before the week ends",
+  "safe.w30": "if you think you have more wool than you do, the hat stays unfinished",
+  "safe.w31": "if you take the room too large, somebody has no place for a tent",
+  "way.w40": "347 went to the nearest ten; 6 does not go into 350 with nothing left over",
+  "way.w41": "587 went to the nearest ten; 8 does not go into 590 with nothing left over",
+  "way.w42": "167 went to the nearest ten; 4 does not go into 170 with nothing left over",
+  "way.w43": "48 went to the nearest ten; keeping only the first digit would give 40",
+  "way.w44": "78 went to the nearest ten; keeping only the first digit would give 70",
+  "way.w45": "29 went to the nearest ten; keeping only the first digit would give 20",
+  "way.w46": "the first digit stays and the rest turns to zero; rounding would give 90",
+  "way.w47": "the first digit stays and the rest turns to zero; rounding would give 70",
+  "way.w48": "the first digit stays and the rest turns to zero; rounding would give 40"
+ }
+}

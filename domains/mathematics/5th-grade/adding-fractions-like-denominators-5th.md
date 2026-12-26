@@ -21,15 +21,26 @@ status: validated
 # Adding and Subtracting Fractions with Like Denominators (5th Grade)
 
 ## Core Idea
-Fifth grade extends like-denominator fraction arithmetic to include mixed numbers and regrouping. Adding 3 2/5 + 2 4/5: add the whole numbers (3 + 2 = 5) and the fractions (2/5 + 4/5 = 6/5 = 1 1/5), then combine (5 + 1 1/5 = 6 1/5). Subtracting may require regrouping: 4 1/3 - 1 2/3 requires converting 4 1/3 to 3 4/3 before subtracting. This parallels whole-number borrowing but with fractional units. Fluency with like-denominator operations with mixed numbers is the foundation for unlike-denominator work.
+To add mixed numbers with the same bottom number, add the wholes and add the parts. If the parts make more than one whole, put the new whole with the others: 3 2/5 + 2 4/5 = 5 6/5 = 6 1/5. When you subtract, you may have too few parts. Then open one whole: 4 1/3 is 3 4/3, and taking away 1 2/3 leaves 2 2/3. The bottom number stays, because it only names the size of the parts.
 
 ## How It's Best Learned
-Use visual models (fraction strips or number lines) to show the regrouping: converting a whole into fractional parts. Practice both converting to improper fractions first (simpler algorithm) and working with mixed numbers directly (stronger conceptual understanding). Compare both methods.
+You need an inch ruler that shows eighths, paper, scissors and a pencil. Use blunt scissors, used sitting down.
+
+1. Cut two strips, 2 5/8 and 1 6/8 inches long.
+2. Work out how long they are together. The wholes make 2 + 1 = 3. The parts make 5/8 + 6/8 = 11/8, which is 1 3/8. So you get 4 3/8 inches.
+3. Lay them end to end and measure. Does it fit?
+4. How much longer is the first one? 2 5/8 is 1 13/8. Take away 1 6/8 and you have 7/8 inch. Lay the strips side by side and check.
+5. Try another way and write it all in eighths: 21/8 − 14/8 = 7/8.
+6. Practice opening wholes: 5 1/4 = 4 5/4, and 6 = 5 8/8.
+
+If you are stuck, draw the wholes as bars and cut one of them into parts.
 
 ## Common Misconceptions
-- Not regrouping when the fractional part being subtracted is larger than the fractional part being subtracted from.
-- Subtracting whole numbers and fractions independently without accounting for borrowing (computing 4 1/3 - 1 2/3 as 3 -1/3).
-- Adding or subtracting denominators along with numerators.
+- You may turn the parts around and say 4 1/3 − 1 2/3 is 3 1/3. You have 1 third and need 2, so open a whole.
+- You may open a whole and forget to take it away from the wholes. 4 1/3 is 3 4/3, not 4 4/3.
+- You may stop at 3 − 1/3. That is the right amount, but not finished: one third less than 3 is 2 2/3.
+- You may add the bottom numbers. 2/5 + 4/5 is 6/5, not 6/10, because the parts are still fifths.
+- You may forget the new whole. 5 6/5 is 6 1/5.
 
 ## Questions
 
@@ -37,45 +48,45 @@ Use visual models (fraction strips or number lines) to show the regrouping: conv
 - question: "What is 4 1/3 − 1 2/3?"
   type: multiple-choice
   options:
-    - "3 1/3, because 4 − 1 = 3 and 1 − 2 = 1 (keeping the smaller numerator)"
-    - "2 2/3, by first regrouping 4 1/3 as 3 4/3, then subtracting (3−1) + (4/3−2/3)"
-    - "3 −1/3, because you subtract the fractions and whole numbers separately without regrouping"
-    - "5 3/3, by combining the fractional parts"
+    - "3 1/3: 4 − 1 is 3, and from 1/3 to 2/3 is 1/3"
+    - "2 2/3: 4 1/3 is 3 4/3, and then take away 1 2/3"
+    - "3 2/3: 4 1/3 is 4 4/3, and then take away 1 2/3"
+    - "5 3/3: put the wholes and the parts together"
   answer: 1
-  explanation: "The correct answer is 2 2/3. Since 1/3 < 2/3, you cannot subtract without regrouping. Convert 4 1/3 to 3 4/3 (borrow one whole from the 4 and add 3/3 to the 1/3). Then: (3 − 1) + (4/3 − 2/3) = 2 + 2/3 = 2 2/3. Option C (3 −1/3) reveals the missing step — getting a negative fraction signals that regrouping was required but skipped."
+  explanation: "You have 1 third and need 2, so open one whole: 4 1/3 is 3 4/3. Then 3 − 1 = 2 and 4/3 − 2/3 = 2/3, which makes 2 2/3. Check: 2 2/3 + 1 2/3 = 4 1/3."
 
-- question: "A student computes 5 1/4 − 2 3/4 by subtracting whole numbers (5 − 2 = 3) and fractions (1/4 − 3/4 = −2/4) and writes the answer as 3 −2/4. What should the student have done first?"
+- question: "Somebody works out 5 1/4 − 2 3/4 like this: 5 − 2 = 3, and 1/4 − 3/4 is 2/4 too little, so 3 − 2/4. How does it go on?"
   type: multiple-choice
   options:
-    - "Added the fractions instead of subtracting, then adjusted the sign"
-    - "Subtracted the fractions before subtracting the whole numbers"
-    - "Regrouped 5 1/4 as 4 5/4 before subtracting, because 1/4 < 3/4"
-    - "Converted both numbers to decimals before subtracting"
+    - "It cannot go on: whoever gets too little has to start again"
+    - "Leave out the minus: the answer is 3 2/4"
+    - "3 − 2/4 is 2 2/4, and that is the answer"
+    - "Add the 2/4 to the 5"
   answer: 2
-  explanation: "Because 1/4 < 3/4, you cannot subtract the fractional parts directly without going negative. The fix is to regroup first: borrow one whole from the 5, converting 5 1/4 to 4 5/4 (4 + 4/4 + 1/4 = 4 + 5/4). Now subtract: (4 − 2) + (5/4 − 3/4) = 2 + 2/4 = 2 1/2. This is identical in logic to borrowing in whole-number subtraction — the new unit borrowed is just expressed in fractional form."
+  explanation: "Too little by 2/4 means you take 2/4 from the 3 wholes. That gives 2 2/4, or 2 1/2. Opening a whole first gives the same: 4 5/4 − 2 3/4 = 2 2/4."
 
-- question: "When adding mixed numbers with like denominators results in an improper fraction, you must convert it and add the extra whole to the whole-number sum."
+- question: "You add two mixed numbers with the same bottom number, and the parts come to more than one whole. Then you count the new whole with the other wholes."
   type: true-false
   answer: true
-  explanation: "True. For example, 3 2/5 + 2 4/5: the fraction sum is 2/5 + 4/5 = 6/5, which is improper (greater than one whole). Convert 6/5 = 1 1/5, then add the extra whole to the whole-number sum: 5 + 1 1/5 = 6 1/5. Skipping this step — writing the answer as 5 6/5 — leaves an improper fraction in the fractional part, which is not standard mixed-number form."
+  explanation: "For 3 2/5 + 2 4/5, the wholes make 5 and the parts make 6/5. That is 1 1/5, so there is one more whole: 6 1/5. 5 6/5 is the same amount, but not finished."
 
-- question: "To subtract 3 1/5 − 1 4/5, you can compute 3 − 1 = 2 and 1/5 − 4/5 = −3/5, giving the answer 2 −3/5."
+- question: "3 1/5 − 1 4/5 is 2 3/5, because 3 − 1 = 2 and the difference between 1/5 and 4/5 is 3/5."
   type: true-false
   answer: false
-  explanation: "False. Getting a negative fraction is a signal that regrouping was required but not done. The correct first step is to regroup 3 1/5 as 2 6/5 (borrow one whole: 3 = 2 + 5/5, then 5/5 + 1/5 = 6/5). Now subtract: (2 − 1) + (6/5 − 4/5) = 1 + 2/5 = 1 2/5. A mixed number with a negative fraction is not a valid answer — it is evidence of a missing step."
+  explanation: "You have 1 fifth and need 4, so open one whole: 2 6/5 − 1 4/5 = 1 2/5. You can also see that you are 3 fifths too little: 2 − 3/5 = 1 2/5. Check: 1 2/5 + 1 4/5 = 3 1/5."
 
-- question: "Explain why regrouping is necessary when subtracting 4 1/3 − 1 2/3, and describe what the regrouped form of 4 1/3 looks like."
+- question: "Why do you have to open a whole for 4 1/3 − 1 2/3? What does 4 1/3 look like then?"
   type: short-answer
-  answer: "Regrouping is necessary because the fractional part being subtracted (2/3) is larger than the fractional part you have (1/3). You cannot subtract 2/3 from 1/3 without going negative. To regroup, borrow one whole from the 4: 4 1/3 becomes 3 + 1 1/3 = 3 + 3/3 + 1/3 = 3 4/3. Now you have enough thirds to subtract."
-  explanation: "Regrouping in fraction subtraction mirrors whole-number borrowing: instead of converting 1 ten into 10 ones, you convert 1 whole into fractional parts matching the denominator. For thirds, 1 whole = 3/3. Adding that to the existing 1/3 gives 4/3 — now 4/3 − 2/3 = 2/3 is straightforward. The concept is identical to 42 − 17 requiring borrowing from the tens column; the only difference is that the borrowed unit is denominated in thirds, not tens."
+  answer: "You need 2 thirds and have only 1. So open one whole into 3 thirds. Now you have 3 wholes and 4 thirds, 3 4/3. From that you can take away 1 2/3."
+  explanation: "It is like 42 − 17, where you open a ten into 10 ones. Here you open a whole into thirds, and one whole is 3 thirds. Then 3 − 1 = 2 and 4/3 − 2/3 = 2/3, so the answer is 2 2/3."
 ```
 
 ## Explainer
 
-You already know how to add and subtract fractions with like denominators: keep the denominator, add or subtract the numerators. You also know how to convert between mixed numbers and improper fractions. Fifth grade brings these two skills together because the new challenge — mixed numbers with regrouping — requires both. The denominator rule hasn't changed; what is new is how you handle the whole-number parts and what to do when the fractional pieces don't cooperate.
+You already know how to add and subtract fractions with the same bottom number, the denominator. The bottom number stays, and you add or subtract the top numbers. Now there are whole numbers too, as in 3 2/5. The rule for the parts is the same. What is new is what you do when the parts make more than one whole, or when there are too few of them.
 
-Adding mixed numbers with like denominators starts simply. For 3 2/5 + 2 4/5, add the whole numbers (3 + 2 = 5) and the fractions (2/5 + 4/5 = 6/5) separately, then deal with the result. The fraction sum 6/5 is an **improper fraction** — the numerator exceeds the denominator, which means it is bigger than one whole. Convert it: 6/5 = 1 1/5. Now add the extra whole to your whole-number sum: 5 + 1 1/5 = 6 1/5. This is called **carrying** from the fraction part into the whole number, exactly like carrying in whole-number addition.
+Adding comes first. For 3 2/5 + 2 4/5, add the wholes: 3 + 2 = 5. Then add the parts: 2/5 + 4/5 = 6/5. The top is larger than the bottom, so this is more than one whole. (Such a fraction is called an **improper fraction**.) 6/5 = 1 1/5. Put the new whole with the others: 5 + 1 1/5 = 6 1/5. It is like carrying a ten when you add whole numbers.
 
-Subtraction is trickier because sometimes the fractional part you are subtracting is larger than the fractional part you have. Consider 4 1/3 − 1 2/3. You cannot subtract 2/3 from 1/3 without going negative. This is where **regrouping** (borrowing) comes in — the same concept you used in whole-number subtraction, now applied to fractions. Convert one whole into thirds: 4 1/3 becomes 3 + 1 1/3, and 1 1/3 = 4/3. So 4 1/3 = 3 4/3. Now subtract: (3 − 1) + (4/3 − 2/3) = 2 + 2/3 = 2 2/3. If you forget to regroup, you might compute 4 − 1 = 3 and 1/3 − 2/3 = −1/3, producing the nonsensical answer 3 − 1/3, which reveals the missing step.
+Subtraction is trickier because you may have too few parts. Look at 4 1/3 − 1 2/3. One third is there, and two are needed. So open one whole: 4 1/3 = 3 4/3. Now subtract: 3 − 1 = 2 and 4/3 − 2/3 = 2/3, so the answer is 2 2/3. Some people go another way: 4 − 1 = 3, and they are one third too little, so 3 − 1/3. That is right too, but go on to 2 2/3. The real slip is to turn the parts around and write 3 1/3.
 
-An alternative that some students find cleaner: convert both mixed numbers to improper fractions first, then subtract, then convert back. 4 1/3 = 13/3 and 1 2/3 = 5/3, so 13/3 − 5/3 = 8/3 = 2 2/3. Same answer, different path. Both methods are valid; the regrouping method builds deeper understanding of the structure of mixed numbers, while the improper-fraction method is a reliable algorithm. Mastering both — and knowing when each is convenient — is the goal before you move on to unlike denominators, where finding a common denominator adds a new layer of complexity.
+There is a second way: turn both into one fraction first. 4 1/3 = 13/3 and 1 2/3 = 5/3. Then 13/3 − 5/3 = 8/3 = 2 2/3. You get the same answer. Opening a whole helps you see how mixed numbers work, and the second way is quick and sure. Try both.

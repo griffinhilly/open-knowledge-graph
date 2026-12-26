@@ -20,39 +20,50 @@ status: validated
 # Volume of Rectangular Prisms
 
 ## Core Idea
-Volume measures the amount of three-dimensional space a solid occupies, expressed in cubic units (cubic inches, cubic centimeters, etc.). For a rectangular prism (box shape), volume = length x width x height. This can be understood as stacking layers: the area of the base (length x width) gives the number of unit cubes in one layer, and the height tells how many layers are stacked. Volume extends the area concept into three dimensions. It is the first measurement students encounter that requires three multiplied dimensions, introducing them to cubic units and three-dimensional reasoning.
+Volume tells how much space a box holds, counted in little cubes. The bottom layer has length times width cubes, and the height tells how many layers there are. So volume is length × width × height, and the answer is in cubic units. A box holds as much when you turn it on another side.
 
 ## How It's Best Learned
-Build rectangular prisms from unit cubes and count the cubes. Count by layers: "How many cubes in the bottom layer? How many layers?" Connect to the formula: base area times height. Practice with different orientations (any face can be the "base"). Use real-world contexts: filling boxes, calculating aquarium capacity, packing shipping containers.
+1. Lay a bottom layer with cubes, or draw it. 4 rows of 3 are 12.
+2. Stack layers. 2 layers are 24 and 5 layers are 60, so that is 4 × 3 × 5.
+3. Measure the inside of an empty box, long, wide and high, to the nearest whole centimeter. Multiply.
+4. Turn the box on another side and work it out again. The number stays.
+5. Go backward. A box holds 60 cubic cm and its bottom is 4 cm by 3 cm. How high is it? 60 ÷ 12 = 5 cm.
+6. Fold boxes from sheets of 20 cm by 14 cm. Cut a square out of each corner and fold up the sides. Which size of square gives the largest box?
+
+Use blunt scissors, sitting down. Small cubes are a choking risk for a child under 3 or one who mouths things.
+
+If you are stuck, ask how many cubes lie in the bottom layer, then how many layers there are.
 
 ## Common Misconceptions
-- Confusing volume with area (using only two dimensions).
-- Confusing volume with surface area.
-- Using the wrong units (square units instead of cubic units).
-- Not recognizing that the same prism can be described with different length/width/height assignments (the volume is the same regardless).
+- You stop at the bottom. 30 × 20 is only one layer, so multiply by the height too.
+- You add the three lengths. 4 + 3 + 5 = 12, but one layer alone has 12 cubes.
+- You count the squares on the outside. That is the paper to wrap the box. Count the cubes that fill it.
+- You write square cm. A space filled with cubes needs cubic cm.
+- You think a box standing up holds more than the same box lying down. Nothing went in or out when you turned it.
+- You think sides twice as long hold twice as much. Work it out: it is eight times as much.
 
 ## Questions
 
 ```yaml
-- question: "A fish tank is 30 cm long, 15 cm wide, and 20 cm tall. A student calculates '30 × 15 = 450 square centimeters' as the volume. What is wrong?"
+- question: "A fish tank is 30 cm long, 15 cm wide and 20 cm high. Mia writes: 30 × 15 = 450 square cm. What is wrong?"
   type: multiple-choice
   options:
-    - "The student multiplied instead of adding the dimensions"
-    - "The student calculated the area of the base but forgot to include the height, and used square units instead of cubic units"
-    - "The student should have used 20 cm as the base, not 30 × 15"
-    - "The answer is correct — 450 is the right number, just mislabeled"
+    - "She should have added the three lengths"
+    - "She left out the height; that is only the bottom"
+    - "She must take 20 cm by 15 cm for the bottom of the tank"
+    - "Nothing; 450 is right, only the unit is wrong"
   answer: 1
-  explanation: "Volume requires all three dimensions: 30 × 15 × 20 = 9,000 cubic centimeters. The student found the area of the base (the bottom face) but stopped there — missing the third dimension entirely. The unit error is a reliable diagnostic: 'square centimeters' signals a 2D calculation. Volume is always in cubic units because three lengths are multiplied together."
+  explanation: "450 square cm is the bottom. There are 20 layers, each 1 cm high: 450 × 20 is 9,000 cubic cm."
 
-- question: "A rectangular prism is 4 cm × 6 cm × 5 cm. If you turn it on its side so that the 6 × 5 face becomes the new base, what is the volume?"
+- question: "A box is 4 cm by 6 cm by 5 cm. You turn it so that the side of 6 cm by 5 cm is the bottom. What is its volume now?"
   type: multiple-choice
   options:
-    - "30 cubic centimeters — just the new base area"
-    - "60 cubic centimeters — base times the shortest dimension only"
-    - "120 cubic centimeters — the same as before, because multiplication is commutative"
-    - "The volume changes depending on which face you call the base"
-  answer: 2
-  explanation: "Volume = l × w × h = 4 × 6 × 5 = 120 cm³ regardless of orientation. Because multiplication is commutative and associative, the order of the three factors doesn't matter. Physically, this makes sense: turning a box on its side doesn't change how much it holds. A student who thinks orientation changes the volume is treating the formula as rigid rather than understanding it as three factors multiplied in any order."
+    - "30 cubic cm, the new bottom"
+    - "120 cubic cm, the same as it was before"
+    - "150 cubic cm, since the bottom is larger now"
+    - "60 cubic cm, since it is not as high now"
+  answer: 1
+  explanation: "6 × 5 is 30 for the new bottom, and the box is 4 cm high now: 30 × 4 = 120 cubic cm. Before it was 24 × 5, also 120."
 
 - question: "A rectangular box with dimensions 3 in × 4 in × 5 in contains exactly 60 unit cubes (each 1 inch × 1 inch × 1 inch) packed inside with no gaps."
   type: true-false
@@ -72,10 +83,14 @@ Build rectangular prisms from unit cubes and count the cubes. Count by layers: "
 
 ## Explainer
 
-You already understand area: the number of unit squares that tile a flat surface. Volume extends that idea into a third dimension. Instead of counting unit squares covering a flat face, you count **unit cubes** filling a three-dimensional solid. The unit cube — a cube with side length 1 — is to volume what the unit square is to area.
+Volume tells how much space a box holds. You count it in little cubes. A cube with sides of 1 cm is 1 cubic cm, also written 1 cm³.
 
-Imagine filling a rectangular box with small 1-centimeter cubes. Start with the bottom layer: it's just a rectangle, so the number of cubes in it is length × width — the area of the base. Now stack more layers on top. Each layer has the same number of cubes, and you need as many layers as the height. So the total number of cubes is (length × width) × height, which is the volume formula: **V = l × w × h**. Every cubic unit in the box can be accounted for by this repeated-layer reasoning.
+Picture a box that is 4 cm long, 3 cm wide and 2 cm high. First fill the bottom. It takes 3 rows of 4 cubes, so 12 cubes. That is one layer. The box is 2 cm high, so there are 2 layers. 12 × 2 = 24 cubic cm.
 
-Because the formula is just three dimensions multiplied together, you can choose any face as the "base" and get the same answer. A box that is 4 cm × 3 cm × 2 cm has volume 24 cubic centimeters whether you think of it as a 4×3 base stacked 2 layers high, or a 4×2 base stacked 3 layers high, or a 3×2 base stacked 4 layers high. Multiplication is commutative — order doesn't change the product. This is why the same physical box gives the same volume regardless of how you orient it.
+So the volume is the bottom layer, taken as many times as there are layers. That is length times width times height.
 
-The unit is crucial: volume is always measured in **cubic units** — cubic centimeters (cm³), cubic inches (in³), cubic feet (ft³). The exponent 3 reflects the three dimensions being multiplied. Area uses square units (exponent 2); volume uses cubic units (exponent 3). If you find yourself writing square units for a volume problem, that's a signal you may have forgotten one dimension — a very common error. Always check: did I use all three dimensions?
+You can put the box on another side. Then the bottom is 4 cm by 2 cm, which is 8 cubes, and there are 3 layers: 24 cubic cm. Or the bottom is 3 cm by 2 cm, which is 6 cubes, and there are 4 layers: 24 cubic cm again.
+
+Area is counted in square units. Volume is counted in cubic units. Always check: did you use all three lengths?
+
+You can go back too. A box holds 60 cubic cm, and its bottom is 4 cm by 3 cm. One layer has 12 cubes. 60 ÷ 12 = 5 layers, so the box is 5 cm high.

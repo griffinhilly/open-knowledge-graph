@@ -1,0 +1,646 @@
+{
+ "topic": "equivalent-fractions-intro-3rd",
+ "understand": {
+  "names": "one amount can have many names: 1/2, 2/4, 3/6",
+  "why": "cutting every part in two gives twice as many parts, each half as large; the amount stays",
+  "line": "equal fractions lie on the same point of a number line",
+  "test": "it is one half when the top is half of the bottom"
+ },
+ "can": {
+  "find": {
+   "claim": "produce",
+   "does": "finds the missing number in two small equal fractions"
+  },
+  "family": {
+   "claim": "recognize",
+   "does": "finds other names of 1/2, 1/3 and 1/4"
+  },
+  "box": {
+   "claim": "explain",
+   "does": "sees one amount in several ways"
+  },
+  "coins": {
+   "claim": "transfer",
+   "does": "finds equal parts of a dollar in coins"
+  }
+ },
+ "errors": {
+  "misses-equal-ones": {
+   "looks": "calls two equal amounts different",
+   "suggests": "may go by the look of the numbers",
+   "next": "work out both and write them side by side"
+  },
+  "adds-to-both": {
+   "looks": "writes 2/4 for 1/3, or takes 2/5 for a name of 1/2",
+   "suggests": "may add the same or a like number to top and bottom",
+   "next": "draw both: do they reach equally far?"
+  },
+  "keeps-the-top": {
+   "looks": "leaves the top number as it was",
+   "suggests": "may change one number only",
+   "next": "ask: every part was cut; were the colored ones cut too?"
+  },
+  "gives-the-step": {
+   "looks": "types the number to multiply by",
+   "suggests": "took the first step of two",
+   "next": "now use that number on the top as well"
+  },
+  "takes-another-family": {
+   "looks": "mixes up the names of 1/2, 1/3 and 1/4",
+   "suggests": "may not compare top and bottom",
+   "next": "ask: how many times does the top fit into the bottom?"
+  },
+  "looks-at-one-number": {
+   "looks": "sees a 3 or a 4 below and takes 2/3 for 1/3",
+   "suggests": "may read the bottom number only",
+   "next": "say both numbers aloud"
+  },
+  "close-but-not-equal": {
+   "looks": "takes a fraction close to it for the same",
+   "suggests": "may go by the eye",
+   "next": "ask: how many times exactly does the top fit into the bottom?"
+  },
+  "counts-the-missing-parts": {
+   "looks": "takes 4/6 for 1/3",
+   "suggests": "may see the part that is missing",
+   "next": "ask: how much is colored, and how much is left?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "same-amount-new-parts",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "fracSame",
+   "params": {
+    "max": 16,
+    "by": [
+     2,
+     3
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "another-name-for",
+   "can": "family",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "family",
+    "groups": {
+     "half": "1/2",
+     "third": "1/3",
+     "fourth": "1/4",
+     "none": "none of these"
+    },
+    "items": [
+     {
+      "t": "2/4",
+      "g": "half",
+      "e": {
+       "third": "takes-another-family",
+       "fourth": "takes-another-family",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "3/6",
+      "g": "half",
+      "e": {
+       "third": "takes-another-family",
+       "fourth": "takes-another-family",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "4/8",
+      "g": "half",
+      "e": {
+       "third": "takes-another-family",
+       "fourth": "takes-another-family",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "5/10",
+      "g": "half",
+      "e": {
+       "third": "takes-another-family",
+       "fourth": "takes-another-family",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "6/12",
+      "g": "half",
+      "e": {
+       "third": "takes-another-family",
+       "fourth": "takes-another-family",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "7/14",
+      "g": "half",
+      "e": {
+       "third": "takes-another-family",
+       "fourth": "takes-another-family",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "8/16",
+      "g": "half",
+      "e": {
+       "third": "takes-another-family",
+       "fourth": "takes-another-family",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "9/18",
+      "g": "half",
+      "e": {
+       "third": "takes-another-family",
+       "fourth": "takes-another-family",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "10/20",
+      "g": "half",
+      "e": {
+       "third": "takes-another-family",
+       "fourth": "takes-another-family",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "11/22",
+      "g": "half",
+      "e": {
+       "third": "takes-another-family",
+       "fourth": "takes-another-family",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "2/6",
+      "g": "third",
+      "e": {
+       "half": "takes-another-family",
+       "fourth": "takes-another-family",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "3/9",
+      "g": "third",
+      "e": {
+       "half": "takes-another-family",
+       "fourth": "takes-another-family",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "4/12",
+      "g": "third",
+      "e": {
+       "half": "takes-another-family",
+       "fourth": "takes-another-family",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "5/15",
+      "g": "third",
+      "e": {
+       "half": "takes-another-family",
+       "fourth": "takes-another-family",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "6/18",
+      "g": "third",
+      "e": {
+       "half": "takes-another-family",
+       "fourth": "takes-another-family",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "7/21",
+      "g": "third",
+      "e": {
+       "half": "takes-another-family",
+       "fourth": "takes-another-family",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "8/24",
+      "g": "third",
+      "e": {
+       "half": "takes-another-family",
+       "fourth": "takes-another-family",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "9/27",
+      "g": "third",
+      "e": {
+       "half": "takes-another-family",
+       "fourth": "takes-another-family",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "10/30",
+      "g": "third",
+      "e": {
+       "half": "takes-another-family",
+       "fourth": "takes-another-family",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "11/33",
+      "g": "third",
+      "e": {
+       "half": "takes-another-family",
+       "fourth": "takes-another-family",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "2/8",
+      "g": "fourth",
+      "e": {
+       "half": "takes-another-family",
+       "third": "takes-another-family",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "3/12",
+      "g": "fourth",
+      "e": {
+       "half": "takes-another-family",
+       "third": "takes-another-family",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "4/16",
+      "g": "fourth",
+      "e": {
+       "half": "takes-another-family",
+       "third": "takes-another-family",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "5/20",
+      "g": "fourth",
+      "e": {
+       "half": "takes-another-family",
+       "third": "takes-another-family",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "6/24",
+      "g": "fourth",
+      "e": {
+       "half": "takes-another-family",
+       "third": "takes-another-family",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "7/28",
+      "g": "fourth",
+      "e": {
+       "half": "takes-another-family",
+       "third": "takes-another-family",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "8/32",
+      "g": "fourth",
+      "e": {
+       "half": "takes-another-family",
+       "third": "takes-another-family",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "9/36",
+      "g": "fourth",
+      "e": {
+       "half": "takes-another-family",
+       "third": "takes-another-family",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "10/40",
+      "g": "fourth",
+      "e": {
+       "half": "takes-another-family",
+       "third": "takes-another-family",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "11/44",
+      "g": "fourth",
+      "e": {
+       "half": "takes-another-family",
+       "third": "takes-another-family",
+       "none": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "2/3",
+      "g": "none",
+      "e": {
+       "half": "takes-another-family",
+       "third": "looks-at-one-number",
+       "fourth": "takes-another-family"
+      }
+     },
+     {
+      "t": "3/4",
+      "g": "none",
+      "e": {
+       "half": "takes-another-family",
+       "third": "takes-another-family",
+       "fourth": "looks-at-one-number"
+      }
+     },
+     {
+      "t": "2/5",
+      "g": "none",
+      "e": {
+       "half": "adds-to-both",
+       "third": "takes-another-family",
+       "fourth": "takes-another-family"
+      }
+     },
+     {
+      "t": "3/8",
+      "g": "none",
+      "e": {
+       "half": "close-but-not-equal",
+       "third": "takes-another-family",
+       "fourth": "takes-another-family"
+      }
+     },
+     {
+      "t": "5/12",
+      "g": "none",
+      "e": {
+       "half": "close-but-not-equal",
+       "third": "takes-another-family",
+       "fourth": "takes-another-family"
+      }
+     },
+     {
+      "t": "4/6",
+      "g": "none",
+      "e": {
+       "half": "takes-another-family",
+       "third": "counts-the-missing-parts",
+       "fourth": "takes-another-family"
+      }
+     },
+     {
+      "t": "6/8",
+      "g": "none",
+      "e": {
+       "half": "takes-another-family",
+       "third": "takes-another-family",
+       "fourth": "counts-the-missing-parts"
+      }
+     },
+     {
+      "t": "3/10",
+      "g": "none",
+      "e": {
+       "half": "takes-another-family",
+       "third": "close-but-not-equal",
+       "fourth": "takes-another-family"
+      }
+     },
+     {
+      "t": "2/10",
+      "g": "none",
+      "e": {
+       "half": "takes-another-family",
+       "third": "takes-another-family",
+       "fourth": "close-but-not-equal"
+      }
+     },
+     {
+      "t": "5/8",
+      "g": "none",
+      "e": {
+       "half": "close-but-not-equal",
+       "third": "takes-another-family",
+       "fourth": "takes-another-family"
+      }
+     },
+     {
+      "t": "3/7",
+      "g": "none",
+      "e": {
+       "half": "close-but-not-equal",
+       "third": "takes-another-family",
+       "fourth": "takes-another-family"
+      }
+     },
+     {
+      "t": "4/10",
+      "g": "none",
+      "e": {
+       "half": "close-but-not-equal",
+       "third": "takes-another-family",
+       "fourth": "takes-another-family"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "box-of-twelve",
+   "can": "box",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "6",
+      "names": "6/12, or 1/2 if you see two halves of the box, 3/6 if you see pairs, or 2/4 if you see groups of 3",
+      "g": "pairs"
+     },
+     {
+      "k": "4",
+      "names": "4/12, or 1/3 if you see three groups of 4, or 2/6 if you see pairs",
+      "g": "pairs"
+     },
+     {
+      "k": "3",
+      "names": "3/12, or 1/4 if you see four groups of 3",
+      "g": "groups of 3"
+     },
+     {
+      "k": "8",
+      "names": "8/12, or 2/3 if you see three groups of 4, or 4/6 if you see pairs",
+      "g": "pairs"
+     },
+     {
+      "k": "9",
+      "names": "9/12, or 3/4 if you see four groups of 3",
+      "g": "groups of 3"
+     }
+    ]
+   },
+   "materials": "paper and pencil | 12 counters, all the same",
+   "setup": "draw a box with 12 places, 2 rows of 6 | your child puts counters on {k} of the places, any way they like",
+   "ask": "ask: what part of the box is full? | then: can you move the counters so that one sees another name for it at once? | ask: did the amount change? | answers: {names}",
+   "watch": [
+    {
+     "see": "moves the counters into whole rows or blocks and gives a new name",
+     "means": "may see equal groups inside the twelve",
+     "next": "ask: is there still another name?"
+    },
+    {
+     "see": "gives {k}/12 only",
+     "means": "right, one name",
+     "next": "draw lines around {g}; how many {g} are there, and how many are full?"
+    },
+    {
+     "see": "says the part grew because the numbers are larger",
+     "means": "may read the two numbers alone",
+     "next": "ask: did we add a counter?"
+    },
+    {
+     "see": "puts the counters down with no order",
+     "means": "fine, it is the same part",
+     "next": "ask: how could you move them so that it is easy to see?"
+    }
+   ],
+   "safety": "counters: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "half-a-dollar",
+   "can": "coins",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "1/2",
+      "coin": "quarters",
+      "n": "2",
+      "d": "4",
+      "c": "50",
+      "more": "dimes: 5/10; nickels: 10/20"
+     },
+     {
+      "f": "1/4",
+      "coin": "nickels",
+      "n": "5",
+      "d": "20",
+      "c": "25",
+      "more": "quarters: 1/4; dimes do not come out even"
+     },
+     {
+      "f": "3/4",
+      "coin": "nickels",
+      "n": "15",
+      "d": "20",
+      "c": "75",
+      "more": "quarters: 3/4; dimes do not come out even"
+     },
+     {
+      "f": "1/5",
+      "coin": "dimes",
+      "n": "2",
+      "d": "10",
+      "c": "20",
+      "more": "nickels: 4/20; quarters do not come out even"
+     },
+     {
+      "f": "1/10",
+      "coin": "nickels",
+      "n": "2",
+      "d": "20",
+      "c": "10",
+      "more": "dimes: 1/10; quarters do not come out even"
+     }
+    ]
+   },
+   "materials": "coins, or circles drawn on paper with 25, 10 or 5 inside",
+   "setup": "remind each other: a dollar is 100 cents",
+   "ask": "say: how much is {f} of a dollar? | then: lay it in {coin} only | ask: how many {coin} make a whole dollar? so what part of the dollar is this, counted in {coin}? | answer: {c} cents, {n}/{d} | then: try the other coins | {more}",
+   "watch": [
+    {
+     "see": "writes a new fraction for each kind of coin and says it is the same money",
+     "means": "may see many names for one amount",
+     "next": "ask: and in pennies?"
+    },
+    {
+     "see": "counts the coins and forgets how many make a dollar",
+     "means": "half the way",
+     "next": "ask: {n} out of how many?"
+    },
+    {
+     "see": "thinks more coins are more money",
+     "means": "may count things and not their worth",
+     "next": "lay both piles down and count the cents"
+    },
+    {
+     "see": "uses other money at home",
+     "means": "just as good",
+     "next": "take one whole note or coin and what it can be changed into"
+    }
+   ],
+   "safety": "coins: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "larger numbers, 4/6 and 6/9": "equivalent-fractions",
+  "the same point on a line": "fractions-on-number-line-comparison-3rd"
+ },
+ "sources": [
+  "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2013.00715/full"
+ ],
+ "lines": {
+  "family": "Which of these is it another name for?",
+  "family.half": "the bottom number is 2 times the top number",
+  "family.third": "the bottom number is 3 times the top number",
+  "family.fourth": "the bottom number is 4 times the top number",
+  "family.none": "the bottom number is not exactly 2, 3 or 4 times the top number"
+ }
+}

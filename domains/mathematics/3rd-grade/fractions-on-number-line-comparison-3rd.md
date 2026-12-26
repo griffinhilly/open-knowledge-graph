@@ -21,10 +21,19 @@ status: validated
 # Fractions on a Number Line and Comparison
 
 ## Core Idea
-A number line shows fractions as distances from 0. Fractions to the right are greater. Number lines help students see that 1/2 = 2/4 and that fractions can be compared by position.
+On a number line, a fraction tells how far it is from 0. Farther to the right means more, so 3/4 is more than 1/2. Two fractions on the same point are equal, such as 1/2 = 2/4. Two lines under each other work too, if 0 and 1 are equally far apart on both.
 
 ## How It's Best Learned
-On one number line from 0 to 1, mark fourths above the line and halves below it, using a ruler so the spacing is even. The learner labels each mark, notices that 1/2 and 2/4 fall on the same point, then says which of 1/4 and 3/4 is farther right. Repeat on a new line with thirds above and sixths below.
+You need a ruler, paper and a pencil.
+
+1. Draw two lines 12 centimeters long, one just under the other. Put 0 under 0 and 1 under 1.
+2. Split the upper one into fourths, 3 centimeters each. Split the lower one into thirds, 4 centimeters each.
+3. Find 3/4 and 2/3. They are at 9 and 8 centimeters. 3/4 is a little farther right, so it is more.
+4. Split the lower line once more, into sixths. Which points lie just under each other? 1/2 and 3/6 do.
+5. In your mind, cut the line into four equal stretches. In which one does 5/8 lie? It is between 2/4 and 3/4.
+6. Draw a line that is only 6 centimeters long from 0 to 1. Look why you cannot compare with it.
+
+If you are stuck, hold a ruler straight up and down through both lines. Which mark comes first?
 
 ## Common Misconceptions
 - 1/8 is greater than 1/3 because 8 is greater than 3. (More equal parts makes each part shorter, so 1/8 lies closer to 0 than 1/3 does.)
@@ -34,15 +43,15 @@ On one number line from 0 to 1, mark fourths above the line and halves below it,
 ## Questions
 
 ```yaml
-- question: "A student compares 1/8 and 1/3. Since 8 is greater than 3, the student concludes that 1/8 is greater than 1/3. What is wrong with this reasoning?"
+- question: "Somebody says: 1/8 lies to the right of 1/3, because 8 is more than 3. What is wrong?"
   type: multiple-choice
   options:
-    - "Fractions with 1 in the numerator cannot be compared directly"
-    - "A larger denominator means the whole is divided into more pieces, making each piece smaller — so 1/8 is actually less than 1/3"
-    - "Both fractions equal 1, so they are the same size"
-    - "You need to find a common denominator before any comparison is possible"
+    - "Fractions with a 1 on top have no place on the line at all"
+    - "Eighths are shorter steps, so 1/8 lies closer to 0"
+    - "Both lie at 1, because both have a 1 on top of them"
+    - "Nothing"
   answer: 1
-  explanation: "The denominator tells you how many equal pieces the whole is cut into — the more pieces, the smaller each one. Dividing a pizza into 8 slices gives you smaller slices than dividing it into 3. So 1/8 (one of eight small slices) is much less than 1/3 (one of three large slices). This is the key counterintuitive insight about unit fractions: larger denominator means smaller value, because the whole is being divided into more (therefore tinier) parts."
+  explanation: "Eight equal steps from 0 to 1 are shorter than three. One short step from 0 is less than one long one."
 
 - question: "On a number line from 0 to 1, the fractions 1/2 and 2/4 land on the exact same point. What does this tell you?"
   type: multiple-choice
@@ -52,30 +61,38 @@ On one number line from 0 to 1, mark fourths above the line and halves below it,
     - "1/2 and 2/4 are equivalent fractions that represent the same amount"
     - "Fractions should only be compared on separate number lines to avoid confusion"
   answer: 2
-  explanation: "Two fractions that land on the same point on the number line must represent the same distance from 0 — and therefore the same amount. This is the definition of equivalent fractions: different-looking symbols that name the same position. The number line makes equivalence visible in a way that symbols alone often don't: 1/2 and 2/4 really do occupy the same location because half of one whole is the same as two-fourths of one whole."
+  explanation: "Both are equally far from 0, so they are the same number with two names. Such fractions are called equivalent. One of two equal steps is as long as two of four."
 
 - question: "On a number line, a fraction that appears further to the right always represents a greater value than a fraction appearing to the left."
   type: true-false
   answer: true
-  explanation: "True. This is the same rule that applies to whole numbers on a number line, extended to fractions. Position encodes magnitude: the further right, the closer to 1 (and beyond), the greater the value. This is why the number line is such a powerful tool for comparing fractions — you can read relative size directly from position without any additional calculation."
+  explanation: "It works as with whole numbers: farther right means more. So 3/4 is more than 1/2, because it lies farther from 0."
 
-- question: "You can directly compare 2/3 and 3/4 by placing 2/3 on a number line divided into thirds and 3/4 on a separate number line divided into fourths, then comparing their positions."
+- question: "One line is 10 centimeters long from 0 to 1, another 20. On them you can see which is more, 1/2 or 3/4, by looking which mark is farther from its 0."
   type: true-false
   answer: false
-  explanation: "False. Fractions are only directly comparable when they are measured against the same whole and on the same number line. If one line shows thirds and another shows fourths, the two lines may be different lengths or their segments may not align — positions on different lines cannot be reliably compared. Both fractions must appear on the same number line (divided to show both thirds and fourths, or converted to a common denominator) to compare meaningfully."
+  explanation: "Put 1/2 on the long line and 3/4 on the short one. They are at 10 and 7 1/2 centimeters, yet 3/4 is more. Draw both lines equally long, one under the other, and it works."
 
-- question: "Why does a fraction with a larger denominator (like 1/8) represent a smaller amount than a fraction with a smaller denominator (like 1/4), even though 8 > 4?"
+- question: "8 is more than 4. Why is 1/8 less than 1/4?"
   type: short-answer
-  answer: "The denominator tells you how many equal parts the whole is divided into. More parts means smaller parts — just like cutting a pizza into 8 slices gives you smaller slices than cutting it into 4. When the numerator is 1, you get exactly one of those parts, so 1/8 (one small part) is less than 1/4 (one larger part)."
-  explanation: "This is one of the most important counterintuitive insights in elementary fraction work. Students naturally apply whole-number logic ('bigger number = bigger value'), but denominators work inversely: the denominator counts divisions of the whole, and more divisions produce smaller pieces. On a number line, you can see this directly — the tick marks for eighths are packed more closely together than the tick marks for fourths, so each eighth-interval is physically shorter."
+  answer: "The bottom number tells how many equal steps there are from 0 to 1. With 8 steps, each one is shorter than with 4. One short step is less than one long step, so 1/8 is less than 1/4."
+  explanation: "More steps from 0 to 1 means shorter steps. The marks for eighths are closer together than the marks for fourths."
 ```
 
 ## Explainer
 
-You already know how to place fractions on a number line: divide the segment from 0 to 1 into equal parts, then count parts from the left. A fraction like 3/4 sits three-quarters of the way from 0 to 1. The number line brings something powerful that fraction circles alone cannot provide: **position encodes size**. Whatever is further to the right is greater. This is the same rule you've used for whole numbers, and it works for fractions too.
+On a number line, every number has its own place. The number farther to the right is more. That is true for fractions too.
 
-To compare two fractions using a number line, you just need to see which fraction is further from 0. Because 3/4 sits to the right of 1/2, you can read directly that 3/4 > 1/2 — no additional reasoning required. The number line also makes visible something that can be hard to see from symbols alone: 1/2 and 2/4 land on exactly the same point. Two fractions that occupy the same position on the number line must be equal — that's the foundation of **equivalent fractions**.
+Split the way from 0 to 1 into 4 equal steps. Then 1/4, 2/4 and 3/4 are one, two and three steps from 0. The fraction 3/4 lies farther right than 2/4, so it is more.
 
-The key to comparing fractions on a number line is that both fractions must be measured against the same-sized whole. You can only directly compare 3/4 and 2/4 on a number line whose segment from 0 to 1 is divided into fourths. If one line is divided into fourths and another into thirds, comparing positions across the two diagrams will give misleading results. This is why mathematicians insist that fractions are only comparable when they share the same whole.
+Now split the same way into 2 steps. The point 1/2 falls right on the point of 2/4. It is one point with two names, so it is the same number.
 
-Comparing unit fractions — fractions with numerator 1 — reveals a counterintuitive pattern: 1/4 is smaller than 1/2, even though 4 is bigger than 2. On a number line, dividing the same segment into more pieces makes each piece shorter, so 1/4 reaches only a quarter of the way to 1 while 1/2 reaches halfway. The bigger the denominator, the more the whole is sliced up, and the shorter each slice. Seeing this directly on the number line — the slices literally shrinking as you divide into more parts — is the clearest way to build lasting intuition for why larger denominators mean smaller pieces.
+What about thirds and fourths? Draw two lines, one under the other. Put 0 under 0 and 1 under 1. Make each line 12 centimeters long. On one line, 2/3 is at 8 centimeters. On the other, 3/4 is at 9 centimeters. So 3/4 is more.
+
+This works only if both lines are equally long from 0 to 1.
+
+Now look at fractions with a 1 on top. If you cut the same way into more steps, each step is shorter. So 1/8 lies closer to 0 than 1/3 does, even though 8 is more than 3.
+
+A quick look can help you. Ask yourself where the fraction is. Is it closer to 0, to 1/2 or to 1?
+
+Fractions can lie past 1 too. The fraction 5/4 is one step of a fourth past 1.

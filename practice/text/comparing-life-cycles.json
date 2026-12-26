@@ -1,0 +1,198 @@
+{
+ "title": "Comparing life cycles",
+ "intro": "Your child is learning what all life cycles share and how they differ, such as how a living thing begins, how long it takes to grow up and how many young it has.",
+ "errors": {
+  "sees-only-one": {
+   "means": "Your child may stop at the first one that fits.",
+   "next": "Ask, \"And the other one? Check it as well.\""
+  },
+  "thinks-both-must-share-it": {
+   "means": "Your child may be going by what most animals do.",
+   "next": "Say, \"Tell me how the second one does it.\""
+  },
+  "mixes-first-and-second": {
+   "means": "Your child may lose sight of the order of the names.",
+   "next": "Read the two names aloud again."
+  },
+  "thinks-only-birds-lay-eggs": {
+   "means": "Your child may take eggs for a sign of birds, since the best-known eggs are those of hens.",
+   "next": "Ask, \"Where do young turtles come from?\""
+  },
+  "thinks-longer-is-better": {
+   "means": "Your child may take a long life for a better one, since long sounds like winning.",
+   "next": "Ask, \"Which kind is there more of, flies or tortoises?\""
+  },
+  "thinks-every-young-grows-up": {
+   "means": "Your child may not think of the young that are eaten.",
+   "next": "Ask, \"What would the sea look like then?\""
+  },
+  "thinks-plants-have-none": {
+   "means": "Your child may leave plants out, since life cycles are mostly shown with animals.",
+   "next": "Ask, \"Where did the bean plant come from, and what will it leave?\""
+  },
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Read it aloud together and say what makes it belong there."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may be starting from the end, or may have read the question the other way round.",
+   "next": "Ask, \"Where does the question begin?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the steps and not yet what leads to what. With three steps this can also be a guess.",
+   "next": "Tell the steps as a short story and listen for what cannot come yet."
+  },
+  "picks-an-odd-reason": {
+   "means": "Your child may not link the part and its job yet.",
+   "next": "Ask, \"What would go wrong without it?\""
+  }
+ },
+ "tasks": {
+  "true-of-which": {
+   "title": "True of which?",
+   "about": "This checks whether your child can say what is true of both living things, or only of one."
+  },
+  "fast-to-slow": {
+   "title": "Fast to slow",
+   "about": "This checks whether your child can put kinds in order by time or by number of young."
+  },
+  "why-so-different": {
+   "title": "Why so different?",
+   "about": "This checks whether your child can give the reason for a difference."
+  },
+  "twenty-questions": {
+   "title": "Guess the living thing",
+   "materials": "Paper and a pencil for notes.",
+   "setup": "Keep this to yourself: you are {pick}. Its life cycle: {facts}.",
+   "say": "Say, \"I am a living thing. Find out which. I answer yes or no.\" Only the life cycle counts: how it begins, changes, how long it takes, how many young, who cares for them. After five questions ask, \"What have you ruled out?\" After the guess ask, \"Who would have fooled us?\" For example, {near}. Ask, \"Which one question splits the two?\" Then swap.",
+   "watch": [
+    {
+     "see": "Asks questions that rule out about half.",
+     "means": "Your child may see what splits a group well.",
+     "next": "Ask, \"Which question did the most work?\""
+    },
+    {
+     "see": "Guesses names from the start.",
+     "means": "Guessing is fun, but slow.",
+     "next": "Say, \"A guess costs two questions.\""
+    },
+    {
+     "see": "Asks whether it is a bird as soon as there are eggs.",
+     "means": "Your child may think that only birds lay eggs.",
+     "next": "Ask, \"Who else lays eggs?\""
+    },
+    {
+     "see": "Asks something you cannot answer.",
+     "means": "That happens to everybody.",
+     "next": "Say so, and look it up together."
+    }
+   ],
+   "safety": "This is talk and paper only.",
+   "values": {
+    "egg in jelly; tadpole with gills; changes shape; lays many eggs; most kinds give no care": "it begins as an egg in jelly, is a tadpole with gills, changes shape, lays many eggs, and most kinds give no care",
+    "egg in the sand; the small one looks like the big one; about 100 eggs; no care; 25 years or more until grown": "it begins as an egg in the sand, the small one looks like the big one, it lays about 100 eggs, gives no care and takes 25 years or more to be grown",
+    "egg; larva; pupa; grown in some weeks; no care": "it goes from egg to larva to pupa, is grown in some weeks and gives no care",
+    "born alive; drinks milk; most often one young a year; the small one looks like the big one; can live over 20 years": "it is born alive, drinks milk, most often has one young a year, the small one looks like the big one, and it can live over 20 years",
+    "begins as an acorn, a fruit with a seed in it; needs many years until it has acorns; can live for hundreds of years; no care": "it begins as an acorn, a fruit with a seed in it, needs many years until it has acorns, can live for hundreds of years and gives no care",
+    "a turtle: also eggs and also near water, but no change of shape": "a turtle also begins as an egg and lives near water, but it does not change shape",
+    "a hen: also eggs with a shell, but few at a time and much care": "a hen also lays eggs with a shell, but few at a time, and gives much care",
+    "a grasshopper: also an insect and also eggs, but no pupa": "a grasshopper is also an insect and begins as an egg, but has no pupa",
+    "a robin: also flies, but hatches from an egg": "a robin also flies, but hatches from an egg",
+    "a sunflower: also begins with a seed, but lives one summer": "a sunflower also begins with a seed, but lives one summer"
+   }
+  },
+  "a-life-cycle-for-a-place": {
+   "title": "A life cycle for a place",
+   "materials": "Paper and colored pencils.",
+   "setup": "Draw a large circle for a living thing that nobody has seen yet. It lives here: {place}.",
+   "say": "Say, \"Invent an animal or a plant that can live here, and draw its stages around the circle.\" Ask, \"How does it begin? How long is each stage? How many young, and who cares for them?\" Ask, \"How does it get through the hardest time?\" What the place asks for: {need}. Ask, \"Which real living thing is a bit like yours?\" One from nature: {real}.",
+   "watch": [
+    {
+     "see": "Gives each choice a reason in the place.",
+     "means": "Your child may see that a life cycle fits a place.",
+     "next": "Ask, \"What if the place changed?\""
+    },
+    {
+     "see": "Draws a fine creature, but no circle.",
+     "means": "The animal is more fun than its life.",
+     "next": "Ask, \"How does the next one come about?\""
+    },
+    {
+     "see": "Gives it all the best at once: many young, much care, long life.",
+     "means": "Your child may not see that each thing costs something.",
+     "next": "Ask, \"Who finds the food for all of that?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "twokinds": "Two living things. Of which one is this true? Tap one. Then tap the check mark.",
+  "twokinds.both": "It holds for both.",
+  "twokinds.first": "The second one does it another way.",
+  "twokinds.second": "The first one does it another way.",
+  "twokinds.w1": "Both begin in an egg.",
+  "twokinds.w2": "A tadpole becomes a frog, and a caterpillar becomes a butterfly.",
+  "twokinds.w3": "Both are mammals.",
+  "twokinds.w4": "One egg is hard and one like leather, but both have a shell.",
+  "twokinds.w5": "Both are plants with seeds.",
+  "twokinds.w6": "Every kind grows before it has young.",
+  "twokinds.w7": "Having young closes the circle, fast or slow.",
+  "twokinds.w8": "Both change inside a quiet case.",
+  "twokinds.w9": "Fish lay eggs too.",
+  "twokinds.w10": "Each single one dies, and the kind goes on.",
+  "twokinds.w11": "Both are mammals, also the one in the sea.",
+  "twokinds.w12": "A puppy only grows and changes a little.",
+  "twokinds.w13": "Kittens are born alive.",
+  "twokinds.w14": "A cod lays millions of eggs.",
+  "twokinds.w15": "An elephant takes ten years or more.",
+  "twokinds.w16": "A hen begins in an egg.",
+  "twokinds.w17": "A young turtle breathes air from the start.",
+  "twokinds.w18": "A sea turtle buries her eggs and leaves.",
+  "twokinds.w19": "Ducklings walk and swim behind their mother.",
+  "twokinds.w20": "An oak can live for hundreds of years.",
+  "twokinds.w21": "Most dogs live 10 to 15 years.",
+  "twokinds.w22": "A young grasshopper hops in the grass.",
+  "twokinds.w23": "Puppies are born alive.",
+  "twokinds.w24": "A chick only grows and changes its feathers.",
+  "twokinds.w25": "A cod leaves its eggs to the sea.",
+  "twokinds.w26": "An oak bears its first acorns after many years.",
+  "twokinds.w27": "Kittens are born alive.",
+  "twokinds.w28": "A young grasshopper looks like a small one without wings.",
+  "twokinds.w29": "Only mammals give milk.",
+  "twokinds.w30": "A sea turtle lays about a hundred eggs.",
+  "twokinds.w31": "A young lizard looks like a small lizard.",
+  "twokinds.w32": "A mouse is grown in some weeks.",
+  "twokinds.w33": "Ducklings hatch, and a bat is a mammal.",
+  "grown": "Who is grown up soonest? Tap from the shortest time to the longest. Tap them in order. Then tap the check mark.",
+  "grown.why": "The round is the same, the time is not.",
+  "young": "How many young at one time? Tap from the fewest to the most. Tap them in order. Then tap the check mark.",
+  "young.why": "One, about four, about a hundred, millions. The less care, the more eggs.",
+  "hatch": "How long must these eggs be kept warm? Tap from shortest to longest. Tap them in order. Then tap the check mark.",
+  "hatch.why": "Larger birds mostly need longer.",
+  "live": "Who can live longest? Tap from the shortest life to the longest. Tap them in order. Then tap the check mark.",
+  "live.why": "Weeks, a few years, ten to fifteen years, decades, over a hundred years.",
+  "whydiff.cod": "Why not? Tap one. Then tap the check mark.",
+  "whydiff.cod.why": "Only a few of millions grow up, and that is enough to keep the kind going.",
+  "whydiff.elephant": "How can so few young be enough? Tap one. Then tap the check mark.",
+  "whydiff.elephant.why": "Much care for a few works as well as little care for many.",
+  "whydiff.better": "Which life cycle is better? Tap one. Then tap the check mark.",
+  "whydiff.better.why": "Both kinds have been here for a very long time.",
+  "whydiff.platypus": "Is it a bird? Tap one. Then tap the check mark.",
+  "whydiff.platypus.why": "Eggs alone do not tell the group. Milk and fur make it a mammal.",
+  "whydiff.pond": "What is good about that? Tap one. Then tap the check mark.",
+  "whydiff.pond.why": "Where young and grown ones live differently, they do not compete.",
+  "whydiff.puddle": "What must its tadpoles do? Tap one. Then tap the check mark.",
+  "whydiff.puddle.why": "Only the fast ones get legs before the water is gone.",
+  "whydiff.plant": "What would you answer? Tap one. Then tap the check mark.",
+  "whydiff.plant.why": "Seed, seedling, plant, flower, new seeds. That is a full round.",
+  "whydiff.chicks": "Which one needs more care? Tap one. Then tap the check mark.",
+  "whydiff.chicks.why": "Both hatch from eggs, and yet they start very differently.",
+  "whydiff.same": "What is the same in all three life cycles? Tap one. Then tap the check mark.",
+  "whydiff.same.why": "Begin, grow, have young, begin again.",
+  "whydiff.mayfly": "How long is its life? Tap one. Then tap the check mark.",
+  "whydiff.mayfly.why": "The young stage counts too, and often it is the longest one.",
+  "whydiff.no-young": "Did she have a life cycle? Tap one. Then tap the check mark.",
+  "whydiff.no-young.why": "The circle belongs to the kind. Not every single one has young."
+ }
+}

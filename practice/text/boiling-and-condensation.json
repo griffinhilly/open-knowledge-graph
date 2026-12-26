@@ -1,0 +1,201 @@
+{
+ "title": "Boiling and condensation",
+ "intro": "Your child is learning how a liquid turns into a gas and how a gas turns back into drops, by boiling, evaporating and condensing.",
+ "errors": {
+  "other-guess": {
+   "means": "This may be a guess, or a word that is new to your child.",
+   "next": "Ask, \"Which words in the story helped you?\""
+  },
+  "boils-when-it-dries": {
+   "means": "Your child may take any drying for boiling, since both turn water into gas.",
+   "next": "Ask, \"Are there bubbles all through it? Is it hot?\""
+  },
+  "boiling-is-only-drying": {
+   "means": "Your child may have missed the bubbles and be taking boiling for quiet drying.",
+   "next": "Ask, \"Does it happen only at the top, or deep inside as well?\""
+  },
+  "drops-go-the-wrong-way": {
+   "means": "The two words are new, and your child may be mixing up which way the change goes.",
+   "next": "Ask, \"Were there drops before, or only after?\""
+  },
+  "leaks-through": {
+   "means": "Your child may think the water came through the glass or can, since it is close to the cold drink. This is a common idea.",
+   "next": "Color the drink and ask, \"Are the drops colored?\""
+  },
+  "bubbles-are-air": {
+   "means": "Your child may think the bubbles are air or nothing, since most bubbles we know are air. This is a common idea.",
+   "next": "Ask, \"What is there so much of in the pot that it can fill bubbles for ten minutes?\""
+  },
+  "hotter-and-hotter": {
+   "means": "A bigger flame may feel to your child like more heat in the water.",
+   "next": "Draw the numbers from the table and ask, \"Where does the line go flat?\""
+  },
+  "steam-is-seen": {
+   "means": "Your child may take the white cloud for the gas, since people call the cloud steam.",
+   "next": "Ask, \"Can you see the air?\" Water vapor is just as clear."
+  },
+  "water-is-gone": {
+   "means": "Your child may think the water is gone for good because it cannot be seen.",
+   "next": "Ask, \"Where could it turn up again?\""
+  },
+  "close-to-the-steam": {
+   "means": "Your child may not know that steam burns.",
+   "next": "Say, \"Steam burns worse than hot water. Stay away and tell a grown-up.\""
+  }
+ },
+ "tasks": {
+  "boil-dry-or-condense": {
+   "title": "Boil, dry or make drops",
+   "about": "This checks whether your child can tell boiling, evaporation and condensation apart."
+  },
+  "what-happened-to-the-water": {
+   "title": "What happened to the water?",
+   "about": "This checks whether your child can say where water went or came from and read a boiling table."
+  },
+  "the-bottle-gains-weight": {
+   "title": "The bottle gains weight",
+   "materials": "You need a small closed plastic bottle, full, that has been in the refrigerator overnight, a kitchen scale that shows single grams, a towel, paper and a pencil.",
+   "setup": "Dry the bottle well and weigh it at once. Write the number down. Leave it standing on the scale or on a dry plate {where}.",
+   "say": "Ask first, \"In half an hour, will it weigh more, less or the same? Why?\" Weigh it again with the drops still on it. Usual result: 1 to 3 grams more on a damp day, and nothing you can measure when the air is dry. Ask, \"What came to the bottle, and from where?\" Wipe it dry and weigh again: about the first number. Ask, \"So could the water have come from inside?\" No. The bottle has lost nothing, so the drops came from the air.",
+   "watch": [
+    {
+     "see": "Says that if it leaked, the weight would stay the same.",
+     "means": "Your child is using the scale as proof.",
+     "next": "Ask, \"How could you show the same with colored water?\""
+    },
+    {
+     "see": "Says cold turned into water.",
+     "means": "This is a common idea.",
+     "next": "Ask, \"How much does cold weigh?\" Put a warm bottle beside it and compare."
+    },
+    {
+     "see": "Sees no drops and no change.",
+     "means": "The air is dry, as in a heated room in winter.",
+     "next": "Try near the kitchen or bathroom after a shower, with the water off, or on another day."
+    },
+    {
+     "see": "Sees the number go down.",
+     "means": "Drops ran off the scale, or the bottle was wet at the start.",
+     "next": "Dry it well and start again."
+    }
+   ],
+   "safety": "Use plastic, not glass. Keep the scale dry with a plastic lid under the bottle. Wipe the wet table and floor."
+  },
+  "the-line-that-goes-flat": {
+   "title": "The line that goes flat",
+   "materials": "You need squared paper, a ruler and a pencil.",
+   "setup": "No water and no stove: the numbers come from a notebook. Say, \"A grown-up wrote these down in {town}, one number each minute: {nums}.\"",
+   "say": "Your child draws the points, minutes along the bottom and temperature up the side, then joins them. Ask, \"Where does the line go flat? What is the water doing there? The stove was on all the time, so where did the heat go?\" It went into turning liquid to gas. Ask, \"At which temperature does water boil there?\" Answer: {ans}. Then ask, \"Where would the next three points be?\"",
+   "watch": [
+    {
+     "see": "Goes on flat.",
+     "means": "Your child knows that boiling water gets no hotter.",
+     "next": "Ask, \"When would the line stop?\" It stops when the pot is empty."
+    },
+    {
+     "see": "Lets the line climb on.",
+     "means": "More heat, more hot sounds right.",
+     "next": "Ask, \"What else does the heat do in the pot, besides warming?\""
+    },
+    {
+     "see": "Says the thermometer broke.",
+     "means": "That is a good doubt.",
+     "next": "Ask, \"How could one test that?\""
+    },
+    {
+     "see": "Is surprised that it is not 100 °C.",
+     "means": "Your child has learned one number for all places.",
+     "next": "Say, \"High up the air presses less, so bubbles form sooner.\""
+    }
+   ],
+   "safety": "This is paper only. Nobody measures at a stove, since boiling water and steam burn."
+  },
+  "mend-what-they-say": {
+   "title": "Mend what they say",
+   "materials": "You need paper and a pencil for a drawing.",
+   "setup": "Read it out as if a friend had said it: \"{claim}\"",
+   "say": "Ask, \"Is that right? How would you explain it to the friend? Draw it if you like.\" One good answer: {good}. Then ask, \"{more}\"",
+   "watch": [
+    {
+     "see": "Says what changes into what.",
+     "means": "Your child has the idea of liquid and gas.",
+     "next": "Ask, \"And which way back?\""
+    },
+    {
+     "see": "Says only that it is wrong.",
+     "means": "Your child feels it and cannot say it yet.",
+     "next": "Ask, \"What would you draw to show it?\""
+    },
+    {
+     "see": "Agrees with the friend.",
+     "means": "Most people think so for years.",
+     "next": "Read the good answer together, then let your child tell it to somebody else."
+    },
+    {
+     "see": "Wants to try it at the stove.",
+     "means": "Your child is curious, and this is dangerous.",
+     "next": "Say no and why: steam burns. Use a video."
+    }
+   ],
+   "safety": "This is talk and drawing only: no stove, no kettle, no steam."
+  }
+ },
+ "lines": {
+  "chg": "What is happening here? Tap one. Then tap the check mark.",
+  "chg.b": "Gas forms deep inside the liquid, and bubbles of it rise.",
+  "chg.e": "The liquid turns to gas quietly, only at its surface. It needs no boiling.",
+  "chg.c": "A gas in the air gets cold and turns to drops.",
+  "chg.r1": "High up, water boils at a lower temperature.",
+  "chg.r2": "Also cold water dries up, only more slowly.",
+  "chg.r3": "Moist air cools until tiny drops form in it.",
+  "chg.r4": "The vapor from the spout cools in the air and turns to tiny drops.",
+  "boi.can": "Where do they come from? Tap one. Then tap the check mark.",
+  "boi.can.why": "The drops are clear and not red. Vapor in the air cooled on the can.",
+  "boi.bubbles": "What is in them? Tap one. Then tap the check mark.",
+  "boi.bubbles.why": "The water at the bottom turns to gas. There is not nearly that much air.",
+  "boi.tiny": "What are they? Tap one. Then tap the check mark.",
+  "boi.tiny.why": "Cold water holds some air. When it warms up, the air comes out.",
+  "boi.table": "What will the next number be? Tap one. Then tap the check mark.",
+  "boi.table.why": "Boiling water stays at its boiling point. More heat only makes more gas.",
+  "boi.flame": "What changes? Tap one. Then tap the check mark.",
+  "boi.flame.why": "More heat turns more water to gas each minute. The temperature stays.",
+  "boi.mountain": "Which potatoes take longer? Tap one. Then tap the check mark.",
+  "boi.mountain.why": "Boiling water in the mountains is less hot, so it cooks more slowly.",
+  "boi.cloud": "Where is the gas? Tap one. Then tap the check mark.",
+  "boi.cloud.why": "Water vapor cannot be seen. The cloud is tiny drops. Both burn, so stay away from a kettle.",
+  "boi.empty": "Where is the water? Tap one. Then tap the check mark.",
+  "boi.empty.why": "All of it turned to vapor. It is still water.",
+  "boi.kettle": "What do you do? Tap one. Then tap the check mark.",
+  "boi.kettle.why": "Steam burns worse than hot water. A grown-up turns it off.",
+  "boi.bottle": "What are the 2 grams? Tap one. Then tap the check mark.",
+  "boi.bottle.why": "With a leak, bottle and drops together would still weigh 540 grams.",
+  "boi.dry": "Why? Tap one. Then tap the check mark.",
+  "boi.dry.why": "Drops need water vapor in the air around the can.",
+  "boi.mirror": "What did the fog do? Tap one. Then tap the check mark.",
+  "boi.mirror.why": "The tiny drops evaporated into the drier air. The change goes both ways.",
+  "boi.pair": "What is the opposite of boiling? Tap one. Then tap the check mark.",
+  "boi.pair.why": "Boiling turns liquid to gas, condensation turns gas to liquid.",
+  "boi.lid": "How did they get up there? Tap one. Then tap the check mark.",
+  "boi.lid.why": "The lid is cooler than the vapor, so the vapor turns back to drops.",
+  "boi.same": "What is the same in both? Tap one. Then tap the check mark.",
+  "boi.same.why": "Both make vapor. Only boiling makes bubbles all through.",
+  "boi.window": "Where did the water come from? Tap one. Then tap the check mark.",
+  "boi.window.why": "The room air holds water vapor. On the cold glass it turns to drops.",
+  "boi.breath": "What is the cloud made of? Tap one. Then tap the check mark.",
+  "boi.breath.why": "Vapor cannot be seen. In cold air it turns to tiny drops.",
+  "boi.plate": "Why? Tap one. Then tap the check mark.",
+  "boi.plate.why": "Evaporation happens only at the surface. A wide surface makes it faster.",
+  "boi.extra": "What does the extra heat do? Tap one. Then tap the check mark.",
+  "boi.extra.why": "Boiling water stays at its boiling point until it is gone.",
+  "boi.nobubbles": "What is that called? Tap one. Then tap the check mark.",
+  "boi.nobubbles.why": "Boiling makes bubbles all through. Evaporation is quiet.",
+  "boi.dew": "How did the water get there? Tap one. Then tap the check mark.",
+  "boi.dew.why": "That is dew. It is condensation, as on a cold can.",
+  "boi.friend": "What do you say? Tap one. Then tap the check mark.",
+  "boi.friend.why": "The air holds more water vapor. On the cold can it turns to drops.",
+  "boi.socks": "Where did the water from the socks go? Tap one. Then tap the check mark.",
+  "boi.socks.why": "First it evaporated. On the cold glass it condensed.",
+  "boi.ninety": "Can that be true? Tap one. Then tap the check mark.",
+  "boi.ninety.why": "High up the air presses less, so bubbles form sooner."
+ }
+}

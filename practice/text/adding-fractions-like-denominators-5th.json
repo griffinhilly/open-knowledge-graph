@@ -1,0 +1,133 @@
+{
+ "title": "Adding and subtracting mixed numbers",
+ "intro": "Your child is learning to add and take away mixed numbers with the same bottom number. That includes putting parts together into a whole and opening a whole into parts.",
+ "errors": {
+  "one-off": {
+   "means": "The answer is one too many or too few. Your child may have lost count.",
+   "next": "Count again together, with a finger on each."
+  },
+  "forgets-the-new-whole": {
+   "means": "The whole that the parts fill together gets lost. Your child may write down the parts and stop.",
+   "next": "Ask, \"11/8: how many wholes are in that?\""
+  },
+  "adds-the-bottoms-too": {
+   "means": "The bottom numbers get added. Your child may treat top and bottom alike.",
+   "next": "Ask, \"One eighth and one eighth: are those sixteenths?\""
+  },
+  "one-whole-too-many": {
+   "means": "The answer has one whole too many. Your child may count the new whole twice.",
+   "next": "Write the wholes under each other and the parts under each other."
+  },
+  "takes-the-smaller-from-the-larger": {
+   "means": "When 5/8 must be taken from 1/8, the answer takes 1/8 from 5/8. Your child may turn the parts around, as in column subtraction.",
+   "next": "Check by adding back. Ask, \"Do you reach the first number?\""
+  },
+  "forgets-the-opened-whole": {
+   "means": "A whole is opened and still counted. Your child may forget to cross it off.",
+   "next": "Write the new name of the first number before going on."
+  },
+  "opens-two-wholes": {
+   "means": "The answer has one whole too few. Your child may take the opened whole away twice.",
+   "next": "Check by adding back."
+  },
+  "adds-one-part-only": {
+   "means": "A number like 4 1/8 turns into 3 2/8. Your child may think that one whole is one part.",
+   "next": "Ask, \"How many eighths are in one whole?\""
+  },
+  "brings-ten-over": {
+   "means": "A number like 4 1/8 turns into 3 11/8. Your child may open the whole into ten, as with tens and ones.",
+   "next": "Ask, \"How many eighths are in one whole?\""
+  },
+  "keeps-the-opened-whole": {
+   "means": "A number like 4 1/8 turns into 4 9/8. Your child may forget that the whole was used up.",
+   "next": "Draw 4 bars and cut one."
+  },
+  "loses-the-opened-whole": {
+   "means": "A number like 4 1/8 turns into 3 1/8. Your child may take the whole away and not turn it into parts.",
+   "next": "Ask, \"Where did the whole go?\""
+  }
+ },
+ "tasks": {
+  "open-one-whole": {
+   "title": "Open one whole",
+   "about": "This checks whether your child can open one whole into parts and give the number another name."
+  },
+  "mixed-numbers": {
+   "title": "Mixed numbers",
+   "about": "This checks whether your child can add and take away mixed numbers with the same bottom number."
+  },
+  "two-strips-end-to-end": {
+   "title": "Two strips of paper",
+   "materials": "A ruler with inches, each cut into 8 small steps, paper strips, a pencil and blunt scissors.",
+   "setup": "Your child measures and cuts two strips, {a} and {b} inches long.",
+   "say": "Before going on, ask, \"How long will they be end to end? How much longer is one than the other? Write it down.\" Then your child lays them end to end and measures, and side by side and measures. Answer: {s} inches; {t} inches longer. Ask, \"Where did a whole inch come out of the parts, or get cut into parts?\"",
+   "watch": [
+    {
+     "see": "Works it out first, then checks with the ruler.",
+     "means": "Your child may trust the figuring and test it.",
+     "next": "Ask, \"Which was harder to work out, and why?\""
+    },
+    {
+     "see": "Is off by one eighth.",
+     "means": "Cutting and laying do that.",
+     "next": "Ask, \"Does the ruler or your figuring tell the exact answer?\""
+    },
+    {
+     "see": "Gives a simpler name, such as 5 1/4 for 5 2/8.",
+     "means": "That is right.",
+     "next": "Ask, \"How do you see that they are the same?\""
+    },
+    {
+     "see": "Has a ruler with 16 small steps.",
+     "means": "Use every second mark.",
+     "next": "Count together from 0 to 1."
+    }
+   ],
+   "safety": "Blunt scissors, used sitting down."
+  },
+  "find-the-slip": {
+   "title": "Find the slip",
+   "materials": "Paper and a pencil.",
+   "setup": "Write down: {w}",
+   "say": "Say, \"Somebody wrote this. Is it right? Check it in a way of your own.\" If it is not, ask, \"What happened, and how do you mend it?\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Adds back, or turns both into one fraction, to check.",
+     "means": "Your child has a second way.",
+     "next": "Ask, \"Which way do you like better here, and why?\""
+    },
+    {
+     "see": "Says only \"wrong\" or \"right\".",
+     "means": "It could be luck.",
+     "next": "Ask, \"Which step?\""
+    },
+    {
+     "see": "Does not know whether to trust it.",
+     "means": "A test helps: add back, or look at the parts alone.",
+     "next": "Ask, \"{h}\""
+    },
+    {
+     "see": "Draws wholes and cuts one.",
+     "means": "That is a good way.",
+     "next": "Ask, \"How would you write what you did?\""
+    }
+   ],
+   "values": {
+    "the thirds were turned round; 4 1/3 is 3 4/3, minus 1 2/3 is 2 2/3": "the thirds were turned around; 4 1/3 is 3 4/3, minus 1 2/3 is 2 2/3",
+    "what do you get when you add 1 2/3 to 3 1/3?": "What do you get when you add 1 2/3 to 3 1/3?",
+    "2 fifths and 4 fifths: are they not fifths any more when they are together?": "2 fifths and 4 fifths: are they not fifths any more when they are together?",
+    "what is 3 dollars minus half a dollar?": "What is 3 dollars minus half a dollar?",
+    "what do you get when you add 2 3/8 to 4 3/8?": "What do you get when you add 2 3/8 to 4 3/8?",
+    "how many sixths are there in all, and how many wholes do they fill?": "How many sixths are there in all, and how many wholes do they fill?"
+   }
+  }
+ },
+ "lines": {
+  "name.open": "Open one whole into parts. What is another name for this number? Tap one. Then tap the check mark.",
+  "name.open.why": "One whole becomes as many parts as the bottom number says. So you have one whole fewer and that many parts more. For example, 4 1/3 is 3 wholes and 3/3 and 1/3, so 3 4/3.",
+  "sum.add": "How much is it? Tap one. Then tap the check mark.",
+  "sum.add.why": "Add the wholes and add the parts. When the parts fill a whole, count it with the wholes. The bottom number stays. For example, 3 2/5 + 2 4/5 is 5 and 6/5, so 6 1/5.",
+  "sum.take": "How much is it? Tap one. Then tap the check mark.",
+  "sum.take.why": "There are too few parts, so open one whole first. Then take away the wholes and the parts. For example, 4 1/3 − 1 2/3 is 3 4/3 − 1 2/3, so 2 2/3."
+ }
+}

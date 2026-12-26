@@ -1,0 +1,169 @@
+{
+ "title": "Reading food labels",
+ "intro": "Your child is learning what the numbers and lists on a food package say. All the numbers stand for one serving, and a label gives facts without calling a food good or bad.",
+ "errors": {
+  "one-is-the-whole": {
+   "means": "Your child may take the numbers for the whole package, since the label is on the package.",
+   "next": "Ask, \"How many servings does it say at the top?\""
+  },
+  "adds-instead": {
+   "means": "Your child may know that both numbers matter, but not that each serving holds the amount again, and adds or takes away the number of servings.",
+   "next": "Draw one box for each serving and write the amount in each."
+  },
+  "one-too-many": {
+   "means": "Your child may have counted one serving too many or too few. It can be a slip.",
+   "next": "Draw the servings and touch each one."
+  },
+  "wrong-way-round": {
+   "means": "Your child may not have seen what is asked for, and multiplies where the package is to be shared out, or the other way round.",
+   "next": "Ask, \"Is the answer for one serving, or for more than one?\""
+  },
+  "dv-is-share-of-food": {
+   "means": "Your child may take %DV for a share of the food, since a percent sign often means that.",
+   "next": "Say, \"25% of a day, not 25% of the cereal.\""
+  },
+  "serving-is-an-order": {
+   "means": "Your child may think one should eat just one serving, since the word sounds like a rule.",
+   "next": "Read the FDA sentence together: a serving is not a recommendation."
+  },
+  "order-is-by-chance": {
+   "means": "Your child may read the ingredient list as if the order had no meaning.",
+   "next": "Ask, \"What is this food mostly made of? What stands first?\""
+  },
+  "no-warning-means-safe": {
+   "means": "Your child may think no warning means no danger for someone with an allergy, which sounds sensible.",
+   "next": "Say, \"May contain is written only if the maker wants to. A grown-up reads all of it and asks.\""
+  },
+  "misreads-the-line": {
+   "means": "Your child may not know the two marks, 5 and 20, by heart yet.",
+   "next": "Draw a line from 0 to 100 and mark 5 and 20."
+  },
+  "wrong-group": {
+   "means": "It may be a guess, or the groups may be new to your child.",
+   "next": "Read the reason together, then ask for one more thing that belongs in that group."
+  },
+  "skips-the-serving-size": {
+   "means": "The big number catches the eye first. Your child may be comparing without the size of the serving.",
+   "next": "Ask, \"How much is in 50 grams of each?\""
+  },
+  "label-as-judge": {
+   "means": "Your child may have heard foods called good or bad, and takes the label for a verdict.",
+   "next": "Say, \"The label counts. It does not judge.\""
+  }
+ },
+ "tasks": {
+  "count-the-servings": {
+   "title": "Count the servings",
+   "about": "This checks whether your child can find the amount for one serving, for some, or for all of them."
+  },
+  "low-or-high": {
+   "title": "Low or high?",
+   "about": "This checks whether your child can read % Daily Value with the marks 5 and 20."
+  },
+  "what-the-label-says": {
+   "title": "What the label says",
+   "about": "This checks whether your child can explain what a label says and what it does not say."
+  },
+  "two-packages": {
+   "title": "Two packages",
+   "materials": "Two closed packages ({pair}), and paper and pencil.",
+   "setup": "You pick them from what is there, or find pictures of labels. Nothing is opened.",
+   "say": "Ask first, \"How big is one serving on each? Is it the same weight?\" Your child reads for each: serving size, servings in the package, and {look} in %DV. Write them side by side. Ask, \"Is it low, high or in between?\" (5 or less is low, 20 or more is high.) Ask, \"Which one gives more {look} for one serving? Is the comparison fair?\" Keep in mind that {why}. Ask, \"What can the label not tell us?\" (How it tastes, what we need today.)",
+   "watch": [
+    {
+     "see": "Compares the numbers without the serving.",
+     "means": "The numbers catch the eye.",
+     "next": "Say, \"One is for a big slice, the other for a small one. Is that fair?\""
+    },
+    {
+     "see": "Calls one of them bad.",
+     "means": "Your child has heard it that way.",
+     "next": "Say, \"The label counts, it does not judge.\" Ask, \"What does each one give?\""
+    }
+   ],
+   "safety": "With a food allergy in the home, a grown-up reads the whole label every time, and nobody opens or tastes for this card. Talk about what is on the label, not about bodies, weight or who eats what. No food is good or bad. You hold any cans and glass."
+  },
+  "guess-the-list": {
+   "title": "Guess the list",
+   "materials": "A closed package of {f}, or a photo of its list, and five slips of paper.",
+   "setup": "You write five of its ingredients on the slips, one on each, without showing the list.",
+   "say": "Say, \"These are in {f}.\" Your child lays them in the order that the label will have, with the most at the top. Then compare with the list. Usually {a}. Ask, \"What surprised you? Why does salt often stand near the end, though one can taste it? What does the list not tell?\" (How many grams of each.)",
+   "watch": [
+    {
+     "see": "Puts the best-known one first.",
+     "means": "The name of a food makes one think so.",
+     "next": "Ask, \"What would you need most of if you made it?\""
+    },
+    {
+     "see": "Knows why salt comes late.",
+     "means": "Your child thinks in weights.",
+     "next": "Ask, \"How much salt goes into a loaf at home?\" (A spoon or two.)"
+    }
+   ],
+   "safety": "With a food allergy in the home, a grown-up reads the whole label every time, and nobody opens or tastes for this card. Talk about what is on the label, not about bodies, weight or who eats what. No food is good or bad.",
+   "values": {
+    "usually tomatoes first; salt and herbs near the end": "tomatoes come first, with salt and herbs near the end",
+    "usually flour first, then water; yeast and salt near the end": "flour comes first, then water, with yeast and salt near the end",
+    "usually the nut or seed first; salt near the end": "the nut or seed comes first, with salt near the end",
+    "often water first, not the fruit": "often water comes first, not the fruit"
+   }
+  },
+  "label-for-a-new-snack": {
+   "title": "A label for a new snack",
+   "materials": "Paper and pencil.",
+   "setup": "Say, \"This snack is made up, and nobody bakes it.\" Read it out. {n}.",
+   "say": "Your child writes the label: name, serving size, how many servings, ingredients from most to least, then \"contains\" and the allergens. Servings: {s}. List: {l}. Allergens to name: {al}. The nine that must be named in the United States are milk, eggs, fish, shellfish such as shrimp, tree nuts, peanuts, wheat, soybeans and sesame. Then you are the buyer and ask, \"What is it mostly? How many people can share it? May I eat it with a milk allergy?\"",
+   "watch": [
+    {
+     "see": "Forgets that butter is milk.",
+     "means": "The word milk does not stand there.",
+     "next": "Ask, \"What is butter made of?\" That is why labels must name it."
+    },
+    {
+     "see": "Writes the list by taste or by chance.",
+     "means": "The rule is new.",
+     "next": "Ask, \"Which one is the heaviest pile?\""
+    }
+   ],
+   "safety": "Use paper only. In real life a grown-up checks for allergies, every time.",
+   "values": {
+    "none of the nine by name; but seeds bother some people, and oats can hold traces of wheat": "none of the nine by name, but seeds bother some people, and oats can hold traces of wheat",
+    "milk (in the butter) and sesame": "milk (in the butter) and sesame"
+   }
+  }
+ },
+ "lines": {
+  "serv.whole": "How much is in the whole package? Tap one. Then tap the check mark.",
+  "serv.whole.why": "The label speaks of one serving. So take it as many times as there are servings.",
+  "serv.one": "What does the label say for one serving? Tap one. Then tap the check mark.",
+  "serv.one.why": "Share the whole out among the servings.",
+  "serv.some": "How much is in the part that is used? Tap one. Then tap the check mark.",
+  "serv.some.why": "Only the servings that are used count, not all in the package.",
+  "dvread": "All labels here are made up. How much of a day's amount does one serving give? Tap one. Then tap the check mark.",
+  "dvread.low": "5% of a day's amount or less counts as low.",
+  "dvread.mid": "More than 5% and less than 20% lies between low and high.",
+  "dvread.high": "20% of a day's amount or more counts as high.",
+  "lab.dv": "What does the 25% mean? Tap one. Then tap the check mark.",
+  "lab.dv.why": "The percent is a share of the amount for one day, not of the food.",
+  "lab.order": "What is there most of, by weight? Tap one. Then tap the check mark.",
+  "lab.order.why": "The list goes from the most weight to the least.",
+  "lab.last": "Which one is there less of, onions or basil? Tap one. Then tap the check mark.",
+  "lab.last.why": "What stands later in the list weighs less, or at most the same.",
+  "lab.rule": "Did Tom break a rule? Tap one. Then tap the check mark.",
+  "lab.rule.why": "The serving shows what people usually eat at one time. It does not tell you how much to eat.",
+  "lab.add": "Do they have to add up to 100%? Tap one. Then tap the check mark.",
+  "lab.add.why": "Each percent stands for itself.",
+  "lab.nut": "What should Mia do? Tap one. Then tap the check mark.",
+  "lab.nut.why": "Makers do not have to write may contain. So a grown-up reads all of it, every time, and asks when unsure.",
+  "lab.same": "Which has more protein in each spoonful? Tap one. Then tap the check mark.",
+  "lab.same.why": "For 50 grams both have 4 grams. Look at the serving size before you compare.",
+  "lab.front": "What do you know now? Tap one. Then tap the check mark.",
+  "lab.front.why": "The front is made to be noticed. The list tells the order by weight.",
+  "lab.new": "Should a grown-up read the label again? Tap one. Then tap the check mark.",
+  "lab.new.why": "With an allergy the label is read every time.",
+  "lab.apple": "What does that tell you? Tap one. Then tap the check mark.",
+  "lab.apple.why": "Labels are for most packaged foods. A missing label says nothing about the food.",
+  "lab.good": "What is a fair answer? Tap one. Then tap the check mark.",
+  "lab.good.why": "Different foods give different things. What counts is the whole of many days."
+ }
+}

@@ -1,0 +1,845 @@
+{
+ "topic": "temperature-vs-heat",
+ "understand": {
+  "temperature": "temperature says how hot something is; a thermometer shows it; it does not depend on how much there is",
+  "heat": "heat is energy on its way from the warmer thing to the cooler one",
+  "way": "only the two temperatures decide the way, not size, weight or stuff",
+  "equal": "it goes on until both have the same temperature; then nothing flows",
+  "amount": "how much energy can be given also depends on the amount: a tub of lukewarm water melts more ice than a hot cup",
+  "mixing": "mixing gives a temperature in between, never the sum",
+  "cold": "cold is not a substance that moves; something cool is only something with less"
+ },
+ "can": {
+  "way": {
+   "claim": "produce",
+   "does": "tells the way of the heat from two temperatures"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "keeps the two ideas apart in real cases"
+  },
+  "feel": {
+   "claim": "explain",
+   "does": "finds that a hand is no thermometer and says why"
+  },
+  "amount": {
+   "claim": "explain",
+   "does": "shows that equal temperature does not mean equal energy"
+  },
+  "mix": {
+   "claim": "produce",
+   "does": "predicts the temperature of a mix"
+  }
+ },
+ "errors": {
+  "other-guess": {
+   "looks": "picks an answer that does not fit the story",
+   "suggests": "may be a guess, or a word that is new",
+   "next": "ask: which words in the story helped you?"
+  },
+  "cold-flows": {
+   "looks": "lets the cold flow",
+   "suggests": "we say: the cold comes in",
+   "next": "ask: which one of them gets warmer? it is getting the heat"
+  },
+  "size-decides": {
+   "looks": "lets the heat go from the big thing to the small one",
+   "suggests": "a big thing has more of everything",
+   "next": "cover the size and look only at the two temperatures"
+  },
+  "flows-when-equal": {
+   "looks": "lets heat flow though both are equally warm",
+   "suggests": "different substances seem to differ in warmth",
+   "next": "ask: is there a difference between the two numbers?"
+  },
+  "same-thing": {
+   "looks": "uses heat and temperature as one word",
+   "suggests": "daily talk does so",
+   "next": "ask: does a thermometer tell how much there is?"
+  },
+  "adds-up": {
+   "looks": "adds the temperatures when mixing",
+   "suggests": "mixing adds amounts",
+   "next": "ask: is lukewarm plus lukewarm hot?"
+  },
+  "more-is-hotter": {
+   "looks": "says more of it is hotter",
+   "suggests": "more has more energy, which is true",
+   "next": "ask: take a cup out of the tub: is it cooler?"
+  },
+  "touch-is-a-thermometer": {
+   "looks": "trusts the hand",
+   "suggests": "it is the tool we always carry",
+   "next": "do the trick with three bowls"
+  },
+  "below-zero": {
+   "looks": "gets lost below zero",
+   "suggests": "minus 10 looks bigger than minus 5",
+   "next": "ask: which day is colder?"
+  }
+ },
+ "lines": {
+  "dir": "two things touch; which way does the heat go?",
+  "dir.a": "the first one is warmer; size and stuff do not matter",
+  "dir.b": "the second one is warmer; size and stuff do not matter",
+  "dir.0": "both have the same temperature, so nothing flows",
+  "hot.tub": "which has the higher temperature?",
+  "hot.tub.why": "38 is 38; temperature does not count how much there is",
+  "hot.ice": "which one melts more ice?",
+  "hot.ice.why": "the tub has so much more water that it can give much more energy",
+  "hot.mix": "what will the thermometer show?",
+  "hot.mix.why": "the warm water gives, the cool water gets, and they meet in between",
+  "hot.mix2": "and now?",
+  "hot.mix2.why": "there is no difference, so nothing flows; there is only more water",
+  "hot.hands": "what do they feel?",
+  "hot.hands.why": "skin notices whether heat comes in or goes out, not the temperature",
+  "hot.cold": "what is going on?",
+  "hot.cold.why": "your hand loses energy, the snow gets it and melts",
+  "hot.spoon": "which one has the lower temperature?",
+  "hot.spoon.why": "they only feel different: metal takes heat from your hand faster",
+  "hot.end": "when does the heat stop flowing?",
+  "hot.end.why": "no difference, no flow",
+  "hot.word": "who uses the word heat as a scientist does?",
+  "hot.word.why": "heat is energy on its way; 60 degrees is a temperature",
+  "hot.fridge": "does heat go from cool to warm by itself, then?",
+  "hot.fridge.why": "by itself heat goes only from warm to cool; the other way needs a machine that uses energy",
+  "hot.snowman": "what is true in warm air?",
+  "hot.snowman.why": "the coat has no warmth of its own; it slows the heat that comes from the air",
+  "hot.spark": "which can warm a bathtub of water more?",
+  "hot.spark.why": "the spark is very hot and tiny, so it holds little energy; still, sparks burn skin",
+  "hot.zero": "can the block give heat to the cube?",
+  "hot.zero.why": "even ice has energy; what counts is the difference",
+  "hot.half": "what is the temperature of the rest?",
+  "hot.half.why": "half as much energy is left, but also half as much cocoa",
+  "hot.fever": "who gives more heat to a cool room, all in all?",
+  "hot.fever.why": "equal temperature does not mean equal heat: the man is much bigger",
+  "hot.pool": "Which one could melt a truckload of snow?",
+  "hot.pool.why": "The tea is hotter, but there is very little of it.",
+  "hot.scoop": "What does the thermometer show in the cup?",
+  "hot.scoop.why": "Temperature does not depend on how much there is.",
+  "hot.window": "What moves?",
+  "hot.window.why": "Heat goes from the warmer place to the cooler one.",
+  "hot.shade": "Which one is warmer?",
+  "hot.shade.why": "After a long time all things there are equally warm.",
+  "hot.three": "What comes out, about?",
+  "hot.three.why": "It lies in between, a quarter of the way down.",
+  "hot.freezers": "Which one is warmer?",
+  "hot.freezers.why": "Below zero the smaller number after the minus is warmer.",
+  "hot.hall": "How can they find out?",
+  "hot.hall.why": "Skin notices heat going in or out, not the temperature.",
+  "hot.slower": "What will the heat do?",
+  "hot.slower.why": "The difference drives the heat. No difference, no flow.",
+  "hot.report": "Is that a temperature, or is it heat?",
+  "hot.report.why": "Heat is energy on its way from warm to cool."
+ },
+ "tasks": [
+  {
+   "id": "which-way-does-heat-go",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "dir",
+    "groups": {
+     "a": "from the first to the second",
+     "b": "from the second to the first",
+     "0": "neither way"
+    },
+    "items": [
+     {
+      "t": "An iron ball at 80 °C lies in a tub of water at 30 °C",
+      "g": "a",
+      "e": {
+       "0": "other-guess",
+       "b": "size-decides"
+      }
+     },
+     {
+      "t": "A pebble at 10 °C lies in a pond at 18 °C",
+      "g": "b",
+      "e": {
+       "0": "other-guess",
+       "a": "cold-flows"
+      }
+     },
+     {
+      "t": "A small spoon at 60 °C touches a large pan at 20 °C",
+      "g": "a",
+      "e": {
+       "0": "other-guess",
+       "b": "size-decides"
+      }
+     },
+     {
+      "t": "A huge rock at 5 °C has on it a small lizard at 30 °C",
+      "g": "b",
+      "e": {
+       "0": "other-guess",
+       "a": "size-decides"
+      }
+     },
+     {
+      "t": "A cup of tea at 50 °C stands in a hall with air at 20 °C",
+      "g": "a",
+      "e": {
+       "0": "other-guess",
+       "b": "size-decides"
+      }
+     },
+     {
+      "t": "An ice block at −10 °C touches an ice cube at −2 °C",
+      "g": "b",
+      "e": {
+       "0": "other-guess",
+       "a": "below-zero"
+      }
+     },
+     {
+      "t": "An ice cube at −3 °C touches an ice block at −20 °C",
+      "g": "a",
+      "e": {
+       "0": "other-guess",
+       "b": "below-zero"
+      }
+     },
+     {
+      "t": "A bottle at 22 °C stands in a tub of water at 8 °C",
+      "g": "a",
+      "e": {
+       "0": "other-guess",
+       "b": "cold-flows"
+      }
+     },
+     {
+      "t": "A coin at 15 °C lies on a hand at 33 °C",
+      "g": "b",
+      "e": {
+       "0": "other-guess",
+       "a": "cold-flows"
+      }
+     },
+     {
+      "t": "A towel at 25 °C lies on a tile floor at 17 °C",
+      "g": "a",
+      "e": {
+       "0": "other-guess",
+       "b": "cold-flows"
+      }
+     },
+     {
+      "t": "A big melon at 24 °C touches a grape at 6 °C",
+      "g": "a",
+      "e": {
+       "0": "other-guess",
+       "b": "cold-flows"
+      }
+     },
+     {
+      "t": "A grape at 24 °C touches a big melon at 6 °C",
+      "g": "a",
+      "e": {
+       "0": "other-guess",
+       "b": "size-decides"
+      }
+     },
+     {
+      "t": "A lake at 12 °C has in it a swimmer with skin at 30 °C",
+      "g": "b",
+      "e": {
+       "0": "other-guess",
+       "a": "size-decides"
+      }
+     },
+     {
+      "t": "A brick at 40 °C touches a brick at 41 °C",
+      "g": "b",
+      "e": {
+       "0": "other-guess",
+       "a": "cold-flows"
+      }
+     },
+     {
+      "t": "A tiny bead at 90 °C falls into a bucket of water at 45 °C",
+      "g": "a",
+      "e": {
+       "0": "other-guess",
+       "b": "size-decides"
+      }
+     },
+     {
+      "t": "A steel key at 4 °C lies in a pocket at 28 °C",
+      "g": "b",
+      "e": {
+       "0": "other-guess",
+       "a": "cold-flows"
+      }
+     },
+     {
+      "t": "A bucket of water at 35 °C gets a pebble at 70 °C",
+      "g": "b",
+      "e": {
+       "0": "other-guess",
+       "a": "size-decides"
+      }
+     },
+     {
+      "t": "A snowball at −1 °C lies on a sled at −9 °C",
+      "g": "a",
+      "e": {
+       "0": "other-guess",
+       "b": "below-zero"
+      }
+     },
+     {
+      "t": "A glass of juice at 16 °C gets an ice cube at −5 °C",
+      "g": "a",
+      "e": {
+       "0": "other-guess",
+       "b": "cold-flows"
+      }
+     },
+     {
+      "t": "A frozen pea at −18 °C lies on a plate at 21 °C",
+      "g": "b",
+      "e": {
+       "0": "other-guess",
+       "a": "cold-flows"
+      }
+     },
+     {
+      "t": "A nail at 55 °C touches a wooden board at 56 °C",
+      "g": "b",
+      "e": {
+       "0": "other-guess",
+       "a": "cold-flows"
+      }
+     },
+     {
+      "t": "A sea at 9 °C has in it a jar at 14 °C",
+      "g": "b",
+      "e": {
+       "0": "other-guess",
+       "a": "size-decides"
+      }
+     },
+     {
+      "t": "A heavy stove plate at 19 °C has on it a small pot at 65 °C",
+      "g": "b",
+      "e": {
+       "0": "other-guess",
+       "a": "size-decides"
+      }
+     },
+     {
+      "t": "A marble at 36 °C lies in a hand at 32 °C",
+      "g": "a",
+      "e": {
+       "0": "other-guess",
+       "b": "cold-flows"
+      }
+     },
+     {
+      "t": "A metal spoon at 20 °C lies on a wooden table at 20 °C",
+      "g": "0",
+      "e": {
+       "a": "flows-when-equal",
+       "b": "flows-when-equal"
+      }
+     },
+     {
+      "t": "A huge rock at 12 °C touches a pebble at 12 °C",
+      "g": "0",
+      "e": {
+       "a": "flows-when-equal",
+       "b": "flows-when-equal"
+      }
+     },
+     {
+      "t": "A cup of water at 37 °C stands in a tub of water at 37 °C",
+      "g": "0",
+      "e": {
+       "a": "flows-when-equal",
+       "b": "flows-when-equal"
+      }
+     },
+     {
+      "t": "An ice cube at −4 °C touches an ice block at −4 °C",
+      "g": "0",
+      "e": {
+       "a": "flows-when-equal",
+       "b": "flows-when-equal"
+      }
+     },
+     {
+      "t": "A wool hat at 21 °C lies on a steel box at 21 °C",
+      "g": "0",
+      "e": {
+       "a": "flows-when-equal",
+       "b": "flows-when-equal"
+      }
+     },
+     {
+      "t": "A brick at 50 °C touches an iron bar at 50 °C",
+      "g": "0",
+      "e": {
+       "a": "flows-when-equal",
+       "b": "flows-when-equal"
+      }
+     },
+     {
+      "t": "A coin at 8 °C lies in a stream at 8 °C",
+      "g": "0",
+      "e": {
+       "a": "flows-when-equal",
+       "b": "flows-when-equal"
+      }
+     },
+     {
+      "t": "A feather at 26 °C lies on a stone at 26 °C",
+      "g": "0",
+      "e": {
+       "a": "flows-when-equal",
+       "b": "flows-when-equal"
+      }
+     },
+     {
+      "t": "A drop of tea at 45 °C falls into a pot of tea at 45 °C",
+      "g": "0",
+      "e": {
+       "a": "flows-when-equal",
+       "b": "flows-when-equal"
+      }
+     },
+     {
+      "t": "A glass jar at 0 °C stands in melting ice at 0 °C",
+      "g": "0",
+      "e": {
+       "a": "flows-when-equal",
+       "b": "flows-when-equal"
+      }
+     },
+     {
+      "t": "A melon at 15 °C touches a grape at 15 °C",
+      "g": "0",
+      "e": {
+       "a": "flows-when-equal",
+       "b": "flows-when-equal"
+      }
+     },
+     {
+      "t": "A lead ball at 30 °C lies in warm sand at 30 °C",
+      "g": "0",
+      "e": {
+       "a": "flows-when-equal",
+       "b": "flows-when-equal"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "heat-or-temperature",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "hot",
+    "items": [
+     {
+      "id": "tub",
+      "show": "A bathtub and a cup are both full of water at 38 °C.",
+      "a": "Neither one",
+      "no": {
+       "The tub, there is more": "more-is-hotter",
+       "The cup, it is smaller": "other-guess"
+      }
+     },
+     {
+      "id": "ice",
+      "show": "A tub of water at 38 °C and a cup of water at 60 °C. Each is poured over its own big heap of ice.",
+      "a": "The tub",
+      "no": {
+       "The cup, as it is hotter": "same-thing",
+       "Both melt the same": "other-guess"
+      }
+     },
+     {
+      "id": "mix",
+      "show": "You pour a cup of water at 20 °C into a cup of water at 40 °C.",
+      "a": "About 30 °C",
+      "no": {
+       "About 60 °C": "adds-up",
+       "About 40 °C": "other-guess"
+      }
+     },
+     {
+      "id": "mix2",
+      "show": "You pour a cup of 30 °C water into another cup of 30 °C water.",
+      "a": "30 °C",
+      "no": {
+       "60 °C": "adds-up",
+       "15 °C": "other-guess"
+      }
+     },
+     {
+      "id": "hands",
+      "show": "One hand was in cool water, one in warm water. Now both are in the same bowl of lukewarm water.",
+      "a": "One feels warm, one feels cool.",
+      "no": {
+       "Both feel the same, it is one bowl.": "touch-is-a-thermometer",
+       "Neither of them feels anything now.": "other-guess",
+       "Both of them hurt.": "other-guess"
+      }
+     },
+     {
+      "id": "cold",
+      "show": "You hold a snowball. Your hand gets cold.",
+      "a": "Heat goes from hand to snow.",
+      "no": {
+       "Cold creeps from the snow to your hand.": "cold-flows",
+       "The snow makes new cold in your hand.": "cold-flows",
+       "Nothing moves.": "other-guess"
+      }
+     },
+     {
+      "id": "spoon",
+      "show": "A metal spoon and a wooden spoon have lain in one drawer all week.",
+      "a": "Neither",
+      "no": {
+       "The metal one": "touch-is-a-thermometer",
+       "The wooden one": "other-guess"
+      }
+     },
+     {
+      "id": "end",
+      "show": "A warm egg lies in a bowl of cool water for hours.",
+      "a": "When egg and water are equally warm",
+      "no": {
+       "When all the heat of the egg is used up": "same-thing",
+       "Never, since the egg was once warmer": "flows-when-equal",
+       "At once": "other-guess"
+      }
+     },
+     {
+      "id": "word",
+      "show": "Four people talk about soup.",
+      "a": "Heat goes from the soup into the bowl.",
+      "no": {
+       "The heat of the soup is just 60 degrees.": "same-thing",
+       "My thermometer shows the heat of the soup.": "same-thing",
+       "This soup has no heat.": "other-guess"
+      }
+     },
+     {
+      "id": "fridge",
+      "show": "A refrigerator takes heat out of cool milk and gives it to the warmer kitchen.",
+      "a": "No, a motor has to do it.",
+      "no": {
+       "Yes, whenever the milk is cold enough.": "cold-flows",
+       "No, so refrigerators cannot really work.": "other-guess",
+       "Yes, always.": "other-guess"
+      }
+     },
+     {
+      "id": "snowman",
+      "show": "Kim wants to put a coat on a snowman. Ben says: no, that will melt him!",
+      "a": "The coat slows the melting.",
+      "no": {
+       "The coat warms him, so he melts sooner.": "same-thing",
+       "The coat makes no difference to him.": "other-guess",
+       "The coat heats up.": "other-guess"
+      }
+     },
+     {
+      "id": "spark",
+      "show": "A glowing spark from a sparkler has over 1,000 °C. A cup of tea has 70 °C.",
+      "a": "The tea",
+      "no": {
+       "The spark, it is far hotter": "same-thing",
+       "Neither, both are too small to count": "other-guess"
+      }
+     },
+     {
+      "id": "zero",
+      "show": "A block of ice has 0 °C. An ice cube has −20 °C.",
+      "a": "Yes, it is warmer than the cube.",
+      "no": {
+       "No, ice has no heat to give at all.": "cold-flows",
+       "No, only things above zero can do so.": "below-zero"
+      }
+     },
+     {
+      "id": "half",
+      "show": "You drink half of your cocoa at once. It is at 40 °C.",
+      "a": "Still 40 °C",
+      "no": {
+       "Only 20 °C now": "more-is-hotter",
+       "Now 80 °C": "other-guess"
+      }
+     },
+     {
+      "id": "fever",
+      "show": "A tiny baby and a big man both have 37 °C.",
+      "a": "The man",
+      "no": {
+       "The baby": "other-guess",
+       "Both the same": "same-thing"
+      }
+     },
+     {
+      "id": "pool",
+      "show": "A swimming pool has 26 °C. A cup of tea has 70 °C.",
+      "a": "The pool, as all its water holds far more energy",
+      "no": {
+       "The tea, since it is much hotter": "same-thing",
+       "Neither, since snow is too cold": "cold-flows"
+      }
+     },
+     {
+      "id": "scoop",
+      "show": "You scoop a cup of water out of a tub at 35 °C and measure at once.",
+      "a": "35 °C, just the same as in the tub",
+      "no": {
+       "Much less, as a cup is small": "more-is-hotter",
+       "Much more, as it is a cup": "other-guess"
+      }
+     },
+     {
+      "id": "window",
+      "show": "It is winter. You open a window, and the room cools down.",
+      "a": "Heat goes out to the colder air outside.",
+      "no": {
+       "Cold goes from outside into the room.": "cold-flows",
+       "Nothing, a room cools by itself.": "other-guess"
+      }
+     },
+     {
+      "id": "shade",
+      "show": "A big rock and a pebble have lain indoors side by side for a week.",
+      "a": "Neither: both are as warm as the room",
+      "no": {
+       "The rock, as there is more of it": "more-is-hotter",
+       "The pebble, as it is light": "other-guess"
+      }
+     },
+     {
+      "id": "three",
+      "show": "You mix three cups of water at 40 °C with one cup at 20 °C.",
+      "a": "35 °C, nearer to the one there is more of",
+      "no": {
+       "60 °C, both numbers together": "adds-up",
+       "20 °C, as cold always wins": "cold-flows"
+      }
+     },
+     {
+      "id": "freezers",
+      "show": "One freezer is at −20 °C, another at −10 °C.",
+      "a": "The one at −10 °C, nearer to zero",
+      "no": {
+       "The one at −20 °C, more degrees": "below-zero",
+       "Neither, both are cold": "other-guess"
+      }
+     },
+     {
+      "id": "hall",
+      "show": "Ana comes in from the snow and says: this hall is warm. Leo comes from a hot room and says: it is cold.",
+      "a": "With a thermometer, since skin can be fooled",
+      "no": {
+       "Ana decides, as she was outside": "touch-is-a-thermometer",
+       "They feel it once more": "touch-is-a-thermometer"
+      }
+     },
+     {
+      "id": "slower",
+      "show": "A warm stone lies on a small cool stone. The two temperatures get closer and closer.",
+      "a": "Flow more slowly, and stop when both are equal",
+      "no": {
+       "Flow on when both are equally warm": "flows-when-equal",
+       "Turn round, as one stone is small": "size-decides"
+      }
+     },
+     {
+      "id": "report",
+      "show": "The weather report says: 30 degrees today.",
+      "a": "A temperature: it says how hot the air is",
+      "no": {
+       "Heat, because 30 degrees is hot": "same-thing",
+       "Both, the words mean the same": "same-thing"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "three-bowls",
+   "can": "feel",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "twist": "swap: the cool hand into the warm bowl first, the warm hand into the cool one; what will the middle one feel like now?"
+     },
+     {
+      "twist": "now put just one hand in, with nothing before; what does it say?"
+     },
+     {
+      "twist": "tell somebody who has not seen the thermometer that the middle bowl is 10 degrees warmer for one hand; how will you prove that it is not?"
+     }
+    ]
+   },
+   "materials": "three plastic bowls in a row: cool tap water, lukewarm water, warm tap water | a room or bath thermometer, digital or with colored liquid | a towel",
+   "setup": "you test the warm bowl on your wrist: warm, never hot; no ice in the cool one",
+   "ask": "your child puts one hand in the cool bowl, one in the warm bowl, and counts slowly to 60 | then both hands into the middle bowl | ask: what does each hand say? who is right? | now ask the thermometer | say: {twist} | ask: what does skin really notice? | answer: whether heat comes in or goes out, and how fast",
+   "watch": [
+    {
+     "see": "says that heat goes out of one hand and into the other",
+     "means": "has the idea",
+     "next": "ask: where else does your skin fool you like that?"
+    },
+    {
+     "see": "says the middle bowl is warm on one side",
+     "means": "trusts the hand",
+     "next": "stir, and swap the hands"
+    },
+    {
+     "see": "feels no difference",
+     "means": "the outer bowls were too much alike, or it was too short",
+     "next": "count to 60 once more with fresh water"
+    },
+    {
+     "see": "wants hotter water",
+     "means": "thinks more is better",
+     "next": "say: warm is enough; hot water burns"
+    }
+   ],
+   "safety": "warm water comes from the tap, and you test it on your wrist first: warm, never hot | stay beside your child at the water; empty every tub, bowl and cup at once after | never leave the water standing alone: a small child can drown even in a little water | wipe the wet floor | only a thermometer with colored alcohol or a digital one, no glass one with silver liquid: that is mercury; if one breaks: everyone and all pets leave the room at once, nobody walks through the drops, no child helps; a grown-up opens a window to the outside, shuts the door to the rest of the home, uses no vacuum and no broom, pours nothing down a drain, calls Poison Help 1-800-222-1222 and asks what to do"
+  },
+  {
+   "id": "same-degrees-more-heat",
+   "can": "amount",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tool": "a clock",
+      "n": "two"
+     },
+     {
+      "tool": "a room or bath thermometer that may get wet",
+      "n": "three"
+     },
+     {
+      "tool": "a clock and a room or bath thermometer that may get wet",
+      "n": "four"
+     }
+    ]
+   },
+   "materials": "a plastic cup and a big plastic bowl | lukewarm tap water | equal ice cubes | {tool}",
+   "setup": "fill the cup and the bowl from one jug, so that both have the same temperature; check it with the hand or the thermometer",
+   "ask": "ask: which one is warmer? | answer: neither | put {n} ice cubes in each at the same moment | ask before: in which one will the ice be gone first? which will be cooler at the end? | usual result: the ice goes sooner in the bowl, and the bowl stays warmer | ask: same degrees, so why? | answer: the bowl holds much more water and can give much more heat | ask: which would you use to thaw a big block of ice: a cup of hot tea or a tub of lukewarm water?",
+   "watch": [
+    {
+     "see": "says same temperature, but more energy in the bowl",
+     "means": "keeps the two apart",
+     "next": "ask: which of the two did the thermometer show?"
+    },
+    {
+     "see": "says the bowl was warmer",
+     "means": "more seems hotter",
+     "next": "fill a cup from the bowl and measure both"
+    },
+    {
+     "see": "the ice in the cup does not melt completely",
+     "means": "the water there has come down close to 0 °C",
+     "next": "ask: why does nothing more happen quickly now?"
+    },
+    {
+     "see": "says the ice spread its cold",
+     "means": "daily talk",
+     "next": "ask: who lost energy, who got it?"
+    }
+   ],
+   "safety": "warm water comes from the tap, and you test it on your wrist first: warm, never hot | stay beside your child at the water; empty every tub, bowl and cup at once after | never leave the water standing alone: a small child can drown even in a little water | wipe the wet floor | ice: from the freezer with a dry cloth or a spoon, not with a wet hand; only a moment in bare hands; ice cubes are a choking risk for a child under 3 or one who mouths things | only a thermometer with colored alcohol or a digital one, no glass one with silver liquid: that is mercury; if one breaks: everyone and all pets leave the room at once, nobody walks through the drops, no child helps; a grown-up opens a window to the outside, shuts the door to the rest of the home, uses no vacuum and no broom, pours nothing down a drain, calls Poison Help 1-800-222-1222 and asks what to do"
+  },
+  {
+   "id": "guess-the-mix",
+   "can": "mix",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mix": "one cup of cool and one cup of warm water",
+      "r": "about in the middle"
+     },
+     {
+      "mix": "three cups of warm and one cup of cool water",
+      "r": "nearer to the warm one: a quarter of the way down"
+     },
+     {
+      "mix": "one cup of warm and three cups of cool water",
+      "r": "nearer to the cool one: a quarter of the way up"
+     }
+    ]
+   },
+   "materials": "plastic cups of one size, a plastic jug | cool tap water and warm tap water | a room or bath thermometer that may get wet | paper",
+   "setup": "measure the cool and the warm water first and write both numbers down; work quickly, so that the warm water does not cool",
+   "ask": "say: I mix {mix}. write down your bet in degrees, before we measure | stir and measure | usual result: {r}, often a bit cooler, since jug and air get some of the heat | ask: could it ever be warmer than the warm water? why not? | then your child invents a mix that should come out at a number you name",
+   "watch": [
+    {
+     "see": "bets nearer to the one there is more of",
+     "means": "counts amount and temperature",
+     "next": "ask: what would ten cups to one give?"
+    },
+    {
+     "see": "adds the two numbers",
+     "means": "mixing adds amounts",
+     "next": "ask: is the mix hotter than the warm one? feel it"
+    },
+    {
+     "see": "always bets the middle",
+     "means": "right for equal amounts",
+     "next": "try three cups to one"
+    },
+    {
+     "see": "is off by a degree or two",
+     "means": "normal: heat goes into the jug",
+     "next": "say: a bet that close is very good"
+    }
+   ],
+   "safety": "warm water comes from the tap, and you test it on your wrist first: warm, never hot | stay beside your child at the water; empty every tub, bowl and cup at once after | never leave the water standing alone: a small child can drown even in a little water | wipe the wet floor | only a thermometer with colored alcohol or a digital one, no glass one with silver liquid: that is mercury; if one breaks: everyone and all pets leave the room at once, nobody walks through the drops, no child helps; a grown-up opens a window to the outside, shuts the door to the rest of the home, uses no vacuum and no broom, pours nothing down a drain, calls Poison Help 1-800-222-1222 and asks what to do"
+  }
+ ],
+ "left_out": {
+  "reading": "reading a thermometer is in temperature-reading",
+  "touch and materials": "why metal feels cold is in heat-conduction-basics"
+ },
+ "sources": [
+  "https://beyondpenguins.ehe.osu.edu/?p=2919",
+  "https://arbs.nzcer.org.nz/node/7346",
+  "https://edu.rsc.org/resources/students-ideas-about-changes-of-state-beyond-appearances/4017768.article",
+  "https://en.wikipedia.org/wiki/Sparkler"
+ ]
+}

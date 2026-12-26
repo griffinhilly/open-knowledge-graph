@@ -22,60 +22,81 @@ status: validated
 # Pronoun Reference Clarity
 
 ## Core Idea
-A pronoun reference is clear when the antecedent is unambiguous and grammatically present in the text. Vague pronoun reference occurs when a pronoun could refer to more than one antecedent, when the antecedent is implied rather than stated, or when 'this,' 'that,' or 'which' refers to an entire clause rather than a specific noun. Clarifying pronoun reference is a key revision skill.
+A pronoun such as “it”, “she” or “they” points back to somebody or something. Your reader must find it without guessing. One trouble is that two could be meant: “The plate fell on the cup, and it broke.” Another is that the thing is never named: “Omar is a painter. It hangs in our hall.” Then name the thing again, or turn the sentence round.
 
 ## How It's Best Learned
-Read sentences in isolation and ask: 'What, specifically, does this pronoun refer to?' Rewrite ambiguous examples multiple ways depending on intended meaning, demonstrating how meaning changes with clarification.
+1. In a text of yours, put a ring round each “it”, “this”, “he”, “she” and “they”.
+2. Draw an arrow from each one to the word it means.
+3. If there is no word there, write it in.
+4. If two words fit, name the right one or turn the sentence round.
+5. Read it to somebody who does not know the story. Let them stop you each time they want to ask “who” or “what”.
+
+If you are stuck, put each noun in place of the pronoun and read it aloud. How many of them make sense?
 
 ## Common Misconceptions
-- Assuming context will always disambiguate a vague pronoun for the reader.
-- Overlooking broad reference (This shows that…) as a reference error because the sentence still 'sounds fine' when read quickly.
+- You know what you mean, so you think your reader does too. Your reader has only the words.
+- You think the nearest noun is always the one. In “The hens ate seeds because they were hungry”, it is the hens.
+- You name everything again each time. If only one thing fits, a pronoun is fine.
+- You write “it” for something that you never named, as in “She is a baker, and I want to learn it.” Name the thing: baking.
+- You begin with “this” and leave open what you mean. Add a noun, such as “this noise”.
 
 ## Questions
 
 ```yaml
-- question: "Read this sentence: 'When Maria called Sophie, she was nervous.' What is the primary problem with this sentence?"
+- question: "Read this sentence: “When Maria called Sophie, she was nervous.” What is wrong with it?"
   type: multiple-choice
   options:
-    - "The verb tense is incorrect — 'was' should be 'is'"
-    - "The pronoun 'she' is ambiguous because it could refer to either Maria or Sophie"
-    - "The sentence is a fragment because it begins with 'when'"
-    - "Pronouns cannot refer to people — only to things"
+    - "The verb is in the wrong time"
+    - "“She” could be Maria or Sophie"
+    - "It is only a piece of a sentence"
+    - "“She” cannot stand for a person"
   answer: 1
-  explanation: "The pronoun 'she' has two equally plausible antecedents — Maria and Sophie. Both are grammatically valid: either could have been nervous. This is ambiguous reference — the reader must guess the intended meaning. The fix is to replace the pronoun with the specific noun: 'When Maria called Sophie, Maria was nervous.' Note that the problem is *reference*, not agreement — 'she' correctly matches both antecedents in number and gender."
+  explanation: "“She” could be Maria or Sophie, and the reader must guess. Write: “When Maria called Sophie, Maria was nervous.”"
 
-- question: "Consider: 'My father is a surgeon, and I've always been fascinated by it.' What type of pronoun reference error does 'it' represent?"
+- question: "“Omar is a painter. It hangs in our hall.” What is wrong?"
   type: multiple-choice
   options:
-    - "Ambiguous reference — 'it' could refer to either 'father' or 'surgeon'"
-    - "Implied antecedent — 'it' refers to 'surgery,' a noun that never appears in the sentence"
-    - "Agreement error — 'it' should be 'them'"
-    - "No error — context makes the meaning clear enough"
+    - "There are two painters."
+    - "The picture is never named."
+    - "It should be “they”, for Omar."
+    - "Nothing at all is wrong here."
   answer: 1
-  explanation: "This is an implied antecedent error. The intended referent is 'surgery' or 'medicine,' but that noun is never written — it must be inferred from the word 'surgeon.' The antecedent exists in the reader's mind but not on the page. Good writing requires the antecedent to be explicitly stated, not merely implied. The fix: 'I've always been fascinated by surgery' or 'I've always been fascinated by the field.'"
+  explanation: "Write: “One of his pictures hangs in our hall.”"
 
-- question: "Broad reference occurs when 'this,' 'that,' 'which,' or 'it' refers to an entire preceding idea rather than to a specific noun."
+- question: "“The hens ate the seeds because they were hungry.” The reader can tell who was hungry."
   type: true-false
   answer: true
-  explanation: "Broad reference is exactly this pattern: a pronoun pointing back at a clause, situation, or concept instead of a distinct noun. For example, 'She quit her job, which surprised everyone' — 'which' refers to the whole preceding event, not any single noun. This is grammatically tolerated but rhetorically imprecise because the reader must reconstruct what exactly caused surprise. Broad reference is the hardest category to catch because the sentences sound fluent and natural."
+  explanation: "Two nouns are there, but seeds are never hungry."
 
-- question: "If a reader can figure out what a pronoun refers to from context, the pronoun reference is clear and acceptable."
+- question: "If the writer knows what “it” means, the reader knows too."
   type: true-false
   answer: false
-  explanation: "Comprehensibility is not the standard for clear reference — precision is. 'My father is a doctor, and I've always wanted to do it' is inferable, but the antecedent 'it' (medicine? doctoring?) is never stated. Forcing readers to infer antecedents places unnecessary cognitive load on them and introduces the risk of misreading. Good pronoun reference ensures the antecedent is unambiguously stated in the text, not just guessable from context."
+  explanation: "The writer has the picture in the head. The reader has only the words."
 
-- question: "What is the difference between ambiguous pronoun reference and an implied antecedent? Give one example of each and explain how you would fix it."
+- question: "Mend this in two ways: “Ben waved to Omar, and he laughed.”"
   type: short-answer
-  answer: "Ambiguous reference: two or more stated nouns are plausible antecedents (e.g., 'When Tom met Bill, he smiled' — who smiled?). Fix: replace the pronoun with the specific noun. Implied antecedent: the pronoun refers to a noun that was never actually written (e.g., 'She's a doctor and loves it' — 'it' implies 'medicine' but that word doesn't appear). Fix: state the noun explicitly."
-  explanation: "Both errors make readers work harder than they should, but they differ in kind. Ambiguous reference gives too many antecedents; implied antecedent gives none. In both cases the fix is the same family of moves: name the referent explicitly rather than expecting the reader to track or infer it."
+  answer: "“Ben waved to Omar, and Omar laughed.” Or: “Ben laughed and waved to Omar.”"
+  explanation: "The name again, or another order, tells who laughed."
 ```
 
 ## Explainer
 
-From pronoun agreement, you know that a pronoun must match its antecedent in number and gender: "The students submitted *their* papers." That prerequisite handles the *agreement* problem. Pronoun reference clarity handles a related but distinct problem: even a grammatically agreeing pronoun can fail if the reader cannot identify *which* noun it refers to. Agreement asks "does the pronoun match?" Reference clarity asks "can the reader find the match without guessing?"
+**I called my aunt, but she was out.** Who is **she**? My aunt. That is easy.
 
-The most common failure is **ambiguous reference** — two or more plausible antecedents that the pronoun could logically point to. "When Maria called Sophie, she was nervous" leaves the reader uncertain: who was nervous, Maria or Sophie? Both are grammatically valid antecedents for "she." The fix is almost always to replace the pronoun with the specific noun: "When Maria called Sophie, Maria was nervous." Writers resist this because it sounds repetitive, but clarity outranks elegance. A second pass for pronoun reference is a standard revision strategy: for each pronoun, ask "what is the nearest preceding noun that this could refer to?" If more than one answer is plausible, the reference is ambiguous.
+**The plate fell on the cup, and it broke.** What broke? Two could be meant. The writer knows, but the reader was not there.
 
-**Implied antecedent** is subtler. "My father is a lawyer, and I want to be one too" works fine — "one" refers to "a lawyer," which is explicit. But "My father is a lawyer, and I've always been fascinated by it" is vaguer — "it" presumably refers to law, but that noun never actually appears. The antecedent is implied by context, not stated. Readers can often infer the intended meaning, but inference places cognitive load on the reader that careful writing avoids.
+There are ways out:
 
-**Broad reference** — where "this," "that," "which," or "it" refers to an entire preceding clause or idea rather than a specific noun — is the hardest category to catch because it feels natural in speech. "The company cut its staff by 40%, which caused widespread panic." What exactly caused the panic: the cuts themselves, the announcement, the scale? "Which" is pointing at a situation, not a noun. The fix is to name the referent explicitly: "...which *news* caused widespread panic" or restructure to avoid the pronoun. Developing sensitivity to broad reference is a mark of advanced editing ability, because these constructions are grammatically tolerated but rhetorically imprecise.
+- Name it: **The cup broke.**
+- Turn it round: **The plate broke when it fell on the cup.**
+- Let somebody speak: **Ana said to Mia, "I have won!"**
+
+Here is another trouble: **Rosa is a drummer, and we hear it at night.** Hear what? The drum is not named. Write: **We hear her drum.**
+
+Often two nouns are there, and the sense helps. In **The hens ate seeds because they were hungry**, seeds are never hungry. That is clear enough.
+
+**They** can mean many people or one, as in **Alex packed their bag**. If a group is there too, use the name.
+
+**This** and **which** can point to a whole idea: **It rained, which was good for the beans.** That is fine in talk and in much writing. In a report, a noun makes it clearer.
+
+Here is a good check. Let somebody who was not there read your text.

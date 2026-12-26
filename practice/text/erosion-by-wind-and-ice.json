@@ -1,0 +1,148 @@
+{
+ "title": "Erosion by wind and ice",
+ "intro": "Your child is learning how wind and ice wear land down. Wind moves dust and sand, and a glacier, a slow river of ice, scratches rock with the stones frozen into it.",
+ "errors": {
+  "mixes-the-agents": {
+   "means": "Your child may be naming another force. Several can work in one place.",
+   "next": "Ask, \"Which trace is left here: fine sorted sand, scratches, or a winding channel?\""
+  },
+  "ice-stands-still": {
+   "means": "Your child may think a glacier does not move, since it is too slow to see.",
+   "next": "Ask, \"How did a stone from the mountain get into the valley?\""
+  },
+  "wind-lifts-all": {
+   "means": "Your child may think wind can carry big stones as water can, because a storm feels so strong.",
+   "next": "Ask, \"What stays on the beach when sand flies?\""
+  },
+  "wind-only-desert": {
+   "means": "Your child may think wind takes soil only in deserts, since dunes are the best-known picture.",
+   "next": "Ask, \"What happens to a dry field in a storm?\""
+  },
+  "ice-is-clean": {
+   "means": "Your child may think ice itself does the scratching, since clean ice looks hard enough.",
+   "next": "A grown-up takes the cubes from the freezer. With a dry cloth, rub a clean ice cube on clay, then one with sand in it."
+  },
+  "wrong-group": {
+   "means": "It may be a guess, or the groups may be new to your child.",
+   "next": "Read the reason together, then ask for one more thing that belongs in that group."
+  }
+ },
+ "tasks": {
+  "wind-ice-or-river": {
+   "title": "Wind, ice or river?",
+   "about": "This checks whether your child can tell from the traces who was at work."
+  },
+  "wind-and-ice-why": {
+   "title": "Why wind and ice do that",
+   "about": "This checks whether your child can explain how wind and ice work."
+  },
+  "two-ice-cubes": {
+   "title": "Two ice cubes",
+   "materials": "Two open plastic cups or an ice tray (one part with plain water, one with water, a spoon of play sand and some grit, frozen overnight), playdough rolled flat, a dry cloth and a tray.",
+   "setup": "You take the cubes out. Your child holds a cube with the dry cloth, sandy side down.",
+   "say": "Ask first, \"Which cube will leave marks?\" Then {pull}. Usual result: {r}. Ask, \"What did the ice do, and what did the sand do?\" The ice carries, and the stones scratch. Ask, \"{q}\"",
+   "watch": [
+    {
+     "see": "Says the ice scratched.",
+     "means": "Ice and stones work as one.",
+     "next": "Look at the track of the clean cube again and ask, \"What is missing?\""
+    },
+    {
+     "see": "Uses the word push or carry for the ice.",
+     "means": "Your child sees the two jobs.",
+     "next": "Ask, \"How thick would the ice have to be to press down hard?\""
+    },
+    {
+     "see": "Gets no scratches.",
+     "means": "The sand sits in the middle of the cube.",
+     "next": "Let it melt a little until sand shows, then try again."
+    }
+   ],
+   "safety": "Freeze water only in an open plastic cup or tray, never in glass or a closed bottle. Hold ice with a dry cloth, and not for long. If it sticks to the skin, do not pull: run lukewarm water over it. Ice is a choking risk for a child under 3 or one who mouths things. Use playdough from a shop, or a recipe that cooks the dough, never dough made with raw flour. It is not for eating. Many contain wheat, so check for allergy. Keep it from pets (salt). The test dough goes in the trash, since sand is in it. Keep sand and grit from eyes and mouths. Wash hands and wipe up water.",
+   "values": {
+    "the clean cube leaves a wet, smooth track; the sandy one leaves scratches in the direction of the push": "the clean cube leaves a wet, smooth track, and the sandy one leaves scratches in the direction of the push",
+    "the groove gets wider and rounder at the bottom: nearer to a U": "the groove gets wider and rounder at the bottom, nearer to a U"
+   }
+  },
+  "wind-in-a-box": {
+   "title": "Wind in a box",
+   "materials": "A deep, clear plastic box, play sand, {c}, a stiff piece of cardboard and goggles for everybody.",
+   "setup": "You put it all in the box: {c}. Set the box on the ground outdoors on a calm day, or on a wide sheet indoors. Everybody stands on the side the wind comes from.",
+   "say": "Ask first, \"What will move, and what will stay?\" Your child waves the cardboard slowly, low over the rim, ten times. Look from the side. Usual result: {r}. Ask, \"{q}\" Then ask, \"How is this different from what water does?\" (Water can move bigger stones.)",
+   "watch": [
+    {
+     "see": "Waves so hard that sand flies out.",
+     "means": "It is fun.",
+     "next": "Stop, put the cardboard down, and agree on ten slow waves."
+    },
+    {
+     "see": "Says that wind takes the light grains and leaves the heavy ones.",
+     "means": "Your child has the idea of sorting.",
+     "next": "Ask, \"Where would the light ones come down?\""
+    },
+    {
+     "see": "Sees nothing move.",
+     "means": "The sand is damp or the box too deep.",
+     "next": "Use dry sand and fill the box a little higher."
+    }
+   ],
+   "safety": "Use clean play sand only. You and your child wear goggles. Nobody stands or sits downwind. No blowing with the mouth or a straw, and no fan: sand flies into eyes and dust can be breathed in. For sand in an eye, do not rub: rinse with clean lukewarm water, and see a doctor if it still hurts. Sweep the floor, since spilled sand is slippery. With asthma or a cough, watch a video of a dune instead."
+  },
+  "whose-valley": {
+   "title": "Whose valley?",
+   "materials": "Paper and pencils, and if you like, photos from a park website.",
+   "setup": "Draw or find three pictures: {pic}.",
+   "say": "Your child is the land detective. Ask, \"Who was here? What is the evidence? How sure are you, from one to five?\" Answer: {ans}. Ask, \"Which other force may have worked here later?\" Ask, \"What would you look for on the ground to be more sure?\"",
+   "watch": [
+    {
+     "see": "Names a trace as a reason.",
+     "means": "Your child is arguing from evidence.",
+     "next": "Ask, \"Could another force leave the same trace?\""
+    },
+    {
+     "see": "Says wind made the arch.",
+     "means": "This is very common, also in old books.",
+     "next": "Ask, \"What does water do in a crack in the stone when it freezes?\""
+    }
+   ],
+   "safety": "Use pictures only. On a real trip, stay well back from the edge of cliffs, steep banks and quarries and well away from the foot, with no climbing: they can break without warning. Never go on or under a glacier or a dune slope without a grown-up who knows the place.",
+   "values": {
+    "V: river; U: glacier; boulder: carried by ice": "V is a river, U is a glacier, and the boulder was carried by ice",
+    "dune: wind, which blew from the gentle side; winding bed: river; scratches: ice, along their direction": "the dune is from wind, which blew from the gentle side; the winding bed is from a river; the scratches are from ice, which moved along their direction",
+    "arch: mostly water and frost; pebbles: wind took the sand; ridge: left by a glacier": "the arch is mostly from water and frost, at the pebbles the wind took the sand, and the ridge was left by a glacier"
+   }
+  }
+ },
+ "lines": {
+  "agent": "Who did this? Tap one. Then tap the check mark.",
+  "agent.wind": "Only light, dry bits were moved. Wind takes dust and sand and leaves the heavier stones.",
+  "agent.ice": "A huge, slow mass of ice drags stones of every size. It scrapes the rock below.",
+  "agent.river": "Running water follows one winding bed. It cuts down and makes stones round.",
+  "agent.r1": "Flying sand bounces low, so it rubs most near the ground.",
+  "agent.r2": "The big glacier dug deeper than the small one at its side.",
+  "agent.r3": "The gray is rock ground to powder under the ice.",
+  "wi.move": "What does that show? Tap one. Then tap the check mark.",
+  "wi.move.why": "A glacier is so heavy that it slowly flows, slides and bends.",
+  "wi.melt": "Did the ice flow uphill? Tap one. Then tap the check mark.",
+  "wi.melt.why": "Ice still flows down. But at the end more melts than arrives.",
+  "wi.scratch": "What made the scratches? Tap one. Then tap the check mark.",
+  "wi.scratch.why": "The ice holds the stones and pushes them over the rock like sandpaper.",
+  "wi.arch": "What does the park say? Tap one. Then tap the check mark.",
+  "wi.arch.why": "Water loosens the sand grains and ice splits the rock. Then pieces fall out.",
+  "wi.height": "Why is it worn only low down? Tap one. Then tap the check mark.",
+  "wi.height.why": "Dust rises high, but sand is too heavy for that.",
+  "wi.stones": "Where is the rest? Tap one. Then tap the check mark.",
+  "wi.stones.why": "Wind sorts. Light grains go and heavy ones stay.",
+  "wi.field": "Which one loses soil? Tap one. Then tap the check mark.",
+  "wi.field.why": "Stems slow the wind at the ground, and roots hold the soil.",
+  "wi.wet": "Why does no sand fly? Tap one. Then tap the check mark.",
+  "wi.wet.why": "Wind can take only dry, loose grains.",
+  "wi.boulder": "How did it get there? Tap one. Then tap the check mark.",
+  "wi.boulder.why": "Neither wind nor a brook can move such a stone. Ice can carry any size.",
+  "wi.u": "What will it look like when the ice is gone? Tap one. Then tap the check mark.",
+  "wi.u.why": "The ice scrapes the floor and both sides at once.",
+  "wi.sort": "Which one did a glacier leave? Tap one. Then tap the check mark.",
+  "wi.sort.why": "Melting ice drops all it holds at once. Wind sorts by weight.",
+  "agent.r4": "Running water carries mud, gravel and logs along, and drops them where it slows down."
+ }
+}

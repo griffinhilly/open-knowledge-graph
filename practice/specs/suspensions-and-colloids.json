@@ -1,0 +1,669 @@
+{
+ "topic": "suspensions-and-colloids",
+ "understand": {
+  "three": "solution: clear, stays mixed; suspension: cloudy, its bits sink or float up when it stands; colloid: cloudy or milky, stays mixed",
+  "size": "the difference is the size of the bits: tiniest in a solution, bigger in a colloid, biggest in a suspension",
+  "light": "a beam of light shows as a stripe in a colloid and in cloudy water, not in a true solution",
+  "filter": "a paper filter takes the bits out of a suspension, but not out of a solution or a colloid",
+  "color": "clear does not mean colorless: apple juice from a carton is clear and yellow",
+  "shake": "shake well on a label means that something settles or parts when it stands"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells three kinds of mixture by clear or cloudy, settles or stays"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "uses standing, light and filtering as tests"
+  },
+  "light": {
+   "claim": "explain",
+   "does": "uses a beam of light and time to tell the kinds apart"
+  },
+  "settle": {
+   "claim": "produce",
+   "does": "measures how fast things settle and explains the order"
+  },
+  "label": {
+   "claim": "transfer",
+   "does": "finds suspensions and colloids at home by reading and looking"
+  }
+ },
+ "errors": {
+  "cloudy-is-one-thing": {
+   "looks": "takes every cloudy liquid for the same kind",
+   "suggests": "cloudy is what the eye sees first",
+   "next": "let it stand for an hour: does anything sink?"
+  },
+  "mixed-is-dissolved": {
+   "looks": "thinks all that is stirred in has dissolved",
+   "suggests": "after stirring it all looks even",
+   "next": "wait and look at the bottom"
+  },
+  "color-is-cloudy": {
+   "looks": "takes a colored clear liquid for a cloudy one",
+   "suggests": "color and cloudiness both change the look",
+   "next": "ask: can you read print through it?"
+  },
+  "stays-mixed-forever": {
+   "looks": "thinks a shaken mix will stay so",
+   "suggests": "it looks even right after shaking",
+   "next": "set it down and look again after ten minutes"
+  },
+  "filter-does-all": {
+   "looks": "thinks a filter can part everything",
+   "suggests": "it works so well with sand",
+   "next": "pour milk through a coffee filter: what stays behind?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be a guess, or the groups are new",
+   "next": "read the reason together, then ask for one more thing that belongs there"
+  }
+ },
+ "lines": {
+  "kind": "clear or cloudy? does it settle when it stands? | which kind is it?",
+  "kind.sol": "the bits are so tiny that light goes straight through and nothing ever sinks",
+  "kind.sus": "the bits are big enough to sink or float up when nobody stirs",
+  "kind.col": "the bits are too small to sink but big enough to scatter light, so it looks milky or foggy",
+  "kind.r1": "clear can have a color: you can still read print through it",
+  "kind.r2": "yellow but clear, and nothing sinks in it",
+  "kind.r3": "it looks like milk at first, but after some time a white layer lies on the bottom",
+  "kind.r4": "fat and protein float in it as tiny bits; milk from the shop does not settle in a glass",
+  "kind.r5": "drops so small that they hang in the air",
+  "kind.r6": "tiny drops of oil in water and vinegar; egg keeps them apart",
+  "kind.r7": "tiny bubbles of air in cream",
+  "kind.r8": "it has tiny drops of fat in water, too small to part while it stands",
+  "kind.r9": "solid bits so small that they float in the air",
+  "kind.r10": "tiny drops of water in fat",
+  "kind.r11": "tiny bubbles of gas in soapy water",
+  "kind.r12": "tiny bubbles of air in a sugar mass",
+  "kind.r13": "tiny bits spread in water that do not sink",
+  "kind.r14": "drops so small that rising air holds them up",
+  "susp.wait": "what was in that one?",
+  "susp.wait.why": "starch grains sink; milk stays milky, and salt water is clear",
+  "susp.beam": "which one is a solution?",
+  "susp.beam.why": "in a solution the bits are too tiny to throw the light sideways",
+  "susp.tea": "is it cloudy?",
+  "susp.tea.why": "cloudy means that you cannot see sharply through it; color is another matter",
+  "susp.label": "what could happen if the grown-up forgot to shake it?",
+  "susp.label.why": "the medicine sinks; the top has little of it and the bottom much; a grown-up shakes and measures it",
+  "susp.filter": "what do you find?",
+  "susp.filter.why": "the bits in milk are smaller than the holes of the paper",
+  "susp.dressing": "did the oil dissolve?",
+  "susp.dressing.why": "drops of a liquid in another liquid; without a helper such as egg or mustard they join again",
+  "susp.egg": "what does the egg do?",
+  "susp.egg.why": "the drops stay tiny and cannot join; that makes it a colloid",
+  "susp.salt": "how much salt lies on the bottom?",
+  "susp.salt.why": "dissolved bits never settle; only when water leaves does salt come out",
+  "susp.fog": "why?",
+  "susp.fog.why": "fog is a colloid: drops of water in air",
+  "susp.size": "which one is in the middle?",
+  "susp.size.why": "sugar in a solution is the tiniest, sand the biggest; so a colloid lies between a solution and a suspension",
+  "susp.pond": "what happened?",
+  "susp.pond.why": "mud in water is a suspension: when the water is still, the bits settle"
+ },
+ "tasks": [
+  {
+   "id": "solution-suspension-colloid",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "sol": "solution: clear, stays mixed",
+     "sus": "suspension: settles when it stands",
+     "col": "colloid: cloudy, stays mixed"
+    },
+    "items": [
+     {
+      "t": "Salt water",
+      "g": "sol",
+      "e": {
+       "sus": "mixed-is-dissolved",
+       "col": "mixed-is-dissolved"
+      }
+     },
+     {
+      "t": "Sugar water",
+      "g": "sol",
+      "e": {
+       "sus": "mixed-is-dissolved",
+       "col": "mixed-is-dissolved"
+      }
+     },
+     {
+      "t": "Water with a drop of blue food coloring",
+      "g": "sol",
+      "e": {
+       "sus": "color-is-cloudy",
+       "col": "color-is-cloudy"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "White vinegar",
+      "g": "sol",
+      "e": {
+       "sus": "cloudy-is-one-thing",
+       "col": "cloudy-is-one-thing"
+      }
+     },
+     {
+      "t": "Yellow apple juice you can read through",
+      "g": "sol",
+      "e": {
+       "sus": "color-is-cloudy",
+       "col": "color-is-cloudy"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Clear sea water without any sand",
+      "g": "sol",
+      "e": {
+       "sus": "mixed-is-dissolved",
+       "col": "mixed-is-dissolved"
+      }
+     },
+     {
+      "t": "Tap water with its minerals",
+      "g": "sol",
+      "e": {
+       "sus": "mixed-is-dissolved",
+       "col": "mixed-is-dissolved"
+      }
+     },
+     {
+      "t": "Sugar syrup you can read through",
+      "g": "sol",
+      "e": {
+       "sus": "cloudy-is-one-thing",
+       "col": "cloudy-is-one-thing"
+      }
+     },
+     {
+      "t": "Blue mouthwash you can see through",
+      "g": "sol",
+      "e": {
+       "sus": "color-is-cloudy",
+       "col": "color-is-cloudy"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Flat lemon soda you can read through",
+      "g": "sol",
+      "e": {
+       "sus": "mixed-is-dissolved",
+       "col": "mixed-is-dissolved"
+      }
+     },
+     {
+      "t": "Eye drops as clear as water",
+      "g": "sol",
+      "e": {
+       "sus": "cloudy-is-one-thing",
+       "col": "cloudy-is-one-thing"
+      }
+     },
+     {
+      "t": "Sand shaken in water",
+      "g": "sus",
+      "e": {
+       "sol": "mixed-is-dissolved",
+       "col": "mixed-is-dissolved"
+      }
+     },
+     {
+      "t": "Muddy water after a storm",
+      "g": "sus",
+      "e": {
+       "sol": "cloudy-is-one-thing",
+       "col": "cloudy-is-one-thing"
+      }
+     },
+     {
+      "t": "Cornstarch stirred in cold water",
+      "g": "sus",
+      "e": {
+       "sol": "cloudy-is-one-thing",
+       "col": "cloudy-is-one-thing"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Orange juice with bits of pulp",
+      "g": "sus",
+      "e": {
+       "sol": "cloudy-is-one-thing",
+       "col": "cloudy-is-one-thing"
+      }
+     },
+     {
+      "t": "Glitter in a snow globe",
+      "g": "sus",
+      "e": {
+       "sol": "stays-mixed-forever",
+       "col": "stays-mixed-forever"
+      }
+     },
+     {
+      "t": "Chalk dust stirred in water",
+      "g": "sus",
+      "e": {
+       "sol": "cloudy-is-one-thing",
+       "col": "cloudy-is-one-thing"
+      }
+     },
+     {
+      "t": "Coffee grounds in cold water",
+      "g": "sus",
+      "e": {
+       "sol": "mixed-is-dissolved",
+       "col": "mixed-is-dissolved"
+      }
+     },
+     {
+      "t": "Old poster paint with a layer at the bottom",
+      "g": "sus",
+      "e": {
+       "sol": "stays-mixed-forever",
+       "col": "stays-mixed-forever"
+      }
+     },
+     {
+      "t": "Soil shaken in a jar of water",
+      "g": "sus",
+      "e": {
+       "sol": "mixed-is-dissolved",
+       "col": "mixed-is-dissolved"
+      }
+     },
+     {
+      "t": "Medicine with a white layer at the bottom",
+      "g": "sus",
+      "e": {
+       "sol": "stays-mixed-forever",
+       "col": "stays-mixed-forever"
+      }
+     },
+     {
+      "t": "Dried herbs shaken in vinegar",
+      "g": "sus",
+      "e": {
+       "sol": "mixed-is-dissolved",
+       "col": "mixed-is-dissolved"
+      }
+     },
+     {
+      "t": "Milk from a carton",
+      "g": "col",
+      "e": {
+       "sol": "cloudy-is-one-thing",
+       "sus": "cloudy-is-one-thing"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Fog over a field",
+      "g": "col",
+      "e": {
+       "sol": "cloudy-is-one-thing",
+       "sus": "cloudy-is-one-thing"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Mayonnaise",
+      "g": "col",
+      "e": {
+       "sol": "mixed-is-dissolved",
+       "sus": "mixed-is-dissolved"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Whipped cream",
+      "g": "col",
+      "e": {
+       "sol": "cloudy-is-one-thing",
+       "sus": "cloudy-is-one-thing"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Cream for coffee",
+      "g": "col",
+      "e": {
+       "sol": "mixed-is-dissolved",
+       "sus": "mixed-is-dissolved"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Smoke that hangs in the air",
+      "g": "col",
+      "e": {
+       "sol": "cloudy-is-one-thing",
+       "sus": "cloudy-is-one-thing"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Butter",
+      "g": "col",
+      "e": {
+       "sol": "mixed-is-dissolved",
+       "sus": "mixed-is-dissolved"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Shaving foam",
+      "g": "col",
+      "e": {
+       "sol": "cloudy-is-one-thing",
+       "sus": "cloudy-is-one-thing"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A marshmallow",
+      "g": "col",
+      "e": {
+       "sol": "mixed-is-dissolved",
+       "sus": "mixed-is-dissolved"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "White school glue",
+      "g": "col",
+      "e": {
+       "sol": "cloudy-is-one-thing",
+       "sus": "cloudy-is-one-thing"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A white cloud in the sky",
+      "g": "col",
+      "e": {
+       "sol": "cloudy-is-one-thing",
+       "sus": "cloudy-is-one-thing"
+      },
+      "w": "r14"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-gives-it-away",
+   "can": "test",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "susp",
+    "items": [
+     {
+      "id": "wait",
+      "show": "Two glasses look alike: white and cloudy. After an hour one has a white layer at the bottom.",
+      "a": "Starch and water",
+      "no": {
+       "Milk": "cloudy-is-one-thing",
+       "Salt water": "mixed-is-dissolved"
+      }
+     },
+     {
+      "id": "beam",
+      "show": "A flashlight shines from the side through two glasses of liquid. In glass A you see the beam as a stripe. In glass B you see no stripe.",
+      "a": "Glass B",
+      "no": {
+       "Glass A": "cloudy-is-one-thing",
+       "Both of them": "mixed-is-dissolved"
+      }
+     },
+     {
+      "id": "tea",
+      "show": "A glass of liquid is dark yellow. You can read a newspaper through it.",
+      "a": "No, it is clear and colored",
+      "no": {
+       "Yes, everything colored is cloudy": "color-is-cloudy",
+       "Yes, for it is not like water": "color-is-cloudy"
+      }
+     },
+     {
+      "id": "label",
+      "show": "On a bottle of medicine it says: shake well before use.",
+      "a": "Too little medicine now, too much later",
+      "no": {
+       "The medicine would freeze in the bottle": "cloudy-is-one-thing",
+       "Nothing, it has dissolved": "mixed-is-dissolved"
+      }
+     },
+     {
+      "id": "filter",
+      "show": "You pour milk through a coffee filter.",
+      "a": "Milk in the cup, hardly anything in the paper",
+      "no": {
+       "Water in the cup and all the white stuff in the paper": "filter-does-all",
+       "Nothing in the cup, for the paper holds all of the milk back": "filter-does-all"
+      }
+     },
+     {
+      "id": "dressing",
+      "show": "Oil and vinegar are shaken hard. After five minutes the oil lies on top again.",
+      "a": "No, it was only in small drops",
+      "no": {
+       "Yes, and then it froze on top": "mixed-is-dissolved",
+       "Yes, but the vinegar pushed it out": "mixed-is-dissolved"
+      }
+     },
+     {
+      "id": "egg",
+      "show": "Mayonnaise is oil and vinegar with egg. It stays mixed for weeks.",
+      "a": "It keeps the oil drops apart",
+      "no": {
+       "It makes the oil dissolve like salt": "mixed-is-dissolved",
+       "It turns the oil into egg": "mixed-is-dissolved"
+      }
+     },
+     {
+      "id": "salt",
+      "show": "Salt water has stood in a closed jar for a year.",
+      "a": "None, if no water got out",
+      "no": {
+       "All of it, as a year is long enough to settle": "stays-mixed-forever",
+       "Half of it": "stays-mixed-forever"
+      }
+     },
+     {
+      "id": "fog",
+      "show": "In fog the light of a car shows as a long bright stripe. In clear air you see no stripe.",
+      "a": "Tiny drops throw the light around",
+      "no": {
+       "Fog makes the lamps stronger": "cloudy-is-one-thing",
+       "Clear air lets no light through": "cloudy-is-one-thing"
+      }
+     },
+     {
+      "id": "size",
+      "show": "Put the size of the bits in order: grain of sand, dissolved sugar, fat drop in milk.",
+      "a": "The fat drop",
+      "no": {
+       "The grain of sand": "cloudy-is-one-thing",
+       "The dissolved sugar": "mixed-is-dissolved"
+      }
+     },
+     {
+      "id": "pond",
+      "show": "A pond is brown after the storm and clear a week later. Nobody cleaned it.",
+      "a": "The mud sank to the bottom",
+      "no": {
+       "The mud dissolved in the week": "mixed-is-dissolved",
+       "The sun bleached the mud": "color-is-cloudy"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "stripe-of-light",
+   "can": "light",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a level teaspoon of salt",
+      "b": "three drops of milk",
+      "r": "salt water: hardly any stripe; water with milk: a clear stripe of light",
+      "k": "the milky one is a colloid: it still looks the same tomorrow (pour it away tonight: milk goes bad)"
+     },
+     {
+      "a": "a level teaspoon of sugar",
+      "b": "a level teaspoon of cornstarch",
+      "r": "sugar water: hardly any stripe; starch water: so cloudy that the beam gets lost; after an hour a white layer lies below",
+      "k": "the starch is a suspension"
+     },
+     {
+      "a": "two drops of food coloring",
+      "b": "a teaspoon of garden soil",
+      "r": "colored water: you can see through it and find no clear stripe; soil water: brown and dull at first, clearer from the top down as it stands",
+      "k": "color does not make a liquid cloudy; soil water is a suspension"
+     }
+    ]
+   },
+   "materials": "two clear plastic cups of cool water | {a} | {b} | a small LED flashlight | a dim room | a clock",
+   "setup": "stir {a} into one cup and {b} into the other | your child holds the flashlight against the side of the cup and looks from the front, never into the lamp",
+   "ask": "ask before: in which cup will you see the beam? | look: {r} | ask: what in the water throws the light back to us? | now leave both cups standing for an hour and look at the bottom | answer: {k} | ask: which two tests do you need to be sure?",
+   "watch": [
+    {
+     "see": "calls the colored water cloudy",
+     "means": "color and cloudiness get mixed up",
+     "next": "hold print behind the cup: can you read it?"
+    },
+    {
+     "see": "says you must wait to know",
+     "means": "understands why one look is not enough",
+     "next": "ask: what will you look for?"
+    },
+    {
+     "see": "sees a faint stripe in the salt water",
+     "means": "dust or the powder in table salt can do that",
+     "next": "compare the two cups side by side: which stripe is stronger?"
+    }
+   ],
+   "safety": "flashlight never into eyes; its battery cover is screwed shut; a button battery swallowed, or maybe swallowed: emergency room at once, do not wait for signs; National Battery Ingestion Hotline 1-800-498-8666 | nobody drinks from the test cups | milk allergy in the home: take a different version | no soil from beside old painted walls or busy roads (lead), or places cats and dogs use; wash hands after | plastic, not glass | wipe up spills at once: wet floors are slippery | empty every cup and bowl after; never leave water standing where a small child can reach it: a small child can drown even in a little water"
+  },
+  {
+   "id": "settling-clock",
+   "can": "settle",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "clean play sand",
+      "y": "garden soil",
+      "r": "the sand lies on the bottom within seconds; the soil water can stay cloudy for hours"
+     },
+     {
+      "x": "cornstarch",
+      "y": "coarse salt",
+      "r": "the starch makes the water white and settles in an hour or so; the salt sinks at first and then dissolves and settles no more"
+     },
+     {
+      "x": "cold used coffee grounds",
+      "y": "clean play sand",
+      "r": "sand is down at once; many grounds float or drift for a long time"
+     }
+    ]
+   },
+   "materials": "two clear plastic jars with tight lids, half full of cool water | a spoon of {x} | a spoon of {y} | a clock | paper",
+   "setup": "one stuff in each jar, lids on tight | your child shakes both ten times and sets them down together",
+   "ask": "ask before: which one will be clear first? | draw both jars right away, after one minute, after ten, after an hour | usual result: {r} | ask: what does the size of the bits have to do with it? | big, heavy bits sink fast, tiny ones slowly | ask: which of these would need: shake well on the label?",
+   "watch": [
+    {
+     "see": "draws the cloudy part getting lower",
+     "means": "watches closely",
+     "next": "ask: where is the line now? mark it on the jar with tape"
+    },
+    {
+     "see": "says it has dissolved, since it looks even",
+     "means": "right after shaking all mixes look alike",
+     "next": "ask: what would you see tomorrow if that were so?"
+    }
+   ],
+   "safety": "only water with these things in the jars: nothing that fizzes, for gas can burst a closed jar | no soil from beside old painted walls or busy roads (lead), or places cats and dogs use; wash hands after | nobody drinks it; keep sand out of eyes; soil and sand go outside, not down the drain | plastic, not glass | wipe up spills at once: wet floors are slippery | empty every cup and bowl after; never leave water standing where a small child can reach it: a small child can drown even in a little water"
+  },
+  {
+   "id": "shake-well-hunt",
+   "can": "label",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "where": "the refrigerator",
+      "some": "shake: juice with pulp, salad dressing; no need: milk from the shop, mayonnaise"
+     },
+     {
+      "where": "the shelf with paints and glue",
+      "some": "shake or stir: poster paint; no need: white glue"
+     },
+     {
+      "where": "pictures in a shop flyer",
+      "some": "shake: cocoa drinks, some plant drinks, nail polish; no need: clear soda, and there shaking makes a mess"
+     }
+    ]
+   },
+   "materials": "paper with three columns: clear, settles, milky and stays | pencil",
+   "setup": "look together at {where} | you take things out; your child reads and looks",
+   "ask": "ask for each: clear or cloudy? is there a layer at the bottom or the top? does the label say shake? | place it in a column | examples: {some} | ask: why does nobody write shake well on a bottle of clear vinegar? | ask: which one was hard to place?",
+   "watch": [
+    {
+     "see": "places a thing in two columns",
+     "means": "some things are mixtures of both kinds",
+     "next": "ask: which part settles, and which stays?"
+    },
+    {
+     "see": "goes only by the label",
+     "means": "a good clue, but not every maker writes it",
+     "next": "ask: what can you see without the label?"
+    }
+   ],
+   "safety": "food, glue and paint only: no medicines, no cleaners; those are for a grown-up to handle | closed bottles; never shake a fizzy drink: it can burst out | glass bottles: you hold them"
+  }
+ ],
+ "left_out": {
+  "soil in a jar of water": "covered by what-is-soil and deposition-and-landforms",
+  "raw flour in water": "raw flour can carry germs; cornstarch does the same"
+ },
+ "sources": [
+  "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Allied_Health_(Soult)/07%3A_Solids_Liquids_and_Gases/7.06%3A_Colloids_and_Suspensions"
+ ]
+}

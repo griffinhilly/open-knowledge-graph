@@ -1,0 +1,211 @@
+{
+ "title": "Dissolving and solutions",
+ "intro": "Your child is learning what happens when a substance dissolves: it breaks into bits too small to see, and it is still there.",
+ "errors": {
+  "other-guess": {
+   "means": "This may be a guess, or a word that is new to your child.",
+   "next": "Ask, \"Which words in the story helped you?\""
+  },
+  "gone-when-dissolved": {
+   "means": "Your child may think it is gone or weighs nothing, because it cannot be seen any more.",
+   "next": "Let a spoonful of the water dry on a dark plate."
+  },
+  "melts-not-dissolves": {
+   "means": "Your child may be using melting and dissolving for the same thing, as many children do.",
+   "next": "Ask, \"Did it get warm, or did it get wet?\""
+  },
+  "cloudy-is-dissolved": {
+   "means": "The powder has spread all over, so your child may take cloudy water for a solution.",
+   "next": "Let the cup stand for an hour and ask, \"What lies at the bottom?\""
+  },
+  "everything-dissolves": {
+   "means": "Stirring helps with sugar, so your child may think long stirring dissolves anything.",
+   "next": "Ask, \"Does the sand on a beach dissolve in the waves?\""
+  },
+  "must-be-a-powder": {
+   "means": "Most things we dissolve are white grains, so a big, liquid or colored thing may seem different.",
+   "next": "Ask, \"And if we crushed it, or waited a day?\""
+  },
+  "stirring-does-it": {
+   "means": "We always stir, so your child may think nothing dissolves without it.",
+   "next": "Lay a sugar cube in still water and look again in half an hour."
+  },
+  "swaps-the-names": {
+   "means": "The two words differ by a few letters, and your child may mix up solute and solvent.",
+   "next": "Ask, \"Which one is there more of, and which one seems to go away?\""
+  }
+ },
+ "tasks": {
+  "does-it-dissolve": {
+   "title": "Does it dissolve?",
+   "about": "This checks whether your child can tell what dissolves in water from what only gets wet or cloudy."
+  },
+  "where-did-it-go": {
+   "title": "Where did it go?",
+   "about": "This checks whether your child can say what has become of a dissolved substance."
+  },
+  "which-one-first": {
+   "title": "Which one first?",
+   "materials": "You need two clear plastic cups with equally much water, {sugar}, a spoon and a clock.",
+   "setup": "Cup A: {a}. Cup B: {b}.",
+   "say": "Ask first, \"In which cup will the sugar be gone from sight first? Why?\" Start both at the same moment and look from the side. Ask, \"What is the same in both?\" The same: {same}. Usual result: {r}. Ask, \"Is the sugar gone? How could we show that it is there?\" Nobody tastes. Let a spoonful dry on a dark plate for a few days.",
+   "watch": [
+    {
+     "see": "Names the one thing that was different.",
+     "means": "Your child has the idea of a fair test.",
+     "next": "Ask, \"What could we change next?\""
+    },
+    {
+     "see": "Says the sugar melted.",
+     "means": "Many people say so.",
+     "next": "Lay a sugar cube on a dry plate and ask, \"Does it melt there?\""
+    },
+    {
+     "see": "Sees both take equally long.",
+     "means": "The difference between the cups was too small.",
+     "next": "Make it bigger: more stirring, smaller grains."
+    },
+    {
+     "see": "Says it is gone.",
+     "means": "It looks so.",
+     "next": "Ask, \"Would the cup weigh more now, or as much as before?\""
+    }
+   ],
+   "safety": "Stay beside your child at the water, and empty every tub, bowl and cup at once after. Never leave the water standing alone: a small child can drown even in a little water. Wipe the wet floor. Use lukewarm water at most, never hot. Use plastic cups, not glass. Nobody tastes or drinks a test: pour the sugar water away."
+  },
+  "watch-it-spread": {
+   "title": "Watch it spread",
+   "materials": "You need a flat white plate, a little cool water (just enough to cover its middle), two sugar cubes, food coloring, paper and a pencil.",
+   "setup": "Put one drop of food coloring on each cube and let it soak in for a minute. Your child lays them on the plate, far apart. Nobody stirs, and nobody bumps the table.",
+   "say": "Ask first, \"What will we see in five minutes?\" Look and draw at the start, after 2 and after 5 minutes. Usual result: the cube falls apart, and the color creeps outward with the sugar. Ask, \"Who moves it, if nobody stirs?\" The tiny bits of water never keep still, and they carry the sugar with them. Then ask, \"{more}\"",
+   "watch": [
+    {
+     "see": "Says the water takes the cube apart.",
+     "means": "Your child has the idea of a solvent.",
+     "next": "Ask, \"What would oil do to the cube?\""
+    },
+    {
+     "see": "Says it is melting.",
+     "means": "The cube does get soft and flat.",
+     "next": "Ask, \"Is it warm?\" Put a dry cube beside it to compare."
+    },
+    {
+     "see": "Draws bigger bits far away.",
+     "means": "Your child draws what can be seen.",
+     "next": "Ask, \"How big can a bit be that nobody sees?\""
+    },
+    {
+     "see": "Sees the colors meet in a sharp line.",
+     "means": "That happens, and it is pretty.",
+     "next": "Ask, \"Will the line still be there in an hour?\""
+    }
+   ],
+   "safety": "Stay beside your child at the water, and empty every tub, bowl and cup at once after. Never leave the water standing alone: a small child can drown even in a little water. Wipe the wet floor. Nobody tastes or drinks a test. Food coloring stains, so wear old clothes and put newspaper under it. Sugar cubes are a choking risk for a child under 3 or one who mouths things, so count them before and after."
+  },
+  "dissolved-or-melted": {
+   "title": "Dissolved or melted?",
+   "materials": "You need paper and a pencil.",
+   "setup": "Say, \"A friend writes to us: {claim}\"",
+   "say": "Ask, \"Is melting the right word here? What is the test?\" The test: is there a second substance that it goes into, or is it only getting warm? Answer: {ans}. Write the sentence so that it is true. Then your child makes up a sentence for you, right or wrong.",
+   "watch": [
+    {
+     "see": "Asks for the second substance, the liquid.",
+     "means": "Your child has the difference.",
+     "next": "Ask, \"Can a thing do both at once?\" Think of ice in lemonade: it melts."
+    },
+    {
+     "see": "Goes by hot or cold only.",
+     "means": "Warm water helps sugar, so the two get mixed up.",
+     "next": "Ask, \"Does sugar go away in cold water too?\""
+    },
+    {
+     "see": "Says it does not matter.",
+     "means": "In the kitchen it hardly does.",
+     "next": "Ask, \"When would it matter?\" Think of a road with ice and salt."
+    },
+    {
+     "see": "Is unsure about the last one.",
+     "means": "Some cases are hard.",
+     "next": "Draw what is there before and after."
+    }
+   ],
+   "safety": "This is talk and drawing only: nothing is heated and nobody tastes."
+  }
+ },
+ "lines": {
+  "dis": "You stir a little of it into a big cup of lukewarm water and wait an hour. Has it dissolved? Tap one. Then tap the check mark.",
+  "dis.y": "It broke up into bits too small to see, and the water stays clear.",
+  "dis.n": "It is still there in bits or drops that you can see, floating or at the bottom.",
+  "dis.r1": "It dissolves, and its color spreads as well. Clear does not mean without color.",
+  "dis.r2": "Honey is mostly sugars, and they spread through the water.",
+  "dis.r3": "Syrup is sugar in water. It only gets thinner.",
+  "dis.r4": "Cotton candy is thin threads of sugar.",
+  "dis.r5": "The color spreads evenly. The water is colored and still clear.",
+  "dis.r6": "Candy is mostly sugar.",
+  "dis.r7": "It is one big sugar crystal.",
+  "dis.r8": "Candy is mostly sugar. Big pieces only take longer.",
+  "dis.r9": "The water gets cloudy, and the flour settles. The bits only float about.",
+  "dis.r10": "It breaks into drops and gathers on top again.",
+  "dis.r11": "The water turns milky, and the chalk settles.",
+  "dis.r12": "The water turns brown, and the mud settles.",
+  "dis.r13": "The grains float and sink. You can see them in the water.",
+  "dis.r14": "In cool or lukewarm water it only floats about and settles.",
+  "dis.r15": "Butter is mostly fat, and fat does not dissolve in water.",
+  "sol.n0": "How many grams are in the cup now? Tap one. Then tap the check mark.",
+  "sol.n0.why": "200 + 15 = 215. What dissolves still counts in the weight.",
+  "sol.n1": "How many grams are in the cup now? Tap one. Then tap the check mark.",
+  "sol.n1.why": "150 + 30 = 180. What dissolves still counts in the weight.",
+  "sol.n2": "How many grams are in the cup now? Tap one. Then tap the check mark.",
+  "sol.n2.why": "500 + 40 = 540. What dissolves still counts in the weight.",
+  "sol.n3": "How many grams are in the cup now? Tap one. Then tap the check mark.",
+  "sol.n3.why": "100 + 5 = 105. What dissolves still counts in the weight.",
+  "sol.n4": "How many grams are in the cup now? Tap one. Then tap the check mark.",
+  "sol.n4.why": "250 + 20 = 270. What dissolves still counts in the weight.",
+  "sol.n5": "How many grams are in the cup now? Tap one. Then tap the check mark.",
+  "sol.n5.why": "300 + 45 = 345. What dissolves still counts in the weight.",
+  "sol.n6": "How many grams are in the cup now? Tap one. Then tap the check mark.",
+  "sol.n6.why": "1000 + 90 = 1090. What dissolves still counts in the weight.",
+  "sol.n7": "How many grams are in the cup now? Tap one. Then tap the check mark.",
+  "sol.n7.why": "400 + 25 = 425. What dissolves still counts in the weight.",
+  "sol.ice": "Why only one? Tap one. Then tap the check mark.",
+  "sol.ice.why": "Melting takes only warmth. Dissolving takes a second substance.",
+  "sol.still": "What happened? Tap one. Then tap the check mark.",
+  "sol.still.why": "Stirring makes it faster. It is not what makes sugar dissolve.",
+  "sol.warm": "Where is the sugar gone from sight first? Tap one. Then tap the check mark.",
+  "sol.warm.why": "Warmer water moves faster and takes the sugar apart faster.",
+  "sol.names": "Which one is the solute? Tap one. Then tap the check mark.",
+  "sol.names.why": "The solute is what dissolves. Water is the solvent. Both together are the solution.",
+  "sol.back": "What is left? Tap one. Then tap the check mark.",
+  "sol.back.why": "Only the water goes into the air. The salt stays behind.",
+  "sol.red": "Is it a solution? Tap one. Then tap the check mark.",
+  "sol.red.why": "Clear means you can see through it. The color is spread evenly.",
+  "sol.mud": "Was it dissolved? Tap one. Then tap the check mark.",
+  "sol.mud.why": "What is dissolved does not settle.",
+  "sol.sip": "How do you find out which is which? Tap one. Then tap the check mark.",
+  "sol.sip.why": "The water goes into the air. The salt stays behind as a white spot.",
+  "sol.sand": "What will he find? Tap one. Then tap the check mark.",
+  "sol.sand.why": "Sand does not dissolve in water, however long you stir.",
+  "sol.crush": "Which dissolves faster? Tap one. Then tap the check mark.",
+  "sol.crush.why": "Loose grains touch much more water at once.",
+  "sol.oil": "Why does soap help? Tap one. Then tap the check mark.",
+  "sol.oil.why": "Oil does not dissolve in water. Soap can hold tiny oil drops in it.",
+  "sol.even": "Which cup has more sugar? Tap one. Then tap the check mark.",
+  "sol.even.why": "In a solution the bits are spread evenly.",
+  "sol.crust": "What is the crust? Tap one. Then tap the check mark.",
+  "sol.crust.why": "The water went into the air, and the sugar stayed.",
+  "sol.chalk": "What is true? Tap one. Then tap the check mark.",
+  "sol.chalk.why": "What is dissolved stays spread out and does not settle.",
+  "sol.sea": "Is there salt in it? Tap one. Then tap the check mark.",
+  "sol.sea.why": "Dissolved salt cannot be seen. It is left when the water dries.",
+  "sol.names2": "What is the water called here? Tap one. Then tap the check mark.",
+  "sol.names2.why": "Salt is the solute. Salt and water together are the solution.",
+  "sol.sooner": "What helps? Tap one. Then tap the check mark.",
+  "sol.sooner.why": "Small grains, stirring and warmth all make it faster.",
+  "sol.nospoon": "What do you say? Tap one. Then tap the check mark.",
+  "sol.nospoon.why": "Water takes the salt apart by itself. Stirring only helps.",
+  "sol.lump": "What happens? Tap one. Then tap the check mark.",
+  "sol.lump.why": "Big pieces dissolve too. They only take longer.",
+  "sol.butter": "Why is that not dissolving? Tap one. Then tap the check mark.",
+  "sol.butter.why": "Melting takes only warmth. Dissolving takes a liquid as well."
+ }
+}

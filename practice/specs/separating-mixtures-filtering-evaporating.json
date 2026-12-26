@@ -1,0 +1,739 @@
+{
+ "topic": "separating-mixtures-filtering-evaporating",
+ "understand": {
+  "differ": "to take a mixture apart, find a way in which its parts differ: size of the bits, or whether they dissolve, or whether they dry up",
+  "filter": "a filter holds back bits that are bigger than its holes; the liquid and all that is dissolved in it go through",
+  "dry": "when water dries up, what was dissolved stays behind; the water is lost into the air unless it is caught",
+  "order": "for sand and salt: first dissolve, then filter, then dry",
+  "clear": "clear does not mean clean: filtered water is never safe to drink just because it looks clear"
+ },
+ "can": {
+  "choose": {
+   "claim": "transfer",
+   "does": "chooses the way that fits the mixture"
+  },
+  "explain": {
+   "claim": "explain",
+   "does": "says where each part is after a step"
+  },
+  "order": {
+   "claim": "explain",
+   "does": "puts the steps of a separation in order"
+  },
+  "test": {
+   "claim": "produce",
+   "does": "tests filters and judges them by two things"
+  },
+  "dissolved": {
+   "claim": "explain",
+   "does": "shows that dissolved stuff goes through a filter and can be got back"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "plans steps for a new mixture"
+  }
+ },
+ "errors": {
+  "filter-catches-all": {
+   "looks": "thinks a filter holds back what is dissolved",
+   "suggests": "a filter does make muddy water clearer",
+   "next": "let a drop of the filtered salt water dry: what is left?"
+  },
+  "dries-what-could-be-filtered": {
+   "looks": "waits for the water to go where a filter would do",
+   "suggests": "it works too, but it takes days and the water is lost",
+   "next": "ask: can you see bits in it? are they bigger than the holes?"
+  },
+  "no-water-here": {
+   "looks": "looks for water where the mixture is dry",
+   "suggests": "may not have read what is mixed",
+   "next": "ask: is there any water in this mix?"
+  },
+  "clear-is-clean": {
+   "looks": "thinks clear water is safe to drink",
+   "suggests": "dirt can be seen, germs cannot",
+   "next": "ask: what could be in it that the eye cannot see?"
+  },
+  "it-is-gone": {
+   "looks": "thinks a part has vanished",
+   "suggests": "what cannot be seen seems to be lost",
+   "next": "ask: where was it last? where could it have gone?"
+  },
+  "wrong-order": {
+   "looks": "chooses a step that comes too early or too late",
+   "suggests": "may see only one step at a time",
+   "next": "ask: what would happen to the other parts if you did this now?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be a guess, or the groups are new",
+   "next": "read the reason together, then ask for one more thing that belongs there"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in backward order",
+   "suggests": "may have read the order from the other end",
+   "next": "ask: which of these must be there before the others can happen?"
+  },
+  "swaps-two-steps": {
+   "looks": "two steps have changed places",
+   "suggests": "may know the parts but not yet the order",
+   "next": "act it out or draw it, one step at a time"
+  },
+  "forgets-the-surface": {
+   "looks": "does not see that a wide layer dries first",
+   "suggests": "may look at how much water there is, and not at how much of it touches the air",
+   "next": "ask: how much of the water touches the air in each?"
+  }
+ },
+ "lines": {
+  "sep": "you want this thing out | which way fits best?",
+  "sep.f": "the bits are bigger than the holes, so they stay behind while the liquid runs through",
+  "sep.d": "it is dissolved and would run through a filter; when the water leaves, it stays behind",
+  "sep.n": "no liquid is in this mix; the parts differ in size, look or pull to a magnet",
+  "thru.salt": "where is the salt now?",
+  "thru.salt.why": "dissolved salt is far finer than the holes in the paper",
+  "thru.clear": "may you drink it?",
+  "thru.clear.why": "germs are far too small to see, and a paper filter lets them through; only a grown-up decides what is drinking water",
+  "thru.both": "what does she get?",
+  "thru.both.why": "both stay behind when the water leaves; she should filter first",
+  "thru.where": "where is the water?",
+  "thru.where.why": "the water left as a gas; to keep it one would have to catch it on something cold",
+  "thru.holes": "what happens?",
+  "thru.holes.why": "what counts is the size of the bits next to the size of the holes",
+  "thru.mud": "why?",
+  "thru.mud.why": "clay bits can be smaller than the holes; a finer filter or long waiting helps, and it still is not for drinking",
+  "thru.sugar": "what should he do instead?",
+  "thru.sugar.why": "the sugar is dissolved and goes through each time; when the water dries up, the sugar stays",
+  "thru.fast": "where is the salt dry first?",
+  "thru.fast.why": "on the tray much more water touches the air",
+  "thru.three": "which plan gives all three?",
+  "thru.three.why": "the magnet takes the iron while it is dry; then the salt dissolves, the filter keeps the sand, and drying gives the salt",
+  "thru.plant": "why is the last step needed?",
+  "thru.plant.why": "settling and sand take out dirt; germs need a treatment of their own",
+  "thru.proof": "how can you tell them apart?",
+  "thru.proof.why": "only the salt water leaves a white spot",
+  "sand-and-salt": "you begin with sand and salt, mixed and dry | what is the order?",
+  "sand-and-salt.why": "water takes the salt along through the filter, the sand stays; then the water dries up",
+  "town-water": "dirty water comes from the river | how does it become tap water?",
+  "town-water.why": "big things go out before fine ones, and the germs are dealt with last, just before people get it"
+ },
+ "tasks": [
+  {
+   "id": "which-way-out",
+   "can": "choose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "sep",
+    "groups": {
+     "f": "pour it through a filter or strainer",
+     "d": "let the water dry up",
+     "n": "dry mix: sieve, magnet or fingers"
+    },
+    "items": [
+     {
+      "t": "The grounds out of cold coffee",
+      "g": "f",
+      "e": {
+       "d": "dries-what-could-be-filtered",
+       "n": "dries-what-could-be-filtered"
+      }
+     },
+     {
+      "t": "The leaves out of a pot of cold tea",
+      "g": "f",
+      "e": {
+       "d": "dries-what-could-be-filtered",
+       "n": "dries-what-could-be-filtered"
+      }
+     },
+     {
+      "t": "The pulp out of orange juice",
+      "g": "f",
+      "e": {
+       "d": "dries-what-could-be-filtered",
+       "n": "dries-what-could-be-filtered"
+      }
+     },
+     {
+      "t": "The sand out of a cup of water",
+      "g": "f",
+      "e": {
+       "d": "dries-what-could-be-filtered",
+       "n": "dries-what-could-be-filtered"
+      }
+     },
+     {
+      "t": "The peas out of their canning liquid",
+      "g": "f",
+      "e": {
+       "d": "dries-what-could-be-filtered",
+       "n": "dries-what-could-be-filtered"
+      }
+     },
+     {
+      "t": "The seeds out of squeezed lemon juice",
+      "g": "f",
+      "e": {
+       "d": "dries-what-could-be-filtered",
+       "n": "dries-what-could-be-filtered"
+      }
+     },
+     {
+      "t": "The gravel out of a bucket of rain water",
+      "g": "f",
+      "e": {
+       "d": "dries-what-could-be-filtered",
+       "n": "dries-what-could-be-filtered"
+      }
+     },
+     {
+      "t": "The noodles out of cold noodle water",
+      "g": "f",
+      "e": {
+       "d": "dries-what-could-be-filtered",
+       "n": "dries-what-could-be-filtered"
+      }
+     },
+     {
+      "t": "The petals out of flower water",
+      "g": "f",
+      "e": {
+       "d": "dries-what-could-be-filtered",
+       "n": "dries-what-could-be-filtered"
+      }
+     },
+     {
+      "t": "The crumbs of soil out of plant water",
+      "g": "f",
+      "e": {
+       "d": "dries-what-could-be-filtered",
+       "n": "dries-what-could-be-filtered"
+      }
+     },
+     {
+      "t": "The berry skins out of berry juice",
+      "g": "f",
+      "e": {
+       "d": "dries-what-could-be-filtered",
+       "n": "dries-what-could-be-filtered"
+      }
+     },
+     {
+      "t": "The bits of eggshell out of dish water",
+      "g": "f",
+      "e": {
+       "d": "dries-what-could-be-filtered",
+       "n": "dries-what-could-be-filtered"
+      }
+     },
+     {
+      "t": "The salt out of a cup of sea water",
+      "g": "d",
+      "e": {
+       "f": "filter-catches-all",
+       "n": "filter-catches-all"
+      }
+     },
+     {
+      "t": "The sugar out of sugar water",
+      "g": "d",
+      "e": {
+       "f": "filter-catches-all",
+       "n": "filter-catches-all"
+      }
+     },
+     {
+      "t": "The minerals out of tap water",
+      "g": "d",
+      "e": {
+       "f": "filter-catches-all",
+       "n": "filter-catches-all"
+      }
+     },
+     {
+      "t": "The salt out of a tear",
+      "g": "d",
+      "e": {
+       "f": "filter-catches-all",
+       "n": "filter-catches-all"
+      }
+     },
+     {
+      "t": "The salt out of the water in a saltwater pool",
+      "g": "d",
+      "e": {
+       "f": "filter-catches-all",
+       "n": "filter-catches-all"
+      }
+     },
+     {
+      "t": "The dissolved baking soda out of water",
+      "g": "d",
+      "e": {
+       "f": "filter-catches-all",
+       "n": "filter-catches-all"
+      }
+     },
+     {
+      "t": "The sugar out of hummingbird water",
+      "g": "d",
+      "e": {
+       "f": "filter-catches-all",
+       "n": "filter-catches-all"
+      }
+     },
+     {
+      "t": "The salt out of water that ran through a filter",
+      "g": "d",
+      "e": {
+       "f": "filter-catches-all",
+       "n": "filter-catches-all"
+      }
+     },
+     {
+      "t": "The salt out of salted pasta water",
+      "g": "d",
+      "e": {
+       "f": "filter-catches-all",
+       "n": "filter-catches-all"
+      }
+     },
+     {
+      "t": "The salt out of a drop of sweat",
+      "g": "d",
+      "e": {
+       "f": "filter-catches-all",
+       "n": "filter-catches-all"
+      }
+     },
+     {
+      "t": "The dissolved plant food out of water",
+      "g": "d",
+      "e": {
+       "f": "filter-catches-all",
+       "n": "filter-catches-all"
+      }
+     },
+     {
+      "t": "The minerals out of hard well water",
+      "g": "d",
+      "e": {
+       "f": "filter-catches-all",
+       "n": "filter-catches-all"
+      }
+     },
+     {
+      "t": "The marbles out of dry rice",
+      "g": "n",
+      "e": {
+       "f": "no-water-here",
+       "d": "no-water-here"
+      }
+     },
+     {
+      "t": "The raisins out of breakfast flakes",
+      "g": "n",
+      "e": {
+       "f": "no-water-here",
+       "d": "no-water-here"
+      }
+     },
+     {
+      "t": "The pebbles out of dry sand",
+      "g": "n",
+      "e": {
+       "f": "no-water-here",
+       "d": "no-water-here"
+      }
+     },
+     {
+      "t": "The steel clips out of dry beans",
+      "g": "n",
+      "e": {
+       "f": "no-water-here",
+       "d": "no-water-here"
+      }
+     },
+     {
+      "t": "The shells out of dry beach sand",
+      "g": "n",
+      "e": {
+       "f": "no-water-here",
+       "d": "no-water-here"
+      }
+     },
+     {
+      "t": "The lumps out of powdered sugar",
+      "g": "n",
+      "e": {
+       "f": "no-water-here",
+       "d": "no-water-here"
+      }
+     },
+     {
+      "t": "The red beads out of a jar of beads",
+      "g": "n",
+      "e": {
+       "f": "no-water-here",
+       "d": "no-water-here"
+      }
+     },
+     {
+      "t": "The steel screws out of plastic screws",
+      "g": "n",
+      "e": {
+       "f": "no-water-here",
+       "d": "no-water-here"
+      }
+     },
+     {
+      "t": "The pennies out of a box of buttons",
+      "g": "n",
+      "e": {
+       "f": "no-water-here",
+       "d": "no-water-here"
+      }
+     },
+     {
+      "t": "The twigs out of a heap of gravel",
+      "g": "n",
+      "e": {
+       "f": "no-water-here",
+       "d": "no-water-here"
+      }
+     },
+     {
+      "t": "The big seeds out of fine birdseed",
+      "g": "n",
+      "e": {
+       "f": "no-water-here",
+       "d": "no-water-here"
+      }
+     },
+     {
+      "t": "The iron nails out of sawdust",
+      "g": "n",
+      "e": {
+       "f": "no-water-here",
+       "d": "no-water-here"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-went-through",
+   "can": "explain",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "thru",
+    "items": [
+     {
+      "id": "salt",
+      "show": "Salt water runs through a coffee filter into a cup.",
+      "a": "In the cup, with the water",
+      "no": {
+       "In the paper of the filter": "filter-catches-all",
+       "Nowhere, for it is used up": "it-is-gone"
+      }
+     },
+     {
+      "id": "clear",
+      "show": "Muddy pond water runs through three filters. Now it looks clear.",
+      "a": "No, germs can still be in it",
+      "no": {
+       "Yes, the filters took out all the dirt": "clear-is-clean",
+       "Yes, but only after a fourth filter": "clear-is-clean"
+      }
+     },
+     {
+      "id": "both",
+      "show": "A mix of sand, salt and water. Ida wants dry sand and dry salt, each alone. She lets all the water dry up first.",
+      "a": "Sand and salt, mixed again",
+      "no": {
+       "Sand alone, as salt leaves with the water": "it-is-gone",
+       "Two neat heaps, side by side": "wrong-order"
+      }
+     },
+     {
+      "id": "where",
+      "show": "Salt water has dried up on a plate. A white crust is left.",
+      "a": "In the air of the room",
+      "no": {
+       "In the white crust": "it-is-gone",
+       "It turned into salt": "it-is-gone"
+      }
+     },
+     {
+      "id": "holes",
+      "show": "A net has holes as wide as a pea. Rice and beans in water are poured in. The beans are wider than the holes.",
+      "a": "Only the beans stay in the net",
+      "no": {
+       "Only the rice stays in the net": "filter-catches-all",
+       "Both run through with the water": "filter-catches-all"
+      }
+     },
+     {
+      "id": "mud",
+      "show": "You filter muddy water. The drops in the cup are still a bit cloudy.",
+      "a": "The finest clay slips through",
+      "no": {
+       "The filter puts some mud back in": "filter-catches-all",
+       "The cup makes the water cloudy": "it-is-gone"
+      }
+     },
+     {
+      "id": "sugar",
+      "show": "Sam wants the sugar back out of clear sugar water. He filters it five times.",
+      "a": "Leave it open on a flat plate",
+      "no": {
+       "Filter it a sixth time": "filter-catches-all",
+       "Use a bigger filter": "filter-catches-all"
+      }
+     },
+     {
+      "id": "fast",
+      "show": "The same salt water stands in a tall jar and on a wide tray.",
+      "a": "On the wide tray",
+      "no": {
+       "In the tall jar": "forgets-the-surface",
+       "In both at once": "forgets-the-surface"
+      }
+     },
+     {
+      "id": "three",
+      "show": "Iron filings, salt and sand are in one dry heap. Nothing is wet yet.",
+      "a": "Magnet, then water, filter and drying",
+      "no": {
+       "Water, then one filter, and all is done": "wrong-order",
+       "A sieve with big holes, used three times over": "wrong-order"
+      }
+     },
+     {
+      "id": "plant",
+      "show": "A town cleans river water. It lets the mud sink, runs the water through sand, and then treats it.",
+      "a": "To kill germs that got through",
+      "no": {
+       "To make it look clearer": "clear-is-clean",
+       "To dissolve the mud that is left over": "clear-is-clean"
+      }
+     },
+     {
+      "id": "proof",
+      "show": "Two clear cups: one with plain distilled water, one with salt water. Nobody may taste.",
+      "a": "Dry a drop of each and look",
+      "no": {
+       "Filter both and look at the paper": "filter-catches-all",
+       "Hold both up to the light": "clear-is-clean"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-step-after-another",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "sand-and-salt",
+      "steps": [
+       "Pour water on the dry mix of sand and salt.",
+       "Stir until the salt is dissolved.",
+       "Tip the whole cup into a coffee filter.",
+       "Salty water drips into the lower cup.",
+       "The drips are spread on a flat plate.",
+       "White crystals show on the plate."
+      ]
+     },
+     {
+      "id": "town-water",
+      "steps": [
+       "River water is pumped into the plant.",
+       "Clumps of mud sink in a big, still tank.",
+       "The water from the top runs through sand.",
+       "It is treated against germs.",
+       "Pipes take it to the homes."
+      ]
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "filter-race",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f1": "a paper coffee filter",
+      "f2": "a paper towel",
+      "r": "both hold the soil crumbs; the towel is often faster and lets a little more through"
+     },
+     {
+      "f1": "a piece of cotton cloth",
+      "f2": "the same cloth folded four times",
+      "r": "four layers are slower, and the water comes out clearer"
+     },
+     {
+      "f1": "a paper coffee filter",
+      "f2": "a paper coffee filter with a finger-deep layer of clean sand in it",
+      "r": "the sand catches much before it reaches the paper; the first water may carry dust out of the sand itself"
+     }
+    ]
+   },
+   "materials": "two clear plastic cups for the drips | {f1} | {f2} | a funnel or a plastic cup with a hole in the bottom, made by you | a jug with four cups of cold water and two spoons of garden soil | a clock",
+   "setup": "stir the soil water before each pour | your child pours the same amount into each filter, slowly",
+   "ask": "ask before: which one gives the clearest water? which one is fastest? | measure the time and hold the cups against white paper | usual result: {r} | ask: which one would you choose, and for what? | ask: is the clear water clean? how would we know? | answer: no: a filter like this lets germs and dissolved things through | ask: what could your filter never catch?",
+   "watch": [
+    {
+     "see": "wants to drink the clear water",
+     "means": "clear looks clean",
+     "next": "say: we never drink this. germs are too small to see and go through the paper"
+    },
+    {
+     "see": "says the best filter is the slowest one",
+     "means": "has seen that finer holes let less through",
+     "next": "ask: what would a town with a million people need?"
+    },
+    {
+     "see": "the water runs over the edge",
+     "means": "poured too fast",
+     "next": "pour a little at a time and mark the cup for a fair test"
+    }
+   ],
+   "safety": "filtered water is not drinking water: nobody drinks or tastes it, however clear it looks; germs and dissolved things go through the filter | no soil from beside old painted walls or busy roads (lead), or places cats and dogs use; wash hands after | the soil water goes on a flower bed, not down the drain | clean play sand; keep sand out of eyes | plastic, not glass | wipe up spills at once: wet floors are slippery | empty every cup and bowl after; never leave water standing where a small child can reach it: a small child can drown even in a little water"
+  },
+  {
+   "id": "color-and-paper",
+   "can": "dissolved",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a few drops of food coloring",
+      "go": "the drips have the same color as before",
+      "back": "a colored spot"
+     },
+     {
+      "x": "one level teaspoon of salt",
+      "go": "the drips look like plain water, so you cannot tell yet",
+      "back": "a white crust"
+     },
+     {
+      "x": "one level teaspoon of sugar",
+      "go": "the drips look like plain water, so you cannot tell yet",
+      "back": "a clear, sticky spot that takes longer"
+     }
+    ]
+   },
+   "materials": "half a cup of cool water | {x} | a paper coffee filter | a clear plastic cup | a white and a dark plastic plate",
+   "setup": "stir {x} into the water until you see no bits | your child pours it through the filter into the cup",
+   "ask": "ask before: what will be in the paper, and what in the cup? draw your guess | look at the paper and at the cup: {go} | ask: did the filter catch it? how can we find out without tasting? | put one spoonful of the drips on a plate and leave it for a day or two | what stays: {back} | ask: so which way gets a dissolved thing back?",
+   "watch": [
+    {
+     "see": "says the paper caught it, for nothing can be seen",
+     "means": "a fair guess",
+     "next": "let the drop dry: it is the test"
+    },
+    {
+     "see": "the paper itself is colored",
+     "means": "the wet paper has soaked up some water with color in it",
+     "next": "rinse a bit of water through: the color goes on into the cup"
+    },
+    {
+     "see": "plans the drop test alone",
+     "means": "can check an idea",
+     "next": "ask: what would plain distilled water leave?"
+    }
+   ],
+   "safety": "nobody drinks or tastes the drips; keep them from small children and pets | food coloring stains | wash the plates well before food goes on them | plastic, not glass | wipe up spills at once: wet floors are slippery | empty every cup and bowl after; never leave water standing where a small child can reach it: a small child can drown even in a little water"
+  },
+  {
+   "id": "the-mix-up-at-the-shop",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mix": "sugar, dry peas and steel thumbtacks in one sack",
+      "plan": "a magnet for the thumbtacks, then a sieve: the sugar falls through, the peas stay",
+      "odd": "the shop throws the food away all the same: a tack could be left in it"
+     },
+     {
+      "mix": "salt and sawdust swept up from a floor",
+      "plan": "water: the salt dissolves, the sawdust does not; a filter keeps it; the salty water dries up",
+      "odd": "the salt is not for eating any more"
+     },
+     {
+      "mix": "sand, gravel and sugar in a broken bin",
+      "plan": "a sieve for the gravel, water for the sugar, a filter for the sand, then dry the sugar water",
+      "odd": "dirty sugar would go to the trash, but it shows the way"
+     },
+     {
+      "mix": "cork crumbs, pebbles and salt in a bowl",
+      "plan": "water: cork floats and is scooped off, pebbles sink, the salt dissolves; pour off the water and let it dry",
+      "odd": "three parts and only one bowl of water"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say: at a shop this got mixed up: {mix} | nothing is really mixed for this card",
+   "ask": "ask: in what do the parts differ? size, floating, dissolving, pull to a magnet? | your child draws the plan as boxes with arrows; each arrow gets the name of the step | one plan: {plan} | ask: what would go wrong if you changed two steps round? | last: {odd}",
+   "watch": [
+    {
+     "see": "finds another plan",
+     "means": "there is often more than one",
+     "next": "ask: which plan needs fewer steps?"
+    },
+    {
+     "see": "begins with the filter while all is dry",
+     "means": "may think filter always comes first",
+     "next": "ask: what goes through a filter? do we have any liquid yet?"
+    }
+   ],
+   "safety": "paper only: no tacks, no sawdust"
+  }
+ ],
+ "left_out": {
+  "salt and sand; rice and beans": "the hands-on card stands in pure-substances-and-mixtures; here the steps are planned and put in order",
+  "heating salt water": "no stove; it dries by itself",
+  "magnets and sieves": "have a page of their own"
+ },
+ "sources": [
+  "https://www.cdc.gov/water-emergency/about/index.html",
+  "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Allied_Health_(Soult)/07%3A_Solids_Liquids_and_Gases/7.06%3A_Colloids_and_Suspensions",
+  "https://www.cdc.gov/drinking-water/about/how-water-treatment-works.html (opened by the checker: clumping, settling, filtering, disinfection)"
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "title": "Comparing decimals",
+ "intro": "Your child is learning to compare decimals from the left, place by place. The number of digits after the point says nothing about the size.",
+ "errors": {
+  "starts-at-the-end": {
+   "means": "The numbers are put in backward order. Your child may have read the question the other way around.",
+   "next": "Ask, \"Which one comes first, the smallest or the largest?\""
+  },
+  "swaps-two-steps": {
+   "means": "One or two numbers are out of place. Your child may not have compared each pair.",
+   "next": "Take two at a time and ask, \"Which of these is smaller?\""
+  },
+  "sees-a-3-and-stops": {
+   "means": "Any number with a 3 in it gets picked. Your child may look at the digit and not at its place.",
+   "next": "Ask, \"How many tenths does it have?\""
+  },
+  "longer-is-larger": {
+   "means": "The decimal with more digits is taken for the larger one. Your child may read the part after the point as a whole number.",
+   "next": "Write both with the same number of places, such as 0.300 and 0.299."
+  },
+  "shorter-is-larger": {
+   "means": "The decimal with more digits is taken for the smaller one. Your child may think that thousandths are always less than tenths.",
+   "next": "Compare place by place from the left."
+  },
+  "compares-the-wrong-way": {
+   "means": "The number is put on the wrong side. Your child may mix up less and more.",
+   "next": "Mark 0, 0.3, 0.4 and 1 on a line and find its place."
+  }
+ },
+ "tasks": {
+  "three-in-order": {
+   "title": "Decimals in order",
+   "about": "This checks whether your child can put decimals in order from the smallest to the largest."
+  },
+  "between-three-and-four-tenths": {
+   "title": "Between 0.3 and 0.4",
+   "about": "This checks whether your child can tell where a decimal lies compared with 0.3 and 0.4."
+  },
+  "make-the-largest": {
+   "title": "Digit card game",
+   "materials": "Number cards 0 to 9, or slips of paper, one set for each player, and paper and a pencil.",
+   "setup": "Each player draws a point and three empty places after it: 0. _ _ _. The cards lie face down.",
+   "say": "Say, \"This time {goal} wins.\" In turn, turn up one card and write its digit into one of your places at once. No changing later. After three cards, read both numbers and say who wins, and at which place you could tell. Ask, \"Where do you put a 9, and where a 0? Why?\" A good plan: {best}.",
+   "watch": [
+    {
+     "see": "Puts the digits by their size and the goal.",
+     "means": "Your child may know that the first place counts most.",
+     "next": "Play with four places."
+    },
+    {
+     "see": "Adds up the digits to see who won.",
+     "means": "Your child may see the digits and not their places.",
+     "next": "Cover all but the tenths and ask, \"Who is ahead?\""
+    },
+    {
+     "see": "Sees that both have the same tenths.",
+     "means": "Then the hundredths decide.",
+     "next": "Ask, \"How many hundredths has each?\""
+    },
+    {
+     "see": "Has a good plan spoiled by an unlucky draw.",
+     "means": "That is luck, not a mistake.",
+     "next": "Ask, \"Would you do it the same way again?\""
+    }
+   ]
+  },
+  "on-the-library-shelf": {
+   "title": "Books on the shelf",
+   "materials": "Paper slips as book labels, and a pencil.",
+   "setup": "Write each of these numbers on a slip: {a}. In many libraries, books with facts stand in the order of such numbers, read as decimals.",
+   "say": "Say, \"Put the books on the shelf, smallest number at the left.\" Ask, \"Which two were hard? How did you decide?\" Answer: {o}. Then a new book comes. Name its number, which comes first here, and ask where it goes: {x}.",
+   "watch": [
+    {
+     "see": "Compares place by place after the point.",
+     "means": "Your child may read them as decimals.",
+     "next": "Ask, \"Can a book with six digits stand left of one with four?\""
+    },
+    {
+     "see": "Puts {l} after {s}.",
+     "means": "Your child may read {p} as whole numbers.",
+     "next": "Write zeros behind: {z}."
+    },
+    {
+     "see": "Sorts them by length.",
+     "means": "Your child may go by the number of digits.",
+     "next": "Ask, \"Where would {h} alone stand?\" It stands before all of them."
+    },
+    {
+     "see": "Knows it from the library.",
+     "means": "That is good.",
+     "next": "Next time you are there, look for three neighbors and check them."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "row": "Tap them in order, from the smallest to the largest. Then tap the check mark.",
+  "row.why": "Compare from the left, place by place. The first place that differs decides. You may write zeros at the end to make them equally long.",
+  "gap": "Where does this number lie? Tap one. Then tap the check mark.",
+  "gap.below": "It has no whole and fewer than 3 tenths. Digits farther right cannot make up for that.",
+  "gap.between": "It has 3 tenths and a little more, but not a full 4 tenths.",
+  "gap.above": "It has 4 tenths and a little more, or more tenths than that, or a whole number before the point."
+ }
+}

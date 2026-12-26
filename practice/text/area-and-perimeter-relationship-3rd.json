@@ -1,0 +1,132 @@
+{
+ "title": "Area and perimeter",
+ "intro": "Your child is learning that the way around a shape does not tell you the space inside, and the space inside does not tell you the way around. Steps around and squares inside are not the same kind of amount.",
+ "errors": {
+  "mixes-the-two": {
+   "means": "Your child may have worked it out and then mixed up the names.",
+   "next": "Multiply for the squares inside, and add the sides for the way around."
+  },
+  "does-not-work-out-both": {
+   "means": "Your child may have worked out only one of the two.",
+   "next": "Write both numbers for each rectangle, then compare."
+  },
+  "thinks-they-look-alike": {
+   "means": "Your child may have guessed because the numbers are close.",
+   "next": "Write both numbers for each rectangle, then compare."
+  },
+  "takes-the-thin-one": {
+   "means": "Your child may be looking at the short side only.",
+   "next": "Walk around it and point out that the two long sides count too."
+  },
+  "stops-too-early": {
+   "means": "Your child may have found a good one and stopped.",
+   "next": "Try every choice before you decide."
+  },
+  "takes-the-compact-one": {
+   "means": "Your child may have looked for the opposite.",
+   "next": "Read again and ask, \"Is the most or the least wanted?\""
+  },
+  "thinks-long-holds-more": {
+   "means": "Your child may think that long means large.",
+   "next": "Count the squares together. There is one row only."
+  },
+  "does-not-check-the-number": {
+   "means": "Your child may be looking at the shape only and not checking the number in the question.",
+   "next": "Work out the tiles or steps of this rectangle together and compare with the question."
+  }
+ },
+ "tasks": {
+  "what-is-the-same": {
+   "title": "What is the same?",
+   "about": "This checks whether your child can work out for two rectangles what is the same."
+  },
+  "shortest-longest-most-least": {
+   "title": "Most and least",
+   "about": "This checks whether your child can pick the shortest or longest edge, and the most or least space."
+  },
+  "one-loop-many-rectangles": {
+   "title": "One loop, many rectangles",
+   "materials": "A string tied to a loop, {l} once around, paper with a grid of centimeters, or plain paper and a ruler, and a pencil.",
+   "setup": "Lay the loop flat on the paper. Your child puts two fingers of each hand inside the loop, one finger for each corner, and pulls it into a rectangle. You mark the corners with the pencil.",
+   "say": "Ask, \"Can you make it very thin, then a little fatter, then a square? What changes? What cannot change?\" Each time mark the corners, measure and work out the space inside. For example {r}. The space inside in square cm, in the same order: {a}. Ask, \"Which one would you choose for a rabbit? Why?\"",
+   "watch": [
+    {
+     "see": "Says that the string stays the same but the space grows.",
+     "means": "Your child sees that the edge does not fix the space.",
+     "next": "Ask, \"Could you make the space almost nothing?\""
+    },
+    {
+     "see": "Thinks the space must stay, because it is the same string.",
+     "means": "This is the most common idea here.",
+     "next": "Fill the thin one and the square with small squares and compare."
+    },
+    {
+     "see": "Makes corners that are not square.",
+     "means": "Then side times side gives too much.",
+     "next": "Use the corner of a sheet of paper to check."
+    }
+   ],
+   "safety": "String never goes around a neck. Put it away after."
+  },
+  "keep-one-change-the-other": {
+   "title": "Keep one, change the other",
+   "materials": "Squared paper and a pencil.",
+   "setup": "Draw a rectangle on the lines, {a} squares. Your child finds both numbers: {A} squares inside and {P} steps around.",
+   "say": "Say, \"Draw another rectangle with just as many squares inside, but with another way around.\" Then, \"Draw one with the same way around, but with another number of squares inside.\" Same space, way around in brackets: {x}. Same way around, squares inside in brackets: {y}. Ask, \"Which was harder to find? What did you do to the sides each time?\"",
+   "watch": [
+    {
+     "see": "Makes one side longer and the other shorter by the same amount.",
+     "means": "Your child has found how the way around stays.",
+     "next": "Ask, \"What happens to the squares inside each time you do that?\""
+    },
+    {
+     "see": "Makes one side longer and keeps the other.",
+     "means": "Then both numbers grow.",
+     "next": "Ask, \"Which number did you want to keep?\""
+    },
+    {
+     "see": "Draws the same rectangle turned.",
+     "means": "Then nothing has changed.",
+     "next": "Ask, \"Which of the two numbers is new?\""
+    }
+   ]
+  },
+  "always-sometimes-never": {
+   "title": "Always, sometimes or never?",
+   "materials": "Squared paper and a pencil.",
+   "setup": "Read this out: \"{s}\"",
+   "say": "Ask, \"Is that always so, sometimes, or never? Find one rectangle that fits and look for one that does not.\" Answer: {a}. Ask, \"How many examples do you need to show that ‘always’ is wrong?\"",
+   "watch": [
+    {
+     "see": "Looks for an example against it.",
+     "means": "Your child tests a claim as one should.",
+     "next": "Ask, \"When can you be sure that there is none?\""
+    },
+    {
+     "see": "Is sure after one example that fits.",
+     "means": "That is very common.",
+     "next": "Ask, \"Can you find one where it goes wrong?\""
+    },
+    {
+     "see": "Finds the numbers but not the word.",
+     "means": "The word is the harder part.",
+     "next": "Say, \"One that fits and one that does not: that is ‘sometimes.’\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "pair": "Two rectangles. What is the same? Tap one. Then tap the check mark.",
+  "pair.inside": "Multiply the sides and you get the same number of squares. Add the sides and the way around is not the same.",
+  "pair.around": "Add the sides and the way around is the same. Multiply them and the number of squares is not.",
+  "pair.none": "Work out both. Neither the squares inside nor the way around are the same.",
+  "best.short": "Lay a full rectangle with exactly these tiles. Which one has the shortest way around? Tap one. Then tap the check mark.",
+  "best.short.why": "Check the number of tiles first. Then remember: the nearer to a square, the shorter the way around.",
+  "best.long": "Lay a full rectangle with exactly these tiles. Which one has the longest way around? Tap one. Then tap the check mark.",
+  "best.long.why": "Check the number of tiles first. The longer and thinner, the more tile sides lie on the edge.",
+  "best.most": "Which rectangle with this way around has the most space inside? Tap one. Then tap the check mark.",
+  "best.most.why": "Check the way around first. The nearer to a square, the more squares fit inside the same edge.",
+  "best.least": "Which rectangle with this way around has the least space inside? Tap one. Then tap the check mark.",
+  "best.least.why": "Check the way around first. The long sides use up the edge, so only one thin row of squares fits."
+ }
+}

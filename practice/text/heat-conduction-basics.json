@@ -1,0 +1,213 @@
+{
+ "title": "How heat passes along",
+ "intro": "Your child is learning how heat goes through a thing, or into a thing that it touches, and why some materials pass it on quickly.",
+ "errors": {
+  "other-guess": {
+   "means": "This may be a guess, or a word that is new to your child.",
+   "next": "Ask, \"Which words in the story helped you?\""
+  },
+  "metal-is-colder": {
+   "means": "Metal feels colder, so your child may think it is colder by nature.",
+   "next": "Lay a thermometer on both for ten minutes."
+  },
+  "slow-is-quick": {
+   "means": "The warm end looks near, and your child may expect heat to run quickly through wood, plastic or air.",
+   "next": "Ask, \"Which spoon handle warms up first?\""
+  },
+  "quick-is-slow": {
+   "means": "Metal feels cold, so your child may think it keeps the heat back.",
+   "next": "Ask, \"Why is the bottom of a pan made of metal?\""
+  },
+  "makes-heat": {
+   "means": "Wool and mittens feel warm, and your child may think they make heat.",
+   "next": "Put a thermometer in an empty mitten."
+  },
+  "stuff-travels": {
+   "means": "Something must move, so it seems to your child that bits of the hot thing travel along.",
+   "next": "Play the chain of people and ask, \"Who walks?\""
+  },
+  "cold-travels": {
+   "means": "Daily talk may lead your child to say that cold goes along.",
+   "next": "Ask, \"Which end loses heat?\""
+  },
+  "starts-at-the-end": {
+   "means": "Your child may start with what one sees or feels, which is the last step.",
+   "next": "Ask, \"What had to be there first?\""
+  },
+  "swaps-two-steps": {
+   "means": "Both steps happen quickly, and your child may have swapped them.",
+   "next": "Ask, \"Which of these two makes the other one happen?\""
+  }
+ },
+ "tasks": {
+  "warm-at-the-far-end": {
+   "title": "Warm at the far end?",
+   "about": "This checks whether your child can predict whether the far side warms up soon."
+  },
+  "how-it-travels": {
+   "title": "How it travels",
+   "about": "This checks whether your child can explain feelings and designs by how fast heat passes."
+  },
+  "put-the-chain-in-order": {
+   "title": "Put the chain in order",
+   "about": "This checks whether your child can put the steps of conduction in order."
+  },
+  "cold-metal-quick-ice": {
+   "title": "Cold metal, quick ice",
+   "materials": "You need {plates}, two equal ice cubes, a clock and a towel.",
+   "setup": "Both have lain in the same room for at least two hours, out of the sun. Lay them side by side on the towel.",
+   "say": "Your child lays one palm on each. Ask, \"Which one feels colder? On which will the ice melt first?\" Lay on the ice at the same moment. Usual result: it melts much faster on the {quick}, though that one feels colder. Ask, \"How can that be?\" Both have the temperature of the room, and {quick} passes heat on faster, out of your hand and into the ice. Ask, \"What would you put under ice cream to keep it cold?\"",
+   "watch": [
+    {
+     "see": "Says same temperature, only faster.",
+     "means": "Your child has the hardest idea.",
+     "next": "Ask, \"Which one would feel hotter, if both lay in the desert?\""
+    },
+    {
+     "see": "Bets on wood or plastic, because metal is cold.",
+     "means": "Nearly everybody does.",
+     "next": "Let the ice decide, then ask for the reason again."
+    },
+    {
+     "see": "Says metal makes heat.",
+     "means": "Your child looks only at the ice.",
+     "next": "Lay a thermometer on both."
+    },
+    {
+     "see": "Sees only a small difference.",
+     "means": "The metal is very thin and gets cold itself.",
+     "next": "Take a thicker or bigger metal piece."
+    }
+   ],
+   "safety": "Take ice from the freezer with a dry cloth or a spoon, not with a wet hand, and hold it only a moment in bare hands. Ice cubes are a choking risk for a child under 3 or one who mouths things. Wipe up the melt water at once, since wet floors are slippery. Use nothing from a hot oven or stove, and nothing with sharp edges."
+  },
+  "people-chain": {
+   "title": "People chain",
+   "materials": "You need three to six people, or five toy figures in a row on the table.",
+   "setup": "Stand in a row, an arm apart, feet still. Each person is a particle.",
+   "say": "Say, \"The first one gets warm and begins to sway. Then the next one is tapped on the shoulder and sways too.\" Ask, \"What went along the row? Did anybody walk?\" Now play {case}. Ask, \"What is different?\" Answer: {ans}. Ask, \"What is wrong with our play?\" Real particles are far too small to see, and there are more of them than anyone can count.",
+   "watch": [
+    {
+     "see": "Says the swaying went along, not the people.",
+     "means": "Your child has the idea.",
+     "next": "Ask, \"What is the swaying in a real spoon?\""
+    },
+    {
+     "see": "Walks to the other end.",
+     "means": "Your child thinks the hot bits travel.",
+     "next": "Say, \"Feet stay glued to the floor.\" Try it again."
+    },
+    {
+     "see": "Says the first one must stop swaying.",
+     "means": "Your child is thinking of handing over a thing.",
+     "next": "Ask, \"In a spoon that stays in warm water, does the lower end cool down?\""
+    },
+    {
+     "see": "Asks what is quick in metal.",
+     "means": "That is a very good question.",
+     "next": "Say, \"Metal has tiny carriers, the electrons, that run along between the particles.\""
+    }
+   ],
+   "safety": "Tap on the shoulder with no shoving, and clear the floor around the row."
+  },
+  "does-wool-make-warmth": {
+   "title": "Does wool make warmth?",
+   "materials": "You need two equal room thermometers (or one used twice), digital or with colored liquid, {wrap} and a clock.",
+   "setup": "The thermometers lie side by side in the same room until both show the same number.",
+   "say": "Say, \"I put one into {wrap} and leave the other one bare. What will they show after half an hour?\" Your child writes down a bet. Read both. Usual result: the same number, give or take a degree. Ask, \"So why is {wrap} warm when you wear it?\" You are the heater, and it slows your heat on its way out. Ask, \"What would happen to an ice cube in there?\"",
+   "watch": [
+    {
+     "see": "Says you are the heater.",
+     "means": "Your child has the idea.",
+     "next": "Ask, \"What does a blanket do for a stone?\""
+    },
+    {
+     "see": "Bets a higher number.",
+     "means": "This is the usual idea, also among grown-ups.",
+     "next": "Wait longer, all night if need be, and read again."
+    },
+    {
+     "see": "Sees the wrapped one read a little higher.",
+     "means": "Warm hands have touched it.",
+     "next": "Leave it alone for an hour."
+    },
+    {
+     "see": "Says the thermometer is broken.",
+     "means": "The result does not fit the idea.",
+     "next": "Hold it in the hand for a minute and ask, \"Does it climb?\""
+    }
+   ],
+   "safety": "Use only a thermometer with colored alcohol or a digital one, no glass one with silver liquid: that is mercury. If one breaks: everyone and all pets leave the room at once, nobody walks through the drops, no child helps. A grown-up opens a window to the outside, shuts the door to the rest of the home, uses no vacuum and no broom, pours nothing down a drain, calls Poison Help 1-800-222-1222 and asks what to do."
+  }
+ },
+ "lines": {
+  "far": "One side is kept warm. Is the other side soon warm too? Tap one. Then tap the check mark.",
+  "far.q": "Metal passes heat on quickly.",
+  "far.s": "This stuff, or the air in it, passes heat on slowly.",
+  "far.r1": "It is iron, a metal. A thick pan needs a little longer.",
+  "trv.particles": "What went along the rod? Tap one. Then tap the check mark.",
+  "trv.particles.why": "The particles shake in place and bump their neighbors. In metal, free electrons help.",
+  "trv.tile": "Why do the tiles feel colder? Tap one. Then tap the check mark.",
+  "trv.tile.why": "Both have the temperature of the room.",
+  "trv.hotday": "Which one feels hotter? Tap one. Then tap the check mark.",
+  "trv.hotday.why": "Now the gate is warmer than the hand, and metal brings heat to the hand faster.",
+  "trv.ice": "Which one melts first? Tap one. Then tap the check mark.",
+  "trv.ice.why": "Metal feels colder, but it brings the room's heat to the ice faster.",
+  "trv.thermo": "What does it show? Tap one. Then tap the check mark.",
+  "trv.thermo.why": "Wool makes no heat, it only slows it.",
+  "trv.air": "What helps? Tap one. Then tap the check mark.",
+  "trv.air.why": "Still air passes heat on very slowly.",
+  "trv.handle": "What does the wood do? Tap one. Then tap the check mark.",
+  "trv.handle.why": "Wood passes heat on slowly. A grip can still get hot, so grown-ups use mitts.",
+  "trv.time": "Why? Tap one. Then tap the check mark.",
+  "trv.time.why": "Even in metal the heat goes step by step.",
+  "trv.thick": "Which cocoa stays warm longer? Tap one. Then tap the check mark.",
+  "trv.thick.why": "The longer the way through the wall, the slower the heat gets out.",
+  "trv.bird": "Why does it fluff up its feathers? Tap one. Then tap the check mark.",
+  "trv.bird.why": "Still air is one of the slowest conductors.",
+  "trv.sun": "Is that conduction? Tap one. Then tap the check mark.",
+  "trv.sun.why": "Conduction needs contact. The Sun warms by rays.",
+  "trv.both": "How does it end? Tap one. Then tap the check mark.",
+  "trv.both.why": "Heat goes over until there is no difference.",
+  "trv.foil": "What do you say? Tap one. Then tap the check mark.",
+  "trv.foil.why": "Metal passes the heat of the air on to the ice. A thick wool sock slows it.",
+  "trv.spoonsoup": "In which order do the handles warm up? Tap one. Then tap the check mark.",
+  "trv.spoonsoup.why": "Metals differ among themselves as well.",
+  "trv.igloo": "Why is it less cold inside? Tap one. Then tap the check mark.",
+  "trv.igloo.why": "The people are the heaters. The air in the snow slows the loss.",
+  "c1": "A spoon in warm water: put it in order. Tap them in order. Then tap the check mark.",
+  "c1.why": "Heat goes step by step from the warm end to the cool end.",
+  "c2": "A cold hand and a warm mug: put it in order. Tap them in order. Then tap the check mark.",
+  "c2.why": "Heat goes over until there is no difference.",
+  "c3": "An ice cube on a metal tray: put it in order. Tap them in order. Then tap the check mark.",
+  "c3.why": "The metal keeps bringing heat from all sides.",
+  "c4": "Bare feet on tiles: put it in order. Tap them in order. Then tap the check mark.",
+  "c4.why": "What you feel is the heat going out.",
+  "c5": "A pan on a stove, with a grown-up cooking: put it in order. Tap them in order. Then tap the check mark.",
+  "c5.why": "Metal is chosen so that this goes quickly.",
+  "c6": "An ice pack on a bumped knee: put it in order. Tap them in order. Then tap the check mark.",
+  "c6.why": "The cloth slows the heat, so that the skin does not get too cold.",
+  "trv.blanket": "How warm is the blanket? Tap one. Then tap the check mark.",
+  "trv.blanket.why": "Wool makes no heat. Things in one room get equally warm.",
+  "trv.stick": "What happens at the other end? Tap one. Then tap the check mark.",
+  "trv.stick.why": "Wood passes heat on very slowly.",
+  "trv.bigger": "Which handle warms up faster? Tap one. Then tap the check mark.",
+  "trv.bigger.why": "A bigger difference in temperature drives the heat faster.",
+  "trv.shake": "What do the particles at that end do? Tap one. Then tap the check mark.",
+  "trv.shake.why": "The energy goes on. The particles stay about where they are.",
+  "trv.rolls": "Which one cools first? Tap one. Then tap the check mark.",
+  "trv.rolls.why": "Metal leads heat away quickly. The towel slows it.",
+  "trv.pebble": "What has happened? Tap one. Then tap the check mark.",
+  "trv.pebble.why": "Heat goes from the warmer thing into the cooler one.",
+  "trv.knob": "Why two materials? Tap one. Then tap the check mark.",
+  "trv.knob.why": "Heat should get into the food, not to the hand.",
+  "trv.roof": "What may be the reason? Tap one. Then tap the check mark.",
+  "trv.roof.why": "Thick, airy layers under a roof slow the heat.",
+  "trv.water": "Why? Tap one. Then tap the check mark.",
+  "trv.water.why": "Both have 20 °C. Still air is a very slow conductor.",
+  "c7": "Warm soup in a cool bowl: put it in order. Tap them in order. Then tap the check mark.",
+  "c7.why": "Heat goes from the soup through the wall to the hands.",
+  "c8": "A cold bottle in a warm room: put it in order. Tap them in order. Then tap the check mark.",
+  "c8.why": "Heat goes from the warm room through the metal into the cold water."
+ }
+}

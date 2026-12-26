@@ -1,0 +1,310 @@
+{
+ "title": "Prime and composite numbers",
+ "intro": "The child is learning that a prime number has exactly two factors, 1 and itself, and a composite number has more. The number 1 has one factor, so it is neither.",
+ "errors": {
+  "calls-a-prime-composite": {
+   "means": "The child may trust a feeling, or a slip in a division.",
+   "next": "Try 2, 3, 5 and 7, one after another."
+  },
+  "calls-a-rare-case-never": {
+   "means": "The child may forget the 2, or a small number.",
+   "next": "Try the smallest numbers first."
+  },
+  "knows-one-example-only": {
+   "means": "The child may not have looked for a second example.",
+   "next": "Look for an example that fits and for one that does not."
+  },
+  "leaves-a-rest": {
+   "means": "The child may not have finished the division.",
+   "next": "Multiply back. Ask, \"Do you get the number?\""
+  },
+  "misses-an-easy-factor": {
+   "means": "The child may not be looking at the last digit.",
+   "next": "Ask, \"Is it even? Then 2 goes in.\""
+  },
+  "misses-the-one-exception": {
+   "means": "The child may forget the 2, or a small number.",
+   "next": "Try the smallest numbers first."
+  },
+  "takes-even-for-composite": {
+   "means": "The child may think that no even number can be prime.",
+   "next": "List the factors of 2 and ask, \"How many are there?\""
+  },
+  "takes-odd-for-prime": {
+   "means": "The child may think that odd and prime mean the same.",
+   "next": "Try 3, 5 and 7. Ask, \"Does one of them go in with nothing left?\""
+  },
+  "wrong-group": {
+   "means": "The child may be guessing, or may not know yet what the question means.",
+   "next": "Say in your own words what the question asks, then try one easy number."
+  }
+ },
+ "tasks": {
+  "prime-or-composite": {
+   "title": "Prime or composite?",
+   "about": "In this game the child tells prime from composite up to 100."
+  },
+  "find-the-number-that-goes-in": {
+   "title": "Find what goes in",
+   "about": "In this game the child finds a factor that shows a number is not prime."
+  },
+  "always-sometimes-never": {
+   "title": "Always, sometimes or never?",
+   "about": "In this game the child judges sentences about primes by examples and reasons."
+  },
+  "the-sieve": {
+   "title": "The sieve",
+   "materials": "Paper with the numbers from 1 to {n} in rows of ten, and colored pencils.",
+   "setup": "Cross out 1 together, since it has only one factor. Circle 2.",
+   "say": "Say, \"Cross out all other multiples of 2. Circle the next number that is left, cross out its multiples, and go on.\" Before each new round ask, \"Which number does this round cross out first?\" Ask, \"After which number can you stop? Why?\" Answer: {a}. What is left: {p}.",
+   "watch": [
+    {
+     "see": "Sees that some numbers were crossed out before.",
+     "means": "The child may see that 6 is a multiple of 2 and of 3.",
+     "next": "Ask, \"Which number gets crossed out most often?\""
+    },
+    {
+     "see": "Crosses out the 2 or the 3 itself.",
+     "means": "A number is its own first multiple, and here it stays.",
+     "next": "Circle it first, then start with the next one."
+    },
+    {
+     "see": "Misses one when counting on.",
+     "means": "That is easy to do.",
+     "next": "Look at the pattern the crosses make in the rows."
+    },
+    {
+     "see": "Says why one can stop.",
+     "means": "The child may see that a larger number needs a smaller partner.",
+     "next": "Ask, \"How far would you go for a chart up to 200?\" The answer is to 13."
+    }
+   ]
+  },
+  "take-it-and-give-the-factors": {
+   "title": "Take it, give factors",
+   "materials": "Paper with the numbers from 1 to {n}, and two colors.",
+   "setup": "One takes a number and gets that many points. The other takes its free factors and gets those points. Each number is taken once. A number needs at least one free other factor. Then change roles.",
+   "say": "Play one round. Then ask, \"What is the best number to take first? Why? Which is the worst?\" Answer: best is {b}, because it is prime and the other one gets only 1 point. Also, {w}.",
+   "watch": [
+    {
+     "see": "Starts with a large prime.",
+     "means": "The child may see what prime means in a game.",
+     "next": "Ask, \"Why can you not do that a second time?\""
+    },
+    {
+     "see": "Always takes the largest number.",
+     "means": "The child may not look at what the other one gets.",
+     "next": "Add up what the factors gave the other one."
+    },
+    {
+     "see": "Overlooks a factor.",
+     "means": "It then stays free, and may be taken later.",
+     "next": "Read the pairs together: 1 times, 2 times, 3 times."
+    },
+    {
+     "see": "Plans two moves ahead.",
+     "means": "The child is thinking about factors and points together.",
+     "next": "Play again with a larger chart."
+    }
+   ],
+   "values": {
+    "12 is the worst: you get 12, the other one 1, 2, 3, 4, 6, that is 16": "12 is the worst, since you get 12 and the other one gets 1, 2, 3, 4 and 6, which is 16",
+    "24 and 30 are the worst: with 24 the other one gets 1, 2, 3, 4, 6, 8, 12, that is 36; with 30 the other one gets 1, 2, 3, 5, 6, 10, 15, that is 42; both times 12 more than you": "24 and 30 are the worst. With 24 the other one gets 1, 2, 3, 4, 6, 8 and 12, which is 36. With 30 the other one gets 1, 2, 3, 5, 6, 10 and 15, which is 42. Both times that is 12 more than you get"
+   }
+  },
+  "two-ways-down": {
+   "title": "Two ways down",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {n} at the top of the page twice.",
+   "say": "Say, \"Split {n} into two factors, on one side {a}, on the other {b}. Go on splitting until only primes are left.\" Ask, \"What do you see when you compare the two ends? Would a third start end the same way? Try it.\" Answer: both end in {p}, only in another order.",
+   "watch": [
+    {
+     "see": "Goes on until nothing can be split.",
+     "means": "The child may see primes as the pieces that numbers are made of.",
+     "next": "Ask, \"Why do we not write times 1?\""
+    },
+    {
+     "see": "Stops too early.",
+     "means": "The child may take a number such as 9, 15 or 25 for prime.",
+     "next": "Ask, \"Does 3 go in? Does 5?\""
+    },
+    {
+     "see": "Gets two different ends.",
+     "means": "One of them has a slip.",
+     "next": "Multiply each end together again."
+    },
+    {
+     "see": "Says it must always be so.",
+     "means": "It is so for every whole number above 1. Showing why is harder.",
+     "next": "Try to find a number for which it fails."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "prime": "Is this number prime or composite? Tap one. Then tap the check mark.",
+  "prime.p": "Only 1 and the number itself go in.",
+  "prime.c": "Some other number goes in too.",
+  "prime.w0": "2 has just two factors, 1 and 2. It is the only even prime.",
+  "prime.w1": "Only 1 and 3 go in.",
+  "prime.w2": "Only 1 and 5 go in. 2 leaves some over.",
+  "prime.w3": "Only 1 and 7 go in. 2 leaves some over.",
+  "prime.w4": "Only 1 and 11 go in. You need to try only 2 and 3, and each time something is left over.",
+  "prime.w5": "Only 1 and 13 go in. You need to try only 2 and 3, and each time something is left over.",
+  "prime.w6": "Only 1 and 17 go in. You need to try only 2 and 3, and each time something is left over.",
+  "prime.w7": "Only 1 and 19 go in. You need to try only 2 and 3, and each time something is left over.",
+  "prime.w8": "Only 1 and 23 go in. You need to try only 2 and 3, and each time something is left over.",
+  "prime.w9": "Only 1 and 29 go in. You need to try only 2, 3 and 5, and each time something is left over.",
+  "prime.w10": "Only 1 and 31 go in. You need to try only 2, 3 and 5, and each time something is left over.",
+  "prime.w11": "Only 1 and 37 go in. You need to try only 2, 3 and 5, and each time something is left over.",
+  "prime.w12": "Only 1 and 41 go in. You need to try only 2, 3 and 5, and each time something is left over.",
+  "prime.w13": "Only 1 and 43 go in. You need to try only 2, 3 and 5, and each time something is left over.",
+  "prime.w14": "Only 1 and 47 go in. You need to try only 2, 3 and 5, and each time something is left over.",
+  "prime.w15": "Only 1 and 53 go in. You need to try only 2, 3, 5 and 7, and each time something is left over.",
+  "prime.w16": "Only 1 and 59 go in. You need to try only 2, 3, 5 and 7, and each time something is left over.",
+  "prime.w17": "Only 1 and 61 go in. You need to try only 2, 3, 5 and 7, and each time something is left over.",
+  "prime.w18": "Only 1 and 67 go in. You need to try only 2, 3, 5 and 7, and each time something is left over.",
+  "prime.w19": "Only 1 and 71 go in. You need to try only 2, 3, 5 and 7, and each time something is left over.",
+  "prime.w20": "Only 1 and 73 go in. You need to try only 2, 3, 5 and 7, and each time something is left over.",
+  "prime.w21": "Only 1 and 79 go in. You need to try only 2, 3, 5 and 7, and each time something is left over.",
+  "prime.w22": "Only 1 and 83 go in. You need to try only 2, 3, 5 and 7, and each time something is left over.",
+  "prime.w23": "Only 1 and 89 go in. You need to try only 2, 3, 5 and 7, and each time something is left over.",
+  "prime.w24": "Only 1 and 97 go in. You need to try only 2, 3, 5 and 7, and each time something is left over.",
+  "prime.w25": "3 × 3 = 9.",
+  "prime.w26": "3 × 5 = 15.",
+  "prime.w27": "3 × 7 = 21.",
+  "prime.w28": "5 × 5 = 25.",
+  "prime.w29": "3 × 9 = 27.",
+  "prime.w30": "3 × 11 = 33.",
+  "prime.w31": "5 × 7 = 35.",
+  "prime.w32": "3 × 13 = 39.",
+  "prime.w33": "3 × 15 = 45.",
+  "prime.w34": "7 × 7 = 49.",
+  "prime.w35": "3 × 17 = 51.",
+  "prime.w36": "5 × 11 = 55.",
+  "prime.w37": "3 × 19 = 57.",
+  "prime.w38": "3 × 21 = 63.",
+  "prime.w39": "5 × 13 = 65.",
+  "prime.w40": "3 × 23 = 69.",
+  "prime.w41": "3 × 25 = 75.",
+  "prime.w42": "7 × 11 = 77.",
+  "prime.w43": "3 × 27 = 81.",
+  "prime.w44": "5 × 17 = 85.",
+  "prime.w45": "3 × 29 = 87.",
+  "prime.w46": "7 × 13 = 91.",
+  "prime.w47": "3 × 31 = 93.",
+  "prime.w48": "5 × 19 = 95.",
+  "prime.w49": "3 × 33 = 99.",
+  "prime.w50": "It is even: 2 × 2 = 4.",
+  "prime.w51": "It is even: 2 × 7 = 14.",
+  "prime.w52": "It is even: 2 × 13 = 26.",
+  "prime.w53": "It is even: 2 × 17 = 34.",
+  "prime.w54": "It is even: 2 × 19 = 38.",
+  "prime.w55": "It is even: 2 × 23 = 46.",
+  "prime.w56": "It is even: 2 × 29 = 58.",
+  "prime.w57": "It is even: 2 × 31 = 62.",
+  "prime.w58": "It is even: 2 × 37 = 74.",
+  "prime.w59": "It is even: 2 × 41 = 82.",
+  "prime.w60": "It is even: 2 × 43 = 86.",
+  "prime.w61": "It is even: 2 × 47 = 94.",
+  "proof.n51": "51 is not prime. Which number shows it? Tap one. Then tap the check mark.",
+  "proof.n51.why": "3 × 17 = 51. 51 ÷ 7 leaves 2. 51 ÷ 9 leaves 6.",
+  "proof.n57": "57 is not prime. Which number shows it? Tap one. Then tap the check mark.",
+  "proof.n57.why": "3 × 19 = 57. 57 ÷ 2 leaves 1. 57 ÷ 7 leaves 1.",
+  "proof.n87": "87 is not prime. Which number shows it? Tap one. Then tap the check mark.",
+  "proof.n87.why": "3 × 29 = 87. 87 ÷ 7 leaves 3. 87 ÷ 2 leaves 1.",
+  "proof.n91": "91 is not prime. Which number shows it? Tap one. Then tap the check mark.",
+  "proof.n91.why": "13 × 7 = 91. 91 ÷ 17 leaves 6. 91 ÷ 11 leaves 3.",
+  "proof.n93": "93 is not prime. Which number shows it? Tap one. Then tap the check mark.",
+  "proof.n93.why": "3 × 31 = 93. 93 ÷ 2 leaves 1. 93 ÷ 7 leaves 2.",
+  "proof.n69": "69 is not prime. Which number shows it? Tap one. Then tap the check mark.",
+  "proof.n69.why": "3 × 23 = 69. 69 ÷ 7 leaves 6. 69 ÷ 2 leaves 1.",
+  "proof.n39": "39 is not prime. Which number shows it? Tap one. Then tap the check mark.",
+  "proof.n39.why": "3 × 13 = 39. 39 ÷ 7 leaves 4. 39 ÷ 9 leaves 3.",
+  "proof.n77": "77 is not prime. Which number shows it? Tap one. Then tap the check mark.",
+  "proof.n77.why": "11 × 7 = 77. 77 ÷ 9 leaves 5. 77 ÷ 13 leaves 12.",
+  "proof.n49": "49 is not prime. Which number shows it? Tap one. Then tap the check mark.",
+  "proof.n49.why": "7 × 7 = 49. 49 ÷ 2 leaves 1. 49 ÷ 3 leaves 1.",
+  "proof.n65": "65 is not prime. Which number shows it? Tap one. Then tap the check mark.",
+  "proof.n65.why": "13 × 5 = 65. 65 ÷ 17 leaves 14. 65 ÷ 11 leaves 10.",
+  "proof.n85": "85 is not prime. Which number shows it? Tap one. Then tap the check mark.",
+  "proof.n85.why": "5 × 17 = 85. 85 ÷ 3 leaves 1. 85 ÷ 7 leaves 1.",
+  "proof.n95": "95 is not prime. Which number shows it? Tap one. Then tap the check mark.",
+  "proof.n95.why": "5 × 19 = 95. 95 ÷ 2 leaves 1. 95 ÷ 3 leaves 2.",
+  "proof.n63": "63 is not prime. Which number shows it? Tap one. Then tap the check mark.",
+  "proof.n63.why": "3 × 21 = 63. 63 ÷ 11 leaves 8. 63 ÷ 13 leaves 11.",
+  "proof.n81": "81 is not prime. Which number shows it? Tap one. Then tap the check mark.",
+  "proof.n81.why": "9 × 9 = 81. 81 ÷ 7 leaves 4. 81 ÷ 11 leaves 4.",
+  "proof.n99": "99 is not prime. Which number shows it? Tap one. Then tap the check mark.",
+  "proof.n99.why": "11 × 9 = 99. 99 ÷ 2 leaves 1. 99 ÷ 7 leaves 1.",
+  "proof.n75": "75 is not prime. Which number shows it? Tap one. Then tap the check mark.",
+  "proof.n75.why": "5 × 15 = 75. 75 ÷ 7 leaves 5. 75 ÷ 9 leaves 3.",
+  "proof.n111": "111 is not prime. Which number shows it? Tap one. Then tap the check mark.",
+  "proof.n111.why": "3 × 37 = 111. 111 ÷ 2 leaves 1. 111 ÷ 7 leaves 6.",
+  "proof.n117": "117 is not prime. Which number shows it? Tap one. Then tap the check mark.",
+  "proof.n117.why": "13 × 9 = 117. 117 ÷ 7 leaves 5. 117 ÷ 11 leaves 7.",
+  "proof.n119": "119 is not prime. Which number shows it? Tap one. Then tap the check mark.",
+  "proof.n119.why": "7 × 17 = 119. 119 ÷ 9 leaves 2. 119 ÷ 11 leaves 9.",
+  "proof.n121": "121 is not prime. Which number shows it? Tap one. Then tap the check mark.",
+  "proof.n121.why": "11 × 11 = 121. 121 ÷ 9 leaves 4. 121 ÷ 13 leaves 4.",
+  "proof.n123": "123 is not prime. Which number shows it? Tap one. Then tap the check mark.",
+  "proof.n123.why": "3 × 41 = 123. 123 ÷ 7 leaves 4. 123 ÷ 2 leaves 1.",
+  "proof.n129": "129 is not prime. Which number shows it? Tap one. Then tap the check mark.",
+  "proof.n129.why": "3 × 43 = 129. 129 ÷ 7 leaves 3. 129 ÷ 9 leaves 3.",
+  "proof.n133": "133 is not prime. Which number shows it? Tap one. Then tap the check mark.",
+  "proof.n133.why": "7 × 19 = 133. 133 ÷ 3 leaves 1. 133 ÷ 9 leaves 7.",
+  "proof.n141": "141 is not prime. Which number shows it? Tap one. Then tap the check mark.",
+  "proof.n141.why": "3 × 47 = 141. 141 ÷ 7 leaves 1. 141 ÷ 2 leaves 1.",
+  "proof.n143": "143 is not prime. Which number shows it? Tap one. Then tap the check mark.",
+  "proof.n143.why": "11 × 13 = 143. 143 ÷ 17 leaves 7. 143 ÷ 9 leaves 8.",
+  "proof.n147": "147 is not prime. Which number shows it? Tap one. Then tap the check mark.",
+  "proof.n147.why": "7 × 21 = 147. 147 ÷ 2 leaves 1. 147 ÷ 9 leaves 3.",
+  "proof.n153": "153 is not prime. Which number shows it? Tap one. Then tap the check mark.",
+  "proof.n153.why": "3 × 51 = 153. 153 ÷ 7 leaves 6. 153 ÷ 2 leaves 1.",
+  "proof.n161": "161 is not prime. Which number shows it? Tap one. Then tap the check mark.",
+  "proof.n161.why": "7 × 23 = 161. 161 ÷ 9 leaves 8. 161 ÷ 11 leaves 7.",
+  "proof.n169": "169 is not prime. Which number shows it? Tap one. Then tap the check mark.",
+  "proof.n169.why": "13 × 13 = 169. 169 ÷ 11 leaves 4. 169 ÷ 17 leaves 16.",
+  "proof.n171": "171 is not prime. Which number shows it? Tap one. Then tap the check mark.",
+  "proof.n171.why": "9 × 19 = 171. 171 ÷ 2 leaves 1. 171 ÷ 7 leaves 3.",
+  "proof.n177": "177 is not prime. Which number shows it? Tap one. Then tap the check mark.",
+  "proof.n177.why": "3 × 59 = 177. 177 ÷ 7 leaves 2. 177 ÷ 9 leaves 6.",
+  "proof.n183": "183 is not prime. Which number shows it? Tap one. Then tap the check mark.",
+  "proof.n183.why": "3 × 61 = 183. 183 ÷ 2 leaves 1. 183 ÷ 7 leaves 1.",
+  "asn": "Is it true always, sometimes or never? Tap one. Then tap the check mark.",
+  "asn.a": "There is a reason that holds for every one.",
+  "asn.s": "One example fits and another does not.",
+  "asn.n": "There is a reason why it can never be.",
+  "asn.w0": "3 and 5 are odd, but 2 is prime and even.",
+  "asn.w1": "7 is, but 9 is not.",
+  "asn.w2": "2 goes into all of them.",
+  "asn.w3": "2 goes in, and so does the prime. 2 × 2 = 4 is composite too.",
+  "asn.w4": "3 + 5 = 8, but 2 + 3 = 5.",
+  "asn.w5": "15 is, but 5 itself is prime.",
+  "asn.w6": "5 goes in, and it is not the number itself.",
+  "asn.w7": "7 and 17 are, but 27 is not.",
+  "asn.w8": "That is what the word means.",
+  "asn.w9": "4 has 1, 2 and 4, but 6 has four.",
+  "asn.w10": "4 is, but 9 is not.",
+  "asn.w11": "Both primes go into the answer.",
+  "asn.w12": "The number goes into it. And 1 × 1 = 1 is not prime either.",
+  "asn.w13": "3 comes after 2, but after 5 comes 6.",
+  "asn.w14": "3 + 2 = 5, but 7 + 2 = 9.",
+  "asn.w15": "1 has only one factor, so it is neither prime nor composite.",
+  "asn.w16": "1 has only one factor, so it is neither prime nor composite.",
+  "asn.w17": "It has two factors, or it has more.",
+  "asn.w18": "14 and 21 are, but 7 itself is prime.",
+  "asn.w19": "2 and 3 go into all of them.",
+  "asn.w20": "Every number goes into itself once.",
+  "asn.w21": "Split it until nothing can be split: the pieces are prime.",
+  "asn.w22": "3, 5, 7 are. One of the three is always a multiple of 3, so it works only there.",
+  "asn.w23": "13 and 31 are, but 19 becomes 91 = 7 × 13.",
+  "asn.w24": "A prime has only these two.",
+  "asn.w25": "Odd take away odd is even.",
+  "asn.w26": "10 goes into each number that ends in 0.",
+  "asn.w27": "5 goes into each number that ends in 5.",
+  "asn.w28": "Any other last digit means that 2 or 5 goes in.",
+  "asn.w29": "7 and 11 are prime, but 49 and 91 are not.",
+  "asn.w30": "Times 1 changes nothing."
+ }
+}

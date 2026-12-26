@@ -1,0 +1,901 @@
+{
+ "topic": "object-types-direct-and-indirect",
+ "understand": {
+  "count": "a verb can have no object (the baby sneezed), one (the baby dropped a spoon) or two (we gave the baby a spoon)",
+  "direct": "the direct object answers what or whom: gave what? a spoon",
+  "indirect": "the indirect object answers to whom or for whom and stands before the other one: the baby",
+  "to": "with to or for the order turns: we gave a spoon to the baby; many school books then speak of a prepositional phrase and no longer of an indirect object; some books still call it indirect",
+  "not": "when, where and how are no objects: all day, at noon, slowly",
+  "pron": "with two small words the order with to is the safe one: give it to me; give me it is said by some in Britain"
+ },
+ "can": {
+  "count": {
+   "claim": "recognize",
+   "does": "counts the objects of a verb"
+  },
+  "what": {
+   "claim": "recognize",
+   "does": "finds what is given, told or made, wherever it stands"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "gives orders with two objects that a robot can carry out"
+  },
+  "short": {
+   "claim": "transfer",
+   "does": "puts small words for both objects"
+  }
+ },
+ "errors": {
+  "time-or-place-counted": {
+   "looks": "counts when, where or how as an object",
+   "suggests": "may count each part after the verb",
+   "next": "ask: sneezed what? is there an answer?"
+  },
+  "misses-an-object": {
+   "looks": "counts too few",
+   "suggests": "may stop at the first noun",
+   "next": "ask: gave what? and: to whom?"
+  },
+  "takes-the-receiver": {
+   "looks": "taps the one who gets it",
+   "suggests": "it often stands right behind the verb",
+   "next": "ask: what goes from hand to hand?"
+  },
+  "takes-the-doer": {
+   "looks": "taps the one who does it",
+   "suggests": "may look for the most important person",
+   "next": "ask: who does it? and what is it that is given, told or made?"
+  },
+  "takes-the-time": {
+   "looks": "taps a word that tells when, where or how",
+   "suggests": "may take the last word",
+   "next": "ask: is that a thing that somebody got?"
+  },
+  "taps-another-word": {
+   "looks": "taps some other word",
+   "suggests": "may be guessing, or may not know the question yet",
+   "next": "read the sentence aloud and ask the question again, word by word"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-many-objects",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "count",
+    "groups": {
+     "0": "none",
+     "1": "one",
+     "2": "two"
+    },
+    "items": [
+     {
+      "t": "The baby sneezed loudly.",
+      "g": "0",
+      "e": {
+       "1": "time-or-place-counted",
+       "2": "time-or-place-counted"
+      }
+     },
+     {
+      "t": "We slept all day.",
+      "g": "0",
+      "e": {
+       "1": "time-or-place-counted",
+       "2": "time-or-place-counted"
+      }
+     },
+     {
+      "t": "The boat sank in the lake.",
+      "g": "0",
+      "e": {
+       "1": "time-or-place-counted",
+       "2": "time-or-place-counted"
+      }
+     },
+     {
+      "t": "My aunt arrived at noon.",
+      "g": "0",
+      "e": {
+       "1": "time-or-place-counted",
+       "2": "time-or-place-counted"
+      }
+     },
+     {
+      "t": "The dog barked all night.",
+      "g": "0",
+      "e": {
+       "1": "time-or-place-counted",
+       "2": "time-or-place-counted"
+      }
+     },
+     {
+      "t": "Omar ran home.",
+      "g": "0",
+      "e": {
+       "1": "time-or-place-counted",
+       "2": "time-or-place-counted"
+      }
+     },
+     {
+      "t": "The lights went out.",
+      "g": "0",
+      "e": {
+       "1": "wrong-group",
+       "2": "wrong-group"
+      }
+     },
+     {
+      "t": "It rained every morning.",
+      "g": "0",
+      "e": {
+       "1": "time-or-place-counted",
+       "2": "time-or-place-counted"
+      }
+     },
+     {
+      "t": "The door opened slowly.",
+      "g": "0",
+      "e": {
+       "1": "time-or-place-counted",
+       "2": "time-or-place-counted"
+      }
+     },
+     {
+      "t": "Birds fly south in the fall.",
+      "g": "0",
+      "e": {
+       "1": "time-or-place-counted",
+       "2": "time-or-place-counted"
+      }
+     },
+     {
+      "t": "Three apples fell from the tree.",
+      "g": "0",
+      "e": {
+       "1": "time-or-place-counted",
+       "2": "time-or-place-counted"
+      }
+     },
+     {
+      "t": "Our team lost again.",
+      "g": "0",
+      "e": {
+       "1": "time-or-place-counted",
+       "2": "time-or-place-counted"
+      }
+     },
+     {
+      "t": "She sings very well.",
+      "g": "0",
+      "e": {
+       "1": "time-or-place-counted",
+       "2": "time-or-place-counted"
+      }
+     },
+     {
+      "t": "The old bus stopped.",
+      "g": "0",
+      "e": {
+       "1": "wrong-group",
+       "2": "wrong-group"
+      }
+     },
+     {
+      "t": "The baby dropped a spoon.",
+      "g": "1",
+      "e": {
+       "0": "misses-an-object",
+       "2": "wrong-group"
+      }
+     },
+     {
+      "t": "We painted the fence.",
+      "g": "1",
+      "e": {
+       "0": "misses-an-object",
+       "2": "wrong-group"
+      }
+     },
+     {
+      "t": "The boat carried sand.",
+      "g": "1",
+      "e": {
+       "0": "misses-an-object",
+       "2": "wrong-group"
+      }
+     },
+     {
+      "t": "My aunt met the mayor at noon.",
+      "g": "1",
+      "e": {
+       "0": "misses-an-object",
+       "2": "time-or-place-counted"
+      }
+     },
+     {
+      "t": "The dog chased a ball.",
+      "g": "1",
+      "e": {
+       "0": "misses-an-object",
+       "2": "wrong-group"
+      }
+     },
+     {
+      "t": "Omar washed his hair.",
+      "g": "1",
+      "e": {
+       "0": "misses-an-object",
+       "2": "wrong-group"
+      }
+     },
+     {
+      "t": "The wind blew my hat away.",
+      "g": "1",
+      "e": {
+       "0": "misses-an-object",
+       "2": "time-or-place-counted"
+      }
+     },
+     {
+      "t": "I like soup.",
+      "g": "1",
+      "e": {
+       "0": "misses-an-object",
+       "2": "wrong-group"
+      }
+     },
+     {
+      "t": "Mei opened the door slowly.",
+      "g": "1",
+      "e": {
+       "0": "misses-an-object",
+       "2": "time-or-place-counted"
+      }
+     },
+     {
+      "t": "We watched the birds.",
+      "g": "1",
+      "e": {
+       "0": "misses-an-object",
+       "2": "wrong-group"
+      }
+     },
+     {
+      "t": "The goat ate three apples.",
+      "g": "1",
+      "e": {
+       "0": "misses-an-object",
+       "2": "wrong-group"
+      }
+     },
+     {
+      "t": "Our team won a prize.",
+      "g": "1",
+      "e": {
+       "0": "misses-an-object",
+       "2": "wrong-group"
+      }
+     },
+     {
+      "t": "She sings old songs.",
+      "g": "1",
+      "e": {
+       "0": "misses-an-object",
+       "2": "wrong-group"
+      }
+     },
+     {
+      "t": "Nobody saw the bus.",
+      "g": "1",
+      "e": {
+       "0": "misses-an-object",
+       "2": "wrong-group"
+      }
+     },
+     {
+      "t": "We gave the baby a spoon.",
+      "g": "2",
+      "e": {
+       "0": "misses-an-object",
+       "1": "misses-an-object"
+      }
+     },
+     {
+      "t": "Dad read us a story.",
+      "g": "2",
+      "e": {
+       "0": "misses-an-object",
+       "1": "misses-an-object"
+      }
+     },
+     {
+      "t": "Omar showed me his room.",
+      "g": "2",
+      "e": {
+       "0": "misses-an-object",
+       "1": "misses-an-object"
+      }
+     },
+     {
+      "t": "My aunt sent the mayor a letter.",
+      "g": "2",
+      "e": {
+       "0": "misses-an-object",
+       "1": "misses-an-object"
+      }
+     },
+     {
+      "t": "I threw the dog a ball.",
+      "g": "2",
+      "e": {
+       "0": "misses-an-object",
+       "1": "misses-an-object"
+      }
+     },
+     {
+      "t": "Grandma told the twins a joke.",
+      "g": "2",
+      "e": {
+       "0": "misses-an-object",
+       "1": "misses-an-object"
+      }
+     },
+     {
+      "t": "Ana lent her friend a coat.",
+      "g": "2",
+      "e": {
+       "0": "misses-an-object",
+       "1": "misses-an-object"
+      }
+     },
+     {
+      "t": "He cooked us soup.",
+      "g": "2",
+      "e": {
+       "0": "misses-an-object",
+       "1": "misses-an-object"
+      }
+     },
+     {
+      "t": "The teacher asked me a question.",
+      "g": "2",
+      "e": {
+       "0": "misses-an-object",
+       "1": "misses-an-object"
+      }
+     },
+     {
+      "t": "I bought my cat a bed.",
+      "g": "2",
+      "e": {
+       "0": "misses-an-object",
+       "1": "misses-an-object"
+      }
+     },
+     {
+      "t": "She handed the driver a coin.",
+      "g": "2",
+      "e": {
+       "0": "misses-an-object",
+       "1": "misses-an-object"
+      }
+     },
+     {
+      "t": "The coach taught them a song.",
+      "g": "2",
+      "e": {
+       "0": "misses-an-object",
+       "1": "misses-an-object"
+      }
+     },
+     {
+      "t": "We wrote Grandpa a card.",
+      "g": "2",
+      "e": {
+       "0": "misses-an-object",
+       "1": "misses-an-object"
+      }
+     },
+     {
+      "t": "They offered the guests some tea.",
+      "g": "2",
+      "e": {
+       "0": "misses-an-object",
+       "1": "misses-an-object"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-changes-hands",
+   "can": "what",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "tapWord",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "what",
+    "items": [
+     {
+      "s": "Dad read the twins a story last night.",
+      "a": "story",
+      "no": {
+       "twins": "takes-the-receiver",
+       "Dad": "takes-the-doer",
+       "night": "takes-the-time"
+      }
+     },
+     {
+      "s": "Omar showed his aunt the garden.",
+      "a": "garden",
+      "no": {
+       "aunt": "takes-the-receiver",
+       "Omar": "takes-the-doer"
+      }
+     },
+     {
+      "s": "I threw our dog a stick again.",
+      "a": "stick",
+      "no": {
+       "dog": "takes-the-receiver",
+       "I": "takes-the-doer",
+       "again": "takes-the-time"
+      }
+     },
+     {
+      "s": "Grandma told Ben a joke at lunch.",
+      "a": "joke",
+      "no": {
+       "Ben": "takes-the-receiver",
+       "Grandma": "takes-the-doer",
+       "lunch": "takes-the-time"
+      }
+     },
+     {
+      "s": "Ana gave a coat to her friend.",
+      "a": "coat",
+      "no": {
+       "friend": "takes-the-receiver",
+       "Ana": "takes-the-doer"
+      }
+     },
+     {
+      "s": "The cook made soup for us.",
+      "a": "soup",
+      "no": {
+       "us": "takes-the-receiver",
+       "cook": "takes-the-doer"
+      }
+     },
+     {
+      "s": "A teacher asked Mia one question today.",
+      "a": "question",
+      "no": {
+       "Mia": "takes-the-receiver",
+       "teacher": "takes-the-doer",
+       "today": "takes-the-time"
+      }
+     },
+     {
+      "s": "We bought the cat a bed.",
+      "a": "bed",
+      "no": {
+       "cat": "takes-the-receiver",
+       "We": "takes-the-doer"
+      }
+     },
+     {
+      "s": "She handed two coins to the driver.",
+      "a": "coins",
+      "no": {
+       "driver": "takes-the-receiver",
+       "She": "takes-the-doer"
+      }
+     },
+     {
+      "s": "Our coach taught them a song yesterday.",
+      "a": "song",
+      "no": {
+       "them": "takes-the-receiver",
+       "coach": "takes-the-doer",
+       "yesterday": "takes-the-time"
+      }
+     },
+     {
+      "s": "The twins wrote Grandpa a card in May.",
+      "a": "card",
+      "no": {
+       "Grandpa": "takes-the-receiver",
+       "twins": "takes-the-doer",
+       "May": "takes-the-time"
+      }
+     },
+     {
+      "s": "They offered tea to their guests.",
+      "a": "tea",
+      "no": {
+       "guests": "takes-the-receiver",
+       "They": "takes-the-doer"
+      }
+     },
+     {
+      "s": "Please pass Noor the salt now.",
+      "a": "salt",
+      "no": {
+       "Noor": "takes-the-receiver",
+       "now": "takes-the-time"
+      }
+     },
+     {
+      "s": "He sent a funny picture to me.",
+      "a": "picture",
+      "no": {
+       "me": "takes-the-receiver",
+       "He": "takes-the-doer"
+      }
+     },
+     {
+      "s": "Rosa brought the goats hay every morning.",
+      "a": "hay",
+      "no": {
+       "goats": "takes-the-receiver",
+       "Rosa": "takes-the-doer",
+       "morning": "takes-the-time"
+      }
+     },
+     {
+      "s": "My uncle built a raft for the boys.",
+      "a": "raft",
+      "no": {
+       "boys": "takes-the-receiver",
+       "uncle": "takes-the-doer"
+      }
+     },
+     {
+      "s": "The nurse gave Kofi a blanket.",
+      "a": "blanket",
+      "no": {
+       "Kofi": "takes-the-receiver",
+       "nurse": "takes-the-doer"
+      }
+     },
+     {
+      "s": "Lin baked bread for her neighbor.",
+      "a": "bread",
+      "no": {
+       "neighbor": "takes-the-receiver",
+       "Lin": "takes-the-doer"
+      }
+     },
+     {
+      "s": "I owe my sister three marbles.",
+      "a": "marbles",
+      "no": {
+       "sister": "takes-the-receiver",
+       "I": "takes-the-doer"
+      }
+     },
+     {
+      "s": "A king promised his crown to the fox.",
+      "a": "crown",
+      "no": {
+       "fox": "takes-the-receiver",
+       "king": "takes-the-doer"
+      }
+     },
+     {
+      "s": "Can you find me a seat here?",
+      "a": "seat",
+      "no": {
+       "me": "takes-the-receiver",
+       "you": "takes-the-doer",
+       "here": "takes-the-time"
+      }
+     },
+     {
+      "s": "We sang the baby an old song softly.",
+      "a": "song",
+      "no": {
+       "baby": "takes-the-receiver",
+       "We": "takes-the-doer",
+       "softly": "takes-the-time"
+      }
+     },
+     {
+      "s": "Mateo gave some water to his plants.",
+      "a": "water",
+      "no": {
+       "plants": "takes-the-receiver",
+       "Mateo": "takes-the-doer"
+      }
+     },
+     {
+      "s": "The guide showed us a cave.",
+      "a": "cave",
+      "no": {
+       "us": "takes-the-receiver",
+       "guide": "takes-the-doer"
+      }
+     },
+     {
+      "s": "Nobody told the secret to Sam.",
+      "a": "secret",
+      "no": {
+       "Sam": "takes-the-receiver",
+       "Nobody": "takes-the-doer"
+      }
+     },
+     {
+      "s": "Aunt Bea sent both boys boots for winter.",
+      "a": "boots",
+      "no": {
+       "boys": "takes-the-receiver",
+       "Bea": "takes-the-doer",
+       "winter": "takes-the-time"
+      }
+     },
+     {
+      "s": "Save a plum for your brother.",
+      "a": "plum",
+      "no": {
+       "brother": "takes-the-receiver"
+      }
+     },
+     {
+      "s": "The clown threw every child a flower.",
+      "a": "flower",
+      "no": {
+       "child": "takes-the-receiver",
+       "clown": "takes-the-doer"
+      }
+     },
+     {
+      "s": "I drew a map for my teacher.",
+      "a": "map",
+      "no": {
+       "teacher": "takes-the-receiver",
+       "I": "takes-the-doer"
+      }
+     },
+     {
+      "s": "Tonight Dad will cook us rice.",
+      "a": "rice",
+      "no": {
+       "us": "takes-the-receiver",
+       "Dad": "takes-the-doer",
+       "Tonight": "takes-the-time"
+      }
+     },
+     {
+      "s": "The library lent me six books in June.",
+      "a": "books",
+      "no": {
+       "me": "takes-the-receiver",
+       "library": "takes-the-doer",
+       "June": "takes-the-time"
+      }
+     },
+     {
+      "s": "Fatima taught her parrot one word.",
+      "a": "word",
+      "no": {
+       "parrot": "takes-the-receiver",
+       "Fatima": "takes-the-doer"
+      }
+     },
+     {
+      "s": "Somebody left a note for you.",
+      "a": "note",
+      "no": {
+       "you": "takes-the-receiver",
+       "Somebody": "takes-the-doer"
+      }
+     },
+     {
+      "s": "In summer we sent them postcards.",
+      "a": "postcards",
+      "no": {
+       "them": "takes-the-receiver",
+       "we": "takes-the-doer",
+       "summer": "takes-the-time"
+      }
+     },
+     {
+      "s": "The farmer fed apples to his pigs.",
+      "a": "apples",
+      "no": {
+       "pigs": "takes-the-receiver",
+       "farmer": "takes-the-doer"
+      }
+     },
+     {
+      "s": "A stranger showed my cousin the way kindly.",
+      "a": "way",
+      "no": {
+       "cousin": "takes-the-receiver",
+       "stranger": "takes-the-doer",
+       "kindly": "takes-the-time"
+      }
+     },
+     {
+      "s": "Zara poured juice for the runners.",
+      "a": "juice",
+      "no": {
+       "runners": "takes-the-receiver",
+       "Zara": "takes-the-doer"
+      }
+     },
+     {
+      "s": "Quickly he handed me a rope.",
+      "a": "rope",
+      "no": {
+       "me": "takes-the-receiver",
+       "he": "takes-the-doer",
+       "Quickly": "takes-the-time"
+      }
+     },
+     {
+      "s": "Yesterday the judge gave our team first prize.",
+      "a": "prize",
+      "no": {
+       "team": "takes-the-receiver",
+       "judge": "takes-the-doer",
+       "Yesterday": "takes-the-time"
+      }
+     },
+     {
+      "s": "You still owe an answer to Omar.",
+      "a": "answer",
+      "no": {
+       "Omar": "takes-the-receiver",
+       "You": "takes-the-doer"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-robot-takes-orders",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "v": "give, bring, show",
+      "ex": "bring the bear a spoon",
+      "w": "give the spoon the bear"
+     },
+     {
+      "v": "throw, hand, lend",
+      "ex": "hand the doll my hat",
+      "w": "hand my hat the doll"
+     },
+     {
+      "v": "tell, sing, read",
+      "ex": "sing the lion a song",
+      "w": "sing a song the lion"
+     }
+    ]
+   },
+   "materials": "three toys, a spoon, a hat, a ball",
+   "setup": "you are the robot; you do only what the words say | verbs to use: {v}",
+   "ask": "child gives orders with one who gets and one thing | for example: {ex} | now and then ask: who gets what? | then you ask the robot question: {w}: what would the robot do now? act it out | ask: how does the listener know who gets it? the order, or the word to | then trade places",
+   "watch": [
+    {
+     "see": "says the spoon to the bear and no verb",
+     "means": "the order is clear in play",
+     "next": "ask: which verb? give, throw, show?"
+    },
+    {
+     "see": "uses to each time",
+     "means": "right too",
+     "next": "ask: can you say it without to?"
+    },
+    {
+     "see": "says give it him or give me it",
+     "means": "said in parts of Britain and elsewhere",
+     "next": "the way that is clear everywhere: give it to him"
+    },
+    {
+     "see": "laughs at the mixed-up order and explains it",
+     "means": "may see that place carries the meaning",
+     "next": "ask for a new mix-up"
+    }
+   ],
+   "safety": "soft things only for throwing; no throwing near lamps"
+  },
+  {
+   "id": "small-words-for-both",
+   "can": "short",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "Ana gave the driver a coin.",
+      "a": "she gave it to the driver; she gave him, her or them a coin",
+      "b": "she gave it to him, her or them"
+     },
+     {
+      "l": "We made the twins a cake.",
+      "a": "we made it for the twins; we made them a cake",
+      "b": "we made it for them"
+     },
+     {
+      "l": "Omar showed Grandma his drawing.",
+      "a": "he showed it to Grandma; he showed her his drawing",
+      "b": "he showed it to her"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {l}",
+   "ask": "child first puts a small word for the thing, then for the one who gets it | answers: {a} | then for both | the clear way: {b} | ask: which part had to move? which word came in? | the pronoun for a person is the one that person uses; here you may choose | child writes one for you",
+   "watch": [
+    {
+     "see": "says she gave him it",
+     "means": "some people say so",
+     "next": "ask: which way is easier to hear? she gave it to him"
+    },
+    {
+     "see": "puts for where to fits",
+     "means": "send, give, show go with to; make, buy, find with for",
+     "next": "try both aloud"
+    },
+    {
+     "see": "changes the doer too",
+     "means": "fine",
+     "next": "ask how many small words there are now"
+    },
+    {
+     "see": "loses track of who got it",
+     "means": "three small words in a row are hard to follow",
+     "next": "say it with toys"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "naming direct and indirect in one sentence": "direct-and-indirect-objects has it",
+  "turning the order with to or for": "also there"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Object_(grammar)"
+ ],
+ "lines": {
+  "count": "how many objects does the verb have?",
+  "count.0": "ask what or whom after the verb: there is no answer; any words after it only tell when, where or how",
+  "count.1": "there is one answer to what or whom, and nobody is named who gets it",
+  "count.2": "one names what it is, the other names who gets it",
+  "what": "tap the thing that is given, sent, shown, told or made; that is the direct object",
+  "what.why": "ask what after the verb: this word answers it; the other one is who gets it"
+ }
+}

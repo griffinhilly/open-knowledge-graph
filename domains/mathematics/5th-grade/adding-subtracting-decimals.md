@@ -27,28 +27,37 @@ status: validated
 # Adding and Subtracting Decimals
 
 ## Core Idea
-Adding and subtracting decimals uses the same algorithms as whole numbers, with one critical rule: line up the decimal points (which means lining up the place values). 3.7 + 2.45 becomes 3.70 + 2.45 = 6.15 when you append a trailing zero to align the hundredths. The decimal point in the answer goes directly below the decimal points in the addends. This works because you are adding like units (tenths to tenths, hundredths to hundredths), just as with whole-number addition. Regrouping and borrowing work identically.
+You add and take away decimals like whole numbers, place by place. Write point under point, so that tenths stand under tenths and hundredths under hundredths. You can fill up with a zero, since 3.7 is the same as 3.70. So 3.70 + 2.45 = 6.15. Trade as you always do: ten hundredths make one tenth.
 
 ## How It's Best Learned
-Start with money: $3.70 + $2.45 is natural and intuitive. Then generalize to non-money contexts. Use base-ten blocks or hundredths grids to model the addition physically. Emphasize lining up decimal points (not right-justifying the numbers as with whole numbers). Practice with addends of different lengths (some with more decimal places than others) to reinforce trailing-zero thinking.
+1. On squared paper, write one digit in each square, with the points under each other.
+2. Give both numbers as many places by putting zeros at the end. 3.7 becomes 3.70, and 6 becomes 6.00.
+3. Say about how much the answer must be. Then add or take away column by column.
+4. Trade where the top digit is too small. 5.30 − 1.84 needs two trades.
+5. Check taking away by adding back: 3.46 + 1.84 = 5.30.
+6. Try it with a tape in meters. Go 1.35 m, then 0.8 m further, and you are at 2.15 m. Let a metal tape run back slowly, since its edge and end can cut or pinch. Take the tape off the floor after.
+
+If you are stuck, change to a smaller unit, from meters to centimeters, and see if both ways agree.
 
 ## Common Misconceptions
-- Right-aligning numbers instead of aligning decimal points (computing 3.7 + 2.45 as if it were 37 + 245).
-- Forgetting to place the decimal point in the answer.
-- Not appending trailing zeros to equalize decimal lengths before computing.
+- You write the last digits under each other. 3.7 + 2.45 is not 2.82. Put point under point.
+- You add the parts after the point as whole numbers. 7 and 45 are not 52. 7 tenths are 70 hundredths, so 3.7 + 2.45 = 6.15.
+- You copy down a digit that has nothing above it. 5.3 − 1.84 is not 3.54. There is a 0 above the 4, so trade. The answer is 3.46.
+- You forget that a whole number has a point. For 6 − 0.45, write 6.00 − 0.45 = 5.55.
+- You forget the trade. Check by adding back.
 
 ## Questions
 
 ```yaml
-- question: "A student computes 3.7 + 2.45 by right-aligning the digits (stacking the 5 under the 7). What is wrong with this approach?"
+- question: "Jo adds 3.7 and 2.45 and writes the 5 under the 7. What is wrong with that?"
   type: multiple-choice
   options:
-    - "Nothing is wrong — right-aligning always works for addition."
-    - "It adds tenths to hundredths instead of matching each place value to its equivalent."
-    - "It produces an answer that is too small by exactly 1."
-    - "It only fails when one number has more digits than the other."
+    - "Nothing; the last digits always go under each other"
+    - "The 7 tenths get mixed up with 5 hundredths"
+    - "The answer will be too small by exactly 1"
+    - "You may only do that when both are smaller than 1"
   answer: 1
-  explanation: "Right-aligning stacks the 5 (hundredths) under the 7 (tenths), treating them as the same place value. This is like adding dimes and pennies without converting. Aligning the decimal points ensures each column contains digits from the same place value."
+  explanation: "The 7 stands for tenths and the 5 for hundredths. Put the points under each other: 3.70 and 2.45 make 6.15."
 
 - question: "Rewriting 3.7 as 3.70 before adding changes the value of the number, so you must adjust your final answer to compensate."
   type: true-false
@@ -58,17 +67,19 @@ Start with money: $3.70 + $2.45 is natural and intuitive. Then generalize to non
 - question: "Why does lining up decimal points work as the rule for decimal addition, rather than some other alignment strategy?"
   type: short-answer
   answer: "Lining up decimal points aligns every digit with its correct place value (tenths with tenths, hundredths with hundredths, etc.), so you are always adding like units — the same reason whole-number addition requires aligning ones with ones."
-  explanation: "The decimal point marks the boundary between whole-number and fractional place values. Aligning the points automatically lines up all place values on both sides. Any other alignment would mix place values, producing a wrong answer for the same reason that adding 30 + 4 by right-aligning works but adding 3.0 + 0.4 by right-aligning would not."
+  explanation: "The decimal point marks the boundary between whole-number and fractional place values. Aligning the points automatically lines up all place values on both sides. Any other way mixes the places: 3.7 + 2.45, written to the right edge, puts 7 tenths over 5 hundredths. Writing to the right edge works only when both numbers have as many digits after the point."
 ```
 
 ## Explainer
 
-You already know how to add and subtract multi-digit whole numbers by stacking them and working column by column. Adding decimals uses exactly the same process — the only change is how you line up the columns. For whole numbers, right-aligning puts ones under ones automatically. For decimals, the rule is: align the decimal points, not the right edges.
+You can already add and take away whole numbers in columns. Decimals work the same way. Only the way you line up the columns is different: put point under point, and do not line up the right edges.
 
-The reason comes down to place value. The decimal point marks the boundary between whole-number places (to its left) and fractional places (to its right). Aligning the decimal points ensures that tenths line up with tenths, hundredths with hundredths, and so on. If you right-align 3.7 and 2.45 like whole numbers, the 7 (tenths) lands above the 5 (hundredths), and you would be adding them as if they were the same unit — like adding dimes to pennies without converting first.
+The point shows where the whole numbers end. Tenths, hundredths and the other small parts stand to the right of it. When point is under point, tenths stand under tenths and hundredths under hundredths.
 
-The practical fix is to append trailing zeros so both numbers have the same number of decimal places, then stack. Write 3.7 as 3.70 (its value is unchanged — 3.70 and 3.7 are identical), then stack with 2.45. Now the hundredths column has 0 and 5, the tenths column has 7 and 4, and the ones column has 3 and 2. Add exactly as with whole numbers: 3.70 + 2.45 = 6.15. The decimal point in the answer drops straight down from the decimal points in the addends.
+Suppose you write 3.7 and 2.45 with the last digits under each other. Then the 7, which means tenths, stands over the 5, which means hundredths. That is like adding dimes to pennies without changing them first.
 
-Subtraction works identically. To compute 5.3 − 1.84, rewrite 5.3 as 5.30 and then borrow and subtract column by column: 5.30 − 1.84 = 3.46. The trailing zero just makes the hundredths column explicit so you can see there is a 0 to borrow against.
+To help, write a zero at the end, so both numbers have as many places. 3.7 and 3.70 are the same. Now add column by column: 3.70 + 2.45 = 6.15. The point in the answer goes straight down under the other points.
 
-Money is the most natural context for this skill: you already know intuitively that $3.70 + $2.45 = $6.15. Recognizing that all decimal arithmetic is dollar-and-cents arithmetic in disguise gives you a built-in check — if a computation produces a wildly off answer, misaligned columns are usually the culprit.
+Taking away works the same way. For 5.3 − 1.84, write 5.30. The zero shows that there are no hundredths yet, so you trade one tenth. Then 5.30 − 1.84 = 3.46.
+
+Money can help you check. $3.70 + $2.45 = $6.15. If your answer is very far from what you expect, look first at your columns.

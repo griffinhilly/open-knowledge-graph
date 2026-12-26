@@ -22,10 +22,18 @@ status: validated
 # Ordering Numbers 1 to 20
 
 ## Core Idea
-Arranging numbers in increasing or decreasing order (e.g., 3, 7, 12, 19 or 20, 15, 8, 1) develops understanding of number magnitude and sequence. Using a number line as a reference makes this concrete.
+You can put numbers in order from least to greatest: 3, 7, 12, 19. Or you can put them from greatest to least: 20, 15, 8, 1. Every step has to go the same way. A number line helps, because farther right is more.
 
 ## How It's Best Learned
-Hang a string marked 0 to 20 and give the learner four number cards, such as 3, 17, 9 and 5. They clip each card at its spot, then read the cards left to right for ascending order and right to left for descending order. Afterward they write both lists and check that each step moves the same way.
+1. Lay number cards in a row: 12, 5, 17, 9. Ask, "Does this row go up, down, or is it mixed?"
+2. Your child puts them in order from least to greatest, and then the other way.
+3. Check each pair of neighbors. Does every step go the same way?
+4. Play the machine that sees only two cards. It looks at the first two and changes them if the left one is larger, then moves on. Start again at the left until nothing changes: 5, 9, 12, 17.
+5. Write cat, rabbit and butterfly on paper. Count the letters and lay the words in order: 3, 6, 9.
+
+If your child is stuck, look for the smallest number and lay it down. Then look for the smallest of the rest.
+
+Paper cards are not for a child who mouths things.
 
 ## Common Misconceptions
 - 12 comes before 5 because 1 is smaller than 5. (Twelve has a ten in it, so it is greater than any one-digit number. 5 comes before 12 in ascending order.)
@@ -35,7 +43,7 @@ Hang a string marked 0 to 20 and give the learner four number cards, such as 3, 
 ## Questions
 
 ```yaml
-- question: "Which list shows the numbers 3, 17, 9, and 5 in ascending order?"
+- question: "Which row shows 3, 17, 9 and 5 in ascending order, the smallest first?"
   type: multiple-choice
   options:
     - "17, 9, 5, 3"
@@ -43,40 +51,46 @@ Hang a string marked 0 to 20 and give the learner four number cards, such as 3, 
     - "3, 5, 9, 17"
     - "5, 9, 17, 3"
   answer: 2
-  explanation: "Ascending order means from smallest to largest. Reading the numbers off a number line from left to right: 3 is first, then 5, then 9, then 17. Option A is descending. Options B and D are partially ordered but not fully correct — 17 appears before 5 in B, and 3 is stranded at the end in D."
+  explanation: "Ascending means going up, from the smallest to the largest: 3, 5, 9, 17. The row 17, 9, 5, 3 goes down. In the other two rows one number stands in the wrong place."
 
-- question: "A student orders 4, 7, 12, and 19 and writes: 4, 12, 7, 19. What mistake was made?"
+- question: "Ben puts numbers in order from least to greatest: 4, 12, 7, 19. What is wrong?"
   type: multiple-choice
   options:
-    - "19 should come before 12"
-    - "4 should be last, not first"
-    - "7 and 12 are swapped — 7 is less than 12 and must come first in ascending order"
-    - "The sequence is correct"
-  answer: 2
-  explanation: "In ascending order, each next number must be larger than the one before it. In the student's list: 4 → 12 is fine (increasing), but then 12 → 7 goes down, which breaks the rule. Since 7 < 12, the 7 must appear before the 12. Correct order: 4, 7, 12, 19."
+    - "19 has to stand before the 12"
+    - "Nothing, since 4 is first and 19 is last"
+    - "4 has to stand at the end of the row"
+    - "7 has to stand before the 12"
+  answer: 3
+  explanation: "From 12 to 7 the row goes down. The right order is 4, 7, 12, 19. The ends alone do not show it."
 
-- question: "On a number line, a number that appears further to the right is always greater than any number to its left."
+- question: "On a number line, a number farther right is always more than a number farther left."
   type: true-false
   answer: true
-  explanation: "True. The number line is arranged so that numbers increase from left to right without exception. This is exactly what makes the number line a reliable tool for ordering: position directly encodes relative size. Any number to the right is larger; any number to the left is smaller."
+  explanation: "The numbers grow from left to right, all the way. So the place on the line tells you which number is more."
 
-- question: "In descending order, the smallest number appears first."
+- question: "In descending order, the smallest number comes first."
   type: true-false
   answer: false
-  explanation: "False. Descending order goes from largest to smallest, so the largest number appears first and the smallest appears last. Ascending order (smallest to largest) has the smallest number first. Mixing up these two directions is a common error."
+  explanation: "Descending means going down. The largest number comes first, and the smallest comes last."
 
-- question: "How does the number line help you put a group of numbers in order without comparing every possible pair?"
+- question: "How does a number line help you put numbers in order?"
   type: short-answer
-  answer: "Each number occupies a fixed position on the number line based on its size. To order a group, you locate each number on the line and read them off from left to right (ascending) or right to left (descending). The line holds all comparisons at once — position is magnitude, so the ordering is already built in."
-  explanation: "The number line encodes order spatially. Instead of comparing each pair individually, you simply find where each number lives on the line and read the sequence. The line acts as a pre-sorted list by design."
+  answer: "Find each number on the line and read them off. From left to right they go up. From right to left they go down."
+  explanation: "The numbers on the line are in order already. So you do not have to compare every two of them."
 ```
 
 ## Explainer
 
-You already know how to compare two numbers — you can look at 7 and 12 and say that 12 is greater. **Ordering** takes that same comparing skill and applies it to a whole group of numbers at once. Instead of deciding which of two numbers is bigger, you arrange a whole collection of numbers from smallest to largest (or largest to smallest), placing each one in its correct position relative to all the others.
+You can compare two numbers. To **order** numbers, you put a whole group of them in a row by size.
 
-The number line is the clearest tool for this. Because numbers are arranged on the line in order from left to right — 1, 2, 3, all the way to 20 — any number's position tells you its relationship to every other number. A number that appears further right is always greater than a number to its left. So if you want to order the numbers 5, 14, 2, and 9, you simply find each on the number line and read them off from left to right: 2, 5, 9, 14. The number line does the work of holding all the comparisons at once.
+A number line helps. On the line, a number farther to the right is more.
 
-**Ascending order** means going from smallest to largest — numbers climb upward: 3, 8, 11, 17. **Descending order** means going from largest to smallest — numbers come down: 17, 11, 8, 3. Both are just the same sequence read in different directions. A good way to check your ordering is to make sure each step is a move in the same direction: if you're going ascending, each next number should be larger than the one before it. If any number breaks that pattern, something is out of place.
+Here is an example. Put 6, 18, 3 and 11 in order. Find them on the number line. Read them from left to right: 3, 6, 11, 18.
 
-Ordering numbers builds the foundation for later work with two-digit and three-digit numbers, where you'll use the same logic but need to compare tens digits before ones digits. Right now, with numbers up to 20, you can often just visualize the number line and place numbers by feel — and that mental picture of numbers arranged in a line, each in its rightful place, is one you'll use in mathematics for the rest of your life.
+This row goes from least to greatest. It goes up. That is **ascending** order. Every number is more than the one before it.
+
+You can turn it around: 18, 11, 6, 3. This row goes from greatest to least. That is **descending** order. Every number is less than the one before it.
+
+A row is mixed when one step goes the other way, as in 3, 11, 6, 18. So look at each pair of neighbors, not only at the ends.
+
+Are two neighbors wrong? Change their places. Do this again and again, and the whole row comes into order.

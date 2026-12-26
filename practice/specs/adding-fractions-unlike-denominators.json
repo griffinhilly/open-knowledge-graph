@@ -1,0 +1,1391 @@
+{
+ "topic": "adding-fractions-unlike-denominators",
+ "understand": {
+  "unit": "parts of different size cannot be counted together; first cut both into the same size",
+  "same": "renaming does not change the amount: 1/3 is 4/12",
+  "any": "any bottom number that both fit into will do; the smallest keeps the numbers small",
+  "sense": "1/2 + 1/3 must be more than 1/2, so 2/5 cannot be right"
+ },
+ "can": {
+  "size": {
+   "claim": "recognize",
+   "does": "tells before reckoning whether a sum is below 1, exactly 1 or above"
+  },
+  "bottom": {
+   "claim": "recognize",
+   "does": "finds the smallest bottom number that fits both"
+  },
+  "add": {
+   "claim": "recognize",
+   "does": "adds two fractions with different bottom numbers"
+  },
+  "grid": {
+   "claim": "explain",
+   "does": "shows on one sheet why the parts must be cut again"
+  },
+  "clock": {
+   "claim": "transfer",
+   "does": "adds parts of an hour"
+  }
+ },
+ "errors": {
+  "one-off": {
+   "looks": "is one too many or too few",
+   "suggests": "may have lost count",
+   "next": "count again, a finger on each"
+  },
+  "misses-equal-ones": {
+   "looks": "calls two equal amounts different",
+   "suggests": "may go by the look of the numbers",
+   "next": "work out both and write them side by side"
+  },
+  "adds-tops-and-bottoms": {
+   "looks": "writes 2/5 for 1/2 + 1/3",
+   "suggests": "may treat top and bottom as two sums; the best-known slip",
+   "next": "ask: is 2/5 more or less than the 1/2 you started with?"
+  },
+  "keeps-the-old-tops": {
+   "looks": "finds the new bottom number and leaves the tops",
+   "suggests": "took the first step of two",
+   "next": "ask: 1/3 is how many twelfths?"
+  },
+  "adds-the-new-bottoms": {
+   "looks": "adds the bottom numbers once both are the same",
+   "suggests": "may have lost sight of the size of the parts",
+   "next": "ask: one twelfth and one twelfth, are those parts of 24?"
+  },
+  "counts-all-as-one-kind": {
+   "looks": "writes 2/3 for 1/3 + 1/4",
+   "suggests": "may count the parts as if all had one size",
+   "next": "cut one of each and lay them side by side: are they equal?"
+  },
+  "swaps-the-two-numbers": {
+   "looks": "multiplies each top by the number that belongs to the other fraction",
+   "suggests": "may have lost track of which goes with which",
+   "next": "check one: is 2/3 the same as the new fraction?"
+  },
+  "takes-the-product": {
+   "looks": "multiplies the two bottom numbers though a smaller number fits",
+   "suggests": "it works for adding, but it is not the smallest",
+   "next": "count up by the larger one: where does the other fit in?"
+  },
+  "adds-instead": {
+   "looks": "adds the two bottom numbers",
+   "suggests": "may look for any number made of both",
+   "next": "test: can you get there by counting up in steps of each?"
+  },
+  "takes-the-larger-one": {
+   "looks": "takes the larger bottom number",
+   "suggests": "may not have tested the smaller one",
+   "next": "ask: does the smaller one fit into it?"
+  },
+  "fits-only-one": {
+   "looks": "takes a number that only one of the two fits into",
+   "suggests": "may have tested one of them",
+   "next": "test the other one too"
+  },
+  "does-not-weigh-against-a-half": {
+   "looks": "puts the sum on the wrong side of 1",
+   "suggests": "may not compare each part with one half",
+   "next": "ask: how much is missing to 1 after the first fraction?"
+  },
+  "close-to-one-is-one": {
+   "looks": "calls a sum close to 1 exactly 1",
+   "suggests": "may round without noticing",
+   "next": "ask: what is missing after the first fraction? is the second just that much?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "below-one-or-above",
+   "can": "size",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "size",
+    "groups": {
+     "less": "less than 1",
+     "one": "exactly 1",
+     "more": "more than 1"
+    },
+    "items": [
+     {
+      "t": "2/12 + 1/2",
+      "g": "less",
+      "e": {
+       "one": "close-to-one-is-one",
+       "more": "does-not-weigh-against-a-half"
+      }
+     },
+     {
+      "t": "3/5 + 1/4",
+      "g": "less",
+      "e": {
+       "one": "close-to-one-is-one",
+       "more": "does-not-weigh-against-a-half"
+      }
+     },
+     {
+      "t": "4/6 + 1/4",
+      "g": "less",
+      "e": {
+       "one": "close-to-one-is-one",
+       "more": "does-not-weigh-against-a-half"
+      }
+     },
+     {
+      "t": "2/4 + 4/10",
+      "g": "less",
+      "e": {
+       "one": "close-to-one-is-one",
+       "more": "does-not-weigh-against-a-half"
+      }
+     },
+     {
+      "t": "1/5 + 4/8",
+      "g": "less",
+      "e": {
+       "one": "close-to-one-is-one",
+       "more": "does-not-weigh-against-a-half"
+      }
+     },
+     {
+      "t": "4/12 + 4/10",
+      "g": "less",
+      "e": {
+       "one": "close-to-one-is-one",
+       "more": "does-not-weigh-against-a-half"
+      }
+     },
+     {
+      "t": "1/8 + 3/5",
+      "g": "less",
+      "e": {
+       "one": "close-to-one-is-one",
+       "more": "does-not-weigh-against-a-half"
+      }
+     },
+     {
+      "t": "1/4 + 6/12",
+      "g": "less",
+      "e": {
+       "one": "close-to-one-is-one",
+       "more": "does-not-weigh-against-a-half"
+      }
+     },
+     {
+      "t": "1/3 + 6/12",
+      "g": "less",
+      "e": {
+       "one": "close-to-one-is-one",
+       "more": "does-not-weigh-against-a-half"
+      }
+     },
+     {
+      "t": "1/6 + 5/8",
+      "g": "less",
+      "e": {
+       "one": "close-to-one-is-one",
+       "more": "does-not-weigh-against-a-half"
+      }
+     },
+     {
+      "t": "1/3 + 2/6",
+      "g": "less",
+      "e": {
+       "one": "close-to-one-is-one",
+       "more": "does-not-weigh-against-a-half"
+      }
+     },
+     {
+      "t": "6/10 + 1/5",
+      "g": "less",
+      "e": {
+       "one": "close-to-one-is-one",
+       "more": "does-not-weigh-against-a-half"
+      }
+     },
+     {
+      "t": "2/4 + 2/10",
+      "g": "less",
+      "e": {
+       "one": "close-to-one-is-one",
+       "more": "does-not-weigh-against-a-half"
+      }
+     },
+     {
+      "t": "2/5 + 6/10",
+      "g": "one",
+      "e": {
+       "less": "misses-equal-ones",
+       "more": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "2/4 + 3/6",
+      "g": "one",
+      "e": {
+       "less": "misses-equal-ones",
+       "more": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "4/8 + 1/2",
+      "g": "one",
+      "e": {
+       "less": "misses-equal-ones",
+       "more": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "8/10 + 1/5",
+      "g": "one",
+      "e": {
+       "less": "misses-equal-ones",
+       "more": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "1/5 + 8/10",
+      "g": "one",
+      "e": {
+       "less": "misses-equal-ones",
+       "more": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "2/10 + 4/5",
+      "g": "one",
+      "e": {
+       "less": "misses-equal-ones",
+       "more": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "4/12 + 4/6",
+      "g": "one",
+      "e": {
+       "less": "misses-equal-ones",
+       "more": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "5/10 + 3/6",
+      "g": "one",
+      "e": {
+       "less": "misses-equal-ones",
+       "more": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "2/12 + 5/6",
+      "g": "one",
+      "e": {
+       "less": "misses-equal-ones",
+       "more": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "5/10 + 4/8",
+      "g": "one",
+      "e": {
+       "less": "misses-equal-ones",
+       "more": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "4/8 + 6/12",
+      "g": "one",
+      "e": {
+       "less": "misses-equal-ones",
+       "more": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "3/5 + 4/10",
+      "g": "one",
+      "e": {
+       "less": "misses-equal-ones",
+       "more": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "3/4 + 3/12",
+      "g": "one",
+      "e": {
+       "less": "misses-equal-ones",
+       "more": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "9/10 + 2/12",
+      "g": "more",
+      "e": {
+       "less": "does-not-weigh-against-a-half",
+       "one": "close-to-one-is-one"
+      }
+     },
+     {
+      "t": "3/8 + 9/10",
+      "g": "more",
+      "e": {
+       "less": "does-not-weigh-against-a-half",
+       "one": "close-to-one-is-one"
+      }
+     },
+     {
+      "t": "5/10 + 3/5",
+      "g": "more",
+      "e": {
+       "less": "does-not-weigh-against-a-half",
+       "one": "close-to-one-is-one"
+      }
+     },
+     {
+      "t": "7/10 + 3/8",
+      "g": "more",
+      "e": {
+       "less": "does-not-weigh-against-a-half",
+       "one": "close-to-one-is-one"
+      }
+     },
+     {
+      "t": "4/5 + 3/8",
+      "g": "more",
+      "e": {
+       "less": "does-not-weigh-against-a-half",
+       "one": "close-to-one-is-one"
+      }
+     },
+     {
+      "t": "8/10 + 2/5",
+      "g": "more",
+      "e": {
+       "less": "does-not-weigh-against-a-half",
+       "one": "close-to-one-is-one"
+      }
+     },
+     {
+      "t": "5/12 + 9/10",
+      "g": "more",
+      "e": {
+       "less": "does-not-weigh-against-a-half",
+       "one": "close-to-one-is-one"
+      }
+     },
+     {
+      "t": "7/10 + 3/6",
+      "g": "more",
+      "e": {
+       "less": "does-not-weigh-against-a-half",
+       "one": "close-to-one-is-one"
+      }
+     },
+     {
+      "t": "3/5 + 6/12",
+      "g": "more",
+      "e": {
+       "less": "does-not-weigh-against-a-half",
+       "one": "close-to-one-is-one"
+      }
+     },
+     {
+      "t": "8/12 + 1/2",
+      "g": "more",
+      "e": {
+       "less": "does-not-weigh-against-a-half",
+       "one": "close-to-one-is-one"
+      }
+     },
+     {
+      "t": "1/6 + 11/12",
+      "g": "more",
+      "e": {
+       "less": "does-not-weigh-against-a-half",
+       "one": "close-to-one-is-one"
+      }
+     },
+     {
+      "t": "3/4 + 2/5",
+      "g": "more",
+      "e": {
+       "less": "does-not-weigh-against-a-half",
+       "one": "close-to-one-is-one"
+      }
+     },
+     {
+      "t": "2/5 + 7/8",
+      "g": "more",
+      "e": {
+       "less": "does-not-weigh-against-a-half",
+       "one": "close-to-one-is-one"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "smallest-bottom-that-fits-both",
+   "can": "bottom",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "both",
+    "items": [
+     {
+      "id": "bottom",
+      "show": "1/9 and 1/12",
+      "a": "36",
+      "no": {
+       "21": "adds-instead",
+       "108": "takes-the-product"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/6 and 1/8",
+      "a": "24",
+      "no": {
+       "30": "fits-only-one",
+       "48": "takes-the-product"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/2 and 1/5",
+      "a": "10",
+      "no": {
+       "5": "takes-the-larger-one",
+       "7": "adds-instead"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/7 and 1/11",
+      "a": "77",
+      "no": {
+       "11": "takes-the-larger-one",
+       "18": "adds-instead"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/3 and 1/6",
+      "a": "6",
+      "no": {
+       "9": "adds-instead",
+       "18": "takes-the-product"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/6 and 1/10",
+      "a": "30",
+      "no": {
+       "16": "adds-instead",
+       "60": "takes-the-product"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/8 and 1/12",
+      "a": "24",
+      "no": {
+       "12": "takes-the-larger-one",
+       "96": "takes-the-product"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/8 and 1/9",
+      "a": "72",
+      "no": {
+       "17": "adds-instead",
+       "64": "fits-only-one"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/4 and 1/5",
+      "a": "20",
+      "no": {
+       "5": "takes-the-larger-one",
+       "24": "fits-only-one"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/2 and 1/11",
+      "a": "22",
+      "no": {
+       "13": "adds-instead",
+       "20": "fits-only-one"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/2 and 1/4",
+      "a": "4",
+      "no": {
+       "6": "adds-instead",
+       "8": "takes-the-product"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/5 and 1/9",
+      "a": "45",
+      "no": {
+       "9": "takes-the-larger-one",
+       "50": "fits-only-one"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/5 and 1/12",
+      "a": "60",
+      "no": {
+       "12": "takes-the-larger-one",
+       "17": "adds-instead"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/3 and 1/4",
+      "a": "12",
+      "no": {
+       "4": "takes-the-larger-one",
+       "7": "adds-instead"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/5 and 1/11",
+      "a": "55",
+      "no": {
+       "11": "takes-the-larger-one",
+       "60": "fits-only-one"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/4 and 1/12",
+      "a": "12",
+      "no": {
+       "16": "adds-instead",
+       "48": "takes-the-product"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/5 and 1/7",
+      "a": "35",
+      "no": {
+       "7": "takes-the-larger-one",
+       "40": "fits-only-one"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/7 and 1/8",
+      "a": "56",
+      "no": {
+       "15": "adds-instead",
+       "49": "fits-only-one"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/5 and 1/8",
+      "a": "40",
+      "no": {
+       "8": "takes-the-larger-one",
+       "35": "fits-only-one"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/2 and 1/12",
+      "a": "12",
+      "no": {
+       "14": "adds-instead",
+       "24": "takes-the-product"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/4 and 1/10",
+      "a": "20",
+      "no": {
+       "24": "fits-only-one",
+       "40": "takes-the-product"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/2 and 1/9",
+      "a": "18",
+      "no": {
+       "11": "adds-instead",
+       "20": "fits-only-one"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/7 and 1/10",
+      "a": "70",
+      "no": {
+       "17": "adds-instead",
+       "77": "fits-only-one"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/4 and 1/7",
+      "a": "28",
+      "no": {
+       "7": "takes-the-larger-one",
+       "24": "fits-only-one"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/2 and 1/3",
+      "a": "6",
+      "no": {
+       "3": "takes-the-larger-one",
+       "5": "adds-instead"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/6 and 1/9",
+      "a": "18",
+      "no": {
+       "24": "fits-only-one",
+       "54": "takes-the-product"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/3 and 1/11",
+      "a": "33",
+      "no": {
+       "14": "adds-instead",
+       "36": "fits-only-one"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/2 and 1/8",
+      "a": "8",
+      "no": {
+       "10": "adds-instead",
+       "16": "takes-the-product"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/8 and 1/10",
+      "a": "40",
+      "no": {
+       "48": "fits-only-one",
+       "80": "takes-the-product"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/2 and 1/6",
+      "a": "6",
+      "no": {
+       "8": "adds-instead",
+       "12": "takes-the-product"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/10 and 1/11",
+      "a": "110",
+      "no": {
+       "21": "adds-instead",
+       "100": "fits-only-one"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/4 and 1/9",
+      "a": "36",
+      "no": {
+       "9": "takes-the-larger-one",
+       "40": "fits-only-one"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/2 and 1/10",
+      "a": "10",
+      "no": {
+       "12": "adds-instead",
+       "20": "takes-the-product"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/5 and 1/6",
+      "a": "30",
+      "no": {
+       "6": "takes-the-larger-one",
+       "35": "fits-only-one"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/3 and 1/10",
+      "a": "30",
+      "no": {
+       "10": "takes-the-larger-one",
+       "27": "fits-only-one"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/5 and 1/10",
+      "a": "10",
+      "no": {
+       "15": "adds-instead",
+       "50": "takes-the-product"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/9 and 1/11",
+      "a": "99",
+      "no": {
+       "11": "takes-the-larger-one",
+       "90": "fits-only-one"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/4 and 1/8",
+      "a": "8",
+      "no": {
+       "12": "adds-instead",
+       "32": "takes-the-product"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/3 and 1/12",
+      "a": "12",
+      "no": {
+       "15": "adds-instead",
+       "36": "takes-the-product"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "1/9 and 1/10",
+      "a": "90",
+      "no": {
+       "19": "adds-instead",
+       "99": "fits-only-one"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "add-them",
+   "can": "add",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "add",
+    "items": [
+     {
+      "id": "sum",
+      "show": "3/10 + 5/8",
+      "a": "37/40",
+      "no": {
+       "8/40": "keeps-the-old-tops",
+       "38/40": "one-off"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "4/7 + 1/3",
+      "a": "19/21",
+      "no": {
+       "5/3": "counts-all-as-one-kind",
+       "20/21": "one-off"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "5/6 + 1/9",
+      "a": "17/18",
+      "no": {
+       "6/15": "adds-tops-and-bottoms",
+       "6/9": "counts-all-as-one-kind"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "1/3 + 4/9",
+      "a": "7/9",
+      "no": {
+       "5/9": "keeps-the-old-tops",
+       "5/3": "counts-all-as-one-kind"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "1/4 + 1/10",
+      "a": "7/20",
+      "no": {
+       "2/14": "adds-tops-and-bottoms",
+       "2/20": "keeps-the-old-tops"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "2/5 + 3/8",
+      "a": "31/40",
+      "no": {
+       "5/5": "counts-all-as-one-kind",
+       "32/40": "one-off"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "1/3 + 2/7",
+      "a": "13/21",
+      "no": {
+       "3/21": "keeps-the-old-tops",
+       "14/21": "one-off"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "1/2 + 3/8",
+      "a": "7/8",
+      "no": {
+       "4/10": "adds-tops-and-bottoms",
+       "4/8": "keeps-the-old-tops"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "1/2 + 1/7",
+      "a": "9/14",
+      "no": {
+       "2/2": "counts-all-as-one-kind",
+       "10/14": "one-off"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "3/8 + 3/5",
+      "a": "39/40",
+      "no": {
+       "6/13": "adds-tops-and-bottoms",
+       "6/8": "counts-all-as-one-kind"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "1/9 + 3/4",
+      "a": "31/36",
+      "no": {
+       "31/72": "adds-the-new-bottoms",
+       "4/4": "counts-all-as-one-kind"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "1/6 + 5/8",
+      "a": "19/24",
+      "no": {
+       "6/6": "counts-all-as-one-kind",
+       "23/24": "swaps-the-two-numbers"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "5/7 + 1/5",
+      "a": "32/35",
+      "no": {
+       "6/7": "counts-all-as-one-kind",
+       "40/35": "swaps-the-two-numbers"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "1/6 + 1/5",
+      "a": "11/30",
+      "no": {
+       "2/30": "keeps-the-old-tops",
+       "11/60": "adds-the-new-bottoms"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "1/7 + 1/3",
+      "a": "10/21",
+      "no": {
+       "2/3": "counts-all-as-one-kind",
+       "11/21": "one-off"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "2/5 + 1/7",
+      "a": "19/35",
+      "no": {
+       "3/7": "counts-all-as-one-kind",
+       "20/35": "one-off"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "3/8 + 1/6",
+      "a": "13/24",
+      "no": {
+       "13/48": "adds-the-new-bottoms",
+       "4/8": "counts-all-as-one-kind"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "3/10 + 1/8",
+      "a": "17/40",
+      "no": {
+       "18/40": "one-off",
+       "19/40": "swaps-the-two-numbers"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "2/3 + 1/10",
+      "a": "23/30",
+      "no": {
+       "23/60": "adds-the-new-bottoms",
+       "3/3": "counts-all-as-one-kind"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "1/6 + 4/5",
+      "a": "29/30",
+      "no": {
+       "5/11": "adds-tops-and-bottoms",
+       "29/60": "adds-the-new-bottoms"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "1/3 + 1/4",
+      "a": "7/12",
+      "no": {
+       "2/7": "adds-tops-and-bottoms",
+       "2/3": "counts-all-as-one-kind"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "1/10 + 1/4",
+      "a": "7/20",
+      "no": {
+       "2/4": "counts-all-as-one-kind",
+       "8/20": "one-off"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "5/9 + 1/6",
+      "a": "13/18",
+      "no": {
+       "6/6": "counts-all-as-one-kind",
+       "17/18": "swaps-the-two-numbers"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "1/4 + 2/7",
+      "a": "15/28",
+      "no": {
+       "3/11": "adds-tops-and-bottoms",
+       "3/7": "counts-all-as-one-kind"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "2/9 + 1/6",
+      "a": "7/18",
+      "no": {
+       "3/15": "adds-tops-and-bottoms",
+       "3/18": "keeps-the-old-tops"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "5/8 + 1/10",
+      "a": "29/40",
+      "no": {
+       "6/8": "counts-all-as-one-kind",
+       "25/40": "swaps-the-two-numbers"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "5/6 + 1/10",
+      "a": "28/30",
+      "no": {
+       "6/6": "counts-all-as-one-kind",
+       "29/30": "one-off"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "1/7 + 2/3",
+      "a": "17/21",
+      "no": {
+       "3/21": "keeps-the-old-tops",
+       "3/3": "counts-all-as-one-kind"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "1/5 + 1/8",
+      "a": "13/40",
+      "no": {
+       "2/40": "keeps-the-old-tops",
+       "13/80": "adds-the-new-bottoms"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "1/5 + 1/10",
+      "a": "3/10",
+      "no": {
+       "2/10": "keeps-the-old-tops",
+       "2/5": "counts-all-as-one-kind"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "1/4 + 2/5",
+      "a": "13/20",
+      "no": {
+       "3/4": "counts-all-as-one-kind",
+       "14/20": "one-off"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "5/8 + 1/5",
+      "a": "33/40",
+      "no": {
+       "6/40": "keeps-the-old-tops",
+       "6/8": "counts-all-as-one-kind"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "3/4 + 1/7",
+      "a": "25/28",
+      "no": {
+       "4/4": "counts-all-as-one-kind",
+       "26/28": "one-off"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "7/10 + 1/6",
+      "a": "26/30",
+      "no": {
+       "8/6": "counts-all-as-one-kind",
+       "27/30": "one-off"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "5/9 + 1/3",
+      "a": "8/9",
+      "no": {
+       "6/12": "adds-tops-and-bottoms",
+       "8/18": "adds-the-new-bottoms"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "5/8 + 1/6",
+      "a": "19/24",
+      "no": {
+       "19/48": "adds-the-new-bottoms",
+       "20/24": "one-off"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "2/9 + 2/3",
+      "a": "8/9",
+      "no": {
+       "4/12": "adds-tops-and-bottoms",
+       "4/9": "keeps-the-old-tops"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "4/7 + 2/5",
+      "a": "34/35",
+      "no": {
+       "6/7": "counts-all-as-one-kind",
+       "38/35": "swaps-the-two-numbers"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "1/2 + 1/3",
+      "a": "5/6",
+      "no": {
+       "2/5": "adds-tops-and-bottoms",
+       "2/2": "counts-all-as-one-kind"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "3/7 + 1/3",
+      "a": "16/21",
+      "no": {
+       "4/3": "counts-all-as-one-kind",
+       "17/21": "one-off"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "7/8 + 1/10",
+      "a": "39/40",
+      "no": {
+       "8/40": "keeps-the-old-tops",
+       "33/40": "swaps-the-two-numbers"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "4/9 + 1/6",
+      "a": "11/18",
+      "no": {
+       "5/6": "counts-all-as-one-kind",
+       "14/18": "swaps-the-two-numbers"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "1/9 + 1/2",
+      "a": "11/18",
+      "no": {
+       "2/11": "adds-tops-and-bottoms",
+       "2/9": "counts-all-as-one-kind"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "3/10 + 2/3",
+      "a": "29/30",
+      "no": {
+       "5/13": "adds-tops-and-bottoms",
+       "5/3": "counts-all-as-one-kind"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-sheet-two-cuts",
+   "can": "grid",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "1/3",
+      "b": "1/4",
+      "c": "12",
+      "r": "3",
+      "t": "4",
+      "s": "7/12",
+      "n": "4 and 3"
+     },
+     {
+      "a": "1/2",
+      "b": "1/3",
+      "c": "6",
+      "r": "2",
+      "t": "3",
+      "s": "5/6",
+      "n": "3 and 2"
+     },
+     {
+      "a": "1/2",
+      "b": "2/5",
+      "c": "10",
+      "r": "2",
+      "t": "5",
+      "s": "9/10",
+      "n": "5 and 4"
+     },
+     {
+      "a": "2/3",
+      "b": "1/4",
+      "c": "12",
+      "r": "3",
+      "t": "4",
+      "s": "11/12",
+      "n": "8 and 3"
+     }
+    ]
+   },
+   "materials": "squared paper | pencil | two crayons",
+   "setup": "draw a rectangle {r} squares high and {t} squares wide",
+   "ask": "say: this is one whole. Color {a} of it in one color. How many squares are that? | then: {b} of the whole in the other color, on squares that are still white. How many squares? | answer: {n} squares of {c} | ask: what part is colored in all? why was it easy to count? | answer: {s}: all squares are the same size | then: what size would you draw for 1/2 + 1/5?",
+   "watch": [
+    {
+     "see": "uses rows for one fraction and counts squares for the other",
+     "means": "may see that both can be told in the same small parts",
+     "next": "for 1/2 and 1/5: 2 squares by 5, seven tenths"
+    },
+    {
+     "see": "colors one square over the other",
+     "means": "the squares are counted once then",
+     "next": "count how many squares {b} is, then take white ones"
+    },
+    {
+     "see": "counts {a} and {b} as two parts of {c}",
+     "means": "may count colors, not squares",
+     "next": "ask: how many squares does each color cover?"
+    },
+    {
+     "see": "draws a larger sheet that works too",
+     "means": "right, any sheet that both fit into",
+     "next": "ask: which is the smallest that works?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "minutes-tell",
+   "can": "clock",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "1/2",
+      "b": "1/4",
+      "m": "30 and 15, together 45",
+      "s": "45/60, or 3/4",
+      "w": "2/6",
+      "k": "20 minutes"
+     },
+     {
+      "a": "1/3",
+      "b": "1/4",
+      "m": "20 and 15, together 35",
+      "s": "35/60, or 7/12",
+      "w": "2/7",
+      "k": "a little more than 17 minutes; it does not come out even"
+     },
+     {
+      "a": "1/2",
+      "b": "1/3",
+      "m": "30 and 20, together 50",
+      "s": "50/60, or 5/6",
+      "w": "2/5",
+      "k": "24 minutes"
+     },
+     {
+      "a": "1/6",
+      "b": "3/4",
+      "m": "10 and 45, together 55",
+      "s": "55/60, or 11/12",
+      "w": "4/10",
+      "k": "24 minutes"
+     },
+     {
+      "a": "1/4",
+      "b": "1/6",
+      "m": "15 and 10, together 25",
+      "s": "25/60, or 5/12",
+      "w": "2/10",
+      "k": "12 minutes"
+     }
+    ]
+   },
+   "materials": "a clock with hands, or a drawn clock face | paper and pencil",
+   "setup": "agree: once around is one hour, 60 minutes",
+   "ask": "say: you read for {a} of an hour, then you draw for {b} of an hour. How long is that? | first in minutes, then as a part of an hour | answer: {m} minutes; {s} of an hour | then: somebody wrote {w}. How many minutes would that be, about? can it be right?",
+   "watch": [
+    {
+     "see": "sees that minutes are one size of part for both",
+     "means": "may know why the bottoms must match",
+     "next": "ask: which hours could you add in five-minute parts?"
+    },
+    {
+     "see": "adds the minutes, but does not write a fraction",
+     "means": "half the way",
+     "next": "ask: how many of the 60 minutes is it?"
+    },
+    {
+     "see": "sees that {w} is less than one of the two parts",
+     "means": "a good test: a sum of two parts cannot be less than one of them",
+     "next": "ask: does that test always work?"
+    },
+    {
+     "see": "cannot say how many minutes {w} is",
+     "means": "{w} of an hour is {k}",
+     "next": "ask: is it more or less than half an hour?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the same bottom number": "adding-fractions-like-denominators",
+  "renaming": "equivalent-fractions"
+ },
+ "sources": [
+  "https://www.e-iji.net/dosyalar/iji_2019_2_26.pdf"
+ ],
+ "lines": {
+  "size": "Do not work it out. How large is the sum, about?",
+  "size.less": "the second fraction is smaller than what the first one lacks to 1",
+  "size.one": "the second fraction is just what the first one lacks to 1",
+  "size.more": "the second fraction is larger than what the first one lacks to 1",
+  "both.bottom": "You want to add these. Which is the smallest bottom number that works for both?",
+  "both.bottom.why": "count up in steps of the larger bottom number and stop at the first number that the other one fits into too | for example: 4 and 6: 6 no, 12 yes",
+  "add.sum": "How much is it?",
+  "add.sum.why": "give both the same bottom number and change the tops with them; then add the tops and leave the bottom | for example: 1/3 + 1/4 is 4/12 + 3/12, so 7/12"
+ }
+}

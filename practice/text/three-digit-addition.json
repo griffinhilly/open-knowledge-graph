@@ -1,0 +1,103 @@
+{
+ "title": "Adding any three-digit numbers",
+ "intro": "Your child is learning to add three-digit numbers with no trade, one trade or two. It helps to look at the ones and the tens before adding, to see how many trades will come.",
+ "errors": {
+  "forgets-the-new-ten": {
+   "means": "Your child may be dropping the new ten or hundred, or may not know where it belongs.",
+   "next": "Say the ones as tens and ones: 12 ones are 1 ten and 2 ones. Ask, \"Where does the ten go?\""
+  },
+  "writes-both-digits": {
+   "means": "Your child may be adding each column by itself and not trading.",
+   "next": "Ask, \"How many hundreds, tens and ones does your answer have? Can it be that large?\""
+  },
+  "other-sum": {
+   "means": "Your child may have read past the sign.",
+   "next": "Point to the sign and say aloud what it asks."
+  },
+  "sees-a-trade-too-soon": {
+   "means": "Your child may take 9 for enough, or count one trade twice.",
+   "next": "Say the sum of each place aloud and ask, \"Is it ten or more?\""
+  },
+  "overlooks-a-trade": {
+   "means": "Your child may be looking at one place only.",
+   "next": "Go through ones and tens, one after the other."
+  },
+  "misses-the-chain": {
+   "means": "Your child may be adding up the tens without the new one.",
+   "next": "Ask, \"How many tens are there with the new ten?\""
+  }
+ },
+ "tasks": {
+  "how-many-trades": {
+   "title": "How many trades?",
+   "about": "This checks whether your child can see how many trades will come."
+  },
+  "all-kinds-mixed": {
+   "title": "All kinds mixed",
+   "about": "This checks whether your child can add three-digit numbers when nobody says how many trades will come."
+  },
+  "two-ways-one-sum": {
+   "title": "Two ways, one sum",
+   "materials": "Paper and pencil for two.",
+   "setup": "You both work out {a} + {b}. You go from the left: {h}, then {t}, then {o}, and add these three. Your child works in columns, from the ones.",
+   "say": "Compare. Ask, \"Do we have the same?\" Then, \"Where is my {o} in your work? Where is my {t}?\" Ask, \"What is your little 1 in my way of doing it?\" Answer: {s}. The {o} is the ones column. Its last digit stands below, and its ten is the little 1 over the tens.",
+   "watch": [
+    {
+     "see": "Says the ways have nothing to do with each other.",
+     "means": "Your child may see columns as digits, not as amounts.",
+     "next": "Ask, \"How many ones did we both have at first?\""
+    },
+    {
+     "see": "Shows that the {t} are the tens before the new ten comes in.",
+     "means": "Your child is connecting both ways.",
+     "next": "Ask, \"And where do the tens come together in my way?\""
+    },
+    {
+     "see": "Gets another total.",
+     "means": "Your child may have lost a trade.",
+     "next": "Compare with the three parts and ask, \"Which part is missing?\""
+    },
+    {
+     "see": "Likes one way better.",
+     "means": "Both are fine.",
+     "next": "Ask, \"Which one would you take without paper?\""
+    }
+   ]
+  },
+  "partners-to-a-thousand": {
+   "title": "Partners to a thousand",
+   "materials": "Paper and pencil.",
+   "setup": "Write {a} + ? = 1,000.",
+   "say": "Ask, \"Which number makes it a thousand? Go up in jumps if you like.\" Then write both numbers one below the other and add them in columns. Ask, \"What do the ones make? The tens? The hundreds? Why not ten each time?\" Then your child finds the partner of another number with this trick. Answer: {b}. The jumps are {u}. In columns: {d}.",
+   "watch": [
+    {
+     "see": "Makes ten in every place.",
+     "means": "Then the total is too large by 100 or more.",
+     "next": "Add it up and ask, \"Where do the traded ones go?\""
+    },
+    {
+     "see": "Sees that the tens and hundreds need only 9, because one more comes in.",
+     "means": "Your child has found the reason.",
+     "next": "Ask, \"Which numbers have partners that end in 0?\""
+    },
+    {
+     "see": "Goes up in jumps and is right.",
+     "means": "That is a safe way.",
+     "next": "Ask, \"Can you see the partner without jumping?\""
+    },
+    {
+     "see": "Is off by ten or a hundred.",
+     "means": "There may be one trade too many or too few.",
+     "next": "Check with columns."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "count": "How many times will you trade ten for one? Do not work it out. Tap one. Then tap the check mark.",
+  "count.none": "Ones and tens both stay below ten.",
+  "count.one": "Only one place makes ten or more: the ones or the tens.",
+  "count.two": "Ones and tens both make ten or more.",
+  "count.chain": "The tens alone make only 9. The new ten from the ones fills them up to ten. That is two trades."
+ }
+}

@@ -26,23 +26,33 @@ status: validated
 Transpiration is the process by which water moves through a plant and evaporates from its leaves through tiny pores called stomata. As water evaporates from the leaf surface, it creates a pulling force that draws more water up from the roots through the stem — like water being pulled up through a straw. Transpiration is the main driver of water movement in plants and also helps cool the plant. Stomata open to allow carbon dioxide in for photosynthesis but lose water in the process, creating a tradeoff that plants must balance.
 
 ## How It's Best Learned
-Set up a transpiration experiment: place a plastic bag over a leaf on a living plant and observe water droplets collecting inside the bag after a few hours. This demonstrates that water is leaving the leaf. Discuss why: stomata must open to let CO₂ in for photosynthesis, and when they open, water vapor escapes. Use the "straw analogy" — as water evaporates at the top (leaves), it pulls more water up from below (roots). Connect to the water cycle: transpiration is a major way water returns to the atmosphere.
+1. Stand two like leafy stems of mint or basil from a shop in narrow plastic cups with equal water. Pick all leaves off one. Add a third cup with water only. Cover each of the three cups with kitchen foil with one small hole. The stems go through the holes. Mark the water lines.
+2. Look each day for two or three days. Which line sinks most? What is the third cup for?
+3. Ask what pulled the water up. It is the water that leaves the leaves.
+4. Say for each change whether more or less water leaves: warm, cool, windy, still, dry air, damp air, night, dry soil.
+5. Explain the trade. What comes in through the open pores, and what goes out?
+
+Use only plants you know are safe. Put nothing in the mouth, and wash your hands after. Do not drink the water. Use no plastic bags, and put nothing over a face.
+
+If you are stuck, think of wet washing. When does it dry fast?
 
 ## Common Misconceptions
-- Thinking plants "pump" water up from the roots — there is no pump; transpiration creates a pulling force (like suction through a straw) that draws water upward.
-- Believing transpiration is wasteful — while water is lost, transpiration is essential for water transport and cooling; plants have evolved ways to minimize excess water loss.
-- Confusing transpiration with evaporation — transpiration is evaporation specifically from living plant surfaces through stomata, not just any evaporation.
+- You may think roots pump the water up. They can push a little. Most of the lift comes from water leaving the leaves.
+- You may think it is only waste. It lifts water and minerals and cools the leaf, and the same open pores let carbon dioxide in.
+- You may think damp air makes more water leave. Washing dries slowly in fog, and so does a leaf.
+- You may think a thirsty plant gives off more. In dry soil it closes its pores.
+- You may think every drop on a leaf came out of it. It can be rain or dew. Water leaves the pores as vapor, which nobody can see.
 
 ## Questions
 
 ```yaml
-- question: "What drives water movement upward from the roots to the leaves of a plant?"
+- question: "What does most of the work of lifting water to the top of a tall tree?"
   type: multiple-choice
-  options: ["A pump in the roots pushes water up", "Gravity pulls water up from the ground", "Water evaporating from the leaves through transpiration creates a pulling force that draws water up", "The leaves squeeze water up through the stem"]
+  options: ["A strong pump deep down in the roots", "Rain that runs down into the stem", "Water leaving the leaves up high", "The bark, which squeezes the stem"]
   answer: 2
-  explanation: "Transpiration — the evaporation of water from leaf surfaces — creates a continuous pulling force. As water molecules evaporate from the stomata, they pull on the water molecules below them (because water molecules stick to each other), drawing water up through the stem from the roots. There is no pump — the evaporation at the top drives the entire flow."
+  explanation: "Water that leaves a leaf pulls on the water behind it, and so on down to the roots, because bits of water cling together. Roots can push a little, but not up a tall tree."
 
-- question: "Stomata can be permanently open without any cost to the plant."
+- question: "A plant could keep its pores open all the time and lose nothing by it."
   type: true-false
   answer: false
   explanation: "When stomata are open, the plant can take in CO₂ for photosynthesis, but it also loses water through transpiration. If stomata stay open too wide or too long — especially in hot, dry conditions — the plant can lose water faster than roots can absorb it, leading to wilting. Plants regulate their stomata, opening them when CO₂ is needed and closing them to conserve water."
@@ -50,15 +60,25 @@ Set up a transpiration experiment: place a plastic bag over a leaf on a living p
 - question: "Explain the tradeoff plants face with their stomata during photosynthesis."
   type: short-answer
   answer: "Plants need to open their stomata to let carbon dioxide in for photosynthesis, but when the stomata are open, water vapor escapes through transpiration. In dry or hot conditions, plants may close their stomata to conserve water, but this limits photosynthesis because CO₂ cannot enter. Plants must balance the need for CO₂ with the need to prevent excessive water loss."
-  explanation: "This tradeoff is a central challenge in plant biology. Desert plants have evolved special adaptations (thick waxy coatings, opening stomata only at night, storing CO₂ as acid) to minimize water loss while maintaining photosynthesis. The stomatal tradeoff also explains why plants wilt on hot, dry days."
+  explanation: "This tradeoff is a central challenge in plant biology. Plants of dry places have thick skins, or open their pores at night. The stomatal tradeoff also explains why plants wilt on hot, dry days."
 ```
 
 ## Explainer
 
-A tall tree can move hundreds of liters of water from its roots to its leaves every day — up to 100 meters against gravity in the tallest trees. How does it do this without a heart or a pump? The answer is transpiration — the evaporation of water from leaf surfaces — combined with a remarkable property of water: its molecules stick to each other.
+A large tree can give off hundreds of liters of water on a summer day. How does all that water get up there without a heart?
 
-Here is how it works. Inside each leaf are tiny pores called stomata (singular: stoma). Plants open their stomata to let carbon dioxide in for photosynthesis. But when the stomata are open, water vapor from inside the leaf escapes into the air — this is transpiration. As water molecules evaporate from the leaf surface, they pull on the water molecules behind them in the leaf's veins. Those molecules pull on the ones behind them, and so on, creating a continuous chain of pulling force all the way down through the stem to the roots. Think of it like sucking water through a straw — the suction at the top (evaporation at the leaves) pulls water up from below (absorption at the roots).
+The underside of a leaf has thousands of tiny pores, the stomata. They open to let in carbon dioxide, which the leaf needs to make sugar.
 
-This pulling force works because water molecules are cohesive — they stick to each other through hydrogen bonds. A column of water in a plant's xylem (the tube tissue that carries water) is like a chain: pull the top link, and the entire chain moves upward. This mechanism, called the transpiration-cohesion-tension theory, explains how water reaches the tops of even the tallest trees without any pumping.
+While they are open, water leaves as vapor, which nobody can see. This is transpiration.
 
-Transpiration also cools the plant, much like sweating cools your body. Evaporation requires heat energy, which is drawn from the leaf, lowering its temperature. On a hot day, transpiration can keep leaf temperatures several degrees cooler than the surrounding air. But there is a tradeoff: the same stomata that let CO₂ in also let water out. In hot, dry conditions, plants face a dilemma — keep stomata open for photosynthesis and risk drying out, or close them to conserve water and sacrifice food production. Many plants compromise by opening stomata in the cooler morning and closing them during the hottest part of the day. Desert plants have evolved extreme solutions: cacti, for example, open their stomata only at night, when the air is cool and humid, and store the CO₂ they collect for use during the day.
+Bits of water cling together. What leaves at the top pulls the next up behind it, like a chain, through thin tubes from the root to the leaf. It is a bit like drinking through a straw.
+
+More water leaves when the air is warm, dry or windy, in the light, and when there are many leaves. Less leaves in cool, damp or still air and at night. It is the same with washing on a line.
+
+When the soil is dry, the pores close. Water is saved, but little carbon dioxide comes in, so less sugar is made. That is the trade.
+
+Water that leaves takes heat along and cools the leaf, as sweat cools you.
+
+Plants of dry places save water. Some have thick skins, spines for leaves or rolled blades. A cactus opens its pores at night.
+
+The vapor goes into the air and can fall as rain somewhere else.

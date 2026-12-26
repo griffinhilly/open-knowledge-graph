@@ -1,0 +1,669 @@
+{
+ "topic": "erosion-by-water",
+ "understand": {
+  "power": "fast, deep water carries more and bigger bits than slow, shallow water",
+  "grow": "rain on bare ground gathers in tiny channels, these join and dig deeper: gully, stream, river",
+  "tools": "the sand and stones that a river drags along rub its bed and banks away",
+  "side": "rivers wear down and also sideways: valleys get wider, bends wander",
+  "time": "a little each day, much more in a flood; canyons take millions of years",
+  "cover": "slope, amount of water, loose ground and missing plants make it faster"
+ },
+ "can": {
+  "power": {
+   "claim": "transfer",
+   "does": "says whether a change makes running water take more or less"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains how water shapes land"
+  },
+  "grow": {
+   "claim": "explain",
+   "does": "puts the growth of a channel in order"
+  },
+  "test": {
+   "claim": "produce",
+   "does": "changes one thing in a model river and measures the result"
+  },
+  "look": {
+   "claim": "transfer",
+   "does": "reads traces that running water has left"
+  },
+  "talk": {
+   "claim": "explain",
+   "does": "argues with evidence about what a river can do"
+  }
+ },
+ "errors": {
+  "water-has-no-force": {
+   "looks": "thinks water is too soft to move or wear stone",
+   "suggests": "water feels soft",
+   "next": "ask: what is in the brown water, and what does it rub on?"
+  },
+  "only-floods": {
+   "looks": "thinks that only floods wear the land",
+   "suggests": "floods are what people talk about",
+   "next": "ask: is the river ever quite clear and still?"
+  },
+  "valley-was-there": {
+   "looks": "thinks the valley was there first and the river moved in",
+   "suggests": "one sees the finished valley only",
+   "next": "ask: why does each layer on the left fit the one on the right?"
+  },
+  "thinks-of-days": {
+   "looks": "thinks of days where it takes ages",
+   "suggests": "a tray shows it in minutes",
+   "next": "ask: how many tray minutes would a canyon be?"
+  },
+  "wrong-direction": {
+   "looks": "thinks a change works the other way",
+   "suggests": "may be a guess",
+   "next": "try both in a tray and compare the bowls"
+  },
+  "only-downward": {
+   "looks": "thinks a river can only dig down",
+   "suggests": "pictures show deep canyons",
+   "next": "ask: what does the water do to the outside of a bend?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be a guess, or the groups are new",
+   "next": "read the reason together, then ask for one more thing that belongs there"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in backward order",
+   "suggests": "may have read the order from the other end",
+   "next": "ask: which of these must be there before the others can happen?"
+  },
+  "swaps-two-steps": {
+   "looks": "two steps have changed places",
+   "suggests": "may know the parts but not yet the order",
+   "next": "act it out or draw it, one step at a time"
+  }
+ },
+ "lines": {
+  "wash": "does the running water now carry off more ground, or less?",
+  "wash.more": "faster or more water, or loose and open ground, means that more is carried off",
+  "wash.less": "slower water, less water, or ground that is hard, held, covered or left in peace: less is carried off",
+  "river.stones": "what does the scratching?",
+  "river.stones.why": "the river drags them along its bed, and they rub like sandpaper",
+  "river.size": "why could it move the stones?",
+  "river.size.why": "fast, deep water can roll big stones; slow water carries only fine bits",
+  "river.layers": "what does this tell you?",
+  "river.layers.why": "the river has cut through them; the missing part was carried away",
+  "river.wide": "how did it get so wide?",
+  "river.wide.why": "rock falls from the walls, side streams cut in, and the river takes the pieces away",
+  "river.bend": "what happens there over the years?",
+  "river.bend.why": "faster water takes more; so bends wander sideways and valleys get wider",
+  "river.daily": "does it still wear the land?",
+  "river.daily.why": "some fine bits always travel; in high water it is many times more",
+  "river.time": "which is older?",
+  "river.time.why": "the rock must be there before a river can cut it",
+  "river.rill": "why?",
+  "river.rill.why": "where channels meet, more water runs together and digs deeper",
+  "river.brown": "what is the best guess?",
+  "river.brown.why": "rain has washed soil into it, maybe far away; so a river can rise even under a blue sky",
+  "river.slow": "what is wrong if you think real canyons form like that?",
+  "river.slow.why": "loose sand gives way at once; a model shows how, but not how long",
+  "river.bare": "what is most likely true for hill B?",
+  "river.bare.why": "roots and leaves hold the soil; bare soil is washed down",
+  "drop-to-river": "it begins with rain on a bare hill | what is the order, from the smallest to the largest?",
+  "drop-to-river.why": "water gathers on its way down; the more there is together, the deeper it digs",
+  "a-grain-travels": "a crumb of rock sits on a mountain top | what happens on its way?",
+  "a-grain-travels.why": "breaking comes before carrying, and it stops where the water stops"
+ },
+ "tasks": [
+  {
+   "id": "more-or-less-soil",
+   "can": "power",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "wash",
+    "groups": {
+     "more": "more",
+     "less": "less"
+    },
+    "items": [
+     {
+      "t": "The slope gets steeper.",
+      "g": "more",
+      "e": {
+       "less": "wrong-direction"
+      }
+     },
+     {
+      "t": "It rains for three days instead of one.",
+      "g": "more",
+      "e": {
+       "less": "wrong-direction"
+      }
+     },
+     {
+      "t": "All trees on the hill are cut down.",
+      "g": "more",
+      "e": {
+       "less": "wrong-direction"
+      }
+     },
+     {
+      "t": "The snow melts just while it rains hard.",
+      "g": "more",
+      "e": {
+       "less": "wrong-direction"
+      }
+     },
+     {
+      "t": "A path is trampled bare by many boots.",
+      "g": "more",
+      "e": {
+       "less": "wrong-direction"
+      }
+     },
+     {
+      "t": "Two streams join and run on as one.",
+      "g": "more",
+      "e": {
+       "less": "wrong-direction"
+      }
+     },
+     {
+      "t": "A fire burns the bushes off a hillside.",
+      "g": "more",
+      "e": {
+       "less": "wrong-direction"
+      }
+     },
+     {
+      "t": "A field is plowed straight up and down the slope.",
+      "g": "more",
+      "e": {
+       "less": "wrong-direction"
+      }
+     },
+     {
+      "t": "The river gets squeezed between two walls.",
+      "g": "more",
+      "e": {
+       "less": "wrong-direction"
+      }
+     },
+     {
+      "t": "A cloudburst follows a long dry summer.",
+      "g": "more",
+      "e": {
+       "less": "wrong-direction"
+      }
+     },
+     {
+      "t": "Roof water is led onto one bare spot.",
+      "g": "more",
+      "e": {
+       "less": "wrong-direction"
+      }
+     },
+     {
+      "t": "The river bed gets twice as steep.",
+      "g": "more",
+      "e": {
+       "less": "wrong-direction"
+      }
+     },
+     {
+      "t": "Goats eat the last grass on the bank.",
+      "g": "more",
+      "e": {
+       "less": "wrong-direction"
+      }
+     },
+     {
+      "t": "A bulldozer leaves loose earth on a slope.",
+      "g": "more",
+      "e": {
+       "less": "wrong-direction"
+      }
+     },
+     {
+      "t": "The stream swells up to the top of its banks.",
+      "g": "more",
+      "e": {
+       "less": "wrong-direction"
+      }
+     },
+     {
+      "t": "Hikers take a short cut straight down the hill.",
+      "g": "more",
+      "e": {
+       "less": "wrong-direction"
+      }
+     },
+     {
+      "t": "The stream spreads out over a wide meadow.",
+      "g": "less",
+      "e": {
+       "more": "wrong-direction"
+      }
+     },
+     {
+      "t": "Grass grows over the bare bank.",
+      "g": "less",
+      "e": {
+       "more": "wrong-direction"
+      }
+     },
+     {
+      "t": "The rain turns into a light drizzle.",
+      "g": "less",
+      "e": {
+       "more": "wrong-direction"
+      }
+     },
+     {
+      "t": "Willows take root along the river.",
+      "g": "less",
+      "e": {
+       "more": "wrong-direction"
+      }
+     },
+     {
+      "t": "A field is plowed across the slope, not down it.",
+      "g": "less",
+      "e": {
+       "more": "wrong-direction"
+      }
+     },
+     {
+      "t": "Straw is spread over the new garden bed.",
+      "g": "less",
+      "e": {
+       "more": "wrong-direction"
+      }
+     },
+     {
+      "t": "The slope is made into flat steps.",
+      "g": "less",
+      "e": {
+       "more": "wrong-direction"
+      }
+     },
+     {
+      "t": "The river reaches flat land and slows down.",
+      "g": "less",
+      "e": {
+       "more": "wrong-direction"
+      }
+     },
+     {
+      "t": "A rain barrel catches the water from the roof.",
+      "g": "less",
+      "e": {
+       "more": "wrong-direction"
+      }
+     },
+     {
+      "t": "Rocks are laid in the ditch to slow the water.",
+      "g": "less",
+      "e": {
+       "more": "wrong-direction"
+      }
+     },
+     {
+      "t": "The stream shrinks in a dry month.",
+      "g": "less",
+      "e": {
+       "more": "wrong-direction"
+      }
+     },
+     {
+      "t": "Fallen leaves stay on the forest floor.",
+      "g": "less",
+      "e": {
+       "more": "wrong-direction"
+      }
+     },
+     {
+      "t": "A pond holds the storm water back.",
+      "g": "less",
+      "e": {
+       "more": "wrong-direction"
+      }
+     },
+     {
+      "t": "Steps and a railing keep feet on one path.",
+      "g": "less",
+      "e": {
+       "more": "wrong-direction"
+      }
+     },
+     {
+      "t": "Beavers build a dam across the brook.",
+      "g": "less",
+      "e": {
+       "more": "wrong-direction"
+      }
+     },
+     {
+      "t": "The ground is solid granite, not sand.",
+      "g": "less",
+      "e": {
+       "more": "wrong-direction"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "river-reasons",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "river",
+    "items": [
+     {
+      "id": "stones",
+      "show": "Water alone hardly scratches rock. Still, a river has cut deep into it.",
+      "a": "Sand and stones in the water",
+      "no": {
+       "The cold of the water": "water-has-no-force",
+       "Fish that dig in the bed": "water-has-no-force"
+      }
+     },
+     {
+      "id": "size",
+      "show": "After a storm there are stones as big as a fist on the bank of a brook. On quiet days it carries only fine mud.",
+      "a": "It ran faster and deeper that day",
+      "no": {
+       "The stones were lighter that day": "water-has-no-force",
+       "The mud pushed them out of the bed": "water-has-no-force"
+      }
+     },
+     {
+      "id": "layers",
+      "show": "On the left wall of a canyon: red, white and gray layers. On the right wall: the same three, just as high. A river runs below.",
+      "a": "The layers were once joined",
+      "no": {
+       "Two mountains grew side by side": "valley-was-there",
+       "Someone built both walls": "valley-was-there"
+      }
+     },
+     {
+      "id": "wide",
+      "show": "A canyon is much wider than its river.",
+      "a": "Rain and side streams wore the walls back",
+      "no": {
+       "The river once filled it from wall to wall, up to the top": "only-floods",
+       "The walls moved apart in one single night": "thinks-of-days"
+      }
+     },
+     {
+      "id": "bend",
+      "show": "In a bend the water runs faster on the outer side.",
+      "a": "The outer bank is eaten away",
+      "no": {
+       "The inner bank is eaten away": "wrong-direction",
+       "Nothing, a river only digs down": "only-downward"
+      }
+     },
+     {
+      "id": "daily",
+      "show": "It has not rained for weeks. The river is low and nearly clear.",
+      "a": "Yes, but only a little",
+      "no": {
+       "No, only floods do that": "only-floods",
+       "Yes, more than in a flood": "wrong-direction"
+      }
+     },
+     {
+      "id": "time",
+      "show": "The Colorado River began to cut the Grand Canyon some 5 to 6 million years ago. Some of its rocks are 1,800 million years old.",
+      "a": "The rocks",
+      "no": {
+       "The canyon": "valley-was-there",
+       "They are equally old": "valley-was-there"
+      }
+     },
+     {
+      "id": "rill",
+      "show": "On a bare slope you see channels as thin as a finger. Further down there are fewer, and they are as wide as an arm.",
+      "a": "The small ones join, and the water grows",
+      "no": {
+       "The big ones split up as they go uphill": "wrong-direction",
+       "Animals dug the big ones": "water-has-no-force"
+      }
+     },
+     {
+      "id": "brown",
+      "show": "The river is brown today. Yesterday it was green and clear.",
+      "a": "It rained hard upstream",
+      "no": {
+       "The river has grown old": "thinks-of-days",
+       "The sun has colored it": "water-has-no-force"
+      }
+     },
+     {
+      "id": "slow",
+      "show": "A tray of sand shows a small canyon after two minutes of pouring.",
+      "a": "Real rock is hard and takes far longer",
+      "no": {
+       "Real water does not flow downhill": "water-has-no-force",
+       "Real canyons form only in one flood": "only-floods"
+      }
+     },
+     {
+      "id": "bare",
+      "show": "Two hills get the same rain. The brook below hill A is clear, the one below hill B is brown.",
+      "a": "It has little plant cover",
+      "no": {
+       "It has thick forest": "wrong-direction",
+       "It is made of solid rock": "wrong-direction"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "from-drop-to-river",
+   "can": "grow",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "drop-to-river",
+      "steps": [
+       "Raindrops splash on a bare slope.",
+       "A thin sheet of water runs over the ground.",
+       "Channels as thin as a finger show up.",
+       "Channels join and dig a gully.",
+       "The gully pours into a brook.",
+       "Many brooks feed a big river."
+      ]
+     },
+     {
+      "id": "a-grain-travels",
+      "steps": [
+       "Frost breaks a crumb of rock off a mountain.",
+       "Rain washes the crumb into a steep brook.",
+       "It knocks against stones and gets round.",
+       "It rolls slowly along the wide river.",
+       "It comes to rest where the river meets the sea."
+      ]
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "river-in-a-tray",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "the slope: one book under the tray, then three books",
+      "r": "the steeper tray loses more sand, and the channel is straighter and deeper",
+      "q": "where do real rivers run steeply?"
+     },
+     {
+      "c": "the speed of pouring: a cup in half a minute, then a cup in five seconds",
+      "r": "the fast pour digs deeper and carries more",
+      "q": "which pour is like a flood?"
+     },
+     {
+      "c": "the ground: plain sand, then sand with ten small pebbles pressed in",
+      "r": "the water bends round the pebbles; behind them sand stays",
+      "q": "what could play the pebbles on a real slope?"
+     },
+     {
+      "c": "the channel: a flat start, then a groove drawn with a finger",
+      "r": "with a groove the water stays together and digs in; without it the water spreads out first",
+      "q": "why does a path that goes straight downhill turn into a ditch?"
+     }
+    ]
+   },
+   "materials": "a long plastic tray or paint tray | damp play sand, two fingers deep | books in a plastic bag | a plastic cup, water | a bowl under the low end | two photos or drawings",
+   "setup": "today you change only this: {c} | your child presses the sand flat the same way each time",
+   "ask": "ask before: which one will lose more sand? draw where the water will go | pour gently at the top, in one spot | look, take a photo or draw | usual result: {r} | compare the sand in the bowl | ask: what did we keep the same? | ask: {q} | ask: what is different in a real river? (hard rock, much more time)",
+   "watch": [
+    {
+     "see": "the water sinks in and nothing moves",
+     "means": "the sand is too dry or too deep",
+     "next": "wet all the sand first, then pour again"
+    },
+    {
+     "see": "changes two things at once",
+     "means": "wants to see more",
+     "next": "ask: which of the two made the difference? how would you find out?"
+    },
+    {
+     "see": "sees small stones left behind while sand goes",
+     "means": "sorting by size, a point many miss",
+     "next": "ask: what kind of water would it take to move these?"
+    }
+   ],
+   "safety": "do it outdoors or over a tub, away from any stream | clean play sand; keep sand out of eyes | pebbles: choking risk for a child under 3 or one who mouths things | keep sand out of the drain | plastic, not glass | wipe up spills at once: wet floors are slippery | empty every cup and bowl after; never leave water standing where a small child can reach it: a small child can drown even in a little water"
+  },
+  {
+   "id": "traces-of-water",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "where": "a flower bed or a bare patch in a yard or park",
+      "look": "thin channels, small stones left on top, soil splashed on the lowest leaves"
+     },
+     {
+      "where": "a gravel path or a dirt track",
+      "look": "grooves that run downhill, a fan of sand where it gets flat"
+     },
+     {
+      "where": "the end of a roof pipe that pours onto the ground",
+      "look": "a small hollow, washed pebbles, bare roots"
+     },
+     {
+      "where": "photos of rivers and canyons in a book or on a screen",
+      "look": "brown water, bends, steep outer banks, matching layers on both sides"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "go when the rain is over and the ground is firm | look at {where}",
+   "ask": "ask: where did water run? how do you know? | draw the place from above with arrows for the way of the water | look for: {look} | ask: where was it fast, and where did it slow down? what lies there? | ask: what would you change so that less soil leaves this spot? | go back after the next rain and draw it again",
+   "watch": [
+    {
+     "see": "points to small stones left on top",
+     "means": "reads a trace: the fine soil has gone",
+     "next": "ask: where did the fine part go? follow it downhill"
+    },
+    {
+     "see": "finds nothing",
+     "means": "plants may cover the ground well",
+     "next": "ask: why not here? that is a finding too"
+    }
+   ],
+   "safety": "stay away from streams, ditches, storm drains and flooded streets during and after rain: the water rises fast, and fast water only 6 inches deep can knock over a grown-up; never without a grown-up beside any stream, river or shore | cliffs, steep banks and quarries: stay well back from the edge and well away from the foot, no climbing: they can break without warning | no soil from beside old painted walls or busy roads (lead), or places cats and dogs use; damp, not dusty; keep it out of mouth and eyes; cover cuts; wash hands after | indoors at the first thunder"
+  },
+  {
+   "id": "the-river-in-court",
+   "can": "talk",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "say": "I am only water. I am soft. I cannot cut rock.",
+      "ev": "the sand and stones it drags along; round pebbles; much time"
+     },
+     {
+      "say": "This valley was here before me. I only moved in.",
+      "ev": "the same layers on both walls; brown water that carries land away"
+     },
+     {
+      "say": "I work only in floods. On other days I rest.",
+      "ev": "some mud always travels; floods do much more in a day, but quiet days count too"
+     },
+     {
+      "say": "I only dig down, never sideways.",
+      "ev": "bends whose outer bank is steep and freshly cut; wide flat valley floors"
+     }
+    ]
+   },
+   "materials": "paper for a list of evidence",
+   "setup": "you are the river in court and say: {say} | your child is the judge",
+   "ask": "the judge asks the river three questions and may call a witness: a pebble, a fish, a rock layer | for you, what speaks against the river: {ev} | the judge gives a verdict with two reasons | then change over: your child is the river and invents an excuse",
+   "watch": [
+    {
+     "see": "uses a trace as evidence",
+     "means": "argues like a scientist",
+     "next": "ask: what would you see if the river were telling the truth?"
+    },
+    {
+     "see": "says: because everybody knows it",
+     "means": "no evidence yet",
+     "next": "ask: what could you show the court?"
+    }
+   ],
+   "safety": "talk only"
+  }
+ ],
+ "left_out": {
+  "bare tray against covered tray": "covered by erosion-and-weathering-basics",
+  "looking at a stream bank": "no child near moving water",
+  "delta": "in deposition-and-landforms"
+ },
+ "sources": [
+  "https://www.nps.gov/grca/learn/nature/grca-geology.htm",
+  "https://www.weather.gov/safety/flood-turn-around-dont-drown",
+  "https://www.weather.gov/safety/flood-hazards",
+  "https://www.nps.gov/subjects/geology/fluvial-landforms.htm",
+  "https://beyondpenguins.ehe.osu.edu/?p=1768",
+  "https://www.cpp.edu/respect/resources/documents_2nd/ecs/gr2.ecs_common_student_ideas.pdf (summary only: water shapes land only in floods; rivers run through valleys and do not make them)"
+ ]
+}

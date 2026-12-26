@@ -1,0 +1,989 @@
+{
+ "topic": "converting-metric-units",
+ "understand": {
+  "point": "multiplying by 10, 100 or 1,000 moves every digit to a larger place, so the point seems to move to the right",
+  "way": "smaller unit, larger number; larger unit, smaller number",
+  "jump": "over two units the numbers multiply: 1,000 meters times 100 centimeters makes 100,000 centimeters in a kilometer",
+  "zero": "empty places are filled with zeros: 45 mL is 0.045 L",
+  "sense": "a real thing you know tells you if the answer can be true"
+ },
+ "can": {
+  "dec": {
+   "claim": "produce",
+   "does": "changes decimal amounts both ways"
+  },
+  "jump": {
+   "claim": "produce",
+   "does": "changes over two units at once"
+  },
+  "cmp": {
+   "claim": "recognize",
+   "does": "compares amounts in different units"
+  },
+  "labels": {
+   "claim": "transfer",
+   "does": "reads and changes amounts on packets"
+  },
+  "point": {
+   "claim": "explain",
+   "does": "says which way the point goes and why"
+  },
+  "mix": {
+   "claim": "transfer",
+   "does": "brings amounts to one unit before adding"
+  }
+ },
+ "errors": {
+  "one-place-off": {
+   "looks": "ten times too large or too small",
+   "suggests": "may count the places wrong",
+   "next": "say first how many small ones make one large one; count its zeros"
+  },
+  "keeps-the-number": {
+   "looks": "keeps the number, changes the word",
+   "suggests": "may think that only the name changes",
+   "next": "think of the thing: is one of them as long as the other?"
+  },
+  "goes-the-wrong-way": {
+   "looks": "multiplies where dividing is needed, or the other way round",
+   "suggests": "may move the point without asking which unit is larger",
+   "next": "ask: will I need more of the new unit, or fewer?"
+  },
+  "adds-or-takes-instead": {
+   "looks": "adds or takes away the link number",
+   "suggests": "may know the number, not what to do with it",
+   "next": "draw one large unit filled with small ones, then a second one"
+  },
+  "looks-at-the-numbers-only": {
+   "looks": "takes the larger number",
+   "suggests": "may not look at the units",
+   "next": "bring both to the same unit first"
+  },
+  "slips-in-the-change": {
+   "looks": "chooses another answer than the units give",
+   "suggests": "may have changed the unit with one place too many or too few",
+   "next": "write both in the smaller unit, then compare"
+  }
+ },
+ "lines": {
+  "conv.down": "Which number belongs there?",
+  "conv.down.why": "the new unit is smaller, so you need more of them: multiply by how many small ones make one large one",
+  "conv.up": "Which number belongs there?",
+  "conv.up.why": "the new unit is larger, so you need fewer: divide by how many small ones make one large one",
+  "more": "Which is more?",
+  "more.a": "bring both to the smaller unit; then the first is more",
+  "more.b": "bring both to the smaller unit; then the second is more",
+  "more.same": "bring both to the smaller unit: they are the same amount"
+ },
+ "tasks": [
+  {
+   "id": "with-a-point-both-ways",
+   "can": "dec",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "conv",
+    "items": [
+     {
+      "id": "down",
+      "show": "4.89 km = ? m",
+      "a": "4,890 m",
+      "no": {
+       "4.89 m": "keeps-the-number",
+       "48,900 m": "one-place-off"
+      }
+     },
+     {
+      "id": "up",
+      "show": "271 cm = ? m",
+      "a": "2.71 m",
+      "no": {
+       "27.1 m": "one-place-off",
+       "27,100 m": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "down",
+      "show": "4.4 cm = ? mm",
+      "a": "44 mm",
+      "no": {
+       "4.4 mm": "keeps-the-number",
+       "0.44 mm": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "up",
+      "show": "2,990 g = ? kg",
+      "a": "2.99 kg",
+      "no": {
+       "29.9 kg": "one-place-off",
+       "0.299 kg": "one-place-off"
+      }
+     },
+     {
+      "id": "down",
+      "show": "2.1 L = ? mL",
+      "a": "2,100 mL",
+      "no": {
+       "2.1 mL": "keeps-the-number",
+       "210 mL": "one-place-off"
+      }
+     },
+     {
+      "id": "up",
+      "show": "1,800 m = ? km",
+      "a": "1.8 km",
+      "no": {
+       "1,800 km": "keeps-the-number",
+       "1,800,000 km": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "down",
+      "show": "3.6 m = ? cm",
+      "a": "360 cm",
+      "no": {
+       "3.6 cm": "keeps-the-number",
+       "3,600 cm": "one-place-off"
+      }
+     },
+     {
+      "id": "up",
+      "show": "19 mm = ? cm",
+      "a": "1.9 cm",
+      "no": {
+       "0.19 cm": "one-place-off",
+       "190 cm": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "down",
+      "show": "0.09 kg = ? g",
+      "a": "90 g",
+      "no": {
+       "0.09 g": "keeps-the-number",
+       "9 g": "one-place-off"
+      }
+     },
+     {
+      "id": "up",
+      "show": "4,400 mL = ? L",
+      "a": "4.4 L",
+      "no": {
+       "4,400 L": "keeps-the-number",
+       "4,400,000 L": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "down",
+      "show": "0.7 km = ? m",
+      "a": "700 m",
+      "no": {
+       "0.7 m": "keeps-the-number",
+       "7,000 m": "one-place-off"
+      }
+     },
+     {
+      "id": "up",
+      "show": "331 cm = ? m",
+      "a": "3.31 m",
+      "no": {
+       "33.1 m": "one-place-off",
+       "33,100 m": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "down",
+      "show": "3.9 cm = ? mm",
+      "a": "39 mm",
+      "no": {
+       "3.9 mm": "keeps-the-number",
+       "0.39 mm": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "up",
+      "show": "7,300 g = ? kg",
+      "a": "7.3 kg",
+      "no": {
+       "73 kg": "one-place-off",
+       "0.73 kg": "one-place-off"
+      }
+     },
+     {
+      "id": "down",
+      "show": "8.9 L = ? mL",
+      "a": "8,900 mL",
+      "no": {
+       "8.9 mL": "keeps-the-number",
+       "890 mL": "one-place-off"
+      }
+     },
+     {
+      "id": "up",
+      "show": "4,740 m = ? km",
+      "a": "4.74 km",
+      "no": {
+       "47.4 km": "one-place-off",
+       "4,740,000 km": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "down",
+      "show": "7.2 m = ? cm",
+      "a": "720 cm",
+      "no": {
+       "7.2 cm": "keeps-the-number",
+       "7,200 cm": "one-place-off"
+      }
+     },
+     {
+      "id": "up",
+      "show": "44 mm = ? cm",
+      "a": "4.4 cm",
+      "no": {
+       "0.44 cm": "one-place-off",
+       "440 cm": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "down",
+      "show": "2.68 kg = ? g",
+      "a": "2,680 g",
+      "no": {
+       "2.68 g": "keeps-the-number",
+       "0.00268 g": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "up",
+      "show": "4,700 mL = ? L",
+      "a": "4.7 L",
+      "no": {
+       "4,700 L": "keeps-the-number",
+       "4,700,000 L": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "down",
+      "show": "6.7 km = ? m",
+      "a": "6,700 m",
+      "no": {
+       "6.7 m": "keeps-the-number",
+       "67,000 m": "one-place-off"
+      }
+     },
+     {
+      "id": "up",
+      "show": "590 cm = ? m",
+      "a": "5.9 m",
+      "no": {
+       "590 m": "keeps-the-number",
+       "59,000 m": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "down",
+      "show": "7.7 cm = ? mm",
+      "a": "77 mm",
+      "no": {
+       "7.7 mm": "keeps-the-number",
+       "0.77 mm": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "up",
+      "show": "700 g = ? kg",
+      "a": "0.7 kg",
+      "no": {
+       "700 kg": "keeps-the-number",
+       "0.07 kg": "one-place-off"
+      }
+     },
+     {
+      "id": "down",
+      "show": "7.4 L = ? mL",
+      "a": "7,400 mL",
+      "no": {
+       "7.4 mL": "keeps-the-number",
+       "740 mL": "one-place-off"
+      }
+     },
+     {
+      "id": "up",
+      "show": "4,220 m = ? km",
+      "a": "4.22 km",
+      "no": {
+       "42.2 km": "one-place-off",
+       "4,220,000 km": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "down",
+      "show": "3.5 m = ? cm",
+      "a": "350 cm",
+      "no": {
+       "3.5 cm": "keeps-the-number",
+       "3,500 cm": "one-place-off"
+      }
+     },
+     {
+      "id": "up",
+      "show": "6 mm = ? cm",
+      "a": "0.6 cm",
+      "no": {
+       "0.06 cm": "one-place-off",
+       "60 cm": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "down",
+      "show": "0.1 kg = ? g",
+      "a": "100 g",
+      "no": {
+       "0.1 g": "keeps-the-number",
+       "10 g": "one-place-off"
+      }
+     },
+     {
+      "id": "up",
+      "show": "8,700 mL = ? L",
+      "a": "8.7 L",
+      "no": {
+       "8,700 L": "keeps-the-number",
+       "8,700,000 L": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "down",
+      "show": "3.2 km = ? m",
+      "a": "3,200 m",
+      "no": {
+       "32,000 m": "one-place-off",
+       "0.0032 m": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "up",
+      "show": "940 cm = ? m",
+      "a": "9.4 m",
+      "no": {
+       "940 m": "keeps-the-number",
+       "94,000 m": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "down",
+      "show": "6.4 cm = ? mm",
+      "a": "64 mm",
+      "no": {
+       "6.4 mm": "keeps-the-number",
+       "0.64 mm": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "up",
+      "show": "3,420 g = ? kg",
+      "a": "3.42 kg",
+      "no": {
+       "34.2 kg": "one-place-off",
+       "0.342 kg": "one-place-off"
+      }
+     },
+     {
+      "id": "down",
+      "show": "1.9 L = ? mL",
+      "a": "1,900 mL",
+      "no": {
+       "1.9 mL": "keeps-the-number",
+       "190 mL": "one-place-off"
+      }
+     },
+     {
+      "id": "up",
+      "show": "3,550 m = ? km",
+      "a": "3.55 km",
+      "no": {
+       "35.5 km": "one-place-off",
+       "3,550,000 km": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "down",
+      "show": "5.7 m = ? cm",
+      "a": "570 cm",
+      "no": {
+       "5.7 cm": "keeps-the-number",
+       "5,700 cm": "one-place-off"
+      }
+     },
+     {
+      "id": "up",
+      "show": "26 mm = ? cm",
+      "a": "2.6 cm",
+      "no": {
+       "0.26 cm": "one-place-off",
+       "260 cm": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "down",
+      "show": "3.91 kg = ? g",
+      "a": "3,910 g",
+      "no": {
+       "3.91 g": "keeps-the-number",
+       "0.00391 g": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "up",
+      "show": "2,650 mL = ? L",
+      "a": "2.65 L",
+      "no": {
+       "26.5 L": "one-place-off",
+       "2,650,000 L": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "down",
+      "show": "3.6 km = ? m",
+      "a": "3,600 m",
+      "no": {
+       "3.6 m": "keeps-the-number",
+       "36,000 m": "one-place-off"
+      }
+     },
+     {
+      "id": "up",
+      "show": "220 cm = ? m",
+      "a": "2.2 m",
+      "no": {
+       "220 m": "keeps-the-number",
+       "22,000 m": "goes-the-wrong-way"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "two-jumps-at-once",
+   "can": "jump",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "changeUnits",
+   "params": {
+    "pairs": [
+     {
+      "big": "kilometers",
+      "small": "centimeters",
+      "k": 100000
+     },
+     {
+      "big": "meters",
+      "small": "millimeters",
+      "k": 1000
+     },
+     {
+      "big": "kilograms",
+      "small": "milligrams",
+      "k": 1000000
+     }
+    ],
+    "max": 9
+   },
+   "items": 8
+  },
+  {
+   "id": "which-is-more",
+   "can": "cmp",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "more",
+    "groups": {
+     "a": "the first",
+     "same": "they are the same",
+     "b": "the second"
+    },
+    "items": [
+     {
+      "g": "a",
+      "t": "74 cm and 0.62 m",
+      "e": {
+       "same": "slips-in-the-change",
+       "b": "slips-in-the-change"
+      }
+     },
+     {
+      "g": "a",
+      "t": "3.7 m and 37 cm",
+      "e": {
+       "same": "slips-in-the-change",
+       "b": "looks-at-the-numbers-only"
+      }
+     },
+     {
+      "g": "a",
+      "t": "9.6 L and 960 mL",
+      "e": {
+       "same": "slips-in-the-change",
+       "b": "looks-at-the-numbers-only"
+      }
+     },
+     {
+      "g": "a",
+      "t": "8.6 kg and 860 g",
+      "e": {
+       "same": "slips-in-the-change",
+       "b": "looks-at-the-numbers-only"
+      }
+     },
+     {
+      "g": "a",
+      "t": "75,000 m and 7.5 km",
+      "e": {
+       "same": "slips-in-the-change",
+       "b": "slips-in-the-change"
+      }
+     },
+     {
+      "g": "a",
+      "t": "1,092 g and 0.91 kg",
+      "e": {
+       "same": "slips-in-the-change",
+       "b": "slips-in-the-change"
+      }
+     },
+     {
+      "g": "a",
+      "t": "2,600 m and 0.26 km",
+      "e": {
+       "same": "slips-in-the-change",
+       "b": "slips-in-the-change"
+      }
+     },
+     {
+      "g": "a",
+      "t": "6,100 cm and 6.1 m",
+      "e": {
+       "same": "slips-in-the-change",
+       "b": "slips-in-the-change"
+      }
+     },
+     {
+      "g": "a",
+      "t": "0.95 kg and 95 g",
+      "e": {
+       "same": "slips-in-the-change",
+       "b": "looks-at-the-numbers-only"
+      }
+     },
+     {
+      "g": "a",
+      "t": "0.86 km and 86 m",
+      "e": {
+       "same": "slips-in-the-change",
+       "b": "looks-at-the-numbers-only"
+      }
+     },
+     {
+      "g": "a",
+      "t": "910 cm and 0.91 m",
+      "e": {
+       "same": "slips-in-the-change",
+       "b": "slips-in-the-change"
+      }
+     },
+     {
+      "g": "a",
+      "t": "87,000 m and 8.7 km",
+      "e": {
+       "same": "slips-in-the-change",
+       "b": "slips-in-the-change"
+      }
+     },
+     {
+      "g": "a",
+      "t": "1.7 kg and 170 g",
+      "e": {
+       "same": "slips-in-the-change",
+       "b": "looks-at-the-numbers-only"
+      }
+     },
+     {
+      "g": "same",
+      "t": "0.4 L and 400 mL",
+      "e": {
+       "a": "slips-in-the-change",
+       "b": "looks-at-the-numbers-only"
+      }
+     },
+     {
+      "g": "same",
+      "t": "5,500 mL and 5.5 L",
+      "e": {
+       "a": "looks-at-the-numbers-only",
+       "b": "slips-in-the-change"
+      }
+     },
+     {
+      "g": "same",
+      "t": "9,600 mL and 9.6 L",
+      "e": {
+       "a": "looks-at-the-numbers-only",
+       "b": "slips-in-the-change"
+      }
+     },
+     {
+      "g": "same",
+      "t": "790 g and 0.79 kg",
+      "e": {
+       "a": "looks-at-the-numbers-only",
+       "b": "slips-in-the-change"
+      }
+     },
+     {
+      "g": "same",
+      "t": "1.5 m and 150 cm",
+      "e": {
+       "a": "slips-in-the-change",
+       "b": "looks-at-the-numbers-only"
+      }
+     },
+     {
+      "g": "same",
+      "t": "0.82 m and 82 cm",
+      "e": {
+       "a": "slips-in-the-change",
+       "b": "looks-at-the-numbers-only"
+      }
+     },
+     {
+      "g": "same",
+      "t": "2.3 km and 2,300 m",
+      "e": {
+       "a": "slips-in-the-change",
+       "b": "looks-at-the-numbers-only"
+      }
+     },
+     {
+      "g": "same",
+      "t": "460 cm and 4.6 m",
+      "e": {
+       "a": "looks-at-the-numbers-only",
+       "b": "slips-in-the-change"
+      }
+     },
+     {
+      "g": "same",
+      "t": "1,600 mL and 1.6 L",
+      "e": {
+       "a": "looks-at-the-numbers-only",
+       "b": "slips-in-the-change"
+      }
+     },
+     {
+      "g": "same",
+      "t": "130 g and 0.13 kg",
+      "e": {
+       "a": "looks-at-the-numbers-only",
+       "b": "slips-in-the-change"
+      }
+     },
+     {
+      "g": "same",
+      "t": "8.4 kg and 8,400 g",
+      "e": {
+       "a": "slips-in-the-change",
+       "b": "looks-at-the-numbers-only"
+      }
+     },
+     {
+      "g": "same",
+      "t": "8,500 g and 8.5 kg",
+      "e": {
+       "a": "looks-at-the-numbers-only",
+       "b": "slips-in-the-change"
+      }
+     },
+     {
+      "g": "same",
+      "t": "340 mL and 0.34 L",
+      "e": {
+       "a": "looks-at-the-numbers-only",
+       "b": "slips-in-the-change"
+      }
+     },
+     {
+      "g": "b",
+      "t": "8.5 km and 85,000 m",
+      "e": {
+       "a": "slips-in-the-change",
+       "same": "slips-in-the-change"
+      }
+     },
+     {
+      "g": "b",
+      "t": "0.59 L and 708 mL",
+      "e": {
+       "a": "slips-in-the-change",
+       "same": "slips-in-the-change"
+      }
+     },
+     {
+      "g": "b",
+      "t": "340 m and 3.4 km",
+      "e": {
+       "a": "looks-at-the-numbers-only",
+       "same": "slips-in-the-change"
+      }
+     },
+     {
+      "g": "b",
+      "t": "89 m and 0.89 km",
+      "e": {
+       "a": "looks-at-the-numbers-only",
+       "same": "slips-in-the-change"
+      }
+     },
+     {
+      "g": "b",
+      "t": "0.31 kg and 372 g",
+      "e": {
+       "a": "slips-in-the-change",
+       "same": "slips-in-the-change"
+      }
+     },
+     {
+      "g": "b",
+      "t": "0.4 L and 480 mL",
+      "e": {
+       "a": "slips-in-the-change",
+       "same": "slips-in-the-change"
+      }
+     },
+     {
+      "g": "b",
+      "t": "9.4 km and 94,000 m",
+      "e": {
+       "a": "slips-in-the-change",
+       "same": "slips-in-the-change"
+      }
+     },
+     {
+      "g": "b",
+      "t": "0.17 m and 170 cm",
+      "e": {
+       "a": "slips-in-the-change",
+       "same": "slips-in-the-change"
+      }
+     },
+     {
+      "g": "b",
+      "t": "7.6 L and 76,000 mL",
+      "e": {
+       "a": "slips-in-the-change",
+       "same": "slips-in-the-change"
+      }
+     },
+     {
+      "g": "b",
+      "t": "0.5 kg and 600 g",
+      "e": {
+       "a": "slips-in-the-change",
+       "same": "slips-in-the-change"
+      }
+     },
+     {
+      "g": "b",
+      "t": "0.96 m and 115 cm",
+      "e": {
+       "a": "slips-in-the-change",
+       "same": "slips-in-the-change"
+      }
+     },
+     {
+      "g": "b",
+      "t": "26 mL and 0.26 L",
+      "e": {
+       "a": "looks-at-the-numbers-only",
+       "same": "slips-in-the-change"
+      }
+     },
+     {
+      "g": "b",
+      "t": "290 g and 2.9 kg",
+      "e": {
+       "a": "looks-at-the-numbers-only",
+       "same": "slips-in-the-change"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "labels-from-the-kitchen",
+   "can": "labels",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "three packets of dry food, shut",
+      "u": "grams and kilograms",
+      "x": "750 g is 0.75 kg; 1.5 kg is 1,500 g"
+     },
+     {
+      "k": "three drink cartons or bottles, shut",
+      "u": "milliliters and liters",
+      "x": "330 mL is 0.33 L; 1.5 L is 1,500 mL"
+     }
+    ]
+   },
+   "materials": "{k}, with the amount printed on them | paper and pencil",
+   "setup": "child finds the metric amount on each label and writes it down",
+   "ask": "say: write each amount in the other unit: {u} | ask before: will the number get larger or smaller? | for example: {x} | then: which one holds the most? put them in order | ask: why do you think the packet uses this unit and not the other?",
+   "watch": [
+    {
+     "see": "says which way before working it out",
+     "means": "has the direction",
+     "next": "ask: how many of these make 3 of the large unit?"
+    },
+    {
+     "see": "moves the point the wrong way",
+     "means": "may follow a rule without a picture",
+     "next": "ask: is this packet more than one of the large unit, or less?"
+    },
+    {
+     "see": "drops the zero behind the point",
+     "means": "easy to do: 45 is 0.045, not 0.45",
+     "next": "write the places as columns: tenths, hundredths, thousandths"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "which-way-does-the-point-go",
+   "can": "point",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "850 cm = 85,000 m",
+      "a": "8.5 m: a meter is larger, so there are fewer; divide by 100",
+      "r": "85,000 m is 85 km, a long car ride"
+     },
+     {
+      "s": "0.6 kg = 60 g",
+      "a": "600 g: 1,000 grams make a kilogram, so three places, not two",
+      "r": "60 g is about one egg"
+     },
+     {
+      "s": "2.4 L = 2,400 mL",
+      "a": "right: 1,000 milliliters make a liter",
+      "r": "that is a little more than two large cartons of 1 liter"
+     },
+     {
+      "s": "35 mm = 0.35 cm",
+      "a": "3.5 cm: only 10 millimeters make a centimeter",
+      "r": "0.35 cm is less than half a centimeter"
+     }
+    ]
+   },
+   "materials": "paper | pencil | a ruler",
+   "setup": "write on a slip: {s}",
+   "ask": "ask first, without any sum: can that be? think of a real thing | {r} | then: what went wrong, or how do you know that it is right? | answer: {a} | ask: how do you find out which way the point goes, without a rule?",
+   "watch": [
+    {
+     "see": "thinks of the real size first",
+     "means": "the best check there is",
+     "next": "ask: what in this room is about that long or heavy?"
+    },
+    {
+     "see": "says: larger unit, smaller number",
+     "means": "has the reason for the direction",
+     "next": "ask: and how many places?"
+    },
+    {
+     "see": "counts places right, but goes the wrong way",
+     "means": "two questions got mixed",
+     "next": "ask them one at a time: more or fewer? then: how many zeros?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-recipe-three-kinds-of-numbers",
+   "can": "mix",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "punch: 1.5 L of water, 250 mL of juice, 0.4 L of tea; how much in all, and does it fit into a 2 L jug?",
+      "a": "2,150 mL, or 2.15 L: no, 150 mL too much"
+     },
+     {
+      "q": "a parcel may weigh 2 kg; in it are 1.2 kg of books, 350 g of paper and a box of 0.15 kg; may 400 g more go in?",
+      "a": "no: 1,700 g are in it, so only 300 g more"
+     },
+     {
+      "q": "a shelf is 1.8 m long; books take 95 cm, a radio 0.4 m and a lamp 250 mm; how much is free?",
+      "a": "20 cm, or 0.2 m"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "read it out, slowly, twice: {q}",
+   "ask": "ask: which unit will you take for all of them? why this one? | child changes every amount, then works it out | answer: {a} | ask: what would come out if you added the bare numbers?",
+   "watch": [
+    {
+     "see": "brings all to one unit first",
+     "means": "ready for real problems",
+     "next": "ask: would the other unit have been easier?"
+    },
+    {
+     "see": "adds the bare numbers",
+     "means": "the usual slip",
+     "next": "point to two of them: that many what? and that many what?"
+    },
+    {
+     "see": "chooses the small unit to get rid of the points",
+     "means": "a clever choice",
+     "next": "ask: how do you say the answer in the large unit?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "whole numbers, one step": "measurement-conversions-metric",
+  "feet, pounds and gallons": "measurement-conversions-customary"
+ },
+ "sources": [
+  "https://www.nist.gov/pml/owm/metric-si-prefixes"
+ ]
+}

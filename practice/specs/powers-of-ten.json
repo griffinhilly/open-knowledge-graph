@@ -1,0 +1,998 @@
+{
+ "topic": "powers-of-ten",
+ "understand": {
+  "mean": "10³ means 10 × 10 × 10: the small number tells how many tens are multiplied",
+  "zeros": "written out, 10³ is a 1 with 3 zeros",
+  "one": "10¹ is 10 and 10⁰ is 1",
+  "place": "each place in a number is worth a power of ten; one step to the left is ten times as much",
+  "only": "counting zeros works for 10 only: 2³ is 8"
+ },
+ "can": {
+  "value": {
+   "claim": "recognize",
+   "does": "works out numbers such as 4 × 10³"
+  },
+  "power": {
+   "claim": "recognize",
+   "does": "writes a round number with a power of ten"
+  },
+  "units": {
+   "claim": "produce",
+   "does": "finds how many hundreds or thousands are in a number"
+  },
+  "ladder": {
+   "claim": "transfer",
+   "does": "climbs from a millimeter to a kilometer by tens"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains 10⁰ and why 10³ is not 30"
+  }
+ },
+ "errors": {
+  "repeats-a-number": {
+   "looks": "gives a number that stands in the question",
+   "suggests": "may not know yet what is asked",
+   "next": "tell the story again in own words: what do we want to find?"
+  },
+  "one-place-off": {
+   "looks": "is ten times too large or too small",
+   "suggests": "may have moved one place too many or too few",
+   "next": "say what each digit is worth before and after"
+  },
+  "says-the-digit": {
+   "looks": "gives one digit, or just the first digits",
+   "suggests": "may read the digits and not what they are worth",
+   "next": "write the number as so many hundreds: 45 hundreds are 4,500"
+  },
+  "multiplies-by-the-small-number": {
+   "looks": "says that 10³ is 30",
+   "suggests": "may read the small number as times; the best-known slip",
+   "next": "write it out: how many tens stand there?"
+  },
+  "adds-the-small-number": {
+   "looks": "says that 10³ is 13",
+   "suggests": "may not know what the small number means",
+   "next": "write it out: how many tens stand there?"
+  },
+  "one-zero-too-many": {
+   "looks": "has one zero too many",
+   "suggests": "may count the 1 too, or the ten it started with",
+   "next": "write the tens out and multiply one after another"
+  },
+  "one-zero-too-few": {
+   "looks": "has one zero too few, or a small number one too small",
+   "suggests": "may think that the first ten does not count",
+   "next": "write the tens out and count them"
+  },
+  "counts-the-digits": {
+   "looks": "takes the number of digits for the small number",
+   "suggests": "may count the first digit too",
+   "next": "count only the zeros behind it"
+  },
+  "two-off": {
+   "looks": "is off by two",
+   "suggests": "may have lost count of the zeros",
+   "next": "count in threes, from comma to comma"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-it-written-out",
+   "can": "value",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "power",
+    "items": [
+     {
+      "id": "value",
+      "show": "7 × 10⁷",
+      "a": "70,000,000",
+      "no": {
+       "700,000,000": "one-zero-too-many",
+       "7,000,000,000": "two-off"
+      }
+     },
+     {
+      "id": "value",
+      "show": "5 × 10⁵",
+      "a": "500,000",
+      "no": {
+       "5,000,000": "one-zero-too-many",
+       "50,000": "one-zero-too-few"
+      }
+     },
+     {
+      "id": "value",
+      "show": "2 × 10²",
+      "a": "200",
+      "no": {
+       "40": "multiplies-by-the-small-number",
+       "20": "one-zero-too-few"
+      }
+     },
+     {
+      "id": "value",
+      "show": "10³",
+      "a": "1,000",
+      "no": {
+       "100,000": "two-off",
+       "100": "one-zero-too-few"
+      }
+     },
+     {
+      "id": "value",
+      "show": "4 × 10⁴",
+      "a": "40,000",
+      "no": {
+       "4,000": "one-zero-too-few",
+       "56": "adds-the-small-number"
+      }
+     },
+     {
+      "id": "value",
+      "show": "6 × 10¹",
+      "a": "60",
+      "no": {
+       "600": "one-zero-too-many",
+       "6,000": "two-off"
+      }
+     },
+     {
+      "id": "value",
+      "show": "8 × 10⁰",
+      "a": "8",
+      "no": {
+       "0": "multiplies-by-the-small-number",
+       "80": "one-zero-too-many"
+      }
+     },
+     {
+      "id": "value",
+      "show": "6 × 10⁶",
+      "a": "6,000,000",
+      "no": {
+       "360": "multiplies-by-the-small-number",
+       "600,000": "one-zero-too-few"
+      }
+     },
+     {
+      "id": "value",
+      "show": "8 × 10⁶",
+      "a": "8,000,000",
+      "no": {
+       "80,000,000": "one-zero-too-many",
+       "800,000,000": "two-off"
+      }
+     },
+     {
+      "id": "value",
+      "show": "6 × 10⁴",
+      "a": "60,000",
+      "no": {
+       "240": "multiplies-by-the-small-number",
+       "6,000,000": "two-off"
+      }
+     },
+     {
+      "id": "value",
+      "show": "2 × 10⁷",
+      "a": "20,000,000",
+      "no": {
+       "200,000,000": "one-zero-too-many",
+       "2,000,000,000": "two-off"
+      }
+     },
+     {
+      "id": "value",
+      "show": "7 × 10²",
+      "a": "700",
+      "no": {
+       "140": "multiplies-by-the-small-number",
+       "84": "adds-the-small-number"
+      }
+     },
+     {
+      "id": "value",
+      "show": "4 × 10⁰",
+      "a": "4",
+      "no": {
+       "0": "multiplies-by-the-small-number",
+       "400": "two-off"
+      }
+     },
+     {
+      "id": "value",
+      "show": "3 × 10²",
+      "a": "300",
+      "no": {
+       "60": "multiplies-by-the-small-number",
+       "30": "one-zero-too-few"
+      }
+     },
+     {
+      "id": "value",
+      "show": "3 × 10³",
+      "a": "3,000",
+      "no": {
+       "30,000": "one-zero-too-many",
+       "300,000": "two-off"
+      }
+     },
+     {
+      "id": "value",
+      "show": "3 × 10⁰",
+      "a": "3",
+      "no": {
+       "0": "multiplies-by-the-small-number",
+       "30": "one-zero-too-many"
+      }
+     },
+     {
+      "id": "value",
+      "show": "9 × 10⁶",
+      "a": "9,000,000",
+      "no": {
+       "540": "multiplies-by-the-small-number",
+       "900,000": "one-zero-too-few"
+      }
+     },
+     {
+      "id": "value",
+      "show": "10⁵",
+      "a": "100,000",
+      "no": {
+       "1,000,000": "one-zero-too-many",
+       "10,000,000": "two-off"
+      }
+     },
+     {
+      "id": "value",
+      "show": "9 × 10⁴",
+      "a": "90,000",
+      "no": {
+       "9,000": "one-zero-too-few",
+       "126": "adds-the-small-number"
+      }
+     },
+     {
+      "id": "value",
+      "show": "5 × 10⁶",
+      "a": "5,000,000",
+      "no": {
+       "300": "multiplies-by-the-small-number",
+       "50,000,000": "one-zero-too-many"
+      }
+     },
+     {
+      "id": "value",
+      "show": "6 × 10⁷",
+      "a": "60,000,000",
+      "no": {
+       "600,000,000": "one-zero-too-many",
+       "6,000,000,000": "two-off"
+      }
+     },
+     {
+      "id": "value",
+      "show": "7 × 10⁶",
+      "a": "7,000,000",
+      "no": {
+       "420": "multiplies-by-the-small-number",
+       "112": "adds-the-small-number"
+      }
+     },
+     {
+      "id": "value",
+      "show": "5 × 10⁴",
+      "a": "50,000",
+      "no": {
+       "500,000": "one-zero-too-many",
+       "70": "adds-the-small-number"
+      }
+     },
+     {
+      "id": "value",
+      "show": "9 × 10²",
+      "a": "900",
+      "no": {
+       "9,000": "one-zero-too-many",
+       "90,000": "two-off"
+      }
+     },
+     {
+      "id": "value",
+      "show": "2 × 10⁴",
+      "a": "20,000",
+      "no": {
+       "200,000": "one-zero-too-many",
+       "28": "adds-the-small-number"
+      }
+     },
+     {
+      "id": "value",
+      "show": "9 × 10⁵",
+      "a": "900,000",
+      "no": {
+       "450": "multiplies-by-the-small-number",
+       "135": "adds-the-small-number"
+      }
+     },
+     {
+      "id": "value",
+      "show": "4 × 10³",
+      "a": "4,000",
+      "no": {
+       "40,000": "one-zero-too-many",
+       "400,000": "two-off"
+      }
+     },
+     {
+      "id": "value",
+      "show": "5 × 10³",
+      "a": "5,000",
+      "no": {
+       "150": "multiplies-by-the-small-number",
+       "50,000": "one-zero-too-many"
+      }
+     },
+     {
+      "id": "value",
+      "show": "7 × 10⁴",
+      "a": "70,000",
+      "no": {
+       "280": "multiplies-by-the-small-number",
+       "7,000": "one-zero-too-few"
+      }
+     },
+     {
+      "id": "value",
+      "show": "2 × 10⁶",
+      "a": "2,000,000",
+      "no": {
+       "20,000,000": "one-zero-too-many",
+       "200,000,000": "two-off"
+      }
+     },
+     {
+      "id": "value",
+      "show": "6 × 10²",
+      "a": "600",
+      "no": {
+       "6,000": "one-zero-too-many",
+       "60,000": "two-off"
+      }
+     },
+     {
+      "id": "value",
+      "show": "9 × 10⁰",
+      "a": "9",
+      "no": {
+       "0": "multiplies-by-the-small-number",
+       "900": "two-off"
+      }
+     },
+     {
+      "id": "value",
+      "show": "7 × 10³",
+      "a": "7,000",
+      "no": {
+       "210": "multiplies-by-the-small-number",
+       "700": "one-zero-too-few"
+      }
+     },
+     {
+      "id": "value",
+      "show": "4 × 10¹",
+      "a": "40",
+      "no": {
+       "400": "one-zero-too-many",
+       "4,000": "two-off"
+      }
+     },
+     {
+      "id": "value",
+      "show": "10¹",
+      "a": "10",
+      "no": {
+       "1,000": "two-off",
+       "1": "one-zero-too-few"
+      }
+     },
+     {
+      "id": "value",
+      "show": "5 × 10⁰",
+      "a": "5",
+      "no": {
+       "50": "one-zero-too-many",
+       "500": "two-off"
+      }
+     },
+     {
+      "id": "value",
+      "show": "10⁴",
+      "a": "10,000",
+      "no": {
+       "40": "multiplies-by-the-small-number",
+       "1,000": "one-zero-too-few"
+      }
+     },
+     {
+      "id": "value",
+      "show": "3 × 10¹",
+      "a": "30",
+      "no": {
+       "3,000": "two-off",
+       "3": "one-zero-too-few"
+      }
+     },
+     {
+      "id": "value",
+      "show": "2 × 10³",
+      "a": "2,000",
+      "no": {
+       "60": "multiplies-by-the-small-number",
+       "26": "adds-the-small-number"
+      }
+     },
+     {
+      "id": "value",
+      "show": "4 × 10⁶",
+      "a": "4,000,000",
+      "no": {
+       "240": "multiplies-by-the-small-number",
+       "64": "adds-the-small-number"
+      }
+     },
+     {
+      "id": "value",
+      "show": "10⁰",
+      "a": "1",
+      "no": {
+       "0": "multiplies-by-the-small-number",
+       "100": "two-off"
+      }
+     },
+     {
+      "id": "value",
+      "show": "2 × 10⁵",
+      "a": "200,000",
+      "no": {
+       "2,000,000": "one-zero-too-many",
+       "20,000,000": "two-off"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "write-it-with-a-power",
+   "can": "power",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "power",
+    "items": [
+     {
+      "id": "power",
+      "show": "4,000,000",
+      "a": "4 × 10⁶",
+      "no": {
+       "4 × 10⁷": "counts-the-digits",
+       "4 × 10⁴": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "2,000",
+      "a": "2 × 10³",
+      "no": {
+       "2 × 10⁴": "counts-the-digits",
+       "2 × 10⁵": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "8,000",
+      "a": "8 × 10³",
+      "no": {
+       "8 × 10²": "one-zero-too-few",
+       "8 × 10¹": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "1,000,000",
+      "a": "10⁶",
+      "no": {
+       "10⁷": "counts-the-digits",
+       "10⁵": "one-zero-too-few"
+      }
+     },
+     {
+      "id": "power",
+      "show": "40,000,000",
+      "a": "4 × 10⁷",
+      "no": {
+       "4 × 10⁶": "one-zero-too-few",
+       "4 × 10⁵": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "8,000,000",
+      "a": "8 × 10⁶",
+      "no": {
+       "8 × 10⁷": "counts-the-digits",
+       "8 × 10⁸": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "700,000",
+      "a": "7 × 10⁵",
+      "no": {
+       "7 × 10⁶": "counts-the-digits",
+       "7 × 10⁴": "one-zero-too-few"
+      }
+     },
+     {
+      "id": "power",
+      "show": "10,000",
+      "a": "10⁴",
+      "no": {
+       "10⁵": "counts-the-digits",
+       "10⁶": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "70,000",
+      "a": "7 × 10⁴",
+      "no": {
+       "7 × 10³": "one-zero-too-few",
+       "7 × 10²": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "800,000",
+      "a": "8 × 10⁵",
+      "no": {
+       "8 × 10⁶": "counts-the-digits",
+       "8 × 10⁴": "one-zero-too-few"
+      }
+     },
+     {
+      "id": "power",
+      "show": "7,000",
+      "a": "7 × 10³",
+      "no": {
+       "7 × 10²": "one-zero-too-few",
+       "7 × 10¹": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "90,000",
+      "a": "9 × 10⁴",
+      "no": {
+       "9 × 10⁵": "counts-the-digits",
+       "9 × 10⁶": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "1,000",
+      "a": "10³",
+      "no": {
+       "10²": "one-zero-too-few",
+       "10⁵": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "900",
+      "a": "9 × 10²",
+      "no": {
+       "9 × 10³": "counts-the-digits",
+       "9 × 10⁴": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "5,000,000",
+      "a": "5 × 10⁶",
+      "no": {
+       "5 × 10⁵": "one-zero-too-few",
+       "5 × 10⁴": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "700",
+      "a": "7 × 10²",
+      "no": {
+       "7 × 10³": "counts-the-digits",
+       "7 × 10⁴": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "20,000",
+      "a": "2 × 10⁴",
+      "no": {
+       "2 × 10³": "one-zero-too-few",
+       "2 × 10²": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "400,000",
+      "a": "4 × 10⁵",
+      "no": {
+       "4 × 10⁴": "one-zero-too-few",
+       "4 × 10⁷": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "80,000",
+      "a": "8 × 10⁴",
+      "no": {
+       "8 × 10³": "one-zero-too-few",
+       "8 × 10²": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "100",
+      "a": "10²",
+      "no": {
+       "10¹": "one-zero-too-few",
+       "10⁴": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "6,000",
+      "a": "6 × 10³",
+      "no": {
+       "6 × 10⁴": "counts-the-digits",
+       "6 × 10⁵": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "90,000,000",
+      "a": "9 × 10⁷",
+      "no": {
+       "9 × 10⁸": "counts-the-digits",
+       "9 × 10⁵": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "100,000",
+      "a": "10⁵",
+      "no": {
+       "10⁶": "counts-the-digits",
+       "10⁷": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "500",
+      "a": "5 × 10²",
+      "no": {
+       "5 × 10³": "counts-the-digits",
+       "5 × 10⁴": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "200,000",
+      "a": "2 × 10⁵",
+      "no": {
+       "2 × 10⁴": "one-zero-too-few",
+       "2 × 10³": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "30,000",
+      "a": "3 × 10⁴",
+      "no": {
+       "3 × 10⁵": "counts-the-digits",
+       "3 × 10²": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "200",
+      "a": "2 × 10²",
+      "no": {
+       "2 × 10³": "counts-the-digits",
+       "2 × 10¹": "one-zero-too-few"
+      }
+     },
+     {
+      "id": "power",
+      "show": "10,000,000",
+      "a": "10⁷",
+      "no": {
+       "10⁶": "one-zero-too-few",
+       "10⁵": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "30,000,000",
+      "a": "3 × 10⁷",
+      "no": {
+       "3 × 10⁸": "counts-the-digits",
+       "3 × 10⁹": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "60,000",
+      "a": "6 × 10⁴",
+      "no": {
+       "6 × 10³": "one-zero-too-few",
+       "6 × 10²": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "6,000,000",
+      "a": "6 × 10⁶",
+      "no": {
+       "6 × 10⁷": "counts-the-digits",
+       "6 × 10⁸": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "20,000,000",
+      "a": "2 × 10⁷",
+      "no": {
+       "2 × 10⁸": "counts-the-digits",
+       "2 × 10⁶": "one-zero-too-few"
+      }
+     },
+     {
+      "id": "power",
+      "show": "2,000,000",
+      "a": "2 × 10⁶",
+      "no": {
+       "2 × 10⁵": "one-zero-too-few",
+       "2 × 10⁴": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "600,000",
+      "a": "6 × 10⁵",
+      "no": {
+       "6 × 10⁶": "counts-the-digits",
+       "6 × 10⁷": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "3,000",
+      "a": "3 × 10³",
+      "no": {
+       "3 × 10⁴": "counts-the-digits",
+       "3 × 10¹": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "5,000",
+      "a": "5 × 10³",
+      "no": {
+       "5 × 10²": "one-zero-too-few",
+       "5 × 10¹": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "70,000,000",
+      "a": "7 × 10⁷",
+      "no": {
+       "7 × 10⁶": "one-zero-too-few",
+       "7 × 10⁹": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "80,000,000",
+      "a": "8 × 10⁷",
+      "no": {
+       "8 × 10⁶": "one-zero-too-few",
+       "8 × 10⁵": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "300",
+      "a": "3 × 10²",
+      "no": {
+       "3 × 10³": "counts-the-digits",
+       "3 × 10⁴": "two-off"
+      }
+     },
+     {
+      "id": "power",
+      "show": "9,000,000",
+      "a": "9 × 10⁶",
+      "no": {
+       "9 × 10⁵": "one-zero-too-few",
+       "9 × 10⁸": "two-off"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "how-many-hundreds-or-thousands",
+   "can": "units",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "howManyIn",
+   "params": {
+    "units": [
+     "hundred",
+     "thousand"
+    ],
+    "max": 90000
+   },
+   "items": 8
+  },
+  {
+   "id": "ladder-of-tens",
+   "can": "ladder",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s1": "the thickness of a dime (about 1 millimeter)",
+      "t": "1 meter",
+      "n": "3",
+      "p": "10³ = 1,000"
+     },
+     {
+      "s1": "the width of a fingertip (about 1 centimeter)",
+      "t": "1 kilometer",
+      "n": "5",
+      "p": "10⁵ = 100,000"
+     },
+     {
+      "s1": "the thickness of a dime (about 1 millimeter)",
+      "t": "1 kilometer",
+      "n": "6",
+      "p": "10⁶ = 1,000,000"
+     }
+    ]
+   },
+   "materials": "paper and pencil | ruler",
+   "setup": "draw a ladder with 7 rungs; write 1 mm on the lowest one and 1 km on the top one",
+   "ask": "say: each rung is ten times as long as the one below. What stands on each? | answer from below: 1 mm, 1 cm, 10 cm, 1 m, 10 m, 100 m, 1 km | for each rung find a thing or a way about that long | then: how many steps is it from {s1} to {t}? so how many times as long is that? | answer: {n} steps: {p} times",
+   "watch": [
+    {
+     "see": "multiplies by ten at each step",
+     "means": "may see the small number as a count of steps",
+     "next": "ask: and from 1 meter to 100 meters?"
+    },
+    {
+     "see": "adds ten for each step",
+     "means": "may take the steps for plus",
+     "next": "check with the ruler: 10 times 1 cm, or 10 cm more?"
+    },
+    {
+     "see": "counts the rungs and not the steps between them",
+     "means": "one too many",
+     "next": "put a finger on the first rung and count the moves"
+    },
+    {
+     "see": "has other things than you would",
+     "means": "good, about is enough",
+     "next": "ask: is it closer to this rung or the next one?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "say-it-to-a-doubter",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "says": "10³ is 30, that is what the 3 is for.",
+      "a": "10 × 10 × 10 is 1,000; 30 is 10 + 10 + 10"
+     },
+     {
+      "says": "10⁰ must be 0, there is no ten at all.",
+      "a": "go down the row: 1,000, 100, 10; each is divided by 10, so next comes 1"
+     },
+     {
+      "says": "5² has two zeros, just like 10².",
+      "a": "5 × 5 is 25; zeros come only from tens"
+     },
+     {
+      "says": "10⁶ is twice as much as 10³.",
+      "a": "1,000,000 is a thousand times 1,000"
+     },
+     {
+      "says": "10² × 10³ is 10⁶, two times three.",
+      "a": "100 × 1,000 is 100,000, that is 10⁵: two tens and three tens are five tens multiplied"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read it out in the voice of somebody who is quite sure",
+   "ask": "say: somebody says: {says} | ask: what would you answer? write it out so that they can see it | answer: {a}",
+   "watch": [
+    {
+     "see": "writes out the tens",
+     "means": "may know what the small number stands for",
+     "next": "ask: how would 10⁹ look?"
+    },
+    {
+     "see": "says only that it is wrong",
+     "means": "knows it, but cannot yet show it",
+     "next": "ask: what does 10² look like written out?"
+    },
+    {
+     "see": "uses the count of zeros",
+     "means": "right for tens",
+     "next": "ask: why does each ten bring one zero?"
+    },
+    {
+     "see": "agrees with the doubter",
+     "means": "a common trap",
+     "next": "write the row 10, 100, 1,000 with its powers under it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "10 × 40 and 30 × 40": "multiples-of-ten",
+  "decimals times 100": "multiplying-dividing-by-powers-of-ten"
+ },
+ "sources": [
+  "https://mrbartonmaths.com/powers-probing-questions/",
+  "https://en.wikipedia.org/wiki/Dime_(United_States_coin)"
+ ],
+ "lines": {
+  "power.value": "Which number is this?",
+  "power.value.why": "the small number tells how many tens to multiply; each ten brings one zero; with 0 on it, the power is 1 | for example: 4 × 10³ is 4 × 10 × 10 × 10 = 4,000",
+  "power.power": "Which one is the same number?",
+  "power.power.why": "count the zeros behind the first digit; that is the small number | for example: 50,000 has 4 zeros, so 5 × 10⁴"
+ }
+}

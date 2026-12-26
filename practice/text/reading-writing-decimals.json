@@ -1,0 +1,120 @@
+{
+ "title": "Reading and writing decimals",
+ "intro": "Your child is learning to read and write decimals. The place of the last digit gives the long name.",
+ "errors": {
+  "one-place-off": {
+   "means": "The number is ten times too large or too small. Your child may have moved one place too many or too few.",
+   "next": "Say what each digit is worth before and after."
+  },
+  "writes-the-digits-straight-after-the-point": {
+   "means": "The digits are written straight after the point, such as 5.3 for five and three hundredths. Your child may write down what is heard and not think of the place.",
+   "next": "Ask, \"Which place must the last digit stand in?\""
+  },
+  "two-places-off": {
+   "means": "The digits land two places away from where they belong. Your child may mix up the names of the places.",
+   "next": "Say the places aloud together: tenths, hundredths, thousandths."
+  },
+  "whole-part-off": {
+   "means": "The whole number is wrong. Your child may have heard two numbers and mixed them.",
+   "next": "Say what stands before the word \"and\"."
+  },
+  "forgets-the-point": {
+   "means": "A whole number is written. Your child may miss the ending \"-ths\".",
+   "next": "Say it slowly: \"three hundred\", then \"three hundredths\"."
+  },
+  "names-the-wrong-place": {
+   "means": "The right digits are read with the wrong place name. Your child may not count the places up to the last digit.",
+   "next": "Touch each digit after the point: tenths, hundredths, thousandths."
+  },
+  "drops-the-word-and": {
+   "means": "The place where the point stands is left out. Your child may not know what the word \"and\" does here.",
+   "next": "Ask, \"Which part is the whole number?\""
+  },
+  "drops-the-empty-place": {
+   "means": "The digits are pushed together, such as 3.6 for 3 + 0.06. The empty place gets lost.",
+   "next": "Write the number into a table with places."
+  },
+  "adds-the-digits-as-whole-numbers": {
+   "means": "The digits are added like whole numbers, such as 3 and 6. Your child may leave out the size of the parts.",
+   "next": "Ask, \"6 what?\""
+  }
+ },
+ "tasks": {
+  "write-what-you-hear": {
+   "title": "Write what you hear",
+   "about": "This checks whether your child can write a decimal from its name in words."
+  },
+  "what-is-its-name": {
+   "title": "Name the number",
+   "about": "This checks whether your child can give a decimal its name with the place."
+  },
+  "put-it-together": {
+   "title": "Put it together",
+   "about": "This checks whether your child can put the parts of a number together as one decimal."
+  },
+  "numbers-over-the-phone": {
+   "title": "Numbers over the phone",
+   "materials": "Paper and a pencil for both, and a play phone, or sit back to back.",
+   "setup": "You see each other's paper only at the end.",
+   "say": "Say into the phone, \"{an}.\" Your child writes the number. Then say, \"{bn}.\" Then your child tells you two numbers and you write. Compare. Answer: {a} and {b}. Ask, \"Which word told you where the digits go?\"",
+   "watch": [
+    {
+     "see": "Listens for the end of the name and counts places.",
+     "means": "Your child may know what the last word does.",
+     "next": "Try a longer one: three hundred seven thousandths, 0.307."
+    },
+    {
+     "see": "Writes the digits in the wrong places.",
+     "means": "This is very common.",
+     "next": "Write the places as a table: tenths, hundredths, thousandths."
+    },
+    {
+     "see": "Says it with \"point\": five point zero three.",
+     "means": "That is right, and quick.",
+     "next": "Ask, \"And with the name of the place?\""
+    },
+    {
+     "see": "Mixes up tens and tenths.",
+     "means": "They sound alike.",
+     "next": "Say the end of the word loudly."
+    }
+   ]
+  },
+  "what-does-the-label-say": {
+   "title": "What the label says",
+   "materials": "Paper and a pencil.",
+   "setup": "Write only the number and the unit on paper: {w}.",
+   "say": "Ask, \"What does this number say? Read it with its place name.\" Answer: {a}. Then ask this: {x} Answer: {y}. Then look for a number with a point on something at home and read that.",
+   "watch": [
+    {
+     "see": "Names the place and says what it means for the thing.",
+     "means": "Your child may read the number as an amount.",
+     "next": "Ask, \"How would you write half of it?\""
+    },
+    {
+     "see": "Reads it digit by digit.",
+     "means": "That is fine for telling it on, but the size stays hidden.",
+     "next": "Ask, \"Is the part after the point more or less than one half?\""
+    },
+    {
+     "see": "Answers the second question right away.",
+     "means": "Your child may see the size at once.",
+     "next": "Ask, \"How did you know?\""
+    },
+    {
+     "see": "Cannot find a number at home.",
+     "means": "Look at bottles, a scale or a receipt.",
+     "next": "Or make up a price."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "name.write": "How do you write this in digits? The word \"and\" stands for the point. Tap one. Then tap the check mark.",
+  "name.write.why": "The last word names the place of the last digit. Fill empty places with zeros. The word \"and\" is the point. For example, five and three hundredths ends in the hundredths, so 5.03.",
+  "name.read": "What is this number called? Tap one. Then tap the check mark.",
+  "name.read.why": "Count the places after the point: tenths, hundredths, thousandths. The place of the last digit gives the name. For example, 0.12 ends in the hundredths: twelve hundredths.",
+  "build.parts": "Which number is this, put together? Tap one. Then tap the check mark.",
+  "build.parts.why": "Put each part into its own place and write 0 where a place is empty. For example, 3 + 6/100 is 3.06."
+ }
+}

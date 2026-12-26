@@ -1,0 +1,1028 @@
+{
+ "topic": "making-change-transactions",
+ "understand": {
+  "three": "price, payment and change belong together: price and change make the payment",
+  "two": "so if you know two of them, you can find the third",
+  "check": "buyer and seller can both check, and both can make a slip",
+  "extra": "whatever way people pay, the shop is richer by just the price"
+ },
+ "can": {
+  "third": {
+   "claim": "produce",
+   "does": "finds the missing one of price, payment and change"
+  },
+  "say": {
+   "claim": "explain",
+   "does": "tells a seller politely what went wrong"
+  },
+  "enough": {
+   "claim": "recognize",
+   "does": "tells whether a payment is enough"
+  },
+  "box": {
+   "claim": "transfer",
+   "does": "follows the money of a shop"
+  }
+ },
+ "errors": {
+  "takes-away-instead": {
+   "looks": "takes the change off the price",
+   "suggests": "may do the first sum that comes to mind",
+   "next": "ask: what happened to the money the buyer handed over?"
+  },
+  "adds-instead": {
+   "looks": "adds the two numbers in sight",
+   "suggests": "may do the first sum that comes to mind",
+   "next": "ask: can this be more than what was paid?"
+  },
+  "loses-a-ten": {
+   "looks": "ten cents too little",
+   "suggests": "may have lost a ten on the way",
+   "next": "check: price and change together, is it the payment?"
+  },
+  "one-ten-too-many": {
+   "looks": "ten cents too much",
+   "suggests": "may have counted a ten twice",
+   "next": "check: price and change together, is it the payment?"
+  },
+  "repeats-a-number": {
+   "looks": "repeats a number of the question",
+   "suggests": "may mix up price, payment and change",
+   "next": "say who gives what to whom, in order"
+  },
+  "counts-the-coins-wrongly": {
+   "looks": "says just right when it is not, or the other way",
+   "suggests": "may have counted a coin at the wrong worth",
+   "next": "count again, the largest coins first; say the amount aloud"
+  },
+  "mixes-up-price-and-payment": {
+   "looks": "says not enough for too much, or the other way",
+   "suggests": "may mix up what is asked and what lies there",
+   "next": "ask: which is more, the price or the coins?"
+  }
+ },
+ "lines": {
+  "gone.paid80n14": "one amount is missing; how much is it?",
+  "gone.paid80n14.why": "price and change together: 14 + 66 = 80",
+  "gone.price60n39": "one amount is missing; how much is it?",
+  "gone.price60n39.why": "the shop keeps the price: 60 − 21 = 39",
+  "gone.change80n44": "one amount is missing; how much is it?",
+  "gone.change80n44.why": "the gap from 44 up to 80: 36",
+  "gone.paid90n22": "one amount is missing; how much is it?",
+  "gone.paid90n22.why": "price and change together: 22 + 68 = 90",
+  "gone.price90n39": "one amount is missing; how much is it?",
+  "gone.price90n39.why": "the shop keeps the price: 90 − 51 = 39",
+  "gone.change90n44": "one amount is missing; how much is it?",
+  "gone.change90n44.why": "the gap from 44 up to 90: 46",
+  "gone.paid80n38": "one amount is missing; how much is it?",
+  "gone.paid80n38.why": "price and change together: 38 + 42 = 80",
+  "gone.price75n56": "one amount is missing; how much is it?",
+  "gone.price75n56.why": "the shop keeps the price: 75 − 19 = 56",
+  "gone.change75n41": "one amount is missing; how much is it?",
+  "gone.change75n41.why": "the gap from 41 up to 75: 34",
+  "gone.paid80n66": "one amount is missing; how much is it?",
+  "gone.paid80n66.why": "price and change together: 66 + 14 = 80",
+  "gone.price90n75": "one amount is missing; how much is it?",
+  "gone.price90n75.why": "the shop keeps the price: 90 − 15 = 75",
+  "gone.change100n52": "one amount is missing; how much is it?",
+  "gone.change100n52.why": "the gap from 52 up to 100: 48",
+  "gone.paid80n23": "one amount is missing; how much is it?",
+  "gone.paid80n23.why": "price and change together: 23 + 57 = 80",
+  "gone.price75n23": "one amount is missing; how much is it?",
+  "gone.price75n23.why": "the shop keeps the price: 75 − 52 = 23",
+  "gone.change80n26": "one amount is missing; how much is it?",
+  "gone.change80n26.why": "the gap from 26 up to 80: 54",
+  "gone.paid90n55": "one amount is missing; how much is it?",
+  "gone.paid90n55.why": "price and change together: 55 + 35 = 90",
+  "gone.price100n43": "one amount is missing; how much is it?",
+  "gone.price100n43.why": "the shop keeps the price: 100 − 57 = 43",
+  "gone.change75n45": "one amount is missing; how much is it?",
+  "gone.change75n45.why": "the gap from 45 up to 75: 30",
+  "gone.paid100n32": "one amount is missing; how much is it?",
+  "gone.paid100n32.why": "price and change together: 32 + 68 = 100",
+  "gone.price80n66": "one amount is missing; how much is it?",
+  "gone.price80n66.why": "the shop keeps the price: 80 − 14 = 66",
+  "gone.change100n78": "one amount is missing; how much is it?",
+  "gone.change100n78.why": "the gap from 78 up to 100: 22",
+  "gone.paid90n24": "one amount is missing; how much is it?",
+  "gone.paid90n24.why": "price and change together: 24 + 66 = 90",
+  "gone.price80n24": "one amount is missing; how much is it?",
+  "gone.price80n24.why": "the shop keeps the price: 80 − 56 = 24",
+  "gone.change80n41": "one amount is missing; how much is it?",
+  "gone.change80n41.why": "the gap from 41 up to 80: 39",
+  "gone.paid90n17": "one amount is missing; how much is it?",
+  "gone.paid90n17.why": "price and change together: 17 + 73 = 90",
+  "gone.price80n18": "one amount is missing; how much is it?",
+  "gone.price80n18.why": "the shop keeps the price: 80 − 62 = 18",
+  "gone.change100n28": "one amount is missing; how much is it?",
+  "gone.change100n28.why": "the gap from 28 up to 100: 72",
+  "gone.paid60n33": "one amount is missing; how much is it?",
+  "gone.paid60n33.why": "price and change together: 33 + 27 = 60",
+  "gone.price90n25": "one amount is missing; how much is it?",
+  "gone.price90n25.why": "the shop keeps the price: 90 − 65 = 25",
+  "gone.change80n59": "one amount is missing; how much is it?",
+  "gone.change80n59.why": "the gap from 59 up to 80: 21",
+  "gone.paid80n44": "one amount is missing; how much is it?",
+  "gone.paid80n44.why": "price and change together: 44 + 36 = 80",
+  "gone.price80n52": "one amount is missing; how much is it?",
+  "gone.price80n52.why": "the shop keeps the price: 80 − 28 = 52",
+  "gone.change100n46": "one amount is missing; how much is it?",
+  "gone.change100n46.why": "the gap from 46 up to 100: 54",
+  "gone.paid80n41": "one amount is missing; how much is it?",
+  "gone.paid80n41.why": "price and change together: 41 + 39 = 80",
+  "gone.price60n46": "one amount is missing; how much is it?",
+  "gone.price60n46.why": "the shop keeps the price: 60 − 14 = 46",
+  "gone.change80n52": "one amount is missing; how much is it?",
+  "gone.change80n52.why": "the gap from 52 up to 80: 28",
+  "enough": "somebody wants to buy this; is it enough?",
+  "enough.not": "the coins are worth less than the price",
+  "enough.just": "the coins are worth just the price; nothing comes back",
+  "enough.back": "the coins are worth more than the price, so change comes back"
+ },
+ "tasks": [
+  {
+   "id": "one-amount-is-missing",
+   "can": "third",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "gone",
+    "items": [
+     {
+      "id": "paid80n14",
+      "show": "Price 14¢. Change 66¢. How much was paid?",
+      "a": "80¢",
+      "no": {
+       "70¢": "loses-a-ten",
+       "90¢": "one-ten-too-many"
+      }
+     },
+     {
+      "id": "price60n39",
+      "show": "Paid 60¢. Change 21¢. What was the price?",
+      "a": "39¢",
+      "no": {
+       "49¢": "one-ten-too-many",
+       "81¢": "adds-instead"
+      }
+     },
+     {
+      "id": "change80n44",
+      "show": "Paid 80¢. Price 44¢. How much comes back?",
+      "a": "36¢",
+      "no": {
+       "44¢": "repeats-a-number",
+       "26¢": "loses-a-ten"
+      }
+     },
+     {
+      "id": "paid90n22",
+      "show": "Price 22¢. Change 68¢. How much was paid?",
+      "a": "90¢",
+      "no": {
+       "46¢": "takes-away-instead",
+       "80¢": "loses-a-ten"
+      }
+     },
+     {
+      "id": "price90n39",
+      "show": "Paid 90¢. Change 51¢. What was the price?",
+      "a": "39¢",
+      "no": {
+       "51¢": "repeats-a-number",
+       "49¢": "one-ten-too-many"
+      }
+     },
+     {
+      "id": "change90n44",
+      "show": "Paid 90¢. Price 44¢. How much comes back?",
+      "a": "46¢",
+      "no": {
+       "44¢": "repeats-a-number",
+       "36¢": "loses-a-ten"
+      }
+     },
+     {
+      "id": "paid80n38",
+      "show": "Price 38¢. Change 42¢. How much was paid?",
+      "a": "80¢",
+      "no": {
+       "70¢": "loses-a-ten",
+       "42¢": "repeats-a-number"
+      }
+     },
+     {
+      "id": "price75n56",
+      "show": "Paid 75¢. Change 19¢. What was the price?",
+      "a": "56¢",
+      "no": {
+       "66¢": "one-ten-too-many",
+       "94¢": "adds-instead"
+      }
+     },
+     {
+      "id": "change75n41",
+      "show": "Paid 75¢. Price 41¢. How much comes back?",
+      "a": "34¢",
+      "no": {
+       "41¢": "repeats-a-number",
+       "24¢": "loses-a-ten"
+      }
+     },
+     {
+      "id": "paid80n66",
+      "show": "Price 66¢. Change 14¢. How much was paid?",
+      "a": "80¢",
+      "no": {
+       "70¢": "loses-a-ten",
+       "66¢": "repeats-a-number"
+      }
+     },
+     {
+      "id": "price90n75",
+      "show": "Paid 90¢. Change 15¢. What was the price?",
+      "a": "75¢",
+      "no": {
+       "85¢": "one-ten-too-many",
+       "$1.05": "adds-instead"
+      }
+     },
+     {
+      "id": "change100n52",
+      "show": "Paid $1. Price 52¢. How much comes back?",
+      "a": "48¢",
+      "no": {
+       "58¢": "one-ten-too-many",
+       "38¢": "loses-a-ten"
+      }
+     },
+     {
+      "id": "paid80n23",
+      "show": "Price 23¢. Change 57¢. How much was paid?",
+      "a": "80¢",
+      "no": {
+       "70¢": "loses-a-ten",
+       "90¢": "one-ten-too-many"
+      }
+     },
+     {
+      "id": "price75n23",
+      "show": "Paid 75¢. Change 52¢. What was the price?",
+      "a": "23¢",
+      "no": {
+       "52¢": "repeats-a-number",
+       "33¢": "one-ten-too-many"
+      }
+     },
+     {
+      "id": "change80n26",
+      "show": "Paid 80¢. Price 26¢. How much comes back?",
+      "a": "54¢",
+      "no": {
+       "26¢": "repeats-a-number",
+       "44¢": "loses-a-ten"
+      }
+     },
+     {
+      "id": "paid90n55",
+      "show": "Price 55¢. Change 35¢. How much was paid?",
+      "a": "90¢",
+      "no": {
+       "$1": "one-ten-too-many",
+       "55¢": "repeats-a-number"
+      }
+     },
+     {
+      "id": "price100n43",
+      "show": "Paid $1. Change 57¢. What was the price?",
+      "a": "43¢",
+      "no": {
+       "57¢": "repeats-a-number",
+       "53¢": "one-ten-too-many"
+      }
+     },
+     {
+      "id": "change75n45",
+      "show": "Paid 75¢. Price 45¢. How much comes back?",
+      "a": "30¢",
+      "no": {
+       "45¢": "repeats-a-number",
+       "20¢": "loses-a-ten"
+      }
+     },
+     {
+      "id": "paid100n32",
+      "show": "Price 32¢. Change 68¢. How much was paid?",
+      "a": "$1",
+      "no": {
+       "36¢": "takes-away-instead",
+       "68¢": "repeats-a-number"
+      }
+     },
+     {
+      "id": "price80n66",
+      "show": "Paid 80¢. Change 14¢. What was the price?",
+      "a": "66¢",
+      "no": {
+       "14¢": "repeats-a-number",
+       "56¢": "loses-a-ten"
+      }
+     },
+     {
+      "id": "change100n78",
+      "show": "Paid $1. Price 78¢. How much comes back?",
+      "a": "22¢",
+      "no": {
+       "32¢": "one-ten-too-many",
+       "$1.78": "adds-instead"
+      }
+     },
+     {
+      "id": "paid90n24",
+      "show": "Price 24¢. Change 66¢. How much was paid?",
+      "a": "90¢",
+      "no": {
+       "80¢": "loses-a-ten",
+       "$1": "one-ten-too-many"
+      }
+     },
+     {
+      "id": "price80n24",
+      "show": "Paid 80¢. Change 56¢. What was the price?",
+      "a": "24¢",
+      "no": {
+       "56¢": "repeats-a-number",
+       "34¢": "one-ten-too-many"
+      }
+     },
+     {
+      "id": "change80n41",
+      "show": "Paid 80¢. Price 41¢. How much comes back?",
+      "a": "39¢",
+      "no": {
+       "41¢": "repeats-a-number",
+       "$1.21": "adds-instead"
+      }
+     },
+     {
+      "id": "paid90n17",
+      "show": "Price 17¢. Change 73¢. How much was paid?",
+      "a": "90¢",
+      "no": {
+       "56¢": "takes-away-instead",
+       "80¢": "loses-a-ten"
+      }
+     },
+     {
+      "id": "price80n18",
+      "show": "Paid 80¢. Change 62¢. What was the price?",
+      "a": "18¢",
+      "no": {
+       "62¢": "repeats-a-number",
+       "8¢": "loses-a-ten"
+      }
+     },
+     {
+      "id": "change100n28",
+      "show": "Paid $1. Price 28¢. How much comes back?",
+      "a": "72¢",
+      "no": {
+       "28¢": "repeats-a-number",
+       "62¢": "loses-a-ten"
+      }
+     },
+     {
+      "id": "paid60n33",
+      "show": "Price 33¢. Change 27¢. How much was paid?",
+      "a": "60¢",
+      "no": {
+       "50¢": "loses-a-ten",
+       "70¢": "one-ten-too-many"
+      }
+     },
+     {
+      "id": "price90n25",
+      "show": "Paid 90¢. Change 65¢. What was the price?",
+      "a": "25¢",
+      "no": {
+       "35¢": "one-ten-too-many",
+       "$1.55": "adds-instead"
+      }
+     },
+     {
+      "id": "change80n59",
+      "show": "Paid 80¢. Price 59¢. How much comes back?",
+      "a": "21¢",
+      "no": {
+       "59¢": "repeats-a-number",
+       "11¢": "loses-a-ten"
+      }
+     },
+     {
+      "id": "paid80n44",
+      "show": "Price 44¢. Change 36¢. How much was paid?",
+      "a": "80¢",
+      "no": {
+       "8¢": "takes-away-instead",
+       "44¢": "repeats-a-number"
+      }
+     },
+     {
+      "id": "price80n52",
+      "show": "Paid 80¢. Change 28¢. What was the price?",
+      "a": "52¢",
+      "no": {
+       "62¢": "one-ten-too-many",
+       "$1.08": "adds-instead"
+      }
+     },
+     {
+      "id": "change100n46",
+      "show": "Paid $1. Price 46¢. How much comes back?",
+      "a": "54¢",
+      "no": {
+       "46¢": "repeats-a-number",
+       "44¢": "loses-a-ten"
+      }
+     },
+     {
+      "id": "paid80n41",
+      "show": "Price 41¢. Change 39¢. How much was paid?",
+      "a": "80¢",
+      "no": {
+       "70¢": "loses-a-ten",
+       "41¢": "repeats-a-number"
+      }
+     },
+     {
+      "id": "price60n46",
+      "show": "Paid 60¢. Change 14¢. What was the price?",
+      "a": "46¢",
+      "no": {
+       "36¢": "loses-a-ten",
+       "74¢": "adds-instead"
+      }
+     },
+     {
+      "id": "change80n52",
+      "show": "Paid 80¢. Price 52¢. How much comes back?",
+      "a": "28¢",
+      "no": {
+       "52¢": "repeats-a-number",
+       "38¢": "one-ten-too-many"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "is-it-enough-yet",
+   "can": "enough",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "enough",
+    "groups": {
+     "not": "not enough yet",
+     "just": "just right",
+     "back": "change comes back"
+    },
+    "items": [
+     {
+      "t": "Price 76¢. On the table: 2 quarters, 1 dime, 1 penny.",
+      "g": "not",
+      "e": {
+       "just": "counts-the-coins-wrongly",
+       "back": "mixes-up-price-and-payment"
+      }
+     },
+     {
+      "t": "Price 55¢. On the table: 2 quarters, 1 nickel.",
+      "g": "just",
+      "e": {
+       "not": "counts-the-coins-wrongly",
+       "back": "counts-the-coins-wrongly"
+      }
+     },
+     {
+      "t": "Price 47¢. On the table: 1 quarter, 3 dimes, 1 nickel, 2 pennies.",
+      "g": "back",
+      "e": {
+       "not": "mixes-up-price-and-payment",
+       "just": "counts-the-coins-wrongly"
+      }
+     },
+     {
+      "t": "Price 85¢. On the table: 3 quarters, 1 nickel.",
+      "g": "not",
+      "e": {
+       "just": "counts-the-coins-wrongly",
+       "back": "mixes-up-price-and-payment"
+      }
+     },
+     {
+      "t": "Price 97¢. On the table: 3 quarters, 2 dimes, 2 pennies.",
+      "g": "just",
+      "e": {
+       "not": "counts-the-coins-wrongly",
+       "back": "counts-the-coins-wrongly"
+      }
+     },
+     {
+      "t": "Price 34¢. On the table: 3 dimes, 1 nickel, 2 pennies.",
+      "g": "back",
+      "e": {
+       "not": "mixes-up-price-and-payment",
+       "just": "counts-the-coins-wrongly"
+      }
+     },
+     {
+      "t": "Price 66¢. On the table: 1 quarter, 3 dimes, 1 penny.",
+      "g": "not",
+      "e": {
+       "just": "counts-the-coins-wrongly",
+       "back": "mixes-up-price-and-payment"
+      }
+     },
+     {
+      "t": "Price 52¢. On the table: 1 quarter, 2 dimes, 1 nickel, 2 pennies.",
+      "g": "just",
+      "e": {
+       "not": "counts-the-coins-wrongly",
+       "back": "counts-the-coins-wrongly"
+      }
+     },
+     {
+      "t": "Price 28¢. On the table: 3 dimes, 2 nickels, 3 pennies.",
+      "g": "back",
+      "e": {
+       "not": "mixes-up-price-and-payment",
+       "just": "counts-the-coins-wrongly"
+      }
+     },
+     {
+      "t": "Price 42¢. On the table: 1 quarter, 1 dime, 2 pennies.",
+      "g": "not",
+      "e": {
+       "just": "counts-the-coins-wrongly",
+       "back": "mixes-up-price-and-payment"
+      }
+     },
+     {
+      "t": "Price 47¢. On the table: 1 quarter, 2 dimes, 2 pennies.",
+      "g": "just",
+      "e": {
+       "not": "counts-the-coins-wrongly",
+       "back": "counts-the-coins-wrongly"
+      }
+     },
+     {
+      "t": "Price 85¢. On the table: 3 quarters, 2 nickels, 3 pennies.",
+      "g": "back",
+      "e": {
+       "not": "mixes-up-price-and-payment",
+       "just": "counts-the-coins-wrongly"
+      }
+     },
+     {
+      "t": "Price 90¢. On the table: 3 quarters, 1 dime.",
+      "g": "not",
+      "e": {
+       "just": "counts-the-coins-wrongly",
+       "back": "mixes-up-price-and-payment"
+      }
+     },
+     {
+      "t": "Price 53¢. On the table: 2 quarters, 3 pennies.",
+      "g": "just",
+      "e": {
+       "not": "counts-the-coins-wrongly",
+       "back": "counts-the-coins-wrongly"
+      }
+     },
+     {
+      "t": "Price 26¢. On the table: 1 quarter, 3 pennies.",
+      "g": "back",
+      "e": {
+       "not": "mixes-up-price-and-payment",
+       "just": "counts-the-coins-wrongly"
+      }
+     },
+     {
+      "t": "Price 85¢. On the table: 2 quarters, 2 dimes, 2 nickels, 2 pennies.",
+      "g": "not",
+      "e": {
+       "just": "counts-the-coins-wrongly",
+       "back": "mixes-up-price-and-payment"
+      }
+     },
+     {
+      "t": "Price 51¢. On the table: 2 quarters, 1 penny.",
+      "g": "just",
+      "e": {
+       "not": "counts-the-coins-wrongly",
+       "back": "counts-the-coins-wrongly"
+      }
+     },
+     {
+      "t": "Price 31¢. On the table: 1 quarter, 1 nickel, 3 pennies.",
+      "g": "back",
+      "e": {
+       "not": "mixes-up-price-and-payment",
+       "just": "counts-the-coins-wrongly"
+      }
+     },
+     {
+      "t": "Price 47¢. On the table: 3 dimes, 2 nickels, 2 pennies.",
+      "g": "not",
+      "e": {
+       "just": "counts-the-coins-wrongly",
+       "back": "mixes-up-price-and-payment"
+      }
+     },
+     {
+      "t": "Price 32¢. On the table: 1 quarter, 1 nickel, 2 pennies.",
+      "g": "just",
+      "e": {
+       "not": "counts-the-coins-wrongly",
+       "back": "counts-the-coins-wrongly"
+      }
+     },
+     {
+      "t": "Price 86¢. On the table: 3 quarters, 1 dime, 1 nickel, 1 penny.",
+      "g": "back",
+      "e": {
+       "not": "mixes-up-price-and-payment",
+       "just": "counts-the-coins-wrongly"
+      }
+     },
+     {
+      "t": "Price 42¢. On the table: 2 dimes, 1 nickel, 2 pennies.",
+      "g": "not",
+      "e": {
+       "just": "counts-the-coins-wrongly",
+       "back": "mixes-up-price-and-payment"
+      }
+     },
+     {
+      "t": "Price 33¢. On the table: 3 dimes, 3 pennies.",
+      "g": "just",
+      "e": {
+       "not": "counts-the-coins-wrongly",
+       "back": "counts-the-coins-wrongly"
+      }
+     },
+     {
+      "t": "Price 85¢. On the table: 2 quarters, 3 dimes, 1 nickel, 3 pennies.",
+      "g": "back",
+      "e": {
+       "not": "mixes-up-price-and-payment",
+       "just": "counts-the-coins-wrongly"
+      }
+     },
+     {
+      "t": "Price 81¢. On the table: 2 quarters, 2 dimes, 1 nickel, 1 penny.",
+      "g": "not",
+      "e": {
+       "just": "counts-the-coins-wrongly",
+       "back": "mixes-up-price-and-payment"
+      }
+     },
+     {
+      "t": "Price 55¢. On the table: 1 quarter, 2 dimes, 2 nickels.",
+      "g": "just",
+      "e": {
+       "not": "counts-the-coins-wrongly",
+       "back": "counts-the-coins-wrongly"
+      }
+     },
+     {
+      "t": "Price 28¢. On the table: 2 dimes, 2 nickels, 3 pennies.",
+      "g": "back",
+      "e": {
+       "not": "mixes-up-price-and-payment",
+       "just": "counts-the-coins-wrongly"
+      }
+     },
+     {
+      "t": "Price 88¢. On the table: 3 quarters, 1 nickel, 3 pennies.",
+      "g": "not",
+      "e": {
+       "just": "counts-the-coins-wrongly",
+       "back": "mixes-up-price-and-payment"
+      }
+     },
+     {
+      "t": "Price 30¢. On the table: 2 dimes, 2 nickels.",
+      "g": "just",
+      "e": {
+       "not": "counts-the-coins-wrongly",
+       "back": "counts-the-coins-wrongly"
+      }
+     },
+     {
+      "t": "Price 66¢. On the table: 3 quarters, 1 nickel, 1 penny.",
+      "g": "back",
+      "e": {
+       "not": "mixes-up-price-and-payment",
+       "just": "counts-the-coins-wrongly"
+      }
+     },
+     {
+      "t": "Price 69¢. On the table: 1 quarter, 3 dimes, 2 nickels, 1 penny.",
+      "g": "not",
+      "e": {
+       "just": "counts-the-coins-wrongly",
+       "back": "mixes-up-price-and-payment"
+      }
+     },
+     {
+      "t": "Price 31¢. On the table: 1 quarter, 1 nickel, 1 penny.",
+      "g": "just",
+      "e": {
+       "not": "counts-the-coins-wrongly",
+       "back": "counts-the-coins-wrongly"
+      }
+     },
+     {
+      "t": "Price 53¢. On the table: 2 quarters, 1 nickel, 1 penny.",
+      "g": "back",
+      "e": {
+       "not": "mixes-up-price-and-payment",
+       "just": "counts-the-coins-wrongly"
+      }
+     },
+     {
+      "t": "Price 76¢. On the table: 2 quarters, 2 dimes, 1 penny.",
+      "g": "not",
+      "e": {
+       "just": "counts-the-coins-wrongly",
+       "back": "mixes-up-price-and-payment"
+      }
+     },
+     {
+      "t": "Price 78¢. On the table: 3 quarters, 3 pennies.",
+      "g": "just",
+      "e": {
+       "not": "counts-the-coins-wrongly",
+       "back": "counts-the-coins-wrongly"
+      }
+     },
+     {
+      "t": "Price 51¢. On the table: 2 quarters, 3 pennies.",
+      "g": "back",
+      "e": {
+       "not": "mixes-up-price-and-payment",
+       "just": "counts-the-coins-wrongly"
+      }
+     },
+     {
+      "t": "Price 68¢. On the table: 1 quarter, 2 dimes, 1 nickel, 3 pennies.",
+      "g": "not",
+      "e": {
+       "just": "counts-the-coins-wrongly",
+       "back": "mixes-up-price-and-payment"
+      }
+     },
+     {
+      "t": "Price 76¢. On the table: 3 quarters, 1 penny.",
+      "g": "just",
+      "e": {
+       "not": "counts-the-coins-wrongly",
+       "back": "counts-the-coins-wrongly"
+      }
+     },
+     {
+      "t": "Price 23¢. On the table: 1 quarter, 1 dime, 3 pennies.",
+      "g": "back",
+      "e": {
+       "not": "mixes-up-price-and-payment",
+       "just": "counts-the-coins-wrongly"
+      }
+     },
+     {
+      "t": "Price 91¢. On the table: 3 quarters, 1 dime, 3 pennies.",
+      "g": "not",
+      "e": {
+       "just": "counts-the-coins-wrongly",
+       "back": "mixes-up-price-and-payment"
+      }
+     },
+     {
+      "t": "Price 38¢. On the table: 1 quarter, 2 nickels, 3 pennies.",
+      "g": "just",
+      "e": {
+       "not": "counts-the-coins-wrongly",
+       "back": "counts-the-coins-wrongly"
+      }
+     },
+     {
+      "t": "Price 42¢. On the table: 2 quarters, 2 pennies.",
+      "g": "back",
+      "e": {
+       "not": "mixes-up-price-and-payment",
+       "just": "counts-the-coins-wrongly"
+      }
+     },
+     {
+      "t": "Price 72¢. On the table: 2 quarters, 2 nickels, 2 pennies.",
+      "g": "not",
+      "e": {
+       "just": "counts-the-coins-wrongly",
+       "back": "mixes-up-price-and-payment"
+      }
+     },
+     {
+      "t": "Price 91¢. On the table: 2 quarters, 3 dimes, 2 nickels, 1 penny.",
+      "g": "just",
+      "e": {
+       "not": "counts-the-coins-wrongly",
+       "back": "counts-the-coins-wrongly"
+      }
+     },
+     {
+      "t": "Price 96¢. On the table: 3 quarters, 1 dime, 2 nickels, 3 pennies.",
+      "g": "back",
+      "e": {
+       "not": "mixes-up-price-and-payment",
+       "just": "counts-the-coins-wrongly"
+      }
+     },
+     {
+      "t": "Price 37¢. On the table: 2 dimes, 1 nickel, 2 pennies.",
+      "g": "not",
+      "e": {
+       "just": "counts-the-coins-wrongly",
+       "back": "mixes-up-price-and-payment"
+      }
+     },
+     {
+      "t": "Price 85¢. On the table: 3 quarters, 2 nickels.",
+      "g": "just",
+      "e": {
+       "not": "counts-the-coins-wrongly",
+       "back": "counts-the-coins-wrongly"
+      }
+     },
+     {
+      "t": "Price 80¢. On the table: 2 quarters, 2 dimes, 2 nickels, 3 pennies.",
+      "g": "back",
+      "e": {
+       "not": "mixes-up-price-and-payment",
+       "just": "counts-the-coins-wrongly"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-seller-makes-a-slip",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": 35,
+      "q": 50,
+      "y": "2 quarters",
+      "g": 35,
+      "a": 15,
+      "v": "20¢ too much: the seller gave back the price"
+     },
+     {
+      "p": 28,
+      "q": 50,
+      "y": "2 quarters",
+      "g": 32,
+      "a": 22,
+      "v": "10¢ too much: 28 and 32 make 60, not 50"
+     },
+     {
+      "p": 42,
+      "q": 75,
+      "y": "3 quarters",
+      "g": 23,
+      "a": 33,
+      "v": "10¢ too little: 42 and 23 make only 65"
+     },
+     {
+      "p": 45,
+      "q": 60,
+      "y": "2 quarters and 1 dime",
+      "g": 15,
+      "a": 15,
+      "v": "nothing: the change is right"
+     }
+    ]
+   },
+   "materials": "coins, or paper rounds with 25¢, 10¢, 5¢ and 1¢ written on them",
+   "setup": "play shop: your child buys, you sell | the thing costs {p}¢ | your child pays with {y}, that is {q}¢",
+   "ask": "you give back {g}¢ and say so aloud | your child checks before leaving the shop | if something is wrong, your child says it kindly and shows it with price and change | ask: how can you be sure? | then change places | answer: {a}¢ is right | what went wrong: {v}",
+   "watch": [
+    {
+     "see": "takes the coins and goes",
+     "means": "may trust the seller, or not know how to check",
+     "next": "ask: price and change together, what should it be?"
+    },
+    {
+     "see": "sees that too much came back and says so",
+     "means": "checks both ways",
+     "next": "ask: who would have lost money?"
+    },
+    {
+     "see": "says it is wrong, but not by how much",
+     "means": "may feel it and not know how to show it",
+     "next": "count up from the price together"
+    },
+    {
+     "see": "finds a slip where there is none",
+     "means": "may expect one each time",
+     "next": "lay price and change side by side and count"
+    }
+   ],
+   "safety": "coins: choking risk for a child under 3 or one who mouths things; count them out and back in, wash hands after | a swallowed coin, or maybe swallowed: call a doctor at once, also when child seems fine | it could have been a button battery: emergency room at once | trouble breathing, or cannot cough or talk: call 911 at once"
+  },
+  {
+   "id": "what-is-in-the-cash-box",
+   "can": "box",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": 100,
+      "b": "price 28¢, paid 50¢; price 45¢, paid 100¢; price 12¢, paid 20¢",
+      "c": "22¢, 55¢, 8¢",
+      "e": 185,
+      "sum": "28 + 45 + 12 = 85"
+     },
+     {
+      "s": 100,
+      "b": "price 35¢, paid 50¢; price 60¢, paid 75¢; price 25¢, paid 25¢",
+      "c": "15¢, 15¢, 0¢",
+      "e": 220,
+      "sum": "35 + 60 + 25 = 120"
+     },
+     {
+      "s": 200,
+      "b": "price 63¢, paid 100¢; price 18¢, paid 25¢; price 40¢, paid 50¢",
+      "c": "37¢, 7¢, 10¢",
+      "e": 321,
+      "sum": "63 + 18 + 40 = 121"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a made-up shop has {s}¢ in the cash box in the morning | three people buy something: {b}",
+   "ask": "your child gives each one the right change and writes what is in the box after each buyer | ask: how much is in it at the end? | then: how much more is that than in the morning? where does that number come from? | ask: could you have known it without all the change? | answer: change: {c} | at the end {e}¢ | the three prices: {sum}¢ more",
+   "watch": [
+    {
+     "see": "adds what the buyers paid and forgets the change",
+     "means": "may see only what comes in",
+     "next": "play one buyer: what goes back out of the box?"
+    },
+    {
+     "see": "takes the prices away from the box",
+     "means": "may think as a buyer",
+     "next": "ask: does the shop get the price or give it?"
+    },
+    {
+     "see": "sees that the box grows by just the prices",
+     "means": "has found the point",
+     "next": "ask: does it matter whether someone pays with $1 or with the exact coins?"
+    },
+    {
+     "see": "loses track after the second buyer",
+     "means": "three steps are a lot",
+     "next": "make a small table: before, price, after"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "change from one or two dollars, coins for the change": "making-change-simple",
+  "stories in which you choose the sum": "money-word-problems",
+  "is the change right; giving a little more": "making-change-2nd"
+ },
+ "sources": [
+  "https://moneyinstructor.com/teaching/money-math/make-change-lesson-plan/"
+ ]
+}

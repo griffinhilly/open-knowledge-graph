@@ -25,61 +25,81 @@ status: validated
 # Basic Mark-Making and Line Control
 
 ## Core Idea
-Every line you make is a decision about pressure, direction, speed, and tool angle. Controlling line quality—varying weight, softness, and continuity—lets you suggest form, movement, and emotion without full rendering. Clean, intentional marks build confidence and create visual rhythm; shaky, uncertain marks communicate hesitation.
+Line control means that a line does what you had in mind. You can change how hard you press, how fast you go, where you go, and how much of you moves. Press more and the line gets darker. Move your whole arm and it can get long and smooth. A wobbly line is not wrong. It can be just what your picture needs.
 
 ## How It's Best Learned
-Practice sustained directional lines at different angles and speeds. Experiment with pressure modulation—light, medium, heavy—on the same line. Make deliberate marks that taper, change weight, or reverse direction.
+Tape down a big sheet. Make two dots far apart, look at the second one and draw to it in one go. Do it from your fingers only, then from your whole arm. Which one gets there more easily?
+
+Draw a line that begins light, gets dark and ends light. Draw the same curve slowly, then quickly, and compare. Choose the line that you like and use it in a picture. You may use light lines while you search, and a firm one when you know. Both are good.
+
+You can hold the pencil in a hand, between your toes, in your mouth or in a holder. Thick crayons and big sheets are fine, and nobody judges how beautiful it is. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.
+
+If you are stuck, draw it in the air a few times first.
 
 ## Common Misconceptions
-- Fine lines are always better than bold ones; each serves different purposes.
-- Drawing ability means never making a wrong mark; good artists embrace evidence and build on it.
-- You must draw lightly first to erase later; deliberate marks establish intention.
+- Thin lines are better than thick ones. Each has its job.
+- Whoever draws well never makes a wrong line. They draw another one beside it, or use it.
+- Long lines come from the fingers. Your arm gets further. For tiny marks your fingers are better.
+- One must always draw lightly first, or never. Draw lightly while you search, and firmly when you know what you want.
+- A trembling line is ugly. For bark, fur or water it can be the best.
 
 ## Questions
 
 ```yaml
-- question: "A student trying to draw a long smooth curve across the page keeps producing short, scratchy strokes and has to lift their hand repeatedly to reposition. What is the most likely cause?"
+- question: "You want a long smooth curve across the page, but it comes out in short, scratchy bits. What is worth trying first?"
   type: multiple-choice
   options:
-    - "They need to press harder to maintain a continuous line across the full length"
-    - "They are using a writing grip (wrist-locked, fingers near the tip) instead of drawing from the shoulder with a more open grip"
-    - "They should draw faster so the strokes connect before the hand repositions"
-    - "They are using the wrong type of paper for this kind of line"
+    - "Press harder from beginning to end"
+    - "Move your whole arm when you draw it"
+    - "Take another kind of paper, one that is smoother"
+    - "Draw each of the short bits a little faster"
   answer: 1
-  explanation: "The writing grip locks the wrist and limits range of motion to a few centimeters. Long, smooth curves require a larger joint — the shoulder or elbow — which can travel the full arc of the page without repositioning. Switching to an overhand grip (pencil resting across the palm, drawing from the shoulder) dramatically increases stroke length and smoothness. The wrist grip is well-suited to small, detailed marks, but not to sweeping lines."
+  explanation: "Fingers and wrist reach only a short way. The arm, or the whole upper body, can sweep across the sheet."
 
-- question: "An artist draws a single stroke that starts very lightly, swells to full dark pressure in the middle, then tapers back to light at the end. What does this variation most directly create?"
+- question: "A line begins light, gets dark in the middle and ends light. How is that done?"
   type: multiple-choice
   options:
-    - "A sense of three-dimensional form, weight, or volume — as if the edge curves away or presses against a surface"
-    - "A thicker line that covers more area on the page"
-    - "A shadow effect along one side of the line"
-    - "Decorative interest with no specific expressive meaning"
-  answer: 0
-  explanation: "Pressure modulation — varying pressure within a single stroke — is how a line can suggest three-dimensional form. The swelling and tapering mimics how an edge catches and loses light, or how an object presses against and lifts from a surface. This is not merely decorative; it is a core technique for implying volume and space using a single mark."
+    - "By going slower and slower"
+    - "By changing the pressure on the way"
+    - "By taking a second pencil for the middle part"
+    - "By drawing the whole line twice"
+  answer: 1
+  explanation: "More weight makes it darker and often wider. Such a line can look round, like the side of an apple."
 
-- question: "Drawing from the shoulder rather than from the wrist generally produces smoother, longer lines."
+- question: "For a long, sweeping line a big movement often works better than a small one."
   type: true-false
   answer: true
-  explanation: "The shoulder has the widest range of motion of any joint involved in drawing. When you draw from the shoulder, the arm can sweep long arcs without repositioning. The wrist is a tight joint suited to small, controlled movements and detail work. For long, flowing lines, shoulder-led strokes eliminate the interruptions and direction changes caused by repeated wrist resets."
+  explanation: "The whole arm, or the upper body, reaches further than fingers. For tiny marks it is the other way round."
 
-- question: "The safest approach to mark-making is always to draw very lightly first so you can erase and correct before committing to a final mark."
+- question: "You must always draw lightly first and only then firmly."
   type: true-false
   answer: false
-  explanation: "While preliminary light marks are occasionally useful for complex compositions, treating all drawing as tentative creates timid, uncertain lines that communicate hesitation. Deliberate, confident marks — even if occasionally wrong — establish intention and build expressive power. The skill to develop is forming intention before the mark, not treating every stroke as a provisional mistake. Good artists embrace and build on marks rather than habitually hedging every line."
+  explanation: "Light lines help while you search for the shape. When you know what you want, you can begin with a firm line. Both are good ways."
 
-- question: "How does varying pressure along a single drawing stroke affect what that line communicates?"
+- question: "How can you make a line look heavy in one place and light in another?"
   type: short-answer
-  answer: "Pressure variation changes the line's weight and darkness within one stroke, creating a sense of volume, movement, or emphasis. A stroke that swells and tapers can suggest a three-dimensional form turning in space, a shadow edge, or the feeling of an object pressing against a surface."
-  explanation: "A uniform line records a path. A line with varying pressure records a gesture — it tells the viewer where force was applied, where a form turns, where light falls. This is the difference between a technical diagram (which shows shape) and an expressive drawing (which conveys weight, depth, and energy). Pressure modulation is one of the primary tools for making a flat mark feel three-dimensional and alive."
+  answer: "Press harder where it should be heavy and less where it should be light."
+  explanation: "More pressure leaves more color. You can also go over a place twice or use the side of the crayon."
 ```
 
 ## Explainer
 
-You've already explored mark-making fundamentals — understanding that every tool leaves a characteristic trace and that marks carry expressive qualities. You've also learned about the properties of different drawing tools, papers, and substrates. Now we focus on the physical skill of **line control**: making the marks you intend to make, consistently and confidently, so that your hand executes what your eye and mind have decided.
+A line is the track of a movement. Change the movement, and the line changes.
 
-Line control begins with how you hold your tool. Most beginners grip a pencil the way they grip a pen for writing — fingers close to the tip, wrist locked, moving from the fingers alone. This produces short, scratchy strokes with limited range. For drawing, experiment with an **overhand grip** (pencil resting across the palm, guided by thumb and fingers from above) and drawing from the shoulder and elbow rather than the wrist. The shoulder joint has the widest range of motion and produces the smoothest long lines; the wrist is better suited for small, precise marks and details. Matching grip and joint to the kind of mark you need is the first step toward control.
+First, there is how hard you press. A soft touch gives a pale line, and a firm one gives a dark line. You can change on the way.
 
-**Pressure modulation** is where line quality really lives. A single continuous stroke can start whisper-light, swell to full darkness, and taper back to nothing — and that variation alone can suggest a form turning in space, a shadow edge, or the weight of an object pressing against a surface. Practice drawing lines that transition smoothly from light to heavy pressure in one stroke. Then practice the reverse. Then try abrupt transitions — a sharp shift from light to dark creates a different feeling than a gradual one. These are not just exercises; they are the vocabulary you'll use in every drawing.
+Next, there is how fast you go. A quick line often looks smooth or wild. A slow one often looks careful. Neither is better.
 
-Speed matters too. A slow, deliberate line tends to be more controlled but can look stiff; a fast, confident stroke has energy and life but requires practice to place accurately. The goal is not to choose one speed but to have access to the full range. Try drawing the same curve five times, each at a different speed, and notice how the character of the line changes. Over time, you develop the ability to match line speed to intent — slow for careful contours, fast for gestural energy — and that range is what separates a drawing that feels alive from one that feels labored.
+Then there is how much of you moves. Use your fingers for eyelashes. Use your whole arm for a rainbow.
+
+Think about where you look, too. For a long line, look at the place where you want to arrive.
+
+How you hold your pencil matters. Hold it near the point for small marks. For big ones, hold it further back and more loosely.
+
+Light or firm? Draw lightly while you search for the shape. Draw firmly when you know what you want.
+
+Now play. Draw the same curve five times, and each time change one thing. Then ask yourself: which one is a snake? Which one is a hill? Which one is a crack in a cup?
+
+A line that went another way is not lost. Draw a second one beside it, or let it become something.
+
+You can hold the pencil in a hand, between your toes, in your mouth or in a holder. Thick crayons and big sheets are fine. Nobody judges how beautiful it is.

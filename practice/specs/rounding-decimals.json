@@ -1,0 +1,1065 @@
+{
+ "topic": "rounding-decimals",
+ "understand": {
+  "nearest": "rounding to a tenth finds the closest tenth",
+  "look": "the next digit to the right tells which one is closer; just in the middle, 5, we agree to go up",
+  "once": "round once, from the number itself: 2.449 is closer to 2.4 than to 2.5",
+  "keep": "6.95 to the nearest tenth is 7.0; the zero shows how exact it is",
+  "use": "how far to round depends on what you need"
+ },
+ "can": {
+  "round": {
+   "claim": "recognize",
+   "does": "rounds to the nearest whole number, tenth or hundredth"
+  },
+  "back": {
+   "claim": "recognize",
+   "does": "finds a number that rounds to a given one"
+  },
+  "zoom": {
+   "claim": "explain",
+   "does": "shows on a line why rounding twice goes wrong"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "chooses how exact an answer must be"
+  }
+ },
+ "errors": {
+  "one-off": {
+   "looks": "goes up one step too far: 5.66 becomes 7",
+   "suggests": "may go up twice, or start from the wrong neighbor",
+   "next": "ask: between which two does it lie?"
+  },
+  "cuts-it-off": {
+   "looks": "drops the digits behind",
+   "suggests": "may cut instead of looking for the closest one",
+   "next": "ask: between which two does it lie? which one is closer?"
+  },
+  "goes-up-without-need": {
+   "looks": "goes up though the lower one is closer",
+   "suggests": "may think that rounding always goes up",
+   "next": "ask: between which two does it lie? which one is closer?"
+  },
+  "goes-one-down": {
+   "looks": "takes one away though the digit should stay",
+   "suggests": "may take rounding down for making the digit smaller",
+   "next": "ask: is your number as close as the one with the digit left alone?"
+  },
+  "rounds-twice": {
+   "looks": "rounds 2.449 to 2.45 and then to 2.5",
+   "suggests": "may start at the last digit and work forward",
+   "next": "mark 2.4, 2.449 and 2.5 on a line"
+  },
+  "rounds-to-another-place": {
+   "looks": "rounds right, but to another place",
+   "suggests": "may mix up tenths and hundredths, or whole numbers",
+   "next": "underline the place that was asked for"
+  },
+  "takes-a-far-one": {
+   "looks": "takes a number that is a whole step away",
+   "suggests": "may look at one digit that fits",
+   "next": "put all on a line: which one is closest?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "round-it",
+   "can": "round",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "near",
+    "items": [
+     {
+      "id": "whole",
+      "show": "7.27",
+      "a": "7",
+      "no": {
+       "8": "goes-up-without-need",
+       "7.3": "rounds-to-another-place"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "5.66",
+      "a": "6",
+      "no": {
+       "7": "one-off",
+       "5.7": "rounds-to-another-place"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "2.74",
+      "a": "3",
+      "no": {
+       "2": "cuts-it-off",
+       "2.7": "rounds-to-another-place"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "4.26",
+      "a": "4",
+      "no": {
+       "3": "goes-one-down",
+       "4.3": "rounds-to-another-place"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "12.8",
+      "a": "13",
+      "no": {
+       "12": "cuts-it-off",
+       "14": "one-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "12.85",
+      "a": "13",
+      "no": {
+       "12": "cuts-it-off",
+       "12.9": "rounds-to-another-place"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "13.609",
+      "a": "14",
+      "no": {
+       "13": "cuts-it-off",
+       "13.6": "rounds-to-another-place"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "15.151",
+      "a": "15",
+      "no": {
+       "16": "goes-up-without-need",
+       "15.2": "rounds-to-another-place"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "3.6",
+      "a": "4",
+      "no": {
+       "3": "cuts-it-off",
+       "5": "one-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "8.23",
+      "a": "8",
+      "no": {
+       "9": "goes-up-without-need",
+       "8.2": "rounds-to-another-place"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "6.346",
+      "a": "6",
+      "no": {
+       "7": "goes-up-without-need",
+       "6.3": "rounds-to-another-place"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "6.09",
+      "a": "6",
+      "no": {
+       "5": "goes-one-down",
+       "7": "goes-up-without-need"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "3.4",
+      "a": "3",
+      "no": {
+       "2": "goes-one-down",
+       "4": "goes-up-without-need"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "15.112",
+      "a": "15",
+      "no": {
+       "16": "goes-up-without-need",
+       "15.1": "rounds-to-another-place"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "7.505",
+      "a": "7.5",
+      "no": {
+       "8": "rounds-to-another-place",
+       "7.6": "goes-up-without-need"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "9.799",
+      "a": "9.8",
+      "no": {
+       "10": "rounds-to-another-place",
+       "9.7": "cuts-it-off"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "6.602",
+      "a": "6.6",
+      "no": {
+       "6.7": "goes-up-without-need",
+       "6.5": "goes-one-down"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "15.589",
+      "a": "15.6",
+      "no": {
+       "15.5": "cuts-it-off",
+       "15.59": "rounds-to-another-place"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "2.175",
+      "a": "2.2",
+      "no": {
+       "2.1": "cuts-it-off",
+       "2.18": "rounds-to-another-place"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "5.25",
+      "a": "5.3",
+      "no": {
+       "5.2": "cuts-it-off",
+       "5.4": "one-off"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "9.29",
+      "a": "9.3",
+      "no": {
+       "9": "rounds-to-another-place",
+       "9.2": "cuts-it-off"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "5.11",
+      "a": "5.1",
+      "no": {
+       "5.2": "goes-up-without-need",
+       "5.0": "goes-one-down"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "1.231",
+      "a": "1.2",
+      "no": {
+       "1.3": "goes-up-without-need",
+       "1.23": "rounds-to-another-place"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "9.44",
+      "a": "9.4",
+      "no": {
+       "9": "rounds-to-another-place",
+       "9.3": "goes-one-down"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "15.607",
+      "a": "15.6",
+      "no": {
+       "16": "rounds-to-another-place",
+       "15.7": "goes-up-without-need"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "15.803",
+      "a": "15.8",
+      "no": {
+       "16": "rounds-to-another-place",
+       "15.9": "goes-up-without-need"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "6.61",
+      "a": "6.6",
+      "no": {
+       "6.7": "goes-up-without-need",
+       "6.5": "goes-one-down"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "5.282",
+      "a": "5.3",
+      "no": {
+       "5.2": "cuts-it-off",
+       "5.28": "rounds-to-another-place"
+      }
+     },
+     {
+      "id": "hundredth",
+      "show": "2.526",
+      "a": "2.53",
+      "no": {
+       "3": "rounds-to-another-place",
+       "2.54": "one-off"
+      }
+     },
+     {
+      "id": "hundredth",
+      "show": "12.482",
+      "a": "12.48",
+      "no": {
+       "12.49": "goes-up-without-need",
+       "12.47": "goes-one-down"
+      }
+     },
+     {
+      "id": "hundredth",
+      "show": "6.381",
+      "a": "6.38",
+      "no": {
+       "6": "rounds-to-another-place",
+       "6.37": "goes-one-down"
+      }
+     },
+     {
+      "id": "hundredth",
+      "show": "5.192",
+      "a": "5.19",
+      "no": {
+       "5": "rounds-to-another-place",
+       "5.20": "goes-up-without-need"
+      }
+     },
+     {
+      "id": "hundredth",
+      "show": "6.727",
+      "a": "6.73",
+      "no": {
+       "6.72": "cuts-it-off",
+       "6.7": "rounds-to-another-place"
+      }
+     },
+     {
+      "id": "hundredth",
+      "show": "7.847",
+      "a": "7.85",
+      "no": {
+       "8": "rounds-to-another-place",
+       "7.86": "one-off"
+      }
+     },
+     {
+      "id": "hundredth",
+      "show": "2.197",
+      "a": "2.20",
+      "no": {
+       "2": "rounds-to-another-place",
+       "2.19": "cuts-it-off"
+      }
+     },
+     {
+      "id": "hundredth",
+      "show": "4.028",
+      "a": "4.03",
+      "no": {
+       "4": "rounds-to-another-place",
+       "4.04": "one-off"
+      }
+     },
+     {
+      "id": "hundredth",
+      "show": "3.127",
+      "a": "3.13",
+      "no": {
+       "3.12": "cuts-it-off",
+       "3.1": "rounds-to-another-place"
+      }
+     },
+     {
+      "id": "hundredth",
+      "show": "13.443",
+      "a": "13.44",
+      "no": {
+       "13.45": "goes-up-without-need",
+       "13.43": "goes-one-down"
+      }
+     },
+     {
+      "id": "hundredth",
+      "show": "13.282",
+      "a": "13.28",
+      "no": {
+       "13.29": "goes-up-without-need",
+       "13.3": "rounds-to-another-place"
+      }
+     },
+     {
+      "id": "hundredth",
+      "show": "14.994",
+      "a": "14.99",
+      "no": {
+       "15.00": "goes-up-without-need",
+       "14.98": "goes-one-down"
+      }
+     },
+     {
+      "id": "hundredth",
+      "show": "8.747",
+      "a": "8.75",
+      "no": {
+       "9": "rounds-to-another-place",
+       "8.76": "one-off"
+      }
+     },
+     {
+      "id": "hundredth",
+      "show": "7.582",
+      "a": "7.58",
+      "no": {
+       "7.59": "goes-up-without-need",
+       "7.6": "rounds-to-another-place"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "2.449",
+      "a": "2.4",
+      "no": {
+       "2.5": "rounds-twice",
+       "2.45": "rounds-to-another-place"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "7.346",
+      "a": "7.3",
+      "no": {
+       "7.4": "rounds-twice",
+       "7.2": "goes-one-down"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "5.148",
+      "a": "5.1",
+      "no": {
+       "5.2": "rounds-twice",
+       "5.15": "rounds-to-another-place"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "9.047",
+      "a": "9.0",
+      "no": {
+       "9.1": "rounds-twice",
+       "9.05": "rounds-to-another-place"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "3.48",
+      "a": "3",
+      "no": {
+       "2": "goes-one-down",
+       "4": "rounds-twice"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "8.46",
+      "a": "8",
+      "no": {
+       "7": "goes-one-down",
+       "9": "rounds-twice"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "6.495",
+      "a": "6",
+      "no": {
+       "7": "rounds-twice",
+       "6.5": "rounds-to-another-place"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-number-was-it",
+   "can": "back",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "from",
+    "items": [
+     {
+      "id": "whole",
+      "show": "27",
+      "a": "27.28",
+      "no": {
+       "27.94": "cuts-it-off",
+       "28.09": "takes-a-far-one"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "29",
+      "a": "28.92",
+      "no": {
+       "29.94": "cuts-it-off",
+       "27.92": "takes-a-far-one"
+      }
+     },
+     {
+      "id": "hundredth",
+      "show": "0.27",
+      "a": "0.2734",
+      "no": {
+       "0.264": "goes-up-without-need",
+       "0.2589": "takes-a-far-one"
+      }
+     },
+     {
+      "id": "hundredth",
+      "show": "0.74",
+      "a": "0.7408",
+      "no": {
+       "0.7481": "cuts-it-off",
+       "0.734": "goes-up-without-need"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "1.4",
+      "a": "1.421",
+      "no": {
+       "1.326": "goes-up-without-need",
+       "1.263": "takes-a-far-one"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "8.3",
+      "a": "8.26",
+      "no": {
+       "8.36": "cuts-it-off",
+       "8.434": "takes-a-far-one"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "4.1",
+      "a": "4.138",
+      "no": {
+       "4.173": "cuts-it-off",
+       "3.995": "takes-a-far-one"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "6.5",
+      "a": "6.544",
+      "no": {
+       "6.55": "cuts-it-off",
+       "6.644": "takes-a-far-one"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "20",
+      "a": "20.28",
+      "no": {
+       "19.33": "goes-up-without-need",
+       "18.92": "takes-a-far-one"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "8.2",
+      "a": "8.204",
+      "no": {
+       "8.34": "takes-a-far-one",
+       "8.112": "goes-up-without-need"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "24",
+      "a": "23.82",
+      "no": {
+       "24.85": "cuts-it-off",
+       "25.44": "takes-a-far-one"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "5.0",
+      "a": "5.044",
+      "no": {
+       "4.925": "goes-up-without-need",
+       "4.89": "takes-a-far-one"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "4.7",
+      "a": "4.742",
+      "no": {
+       "4.829": "takes-a-far-one",
+       "4.621": "goes-up-without-need"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "7.7",
+      "a": "7.744",
+      "no": {
+       "7.618": "goes-up-without-need",
+       "7.582": "takes-a-far-one"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "8.1",
+      "a": "8.118",
+      "no": {
+       "8.175": "cuts-it-off",
+       "8.215": "takes-a-far-one"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "2.0",
+      "a": "1.962",
+      "no": {
+       "2.112": "takes-a-far-one",
+       "1.946": "goes-up-without-need"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "6.6",
+      "a": "6.632",
+      "no": {
+       "6.52": "goes-up-without-need",
+       "6.493": "takes-a-far-one"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "21",
+      "a": "21.2",
+      "no": {
+       "21.58": "cuts-it-off",
+       "22.09": "takes-a-far-one"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "2.4",
+      "a": "2.403",
+      "no": {
+       "2.462": "cuts-it-off",
+       "2.533": "takes-a-far-one"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "5",
+      "a": "4.85",
+      "no": {
+       "5.81": "cuts-it-off",
+       "4.46": "goes-up-without-need"
+      }
+     },
+     {
+      "id": "hundredth",
+      "show": "0.62",
+      "a": "0.619",
+      "no": {
+       "0.612": "goes-up-without-need",
+       "0.6081": "takes-a-far-one"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "17",
+      "a": "17.11",
+      "no": {
+       "18.44": "takes-a-far-one",
+       "16.16": "goes-up-without-need"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "7.3",
+      "a": "7.267",
+      "no": {
+       "7.383": "cuts-it-off",
+       "7.445": "takes-a-far-one"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "4.8",
+      "a": "4.773",
+      "no": {
+       "4.732": "goes-up-without-need",
+       "4.667": "takes-a-far-one"
+      }
+     },
+     {
+      "id": "hundredth",
+      "show": "0.55",
+      "a": "0.554",
+      "no": {
+       "0.5571": "cuts-it-off",
+       "0.536": "takes-a-far-one"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "3.7",
+      "a": "3.721",
+      "no": {
+       "3.759": "cuts-it-off",
+       "3.824": "takes-a-far-one"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "7.6",
+      "a": "7.631",
+      "no": {
+       "7.537": "goes-up-without-need",
+       "7.479": "takes-a-far-one"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "3.8",
+      "a": "3.809",
+      "no": {
+       "3.736": "goes-up-without-need",
+       "3.679": "takes-a-far-one"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "13",
+      "a": "13.02",
+      "no": {
+       "13.63": "cuts-it-off",
+       "12.11": "goes-up-without-need"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "4.3",
+      "a": "4.261",
+      "no": {
+       "4.387": "cuts-it-off",
+       "4.44": "takes-a-far-one"
+      }
+     },
+     {
+      "id": "hundredth",
+      "show": "0.17",
+      "a": "0.1719",
+      "no": {
+       "0.1782": "cuts-it-off",
+       "0.1632": "goes-up-without-need"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "6.4",
+      "a": "6.438",
+      "no": {
+       "6.349": "goes-up-without-need",
+       "6.26": "takes-a-far-one"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "28",
+      "a": "28.08",
+      "no": {
+       "28.84": "cuts-it-off",
+       "29.1": "takes-a-far-one"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "7.1",
+      "a": "7.064",
+      "no": {
+       "7.159": "cuts-it-off",
+       "6.991": "takes-a-far-one"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "22",
+      "a": "21.77",
+      "no": {
+       "21.19": "goes-up-without-need",
+       "20.73": "takes-a-far-one"
+      }
+     },
+     {
+      "id": "hundredth",
+      "show": "0.42",
+      "a": "0.4186",
+      "no": {
+       "0.4262": "cuts-it-off",
+       "0.4339": "takes-a-far-one"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "6.9",
+      "a": "6.904",
+      "no": {
+       "6.812": "goes-up-without-need",
+       "6.761": "takes-a-far-one"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "23",
+      "a": "23.02",
+      "no": {
+       "23.86": "cuts-it-off",
+       "21.59": "takes-a-far-one"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "30",
+      "a": "29.84",
+      "no": {
+       "30.81": "cuts-it-off",
+       "31.25": "takes-a-far-one"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "1.5",
+      "a": "1.51",
+      "no": {
+       "1.577": "cuts-it-off",
+       "1.642": "takes-a-far-one"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "zoom-in-on-the-line",
+   "can": "zoom",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "2.449",
+      "lo": "2.4",
+      "hi": "2.5",
+      "m": "2.45",
+      "w": "2.4",
+      "f": "2.35"
+     },
+     {
+      "x": "5.349",
+      "lo": "5.3",
+      "hi": "5.4",
+      "m": "5.35",
+      "w": "5.3",
+      "f": "5.25"
+     },
+     {
+      "x": "0.751",
+      "lo": "0.7",
+      "hi": "0.8",
+      "m": "0.75",
+      "w": "0.8",
+      "f": "0.65"
+     },
+     {
+      "x": "3.05",
+      "lo": "3.0",
+      "hi": "3.1",
+      "m": "3.05",
+      "w": "3.1; it is just in the middle, and we agree to go up",
+      "f": "2.95"
+     },
+     {
+      "x": "6.97",
+      "lo": "6.9",
+      "hi": "7.0",
+      "m": "6.95",
+      "w": "7.0",
+      "f": "6.85"
+     }
+    ]
+   },
+   "materials": "paper and pencil | ruler",
+   "setup": "draw a line 10 cm long; write {lo} at the left end and {hi} at the right end",
+   "ask": "say: every centimeter is one hundredth. Where is the middle, and what is it called? | then: where does {x} lie? which end is closer? | answer: the middle is {m}; {x} rounds to {w} | then: somebody rounded in two steps, first to hundredths and then to tenths. When does that go wrong? | answer: when the number lies just before the middle, such as 2.449: the first step carries it to the middle",
+   "watch": [
+    {
+     "see": "places it by the hundredths and thousandths and picks the closer end",
+     "means": "may see rounding as closest",
+     "next": "ask: what is the smallest number that rounds up to {lo}? it is {f}"
+    },
+    {
+     "see": "uses the rule: next digit 5 or more, go up",
+     "means": "right",
+     "next": "ask: why does that digit know it?"
+    },
+    {
+     "see": "rounds in two steps",
+     "means": "a well-known trap",
+     "next": "look at 2.449: in two steps it becomes 2.45 and then 2.5; but does it lie past the middle between 2.4 and 2.5?"
+    },
+    {
+     "see": "thinks that just in the middle could go either way",
+     "means": "true: going up is an agreement",
+     "next": "ask: why is it good that all do the same?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "how-exact-must-it-be",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "gas costs $3.459 for one gallon, and you buy 1 gallon",
+      "a": "to the nearest cent, $3.46",
+      "b": "a bill counts in whole cents"
+     },
+     {
+      "w": "a shelf must fit into a gap of 80.26 cm, and somebody says: about 80.3",
+      "a": "not up: 80.3 would not fit; a little less, 80.2 or 80.0",
+      "b": "here closest is not safest"
+     },
+     {
+      "w": "a runner needs 12.847 seconds, the next one 12.853",
+      "a": "not at all: to hundredths both look the same, 12.85",
+      "b": "rounding hides who won"
+     },
+     {
+      "w": "a pencil is 17.36 cm long and you tell a friend",
+      "a": "17 cm, or 17.4",
+      "b": "nobody needs more"
+     },
+     {
+      "w": "3 people share $10, and the calculator shows 3.3333333",
+      "a": "$3.33 each, and one cent stays over",
+      "b": "$3.34 each would be more than 10 dollars"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "tell the story: {w}",
+   "ask": "ask: how would you round here? how far, up or down, or not at all? why? | talk it over; you may think differently at first | one good answer: {a}; {b}",
+   "watch": [
+    {
+     "see": "asks what the number is needed for",
+     "means": "the heart of it",
+     "next": "ask for a case where one more digit matters"
+    },
+    {
+     "see": "rounds by the rule and does not look at the story",
+     "means": "the rule is right, the choice is open",
+     "next": "ask: what would happen then?"
+    },
+    {
+     "see": "keeps all the digits to be safe",
+     "means": "sometimes good",
+     "next": "ask: can anybody measure or pay that?"
+    },
+    {
+     "see": "has another choice with a good reason",
+     "means": "accept it",
+     "next": "ask: who would want it more exact?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "whole numbers": "rounding-nearest-ten-3rd",
+  "comparing": "comparing-decimals"
+ },
+ "sources": [
+  "https://portal.ct.gov/-/media/sde/ct-core-standards/2014/07/ctdt_gr5_nbt_a_4.pdf",
+  "https://tasks.illustrativemathematics.org/content-standards/tasks/1804"
+ ],
+ "lines": {
+  "near.whole": "What is it, rounded to the nearest whole number?",
+  "near.tenth": "What is it, rounded to the nearest tenth?",
+  "near.hundredth": "What is it, rounded to the nearest hundredth?",
+  "near.whole.why": "look at the tenths only: 5 or more goes up, less than 5 leaves the whole number as it is | for example: 7.46 has 4 tenths, so 7",
+  "near.tenth.why": "look at the hundredths only: 5 or more goes up, less than 5 leaves the tenths as they are | for example: 2.449 has 4 hundredths, so 2.4",
+  "near.hundredth.why": "look at the thousandths only: 5 or more goes up, less than 5 leaves the hundredths as they are | for example: 3.847 has 7 thousandths, so 3.85",
+  "from.whole": "Somebody rounded to the nearest whole number and got this. Which number can it have been?",
+  "from.tenth": "Somebody rounded to the nearest tenth and got this. Which number can it have been?",
+  "from.hundredth": "Somebody rounded to the nearest hundredth and got this. Which number can it have been?",
+  "from.whole.why": "it must lie less than half a step away, or exactly half a step below | for example: 6.5 up to 6.99 and 7.01 up to 7.49 all round to 7",
+  "from.tenth.why": "it must lie less than half a tenth away, or exactly half a tenth below | for example: 3.75 up to 3.79 and 3.81 up to 3.84 all round to 3.8",
+  "from.hundredth.why": "it must lie less than half a hundredth away, or exactly half a hundredth below | for example: 1.235 up to 1.239 and 1.241 up to 1.244 all round to 1.24"
+ }
+}

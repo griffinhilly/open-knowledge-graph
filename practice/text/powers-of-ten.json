@@ -1,0 +1,118 @@
+{
+ "title": "Powers of ten",
+ "intro": "Your child is learning that 10³ means three tens multiplied, and that each place in a number is worth a power of ten.",
+ "errors": {
+  "repeats-a-number": {
+   "means": "The answer is a number that stands in the question. Your child may not know yet what is asked.",
+   "next": "Tell the story again in your own words. Ask, \"What do we want to find?\""
+  },
+  "one-place-off": {
+   "means": "The answer is ten times too large or too small. Your child may have moved one place too many or too few.",
+   "next": "Say what each digit is worth before and after."
+  },
+  "says-the-digit": {
+   "means": "The answer is one digit, or just the first digits. Your child may read the digits and not what they are worth.",
+   "next": "Write the number as so many hundreds: 45 hundreds are 4,500."
+  },
+  "multiplies-by-the-small-number": {
+   "means": "The answer says 10³ is 30. Your child may read the small number as times, the best-known slip.",
+   "next": "Write it out and ask, \"How many tens stand there?\""
+  },
+  "adds-the-small-number": {
+   "means": "The answer says 10³ is 13. Your child may not know what the small number means.",
+   "next": "Write it out and ask, \"How many tens stand there?\""
+  },
+  "one-zero-too-many": {
+   "means": "The answer has one zero too many. Your child may count the 1 too, or the ten it started with.",
+   "next": "Write the tens out and multiply one after another."
+  },
+  "one-zero-too-few": {
+   "means": "The answer has one zero too few, or a small number one too small. Your child may think that the first ten does not count.",
+   "next": "Write the tens out and count them."
+  },
+  "counts-the-digits": {
+   "means": "The number of digits is used as the small number. Your child may count the first digit too.",
+   "next": "Count only the zeros behind it."
+  },
+  "two-off": {
+   "means": "The answer is off by two. Your child may have lost count of the zeros.",
+   "next": "Count in threes, from comma to comma."
+  }
+ },
+ "tasks": {
+  "what-is-it-written-out": {
+   "title": "Write it out",
+   "about": "This checks whether your child can write a number with a power of ten in full."
+  },
+  "write-it-with-a-power": {
+   "title": "Use a power",
+   "about": "This checks whether your child can write a large number with a power of ten."
+  },
+  "how-many-hundreds-or-thousands": {
+   "title": "Hundreds and thousands",
+   "about": "This checks whether your child can tell how many hundreds or thousands are in a number."
+  },
+  "ladder-of-tens": {
+   "title": "Ladder of tens",
+   "materials": "Paper, a pencil and a ruler.",
+   "setup": "Draw a ladder with 7 rungs. Write 1 mm on the lowest one and 1 km on the top one.",
+   "say": "Say, \"Each rung is ten times as long as the one below. What stands on each?\" From below: 1 mm, 1 cm, 10 cm, 1 m, 10 m, 100 m, 1 km. Find a thing or a way about as long as each. Then ask, \"How many steps is it from {s1} to {t}? So how many times as long is that?\" Answer: {n} steps: {p} times.",
+   "watch": [
+    {
+     "see": "Multiplies by ten at each step.",
+     "means": "Your child may see the small number as a count of steps.",
+     "next": "Ask, \"And from 1 meter to 100 meters?\""
+    },
+    {
+     "see": "Adds ten for each step.",
+     "means": "Your child may take the steps for plus.",
+     "next": "Check with the ruler: \"Is it 10 times 1 cm, or 10 cm more?\""
+    },
+    {
+     "see": "Counts the rungs and not the steps between them.",
+     "means": "That gives one too many.",
+     "next": "Put a finger on the first rung and count the moves."
+    },
+    {
+     "see": "Has other things than you would.",
+     "means": "That is good; about is enough.",
+     "next": "Ask, \"Is it closer to this rung or the next one?\""
+    }
+   ]
+  },
+  "say-it-to-a-doubter": {
+   "title": "Answer a doubter",
+   "materials": "Paper and a pencil.",
+   "setup": "Get ready to read it out in the voice of somebody who is quite sure.",
+   "say": "Say, \"Somebody says: {says}\" Ask, \"What would you answer? Write it out so that they can see it.\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Writes out the tens.",
+     "means": "Your child may know what the small number stands for.",
+     "next": "Ask, \"How would 10⁹ look?\""
+    },
+    {
+     "see": "Says only that it is wrong.",
+     "means": "Your child knows it, but cannot yet show it.",
+     "next": "Ask, \"What does 10² look like written out?\""
+    },
+    {
+     "see": "Uses the count of zeros.",
+     "means": "That is right for tens.",
+     "next": "Ask, \"Why does each ten bring one zero?\""
+    },
+    {
+     "see": "Agrees with the doubter.",
+     "means": "This is a common trap.",
+     "next": "Write the row 10, 100, 1,000 with its powers under it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "power.value": "Which number is this? Tap one. Then tap the check mark.",
+  "power.value.why": "The small number tells how many tens to multiply, and each ten brings one zero. With 0 on it, the power is 1. For example, 4 × 10³ is 4 × 10 × 10 × 10 = 4,000.",
+  "power.power": "Which one is the same number? Tap one. Then tap the check mark.",
+  "power.power.why": "Count the zeros behind the first digit. That is the small number. For example, 50,000 has 4 zeros, so it is 5 × 10⁴."
+ }
+}

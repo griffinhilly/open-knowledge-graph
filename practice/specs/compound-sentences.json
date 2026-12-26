@@ -1,0 +1,845 @@
+{
+ "topic": "compound-sentences",
+ "understand": {
+  "what": "a compound sentence is two (or more) whole sentences joined as equals: the bell rang, and we ran out",
+  "not": "a joining word alone does not make one: Ana and Omar sang; my sister paints and cooks: that is one sentence with one subject part and one predicate",
+  "test": "cut at the joining word: can both sides stand alone, just as they are?",
+  "mean": "so tells what came of it, but turns the other way, or gives a choice or a warning",
+  "comma": "school rule: a comma before the joining word when both sides are whole sentences; between two very short ones writers often leave it out",
+  "chain": "many ands in a row tire the reader: cut some, or choose a word that says more"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells two joined sentences from one sentence with joined words"
+  },
+  "word": {
+   "claim": "recognize",
+   "does": "chooses so, but or or by what the two halves say to each other"
+  },
+  "chain": {
+   "claim": "produce",
+   "does": "mends a story in which everything is joined with and"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "uses the cut test to answer a wrong rule"
+  }
+ },
+ "errors": {
+  "joining-word-means-two": {
+   "looks": "calls each sentence with and or but a compound one",
+   "suggests": "may look at the joining word and not at both sides",
+   "next": "cover the left side: can the rest stand alone?"
+  },
+  "misses-the-second-doer": {
+   "looks": "does not see the second whole sentence",
+   "suggests": "may read on without a stop",
+   "next": "ask: who does what after the joining word?"
+  },
+  "so-for-but": {
+   "looks": "mixes up so and but",
+   "suggests": "may not yet ask what one would expect",
+   "next": "ask: is that what you would expect, or is it a surprise?"
+  },
+  "misses-the-choice": {
+   "looks": "does not choose or where there is a choice or a warning",
+   "suggests": "may not hear that there is a choice, or a warning",
+   "next": "for a choice ask: which of the two? for a warning say it with: if not"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "two-sentences-or-one",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "c": "two whole sentences",
+     "o": "only words or parts"
+    },
+    "items": [
+     {
+      "t": "The bell rang AND we ran out.",
+      "g": "c",
+      "e": {
+       "o": "misses-the-second-doer"
+      }
+     },
+     {
+      "t": "It rained SO we stayed in.",
+      "g": "c",
+      "e": {
+       "o": "misses-the-second-doer"
+      }
+     },
+     {
+      "t": "Ana sang AND Omar drummed.",
+      "g": "c",
+      "e": {
+       "o": "misses-the-second-doer"
+      }
+     },
+     {
+      "t": "I called BUT nobody came.",
+      "g": "c",
+      "e": {
+       "o": "misses-the-second-doer"
+      }
+     },
+     {
+      "t": "The soup was hot SO we waited.",
+      "g": "c",
+      "e": {
+       "o": "misses-the-second-doer"
+      }
+     },
+     {
+      "t": "My sister paints AND my brother cooks.",
+      "g": "c",
+      "e": {
+       "o": "misses-the-second-doer"
+      }
+     },
+     {
+      "t": "We can walk OR my aunt can drive us.",
+      "g": "c",
+      "e": {
+       "o": "misses-the-second-doer"
+      }
+     },
+     {
+      "t": "The goat ate my hat AND then it ate my glove.",
+      "g": "c",
+      "e": {
+       "o": "misses-the-second-doer"
+      }
+     },
+     {
+      "t": "The shop was small BUT it sold everything.",
+      "g": "c",
+      "e": {
+       "o": "misses-the-second-doer"
+      }
+     },
+     {
+      "t": "You wash the cups AND I will dry them.",
+      "g": "c",
+      "e": {
+       "o": "misses-the-second-doer"
+      }
+     },
+     {
+      "t": "She did not call AND she did not write.",
+      "g": "c",
+      "e": {
+       "o": "misses-the-second-doer"
+      }
+     },
+     {
+      "t": "The tent leaked YET we slept well.",
+      "g": "c",
+      "e": {
+       "o": "misses-the-second-doer"
+      }
+     },
+     {
+      "t": "Kofi lost his key SO he rang the bell.",
+      "g": "c",
+      "e": {
+       "o": "misses-the-second-doer"
+      }
+     },
+     {
+      "t": "The wind blew AND the door fell shut.",
+      "g": "c",
+      "e": {
+       "o": "misses-the-second-doer"
+      }
+     },
+     {
+      "t": "The bus was full SO we took the next one.",
+      "g": "c",
+      "e": {
+       "o": "misses-the-second-doer"
+      }
+     },
+     {
+      "t": "I like plums BUT my cousin likes pears.",
+      "g": "c",
+      "e": {
+       "o": "misses-the-second-doer"
+      }
+     },
+     {
+      "t": "The lamp went out AND somebody laughed.",
+      "g": "c",
+      "e": {
+       "o": "misses-the-second-doer"
+      }
+     },
+     {
+      "t": "The path was long BUT the view was good.",
+      "g": "c",
+      "e": {
+       "o": "misses-the-second-doer"
+      }
+     },
+     {
+      "t": "Noor has a cold SO she is staying home.",
+      "g": "c",
+      "e": {
+       "o": "misses-the-second-doer"
+      }
+     },
+     {
+      "t": "The cat hid AND nobody could find it.",
+      "g": "c",
+      "e": {
+       "o": "misses-the-second-doer"
+      }
+     },
+     {
+      "t": "I wrote to Rosa AND she wrote back.",
+      "g": "c",
+      "e": {
+       "o": "misses-the-second-doer"
+      }
+     },
+     {
+      "t": "The bell rang loudly AND suddenly.",
+      "g": "o",
+      "e": {
+       "c": "joining-word-means-two"
+      }
+     },
+     {
+      "t": "My sister paints AND cooks.",
+      "g": "o",
+      "e": {
+       "c": "joining-word-means-two"
+      }
+     },
+     {
+      "t": "Ana AND Omar sang.",
+      "g": "o",
+      "e": {
+       "c": "joining-word-means-two"
+      }
+     },
+     {
+      "t": "I called my aunt BUT not my uncle.",
+      "g": "o",
+      "e": {
+       "c": "joining-word-means-two"
+      }
+     },
+     {
+      "t": "Dad walks OR takes the early bus.",
+      "g": "o",
+      "e": {
+       "c": "joining-word-means-two"
+      }
+     },
+     {
+      "t": "The goat ate my hat AND my left glove.",
+      "g": "o",
+      "e": {
+       "c": "joining-word-means-two"
+      }
+     },
+     {
+      "t": "The shop was small BUT full of good things.",
+      "g": "o",
+      "e": {
+       "c": "joining-word-means-two"
+      }
+     },
+     {
+      "t": "You AND I will dry the cups together.",
+      "g": "o",
+      "e": {
+       "c": "joining-word-means-two"
+      }
+     },
+     {
+      "t": "The tent was old YET warm and dry.",
+      "g": "o",
+      "e": {
+       "c": "joining-word-means-two"
+      }
+     },
+     {
+      "t": "Kofi lost his key AND his new gloves.",
+      "g": "o",
+      "e": {
+       "c": "joining-word-means-two"
+      }
+     },
+     {
+      "t": "The wind blew over the hill AND through the trees.",
+      "g": "o",
+      "e": {
+       "c": "joining-word-means-two"
+      }
+     },
+     {
+      "t": "The bus was late AND full.",
+      "g": "o",
+      "e": {
+       "c": "joining-word-means-two"
+      }
+     },
+     {
+      "t": "I like plums, pears AND cherries.",
+      "g": "o",
+      "e": {
+       "c": "joining-word-means-two"
+      }
+     },
+     {
+      "t": "My cousin from Peru AND her three dogs visited us.",
+      "g": "o",
+      "e": {
+       "c": "joining-word-means-two"
+      }
+     },
+     {
+      "t": "The path was long BUT easy.",
+      "g": "o",
+      "e": {
+       "c": "joining-word-means-two"
+      }
+     },
+     {
+      "t": "We eat rice OR beans on Mondays.",
+      "g": "o",
+      "e": {
+       "c": "joining-word-means-two"
+      }
+     },
+     {
+      "t": "Noor stayed home AND slept all day.",
+      "g": "o",
+      "e": {
+       "c": "joining-word-means-two"
+      }
+     },
+     {
+      "t": "The cat ran out AND hid under the car.",
+      "g": "o",
+      "e": {
+       "c": "joining-word-means-two"
+      }
+     },
+     {
+      "t": "Rosa opened the old blue box AND laughed.",
+      "g": "o",
+      "e": {
+       "c": "joining-word-means-two"
+      }
+     },
+     {
+      "t": "Do you want soup OR bread?",
+      "g": "o",
+      "e": {
+       "c": "joining-word-means-two"
+      }
+     },
+     {
+      "t": "The boys washed AND dried the big pots.",
+      "g": "o",
+      "e": {
+       "c": "joining-word-means-two"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "so-but-or",
+   "can": "word",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "word",
+    "groups": {
+     "s": "so",
+     "b": "but",
+     "o": "or"
+    },
+    "items": [
+     {
+      "t": "The soup was far too salty, ___ nobody ate it.",
+      "g": "s",
+      "e": {
+       "b": "so-for-but"
+      }
+     },
+     {
+      "t": "The tent had a hole, ___ the rain came in.",
+      "g": "s",
+      "e": {
+       "b": "so-for-but"
+      }
+     },
+     {
+      "t": "I had no coat, ___ I was cold all day.",
+      "g": "s",
+      "e": {
+       "b": "so-for-but"
+      }
+     },
+     {
+      "t": "The last bus had left, ___ we had to walk home.",
+      "g": "s",
+      "e": {
+       "b": "so-for-but"
+      }
+     },
+     {
+      "t": "Omar had not eaten, ___ he was very hungry.",
+      "g": "s",
+      "e": {
+       "b": "so-for-but"
+      }
+     },
+     {
+      "t": "The lamp broke, ___ the room went dark.",
+      "g": "s",
+      "e": {
+       "b": "so-for-but"
+      }
+     },
+     {
+      "t": "My shoes were too small, ___ my toes hurt.",
+      "g": "s",
+      "e": {
+       "b": "so-for-but"
+      }
+     },
+     {
+      "t": "The baby was asleep, ___ we whispered.",
+      "g": "s",
+      "e": {
+       "b": "so-for-but"
+      }
+     },
+     {
+      "t": "The door was locked, ___ we could not get in.",
+      "g": "s",
+      "e": {
+       "b": "so-for-but"
+      }
+     },
+     {
+      "t": "Nobody liked the name, ___ we had to change it.",
+      "g": "s",
+      "e": {
+       "b": "so-for-but"
+      }
+     },
+     {
+      "t": "The plants got no water, ___ they dried up.",
+      "g": "s",
+      "e": {
+       "b": "so-for-but"
+      }
+     },
+     {
+      "t": "There was only one ticket, ___ only one of us could go.",
+      "g": "s",
+      "e": {
+       "b": "so-for-but"
+      }
+     },
+     {
+      "t": "It was Mia's birthday, ___ we sang for her.",
+      "g": "s",
+      "e": {
+       "b": "so-for-but"
+      }
+     },
+     {
+      "t": "The road was closed, ___ the driver had to turn around.",
+      "g": "s",
+      "e": {
+       "b": "so-for-but"
+      }
+     },
+     {
+      "t": "It is your turn, ___ please roll the dice.",
+      "g": "s",
+      "e": {
+       "b": "so-for-but"
+      }
+     },
+     {
+      "t": "The paint is still wet, ___ do not touch it!",
+      "g": "s",
+      "e": {
+       "b": "so-for-but"
+      }
+     },
+     {
+      "t": "The box looked heavy, ___ it was light.",
+      "g": "b",
+      "e": {
+       "s": "so-for-but"
+      }
+     },
+     {
+      "t": "I knocked three times, ___ nobody answered.",
+      "g": "b",
+      "e": {
+       "s": "so-for-but"
+      }
+     },
+     {
+      "t": "He ran as fast as he could, ___ he missed the train.",
+      "g": "b",
+      "e": {
+       "s": "so-for-but"
+      }
+     },
+     {
+      "t": "The cake looked odd, ___ it tasted wonderful.",
+      "g": "b",
+      "e": {
+       "s": "so-for-but"
+      }
+     },
+     {
+      "t": "We looked everywhere, ___ the ring was gone.",
+      "g": "b",
+      "e": {
+       "s": "so-for-but"
+      }
+     },
+     {
+      "t": "She went to bed early, ___ she could not sleep.",
+      "g": "b",
+      "e": {
+       "s": "so-for-but"
+      }
+     },
+     {
+      "t": "The dog is huge, ___ it is afraid of mice.",
+      "g": "b",
+      "e": {
+       "s": "so-for-but"
+      }
+     },
+     {
+      "t": "I set my alarm, ___ I woke up late.",
+      "g": "b",
+      "e": {
+       "s": "so-for-but"
+      }
+     },
+     {
+      "t": "The car is very old, ___ it has never broken down.",
+      "g": "b",
+      "e": {
+       "s": "so-for-but"
+      }
+     },
+     {
+      "t": "The sun shone, ___ the water was icy.",
+      "g": "b",
+      "e": {
+       "s": "so-for-but"
+      }
+     },
+     {
+      "t": "Lin planted ten seeds, ___ only one came up.",
+      "g": "b",
+      "e": {
+       "s": "so-for-but"
+      }
+     },
+     {
+      "t": "My aunt lives far away, ___ we see her every month.",
+      "g": "b",
+      "e": {
+       "s": "so-for-but"
+      }
+     },
+     {
+      "t": "The team lost, ___ everybody was cheerful.",
+      "g": "b",
+      "e": {
+       "s": "so-for-but"
+      }
+     },
+     {
+      "t": "I know that face, ___ I have forgotten the name.",
+      "g": "b",
+      "e": {
+       "s": "so-for-but"
+      }
+     },
+     {
+      "t": "We must hurry, ___ we will miss the bus!",
+      "g": "o",
+      "e": {
+       "s": "misses-the-choice",
+       "b": "misses-the-choice"
+      }
+     },
+     {
+      "t": "Wear a hat, ___ your ears will freeze.",
+      "g": "o",
+      "e": {
+       "s": "misses-the-choice",
+       "b": "misses-the-choice"
+      }
+     },
+     {
+      "t": "Choose one: we can swim, ___ we can play ball.",
+      "g": "o",
+      "e": {
+       "s": "misses-the-choice",
+       "b": "misses-the-choice"
+      }
+     },
+     {
+      "t": "Shut the gate, ___ the goats will get out.",
+      "g": "o",
+      "e": {
+       "s": "misses-the-choice",
+       "b": "misses-the-choice"
+      }
+     },
+     {
+      "t": "Is it raining, ___ is that the shower?",
+      "g": "o",
+      "e": {
+       "s": "misses-the-choice",
+       "b": "misses-the-choice"
+      }
+     },
+     {
+      "t": "You should write it down, ___ you will forget it.",
+      "g": "o",
+      "e": {
+       "s": "misses-the-choice",
+       "b": "misses-the-choice"
+      }
+     },
+     {
+      "t": "Did you walk, ___ did somebody drive you?",
+      "g": "o",
+      "e": {
+       "s": "misses-the-choice",
+       "b": "misses-the-choice"
+      }
+     },
+     {
+      "t": "You must water the beans, ___ they will dry up.",
+      "g": "o",
+      "e": {
+       "s": "misses-the-choice",
+       "b": "misses-the-choice"
+      }
+     },
+     {
+      "t": "Hold on to your hat, ___ the wind will take it.",
+      "g": "o",
+      "e": {
+       "s": "misses-the-choice",
+       "b": "misses-the-choice"
+      }
+     },
+     {
+      "t": "Shall we cook, ___ shall we eat out?",
+      "g": "o",
+      "e": {
+       "s": "misses-the-choice",
+       "b": "misses-the-choice"
+      }
+     },
+     {
+      "t": "Speak up, ___ nobody will hear you.",
+      "g": "o",
+      "e": {
+       "s": "misses-the-choice",
+       "b": "misses-the-choice"
+      }
+     },
+     {
+      "t": "Eat your soup now, ___ it will get cold.",
+      "g": "o",
+      "e": {
+       "s": "misses-the-choice",
+       "b": "misses-the-choice"
+      }
+     },
+     {
+      "t": "Is that your dog, ___ does it belong to Ana?",
+      "g": "o",
+      "e": {
+       "s": "misses-the-choice",
+       "b": "misses-the-choice"
+      }
+     },
+     {
+      "t": "We have to tie up the boat, ___ it will drift away.",
+      "g": "o",
+      "e": {
+       "s": "misses-the-choice",
+       "b": "misses-the-choice"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "too-many-ands",
+   "can": "chain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "We went to the lake and it was hot and we wanted to swim and the water was icy and we ate lunch and we went home.",
+      "g": "We went to the lake. It was hot, and we wanted to swim, but the water was icy. So we ate lunch and went home."
+     },
+     {
+      "x": "I heard a noise and I was scared and I looked under the bed and it was the cat and I laughed.",
+      "g": "I heard a noise. I was scared, but I looked under the bed. It was the cat, so I laughed."
+     },
+     {
+      "x": "The hen got out and we ran after her and she was fast and she got tired and we carried her home.",
+      "g": "The hen got out, so we ran after her. She was fast, but she got tired. We carried her home."
+     }
+    ]
+   },
+   "materials": "paper, pencil, scissors, tape",
+   "setup": "write it on one long strip: {x}",
+   "ask": "child reads it aloud in one breath | cuts it at each and that stands between two whole sentences | lays the parts down and joins them again: a period here, but or so there; an and may stay | one way: {g} | reads the new one aloud | ask: which new joining word tells the listener the most?",
+   "watch": [
+    {
+     "see": "cuts at each and, also inside a part",
+     "means": "may go by the word",
+     "next": "ask of each part: can it stand alone?"
+    },
+    {
+     "see": "takes every and away",
+     "means": "that is allowed; it may sound choppy",
+     "next": "read it aloud: which two belong close together?"
+    },
+    {
+     "see": "likes the long one",
+     "means": "in talk, and in some stories, a long chain is fun and is done on purpose",
+     "next": "ask: when would you want it?"
+    },
+    {
+     "see": "finds a joining word that you did not think of",
+     "means": "may hear how the halves belong together",
+     "next": "use it, and ask what it says"
+    }
+   ],
+   "safety": "sitting down with the scissors"
+  },
+  {
+   "id": "is-the-rule-right",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Each and needs a comma.",
+      "l": "Ana and her two cousins sang and danced.",
+      "a": "no: at each cut one side is no sentence; Ana alone, or danced alone"
+     },
+     {
+      "c": "A sentence with but is always a compound sentence.",
+      "l": "The box was small but heavy.",
+      "a": "no: heavy cannot stand alone"
+     },
+     {
+      "c": "A compound sentence is a long sentence.",
+      "l": "It rained, but we sang.",
+      "a": "no: this one is short and has two whole sentences in it"
+     },
+     {
+      "c": "In a compound sentence both halves can stand alone.",
+      "l": "The bell rang, and we ran out.",
+      "a": "yes: the bell rang; we ran out"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say: somebody told me: {c} | write: {l}",
+   "ask": "ask: is that so? show it with this sentence | the test: cut at the joining word and read each side alone | answer: {a} | child makes one more sentence that proves it | ask: how would you say the rule so that it is true?",
+   "watch": [
+    {
+     "see": "tests both sides aloud",
+     "means": "may hold the main idea",
+     "next": "ask for one where only one side can stand"
+    },
+    {
+     "see": "goes by the length",
+     "means": "long sentences are often compound, but not always",
+     "next": "write the shortest compound sentence you can"
+    },
+    {
+     "see": "says that an order such as Hurry cannot stand alone",
+     "means": "it can: you is meant",
+     "next": "say Hurry! to child: is it clear?"
+    },
+    {
+     "see": "agrees with everything you say",
+     "means": "may think a rule must be right",
+     "next": "say that this person is often wrong and sometimes right"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the comma": "coordinating-conjunctions has a game for it",
+  "semicolons": "semicolons-and-colons",
+  "sentences that run together": "run-on-sentences-and-fragments"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/punctuation/independent_and_dependent_clauses/index.html",
+  "https://en.wikipedia.org/wiki/Conjunction_(grammar)"
+ ],
+ "lines": {
+  "kind": "what does the word in capitals join? (a comma may be missing on purpose)",
+  "kind.c": "cut at the word in capitals: each side can stand alone as a sentence",
+  "kind.o": "cut at the word in capitals: one side cannot stand alone",
+  "word": "which word joins the two halves best?",
+  "word.s": "the second half tells what came of the first, or what to do because of it",
+  "word.b": "the second half goes the other way from what one would expect or wish",
+  "word.o": "it gives a choice, or it warns what will happen if not"
+ }
+}

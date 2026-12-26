@@ -1,0 +1,112 @@
+{
+ "title": "Adding with trades",
+ "intro": "Your child is learning to add three-digit numbers when the ones or tens make ten or more. Ten ones make a ten and ten tens make a hundred, and a trade does not change the amount.",
+ "errors": {
+  "forgets-the-new-ten": {
+   "means": "Your child may be dropping the new ten or hundred, or may not know where it belongs.",
+   "next": "Say the ones as tens and ones: 12 ones are 1 ten and 2 ones. Ask, \"Where does the ten go?\""
+  },
+  "writes-both-digits": {
+   "means": "Your child may be adding each column by itself and not trading.",
+   "next": "Ask, \"How many hundreds, tens and ones does your answer have? Can it be that large?\""
+  },
+  "other-sum": {
+   "means": "Your child may have read past the sign.",
+   "next": "Point to the sign and say aloud what it asks."
+  },
+  "misses-the-slip": {
+   "means": "Your child may not have checked.",
+   "next": "Add the ones first and say where the new ten goes."
+  },
+  "sees-a-slip-that-is-not-there": {
+   "means": "Your child may have forgotten a trade while checking.",
+   "next": "Write the trades down while you check."
+  },
+  "takes-one-slip-for-the-other": {
+   "means": "Your child may be mixing up what is ten and what is a hundred.",
+   "next": "Work it out and ask, \"Is the answer 10 or 100 too small?\""
+  }
+ },
+ "tasks": {
+  "one-trade": {
+   "title": "One trade",
+   "about": "This checks whether your child can add with one trade."
+  },
+  "two-trades": {
+   "title": "Two trades",
+   "about": "This checks whether your child can add with two trades."
+  },
+  "which-trade-got-lost": {
+   "title": "Which trade got lost?",
+   "about": "This checks whether your child can tell which trade was lost."
+  },
+  "is-twelve-tens-wrong": {
+   "title": "Are 12 tens wrong?",
+   "materials": "Paper and pencil.",
+   "setup": "Write {a} + {b}. Say, \"Kim says: that is {r}.\"",
+   "say": "Ask, \"Is that the right amount?\" Then say, \"Kim writes it as {x}. What goes wrong now?\" Your child sorts it into a proper number. Draw it if you like: a square is a hundred, a line is a ten, a dot is a one. Answer: the amount is right, only not yet traded. {st}. The number is {s}.",
+   "watch": [
+    {
+     "see": "Says that Kim is wrong from the start.",
+     "means": "Your child may think that no place can hold more than 9.",
+     "next": "Draw it and ask, \"How much is there altogether?\""
+    },
+    {
+     "see": "Reads {x} as a very large number and laughs.",
+     "means": "Your child sees that places matter.",
+     "next": "Ask, \"How many digits should the answer have?\""
+    },
+    {
+     "see": "Trades the ones and leaves the tens.",
+     "means": "Your child may be stopping after one trade.",
+     "next": "Ask, \"How many lines are there now? May that stay?\""
+    },
+    {
+     "see": "Starts with the tens and changes them once more later.",
+     "means": "That is also right.",
+     "next": "Ask, \"Which way saves crossing out?\""
+    }
+   ],
+   "values": {
+    "12 ones are 1 ten and 2 ones; then 11 tens are 1 hundred and 1 ten": "12 ones are 1 ten and 2 ones. Then 11 tens are 1 hundred and 1 ten",
+    "12 ones are 1 ten and 2 ones; then 14 tens are 1 hundred and 4 tens": "12 ones are 1 ten and 2 ones. Then 14 tens are 1 hundred and 4 tens",
+    "14 ones are 1 ten and 4 ones; then 13 tens are 1 hundred and 3 tens": "14 ones are 1 ten and 4 ones. Then 13 tens are 1 hundred and 3 tens",
+    "11 ones are 1 ten and 1 one; then 13 tens are 1 hundred and 3 tens": "11 ones are 1 ten and 1 one. Then 13 tens are 1 hundred and 3 tens"
+   }
+  },
+  "count-the-pieces": {
+   "title": "Count the pieces",
+   "materials": "Paper and pencil.",
+   "setup": "Agree how to draw numbers: a square is a hundred, a line is a ten, a dot is a one. Your child draws {a} and {b}.",
+   "say": "Count all the pieces, squares, lines and dots alike. Then trade: ring ten dots, cross them out and draw one line. Do the same with ten lines and one square. Count the pieces again. Ask, \"How many fewer are there? Why just that many?\" Then try other numbers and ask, \"Can you tell the number of trades from the pieces?\" Answer: {n} pieces before and {m} after. With {k} there are {l} fewer. The total is {s}. Each trade takes ten pieces and gives one back, so there are 9 fewer.",
+   "watch": [
+    {
+     "see": "Says that some of the amount is gone.",
+     "means": "Your child may be counting pieces for the amount.",
+     "next": "Ask, \"What is one line worth? What were the ten dots worth?\""
+    },
+    {
+     "see": "Says 10 fewer for each trade.",
+     "means": "Your child may be forgetting the new piece.",
+     "next": "Count what is crossed out and what is new."
+    },
+    {
+     "see": "Sees 9 fewer each time and can say why.",
+     "means": "Your child understands the trade.",
+     "next": "Ask, \"Could there be a trade that makes 5 pieces fewer?\""
+    },
+    {
+     "see": "Loses count of the pieces.",
+     "means": "The drawing may be too crowded.",
+     "next": "Draw the dots in rows of five."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "lost": "Somebody worked this out. Is it right? Tap one. Then tap the check mark.",
+  "lost.ok": "The new ten and the new hundred are both counted.",
+  "lost.ten": "The ones make a new ten. It is missing among the tens, so the answer is ten too small.",
+  "lost.hun": "The tens make a new hundred. It is missing among the hundreds, so the answer is a hundred too small."
+ }
+}

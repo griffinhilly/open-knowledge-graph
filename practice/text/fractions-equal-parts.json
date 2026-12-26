@@ -1,0 +1,121 @@
+{
+ "title": "Fractions and equal parts",
+ "intro": "Your child is learning that a fraction counts equal parts of a whole. Equal parts cover the same amount, but they need not have the same shape.",
+ "errors": {
+  "one-part-off": {
+   "means": "The answer is one part too many or too few. Your child may have lost count.",
+   "next": "Draw it and touch each part."
+  },
+  "misses-equal-ones": {
+   "means": "Two equal amounts are called different. Your child may go by the look of the numbers.",
+   "next": "Work out both and write them side by side."
+  },
+  "compares-the-two-parts": {
+   "means": "When 2 parts of 6 are meant, the answer is 2/4. Your child may set one kind of part against the other kind.",
+   "next": "Count all the parts. That is the bottom number."
+  },
+  "wrong-group": {
+   "means": "The sheet is put in another group. Your child may be guessing, or worked too fast.",
+   "next": "Say the reason for each group aloud, then try again."
+  },
+  "counts-the-parts-only": {
+   "means": "A shape with the right number of parts, of different sizes, is accepted. Your child may count the parts and not compare them.",
+   "next": "Lay one part on another and ask, \"Do they match?\""
+  },
+  "takes-the-squares-as-the-bottom": {
+   "means": "A piece that covers 6 squares is called 1/6. Your child may take the size of the piece for the number of pieces.",
+   "next": "Ask, \"How many such pieces fill the whole sheet?\""
+  },
+  "compares-with-the-rest": {
+   "means": "The piece is counted only into the rest of the sheet. Your child may leave the piece itself out.",
+   "next": "Count again, the piece too."
+  },
+  "doubts-equal-parts": {
+   "means": "The answer is \"you cannot tell\" though the parts are equal. Your child may think that only a drawing can tell.",
+   "next": "Draw it from the words."
+  },
+  "counts-only-one-number": {
+   "means": "A 3 or a 4 is enough for your child to say 3/4. Your child may look at one number only.",
+   "next": "Say both numbers: \"How many in all, how many colored?\""
+  },
+  "counts-the-white-parts": {
+   "means": "The sheet is called 3/4 colored when 3/4 of it is white. Your child may look at the white part.",
+   "next": "Ask, \"Which part is colored?\""
+  }
+ },
+ "tasks": {
+  "what-part-does-it-cover": {
+   "title": "What part is it",
+   "about": "This checks whether your child can tell what part of a sheet one piece covers."
+  },
+  "does-it-show-three-fourths": {
+   "title": "Is it three fourths",
+   "about": "This checks whether your child can tell if exactly 3/4 of a sheet is colored, or if nobody can tell."
+  },
+  "fourths-that-look-different": {
+   "title": "Fourths that look different",
+   "materials": "Two square sheets of paper of the same size, a pencil and blunt scissors.",
+   "setup": "Fold one sheet in half, open it and cut along the fold. Cut one half into two small squares. Cut the other half from corner to corner into two triangles. The other sheet stays whole.",
+   "say": "Your child lays the four pieces on the whole sheet until it is covered. Ask, \"{q}\" Let your child find a way to test it. One test: {test}. Answer: each piece is one fourth, because all four have the same amount of paper.",
+   "watch": [
+    {
+     "see": "Cuts and lays pieces on each other to compare.",
+     "means": "Your child may know that equal means the same amount.",
+     "next": "Ask, \"Can you cut a sheet into fourths in one more way?\""
+    },
+    {
+     "see": "Says no, because they do not look alike.",
+     "means": "Your child may take equal for the same shape.",
+     "next": "Do the test together."
+    },
+    {
+     "see": "Says yes at once because there are four pieces.",
+     "means": "That is right here, but the reason would fail for uneven pieces.",
+     "next": "Cut a sheet into four uneven pieces and ask, \"Are those fourths too?\""
+    },
+    {
+     "see": "Finds that the pieces do not quite fit.",
+     "means": "Cutting by hand does that.",
+     "next": "A hair off does not matter."
+    }
+   ],
+   "safety": "Blunt scissors, used sitting down."
+  },
+  "what-does-each-number-count": {
+   "title": "What each number counts",
+   "materials": "Paper and a pencil.",
+   "setup": "Get ready to read it out as if you had heard it somewhere, with no hint in your face.",
+   "say": "Say, \"Somebody told me: {says}\" Ask, \"Is that so? Draw something that shows it.\" Answer: {a}. Then your child makes up one for you, right or wrong.",
+   "watch": [
+    {
+     "see": "Draws it, counts, and then decides.",
+     "means": "Your child may have a way to check.",
+     "next": "Ask for a second drawing that shows the same."
+    },
+    {
+     "see": "Answers yes or no without a reason.",
+     "means": "It could be luck, with only two answers.",
+     "next": "Ask, \"How would you show it to somebody who does not believe you?\""
+    },
+    {
+     "see": "Takes the bottom number for the white parts.",
+     "means": "This is a common slip.",
+     "next": "Color some parts, then count all of them together."
+    },
+    {
+     "see": "Draws uneven parts.",
+     "means": "Drawing by hand does that.",
+     "next": "Ask, \"How did you mean them?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "cover.part": "What part of the sheet is it? Tap one. Then tap the check mark.",
+  "cover.part.why": "Ask how many such parts fill the whole sheet. That is the bottom number. For example, with 24 squares and 6 in one part, 4 parts fill the sheet, so one part is 1/4.",
+  "show": "Is exactly 3/4 of the sheet colored? Tap one. Then tap the check mark.",
+  "show.yes": "Put the parts into 4 equal groups. 3 of the 4 groups are colored.",
+  "show.no": "The parts are equal, but the colored ones are not 3 out of every 4.",
+  "show.open": "The parts are not equal, so counting them does not tell how much is colored. You would have to measure."
+ }
+}

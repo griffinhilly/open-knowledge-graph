@@ -24,28 +24,39 @@ status: validated
 # Writing and Interpreting Numerical Expressions
 
 ## Core Idea
-Students learn to translate between verbal descriptions and mathematical expressions. "Add 8 and 7, then multiply by 2" becomes 2 x (8 + 7) or (8 + 7) x 2. "Multiply 8 by 7, then add 2" becomes 8 x 7 + 2. Students also interpret expressions without evaluating them: they can compare "3 x (12 + 8)" and "3 x 12 + 3 x 8" and explain why they are equal (distributive property) without computing. This skill bridges arithmetic and algebra -- the ability to read and write expressions is the foundation for all equation-solving and algebraic reasoning.
+A line of numbers and signs can say the same as a sentence. "Add 8 and 7, then multiply by 2" is (8 + 7) × 2. "Multiply 8 by 7, then add 2" is 8 × 7 + 2, and it needs no parentheses, because multiplying comes first anyway. You can tell what a line says, and compare two lines, without working them out.
 
 ## How It's Best Learned
-Start with verbal-to-symbolic translation: give word descriptions and have students write the expression, paying careful attention to where parentheses are needed. Then reverse: show an expression and have students describe it in words. Include comparison problems where students determine whether two expressions are equivalent without evaluating. Use real-world contexts ("double the sum of your scores").
+1. Say an order in words: add 5 and 3, then double it.
+2. Underline what is done first, which is add 5 and 3.
+3. Write that part. Put parentheses around it if the signs would do it later: (5 + 3) × 2.
+4. Let somebody be a robot who does just what the line says. Does the right number come out?
+5. Go back. Read 3 × (12 + 8) as "3 times the sum of 12 and 8."
+6. Tell a story for a line. 3 bags, each with 5 apples and 4 plums, is 3 × (5 + 4).
+7. Compare two lines without working them out. What do the parentheses hold together?
+
+If you are stuck, ask what happens first, and what is done with the result.
 
 ## Common Misconceptions
-- Translating word order directly into symbol order without considering operation priority (writing 8 + 7 x 2 for "add 8 and 7, then multiply by 2").
-- Omitting necessary parentheses.
-- Confusing "sum of a and b, multiplied by c" with "a plus b multiplied by c" (they mean different things without parentheses).
+- You write the signs in the order of the words. "Add 8 and 7, then multiply by 2" is not 8 + 7 × 2. That is 22, not 30.
+- You put parentheses everywhere. 8 × 7 + 2 is right without them.
+- You write "take 5 away from 20" as 5 − 20. Begin with the 20.
+- You leave the parentheses out after a minus. 20 − (6 + 3) is 11, but 20 − 6 + 3 is 17.
+- You multiply only one part. 3 × (4 + 5) is 3 × 4 + 3 × 5, not 3 × 4 + 5.
+- You think lines that look different are never equal. 2 × (8 + 7) and (8 + 7) × 2 are the same.
 
 ## Questions
 
 ```yaml
-- question: "A student translates 'add 5 and 3, then double the result' as 5 + 3 × 2. What is wrong with this expression?"
+- question: "Pat writes 'add 5 and 3, then double the result' as 5 + 3 × 2. What is wrong?"
   type: multiple-choice
   options:
-    - "Nothing — 5 + 3 × 2 = 16, which is correctly double 8"
-    - "By order of operations, 5 + 3 × 2 = 11, not 16 — the student needed to write (5 + 3) × 2"
-    - "The student should have written 2 × 5 + 3 = 13"
-    - "There is no mathematical way to represent 'add first, then multiply'"
+    - "Nothing; the line gives 16, as it should"
+    - "Only the 3 gets doubled; it needs (5 + 3) × 2"
+    - "The 2 has to stand at the front: 2 × 5 + 3 is right"
+    - "Signs and numbers cannot say that; you need words for it"
   answer: 1
-  explanation: "Without parentheses, order of operations multiplies first: 5 + (3 × 2) = 5 + 6 = 11. But the verbal description says to add first, then double the result: (5 + 3) × 2 = 8 × 2 = 16. Parentheses are essential to override the default multiplication-first priority. This is exactly the misconception described in the topic: translating word order directly into symbol order without considering operation priority."
+  explanation: "Multiplying comes first, so 5 + 3 × 2 is 5 + 6 = 11. With parentheses, 5 and 3 are added first: 8 × 2 = 16."
 
 - question: "Without calculating either expression, which is larger: 5 × (20 + 3) or 5 × 20 + 3?"
   type: multiple-choice
@@ -75,10 +86,14 @@ Start with verbal-to-symbolic translation: give word descriptions and have stude
 
 ## Explainer
 
-You already know the **order of operations** — the rules that say multiplication happens before addition unless parentheses say otherwise. Writing numerical expressions is the flip side of evaluating them: instead of computing an expression someone handed you, you're constructing the expression yourself to capture an intended calculation. The challenge is that English word order and mathematical operator order don't always match.
+A line of numbers and signs can say the same as a sentence. You do not have to work it out to write it.
 
-Consider "add 8 and 7, then multiply by 2." The word "add" appears first, which might tempt you to write 8 + 7 × 2 — but that expression, following order of operations, multiplies 7 × 2 first, giving 8 + 14 = 22. The intended computation adds first: (8 + 7) × 2 = 30. The **parentheses** are doing essential work: they override the default order and preserve the sequence of operations the words described. Any time a verbal description says "first do X, then do Y" and X is addition while Y is multiplication, you need parentheses around the addition.
+Think of this order: add 8 and 7, then multiply by 2. The adding comes first, so it goes in parentheses: (8 + 7) × 2. That is 30. Without parentheses, 8 + 7 × 2 is 22, because multiplying comes before adding.
 
-The reverse skill — reading an expression and putting it into words — builds the same understanding from the other direction. When you see 3 × (12 + 8), you can say "3 times the sum of 12 and 8." You're parsing the expression as a recipe: what happens first (add 12 and 8 inside the parentheses) and what happens to the result (multiply by 3). Importantly, you can observe that 3 × (12 + 8) must equal 3 × 12 + 3 × 8 — the **distributive property** — without computing either side. The structure of the expressions reveals the equivalence; calculation isn't required to see it.
+You can read a line into words too. 3 × (12 + 8) says: 3 times the sum of 12 and 8. It is as much as 3 × 12 + 3 × 8, since you take both numbers three times.
 
-This topic is where arithmetic becomes **algebra readiness**. A numerical expression is just an algebraic expression where every value is a known number. The skills you're building now — recognizing what is nested inside what, translating between words and symbols, comparing expressions without evaluating them — transfer directly when variables appear. "The sum of a number and 7, doubled" becomes 2 × (n + 7). The expression-writing logic is identical; only the notation changes. Every student who struggles with early algebra can trace the difficulty back to not having fully internalized what a written expression *means*.
+Take care with minus. Take the sum of 6 and 3 away from 20: that is 20 − (6 + 3), which is 11. Without parentheses, 20 − 6 + 3 is 17.
+
+Plus and minus go from left to right. So take 6 from 20, then add 3, is just 20 − 6 + 3.
+
+Later a letter can stand for a number that you do not know yet. A number and 7, doubled, is 2 × (n + 7). You write it in the same way.

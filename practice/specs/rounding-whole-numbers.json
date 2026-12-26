@@ -1,0 +1,1055 @@
+{
+ "topic": "rounding-whole-numbers",
+ "understand": {
+  "place": "name the place first; find the two round numbers around; take the nearer one",
+  "digit": "the digit just right of the place decides; the ones after it do not matter",
+  "middle": "right in the middle, people agreed to go up",
+  "once": "round in one step, from the number itself",
+  "back": "a round number stands for many numbers, half a step down and almost half a step up"
+ },
+ "can": {
+  "any": {
+   "claim": "produce",
+   "does": "rounds to the nearest hundred, thousand or ten thousand"
+  },
+  "place": {
+   "claim": "recognize",
+   "does": "finds the answer for the place that is asked"
+  },
+  "back": {
+   "claim": "transfer",
+   "does": "finds the exact number that a round one can stand for"
+  },
+  "count": {
+   "claim": "explain",
+   "does": "says how many numbers round to the same one"
+  },
+  "say": {
+   "claim": "transfer",
+   "does": "chooses a round number for a headline"
+  }
+ },
+ "errors": {
+  "goes-the-wrong-way": {
+   "looks": "takes the round number on the other side",
+   "suggests": "may always go up, may always go down, or not know which way the middle goes",
+   "next": "draw a line between the two round numbers, mark the middle, put the number in"
+  },
+  "goes-to-another-round-number": {
+   "looks": "takes a number that is nearer to another round number",
+   "suggests": "may look at the first digits only",
+   "next": "find the two round numbers on both sides and the middle between them"
+  },
+  "just-below-the-middle": {
+   "looks": "takes a number just below the middle that goes down",
+   "suggests": "may not have found the middle",
+   "next": "work out the middle, then see on which side the number lies"
+  },
+  "just-over-the-middle": {
+   "looks": "takes a number at the middle or just past it",
+   "suggests": "may not have found the middle",
+   "next": "work out the middle, then see on which side the number lies"
+  },
+  "rounds-to-a-bigger-place": {
+   "looks": "rounds to a bigger place than asked",
+   "suggests": "may have read the question too fast",
+   "next": "say the place aloud, then count in steps of it: which two is the number between?"
+  },
+  "rounds-to-a-smaller-place": {
+   "looks": "rounds to a smaller place than asked",
+   "suggests": "may have read the question too fast",
+   "next": "say the place aloud, then count in steps of it: which two is the number between?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "any-place-you-like",
+   "can": "any",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "roundTo",
+   "params": {
+    "to": [
+     100,
+     1000,
+     10000
+    ],
+    "max": 99999
+   },
+   "items": 8
+  },
+  {
+   "id": "one-number-four-places",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "places",
+    "items": [
+     {
+      "id": "p0",
+      "show": "15,267",
+      "a": "15,270",
+      "no": {
+       "15,300": "rounds-to-a-bigger-place",
+       "15,260": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "p1",
+      "show": "87,329",
+      "a": "87,300",
+      "no": {
+       "87,400": "goes-the-wrong-way",
+       "87,000": "rounds-to-a-bigger-place"
+      }
+     },
+     {
+      "id": "p2",
+      "show": "52,873",
+      "a": "53,000",
+      "no": {
+       "52,870": "rounds-to-a-smaller-place",
+       "52,000": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "p3",
+      "show": "36,179",
+      "a": "40,000",
+      "no": {
+       "30,000": "goes-the-wrong-way",
+       "36,180": "rounds-to-a-smaller-place"
+      }
+     },
+     {
+      "id": "p4",
+      "show": "43,527",
+      "a": "43,530",
+      "no": {
+       "44,000": "rounds-to-a-bigger-place",
+       "43,520": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "p5",
+      "show": "18,729",
+      "a": "18,700",
+      "no": {
+       "18,800": "goes-the-wrong-way",
+       "20,000": "rounds-to-a-bigger-place"
+      }
+     },
+     {
+      "id": "p6",
+      "show": "16,928",
+      "a": "17,000",
+      "no": {
+       "16,930": "rounds-to-a-smaller-place",
+       "16,000": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "p7",
+      "show": "81,639",
+      "a": "80,000",
+      "no": {
+       "90,000": "goes-the-wrong-way",
+       "81,600": "rounds-to-a-smaller-place"
+      }
+     },
+     {
+      "id": "p8",
+      "show": "26,153",
+      "a": "26,150",
+      "no": {
+       "26,200": "rounds-to-a-bigger-place",
+       "26,160": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "p9",
+      "show": "21,879",
+      "a": "21,900",
+      "no": {
+       "21,800": "goes-the-wrong-way",
+       "21,880": "rounds-to-a-smaller-place"
+      }
+     },
+     {
+      "id": "p10",
+      "show": "52,319",
+      "a": "52,000",
+      "no": {
+       "52,300": "rounds-to-a-smaller-place",
+       "53,000": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "p11",
+      "show": "41,356",
+      "a": "40,000",
+      "no": {
+       "50,000": "goes-the-wrong-way",
+       "41,000": "rounds-to-a-smaller-place"
+      }
+     },
+     {
+      "id": "p12",
+      "show": "27,163",
+      "a": "27,160",
+      "no": {
+       "27,200": "rounds-to-a-bigger-place",
+       "27,170": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "p13",
+      "show": "23,486",
+      "a": "23,500",
+      "no": {
+       "23,400": "goes-the-wrong-way",
+       "23,000": "rounds-to-a-bigger-place"
+      }
+     },
+     {
+      "id": "p14",
+      "show": "82,354",
+      "a": "82,000",
+      "no": {
+       "82,350": "rounds-to-a-smaller-place",
+       "83,000": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "p15",
+      "show": "73,814",
+      "a": "70,000",
+      "no": {
+       "80,000": "goes-the-wrong-way",
+       "73,810": "rounds-to-a-smaller-place"
+      }
+     },
+     {
+      "id": "p16",
+      "show": "48,153",
+      "a": "48,150",
+      "no": {
+       "48,000": "rounds-to-a-bigger-place",
+       "48,160": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "p17",
+      "show": "67,125",
+      "a": "67,100",
+      "no": {
+       "67,200": "goes-the-wrong-way",
+       "70,000": "rounds-to-a-bigger-place"
+      }
+     },
+     {
+      "id": "p18",
+      "show": "53,147",
+      "a": "53,000",
+      "no": {
+       "53,150": "rounds-to-a-smaller-place",
+       "54,000": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "p19",
+      "show": "61,789",
+      "a": "60,000",
+      "no": {
+       "70,000": "goes-the-wrong-way",
+       "61,800": "rounds-to-a-smaller-place"
+      }
+     },
+     {
+      "id": "p20",
+      "show": "27,946",
+      "a": "27,950",
+      "no": {
+       "27,900": "rounds-to-a-bigger-place",
+       "27,940": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "p21",
+      "show": "68,217",
+      "a": "68,200",
+      "no": {
+       "68,300": "goes-the-wrong-way",
+       "68,220": "rounds-to-a-smaller-place"
+      }
+     },
+     {
+      "id": "p22",
+      "show": "27,493",
+      "a": "27,000",
+      "no": {
+       "27,500": "rounds-to-a-smaller-place",
+       "28,000": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "p23",
+      "show": "18,347",
+      "a": "20,000",
+      "no": {
+       "10,000": "goes-the-wrong-way",
+       "18,000": "rounds-to-a-smaller-place"
+      }
+     },
+     {
+      "id": "p24",
+      "show": "58,437",
+      "a": "58,440",
+      "no": {
+       "58,400": "rounds-to-a-bigger-place",
+       "58,430": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "p25",
+      "show": "48,312",
+      "a": "48,300",
+      "no": {
+       "48,400": "goes-the-wrong-way",
+       "48,000": "rounds-to-a-bigger-place"
+      }
+     },
+     {
+      "id": "p26",
+      "show": "85,719",
+      "a": "86,000",
+      "no": {
+       "85,720": "rounds-to-a-smaller-place",
+       "85,000": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "p27",
+      "show": "58,791",
+      "a": "60,000",
+      "no": {
+       "50,000": "goes-the-wrong-way",
+       "58,790": "rounds-to-a-smaller-place"
+      }
+     },
+     {
+      "id": "p28",
+      "show": "16,947",
+      "a": "16,950",
+      "no": {
+       "17,000": "rounds-to-a-bigger-place",
+       "16,940": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "p29",
+      "show": "38,124",
+      "a": "38,100",
+      "no": {
+       "38,200": "goes-the-wrong-way",
+       "40,000": "rounds-to-a-bigger-place"
+      }
+     },
+     {
+      "id": "p30",
+      "show": "93,671",
+      "a": "94,000",
+      "no": {
+       "93,670": "rounds-to-a-smaller-place",
+       "93,000": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "p31",
+      "show": "23,941",
+      "a": "20,000",
+      "no": {
+       "30,000": "goes-the-wrong-way",
+       "23,900": "rounds-to-a-smaller-place"
+      }
+     },
+     {
+      "id": "p32",
+      "show": "91,342",
+      "a": "91,340",
+      "no": {
+       "91,300": "rounds-to-a-bigger-place",
+       "91,350": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "p33",
+      "show": "36,214",
+      "a": "36,200",
+      "no": {
+       "36,300": "goes-the-wrong-way",
+       "36,210": "rounds-to-a-smaller-place"
+      }
+     },
+     {
+      "id": "p34",
+      "show": "62,179",
+      "a": "62,000",
+      "no": {
+       "62,200": "rounds-to-a-smaller-place",
+       "63,000": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "p35",
+      "show": "75,319",
+      "a": "80,000",
+      "no": {
+       "70,000": "goes-the-wrong-way",
+       "75,000": "rounds-to-a-smaller-place"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-was-it-really",
+   "can": "back",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "about",
+    "items": [
+     {
+      "id": "b0",
+      "a": "7,065",
+      "no": {
+       "7,184": "goes-to-another-round-number",
+       "7,152": "just-over-the-middle"
+      }
+     },
+     {
+      "id": "b1",
+      "a": "18,745",
+      "no": {
+       "18,499": "just-below-the-middle",
+       "19,544": "just-over-the-middle"
+      }
+     },
+     {
+      "id": "b2",
+      "a": "106,345",
+      "no": {
+       "102,416": "goes-to-another-round-number",
+       "104,600": "just-below-the-middle"
+      }
+     },
+     {
+      "id": "b3",
+      "a": "3,160",
+      "no": {
+       "3,253": "just-over-the-middle",
+       "3,280": "goes-to-another-round-number"
+      }
+     },
+     {
+      "id": "b4",
+      "a": "64,601",
+      "no": {
+       "64,113": "goes-to-another-round-number",
+       "65,503": "just-over-the-middle"
+      }
+     },
+     {
+      "id": "b5",
+      "a": "87,906",
+      "no": {
+       "84,580": "just-below-the-middle",
+       "82,896": "goes-to-another-round-number"
+      }
+     },
+     {
+      "id": "b6",
+      "a": "5,337",
+      "no": {
+       "5,392": "goes-to-another-round-number",
+       "5,353": "just-over-the-middle"
+      }
+     },
+     {
+      "id": "b7",
+      "a": "17,163",
+      "no": {
+       "16,492": "just-below-the-middle",
+       "17,514": "just-over-the-middle"
+      }
+     },
+     {
+      "id": "b8",
+      "a": "53,918",
+      "no": {
+       "41,207": "goes-to-another-round-number",
+       "44,541": "just-below-the-middle"
+      }
+     },
+     {
+      "id": "b9",
+      "a": "3,421",
+      "no": {
+       "3,451": "just-over-the-middle",
+       "3,472": "goes-to-another-round-number"
+      }
+     },
+     {
+      "id": "b10",
+      "a": "38,122",
+      "no": {
+       "37,203": "goes-to-another-round-number",
+       "38,506": "just-over-the-middle"
+      }
+     },
+     {
+      "id": "b11",
+      "a": "42,146",
+      "no": {
+       "34,970": "just-below-the-middle",
+       "32,516": "goes-to-another-round-number"
+      }
+     },
+     {
+      "id": "b12",
+      "a": "6,150",
+      "no": {
+       "6,270": "goes-to-another-round-number",
+       "6,251": "just-over-the-middle"
+      }
+     },
+     {
+      "id": "b13",
+      "a": "21,500",
+      "no": {
+       "21,479": "just-below-the-middle",
+       "22,543": "just-over-the-middle"
+      }
+     },
+     {
+      "id": "b14",
+      "a": "165,000",
+      "no": {
+       "162,772": "goes-to-another-round-number",
+       "164,819": "just-below-the-middle"
+      }
+     },
+     {
+      "id": "b15",
+      "a": "2,750",
+      "no": {
+       "2,851": "just-over-the-middle",
+       "2,888": "goes-to-another-round-number"
+      }
+     },
+     {
+      "id": "b16",
+      "a": "74,500",
+      "no": {
+       "74,142": "goes-to-another-round-number",
+       "75,535": "just-over-the-middle"
+      }
+     },
+     {
+      "id": "b17",
+      "a": "95,000",
+      "no": {
+       "94,967": "just-below-the-middle",
+       "91,959": "goes-to-another-round-number"
+      }
+     },
+     {
+      "id": "b18",
+      "a": "4,657",
+      "no": {
+       "4,781": "goes-to-another-round-number",
+       "4,751": "just-over-the-middle"
+      }
+     },
+     {
+      "id": "b19",
+      "a": "32,833",
+      "no": {
+       "32,454": "just-below-the-middle",
+       "33,501": "just-over-the-middle"
+      }
+     },
+     {
+      "id": "b20",
+      "a": "28,627",
+      "no": {
+       "20,568": "goes-to-another-round-number",
+       "24,557": "just-below-the-middle"
+      }
+     },
+     {
+      "id": "b21",
+      "a": "6,875",
+      "no": {
+       "6,953": "just-over-the-middle",
+       "6,985": "goes-to-another-round-number"
+      }
+     },
+     {
+      "id": "b22",
+      "a": "23,629",
+      "no": {
+       "23,202": "goes-to-another-round-number",
+       "24,534": "just-over-the-middle"
+      }
+     },
+     {
+      "id": "b23",
+      "a": "57,242",
+      "no": {
+       "54,651": "just-below-the-middle",
+       "52,525": "goes-to-another-round-number"
+      }
+     },
+     {
+      "id": "b24",
+      "a": "2,141",
+      "no": {
+       "2,192": "goes-to-another-round-number",
+       "2,151": "just-over-the-middle"
+      }
+     },
+     {
+      "id": "b25",
+      "a": "59,281",
+      "no": {
+       "58,484": "just-below-the-middle",
+       "59,518": "just-over-the-middle"
+      }
+     },
+     {
+      "id": "b26",
+      "a": "134,260",
+      "no": {
+       "121,533": "goes-to-another-round-number",
+       "124,802": "just-below-the-middle"
+      }
+     },
+     {
+      "id": "b27",
+      "a": "4,837",
+      "no": {
+       "4,854": "just-over-the-middle",
+       "4,871": "goes-to-another-round-number"
+      }
+     },
+     {
+      "id": "b28",
+      "a": "84,210",
+      "no": {
+       "83,284": "goes-to-another-round-number",
+       "84,511": "just-over-the-middle"
+      }
+     },
+     {
+      "id": "b29",
+      "a": "71,829",
+      "no": {
+       "64,899": "just-below-the-middle",
+       "61,030": "goes-to-another-round-number"
+      }
+     },
+     {
+      "id": "b30",
+      "a": "5,450",
+      "no": {
+       "5,585": "goes-to-another-round-number",
+       "5,553": "just-over-the-middle"
+      }
+     },
+     {
+      "id": "b31",
+      "a": "51,500",
+      "no": {
+       "51,470": "just-below-the-middle",
+       "52,529": "just-over-the-middle"
+      }
+     },
+     {
+      "id": "b32",
+      "a": "135,000",
+      "no": {
+       "132,377": "goes-to-another-round-number",
+       "134,555": "just-below-the-middle"
+      }
+     },
+     {
+      "id": "b33",
+      "a": "8,050",
+      "no": {
+       "8,150": "just-over-the-middle",
+       "8,178": "goes-to-another-round-number"
+      }
+     },
+     {
+      "id": "b34",
+      "a": "46,500",
+      "no": {
+       "46,177": "goes-to-another-round-number",
+       "47,515": "just-over-the-middle"
+      }
+     },
+     {
+      "id": "b35",
+      "a": "115,000",
+      "no": {
+       "114,519": "just-below-the-middle",
+       "111,130": "goes-to-another-round-number"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "how-many-hide-behind-it",
+   "can": "count",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "50",
+      "p": "ten",
+      "a": "45",
+      "b": "54",
+      "k": "10",
+      "q": "100"
+     },
+     {
+      "t": "700",
+      "p": "hundred",
+      "a": "650",
+      "b": "749",
+      "k": "100",
+      "q": "1,000"
+     },
+     {
+      "t": "5,000",
+      "p": "thousand",
+      "a": "4,500",
+      "b": "5,499",
+      "k": "1,000",
+      "q": "10,000"
+     },
+     {
+      "t": "200",
+      "p": "ten",
+      "a": "195",
+      "b": "204",
+      "k": "10",
+      "q": "100"
+     },
+     {
+      "t": "3,000",
+      "p": "hundred",
+      "a": "2,950",
+      "b": "3,049",
+      "k": "100",
+      "q": "1,000"
+     },
+     {
+      "t": "90,000",
+      "p": "ten thousand",
+      "a": "85,000",
+      "b": "94,999",
+      "k": "10,000",
+      "q": "100,000"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {t}, rounded to the nearest {p}",
+   "ask": "ask: which is the smallest whole number that rounds to it? the largest? | ask: how many whole numbers is that altogether? | then guess: how many would it be if we rounded to the next bigger place? | answer: {a} to {b}, that is {k} numbers; with the next bigger place it is always ten times as many, {q}",
+   "watch": [
+    {
+     "see": "takes away the ends and is one short",
+     "means": "a common slip: both ends count",
+     "next": "try it with a small case: how many numbers are there from 3 to 5?"
+    },
+    {
+     "see": "starts one after {a}",
+     "means": "may forget that the middle goes up by agreement",
+     "next": "ask: how far is {a} from both round numbers?"
+    },
+    {
+     "see": "sees that the number of them is the size of the step",
+     "means": "may see what rounding does",
+     "next": "ask: how much do we lose when we round to thousands?"
+    },
+    {
+     "see": "writes them all",
+     "means": "fine for tens, long for the rest",
+     "next": "ask: can you find it from the two ends?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "write-the-headline",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "18,472",
+      "w": "people live in a town",
+      "b": "18,500",
+      "d": "18,000",
+      "e": "20,000",
+      "x": "1,528",
+      "y": "472"
+     },
+     {
+      "n": "37,654",
+      "w": "people came to a match",
+      "b": "37,700",
+      "d": "38,000",
+      "e": "40,000",
+      "x": "2,346",
+      "y": "346"
+     },
+     {
+      "n": "64,918",
+      "w": "books are in a library",
+      "b": "64,900",
+      "d": "65,000",
+      "e": "60,000",
+      "x": "4,918",
+      "y": "82"
+     },
+     {
+      "n": "27,163",
+      "w": "cars crossed a bridge in one week",
+      "b": "27,200",
+      "d": "27,000",
+      "e": "30,000",
+      "x": "2,837",
+      "y": "163"
+     },
+     {
+      "n": "83,547",
+      "w": "trees grow in a forest",
+      "b": "83,500",
+      "d": "84,000",
+      "e": "80,000",
+      "x": "3,547",
+      "y": "453"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "tell: {n} {w}",
+   "ask": "say: write three headlines, each with another round number: to the nearest hundred, thousand and ten thousand | ask: how far is each one from the real number? | which would you print? why? | answer: {b}, {d} and {e}; {d} is off by {y}, {e} by {x}",
+   "watch": [
+    {
+     "see": "rounds one after the other, from {b} on",
+     "means": "may use the last answer and not the real number",
+     "next": "say: start again from {n}"
+    },
+    {
+     "see": "chooses one and gives a reason",
+     "means": "may see that shorter also means less exact",
+     "next": "ask: who would need the exact number?"
+    },
+    {
+     "see": "mixes up the places",
+     "means": "may not be sure of the names",
+     "next": "write the names of the places above the digits"
+    },
+    {
+     "see": "says about in the headline",
+     "means": "a good idea, since it is not exact",
+     "next": "ask: what would happen without that word?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "tens and hundreds under 1,000": "rounding-to-nearest-ten, rounding-to-nearest-hundred",
+  "why rounding twice goes wrong, in small numbers": "rounding-nearest-hundred-3rd",
+  "sums with rounded numbers": "estimation-strategies"
+ },
+ "sources": [
+  "https://tasks.illustrativemathematics.org/content-standards/tasks/1807",
+  "https://www.ncetm.org.uk/media/plwiuq5p/pska-num-q7.pdf",
+  "https://doe.virginia.gov/home/showpublisheddocument/30476/638046499570600000 (summary only)"
+ ],
+ "lines": {
+  "about.b0": "It is about 7,100, rounded to the nearest hundred. Which could be the exact number?",
+  "about.b0.why": "from 7,050 to 7,149 everything rounds to 7,100",
+  "about.b1": "It is about 19,000, rounded to the nearest thousand. Which could be the exact number?",
+  "about.b1.why": "from 18,500 to 19,499 everything rounds to 19,000",
+  "about.b2": "It is about 110,000, rounded to the nearest ten thousand. Which could be the exact number?",
+  "about.b2.why": "from 105,000 to 114,999 everything rounds to 110,000",
+  "about.b3": "It is about 3,200, rounded to the nearest hundred. Which could be the exact number?",
+  "about.b3.why": "from 3,150 to 3,249 everything rounds to 3,200",
+  "about.b4": "It is about 65,000, rounded to the nearest thousand. Which could be the exact number?",
+  "about.b4.why": "from 64,500 to 65,499 everything rounds to 65,000",
+  "about.b5": "It is about 90,000, rounded to the nearest ten thousand. Which could be the exact number?",
+  "about.b5.why": "from 85,000 to 94,999 everything rounds to 90,000",
+  "about.b6": "It is about 5,300, rounded to the nearest hundred. Which could be the exact number?",
+  "about.b6.why": "from 5,250 to 5,349 everything rounds to 5,300",
+  "about.b7": "It is about 17,000, rounded to the nearest thousand. Which could be the exact number?",
+  "about.b7.why": "from 16,500 to 17,499 everything rounds to 17,000",
+  "about.b8": "It is about 50,000, rounded to the nearest ten thousand. Which could be the exact number?",
+  "about.b8.why": "from 45,000 to 54,999 everything rounds to 50,000",
+  "about.b9": "It is about 3,400, rounded to the nearest hundred. Which could be the exact number?",
+  "about.b9.why": "from 3,350 to 3,449 everything rounds to 3,400",
+  "about.b10": "It is about 38,000, rounded to the nearest thousand. Which could be the exact number?",
+  "about.b10.why": "from 37,500 to 38,499 everything rounds to 38,000",
+  "about.b11": "It is about 40,000, rounded to the nearest ten thousand. Which could be the exact number?",
+  "about.b11.why": "from 35,000 to 44,999 everything rounds to 40,000",
+  "about.b12": "It is about 6,200, rounded to the nearest hundred. Which could be the exact number?",
+  "about.b12.why": "from 6,150 to 6,249 everything rounds to 6,200; 6,150 is the middle and goes up by agreement",
+  "about.b13": "It is about 22,000, rounded to the nearest thousand. Which could be the exact number?",
+  "about.b13.why": "from 21,500 to 22,499 everything rounds to 22,000; 21,500 is the middle and goes up by agreement",
+  "about.b14": "It is about 170,000, rounded to the nearest ten thousand. Which could be the exact number?",
+  "about.b14.why": "from 165,000 to 174,999 everything rounds to 170,000; 165,000 is the middle and goes up by agreement",
+  "about.b15": "It is about 2,800, rounded to the nearest hundred. Which could be the exact number?",
+  "about.b15.why": "from 2,750 to 2,849 everything rounds to 2,800; 2,750 is the middle and goes up by agreement",
+  "about.b16": "It is about 75,000, rounded to the nearest thousand. Which could be the exact number?",
+  "about.b16.why": "from 74,500 to 75,499 everything rounds to 75,000; 74,500 is the middle and goes up by agreement",
+  "about.b17": "It is about 100,000, rounded to the nearest ten thousand. Which could be the exact number?",
+  "about.b17.why": "from 95,000 to 104,999 everything rounds to 100,000; 95,000 is the middle and goes up by agreement",
+  "about.b18": "It is about 4,700, rounded to the nearest hundred. Which could be the exact number?",
+  "about.b18.why": "from 4,650 to 4,749 everything rounds to 4,700",
+  "about.b19": "It is about 33,000, rounded to the nearest thousand. Which could be the exact number?",
+  "about.b19.why": "from 32,500 to 33,499 everything rounds to 33,000",
+  "about.b20": "It is about 30,000, rounded to the nearest ten thousand. Which could be the exact number?",
+  "about.b20.why": "from 25,000 to 34,999 everything rounds to 30,000",
+  "about.b21": "It is about 6,900, rounded to the nearest hundred. Which could be the exact number?",
+  "about.b21.why": "from 6,850 to 6,949 everything rounds to 6,900",
+  "about.b22": "It is about 24,000, rounded to the nearest thousand. Which could be the exact number?",
+  "about.b22.why": "from 23,500 to 24,499 everything rounds to 24,000",
+  "about.b23": "It is about 60,000, rounded to the nearest ten thousand. Which could be the exact number?",
+  "about.b23.why": "from 55,000 to 64,999 everything rounds to 60,000",
+  "about.b24": "It is about 2,100, rounded to the nearest hundred. Which could be the exact number?",
+  "about.b24.why": "from 2,050 to 2,149 everything rounds to 2,100",
+  "about.b25": "It is about 59,000, rounded to the nearest thousand. Which could be the exact number?",
+  "about.b25.why": "from 58,500 to 59,499 everything rounds to 59,000",
+  "about.b26": "It is about 130,000, rounded to the nearest ten thousand. Which could be the exact number?",
+  "about.b26.why": "from 125,000 to 134,999 everything rounds to 130,000",
+  "about.b27": "It is about 4,800, rounded to the nearest hundred. Which could be the exact number?",
+  "about.b27.why": "from 4,750 to 4,849 everything rounds to 4,800",
+  "about.b28": "It is about 84,000, rounded to the nearest thousand. Which could be the exact number?",
+  "about.b28.why": "from 83,500 to 84,499 everything rounds to 84,000",
+  "about.b29": "It is about 70,000, rounded to the nearest ten thousand. Which could be the exact number?",
+  "about.b29.why": "from 65,000 to 74,999 everything rounds to 70,000",
+  "about.b30": "It is about 5,500, rounded to the nearest hundred. Which could be the exact number?",
+  "about.b30.why": "from 5,450 to 5,549 everything rounds to 5,500; 5,450 is the middle and goes up by agreement",
+  "about.b31": "It is about 52,000, rounded to the nearest thousand. Which could be the exact number?",
+  "about.b31.why": "from 51,500 to 52,499 everything rounds to 52,000; 51,500 is the middle and goes up by agreement",
+  "about.b32": "It is about 140,000, rounded to the nearest ten thousand. Which could be the exact number?",
+  "about.b32.why": "from 135,000 to 144,999 everything rounds to 140,000; 135,000 is the middle and goes up by agreement",
+  "about.b33": "It is about 8,100, rounded to the nearest hundred. Which could be the exact number?",
+  "about.b33.why": "from 8,050 to 8,149 everything rounds to 8,100; 8,050 is the middle and goes up by agreement",
+  "about.b34": "It is about 47,000, rounded to the nearest thousand. Which could be the exact number?",
+  "about.b34.why": "from 46,500 to 47,499 everything rounds to 47,000; 46,500 is the middle and goes up by agreement",
+  "about.b35": "It is about 120,000, rounded to the nearest ten thousand. Which could be the exact number?",
+  "about.b35.why": "from 115,000 to 124,999 everything rounds to 120,000; 115,000 is the middle and goes up by agreement",
+  "places.p0": "What is it to the nearest ten?",
+  "places.p0.why": "it lies between 15,260 and 15,270; the middle is 15,265, and the number is past it",
+  "places.p1": "What is it to the nearest hundred?",
+  "places.p1.why": "it lies between 87,300 and 87,400; the middle is 87,350, and the number is below it",
+  "places.p2": "What is it to the nearest thousand?",
+  "places.p2.why": "it lies between 52,000 and 53,000; the middle is 52,500, and the number is past it",
+  "places.p3": "What is it to the nearest ten thousand?",
+  "places.p3.why": "it lies between 30,000 and 40,000; the middle is 35,000, and the number is past it",
+  "places.p4": "What is it to the nearest ten?",
+  "places.p4.why": "it lies between 43,520 and 43,530; the middle is 43,525, and the number is past it",
+  "places.p5": "What is it to the nearest hundred?",
+  "places.p5.why": "it lies between 18,700 and 18,800; the middle is 18,750, and the number is below it",
+  "places.p6": "What is it to the nearest thousand?",
+  "places.p6.why": "it lies between 16,000 and 17,000; the middle is 16,500, and the number is past it",
+  "places.p7": "What is it to the nearest ten thousand?",
+  "places.p7.why": "it lies between 80,000 and 90,000; the middle is 85,000, and the number is below it",
+  "places.p8": "What is it to the nearest ten?",
+  "places.p8.why": "it lies between 26,150 and 26,160; the middle is 26,155, and the number is below it",
+  "places.p9": "What is it to the nearest hundred?",
+  "places.p9.why": "it lies between 21,800 and 21,900; the middle is 21,850, and the number is past it",
+  "places.p10": "What is it to the nearest thousand?",
+  "places.p10.why": "it lies between 52,000 and 53,000; the middle is 52,500, and the number is below it",
+  "places.p11": "What is it to the nearest ten thousand?",
+  "places.p11.why": "it lies between 40,000 and 50,000; the middle is 45,000, and the number is below it",
+  "places.p12": "What is it to the nearest ten?",
+  "places.p12.why": "it lies between 27,160 and 27,170; the middle is 27,165, and the number is below it",
+  "places.p13": "What is it to the nearest hundred?",
+  "places.p13.why": "it lies between 23,400 and 23,500; the middle is 23,450, and the number is past it",
+  "places.p14": "What is it to the nearest thousand?",
+  "places.p14.why": "it lies between 82,000 and 83,000; the middle is 82,500, and the number is below it",
+  "places.p15": "What is it to the nearest ten thousand?",
+  "places.p15.why": "it lies between 70,000 and 80,000; the middle is 75,000, and the number is below it",
+  "places.p16": "What is it to the nearest ten?",
+  "places.p16.why": "it lies between 48,150 and 48,160; the middle is 48,155, and the number is below it",
+  "places.p17": "What is it to the nearest hundred?",
+  "places.p17.why": "it lies between 67,100 and 67,200; the middle is 67,150, and the number is below it",
+  "places.p18": "What is it to the nearest thousand?",
+  "places.p18.why": "it lies between 53,000 and 54,000; the middle is 53,500, and the number is below it",
+  "places.p19": "What is it to the nearest ten thousand?",
+  "places.p19.why": "it lies between 60,000 and 70,000; the middle is 65,000, and the number is below it",
+  "places.p20": "What is it to the nearest ten?",
+  "places.p20.why": "it lies between 27,940 and 27,950; the middle is 27,945, and the number is past it",
+  "places.p21": "What is it to the nearest hundred?",
+  "places.p21.why": "it lies between 68,200 and 68,300; the middle is 68,250, and the number is below it",
+  "places.p22": "What is it to the nearest thousand?",
+  "places.p22.why": "it lies between 27,000 and 28,000; the middle is 27,500, and the number is below it",
+  "places.p23": "What is it to the nearest ten thousand?",
+  "places.p23.why": "it lies between 10,000 and 20,000; the middle is 15,000, and the number is past it",
+  "places.p24": "What is it to the nearest ten?",
+  "places.p24.why": "it lies between 58,430 and 58,440; the middle is 58,435, and the number is past it",
+  "places.p25": "What is it to the nearest hundred?",
+  "places.p25.why": "it lies between 48,300 and 48,400; the middle is 48,350, and the number is below it",
+  "places.p26": "What is it to the nearest thousand?",
+  "places.p26.why": "it lies between 85,000 and 86,000; the middle is 85,500, and the number is past it",
+  "places.p27": "What is it to the nearest ten thousand?",
+  "places.p27.why": "it lies between 50,000 and 60,000; the middle is 55,000, and the number is past it",
+  "places.p28": "What is it to the nearest ten?",
+  "places.p28.why": "it lies between 16,940 and 16,950; the middle is 16,945, and the number is past it",
+  "places.p29": "What is it to the nearest hundred?",
+  "places.p29.why": "it lies between 38,100 and 38,200; the middle is 38,150, and the number is below it",
+  "places.p30": "What is it to the nearest thousand?",
+  "places.p30.why": "it lies between 93,000 and 94,000; the middle is 93,500, and the number is past it",
+  "places.p31": "What is it to the nearest ten thousand?",
+  "places.p31.why": "it lies between 20,000 and 30,000; the middle is 25,000, and the number is below it",
+  "places.p32": "What is it to the nearest ten?",
+  "places.p32.why": "it lies between 91,340 and 91,350; the middle is 91,345, and the number is below it",
+  "places.p33": "What is it to the nearest hundred?",
+  "places.p33.why": "it lies between 36,200 and 36,300; the middle is 36,250, and the number is below it",
+  "places.p34": "What is it to the nearest thousand?",
+  "places.p34.why": "it lies between 62,000 and 63,000; the middle is 62,500, and the number is below it",
+  "places.p35": "What is it to the nearest ten thousand?",
+  "places.p35.why": "it lies between 70,000 and 80,000; the middle is 75,000, and the number is past it"
+ }
+}

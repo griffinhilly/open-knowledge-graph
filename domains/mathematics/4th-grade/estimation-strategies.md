@@ -34,61 +34,80 @@ status: validated
 # Estimation Strategies
 
 ## Core Idea
-Estimation means finding an answer that is close enough to be useful without computing exactly. Rounding is the most common estimation strategy, but others include front-end estimation (using just the leading digits), compatible numbers (adjusting numbers to make mental division or multiplication easy, e.g., estimating 153 / 7 by thinking 150 / 5 or 140 / 7), and clustering (when several numbers are close to the same value, multiply that value by the count). Estimation serves two critical roles: getting quick approximate answers for real-world decisions, and checking whether an exact computed answer is reasonable.
+There are several ways to find an answer that is about right. You can round: 487 + 312 is about 500 + 300 = 800. You can keep only the first digits, 400 + 300 = 700, which is quick and always too low here, or use one number for all, so that 48 + 51 + 53 + 47 is about 4 × 50 = 200. For dividing, look for an easy division: 153 ÷ 7 is about 140 ÷ 7 = 20. The numbers and what you need the answer for decide which way is good.
 
 ## How It's Best Learned
-Always embed estimation in context: "About how much will these four items cost?" "Is our calculated answer reasonable?" Have students estimate before computing so the estimate serves as a prediction to verify. Discuss which strategy is most useful in different situations. Avoid reducing estimation to a rote "round then compute" procedure.
+1. Estimate 487 + 312 by rounding, then by first digits only. Work it out: 799. Which was nearer? Which was quicker?
+2. Find four numbers that are close together, such as 48, 51, 53 and 47. Use one number for all of them.
+3. For 153 ÷ 7, count by tens of sevens: 70, 140, 210. Which is close?
+4. Mend a guess. The first digits of 487 + 312 give 700. You left out 87 and 12, about 100, so the sum is about 800.
+5. Ask each time whether it must be enough. If so, round what you need up and what you have down.
+6. Make a sheet full of dots. Count the dots in one square and multiply by the number of squares.
+
+If you are stuck, ask what makes these numbers easy.
 
 ## Common Misconceptions
-- Believing that estimation is just "getting the wrong answer on purpose" rather than a strategic thinking tool.
-- Always rounding to the same place regardless of context.
-- Not checking whether the estimate is in the right ballpark (order of magnitude errors).
+- You may think that an estimate is a wrong answer. It is an answer that is good enough for what you need.
+- You may always round to the same place. For 48 + 51, tens are good. For 4,870 + 5,120, take thousands.
+- You may round as usual when there must be enough. With three prices of $4.40, $4 each is too little, so round up.
+- You may divide with any round number. 150 ÷ 7 does not come out, but 140 ÷ 7 does.
+- You may think that first digits only can be too high. When you add, something is left out, so it is too low, or exact if only zeros are left out. When you take away, it can go either way: 461 − 286 gives 200, and exactly it is 175.
 
 ## Questions
 
 ```yaml
-- question: "You compute 487 + 312 and get 7,990. You quickly estimate 500 + 300 = 800. What should you conclude?"
+- question: "You add 487 + 312 and get 7,990. Your estimate was 500 + 300 = 800. What now?"
   type: multiple-choice
   options:
-    - "The exact answer is correct because 7,990 is within range"
-    - "Your estimate must be wrong because the exact calculation is more reliable"
-    - "Your exact calculation likely contains an error — 7,990 is far outside the estimated range of ~800"
-    - "You need a calculator to determine which answer is right"
-  answer: 2
-  explanation: "The estimate (800) and the exact answer (7,990) differ by nearly a factor of 10 — an order-of-magnitude error. This is a strong signal that something went wrong in the exact calculation, likely a decimal place error or a miscopied digit. The estimate didn't give the exact answer; it gave a reasonableness bound that reveals 7,990 is implausible. This error-detection role is the deepest purpose of estimation."
+    - "Look again: 7,990 is about ten times too much"
+    - "The estimate must be wrong"
+    - "7,990 is right, because it has the digits 7 and 9 in it"
+    - "Take the number in the middle between the two answers"
+  answer: 0
+  explanation: "The estimate shows about how much it must be. 7,990 is far from 800. The exact sum is 799, so there is a zero too many."
 
-- question: "To estimate 153 ÷ 7, a student rounds 153 to 200 and finds 200 ÷ 7 ≈ 28.6 — still hard to compute mentally. Which compatible-numbers approach works better?"
+- question: "You want to estimate 153 ÷ 7 in your head. Which one comes out and is close?"
   type: multiple-choice
   options:
-    - "Round 153 to 160, since 160 ÷ 7 is still approximate"
-    - "Replace 153 with 140, since 140 ÷ 7 = 20 is instantly computable"
-    - "Replace 7 with 10 and calculate 153 ÷ 10 = 15.3"
-    - "Round both numbers to the nearest hundred"
-  answer: 1
-  explanation: "Compatible numbers means choosing replacements that make mental arithmetic clean — not following standard rounding rules. Because 7 × 20 = 140, the calculation 140 ÷ 7 = 20 requires no arithmetic at all. Rounding to 160 still doesn't produce a whole-number quotient (160 ÷ 7 ≈ 22.9). The key is selecting numbers based on computational convenience, not proximity to the original."
+    - "150 ÷ 7, as 150 is round"
+    - "200 ÷ 7, because hundreds are the easiest of all"
+    - "160 ÷ 7, because rounding up is always safer"
+    - "140 ÷ 7, because 7 × 20 is exactly 140"
+  answer: 3
+  explanation: "7 goes into 140 exactly 20 times. It does not go evenly into 150, 160 or 200. So 153 ÷ 7 is about 20. Exactly it is 21, and 6 are left."
 
-- question: "Estimation is most useful as a way to check whether an exact computed answer is in the right ballpark."
+- question: "If you use only the first digits, 487 + 312 becomes 400 + 300. That estimate is too low."
   type: true-false
   answer: true
-  explanation: "This is the deepest purpose of estimation: reasonableness checking. After you compute an exact answer, a quick estimate tells you whether the answer is plausible. If your exact calculation gives 7,990 but your estimate says ~800, you know immediately that something went wrong. Estimation catches order-of-magnitude errors before they matter."
+  explanation: "87 and 12 were left out, so the real sum is larger. It is 799."
 
 - question: "A good estimator always rounds numbers to the same place value regardless of the problem."
   type: true-false
   answer: false
-  explanation: "Good estimation requires matching the strategy to the context. Rounding to hundreds is fast but imprecise; rounding to tens is slower but more accurate. For some calculations, compatible numbers are better than rounding at all. A rigid 'always round to hundreds' rule produces estimates that are too rough to catch common errors. Choosing the rounding place (or strategy) based on how much precision you need is part of what makes estimation a thinking skill."
+  explanation: "The numbers and what you need the answer for decide. For 48 + 51 take tens. For 4,870 + 5,120 take thousands."
 
-- question: "Why is estimation described as a 'deliberate choice to trade precision for speed' rather than just 'getting close to the right answer'?"
+- question: "You want to know whether $20 is enough for four things. Would you round the prices up or down? Why?"
   type: short-answer
-  answer: "Estimation involves intentionally selecting a strategy (rounding, front-end, compatible numbers, clustering) based on how much precision you need and how quickly you need a result. The goal is not to compute exactly but to get an answer close enough for the purpose at hand — a real-world decision or a reasonableness check after exact computation. This makes it a strategic thinking tool, not a failure to compute correctly."
-  explanation: "The misconception that estimation is 'the wrong answer on purpose' misses why it exists. Estimation is a deliberate tool: you choose it when speed outweighs precision, and you use it as an error detector when precision is needed. A student who estimates before computing and checks after computing is doing more mathematical thinking than one who only computes."
+  answer: "Up. Then the real sum is not more than the estimate. If the estimate is $20 or less, the money is enough."
+  explanation: "If you round down, you may think that it is enough when it is not."
 ```
 
 ## Explainer
 
-Estimation is not a sloppy version of arithmetic — it is a deliberate choice to trade precision for speed, and it is one of the most useful mathematical skills in daily life. You already know how to round whole numbers to the nearest ten, hundred, or beyond. Rounding is the engine that powers most estimation strategies, but it is only one of several tools you now have access to.
+An estimate is a tool. There is more than one, as in a tool box.
 
-**Rounding estimation** is the most common approach: round each number to a convenient place, then compute mentally. To estimate 487 + 312, round to the nearest hundred — 500 + 300 = 800. The exact answer (799) is close. Choose the rounding place based on how much precision you need: rounding to hundreds is faster but less accurate than rounding to tens. **Front-end estimation** is a faster shortcut — use only the leading (leftmost) digits and ignore the rest. For 487 + 312, take 400 + 300 = 700. This underestimates a bit but takes almost no mental effort.
+The first is rounding. Go to the nearest hundred. 487 + 312 is about 500 + 300 = 800. Exactly it is 799.
 
-**Compatible numbers** are especially useful for division and multiplication. The idea is to replace the actual numbers with nearby numbers that are easy to compute mentally. To estimate 153 ÷ 7, notice that 7 × 20 = 140, so 140 ÷ 7 = 20 — a quick estimate without any messy arithmetic. You adjusted 153 to 140 because 140 is "compatible" with 7. **Clustering** works when several numbers in a problem are close to the same value: if you need to add 48 + 51 + 53 + 47, all four are near 50, so estimate 4 × 50 = 200.
+The second is to keep the first digits only: 400 + 300 = 700. This is very quick. It is too low, because 87 and 12 were left out. You can mend it. 87 and 12 are about 100, so 700 + 100 = 800.
 
-The deepest purpose of estimation is **reasonableness checking**. After you compute an exact answer, your estimate tells you whether the answer is in the right neighborhood. If you estimate a sum as "around 800" but your exact calculation gives 7,990, you know immediately that a decimal point slipped or a digit was miscopied. Estimation is the error detector that catches mistakes before they matter. Always estimate before or after computing — it takes ten seconds and can save you from confidently writing down a wrong answer.
+The third is one number for all. 48, 51, 53 and 47 all lie near 50, so take 4 × 50 = 200. Exactly it is 199.
+
+The fourth is an easy division. For 153 ÷ 7, count in tens of sevens: 70, 140, 210. 140 is close, and 140 ÷ 7 = 20. Exactly it is 21, with 6 left.
+
+You can also count a part. Take a sheet full of dots. Count the dots in one of eight equal parts and take that number 8 times.
+
+Sometimes you must be on the safe side. Is the food enough for all? Round what you need up. How far does the money go? Round what you have down.
+
+An estimate can check your work. If you add 487 + 312 and get 7,990, look again. The estimate is 800, so your answer is about ten times too much.
+
+No way is always best. Look at the numbers first, then choose.

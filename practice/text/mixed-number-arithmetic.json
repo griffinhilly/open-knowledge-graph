@@ -1,0 +1,183 @@
+{
+ "title": "Mixed numbers: all four signs",
+ "intro": "Your child is learning to add, take away, multiply and divide with mixed numbers such as 2 3/4. Adding and taking away need like parts, while multiplying and dividing do not.",
+ "errors": {
+  "adds-top-and-bottom": {
+   "means": "Your child may see a fraction as two numbers.",
+   "next": "Make the parts alike first. Then only the top numbers are added."
+  },
+  "loses-a-whole": {
+   "means": "The parts may have made more than one whole, and it got lost.",
+   "next": "Ask, \"How many wholes are in the parts?\""
+  },
+  "other-sum": {
+   "means": "Your child may have read the sign wrongly.",
+   "next": "Ask your child to say the sign aloud first."
+  },
+  "smaller-from-larger": {
+   "means": "Your child may be avoiding the trade.",
+   "next": "The second fraction is larger, so open one whole."
+  },
+  "forgets-the-trade": {
+   "means": "Your child may forget that a whole was opened.",
+   "next": "Cross out the whole number and write one less."
+  },
+  "works-with-the-wholes-only": {
+   "means": "Your child may think that the fractions are too small to matter.",
+   "next": "Round first and ask, \"Is the answer near your guess?\""
+  },
+  "multiplies-parts-separately": {
+   "means": "Your child may be using the way for adding.",
+   "next": "Draw a rectangle to show that it has four pieces."
+  },
+  "turns-it-round": {
+   "means": "Your child may turn the first fraction instead of the second.",
+   "next": "Ask, \"How many times does the second fit into the first?\""
+  },
+  "forgets-to-turn-the-second": {
+   "means": "Your child may forget the last part of the rule.",
+   "next": "Ask, \"Is the second number larger than 1? Then dividing makes less.\""
+  },
+  "looks-at-the-top-numbers": {
+   "means": "Your child may not see that the parts differ in size.",
+   "next": "Compare each fraction with a half, or make the parts alike."
+  },
+  "does-not-compare-the-parts": {
+   "means": "Your child may not have compared the fractions.",
+   "next": "Cover the whole numbers and ask, \"Is the first fraction large enough?\""
+  },
+  "adds-instead": {
+   "means": "Your child may be taking the first idea.",
+   "next": "Act the story out with easy whole numbers."
+  },
+  "takes-away-instead": {
+   "means": "Your child may be following a word.",
+   "next": "Act the story out with easy whole numbers."
+  },
+  "multiplies-instead": {
+   "means": "Your child may be taking the first idea.",
+   "next": "Act the story out with easy whole numbers."
+  },
+  "divides-instead": {
+   "means": "Your child may be taking the first idea.",
+   "next": "Act the story out with easy whole numbers."
+  },
+  "takes-the-larger-bottom": {
+   "means": "Your child may think that more parts means larger parts.",
+   "next": "Draw both strips and ask, \"Which part is larger, a half or a sixth?\""
+  }
+ },
+ "tasks": {
+  "four-signs": {
+   "title": "Four signs",
+   "about": "This checks whether your child can work with the same kind of numbers and all four signs."
+  },
+  "trade-or-not": {
+   "title": "Trade or not?",
+   "about": "This checks whether your child can see before starting whether a whole must be traded."
+  },
+  "which-sign-fits": {
+   "title": "Which sign fits?",
+   "about": "This checks whether your child can pick the sign that fits a story."
+  },
+  "two-shelves-from-one-board": {
+   "title": "Two shelves from one board",
+   "materials": "Paper, a pencil and a ruler.",
+   "setup": "Your child draws the board as a long bar, {b} long.",
+   "say": "Say, \"Two shelves, each {s} long, are cut from it.\" Ask, \"About how much is left? Then work it out.\" Answer: {r}. Ask, \"Is there enough for a third shelf?\" Answer: {y}. Ask, \"Did you take away two times, or first add the two shelves? Do both give the same?\"",
+   "watch": [
+    {
+     "see": "Rounds to whole feet first.",
+     "means": "Your child has a guess to check with.",
+     "next": "Ask, \"Is what is really left a little more or a little less?\""
+    },
+    {
+     "see": "Adds the two shelves first.",
+     "means": "That is just as good.",
+     "next": "Ask, \"Which way had the easier numbers?\""
+    },
+    {
+     "see": "Gets stuck at the fraction.",
+     "means": "A whole must be opened.",
+     "next": "Draw the last foot of the board, cut into fourths."
+    }
+   ],
+   "safety": "This is done as a drawing, with no saw."
+  },
+  "more-guests-fewer-guests": {
+   "title": "More guests, fewer guests",
+   "materials": "Paper and a pencil, and measuring cups to look at, if you have them.",
+   "setup": "Write: the recipe for 4 people takes {i}.",
+   "say": "Ask, \"How much for 8 people? For 6? For 2? Guess each time first.\" Answer: {u} for 8 people, {m} for 6 and {d} for 2. Ask, \"Which sign did you use each time? Could you find the amount for 6 from the ones for 4 and for 2?\"",
+   "watch": [
+    {
+     "see": "Finds 6 people as 4 and 2 together.",
+     "means": "That is a clever way with adding only.",
+     "next": "Ask, \"And for 10 people?\""
+    },
+    {
+     "see": "Halves the whole and the part separately, and loses something.",
+     "means": "Half of 1 is a half.",
+     "next": "Draw the cups and cut each one in half."
+    },
+    {
+     "see": "Adds 2 cups for 2 more people.",
+     "means": "Your child may be adding in place of multiplying.",
+     "next": "Ask, \"How much is it for one person?\""
+    }
+   ]
+  },
+  "one-of-three-can-be-right": {
+   "title": "Only one can be right",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {q} and the three answers: {x}.",
+   "say": "Say, \"Only one can be right.\" Ask, \"Which ones can you cross out without working it out? Why?\" Then work it out. Answer: {a}. Ask, \"What did the other two people do?\" To compare: {w}.",
+   "watch": [
+    {
+     "see": "Crosses out by size.",
+     "means": "Your child uses the guess as a guard.",
+     "next": "Ask, \"Could two answers both have the right size?\""
+    },
+    {
+     "see": "Works it out first.",
+     "means": "That is right, and then the guess is the check.",
+     "next": "Ask, \"How could you have seen it sooner?\""
+    },
+    {
+     "see": "Finds the wrong ones, but not the reason.",
+     "means": "The reason is the harder part.",
+     "next": "Try it together: add the top numbers and the bottom numbers. What comes out?"
+    }
+   ]
+  }
+ },
+ "lines": {
+  "four.plus": "What is the answer? Tap one. Then tap the check mark.",
+  "four.plus.why": "Make the parts alike and add them, then add the whole numbers. If the parts make a whole, it goes to the whole numbers.",
+  "four.minus": "What is the answer? Tap one. Then tap the check mark.",
+  "four.minus.why": "Make the parts alike. If the first part is too small, trade one whole. Then take away.",
+  "four.times": "What is the answer? Tap one. Then tap the check mark.",
+  "four.times.why": "Write both as one fraction. Multiply top with top and bottom with bottom.",
+  "four.share": "What is the answer? Tap one. Then tap the check mark.",
+  "four.share.why": "Write both as one fraction. Turn the second one upside down and multiply.",
+  "trade": "Do you have to trade a whole? Tap one. Then tap the check mark.",
+  "trade.yes": "The first fraction is smaller than the second, so a whole must be opened.",
+  "trade.no": "The first fraction is large enough, so no whole has to be opened.",
+  "story.cut": "Which line fits? Tap one. Then tap the check mark.",
+  "story.cut.why": "The story asks how many times a piece fits into the whole, so divide.",
+  "story.area": "Which line fits? Tap one. Then tap the check mark.",
+  "story.area.why": "The space of a rectangle is length times width.",
+  "story.left": "Which line fits? Tap one. Then tap the check mark.",
+  "story.left.why": "A part is taken away.",
+  "story.both": "Which line fits? Tap one. Then tap the check mark.",
+  "story.both.why": "Two amounts are put together.",
+  "story.batch": "Which line fits? Tap one. Then tap the check mark.",
+  "story.batch.why": "It is the same amount for every batch, so multiply.",
+  "story.more": "Which line fits? Tap one. Then tap the check mark.",
+  "story.more.why": "Two lengths are compared, so take the shorter one away.",
+  "story.speed": "Which line fits? Tap one. Then tap the check mark.",
+  "story.speed.why": "Share the miles among the hours, so divide.",
+  "story.fill": "Which line fits? Tap one. Then tap the check mark.",
+  "story.fill.why": "More is added to what is there."
+ }
+}

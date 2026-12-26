@@ -1,0 +1,170 @@
+{
+ "title": "Describing things",
+ "intro": "Your child is learning that a description lets somebody who is not there see, hear or feel the thing. One exact word or one well-chosen detail does more than a row of words such as nice, big, good.",
+ "errors": {
+  "goes-by-the-thing": {
+   "means": "Your child may be thinking of the thing, not of the words, and picking the sense one uses most with it.",
+   "next": "Read only the describing words and ask, \"Do you see, hear, feel, smell or taste that?\""
+  },
+  "wrong-sense": {
+   "means": "This may be a guess.",
+   "next": "Ask, \"If you shut your eyes, would you still notice it?\""
+  },
+  "more-words-is-better": {
+   "means": "Your child may have learned that adjectives, the describing words, make a sentence good.",
+   "next": "Ask, \"What can you draw after this sentence?\""
+  },
+  "another-picture": {
+   "means": "The detail is good, but it makes a different picture.",
+   "next": "Read the aim again and ask, \"Does this detail help it?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be settling on the first one that seems to fit.",
+   "next": "Read all three, then try each one before choosing."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new, or a guess.",
+   "next": "Read the clue again and say in your own words what it tells."
+  }
+ },
+ "tasks": {
+  "which-sense-finds-it": {
+   "title": "Which sense finds it?",
+   "about": "This checks whether your child can tell which sense a detail speaks to."
+  },
+  "one-word-that-says-it": {
+   "title": "One word that says it",
+   "about": "This checks whether your child can find the one word that says it exactly."
+  },
+  "the-detail-that-does-the-job": {
+   "title": "The detail that works",
+   "about": "This checks whether your child can pick the detail that makes the picture the writer wants."
+  },
+  "find-it-from-my-words": {
+   "title": "Find it from my words",
+   "materials": "You need {set}, side by side.",
+   "setup": "Your child secretly chooses one. The rule is, do not say {no}.",
+   "say": "Your child describes it, by voice, in writing or by signing, until you can point to it. You say only, \"I still see two that fit.\" Then ask, \"Which of your words did the most work?\" Swap: you describe, and your child finds.",
+   "watch": [
+    {
+     "see": "Says what the others do not have.",
+     "means": "Your child has found the detail that counts.",
+     "next": "Choose six things that are more alike."
+    },
+    {
+     "see": "Says it is nice, or it is normal.",
+     "means": "These words fit all of them.",
+     "next": "Ask, \"Which of the six is not normal, then?\""
+    },
+    {
+     "see": "Points or shows.",
+     "means": "Your child may know it and be looking for the word.",
+     "next": "Offer two words: \"Is it bent or straight?\""
+    },
+    {
+     "see": "Describes by touch or by sound.",
+     "means": "That is just as good. Some people always do.",
+     "next": "Try the next one with eyes shut, both of you."
+    }
+   ],
+   "safety": "Use only leaves that you know are safe. Wash hands after stones and leaves. Buttons and small stones are a choking risk for a child under 3 or one who mouths things."
+  },
+  "strike-out-three-words": {
+   "title": "Strike out three words",
+   "materials": "Paper and pencil.",
+   "setup": "Write this large: \"{text}\"",
+   "say": "Read it aloud. Each of you draws in a few lines what you see, or tells it, before you see or hear the other one. Ask, \"Which things did the text not tell?\" Your child strikes out three words that do no work, then puts in one detail that somebody could draw. One of many ways: \"{ex}\" Read both aloud.",
+   "watch": [
+    {
+     "see": "Puts in one thing that can be drawn.",
+     "means": "Your child used one detail in place of many words.",
+     "next": "Ask, \"Could one exact doing word help as well?\""
+    },
+    {
+     "see": "Adds five new describing words.",
+     "means": "More may feel like better.",
+     "next": "Say, \"You may keep only one. Which one?\""
+    },
+    {
+     "see": "Likes the first text better.",
+     "means": "Your child may enjoy the sound of it.",
+     "next": "Ask, \"What do you see when you hear it?\""
+    },
+    {
+     "see": "The two drawings do not look alike.",
+     "means": "That is the point of the test.",
+     "next": "Ask, \"Which word would have made them more alike?\""
+    }
+   ]
+  },
+  "one-place-two-moods": {
+   "title": "One place, two people",
+   "materials": "Paper and pencil.",
+   "setup": "The place is {place}, the real one or one in your head. Two people pass through it: {a}, and {b}.",
+   "say": "\"Make two or three sentences for each of them. What does this one notice there? Do not say how they feel.\" Read them to somebody, who guesses which is which. Ask, \"Which detail gave it away? Both see the same place. What did you leave out for each?\"",
+   "watch": [
+    {
+     "see": "Chooses different details for each.",
+     "means": "Your child shows it by what the person notices.",
+     "next": "Ask, \"Could one and the same thing be in both, seen in two ways?\""
+    },
+    {
+     "see": "Writes \"She was tired.\"",
+     "means": "That says it straight, which is fine elsewhere.",
+     "next": "Ask, \"What does a tired person look at first? The bench?\""
+    },
+    {
+     "see": "The listener guesses wrong.",
+     "means": "The details would fit both.",
+     "next": "Swap one detail and try another listener."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "sense": "Which sense does this detail speak to? Tap one. Then tap the check mark.",
+  "sense.s": "The words tell what one can see: color, shape, light or movement.",
+  "sense.h": "The words tell about a sound.",
+  "sense.f": "The words tell how it feels on the skin: rough, smooth, wet, warm or cold.",
+  "sense.n": "The words tell about a smell or a taste.",
+  "exact": "Which one word says this exactly? Tap one. Then tap the check mark.",
+  "exact.why": "The other words tell of another way of doing it. Try the sentence with each word.",
+  "exact.flip": "What does this word say? Tap one. Then tap the check mark.",
+  "job.empty": "Which sentence helps most? Tap one. Then tap the check mark.",
+  "job.empty.why": "Thick dust shows the years. A steaming cup shows that somebody was just here.",
+  "job.cold": "Which sentence helps most? Tap one. Then tap the check mark.",
+  "job.cold.why": "A frozen scarf shows the cold without the word.",
+  "job.old": "Which sentence helps most? Tap one. Then tap the check mark.",
+  "job.old.why": "Worn heels show the walking. A price tag shows new boots.",
+  "job.small": "Which sentence helps most? Tap one. Then tap the check mark.",
+  "job.small.why": "We know how big a teacup is.",
+  "job.loud": "Which sentence helps most? Tap one. Then tap the check mark.",
+  "job.loud.why": "A parrot that has to shout shows how loud it is.",
+  "job.lost": "Which sentence helps most? Tap one. Then tap the check mark.",
+  "job.lost.why": "Red thread is what the other bags do not have.",
+  "job.hurry": "Which sentence helps most? Tap one. Then tap the check mark.",
+  "job.hurry.why": "Half-eaten toast and a lost sock show that there was no time.",
+  "job.soup": "Which sentence helps most? Tap one. Then tap the check mark.",
+  "job.soup.why": "Steam on his glasses shows the heat. Nobody gulps down soup that is too hot.",
+  "job.calm": "Which sentence helps most? Tap one. Then tap the check mark.",
+  "job.calm.why": "Only still water works as a mirror.",
+  "job.bird": "Which sentence helps most? Tap one. Then tap the check mark.",
+  "job.bird.why": "Color and beak tell it from other birds. All birds have wings.",
+  "job.hungry": "Which sentence helps most? Tap one. Then tap the check mark.",
+  "job.hungry.why": "What they do shows it better than \"very\" three times.",
+  "job.steep": "Which sentence helps most? Tap one. Then tap the check mark.",
+  "job.steep.why": "On a level path a wheelbarrow stays where it is, and so does a marble.",
+  "job.heavy": "Which sentence helps most? Tap one. Then tap the check mark.",
+  "job.heavy.why": "Three people for one step show the weight.",
+  "job.dark": "Which sentence helps most? Tap one. Then tap the check mark.",
+  "job.dark.why": "Whoever has to feel for the wall cannot see it.",
+  "job.over": "Which sentence helps most? Tap one. Then tap the check mark.",
+  "job.over.why": "What is left over shows that everybody has gone.",
+  "job.quiet": "Which sentence helps most? Tap one. Then tap the check mark.",
+  "job.quiet.why": "Only where it is quiet can one hear a page from so far off.",
+  "job.ripe": "Which sentence helps most? Tap one. Then tap the check mark.",
+  "job.ripe.why": "A soft pear full of juice is ripe. A hard one is not yet.",
+  "job.locker": "Which sentence helps most? Tap one. Then tap the check mark.",
+  "job.locker.why": "The dent is what the other keys do not have."
+ }
+}

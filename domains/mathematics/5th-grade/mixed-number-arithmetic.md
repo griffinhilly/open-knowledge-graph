@@ -24,38 +24,49 @@ status: validated
 # Mixed Number Arithmetic
 
 ## Core Idea
-This topic consolidates all four operations with mixed numbers. Adding and subtracting mixed numbers with unlike denominators requires finding common denominators and potentially regrouping (borrowing a whole as a fraction). Multiplying and dividing mixed numbers requires conversion to improper fractions. The strategic question is always: "Should I convert to improper fractions first, or work with the mixed number form?" For addition and subtraction, either approach works; for multiplication and division, converting first is almost always more efficient. Students should be able to choose the best approach and verify answers through estimation.
+With mixed numbers you can add, take away, multiply and divide. To add or take away, make the parts alike, and sometimes trade a whole for parts. To multiply or divide, write each number as one fraction first: 2 3/4 is 11/4. Guess with whole numbers first. Then you can see if your answer can be right.
 
 ## How It's Best Learned
-Practice each operation individually first, then present mixed-operation problem sets where students must identify the operation and choose a strategy. Word problems are essential: recipes (adding/multiplying fractions), construction (subtracting lengths), sharing (dividing). Emphasize estimation as a check on every computation.
+1. Write four sums with the same two numbers, 2 1/2 and 1 1/4, one with each sign.
+2. Guess each answer with whole numbers.
+3. For plus and minus, make the parts alike: 2 2/4 + 1 1/4 = 3 3/4, and 2 2/4 − 1 1/4 = 1 1/4.
+4. For times: 5/2 × 5/4 = 25/8 = 3 1/8.
+5. For divided by: 5/2 ÷ 5/4 = 5/2 × 4/5 = 2. Check: 1 1/4 fits two times into 2 1/2.
+6. Before you take away, look at the fractions. Is the first one too small? Then trade a whole.
+7. Use it on a board you cut in a drawing, or a recipe for more people.
+
+If you are stuck, tell the story with easy whole numbers and see which sign you need.
 
 ## Common Misconceptions
-- Applying the wrong algorithm for the operation (using common denominators when multiplying, or multiplying straight across when adding).
-- Regrouping errors in subtraction of mixed numbers.
-- Not converting back to mixed number form after computing with improper fractions.
+- You make like parts for times. It is not wrong, but not needed. Multiply top with top and bottom with bottom.
+- You multiply only whole with whole and fraction with fraction. 2 3/4 × 1 1/2 is not 2 3/8 but 4 1/8. Two pieces are missing.
+- You add top numbers and bottom numbers. 3 2/3 + 1 1/2 is not 4 3/5 but 5 1/6.
+- You take the smaller fraction from the larger. In 4 1/3 − 1 3/4 you must open a whole. The answer is 2 7/12.
+- You turn the wrong fraction when you divide. Turn the second one.
+- You think dividing always makes less. That is so only when you divide by more than 1.
 
 ## Questions
 
 ```yaml
-- question: "You need to compute 2¾ × 1½. A classmate says to find a common denominator first, then multiply. What should you tell them?"
+- question: "You want to work out 2 3/4 × 1 1/2. What is a good first step?"
   type: multiple-choice
   options:
-    - "They're right — common denominators are needed for all fraction operations"
-    - "Convert both mixed numbers to improper fractions first, then multiply numerators and denominators straight across"
-    - "Multiply the whole-number parts together, then multiply the fraction parts together, then add"
-    - "Convert only the first number to an improper fraction, then multiply"
+    - "Make both bottom numbers the same, as for adding"
+    - "Write both as one fraction each: 11/4 and 3/2"
+    - "Multiply 2 × 1, then 3/4 × 1/2, and add these two"
+    - "Change only the first number into one fraction: 11/4"
   answer: 1
-  explanation: "Common denominators are needed for addition and subtraction — NOT for multiplication. For multiplication, convert both mixed numbers to improper fractions (2¾ = 11/4, 1½ = 3/2) and multiply straight across: 11/4 × 3/2 = 33/8 = 4⅛. Applying the addition algorithm to multiplication is the most common algorithm-confusion error when students have all four operations in front of them."
+  explanation: "11/4 × 3/2 = 33/8 = 4 1/8. Like parts are needed for plus and minus. 2 × 1 and 3/4 × 1/2 leave out two of the four pieces."
 
-- question: "You compute 4⅓ − 1¾ and get 3 7/12. Before finishing, you estimate: 4 − 2 = 2. What should you conclude?"
+- question: "You work out 4 1/3 − 1 3/4 and get 3 7/12. Your guess was 4 − 2 = 2. What does that tell you?"
   type: multiple-choice
   options:
-    - "The estimate confirms the answer — 3 7/12 is in the right ballpark"
-    - "Estimation is unreliable for subtraction of mixed numbers, so proceed with 3 7/12"
-    - "The estimate of 2 is close enough to 3 7/12 that no further check is needed"
-    - "The large gap between 2 and 3 7/12 signals an error — the correct answer is 2 7/12, which requires regrouping"
-  answer: 3
-  explanation: "Estimation's whole purpose is to catch exactly this kind of error. 4⅓ rounds to 4, 1¾ rounds to 2, so the answer should be near 4 − 2 = 2. Getting 3 7/12 ≈ 3.6 should immediately trigger a recheck. The correct answer is 2 7/12 — the student likely forgot to regroup (borrow a whole as a fraction) when the fraction part of the top number was smaller than the fraction part of the bottom."
+    - "The answer fits the guess well enough to stop here"
+    - "Something went wrong, so look at the trade again"
+    - "A guess never helps when you take away mixed numbers"
+    - "The guess must be wrong, since it has no fraction"
+  answer: 1
+  explanation: "3 7/12 is far from 2. One whole was opened and not taken off. The right answer is 2 7/12."
 
 - question: "To subtract mixed numbers, you must always convert to improper fractions first because regrouping doesn't work with fractions."
   type: true-false
@@ -70,15 +81,19 @@ Practice each operation individually first, then present mixed-operation problem
 - question: "Why is estimation especially important when working with mixed-number operations, and what kind of errors does it catch?"
   type: short-answer
   answer: "Estimation catches algorithm errors — cases where the wrong method was applied and produced a wildly wrong result. By rounding each mixed number to the nearest whole and estimating first, you set a plausible target. If the computed answer is far from that target, an error almost certainly occurred."
-  explanation: "The most damaging errors in mixed-number arithmetic — applying the wrong algorithm (adding instead of multiplying), forgetting to regroup, or failing to convert back to a mixed number — typically produce answers far from the true value. Estimation flags these before the wrong answer gets accepted. This habit also transfers to real contexts: doubling a recipe or measuring lumber where an unreasonable answer has practical consequences."
+  explanation: "A guess catches the wrong sign, a forgotten trade (one whole too many), and multiplying only whole by whole and fraction by fraction. Leaving 25/8 as it is does not change the size, since 25/8 and 3 1/8 are the same number."
 ```
 
 ## Explainer
 
-You've learned to add, subtract, and multiply fractions and mixed numbers as separate skills. This topic brings them together and asks the most important strategic question: **which form should I work in?** A mixed number like 2¾ and its improper fraction equivalent 11/4 represent the same quantity — converting between them is free, and the choice of which form to use can make a problem much easier or much harder.
+You know how to add, take away and multiply fractions and mixed numbers. Here you choose how to write them. A mixed number such as 2 3/4 is the same amount as 11/4. You can change from one to the other, so pick the one that makes the work easier.
 
-For **addition and subtraction**, you can work directly with mixed numbers or convert to improper fractions first. Working directly often feels more natural: add the whole-number parts separately from the fraction parts, then combine. For example, 2¾ + 1½: add 2 + 1 = 3, then ¾ + ½ = ¾ + 2/4 = 5/4 = 1¼, then combine: 3 + 1¼ = 4¼. The complication is **regrouping**: when subtracting and the fraction part of the top number is smaller than the fraction part of the bottom number (e.g., 4⅓ − 1¾), you must borrow 1 from the whole number and convert it to a fraction. This is analogous to borrowing in whole-number subtraction, but the fraction form makes it slightly trickier.
+To add, you can work with the whole numbers and the fractions apart. For 2 3/4 + 1 1/2, first add 2 + 1 = 3. Then add 3/4 + 2/4 = 5/4, which is 1 1/4. Together that makes 4 1/4.
 
-For **multiplication and division**, converting to improper fractions first is almost always the cleaner approach. Multiply 2¾ × 1⅓: convert to 11/4 × 4/3, then multiply straight across: 44/12 = 11/3 = 3⅔. Trying to multiply mixed numbers directly (distributing over the whole and fraction parts) is more error-prone and doesn't simplify the arithmetic. Division is the same: convert both numbers to improper fractions, then multiply by the reciprocal of the divisor. The "convert first" strategy works because multiplication and division algorithms for fractions are clean and simple — no common denominators needed.
+When you take away, look at the fractions. In 4 1/3 − 1 3/4 the first fraction is too small. So you open one whole and write it as parts, just as you trade a ten with whole numbers.
 
-**Estimation** is your most powerful error-checking tool here. Before computing, round each mixed number to the nearest whole number and estimate the answer. For 2¾ × 1⅓, estimate 3 × 1 = 3. The answer 3⅔ is close to 3 — plausible. If you had made an error and gotten 36/3 = 12, estimation would immediately flag that as wrong. This habit of estimating first prevents the category of errors where an algorithm is applied mechanically and produces a wildly wrong answer that goes unnoticed. In real contexts — doubling a recipe, measuring lumber, planning a schedule — an unreasonable answer has real consequences, and estimation is what catches it.
+To multiply, write both numbers as one fraction first. For 2 3/4 × 1 1/3, that is 11/4 × 4/3. Multiply top with top and bottom with bottom: 44/12, which is 11/3, or 3 2/3. You do not need like parts here.
+
+To divide, also write both as one fraction. Then turn the second one upside down and multiply.
+
+Guess first with whole numbers. 2 3/4 × 1 1/3 is about 3 × 1 = 3, so 3 2/3 can be right. An answer of 12 cannot.

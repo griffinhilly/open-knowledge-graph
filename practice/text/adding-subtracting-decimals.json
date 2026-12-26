@@ -1,0 +1,159 @@
+{
+ "title": "Adding and subtracting decimals",
+ "intro": "Your child is learning that only like places go together: tenths with tenths and hundredths with hundredths. When the points stand under one another, the places do too.",
+ "errors": {
+  "pushes-to-the-right-edge": {
+   "means": "Your child may be writing decimals like whole numbers, with the last digits under each other.",
+   "next": "Write a zero so that both have as many places. Then points stand under points."
+  },
+  "adds-the-parts-apart": {
+   "means": "Your child may read 3.7 and 2.45 as \"7 and 45.\"",
+   "next": "Say it with places: 7 tenths are 70 hundredths."
+  },
+  "other-sum": {
+   "means": "Your child may have read the sign wrongly.",
+   "next": "Point to the sign first."
+  },
+  "smaller-from-larger": {
+   "means": "Your child may be avoiding the trade.",
+   "next": "The top digit is too small, so trade one of the next place for ten."
+  },
+  "copies-the-last-digit": {
+   "means": "Your child may think that nothing is there to take away from.",
+   "next": "There is a zero above it. Trade one tenth for ten hundredths."
+  },
+  "forgets-the-trade": {
+   "means": "Your child may forget that one was traded.",
+   "next": "Cross out the digit when you trade and write the new one."
+  },
+  "uses-the-sign-it-sees": {
+   "means": "Your child may not see that a part is missing.",
+   "next": "Ask, \"Is the missing part smaller than the whole?\""
+  },
+  "leaves-the-end-out": {
+   "means": "Your child may be looking at the whole numbers only.",
+   "next": "Go on from the first number, first to the next whole one."
+  },
+  "doubts-a-right-one": {
+   "means": "Your child may be expecting a mistake.",
+   "next": "Write both with two places and add."
+  },
+  "believes-a-wrong-one": {
+   "means": "Your child may be checking the digits and not the size.",
+   "next": "Round first and ask, \"About how much must it be?\""
+  },
+  "takes-one-slip-for-the-other": {
+   "means": "Your child may see that it is wrong, but not yet how.",
+   "next": "Try it together: write the last digits under each other. Does this answer come out?"
+  },
+  "one-whole-off": {
+   "means": "Your child may have traded or carried the same whole twice.",
+   "next": "Work backward from the answer and ask, \"Do you get the first number?\""
+  },
+  "one-tenth-off": {
+   "means": "Your child may have traded one tenth too many.",
+   "next": "Add the answer to the first number and ask, \"Do you get the whole number?\""
+  }
+ },
+ "tasks": {
+  "different-lengths": {
+   "title": "Different lengths",
+   "about": "This checks whether your child can add and take away decimals of different lengths."
+  },
+  "how-did-kim-get-it": {
+   "title": "How did Kim get it?",
+   "about": "This checks whether your child can see how a wrong sum came about."
+  },
+  "up-to-the-whole": {
+   "title": "Up to the whole",
+   "about": "This checks whether your child can find the missing part up to a whole number."
+  },
+  "where-does-the-car-stop": {
+   "title": "Where does the car stop?",
+   "materials": "A measuring tape with centimeters laid out on the floor, a toy car, paper and a pencil.",
+   "setup": "Say this, with no written sum: {q}.",
+   "say": "Ask, \"Where will it stand, in meters? Work it out first and lay a slip of paper there.\" Your child moves the car and reads the tape. Answer: {a}. Ask, \"Which digit tells the full tens of centimeters? Why did you not add the last digits?\"",
+   "watch": [
+    {
+     "see": "Writes 0.80 for 0.8.",
+     "means": "Your child makes the places match.",
+     "next": "Ask, \"How many centimeters is that?\""
+    },
+    {
+     "see": "Works in centimeters, then goes back to meters.",
+     "means": "That is right, and a good check.",
+     "next": "Ask, \"How do the two ways look side by side?\""
+    },
+    {
+     "see": "Is off by a lot.",
+     "means": "The points were not in line.",
+     "next": "Before the next one ask, \"About where must it be?\""
+    },
+    {
+     "see": "Is off by a centimeter or two.",
+     "means": "Moving a car is never exact.",
+     "next": "Read the tape at the same end of the car each time."
+    }
+   ],
+   "safety": "Let a metal tape run back slowly, since its edge and end can cut or pinch. Take the tape off the floor after."
+  },
+  "mend-the-column": {
+   "title": "Mend the column",
+   "materials": "Squared paper (one digit in each square, the point on a line) and a pencil.",
+   "setup": "Write this down as if somebody handed it in: {s}.",
+   "say": "First ask, \"Can the size be right?\" Then write it in columns and ask, \"Where did it go wrong, or how do you know that it is right?\" Answer: {a}. Ask, \"What would you say to this person?\"",
+   "watch": [
+    {
+     "see": "Checks the size before the digits.",
+     "means": "That is a strong habit.",
+     "next": "Ask, \"And when the size fits, can it still be wrong?\""
+    },
+    {
+     "see": "Adds zeros to make both the same length.",
+     "means": "Your child knows that the zero changes nothing.",
+     "next": "Ask, \"Why may you put a zero there, but not before the 7 in 0.7?\""
+    },
+    {
+     "see": "Says only, \"Line up the points.\"",
+     "means": "Your child has the rule, and the reason is missing.",
+     "next": "Ask, \"What is mixed up when the points are not in line?\""
+    }
+   ]
+  },
+  "as-near-as-you-can": {
+   "title": "As near as you can",
+   "materials": "The digits 1 to 6 on six paper slips, and paper and a pencil for each player.",
+   "setup": "Both players write the frame: {g}.",
+   "say": "Say, \"Put five of the six digits into the frame, each once. Who gets nearer to {t}?\" Both work it out and check each other. Ask, \"Which place did you fill first? Why?\" Then, \"Change one digit. Can you get nearer still?\"",
+   "watch": [
+    {
+     "see": "Fills the ones place first.",
+     "means": "Your child knows which place counts most.",
+     "next": "Ask, \"Which digit matters least? Why?\""
+    },
+    {
+     "see": "Tries at random.",
+     "means": "That is fine for the first round.",
+     "next": "Ask, \"How much does the result change when you swap two tenths?\""
+    },
+    {
+     "see": "Makes a slip in the sum.",
+     "means": "The other player may find it.",
+     "next": "Write the points under each other and fill up with a zero."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "sums.plus": "What is the answer? Tap one. Then tap the check mark.",
+  "sums.plus.why": "Give both numbers as many places, with a zero if need be. Put point under point. Then add column by column.",
+  "sums.minus": "What is the answer? Tap one. Then tap the check mark.",
+  "sums.minus.why": "Give both numbers as many places, with a zero if need be. Put point under point. Trade where the top digit is too small.",
+  "kim": "How did Kim get this answer? Tap one. Then tap the check mark.",
+  "kim.ok": "Point is under point: tenths go with tenths, hundredths with hundredths.",
+  "kim.edge": "Kim wrote the last digits under each other, so tenths got mixed with hundredths.",
+  "kim.apart": "Kim added the parts after the point as if they were whole numbers. But tenths and hundredths are not the same size.",
+  "gap.gap": "Which number is missing? Tap one. Then tap the check mark.",
+  "gap.gap.why": "Go up to the next whole number first, then on. Or take the known part away from the whole."
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "title": "Adding three-digit numbers",
+ "intro": "Your child is learning to add hundreds to hundreds, tens to tens and ones to ones, when no place reaches ten. A shorter number is lined up at its ones.",
+ "errors": {
+  "other-sum": {
+   "means": "Your child may have read past the sign.",
+   "next": "Point to the sign and say aloud what it asks."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be adding the digits and losing track of what they stand for.",
+   "next": "Say it in full and ask, \"How many hundreds, tens and ones?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be guessing.",
+   "next": "Work it out on paper first, then look at the choices."
+  },
+  "uses-the-sign-it-sees": {
+   "means": "Your child may not see that a part is missing.",
+   "next": "Put the answer in the empty place and read the whole line aloud. Ask, \"Is it true?\""
+  },
+  "one-off": {
+   "means": "Your child may have lost count, or typed the wrong number.",
+   "next": "Work it out once more in another way."
+  }
+ },
+ "tasks": {
+  "a-shorter-number-joins": {
+   "title": "A shorter number joins",
+   "about": "This checks whether your child can add a shorter number to a three-digit number."
+  },
+  "sorted-by-places": {
+   "title": "Sorted by places",
+   "about": "This checks whether your child can find a sum written by places."
+  },
+  "one-number-is-hidden": {
+   "title": "One number is hidden",
+   "about": "This checks whether your child can find a missing number in a sum."
+  },
+  "empty-places": {
+   "title": "Empty places",
+   "materials": "Paper and pencil.",
+   "setup": "Agree how to draw numbers: a square is a hundred, a line is a ten, a dot is a one.",
+   "say": "Your child draws {a} and next to it {b}. Ask, \"How many squares, lines and dots are there together? So which number is it?\" Then write the two numbers one below the other, so that the same kinds stand together. Ask, \"Where in the drawing do you see the zero?\" Answer: {d}, which is {s}. About the zero: {z}.",
+   "watch": [
+    {
+     "see": "Writes the shorter number too far to the left.",
+     "means": "Your child may be starting every number at the front.",
+     "next": "Compare with the drawing and ask, \"Are these tens or hundreds?\""
+    },
+    {
+     "see": "Leaves the zero out in the answer or in the number.",
+     "means": "Your child may think that zero is nothing.",
+     "next": "Read aloud what is written and ask, \"How many hundreds?\""
+    },
+    {
+     "see": "Counts all the pieces as one number.",
+     "means": "Your child may not be keeping the kinds apart.",
+     "next": "Ask, \"Is a square worth as much as a dot?\""
+    },
+    {
+     "see": "Says the answer before drawing.",
+     "means": "Your child may be working with the places in the head.",
+     "next": "Ask, \"How can the drawing prove it?\""
+    }
+   ]
+  },
+  "forward-and-backward": {
+   "title": "Forward and backward",
+   "materials": "Paper and pencil.",
+   "setup": "Write {n}.",
+   "say": "Say, \"Now write it backward and add the two numbers.\" Ask, \"What do you notice about the total? Read it from both ends.\" Then your child tries other numbers with small digits. Ask, \"Why does this happen?\" Then try 582 and its backward number, and ask what is different. Answer: {n} + {r} = {s}, the same from both ends. The reason is that the first and the last place add the same two digits. In 582 + 285 = 867 the tens make 16, so a trade upsets it.",
+   "watch": [
+    {
+     "see": "Thinks it always works.",
+     "means": "Your child may trust a few examples.",
+     "next": "Try 582 and ask, \"What happens in the tens?\""
+    },
+    {
+     "see": "Finds that the hundreds and the ones add the same two digits.",
+     "means": "Your child has found the reason.",
+     "next": "Ask, \"And what does the middle do?\""
+    },
+    {
+     "see": "Turns the number round wrongly, such as 132 for 123.",
+     "means": "Your child may be swapping only two digits.",
+     "next": "Read it from the back, one digit at a time."
+    },
+    {
+     "see": "Goes on with a number that did not work.",
+     "means": "That is a good idea, and often it works after a few more rounds.",
+     "next": "Do it together. There is more of it on the page on adding large numbers."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "apart": "Which one is the same amount, sorted by places? Tap one. Then tap the check mark.",
+  "apart.why": "Add hundreds to hundreds, tens to tens, ones to ones."
+ }
+}

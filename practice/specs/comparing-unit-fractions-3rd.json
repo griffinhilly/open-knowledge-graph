@@ -1,0 +1,917 @@
+{
+ "topic": "comparing-unit-fractions-3rd",
+ "understand": {
+  "order": "1/2, 1/3, 1/4, 1/6, 1/8 gets smaller and smaller",
+  "line": "on a number line 1/8 lies closer to 0 than 1/4",
+  "crowd": "the places of 1/2, 1/3, 1/4 and so on come closer and closer together, and none reaches 0",
+  "reason": "you always have one part; the bottom number tells how small it is"
+ },
+ "can": {
+  "row": {
+   "claim": "recognize",
+   "does": "finds the row that is in order, from either end"
+  },
+  "place": {
+   "claim": "recognize",
+   "does": "finds how far from 0 a unit fraction lies"
+  },
+  "hang": {
+   "claim": "transfer",
+   "does": "places unit fractions on a line that was measured"
+  },
+  "answer": {
+   "claim": "explain",
+   "does": "answers somebody who has it wrong"
+  }
+ },
+ "errors": {
+  "bigger-bottom-is-bigger": {
+   "looks": "takes 1/8 for more than 1/6",
+   "suggests": "may go by the size of the bottom number",
+   "next": "cut one strip into 6 and an equal one into 8, compare one part of each"
+  },
+  "counts-from-the-wrong-end": {
+   "looks": "counts back from the far end",
+   "suggests": "may start at the nearer end",
+   "next": "ask: where does the line begin?"
+  },
+  "one-part-off": {
+   "looks": "is one part too many or too few",
+   "suggests": "may have lost count",
+   "next": "draw it and touch each part"
+  },
+  "mixes-one-pair": {
+   "looks": "has two of the three out of order",
+   "suggests": "may not have compared each pair",
+   "next": "take two at a time: which is the smaller piece?"
+  },
+  "takes-the-bottom-for-the-place": {
+   "looks": "puts 1/5 at 5 cm",
+   "suggests": "may read the bottom number as a length",
+   "next": "ask: how many equal steps does the line get? how long is one?"
+  },
+  "takes-away-the-bottom-number": {
+   "looks": "takes the bottom number away from the length",
+   "suggests": "may see a number to take away, not a number of parts",
+   "next": "fold a strip into that many parts"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-row-is-in-order",
+   "can": "row",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "row",
+    "items": [
+     {
+      "id": "up",
+      "show": "1/7, 1/12, 1/10",
+      "a": "1/12, 1/10, 1/7",
+      "no": {
+       "1/7, 1/10, 1/12": "bigger-bottom-is-bigger",
+       "1/10, 1/12, 1/7": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "down",
+      "show": "1/8, 1/9, 1/2",
+      "a": "1/2, 1/8, 1/9",
+      "no": {
+       "1/9, 1/8, 1/2": "bigger-bottom-is-bigger",
+       "1/8, 1/2, 1/9": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "up",
+      "show": "1/9, 1/20, 1/4",
+      "a": "1/20, 1/9, 1/4",
+      "no": {
+       "1/4, 1/9, 1/20": "bigger-bottom-is-bigger",
+       "1/20, 1/4, 1/9": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "down",
+      "show": "1/9, 1/6, 1/20",
+      "a": "1/6, 1/9, 1/20",
+      "no": {
+       "1/20, 1/9, 1/6": "bigger-bottom-is-bigger",
+       "1/6, 1/20, 1/9": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "up",
+      "show": "1/6, 1/4, 1/9",
+      "a": "1/9, 1/6, 1/4",
+      "no": {
+       "1/4, 1/6, 1/9": "bigger-bottom-is-bigger",
+       "1/6, 1/9, 1/4": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "down",
+      "show": "1/3, 1/8, 1/6",
+      "a": "1/3, 1/6, 1/8",
+      "no": {
+       "1/8, 1/6, 1/3": "bigger-bottom-is-bigger",
+       "1/6, 1/3, 1/8": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "up",
+      "show": "1/12, 1/15, 1/6",
+      "a": "1/15, 1/12, 1/6",
+      "no": {
+       "1/6, 1/12, 1/15": "bigger-bottom-is-bigger",
+       "1/15, 1/6, 1/12": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "down",
+      "show": "1/8, 1/5, 1/15",
+      "a": "1/5, 1/8, 1/15",
+      "no": {
+       "1/15, 1/8, 1/5": "bigger-bottom-is-bigger",
+       "1/5, 1/15, 1/8": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "up",
+      "show": "1/7, 1/20, 1/9",
+      "a": "1/20, 1/9, 1/7",
+      "no": {
+       "1/7, 1/9, 1/20": "bigger-bottom-is-bigger",
+       "1/9, 1/20, 1/7": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "down",
+      "show": "1/8, 1/20, 1/9",
+      "a": "1/8, 1/9, 1/20",
+      "no": {
+       "1/20, 1/9, 1/8": "bigger-bottom-is-bigger",
+       "1/9, 1/8, 1/20": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "up",
+      "show": "1/10, 1/8, 1/12",
+      "a": "1/12, 1/10, 1/8",
+      "no": {
+       "1/8, 1/10, 1/12": "bigger-bottom-is-bigger",
+       "1/12, 1/8, 1/10": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "down",
+      "show": "1/15, 1/5, 1/10",
+      "a": "1/5, 1/10, 1/15",
+      "no": {
+       "1/15, 1/10, 1/5": "bigger-bottom-is-bigger",
+       "1/5, 1/15, 1/10": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "up",
+      "show": "1/15, 1/8, 1/20",
+      "a": "1/20, 1/15, 1/8",
+      "no": {
+       "1/8, 1/15, 1/20": "bigger-bottom-is-bigger",
+       "1/15, 1/20, 1/8": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "down",
+      "show": "1/9, 1/20, 1/5",
+      "a": "1/5, 1/9, 1/20",
+      "no": {
+       "1/20, 1/9, 1/5": "bigger-bottom-is-bigger",
+       "1/9, 1/5, 1/20": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "up",
+      "show": "1/7, 1/3, 1/10",
+      "a": "1/10, 1/7, 1/3",
+      "no": {
+       "1/3, 1/7, 1/10": "bigger-bottom-is-bigger",
+       "1/10, 1/3, 1/7": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "down",
+      "show": "1/20, 1/3, 1/5",
+      "a": "1/3, 1/5, 1/20",
+      "no": {
+       "1/20, 1/5, 1/3": "bigger-bottom-is-bigger",
+       "1/3, 1/20, 1/5": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "up",
+      "show": "1/15, 1/2, 1/20",
+      "a": "1/20, 1/15, 1/2",
+      "no": {
+       "1/2, 1/15, 1/20": "bigger-bottom-is-bigger",
+       "1/15, 1/20, 1/2": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "down",
+      "show": "1/10, 1/2, 1/5",
+      "a": "1/2, 1/5, 1/10",
+      "no": {
+       "1/10, 1/5, 1/2": "bigger-bottom-is-bigger",
+       "1/5, 1/2, 1/10": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "up",
+      "show": "1/9, 1/15, 1/5",
+      "a": "1/15, 1/9, 1/5",
+      "no": {
+       "1/5, 1/9, 1/15": "bigger-bottom-is-bigger",
+       "1/15, 1/5, 1/9": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "down",
+      "show": "1/8, 1/2, 1/5",
+      "a": "1/2, 1/5, 1/8",
+      "no": {
+       "1/8, 1/5, 1/2": "bigger-bottom-is-bigger",
+       "1/2, 1/8, 1/5": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "up",
+      "show": "1/6, 1/15, 1/9",
+      "a": "1/15, 1/9, 1/6",
+      "no": {
+       "1/6, 1/9, 1/15": "bigger-bottom-is-bigger",
+       "1/9, 1/15, 1/6": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "down",
+      "show": "1/15, 1/2, 1/3",
+      "a": "1/2, 1/3, 1/15",
+      "no": {
+       "1/15, 1/3, 1/2": "bigger-bottom-is-bigger",
+       "1/3, 1/2, 1/15": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "up",
+      "show": "1/4, 1/3, 1/10",
+      "a": "1/10, 1/4, 1/3",
+      "no": {
+       "1/3, 1/4, 1/10": "bigger-bottom-is-bigger",
+       "1/10, 1/3, 1/4": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "down",
+      "show": "1/6, 1/3, 1/4",
+      "a": "1/3, 1/4, 1/6",
+      "no": {
+       "1/6, 1/4, 1/3": "bigger-bottom-is-bigger",
+       "1/3, 1/6, 1/4": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "up",
+      "show": "1/12, 1/5, 1/9",
+      "a": "1/12, 1/9, 1/5",
+      "no": {
+       "1/5, 1/9, 1/12": "bigger-bottom-is-bigger",
+       "1/9, 1/12, 1/5": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "down",
+      "show": "1/20, 1/2, 1/5",
+      "a": "1/2, 1/5, 1/20",
+      "no": {
+       "1/20, 1/5, 1/2": "bigger-bottom-is-bigger",
+       "1/5, 1/2, 1/20": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "up",
+      "show": "1/4, 1/20, 1/15",
+      "a": "1/20, 1/15, 1/4",
+      "no": {
+       "1/4, 1/15, 1/20": "bigger-bottom-is-bigger",
+       "1/20, 1/4, 1/15": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "down",
+      "show": "1/6, 1/4, 1/7",
+      "a": "1/4, 1/6, 1/7",
+      "no": {
+       "1/7, 1/6, 1/4": "bigger-bottom-is-bigger",
+       "1/4, 1/7, 1/6": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "up",
+      "show": "1/2, 1/15, 1/10",
+      "a": "1/15, 1/10, 1/2",
+      "no": {
+       "1/2, 1/10, 1/15": "bigger-bottom-is-bigger",
+       "1/10, 1/15, 1/2": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "down",
+      "show": "1/2, 1/20, 1/9",
+      "a": "1/2, 1/9, 1/20",
+      "no": {
+       "1/20, 1/9, 1/2": "bigger-bottom-is-bigger",
+       "1/9, 1/2, 1/20": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "up",
+      "show": "1/15, 1/20, 1/3",
+      "a": "1/20, 1/15, 1/3",
+      "no": {
+       "1/3, 1/15, 1/20": "bigger-bottom-is-bigger",
+       "1/20, 1/3, 1/15": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "down",
+      "show": "1/9, 1/15, 1/3",
+      "a": "1/3, 1/9, 1/15",
+      "no": {
+       "1/15, 1/9, 1/3": "bigger-bottom-is-bigger",
+       "1/3, 1/15, 1/9": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "up",
+      "show": "1/9, 1/15, 1/12",
+      "a": "1/15, 1/12, 1/9",
+      "no": {
+       "1/9, 1/12, 1/15": "bigger-bottom-is-bigger",
+       "1/12, 1/15, 1/9": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "down",
+      "show": "1/9, 1/20, 1/3",
+      "a": "1/3, 1/9, 1/20",
+      "no": {
+       "1/20, 1/9, 1/3": "bigger-bottom-is-bigger",
+       "1/9, 1/3, 1/20": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "up",
+      "show": "1/8, 1/4, 1/9",
+      "a": "1/9, 1/8, 1/4",
+      "no": {
+       "1/4, 1/8, 1/9": "bigger-bottom-is-bigger",
+       "1/9, 1/4, 1/8": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "down",
+      "show": "1/5, 1/2, 1/15",
+      "a": "1/2, 1/5, 1/15",
+      "no": {
+       "1/15, 1/5, 1/2": "bigger-bottom-is-bigger",
+       "1/2, 1/15, 1/5": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "up",
+      "show": "1/7, 1/3, 1/4",
+      "a": "1/7, 1/4, 1/3",
+      "no": {
+       "1/3, 1/4, 1/7": "bigger-bottom-is-bigger",
+       "1/4, 1/7, 1/3": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "down",
+      "show": "1/7, 1/10, 1/4",
+      "a": "1/4, 1/7, 1/10",
+      "no": {
+       "1/10, 1/7, 1/4": "bigger-bottom-is-bigger",
+       "1/7, 1/4, 1/10": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "up",
+      "show": "1/4, 1/20, 1/10",
+      "a": "1/20, 1/10, 1/4",
+      "no": {
+       "1/4, 1/10, 1/20": "bigger-bottom-is-bigger",
+       "1/20, 1/4, 1/10": "mixes-one-pair"
+      }
+     },
+     {
+      "id": "down",
+      "show": "1/10, 1/9, 1/12",
+      "a": "1/9, 1/10, 1/12",
+      "no": {
+       "1/12, 1/10, 1/9": "bigger-bottom-is-bigger",
+       "1/9, 1/12, 1/10": "mixes-one-pair"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "how-far-from-zero",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "far",
+    "items": [
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 72 cm long. Look for 1/6.",
+      "a": "12 cm from 0",
+      "no": {
+       "6 cm from 0": "takes-the-bottom-for-the-place",
+       "66 cm from 0": "takes-away-the-bottom-number"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 12 cm long. Look for 1/4.",
+      "a": "3 cm from 0",
+      "no": {
+       "4 cm from 0": "takes-the-bottom-for-the-place",
+       "8 cm from 0": "takes-away-the-bottom-number"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 48 cm long. Look for 1/4.",
+      "a": "12 cm from 0",
+      "no": {
+       "36 cm from 0": "counts-from-the-wrong-end",
+       "16 cm from 0": "one-part-off"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 36 cm long. Look for 1/12.",
+      "a": "3 cm from 0",
+      "no": {
+       "12 cm from 0": "takes-the-bottom-for-the-place",
+       "33 cm from 0": "counts-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 48 cm long. Look for 1/2.",
+      "a": "24 cm from 0",
+      "no": {
+       "2 cm from 0": "takes-the-bottom-for-the-place",
+       "16 cm from 0": "one-part-off"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 20 cm long. Look for 1/10.",
+      "a": "2 cm from 0",
+      "no": {
+       "10 cm from 0": "takes-the-bottom-for-the-place",
+       "18 cm from 0": "counts-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 120 cm long. Look for 1/6.",
+      "a": "20 cm from 0",
+      "no": {
+       "6 cm from 0": "takes-the-bottom-for-the-place",
+       "114 cm from 0": "takes-away-the-bottom-number"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 72 cm long. Look for 1/8.",
+      "a": "9 cm from 0",
+      "no": {
+       "8 cm from 0": "takes-the-bottom-for-the-place",
+       "64 cm from 0": "takes-away-the-bottom-number"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 24 cm long. Look for 1/4.",
+      "a": "6 cm from 0",
+      "no": {
+       "4 cm from 0": "takes-the-bottom-for-the-place",
+       "20 cm from 0": "takes-away-the-bottom-number"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 36 cm long. Look for 1/4.",
+      "a": "9 cm from 0",
+      "no": {
+       "4 cm from 0": "takes-the-bottom-for-the-place",
+       "12 cm from 0": "one-part-off"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 40 cm long. Look for 1/10.",
+      "a": "4 cm from 0",
+      "no": {
+       "10 cm from 0": "takes-the-bottom-for-the-place",
+       "30 cm from 0": "takes-away-the-bottom-number"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 120 cm long. Look for 1/3.",
+      "a": "40 cm from 0",
+      "no": {
+       "3 cm from 0": "takes-the-bottom-for-the-place",
+       "30 cm from 0": "one-part-off"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 60 cm long. Look for 1/6.",
+      "a": "10 cm from 0",
+      "no": {
+       "50 cm from 0": "counts-from-the-wrong-end",
+       "12 cm from 0": "one-part-off"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 100 cm long. Look for 1/4.",
+      "a": "25 cm from 0",
+      "no": {
+       "4 cm from 0": "takes-the-bottom-for-the-place",
+       "20 cm from 0": "one-part-off"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 72 cm long. Look for 1/9.",
+      "a": "8 cm from 0",
+      "no": {
+       "9 cm from 0": "takes-the-bottom-for-the-place",
+       "64 cm from 0": "counts-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 120 cm long. Look for 1/4.",
+      "a": "30 cm from 0",
+      "no": {
+       "4 cm from 0": "takes-the-bottom-for-the-place",
+       "24 cm from 0": "one-part-off"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 30 cm long. Look for 1/2.",
+      "a": "15 cm from 0",
+      "no": {
+       "2 cm from 0": "takes-the-bottom-for-the-place",
+       "10 cm from 0": "one-part-off"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 20 cm long. Look for 1/2.",
+      "a": "10 cm from 0",
+      "no": {
+       "2 cm from 0": "takes-the-bottom-for-the-place",
+       "18 cm from 0": "takes-away-the-bottom-number"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 60 cm long. Look for 1/4.",
+      "a": "15 cm from 0",
+      "no": {
+       "4 cm from 0": "takes-the-bottom-for-the-place",
+       "12 cm from 0": "one-part-off"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 72 cm long. Look for 1/12.",
+      "a": "6 cm from 0",
+      "no": {
+       "12 cm from 0": "takes-the-bottom-for-the-place",
+       "66 cm from 0": "counts-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 48 cm long. Look for 1/8.",
+      "a": "6 cm from 0",
+      "no": {
+       "8 cm from 0": "takes-the-bottom-for-the-place",
+       "40 cm from 0": "takes-away-the-bottom-number"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 72 cm long. Look for 1/4.",
+      "a": "18 cm from 0",
+      "no": {
+       "4 cm from 0": "takes-the-bottom-for-the-place",
+       "68 cm from 0": "takes-away-the-bottom-number"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 48 cm long. Look for 1/3.",
+      "a": "16 cm from 0",
+      "no": {
+       "3 cm from 0": "takes-the-bottom-for-the-place",
+       "12 cm from 0": "one-part-off"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 120 cm long. Look for 1/2.",
+      "a": "60 cm from 0",
+      "no": {
+       "40 cm from 0": "one-part-off",
+       "118 cm from 0": "takes-away-the-bottom-number"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 60 cm long. Look for 1/12.",
+      "a": "5 cm from 0",
+      "no": {
+       "55 cm from 0": "counts-from-the-wrong-end",
+       "48 cm from 0": "takes-away-the-bottom-number"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 30 cm long. Look for 1/6.",
+      "a": "5 cm from 0",
+      "no": {
+       "6 cm from 0": "takes-the-bottom-for-the-place",
+       "25 cm from 0": "counts-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 72 cm long. Look for 1/3.",
+      "a": "24 cm from 0",
+      "no": {
+       "3 cm from 0": "takes-the-bottom-for-the-place",
+       "18 cm from 0": "one-part-off"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 120 cm long. Look for 1/12.",
+      "a": "10 cm from 0",
+      "no": {
+       "110 cm from 0": "counts-from-the-wrong-end",
+       "108 cm from 0": "takes-away-the-bottom-number"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 48 cm long. Look for 1/6.",
+      "a": "8 cm from 0",
+      "no": {
+       "6 cm from 0": "takes-the-bottom-for-the-place",
+       "40 cm from 0": "counts-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 30 cm long. Look for 1/5.",
+      "a": "6 cm from 0",
+      "no": {
+       "5 cm from 0": "takes-the-bottom-for-the-place",
+       "25 cm from 0": "takes-away-the-bottom-number"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 36 cm long. Look for 1/2.",
+      "a": "18 cm from 0",
+      "no": {
+       "2 cm from 0": "takes-the-bottom-for-the-place",
+       "12 cm from 0": "one-part-off"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 48 cm long. Look for 1/12.",
+      "a": "4 cm from 0",
+      "no": {
+       "44 cm from 0": "counts-from-the-wrong-end",
+       "36 cm from 0": "takes-away-the-bottom-number"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 12 cm long. Look for 1/3.",
+      "a": "4 cm from 0",
+      "no": {
+       "3 cm from 0": "takes-the-bottom-for-the-place",
+       "8 cm from 0": "counts-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 60 cm long. Look for 1/2.",
+      "a": "30 cm from 0",
+      "no": {
+       "2 cm from 0": "takes-the-bottom-for-the-place",
+       "20 cm from 0": "one-part-off"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 100 cm long. Look for 1/2.",
+      "a": "50 cm from 0",
+      "no": {
+       "2 cm from 0": "takes-the-bottom-for-the-place",
+       "98 cm from 0": "takes-away-the-bottom-number"
+      }
+     },
+     {
+      "id": "at",
+      "show": "The line from 0 to 1 is 30 cm long. Look for 1/3.",
+      "a": "10 cm from 0",
+      "no": {
+       "3 cm from 0": "takes-the-bottom-for-the-place",
+       "20 cm from 0": "counts-from-the-wrong-end"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "fractions-on-a-long-strip",
+   "can": "hang",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "fs": "1/2, 1/3, 1/4 and 1/6",
+      "ans": "60, 40, 30 and 20 cm from 0"
+     },
+     {
+      "fs": "1/2, 1/4, 1/8 and 1/10",
+      "ans": "60, 30, 15 and 12 cm from 0"
+     },
+     {
+      "fs": "1/3, 1/5, 1/6 and 1/8",
+      "ans": "40, 24, 20 and 15 cm from 0"
+     },
+     {
+      "fs": "1/2, 1/3, 1/5 and 1/12",
+      "ans": "60, 40, 24 and 10 cm from 0"
+     }
+    ]
+   },
+   "materials": "a strip of paper 120 cm long, taped together from sheets, on the floor | ruler or tape measure | pencil | small paper notes",
+   "setup": "write 0 at the left end of the strip and 1 at the right end | write {fs} on notes",
+   "ask": "say: put each note where it belongs. First by eye, then measure | answer: {ans} | ask: where are the notes close together? why there? | then: is there room for one more between 0 and your last note? which fraction?",
+   "watch": [
+    {
+     "see": "divides 120 by the bottom number",
+     "means": "may know what the bottom number asks for",
+     "next": "ask: where would 1/60 lie?"
+    },
+    {
+     "see": "puts the notes at even distances",
+     "means": "may see a row of numbers and not their size",
+     "next": "measure one of them together"
+    },
+    {
+     "see": "puts the largest bottom number farthest to the right",
+     "means": "may go by the size of the bottom number",
+     "next": "ask: one step of how many?"
+    },
+    {
+     "see": "says that there is always room for one more",
+     "means": "right, for ever",
+     "next": "ask: how close to 0 can we get?"
+    }
+   ],
+   "safety": "keep the strip out of the walkway: paper slides"
+  },
+  {
+   "id": "what-would-you-tell-them",
+   "can": "answer",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "says": "I take 1/10 of the prize money, 10 is the most!",
+      "a": "1/10 is one part of ten, so it is less than 1/2 or 1/5",
+      "v": "knows it, but cannot yet help the other one",
+      "g": "what may they have been thinking of?"
+     },
+     {
+      "says": "1/4 and 1/5 are the same, both have a 1 on top.",
+      "a": "one part each time, but a fifth is a smaller part than a fourth",
+      "v": "knows it, but cannot yet help the other one",
+      "g": "what may they have been thinking of?"
+     },
+     {
+      "says": "1/3 is less than 1/5, since 3 is less than 5.",
+      "a": "three parts are larger parts than five, so 1/3 is more",
+      "v": "knows it, but cannot yet help the other one",
+      "g": "what may they have been thinking of?"
+     },
+     {
+      "says": "My 1/8 is more than your 1/4: my ribbon was much longer.",
+      "a": "that can be true: the wholes are not the same size; for one and the same ribbon 1/4 is more",
+      "v": "not so fast: with a longer ribbon it can be true",
+      "g": "how long was each ribbon?"
+     },
+     {
+      "says": "1/100 is almost nothing, so 1/1000 must be nothing at all.",
+      "a": "1/1000 is smaller still, but it is not 0: a thousand of them make 1",
+      "v": "knows it, but cannot yet help the other one",
+      "g": "what may they have been thinking of?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read it out in the voice of somebody who is quite sure",
+   "ask": "say: here is what somebody said: {says} | ask: what would you tell them? you may draw | answer: {a}",
+   "watch": [
+    {
+     "see": "draws the same whole twice and cuts it both ways",
+     "means": "a proof anybody can see",
+     "next": "ask: could you say it without a drawing?"
+    },
+    {
+     "see": "says only that it is wrong",
+     "means": "{v}",
+     "next": "ask: {g}"
+    },
+    {
+     "see": "uses the rule: larger bottom number, smaller fraction",
+     "means": "right as long as the top and the whole are the same",
+     "next": "ask: and why is that so?"
+    },
+    {
+     "see": "asks whether the wholes are the same",
+     "means": "a sharp question",
+     "next": "ask: could it be true with two different wholes?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "sharing and fitting": "comparing-unit-fractions",
+  "several parts": "fractions-on-number-line-comparison-3rd"
+ },
+ "sources": [
+  "https://files.eric.ed.gov/fulltext/EJ1139514.pdf",
+  "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2013.00715/full"
+ ],
+ "lines": {
+  "row.up": "Which row goes from the smallest to the largest?",
+  "row.up.why": "with 1 on top, the largest bottom number is the smallest fraction, because the whole is cut into more parts | so the row begins with the largest bottom number",
+  "row.down": "Which row goes from the largest to the smallest?",
+  "row.down.why": "with 1 on top, the smallest bottom number is the largest fraction, because the whole is cut into fewer parts | so the row begins with the smallest bottom number",
+  "far.at": "Where does the fraction lie?",
+  "far.at.why": "the bottom number tells into how many equal steps you cut the line; the fraction lies at the end of the first step | for example: 60 cm cut into 5 steps, 60 ÷ 5 = 12, so 1/5 lies at 12 cm"
+ }
+}

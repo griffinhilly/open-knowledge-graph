@@ -1,0 +1,652 @@
+{
+ "topic": "comparing-numbers-1-to-20",
+ "understand": {
+  "open": "the wide side of the sign is at the larger number, the point at the smaller one",
+  "read": "read from left to right: 8 < 12 says that 8 is less than 12; which number stands first changes the sign, not the amounts",
+  "same": "the equals sign says: both sides are the same amount; so 7 = 7 and 9 = 5 + 4 are fine"
+ },
+ "can": {
+  "sign": {
+   "claim": "recognize",
+   "does": "puts a sign between two sides"
+  },
+  "true": {
+   "claim": "explain",
+   "does": "tells whether a line with a sign is true"
+  },
+  "arms": {
+   "claim": "produce",
+   "does": "makes the sign and reads it aloud"
+  },
+  "even": {
+   "claim": "transfer",
+   "does": "makes two amounts the same"
+  }
+ },
+ "errors": {
+  "misses-equal": {
+   "looks": "chooses larger or smaller though both sides are the same",
+   "suggests": "may not have worked out both sides",
+   "next": "work out each side and write the number under it"
+  },
+  "calls-them-equal": {
+   "looks": "says equal for two sides that differ",
+   "suggests": "may see the sign as a sign for work, not for the same amount",
+   "next": "ask: how much is the left side? how much is the right side?"
+  },
+  "sign-the-other-way": {
+   "looks": "puts the sign the other way round",
+   "suggests": "may know which is more and not which way the sign goes",
+   "next": "the wide side is at the larger number; read it aloud"
+  },
+  "reads-the-sign-backward": {
+   "looks": "takes < for more, or > for less",
+   "suggests": "may not know which way the sign goes",
+   "next": "show the wide side with your arms, then read from left to right"
+  },
+  "wants-a-sum-before-the-sign": {
+   "looks": "says that 7 = 7 or 9 = 5 + 4 cannot be",
+   "suggests": "may think that the sign means: here comes the answer",
+   "next": "say: is the same as, instead of equals"
+  },
+  "takes-equal-for-next-to-each-other": {
+   "looks": "says that two different numbers are equal",
+   "suggests": "may not mind what the sign says",
+   "next": "say: is the same as; is that true?"
+  },
+  "does-not-work-it-out": {
+   "looks": "says true though the sum does not fit",
+   "suggests": "may trust how it looks",
+   "next": "work out each side"
+  },
+  "reads-only-to-the-first-number": {
+   "looks": "says not true because the sum is not the next number",
+   "suggests": "may read only up to the first number after the sign",
+   "next": "cover the sign; how much is on each side?"
+  }
+ },
+ "lines": {
+  "true": "is this true?",
+  "true.yes.sign": "the wide side is at the larger number",
+  "true.no.sign": "the wide side is at the smaller number, so the sign must be turned",
+  "true.yes.same": "both sides are the same number, and just that is what the sign says",
+  "true.no.same": "the numbers are not the same",
+  "true.yes.sum": "both sides are the same amount",
+  "true.no.sum": "work out both sides: they are not the same amount",
+  "true.yes": "both sides fit the sign",
+  "true.no": "the sides do not fit the sign"
+ },
+ "tasks": [
+  {
+   "id": "sums-on-both-sides",
+   "can": "sign",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "compareSign",
+   "params": {
+    "as": "sum",
+    "max": 20
+   },
+   "items": 8
+  },
+  {
+   "id": "true-or-not-true",
+   "can": "true",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "true",
+    "groups": {
+     "yes": "true",
+     "no": "not true"
+    },
+    "items": [
+     {
+      "t": "10 < 18",
+      "g": "yes",
+      "e": {
+       "no": "reads-the-sign-backward"
+      },
+      "w": "yes.sign"
+     },
+     {
+      "t": "6 > 8",
+      "g": "no",
+      "e": {
+       "yes": "reads-the-sign-backward"
+      },
+      "w": "no.sign"
+     },
+     {
+      "t": "15 = 8 + 7",
+      "g": "yes",
+      "e": {
+       "no": "wants-a-sum-before-the-sign"
+      },
+      "w": "yes.sum"
+     },
+     {
+      "t": "14 = 7 + 8",
+      "g": "no",
+      "e": {
+       "yes": "does-not-work-it-out"
+      },
+      "w": "no.sum"
+     },
+     {
+      "t": "4 = 4",
+      "g": "yes",
+      "e": {
+       "no": "wants-a-sum-before-the-sign"
+      },
+      "w": "yes.same"
+     },
+     {
+      "t": "14 = 11",
+      "g": "no",
+      "e": {
+       "yes": "takes-equal-for-next-to-each-other"
+      },
+      "w": "no.same"
+     },
+     {
+      "t": "8 < 19",
+      "g": "yes",
+      "e": {
+       "no": "reads-the-sign-backward"
+      },
+      "w": "yes.sign"
+     },
+     {
+      "t": "9 < 3",
+      "g": "no",
+      "e": {
+       "yes": "reads-the-sign-backward"
+      },
+      "w": "no.sign"
+     },
+     {
+      "t": "7 = 5 + 2",
+      "g": "yes",
+      "e": {
+       "no": "wants-a-sum-before-the-sign"
+      },
+      "w": "yes.sum"
+     },
+     {
+      "t": "8 = 4 + 3",
+      "g": "no",
+      "e": {
+       "yes": "does-not-work-it-out"
+      },
+      "w": "no.sum"
+     },
+     {
+      "t": "2 + 5 = 3 + 4",
+      "g": "yes",
+      "e": {
+       "no": "reads-only-to-the-first-number"
+      },
+      "w": "yes.sum"
+     },
+     {
+      "t": "9 + 7 = 8 + 10",
+      "g": "no",
+      "e": {
+       "yes": "does-not-work-it-out"
+      },
+      "w": "no.sum"
+     },
+     {
+      "t": "8 < 18",
+      "g": "yes",
+      "e": {
+       "no": "reads-the-sign-backward"
+      },
+      "w": "yes.sign"
+     },
+     {
+      "t": "19 < 11",
+      "g": "no",
+      "e": {
+       "yes": "reads-the-sign-backward"
+      },
+      "w": "no.sign"
+     },
+     {
+      "t": "15 = 7 + 8",
+      "g": "yes",
+      "e": {
+       "no": "wants-a-sum-before-the-sign"
+      },
+      "w": "yes.sum"
+     },
+     {
+      "t": "14 = 8 + 4",
+      "g": "no",
+      "e": {
+       "yes": "does-not-work-it-out"
+      },
+      "w": "no.sum"
+     },
+     {
+      "t": "8 = 8",
+      "g": "yes",
+      "e": {
+       "no": "wants-a-sum-before-the-sign"
+      },
+      "w": "yes.same"
+     },
+     {
+      "t": "11 = 16",
+      "g": "no",
+      "e": {
+       "yes": "takes-equal-for-next-to-each-other"
+      },
+      "w": "no.same"
+     },
+     {
+      "t": "16 > 3",
+      "g": "yes",
+      "e": {
+       "no": "reads-the-sign-backward"
+      },
+      "w": "yes.sign"
+     },
+     {
+      "t": "7 < 5",
+      "g": "no",
+      "e": {
+       "yes": "reads-the-sign-backward"
+      },
+      "w": "no.sign"
+     },
+     {
+      "t": "17 = 8 + 9",
+      "g": "yes",
+      "e": {
+       "no": "wants-a-sum-before-the-sign"
+      },
+      "w": "yes.sum"
+     },
+     {
+      "t": "9 = 7 + 3",
+      "g": "no",
+      "e": {
+       "yes": "does-not-work-it-out"
+      },
+      "w": "no.sum"
+     },
+     {
+      "t": "9 + 8 = 3 + 14",
+      "g": "yes",
+      "e": {
+       "no": "reads-only-to-the-first-number"
+      },
+      "w": "yes.sum"
+     },
+     {
+      "t": "5 + 3 = 7 + 0",
+      "g": "no",
+      "e": {
+       "yes": "does-not-work-it-out"
+      },
+      "w": "no.sum"
+     },
+     {
+      "t": "10 < 17",
+      "g": "yes",
+      "e": {
+       "no": "reads-the-sign-backward"
+      },
+      "w": "yes.sign"
+     },
+     {
+      "t": "2 > 9",
+      "g": "no",
+      "e": {
+       "yes": "reads-the-sign-backward"
+      },
+      "w": "no.sign"
+     },
+     {
+      "t": "10 = 7 + 3",
+      "g": "yes",
+      "e": {
+       "no": "wants-a-sum-before-the-sign"
+      },
+      "w": "yes.sum"
+     },
+     {
+      "t": "12 = 7 + 4",
+      "g": "no",
+      "e": {
+       "yes": "does-not-work-it-out"
+      },
+      "w": "no.sum"
+     },
+     {
+      "t": "15 = 15",
+      "g": "yes",
+      "e": {
+       "no": "wants-a-sum-before-the-sign"
+      },
+      "w": "yes.same"
+     },
+     {
+      "t": "10 = 11",
+      "g": "no",
+      "e": {
+       "yes": "takes-equal-for-next-to-each-other"
+      },
+      "w": "no.same"
+     },
+     {
+      "t": "19 > 15",
+      "g": "yes",
+      "e": {
+       "no": "reads-the-sign-backward"
+      },
+      "w": "yes.sign"
+     },
+     {
+      "t": "9 > 14",
+      "g": "no",
+      "e": {
+       "yes": "reads-the-sign-backward"
+      },
+      "w": "no.sign"
+     },
+     {
+      "t": "14 = 8 + 6",
+      "g": "yes",
+      "e": {
+       "no": "wants-a-sum-before-the-sign"
+      },
+      "w": "yes.sum"
+     },
+     {
+      "t": "8 = 2 + 5",
+      "g": "no",
+      "e": {
+       "yes": "does-not-work-it-out"
+      },
+      "w": "no.sum"
+     },
+     {
+      "t": "3 + 2 = 4 + 1",
+      "g": "yes",
+      "e": {
+       "no": "reads-only-to-the-first-number"
+      },
+      "w": "yes.sum"
+     },
+     {
+      "t": "5 + 8 = 6 + 9",
+      "g": "no",
+      "e": {
+       "yes": "does-not-work-it-out"
+      },
+      "w": "no.sum"
+     },
+     {
+      "t": "5 < 18",
+      "g": "yes",
+      "e": {
+       "no": "reads-the-sign-backward"
+      },
+      "w": "yes.sign"
+     },
+     {
+      "t": "9 > 10",
+      "g": "no",
+      "e": {
+       "yes": "reads-the-sign-backward"
+      },
+      "w": "no.sign"
+     },
+     {
+      "t": "13 = 4 + 9",
+      "g": "yes",
+      "e": {
+       "no": "wants-a-sum-before-the-sign"
+      },
+      "w": "yes.sum"
+     },
+     {
+      "t": "8 = 4 + 5",
+      "g": "no",
+      "e": {
+       "yes": "does-not-work-it-out"
+      },
+      "w": "no.sum"
+     },
+     {
+      "t": "17 = 17",
+      "g": "yes",
+      "e": {
+       "no": "wants-a-sum-before-the-sign"
+      },
+      "w": "yes.same"
+     },
+     {
+      "t": "15 = 18",
+      "g": "no",
+      "e": {
+       "yes": "takes-equal-for-next-to-each-other"
+      },
+      "w": "no.same"
+     },
+     {
+      "t": "9 < 19",
+      "g": "yes",
+      "e": {
+       "no": "reads-the-sign-backward"
+      },
+      "w": "yes.sign"
+     },
+     {
+      "t": "20 < 7",
+      "g": "no",
+      "e": {
+       "yes": "reads-the-sign-backward"
+      },
+      "w": "no.sign"
+     },
+     {
+      "t": "12 = 3 + 9",
+      "g": "yes",
+      "e": {
+       "no": "wants-a-sum-before-the-sign"
+      },
+      "w": "yes.sum"
+     },
+     {
+      "t": "5 = 4 + 2",
+      "g": "no",
+      "e": {
+       "yes": "does-not-work-it-out"
+      },
+      "w": "no.sum"
+     },
+     {
+      "t": "8 + 3 = 5 + 6",
+      "g": "yes",
+      "e": {
+       "no": "reads-only-to-the-first-number"
+      },
+      "w": "yes.sum"
+     },
+     {
+      "t": "8 + 5 = 6 + 9",
+      "g": "no",
+      "e": {
+       "yes": "does-not-work-it-out"
+      },
+      "w": "no.sum"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "your-arms-are-the-sign",
+   "can": "arms",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 8,
+      "b": 12,
+      "s": "8 < 12",
+      "r": "8 is less than 12",
+      "p": "the wide side at 12, the hands together at 8"
+     },
+     {
+      "a": 17,
+      "b": 14,
+      "s": "17 > 14",
+      "r": "17 is more than 14",
+      "p": "the wide side at 17, the hands together at 14"
+     },
+     {
+      "a": 9,
+      "b": 9,
+      "s": "9 = 9",
+      "r": "9 is the same as 9",
+      "p": "both arms level, the hands do not meet"
+     },
+     {
+      "a": 20,
+      "b": 2,
+      "s": "20 > 2",
+      "r": "20 is more than 2",
+      "p": "the wide side at 20, the hands together at 2"
+     },
+     {
+      "a": 11,
+      "b": 15,
+      "s": "11 < 15",
+      "r": "11 is less than 15",
+      "p": "the wide side at 15, the hands together at 11"
+     }
+    ]
+   },
+   "materials": "two sheets of paper, {a} on one, {b} on the other, each number large and with a line under it",
+   "setup": "lay {a} on the left and {b} on the right, with room for a child between | stand behind your child, so that you both see the same left",
+   "ask": "say: your arms are the sign; the wide side goes to the larger number, the hands meet at the smaller one | ask: how do you have to stand? | read it aloud together, from left to right | then change the two sheets round: what do your arms have to do now? | answer: {p} | {s} | {r}",
+   "watch": [
+    {
+     "see": "opens the arms to the smaller number",
+     "means": "may mix up the point and the wide side",
+     "next": "ask: which number needs more room?"
+    },
+    {
+     "see": "shows it right and reads it from the right",
+     "means": "may not know where to begin",
+     "next": "put a finger at the left and read together"
+    },
+    {
+     "see": "keeps the arms the same after the sheets change places",
+     "means": "may go by the side, not by the number",
+     "next": "ask: who gets the wide side now?"
+    },
+    {
+     "see": "makes both arms level for the same number",
+     "means": "sees what equals looks like",
+     "next": "ask: can you find two more numbers for this sign?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "make-it-the-same",
+   "can": "even",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 8,
+      "b": 12,
+      "d": 4,
+      "v": "8 + 4 = 12",
+      "t": "12 − 4 = 8",
+      "m": "move 2 over: 10 and 10"
+     },
+     {
+      "a": 9,
+      "b": 14,
+      "d": 5,
+      "v": "9 + 5 = 14",
+      "t": "14 − 5 = 9",
+      "m": "5 cannot be shared fairly in two: one is left over"
+     },
+     {
+      "a": 6,
+      "b": 16,
+      "d": 10,
+      "v": "6 + 10 = 16",
+      "t": "16 − 10 = 6",
+      "m": "move 5 over: 11 and 11"
+     },
+     {
+      "a": 7,
+      "b": 11,
+      "d": 4,
+      "v": "7 + 4 = 11",
+      "t": "11 − 4 = 7",
+      "m": "move 2 over: 9 and 9"
+     }
+    ]
+   },
+   "materials": "small paper squares, {b} for one row and {a} for the other, and as many more | paper and pencil",
+   "setup": "lay a row of {a} squares and under it a row of {b} | write {a} < {b}",
+   "ask": "ask: how can you make both rows the same? | then: find another way | and: can you do it without adding any and without taking any off the table? | each time write what is there now, with = between | answer: add {d} to the short row: {v} | take {d} from the long row: {t} | {m}",
+   "watch": [
+    {
+     "see": "moves all {d} over",
+     "means": "then the other row is longer",
+     "next": "ask: who has more now? how many should go over?"
+    },
+    {
+     "see": "counts both rows again after each change",
+     "means": "careful",
+     "next": "ask: could you have known it before?"
+    },
+    {
+     "see": "finds one way and stops",
+     "means": "one way is right already",
+     "next": "ask: what if you had no more squares to add?"
+    },
+    {
+     "see": "sees that moving only works when the difference can be shared in two",
+     "means": "far ahead",
+     "next": "ask: which other numbers work?"
+    }
+   ],
+   "safety": "small pieces: choking risk for a child under 3 or one who mouths things; count them out and back in"
+  }
+ ],
+ "left_out": {
+  "which is more, without signs": "comparing-and-ordering-numbers-to-20",
+  "signs with larger numbers": "comparing-two-digit-numbers"
+ },
+ "sources": [
+  "https://flm-journal.org/Articles/5BA0F26DB3DA617AAAA77B8857B5.pdf"
+ ]
+}

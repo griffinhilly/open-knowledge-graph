@@ -1,0 +1,126 @@
+{
+ "title": "Playing rhythm instruments",
+ "intro": "Your child is learning that the same thing sounds different when you hold it, strike it or stop it in another way. A hand on a drum can feel what the ear hears.",
+ "errors": {
+  "overlooks-the-touch": {
+   "means": "Your child may be looking only at how it is struck.",
+   "next": "Ask, \"Is anything lying on it or holding it while it sounds?\""
+  },
+  "thinks-it-is-stopped": {
+   "means": "Your child may be taking a soft stroke for a short sound.",
+   "next": "Soft and short are two different things. Try it."
+  },
+  "harder-is-the-answer": {
+   "means": "Striking harder is often the first idea.",
+   "next": "Ask, \"What else could you change?\""
+  },
+  "changes-the-wrong-thing": {
+   "means": "This may be a guess.",
+   "next": "Try both ways, softly."
+  }
+ },
+ "tasks": {
+  "rings-on-or-stops-short": {
+   "title": "Ring or stop?",
+   "about": "This checks whether your child can tell what lets a thing ring on and what stops it."
+  },
+  "what-would-you-change": {
+   "title": "What would you change?",
+   "about": "This checks whether your child can choose what to change to get the sound that is wanted."
+  },
+  "one-thing-changed": {
+   "title": "One thing changed",
+   "materials": "You need {thing}.",
+   "setup": "You will play it {a}, and then {b}. Ask first, \"Will the two sound alike? What do you expect?\"",
+   "say": "\"Play it softly {a}, then {b}, three times each. What is different: high or low, long or short, sharp or round?\" A hand on the thing feels how long it shakes. Then say, \"Change one more thing, and guess first. Which sound would be good for rain, and which for steps?\"",
+   "watch": [
+    {
+     "see": "Guesses, tries and compares.",
+     "means": "That is how players find their sounds.",
+     "next": "Ask, \"Which one thing did you change?\""
+    },
+    {
+     "see": "Changes two things at once.",
+     "means": "Then nobody knows which one did it.",
+     "next": "Go back to the first way and change one."
+    },
+    {
+     "see": "Gets louder and louder.",
+     "means": "Loud is fun.",
+     "next": "Say, \"How soft can it be and still be there?\""
+    },
+    {
+     "see": "Plays with a foot, an elbow or a strapped beater.",
+     "means": "The sound does not care.",
+     "next": "Find the best height for the thing together."
+    }
+   ],
+   "safety": "Play softly and not close to anybody’s ear. The string is never put around a neck or a finger. Put it away afterward. Use no thing that can break."
+  },
+  "three-sounds-from-one-thing": {
+   "title": "Three sounds, one thing",
+   "materials": "One box, tub or drum.",
+   "setup": "Here is an idea: {scene}.",
+   "say": "\"Find three different sounds on one thing. Try another place, another part of your hand, a held or a free sound. Put them in an order that fits the idea. Play it to somebody without saying what it is.\" Ask the listener what they imagined. Anything is right. Then say, \"Have one sound that is longer and one that is shorter.\"",
+   "watch": [
+    {
+     "see": "Finds many sounds.",
+     "means": "Your child has understood that one thing can do a lot.",
+     "next": "Ask, \"How will you write them down?\""
+    },
+    {
+     "see": "Makes all three loud.",
+     "means": "Your child may not have tried soft ones yet.",
+     "next": "Ask for one that only the two of you can hear."
+    },
+    {
+     "see": "Hears the listener imagine something else.",
+     "means": "Music does not say it exactly.",
+     "next": "Ask the listener, \"What made you think so?\""
+    }
+   ],
+   "safety": "Play softly and not close to anybody’s ear."
+  }
+ },
+ "lines": {
+  "ring": "Somebody plays like this. Does the sound ring on, or does it stop short? Tap one. Then tap the check mark.",
+  "ring.r": "Nothing rests on the part that shakes, so it can go on shaking.",
+  "ring.s": "Something touches the part that shakes and stays there, and that stops the shaking.",
+  "change.long": "You want another sound. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.long.why": "In the hand it cannot shake freely.",
+  "change.short": "You want another sound. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.short.why": "A hand stops the shaking.",
+  "change.mellow": "You want another sound. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.mellow.why": "A soft head strikes without the click.",
+  "change.thin": "You want another sound. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.thin.why": "Near the rim many drums sound higher and thinner.",
+  "change.deep": "You want another sound. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.deep.why": "Nearer the middle it sounds lower. Louder is not lower.",
+  "change.blur": "You want another sound. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.blur.why": "A hand on the metal stops the shaking before the next stroke.",
+  "change.bounce": "You want another sound. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.bounce.why": "In a loose hold it can jump back.",
+  "change.cover": "You want another sound. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.cover.why": "Fingertips are softer than a stick.",
+  "change.hands": "Something is in the way when you play. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.hands.why": "A thick, soft handle needs less force.",
+  "change.cord": "You want another sound. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.cord.why": "Over the cord the bar hardly shakes.",
+  "change.tired": "Something is in the way when you play. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.tired.why": "Small moves cost less strength.",
+  "change.room": "Something is wrong here. What do you do first? Tap one. Then tap the check mark.",
+  "change.room.why": "Ears do not get used to it. Too loud can harm them.",
+  "change.lid": "You want another sound. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.lid.why": "Against your chest it cannot shake freely.",
+  "change.light": "You want another sound. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.light.why": "A smaller beater makes a smaller sound.",
+  "change.stays": "You want another sound. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.stays.why": "A stick that stays on the bar stops the shaking.",
+  "change.towel": "You want another sound. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.towel.why": "The towel stops the shaking. On a string it shakes freely.",
+  "change.soft": "You want another sound. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.soft.why": "A light tap is soft, and nothing stops the ringing.",
+  "change.thump": "You want another sound. What is worth trying first? Tap one. Then tap the check mark.",
+  "change.thump.why": "Something soft strikes without the click."
+ }
+}

@@ -1,0 +1,901 @@
+{
+ "topic": "comparing-decimals",
+ "understand": {
+  "place": "compare from the left, place by place; the first place that differs decides",
+  "length": "the number of digits after the point says nothing about the size: 0.9 is more than 0.125",
+  "zeros": "0.5 and 0.50 are equal, so you may write zeros at the end to make both equally long",
+  "between": "there is always another decimal between two different ones"
+ },
+ "can": {
+  "order": {
+   "claim": "recognize",
+   "does": "puts three decimals in order"
+  },
+  "between": {
+   "claim": "recognize",
+   "does": "tells whether a decimal lies between 0.3 and 0.4"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "builds the largest decimal from drawn digits and says why"
+  },
+  "shelf": {
+   "claim": "transfer",
+   "does": "orders numbers as on a library shelf"
+  }
+ },
+ "errors": {
+  "starts-at-the-end": {
+   "looks": "puts them in backward order",
+   "suggests": "may have read the question the other way round",
+   "next": "ask: which one comes first, the smallest or the largest?"
+  },
+  "swaps-two-steps": {
+   "looks": "has one or two out of place",
+   "suggests": "may not have compared each pair",
+   "next": "take two at a time: which of these is smaller?"
+  },
+  "sees-a-3-and-stops": {
+   "looks": "takes any number with a 3 in it",
+   "suggests": "may look at the digit and not at its place",
+   "next": "ask: how many tenths does it have?"
+  },
+  "longer-is-larger": {
+   "looks": "takes the decimal with more digits for the larger one",
+   "suggests": "may read the part after the point as a whole number",
+   "next": "write both with the same number of places: 0.300 and 0.299"
+  },
+  "shorter-is-larger": {
+   "looks": "takes the decimal with more digits for the smaller one",
+   "suggests": "may think that thousandths are always less than tenths",
+   "next": "compare place by place from the left"
+  },
+  "compares-the-wrong-way": {
+   "looks": "puts it on the wrong side",
+   "suggests": "may mix up less and more",
+   "next": "mark 0, 0.3, 0.4 and 1 on a line and find its place"
+  }
+ },
+ "tasks": [
+  {
+   "id": "three-in-order",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "row",
+      "steps": [
+       "1.05",
+       "1.446",
+       "1.584",
+       "1.6",
+       "1.604",
+       "1.7"
+      ]
+     },
+     {
+      "id": "row",
+      "steps": [
+       "0.06",
+       "0.583",
+       "0.6",
+       "0.63",
+       "0.709",
+       "0.8"
+      ]
+     },
+     {
+      "id": "row",
+      "steps": [
+       "3.551",
+       "3.6",
+       "3.658",
+       "3.69",
+       "3.7",
+       "3.8"
+      ]
+     },
+     {
+      "id": "row",
+      "steps": [
+       "1.07",
+       "1.259",
+       "1.3",
+       "1.35",
+       "1.353",
+       "1.5"
+      ]
+     },
+     {
+      "id": "row",
+      "steps": [
+       "3.03",
+       "3.1",
+       "3.142",
+       "3.15",
+       "3.2",
+       "3.209"
+      ]
+     },
+     {
+      "id": "row",
+      "steps": [
+       "1.02",
+       "1.3",
+       "1.31",
+       "1.389",
+       "1.4",
+       "1.408"
+      ]
+     },
+     {
+      "id": "row",
+      "steps": [
+       "0.02",
+       "0.2",
+       "0.279",
+       "0.3",
+       "0.302",
+       "0.4"
+      ]
+     },
+     {
+      "id": "row",
+      "steps": [
+       "0.01",
+       "0.035",
+       "0.1",
+       "0.16",
+       "0.167",
+       "0.207"
+      ]
+     },
+     {
+      "id": "row",
+      "steps": [
+       "0.03",
+       "0.686",
+       "0.7",
+       "0.71",
+       "0.795",
+       "0.805"
+      ]
+     },
+     {
+      "id": "row",
+      "steps": [
+       "0.527",
+       "0.65",
+       "0.676",
+       "0.7",
+       "0.702",
+       "0.8"
+      ]
+     },
+     {
+      "id": "row",
+      "steps": [
+       "0.02",
+       "0.525",
+       "0.615",
+       "0.68",
+       "0.7",
+       "0.706"
+      ]
+     },
+     {
+      "id": "row",
+      "steps": [
+       "0.04",
+       "0.392",
+       "0.43",
+       "0.447",
+       "0.5",
+       "0.6"
+      ]
+     },
+     {
+      "id": "row",
+      "steps": [
+       "0.189",
+       "0.2",
+       "0.21",
+       "0.235",
+       "0.3",
+       "0.304"
+      ]
+     },
+     {
+      "id": "row",
+      "steps": [
+       "0.121",
+       "0.2",
+       "0.27",
+       "0.3",
+       "0.302",
+       "0.4"
+      ]
+     },
+     {
+      "id": "row",
+      "steps": [
+       "0.09",
+       "0.128",
+       "0.234",
+       "0.28",
+       "0.3",
+       "0.307"
+      ]
+     },
+     {
+      "id": "row",
+      "steps": [
+       "7.06",
+       "7.6",
+       "7.664",
+       "7.7",
+       "7.709",
+       "7.8"
+      ]
+     },
+     {
+      "id": "row",
+      "steps": [
+       "1.01",
+       "1.537",
+       "1.61",
+       "1.621",
+       "1.7",
+       "1.706"
+      ]
+     },
+     {
+      "id": "row",
+      "steps": [
+       "7.06",
+       "7.7",
+       "7.74",
+       "7.756",
+       "7.807",
+       "7.9"
+      ]
+     },
+     {
+      "id": "row",
+      "steps": [
+       "0.01",
+       "0.483",
+       "0.5",
+       "0.515",
+       "0.6",
+       "0.7"
+      ]
+     },
+     {
+      "id": "row",
+      "steps": [
+       "3.439",
+       "3.55",
+       "3.591",
+       "3.6",
+       "3.601",
+       "3.7"
+      ]
+     },
+     {
+      "id": "row",
+      "steps": [
+       "0.04",
+       "0.689",
+       "0.7",
+       "0.79",
+       "0.794",
+       "0.8"
+      ]
+     },
+     {
+      "id": "row",
+      "steps": [
+       "3.591",
+       "3.6",
+       "3.656",
+       "3.67",
+       "3.7",
+       "3.707"
+      ]
+     },
+     {
+      "id": "row",
+      "steps": [
+       "3.462",
+       "3.5",
+       "3.548",
+       "3.55",
+       "3.6",
+       "3.607"
+      ]
+     },
+     {
+      "id": "row",
+      "steps": [
+       "0.07",
+       "0.6",
+       "0.63",
+       "0.648",
+       "0.703",
+       "0.8"
+      ]
+     },
+     {
+      "id": "row",
+      "steps": [
+       "2.04",
+       "2.115",
+       "2.3",
+       "2.36",
+       "2.4",
+       "2.407"
+      ]
+     },
+     {
+      "id": "row",
+      "steps": [
+       "5.08",
+       "5.2",
+       "5.219",
+       "5.27",
+       "5.6",
+       "5.603"
+      ]
+     },
+     {
+      "id": "row",
+      "steps": [
+       "0.05",
+       "0.148",
+       "0.4",
+       "0.46",
+       "0.502",
+       "0.9"
+      ]
+     },
+     {
+      "id": "row",
+      "steps": [
+       "4.09",
+       "4.387",
+       "4.5",
+       "4.52",
+       "4.529",
+       "4.8"
+      ]
+     },
+     {
+      "id": "row",
+      "steps": [
+       "6.002",
+       "6.02",
+       "6.2",
+       "6.202",
+       "6.22",
+       "6.3"
+      ]
+     },
+     {
+      "id": "row",
+      "steps": [
+       "0.099",
+       "0.1",
+       "0.108",
+       "0.18",
+       "0.8",
+       "0.81"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "between-three-and-four-tenths",
+   "can": "between",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "gap",
+    "groups": {
+     "below": "less than 0.3",
+     "between": "between 0.3 and 0.4",
+     "above": "more than 0.4"
+    },
+    "items": [
+     {
+      "t": "0.03",
+      "g": "below",
+      "e": {
+       "between": "sees-a-3-and-stops",
+       "above": "longer-is-larger"
+      }
+     },
+     {
+      "t": "0.035",
+      "g": "below",
+      "e": {
+       "between": "sees-a-3-and-stops",
+       "above": "longer-is-larger"
+      }
+     },
+     {
+      "t": "0.29",
+      "g": "below",
+      "e": {
+       "between": "longer-is-larger",
+       "above": "longer-is-larger"
+      }
+     },
+     {
+      "t": "0.299",
+      "g": "below",
+      "e": {
+       "between": "longer-is-larger",
+       "above": "longer-is-larger"
+      }
+     },
+     {
+      "t": "0.2",
+      "g": "below",
+      "e": {
+       "between": "compares-the-wrong-way",
+       "above": "compares-the-wrong-way"
+      }
+     },
+     {
+      "t": "0.08",
+      "g": "below",
+      "e": {
+       "between": "longer-is-larger",
+       "above": "longer-is-larger"
+      }
+     },
+     {
+      "t": "0.1",
+      "g": "below",
+      "e": {
+       "between": "compares-the-wrong-way",
+       "above": "compares-the-wrong-way"
+      }
+     },
+     {
+      "t": "0.275",
+      "g": "below",
+      "e": {
+       "between": "longer-is-larger",
+       "above": "longer-is-larger"
+      }
+     },
+     {
+      "t": "0.039",
+      "g": "below",
+      "e": {
+       "between": "sees-a-3-and-stops",
+       "above": "longer-is-larger"
+      }
+     },
+     {
+      "t": "0.04",
+      "g": "below",
+      "e": {
+       "between": "longer-is-larger",
+       "above": "longer-is-larger"
+      }
+     },
+     {
+      "t": "0.203",
+      "g": "below",
+      "e": {
+       "between": "sees-a-3-and-stops",
+       "above": "longer-is-larger"
+      }
+     },
+     {
+      "t": "0.09",
+      "g": "below",
+      "e": {
+       "between": "longer-is-larger",
+       "above": "longer-is-larger"
+      }
+     },
+     {
+      "t": "0.12",
+      "g": "below",
+      "e": {
+       "between": "longer-is-larger",
+       "above": "longer-is-larger"
+      }
+     },
+     {
+      "t": "0.034",
+      "g": "below",
+      "e": {
+       "between": "sees-a-3-and-stops",
+       "above": "longer-is-larger"
+      }
+     },
+     {
+      "t": "0.35",
+      "g": "between",
+      "e": {
+       "below": "shorter-is-larger",
+       "above": "longer-is-larger"
+      }
+     },
+     {
+      "t": "0.31",
+      "g": "between",
+      "e": {
+       "below": "shorter-is-larger",
+       "above": "longer-is-larger"
+      }
+     },
+     {
+      "t": "0.301",
+      "g": "between",
+      "e": {
+       "below": "shorter-is-larger",
+       "above": "longer-is-larger"
+      }
+     },
+     {
+      "t": "0.39",
+      "g": "between",
+      "e": {
+       "below": "shorter-is-larger",
+       "above": "longer-is-larger"
+      }
+     },
+     {
+      "t": "0.399",
+      "g": "between",
+      "e": {
+       "below": "shorter-is-larger",
+       "above": "longer-is-larger"
+      }
+     },
+     {
+      "t": "0.3001",
+      "g": "between",
+      "e": {
+       "below": "shorter-is-larger",
+       "above": "longer-is-larger"
+      }
+     },
+     {
+      "t": "0.36",
+      "g": "between",
+      "e": {
+       "below": "shorter-is-larger",
+       "above": "longer-is-larger"
+      }
+     },
+     {
+      "t": "0.305",
+      "g": "between",
+      "e": {
+       "below": "shorter-is-larger",
+       "above": "longer-is-larger"
+      }
+     },
+     {
+      "t": "0.333",
+      "g": "between",
+      "e": {
+       "below": "shorter-is-larger",
+       "above": "longer-is-larger"
+      }
+     },
+     {
+      "t": "0.38",
+      "g": "between",
+      "e": {
+       "below": "shorter-is-larger",
+       "above": "longer-is-larger"
+      }
+     },
+     {
+      "t": "0.3125",
+      "g": "between",
+      "e": {
+       "below": "shorter-is-larger",
+       "above": "longer-is-larger"
+      }
+     },
+     {
+      "t": "0.307",
+      "g": "between",
+      "e": {
+       "below": "shorter-is-larger",
+       "above": "longer-is-larger"
+      }
+     },
+     {
+      "t": "0.32",
+      "g": "between",
+      "e": {
+       "below": "shorter-is-larger",
+       "above": "longer-is-larger"
+      }
+     },
+     {
+      "t": "0.34",
+      "g": "between",
+      "e": {
+       "below": "shorter-is-larger",
+       "above": "longer-is-larger"
+      }
+     },
+     {
+      "t": "0.41",
+      "g": "above",
+      "e": {
+       "below": "shorter-is-larger",
+       "between": "compares-the-wrong-way"
+      }
+     },
+     {
+      "t": "0.9",
+      "g": "above",
+      "e": {
+       "below": "compares-the-wrong-way",
+       "between": "compares-the-wrong-way"
+      }
+     },
+     {
+      "t": "0.5",
+      "g": "above",
+      "e": {
+       "below": "compares-the-wrong-way",
+       "between": "compares-the-wrong-way"
+      }
+     },
+     {
+      "t": "0.403",
+      "g": "above",
+      "e": {
+       "below": "shorter-is-larger",
+       "between": "sees-a-3-and-stops"
+      }
+     },
+     {
+      "t": "0.401",
+      "g": "above",
+      "e": {
+       "below": "shorter-is-larger",
+       "between": "compares-the-wrong-way"
+      }
+     },
+     {
+      "t": "3.5",
+      "g": "above",
+      "e": {
+       "below": "compares-the-wrong-way",
+       "between": "sees-a-3-and-stops"
+      }
+     },
+     {
+      "t": "0.45",
+      "g": "above",
+      "e": {
+       "below": "shorter-is-larger",
+       "between": "compares-the-wrong-way"
+      }
+     },
+     {
+      "t": "1.3",
+      "g": "above",
+      "e": {
+       "below": "compares-the-wrong-way",
+       "between": "sees-a-3-and-stops"
+      }
+     },
+     {
+      "t": "0.6",
+      "g": "above",
+      "e": {
+       "below": "compares-the-wrong-way",
+       "between": "compares-the-wrong-way"
+      }
+     },
+     {
+      "t": "4.3",
+      "g": "above",
+      "e": {
+       "below": "compares-the-wrong-way",
+       "between": "sees-a-3-and-stops"
+      }
+     },
+     {
+      "t": "0.49",
+      "g": "above",
+      "e": {
+       "below": "shorter-is-larger",
+       "between": "compares-the-wrong-way"
+      }
+     },
+     {
+      "t": "0.7",
+      "g": "above",
+      "e": {
+       "below": "compares-the-wrong-way",
+       "between": "compares-the-wrong-way"
+      }
+     },
+     {
+      "t": "3.4",
+      "g": "above",
+      "e": {
+       "below": "compares-the-wrong-way",
+       "between": "sees-a-3-and-stops"
+      }
+     },
+     {
+      "t": "0.43",
+      "g": "above",
+      "e": {
+       "below": "shorter-is-larger",
+       "between": "sees-a-3-and-stops"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "make-the-largest",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "goal": "the larger number",
+      "best": "large digits as far left as you can"
+     },
+     {
+      "goal": "the smaller number",
+      "best": "small digits as far left as you can, 0 too"
+     },
+     {
+      "goal": "the number closest to one half",
+      "best": "a 5 or a 4 in the first place; then after 5 small digits, after 4 large ones"
+     }
+    ]
+   },
+   "materials": "number cards 0 to 9, or slips of paper, one set for each | paper and pencil",
+   "setup": "each player draws a point and three empty places after it: 0. _ _ _ | the cards lie face down",
+   "ask": "say: {goal} wins | in turn, turn up one card and write its digit into one of your places at once; no changing later | after three cards, read both numbers and say who wins, and at which place you could tell | ask: where do you put a 9, where a 0? why? | a good plan: {best}",
+   "watch": [
+    {
+     "see": "puts the digits by their size and the goal",
+     "means": "may know that the first place counts most",
+     "next": "play with four places"
+    },
+    {
+     "see": "adds up the digits to see who won",
+     "means": "may see the digits and not their places",
+     "next": "cover all but the tenths: who is ahead?"
+    },
+    {
+     "see": "both have the same tenths",
+     "means": "then the hundredths decide",
+     "next": "ask: how many hundredths has each?"
+    },
+    {
+     "see": "an unlucky draw spoils a good plan",
+     "means": "that is luck, not a mistake",
+     "next": "ask: would you do it the same way again?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "on-the-library-shelf",
+   "can": "shelf",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "598.2, 598.13, 598.097 and 598.4",
+      "o": "598.097, 598.13, 598.2, 598.4",
+      "x": "598.15: between 598.13 and 598.2",
+      "l": "598.13",
+      "s": "598.2",
+      "p": "13 and 2",
+      "z": "598.130 and 598.200",
+      "h": "598"
+     },
+     {
+      "a": "523.8, 523.12, 523.112 and 523.45",
+      "o": "523.112, 523.12, 523.45, 523.8",
+      "x": "523.5: between 523.45 and 523.8",
+      "l": "523.45",
+      "s": "523.8",
+      "p": "45 and 8",
+      "z": "523.450 and 523.800",
+      "h": "523"
+     },
+     {
+      "a": "636.7, 636.08, 636.755 and 636.1",
+      "o": "636.08, 636.1, 636.7, 636.755",
+      "x": "636.72: between 636.7 and 636.755",
+      "l": "636.08",
+      "s": "636.1",
+      "p": "08 and 1",
+      "z": "636.080 and 636.100",
+      "h": "636"
+     }
+    ]
+   },
+   "materials": "paper slips as book labels | pencil",
+   "setup": "write each on a slip: {a} | in many libraries books with facts stand in the order of such numbers, read as decimals",
+   "ask": "say: put the books on the shelf, smallest number at the left | ask: which two were hard? how did you decide? | answer: {o} | then a new book comes. Where does it go? | {x}",
+   "watch": [
+    {
+     "see": "compares place by place after the point",
+     "means": "may read them as decimals",
+     "next": "ask: can a book with six digits stand left of one with four?"
+    },
+    {
+     "see": "puts {l} after {s}",
+     "means": "may read {p} as whole numbers",
+     "next": "write zeros behind: {z}"
+    },
+    {
+     "see": "sorts them by length",
+     "means": "may go by the number of digits",
+     "next": "ask: where would {h} alone stand?"
+    },
+    {
+     "see": "knows it from the library",
+     "means": "good",
+     "next": "next time you are there, look for three neighbors and check them"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "pairs, and equal ones": "decimal-place-value",
+  "numbers with one or two places": "intro-to-decimals"
+ },
+ "sources": [
+  "https://portal.ct.gov/-/media/sde/ct-core-standards/2014/07/ctdt_gr5_nbt_a_4.pdf",
+  "https://www.e-iji.net/dosyalar/iji_2019_2_26.pdf",
+  "https://merga.net.au/wp-content/uploads/DOCS/common/Uploaded%20files/Annual%20Conference%20Proceedings/2002%20Annual%20Conference%20Proceedings/RP_Steinle_Stacey_2002.pdf",
+  "https://libguides.pratt.edu/finding-books/reading-dewey-call-numbers"
+ ],
+ "lines": {
+  "row": "Tap them in order, from the smallest to the largest.",
+  "row.why": "compare from the left, place by place; the first place that differs decides; you may write zeros at the end to make them equally long",
+  "gap": "Where does this number lie?",
+  "gap.below": "it has no whole and fewer than 3 tenths; digits farther right cannot make up for that",
+  "gap.between": "it has 3 tenths and a little more, but not a full 4 tenths",
+  "gap.above": "it has 4 tenths and a little more, or more tenths than that, or a whole number before the point"
+ }
+}

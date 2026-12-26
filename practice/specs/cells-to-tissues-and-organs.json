@@ -1,0 +1,924 @@
+{
+ "topic": "cells-to-tissues-and-organs",
+ "understand": {
+  "ladder": "cell, tissue, organ, organ system, whole living thing: each level is built out of the one before",
+  "tissue": "tissue: many cells of a like kind that do one job together",
+  "organ": "organ: several tissues that together do what none could do alone; skin, a bone and a leaf are organs too",
+  "system": "organ system: organs that share one big job",
+  "new": "each step up brings something new: one heart cell twitches, a heart pumps",
+  "not_all": "not every living thing has all the levels: an amoeba is one cell, a sponge has no organs"
+ },
+ "can": {
+  "level": {
+   "claim": "recognize",
+   "does": "says on which level something stands"
+  },
+  "system": {
+   "claim": "recognize",
+   "does": "links an organ system with its job and its parts"
+  },
+  "scale": {
+   "claim": "produce",
+   "does": "puts levels in order from small to large"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "reasons from one level to another"
+  },
+  "parts": {
+   "claim": "explain",
+   "does": "says what an organ loses when one tissue fails"
+  },
+  "ladder": {
+   "claim": "transfer",
+   "does": "fills the gap in a ladder and says what is new on each rung"
+  }
+ },
+ "errors": {
+  "mixes-tissue-and-organ": {
+   "looks": "takes a tissue for an organ, or an organ for a tissue",
+   "suggests": "both are parts one can see",
+   "next": "ask: is it made of one kind of stuff, or of several that work together?"
+  },
+  "mixes-organ-and-system": {
+   "looks": "takes one organ for the whole system, or the other way round",
+   "suggests": "people often name a system by its best-known organ",
+   "next": "ask: is this one part, or a team of parts?"
+  },
+  "mixes-cell-and-tissue": {
+   "looks": "takes one cell for a tissue, or a tissue for a cell",
+   "suggests": "both are thought of as very small",
+   "next": "ask: is it one, or a great many side by side?"
+  },
+  "thinks-only-animals-have-organs": {
+   "looks": "leaves plants out",
+   "suggests": "organs are mostly shown in people",
+   "next": "ask: which part of a plant does one job with several tissues?"
+  },
+  "thinks-a-heap-is-enough": {
+   "looks": "takes many cells for a working organ",
+   "suggests": "may see only the number",
+   "next": "ask: is a heap of bricks a house?"
+  },
+  "thinks-levels-do-not-touch": {
+   "looks": "thinks harm on one level stays there",
+   "suggests": "may see the levels as a list of words",
+   "next": "ask: what is the organ made of?"
+  },
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud together and say what makes it belong there"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close in place or job",
+   "suggests": "may mix up two neighbors",
+   "next": "say in one sentence what each of the two does"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name far from the clue",
+   "suggests": "may not know this one yet, or tapped too fast",
+   "next": "find it in a picture or in the lesson and say its job aloud"
+  },
+  "starts-at-the-end": {
+   "looks": "taps the steps in exactly the opposite order",
+   "suggests": "may be starting from the end, or may have read the question the other way round",
+   "next": "ask: where does the question begin?"
+  },
+  "swaps-two-steps": {
+   "looks": "has the steps in a mixed order",
+   "suggests": "may know the steps and not yet what leads to what; with three steps this can also be a guess",
+   "next": "tell the three as a short story and listen for what cannot come yet"
+  },
+  "picks-an-odd-reason": {
+   "looks": "gives a reason that does not fit",
+   "suggests": "may not link the part and its job yet",
+   "next": "ask: what would go wrong without it?"
+  }
+ },
+ "lines": {
+  "level": "on which level does this stand?",
+  "level.cell": "it is one single unit; many like it would make a tissue",
+  "level.tissue": "many cells of a like kind do one job together here",
+  "level.organ": "several tissues work together in this one part",
+  "level.system": "several organs share one big job",
+  "level.w1": "blood flows, but it is many cells that work together, so scientists count it as a tissue",
+  "level.w2": "skin has a covering layer, fat, nerves and blood vessels, so it is an organ, and a very large one",
+  "level.w3": "a leaf has a skin, a green layer and tubes: several tissues, so it is an organ",
+  "level.w4": "it has hard bone, marrow, blood vessels and nerves, so it is an organ",
+  "level.w5": "roots are the organs under the ground; together they form the root system",
+  "sysjob": "which organ system is this?",
+  "sysjob.w1": "digestive: from the mouth to the end of the gut",
+  "sysjob.w2": "respiratory: the word means breathing",
+  "sysjob.w3": "circulatory: blood goes round and round, like a circle",
+  "sysjob.w4": "skeletal: the skeleton",
+  "sysjob.w5": "muscular: the muscles; they pull, and bones are moved",
+  "sysjob.w6": "nervous: the nerves; it does not mean being nervous",
+  "sysjob.w7": "urinary: urine is another word for pee",
+  "sysjob.why": "say the name and the job together",
+  "heart-scale": "from small to large: tap the smallest one first",
+  "heart-scale.why": "part of a cell, cell, tissue, organ, organ system, living thing",
+  "leaf-scale": "from small to large: tap the smallest one first",
+  "leaf-scale.why": "part of a cell, cell, tissue, organ, organ system, living thing",
+  "stomach-scale": "from small to large: tap the smallest one first",
+  "stomach-scale.why": "part of a cell, cell, tissue, organ, organ system, living thing",
+  "levels.heap": "Is that a heart?",
+  "levels.heap.why": "a heart needs muscle, a lining, valves, nerves and vessels in the right places",
+  "levels.blood": "What do scientists count it as?",
+  "levels.blood.why": "many cells work together in it; it is one part of the circulatory system",
+  "levels.skin": "So what is it?",
+  "levels.skin.why": "several tissues work together in it",
+  "levels.plant": "What would you answer?",
+  "levels.plant.why": "leaf, stem and root each have several tissues and a job",
+  "levels.smoke": "What can happen next?",
+  "levels.smoke.why": "an organ is only as healthy as its tissues, and a tissue as its cells",
+  "levels.sponge": "What does that show?",
+  "levels.sponge.why": "many ways of being alive work; organs are one of them",
+  "levels.amoeba": "Which organs does it have?",
+  "levels.amoeba.why": "an organ is built out of tissues, and tissues out of many cells; one cell does all the jobs by itself",
+  "levels.two": "What does that show?",
+  "levels.two.why": "systems are our way of sorting; organs work across them",
+  "levels.kidney": "What has been moved?",
+  "levels.kidney.why": "one kidney is one organ; the system has two kidneys, a bladder and tubes",
+  "levels.lining": "What would go wrong?",
+  "levels.lining.why": "each tissue does its own job; the muscle can churn, but it cannot make slime",
+  "levels.team": "Why?",
+  "levels.team.why": "lungs load oxygen, blood carries it; when one is slow, the other cannot make up for it"
+ },
+ "tasks": [
+  {
+   "id": "which-level",
+   "can": "level",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 12,
+   "about": "story",
+   "gen": "sortInto",
+   "params": {
+    "ask": "level",
+    "groups": {
+     "cell": "a cell",
+     "tissue": "a tissue",
+     "organ": "an organ",
+     "system": "an organ system"
+    },
+    "items": [
+     {
+      "t": "one amoeba in a pond",
+      "g": "cell",
+      "e": {
+       "tissue": "mixes-cell-and-tissue",
+       "organ": "wrong-group",
+       "system": "wrong-group"
+      }
+     },
+     {
+      "t": "one budding yeast, far too small to see",
+      "g": "cell",
+      "e": {
+       "tissue": "mixes-cell-and-tissue",
+       "organ": "wrong-group",
+       "system": "wrong-group"
+      }
+     },
+     {
+      "t": "a bacterium on a doorknob",
+      "g": "cell",
+      "e": {
+       "tissue": "mixes-cell-and-tissue",
+       "organ": "wrong-group",
+       "system": "wrong-group"
+      }
+     },
+     {
+      "t": "one of the tiny disks that carry oxygen in blood",
+      "g": "cell",
+      "e": {
+       "tissue": "mixes-cell-and-tissue",
+       "organ": "wrong-group",
+       "system": "wrong-group"
+      }
+     },
+     {
+      "t": "the smallest living part of a leaf",
+      "g": "cell",
+      "e": {
+       "tissue": "mixes-cell-and-tissue",
+       "organ": "wrong-group",
+       "system": "wrong-group"
+      }
+     },
+     {
+      "t": "a sperm on its way to an egg",
+      "g": "cell",
+      "e": {
+       "tissue": "mixes-cell-and-tissue",
+       "organ": "wrong-group",
+       "system": "wrong-group"
+      }
+     },
+     {
+      "t": "a single white hunter of germs in the blood",
+      "g": "cell",
+      "e": {
+       "tissue": "mixes-cell-and-tissue",
+       "organ": "wrong-group",
+       "system": "wrong-group"
+      }
+     },
+     {
+      "t": "the long thin thread that carries messages from back to toe",
+      "g": "cell",
+      "e": {
+       "tissue": "mixes-cell-and-tissue",
+       "organ": "wrong-group",
+       "system": "wrong-group"
+      }
+     },
+     {
+      "t": "the thin lining inside your cheek",
+      "g": "tissue",
+      "e": {
+       "cell": "mixes-cell-and-tissue",
+       "organ": "mixes-tissue-and-organ",
+       "system": "wrong-group"
+      }
+     },
+     {
+      "t": "all the soft fat under the skin of a seal",
+      "g": "tissue",
+      "e": {
+       "cell": "mixes-cell-and-tissue",
+       "organ": "mixes-tissue-and-organ",
+       "system": "wrong-group"
+      }
+     },
+     {
+      "t": "one smooth layer of cartilage on the end of a bone",
+      "g": "tissue",
+      "e": {
+       "cell": "mixes-cell-and-tissue",
+       "organ": "mixes-tissue-and-organ",
+       "system": "wrong-group"
+      }
+     },
+     {
+      "t": "one sheet of muscle in the wall of the stomach",
+      "g": "tissue",
+      "e": {
+       "cell": "mixes-cell-and-tissue",
+       "organ": "mixes-tissue-and-organ",
+       "system": "wrong-group"
+      }
+     },
+     {
+      "t": "the green layer inside a leaf",
+      "g": "tissue",
+      "e": {
+       "cell": "mixes-cell-and-tissue",
+       "organ": "mixes-tissue-and-organ",
+       "system": "wrong-group"
+      }
+     },
+     {
+      "t": "the thin clear skin you can peel off an onion layer",
+      "g": "tissue",
+      "e": {
+       "cell": "mixes-cell-and-tissue",
+       "organ": "mixes-tissue-and-organ",
+       "system": "wrong-group"
+      }
+     },
+     {
+      "t": "the thin tubes in a stem that carry water",
+      "g": "tissue",
+      "e": {
+       "cell": "mixes-cell-and-tissue",
+       "organ": "mixes-tissue-and-organ",
+       "system": "wrong-group"
+      }
+     },
+     {
+      "t": "blood",
+      "g": "tissue",
+      "e": {
+       "cell": "mixes-cell-and-tissue",
+       "organ": "mixes-tissue-and-organ",
+       "system": "wrong-group"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "the heart of a blue whale",
+      "g": "organ",
+      "e": {
+       "tissue": "mixes-tissue-and-organ",
+       "system": "mixes-organ-and-system",
+       "cell": "wrong-group"
+      }
+     },
+     {
+      "t": "the stomach of a hungry wolf",
+      "g": "organ",
+      "e": {
+       "tissue": "mixes-tissue-and-organ",
+       "system": "mixes-organ-and-system",
+       "cell": "wrong-group"
+      }
+     },
+     {
+      "t": "one lung of a horse",
+      "g": "organ",
+      "e": {
+       "tissue": "mixes-tissue-and-organ",
+       "system": "mixes-organ-and-system",
+       "cell": "wrong-group"
+      }
+     },
+     {
+      "t": "a kidney, about as big as a fist",
+      "g": "organ",
+      "e": {
+       "tissue": "mixes-tissue-and-organ",
+       "system": "mixes-organ-and-system",
+       "cell": "wrong-group"
+      }
+     },
+     {
+      "t": "the brain of an octopus",
+      "g": "organ",
+      "e": {
+       "tissue": "mixes-tissue-and-organ",
+       "system": "mixes-organ-and-system",
+       "cell": "wrong-group"
+      }
+     },
+     {
+      "t": "an eye with its lens and pupil",
+      "g": "organ",
+      "e": {
+       "tissue": "mixes-tissue-and-organ",
+       "system": "mixes-organ-and-system",
+       "cell": "wrong-group"
+      }
+     },
+     {
+      "t": "all of the skin on your body",
+      "g": "organ",
+      "e": {
+       "tissue": "mixes-tissue-and-organ",
+       "system": "mixes-organ-and-system",
+       "cell": "wrong-group"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "one whole leaf of an oak",
+      "g": "organ",
+      "e": {
+       "tissue": "mixes-tissue-and-organ",
+       "system": "mixes-organ-and-system",
+       "cell": "wrong-group"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "the thigh bone of a running dog",
+      "g": "organ",
+      "e": {
+       "tissue": "mixes-tissue-and-organ",
+       "system": "mixes-organ-and-system",
+       "cell": "wrong-group"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "mouth, stomach, gut and liver",
+      "g": "system",
+      "e": {
+       "organ": "mixes-organ-and-system",
+       "tissue": "wrong-group",
+       "cell": "wrong-group"
+      }
+     },
+     {
+      "t": "heart, blood and all the vessels",
+      "g": "system",
+      "e": {
+       "organ": "mixes-organ-and-system",
+       "tissue": "wrong-group",
+       "cell": "wrong-group"
+      }
+     },
+     {
+      "t": "nose, windpipe and lungs",
+      "g": "system",
+      "e": {
+       "organ": "mixes-organ-and-system",
+       "tissue": "wrong-group",
+       "cell": "wrong-group"
+      }
+     },
+     {
+      "t": "skull, ribs, backbone and leg bones with their joints",
+      "g": "system",
+      "e": {
+       "organ": "mixes-organ-and-system",
+       "tissue": "wrong-group",
+       "cell": "wrong-group"
+      }
+     },
+     {
+      "t": "kidneys, bladder and the tubes between them",
+      "g": "system",
+      "e": {
+       "organ": "mixes-organ-and-system",
+       "tissue": "wrong-group",
+       "cell": "wrong-group"
+      }
+     },
+     {
+      "t": "brain, spinal cord and nerves",
+      "g": "system",
+      "e": {
+       "organ": "mixes-organ-and-system",
+       "tissue": "wrong-group",
+       "cell": "wrong-group"
+      }
+     },
+     {
+      "t": "all the muscles that move the body",
+      "g": "system",
+      "e": {
+       "organ": "mixes-organ-and-system",
+       "tissue": "wrong-group",
+       "cell": "wrong-group"
+      }
+     },
+     {
+      "t": "all the roots of a tree",
+      "g": "system",
+      "e": {
+       "organ": "mixes-organ-and-system",
+       "tissue": "wrong-group",
+       "cell": "wrong-group"
+      },
+      "w": "w5"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-system-is-it",
+   "can": "system",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "about": "story",
+   "gen": "matchUp",
+   "params": {
+    "ask": "sysjob",
+    "pairs": [
+     {
+      "q": "It breaks food into parts that the blood can take up.",
+      "a": "the digestive system",
+      "near": [
+       "the urinary system",
+       "the circulatory system"
+      ],
+      "w": "w1"
+     },
+     {
+      "q": "Liver, stomach and gut belong to it.",
+      "a": "the digestive system",
+      "near": [
+       "the urinary system",
+       "the respiratory system"
+      ],
+      "w": "w1"
+     },
+     {
+      "q": "It takes in oxygen and gives off carbon dioxide.",
+      "a": "the respiratory system",
+      "near": [
+       "the circulatory system",
+       "the digestive system"
+      ],
+      "w": "w2"
+     },
+     {
+      "q": "Windpipe and lungs belong to it.",
+      "a": "the respiratory system",
+      "near": [
+       "the circulatory system",
+       "the digestive system"
+      ],
+      "w": "w2"
+     },
+     {
+      "q": "It carries things to every part of the body and back.",
+      "a": "the circulatory system",
+      "near": [
+       "the nervous system",
+       "the respiratory system"
+      ],
+      "w": "w3"
+     },
+     {
+      "q": "Heart and veins belong to it.",
+      "a": "the circulatory system",
+      "near": [
+       "the respiratory system",
+       "the muscular system"
+      ],
+      "w": "w3"
+     },
+     {
+      "q": "It is the frame, and it guards soft parts.",
+      "a": "the skeletal system",
+      "near": [
+       "the muscular system",
+       "the nervous system"
+      ],
+      "w": "w4"
+     },
+     {
+      "q": "Ribs and skull belong to it.",
+      "a": "the skeletal system",
+      "near": [
+       "the muscular system",
+       "the respiratory system"
+      ],
+      "w": "w4"
+     },
+     {
+      "q": "It pulls on bones, so that you can move.",
+      "a": "the muscular system",
+      "near": [
+       "the skeletal system",
+       "the nervous system"
+      ],
+      "w": "w5"
+     },
+     {
+      "q": "Calves and biceps belong to it.",
+      "a": "the muscular system",
+      "near": [
+       "the skeletal system",
+       "the circulatory system"
+      ],
+      "w": "w5"
+     },
+     {
+      "q": "It senses, thinks and sends fast signals.",
+      "a": "the nervous system",
+      "near": [
+       "the muscular system",
+       "the circulatory system"
+      ],
+      "w": "w6"
+     },
+     {
+      "q": "Brain and spinal cord belong to it.",
+      "a": "the nervous system",
+      "near": [
+       "the skeletal system",
+       "the muscular system"
+      ],
+      "w": "w6"
+     },
+     {
+      "q": "It cleans the blood and makes pee.",
+      "a": "the urinary system",
+      "near": [
+       "the digestive system",
+       "the circulatory system"
+      ],
+      "w": "w7"
+     },
+     {
+      "q": "Kidneys and bladder belong to it.",
+      "a": "the urinary system",
+      "near": [
+       "the digestive system",
+       "the circulatory system"
+      ],
+      "w": "w7"
+     }
+    ]
+   }
+  },
+  {
+   "id": "small-to-large",
+   "can": "scale",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "about": "story",
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "heart-scale",
+      "steps": [
+       "the nucleus of a heart cell",
+       "one heart muscle cell",
+       "a sheet of heart muscle",
+       "the heart",
+       "heart, blood and all the vessels",
+       "the whole person"
+      ]
+     },
+     {
+      "id": "leaf-scale",
+      "steps": [
+       "a green grain in a leaf cell",
+       "one leaf cell",
+       "the green layer of a leaf",
+       "a leaf",
+       "all stems and leaves together",
+       "the whole tree, roots and all"
+      ]
+     },
+     {
+      "id": "stomach-scale",
+      "steps": [
+       "the DNA in a stomach cell",
+       "a cell that makes acid",
+       "the lining of the stomach",
+       "the stomach",
+       "the digestive system",
+       "a whole dog"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-level-up-one-level-down",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 10,
+   "about": "story",
+   "gen": "askAbout",
+   "params": {
+    "ask": "levels",
+    "items": [
+     {
+      "id": "heap",
+      "show": "Heart muscle cells grow in a flat dish in a lab. They twitch together.",
+      "a": "No, other tissues are missing.",
+      "no": {
+       "Yes, anywhere they lie": "thinks-a-heap-is-enough",
+       "Yes, if there are many": "thinks-a-heap-is-enough"
+      }
+     },
+     {
+      "id": "blood",
+      "show": "Blood is made of a great many cells in a liquid.",
+      "a": "A tissue, though it flows",
+      "no": {
+       "An organ, since it has a color": "mixes-tissue-and-organ",
+       "One long cell": "mixes-cell-and-tissue"
+      }
+     },
+     {
+      "id": "skin",
+      "show": "Skin has a covering layer, fat, nerves, blood vessels and sweat glands.",
+      "a": "An organ",
+      "no": {
+       "A tissue, for it is flat": "mixes-tissue-and-organ",
+       "One wide cell": "mixes-cell-and-tissue"
+      }
+     },
+     {
+      "id": "plant",
+      "show": "Kai says: only people and animals have organs.",
+      "a": "A leaf is an organ too.",
+      "no": {
+       "Right, plants are one tissue": "thinks-only-animals-have-organs",
+       "True, they only grow": "thinks-only-animals-have-organs"
+      }
+     },
+     {
+      "id": "smoke",
+      "show": "Smoke harms the cells that line the windpipe.",
+      "a": "The windpipe works less well.",
+      "no": {
+       "Nothing at all changes": "thinks-levels-do-not-touch",
+       "They move to the stomach": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "sponge",
+      "show": "A sponge in the sea is an animal. It has several kinds of cells, but no heart, stomach or brain.",
+      "a": "Some animals have no organs.",
+      "no": {
+       "The sponge has died": "picks-an-odd-reason",
+       "It hides its organs in sand": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "amoeba",
+      "show": "An amoeba eats, moves and divides. It is one single cell.",
+      "a": "None at all",
+      "no": {
+       "A tiny stomach and tiny legs": "mixes-cell-and-tissue",
+       "Only a heart": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "two",
+      "show": "The pancreas makes juice for the gut. It also makes a hormone, a signal that travels in the blood.",
+      "a": "One organ can serve two teams.",
+      "no": {
+       "It is not an organ, for organs have one job only": "picks-an-odd-reason",
+       "It must be two organs glued together": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "kidney",
+      "show": "A doctor gives a sick person a healthy kidney from somebody else.",
+      "a": "An organ",
+      "no": {
+       "A tissue": "mixes-tissue-and-organ",
+       "An organ system": "mixes-organ-and-system"
+      }
+     },
+     {
+      "id": "lining",
+      "show": "The lining of the stomach makes a thick slime. Suppose it stopped.",
+      "a": "Acid would hurt the stomach.",
+      "no": {
+       "Food would lose its smell": "picks-an-odd-reason",
+       "Nothing, muscle makes slime": "thinks-levels-do-not-touch"
+      }
+     },
+     {
+      "id": "team",
+      "show": "The lungs are healthy, but the heart pumps weakly. The person is soon out of breath.",
+      "a": "The systems need each other.",
+      "no": {
+       "The lungs belong to the heart": "mixes-organ-and-system",
+       "It cannot be, the lungs are fine": "thinks-levels-do-not-touch"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "take-one-tissue-away",
+   "can": "parts",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "org": "the stomach",
+      "tis": "muscle that churns; a lining that makes acid and slime; nerves that give signals; tough tissue that holds it together",
+      "gone": "without muscle the food just lies there; without the lining there is no acid and no slime; without nerves it churns poorly",
+      "like": "the gut",
+      "likeis": "muscle, a lining, nerves and tough tissue"
+     },
+     {
+      "org": "a leaf",
+      "tis": "a clear skin that keeps water in; a green layer that makes sugar; veins that bring water and take sugar away",
+      "gone": "without the skin it dries out; without the green layer there is no sugar; without veins there is no water",
+      "like": "a petal",
+      "likeis": "a skin, a soft colored layer and veins"
+     },
+     {
+      "org": "the skin",
+      "tis": "a covering layer that keeps germs out; fat that keeps you warm; nerves that feel; blood vessels that bring food and oxygen",
+      "gone": "without the covering layer germs get in; without nerves you would not notice that something is hot; without vessels the cells starve",
+      "like": "the tongue",
+      "likeis": "a covering layer, muscle, nerves and blood vessels"
+     },
+     {
+      "org": "the heart",
+      "tis": "muscle that squeezes; a smooth lining; valves of tough tissue; nerves that make it faster or slower",
+      "gone": "without muscle nothing is pumped; without valves blood runs back; without nerves it still beats by itself, but it cannot adjust so well",
+      "like": "a blood vessel",
+      "likeis": "a smooth lining, muscle and tough tissue"
+     }
+    ]
+   },
+   "materials": "paper, two or three colored pencils",
+   "setup": "draw {org} in a large and simple way | draw or write its tissues into it: {tis}",
+   "ask": "ask: what does each tissue do for the whole? | cover one with your hand. ask: this one is gone. what goes wrong first? | possible answers: {gone} | then ask: which tissues would you expect in {like}? (likely: {likeis})",
+   "watch": [
+    {
+     "see": "says what the whole loses, not just the part",
+     "means": "may see how a tissue serves the organ",
+     "next": "ask: and what does the organ do for its system?"
+    },
+    {
+     "see": "says each tissue is a small organ",
+     "means": "the words are new",
+     "next": "say: one kind of stuff, one job: tissue; several of them in one part: organ"
+    },
+    {
+     "see": "asks whether an organ can live without a tissue",
+     "means": "a good question",
+     "next": "say: sometimes for a while; doctors can help some people with a patch, a medicine or a machine"
+    },
+    {
+     "see": "thinks of somebody who is ill",
+     "means": "may be worried",
+     "next": "answer shortly and truthfully; ask: would you like to talk about it?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "the-gap-in-the-ladder",
+   "can": "ladder",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "row": "muscle cell, ?, heart, ?, person",
+      "fill": "muscle tissue; circulatory system",
+      "new": "one cell twitches; a sheet of them squeezes; the heart pumps; the system brings oxygen everywhere",
+      "odd": "the word atom",
+      "where": "below the cell; it is not alive"
+     },
+     {
+      "row": "?, green layer, leaf, ?, tree",
+      "fill": "leaf cell; all stems and leaves, called the shoot system",
+      "new": "one cell makes a bit of sugar; the layer makes more; the leaf also holds itself to the light and brings water; the shoots feed the whole tree",
+      "odd": "the word forest",
+      "where": "above the tree; many living things together"
+     },
+     {
+      "row": "nerve cell, nerve tissue, ?, nervous system, ?",
+      "fill": "brain; the whole animal or person",
+      "new": "one cell passes on a signal; the tissue passes on many; the brain sorts and remembers; the system also senses and moves; the whole one acts",
+      "odd": "the word DNA",
+      "where": "inside the cell; it is a part of it"
+     }
+    ]
+   },
+   "materials": "slips of paper, pencil",
+   "setup": "write each word of this ladder on a slip and lay them in a line: {row} | a question mark is an empty slip",
+   "ask": "ask: what belongs in the two gaps? ({fill}) | ask at each rung: what can it do that the one below cannot do alone? ({new}) | add one more slip: {odd}. ask: where does it go, and why? ({where})",
+   "watch": [
+    {
+     "see": "finds something new on each rung",
+     "means": "may see more than a list of words",
+     "next": "ask: is there a rung where nothing new comes in?"
+    },
+    {
+     "see": "fills the gap with a word of the right level, but another one than here",
+     "means": "may be right",
+     "next": "ask: is it built out of the one below? then it fits"
+    },
+    {
+     "see": "puts the levels in order by the size of the word or by heart",
+     "means": "knows the row of names",
+     "next": "ask: point to one on your own body, or on a plant"
+    },
+    {
+     "see": "says a system is just a big organ",
+     "means": "names mix easily",
+     "next": "ask: how many parts does it have, and could you hold it in one piece?"
+    }
+   ],
+   "safety": "small slips of paper: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "the parts inside a cell": "covered by cell-parts-and-jobs",
+  "a cell as a factory or a school": "covered by cell-parts-and-jobs",
+  "which cell does which job": "covered by what-is-a-cell",
+  "meat or organs from a shop": "not needed; raw meat carries germs"
+ },
+ "sources": [
+  "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/tissues/",
+  "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/tissues/connective.html",
+  "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/tissues/epithelial.html",
+  "https://training.seer.cancer.gov/anatomy/body/functions.html",
+  "https://www.scientificamerican.com/article/our-bodies-replace-billions-of-cells-every-day/",
+  "a study of drawings of organs by children (search summary only: pupils know organs, but do not link them to systems)"
+ ]
+}

@@ -20,59 +20,77 @@ status: validated
 # Multi-Digit Addition and Subtraction
 
 ## Core Idea
-Align numbers by place value and operate on each place separately. With regrouping (trading), 10 ones become 1 ten or 10 tens become 1 hundred. 27 + 15: ones (7 + 5 = 12, regroup to 1 ten + 2 ones), tens (2 + 1 + 1 = 4), result is 42.
+Write ones under ones, tens under tens and hundreds under hundreds. When you add, ten of a kind become one of the next kind: in 376 + 258, the 14 ones are 1 ten and 4 ones. When you take away and there are not enough ones, open a ten, and if there are no tens, open a hundred first. A trade never changes the amount. Some sums are quicker in your head, such as 503 − 498, which is 5.
 
 ## How It's Best Learned
-Use base-ten blocks to show regrouping. Write in vertical format. Practice repeatedly.
+1. Estimate first.
+2. Write the numbers under each other, ones under ones.
+3. Add 376 + 258 with small drawings for hundreds, tens and ones. Trade ten of a kind.
+4. Take away 431 − 158 and say each trade aloud.
+5. Try 400 − 167. Open one hundred into ten tens and one ten into ten ones. Then you have 3 hundreds, 9 tens and 10 ones.
+6. Check: 233 + 167 = 400.
+7. Look for a sum that is easier in your head, such as 398 + 275.
+
+If you are stuck, draw it. At each trade ask whether it is still the same amount.
 
 ## Common Misconceptions
-Not aligning place values; regrouping errors; confusing addition and subtraction regrouping.
+- You may line numbers up on the left. In 214 + 35, with the 3 under the 2, you would get 564. Ones belong under ones, and the answer is 249.
+- You may forget the new ten. 376 + 258 is not 524 but 634.
+- You may write both digits in one column. 6 + 8 = 14 is one ten and 4 ones.
+- You may take the small digit from the large one. 431 − 158 is not 327. You need more ones, so open a ten. The answer is 273.
+- You may open a hundred for ones and lose 90. From 400 you get 3 hundreds, 9 tens and 10 ones.
 
 ## Questions
 
 ```yaml
-- question: "In the addition problem 27 + 15, you get 12 in the ones column. What do you do with this result?"
+- question: "You add 376 + 258 in columns. The ones make 14. What do you write under the ones?"
   type: multiple-choice
   options:
-    - "Write '12' in the ones place of the answer"
-    - "Ignore the extra digit and write '2' in the ones place"
-    - "Regroup: write '2' in the ones place and carry '1' to the tens column"
-    - "Start over — getting 12 in the ones column means you made an error"
+    - "14, because 6 + 8 is just 14"
+    - "1, and the 4 goes to the tens"
+    - "4, and one new ten goes to the tens"
+    - "4, and the ten is dropped, since nobody needs it"
   answer: 2
-  explanation: "The ones place can only hold a single digit (0–9). When you get 12 ones, that means you have 1 group of ten and 2 leftover ones. You regroup by writing 2 in the ones place and 'carrying' (adding) 1 to the tens column. This regrouping is not a trick — it is the rule that 10 ones equals 1 ten, applied mechanically."
+  explanation: "14 ones are 1 ten and 4 ones. The 4 stays, the new ten is added to the tens. The sum is 634."
 
-- question: "A student sets up 35 + 214 vertically and aligns the leftmost digits: the 3 in 35 is placed under the 2 in 214. What is wrong?"
+- question: "Omar writes 214 and puts 35 under it, with the 3 under the 2. What is wrong?"
   type: multiple-choice
   options:
-    - "Nothing — you always align the leftmost digits when adding"
-    - "The numbers are misaligned; the 5 in 35 should be under the 4 in 214, aligning by the ones place"
-    - "35 is too small to add to 214 — you need numbers of equal length"
-    - "The student should convert 35 to 035 before beginning"
+    - "Nothing, that is how it is done"
+    - "The 5 belongs under the 4, ones under ones"
+    - "You cannot add 35 to a number with three digits"
+    - "The larger number must always be written below the other"
   answer: 1
-  explanation: "Numbers must be aligned by place value — ones under ones, tens under tens, hundreds under hundreds. The 5 in 35 is in the ones place; it belongs under the 4 in 214 (also ones). The 3 in 35 is in the tens place; it belongs under the 1 in 214 (also tens). If you align leftmost digits instead, you end up adding tens to hundreds, which produces a completely wrong answer."
+  explanation: "The 3 in 35 counts tens. Under the 2 it would count hundreds. Ones under ones: 214 + 35 = 249."
 
-- question: "In subtraction with borrowing, you are trading 1 ten for 10 ones, which keeps the total value of the number the same."
+- question: "When you open a ten to take away, you trade 1 ten for 10 ones, and the number stays worth the same."
   type: true-false
   answer: true
-  explanation: "Borrowing is a trade, not a loss. When you take 1 ten from the tens column and convert it to 10 ones in the ones column, the total value of the number is unchanged (1 ten = 10 ones). You are just repackaging the same quantity into smaller units so you can subtract. This is the reverse of what regrouping in addition does (trading 10 ones for 1 ten)."
+  explanation: "1 ten is 10 ones, so nothing is lost. 43 is 4 tens and 3 ones, or 3 tens and 13 ones."
 
-- question: "When adding multi-digit numbers using the standard algorithm, you can start from either the left or the right and get the same result."
+- question: "In 431 − 158 you can take 1 from 8 in the ones column, because 1 is smaller."
   type: true-false
   answer: false
-  explanation: "The standard addition algorithm requires working right to left (ones first, then tens, then hundreds) because regrouping goes from smaller to larger place values. If you start from the left, you cannot yet know whether a carry will come in from the right, so you cannot correctly fill in the tens or hundreds columns until you have processed the ones. Starting from the left only works if you come back and adjust, which defeats the purpose."
+  explanation: "You have 1 one and must give away 8. That is not enough, so open a ten: 11 − 8 = 3. The answer is 273."
 
-- question: "Why must you align numbers by place value before adding or subtracting? What goes wrong if you don't?"
+- question: "Why must ones stand under ones and tens under tens?"
   type: short-answer
-  answer: "Place value alignment ensures that you are adding digits that represent the same-sized units together: ones with ones, tens with tens, hundreds with hundreds. If you misalign, you end up adding, say, tens to hundreds — combining units of different sizes — which produces a nonsense result. For example, adding 35 and 214 with leftmost alignment would put the 3 (30) under the 2 (200), yielding 230 + 14 + 5 = a completely wrong answer."
-  explanation: "Alignment is the foundation of the algorithm, not a cosmetic convention. The entire logic of column-by-column arithmetic depends on each column holding digits with the same place value. This is why the vertical format matters — it is a visual tool for enforcing alignment."
+  answer: "Because each column counts one kind of thing. If the 3 of 35 stands under the hundreds, it counts as 300 and not as 30. Then 214 + 35 comes out as 564 and not as 249."
+  explanation: "An estimate shows it at once: 200 + 40 is about 240."
 ```
 
 ## Explainer
 
-You already understand three-digit place value — that in the number 347, the 3 means 3 hundreds, the 4 means 4 tens, and the 7 means 7 ones. Multi-digit addition and subtraction is built entirely on that foundation. The standard algorithm is just a systematic way of applying place value one column at a time, from smallest to largest.
+You know the trades with two digits. With three digits it is the same, only one step longer.
 
-When you add 27 + 15, you start with the ones: 7 + 5 = 12. But "12 ones" is a problem — the ones place can only hold a single digit. So you **regroup**: you trade 10 of those ones for 1 ten, leaving 2 ones behind. Now the tens place: 2 tens + 1 ten + the regrouped 1 ten = 4 tens. Result: 42. Every step of this process is just place value — you're applying the rule that 10 of any place value equals 1 of the next larger place.
+Add 376 + 258. The ones give 6 + 8 = 14: write 4 and take one new ten. The tens give 7 + 5 + 1 = 13: write 3 and take one new hundred. The hundreds give 3 + 2 + 1 = 6. The answer is 634. An estimate is 400 + 300 = 700, and that fits.
 
-Subtraction regrouping works in the opposite direction. In 53 − 28, you need to subtract 8 ones from 3 ones — but 3 < 8. So you **borrow** (or "trade"): take 1 ten from the tens column and convert it into 10 ones. Now you have 13 ones and only 4 tens remaining. Then 13 − 8 = 5 ones, and 4 − 2 = 2 tens. Result: 25. You're trading a larger unit for 10 smaller units, which is the reverse of what addition regrouping does.
+Now take away 431 − 158. 1 one is not enough to take 8. Open a ten, and you have 11 ones and 2 tens. 11 − 8 = 3. 2 tens are not enough to take 5. Open a hundred, and you have 12 tens and 3 hundreds. 12 − 5 = 7 and 3 − 1 = 2. The answer is 273. Check it: 273 + 158 = 431.
 
-The vertical format (stacking numbers on top of each other) is a visual aid for keeping place values aligned. Ones above ones, tens above tens, hundreds above hundreds. If you misalign — adding a hundreds digit to a tens digit — you get nonsense. **Alignment is the entire basis of the algorithm.** Base-ten blocks make this concrete: a tens rod really does contain 10 ones blocks, and you can physically snap them apart (borrowing) or click them together (carrying). Once you've done that physically, the written symbols on paper represent the same trade.
+Zeros need care. In 400 − 167 there are no ones and no tens. Open a hundred into 10 tens, and one of those into 10 ones. You have 3 hundreds, 9 tens and 10 ones, which is still 400. The answer is 233.
+
+Here is a trick. Take one from both numbers: 399 − 166 = 233. No trade is needed, because the distance stays the same.
+
+A wrong answer has a reason. The numbers were lined up on the left, a new ten was forgotten, or the small digit was taken from the large one. Try which one gives your number.
+
+Look before you start. For 503 − 498, count up: it is 5. 398 + 275 is 400 + 275 − 2 = 673.

@@ -1,0 +1,277 @@
+{
+ "title": "Visual puzzles",
+ "intro": "The child is learning to picture the answer first and then test it. In a grid the rows and the columns each say something, and the answer must keep both.",
+ "errors": {
+  "breaks-the-column": {
+   "means": "The child may look only from left to right.",
+   "next": "Read the column from top to bottom. Ask, \"Which shape is missing?\""
+  },
+  "breaks-the-row": {
+   "means": "The child may look only up and down.",
+   "next": "Read the row aloud. Ask, \"Which shape is missing?\""
+  },
+  "guesses-between-two": {
+   "means": "The child may stop before all hidden places are looked at.",
+   "next": "Find another hidden place that can be only one shape, then come back."
+  },
+  "misses-the-column-rule": {
+   "means": "The child may look only from left to right.",
+   "next": "Ask, \"What do all in this column have in common?\""
+  },
+  "misses-the-row-rule": {
+   "means": "The child may look only up and down.",
+   "next": "Ask, \"What do all in this row have in common?\""
+  },
+  "takes-a-flipped-one": {
+   "means": "The child may see the same parts and miss which side they are on.",
+   "next": "Trace it and spin the tracing flat on the table. Ask, \"Does it fit?\""
+  },
+  "takes-another-figure": {
+   "means": "The child may look at the rough shape only.",
+   "next": "Count the squares in each arm."
+  }
+ },
+ "tasks": {
+  "which-piece-fits-when-turned": {
+   "title": "Which piece fits?",
+   "about": "In this game the child finds the piece that fits when it is turned."
+  },
+  "once-in-each-row-and-column": {
+   "title": "Once in each row",
+   "about": "In this game the child finds the hidden shape from rows and columns."
+  },
+  "two-rules-at-once": {
+   "title": "Two rules at once",
+   "about": "In this game the child keeps two rules at once."
+  },
+  "two-pieces-many-shapes": {
+   "title": "Two pieces, many shapes",
+   "materials": "Paper, a ruler, a pencil and blunt scissors.",
+   "setup": "The child draws and cuts {s}, then cuts it {h}.",
+   "say": "Say, \"Lay the pieces together so that whole sides of the same length touch. How many different shapes can you make? Draw each one. You may turn a piece and also flip it over.\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Turns and flips a piece in the mind before laying it down.",
+     "means": "The child may see the shape before it is there.",
+     "next": "Say, \"Draw the next one first, then test it.\""
+    },
+    {
+     "see": "Only slides the pieces.",
+     "means": "The child may not think of turning them over.",
+     "next": "Ask, \"What happens if you flip just one?\""
+    },
+    {
+     "see": "Makes the same shape twice, lying another way.",
+     "means": "Turned shapes count as the same here.",
+     "next": "Turn the sheet and compare."
+    },
+    {
+     "see": "Finds the first shape again.",
+     "means": "That counts too.",
+     "next": "Ask, \"Which is the least like it?\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. Small paper pieces are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "six: the rectangle, two different triangles, two different parallelograms, and a kite": "six, which are the rectangle, two different triangles, two different parallelograms and a kite"
+   }
+  },
+  "open-it-in-your-mind": {
+   "title": "Open it in your mind",
+   "materials": "Thin paper, a pencil and blunt scissors.",
+   "setup": "The child folds a sheet {f}, then snips {c}.",
+   "say": "Before opening, say, \"Draw what the open sheet will look like. How many holes, and where?\" Then open it and compare. Answer: {a}, because {w}.",
+   "watch": [
+    {
+     "see": "Unfolds it in the mind, one fold at a time.",
+     "means": "The child may follow each layer.",
+     "next": "Ask, \"And if you had folded once more?\""
+    },
+    {
+     "see": "Draws one hole for one snip.",
+     "means": "The child may forget that the paper has layers.",
+     "next": "Count the layers at the place of the snip."
+    },
+    {
+     "see": "Has the number right and the place wrong.",
+     "means": "The child is halfway there.",
+     "next": "Mark the snip on each layer as you open it."
+    },
+    {
+     "see": "Is surprised and tries another one.",
+     "means": "That is a very good way to learn it.",
+     "next": "Guess again before each opening."
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. Small paper pieces are a choking risk for a child under 3 or one who mouths things."
+  },
+  "cover-it-with-little-ls": {
+   "title": "Cover it with Ls",
+   "materials": "Squared paper, a pencil and blunt scissors.",
+   "setup": "The child cuts pieces of three squares in the shape of a small L. With squares of the same size the child also draws {s}.",
+   "say": "Ask, \"Can you cover it with the little L pieces, with no gap and none on top of another? How many will you need? Think before you lay them.\" A hint: {q}. Answer: {a}.",
+   "watch": [
+    {
+     "see": "Works out the number of pieces first.",
+     "means": "The child may use the count before trying.",
+     "next": "Ask, \"Does the right count prove that it works?\""
+    },
+    {
+     "see": "Begins in a corner and thinks about what is left.",
+     "means": "The child may plan ahead.",
+     "next": "Ask, \"How many ways are there to fill that corner?\""
+    },
+    {
+     "see": "Gives up after one try.",
+     "means": "Most tries fail, and that is normal.",
+     "next": "Begin at a corner and lay a different way."
+    },
+    {
+     "see": "Says it cannot be done, and gives a reason.",
+     "means": "That is the best kind of answer.",
+     "next": "Ask, \"Have you tried every way to fill the corners?\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. Small paper pieces are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "yes, 2 pieces; for 2 by 6 lay the same pair twice, 4 pieces": "yes, with 2 pieces. For 2 by 6 lay the same pair twice, which takes 4 pieces",
+    "yes, 4 pieces: it is two rectangles of 2 by 3": "yes, with 4 pieces, since it is two rectangles of 2 by 3",
+    "no: the count fits, 3 pieces, but it cannot be done; there are 4 corners, and one L covers only one of them": "no. The count fits, 3 pieces, but it cannot be done. There are 4 corners, and one L covers only one of them"
+   }
+  }
+ },
+ "lines": {
+  "grid.l0": "Each shape stands once in every row and once in every column. What goes at the question mark? Tap one. Then tap the check mark.",
+  "grid.l0.why": "Its row has star and circle, its column star and circle. Only the heart is left.",
+  "grid.l1": "Each shape stands once in every row and once in every column. What goes at the question mark? Tap one. Then tap the check mark.",
+  "grid.l1.why": "Its row has circle, its column circle. Fill the other hidden places first, and only the heart is left.",
+  "grid.l2": "Each shape stands once in every row and once in every column. What goes at the question mark? Tap one. Then tap the check mark.",
+  "grid.l2.why": "Its row has nothing in sight, its column circle and moon. Only the star is left.",
+  "grid.l3": "Each shape stands once in every row and once in every column. What goes at the question mark? Tap one. Then tap the check mark.",
+  "grid.l3.why": "Its row has moon, its column moon. Fill the other hidden places first, and only the star is left.",
+  "grid.l4": "Each shape stands once in every row and once in every column. What goes at the question mark? Tap one. Then tap the check mark.",
+  "grid.l4.why": "Its row has square and circle, its column square. Only the heart is left.",
+  "grid.l5": "Each shape stands once in every row and once in every column. What goes at the question mark? Tap one. Then tap the check mark.",
+  "grid.l5.why": "Its row has nothing in sight, its column square. Fill the other hidden places first, and only the star is left.",
+  "grid.l6": "Each shape stands once in every row and once in every column. What goes at the question mark? Tap one. Then tap the check mark.",
+  "grid.l6.why": "Its row has heart and moon, its column moon. Only the star is left.",
+  "grid.l7": "Each shape stands once in every row and once in every column. What goes at the question mark? Tap one. Then tap the check mark.",
+  "grid.l7.why": "Its row has star, its column nothing in sight. Fill the other hidden places first, and only the circle is left.",
+  "grid.l8": "Each shape stands once in every row and once in every column. What goes at the question mark? Tap one. Then tap the check mark.",
+  "grid.l8.why": "Its row has heart, its column heart and circle. Only the square is left.",
+  "grid.l9": "Each shape stands once in every row and once in every column. What goes at the question mark? Tap one. Then tap the check mark.",
+  "grid.l9.why": "Its row has square, its column square. Fill the other hidden places first, and only the circle is left.",
+  "grid.l10": "Each shape stands once in every row and once in every column. What goes at the question mark? Tap one. Then tap the check mark.",
+  "grid.l10.why": "Its row has star and circle, its column nothing in sight. Only the heart is left.",
+  "grid.l11": "Each shape stands once in every row and once in every column. What goes at the question mark? Tap one. Then tap the check mark.",
+  "grid.l11.why": "Its row has moon, its column moon. Fill the other hidden places first, and only the triangle is left.",
+  "grid.l12": "Each shape stands once in every row and once in every column. What goes at the question mark? Tap one. Then tap the check mark.",
+  "grid.l12.why": "Its row has heart and star, its column star. Only the circle is left.",
+  "grid.l13": "Each shape stands once in every row and once in every column. What goes at the question mark? Tap one. Then tap the check mark.",
+  "grid.l13.why": "Its row has triangle, its column triangle. Fill the other hidden places first, and only the star is left.",
+  "grid.l14": "Each shape stands once in every row and once in every column. What goes at the question mark? Tap one. Then tap the check mark.",
+  "grid.l14.why": "Its row has circle, its column heart and circle. Only the star is left.",
+  "grid.l15": "Each shape stands once in every row and once in every column. What goes at the question mark? Tap one. Then tap the check mark.",
+  "grid.l15.why": "Its row has heart, its column heart. Fill the other hidden places first, and only the moon is left.",
+  "grid.l16": "Each shape stands once in every row and once in every column. What goes at the question mark? Tap one. Then tap the check mark.",
+  "grid.l16.why": "Its row has square and star, its column nothing in sight. Only the heart is left.",
+  "grid.l17": "Each shape stands once in every row and once in every column. What goes at the question mark? Tap one. Then tap the check mark.",
+  "grid.l17.why": "Its row has nothing in sight, its column circle. Fill the other hidden places first, and only the star is left.",
+  "grid.l18": "Each shape stands once in every row and once in every column. What goes at the question mark? Tap one. Then tap the check mark.",
+  "grid.l18.why": "Its row has heart and triangle, its column heart and triangle. Only the square is left.",
+  "grid.l19": "Each shape stands once in every row and once in every column. What goes at the question mark? Tap one. Then tap the check mark.",
+  "grid.l19.why": "Its row has triangle, its column triangle. Fill the other hidden places first, and only the heart is left.",
+  "grid.l20": "Each shape stands once in every row and once in every column. What goes at the question mark? Tap one. Then tap the check mark.",
+  "grid.l20.why": "Its row has triangle, its column moon. Only the square is left.",
+  "grid.l21": "Each shape stands once in every row and once in every column. What goes at the question mark? Tap one. Then tap the check mark.",
+  "grid.l21.why": "Its row has star, its column star. Fill the other hidden places first, and only the circle is left.",
+  "grid.l22": "Each shape stands once in every row and once in every column. What goes at the question mark? Tap one. Then tap the check mark.",
+  "grid.l22.why": "Its row has heart and moon, its column nothing in sight. Only the triangle is left.",
+  "grid.l23": "Each shape stands once in every row and once in every column. What goes at the question mark? Tap one. Then tap the check mark.",
+  "grid.l23.why": "Its row has circle, its column circle. Fill the other hidden places first, and only the moon is left.",
+  "grid.l24": "Each shape stands once in every row and once in every column. What goes at the question mark? Tap one. Then tap the check mark.",
+  "grid.l24.why": "Its row has nothing in sight, its column square and triangle. Only the circle is left.",
+  "grid.l25": "Each shape stands once in every row and once in every column. What goes at the question mark? Tap one. Then tap the check mark.",
+  "grid.l25.why": "Its row has heart, its column heart. Fill the other hidden places first, and only the star is left.",
+  "grid.l26": "Each shape stands once in every row and once in every column. What goes at the question mark? Tap one. Then tap the check mark.",
+  "grid.l26.why": "Its row has square and triangle, its column triangle. Only the circle is left.",
+  "grid.l27": "Each shape stands once in every row and once in every column. What goes at the question mark? Tap one. Then tap the check mark.",
+  "grid.l27.why": "Its row has square, its column square. Fill the other hidden places first, and only the triangle is left.",
+  "grid.l28": "Each shape stands once in every row and once in every column. What goes at the question mark? Tap one. Then tap the check mark.",
+  "grid.l28.why": "Its row has circle, its column star. Only the triangle is left.",
+  "grid.l29": "Each shape stands once in every row and once in every column. What goes at the question mark? Tap one. Then tap the check mark.",
+  "grid.l29.why": "Its row has nothing in sight, its column triangle. Fill the other hidden places first, and only the heart is left.",
+  "grid.l30": "Each shape stands once in every row and once in every column. What goes at the question mark? Tap one. Then tap the check mark.",
+  "grid.l30.why": "Its row has nothing in sight, its column triangle and star. Only the heart is left.",
+  "grid.l31": "Each shape stands once in every row and once in every column. What goes at the question mark? Tap one. Then tap the check mark.",
+  "grid.l31.why": "Its row has circle, its column nothing in sight. Fill the other hidden places first, and only the triangle is left.",
+  "rules.m0": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m0.why": "All in its row have the same number: three. All in its column have the same color: green.",
+  "rules.m1": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m1.why": "All in its row have the same number: one. All in its column have the same size: small.",
+  "rules.m2": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m2.why": "All in its row have the same number: one. All in its column have the same shape: square.",
+  "rules.m3": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m3.why": "All in its row have the same color: blue. All in its column have the same number: two.",
+  "rules.m4": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m4.why": "All in its row have the same color: red. All in its column have the same size: small.",
+  "rules.m5": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m5.why": "All in its row have the same color: red. All in its column have the same shape: square.",
+  "rules.m6": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m6.why": "All in its row have the same size: huge. All in its column have the same number: three.",
+  "rules.m7": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m7.why": "All in its row have the same size: huge. All in its column have the same color: red.",
+  "rules.m8": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m8.why": "All in its row have the same size: huge. All in its column have the same shape: square.",
+  "rules.m9": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m9.why": "All in its row have the same shape: square. All in its column have the same number: one.",
+  "rules.m10": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m10.why": "All in its row have the same shape: star. All in its column have the same color: green.",
+  "rules.m11": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m11.why": "All in its row have the same shape: star. All in its column have the same size: small.",
+  "rules.m12": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m12.why": "All in its row have the same number: one. All in its column have the same color: red.",
+  "rules.m13": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m13.why": "All in its row have the same number: two. All in its column have the same size: huge.",
+  "rules.m14": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m14.why": "All in its row have the same number: one. All in its column have the same shape: star.",
+  "rules.m15": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m15.why": "All in its row have the same color: green. All in its column have the same number: three.",
+  "rules.m16": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m16.why": "All in its row have the same color: blue. All in its column have the same size: huge.",
+  "rules.m17": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m17.why": "All in its row have the same color: green. All in its column have the same shape: circle.",
+  "rules.m18": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m18.why": "All in its row have the same size: small. All in its column have the same number: one.",
+  "rules.m19": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m19.why": "All in its row have the same size: small. All in its column have the same color: red.",
+  "rules.m20": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m20.why": "All in its row have the same size: huge. All in its column have the same shape: star.",
+  "rules.m21": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m21.why": "All in its row have the same shape: square. All in its column have the same number: two.",
+  "rules.m22": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m22.why": "All in its row have the same shape: star. All in its column have the same color: blue.",
+  "rules.m23": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m23.why": "All in its row have the same shape: star. All in its column have the same size: huge.",
+  "rules.m24": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m24.why": "All in its row have the same number: two. All in its column have the same color: green.",
+  "rules.m25": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m25.why": "All in its row have the same number: one. All in its column have the same size: huge.",
+  "rules.m26": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m26.why": "All in its row have the same number: three. All in its column have the same shape: star.",
+  "rules.m27": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m27.why": "All in its row have the same color: green. All in its column have the same number: two.",
+  "rules.m28": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m28.why": "All in its row have the same color: green. All in its column have the same size: small.",
+  "rules.m29": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m29.why": "All in its row have the same color: blue. All in its column have the same shape: star.",
+  "rules.m30": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m30.why": "All in its row have the same size: large. All in its column have the same number: three.",
+  "rules.m31": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m31.why": "All in its row have the same size: large. All in its column have the same color: green.",
+  "rules.m32": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m32.why": "All in its row have the same size: small. All in its column have the same shape: star.",
+  "rules.m33": "In each row one thing stays the same, in each column another. What is missing? Tap one. Then tap the check mark.",
+  "rules.m33.why": "All in its row have the same shape: circle. All in its column have the same number: one."
+ }
+}

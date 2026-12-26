@@ -1,0 +1,983 @@
+{
+ "topic": "informative-writing-early",
+ "understand": {
+  "job": "informative writing tells a reader what is so about a topic",
+  "fact": "a fact is about the topic itself and can be checked; what I feel, wish or once lived through belongs in another kind of text",
+  "group": "facts of one kind stand together, so that the reader meets one thing at a time",
+  "plan": "say what it is about, give the facts group by group, round it off",
+  "know": "you can begin with what you know; ask of each fact: how do I know?; look up what you are not sure of",
+  "way": "saying it to somebody who writes, typing, speaking into a recorder, signing or drawing all count; spelling and handwriting are looked at another day"
+ },
+ "can": {
+  "fact": {
+   "claim": "recognize",
+   "does": "tells a fact about the topic from a feeling and from something that happened once"
+  },
+  "group": {
+   "claim": "recognize",
+   "does": "puts a fact under the heading where a reader would look for it"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds what a short text needs most"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "sorts own facts and makes a text of them"
+  },
+  "reader": {
+   "claim": "transfer",
+   "does": "changes the same facts for another reader"
+  }
+ },
+ "errors": {
+  "feeling-taken-for-fact": {
+   "looks": "takes a liking or a wish for a fact",
+   "suggests": "may agree with it, so that it sounds true",
+   "next": "ask: how could somebody check that?"
+  },
+  "once-taken-for-always": {
+   "looks": "takes something that happened one time for a fact about the topic",
+   "suggests": "it is true, but it tells about one day",
+   "next": "ask: does it tell about owls, or about that night?"
+  },
+  "overlooks-a-fact": {
+   "looks": "takes a fact for a feeling or a story",
+   "suggests": "may look at the surprise in it, not at what it says",
+   "next": "ask: is it about all of them, and can it be looked up?"
+  },
+  "follows-one-word": {
+   "looks": "picks the box that a word in the sentence hints at",
+   "suggests": "names such as house mouse or tree frog hint at a home",
+   "next": "ask: what does the whole sentence tell you?"
+  },
+  "wrong-box": {
+   "looks": "puts a fact into another box",
+   "suggests": "may have read only half",
+   "next": "say the heading as a question: what does it eat? is that answered?"
+  },
+  "wants-another-cure": {
+   "looks": "picks something that this text does not need",
+   "suggests": "may know the advice, not yet where it helps",
+   "next": "point to the first sentence, then to each other one: what is it about?"
+  },
+  "mixes-feeling-and-story": {
+   "looks": "mixes up a feeling with something that happened one time",
+   "suggests": "both tell about a person and not about the topic",
+   "next": "ask: did something happen there on one day, or does somebody like or wish something?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "teach-tell-or-feel",
+   "can": "fact",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "teach",
+    "groups": {
+     "f": "a fact about the topic",
+     "l": "a feeling or a wish",
+     "s": "something that happened one time"
+    },
+    "items": [
+     {
+      "t": "Many frogs lay their eggs in water.",
+      "g": "f",
+      "e": {
+       "l": "overlooks-a-fact",
+       "s": "overlooks-a-fact"
+      }
+     },
+     {
+      "t": "Frogs are the best animals in the world.",
+      "g": "l",
+      "e": {
+       "f": "feeling-taken-for-fact",
+       "s": "mixes-feeling-and-story"
+      }
+     },
+     {
+      "t": "One morning a frog sat in our mailbox.",
+      "g": "s",
+      "e": {
+       "f": "once-taken-for-always",
+       "l": "mixes-feeling-and-story"
+      }
+     },
+     {
+      "t": "Owls are birds with large eyes that face forward.",
+      "g": "f",
+      "e": {
+       "l": "overlooks-a-fact",
+       "s": "overlooks-a-fact"
+      }
+     },
+     {
+      "t": "Owls look creepy at night.",
+      "g": "l",
+      "e": {
+       "f": "feeling-taken-for-fact",
+       "s": "mixes-feeling-and-story"
+      }
+     },
+     {
+      "t": "Last night an owl woke Grandpa.",
+      "g": "s",
+      "e": {
+       "f": "once-taken-for-always",
+       "l": "mixes-feeling-and-story"
+      }
+     },
+     {
+      "t": "Yeast makes gas, and the gas makes bread dough rise.",
+      "g": "f",
+      "e": {
+       "l": "overlooks-a-fact",
+       "s": "overlooks-a-fact"
+      }
+     },
+     {
+      "t": "Nothing smells as good as fresh bread.",
+      "g": "l",
+      "e": {
+       "f": "feeling-taken-for-fact",
+       "s": "mixes-feeling-and-story"
+      }
+     },
+     {
+      "t": "On Monday the bread came out flat, and we laughed.",
+      "g": "s",
+      "e": {
+       "f": "once-taken-for-always",
+       "l": "mixes-feeling-and-story"
+      }
+     },
+     {
+      "t": "On most bicycles a chain turns the back wheel.",
+      "g": "f",
+      "e": {
+       "l": "overlooks-a-fact",
+       "s": "overlooks-a-fact"
+      }
+     },
+     {
+      "t": "Bicycles are more fun than buses.",
+      "g": "l",
+      "e": {
+       "f": "feeling-taken-for-fact",
+       "s": "mixes-feeling-and-story"
+      }
+     },
+     {
+      "t": "Mia fell off her bicycle and got up again.",
+      "g": "s",
+      "e": {
+       "f": "once-taken-for-always",
+       "l": "mixes-feeling-and-story"
+      }
+     },
+     {
+      "t": "Penguins have feathers but cannot fly.",
+      "g": "f",
+      "e": {
+       "l": "overlooks-a-fact",
+       "s": "overlooks-a-fact"
+      }
+     },
+     {
+      "t": "Penguins are so cute!",
+      "g": "l",
+      "e": {
+       "f": "feeling-taken-for-fact",
+       "s": "mixes-feeling-and-story"
+      }
+     },
+     {
+      "t": "A penguin at the zoo stole a hat on Friday.",
+      "g": "s",
+      "e": {
+       "f": "once-taken-for-always",
+       "l": "mixes-feeling-and-story"
+      }
+     },
+     {
+      "t": "The Moon shines because sunlight falls on it.",
+      "g": "f",
+      "e": {
+       "l": "overlooks-a-fact",
+       "s": "overlooks-a-fact"
+      }
+     },
+     {
+      "t": "The Moon is prettier than the Sun.",
+      "g": "l",
+      "e": {
+       "f": "feeling-taken-for-fact",
+       "s": "mixes-feeling-and-story"
+      }
+     },
+     {
+      "t": "Last summer we watched the Moon from a boat.",
+      "g": "s",
+      "e": {
+       "f": "once-taken-for-always",
+       "l": "mixes-feeling-and-story"
+      }
+     },
+     {
+      "t": "A cactus stores water in its stem.",
+      "g": "f",
+      "e": {
+       "l": "overlooks-a-fact",
+       "s": "overlooks-a-fact"
+      }
+     },
+     {
+      "t": "A cactus would be a boring present.",
+      "g": "l",
+      "e": {
+       "f": "feeling-taken-for-fact",
+       "s": "mixes-feeling-and-story"
+      }
+     },
+     {
+      "t": "My aunt once sat down on a cactus.",
+      "g": "s",
+      "e": {
+       "f": "once-taken-for-always",
+       "l": "mixes-feeling-and-story"
+      }
+     },
+     {
+      "t": "A soccer team has eleven players on the field.",
+      "g": "f",
+      "e": {
+       "l": "overlooks-a-fact",
+       "s": "overlooks-a-fact"
+      }
+     },
+     {
+      "t": "Soccer is much more exciting than chess.",
+      "g": "l",
+      "e": {
+       "f": "feeling-taken-for-fact",
+       "s": "mixes-feeling-and-story"
+      }
+     },
+     {
+      "t": "Ben kicked the ball over the fence yesterday.",
+      "g": "s",
+      "e": {
+       "f": "once-taken-for-always",
+       "l": "mixes-feeling-and-story"
+      }
+     },
+     {
+      "t": "Whales are mammals and come up to breathe.",
+      "g": "f",
+      "e": {
+       "l": "overlooks-a-fact",
+       "s": "overlooks-a-fact"
+      }
+     },
+     {
+      "t": "It would be lovely to swim like a whale.",
+      "g": "l",
+      "e": {
+       "f": "feeling-taken-for-fact",
+       "s": "mixes-feeling-and-story"
+      }
+     },
+     {
+      "t": "A whale swam past our ferry at noon.",
+      "g": "s",
+      "e": {
+       "f": "once-taken-for-always",
+       "l": "mixes-feeling-and-story"
+      }
+     },
+     {
+      "t": "Some ants carry pieces of leaf to their nest.",
+      "g": "f",
+      "e": {
+       "l": "overlooks-a-fact",
+       "s": "overlooks-a-fact"
+      }
+     },
+     {
+      "t": "What a pity that ants are so small!",
+      "g": "l",
+      "e": {
+       "f": "feeling-taken-for-fact",
+       "s": "mixes-feeling-and-story"
+      }
+     },
+     {
+      "t": "The ants got into our picnic on Sunday.",
+      "g": "s",
+      "e": {
+       "f": "once-taken-for-always",
+       "l": "mixes-feeling-and-story"
+      }
+     },
+     {
+      "t": "A snail moves on one soft foot.",
+      "g": "f",
+      "e": {
+       "l": "overlooks-a-fact",
+       "s": "overlooks-a-fact"
+      }
+     },
+     {
+      "t": "Snails are disgusting.",
+      "g": "l",
+      "e": {
+       "f": "feeling-taken-for-fact",
+       "s": "mixes-feeling-and-story"
+      }
+     },
+     {
+      "t": "This morning a snail crept into my boot.",
+      "g": "s",
+      "e": {
+       "f": "once-taken-for-always",
+       "l": "mixes-feeling-and-story"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-box",
+   "can": "group",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "box",
+    "groups": {
+     "b": "What it looks like",
+     "e": "What it eats",
+     "h": "Where it lives"
+    },
+    "items": [
+     {
+      "t": "A beaver has a broad, flat tail.",
+      "g": "b",
+      "e": {
+       "e": "wrong-box",
+       "h": "wrong-box"
+      }
+     },
+     {
+      "t": "A koala feeds mostly on eucalyptus leaves.",
+      "g": "e",
+      "e": {
+       "b": "wrong-box",
+       "h": "wrong-box"
+      }
+     },
+     {
+      "t": "A beaver builds a lodge in a pond or a stream.",
+      "g": "h",
+      "e": {
+       "b": "wrong-box",
+       "e": "wrong-box"
+      }
+     },
+     {
+      "t": "A house sparrow has a short, thick beak.",
+      "g": "b",
+      "e": {
+       "e": "wrong-box",
+       "h": "follows-one-word"
+      }
+     },
+     {
+      "t": "A barn swallow catches flies in the air.",
+      "g": "e",
+      "e": {
+       "b": "wrong-box",
+       "h": "follows-one-word"
+      }
+     },
+     {
+      "t": "A hermit crab moves into an empty shell.",
+      "g": "h",
+      "e": {
+       "b": "follows-one-word",
+       "e": "wrong-box"
+      }
+     },
+     {
+      "t": "A barn owl has a pale face shaped like a heart.",
+      "g": "b",
+      "e": {
+       "e": "wrong-box",
+       "h": "follows-one-word"
+      }
+     },
+     {
+      "t": "A house mouse nibbles grain and seeds.",
+      "g": "e",
+      "e": {
+       "b": "wrong-box",
+       "h": "follows-one-word"
+      }
+     },
+     {
+      "t": "A tailorbird sews leaves together for its nest.",
+      "g": "h",
+      "e": {
+       "b": "wrong-box",
+       "e": "wrong-box"
+      }
+     },
+     {
+      "t": "A red-eyed tree frog has sticky pads on its toes.",
+      "g": "b",
+      "e": {
+       "e": "wrong-box",
+       "h": "follows-one-word"
+      }
+     },
+     {
+      "t": "A woodpecker licks insects out of the bark.",
+      "g": "e",
+      "e": {
+       "b": "follows-one-word",
+       "h": "wrong-box"
+      }
+     },
+     {
+      "t": "A clownfish hides among the arms of a sea anemone.",
+      "g": "h",
+      "e": {
+       "b": "follows-one-word",
+       "e": "wrong-box"
+      }
+     },
+     {
+      "t": "A bee-eater is a bird with very bright feathers.",
+      "g": "b",
+      "e": {
+       "e": "follows-one-word",
+       "h": "wrong-box"
+      }
+     },
+     {
+      "t": "A hummingbird drinks sweet juice from flowers.",
+      "g": "e",
+      "e": {
+       "b": "wrong-box",
+       "h": "wrong-box"
+      }
+     },
+     {
+      "t": "Emperor penguins breed on the ice of Antarctica.",
+      "g": "h",
+      "e": {
+       "b": "wrong-box",
+       "e": "wrong-box"
+      }
+     },
+     {
+      "t": "A giant anteater has a long, thin snout.",
+      "g": "b",
+      "e": {
+       "e": "follows-one-word",
+       "h": "wrong-box"
+      }
+     },
+     {
+      "t": "A sea otter cracks clams on its belly.",
+      "g": "e",
+      "e": {
+       "b": "follows-one-word",
+       "h": "follows-one-word"
+      }
+     },
+     {
+      "t": "A badger sleeps in a burrow that it has dug.",
+      "g": "h",
+      "e": {
+       "b": "wrong-box",
+       "e": "wrong-box"
+      }
+     },
+     {
+      "t": "A tiger’s coat has dark stripes.",
+      "g": "b",
+      "e": {
+       "e": "wrong-box",
+       "h": "wrong-box"
+      }
+     },
+     {
+      "t": "A caterpillar chews holes into leaves.",
+      "g": "e",
+      "e": {
+       "b": "wrong-box",
+       "h": "wrong-box"
+      }
+     },
+     {
+      "t": "Honey bees build combs in hollow trees.",
+      "g": "h",
+      "e": {
+       "b": "wrong-box",
+       "e": "follows-one-word"
+      }
+     },
+     {
+      "t": "An octopus has eight arms.",
+      "g": "b",
+      "e": {
+       "e": "wrong-box",
+       "h": "wrong-box"
+      }
+     },
+     {
+      "t": "A giant panda gets through piles of bamboo each day.",
+      "g": "e",
+      "e": {
+       "b": "wrong-box",
+       "h": "wrong-box"
+      }
+     },
+     {
+      "t": "Wild camels are found in dry deserts.",
+      "g": "h",
+      "e": {
+       "b": "wrong-box",
+       "e": "wrong-box"
+      }
+     },
+     {
+      "t": "A mole’s front feet are wide and strong.",
+      "g": "b",
+      "e": {
+       "e": "wrong-box",
+       "h": "wrong-box"
+      }
+     },
+     {
+      "t": "A mole hunts earthworms in its tunnels.",
+      "g": "e",
+      "e": {
+       "b": "wrong-box",
+       "h": "follows-one-word"
+      }
+     },
+     {
+      "t": "Bats often spend the day in caves.",
+      "g": "h",
+      "e": {
+       "b": "wrong-box",
+       "e": "wrong-box"
+      }
+     },
+     {
+      "t": "A flamingo’s legs are longer than its body.",
+      "g": "b",
+      "e": {
+       "e": "wrong-box",
+       "h": "wrong-box"
+      }
+     },
+     {
+      "t": "A frog snaps up insects with its tongue.",
+      "g": "e",
+      "e": {
+       "b": "follows-one-word",
+       "h": "wrong-box"
+      }
+     },
+     {
+      "t": "Prairie dogs share a town of tunnels under the grass.",
+      "g": "h",
+      "e": {
+       "b": "wrong-box",
+       "e": "wrong-box"
+      }
+     },
+     {
+      "t": "A garden snail has a coiled shell.",
+      "g": "b",
+      "e": {
+       "e": "wrong-box",
+       "h": "follows-one-word"
+      }
+     },
+     {
+      "t": "A ladybug can swallow dozens of plant lice.",
+      "g": "e",
+      "e": {
+       "b": "wrong-box",
+       "h": "wrong-box"
+      }
+     },
+     {
+      "t": "A polar bear roams the frozen sea of the far north.",
+      "g": "h",
+      "e": {
+       "b": "wrong-box",
+       "e": "wrong-box"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-it-need-most",
+   "can": "mend",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "need",
+    "items": [
+     {
+      "id": "kite",
+      "show": "They need wind. You hold them by a line. Some have a tail that keeps them steady.",
+      "a": "a first sentence that names the topic",
+      "no": {
+       "facts of one kind side by side": "wants-another-cure",
+       "the feeling taken out": "wants-another-cure"
+      }
+     },
+     {
+      "id": "lever",
+      "show": "You push down on one end. The other end goes up. With a long one you can lift heavy things.",
+      "a": "a first sentence that names the topic",
+      "no": {
+       "facts of one kind side by side": "wants-another-cure",
+       "the feeling taken out": "wants-another-cure"
+      }
+     },
+     {
+      "id": "yeast",
+      "show": "It is alive, though it looks like powder. It needs something sweet and a little warmth. Then it makes gas.",
+      "a": "a first sentence that names the topic",
+      "no": {
+       "facts of one kind side by side": "wants-another-cure",
+       "the feeling taken out": "wants-another-cure"
+      }
+     },
+     {
+      "id": "tide",
+      "show": "It comes in and goes out. On many coasts it does so twice a day. The Moon has a lot to do with it.",
+      "a": "a first sentence that names the topic",
+      "no": {
+       "facts of one kind side by side": "wants-another-cure",
+       "the feeling taken out": "wants-another-cure"
+      }
+     },
+     {
+      "id": "owl",
+      "show": "This text is about owls. Many hunt at night. Their feathers are soft. They catch mice. Fringes on the wings make them quiet.",
+      "a": "facts of one kind side by side",
+      "no": {
+       "a first sentence that names the topic": "wants-another-cure",
+       "the feeling taken out": "wants-another-cure"
+      }
+     },
+     {
+      "id": "bike",
+      "show": "A bicycle has two wheels. Keep the chain oiled. The frame is a tube of metal. Pump up the tires each month.",
+      "a": "facts of one kind side by side",
+      "no": {
+       "a first sentence that names the topic": "wants-another-cure",
+       "the feeling taken out": "wants-another-cure"
+      }
+     },
+     {
+      "id": "bean",
+      "show": "Beans are plants with pods. Plant them in spring. The pods hang down. Water them well. The flowers are white or red.",
+      "a": "facts of one kind side by side",
+      "no": {
+       "a first sentence that names the topic": "wants-another-cure",
+       "the feeling taken out": "wants-another-cure"
+      }
+     },
+     {
+      "id": "train",
+      "show": "Trains run on rails. A driver sits in front. The rails are made of steel. A conductor checks the tickets.",
+      "a": "facts of one kind side by side",
+      "no": {
+       "a first sentence that names the topic": "wants-another-cure",
+       "the feeling taken out": "wants-another-cure"
+      }
+     },
+     {
+      "id": "shark",
+      "show": "Sharks are fish. They breathe with gills. They are the scariest things in the sea. Their skeleton is not made of bone.",
+      "a": "the feeling taken out",
+      "no": {
+       "a first sentence that names the topic": "wants-another-cure",
+       "facts of one kind side by side": "wants-another-cure"
+      }
+     },
+     {
+      "id": "drum",
+      "show": "A drum has a skin that is stretched tight. You tap it, and it shakes. I would love to have one. The shaking makes the sound.",
+      "a": "the feeling taken out",
+      "no": {
+       "a first sentence that names the topic": "wants-another-cure",
+       "facts of one kind side by side": "wants-another-cure"
+      }
+     },
+     {
+      "id": "tomato",
+      "show": "A tomato grows on a vine. The seeds are inside. Tomatoes taste awful. Many turn red when they are ripe.",
+      "a": "the feeling taken out",
+      "no": {
+       "a first sentence that names the topic": "wants-another-cure",
+       "facts of one kind side by side": "wants-another-cure"
+      }
+     },
+     {
+      "id": "snow",
+      "show": "Snow is made of tiny ice crystals. Each one grows in a cloud. Snow is nicer than rain. Many crystals have six arms.",
+      "a": "the feeling taken out",
+      "no": {
+       "a first sentence that names the topic": "wants-another-cure",
+       "facts of one kind side by side": "wants-another-cure"
+      }
+     },
+     {
+      "id": "magnet",
+      "show": "It pulls on iron. It has two ends. Two of them can push each other away.",
+      "a": "a first sentence that names the topic",
+      "no": {
+       "facts of one kind side by side": "wants-another-cure",
+       "the feeling taken out": "wants-another-cure"
+      }
+     },
+     {
+      "id": "umbrella",
+      "show": "You push it up, and it opens. Thin ribs hold the cloth. The rain runs off it.",
+      "a": "a first sentence that names the topic",
+      "no": {
+       "facts of one kind side by side": "wants-another-cure",
+       "the feeling taken out": "wants-another-cure"
+      }
+     },
+     {
+      "id": "rabbit",
+      "show": "This text is about rabbits. They have long ears. They eat grass. Their tail is short. They eat hay, too.",
+      "a": "facts of one kind side by side",
+      "no": {
+       "a first sentence that names the topic": "wants-another-cure",
+       "the feeling taken out": "wants-another-cure"
+      }
+     },
+     {
+      "id": "sail",
+      "show": "A sailboat moves with the wind. The sail is made of cloth. Wear a life jacket. A mast holds the sail. Sit down when the boat turns.",
+      "a": "facts of one kind side by side",
+      "no": {
+       "a first sentence that names the topic": "wants-another-cure",
+       "the feeling taken out": "wants-another-cure"
+      }
+     },
+     {
+      "id": "moss",
+      "show": "Moss is a small plant. It grows in damp places. It is nicer than grass. It has no flowers.",
+      "a": "the feeling taken out",
+      "no": {
+       "a first sentence that names the topic": "wants-another-cure",
+       "facts of one kind side by side": "wants-another-cure"
+      }
+     },
+     {
+      "id": "citybus",
+      "show": "A bus carries many people. Each line has a number. Sitting at the back is the best. A sign shows where the bus stops.",
+      "a": "the feeling taken out",
+      "no": {
+       "a first sentence that names the topic": "wants-another-cure",
+       "facts of one kind side by side": "wants-another-cure"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "strips-that-find-their-box",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "about": "something you know how to do or to look after",
+      "q": "what do you need? what do you do? what can go wrong?"
+     },
+     {
+      "about": "an animal or a plant you know well",
+      "q": "what does it look like? what does it need? where is it found?"
+     },
+     {
+      "about": "a thing at home and how it works",
+      "q": "what are its parts? what is it for? how do you use it?"
+     },
+     {
+      "about": "a game or a sport",
+      "q": "who plays? what are the rules? how does it end?"
+     }
+    ]
+   },
+   "materials": "paper strips, three sheets, a pencil",
+   "setup": "your child chooses: {about} | your child says facts, one for each strip; your child or you write them down",
+   "ask": "say: tell me something that I may not know | when there are six or more strips: which ones belong together? make heaps and give each heap a name | if stuck, ask: {q} | then a first sentence that says what it is about, the heaps one after the other, and a last sentence | read it aloud: did I ever have to jump back? | for each strip that you wonder about, ask: how do you know that? mark it when you want to look it up together",
+   "watch": [
+    {
+     "see": "makes heaps that you would not have made, and can name them",
+     "means": "more than one way is right",
+     "next": "ask: which heap should a reader meet first?"
+    },
+    {
+     "see": "one strip fits nowhere",
+     "means": "may be the start of a new heap, or may be left out",
+     "next": "ask: do you know a second fact of that kind?"
+    },
+    {
+     "see": "tells about one day: once my rabbit ran off",
+     "means": "a story strip",
+     "next": "say: that is good for a story; what is always so with rabbits?"
+    },
+    {
+     "see": "writes the strips in the order they came",
+     "means": "very common when one begins",
+     "next": "lay the strips out again and move them by hand"
+    },
+    {
+     "see": "talks a lot and does not want to write",
+     "means": "the facts and the heaps are the skill here",
+     "next": "you write, or your child records or signs it"
+    }
+   ],
+   "safety": "looking something up online: a grown-up opens the page and stays near"
+  },
+  {
+   "id": "the-same-facts-for-somebody-else",
+   "can": "reader",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "somebody who has never seen it",
+      "two": "somebody who does it every day",
+      "hint": "the first one needs every word explained; the second one wants what is new"
+     },
+     {
+      "one": "a child of five",
+      "two": "a grown-up",
+      "hint": "short words and few facts, or more facts and the right names"
+     },
+     {
+      "one": "somebody who cannot see the picture",
+      "two": "somebody who has the thing in front of them",
+      "hint": "the first one needs size, shape and place; the second one does not"
+     }
+    ]
+   },
+   "materials": "a short text that your child has made, or five facts about a thing at home",
+   "setup": "read the text together | two readers: {one}; {two}",
+   "ask": "ask: what does the first reader have to be told? what does the second one know already? | your child says or writes the first three sentences for each | for you: {hint} | read both | ask: did a fact become untrue on the way? | which word did you have to explain?",
+   "watch": [
+    {
+     "see": "explains a word: a hub is the middle of the wheel",
+     "means": "thinks of the reader",
+     "next": "ask: which other word might be new?"
+    },
+    {
+     "see": "both sound the same",
+     "means": "knows it so well that nothing seems hard",
+     "next": "you play the first reader and ask: what is that?"
+    },
+    {
+     "see": "makes one of them silly",
+     "means": "readers who know less are not silly",
+     "next": "say: this reader is clever and has just never seen one"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the sentence that does not belong to a paragraph": "paragraph-writing-intro has it",
+  "where information comes from": "where-information-comes-from",
+  "writing about home or family": "never asked; any thing, animal, game or skill will do"
+ },
+ "sources": [
+  "https://www.readingrockets.org/topics/common-core-standards/articles/supporting-informational-writing-elementary-grades",
+  "https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/writing_pg_062612.pdf"
+ ],
+ "lines": {
+  "teach": "somebody writes an informative text. what is this sentence?",
+  "teach.f": "it tells what is so about the topic, and a reader can check it: it belongs in an informative text",
+  "teach.l": "it tells what somebody likes, wishes or finds, not what is so; it belongs in an opinion or a letter",
+  "teach.s": "it tells about one day or one moment; it belongs in a story",
+  "box": "a page about animals has three boxes. into which one does this fact go?",
+  "box.b": "it tells about the body: its parts, its shape or its color",
+  "box.e": "it tells what the animal feeds on",
+  "box.h": "it tells the place where the animal lives, sleeps or nests",
+  "need.kite": "what does this text need most?",
+  "need.kite.why": "a reader has to guess that it is about kites",
+  "need.lever": "what does this text need most?",
+  "need.lever.why": "nobody is told what it is about: levers",
+  "need.yeast": "what does this text need most?",
+  "need.yeast.why": "it always says it; the word yeast is missing",
+  "need.tide": "what does this text need most?",
+  "need.tide.why": "the reader is not told that it is about the tide",
+  "need.owl": "what does this text need most?",
+  "need.owl.why": "hunting and mice belong together, soft feathers and quiet wings belong together; here they take turns",
+  "need.bike": "what does this text need most?",
+  "need.bike.why": "the parts belong together, and the care belongs together",
+  "need.bean": "what does this text need most?",
+  "need.bean.why": "how a bean looks and how to grow it are mixed",
+  "need.train": "what does this text need most?",
+  "need.train.why": "the rails belong together, and the people who work there belong together",
+  "need.shark": "what does this text need most?",
+  "need.shark.why": "scariest tells how somebody feels about sharks",
+  "need.drum": "what does this text need most?",
+  "need.drum.why": "the wish is about the writer, not about drums",
+  "need.tomato": "what does this text need most?",
+  "need.tomato.why": "awful is what the writer finds; others love them",
+  "need.snow": "what does this text need most?",
+  "need.snow.why": "nicer tells about the writer",
+  "need.magnet": "what does this text need most?",
+  "need.magnet.why": "the reader is never told that it is about magnets",
+  "need.umbrella": "what does this text need most?",
+  "need.umbrella.why": "the word umbrella is missing, so the reader has to guess",
+  "need.rabbit": "what does this text need most?",
+  "need.rabbit.why": "ears and tail belong together, and grass and hay belong together",
+  "need.sail": "what does this text need most?",
+  "need.sail.why": "the parts of the boat belong together, and the rules on board belong together",
+  "need.moss": "what does this text need most?",
+  "need.moss.why": "nicer tells what the writer likes",
+  "need.citybus": "what does this text need most?",
+  "need.citybus.why": "the best is what the writer finds; others like the front"
+ }
+}

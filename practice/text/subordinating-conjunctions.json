@@ -1,0 +1,110 @@
+{
+ "title": "Joining words such as because and although",
+ "intro": "Your child is learning that words such as because, although, if and until tie a part to a main sentence and tell how the two belong together.",
+ "errors": {
+  "because-for-although": {
+   "means": "Your child may see that both parts belong together and not how.",
+   "next": "Ask, \"Did that make it happen, or did it happen in spite of that?\""
+  },
+  "if-or-because": {
+   "means": "Your child may not ask if it has happened.",
+   "next": "Ask, \"Has it happened, or is it only possible?\""
+  },
+  "one-word-one-job": {
+   "means": "Words such as \"since\", \"while\" and \"as\" have two jobs, and your child may go by the usual one.",
+   "next": "Put \"because\" or \"although\" in its place and ask, \"Does the sentence still say the same?\""
+  },
+  "time-for-if": {
+   "means": "\"If\" and \"when\" are close.",
+   "next": "Ask, \"Is it sure to happen?\""
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups are not clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "because-although-if": {
+   "title": "Because, although or if?",
+   "about": "This checks whether your child can choose because, although or if by the sense."
+  },
+  "what-does-the-tie-say": {
+   "title": "What does the tie say?",
+   "about": "This checks whether your child can tell what the joining word says, also for words with two jobs."
+  },
+  "one-word-another-story": {
+   "title": "One word, another story",
+   "materials": "Two strips of paper and some small slips.",
+   "setup": "Write \"{a},\" on one strip and \"{b}\" on the other. Then write another beginning: \"{x}\".",
+   "say": "Read both versions aloud. Ask, \"What changed?\" Then ask this: {q} Your child tells the little story behind each one. Ask, \"Which word did that?\" Then your child writes more joining words on the slips, draws one and tries it. Ask, \"Does it still make sense? If not, what would have to change?\" Keep the funniest one.",
+   "values": {
+    "what did she want? where was she going?": "What did she want? Where was she going?",
+    "does the lion sing well?": "Does the lion sing well?",
+    "who likes green soup, and who does not?": "Who likes green soup, and who does not?",
+    "when do the jokes stop?": "When do the jokes stop?"
+   },
+   "watch": [
+    {
+     "see": "Finds a story for a pair that sounds impossible.",
+     "means": "Your child may see what the word claims.",
+     "next": "Write that story down in three lines."
+    },
+    {
+     "see": "Says that one is wrong.",
+     "means": "It may only be unusual.",
+     "next": "Ask, \"In which world would it be true?\""
+    },
+    {
+     "see": "Takes \"unless\" for \"if\".",
+     "means": "It is a hard word.",
+     "next": "Say it with \"if... not\"."
+    },
+    {
+     "see": "Changes the second part so that it fits.",
+     "means": "That is a good solution.",
+     "next": "Ask why it had to change."
+    }
+   ]
+  },
+  "turn-it-round": {
+   "title": "Turn it round",
+   "materials": "A strip of paper, scissors and a pencil.",
+   "setup": "Write this sentence on a strip: {l}",
+   "say": "Your child sits down with the scissors, cuts just before the joining word and changes the places. Then your child writes the capital and the comma that are needed now. The answer: {a} Read both aloud. Ask, \"Does it say the same? What do you hear first now, and what stays in your ear?\" Then ask, \"Somebody told me that you must not begin with 'because'. Is that so?\" It is fine if the main part follows.",
+   "watch": [
+    {
+     "see": "Puts the comma in the first one too.",
+     "means": "That is no great matter. Mostly there is none, and before \"although\" some writers use one.",
+     "next": "Say, \"When the tied part comes first, the comma helps most.\""
+    },
+    {
+     "see": "Moves the joining word to the other part.",
+     "means": "Then the meaning turns, as in \"The bell rang because the dog barked.\"",
+     "next": "Ask, \"What made what happen now?\""
+    },
+    {
+     "see": "Leaves the tied part alone as a sentence.",
+     "means": "The cut makes it look complete.",
+     "next": "Say it, stop, and ask, \"Does anybody wait for more?\""
+    },
+    {
+     "see": "Likes one of the two better.",
+     "means": "Writers choose what they want to say last.",
+     "next": "Ask why."
+    }
+   ],
+   "safety": "Your child is sitting down with the scissors."
+  }
+ },
+ "lines": {
+  "choose": "Which word ties the two parts together so that it makes sense? Tap one. Then tap the check mark.",
+  "choose.b": "The second part is the reason. It made the first one happen.",
+  "choose.a": "The first part is true in spite of the second one, which is a surprise.",
+  "choose.i": "Nobody knows yet, or it is only a thought. It may or may not be so.",
+  "tie": "What does the part in capitals tell? Tap one. Then tap the check mark.",
+  "tie.t": "It tells when, or from when, or until when.",
+  "tie.r": "The joining word means \"because\" here. This part made the other one happen.",
+  "tie.c": "It goes the other way from the main part.",
+  "tie.i": "One thing depends on the other. It happens only if this is so."
+ }
+}

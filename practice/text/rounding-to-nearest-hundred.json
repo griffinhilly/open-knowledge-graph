@@ -1,0 +1,203 @@
+{
+ "title": "Rounding to the nearest hundred",
+ "intro": "The child is learning to find the nearest hundred, where the tens digit shows the side of the middle. A number that ends in 50 is in the middle, and people agreed to go up.",
+ "errors": {
+  "goes-the-wrong-way": {
+   "means": "The child may always go up or always go down, or may not know which way the middle goes.",
+   "next": "Draw a line between the two round numbers, mark the middle and put the number in."
+  },
+  "misses-the-slip": {
+   "means": "The child may not have checked the answer.",
+   "next": "Find the two hundreds first, then look which is nearer."
+  },
+  "rounds-to-a-bigger-place": {
+   "means": "The child may have read the question too fast.",
+   "next": "Say the place aloud, then count in steps of it. Ask, \"Which two is the number between?\""
+  },
+  "rounds-to-a-smaller-place": {
+   "means": "The child may have read the question too fast.",
+   "next": "Say the place aloud, then count in steps of it. Ask, \"Which two is the number between?\""
+  },
+  "sees-a-slip-that-is-not-there": {
+   "means": "The child may not have checked the distance.",
+   "next": "Count from the number to both hundreds."
+  },
+  "takes-one-slip-for-another": {
+   "means": "The child may not have tried each way of going wrong.",
+   "next": "Do each slip together and see which one gives this number."
+  },
+  "thinks-it-must-be-known": {
+   "means": "The child may think that every digit counts.",
+   "next": "Try it with 0 in the empty place, then with 9."
+  },
+  "trusts-the-ones-digit": {
+   "means": "The child may be using the rule for tens.",
+   "next": "Ask, \"How far is it to each hundred? Which digit tells you most about that?\""
+  },
+  "wrong-group": {
+   "means": "The child may be guessing, or may not know yet what the question means.",
+   "next": "Say in your own words what the question asks, then try one easy number."
+  }
+ },
+ "tasks": {
+  "up-to-four-digits": {
+   "title": "Up to four digits",
+   "about": "In this game the child rounds numbers with up to four digits to the nearest hundred."
+  },
+  "one-digit-is-hidden": {
+   "title": "One digit is hidden",
+   "about": "In this game the child tells when a hidden digit matters."
+  },
+  "what-happened-here": {
+   "title": "What happened here?",
+   "about": "In this game the child names the slip behind a wrong answer."
+  },
+  "cover-the-ones": {
+   "title": "Cover the ones",
+   "materials": "Paper, a pencil and a small slip of paper.",
+   "setup": "Write {t} and one more digit after it. Cover that ones place with the slip, so only {t} and a hidden digit can be seen.",
+   "say": "Ask, \"Can you round this number to the nearest hundred without seeing the last digit?\" Let the child write all ten numbers it could be and ask, \"Do they all go to the same hundred?\" Then cover the tens digit of {f} and ask, \"Can you still tell?\" Answer: it is {a} to {b}, and {all}. With the tens digit hidden, {f} could be near either hundred.",
+   "watch": [
+    {
+     "see": "Tries the smallest and the largest number that fit.",
+     "means": "The child may see that these two settle it for all ten.",
+     "next": "Ask, \"Does that work for every number?\""
+    },
+    {
+     "see": "Says that nobody can know because a digit is hidden.",
+     "means": "The child may think that each digit has the same say.",
+     "next": "Ask, \"How much can the last digit change?\" It is at most 9."
+    },
+    {
+     "see": "Knows the rule about the tens digit, but not why.",
+     "means": "The child may have learned the rule only.",
+     "next": "Write the ten numbers on a line between the two hundreds."
+    },
+    {
+     "see": "Asks about the number that ends in 50.",
+     "means": "That is a good question.",
+     "next": "Say, \"It is as far from both. People agreed to go up.\""
+    }
+   ],
+   "values": {
+    "all ten go to 700; 650 lies in the middle and goes up by agreement": "all ten go to 700. 650 lies in the middle and goes up by agreement",
+    "all ten go to 1,000; 950 lies in the middle and goes up by agreement": "all ten go to 1,000. 950 lies in the middle and goes up by agreement"
+   }
+  },
+  "two-round-numbers": {
+   "title": "Two round numbers",
+   "materials": "Paper and a pencil.",
+   "setup": "Say, \"To the nearest hundred, {x} {a} {u} and {y} {b} {u}. These are only round numbers of whole {u}.\"",
+   "say": "Ask, \"Is the difference {d}? What is the smallest it can really be? And the largest?\" As a hint, write the smallest and the largest number for each. Answer: the first is {a1} to {a2} and the second {b1} to {b2}. So the difference is {lo} at least and {hi} at most.",
+   "watch": [
+    {
+     "see": "Says {d} and is done.",
+     "means": "The child may be taking a round number for the real one.",
+     "next": "Ask, \"Could the first one be {a2}? What then?\""
+    },
+    {
+     "see": "Writes the ends of both and tries the pairs.",
+     "means": "The child may see how far a round number can be from the real one.",
+     "next": "Ask, \"How far off can one single number be?\""
+    },
+    {
+     "see": "Takes one more than {a2} as the top end.",
+     "means": "The child may forget that the middle goes up.",
+     "next": "Ask, \"To which hundred does the middle go?\""
+    },
+    {
+     "see": "Finds a difference between the two ends.",
+     "means": "That is a true possible answer.",
+     "next": "Ask, \"Can it be still less? Still more?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "hidden": "■ hides a digit. To which hundred does the number round? Tap one. Then tap the check mark.",
+  "hidden.low": "All numbers that fit are nearer to the lower hundred.",
+  "hidden.high": "All numbers that fit go to the higher hundred.",
+  "hidden.open": "Some numbers that fit go down and others go up.",
+  "hidden.w0": "It is 340 to 349. All of them are nearer to 300.",
+  "hidden.w1": "It is 620 to 629. All of them are nearer to 600.",
+  "hidden.w2": "It is 810 to 819. All of them are nearer to 800.",
+  "hidden.w3": "It is 230 to 239. All of them are nearer to 200.",
+  "hidden.w4": "It is 540 to 549. All of them are nearer to 500.",
+  "hidden.w5": "It is 730 to 739. All of them are nearer to 700.",
+  "hidden.w6": "It is 920 to 929. All of them are nearer to 900.",
+  "hidden.w7": "It is 350 to 359. 350 is right in the middle and goes up by agreement, the others are nearer to 400.",
+  "hidden.w8": "It is 680 to 689. All of them are nearer to 700.",
+  "hidden.w9": "It is 470 to 479. All of them are nearer to 500.",
+  "hidden.w10": "It is 160 to 169. All of them are nearer to 200.",
+  "hidden.w11": "It is 850 to 859. 850 is right in the middle and goes up by agreement, the others are nearer to 900.",
+  "hidden.w12": "It is 290 to 299. All of them are nearer to 300.",
+  "hidden.w13": "It is 970 to 979. All of them are nearer to 1,000.",
+  "hidden.w14": "Whatever the hundred is, the number is only 27 above it and 73 below the next one.",
+  "hidden.w15": "Whatever the hundred is, the number is only 48 above it and 52 below the next one.",
+  "hidden.w16": "Whatever the hundred is, the number is only 19 above it and 81 below the next one.",
+  "hidden.w17": "Whatever the hundred is, the number is only 36 above it and 64 below the next one.",
+  "hidden.w18": "Whatever the hundred is, the number is only 25 above it and 75 below the next one.",
+  "hidden.w19": "Whatever the hundred is, the number is 72 above it and only 28 below the next one.",
+  "hidden.w20": "Whatever the hundred is, the number is 61 above it and only 39 below the next one.",
+  "hidden.w21": "Whatever the hundred is, the number is 83 above it and only 17 below the next one.",
+  "hidden.w22": "Whatever the hundred is, the number is 94 above it and only 6 below the next one.",
+  "hidden.w23": "Whatever the hundred is, the number is 53 above it and only 47 below the next one.",
+  "hidden.w24": "It could be 314, near 300, or 394, near 400. The tens digit is missing.",
+  "hidden.w25": "It could be 619, near 600, or 699, near 700. The tens digit is missing.",
+  "hidden.w26": "It could be 812, near 800, or 892, near 900. The tens digit is missing.",
+  "hidden.w27": "It could be 117, near 100, or 197, near 200. The tens digit is missing.",
+  "hidden.w28": "It could be 511, near 500, or 591, near 600. The tens digit is missing.",
+  "hidden.w29": "It could be 418, near 400, or 498, near 500. The tens digit is missing.",
+  "hidden.w30": "It could be 716, near 700, or 796, near 800. The tens digit is missing.",
+  "hidden.w31": "It could be 213, near 200, or 293, near 300. The tens digit is missing.",
+  "hidden.w32": "It could be 701 or 799. The tens digit is missing.",
+  "hidden.w33": "It could be 301 or 399. The tens digit is missing.",
+  "hidden.w34": "It could be 901 or 999. The tens digit is missing.",
+  "hidden.w35": "It could be 501 or 599. The tens digit is missing.",
+  "slip": "Somebody rounded to the nearest hundred. What happened? Tap one. Then tap the check mark.",
+  "slip.ok": "The nearer hundred was taken.",
+  "slip.ones": "The ones digit was asked, and it says nothing about hundreds.",
+  "slip.ten": "The answer here is a ten, not a hundred.",
+  "slip.zeros": "Writing zeros always goes down, also when the hundred above is nearer.",
+  "slip.w0": "275 is 25 away from 300 and 75 away from the other hundred.",
+  "slip.w1": "847 is 47 away from 800 and 53 away from the other hundred.",
+  "slip.w2": "159 is 41 away from 200 and 59 away from the other hundred.",
+  "slip.w3": "192 is 8 away from 200 and 92 away from the other hundred.",
+  "slip.w4": "725 is 25 away from 700 and 75 away from the other hundred.",
+  "slip.w5": "656 is 44 away from 700 and 56 away from the other hundred.",
+  "slip.w6": "525 is 25 away from 500 and 75 away from the other hundred.",
+  "slip.w7": "142 is 42 away from 100 and 58 away from the other hundred.",
+  "slip.w8": "353 is 47 away from 400 and 53 away from the other hundred.",
+  "slip.w9": "868 is 32 away from 900 and 68 away from the other hundred.",
+  "slip.w10": "The 8 at the end sent it up. But 718 is only 18 above 700, so it is 700.",
+  "slip.w11": "The 5 at the end sent it up. But 615 is only 15 above 600, so it is 600.",
+  "slip.w12": "The 6 at the end sent it up. But 916 is only 16 above 900, so it is 900.",
+  "slip.w13": "The 9 at the end sent it up. But 219 is only 19 above 200, so it is 200.",
+  "slip.w14": "The 5 at the end sent it up. But 815 is only 15 above 800, so it is 800.",
+  "slip.w15": "The 5 at the end sent it up. But 435 is only 35 above 400, so it is 400.",
+  "slip.w16": "The 5 at the end sent it up. But 225 is only 25 above 200, so it is 200.",
+  "slip.w17": "The 7 at the end sent it up. But 637 is only 37 above 600, so it is 600.",
+  "slip.w18": "The 7 at the end sent it up. But 817 is only 17 above 800, so it is 800.",
+  "slip.w19": "The 6 at the end sent it up. But 926 is only 26 above 900, so it is 900.",
+  "slip.w20": "480 is the nearest ten. The nearest hundred is 500.",
+  "slip.w21": "470 is the nearest ten. The nearest hundred is 500.",
+  "slip.w22": "770 is the nearest ten. The nearest hundred is 800.",
+  "slip.w23": "460 is the nearest ten. The nearest hundred is 500.",
+  "slip.w24": "870 is the nearest ten. The nearest hundred is 900.",
+  "slip.w25": "960 is the nearest ten. The nearest hundred is 1,000.",
+  "slip.w26": "530 is the nearest ten. The nearest hundred is 500.",
+  "slip.w27": "470 is the nearest ten. The nearest hundred is 500.",
+  "slip.w28": "970 is the nearest ten. The nearest hundred is 1,000.",
+  "slip.w29": "290 is the nearest ten. The nearest hundred is 300.",
+  "slip.w30": "The last two digits were swapped for zeros. But 966 is only 34 below 1,000.",
+  "slip.w31": "The last two digits were swapped for zeros. But 598 is only 2 below 600.",
+  "slip.w32": "The last two digits were swapped for zeros. But 399 is only 1 below 400.",
+  "slip.w33": "The last two digits were swapped for zeros. But 796 is only 4 below 800.",
+  "slip.w34": "The last two digits were swapped for zeros. But 285 is only 15 below 300.",
+  "slip.w35": "The last two digits were swapped for zeros. But 676 is only 24 below 700.",
+  "slip.w36": "The last two digits were swapped for zeros. But 387 is only 13 below 400.",
+  "slip.w37": "The last two digits were swapped for zeros. But 775 is only 25 below 800.",
+  "slip.w38": "The last two digits were swapped for zeros. But 295 is only 5 below 300.",
+  "slip.w39": "The last two digits were swapped for zeros. But 887 is only 13 below 900."
+ }
+}

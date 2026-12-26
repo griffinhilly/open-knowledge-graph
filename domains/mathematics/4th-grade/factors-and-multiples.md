@@ -29,61 +29,78 @@ status: validated
 # Factors and Multiples
 
 ## Core Idea
-A factor of a number divides it evenly (no remainder). A multiple of a number is the result of multiplying it by a whole number. These are two sides of the same relationship: 4 is a factor of 20, and 20 is a multiple of 4. Finding all factor pairs of a number (e.g., 24: 1x24, 2x12, 3x8, 4x6) and recognizing multiples in skip-counting patterns are foundational skills. Factors and multiples underpin fraction equivalence, simplification, finding common denominators, and later work with greatest common factor and least common multiple.
+A factor of a number goes into it with nothing left: 4 is a factor of 20, because 4 × 5 = 20. A multiple is what you reach when you count by a number, so 20 is a multiple of 4. It is one fact, seen from both ends. Factors come in pairs: 24 is 1 × 24, 2 × 12, 3 × 8 and 4 × 6. A number has only so many factors, but its multiples never end.
 
 ## How It's Best Learned
-Use arrays: a number's factor pairs correspond to the different rectangles you can make with that many tiles. Students systematically find all factor pairs by testing divisors from 1 upward, stopping when pairs start repeating. Practice identifying whether one number is a factor or multiple of another. Use Venn diagrams to find common factors or common multiples of two numbers.
+1. Draw every rectangle with 24 squares: 1 by 24, 2 by 12, 3 by 8 and 4 by 6.
+2. Write the sides in a row: 1, 2, 3, 4, 6, 8, 12, 24. These are the factors.
+3. Do it with 18, then with 36. What is special about 6 by 6?
+4. Try the numbers in order, 1, 2, 3, and stop when the pairs turn round.
+5. Write the multiples of 6 and of 8. Find the first number in both rows. It is 24.
+6. Share 18 apples and 24 pears into bags that are all alike. What is the largest number of bags? It is 6.
+
+If you are stuck, divide. Is anything left over? Then it is no factor.
 
 ## Common Misconceptions
-- Confusing factors and multiples (thinking factors are larger than the number, or multiples are smaller).
-- Missing factor pairs by not checking systematically (skipping divisors).
-- Forgetting that 1 and the number itself are always factors.
+- You may mix up the words. A factor goes into the number. A multiple is reached by counting.
+- You may think that a factor must be smaller. A number is a factor of itself, 24 × 1 = 24, and it is its own first multiple.
+- You may forget 1 and the number itself.
+- You may think that the last digit tells. 6 is not a factor of 46, since 46 ÷ 6 leaves 4.
+- You may think that the first number in both rows is always the two multiplied. For 6 and 8 it is 24, not 48.
 
 ## Questions
 
 ```yaml
-- question: "Is the following statement true, partially true, or false: '5 is a factor of 35, and 35 is a multiple of 5'?"
+- question: "5 × 7 = 35. Which sentence is right?"
   type: multiple-choice
   options:
-    - "False — a number can only be one or the other, not both"
-    - "Partially true — 35 is a multiple of 5, but 5 cannot be a factor because it is smaller than 35"
-    - "True — both statements describe the same multiplication relationship from different directions"
-    - "Partially true — 5 is a factor of 35, but 35 is too large to be a multiple of 5"
-  answer: 2
-  explanation: "Both statements are simultaneously and completely true. Because 5 × 7 = 35, we know that 5 is a factor of 35 (it divides evenly into 35) AND that 35 is a multiple of 5 (it results from multiplying 5 by a whole number). Factors and multiples are two sides of the same multiplication relationship, not competing labels."
-
-- question: "A student claims that the factors of 15 include the number 30 because 30 is related to 15 by multiplication. What is wrong with this reasoning?"
-  type: multiple-choice
-  options:
-    - "Nothing — 30 is indeed a factor of 15"
-    - "Factors of a number must be less than or equal to the number, and 30 is larger than 15"
-    - "30 is only a factor if it divides into 15 with no remainder, and 30 × 0.5 = 15 counts"
-    - "Factors only include odd numbers"
+    - "35 is a factor of 5, because it is larger"
+    - "35 is a multiple of 5"
+    - "5 is a multiple of 35, because it goes in"
+    - "5 and 35 have nothing to do with each other"
   answer: 1
-  explanation: "A factor of a number must divide into it evenly — and a factor is always less than or equal to the original number. 30 does not divide into 15 evenly (15 ÷ 30 = 0.5, which is not a whole number), so 30 is not a factor of 15. 30 is actually a multiple of 15. The common misconception is thinking factors can be larger than the number they divide; they cannot."
+  explanation: "If you count by fives, you reach 35. And 5 goes into 35 with nothing left, so 5 is a factor of 35."
 
-- question: "Since factors come from multiplication, the factors of a number can sometimes be larger than the number itself."
+- question: "Which number is a factor of 15?"
+  type: multiple-choice
+  options:
+    - "5"
+    - "30"
+    - "10"
+    - "6"
+  answer: 0
+  explanation: "15 ÷ 5 = 3 with nothing left. Something is left over with 6 and with 10: 15 ÷ 6 leaves 3, and 15 ÷ 10 leaves 5. 30 is larger than 15; it is a multiple of 15."
+
+- question: "A factor of a number can be larger than the number."
   type: true-false
   answer: false
-  explanation: "Factors must divide into the number evenly, which means every factor is less than or equal to the number. A factor of n is a whole number that divides n with no remainder — this automatically means it cannot exceed n. The only way a × b = n with a > n would require b to be less than 1, which is not a whole number. Multiples, not factors, grow larger than the original number."
+  explanation: "If it is larger, it does not go in even once. The largest factor of a number is the number itself. Here we mean whole numbers from 1 up."
 
 - question: "The number 6 is simultaneously a factor of 6 and the smallest positive multiple of 6."
   type: true-false
   answer: true
-  explanation: "Every number is a factor of itself (n × 1 = n, so n divides n evenly) and is also its own smallest positive multiple (n × 1 = n). The number sits at the top of its own factor list and at the bottom of its own multiple list. This is not a special case — it applies to every positive whole number."
+  explanation: "6 × 1 = 6, so 6 goes into 6 once. Counting by sixes also begins with 6. It is like this for every whole number from 1 up."
 
-- question: "A classmate says '12 is a factor of 3 because 3 goes into 12.' What is the error, and what is the correct relationship between 3 and 12?"
+- question: "A friend says: 12 is a factor of 3, because 3 goes into 12. What would you say?"
   type: short-answer
-  answer: "The error is a common confusion of direction. '3 goes into 12' means 3 divides 12 evenly — so 3 is a factor of 12, not the other way around. 12 is a multiple of 3 (because 3 × 4 = 12). The classmate has the labels reversed: the smaller number (3) is the factor, and the larger number (12) is the multiple."
-  explanation: "A reliable memory tool: factors are smaller (or equal), multiples are larger (or equal). Because 3 × 4 = 12, we say '3 is a factor of 12' and '12 is a multiple of 3.' The phrase '3 goes into 12' is a division way of expressing the same fact — and the number doing the dividing (3) is the factor."
+  answer: "It is the other way round. 3 goes into 12, so 3 is the factor. 12 is a multiple of 3, because 3 × 4 = 12."
+  explanation: "The factor goes in. The multiple is what you reach."
 ```
 
 ## Explainer
 
-You have already worked with multiples — the endless chain of products you get by multiplying a number by 1, 2, 3, and so on. Now you are going to look at the same multiplication relationship from the opposite direction. While a **multiple** asks "what do I get by multiplying this number by something?", a **factor** asks "what numbers multiply together to make this number?" They are two sides of one coin: because 4 × 6 = 24, you simultaneously know that 4 and 6 are factors of 24, and that 24 is a multiple of both 4 and 6.
+Look at 4 × 6 = 24 from both ends.
 
-A systematic way to find all the factors of a number is to hunt for **factor pairs** — pairs of whole numbers whose product equals your target. For 24, start at 1 and work upward: 1 × 24 = 24 ✓, 2 × 12 = 24 ✓, 3 × 8 = 24 ✓, 4 × 6 = 24 ✓, and 5 doesn't divide 24 evenly. When you try 6, you'd get 6 × 4 — a pair you've already found, just switched. That repeated pair signals you're done. The complete factor list of 24 is: 1, 2, 3, 4, 6, 8, 12, 24. You can visualize each pair as a different rectangular arrangement of 24 tiles — a 1×24 strip, a 2×12 rectangle, a 3×8 rectangle, and a 4×6 rectangle.
+From below, 4 and 6 are factors of 24. They go into it with nothing left. From above, 24 is a multiple of 4 and of 6. You reach it when you count by fours or by sixes.
 
-A one-sentence check prevents the most common confusion: **a factor is always ≤ the original number; a multiple is always ≥ the original number**. The factors of 24 are all at most 24. The multiples of 24 start at 24 and climb without end. The number itself sits in both lists: 24 is a factor of itself (24 × 1 = 24) and it is its own smallest positive multiple (24 × 1 = 24).
+Some numbers are neither, such as 6 and 46. 46 ÷ 6 leaves 4.
 
-Factors and multiples are not just abstract number exercises — they are the engine behind fraction arithmetic. To add fractions with unlike denominators, you need a **common multiple** of those denominators. To simplify a fraction to lowest terms, you need a **common factor** of the numerator and denominator. Every fraction problem you encounter from here forward draws on exactly the skills you are building now.
+To find all factors of 24, try in order: 1 × 24, 2 × 12, 3 × 8, 4 × 6. 5 does not go in. 6 × 4 you have already, so you are done. All the factors are 1, 2, 3, 4, 6, 8, 12 and 24. If one is missing, look for a number without a partner.
+
+36 has a pair of twins, 6 × 6. So it has nine factors, an odd number of them.
+
+Multiples never end: 24, 48, 72, and on.
+
+Some multiples are shared. One lamp blinks every 6 seconds and one every 8. They blink together at 24 seconds, then at 48.
+
+Some factors are shared. You can put 18 apples and 24 pears into 1, 2, 3 or 6 bags that are all alike. With 6 bags, each has 3 apples and 4 pears.

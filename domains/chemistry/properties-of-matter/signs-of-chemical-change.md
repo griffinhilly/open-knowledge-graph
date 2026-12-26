@@ -17,10 +17,18 @@ status: validated
 # Signs of Chemical Change
 
 ## Core Idea
-A chemical change happens when one or more substances transform into entirely new substances with different properties. You can spot a chemical change by looking for clues: a color change that was not just mixing, gas bubbles forming when nothing is boiling, a temperature change you did not cause by heating or cooling, a new smell appearing, or a solid forming in a liquid that was clear. These signs tell you that something new is being created, not just rearranged.
+In a chemical change a new stuff forms that was not there before. Some signs hint at it: bubbles when nothing boils, a color that nobody mixed in, a new smell, warmth, cold or light that nobody brought, or a solid in a clear liquid. One sign alone is no proof, since soda bubbles and mixed paint make nothing new. So always ask: is there a stuff now that was not there before?
 
 ## How It's Best Learned
-Set up stations with observable chemical changes: baking soda and vinegar (bubbles and fizzing), steel wool left in vinegar overnight (color change and rust), a cut apple turning brown, and a glow stick (light production). Have students record the signs they observe at each station and identify which clues tell them a chemical change happened.
+1. Have a grown-up slice an apple. Leave one slice open and wipe one with lemon juice. Look every ten minutes.
+2. Put one teaspoon of baking soda into two tablespoons of vinegar in a wide open cup. Look, listen and feel the cup.
+3. Put the same baking soda into plain water. What is missing?
+4. Now try look-alikes: open a soda, mix two paints, let an ice cube melt. Which signs do you see? Is anything new made?
+5. Write for each one: before, after, new stuff or not.
+
+A grown-up pours the vinegar, because it stings. Keep it from eyes and sore skin. In an eye, rinse at once with lukewarm running water for at least 20 minutes and call Poison Help 1-800-222-1222. Do the same for lemon juice. Never close the cup and never use a bottle, since the gas can burst it. Keep your face back from the cup. Use nothing from the cleaning cupboard: vinegar or lemon juice with bleach makes poison gas. Nobody tastes.
+
+If you are stuck, ask what is there now that was not there before.
 
 ## Common Misconceptions
 - Thinking every color change is a chemical change (mixing paint is not a chemical change, just a physical mixture).
@@ -31,15 +39,15 @@ Set up stations with observable chemical changes: baking soda and vinegar (bubbl
 ## Questions
 
 ```yaml
-- question: "You mix baking soda and vinegar in a cup. It fizzes, bubbles up, and the cup feels cold. Which signs suggest a chemical change occurred?"
+- question: "You stir baking soda into vinegar. It foams, and the cup feels cooler. Which thought is the best one?"
   type: multiple-choice
   options:
-    - "Only the fizzing — bubbles always mean a chemical change"
-    - "Only the temperature change — getting cold means new substances formed"
-    - "Both the gas bubbles (fizzing) and the temperature change together — multiple signs point to a chemical change"
-    - "Neither — this is just a physical change because nothing changed color"
+    - "Bubbles are a sure proof, so there is no need to look any further"
+    - "It got cold, and things that get cold have always changed their stuff"
+    - "A gas has formed that was not there before, so something new was made"
+    - "Nothing new was made, because the color of the liquid is still the same"
   answer: 2
-  explanation: "The fizzing (gas production) and the temperature change are both signs of a chemical change. The baking soda and vinegar react to form new substances, including carbon dioxide gas (the bubbles). You do not need a color change for it to be chemical — multiple other signs can confirm it. One sign alone can be misleading, but multiple signs together make a strong case."
+  explanation: "The gas is carbon dioxide. Neither the powder nor the vinegar had these bubbles before. The cold is a second hint. A color change is not needed."
 
 - question: "Mixing red paint and blue paint to make purple paint is a chemical change because the color changed."
   type: true-false
@@ -54,14 +62,14 @@ Set up stations with observable chemical changes: baking soda and vinegar (bubbl
 
 ## Explainer
 
-You already know that irreversible changes create new substances. Now it is time to learn how to spot when that is happening in real time. Scientists look for specific clues called **signs of chemical change**. When you see these signs, it means new substances are being created — the original materials are transforming into something different.
+Some changes make new stuffs. How can you spot that while it happens? Scientists look for clues called **signs of chemical change**. A sign is a hint, not a proof. It tells you to look closer and to ask what is there now that was not there before.
 
 The first sign is an **unexpected color change**. When you slice an apple and the white flesh slowly turns brown, that brown color is a clue that a chemical change is happening — the apple's surface is reacting with oxygen in the air. But be careful: not every color change is chemical. Mixing red and blue paint makes purple, but that is just two colors blending physically. The test is whether a new substance formed or whether you just combined existing colors.
 
 The second sign is **gas production** — bubbles or fizzing when nothing is being boiled. Drop baking soda into vinegar and it foams up dramatically. Those bubbles are carbon dioxide gas, a brand-new substance created by the reaction. This is different from bubbles in boiling water, which are just water turning to steam (a physical change). If bubbles appear at room temperature without heating, that is suspicious for a chemical change.
 
-The third sign is an **unexpected temperature change**. When baking soda and vinegar react, the cup gets noticeably cold. When you mix certain other chemicals, the container gets hot. If the temperature changes without you adding or removing heat from outside, it means the reaction itself is producing or absorbing energy — a sign that new substances are forming.
+The third sign is an **unexpected temperature change**. When baking soda and vinegar react, the cup gets a little cooler. When you mix certain other chemicals, the container gets hot. If it gets warmer or colder and nobody heated or cooled it, that is a hint that new stuffs may be forming. It is no proof: some salts make water cold just by dissolving.
 
-Other signs include a **new smell** (like the smell of burning when something chars), **light production** (like a glow stick lighting up), and a **solid forming in a clear liquid** (called a precipitate). None of these signs alone is guaranteed proof of a chemical change — you have to consider the whole picture. But when you see two or three of them happening together, you can be confident that a chemical change is underway.
+Other signs are a **new smell**, as when toast gets brown, **light**, as in a glow stick, and flakes of a solid that show up in a clear liquid (called a **precipitate**). No sign alone is a proof. Several together make it more likely. What decides is always whether there is a new stuff.
 
-Look for these signs in your daily life. Toast browning in the toaster, fireworks exploding with colored light, and a bicycle chain developing orange rust are all chemical changes you can identify using these clues.
+Look for these signs in your daily life. Toast that gets brown, fireworks seen from far away with grown-ups, and a bike chain with orange rust are all chemical changes. Look only: the toaster, matches and fireworks are for grown-ups.

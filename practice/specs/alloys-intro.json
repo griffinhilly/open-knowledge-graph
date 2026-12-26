@@ -1,0 +1,830 @@
+{
+ "topic": "alloys-intro",
+ "understand": {
+  "what": "an alloy is a metal with at least one other substance mixed all through it; mostly they are melted together and cooled",
+  "mixture": "it is a mixture, though it looks like one thing even under a magnifying glass",
+  "not_": "two metals side by side, or one laid over the other, are not an alloy",
+  "why": "a pure metal has rows of equal atoms that slide past each other, so it bends easily; atoms of another size are in the way",
+  "names": "bronze: copper and tin; brass: copper and zinc; steel: iron and a little carbon; stainless steel: iron, chromium and often nickel; sterling silver: silver and a little copper",
+  "job": "each alloy is made for a job: harder, does not rust, melts sooner, has a certain color; not every alloy is stronger",
+  "cost": "mixing also has a price: alloys mostly carry electricity and heat less well than the pure metal"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "tells an alloy from a single metal and from things that are only put together"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "gives the reason for an alloy, and reads simple test results"
+  },
+  "model": {
+   "claim": "explain",
+   "does": "uses a model to say why atoms of another size make a metal harder"
+  },
+  "hunt": {
+   "claim": "transfer",
+   "does": "finds metals at home, reads the marks and guesses what each is made for"
+  },
+  "order": {
+   "claim": "transfer",
+   "does": "chooses a recipe for a job and defends it"
+  }
+ },
+ "errors": {
+  "other-guess": {
+   "looks": "picks an answer that does not fit the story",
+   "suggests": "may be a guess, or a word that is new",
+   "next": "ask: which words in the story helped you?"
+  },
+  "looks-like-one": {
+   "looks": "takes an alloy for one single metal",
+   "suggests": "nothing shows that there is more in it",
+   "next": "ask: what was melted together to make it?"
+  },
+  "any-mixture": {
+   "looks": "calls any mixture, or anything shiny, an alloy",
+   "suggests": "the word mixture is in the meaning",
+   "next": "ask: is it a metal? is the other part mixed all through it?"
+  },
+  "side-by-side": {
+   "looks": "calls two metals alloy because both are there",
+   "suggests": "both metals are in one thing",
+   "next": "ask: could you point at the place where one ends?"
+  },
+  "always-stronger": {
+   "looks": "thinks an alloy is better in every way",
+   "suggests": "the best known alloys are the strong ones",
+   "next": "ask: what does a wire need? pure copper carries electricity better"
+  },
+  "pure-is-better": {
+   "looks": "thinks pure means better",
+   "suggests": "pure sounds good on a label",
+   "next": "ask: why does nobody make scissors of pure gold?"
+  },
+  "new-metal-from-nothing": {
+   "looks": "thinks the parts are gone, or something new came from nowhere",
+   "suggests": "copper and tin cannot be seen any more",
+   "next": "ask: how much does the bronze weigh, if 9 kilograms and 1 kilogram went in?"
+  }
+ },
+ "lines": {
+  "aly": "is this an alloy?",
+  "aly.a": "a metal has another material mixed all through it",
+  "aly.n": "it is one metal alone, or no metal, or two things only put together",
+  "aly.r1": "brass is copper and zinc",
+  "aly.r2": "bronze is copper and tin",
+  "aly.r3": "stainless steel is iron with chromium and often nickel",
+  "aly.r4": "steel is iron with a little carbon",
+  "aly.r5": "14 of its 24 parts are gold; the rest is other metal, such as copper and silver",
+  "aly.r6": "sterling silver has a little copper in it",
+  "aly.r7": "it is copper with one quarter nickel, melted together",
+  "aly.r8": "that is steel; carbon is not a metal, and it still counts",
+  "aly.r9": "cast iron is iron with carbon in it",
+  "aly.r10": "bronze is copper and tin",
+  "aly.r11": "brass is copper and zinc",
+  "aly.r12": "steel is iron with a little carbon",
+  "aly.r13": "it is one metal alone",
+  "aly.r14": "they only lie side by side; each nail is still one or the other",
+  "aly.r15": "they are only joined; you can point at the place where one ends",
+  "aly.r16": "it is a mixture, but there is no metal in it",
+  "aly.r17": "it only looks like metal",
+  "aly.r18": "24 of 24 parts are gold, so it is gold alone",
+  "aly.r19": "they are only shaken together; a magnet takes the iron out",
+  "aly.r20": "the color lies on top, and wood is no metal",
+  "aly.r21": "it is one metal alone",
+  "aly.r22": "glass is no metal",
+  "aly.r23": "the zinc lies on the iron like a skin; it is not mixed all through",
+  "aly.r24": "it is a mixture of stony stuff, with no metal in it",
+  "aly.r25": "plastic and copper are only side by side",
+  "aly.r26": "it is one metal alone",
+  "aly.r27": "each ring keeps its own metal",
+  "aly.r28": "a diamond is carbon alone, and no metal",
+  "why.soft": "what does that do?",
+  "why.soft.why": "copper atoms sit among the gold atoms and stop the rows from sliding",
+  "why.mass": "how much bronze is there?",
+  "why.mass.why": "both metals are still there, mixed all through",
+  "why.rust": "which would you use for a sink?",
+  "why.rust.why": "an alloy can be made so that it does not rust; that is stainless steel",
+  "why.wire": "what is better inside a cord?",
+  "why.wire.why": "the job decides: here only carrying counts, and mixing makes that worse",
+  "why.rows": "why does it bend easily?",
+  "why.rows.why": "equal rows slip past each other; bigger or smaller atoms among them get in the way",
+  "why.look": "what does that show?",
+  "why.look.why": "the atoms of copper and zinc are far too small to see",
+  "why.karat": "how much of the ring is gold?",
+  "why.karat.why": "12 of 24 parts are gold, and that is one half",
+  "why.dent": "what do we learn?",
+  "why.dent.why": "a smaller dent means a harder metal; the drop was the same",
+  "why.solder": "why is the mix useful?",
+  "why.solder.why": "some alloys are made to melt early, not to be strong",
+  "why.air": "what do builders do?",
+  "why.air.why": "a little copper or another metal makes aluminum much harder, and it stays light",
+  "why.layers": "is the sandwich itself an alloy?",
+  "why.layers.why": "in an alloy the materials are mixed all through; a layer itself can be made of an alloy",
+  "why.carbon": "is steel an alloy?",
+  "why.carbon.why": "one part must be a metal; the other may be something else",
+  "why.more": "what is the rule?",
+  "why.more.why": "an alloy is like a recipe: too much of one thing spoils it",
+  "why.bell": "what is a good answer?",
+  "why.bell.why": "pure does not mean good; copper alone is softer and gets dents",
+  "why.apart": "will that work?",
+  "why.apart.why": "the tin is still there, atom by atom among the copper",
+  "why.brass": "What is it now?",
+  "why.brass.why": "Both metals are still in it, mixed all through.",
+  "why.coin": "What is the coin made of?",
+  "why.coin.why": "Copper and nickel are mixed all through it.",
+  "why.pipe": "Is the pipe an alloy now?",
+  "why.pipe.why": "In an alloy the other part is mixed all through the metal.",
+  "why.zinc": "What has become of the zinc?",
+  "why.zinc.why": "Mixing changes the order of the atoms, not what they are.",
+  "why.salt": "What do you answer?",
+  "why.salt.why": "An alloy is a metal with something else mixed in.",
+  "why.carbon2": "What makes the difference?",
+  "why.carbon2.why": "The carbon atoms stop the rows of iron atoms from sliding.",
+  "why.karat18": "What are the other 6 parts?",
+  "why.karat18.why": "The other metals make the ring harder.",
+  "why.advert": "What do you think?",
+  "why.advert.why": "Each alloy is made for a job. No metal is best at everything.",
+  "why.racer": "Why may a racer choose the aluminum alloy?",
+  "why.racer.why": "For a racer little weight counts. No metal is too strong to break."
+ },
+ "tasks": [
+  {
+   "id": "alloy-or-not",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "aly",
+    "groups": {
+     "a": "yes, an alloy",
+     "n": "no, not an alloy"
+    },
+    "items": [
+     {
+      "t": "Copper and tin, melted together and cooled",
+      "g": "a",
+      "e": {
+       "n": "looks-like-one"
+      }
+     },
+     {
+      "t": "A brass trumpet",
+      "g": "a",
+      "e": {
+       "n": "looks-like-one"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A bronze statue",
+      "g": "a",
+      "e": {
+       "n": "looks-like-one"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A stainless steel sink",
+      "g": "a",
+      "e": {
+       "n": "looks-like-one"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A steel bridge cable",
+      "g": "a",
+      "e": {
+       "n": "looks-like-one"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A ring of 14-karat gold",
+      "g": "a",
+      "e": {
+       "n": "looks-like-one"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A spoon of sterling silver",
+      "g": "a",
+      "e": {
+       "n": "looks-like-one"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A US nickel coin",
+      "g": "a",
+      "e": {
+       "n": "looks-like-one"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Iron with a little carbon all through it",
+      "g": "a",
+      "e": {
+       "n": "looks-like-one"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Gold and copper, melted together for a ring",
+      "g": "a",
+      "e": {
+       "n": "looks-like-one"
+      }
+     },
+     {
+      "t": "A cast iron pan",
+      "g": "a",
+      "e": {
+       "n": "looks-like-one"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A big bronze bell",
+      "g": "a",
+      "e": {
+       "n": "looks-like-one"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A plane part of aluminum with some copper melted in",
+      "g": "a",
+      "e": {
+       "n": "looks-like-one"
+      }
+     },
+     {
+      "t": "A brass door knob",
+      "g": "a",
+      "e": {
+       "n": "looks-like-one"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A steel nail",
+      "g": "a",
+      "e": {
+       "n": "looks-like-one"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A pewter cup: tin with some copper melted in",
+      "g": "a",
+      "e": {
+       "n": "looks-like-one"
+      }
+     },
+     {
+      "t": "A thick wire of copper and nothing else",
+      "g": "n",
+      "e": {
+       "a": "any-mixture"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A box of iron nails and copper nails",
+      "g": "n",
+      "e": {
+       "a": "side-by-side"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "An iron plate bolted to a copper plate",
+      "g": "n",
+      "e": {
+       "a": "side-by-side"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Salt stirred into water",
+      "g": "n",
+      "e": {
+       "a": "any-mixture"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A gray plastic spoon that looks like steel",
+      "g": "n",
+      "e": {
+       "a": "any-mixture"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A bar of 24-karat gold",
+      "g": "n",
+      "e": {
+       "a": "any-mixture"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Iron powder and sand in one bag",
+      "g": "n",
+      "e": {
+       "a": "side-by-side"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A wooden box with silver paint",
+      "g": "n",
+      "e": {
+       "a": "any-mixture"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A lump of tin with nothing mixed in",
+      "g": "n",
+      "e": {
+       "a": "any-mixture"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A glass bottle",
+      "g": "n",
+      "e": {
+       "a": "any-mixture"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "An iron bucket with a thin coat of zinc",
+      "g": "n",
+      "e": {
+       "a": "side-by-side"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Concrete: cement, sand, stones and water",
+      "g": "n",
+      "e": {
+       "a": "any-mixture"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A copper wire inside a plastic coat",
+      "g": "n",
+      "e": {
+       "a": "side-by-side"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A bar of zinc alone",
+      "g": "n",
+      "e": {
+       "a": "any-mixture"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Two rings, one gold and one silver, linked together",
+      "g": "n",
+      "e": {
+       "a": "side-by-side"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A clear diamond",
+      "g": "n",
+      "e": {
+       "a": "any-mixture"
+      },
+      "w": "r28"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "why-mix-metals",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "why",
+    "items": [
+     {
+      "id": "soft",
+      "show": "Pure gold gets dents and scratches easily. A jeweler melts in some copper.",
+      "a": "It makes the ring harder.",
+      "no": {
+       "It makes the ring pure gold again.": "pure-is-better",
+       "Nothing, as copper vanishes in the gold.": "new-metal-from-nothing",
+       "It makes it softer.": "other-guess"
+      }
+     },
+     {
+      "id": "mass",
+      "show": "9 kilograms of copper and 1 kilogram of tin are melted together. Nothing is spilled.",
+      "a": "10 kilograms",
+      "no": {
+       "9 kilograms, the tin is gone": "new-metal-from-nothing",
+       "1 kilogram": "other-guess"
+      }
+     },
+     {
+      "id": "rust",
+      "show": "Plain steel rusts in a wet kitchen. Steel with chromium in it stays shiny.",
+      "a": "The one with chromium",
+      "no": {
+       "Plain steel, since it is purer": "pure-is-better",
+       "Either, all steel is the same": "other-guess",
+       "Any old iron": "other-guess"
+      }
+     },
+     {
+      "id": "wire",
+      "show": "Pure copper carries electricity better than brass does. Brass is harder.",
+      "a": "Pure copper",
+      "no": {
+       "Brass, as alloys are always better": "always-stronger",
+       "Brass, as it is harder to scratch": "always-stronger"
+      }
+     },
+     {
+      "id": "rows",
+      "show": "In a pure metal all atoms are equally big and lie in rows.",
+      "a": "The rows can slide.",
+      "no": {
+       "The atoms are soft like dough.": "other-guess",
+       "There are large holes in the rows.": "other-guess"
+      }
+     },
+     {
+      "id": "look",
+      "show": "Ana looks at a brass key through a magnifying glass. She sees one even yellow metal.",
+      "a": "It may still be a mixture.",
+      "no": {
+       "It is one pure metal.": "looks-like-one",
+       "The zinc in it has been destroyed.": "new-metal-from-nothing"
+      }
+     },
+     {
+      "id": "karat",
+      "show": "Pure gold is called 24 karat: 24 of 24 parts are gold. A ring says 12 karat.",
+      "a": "One half",
+      "no": {
+       "All of it": "looks-like-one",
+       "One twelfth": "other-guess"
+      }
+     },
+     {
+      "id": "dent",
+      "show": "A ball falls on a copper block, then from the same height on a bronze block. The dent in the copper is wider.",
+      "a": "Bronze is the harder one.",
+      "no": {
+       "Copper is the harder one.": "other-guess",
+       "The ball got heavier on the copper block.": "other-guess"
+      }
+     },
+     {
+      "id": "solder",
+      "show": "One metal mix melts at 180 °C. Copper melts at 1,085 °C. A trained grown-up wants to join two copper wires with melted metal.",
+      "a": "It melts long before the wires do.",
+      "no": {
+       "It is much stronger than the wires.": "always-stronger",
+       "It is the same metal as the wires are.": "looks-like-one",
+       "It has a nicer color.": "other-guess"
+      }
+     },
+     {
+      "id": "air",
+      "show": "A plane should be light and must not bend too easily. Pure aluminum is light but soft.",
+      "a": "Mix other metals into it",
+      "no": {
+       "Use pure aluminum, as pure is best": "pure-is-better",
+       "Use solid gold, since it costs more": "other-guess",
+       "Paint it gray": "other-guess"
+      }
+     },
+     {
+      "id": "layers",
+      "show": "A coin has a copper middle with another metal on both sides, like a sandwich.",
+      "a": "No, the layers lie side by side.",
+      "no": {
+       "Yes, any two metals make an alloy.": "side-by-side",
+       "Yes, as it shines like one metal.": "any-mixture",
+       "Yes, as it is a coin.": "other-guess"
+      }
+     },
+     {
+      "id": "carbon",
+      "show": "Iron gets a little carbon and becomes steel. Carbon is not a metal.",
+      "a": "Yes, iron is a metal.",
+      "no": {
+       "No, both parts must be metals.": "other-guess",
+       "No, steel is a pure metal.": "looks-like-one",
+       "No, it is too hard.": "other-guess"
+      }
+     },
+     {
+      "id": "more",
+      "show": "A little carbon makes iron strong. A lot of carbon makes it break like a cookie.",
+      "a": "The amount matters.",
+      "no": {
+       "The more carbon, the better.": "always-stronger",
+       "Carbon is always bad for iron.": "pure-is-better"
+      }
+     },
+     {
+      "id": "bell",
+      "show": "A bell maker has always used bronze. A visitor says: pure copper would be better, as it is pure.",
+      "a": "Pure only means: nothing mixed in.",
+      "no": {
+       "Right, pure metals are always better.": "pure-is-better",
+       "Right, a bell must never be a mixture.": "pure-is-better"
+      }
+     },
+     {
+      "id": "apart",
+      "show": "Somebody wants to pick the tin out of a piece of bronze with tweezers.",
+      "a": "No, it is mixed too finely.",
+      "no": {
+       "Yes, with a magnifying glass.": "looks-like-one",
+       "No, as the tin no longer exists.": "new-metal-from-nothing"
+      }
+     },
+     {
+      "id": "brass",
+      "show": "Copper and zinc are melted together. The melt cools to one yellow solid.",
+      "a": "An alloy of copper and zinc, called brass",
+      "no": {
+       "Pure copper of another color": "looks-like-one",
+       "A brand new pure metal": "new-metal-from-nothing"
+      }
+     },
+     {
+      "id": "coin",
+      "show": "A US nickel is copper with one quarter nickel, melted together.",
+      "a": "An alloy, though it looks like one metal",
+      "no": {
+       "Pure nickel, as the name says": "looks-like-one",
+       "Two layers of metal": "side-by-side"
+      }
+     },
+     {
+      "id": "pipe",
+      "show": "A copper pipe gets a coat of silver paint.",
+      "a": "No, the paint lies only on the outside.",
+      "no": {
+       "Yes, two things are joined.": "side-by-side",
+       "Yes, since it shines now.": "any-mixture"
+      }
+     },
+     {
+      "id": "zinc",
+      "show": "Brass is made from 70 grams of copper and 30 grams of zinc.",
+      "a": "It is still there, spread among the copper.",
+      "no": {
+       "It has turned into copper.": "new-metal-from-nothing",
+       "It is gone for good.": "new-metal-from-nothing"
+      }
+     },
+     {
+      "id": "salt",
+      "show": "A friend says: salt water is a mixture, so it is an alloy.",
+      "a": "No, because there is no metal in it.",
+      "no": {
+       "Yes, all mixtures are alloys.": "any-mixture",
+       "Yes, if it is very salty.": "any-mixture"
+      }
+     },
+     {
+      "id": "carbon2",
+      "show": "Steel carries more than pure iron before it bends.",
+      "a": "The little carbon among the iron atoms",
+      "no": {
+       "Steel is purer than iron": "pure-is-better",
+       "Steel is shinier than iron": "other-guess"
+      }
+     },
+     {
+      "id": "karat18",
+      "show": "A ring says 18 karat: 18 of 24 parts are gold.",
+      "a": "Other metals, such as copper or silver",
+      "no": {
+       "Gold as well, only older": "looks-like-one",
+       "Tiny holes full of air": "other-guess"
+      }
+     },
+     {
+      "id": "advert",
+      "show": "An ad says: our pan is made of an alloy, so it is better for every job.",
+      "a": "It depends on what the pan has to do.",
+      "no": {
+       "Right, alloys are always better.": "always-stronger",
+       "Wrong, pure is always better.": "pure-is-better"
+      }
+     },
+     {
+      "id": "racer",
+      "show": "Two bicycle frames look alike. One is steel, the other is an aluminum alloy.",
+      "a": "It is lighter and still strong enough.",
+      "no": {
+       "It is a pure metal.": "pure-is-better",
+       "It can never break.": "always-stronger"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "jam-the-rows",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "other": [
+      "three bigger lids, such as from yogurt drinks or jars",
+      "three round things that are bigger, such as large wooden or plastic game pieces"
+     ]
+    }
+   },
+   "materials": "about 20 caps of one size, from milk or juice bottles | {other} | a ruler, a table",
+   "setup": "the caps are the atoms of a metal | lay two straight rows, close together, each cap touching its neighbors",
+   "ask": "say: this is a pure metal; all atoms are equal | hold the lower row still with the ruler; your child pushes the upper row along from one end | what happens: it slips along | now take three caps out of the lower row and put {other} in their places | ask before: easier or harder to push now? | push again; the upper row bumps and catches | ask: which is harder to bend, the pure metal or the alloy? why? | then ask: where is the model wrong? | some answers: real atoms are far smaller, there are countless rows, and they hold on to each other",
+   "watch": [
+    {
+     "see": "says the odd ones are in the way",
+     "means": "has the main idea",
+     "next": "ask: what if half of them were big ones?"
+    },
+    {
+     "see": "says the big ones are stronger",
+     "means": "looks at the piece, not at the rows",
+     "next": "ask: did the big one hold the caps, or did it make the row crooked?"
+    },
+    {
+     "see": "the rows slip as easily as before",
+     "means": "they may not touch each other",
+     "next": "push both rows close together and try again"
+    },
+    {
+     "see": "finds a fault in the model",
+     "means": "very good: every model has some",
+     "next": "ask: what does it still show well?"
+    }
+   ],
+   "safety": "caps and lids: choking risk for a child under 3 or one who mouths things; count them before and after | fingers away from the edge of the ruler"
+  },
+  {
+   "id": "metal-hunt",
+   "can": "hunt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "a kitchen drawer with spoons, and a pot lid",
+      "hint": "forks and spoons are mostly stainless steel; some lids are aluminum"
+     },
+     {
+      "place": "the inside of a room: door knobs, hinges, keys, a zipper",
+      "hint": "yellow metal is often brass, or only a thin brass coat"
+     },
+     {
+      "place": "a music or sports corner: a bell, a triangle, a bike that stands still",
+      "hint": "bells are often bronze or brass; bike frames are steel or an alloy of aluminum"
+     }
+    ]
+   },
+   "materials": "paper and pencil | {place}",
+   "setup": "your child only looks and points; you take things down and hand over only what is blunt and cold | draw a list with three columns: thing, metal, why this metal",
+   "ask": "say: find five metal things. what could each be made of? | look for marks: stainless, 18/10 (chromium and nickel in steel), 925 (sterling silver), 14K (gold), brass, cast iron | {hint} | ask: why did the maker take this alloy and not pure iron or pure gold? | answer: nearly every metal thing at home is an alloy; pure copper in wires is the big exception",
+   "watch": [
+    {
+     "see": "gives a reason from the job: must not rust, must not bend",
+     "means": "thinks like a maker",
+     "next": "ask: what would go wrong with pure gold?"
+    },
+    {
+     "see": "calls all of it steel",
+     "means": "steel is by far the most common",
+     "next": "ask: which ones are yellow or reddish? which are very light?"
+    },
+    {
+     "see": "there is no mark",
+     "means": "most things have none",
+     "next": "write: we do not know; that is a true answer"
+    },
+    {
+     "see": "says all shiny things are one metal",
+     "means": "they do look alike",
+     "next": "compare the color of a key and a spoon side by side"
+    }
+   ],
+   "safety": "no knives, blades, tools or cans with sharp rims; nothing from the stove or oven, nothing hot | nothing that is plugged in; no cord is touched or opened | coins, keys and rings: choking risk for a child under 3 or one who mouths things; count them before and after"
+  },
+  {
+   "id": "metal-shop",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "a railing beside the sea",
+      "but": "salt water makes things rust, and I cannot paint it every year",
+      "ans": "stainless steel: strong, and it does not rust easily"
+     },
+     {
+      "job": "the wire inside a lamp cord",
+      "but": "I heard that alloys are always better",
+      "ans": "pure copper: here only carrying electricity counts, and mixing makes that worse"
+     },
+     {
+      "job": "a frame for a racing bike",
+      "but": "I must carry it up the stairs every day",
+      "ans": "an aluminum alloy: light and still strong enough"
+     },
+     {
+      "job": "beams for a tall building",
+      "but": "I have little money",
+      "ans": "steel: very strong and cheap; it gets painted or covered against rust"
+     },
+     {
+      "job": "a trumpet",
+      "but": "it must be bent into long loops, and it should shine yellow",
+      "ans": "brass: easy to shape, hard enough, yellow"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read the list aloud: pure copper: carries electricity best, soft | brass: hard enough, yellow, easy to shape | steel: very strong, cheap, rusts | stainless steel: strong, does not rust easily, costs more | pure gold: never rusts, very soft, costs very much | aluminum alloy: light, fairly strong",
+   "ask": "say: I am a customer. I need {job}. sell me one, and tell me why | your child chooses and gives two reasons | you complain once: {but} | one good answer: {ans} | then swap: your child is the customer and invents a job",
+   "watch": [
+    {
+     "see": "gives a reason from the list and one of their own",
+     "means": "weighs one property against another",
+     "next": "ask: when would you choose the other one?"
+    },
+    {
+     "see": "always takes the strongest",
+     "means": "strong sounds best",
+     "next": "ask: can the customer carry it? will it rust?"
+    },
+    {
+     "see": "chooses another metal and has a good reason",
+     "means": "more than one can be right",
+     "next": "say so, and ask what it would cost"
+    },
+    {
+     "see": "is stuck",
+     "means": "too many choices at once",
+     "next": "cross out two that would surely fail"
+    }
+   ],
+   "safety": "talk and paper only: no real tools or metals needed"
+  }
+ ],
+ "left_out": {
+  "how metals are melted": "never tried at home, not even with soft metals",
+  "history": "bronze and iron ages only in the lesson"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Alloy",
+  "https://kids.usmint.gov/coins-life/coin-composition"
+ ]
+}

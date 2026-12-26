@@ -1,0 +1,674 @@
+{
+ "topic": "multi-digit-addition",
+ "understand": {
+  "line": "line numbers up at the ones; commas stand below each other then too",
+  "same": "however long the numbers are, each column works in the same way: ten or more, so trade ten for one in the next place",
+  "write": "from 14 the 4 stays in the column, the 1 goes on"
+ },
+ "can": {
+  "add": {
+   "claim": "produce",
+   "does": "adds long numbers of different length"
+  },
+  "find": {
+   "claim": "explain",
+   "does": "names the slip in a long sum"
+  },
+  "gap": {
+   "claim": "transfer",
+   "does": "finds hidden digits"
+  },
+  "play": {
+   "claim": "transfer",
+   "does": "keeps adding with care over several sums"
+  }
+ },
+ "errors": {
+  "forgets-the-new-ten": {
+   "looks": "adds each column, but nothing goes on to the next one",
+   "suggests": "may drop the traded ones",
+   "next": "write each traded 1 small above the next column; add it at once"
+  },
+  "writes-both-digits": {
+   "looks": "writes a two-digit number into one column",
+   "suggests": "may add each column by itself and not trade",
+   "next": "ask: how many hundreds, tens and ones does your answer have? can it be that large?"
+  },
+  "other-sum": {
+   "looks": "takes away instead of adding",
+   "suggests": "may have read past the sign",
+   "next": "point to the sign and say aloud what it asks"
+  },
+  "misses-the-slip": {
+   "looks": "says that a wrong sum is right",
+   "suggests": "may not have checked",
+   "next": "round both numbers first: about how much must it be? then check the ones"
+  },
+  "sees-a-slip-that-is-not-there": {
+   "looks": "finds a slip in a right sum",
+   "suggests": "may have lost a trade while checking",
+   "next": "work it out on paper, one column at a time"
+  },
+  "takes-one-slip-for-the-other": {
+   "looks": "sees that it is wrong, but not why",
+   "suggests": "may see only that the number looks odd",
+   "next": "make the slip yourself: which one gives just this number?"
+  }
+ },
+ "lines": {
+  "slip": "somebody worked this out; is it right?",
+  "slip.ok": "lined up at the ones, and every trade is counted",
+  "slip.left": "the shorter number was pushed to the left, so it counted ten or a hundred times too much",
+  "slip.lost": "each column was added by itself; the traded ones never came to the next column",
+  "slip.digit": "in a column with ten or more, the front digit of the total was written down and the last one went on; it must be the other way round"
+ },
+ "tasks": [
+  {
+   "id": "a-long-and-a-shorter-number",
+   "can": "add",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "params": {
+    "op": "+",
+    "a": [
+     12000,
+     680000
+    ],
+    "b": [
+     1300,
+     9800
+    ],
+    "trades": [
+     2,
+     4
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-went-wrong",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "slip",
+    "groups": {
+     "ok": "it is right",
+     "left": "lined up at the wrong end",
+     "lost": "the trades were left out",
+     "digit": "the wrong digit went on"
+    },
+    "items": [
+     {
+      "t": "44,896 + 3,586 = 48,482",
+      "g": "ok",
+      "e": {
+       "left": "sees-a-slip-that-is-not-there",
+       "lost": "sees-a-slip-that-is-not-there",
+       "digit": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "50,896 + 266 = 77,496",
+      "g": "left",
+      "e": {
+       "ok": "misses-the-slip",
+       "lost": "takes-one-slip-for-the-other",
+       "digit": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "59,167 + 3,033 = 52,190",
+      "g": "lost",
+      "e": {
+       "ok": "misses-the-slip",
+       "left": "takes-one-slip-for-the-other",
+       "digit": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "27,402 + 2,998 = 41,191",
+      "g": "digit",
+      "e": {
+       "ok": "misses-the-slip",
+       "left": "takes-one-slip-for-the-other",
+       "lost": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "20,959 + 3,484 = 24,443",
+      "g": "ok",
+      "e": {
+       "left": "sees-a-slip-that-is-not-there",
+       "lost": "sees-a-slip-that-is-not-there",
+       "digit": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "65,237 + 268 = 92,037",
+      "g": "left",
+      "e": {
+       "ok": "misses-the-slip",
+       "lost": "takes-one-slip-for-the-other",
+       "digit": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "62,297 + 236 = 62,423",
+      "g": "lost",
+      "e": {
+       "ok": "misses-the-slip",
+       "left": "takes-one-slip-for-the-other",
+       "digit": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "30,534 + 6,608 = 37,151",
+      "g": "digit",
+      "e": {
+       "ok": "misses-the-slip",
+       "left": "takes-one-slip-for-the-other",
+       "lost": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "51,437 + 2,296 = 53,733",
+      "g": "ok",
+      "e": {
+       "left": "sees-a-slip-that-is-not-there",
+       "lost": "sees-a-slip-that-is-not-there",
+       "digit": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "10,756 + 1,447 = 25,226",
+      "g": "left",
+      "e": {
+       "ok": "misses-the-slip",
+       "lost": "takes-one-slip-for-the-other",
+       "digit": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "34,957 + 2,606 = 36,553",
+      "g": "lost",
+      "e": {
+       "ok": "misses-the-slip",
+       "left": "takes-one-slip-for-the-other",
+       "digit": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "17,348 + 1,366 = 18,111",
+      "g": "digit",
+      "e": {
+       "ok": "misses-the-slip",
+       "left": "takes-one-slip-for-the-other",
+       "lost": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "13,248 + 3,995 = 17,243",
+      "g": "ok",
+      "e": {
+       "left": "sees-a-slip-that-is-not-there",
+       "lost": "sees-a-slip-that-is-not-there",
+       "digit": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "3,793 + 629 = 10,083",
+      "g": "left",
+      "e": {
+       "ok": "misses-the-slip",
+       "lost": "takes-one-slip-for-the-other",
+       "digit": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "62,856 + 4,834 = 66,680",
+      "g": "lost",
+      "e": {
+       "ok": "misses-the-slip",
+       "left": "takes-one-slip-for-the-other",
+       "digit": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "57,127 + 2,595 = 59,911",
+      "g": "digit",
+      "e": {
+       "ok": "misses-the-slip",
+       "left": "takes-one-slip-for-the-other",
+       "lost": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "5,447 + 365 = 5,812",
+      "g": "ok",
+      "e": {
+       "left": "sees-a-slip-that-is-not-there",
+       "lost": "sees-a-slip-that-is-not-there",
+       "digit": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "34,883 + 439 = 78,783",
+      "g": "left",
+      "e": {
+       "ok": "misses-the-slip",
+       "lost": "takes-one-slip-for-the-other",
+       "digit": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "55,986 + 3,036 = 58,912",
+      "g": "lost",
+      "e": {
+       "ok": "misses-the-slip",
+       "left": "takes-one-slip-for-the-other",
+       "digit": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "47,707 + 2,303 = 49,101",
+      "g": "digit",
+      "e": {
+       "ok": "misses-the-slip",
+       "left": "takes-one-slip-for-the-other",
+       "lost": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "67,719 + 6,305 = 74,024",
+      "g": "ok",
+      "e": {
+       "left": "sees-a-slip-that-is-not-there",
+       "lost": "sees-a-slip-that-is-not-there",
+       "digit": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "36,405 + 5,317 = 89,575",
+      "g": "left",
+      "e": {
+       "ok": "misses-the-slip",
+       "lost": "takes-one-slip-for-the-other",
+       "digit": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "20,789 + 1,367 = 21,046",
+      "g": "lost",
+      "e": {
+       "ok": "misses-the-slip",
+       "left": "takes-one-slip-for-the-other",
+       "digit": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "31,655 + 5,788 = 81,111",
+      "g": "digit",
+      "e": {
+       "ok": "misses-the-slip",
+       "left": "takes-one-slip-for-the-other",
+       "lost": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "58,975 + 2,868 = 61,843",
+      "g": "ok",
+      "e": {
+       "left": "sees-a-slip-that-is-not-there",
+       "lost": "sees-a-slip-that-is-not-there",
+       "digit": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "46,245 + 2,057 = 66,815",
+      "g": "left",
+      "e": {
+       "ok": "misses-the-slip",
+       "lost": "takes-one-slip-for-the-other",
+       "digit": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "25,018 + 5,376 = 20,384",
+      "g": "lost",
+      "e": {
+       "ok": "misses-the-slip",
+       "left": "takes-one-slip-for-the-other",
+       "digit": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "57,808 + 2,527 = 71,171",
+      "g": "digit",
+      "e": {
+       "ok": "misses-the-slip",
+       "left": "takes-one-slip-for-the-other",
+       "lost": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "50,747 + 4,288 = 55,035",
+      "g": "ok",
+      "e": {
+       "left": "sees-a-slip-that-is-not-there",
+       "lost": "sees-a-slip-that-is-not-there",
+       "digit": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "55,888 + 3,769 = 93,578",
+      "g": "left",
+      "e": {
+       "ok": "misses-the-slip",
+       "lost": "takes-one-slip-for-the-other",
+       "digit": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "16,938 + 4,654 = 10,582",
+      "g": "lost",
+      "e": {
+       "ok": "misses-the-slip",
+       "left": "takes-one-slip-for-the-other",
+       "digit": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "54,279 + 6,044 = 51,611",
+      "g": "digit",
+      "e": {
+       "ok": "misses-the-slip",
+       "left": "takes-one-slip-for-the-other",
+       "lost": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "33,399 + 2,298 = 35,697",
+      "g": "ok",
+      "e": {
+       "left": "sees-a-slip-that-is-not-there",
+       "lost": "sees-a-slip-that-is-not-there",
+       "digit": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "30,809 + 6,507 = 95,879",
+      "g": "left",
+      "e": {
+       "ok": "misses-the-slip",
+       "lost": "takes-one-slip-for-the-other",
+       "digit": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "16,395 + 4,938 = 10,223",
+      "g": "lost",
+      "e": {
+       "ok": "misses-the-slip",
+       "left": "takes-one-slip-for-the-other",
+       "digit": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "66,798 + 3,505 = 91,111",
+      "g": "digit",
+      "e": {
+       "ok": "misses-the-slip",
+       "left": "takes-one-slip-for-the-other",
+       "lost": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "51,354 + 6,246 = 57,600",
+      "g": "ok",
+      "e": {
+       "left": "sees-a-slip-that-is-not-there",
+       "lost": "sees-a-slip-that-is-not-there",
+       "digit": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "35,777 + 2,553 = 61,307",
+      "g": "left",
+      "e": {
+       "ok": "misses-the-slip",
+       "lost": "takes-one-slip-for-the-other",
+       "digit": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "33,058 + 6,857 = 39,805",
+      "g": "lost",
+      "e": {
+       "ok": "misses-the-slip",
+       "left": "takes-one-slip-for-the-other",
+       "digit": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "48,766 + 5,894 = 71,211",
+      "g": "digit",
+      "e": {
+       "ok": "misses-the-slip",
+       "left": "takes-one-slip-for-the-other",
+       "lost": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "24,396 + 547 = 24,943",
+      "g": "ok",
+      "e": {
+       "left": "sees-a-slip-that-is-not-there",
+       "lost": "sees-a-slip-that-is-not-there",
+       "digit": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "20,666 + 2,864 = 49,306",
+      "g": "left",
+      "e": {
+       "ok": "misses-the-slip",
+       "lost": "takes-one-slip-for-the-other",
+       "digit": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "42,584 + 1,569 = 43,043",
+      "g": "lost",
+      "e": {
+       "ok": "misses-the-slip",
+       "left": "takes-one-slip-for-the-other",
+       "digit": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "18,126 + 6,164 = 51,281",
+      "g": "digit",
+      "e": {
+       "ok": "misses-the-slip",
+       "left": "takes-one-slip-for-the-other",
+       "lost": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "25,803 + 279 = 26,082",
+      "g": "ok",
+      "e": {
+       "left": "sees-a-slip-that-is-not-there",
+       "lost": "sees-a-slip-that-is-not-there",
+       "digit": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "31,766 + 2,539 = 57,156",
+      "g": "left",
+      "e": {
+       "ok": "misses-the-slip",
+       "lost": "takes-one-slip-for-the-other",
+       "digit": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "16,407 + 6,817 = 12,214",
+      "g": "lost",
+      "e": {
+       "ok": "misses-the-slip",
+       "left": "takes-one-slip-for-the-other",
+       "digit": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "36,887 + 3,679 = 71,121",
+      "g": "digit",
+      "e": {
+       "ok": "misses-the-slip",
+       "left": "takes-one-slip-for-the-other",
+       "lost": "takes-one-slip-for-the-other"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "hidden-digits-in-a-sum",
+   "can": "gap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "2,5⬚8 + 96⬚ = 3,⬚54",
+      "a": "2,588 + 966 = 3,554",
+      "h": "8 and which digit end in 4? 6, and that makes a new ten"
+     },
+     {
+      "p": "5,5⬚3 + 2,45⬚ = 8,⬚36",
+      "a": "5,583 + 2,453 = 8,036",
+      "h": "3 and which digit end in 6? 3"
+     },
+     {
+      "p": "7,3⬚6 + 53⬚ = 7,⬚11",
+      "a": "7,376 + 535 = 7,911",
+      "h": "6 and which digit end in 1? 5, and that makes a new ten"
+     },
+     {
+      "p": "2,2⬚4 + 3,97⬚ = 6,⬚26",
+      "a": "2,254 + 3,972 = 6,226",
+      "h": "4 and which digit end in 6? 2"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write in columns, ones under ones: {p}",
+   "ask": "ask: which hidden digit can you find first? why that one? | go on column by column; do not forget the trades | then check the whole sum | your child hides three digits in a sum for you | answer: {a} | a start: {h}",
+   "watch": [
+    {
+     "see": "starts at the front",
+     "means": "may read a sum like a word",
+     "next": "ask: which column depends on no other one?"
+    },
+    {
+     "see": "finds a digit that fits and forgets the traded 1",
+     "means": "may see each column alone",
+     "next": "check the whole sum: is it right?"
+    },
+    {
+     "see": "thinks that there are several answers",
+     "means": "a good question; here there is only one",
+     "next": "try another digit there: does it still work?"
+    },
+    {
+     "see": "hides digits so that more than one answer fits",
+     "means": "happens easily",
+     "next": "ask: how could you make sure that only one fits?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "turn-round-and-add",
+   "can": "play",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 582,
+      "k": 3,
+      "t": "582 + 285 = 867; 867 + 768 = 1,635; 1,635 + 5,361 = 6,996"
+     },
+     {
+      "n": 265,
+      "k": 5,
+      "t": "265 + 562 = 827; 827 + 728 = 1,555; 1,555 + 5,551 = 7,106; 7,106 + 6,017 = 13,123; 13,123 + 32,131 = 45,254"
+     },
+     {
+      "n": 87,
+      "k": 4,
+      "t": "87 + 78 = 165; 165 + 561 = 726; 726 + 627 = 1,353; 1,353 + 3,531 = 4,884"
+     },
+     {
+      "n": 68,
+      "k": 3,
+      "t": "68 + 86 = 154; 154 + 451 = 605; 605 + 506 = 1,111"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {n}",
+   "ask": "say: write it backward and add the two | does the total read the same from both ends? if not, do it again with the total | before you start, bet: how many rounds will it take? | then try another number with two digits | answer: {k} rounds: {t} | nearly all numbers with two digits get there in 6 rounds or fewer; 89 and 98 take 24, so better leave those two out",
+   "watch": [
+    {
+     "see": "lines the numbers up at the front",
+     "means": "with the same length it does no harm; later it might",
+     "next": "ask: where do the ones stand?"
+    },
+    {
+     "see": "gets another total",
+     "means": "one lost trade changes everything after it",
+     "next": "go back to the first round where you differ"
+    },
+    {
+     "see": "asks whether it always ends",
+     "means": "a real question: for some numbers, such as 196, nobody has found an end",
+     "next": "say: people have let computers look for it"
+    },
+    {
+     "see": "wants to stop after two long sums",
+     "means": "long sums are tiring",
+     "next": "take turns, one round each"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "backward numbers with no trades": "three-digit-addition-no-regrouping",
+  "which trade was lost": "three-digit-addition-with-regrouping"
+ },
+ "sources": [
+  "https://files.eric.ed.gov/fulltext/ED578875.pdf",
+  "https://karenfusonmath.net/wp-content/uploads/2023/06/47-MD-Methods-Conceptual-Structures-JRME-1997.pdf",
+  "https://mathworld.wolfram.com/196-Algorithm.html"
+ ]
+}

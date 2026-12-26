@@ -24,56 +24,76 @@ status: validated
 # Pattern Rules
 
 ## Core Idea
-A pattern rule is a precise description of how a pattern works — the recipe that generates every element. Rules can describe what happens between consecutive terms ("add 3 each time") or connect each term to its position ("the term is 2 times its position number"). Being able to state a clear rule is the difference between noticing a pattern and truly understanding it. Rules make patterns useful: they let you predict any term, check membership, and communicate the pattern to someone who has never seen it.
+A rule tells everything that somebody needs to write the whole row. One kind goes from number to number: start at 2, add 3 each time. Another kind goes from the place to the number: 3 times the place, minus 1. Both can make the same row, 2, 5, 8, 11. "The numbers go up" may be true, but it is not a rule, since many rows do that.
 
 ## How It's Best Learned
-Give students patterns and ask them to write the rule in their own words. Compare student descriptions for the same pattern — are they equivalent? Introduce the distinction between "term-to-term" rules (what you do to get from one term to the next) and "position" rules (how to find any term from its position number). Use T-charts with position numbers and term values. Have students create patterns from given rules and trade with classmates.
+1. Write 7, 11, 15, 19 and say the start and the step.
+2. Write the places above the numbers: 1, 2, 3, 4.
+3. Find a rule by place. 4 times the place gives 4, 8, 12. You need 3 more, so add 3.
+4. Test it on place 1 and on place 4.
+5. Give somebody the rule "add 5 each time." How many rows can they write? Then add a start.
+6. Take a wild row, 1, 10, 2, 20, 3, 30, and look at places 1, 3 and 5 alone.
+7. Use a table with a left and a right number. What turns each left one into the right one?
+
+If you are stuck, write the step between the numbers. If it is always the same, multiply the place by it.
 
 ## Common Misconceptions
-- Writing a rule that works for the first few terms but not all terms (e.g., "the numbers go up" instead of "add 4 each time").
-- Confusing the starting number with the rule — "the pattern is 5, 8, 11, 14" is a list, not a rule. The rule is "start at 5, add 3."
-- Thinking there is only one correct way to state a rule — "add 3 each time" and "each term is 3 more than the last" say the same thing.
+- You may say only the step. "Add 5 each time" fits 3, 8, 13 and also 4, 9, 14, so say the start too.
+- You may put the first number into the rule by place. 11, 19, 27 is 8 times the place, plus 3, not plus 11.
+- You may swap the two numbers. 8 times the place, plus 3 is not 3 times the place, plus 8.
+- You may think that a remark is a rule. "All numbers are even" fits very many rows.
+- You may think that only one way of saying a rule is right.
 
 ## Questions
 
 ```yaml
-- question: "Two students describe the same pattern (2, 5, 8, 11, 14). Student A says 'add 3 each time.' Student B says 'each term is 3 times its position minus 1.' Are both rules correct?"
+- question: "2, 5, 8, 11, 14. Ana: start at 2, add 3 each time. Ben: 3 times the place, minus 1. Who is right?"
   type: multiple-choice
   options:
-    - "Only Student A is correct — you can see the +3 in the gaps"
-    - "Only Student B is correct — position rules are always better"
-    - "Both are correct — they describe the same pattern from different perspectives"
-    - "Neither is correct — the rule is 'start at 2'"
-  answer: 2
-  explanation: "Both rules produce the same pattern. Student A gives a term-to-term rule (recursive): to get the next term, add 3 to the current one. Student B gives a position rule: term = 3 x position - 1 (position 1: 3(1)-1=2, position 2: 3(2)-1=5, etc.). Both are complete, correct descriptions of the same pattern. Having multiple valid descriptions is a strength, not a confusion."
+    - "only Ana"
+    - "both of them"
+    - "only Ben, because he uses the place"
+    - "neither, since they do not say the same thing"
+  answer: 1
+  explanation: "Try it: 3 × 1 − 1 = 2, 3 × 2 − 1 = 5, 3 × 3 − 1 = 8. Both rules make the same row."
 
-- question: "Which is a complete pattern rule for the sequence 10, 8, 6, 4, 2?"
+- question: "Which rule makes 10, 8, 6, 4, 2 and no other row?"
   type: multiple-choice
   options:
-    - "'The numbers get smaller' — that tells you the direction"
-    - "'Even numbers' — all the terms are even"
-    - "'Start at 10, subtract 2 each time' — that gives the starting point and the operation"
-    - "'The pattern is 10, 8, 6, 4, 2' — just list all the terms"
-  answer: 2
-  explanation: "A complete rule must tell you enough to generate every term. 'Start at 10, subtract 2 each time' does this: you get 10, then 8, then 6, and so on. 'The numbers get smaller' is too vague — many patterns get smaller. 'Even numbers' is an observation, not a rule (it does not specify which even numbers or in what order). Listing all terms is a description, not a rule — it does not tell you what comes next."
+    - "Start at 10, take away 2 each time, stop at 2"
+    - "Use only even numbers and let them get smaller"
+    - "Take away 2 from each number to get the next one of the row"
+    - "Start with 10, and let the numbers get smaller each time"
+  answer: 0
+  explanation: "It says the start, the step and the end. The others leave something open: 10, 6, 2 also gets smaller, and 20, 18, 16 also goes down by 2."
 
 - question: "A pattern rule that says 'the numbers go up' is specific enough to identify a unique pattern."
   type: true-false
   answer: false
-  explanation: "Infinitely many patterns have numbers that go up: 1, 2, 3, 4... and 1, 10, 100, 1000... and 2, 5, 8, 11... all go up. A useful rule must specify exactly how the numbers change — 'add 3 each time' or 'double each time' or 'each term is its position number squared.' Vague descriptions like 'going up' fail the test of being able to generate the specific pattern."
+  explanation: "1, 2, 3, 4 goes up, and 2, 5, 8, 11 goes up too. You can write many rows like that, so the words are not yet a rule."
 
-- question: "What is the difference between a term-to-term rule and a position rule, and why might you want both?"
+- question: "7, 11, 15, 19. How can you find the number at place 30 without writing them all?"
   type: short-answer
-  answer: "A term-to-term rule tells you how to get from one term to the next (e.g., 'add 5'). A position rule tells you how to find any term from its position number (e.g., 'the term is 5 times its position'). The term-to-term rule is easier to spot — you just look at the gaps. The position rule is more powerful — it lets you jump to the 100th term without listing all the ones before it. You want both because the term-to-term rule is easy to discover, and the position rule is efficient to use."
-  explanation: "This distinction — recursive vs. explicit — is fundamental in mathematics. Term-to-term rules are recursive (each term depends on the previous one). Position rules are explicit (each term is computed independently). Much of algebra involves converting between these two forms, and students who understand both at the pattern level have a head start."
+  answer: "Use the place: it is 4 times the place, plus 3. 4 × 30 = 120, and 120 + 3 = 123."
+  explanation: "Check the rule on place 1: 4 + 3 = 7. And on place 4: 16 + 3 = 19."
 ```
 
 ## Explainer
 
-So far you have been recognizing and extending patterns. Now you are going to focus on the most important part: **stating the rule**. The rule is the engine of a pattern — the precise recipe that tells someone everything they need to generate the entire sequence.
+A rule is like a recipe: a stranger must be able to make the same row with it.
 
-There are two kinds of rules, and both are useful. A **term-to-term rule** tells you how to get from one element to the next. For the pattern 4, 7, 10, 13, the term-to-term rule is "add 3 each time." This rule is easy to spot: just look at the differences between consecutive terms (7-4=3, 10-7=3, 13-10=3). A **position rule** tells you how to find any element from its position number. For the same pattern, the position rule is "the term equals 3 times the position plus 1" (position 1: 3x1+1=4; position 2: 3x2+1=7; position 3: 3x3+1=10).
+Here is a test. Can you write two different rows that both obey the rule? Then something is missing. "Add 4 each time" gives 7, 11, 15, or 1, 5, 9. With "start at 7" only one row is left.
 
-Why have two kinds of rules? Because they have different strengths. The term-to-term rule is easy to discover — you look at the jumps between neighbors. But to find the 50th term, you would need to compute all 49 terms before it. The position rule is harder to find, but once you have it, you can jump straight to any term: the 50th term is 3(50)+1 = 151. No listing required.
+The other kind of rule uses the place. The first number is at place 1, the second at place 2.
 
-A good rule passes three tests. First, it generates every element of the pattern correctly. Second, it is specific enough that someone who has never seen the pattern can recreate it. Third, it does not include unnecessary details. "Start at 4, add 3 each time" passes all three. "The numbers go up" fails the second test — it is too vague. "4, 7, 10, 13, 16, 19, 22" fails the third — it is a list, not a rule. The habit of writing clear, precise rules is the beginning of thinking like a mathematician.
+Take 7, 11, 15, 19. The step is 4, so try 4 times the place: 4, 8, 12, 16. Each is 3 too small. So the rule is 4 times the place, plus 3. Check place 1: 4 + 3 = 7. Check place 4: 16 + 3 = 19.
+
+A rule can use minus too. 2, 5, 8 is 3 times the place, minus 1.
+
+What is this good for? You can find place 30 at once: 4 × 30 + 3 = 123.
+
+"Start at 7, add 4" and "4 times the place, plus 3" make the same row for ever, since the start and the step are the same.
+
+A table has pairs. If 3 becomes 21 and 5 becomes 35, the rule is times 7. Test it on every pair. To go back, divide.
+
+Two rows can hide in one: 1, 10, 2, 20, 3, 30. One rule is for places 1, 3 and 5, and another for places 2, 4 and 6.

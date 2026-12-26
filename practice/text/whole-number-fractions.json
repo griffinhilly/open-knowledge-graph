@@ -1,0 +1,135 @@
+{
+ "title": "Fractions that are whole numbers",
+ "intro": "Your child is learning that some fractions are whole numbers, such as 4/4 is 1 and 8/4 is 2.",
+ "errors": {
+  "one-off": {
+   "means": "The answer is one too many or too few. Your child may have lost count.",
+   "next": "Count again together, with a finger on each."
+  },
+  "wrong-group": {
+   "means": "The fraction is put in another group. Your child may be guessing, or worked too fast.",
+   "next": "Say the reason for each group aloud, then try again."
+  },
+  "takes-the-bottom-away": {
+   "means": "The answer says 8/4 is 4. Your child may read the line as minus.",
+   "next": "Ask, \"How many fourths fill one whole? How many wholes do 8 fourths fill?\""
+  },
+  "adds-instead": {
+   "means": "Top and bottom get added. Your child may know the numbers, not what the line between them asks.",
+   "next": "Draw a bar with that many parts and fill it."
+  },
+  "reads-the-top-only": {
+   "means": "The top number is given. Your child may leave the bottom out.",
+   "next": "Ask, \"8 of what?\""
+  },
+  "reads-the-bottom-only": {
+   "means": "The bottom number is given. Your child may leave the top out.",
+   "next": "Ask, \"How many of these parts do we have?\""
+  },
+  "keeps-the-number-on-top": {
+   "means": "The answer writes 3/4 for 3. Your child may put the whole number on top as it is.",
+   "next": "Ask, \"How many fourths are in one whole? And in 3 wholes?\""
+  },
+  "one-whole-off": {
+   "means": "The answer has one whole too many or too few. Your child may have lost count.",
+   "next": "Count by wholes, with a finger for each."
+  },
+  "mixes-up-top-and-bottom": {
+   "means": "A fraction like 3/4 is taken for more than 1. Your child may mix up the two places.",
+   "next": "Draw 4 parts and color 3."
+  },
+  "thinks-fractions-stay-below-1": {
+   "means": "A fraction like 8/4 or 9/4 is put below 1. Your child may think that a fraction is always a part of one thing.",
+   "next": "Lay down fourths one by one. Ask, \"What happens after the fourth one?\""
+  },
+  "misses-the-whole-number": {
+   "means": "The answer does not see that 8/4 comes out even. Your child may stop at more than 1.",
+   "next": "Make sets of four and ask, \"Is anything left over?\""
+  },
+  "sees-large-numbers-as-whole": {
+   "means": "A fraction like 9/4 is called a whole number. Your child may go by the size of the numbers.",
+   "next": "Make sets of four and ask, \"Is anything left over?\""
+  }
+ },
+ "tasks": {
+  "which-whole-number": {
+   "title": "Which whole number",
+   "about": "This checks whether your child can tell which whole number a fraction is."
+  },
+  "below-at-or-past-a-whole": {
+   "title": "Below, at or past",
+   "about": "This checks whether your child can tell if a fraction is less than 1, a whole number, or neither."
+  },
+  "write-it-as-a-fraction": {
+   "title": "Write it as a fraction",
+   "about": "This checks whether your child can write a whole number as a fraction."
+  },
+  "fill-the-wholes": {
+   "title": "Fill the whole bars",
+   "materials": "Squared paper, a pencil or crayon and blunt scissors.",
+   "setup": "Draw bars 12 squares long and cut them all into {k}, until you have {n} pieces. Mix the pieces in a heap.",
+   "say": "Say, \"Here are {n} {k}. Guess: how many whole bars can we fill?\" Your child fills whole bars, one after another. Ask, \"How many are full? What is left? How do we write all the pieces as one fraction?\" Answer: {n}/{d}: {w} whole bars, and {r} left over. Ask, \"How many more pieces would fill one more bar?\" Answer: {more}.",
+   "watch": [
+    {
+     "see": "Makes sets of {d} before laying them.",
+     "means": "Your child may see {n}/{d} as sets of {d}.",
+     "next": "Ask, \"How many wholes are 40 fourths?\""
+    },
+    {
+     "see": "Lays them all in one long row.",
+     "means": "That is right too.",
+     "next": "Ask, \"Where does each whole bar end?\""
+    },
+    {
+     "see": "Says that {n}/{d} cannot be, because the top is too large.",
+     "means": "Your child may think that a fraction is always a part of one thing.",
+     "next": "Lay the pieces down and say, \"Here they are.\""
+    },
+    {
+     "see": "Thinks {n}/{d} is less than 1.",
+     "means": "Your child may go by the word fraction.",
+     "next": "Lay {d} pieces on one bar and ask, \"Is anything left?\""
+    }
+   ],
+   "safety": "Blunt scissors, used sitting down. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "would-you-believe-it": {
+   "title": "Would you believe it",
+   "materials": "Paper and a pencil.",
+   "setup": "Get ready to read it out as if you had heard it somewhere, with no hint in your face.",
+   "say": "Say, \"Somebody told me: {says}\" Ask, \"Do you believe it? Show me why, or why not.\" Answer: {a}. Then your child makes up one for you, true or false.",
+   "watch": [
+    {
+     "see": "Draws it or lays it out.",
+     "means": "Your child may have a way to check.",
+     "next": "Ask for one more example."
+    },
+    {
+     "see": "Answers yes or no without a reason.",
+     "means": "It could be luck, with only two answers.",
+     "next": "Ask, \"How would you show it to somebody who does not believe you?\""
+    },
+    {
+     "see": "Says that it is only a trick with numbers.",
+     "means": "Your child may not link the fraction to parts.",
+     "next": "Draw one whole bar and cut it."
+    },
+    {
+     "see": "Divides the top by the bottom.",
+     "means": "That works each time.",
+     "next": "Ask, \"Why does that tell the number of wholes?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "name.is": "Which whole number is this? Tap one. Then tap the check mark.",
+  "name.is.why": "The bottom number tells how many parts fill one whole. Count the full sets of that in the top number. For example, 12/4 holds 12 ÷ 4 = 3 sets, so it is 3.",
+  "write.as": "Which fraction is the same as this whole number? Tap one. Then tap the check mark.",
+  "write.as.why": "Find how many parts one whole has. Then take that many for each whole. For example, 3 wholes in fourths are 3 × 4 = 12, so 12/4.",
+  "where": "Where does this fraction belong? Tap one. Then tap the check mark.",
+  "where.less": "The top number is smaller than the bottom number, so the parts do not fill one whole.",
+  "where.whole": "The parts fill whole ones exactly, with nothing left over.",
+  "where.more": "The parts fill at least one whole. Some are left that do not fill another one."
+ }
+}

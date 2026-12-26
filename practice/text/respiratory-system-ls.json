@@ -1,0 +1,163 @@
+{
+ "title": "The respiratory system",
+ "intro": "Your child is learning how air gets in and out, how gases change places in the lungs and how cells use oxygen.",
+ "errors": {
+  "thinks-breathing-is-all": {
+   "means": "Your child may take everything about oxygen for breathing, since that is the best-known part.",
+   "next": "Ask, \"Where is the oxygen now: in the pipe, in the blood, or in a cell?\""
+  },
+  "mixes-swap-and-use": {
+   "means": "Your child may mix up the air sacs and the cells. At both places oxygen goes in and carbon dioxide out.",
+   "next": "Ask, \"Is this in the lungs, or far away in a muscle?\""
+  },
+  "thinks-lungs-pull": {
+   "means": "Your child may think the lungs do the work of the muscles, since it feels like that.",
+   "next": "Ask, \"What gets bigger first, the chest or the air in it?\""
+  },
+  "thinks-air-is-oxygen": {
+   "means": "Your child may take air for pure oxygen, the only part people talk about.",
+   "next": "Ask, \"What else is in the air?\""
+  },
+  "thinks-oxygen-can-be-stored": {
+   "means": "Your child may think oxygen can be stored for later, as food and fat can.",
+   "next": "Ask, \"How long can one do without eating? And without breathing?\""
+  },
+  "thinks-it-is-only-about-oxygen": {
+   "means": "Your child may think only of what comes in.",
+   "next": "Ask, \"What has to get out?\""
+  },
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Read it aloud together and say what makes it belong there."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may be starting from the end, or may have read the question the other way round.",
+   "next": "Ask, \"Where does the question begin?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the steps and not yet what leads to what. With three steps this can also be a guess.",
+   "next": "Tell the steps as a short story and listen for what cannot come yet."
+  },
+  "picks-an-odd-reason": {
+   "means": "Your child may not link the part and its job yet.",
+   "next": "Ask, \"What would go wrong without it?\""
+  }
+ },
+ "tasks": {
+  "air-swap-or-use": {
+   "title": "Air, swap or use?",
+   "about": "This checks whether your child can tell moving air, swapping gases and using oxygen apart."
+  },
+  "one-breath-step-by-step": {
+   "title": "One breath, step by step",
+   "about": "This checks whether your child can put one breath, or a change of speed, in order."
+  },
+  "what-changes-the-breathing": {
+   "title": "What changes the breathing?",
+   "about": "This checks whether your child can give the reason for a change in breathing."
+  },
+  "more-room-air-comes": {
+   "title": "More room, air comes",
+   "materials": "An empty plastic bottle that springs back after a squeeze, without its cap, and a tiny scrap of tissue paper.",
+   "setup": "{how} Lay the scrap on the table right at the mouth of the bottle.",
+   "say": "Say, \"This is a chest. Squeeze it, put the scrap back at the mouth, then let go.\" Ask, \"Which way did the air go each time?\" {see} Ask, \"What made the air move?\" The room got smaller, then bigger. Ask, \"What makes room in your chest? Lay a hand on your belly and breathe quietly.\" Ask, \"What in a body is this like?\" Answer: {like}. Ask, \"What is wrong with this model?\" No hand squeezes a chest, and there is no wall for swapping gases.",
+   "watch": [
+    {
+     "see": "Says more room comes first, then the air.",
+     "means": "Your child may see what drives the air.",
+     "next": "Ask, \"What would happen on the moon, with no air around?\""
+    },
+    {
+     "see": "Says the bottle sucks.",
+     "means": "People talk like that.",
+     "next": "Ask, \"Who pushes the air in?\" The air outside does."
+    },
+    {
+     "see": "Holds the breath or breathes very fast to try it.",
+     "means": "Your child is curious.",
+     "next": "Say, \"Just quiet breathing here. The bottle does the work.\""
+    },
+    {
+     "see": "Wheezes or struggles for air, or has lips that look blue or gray with no crying fit just before.",
+     "means": "This is an illness rather than a feeling.",
+     "next": "Call 911 or your emergency number now for any of these: struggling for each breath; a very tight wheeze; barely able to speak or cry; blue or gray lips or face; hard to wake, passed out or stopped breathing; may have choked on something; or it began suddenly after a sting, a medicine or a food. Go to the emergency room now if the wheeze is loud, the ribs pull in with each breath, or it gets worse. For any other wheeze, call your child's doctor now. Use the medicine plan if your child has one."
+    }
+   ],
+   "safety": "Nobody holds the breath, and nobody breathes through or into the bottle. The paper scrap and the cap are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "lay the bottle on its side, with its mouth open": "Lay the bottle on its side, with its mouth open.",
+    "lay the bottle on its side and cover about half of its mouth with a thumb": "Lay the bottle on its side and cover about half of its mouth with a thumb.",
+    "lay on its side a bottle in which a grown-up has made a small hole beforehand": "Lay on its side a bottle in which a grown-up has made a small hole beforehand.",
+    "at the squeeze the scrap flies off; when you let go it may twitch toward the mouth; if not, a wet finger there feels the air": "At the squeeze the scrap flies off. On letting go it may twitch toward the mouth. If not, a wet finger there feels the air.",
+    "it takes longer until the bottle is round again, and there is a hiss": "It takes longer until the bottle is round again, and there is a hiss.",
+    "air goes in and out by the hole as well, so less comes through the mouth": "Air goes in and out by the hole as well, so less comes through the mouth.",
+    "a chest that leaks after an injury: doctors close it, since the lung cannot fill well": "a chest that leaks after an injury. Doctors close it, since the lung cannot fill well"
+   }
+  },
+  "air-by-the-hour": {
+   "title": "Air by the hour",
+   "materials": "Paper, a pencil and an empty half-liter or one-liter bottle to look at.",
+   "setup": "This is about {who}: {n} breaths a minute, {v} of air each time. A bathtub holds about 150 liters.",
+   "say": "Ask, \"How much air is that in an hour? Guess in bathtubs.\" Work it out: {min} liters a minute, {h} liters an hour, {tub}. Ask, \"Is all of that oxygen?\" No, about one fifth: {o} liters. Ask, \"Does the body keep all the oxygen?\" No, about a quarter of it. Ask, \"What goes out that did not come in?\" Carbon dioxide, and more water. Ask, \"What would change for a person who runs?\"",
+   "watch": [
+    {
+     "see": "Finds their own way, such as ten breaths first.",
+     "means": "Your child thinks well with numbers.",
+     "next": "Ask, \"How could you check it?\""
+    },
+    {
+     "see": "Takes all of it for oxygen.",
+     "means": "Your child may think air is oxygen.",
+     "next": "Draw ten boxes. Two are oxygen, and nearly eight are nitrogen."
+    },
+    {
+     "see": "Wants to count their own breaths.",
+     "means": "Counting changes the breath.",
+     "next": "That is fine at rest, for fun. Nobody compares, and nobody holds the breath."
+    },
+    {
+     "see": "Wheezes or struggles for air, or has lips that look blue or gray with no crying fit just before.",
+     "means": "This is an illness rather than a feeling.",
+     "next": "Call 911 or your emergency number now for any of these: struggling for each breath; a very tight wheeze; barely able to speak or cry; blue or gray lips or face; hard to wake, passed out or stopped breathing; may have choked on something; or it began suddenly after a sting, a medicine or a food. Go to the emergency room now if the wheeze is loud, the ribs pull in with each breath, or it gets worse. For any other wheeze, call your child's doctor now. Use the medicine plan if your child has one."
+    }
+   ],
+   "safety": "Use made-up people only. There is no holding of the breath and no contest."
+  }
+ },
+ "lines": {
+  "threebreath": "Which part of the story is this? Tap one. Then tap the check mark.",
+  "threebreath.air": "Air is only moved here. That is breathing.",
+  "threebreath.swap": "This happens in the lungs, between air and blood.",
+  "threebreath.use": "This happens inside a cell: oxygen helps get energy from food. It is cellular respiration.",
+  "breath-in": "One breath in. Begin with the brain. Tap them in order. Then tap the check mark.",
+  "breath-in.why": "The chest gets bigger before the air flows, not the other way round.",
+  "breath-out": "One quiet breath out. Begin with the diaphragm. Tap them in order. Then tap the check mark.",
+  "breath-out.why": "At rest, breathing out needs hardly any work.",
+  "faster": "Why do you breathe faster on the stairs? Begin with the legs. Tap them in order. Then tap the check mark.",
+  "faster.why": "The brain watches carbon dioxide in the blood. Signals from arms and legs help.",
+  "oxygen-way": "The way of one bit of oxygen. Begin at the nose. Tap them in order. Then tap the check mark.",
+  "oxygen-way.why": "Air moves it as far as the air sac. Blood takes it from there.",
+  "breathwhy.bottle": "What is like that in you? Tap one. Then tap the check mark.",
+  "breathwhy.bottle.why": "More room comes first, then the air flows in. The diaphragm makes the room.",
+  "breathwhy.mountain": "What does the body do first? Tap one. Then tap the check mark.",
+  "breathwhy.mountain.why": "More air each minute makes up for some of it. After days, the body also makes more red cells.",
+  "breathwhy.sleep": "Who takes care of it? Tap one. Then tap the check mark.",
+  "breathwhy.sleep.why": "A part deep in the brain keeps the rhythm. Awake, you can change it for a while.",
+  "breathwhy.store": "Why not? Tap one. Then tap the check mark.",
+  "breathwhy.store.why": "Cells use it all the time, and blood holds only enough for a short while.",
+  "breathwhy.air": "What is most of it? Tap one. Then tap the check mark.",
+  "breathwhy.air.why": "About 78 parts in 100 are nitrogen, about 21 oxygen. The nitrogen goes in and out unused.",
+  "breathwhy.asthma": "What gets harder? Tap one. Then tap the check mark.",
+  "breathwhy.asthma.why": "His medicine widens the airways again. Between attacks many people with asthma run, swim and sing.",
+  "breathwhy.ribs": "How does the air get in now? Tap one. Then tap the check mark.",
+  "breathwhy.ribs.why": "Both ways lead to the windpipe. The nose warms and cleans the air better.",
+  "breathwhy.fire": "What is different in the cell? Tap one. Then tap the check mark.",
+  "breathwhy.fire.why": "The fuel is sugar from food. The energy comes in small steps.",
+  "breathwhy.plant": "Do its cells use oxygen? Tap one. Then tap the check mark.",
+  "breathwhy.plant.why": "Cellular respiration goes on in plant cells too. The air gets in through small pores.",
+  "breathwhy.machine": "Which part does the machine do? Tap one. Then tap the check mark.",
+  "breathwhy.machine.why": "The body still does the swap in the air sacs and the use in the cells.",
+  "breathwhy.back": "Why? Tap one. Then tap the check mark.",
+  "breathwhy.back.why": "About a quarter of the oxygen stays in the blood. The rest goes out again."
+ }
+}

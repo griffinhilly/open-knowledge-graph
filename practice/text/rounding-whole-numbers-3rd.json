@@ -1,0 +1,184 @@
+{
+ "title": "Rounding to tens and hundreds",
+ "intro": "The child is learning to round one number to the nearest ten or the nearest hundred, always from the number itself. Right in the middle, people agreed to go up.",
+ "errors": {
+  "forgets-that-both-can-fit": {
+   "means": "The child may stop at the first place that fits.",
+   "next": "Round it to the other place too and compare."
+  },
+  "goes-the-wrong-way": {
+   "means": "The child may always go up or always go down, or may not know which way the middle goes.",
+   "next": "Draw a line between the two round numbers, mark the middle and put the number in."
+  },
+  "mixes-ten-and-hundred": {
+   "means": "The child may be looking only for zeros at the end.",
+   "next": "Round the number both ways, then look which answer stands here."
+  },
+  "rounds-to-a-bigger-place": {
+   "means": "The child may have read the question too fast.",
+   "next": "Say the place aloud, then count in steps of it. Ask, \"Which two is the number between?\""
+  },
+  "rounds-to-a-smaller-place": {
+   "means": "The child may have read the question too fast.",
+   "next": "Say the place aloud, then count in steps of it. Ask, \"Which two is the number between?\""
+  },
+  "says-both-too-soon": {
+   "means": "The child may think that a hundred always counts as the nearest ten.",
+   "next": "A hundred is a ten too. Count to see whether it is the nearest ten."
+  },
+  "wrong-group": {
+   "means": "The child may be guessing, or may not know yet what the question means.",
+   "next": "Say in your own words what the question asks, then try one easy number."
+  }
+ },
+ "tasks": {
+  "read-the-place": {
+   "title": "Read the place",
+   "about": "In this game the child rounds to the ten or the hundred, as asked."
+  },
+  "which-place-was-it": {
+   "title": "Which place was it?",
+   "about": "In this game the child tells to which place a number was rounded."
+  },
+  "one-answer-for-two-questions": {
+   "title": "One answer, two questions",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {h}.",
+   "say": "Say, \"A number is {h} to the nearest ten and also {h} to the nearest hundred.\" Ask, \"Which number could it be? Find them all.\" Then say, \"Someone says {x} fits too, because it is close to {h}. What do you say? And {x2}?\" Answer: {a} to {b}. When you round to ten, {x} goes to {rx} and {x2} goes to {rx2}.",
+   "watch": [
+    {
+     "see": "Finds numbers above {h} only.",
+     "means": "The child may think that rounding just cuts off digits.",
+     "next": "Ask, \"Which numbers just below {h} go up to it?\""
+    },
+    {
+     "see": "Gives numbers such as {x}.",
+     "means": "The child may have checked only the hundred.",
+     "next": "Say, \"Now round it to the nearest ten.\""
+    },
+    {
+     "see": "Finds all ten and knows that there are no more.",
+     "means": "The child may be keeping both questions in mind.",
+     "next": "Ask, \"Why are there exactly ten?\""
+    },
+    {
+     "see": "Leaves out {a}.",
+     "means": "It lies in the middle and goes up by agreement.",
+     "next": "Ask, \"How far is it from both tens?\""
+    }
+   ]
+  },
+  "three-digits-six-numbers": {
+   "title": "Three digits, six numbers",
+   "materials": "Three slips of paper with the digits {d}, paper and a pencil.",
+   "setup": "Lay out the three digits.",
+   "say": "Say, \"Make every number with three digits that you can. Round each one to the nearest ten, then to the nearest hundred, both times from the number itself.\" Ask, \"Do any two go to the same hundred?\" Answer, ten and hundred: {t}. Also: {s}.",
+   "watch": [
+    {
+     "see": "Rounds the ten to a hundred, not the number itself.",
+     "means": "This slip often does no harm, but it is not safe.",
+     "next": "Say, \"Go back to the number you made.\""
+    },
+    {
+     "see": "Finds fewer than six numbers.",
+     "means": "The child may have no order yet.",
+     "next": "Ask, \"What can you make that starts with the first digit? And with the second?\""
+    },
+    {
+     "see": "Gives the ten twice, or the hundred twice.",
+     "means": "The child may be mixing up the two questions.",
+     "next": "Write ten and hundred above two columns."
+    },
+    {
+     "see": "Sees which digit to ask for each question.",
+     "means": "The child may know why the two answers differ.",
+     "next": "Ask, \"Which digit never matters for the hundred?\""
+    }
+   ],
+   "values": {
+    "258: 260 and 300; 285: 290 and 300; 528: 530 and 500; 582: 580 and 600; 825: 830 and 800; 852: 850 and 900": "258 gives 260 and 300. 285 gives 290 and 300. 528 gives 530 and 500. 582 gives 580 and 600. 825 gives 830 and 800. 852 gives 850 and 900",
+    "347: 350 and 300; 374: 370 and 400; 437: 440 and 400; 473: 470 and 500; 734: 730 and 700; 743: 740 and 700": "347 gives 350 and 300. 374 gives 370 and 400. 437 gives 440 and 400. 473 gives 470 and 500. 734 gives 730 and 700. 743 gives 740 and 700",
+    "169: 170 and 200; 196: 200 and 200; 619: 620 and 600; 691: 690 and 700; 916: 920 and 900; 961: 960 and 1,000": "169 gives 170 and 200. 196 gives 200 and 200. 619 gives 620 and 600. 691 gives 690 and 700. 916 gives 920 and 900. 961 gives 960 and 1,000",
+    "374 and 437 both go to 400; 734 and 743 both go to 700": "374 and 437 both go to 400. 734 and 743 both go to 700"
+   }
+  },
+  "which-round-number-helps": {
+   "title": "Which round number helps?",
+   "materials": "Paper and a pencil.",
+   "setup": "Tell this: {s}.",
+   "say": "Ask, \"Which would you use here: the exact number, the nearest ten or the nearest hundred? Why?\" Answer: {a}. Then ask the child to find a case at home for each of the three.",
+   "watch": [
+    {
+     "see": "Gives a reason that fits the use.",
+     "means": "The child may see that rounding serves a purpose.",
+     "next": "Ask, \"When would your choice be a bad one?\""
+    },
+    {
+     "see": "Always wants the exact number.",
+     "means": "That is never wrong, only sometimes more than anyone needs.",
+     "next": "Ask, \"Would you say it like that to a friend?\""
+    },
+    {
+     "see": "Chooses another way with a good reason.",
+     "means": "This is right too. The reason is what counts.",
+     "next": "Ask what would change their mind."
+    },
+    {
+     "see": "Always takes the hundred because it is easy.",
+     "means": "The child may not think of what gets lost.",
+     "next": "Ask, \"What would go wrong here?\""
+    }
+   ],
+   "values": {
+    "the exact numbers; to the nearest ten both have 280": "the exact numbers, since to the nearest ten both have 280",
+    "the exact number, or some more; with 280 chairs three guests would stand": "the exact number, or some more, since with 280 chairs three guests would stand",
+    "the nearest ten: 210, 240 and 240 already leaves two alike, and the nearest hundred makes all three 200; so here you need the exact numbers": "here you need the exact numbers. The nearest ten gives 210, 240 and 240, which already leaves two alike, and the nearest hundred makes all three 200"
+   }
+  }
+ },
+ "lines": {
+  "place": "This number was rounded. How? Tap one. Then tap the check mark.",
+  "place.ten": "The answer is the nearest ten, not the nearest hundred.",
+  "place.hun": "The answer is the nearest hundred, not the nearest ten.",
+  "place.both": "The nearest ten is also the nearest hundred.",
+  "place.w0": "The nearest ten is 810. The nearest hundred would be 800.",
+  "place.w1": "The nearest ten is 290. The nearest hundred would be 300.",
+  "place.w2": "The nearest ten is 750. The nearest hundred would be 800.",
+  "place.w3": "The nearest ten is 150. The nearest hundred would be 100.",
+  "place.w4": "The nearest ten is 590. The nearest hundred would be 600.",
+  "place.w5": "The nearest ten is 340. The nearest hundred would be 300.",
+  "place.w6": "The nearest ten is 270. The nearest hundred would be 300.",
+  "place.w7": "The nearest ten is 240. The nearest hundred would be 200.",
+  "place.w8": "The nearest ten is 220. The nearest hundred would be 200.",
+  "place.w9": "The nearest ten is 430. The nearest hundred would be 400.",
+  "place.w10": "The nearest ten is 670. The nearest hundred would be 700.",
+  "place.w11": "The nearest ten is 140. The nearest hundred would be 100.",
+  "place.w12": "The nearest ten is 580. The nearest hundred would be 600.",
+  "place.w13": "The nearest hundred is 500. The nearest ten would be 460.",
+  "place.w14": "The nearest hundred is 500. The nearest ten would be 490.",
+  "place.w15": "The nearest hundred is 800. The nearest ten would be 780.",
+  "place.w16": "The nearest hundred is 700. The nearest ten would be 730.",
+  "place.w17": "The nearest hundred is 200. The nearest ten would be 180.",
+  "place.w18": "The nearest hundred is 700. The nearest ten would be 710.",
+  "place.w19": "The nearest hundred is 300. The nearest ten would be 310.",
+  "place.w20": "The nearest hundred is 300. The nearest ten would be 350.",
+  "place.w21": "The nearest hundred is 500. The nearest ten would be 490.",
+  "place.w22": "The nearest hundred is 100. The nearest ten would be 110.",
+  "place.w23": "The nearest hundred is 500. The nearest ten would be 460.",
+  "place.w24": "The nearest hundred is 1,000. The nearest ten would be 980.",
+  "place.w25": "The nearest hundred is 500. The nearest ten would be 520.",
+  "place.w26": "202 is 2 from 200, and no other ten is nearer.",
+  "place.w27": "699 is 1 from 700, and no other ten is nearer.",
+  "place.w28": "496 is 4 from 500, and no other ten is nearer.",
+  "place.w29": "198 is 2 from 200, and no other ten is nearer.",
+  "place.w30": "403 is 3 from 400, and no other ten is nearer.",
+  "place.w31": "596 is 4 from 600, and no other ten is nearer.",
+  "place.w32": "498 is 2 from 500, and no other ten is nearer.",
+  "place.w33": "398 is 2 from 400, and no other ten is nearer.",
+  "place.w34": "397 is 3 from 400, and no other ten is nearer.",
+  "place.w35": "803 is 3 from 800, and no other ten is nearer.",
+  "place.w36": "902 is 2 from 900, and no other ten is nearer.",
+  "place.w37": "598 is 2 from 600, and no other ten is nearer.",
+  "place.w38": "499 is 1 from 500, and no other ten is nearer."
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "title": "Volume of boxes",
+ "intro": "Your child is learning that the bottom layer, taken as many times as there are layers, fills a box. So it takes three lengths, long, wide and high, and the answer is in cubic units.",
+ "errors": {
+  "one-layer-only": {
+   "means": "Your child may be working as with a flat shape.",
+   "next": "Ask, \"How many such layers are there?\""
+  },
+  "adds-the-sides": {
+   "means": "Your child may not be thinking of cubes.",
+   "next": "Build or draw the bottom layer first, then stack."
+  },
+  "adds-the-height": {
+   "means": "Your child may not see that each layer has as many cubes.",
+   "next": "Ask, \"How many cubes come with the second layer?\""
+  },
+  "covers-the-outside": {
+   "means": "Your child may be mixing up filling and wrapping.",
+   "next": "Ask, \"Do we count cubes inside, or squares outside?\""
+  },
+  "one-layer-off": {
+   "means": "Your child may have slipped when counting on.",
+   "next": "Multiply back and compare."
+  },
+  "takes-away-instead": {
+   "means": "Your child may not see layers.",
+   "next": "Ask, \"How many layers of that size make the whole?\""
+  },
+  "gives-the-bottom": {
+   "means": "Your child may have taken only the first of two steps.",
+   "next": "Ask, \"Now, how many layers?\""
+  },
+  "uses-one-side-only": {
+   "means": "Your child may be forgetting that the bottom has two lengths.",
+   "next": "Find the bottom layer first."
+  },
+  "does-not-work-it-out": {
+   "means": "Your child may have guessed from one number.",
+   "next": "Multiply the three numbers for each box, then compare."
+  }
+ },
+ "tasks": {
+  "layer-upon-layer": {
+   "title": "Layer upon layer",
+   "about": "This checks whether your child can find the space in a box from its layers or its three lengths."
+  },
+  "how-high-must-it-be": {
+   "title": "How high must it be?",
+   "about": "This checks whether your child can find the height from the space and the bottom."
+  },
+  "which-box-holds-more": {
+   "title": "Which box holds more?",
+   "about": "This checks whether your child can tell which of two boxes holds more."
+  },
+  "one-sheet-many-boxes": {
+   "title": "One sheet, many boxes",
+   "materials": "Two sheets of paper, each cut to 20 cm by 14 cm, a ruler, blunt scissors and tape.",
+   "setup": "Say, \"We cut a square out of each corner, fold up the sides and tape them. That is an open box.\" One sheet gets corner squares of {a}, the other of {b}.",
+   "say": "Before cutting ask, \"Which box will hold more? Why?\" Your child makes both, measures them inside and works out the space. Answer: {x} for the one, and {y} for the other. Ask, \"Which corner square would be best of all? How would you find out?\" With whole centimeters it is 3 cm, which gives 336 cubic cm.",
+   "watch": [
+    {
+     "see": "Says that the bottom shrinks while the height grows.",
+     "means": "Your child sees both changes.",
+     "next": "Ask, \"What happens with corner squares of 7 cm?\" Nothing is left between them."
+    },
+    {
+     "see": "Chooses the higher box or the larger bottom at once.",
+     "means": "Your child may be looking at one length only.",
+     "next": "Work out both and compare."
+    },
+    {
+     "see": "Takes 20 by 14 for the bottom.",
+     "means": "Your child may be forgetting what was cut off at both ends.",
+     "next": "Measure the bottom of the folded box."
+    },
+    {
+     "see": "Finds the box a little smaller than the numbers.",
+     "means": "Folds and tape take some room.",
+     "next": "Round to whole centimeters."
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down."
+  },
+  "turn-the-box": {
+   "title": "Turn the box",
+   "materials": "This thing: {b}. Also a ruler with centimeters, paper and a pencil.",
+   "setup": "Your child measures the three lengths to the nearest whole centimeter and writes each on the box.",
+   "say": "Say, \"Stand the box up. Work out the bottom, then the space.\" Before turning it ask, \"Now I lay it on its side. Will the bottom number change? Will the space change?\" Your child works it out again, then once more on the third side. Ask, \"Why is it always the same number? What would be the easiest order to multiply?\"",
+   "watch": [
+    {
+     "see": "Says that the bottom and the height change, and the space stays.",
+     "means": "Your child has the idea.",
+     "next": "Ask, \"Which way up gives the easiest sum in your head?\""
+    },
+    {
+     "see": "Thinks a tall box holds more than the same box lying down.",
+     "means": "That is very common.",
+     "next": "Ask, \"Did anything go in or out when we turned it?\""
+    },
+    {
+     "see": "Measures one length twice.",
+     "means": "That is easy to do.",
+     "next": "Mark each edge with a color, one color for each direction."
+    }
+   ]
+  },
+  "what-is-wrong-here": {
+   "title": "What is wrong here?",
+   "materials": "Paper and a pencil, and cubes if you have some.",
+   "setup": "Read this out: \"{s}\"",
+   "say": "Ask, \"Is that right? How could you show it, with a drawing, with cubes or with numbers?\" Answer: {a}. Ask, \"What did the person think of?\"",
+   "watch": [
+    {
+     "see": "Asks what is counted, squares or cubes.",
+     "means": "Your child uses the unit as a check.",
+     "next": "Ask, \"Which unit would the wrapping paper have?\""
+    },
+    {
+     "see": "Only works out the right number.",
+     "means": "That is half of the job.",
+     "next": "Ask, \"Which picture did the other person have in mind?\""
+    },
+    {
+     "see": "Says a right one is wrong.",
+     "means": "Your child may expect a mistake each time.",
+     "next": "Ask, \"How can you be sure?\""
+    }
+   ],
+   "safety": "Small cubes are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "fill.lay": "How much space do all the layers fill? Tap one. Then tap the check mark.",
+  "fill.lay.why": "Rows times cubes in a row makes one layer. Each layer has as many, so multiply by the number of layers.",
+  "fill.box": "How much space is in the box? Tap one. Then tap the check mark.",
+  "fill.box.why": "Long times wide gives the bottom layer. Times the height gives all the layers.",
+  "back.high": "How high is the box inside? Tap one. Then tap the check mark.",
+  "back.high.why": "Find the bottom layer first. Then ask how many such layers make the whole space.",
+  "more": "Inside sizes are in cm. Which box holds more? Tap one. Then tap the check mark.",
+  "more.a": "Multiply the three numbers for each box. You get more for the first box.",
+  "more.b": "Multiply the three numbers for each box. You get more for the second box.",
+  "more.same": "Multiply the three numbers for each box. Both answers are the same."
+ }
+}

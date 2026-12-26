@@ -1,0 +1,143 @@
+{
+ "title": "Perimeter of rectangles",
+ "intro": "Your child is learning that in a rectangle the sides across from each other are the same length. So measuring two sides and taking each twice gives the way around, with its unit.",
+ "errors": {
+  "fills-it-instead": {
+   "means": "Your child may be mixing up the edge and the inside.",
+   "next": "Go along the edge with a finger and say, \"That is what we count.\""
+  },
+  "adds-two-sides": {
+   "means": "Your child may be stopping halfway around.",
+   "next": "Ask your child to put a finger on a corner and go on until back there."
+  },
+  "counts-corners-once": {
+   "means": "Your child may be counting squares along the edge. A corner square has two sides on the edge.",
+   "next": "Count the steps on the line, not the squares."
+  },
+  "counts-squares-outside": {
+   "means": "Your child may be counting a ring of squares outside.",
+   "next": "Count the steps on the line itself."
+  },
+  "shuts-the-square-out": {
+   "means": "Your child may think that a rectangle must have long and short sides.",
+   "next": "A square has four square corners too, so it is a special rectangle."
+  },
+  "misses-the-matching-pairs": {
+   "means": "Your child may be comparing sides that meet, not sides across.",
+   "next": "Compare the 1st side with the 3rd, and the 2nd with the 4th."
+  },
+  "pairs-side-by-side": {
+   "means": "Your child may only be looking for two and two.",
+   "next": "The equal sides must lie across from each other. Draw it to see."
+  },
+  "looks-at-one-pair-only": {
+   "means": "Your child may not be checking the other pair.",
+   "next": "Check both: the 1st and 3rd sides, then the 2nd and 4th."
+  },
+  "stops-halfway": {
+   "means": "Your child may be forgetting the other long and short side.",
+   "next": "Go around with a finger and ask, \"How much is left?\""
+  },
+  "doubles-twice": {
+   "means": "Your child may think of four sides and not see that the number already holds two.",
+   "next": "Ask, \"This number holds two sides. How often does it fit around?\""
+  },
+  "adds-two": {
+   "means": "Your child may read \"two more sides\" as \"plus 2.\"",
+   "next": "The other two sides are as long as the first two."
+  },
+  "repeats-a-number": {
+   "means": "Your child may have tapped too fast.",
+   "next": "Ask, \"Is that all the way or half of it?\""
+  },
+  "doubles-instead": {
+   "means": "Your child may be doing the same step each time.",
+   "next": "Ask, \"Which is longer: the whole way, or one long and one short side?\""
+  },
+  "takes-two-away": {
+   "means": "Your child may read \"two sides less\" as \"minus 2.\"",
+   "next": "Cut the way into two equal parts."
+  },
+  "halves-twice": {
+   "means": "Your child may have looked for one side of a square.",
+   "next": "Only two sides are asked for, and that is one half."
+  }
+ },
+ "tasks": {
+  "around-small-rectangles": {
+   "title": "Around small rectangles",
+   "about": "This checks whether your child can find the way around a small rectangle."
+  },
+  "can-it-be-a-rectangle": {
+   "title": "Can it be a rectangle?",
+   "about": "This checks whether your child can tell whether four sides can make a rectangle."
+  },
+  "half-the-way-is-known": {
+   "title": "Half the way is known",
+   "about": "This checks whether your child can go from half the way to the whole way, and back."
+  },
+  "fold-it-to-see": {
+   "title": "Fold it to see",
+   "materials": "A rectangle of paper ({p}), a ruler with whole centimeters or inches, and a crayon.",
+   "setup": "Lay the paper flat. Ask, \"How many sides does it have? How many do we have to measure?\"",
+   "say": "Your child guesses, then folds one long edge onto the other long edge, opens it and does the same with the short edges. Ask, \"What did the fold show? So how many sides must we measure?\" Your child colors one long and one short side, measures these two to the nearest whole number and finds the way around. Ask, \"How did you get from two sides to four?\" Check by measuring the other two sides.",
+   "watch": [
+    {
+     "see": "Says that the sides across are the same, so each one is taken twice.",
+     "means": "Your child has the reason and not only a rule.",
+     "next": "Ask, \"Would two sides be enough for a triangle?\""
+    },
+    {
+     "see": "Measures all four sides.",
+     "means": "That is right, only slower.",
+     "next": "Ask, \"Which numbers came twice? Why?\""
+    },
+    {
+     "see": "Adds the two measured sides and stops.",
+     "means": "Your child may be stopping halfway around.",
+     "next": "Go around the paper with a finger and say each number."
+    },
+    {
+     "see": "Finds that opposite sides differ a little.",
+     "means": "Measuring is never quite exact.",
+     "next": "Measure again from the 0 on the ruler."
+    }
+   ]
+  },
+  "string-folded-in-half": {
+   "title": "String folded in half",
+   "materials": "This thing: {b}. Also string, blunt scissors and tape.",
+   "setup": "Your child lays string along the edge, once around, with a bit of tape at the corners. You cut it where it meets the start.",
+   "say": "Say, \"This string is as long as the whole way around.\" First ask, \"If we fold the string in half, which sides will the half cover?\" Your child tries it, starting at a corner. Answer: one long side and one short side. Ask, \"And if we fold it once more, does a quarter of it fit one side?\" Answer: only when all four sides are the same length.",
+   "watch": [
+    {
+     "see": "Lays the half along one long and one short side.",
+     "means": "Your child sees that half the way is one of each.",
+     "next": "Ask, \"How can you find the way around with two measurements?\""
+    },
+    {
+     "see": "Thinks that half the string is the two long sides.",
+     "means": "Your child may think of opposite sides as one half.",
+     "next": "Try it and ask, \"Is the string long enough, or too short?\""
+    },
+    {
+     "see": "Ends with the string a little off the corner.",
+     "means": "String stretches and bends.",
+     "next": "Ask, \"Which corner is it nearest to?\""
+    }
+   ],
+   "safety": "String never goes around a neck. Put it away after. Use blunt scissors, sitting down."
+  }
+ },
+ "lines": {
+  "four": "Four sides, in order around the shape. Can they make a rectangle? Tap one. Then tap the check mark.",
+  "four.yes": "The sides across from each other match: 1st and 3rd, 2nd and 4th.",
+  "four.no": "Sides across from each other must match. Here one pair does not.",
+  "four.beside": "The equal sides lie next to each other. In a rectangle they lie across from each other.",
+  "four.square": "All four are the same, so the sides across match too. That is a square, a special rectangle.",
+  "half.all": "A rectangle. How far is it all the way around? Tap one. Then tap the check mark.",
+  "half.all.why": "One long and one short side are half the way. The other half is just as long.",
+  "half.two": "A rectangle. How long are one long side and one short side together? Tap one. Then tap the check mark.",
+  "half.two.why": "One long and one short side are half the way around. Cut the number in half."
+ }
+}

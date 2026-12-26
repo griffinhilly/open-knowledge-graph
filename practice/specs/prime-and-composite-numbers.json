@@ -1,0 +1,1562 @@
+{
+ "topic": "prime-and-composite-numbers",
+ "understand": {
+  "two": "a prime number has exactly two factors, 1 and itself; a composite number has more",
+  "one": "1 has one factor, so it is neither",
+  "even": "2 is the only even prime; odd does not mean prime",
+  "proof": "to show that a number is not prime, one other factor is enough; to show that it is, try 2, 3, 5, 7 and so on",
+  "pieces": "every composite number is a product of primes, and always the same ones"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells prime from composite up to 100"
+  },
+  "proof": {
+   "claim": "recognize",
+   "does": "finds a factor that shows a number is not prime"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "judges sentences about primes by examples and reasons"
+  },
+  "sieve": {
+   "claim": "produce",
+   "does": "finds all primes up to a number"
+  },
+  "game": {
+   "claim": "transfer",
+   "does": "uses primes to plan a move"
+  },
+  "tree": {
+   "claim": "explain",
+   "does": "splits a number into primes in two ways"
+  }
+ },
+ "errors": {
+  "calls-a-prime-composite": {
+   "looks": "calls a prime number composite",
+   "suggests": "may trust a feeling, or a slip in a division",
+   "next": "try 2, 3, 5 and 7, one after another"
+  },
+  "calls-a-rare-case-never": {
+   "looks": "says never, though there is a case",
+   "suggests": "may forget the 2, or a small number",
+   "next": "try the smallest numbers first"
+  },
+  "knows-one-example-only": {
+   "looks": "goes by one example",
+   "suggests": "may not have looked for a second one",
+   "next": "look for an example that fits and for one that does not"
+  },
+  "leaves-a-rest": {
+   "looks": "takes a number that leaves a rest",
+   "suggests": "may not have finished the division",
+   "next": "multiply back: do you get the number?"
+  },
+  "misses-an-easy-factor": {
+   "looks": "calls an even number prime",
+   "suggests": "may not look at the last digit",
+   "next": "is it even? then 2 goes in"
+  },
+  "misses-the-one-exception": {
+   "looks": "says always, though there is an exception",
+   "suggests": "may forget the 2, or a small number",
+   "next": "try the smallest numbers first"
+  },
+  "takes-even-for-composite": {
+   "looks": "calls 2 composite",
+   "suggests": "may think that no even number can be prime",
+   "next": "list the factors of 2: how many are there?"
+  },
+  "takes-odd-for-prime": {
+   "looks": "calls an odd number prime although it can be split",
+   "suggests": "may think that odd and prime mean the same",
+   "next": "try 3, 5 and 7: does one of them go in with nothing left?"
+  },
+  "wrong-group": {
+   "looks": "picks a group that does not fit",
+   "suggests": "may be guessing, or may not know yet what the question means",
+   "next": "say in your own words what the question asks, then try one easy number"
+  }
+ },
+ "tasks": [
+  {
+   "id": "prime-or-composite",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "prime",
+    "groups": {
+     "p": "prime",
+     "c": "composite"
+    },
+    "items": [
+     {
+      "t": "2",
+      "g": "p",
+      "e": {
+       "c": "takes-even-for-composite"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "3",
+      "g": "p",
+      "e": {
+       "c": "calls-a-prime-composite"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "5",
+      "g": "p",
+      "e": {
+       "c": "calls-a-prime-composite"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "7",
+      "g": "p",
+      "e": {
+       "c": "calls-a-prime-composite"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "11",
+      "g": "p",
+      "e": {
+       "c": "calls-a-prime-composite"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "13",
+      "g": "p",
+      "e": {
+       "c": "calls-a-prime-composite"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "17",
+      "g": "p",
+      "e": {
+       "c": "calls-a-prime-composite"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "19",
+      "g": "p",
+      "e": {
+       "c": "calls-a-prime-composite"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "23",
+      "g": "p",
+      "e": {
+       "c": "calls-a-prime-composite"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "29",
+      "g": "p",
+      "e": {
+       "c": "calls-a-prime-composite"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "31",
+      "g": "p",
+      "e": {
+       "c": "calls-a-prime-composite"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "37",
+      "g": "p",
+      "e": {
+       "c": "calls-a-prime-composite"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "41",
+      "g": "p",
+      "e": {
+       "c": "calls-a-prime-composite"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "43",
+      "g": "p",
+      "e": {
+       "c": "calls-a-prime-composite"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "47",
+      "g": "p",
+      "e": {
+       "c": "calls-a-prime-composite"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "53",
+      "g": "p",
+      "e": {
+       "c": "calls-a-prime-composite"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "59",
+      "g": "p",
+      "e": {
+       "c": "calls-a-prime-composite"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "61",
+      "g": "p",
+      "e": {
+       "c": "calls-a-prime-composite"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "67",
+      "g": "p",
+      "e": {
+       "c": "calls-a-prime-composite"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "71",
+      "g": "p",
+      "e": {
+       "c": "calls-a-prime-composite"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "73",
+      "g": "p",
+      "e": {
+       "c": "calls-a-prime-composite"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "79",
+      "g": "p",
+      "e": {
+       "c": "calls-a-prime-composite"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "83",
+      "g": "p",
+      "e": {
+       "c": "calls-a-prime-composite"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "89",
+      "g": "p",
+      "e": {
+       "c": "calls-a-prime-composite"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "97",
+      "g": "p",
+      "e": {
+       "c": "calls-a-prime-composite"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "9",
+      "g": "c",
+      "e": {
+       "p": "takes-odd-for-prime"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "15",
+      "g": "c",
+      "e": {
+       "p": "takes-odd-for-prime"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "21",
+      "g": "c",
+      "e": {
+       "p": "takes-odd-for-prime"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "25",
+      "g": "c",
+      "e": {
+       "p": "takes-odd-for-prime"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "27",
+      "g": "c",
+      "e": {
+       "p": "takes-odd-for-prime"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "33",
+      "g": "c",
+      "e": {
+       "p": "takes-odd-for-prime"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "35",
+      "g": "c",
+      "e": {
+       "p": "takes-odd-for-prime"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "39",
+      "g": "c",
+      "e": {
+       "p": "takes-odd-for-prime"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "45",
+      "g": "c",
+      "e": {
+       "p": "takes-odd-for-prime"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "49",
+      "g": "c",
+      "e": {
+       "p": "takes-odd-for-prime"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "51",
+      "g": "c",
+      "e": {
+       "p": "takes-odd-for-prime"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "55",
+      "g": "c",
+      "e": {
+       "p": "takes-odd-for-prime"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "57",
+      "g": "c",
+      "e": {
+       "p": "takes-odd-for-prime"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "63",
+      "g": "c",
+      "e": {
+       "p": "takes-odd-for-prime"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "65",
+      "g": "c",
+      "e": {
+       "p": "takes-odd-for-prime"
+      },
+      "w": "w39"
+     },
+     {
+      "t": "69",
+      "g": "c",
+      "e": {
+       "p": "takes-odd-for-prime"
+      },
+      "w": "w40"
+     },
+     {
+      "t": "75",
+      "g": "c",
+      "e": {
+       "p": "takes-odd-for-prime"
+      },
+      "w": "w41"
+     },
+     {
+      "t": "77",
+      "g": "c",
+      "e": {
+       "p": "takes-odd-for-prime"
+      },
+      "w": "w42"
+     },
+     {
+      "t": "81",
+      "g": "c",
+      "e": {
+       "p": "takes-odd-for-prime"
+      },
+      "w": "w43"
+     },
+     {
+      "t": "85",
+      "g": "c",
+      "e": {
+       "p": "takes-odd-for-prime"
+      },
+      "w": "w44"
+     },
+     {
+      "t": "87",
+      "g": "c",
+      "e": {
+       "p": "takes-odd-for-prime"
+      },
+      "w": "w45"
+     },
+     {
+      "t": "91",
+      "g": "c",
+      "e": {
+       "p": "takes-odd-for-prime"
+      },
+      "w": "w46"
+     },
+     {
+      "t": "93",
+      "g": "c",
+      "e": {
+       "p": "takes-odd-for-prime"
+      },
+      "w": "w47"
+     },
+     {
+      "t": "95",
+      "g": "c",
+      "e": {
+       "p": "takes-odd-for-prime"
+      },
+      "w": "w48"
+     },
+     {
+      "t": "99",
+      "g": "c",
+      "e": {
+       "p": "takes-odd-for-prime"
+      },
+      "w": "w49"
+     },
+     {
+      "t": "4",
+      "g": "c",
+      "e": {
+       "p": "misses-an-easy-factor"
+      },
+      "w": "w50"
+     },
+     {
+      "t": "14",
+      "g": "c",
+      "e": {
+       "p": "misses-an-easy-factor"
+      },
+      "w": "w51"
+     },
+     {
+      "t": "26",
+      "g": "c",
+      "e": {
+       "p": "misses-an-easy-factor"
+      },
+      "w": "w52"
+     },
+     {
+      "t": "34",
+      "g": "c",
+      "e": {
+       "p": "misses-an-easy-factor"
+      },
+      "w": "w53"
+     },
+     {
+      "t": "38",
+      "g": "c",
+      "e": {
+       "p": "misses-an-easy-factor"
+      },
+      "w": "w54"
+     },
+     {
+      "t": "46",
+      "g": "c",
+      "e": {
+       "p": "misses-an-easy-factor"
+      },
+      "w": "w55"
+     },
+     {
+      "t": "58",
+      "g": "c",
+      "e": {
+       "p": "misses-an-easy-factor"
+      },
+      "w": "w56"
+     },
+     {
+      "t": "62",
+      "g": "c",
+      "e": {
+       "p": "misses-an-easy-factor"
+      },
+      "w": "w57"
+     },
+     {
+      "t": "74",
+      "g": "c",
+      "e": {
+       "p": "misses-an-easy-factor"
+      },
+      "w": "w58"
+     },
+     {
+      "t": "82",
+      "g": "c",
+      "e": {
+       "p": "misses-an-easy-factor"
+      },
+      "w": "w59"
+     },
+     {
+      "t": "86",
+      "g": "c",
+      "e": {
+       "p": "misses-an-easy-factor"
+      },
+      "w": "w60"
+     },
+     {
+      "t": "94",
+      "g": "c",
+      "e": {
+       "p": "misses-an-easy-factor"
+      },
+      "w": "w61"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "find-the-number-that-goes-in",
+   "can": "proof",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "proof",
+    "items": [
+     {
+      "id": "n51",
+      "show": "51",
+      "a": "3 goes in",
+      "no": {
+       "7 goes in": "leaves-a-rest",
+       "9 goes in": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "n57",
+      "show": "57",
+      "a": "3 goes in",
+      "no": {
+       "2 goes in": "leaves-a-rest",
+       "7 goes in": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "n87",
+      "show": "87",
+      "a": "3 goes in",
+      "no": {
+       "7 goes in": "leaves-a-rest",
+       "2 goes in": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "n91",
+      "show": "91",
+      "a": "13 goes in",
+      "no": {
+       "17 goes in": "leaves-a-rest",
+       "11 goes in": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "n93",
+      "show": "93",
+      "a": "3 goes in",
+      "no": {
+       "2 goes in": "leaves-a-rest",
+       "7 goes in": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "n69",
+      "show": "69",
+      "a": "3 goes in",
+      "no": {
+       "7 goes in": "leaves-a-rest",
+       "2 goes in": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "n39",
+      "show": "39",
+      "a": "3 goes in",
+      "no": {
+       "7 goes in": "leaves-a-rest",
+       "9 goes in": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "n77",
+      "show": "77",
+      "a": "11 goes in",
+      "no": {
+       "9 goes in": "leaves-a-rest",
+       "13 goes in": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "n49",
+      "show": "49",
+      "a": "7 goes in",
+      "no": {
+       "2 goes in": "leaves-a-rest",
+       "3 goes in": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "n65",
+      "show": "65",
+      "a": "13 goes in",
+      "no": {
+       "17 goes in": "leaves-a-rest",
+       "11 goes in": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "n85",
+      "show": "85",
+      "a": "5 goes in",
+      "no": {
+       "3 goes in": "leaves-a-rest",
+       "7 goes in": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "n95",
+      "show": "95",
+      "a": "5 goes in",
+      "no": {
+       "2 goes in": "leaves-a-rest",
+       "3 goes in": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "n63",
+      "show": "63",
+      "a": "3 goes in",
+      "no": {
+       "11 goes in": "leaves-a-rest",
+       "13 goes in": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "n81",
+      "show": "81",
+      "a": "9 goes in",
+      "no": {
+       "7 goes in": "leaves-a-rest",
+       "11 goes in": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "n99",
+      "show": "99",
+      "a": "11 goes in",
+      "no": {
+       "2 goes in": "leaves-a-rest",
+       "7 goes in": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "n75",
+      "show": "75",
+      "a": "5 goes in",
+      "no": {
+       "7 goes in": "leaves-a-rest",
+       "9 goes in": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "n111",
+      "show": "111",
+      "a": "3 goes in",
+      "no": {
+       "2 goes in": "leaves-a-rest",
+       "7 goes in": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "n117",
+      "show": "117",
+      "a": "13 goes in",
+      "no": {
+       "7 goes in": "leaves-a-rest",
+       "11 goes in": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "n119",
+      "show": "119",
+      "a": "7 goes in",
+      "no": {
+       "9 goes in": "leaves-a-rest",
+       "11 goes in": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "n121",
+      "show": "121",
+      "a": "11 goes in",
+      "no": {
+       "9 goes in": "leaves-a-rest",
+       "13 goes in": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "n123",
+      "show": "123",
+      "a": "3 goes in",
+      "no": {
+       "7 goes in": "leaves-a-rest",
+       "2 goes in": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "n129",
+      "show": "129",
+      "a": "3 goes in",
+      "no": {
+       "7 goes in": "leaves-a-rest",
+       "9 goes in": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "n133",
+      "show": "133",
+      "a": "7 goes in",
+      "no": {
+       "3 goes in": "leaves-a-rest",
+       "9 goes in": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "n141",
+      "show": "141",
+      "a": "3 goes in",
+      "no": {
+       "7 goes in": "leaves-a-rest",
+       "2 goes in": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "n143",
+      "show": "143",
+      "a": "11 goes in",
+      "no": {
+       "17 goes in": "leaves-a-rest",
+       "9 goes in": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "n147",
+      "show": "147",
+      "a": "7 goes in",
+      "no": {
+       "2 goes in": "leaves-a-rest",
+       "9 goes in": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "n153",
+      "show": "153",
+      "a": "3 goes in",
+      "no": {
+       "7 goes in": "leaves-a-rest",
+       "2 goes in": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "n161",
+      "show": "161",
+      "a": "7 goes in",
+      "no": {
+       "9 goes in": "leaves-a-rest",
+       "11 goes in": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "n169",
+      "show": "169",
+      "a": "13 goes in",
+      "no": {
+       "11 goes in": "leaves-a-rest",
+       "17 goes in": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "n171",
+      "show": "171",
+      "a": "9 goes in",
+      "no": {
+       "2 goes in": "leaves-a-rest",
+       "7 goes in": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "n177",
+      "show": "177",
+      "a": "3 goes in",
+      "no": {
+       "7 goes in": "leaves-a-rest",
+       "9 goes in": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "n183",
+      "show": "183",
+      "a": "3 goes in",
+      "no": {
+       "2 goes in": "leaves-a-rest",
+       "7 goes in": "leaves-a-rest"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "always-sometimes-never",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "asn",
+    "groups": {
+     "a": "always",
+     "s": "sometimes",
+     "n": "never"
+    },
+    "items": [
+     {
+      "t": "A prime number is odd.",
+      "g": "s",
+      "e": {
+       "a": "misses-the-one-exception",
+       "n": "calls-a-rare-case-never"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "An odd number is prime.",
+      "g": "s",
+      "e": {
+       "a": "misses-the-one-exception",
+       "n": "calls-a-rare-case-never"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "An even number larger than 2 is prime.",
+      "g": "n",
+      "e": {
+       "a": "knows-one-example-only",
+       "s": "knows-one-example-only"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Two times a prime number is composite.",
+      "g": "a",
+      "e": {
+       "s": "knows-one-example-only",
+       "n": "knows-one-example-only"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The sum of two prime numbers is even.",
+      "g": "s",
+      "e": {
+       "a": "misses-the-one-exception",
+       "n": "calls-a-rare-case-never"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A number that ends in 5 is composite.",
+      "g": "s",
+      "e": {
+       "a": "misses-the-one-exception",
+       "n": "calls-a-rare-case-never"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A number larger than 5 that ends in 5 is composite.",
+      "g": "a",
+      "e": {
+       "s": "knows-one-example-only",
+       "n": "knows-one-example-only"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A number that ends in 7 is prime.",
+      "g": "s",
+      "e": {
+       "a": "misses-the-one-exception",
+       "n": "calls-a-rare-case-never"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A prime number has exactly two factors.",
+      "g": "a",
+      "e": {
+       "s": "knows-one-example-only",
+       "n": "knows-one-example-only"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A composite number has exactly three factors.",
+      "g": "s",
+      "e": {
+       "a": "misses-the-one-exception",
+       "n": "calls-a-rare-case-never"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A composite number is even.",
+      "g": "s",
+      "e": {
+       "a": "misses-the-one-exception",
+       "n": "calls-a-rare-case-never"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A prime number times another prime number is prime.",
+      "g": "n",
+      "e": {
+       "a": "knows-one-example-only",
+       "s": "knows-one-example-only"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A number times itself is prime.",
+      "g": "n",
+      "e": {
+       "a": "knows-one-example-only",
+       "s": "knows-one-example-only"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The number after a prime number is prime.",
+      "g": "s",
+      "e": {
+       "a": "misses-the-one-exception",
+       "n": "calls-a-rare-case-never"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A prime number plus 2 is prime.",
+      "g": "s",
+      "e": {
+       "a": "misses-the-one-exception",
+       "n": "calls-a-rare-case-never"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The number 1 is prime.",
+      "g": "n",
+      "e": {
+       "a": "knows-one-example-only",
+       "s": "knows-one-example-only"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The number 1 is composite.",
+      "g": "n",
+      "e": {
+       "a": "knows-one-example-only",
+       "s": "knows-one-example-only"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A whole number larger than 1 is prime or composite.",
+      "g": "a",
+      "e": {
+       "s": "knows-one-example-only",
+       "n": "knows-one-example-only"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A multiple of 7 is composite.",
+      "g": "s",
+      "e": {
+       "a": "misses-the-one-exception",
+       "n": "calls-a-rare-case-never"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A multiple of 6 is prime.",
+      "g": "n",
+      "e": {
+       "a": "knows-one-example-only",
+       "s": "knows-one-example-only"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A prime number is a factor of itself.",
+      "g": "a",
+      "e": {
+       "s": "knows-one-example-only",
+       "n": "knows-one-example-only"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A composite number has a prime factor.",
+      "g": "a",
+      "e": {
+       "s": "knows-one-example-only",
+       "n": "knows-one-example-only"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Three odd numbers in a row, such as 11, 13, 15, are all prime.",
+      "g": "s",
+      "e": {
+       "a": "misses-the-one-exception",
+       "n": "calls-a-rare-case-never"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A number with the digits of a prime turned round is prime.",
+      "g": "s",
+      "e": {
+       "a": "misses-the-one-exception",
+       "n": "calls-a-rare-case-never"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A factor of a prime number is 1 or the number itself.",
+      "g": "a",
+      "e": {
+       "s": "knows-one-example-only",
+       "n": "knows-one-example-only"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The difference of two odd prime numbers is even.",
+      "g": "a",
+      "e": {
+       "s": "knows-one-example-only",
+       "n": "knows-one-example-only"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A prime number ends in 0.",
+      "g": "n",
+      "e": {
+       "a": "knows-one-example-only",
+       "s": "knows-one-example-only"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A prime number larger than 5 ends in 5.",
+      "g": "n",
+      "e": {
+       "a": "knows-one-example-only",
+       "s": "knows-one-example-only"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A prime number larger than 10 has the last digit 1, 3, 7 or 9.",
+      "g": "a",
+      "e": {
+       "s": "knows-one-example-only",
+       "n": "knows-one-example-only"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A number is prime if 2, 3 and 5 do not go in.",
+      "g": "s",
+      "e": {
+       "a": "misses-the-one-exception",
+       "n": "calls-a-rare-case-never"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A prime number times 1 is prime.",
+      "g": "a",
+      "e": {
+       "s": "knows-one-example-only",
+       "n": "knows-one-example-only"
+      },
+      "w": "w30"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-sieve",
+   "can": "sieve",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 30,
+      "a": "3 starts at 9, 5 at 25; 7 would start at 49, so stop after 5",
+      "p": "2, 3, 5, 7, 11, 13, 17, 19, 23, 29"
+     },
+     {
+      "n": 50,
+      "a": "3 starts at 9, 5 at 25, 7 at 49; 11 would start at 121, so stop after 7",
+      "p": "2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47"
+     },
+     {
+      "n": 100,
+      "a": "3 starts at 9, 5 at 25, 7 at 49; 11 would start at 121, so stop after 7",
+      "p": "2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97"
+     }
+    ]
+   },
+   "materials": "paper with the numbers from 1 to {n} in rows of ten, colored pencils",
+   "setup": "cross out 1 together: it has only one factor | circle 2",
+   "ask": "say: now cross out all other multiples of 2 | circle the next number that is left and cross out its multiples, and go on | ask before each new round: which is the first number that this round crosses out for the first time? | ask: after which number can you stop? why? | answer: {a} | what is left: {p}",
+   "watch": [
+    {
+     "see": "sees that some numbers were crossed out before",
+     "means": "may see that 6 is a multiple of 2 and of 3",
+     "next": "ask: which number gets crossed out most often?"
+    },
+    {
+     "see": "crosses out the 2 or the 3 itself",
+     "means": "may forget that a number is its own first multiple, and here it stays",
+     "next": "circle it first, then start with the next one"
+    },
+    {
+     "see": "misses one when counting on",
+     "means": "easy to do",
+     "next": "look at the pattern the crosses make in the rows"
+    },
+    {
+     "see": "says why one can stop",
+     "means": "may see that a larger number needs a smaller partner",
+     "next": "ask: how far would you go for a chart up to 200? to 13"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "take-it-and-give-the-factors",
+   "can": "game",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 12,
+      "b": 11,
+      "w": "12 is the worst: you get 12, the other one 1, 2, 3, 4, 6, that is 16"
+     },
+     {
+      "n": 20,
+      "b": 19,
+      "w": "12 is the worst: you get 12, the other one 1, 2, 3, 4, 6, that is 16"
+     },
+     {
+      "n": 30,
+      "b": 29,
+      "w": "24 and 30 are the worst: with 24 the other one gets 1, 2, 3, 4, 6, 8, 12, that is 36; with 30 the other one gets 1, 2, 3, 5, 6, 10, 15, that is 42; both times 12 more than you"
+     }
+    ]
+   },
+   "materials": "paper with the numbers from 1 to {n}, two colors",
+   "setup": "the rules: one of you takes a number and gets that many points; the other one takes all its factors that are still free and gets those points; each number can be taken once | then you change roles | a number may be taken only if at least one of its other factors is still free",
+   "ask": "play one round | then ask: what is the best number to take first? why? | which is the worst? | answer: best is {b}, because it is prime and the other one gets only 1 point; {w}",
+   "watch": [
+    {
+     "see": "starts with a large prime",
+     "means": "may see what prime means in a game",
+     "next": "ask: why can you not do that a second time?"
+    },
+    {
+     "see": "always takes the largest number",
+     "means": "may not look at what the other one gets",
+     "next": "add up what the factors gave the other one"
+    },
+    {
+     "see": "overlooks a factor",
+     "means": "then it stays free, and may be taken later",
+     "next": "read the pairs together: 1 times, 2 times, 3 times"
+    },
+    {
+     "see": "plans two moves ahead",
+     "means": "thinks about factors and points together",
+     "next": "play again with a larger chart"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-ways-down",
+   "can": "tree",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 36,
+      "a": "4 × 9",
+      "b": "6 × 6",
+      "p": "2 × 2 × 3 × 3"
+     },
+     {
+      "n": 60,
+      "a": "6 × 10",
+      "b": "4 × 15",
+      "p": "2 × 2 × 3 × 5"
+     },
+     {
+      "n": 48,
+      "a": "6 × 8",
+      "b": "3 × 16",
+      "p": "2 × 2 × 2 × 2 × 3"
+     },
+     {
+      "n": 100,
+      "a": "10 × 10",
+      "b": "4 × 25",
+      "p": "2 × 2 × 5 × 5"
+     },
+     {
+      "n": 72,
+      "a": "8 × 9",
+      "b": "6 × 12",
+      "p": "2 × 2 × 2 × 3 × 3"
+     },
+     {
+      "n": 90,
+      "a": "9 × 10",
+      "b": "6 × 15",
+      "p": "2 × 3 × 3 × 5"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {n} at the top of the page twice",
+   "ask": "say: split {n} into two factors, on one side {a}, on the other side {b}. Go on splitting each number until only primes are left | ask: what do you see when you compare the two ends? | ask: would a third start end in the same way? try it | answer: both end in {p}, only in another order",
+   "watch": [
+    {
+     "see": "goes on until nothing can be split",
+     "means": "may see primes as the pieces that numbers are made of",
+     "next": "ask: why do we not write times 1?"
+    },
+    {
+     "see": "stops too early",
+     "means": "may take a number such as 9, 15 or 25 for prime",
+     "next": "ask: does 3 go in? does 5?"
+    },
+    {
+     "see": "gets two different ends",
+     "means": "one of them has a slip",
+     "next": "multiply each end together again"
+    },
+    {
+     "see": "says it must always be so",
+     "means": "it is, for every whole number above 1; showing why is harder",
+     "next": "try to find a number for which it fails"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "lists of factors; factor or multiple": "factors-and-multiples",
+  "the number 1 in the first game": "it fits neither group, so it comes in the third game and in the lesson"
+ },
+ "sources": [
+  "https://mrbartonmaths.com/prime-number-probing-questions/",
+  "https://www.doe.virginia.gov/home/showpublisheddocument/63727/638893730727430000 (summary only)"
+ ],
+ "lines": {
+  "prime": "Is this number prime or composite?",
+  "prime.p": "only 1 and the number itself go in",
+  "prime.c": "some other number goes in too",
+  "prime.w0": "2 has just two factors, 1 and 2; it is the only even prime",
+  "prime.w1": "only 1 and 3 go in",
+  "prime.w2": "only 1 and 5 go in; 2 leaves a rest",
+  "prime.w3": "only 1 and 7 go in; 2 leaves a rest",
+  "prime.w4": "only 1 and 11 go in; you need to try only 2, 3, and each leaves a rest",
+  "prime.w5": "only 1 and 13 go in; you need to try only 2, 3, and each leaves a rest",
+  "prime.w6": "only 1 and 17 go in; you need to try only 2, 3, and each leaves a rest",
+  "prime.w7": "only 1 and 19 go in; you need to try only 2, 3, and each leaves a rest",
+  "prime.w8": "only 1 and 23 go in; you need to try only 2, 3, and each leaves a rest",
+  "prime.w9": "only 1 and 29 go in; you need to try only 2, 3, 5, and each leaves a rest",
+  "prime.w10": "only 1 and 31 go in; you need to try only 2, 3, 5, and each leaves a rest",
+  "prime.w11": "only 1 and 37 go in; you need to try only 2, 3, 5, and each leaves a rest",
+  "prime.w12": "only 1 and 41 go in; you need to try only 2, 3, 5, and each leaves a rest",
+  "prime.w13": "only 1 and 43 go in; you need to try only 2, 3, 5, and each leaves a rest",
+  "prime.w14": "only 1 and 47 go in; you need to try only 2, 3, 5, and each leaves a rest",
+  "prime.w15": "only 1 and 53 go in; you need to try only 2, 3, 5, 7, and each leaves a rest",
+  "prime.w16": "only 1 and 59 go in; you need to try only 2, 3, 5, 7, and each leaves a rest",
+  "prime.w17": "only 1 and 61 go in; you need to try only 2, 3, 5, 7, and each leaves a rest",
+  "prime.w18": "only 1 and 67 go in; you need to try only 2, 3, 5, 7, and each leaves a rest",
+  "prime.w19": "only 1 and 71 go in; you need to try only 2, 3, 5, 7, and each leaves a rest",
+  "prime.w20": "only 1 and 73 go in; you need to try only 2, 3, 5, 7, and each leaves a rest",
+  "prime.w21": "only 1 and 79 go in; you need to try only 2, 3, 5, 7, and each leaves a rest",
+  "prime.w22": "only 1 and 83 go in; you need to try only 2, 3, 5, 7, and each leaves a rest",
+  "prime.w23": "only 1 and 89 go in; you need to try only 2, 3, 5, 7, and each leaves a rest",
+  "prime.w24": "only 1 and 97 go in; you need to try only 2, 3, 5, 7, and each leaves a rest",
+  "prime.w25": "3 × 3 = 9",
+  "prime.w26": "3 × 5 = 15",
+  "prime.w27": "3 × 7 = 21",
+  "prime.w28": "5 × 5 = 25",
+  "prime.w29": "3 × 9 = 27",
+  "prime.w30": "3 × 11 = 33",
+  "prime.w31": "5 × 7 = 35",
+  "prime.w32": "3 × 13 = 39",
+  "prime.w33": "3 × 15 = 45",
+  "prime.w34": "7 × 7 = 49",
+  "prime.w35": "3 × 17 = 51",
+  "prime.w36": "5 × 11 = 55",
+  "prime.w37": "3 × 19 = 57",
+  "prime.w38": "3 × 21 = 63",
+  "prime.w39": "5 × 13 = 65",
+  "prime.w40": "3 × 23 = 69",
+  "prime.w41": "3 × 25 = 75",
+  "prime.w42": "7 × 11 = 77",
+  "prime.w43": "3 × 27 = 81",
+  "prime.w44": "5 × 17 = 85",
+  "prime.w45": "3 × 29 = 87",
+  "prime.w46": "7 × 13 = 91",
+  "prime.w47": "3 × 31 = 93",
+  "prime.w48": "5 × 19 = 95",
+  "prime.w49": "3 × 33 = 99",
+  "prime.w50": "it is even: 2 × 2 = 4",
+  "prime.w51": "it is even: 2 × 7 = 14",
+  "prime.w52": "it is even: 2 × 13 = 26",
+  "prime.w53": "it is even: 2 × 17 = 34",
+  "prime.w54": "it is even: 2 × 19 = 38",
+  "prime.w55": "it is even: 2 × 23 = 46",
+  "prime.w56": "it is even: 2 × 29 = 58",
+  "prime.w57": "it is even: 2 × 31 = 62",
+  "prime.w58": "it is even: 2 × 37 = 74",
+  "prime.w59": "it is even: 2 × 41 = 82",
+  "prime.w60": "it is even: 2 × 43 = 86",
+  "prime.w61": "it is even: 2 × 47 = 94",
+  "proof.n51": "51 is not prime. Which number shows it?",
+  "proof.n51.why": "3 × 17 = 51; 51 ÷ 7 leaves 2; 51 ÷ 9 leaves 6",
+  "proof.n57": "57 is not prime. Which number shows it?",
+  "proof.n57.why": "3 × 19 = 57; 57 ÷ 2 leaves 1; 57 ÷ 7 leaves 1",
+  "proof.n87": "87 is not prime. Which number shows it?",
+  "proof.n87.why": "3 × 29 = 87; 87 ÷ 7 leaves 3; 87 ÷ 2 leaves 1",
+  "proof.n91": "91 is not prime. Which number shows it?",
+  "proof.n91.why": "13 × 7 = 91; 91 ÷ 17 leaves 6; 91 ÷ 11 leaves 3",
+  "proof.n93": "93 is not prime. Which number shows it?",
+  "proof.n93.why": "3 × 31 = 93; 93 ÷ 2 leaves 1; 93 ÷ 7 leaves 2",
+  "proof.n69": "69 is not prime. Which number shows it?",
+  "proof.n69.why": "3 × 23 = 69; 69 ÷ 7 leaves 6; 69 ÷ 2 leaves 1",
+  "proof.n39": "39 is not prime. Which number shows it?",
+  "proof.n39.why": "3 × 13 = 39; 39 ÷ 7 leaves 4; 39 ÷ 9 leaves 3",
+  "proof.n77": "77 is not prime. Which number shows it?",
+  "proof.n77.why": "11 × 7 = 77; 77 ÷ 9 leaves 5; 77 ÷ 13 leaves 12",
+  "proof.n49": "49 is not prime. Which number shows it?",
+  "proof.n49.why": "7 × 7 = 49; 49 ÷ 2 leaves 1; 49 ÷ 3 leaves 1",
+  "proof.n65": "65 is not prime. Which number shows it?",
+  "proof.n65.why": "13 × 5 = 65; 65 ÷ 17 leaves 14; 65 ÷ 11 leaves 10",
+  "proof.n85": "85 is not prime. Which number shows it?",
+  "proof.n85.why": "5 × 17 = 85; 85 ÷ 3 leaves 1; 85 ÷ 7 leaves 1",
+  "proof.n95": "95 is not prime. Which number shows it?",
+  "proof.n95.why": "5 × 19 = 95; 95 ÷ 2 leaves 1; 95 ÷ 3 leaves 2",
+  "proof.n63": "63 is not prime. Which number shows it?",
+  "proof.n63.why": "3 × 21 = 63; 63 ÷ 11 leaves 8; 63 ÷ 13 leaves 11",
+  "proof.n81": "81 is not prime. Which number shows it?",
+  "proof.n81.why": "9 × 9 = 81; 81 ÷ 7 leaves 4; 81 ÷ 11 leaves 4",
+  "proof.n99": "99 is not prime. Which number shows it?",
+  "proof.n99.why": "11 × 9 = 99; 99 ÷ 2 leaves 1; 99 ÷ 7 leaves 1",
+  "proof.n75": "75 is not prime. Which number shows it?",
+  "proof.n75.why": "5 × 15 = 75; 75 ÷ 7 leaves 5; 75 ÷ 9 leaves 3",
+  "proof.n111": "111 is not prime. Which number shows it?",
+  "proof.n111.why": "3 × 37 = 111; 111 ÷ 2 leaves 1; 111 ÷ 7 leaves 6",
+  "proof.n117": "117 is not prime. Which number shows it?",
+  "proof.n117.why": "13 × 9 = 117; 117 ÷ 7 leaves 5; 117 ÷ 11 leaves 7",
+  "proof.n119": "119 is not prime. Which number shows it?",
+  "proof.n119.why": "7 × 17 = 119; 119 ÷ 9 leaves 2; 119 ÷ 11 leaves 9",
+  "proof.n121": "121 is not prime. Which number shows it?",
+  "proof.n121.why": "11 × 11 = 121; 121 ÷ 9 leaves 4; 121 ÷ 13 leaves 4",
+  "proof.n123": "123 is not prime. Which number shows it?",
+  "proof.n123.why": "3 × 41 = 123; 123 ÷ 7 leaves 4; 123 ÷ 2 leaves 1",
+  "proof.n129": "129 is not prime. Which number shows it?",
+  "proof.n129.why": "3 × 43 = 129; 129 ÷ 7 leaves 3; 129 ÷ 9 leaves 3",
+  "proof.n133": "133 is not prime. Which number shows it?",
+  "proof.n133.why": "7 × 19 = 133; 133 ÷ 3 leaves 1; 133 ÷ 9 leaves 7",
+  "proof.n141": "141 is not prime. Which number shows it?",
+  "proof.n141.why": "3 × 47 = 141; 141 ÷ 7 leaves 1; 141 ÷ 2 leaves 1",
+  "proof.n143": "143 is not prime. Which number shows it?",
+  "proof.n143.why": "11 × 13 = 143; 143 ÷ 17 leaves 7; 143 ÷ 9 leaves 8",
+  "proof.n147": "147 is not prime. Which number shows it?",
+  "proof.n147.why": "7 × 21 = 147; 147 ÷ 2 leaves 1; 147 ÷ 9 leaves 3",
+  "proof.n153": "153 is not prime. Which number shows it?",
+  "proof.n153.why": "3 × 51 = 153; 153 ÷ 7 leaves 6; 153 ÷ 2 leaves 1",
+  "proof.n161": "161 is not prime. Which number shows it?",
+  "proof.n161.why": "7 × 23 = 161; 161 ÷ 9 leaves 8; 161 ÷ 11 leaves 7",
+  "proof.n169": "169 is not prime. Which number shows it?",
+  "proof.n169.why": "13 × 13 = 169; 169 ÷ 11 leaves 4; 169 ÷ 17 leaves 16",
+  "proof.n171": "171 is not prime. Which number shows it?",
+  "proof.n171.why": "9 × 19 = 171; 171 ÷ 2 leaves 1; 171 ÷ 7 leaves 3",
+  "proof.n177": "177 is not prime. Which number shows it?",
+  "proof.n177.why": "3 × 59 = 177; 177 ÷ 7 leaves 2; 177 ÷ 9 leaves 6",
+  "proof.n183": "183 is not prime. Which number shows it?",
+  "proof.n183.why": "3 × 61 = 183; 183 ÷ 2 leaves 1; 183 ÷ 7 leaves 1",
+  "asn": "Is it true always, sometimes or never?",
+  "asn.a": "there is a reason that holds for every one",
+  "asn.s": "one example fits and another does not",
+  "asn.n": "there is a reason why it can never be",
+  "asn.w0": "3 and 5 are odd, but 2 is prime and even",
+  "asn.w1": "7 is, but 9 is not",
+  "asn.w2": "2 goes into all of them",
+  "asn.w3": "2 goes in, and so does the prime; 2 × 2 = 4 is composite too",
+  "asn.w4": "3 + 5 = 8, but 2 + 3 = 5",
+  "asn.w5": "15 is, but 5 itself is prime",
+  "asn.w6": "5 goes in, and it is not the number itself",
+  "asn.w7": "7 and 17 are, but 27 is not",
+  "asn.w8": "that is what the word means",
+  "asn.w9": "4 has 1, 2 and 4, but 6 has four",
+  "asn.w10": "4 is, but 9 is not",
+  "asn.w11": "both primes go into the answer",
+  "asn.w12": "the number goes into it; and 1 × 1 = 1 is not prime either",
+  "asn.w13": "3 comes after 2, but after 5 comes 6",
+  "asn.w14": "3 + 2 = 5, but 7 + 2 = 9",
+  "asn.w15": "1 has only one factor, so it is neither prime nor composite",
+  "asn.w16": "1 has only one factor, so it is neither prime nor composite",
+  "asn.w17": "it has two factors, or it has more",
+  "asn.w18": "14 and 21 are, but 7 itself is prime",
+  "asn.w19": "2 and 3 go into all of them",
+  "asn.w20": "every number goes into itself once",
+  "asn.w21": "split it until nothing can be split: the pieces are prime",
+  "asn.w22": "3, 5, 7 are; one of the three is always a multiple of 3, so it works only there",
+  "asn.w23": "13 and 31 are, but 19 becomes 91 = 7 × 13",
+  "asn.w24": "a prime has only these two",
+  "asn.w25": "odd take away odd is even",
+  "asn.w26": "10 goes into each number that ends in 0",
+  "asn.w27": "5 goes into each number that ends in 5",
+  "asn.w28": "any other last digit means that 2 or 5 goes in",
+  "asn.w29": "7 and 11 are prime, but 49 and 91 are not",
+  "asn.w30": "times 1 changes nothing"
+ }
+}

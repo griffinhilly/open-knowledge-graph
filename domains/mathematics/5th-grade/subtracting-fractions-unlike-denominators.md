@@ -22,38 +22,47 @@ status: validated
 # Subtracting Fractions with Unlike Denominators
 
 ## Core Idea
-Subtracting fractions with unlike denominators follows the same process as adding them: find a common denominator, rewrite both fractions, then subtract the numerators. 3/4 - 1/3 = 9/12 - 4/12 = 5/12. When working with mixed numbers, students may also need to borrow from the whole number. For example, 5 1/6 - 2 1/2 = 5 1/6 - 2 3/6, which requires regrouping 5 1/6 as 4 7/6 before subtracting. This operation combines multiple skills: equivalent fractions, common denominators, and regrouping.
+Fractions with different bottom numbers have parts of different sizes, so you cannot take them away yet. First cut both into parts of the same size: 3/4 is 9/12 and 1/3 is 4/12. Then take the top numbers away: 9/12 − 4/12 = 5/12, and the bottom number stays. With mixed numbers you sometimes have to open one whole first.
 
 ## How It's Best Learned
-Practice subtraction of proper fractions with unlike denominators until fluent, then introduce mixed-number subtraction. Use estimation ("about how big should the answer be?") to check reasonableness. Visual models (fraction strips, number lines) help students see why borrowing is necessary when the fraction being subtracted is larger.
+1. Lay two paper strips of the same length under each other. Color 3/4 of one and 1/3 of the other. Look at the gap. About how large is it?
+2. Find small parts that fit both strips. These are twelfths.
+3. Write both in twelfths: 9/12 and 4/12. The gap is 5/12.
+4. Now try it without strips. Find a number that both bottom numbers divide, change both fractions and take away the top numbers.
+5. Try mixed numbers: 3 1/4 − 1 1/2. Make it 3 1/4 − 1 2/4. The 1/4 is too small, so open one whole: 2 5/4 − 1 2/4 = 1 3/4.
+6. Check by adding back.
+
+If you are stuck, compare each fraction with a half. Say if the answer is more or less than a half.
 
 ## Common Misconceptions
-- Subtracting numerators and denominators independently.
-- Forgetting to regroup when the fraction in the minuend is smaller than the fraction in the subtrahend.
-- Finding common denominators correctly but making arithmetic errors in the numerator subtraction.
+- You take top numbers from top numbers and bottom from bottom. 3/4 − 1/3 is not 2/1. That is 2, more than you started with.
+- You change the bottom number only. 3/4 − 1/3 is not 2/12. 3/4 is 9/12, so the top numbers change too.
+- You take the smaller fraction from the larger, whichever comes first. In 4 1/6 − 2 2/3 the 1/6 comes first, so open one whole.
+- You trade ten parts for one whole. One whole is 6/6 or 8/8, as many parts as the bottom number says.
+- You forget that you opened a whole. Write one less.
 
 ## Questions
 
 ```yaml
-- question: "A student calculates 3/4 − 1/3 by subtracting numerators and denominators separately: 3 − 1 = 2 and 4 − 3 = 1, getting an answer of 2/1 = 2. What is wrong with this approach?"
+- question: "Tim works out 3/4 − 1/3 like this: 3 − 1 = 2 and 4 − 3 = 1, so 2/1. What is wrong?"
   type: multiple-choice
   options:
-    - "Nothing — this is a valid shortcut when the answer is a whole number"
-    - "The student should have subtracted the denominators first, then the numerators"
-    - "Fractions with different denominators represent parts of different-sized wholes, so you can't subtract numerators and denominators directly"
-    - "The student used the wrong operation — you must always add fractions before subtracting"
-  answer: 2
-  explanation: "This is the most dangerous misconception in fraction arithmetic. Subtracting numerators and denominators separately treats the denominator like a separate number, but the denominator defines the size of each part. 3/4 means 3 parts where each part is 1/4 of a whole; 1/3 means 1 part where each part is 1/3 of a whole — these are different-sized pieces. You can only subtract when the pieces are the same size, which requires a common denominator. The 'shortcut' gives 2, but the correct answer is 5/12 — wildly different, and easily caught by estimation (3/4 is about 0.75, 1/3 is about 0.33, so the answer should be about 0.42)."
-
-- question: "When solving 5 1/6 − 2 3/6, a student tries to subtract 1/6 − 3/6 and gets a negative fraction. What should the student do instead?"
-  type: multiple-choice
-  options:
-    - "Change the sign and compute 3/6 − 1/6 = 2/6 instead"
-    - "Borrow 1 from the whole number 5, converting it to 6/6, and add it to the 1/6 to get 7/6 before subtracting"
-    - "Skip the fractional parts and just subtract the whole numbers: 5 − 2 = 3"
-    - "Multiply both fractions by 6 to clear the denominator"
+    - "Nothing; it is a quick way that always works"
+    - "Fourths and thirds are parts of different sizes"
+    - "He must take the bottom numbers away before the top ones"
+    - "He should have added, because the bottoms are different"
   answer: 1
-  explanation: "When the fraction in the minuend (1/6) is smaller than the fraction in the subtrahend (3/6), you can't subtract directly. You need to borrow 1 from the whole number 5. One whole = 6/6 (using the common denominator of 6). Add that borrowed 6/6 to the existing 1/6 to get 7/6. Now the problem is 4 7/6 − 2 3/6 = 2 4/6 = 2 2/3. This is exactly like borrowing in whole-number subtraction: you trade one of a larger unit for more of a smaller unit."
+  explanation: "The answer 2 is more than 3/4, so it cannot be right. Make like parts: 9/12 − 4/12 = 5/12."
+
+- question: "In 5 1/6 − 2 3/6 the first fraction is too small. What do you do?"
+  type: multiple-choice
+  options:
+    - "Turn it round and take 1/6 from 3/6"
+    - "Open one whole and write 5 1/6 as 4 7/6"
+    - "Leave the fractions out: 5 − 2 is 3"
+    - "Make 1/6 larger by writing 1/60 in its place"
+  answer: 1
+  explanation: "One whole is 6/6, and with 1/6 that makes 7/6. Then 4 7/6 − 2 3/6 is 2 4/6, or 2 2/3."
 
 - question: "To subtract 5/8 − 1/4, you should rewrite 1/4 as 2/8, then compute 5/8 − 2/8 = 3/8."
   type: true-false
@@ -73,10 +82,16 @@ Practice subtraction of proper fractions with unlike denominators until fluent, 
 
 ## Explainer
 
-You know how to subtract fractions that already have the same denominator — you just subtract the numerators. You also know how to find equivalent fractions and how to add fractions with unlike denominators. Subtracting fractions with unlike denominators is the same process as adding them, just with a minus sign at the end. The fractions must first be rewritten with a **common denominator** before you can operate on the numerators.
+The bottom number of a fraction, called the denominator, tells the size of the parts. The top number, called the numerator, tells how many parts you have.
 
-For 3/4 − 1/3, the denominators are 4 and 3. The smallest number both divide into evenly is 12 (the **least common denominator**). Rewrite each fraction with denominator 12: 3/4 = 9/12 (multiply numerator and denominator by 3), and 1/3 = 4/12 (multiply numerator and denominator by 4). Now the problem is 9/12 − 4/12 = 5/12. The denominator doesn't change; you only subtract the numerators. The fractions must represent parts of the same-sized whole before subtraction is meaningful.
+You can only take away parts of the same size. So first make the bottom numbers alike.
 
-The harder case is **mixed-number subtraction with regrouping**. Consider 5 1/6 − 2 1/2. First convert to a common denominator: 5 1/6 − 2 3/6. Now compare the fractional parts: 1/6 < 3/6, so you can't subtract directly. Borrow one whole from the 5 and convert it into 6/6, adding it to the 1/6 already there: 5 1/6 becomes 4 + 6/6 + 1/6 = 4 7/6. Now subtract: 4 7/6 − 2 3/6 = 2 4/6 = 2 2/3. This borrowing step is exactly like regrouping in whole-number subtraction — you trade one of a larger unit for more of a smaller unit.
+Here is an example: 3/4 − 1/3. Both fit into twelfths. 3/4 is 9/12 of the whole, and 1/3 is 4/12. Now take the top numbers away: 9/12 − 4/12 = 5/12 of the whole.
 
-The most important check is estimation. Before computing 7/8 − 2/5, ask: "7/8 is close to 1, and 2/5 is close to 1/2, so the answer should be close to 1/2." If you calculate 27/40, notice that 20/40 = 1/2, so 27/40 is a bit more than 1/2 — that's reasonable. Estimation catches the most common error: subtracting numerators and denominators independently (3/4 − 1/3 ≠ 2/1). That error produces a wildly large answer, and a quick estimate reveals it immediately.
+With mixed numbers you sometimes open one whole. In 5 1/6 − 2 1/2, write 1/2 as 3/6. The 1/6 is too small, so open one whole: 5 1/6 is 4 7/6. Then 4 7/6 − 2 3/6 = 2 4/6, which is 2 2/3 wholes.
+
+Guess before you work. In 7/8 − 2/5, the first is near 1 and the second is near a half. So the answer should be near a half. It is 35/40 − 16/40 = 19/40 of the whole, a little less than a half.
+
+If you take bottom numbers away too, you get 2/1 for 3/4 − 1/3. That is 2 wholes, more than you started with, so it cannot be right.
+
+To check, add your answer to the number you took away. You should get the first number back.

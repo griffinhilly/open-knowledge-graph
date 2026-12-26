@@ -1,0 +1,152 @@
+{
+ "title": "Subtracting fractions with different bottom numbers",
+ "intro": "Your child is learning that parts must be the same size before you can count them. Then only the top numbers are taken away.",
+ "errors": {
+  "takes-top-and-bottom-apart": {
+   "means": "Your child may see a fraction as two separate numbers.",
+   "next": "Ask, \"Can the answer be that large?\" Lay two strips side by side."
+  },
+  "changes-the-bottom-only": {
+   "means": "Your child may know the rule for the bottom, but not what happens to the parts.",
+   "next": "Ask, \"If you cut each part into 3, how many parts do you have now?\""
+  },
+  "other-sum": {
+   "means": "Your child may have read the sign wrongly, or may have just learned adding.",
+   "next": "Point to the sign and ask, \"More or less than before?\""
+  },
+  "smaller-from-larger": {
+   "means": "Your child may be avoiding the trade.",
+   "next": "The second fraction is larger, so open one whole."
+  },
+  "forgets-the-trade": {
+   "means": "Your child may forget that a whole was opened.",
+   "next": "Cross out the whole number when you trade and write one less."
+  },
+  "guesses-the-size": {
+   "means": "Your child may not be comparing with a half.",
+   "next": "Ask of each number, \"Is it near 0, near a half or near 1?\""
+  },
+  "doubts-a-right-one": {
+   "means": "Your child may be expecting a mistake.",
+   "next": "Write both with the same bottom number and check."
+  },
+  "believes-a-wrong-one": {
+   "means": "Your child may not be checking the size.",
+   "next": "Ask, \"Add it back. Do you get the first number?\""
+  },
+  "takes-one-slip-for-the-other": {
+   "means": "Your child may see that it is wrong, but not yet how.",
+   "next": "Try it together: take the bottom numbers apart. Does this answer come out?"
+  },
+  "trades-twice": {
+   "means": "Your child may have traded the same whole twice.",
+   "next": "Add back and ask, \"Do you get the first number?\""
+  },
+  "loses-the-old-part": {
+   "means": "Your child may be writing only the parts of the opened whole.",
+   "next": "Ask, \"How many parts did you have before you opened the whole? Put them together.\""
+  }
+ },
+ "tasks": {
+  "make-the-parts-alike": {
+   "title": "Make the parts alike",
+   "about": "This checks whether your child can take away fractions and mixed numbers with different bottom numbers."
+  },
+  "more-or-less-than-a-half": {
+   "title": "More or less than a half?",
+   "about": "This checks whether your child can judge whether the difference is more or less than a half."
+  },
+  "how-did-this-come-about": {
+   "title": "How did this come about?",
+   "about": "This checks whether your child can see how a wrong answer came about."
+  },
+  "two-strips-one-gap": {
+   "title": "Two strips, one gap",
+   "materials": "Two paper strips, each 24 cm long, a ruler and a crayon.",
+   "setup": "Your child colors {a} of one strip and {b} of the other, starting at the left end. Lay one under the other.",
+   "say": "Ask, \"Where is the difference? About how large is it?\" Say, \"Give it a name. Into which small parts can we cut both strips, so that both marks lie on a line?\" Your child draws these parts on both strips and counts. Answer: {g}, so the gap is {x}. Ask, \"Why could you not count before?\"",
+   "watch": [
+    {
+     "see": "Finds a part that fits both marks.",
+     "means": "Your child sees what a common bottom number is for.",
+     "next": "Ask, \"Is there an even smaller part that would do?\""
+    },
+    {
+     "see": "Counts parts of different sizes.",
+     "means": "Your child may think that a part is a part.",
+     "next": "Lay one part of each strip side by side and ask, \"Are they alike?\""
+    },
+    {
+     "see": "Finds that the marks do not quite meet the lines.",
+     "means": "Folding and drawing are never exact.",
+     "next": "Measure with the ruler, since the strip is 24 cm."
+    }
+   ]
+  },
+  "open-one-whole": {
+   "title": "Open one whole",
+   "materials": "Paper and a pencil.",
+   "setup": "Your child draws {a} as pies or bars, with wholes and a part.",
+   "say": "Say, \"Now {b} get eaten.\" First ask, \"About how much is left?\" Your child cuts the drawing where needed and crosses out what is gone. Ask, \"What did you have to do before you could take the part away?\" Answer: {n}, since {h}. Then your child writes the same in numbers.",
+   "watch": [
+    {
+     "see": "Opens one whole and cuts it into parts.",
+     "means": "Your child has the idea of the trade.",
+     "next": "Ask, \"How is that like trading a ten?\""
+    },
+    {
+     "see": "Takes the smaller fraction from the larger one.",
+     "means": "Your child may be turning the sum round.",
+     "next": "Show on the drawing which part belongs to which number."
+    },
+    {
+     "see": "Takes ten parts for one whole.",
+     "means": "Your child may be thinking of trading a ten.",
+     "next": "Ask, \"How many of these parts make one whole?\""
+    },
+    {
+     "see": "Crosses out right, but writes it wrong.",
+     "means": "The picture is ahead of the numbers.",
+     "next": "Write under each step of the drawing what happened."
+    }
+   ]
+  },
+  "how-much-more": {
+   "title": "How much more?",
+   "materials": "Paper and a pencil.",
+   "setup": "Read this aloud: {q}",
+   "say": "Ask, \"Which number is larger? How do you know?\" Then ask, \"About how large is the difference: tiny, about a half, or about a whole?\" Your child works it out, with a drawing if that helps. Answer: {a}. Ask, \"Add it back. Do you get the larger number?\"",
+   "watch": [
+    {
+     "see": "Checks by adding back.",
+     "means": "That is a safe check.",
+     "next": "Ask, \"Could you have started with adding? How much is missing up to the larger one?\""
+    },
+    {
+     "see": "Takes the first number minus the second without looking.",
+     "means": "Here it works, but not always.",
+     "next": "Ask, \"Which one is larger?\""
+    },
+    {
+     "see": "Gives no unit.",
+     "means": "Then nobody knows of what.",
+     "next": "Ask, \"That much of what?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "less.less": "What is the answer? Tap one. Then tap the check mark.",
+  "less.less.why": "Cut both into parts of the same size, so the bottom numbers are alike. Then take the top numbers away.",
+  "less.trade": "What is the answer? Tap one. Then tap the check mark.",
+  "less.trade.why": "Make the bottom numbers alike. The first fraction is too small, so trade one whole for parts. Then take away.",
+  "half": "Do not work it out if you do not have to. How large is the difference? Tap one. Then tap the check mark.",
+  "half.lo": "Compare with a half. The gap between the two is smaller than that.",
+  "half.half": "Write both with the same bottom number. The gap is exactly a half.",
+  "half.hi": "Compare with a half. The gap between the two is larger than that.",
+  "how": "How did somebody get this answer? Tap one. Then tap the check mark.",
+  "how.ok": "Make like parts first, then take away the top numbers. That is right.",
+  "how.apart": "The bottom numbers were taken away too, as if a fraction were two separate numbers.",
+  "how.bottom": "The bottom number is new, but the top numbers are the old ones. More parts means more of them to count."
+ }
+}

@@ -23,80 +23,77 @@ status: validated
 # Narrative Writing - Early
 
 ## Core Idea
-Narrative writing tells a story with a sequence of events, characters, and a beginning, middle, and end. Young writers move from retelling stories to creating original narratives. Early narrative writing focuses on clear sequence (First, then, next, finally), simple story structure (What happened? How did it end?), and sensory details. Children write about personal experiences first (what I did today, a special memory) before inventing fictional narratives.
+A narrative is a story. It tells what happened, to somebody, one thing after the other. Often somebody wants something or something goes wrong, they do something about it, and then we see how it turns out. Words such as then, meanwhile and at last help the reader to follow. Your story may be true or made up.
 
 ## How It's Best Learned
-Start with personal narratives about familiar experiences. Provide graphic organizers showing story structure (beginning-middle-end or problem-solution). Model writing narratives with thinking aloud. Use story sequence cards to show order. Have children draw stories before writing them. Use mentor texts — published narratives for children that show story structure. Provide word banks of sequence words (first, then, next, finally, after, before). Celebrate narratives through sharing and reading aloud.
+Think of somebody: a person, an animal or a thing that can talk. Made up is fine, and you never have to write about your own life. Give them a wish or a trouble. Fold a sheet into three parts. Draw or note how it begins, what they do about the trouble and how it turns out.
+
+Tell it aloud to somebody. Then write it, type it, record it or let somebody write down what you say. Read it to a listener and ask: where did you get lost? Mend that place. Then try it with one sentence more at the hardest moment. What could one see, hear or feel there?
+
+If you are stuck, ask: so what did they do then?
+
+Saying it to somebody who writes, typing, speaking into a recorder, signing or drawing all count. Spelling and handwriting are looked at another day.
 
 ## Common Misconceptions
-- Thinking narratives must be long or complex — a simple sequence of events with a beginning and end is an effective narrative.
-- Assuming children will naturally write organized narratives — explicit instruction in story structure is necessary.
+- A good story is long. Four sentences can be a whole story, if something happens and it turns out some way.
+- And then, and then, and then makes a story. Ask: does one thing lead to the next? Try so, but and because.
+- It must have happened to me. You may make up everything.
+- The reader knows what I know. They were not there: who is he? How did it get onto the roof?
+- I must write it down at once. Many writers draw it or tell it first.
 
 ## Questions
 
 ```yaml
-- question: "Which writing sample is a narrative?"
+- question: "Which of these is a narrative?"
   type: multiple-choice
   options:
-    - "'Dogs are animals that have four legs and fur. They are good pets.'"
-    - "'I think cats are better than dogs because they are quieter and cleaner.'"
-    - "'Yesterday, I went to the park. First, I went down the slide. Then, I played tag with my friends. Finally, we got ice cream.'"
-    - "'How to make a sandwich: Get bread, put peanut butter on it, and eat it.'"
+    - "Dogs have four legs and fur, and many of them bark at strangers."
+    - "Cats are better than dogs, because they are quieter and cleaner."
+    - "Mia lost a glove. She followed her steps back and found it on a snowman."
+    - "Take two slices of bread, spread something on one, and press them together."
   answer: 2
-  explanation: "A narrative tells a story with a sequence of events. The third option is a narrative — it describes what happened in sequence (went to park, went down slide, played tag, got ice cream). The first is informational, the second is opinion, and the fourth is procedural. A narrative is distinguished by having characters/people and events in sequence."
+  explanation: "It tells what happened to somebody, one thing after the other. The one about dogs gives facts, the one about cats gives an opinion, and the one about bread tells how to do something."
 
-- question: "A child writes 'One day I found a bug. It was big. I put it in a jar. Then I let it go.' Does this narrative have a clear structure?"
+- question: "Is this a whole story? One day I found a bug. It was on its back. I held out a leaf. It climbed up and flew off."
   type: multiple-choice
   options:
-    - "No — it needs more details and description"
-    - "Yes — it has a beginning (found a bug), middle (put it in jar), and end (let it go) with clear sequence"
-    - "No — it's too short to be a real narrative"
-    - "No — it doesn't have a problem to solve"
+    - "No, for it is too short"
+    - "Yes: it begins, something is wrong, and it turns out"
+    - "No, for nobody speaks in it, and a story needs people who talk"
+    - "No, for it never says what kind of bug it was"
   answer: 1
-  explanation: "This narrative has clear structure: a beginning (finding the bug), middle action (putting it in a jar), and end (releasing it). Sequence is shown through 'then.' It's complete and effective, even though it's short. Good narratives aren't distinguished by length but by having clear sequence and organization."
+  explanation: "The bug is on its back, the leaf helps, and the bug flies off. One thing leads to the next. It could be longer, but it does not have to be."
 
-- question: "For young writers learning narrative, starting with personal narratives (true stories about their own experiences) is less effective than asking them to invent fictional stories."
+- question: "You can only write a good story about something that really happened to you."
   type: true-false
   answer: false
-  explanation: "Personal narratives are excellent starting points. Children have rich sensory and emotional experience with their own stories, making them easier to tell and remember. Once children are comfortable with personal narrative, they can move to invented fiction. Sequencing instruction from easy to harder (personal to invented) is developmentally wise."
+  explanation: "A story may be true or made up. Your own days can be easy to remember, and made-up ones leave you free. You choose, and you never have to write about something private."
 
-- question: "Sequence words (first, then, next, finally) are important in narrative writing because they help the reader follow the order of events."
+- question: "Words such as then, meanwhile or the next day can help a reader."
   type: true-false
   answer: true
-  explanation: "Sequence words are called transition words, and they guide the reader through the order of events. Without them, events can seem disconnected. With clear sequence words, the reader easily follows what happened first, second, and last. Teaching sequence words explicitly helps children write clearer narratives."
+  explanation: "They show when something happens. Use one where the reader could get lost, not in each sentence."
 
-- question: "Explain why having children draw their story before writing it can support the development of clear narrative structure."
+- question: "How can it help to draw or tell your story before you write it?"
   type: short-answer
-  answer: "Drawing the story helps children visualize the sequence of events and organize the narrative before translating it into words. The picture serves as a visual scaffold for the written story. Children see the beginning-middle-end structure visually, which helps them remember and communicate the sequence in words. Drawing also reduces anxiety — some children are more confident drawing than writing initially."
-  explanation: "Multimodal scaffolding (combining visual and written communication) supports diverse learners. Drawing helps children organize their thinking before writing, leading to clearer, more organized narratives."
+  answer: "You see the order and notice what is missing while it is still easy to change. When you write, you can think about the words."
+  explanation: "Any answer that says something of this kind is right. Some writers plan on paper, some in their head, and some start and change it later."
 ```
 
 ## Explainer
 
-You've learned to **retell** stories — to recall and communicate narrative sequences that someone else has written or told you. Now you're ready to **write** your own narratives — original or personal stories that you tell through writing. Narrative writing is storytelling in written form.
+A narrative is a story. It may be true or made up.
 
-A narrative has key elements:
-- **Characters**: The people (or animals) in the story
-- **Setting**: When and where the story happens
-- **Sequence of events**: What happens, in order
-- **Beginning, middle, and end**: A clear structure
+Most stories have somebody: a person, an animal or a thing that acts. They have a place and a time, a wish or a trouble, what somebody does, and how it turns out.
 
-Here's an example of a simple narrative suitable for young writers: "My birthday was fun. First, my friends came to my house. Then we played games and ate pizza. Next, we had cake with candles. Finally, we opened presents. It was the best day."
+Here is one. The town clock stopped at noon. Old Ada climbed the stairs. A sparrow had built a nest on the big wheel. Ada painted a sign: Noon until the chicks can fly. For three weeks everybody had a very long lunch.
 
-This narrative has:
-- Character: "My friends and I" (implied)
-- Setting: "My house" and "my birthday"
-- Sequence: clearly marked with "first," "then," "next," "finally"
-- Clear structure: a beginning (friends arrive), middle (activities), and end (best day)
+Look at it. Who is in it? Where are we? What is the trouble? What does she do? How does it turn out? Each step comes from the one before.
 
-The developmental progression is important. Young children typically start with **personal narratives** — true stories from their own experience. A child writes about going to the park, her birthday, losing a tooth, or a trip to the store. These personal narratives draw on real experience and sensory memory, making them easier to write than invented stories. As children develop, they move to **realistic fiction** (invented but plausible stories) and eventually to **fantasy** (invented magical stories).
+Now compare this. We went to the park. Then we ate. Then we went home. Everything is in order, but nothing leads to anything. Ask: did somebody want something? Did something go wrong?
 
-Scaffolds support narrative writing:
-- **Graphic organizers**: Visual charts showing beginning-middle-end or problem-solution structure
-- **Story sequence cards**: Pictures showing the sequence, which the child uses as reference
-- **Sentence frames**: "First, ___. Then, ___. Finally, ___."
-- **Mentor texts**: Published stories that model narrative structure
+Time words help: then, meanwhile, the next day, at last. Use one where the reader could get lost, not in every sentence.
 
-Why teach narrative writing? Because storytelling is fundamental to how humans communicate. We tell stories to explain ourselves, to entertain, to preserve memories, to persuade. A child who can tell and write a coherent story has a crucial communication skill. Narrative writing also builds **imagination** and **organization**. Creating a story from scratch requires imagining scenarios and characters, then organizing events logically. These cognitive skills transfer to all writing and thinking.
+Read your story to somebody who was not there. Where they ask, there is a hole.
 
-The key teaching moment: model writing narratives yourself, thinking aloud about story structure and sequence. Share student narratives. Celebrate attempts and growth. With practice and encouragement, young writers develop increasing confidence and skill in telling stories through writing.
+Short is fine. Drawing it, telling it, typing it or saying it to somebody who writes is writing a story, too.

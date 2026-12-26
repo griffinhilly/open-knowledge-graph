@@ -1,0 +1,800 @@
+{
+ "topic": "absorbency-of-materials",
+ "understand": {
+  "what": "absorbent stuff pulls liquid into the tiny gaps between its fibers or grains and holds it there",
+  "gone": "the water is not gone: the wet thing is heavier by just that much, and squeezing or drying gives the water back",
+  "two": "how fast it soaks and how much it holds are two different things",
+  "thick": "thick does not mean absorbent: a thick plastic board takes in nothing",
+  "cloth": "cloth differs: cotton takes in much water, polyester little; a wax or plastic coat stops it",
+  "words": "waterproof: no water gets through; not absorbent: no water goes in; a brick can be neither",
+  "fair": "a fair test uses equal pieces, equal drops and equal time"
+ },
+ "can": {
+  "drop": {
+   "claim": "recognize",
+   "does": "predicts whether a drop soaks in or stays on top"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "says where the water is, and reads a soaking test"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "runs a fair soaking test and compares it with the bet"
+  },
+  "climb": {
+   "claim": "explain",
+   "does": "watches water creep up and says why"
+  },
+  "weigh": {
+   "claim": "explain",
+   "does": "shows with a scale that the water is still there"
+  }
+ },
+ "errors": {
+  "other-guess": {
+   "looks": "picks an answer that does not fit the story",
+   "suggests": "may be a guess, or a word that is new",
+   "next": "ask: which words in the story helped you?"
+  },
+  "soft-means-soaks": {
+   "looks": "says it soaks in, though it has no open gaps",
+   "suggests": "many absorbent things are soft, so soft or cloth-like looks absorbent",
+   "next": "ask: is there a gap the water could go into, or a coat over it?"
+  },
+  "hard-means-dry": {
+   "looks": "says the drop stays on top, though the thing has tiny gaps",
+   "suggests": "hard things look closed",
+   "next": "ask: what does a chalk stick look like after rain?"
+  },
+  "water-is-gone": {
+   "looks": "says the water has disappeared or been used up",
+   "suggests": "it cannot be seen any more",
+   "next": "weigh a sponge dry and wet"
+  },
+  "thick-is-best": {
+   "looks": "goes by how thick or big it is",
+   "suggests": "thick towels are good ones",
+   "next": "ask: and a thick plastic board?"
+  },
+  "unfair-test": {
+   "looks": "trusts a test in which two things changed",
+   "suggests": "looks only at the winner",
+   "next": "ask: what was not the same for both?"
+  },
+  "mixes-the-words": {
+   "looks": "mixes up soaking in, going through and repelling",
+   "suggests": "the words are close",
+   "next": "ask: does it go in, does it go through, or does it run off?"
+  }
+ },
+ "lines": {
+  "drop": "one drop of water falls on it; a minute later, what do you see?",
+  "drop.s": "the drop is pulled into tiny gaps between fibers or grains",
+  "drop.k": "there is no open gap for the water to go into",
+  "drop.r1": "chalk is hard and still full of tiny holes",
+  "drop.r2": "cardboard is pressed fibers with gaps between them",
+  "drop.r3": "baked clay without glaze is hard, and full of tiny holes",
+  "drop.r4": "the water goes into the gaps between the grains",
+  "drop.r5": "the water runs into the gaps between the grains, and then the sugar begins to dissolve",
+  "drop.r6": "the cloth has a coat that water runs off",
+  "drop.r7": "the paper is covered with wax, so the water cannot reach its fibers",
+  "drop.r8": "rubber is soft, but it has no open gaps",
+  "drop.r9": "it is thick, and there is no gap to go into",
+  "drop.r10": "the glaze is a layer like glass; it closes the holes in the clay",
+  "drop.r11": "an apple has a thin coat of wax",
+  "drop.r12": "rubber is soft, but it has no open gaps",
+  "drop.r13": "the cloth has a coat that water runs off",
+  "drop.r14": "the tiny parts of the feather lie so close that a drop does not get in",
+  "drop.r15": "it is soft, but it has no open gaps",
+  "soak.weigh": "how much does the wet sponge weigh?",
+  "soak.weigh.why": "the water is inside the sponge, and it still weighs 50 grams",
+  "soak.squeeze": "what runs out?",
+  "soak.squeeze.why": "the cloth only held the water in its gaps",
+  "soak.line": "where is the water now?",
+  "soak.line.why": "it went into the air as a gas that nobody can see",
+  "soak.climb": "why?",
+  "soak.climb.why": "water clings to the fibers and creeps from gap to gap, also upward",
+  "soak.unfair": "what is wrong with the test?",
+  "soak.unfair.why": "for a fair test both get equally many drops",
+  "soak.unfair2": "what should he change?",
+  "soak.unfair2.why": "a bigger sheet has more gaps, so size decided and not the brand",
+  "soak.fast": "which one holds more?",
+  "soak.fast.why": "fast and much are two things: A is quicker, B holds more",
+  "soak.thick": "which one helps you?",
+  "soak.thick.why": "what counts is gaps for the water, not how thick it is",
+  "soak.coat": "what do you see?",
+  "soak.coat.why": "the wax lies over the fibers and shuts the gaps",
+  "soak.shirt": "which one will be heavier with sweat?",
+  "soak.shirt.why": "cotton takes in far more water than polyester does",
+  "soak.coat2": "what happens?",
+  "soak.coat2.why": "cotton soaks up rain; thick cotton only takes longer and holds more",
+  "soak.pot": "what does that show?",
+  "soak.pot.why": "the clay has tiny holes, so water goes in and some of it goes through",
+  "soak.full": "what now?",
+  "soak.full.why": "its gaps are full; wringing makes room again",
+  "soak.choose": "what should the bag be made of?",
+  "soak.choose.why": "here nothing should soak in or go through",
+  "soak.diaper": "what are the two layers for?",
+  "soak.diaper.why": "the middle soaks up; the outer layer lets nothing through",
+  "soak.brick": "What is true of this brick?",
+  "soak.brick.why": "Hard things can have open gaps too.",
+  "soak.board": "What happens?",
+  "soak.board.why": "Paint closes the gaps in the wood.",
+  "soak.tent": "Which words fit the cloth?",
+  "soak.tent.why": "No water goes in, and no water gets through.",
+  "soak.mop": "What is in the bucket?",
+  "soak.mop.why": "The mop only held the water. A little of it stays in the mop.",
+  "soak.same": "What must be the same for both?",
+  "soak.same.why": "When only the paper differs, the paper decides.",
+  "soak.bath": "What are the 50 grams?",
+  "soak.bath.why": "The water is in the towel now, and it still weighs something.",
+  "soak.two": "How many drops can they hold?",
+  "soak.two.why": "More gaps of the same kind hold more water.",
+  "soak.pot2": "How did the water get up there?",
+  "soak.pot2.why": "Water creeps from gap to gap, also upward.",
+  "soak.plate": "Which one works?",
+  "soak.plate.why": "Soft is not enough. There must be gaps for the water."
+ },
+ "tasks": [
+  {
+   "id": "soak-or-stay",
+   "can": "drop",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "drop",
+    "groups": {
+     "s": "it has soaked in",
+     "k": "it sits on top"
+    },
+    "items": [
+     {
+      "t": "A paper towel",
+      "g": "s",
+      "e": {
+       "k": "hard-means-dry"
+      }
+     },
+     {
+      "t": "A clean cotton T-shirt",
+      "g": "s",
+      "e": {
+       "k": "hard-means-dry"
+      }
+     },
+     {
+      "t": "A page of newspaper",
+      "g": "s",
+      "e": {
+       "k": "hard-means-dry"
+      }
+     },
+     {
+      "t": "A stick of chalk",
+      "g": "s",
+      "e": {
+       "k": "hard-means-dry"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A slice of bread",
+      "g": "s",
+      "e": {
+       "k": "hard-means-dry"
+      }
+     },
+     {
+      "t": "A bath towel made of cotton",
+      "g": "s",
+      "e": {
+       "k": "hard-means-dry"
+      }
+     },
+     {
+      "t": "A brown cardboard box",
+      "g": "s",
+      "e": {
+       "k": "hard-means-dry"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A clay flowerpot with no paint or glaze",
+      "g": "s",
+      "e": {
+       "k": "hard-means-dry"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A coffee filter",
+      "g": "s",
+      "e": {
+       "k": "hard-means-dry"
+      }
+     },
+     {
+      "t": "A paper napkin",
+      "g": "s",
+      "e": {
+       "k": "hard-means-dry"
+      }
+     },
+     {
+      "t": "A pile of dry sand",
+      "g": "s",
+      "e": {
+       "k": "hard-means-dry"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A cotton sock",
+      "g": "s",
+      "e": {
+       "k": "hard-means-dry"
+      }
+     },
+     {
+      "t": "A sheet of toilet paper",
+      "g": "s",
+      "e": {
+       "k": "hard-means-dry"
+      }
+     },
+     {
+      "t": "A sugar cube",
+      "g": "s",
+      "e": {
+       "k": "hard-means-dry"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A pair of cotton jeans",
+      "g": "s",
+      "e": {
+       "k": "hard-means-dry"
+      }
+     },
+     {
+      "t": "A cardboard egg box",
+      "g": "s",
+      "e": {
+       "k": "hard-means-dry"
+      }
+     },
+     {
+      "t": "A cotton bandage",
+      "g": "s",
+      "e": {
+       "k": "hard-means-dry"
+      }
+     },
+     {
+      "t": "A sheet of kitchen foil",
+      "g": "k",
+      "e": {
+       "s": "soft-means-soaks"
+      }
+     },
+     {
+      "t": "The plastic lid of a box",
+      "g": "k",
+      "e": {
+       "s": "soft-means-soaks"
+      }
+     },
+     {
+      "t": "A window pane",
+      "g": "k",
+      "e": {
+       "s": "soft-means-soaks"
+      }
+     },
+     {
+      "t": "A rubber boot",
+      "g": "k",
+      "e": {
+       "s": "soft-means-soaks"
+      }
+     },
+     {
+      "t": "The cloth of an umbrella",
+      "g": "k",
+      "e": {
+       "s": "soft-means-soaks"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A sheet of wax paper",
+      "g": "k",
+      "e": {
+       "s": "soft-means-soaks"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A soft rubber ball",
+      "g": "k",
+      "e": {
+       "s": "soft-means-soaks"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A thick plastic cutting board",
+      "g": "k",
+      "e": {
+       "s": "soft-means-soaks"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A candle",
+      "g": "k",
+      "e": {
+       "s": "soft-means-soaks"
+      }
+     },
+     {
+      "t": "A steel spoon",
+      "g": "k",
+      "e": {
+       "s": "soft-means-soaks"
+      }
+     },
+     {
+      "t": "A shiny glazed plate",
+      "g": "k",
+      "e": {
+       "s": "soft-means-soaks"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The skin of an apple",
+      "g": "k",
+      "e": {
+       "s": "soft-means-soaks"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A balloon",
+      "g": "k",
+      "e": {
+       "s": "soft-means-soaks"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The outer cloth of a raincoat",
+      "g": "k",
+      "e": {
+       "s": "soft-means-soaks"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A clean car door",
+      "g": "k",
+      "e": {
+       "s": "soft-means-soaks"
+      }
+     },
+     {
+      "t": "A duck feather that lies on the grass",
+      "g": "k",
+      "e": {
+       "s": "soft-means-soaks"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A soft plastic bag",
+      "g": "k",
+      "e": {
+       "s": "soft-means-soaks"
+      },
+      "w": "r15"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "where-does-the-water-go",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "soak",
+    "items": [
+     {
+      "id": "weigh",
+      "show": "A dry sponge weighs 10 grams. It soaks up 50 grams of water.",
+      "a": "60 grams",
+      "no": {
+       "10 grams": "water-is-gone",
+       "50 grams": "other-guess"
+      }
+     },
+     {
+      "id": "squeeze",
+      "show": "A cloth soaked up a puddle. You wring it out over the sink.",
+      "a": "The water from the puddle",
+      "no": {
+       "New water that the cloth has made": "water-is-gone",
+       "Nothing, since the puddle is gone": "water-is-gone",
+       "Only air": "other-guess"
+      }
+     },
+     {
+      "id": "line",
+      "show": "A wet towel hangs on a line. In the evening it is dry.",
+      "a": "In the air",
+      "no": {
+       "Used up by the towel": "water-is-gone",
+       "Still deep in the towel": "other-guess",
+       "In the rope": "other-guess"
+      }
+     },
+     {
+      "id": "climb",
+      "show": "Only the tip of a paper strip hangs in water. After a while the strip is wet higher up.",
+      "a": "Tiny gaps in the paper pull water up.",
+      "no": {
+       "Air in the room has made the paper wet.": "other-guess",
+       "Paper is lighter than water, so water climbs.": "other-guess",
+       "The paper is sticky.": "other-guess"
+      }
+     },
+     {
+      "id": "unfair",
+      "show": "Mia puts 5 drops on felt and 20 drops on paper. The paper drips first. She says: felt is better.",
+      "a": "The paper got more drops.",
+      "no": {
+       "Felt and paper cannot be compared.": "unfair-test",
+       "Nothing, the paper really did drip first.": "unfair-test",
+       "Felt was too thick.": "other-guess"
+      }
+     },
+     {
+      "id": "unfair2",
+      "show": "Ben tests a big sheet of brand A and a small sheet of brand B. The big one holds more.",
+      "a": "Cut both to one size",
+      "no": {
+       "Use more water on the small sheet": "unfair-test",
+       "Buy a third brand and test it as well": "unfair-test",
+       "Use warmer water": "other-guess"
+      }
+     },
+     {
+      "id": "fast",
+      "show": "Towel A is wet through after 5 seconds and holds 20 grams. Towel B needs 15 seconds and holds 40 grams.",
+      "a": "Towel B",
+      "no": {
+       "Towel A, as it is so quick": "mixes-the-words",
+       "Both hold the same": "other-guess"
+      }
+     },
+     {
+      "id": "thick",
+      "show": "A thick board of plastic and a thin paper napkin lie on the table. You spill water.",
+      "a": "The napkin",
+      "no": {
+       "The board, as it is thicker": "thick-is-best",
+       "Neither of the two": "other-guess"
+      }
+     },
+     {
+      "id": "coat",
+      "show": "You rub a wax crayon over one half of a paper. Then you drip water on both halves.",
+      "a": "It soaks in where there is no wax.",
+      "no": {
+       "It soaks in most where the wax is.": "mixes-the-words",
+       "It soaks in everywhere, as it is all paper.": "soft-means-soaks"
+      }
+     },
+     {
+      "id": "shirt",
+      "show": "A sports shirt is made of polyester. A cotton shirt gets just as sweaty.",
+      "a": "The cotton one",
+      "no": {
+       "The polyester one": "mixes-the-words",
+       "Neither, sweat has no weight": "water-is-gone"
+      }
+     },
+     {
+      "id": "coat2",
+      "show": "Somebody wears a coat of thick cotton with no other layer in long, heavy rain.",
+      "a": "It gets wet and heavy.",
+      "no": {
+       "It stays dry inside, as it is thick.": "thick-is-best",
+       "The rain rolls off the cotton threads.": "mixes-the-words",
+       "It gets lighter.": "other-guess"
+      }
+     },
+     {
+      "id": "pot",
+      "show": "Water stands in a clay pot with no glaze. The next day the outside feels damp.",
+      "a": "Water can creep through this clay.",
+      "no": {
+       "The pot is waterproof but not absorbent.": "mixes-the-words",
+       "Clay turns into water when it is left alone.": "other-guess"
+      }
+     },
+     {
+      "id": "full",
+      "show": "A sponge is so full that it drips. You put it on another spill.",
+      "a": "Wring it out before you go on",
+      "no": {
+       "Press harder, there is always more room": "water-is-gone",
+       "Wait, as the water in it will vanish soon": "water-is-gone",
+       "Turn it over": "other-guess"
+      }
+     },
+     {
+      "id": "choose",
+      "show": "You want to make a lunch bag that keeps a leaking peach from wetting your books.",
+      "a": "Coated cloth",
+      "no": {
+       "Thick cotton cloth": "thick-is-best",
+       "Three layers of newspaper": "soft-means-soaks",
+       "Thin paper": "other-guess"
+      }
+     },
+     {
+      "id": "diaper",
+      "show": "A baby diaper has a soft middle and a thin plastic layer outside.",
+      "a": "One holds, one keeps it in.",
+      "no": {
+       "Both of them soak up as much as they can.": "mixes-the-words",
+       "Both of them only make the diaper look nice.": "other-guess"
+      }
+     },
+     {
+      "id": "brick",
+      "show": "Two drops fall on a dry brick with no paint. A minute later they have gone in.",
+      "a": "It is hard, and it has tiny holes.",
+      "no": {
+       "It must be soft inside.": "soft-means-soaks",
+       "It has a coat of wax.": "other-guess"
+      }
+     },
+     {
+      "id": "board",
+      "show": "A wooden board is painted on one side only. The same rain falls on both sides.",
+      "a": "The bare side soaks up more water.",
+      "no": {
+       "Both sides stay dry.": "hard-means-dry",
+       "The painted side soaks more.": "mixes-the-words"
+      }
+     },
+     {
+      "id": "tent",
+      "show": "The cloth of a tent has a coat. Rain runs off, and nothing gets through.",
+      "a": "Waterproof, and it soaks up nothing",
+      "no": {
+       "Absorbent and waterproof": "mixes-the-words",
+       "Absorbent, as it is cloth": "soft-means-soaks"
+      }
+     },
+     {
+      "id": "mop",
+      "show": "A mop has soaked up a spill. You wring it out into an empty bucket.",
+      "a": "Most of the water that was spilled",
+      "no": {
+       "New water from the mop": "water-is-gone",
+       "Nothing but air": "water-is-gone"
+      }
+     },
+     {
+      "id": "same",
+      "show": "You want to know which of two papers holds more drops.",
+      "a": "The size of the pieces and of the drops",
+      "no": {
+       "Only the color of the papers": "unfair-test",
+       "Nothing has to be the same": "unfair-test"
+      }
+     },
+     {
+      "id": "bath",
+      "show": "A dry bath towel has 400 grams. After you have used it, it has 450 grams.",
+      "a": "Water that went from your skin into the towel",
+      "no": {
+       "Nothing, that water is gone": "water-is-gone",
+       "Dust from the bathroom": "other-guess"
+      }
+     },
+     {
+      "id": "two",
+      "show": "One napkin holds 10 drops. You lay two of these napkins on top of each other.",
+      "a": "About 20, as there are twice as many gaps",
+      "no": {
+       "About 10, like one napkin": "other-guess",
+       "About 5, as it is thicker": "other-guess"
+      }
+     },
+     {
+      "id": "pot2",
+      "show": "A plant pot with holes in the bottom stands in a dish of water. Later the top of the soil is damp.",
+      "a": "It crept up through the gaps in the soil.",
+      "no": {
+       "It fell from the ceiling.": "other-guess",
+       "The soil made new water.": "water-is-gone"
+      }
+     },
+     {
+      "id": "plate",
+      "show": "You want to dry a wet plate. You have a cotton cloth and a soft plastic bag.",
+      "a": "The cotton cloth, as water can go into it",
+      "no": {
+       "The plastic bag, as it is soft": "soft-means-soaks",
+       "Both work equally well": "soft-means-soaks"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "count-the-drops",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "a paper towel, a page of newspaper and a piece of old cotton cloth",
+      "r": "newspaper holds the fewest, the paper towel or the cloth the most"
+     },
+     {
+      "things": "a paper napkin, a coffee filter and a piece of kitchen foil",
+      "r": "the foil holds almost none, the drops roll off; napkin and filter soak them up"
+     },
+     {
+      "things": "a piece of an old cotton T-shirt, a piece of an old polyester sports shirt and a sheet of paper towel",
+      "r": "the cotton holds more than the polyester; the drops may run through the polyester quickly"
+     }
+    ]
+   },
+   "materials": "{things} | a spoon or a drinking straw for dripping | a plastic cup of cool water | a plate or tray | paper and pencil",
+   "setup": "cut or fold each one to the same size, about as big as a playing card | lay them on the plate, not touching",
+   "ask": "ask before: which will hold the most drops before water runs out at the edge? put them in order | one drop at a time in the middle; count | write each number down; do it again with a dry piece | usual result: {r} | ask: was the one that soaked fastest also the one that held most? what did we keep the same?",
+   "watch": [
+    {
+     "see": "counts drops the same way for each",
+     "means": "has the idea of a fair test",
+     "next": "ask: how could two people get different numbers with the same cloth?"
+    },
+    {
+     "see": "says the thickest must win",
+     "means": "often true for one kind of paper, not for all stuff",
+     "next": "test a thick piece of plastic beside it"
+    },
+    {
+     "see": "the drop sits on top of a cloth",
+     "means": "new or treated cloth can have a coat",
+     "next": "rub the drop in with a finger, or wash the cloth and try another day"
+    },
+    {
+     "see": "two counts of one thing differ a lot",
+     "means": "drops are not all the same size",
+     "next": "do it three times and take the middle number"
+    }
+   ],
+   "safety": "stay beside your child at the water; empty every tub, bowl and cup at once after | never leave the water standing alone: a small child can drown even in a little water | wipe the wet floor | plastic cups, not glass | scissors with round tips: sitting down, blades closed in the palm when carried, a grown-up in the room"
+  },
+  {
+   "id": "water-that-climbs",
+   "can": "climb",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "strip": [
+      "a strip of paper towel",
+      "a strip of coffee filter",
+      "a strip of paper napkin"
+     ]
+    }
+   },
+   "materials": "{strip}, cut two fingers wide and as long as a hand | a plastic cup with a little cool water and a drop of food coloring | a pencil to hang it on | a clock",
+   "setup": "make a pencil mark one inch above the lower end | hang the strip over the pencil so that only the tip is in the water",
+   "ask": "ask before: will the color stop at the water, or go on? how high in five minutes? mark the bet | mark the height after 1, 2 and 5 minutes | usual result: it climbs quickly at first, then more and more slowly | ask: what pulls it up? | answer: water clings to the fibers and creeps from gap to gap | ask: where in the house or garden does water climb like this? | some answers: a towel that hangs into the tub, a plant that stands in a saucer",
+   "watch": [
+    {
+     "see": "says it creeps between the threads",
+     "means": "has the idea of gaps",
+     "next": "try a strip of wax paper: what will it do?"
+    },
+    {
+     "see": "says the paper sucks like a mouth",
+     "means": "a good picture; nothing moves in the paper, though",
+     "next": "look at a torn edge of the paper: what do you see?"
+    },
+    {
+     "see": "it stops low",
+     "means": "some papers have a coat or are pressed very tight",
+     "next": "try a paper towel beside it"
+    },
+    {
+     "see": "the color stays behind the water",
+     "means": "that happens: color can stick to paper",
+     "next": "ask: how can you still see how far the water got? feel it"
+    }
+   ],
+   "safety": "stay beside your child at the water; empty every tub, bowl and cup at once after | never leave the water standing alone: a small child can drown even in a little water | wipe the wet floor | plastic cup, not glass | food coloring stains: old clothes, newspaper under it | scissors with round tips: sitting down, blades closed in the palm when carried, a grown-up in the room"
+  },
+  {
+   "id": "weigh-the-sponge",
+   "can": "weigh",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "a clean sponge",
+      "a cotton washcloth",
+      "a cotton sock"
+     ]
+    }
+   },
+   "materials": "{thing}, dry | a kitchen scale that shows grams | a small plastic cup of cool water | a bowl",
+   "setup": "weigh the cup with the water, then {thing} alone; write both numbers down",
+   "ask": "dip {thing} in the cup and let it drink; hold it over the cup until it no longer drips | ask before you weigh: what will the scale show for it now? and for the cup? | weigh both | usual result: what the cup has lost, the wet thing has gained, give or take a few grams | then wring it out into the bowl and weigh again | ask: is it as light as at the start? where is the rest? when will it be?",
+   "watch": [
+    {
+     "see": "says that cup and sponge together weigh the same as before",
+     "means": "knows that water does not vanish",
+     "next": "ask: what will both weigh tomorrow, if we leave them out?"
+    },
+    {
+     "see": "is surprised that it is still heavier after wringing",
+     "means": "some water stays in the smallest gaps",
+     "next": "ask: how could we get the last bit out?"
+    },
+    {
+     "see": "the numbers do not match",
+     "means": "drops got lost, or the scale jumps by a few grams",
+     "next": "ask: where could the missing water be? look at the table"
+    },
+    {
+     "see": "says the water turned into sponge",
+     "means": "it cannot be seen any more",
+     "next": "wring it out again over a dark plate"
+    }
+   ],
+   "safety": "stay beside your child at the water; empty every tub, bowl and cup at once after | never leave the water standing alone: a small child can drown even in a little water | wipe the wet floor | plastic, not glass | the kitchen scale stays dry: lay a plastic lid on it"
+  }
+ ],
+ "left_out": {
+  "diapers and gels": "only named, not taken apart: the gel inside can harm if eaten",
+  "choosing a material": "in choosing-materials"
+ },
+ "sources": [
+  "https://www.usgs.gov/special-topics/water-science-school/science/capillary-action-and-water",
+  "https://softbank.iust.ac.ir/Railway/Codes/ASTM-standard/ASTM_2004_Standards/ASTM%202004%20PART%20IIA/ASTM%202004%20Volume%2007.01%20Textiles%20(I)%20D%2076%20-%20D%204391/D%201909%20-%2096%20R01%20%20_RDE5MDKTUKVE.pdf (summary only)"
+ ]
+}

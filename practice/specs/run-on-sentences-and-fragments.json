@@ -1,0 +1,872 @@
+{
+ "topic": "run-on-sentences-and-fragments",
+ "understand": {
+  "run": "a run-on: two whole sentences stand together with no mark, or with only a comma (comma splice): the bell rang, we ran out",
+  "frag": "a fragment: a piece written like a sentence: Because the bus had left.",
+  "length": "length does not decide: a long sentence can be right, a run-on can be short",
+  "mend": "a run-on: a period; a comma with and, but, or, so; a semicolon; or because, when, although; a fragment: add what is missing, or join it to its neighbor",
+  "list": "three short ones in a row may stand with commas: I came, I looked, and I ran",
+  "purpose": "writers use pieces, and now and then a comma alone, on purpose in stories and ads; school texts ask for the full form"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells right sentences, run-ons and fragments apart, also long ones"
+  },
+  "seam": {
+   "claim": "recognize",
+   "does": "finds the place where the first sentence ends"
+  },
+  "four": {
+   "claim": "produce",
+   "does": "mends one run-on in several ways and hears the difference"
+  },
+  "own": {
+   "claim": "transfer",
+   "does": "checks a text by a method, and knows a piece used on purpose"
+  }
+ },
+ "errors": {
+  "comma-is-enough": {
+   "looks": "calls two sentences with only a comma right",
+   "suggests": "has learned that a comma marks a pause",
+   "next": "read each side alone: both whole? then the comma needs a helper"
+  },
+  "long-means-run-on": {
+   "looks": "calls a long right sentence a run-on",
+   "suggests": "may go by the length, or take two verbs for two sentences",
+   "next": "count the whole sentences in it, and look at how they are joined"
+  },
+  "short-means-fragment": {
+   "looks": "calls a short right sentence a fragment",
+   "suggests": "goes by the length",
+   "next": "ask: who does what? is that all there?"
+  },
+  "long-means-complete": {
+   "looks": "calls a piece right",
+   "suggests": "a piece can look whole, above all when it has a subject and a verb",
+   "next": "ask: who does what? and what happened then?"
+  },
+  "stops-too-early": {
+   "looks": "taps a word before the seam",
+   "suggests": "may take the first noun and verb for all",
+   "next": "read on: does the next word still belong to the first sentence?"
+  },
+  "stops-too-late": {
+   "looks": "taps a word after the seam",
+   "suggests": "may read on without a stop",
+   "next": "ask: who begins to do something new?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "taps-another-word": {
+   "looks": "taps some other word",
+   "suggests": "may be guessing, or may not know the question yet",
+   "next": "read the sentence aloud and ask the question again, word by word"
+  },
+  "two-read-as-one": {
+   "looks": "calls two sentences with no mark between them right",
+   "suggests": "may read on without hearing that a new one begins",
+   "next": "read it aloud: where does somebody begin to do something new?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "right-run-on-or-fragment",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "w": "right as it is",
+     "r": "run-on: two run together",
+     "f": "fragment: only a piece"
+    },
+    "items": [
+     {
+      "t": "The bell rang, and we ran out.",
+      "g": "w",
+      "e": {
+       "r": "long-means-run-on",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "We ran out when the bell rang.",
+      "g": "w",
+      "e": {
+       "r": "long-means-run-on",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "The rain stopped; the birds sang.",
+      "g": "w",
+      "e": {
+       "r": "long-means-run-on",
+       "f": "short-means-fragment"
+      }
+     },
+     {
+      "t": "Go home.",
+      "g": "w",
+      "e": {
+       "r": "wrong-group",
+       "f": "short-means-fragment"
+      }
+     },
+     {
+      "t": "My brother, who hates rain, stayed in all day with a book and the cat.",
+      "g": "w",
+      "e": {
+       "r": "long-means-run-on",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "Because the lamp broke, we sat in the dark and told long stories.",
+      "g": "w",
+      "e": {
+       "r": "long-means-run-on",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "I came, I looked, and I ran.",
+      "g": "w",
+      "e": {
+       "r": "long-means-run-on",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "It was late. We slept.",
+      "g": "w",
+      "e": {
+       "r": "wrong-group",
+       "f": "short-means-fragment"
+      }
+     },
+     {
+      "t": "He laughed.",
+      "g": "w",
+      "e": {
+       "r": "wrong-group",
+       "f": "short-means-fragment"
+      }
+     },
+     {
+      "t": "After the game we were tired, hungry and very happy.",
+      "g": "w",
+      "e": {
+       "r": "long-means-run-on",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "The soup that you made was good.",
+      "g": "w",
+      "e": {
+       "r": "long-means-run-on",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "Rosa opened the old box, looked inside, smiled and shut it again.",
+      "g": "w",
+      "e": {
+       "r": "long-means-run-on",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "If it snows, we will stay.",
+      "g": "w",
+      "e": {
+       "r": "long-means-run-on",
+       "f": "short-means-fragment"
+      }
+     },
+     {
+      "t": "Nobody knew why the door was open.",
+      "g": "w",
+      "e": {
+       "r": "long-means-run-on",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "The bell rang, we ran out.",
+      "g": "r",
+      "e": {
+       "w": "comma-is-enough"
+      }
+     },
+     {
+      "t": "We were late the bus had left.",
+      "g": "r",
+      "e": {
+       "w": "two-read-as-one"
+      }
+     },
+     {
+      "t": "The rain stopped, the birds sang.",
+      "g": "r",
+      "e": {
+       "w": "comma-is-enough"
+      }
+     },
+     {
+      "t": "My dog is old he still runs fast.",
+      "g": "r",
+      "e": {
+       "w": "two-read-as-one"
+      }
+     },
+     {
+      "t": "I like plums, my sister likes pears.",
+      "g": "r",
+      "e": {
+       "w": "comma-is-enough"
+      }
+     },
+     {
+      "t": "The lamp broke we sat in the dark.",
+      "g": "r",
+      "e": {
+       "w": "two-read-as-one"
+      }
+     },
+     {
+      "t": "It is cold, you need a hat.",
+      "g": "r",
+      "e": {
+       "w": "comma-is-enough"
+      }
+     },
+     {
+      "t": "Lin was hungry she ate three eggs.",
+      "g": "r",
+      "e": {
+       "w": "two-read-as-one"
+      }
+     },
+     {
+      "t": "Omar knocked nobody answered.",
+      "g": "r",
+      "e": {
+       "w": "two-read-as-one"
+      }
+     },
+     {
+      "t": "The door was open, the goats were gone.",
+      "g": "r",
+      "e": {
+       "w": "comma-is-enough"
+      }
+     },
+     {
+      "t": "She laughed she could not stop.",
+      "g": "r",
+      "e": {
+       "w": "two-read-as-one"
+      }
+     },
+     {
+      "t": "We were tired, then we saw the lake.",
+      "g": "r",
+      "e": {
+       "w": "comma-is-enough"
+      }
+     },
+     {
+      "t": "The film was long I fell asleep.",
+      "g": "r",
+      "e": {
+       "w": "two-read-as-one"
+      }
+     },
+     {
+      "t": "It snowed all night, in the morning the whole street was white.",
+      "g": "r",
+      "e": {
+       "w": "comma-is-enough"
+      }
+     },
+     {
+      "t": "When the bell rang.",
+      "g": "f",
+      "e": {
+       "w": "long-means-complete"
+      }
+     },
+     {
+      "t": "Because the bus had left.",
+      "g": "f",
+      "e": {
+       "w": "long-means-complete"
+      }
+     },
+     {
+      "t": "Which was very old.",
+      "g": "f",
+      "e": {
+       "w": "long-means-complete"
+      }
+     },
+     {
+      "t": "Running down the hill to the lake.",
+      "g": "f",
+      "e": {
+       "w": "long-means-complete"
+      }
+     },
+     {
+      "t": "My brother and his two dogs.",
+      "g": "f",
+      "e": {
+       "w": "long-means-complete"
+      }
+     },
+     {
+      "t": "Although it was late and we were very tired.",
+      "g": "f",
+      "e": {
+       "w": "long-means-complete"
+      }
+     },
+     {
+      "t": "On the roof of the barn.",
+      "g": "f",
+      "e": {
+       "w": "long-means-complete"
+      }
+     },
+     {
+      "t": "The girl who lives next door.",
+      "g": "f",
+      "e": {
+       "w": "long-means-complete"
+      }
+     },
+     {
+      "t": "And then, all of a sudden, the lights.",
+      "g": "f",
+      "e": {
+       "w": "long-means-complete"
+      }
+     },
+     {
+      "t": "If you see my other glove somewhere.",
+      "g": "f",
+      "e": {
+       "w": "long-means-complete"
+      }
+     },
+     {
+      "t": "Ate all the plums.",
+      "g": "f",
+      "e": {
+       "w": "long-means-complete"
+      }
+     },
+     {
+      "t": "The long, cold, windy night at the end of March.",
+      "g": "f",
+      "e": {
+       "w": "long-means-complete"
+      }
+     },
+     {
+      "t": "Such as apples and pears.",
+      "g": "f",
+      "e": {
+       "w": "long-means-complete"
+      }
+     },
+     {
+      "t": "After we had looked in every single box.",
+      "g": "f",
+      "e": {
+       "w": "long-means-complete"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-is-the-seam",
+   "can": "seam",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "tapWord",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "seam",
+    "items": [
+     {
+      "s": "The bell rang we ran out.",
+      "a": "rang",
+      "no": {
+       "we": "stops-too-late",
+       "bell": "stops-too-early"
+      }
+     },
+     {
+      "s": "My dog is old he runs fast.",
+      "a": "old",
+      "no": {
+       "he": "stops-too-late",
+       "is": "stops-too-early"
+      }
+     },
+     {
+      "s": "It was late Omar went home.",
+      "a": "late",
+      "no": {
+       "Omar": "stops-too-late",
+       "was": "stops-too-early"
+      }
+     },
+     {
+      "s": "The soup was hot I waited.",
+      "a": "hot",
+      "no": {
+       "I": "stops-too-late",
+       "was": "stops-too-early"
+      }
+     },
+     {
+      "s": "Birds sang it was morning.",
+      "a": "sang",
+      "no": {
+       "it": "stops-too-late",
+       "Birds": "stops-too-early"
+      }
+     },
+     {
+      "s": "Mia knocked nobody answered.",
+      "a": "knocked",
+      "no": {
+       "nobody": "stops-too-late",
+       "Mia": "stops-too-early"
+      }
+     },
+     {
+      "s": "I like plums my sister prefers pears.",
+      "a": "plums",
+      "no": {
+       "my": "stops-too-late",
+       "like": "stops-too-early"
+      }
+     },
+     {
+      "s": "The bus left they had to walk.",
+      "a": "left",
+      "no": {
+       "they": "stops-too-late",
+       "bus": "stops-too-early"
+      }
+     },
+     {
+      "s": "We found a key it opened nothing.",
+      "a": "key",
+      "no": {
+       "it": "stops-too-late",
+       "a": "stops-too-early"
+      }
+     },
+     {
+      "s": "Dad cooked rice Rosa set the table.",
+      "a": "rice",
+      "no": {
+       "Rosa": "stops-too-late",
+       "cooked": "stops-too-early"
+      }
+     },
+     {
+      "s": "The baby cried Grandpa sang.",
+      "a": "cried",
+      "no": {
+       "Grandpa": "stops-too-late",
+       "baby": "stops-too-early"
+      }
+     },
+     {
+      "s": "Our boat leaked everyone got wet.",
+      "a": "leaked",
+      "no": {
+       "everyone": "stops-too-late",
+       "boat": "stops-too-early"
+      }
+     },
+     {
+      "s": "Snow fell for hours school was closed.",
+      "a": "hours",
+      "no": {
+       "school": "stops-too-late",
+       "for": "stops-too-early"
+      }
+     },
+     {
+      "s": "Kofi told a joke she laughed.",
+      "a": "joke",
+      "no": {
+       "she": "stops-too-late",
+       "a": "stops-too-early"
+      }
+     },
+     {
+      "s": "The lamp broke we lit another.",
+      "a": "broke",
+      "no": {
+       "we": "stops-too-late",
+       "lamp": "stops-too-early"
+      }
+     },
+     {
+      "s": "Those shoes are small Ben needs new ones.",
+      "a": "small",
+      "no": {
+       "Ben": "stops-too-late",
+       "are": "stops-too-early"
+      }
+     },
+     {
+      "s": "A goat ate my hat I chased it.",
+      "a": "hat",
+      "no": {
+       "I": "stops-too-late",
+       "my": "stops-too-early"
+      }
+     },
+     {
+      "s": "The film was long Ana fell asleep.",
+      "a": "long",
+      "no": {
+       "Ana": "stops-too-late",
+       "was": "stops-too-early"
+      }
+     },
+     {
+      "s": "Come in the door is open.",
+      "a": "in",
+      "no": {
+       "the": "stops-too-late",
+       "Come": "stops-too-early"
+      }
+     },
+     {
+      "s": "Hurry up they are waiting.",
+      "a": "up",
+      "no": {
+       "they": "stops-too-late",
+       "Hurry": "stops-too-early"
+      }
+     },
+     {
+      "s": "Lin plays drums her brother dances.",
+      "a": "drums",
+      "no": {
+       "her": "stops-too-late",
+       "plays": "stops-too-early"
+      }
+     },
+     {
+      "s": "The wind blew our tent shook.",
+      "a": "blew",
+      "no": {
+       "our": "stops-too-late",
+       "wind": "stops-too-early"
+      }
+     },
+     {
+      "s": "My hands are cold I need gloves.",
+      "a": "cold",
+      "no": {
+       "I": "stops-too-late",
+       "are": "stops-too-early"
+      }
+     },
+     {
+      "s": "The cake was gone nobody knew why.",
+      "a": "gone",
+      "no": {
+       "nobody": "stops-too-late",
+       "was": "stops-too-early"
+      }
+     },
+     {
+      "s": "My tooth hurts I need help.",
+      "a": "hurts",
+      "no": {
+       "I": "stops-too-late",
+       "tooth": "stops-too-early"
+      }
+     },
+     {
+      "s": "The road was icy cars slid.",
+      "a": "icy",
+      "no": {
+       "cars": "stops-too-late",
+       "was": "stops-too-early"
+      }
+     },
+     {
+      "s": "We picked beans Mom washed them.",
+      "a": "beans",
+      "no": {
+       "Mom": "stops-too-late",
+       "picked": "stops-too-early"
+      }
+     },
+     {
+      "s": "He forgot his bag Ben shared lunch.",
+      "a": "bag",
+      "no": {
+       "Ben": "stops-too-late",
+       "his": "stops-too-early"
+      }
+     },
+     {
+      "s": "The owl called mice ran away.",
+      "a": "called",
+      "no": {
+       "mice": "stops-too-late",
+       "owl": "stops-too-early"
+      }
+     },
+     {
+      "s": "Zara climbed the hill she saw a lake.",
+      "a": "hill",
+      "no": {
+       "she": "stops-too-late",
+       "the": "stops-too-early"
+      }
+     },
+     {
+      "s": "This box is heavy what can be in it?",
+      "a": "heavy",
+      "no": {
+       "what": "stops-too-late",
+       "is": "stops-too-early"
+      }
+     },
+     {
+      "s": "The paint is wet do not touch it.",
+      "a": "wet",
+      "no": {
+       "do": "stops-too-late",
+       "is": "stops-too-early"
+      }
+     },
+     {
+      "s": "Look at that cloud it looks like a whale.",
+      "a": "cloud",
+      "no": {
+       "it": "stops-too-late",
+       "that": "stops-too-early"
+      }
+     },
+     {
+      "s": "Our team lost we still had fun.",
+      "a": "lost",
+      "no": {
+       "we": "stops-too-late",
+       "team": "stops-too-early"
+      }
+     },
+     {
+      "s": "The train stopped two women got off.",
+      "a": "stopped",
+      "no": {
+       "two": "stops-too-late",
+       "train": "stops-too-early"
+      }
+     },
+     {
+      "s": "Sam was thirsty he drank some water.",
+      "a": "thirsty",
+      "no": {
+       "he": "stops-too-late",
+       "was": "stops-too-early"
+      }
+     },
+     {
+      "s": "The library opens at nine you can come with me.",
+      "a": "nine",
+      "no": {
+       "you": "stops-too-late",
+       "at": "stops-too-early"
+      }
+     },
+     {
+      "s": "I know that song my aunt wrote it.",
+      "a": "song",
+      "no": {
+       "my": "stops-too-late",
+       "that": "stops-too-early"
+      }
+     },
+     {
+      "s": "The leaves turned red fall had come.",
+      "a": "red",
+      "no": {
+       "fall": "stops-too-late",
+       "turned": "stops-too-early"
+      }
+     },
+     {
+      "s": "Everybody was quiet the play began.",
+      "a": "quiet",
+      "no": {
+       "the": "stops-too-late",
+       "was": "stops-too-early"
+      }
+     },
+     {
+      "s": "Noor has a cold she stays in bed today.",
+      "a": "cold",
+      "no": {
+       "she": "stops-too-late",
+       "a": "stops-too-early"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "four-ways-to-mend",
+   "can": "four",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "The road was icy, we walked slowly.",
+      "a": "The road was icy. We walked slowly. / The road was icy, so we walked slowly. / The road was icy; we walked slowly. / Because the road was icy, we walked slowly."
+     },
+     {
+      "l": "I called you did not hear me.",
+      "a": "I called. You did not hear me. / I called, but you did not hear me. / I called; you did not hear me. / Although I called, you did not hear me."
+     },
+     {
+      "l": "The bus stopped, a goat got on.",
+      "a": "The bus stopped. A goat got on. / The bus stopped, and a goat got on. / The bus stopped; a goat got on. / When the bus stopped, a goat got on."
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {l}",
+   "ask": "child finds the seam, then mends it in as many ways as possible: a period; a comma with and, but or so; a semicolon; because, when or although | ways: {a} | read them aloud | ask: which one is best if the second half is a surprise? which one tells the reason? which one is the calmest?",
+   "watch": [
+    {
+     "see": "puts a comma and stops there",
+     "means": "feels the pause; the comma alone is too weak in school writing",
+     "next": "say: give the comma a helper: and, but or so"
+    },
+    {
+     "see": "uses and for all",
+     "means": "it joins, and says little",
+     "next": "ask: what do the two halves have to do with each other?"
+    },
+    {
+     "see": "changes the words",
+     "means": "fine, if the meaning stays",
+     "next": "ask: does it still say the same?"
+    },
+    {
+     "see": "says that a book has a comma alone",
+     "means": "some writers do it on purpose, mostly with short sentences",
+     "next": "say: they choose it; school texts ask for the other way"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "read-it-from-the-end",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "We got up early. Because of the long way. The bus was full we had to stand. At noon we saw the sea.",
+      "a": "Because of the long way is a piece: join it to the first sentence; the bus was full, so we had to stand"
+     },
+     {
+      "x": "A lamp for the garden. Bright. Small. Yours for ten dollars, it even floats.",
+      "a": "it is an ad: the pieces are there on purpose; a letter would need whole sentences; the comma before it could be a period"
+     },
+     {
+      "x": "My cousin has a boat, it is green. We painted it in May. Which took two days.",
+      "a": "My cousin has a boat. It is green; Which took two days belongs to the sentence before: in May, which took two days"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, a card to cover lines",
+   "setup": "write: {x}",
+   "ask": "say: editors have a trick: read from the end, one sentence at a time, and cover the rest | child reads the last one alone: is it whole? is it one? then the one before | marks pieces and run-ons and mends them | one view: {a} | ask: is any of them there on purpose? who is the reader? | then the same with a text of child's own",
+   "watch": [
+    {
+     "see": "finds more this way than from the start",
+     "means": "may see that the story in the head hides the gaps",
+     "next": "use it on each text from now on"
+    },
+    {
+     "see": "mends the ad too",
+     "means": "right for a letter; an ad may do as it likes",
+     "next": "ask: which one would sell the lamp?"
+    },
+    {
+     "see": "mends a piece by joining it to its neighbor",
+     "means": "often the easiest way",
+     "next": "ask: which mark goes between them?"
+    },
+    {
+     "see": "is upset about marks in an own text",
+     "means": "it is still a first try",
+     "next": "let child find them alone, and look at one kind at a time"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "one sentence, a piece, or two together, with easy ones": "writing-complete-sentences",
+  "ways to join": "independent-clauses and compound-sentences",
+  "however": "semicolons-and-colons"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/punctuation/independent_and_dependent_clauses/runonsentences.html",
+  "https://owl.purdue.edu/owl/general_writing/punctuation/independent_and_dependent_clauses/index.html"
+ ],
+ "lines": {
+  "kind": "what would a school editor say?",
+  "kind.w": "whole sentences, joined or parted in a way that school writing uses",
+  "kind.r": "both sides can stand alone; a comma by itself, or nothing at all, does not join them",
+  "kind.f": "read it alone: what about it? who does it? what then? something is missing",
+  "seam": "two sentences ran together; tap the last word of the first one",
+  "seam.why": "here the first sentence is complete, and the next word begins a new one"
+ }
+}

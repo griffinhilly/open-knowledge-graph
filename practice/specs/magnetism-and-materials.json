@@ -1,0 +1,869 @@
+{
+ "topic": "magnetism-and-materials",
+ "understand": {
+  "which": "a magnet pulls iron, nickel and cobalt, and most steel, since steel is mostly iron",
+  "most": "most metals are not pulled: aluminum, copper, brass, tin, zinc, lead, gold, silver",
+  "test": "metal alone tells you nothing; for many things you have to test, as steel and aluminum can look alike",
+  "stainless": "stainless steel can be pulled or not: it depends on the recipe",
+  "coin": "a US nickel is three quarters copper and only one quarter nickel; a magnet does not pull it",
+  "coat": "the pull goes through paint, paper and plastic, so a magnet finds iron under a coat",
+  "clue": "pulled: there is iron, nickel or cobalt in it; not pulled: it is not plain iron, and you still do not know what it is"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "says what a magnet pulls, and when only a test can tell"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "draws the right conclusion from a magnet test"
+  },
+  "hidden": {
+   "claim": "transfer",
+   "does": "uses a magnet to find iron under a cover"
+  },
+  "sure": {
+   "claim": "explain",
+   "does": "says before testing how sure one can be, and why"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "mends a wrong rule with one test that breaks it"
+  }
+ },
+ "errors": {
+  "other-guess": {
+   "looks": "picks an answer that does not fit the story",
+   "suggests": "may be a guess, or a word that is new",
+   "next": "ask: which words in the story helped you?"
+  },
+  "all-metals": {
+   "looks": "thinks every metal is pulled",
+   "suggests": "the best known metal is steel",
+   "next": "ask: what does a magnet do with kitchen foil?"
+  },
+  "misses-iron": {
+   "looks": "misses that there is iron in it",
+   "suggests": "steel, cast iron or paint hide the name",
+   "next": "ask: what is steel mostly made of?"
+  },
+  "sure-too-soon": {
+   "looks": "is sure without a test",
+   "suggests": "the thing looks like one we know",
+   "next": "ask: which two metals could it be made of?"
+  },
+  "test-everything": {
+   "looks": "would test though the material settles it",
+   "suggests": "careful, which is good",
+   "next": "ask: does it say what it is made of?"
+  },
+  "name-fools": {
+   "looks": "goes by the name of the thing",
+   "suggests": "names such as tin can or nickel sound like the answer",
+   "next": "ask: what is it really made of?"
+  },
+  "not-metal": {
+   "looks": "expects a pull on wood, glass or plastic",
+   "suggests": "may think of weight or of glue",
+   "next": "ask: is there any metal in it?"
+  },
+  "big-magnet": {
+   "looks": "thinks a bigger magnet pulls other materials too",
+   "suggests": "a bigger one does pull harder on iron",
+   "next": "ask: would ten magnets pull a wooden spoon?"
+  }
+ },
+ "lines": {
+  "mgm": "you know only what is written here; will a magnet pull it?",
+  "mgm.y": "it is iron, or steel that magnets pull, or nickel or cobalt",
+  "mgm.n": "there is no iron, nickel or cobalt in it that a magnet could pull",
+  "mgm.t": "it could be made of a metal that is pulled or of one that is not",
+  "mgm.r1": "nickel is one of the three metals that are pulled",
+  "mgm.r2": "cobalt is one of the three metals that are pulled",
+  "mgm.r3": "cast iron is mostly iron",
+  "mgm.r4": "the pull goes through paint",
+  "mgm.r5": "the pull goes through paper",
+  "mgm.r6": "the pull goes through plastic",
+  "mgm.r7": "under the rust there is iron",
+  "mgm.r8": "two magnets pull each other when unlike poles meet; the free one turns until they do",
+  "mgm.r9": "brass is copper and zinc",
+  "mgm.r10": "three quarters of it is copper; mixed like that, the nickel is not pulled",
+  "mgm.r11": "it is zinc with a thin copper coat",
+  "mgm.r12": "some stainless steel is pulled, some is not",
+  "mgm.r13": "food cans are often steel, drink cans often aluminum",
+  "mgm.r14": "some coins are steel inside, others copper",
+  "mgm.r15": "keys can be brass with a coat, or steel",
+  "mgm.r16": "zippers can be brass, aluminum, steel or plastic",
+  "mgm.r17": "some stainless steel is pulled, some is not",
+  "mgm.r18": "buttons can be steel, zinc or aluminum",
+  "mgm.r19": "rulers can be steel or aluminum",
+  "mgm.r20": "the body can be steel or zinc",
+  "mgm.r21": "under the color there can be steel, brass or zinc",
+  "mgm.r22": "jar lids are mostly steel, yogurt lids mostly aluminum",
+  "tel.sticks": "what do you know now?",
+  "tel.sticks.why": "only these three common metals are pulled; how much of it is in there, the test does not say",
+  "tel.not": "what could it be?",
+  "tel.not.why": "many metals are not pulled either, so the test does not say that it is no metal",
+  "tel.cans": "what are they?",
+  "tel.cans.why": "recycling plants use this to part steel cans from aluminum cans",
+  "tel.nickel": "why not?",
+  "tel.nickel.why": "one part nickel in three parts copper is no longer pulled",
+  "tel.tin": "how can that be?",
+  "tel.tin.why": "the name comes from the very thin tin coat; underneath is steel",
+  "tel.big": "what will he see?",
+  "tel.big.why": "the material decides, not the size of the magnet",
+  "tel.glue": "what shows that it has not?",
+  "tel.glue.why": "glue has to touch; a magnet pulls through paper and across a gap",
+  "tel.paint": "how can you find out?",
+  "tel.paint.why": "the pull goes through paint; if it holds, there is iron below",
+  "tel.fork": "what does that show?",
+  "tel.fork.why": "stainless steel is an alloy; some recipes are pulled and some are not",
+  "tel.most": "how many of them does a magnet pull?",
+  "tel.most.why": "iron, nickel and cobalt; most metals are not pulled",
+  "tel.bridge": "what is likely?",
+  "tel.bridge.why": "the magnet tells you where iron is and where not",
+  "tel.sand": "what is in the grains?",
+  "tel.sand.why": "some sand has grains with iron in them",
+  "tel.gold": "what do you know?",
+  "tel.gold.why": "gold is not pulled, so there must be some iron, nickel or cobalt in it",
+  "tel.gold2": "is that a proof?",
+  "tel.gold2.why": "the test can rule gold out, but it cannot prove it",
+  "tel.wood": "what is the best guess?",
+  "tel.wood.why": "wood is never pulled; there must be iron near the surface",
+  "tel.screw": "What is the best guess?",
+  "tel.screw.why": "Brass is copper and zinc, and it is not pulled.",
+  "tel.locker": "What do you know about the locker?",
+  "tel.locker.why": "The pull goes through paper and paint.",
+  "tel.spoons": "What do you say?",
+  "tel.spoons.why": "Spoons can be steel, silver, wood or plastic.",
+  "tel.gap": "What holds the clip up?",
+  "tel.gap.why": "A magnet pulls without touching.",
+  "tel.bar": "What do you say?",
+  "tel.bar.why": "Three common metals are pulled, and so is most steel.",
+  "tel.washer": "What does it move?",
+  "tel.washer.why": "A penny is zinc and copper. The pull goes through paper.",
+  "tel.letter": "Why does it hold?",
+  "tel.letter.why": "Plastic is not pulled. The magnet pulls the steel.",
+  "tel.strong": "What happens?",
+  "tel.strong.why": "A stronger magnet pulls iron harder. It does not pull more materials.",
+  "tel.nothing": "What do you say?",
+  "tel.nothing.why": "Most metals are not pulled."
+ },
+ "tasks": [
+  {
+   "id": "pulled-not-or-test-it",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "mgm",
+    "groups": {
+     "y": "yes, surely",
+     "n": "no, surely not",
+     "t": "only a test can tell"
+    },
+    "items": [
+     {
+      "t": "A nail made of iron",
+      "g": "y",
+      "e": {
+       "n": "misses-iron",
+       "t": "test-everything"
+      }
+     },
+     {
+      "t": "A bar of pure nickel",
+      "g": "y",
+      "e": {
+       "n": "misses-iron",
+       "t": "test-everything"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A lump of pure cobalt",
+      "g": "y",
+      "e": {
+       "n": "misses-iron",
+       "t": "test-everything"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A cast iron pan, cold and on the shelf",
+      "g": "y",
+      "e": {
+       "n": "misses-iron",
+       "t": "test-everything"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "An iron gate with thick green paint",
+      "g": "y",
+      "e": {
+       "n": "misses-iron",
+       "t": "test-everything"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A horseshoe of iron",
+      "g": "y",
+      "e": {
+       "n": "misses-iron",
+       "t": "test-everything"
+      }
+     },
+     {
+      "t": "An iron key wrapped in paper",
+      "g": "y",
+      "e": {
+       "n": "misses-iron",
+       "t": "test-everything"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "An iron bolt inside a plastic bag",
+      "g": "y",
+      "e": {
+       "n": "misses-iron",
+       "t": "test-everything"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "An iron chain that has a little rust",
+      "g": "y",
+      "e": {
+       "n": "misses-iron",
+       "t": "test-everything"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A magnet that hangs on a string",
+      "g": "y",
+      "e": {
+       "n": "misses-iron",
+       "t": "test-everything"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A ball of solid iron as big as a pea",
+      "g": "y",
+      "e": {
+       "n": "misses-iron",
+       "t": "test-everything"
+      }
+     },
+     {
+      "t": "A sheet of aluminum foil",
+      "g": "n",
+      "e": {
+       "y": "all-metals",
+       "t": "test-everything"
+      }
+     },
+     {
+      "t": "A wire of pure copper",
+      "g": "n",
+      "e": {
+       "y": "all-metals",
+       "t": "test-everything"
+      }
+     },
+     {
+      "t": "A ring of pure gold",
+      "g": "n",
+      "e": {
+       "y": "all-metals",
+       "t": "test-everything"
+      }
+     },
+     {
+      "t": "A brass bell",
+      "g": "n",
+      "e": {
+       "y": "all-metals",
+       "t": "test-everything"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A US nickel coin",
+      "g": "n",
+      "e": {
+       "y": "name-fools",
+       "t": "test-everything"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A wooden spoon",
+      "g": "n",
+      "e": {
+       "y": "not-metal",
+       "t": "test-everything"
+      }
+     },
+     {
+      "t": "A glass marble",
+      "g": "n",
+      "e": {
+       "y": "not-metal",
+       "t": "test-everything"
+      }
+     },
+     {
+      "t": "A gray plastic fork that looks like steel",
+      "g": "n",
+      "e": {
+       "y": "not-metal",
+       "t": "test-everything"
+      }
+     },
+     {
+      "t": "A bar of pure tin",
+      "g": "n",
+      "e": {
+       "y": "all-metals",
+       "t": "test-everything"
+      }
+     },
+     {
+      "t": "A new US penny",
+      "g": "n",
+      "e": {
+       "y": "all-metals",
+       "t": "test-everything"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A spoon of pure silver",
+      "g": "n",
+      "e": {
+       "y": "all-metals",
+       "t": "test-everything"
+      }
+     },
+     {
+      "t": "A fork marked: stainless steel",
+      "g": "t",
+      "e": {
+       "y": "name-fools",
+       "n": "sure-too-soon"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A can from the recycling bin",
+      "g": "t",
+      "e": {
+       "y": "sure-too-soon",
+       "n": "sure-too-soon"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A coin from a country you do not know",
+      "g": "t",
+      "e": {
+       "y": "sure-too-soon",
+       "n": "sure-too-soon"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A silver-colored key",
+      "g": "t",
+      "e": {
+       "y": "sure-too-soon",
+       "n": "sure-too-soon"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A shiny zipper",
+      "g": "t",
+      "e": {
+       "y": "sure-too-soon",
+       "n": "sure-too-soon"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The door of a stainless steel refrigerator",
+      "g": "t",
+      "e": {
+       "y": "name-fools",
+       "n": "sure-too-soon"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A gray metal button",
+      "g": "t",
+      "e": {
+       "y": "sure-too-soon",
+       "n": "sure-too-soon"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A metal ruler",
+      "g": "t",
+      "e": {
+       "y": "sure-too-soon",
+       "n": "sure-too-soon"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A painted metal toy car",
+      "g": "t",
+      "e": {
+       "y": "sure-too-soon",
+       "n": "sure-too-soon"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A gold-colored belt buckle",
+      "g": "t",
+      "e": {
+       "y": "sure-too-soon",
+       "n": "sure-too-soon"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A thin metal lid from a jar or cup",
+      "g": "t",
+      "e": {
+       "y": "sure-too-soon",
+       "n": "sure-too-soon"
+      },
+      "w": "r22"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-does-the-magnet-tell",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "tel",
+    "items": [
+     {
+      "id": "sticks",
+      "show": "A magnet pulls a mystery lump.",
+      "a": "There is iron, nickel or cobalt in it.",
+      "no": {
+       "It is made of pure iron and nothing else.": "sure-too-soon",
+       "It is some metal, but it could be any metal.": "all-metals",
+       "There is gold in it.": "other-guess"
+      }
+     },
+     {
+      "id": "not",
+      "show": "A magnet does not pull a gray lump.",
+      "a": "Aluminum, stone or plastic",
+      "no": {
+       "Iron with some gray paint on it": "misses-iron",
+       "Nothing made of any metal at all": "all-metals"
+      }
+     },
+     {
+      "id": "cans",
+      "show": "Two cans look alike. One jumps to the magnet, one does not.",
+      "a": "One steel, one aluminum",
+      "no": {
+       "One is full, the other empty": "other-guess",
+       "One is new, one is old": "other-guess"
+      }
+     },
+     {
+      "id": "nickel",
+      "show": "A nickel coin has nickel in it. The magnet does not pull it.",
+      "a": "It is mostly copper.",
+      "no": {
+       "Its face is stamped too deep.": "other-guess",
+       "Nickel is never pulled at all.": "name-fools",
+       "It is too old.": "other-guess"
+      }
+     },
+     {
+      "id": "tin",
+      "show": "People say tin can. A magnet pulls it, but it does not pull pure tin.",
+      "a": "The can is steel with a thin coat.",
+      "no": {
+       "Tin becomes a magnet when it is a can.": "name-fools",
+       "The food inside the can is pulled.": "other-guess"
+      }
+     },
+     {
+      "id": "big",
+      "show": "A small magnet does not pull a copper pipe. Leo wants to try a magnet ten times as strong.",
+      "a": "Copper still does not stick.",
+      "no": {
+       "Now the pipe jumps to the magnet.": "big-magnet",
+       "Now the pipe becomes a magnet.": "big-magnet",
+       "The pipe gets hot.": "other-guess"
+      }
+     },
+     {
+      "id": "glue",
+      "show": "Mia thinks a magnet has something sticky on it.",
+      "a": "It pulls a clip through paper.",
+      "no": {
+       "It is gray and feels smooth.": "other-guess",
+       "It does not stick to a spoon of wood.": "other-guess"
+      }
+     },
+     {
+      "id": "paint",
+      "show": "Under thick paint, is this fence iron or wood? You may not scratch it.",
+      "a": "Hold a magnet to it",
+      "no": {
+       "Look at the paint closely": "other-guess",
+       "Weigh the whole fence": "other-guess",
+       "Smell it": "other-guess"
+      }
+     },
+     {
+      "id": "fork",
+      "show": "Two forks are both marked stainless steel. The magnet pulls only one of them.",
+      "a": "There are different kinds of steel.",
+      "no": {
+       "One of them must be made of plastic.": "all-metals",
+       "The magnet lost its pull in between.": "other-guess"
+      }
+     },
+     {
+      "id": "most",
+      "show": "A list has ten metals: iron, nickel, cobalt, copper, tin, zinc, lead, gold, silver, aluminum.",
+      "a": "3",
+      "no": {
+       "10": "all-metals",
+       "1": "misses-iron"
+      }
+     },
+     {
+      "id": "bridge",
+      "show": "A magnet holds on one side of a door and not on the other side.",
+      "a": "The door is steel on one side only.",
+      "no": {
+       "The magnet is afraid of the other side.": "other-guess",
+       "Doors are pulled only from the front side.": "other-guess"
+      }
+     },
+     {
+      "id": "sand",
+      "show": "A magnet in a closed bag is drawn through dry beach sand. Black grains cling to the bag.",
+      "a": "Iron",
+      "no": {
+       "Coal": "other-guess",
+       "Black paint": "other-guess"
+      }
+     },
+     {
+      "id": "gold",
+      "show": "Somebody sells a heavy ring as pure gold. A magnet pulls it.",
+      "a": "It is not pure gold.",
+      "no": {
+       "It is very good gold.": "all-metals",
+       "Nothing, gold is a metal.": "all-metals"
+      }
+     },
+     {
+      "id": "gold2",
+      "show": "Another ring is sold as pure gold. A magnet does not pull it.",
+      "a": "No, brass is not pulled either.",
+      "no": {
+       "Yes, only gold is never pulled.": "sure-too-soon",
+       "Yes, false gold always sticks.": "sure-too-soon"
+      }
+     },
+     {
+      "id": "wood",
+      "show": "A magnet clings to a wooden box.",
+      "a": "There is a nail or a steel plate in it.",
+      "no": {
+       "This wood is of a kind that magnets pull.": "not-metal",
+       "The magnet is so strong that it pulls wood.": "big-magnet"
+      }
+     },
+     {
+      "id": "screw",
+      "show": "A yellow screw looks like brass. A magnet pulls it.",
+      "a": "It is steel with a thin yellow coat.",
+      "no": {
+       "It is brass, since brass is pulled.": "all-metals",
+       "It is pure gold.": "all-metals"
+      }
+     },
+     {
+      "id": "locker",
+      "show": "A magnet holds a note on a painted locker.",
+      "a": "There is iron or steel under the paint.",
+      "no": {
+       "It is made of painted copper.": "all-metals",
+       "Its paint is a bit sticky.": "not-metal"
+      }
+     },
+     {
+      "id": "spoons",
+      "show": "A magnet pulls three spoons. Omar says: so it pulls every spoon.",
+      "a": "We must test the others: spoons can differ.",
+      "no": {
+       "Right, spoons are all metal.": "all-metals",
+       "Right, three are enough.": "sure-too-soon"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "A steel clip on a thread hangs up in the air just below a magnet. They do not touch.",
+      "a": "The pull of the magnet, across the gap",
+      "no": {
+       "A bit of glue on the clip": "not-metal",
+       "The thread, which pushes it": "other-guess"
+      }
+     },
+     {
+      "id": "bar",
+      "show": "A magnet pulls a gray bar. A friend says: then it is surely iron.",
+      "a": "It could also be steel, nickel or cobalt.",
+      "no": {
+       "Right, only pure iron is pulled.": "sure-too-soon",
+       "No, iron is never pulled.": "misses-iron"
+      }
+     },
+     {
+      "id": "washer",
+      "show": "A penny and a steel washer lie under a thin sheet of paper. A magnet slides over the paper.",
+      "a": "Only the washer, because it is steel",
+      "no": {
+       "Both, because both are metal": "all-metals",
+       "Nothing, because of the paper": "misses-iron"
+      }
+     },
+     {
+      "id": "letter",
+      "show": "A plastic letter holds on a steel door.",
+      "a": "There is a magnet in the back of it.",
+      "no": {
+       "Steel pulls plastic things.": "not-metal",
+       "Plastic is a magnet too.": "not-metal"
+      }
+     },
+     {
+      "id": "strong",
+      "show": "A weak magnet cannot hold a heavy iron pan. A strong one can. You try the strong one on a brass pan.",
+      "a": "Nothing, as brass is not pulled at all.",
+      "no": {
+       "It holds, as it is so strong.": "big-magnet",
+       "It holds a little, not much.": "big-magnet"
+      }
+     },
+     {
+      "id": "nothing",
+      "show": "A magnet does not pull a shiny strip. Ana says: then it is not metal.",
+      "a": "It may be metal, such as aluminum or copper.",
+      "no": {
+       "Right, a magnet pulls every metal.": "all-metals",
+       "Right, shiny things are plastic.": "sure-too-soon"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "hidden-metal",
+   "can": "hidden",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "a steel paper clip, a strip of kitchen foil, a penny, a piece of card",
+      "ans": "only the clip is pulled"
+     },
+     {
+      "things": "a steel washer from the toolbox, a nickel coin, a plastic button, a strip of foil",
+      "ans": "only the washer is pulled; the coin called nickel is not"
+     },
+     {
+      "things": "a paper clip with a plastic coat, a penny, a wooden ice cream stick, a strip of foil",
+      "ans": "only the coated clip is pulled; the pull goes through the plastic"
+     }
+    ]
+   },
+   "materials": "one magnet in one piece, too big to swallow | four equal envelopes | {things} | pencil and paper",
+   "setup": "you put one thing flat into each envelope, seal it and number it; keep a secret list | your child may not press, bend or shake them",
+   "ask": "ask: which envelopes hold something with iron in it? how can you find out without opening? | your child moves the magnet slowly along the outside and writes yes or no | open them and compare | answer: {ans} | ask: what does a no tell you? | answer: only that it is not plain iron or steel that magnets pull; it can still be metal",
+   "watch": [
+    {
+     "see": "says a no can still be metal",
+     "means": "reads the test rightly",
+     "next": "ask: how could you tell foil from paper, then?"
+    },
+    {
+     "see": "feels with the fingers first",
+     "means": "clever, and another test",
+     "next": "say: today the magnet alone"
+    },
+    {
+     "see": "the magnet finds nothing where the clip is",
+     "means": "too much paper, or a weak magnet",
+     "next": "go more slowly, or use a thinner envelope"
+    },
+    {
+     "see": "says all metals will be found",
+     "means": "the usual idea",
+     "next": "open the one with foil and test it bare"
+    }
+   ],
+   "safety": "small magnets are dangerous when swallowed: two or more can pull together through the gut and tear it | use only magnets too big to swallow, in one piece, with nothing that can come loose; never magnet balls or a magnet out of a broken toy | count them before and after, then put them out of reach | swallowed, or maybe swallowed, even one: emergency room at once, do not wait for signs; say there that it may be a magnet; nothing to eat or drink, do not make child vomit; Poison Help 1-800-222-1222; 911 if child has trouble breathing | keep magnets away from a pacemaker or other medical device, and from bank cards | keep the magnet off phones, screens and watches | clips and coins: choking risk for a child under 3 or one who mouths things; count them before and after"
+  },
+  {
+   "id": "sure-or-test",
+   "can": "sure",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "eight things from the kitchen: spoons, a pot lid, foil, a jar lid, a wooden spoon",
+      "hint": "stainless spoons and lids go either way; foil never"
+     },
+     {
+      "place": "eight things from a coat and a bag: zippers, buttons, buckles, keys, coins",
+      "hint": "zippers and keys are often brass; buckles are often steel or zinc"
+     },
+     {
+      "place": "eight things from the desk: scissors held by you, clips, a ruler, a pencil, a sharpener with no blade showing",
+      "hint": "clips are steel; rulers and sharpeners may be aluminum, plastic or steel"
+     }
+    ]
+   },
+   "materials": "one magnet in one piece, too big to swallow | {place}",
+   "setup": "draw three columns: surely yes, surely no, must test",
+   "ask": "say: do not test yet. put each thing into a column and say why | then test all of them | ask: was a sure one wrong? what fooled you? | {hint} | ask: which things look alike and still do different things?",
+   "watch": [
+    {
+     "see": "puts most metal things under: must test",
+     "means": "has learned that looks do not settle it",
+     "next": "ask: which ones can you be sure about, and why?"
+    },
+    {
+     "see": "puts all metal under yes",
+     "means": "the usual idea",
+     "next": "test foil or a penny first"
+    },
+    {
+     "see": "a spoon is pulled at the handle and hardly at the bowl",
+     "means": "shape and working of the steel can change it",
+     "next": "write down both"
+    },
+    {
+     "see": "is upset about a wrong bet",
+     "means": "bets are there to be tested",
+     "next": "say: the wrong ones teach us most"
+    }
+   ],
+   "safety": "small magnets are dangerous when swallowed: two or more can pull together through the gut and tear it | use only magnets too big to swallow, in one piece, with nothing that can come loose; never magnet balls or a magnet out of a broken toy | count them before and after, then put them out of reach | swallowed, or maybe swallowed, even one: emergency room at once, do not wait for signs; say there that it may be a magnet; nothing to eat or drink, do not make child vomit; Poison Help 1-800-222-1222; 911 if child has trouble breathing | keep magnets away from a pacemaker or other medical device, and from bank cards | keep the magnet off phones, screens and watches | no knives, tools or cans with sharp rims; nothing that is plugged in; nothing from a hot stove | coins, keys and other little things: choking risk for a child under 3 or one who mouths things; count them before and after"
+  },
+  {
+   "id": "mend-the-magnet-rule",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "Magnets pull metal.",
+      "need": "kitchen foil and a penny",
+      "good": "magnets pull iron, nickel, cobalt and most steel, not all metal"
+     },
+     {
+      "claim": "What a magnet does not pull is not metal.",
+      "need": "kitchen foil",
+      "good": "what a magnet does not pull may still be aluminum, copper or another metal"
+     },
+     {
+      "claim": "A magnet must touch the iron, or it does not pull.",
+      "need": "a steel clip under a sheet of paper",
+      "good": "a magnet pulls iron through paper and through a small gap as well"
+     },
+     {
+      "claim": "All steel is pulled.",
+      "need": "several spoons and lids marked stainless",
+      "good": "most steel is pulled; some stainless steel is not"
+     }
+    ]
+   },
+   "materials": "one magnet in one piece, too big to swallow | {need}",
+   "setup": "read it out: {claim}",
+   "ask": "ask: is that right? find one test that breaks the rule | do the test: {need} | then write the rule so that it is true | one good answer: {good}",
+   "watch": [
+    {
+     "see": "finds a thing that breaks the rule",
+     "means": "one case against is enough",
+     "next": "ask: does your new rule stand all our tests?"
+    },
+    {
+     "see": "says: it worked with my spoon",
+     "means": "one case for it does not make a rule",
+     "next": "ask: what would show that it is wrong?"
+    },
+    {
+     "see": "makes the rule so careful that it says nothing",
+     "means": "nice try",
+     "next": "ask: what does it tell us about a nail?"
+    },
+    {
+     "see": "is stuck",
+     "means": "does not know where to look",
+     "next": "point at the test things and say: one of these breaks it"
+    }
+   ],
+   "safety": "small magnets are dangerous when swallowed: two or more can pull together through the gut and tear it | use only magnets too big to swallow, in one piece, with nothing that can come loose; never magnet balls or a magnet out of a broken toy | count them before and after, then put them out of reach | swallowed, or maybe swallowed, even one: emergency room at once, do not wait for signs; say there that it may be a magnet; nothing to eat or drink, do not make child vomit; Poison Help 1-800-222-1222; 911 if child has trouble breathing | keep magnets away from a pacemaker or other medical device, and from bank cards | keep the magnet off phones, screens and watches | clips and coins: choking risk for a child under 3 or one who mouths things; count them before and after"
+  }
+ ],
+ "left_out": {
+  "poles and push": "in magnets-and-magnetic-poles and magnetic-attraction-and-repulsion",
+  "parting mixtures": "in separating-mixtures-magnets-and-sieves"
+ },
+ "sources": [
+  "https://terpconnect.umd.edu/~wbreslyn/magnets/is-nickel-magnetic.html",
+  "https://kids.usmint.gov/coins-life/coin-composition",
+  "https://health.clevelandclinic.org/what-to-do-if-your-child-eats-toys-magnets-or-batteries/ (opened by an earlier checker, see SAFETY-FACTS)",
+  "https://en.wikipedia.org/wiki/Materials_recovery_facility"
+ ]
+}

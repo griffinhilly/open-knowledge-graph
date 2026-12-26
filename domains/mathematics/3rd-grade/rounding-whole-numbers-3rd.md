@@ -19,59 +19,81 @@ status: validated
 # Rounding to the Nearest Ten and Hundred
 
 ## Core Idea
-To round to the nearest ten, look at the ones digit: if 5 or more, round up; if less than 5, round down. To round to the nearest hundred, look at the tens digit. Number lines help visualize rounding.
+You can round the same number to the nearest ten or to the nearest hundred: 362 rounds to 360 and to 400. First ask which two tens, or which two hundreds, it is between. Then ask whether it is before the middle or past it. Right in the middle, people agreed to go up. The finer the place, the nearer the round number stays to the real one.
 
 ## How It's Best Learned
-Use number lines to see which ten or hundred is closest. Practice with many examples.
+1. Write 362 and ask for the nearest ten. It is between 360 and 370, so it rounds to 360.
+2. Ask for the nearest hundred. It is between 300 and 400, with the middle at 350, so it rounds to 400.
+3. Do both with 438, 751 and 296.
+4. Find a number that gives the same for both. 398 gives 400 and 400.
+5. Make six numbers from three digits, such as 2, 4 and 9. Round each to the nearest hundred.
+6. Think of a crowd, a price or a trip. Which round number helps there?
+
+If you are stuck, say the place aloud, then count in steps of it: 300, 400, or 360, 370.
 
 ## Common Misconceptions
-Using wrong rules; confusing 'round up' with 'make larger'; not understanding rounding's purpose.
+- You may think that a number has only one round number. 362 is 360 to the nearest ten and 400 to the nearest hundred. Both are right.
+- You may look at the digit of the place itself. The digit to its right shows the side of the middle.
+- You may round to the ten first and then to the hundred. 447 would become 450 and then 500, but 447 is nearer to 400.
+- You may think that rounding always makes a number larger. 362 to the nearest ten is 360, which is smaller. 367 is 370, which is larger.
 
 ## Questions
 
 ```yaml
-- question: "To round 362 to the nearest hundred, which digit do you examine, and why?"
+- question: "You want to round 362 to the nearest hundred. Which digit shows the side of the middle?"
   type: multiple-choice
   options:
-    - "The tens digit (6) — it tells you which half of the 300–400 interval 362 falls in"
-    - "The ones digit (2) — it tells you the exact distance from the nearest hundred"
-    - "The hundreds digit (3) — that is the place you are rounding to"
-    - "Both the ones and tens digits — you need both to determine distance"
+    - "the 6, because it counts the tens"
+    - "the 3, because it stands in the hundreds place"
+    - "the 2, because the last digit always decides"
+    - "none of them, you must add the digits first"
   answer: 0
-  explanation: "When rounding to the nearest hundred, you look at the tens digit — the digit immediately to the right of the place you are rounding to. The tens digit acts as a dividing line: 0–4 means the number is in the lower half of the interval (closer to the lower hundred), 5–9 means it's in the upper half (closer to the higher hundred). For 362, the tens digit is 6, which is ≥ 5, so round up to 400. Examining the ones digit or the hundreds digit gives you no useful information about which hundred is closest."
+  explanation: "The middle between 300 and 400 is 350. The 6 tens show that 362 is past it. So it rounds to 400."
 
-- question: "A student says 'round up means make the number bigger.' Is this always true?"
+- question: "Which is true for rounding to the nearest ten?"
   type: multiple-choice
   options:
-    - "No — 'round up' means increase the rounding digit by 1 and replace digits to the right with zeros; the result is always the higher benchmark, which is larger than the original only if you were already past the midpoint"
-    - "Yes — rounding always produces a number larger than the original"
-    - "No — rounding always produces a number smaller than the original"
-    - "Yes — but only when the digit being examined is odd"
-  answer: 0
-  explanation: "The term 'round up' refers to increasing the rounding place's digit by 1, not to the absolute result being larger than the original. When you 'round up,' the result is always the higher benchmark (e.g., 362 rounds up to 400, which is larger). But when you 'round down,' the result is the lower benchmark, which is smaller than the original. The confusion arises from the phrase 'round up' sounding like 'make bigger' — but it specifically means move to the upper benchmark, which happens when the number is in the upper half of the interval."
+    - "It is always larger than before"
+    - "The round number is always smaller than the real one"
+    - "It is always exactly 5 away from the real number"
+    - "It can be larger or smaller, or stay the same"
+  answer: 3
+  explanation: "367 rounds to 370, which is larger. 362 rounds to 360, which is smaller. And 360 stays 360."
 
 - question: "Rounding 47 to the nearest ten gives 50 because 47 is closer to 50 than to 40 on a number line."
   type: true-false
   answer: true
-  explanation: "47 is 7 units away from 40 and only 3 units away from 50 — it is genuinely closer to 50. The 'look at the ones digit' rule confirms this: ones digit 7 ≥ 5, so round up to 50. The number line view and the digit rule always agree; the number line makes the reason visible, while the digit rule is a quick shortcut."
+  explanation: "47 is 7 steps from 40 and 3 steps from 50. The shorter way goes to 50."
 
-- question: "When rounding to the nearest ten, you examine the tens digit to decide whether to round up or down."
+- question: "To round to the nearest ten, you look at the tens digit to see which side of the middle you are on."
   type: true-false
   answer: false
-  explanation: "When rounding to the nearest ten, you examine the ones digit — the digit one place to the right of the tens. The ones digit tells you which side of the ten-interval you're on. If it's 0–4, you're closer to the lower ten (round down); if it's 5–9, you're closer to the upper ten (round up). Examining the tens digit is the correct move when rounding to the nearest hundred, not the nearest ten. Confusing these is the most common procedural error in place-value rounding."
+  explanation: "You look at the ones digit. It tells how many steps the number is past the ten below. The tens digit is the one to look at for hundreds."
 
-- question: "Why is a number line a more reliable tool for understanding rounding than memorizing the 'if the digit is 5 or more, round up' rule?"
+- question: "Why is a number line a good check for rounding?"
   type: short-answer
-  answer: "A number line makes rounding concrete: it shows rounding as a question of physical distance — which benchmark is this number closest to? The digit rule is a shortcut that works because the tens digit (for example) tells you which half of the hundred-interval the number is in, which determines the closer hundred. But students who only memorize the rule sometimes apply it mechanically — examining the wrong digit, or forgetting what 'round up' means. The number line lets you check any answer by asking: is this result actually the closer benchmark? It also makes the special case of ties (e.g., 350 is equidistant from 300 and 400) visible as a genuine ambiguity resolved by convention, rather than a mystery."
-  explanation: "Understanding rounding as distance also helps students extend the concept correctly: the same logic applies whether you're rounding to the nearest ten, hundred, thousand, or any other place — always find the two surrounding benchmarks and ask which is closer."
+  answer: "It shows the two round numbers, the middle and your number. You see which way is shorter, and you see when it is a tie, as with 350. A rule can be mixed up; on the line you can count."
+  explanation: "If you forget which digit to look at, the line still tells you. For 362 draw 300, 350 and 400."
 ```
 
 ## Explainer
 
-Rounding is a way of replacing an exact number with a nearby, simpler number. You already understand place value for three-digit numbers — that gives you exactly the tool you need. Rounding to the nearest ten means finding the closest multiple of 10. Rounding to the nearest hundred means finding the closest multiple of 100. The goal is always the same: which "round" number is this closest to?
+You can choose how rough a round number is.
 
-A **number line** makes rounding visual. To round 47 to the nearest ten, place it on a number line between 40 and 50. Is 47 closer to 40 or to 50? It's 7 away from 40 and only 3 away from 50, so it rounds to 50. To round 43, place it between 40 and 50 — it's 3 away from 40 and 7 away from 50, so it rounds to 40. The number line reveals that rounding is really about distance, not about following a rule blindly.
+Round 362 to the nearest ten. It lies between 360 and 370. It is 2 steps from 360, so it rounds to 360.
 
-The standard rule — "look at the digit to the right of the place you're rounding to" — is a shortcut for the distance question. When rounding to the nearest ten, look at the **ones digit**. If it's 0–4, the number is closer to the lower ten, so round down. If it's 5–9, the number is closer (or tied) to the upper ten, so round up. When rounding to the nearest hundred, look at the **tens digit** the same way. For example, to round 362 to the nearest hundred: the tens digit is 6, which is ≥ 5, so round up to 400.
+Now round 362 to the nearest hundred. It lies between 300 and 400. The middle is 350. 362 is past it, so it rounds to 400.
 
-"Round up" means increase the target digit by one and replace all digits to the right with zeros — it doesn't always make the number larger in an absolute sense, but it moves toward the higher benchmark. "Round down" means keep the target digit the same and replace digits to the right with zeros. Rounding is useful whenever you need an estimate rather than an exact answer: about how many students are in the school? About how far is the drive? Estimation with rounded numbers lets you do quick mental math and check whether exact answers are in the right ballpark.
+Both answers are right. They answer two questions. Which one is nearer to the real number? 360 is 2 away and 400 is 38 away, so the ten keeps more of it.
+
+Here is a quick way. Look at the digit to the right of the place. For tens that is the ones digit. For hundreds it is the tens digit. With 0 to 4 you keep the digit of the place. With 5 to 9 it goes up.
+
+A 5 with nothing after it is the middle, like 65 between 60 and 70, or 350 between 300 and 400. People agreed to go up.
+
+Rounding up gives a larger number. Rounding down gives a smaller one. Which one you do depends on the side of the middle.
+
+Now and then both round numbers are the same. 398 gives 400 and 400.
+
+Always start from the real number. 447 to the nearest hundred is 400. If you go to 450 first, you get 500, and that is wrong.
+
+Which one should you take? To share 362 stickers, take tens. To say how many people live in a street, hundreds may do.

@@ -1,0 +1,880 @@
+{
+ "topic": "irregular-nouns-and-verbs",
+ "understand": {
+  "both": "nouns and verbs each have a main rule (-s, -ed) and a small group that goes its own way: foot, feet; go, went, gone",
+  "families": "many of the odd ones belong to a family: sing, sang, sung; ring, rang, rung; or buy, bought, bought; bring, brought, brought; or put, put, put",
+  "trap": "a word that looks alike may belong elsewhere: drink, drank, but blink, blinked; mouse, mice, but house, houses",
+  "why": "mostly old words that people use every day; the old form stayed because everyone kept hearing it",
+  "moves": "language moves: some odd ones became regular (help once had holp), some regular ones became odd (dug, wore); new words mostly take -s and -ed",
+  "two": "sometimes two forms are in use: dived and dove, dreamed and dreamt, cactuses and cacti"
+ },
+ "can": {
+  "family": {
+   "claim": "recognize",
+   "does": "sorts verbs by the pattern of their three forms"
+  },
+  "rule": {
+   "claim": "recognize",
+   "does": "decides if a noun or a verb follows the main rule, also when it looks like an odd one"
+  },
+  "invent": {
+   "claim": "transfer",
+   "does": "gives a made-up word its forms and says which pattern was used"
+  },
+  "poster": {
+   "claim": "produce",
+   "does": "makes a family poster and tests somebody with it"
+  }
+ },
+ "errors": {
+  "looks-like-an-odd-one": {
+   "looks": "makes a regular word odd because it sounds like one that is",
+   "suggests": "looks for patterns, a good habit",
+   "next": "say it in a sentence with yesterday, or with two"
+  },
+  "main-rule-for-all": {
+   "looks": "takes an odd one for a regular one",
+   "suggests": "uses the main rule",
+   "next": "say it aloud with yesterday, or with two: what do people say?"
+  },
+  "misses-a-difference": {
+   "looks": "says that two forms are the same though they differ",
+   "suggests": "may have said only two of the three",
+   "next": "say three lines: today I ..., yesterday I ..., I have ..."
+  },
+  "sees-a-difference-too-many": {
+   "looks": "says that they differ though they are the same",
+   "suggests": "may be thinking of another verb",
+   "next": "say three lines: today I ..., yesterday I ..., I have ..."
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "three-forms-which-family",
+   "can": "family",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "family",
+    "groups": {
+     "s": "all three the same, like cut",
+     "t": "the last two the same, like buy",
+     "d": "three different ones, like sing"
+    },
+    "items": [
+     {
+      "t": "put",
+      "g": "s",
+      "e": {
+       "t": "sees-a-difference-too-many",
+       "d": "sees-a-difference-too-many"
+      }
+     },
+     {
+      "t": "hit",
+      "g": "s",
+      "e": {
+       "t": "sees-a-difference-too-many",
+       "d": "sees-a-difference-too-many"
+      }
+     },
+     {
+      "t": "let",
+      "g": "s",
+      "e": {
+       "t": "sees-a-difference-too-many",
+       "d": "sees-a-difference-too-many"
+      }
+     },
+     {
+      "t": "shut",
+      "g": "s",
+      "e": {
+       "t": "sees-a-difference-too-many",
+       "d": "sees-a-difference-too-many"
+      }
+     },
+     {
+      "t": "set",
+      "g": "s",
+      "e": {
+       "t": "sees-a-difference-too-many",
+       "d": "sees-a-difference-too-many"
+      }
+     },
+     {
+      "t": "hurt",
+      "g": "s",
+      "e": {
+       "t": "sees-a-difference-too-many",
+       "d": "sees-a-difference-too-many"
+      }
+     },
+     {
+      "t": "cost",
+      "g": "s",
+      "e": {
+       "t": "sees-a-difference-too-many",
+       "d": "sees-a-difference-too-many"
+      }
+     },
+     {
+      "t": "split",
+      "g": "s",
+      "e": {
+       "t": "sees-a-difference-too-many",
+       "d": "sees-a-difference-too-many"
+      }
+     },
+     {
+      "t": "spread",
+      "g": "s",
+      "e": {
+       "t": "sees-a-difference-too-many",
+       "d": "sees-a-difference-too-many"
+      }
+     },
+     {
+      "t": "burst",
+      "g": "s",
+      "e": {
+       "t": "sees-a-difference-too-many",
+       "d": "sees-a-difference-too-many"
+      }
+     },
+     {
+      "t": "cast",
+      "g": "s",
+      "e": {
+       "t": "sees-a-difference-too-many",
+       "d": "sees-a-difference-too-many"
+      }
+     },
+     {
+      "t": "quit",
+      "g": "s",
+      "e": {
+       "t": "sees-a-difference-too-many",
+       "d": "sees-a-difference-too-many"
+      }
+     },
+     {
+      "t": "shed",
+      "g": "s",
+      "e": {
+       "t": "sees-a-difference-too-many",
+       "d": "sees-a-difference-too-many"
+      }
+     },
+     {
+      "t": "upset",
+      "g": "s",
+      "e": {
+       "t": "sees-a-difference-too-many",
+       "d": "sees-a-difference-too-many"
+      }
+     },
+     {
+      "t": "make",
+      "g": "t",
+      "e": {
+       "s": "misses-a-difference",
+       "d": "sees-a-difference-too-many"
+      }
+     },
+     {
+      "t": "say",
+      "g": "t",
+      "e": {
+       "s": "misses-a-difference",
+       "d": "sees-a-difference-too-many"
+      }
+     },
+     {
+      "t": "think",
+      "g": "t",
+      "e": {
+       "s": "misses-a-difference",
+       "d": "sees-a-difference-too-many"
+      }
+     },
+     {
+      "t": "bring",
+      "g": "t",
+      "e": {
+       "s": "misses-a-difference",
+       "d": "sees-a-difference-too-many"
+      }
+     },
+     {
+      "t": "catch",
+      "g": "t",
+      "e": {
+       "s": "misses-a-difference",
+       "d": "sees-a-difference-too-many"
+      }
+     },
+     {
+      "t": "teach",
+      "g": "t",
+      "e": {
+       "s": "misses-a-difference",
+       "d": "sees-a-difference-too-many"
+      }
+     },
+     {
+      "t": "feel",
+      "g": "t",
+      "e": {
+       "s": "misses-a-difference",
+       "d": "sees-a-difference-too-many"
+      }
+     },
+     {
+      "t": "keep",
+      "g": "t",
+      "e": {
+       "s": "misses-a-difference",
+       "d": "sees-a-difference-too-many"
+      }
+     },
+     {
+      "t": "sleep",
+      "g": "t",
+      "e": {
+       "s": "misses-a-difference",
+       "d": "sees-a-difference-too-many"
+      }
+     },
+     {
+      "t": "leave",
+      "g": "t",
+      "e": {
+       "s": "misses-a-difference",
+       "d": "sees-a-difference-too-many"
+      }
+     },
+     {
+      "t": "stand",
+      "g": "t",
+      "e": {
+       "s": "misses-a-difference",
+       "d": "sees-a-difference-too-many"
+      }
+     },
+     {
+      "t": "find",
+      "g": "t",
+      "e": {
+       "s": "misses-a-difference",
+       "d": "sees-a-difference-too-many"
+      }
+     },
+     {
+      "t": "hold",
+      "g": "t",
+      "e": {
+       "s": "misses-a-difference",
+       "d": "sees-a-difference-too-many"
+      }
+     },
+     {
+      "t": "win",
+      "g": "t",
+      "e": {
+       "s": "misses-a-difference",
+       "d": "sees-a-difference-too-many"
+      }
+     },
+     {
+      "t": "go",
+      "g": "d",
+      "e": {
+       "s": "misses-a-difference",
+       "t": "misses-a-difference"
+      }
+     },
+     {
+      "t": "see",
+      "g": "d",
+      "e": {
+       "s": "misses-a-difference",
+       "t": "misses-a-difference"
+      }
+     },
+     {
+      "t": "do",
+      "g": "d",
+      "e": {
+       "s": "misses-a-difference",
+       "t": "misses-a-difference"
+      }
+     },
+     {
+      "t": "eat",
+      "g": "d",
+      "e": {
+       "s": "misses-a-difference",
+       "t": "misses-a-difference"
+      }
+     },
+     {
+      "t": "give",
+      "g": "d",
+      "e": {
+       "s": "misses-a-difference",
+       "t": "misses-a-difference"
+      }
+     },
+     {
+      "t": "take",
+      "g": "d",
+      "e": {
+       "s": "misses-a-difference",
+       "t": "misses-a-difference"
+      }
+     },
+     {
+      "t": "write",
+      "g": "d",
+      "e": {
+       "s": "misses-a-difference",
+       "t": "misses-a-difference"
+      }
+     },
+     {
+      "t": "speak",
+      "g": "d",
+      "e": {
+       "s": "misses-a-difference",
+       "t": "misses-a-difference"
+      }
+     },
+     {
+      "t": "break",
+      "g": "d",
+      "e": {
+       "s": "misses-a-difference",
+       "t": "misses-a-difference"
+      }
+     },
+     {
+      "t": "fall",
+      "g": "d",
+      "e": {
+       "s": "misses-a-difference",
+       "t": "misses-a-difference"
+      }
+     },
+     {
+      "t": "know",
+      "g": "d",
+      "e": {
+       "s": "misses-a-difference",
+       "t": "misses-a-difference"
+      }
+     },
+     {
+      "t": "swim",
+      "g": "d",
+      "e": {
+       "s": "misses-a-difference",
+       "t": "misses-a-difference"
+      }
+     },
+     {
+      "t": "begin",
+      "g": "d",
+      "e": {
+       "s": "misses-a-difference",
+       "t": "misses-a-difference"
+      }
+     },
+     {
+      "t": "fly",
+      "g": "d",
+      "e": {
+       "s": "misses-a-difference",
+       "t": "misses-a-difference"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "main-rule-or-its-own-way",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "rule",
+    "groups": {
+     "r": "yes: -s, -es or -ed",
+     "i": "no, it goes its own way"
+    },
+    "items": [
+     {
+      "t": "noun: house",
+      "g": "r",
+      "e": {
+       "i": "looks-like-an-odd-one"
+      }
+     },
+     {
+      "t": "noun: boot",
+      "g": "r",
+      "e": {
+       "i": "looks-like-an-odd-one"
+      }
+     },
+     {
+      "t": "noun: book",
+      "g": "r",
+      "e": {
+       "i": "looks-like-an-odd-one"
+      }
+     },
+     {
+      "t": "noun: roof",
+      "g": "r",
+      "e": {
+       "i": "looks-like-an-odd-one"
+      }
+     },
+     {
+      "t": "noun: spoon",
+      "g": "r",
+      "e": {
+       "i": "looks-like-an-odd-one"
+      }
+     },
+     {
+      "t": "noun: human",
+      "g": "r",
+      "e": {
+       "i": "looks-like-an-odd-one"
+      }
+     },
+     {
+      "t": "noun: box",
+      "g": "r",
+      "e": {
+       "i": "looks-like-an-odd-one"
+      }
+     },
+     {
+      "t": "noun: goat",
+      "g": "r",
+      "e": {
+       "i": "wrong-group"
+      }
+     },
+     {
+      "t": "noun: chef",
+      "g": "r",
+      "e": {
+       "i": "looks-like-an-odd-one"
+      }
+     },
+     {
+      "t": "noun: van",
+      "g": "r",
+      "e": {
+       "i": "looks-like-an-odd-one"
+      }
+     },
+     {
+      "t": "verb: blink",
+      "g": "r",
+      "e": {
+       "i": "looks-like-an-odd-one"
+      }
+     },
+     {
+      "t": "verb: play",
+      "g": "r",
+      "e": {
+       "i": "wrong-group"
+      }
+     },
+     {
+      "t": "verb: jump",
+      "g": "r",
+      "e": {
+       "i": "wrong-group"
+      }
+     },
+     {
+      "t": "verb: wink",
+      "g": "r",
+      "e": {
+       "i": "looks-like-an-odd-one"
+      }
+     },
+     {
+      "t": "verb: laugh",
+      "g": "r",
+      "e": {
+       "i": "wrong-group"
+      }
+     },
+     {
+      "t": "verb: cook",
+      "g": "r",
+      "e": {
+       "i": "wrong-group"
+      }
+     },
+     {
+      "t": "verb: clean",
+      "g": "r",
+      "e": {
+       "i": "looks-like-an-odd-one"
+      }
+     },
+     {
+      "t": "verb: smile",
+      "g": "r",
+      "e": {
+       "i": "wrong-group"
+      }
+     },
+     {
+      "t": "verb: open",
+      "g": "r",
+      "e": {
+       "i": "wrong-group"
+      }
+     },
+     {
+      "t": "verb: glow",
+      "g": "r",
+      "e": {
+       "i": "looks-like-an-odd-one"
+      }
+     },
+     {
+      "t": "verb: reach",
+      "g": "r",
+      "e": {
+       "i": "looks-like-an-odd-one"
+      }
+     },
+     {
+      "t": "verb: pull",
+      "g": "r",
+      "e": {
+       "i": "wrong-group"
+      }
+     },
+     {
+      "t": "noun: mouse (the animal)",
+      "g": "i",
+      "e": {
+       "r": "main-rule-for-all"
+      }
+     },
+     {
+      "t": "noun: foot",
+      "g": "i",
+      "e": {
+       "r": "main-rule-for-all"
+      }
+     },
+     {
+      "t": "noun: tooth",
+      "g": "i",
+      "e": {
+       "r": "main-rule-for-all"
+      }
+     },
+     {
+      "t": "noun: goose",
+      "g": "i",
+      "e": {
+       "r": "main-rule-for-all"
+      }
+     },
+     {
+      "t": "noun: child",
+      "g": "i",
+      "e": {
+       "r": "main-rule-for-all"
+      }
+     },
+     {
+      "t": "noun: man",
+      "g": "i",
+      "e": {
+       "r": "main-rule-for-all"
+      }
+     },
+     {
+      "t": "noun: sheep",
+      "g": "i",
+      "e": {
+       "r": "main-rule-for-all"
+      }
+     },
+     {
+      "t": "noun: woman",
+      "g": "i",
+      "e": {
+       "r": "main-rule-for-all"
+      }
+     },
+     {
+      "t": "noun: ox",
+      "g": "i",
+      "e": {
+       "r": "main-rule-for-all"
+      }
+     },
+     {
+      "t": "noun: deer",
+      "g": "i",
+      "e": {
+       "r": "main-rule-for-all"
+      }
+     },
+     {
+      "t": "verb: drink",
+      "g": "i",
+      "e": {
+       "r": "main-rule-for-all"
+      }
+     },
+     {
+      "t": "verb: say",
+      "g": "i",
+      "e": {
+       "r": "main-rule-for-all"
+      }
+     },
+     {
+      "t": "verb: sit",
+      "g": "i",
+      "e": {
+       "r": "main-rule-for-all"
+      }
+     },
+     {
+      "t": "verb: think",
+      "g": "i",
+      "e": {
+       "r": "main-rule-for-all"
+      }
+     },
+     {
+      "t": "verb: catch",
+      "g": "i",
+      "e": {
+       "r": "main-rule-for-all"
+      }
+     },
+     {
+      "t": "verb: make",
+      "g": "i",
+      "e": {
+       "r": "main-rule-for-all"
+      }
+     },
+     {
+      "t": "verb: buy",
+      "g": "i",
+      "e": {
+       "r": "main-rule-for-all"
+      }
+     },
+     {
+      "t": "verb: grow",
+      "g": "i",
+      "e": {
+       "r": "main-rule-for-all"
+      }
+     },
+     {
+      "t": "verb: sleep",
+      "g": "i",
+      "e": {
+       "r": "main-rule-for-all"
+      }
+     },
+     {
+      "t": "verb: stand",
+      "g": "i",
+      "e": {
+       "r": "main-rule-for-all"
+      }
+     },
+     {
+      "t": "verb: find",
+      "g": "i",
+      "e": {
+       "r": "main-rule-for-all"
+      }
+     },
+     {
+      "t": "verb: teach",
+      "g": "i",
+      "e": {
+       "r": "main-rule-for-all"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-word-nobody-knows",
+   "can": "invent",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "to spling",
+      "u": "I like to spling. Yesterday I ... I have never ... so well.",
+      "a": "splinged (main rule); splang and splung (like sing); splung (like swing)",
+      "q": "which verbs did you think of?"
+     },
+     {
+      "w": "a moop",
+      "u": "Here is one moop. Now there are two ...",
+      "a": "moops (main rule); meep (like goose, geese); moop (like sheep)",
+      "q": "which nouns did you think of?"
+     },
+     {
+      "w": "to dreep",
+      "u": "I like to dreep. Yesterday I ... I have never ... so long.",
+      "a": "dreeped (main rule); drept (like sleep)",
+      "q": "which verbs did you think of?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say: here is a word that nobody knows: {w} | read and stop at the gaps: {u}",
+   "ask": "child fills the gaps with whatever sounds good | ask: {q} | say: all of these have a pattern: {a} | none is wrong, for the word is new | ask: which one would most people say? mostly the main rule | then child invents a word, says what it means, and you fill the gaps",
+   "watch": [
+    {
+     "see": "uses the main rule",
+     "means": "what most people do with new words",
+     "next": "ask: and if it were a very old word?"
+    },
+    {
+     "see": "makes a form like sang",
+     "means": "hears a family",
+     "next": "ask for the third form too"
+    },
+    {
+     "see": "wants to know the right answer",
+     "means": "most tasks have one",
+     "next": "say: here you are the first speaker; what you say becomes the word"
+    },
+    {
+     "see": "gives three different answers in turn",
+     "means": "plays with the patterns",
+     "next": "write all down and vote"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "family-poster",
+   "can": "poster",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "sing, sang, sung",
+      "m": "ring, swim, drink, begin, sink",
+      "x": "bring (brought) and think (thought)"
+     },
+     {
+      "f": "foot, feet",
+      "m": "tooth, goose, man, woman",
+      "x": "boot (boots) and human (humans)"
+     },
+     {
+      "f": "know, knew, known",
+      "m": "grow, throw, blow",
+      "x": "show (showed) and glow (glowed)"
+     },
+     {
+      "f": "keep, kept, kept",
+      "m": "sleep, sweep, creep, weep",
+      "x": "peep (peeped) and beep (beeped)"
+     }
+    ]
+   },
+   "materials": "a big sheet, thick pencils",
+   "setup": "write at the top, like a family name: {f}",
+   "ask": "child looks for relatives by ear and writes all their forms | some that belong: {m} | looks at the edge of the sheet: who knocks at the door and does not belong? | for example: {x} | hang it up; next day cover one form on each line and ask somebody",
+   "watch": [
+    {
+     "see": "finds one that does not belong and lets it in",
+     "means": "goes by the sound of the first form",
+     "next": "say all forms in a sentence: yesterday ..."
+    },
+    {
+     "see": "finds fewer than you",
+     "means": "small families are normal",
+     "next": "keep the sheet and add when one turns up in a book"
+    },
+    {
+     "see": "knows two forms for one verb",
+     "means": "swept is the common one; for some verbs two are in use",
+     "next": "look it up; write both if the dictionary has both"
+    },
+    {
+     "see": "says a form from home speech",
+     "means": "forms differ by place",
+     "next": "write it on a second list with its own title"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which form goes with has or was": "irregular-verb-forms-common",
+  "plural of a noun, kind by kind": "irregular-plural-nouns-common",
+  "words with two forms in use": "both are right, so they are not scored"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/English_irregular_verbs",
+  "https://en.wikipedia.org/wiki/English_plurals",
+  "https://en.wiktionary.org/wiki/holp"
+ ],
+ "lines": {
+  "family": "say it in three lines: today I ..., yesterday I ..., I have ... Which family is it?",
+  "family.s": "nothing changes: today, yesterday and after have it is the same word",
+  "family.t": "the form for yesterday and the one after have are the same: bought, have bought",
+  "family.d": "all three differ: sing, sang, have sung",
+  "rule": "more than one, or yesterday: does this word follow the main rule?",
+  "rule.r": "it follows the main rule, even if it sounds like a word that does not",
+  "rule.i": "you cannot get its form from the main rule; people keep the old one"
+ }
+}

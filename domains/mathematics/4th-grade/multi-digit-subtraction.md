@@ -29,59 +29,77 @@ status: validated
 # Multi-Digit Subtraction
 
 ## Core Idea
-Multi-digit subtraction requires "borrowing" or regrouping when a digit in the top number is smaller than the corresponding digit in the bottom number. Regrouping means converting 1 of the next-higher unit into 10 of the current unit (1 hundred becomes 10 tens). Subtraction across zeros (e.g., 4,003 - 1,257) is especially challenging because the student must regroup across multiple places. Understanding subtraction as both "take away" and "difference" (the distance between two numbers) supports flexible thinking.
+You take away long numbers place by place, from the ones on. If a place has too few, open one of the next larger place into ten. In 4,003 − 1,257 the tens and hundreds are 0, so you open a thousand first and go down step by step. Minus also tells how far apart two numbers are. So you can count up from the smaller number to the larger one.
 
 ## How It's Best Learned
-Base-ten blocks make regrouping tangible: physically break a hundred-flat into 10 ten-rods. Practice subtraction across zeros with explicit attention to the chain of borrowing. Alternative strategies like "counting up" (finding the difference by adding from the smaller to the larger) build number sense alongside the standard algorithm.
+1. Round first: 4,003 − 1,257 is about 4,000 − 1,300 = 2,700.
+2. Write it in columns and open the thousand. You get 3 thousands, 9 hundreds, 9 tens and 13 ones. The answer is 2,746.
+3. Do it once more by counting up: 3 to 1,260, 40 to 1,300, 700 to 2,000 and 2,003 to 4,003.
+4. Try the trick. Make both numbers one smaller and the distance stays. 3,000 − 1,456 is as much as 2,999 − 1,455 = 1,544, and now nothing has to be opened.
+5. How many years ago was 1969? Count up: 1 to 1970, 30 to 2000, then on to this year.
+6. Check with plus: 2,746 + 1,257 = 4,003.
+
+If you are stuck, say which places are 0. Find the first one to the left that is not.
 
 ## Common Misconceptions
-- Subtracting the smaller digit from the larger in each column regardless of position (e.g., 42 - 17 = 35 because 7 - 2 = 5).
-- Regrouping errors when zeros are involved, especially in numbers like 3,000 or 5,006.
-- Forgetting to reduce the digit in the column borrowed from.
+- You take the small digit from the large one, so 432 − 175 becomes 343. Check with plus: 343 + 175 = 518, not 432.
+- After opening across zeros, you leave a 10 where a 9 belongs. Each place in the middle gives one on.
+- You do not cross out what you opened, so the answer is too large. Check it with plus.
+- You make only one of the two numbers smaller, so the distance changes. Move both by the same.
 
 ## Questions
 
 ```yaml
-- question: "A student solves 432 - 175 and writes 343 as the answer. Which error explains this result?"
+- question: "Sam writes 432 − 175 = 343. What did Sam do?"
   type: multiple-choice
   options:
-    - "They forgot to reduce the hundreds digit after borrowing"
-    - "They subtracted the smaller digit from the larger in each column, reversing the direction when the bottom digit was bigger"
-    - "They borrowed correctly but then added instead of subtracted"
-    - "They regrouped in the wrong column"
+    - "Sam always took the smaller digit away"
+    - "Sam added in one of the places"
+    - "Sam forgot to cross out the ten that was opened"
+    - "Nothing is wrong, because 343 is right"
+  answer: 0
+  explanation: "5 − 2 = 3 and 7 − 3 = 4 were turned round. The right answer is 432 − 175 = 257. Check: 343 + 175 = 518, not 432."
+
+- question: "You work out 3,000 − 1,456 in columns. The ones have too few. What do you open first?"
+  type: multiple-choice
+  options:
+    - "A ten, since it is the next place"
+    - "A thousand, since the rest are 0"
+    - "Nothing at all, since 3,000 has no ones to take from"
+    - "A hundred, because 1,456 has 4 of them"
   answer: 1
-  explanation: "The student saw 2 < 5 in the ones column and did 5 - 2 = 3 instead of borrowing; in the tens column, 3 < 7, so they did 7 - 3 = 4; hundreds: 4 - 1 = 3 normally. Result: 343. The correct approach requires borrowing: ones column borrows (12 - 5 = 7, tens becomes 2); tens column borrows (12 - 7 = 5, hundreds becomes 3); hundreds: 3 - 1 = 2. Correct answer: 257."
+  explanation: "There are no tens and no hundreds. One thousand gives ten hundreds. One hundred gives ten tens, and one ten gives ten ones. The answer is 1,544."
 
-- question: "To solve 3,000 - 1,456, a student must borrow for the ones column. Which column can they actually borrow from?"
-  type: multiple-choice
-  options:
-    - "The tens column — 3,000 has plenty of tens"
-    - "They cannot solve this because there are no tens, hundreds, or ones to borrow from directly"
-    - "The thousands column — borrow 1 thousand and convert it through hundreds and tens to get 10 ones"
-    - "Skip borrowing and round 3,000 to 2,999 first"
-  answer: 2
-  explanation: "In 3,000, the ones, tens, and hundreds are all zero — there is nothing to borrow from directly. The student must go to the thousands place (3) and borrow 1 thousand. That becomes 10 hundreds; then borrow 1 hundred, which becomes 10 tens; then borrow 1 ten, which becomes 10 ones. This chain converts value down three columns. The result: 3,000 - 1,456 = 1,544."
-
-- question: "When subtracting across zeros (like 4,000 - 1,234), you must borrow from the thousands place because the hundreds, tens, and ones places are all zero."
+- question: "If you work out 4,000 − 1,234 in columns, you have to open a thousand first."
   type: true-false
   answer: true
-  explanation: "Correct. When the column you need to borrow from holds a 0, you must look further left until you find a nonzero digit. In 4,000, the hundreds (0), tens (0), and ones (0) have nothing to lend. You borrow 1 thousand and chain it down: 1,000 → 10 hundreds → 10 tens → 10 ones. Each step in the chain is just the standard regroup move repeated."
+  explanation: "There is nothing to open in the tens or the hundreds. So one thousand gives ten hundreds. One of these gives ten tens, and one of those gives ten ones."
 
-- question: "The counting-up strategy for subtraction only works when the two numbers are close together."
+- question: "Counting up from the smaller number only works when the two numbers are close together."
   type: true-false
   answer: false
-  explanation: "Counting up — adding from the smaller number to the larger — works for any subtraction problem. For 4,003 - 1,257: count up from 1,257 by adding 3 (→1,260), then 40 (→1,300), then 700 (→2,000), then 2,000 (→4,000), then 3 (→4,003), totaling 2,746. The strategy avoids borrowing entirely and is especially useful for problems involving zeros."
+  explanation: "It always works. From 1,257 to 4,003 it is 3 to 1,260, 40 to 1,300, 700 to 2,000, 2,000 to 4,000 and 3 to 4,003. Together that is 2,746. When the numbers are close, it takes fewer jumps."
 
-- question: "Explain what must happen when you try to subtract 4,001 - 2,345 and need to borrow for the ones column. Why can't you borrow from the tens place?"
+- question: "In 4,001 − 2,345 there are too few ones. Why can you not open a ten, and what do you do?"
   type: short-answer
-  answer: "You can't borrow from the tens place because it holds a 0 — there is nothing there. The hundreds place also holds 0. You must go to the thousands place (4), borrow 1 thousand (thousands becomes 3), convert it to 10 hundreds; then borrow 1 hundred (hundreds becomes 9), convert to 10 tens; then borrow 1 ten (tens becomes 9), convert to 10 ones. Now the ones column has 11 and the subtraction can proceed."
-  explanation: "Regrouping across zeros requires a chain: you can only borrow from a column that has a nonzero digit. Each borrowed unit converts to 10 of the next smaller unit. This chain is the standard regroup move repeated until you find a nonzero digit — a key skill in multi-digit subtraction."
+  answer: "There are no tens in 4,001, and no hundreds. So open a thousand: 3 thousands stay, and there are ten hundreds. Open a hundred: 9 hundreds stay, and there are ten tens. Open a ten: 9 tens stay, and there are 11 ones. The answer is 1,656."
+  explanation: "Go left to the first place that is not 0. From there, pass it on one place at a time."
 ```
 
 ## Explainer
 
-You know place value for whole numbers and you've done two- and three-digit subtraction with regrouping. Multi-digit subtraction extends that same borrowing process to larger numbers — thousands, ten-thousands, and beyond. The algorithm never changes: work right to left, and whenever a digit on top is smaller than the digit below it in the same column, borrow 1 from the next column to the left, converting it into 10 of the current unit.
+To take away long numbers, you start with the ones and move left. If a place has too few, you open one of the next larger place. It becomes 10 of the smaller one. This is called **regrouping**.
 
-The most challenging case is subtracting across zeros, like 4,003 − 1,257. When you reach the ones column (3 − 7), you need to borrow — but the tens column has a 0, so there's nothing to borrow from there. You must look further left to the hundreds place, which also has a 0. Keep going left until you find a nonzero digit (the thousands place has 4). You borrow 1 thousand, which becomes 10 hundreds; then borrow 1 hundred, which becomes 10 tens; then borrow 1 ten, which becomes 10 ones. After all that, your ones column has 13, and you can subtract. The chain-borrowing is just the same move repeated across multiple columns. Base-ten blocks make this tangible: physically break a thousand-cube into ten hundred-flats, then break one flat into ten ten-rods, then break one rod into ten unit cubes.
+Here is an example: 4,003 − 1,257.
 
-An alternative worth knowing is the **counting-up strategy**: instead of subtracting, find the difference by adding from the smaller number to the larger. To solve 4,003 − 1,257, ask "how much do I need to add to 1,257 to reach 4,003?" Count up to 1,260 (add 3), then to 1,300 (add 40), then to 2,000 (add 700), then to 4,000 (add 2,000), then to 4,003 (add 3). Total added: 3 + 40 + 700 + 2,000 + 3 = 2,746. This method avoids borrowing entirely and is especially useful when the numbers are far apart. Using both methods — and checking one with the other — builds deep number sense alongside algorithmic fluency.
+You cannot take 7 ones from 3. The tens are 0, and the hundreds are 0 too. So go to the thousands.
+
+Open 1 thousand. You have 3 thousands and 10 hundreds. Open 1 hundred. You have 9 hundreds and 10 tens. Open 1 ten. You have 9 tens and 13 ones.
+
+Now take away. 13 − 7 = 6. 9 − 5 = 4. 9 − 2 = 7. 3 − 1 = 2. The answer is 2,746.
+
+Check it with plus: 2,746 + 1,257 = 4,003.
+
+Taking away also tells how far apart two numbers are. So you can **count up** instead. This takes few jumps when the numbers are close. From 3,998 to 4,005 is 7.
+
+Another trick: make both numbers one smaller. The distance stays the same. 3,000 − 1,456 is as much as 2,999 − 1,455. Now nothing has to be opened.

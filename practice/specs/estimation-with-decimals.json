@@ -1,0 +1,1298 @@
+{
+ "topic": "estimation-with-decimals",
+ "understand": {
+  "first": "round first, then work with the easy numbers",
+  "guard": "an estimate shows at once when the point sits in the wrong place",
+  "way": "both numbers rounded up in a sum: the estimate is too high; both down: too low",
+  "minus": "in a difference, taking away too much makes the result too low",
+  "purpose": "how you round depends on what you need: with money you want to be sure, so you round up"
+ },
+ "can": {
+  "size": {
+   "claim": "recognize",
+   "does": "sees whether an answer can be right in size"
+  },
+  "about": {
+   "claim": "produce",
+   "does": "finds about how much it is"
+  },
+  "dir": {
+   "claim": "explain",
+   "does": "says whether an estimate is too high or too low"
+  },
+  "shop": {
+   "claim": "transfer",
+   "does": "finds out without an exact sum if the money is enough"
+  },
+  "point": {
+   "claim": "transfer",
+   "does": "puts a forgotten point back in its place"
+  }
+ },
+ "errors": {
+  "does-not-trust-it": {
+   "looks": "says that a right answer is wrong",
+   "suggests": "may expect a mistake, or rounded wrongly",
+   "next": "round both numbers and work it out: is it near?"
+  },
+  "misses-the-size": {
+   "looks": "accepts an answer ten times too large or too small",
+   "suggests": "may look at the digits only",
+   "next": "round both numbers first: about how much must it be?"
+  },
+  "wrong-direction": {
+   "looks": "sees or guesses the change, but the wrong way",
+   "suggests": "may have mixed up too much and too little",
+   "next": "say the estimate aloud, then compare"
+  },
+  "one-place-off": {
+   "looks": "ten times too large or too small",
+   "suggests": "may have lost the size of the numbers",
+   "next": "say each number rounded to a whole one"
+  },
+  "other-sum": {
+   "looks": "does another sum with the rounded numbers",
+   "suggests": "may have read the sign wrongly",
+   "next": "point to the sign and say what it means"
+  },
+  "uses-one-number-only": {
+   "looks": "gives only one of the two numbers, rounded",
+   "suggests": "took the first step",
+   "next": "now round the other number too, then work it out with both"
+  },
+  "looks-at-one-number": {
+   "looks": "goes by one of the two numbers",
+   "suggests": "may not compare how much each one changed",
+   "next": "write under each number how much was added or lost; which is more?"
+  },
+  "treats-minus-like-plus": {
+   "looks": "goes by the rule for sums",
+   "suggests": "may not see that a larger second number makes the result smaller",
+   "next": "try easy numbers: 10 less 4, and 10 less 5"
+  }
+ },
+ "lines": {
+  "size": "Do not work it out exactly. Is the size right?",
+  "size.ok": "round both numbers and work it out: the answer lies close to that",
+  "size.lo": "round both numbers and work it out: this answer is about ten times too small; the point sits in the wrong place",
+  "size.hi": "round both numbers and work it out: this answer is about ten times too large; the point sits in the wrong place",
+  "about.plus": "About how much is it?",
+  "about.plus.why": "round each number to the nearest whole one, then add",
+  "about.minus": "About how much is it?",
+  "about.minus.why": "round each number to the nearest whole one, then take away",
+  "about.times": "About how much is it?",
+  "about.times.why": "round each number to the nearest whole one, then multiply",
+  "about.share": "About how much is it?",
+  "about.share.why": "take whole numbers close by that divide with nothing left over",
+  "dir": "Both numbers were rounded. Is the estimate too high or too low?",
+  "dir.up": "both numbers were made larger, so the sum is too high",
+  "dir.down": "both numbers were made smaller, so the sum is too low",
+  "dir.mix": "one went up, one went down: the larger change decides",
+  "dir.minus": "look at both changes: a larger first number makes the result too high, a larger second number makes it too low; the larger change decides",
+  "dir.hi": "the changes add too much",
+  "dir.lo": "the changes lose too much"
+ },
+ "tasks": [
+  {
+   "id": "can-this-size-be-right",
+   "can": "size",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "size",
+    "groups": {
+     "ok": "yes, that fits",
+     "lo": "far too small",
+     "hi": "far too large"
+    },
+    "items": [
+     {
+      "g": "ok",
+      "t": "32.4 ÷ 9 = 3.6",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "7.62 × 4.9 = 37.338",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "5.61 × 4.6 = 25.806",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "15.6 ÷ 4 = 3.9",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "39.74 + 7.2 = 46.94",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "23.14 − 2.7 = 20.44",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "17.07 − 4.8 = 12.27",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "15.35 − 6.5 = 8.85",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "34.85 + 9 = 43.85",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "36.93 − 4.8 = 32.13",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "33.93 + 5.1 = 39.03",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "13.8 ÷ 3 = 4.6",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "31.49 + 8.8 = 40.29",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      }
+     },
+     {
+      "g": "ok",
+      "t": "3.7 + 7.8 = 11.5",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      }
+     },
+     {
+      "g": "lo",
+      "t": "40.2 ÷ 6 = 0.67",
+      "e": {
+       "ok": "misses-the-size",
+       "hi": "wrong-direction"
+      }
+     },
+     {
+      "g": "lo",
+      "t": "21.59 − 6.5 = 1.509",
+      "e": {
+       "ok": "misses-the-size",
+       "hi": "wrong-direction"
+      }
+     },
+     {
+      "g": "lo",
+      "t": "29.53 + 6.1 = 3.563",
+      "e": {
+       "ok": "misses-the-size",
+       "hi": "wrong-direction"
+      }
+     },
+     {
+      "g": "lo",
+      "t": "2.21 × 3.9 = 0.8619",
+      "e": {
+       "ok": "misses-the-size",
+       "hi": "wrong-direction"
+      }
+     },
+     {
+      "g": "lo",
+      "t": "20.12 + 9 = 2.912",
+      "e": {
+       "ok": "misses-the-size",
+       "hi": "wrong-direction"
+      }
+     },
+     {
+      "g": "lo",
+      "t": "35.24 − 6.1 = 2.914",
+      "e": {
+       "ok": "misses-the-size",
+       "hi": "wrong-direction"
+      }
+     },
+     {
+      "g": "lo",
+      "t": "36.48 − 8.3 = 2.818",
+      "e": {
+       "ok": "misses-the-size",
+       "hi": "wrong-direction"
+      }
+     },
+     {
+      "g": "lo",
+      "t": "41.5 ÷ 5 = 0.83",
+      "e": {
+       "ok": "misses-the-size",
+       "hi": "wrong-direction"
+      }
+     },
+     {
+      "g": "lo",
+      "t": "8.04 − 3.6 = 0.444",
+      "e": {
+       "ok": "misses-the-size",
+       "hi": "wrong-direction"
+      }
+     },
+     {
+      "g": "lo",
+      "t": "9.22 + 5 = 1.422",
+      "e": {
+       "ok": "misses-the-size",
+       "hi": "wrong-direction"
+      }
+     },
+     {
+      "g": "lo",
+      "t": "21.45 + 6.3 = 2.775",
+      "e": {
+       "ok": "misses-the-size",
+       "hi": "wrong-direction"
+      }
+     },
+     {
+      "g": "lo",
+      "t": "72.9 ÷ 9 = 0.81",
+      "e": {
+       "ok": "misses-the-size",
+       "hi": "wrong-direction"
+      }
+     },
+     {
+      "g": "lo",
+      "t": "2.98 × 5.1 = 1.5198",
+      "e": {
+       "ok": "misses-the-size",
+       "hi": "wrong-direction"
+      }
+     },
+     {
+      "g": "lo",
+      "t": "20.94 + 3.8 = 2.474",
+      "e": {
+       "ok": "misses-the-size",
+       "hi": "wrong-direction"
+      }
+     },
+     {
+      "g": "hi",
+      "t": "28.9 + 4.9 = 338",
+      "e": {
+       "ok": "misses-the-size",
+       "lo": "wrong-direction"
+      }
+     },
+     {
+      "g": "hi",
+      "t": "6.18 × 3.1 = 191.58",
+      "e": {
+       "ok": "misses-the-size",
+       "lo": "wrong-direction"
+      }
+     },
+     {
+      "g": "hi",
+      "t": "8.25 × 4.8 = 396",
+      "e": {
+       "ok": "misses-the-size",
+       "lo": "wrong-direction"
+      }
+     },
+     {
+      "g": "hi",
+      "t": "69.6 ÷ 8 = 87",
+      "e": {
+       "ok": "misses-the-size",
+       "lo": "wrong-direction"
+      }
+     },
+     {
+      "g": "hi",
+      "t": "7.36 − 2.8 = 45.6",
+      "e": {
+       "ok": "misses-the-size",
+       "lo": "wrong-direction"
+      }
+     },
+     {
+      "g": "hi",
+      "t": "28.7 + 7.1 = 358",
+      "e": {
+       "ok": "misses-the-size",
+       "lo": "wrong-direction"
+      }
+     },
+     {
+      "g": "hi",
+      "t": "7.94 × 4.7 = 373.18",
+      "e": {
+       "ok": "misses-the-size",
+       "lo": "wrong-direction"
+      }
+     },
+     {
+      "g": "hi",
+      "t": "11.51 + 8.7 = 202.1",
+      "e": {
+       "ok": "misses-the-size",
+       "lo": "wrong-direction"
+      }
+     },
+     {
+      "g": "hi",
+      "t": "48.8 ÷ 8 = 61",
+      "e": {
+       "ok": "misses-the-size",
+       "lo": "wrong-direction"
+      }
+     },
+     {
+      "g": "hi",
+      "t": "36.53 + 6.8 = 433.3",
+      "e": {
+       "ok": "misses-the-size",
+       "lo": "wrong-direction"
+      }
+     },
+     {
+      "g": "hi",
+      "t": "23.06 − 4.1 = 189.6",
+      "e": {
+       "ok": "misses-the-size",
+       "lo": "wrong-direction"
+      }
+     },
+     {
+      "g": "hi",
+      "t": "5.6 × 4.6 = 257.6",
+      "e": {
+       "ok": "misses-the-size",
+       "lo": "wrong-direction"
+      }
+     },
+     {
+      "g": "hi",
+      "t": "8.96 × 4.6 = 412.16",
+      "e": {
+       "ok": "misses-the-size",
+       "lo": "wrong-direction"
+      }
+     },
+     {
+      "g": "hi",
+      "t": "2.26 × 4.6 = 103.96",
+      "e": {
+       "ok": "misses-the-size",
+       "lo": "wrong-direction"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "about-how-much",
+   "can": "about",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "about",
+    "items": [
+     {
+      "id": "plus",
+      "show": "35.74 + 4.2",
+      "a": "40",
+      "no": {
+       "4": "one-place-off",
+       "400": "one-place-off"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "34.25 − 4.2",
+      "a": "30",
+      "no": {
+       "34": "uses-one-number-only",
+       "38": "other-sum"
+      }
+     },
+     {
+      "id": "times",
+      "show": "8.76 × 2.8",
+      "a": "27",
+      "no": {
+       "6": "other-sum",
+       "12": "other-sum"
+      }
+     },
+     {
+      "id": "share",
+      "show": "15.6 ÷ 3",
+      "a": "5",
+      "no": {
+       "3": "uses-one-number-only",
+       "15": "uses-one-number-only"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "8.85 + 3.8",
+      "a": "13",
+      "no": {
+       "5": "other-sum",
+       "9": "uses-one-number-only"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "10.94 − 2.9",
+      "a": "8",
+      "no": {
+       "3": "uses-one-number-only",
+       "80": "one-place-off"
+      }
+     },
+     {
+      "id": "times",
+      "show": "8.04 × 3.8",
+      "a": "32",
+      "no": {
+       "12": "other-sum",
+       "320": "one-place-off"
+      }
+     },
+     {
+      "id": "share",
+      "show": "24.3 ÷ 3",
+      "a": "8",
+      "no": {
+       "21": "other-sum",
+       "80": "one-place-off"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "6.72 + 2.7",
+      "a": "10",
+      "no": {
+       "1": "one-place-off",
+       "7": "uses-one-number-only"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "25.9 − 2",
+      "a": "24",
+      "no": {
+       "28": "other-sum",
+       "240": "one-place-off"
+      }
+     },
+     {
+      "id": "times",
+      "show": "2.17 × 5.8",
+      "a": "12",
+      "no": {
+       "2": "uses-one-number-only",
+       "6": "uses-one-number-only"
+      }
+     },
+     {
+      "id": "share",
+      "show": "20.8 ÷ 4",
+      "a": "5",
+      "no": {
+       "16": "other-sum",
+       "50": "one-place-off"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "28.87 + 2.7",
+      "a": "32",
+      "no": {
+       "26": "other-sum",
+       "320": "one-place-off"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "18.92 − 6.8",
+      "a": "12",
+      "no": {
+       "7": "uses-one-number-only",
+       "19": "uses-one-number-only"
+      }
+     },
+     {
+      "id": "times",
+      "show": "3.22 × 5.2",
+      "a": "15",
+      "no": {
+       "8": "other-sum",
+       "150": "one-place-off"
+      }
+     },
+     {
+      "id": "share",
+      "show": "61.2 ÷ 9",
+      "a": "7",
+      "no": {
+       "9": "uses-one-number-only",
+       "70": "one-place-off"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "22.76 + 7.7",
+      "a": "31",
+      "no": {
+       "15": "other-sum",
+       "23": "uses-one-number-only"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "16.73 − 5.3",
+      "a": "12",
+      "no": {
+       "22": "other-sum",
+       "120": "one-place-off"
+      }
+     },
+     {
+      "id": "times",
+      "show": "3.21 × 2.7",
+      "a": "9",
+      "no": {
+       "3": "uses-one-number-only",
+       "6": "other-sum"
+      }
+     },
+     {
+      "id": "share",
+      "show": "20.7 ÷ 3",
+      "a": "7",
+      "no": {
+       "3": "uses-one-number-only",
+       "70": "one-place-off"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "23.93 + 9",
+      "a": "33",
+      "no": {
+       "15": "other-sum",
+       "24": "uses-one-number-only"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "31.19 − 4",
+      "a": "27",
+      "no": {
+       "35": "other-sum",
+       "270": "one-place-off"
+      }
+     },
+     {
+      "id": "times",
+      "show": "3.95 × 2.3",
+      "a": "8",
+      "no": {
+       "6": "other-sum",
+       "80": "one-place-off"
+      }
+     },
+     {
+      "id": "share",
+      "show": "13.4 ÷ 2",
+      "a": "7",
+      "no": {
+       "2": "uses-one-number-only",
+       "70": "one-place-off"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "4.85 + 4.9",
+      "a": "10",
+      "no": {
+       "1": "one-place-off",
+       "100": "one-place-off"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "17.05 − 4.2",
+      "a": "13",
+      "no": {
+       "17": "uses-one-number-only",
+       "21": "other-sum"
+      }
+     },
+     {
+      "id": "times",
+      "show": "8.08 × 3.8",
+      "a": "32",
+      "no": {
+       "4": "other-sum",
+       "12": "other-sum"
+      }
+     },
+     {
+      "id": "share",
+      "show": "35.5 ÷ 5",
+      "a": "7",
+      "no": {
+       "35": "uses-one-number-only",
+       "70": "one-place-off"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "39.96 + 8.1",
+      "a": "48",
+      "no": {
+       "8": "uses-one-number-only",
+       "40": "uses-one-number-only"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "11.81 − 3.7",
+      "a": "8",
+      "no": {
+       "4": "uses-one-number-only",
+       "80": "one-place-off"
+      }
+     },
+     {
+      "id": "times",
+      "show": "8.91 × 2.2",
+      "a": "18",
+      "no": {
+       "7": "other-sum",
+       "11": "other-sum"
+      }
+     },
+     {
+      "id": "share",
+      "show": "42.4 ÷ 8",
+      "a": "5",
+      "no": {
+       "8": "uses-one-number-only",
+       "50": "one-place-off"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "5.13 + 7.1",
+      "a": "12",
+      "no": {
+       "5": "uses-one-number-only",
+       "120": "one-place-off"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "38.97 − 4",
+      "a": "35",
+      "no": {
+       "43": "other-sum",
+       "350": "one-place-off"
+      }
+     },
+     {
+      "id": "times",
+      "show": "2.3 × 4.7",
+      "a": "10",
+      "no": {
+       "1": "one-place-off",
+       "7": "other-sum"
+      }
+     },
+     {
+      "id": "share",
+      "show": "52.8 ÷ 6",
+      "a": "9",
+      "no": {
+       "6": "uses-one-number-only",
+       "48": "other-sum"
+      }
+     },
+     {
+      "id": "plus",
+      "show": "25.01 + 4.1",
+      "a": "29",
+      "no": {
+       "21": "other-sum",
+       "25": "uses-one-number-only"
+      }
+     },
+     {
+      "id": "minus",
+      "show": "13.82 − 3.3",
+      "a": "11",
+      "no": {
+       "3": "uses-one-number-only",
+       "17": "other-sum"
+      }
+     },
+     {
+      "id": "times",
+      "show": "8.21 × 2.9",
+      "a": "24",
+      "no": {
+       "11": "other-sum",
+       "240": "one-place-off"
+      }
+     },
+     {
+      "id": "share",
+      "show": "35.2 ÷ 4",
+      "a": "9",
+      "no": {
+       "36": "uses-one-number-only",
+       "90": "one-place-off"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "too-high-or-too-low",
+   "can": "dir",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "dir",
+    "groups": {
+     "hi": "too high",
+     "lo": "too low"
+    },
+    "items": [
+     {
+      "g": "hi",
+      "w": "up",
+      "t": "31.7 + 7.8 is about 32 + 8",
+      "e": {
+       "lo": "wrong-direction"
+      }
+     },
+     {
+      "g": "hi",
+      "w": "up",
+      "t": "11.7 + 7.8 is about 12 + 8",
+      "e": {
+       "lo": "wrong-direction"
+      }
+     },
+     {
+      "g": "hi",
+      "w": "up",
+      "t": "16.8 + 7.9 is about 17 + 8",
+      "e": {
+       "lo": "wrong-direction"
+      }
+     },
+     {
+      "g": "hi",
+      "w": "up",
+      "t": "27.6 + 1.9 is about 28 + 2",
+      "e": {
+       "lo": "wrong-direction"
+      }
+     },
+     {
+      "g": "hi",
+      "w": "up",
+      "t": "11.7 + 5.6 is about 12 + 6",
+      "e": {
+       "lo": "wrong-direction"
+      }
+     },
+     {
+      "g": "hi",
+      "w": "mix",
+      "t": "36.7 + 3.2 is about 37 + 3",
+      "e": {
+       "lo": "looks-at-one-number"
+      }
+     },
+     {
+      "g": "hi",
+      "w": "mix",
+      "t": "11.6 + 4.3 is about 12 + 4",
+      "e": {
+       "lo": "looks-at-one-number"
+      }
+     },
+     {
+      "g": "hi",
+      "w": "mix",
+      "t": "26.2 + 8.7 is about 26 + 9",
+      "e": {
+       "lo": "looks-at-one-number"
+      }
+     },
+     {
+      "g": "hi",
+      "w": "mix",
+      "t": "35.2 + 7.6 is about 35 + 8",
+      "e": {
+       "lo": "looks-at-one-number"
+      }
+     },
+     {
+      "g": "hi",
+      "w": "mix",
+      "t": "14.2 + 2.6 is about 14 + 3",
+      "e": {
+       "lo": "looks-at-one-number"
+      }
+     },
+     {
+      "g": "hi",
+      "w": "mix",
+      "t": "21.2 + 1.6 is about 21 + 2",
+      "e": {
+       "lo": "looks-at-one-number"
+      }
+     },
+     {
+      "g": "hi",
+      "w": "mix",
+      "t": "13.3 + 3.6 is about 13 + 4",
+      "e": {
+       "lo": "looks-at-one-number"
+      }
+     },
+     {
+      "g": "hi",
+      "w": "minus",
+      "t": "30.1 − 4.2 is about 30 − 4",
+      "e": {
+       "lo": "treats-minus-like-plus"
+      }
+     },
+     {
+      "g": "hi",
+      "w": "minus",
+      "t": "37.1 − 7.2 is about 37 − 7",
+      "e": {
+       "lo": "treats-minus-like-plus"
+      }
+     },
+     {
+      "g": "hi",
+      "w": "minus",
+      "t": "27.1 − 5.4 is about 27 − 5",
+      "e": {
+       "lo": "treats-minus-like-plus"
+      }
+     },
+     {
+      "g": "hi",
+      "w": "minus",
+      "t": "19.2 − 4.4 is about 19 − 4",
+      "e": {
+       "lo": "treats-minus-like-plus"
+      }
+     },
+     {
+      "g": "hi",
+      "w": "minus",
+      "t": "34.2 − 5.3 is about 34 − 5",
+      "e": {
+       "lo": "treats-minus-like-plus"
+      }
+     },
+     {
+      "g": "hi",
+      "w": "minus",
+      "t": "14.7 − 4.8 is about 15 − 5",
+      "e": {
+       "lo": "wrong-direction"
+      }
+     },
+     {
+      "g": "hi",
+      "w": "minus",
+      "t": "29.6 − 4.7 is about 30 − 5",
+      "e": {
+       "lo": "wrong-direction"
+      }
+     },
+     {
+      "g": "hi",
+      "w": "minus",
+      "t": "17.8 − 4.4 is about 18 − 4",
+      "e": {
+       "lo": "treats-minus-like-plus"
+      }
+     },
+     {
+      "g": "hi",
+      "w": "minus",
+      "t": "30.6 − 2.4 is about 31 − 2",
+      "e": {
+       "lo": "wrong-direction"
+      }
+     },
+     {
+      "g": "lo",
+      "w": "down",
+      "t": "22.2 + 7.2 is about 22 + 7",
+      "e": {
+       "hi": "wrong-direction"
+      }
+     },
+     {
+      "g": "lo",
+      "w": "down",
+      "t": "34.1 + 2.2 is about 34 + 2",
+      "e": {
+       "hi": "wrong-direction"
+      }
+     },
+     {
+      "g": "lo",
+      "w": "down",
+      "t": "38.3 + 9.1 is about 38 + 9",
+      "e": {
+       "hi": "wrong-direction"
+      }
+     },
+     {
+      "g": "lo",
+      "w": "down",
+      "t": "29.1 + 3.4 is about 29 + 3",
+      "e": {
+       "hi": "wrong-direction"
+      }
+     },
+     {
+      "g": "lo",
+      "w": "down",
+      "t": "34.1 + 9.2 is about 34 + 9",
+      "e": {
+       "hi": "wrong-direction"
+      }
+     },
+     {
+      "g": "lo",
+      "w": "mix",
+      "t": "30.3 + 5.9 is about 30 + 6",
+      "e": {
+       "hi": "looks-at-one-number"
+      }
+     },
+     {
+      "g": "lo",
+      "w": "mix",
+      "t": "27.3 + 2.8 is about 27 + 3",
+      "e": {
+       "hi": "looks-at-one-number"
+      }
+     },
+     {
+      "g": "lo",
+      "w": "mix",
+      "t": "30.7 + 6.4 is about 31 + 6",
+      "e": {
+       "hi": "looks-at-one-number"
+      }
+     },
+     {
+      "g": "lo",
+      "w": "mix",
+      "t": "16.9 + 2.2 is about 17 + 2",
+      "e": {
+       "hi": "looks-at-one-number"
+      }
+     },
+     {
+      "g": "lo",
+      "w": "mix",
+      "t": "27.7 + 8.4 is about 28 + 8",
+      "e": {
+       "hi": "looks-at-one-number"
+      }
+     },
+     {
+      "g": "lo",
+      "w": "mix",
+      "t": "17.9 + 9.2 is about 18 + 9",
+      "e": {
+       "hi": "looks-at-one-number"
+      }
+     },
+     {
+      "g": "lo",
+      "w": "mix",
+      "t": "17.7 + 5.4 is about 18 + 5",
+      "e": {
+       "hi": "looks-at-one-number"
+      }
+     },
+     {
+      "g": "lo",
+      "w": "minus",
+      "t": "22.9 − 1.7 is about 23 − 2",
+      "e": {
+       "hi": "treats-minus-like-plus"
+      }
+     },
+     {
+      "g": "lo",
+      "w": "minus",
+      "t": "16.9 − 5.6 is about 17 − 6",
+      "e": {
+       "hi": "treats-minus-like-plus"
+      }
+     },
+     {
+      "g": "lo",
+      "w": "minus",
+      "t": "34.8 − 3.6 is about 35 − 4",
+      "e": {
+       "hi": "treats-minus-like-plus"
+      }
+     },
+     {
+      "g": "lo",
+      "w": "minus",
+      "t": "10.8 − 1.6 is about 11 − 2",
+      "e": {
+       "hi": "treats-minus-like-plus"
+      }
+     },
+     {
+      "g": "lo",
+      "w": "minus",
+      "t": "15.8 − 4.7 is about 16 − 5",
+      "e": {
+       "hi": "treats-minus-like-plus"
+      }
+     },
+     {
+      "g": "lo",
+      "w": "minus",
+      "t": "37.4 − 6.3 is about 37 − 6",
+      "e": {
+       "hi": "wrong-direction"
+      }
+     },
+     {
+      "g": "lo",
+      "w": "minus",
+      "t": "16.2 − 3.1 is about 16 − 3",
+      "e": {
+       "hi": "wrong-direction"
+      }
+     },
+     {
+      "g": "lo",
+      "w": "minus",
+      "t": "13.3 − 8.8 is about 13 − 9",
+      "e": {
+       "hi": "wrong-direction"
+      }
+     },
+     {
+      "g": "lo",
+      "w": "minus",
+      "t": "17.1 − 4.7 is about 17 − 5",
+      "e": {
+       "hi": "treats-minus-like-plus"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "is-the-money-enough",
+   "can": "shop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "$2.75, $4.60, $1.90, $7.80",
+      "m": "$18",
+      "r": "rounded up 3, 5, 2 and 8: 18, so it is enough for sure",
+      "x": "$17.05"
+     },
+     {
+      "p": "$3.20, $5.40, $6.30, $4.40",
+      "m": "$22",
+      "r": "rounded up 4, 6, 7 and 5: 22, so it is enough for sure; to the nearest dollar 3, 5, 6 and 4: only 18",
+      "x": "$19.30"
+     },
+     {
+      "p": "$2.50, $4.80, $6.90, $7.70",
+      "m": "$20",
+      "r": "rounded down 2, 4, 6 and 7: already 19, and the cents come to more than 2 dollars: not enough",
+      "x": "$21.90"
+     }
+    ]
+   },
+   "materials": "paper slips with made-up prices: {p} | four things to put them on",
+   "setup": "child lays out a shop with the four price slips | say: you have {m} and want all four",
+   "ask": "ask: is it enough? do not add exactly; how can you be sure? | one way: {r} | then add exactly and compare | answer: {x} | ask: when you want to be sure, is it better to round up or to the nearest dollar?",
+   "watch": [
+    {
+     "see": "rounds every price up to be on the safe side",
+     "means": "chooses the way that fits the purpose",
+     "next": "ask: when would rounding down be the safe way?"
+    },
+    {
+     "see": "rounds to the nearest dollar and is unsure at the end",
+     "means": "good for \"about\", not always for \"enough\"",
+     "next": "ask: how much could it be wrong, and which way?"
+    },
+    {
+     "see": "adds exactly in the head",
+     "means": "right, only slower",
+     "next": "ask: could you do it before the next person in the line?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "who-lost-the-point",
+   "can": "point",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "6.93 × 2.1",
+      "d": "14553",
+      "a": "14.553, since 7 times 2 is 14"
+     },
+     {
+      "s": "4.78 + 13.4",
+      "d": "1818",
+      "a": "18.18, since 5 and 13 make 18"
+     },
+     {
+      "s": "38.4 ÷ 6",
+      "d": "64",
+      "a": "6.4, since 36 divided by 6 is 6"
+     },
+     {
+      "s": "12.6 − 3.85",
+      "d": "875",
+      "a": "8.75, since 13 less 4 is 9"
+     }
+    ]
+   },
+   "materials": "paper | pencil | a small paper dot for the point",
+   "setup": "write {s} and under it the digits {d}, with no point",
+   "ask": "say: the digits are right, only the point got lost | ask: where does it go? lay the paper dot there; no exact sum | answer: {a} | ask: how did you know? what would the answer be if the dot were one place further to the right?",
+   "watch": [
+    {
+     "see": "rounds, then lays the dot",
+     "means": "uses the estimate as a guard",
+     "next": "ask: could there be two places that fit?"
+    },
+    {
+     "see": "counts places after the point in both numbers",
+     "means": "works for times sums only",
+     "next": "ask: does that work for a sum with plus? try it"
+    },
+    {
+     "see": "puts the dot under the dots above",
+     "means": "works when adding, not when multiplying",
+     "next": "ask: about how much must it be?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "rounding one decimal": "rounding-decimals",
+  "exact sums": "adding-subtracting-decimals"
+ },
+ "sources": [
+  "https://math.libretexts.org/Courses/Canada_College/Canada_College_SPARK_Club_Math_OER_for_Ravenswood_MS/02%3A_Fifth_Grade_Math/2.07%3A_Adding_Subtracting_and_Multiplying_Decimals/2.7.02%3A_Common_Mistakes_with_Adding_and_Subtracting_Decimals"
+ ]
+}

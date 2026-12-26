@@ -1,0 +1,212 @@
+{
+ "title": "Alloys: mixed metals",
+ "intro": "Your child is learning that an alloy is a metal with something else mixed all through it, and why people make such mixtures.",
+ "errors": {
+  "other-guess": {
+   "means": "This may be a guess, or a word that is new to your child.",
+   "next": "Ask, \"Which words in the story helped you?\""
+  },
+  "looks-like-one": {
+   "means": "Nothing shows your child that there is more than one material in it.",
+   "next": "Ask, \"What was melted together to make it?\""
+  },
+  "any-mixture": {
+   "means": "Your child may call any mixture, or anything shiny, an alloy, since the word mixture is in the meaning.",
+   "next": "Ask, \"Is it a metal? Is something else mixed all through it?\""
+  },
+  "side-by-side": {
+   "means": "Your child may call it an alloy because two metals are in one thing.",
+   "next": "Ask, \"Could you point at the place where one ends?\""
+  },
+  "always-stronger": {
+   "means": "Your child may think an alloy is better in every way, since the best known ones are strong.",
+   "next": "Ask, \"What does a wire need?\" Pure copper carries electricity better."
+  },
+  "pure-is-better": {
+   "means": "Pure may sound to your child like the better thing.",
+   "next": "Ask, \"Why does nobody make scissors of pure gold?\""
+  },
+  "new-metal-from-nothing": {
+   "means": "Your child may think the parts are gone, or that something new came from nowhere.",
+   "next": "Ask, \"If 9 kilograms and 1 kilogram went in, how much does the bronze weigh?\""
+  }
+ },
+ "tasks": {
+  "alloy-or-not": {
+   "title": "Alloy or not?",
+   "about": "This checks whether your child can tell an alloy from a single metal and from things only put together."
+  },
+  "why-mix-metals": {
+   "title": "Why mix metals?",
+   "about": "This checks whether your child can give the reason for an alloy and read simple test results."
+  },
+  "jam-the-rows": {
+   "title": "Jam the rows",
+   "materials": "You need about 20 caps of one size from milk or juice bottles, {other}, a ruler and a table.",
+   "setup": "The caps are the atoms of a metal. Lay two straight rows close together, each cap touching its neighbors.",
+   "say": "Say, \"This is a pure metal. All atoms are equal.\" Hold the lower row still with the ruler while your child pushes the upper row along from one end. It slips along. Take three caps out of the lower row, put {other} in their places and ask, \"Easier or harder to push now?\" The upper row bumps and catches. Ask, \"Which is harder to bend, the pure metal or the alloy? Why? Where is the model wrong?\" Real atoms are far smaller, there are countless rows, and they hold on to each other.",
+   "watch": [
+    {
+     "see": "Says the odd ones are in the way.",
+     "means": "Your child has the main idea.",
+     "next": "Ask, \"What if half of them were big ones?\""
+    },
+    {
+     "see": "Says the big ones are stronger.",
+     "means": "Your child is looking at the piece and not at the rows.",
+     "next": "Ask, \"Did the big one hold the caps, or did it make the row crooked?\""
+    },
+    {
+     "see": "Sees the rows slip as easily as before.",
+     "means": "The rows may not touch each other.",
+     "next": "Push both rows close together and try again."
+    },
+    {
+     "see": "Finds a fault in the model.",
+     "means": "That is very good, since every model has some.",
+     "next": "Ask, \"What does it still show well?\""
+    }
+   ],
+   "safety": "Caps and lids are a choking risk for a child under 3 or one who mouths things, so count them before and after. Keep fingers away from the edge of the ruler."
+  },
+  "metal-hunt": {
+   "title": "Metal hunt",
+   "materials": "You need paper, a pencil and {place}.",
+   "setup": "Your child only looks and points. You take things down and hand over only what is blunt and cold. Draw a list with three columns: thing, metal, why this metal.",
+   "say": "Say, \"Find five metal things. What could each be made of?\" Look for marks: stainless, 18/10 (chromium and nickel in steel), 925 (sterling silver), 14K (gold), brass, cast iron. A hint: {hint}. Ask, \"Why did the maker take this alloy and not pure iron or pure gold?\" Nearly every metal thing at home is an alloy, and pure copper in wires is the big exception.",
+   "watch": [
+    {
+     "see": "Gives a reason from the job, such as must not rust or must not bend.",
+     "means": "Your child is thinking like a maker.",
+     "next": "Ask, \"What would go wrong with pure gold?\""
+    },
+    {
+     "see": "Calls all of it steel.",
+     "means": "Steel is by far the most common.",
+     "next": "Ask, \"Which ones are yellow or reddish? Which are very light?\""
+    },
+    {
+     "see": "Finds no mark.",
+     "means": "Most things have none.",
+     "next": "Write \"we do not know\", which is a true answer."
+    },
+    {
+     "see": "Says all shiny things are one metal.",
+     "means": "They do look alike.",
+     "next": "Compare the color of a key and a spoon side by side."
+    }
+   ],
+   "safety": "No knives, blades, tools or cans with sharp rims, and nothing from the stove or oven or anything hot. Nothing that is plugged in: no cord is touched or opened. Coins, keys and rings are a choking risk for a child under 3 or one who mouths things, so count them before and after."
+  },
+  "metal-shop": {
+   "title": "The metal shop",
+   "materials": "You need paper and a pencil.",
+   "setup": "Read the list aloud. Pure copper: carries electricity best, soft. Brass: hard enough, yellow, easy to shape. Steel: very strong, cheap, rusts. Stainless steel: strong, does not rust easily, costs more. Pure gold: never rusts, very soft, costs very much. Aluminum alloy: light, fairly strong.",
+   "say": "Say, \"I am a customer. I need {job}. Sell me one, and tell me why.\" Your child chooses and gives two reasons. Complain once: \"{but}.\" One good answer: {ans}. Then swap: your child is the customer and invents a job.",
+   "watch": [
+    {
+     "see": "Gives a reason from the list and one of their own.",
+     "means": "Your child is weighing one property against another.",
+     "next": "Ask, \"When would you choose the other one?\""
+    },
+    {
+     "see": "Always takes the strongest.",
+     "means": "Strong sounds best.",
+     "next": "Ask, \"Can the customer carry it? Will it rust?\""
+    },
+    {
+     "see": "Chooses another metal and has a good reason.",
+     "means": "More than one can be right.",
+     "next": "Say so, and ask what it would cost."
+    },
+    {
+     "see": "Is stuck.",
+     "means": "There are too many choices at once.",
+     "next": "Cross out two that would surely fail."
+    }
+   ],
+   "safety": "This is talk and paper only. No real tools or metals are needed."
+  }
+ },
+ "lines": {
+  "aly": "Is this an alloy? Tap one. Then tap the check mark.",
+  "aly.a": "A metal has something else mixed all through it.",
+  "aly.n": "It is one metal alone, or no metal, or things only put together.",
+  "aly.r1": "Brass is copper and zinc.",
+  "aly.r2": "Bronze is copper and tin.",
+  "aly.r3": "Stainless steel is iron with chromium and often nickel.",
+  "aly.r4": "Steel is iron with a little carbon.",
+  "aly.r5": "14 of its 24 parts are gold. The rest is other metal, such as copper and silver.",
+  "aly.r6": "Sterling silver has a little copper in it.",
+  "aly.r7": "It is copper with one quarter nickel, melted together.",
+  "aly.r8": "That is steel. Carbon is not a metal, and it still counts.",
+  "aly.r9": "Cast iron is iron with carbon in it.",
+  "aly.r10": "Bronze is copper and tin.",
+  "aly.r11": "Brass is copper and zinc.",
+  "aly.r12": "Steel is iron with a little carbon.",
+  "aly.r13": "It is one metal alone.",
+  "aly.r14": "They only lie side by side. Each nail is still one or the other.",
+  "aly.r15": "They are only joined. You can point at the place where one ends.",
+  "aly.r16": "It is a mixture, but there is no metal in it.",
+  "aly.r17": "It only looks like metal.",
+  "aly.r18": "24 of 24 parts are gold, so it is gold alone.",
+  "aly.r19": "They are only shaken together. A magnet takes the iron out.",
+  "aly.r20": "The color lies on top, and wood is no metal.",
+  "aly.r21": "It is one metal alone.",
+  "aly.r22": "Glass is no metal.",
+  "aly.r23": "The zinc lies on the iron like a skin. It is not mixed through.",
+  "aly.r24": "It is a mixture of stony stuff, with no metal in it.",
+  "aly.r25": "Plastic and copper are only side by side.",
+  "aly.r26": "It is one metal alone.",
+  "aly.r27": "Each ring keeps its own metal.",
+  "aly.r28": "A diamond is carbon alone, and no metal.",
+  "why.soft": "What does that do? Tap one. Then tap the check mark.",
+  "why.soft.why": "Copper atoms sit among the gold atoms and stop the rows from sliding.",
+  "why.mass": "How much bronze is there? Tap one. Then tap the check mark.",
+  "why.mass.why": "Both metals are still there, mixed all through.",
+  "why.rust": "Which would you use for a sink? Tap one. Then tap the check mark.",
+  "why.rust.why": "An alloy can be made so that it does not rust. That is stainless steel.",
+  "why.wire": "What is better inside a cord? Tap one. Then tap the check mark.",
+  "why.wire.why": "The job decides: here only carrying counts, and mixing makes that worse.",
+  "why.rows": "Why does it bend easily? Tap one. Then tap the check mark.",
+  "why.rows.why": "Equal rows slip past each other. Bigger or smaller atoms among them get in the way.",
+  "why.look": "What does that show? Tap one. Then tap the check mark.",
+  "why.look.why": "The atoms of copper and zinc are far too small to see.",
+  "why.karat": "How much of the ring is gold? Tap one. Then tap the check mark.",
+  "why.karat.why": "12 of 24 parts are gold, and that is one half.",
+  "why.dent": "What do we learn? Tap one. Then tap the check mark.",
+  "why.dent.why": "A smaller dent means a harder metal. The drop was the same.",
+  "why.solder": "Why is the mix useful? Tap one. Then tap the check mark.",
+  "why.solder.why": "Some alloys are made to melt early, not to be strong.",
+  "why.air": "What do builders do? Tap one. Then tap the check mark.",
+  "why.air.why": "A little copper or another metal makes aluminum much harder, and it stays light.",
+  "why.layers": "Is the sandwich itself an alloy? Tap one. Then tap the check mark.",
+  "why.layers.why": "In an alloy the parts are mixed all through. A layer itself can be an alloy.",
+  "why.carbon": "Is steel an alloy? Tap one. Then tap the check mark.",
+  "why.carbon.why": "One part must be a metal. The other may be something else.",
+  "why.more": "What is the rule? Tap one. Then tap the check mark.",
+  "why.more.why": "An alloy is like a recipe: too much of one thing spoils it.",
+  "why.bell": "What is a good answer? Tap one. Then tap the check mark.",
+  "why.bell.why": "Pure does not mean good. Copper alone is softer and gets dents.",
+  "why.apart": "Will that work? Tap one. Then tap the check mark.",
+  "why.apart.why": "The tin is still there, atom by atom among the copper.",
+  "why.brass": "What is it now? Tap one. Then tap the check mark.",
+  "why.brass.why": "Both metals are still in it, mixed all through.",
+  "why.coin": "What is the coin made of? Tap one. Then tap the check mark.",
+  "why.coin.why": "Copper and nickel are mixed all through it.",
+  "why.pipe": "Is the pipe an alloy now? Tap one. Then tap the check mark.",
+  "why.pipe.why": "In an alloy the other part is mixed all through the metal.",
+  "why.zinc": "What has become of the zinc? Tap one. Then tap the check mark.",
+  "why.zinc.why": "Mixing changes the order of the atoms, not what they are.",
+  "why.salt": "What do you answer? Tap one. Then tap the check mark.",
+  "why.salt.why": "An alloy is a metal with something else mixed in.",
+  "why.carbon2": "What makes the difference? Tap one. Then tap the check mark.",
+  "why.carbon2.why": "The carbon atoms stop the rows of iron atoms from sliding.",
+  "why.karat18": "What are the other 6 parts? Tap one. Then tap the check mark.",
+  "why.karat18.why": "The other metals make the ring harder.",
+  "why.advert": "What do you think? Tap one. Then tap the check mark.",
+  "why.advert.why": "Each alloy is made for a job. No metal is best at everything.",
+  "why.racer": "Why may a racer choose the aluminum alloy? Tap one. Then tap the check mark.",
+  "why.racer.why": "For a racer little weight counts. No metal is too strong to break."
+ }
+}

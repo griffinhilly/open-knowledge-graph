@@ -24,60 +24,77 @@ status: validated
 # Rounding to the Nearest Hundred
 
 ## Core Idea
-Rounding to the nearest hundred means replacing a number with the closest multiple of 100. Look at the tens digit: if it is 5 or more, round up; if it is 4 or fewer, round down. For example, 347 rounds to 300 and 682 rounds to 700. Rounding to hundreds is useful for estimating sums and differences of larger numbers.
+The nearest hundred is the hundred with the shortest way from your number. 347 is 47 from 300 and 53 from 400, so it rounds to 300. The middle between 300 and 400 is 350: before it you go down, past it you go up. The tens digit tells you the side, so 347, with 4 tens, is before the middle, and 682, with 8 tens, rounds to 700. 350 itself is just as far from both, and people agreed to go up.
 
 ## How It's Best Learned
-Use number lines marked with hundreds to show where numbers fall. Have students name the two surrounding hundreds before deciding which is closer. Contrast with rounding to the nearest ten to solidify place-value understanding.
+1. Write the two hundreds around 463: 400 and 500.
+2. Write the middle between them: 450.
+3. Is 463 before the middle or past it? It is past, so it rounds to 500.
+4. Do the same with 847, 208 and 976.
+5. Cover a digit: write 3, then a hidden digit, then 7. For which hidden digits does it round to 300, and for which to 400? The digits 0 to 4 give 300, and 5 to 9 give 400.
+6. Round 449 in one go. It is 400. Do not go to 450 first.
+
+If you are stuck, draw a line with the two hundreds and the middle.
 
 ## Common Misconceptions
-- Students look at the ones digit instead of the tens digit when rounding to the nearest hundred.
-- 950 rounds to 1,000 (not 900), which surprises students who expect the hundreds digit to stay the same.
+- You may look at the ones digit. For hundreds the tens digit decides. 847 has 4 tens, so it rounds to 800.
+- You may think that 950 must stay below 1,000. It lies between 900 and 1,000, right in the middle. By the agreement it goes to 1,000.
+- You may round twice, from 449 to 450 and then to 500. That is wrong, because 449 is 49 from 400 and 51 from 500. Round once, from the number itself.
+- You may always keep the hundreds digit and put zeros. That gives 600 for 682, but 682 is nearer to 700.
 
 ## Questions
 
 ```yaml
-- question: "A student wants to round 463 to the nearest hundred. Which digit should they examine to make this decision?"
+- question: "You want to round 463 to the nearest hundred. Which digit shows the side of the middle?"
   type: multiple-choice
   options:
-    - "The tens digit (6)"
-    - "The ones digit (3)"
-    - "The hundreds digit (4)"
-    - "Both the ones and tens digits"
-  answer: 0
-  explanation: "When rounding to the nearest hundred, you examine the tens digit. The tens digit tells you which half of the hundred-interval the number falls in: tens digit 0–4 means the number is closer to the lower hundred, tens digit 5–9 means it's closer to the upper hundred. The ones digit is irrelevant for this decision. A very common error is examining the ones digit (as you would when rounding to the nearest ten) — in this case, that would give a wrong answer of 460 instead of 500."
+    - "the largest digit, 6, wherever it is"
+    - "the ones digit, 3"
+    - "the hundreds digit, 4"
+    - "the tens digit, 6"
+  answer: 3
+  explanation: "The middle between 400 and 500 is 450. The 6 tens show that 463 is past it, so it rounds to 500."
 
-- question: "A student rounds 350 to the nearest hundred. She says '300, because 50 is exactly in the middle — I'll round down to be safe.' What is the correct answer?"
+- question: "What is 350 to the nearest hundred, and why?"
   type: multiple-choice
   options:
-    - "400 — the convention is to round up when the tens digit is exactly 5"
-    - "300 — she is right that 50 is in the middle, so either answer is acceptable"
-    - "350 — numbers exactly in the middle should not be rounded"
-    - "400 — but only because the ones digit is 0"
-  answer: 0
-  explanation: "The standard rounding convention is: when the deciding digit is exactly 5, round up. So 350 rounds to 400, not 300. The student's reasoning ('in the middle so round down') reflects a natural instinct to be conservative, but it contradicts the mathematical convention. This convention exists so that rounding is consistent and predictable — 'round half up' is the standard rule taught at this level. The ones digit (option D) is not relevant to this decision."
+    - "300, because it is nearer to 300 than to 400"
+    - "350, because a number in the middle can never be rounded"
+    - "400, because people agreed to go up from the middle"
+    - "300 or 400, each of you may choose what you like better"
+  answer: 2
+  explanation: "350 is 50 from 300 and 50 from 400. Measuring cannot decide. People agreed to go up, so that everybody gets 400."
 
-- question: "When rounding 950 to the nearest hundred, the correct answer is 1,000, even though it crosses into a four-digit number."
+- question: "950 rounded to the nearest hundred is 1,000."
   type: true-false
   answer: true
-  explanation: "950 has a tens digit of 5, which means round up — increasing the hundreds digit by 1. The hundreds digit of 9 becomes 10, which carries over: 950 rounds to 1,000. This surprises many students who expect the answer to stay a three-digit number, but 1,000 is genuinely the closest multiple of 100 to 950. The number line confirms it: 950 is 50 away from 900 and 50 away from 1,000, and by convention ties round up."
+  explanation: "950 is 50 from 900 and 50 from 1,000, right in the middle. By the agreement it goes up, to 1,000."
 
 - question: "To round a number to the nearest hundred, you examine the ones digit."
   type: true-false
   answer: false
-  explanation: "To round to the nearest hundred, you examine the tens digit — the digit one place to the right of hundreds. Looking at the ones digit is the correct procedure when rounding to the nearest ten, not the nearest hundred. Each rounding level requires examining the digit immediately to the right of the target place: ones digit for rounding to tens, tens digit for rounding to hundreds. Confusing these levels is the most common error in place-value rounding."
+  explanation: "For the nearest hundred you look at the tens digit. The ones digit is the one you look at for tens. 847 has 4 tens, so it rounds to 800."
 
-- question: "A student rounds 847 by looking at the ones digit (7) and concludes the answer is 900. What mistake did they make, and what is the correct process?"
+- question: "Leo rounds 847 to the nearest hundred and says 900, because 7 is more than 5. What went wrong?"
   type: short-answer
-  answer: "The student looked at the ones digit instead of the tens digit. When rounding to the nearest hundred, the relevant digit is the tens digit, which tells you which half of the hundred-interval the number occupies. For 847, the tens digit is 4 (not 7). Since 4 < 5, the number is in the lower half of the 800–900 interval, so it rounds down to 800. The correct answer is 800, not 900. The procedure: identify the hundreds digit (8), look one place to the right (tens digit = 4), apply the rule (4 < 5, so keep the hundreds digit and write zeros), giving 800."
-  explanation: "This error often comes from students applying the rule mechanically without tracking which place they are examining. A number line check (is 847 closer to 800 or 900?) confirms 800, since 847 is only 47 away from 800 but 53 away from 900."
+  answer: "Leo looked at the ones digit. For hundreds, the tens digit shows the side of the middle. 847 has 4 tens, so it is before the middle, 850. It rounds to 800."
+  explanation: "Check with steps: 847 is 47 from 800 and 53 from 900. 800 is nearer."
 ```
 
 ## Explainer
 
-Rounding to the nearest hundred is the same idea as rounding to the nearest ten — just one place-value level higher. From your earlier work with rounding to tens, you learned to look at the ones digit to decide whether to round the tens digit up or down. Now, to round to the nearest hundred, you look at the **tens digit** to decide whether to round the hundreds digit up or down.
+Rounding to hundreds is like rounding to tens, only with larger steps.
 
-The rule is the same: if the digit you're examining is 5 or more, round up; if it's 4 or less, round down. For 347, the tens digit is 4 — less than 5, so round down: 347 → 300. For 682, the tens digit is 8 — 5 or more, so round up: 682 → 700. After rounding, the tens and ones digits both become 0. The number lands exactly on a multiple of 100 because that's what "nearest hundred" means.
+Which two hundreds is 347 between? It is between 300 and 400. It is 47 back to 300 and 53 on to 400, so 300 is nearer.
 
-A number line is the best tool for building intuition here. Imagine a number line with 300 and 400 marked at either end. Where does 347 sit? It's closer to 300 than to 400 (only 47 away from 300, but 53 away from 400). So it rounds to 300. For any three-digit number, you can quickly estimate its position: the tens digit tells you which half of the hundred-interval you're in. Tens digit 0–4 means you're in the lower half (closer to the lower hundred). Tens digit 5–9 means you're in the upper half (closer to the higher hundred).
+The middle is the trick. Between 300 and 400 it is 350. Before the middle you go to 300. Past it you go to 400.
 
-The trickiest case is when the tens digit is exactly 5, like 350. That number is exactly halfway between 300 and 400. The rounding convention — round up when the digit is 5 — gives you 400. Another surprise is rounding up through a century, like 950 → 1,000. Students expect the hundreds digit to change within the same century, but 950 is closer to 1,000 than to 900, so the number crosses into four digits. This is why the number line check is always more reliable than mechanical digit-watching alone.
+The tens digit shows you the side. With 0, 1, 2, 3 or 4 tens you are before the middle. With 5, 6, 7, 8 or 9 tens you are at the middle or past it. 682 has 8 tens. It is past the middle, 650, so it rounds to 700.
+
+The ones digit matters only when there are 5 tens and you ask whether you are right in the middle. 351 is past it. 350 is right on it.
+
+350 is 50 from 300 and 50 from 400. That is a tie. People agreed to go up, so it rounds to 400. 950 is a tie too, 50 from 900 and 50 from 1,000. The agreement sends it to 1,000.
+
+Do not round twice. 449 is nearer to 400. If you go to 450 first, you end at 500, and that is wrong.
+
+When is this useful? "About 700 people" is easy to remember, and 700 + 300 is easy to add. Check with a line whenever you are not sure.

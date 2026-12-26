@@ -26,15 +26,23 @@ status: validated
 # Commonly Confused Words and Homophones
 
 ## Core Idea
-Some English words sound alike or nearly alike but have different spellings and meanings, so writers mix them up: there, their, they're; its, it's; your, you're; to, too, two. Other pairs, such as affect and effect or then and than, are confused because they look or sound similar. The reliable fix is to know each word's part of speech and job in the sentence, and to test contractions by expanding them. Spell-checkers often miss these errors because each word is spelled correctly.
+Some words sound alike and are written in different ways, like there, their and they're. Others only look alike, like then and than, or lose and loose. For the ones with a mark, say the long form: “it's” is “it is”. For the others, ask what the word does in the sentence. A spell-checker may miss these mistakes, for each is a real word.
 
 ## How It's Best Learned
-Teach one set at a time with a memory test tied to grammar, such as "If you can say 'they are,' write 'they're.'" Have students sort sentences, then edit their own drafts by searching for each problem word. Pair contractions with their expanded forms (it's = it is) so the apostrophe has a clear reason. Revisit the sets during editing, since errors return under time pressure.
+1. Choose one pair that you mix up.
+2. Test the ones with a mark. Say “it is”, “you are”, “they are” or “who is”. If it fits, write “it's”, “you're”, “they're” or “who's”.
+3. For the others, make a trick, such as: “lose has lost an o”.
+4. Write three sentences for each word.
+5. When a text is done, look for that one pair only. Then look for the next.
+
+If you are stuck, read the sentence aloud with the long form. You can also put a question word in its place, such as whose, where or when, and see which fits.
 
 ## Common Misconceptions
-- "It's" is the possessive form of "it," like "the dog's." (Personal possessive pronouns take no apostrophe: its, yours, theirs. "It's" always means "it is" or "it has.")
-- Spell-check will catch these mistakes. (Each word is a real word, so many checkers accept "their going" or "your welcome" without complaint.)
-- "Affect" and "effect" are interchangeable. (In most uses "affect" is a verb meaning to influence, and "effect" is a noun meaning a result.)
+- You write “it's” for an owner because of “the dog's”. The owner word “its” takes no mark, like “his” and “her”.
+- You trust the spell-checker. It may pass “their going”, for “their” is a word. Read the sentence once more yourself.
+- You go by the sound. There, their and they're sound the same, so ask what the word does.
+- You write “should of” because you hear “should've”. It is short for “should have”.
+- You mix up affect and effect. Mostly, affect is what something does, and effect is what comes of it.
 
 ## Questions
 
@@ -47,48 +55,53 @@ Teach one set at a time with a memory test tied to grammar, such as "If you can 
     - "The team lost its' first game."
     - "The team lost it is first game."
   answer: 1
-  explanation: "The sentence needs the possessive pronoun 'its,' which has no apostrophe. Test 'it's' by expanding it: 'The team lost it is first game' makes no sense, so 'it's' is wrong. 'Its'' is never a correct form."
+  explanation: "“Its” shows whose game. “It is first game” makes no sense, so “it's” is wrong here. “Its'” is no word."
 
-- question: "Choose the word that completes the sentence: 'The new rule will ___ every student in the school.'"
+- question: "The rain had no ___ on the game. Which word fits?"
   type: multiple-choice
   options:
-    - "effect"
     - "affect"
-    - "effects"
-    - "affection"
+    - "effect"
+    - "affects"
+    - "effects us"
   answer: 1
-  explanation: "The blank needs a verb meaning 'to influence,' so 'affect' is correct. 'Effect' is usually a noun ('The rule had a big effect'). One memory aid: Affect is the Action, Effect is the End result."
+  explanation: "After “no” we need a thing: “an effect”. Rain can affect the game."
 
 - question: "In the sentence 'She is taller then her brother,' the word 'then' is used correctly."
   type: true-false
   answer: false
   explanation: "Comparisons use 'than': 'She is taller than her brother.' 'Then' refers to time or sequence: 'We ate, and then we left.'"
 
-- question: "Explain how to decide between 'your' and 'you're' in the sentence '___ going to love this book.'"
+- question: "___ going to love this book. Your or you're? How do you know?"
   type: short-answer
-  answer: "Try expanding to 'you are.' 'You are going to love this book' makes sense, so the answer is the contraction 'you're.' 'Your' shows ownership, as in 'your book.'"
-  explanation: "The expansion test works for every contraction pair: it's/its, they're/their, who's/whose, you're/your. If the expanded form fits, use the contraction; if not, use the possessive."
+  answer: "You're, because “you are going to love this book” makes sense."
+  explanation: "“Your” tells whose: “your book”."
 ```
 
 ## Explainer
 
-English has many words that sound the same but are spelled differently and mean different things. These are called **homophones**. Because they sound alike, writers mix them up when they write quickly. The good news is that a few tests sort out nearly all of them.
+**To, two** and **too** sound alike. So do **there, their** and **they're**. Even good writers mix them up in a hurry.
 
-**Test 1: Expand the contraction.** Several confusing sets pair a contraction with a possessive word.
+Test one is to say the long form. In **it's raining**, you can say **it is raining**. It works. In **the cat licked it's paw**, **it is paw** does not work, so write **its**.
 
-- it's (it is, it has) and its (belonging to it)
-- you're (you are) and your (belonging to you)
-- they're (they are) and their (belonging to them)
-- who's (who is, who has) and whose (belonging to whom)
+The same test works for **you're** (you are), **they're** (they are) and **who's** (who is, who has).
 
-Read the sentence with the long form. "The cat licked it is paw" does not work, so the answer is "its." "It is raining" works, so "it's raining" is correct. Remember that personal possessive pronouns (its, yours, hers, ours, theirs) never use an apostrophe.
+The words **its, your, their** and **whose** tell the owner. They have no mark.
 
-**Test 2: Know the third member.** "There" points to a place or starts a sentence ("There is a problem"). It contains the word "here," which can help you remember the place meaning. With "their" and "they're" handled by Test 1, "there" is the remaining choice.
+**There** is a place, or it comes in **there is** and **there are**. It has **here** inside.
 
-**Test 3: Count and compare.** "Two" is the number 2. "Too" means "also" or "more than enough" ("too hot"). "To" goes with a destination or a verb ("go to school," "to swim"). "Than" makes comparisons, and "then" tells when.
+**Two** is the number. **Too** means also, or more than you want: **too hot**. **To** is for the rest: **to school, to swim**.
 
-**Test 4: Check the part of speech.** "Affect" is usually a verb: "Rain can affect the game." "Effect" is usually a noun: "The rain had an effect on the game." There are less common uses. "Effect" can be a verb meaning "to bring about," as in "effect change." "Affect" can be a noun in psychology. In everyday school writing, the verb-noun rule works.
+**Then** tells when. **Than** compares: **bigger than a goat**.
 
-Other common pairs include **accept** (to receive) and **except** (leaving out), **lose** (to misplace) and **loose** (not tight), and **principal** (head of a school, or main) and **principle** (a rule or belief).
+You may say **I lose my keys** or **a loose tooth**. **Lose** has lost an o.
 
-Spell-checkers often miss these errors. "Their going too the park" contains only real words, so a basic checker may accept it. The best defense is a targeted editing pass. After drafting, search your writing for each tricky word and apply the test that fits. Over time the right choices become automatic.
+**Accept** means take. **Except** means but not.
+
+**Quiet** means with little noise. **Quite** means rather, or fully.
+
+**Affect** is mostly what something does: **rain affects the game**. **Effect** is mostly a thing: **the rain had an effect**.
+
+A spell-checker may pass all of these, for each is a real word. Some clever ones do notice.
+
+When you are done, read once more and look only for your own favorite mix-up.

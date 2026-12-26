@@ -19,60 +19,81 @@ status: validated
 # Interjections and Exclamatory Sentences
 
 ## Core Idea
-Interjections are exclamatory words ('Oh!', 'Wow!', 'Ouch!') that express emotion and often stand alone or are set off by punctuation. Exclamatory sentences end with an exclamation mark and express strong emotion. Using interjections appropriately adds voice and emotion to writing.
+An interjection is a word that shows a feeling and stands outside the sentence, like “wow”, “ouch” or “oh dear”. An exclamation point shows strong feeling: “We won!” A sentence can be strong without any interjection. A mild interjection takes a comma: “Oh, I see.” Use these words where people talk, for in a report they are rare.
 
 ## How It's Best Learned
-Look for interjections in dialogue and writing. Practice writing your own exclamatory sentences and noting how they differ from other sentence types.
+1. Say “oh” in five ways: glad, cross, surprised, bored and as if you understand.
+2. Write two of them down. Put a comma after the calm one and an exclamation point after the loud one.
+3. Find a page of talk in a story or a comic. Lift the feeling words out. Does the sentence still work?
+4. Write a strong sentence with no feeling word: “The goat is on the roof!”
+5. Take a text with many exclamation points and keep only one.
+
+If you are stuck, ask what just happened, and what you would call out.
 
 ## Common Misconceptions
-- Interjections are always exclamations; they can express various emotions like surprise, pain, or disappointment, not just exclamation.
-- Exclamatory sentences must contain interjections; exclamatory sentences express strong emotion but may not contain an interjection.
+- You think each interjection needs an exclamation point. “Oh, I see” is calm.
+- You think a strong sentence needs an interjection. “We won!” has none.
+- You take a short sentence for an interjection. “Run!” is an order, and it is a whole sentence.
+- You use “!!!” to be louder. One mark is enough, and it is stronger when it is rare.
+- You think everybody calls out “ouch”. Other languages have other words.
 
 ## Questions
 
 ```yaml
-- question: "Consider these two sentences: (A) 'Wow! I can't believe we won!' and (B) 'The team worked all season for this victory!' Which statement about them is correct?"
+- question: "Which line has an interjection and also a sentence?"
   type: multiple-choice
   options:
-    - "Both sentences are exclamatory and both contain interjections"
-    - "Sentence A is exclamatory and contains an interjection; Sentence B is exclamatory but contains no interjection"
-    - "Sentence A contains an interjection but is not exclamatory; Sentence B is exclamatory"
-    - "Neither sentence contains an interjection because interjections must appear at the end of a sentence"
-  answer: 1
-  explanation: "'Wow!' is an interjection — a standalone emotional word set apart by punctuation. 'I can't believe we won!' is an exclamatory sentence. 'The team worked all season for this victory!' is also exclamatory (expresses strong feeling, ends with !) but contains no standalone interjection word — proving that exclamatory sentences do not require interjections."
+    - "We won the game!"
+    - "Oh dear, oh dear!"
+    - "Phew, that was close!"
+    - "What a big fish that is!"
+  answer: 2
+  explanation: "Lift “phew” out, and “That was close” is left, a whole sentence."
 
-- question: "Which sentence is exclamatory but does NOT contain an interjection?"
+- question: "Which line shows strong feeling but has NO interjection?"
   type: multiple-choice
   options:
     - "Oh, I see what you mean."
     - "Ouch! That really stung!"
-    - "What an incredible performance that was!"
-    - "Well, that was completely unexpected!"
+    - "What a wonderful show that was!"
+    - "Well, that was a big surprise!"
   answer: 2
-  explanation: "'What an incredible performance that was!' is an exclamatory sentence — it expresses strong emotion and ends with an exclamation mark — but it contains no standalone interjection word. Options A (Oh), B (Ouch), and D (Well) all contain interjections that are set off by punctuation and stand outside the grammatical structure of the rest of the sentence."
+  explanation: "“What a wonderful show that was!” is one whole sentence, and no word can be lifted out. In the other lines “Oh”, “Ouch” and “Well” can be lifted out."
 
-- question: "An exclamatory sentence must contain an interjection to express strong emotion."
+- question: "“The goat is on the roof!” needs an interjection to show strong feeling."
   type: true-false
   answer: false
-  explanation: "Exclamatory sentences express strong emotion through their overall structure, content, and the exclamation mark — not through the presence of an interjection. 'The house is on fire!' is fully exclamatory with no interjection at all. Interjections and exclamatory sentences are two separate grammatical tools that can appear together or independently."
+  explanation: "The news and the mark are strong enough."
 
-- question: "The same interjection word can express different levels of emotional intensity depending on the punctuation that follows it."
+- question: "“Oh” can be calm or loud, and the mark after it helps the reader to hear which."
   type: true-false
   answer: true
-  explanation: "'Oh! You scared me!' (startled, intense) versus 'Oh, I see.' (neutral acknowledgment) show that 'Oh' can carry very different emotional weight. The exclamation point signals a high-intensity reaction; the comma signals a calmer, more reflective tone. This makes punctuation after interjections a meaningful stylistic choice, not just a formality."
+  explanation: "“Oh, I see” is calm. “Oh! You scared me!” is loud."
 
-- question: "Explain the difference between an interjection and an exclamatory sentence. Can a sentence be exclamatory without containing an interjection? Give an example."
+- question: "What is the difference between “Ouch!” and “That hurts!”?"
   type: short-answer
-  answer: "An interjection is a standalone word or phrase that expresses emotion and stands apart from the grammatical structure around it (e.g., 'Ouch!', 'Wow!', 'Oh,'). An exclamatory sentence is a complete grammatical sentence that expresses strong emotion and ends with an exclamation point. Yes — a sentence can be exclamatory without an interjection: 'The whole crowd jumped to their feet!' is exclamatory but contains no interjection."
-  explanation: "The confusion between these two arises because they often appear together. But they are independent: an interjection can appear without a full exclamatory sentence ('Ouch!' alone is fine), and a full exclamatory sentence can appear without any interjection. Understanding the difference matters for writing because overusing interjections can feel informal or childish, while exclamatory sentences can convey strong emphasis in any register."
+  answer: "“Ouch!” is an interjection, only a cry. “That hurts!” is a whole sentence, which says what does what."
+  explanation: "You can put them together: “Ouch, that hurts!”"
 ```
 
 ## Explainer
 
-You already know from your study of **interjections and expletives** that some words exist primarily to express a speaker's emotional state rather than to carry grammatical weight. This topic extends that understanding in two directions: how interjections behave in writing, and what makes a full sentence exclamatory.
+**Ouch, wow, oops, yuck** and **phew** are **interjections**. Each one shows a feeling or a reaction.
 
-**Interjections** are emotionally charged words or phrases that stand apart from the grammatical structure of the sentence around them. "Ouch!" can appear alone. "Well, I'm not sure about that." "Oh, so that's what happened." In each case, the interjection (*Ouch*, *Well*, *Oh*) is set off by punctuation — an exclamation point if the emotion is intense, a comma if the tone is milder. The same word can work at different emotional temperatures: "Oh! I didn't see you there!" (startled) versus "Oh, I see." (neutral acknowledgment). The punctuation you choose signals the emotional intensity of the moment.
+They stand outside the sentence. Lift **wow** out of **Wow, we won!** and **We won!** is still whole.
 
-**Exclamatory sentences** are grammatically complete sentences that express strong emotion. They end with an exclamation point, but they do *not* require an interjection. "The house is on fire!" is a fully formed declarative statement delivered with urgency — no interjection needed. "What a beautiful morning!" is exclamatory in structure but also lacks a standalone interjection word. The exclamatory sentence type is about the *intensity of feeling* expressed, not about whether a particular emotional marker word appears.
+The voice makes the meaning. **Oh** can be glad, sad or cross.
 
-This distinction matters in writing because interjections and exclamatory sentences serve different functions even when they appear together. "Wow! That performance was extraordinary!" contains both: an interjection (*Wow*) and an exclamatory sentence. But "The whole audience stood to applaud!" is exclamatory without any interjection. Mixing them strategically controls the rhythm and emotional temperature of your prose. In formal writing, interjections are rare; exclamatory sentences appear when genuine emphasis is warranted. Overuse of exclamation points drains them of their impact — the reader stops feeling the emotion because everything is marked as urgent.
+On paper the mark helps: **Oh! There is a frog in my shoe!** **Oh, I see.** After a strong one, put an exclamation point. After a mild one, put a comma. The writer chooses.
+
+A sentence can be full of feeling with no interjection: **The goat is on the roof!**
+
+The two can come together: **Oh no, the milk is gone!**
+
+Some short cries are whole sentences. **Run!** and **Stop!** tell somebody to do something.
+
+Other languages have their own words for ouch and yuck. Ask somebody who speaks one.
+
+Interjections fit stories, comics, talk and messages. A report mostly does without them.
+
+Use few. If each line shouts, nobody hears the loud one.

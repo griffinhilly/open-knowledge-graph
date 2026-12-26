@@ -1,0 +1,1544 @@
+{
+ "topic": "two-step-word-problems",
+ "understand": {
+  "hidden": "in the middle hides a question that nobody asks aloud; answer it first",
+  "name": "write a name next to the number in the middle, so that you know what it counts",
+  "order": "two amounts that go away can be put together first and taken off at once"
+ },
+ "can": {
+  "first": {
+   "claim": "explain",
+   "does": "finds the hidden question"
+  },
+  "end": {
+   "claim": "produce",
+   "does": "works out both steps"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "adds a second step to a story"
+  },
+  "signs": {
+   "claim": "recognize",
+   "does": "chooses the two signs for a story"
+  },
+  "both": {
+   "claim": "explain",
+   "does": "compares two ways to the same end"
+  }
+ },
+ "errors": {
+  "names-the-last-question": {
+   "looks": "names what the story asks at the end",
+   "suggests": "may jump to the end",
+   "next": "ask: can you know that right away? what is missing?"
+  },
+  "names-something-not-needed": {
+   "looks": "names something that does not help",
+   "suggests": "may not see the way to the end",
+   "next": "ask: would that number bring you closer?"
+  },
+  "stops-after-one-step": {
+   "looks": "stops after the first sum",
+   "suggests": "may take the number in the middle for the answer",
+   "next": "read the last sentence again: does this number answer it?"
+  },
+  "second-step-the-wrong-way": {
+   "looks": "takes away in the second step where something comes in",
+   "suggests": "may keep the sign of the first step",
+   "next": "play the second part of the story: more or fewer?"
+  },
+  "first-step-the-wrong-way": {
+   "looks": "does the first step with the wrong sign",
+   "suggests": "may not picture who has how many",
+   "next": "draw the first part only: more or fewer?"
+  },
+  "adds-everything": {
+   "looks": "adds all the numbers",
+   "suggests": "may add whenever numbers are there",
+   "next": "tell the story without numbers: what goes, what comes?"
+  },
+  "adds-the-two-numbers": {
+   "looks": "adds the two numbers in sight",
+   "suggests": "may add whenever numbers are there",
+   "next": "ask: is the second number what the other person has, or how much fewer?"
+  },
+  "stops-after-taking-one-away": {
+   "looks": "takes only the first pages off",
+   "suggests": "may forget the second part",
+   "next": "ask: has all that was read been taken off?"
+  },
+  "ten-off": {
+   "looks": "exactly ten too many or too few",
+   "suggests": "may have lost or added a ten",
+   "next": "work out each step once more"
+  },
+  "both-signs-wrong": {
+   "looks": "has both signs the other way",
+   "suggests": "may not picture the story",
+   "next": "play it with your fingers: more or fewer? and then?"
+  },
+  "first-sign-wrong": {
+   "looks": "has the second sign right, not the first",
+   "suggests": "may have started at the end of the story",
+   "next": "tell only what happens first: more or fewer?"
+  },
+  "second-sign-wrong": {
+   "looks": "has the first sign right, not the second",
+   "suggests": "may keep the first sign for all of it",
+   "next": "tell only what happens next: more or fewer?"
+  },
+  "names-what-is-told": {
+   "looks": "names a number that the story tells already",
+   "suggests": "may not see that this is known",
+   "next": "ask: do we know that already, or do we have to work it out?"
+  },
+  "follows-the-word": {
+   "looks": "goes by a word such as more, fewer, finds or loses",
+   "suggests": "may take one word for the sign",
+   "next": "draw a bar for each amount: who has more? was that before or after?"
+  }
+ },
+ "lines": {
+  "first.f1": "there is a hidden question in the middle; what do you find out first?",
+  "first.f1.why": "36 − 16 = 20; then go on with 20",
+  "first.f2": "there is a hidden question in the middle; what do you find out first?",
+  "first.f2.why": "25 + 22 = 47; then take the used ones off",
+  "first.f3": "there is a hidden question in the middle; what do you find out first?",
+  "first.f3.why": "56 + 12 = 68; then add both people",
+  "first.f4": "there is a hidden question in the middle; what do you find out first?",
+  "first.f4.why": "31 + 24 = 55; then take off what they give away",
+  "first.f5": "there is a hidden question in the middle; what do you find out first?",
+  "first.f5.why": "44 + 21 = 65; then take that off all the pages",
+  "first.f6": "there is a hidden question in the middle; what do you find out first?",
+  "first.f6.why": "47 − 18 = 29; then take the red ones off",
+  "first.f7": "there is a hidden question in the middle; what do you find out first?",
+  "first.f7.why": "45 + 22 = 67; then go on with 67",
+  "first.f8": "there is a hidden question in the middle; what do you find out first?",
+  "first.f8.why": "40 − 26 = 14; then compare the red and the blue ones",
+  "first.f9": "there is a hidden question in the middle; what do you find out first?",
+  "first.f9.why": "46 − 25 = 21; then add both people",
+  "first.f10": "there is a hidden question in the middle; what do you find out first?",
+  "first.f10.why": "44 + 39 = 83; then go on to Ben's book",
+  "first.f11": "there is a hidden question in the middle; what do you find out first?",
+  "first.f11.why": "51 − 14 = 37; then add both people",
+  "first.f12": "there is a hidden question in the middle; what do you find out first?",
+  "first.f12.why": "72 − 40 = 32; then take the picture pages off",
+  "first.f13": "there is a hidden question in the middle; what do you find out first?",
+  "first.f13.why": "50 − 23 = 27; then go on with 27",
+  "first.f14": "there is a hidden question in the middle; what do you find out first?",
+  "first.f14.why": "27 + 17 = 44; then take the used ones off",
+  "first.f15": "there is a hidden question in the middle; what do you find out first?",
+  "first.f15.why": "28 + 35 = 63; then take off what they give away",
+  "first.f16": "there is a hidden question in the middle; what do you find out first?",
+  "first.f16.why": "60 − 35 = 25; then compare the two people",
+  "first.f17": "there is a hidden question in the middle; what do you find out first?",
+  "first.f17.why": "63 − 21 = 42; then take the red ones off",
+  "first.f18": "there is a hidden question in the middle; what do you find out first?",
+  "first.f18.why": "29 + 20 = 49; then take that off all the pages",
+  "first.f19": "there is a hidden question in the middle; what do you find out first?",
+  "first.f19.why": "52 + 24 = 76; then go on with 76",
+  "first.f20": "there is a hidden question in the middle; what do you find out first?",
+  "first.f20.why": "53 − 34 = 19; then compare the red and the blue ones",
+  "first.f21": "there is a hidden question in the middle; what do you find out first?",
+  "first.f21.why": "32 + 28 = 60; then add both people",
+  "first.f22": "there is a hidden question in the middle; what do you find out first?",
+  "first.f22.why": "88 − 51 = 37; then take the picture pages off",
+  "first.f23": "there is a hidden question in the middle; what do you find out first?",
+  "first.f23.why": "46 − 29 = 17; then add both people",
+  "first.f24": "there is a hidden question in the middle; what do you find out first?",
+  "first.f24.why": "53 − 16 = 37; then add both people",
+  "first.f25": "there is a hidden question in the middle; what do you find out first?",
+  "first.f25.why": "44 − 15 = 29; then go on with 29",
+  "first.f26": "there is a hidden question in the middle; what do you find out first?",
+  "first.f26.why": "54 + 23 = 77; then take the used ones off",
+  "first.f27": "there is a hidden question in the middle; what do you find out first?",
+  "first.f27.why": "42 + 19 = 61; then take off what they give away",
+  "first.f28": "there is a hidden question in the middle; what do you find out first?",
+  "first.f28.why": "36 + 25 = 61; then go on to Leo's book",
+  "first.f29": "there is a hidden question in the middle; what do you find out first?",
+  "first.f29.why": "58 − 26 = 32; then take the red ones off",
+  "first.f30": "there is a hidden question in the middle; what do you find out first?",
+  "first.f30.why": "55 − 32 = 23; then compare the two people",
+  "first.f31": "there is a hidden question in the middle; what do you find out first?",
+  "first.f31.why": "38 + 19 = 57; then go on with 57",
+  "first.f32": "there is a hidden question in the middle; what do you find out first?",
+  "first.f32.why": "61 − 41 = 20; then compare the red and the blue ones",
+  "first.f33": "there is a hidden question in the middle; what do you find out first?",
+  "first.f33.why": "45 − 19 = 26; then add both people",
+  "first.f34": "there is a hidden question in the middle; what do you find out first?",
+  "first.f34.why": "44 + 29 = 73; then add both people",
+  "first.f35": "there is a hidden question in the middle; what do you find out first?",
+  "first.f35.why": "32 + 28 = 60; then go on with 60",
+  "first.f36": "there is a hidden question in the middle; what do you find out first?",
+  "first.f36.why": "61 − 24 = 37; then go on with 37",
+  "end.e1": "work it out in two steps; what is the answer?",
+  "end.e1.why": "51 + 28 = 79, 51 + 79 = 130",
+  "end.e2": "work it out in two steps; what is the answer?",
+  "end.e2.why": "42 − 15 = 27, 42 + 27 = 69",
+  "end.e3": "work it out in two steps; what is the answer?",
+  "end.e3.why": "51 + 14 = 65, 84 − 65 = 19",
+  "end.e4": "work it out in two steps; what is the answer?",
+  "end.e4.why": "36 − 17 = 19, 19 + 18 = 37",
+  "end.e5": "work it out in two steps; what is the answer?",
+  "end.e5.why": "53 + 12 = 65, 65 − 26 = 39",
+  "end.e6": "work it out in two steps; what is the answer?",
+  "end.e6.why": "26 + 27 = 53, 26 + 53 = 79",
+  "end.e7": "work it out in two steps; what is the answer?",
+  "end.e7.why": "51 − 17 = 34, 51 + 34 = 85",
+  "end.e8": "work it out in two steps; what is the answer?",
+  "end.e8.why": "45 + 27 = 72, 95 − 72 = 23",
+  "end.e9": "work it out in two steps; what is the answer?",
+  "end.e9.why": "49 − 14 = 35, 35 + 12 = 47",
+  "end.e10": "work it out in two steps; what is the answer?",
+  "end.e10.why": "54 + 23 = 77, 77 − 26 = 51",
+  "end.e11": "work it out in two steps; what is the answer?",
+  "end.e11.why": "44 + 25 = 69, 44 + 69 = 113",
+  "end.e12": "work it out in two steps; what is the answer?",
+  "end.e12.why": "39 − 14 = 25, 39 + 25 = 64",
+  "end.e13": "work it out in two steps; what is the answer?",
+  "end.e13.why": "24 + 11 = 35, 54 − 35 = 19",
+  "end.e14": "work it out in two steps; what is the answer?",
+  "end.e14.why": "48 − 13 = 35, 35 + 23 = 58",
+  "end.e15": "work it out in two steps; what is the answer?",
+  "end.e15.why": "44 + 11 = 55, 55 − 16 = 39",
+  "end.e16": "work it out in two steps; what is the answer?",
+  "end.e16.why": "26 + 22 = 48, 26 + 48 = 74",
+  "end.e17": "work it out in two steps; what is the answer?",
+  "end.e17.why": "56 − 21 = 35, 56 + 35 = 91",
+  "end.e18": "work it out in two steps; what is the answer?",
+  "end.e18.why": "58 + 15 = 73, 102 − 73 = 29",
+  "end.e19": "work it out in two steps; what is the answer?",
+  "end.e19.why": "51 − 27 = 24, 24 + 18 = 42",
+  "end.e20": "work it out in two steps; what is the answer?",
+  "end.e20.why": "24 + 24 = 48, 48 − 29 = 19",
+  "end.e21": "work it out in two steps; what is the answer?",
+  "end.e21.why": "33 + 24 = 57, 33 + 57 = 90",
+  "end.e22": "work it out in two steps; what is the answer?",
+  "end.e22.why": "31 − 17 = 14, 31 + 14 = 45",
+  "end.e23": "work it out in two steps; what is the answer?",
+  "end.e23.why": "30 + 20 = 50, 71 − 50 = 21",
+  "end.e24": "work it out in two steps; what is the answer?",
+  "end.e24.why": "45 − 19 = 26, 26 + 29 = 55",
+  "end.e25": "work it out in two steps; what is the answer?",
+  "end.e25.why": "27 + 24 = 51, 51 − 13 = 38",
+  "end.e26": "work it out in two steps; what is the answer?",
+  "end.e26.why": "55 + 27 = 82, 55 + 82 = 137",
+  "end.e27": "work it out in two steps; what is the answer?",
+  "end.e27.why": "39 − 18 = 21, 39 + 21 = 60",
+  "end.e28": "work it out in two steps; what is the answer?",
+  "end.e28.why": "32 + 26 = 58, 81 − 58 = 23",
+  "end.e29": "work it out in two steps; what is the answer?",
+  "end.e29.why": "46 − 19 = 27, 27 + 11 = 38",
+  "end.e30": "work it out in two steps; what is the answer?",
+  "end.e30.why": "33 + 12 = 45, 45 − 29 = 16",
+  "end.e31": "work it out in two steps; what is the answer?",
+  "end.e31.why": "25 + 23 = 48, 25 + 48 = 73",
+  "end.e32": "work it out in two steps; what is the answer?",
+  "end.e32.why": "50 − 29 = 21, 50 + 21 = 71",
+  "end.e33": "work it out in two steps; what is the answer?",
+  "end.e33.why": "52 + 14 = 66, 84 − 66 = 18",
+  "end.e34": "work it out in two steps; what is the answer?",
+  "end.e34.why": "56 − 24 = 32, 32 + 26 = 58",
+  "end.e35": "work it out in two steps; what is the answer?",
+  "end.e35.why": "57 + 17 = 74, 74 − 11 = 63",
+  "end.e36": "work it out in two steps; what is the answer?",
+  "end.e36.why": "50 + 23 = 73, 50 + 73 = 123",
+  "signs": "which two signs does the story need, in order?",
+  "signs.pp": "more comes, and more comes again",
+  "signs.pm": "first more comes, then something goes",
+  "signs.mp": "first something goes, then more comes",
+  "signs.mm": "something goes, and something goes again",
+  "signs.lostback": "go back from the end: what went away is put back, plus both times",
+  "signs.foundback": "go back from the end: what came in is taken off, minus both times",
+  "signs.fewerfinds": "the other person has more: plus; then more comes: plus",
+  "signs.fewergives": "the other person has more: plus; then something goes: minus",
+  "signs.morefinds": "the other person has fewer: minus; then more comes: plus",
+  "signs.moreloses": "the other person has fewer: minus; then something goes: minus"
+ },
+ "tasks": [
+  {
+   "id": "the-hidden-question",
+   "can": "first",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "first",
+    "items": [
+     {
+      "id": "f1",
+      "show": "Ana has 36 cards, gives 16 away and then gets 21 new ones. How many does Ana have now?",
+      "a": "how many Ana has after giving 16 away",
+      "no": {
+       "how many Ana has after getting 21 new ones": "names-the-last-question",
+       "how many Ana has before giving any away": "names-what-is-told"
+      }
+     },
+     {
+      "id": "f2",
+      "show": "A box holds 25 red beads and 22 blue ones. 18 beads are used. How many are left?",
+      "a": "how many beads there are in all",
+      "no": {
+       "how many beads are left": "names-the-last-question",
+       "how many more red beads than blue ones": "names-something-not-needed"
+      }
+     },
+     {
+      "id": "f3",
+      "show": "Mia has 56 shells. Omar has 12 more than Mia. How many do they have together?",
+      "a": "how many shells Omar has",
+      "no": {
+       "how many shells Mia has": "names-what-is-told",
+       "how many they have together": "names-the-last-question"
+      }
+     },
+     {
+      "id": "f4",
+      "show": "Leo has 31 shells, and Lina has 24. They give 15 of them away. How many do they keep?",
+      "a": "how many they have together",
+      "no": {
+       "how many shells Leo has": "names-what-is-told",
+       "how many they keep": "names-the-last-question"
+      }
+     },
+     {
+      "id": "f5",
+      "show": "A book has 83 pages. Rosa reads 44 pages, then 21 more. How many pages are still to read?",
+      "a": "how many pages Rosa has read so far",
+      "no": {
+       "how many pages the book has": "names-what-is-told",
+       "how many pages are still to read": "names-the-last-question"
+      }
+     },
+     {
+      "id": "f6",
+      "show": "A box holds 47 beads in all. 18 are used. Of the others, 11 are red and the rest are blue. How many blue beads are left?",
+      "a": "how many beads are left",
+      "no": {
+       "how many beads there are in all": "names-what-is-told",
+       "how many blue beads are left": "names-the-last-question"
+      }
+     },
+     {
+      "id": "f7",
+      "show": "Omar has 45 cards, gets 22 new ones and then gives 12 away. How many does Omar have now?",
+      "a": "how many Omar has after getting 22 new ones",
+      "no": {
+       "how many Omar has after giving 12 away": "names-the-last-question",
+       "how many Omar has before getting any new ones": "names-what-is-told"
+      }
+     },
+     {
+      "id": "f8",
+      "show": "A box holds 40 beads. 26 are red, and the rest are blue. How many more red beads than blue ones are there?",
+      "a": "how many blue beads there are",
+      "no": {
+       "how many beads there are in all": "names-what-is-told",
+       "how many more red beads than blue ones": "names-the-last-question"
+      }
+     },
+     {
+      "id": "f9",
+      "show": "Ana picks 46 apples. Leo picks 25 fewer. How many do they pick together?",
+      "a": "how many apples Leo picks",
+      "no": {
+       "how many apples Ana picks": "names-what-is-told",
+       "how many they pick together": "names-the-last-question"
+      }
+     },
+     {
+      "id": "f10",
+      "show": "Mia has read 44 pages of a book, and 39 are still to read. Ben's book has 20 pages more. How many pages does Ben's book have?",
+      "a": "how many pages Mia's book has",
+      "no": {
+       "how many pages are still to read": "names-what-is-told",
+       "how many pages Ben's book has": "names-the-last-question"
+      }
+     },
+     {
+      "id": "f11",
+      "show": "Rosa has 14 fewer shells than Sam. Sam has 51. How many do they have together?",
+      "a": "how many shells Rosa has",
+      "no": {
+       "how many shells Sam has": "names-what-is-told",
+       "how many they have together": "names-the-last-question"
+      }
+     },
+     {
+      "id": "f12",
+      "show": "A book has 72 pages. Lina has read 40 of them. Of the rest, 12 have only pictures. How many of the rest have words?",
+      "a": "how many pages are still to read",
+      "no": {
+       "how many pages the book has": "names-what-is-told",
+       "how many of the rest have words": "names-the-last-question"
+      }
+     },
+     {
+      "id": "f13",
+      "show": "Mia has 50 cards, gives 23 away and then gets 24 new ones. How many does Mia have now?",
+      "a": "how many Mia has after giving 23 away",
+      "no": {
+       "how many Mia has after getting 24 new ones": "names-the-last-question",
+       "how many Mia has before giving any away": "names-what-is-told"
+      }
+     },
+     {
+      "id": "f14",
+      "show": "A box holds 27 red beads and 17 blue ones. 24 beads are used. How many are left?",
+      "a": "how many beads there are in all",
+      "no": {
+       "how many beads are left": "names-the-last-question",
+       "how many more red beads than blue ones": "names-something-not-needed"
+      }
+     },
+     {
+      "id": "f15",
+      "show": "Ben has 28 shells, and Mia has 35. They give 20 of them away. How many do they keep?",
+      "a": "how many they have together",
+      "no": {
+       "how many shells Ben has": "names-what-is-told",
+       "how many they keep": "names-the-last-question"
+      }
+     },
+     {
+      "id": "f16",
+      "show": "Omar and Ana pick 60 apples together. Omar picks 35 of them. How many more does Omar pick than Ana?",
+      "a": "how many apples Ana picks",
+      "no": {
+       "how many they pick together": "names-what-is-told",
+       "how many more Omar picks than Ana": "names-the-last-question"
+      }
+     },
+     {
+      "id": "f17",
+      "show": "A box holds 63 beads in all. 21 are used. Of the others, 16 are red and the rest are blue. How many blue beads are left?",
+      "a": "how many beads are left",
+      "no": {
+       "how many beads there are in all": "names-what-is-told",
+       "how many blue beads are left": "names-the-last-question"
+      }
+     },
+     {
+      "id": "f18",
+      "show": "A book has 72 pages. Ben reads 29 pages, then 20 more. How many pages are still to read?",
+      "a": "how many pages Ben has read so far",
+      "no": {
+       "how many pages the book has": "names-what-is-told",
+       "how many pages are still to read": "names-the-last-question"
+      }
+     },
+     {
+      "id": "f19",
+      "show": "Sam has 52 cards, gets 24 new ones and then gives 11 away. How many does Sam have now?",
+      "a": "how many Sam has after getting 24 new ones",
+      "no": {
+       "how many Sam has after giving 11 away": "names-the-last-question",
+       "how many Sam has before getting any new ones": "names-what-is-told"
+      }
+     },
+     {
+      "id": "f20",
+      "show": "A box holds 53 beads. 34 are red, and the rest are blue. How many more red beads than blue ones are there?",
+      "a": "how many blue beads there are",
+      "no": {
+       "how many beads there are in all": "names-what-is-told",
+       "how many more red beads than blue ones": "names-the-last-question"
+      }
+     },
+     {
+      "id": "f21",
+      "show": "Ben has 32 shells. Rosa has 28 more than Ben. How many do they have together?",
+      "a": "how many shells Rosa has",
+      "no": {
+       "how many shells Ben has": "names-what-is-told",
+       "how many they have together": "names-the-last-question"
+      }
+     },
+     {
+      "id": "f22",
+      "show": "A book has 88 pages. Leo has read 51 of them. Of the rest, 9 have only pictures. How many of the rest have words?",
+      "a": "how many pages are still to read",
+      "no": {
+       "how many pages the book has": "names-what-is-told",
+       "how many of the rest have words": "names-the-last-question"
+      }
+     },
+     {
+      "id": "f23",
+      "show": "Mia picks 46 apples. Omar picks 29 fewer. How many do they pick together?",
+      "a": "how many apples Omar picks",
+      "no": {
+       "how many apples Mia picks": "names-what-is-told",
+       "how many they pick together": "names-the-last-question"
+      }
+     },
+     {
+      "id": "f24",
+      "show": "Ben has 16 fewer shells than Lina. Lina has 53. How many do they have together?",
+      "a": "how many shells Ben has",
+      "no": {
+       "how many shells Lina has": "names-what-is-told",
+       "how many they have together": "names-the-last-question"
+      }
+     },
+     {
+      "id": "f25",
+      "show": "Rosa has 44 cards, gives 15 away and then gets 14 new ones. How many does Rosa have now?",
+      "a": "how many Rosa has after giving 15 away",
+      "no": {
+       "how many Rosa has after getting 14 new ones": "names-the-last-question",
+       "how many Rosa has before giving any away": "names-what-is-told"
+      }
+     },
+     {
+      "id": "f26",
+      "show": "A box holds 54 red beads and 23 blue ones. 26 beads are used. How many are left?",
+      "a": "how many beads there are in all",
+      "no": {
+       "how many beads are left": "names-the-last-question",
+       "how many more red beads than blue ones": "names-something-not-needed"
+      }
+     },
+     {
+      "id": "f27",
+      "show": "Omar has 42 shells, and Sam has 19. They give 25 of them away. How many do they keep?",
+      "a": "how many they have together",
+      "no": {
+       "how many shells Omar has": "names-what-is-told",
+       "how many they keep": "names-the-last-question"
+      }
+     },
+     {
+      "id": "f28",
+      "show": "Lina has read 36 pages of a book, and 25 are still to read. Leo's book has 15 pages more. How many pages does Leo's book have?",
+      "a": "how many pages Lina's book has",
+      "no": {
+       "how many pages are still to read": "names-what-is-told",
+       "how many pages Leo's book has": "names-the-last-question"
+      }
+     },
+     {
+      "id": "f29",
+      "show": "A box holds 58 beads in all. 26 are used. Of the others, 13 are red and the rest are blue. How many blue beads are left?",
+      "a": "how many beads are left",
+      "no": {
+       "how many beads there are in all": "names-what-is-told",
+       "how many blue beads are left": "names-the-last-question"
+      }
+     },
+     {
+      "id": "f30",
+      "show": "Rosa and Sam pick 55 apples together. Rosa picks 32 of them. How many more does Rosa pick than Sam?",
+      "a": "how many apples Sam picks",
+      "no": {
+       "how many they pick together": "names-what-is-told",
+       "how many more Rosa picks than Sam": "names-the-last-question"
+      }
+     },
+     {
+      "id": "f31",
+      "show": "Lina has 38 cards, gets 19 new ones and then gives 25 away. How many does Lina have now?",
+      "a": "how many Lina has after getting 19 new ones",
+      "no": {
+       "how many Lina has after giving 25 away": "names-the-last-question",
+       "how many Lina has before getting any new ones": "names-what-is-told"
+      }
+     },
+     {
+      "id": "f32",
+      "show": "A box holds 61 beads. 41 are red, and the rest are blue. How many more red beads than blue ones are there?",
+      "a": "how many blue beads there are",
+      "no": {
+       "how many beads there are in all": "names-what-is-told",
+       "how many more red beads than blue ones": "names-the-last-question"
+      }
+     },
+     {
+      "id": "f33",
+      "show": "Lina has 19 fewer shells than Leo. Leo has 45. How many do they have together?",
+      "a": "how many shells Lina has",
+      "no": {
+       "how many shells Leo has": "names-what-is-told",
+       "how many they have together": "names-the-last-question"
+      }
+     },
+     {
+      "id": "f34",
+      "show": "Ana has 44 shells. Leo has 29 more than Ana. How many do they have together?",
+      "a": "how many shells Leo has",
+      "no": {
+       "how many shells Ana has": "names-what-is-told",
+       "how many they have together": "names-the-last-question"
+      }
+     },
+     {
+      "id": "f35",
+      "show": "Ben has 32 cards, gets 28 new ones and then gives 17 away. How many does Ben have now?",
+      "a": "how many Ben has after getting 28 new ones",
+      "no": {
+       "how many Ben has after giving 17 away": "names-the-last-question",
+       "how many Ben has before getting any new ones": "names-what-is-told"
+      }
+     },
+     {
+      "id": "f36",
+      "show": "Leo has 61 cards, gives 24 away and then gets 18 new ones. How many does Leo have now?",
+      "a": "how many Leo has after giving 24 away",
+      "no": {
+       "how many Leo has after getting 18 new ones": "names-the-last-question",
+       "how many Leo has before giving any away": "names-what-is-told"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "both-steps",
+   "can": "end",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "end",
+    "items": [
+     {
+      "id": "e1",
+      "show": "Rosa has 51 shells. Sam has 28 more than Rosa. How many do they have together?",
+      "a": "130",
+      "no": {
+       "120": "ten-off",
+       "140": "ten-off"
+      }
+     },
+     {
+      "id": "e2",
+      "show": "Omar picks 42 apples, Ana picks 15 fewer. How many do they pick together?",
+      "a": "69",
+      "no": {
+       "27": "stops-after-one-step",
+       "59": "ten-off"
+      }
+     },
+     {
+      "id": "e3",
+      "show": "A book has 84 pages. Lina reads 51 pages, then 14 more. How many pages are still to read?",
+      "a": "19",
+      "no": {
+       "29": "ten-off",
+       "33": "stops-after-taking-one-away"
+      }
+     },
+     {
+      "id": "e4",
+      "show": "Sam has 36 cards. Sam gives 17 away and then gets 18 new ones. How many does Sam have now?",
+      "a": "37",
+      "no": {
+       "1": "second-step-the-wrong-way",
+       "71": "adds-everything"
+      }
+     },
+     {
+      "id": "e5",
+      "show": "A box holds 53 red beads and 12 blue ones. 26 beads are used. How many are left?",
+      "a": "39",
+      "no": {
+       "65": "stops-after-one-step",
+       "91": "adds-everything"
+      }
+     },
+     {
+      "id": "e6",
+      "show": "Ben has 26 shells. Rosa has 27 more than Ben. How many do they have together?",
+      "a": "79",
+      "no": {
+       "25": "first-step-the-wrong-way",
+       "53": "stops-after-one-step"
+      }
+     },
+     {
+      "id": "e7",
+      "show": "Mia picks 51 apples, Omar picks 17 fewer. How many do they pick together?",
+      "a": "85",
+      "no": {
+       "34": "stops-after-one-step",
+       "75": "ten-off"
+      }
+     },
+     {
+      "id": "e8",
+      "show": "A book has 95 pages. Leo reads 45 pages, then 27 more. How many pages are still to read?",
+      "a": "23",
+      "no": {
+       "13": "ten-off",
+       "72": "stops-after-one-step"
+      }
+     },
+     {
+      "id": "e9",
+      "show": "Rosa has 49 cards. Rosa gives 14 away and then gets 12 new ones. How many does Rosa have now?",
+      "a": "47",
+      "no": {
+       "23": "second-step-the-wrong-way",
+       "35": "stops-after-one-step"
+      }
+     },
+     {
+      "id": "e10",
+      "show": "A box holds 54 red beads and 23 blue ones. 26 beads are used. How many are left?",
+      "a": "51",
+      "no": {
+       "77": "stops-after-one-step",
+       "103": "adds-everything"
+      }
+     },
+     {
+      "id": "e11",
+      "show": "Lina has 44 shells. Ben has 25 more than Lina. How many do they have together?",
+      "a": "113",
+      "no": {
+       "69": "stops-after-one-step",
+       "123": "ten-off"
+      }
+     },
+     {
+      "id": "e12",
+      "show": "Sam picks 39 apples, Mia picks 14 fewer. How many do they pick together?",
+      "a": "64",
+      "no": {
+       "54": "ten-off",
+       "92": "first-step-the-wrong-way"
+      }
+     },
+     {
+      "id": "e13",
+      "show": "A book has 54 pages. Ana reads 24 pages, then 11 more. How many pages are still to read?",
+      "a": "19",
+      "no": {
+       "29": "ten-off",
+       "30": "stops-after-taking-one-away"
+      }
+     },
+     {
+      "id": "e14",
+      "show": "Ben has 48 cards. Ben gives 13 away and then gets 23 new ones. How many does Ben have now?",
+      "a": "58",
+      "no": {
+       "12": "second-step-the-wrong-way",
+       "35": "stops-after-one-step"
+      }
+     },
+     {
+      "id": "e15",
+      "show": "A box holds 44 red beads and 11 blue ones. 16 beads are used. How many are left?",
+      "a": "39",
+      "no": {
+       "55": "stops-after-one-step",
+       "71": "adds-everything"
+      }
+     },
+     {
+      "id": "e16",
+      "show": "Leo has 26 shells. Lina has 22 more than Leo. How many do they have together?",
+      "a": "74",
+      "no": {
+       "48": "stops-after-one-step",
+       "84": "ten-off"
+      }
+     },
+     {
+      "id": "e17",
+      "show": "Rosa picks 56 apples, Sam picks 21 fewer. How many do they pick together?",
+      "a": "91",
+      "no": {
+       "77": "adds-the-two-numbers",
+       "81": "ten-off"
+      }
+     },
+     {
+      "id": "e18",
+      "show": "A book has 102 pages. Omar reads 58 pages, then 15 more. How many pages are still to read?",
+      "a": "29",
+      "no": {
+       "39": "ten-off",
+       "73": "stops-after-one-step"
+      }
+     },
+     {
+      "id": "e19",
+      "show": "Lina has 51 cards. Lina gives 27 away and then gets 18 new ones. How many does Lina have now?",
+      "a": "42",
+      "no": {
+       "24": "stops-after-one-step",
+       "96": "adds-everything"
+      }
+     },
+     {
+      "id": "e20",
+      "show": "A box holds 24 red beads and 24 blue ones. 29 beads are used. How many are left?",
+      "a": "19",
+      "no": {
+       "29": "ten-off",
+       "48": "stops-after-one-step"
+      }
+     },
+     {
+      "id": "e21",
+      "show": "Ana has 33 shells. Leo has 24 more than Ana. How many do they have together?",
+      "a": "90",
+      "no": {
+       "57": "stops-after-one-step",
+       "80": "ten-off"
+      }
+     },
+     {
+      "id": "e22",
+      "show": "Ben picks 31 apples, Rosa picks 17 fewer. How many do they pick together?",
+      "a": "45",
+      "no": {
+       "48": "adds-the-two-numbers",
+       "79": "first-step-the-wrong-way"
+      }
+     },
+     {
+      "id": "e23",
+      "show": "A book has 71 pages. Mia reads 30 pages, then 20 more. How many pages are still to read?",
+      "a": "21",
+      "no": {
+       "11": "ten-off",
+       "41": "stops-after-taking-one-away"
+      }
+     },
+     {
+      "id": "e24",
+      "show": "Leo has 45 cards. Leo gives 19 away and then gets 29 new ones. How many does Leo have now?",
+      "a": "55",
+      "no": {
+       "26": "stops-after-one-step",
+       "45": "ten-off"
+      }
+     },
+     {
+      "id": "e25",
+      "show": "A box holds 27 red beads and 24 blue ones. 13 beads are used. How many are left?",
+      "a": "38",
+      "no": {
+       "28": "ten-off",
+       "51": "stops-after-one-step"
+      }
+     },
+     {
+      "id": "e26",
+      "show": "Omar has 55 shells. Ana has 27 more than Omar. How many do they have together?",
+      "a": "137",
+      "no": {
+       "83": "first-step-the-wrong-way",
+       "127": "ten-off"
+      }
+     },
+     {
+      "id": "e27",
+      "show": "Lina picks 39 apples, Ben picks 18 fewer. How many do they pick together?",
+      "a": "60",
+      "no": {
+       "50": "ten-off",
+       "96": "first-step-the-wrong-way"
+      }
+     },
+     {
+      "id": "e28",
+      "show": "A book has 81 pages. Sam reads 32 pages, then 26 more. How many pages are still to read?",
+      "a": "23",
+      "no": {
+       "33": "ten-off",
+       "49": "stops-after-taking-one-away"
+      }
+     },
+     {
+      "id": "e29",
+      "show": "Ana has 46 cards. Ana gives 19 away and then gets 11 new ones. How many does Ana have now?",
+      "a": "38",
+      "no": {
+       "16": "second-step-the-wrong-way",
+       "27": "stops-after-one-step"
+      }
+     },
+     {
+      "id": "e30",
+      "show": "A box holds 33 red beads and 12 blue ones. 29 beads are used. How many are left?",
+      "a": "16",
+      "no": {
+       "45": "stops-after-one-step",
+       "74": "adds-everything"
+      }
+     },
+     {
+      "id": "e31",
+      "show": "Mia has 25 shells. Omar has 23 more than Mia. How many do they have together?",
+      "a": "73",
+      "no": {
+       "27": "first-step-the-wrong-way",
+       "63": "ten-off"
+      }
+     },
+     {
+      "id": "e32",
+      "show": "Leo picks 50 apples, Lina picks 29 fewer. How many do they pick together?",
+      "a": "71",
+      "no": {
+       "21": "stops-after-one-step",
+       "129": "first-step-the-wrong-way"
+      }
+     },
+     {
+      "id": "e33",
+      "show": "A book has 84 pages. Rosa reads 52 pages, then 14 more. How many pages are still to read?",
+      "a": "18",
+      "no": {
+       "28": "ten-off",
+       "66": "stops-after-one-step"
+      }
+     },
+     {
+      "id": "e34",
+      "show": "Omar has 56 cards. Omar gives 24 away and then gets 26 new ones. How many does Omar have now?",
+      "a": "58",
+      "no": {
+       "6": "second-step-the-wrong-way",
+       "106": "adds-everything"
+      }
+     },
+     {
+      "id": "e35",
+      "show": "A box holds 57 red beads and 17 blue ones. 11 beads are used. How many are left?",
+      "a": "63",
+      "no": {
+       "74": "stops-after-one-step",
+       "85": "adds-everything"
+      }
+     },
+     {
+      "id": "e36",
+      "show": "Sam has 50 shells. Mia has 23 more than Sam. How many do they have together?",
+      "a": "123",
+      "no": {
+       "73": "stops-after-one-step",
+       "77": "first-step-the-wrong-way"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-two-signs",
+   "can": "signs",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "signs",
+    "groups": {
+     "pp": "plus, then plus",
+     "pm": "plus, then minus",
+     "mp": "minus, then plus",
+     "mm": "minus, then minus"
+    },
+    "items": [
+     {
+      "t": "Ana has 47 shells, finds 19 and then gets 18 as a present. How many now?",
+      "g": "pp",
+      "e": {
+       "pm": "second-sign-wrong",
+       "mp": "first-sign-wrong",
+       "mm": "both-signs-wrong"
+      }
+     },
+     {
+      "t": "Ana has 49 cards, wins 16 and then gives 20 away. How many now?",
+      "g": "pm",
+      "e": {
+       "pp": "second-sign-wrong",
+       "mp": "both-signs-wrong",
+       "mm": "first-sign-wrong"
+      }
+     },
+     {
+      "t": "A shop has 52 balls, sells 18 and gets 6 new ones. How many now?",
+      "g": "mp",
+      "e": {
+       "pp": "first-sign-wrong",
+       "pm": "both-signs-wrong",
+       "mm": "second-sign-wrong"
+      }
+     },
+     {
+      "t": "A jar holds 74 buttons. 15 are used today, 6 tomorrow. How many are left then?",
+      "g": "mm",
+      "e": {
+       "pp": "both-signs-wrong",
+       "pm": "first-sign-wrong",
+       "mp": "second-sign-wrong"
+      }
+     },
+     {
+      "t": "Ana gives 12 cards away and then loses 9. Now Ana has 30. How many did Ana have before?",
+      "g": "pp",
+      "w": "lostback",
+      "e": {
+       "pm": "second-sign-wrong",
+       "mp": "first-sign-wrong",
+       "mm": "follows-the-word"
+      }
+     },
+     {
+      "t": "Leo has 48 cards. That is 15 fewer than Ana has. Ana gives 20 away. How many does Ana have now?",
+      "g": "pm",
+      "w": "fewergives",
+      "e": {
+       "pp": "second-sign-wrong",
+       "mp": "both-signs-wrong",
+       "mm": "follows-the-word"
+      }
+     },
+     {
+      "t": "Leo has 57 cards. That is 15 more than Ana has. Ana wins 20. How many does Ana have now?",
+      "g": "mp",
+      "w": "morefinds",
+      "e": {
+       "pp": "follows-the-word",
+       "pm": "both-signs-wrong",
+       "mm": "second-sign-wrong"
+      }
+     },
+     {
+      "t": "Ben finds 14 shells and then 9 more. Now Ben has 50. How many did Ben have before?",
+      "g": "mm",
+      "w": "foundback",
+      "e": {
+       "pp": "follows-the-word",
+       "pm": "first-sign-wrong",
+       "mp": "second-sign-wrong"
+      }
+     },
+     {
+      "t": "Mia reads 52 pages on Friday, 18 on Saturday and 13 on Sunday. How many in all?",
+      "g": "pp",
+      "e": {
+       "pm": "second-sign-wrong",
+       "mp": "first-sign-wrong",
+       "mm": "both-signs-wrong"
+      }
+     },
+     {
+      "t": "A bowl holds 59 nuts. Mia puts 13 more in. Later 14 are used up. How many are left?",
+      "g": "pm",
+      "e": {
+       "pp": "second-sign-wrong",
+       "mp": "both-signs-wrong",
+       "mm": "first-sign-wrong"
+      }
+     },
+     {
+      "t": "Mia has 51 beads, loses 13 and finds 8 of them again. How many now?",
+      "g": "mp",
+      "e": {
+       "pp": "first-sign-wrong",
+       "pm": "both-signs-wrong",
+       "mm": "second-sign-wrong"
+      }
+     },
+     {
+      "t": "72 children are in the yard. 22 go in, then 16 more go in. How many are still out?",
+      "g": "mm",
+      "e": {
+       "pp": "both-signs-wrong",
+       "pm": "first-sign-wrong",
+       "mp": "second-sign-wrong"
+      }
+     },
+     {
+      "t": "Leo has 77 shells, finds 24 and then gets 6 as a present. How many now?",
+      "g": "pp",
+      "e": {
+       "pm": "second-sign-wrong",
+       "mp": "first-sign-wrong",
+       "mm": "both-signs-wrong"
+      }
+     },
+     {
+      "t": "Leo has 48 cards, wins 15 and then gives 20 away. How many now?",
+      "g": "pm",
+      "e": {
+       "pp": "second-sign-wrong",
+       "mp": "both-signs-wrong",
+       "mm": "first-sign-wrong"
+      }
+     },
+     {
+      "t": "A shop has 60 balls, sells 17 and gets 7 new ones. How many now?",
+      "g": "mp",
+      "e": {
+       "pp": "first-sign-wrong",
+       "pm": "both-signs-wrong",
+       "mm": "second-sign-wrong"
+      }
+     },
+     {
+      "t": "A jar holds 51 buttons. 23 are used today, 14 tomorrow. How many are left then?",
+      "g": "mm",
+      "e": {
+       "pp": "both-signs-wrong",
+       "pm": "first-sign-wrong",
+       "mp": "second-sign-wrong"
+      }
+     },
+     {
+      "t": "Leo has 48 shells. That is 15 fewer than Ana has. Ana finds 20. How many does Ana have now?",
+      "g": "pp",
+      "w": "fewerfinds",
+      "e": {
+       "pm": "second-sign-wrong",
+       "mp": "follows-the-word",
+       "mm": "both-signs-wrong"
+      }
+     },
+     {
+      "t": "Mia has 52 stamps. That is 13 fewer than Ben has. Ben loses 16. How many does Ben have now?",
+      "g": "pm",
+      "w": "fewergives",
+      "e": {
+       "pp": "second-sign-wrong",
+       "mp": "both-signs-wrong",
+       "mm": "follows-the-word"
+      }
+     },
+     {
+      "t": "Ben has 63 stamps. That is 18 more than Lina has. Lina gets 12 as a present. How many does Lina have now?",
+      "g": "mp",
+      "w": "morefinds",
+      "e": {
+       "pp": "follows-the-word",
+       "pm": "both-signs-wrong",
+       "mm": "second-sign-wrong"
+      }
+     },
+     {
+      "t": "Leo has 58 cards. That is 15 more than Ana has. Ana loses 20. How many does Ana have now?",
+      "g": "mm",
+      "w": "moreloses",
+      "e": {
+       "pp": "both-signs-wrong",
+       "pm": "follows-the-word",
+       "mp": "second-sign-wrong"
+      }
+     },
+     {
+      "t": "Omar reads 65 pages on Friday, 17 on Saturday and 13 on Sunday. How many in all?",
+      "g": "pp",
+      "e": {
+       "pm": "second-sign-wrong",
+       "mp": "first-sign-wrong",
+       "mm": "both-signs-wrong"
+      }
+     },
+     {
+      "t": "A bowl holds 71 nuts. Omar puts 14 more in. Later 10 are used up. How many are left?",
+      "g": "pm",
+      "e": {
+       "pp": "second-sign-wrong",
+       "mp": "both-signs-wrong",
+       "mm": "first-sign-wrong"
+      }
+     },
+     {
+      "t": "Omar has 78 beads, loses 20 and finds 9 of them again. How many now?",
+      "g": "mp",
+      "e": {
+       "pp": "first-sign-wrong",
+       "pm": "both-signs-wrong",
+       "mm": "second-sign-wrong"
+      }
+     },
+     {
+      "t": "47 children are in the yard. 16 go in, then 8 more go in. How many are still out?",
+      "g": "mm",
+      "e": {
+       "pp": "both-signs-wrong",
+       "pm": "first-sign-wrong",
+       "mp": "second-sign-wrong"
+      }
+     },
+     {
+      "t": "Lina has 45 shells, finds 17 and then gets 16 as a present. How many now?",
+      "g": "pp",
+      "e": {
+       "pm": "second-sign-wrong",
+       "mp": "first-sign-wrong",
+       "mm": "both-signs-wrong"
+      }
+     },
+     {
+      "t": "Lina has 64 cards, wins 16 and then gives 14 away. How many now?",
+      "g": "pm",
+      "e": {
+       "pp": "second-sign-wrong",
+       "mp": "both-signs-wrong",
+       "mm": "first-sign-wrong"
+      }
+     },
+     {
+      "t": "A shop has 77 balls, sells 14 and gets 11 new ones. How many now?",
+      "g": "mp",
+      "e": {
+       "pp": "first-sign-wrong",
+       "pm": "both-signs-wrong",
+       "mm": "second-sign-wrong"
+      }
+     },
+     {
+      "t": "A jar holds 74 buttons. 16 are used today, 6 tomorrow. How many are left then?",
+      "g": "mm",
+      "e": {
+       "pp": "both-signs-wrong",
+       "pm": "first-sign-wrong",
+       "mp": "second-sign-wrong"
+      }
+     },
+     {
+      "t": "Omar gives 14 stamps away and then loses 8. Now Omar has 25. How many did Omar have before?",
+      "g": "pp",
+      "w": "lostback",
+      "e": {
+       "pm": "second-sign-wrong",
+       "mp": "first-sign-wrong",
+       "mm": "follows-the-word"
+      }
+     },
+     {
+      "t": "Lina has 44 beads. That is 18 fewer than Omar has. Omar uses 25. How many does Omar have now?",
+      "g": "pm",
+      "w": "fewergives",
+      "e": {
+       "pp": "second-sign-wrong",
+       "mp": "both-signs-wrong",
+       "mm": "follows-the-word"
+      }
+     },
+     {
+      "t": "Omar has 71 beads. That is 24 more than Mia has. Mia finds 16. How many does Mia have now?",
+      "g": "mp",
+      "w": "morefinds",
+      "e": {
+       "pp": "follows-the-word",
+       "pm": "both-signs-wrong",
+       "mm": "second-sign-wrong"
+      }
+     },
+     {
+      "t": "Mia gets 16 stamps and then wins 11 more. Now Mia has 60. How many did Mia have before?",
+      "g": "mm",
+      "w": "foundback",
+      "e": {
+       "pp": "follows-the-word",
+       "pm": "first-sign-wrong",
+       "mp": "second-sign-wrong"
+      }
+     },
+     {
+      "t": "Ana reads 57 pages on Friday, 22 on Saturday and 17 on Sunday. How many in all?",
+      "g": "pp",
+      "e": {
+       "pm": "second-sign-wrong",
+       "mp": "first-sign-wrong",
+       "mm": "both-signs-wrong"
+      }
+     },
+     {
+      "t": "A bowl holds 62 nuts. Ana puts 20 more in. Later 10 are used up. How many are left?",
+      "g": "pm",
+      "e": {
+       "pp": "second-sign-wrong",
+       "mp": "both-signs-wrong",
+       "mm": "first-sign-wrong"
+      }
+     },
+     {
+      "t": "Ana has 47 beads, loses 14 and finds 11 of them again. How many now?",
+      "g": "mp",
+      "e": {
+       "pp": "first-sign-wrong",
+       "pm": "both-signs-wrong",
+       "mm": "second-sign-wrong"
+      }
+     },
+     {
+      "t": "78 children are in the yard. 23 go in, then 12 more go in. How many are still out?",
+      "g": "mm",
+      "e": {
+       "pp": "both-signs-wrong",
+       "pm": "first-sign-wrong",
+       "mp": "second-sign-wrong"
+      }
+     },
+     {
+      "t": "Ben has 50 shells, finds 17 and then gets 20 as a present. How many now?",
+      "g": "pp",
+      "e": {
+       "pm": "second-sign-wrong",
+       "mp": "first-sign-wrong",
+       "mm": "both-signs-wrong"
+      }
+     },
+     {
+      "t": "Ben has 64 cards, wins 17 and then gives 12 away. How many now?",
+      "g": "pm",
+      "e": {
+       "pp": "second-sign-wrong",
+       "mp": "both-signs-wrong",
+       "mm": "first-sign-wrong"
+      }
+     },
+     {
+      "t": "A shop has 77 balls, sells 16 and gets 10 new ones. How many now?",
+      "g": "mp",
+      "e": {
+       "pp": "first-sign-wrong",
+       "pm": "both-signs-wrong",
+       "mm": "second-sign-wrong"
+      }
+     },
+     {
+      "t": "A jar holds 70 buttons. 23 are used today, 19 tomorrow. How many are left then?",
+      "g": "mm",
+      "e": {
+       "pp": "both-signs-wrong",
+       "pm": "first-sign-wrong",
+       "mp": "second-sign-wrong"
+      }
+     },
+     {
+      "t": "Rosa has 36 beads. That is 12 fewer than Sam has. Sam finds 17. How many does Sam have now?",
+      "g": "pp",
+      "w": "fewerfinds",
+      "e": {
+       "pm": "second-sign-wrong",
+       "mp": "follows-the-word",
+       "mm": "both-signs-wrong"
+      }
+     },
+     {
+      "t": "Sam has 39 shells. That is 14 fewer than Rosa has. Rosa gives 22 away. How many does Rosa have now?",
+      "g": "pm",
+      "w": "fewergives",
+      "e": {
+       "pp": "second-sign-wrong",
+       "mp": "both-signs-wrong",
+       "mm": "follows-the-word"
+      }
+     },
+     {
+      "t": "Rosa has 46 shells. That is 17 more than Sam has. Sam finds 21. How many does Sam have now?",
+      "g": "mp",
+      "w": "morefinds",
+      "e": {
+       "pp": "follows-the-word",
+       "pm": "both-signs-wrong",
+       "mm": "second-sign-wrong"
+      }
+     },
+     {
+      "t": "Lina has 74 beads. That is 22 more than Omar has. Omar uses 19. How many does Omar have now?",
+      "g": "mm",
+      "w": "moreloses",
+      "e": {
+       "pp": "both-signs-wrong",
+       "pm": "follows-the-word",
+       "mp": "second-sign-wrong"
+      }
+     },
+     {
+      "t": "Leo reads 66 pages on Friday, 24 on Saturday and 15 on Sunday. How many in all?",
+      "g": "pp",
+      "e": {
+       "pm": "second-sign-wrong",
+       "mp": "first-sign-wrong",
+       "mm": "both-signs-wrong"
+      }
+     },
+     {
+      "t": "A bowl holds 45 nuts. Leo puts 17 more in. Later 6 are used up. How many are left?",
+      "g": "pm",
+      "e": {
+       "pp": "second-sign-wrong",
+       "mp": "both-signs-wrong",
+       "mm": "first-sign-wrong"
+      }
+     },
+     {
+      "t": "Leo has 77 beads, loses 15 and finds 9 of them again. How many now?",
+      "g": "mp",
+      "e": {
+       "pp": "first-sign-wrong",
+       "pm": "both-signs-wrong",
+       "mm": "second-sign-wrong"
+      }
+     },
+     {
+      "t": "72 children are in the yard. 13 go in, then 11 more go in. How many are still out?",
+      "g": "mm",
+      "e": {
+       "pp": "both-signs-wrong",
+       "pm": "first-sign-wrong",
+       "mp": "second-sign-wrong"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-more-thing-happens",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Ben has 34 apples. He picks 12 more. Now he has 46.",
+      "t": 30,
+      "x": "16 go away: eaten, given away or used"
+     },
+     {
+      "s": "A tree has 50 birds. 22 fly off. Now 28 are there.",
+      "t": 41,
+      "x": "13 come back or fly in"
+     },
+     {
+      "s": "Rosa has 25 beads. She finds 17. Now she has 42.",
+      "t": 60,
+      "x": "18 more come"
+     },
+     {
+      "s": "There are 63 chairs. 25 are carried out. Now 38 are left.",
+      "t": 19,
+      "x": "19 more are carried out"
+     }
+    ]
+   },
+   "materials": "none | paper and pencil within reach",
+   "setup": "tell: {s}",
+   "ask": "say: the story goes on; one more thing happens, and at the end there are {t} | your child tells what happened | then your child makes a story with two steps for you | answer: {x}",
+   "watch": [
+    {
+     "see": "changes the first part of the story",
+     "means": "may not start from the number in the middle",
+     "next": "say: this has happened already; what happens next?"
+    },
+    {
+     "see": "says a number, but not whether it comes or goes",
+     "means": "may do the sum and lose the story",
+     "next": "ask: what happened to them?"
+    },
+    {
+     "see": "goes from the middle number to {t} and tells it as a story",
+     "means": "joins two steps",
+     "next": "ask: could two more things happen and still end at {t}?"
+    },
+    {
+     "see": "is off by ten",
+     "means": "may have slipped in the sum",
+     "next": "go through the whole story from the start"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-after-the-other-or-both-at-once",
+   "can": "both",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "There are 86 stickers. 23 are used on Monday, 17 on Tuesday. How many are left?",
+      "p": "86 − 23 = 63, 63 − 17 = 46",
+      "q": "23 + 17 = 40, 86 − 40 = 46",
+      "m1": 63,
+      "m2": 40
+     },
+     {
+      "s": "There are 72 rolls. 14 are sold in the morning, 26 at noon. How many are left?",
+      "p": "72 − 14 = 58, 58 − 26 = 32",
+      "q": "14 + 26 = 40, 72 − 40 = 32",
+      "m1": 58,
+      "m2": 40
+     },
+     {
+      "s": "There are 95 pages. 38 are read on Friday, 12 on Saturday. How many are left?",
+      "p": "95 − 38 = 57, 57 − 12 = 45",
+      "q": "38 + 12 = 50, 95 − 50 = 45",
+      "m1": 57,
+      "m2": 50
+     },
+     {
+      "s": "There are 64 nuts. 19 go into a cake, 21 into a bowl. How many are left?",
+      "p": "64 − 19 = 45, 45 − 21 = 24",
+      "q": "19 + 21 = 40, 64 − 40 = 24",
+      "m1": 45,
+      "m2": 40
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "tell: {s} | Ana takes one amount off after the other | Ben first puts together what goes away",
+   "ask": "your child does it both ways | ask: is the end the same? why? | ask: what does the number in the middle count for Ana? and for Ben? | which way is easier with these numbers? | answer: Ana: {p} | Ben: {q}",
+   "watch": [
+    {
+     "see": "says that Ben is wrong, because the story has no plus",
+     "means": "may tie the sign to the word",
+     "next": "draw a bar: mark both pieces that go away, side by side"
+    },
+    {
+     "see": "puts together the two amounts and stops",
+     "means": "may take the number in the middle for the answer",
+     "next": "read the question again: is that what is left?"
+    },
+    {
+     "see": "can say that {m1} is what is left after the first time and {m2} is all that goes away",
+     "means": "gives the middle number its meaning",
+     "next": "ask: which other story could Ben do in his way?"
+    },
+    {
+     "see": "likes one way better",
+     "means": "both are right",
+     "next": "change the numbers so that the other way is easier"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "money": "money-word-problems",
+  "kinds of minus stories": "subtraction-word-problems-2nd",
+  "one step, two or none; steps that trade places; larger numbers": "multi-step-word-problems-addition-subtraction-3rd"
+ },
+ "sources": [
+  "https://www.teachingwithkayleeb.com/two-step-word-problems-how-to-best-teach-them-with-addition-and-subtraction-equations/"
+ ]
+}

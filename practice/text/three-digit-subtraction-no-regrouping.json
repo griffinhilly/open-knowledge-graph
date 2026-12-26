@@ -1,0 +1,106 @@
+{
+ "title": "Taking away place by place",
+ "intro": "Your child is learning to take away three-digit numbers when every column has enough. It helps to look at each column first, and to know which zeros to write.",
+ "errors": {
+  "smaller-from-larger": {
+   "means": "Your child may be turning a column round when the top digit is too small.",
+   "next": "Ask, \"Which number do you take away from?\" Check with plus: add the answer and what was taken away."
+  },
+  "forgets-the-broken-ten": {
+   "means": "Your child may have opened a ten and still counted it, or slipped by one in the tens column.",
+   "next": "Cross out the ten when you open it, and check with plus."
+  },
+  "other-sum": {
+   "means": "Your child may have read past the sign.",
+   "next": "Ask, \"Can the answer be larger than the number you started with?\""
+  },
+  "opens-for-nothing": {
+   "means": "Your child may think that the top digit must be larger, though the same is enough.",
+   "next": "Ask, \"May you take 5 away from 5? What is left?\""
+  },
+  "looks-at-the-front-only": {
+   "means": "Your child may be looking at the hundreds only.",
+   "next": "Go through all three columns with a finger."
+  },
+  "names-the-wrong-column": {
+   "means": "Your child may be mixing up tens and ones.",
+   "next": "Cover the other columns and look at one after the other."
+  }
+ },
+ "tasks": {
+  "place-by-place": {
+   "title": "Place by place",
+   "about": "This checks whether your child can take away place by place."
+  },
+  "which-column-has-too-few": {
+   "title": "Which column has too few?",
+   "about": "This checks whether your child can see which column has too few."
+  },
+  "which-zeros-do-you-write": {
+   "title": "Which zeros do you write?",
+   "materials": "Paper and pencil.",
+   "setup": "Write {a} − {b}. Say, \"Somebody says that is {w}.\"",
+   "say": "Ask, \"Can you say it better? How many hundreds, tens and ones are left?\" Then, \"Which zeros do you have to write, and which not?\" Your child makes up another one where the answer needs a zero. Answer: {r}. The reason: {y}.",
+   "watch": [
+    {
+     "see": "Leaves out a zero at the end.",
+     "means": "Your child may think that zero is nothing.",
+     "next": "Ask, \"Is it tens that are left, or ones?\""
+    },
+    {
+     "see": "Writes zeros at the front too.",
+     "means": "The amount is right, only nobody writes it so.",
+     "next": "Ask, \"Does this zero change the number? And the one at the end?\""
+    },
+    {
+     "see": "Says that 0 cannot be an answer.",
+     "means": "Your child may not have met 6 − 6 in a column.",
+     "next": "Take six fingers away from six."
+    },
+    {
+     "see": "Makes up a good one of their own.",
+     "means": "Your child knows how a zero comes about.",
+     "next": "Ask, \"Can you make one with two zeros?\""
+    }
+   ]
+  },
+  "nobody-may-open": {
+   "title": "Nobody may open",
+   "materials": "Nine paper slips with the digits 1 to 9, with a line under 6 and 9. Paper and pencil.",
+   "setup": "Write {n}. Lay the slips face down, and mix them again after each turn. The rule: {g}.",
+   "say": "Take turns. Turn over a slip, choose a place, and take that many hundreds, tens or ones away. You may do it only if there are enough in that place, for nobody may open anything. Write each new number. Whoever cannot use the slip in any place is stuck, and the round is over. Ask in between, \"{q}\"",
+   "watch": [
+    {
+     "see": "Always uses the hundreds.",
+     "means": "Your child may not be planning yet.",
+     "next": "Ask, \"What will you do when a 9 comes?\""
+    },
+    {
+     "see": "Takes 5 ones although there are only 3.",
+     "means": "Your child may not be checking the column.",
+     "next": "Point to it and ask, \"Are there enough?\""
+    },
+    {
+     "see": "Keeps one place full on purpose.",
+     "means": "Your child is planning ahead.",
+     "next": "Ask, \"Which slip are you waiting for?\""
+    },
+    {
+     "see": "Writes the new number with another place changed too.",
+     "means": "Your child may be losing track.",
+     "next": "Say it together: only the tens change now."
+    }
+   ],
+   "values": {
+    "which place is a good one to use up?": "Which place is a good one to use up?",
+    "what do large digits do well at first?": "What do large digits do well at first?"
+   }
+  }
+ },
+ "lines": {
+  "col": "Look at each column as it stands. Where is the top digit too small? Tap one. Then tap the check mark.",
+  "col.none": "In each column the top digit is large enough. It is as large as the one taken away, or larger.",
+  "col.ones": "Hundreds and tens are fine, but there are too few ones.",
+  "col.tens": "Hundreds and ones are fine, but there are too few tens."
+ }
+}

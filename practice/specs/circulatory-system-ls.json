@@ -1,0 +1,750 @@
+{
+ "topic": "circulatory-system-ls",
+ "understand": {
+  "two": "the heart is two pumps side by side: the right side sends blood to the lungs, the left side sends it to the whole body",
+  "rooms": "each side has a small upper room that takes blood in and a strong lower room that pushes it out; valves keep it from running back",
+  "blood": "blood has red cells that carry oxygen, white cells that fight germs, platelets that close holes, and plasma, the liquid that carries all the rest",
+  "share": "the body sends more blood where it is needed: to muscles when moving, to the skin when hot",
+  "own": "the heart muscle gets its food and oxygen from vessels of its own"
+ },
+ "can": {
+  "rooms": {
+   "claim": "produce",
+   "does": "puts the way through the heart in order"
+  },
+  "blood": {
+   "claim": "recognize",
+   "does": "says which part of the blood does a job"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "gives the reason for how heart, vessels and blood are built"
+  },
+  "beat": {
+   "claim": "explain",
+   "does": "works out how much a heart moves in a minute"
+  },
+  "share": {
+   "claim": "transfer",
+   "does": "decides which part of the body gets more blood, and which less"
+  }
+ },
+ "errors": {
+  "mixes-the-two-sides": {
+   "looks": "swaps the right and the left side of the heart, or their jobs",
+   "suggests": "on pictures the right side is drawn on the left",
+   "next": "say: the picture looks at you; its right hand is across from your left one"
+  },
+  "thinks-one-pump": {
+   "looks": "sees the heart as one single bag",
+   "suggests": "it looks like one lump",
+   "next": "ask: why must blood pass the heart twice on one round?"
+  },
+  "thinks-blood-is-used-up": {
+   "looks": "lets blood be used up in the body",
+   "suggests": "may think of food or fuel",
+   "next": "ask: what is dropped off, and what comes back?"
+  },
+  "thinks-red-cells-do-all": {
+   "looks": "gives every job to the red cells",
+   "suggests": "they are the best known",
+   "next": "ask: who fights germs? who closes a hole?"
+  },
+  "mixes-parts-of-blood": {
+   "looks": "swaps white cells, platelets and plasma",
+   "suggests": "the names are new",
+   "next": "ask: fighter, plug or river: which one is it?"
+  },
+  "thinks-everywhere-the-same": {
+   "looks": "lets every part get the same blood all the time",
+   "suggests": "may think of a fixed flow",
+   "next": "ask: why do cheeks get red when somebody runs?"
+  },
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud together and say what makes it belong there"
+  },
+  "starts-at-the-end": {
+   "looks": "taps the steps in exactly the opposite order",
+   "suggests": "may be starting from the end, or may have read the question the other way round",
+   "next": "ask: where does the question begin?"
+  },
+  "swaps-two-steps": {
+   "looks": "has the steps in a mixed order",
+   "suggests": "may know the steps and not yet what leads to what; with three steps this can also be a guess",
+   "next": "tell the three as a short story and listen for what cannot come yet"
+  },
+  "picks-an-odd-reason": {
+   "looks": "gives a reason that does not fit",
+   "suggests": "may not link the part and its job yet",
+   "next": "ask: what would go wrong without it?"
+  }
+ },
+ "lines": {
+  "bloodjob": "which part of the blood does this, or is like this?",
+  "bloodjob.red": "red cells carry oxygen, and some of the carbon dioxide",
+  "bloodjob.white": "white cells find and fight germs",
+  "bloodjob.platelets": "platelets stick together and close holes",
+  "bloodjob.plasma": "plasma is the liquid; things float or are dissolved in it",
+  "right-side": "blood comes from the leg, short of oxygen. tap its way, beginning in the leg",
+  "right-side.why": "the right side takes in used blood and sends it to the lungs",
+  "left-side": "blood has fresh oxygen. tap its way, beginning in the lungs",
+  "left-side.why": "the left side takes in fresh blood and sends it to the whole body",
+  "one-beat": "what one heartbeat does. tap in order, beginning with the filling",
+  "one-beat.why": "fill, squeeze above, squeeze below, out; then the heart rests for a moment",
+  "all-the-way": "one whole round. tap in order, beginning in the lower right room",
+  "all-the-way.why": "on each round blood passes the heart twice: once on the way to the lungs, once on the way to the body",
+  "heartwhy.thick": "Why?",
+  "heartwhy.thick.why": "the right side pushes only as far as the lungs, next door",
+  "heartwhy.valve": "What happens at each beat?",
+  "heartwhy.valve.why": "valves are doors that open one way only; doctors can mend or replace many of them",
+  "heartwhy.hole": "What mixes there?",
+  "heartwhy.hole.why": "small holes often close by themselves; doctors can close many others",
+  "heartwhy.own": "What are they for?",
+  "heartwhy.own.why": "the wall is too thick to be fed from inside; so clean arteries matter for the heart too",
+  "heartwhy.run": "What does the muscle get by that?",
+  "heartwhy.run.why": "the same blood comes round more often",
+  "heartwhy.cheeks": "What is the blood doing in the skin?",
+  "heartwhy.cheeks.why": "the vessels in the skin open wide, and warmth leaves the body",
+  "heartwhy.fingers": "Why does the body let that happen?",
+  "heartwhy.fingers.why": "less blood goes to the skin; warm gloves help",
+  "heartwhy.blue": "What color is the blood in them?",
+  "heartwhy.blue.why": "the picture uses blue so that one can tell the two ways apart",
+  "heartwhy.fish": "What is different in you?",
+  "heartwhy.fish.why": "two pumps in one heart: the second push gets it all the way to the toes",
+  "heartwhy.giving": "Where does it come from?",
+  "heartwhy.giving.why": "new cells come from the marrow in the bones, the liquid from drinks and food",
+  "heartwhy.slow": "Why can 50 be enough?",
+  "heartwhy.slow.why": "training makes the heart stronger; a pulse differs from person to person",
+  "bloodjob.w1": "red cells are small, flat and soft, and there are trillions of them",
+  "bloodjob.w2": "red cells wear out after about four months, and the marrow in the bones makes new ones"
+ },
+ "tasks": [
+  {
+   "id": "which-part-of-the-blood",
+   "can": "blood",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 12,
+   "about": "story",
+   "gen": "sortInto",
+   "params": {
+    "ask": "bloodjob",
+    "groups": {
+     "red": "red cells",
+     "white": "white cells",
+     "platelets": "platelets",
+     "plasma": "plasma"
+    },
+    "items": [
+     {
+      "t": "loading oxygen in the lungs",
+      "g": "red",
+      "e": {
+       "white": "mixes-parts-of-blood",
+       "platelets": "mixes-parts-of-blood",
+       "plasma": "mixes-parts-of-blood"
+      }
+     },
+     {
+      "t": "looking like a tiny disk with a dent",
+      "g": "red",
+      "e": {
+       "white": "mixes-parts-of-blood",
+       "platelets": "mixes-parts-of-blood",
+       "plasma": "mixes-parts-of-blood"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "giving blood its color",
+      "g": "red",
+      "e": {
+       "white": "mixes-parts-of-blood",
+       "platelets": "mixes-parts-of-blood",
+       "plasma": "mixes-parts-of-blood"
+      }
+     },
+     {
+      "t": "being by far the most common cells in blood",
+      "g": "red",
+      "e": {
+       "white": "mixes-parts-of-blood",
+       "platelets": "mixes-parts-of-blood",
+       "plasma": "mixes-parts-of-blood"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "holding iron, which grabs oxygen",
+      "g": "red",
+      "e": {
+       "white": "mixes-parts-of-blood",
+       "platelets": "mixes-parts-of-blood",
+       "plasma": "mixes-parts-of-blood"
+      }
+     },
+     {
+      "t": "dropping off oxygen in a working muscle",
+      "g": "red",
+      "e": {
+       "white": "mixes-parts-of-blood",
+       "platelets": "mixes-parts-of-blood",
+       "plasma": "mixes-parts-of-blood"
+      }
+     },
+     {
+      "t": "working for about four months, then being replaced",
+      "g": "red",
+      "e": {
+       "white": "mixes-parts-of-blood",
+       "platelets": "mixes-parts-of-blood",
+       "plasma": "mixes-parts-of-blood"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "being too few when a person gets tired and pale",
+      "g": "red",
+      "e": {
+       "white": "mixes-parts-of-blood",
+       "platelets": "mixes-parts-of-blood",
+       "plasma": "mixes-parts-of-blood"
+      }
+     },
+     {
+      "t": "swallowing a germ",
+      "g": "white",
+      "e": {
+       "red": "thinks-red-cells-do-all",
+       "platelets": "mixes-parts-of-blood",
+       "plasma": "mixes-parts-of-blood"
+      }
+     },
+     {
+      "t": "crawling out of the blood to a splinter",
+      "g": "white",
+      "e": {
+       "red": "thinks-red-cells-do-all",
+       "platelets": "mixes-parts-of-blood",
+       "plasma": "mixes-parts-of-blood"
+      }
+     },
+     {
+      "t": "remembering a germ from last year",
+      "g": "white",
+      "e": {
+       "red": "thinks-red-cells-do-all",
+       "platelets": "mixes-parts-of-blood",
+       "plasma": "mixes-parts-of-blood"
+      }
+     },
+     {
+      "t": "growing in number when somebody has an infection",
+      "g": "white",
+      "e": {
+       "red": "thinks-red-cells-do-all",
+       "platelets": "mixes-parts-of-blood",
+       "plasma": "mixes-parts-of-blood"
+      }
+     },
+     {
+      "t": "being trained by a vaccine",
+      "g": "white",
+      "e": {
+       "red": "thinks-red-cells-do-all",
+       "platelets": "mixes-parts-of-blood",
+       "plasma": "mixes-parts-of-blood"
+      }
+     },
+     {
+      "t": "making antibodies, which stick to germs",
+      "g": "white",
+      "e": {
+       "red": "thinks-red-cells-do-all",
+       "platelets": "mixes-parts-of-blood",
+       "plasma": "mixes-parts-of-blood"
+      }
+     },
+     {
+      "t": "clearing away dead cells in a sore spot",
+      "g": "white",
+      "e": {
+       "red": "thinks-red-cells-do-all",
+       "platelets": "mixes-parts-of-blood",
+       "plasma": "mixes-parts-of-blood"
+      }
+     },
+     {
+      "t": "attacking a virus in the throat",
+      "g": "white",
+      "e": {
+       "red": "thinks-red-cells-do-all",
+       "platelets": "mixes-parts-of-blood",
+       "plasma": "mixes-parts-of-blood"
+      }
+     },
+     {
+      "t": "clumping together at a scrape",
+      "g": "platelets",
+      "e": {
+       "red": "thinks-red-cells-do-all",
+       "white": "mixes-parts-of-blood",
+       "plasma": "mixes-parts-of-blood"
+      }
+     },
+     {
+      "t": "being only small bits of cells",
+      "g": "platelets",
+      "e": {
+       "red": "thinks-red-cells-do-all",
+       "white": "mixes-parts-of-blood",
+       "plasma": "mixes-parts-of-blood"
+      }
+     },
+     {
+      "t": "helping to make a scab",
+      "g": "platelets",
+      "e": {
+       "red": "thinks-red-cells-do-all",
+       "white": "mixes-parts-of-blood",
+       "plasma": "mixes-parts-of-blood"
+      }
+     },
+     {
+      "t": "being too few when bruises come easily",
+      "g": "platelets",
+      "e": {
+       "red": "thinks-red-cells-do-all",
+       "white": "mixes-parts-of-blood",
+       "plasma": "mixes-parts-of-blood"
+      }
+     },
+     {
+      "t": "plugging a leak in a vessel",
+      "g": "platelets",
+      "e": {
+       "red": "thinks-red-cells-do-all",
+       "white": "mixes-parts-of-blood",
+       "plasma": "mixes-parts-of-blood"
+      }
+     },
+     {
+      "t": "getting sticky when a vessel is torn",
+      "g": "platelets",
+      "e": {
+       "red": "thinks-red-cells-do-all",
+       "white": "mixes-parts-of-blood",
+       "plasma": "mixes-parts-of-blood"
+      }
+     },
+     {
+      "t": "stopping a nosebleed from inside",
+      "g": "platelets",
+      "e": {
+       "red": "thinks-red-cells-do-all",
+       "white": "mixes-parts-of-blood",
+       "plasma": "mixes-parts-of-blood"
+      }
+     },
+     {
+      "t": "making a net over a cut, together with threads",
+      "g": "platelets",
+      "e": {
+       "red": "thinks-red-cells-do-all",
+       "white": "mixes-parts-of-blood",
+       "plasma": "mixes-parts-of-blood"
+      }
+     },
+     {
+      "t": "being mostly water",
+      "g": "plasma",
+      "e": {
+       "red": "thinks-red-cells-do-all",
+       "white": "mixes-parts-of-blood",
+       "platelets": "mixes-parts-of-blood"
+      }
+     },
+     {
+      "t": "being the pale yellow liquid",
+      "g": "plasma",
+      "e": {
+       "red": "thinks-red-cells-do-all",
+       "white": "mixes-parts-of-blood",
+       "platelets": "mixes-parts-of-blood"
+      }
+     },
+     {
+      "t": "carrying dissolved sugar from lunch",
+      "g": "plasma",
+      "e": {
+       "red": "thinks-red-cells-do-all",
+       "white": "mixes-parts-of-blood",
+       "platelets": "mixes-parts-of-blood"
+      }
+     },
+     {
+      "t": "keeping all the blood cells afloat",
+      "g": "plasma",
+      "e": {
+       "red": "thinks-red-cells-do-all",
+       "white": "mixes-parts-of-blood",
+       "platelets": "mixes-parts-of-blood"
+      }
+     },
+     {
+      "t": "taking dissolved waste to the kidneys",
+      "g": "plasma",
+      "e": {
+       "red": "thinks-red-cells-do-all",
+       "white": "mixes-parts-of-blood",
+       "platelets": "mixes-parts-of-blood"
+      }
+     },
+     {
+      "t": "making up more than half of the blood",
+      "g": "plasma",
+      "e": {
+       "red": "thinks-red-cells-do-all",
+       "white": "mixes-parts-of-blood",
+       "platelets": "mixes-parts-of-blood"
+      }
+     },
+     {
+      "t": "spreading heat, as warm water does in pipes",
+      "g": "plasma",
+      "e": {
+       "red": "thinks-red-cells-do-all",
+       "white": "mixes-parts-of-blood",
+       "platelets": "mixes-parts-of-blood"
+      }
+     },
+     {
+      "t": "holding dissolved salt and vitamins",
+      "g": "plasma",
+      "e": {
+       "red": "thinks-red-cells-do-all",
+       "white": "mixes-parts-of-blood",
+       "platelets": "mixes-parts-of-blood"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "through-the-four-rooms",
+   "can": "rooms",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "about": "story",
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "right-side",
+      "steps": [
+       "a vein in the leg",
+       "the upper right room of the heart",
+       "the lower right room of the heart",
+       "the lungs"
+      ]
+     },
+     {
+      "id": "left-side",
+      "steps": [
+       "the lungs",
+       "the upper left room of the heart",
+       "the lower left room of the heart",
+       "the aorta, the largest artery",
+       "a muscle in the arm"
+      ]
+     },
+     {
+      "id": "one-beat",
+      "steps": [
+       "The upper rooms fill with blood.",
+       "The upper rooms squeeze it down.",
+       "The lower rooms squeeze hard.",
+       "Blood shoots into the large arteries."
+      ]
+     },
+     {
+      "id": "all-the-way",
+      "steps": [
+       "the lower right room",
+       "the lungs",
+       "the upper left room",
+       "the lower left room",
+       "a toe",
+       "the upper right room"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-is-it-built-like-that",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 10,
+   "about": "story",
+   "gen": "askAbout",
+   "params": {
+    "ask": "heartwhy",
+    "items": [
+     {
+      "id": "thick",
+      "show": "The lower left room has the thickest wall of all four.",
+      "a": "It pushes blood to the whole body.",
+      "no": {
+       "It stores yesterday's blood": "picks-an-odd-reason",
+       "It keeps the heart warm": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "valve",
+      "show": "One valve in a heart does not close well.",
+      "a": "Some blood runs back.",
+      "no": {
+       "The blood turns blue": "picks-an-odd-reason",
+       "It stays in the legs": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "hole",
+      "show": "Some babies are born with a hole between the right and the left side of the heart.",
+      "a": "Used blood and fresh blood",
+      "no": {
+       "Blood and food from the stomach": "picks-an-odd-reason",
+       "Nothing, for both sides hold the same": "thinks-one-pump"
+      }
+     },
+     {
+      "id": "own",
+      "show": "The heart is full of blood all day. Still it has small arteries of its own on the outside.",
+      "a": "They feed the heart muscle.",
+      "no": {
+       "They hold it in place": "picks-an-odd-reason",
+       "They fill the lungs": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "run",
+      "show": "A muscle works hard. The heart beats faster.",
+      "a": "More oxygen each minute",
+      "no": {
+       "New blood for old": "thinks-blood-is-used-up",
+       "Larger red cells": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "cheeks",
+      "show": "In the heat, faces get red.",
+      "a": "It gives off heat.",
+      "no": {
+       "It is hiding from the hot stomach": "picks-an-odd-reason",
+       "It is used up": "thinks-blood-is-used-up"
+      }
+     },
+     {
+      "id": "fingers",
+      "show": "In the cold, fingers get pale and chilly.",
+      "a": "It keeps heat for the inside.",
+      "no": {
+       "The heart cannot find the fingers in the cold": "picks-an-odd-reason",
+       "Fingers need no blood": "thinks-everywhere-the-same"
+      }
+     },
+     {
+      "id": "blue",
+      "show": "On a picture of the body the veins are blue.",
+      "a": "Dark red",
+      "no": {
+       "Blue, until it meets air": "picks-an-odd-reason",
+       "Clear like water": "mixes-parts-of-blood"
+      }
+     },
+     {
+      "id": "fish",
+      "show": "The heart of a fish pumps blood to the gills, and from there it flows on to the body.",
+      "a": "Blood returns to the heart in between.",
+      "no": {
+       "Your blood never goes near the place where oxygen comes in": "mixes-the-two-sides",
+       "Your heart sends blood to the body only": "thinks-one-pump"
+      }
+     },
+     {
+      "id": "giving",
+      "show": "A grown-up gives half a liter of blood for sick people. After some weeks it is all there again.",
+      "a": "The body makes new blood.",
+      "no": {
+       "The heart squeezes out some more": "picks-an-odd-reason",
+       "It was never gone": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "slow",
+      "show": "A swimmer who trains a lot has a pulse of 50 at rest. Her friend has 70.",
+      "a": "Each beat moves more blood.",
+      "no": {
+       "She needs almost no oxygen when she is resting": "picks-an-odd-reason",
+       "Half of her body gets no blood at rest": "thinks-everywhere-the-same"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "scoop-by-scoop",
+   "can": "beat",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a made-up grown-up asleep",
+      "b": "55",
+      "l": "a little under 4 liters",
+      "calc": "55 times 70 is 3,850 milliliters",
+      "bot": "five and a half"
+     },
+     {
+      "who": "a made-up grown-up reading on a couch",
+      "b": "70",
+      "l": "about 5 liters, as much as all the blood in a grown body",
+      "calc": "70 times 70 is 4,900 milliliters",
+      "bot": "seven"
+     },
+     {
+      "who": "a made-up grown-up on a brisk walk",
+      "b": "100",
+      "l": "about 7 liters, and in truth more, for each beat gets stronger too",
+      "calc": "100 times 70 is 7,000 milliliters",
+      "bot": "ten"
+     }
+    ]
+   },
+   "materials": "two plastic bowls, water, a tablespoon or a small measuring cup, a small plastic cup, tray or towel, paper",
+   "setup": "fill one bowl | mark a small cup at 70 milliliters (5 tablespoons are a little more) | about that much leaves one side of the heart at one beat of a resting grown-up",
+   "ask": "say: this heart belongs to {who}: {b} beats a minute. be the heart: move ten cups to the other bowl, no hurry | that was 700 milliliters | ask: how much would a whole minute be? answer: {calc}, which is {l} | ask: where does so much come from? (the same blood comes round again and again) | ask: who does the same work on the other side? (the right side, to the lungs)",
+   "watch": [
+    {
+     "see": "says it must be the same blood going round",
+     "means": "may see the circle",
+     "next": "ask: about how long does one drop need for a round, then? (at rest about a minute)"
+    },
+    {
+     "see": "thinks the heart makes the blood",
+     "means": "pumping and making are easily mixed",
+     "next": "ask: where did the water in your cup come from?"
+    },
+    {
+     "see": "tries to keep up with a real pulse",
+     "means": "nobody can, that is the point",
+     "next": "say: ten cups are enough"
+    },
+    {
+     "see": "has trouble with the numbers",
+     "means": "large numbers",
+     "next": "draw ten cups as one bottle; {bot} bottles are a minute"
+    }
+   ],
+   "safety": "plastic, no glass; wipe up spills, a wet floor is slippery; stay beside the water and empty the bowls afterwards"
+  },
+  {
+   "id": "who-gets-the-blood",
+   "can": "share",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sit": "the person walks fast up a hill",
+      "plus": "leg muscles, heart muscle, and soon the skin, to cool",
+      "minus": "stomach and gut",
+      "sign": "a faster pulse, warm red cheeks"
+     },
+     {
+      "sit": "the person has eaten a large lunch and sits in a chair",
+      "plus": "stomach and gut",
+      "minus": "leg muscles",
+      "sign": "perhaps a lazy feeling; hard sport right now is no fun"
+     },
+     {
+      "sit": "the person waits for a bus in icy wind",
+      "plus": "the inside of the trunk, and muscles when shivering starts",
+      "minus": "the skin, above all fingers, toes, ears",
+      "sign": "pale, cold fingers"
+     },
+     {
+      "sit": "the person sits in the shade on a very hot day",
+      "plus": "the skin",
+      "minus": "gut and resting muscles",
+      "sign": "red skin and sweat"
+     }
+    ]
+   },
+   "materials": "20 paper scraps or dried beans, paper, pencil",
+   "setup": "draw a body with six fields and lay out 20 scraps as blood: brain 3, heart muscle 1, leg muscles 4, gut 5, skin 2, kidneys 4, and 1 for the rest | now {sit}",
+   "ask": "say: you direct the blood, and there are only these 20 | at each move ask: who needs more now? who can wait? | a good answer: more to {plus}; less to {minus} | ask: who must never run short? (the brain and the heart muscle) | ask: what could one see or feel from outside? ({sign})",
+   "watch": [
+    {
+     "see": "takes from one part to give to another",
+     "means": "may see that there is a limit",
+     "next": "ask: and what if all of them want more at once?"
+    },
+    {
+     "see": "takes blood from the brain",
+     "means": "may think of thinking as rest",
+     "next": "say: the brain always gets its share; with too little, a person faints"
+    },
+    {
+     "see": "wants to feel their own pulse",
+     "means": "a nice idea",
+     "next": "at rest, two fingers on the wrist below the thumb; feeling, not comparing"
+    },
+    {
+     "see": "worries about their own heart or that of somebody else",
+     "means": "may know somebody who is ill",
+     "next": "listen; ask what they have heard; answer truthfully and shortly"
+    }
+   ],
+   "safety": "beans and scraps: choking risk for a child under 3 or one who mouths things | the numbers are only a game, not measured"
+  }
+ ],
+ "left_out": {
+  "artery, vein or capillary": "covered by circulatory-system-heart-blood-vessels",
+  "what the blood carries": "covered by heart-and-blood",
+  "beats in a day": "covered by circulatory-system-heart-blood-vessels",
+  "running for a fast pulse": "not needed; no child is compared",
+  "real blood": "never"
+ },
+ "sources": [
+  "https://www.nhlbi.nih.gov/health/heart/blood-flow",
+  "https://my.clevelandclinic.org/health/body/21704-heart",
+  "https://my.clevelandclinic.org/health/body/24836-blood",
+  "https://www.vhlab.umn.edu/atlas/physiology-tutorial/cardiovascular-function.shtml",
+  "from memory: heart holes and valves, the fish heart, blood donors, trained swimmers, blood at the skin in heat and cold",
+  "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology (opened: about 70 milliliters a beat at rest)",
+  "https://www.cdc.gov/heart-defects/about/ventricular-septal-defect.html"
+ ]
+}

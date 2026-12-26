@@ -679,9 +679,14 @@ def _practice_card(tid):
     global _PRACTICE_READY
     if _PRACTICE_READY is None:
         shared = PRACTICE_DIR / "text" / "_shared.json"
-        ui = json.loads(shared.read_text(encoding="utf-8"))["ui"] if shared.exists() else {}
+        words = json.loads(shared.read_text(encoding="utf-8")) if shared.exists() else {}
+        ui = words.get("ui", {})
         ready = {f.stem for f in (PRACTICE_DIR / "specs").glob("*.json")} & {f.stem for f in (PRACTICE_DIR / "text").glob("*.json")}
         _PRACTICE_READY = {t: ui for t in ready if ui.get("topicLink") and ui.get("topicLinkNote")}
+        # Learners who read alone (spec "learner": "self") are spoken to themselves, not as "your child".
+        for t in _PRACTICE_READY:
+            if json.loads((PRACTICE_DIR / "specs" / f"{t}.json").read_text(encoding="utf-8")).get("learner") == "self":
+                _PRACTICE_READY[t] = {**ui, **words.get("uiSelf", {})}
     ui = _PRACTICE_READY.get(tid)
     if not ui:
         return ""

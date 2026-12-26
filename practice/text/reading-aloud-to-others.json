@@ -1,0 +1,142 @@
+{
+ "title": "Reading aloud to others",
+ "intro": "Your child is learning that reading aloud is for a listener, and is done well when they can follow and like to stay. Signing a story, telling it from the pictures or reading one line of a pair all count.",
+ "errors": {
+  "takes-the-one-named": {
+   "means": "The name in the words stands out, so your child may take that one for the speaker.",
+   "next": "Ask, \"Who opens their mouth here?\""
+  },
+  "storyteller-for-speaker": {
+   "means": "Your child may be reading over the quotation marks.",
+   "next": "Look for the small marks. Ask, \"Where do they open, and where do they close?\""
+  },
+  "wrong-speaker": {
+   "means": "Your child may have lost the thread.",
+   "next": "Read the words after the closing mark."
+  },
+  "goes-on-regardless": {
+   "means": "Your child may think that the reader’s job is to get to the end.",
+   "next": "Ask, \"For whom is this read?\""
+  },
+  "ashamed-of-a-slip": {
+   "means": "Your child may think that it has to be perfect.",
+   "next": "Ask, \"What would the listener like now?\""
+  },
+  "scolds-the-listener": {
+   "means": "Your child may take moving or talking as not listening.",
+   "next": "Ask, \"Can one listen and move?\""
+  }
+ },
+ "tasks": {
+  "whose-voice-is-it": {
+   "title": "Whose voice is it?",
+   "about": "This checks whether your child knows who speaks each part, so that a listener can follow."
+  },
+  "what-would-the-listener-like": {
+   "title": "What helps the listener?",
+   "about": "This checks whether your child can choose what helps a listener right now."
+  },
+  "get-a-page-ready": {
+   "title": "Get a page ready",
+   "materials": "A book or a page that your child likes, an easy one if you can. Small slips of paper.",
+   "setup": "The listener is {to}.",
+   "say": "\"First look through the page alone. Who speaks? Which word is hard? Where would a stop be good? Put a slip at each place. Read it once to the wall, then to your listener.\" For you: {tip}. Afterward ask the listener, \"What do you remember best?\" Ask your child, \"What would you do in another way?\"",
+   "watch": [
+    {
+     "see": "Stops at the marks and looks up.",
+     "means": "Your child is reading for the listener.",
+     "next": "Ask, \"Where did they lean forward?\""
+    },
+    {
+     "see": "Reads very fast.",
+     "means": "Your child may be excited or want to be done.",
+     "next": "Say, \"Put your finger on the slip and breathe there.\""
+    },
+    {
+     "see": "Uses no different voices.",
+     "means": "That is a choice, and a clear voice is enough.",
+     "next": "There is nothing to mend."
+    },
+    {
+     "see": "Would rather sign it, tell it or read by turns.",
+     "means": "All of these share the story.",
+     "next": "Take every other page."
+    },
+    {
+     "see": "Does not want to be recorded.",
+     "means": "That is fine.",
+     "next": "Leave it out."
+    }
+   ],
+   "safety": "A pet that eats, sleeps or walks away is left alone. Keep your face away from it. On the phone, read only to somebody whom you have called for your child.",
+   "values": {
+    "a younger child": "somebody younger than your child"
+   }
+  },
+  "two-listeners-one-page": {
+   "title": "Two listeners, one page",
+   "materials": "One page of a story.",
+   "setup": "The listeners are {one}, and {two}. You play both of them, one after the other.",
+   "say": "Your child reads the same page to each of you. Ask before, \"What will you do in another way?\" For you: {idea}. Afterward, as the listener, say one thing that helped you. Ask your child, \"What stayed the same?\"",
+   "watch": [
+    {
+     "see": "Changes pace, voice or the places to stop.",
+     "means": "Your child is thinking of the listener.",
+     "next": "Ask, \"How did you notice what I needed?\""
+    },
+    {
+     "see": "Reads it the same way twice.",
+     "means": "Your child may be busy with the words.",
+     "next": "Choose an easier page."
+    },
+    {
+     "see": "Makes one listener silly.",
+     "means": "Your child may be playing.",
+     "next": "Say, \"This listener is clever and just tired.\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "whose": "Here is a story with a bear and a mouse. Who says the part between the stars? Tap one. Then tap the check mark.",
+  "whose.n": "It stands outside the quotation marks, so the storyteller says it, also when it tells about the bear or the mouse.",
+  "whose.b": "It stands inside the quotation marks, and the words around it show that the bear is speaking.",
+  "whose.m": "It stands inside the quotation marks, and the words around it show that the mouse is speaking.",
+  "listener.point": "You are reading to somebody. What helps this listener most? Tap one. Then tap the check mark.",
+  "listener.point.why": "Talking about the picture is part of it.",
+  "listener.slip": "You are reading to somebody. What helps this listener most? Tap one. Then tap the check mark.",
+  "listener.slip.why": "The listener needs the right word to follow. Slips are normal.",
+  "listener.tiny": "You are reading to somebody. What helps this listener most? Tap one. Then tap the check mark.",
+  "listener.tiny.why": "The listener has lost nothing.",
+  "listener.wriggle": "You are reading to somebody. What helps this listener most? Tap one. Then tap the check mark.",
+  "listener.wriggle.why": "He laughs, so he is listening.",
+  "listener.enough": "You are reading to somebody. What helps this listener most? Tap one. Then tap the check mark.",
+  "listener.enough.why": "A story can wait. She decides, too.",
+  "listener.far": "You are reading to somebody. What helps this listener most? Tap one. Then tap the check mark.",
+  "listener.far.why": "Near and clear helps more than loud.",
+  "listener.see": "You are reading to somebody. What helps this listener most? Tap one. Then tap the check mark.",
+  "listener.see.why": "Otherwise the listener misses the joke.",
+  "listener.deaf": "You are reading to somebody. What helps this listener most? Tap one. Then tap the check mark.",
+  "listener.deaf.why": "Your friend listens with the eyes.",
+  "listener.name": "You are reading to somebody. What helps this listener most? Tap one. Then tap the check mark.",
+  "listener.name.why": "The story goes on. You can ask about the name later.",
+  "listener.scary": "You are reading to somebody. What helps this listener most? Tap one. Then tap the check mark.",
+  "listener.scary.why": "Some like it, some do not. He can tell you.",
+  "listener.ask": "You are reading to somebody. What helps this listener most? Tap one. Then tap the check mark.",
+  "listener.ask.why": "Without Otto they cannot follow.",
+  "listener.stam": "You are reading to somebody. What helps this listener most? Tap one. Then tap the check mark.",
+  "listener.stam.why": "Whoever stammers can read a story well. A good listener waits.",
+  "listener.along": "You are reading to somebody. What helps this listener most? Tap one. Then tap the check mark.",
+  "listener.along.why": "Saying it along is a way of listening.",
+  "listener.dusk": "You are reading to somebody. What helps this listener most? Tap one. Then tap the check mark.",
+  "listener.dusk.why": "They want to see the pictures, too.",
+  "listener.anvil": "You are reading to somebody. What helps this listener most? Tap one. Then tap the check mark.",
+  "listener.anvil.why": "One unknown word can close the door to the story. An anvil is the iron block of a blacksmith.",
+  "listener.stuck": "You are reading to somebody. What helps this listener most? Tap one. Then tap the check mark.",
+  "listener.stuck.why": "With the missing page they can follow again.",
+  "listener.soft": "You are reading to somebody. What helps this listener most? Tap one. Then tap the check mark.",
+  "listener.soft.why": "They lean forward because they want to hear it.",
+  "listener.late": "You are reading to somebody. What helps this listener most? Tap one. Then tap the check mark.",
+  "listener.late.why": "One sentence is enough to follow the rest."
+ }
+}

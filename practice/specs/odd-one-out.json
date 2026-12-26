@@ -1,0 +1,1543 @@
+{
+ "topic": "odd-one-out",
+ "understand": {
+  "reason": "the reason is the answer: true of the one that was picked, and of no other",
+  "many": "often each one can be the odd one out, with another reason",
+  "named": "when the rule is named, there is just one answer",
+  "check": "test a reason on the one that was picked and on all the others"
+ },
+ "can": {
+  "rule": {
+   "claim": "recognize",
+   "does": "finds the one that breaks a named rule"
+  },
+  "holds": {
+   "claim": "explain",
+   "does": "judges whether a reason is good"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "picks the reason that is true of one only"
+  },
+  "turn": {
+   "claim": "produce",
+   "does": "finds a reason for each one"
+  },
+  "things": {
+   "claim": "transfer",
+   "does": "does it with real things"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "changes the odd one so that it fits"
+  }
+ },
+ "errors": {
+  "does-not-check-the-one": {
+   "looks": "accepts a reason that is not true of the one that was picked",
+   "suggests": "may test only the others",
+   "next": "ask first: is it true of this one?"
+  },
+  "does-not-check-the-others": {
+   "looks": "accepts a reason that another one shares",
+   "suggests": "may test the reason only on the one that was picked",
+   "next": "go through the others: does it fit one of them too?"
+  },
+  "misses-the-rule": {
+   "looks": "picks one that does fit the rule",
+   "suggests": "may not test each one",
+   "next": "try the rule on each one, from left to right"
+  },
+  "rejects-a-good-reason": {
+   "looks": "turns down a reason that holds",
+   "suggests": "may have another reason in mind and think there can be only one",
+   "next": "ask: is it true of this one, and of no other?"
+  },
+  "takes-a-false-reason": {
+   "looks": "takes a reason that is not true of the one that was picked",
+   "suggests": "may not test it on that one",
+   "next": "ask: is it true of this one?"
+  },
+  "takes-a-reason-that-fits-two": {
+   "looks": "takes a reason that fits another one too",
+   "suggests": "may not go through all of them",
+   "next": "test the reason on each one"
+  },
+  "wrong-group": {
+   "looks": "picks a group that does not fit",
+   "suggests": "may be guessing, or may not know yet what the question means",
+   "next": "say in your own words what the question asks, then try one easy number"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-breaks-the-rule",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "rule",
+    "items": [
+     {
+      "id": "r0",
+      "a": "11",
+      "no": {
+       "18": "misses-the-rule",
+       "15": "misses-the-rule",
+       "48": "misses-the-rule"
+      }
+     },
+     {
+      "id": "r1",
+      "a": "54",
+      "no": {
+       "68": "misses-the-rule",
+       "72": "misses-the-rule",
+       "64": "misses-the-rule"
+      }
+     },
+     {
+      "id": "r2",
+      "a": "40",
+      "no": {
+       "84": "misses-the-rule",
+       "24": "misses-the-rule",
+       "54": "misses-the-rule"
+      }
+     },
+     {
+      "id": "r3",
+      "a": "43",
+      "no": {
+       "84": "misses-the-rule",
+       "21": "misses-the-rule",
+       "70": "misses-the-rule"
+      }
+     },
+     {
+      "id": "r4",
+      "a": "38",
+      "no": {
+       "16": "misses-the-rule",
+       "64": "misses-the-rule",
+       "32": "misses-the-rule"
+      }
+     },
+     {
+      "id": "r5",
+      "a": "40",
+      "no": {
+       "27": "misses-the-rule",
+       "81": "misses-the-rule",
+       "18": "misses-the-rule"
+      }
+     },
+     {
+      "id": "r6",
+      "a": "73",
+      "no": {
+       "34": "misses-the-rule",
+       "56": "misses-the-rule",
+       "44": "misses-the-rule"
+      }
+     },
+     {
+      "id": "r7",
+      "a": "78",
+      "no": {
+       "61": "misses-the-rule",
+       "43": "misses-the-rule",
+       "35": "misses-the-rule"
+      }
+     },
+     {
+      "id": "r8",
+      "a": "20",
+      "no": {
+       "96": "misses-the-rule",
+       "63": "misses-the-rule",
+       "36": "misses-the-rule"
+      }
+     },
+     {
+      "id": "r9",
+      "a": "22",
+      "no": {
+       "72": "misses-the-rule",
+       "60": "misses-the-rule",
+       "68": "misses-the-rule"
+      }
+     },
+     {
+      "id": "r10",
+      "a": "26",
+      "no": {
+       "24": "misses-the-rule",
+       "96": "misses-the-rule",
+       "54": "misses-the-rule"
+      }
+     },
+     {
+      "id": "r11",
+      "a": "36",
+      "no": {
+       "28": "misses-the-rule",
+       "63": "misses-the-rule",
+       "91": "misses-the-rule"
+      }
+     },
+     {
+      "id": "r12",
+      "a": "69",
+      "no": {
+       "80": "misses-the-rule",
+       "16": "misses-the-rule",
+       "48": "misses-the-rule"
+      }
+     },
+     {
+      "id": "r13",
+      "a": "48",
+      "no": {
+       "81": "misses-the-rule",
+       "27": "misses-the-rule",
+       "45": "misses-the-rule"
+      }
+     },
+     {
+      "id": "r14",
+      "a": "93",
+      "no": {
+       "16": "misses-the-rule",
+       "28": "misses-the-rule",
+       "52": "misses-the-rule"
+      }
+     },
+     {
+      "id": "r15",
+      "a": "90",
+      "no": {
+       "45": "misses-the-rule",
+       "67": "misses-the-rule",
+       "69": "misses-the-rule"
+      }
+     },
+     {
+      "id": "r16",
+      "a": "22",
+      "no": {
+       "36": "misses-the-rule",
+       "84": "misses-the-rule",
+       "45": "misses-the-rule"
+      }
+     },
+     {
+      "id": "r17",
+      "a": "14",
+      "no": {
+       "16": "misses-the-rule",
+       "84": "misses-the-rule",
+       "28": "misses-the-rule"
+      }
+     },
+     {
+      "id": "r18",
+      "a": "38",
+      "no": {
+       "78": "misses-the-rule",
+       "66": "misses-the-rule",
+       "36": "misses-the-rule"
+      }
+     },
+     {
+      "id": "r19",
+      "a": "32",
+      "no": {
+       "98": "misses-the-rule",
+       "14": "misses-the-rule",
+       "84": "misses-the-rule"
+      }
+     },
+     {
+      "id": "r20",
+      "a": "76",
+      "no": {
+       "88": "misses-the-rule",
+       "16": "misses-the-rule",
+       "72": "misses-the-rule"
+      }
+     },
+     {
+      "id": "r21",
+      "a": "51",
+      "no": {
+       "90": "misses-the-rule",
+       "36": "misses-the-rule",
+       "18": "misses-the-rule"
+      }
+     },
+     {
+      "id": "r22",
+      "a": "79",
+      "no": {
+       "20": "misses-the-rule",
+       "46": "misses-the-rule",
+       "12": "misses-the-rule"
+      }
+     },
+     {
+      "id": "r23",
+      "a": "68",
+      "no": {
+       "63": "misses-the-rule",
+       "67": "misses-the-rule",
+       "29": "misses-the-rule"
+      }
+     },
+     {
+      "id": "r24",
+      "a": "35",
+      "no": {
+       "57": "misses-the-rule",
+       "51": "misses-the-rule",
+       "93": "misses-the-rule"
+      }
+     },
+     {
+      "id": "r25",
+      "a": "42",
+      "no": {
+       "52": "misses-the-rule",
+       "92": "misses-the-rule",
+       "84": "misses-the-rule"
+      }
+     },
+     {
+      "id": "r26",
+      "a": "32",
+      "no": {
+       "60": "misses-the-rule",
+       "66": "misses-the-rule",
+       "12": "misses-the-rule"
+      }
+     },
+     {
+      "id": "r27",
+      "a": "82",
+      "no": {
+       "84": "misses-the-rule",
+       "91": "misses-the-rule",
+       "28": "misses-the-rule"
+      }
+     },
+     {
+      "id": "r28",
+      "a": "66",
+      "no": {
+       "80": "misses-the-rule",
+       "32": "misses-the-rule",
+       "24": "misses-the-rule"
+      }
+     },
+     {
+      "id": "r29",
+      "a": "98",
+      "no": {
+       "99": "misses-the-rule",
+       "63": "misses-the-rule",
+       "27": "misses-the-rule"
+      }
+     },
+     {
+      "id": "r30",
+      "a": "81",
+      "no": {
+       "62": "misses-the-rule",
+       "14": "misses-the-rule",
+       "78": "misses-the-rule"
+      }
+     },
+     {
+      "id": "r31",
+      "a": "86",
+      "no": {
+       "19": "misses-the-rule",
+       "61": "misses-the-rule",
+       "75": "misses-the-rule"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "is-that-a-good-reason",
+   "can": "holds",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "holds",
+    "groups": {
+     "ok": "yes, only for that one",
+     "two": "no, it fits another one too",
+     "false": "no, it does not fit that one"
+    },
+    "items": [
+     {
+      "t": "79, 88, 76, 9. Why 79? It is the only one that is a number times itself.",
+      "g": "false",
+      "e": {
+       "ok": "does-not-check-the-one",
+       "two": "does-not-check-the-one"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "91, 40, 12, 48. Why 48? It is the only one over 50.",
+      "g": "false",
+      "e": {
+       "ok": "does-not-check-the-one",
+       "two": "does-not-check-the-one"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "81, 96, 2, 8. Why 8? It is the only one under 20.",
+      "g": "two",
+      "e": {
+       "ok": "does-not-check-the-others",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "87, 13, 10, 7. Why 7? It is the only one with one digit.",
+      "g": "ok",
+      "e": {
+       "two": "rejects-a-good-reason",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "66, 47, 84, 29. Why 84? It is the only one in the 4 times table.",
+      "g": "ok",
+      "e": {
+       "two": "rejects-a-good-reason",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "35, 69, 59, 39. Why 59? It is the only one in the 7 times table.",
+      "g": "false",
+      "e": {
+       "ok": "does-not-check-the-one",
+       "two": "does-not-check-the-one"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "78, 41, 38, 58. Why 58? It is the only one over 50.",
+      "g": "two",
+      "e": {
+       "ok": "does-not-check-the-others",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "74, 4, 75, 11. Why 11? It is the only one in the 4 times table.",
+      "g": "false",
+      "e": {
+       "ok": "does-not-check-the-one",
+       "two": "does-not-check-the-one"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "47, 20, 17, 59. Why 20? It is the only one in the 5 times table.",
+      "g": "ok",
+      "e": {
+       "two": "rejects-a-good-reason",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "56, 91, 5, 62. Why 56? It is the only one with one digit.",
+      "g": "false",
+      "e": {
+       "ok": "does-not-check-the-one",
+       "two": "does-not-check-the-one"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "63, 15, 80, 56. Why 63? It is the only odd number.",
+      "g": "two",
+      "e": {
+       "ok": "does-not-check-the-others",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "73, 29, 37, 46. Why 37? It is the only even number.",
+      "g": "false",
+      "e": {
+       "ok": "does-not-check-the-one",
+       "two": "does-not-check-the-one"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "16, 71, 63, 59. Why 59? It is the only one under 20.",
+      "g": "false",
+      "e": {
+       "ok": "does-not-check-the-one",
+       "two": "does-not-check-the-one"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "54, 21, 25, 5. Why 54? It is the only even number.",
+      "g": "ok",
+      "e": {
+       "two": "rejects-a-good-reason",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "71, 14, 80, 61. Why 71? It is the only one in the 5 times table.",
+      "g": "false",
+      "e": {
+       "ok": "does-not-check-the-one",
+       "two": "does-not-check-the-one"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "89, 25, 92, 87. Why 89? It is the only prime number.",
+      "g": "ok",
+      "e": {
+       "two": "rejects-a-good-reason",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "92, 5, 57, 84. Why 84? It is the only one in the 3 times table.",
+      "g": "two",
+      "e": {
+       "ok": "does-not-check-the-others",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "18, 32, 89, 69. Why 32? It is the only prime number.",
+      "g": "false",
+      "e": {
+       "ok": "does-not-check-the-one",
+       "two": "does-not-check-the-one"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "4, 54, 60, 53. Why 60? It is the only one in the 4 times table.",
+      "g": "two",
+      "e": {
+       "ok": "does-not-check-the-others",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "9, 69, 81, 14. Why 81? It is the only one that is a number times itself.",
+      "g": "two",
+      "e": {
+       "ok": "does-not-check-the-others",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "90, 85, 37, 47. Why 90? It is the only one in the 3 times table.",
+      "g": "ok",
+      "e": {
+       "two": "rejects-a-good-reason",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "82, 4, 65, 66. Why 66? It is the only odd number.",
+      "g": "false",
+      "e": {
+       "ok": "does-not-check-the-one",
+       "two": "does-not-check-the-one"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "30, 3, 52, 64. Why 30? It is the only one not in the 4 times table.",
+      "g": "two",
+      "e": {
+       "ok": "does-not-check-the-others",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "98, 68, 77, 4. Why 4? It is the only one with two equal digits.",
+      "g": "false",
+      "e": {
+       "ok": "does-not-check-the-one",
+       "two": "does-not-check-the-one"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "78, 8, 15, 13. Why 13? It is the only one not in the 3 times table.",
+      "g": "two",
+      "e": {
+       "ok": "does-not-check-the-others",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "84, 8, 86, 81. Why 81? It is the only one that is a number times itself.",
+      "g": "ok",
+      "e": {
+       "two": "rejects-a-good-reason",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "79, 40, 8, 56. Why 79? It is the only one not in the 4 times table.",
+      "g": "ok",
+      "e": {
+       "two": "rejects-a-good-reason",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "26, 44, 11, 49. Why 11? It is the only one with two equal digits.",
+      "g": "two",
+      "e": {
+       "ok": "does-not-check-the-others",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "40, 9, 7, 25. Why 25? It is the only one in the 3 times table.",
+      "g": "false",
+      "e": {
+       "ok": "does-not-check-the-one",
+       "two": "does-not-check-the-one"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "64, 5, 61, 98. Why 64? It is the only even number.",
+      "g": "two",
+      "e": {
+       "ok": "does-not-check-the-others",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "11, 45, 83, 84. Why 11? It is the only one with two equal digits.",
+      "g": "ok",
+      "e": {
+       "two": "rejects-a-good-reason",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "6, 66, 73, 53. Why 53? It is the only prime number.",
+      "g": "two",
+      "e": {
+       "ok": "does-not-check-the-others",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "9, 21, 90, 40. Why 90? It is the only one in the 5 times table.",
+      "g": "two",
+      "e": {
+       "ok": "does-not-check-the-others",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "13, 64, 84, 59. Why 84? It is the only one in the 7 times table.",
+      "g": "ok",
+      "e": {
+       "two": "rejects-a-good-reason",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "24, 4, 31, 56. Why 31? It is the only odd number.",
+      "g": "ok",
+      "e": {
+       "two": "rejects-a-good-reason",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "11, 41, 69, 21. Why 11? It is the only one under 20.",
+      "g": "ok",
+      "e": {
+       "two": "rejects-a-good-reason",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "43, 76, 29, 23. Why 76? It is the only one over 50.",
+      "g": "ok",
+      "e": {
+       "two": "rejects-a-good-reason",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "70, 33, 74, 21. Why 70? It is the only one in the 7 times table.",
+      "g": "two",
+      "e": {
+       "ok": "does-not-check-the-others",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "7, 2, 80, 4. Why 2? It is the only one with two digits.",
+      "g": "false",
+      "e": {
+       "ok": "does-not-check-the-one",
+       "two": "does-not-check-the-one"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "Owl, bat, bee, cat. Why the cat? It is the only one without wings.",
+      "g": "ok",
+      "e": {
+       "two": "rejects-a-good-reason",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w39"
+     },
+     {
+      "t": "Owl, bat, bee, cat. Why the owl? It is the only one with feathers.",
+      "g": "ok",
+      "e": {
+       "two": "rejects-a-good-reason",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w40"
+     },
+     {
+      "t": "Owl, bat, bee, cat. Why the bat? It is the only mammal.",
+      "g": "two",
+      "e": {
+       "ok": "does-not-check-the-others",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w41"
+     },
+     {
+      "t": "Owl, bat, bee, cat. Why the bee? It is the only one with four legs.",
+      "g": "false",
+      "e": {
+       "ok": "does-not-check-the-one",
+       "two": "does-not-check-the-one"
+      },
+      "w": "w42"
+     },
+     {
+      "t": "Spoon, fork, cup, plate. Why the cup? It is the only one made to drink from.",
+      "g": "ok",
+      "e": {
+       "two": "rejects-a-good-reason",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w43"
+     },
+     {
+      "t": "Spoon, fork, cup, plate. Why the fork? It is the only one with a handle.",
+      "g": "two",
+      "e": {
+       "ok": "does-not-check-the-others",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w44"
+     },
+     {
+      "t": "Spoon, fork, cup, plate. Why the plate? It is the only one with four letters.",
+      "g": "false",
+      "e": {
+       "ok": "does-not-check-the-one",
+       "two": "does-not-check-the-one"
+      },
+      "w": "w45"
+     },
+     {
+      "t": "Square, circle, triangle, star. Why the circle? It is the only one with no corner.",
+      "g": "ok",
+      "e": {
+       "two": "rejects-a-good-reason",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w46"
+     },
+     {
+      "t": "Square, circle, triangle, star. Why the square? It is the only one with straight sides.",
+      "g": "two",
+      "e": {
+       "ok": "does-not-check-the-others",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w47"
+     },
+     {
+      "t": "Square, circle, triangle, star. Why the triangle? It is the only one with four sides.",
+      "g": "false",
+      "e": {
+       "ok": "does-not-check-the-one",
+       "two": "does-not-check-the-one"
+      },
+      "w": "w48"
+     },
+     {
+      "t": "Snow, rain, hail, wind. Why the wind? It is the only one that is not made of water.",
+      "g": "ok",
+      "e": {
+       "two": "rejects-a-good-reason",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w49"
+     },
+     {
+      "t": "Snow, rain, hail, wind. Why the rain? It is the only one that falls from clouds.",
+      "g": "two",
+      "e": {
+       "ok": "does-not-check-the-others",
+       "false": "rejects-a-good-reason"
+      },
+      "w": "w50"
+     },
+     {
+      "t": "Snow, rain, hail, wind. Why the snow? It is the only one that begins with H.",
+      "g": "false",
+      "e": {
+       "ok": "does-not-check-the-one",
+       "two": "does-not-check-the-one"
+      },
+      "w": "w51"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "true-only-for-this-one",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "why",
+    "items": [
+     {
+      "id": "o0",
+      "show": "28, 7, 60, 70",
+      "a": "the only odd number",
+      "no": {
+       "the only one not in the 4 times table": "takes-a-reason-that-fits-two",
+       "the only one in the 3 times table": "takes-a-false-reason"
+      }
+     },
+     {
+      "id": "o1",
+      "show": "4, 55, 27, 43",
+      "a": "the only one in the 3 times table",
+      "no": {
+       "the only one with two digits": "takes-a-reason-that-fits-two",
+       "the only one over 50": "takes-a-false-reason"
+      }
+     },
+     {
+      "id": "o2",
+      "show": "16, 32, 61, 80",
+      "a": "the only one under 20",
+      "no": {
+       "the only one not in the 3 times table": "takes-a-reason-that-fits-two",
+       "the only odd number": "takes-a-false-reason"
+      }
+     },
+     {
+      "id": "o3",
+      "show": "5, 95, 85, 90",
+      "a": "the only one with one digit",
+      "no": {
+       "the only one not in the 4 times table": "takes-a-reason-that-fits-two",
+       "the only one that is a number times itself": "takes-a-false-reason"
+      }
+     },
+     {
+      "id": "o4",
+      "show": "86, 31, 55, 95",
+      "a": "the only even number",
+      "no": {
+       "the only one not in the 4 times table": "takes-a-reason-that-fits-two",
+       "the only one that is a number times itself": "takes-a-false-reason"
+      }
+     },
+     {
+      "id": "o5",
+      "show": "63, 81, 88, 93",
+      "a": "the only one not in the 3 times table",
+      "no": {
+       "the only one over 50": "takes-a-reason-that-fits-two",
+       "the only one not in the 4 times table": "takes-a-false-reason"
+      }
+     },
+     {
+      "id": "o6",
+      "show": "17, 93, 71, 28",
+      "a": "the only one in the 3 times table",
+      "no": {
+       "the only one over 50": "takes-a-reason-that-fits-two",
+       "the only even number": "takes-a-false-reason"
+      }
+     },
+     {
+      "id": "o7",
+      "show": "52, 5, 44, 75",
+      "a": "the only one with two equal digits",
+      "no": {
+       "the only one with two digits": "takes-a-reason-that-fits-two",
+       "the only prime number": "takes-a-false-reason"
+      }
+     },
+     {
+      "id": "o8",
+      "show": "98, 24, 15, 64",
+      "a": "the only one in the 5 times table",
+      "no": {
+       "the only one in the 3 times table": "takes-a-reason-that-fits-two",
+       "the only one that is a number times itself": "takes-a-false-reason"
+      }
+     },
+     {
+      "id": "o9",
+      "show": "45, 21, 68, 13",
+      "a": "the only one in the 4 times table",
+      "no": {
+       "the only one with two digits": "takes-a-reason-that-fits-two",
+       "the only one that is a number times itself": "takes-a-false-reason"
+      }
+     },
+     {
+      "id": "o10",
+      "show": "10, 81, 15, 79",
+      "a": "the only one that is a number times itself",
+      "no": {
+       "the only one in the 3 times table": "takes-a-reason-that-fits-two",
+       "the only one under 20": "takes-a-false-reason"
+      }
+     },
+     {
+      "id": "o11",
+      "show": "84, 16, 8, 7",
+      "a": "the only one over 50",
+      "no": {
+       "the only one in the 7 times table": "takes-a-reason-that-fits-two",
+       "the only one with two equal digits": "takes-a-false-reason"
+      }
+     },
+     {
+      "id": "o12",
+      "show": "78, 96, 46, 57",
+      "a": "the only one in the 4 times table",
+      "no": {
+       "the only one in the 3 times table": "takes-a-reason-that-fits-two",
+       "the only prime number": "takes-a-false-reason"
+      }
+     },
+     {
+      "id": "o13",
+      "show": "99, 34, 81, 22",
+      "a": "the only one that is a number times itself",
+      "no": {
+       "the only one in the 3 times table": "takes-a-reason-that-fits-two",
+       "the only one with one digit": "takes-a-false-reason"
+      }
+     },
+     {
+      "id": "o14",
+      "show": "17, 87, 44, 77",
+      "a": "the only prime number",
+      "no": {
+       "the only one not in the 4 times table": "takes-a-reason-that-fits-two",
+       "the only one in the 3 times table": "takes-a-false-reason"
+      }
+     },
+     {
+      "id": "o15",
+      "show": "15, 22, 39, 76",
+      "a": "the only one over 50",
+      "no": {
+       "the only one with two digits": "takes-a-reason-that-fits-two",
+       "the only prime number": "takes-a-false-reason"
+      }
+     },
+     {
+      "id": "o16",
+      "show": "3, 42, 85, 55",
+      "a": "the only one in the 7 times table",
+      "no": {
+       "the only one with two digits": "takes-a-reason-that-fits-two",
+       "the only one with one digit": "takes-a-false-reason"
+      }
+     },
+     {
+      "id": "o17",
+      "show": "33, 95, 62, 29",
+      "a": "the only prime number",
+      "no": {
+       "the only one not in the 4 times table": "takes-a-reason-that-fits-two",
+       "the only one in the 7 times table": "takes-a-false-reason"
+      }
+     },
+     {
+      "id": "o18",
+      "show": "44, 9, 26, 21",
+      "a": "the only one with one digit",
+      "no": {
+       "the only one not in the 4 times table": "takes-a-reason-that-fits-two",
+       "the only prime number": "takes-a-false-reason"
+      }
+     },
+     {
+      "id": "o19",
+      "show": "30, 38, 37, 91",
+      "a": "the only prime number",
+      "no": {
+       "the only one not in the 3 times table": "takes-a-reason-that-fits-two",
+       "the only one with two equal digits": "takes-a-false-reason"
+      }
+     },
+     {
+      "id": "o20",
+      "show": "8, 16, 81, 5",
+      "a": "the only one in the 3 times table",
+      "no": {
+       "the only odd number": "takes-a-reason-that-fits-two",
+       "the only one with one digit": "takes-a-false-reason"
+      }
+     },
+     {
+      "id": "o21",
+      "show": "7, 26, 27, 52",
+      "a": "the only one in the 7 times table",
+      "no": {
+       "the only odd number": "takes-a-reason-that-fits-two",
+       "the only even number": "takes-a-false-reason"
+      }
+     },
+     {
+      "id": "o22",
+      "show": "22, 98, 60, 31",
+      "a": "the only odd number",
+      "no": {
+       "the only one not in the 4 times table": "takes-a-reason-that-fits-two",
+       "the only one under 20": "takes-a-false-reason"
+      }
+     },
+     {
+      "id": "o23",
+      "show": "85, 79, 45, 46",
+      "a": "the only one in the 3 times table",
+      "no": {
+       "the only one not in the 4 times table": "takes-a-reason-that-fits-two",
+       "the only prime number": "takes-a-false-reason"
+      }
+     },
+     {
+      "id": "o24",
+      "show": "36, 22, 27, 41",
+      "a": "the only one with two equal digits",
+      "no": {
+       "the only one not in the 3 times table": "takes-a-reason-that-fits-two",
+       "the only one over 50": "takes-a-false-reason"
+      }
+     },
+     {
+      "id": "o25",
+      "show": "68, 42, 98, 50",
+      "a": "the only one in the 3 times table",
+      "no": {
+       "the only even number": "takes-a-reason-that-fits-two",
+       "the only one over 50": "takes-a-false-reason"
+      }
+     },
+     {
+      "id": "o26",
+      "show": "35, 70, 47, 54",
+      "a": "the only prime number",
+      "no": {
+       "the only one not in the 4 times table": "takes-a-reason-that-fits-two",
+       "the only even number": "takes-a-false-reason"
+      }
+     },
+     {
+      "id": "o27",
+      "show": "55, 14, 76, 85",
+      "a": "the only one in the 4 times table",
+      "no": {
+       "the only one over 50": "takes-a-reason-that-fits-two",
+       "the only one in the 5 times table": "takes-a-false-reason"
+      }
+     },
+     {
+      "id": "o28",
+      "show": "44, 2, 20, 16",
+      "a": "the only one with two equal digits",
+      "no": {
+       "the only one not in the 3 times table": "takes-a-reason-that-fits-two",
+       "the only one in the 5 times table": "takes-a-false-reason"
+      }
+     },
+     {
+      "id": "o29",
+      "show": "29, 25, 48, 32",
+      "a": "the only one in the 5 times table",
+      "no": {
+       "the only one not in the 3 times table": "takes-a-reason-that-fits-two",
+       "the only one with two equal digits": "takes-a-false-reason"
+      }
+     },
+     {
+      "id": "o30",
+      "show": "40, 38, 60, 36",
+      "a": "the only one that is a number times itself",
+      "no": {
+       "the only one with two digits": "takes-a-reason-that-fits-two",
+       "the only one over 50": "takes-a-false-reason"
+      }
+     },
+     {
+      "id": "o31",
+      "show": "16, 61, 68, 2",
+      "a": "the only one with one digit",
+      "no": {
+       "the only one not in the 4 times table": "takes-a-reason-that-fits-two",
+       "the only one in the 7 times table": "takes-a-false-reason"
+      }
+     },
+     {
+      "id": "o32",
+      "show": "34, 51, 58, 14",
+      "a": "the only one under 20",
+      "no": {
+       "the only one not in the 3 times table": "takes-a-reason-that-fits-two",
+       "the only one that is a number times itself": "takes-a-false-reason"
+      }
+     },
+     {
+      "id": "o33",
+      "show": "65, 73, 53, 54",
+      "a": "the only even number",
+      "no": {
+       "the only one not in the 4 times table": "takes-a-reason-that-fits-two",
+       "the only one with one digit": "takes-a-false-reason"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "everyone-gets-a-turn",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "9, 16, 25, 43",
+      "a": "9: only one with one digit; 16: only even one; 25: only one in the 5 times table; 43: only one that is not a number times itself"
+     },
+     {
+      "s": "2, 15, 27, 35",
+      "a": "2: only even one; 15: only one under 20 with two digits; or the only one in both the 3 and the 5 times table; 27: only one that is over 10 and not in the 5 times table; 35: only one in the 7 times table"
+     },
+     {
+      "s": "6, 11, 20, 33",
+      "a": "6: only one with one digit; 11: only prime number; 20: only one in the 5 times table; 33: only one over 30"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {s}",
+   "ask": "say: any of these can be the odd one out. Find a reason for each: something that is true only for that one | take turns; the other one tests each reason on all four | some that work: {a}",
+   "watch": [
+    {
+     "see": "tests a reason on the other three without being asked",
+     "means": "may know what makes a reason good",
+     "next": "ask: can you find a second reason for the same one?"
+    },
+    {
+     "see": "gives a reason that fits two of them",
+     "means": "the usual slip",
+     "next": "say: try it on the others"
+    },
+    {
+     "see": "says it looks different",
+     "means": "may feel something and not find the words yet",
+     "next": "ask: what do the other three have that this one has not?"
+    },
+    {
+     "see": "finds a reason that is not on this list",
+     "means": "right, if it is true of that one only",
+     "next": "test it together"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "four-things-from-the-room",
+   "can": "things",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a key, a spoon, a pencil, a sock",
+      "a": "the sock is the only soft one; the pencil is the only one that writes"
+     },
+     {
+      "t": "a book, a box, a ball, a plate",
+      "a": "the ball is the only one that rolls in every direction; the book is the only one with pages"
+     },
+     {
+      "t": "a shoe, a glove, a hat, a scarf",
+      "a": "the scarf is the only one with no opening to put a part of the body in; the hat is the only one worn on the head alone"
+     }
+    ]
+   },
+   "materials": "four things from the home, for example {t}",
+   "setup": "lay the four in a row",
+   "ask": "say: we each choose, in secret, one that does not belong with the others, and write down why | compare | ask: can we both be right? how do we test it? | then: can you find a reason for one that nobody chose? | one way: {a}",
+   "watch": [
+    {
+     "see": "says why, and tests it on the other three",
+     "means": "the reason is what counts, not the choice",
+     "next": "ask: which reason tells most about the things?"
+    },
+    {
+     "see": "thinks that only one choice can be right",
+     "means": "may know such puzzles from tests",
+     "next": "ask: is my reason true of any other?"
+    },
+    {
+     "see": "goes by liking",
+     "means": "says something about your child, not about the thing",
+     "next": "ask: what could anybody check who comes in?"
+    },
+    {
+     "see": "chooses the same with another reason",
+     "means": "fine; one thing can stand out in many ways",
+     "next": "collect all reasons for it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "change-one-to-fit",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "18, 27, 45, 56",
+      "r": "in the 9 times table",
+      "a": "56; the nearest that fits is 54"
+     },
+     {
+      "s": "level, noon, radar, table",
+      "r": "reads the same from both ends",
+      "a": "table; for example change it to a new word such as kayak, since no change of one letter helps"
+     },
+     {
+      "s": "24, 40, 52, 64",
+      "r": "in the 8 times table",
+      "a": "52; 48 and 56 are just as near"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {s}",
+   "ask": "ask: all but one follow this rule: {r}. Which one does not? | say: change it as little as you can, so that it fits | then: now add a fifth one that fits, and a sixth that does not, for me to find | answer: {a}",
+   "watch": [
+    {
+     "see": "changes just one thing and tests again",
+     "means": "may know the rule well enough to build with it",
+     "next": "ask: is there another small change that works?"
+    },
+    {
+     "see": "swaps it for something quite new",
+     "means": "it fits, but the task was a small change",
+     "next": "ask: what is wrong with the old one, exactly?"
+    },
+    {
+     "see": "changes one that did fit",
+     "means": "may not have found the odd one",
+     "next": "test each one again, aloud"
+    },
+    {
+     "see": "makes a tricky sixth one",
+     "means": "thinks about what fools people",
+     "next": "ask: what makes it tricky?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "sorting by a rule": "sorting-by-attributes-logic",
+  "a question that asks only which one is odd": "it has more than one good answer, so no game asks it"
+ },
+ "sources": [
+  "https://www.edutopia.org/article/which-one-doesnt-belong",
+  "https://education.nsw.gov.au/teaching-and-learning/curriculum/mathematics/mathematics-curriculum-resources-k-12/thinking-mathematically-resources/mathematics-s3-which-one-doesnt-belong (summary only)"
+ ],
+ "lines": {
+  "holds": "Is that a good reason for this one?",
+  "holds.ok": "it is true of that one and of no other",
+  "holds.two": "another one has it too",
+  "holds.false": "it is not true of that one",
+  "holds.w0": "it is not true of 79; it is true of 9",
+  "holds.w1": "it is not true of 48; it is true of 91",
+  "holds.w2": "it is true of 8, but of 2 too",
+  "holds.w3": "it is true of 7, and of none of the others",
+  "holds.w4": "it is true of 84, and of none of the others",
+  "holds.w5": "it is not true of 59; it is true of 35",
+  "holds.w6": "it is true of 58, but of 78 too",
+  "holds.w7": "it is not true of 11; it is true of 4",
+  "holds.w8": "it is true of 20, and of none of the others",
+  "holds.w9": "it is not true of 56; it is true of 5",
+  "holds.w10": "it is true of 63, but of 15 too",
+  "holds.w11": "it is not true of 37; it is true of 46",
+  "holds.w12": "it is not true of 59; it is true of 16",
+  "holds.w13": "it is true of 54, and of none of the others",
+  "holds.w14": "it is not true of 71; it is true of 80",
+  "holds.w15": "it is true of 89, and of none of the others",
+  "holds.w16": "it is true of 84, but of 57 too",
+  "holds.w17": "it is not true of 32; it is true of 89",
+  "holds.w18": "it is true of 60, but of 4 too",
+  "holds.w19": "it is true of 81, but of 9 too",
+  "holds.w20": "it is true of 90, and of none of the others",
+  "holds.w21": "it is not true of 66; it is true of 65",
+  "holds.w22": "it is true of 30, but of 3 too",
+  "holds.w23": "it is not true of 4; it is true of 77",
+  "holds.w24": "it is true of 13, but of 8 too",
+  "holds.w25": "it is true of 81, and of none of the others",
+  "holds.w26": "it is true of 79, and of none of the others",
+  "holds.w27": "it is true of 11, but of 44 too",
+  "holds.w28": "it is not true of 25; it is true of 9",
+  "holds.w29": "it is true of 64, but of 98 too",
+  "holds.w30": "it is true of 11, and of none of the others",
+  "holds.w31": "it is true of 53, but of 73 too",
+  "holds.w32": "it is true of 90, but of 40 too",
+  "holds.w33": "it is true of 84, and of none of the others",
+  "holds.w34": "it is true of 31, and of none of the others",
+  "holds.w35": "it is true of 11, and of none of the others",
+  "holds.w36": "it is true of 76, and of none of the others",
+  "holds.w37": "it is true of 70, but of 21 too",
+  "holds.w38": "it is not true of 2; it is true of 80",
+  "holds.w39": "owl, bat and bee have wings",
+  "holds.w40": "bats have skin on their wings, bees have thin clear wings, cats have fur",
+  "holds.w41": "the cat is a mammal too",
+  "holds.w42": "a bee has six legs; the cat has four",
+  "holds.w43": "one eats with or from the others",
+  "holds.w44": "the spoon has one too",
+  "holds.w45": "plate has five letters; fork has four",
+  "holds.w46": "all the others have corners",
+  "holds.w47": "the triangle and the star have them too",
+  "holds.w48": "a triangle has three sides; the square has four",
+  "holds.w49": "snow and hail are frozen water, rain is water",
+  "holds.w50": "snow and hail fall from clouds too",
+  "holds.w51": "that is hail",
+  "rule.r0": "Three of these are in the 3 times table. Which one is not?",
+  "rule.r0.why": "11 ÷ 3 leaves 2; the others leave nothing",
+  "rule.r1": "Three of these are in the 4 times table. Which one is not?",
+  "rule.r1.why": "54 ÷ 4 leaves 2; the others leave nothing",
+  "rule.r2": "Three of these are in the 6 times table. Which one is not?",
+  "rule.r2.why": "40 ÷ 6 leaves 4; the others leave nothing",
+  "rule.r3": "Three of these are in the 7 times table. Which one is not?",
+  "rule.r3.why": "43 ÷ 7 leaves 1; the others leave nothing",
+  "rule.r4": "Three of these are in the 8 times table. Which one is not?",
+  "rule.r4.why": "38 ÷ 8 leaves 6; the others leave nothing",
+  "rule.r5": "Three of these are in the 9 times table. Which one is not?",
+  "rule.r5.why": "40 ÷ 9 leaves 4; the others leave nothing",
+  "rule.r6": "Three of these are even. Which one is not?",
+  "rule.r6.why": "73 ends in 3; the others end in 4 and 6",
+  "rule.r7": "Three of these are odd. Which one is not?",
+  "rule.r7.why": "78 ends in 8; the others end in 1 and 3 and 5",
+  "rule.r8": "Three of these are in the 3 times table. Which one is not?",
+  "rule.r8.why": "20 ÷ 3 leaves 2; the others leave nothing",
+  "rule.r9": "Three of these are in the 4 times table. Which one is not?",
+  "rule.r9.why": "22 ÷ 4 leaves 2; the others leave nothing",
+  "rule.r10": "Three of these are in the 6 times table. Which one is not?",
+  "rule.r10.why": "26 ÷ 6 leaves 2; the others leave nothing",
+  "rule.r11": "Three of these are in the 7 times table. Which one is not?",
+  "rule.r11.why": "36 ÷ 7 leaves 1; the others leave nothing",
+  "rule.r12": "Three of these are in the 8 times table. Which one is not?",
+  "rule.r12.why": "69 ÷ 8 leaves 5; the others leave nothing",
+  "rule.r13": "Three of these are in the 9 times table. Which one is not?",
+  "rule.r13.why": "48 ÷ 9 leaves 3; the others leave nothing",
+  "rule.r14": "Three of these are even. Which one is not?",
+  "rule.r14.why": "93 ends in 3; the others end in 2 and 6 and 8",
+  "rule.r15": "Three of these are odd. Which one is not?",
+  "rule.r15.why": "90 ends in 0; the others end in 5 and 7 and 9",
+  "rule.r16": "Three of these are in the 3 times table. Which one is not?",
+  "rule.r16.why": "22 ÷ 3 leaves 1; the others leave nothing",
+  "rule.r17": "Three of these are in the 4 times table. Which one is not?",
+  "rule.r17.why": "14 ÷ 4 leaves 2; the others leave nothing",
+  "rule.r18": "Three of these are in the 6 times table. Which one is not?",
+  "rule.r18.why": "38 ÷ 6 leaves 2; the others leave nothing",
+  "rule.r19": "Three of these are in the 7 times table. Which one is not?",
+  "rule.r19.why": "32 ÷ 7 leaves 4; the others leave nothing",
+  "rule.r20": "Three of these are in the 8 times table. Which one is not?",
+  "rule.r20.why": "76 ÷ 8 leaves 4; the others leave nothing",
+  "rule.r21": "Three of these are in the 9 times table. Which one is not?",
+  "rule.r21.why": "51 ÷ 9 leaves 6; the others leave nothing",
+  "rule.r22": "Three of these are even. Which one is not?",
+  "rule.r22.why": "79 ends in 9; the others end in 0 and 2 and 6",
+  "rule.r23": "Three of these are odd. Which one is not?",
+  "rule.r23.why": "68 ends in 8; the others end in 3 and 7 and 9",
+  "rule.r24": "Three of these are in the 3 times table. Which one is not?",
+  "rule.r24.why": "35 ÷ 3 leaves 2; the others leave nothing",
+  "rule.r25": "Three of these are in the 4 times table. Which one is not?",
+  "rule.r25.why": "42 ÷ 4 leaves 2; the others leave nothing",
+  "rule.r26": "Three of these are in the 6 times table. Which one is not?",
+  "rule.r26.why": "32 ÷ 6 leaves 2; the others leave nothing",
+  "rule.r27": "Three of these are in the 7 times table. Which one is not?",
+  "rule.r27.why": "82 ÷ 7 leaves 5; the others leave nothing",
+  "rule.r28": "Three of these are in the 8 times table. Which one is not?",
+  "rule.r28.why": "66 ÷ 8 leaves 2; the others leave nothing",
+  "rule.r29": "Three of these are in the 9 times table. Which one is not?",
+  "rule.r29.why": "98 ÷ 9 leaves 8; the others leave nothing",
+  "rule.r30": "Three of these are even. Which one is not?",
+  "rule.r30.why": "81 ends in 1; the others end in 2 and 4 and 8",
+  "rule.r31": "Three of these are odd. Which one is not?",
+  "rule.r31.why": "86 ends in 6; the others end in 1 and 5 and 9",
+  "why.o0": "Somebody picks 7. Which reason is true only for 7?",
+  "why.o0.why": "that is true of 7 and of no other here; what \"the only one not in the 4 times table\" says is true of 70 too, and what \"the only one in the 3 times table\" says is not true of 7",
+  "why.o1": "Somebody picks 27. Which reason is true only for 27?",
+  "why.o1.why": "that is true of 27 and of no other here; what \"the only one with two digits\" says is true of 55 too, and what \"the only one over 50\" says is not true of 27",
+  "why.o2": "Somebody picks 16. Which reason is true only for 16?",
+  "why.o2.why": "that is true of 16 and of no other here; what \"the only one not in the 3 times table\" says is true of 32 too, and what \"the only odd number\" says is not true of 16",
+  "why.o3": "Somebody picks 5. Which reason is true only for 5?",
+  "why.o3.why": "that is true of 5 and of no other here; what \"the only one not in the 4 times table\" says is true of 95 too, and what \"the only one that is a number times itself\" says is not true of 5",
+  "why.o4": "Somebody picks 86. Which reason is true only for 86?",
+  "why.o4.why": "that is true of 86 and of no other here; what \"the only one not in the 4 times table\" says is true of 31 too, and what \"the only one that is a number times itself\" says is not true of 86",
+  "why.o5": "Somebody picks 88. Which reason is true only for 88?",
+  "why.o5.why": "that is true of 88 and of no other here; what \"the only one over 50\" says is true of 63 too, and what \"the only one not in the 4 times table\" says is not true of 88",
+  "why.o6": "Somebody picks 93. Which reason is true only for 93?",
+  "why.o6.why": "that is true of 93 and of no other here; what \"the only one over 50\" says is true of 71 too, and what \"the only even number\" says is not true of 93",
+  "why.o7": "Somebody picks 44. Which reason is true only for 44?",
+  "why.o7.why": "that is true of 44 and of no other here; what \"the only one with two digits\" says is true of 52 too, and what \"the only prime number\" says is not true of 44",
+  "why.o8": "Somebody picks 15. Which reason is true only for 15?",
+  "why.o8.why": "that is true of 15 and of no other here; what \"the only one in the 3 times table\" says is true of 24 too, and what \"the only one that is a number times itself\" says is not true of 15",
+  "why.o9": "Somebody picks 68. Which reason is true only for 68?",
+  "why.o9.why": "that is true of 68 and of no other here; what \"the only one with two digits\" says is true of 45 too, and what \"the only one that is a number times itself\" says is not true of 68",
+  "why.o10": "Somebody picks 81. Which reason is true only for 81?",
+  "why.o10.why": "that is true of 81 and of no other here; what \"the only one in the 3 times table\" says is true of 15 too, and what \"the only one under 20\" says is not true of 81",
+  "why.o11": "Somebody picks 84. Which reason is true only for 84?",
+  "why.o11.why": "that is true of 84 and of no other here; what \"the only one in the 7 times table\" says is true of 7 too, and what \"the only one with two equal digits\" says is not true of 84",
+  "why.o12": "Somebody picks 96. Which reason is true only for 96?",
+  "why.o12.why": "that is true of 96 and of no other here; what \"the only one in the 3 times table\" says is true of 78 too, and what \"the only prime number\" says is not true of 96",
+  "why.o13": "Somebody picks 81. Which reason is true only for 81?",
+  "why.o13.why": "that is true of 81 and of no other here; what \"the only one in the 3 times table\" says is true of 99 too, and what \"the only one with one digit\" says is not true of 81",
+  "why.o14": "Somebody picks 17. Which reason is true only for 17?",
+  "why.o14.why": "that is true of 17 and of no other here; what \"the only one not in the 4 times table\" says is true of 87 too, and what \"the only one in the 3 times table\" says is not true of 17",
+  "why.o15": "Somebody picks 76. Which reason is true only for 76?",
+  "why.o15.why": "that is true of 76 and of no other here; what \"the only one with two digits\" says is true of 15 too, and what \"the only prime number\" says is not true of 76",
+  "why.o16": "Somebody picks 42. Which reason is true only for 42?",
+  "why.o16.why": "that is true of 42 and of no other here; what \"the only one with two digits\" says is true of 85 too, and what \"the only one with one digit\" says is not true of 42",
+  "why.o17": "Somebody picks 29. Which reason is true only for 29?",
+  "why.o17.why": "that is true of 29 and of no other here; what \"the only one not in the 4 times table\" says is true of 33 too, and what \"the only one in the 7 times table\" says is not true of 29",
+  "why.o18": "Somebody picks 9. Which reason is true only for 9?",
+  "why.o18.why": "that is true of 9 and of no other here; what \"the only one not in the 4 times table\" says is true of 26 too, and what \"the only prime number\" says is not true of 9",
+  "why.o19": "Somebody picks 37. Which reason is true only for 37?",
+  "why.o19.why": "that is true of 37 and of no other here; what \"the only one not in the 3 times table\" says is true of 38 too, and what \"the only one with two equal digits\" says is not true of 37",
+  "why.o20": "Somebody picks 81. Which reason is true only for 81?",
+  "why.o20.why": "that is true of 81 and of no other here; what \"the only odd number\" says is true of 5 too, and what \"the only one with one digit\" says is not true of 81",
+  "why.o21": "Somebody picks 7. Which reason is true only for 7?",
+  "why.o21.why": "that is true of 7 and of no other here; what \"the only odd number\" says is true of 27 too, and what \"the only even number\" says is not true of 7",
+  "why.o22": "Somebody picks 31. Which reason is true only for 31?",
+  "why.o22.why": "that is true of 31 and of no other here; what \"the only one not in the 4 times table\" says is true of 22 too, and what \"the only one under 20\" says is not true of 31",
+  "why.o23": "Somebody picks 45. Which reason is true only for 45?",
+  "why.o23.why": "that is true of 45 and of no other here; what \"the only one not in the 4 times table\" says is true of 85 too, and what \"the only prime number\" says is not true of 45",
+  "why.o24": "Somebody picks 22. Which reason is true only for 22?",
+  "why.o24.why": "that is true of 22 and of no other here; what \"the only one not in the 3 times table\" says is true of 41 too, and what \"the only one over 50\" says is not true of 22",
+  "why.o25": "Somebody picks 42. Which reason is true only for 42?",
+  "why.o25.why": "that is true of 42 and of no other here; what \"the only even number\" says is true of 68 too, and what \"the only one over 50\" says is not true of 42",
+  "why.o26": "Somebody picks 47. Which reason is true only for 47?",
+  "why.o26.why": "that is true of 47 and of no other here; what \"the only one not in the 4 times table\" says is true of 35 too, and what \"the only even number\" says is not true of 47",
+  "why.o27": "Somebody picks 76. Which reason is true only for 76?",
+  "why.o27.why": "that is true of 76 and of no other here; what \"the only one over 50\" says is true of 55 too, and what \"the only one in the 5 times table\" says is not true of 76",
+  "why.o28": "Somebody picks 44. Which reason is true only for 44?",
+  "why.o28.why": "that is true of 44 and of no other here; what \"the only one not in the 3 times table\" says is true of 2 too, and what \"the only one in the 5 times table\" says is not true of 44",
+  "why.o29": "Somebody picks 25. Which reason is true only for 25?",
+  "why.o29.why": "that is true of 25 and of no other here; what \"the only one not in the 3 times table\" says is true of 29 too, and what \"the only one with two equal digits\" says is not true of 25",
+  "why.o30": "Somebody picks 36. Which reason is true only for 36?",
+  "why.o30.why": "that is true of 36 and of no other here; what \"the only one with two digits\" says is true of 40 too, and what \"the only one over 50\" says is not true of 36",
+  "why.o31": "Somebody picks 2. Which reason is true only for 2?",
+  "why.o31.why": "that is true of 2 and of no other here; what \"the only one not in the 4 times table\" says is true of 61 too, and what \"the only one in the 7 times table\" says is not true of 2",
+  "why.o32": "Somebody picks 14. Which reason is true only for 14?",
+  "why.o32.why": "that is true of 14 and of no other here; what \"the only one not in the 3 times table\" says is true of 34 too, and what \"the only one that is a number times itself\" says is not true of 14",
+  "why.o33": "Somebody picks 54. Which reason is true only for 54?",
+  "why.o33.why": "that is true of 54 and of no other here; what \"the only one not in the 4 times table\" says is true of 65 too, and what \"the only one with one digit\" says is not true of 54"
+ }
+}

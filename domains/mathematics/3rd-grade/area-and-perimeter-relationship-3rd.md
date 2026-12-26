@@ -21,10 +21,18 @@ status: validated
 # Relationship Between Area and Perimeter
 
 ## Core Idea
-Area and perimeter are different properties of shapes. A rectangle can have the same area as another but different perimeter, or vice versa. Understanding both is essential for solving geometry problems.
+Area is the space inside a shape, and perimeter is the way around it. Two rectangles can have the same space inside and different ways around, or the same way around and different space inside. A long, thin rectangle has a long way around for little space. For the same way around, the one nearest to a square holds the most space.
 
 ## How It's Best Learned
-Give the learner 12 square tiles and ask them to build every rectangle that uses all 12: 1×12, 2×6 and 3×4. Record each one's area and perimeter in a table (12 and 26, 12 and 16, 12 and 14). Then reverse the task: draw every whole-number rectangle with perimeter 16 on grid paper and compare their areas.
+1. Tie a string to a loop of 40 cm. Pull it into a thin rectangle, a fatter one and a square. The string stays the same, but the space inside changes.
+2. Each time, write down both numbers: the way around and the space inside.
+3. Go the other way. Draw 1 by 12, 2 by 6 and 3 by 4. All have 12 squares inside, but the ways around are 26, 16 and 14.
+4. Cut a paper rectangle in two and put it together in another way. The paper is the same, but the way around can change.
+5. When somebody says "always," look for one example that does not fit.
+
+Never put string around your neck, and put it away after. Use blunt scissors, sitting down.
+
+If you are stuck, multiply for the squares inside, add the sides for the way around, and write both numbers under the drawing.
 
 ## Common Misconceptions
 - If one rectangle has a larger perimeter than another, it also has a larger area. (A 1×12 rectangle has perimeter 26 units and a 3×4 rectangle has perimeter 14 units, but both have an area of 12 square units.)
@@ -34,15 +42,15 @@ Give the learner 12 square tiles and ask them to build every rectangle that uses
 ## Questions
 
 ```yaml
-- question: "Rectangle A is 1 unit × 12 units. Rectangle B is 3 units × 4 units. What is true about their area and perimeter?"
+- question: "Rectangle A is 1 by 12, rectangle B is 3 by 4. What is true?"
   type: multiple-choice
   options:
-    - "They have the same area and the same perimeter"
-    - "They have the same area (12 square units) but different perimeters (26 vs. 14)"
-    - "They have different areas but the same perimeter"
-    - "A larger perimeter always means a larger area"
-  answer: 1
-  explanation: "Both rectangles have area = 12 square units (1×12 and 3×4). But their perimeters differ: Rectangle A has perimeter 2(1+12) = 26; Rectangle B has perimeter 2(3+4) = 14. This demonstrates that area and perimeter are independent — knowing one tells you nothing predictable about the other. Option D is the most common misconception."
+    - "The space inside is the same, the way around is not"
+    - "The way around is the same, but the space inside is not"
+    - "Both the space inside and the way around are the same"
+    - "Neither the space inside nor the way around is the same"
+  answer: 0
+  explanation: "1 × 12 and 3 × 4 are both 12 squares. The ways around are 26 steps and 14 steps."
 
 - question: "A farmer needs to buy fencing for a rectangular field and also sod to cover the ground inside. Which measurement does each purchase require?"
   type: multiple-choice
@@ -57,12 +65,12 @@ Give the learner 12 square tiles and ask them to build every rectangle that uses
 - question: "Two rectangles can have the same area but different perimeters."
   type: true-false
   answer: true
-  explanation: "This is the central insight of this topic. A 1×12 rectangle and a 3×4 rectangle both have area 12, but their perimeters are 26 and 14 respectively. Area and perimeter are independent properties — changing the shape of a figure (while keeping area constant) changes its perimeter, and vice versa."
+  explanation: "This is the central insight of this topic. A 1×12 rectangle and a 3×4 rectangle both have area 12, but their perimeters are 26 and 14 respectively. The space inside can stay the same while the way around changes."
 
 - question: "If you increase the perimeter of a rectangle, its area must also increase."
   type: true-false
   answer: false
-  explanation: "Area and perimeter are independent — one can change while the other stays the same or even moves in the opposite direction. For example, a 1×7 rectangle has perimeter 16 and area 7; a 3×5 rectangle also has perimeter 16 but area 15. Or a 2×8 rectangle has perimeter 20 and area 16, while a 4×4 has perimeter 16 and area 16 — smaller perimeter, same area. There is no rule that links them in a predictable direction."
+  explanation: "Area and perimeter are independent — one can change while the other stays the same or even moves in the opposite direction. For example, a 1×7 rectangle has perimeter 16 and area 7; a 3×5 rectangle also has perimeter 16 but area 15. Or a 2×8 rectangle has perimeter 20 and area 16, while a 4×4 has perimeter 16 and area 16 — smaller perimeter, same area. A longer way around can go with more space, less space or the same space, so one number does not tell you the other."
 
 - question: "Explain why area and perimeter are independent measurements, and give an example showing they can differ for same-area shapes."
   type: short-answer
@@ -72,10 +80,16 @@ Give the learner 12 square tiles and ask them to build every rectangle that uses
 
 ## Explainer
 
-You already know how to find the area of a rectangle (length × width) and the perimeter of a shape (the total distance around the outside). These are two separate measurements of the same shape — but they measure completely different things, and it's easy to mix them up.
+Perimeter is the way around a shape. Area is the space inside it. Think of a yard: the fence goes around, and the grass fills the inside.
 
-Think of it this way: **perimeter** is like a fence around a yard — it's the total length of the border. **Area** is like the grass inside the fence — it's the amount of surface space enclosed. A yard can have a long fence wrapping around a narrow strip of land, or a shorter fence around a chunkier square. The fence length (perimeter) and the grass space (area) don't move together in any simple way.
+One number does not tell you the other. A rectangle of 1 by 12 and a rectangle of 3 by 4 both hold 12 squares. But the ways around are 26 units and 14 units.
 
-Here's a striking example. Consider these two rectangles: one is 1 unit by 12 units, and the other is 3 units by 4 units. Both have an area of 12 square units. But their perimeters are very different — the first has a perimeter of 2 + 24 = 26, while the second has 6 + 8 = 14. Two shapes with identical areas can have very different perimeters. The reverse is also true: a 1×7 rectangle (perimeter 16, area 7) and a 3×5 rectangle (perimeter 16, area 15) have the same perimeter but different areas.
+It works the other way too. A rectangle of 1 by 7 and one of 3 by 5 are both 16 units around. One holds 7 squares and the other holds 15.
 
-This independence is the key insight. When you're solving a real-world problem — like how much fencing to buy (perimeter) versus how much carpet for a floor (area) — you must be clear which measurement you need. Getting them confused leads to buying the wrong amount of material. The formulas themselves are different (perimeter adds all sides; area multiplies length by width for rectangles), so if you always start by asking "am I measuring the boundary or the interior?" you'll stay on track.
+With the same number of squares, a long thin rectangle has the longest way around. With the same way around, the rectangle nearest to a square holds the most squares.
+
+If you cut a rectangle in two and put the pieces together in another way, the space inside stays the same. The way around can change.
+
+You can keep one number and change the other. Rectangles of 6 by 4 and 8 by 3 both hold 24 squares, but they are 20 units and 22 units around. Rectangles of 6 by 4 and 7 by 3 are both 20 units around, but they hold 24 and 21 squares.
+
+A 4 by 4 square is 16 units around and holds 16 squares. The number is the same, but it does not mean the same thing. So ask each time: do I want the edge or the inside?

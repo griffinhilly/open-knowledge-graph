@@ -1,0 +1,563 @@
+{
+ "topic": "unit-fractions-sixths-eighths-3rd",
+ "understand": {
+  "sixth": "1/6 is one of 6 equal parts, 1/8 one of 8",
+  "fill": "six sixths or eight eighths fill one whole",
+  "smaller": "an eighth is smaller than a sixth of the same whole",
+  "make": "halves cut into thirds give sixths, fourths cut in half give eighths"
+ },
+ "can": {
+  "cut": {
+   "claim": "recognize",
+   "does": "finds the shape cut into 6, 7 or 8 equal parts"
+  },
+  "whole": {
+   "claim": "produce",
+   "does": "finds the whole from one sixth or one eighth"
+  },
+  "make": {
+   "claim": "explain",
+   "does": "folds sixths and says why they come out"
+  },
+  "measure": {
+   "claim": "transfer",
+   "does": "measures with a sixth and an eighth of a strip"
+  }
+ },
+ "errors": {
+  "counts-the-parts-only": {
+   "looks": "takes a shape with the right number of parts, of different sizes",
+   "suggests": "may count the parts and not compare them",
+   "next": "lay one part on another: do they match?"
+  },
+  "counts-the-cuts": {
+   "looks": "takes the shape with one part too many",
+   "suggests": "may count the cuts, not the parts",
+   "next": "touch each part and count"
+  },
+  "miscounts-the-parts": {
+   "looks": "picks a wrong number of parts",
+   "suggests": "may have lost count, or looked only for equal parts",
+   "next": "count the parts aloud, a finger on each"
+  },
+  "one-part-off": {
+   "looks": "is one part too many or too few",
+   "suggests": "may have lost count",
+   "next": "draw it and touch each part"
+  },
+  "adds-instead": {
+   "looks": "adds the two numbers",
+   "suggests": "may know the numbers, not what to do with them",
+   "next": "draw the whole strip with all its parts and write the length into each"
+  },
+  "mixes-sixths-and-eighths": {
+   "looks": "uses 8 parts for sixths, or 6 for eighths",
+   "suggests": "may mix up the two names",
+   "next": "say it slowly: a sixth, one of six"
+  }
+ },
+ "tasks": [
+  {
+   "id": "find-the-fair-cut",
+   "can": "cut",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "equalCuts",
+   "params": {
+    "parts": [
+     6,
+     8
+    ],
+    "shapes": [
+     "bar",
+     "circle"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "how-long-is-the-whole-strip",
+   "can": "whole",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "strip",
+    "items": [
+     {
+      "id": "whole",
+      "show": "One sixth of a strip is 7 inches long.",
+      "a": "42 inches",
+      "no": {
+       "49 inches": "one-part-off",
+       "56 inches": "mixes-sixths-and-eighths"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One eighth of a strip is 9 centimeters long.",
+      "a": "72 centimeters",
+      "no": {
+       "17 centimeters": "adds-instead",
+       "81 centimeters": "one-part-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One sixth of a strip is 8 inches long.",
+      "a": "48 inches",
+      "no": {
+       "14 inches": "adds-instead",
+       "40 inches": "one-part-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One sixth of a strip is 2 inches long.",
+      "a": "12 inches",
+      "no": {
+       "14 inches": "one-part-off",
+       "16 inches": "mixes-sixths-and-eighths"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One sixth of a strip is 17 centimeters long.",
+      "a": "102 centimeters",
+      "no": {
+       "23 centimeters": "adds-instead",
+       "119 centimeters": "one-part-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One eighth of a strip is 13 centimeters long.",
+      "a": "104 centimeters",
+      "no": {
+       "21 centimeters": "adds-instead",
+       "78 centimeters": "mixes-sixths-and-eighths"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One sixth of a strip is 19 centimeters long.",
+      "a": "114 centimeters",
+      "no": {
+       "25 centimeters": "adds-instead",
+       "133 centimeters": "one-part-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One sixth of a strip is 13 centimeters long.",
+      "a": "78 centimeters",
+      "no": {
+       "19 centimeters": "adds-instead",
+       "65 centimeters": "one-part-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One eighth of a strip is 21 centimeters long.",
+      "a": "168 centimeters",
+      "no": {
+       "29 centimeters": "adds-instead",
+       "126 centimeters": "mixes-sixths-and-eighths"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One sixth of a strip is 23 centimeters long.",
+      "a": "138 centimeters",
+      "no": {
+       "161 centimeters": "one-part-off",
+       "184 centimeters": "mixes-sixths-and-eighths"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One eighth of a strip is 2 centimeters long.",
+      "a": "16 centimeters",
+      "no": {
+       "18 centimeters": "one-part-off",
+       "12 centimeters": "mixes-sixths-and-eighths"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One eighth of a strip is 11 centimeters long.",
+      "a": "88 centimeters",
+      "no": {
+       "19 centimeters": "adds-instead",
+       "66 centimeters": "mixes-sixths-and-eighths"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One sixth of a strip is 14 centimeters long.",
+      "a": "84 centimeters",
+      "no": {
+       "98 centimeters": "one-part-off",
+       "112 centimeters": "mixes-sixths-and-eighths"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One sixth of a strip is 11 centimeters long.",
+      "a": "66 centimeters",
+      "no": {
+       "55 centimeters": "one-part-off",
+       "88 centimeters": "mixes-sixths-and-eighths"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One eighth of a strip is 8 centimeters long.",
+      "a": "64 centimeters",
+      "no": {
+       "16 centimeters": "adds-instead",
+       "48 centimeters": "mixes-sixths-and-eighths"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One sixth of a strip is 9 centimeters long.",
+      "a": "54 centimeters",
+      "no": {
+       "63 centimeters": "one-part-off",
+       "72 centimeters": "mixes-sixths-and-eighths"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One eighth of a strip is 3 centimeters long.",
+      "a": "24 centimeters",
+      "no": {
+       "11 centimeters": "adds-instead",
+       "27 centimeters": "one-part-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One sixth of a strip is 3 inches long.",
+      "a": "18 inches",
+      "no": {
+       "21 inches": "one-part-off",
+       "24 inches": "mixes-sixths-and-eighths"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One eighth of a strip is 15 centimeters long.",
+      "a": "120 centimeters",
+      "no": {
+       "23 centimeters": "adds-instead",
+       "105 centimeters": "one-part-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One eighth of a strip is 22 centimeters long.",
+      "a": "176 centimeters",
+      "no": {
+       "198 centimeters": "one-part-off",
+       "132 centimeters": "mixes-sixths-and-eighths"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One eighth of a strip is 10 centimeters long.",
+      "a": "80 centimeters",
+      "no": {
+       "18 centimeters": "adds-instead",
+       "70 centimeters": "one-part-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One eighth of a strip is 24 centimeters long.",
+      "a": "192 centimeters",
+      "no": {
+       "216 centimeters": "one-part-off",
+       "144 centimeters": "mixes-sixths-and-eighths"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One eighth of a strip is 12 centimeters long.",
+      "a": "96 centimeters",
+      "no": {
+       "20 centimeters": "adds-instead",
+       "72 centimeters": "mixes-sixths-and-eighths"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One sixth of a strip is 15 centimeters long.",
+      "a": "90 centimeters",
+      "no": {
+       "105 centimeters": "one-part-off",
+       "120 centimeters": "mixes-sixths-and-eighths"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One eighth of a strip is 19 centimeters long.",
+      "a": "152 centimeters",
+      "no": {
+       "27 centimeters": "adds-instead",
+       "171 centimeters": "one-part-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One sixth of a strip is 10 centimeters long.",
+      "a": "60 centimeters",
+      "no": {
+       "70 centimeters": "one-part-off",
+       "80 centimeters": "mixes-sixths-and-eighths"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One sixth of a strip is 18 centimeters long.",
+      "a": "108 centimeters",
+      "no": {
+       "126 centimeters": "one-part-off",
+       "144 centimeters": "mixes-sixths-and-eighths"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One sixth of a strip is 6 centimeters long.",
+      "a": "36 centimeters",
+      "no": {
+       "42 centimeters": "one-part-off",
+       "48 centimeters": "mixes-sixths-and-eighths"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One sixth of a strip is 5 inches long.",
+      "a": "30 inches",
+      "no": {
+       "11 inches": "adds-instead",
+       "25 inches": "one-part-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One sixth of a strip is 20 centimeters long.",
+      "a": "120 centimeters",
+      "no": {
+       "26 centimeters": "adds-instead",
+       "160 centimeters": "mixes-sixths-and-eighths"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One eighth of a strip is 17 centimeters long.",
+      "a": "136 centimeters",
+      "no": {
+       "153 centimeters": "one-part-off",
+       "102 centimeters": "mixes-sixths-and-eighths"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One eighth of a strip is 25 centimeters long.",
+      "a": "200 centimeters",
+      "no": {
+       "175 centimeters": "one-part-off",
+       "150 centimeters": "mixes-sixths-and-eighths"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One eighth of a strip is 6 inches long.",
+      "a": "48 inches",
+      "no": {
+       "14 inches": "adds-instead",
+       "36 inches": "mixes-sixths-and-eighths"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One sixth of a strip is 12 inches long.",
+      "a": "72 inches",
+      "no": {
+       "84 inches": "one-part-off",
+       "96 inches": "mixes-sixths-and-eighths"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One eighth of a strip is 18 centimeters long.",
+      "a": "144 centimeters",
+      "no": {
+       "162 centimeters": "one-part-off",
+       "108 centimeters": "mixes-sixths-and-eighths"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One sixth of a strip is 16 centimeters long.",
+      "a": "96 centimeters",
+      "no": {
+       "112 centimeters": "one-part-off",
+       "128 centimeters": "mixes-sixths-and-eighths"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One eighth of a strip is 20 centimeters long.",
+      "a": "160 centimeters",
+      "no": {
+       "28 centimeters": "adds-instead",
+       "180 centimeters": "one-part-off"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "One sixth of a strip is 22 centimeters long.",
+      "a": "132 centimeters",
+      "no": {
+       "28 centimeters": "adds-instead",
+       "110 centimeters": "one-part-off"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "make-sixths-without-a-ruler",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "in thirds, like a letter",
+      "b": "in half",
+      "k": "2",
+      "n": "6",
+      "x": "each third becomes two sixths"
+     },
+     {
+      "a": "in half",
+      "b": "in thirds, like a letter",
+      "k": "3",
+      "n": "6",
+      "x": "each half becomes three sixths"
+     },
+     {
+      "a": "in half, and in half again",
+      "b": "in half once more",
+      "k": "2",
+      "n": "8",
+      "x": "each fourth becomes two eighths"
+     }
+    ]
+   },
+   "materials": "a paper strip, about 24 cm long | pencil",
+   "setup": "nothing to prepare",
+   "ask": "say: fold the strip {a}. Now fold it {b} | ask before opening: how many parts will there be? why? | open, draw a line on every fold, count | answer: {n}, because {x} | then: what is one part called? write it",
+   "watch": [
+    {
+     "see": "says {n} before opening and tells why",
+     "means": "may see that every part was cut into {k}",
+     "next": "ask: how could you get 12 parts?"
+    },
+    {
+     "see": "adds the folds",
+     "means": "may count folds and not parts",
+     "next": "open one fold at a time: each part turns into {k}"
+    },
+    {
+     "see": "the thirds come out uneven",
+     "means": "thirds are hard to fold",
+     "next": "roll the strip loosely into three layers, move until the edges meet, then press"
+    },
+    {
+     "see": "names one part {n}",
+     "means": "may take the count for the name",
+     "next": "say: one of {n} equal parts. How do we write that?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "measure-with-a-sixth-and-an-eighth",
+   "can": "measure",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a spoon"
+     },
+     {
+      "thing": "a pencil"
+     },
+     {
+      "thing": "the short side of a book"
+     },
+     {
+      "thing": "an envelope"
+     }
+    ]
+   },
+   "materials": "two paper strips, each 24 cm long | ruler | blunt scissors | {thing}",
+   "setup": "cut one strip into 6 equal pieces of 4 cm, the other into 8 equal pieces of 3 cm | write 1/6 or 1/8 on each piece",
+   "ask": "ask before: will it take more sixths or more eighths to get along {thing}? why? | lay the pieces end to end beside it, first the sixths, then the eighths | ask: how long is it in sixths of the strip? in eighths? | answer: more eighths than sixths, or just as many if it is short, because an eighth is the smaller piece",
+   "watch": [
+    {
+     "see": "says before measuring that the smaller piece is needed more often",
+     "means": "may see how the size and the number go together",
+     "next": "ask: and with twelfths?"
+    },
+    {
+     "see": "expects more sixths",
+     "means": "may think that the larger piece gives the larger number",
+     "next": "let your child measure, then ask: what made it turn out so?"
+    },
+    {
+     "see": "leaves gaps or lets pieces overlap",
+     "means": "the count comes out wrong",
+     "next": "push the pieces together until they just touch"
+    },
+    {
+     "see": "it does not come out even",
+     "means": "that is normal",
+     "next": "say: a bit more than four, or almost five"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down"
+  }
+ ],
+ "left_out": {
+  "several sixths or eighths, 3/8 and 5/6": "fractions-sixths-eighths",
+  "which unit fraction is more": "comparing-unit-fractions"
+ },
+ "sources": [
+  "https://files.eric.ed.gov/fulltext/EJ1139514.pdf",
+  "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2013.00715/full"
+ ],
+ "lines": {
+  "strip.whole": "How long is the whole strip?",
+  "strip.whole.why": "six sixths make the whole, and so do eight eighths; take the length of one part that many times | for example: one eighth is 5 inches, 8 × 5 = 40 inches"
+ }
+}

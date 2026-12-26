@@ -1,0 +1,185 @@
+{
+ "title": "Price, payment and change",
+ "intro": "Your child is learning that price and change together make the payment. So if you know two of them, you can find the third.",
+ "errors": {
+  "takes-away-instead": {
+   "means": "Your child may be doing the first sum that comes to mind.",
+   "next": "Ask, \"What happened to the money the buyer handed over?\""
+  },
+  "adds-instead": {
+   "means": "Your child may be doing the first sum that comes to mind.",
+   "next": "Ask, \"Can this be more than what was paid?\""
+  },
+  "loses-a-ten": {
+   "means": "Your child may have lost a ten on the way.",
+   "next": "Check together: are price and change together the payment?"
+  },
+  "one-ten-too-many": {
+   "means": "Your child may have counted a ten twice.",
+   "next": "Check together: are price and change together the payment?"
+  },
+  "repeats-a-number": {
+   "means": "Your child may be mixing up price, payment and change.",
+   "next": "Say who gives what to whom, in order."
+  },
+  "counts-the-coins-wrongly": {
+   "means": "Your child may have counted a coin at the wrong worth.",
+   "next": "Count again, the largest coins first, and say the amount aloud."
+  },
+  "mixes-up-price-and-payment": {
+   "means": "Your child may be mixing up what is asked and what lies there.",
+   "next": "Ask, \"Which is more, the price or the coins?\""
+  }
+ },
+ "tasks": {
+  "one-amount-is-missing": {
+   "title": "One amount is missing",
+   "about": "This checks whether your child can find the missing one of price, payment and change."
+  },
+  "is-it-enough-yet": {
+   "title": "Is it enough yet?",
+   "about": "This checks whether your child can tell whether a payment is enough."
+  },
+  "the-seller-makes-a-slip": {
+   "title": "The seller makes a slip",
+   "materials": "Coins, or paper rounds with 25¢, 10¢, 5¢ and 1¢ written on them.",
+   "setup": "Play shop: your child buys and you sell. The thing costs {p}¢. Your child pays with {y}, that is {q}¢.",
+   "say": "Give back {g}¢ and say so aloud. Your child checks before leaving the shop. If something is wrong, your child says it kindly and shows it with price and change. Ask, \"How can you be sure?\" Then change places. Answer: {a}¢ is right. What happened: {v}.",
+   "watch": [
+    {
+     "see": "Takes the coins and goes.",
+     "means": "Your child may trust the seller, or not know how to check.",
+     "next": "Ask, \"Price and change together, what should it be?\""
+    },
+    {
+     "see": "Sees that too much came back and says so.",
+     "means": "Your child checks both ways.",
+     "next": "Ask, \"Who would have lost money?\""
+    },
+    {
+     "see": "Says it is wrong, but not by how much.",
+     "means": "Your child may feel it and not know how to show it.",
+     "next": "Count up from the price together."
+    },
+    {
+     "see": "Finds a slip where there is none.",
+     "means": "Your child may expect one each time.",
+     "next": "Lay price and change side by side and count."
+    }
+   ],
+   "safety": "Coins are a choking risk for a child under 3 or one who mouths things. Count them out and back in, and wash hands after. A swallowed coin, or maybe swallowed: call a doctor at once, also when your child seems fine. It could have been a button battery: emergency room at once. Trouble breathing, or cannot cough or talk: call 911 at once.",
+   "values": {
+    "20¢ too much: the seller gave back the price": "20¢ too much came back, because the seller gave back the price",
+    "10¢ too much: 28 and 32 make 60, not 50": "10¢ too much came back, because 28 and 32 make 60, not 50",
+    "10¢ too little: 42 and 23 make only 65": "10¢ too little came back, because 42 and 23 make only 65",
+    "nothing: the change is right": "nothing went wrong, and the change is right"
+   }
+  },
+  "what-is-in-the-cash-box": {
+   "title": "What is in the box?",
+   "materials": "Paper and pencil.",
+   "setup": "A made-up shop has {s}¢ in the cash box in the morning. Three people buy something: {b}.",
+   "say": "Your child gives each one the right change and writes what is in the box after each buyer. Ask, \"How much is in it at the end?\" Then, \"How much more is that than in the morning? Where does that number come from?\" Ask, \"Could you have known it without all the change?\" Answer: the change is {c}. At the end there are {e}¢. That is the three prices more: {sum}¢ more.",
+   "watch": [
+    {
+     "see": "Adds what the buyers paid and forgets the change.",
+     "means": "Your child may see only what comes in.",
+     "next": "Play one buyer and ask, \"What goes back out of the box?\""
+    },
+    {
+     "see": "Takes the prices away from the box.",
+     "means": "Your child may be thinking as a buyer.",
+     "next": "Ask, \"Does the shop get the price or give it?\""
+    },
+    {
+     "see": "Sees that the box grows by just the prices.",
+     "means": "Your child has found the point.",
+     "next": "Ask, \"Does it matter whether someone pays with $1 or with the exact coins?\""
+    },
+    {
+     "see": "Loses track after the second buyer.",
+     "means": "Three steps are a lot.",
+     "next": "Make a small table: before, price, after."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "gone.paid80n14": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.paid80n14.why": "Price and change together: 14 + 66 = 80.",
+  "gone.price60n39": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.price60n39.why": "The shop keeps the price: 60 − 21 = 39.",
+  "gone.change80n44": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.change80n44.why": "The gap from 44 up to 80 is 36.",
+  "gone.paid90n22": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.paid90n22.why": "Price and change together: 22 + 68 = 90.",
+  "gone.price90n39": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.price90n39.why": "The shop keeps the price: 90 − 51 = 39.",
+  "gone.change90n44": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.change90n44.why": "The gap from 44 up to 90 is 46.",
+  "gone.paid80n38": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.paid80n38.why": "Price and change together: 38 + 42 = 80.",
+  "gone.price75n56": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.price75n56.why": "The shop keeps the price: 75 − 19 = 56.",
+  "gone.change75n41": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.change75n41.why": "The gap from 41 up to 75 is 34.",
+  "gone.paid80n66": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.paid80n66.why": "Price and change together: 66 + 14 = 80.",
+  "gone.price90n75": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.price90n75.why": "The shop keeps the price: 90 − 15 = 75.",
+  "gone.change100n52": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.change100n52.why": "The gap from 52 up to 100 is 48.",
+  "gone.paid80n23": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.paid80n23.why": "Price and change together: 23 + 57 = 80.",
+  "gone.price75n23": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.price75n23.why": "The shop keeps the price: 75 − 52 = 23.",
+  "gone.change80n26": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.change80n26.why": "The gap from 26 up to 80 is 54.",
+  "gone.paid90n55": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.paid90n55.why": "Price and change together: 55 + 35 = 90.",
+  "gone.price100n43": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.price100n43.why": "The shop keeps the price: 100 − 57 = 43.",
+  "gone.change75n45": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.change75n45.why": "The gap from 45 up to 75 is 30.",
+  "gone.paid100n32": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.paid100n32.why": "Price and change together: 32 + 68 = 100.",
+  "gone.price80n66": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.price80n66.why": "The shop keeps the price: 80 − 14 = 66.",
+  "gone.change100n78": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.change100n78.why": "The gap from 78 up to 100 is 22.",
+  "gone.paid90n24": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.paid90n24.why": "Price and change together: 24 + 66 = 90.",
+  "gone.price80n24": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.price80n24.why": "The shop keeps the price: 80 − 56 = 24.",
+  "gone.change80n41": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.change80n41.why": "The gap from 41 up to 80 is 39.",
+  "gone.paid90n17": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.paid90n17.why": "Price and change together: 17 + 73 = 90.",
+  "gone.price80n18": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.price80n18.why": "The shop keeps the price: 80 − 62 = 18.",
+  "gone.change100n28": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.change100n28.why": "The gap from 28 up to 100 is 72.",
+  "gone.paid60n33": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.paid60n33.why": "Price and change together: 33 + 27 = 60.",
+  "gone.price90n25": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.price90n25.why": "The shop keeps the price: 90 − 65 = 25.",
+  "gone.change80n59": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.change80n59.why": "The gap from 59 up to 80 is 21.",
+  "gone.paid80n44": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.paid80n44.why": "Price and change together: 44 + 36 = 80.",
+  "gone.price80n52": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.price80n52.why": "The shop keeps the price: 80 − 28 = 52.",
+  "gone.change100n46": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.change100n46.why": "The gap from 46 up to 100 is 54.",
+  "gone.paid80n41": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.paid80n41.why": "Price and change together: 41 + 39 = 80.",
+  "gone.price60n46": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.price60n46.why": "The shop keeps the price: 60 − 14 = 46.",
+  "gone.change80n52": "One amount is missing. How much is it? Tap one. Then tap the check mark.",
+  "gone.change80n52.why": "The gap from 52 up to 80 is 28.",
+  "enough": "Somebody wants to buy this. Is it enough? Tap one. Then tap the check mark.",
+  "enough.not": "The coins are worth less than the price.",
+  "enough.just": "The coins are worth just the price. Nothing comes back.",
+  "enough.back": "The coins are worth more than the price, so change comes back."
+ }
+}

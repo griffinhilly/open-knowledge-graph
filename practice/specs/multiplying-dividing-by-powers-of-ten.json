@@ -1,0 +1,1034 @@
+{
+ "topic": "multiplying-dividing-by-powers-of-ten",
+ "understand": {
+  "times": "times 10, every digit moves one place to the left and is worth ten times as much",
+  "over": "divided by 10, every digit moves one place to the right and is worth a tenth of it",
+  "places": "the number of zeros in 10, 100, 1,000 tells how many places",
+  "zeros": "writing a zero at the end works for whole numbers only: 4.50 is still 4.5",
+  "back": "times 100 and then divided by 100 brings you back"
+ },
+ "can": {
+  "work": {
+   "claim": "recognize",
+   "does": "multiplies and divides by 10, 100 and 1,000"
+  },
+  "did": {
+   "claim": "recognize",
+   "does": "tells what was done to a number"
+  },
+  "slide": {
+   "claim": "explain",
+   "does": "slides digits on a place chart and says what each is worth"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "checks claims about prices, lengths and copies"
+  }
+ },
+ "errors": {
+  "one-place-off": {
+   "looks": "is ten times too large or too small",
+   "suggests": "may have moved one place too many or too few",
+   "next": "say what each digit is worth before and after"
+  },
+  "two-places-off": {
+   "looks": "moves the digits two places too far or not far enough",
+   "suggests": "may not count the zeros",
+   "next": "count the zeros of 10, 100 or 1,000: one place for each"
+  },
+  "goes-the-wrong-way": {
+   "looks": "moves the digits the wrong way",
+   "suggests": "may not ask first whether it gets larger or smaller",
+   "next": "ask: will it be more or less than before?"
+  },
+  "writes-zeros-at-the-end": {
+   "looks": "writes 3.4700 for 3.47 × 100",
+   "suggests": "may use the rule for whole numbers",
+   "next": "ask: is 3.4700 more than 3.47?"
+  },
+  "adds-instead": {
+   "looks": "adds 100",
+   "suggests": "may see the sign and work too fast",
+   "next": "ask: a hundred of them, or a hundred more?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "times-and-divided",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "ten",
+    "items": [
+     {
+      "id": "times",
+      "show": "2.52 × 100",
+      "a": "252",
+      "no": {
+       "2,520": "one-place-off",
+       "102.52": "adds-instead"
+      }
+     },
+     {
+      "id": "times",
+      "show": "40.2 × 1,000",
+      "a": "40,200",
+      "no": {
+       "4,020": "one-place-off",
+       "402": "two-places-off"
+      }
+     },
+     {
+      "id": "times",
+      "show": "4.15 × 10",
+      "a": "41.5",
+      "no": {
+       "0.415": "goes-the-wrong-way",
+       "415": "one-place-off"
+      }
+     },
+     {
+      "id": "times",
+      "show": "9.8 × 100",
+      "a": "980",
+      "no": {
+       "0.098": "goes-the-wrong-way",
+       "9.8": "two-places-off"
+      }
+     },
+     {
+      "id": "times",
+      "show": "633 × 100",
+      "a": "63,300",
+      "no": {
+       "633,000": "one-place-off",
+       "733": "adds-instead"
+      }
+     },
+     {
+      "id": "times",
+      "show": "0.7 × 10¹",
+      "a": "7",
+      "no": {
+       "70": "one-place-off",
+       "10.7": "adds-instead"
+      }
+     },
+     {
+      "id": "times",
+      "show": "32 × 10",
+      "a": "320",
+      "no": {
+       "32": "one-place-off",
+       "42": "adds-instead"
+      }
+     },
+     {
+      "id": "times",
+      "show": "0.5 × 100",
+      "a": "50",
+      "no": {
+       "500": "one-place-off",
+       "100.5": "adds-instead"
+      }
+     },
+     {
+      "id": "times",
+      "show": "87.3 × 1,000",
+      "a": "87,300",
+      "no": {
+       "0.0873": "goes-the-wrong-way",
+       "8,730": "one-place-off"
+      }
+     },
+     {
+      "id": "times",
+      "show": "438 × 10²",
+      "a": "43,800",
+      "no": {
+       "438,000": "one-place-off",
+       "538": "adds-instead"
+      }
+     },
+     {
+      "id": "times",
+      "show": "22.5 × 1,000",
+      "a": "22,500",
+      "no": {
+       "225,000": "one-place-off",
+       "1,022.5": "adds-instead"
+      }
+     },
+     {
+      "id": "times",
+      "show": "9.53 × 1,000",
+      "a": "9,530",
+      "no": {
+       "95.3": "two-places-off",
+       "1,009.53": "adds-instead"
+      }
+     },
+     {
+      "id": "times",
+      "show": "6.82 × 1,000",
+      "a": "6,820",
+      "no": {
+       "68.2": "two-places-off",
+       "1,006.82": "adds-instead"
+      }
+     },
+     {
+      "id": "times",
+      "show": "612 × 10",
+      "a": "6,120",
+      "no": {
+       "61.2": "goes-the-wrong-way",
+       "61,200": "one-place-off"
+      }
+     },
+     {
+      "id": "times",
+      "show": "0.51 × 10³",
+      "a": "510",
+      "no": {
+       "5,100": "one-place-off",
+       "1,000.51": "adds-instead"
+      }
+     },
+     {
+      "id": "times",
+      "show": "2.28 × 10¹",
+      "a": "22.8",
+      "no": {
+       "228": "one-place-off",
+       "12.28": "adds-instead"
+      }
+     },
+     {
+      "id": "times",
+      "show": "842 × 10",
+      "a": "8,420",
+      "no": {
+       "842": "one-place-off",
+       "852": "adds-instead"
+      }
+     },
+     {
+      "id": "times",
+      "show": "0.77 × 10",
+      "a": "7.7",
+      "no": {
+       "77": "one-place-off",
+       "10.77": "adds-instead"
+      }
+     },
+     {
+      "id": "times",
+      "show": "54.5 × 10",
+      "a": "545",
+      "no": {
+       "5,450": "one-place-off",
+       "64.5": "adds-instead"
+      }
+     },
+     {
+      "id": "times",
+      "show": "1.74 × 1,000",
+      "a": "1,740",
+      "no": {
+       "0.00174": "goes-the-wrong-way",
+       "17.4": "two-places-off"
+      }
+     },
+     {
+      "id": "times",
+      "show": "0.21 × 10¹",
+      "a": "2.1",
+      "no": {
+       "21": "one-place-off",
+       "10.21": "adds-instead"
+      }
+     },
+     {
+      "id": "times",
+      "show": "1.8 × 100",
+      "a": "180",
+      "no": {
+       "0.018": "goes-the-wrong-way",
+       "18": "one-place-off"
+      }
+     },
+     {
+      "id": "times",
+      "show": "3.08 × 10³",
+      "a": "3,080",
+      "no": {
+       "30,800": "one-place-off",
+       "3.08000": "writes-zeros-at-the-end"
+      }
+     },
+     {
+      "id": "times",
+      "show": "0.17 × 100",
+      "a": "17",
+      "no": {
+       "170": "one-place-off",
+       "100.17": "adds-instead"
+      }
+     },
+     {
+      "id": "over",
+      "show": "27.7 ÷ 10³",
+      "a": "0.0277",
+      "no": {
+       "27,700": "goes-the-wrong-way",
+       "0.000277": "two-places-off"
+      }
+     },
+     {
+      "id": "over",
+      "show": "877 ÷ 100",
+      "a": "8.77",
+      "no": {
+       "0.877": "one-place-off",
+       "0.0877": "two-places-off"
+      }
+     },
+     {
+      "id": "over",
+      "show": "759 ÷ 100",
+      "a": "7.59",
+      "no": {
+       "75,900": "goes-the-wrong-way",
+       "75.9": "one-place-off"
+      }
+     },
+     {
+      "id": "over",
+      "show": "18.4 ÷ 100",
+      "a": "0.184",
+      "no": {
+       "1,840": "goes-the-wrong-way",
+       "0.0184": "one-place-off"
+      }
+     },
+     {
+      "id": "over",
+      "show": "88.1 ÷ 1,000",
+      "a": "0.0881",
+      "no": {
+       "88,100": "goes-the-wrong-way",
+       "0.881": "one-place-off"
+      }
+     },
+     {
+      "id": "over",
+      "show": "24.5 ÷ 10¹",
+      "a": "2.45",
+      "no": {
+       "0.245": "one-place-off",
+       "0.0245": "two-places-off"
+      }
+     },
+     {
+      "id": "over",
+      "show": "8.09 ÷ 10²",
+      "a": "0.0809",
+      "no": {
+       "809": "goes-the-wrong-way",
+       "0.809": "one-place-off"
+      }
+     },
+     {
+      "id": "over",
+      "show": "37.4 ÷ 10¹",
+      "a": "3.74",
+      "no": {
+       "374": "goes-the-wrong-way",
+       "0.374": "one-place-off"
+      }
+     },
+     {
+      "id": "over",
+      "show": "157 ÷ 10²",
+      "a": "1.57",
+      "no": {
+       "0.157": "one-place-off",
+       "0.0157": "two-places-off"
+      }
+     },
+     {
+      "id": "over",
+      "show": "43.5 ÷ 10²",
+      "a": "0.435",
+      "no": {
+       "4,350": "goes-the-wrong-way",
+       "0.00435": "two-places-off"
+      }
+     },
+     {
+      "id": "over",
+      "show": "158 ÷ 10",
+      "a": "15.8",
+      "no": {
+       "1,580": "goes-the-wrong-way",
+       "158": "one-place-off"
+      }
+     },
+     {
+      "id": "over",
+      "show": "22.1 ÷ 1,000",
+      "a": "0.0221",
+      "no": {
+       "0.00221": "one-place-off",
+       "0.000221": "two-places-off"
+      }
+     },
+     {
+      "id": "over",
+      "show": "23.8 ÷ 100",
+      "a": "0.238",
+      "no": {
+       "2,380": "goes-the-wrong-way",
+       "2.38": "one-place-off"
+      }
+     },
+     {
+      "id": "over",
+      "show": "8.09 ÷ 10¹",
+      "a": "0.809",
+      "no": {
+       "80.9": "goes-the-wrong-way",
+       "0.0809": "one-place-off"
+      }
+     },
+     {
+      "id": "over",
+      "show": "95.3 ÷ 100",
+      "a": "0.953",
+      "no": {
+       "0.0953": "one-place-off",
+       "0.00953": "two-places-off"
+      }
+     },
+     {
+      "id": "over",
+      "show": "0.16 ÷ 10",
+      "a": "0.016",
+      "no": {
+       "0.16": "one-place-off",
+       "0.00016": "two-places-off"
+      }
+     },
+     {
+      "id": "over",
+      "show": "5.83 ÷ 100",
+      "a": "0.0583",
+      "no": {
+       "583": "goes-the-wrong-way",
+       "0.583": "one-place-off"
+      }
+     },
+     {
+      "id": "over",
+      "show": "37 ÷ 100",
+      "a": "0.37",
+      "no": {
+       "0.037": "one-place-off",
+       "0.0037": "two-places-off"
+      }
+     },
+     {
+      "id": "over",
+      "show": "6.89 ÷ 10",
+      "a": "0.689",
+      "no": {
+       "68.9": "goes-the-wrong-way",
+       "0.0689": "one-place-off"
+      }
+     },
+     {
+      "id": "over",
+      "show": "78.3 ÷ 100",
+      "a": "0.783",
+      "no": {
+       "7,830": "goes-the-wrong-way",
+       "7.83": "one-place-off"
+      }
+     },
+     {
+      "id": "over",
+      "show": "8.41 ÷ 10",
+      "a": "0.841",
+      "no": {
+       "0.0841": "one-place-off",
+       "0.00841": "two-places-off"
+      }
+     },
+     {
+      "id": "over",
+      "show": "7.46 ÷ 10",
+      "a": "0.746",
+      "no": {
+       "7.46": "one-place-off",
+       "0.00746": "two-places-off"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-was-done-to-it",
+   "can": "did",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "ten",
+    "items": [
+     {
+      "id": "did",
+      "show": "21.9 → 2,190",
+      "a": "× 100",
+      "no": {
+       "× 10": "one-place-off",
+       "× 1,000": "one-place-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "2.17 → 217",
+      "a": "× 100",
+      "no": {
+       "÷ 100": "goes-the-wrong-way",
+       "× 10": "one-place-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "293 → 29,300",
+      "a": "× 100",
+      "no": {
+       "÷ 10": "goes-the-wrong-way",
+       "× 10": "one-place-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "2.41 → 241",
+      "a": "× 100",
+      "no": {
+       "× 10": "one-place-off",
+       "× 1,000": "one-place-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "2.35 → 235",
+      "a": "× 100",
+      "no": {
+       "÷ 100": "goes-the-wrong-way",
+       "× 1,000": "one-place-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "763 → 76,300",
+      "a": "× 100",
+      "no": {
+       "÷ 1,000": "goes-the-wrong-way",
+       "× 1,000": "one-place-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "605 → 60,500",
+      "a": "× 100",
+      "no": {
+       "× 10": "one-place-off",
+       "× 1,000": "one-place-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "6.5 → 0.065",
+      "a": "÷ 100",
+      "no": {
+       "÷ 10": "one-place-off",
+       "÷ 1,000": "one-place-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "8.09 → 0.0809",
+      "a": "÷ 100",
+      "no": {
+       "× 100": "goes-the-wrong-way",
+       "÷ 10": "one-place-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "61.3 → 0.613",
+      "a": "÷ 100",
+      "no": {
+       "× 10": "goes-the-wrong-way",
+       "÷ 10": "one-place-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "72 → 0.72",
+      "a": "÷ 100",
+      "no": {
+       "÷ 10": "one-place-off",
+       "÷ 1,000": "one-place-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "1.83 → 0.0183",
+      "a": "÷ 100",
+      "no": {
+       "× 100": "goes-the-wrong-way",
+       "÷ 1,000": "one-place-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "23.8 → 0.238",
+      "a": "÷ 100",
+      "no": {
+       "× 1,000": "goes-the-wrong-way",
+       "÷ 1,000": "one-place-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "16.7 → 0.167",
+      "a": "÷ 100",
+      "no": {
+       "÷ 10": "one-place-off",
+       "÷ 1,000": "one-place-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "94.3 → 0.0943",
+      "a": "÷ 1,000",
+      "no": {
+       "÷ 10": "two-places-off",
+       "÷ 100": "one-place-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "10.2 → 0.0102",
+      "a": "÷ 1,000",
+      "no": {
+       "× 1,000": "goes-the-wrong-way",
+       "÷ 10": "two-places-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "0.6 → 0.0006",
+      "a": "÷ 1,000",
+      "no": {
+       "× 10": "goes-the-wrong-way",
+       "÷ 10": "two-places-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "89.9 → 0.0899",
+      "a": "÷ 1,000",
+      "no": {
+       "÷ 10": "two-places-off",
+       "÷ 100": "one-place-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "154 → 0.154",
+      "a": "÷ 1,000",
+      "no": {
+       "× 1,000": "goes-the-wrong-way",
+       "÷ 100": "one-place-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "69.6 → 0.0696",
+      "a": "÷ 1,000",
+      "no": {
+       "× 100": "goes-the-wrong-way",
+       "÷ 100": "one-place-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "90.4 → 0.0904",
+      "a": "÷ 1,000",
+      "no": {
+       "÷ 10": "two-places-off",
+       "÷ 100": "one-place-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "41.7 → 4.17",
+      "a": "÷ 10",
+      "no": {
+       "÷ 100": "one-place-off",
+       "÷ 1,000": "two-places-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "9.5 → 0.95",
+      "a": "÷ 10",
+      "no": {
+       "× 10": "goes-the-wrong-way",
+       "÷ 100": "one-place-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "6.18 → 0.618",
+      "a": "÷ 10",
+      "no": {
+       "× 100": "goes-the-wrong-way",
+       "÷ 100": "one-place-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "88.4 → 8.84",
+      "a": "÷ 10",
+      "no": {
+       "÷ 100": "one-place-off",
+       "÷ 1,000": "two-places-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "3.87 → 0.387",
+      "a": "÷ 10",
+      "no": {
+       "× 10": "goes-the-wrong-way",
+       "÷ 1,000": "two-places-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "16.8 → 1.68",
+      "a": "÷ 10",
+      "no": {
+       "× 1,000": "goes-the-wrong-way",
+       "÷ 1,000": "two-places-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "37.6 → 3.76",
+      "a": "÷ 10",
+      "no": {
+       "÷ 100": "one-place-off",
+       "÷ 1,000": "two-places-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "3.82 → 38.2",
+      "a": "× 10",
+      "no": {
+       "× 100": "one-place-off",
+       "× 1,000": "two-places-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "908 → 9,080",
+      "a": "× 10",
+      "no": {
+       "÷ 10": "goes-the-wrong-way",
+       "× 100": "one-place-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "53 → 530",
+      "a": "× 10",
+      "no": {
+       "÷ 100": "goes-the-wrong-way",
+       "× 100": "one-place-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "57.1 → 571",
+      "a": "× 10",
+      "no": {
+       "× 100": "one-place-off",
+       "× 1,000": "two-places-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "568 → 5,680",
+      "a": "× 10",
+      "no": {
+       "÷ 10": "goes-the-wrong-way",
+       "× 1,000": "two-places-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "3.63 → 36.3",
+      "a": "× 10",
+      "no": {
+       "÷ 1,000": "goes-the-wrong-way",
+       "× 1,000": "two-places-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "0.7 → 7",
+      "a": "× 10",
+      "no": {
+       "× 100": "one-place-off",
+       "× 1,000": "two-places-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "13.2 → 13,200",
+      "a": "× 1,000",
+      "no": {
+       "× 10": "two-places-off",
+       "× 100": "one-place-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "64.7 → 64,700",
+      "a": "× 1,000",
+      "no": {
+       "÷ 1,000": "goes-the-wrong-way",
+       "× 10": "two-places-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "2.66 → 2,660",
+      "a": "× 1,000",
+      "no": {
+       "÷ 10": "goes-the-wrong-way",
+       "× 10": "two-places-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "60.8 → 60,800",
+      "a": "× 1,000",
+      "no": {
+       "× 10": "two-places-off",
+       "× 100": "one-place-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "2.21 → 2,210",
+      "a": "× 1,000",
+      "no": {
+       "÷ 1,000": "goes-the-wrong-way",
+       "× 100": "one-place-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "9.88 → 9,880",
+      "a": "× 1,000",
+      "no": {
+       "÷ 100": "goes-the-wrong-way",
+       "× 100": "one-place-off"
+      }
+     },
+     {
+      "id": "did",
+      "show": "9.01 → 9,010",
+      "a": "× 1,000",
+      "no": {
+       "× 10": "two-places-off",
+       "× 100": "one-place-off"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "slide-the-digits",
+   "can": "slide",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "4.5",
+      "m1": "times 10",
+      "r1": "45",
+      "m2": "divided by 100",
+      "r2": "0.45",
+      "s": "divided by 10"
+     },
+     {
+      "n": "3.47",
+      "m1": "times 100",
+      "r1": "347",
+      "m2": "divided by 1,000",
+      "r2": "0.347",
+      "s": "divided by 10"
+     },
+     {
+      "n": "62",
+      "m1": "divided by 10",
+      "r1": "6.2",
+      "m2": "times 1,000",
+      "r2": "6,200",
+      "s": "times 100"
+     },
+     {
+      "n": "0.8",
+      "m1": "times 1,000",
+      "r1": "800",
+      "m2": "divided by 100",
+      "r2": "8",
+      "s": "times 10"
+     },
+     {
+      "n": "70.5",
+      "m1": "divided by 100",
+      "r1": "0.705",
+      "m2": "times 10",
+      "r2": "7.05",
+      "s": "divided by 10"
+     }
+    ]
+   },
+   "materials": "paper and pencil | small paper slips",
+   "setup": "draw seven columns: thousands, hundreds, tens, ones, tenths, hundredths, thousandths, with a thick point drawn between ones and tenths that never moves | write each digit of {n} on a slip and lay the slips in their columns",
+   "ask": "say: now {m1}. Slide all the digits together | ask: how far, which way? why? which columns need a zero? | read the new number | then from there: {m2} | answer: {r1}, then {r2} | ask: what could you do in one step to get from the start to the end? | answer: {s}",
+   "watch": [
+    {
+     "see": "asks first whether it gets larger or smaller",
+     "means": "a good habit",
+     "next": "ask: what would two slides to the left do?"
+    },
+    {
+     "see": "moves the point and not the digits",
+     "means": "the result is the same",
+     "next": "ask: what is this digit worth now, and before?"
+    },
+    {
+     "see": "slides only the first digit",
+     "means": "may see single digits and not the number",
+     "next": "push all the slips with a ruler"
+    },
+    {
+     "see": "leaves a column empty between a digit and the point",
+     "means": "that place needs a zero",
+     "next": "read it aloud: what would be missing?"
+    }
+   ],
+   "safety": "small slips: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "there-and-back-again",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "says": "4.5 × 10 is 4.50. You just write a zero.",
+      "a": "no: 4.50 is still 4.5; the answer is 45"
+     },
+     {
+      "says": "A sheet of paper is about 0.1 mm thick, so 1,000 sheets are about 100 mm, 10 cm.",
+      "a": "yes: 0.1 × 1,000 = 100"
+     },
+     {
+      "says": "One of 100 beads weighs 0.25 grams, so all of them weigh 0.0025 grams.",
+      "a": "no, the wrong way: 25 grams"
+     },
+     {
+      "says": "If I take a number times 100 and then divide by 10, it is the same as times 10.",
+      "a": "yes, try it: 3.2, 320, 32"
+     },
+     {
+      "says": "Divided by 1,000 means the point moves 1,000 places.",
+      "a": "no, 3 places: one for each zero"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read it out as if you had heard it somewhere",
+   "ask": "say: somebody says: {says} | ask: is that so? try it out on paper | answer: {a} | then your child makes up one for you, right or wrong",
+   "watch": [
+    {
+     "see": "tries it on a number of their own",
+     "means": "may have a way to check",
+     "next": "ask: does it work for 0.07 too?"
+    },
+    {
+     "see": "answers yes or no without a reason",
+     "means": "could be luck: only two answers",
+     "next": "ask: how would you show it to somebody who does not believe you?"
+    },
+    {
+     "see": "is not sure which way",
+     "means": "common",
+     "next": "ask: will it be more or less than at the start?"
+    },
+    {
+     "see": "says that every shift needs a zero",
+     "means": "only where a place stays empty",
+     "next": "write it into the chart"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "units, meters and centimeters": "measurement-conversions-metric",
+  "what a power of ten is": "powers-of-ten"
+ },
+ "sources": [
+  "https://tasks.illustrativemathematics.org/content-standards/tasks/1620"
+ ],
+ "lines": {
+  "ten.times": "How much is it?",
+  "ten.times.why": "every digit moves to the left, one place for each zero of 10, 100 or 1,000, so the number gets larger; an empty place before the point gets a zero | for example: 3.47 × 100 = 347; 10² is 100, 10³ is 1,000",
+  "ten.over": "How much is it?",
+  "ten.over.why": "every digit moves to the right, one place for each zero of 10, 100 or 1,000, so the number gets smaller; an empty place after the point gets a zero | for example: 36.5 ÷ 100 = 0.365; 10² is 100, 10³ is 1,000",
+  "ten.did": "What was done to the first number to get the second?",
+  "ten.did.why": "larger means times, smaller means divided; count how many places the digits moved: 1 place is 10, 2 places are 100, 3 places are 1,000"
+ }
+}

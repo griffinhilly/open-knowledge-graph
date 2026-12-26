@@ -1,0 +1,283 @@
+{
+ "title": "Growing patterns",
+ "intro": "The child is learning to look at the jumps between the steps of a pattern to see how it grows. It can grow by the same each time, by more and more, or by less and less.",
+ "errors": {
+  "adds-the-first-jump": {
+   "means": "The child may keep to the first thing it saw.",
+   "next": "Write the jumps in a row under the numbers."
+  },
+  "adds-the-last-jump-again": {
+   "means": "The child may forget that the jump changes too.",
+   "next": "Ask, \"How large was each jump? What comes next in that row?\""
+  },
+  "goes-one-step-too-far": {
+   "means": "The child may have skipped a jump.",
+   "next": "Write the jumps in a row under the numbers."
+  },
+  "mixes-up-the-growth": {
+   "means": "The child may be looking at the numbers and not at the jumps.",
+   "next": "Write each jump between the numbers and read only those."
+  },
+  "one-off": {
+   "means": "The child may have miscounted.",
+   "next": "Check it the other way round."
+  },
+  "sees-growth-as-all-the-same": {
+   "means": "The child may look only at the first jump.",
+   "next": "Write each jump between the numbers."
+  },
+  "stops-after-one-step": {
+   "means": "The child may not see that something is added too.",
+   "next": "Try the rule on the first row. Ask, \"Does it fit exactly?\""
+  },
+  "takes-the-number-after-the-next": {
+   "means": "The child may count one step in the head and write the next.",
+   "next": "Say each step aloud and write its number."
+  },
+  "thinks-the-growth-changes": {
+   "means": "The child may think that larger numbers mean larger jumps.",
+   "next": "Write each jump between the numbers."
+  },
+  "uses-one-row-only": {
+   "means": "The child may not test the rule on every row.",
+   "next": "Say the rule aloud and try it on each row."
+  },
+  "wrong-group": {
+   "means": "The child may be guessing, or may not know yet what the question means.",
+   "next": "Say in your own words what the question asks, then try one easy number."
+  }
+ },
+ "tasks": {
+  "step-number-in-count-out": {
+   "title": "Step in, count out",
+   "about": "In this game the child gets the count from the step number."
+  },
+  "how-does-it-grow": {
+   "title": "How does it grow?",
+   "about": "In this game the child tells how the growth itself goes."
+  },
+  "the-jump-grows-too": {
+   "title": "The jump grows too",
+   "about": "In this game the child goes on when the jumps grow."
+  },
+  "see-it-in-the-picture": {
+   "title": "See it in the picture",
+   "materials": "Squared paper and pencils in two colors.",
+   "setup": "Draw or tell this: {s}.",
+   "say": "Say, \"Draw the first three steps.\" Write under each how many {u} there are. Before step 4 ask, \"How many will there be?\" Then say, \"Show me what is new, and what stays the same in every step.\" Ask, \"And step 10, without drawing it?\" Answer: {a}, then {b}. It is always {j} more. Step 10 has {t}: {w}.",
+   "watch": [
+    {
+     "see": "Explains the number with parts of the picture.",
+     "means": "The child may see why it grows as it does.",
+     "next": "Ask, \"How many for step 100?\""
+    },
+    {
+     "see": "Adds {j} again and again up to step 10.",
+     "means": "That is right, but long.",
+     "next": "Ask, \"Which part of the picture has to do with the step number?\""
+    },
+    {
+     "see": "Doubles step 5 to get step 10.",
+     "means": "The part that stays the same is then counted twice.",
+     "next": "Draw step 1 and step 2 and test that idea on them."
+    },
+    {
+     "see": "Counts one part twice.",
+     "means": "That is easy to do.",
+     "next": "Color each part and count part by part."
+    }
+   ],
+   "values": {
+    "a square pool with a row of tiles all around it; pool 1 by 1, then 2 by 2, then 3 by 3": "a square pool with a row of tiles all around it. The pool is 1 by 1, then 2 by 2, then 3 by 3",
+    "one square table with four chairs; then two tables side by side in one block, then three": "one square table with four chairs, then two tables side by side in one block, then three",
+    "a square drawn with 4 lines; then two squares in a row that share a line, then three": "a square drawn with 4 lines, then two squares in a row that share a line, then three",
+    "a plus sign made of 5 squares; then each of its four arms gets one square longer, and so on": "a plus sign made of 5 squares. Then each of its four arms gets one square longer, and so on"
+   }
+  },
+  "which-step-is-it": {
+   "title": "Which step is it?",
+   "materials": "Paper and a pencil.",
+   "setup": "Tell this: {s}.",
+   "say": "Ask, \"At which step are there exactly {q}? How can you find out without writing all steps?\" Answer: {a}. Then ask, \"Is there a step with one more than {q}? How do you know?\"",
+   "watch": [
+    {
+     "see": "Takes away the start and counts the jumps.",
+     "means": "The child may be running the rule backward.",
+     "next": "Ask, \"Why is the step number one more than the number of jumps?\""
+    },
+    {
+     "see": "Gives the number of jumps.",
+     "means": "This is one short.",
+     "next": "Ask, \"How many jumps lead to step 2?\""
+    },
+    {
+     "see": "Goes up step by step.",
+     "means": "That is right too.",
+     "next": "Ask, \"Could you take ten jumps at once?\""
+    },
+    {
+     "see": "Says that one more can never come.",
+     "means": "The child may see that only every so many numbers are met.",
+     "next": "Ask, \"Which numbers are met?\""
+    }
+   ],
+   "values": {
+    "step 14: 60 − 8 = 52, that is 13 jumps of 4 after step 1": "step 14, since 60 − 8 = 52, which is 13 jumps of 4 after step 1",
+    "step 14: 30 − 4 = 26, that is 13 jumps of 2 after step 1": "step 14, since 30 − 4 = 26, which is 13 jumps of 2 after step 1",
+    "step 10: 41 − 5 = 36, that is 9 jumps of 4 after step 1": "step 10, since 41 − 5 = 36, which is 9 jumps of 4 after step 1",
+    "step 13: 40 − 4 = 36, that is 12 jumps of 3 after step 1": "step 13, since 40 − 4 = 36, which is 12 jumps of 3 after step 1",
+    "step 13: 25 − 1 = 24, that is 12 jumps of 2 after step 1": "step 13, since 25 − 1 = 24, which is 12 jumps of 2 after step 1"
+   }
+  },
+  "fold-and-fold-again": {
+   "title": "Fold and fold again",
+   "materials": "One sheet of thin paper.",
+   "setup": "Nothing is folded yet, so there is 1 layer.",
+   "say": "Ask, \"How many layers will there be after one fold in half? After two? Three?\" Write them in a row. The child folds and counts at the edge. Ask, \"What are the jumps?\" Then ask, \"{q}\" Answer: 1, 2, 4, 8, 16. It doubles, so each jump is as large as all that was there before. Also, {a}.",
+   "watch": [
+    {
+     "see": "Sees that the jumps are the same numbers again.",
+     "means": "The child may see what is special about doubling.",
+     "next": "Say, \"Compare it with adding 2 each time.\""
+    },
+    {
+     "see": "Says 1, 2, 3, 4 or 2, 4, 6.",
+     "means": "The child may add where it doubles.",
+     "next": "Fold again and count."
+    },
+    {
+     "see": "Finds that the paper will not fold any more.",
+     "means": "That is so after about six or seven folds: too thick and too small.",
+     "next": "Go on with numbers only."
+    },
+    {
+     "see": "Is surprised how fast it grows.",
+     "means": "Most people are.",
+     "next": "Ask, \"How many more folds until there are over 100?\" 7 folds make 128."
+    }
+   ],
+   "values": {
+    "how many layers would six folds make?": "How many layers would six folds make?",
+    "after which fold are there more than 30 layers?": "After which fold are there more than 30 layers?",
+    "if it could be folded eight times, how many layers would there be?": "If it could be folded eight times, how many layers would there be?",
+    "which fold takes you from 32 layers to 64?": "Which fold takes you from 32 layers to 64?"
+   }
+  }
+ },
+ "lines": {
+  "grow": "Look at the jumps. How does it grow? Tap one. Then tap the check mark.",
+  "grow.same": "Every jump is the same.",
+  "grow.more": "Each jump is larger than the one before.",
+  "grow.less": "Each jump is smaller than the one before, but it still grows.",
+  "grow.w0": "The jumps are 8, 8, 8, 8.",
+  "grow.w1": "The jumps are 6, 6, 6, 6.",
+  "grow.w2": "The jumps are 16, 16, 16, 16.",
+  "grow.w3": "The jumps are 7, 7, 7, 7.",
+  "grow.w4": "The jumps are 11, 11, 11, 11.",
+  "grow.w5": "The jumps are 6, 6, 6, 6.",
+  "grow.w6": "The jumps are 11, 11, 11, 11.",
+  "grow.w7": "The jumps are 3, 3, 3, 3.",
+  "grow.w8": "The jumps are 3, 3, 3, 3.",
+  "grow.w9": "The jumps are 5, 5, 5, 5.",
+  "grow.w10": "The jumps are 11, 11, 11, 11.",
+  "grow.w11": "The jumps are 5, 5, 5, 5.",
+  "grow.w12": "The jumps are 8, 8, 8, 8.",
+  "grow.w13": "The jumps are 4, 4, 4, 4.",
+  "grow.w14": "The jumps are 3, 6, 12, 24.",
+  "grow.w15": "The jumps are 4, 6, 8, 10.",
+  "grow.w16": "The jumps are 2, 3, 4, 5.",
+  "grow.w17": "The jumps are 2, 4, 8, 16.",
+  "grow.w18": "The jumps are 4, 5, 6, 7.",
+  "grow.w19": "The jumps are 6, 8, 10, 12.",
+  "grow.w20": "The jumps are 1, 2, 4, 8.",
+  "grow.w21": "The jumps are 5, 9, 13, 17.",
+  "grow.w22": "The jumps are 5, 6, 7, 8.",
+  "grow.w23": "The jumps are 4, 8, 16, 32.",
+  "grow.w24": "The jumps are 1, 4, 7, 10.",
+  "grow.w25": "The jumps are 1, 5, 9, 13.",
+  "grow.w26": "The jumps are 5, 10, 20, 40.",
+  "grow.w27": "The jumps are 2, 4, 6, 8.",
+  "grow.w28": "The jumps are 24, 20, 16, 12.",
+  "grow.w29": "The jumps are 21, 20, 19, 18.",
+  "grow.w30": "The jumps are 10, 8, 6, 4.",
+  "grow.w31": "The jumps are 20, 16, 12, 8.",
+  "grow.w32": "The jumps are 17, 12, 7, 2.",
+  "grow.w33": "The jumps are 24, 23, 22, 21.",
+  "grow.w34": "The jumps are 12, 11, 10, 9.",
+  "grow.w35": "The jumps are 11, 10, 9, 8.",
+  "grow.w36": "The jumps are 20, 16, 12, 8.",
+  "grow.w37": "The jumps are 9, 8, 7, 6.",
+  "grow.w38": "The jumps are 13, 12, 11, 10.",
+  "grow.w39": "The jumps are 16, 15, 14, 13.",
+  "grow.w40": "The jumps are 12, 10, 8, 6.",
+  "grow.w41": "The jumps are 17, 15, 13, 11.",
+  "next.g0": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g0.why": "The jumps are 2, 3, 4, and then 5. So 11 + 5 = 16.",
+  "next.g1": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g1.why": "The jumps are 1, 2, 3, and then 4. So 9 + 4 = 13.",
+  "next.g2": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g2.why": "The jumps are 6, 9, 12, and then 15. So 31 + 15 = 46.",
+  "next.g3": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g3.why": "The jumps are 5, 8, 11, and then 14. So 31 + 14 = 45.",
+  "next.g4": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g4.why": "The jumps are 5, 7, 9, and then 11. So 33 + 11 = 44.",
+  "next.g5": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g5.why": "The jumps are 5, 7, 9, and then 11. So 29 + 11 = 40.",
+  "next.g6": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g6.why": "The jumps are 7, 8, 9, and then 10. So 34 + 10 = 44.",
+  "next.g7": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g7.why": "The jumps are 5, 7, 9, and then 11. So 26 + 11 = 37.",
+  "next.g8": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g8.why": "The jumps are 4, 5, 6, and then 7. So 20 + 7 = 27.",
+  "next.g9": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g9.why": "The jumps are 5, 7, 9, and then 11. So 22 + 11 = 33.",
+  "next.g10": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g10.why": "The jumps are 1, 2, 3, and then 4. So 8 + 4 = 12.",
+  "next.g11": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g11.why": "The jumps are 2, 3, 4, and then 5. So 21 + 5 = 26.",
+  "next.g12": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g12.why": "The jumps are 6, 7, 8, and then 9. So 23 + 9 = 32.",
+  "next.g13": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g13.why": "The jumps are 2, 5, 8, and then 11. So 24 + 11 = 35.",
+  "next.g14": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g14.why": "The jumps are 7, 9, 11, and then 13. So 29 + 13 = 42.",
+  "next.g15": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g15.why": "The jumps are 1, 4, 7, and then 10. So 15 + 10 = 25.",
+  "next.g16": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g16.why": "The jumps are 3, 5, 7, and then 9. So 22 + 9 = 31.",
+  "next.g17": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g17.why": "The jumps are 5, 8, 11, and then 14. So 32 + 14 = 46.",
+  "next.g18": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g18.why": "The jumps are 2, 5, 8, and then 11. So 22 + 11 = 33.",
+  "next.g19": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g19.why": "The jumps are 7, 9, 11, and then 13. So 34 + 13 = 47.",
+  "next.g20": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g20.why": "The jumps are 7, 8, 9, and then 10. So 29 + 10 = 39.",
+  "next.g21": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g21.why": "The jumps are 3, 5, 7, and then 9. So 24 + 9 = 33.",
+  "next.g22": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g22.why": "The jumps are 7, 9, 11, and then 13. So 31 + 13 = 44.",
+  "next.g23": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g23.why": "The jumps are 7, 10, 13, and then 16. So 36 + 16 = 52.",
+  "next.g24": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g24.why": "The jumps are 4, 7, 10, and then 13. So 32 + 13 = 45.",
+  "next.g25": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g25.why": "The jumps are 5, 7, 9, and then 11. So 32 + 11 = 43.",
+  "next.g26": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g26.why": "The jumps are 5, 7, 9, and then 11. So 30 + 11 = 41.",
+  "next.g27": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g27.why": "The jumps are 4, 7, 10, and then 13. So 26 + 13 = 39.",
+  "next.g28": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g28.why": "The jumps are 7, 10, 13, and then 16. So 39 + 16 = 55.",
+  "next.g29": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g29.why": "The jumps are 3, 4, 5, and then 6. So 23 + 6 = 29.",
+  "next.g30": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g30.why": "The jumps are 6, 7, 8, and then 9. So 26 + 9 = 35.",
+  "next.g31": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g31.why": "The jumps are 2, 4, 6, and then 8. So 15 + 8 = 23.",
+  "next.g32": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g32.why": "The jumps are 1, 2, 3, and then 4. So 18 + 4 = 22.",
+  "next.g33": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.g33.why": "The jumps are 5, 8, 11, and then 14. So 34 + 14 = 48."
+ }
+}

@@ -17,61 +17,74 @@ status: validated
 # Reading and Writing Decimals
 
 ## Core Idea
-Reading decimals correctly requires understanding place value. The decimal 0.045 is read "forty-five thousandths," not "zero point zero four five." The word name directly encodes the fractional meaning: "forty-five thousandths" means 45/1000. Writing decimals from word form requires counting places: "seven and twelve hundredths" = 7.12 (the last digit is in the hundredths place). Students should be fluent in converting among standard form (3.06), word form (three and six hundredths), and expanded form (3 + 0.06).
+You can read 0.045 in two ways: "zero point zero four five" tells the digits, and "forty-five thousandths" tells the size. The place of the last digit gives the name: tenths, hundredths or thousandths. In the long name, "and" stands for the point, so seven and twelve hundredths is 7.12. When you write, an empty place needs a zero: three and six hundredths is 3.06, that is 3 + 0.06.
 
 ## How It's Best Learned
-Practice reading aloud and writing from dictation. Use "and" only for the decimal point (two hundred and five tenths = 200.5, not 25.0). Expanded form exercises reinforce which digit holds which value. Compare correct and incorrect readings to build critical awareness.
+You need paper, a pencil and a friend.
+
+1. Draw a table: tens, ones, point, tenths, hundredths, thousandths.
+2. Your friend says, "Five and three hundredths." Where does the 3 go? It goes into the hundredths. Fill the empty tenths with 0: 5.03.
+3. Try close ones: twelve hundredths is 0.12, and twelve thousandths is 0.012.
+4. Swap. You say a number and your friend writes it. Sit back to back, as if on the phone.
+5. Take a number apart: 5.03 = 5 + 0.03. Put 2 + 0.4 + 0.006 together: 2.406.
+6. Find numbers with a point at home, on a bottle or a receipt. Read them both ways.
+
+If you are stuck, listen for the last word. It tells where the last digit stands.
 
 ## Common Misconceptions
-- Saying "and" in whole-number portions (reading 205 as "two hundred and five," which creates ambiguity with 200.5).
-- Not including leading zeros (writing "twelve hundredths" as .12 instead of 0.12 -- mathematically identical but a notation convention).
-- Misplacing digits when converting from word form (writing "five and three hundredths" as 5.3 instead of 5.03).
+- You may write 5.3 for five and three hundredths. The 3 belongs in the second place, so it is 5.03.
+- You may call 0.12 twelve tenths. The last digit stands in the hundredths.
+- You may mix up hundreds and hundredths. Listen for the end of the word.
+- You may say "and" inside a whole number, as in two hundred and five. Many people do, and in Britain it is usual. In American school reading, keep "and" for the point, so that nobody hears 200.5.
+- You may write .12 and wonder about it. It is the same as 0.12, and the 0 makes the point easy to see.
 
 ## Questions
 
 ```yaml
-- question: "How should the decimal 0.045 be read aloud?"
+- question: "Which name tells the size of 0.045?"
   type: multiple-choice
   options:
-    - "Zero point zero four five — naming each digit individually"
-    - "Four and five hundredths — starting from the first non-zero digit"
-    - "Forty-five thousandths — treating the decimal portion as a single fraction"
-    - "Forty-five hundredths — using the place of the first non-zero digit"
+    - "Four and five hundredths"
+    - "Forty-five hundredths, from the place of the 4"
+    - "Forty-five thousandths, from the last place"
+    - "Forty-five tenths, because there is one 0 before the 4"
   answer: 2
-  explanation: "The last digit (5) sits in the thousandths place, so the decimal portion is read as one fraction: 45/1000, or 'forty-five thousandths.' Digit-by-digit reading (option A) treats the decimal like a phone number and destroys the mathematical meaning — it gives no information about what fraction the number represents. Option D uses the wrong place (hundredths); option B misidentifies the reading convention. The place of the LAST digit names the denominator."
+  explanation: "The last digit, 5, stands in the thousandths, so it is 45 thousandths, 45/1,000. Zero point zero four five is right too, but it only names the digits."
 
-- question: "A student wants to write 'five and three hundredths' in standard form. They write 5.3. What error did they make?"
+- question: "How do you write five and three hundredths?"
   type: multiple-choice
   options:
-    - "No error — 5.3 is the correct way to write five and three hundredths"
-    - "They forgot the decimal point entirely"
-    - "The 3 must occupy the hundredths place (two places right of the decimal), so the tenths place needs a zero placeholder: 5.03"
-    - "They should write 5.30 to show both tenths and hundredths digits"
+    - "5.3: a five, the point, a three"
+    - "5.003: two zeros for hundredths"
+    - "5.03: three in the hundredths place"
+    - "5.300: a three and two zeros, as in 300"
   answer: 2
-  explanation: "The word 'hundredths' tells you that the final digit occupies the hundredths place — the second position to the right of the decimal point. If only the digit 3 is present, the tenths place (first position right of the decimal) must be filled with a placeholder zero: 5.03. Writing 5.3 places the 3 in the tenths position, which reads 'five and three tenths' — a completely different number. This is the same logic as writing 405 vs. 45 for 'four hundred five' vs. 'forty-five.'"
+  explanation: "Hundredths are the second place after the point. The tenths are empty, so a 0 goes there. 5.3 is five and three tenths."
 
-- question: "The word 'and' in a decimal number name always and only signals the location of the decimal point."
-  type: true-false
-  answer: true
-  explanation: "'And' is reserved exclusively for the decimal point in mathematical reading conventions. 'Seven and twelve hundredths' = 7.12; the 'and' marks the boundary between whole-number and decimal parts. This is why reading a whole number like 205 as 'two hundred and five' introduces ambiguity — a listener might interpret it as 200.5. Using 'and' correctly — only at the decimal point — prevents this confusion and ensures the word form unambiguously encodes the number's structure."
-
-- question: "Reading 0.045 as 'zero point zero four five' conveys the same mathematical meaning as reading it as 'forty-five thousandths.'"
+- question: "In American school reading, two hundred and five tenths is written 205.10."
   type: true-false
   answer: false
-  explanation: "Digit-by-digit reading destroys the fractional meaning. 'Zero point zero four five' treats the decimal like a code — it tells you which digits appear, but not what fraction they represent. 'Forty-five thousandths' directly states the value: 45/1000. This matters because the word form should connect to fraction understanding. A student who reads decimals digit-by-digit cannot easily compare 0.045 to 0.1 (one tenth), but one who reads 'forty-five thousandths' vs. 'one hundred thousandths' can see immediately which is larger."
+  explanation: "Here the word and stands for the point: 200 and 5 tenths, 200.5. Elsewhere people also say two hundred and five for 205, so ask if you are not sure."
 
-- question: "Why is it mathematically better to read 0.045 as 'forty-five thousandths' rather than 'zero point zero four five'?"
+- question: "Zero point zero four five and forty-five thousandths are two names for the same number."
+  type: true-false
+  answer: true
+  explanation: "Both are 0.045. The first tells digit by digit what to write. The second tells how much it is: 45 of 1,000 equal parts."
+
+- question: "What does the name forty-five thousandths tell you that zero point zero four five does not say?"
   type: short-answer
-  answer: "Reading 'forty-five thousandths' directly names the fraction the decimal represents (45/1000), connecting the notation to its mathematical meaning. Digit-by-digit reading treats the decimal like a string of digits with no place-value structure, giving no information about the actual quantity."
-  explanation: "The word form of a decimal is not just a pronunciation convention — it is designed to encode place value. 'Forty-five thousandths' tells you immediately that this number is 45 parts out of 1000, sits between 0 and 0.1, and is much smaller than 0.5. Digit-by-digit reading provides none of this — it is equivalent to reading a phone number, where the positions of digits carry no mathematical meaning. The correct reading convention maintains the connection between notation and fractional value."
+  answer: "It tells how large the number is: 45 parts of 1,000. The other name only lists the digits."
+  explanation: "Both names are right. The long one helps you compare: 45 thousandths is less than 100 thousandths, one tenth. The short one is good for telling a number on the phone."
 ```
 
 ## Explainer
 
-You already understand decimal place value — that the places to the right of the decimal point represent tenths (1/10), hundredths (1/100), thousandths (1/1000), and so on, each ten times smaller than the one before. Reading and writing decimals in multiple forms is the skill of making that place-value structure audible and visible, the same way you learned to translate three-digit whole numbers among standard, word, and expanded form.
+Decimals have places to the right of the point: tenths, hundredths and thousandths. Each place is ten times smaller than the one before. You can say a decimal, write it in digits and take it apart.
 
-The critical rule for reading decimals aloud is to treat the decimal portion as a single fraction. The decimal 0.045 is not read "zero point zero four five" — that digit-by-digit reading treats the decimal like a telephone number and throws away the mathematical meaning. Instead, look at the last digit (5 in the hundredths place? thousandths? count the places). The 5 is in the thousandths place, so the whole decimal portion is read as "forty-five thousandths." The word name directly encodes the fraction: 45/1000. This is the reading convention that connects notation to meaning.
+Here is an example. You hear "three and six hundredths." The word "and" stands for the point, so 3 goes before the point. Hundredths are the second place after the point, so the 6 goes there. The tenths place is empty, so it needs a 0. You write 3.06.
 
-The word "and" signals one thing: the decimal point. "Seven and twelve hundredths" = 7.12. "Two hundred five" = 205, but "two hundred and five tenths" = 200.5. Using "and" inside the whole-number part (reading 205 as "two hundred and five") introduces ambiguity — a reader might interpret that as 200.5. Reserve "and" exclusively for the decimal point, and use it there consistently.
+Now take it apart: 3.06 = 3 + 0.06. You can also write 3 + 6/100. So there are three ways to show one number: 3.06, three and six hundredths, and 3 + 0.06.
 
-Writing from word form requires counting decimal places precisely. "Three hundredths" = 0.03, not 0.3. The word "hundredths" tells you the final digit occupies the hundredths place — two places to the right of the decimal. If you only have a digit in that place (3), the tenths place must be filled with a placeholder zero: 0.03. This is exactly the same logic as whole-number place value, where "four hundred five" requires a zero in the tens place (405, not 45). **Expanded form** for decimals makes the values explicit: 3.06 = 3 + 0.06, or equivalently 3 + 6/100. Each term names the value of one digit in its correct position, giving you a three-way view — standard, word, and expanded — of the same number.
+To say a decimal by its size, look at the last digit. In 0.045, the 5 stands in the thousandths. So you say "forty-five thousandths," which is 45/1,000. You may also say "zero point zero four five." Both are right.
+
+Using "and" only for the point is the American school way. There, 205 is "two hundred five." In Britain and elsewhere, people say "two hundred and five," and that is no mistake. If you could be heard wrong, ask.

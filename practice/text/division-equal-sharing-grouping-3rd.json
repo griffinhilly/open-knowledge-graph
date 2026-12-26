@@ -1,0 +1,199 @@
+{
+ "title": "Division: sharing and grouping",
+ "intro": "The child is learning that ÷ answers two questions: how many are in one group, or how many groups there are. The number before ÷ is everything.",
+ "errors": {
+  "divides-where-it-is-times": {
+   "means": "The child may see groups and think of ÷.",
+   "next": "Ask, \"Do we know how many there are altogether?\""
+  },
+  "mixes-up-the-two-divisions": {
+   "means": "The child may read the numbers without what they count.",
+   "next": "Draw what is known: one full bag, or the row of empty plates."
+  },
+  "one-group-off": {
+   "means": "The child may lose count of the groups.",
+   "next": "Count the groups again, one finger for each."
+  },
+  "one-off": {
+   "means": "The child may have miscounted.",
+   "next": "Check it the other way round."
+  },
+  "repeats-a-number": {
+   "means": "The child may not know how to begin.",
+   "next": "Draw it, or say it as a story."
+  },
+  "takes-away-instead": {
+   "means": "The child may be reading ÷ as minus.",
+   "next": "Ask, \"How many times does the small number fit in?\""
+  },
+  "takes-times-for-dividing": {
+   "means": "The child may see groups and think of ×.",
+   "next": "Ask, \"Which number in the story counts everything?\""
+  },
+  "uses-the-sign-it-sees": {
+   "means": "The child may not see which number is missing.",
+   "next": "Say it as a story, then try the answer in the empty place."
+  },
+  "wrong-group": {
+   "means": "The child may be guessing, or may not know yet what the question means.",
+   "next": "Say in your own words what the question asks, then try one easy number."
+  }
+ },
+ "tasks": {
+  "facts-with-six-to-nine": {
+   "title": "Facts with 6 to 9",
+   "about": "In this game the child finds any number in ÷ facts with 6 to 9."
+  },
+  "three-kinds-of-story": {
+   "title": "Three kinds of story",
+   "about": "In this game the child tells what a story lets you find out."
+  },
+  "read-the-rows-two-ways": {
+   "title": "Read the rows two ways",
+   "materials": "Paper and a pencil in two colors.",
+   "setup": "The child draws {r} rows of {k} dots, straight below one another.",
+   "say": "Say, \"With one color, put a ring around each row.\" Ask, \"How many rings? How many dots in one? Write it with ÷.\" With the other color, ring each column that goes down, and ask the same. Ask, \"Does each ÷ fit a story about sharing and one about packing?\" Answer: rows give {r} rings of {k}, {n} ÷ {k} = {r} or {n} ÷ {r} = {k}. Columns give {k} rings of {r}, the same two sums with the numbers in the other job.",
+   "watch": [
+    {
+     "see": "Sees that the same picture gives both sums.",
+     "means": "The child may see how × and ÷ belong together.",
+     "next": "Ask, \"Which × can you read from it?\""
+    },
+    {
+     "see": "Writes {n} ÷ {r} = {k} for both.",
+     "means": "That is right, if the child can say what each number counts.",
+     "next": "Ask, \"Which rings does the {r} count?\""
+    },
+    {
+     "see": "Counts all the dots again each time.",
+     "means": "The child may not trust that nothing changed.",
+     "next": "Ask, \"Did we add any dots?\""
+    },
+    {
+     "see": "Draws crooked rows.",
+     "means": "The columns get lost.",
+     "next": "Use squared paper, one dot to a square."
+    }
+   ]
+  },
+  "the-question-is-missing": {
+   "title": "The missing question",
+   "materials": "Paper and a pencil.",
+   "setup": "Write: {s}",
+   "say": "Say, \"There is no question here. Write one that you can answer with {n} ÷ {d}.\" Then say, \"Change the story a little, so that {d} now tells {o}.\" Ask, \"What does the answer {q} count each time?\" For example: \"{e1}\" Changed: \"{e2}\"",
+   "watch": [
+    {
+     "see": "Asks a question that fits and says what {q} counts.",
+     "means": "The child may see what each number does in a story.",
+     "next": "Say, \"Now make one that needs ×.\""
+    },
+    {
+     "see": "Writes a question that the story already answers.",
+     "means": "The child may not see which number is missing.",
+     "next": "Ask, \"What do we not know yet?\""
+    },
+    {
+     "see": "Changes the numbers instead of the story.",
+     "means": "The child may not see that the same numbers can do two jobs.",
+     "next": "Say, \"The numbers stay, only their jobs change.\""
+    },
+    {
+     "see": "Makes a story with uneven groups.",
+     "means": "÷ needs the same number in every group.",
+     "next": "Ask, \"Does everybody get the same?\""
+    }
+   ],
+   "values": {
+    "how many stickers are on one page? 7": "How many stickers are on one page? 7",
+    "42 stickers, 6 on each page; how many pages? 7": "42 stickers, 6 on each page. How many pages? 7",
+    "how many rows are there? 7": "How many rows are there? 7",
+    "63 chairs stand in 9 equal rows; how many are in one row? 7": "63 chairs stand in 9 equal rows. How many are in one row? 7",
+    "how many children are in one team? 7": "How many children are in one team? 7",
+    "56 children make teams of 8; how many teams? 7": "56 children make teams of 8. How many teams? 7",
+    "how many pencils are in one cup? 8": "How many pencils are in one cup? 8",
+    "48 pencils, 6 in each cup; how many cups? 8": "48 pencils, 6 in each cup. How many cups? 8",
+    "how many beds are there? 3": "How many beds are there? 3",
+    "27 plants stand in 9 equal beds; how many are in one bed? 3": "27 plants stand in 9 equal beds. How many are in one bed? 3"
+   }
+  },
+  "split-a-big-one": {
+   "title": "Split a big one",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {n} ÷ {d}. Tell this: {n} beads, {d} on each string.",
+   "say": "Ask, \"How many strings, if you do not know this one by heart?\" As a hint ask, \"How many beads do 10 strings take? How many are left then?\" Answer: 10 strings take {t}, and {r} are left, that is {x} more. So {n} ÷ {d} = {q}. Then ask, \"Does it also work when {n} beads are shared among {d} people? Why?\"",
+   "watch": [
+    {
+     "see": "Takes ten groups off first, then sees to the rest.",
+     "means": "The child may use known facts to find one that is not.",
+     "next": "Ask, \"Could you also take off five groups first?\""
+    },
+    {
+     "see": "Forgets the ten at the end.",
+     "means": "The child may answer only for the rest.",
+     "next": "Ask, \"How many strings did you make altogether?\""
+    },
+    {
+     "see": "Counts by {d} up to {n}.",
+     "means": "That is right, but long.",
+     "next": "Ask, \"Which of those steps could you jump over?\""
+    },
+    {
+     "see": "Checks with ×.",
+     "means": "That is a sure way.",
+     "next": "Write both sums side by side."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "kind": "What can you find out here? Tap one. Then tap the check mark.",
+  "kind.each": "The total and the number of groups are known.",
+  "kind.many": "The total and the size of one group are known.",
+  "kind.all": "The number of groups and the size of one are known.",
+  "kind.w0": "48 is everything and 8 is how many pages. 48 ÷ 8 = 6 stickers on one page.",
+  "kind.w1": "48 is everything and 6 is the size of one group. 48 ÷ 6 = 8 pages.",
+  "kind.w2": "The total is not given. 8 groups of 6 make 48.",
+  "kind.w3": "54 is everything and 9 is how many boxes. 54 ÷ 9 = 6 eggs in one box.",
+  "kind.w4": "54 is everything and 6 is the size of one group. 54 ÷ 6 = 9 boxes.",
+  "kind.w5": "The total is not given. 9 groups of 6 make 54.",
+  "kind.w6": "56 is everything and 8 is how many rows. 56 ÷ 8 = 7 chairs in one row.",
+  "kind.w7": "56 is everything and 7 is the size of one group. 56 ÷ 7 = 8 rows.",
+  "kind.w8": "The total is not given. 8 groups of 7 make 56.",
+  "kind.w9": "36 is everything and 4 is how many teams. 36 ÷ 4 = 9 players in one team.",
+  "kind.w10": "36 is everything and 9 is the size of one group. 36 ÷ 9 = 4 teams.",
+  "kind.w11": "The total is not given. 4 groups of 9 make 36.",
+  "kind.w12": "56 is everything and 7 is how many shelves. 56 ÷ 7 = 8 books on one shelf.",
+  "kind.w13": "56 is everything and 8 is the size of one group. 56 ÷ 8 = 7 shelves.",
+  "kind.w14": "The total is not given. 7 groups of 8 make 56.",
+  "kind.w15": "63 is everything and 7 is how many strings. 63 ÷ 7 = 9 beads on one string.",
+  "kind.w16": "63 is everything and 9 is the size of one group. 63 ÷ 9 = 7 strings.",
+  "kind.w17": "The total is not given. 7 groups of 9 make 63.",
+  "kind.w18": "32 is everything and 8 is how many pages. 32 ÷ 8 = 4 photos on one page.",
+  "kind.w19": "32 is everything and 4 is the size of one group. 32 ÷ 4 = 8 pages.",
+  "kind.w20": "The total is not given. 8 groups of 4 make 32.",
+  "kind.w21": "42 is everything and 6 is how many beds. 42 ÷ 6 = 7 plants in one bed.",
+  "kind.w22": "42 is everything and 7 is the size of one group. 42 ÷ 7 = 6 beds.",
+  "kind.w23": "The total is not given. 6 groups of 7 make 42.",
+  "kind.w24": "42 is everything and 7 is how many piles. 42 ÷ 7 = 6 cards in one pile.",
+  "kind.w25": "42 is everything and 6 is the size of one group. 42 ÷ 6 = 7 piles.",
+  "kind.w26": "The total is not given. 7 groups of 6 make 42.",
+  "kind.w27": "72 is everything and 9 is how many bags. 72 ÷ 9 = 8 apples in one bag.",
+  "kind.w28": "72 is everything and 8 is the size of one group. 72 ÷ 8 = 9 bags.",
+  "kind.w29": "The total is not given. 9 groups of 8 make 72.",
+  "kind.w30": "54 is everything and 6 is how many cups. 54 ÷ 6 = 9 pencils in one cup.",
+  "kind.w31": "54 is everything and 9 is the size of one group. 54 ÷ 9 = 6 cups.",
+  "kind.w32": "The total is not given. 6 groups of 9 make 54.",
+  "kind.w33": "72 is everything and 8 is how many rows. 72 ÷ 8 = 9 tiles in one row.",
+  "kind.w34": "72 is everything and 9 is the size of one group. 72 ÷ 9 = 8 rows.",
+  "kind.w35": "The total is not given. 8 groups of 9 make 72.",
+  "kind.w36": "27 is everything and 9 is how many plates. 27 ÷ 9 = 3 cookies on one plate.",
+  "kind.w37": "27 is everything and 3 is the size of one group. 27 ÷ 3 = 9 plates.",
+  "kind.w38": "The total is not given. 9 groups of 3 make 27.",
+  "kind.w39": "48 is everything and 6 is how many sheets. 48 ÷ 6 = 8 stamps on one sheet.",
+  "kind.w40": "48 is everything and 8 is the size of one group. 48 ÷ 8 = 6 sheets.",
+  "kind.w41": "The total is not given. 6 groups of 8 make 48.",
+  "kind.w42": "72 is everything and 12 is how many crates. 72 ÷ 12 = 6 bottles in one crate.",
+  "kind.w43": "72 is everything and 6 is the size of one group. 72 ÷ 6 = 12 crates.",
+  "kind.w44": "The total is not given. 12 groups of 6 make 72."
+ }
+}

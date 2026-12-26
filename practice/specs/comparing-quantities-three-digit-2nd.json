@@ -1,0 +1,976 @@
+{
+ "topic": "comparing-quantities-three-digit-2nd",
+ "understand": {
+  "left": "from the left: hundreds first, then tens, then ones; stop where they differ",
+  "reason": "an answer can be right although the reason is wrong; try the reason on two other numbers",
+  "pieces": "the same amount can lie there in other pieces: 3 hundreds 14 tens is 440",
+  "near": "near is a question of steps, not of the first digit: 389 is nearer to 400 than 459 is, and 398 and 405 are closer together than 310 and 350"
+ },
+ "can": {
+  "reason": {
+   "claim": "explain",
+   "does": "tests a reason with other numbers"
+  },
+  "pieces": {
+   "claim": "recognize",
+   "does": "compares amounts in loose pieces with a number"
+  },
+  "near": {
+   "claim": "produce",
+   "does": "compares two gaps and tells which pair of numbers is closer together"
+  },
+  "rule": {
+   "claim": "transfer",
+   "does": "finds the rule behind a wrong order"
+  }
+ },
+ "errors": {
+  "does-not-gather-the-pieces": {
+   "looks": "goes by the hundreds it sees",
+   "suggests": "may not trade ten tens for a hundred, or ten ones for a ten",
+   "next": "gather first: ten tens make a hundred; how many hundreds are there then?"
+  },
+  "takes-near-for-the-same": {
+   "looks": "says the same for two amounts that are close",
+   "suggests": "may stop at the first place that fits",
+   "next": "write both as numbers and compare all three places"
+  },
+  "goes-by-the-same-first-digit": {
+   "looks": "takes the pair whose numbers begin with the same digit",
+   "suggests": "may think 310 and 350 must be closer together than 398 and 405",
+   "next": "count up from the smaller number to the larger one, in both pairs"
+  },
+  "does-not-measure-both": {
+   "looks": "chooses without working out both gaps",
+   "suggests": "may look at one pair only, or have slipped in one gap",
+   "next": "write both gaps down, then compare them"
+  }
+ },
+ "lines": {
+  "heap": "which is more?",
+  "heap.first": "gather the pieces: ten ones are a ten, ten tens are a hundred; then the first is more",
+  "heap.second": "gather the pieces: ten ones are a ten, ten tens are a hundred; then the second is more",
+  "heap.same": "gather the pieces: ten ones are a ten, ten tens are a hundred; then it is the same number",
+  "gap": "in which pair are the two numbers closer together?",
+  "gap.n01": "from 381 to 408 it is 27; from 886 to 927 it is 41",
+  "gap.n02": "from 623 to 678 it is 55; from 175 to 210 it is 35",
+  "gap.n03": "from 489 to 503 it is 14; from 645 to 659 it is 14",
+  "gap.n04": "from 408 to 439 it is 31; from 587 to 633 it is 46",
+  "gap.n05": "from 726 to 763 it is 37; from 694 to 701 it is 7",
+  "gap.n06": "from 197 to 221 it is 24; from 338 to 362 it is 24",
+  "gap.n07": "from 109 to 124 it is 15; from 349 to 374 it is 25",
+  "gap.n08": "from 268 to 315 it is 47; from 653 to 690 it is 37",
+  "gap.n09": "from 330 to 359 it is 29; from 206 to 235 it is 29",
+  "gap.n10": "from 476 to 500 it is 24; from 609 to 645 it is 36",
+  "gap.n11": "from 198 to 244 it is 46; from 150 to 180 it is 30",
+  "gap.n12": "from 763 to 799 it is 36; from 887 to 923 it is 36",
+  "gap.n13": "from 889 to 896 it is 7; from 368 to 405 it is 37",
+  "gap.n14": "from 886 to 932 it is 46; from 859 to 879 it is 20",
+  "gap.n15": "from 289 to 310 it is 21; from 446 to 467 it is 21",
+  "gap.n16": "from 283 to 319 it is 36; from 732 to 778 it is 46",
+  "gap.n17": "from 225 to 248 it is 23; from 892 to 901 it is 9",
+  "gap.n18": "from 550 to 567 it is 17; from 589 to 606 it is 17",
+  "gap.n19": "from 768 to 800 it is 32; from 117 to 179 it is 62",
+  "gap.n20": "from 175 to 207 it is 32; from 344 to 355 it is 11",
+  "gap.n21": "from 249 to 269 it is 20; from 183 to 203 it is 20",
+  "gap.n22": "from 129 to 151 it is 22; from 491 to 523 it is 32",
+  "gap.n23": "from 460 to 511 it is 51; from 939 to 965 it is 26",
+  "gap.n24": "from 148 to 162 it is 14; from 188 to 202 it is 14",
+  "gap.n25": "from 658 to 671 it is 13; from 171 to 204 it is 33",
+  "gap.n26": "from 139 to 167 it is 28; from 395 to 407 it is 12",
+  "gap.n27": "from 287 to 307 it is 20; from 492 to 512 it is 20",
+  "gap.n28": "from 802 to 826 it is 24; from 464 to 518 it is 54",
+  "gap.n29": "from 584 to 618 it is 34; from 891 to 905 it is 14",
+  "gap.n30": "from 320 to 327 it is 7; from 926 to 933 it is 7",
+  "gap.n31": "from 885 to 912 it is 27; from 831 to 888 it is 57",
+  "gap.n32": "from 321 to 362 it is 41; from 929 to 960 it is 31",
+  "gap.n33": "from 491 to 506 it is 15; from 898 to 913 it is 15",
+  "gap.n34": "from 299 to 319 it is 20; from 856 to 897 it is 41",
+  "gap.n35": "from 540 to 561 it is 21; from 791 to 801 it is 10",
+  "gap.n36": "from 388 to 416 it is 28; from 327 to 355 it is 28"
+ },
+ "tasks": [
+  {
+   "id": "loose-pieces-against-a-number",
+   "can": "pieces",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "heap",
+    "groups": {
+     "first": "the first",
+     "second": "the second",
+     "same": "both the same"
+    },
+    "items": [
+     {
+      "t": "First: 637. Second: 5 hundreds, 12 tens, 7 ones.",
+      "g": "first",
+      "e": {
+       "second": "does-not-gather-the-pieces",
+       "same": "takes-near-for-the-same"
+      }
+     },
+     {
+      "t": "First: 4 hundreds, 15 tens, 2 ones. Second: 572.",
+      "g": "second",
+      "e": {
+       "first": "does-not-gather-the-pieces",
+       "same": "takes-near-for-the-same"
+      }
+     },
+     {
+      "t": "First: 314. Second: 2 hundreds, 11 tens, 4 ones.",
+      "g": "same",
+      "e": {
+       "first": "does-not-gather-the-pieces",
+       "second": "does-not-gather-the-pieces"
+      }
+     },
+     {
+      "t": "First: 7 hundreds, 4 tens, 16 ones. Second: 746.",
+      "g": "first",
+      "e": {
+       "second": "does-not-gather-the-pieces",
+       "same": "takes-near-for-the-same"
+      }
+     },
+     {
+      "t": "First: 355. Second: 3 hundreds, 4 tens, 16 ones.",
+      "g": "second",
+      "e": {
+       "first": "does-not-gather-the-pieces",
+       "same": "takes-near-for-the-same"
+      }
+     },
+     {
+      "t": "First: 521. Second: 5 hundreds, 1 ten, 11 ones.",
+      "g": "same",
+      "e": {
+       "first": "does-not-gather-the-pieces",
+       "second": "does-not-gather-the-pieces"
+      }
+     },
+     {
+      "t": "First: 6 hundreds, 17 tens, 11 ones. Second: 771.",
+      "g": "first",
+      "e": {
+       "second": "does-not-gather-the-pieces",
+       "same": "takes-near-for-the-same"
+      }
+     },
+     {
+      "t": "First: 6 hundreds, 16 tens, 11 ones. Second: 772.",
+      "g": "second",
+      "e": {
+       "first": "does-not-gather-the-pieces",
+       "same": "takes-near-for-the-same"
+      }
+     },
+     {
+      "t": "First: 1 hundred, 15 tens, 15 ones. Second: 265.",
+      "g": "same",
+      "e": {
+       "first": "does-not-gather-the-pieces",
+       "second": "does-not-gather-the-pieces"
+      }
+     },
+     {
+      "t": "First: 66 tens, 3 ones. Second: 660.",
+      "g": "first",
+      "e": {
+       "second": "does-not-gather-the-pieces",
+       "same": "takes-near-for-the-same"
+      }
+     },
+     {
+      "t": "First: 377. Second: 37 tens, 8 ones.",
+      "g": "second",
+      "e": {
+       "first": "does-not-gather-the-pieces",
+       "same": "takes-near-for-the-same"
+      }
+     },
+     {
+      "t": "First: 324. Second: 32 tens, 4 ones.",
+      "g": "same",
+      "e": {
+       "first": "does-not-gather-the-pieces",
+       "second": "does-not-gather-the-pieces"
+      }
+     },
+     {
+      "t": "First: 525. Second: 4 hundreds, 11 tens, 5 ones.",
+      "g": "first",
+      "e": {
+       "second": "does-not-gather-the-pieces",
+       "same": "takes-near-for-the-same"
+      }
+     },
+     {
+      "t": "First: 566. Second: 4 hundreds, 16 tens, 8 ones.",
+      "g": "second",
+      "e": {
+       "first": "does-not-gather-the-pieces",
+       "same": "takes-near-for-the-same"
+      }
+     },
+     {
+      "t": "First: 413. Second: 3 hundreds, 11 tens, 3 ones.",
+      "g": "same",
+      "e": {
+       "first": "does-not-gather-the-pieces",
+       "second": "does-not-gather-the-pieces"
+      }
+     },
+     {
+      "t": "First: 4 hundreds, 1 ten, 18 ones. Second: 328.",
+      "g": "first",
+      "e": {
+       "second": "does-not-gather-the-pieces",
+       "same": "takes-near-for-the-same"
+      }
+     },
+     {
+      "t": "First: 446. Second: 4 hundreds, 6 tens, 16 ones.",
+      "g": "second",
+      "e": {
+       "first": "does-not-gather-the-pieces",
+       "same": "takes-near-for-the-same"
+      }
+     },
+     {
+      "t": "First: 4 hundreds, 13 ones. Second: 413.",
+      "g": "same",
+      "e": {
+       "first": "does-not-gather-the-pieces",
+       "second": "does-not-gather-the-pieces"
+      }
+     },
+     {
+      "t": "First: 4 hundreds, 16 tens, 14 ones. Second: 564.",
+      "g": "first",
+      "e": {
+       "second": "does-not-gather-the-pieces",
+       "same": "takes-near-for-the-same"
+      }
+     },
+     {
+      "t": "First: 123. Second: 1 hundred, 11 tens, 13 ones.",
+      "g": "second",
+      "e": {
+       "first": "does-not-gather-the-pieces",
+       "same": "takes-near-for-the-same"
+      }
+     },
+     {
+      "t": "First: 328. Second: 2 hundreds, 11 tens, 18 ones.",
+      "g": "same",
+      "e": {
+       "first": "does-not-gather-the-pieces",
+       "second": "does-not-gather-the-pieces"
+      }
+     },
+     {
+      "t": "First: 257. Second: 25 tens, 5 ones.",
+      "g": "first",
+      "e": {
+       "second": "does-not-gather-the-pieces",
+       "same": "takes-near-for-the-same"
+      }
+     },
+     {
+      "t": "First: 746. Second: 77 tens, 6 ones.",
+      "g": "second",
+      "e": {
+       "first": "does-not-gather-the-pieces",
+       "same": "takes-near-for-the-same"
+      }
+     },
+     {
+      "t": "First: 41 tens, 7 ones. Second: 417.",
+      "g": "same",
+      "e": {
+       "first": "does-not-gather-the-pieces",
+       "second": "does-not-gather-the-pieces"
+      }
+     },
+     {
+      "t": "First: 300. Second: 1 hundred, 19 tens, 9 ones.",
+      "g": "first",
+      "e": {
+       "second": "does-not-gather-the-pieces",
+       "same": "takes-near-for-the-same"
+      }
+     },
+     {
+      "t": "First: 5 hundreds, 15 tens, 1 one. Second: 661.",
+      "g": "second",
+      "e": {
+       "first": "does-not-gather-the-pieces",
+       "same": "takes-near-for-the-same"
+      }
+     },
+     {
+      "t": "First: 3 hundreds, 14 tens, 4 ones. Second: 444.",
+      "g": "same",
+      "e": {
+       "first": "does-not-gather-the-pieces",
+       "second": "does-not-gather-the-pieces"
+      }
+     },
+     {
+      "t": "First: 445. Second: 4 hundreds, 15 ones.",
+      "g": "first",
+      "e": {
+       "second": "does-not-gather-the-pieces",
+       "same": "takes-near-for-the-same"
+      }
+     },
+     {
+      "t": "First: 326. Second: 4 hundreds, 1 ten, 16 ones.",
+      "g": "second",
+      "e": {
+       "first": "does-not-gather-the-pieces",
+       "same": "takes-near-for-the-same"
+      }
+     },
+     {
+      "t": "First: 629. Second: 6 hundreds, 1 ten, 19 ones.",
+      "g": "same",
+      "e": {
+       "first": "does-not-gather-the-pieces",
+       "second": "does-not-gather-the-pieces"
+      }
+     },
+     {
+      "t": "First: 5 hundreds, 14 tens, 13 ones. Second: 650.",
+      "g": "first",
+      "e": {
+       "second": "does-not-gather-the-pieces",
+       "same": "takes-near-for-the-same"
+      }
+     },
+     {
+      "t": "First: 728. Second: 6 hundreds, 12 tens, 18 ones.",
+      "g": "second",
+      "e": {
+       "first": "does-not-gather-the-pieces",
+       "same": "takes-near-for-the-same"
+      }
+     },
+     {
+      "t": "First: 689. Second: 5 hundreds, 17 tens, 19 ones.",
+      "g": "same",
+      "e": {
+       "first": "does-not-gather-the-pieces",
+       "second": "does-not-gather-the-pieces"
+      }
+     },
+     {
+      "t": "First: 793. Second: 69 tens, 3 ones.",
+      "g": "first",
+      "e": {
+       "second": "does-not-gather-the-pieces",
+       "same": "takes-near-for-the-same"
+      }
+     },
+     {
+      "t": "First: 423. Second: 42 tens, 4 ones.",
+      "g": "second",
+      "e": {
+       "first": "does-not-gather-the-pieces",
+       "same": "takes-near-for-the-same"
+      }
+     },
+     {
+      "t": "First: 64 tens, 5 ones. Second: 645.",
+      "g": "same",
+      "e": {
+       "first": "does-not-gather-the-pieces",
+       "second": "does-not-gather-the-pieces"
+      }
+     },
+     {
+      "t": "First: 5 hundreds, 16 tens, 9 ones. Second: 639.",
+      "g": "first",
+      "e": {
+       "second": "does-not-gather-the-pieces",
+       "same": "takes-near-for-the-same"
+      }
+     },
+     {
+      "t": "First: 2 hundreds, 12 tens, 3 ones. Second: 333.",
+      "g": "second",
+      "e": {
+       "first": "does-not-gather-the-pieces",
+       "same": "takes-near-for-the-same"
+      }
+     },
+     {
+      "t": "First: 583. Second: 4 hundreds, 18 tens, 3 ones.",
+      "g": "same",
+      "e": {
+       "first": "does-not-gather-the-pieces",
+       "second": "does-not-gather-the-pieces"
+      }
+     },
+     {
+      "t": "First: 366. Second: 3 hundreds, 5 tens, 15 ones.",
+      "g": "first",
+      "e": {
+       "second": "does-not-gather-the-pieces",
+       "same": "takes-near-for-the-same"
+      }
+     },
+     {
+      "t": "First: 7 hundreds, 14 ones. Second: 724.",
+      "g": "second",
+      "e": {
+       "first": "does-not-gather-the-pieces",
+       "same": "takes-near-for-the-same"
+      }
+     },
+     {
+      "t": "First: 291. Second: 2 hundreds, 8 tens, 11 ones.",
+      "g": "same",
+      "e": {
+       "first": "does-not-gather-the-pieces",
+       "second": "does-not-gather-the-pieces"
+      }
+     },
+     {
+      "t": "First: 2 hundreds, 14 tens, 17 ones. Second: 347.",
+      "g": "first",
+      "e": {
+       "second": "does-not-gather-the-pieces",
+       "same": "takes-near-for-the-same"
+      }
+     },
+     {
+      "t": "First: 3 hundreds, 14 tens, 16 ones. Second: 486.",
+      "g": "second",
+      "e": {
+       "first": "does-not-gather-the-pieces",
+       "same": "takes-near-for-the-same"
+      }
+     },
+     {
+      "t": "First: 713. Second: 6 hundreds, 10 tens, 13 ones.",
+      "g": "same",
+      "e": {
+       "first": "does-not-gather-the-pieces",
+       "second": "does-not-gather-the-pieces"
+      }
+     },
+     {
+      "t": "First: 473. Second: 46 tens, 3 ones.",
+      "g": "first",
+      "e": {
+       "second": "does-not-gather-the-pieces",
+       "same": "takes-near-for-the-same"
+      }
+     },
+     {
+      "t": "First: 21 tens, 6 ones. Second: 219.",
+      "g": "second",
+      "e": {
+       "first": "does-not-gather-the-pieces",
+       "same": "takes-near-for-the-same"
+      }
+     },
+     {
+      "t": "First: 226. Second: 22 tens, 6 ones.",
+      "g": "same",
+      "e": {
+       "first": "does-not-gather-the-pieces",
+       "second": "does-not-gather-the-pieces"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-is-nearer",
+   "can": "near",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "gap",
+    "groups": {
+     "first": "the first pair",
+     "second": "the second pair",
+     "same": "both gaps are the same"
+    },
+    "items": [
+     {
+      "t": "First: 408 and 381. Second: 927 and 886.",
+      "g": "first",
+      "e": {
+       "second": "does-not-measure-both",
+       "same": "does-not-measure-both"
+      },
+      "w": "n01"
+     },
+     {
+      "t": "First: 678 and 623. Second: 175 and 210.",
+      "g": "second",
+      "e": {
+       "first": "goes-by-the-same-first-digit",
+       "same": "does-not-measure-both"
+      },
+      "w": "n02"
+     },
+     {
+      "t": "First: 503 and 489. Second: 645 and 659.",
+      "g": "same",
+      "e": {
+       "first": "does-not-measure-both",
+       "second": "goes-by-the-same-first-digit"
+      },
+      "w": "n03"
+     },
+     {
+      "t": "First: 439 and 408. Second: 587 and 633.",
+      "g": "first",
+      "e": {
+       "second": "does-not-measure-both",
+       "same": "does-not-measure-both"
+      },
+      "w": "n04"
+     },
+     {
+      "t": "First: 763 and 726. Second: 694 and 701.",
+      "g": "second",
+      "e": {
+       "first": "goes-by-the-same-first-digit",
+       "same": "does-not-measure-both"
+      },
+      "w": "n05"
+     },
+     {
+      "t": "First: 197 and 221. Second: 362 and 338.",
+      "g": "same",
+      "e": {
+       "first": "does-not-measure-both",
+       "second": "goes-by-the-same-first-digit"
+      },
+      "w": "n06"
+     },
+     {
+      "t": "First: 109 and 124. Second: 374 and 349.",
+      "g": "first",
+      "e": {
+       "second": "does-not-measure-both",
+       "same": "does-not-measure-both"
+      },
+      "w": "n07"
+     },
+     {
+      "t": "First: 268 and 315. Second: 690 and 653.",
+      "g": "second",
+      "e": {
+       "first": "does-not-measure-both",
+       "same": "does-not-measure-both"
+      },
+      "w": "n08"
+     },
+     {
+      "t": "First: 359 and 330. Second: 235 and 206.",
+      "g": "same",
+      "e": {
+       "first": "does-not-measure-both",
+       "second": "does-not-measure-both"
+      },
+      "w": "n09"
+     },
+     {
+      "t": "First: 500 and 476. Second: 609 and 645.",
+      "g": "first",
+      "e": {
+       "second": "goes-by-the-same-first-digit",
+       "same": "does-not-measure-both"
+      },
+      "w": "n10"
+     },
+     {
+      "t": "First: 244 and 198. Second: 150 and 180.",
+      "g": "second",
+      "e": {
+       "first": "does-not-measure-both",
+       "same": "does-not-measure-both"
+      },
+      "w": "n11"
+     },
+     {
+      "t": "First: 763 and 799. Second: 887 and 923.",
+      "g": "same",
+      "e": {
+       "first": "goes-by-the-same-first-digit",
+       "second": "does-not-measure-both"
+      },
+      "w": "n12"
+     },
+     {
+      "t": "First: 889 and 896. Second: 405 and 368.",
+      "g": "first",
+      "e": {
+       "second": "does-not-measure-both",
+       "same": "does-not-measure-both"
+      },
+      "w": "n13"
+     },
+     {
+      "t": "First: 932 and 886. Second: 879 and 859.",
+      "g": "second",
+      "e": {
+       "first": "does-not-measure-both",
+       "same": "does-not-measure-both"
+      },
+      "w": "n14"
+     },
+     {
+      "t": "First: 289 and 310. Second: 467 and 446.",
+      "g": "same",
+      "e": {
+       "first": "does-not-measure-both",
+       "second": "goes-by-the-same-first-digit"
+      },
+      "w": "n15"
+     },
+     {
+      "t": "First: 319 and 283. Second: 778 and 732.",
+      "g": "first",
+      "e": {
+       "second": "goes-by-the-same-first-digit",
+       "same": "does-not-measure-both"
+      },
+      "w": "n16"
+     },
+     {
+      "t": "First: 248 and 225. Second: 901 and 892.",
+      "g": "second",
+      "e": {
+       "first": "goes-by-the-same-first-digit",
+       "same": "does-not-measure-both"
+      },
+      "w": "n17"
+     },
+     {
+      "t": "First: 567 and 550. Second: 589 and 606.",
+      "g": "same",
+      "e": {
+       "first": "goes-by-the-same-first-digit",
+       "second": "does-not-measure-both"
+      },
+      "w": "n18"
+     },
+     {
+      "t": "First: 768 and 800. Second: 179 and 117.",
+      "g": "first",
+      "e": {
+       "second": "goes-by-the-same-first-digit",
+       "same": "does-not-measure-both"
+      },
+      "w": "n19"
+     },
+     {
+      "t": "First: 207 and 175. Second: 344 and 355.",
+      "g": "second",
+      "e": {
+       "first": "does-not-measure-both",
+       "same": "does-not-measure-both"
+      },
+      "w": "n20"
+     },
+     {
+      "t": "First: 269 and 249. Second: 183 and 203.",
+      "g": "same",
+      "e": {
+       "first": "goes-by-the-same-first-digit",
+       "second": "does-not-measure-both"
+      },
+      "w": "n21"
+     },
+     {
+      "t": "First: 151 and 129. Second: 523 and 491.",
+      "g": "first",
+      "e": {
+       "second": "does-not-measure-both",
+       "same": "does-not-measure-both"
+      },
+      "w": "n22"
+     },
+     {
+      "t": "First: 460 and 511. Second: 939 and 965.",
+      "g": "second",
+      "e": {
+       "first": "does-not-measure-both",
+       "same": "does-not-measure-both"
+      },
+      "w": "n23"
+     },
+     {
+      "t": "First: 148 and 162. Second: 188 and 202.",
+      "g": "same",
+      "e": {
+       "first": "goes-by-the-same-first-digit",
+       "second": "does-not-measure-both"
+      },
+      "w": "n24"
+     },
+     {
+      "t": "First: 658 and 671. Second: 171 and 204.",
+      "g": "first",
+      "e": {
+       "second": "does-not-measure-both",
+       "same": "does-not-measure-both"
+      },
+      "w": "n25"
+     },
+     {
+      "t": "First: 167 and 139. Second: 407 and 395.",
+      "g": "second",
+      "e": {
+       "first": "goes-by-the-same-first-digit",
+       "same": "does-not-measure-both"
+      },
+      "w": "n26"
+     },
+     {
+      "t": "First: 287 and 307. Second: 492 and 512.",
+      "g": "same",
+      "e": {
+       "first": "does-not-measure-both",
+       "second": "does-not-measure-both"
+      },
+      "w": "n27"
+     },
+     {
+      "t": "First: 802 and 826. Second: 464 and 518.",
+      "g": "first",
+      "e": {
+       "second": "does-not-measure-both",
+       "same": "does-not-measure-both"
+      },
+      "w": "n28"
+     },
+     {
+      "t": "First: 584 and 618. Second: 905 and 891.",
+      "g": "second",
+      "e": {
+       "first": "does-not-measure-both",
+       "same": "does-not-measure-both"
+      },
+      "w": "n29"
+     },
+     {
+      "t": "First: 327 and 320. Second: 926 and 933.",
+      "g": "same",
+      "e": {
+       "first": "does-not-measure-both",
+       "second": "does-not-measure-both"
+      },
+      "w": "n30"
+     },
+     {
+      "t": "First: 885 and 912. Second: 831 and 888.",
+      "g": "first",
+      "e": {
+       "second": "goes-by-the-same-first-digit",
+       "same": "does-not-measure-both"
+      },
+      "w": "n31"
+     },
+     {
+      "t": "First: 362 and 321. Second: 960 and 929.",
+      "g": "second",
+      "e": {
+       "first": "does-not-measure-both",
+       "same": "does-not-measure-both"
+      },
+      "w": "n32"
+     },
+     {
+      "t": "First: 491 and 506. Second: 913 and 898.",
+      "g": "same",
+      "e": {
+       "first": "does-not-measure-both",
+       "second": "does-not-measure-both"
+      },
+      "w": "n33"
+     },
+     {
+      "t": "First: 299 and 319. Second: 897 and 856.",
+      "g": "first",
+      "e": {
+       "second": "goes-by-the-same-first-digit",
+       "same": "does-not-measure-both"
+      },
+      "w": "n34"
+     },
+     {
+      "t": "First: 540 and 561. Second: 791 and 801.",
+      "g": "second",
+      "e": {
+       "first": "goes-by-the-same-first-digit",
+       "same": "does-not-measure-both"
+      },
+      "w": "n35"
+     },
+     {
+      "t": "First: 388 and 416. Second: 355 and 327.",
+      "g": "same",
+      "e": {
+       "first": "does-not-measure-both",
+       "second": "goes-by-the-same-first-digit"
+      },
+      "w": "n36"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "right-answer-poor-reason",
+   "can": "reason",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "637 is more than 624, because 7 is more than 4",
+      "v": "the answer is right, the reason is not: it looks at the ones, and the tens settle it",
+      "p": "631 and 624",
+      "x": "here the same reason would choose 624, and that is wrong: 3 tens are more than 2 tens"
+     },
+     {
+      "s": "482 is more than 479, because 82 is more than 79",
+      "v": "right, and the reason is good here: both have 4 hundreds, so the rest settles it",
+      "p": "582 and 679",
+      "x": "here 82 against 79 would choose 582, and that is wrong: look at the hundreds first"
+     },
+     {
+      "s": "751 is more than 640, because its digits add up to more",
+      "v": "the answer is right, the reason is not: 13 and 10 say nothing about size",
+      "p": "700 and 189",
+      "x": "the digits of 189 add up to 18, those of 700 only to 7, and still 700 is more"
+     },
+     {
+      "s": "910 is more than 899, because 9 hundreds are more than 8 hundreds",
+      "v": "right, and the reason is always good when the hundreds differ",
+      "p": "900 and 899",
+      "x": "it works here too: 99 never makes up for a hundred"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write what Kim says: {s}",
+   "ask": "ask: is the answer right? | then: is the reason good? | try the same reason on {p} | answer: {v} | {x}",
+   "watch": [
+    {
+     "see": "says it is right and stops",
+     "means": "may look at the answer only",
+     "next": "say: now the reason; would it also work for {p}?"
+    },
+    {
+     "see": "says all of it is wrong because the reason is odd",
+     "means": "may not keep answer and reason apart",
+     "next": "ask: which of the two numbers is really more?"
+    },
+    {
+     "see": "finds two other numbers of their own to test it",
+     "means": "may see how a reason is tested",
+     "next": "ask: can you find two where it goes wrong?"
+    },
+    {
+     "see": "explains with hundreds, tens and ones",
+     "means": "may use the places",
+     "next": "let your child make up a poor reason that gives a right answer"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "sorted-like-words",
+   "can": "rule",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "100, 12, 120, 2, 35",
+      "r": "2, 12, 35, 100, 120",
+      "z": "all numbers that begin with 1 come first",
+      "n": "3",
+      "p": "between 2 and 35"
+     },
+     {
+      "c": "41, 415, 500, 9, 98",
+      "r": "9, 41, 98, 415, 500",
+      "z": "all numbers that begin with 4 come first",
+      "n": "45",
+      "p": "between 415 and 500"
+     },
+     {
+      "c": "305, 612, 63, 7, 70",
+      "r": "7, 63, 70, 305, 612",
+      "z": "the one that begins with 3 comes first",
+      "n": "8",
+      "p": "after 70"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "tell: a computer sorted these numbers from the front, digit by digit, the way we sort words: {c}",
+   "ask": "ask: what do you find odd? what rule did the computer follow? | your child puts them in order by size | then: where would the computer put {n}? | ask: why is the rule good for words and bad for numbers? | answer: by size: {r} | the computer: {z}, whatever the length | {n} would come {p} | for numbers, first look how many digits there are",
+   "watch": [
+    {
+     "see": "says the computer mixed them up",
+     "means": "may not look for the rule",
+     "next": "cover all but the first digit of each number: what do you see?"
+    },
+    {
+     "see": "names the rule and can add one more number",
+     "means": "has understood it",
+     "next": "ask: what would the computer do with 1,000?"
+    },
+    {
+     "see": "orders by size at once",
+     "means": "right; now the rule",
+     "next": "ask: how did the computer think?"
+    },
+    {
+     "see": "says 100 comes before 12 because it has zeros",
+     "means": "may not know what the zeros hold",
+     "next": "ask: how many tens are in 100?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the signs < and > with two and three digits": "comparing-two-digit-numbers-2nd-grade and place-value-three-digits-3rd",
+  "numbers above a thousand": "comparing-ordering-whole-numbers",
+  "which place settles it; hidden digits; the three-box game": "comparing-three-digit-numbers",
+  "three numbers in order": "comparing-ordering-three-digit-numbers-2nd"
+ },
+ "sources": [
+  "https://milestoneteachers.com/misconceptions/place-value/"
+ ]
+}

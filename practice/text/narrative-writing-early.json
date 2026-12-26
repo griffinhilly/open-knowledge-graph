@@ -1,0 +1,169 @@
+{
+ "title": "Writing stories",
+ "intro": "Your child is learning to tell what happened, to somebody, in an order a reader can follow. A story may be true or made up, and saying, signing, drawing or typing it all count.",
+ "errors": {
+  "trouble-for-opening": {
+   "means": "Both come early in a story.",
+   "next": "Ask, \"Has anything gone wrong yet?\""
+  },
+  "trouble-for-ending": {
+   "means": "Your child may go by how exciting it is.",
+   "next": "Ask, \"Is it settled, or does it still need an answer?\""
+  },
+  "opening-for-ending": {
+   "means": "The first and the last part are both calm.",
+   "next": "Ask, \"Do we meet somebody here, or do we leave them?\""
+  },
+  "ends-too-soon": {
+   "means": "Your child may want it to turn out well quickly.",
+   "next": "Ask, \"How did they manage that?\" Somebody has to do something first."
+  },
+  "nothing-to-do-with-it": {
+   "means": "Your child may be happy with any next sentence.",
+   "next": "Say both sentences with \"so\" between them."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have mixed up which end to start from.",
+   "next": "Read the question again and ask, \"Which one comes first?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may not have compared each pair.",
+   "next": "Take two at a time and ask, \"Which of these comes first?\""
+  }
+ },
+ "tasks": {
+  "opening-trouble-or-ending": {
+   "title": "Opening, trouble or ending?",
+   "about": "This checks whether your child can tell the opening, the trouble and the ending of a story apart."
+  },
+  "what-happened-when": {
+   "title": "What happened when?",
+   "about": "This checks whether your child can put events into the order in which they must have happened."
+  },
+  "what-grows-out-of-it": {
+   "title": "What comes next?",
+   "about": "This checks whether your child can find the sentence that grows out of the trouble."
+  },
+  "three-sheets-one-story": {
+   "title": "Three sheets, one story",
+   "materials": "Three sheets and a pencil.",
+   "setup": "Here is one idea to begin with: {who}; {trouble}. Your child may take quite another one, made up or true.",
+   "say": "\"Sheet one: who is it, and where? Sheet two: what is the trouble, and what do they do about it? One try or two. Sheet three: how does it turn out?\" Your child draws, tells, signs, types or writes. You may write down what your child says, word for word. Your child reads or shows it to somebody. Nobody corrects spelling today.",
+   "watch": [
+    {
+     "see": "Starts with a lot of talk about the place.",
+     "means": "Your child may still be looking for the trouble.",
+     "next": "Ask, \"And what does it want? What stands in the way?\""
+    },
+    {
+     "see": "Ends it after two sentences.",
+     "means": "It may be done. Short stories count.",
+     "next": "Ask, \"What was the hardest moment? Would you like to stay there a little longer?\""
+    },
+    {
+     "see": "Takes a story from a film or a book.",
+     "means": "That is a usual way to begin.",
+     "next": "Ask, \"What is different in yours?\""
+    },
+    {
+     "see": "Tells about something sad or hard from real life.",
+     "means": "Your child may have chosen it.",
+     "next": "Listen, and do not ask for more than your child wants to tell. The paper belongs to your child."
+    }
+   ]
+  },
+  "where-did-you-get-lost": {
+   "title": "Where did you get lost?",
+   "materials": "Paper and pencil. A story that your child has made, if there is one.",
+   "setup": "Read this aloud, twice: \"{text}\"",
+   "say": "Ask, \"What did you see in your head? Where did you get lost?\" For you, some holes: {hole} Your child mends it with as few words as possible. Then do the same with your child's own story, if your child wants to. Say only what you saw and where you got lost, never good or bad. Your child decides what to change.",
+   "watch": [
+    {
+     "see": "Adds a name and a reason.",
+     "means": "Your child is thinking of somebody who was not there.",
+     "next": "Ask, \"Which one word helped most?\""
+    },
+    {
+     "see": "Fills in the hole without noticing it, such as \"Well, the dog ate it.\"",
+     "means": "Readers do that all the time.",
+     "next": "Ask, \"Which words made you think so? Is it fair to leave that to the reader?\""
+    },
+    {
+     "see": "Tells everything, from breakfast on.",
+     "means": "Your child may be afraid that something is missing.",
+     "next": "Ask, \"Which sentence could go, and the story would still work?\""
+    },
+    {
+     "see": "Does not want to change their own story.",
+     "means": "It is theirs.",
+     "next": "Mend only the one on this card."
+    }
+   ],
+   "values": {
+    "who is he, who is she, and what is it? how did it come onto the roof?": "Who is he, who is she, and what is it? How did it come onto the roof?",
+    "how did she get there, and in time? is she on the ship or on land?": "How did she get there, and in time? Is she on the ship or on land?",
+    "what happened to the cake? the dog is a hint; a reader may like to guess, but it must be possible": "What happened to the cake? The dog is a hint. A reader may like to guess, but it must be possible."
+   }
+  }
+ },
+ "lines": {
+  "part": "Where in a story does this sentence most likely belong? Tap one. Then tap the check mark.",
+  "part.o": "We meet somebody or a place, and nothing has gone wrong yet.",
+  "part.t": "Something goes wrong or stands in the way, and we want to know what they will do.",
+  "part.c": "It is settled. It tells how things are now that it is over.",
+  "kite": "Here is a story about a kite. Put its sentences in the order in which it must have happened. Tap them in order. Then tap the check mark.",
+  "kite.why": "She needs paper to build it. It must fly before the wind can take it, and he can find it only after that.",
+  "letter": "Here is a story about a letter. Put its sentences in the order in which it must have happened. Tap them in order. Then tap the check mark.",
+  "letter.why": "A letter is written, closed, carried, opened and read.",
+  "soup": "Here is a story about soup. Put its sentences in the order in which it must have happened. Tap them in order. Then tap the check mark.",
+  "soup.why": "The carrots grow in the ground, are washed, cut and cooked, and then eaten.",
+  "snow": "Here is a story about a snowman. Put its sentences in the order in which it must have happened. Tap them in order. Then tap the check mark.",
+  "snow.why": "It needs snow, a body and then a face. The sun ends it.",
+  "chick": "Here is a story about a hen. Put its sentences in the order in which it must have happened. Tap them in order. Then tap the check mark.",
+  "chick.why": "An egg is laid, cracks and lets the chick out. It dries, and only a grown hen lays eggs.",
+  "book": "Here is a story about a library book. Put its sentences in the order in which it must have happened. Tap them in order. Then tap the check mark.",
+  "book.why": "It must be borrowed before it can be left, left before it is found, and found before it goes back.",
+  "noise": "Here is a story about a noise. Put its sentences in the order in which it must have happened. Tap them in order. Then tap the check mark.",
+  "noise.why": "He must sleep before he can wake, and the pot is found only when they look.",
+  "robot": "Here is a story about a cardboard robot. Put its sentences in the order in which it must have happened. Tap them in order. Then tap the check mark.",
+  "robot.why": "First a plan, then a body, then paint on the body, then the show and the prize.",
+  "seed": "Here is a story about a sunflower. Put its sentences in the order in which it must have happened. Tap them in order. Then tap the check mark.",
+  "seed.why": "The seed sprouts, the plant grows and flowers, and only then has seeds to eat.",
+  "grow.bridge": "Here is a trouble. Which sentence comes next, so that one thing leads to the other? Tap one. Then tap the check mark.",
+  "grow.bridge.why": "She does something about the broken bridge. How the doctor got across must still be told.",
+  "grow.box": "Here is a trouble. Which sentence comes next, so that one thing leads to the other? Tap one. Then tap the check mark.",
+  "grow.box.why": "He tries to find out more. How it was opened is still missing.",
+  "grow.light": "Here is a trouble. Which sentence comes next, so that one thing leads to the other? Tap one. Then tap the check mark.",
+  "grow.light.why": "The dark makes him do it.",
+  "grow.goat": "Here is a trouble. Which sentence comes next, so that one thing leads to the other? Tap one. Then tap the check mark.",
+  "grow.goat.why": "Without a map they have to find another way.",
+  "grow.dough": "Here is a trouble. Which sentence comes next, so that one thing leads to the other? Tap one. Then tap the check mark.",
+  "grow.dough.why": "He must do something with all that dough first.",
+  "grow.hat": "Here is a trouble. Which sentence comes next, so that one thing leads to the other? Tap one. Then tap the check mark.",
+  "grow.hat.why": "He goes after it. That is the story.",
+  "grow.bus": "Here is a trouble. Which sentence comes next, so that one thing leads to the other? Tap one. Then tap the check mark.",
+  "grow.bus.why": "She tries to catch up.",
+  "grow.clock": "Here is a trouble. Which sentence comes next, so that one thing leads to the other? Tap one. Then tap the check mark.",
+  "grow.clock.why": "She looks for the thief. We want to know how.",
+  "grow.bear": "Here is a trouble. Which sentence comes next, so that one thing leads to the other? Tap one. Then tap the check mark.",
+  "grow.bear.why": "He tries something because they run away.",
+  "grow.robot": "Here is a trouble. Which sentence comes next, so that one thing leads to the other? Tap one. Then tap the check mark.",
+  "grow.robot.why": "It starts to mend its mistake.",
+  "grow.song": "Here is a trouble. Which sentence comes next, so that one thing leads to the other? Tap one. Then tap the check mark.",
+  "grow.song.why": "With no voice she finds another way.",
+  "grow.boots": "Here is a trouble. Which sentence comes next, so that one thing leads to the other? Tap one. Then tap the check mark.",
+  "grow.boots.why": "Lou follows a trace to find the other one.",
+  "grow.cake": "Here is a trouble. Which sentence comes next, so that one thing leads to the other? Tap one. Then tap the check mark.",
+  "grow.cake.why": "He does something to get it back. How it ends is still open.",
+  "grow.bell": "Here is a trouble. Which sentence comes next, so that one thing leads to the other? Tap one. Then tap the check mark.",
+  "grow.bell.why": "Without a bell she needs another sound.",
+  "grow.signs": "Here is a trouble. Which sentence comes next, so that one thing leads to the other? Tap one. Then tap the check mark.",
+  "grow.signs.why": "Without the numbers he needs another way to find the right doors.",
+  "grow.blue": "Here is a trouble. Which sentence comes next, so that one thing leads to the other? Tap one. Then tap the check mark.",
+  "grow.blue.why": "Because the blue is gone she has a new idea.",
+  "grow.frogs": "Here is a trouble. Which sentence comes next, so that one thing leads to the other? Tap one. Then tap the check mark.",
+  "grow.frogs.why": "They do something with the hiccups.",
+  "grow.giant": "Here is a trouble. Which sentence comes next, so that one thing leads to the other? Tap one. Then tap the check mark.",
+  "grow.giant.why": "He looks for another way to be together."
+ }
+}

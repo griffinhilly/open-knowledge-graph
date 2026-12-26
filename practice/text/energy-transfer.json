@@ -1,0 +1,191 @@
+{
+ "title": "Energy transfer",
+ "intro": "Your child is learning that energy goes from one thing to another, so the giver has less after it and the taker more.",
+ "errors": {
+  "other-guess": {
+   "means": "This may be a guess, or a word that is new to your child.",
+   "next": "Ask, \"Which words in the story helped you?\""
+  },
+  "from-nowhere": {
+   "means": "The giver may be out of sight, so your child may think the energy just appears.",
+   "next": "Ask, \"What was moving, warm or shining before?\""
+  },
+  "gone-for-good": {
+   "means": "The motion has stopped, and your child may think the energy is used up.",
+   "next": "Rub your hands and ask, \"Where does the motion go?\""
+  },
+  "must-touch": {
+   "means": "Pushes are the best known way, so your child may think things must touch.",
+   "next": "Ask, \"How does the warmth of the Sun get here?\""
+  },
+  "turned-round": {
+   "means": "Your child may be looking at the thing talked about first and swapping giver and taker.",
+   "next": "Ask, \"Who has less of it afterwards?\""
+  },
+  "cold-moves": {
+   "means": "We say the cold comes in, and your child may think cold moves.",
+   "next": "Ask, \"What does the warm thing lose?\""
+  },
+  "blanket-heats": {
+   "means": "A blanket feels warm, so your child may take it for a source of warmth.",
+   "next": "Put a thermometer under an empty blanket."
+  },
+  "mixes-ways": {
+   "means": "Often several ways work at once, and your child may have named another than the main one.",
+   "next": "Ask, \"Did they touch? Did you see light? Did something shake?\""
+  }
+ },
+ "tasks": {
+  "how-does-it-get-there": {
+   "title": "How does it get there?",
+   "about": "This checks whether your child can name the main way in which energy goes across."
+  },
+  "follow-the-energy": {
+   "title": "Follow the energy",
+   "about": "This checks whether your child can say where energy came from and where it went."
+  },
+  "coins-in-a-row": {
+   "title": "Coins in a row",
+   "materials": "You need 7 equal coins (big ones such as quarters), a smooth table and a ruler to lay beside the row as a rail.",
+   "setup": "Five coins lie in a straight row and touch each other. Fingers stay off the row.",
+   "say": "Say, \"I flick one coin against this end. What will happen at the other end?\" Flick gently along the table: one coin slides off. Now say, \"{twist} What will happen? Bet first.\" Usual result: {r}. Ask, \"Did my coin run through the row? What did?\" Energy: each coin pushed the next one. Ask, \"Where is the energy when all the coins lie still again?\" In a little warmth and sound.",
+   "watch": [
+    {
+     "see": "Says the push went through, not the coin.",
+     "means": "Your child has the idea.",
+     "next": "Ask, \"Where was the energy before my finger moved?\""
+    },
+    {
+     "see": "Bets that the whole row slides.",
+     "means": "It feels likely.",
+     "next": "Look again, slowly, and watch only the middle coin."
+    },
+    {
+     "see": "Sees that it does not work.",
+     "means": "There is a gap, or the row is crooked.",
+     "next": "Push the row together along the ruler."
+    },
+    {
+     "see": "Says the energy is gone.",
+     "means": "Nothing moves any more.",
+     "next": "Ask, \"Did you hear it?\" Rub a coin fast on cloth and ask, \"What do you feel?\""
+    }
+   ],
+   "safety": "A swallowed coin, or maybe swallowed: call a doctor at once, also when your child seems fine. Trouble breathing: 911. Coins are a choking risk for a child under 3 or one who mouths things, so count them before and after. Flick along the table, low and gently, so that no coin flies at a face."
+  },
+  "where-did-the-bounce-go": {
+   "title": "Where did the bounce go?",
+   "materials": "You need a soft ball as big as a fist or bigger, {floors}, and a wall with marks every 10 centimeters on paper tape.",
+   "setup": "You let the ball drop from 100 centimeters with no push. Your child kneels a step away and reads the bounce.",
+   "say": "Ask first, \"Will it come back to 100?\" Drop it three times on each floor and write down the middle number. Usual result: {r}. It never comes back to 100. Ask, \"Some energy is missing in the bounce. Where did it go? Listen!\" Into sound, and into warming ball and floor a little. Ask, \"Which floor took the most? How can you tell?\"",
+   "watch": [
+    {
+     "see": "Says it went into the floor or into the sound.",
+     "means": "Your child is following the energy.",
+     "next": "Ask, \"What would the floor feel, if it could?\""
+    },
+    {
+     "see": "Says it is used up.",
+     "means": "That is the usual word.",
+     "next": "Say, \"Tell me without that word: where is it?\""
+    },
+    {
+     "see": "Sees the numbers jump about.",
+     "means": "A bounce is fast.",
+     "next": "Film it, or let the ball drop ten times."
+    },
+    {
+     "see": "Pushes the ball down.",
+     "means": "Your child wants to see it go higher.",
+     "next": "Ask, \"Who gave it more energy now?\""
+    }
+   ],
+   "safety": "Drop, never throw. Keep the ball away from a stove, a glass or a lamp. Clear the floor, and no climbing on chairs."
+  },
+  "back-to-the-sun": {
+   "title": "Back to the Sun",
+   "materials": "You need paper and a pencil.",
+   "setup": "Write at the right edge of the paper: {end}.",
+   "say": "Ask, \"Where did this energy come from? And before that?\" Your child draws a box for each step and an arrow from giver to taker. Go on until you reach the Sun, or something that you cannot follow. One good way back: {way}. Ask, \"At which arrow does some warmth leak out?\" At nearly every one. Ask, \"Could we start from nothing?\"",
+   "watch": [
+    {
+     "see": "Asks without prompting what came before that.",
+     "means": "Your child has the main idea.",
+     "next": "Ask for a second way back that is just as true."
+    },
+    {
+     "see": "Stops at the outlet or the battery.",
+     "means": "That is where we get it.",
+     "next": "Ask, \"How did it get in there?\""
+    },
+    {
+     "see": "Draws the arrows the wrong way.",
+     "means": "Your child starts from the thing named last.",
+     "next": "Ask, \"Who has less afterwards?\" The arrow starts there."
+    },
+    {
+     "see": "Does not know how a power plant works.",
+     "means": "That is fair.",
+     "next": "Say, \"Some burn gas or coal, some use wind, water, sunlight or uranium.\""
+    }
+   ],
+   "safety": "This is drawing only."
+  }
+ },
+ "lines": {
+  "way": "How does most of the energy get across here? Tap one. Then tap the check mark.",
+  "way.p": "Something that moves pushes or hits another thing.",
+  "way.l": "Rays carry it, and nothing has to touch.",
+  "way.s": "Something shakes, and the shaking runs on through the air or a wall.",
+  "way.w": "A warm thing touches a cooler one, and warmth goes over.",
+  "way.r1": "The warm air goes up. What reaches your face from the side comes by rays.",
+  "fol.ball": "Why is it slow? Tap one. Then tap the check mark.",
+  "fol.ball.why": "What the second ball has got, the first one has lost.",
+  "fol.stop": "Where is its energy now? Tap one. Then tap the check mark.",
+  "fol.stop.why": "Rubbing turned the motion into a little warmth, too little to feel.",
+  "fol.bounce": "Why? Tap one. Then tap the check mark.",
+  "fol.bounce.why": "You even hear part of it: the thud.",
+  "fol.blanket": "Where did the warmth come from? Tap one. Then tap the check mark.",
+  "fol.blanket.why": "You are the heater. The blanket slows the warmth on its way out.",
+  "fol.ice": "What moves? Tap one. Then tap the check mark.",
+  "fol.ice.why": "The juice loses energy, the ice gets it and melts.",
+  "fol.sun": "How can the Sun warm your skin? Tap one. Then tap the check mark.",
+  "fol.sun.why": "Light needs nothing to travel in.",
+  "fol.moon": "What does a second astronaut hear through the space between them? Tap one. Then tap the check mark.",
+  "fol.moon.why": "Sound needs something to run through, and there is no air.",
+  "fol.swing": "Where did the energy come from first? Tap one. Then tap the check mark.",
+  "fol.swing.why": "Food, muscles, push, swing: energy can be followed back.",
+  "fol.row": "What went through the row? Tap one. Then tap the check mark.",
+  "fol.row.why": "Each coin pushed the next. The middle ones hardly moved.",
+  "fol.door": "How would a scientist put it? Tap one. Then tap the check mark.",
+  "fol.door.why": "Warm air goes out and cooler air comes in. The room loses energy.",
+  "fol.hands": "Where does the warmth come from? Tap one. Then tap the check mark.",
+  "fol.hands.why": "Motion turns into warmth where things rub.",
+  "fol.lamp": "What does it give away? Tap one. Then tap the check mark.",
+  "fol.lamp.why": "It gets electrical energy and passes it on in two ways.",
+  "fol.giver": "Who gave energy, who got it? Tap one. Then tap the check mark.",
+  "fol.giver.why": "The one that is cooler afterwards has given.",
+  "fol.perpetual": "What do you think? Tap one. Then tap the check mark.",
+  "fol.perpetual.why": "Rubbing takes some of its energy at each round. Look for a hidden battery.",
+  "fol.same": "Which one gives the sand more energy? Tap one. Then tap the check mark.",
+  "fol.same.why": "At the same speed the heavier one carries more energy.",
+  "fol.stone": "How did energy get to the warm stone? Tap one. Then tap the check mark.",
+  "fol.stone.why": "Rays from the Sun carry energy through empty space.",
+  "fol.strip": "Why does it tremble? Tap one. Then tap the check mark.",
+  "fol.strip.why": "The speaker shakes the air, and the air shakes the strip.",
+  "fol.jacket": "What does it show in the morning? Tap one. Then tap the check mark.",
+  "fol.jacket.why": "A jacket gives no warmth. It only slows the warmth of a body.",
+  "fol.brake": "Where did the energy of motion go? Tap one. Then tap the check mark.",
+  "fol.brake.why": "Rubbing turns motion into warmth.",
+  "fol.pins": "Why is it slower now? Tap one. Then tap the check mark.",
+  "fol.pins.why": "The one that gives has less afterwards.",
+  "fol.snow": "Who gave energy, and who got it? Tap one. Then tap the check mark.",
+  "fol.snow.why": "Warmth goes from the warm hands into the snow.",
+  "fol.toy": "What will make it roll again? Tap one. Then tap the check mark.",
+  "fol.toy.why": "New energy must come from somewhere, here from a hand.",
+  "fol.wind": "Where does the energy of the light come from? Tap one. Then tap the check mark.",
+  "fol.wind.why": "Wind, wheel, wire, lamp: the energy can be followed back.",
+  "fol.table": "How did the energy go? Tap one. Then tap the check mark.",
+  "fol.table.why": "Warmth goes from the warmer thing into the cooler one."
+ }
+}

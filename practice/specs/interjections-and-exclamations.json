@@ -1,0 +1,980 @@
+{
+ "topic": "interjections-and-exclamations",
+ "understand": {
+  "inter": "an interjection is a word or a small group that shows a feeling or a reaction and stands outside the sentence: wow, ouch, oh dear",
+  "excl": "a sentence said with strong feeling ends with an exclamation point: We won! It needs no interjection",
+  "both": "they often come together: Wow, we won!",
+  "mark": "a strong one can stand alone with an exclamation point: Ouch! A mild one takes a comma: Oh, I see. The writer chooses",
+  "lang": "other languages have other words for the same feeling, and families have their own",
+  "use": "good in stories, talk and messages; rare in reports; too many lose their force"
+ },
+ "can": {
+  "parts": {
+   "claim": "recognize",
+   "does": "tells an interjection, a strong sentence and both together apart"
+  },
+  "fit": {
+   "claim": "recognize",
+   "does": "chooses the interjection that fits what happens"
+  },
+  "loud": {
+   "claim": "produce",
+   "does": "writes one word calm and loud, with the mark that fits"
+  },
+  "comic": {
+   "claim": "transfer",
+   "does": "gives a comic its feelings with few words"
+  }
+ },
+ "errors": {
+  "short-means-interjection": {
+   "looks": "calls a short sentence an interjection",
+   "suggests": "may go by length or by the mark",
+   "next": "ask: who does what? if there is an answer, it is a sentence"
+  },
+  "overlooks-the-interjection": {
+   "looks": "does not see the feeling word beside the sentence",
+   "suggests": "it is small, and the sentence is long",
+   "next": "lift the small word out: does the rest still work?"
+  },
+  "adds-an-interjection": {
+   "looks": "finds an interjection where there is none",
+   "suggests": "may think that strong feeling needs one",
+   "next": "ask: which word could you lift out?"
+  },
+  "other-feeling": {
+   "looks": "takes a word for another feeling",
+   "suggests": "may use the word in another way at home",
+   "next": "ask: what would you say? where I heard it, it is mostly for ..."
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "feeling-word-or-sentence",
+   "can": "parts",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "parts",
+    "groups": {
+     "i": "only interjections",
+     "s": "a sentence, no interjection",
+     "b": "an interjection and a sentence"
+    },
+    "items": [
+     {
+      "t": "Oh, wow!",
+      "g": "i",
+      "e": {
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "Ouch!",
+      "g": "i",
+      "e": {
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "Oh dear, oh dear!",
+      "g": "i",
+      "e": {
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "Hip, hip, hooray!",
+      "g": "i",
+      "e": {
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "Yuck!",
+      "g": "i",
+      "e": {
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "Phew!",
+      "g": "i",
+      "e": {
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "Oops!",
+      "g": "i",
+      "e": {
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "Uh-oh!",
+      "g": "i",
+      "e": {
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "Aha!",
+      "g": "i",
+      "e": {
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "Well, well, well!",
+      "g": "i",
+      "e": {
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "Ugh!",
+      "g": "i",
+      "e": {
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "Yay!",
+      "g": "i",
+      "e": {
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "Oh no!",
+      "g": "i",
+      "e": {
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "Brr!",
+      "g": "i",
+      "e": {
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "Oh, wow, yay, hooray!",
+      "g": "i",
+      "e": {
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "Ha, ha, ha, ha, ha!",
+      "g": "i",
+      "e": {
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "We won!",
+      "g": "s",
+      "e": {
+       "i": "short-means-interjection",
+       "b": "adds-an-interjection"
+      }
+     },
+     {
+      "t": "Run!",
+      "g": "s",
+      "e": {
+       "i": "short-means-interjection",
+       "b": "adds-an-interjection"
+      }
+     },
+     {
+      "t": "It works!",
+      "g": "s",
+      "e": {
+       "i": "short-means-interjection",
+       "b": "adds-an-interjection"
+      }
+     },
+     {
+      "t": "Stop!",
+      "g": "s",
+      "e": {
+       "i": "short-means-interjection",
+       "b": "adds-an-interjection"
+      }
+     },
+     {
+      "t": "I did it!",
+      "g": "s",
+      "e": {
+       "i": "short-means-interjection",
+       "b": "adds-an-interjection"
+      }
+     },
+     {
+      "t": "That hurts!",
+      "g": "s",
+      "e": {
+       "i": "short-means-interjection",
+       "b": "adds-an-interjection"
+      }
+     },
+     {
+      "t": "You came!",
+      "g": "s",
+      "e": {
+       "i": "short-means-interjection",
+       "b": "adds-an-interjection"
+      }
+     },
+     {
+      "t": "What a big fish that is!",
+      "g": "s",
+      "e": {
+       "i": "short-means-interjection",
+       "b": "adds-an-interjection"
+      }
+     },
+     {
+      "t": "The soup is boiling over!",
+      "g": "s",
+      "e": {
+       "i": "short-means-interjection",
+       "b": "adds-an-interjection"
+      }
+     },
+     {
+      "t": "That is awful news!",
+      "g": "s",
+      "e": {
+       "i": "short-means-interjection",
+       "b": "adds-an-interjection"
+      }
+     },
+     {
+      "t": "We are home at last!",
+      "g": "s",
+      "e": {
+       "i": "short-means-interjection",
+       "b": "adds-an-interjection"
+      }
+     },
+     {
+      "t": "I love this song!",
+      "g": "s",
+      "e": {
+       "i": "short-means-interjection",
+       "b": "adds-an-interjection"
+      }
+     },
+     {
+      "t": "The goat is on the roof!",
+      "g": "s",
+      "e": {
+       "i": "short-means-interjection",
+       "b": "adds-an-interjection"
+      }
+     },
+     {
+      "t": "Help me!",
+      "g": "s",
+      "e": {
+       "i": "short-means-interjection",
+       "b": "adds-an-interjection"
+      }
+     },
+     {
+      "t": "Wow, we won!",
+      "g": "b",
+      "e": {
+       "i": "overlooks-the-interjection",
+       "s": "overlooks-the-interjection"
+      }
+     },
+     {
+      "t": "Ouch, that hurts!",
+      "g": "b",
+      "e": {
+       "i": "overlooks-the-interjection",
+       "s": "overlooks-the-interjection"
+      }
+     },
+     {
+      "t": "Oh no, the milk is gone!",
+      "g": "b",
+      "e": {
+       "i": "overlooks-the-interjection",
+       "s": "overlooks-the-interjection"
+      }
+     },
+     {
+      "t": "Hooray, it is snowing!",
+      "g": "b",
+      "e": {
+       "i": "overlooks-the-interjection",
+       "s": "overlooks-the-interjection"
+      }
+     },
+     {
+      "t": "Yuck, this smells old!",
+      "g": "b",
+      "e": {
+       "i": "overlooks-the-interjection",
+       "s": "overlooks-the-interjection"
+      }
+     },
+     {
+      "t": "Phew, that was close!",
+      "g": "b",
+      "e": {
+       "i": "overlooks-the-interjection",
+       "s": "overlooks-the-interjection"
+      }
+     },
+     {
+      "t": "Oops, I dropped it!",
+      "g": "b",
+      "e": {
+       "i": "overlooks-the-interjection",
+       "s": "overlooks-the-interjection"
+      }
+     },
+     {
+      "t": "The bus is here, hooray!",
+      "g": "b",
+      "e": {
+       "i": "overlooks-the-interjection",
+       "s": "overlooks-the-interjection"
+      }
+     },
+     {
+      "t": "Ugh, it rained again!",
+      "g": "b",
+      "e": {
+       "i": "overlooks-the-interjection",
+       "s": "overlooks-the-interjection"
+      }
+     },
+     {
+      "t": "Aha, here it is!",
+      "g": "b",
+      "e": {
+       "i": "overlooks-the-interjection",
+       "s": "overlooks-the-interjection"
+      }
+     },
+     {
+      "t": "We lost, alas!",
+      "g": "b",
+      "e": {
+       "i": "overlooks-the-interjection",
+       "s": "overlooks-the-interjection"
+      }
+     },
+     {
+      "t": "Brr, I am cold!",
+      "g": "b",
+      "e": {
+       "i": "overlooks-the-interjection",
+       "s": "overlooks-the-interjection"
+      }
+     },
+     {
+      "t": "Uh-oh, the door is open!",
+      "g": "b",
+      "e": {
+       "i": "overlooks-the-interjection",
+       "s": "overlooks-the-interjection"
+      }
+     },
+     {
+      "t": "My cake, oh dear, is burnt!",
+      "g": "b",
+      "e": {
+       "i": "overlooks-the-interjection",
+       "s": "overlooks-the-interjection"
+      }
+     },
+     {
+      "t": "Oh, look!",
+      "g": "b",
+      "e": {
+       "i": "overlooks-the-interjection",
+       "s": "overlooks-the-interjection"
+      }
+     },
+     {
+      "t": "Hey, stop!",
+      "g": "b",
+      "e": {
+       "i": "overlooks-the-interjection",
+       "s": "overlooks-the-interjection"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-would-you-cry",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "cry",
+    "groups": {
+     "o": "Ouch!",
+     "y": "Yuck!",
+     "s": "Shh!",
+     "p": "Oops!"
+    },
+    "items": [
+     {
+      "t": "You bump your knee on the table.",
+      "g": "o",
+      "e": {
+       "y": "other-feeling",
+       "s": "other-feeling",
+       "p": "other-feeling"
+      }
+     },
+     {
+      "t": "A thorn pricks your thumb.",
+      "g": "o",
+      "e": {
+       "y": "other-feeling",
+       "s": "other-feeling",
+       "p": "other-feeling"
+      }
+     },
+     {
+      "t": "You step on a toy brick with bare feet.",
+      "g": "o",
+      "e": {
+       "y": "other-feeling",
+       "s": "other-feeling",
+       "p": "other-feeling"
+      }
+     },
+     {
+      "t": "Somebody pulls your hair by accident.",
+      "g": "o",
+      "e": {
+       "y": "other-feeling",
+       "s": "other-feeling",
+       "p": "other-feeling"
+      }
+     },
+     {
+      "t": "You bite your own tongue.",
+      "g": "o",
+      "e": {
+       "y": "other-feeling",
+       "s": "other-feeling",
+       "p": "other-feeling"
+      }
+     },
+     {
+      "t": "The cat scratches your hand.",
+      "g": "o",
+      "e": {
+       "y": "other-feeling",
+       "s": "other-feeling",
+       "p": "other-feeling"
+      }
+     },
+     {
+      "t": "Somebody steps on your toe.",
+      "g": "o",
+      "e": {
+       "y": "other-feeling",
+       "s": "other-feeling",
+       "p": "other-feeling"
+      }
+     },
+     {
+      "t": "An acorn hits you on the head.",
+      "g": "o",
+      "e": {
+       "y": "other-feeling",
+       "s": "other-feeling",
+       "p": "other-feeling"
+      }
+     },
+     {
+      "t": "A drawer pinches your finger.",
+      "g": "o",
+      "e": {
+       "y": "other-feeling",
+       "s": "other-feeling",
+       "p": "other-feeling"
+      }
+     },
+     {
+      "t": "Your new shoe rubs your heel sore.",
+      "g": "o",
+      "e": {
+       "y": "other-feeling",
+       "s": "other-feeling",
+       "p": "other-feeling"
+      }
+     },
+     {
+      "t": "A hard snowball hits your ear.",
+      "g": "o",
+      "e": {
+       "y": "other-feeling",
+       "s": "other-feeling",
+       "p": "other-feeling"
+      }
+     },
+     {
+      "t": "The milk smells sour.",
+      "g": "y",
+      "e": {
+       "o": "other-feeling",
+       "s": "other-feeling",
+       "p": "other-feeling"
+      }
+     },
+     {
+      "t": "There is slime in your boot.",
+      "g": "y",
+      "e": {
+       "o": "other-feeling",
+       "s": "other-feeling",
+       "p": "other-feeling"
+      }
+     },
+     {
+      "t": "You find a hair in your soup.",
+      "g": "y",
+      "e": {
+       "o": "other-feeling",
+       "s": "other-feeling",
+       "p": "other-feeling"
+      }
+     },
+     {
+      "t": "An old wet sock lies in your lunch box.",
+      "g": "y",
+      "e": {
+       "o": "other-feeling",
+       "s": "other-feeling",
+       "p": "other-feeling"
+      }
+     },
+     {
+      "t": "The bread has green fur on it.",
+      "g": "y",
+      "e": {
+       "o": "other-feeling",
+       "s": "other-feeling",
+       "p": "other-feeling"
+      }
+     },
+     {
+      "t": "The trash can smells awful.",
+      "g": "y",
+      "e": {
+       "o": "other-feeling",
+       "s": "other-feeling",
+       "p": "other-feeling"
+      }
+     },
+     {
+      "t": "The pond is full of stinking mud.",
+      "g": "y",
+      "e": {
+       "o": "other-feeling",
+       "s": "other-feeling",
+       "p": "other-feeling"
+      }
+     },
+     {
+      "t": "The dog has licked your plate.",
+      "g": "y",
+      "e": {
+       "o": "other-feeling",
+       "s": "other-feeling",
+       "p": "other-feeling"
+      }
+     },
+     {
+      "t": "You touch old chewing gum under a chair.",
+      "g": "y",
+      "e": {
+       "o": "other-feeling",
+       "s": "other-feeling",
+       "p": "other-feeling"
+      }
+     },
+     {
+      "t": "Your juice tastes like soap.",
+      "g": "y",
+      "e": {
+       "o": "other-feeling",
+       "s": "other-feeling",
+       "p": "other-feeling"
+      }
+     },
+     {
+      "t": "A rotten plum lies in your bag.",
+      "g": "y",
+      "e": {
+       "o": "other-feeling",
+       "s": "other-feeling",
+       "p": "other-feeling"
+      }
+     },
+     {
+      "t": "The baby has just fallen asleep.",
+      "g": "s",
+      "e": {
+       "o": "other-feeling",
+       "y": "other-feeling",
+       "p": "other-feeling"
+      }
+     },
+     {
+      "t": "The film begins, and two people are talking.",
+      "g": "s",
+      "e": {
+       "o": "other-feeling",
+       "y": "other-feeling",
+       "p": "other-feeling"
+      }
+     },
+     {
+      "t": "Grandma is on the phone and cannot hear.",
+      "g": "s",
+      "e": {
+       "o": "other-feeling",
+       "y": "other-feeling",
+       "p": "other-feeling"
+      }
+     },
+     {
+      "t": "You are hiding, and your friend giggles.",
+      "g": "s",
+      "e": {
+       "o": "other-feeling",
+       "y": "other-feeling",
+       "p": "other-feeling"
+      }
+     },
+     {
+      "t": "Friends chatter as the surprise guest comes up the stairs.",
+      "g": "s",
+      "e": {
+       "o": "other-feeling",
+       "y": "other-feeling",
+       "p": "other-feeling"
+      }
+     },
+     {
+      "t": "The choir is about to sing, and people whisper.",
+      "g": "s",
+      "e": {
+       "o": "other-feeling",
+       "y": "other-feeling",
+       "p": "other-feeling"
+      }
+     },
+     {
+      "t": "You hear an owl and want the others to listen.",
+      "g": "s",
+      "e": {
+       "o": "other-feeling",
+       "y": "other-feeling",
+       "p": "other-feeling"
+      }
+     },
+     {
+      "t": "A deer stands near, and your cousin talks loudly.",
+      "g": "s",
+      "e": {
+       "o": "other-feeling",
+       "y": "other-feeling",
+       "p": "other-feeling"
+      }
+     },
+     {
+      "t": "The teacher reads a story, and somebody hums.",
+      "g": "s",
+      "e": {
+       "o": "other-feeling",
+       "y": "other-feeling",
+       "p": "other-feeling"
+      }
+     },
+     {
+      "t": "A friend shouts in the library.",
+      "g": "s",
+      "e": {
+       "o": "other-feeling",
+       "y": "other-feeling",
+       "p": "other-feeling"
+      }
+     },
+     {
+      "t": "The play has begun, and your brother asks for snacks.",
+      "g": "s",
+      "e": {
+       "o": "other-feeling",
+       "y": "other-feeling",
+       "p": "other-feeling"
+      }
+     },
+     {
+      "t": "You spill a little water.",
+      "g": "p",
+      "e": {
+       "o": "other-feeling",
+       "y": "other-feeling",
+       "s": "other-feeling"
+      }
+     },
+     {
+      "t": "You drop your spoon.",
+      "g": "p",
+      "e": {
+       "o": "other-feeling",
+       "y": "other-feeling",
+       "s": "other-feeling"
+      }
+     },
+     {
+      "t": "You put on two different socks.",
+      "g": "p",
+      "e": {
+       "o": "other-feeling",
+       "y": "other-feeling",
+       "s": "other-feeling"
+      }
+     },
+     {
+      "t": "You call your friend by the wrong name.",
+      "g": "p",
+      "e": {
+       "o": "other-feeling",
+       "y": "other-feeling",
+       "s": "other-feeling"
+      }
+     },
+     {
+      "t": "You write the wrong date on the page.",
+      "g": "p",
+      "e": {
+       "o": "other-feeling",
+       "y": "other-feeling",
+       "s": "other-feeling"
+      }
+     },
+     {
+      "t": "You knock over your own tower of blocks.",
+      "g": "p",
+      "e": {
+       "o": "other-feeling",
+       "y": "other-feeling",
+       "s": "other-feeling"
+      }
+     },
+     {
+      "t": "You open the wrong door.",
+      "g": "p",
+      "e": {
+       "o": "other-feeling",
+       "y": "other-feeling",
+       "s": "other-feeling"
+      }
+     },
+     {
+      "t": "You send a message to the wrong person.",
+      "g": "p",
+      "e": {
+       "o": "other-feeling",
+       "y": "other-feeling",
+       "s": "other-feeling"
+      }
+     },
+     {
+      "t": "You have left the gate open.",
+      "g": "p",
+      "e": {
+       "o": "other-feeling",
+       "y": "other-feeling",
+       "s": "other-feeling"
+      }
+     },
+     {
+      "t": "You pour juice next to the glass.",
+      "g": "p",
+      "e": {
+       "o": "other-feeling",
+       "y": "other-feeling",
+       "s": "other-feeling"
+      }
+     },
+     {
+      "t": "You take somebody else's umbrella home.",
+      "g": "p",
+      "e": {
+       "o": "other-feeling",
+       "y": "other-feeling",
+       "s": "other-feeling"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-word-two-marks",
+   "can": "loud",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "oh",
+      "c": "Oh, I see.",
+      "l": "Oh! There is a frog in my shoe!"
+     },
+     {
+      "w": "well",
+      "c": "Well, maybe.",
+      "l": "Well! Look who is here!"
+     },
+     {
+      "w": "hey",
+      "c": "Hey, that is nice.",
+      "l": "Hey! Give me back my hat!"
+     },
+     {
+      "w": "no",
+      "c": "No, thank you.",
+      "l": "No! The goat has my homework!"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write only this word: {w}",
+   "ask": "child says it calmly, then loudly | for each, child writes a line that shows what happened, with a comma or an exclamation point after the word | for example, calm: {c} | loud: {l} | read them aloud to each other | ask: what did the mark tell the voice? | many choices are right; the writer decides",
+   "watch": [
+    {
+     "see": "puts an exclamation point after both",
+     "means": "allowed; the reader then hears both as loud",
+     "next": "read it aloud just as it is written: is that what you wanted?"
+    },
+    {
+     "see": "uses three or four marks",
+     "means": "fun in messages",
+     "next": "ask: which single one would be the strongest?"
+    },
+    {
+     "see": "writes only the word and no line",
+     "means": "a feeling word needs a reason to make sense",
+     "next": "ask: what happened just before?"
+    },
+    {
+     "see": "knows another word from another language",
+     "means": "feeling words differ between languages",
+     "next": "let child teach it to you, and write it down"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-comic-with-few-words",
+   "can": "comic",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "somebody carries a tall cake; there is a skate on the floor; the cake ends up on the dog",
+      "q": "which picture needs a feeling word, and which one is stronger without any?"
+     },
+     {
+      "p": "two friends dig in the sand; they hit something hard; it is an old kettle",
+      "q": "what can the last one say so that the reader laughs?"
+     },
+     {
+      "p": "a bird builds a nest; the wind takes it; the bird finds a hat",
+      "q": "how does the bird feel in each picture?"
+     }
+    ]
+   },
+   "materials": "paper folded into three boxes, pencil",
+   "setup": "tell the three pictures: {p}",
+   "ask": "child draws them quickly, stick figures are fine | adds at most three interjections and one sentence with an exclamation point | ask: {q} | you read it aloud as an actor | ask: what would change if it were a report for a newspaper? | say it once like that",
+   "watch": [
+    {
+     "see": "covers everything with words",
+     "means": "has a lot to tell",
+     "next": "cover one with your thumb: is it missed?"
+    },
+    {
+     "see": "uses only pow and bang",
+     "means": "words for noises; comics are full of them",
+     "next": "ask: and what does the one who hears it feel?"
+    },
+    {
+     "see": "makes the report without any feeling words",
+     "means": "may see that the place decides",
+     "next": "ask where else one leaves them out"
+    },
+    {
+     "see": "does not want to draw",
+     "means": "the drawing is not the point",
+     "next": "play the three pictures with toys"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what and how sentences": "exclamatory-sentences has them",
+  "finding the interjection in a sentence": "interjections-and-expletives has the game",
+  "comma or exclamation point": "the writer chooses; it is a card, not a score"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Interjection"
+ ],
+ "lines": {
+  "parts": "what do you see here?",
+  "parts.i": "only a cry or a feeling word; it does not say who does or is what",
+  "parts.s": "a sentence said with feeling; there is no feeling word to lift out",
+  "parts.b": "lift the feeling word out, and a whole sentence is left",
+  "cry": "which one do people mostly say in English when this happens?",
+  "cry.o": "ouch is for something that hurts",
+  "cry.y": "yuck is for something that smells, tastes or feels nasty",
+  "cry.s": "shh asks others to be quiet",
+  "cry.p": "oops is for a small slip"
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "title": "Adding and taking away large numbers",
+ "intro": "The child is learning to add and take away numbers with hundreds, tens and ones, and to trade ten of one kind for one of the next. Trading never changes the amount.",
+ "errors": {
+  "distrusts-a-right-answer": {
+   "means": "The child may not have checked it.",
+   "next": "Work it out in another way."
+  },
+  "forgets-the-broken-ten": {
+   "means": "The child may forget that a ten was used.",
+   "next": "Cross out the ten when it is opened and write what is left."
+  },
+  "forgets-the-new-ten": {
+   "means": "The child may write only the last digit of each column and lose the rest.",
+   "next": "Draw it with tens and ones. Ask, \"Where did the ten ones go?\""
+  },
+  "misses-a-wrong-answer": {
+   "means": "The child may not have checked it.",
+   "next": "Estimate first, or check it the other way round."
+  },
+  "mixes-up-the-slips": {
+   "means": "The child may not have tried each slip.",
+   "next": "Do each slip together and see which one gives this number."
+  },
+  "other-sum": {
+   "means": "The child may not have looked at the sign.",
+   "next": "Say the sum aloud before starting."
+  },
+  "smaller-from-larger": {
+   "means": "The child may think that the top digit always has enough.",
+   "next": "Ask, \"You have 3 ones and must give 7. What can you do?\""
+  },
+  "writes-both-digits": {
+   "means": "The child may not know that a column holds just one digit.",
+   "next": "Ask, \"How many tens and ones is 12?\""
+  },
+  "wrong-group": {
+   "means": "The child may be guessing, or may not know yet what the question means.",
+   "next": "Say in your own words what the question asks, then try one easy number."
+  }
+ },
+ "tasks": {
+  "add-with-new-tens": {
+   "title": "Add with new tens",
+   "about": "In this game the child adds with one or two trades up to 999."
+  },
+  "take-away-and-open": {
+   "title": "Take away and open",
+   "about": "In this game the child takes away with one or two trades."
+  },
+  "what-happened-here": {
+   "title": "What happened here?",
+   "about": "In this game the child names the slip in a wrong sum."
+  },
+  "nothing-there-to-open": {
+   "title": "Nothing there to open",
+   "materials": "Paper, a pencil and paper bills of 100, 10 and 1 for a toy bank that you draw yourselves.",
+   "setup": "Draw {h} bills of 100 and lay them out. That is {a}.",
+   "say": "Say, \"Give me {b}.\" Ask, \"You have no tens and no ones. What can you do?\" The child trades one hundred for ten tens, then one ten for ten ones. Ask, \"What lies there now? Is it still {a}?\" Then finish and write it in columns. Answer: {h1} hundreds, 9 tens and 10 ones are still {a}, and {a} − {b} = {x}. Then try {a1} − {b1} and ask, \"Why does that give the same, with no trades at all?\"",
+   "watch": [
+    {
+     "see": "Trades in two steps and says that the amount stays the same.",
+     "means": "The child may see what the little numbers in the columns mean.",
+     "next": "Ask, \"Where do the nines come from?\""
+    },
+    {
+     "see": "Opens the hundred and takes ten ones at once.",
+     "means": "This leaves 90 behind.",
+     "next": "Say, \"Count what lies there. Is it still {a}?\""
+    },
+    {
+     "see": "Takes the zeros away from the digits below.",
+     "means": "This takes the small digit from the large one again.",
+     "next": "Ask, \"You have 0 ones and must give some. What can you do?\""
+    },
+    {
+     "see": "Likes the trick with one less on both.",
+     "means": "That is a good way, since the distance between the numbers stays the same.",
+     "next": "Show both numbers on a line and move them one step."
+    }
+   ]
+  },
+  "columns-or-in-your-head": {
+   "title": "Columns or in your head?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write: {s}.",
+   "say": "Before the child starts, ask, \"Is this one easy in your head, or do you want columns? Why?\" Do it that way, then in the other way too. Ask, \"Which was quicker? Which was safer?\" Answer: {x}. One good way: {h}. Note that {w}.",
+   "watch": [
+    {
+     "see": "Looks at the numbers before choosing.",
+     "means": "The child may choose a way and not just use a habit.",
+     "next": "Say, \"Make up a sum for which columns are better.\""
+    },
+    {
+     "see": "Always takes columns.",
+     "means": "That is a safe way, sometimes a long one.",
+     "next": "Show one step on a number line."
+    },
+    {
+     "see": "Gets two different answers.",
+     "means": "This is a good moment to look for the slip.",
+     "next": "Ask, \"Which one is near your estimate?\""
+    },
+    {
+     "see": "Finds another good way.",
+     "means": "That is right too.",
+     "next": "Let the child explain it to you."
+    }
+   ],
+   "values": {
+    "count up from 498: 2 to 500, 3 more to 503": "count up from 498, which is 2 to 500 and 3 more to 503",
+    "398 is nearly 400: 400 + 275 = 675, take 2 back": "398 is nearly 400, so work out 400 + 275 = 675 and take 2 back",
+    "25 and 75 make 100, 400 and 100 make 500, and 100 more": "25 and 75 make 100, then 400 and 100 make 500, and 100 more"
+   }
+  },
+  "six-cards-two-numbers": {
+   "title": "Six cards, two numbers",
+   "materials": "Six slips of paper with the digits 1 to 6.",
+   "setup": "Mix the slips and lay them out.",
+   "say": "Say, \"Make two numbers with three digits each, using every digit once, so that {g}.\" Try, work it out, then try to beat it. Ask, \"How did you choose where the large digits go?\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Puts the digits by the place where they are worth most.",
+     "means": "The child may use place value to plan.",
+     "next": "Ask, \"Could you swap two digits and get the same?\""
+    },
+    {
+     "see": "Tries at random and keeps the best.",
+     "means": "That is a fine start.",
+     "next": "Ask, \"What did the good ones have in common?\""
+    },
+    {
+     "see": "Makes a slip in the sum.",
+     "means": "The plan may still be right.",
+     "next": "Check the sum the other way round."
+    },
+    {
+     "see": "Finds a pair that nobody expected.",
+     "means": "It may be the best one. The results decide.",
+     "next": "Ask, \"Which digits may change places without changing the result?\""
+    }
+   ],
+   "values": {
+    "1,173, for example 642 + 531; 6 and 5 are the hundreds, 4 and 3 the tens": "1,173, for example 642 + 531, where 6 and 5 are the hundreds and 4 and 3 the tens",
+    "381, for example 135 + 246; 1 and 2 are the hundreds, 3 and 4 the tens": "381, for example 135 + 246, where 1 and 2 are the hundreds and 3 and 4 the tens",
+    "47: 412 − 365; the hundreds are neighbors, then the larger number goes on small and the smaller one goes on large": "47, from 412 − 365. The hundreds are neighbors, then the larger number goes on small and the smaller one goes on large"
+   }
+  }
+ },
+ "lines": {
+  "slip": "What happened here? Tap one. Then tap the check mark.",
+  "slip.ok": "The check fits.",
+  "slip.lined": "Ones must stand under ones.",
+  "slip.lost": "Ten of a kind go to the next column.",
+  "slip.small": "Open the next ten or hundred when there are not enough.",
+  "slip.w0": "The columns were added one by one and what went over ten was dropped. The answer is 663.",
+  "slip.w1": "152 + 86 = 238, so it fits.",
+  "slip.w2": "27 was written under the first digits of 271, as if it were 270. The answer is 244.",
+  "slip.w3": "782 − 37 = 745, so it fits.",
+  "slip.w4": "In more than one column the lower digit was larger, and the two were turned round. The answer is 265.",
+  "slip.w5": "817 − 42 = 775, so it fits.",
+  "slip.w6": "809 − 92 = 717, so it fits.",
+  "slip.w7": "905 − 222 = 683, so it fits.",
+  "slip.w8": "The columns were added one by one and what went over ten was dropped. The answer is 826.",
+  "slip.w9": "696 + 75 = 771, so it fits.",
+  "slip.w10": "The columns were added one by one and what went over ten was dropped. The answer is 588.",
+  "slip.w11": "640 − 156 = 484, so it fits.",
+  "slip.w12": "In one column the lower digit was larger, and the two were turned round. The answer is 697.",
+  "slip.w13": "The columns were added one by one and what went over ten was dropped. The answer is 360.",
+  "slip.w14": "In one column the lower digit was larger, and the two were turned round. The answer is 153.",
+  "slip.w15": "The columns were added one by one and what went over ten was dropped. The answer is 580.",
+  "slip.w16": "The columns were added one by one and what went over ten was dropped. The answer is 700.",
+  "slip.w17": "In one column the lower digit was larger, and the two were turned round. The answer is 446.",
+  "slip.w18": "672 + 41 = 713, so it fits.",
+  "slip.w19": "657 + 64 = 721, so it fits.",
+  "slip.w20": "37 was written under the first digits of 383, as if it were 370. The answer is 420.",
+  "slip.w21": "138 + 238 = 376, so it fits.",
+  "slip.w22": "The columns were added one by one and what went over ten was dropped. The answer is 815.",
+  "slip.w23": "In more than one column the lower digit was larger, and the two were turned round. The answer is 486.",
+  "slip.w24": "65 was written under the first digits of 282, as if it were 650. The answer is 347.",
+  "slip.w25": "In more than one column the lower digit was larger, and the two were turned round. The answer is 254.",
+  "slip.w26": "In one column the lower digit was larger, and the two were turned round. The answer is 494.",
+  "slip.w27": "37 was written under the first digits of 279, as if it were 370. The answer is 316.",
+  "slip.w28": "39 was written under the first digits of 658, as if it were 390. The answer is 619.",
+  "slip.w29": "The columns were added one by one and what went over ten was dropped. The answer is 795.",
+  "slip.w30": "45 was written under the first digits of 637, as if it were 450. The answer is 592.",
+  "slip.w31": "36 was written under the first digits of 309, as if it were 360. The answer is 345.",
+  "slip.w32": "The columns were added one by one and what went over ten was dropped. The answer is 721.",
+  "slip.w33": "The columns were added one by one and what went over ten was dropped. The answer is 833.",
+  "slip.w34": "In one column the lower digit was larger, and the two were turned round. The answer is 528.",
+  "slip.w35": "In one column the lower digit was larger, and the two were turned round. The answer is 184.",
+  "slip.w36": "In one column the lower digit was larger, and the two were turned round. The answer is 534.",
+  "slip.w37": "42 was written under the first digits of 382, as if it were 420. The answer is 424.",
+  "slip.w38": "41 was written under the first digits of 534, as if it were 410. The answer is 493.",
+  "slip.w39": "32 was written under the first digits of 525, as if it were 320. The answer is 493."
+ }
+}

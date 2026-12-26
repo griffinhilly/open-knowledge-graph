@@ -81,10 +81,16 @@ If your child is stuck, draw the rows they know and add one row.
 
 ## Explainer
 
-From your work with equal groups and arrays, you know what multiplication means: 4 × 6 is four groups of six, or a four-by-six rectangular arrangement. **Multiplication facts** are simply the answers for the numbers from 1 to 10: the 100 boxes of a times table. Knowing them automatically frees up your thinking for harder problems, the same way knowing that 7 + 8 = 15 instantly lets you handle much bigger arithmetic.
+You know what 4 × 6 means. It is 4 groups of 6. You can also draw it as 4 rows with 6 in each row.
 
-Some facts follow patterns that make them easy to derive. The **zero facts** are all 0: any number times zero means "zero groups of that size," which gives nothing. The **ones facts** are the number itself: four groups of one is just four. The **twos facts** are doubles you already know from addition. The **fives facts** produce numbers ending in 0 or 5 — the same skip-counting you might do on a clock. The **tens facts** end in 0: 7 × 10 is 7 tens, which is 70. The rows and columns of 1, 2, 5 and 10 fill 64 of the 100 boxes; 36 are left.
+**Multiplication facts** are the answers you find in a times table. A table from 1 to 10 has 100 boxes. When you know facts by heart, harder problems get easier.
 
-The swap helps with the rest: 3 × 7 = 7 × 3, so the 36 boxes hold only 21 different facts. If you know one, you know the other. An array shows why: a three-by-seven grid has exactly as many squares as a seven-by-three grid, just rotated. So when you're learning the 6-times table, you can lean on whatever facts you already know from the other direction.
+Some facts follow a pattern. Any number times zero is 0, because zero groups give you nothing. A number times 1 stays the same. Four groups of 1 make 4. The 2s are doubles. The 5s end in 0 or 5. The 10s end in 0. So 7 × 10 is 7 tens, which is 70.
 
-For facts without obvious patterns — like 6 × 7 or 7 × 8 — use a **near fact**: 6 × 7 = 6 × 6 + 6 = 36 + 6 = 42. Go there from a fact you know as often as you need to. In time you will know many facts by heart. There is no need to hurry.
+The facts for 1, 2, 5 and 10 fill 64 boxes in the table. That leaves 36 boxes.
+
+You can swap the two numbers. 3 × 7 and 7 × 3 give the same answer. Turn 3 rows of 7, and you see 7 rows of 3. So those 36 boxes hold only 21 different facts.
+
+For a hard fact, start from a **near fact** that you know. Try 6 × 7. You may know that 6 × 6 = 36. That is 6 groups of 6. You need 6 groups of 7, so each group gets 1 more. That adds 6 in all. 36 + 6 = 42. So 6 × 7 = 42.
+
+Do this as often as you need to. In time you will know many facts by heart. There is no need to hurry.

@@ -1,0 +1,184 @@
+{
+ "title": "Signs that a new stuff is made",
+ "intro": "Your child is learning that in a chemical change a new stuff forms. Signs such as bubbles or a new smell are hints, and the question is whether something is there that was not there before.",
+ "errors": {
+  "one-sign-is-proof": {
+   "means": "Your child may take one sign for a proof, since the signs are often taught as a list.",
+   "next": "Ask, \"Could it happen without any new stuff?\""
+  },
+  "misses-new-stuff": {
+   "means": "Your child may not see that a new stuff has formed, because the change was slow or there was no fizz.",
+   "next": "Ask, \"What is there now that was not there before?\""
+  },
+  "mixing-is-reaction": {
+   "means": "Your child may think mixing or dissolving makes a new stuff, since the look changes at once.",
+   "next": "Ask, \"Could you get both back by drying or picking?\""
+  },
+  "state-is-new-stuff": {
+   "means": "Your child may think melting, freezing or boiling makes a new stuff, since it looks and feels quite different.",
+   "next": "Ask, \"What do you get when it cools again?\""
+  },
+  "wrong-group": {
+   "means": "It may be a guess, or the groups may be new to your child.",
+   "next": "Read the reason together, then ask for one more thing that belongs in that group."
+  }
+ },
+ "tasks": {
+  "new-stuff-or-not": {
+   "title": "New stuff or not?",
+   "about": "This checks whether your child can tell a real sign from a look-alike."
+  },
+  "weigh-the-clues": {
+   "title": "Weigh the clues",
+   "about": "This checks whether your child can weigh clues instead of trusting one."
+  },
+  "fizz-or-no-fizz": {
+   "title": "Fizz or no fizz",
+   "materials": "Two wide, open plastic cups on a tray, two tablespoons of {l1}, two tablespoons of {l2}, one level teaspoon of powder for each cup: {s}. Also paper with two columns: before, after.",
+   "setup": "You pour {l1} in cup one and {l2} in cup two. The cups stay open the whole time, never a lid. Faces stay back from the cups.",
+   "say": "Ask first, \"Write down what is there now.\" Look, smell from a distance, and feel how warm the cup is. Then add {s}. Usual result: {r}. Ask, \"Which signs did you see? Is there a stuff now that was not there before? How do you know?\" Ask, \"{q}\" Answer: {a}. Ask, \"Which of the signs could also come without a new stuff?\"",
+   "watch": [
+    {
+     "see": "Says it bubbles, so it is chemical.",
+     "means": "Your child is on the way: one sign is a hint.",
+     "next": "Ask, \"And a soda when you open it?\""
+    },
+    {
+     "see": "Talks about the gas as something new.",
+     "means": "Your child has the main idea.",
+     "next": "Ask, \"How could one show that the gas is not plain air?\" (A grown-up could show a video.)"
+    },
+    {
+     "see": "Wants to put a lid on.",
+     "means": "It would be fun.",
+     "next": "Say no at once: the gas would burst the lid off."
+    }
+   ],
+   "safety": "Use only these kitchen things, and nothing from the cleaning cupboard. Never use bleach or any other cleaner: with vinegar or lemon juice it can make poison gas. Never close the cup or use a bottle or bag, since the gas can burst it. You pour the vinegar. It stings, so keep it away from eyes and sore skin. In an eye, rinse at once with lukewarm running water for at least 20 minutes and call Poison Help 1-800-222-1222. Do the same for lemon juice. Nobody drinks or tastes, and you pour it all away with water after. With a milk allergy in the home, take a different version. Wipe up spills.",
+   "values": {
+    "in vinegar it foams at once and the cup may feel cooler; in water it only gets cloudy and dissolves": "in vinegar it foams at once and the cup may feel cooler, and in water it only gets cloudy and dissolves",
+    "only the baking soda foams; the salt sinks and dissolves": "only the baking soda foams, while the salt sinks and dissolves",
+    "the lemon juice foams at once; the milk hardly changes": "the lemon juice foams at once, and the milk hardly changes",
+    "vinegar does not foam with everything; it takes both partners": "vinegar does not foam with everything, because it takes both partners",
+    "both are sour: acids foam with baking soda": "both are sour, and acids foam with baking soda"
+   }
+  },
+  "brown-apple": {
+   "title": "The brown apple",
+   "materials": "An apple (you cut it into slices just before you start), two plates, and what the second slice needs: slice two is {b}.",
+   "setup": "Slice one lies open on a plate. Slice two is {b}. Write the time on paper.",
+   "say": "Ask first, \"Which one will be brown first?\" Look after ten minutes, thirty minutes and one hour, and color a small picture each time. Usual result: {r}. Ask, \"Did somebody paint it? Where does the brown come from?\" Answer: apple and air make a new brown stuff. Ask, \"What did our test show?\" It shows that {k}. Ask, \"Is the brown slice bad to eat?\" (No, freshly browned apple is fine, it only looks different.)",
+   "watch": [
+    {
+     "see": "Says it is dirty or rotten.",
+     "means": "Brown makes one think of rot.",
+     "next": "Say, \"Rot needs germs and days. This takes minutes.\" Ask, \"What was new here?\" (The air.)"
+    },
+    {
+     "see": "No slice gets brown.",
+     "means": "Some kinds of apple hardly brown.",
+     "next": "Take another kind, or wait longer. That is a result too."
+    },
+    {
+     "see": "Names air as a partner.",
+     "means": "Your child has seen that a change can need something invisible.",
+     "next": "Ask, \"What else needs air to change?\" (Iron, a flame.)"
+    }
+   ],
+   "safety": "You cut the apple, and the knife stays with you. Check food allergies, since apple can bother some people. Lemon juice stings in eyes and on sore skin: rinse with a lot of water. Eat test slices only if hands and plates were clean. Raw pieces are a choking risk for a child under 4, so they do not eat them. Plastic wrap never goes over a face, and you throw it away after.",
+   "values": {
+    "the plain one gets brown; the one with lemon stays pale for much longer": "the plain one gets brown, and the one with lemon stays pale for much longer",
+    "the wrapped one stays paler, except where air got in": "the wrapped one stays paler, except where air got in",
+    "both get brown; the cold one is usually slower": "both get brown, and the cold one is usually slower"
+   }
+  },
+  "clue-files": {
+   "title": "Clue files",
+   "materials": "Paper and pencil.",
+   "setup": "You are the lab chief and read the file aloud: {file}",
+   "say": "Your child underlines or lists the clues and says for each: strong, weak or false. Then ask, \"What is the verdict: new stuff or not?\" Likely verdict: {v}. Ask, \"{more}\" Then your child writes a tricky file for you, with one false clue in it.",
+   "watch": [
+    {
+     "see": "Gives a verdict after one clue.",
+     "means": "Your child may think a sign is a proof.",
+     "next": "Ask, \"Can you think of the same clue without a new stuff?\""
+    },
+    {
+     "see": "Asks for more facts.",
+     "means": "This is just what a scientist does.",
+     "next": "Ask, \"Which test would you order?\""
+    }
+   ],
+   "safety": "Use paper only. Nothing is mixed, tasted or heated for this card.",
+   "values": {
+    "no new stuff: the gas was in the drink before": "no new stuff, because the gas was in the drink before",
+    "no new stuff: two things were mixed": "no new stuff, because two things were mixed",
+    "a new stuff: rust": "a new stuff, which is rust",
+    "new stuffs: yeast has made a gas and a new smell": "new stuffs, because yeast has made a gas and a new smell",
+    "what would have changed your mind?": "What would have changed your mind?",
+    "how is this brown different from the brown of toast?": "How is this brown different from the brown of toast?",
+    "why did nobody see it happen?": "Why did nobody see it happen?",
+    "which two clues belong together here?": "Which two clues belong together here?"
+   }
+  }
+ },
+ "lines": {
+  "chem": "Is a new stuff made here? Tap one. Then tap the check mark.",
+  "chem.new": "Afterward there is a stuff that was not there before.",
+  "chem.not": "The stuff is the same as before. Only its shape, its state or its place has changed, or things were just mixed.",
+  "chem.r1": "Air and apple juice have made a brown stuff.",
+  "chem.r2": "The bubbles are a gas that was not there before: carbon dioxide.",
+  "chem.r3": "The orange stuff is rust, made of iron, oxygen and water.",
+  "chem.r4": "Wax and air become water vapor and carbon dioxide.",
+  "chem.r5": "Germs have made acid in it.",
+  "chem.r6": "The brown crust and the smell are new.",
+  "chem.r7": "Gas and a firm crumb have formed.",
+  "chem.r8": "Tiny living things make new stuffs from them.",
+  "chem.r9": "The black coat is silver joined with sulfur from the air.",
+  "chem.r10": "Two liquids meet and make new stuffs, and light comes out.",
+  "chem.r11": "Wood and air become ash, water vapor and gases.",
+  "chem.r12": "The green coat is made of copper and things from the air.",
+  "chem.r13": "Yeast eats sugar and gives off a gas.",
+  "chem.r14": "Cement and water make new crystals. It did not just dry.",
+  "chem.r15": "The heat has changed the egg for good.",
+  "chem.r16": "Its starch becomes sugar, and dark stuffs form.",
+  "chem.r17": "The gas was pressed into the drink before. Now it only gets out.",
+  "chem.r18": "The bubbles are water as a gas.",
+  "chem.r19": "Both paints are still there, side by side.",
+  "chem.r20": "Water from the air has become drops.",
+  "chem.r21": "The ink spreads out. It is still ink.",
+  "chem.r22": "It gets firm again when it cools.",
+  "chem.r23": "It is dissolved and still there.",
+  "chem.r24": "It is light again when it is dry.",
+  "chem.r25": "Each piece is still glass.",
+  "chem.r26": "The wires are only hot. Switched off they are as before.",
+  "chem.r27": "It is the same perfume, now in the air.",
+  "chem.r28": "Ice is water.",
+  "chem.r29": "Rubbing makes warmth, and the skin stays skin.",
+  "chem.r30": "The salt was in the water all the time.",
+  "chem.r31": "They are pulled, and they stay the same metal.",
+  "chem.r32": "A little of its own fat has come to the outside.",
+  "clue.cold": "Which clue is the strongest? Tap one. Then tap the check mark.",
+  "clue.cold.why": "The gas is a new stuff. The cold is a second hint.",
+  "clue.soda": "What would you answer? Tap one. Then tap the check mark.",
+  "clue.soda.why": "The factory pressed the gas in. Open the bottle and it comes out.",
+  "clue.paint": "Where did a new stuff form? Tap one. Then tap the check mark.",
+  "clue.paint.why": "Paint is mixed: red and white are still there. Rust was not there before.",
+  "clue.salts": "Is this a chemical change? Tap one. Then tap the check mark.",
+  "clue.salts.why": "Getting colder is a hint, but no new stuff was made.",
+  "clue.nofizz": "Was there a chemical change? Tap one. Then tap the check mark.",
+  "clue.nofizz.why": "Rust is a new stuff. Slow changes give few signs at any one moment.",
+  "clue.lemon": "What did the lemon juice do? Tap one. Then tap the check mark.",
+  "clue.lemon.why": "The brown stuff forms when air meets the cut apple. The sour juice holds that back.",
+  "clue.solid": "Why is that a strong clue? Tap one. Then tap the check mark.",
+  "clue.solid.why": "Neither liquid had flakes in it. Something new must have formed.",
+  "clue.ice": "Is it a new stuff? Tap one. Then tap the check mark.",
+  "clue.ice.why": "Several changes in looks are still no proof.",
+  "clue.toast": "Which one has new stuffs in it? Tap one. Then tap the check mark.",
+  "clue.toast.why": "Drying only takes water out. Toasting makes a brown crust with a new smell.",
+  "clue.ask": "Which question helps most? Tap one. Then tap the check mark.",
+  "clue.ask.why": "A new stuff is what the words chemical change mean. The signs are only hints.",
+  "clue.bath": "What does this show? Tap one. Then tap the check mark.",
+  "clue.bath.why": "The gas has left, and what stays behind is not the old tablet."
+ }
+}

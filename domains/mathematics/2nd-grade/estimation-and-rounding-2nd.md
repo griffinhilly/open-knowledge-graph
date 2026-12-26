@@ -19,10 +19,17 @@ status: validated
 # Estimation and Rounding
 
 ## Core Idea
-Rounding approximates a number to a nearby ten or hundred. Rounding to the nearest ten helps estimate sums and differences. For example, 47 rounds to 50; 23 rounds to 20. Rounding develops number sense and checks the reasonableness of computed answers.
+To round a number means to go to the nearest full ten or the nearest full hundred. 47 is about 50, because 50 is only 3 steps away, and 23 is about 20. 347 is about 350 to the nearest ten and about 300 to the nearest hundred. With round numbers you know quickly about how large an answer must be.
 
 ## How It's Best Learned
-Draw a number line from 40 to 50 with every number marked, place 47 on it, and count the jumps each way: 3 to 50 and 7 to 40. Repeat with 45 to show the halfway case and the convention of rounding up. Then place 347 on a line from 300 to 400 marked in tens, and see that the tens digit decides the nearest hundred.
+1. Draw a line from 40 to 50 and put 47 on it. Count the steps both ways: 7 down to 40, and 3 up to 50.
+2. Do the same with 45. It is 5 steps both ways, and people agreed to go up.
+3. Draw a line from 300 to 400 with the tens on it. Your child sees that 347 lies nearer to 300.
+4. Round 347 to the nearest ten as well: 350. Both are right, so ask to which place each was rounded.
+5. Write 312 + 489 = 1,501. Round to hundreds, 300 + 500 = 800, and ask, "Can 1,501 be right?"
+6. Give a riddle: a number is about 300 and also about 350. Which could it be? Any from 345 to 349.
+
+If your child is stuck, ask only, "Between which two full tens, or full hundreds, does it lie?"
 
 ## Common Misconceptions
 - 45 rounds to 40 because it is closer to 40. (45 is exactly halfway, 5 from each ten, and by convention it rounds up to 50.)
@@ -32,48 +39,56 @@ Draw a number line from 40 to 50 with every number marked, place 47 on it, and c
 ## Questions
 
 ```yaml
-- question: "A student rounds 45 to the nearest ten and gets 40. Is this correct?"
+- question: "How do you round 45 to the nearest ten?"
   type: multiple-choice
   options:
-    - "Yes — 45 ends in 5, which is closer to the lower ten"
-    - "No — when the ones digit is 5 or more, the rule is to round up, so 45 rounds to 50"
-    - "Yes — 45 is only 5 steps from 40, so it rounds down"
-    - "No — 45 is already a multiple of 5, so it doesn't need rounding"
-  answer: 1
-  explanation: "The rounding rule: if the ones digit is 5 or greater, round up to the next ten. 45 ends in 5, so it rounds up to 50. The distance confirms it: 45 is exactly 5 steps from 40 and exactly 5 steps from 50 — it is the exact midpoint. The convention breaks this tie in favor of rounding up."
+    - "To 40, because 40 is nearer than 50"
+    - "Not at all, since 45 already ends in a 5"
+    - "To 50: it is halfway, and we agreed to go up"
+    - "To 0, because the digits 4 and 5 are both small"
+  answer: 2
+  explanation: "45 is 5 steps from 40 and 5 steps from 50. For halfway numbers people agreed to go up, so 45 becomes 50."
 
-- question: "You estimate 47 + 26 by rounding to get 50 + 30 = 80. You then compute the exact answer and get 63. What should you conclude?"
+- question: "You round 412 + 389 to 400 + 400, so about 800. Your written answer is 423. What does that tell you?"
   type: multiple-choice
   options:
-    - "Your estimate was wrong — 80 is too far from 63 to be useful"
-    - "There is likely an error in your computation — 63 is surprisingly far from the estimate of about 70-80, signaling a mistake"
-    - "Estimates and exact answers don't need to match, so both answers are acceptable"
-    - "You should re-estimate using different rounding before accepting either answer"
-  answer: 1
-  explanation: "47 + 26 should be close to 50 + 30 = 80 (the actual answer is 73). A computed answer of 63 is noticeably far from this range — that gap is the signal that something went wrong in the computation. Estimation's power is this: it gives you a target zone. If your exact answer lands far outside the estimate, recheck before accepting it. The estimate here correctly flags 63 as suspicious."
+    - "The estimate must be wrong"
+    - "The two numbers must not be rounded"
+    - "Both are fine, since an estimate is never exact"
+    - "There is a slip in the written sum"
+  answer: 3
+  explanation: "423 is far away from 800, so work it out again: 412 + 389 = 801."
 
 - question: "37 rounds to 40 when rounded to the nearest ten."
   type: true-false
   answer: true
-  explanation: "37 ends in 7. Since 7 is greater than or equal to 5, the rule says round up. The next ten above 37 is 40. The distance confirms it: 37 is only 3 away from 40, but 7 away from 30 — 40 is clearly the nearest ten."
+  explanation: "37 is 3 steps from 40 and 7 steps from 30. So 40 is nearer."
 
-- question: "Estimation gives you a close version of the exact answer, so it can replace computation when precision isn't critical."
+- question: "If an answer is near your estimate, it must be right."
   type: true-false
   answer: false
-  explanation: "Estimation is a tool for checking reasonableness, not for replacing exact computation. 47 + 26 estimated as 50 + 30 = 80 tells you the answer is 'around 70-80' — the exact answer (73) falls in that range, confirming the computation is reasonable. But if you needed to count exact change or measure precisely, only the exact answer works. Rounding serves a checking purpose, not a replacement purpose."
+  explanation: "An estimate finds big slips, not small ones. 312 + 489 is about 800. 811 is near that too, but it is wrong: 312 + 489 = 801."
 
-- question: "A student rounds 47 to 50 and 26 to 30, estimating 47 + 26 ≈ 80. The exact answer is 73. Has rounding 'failed' the student? Why or why not?"
+- question: "Someone rounds 47 to 50 and 26 to 30 and says that 47 + 26 is about 80. The exact answer is 73. Was the rounding wrong?"
   type: short-answer
-  answer: "No — rounding succeeded at its purpose. The estimate of 80 is close enough to 73 to confirm the computation is in the right range. If the student had computed 93 or 43, the estimate would have flagged the error. Rounding is not meant to produce the exact answer — it is meant to produce a quick sanity check."
-  explanation: "Rounding fails only if the estimate is so far off that it cannot catch computation errors. Here, the estimate (80) and exact answer (73) are 7 apart — well within the range of rounding error for two rounded numbers. The estimate correctly told the student to expect an answer around 70-80. That check is the whole purpose of rounding in arithmetic."
+  answer: "No. 80 is near 73, and an estimate only has to be near. It shows that an answer such as 43 or 730 must be wrong."
+  explanation: "Both numbers were rounded up, so 80 is a little too large. It still finds a big slip."
 ```
 
 ## Explainer
 
-You've already worked with comparing and ordering three-digit numbers, so you understand where numbers live on a number line. Rounding uses that understanding to find the nearest "clean" landmark — the nearest ten or hundred — rather than the exact number.
+The number 347 lies between 300 and 400. To round it means to go to the one that is nearer.
 
-**Rounding** works by asking: which ten (or hundred) is this number closest to? Picture a number line marked with multiples of ten: 10, 20, 30, 40, 50… If you have the number 47, it sits between 40 and 50. Is it closer to 40 or 50? Since 47 is 7 steps from 40 but only 3 steps from 50, it rounds up to 50. The simple rule that makes this automatic: if the ones digit is 5 or greater, round up; if it's 4 or less, round down. So 43 rounds to 40 and 47 rounds to 50.
+To round to the nearest ten, look at the ones. 47 goes to 50, because it is only 3 steps away. 43 goes to 40.
 
-Why does this matter? Because rounding lets you estimate quickly without doing exact arithmetic. If you need to add 47 + 23, you can first estimate: 50 + 20 = 70. Then when you compute the exact answer (70), you can check — does 70 feel reasonable given your estimate of 70? Yes! Estimation gives your brain a target, so computation errors become obvious. If you accidentally computed 47 + 23 = 90, your estimate of 70 tells you something went wrong.
+Some numbers are halfway, like 45. It is 5 steps from 40 and 5 steps from 50. People agreed to go up, so 45 goes to 50.
 
-The same idea extends to hundreds. The number 347 sits between 300 and 400; since the tens digit is 4, it rounds down to 300. This layered thinking — the ones digit decides the nearest ten, and the tens digit decides the nearest hundred — builds the **number sense** that will make mental math feel natural throughout school and everyday life.
+To round to the nearest hundred, look at the tens. 347 has 4 tens, so it goes to 300. 362 has 6 tens, so it goes to 400.
+
+One number can have two rounded numbers. 347 is about 350 to the nearest ten. It is about 300 to the nearest hundred. Both are right.
+
+Why do this? An estimate tells you about how large an answer must be. Take 312 + 489. That is about 300 + 500 = 800. If you got 1,501 or 177, that is far off, so there is a slip. But an answer near 800 can still be wrong. An estimate finds only big slips. The exact answer is 312 + 489 = 801.
+
+It works with minus too. 612 − 287 is about 600 − 300 = 300. The exact answer is 325.
+
+You can also go backward. A number is about 300 to the nearest hundred and about 350 to the nearest ten. It can be 345, 346, 347, 348 or 349.

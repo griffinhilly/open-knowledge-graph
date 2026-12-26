@@ -1,0 +1,1354 @@
+{
+ "topic": "reading-writing-decimals",
+ "understand": {
+  "last": "the place of the last digit gives the name: 0.045 ends in the thousandths, so forty-five thousandths",
+  "and_": "in American school reading, the word and stands for the point",
+  "zero": "an empty place needs a zero: five and three hundredths is 5.03",
+  "both": "five point zero three is said every day and is right too; the long name tells what the digits are worth"
+ },
+ "can": {
+  "write": {
+   "claim": "recognize",
+   "does": "writes a decimal that is told in words"
+  },
+  "read": {
+   "claim": "recognize",
+   "does": "names a decimal by the place of its last digit"
+  },
+  "parts": {
+   "claim": "recognize",
+   "does": "puts a number together from its parts"
+  },
+  "phone": {
+   "claim": "produce",
+   "does": "tells and takes down decimals by voice"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "says what a number on a label means"
+  }
+ },
+ "errors": {
+  "one-place-off": {
+   "looks": "is ten times too large or too small",
+   "suggests": "may have moved one place too many or too few",
+   "next": "say what each digit is worth before and after"
+  },
+  "writes-the-digits-straight-after-the-point": {
+   "looks": "writes 5.3 for five and three hundredths",
+   "suggests": "may write down what is heard and not think of the place",
+   "next": "ask: which place must the last digit stand in?"
+  },
+  "two-places-off": {
+   "looks": "puts the digits two places away from where they belong",
+   "suggests": "may mix up the names of the places",
+   "next": "say the places aloud: tenths, hundredths, thousandths"
+  },
+  "whole-part-off": {
+   "looks": "gets the whole number wrong",
+   "suggests": "may have heard two numbers and mixed them",
+   "next": "say what stands before the word and"
+  },
+  "forgets-the-point": {
+   "looks": "writes a whole number",
+   "suggests": "may miss the ending -ths",
+   "next": "say it slowly: three hundred, three hundredths"
+  },
+  "names-the-wrong-place": {
+   "looks": "reads the right digits with the wrong place name",
+   "suggests": "may not count the places up to the last digit",
+   "next": "touch each digit after the point: tenths, hundredths, thousandths"
+  },
+  "drops-the-word-and": {
+   "looks": "leaves out where the point stands",
+   "suggests": "may not know what the word and does here",
+   "next": "ask: which part is the whole number?"
+  },
+  "drops-the-empty-place": {
+   "looks": "writes 3.6 for 3 + 0.06",
+   "suggests": "may push the digits together",
+   "next": "write the number into a table with places"
+  },
+  "adds-the-digits-as-whole-numbers": {
+   "looks": "adds 3 and 6",
+   "suggests": "may leave out the size of the parts",
+   "next": "ask: 6 what?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "write-what-you-hear",
+   "can": "write",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "name",
+    "items": [
+     {
+      "id": "write",
+      "show": "thirty and eight hundred fifteen thousandths",
+      "a": "30.815",
+      "no": {
+       "300.815": "whole-part-off",
+       "30,815": "forgets-the-point"
+      }
+     },
+     {
+      "id": "write",
+      "show": "forty and seven tenths",
+      "a": "40.7",
+      "no": {
+       "407": "forgets-the-point",
+       "400.7": "whole-part-off"
+      }
+     },
+     {
+      "id": "write",
+      "show": "three hundred and sixty-four hundredths",
+      "a": "300.64",
+      "no": {
+       "300.064": "one-place-off",
+       "30,064": "forgets-the-point"
+      }
+     },
+     {
+      "id": "write",
+      "show": "forty and six tenths",
+      "a": "40.6",
+      "no": {
+       "406": "forgets-the-point",
+       "400.6": "whole-part-off"
+      }
+     },
+     {
+      "id": "write",
+      "show": "five and two hundred ninety-six thousandths",
+      "a": "5.296",
+      "no": {
+       "50.296": "whole-part-off",
+       "5,296": "forgets-the-point"
+      }
+     },
+     {
+      "id": "write",
+      "show": "seven and three hundred twenty-one thousandths",
+      "a": "7.321",
+      "no": {
+       "7.0321": "one-place-off",
+       "7,321": "forgets-the-point"
+      }
+     },
+     {
+      "id": "write",
+      "show": "forty and five hundred two thousandths",
+      "a": "40.502",
+      "no": {
+       "400.502": "whole-part-off",
+       "40,502": "forgets-the-point"
+      }
+     },
+     {
+      "id": "write",
+      "show": "two and ninety-three hundredths",
+      "a": "2.93",
+      "no": {
+       "293": "forgets-the-point",
+       "2.093": "one-place-off"
+      }
+     },
+     {
+      "id": "write",
+      "show": "forty and six hundredths",
+      "a": "40.06",
+      "no": {
+       "40.006": "one-place-off",
+       "4,006": "forgets-the-point"
+      }
+     },
+     {
+      "id": "write",
+      "show": "seven and twenty-four hundredths",
+      "a": "7.24",
+      "no": {
+       "7.0024": "two-places-off",
+       "70.24": "whole-part-off"
+      }
+     },
+     {
+      "id": "write",
+      "show": "five and three tenths",
+      "a": "5.3",
+      "no": {
+       "53": "forgets-the-point",
+       "50.3": "whole-part-off"
+      }
+     },
+     {
+      "id": "write",
+      "show": "three hundred and one hundred eighty-three thousandths",
+      "a": "300.183",
+      "no": {
+       "3,000.183": "whole-part-off",
+       "300,183": "forgets-the-point"
+      }
+     },
+     {
+      "id": "write",
+      "show": "one hundred five and thirty-seven hundredths",
+      "a": "105.37",
+      "no": {
+       "105.037": "one-place-off",
+       "10,537": "forgets-the-point"
+      }
+     },
+     {
+      "id": "write",
+      "show": "two and nine tenths",
+      "a": "2.9",
+      "no": {
+       "29": "forgets-the-point",
+       "2.09": "one-place-off"
+      }
+     },
+     {
+      "id": "write",
+      "show": "two hundred and seventy-eight hundredths",
+      "a": "200.78",
+      "no": {
+       "2,000.78": "whole-part-off",
+       "20,078": "forgets-the-point"
+      }
+     },
+     {
+      "id": "write",
+      "show": "one hundred five and ninety-four hundredths",
+      "a": "105.94",
+      "no": {
+       "105.094": "one-place-off",
+       "10,594": "forgets-the-point"
+      }
+     },
+     {
+      "id": "write",
+      "show": "thirty-one hundredths",
+      "a": "0.31",
+      "no": {
+       "0.031": "one-place-off",
+       "0.0031": "two-places-off"
+      }
+     },
+     {
+      "id": "write",
+      "show": "one and fifty-one hundredths",
+      "a": "1.51",
+      "no": {
+       "151": "forgets-the-point",
+       "10.51": "whole-part-off"
+      }
+     },
+     {
+      "id": "write",
+      "show": "two and fifty-eight hundredths",
+      "a": "2.58",
+      "no": {
+       "258": "forgets-the-point",
+       "20.58": "whole-part-off"
+      }
+     },
+     {
+      "id": "write",
+      "show": "thirty and nineteen hundredths",
+      "a": "30.19",
+      "no": {
+       "30.0019": "two-places-off",
+       "3,019": "forgets-the-point"
+      }
+     },
+     {
+      "id": "write",
+      "show": "seventy-two hundredths",
+      "a": "0.72",
+      "no": {
+       "72": "forgets-the-point",
+       "0.072": "one-place-off"
+      }
+     },
+     {
+      "id": "write",
+      "show": "two hundred and five hundred thirty-seven thousandths",
+      "a": "200.537",
+      "no": {
+       "2,000.537": "whole-part-off",
+       "200,537": "forgets-the-point"
+      }
+     },
+     {
+      "id": "write",
+      "show": "seven and fifteen hundredths",
+      "a": "7.15",
+      "no": {
+       "715": "forgets-the-point",
+       "70.15": "whole-part-off"
+      }
+     },
+     {
+      "id": "write",
+      "show": "twelve and six hundred forty-three thousandths",
+      "a": "12.643",
+      "no": {
+       "120.643": "whole-part-off",
+       "12,643": "forgets-the-point"
+      }
+     },
+     {
+      "id": "write",
+      "show": "twelve and seventy-seven hundredths",
+      "a": "12.77",
+      "no": {
+       "12.077": "one-place-off",
+       "1,277": "forgets-the-point"
+      }
+     },
+     {
+      "id": "write",
+      "show": "three hundred and sixty-five hundredths",
+      "a": "300.65",
+      "no": {
+       "300.065": "one-place-off",
+       "300.0065": "two-places-off"
+      }
+     },
+     {
+      "id": "write",
+      "show": "thirty and twenty-seven hundredths",
+      "a": "30.27",
+      "no": {
+       "300.27": "whole-part-off",
+       "3,027": "forgets-the-point"
+      }
+     },
+     {
+      "id": "write",
+      "show": "seven and eighty-six hundredths",
+      "a": "7.86",
+      "no": {
+       "7.0086": "two-places-off",
+       "70.86": "whole-part-off"
+      }
+     },
+     {
+      "id": "write",
+      "show": "forty and four hundredths",
+      "a": "40.04",
+      "no": {
+       "40.004": "one-place-off",
+       "40.0004": "two-places-off"
+      }
+     },
+     {
+      "id": "write",
+      "show": "two and twenty-seven hundredths",
+      "a": "2.27",
+      "no": {
+       "227": "forgets-the-point",
+       "20.27": "whole-part-off"
+      }
+     },
+     {
+      "id": "write",
+      "show": "three hundred and eighty-four hundredths",
+      "a": "300.84",
+      "no": {
+       "3,000.84": "whole-part-off",
+       "30,084": "forgets-the-point"
+      }
+     },
+     {
+      "id": "write",
+      "show": "three hundred and ninety-four hundredths",
+      "a": "300.94",
+      "no": {
+       "300.094": "one-place-off",
+       "300.0094": "two-places-off"
+      }
+     },
+     {
+      "id": "write",
+      "show": "forty and three tenths",
+      "a": "40.3",
+      "no": {
+       "403": "forgets-the-point",
+       "400.3": "whole-part-off"
+      }
+     },
+     {
+      "id": "write",
+      "show": "one hundred five and seven tenths",
+      "a": "105.7",
+      "no": {
+       "105.07": "one-place-off",
+       "1,050.7": "whole-part-off"
+      }
+     },
+     {
+      "id": "write",
+      "show": "one hundred five and three tenths",
+      "a": "105.3",
+      "no": {
+       "105.03": "one-place-off",
+       "105.003": "two-places-off"
+      }
+     },
+     {
+      "id": "write",
+      "show": "twelve and seven tenths",
+      "a": "12.7",
+      "no": {
+       "127": "forgets-the-point",
+       "120.7": "whole-part-off"
+      }
+     },
+     {
+      "id": "write",
+      "show": "two hundred and fifty-eight hundredths",
+      "a": "200.58",
+      "no": {
+       "200.058": "one-place-off",
+       "2,000.58": "whole-part-off"
+      }
+     },
+     {
+      "id": "write",
+      "show": "seven and seven hundred seventy-eight thousandths",
+      "a": "7.778",
+      "no": {
+       "70.778": "whole-part-off",
+       "7,778": "forgets-the-point"
+      }
+     },
+     {
+      "id": "write",
+      "show": "twelve and ninety-three hundredths",
+      "a": "12.93",
+      "no": {
+       "12.093": "one-place-off",
+       "12.0093": "two-places-off"
+      }
+     },
+     {
+      "id": "write",
+      "show": "one hundred five and forty-two hundredths",
+      "a": "105.42",
+      "no": {
+       "105.042": "one-place-off",
+       "105.0042": "two-places-off"
+      }
+     },
+     {
+      "id": "write",
+      "show": "two and four tenths",
+      "a": "2.4",
+      "no": {
+       "2.04": "one-place-off",
+       "20.4": "whole-part-off"
+      }
+     },
+     {
+      "id": "write",
+      "show": "five and ninety-five hundredths",
+      "a": "5.95",
+      "no": {
+       "595": "forgets-the-point",
+       "50.95": "whole-part-off"
+      }
+     },
+     {
+      "id": "write",
+      "show": "seven and two tenths",
+      "a": "7.2",
+      "no": {
+       "7.02": "one-place-off",
+       "7.002": "two-places-off"
+      }
+     },
+     {
+      "id": "write",
+      "show": "forty and thirty-three hundredths",
+      "a": "40.33",
+      "no": {
+       "40.033": "one-place-off",
+       "4,033": "forgets-the-point"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-is-its-name",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "name",
+    "items": [
+     {
+      "id": "read",
+      "show": "300.1",
+      "a": "three hundred and one tenth",
+      "no": {
+       "three hundred and one hundredth": "names-the-wrong-place",
+       "three hundred and one thousandth": "names-the-wrong-place"
+      }
+     },
+     {
+      "id": "read",
+      "show": "105.1",
+      "a": "one hundred five and one tenth",
+      "no": {
+       "one hundred five and one hundredth": "names-the-wrong-place",
+       "one hundred five and one thousandth": "names-the-wrong-place"
+      }
+     },
+     {
+      "id": "read",
+      "show": "300.6",
+      "a": "three hundred and six tenths",
+      "no": {
+       "three hundred and six hundredths": "names-the-wrong-place",
+       "three hundred and six thousandths": "names-the-wrong-place"
+      }
+     },
+     {
+      "id": "read",
+      "show": "1.9",
+      "a": "one and nine tenths",
+      "no": {
+       "one and nine hundredths": "names-the-wrong-place",
+       "one and nine thousandths": "names-the-wrong-place"
+      }
+     },
+     {
+      "id": "read",
+      "show": "5.6",
+      "a": "five and six tenths",
+      "no": {
+       "five and six hundredths": "names-the-wrong-place",
+       "five and six thousandths": "names-the-wrong-place"
+      }
+     },
+     {
+      "id": "read",
+      "show": "30.3",
+      "a": "thirty and three tenths",
+      "no": {
+       "thirty and three hundredths": "names-the-wrong-place",
+       "thirty and three thousandths": "names-the-wrong-place"
+      }
+     },
+     {
+      "id": "read",
+      "show": "7.9",
+      "a": "seven and nine tenths",
+      "no": {
+       "seven and nine hundredths": "names-the-wrong-place",
+       "seven and nine thousandths": "names-the-wrong-place"
+      }
+     },
+     {
+      "id": "read",
+      "show": "300.3",
+      "a": "three hundred and three tenths",
+      "no": {
+       "three hundred and three hundredths": "names-the-wrong-place",
+       "three hundred and three thousandths": "names-the-wrong-place"
+      }
+     },
+     {
+      "id": "read",
+      "show": "200.4",
+      "a": "two hundred and four tenths",
+      "no": {
+       "two hundred and four hundredths": "names-the-wrong-place",
+       "two hundred and four thousandths": "names-the-wrong-place"
+      }
+     },
+     {
+      "id": "read",
+      "show": "40.1",
+      "a": "forty and one tenth",
+      "no": {
+       "forty and one hundredth": "names-the-wrong-place",
+       "forty and one thousandth": "names-the-wrong-place"
+      }
+     },
+     {
+      "id": "read",
+      "show": "40.2",
+      "a": "forty and two tenths",
+      "no": {
+       "forty and two hundredths": "names-the-wrong-place",
+       "forty and two thousandths": "names-the-wrong-place"
+      }
+     },
+     {
+      "id": "read",
+      "show": "12.14",
+      "a": "twelve and fourteen hundredths",
+      "no": {
+       "twelve and fourteen tenths": "names-the-wrong-place",
+       "twelve and fourteen thousandths": "names-the-wrong-place"
+      }
+     },
+     {
+      "id": "read",
+      "show": "7.66",
+      "a": "seven and sixty-six hundredths",
+      "no": {
+       "seven and sixty-six thousandths": "names-the-wrong-place",
+       "seven sixty-six hundredths": "drops-the-word-and"
+      }
+     },
+     {
+      "id": "read",
+      "show": "40.96",
+      "a": "forty and ninety-six hundredths",
+      "no": {
+       "forty and ninety-six tenths": "names-the-wrong-place",
+       "forty and ninety-six thousandths": "names-the-wrong-place"
+      }
+     },
+     {
+      "id": "read",
+      "show": "300.06",
+      "a": "three hundred and six hundredths",
+      "no": {
+       "three hundred and six tenths": "names-the-wrong-place",
+       "three hundred and six thousandths": "names-the-wrong-place"
+      }
+     },
+     {
+      "id": "read",
+      "show": "40.52",
+      "a": "forty and fifty-two hundredths",
+      "no": {
+       "forty and fifty-two thousandths": "names-the-wrong-place",
+       "forty fifty-two hundredths": "drops-the-word-and"
+      }
+     },
+     {
+      "id": "read",
+      "show": "105.33",
+      "a": "one hundred five and thirty-three hundredths",
+      "no": {
+       "one hundred five and thirty-three tenths": "names-the-wrong-place",
+       "one hundred five and thirty-three thousandths": "names-the-wrong-place"
+      }
+     },
+     {
+      "id": "read",
+      "show": "105.51",
+      "a": "one hundred five and fifty-one hundredths",
+      "no": {
+       "one hundred five and fifty-one thousandths": "names-the-wrong-place",
+       "one hundred five fifty-one hundredths": "drops-the-word-and"
+      }
+     },
+     {
+      "id": "read",
+      "show": "105.44",
+      "a": "one hundred five and forty-four hundredths",
+      "no": {
+       "one hundred five and forty-four tenths": "names-the-wrong-place",
+       "one hundred five and forty-four thousandths": "names-the-wrong-place"
+      }
+     },
+     {
+      "id": "read",
+      "show": "2.94",
+      "a": "two and ninety-four hundredths",
+      "no": {
+       "two and ninety-four thousandths": "names-the-wrong-place",
+       "two ninety-four hundredths": "drops-the-word-and"
+      }
+     },
+     {
+      "id": "read",
+      "show": "2.45",
+      "a": "two and forty-five hundredths",
+      "no": {
+       "two and forty-five tenths": "names-the-wrong-place",
+       "two and forty-five thousandths": "names-the-wrong-place"
+      }
+     },
+     {
+      "id": "read",
+      "show": "30.36",
+      "a": "thirty and thirty-six hundredths",
+      "no": {
+       "thirty and thirty-six thousandths": "names-the-wrong-place",
+       "thirty thirty-six hundredths": "drops-the-word-and"
+      }
+     },
+     {
+      "id": "read",
+      "show": "40.24",
+      "a": "forty and twenty-four hundredths",
+      "no": {
+       "forty and twenty-four tenths": "names-the-wrong-place",
+       "forty and twenty-four thousandths": "names-the-wrong-place"
+      }
+     },
+     {
+      "id": "read",
+      "show": "5.072",
+      "a": "five and seventy-two thousandths",
+      "no": {
+       "five and seventy-two hundredths": "names-the-wrong-place",
+       "five seventy-two thousandths": "drops-the-word-and"
+      }
+     },
+     {
+      "id": "read",
+      "show": "5.078",
+      "a": "five and seventy-eight thousandths",
+      "no": {
+       "five and seventy-eight tenths": "names-the-wrong-place",
+       "five and seventy-eight hundredths": "names-the-wrong-place"
+      }
+     },
+     {
+      "id": "read",
+      "show": "12.054",
+      "a": "twelve and fifty-four thousandths",
+      "no": {
+       "twelve and fifty-four hundredths": "names-the-wrong-place",
+       "twelve fifty-four thousandths": "drops-the-word-and"
+      }
+     },
+     {
+      "id": "read",
+      "show": "1.084",
+      "a": "one and eighty-four thousandths",
+      "no": {
+       "one and eighty-four tenths": "names-the-wrong-place",
+       "one and eighty-four hundredths": "names-the-wrong-place"
+      }
+     },
+     {
+      "id": "read",
+      "show": "12.027",
+      "a": "twelve and twenty-seven thousandths",
+      "no": {
+       "twelve and twenty-seven hundredths": "names-the-wrong-place",
+       "twelve twenty-seven thousandths": "drops-the-word-and"
+      }
+     },
+     {
+      "id": "read",
+      "show": "1.006",
+      "a": "one and six thousandths",
+      "no": {
+       "one and six tenths": "names-the-wrong-place",
+       "one and six hundredths": "names-the-wrong-place"
+      }
+     },
+     {
+      "id": "read",
+      "show": "105.084",
+      "a": "one hundred five and eighty-four thousandths",
+      "no": {
+       "one hundred five and eighty-four tenths": "names-the-wrong-place",
+       "one hundred five and eighty-four hundredths": "names-the-wrong-place"
+      }
+     },
+     {
+      "id": "read",
+      "show": "40.063",
+      "a": "forty and sixty-three thousandths",
+      "no": {
+       "forty and sixty-three hundredths": "names-the-wrong-place",
+       "forty sixty-three thousandths": "drops-the-word-and"
+      }
+     },
+     {
+      "id": "read",
+      "show": "7.098",
+      "a": "seven and ninety-eight thousandths",
+      "no": {
+       "seven and ninety-eight tenths": "names-the-wrong-place",
+       "seven and ninety-eight hundredths": "names-the-wrong-place"
+      }
+     },
+     {
+      "id": "read",
+      "show": "5.058",
+      "a": "five and fifty-eight thousandths",
+      "no": {
+       "five and fifty-eight hundredths": "names-the-wrong-place",
+       "five fifty-eight thousandths": "drops-the-word-and"
+      }
+     },
+     {
+      "id": "read",
+      "show": "12.094",
+      "a": "twelve and ninety-four thousandths",
+      "no": {
+       "twelve and ninety-four tenths": "names-the-wrong-place",
+       "twelve and ninety-four hundredths": "names-the-wrong-place"
+      }
+     },
+     {
+      "id": "read",
+      "show": "300.066",
+      "a": "three hundred and sixty-six thousandths",
+      "no": {
+       "three hundred and sixty-six hundredths": "names-the-wrong-place",
+       "three hundred sixty-six thousandths": "drops-the-word-and"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "put-it-together",
+   "can": "parts",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "build",
+    "items": [
+     {
+      "id": "parts",
+      "show": "8 + 6/1,000",
+      "a": "8.006",
+      "no": {
+       "14": "adds-the-digits-as-whole-numbers",
+       "8.06": "one-place-off"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "8 + 5/10 + 0.003",
+      "a": "8.503",
+      "no": {
+       "8.53": "drops-the-empty-place",
+       "8.0503": "one-place-off"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "3 + 0.9",
+      "a": "3.9",
+      "no": {
+       "3.09": "one-place-off",
+       "3.009": "two-places-off"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "10 + 0.1",
+      "a": "10.1",
+      "no": {
+       "11": "adds-the-digits-as-whole-numbers",
+       "10.01": "one-place-off"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "20 + 8/10",
+      "a": "20.8",
+      "no": {
+       "20.08": "one-place-off",
+       "20.008": "two-places-off"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "1 + 9/100 + 0.004",
+      "a": "1.094",
+      "no": {
+       "14": "adds-the-digits-as-whole-numbers",
+       "1.94": "drops-the-empty-place"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "1 + 0.001",
+      "a": "1.001",
+      "no": {
+       "2": "adds-the-digits-as-whole-numbers",
+       "1.0001": "one-place-off"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "40 + 0.007",
+      "a": "40.007",
+      "no": {
+       "40.7": "drops-the-empty-place",
+       "40.07": "one-place-off"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "10 + 3/100",
+      "a": "10.03",
+      "no": {
+       "10.003": "one-place-off",
+       "10.0003": "two-places-off"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "1 + 3/10",
+      "a": "1.3",
+      "no": {
+       "4": "adds-the-digits-as-whole-numbers",
+       "1.003": "two-places-off"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "3 + 0.07 + 0.009",
+      "a": "3.079",
+      "no": {
+       "3.0079": "one-place-off",
+       "3.00079": "two-places-off"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "2 + 0.9 + 7/1,000",
+      "a": "2.907",
+      "no": {
+       "18": "adds-the-digits-as-whole-numbers",
+       "2.97": "drops-the-empty-place"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "3 + 4/100 + 0.007",
+      "a": "3.047",
+      "no": {
+       "3.0047": "one-place-off",
+       "3.00047": "two-places-off"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "10 + 0.003",
+      "a": "10.003",
+      "no": {
+       "10.3": "drops-the-empty-place",
+       "10.0003": "one-place-off"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "2 + 3/1,000",
+      "a": "2.003",
+      "no": {
+       "5": "adds-the-digits-as-whole-numbers",
+       "2.03": "one-place-off"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "6 + 4/100",
+      "a": "6.04",
+      "no": {
+       "6.4": "drops-the-empty-place",
+       "6.004": "one-place-off"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "6 + 0.06 + 0.008",
+      "a": "6.068",
+      "no": {
+       "6.0068": "one-place-off",
+       "6.00068": "two-places-off"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "6 + 0.2",
+      "a": "6.2",
+      "no": {
+       "8": "adds-the-digits-as-whole-numbers",
+       "6.002": "two-places-off"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "3 + 5/10",
+      "a": "3.5",
+      "no": {
+       "3.05": "one-place-off",
+       "3.005": "two-places-off"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "1 + 0.03",
+      "a": "1.03",
+      "no": {
+       "4": "adds-the-digits-as-whole-numbers",
+       "1.3": "drops-the-empty-place"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "8 + 0.007",
+      "a": "8.007",
+      "no": {
+       "15": "adds-the-digits-as-whole-numbers",
+       "8.07": "one-place-off"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "3 + 0.07",
+      "a": "3.07",
+      "no": {
+       "3.007": "one-place-off",
+       "3.0007": "two-places-off"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "1 + 3/100",
+      "a": "1.03",
+      "no": {
+       "1.3": "drops-the-empty-place",
+       "1.003": "one-place-off"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "8 + 7/10",
+      "a": "8.7",
+      "no": {
+       "15": "adds-the-digits-as-whole-numbers",
+       "8.007": "two-places-off"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "20 + 0.006",
+      "a": "20.006",
+      "no": {
+       "20.6": "drops-the-empty-place",
+       "20.06": "one-place-off"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "1 + 0.3",
+      "a": "1.3",
+      "no": {
+       "1.03": "one-place-off",
+       "1.003": "two-places-off"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "40 + 0.03",
+      "a": "40.03",
+      "no": {
+       "43": "adds-the-digits-as-whole-numbers",
+       "40.3": "drops-the-empty-place"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "1 + 2/10",
+      "a": "1.2",
+      "no": {
+       "1.02": "one-place-off",
+       "1.002": "two-places-off"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "20 + 9/1,000",
+      "a": "20.009",
+      "no": {
+       "20.00009": "two-places-off",
+       "20.09": "one-place-off"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "8 + 5/1,000",
+      "a": "8.005",
+      "no": {
+       "13": "adds-the-digits-as-whole-numbers",
+       "8.5": "drops-the-empty-place"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "6 + 0.004",
+      "a": "6.004",
+      "no": {
+       "10": "adds-the-digits-as-whole-numbers",
+       "6.4": "drops-the-empty-place"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "2 + 3/10",
+      "a": "2.3",
+      "no": {
+       "5": "adds-the-digits-as-whole-numbers",
+       "2.003": "two-places-off"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "3 + 0.6 + 4/1,000",
+      "a": "3.604",
+      "no": {
+       "3.0604": "one-place-off",
+       "3.00604": "two-places-off"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "2 + 7/1,000",
+      "a": "2.007",
+      "no": {
+       "2.7": "drops-the-empty-place",
+       "2.0007": "one-place-off"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "2 + 6/10 + 0.007",
+      "a": "2.607",
+      "no": {
+       "15": "adds-the-digits-as-whole-numbers",
+       "2.67": "drops-the-empty-place"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "1 + 8/100",
+      "a": "1.08",
+      "no": {
+       "1.008": "one-place-off",
+       "1.0008": "two-places-off"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "8 + 0.08",
+      "a": "8.08",
+      "no": {
+       "8.8": "drops-the-empty-place",
+       "8.008": "one-place-off"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "2 + 7/10",
+      "a": "2.7",
+      "no": {
+       "2.07": "one-place-off",
+       "2.007": "two-places-off"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "10 + 0.09",
+      "a": "10.09",
+      "no": {
+       "19": "adds-the-digits-as-whole-numbers",
+       "10.9": "drops-the-empty-place"
+      }
+     },
+     {
+      "id": "parts",
+      "show": "20 + 5/10",
+      "a": "20.5",
+      "no": {
+       "25": "adds-the-digits-as-whole-numbers",
+       "20.005": "two-places-off"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "numbers-over-the-phone",
+   "can": "phone",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "5.03",
+      "an": "five and three hundredths",
+      "b": "5.3",
+      "bn": "five and three tenths"
+     },
+     {
+      "a": "0.012",
+      "an": "twelve thousandths",
+      "b": "0.12",
+      "bn": "twelve hundredths"
+     },
+     {
+      "a": "200.5",
+      "an": "two hundred and five tenths",
+      "b": "0.205",
+      "bn": "two hundred five thousandths"
+     },
+     {
+      "a": "40.07",
+      "an": "forty and seven hundredths",
+      "b": "40.7",
+      "bn": "forty and seven tenths"
+     },
+     {
+      "a": "1.006",
+      "an": "one and six thousandths",
+      "b": "1.06",
+      "bn": "one and six hundredths"
+     }
+    ]
+   },
+   "materials": "paper and pencil for both | a play phone, or sit back to back",
+   "setup": "you see each other's paper only at the end",
+   "ask": "say into the phone: {an} | your child writes the number | then say: {bn} | then your child tells you two numbers and you write | compare | answer: {a} and {b} | ask: which word told you where the digits go?",
+   "watch": [
+    {
+     "see": "listens for the end of the name and counts places",
+     "means": "may know what the last word does",
+     "next": "try a longer one: three hundred seven thousandths, 0.307"
+    },
+    {
+     "see": "writes the digits in the wrong places",
+     "means": "very common",
+     "next": "write the places as a table: tenths, hundredths, thousandths"
+    },
+    {
+     "see": "says it with point: five point zero three",
+     "means": "right, and quick",
+     "next": "ask: and with the name of the place?"
+    },
+    {
+     "see": "mixes up tens and tenths",
+     "means": "they sound alike",
+     "next": "say the end of the word loudly"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-does-the-label-say",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "a bottle holds 1.75 liters",
+      "a": "one liter and seventy-five hundredths; three fourths of a liter more than 1",
+      "x": "would 1.075 liters be more or less?",
+      "y": "less: 1.075 has no tenths"
+     },
+     {
+      "w": "a race was won by 0.08 seconds",
+      "a": "eight hundredths of a second",
+      "x": "is that more or less than a tenth of a second?",
+      "y": "less: a tenth is ten hundredths"
+     },
+     {
+      "w": "a coin is 1.35 millimeters thick",
+      "a": "one millimeter and thirty-five hundredths",
+      "x": "about how thick are ten of them?",
+      "y": "13.5 millimeters"
+     },
+     {
+      "w": "a hair is about 0.07 millimeters thick",
+      "a": "seven hundredths of a millimeter",
+      "x": "how many side by side make about 1 millimeter?",
+      "y": "about 14; some hairs are much thinner or thicker"
+     },
+     {
+      "w": "a parcel weighs 2.040 kilograms",
+      "a": "two kilograms and forty thousandths, which is 40 grams",
+      "x": "does the last zero change the weight?",
+      "y": "no: 2.040 and 2.04 are the same"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write only the number and the unit on paper: {w}",
+   "ask": "ask: what does this number say? read it with its place name | answer: {a} | then: {x} | answer: {y} | then look for a number with a point on something at home and read that",
+   "watch": [
+    {
+     "see": "names the place and says what it means for the thing",
+     "means": "may read the number as an amount",
+     "next": "ask: how would you write half of it?"
+    },
+    {
+     "see": "reads it digit by digit",
+     "means": "fine for telling it on; the size stays hidden",
+     "next": "ask: is the part after the point more or less than one half?"
+    },
+    {
+     "see": "answers the second question right away",
+     "means": "may see the size at once",
+     "next": "ask: how did you know?"
+    },
+    {
+     "see": "cannot find a number at home",
+     "means": "look at bottles, a scale, a receipt",
+     "next": "or make up a price"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what one digit is worth": "decimal-place-value",
+  "which is more": "comparing-decimals"
+ },
+ "sources": [
+  "https://www.e-iji.net/dosyalar/iji_2019_2_26.pdf",
+  "https://www.ef.com/wwen/english-resources/english-grammar/numbers-english/",
+  "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=106856",
+  "https://www.albert.io/blog/reading-and-writing-decimals-worksheets-5th-grade/study-guide/"
+ ],
+ "lines": {
+  "name.write": "How do you write this in digits?",
+  "name.write.why": "the last word names the place of the last digit; fill empty places with zeros; the word and is the point | for example: five and three hundredths ends in the hundredths, so 5.03",
+  "name.read": "What is this number called?",
+  "name.read.why": "count the places after the point: tenths, hundredths, thousandths; the place of the last digit gives the name | for example: 0.12 ends in the hundredths: twelve hundredths",
+  "build.parts": "Which number is this, put together?",
+  "build.parts.why": "put each part into its own place and write 0 where a place is empty | for example: 3 + 6/100 is 3.06"
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "title": "The water cycle",
+ "intro": "Your child is learning how water keeps moving between sea, air, land and ice. The sun lifts it into the air, and gravity pulls it down again.",
+ "errors": {
+  "mixes-the-changes": {
+   "means": "Your child may be naming another change of state. The four names are easy to swap.",
+   "next": "Ask, \"What was it before, and what is it now: ice, liquid or gas?\""
+  },
+  "cloud-is-gas": {
+   "means": "Your child may think clouds, mist or steam that can be seen are gas, since they float as gas does.",
+   "next": "Ask, \"Can you see the air in this room? So can you see a gas like this?\""
+  },
+  "one-fixed-circle": {
+   "means": "Your child may think each drop goes round in the same circle, since pictures show one ring of arrows.",
+   "next": "Ask, \"What else could happen to this drop?\""
+  },
+  "salt-goes-along": {
+   "means": "Your child may think salt or dirt goes up with the water, since it was all mixed before.",
+   "next": "Let a spoon of salty water dry. Ask, \"What is left on the plate?\""
+  },
+  "stops-sometimes": {
+   "means": "Your child may think the cycle stops at night, in winter or over land, since pictures show the sun and the sea.",
+   "next": "Ask, \"Where is it day now? Where is it warm?\""
+  },
+  "water-is-made": {
+   "means": "Your child may think water is made new or used up, since puddles vanish and rain seems to come from nowhere.",
+   "next": "Ask, \"Where was this water yesterday?\""
+  },
+  "wrong-group": {
+   "means": "It may be a guess, or the groups may be new to your child.",
+   "next": "Read the reason together, then ask for one more thing that belongs in that group."
+  }
+ },
+ "tasks": {
+  "which-change": {
+   "title": "Which change?",
+   "about": "This checks whether your child can name the change of state behind a scene."
+  },
+  "follow-the-water": {
+   "title": "Follow the water",
+   "about": "This checks whether your child can explain what drives the cycle and what it leaves behind."
+  },
+  "roll-a-drop": {
+   "title": "Roll a drop",
+   "materials": "A die, a large sheet of paper with seven fields (sea, air, cloud, land, river, underground, ice), a button as the drop and paper for the diary.",
+   "setup": "Write the rules on the fields. Sea: 1 to 4 stay, 5 or 6 into the air. Air: 1 or 2 stay, 3 to 6 cloud. Cloud: 1 to 4 sea, 5 land, 6 ice. Land: 1 or 2 underground, 3 or 4 river, 5 or 6 air. River: 1 to 5 sea, 6 air. Underground: 1 to 5 stay, 6 river. Ice: 1 to 5 stay, 6 river. The drop starts in {start}.",
+   "say": "Roll twelve times, move, and write one line for each move: where am I, and what changed me? Words to use: evaporate, condense, melt, freeze, fall, flow. Then the other one plays from the same field. Compare the two diaries and ask, \"Same start, same path?\" Ask, \"{q}\" Answer: {a}. Ask, \"Which arrow would you add to make the game more real?\"",
+   "watch": [
+    {
+     "see": "Is annoyed at being stuck.",
+     "means": "Real drops are stuck for a long time too.",
+     "next": "Ask, \"Which field held you longest? Is it so in the real world?\""
+    },
+    {
+     "see": "Uses the words for the changes.",
+     "means": "Your child is linking the names to the paths.",
+     "next": "Ask, \"Which change needs warmth, and which one cooling?\""
+    },
+    {
+     "see": "Says one drop goes everywhere in one circle.",
+     "means": "The usual picture shows that.",
+     "next": "Lay the diaries side by side and ask, \"Is there one circle?\""
+    }
+   ],
+   "safety": "The die and the button are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "why were you stuck in the sea so often?": "Why were you stuck in the sea so often?",
+    "what had to happen before you could leave?": "What had to happen before you could leave?",
+    "how many ways lead out of the cloud?": "How many ways lead out of the cloud?",
+    "the ice had to melt; in real ice that can take hundreds of years": "the ice had to melt, and in real ice that can take hundreds of years",
+    "rain on the sea, rain on land, snow on a mountain": "rain on the sea, rain on land and snow on a mountain"
+   }
+  },
+  "fix-the-picture": {
+   "title": "Fix the picture",
+   "materials": "Paper and pencils.",
+   "setup": "You draw it quickly, just as told: {pic}.",
+   "say": "Say, \"This was in an old book. What would you change?\" Your child mends it and adds arrows and names. What may be said: {miss}. Ask, \"Where does the sun do the work, and where does gravity?\" Color these arrows in two colors. Ask, \"What can no picture show well?\" (How long each part takes.)",
+   "watch": [
+    {
+     "see": "Adds only more rain.",
+     "means": "Your child sees the way down best.",
+     "next": "Ask, \"How does the water get up again?\""
+    },
+    {
+     "see": "Colors the arrows by sun and gravity.",
+     "means": "Your child sees what drives the cycle.",
+     "next": "Ask, \"Which arrow has the most water?\""
+    }
+   ],
+   "safety": "Use pencils sitting down.",
+   "values": {
+    "a sun, a sea, one cloud, rain on the sea; arrows in a ring": "a sun, a sea, one cloud and rain on the sea, with arrows in a ring",
+    "arrows from the sea to the cloud with the word: steam, and boiling bubbles in the sea": "arrows from the sea to the cloud with the word steam, and boiling bubbles in the sea",
+    "a mountain with rain; all the water runs over the ground to the sea": "a mountain with rain, where all the water runs over the ground to the sea",
+    "land: rivers, plants, ice and water underground; much rain does fall on the sea, so the ring is right but not the whole story": "the land is missing, with rivers, plants, ice and water underground (much rain does fall on the sea, so the ring is right but not the whole story)",
+    "the sea does not boil: water leaves its top at any temperature, as a gas nobody can see": "the sea does not boil, and water leaves its top at any temperature, as a gas nobody can see",
+    "a cloud is no bag: it is made of tiny drops; when they join and get heavy, they fall": "a cloud is no bag, because it is made of tiny drops, which fall when they join and get heavy",
+    "a part sinks into the ground, a part is taken up by roots, a part dries up at once": "a part sinks into the ground, a part is taken up by roots and a part dries up at once"
+   }
+  },
+  "where-does-our-rain-go": {
+   "title": "Where does our rain go?",
+   "materials": "Paper and pencil, and a map of the town, on paper or on a screen.",
+   "setup": "Look at {spot} from a window or from a dry path, after the rain and not during it.",
+   "say": "Ask, \"A drop lands there. Can you draw its way for as long as you can?\" A likely path: {path}. Find the next brook, river or lake on the map. Ask, \"Where could the drop leave the path and go back into the air? What does it pick up on its way?\" (Oil, leaves, trash.) Ask, \"What could people do so that more of it sinks in?\"",
+   "watch": [
+    {
+     "see": "Stops the drawing at the drain.",
+     "means": "What is under the street is out of sight.",
+     "next": "Say, \"The pipe goes on.\" Ask, \"Where do you think it comes out?\""
+    },
+    {
+     "see": "Draws a branch back to the sky.",
+     "means": "Your child sees that there are many paths.",
+     "next": "Ask, \"On which day would that branch be thickest?\""
+    }
+   ],
+   "safety": "Stay away from storm drains, ditches, brooks and flooded streets during and after rain: the water rises fast, and fast water only 6 inches deep can knock over a grown-up. Stay together and away from traffic. Go indoors at the first thunder.",
+   "values": {
+    "roof, gutter, pipe, then a drain or the lawn; from there a brook, a river, the sea, or into the ground": "roof, gutter, pipe, then a drain or the lawn, and from there a brook, a river, the sea, or into the ground",
+    "it can hardly sink in: it runs to a storm drain, in many places straight to a brook; a part dries up": "it can hardly sink in, so it runs to a storm drain, in many places straight to a brook, and a part dries up",
+    "most of it sinks in: roots take some, some goes deeper; little runs off": "most of it sinks in, where roots take some and some goes deeper, and little runs off"
+   }
+  }
+ },
+ "lines": {
+  "wchange": "What is the water doing here? Tap one. Then tap the check mark.",
+  "wchange.ev": "Liquid water leaves into the air as a gas that nobody can see.",
+  "wchange.co": "Water from the air cools and becomes tiny drops.",
+  "wchange.fr": "Liquid water gets so cold that it becomes solid.",
+  "wchange.me": "Ice gets warm enough to become liquid.",
+  "wc.salt": "Why is rain not salty? Tap one. Then tap the check mark.",
+  "wc.salt.why": "When water evaporates, the salt stays in the sea.",
+  "wc.sun": "What would happen to the water cycle? Tap one. Then tap the check mark.",
+  "wc.sun.why": "The warmth of the sun turns water into gas and also drives the wind.",
+  "wc.down": "What do all three have in common? Tap one. Then tap the check mark.",
+  "wc.down.why": "The sun does the lifting, and gravity does the way down.",
+  "wc.see": "What is the white stuff? Tap one. Then tap the check mark.",
+  "wc.see.why": "Water as a gas cannot be seen. What you see are drops.",
+  "wc.night": "Is the water cycle at rest? Tap one. Then tap the check mark.",
+  "wc.night.why": "Somewhere the sun always shines, and wind and gravity work at night too. Even snow slowly gives water to the air.",
+  "wc.drop": "Which one may be back in the air today? Tap one. Then tap the check mark.",
+  "wc.drop.why": "Each drop has its own path. In a glacier, a river of ice, water can stay for hundreds of years or more.",
+  "wc.tree": "Where does the water come from? Tap one. Then tap the check mark.",
+  "wc.tree.why": "Roots take water from the soil, and leaves give it to the air.",
+  "wc.new": "What would you answer? Tap one. Then tap the check mark.",
+  "wc.new.why": "Clouds are drops that come from water in the air. That water came up from the ground and the sea.",
+  "wc.ground": "Where does its water come from? Tap one. Then tap the check mark.",
+  "wc.ground.why": "Rain that sank in weeks or months ago comes out again in springs and brooks.",
+  "wc.dirt": "What is left on the street? Tap one. Then tap the check mark.",
+  "wc.dirt.why": "Only the water leaves. So the water that rises is clean, though rain can pick up dust on its way down.",
+  "wc.heavy": "Why does it not drop at once? Tap one. Then tap the check mark.",
+  "wc.heavy.why": "Tiny drops sink so slowly that rising air holds them up. Only when they join do they fall as rain."
+ }
+}

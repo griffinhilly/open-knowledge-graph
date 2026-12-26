@@ -1,0 +1,297 @@
+{
+ "title": "Turns and flips",
+ "intro": "The child is learning that a turn spins a figure around a point, and a flip makes a mirror picture over a line. Both keep size and shape.",
+ "errors": {
+  "forgets-one-of-the-turns": {
+   "means": "The child may lose one of the turns.",
+   "next": "Do it with a pencil on the table, one turn at a time."
+  },
+  "ignores-the-direction": {
+   "means": "The child may not look at the words clockwise and counterclockwise.",
+   "next": "Do it with a pencil on the table."
+  },
+  "loses-track": {
+   "means": "The child may mix up the moves.",
+   "next": "Write down what you have after each move."
+  },
+  "miscounts-the-turn": {
+   "means": "The child may lose count of the quarters.",
+   "next": "Count in quarters: 90 is one, 180 is two, 270 is three."
+  },
+  "mixes-up-the-two-flips": {
+   "means": "The child may not look which way the line runs.",
+   "next": "Fold the paper on the line."
+  },
+  "stops-after-one-move": {
+   "means": "The child may lose the second move.",
+   "next": "Write down what you have after each move."
+  },
+  "takes-a-flip-for-the-turn": {
+   "means": "The child may turn it and flip it at the same time.",
+   "next": "Write it on thin paper and turn the paper flat on the table."
+  },
+  "takes-a-turn-for-the-flip": {
+   "means": "The child may turn the paper round instead of over.",
+   "next": "Write it on thin paper and turn the paper over."
+  },
+  "takes-a-turned-one": {
+   "means": "The child may see only that it lies another way.",
+   "next": "Trace it and turn the tracing over. Ask, \"Does it fit now?\""
+  },
+  "takes-another-figure": {
+   "means": "The child may look at the rough shape only.",
+   "next": "Count the squares in each arm."
+  },
+  "turns-the-other-way": {
+   "means": "The child may mix up the two directions.",
+   "next": "Clockwise is the way the hands of a clock go."
+  }
+ },
+ "tasks": {
+  "find-the-flipped-one": {
+   "title": "Find the flipped one",
+   "about": "In this game the child finds the mirror picture among turned ones."
+  },
+  "b-d-p-q": {
+   "title": "b, d, p and q",
+   "about": "In this game the child follows b, d, p and q through turns and flips."
+  },
+  "one-turn-for-two": {
+   "title": "One turn for two",
+   "about": "In this game the child puts two turns together."
+  },
+  "numbers-on-their-head": {
+   "title": "Numbers upside down",
+   "materials": "Slips of paper and a pencil.",
+   "setup": "Write {n} on a slip in simple digits. Make 1 a plain stroke and 0, 6, 8 and 9 round. Draw a line under the number to show which way is up.",
+   "say": "Ask, \"I will give the slip a half turn. Which number will you read then?\" Write the guess, then turn it and look. Ask, \"What happened to each digit? To their order?\" Then ask for all two-digit numbers that stay the same after a half turn. Answer: {n} becomes {a}, because {w}. The ones that stay the same are 11, 69, 88 and 96.",
+   "watch": [
+    {
+     "see": "Turns each digit and swaps the order.",
+     "means": "The child may keep both changes in mind.",
+     "next": "Ask, \"And numbers with three digits that stay the same?\""
+    },
+    {
+     "see": "Turns the digits and keeps the order.",
+     "means": "The child may think of each digit alone.",
+     "next": "Ask, \"Where does the first digit go when the slip turns?\""
+    },
+    {
+     "see": "Writes the mirror picture.",
+     "means": "The child may flip instead of turn.",
+     "next": "Hold the slip flat on the table and turn it."
+    },
+    {
+     "see": "Finds more numbers with 2 or 5.",
+     "means": "That is right, if they are written with corners as on a calculator.",
+     "next": "Look at them on such a display."
+    }
+   ]
+  },
+  "as-far-behind-as-in-front": {
+   "title": "Far behind, far in front",
+   "materials": "Squared paper, a pencil and a ruler.",
+   "setup": "The child draws a mirror line {l}. Some squares away on one side, the child draws a crooked figure of five or six squares.",
+   "say": "Say, \"Draw what a mirror on that line would show.\" As a hint say, \"Take one corner after another. How far is it from the line?\" Then {h}. Check: {c}. Answer: every corner is as far behind the line as in front, and size and shape stay the same.",
+   "watch": [
+    {
+     "see": "Counts from the line for each corner.",
+     "means": "The child may see what a mirror does with distances.",
+     "next": "Ask, \"Where does a point go that lies on the line?\""
+    },
+    {
+     "see": "Draws the same figure, only moved over.",
+     "means": "That is a slide, not a flip.",
+     "next": "Ask, \"Which part is nearest to the line here? And there?\""
+    },
+    {
+     "see": "Starts right at the line, though the figure is far from it.",
+     "means": "The child may forget the distance.",
+     "next": "Count the empty squares in front of the line."
+    },
+    {
+     "see": "Finds the slanted line harder.",
+     "means": "It is for most people.",
+     "next": "Turn the sheet until the line stands upright."
+    }
+   ]
+  },
+  "how-often-does-it-fit": {
+   "title": "How often does it fit?",
+   "materials": "Paper, a pencil and thin paper to trace on.",
+   "setup": "The child draws {s}, traces it on the thin paper and marks the middle of both with a dot.",
+   "say": "Say, \"Hold the dots together with the pencil tip and turn the thin paper slowly, once all the way round.\" Before that ask, \"How many times will it fit exactly, the time at the end included?\" Then turn and count. Answer: {n} times, each time after {d} degrees. Also, {w}.",
+   "watch": [
+    {
+     "see": "Guesses from the number of equal parts.",
+     "means": "The child may see what turning has to do with equal sides.",
+     "next": "Ask, \"Which shape would fit five times?\""
+    },
+    {
+     "see": "Counts the start and the end.",
+     "means": "They are the same place, so count one of them.",
+     "next": "Say aloud one, two, three as it fits."
+    },
+    {
+     "see": "Finds that it fits just once more or less.",
+     "means": "The drawing may be a little crooked.",
+     "next": "Ask, \"How would it be with a perfect one?\""
+    },
+    {
+     "see": "Names a line where it can also be folded.",
+     "means": "That is another thing that the shape can do.",
+     "next": "Ask, \"Does every shape that turns also fold?\""
+    }
+   ],
+   "values": {
+    "it turns onto itself, but it cannot be folded onto itself": "it turns onto itself, but it cannot be folded onto itself"
+   }
+  }
+ },
+ "lines": {
+  "letters.bh": "Which letter do you see now? Tap one. Then tap the check mark.",
+  "letters.bh.why": "A half turn makes b into q: stick and circle change both up and down, and left and right.",
+  "letters.bu": "Which letter do you see now? Tap one. Then tap the check mark.",
+  "letters.bu.why": "A flip over an upright line makes b into d: only left and right trade places.",
+  "letters.bf": "Which letter do you see now? Tap one. Then tap the check mark.",
+  "letters.bf.why": "A flip over a flat line makes b into p: only up and down trade places.",
+  "letters.dh": "Which letter do you see now? Tap one. Then tap the check mark.",
+  "letters.dh.why": "A half turn makes d into p: stick and circle change both up and down, and left and right.",
+  "letters.du": "Which letter do you see now? Tap one. Then tap the check mark.",
+  "letters.du.why": "A flip over an upright line makes d into b: only left and right trade places.",
+  "letters.df": "Which letter do you see now? Tap one. Then tap the check mark.",
+  "letters.df.why": "A flip over a flat line makes d into q: only up and down trade places.",
+  "letters.ph": "Which letter do you see now? Tap one. Then tap the check mark.",
+  "letters.ph.why": "A half turn makes p into d: stick and circle change both up and down, and left and right.",
+  "letters.pu": "Which letter do you see now? Tap one. Then tap the check mark.",
+  "letters.pu.why": "A flip over an upright line makes p into q: only left and right trade places.",
+  "letters.pf": "Which letter do you see now? Tap one. Then tap the check mark.",
+  "letters.pf.why": "A flip over a flat line makes p into b: only up and down trade places.",
+  "letters.qh": "Which letter do you see now? Tap one. Then tap the check mark.",
+  "letters.qh.why": "A half turn makes q into b: stick and circle change both up and down, and left and right.",
+  "letters.qu": "Which letter do you see now? Tap one. Then tap the check mark.",
+  "letters.qu.why": "A flip over an upright line makes q into p: only left and right trade places.",
+  "letters.qf": "Which letter do you see now? Tap one. Then tap the check mark.",
+  "letters.qf.why": "A flip over a flat line makes q into d: only up and down trade places.",
+  "letters.dfh": "Which letter do you see at the end? Tap one. Then tap the check mark.",
+  "letters.dfh.why": "After the first move it is q, after the second b. One single move, a flip over an upright line, does the same.",
+  "letters.bhu": "Which letter do you see at the end? Tap one. Then tap the check mark.",
+  "letters.bhu.why": "After the first move it is q, after the second p. One single move, a flip over a flat line, does the same.",
+  "letters.duh": "Which letter do you see at the end? Tap one. Then tap the check mark.",
+  "letters.duh.why": "After the first move it is b, after the second q. One single move, a flip over a flat line, does the same.",
+  "letters.qhf": "Which letter do you see at the end? Tap one. Then tap the check mark.",
+  "letters.qhf.why": "After the first move it is b, after the second p. One single move, a flip over an upright line, does the same.",
+  "letters.puf": "Which letter do you see at the end? Tap one. Then tap the check mark.",
+  "letters.puf.why": "After the first move it is q, after the second d. One single move, a half turn, does the same.",
+  "letters.quh": "Which letter do you see at the end? Tap one. Then tap the check mark.",
+  "letters.quh.why": "After the first move it is p, after the second d. One single move, a flip over a flat line, does the same.",
+  "letters.qfu": "Which letter do you see at the end? Tap one. Then tap the check mark.",
+  "letters.qfu.why": "After the first move it is d, after the second b. One single move, a half turn, does the same.",
+  "letters.bfu": "Which letter do you see at the end? Tap one. Then tap the check mark.",
+  "letters.bfu.why": "After the first move it is p, after the second q. One single move, a half turn, does the same.",
+  "letters.dhf": "Which letter do you see at the end? Tap one. Then tap the check mark.",
+  "letters.dhf.why": "After the first move it is p, after the second b. One single move, a flip over an upright line, does the same.",
+  "letters.bfh": "Which letter do you see at the end? Tap one. Then tap the check mark.",
+  "letters.bfh.why": "After the first move it is p, after the second d. One single move, a flip over an upright line, does the same.",
+  "letters.buh": "Which letter do you see at the end? Tap one. Then tap the check mark.",
+  "letters.buh.why": "After the first move it is d, after the second p. One single move, a flip over a flat line, does the same.",
+  "letters.puh": "Which letter do you see at the end? Tap one. Then tap the check mark.",
+  "letters.puh.why": "After the first move it is q, after the second b. One single move, a flip over a flat line, does the same.",
+  "letters.pfh": "Which letter do you see at the end? Tap one. Then tap the check mark.",
+  "letters.pfh.why": "After the first move it is b, after the second q. One single move, a flip over an upright line, does the same.",
+  "letters.phu": "Which letter do you see at the end? Tap one. Then tap the check mark.",
+  "letters.phu.why": "After the first move it is d, after the second b. One single move, a flip over a flat line, does the same.",
+  "letters.qfh": "Which letter do you see at the end? Tap one. Then tap the check mark.",
+  "letters.qfh.why": "After the first move it is d, after the second p. One single move, a flip over an upright line, does the same.",
+  "letters.buf": "Which letter do you see at the end? Tap one. Then tap the check mark.",
+  "letters.buf.why": "After the first move it is d, after the second q. One single move, a half turn, does the same.",
+  "letters.dhu": "Which letter do you see at the end? Tap one. Then tap the check mark.",
+  "letters.dhu.why": "After the first move it is p, after the second q. One single move, a flip over a flat line, does the same.",
+  "letters.quf": "Which letter do you see at the end? Tap one. Then tap the check mark.",
+  "letters.quf.why": "After the first move it is p, after the second b. One single move, a half turn, does the same.",
+  "letters.qhu": "Which letter do you see at the end? Tap one. Then tap the check mark.",
+  "letters.qhu.why": "After the first move it is b, after the second d. One single move, a flip over a flat line, does the same.",
+  "letters.pfu": "Which letter do you see at the end? Tap one. Then tap the check mark.",
+  "letters.pfu.why": "After the first move it is b, after the second d. One single move, a half turn, does the same.",
+  "letters.dfu": "Which letter do you see at the end? Tap one. Then tap the check mark.",
+  "letters.dfu.why": "After the first move it is q, after the second p. One single move, a half turn, does the same.",
+  "letters.duf": "Which letter do you see at the end? Tap one. Then tap the check mark.",
+  "letters.duf.why": "After the first move it is b, after the second p. One single move, a half turn, does the same.",
+  "letters.phf": "Which letter do you see at the end? Tap one. Then tap the check mark.",
+  "letters.phf.why": "After the first move it is d, after the second q. One single move, a flip over an upright line, does the same.",
+  "letters.bhf": "Which letter do you see at the end? Tap one. Then tap the check mark.",
+  "letters.bhf.why": "After the first move it is q, after the second d. One single move, a flip over an upright line, does the same.",
+  "turns.t0": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t0.why": "90 + 90 = 180, both the same way.",
+  "turns.t1": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t1.why": "90 + 180 = 270, both the same way. 270 degrees one way ends like 90 degrees the other way.",
+  "turns.t2": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t2.why": "90 + 270 = 360, both the same way. A full turn of 360 changes nothing, so 0 degrees are left.",
+  "turns.t3": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t3.why": "They go opposite ways: 90 − 90 = 0.",
+  "turns.t4": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t4.why": "They go opposite ways: 180 − 90 = 90.",
+  "turns.t5": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t5.why": "They go opposite ways: 270 − 90 = 180.",
+  "turns.t6": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t6.why": "180 + 90 = 270, both the same way. 270 degrees one way ends like 90 degrees the other way.",
+  "turns.t7": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t7.why": "180 + 180 = 360, both the same way. A full turn of 360 changes nothing, so 0 degrees are left.",
+  "turns.t8": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t8.why": "180 + 270 = 450, both the same way. A full turn of 360 changes nothing, so 90 is left.",
+  "turns.t9": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t9.why": "They go opposite ways: 180 − 90 = 90.",
+  "turns.t10": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t10.why": "They go opposite ways: 180 − 180 = 0.",
+  "turns.t11": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t11.why": "They go opposite ways: 270 − 180 = 90.",
+  "turns.t12": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t12.why": "270 + 90 = 360, both the same way. A full turn of 360 changes nothing, so 0 degrees are left.",
+  "turns.t13": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t13.why": "270 + 180 = 450, both the same way. A full turn of 360 changes nothing, so 90 is left.",
+  "turns.t14": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t14.why": "270 + 270 = 540, both the same way. A full turn of 360 changes nothing, so 180 is left.",
+  "turns.t15": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t15.why": "They go opposite ways: 270 − 90 = 180.",
+  "turns.t16": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t16.why": "They go opposite ways: 270 − 180 = 90.",
+  "turns.t17": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t17.why": "They go opposite ways: 270 − 270 = 0.",
+  "turns.t18": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t18.why": "They go opposite ways: 90 − 90 = 0.",
+  "turns.t19": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t19.why": "They go opposite ways: 180 − 90 = 90.",
+  "turns.t20": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t20.why": "They go opposite ways: 270 − 90 = 180.",
+  "turns.t21": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t21.why": "90 + 90 = 180, both the same way.",
+  "turns.t22": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t22.why": "90 + 180 = 270, both the same way. 270 degrees one way ends like 90 degrees the other way.",
+  "turns.t23": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t23.why": "90 + 270 = 360, both the same way. A full turn of 360 changes nothing, so 0 degrees are left.",
+  "turns.t24": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t24.why": "They go opposite ways: 180 − 90 = 90.",
+  "turns.t25": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t25.why": "They go opposite ways: 180 − 180 = 0.",
+  "turns.t26": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t26.why": "They go opposite ways: 270 − 180 = 90.",
+  "turns.t27": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t27.why": "180 + 90 = 270, both the same way. 270 degrees one way ends like 90 degrees the other way.",
+  "turns.t28": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t28.why": "180 + 180 = 360, both the same way. A full turn of 360 changes nothing, so 0 degrees are left.",
+  "turns.t29": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t29.why": "180 + 270 = 450, both the same way. A full turn of 360 changes nothing, so 90 is left.",
+  "turns.t30": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t30.why": "They go opposite ways: 270 − 90 = 180.",
+  "turns.t31": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t31.why": "They go opposite ways: 270 − 180 = 90.",
+  "turns.t32": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t32.why": "They go opposite ways: 270 − 270 = 0.",
+  "turns.t33": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t33.why": "270 + 90 = 360, both the same way. A full turn of 360 changes nothing, so 0 degrees are left.",
+  "turns.t34": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t34.why": "270 + 180 = 450, both the same way. A full turn of 360 changes nothing, so 90 is left.",
+  "turns.t35": "Which single turn ends the same way? Tap one. Then tap the check mark.",
+  "turns.t35.why": "270 + 270 = 540, both the same way. A full turn of 360 changes nothing, so 180 is left."
+ }
+}

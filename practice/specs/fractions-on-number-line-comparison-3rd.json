@@ -1,0 +1,1087 @@
+{
+ "topic": "fractions-on-number-line-comparison-3rd",
+ "understand": {
+  "right": "farther to the right is more",
+  "same": "two names on one point are the same amount",
+  "scale": "two lines can be compared only if 0 and 1 lie equally far apart on both",
+  "marks": "1/4, 1/2 and 3/4 are good places to measure by"
+ },
+ "can": {
+  "right": {
+   "claim": "recognize",
+   "does": "tells which of two fractions lies farther right, or that they share a point"
+  },
+  "zone": {
+   "claim": "recognize",
+   "does": "tells in which quarter of the line a fraction lies"
+  },
+  "lines": {
+   "claim": "explain",
+   "does": "compares on two lines drawn under each other"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "judges a comparison made on lines"
+  }
+ },
+ "errors": {
+  "bigger-bottom-is-bigger": {
+   "looks": "takes 1/8 for more than 1/6",
+   "suggests": "may go by the size of the bottom number",
+   "next": "cut one strip into 6 and an equal one into 8, compare one part of each"
+  },
+  "calls-them-equal": {
+   "looks": "calls two different amounts equal",
+   "suggests": "may go by a number that both share, or take close for equal",
+   "next": "work out both and write them side by side"
+  },
+  "misses-equal-ones": {
+   "looks": "calls two equal amounts different",
+   "suggests": "may go by the look of the numbers",
+   "next": "work out both and write them side by side"
+  },
+  "bigger-numbers-are-bigger": {
+   "looks": "takes 5/12 for more than 1/2",
+   "suggests": "may go by the size of the numbers",
+   "next": "give both the same steps: how many of twelve is 1/2?"
+  },
+  "smaller-numbers-are-bigger": {
+   "looks": "takes 1/2 for more than 5/8",
+   "suggests": "may think that small numbers always win with fractions",
+   "next": "give both the same steps: how many of eight is 1/2?"
+  },
+  "compares-the-wrong-way": {
+   "looks": "takes the one that lies farther left",
+   "suggests": "may mix up left and right, or less and more",
+   "next": "ask: which one is closer to 0?"
+  },
+  "upside-down-view": {
+   "looks": "puts it as far from 1 as it is from 0",
+   "suggests": "may count from the wrong end",
+   "next": "ask: is it closer to 0 or to 1?"
+  },
+  "misses-the-quarter": {
+   "looks": "puts it into another quarter",
+   "suggests": "may not compare with one half first",
+   "next": "ask: is the top more or less than half of the bottom?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "farther-right-or-same-point",
+   "can": "right",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "right",
+    "groups": {
+     "a": "the first",
+     "b": "the second",
+     "s": "both on the same point"
+    },
+    "items": [
+     {
+      "t": "9/10 and 3/4",
+      "g": "a",
+      "e": {
+       "b": "smaller-numbers-are-bigger",
+       "s": "calls-them-equal"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "4/8 and 4/12",
+      "g": "a",
+      "e": {
+       "b": "bigger-bottom-is-bigger",
+       "s": "calls-them-equal"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "2/4 and 3/8",
+      "g": "a",
+      "e": {
+       "b": "bigger-numbers-are-bigger",
+       "s": "calls-them-equal"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "6/12 and 1/6",
+      "g": "a",
+      "e": {
+       "b": "smaller-numbers-are-bigger",
+       "s": "calls-them-equal"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "2/4 and 6/8",
+      "g": "b",
+      "e": {
+       "a": "smaller-numbers-are-bigger",
+       "s": "calls-them-equal"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "4/8 and 3/6",
+      "g": "s",
+      "e": {
+       "a": "misses-equal-ones",
+       "b": "misses-equal-ones"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "4/6 and 3/8",
+      "g": "a",
+      "e": {
+       "b": "compares-the-wrong-way",
+       "s": "calls-them-equal"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "2/4 and 2/5",
+      "g": "a",
+      "e": {
+       "b": "bigger-bottom-is-bigger",
+       "s": "calls-them-equal"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "2/6 and 6/12",
+      "g": "b",
+      "e": {
+       "a": "smaller-numbers-are-bigger",
+       "s": "calls-them-equal"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "3/6 and 1/3",
+      "g": "a",
+      "e": {
+       "b": "smaller-numbers-are-bigger",
+       "s": "calls-them-equal"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "2/12 and 3/6",
+      "g": "b",
+      "e": {
+       "a": "compares-the-wrong-way",
+       "s": "calls-them-equal"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "1/4 and 1/3",
+      "g": "b",
+      "e": {
+       "a": "bigger-bottom-is-bigger",
+       "s": "calls-them-equal"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "3/4 and 8/10",
+      "g": "b",
+      "e": {
+       "a": "smaller-numbers-are-bigger",
+       "s": "calls-them-equal"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "4/6 and 5/8",
+      "g": "a",
+      "e": {
+       "b": "bigger-numbers-are-bigger",
+       "s": "calls-them-equal"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "4/8 and 2/4",
+      "g": "s",
+      "e": {
+       "a": "misses-equal-ones",
+       "b": "misses-equal-ones"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "1/8 and 3/12",
+      "g": "b",
+      "e": {
+       "a": "smaller-numbers-are-bigger",
+       "s": "calls-them-equal"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "5/6 and 11/12",
+      "g": "b",
+      "e": {
+       "a": "smaller-numbers-are-bigger",
+       "s": "calls-them-equal"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "3/8 and 2/12",
+      "g": "a",
+      "e": {
+       "b": "compares-the-wrong-way",
+       "s": "calls-them-equal"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "5/12 and 1/4",
+      "g": "a",
+      "e": {
+       "b": "smaller-numbers-are-bigger",
+       "s": "calls-them-equal"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "1/4 and 1/8",
+      "g": "a",
+      "e": {
+       "b": "bigger-bottom-is-bigger",
+       "s": "calls-them-equal"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "5/8 and 3/6",
+      "g": "a",
+      "e": {
+       "b": "smaller-numbers-are-bigger",
+       "s": "calls-them-equal"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "8/12 and 2/3",
+      "g": "s",
+      "e": {
+       "a": "misses-equal-ones",
+       "b": "misses-equal-ones"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "7/8 and 7/12",
+      "g": "a",
+      "e": {
+       "b": "bigger-bottom-is-bigger",
+       "s": "calls-them-equal"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "1/2 and 3/8",
+      "g": "a",
+      "e": {
+       "b": "bigger-numbers-are-bigger",
+       "s": "calls-them-equal"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "2/10 and 1/2",
+      "g": "b",
+      "e": {
+       "a": "bigger-numbers-are-bigger",
+       "s": "calls-them-equal"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "5/8 and 2/3",
+      "g": "b",
+      "e": {
+       "a": "bigger-numbers-are-bigger",
+       "s": "calls-them-equal"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "1/12 and 1/3",
+      "g": "b",
+      "e": {
+       "a": "bigger-bottom-is-bigger",
+       "s": "calls-them-equal"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "4/8 and 5/6",
+      "g": "b",
+      "e": {
+       "a": "compares-the-wrong-way",
+       "s": "calls-them-equal"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "8/12 and 4/6",
+      "g": "s",
+      "e": {
+       "a": "misses-equal-ones",
+       "b": "misses-equal-ones"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "1/5 and 1/2",
+      "g": "b",
+      "e": {
+       "a": "bigger-bottom-is-bigger",
+       "s": "calls-them-equal"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "1/6 and 1/3",
+      "g": "b",
+      "e": {
+       "a": "bigger-bottom-is-bigger",
+       "s": "calls-them-equal"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "2/6 and 2/4",
+      "g": "b",
+      "e": {
+       "a": "bigger-bottom-is-bigger",
+       "s": "calls-them-equal"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "4/8 and 1/2",
+      "g": "s",
+      "e": {
+       "a": "misses-equal-ones",
+       "b": "misses-equal-ones"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "6/12 and 4/8",
+      "g": "s",
+      "e": {
+       "a": "misses-equal-ones",
+       "b": "misses-equal-ones"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "6/8 and 3/4",
+      "g": "s",
+      "e": {
+       "a": "misses-equal-ones",
+       "b": "misses-equal-ones"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "4/10 and 2/5",
+      "g": "s",
+      "e": {
+       "a": "misses-equal-ones",
+       "b": "misses-equal-ones"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "1/2 and 2/4",
+      "g": "s",
+      "e": {
+       "a": "misses-equal-ones",
+       "b": "misses-equal-ones"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "3/4 and 9/12",
+      "g": "s",
+      "e": {
+       "a": "misses-equal-ones",
+       "b": "misses-equal-ones"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "1/5 and 2/10",
+      "g": "s",
+      "e": {
+       "a": "misses-equal-ones",
+       "b": "misses-equal-ones"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "2/8 and 1/4",
+      "g": "s",
+      "e": {
+       "a": "misses-equal-ones",
+       "b": "misses-equal-ones"
+      },
+      "w": "w39"
+     },
+     {
+      "t": "3/12 and 2/8",
+      "g": "s",
+      "e": {
+       "a": "misses-equal-ones",
+       "b": "misses-equal-ones"
+      },
+      "w": "w40"
+     },
+     {
+      "t": "4/12 and 1/3",
+      "g": "s",
+      "e": {
+       "a": "misses-equal-ones",
+       "b": "misses-equal-ones"
+      },
+      "w": "w41"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-quarter-of-the-line",
+   "can": "zone",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "zone",
+    "groups": {
+     "q1": "between 0 and 1/4",
+     "q2": "between 1/4 and 1/2",
+     "q3": "between 1/2 and 3/4",
+     "q4": "between 3/4 and 1"
+    },
+    "items": [
+     {
+      "t": "1/10",
+      "g": "q1",
+      "e": {
+       "q2": "misses-the-quarter",
+       "q3": "misses-the-quarter",
+       "q4": "upside-down-view"
+      }
+     },
+     {
+      "t": "2/13",
+      "g": "q1",
+      "e": {
+       "q2": "misses-the-quarter",
+       "q3": "misses-the-quarter",
+       "q4": "upside-down-view"
+      }
+     },
+     {
+      "t": "2/9",
+      "g": "q1",
+      "e": {
+       "q2": "misses-the-quarter",
+       "q3": "misses-the-quarter",
+       "q4": "upside-down-view"
+      }
+     },
+     {
+      "t": "2/11",
+      "g": "q1",
+      "e": {
+       "q2": "misses-the-quarter",
+       "q3": "misses-the-quarter",
+       "q4": "upside-down-view"
+      }
+     },
+     {
+      "t": "1/12",
+      "g": "q1",
+      "e": {
+       "q2": "misses-the-quarter",
+       "q3": "misses-the-quarter",
+       "q4": "upside-down-view"
+      }
+     },
+     {
+      "t": "1/11",
+      "g": "q1",
+      "e": {
+       "q2": "misses-the-quarter",
+       "q3": "misses-the-quarter",
+       "q4": "upside-down-view"
+      }
+     },
+     {
+      "t": "1/9",
+      "g": "q1",
+      "e": {
+       "q2": "misses-the-quarter",
+       "q3": "misses-the-quarter",
+       "q4": "upside-down-view"
+      }
+     },
+     {
+      "t": "3/13",
+      "g": "q1",
+      "e": {
+       "q2": "misses-the-quarter",
+       "q3": "misses-the-quarter",
+       "q4": "upside-down-view"
+      }
+     },
+     {
+      "t": "1/13",
+      "g": "q1",
+      "e": {
+       "q2": "misses-the-quarter",
+       "q3": "misses-the-quarter",
+       "q4": "upside-down-view"
+      }
+     },
+     {
+      "t": "1/7",
+      "g": "q1",
+      "e": {
+       "q2": "misses-the-quarter",
+       "q3": "misses-the-quarter",
+       "q4": "upside-down-view"
+      }
+     },
+     {
+      "t": "1/6",
+      "g": "q1",
+      "e": {
+       "q2": "misses-the-quarter",
+       "q3": "misses-the-quarter",
+       "q4": "upside-down-view"
+      }
+     },
+     {
+      "t": "5/13",
+      "g": "q2",
+      "e": {
+       "q1": "misses-the-quarter",
+       "q3": "upside-down-view",
+       "q4": "misses-the-quarter"
+      }
+     },
+     {
+      "t": "6/13",
+      "g": "q2",
+      "e": {
+       "q1": "misses-the-quarter",
+       "q3": "upside-down-view",
+       "q4": "misses-the-quarter"
+      }
+     },
+     {
+      "t": "4/9",
+      "g": "q2",
+      "e": {
+       "q1": "misses-the-quarter",
+       "q3": "upside-down-view",
+       "q4": "misses-the-quarter"
+      }
+     },
+     {
+      "t": "2/7",
+      "g": "q2",
+      "e": {
+       "q1": "misses-the-quarter",
+       "q3": "upside-down-view",
+       "q4": "misses-the-quarter"
+      }
+     },
+     {
+      "t": "5/11",
+      "g": "q2",
+      "e": {
+       "q1": "misses-the-quarter",
+       "q3": "upside-down-view",
+       "q4": "misses-the-quarter"
+      }
+     },
+     {
+      "t": "5/12",
+      "g": "q2",
+      "e": {
+       "q1": "misses-the-quarter",
+       "q3": "upside-down-view",
+       "q4": "misses-the-quarter"
+      }
+     },
+     {
+      "t": "2/5",
+      "g": "q2",
+      "e": {
+       "q1": "misses-the-quarter",
+       "q3": "upside-down-view",
+       "q4": "misses-the-quarter"
+      }
+     },
+     {
+      "t": "3/10",
+      "g": "q2",
+      "e": {
+       "q1": "misses-the-quarter",
+       "q3": "upside-down-view",
+       "q4": "misses-the-quarter"
+      }
+     },
+     {
+      "t": "3/8",
+      "g": "q2",
+      "e": {
+       "q1": "misses-the-quarter",
+       "q3": "upside-down-view",
+       "q4": "misses-the-quarter"
+      }
+     },
+     {
+      "t": "4/11",
+      "g": "q2",
+      "e": {
+       "q1": "misses-the-quarter",
+       "q3": "upside-down-view",
+       "q4": "misses-the-quarter"
+      }
+     },
+     {
+      "t": "3/11",
+      "g": "q2",
+      "e": {
+       "q1": "misses-the-quarter",
+       "q3": "upside-down-view",
+       "q4": "misses-the-quarter"
+      }
+     },
+     {
+      "t": "6/11",
+      "g": "q3",
+      "e": {
+       "q1": "misses-the-quarter",
+       "q2": "upside-down-view",
+       "q4": "misses-the-quarter"
+      }
+     },
+     {
+      "t": "8/11",
+      "g": "q3",
+      "e": {
+       "q1": "misses-the-quarter",
+       "q2": "upside-down-view",
+       "q4": "misses-the-quarter"
+      }
+     },
+     {
+      "t": "4/7",
+      "g": "q3",
+      "e": {
+       "q1": "misses-the-quarter",
+       "q2": "upside-down-view",
+       "q4": "misses-the-quarter"
+      }
+     },
+     {
+      "t": "2/3",
+      "g": "q3",
+      "e": {
+       "q1": "misses-the-quarter",
+       "q2": "upside-down-view",
+       "q4": "misses-the-quarter"
+      }
+     },
+     {
+      "t": "3/5",
+      "g": "q3",
+      "e": {
+       "q1": "misses-the-quarter",
+       "q2": "upside-down-view",
+       "q4": "misses-the-quarter"
+      }
+     },
+     {
+      "t": "7/13",
+      "g": "q3",
+      "e": {
+       "q1": "misses-the-quarter",
+       "q2": "upside-down-view",
+       "q4": "misses-the-quarter"
+      }
+     },
+     {
+      "t": "7/12",
+      "g": "q3",
+      "e": {
+       "q1": "misses-the-quarter",
+       "q2": "upside-down-view",
+       "q4": "misses-the-quarter"
+      }
+     },
+     {
+      "t": "7/11",
+      "g": "q3",
+      "e": {
+       "q1": "misses-the-quarter",
+       "q2": "upside-down-view",
+       "q4": "misses-the-quarter"
+      }
+     },
+     {
+      "t": "7/10",
+      "g": "q3",
+      "e": {
+       "q1": "misses-the-quarter",
+       "q2": "upside-down-view",
+       "q4": "misses-the-quarter"
+      }
+     },
+     {
+      "t": "8/13",
+      "g": "q3",
+      "e": {
+       "q1": "misses-the-quarter",
+       "q2": "upside-down-view",
+       "q4": "misses-the-quarter"
+      }
+     },
+     {
+      "t": "5/7",
+      "g": "q3",
+      "e": {
+       "q1": "misses-the-quarter",
+       "q2": "upside-down-view",
+       "q4": "misses-the-quarter"
+      }
+     },
+     {
+      "t": "10/11",
+      "g": "q4",
+      "e": {
+       "q1": "upside-down-view",
+       "q2": "misses-the-quarter",
+       "q3": "misses-the-quarter"
+      }
+     },
+     {
+      "t": "8/9",
+      "g": "q4",
+      "e": {
+       "q1": "upside-down-view",
+       "q2": "misses-the-quarter",
+       "q3": "misses-the-quarter"
+      }
+     },
+     {
+      "t": "6/7",
+      "g": "q4",
+      "e": {
+       "q1": "upside-down-view",
+       "q2": "misses-the-quarter",
+       "q3": "misses-the-quarter"
+      }
+     },
+     {
+      "t": "5/6",
+      "g": "q4",
+      "e": {
+       "q1": "upside-down-view",
+       "q2": "misses-the-quarter",
+       "q3": "misses-the-quarter"
+      }
+     },
+     {
+      "t": "7/8",
+      "g": "q4",
+      "e": {
+       "q1": "upside-down-view",
+       "q2": "misses-the-quarter",
+       "q3": "misses-the-quarter"
+      }
+     },
+     {
+      "t": "12/13",
+      "g": "q4",
+      "e": {
+       "q1": "upside-down-view",
+       "q2": "misses-the-quarter",
+       "q3": "misses-the-quarter"
+      }
+     },
+     {
+      "t": "11/13",
+      "g": "q4",
+      "e": {
+       "q1": "upside-down-view",
+       "q2": "misses-the-quarter",
+       "q3": "misses-the-quarter"
+      }
+     },
+     {
+      "t": "9/11",
+      "g": "q4",
+      "e": {
+       "q1": "upside-down-view",
+       "q2": "misses-the-quarter",
+       "q3": "misses-the-quarter"
+      }
+     },
+     {
+      "t": "9/10",
+      "g": "q4",
+      "e": {
+       "q1": "upside-down-view",
+       "q2": "misses-the-quarter",
+       "q3": "misses-the-quarter"
+      }
+     },
+     {
+      "t": "4/5",
+      "g": "q4",
+      "e": {
+       "q1": "upside-down-view",
+       "q2": "misses-the-quarter",
+       "q3": "misses-the-quarter"
+      }
+     },
+     {
+      "t": "10/13",
+      "g": "q4",
+      "e": {
+       "q1": "upside-down-view",
+       "q2": "misses-the-quarter",
+       "q3": "misses-the-quarter"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "two-lines-under-each-other",
+   "can": "lines",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "fourths",
+      "q": "sixths",
+      "a": "3/4",
+      "b": "4/6",
+      "x": "3/4: it lies at 9 cm, 4/6 at 8 cm",
+      "m": "2/4 and 3/6"
+     },
+     {
+      "p": "thirds",
+      "q": "fourths",
+      "a": "2/3",
+      "b": "3/4",
+      "x": "3/4: it lies at 9 cm, 2/3 at 8 cm",
+      "m": "only the ends: thirds and fourths do not meet in between"
+     },
+     {
+      "p": "halves",
+      "q": "sixths",
+      "a": "1/2",
+      "b": "3/6",
+      "x": "neither: both lie at 6 cm",
+      "m": "1/2 and 3/6"
+     },
+     {
+      "p": "thirds",
+      "q": "sixths",
+      "a": "1/3",
+      "b": "3/6",
+      "x": "3/6: it lies at 6 cm, 1/3 at 4 cm",
+      "m": "1/3 and 2/6, 2/3 and 4/6"
+     },
+     {
+      "p": "fourths",
+      "q": "twelfths",
+      "a": "1/4",
+      "b": "3/12",
+      "x": "neither: both lie at 3 cm",
+      "m": "1/4 and 3/12, 2/4 and 6/12, 3/4 and 9/12"
+     }
+    ]
+   },
+   "materials": "paper and pencil | ruler",
+   "setup": "draw two lines, one right under the other, each 12 cm long, with 0 and 1 at the ends",
+   "ask": "say: cut the upper line into {p} and the lower one into {q}, with the ruler | then find {a} above and {b} below | ask: which one is more? how do you see it? | answer: {x} | hold the ruler upright across both lines to check | then: which marks stand exactly under each other? what does that mean? | answer: {m}; 0 and 1 always meet; marks that meet are two names for one number",
+   "watch": [
+    {
+     "see": "puts the ruler across both and compares the places",
+     "means": "may read size from place",
+     "next": "ask: would it work if the lower line were longer?"
+    },
+    {
+     "see": "counts marks and says the higher count is more",
+     "means": "may read the top numbers only",
+     "next": "ask: how far from 0 is each?"
+    },
+    {
+     "see": "cuts the line into too many or too few steps",
+     "means": "may count marks and not steps",
+     "next": "count the steps from 0 to 1 aloud"
+    },
+    {
+     "see": "finds marks that meet and calls the fractions equal",
+     "means": "right",
+     "next": "ask: why do these two names mean the same number?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "is-that-a-fair-comparison",
+   "can": "judge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "says": "I drew one line 10 cm long and one 20 cm long. 1/2 on the long one is farther along, so it is more than 3/4 on the short one.",
+      "a": "not fair: 0 and 1 must lie equally far apart on both; then 3/4 is more"
+     },
+     {
+      "says": "My two lines are equally long, one cut in thirds, one in fourths. 3/4 reaches farther than 2/3, so 3/4 is more.",
+      "a": "fair and right"
+     },
+     {
+      "says": "1/8 comes after 1/3 on the line, 8 is a later number.",
+      "a": "no: eighths are shorter steps, 1/8 lies closer to 0"
+     },
+     {
+      "says": "2/4 and 1/2 cannot be on one point, a point has only one name.",
+      "a": "no: a point can have many names"
+     },
+     {
+      "says": "5/6 is close to 1, so it is more than 3/4.",
+      "a": "the answer is right, the reason needs one more step: 5/6 lacks 1/6, 3/4 lacks 1/4, and 1/6 is less"
+     }
+    ]
+   },
+   "materials": "paper and pencil | ruler",
+   "setup": "read it out as if you had heard it somewhere",
+   "ask": "say: somebody says: {says} | ask: is that a good comparison? | let your child draw it | answer: {a}",
+   "watch": [
+    {
+     "see": "asks how long the lines are, or draws them equally long",
+     "means": "may know that both need the same whole",
+     "next": "ask: what else must be equal?"
+    },
+    {
+     "see": "judges the result and not the way",
+     "means": "common",
+     "next": "ask: is the reason good as well?"
+    },
+    {
+     "see": "answers yes or no only",
+     "means": "could be luck",
+     "next": "ask: how would you show it?"
+    },
+    {
+     "see": "draws the steps uneven",
+     "means": "drawing by hand does that",
+     "next": "let them use the ruler, or fold a strip"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "reading one dot": "fractions-on-number-line-3rd",
+  "ordering without a line": "comparing-fractions"
+ },
+ "sources": [
+  "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2013.00715/full",
+  "https://files.eric.ed.gov/fulltext/EJ1139514.pdf"
+ ],
+ "lines": {
+  "right": "Which one lies farther to the right on the number line?",
+  "right.a": "give both the same steps; the first one lies more steps from 0",
+  "right.b": "give both the same steps; the second one lies more steps from 0",
+  "right.s": "give both the same steps; they lie at the same step",
+  "right.w0": "on one line with 20 equal steps from 0 to 1, 9/10 lies at step 18 and 3/4 at step 15",
+  "right.w1": "on one line with 24 equal steps from 0 to 1, 4/8 lies at step 12 and 4/12 at step 8",
+  "right.w2": "on one line with 8 equal steps from 0 to 1, 2/4 lies at step 4 and 3/8 at step 3",
+  "right.w3": "on one line with 12 equal steps from 0 to 1, 6/12 lies at step 6 and 1/6 at step 2",
+  "right.w4": "on one line with 8 equal steps from 0 to 1, 2/4 lies at step 4 and 6/8 at step 6",
+  "right.w5": "on one line with 24 equal steps from 0 to 1, 4/8 lies at step 12 and 3/6 at step 12",
+  "right.w6": "on one line with 24 equal steps from 0 to 1, 4/6 lies at step 16 and 3/8 at step 9",
+  "right.w7": "on one line with 20 equal steps from 0 to 1, 2/4 lies at step 10 and 2/5 at step 8",
+  "right.w8": "on one line with 12 equal steps from 0 to 1, 2/6 lies at step 4 and 6/12 at step 6",
+  "right.w9": "on one line with 6 equal steps from 0 to 1, 3/6 lies at step 3 and 1/3 at step 2",
+  "right.w10": "on one line with 12 equal steps from 0 to 1, 2/12 lies at step 2 and 3/6 at step 6",
+  "right.w11": "on one line with 12 equal steps from 0 to 1, 1/4 lies at step 3 and 1/3 at step 4",
+  "right.w12": "on one line with 20 equal steps from 0 to 1, 3/4 lies at step 15 and 8/10 at step 16",
+  "right.w13": "on one line with 24 equal steps from 0 to 1, 4/6 lies at step 16 and 5/8 at step 15",
+  "right.w14": "on one line with 8 equal steps from 0 to 1, 4/8 lies at step 4 and 2/4 at step 4",
+  "right.w15": "on one line with 24 equal steps from 0 to 1, 1/8 lies at step 3 and 3/12 at step 6",
+  "right.w16": "on one line with 12 equal steps from 0 to 1, 5/6 lies at step 10 and 11/12 at step 11",
+  "right.w17": "on one line with 24 equal steps from 0 to 1, 3/8 lies at step 9 and 2/12 at step 4",
+  "right.w18": "on one line with 12 equal steps from 0 to 1, 5/12 lies at step 5 and 1/4 at step 3",
+  "right.w19": "on one line with 8 equal steps from 0 to 1, 1/4 lies at step 2 and 1/8 at step 1",
+  "right.w20": "on one line with 24 equal steps from 0 to 1, 5/8 lies at step 15 and 3/6 at step 12",
+  "right.w21": "on one line with 12 equal steps from 0 to 1, 8/12 lies at step 8 and 2/3 at step 8",
+  "right.w22": "on one line with 24 equal steps from 0 to 1, 7/8 lies at step 21 and 7/12 at step 14",
+  "right.w23": "on one line with 8 equal steps from 0 to 1, 1/2 lies at step 4 and 3/8 at step 3",
+  "right.w24": "on one line with 10 equal steps from 0 to 1, 2/10 lies at step 2 and 1/2 at step 5",
+  "right.w25": "on one line with 24 equal steps from 0 to 1, 5/8 lies at step 15 and 2/3 at step 16",
+  "right.w26": "on one line with 12 equal steps from 0 to 1, 1/12 lies at step 1 and 1/3 at step 4",
+  "right.w27": "on one line with 24 equal steps from 0 to 1, 4/8 lies at step 12 and 5/6 at step 20",
+  "right.w28": "on one line with 12 equal steps from 0 to 1, 8/12 lies at step 8 and 4/6 at step 8",
+  "right.w29": "on one line with 10 equal steps from 0 to 1, 1/5 lies at step 2 and 1/2 at step 5",
+  "right.w30": "on one line with 6 equal steps from 0 to 1, 1/6 lies at step 1 and 1/3 at step 2",
+  "right.w31": "on one line with 12 equal steps from 0 to 1, 2/6 lies at step 4 and 2/4 at step 6",
+  "right.w32": "on one line with 8 equal steps from 0 to 1, 4/8 lies at step 4 and 1/2 at step 4",
+  "right.w33": "on one line with 24 equal steps from 0 to 1, 6/12 lies at step 12 and 4/8 at step 12",
+  "right.w34": "on one line with 8 equal steps from 0 to 1, 6/8 lies at step 6 and 3/4 at step 6",
+  "right.w35": "on one line with 10 equal steps from 0 to 1, 4/10 lies at step 4 and 2/5 at step 4",
+  "right.w36": "on one line with 4 equal steps from 0 to 1, 1/2 lies at step 2 and 2/4 at step 2",
+  "right.w37": "on one line with 12 equal steps from 0 to 1, 3/4 lies at step 9 and 9/12 at step 9",
+  "right.w38": "on one line with 10 equal steps from 0 to 1, 1/5 lies at step 2 and 2/10 at step 2",
+  "right.w39": "on one line with 8 equal steps from 0 to 1, 2/8 lies at step 2 and 1/4 at step 2",
+  "right.w40": "on one line with 24 equal steps from 0 to 1, 3/12 lies at step 6 and 2/8 at step 6",
+  "right.w41": "on one line with 12 equal steps from 0 to 1, 4/12 lies at step 4 and 1/3 at step 4",
+  "zone": "Where on the number line does this fraction lie?",
+  "zone.q1": "4 times the top number is still less than the bottom number, so it is less than 1/4",
+  "zone.q2": "2 times the top is less than the bottom, so it is less than 1/2; 4 times the top is more than the bottom, so it is more than 1/4",
+  "zone.q3": "2 times the top is more than the bottom, so it is more than 1/2; more than a fourth of the parts are missing, so it is less than 3/4",
+  "zone.q4": "fewer than a fourth of the parts are missing, so it is more than 3/4"
+ }
+}

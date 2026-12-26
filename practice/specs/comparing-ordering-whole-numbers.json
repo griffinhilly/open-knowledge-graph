@@ -1,0 +1,758 @@
+{
+ "topic": "comparing-ordering-whole-numbers",
+ "understand": {
+  "length": "a whole number with more digits is larger: 10,000 is more than 9,999",
+  "left": "with the same number of digits, the first difference from the left settles it; what comes after cannot make up for it",
+  "zero": "zeros hold places: 50,020 and 50,002 are not the same",
+  "amount": "not every number is an amount: a larger bus number is not more of anything"
+ },
+ "can": {
+  "sign": {
+   "claim": "recognize",
+   "does": "puts the right sign between long numbers"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "orders numbers with zeros and of different length"
+  },
+  "line": {
+   "claim": "transfer",
+   "does": "places large numbers on an empty line"
+  },
+  "amount": {
+   "claim": "transfer",
+   "does": "tells amounts from numbers that are only names"
+  },
+  "words": {
+   "claim": "recognize",
+   "does": "compares a number in words with one in digits"
+  }
+ },
+ "errors": {
+  "misses-equal": {
+   "looks": "chooses larger or smaller for two equal numbers",
+   "suggests": "may not compare all the places",
+   "next": "go through both numbers, digit by digit"
+  },
+  "calls-them-equal": {
+   "looks": "says equal for two numbers that differ",
+   "suggests": "may look at the first digits only",
+   "next": "go on to the right until two digits differ"
+  },
+  "sign-the-other-way": {
+   "looks": "puts the sign the other way round",
+   "suggests": "may have compared by single digits, or turned the sign",
+   "next": "say it aloud: is more than, is less than; the wide side is at the larger number"
+  },
+  "starts-at-the-end": {
+   "looks": "gives the right order, but the wrong way round",
+   "suggests": "may have read past what comes first",
+   "next": "read the question again: which one goes first?"
+  },
+  "swaps-two-steps": {
+   "looks": "one number stands in the wrong place",
+   "suggests": "may lose a zero or not count the digits",
+   "next": "read each number aloud, then write them one below the other, ones under ones"
+  },
+  "loses-a-place": {
+   "looks": "takes two numbers for the same, or the same number for two",
+   "suggests": "may write a zero too many or too few: forty thousand two hundred is 40,200, not 40,020",
+   "next": "write the words as digits: after the comma there are always three places"
+  },
+  "turns-more-and-less-round": {
+   "looks": "chooses the smaller one",
+   "suggests": "may go by how long the words are",
+   "next": "write both in digits and count the places"
+  }
+ },
+ "lines": {
+  "row1": "put the three numbers in order, the least first",
+  "row1.why": "fewer digits means less; with the same number of digits, go from the left to the first place that differs",
+  "row2": "put the three numbers in order, the greatest first",
+  "row2.why": "fewer digits means less; with the same number of digits, go from the left to the first place that differs",
+  "row3": "put the three numbers in order, the least first",
+  "row3.why": "fewer digits means less; with the same number of digits, go from the left to the first place that differs",
+  "row4": "put the three numbers in order, the greatest first",
+  "row4.why": "fewer digits means less; with the same number of digits, go from the left to the first place that differs",
+  "row5": "put the three numbers in order, the least first",
+  "row5.why": "fewer digits means less; with the same number of digits, go from the left to the first place that differs",
+  "row6": "put the three numbers in order, the greatest first",
+  "row6.why": "fewer digits means less; with the same number of digits, go from the left to the first place that differs",
+  "row7": "put the three numbers in order, the least first",
+  "row7.why": "fewer digits means less; with the same number of digits, go from the left to the first place that differs",
+  "row8": "put the three numbers in order, the greatest first",
+  "row8.why": "fewer digits means less; with the same number of digits, go from the left to the first place that differs",
+  "words": "which number is larger?",
+  "words.first": "write the words in digits, with three places after the comma; then the first is larger",
+  "words.second": "write the words in digits, with three places after the comma; then the second is larger",
+  "words.same": "write the words in digits, with three places after the comma; it is the same number"
+ },
+ "tasks": [
+  {
+   "id": "five-to-seven-digits",
+   "can": "sign",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "compareSign",
+   "params": {
+    "size": [
+     5,
+     7
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "zeros-in-the-middle",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "row1",
+      "steps": [
+       "5,020",
+       "5,200",
+       "50,002",
+       "50,020",
+       "50,200",
+       "52,000",
+       "500,200"
+      ]
+     },
+     {
+      "id": "row2",
+      "steps": [
+       "9,890",
+       "9,809",
+       "9,098",
+       "9,089",
+       "8,990",
+       "8,909",
+       "8,099"
+      ]
+     },
+     {
+      "id": "row3",
+      "steps": [
+       "30,303",
+       "30,330",
+       "33,003",
+       "33,030",
+       "33,300",
+       "300,303",
+       "303,030"
+      ]
+     },
+     {
+      "id": "row4",
+      "steps": [
+       "100,000",
+       "99,999",
+       "11,000",
+       "10,100",
+       "10,010",
+       "10,001",
+       "9,999"
+      ]
+     },
+     {
+      "id": "row5",
+      "steps": [
+       "70,650",
+       "70,655",
+       "70,665",
+       "70,765",
+       "71,065",
+       "76,065",
+       "706,500"
+      ]
+     },
+     {
+      "id": "row6",
+      "steps": [
+       "248,001",
+       "241,008",
+       "240,801",
+       "240,180",
+       "240,108",
+       "240,081",
+       "240,018"
+      ]
+     },
+     {
+      "id": "row7",
+      "steps": [
+       "1,006,000",
+       "1,006,600",
+       "1,060,000",
+       "1,060,600",
+       "1,066,000",
+       "1,600,000",
+       "6,000,000"
+      ]
+     },
+     {
+      "id": "row8",
+      "steps": [
+       "49,600",
+       "49,060",
+       "49,006",
+       "46,900",
+       "46,090",
+       "46,009",
+       "45,990"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "words-against-digits",
+   "can": "words",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "words",
+    "groups": {
+     "first": "the first",
+     "second": "the second",
+     "same": "both the same"
+    },
+    "items": [
+     {
+      "t": "First: 311,000. Second: three hundred five thousand six hundred.",
+      "g": "first",
+      "e": {
+       "second": "turns-more-and-less-round",
+       "same": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: 1,242. Second: twelve thousand forty-two.",
+      "g": "second",
+      "e": {
+       "first": "turns-more-and-less-round",
+       "same": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: 30,050. Second: thirty thousand fifty.",
+      "g": "same",
+      "e": {
+       "first": "loses-a-place",
+       "second": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: thirty thousand ninety. Second: 3,090.",
+      "g": "first",
+      "e": {
+       "second": "turns-more-and-less-round",
+       "same": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: eighty thousand eight. Second: 80,080.",
+      "g": "second",
+      "e": {
+       "first": "turns-more-and-less-round",
+       "same": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: forty thousand two hundred. Second: 40,200.",
+      "g": "same",
+      "e": {
+       "first": "loses-a-place",
+       "second": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: 40,150. Second: forty thousand fifteen.",
+      "g": "first",
+      "e": {
+       "second": "turns-more-and-less-round",
+       "same": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: 442. Second: four thousand forty-two.",
+      "g": "second",
+      "e": {
+       "first": "turns-more-and-less-round",
+       "same": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: three hundred five thousand forty-two. Second: 305,042.",
+      "g": "same",
+      "e": {
+       "first": "loses-a-place",
+       "second": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: 70,050. Second: seven thousand fifty.",
+      "g": "first",
+      "e": {
+       "second": "turns-more-and-less-round",
+       "same": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: 12,020. Second: twelve thousand two hundred.",
+      "g": "second",
+      "e": {
+       "first": "turns-more-and-less-round",
+       "same": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: thirty thousand fifty. Second: 30,050.",
+      "g": "same",
+      "e": {
+       "first": "loses-a-place",
+       "second": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: sixty thousand six hundred. Second: 60,060.",
+      "g": "first",
+      "e": {
+       "second": "turns-more-and-less-round",
+       "same": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: twenty-six thousand six hundred. Second: 32,000.",
+      "g": "second",
+      "e": {
+       "first": "turns-more-and-less-round",
+       "same": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: eighty thousand twenty. Second: 80,020.",
+      "g": "same",
+      "e": {
+       "first": "loses-a-place",
+       "second": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: 30,030. Second: thirty thousand three.",
+      "g": "first",
+      "e": {
+       "second": "turns-more-and-less-round",
+       "same": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: 30,550. Second: three hundred five thousand fifty.",
+      "g": "second",
+      "e": {
+       "first": "turns-more-and-less-round",
+       "same": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: 40,600. Second: forty thousand six hundred.",
+      "g": "same",
+      "e": {
+       "first": "loses-a-place",
+       "second": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: 307,000. Second: three hundred five thousand two hundred.",
+      "g": "first",
+      "e": {
+       "second": "turns-more-and-less-round",
+       "same": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: 26,009. Second: twenty-six thousand ninety.",
+      "g": "second",
+      "e": {
+       "first": "turns-more-and-less-round",
+       "same": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: 7,020. Second: seven thousand twenty.",
+      "g": "same",
+      "e": {
+       "first": "loses-a-place",
+       "second": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: 600,020. Second: sixty thousand twenty.",
+      "g": "first",
+      "e": {
+       "second": "turns-more-and-less-round",
+       "same": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: twenty-six thousand fifty. Second: 26,500.",
+      "g": "second",
+      "e": {
+       "first": "turns-more-and-less-round",
+       "same": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: five thousand six hundred. Second: 5,600.",
+      "g": "same",
+      "e": {
+       "first": "loses-a-place",
+       "second": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: 70,015. Second: seven thousand fifteen.",
+      "g": "first",
+      "e": {
+       "second": "turns-more-and-less-round",
+       "same": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: 30,515. Second: three hundred five thousand fifteen.",
+      "g": "second",
+      "e": {
+       "first": "turns-more-and-less-round",
+       "same": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: 4,042. Second: four thousand forty-two.",
+      "g": "same",
+      "e": {
+       "first": "loses-a-place",
+       "second": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: 30,900. Second: thirty thousand ninety.",
+      "g": "first",
+      "e": {
+       "second": "turns-more-and-less-round",
+       "same": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: 1,300. Second: seven thousand six hundred.",
+      "g": "second",
+      "e": {
+       "first": "turns-more-and-less-round",
+       "same": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: 80,090. Second: eighty thousand ninety.",
+      "g": "same",
+      "e": {
+       "first": "loses-a-place",
+       "second": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: four thousand fifty. Second: 450.",
+      "g": "first",
+      "e": {
+       "second": "turns-more-and-less-round",
+       "same": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: 403. Second: four thousand three.",
+      "g": "second",
+      "e": {
+       "first": "turns-more-and-less-round",
+       "same": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: forty thousand six hundred. Second: 40,600.",
+      "g": "same",
+      "e": {
+       "first": "loses-a-place",
+       "second": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: seven thousand twenty. Second: 7,002.",
+      "g": "first",
+      "e": {
+       "second": "turns-more-and-less-round",
+       "same": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: eighty thousand two hundred. Second: 82,000.",
+      "g": "second",
+      "e": {
+       "first": "turns-more-and-less-round",
+       "same": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: 26,600. Second: twenty-six thousand six hundred.",
+      "g": "same",
+      "e": {
+       "first": "loses-a-place",
+       "second": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: twelve thousand forty-two. Second: 1,242.",
+      "g": "first",
+      "e": {
+       "second": "turns-more-and-less-round",
+       "same": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: seven thousand eight. Second: 70,008.",
+      "g": "second",
+      "e": {
+       "first": "turns-more-and-less-round",
+       "same": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: 305,003. Second: three hundred five thousand three.",
+      "g": "same",
+      "e": {
+       "first": "loses-a-place",
+       "second": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: sixty thousand ninety. Second: 6,090.",
+      "g": "first",
+      "e": {
+       "second": "turns-more-and-less-round",
+       "same": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: twenty-six thousand fifty. Second: 260,050.",
+      "g": "second",
+      "e": {
+       "first": "turns-more-and-less-round",
+       "same": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: 30,200. Second: thirty thousand two hundred.",
+      "g": "same",
+      "e": {
+       "first": "loses-a-place",
+       "second": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: five thousand fifteen. Second: 515.",
+      "g": "first",
+      "e": {
+       "second": "turns-more-and-less-round",
+       "same": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: five thousand forty-two. Second: 5,420.",
+      "g": "second",
+      "e": {
+       "first": "turns-more-and-less-round",
+       "same": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: 26,008. Second: twenty-six thousand eight.",
+      "g": "same",
+      "e": {
+       "first": "loses-a-place",
+       "second": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: 30,500. Second: thirty thousand fifty.",
+      "g": "first",
+      "e": {
+       "second": "turns-more-and-less-round",
+       "same": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: seven thousand twenty. Second: 7,200.",
+      "g": "second",
+      "e": {
+       "first": "turns-more-and-less-round",
+       "same": "loses-a-place"
+      }
+     },
+     {
+      "t": "First: 12,015. Second: twelve thousand fifteen.",
+      "g": "same",
+      "e": {
+       "first": "loses-a-place",
+       "second": "loses-a-place"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "an-empty-line-to-a-hundred-thousand",
+   "can": "line",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "50,000",
+      "a": "just in the middle: the fold",
+      "m": "5,000",
+      "h": "very near 0, a twentieth of the way",
+      "w": "5,000"
+     },
+     {
+      "n": "9,999",
+      "a": "nearly a tenth of the way: close to the left end",
+      "m": "99,999",
+      "h": "almost at the right end",
+      "w": "9,999"
+     },
+     {
+      "n": "25,000",
+      "a": "halfway to the middle: fold two times",
+      "m": "2,500",
+      "h": "very near 0, a fortieth of the way",
+      "w": "2,500"
+     },
+     {
+      "n": "90,000",
+      "a": "a tenth of the way before the right end",
+      "m": "19,000",
+      "h": "a little less than a fifth of the way",
+      "w": "19,000"
+     }
+    ]
+   },
+   "materials": "a strip of paper as long as your arm | pencil",
+   "setup": "write 0 at the left end and 100,000 at the right end, nothing between",
+   "ask": "say: put a mark where {n} belongs; the best guess counts | ask: what helped you? | then: and where is {m}? | check by folding the strip in the middle: 50,000 | answer: {n}: {a} | {m}: {h}",
+   "watch": [
+    {
+     "see": "puts {w} much too far to the right",
+     "means": "may go by the digits, or by how long the number is",
+     "next": "ask: about how many times does {w} fit into 100,000?"
+    },
+    {
+     "see": "spaces 1,000, 10,000 and 100,000 evenly",
+     "means": "common: each looks like one step more",
+     "next": "fold the strip: where is half?"
+    },
+    {
+     "see": "uses the middle or the ends to find a place",
+     "means": "thinks about how far it is",
+     "next": "ask: what lies halfway between 0 and your mark?"
+    },
+    {
+     "see": "is a finger or two off",
+     "means": "close enough",
+     "next": "ask: is it more or less than you marked?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "is-the-larger-number-more",
+   "can": "amount",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "bus 48 and bus 7",
+      "a": "no: they are only names for two bus routes",
+      "y": "the number of seats in each bus"
+     },
+     {
+      "x": "ZIP codes 90210 and 10001",
+      "a": "no: they are names for places",
+      "y": "how many people live in each place"
+     },
+     {
+      "x": "page 210 and page 98 of a book",
+      "a": "partly: page 210 comes later, but it does not hold more",
+      "y": "how many words are on each page"
+     },
+     {
+      "x": "3,850 steps and 12,400 steps",
+      "a": "yes: these are amounts, and 12,400 is more",
+      "y": "the numbers on the back of two shirts: there it means nothing"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "name two numbers: {x}",
+   "ask": "ask: which number is larger? | then: does the larger one mean more of something? | ask: what else could you ask here that turns out differently? | then hunt together for three numbers near you: is each an amount, a place in a row, or only a name? | answer: {a} | for example: {y}",
+   "watch": [
+    {
+     "see": "says larger always means more",
+     "means": "may take every number for an amount",
+     "next": "ask: more of what?"
+    },
+    {
+     "see": "says a number can show a place in a row",
+     "means": "sees a third kind",
+     "next": "ask: which house numbers come one after the other in your street?"
+    },
+    {
+     "see": "finds a number that is hard to sort",
+     "means": "good: there are such",
+     "next": "say what speaks for each side"
+    },
+    {
+     "see": "asks whether one could add two bus numbers",
+     "means": "a good test",
+     "next": "ask: what would the answer tell you?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "three to five digits with signs": "place-value-whole-numbers",
+  "two hidden digits with small numbers": "comparing-two-digit-numbers",
+  "hidden digits": "comparing-three-digit-numbers"
+ },
+ "sources": [
+  "https://milestoneteachers.com/misconceptions/place-value/"
+ ]
+}

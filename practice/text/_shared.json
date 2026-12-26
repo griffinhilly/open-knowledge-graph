@@ -369,5 +369,15 @@
   "topicLink": "Practice together",
   "topicLinkNote": "Ways to practice this with your child.",
   "urgent": "When to get help fast"
+ },
+ "uiSelf": {
+  "forAdult": "Away from the screen, alone or with a partner",
+  "forChild": "On the screen",
+  "finished": "Finished.",
+  "results": "Your results",
+  "result.above": "You did better than guessing usually would. Look again at the ones you missed, then try another round.",
+  "result.notYet": "Too few answers were right to tell apart from guessing. New ideas do that. Read the topic page again, or try an easier task.",
+  "topicLink": "Practice this",
+  "topicLinkNote": "New questions every time, and things to try."
  }
 }

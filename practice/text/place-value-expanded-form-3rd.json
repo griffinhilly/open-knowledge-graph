@@ -1,0 +1,190 @@
+{
+ "title": "Pulling numbers apart",
+ "intro": "The child is learning that every digit stands for an amount, as in 347 = 300 + 40 + 7. A number can also be split in other ways, as long as the parts add up to it.",
+ "errors": {
+  "drops-the-empty-place": {
+   "means": "The child may think that nothing need not be written.",
+   "next": "Write hundreds, tens and ones above three boxes and fill each box."
+  },
+  "forgets-the-broken-ten": {
+   "means": "The child may forget that a ten was used.",
+   "next": "Cross out the ten when it is opened and write what is left."
+  },
+  "forgets-the-new-ten": {
+   "means": "The child may write only the last digit of each column and lose the rest.",
+   "next": "Draw it with tens and ones. Ask, \"Where did the ten ones go?\""
+  },
+  "is-fooled-by-the-look": {
+   "means": "The child may not add the parts.",
+   "next": "Add the parts, one after another."
+  },
+  "keeps-the-order-it-sees": {
+   "means": "The child may not look at what each part is worth.",
+   "next": "Ask, \"Which part is the largest? Where does it go?\""
+  },
+  "knows-only-one-way": {
+   "means": "The child may think that only hundreds, tens and ones count.",
+   "next": "Add the parts, one after another."
+  },
+  "loses-a-zero": {
+   "means": "The child may look at the first digits of the parts only.",
+   "next": "Add the parts, one after another."
+  },
+  "other-sum": {
+   "means": "The child may not have looked at the sign.",
+   "next": "Say the sum aloud before starting."
+  },
+  "smaller-from-larger": {
+   "means": "The child may think that the top digit always has enough.",
+   "next": "Ask, \"You have 3 ones and must give 7. What can you do?\""
+  },
+  "takes-the-digits-only": {
+   "means": "The child may read 3 + 4 + 7 as another way to write 347.",
+   "next": "Ask, \"How much is 3 and 4 and 7 together?\""
+  },
+  "writes-both-digits": {
+   "means": "The child may not know that a column holds just one digit.",
+   "next": "Ask, \"How many tens and ones is 12?\""
+  },
+  "writes-the-parts-in-a-row": {
+   "means": "The child may write what it sees.",
+   "next": "Stack number cards. The 30 lies on top of the zeros of 400."
+  },
+  "wrong-group": {
+   "means": "The child may be guessing, or may not know yet what the question means.",
+   "next": "Say in your own words what the question asks, then try one easy number."
+  }
+ },
+ "tasks": {
+  "put-it-back-together": {
+   "title": "Put it back together",
+   "about": "In this game the child puts the parts together, also mixed up and with an empty place."
+  },
+  "add-part-by-part": {
+   "title": "Add part by part",
+   "about": "In this game the child adds hundreds, tens and ones, each kind for itself."
+  },
+  "does-it-make-the-number": {
+   "title": "Does it make the number?",
+   "about": "In this game the child tells whether parts make a number."
+  },
+  "cards-that-hide-zeros": {
+   "title": "Cards that hide zeros",
+   "materials": "Squared paper, blunt scissors, a pencil and a ruler.",
+   "setup": "The child cuts paper cards three squares wide for the hundreds, two for the tens and one for the ones. Write {p} on them, one digit to a square.",
+   "say": "Say, \"Lay them on top of each other, right ends together.\" Ask, \"Which number do you read? Where did the zeros go?\" Pull the cards apart and write the number as a plus sum. Then ask, \"{q}\" Answer: {n} = {s}. Also, {a}.",
+   "watch": [
+    {
+     "see": "Says that the zeros are still there under the other cards.",
+     "means": "The child may see that each digit keeps its worth.",
+     "next": "Ask, \"How much is the first digit worth?\""
+    },
+    {
+     "see": "Lays the cards with the left ends together.",
+     "means": "This shows why the place counts.",
+     "next": "Ask, \"Which number is that now? Is it the same amount?\""
+    },
+    {
+     "see": "Writes the digits with plus signs between them.",
+     "means": "The child may read a digit without its place.",
+     "next": "Pull the cards apart again and read each card."
+    },
+    {
+     "see": "Writes a place that is empty as + 0, if there is one.",
+     "means": "That is right. It may also be left out.",
+     "next": "Ask, \"May the 0 also go when I write the number itself?\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down.",
+   "values": {
+    "take the 40 away; what is left?": "Take the 40 away. What is left?",
+    "is there a card missing?": "Is there a card missing?",
+    "change one card to get 685": "Can you change one card to get 685?",
+    "change one card to get 239": "Can you change one card to get 239?",
+    "no ones card is needed, but in 960 the 0 at the end must be written": "no ones card is needed, but in 960 the 0 at the end must be written",
+    "swap the 700 for a 200; the number shrinks by 500": "swap the 700 for a 200, and the number shrinks by 500",
+    "300 and 7 make 307; the zero shows again": "300 and 7 make 307, and the zero shows again",
+    "no tens card is needed, but in 508 the 0 must be written": "no tens card is needed, but in 508 the 0 must be written",
+    "swap the 20 for an 80; the number grows by 60": "swap the 20 for an 80, and the number grows by 60"
+   }
+  },
+  "as-many-ways-as-you-can": {
+   "title": "As many ways as you can",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {n}.",
+   "say": "Say, \"Split {n} into plus sums made only of hundreds, tens and ones. You may use more than nine of a kind.\" Ask, \"How many ways can you find? How do you keep them in order?\" One start: {a}. Ask, \"Which way helps you to work out {n} − {m}? Why?\" Answer: {b}.",
+   "watch": [
+    {
+     "see": "Goes on in an order, one ten fewer each time.",
+     "means": "The child may see that the ways follow a pattern.",
+     "next": "Ask, \"How do you know that none is left out?\""
+    },
+    {
+     "see": "Thinks there is only one way.",
+     "means": "The child may know the school way as the only one.",
+     "next": "Trade one hundred for ten tens and ask, \"Still the same amount?\""
+    },
+    {
+     "see": "Makes parts that add up to another number.",
+     "means": "The child may lose a ten in the trade.",
+     "next": "Add the parts and compare."
+    },
+    {
+     "see": "Uses parts such as 250.",
+     "means": "That is a good split too, only not in this game.",
+     "next": "Ask, \"Which hundreds and tens hide in it?\""
+    }
+   ],
+   "values": {
+    "200 + 30 + 13, because 13 has enough ones to take 8 away; the answer is 225": "200 + 30 + 13, because 13 has enough ones to take 8 away, and the answer is 225",
+    "200 + 120 + 5, because 120 has enough tens to take 40 away; the answer is 285": "200 + 120 + 5, because 120 has enough tens to take 40 away, and the answer is 285",
+    "300 + 90 + 16, because 16 has enough ones to take 9 away; the answer is 397": "300 + 90 + 16, because 16 has enough ones to take 9 away, and the answer is 397"
+   }
+  }
+ },
+ "lines": {
+  "make": "Do the parts make this number? Tap one. Then tap the check mark.",
+  "make.yes": "The parts add up to the number.",
+  "make.no": "The parts add up to another number.",
+  "make.w0": "A hundred moved to the tens, but together it is still 347.",
+  "make.w1": "Two parts are written as one, but together it is still 347.",
+  "make.w2": "Together that is only 14.",
+  "make.w3": "Together that is only 311.",
+  "make.w4": "Two parts are written as one, but together it is still 528.",
+  "make.w5": "A ten moved to the ones, but together it is still 528.",
+  "make.w6": "Together that is 708, not 528.",
+  "make.w7": "Together that is 582, not 528.",
+  "make.w8": "A hundred moved to the tens, but together it is still 604.",
+  "make.w9": "A hundred became nine tens and ten ones, but together it is still 604.",
+  "make.w10": "Together that is only 64.",
+  "make.w11": "Together that is 640, not 604.",
+  "make.w12": "A hundred moved to the tens, but together it is still 291.",
+  "make.w13": "Two parts are written as one, but together it is still 291.",
+  "make.w14": "Together that is only 12.",
+  "make.w15": "Together that is 1,101, not 291.",
+  "make.w16": "Two parts are written as one, but together it is still 835.",
+  "make.w17": "A ten moved to the ones, but together it is still 835.",
+  "make.w18": "Together that is only 16.",
+  "make.w19": "Together that is only 808.",
+  "make.w20": "A hundred moved to the tens, but together it is still 476.",
+  "make.w21": "A ten moved to the ones, but together it is still 476.",
+  "make.w22": "Together that is 1,106, not 476.",
+  "make.w23": "Together that is only 467.",
+  "make.w24": "A hundred moved to the tens, but together it is still 750.",
+  "make.w25": "Two parts are written as one, but together it is still 750.",
+  "make.w26": "Together that is only 705.",
+  "make.w27": "Together that is only 705.",
+  "make.w28": "Two parts are written as one, but together it is still 913.",
+  "make.w29": "A ten moved to the ones, but together it is still 913.",
+  "make.w30": "Together that is only 13.",
+  "make.w31": "Together that is 1,003, not 913.",
+  "make.w32": "A hundred moved to the tens, but together it is still 268.",
+  "make.w33": "A ten moved to the ones, but together it is still 268.",
+  "make.w34": "Together that is only 16.",
+  "make.w35": "Together that is only 214.",
+  "make.w36": "A hundred moved to the tens, but together it is still 584.",
+  "make.w37": "Two parts are written as one, but together it is still 584.",
+  "make.w38": "Together that is 1,304, not 584.",
+  "make.w39": "Together that is only 548."
+ }
+}

@@ -1,0 +1,785 @@
+{
+ "topic": "transpiration",
+ "understand": {
+  "what": "transpiration: water leaves a plant as vapor, mostly through stomata, the tiny pores of the leaves",
+  "pull": "water that leaves at the top pulls the water behind it up, all the way from the roots; the plant has no pump like a heart",
+  "fast": "faster when it is warm, dry, windy and light, and with many leaves; slower in cool, damp or still air, in the dark, and in dry soil",
+  "trade": "open pores let carbon dioxide in and water out; closed pores save water but stop the sugar making",
+  "cool": "it also cools the leaf",
+  "rain": "much of the water in the air over land has come out of leaves"
+ },
+ "can": {
+  "rate": {
+   "claim": "recognize",
+   "does": "says whether a change makes more or less water leave"
+  },
+  "way": {
+   "claim": "produce",
+   "does": "puts the way of the water, or the closing of the pores, in order"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains the pull, the price and the use"
+  },
+  "graph": {
+   "claim": "recognize",
+   "does": "reads and compares water losses in a bar graph"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "runs a fair test and says what it shows"
+  },
+  "dry": {
+   "claim": "transfer",
+   "does": "uses a wet cloth to explain leaves of dry places"
+  }
+ },
+ "errors": {
+  "thinks-damp-air-dries": {
+   "looks": "thinks damp air draws more water out",
+   "suggests": "may think that more water around means more water moving; many older pupils think so too",
+   "next": "ask: does washing dry faster on a foggy day?"
+  },
+  "thinks-dry-soil-speeds-it-up": {
+   "looks": "thinks a thirsty plant gives off more",
+   "suggests": "may mix up needing and losing",
+   "next": "ask: what could a plant do to save the little it has?"
+  },
+  "turns-it-round": {
+   "looks": "takes a change that speeds it up for one that slows it down, or the other way round",
+   "suggests": "may think of the plant getting water, not losing it",
+   "next": "ask: would wet washing dry faster or slower like that?"
+  },
+  "thinks-roots-pump": {
+   "looks": "lets the roots pump the water up",
+   "suggests": "pumps are the best-known way to lift water; roots push a little, but not enough for a tall tree",
+   "next": "ask: what happens to a chain if you pull at the top?"
+  },
+  "thinks-it-is-only-waste": {
+   "looks": "sees only a loss",
+   "suggests": "losing water sounds bad",
+   "next": "ask: what comes in while the pores are open?"
+  },
+  "mixes-with-drips": {
+   "looks": "takes rain, dew or a spill for water from the leaf",
+   "suggests": "water on a leaf looks like water from a leaf",
+   "next": "ask: did it come out of the pores as vapor?"
+  },
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud together and say what makes it belong there"
+  },
+  "starts-at-the-end": {
+   "looks": "taps the steps in exactly the opposite order",
+   "suggests": "may be starting from the end, or may have read the question the other way round",
+   "next": "ask: where does the question begin?"
+  },
+  "swaps-two-steps": {
+   "looks": "has the steps in a mixed order",
+   "suggests": "may know the steps and not yet what leads to what; with three steps this can also be a guess",
+   "next": "tell the three as a short story and listen for what cannot come yet"
+  },
+  "picks-an-odd-reason": {
+   "looks": "gives a reason that does not fit",
+   "suggests": "may not link the part and its job yet",
+   "next": "ask: what would go wrong without it?"
+  },
+  "counts-the-lines": {
+   "looks": "gives the number of lines, not what they stand for",
+   "suggests": "may overlook the numbers at the side",
+   "next": "ask: how much is one step worth here?"
+  },
+  "adds-instead": {
+   "looks": "adds the two bars",
+   "suggests": "may have read: together",
+   "next": "ask: how much longer is one than the other?"
+  },
+  "reads-one-bar": {
+   "looks": "gives the height of the longer bar",
+   "suggests": "may stop after the first step",
+   "next": "ask: and what does the other one have?"
+  },
+  "one-line-off": {
+   "looks": "is one line too high or too low",
+   "suggests": "may slip along the line",
+   "next": "lay a sheet of paper level with the top of the bar"
+  },
+  "leaves-a-bar-out": {
+   "looks": "adds three of the four bars",
+   "suggests": "may lose track",
+   "next": "tick off each bar when it is added"
+  },
+  "reads-the-wrong-bar": {
+   "looks": "gives the height of another bar",
+   "suggests": "may mix up the names",
+   "next": "put a finger on the name first, then go up"
+  }
+ },
+ "lines": {
+  "rate": "does more or less water leave the plant now?",
+  "rate.more": "warm, dry, moving air and open pores take more water away",
+  "rate.less": "cool, damp or still air, closed pores or fewer leaves keep water in",
+  "rate.w1": "warm water turns to vapor faster",
+  "rate.w2": "wind carries the damp air away from the leaf",
+  "rate.w3": "dry air can take up more vapor",
+  "rate.w4": "most plants open their pores in the light",
+  "rate.w5": "more leaves have more pores",
+  "rate.w6": "dry air can take up more vapor",
+  "rate.w7": "in the box the air was full of vapor",
+  "rate.w8": "moving air carries the damp air away",
+  "rate.w9": "with water in the soil the plant can afford open pores",
+  "rate.w10": "light makes the pores open",
+  "rate.w11": "dry air can take up more vapor",
+  "rate.w12": "more leaves have more pores",
+  "rate.w13": "a cactus does it the other way round: open at night, closed by day",
+  "rate.w14": "moving air carries the damp air away",
+  "rate.w15": "warm water turns to vapor faster",
+  "rate.w16": "the damp air leaves, and dry air comes in",
+  "rate.w17": "damp air can hardly take up more vapor",
+  "rate.w18": "most plants close their pores in the dark",
+  "rate.w19": "closed pores keep the last water in",
+  "rate.w20": "without leaves hardly any pores are left",
+  "rate.w21": "damp air stays around the leaf like a blanket",
+  "rate.w22": "the air in the box fills up with vapor",
+  "rate.w23": "cool water turns to vapor more slowly",
+  "rate.w24": "damp air stays caught in the roll",
+  "rate.w25": "fewer leaves have fewer pores",
+  "rate.w26": "a cactus does it the other way round: open at night, closed by day",
+  "rate.w27": "damp air stays around the leaves",
+  "rate.w28": "damp air can hardly take up more vapor",
+  "rate.w29": "fewer leaves have fewer pores",
+  "rate.w30": "cooler leaves lose less water",
+  "rate.w31": "most plants close their pores in the dark",
+  "rate.w32": "damp air can hardly take up more vapor",
+  "up-the-tree": "the way of one drop, from the soil to the sky. tap in order, beginning in the soil",
+  "up-the-tree.why": "root, stem, vein, vapor, pore; what leaves at the top makes room for the next",
+  "pull": "why the water moves. tap in order, beginning at the top",
+  "pull.why": "the pull begins at the top; the bits of water cling to each other like a chain",
+  "dry-day": "a hot, dry day. tap in order, beginning with the morning",
+  "dry-day.why": "closing the pores saves water, but it has a price",
+  "pores.pump": "What does most of the work?",
+  "pores.pump.why": "each bit of water that leaves pulls the next one up; roots can push a little, but not that high",
+  "pores.close": "What does that cost?",
+  "pores.close.why": "carbon dioxide comes in through the same pores",
+  "pores.cool": "Why?",
+  "pores.cool.why": "the same happens on your skin when sweat dries",
+  "pores.cactus": "What does it gain?",
+  "pores.cactus.why": "the night air is cooler and damper; it stores the carbon dioxide for the day",
+  "pores.bag": "Where does most of the water come from?",
+  "pores.bag.why": "the foil keeps the water of the soil back, so the plant must have given it off",
+  "pores.dew": "What is the water on the car?",
+  "pores.dew.why": "vapor in the air turned to drops on the cold metal; so a wet leaf alone proves nothing",
+  "pores.waste": "Is that pure waste?",
+  "pores.waste.why": "it lifts water and minerals, cools the leaf, and comes with open pores that let carbon dioxide in",
+  "pores.forest": "What may change in the air nearby?",
+  "pores.forest.why": "trees bring water from deep in the soil into the air",
+  "pores.move": "Why?",
+  "pores.move.why": "moving breaks many fine roots, so for some days little water comes in",
+  "pores.wilt": "What happened?",
+  "pores.wilt.why": "in the cool evening the roots catch up",
+  "pores.puddle": "Which one is transpiration?",
+  "pores.puddle.why": "in both, water turns to vapor; transpiration is the word for a living plant",
+  "water-bars.read": "four made-up plants: grams of water lost in one day. how many did {a} lose?",
+  "water-bars.more": "four made-up plants: grams of water lost in one day. how many more did {a} lose than {b}?",
+  "water-bars.all": "four made-up plants: grams of water lost in one day. how many did all four lose together?"
+ },
+ "tasks": [
+  {
+   "id": "faster-or-slower",
+   "can": "rate",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 12,
+   "about": "story",
+   "gen": "sortInto",
+   "params": {
+    "ask": "rate",
+    "groups": {
+     "more": "more water leaves",
+     "less": "less water leaves"
+    },
+    "items": [
+     {
+      "t": "A cool morning turns into a hot noon. The soil is moist.",
+      "g": "more",
+      "e": {
+       "less": "turns-it-round"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A dry wind begins to blow.",
+      "g": "more",
+      "e": {
+       "less": "turns-it-round"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Fog lifts and the air gets dry.",
+      "g": "more",
+      "e": {
+       "less": "turns-it-round"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The sun comes up and the pores open.",
+      "g": "more",
+      "e": {
+       "less": "turns-it-round"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A small tree gets a thousand new leaves in spring.",
+      "g": "more",
+      "e": {
+       "less": "turns-it-round"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A fern moves from a damp bathroom to a dry room.",
+      "g": "more",
+      "e": {
+       "less": "turns-it-round"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A plant is lifted out of a closed glass box into a dry room.",
+      "g": "more",
+      "e": {
+       "less": "turns-it-round"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A fan is switched on beside a potted plant.",
+      "g": "more",
+      "e": {
+       "less": "turns-it-round"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Rain ends a long drought, and the pores open again.",
+      "g": "more",
+      "e": {
+       "less": "turns-it-round"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A plant moves from a dark hall to a bright window.",
+      "g": "more",
+      "e": {
+       "less": "turns-it-round"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A heater dries the air around a plant in winter.",
+      "g": "more",
+      "e": {
+       "less": "turns-it-round"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A field of wheat grows from seedlings to full height.",
+      "g": "more",
+      "e": {
+       "less": "turns-it-round"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A cactus opens its pores at nightfall.",
+      "g": "more",
+      "e": {
+       "less": "turns-it-round"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A tree stands alone after its neighbors were cut. Wind reaches all its leaves.",
+      "g": "more",
+      "e": {
+       "less": "turns-it-round"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Clouds clear away on a warm day, and the leaves heat up.",
+      "g": "more",
+      "e": {
+       "less": "turns-it-round"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A greenhouse window is opened to the dry air outside.",
+      "g": "more",
+      "e": {
+       "less": "turns-it-round"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Fog comes up around the trees.",
+      "g": "less",
+      "e": {
+       "more": "thinks-damp-air-dries"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Night falls over a maple tree.",
+      "g": "less",
+      "e": {
+       "more": "turns-it-round"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The soil dries out, and the pores close.",
+      "g": "less",
+      "e": {
+       "more": "thinks-dry-soil-speeds-it-up"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "An oak drops its leaves in the fall.",
+      "g": "less",
+      "e": {
+       "more": "turns-it-round"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The wind dies down.",
+      "g": "less",
+      "e": {
+       "more": "turns-it-round"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A clear plastic box is put over a pot.",
+      "g": "less",
+      "e": {
+       "more": "thinks-damp-air-dries"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A hot day turns into a cool evening.",
+      "g": "less",
+      "e": {
+       "more": "turns-it-round"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Grass rolls its blades up in the heat, with the pores inside.",
+      "g": "less",
+      "e": {
+       "more": "turns-it-round"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A gardener takes half the leaves off a cutting.",
+      "g": "less",
+      "e": {
+       "more": "turns-it-round"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A cactus closes its pores at sunrise.",
+      "g": "less",
+      "e": {
+       "more": "turns-it-round"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A hedge is planted, and the wind no longer reaches the lettuce.",
+      "g": "less",
+      "e": {
+       "more": "turns-it-round"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A plant is moved from a dry room to a steamy bathroom.",
+      "g": "less",
+      "e": {
+       "more": "thinks-damp-air-dries"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Caterpillars eat most of the leaves of a bush.",
+      "g": "less",
+      "e": {
+       "more": "turns-it-round"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A shade cloth keeps the noon sun off tomato plants.",
+      "g": "less",
+      "e": {
+       "more": "turns-it-round"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "A lamp over a plant is switched off for the night.",
+      "g": "less",
+      "e": {
+       "more": "turns-it-round"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "A long drizzle sets in.",
+      "g": "less",
+      "e": {
+       "more": "thinks-damp-air-dries"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-way-of-the-water",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "about": "story",
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "up-the-tree",
+      "steps": [
+       "A root takes up water from the soil.",
+       "The water rises through thin tubes in the stem.",
+       "It spreads through the veins of a leaf.",
+       "It turns to vapor inside the leaf.",
+       "The vapor leaves through a pore."
+      ]
+     },
+     {
+      "id": "pull",
+      "steps": [
+       "Water evaporates from a leaf.",
+       "The leaf pulls new water out of its veins.",
+       "The water in the stem is pulled up behind it.",
+       "The roots draw in water from the soil."
+      ]
+     },
+     {
+      "id": "dry-day",
+      "steps": [
+       "In the cool morning the pores are open.",
+       "The heat grows, and more water leaves than comes in.",
+       "The pores close to save water.",
+       "Little carbon dioxide gets in, so less sugar is made."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-it-good-for",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 10,
+   "about": "story",
+   "gen": "askAbout",
+   "params": {
+    "ask": "pores",
+    "items": [
+     {
+      "id": "pump",
+      "show": "A tall tree lifts water higher than a house, without a heart.",
+      "a": "Water leaving the leaves",
+      "no": {
+       "A pump in the roots": "thinks-roots-pump",
+       "The weight of water": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "close",
+      "show": "It is hot and the soil is dry. A plant closes its pores.",
+      "a": "It makes less sugar.",
+      "no": {
+       "It costs nothing, pores only lose water": "thinks-it-is-only-waste",
+       "It loses even more water than it did before": "turns-it-round"
+      }
+     },
+     {
+      "id": "cool",
+      "show": "On a hot day a green leaf is often cooler than a piece of green paper beside it.",
+      "a": "Leaving water takes heat along.",
+      "no": {
+       "Green is a cold color": "picks-an-odd-reason",
+       "Roots pump up cold air": "thinks-roots-pump"
+      }
+     },
+     {
+      "id": "cactus",
+      "show": "A cactus opens its pores at night and closes them by day.",
+      "a": "It loses less water.",
+      "no": {
+       "It gets more light": "picks-an-odd-reason",
+       "It drinks moonlight": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "bag",
+      "show": "Drops form inside a clear box over a potted plant. The soil is wrapped in foil.",
+      "a": "From the leaves, as vapor",
+      "no": {
+       "In through the box walls": "mixes-with-drips",
+       "From rain that stuck to the box": "mixes-with-drips"
+      }
+     },
+     {
+      "id": "dew",
+      "show": "Early in the morning a cold car roof is wet, and so is the grass. It has not rained.",
+      "a": "Dew, out of the air",
+      "no": {
+       "Water from the pores of the car": "mixes-with-drips",
+       "Water from grass": "mixes-with-drips"
+      }
+     },
+     {
+      "id": "waste",
+      "show": "A corn plant gives off nearly all the water it takes up.",
+      "a": "No, it drives the flow.",
+      "no": {
+       "Yes, all of it": "thinks-it-is-only-waste",
+       "Yes, it did nothing": "thinks-it-is-only-waste"
+      }
+     },
+     {
+      "id": "forest",
+      "show": "A large forest is cut down.",
+      "a": "Less vapor, perhaps less rain",
+      "no": {
+       "More vapor, for no tree drinks it": "turns-it-round",
+       "Nothing, for trees keep all their water": "turns-it-round"
+      }
+     },
+     {
+      "id": "move",
+      "show": "Gardeners like to move young plants on a cloudy, calm day.",
+      "a": "The leaves lose less water.",
+      "no": {
+       "The roots can see better without the sun": "picks-an-odd-reason",
+       "Clouds pump water into the leaves": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "wilt",
+      "show": "A plant hangs limp at noon, but stands up again in the evening. The soil is moist.",
+      "a": "Water left faster than it came.",
+      "no": {
+       "It fell asleep, as plants do when the sun is high": "picks-an-odd-reason",
+       "Its roots died at noon and grew again later": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "puddle",
+      "show": "A puddle dries up. A leaf gives off water through its pores.",
+      "a": "Only the leaf",
+      "no": {
+       "Only the puddle": "mixes-with-drips",
+       "Both of them": "mixes-with-drips"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "grams-in-one-day",
+   "can": "graph",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "about": "story",
+   "gen": "barGraph",
+   "params": {
+    "labels": [
+     "plant A",
+     "plant B",
+     "plant C",
+     "plant D"
+    ],
+    "keep": true,
+    "scale": [
+     5,
+     10
+    ],
+    "tall": [
+     2,
+     6
+    ],
+    "asks": [
+     "read",
+     "more",
+     "all"
+    ],
+    "line": "water-bars"
+   }
+  },
+  {
+   "id": "leaves-or-no-leaves",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "ques": "do leaves make a stem drink more?",
+      "a": "a stem with all its leaves",
+      "b": "a like stem, all leaves picked off",
+      "c": "beside the others",
+      "res": "most often the water sinks more with leaves, sometimes only a little",
+      "mean": "most of the water leaves through leaves, and that pulls more up"
+     },
+     {
+      "ques": "does still, damp air slow it down?",
+      "a": "a stem with leaves, standing free",
+      "b": "a like stem with leaves, under a large clear plastic box",
+      "c": "standing free",
+      "res": "under the box the water most often sinks less, and drops may form on its walls",
+      "mean": "damp air can hardly take up more vapor"
+     },
+     {
+      "ques": "does wind speed it up?",
+      "a": "a stem with leaves in a quiet place",
+      "b": "a like stem with leaves in a breezy place, equally warm and light",
+      "c": "in the breezy place",
+      "res": "the breezy one most often drinks more, unless it wilts",
+      "mean": "wind carries the damp air away from the leaves"
+     }
+    ]
+   },
+   "materials": "three like clear plastic cups, narrow ones if you can, water, kitchen foil, tape, a pencil, two like leafy stems of mint or basil from a shop; for the damp air question also a large clear plastic box",
+   "setup": "the question is: {ques} | fill the cups to the same height, cover each with foil with one small hole, put the stems through the holes, mark the water line on tape | first cup: {a} | second cup: {b} | third cup: water only, {c} | leave them two or three days, away from the edge",
+   "ask": "ask first: which will lose the most? why? | mark the line each day | ask: what is the third cup for? (it shows what dries up with no plant) | after some days: {res} | ask: what does that tell you? ({mean})",
+   "watch": [
+    {
+     "see": "takes off what the third cup lost before comparing",
+     "means": "may see what a control is good for",
+     "next": "ask: what if the third cup lost as much as the others?"
+    },
+    {
+     "see": "says the leaves suck the water",
+     "means": "close: they pull because water leaves them",
+     "next": "ask: where is that water now? why can we not see it?"
+    },
+    {
+     "see": "the result is the other way round, or no difference",
+     "means": "may be a weak or cut-off stem, a crack in a cup, or chance",
+     "next": "say: that is a result too; look for the reason and do it again"
+    },
+    {
+     "see": "wants to use a flower from the garden",
+     "means": "may be poisonous",
+     "next": "stay with herbs from a shop"
+    }
+   ],
+   "safety": "only plants you know are safe; nothing in the mouth; wash hands after | plastic cups, no glass; wipe up spills; do not drink the water, and pour it away afterwards | no plastic bags; nothing over a face"
+  },
+  {
+   "id": "leaf-of-a-dry-place",
+   "can": "dry",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "rolled up tight",
+      "real": "some grasses of dry places roll their blades up, with the pores inside",
+      "price": "less light reaches the leaf"
+     },
+     {
+      "b": "folded into a small thick pad",
+      "real": "thick leaves and stems, as those of a cactus, have little outside for much inside",
+      "price": "there is less room to catch light, so it grows slowly"
+     },
+     {
+      "b": "flat, in a closed plastic box",
+      "real": "fine hairs on a leaf, or pores in small pits, keep a layer of damp air close by",
+      "price": "less carbon dioxide gets in"
+     }
+    ]
+   },
+   "materials": "two like sheets of paper towel, water, two plates; for one version a plastic box with a lid",
+   "setup": "wet both sheets, lay one on the other and press the water out gently, so that both are equally wet | lay the first flat on a plate; the second: {b} | leave them side by side for some hours; thick paper may need until the next day",
+   "ask": "say: both are leaves with the same amount of water. ask: which will dry first? why? | feel them every hour; the flat one most often dries first | ask: which plant could use the trick of the second one? ({real}) | ask: it saves water, so why do not all plants do it? ({price})",
+   "watch": [
+    {
+     "see": "names what is saved and what it costs",
+     "means": "may see that each shape is a trade",
+     "next": "ask: in which month would the desert leaf be a bad idea?"
+    },
+    {
+     "see": "says the plant chose the shape",
+     "means": "plants do not decide",
+     "next": "say: over a very long time, those that saved water left more seed"
+    },
+    {
+     "see": "thinks that the paper is just like a leaf",
+     "means": "a model shows only one side",
+     "next": "ask: what can a leaf do that paper cannot? (close its pores, get new water from below)"
+    }
+   ],
+   "safety": "wipe up spills, a wet floor is slippery | no plastic bags; nothing over a face"
+  }
+ ],
+ "left_out": {
+  "plastic bag over a leaf": "a bag is a suffocation risk; a clear box or cut stems show the same",
+  "colored water in a stem": "covered by parts-of-a-plant",
+  "the round trip of water": "covered by water-cycle-basics",
+  "coating leaves with petroleum jelly": "harms the plant, and little is seen in a day"
+ },
+ "sources": [
+  "https://www.usgs.gov/water-science-school/science/evapotranspiration-and-water-cycle",
+  "https://courses.lumenlearning.com/wm-biology2/chapter/transpiration/",
+  "https://passel2.unl.edu/view/lesson/c242ac4fbaaf/5",
+  "Vitharana 2015, a study of pupils aged 15 to 18 (summary only: they think damp air speeds it up and roots push the water up)"
+ ]
+}

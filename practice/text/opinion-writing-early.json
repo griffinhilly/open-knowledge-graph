@@ -1,0 +1,195 @@
+{
+ "title": "Writing what you think",
+ "intro": "Your child is learning to say what they think and why, so that a reader can follow. Saying it, typing, recording, signing or drawing all count.",
+ "errors": {
+  "misses-the-opinion": {
+   "means": "Your child may guess the opinion from the facts.",
+   "next": "Ask, \"Which sentence says what should be done?\""
+  },
+  "repeat-taken-for-reason": {
+   "means": "It is said with force, so it may sound like a reason.",
+   "next": "Put \"because\" in front of it and ask, \"Does it tell why?\""
+  },
+  "misses-the-stray": {
+   "means": "It is true and about the same thing, so it seems to fit.",
+   "next": "Ask of each sentence, \"Does it help the opinion?\""
+  },
+  "sees-a-lack-that-is-not-there": {
+   "means": "Your child may have read quickly.",
+   "next": "Look for it and ask, \"Which sentence says what the writer thinks? Which says why?\""
+  },
+  "reason-taken-for-repeat": {
+   "means": "Your child may expect a reason to begin with \"because\".",
+   "next": "Ask, \"Does it tell something new?\""
+  },
+  "against-taken-for-for": {
+   "means": "Your child may look only at the topic.",
+   "next": "Ask, \"Would somebody who wants to leave the yard as it is say this?\""
+  },
+  "for-taken-for-against": {
+   "means": "Your child may have lost sight of the opinion.",
+   "next": "Read the opinion again, then the sentence."
+  }
+ },
+ "tasks": {
+  "what-is-still-missing": {
+   "title": "What is still missing?",
+   "about": "This checks whether your child can find what a short opinion text still lacks."
+  },
+  "new-reason-or-the-same-again": {
+   "title": "New reason or the same again?",
+   "about": "This checks whether your child can tell a new reason from the same opinion said again and from a point against it."
+  },
+  "a-letter-that-could-be-sent": {
+   "title": "A letter that could be sent",
+   "materials": "Paper and a pencil, or a keyboard.",
+   "setup": "The reader is {to}. The topic is {w}. Your child chooses what to write about. Nothing private is needed.",
+   "say": "Say it first: \"What do you think? Why? Why else?\" Then comes one sentence that says it, two or three reasons, each one new, and a last sentence about what the reader should do. Read it aloud and ask of each sentence, \"Does it say what you think, does it say why, or can it go?\" Decide together whether the letter is sent.",
+   "watch": [
+    {
+     "see": "Says it again louder where a reason should stand.",
+     "means": "That is very common.",
+     "next": "Ask, \"And why? What would be better then?\""
+    },
+    {
+     "see": "Gives only reasons that come to \"because I like it\".",
+     "means": "That is enough for a favorite color. For a change, others need more.",
+     "next": "Ask, \"What would the reader get out of it?\""
+    },
+    {
+     "see": "Has a view that you do not share.",
+     "means": "That is not a mistake.",
+     "next": "Ask only about the reasons."
+    },
+    {
+     "see": "Says it well and does not want to write.",
+     "means": "Thinking is the skill here.",
+     "next": "Write it down word for word, or record it."
+    },
+    {
+     "see": "Has no opinion about it.",
+     "means": "That is an honest answer.",
+     "next": "Choose another topic, or write \"I am not sure, because\" and go on."
+    }
+   ],
+   "safety": "For a real letter: no address, no photo and no last name without you, and you send it."
+  },
+  "some-people-say": {
+   "title": "Some people say",
+   "materials": "Paper and a pencil.",
+   "setup": "The opinion is \"{op}\" Your child may be for it or against it.",
+   "say": "If your child is for it, you say, \"Some people do not agree, because {say}.\" Your child answers, \"Some people say ..., but ...\" One answer could be that {an}. If your child is against it, change places: your child brings the point and you answer. Then ask, \"Which point of the other side was the best? Is it right in part?\" Write the two sentences down.",
+   "watch": [
+    {
+     "see": "Answers the point itself.",
+     "means": "Your child takes the other side seriously.",
+     "next": "Ask, \"What would they say to that?\""
+    },
+    {
+     "see": "Says, \"That is silly.\"",
+     "means": "Your child may not know what to answer.",
+     "next": "Say, \"They mean it. What are they worried about?\""
+    },
+    {
+     "see": "Changes their own mind.",
+     "means": "That can happen when reasons are good.",
+     "next": "Say, \"Write down what changed it.\""
+    },
+    {
+     "see": "Says, \"They are partly right.\"",
+     "means": "That is a strong move.",
+     "next": "Offer a start: \"It is true that ..., still ...\""
+    }
+   ]
+  },
+  "one-wish-two-readers": {
+   "title": "One wish, two readers",
+   "materials": "Paper and a pencil.",
+   "setup": "The wish is for {wish}.",
+   "say": "Ask, \"Who will read it? One reader is {one}. The other is {two}. What does each one care about?\" Your child gives each of them one reason that matters to them. For you: {hint}. Read both aloud. You play the reader and say what you would answer. Then ask, \"Were both reasons true?\" It is fair to choose what matters to the reader, and not fair to make something up.",
+   "watch": [
+    {
+     "see": "Gives two different reasons.",
+     "means": "Your child is thinking of the reader.",
+     "next": "Ask, \"Which reason would be good for both?\""
+    },
+    {
+     "see": "Gives both the same reason.",
+     "means": "Your child is thinking of their own wish.",
+     "next": "Play the reader and ask, \"Why should I pay for it?\""
+    },
+    {
+     "see": "Promises something that is not so.",
+     "means": "Your child wants to win.",
+     "next": "Ask, \"What happens when they find out?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "lack.a1": "Here is a short opinion text. What does it lack? Tap one. Then tap the check mark.",
+  "lack.a1.why": "Three facts, but not what should be done: mend it, move it or take it away?",
+  "lack.a2": "Here is a short opinion text. What does it lack? Tap one. Then tap the check mark.",
+  "lack.a2.why": "The facts are there, but what does the writer want?",
+  "lack.a3": "Here is a short opinion text. What does it lack? Tap one. Then tap the check mark.",
+  "lack.a3.why": "We do not hear which one the writer is for.",
+  "lack.a4": "Here is a short opinion text. What does it lack? Tap one. Then tap the check mark.",
+  "lack.a4.why": "It hints at something, but it never says that we should buy more.",
+  "lack.a5": "Here is a short opinion text. What does it lack? Tap one. Then tap the check mark.",
+  "lack.a5.why": "Which one does the writer think is better?",
+  "lack.a6": "Here is a short opinion text. What does it lack? Tap one. Then tap the check mark.",
+  "lack.a6.why": "No sentence says what the writer thinks should be done.",
+  "lack.a7": "Here is a short opinion text. What does it lack? Tap one. Then tap the check mark.",
+  "lack.a7.why": "We can guess it, but the writer has not said it.",
+  "lack.a8": "Here is a short opinion text. What does it lack? Tap one. Then tap the check mark.",
+  "lack.a8.why": "The writer's own view is missing.",
+  "lack.a9": "Here is a short opinion text. What does it lack? Tap one. Then tap the check mark.",
+  "lack.a9.why": "It compares, but it does not say which one the writer prefers.",
+  "lack.a10": "Here is a short opinion text. What does it lack? Tap one. Then tap the check mark.",
+  "lack.a10.why": "Should it open earlier? The writer does not say.",
+  "lack.b1": "Here is a short opinion text. What does it lack? Tap one. Then tap the check mark.",
+  "lack.b1.why": "\"Great\" and \"really need\" say the same thing again. Why a garden?",
+  "lack.b2": "Here is a short opinion text. What does it lack? Tap one. Then tap the check mark.",
+  "lack.b2.why": "Why is it the best? Nothing tells us.",
+  "lack.b3": "Here is a short opinion text. What does it lack? Tap one. Then tap the check mark.",
+  "lack.b3.why": "That many think so does not tell us why.",
+  "lack.b4": "Here is a short opinion text. What does it lack? Tap one. Then tap the check mark.",
+  "lack.b4.why": "\"Just better\" is the opinion once more.",
+  "lack.b5": "Here is a short opinion text. What does it lack? Tap one. Then tap the check mark.",
+  "lack.b5.why": "What is wrong with the old name?",
+  "lack.b6": "Here is a short opinion text. What does it lack? Tap one. Then tap the check mark.",
+  "lack.b6.why": "\"Free\" and \"cost nothing\" mean the same.",
+  "lack.b7": "Here is a short opinion text. What does it lack? Tap one. Then tap the check mark.",
+  "lack.b7.why": "We do not hear what is good about it.",
+  "lack.b8": "Here is a short opinion text. What does it lack? Tap one. Then tap the check mark.",
+  "lack.b8.why": "Why is it right for this class?",
+  "lack.b9": "Here is a short opinion text. What does it lack? Tap one. Then tap the check mark.",
+  "lack.b9.why": "What is bad about lining up? No reason is given.",
+  "lack.b10": "Here is a short opinion text. What does it lack? Tap one. Then tap the check mark.",
+  "lack.b10.why": "It says the same three times, and gives no reason.",
+  "lack.c1": "Here is a short opinion text. What does it lack? Tap one. Then tap the check mark.",
+  "lack.c1.why": "The color of the ball does not help the opinion.",
+  "lack.c2": "Here is a short opinion text. What does it lack? Tap one. Then tap the check mark.",
+  "lack.c2.why": "The stars say nothing about the shelter.",
+  "lack.c3": "Here is a short opinion text. What does it lack? Tap one. Then tap the check mark.",
+  "lack.c3.why": "That dogs have four legs is true and does not matter here.",
+  "lack.c4": "Here is a short opinion text. What does it lack? Tap one. Then tap the check mark.",
+  "lack.c4.why": "The frog has nothing to do with walking.",
+  "lack.c5": "Here is a short opinion text. What does it lack? Tap one. Then tap the check mark.",
+  "lack.c5.why": "Where the desk stands does not matter.",
+  "lack.c6": "Here is a short opinion text. What does it lack? Tap one. Then tap the check mark.",
+  "lack.c6.why": "The peas do not help.",
+  "lack.c7": "Here is a short opinion text. What does it lack? Tap one. Then tap the check mark.",
+  "lack.c7.why": "The post office is beside the point.",
+  "lack.c8": "Here is a short opinion text. What does it lack? Tap one. Then tap the check mark.",
+  "lack.c8.why": "All pianos have such keys. That is no reason to keep this one.",
+  "lack.c9": "Here is a short opinion text. What does it lack? Tap one. Then tap the check mark.",
+  "lack.c9.why": "How tall somebody is does not matter for the lights.",
+  "lack.c10": "Here is a short opinion text. What does it lack? Tap one. Then tap the check mark.",
+  "lack.c10.why": "The spelling is true but is no reason.",
+  "shade": "Somebody writes, \"Our school yard needs more shade.\" What does this sentence do? Tap one. Then tap the check mark.",
+  "shade.r": "It tells something new that shows why shade would be good.",
+  "shade.s": "It says in other words that there should be more shade. It does not tell why.",
+  "shade.a": "It tells why one could leave the yard as it is."
+ }
+}

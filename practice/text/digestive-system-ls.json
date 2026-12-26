@@ -1,0 +1,162 @@
+{
+ "title": "The digestive system",
+ "intro": "Your child is learning how food is broken into very small parts that can get into the blood, and which parts of the body do that work.",
+ "errors": {
+  "thinks-small-bits-are-new-stuff": {
+   "means": "Your child may take smaller bits for new stuff, since mush looks quite different.",
+   "next": "Ask, \"Is crushed ice still water?\""
+  },
+  "thinks-juice-only-cuts": {
+   "means": "Your child may think of juice as a small knife.",
+   "next": "Ask, \"Does the bread still taste the same afterwards?\""
+  },
+  "thinks-moving-is-digesting": {
+   "means": "Your child may take pushing, storing or taking up for digesting, since it all happens in the same tube.",
+   "next": "Ask, \"Is the food different afterwards, or only somewhere else?\""
+  },
+  "thinks-the-stomach-does-all": {
+   "means": "Your child may give every job to the stomach, since one feels it and people say stomach for the whole belly.",
+   "next": "Ask, \"Where does the sugar get into the blood?\""
+  },
+  "thinks-food-goes-through-helpers": {
+   "means": "Your child may send food through the liver or pancreas because they are drawn close to the gut.",
+   "next": "Ask, \"Does the food go there, or does a juice come from there?\""
+  },
+  "thinks-fiber-is-useless": {
+   "means": "Your child may have heard that fiber comes out again.",
+   "next": "Ask, \"What does it do on the way?\""
+  },
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Read it aloud together and say what makes it belong there."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be mixing up two neighbors.",
+   "next": "Say in one sentence what each of the two does."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet, or tapped too fast.",
+   "next": "Find it in a picture or in the lesson and say its job aloud."
+  },
+  "picks-an-odd-reason": {
+   "means": "Your child may not link the part and its job yet.",
+   "next": "Ask, \"What would go wrong without it?\""
+  }
+ },
+ "tasks": {
+  "bits-stuff-or-moving": {
+   "title": "Bits, new stuff or moving",
+   "about": "This checks whether your child can tell breaking into bits, turning into other stuff and mere moving apart."
+  },
+  "helpers-of-the-gut": {
+   "title": "Helpers of the gut",
+   "about": "This checks whether your child can link each helper with its job."
+  },
+  "why-does-it-work-like-that": {
+   "title": "Why does it work that way?",
+   "about": "This checks whether your child can give the reason for how the system works."
+  },
+  "folds-in-a-short-wall": {
+   "title": "Folds in a short wall",
+   "materials": "Paper, scissors, tape, a ruler and a pencil.",
+   "setup": "Cut two strips two fingers wide, with a line at every centimeter: one 20 centimeters long, one {len}. Tape pieces together if needed. Each field takes up one crumb of sugar at a time.",
+   "say": "Lay the short strip flat on a line of 20 centimeters. Ask, \"How many crumbs at once?\" It is 20. Say, \"Get the long strip into the same room, without cutting it.\" Fold it like a fan and stand it on edge. Ask, \"How many fields now?\" There are {len}, {x} as many. Ask, \"What has that to do with the small intestine?\" Its wall has folds, on them villi, on these still smaller hairs. Then {more}",
+   "watch": [
+    {
+     "see": "Says there is more surface, so more gets in at the same time.",
+     "means": "Your child may see what folds are for.",
+     "next": "Ask, \"Why does the stomach not need as many?\""
+    },
+    {
+     "see": "Says the gut is longer because of folds.",
+     "means": "Your child is mixing length and surface.",
+     "next": "Run a finger along the wall, then along all the folds."
+    },
+    {
+     "see": "Counts only the tops of the folds.",
+     "means": "Your child may not see that both sides count.",
+     "next": "Unfold it and count again."
+    }
+   ],
+   "safety": "A grown-up is there when scissors are used, blunt ones, sitting down. Paper scraps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "and if each fold had small folds of its own?": "ask, \"And if each fold had small folds of its own?\"",
+    "where else have you seen this trick? (a towel, a radiator, gills)": "ask, \"Where else have you seen this trick?\" A towel, a radiator and gills use it.",
+    "villi and tiny hairs give at least 60 times as much wall. how long would a smooth gut have to be, instead of 20 feet? (60 times 20 is 1,200 feet)": "say, \"Villi and tiny hairs give at least 60 times as much wall.\" Ask, \"How long would a smooth gut have to be, instead of 20 feet?\" 60 times 20 is 1,200 feet."
+   }
+  },
+  "one-meal-four-ways": {
+   "title": "One meal, four ways",
+   "materials": "Paper and four colored pencils.",
+   "setup": "Draw the tube: mouth, stomach, small intestine, large intestine. Beside it draw liver, gallbladder and pancreas. The meal is {meal}.",
+   "say": "Ask, \"What in it is mostly starch, protein, fat, fiber?\" One answer: starch, {st}; protein, {pr}; fat, {fa}; fiber, {fi}. Give each a color and draw its way. At each stop ask, \"What happens here, and who helps?\" Starch: from the mouth on, sugar in the end. Protein: from the stomach on, amino acids in the end. Fat: in the small intestine, with bile and pancreas juice. Fiber: right through and out. Ask, \"Which color never goes into the blood?\"",
+   "watch": [
+    {
+     "see": "Puts a different start for each color.",
+     "means": "Your child may see that each part of food has its own place.",
+     "next": "Ask, \"Which one has to wait longest for its juice?\""
+    },
+    {
+     "see": "Draws the way through the liver.",
+     "means": "It is close by on pictures.",
+     "next": "Ask, \"Does food go in, or does juice come out?\""
+    },
+    {
+     "see": "Calls a food good or bad.",
+     "means": "This is often heard.",
+     "next": "Say, \"This is about where it goes. Bodies use all kinds of food.\""
+    },
+    {
+     "see": "Does not want to talk about food.",
+     "means": "This may be hard for your child.",
+     "next": "Stop there. If eating or their body is a worry for them, talk to their doctor."
+    }
+   ],
+   "safety": "This is drawing only, and nobody has to eat anything. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "digest": "What happens to the food here? Tap one. Then tap the check mark.",
+  "digest.bits": "The bits are smaller, but still the same stuff. This is mechanical digestion.",
+  "digest.other": "A juice takes it apart into new, simpler stuff. This is chemical digestion.",
+  "digest.moved": "It is only somewhere else afterwards. Nothing is broken down here.",
+  "guthelp": "Whose job is this? Tap one. Then tap the check mark.",
+  "guthelp.w1": "Saliva is spit, with an enzyme for starch.",
+  "guthelp.w2": "The epiglottis is a flap at the top of the windpipe.",
+  "guthelp.w3": "Stomach acid is a sour juice. Slime guards the stomach from it.",
+  "guthelp.w4": "Bile is made in the liver and helps with fat.",
+  "guthelp.w5": "The gallbladder is a small bag under the liver.",
+  "guthelp.w6": "The liver is large, on the right under the ribs. Food itself never goes in.",
+  "guthelp.w7": "The pancreas is behind the stomach. Its juice works in the small intestine.",
+  "guthelp.w8": "Millions of villi line the small intestine.",
+  "guthelp.w9": "Most gut bacteria do us good. They also make some vitamins.",
+  "guthelp.why": "Say the name and the job together.",
+  "gutwhy.cube": "Which one do the juices finish first? Tap one. Then tap the check mark.",
+  "gutwhy.cube.why": "Many small bits have more outside for the juice to work on.",
+  "gutwhy.acid": "What gets harder then? Tap one. Then tap the check mark.",
+  "gutwhy.acid.why": "The stomach enzyme needs the acid. The small intestine can do much of the work later.",
+  "gutwhy.nogall": "What is different now? Tap one. Then tap the check mark.",
+  "gutwhy.nogall.why": "The bag only kept the bile. Very fat meals can be harder for a while.",
+  "gutwhy.tube": "What is left out? Tap one. Then tap the check mark.",
+  "gutwhy.tube.why": "Stomach and gut do the rest as always. Many people eat this way.",
+  "gutwhy.space": "How does the food reach the stomach? Tap one. Then tap the check mark.",
+  "gutwhy.space.why": "The esophagus squeezes behind each swallow. No falling is needed.",
+  "gutwhy.fiber": "So what is it good for? Tap one. Then tap the check mark.",
+  "gutwhy.fiber.why": "It holds water, makes waste soft, and feeds the bacteria in the large intestine.",
+  "gutwhy.rush": "What will it be like? Tap one. Then tap the check mark.",
+  "gutwhy.rush.why": "There was no time to take the water back. So drinking matters with diarrhea.",
+  "gutwhy.blood": "What happens to the sugar next? Tap one. Then tap the check mark.",
+  "gutwhy.blood.why": "It goes through the villi into the blood, first to the liver and then to all cells.",
+  "gutwhy.small": "Why is it called the small intestine? Tap one. Then tap the check mark.",
+  "gutwhy.small.why": "It is about as wide as a thumb. The large intestine is shorter and wider.",
+  "gutwhy.hurt": "Why does it not digest itself? Tap one. Then tap the check mark.",
+  "gutwhy.hurt.why": "The lining makes thick slime and also renews itself every few days.",
+  "gutwhy.gum": "What has happened? Tap one. Then tap the check mark.",
+  "gutwhy.gum.why": "The enzyme in saliva works on starch, and starch chains are made of sugar.",
+  "gutwhy.milk": "What may a glass of milk do? Tap one. Then tap the check mark.",
+  "gutwhy.milk.why": "The sugar stays in the gut, and bacteria make gas from it. This is common in grown-ups.",
+  "guthelp.w10": "The esophagus is the tube from throat to stomach. Its muscles push.",
+  "guthelp.w11": "The stomach is a bag of strong muscle. It kneads food with sour juice.",
+  "guthelp.w12": "The large intestine comes last. It takes water back and keeps the waste."
+ }
+}

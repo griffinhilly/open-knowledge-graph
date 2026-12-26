@@ -1,0 +1,246 @@
+{
+ "topic": "three-digit-subtraction",
+ "understand": {
+  "zero": "when there are no tens to open, open a hundred first: 10 tens, and one of them for ten ones, so 9 tens stay",
+  "back": "minus and plus undo each other: the answer and what was taken away make the first number",
+  "start": "that is also how you find a start number that is missing"
+ },
+ "can": {
+  "zero": {
+   "claim": "produce",
+   "does": "takes away when the tens are empty"
+  },
+  "start": {
+   "claim": "produce",
+   "does": "finds the number that was there at first"
+  },
+  "show": {
+   "claim": "explain",
+   "does": "shows where the 9 tens come from"
+  },
+  "prove": {
+   "claim": "transfer",
+   "does": "finds a wrong answer with plus alone"
+  }
+ },
+ "errors": {
+  "smaller-from-larger": {
+   "looks": "takes the smaller digit from the larger in every column",
+   "suggests": "may turn a column round when the top digit is too small",
+   "next": "ask: which number do you take away from? check with plus: answer and what was taken away"
+  },
+  "forgets-the-broken-ten": {
+   "looks": "ten too much, such as 247 for 400 − 163",
+   "suggests": "may leave 10 tens standing, though one was opened for the ones",
+   "next": "draw it: 10 lines, one opened into dots; how many lines stay?"
+  },
+  "other-sum": {
+   "looks": "adds instead of taking away",
+   "suggests": "may have read past the sign",
+   "next": "ask: can the answer be larger than the number you started with?"
+  },
+  "uses-the-sign-it-sees": {
+   "looks": "takes away once more, though the start number is missing",
+   "suggests": "may do the sign in sight",
+   "next": "ask: must the start number be larger or smaller than what is left?"
+  },
+  "one-off": {
+   "looks": "one too few or one too many",
+   "suggests": "may have lost count, or typed the wrong number",
+   "next": "work it out once more in another way"
+  }
+ },
+ "lines": {},
+ "tasks": [
+  {
+   "id": "no-tens-to-open",
+   "can": "zero",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "params": {
+    "op": "-",
+    "a": [
+     400,
+     409
+    ],
+    "b": [
+     123,
+     389
+    ],
+    "trades": [
+     2,
+     2
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "how-many-were-there-at-first",
+   "can": "start",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "calc",
+   "params": {
+    "op": "-",
+    "a": [
+     310,
+     960
+    ],
+    "b": [
+     120,
+     480
+    ],
+    "trades": [
+     1,
+     2
+    ],
+    "empty": "first"
+   },
+   "items": 8
+  },
+  {
+   "id": "prove-it-with-plus",
+   "can": "prove",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "735 − 218 = 517; 624 − 187 = 447; 503 − 246 = 257",
+      "w": "624 − 187",
+      "c": "447 + 187 = 634, not 624",
+      "r": 437,
+      "sl": "a ten was opened and still counted"
+     },
+     {
+      "l": "812 − 345 = 467; 400 − 163 = 363; 671 − 290 = 381",
+      "w": "400 − 163",
+      "c": "363 + 163 = 526, not 400",
+      "r": 237,
+      "sl": "the smaller digit was taken from the larger in every place"
+     },
+     {
+      "l": "900 − 475 = 425; 536 − 178 = 458; 724 − 361 = 363",
+      "w": "536 − 178",
+      "c": "458 + 178 = 636, not 536",
+      "r": 358,
+      "sl": "a hundred was opened and still counted"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write three take-aways that somebody else has worked out: {l}",
+   "ask": "say: one of them is wrong; find it, but do not take away, only add | ask: which numbers do you add? what must come out? | then work out the wrong one yourself | ask: what may have happened there? | answer: {w} is wrong: {c} | right: {r} | {sl}",
+   "watch": [
+    {
+     "see": "works out all three again with minus",
+     "means": "may not trust the check",
+     "next": "say: only plus is allowed; what goes with what?"
+    },
+    {
+     "see": "adds the first two numbers",
+     "means": "may not know which numbers belong together",
+     "next": "tell it as a story: something was taken away; put it back"
+    },
+    {
+     "see": "finds it by looking at the ones only",
+     "means": "quick, but it does not find every slip",
+     "next": "ask: could the ones be right and the hundreds wrong?"
+    },
+    {
+     "see": "says how the slip came about",
+     "means": "thinks like a detective",
+     "next": "let your child make a set of three for you"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "down-past-the-full-hundred",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "430",
+      "k": 10,
+      "l": "430, 420, 410, 400, 390, 380, 370",
+      "x": "from 400 to 390",
+      "y": "a hundred was opened into ten tens, and one ten went: 9 tens stay"
+     },
+     {
+      "s": "305",
+      "k": 1,
+      "l": "305, 304, 303, 302, 301, 300, 299",
+      "x": "from 300 to 299",
+      "y": "a hundred was opened, then a ten; one went: 9 tens and 9 ones stay"
+     },
+     {
+      "s": "215",
+      "k": 5,
+      "l": "215, 210, 205, 200, 195, 190, 185",
+      "x": "from 200 to 195",
+      "y": "a hundred was opened, then a ten; 5 went: 9 tens and 5 ones stay"
+     },
+     {
+      "s": "1,000",
+      "k": 100,
+      "l": "1,000, 900, 800, 700, 600, 500, 400",
+      "x": "from 1,000 to 900",
+      "y": "the thousand was opened into ten hundreds, and one went: 9 hundreds stay"
+     }
+    ]
+   },
+   "materials": "none | paper and pencil within reach",
+   "setup": "on a walk or at the table, in turns",
+   "ask": "say: we count down from {s}, always {k} less; you say one number, I say the next | go on for a while, past the full hundred | then ask: where did more than one digit change at once? why there? | write down the two numbers next to each other | answer: {l} | {x}: {y}",
+   "watch": [
+    {
+     "see": "stops at the full hundred",
+     "means": "may not know what comes below it",
+     "next": "ask: what is one less than ten? ten less than a hundred?"
+    },
+    {
+     "see": "goes on with the wrong hundred, such as 390 and then 480",
+     "means": "may lose the hundreds",
+     "next": "write the last three numbers down"
+    },
+    {
+     "see": "can say where the 9 comes from",
+     "means": "understands what happens at a zero",
+     "next": "ask: what will happen at the next full hundred?"
+    },
+    {
+     "see": "counts down without trouble",
+     "means": "may be ready for more",
+     "next": "take a larger step, or start above a thousand"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which column needs a trade": "three-digit-subtraction-no-regrouping",
+  "what the little numbers mean": "three-digit-subtraction-with-regrouping",
+  "more than one zero": "multi-digit-subtraction",
+  "trading a hundred by hand for 400 − 167": "multi-digit-addition-subtraction-3rd"
+ },
+ "sources": [
+  "https://files.eric.ed.gov/fulltext/ED578875.pdf",
+  "https://karenfusonmath.net/wp-content/uploads/2023/06/47-MD-Methods-Conceptual-Structures-JRME-1997.pdf"
+ ]
+}

@@ -1,0 +1,670 @@
+{
+ "topic": "place-value-expanded-form-3rd",
+ "understand": {
+  "worth": "every digit stands for an amount: 347 = 300 + 40 + 7",
+  "zero": "a place with nothing in it keeps its 0 in the number; in the plus sum it may be left out",
+  "other": "a number can be split in many other ways, as long as the parts add up to it",
+  "use": "a split that fits makes adding and taking away easy"
+ },
+ "can": {
+  "join": {
+   "claim": "produce",
+   "does": "puts the parts together, also mixed up and with an empty place"
+  },
+  "add": {
+   "claim": "produce",
+   "does": "adds hundreds, tens and ones, each kind for itself"
+  },
+  "ways": {
+   "claim": "recognize",
+   "does": "tells whether parts make a number"
+  },
+  "stack": {
+   "claim": "explain",
+   "does": "says where the zeros go"
+  },
+  "many": {
+   "claim": "transfer",
+   "does": "finds other splits and uses one"
+  }
+ },
+ "errors": {
+  "drops-the-empty-place": {
+   "looks": "leaves out the zero: 47 for 407",
+   "suggests": "may think that nothing need not be written",
+   "next": "write hundreds, tens, ones above three boxes and fill each box"
+  },
+  "forgets-the-broken-ten": {
+   "looks": "opens a ten and still counts it",
+   "suggests": "may forget that a ten was used",
+   "next": "cross out the ten when it is opened and write what is left"
+  },
+  "forgets-the-new-ten": {
+   "looks": "leaves out the ten that came from the ones, or the hundred that came from the tens",
+   "suggests": "may write only the last digit of each column and lose the rest",
+   "next": "do it with tens and ones drawn: where did the ten ones go?"
+  },
+  "is-fooled-by-the-look": {
+   "looks": "accepts parts that look right but make another number",
+   "suggests": "may not add the parts",
+   "next": "add the parts, one after another"
+  },
+  "keeps-the-order-it-sees": {
+   "looks": "writes the digits in the order of the parts",
+   "suggests": "may not look at what each part is worth",
+   "next": "ask: which part is the largest? where does it go?"
+  },
+  "knows-only-one-way": {
+   "looks": "says no to another way that also makes the number",
+   "suggests": "may think that only hundreds, tens and ones count",
+   "next": "add the parts, one after another"
+  },
+  "loses-a-zero": {
+   "looks": "accepts a part that is ten times too small or too large",
+   "suggests": "may look at the first digits of the parts only",
+   "next": "add the parts, one after another"
+  },
+  "other-sum": {
+   "looks": "adds for take away, or the other way round",
+   "suggests": "may not look at the sign",
+   "next": "say the sum aloud before starting"
+  },
+  "smaller-from-larger": {
+   "looks": "takes the small digit from the large one, whichever stands on top",
+   "suggests": "may think that the top digit always has enough",
+   "next": "ask: you have 3 ones and must give 7; what can you do?"
+  },
+  "takes-the-digits-only": {
+   "looks": "accepts the bare digits",
+   "suggests": "may read 3 + 4 + 7 as another way to write 347",
+   "next": "ask: how much is 3 and 4 and 7 together?"
+  },
+  "writes-both-digits": {
+   "looks": "writes a number such as 12 in one column",
+   "suggests": "may not know that a column holds just one digit",
+   "next": "ask: how many tens and ones is 12?"
+  },
+  "writes-the-parts-in-a-row": {
+   "looks": "writes the parts one after the other: 400307",
+   "suggests": "may write what it sees",
+   "next": "stack number cards: the 30 lies on top of the zeros of 400"
+  },
+  "wrong-group": {
+   "looks": "picks a group that does not fit",
+   "suggests": "may be guessing, or may not know yet what the question means",
+   "next": "say in your own words what the question asks, then try one easy number"
+  }
+ },
+ "tasks": [
+  {
+   "id": "put-it-back-together",
+   "can": "join",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "buildNumber",
+   "params": {
+    "size": [
+     3,
+     4
+    ],
+    "mixed": true,
+    "zero": 0.7
+   },
+   "items": 8
+  },
+  {
+   "id": "add-part-by-part",
+   "can": "add",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "calc",
+   "params": {
+    "op": "+",
+    "a": [
+     123,
+     564
+    ],
+    "b": [
+     112,
+     434
+    ],
+    "trades": [
+     0,
+     0
+    ],
+    "max": 999
+   },
+   "items": 8
+  },
+  {
+   "id": "does-it-make-the-number",
+   "can": "ways",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "make",
+    "groups": {
+     "yes": "yes",
+     "no": "no"
+    },
+    "items": [
+     {
+      "t": "347 = 200 + 140 + 7",
+      "g": "yes",
+      "e": {
+       "no": "knows-only-one-way"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "347 = 340 + 7",
+      "g": "yes",
+      "e": {
+       "no": "knows-only-one-way"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "347 = 3 + 4 + 7",
+      "g": "no",
+      "e": {
+       "yes": "takes-the-digits-only"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "347 = 300 + 4 + 7",
+      "g": "no",
+      "e": {
+       "yes": "loses-a-zero"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "528 = 520 + 8",
+      "g": "yes",
+      "e": {
+       "no": "knows-only-one-way"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "528 = 500 + 10 + 18",
+      "g": "yes",
+      "e": {
+       "no": "knows-only-one-way"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "528 = 500 + 200 + 8",
+      "g": "no",
+      "e": {
+       "yes": "loses-a-zero"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "528 = 500 + 80 + 2",
+      "g": "no",
+      "e": {
+       "yes": "is-fooled-by-the-look"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "604 = 500 + 100 + 4",
+      "g": "yes",
+      "e": {
+       "no": "knows-only-one-way"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "604 = 500 + 90 + 14",
+      "g": "yes",
+      "e": {
+       "no": "knows-only-one-way"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "604 = 60 + 4",
+      "g": "no",
+      "e": {
+       "yes": "loses-a-zero"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "604 = 600 + 40 + 0",
+      "g": "no",
+      "e": {
+       "yes": "is-fooled-by-the-look"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "291 = 100 + 190 + 1",
+      "g": "yes",
+      "e": {
+       "no": "knows-only-one-way"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "291 = 290 + 1",
+      "g": "yes",
+      "e": {
+       "no": "knows-only-one-way"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "291 = 2 + 9 + 1",
+      "g": "no",
+      "e": {
+       "yes": "takes-the-digits-only"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "291 = 200 + 900 + 1",
+      "g": "no",
+      "e": {
+       "yes": "loses-a-zero"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "835 = 830 + 5",
+      "g": "yes",
+      "e": {
+       "no": "knows-only-one-way"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "835 = 800 + 20 + 15",
+      "g": "yes",
+      "e": {
+       "no": "knows-only-one-way"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "835 = 8 + 3 + 5",
+      "g": "no",
+      "e": {
+       "yes": "takes-the-digits-only"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "835 = 800 + 3 + 5",
+      "g": "no",
+      "e": {
+       "yes": "loses-a-zero"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "476 = 300 + 170 + 6",
+      "g": "yes",
+      "e": {
+       "no": "knows-only-one-way"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "476 = 400 + 60 + 16",
+      "g": "yes",
+      "e": {
+       "no": "knows-only-one-way"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "476 = 400 + 700 + 6",
+      "g": "no",
+      "e": {
+       "yes": "loses-a-zero"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "476 = 400 + 60 + 7",
+      "g": "no",
+      "e": {
+       "yes": "is-fooled-by-the-look"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "750 = 600 + 150 + 0",
+      "g": "yes",
+      "e": {
+       "no": "knows-only-one-way"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "750 = 700 + 50",
+      "g": "yes",
+      "e": {
+       "no": "knows-only-one-way"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "750 = 700 + 5 + 0",
+      "g": "no",
+      "e": {
+       "yes": "loses-a-zero"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "750 = 700 + 0 + 5",
+      "g": "no",
+      "e": {
+       "yes": "is-fooled-by-the-look"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "913 = 910 + 3",
+      "g": "yes",
+      "e": {
+       "no": "knows-only-one-way"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "913 = 900 + 0 + 13",
+      "g": "yes",
+      "e": {
+       "no": "knows-only-one-way"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "913 = 9 + 1 + 3",
+      "g": "no",
+      "e": {
+       "yes": "takes-the-digits-only"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "913 = 900 + 100 + 3",
+      "g": "no",
+      "e": {
+       "yes": "loses-a-zero"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "268 = 100 + 160 + 8",
+      "g": "yes",
+      "e": {
+       "no": "knows-only-one-way"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "268 = 200 + 50 + 18",
+      "g": "yes",
+      "e": {
+       "no": "knows-only-one-way"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "268 = 2 + 6 + 8",
+      "g": "no",
+      "e": {
+       "yes": "takes-the-digits-only"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "268 = 200 + 6 + 8",
+      "g": "no",
+      "e": {
+       "yes": "loses-a-zero"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "584 = 400 + 180 + 4",
+      "g": "yes",
+      "e": {
+       "no": "knows-only-one-way"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "584 = 580 + 4",
+      "g": "yes",
+      "e": {
+       "no": "knows-only-one-way"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "584 = 500 + 800 + 4",
+      "g": "no",
+      "e": {
+       "yes": "loses-a-zero"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "584 = 500 + 40 + 8",
+      "g": "no",
+      "e": {
+       "yes": "is-fooled-by-the-look"
+      },
+      "w": "w39"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "cards-that-hide-zeros",
+   "can": "stack",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "300, 40 and 7",
+      "n": 347,
+      "s": "300 + 40 + 7",
+      "q": "take the 40 away; what is left?",
+      "a": "300 and 7 make 307; the zero shows again"
+     },
+     {
+      "p": "500 and 8",
+      "n": 508,
+      "s": "500 + 8, or 500 + 0 + 8",
+      "q": "is there a card missing?",
+      "a": "no tens card is needed, but in 508 the 0 must be written"
+     },
+     {
+      "p": "600, 20 and 5",
+      "n": 625,
+      "s": "600 + 20 + 5",
+      "q": "change one card to get 685",
+      "a": "swap the 20 for an 80; the number grows by 60"
+     },
+     {
+      "p": "900 and 60",
+      "n": 960,
+      "s": "900 + 60, or 900 + 60 + 0",
+      "q": "is there a card missing?",
+      "a": "no ones card is needed, but in 960 the 0 at the end must be written"
+     },
+     {
+      "p": "700, 30 and 9",
+      "n": 739,
+      "s": "700 + 30 + 9",
+      "q": "change one card to get 239",
+      "a": "swap the 700 for a 200; the number shrinks by 500"
+     }
+    ]
+   },
+   "materials": "squared paper, blunt scissors, a pencil, a ruler",
+   "setup": "your child cuts paper cards: a long one for the hundreds, a shorter one for the tens, a short one for the ones | the long one is three squares wide, then two, then one | write {p} on them, one digit to a square",
+   "ask": "say: lay them on top of each other, right ends together | ask: which number do you read? where did the zeros go? | pull the cards apart and write the number as a plus sum | then: {q} | answer: {n} = {s}; {a}",
+   "watch": [
+    {
+     "see": "says that the zeros are still there under the other cards",
+     "means": "may see that each digit keeps its worth",
+     "next": "ask: how much is the first digit worth?"
+    },
+    {
+     "see": "lays the cards with the left ends together",
+     "means": "shows why the place counts",
+     "next": "ask: which number is that now? is it the same amount?"
+    },
+    {
+     "see": "writes the digits with plus signs between them",
+     "means": "may read a digit without its place",
+     "next": "pull the cards apart again and read each card"
+    },
+    {
+     "see": "writes a place that is empty as + 0, if there is one",
+     "means": "right; it may also be left out",
+     "next": "ask: may the 0 also go when I write the number itself?"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down"
+  },
+  {
+   "id": "as-many-ways-as-you-can",
+   "can": "many",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 243,
+      "m": 18,
+      "a": "200 + 40 + 3, 200 + 30 + 13, 200 + 20 + 23, and so on",
+      "b": "200 + 30 + 13, because 13 has enough ones to take 8 away; the answer is 225"
+     },
+     {
+      "n": 325,
+      "m": 40,
+      "a": "300 + 20 + 5, 200 + 120 + 5, 200 + 110 + 15, and so on",
+      "b": "200 + 120 + 5, because 120 has enough tens to take 40 away; the answer is 285"
+     },
+     {
+      "n": 406,
+      "m": 9,
+      "a": "400 + 6, 300 + 100 + 6, 300 + 90 + 16, and so on",
+      "b": "300 + 90 + 16, because 16 has enough ones to take 9 away; the answer is 397"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {n}",
+   "ask": "say: split {n} into plus sums made only of hundreds, tens and ones; you may use more than nine of a kind | ask: how many ways can you find? how do you keep them in order? | one start: {a} | ask: which way helps you to work out {n} − {m}? why? | answer: {b}",
+   "watch": [
+    {
+     "see": "goes on in an order, one ten fewer each time",
+     "means": "may see that the ways follow a pattern",
+     "next": "ask: how do you know that none is left out?"
+    },
+    {
+     "see": "thinks there is only one way",
+     "means": "may know the school way as the only one",
+     "next": "trade one hundred for ten tens and ask: still the same amount?"
+    },
+    {
+     "see": "makes parts that add up to another number",
+     "means": "may lose a ten in the trade",
+     "next": "add the parts and compare"
+    },
+    {
+     "see": "uses parts such as 250",
+     "means": "a good split too, only not in this game",
+     "next": "ask: which hundreds and tens hide in it?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what one digit is worth; more than nine of a kind": "place-value-hundreds-2nd",
+  "which of two is more": "place-value-three-digits-3rd",
+  "trades in long sums": "multi-digit-addition-subtraction-3rd"
+ },
+ "sources": [
+  "https://par.nsf.gov/servlets/purl/10506169 (opened; Bower and others: children write the parts in a row, such as extra zeros, as a first step; tested in kindergarten, not in grade 3)",
+  "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2020.537531/full"
+ ],
+ "lines": {
+  "make": "Do the parts make this number?",
+  "make.yes": "the parts add up to the number",
+  "make.no": "the parts add up to another number",
+  "make.w0": "a hundred moved to the tens, but together it is still 347",
+  "make.w1": "two parts are written as one, but together it is still 347",
+  "make.w2": "together that is only 14",
+  "make.w3": "together that is only 311",
+  "make.w4": "two parts are written as one, but together it is still 528",
+  "make.w5": "a ten moved to the ones, but together it is still 528",
+  "make.w6": "together that is 708, not 528",
+  "make.w7": "together that is 582, not 528",
+  "make.w8": "a hundred moved to the tens, but together it is still 604",
+  "make.w9": "a hundred became nine tens and ten ones, but together it is still 604",
+  "make.w10": "together that is only 64",
+  "make.w11": "together that is 640, not 604",
+  "make.w12": "a hundred moved to the tens, but together it is still 291",
+  "make.w13": "two parts are written as one, but together it is still 291",
+  "make.w14": "together that is only 12",
+  "make.w15": "together that is 1,101, not 291",
+  "make.w16": "two parts are written as one, but together it is still 835",
+  "make.w17": "a ten moved to the ones, but together it is still 835",
+  "make.w18": "together that is only 16",
+  "make.w19": "together that is only 808",
+  "make.w20": "a hundred moved to the tens, but together it is still 476",
+  "make.w21": "a ten moved to the ones, but together it is still 476",
+  "make.w22": "together that is 1,106, not 476",
+  "make.w23": "together that is only 467",
+  "make.w24": "a hundred moved to the tens, but together it is still 750",
+  "make.w25": "two parts are written as one, but together it is still 750",
+  "make.w26": "together that is only 705",
+  "make.w27": "together that is only 705",
+  "make.w28": "two parts are written as one, but together it is still 913",
+  "make.w29": "a ten moved to the ones, but together it is still 913",
+  "make.w30": "together that is only 13",
+  "make.w31": "together that is 1,003, not 913",
+  "make.w32": "a hundred moved to the tens, but together it is still 268",
+  "make.w33": "a ten moved to the ones, but together it is still 268",
+  "make.w34": "together that is only 16",
+  "make.w35": "together that is only 214",
+  "make.w36": "a hundred moved to the tens, but together it is still 584",
+  "make.w37": "two parts are written as one, but together it is still 584",
+  "make.w38": "together that is 1,304, not 584",
+  "make.w39": "together that is only 548"
+ }
+}

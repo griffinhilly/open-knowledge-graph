@@ -1,0 +1,1068 @@
+{
+ "topic": "reading-food-labels",
+ "understand": {
+  "serving": "all numbers stand for one serving; the label also says how many servings are in the package",
+  "not-advice": "a serving is what people usually eat at one time; it is no order how much you should eat",
+  "dv": "% Daily Value: how much of a day's amount one serving gives; 5% or less is low, 20% or more is high",
+  "list": "ingredients: the one with the most weight comes first",
+  "allergy": "nine foods that often cause allergies must be named; may contain is written only if the maker wants to, so no such words is no promise",
+  "use": "a label gives facts to compare; it does not say that a food is good or bad"
+ },
+ "can": {
+  "serving": {
+   "claim": "transfer",
+   "does": "finds the amount for one serving, for some, or for all of them"
+  },
+  "dv": {
+   "claim": "recognize",
+   "does": "reads % Daily Value with the marks 5 and 20"
+  },
+  "mean": {
+   "claim": "explain",
+   "does": "explains what a label says and what it does not say"
+  },
+  "compare": {
+   "claim": "produce",
+   "does": "compares two labels in a fair way"
+  },
+  "list": {
+   "claim": "transfer",
+   "does": "uses the order of the ingredient list"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes a label that another person can use"
+  }
+ },
+ "errors": {
+  "one-is-the-whole": {
+   "looks": "takes the numbers for the whole package",
+   "suggests": "the label is on the package, so it seems to mean all of it",
+   "next": "ask: how many servings does it say at the top?"
+  },
+  "adds-instead": {
+   "looks": "adds or takes away the number of servings",
+   "suggests": "may know that both numbers matter, but not that each serving holds the amount again",
+   "next": "draw one box for each serving and write the amount in each"
+  },
+  "one-too-many": {
+   "looks": "counts one serving too many or too few",
+   "suggests": "a slip",
+   "next": "draw the servings and touch each one"
+  },
+  "wrong-way-round": {
+   "looks": "multiplies where the package is to be shared out, or the other way round",
+   "suggests": "may not have seen what is asked for",
+   "next": "ask: is the answer for one serving, or for more than one?"
+  },
+  "dv-is-share-of-food": {
+   "looks": "takes %DV for a share of the food",
+   "suggests": "a percent sign often means a share of the thing",
+   "next": "say: 25% of a day, not 25% of the cereal"
+  },
+  "serving-is-an-order": {
+   "looks": "thinks one should eat just one serving",
+   "suggests": "the word sounds like a rule",
+   "next": "read the FDA sentence: it is not a recommendation"
+  },
+  "order-is-by-chance": {
+   "looks": "reads the ingredient list as if the order had no meaning",
+   "suggests": "it looks like any other list",
+   "next": "ask: what is this food mostly made of? what stands first?"
+  },
+  "no-warning-means-safe": {
+   "looks": "thinks no warning means no danger for someone with an allergy",
+   "suggests": "sounds sensible",
+   "next": "say: may contain is written only if the maker wants to; a grown-up reads all of it and asks"
+  },
+  "misreads-the-line": {
+   "looks": "puts a percent on the wrong side of 5 or 20",
+   "suggests": "may not know the two marks by heart yet",
+   "next": "draw a line from 0 to 100 and mark 5 and 20"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be a guess, or the groups are new",
+   "next": "read the reason together, then ask for one more thing that belongs there"
+  },
+  "skips-the-serving-size": {
+   "looks": "compares the numbers without the size of the serving",
+   "suggests": "the big number catches the eye first",
+   "next": "ask: how much is in 50 grams of each?"
+  },
+  "label-as-judge": {
+   "looks": "takes the label for a verdict on the food",
+   "suggests": "may have heard foods called good or bad",
+   "next": "say: the label counts, it does not judge"
+  }
+ },
+ "lines": {
+  "serv.whole": "how much is in the whole package?",
+  "serv.whole.why": "the label speaks of one serving; so take it as many times as there are servings",
+  "serv.one": "what does the label say for one serving?",
+  "serv.one.why": "share the whole out among the servings",
+  "serv.some": "how much is in the part that is used?",
+  "serv.some.why": "only the servings that are used count, not all in the package",
+  "dvread": "all labels here are made up. how much of a day's amount does one serving give?",
+  "dvread.low": "5% of a day's amount or less counts as low",
+  "dvread.mid": "more than 5% and less than 20% lies between low and high",
+  "dvread.high": "20% of a day's amount or more counts as high",
+  "lab.dv": "what does the 25% mean?",
+  "lab.dv.why": "the percent is a share of the amount for one day, not of the food",
+  "lab.order": "what is there most of, by weight?",
+  "lab.order.why": "the list goes from the most weight to the least",
+  "lab.last": "which one is there less of, onions or basil?",
+  "lab.last.why": "what stands later in the list weighs less, or at most the same",
+  "lab.rule": "did Tom break a rule?",
+  "lab.rule.why": "the serving shows what people usually eat at one time; it does not tell you how much to eat",
+  "lab.add": "do they have to add up to 100%?",
+  "lab.add.why": "each percent stands for itself",
+  "lab.nut": "what should she do?",
+  "lab.nut.why": "makers do not have to write may contain; so a grown-up reads all of it, every time, and asks when unsure",
+  "lab.same": "which has more protein in each spoonful?",
+  "lab.same.why": "for 50 grams both have 4 grams; look at the serving size before you compare",
+  "lab.front": "what do you know now?",
+  "lab.front.why": "the front is made to be noticed; the list tells the order by weight",
+  "lab.new": "should a grown-up read the label again?",
+  "lab.new.why": "with an allergy the label is read every time",
+  "lab.apple": "what does that tell you?",
+  "lab.apple.why": "labels are for most packaged foods; a missing label says nothing about the food",
+  "lab.good": "what is a fair answer?",
+  "lab.good.why": "different foods give different things, and what counts is the whole of many days"
+ },
+ "tasks": [
+  {
+   "id": "count-the-servings",
+   "can": "serving",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "serv",
+    "items": [
+     {
+      "id": "whole",
+      "show": "A package of crackers: 7 servings. One serving: 6 crackers.",
+      "a": "42 crackers",
+      "no": {
+       "6 crackers": "one-is-the-whole",
+       "48 crackers": "one-too-many"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "A package of trail mix: 5 servings. One serving: 4 grams of fiber.",
+      "a": "20 grams of fiber",
+      "no": {
+       "4 grams of fiber": "one-is-the-whole",
+       "9 grams of fiber": "adds-instead"
+      }
+     },
+     {
+      "id": "one",
+      "show": "A whole package of bean soup holds 55 grams of protein. It has 5 servings.",
+      "a": "11 grams of protein",
+      "no": {
+       "55 grams of protein": "one-is-the-whole",
+       "50 grams of protein": "adds-instead"
+      }
+     },
+     {
+      "id": "one",
+      "show": "A whole package of yogurt holds 1680 milligrams of calcium. It has 8 servings.",
+      "a": "210 milligrams of calcium",
+      "no": {
+       "200 milligrams of calcium": "one-too-many",
+       "1680 milligrams of calcium": "one-is-the-whole"
+      }
+     },
+     {
+      "id": "some",
+      "show": "A package of oat squares: 8 servings. One serving: 3 pieces. Today 5 servings are used.",
+      "a": "15 pieces",
+      "no": {
+       "3 pieces": "one-is-the-whole",
+       "8 pieces": "adds-instead"
+      }
+     },
+     {
+      "id": "some",
+      "show": "A package of cereal: 6 servings. One serving: 5 milligrams of iron. Today 5 servings are used.",
+      "a": "25 milligrams of iron",
+      "no": {
+       "5 milligrams of iron": "one-is-the-whole",
+       "10 milligrams of iron": "adds-instead"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "A package of dried apricots: 3 servings. One serving: 7 pieces.",
+      "a": "21 pieces",
+      "no": {
+       "7 pieces": "one-is-the-whole",
+       "28 pieces": "one-too-many"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "A package of lentil chips: 4 servings. One serving: 15 chips.",
+      "a": "60 chips",
+      "no": {
+       "15 chips": "one-is-the-whole",
+       "19 chips": "adds-instead"
+      }
+     },
+     {
+      "id": "one",
+      "show": "A whole package of muesli holds 25 grams of fiber. It has 5 servings.",
+      "a": "5 grams of fiber",
+      "no": {
+       "25 grams of fiber": "one-is-the-whole",
+       "20 grams of fiber": "adds-instead"
+      }
+     },
+     {
+      "id": "one",
+      "show": "A whole package of soy drink holds 1600 milligrams of calcium. It has 5 servings.",
+      "a": "320 milligrams of calcium",
+      "no": {
+       "310 milligrams of calcium": "one-too-many",
+       "1600 milligrams of calcium": "one-is-the-whole"
+      }
+     },
+     {
+      "id": "some",
+      "show": "A package of crackers: 8 servings. One serving: 10 crackers. Today 3 servings are used.",
+      "a": "30 crackers",
+      "no": {
+       "10 crackers": "one-is-the-whole",
+       "13 crackers": "adds-instead"
+      }
+     },
+     {
+      "id": "some",
+      "show": "A package of trail mix: 7 servings. One serving: 4 grams of fiber. Today 4 servings are used.",
+      "a": "16 grams of fiber",
+      "no": {
+       "28 grams of fiber": "wrong-way-round",
+       "20 grams of fiber": "one-too-many"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "A package of bean soup: 3 servings. One serving: 7 grams of protein.",
+      "a": "21 grams of protein",
+      "no": {
+       "7 grams of protein": "one-is-the-whole",
+       "28 grams of protein": "one-too-many"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "A package of yogurt: 3 servings. One serving: 140 milligrams of calcium.",
+      "a": "420 milligrams of calcium",
+      "no": {
+       "140 milligrams of calcium": "one-is-the-whole",
+       "143 milligrams of calcium": "adds-instead"
+      }
+     },
+     {
+      "id": "one",
+      "show": "A whole package of oat squares holds 35 pieces. It has 5 servings.",
+      "a": "7 pieces",
+      "no": {
+       "35 pieces": "one-is-the-whole",
+       "30 pieces": "adds-instead"
+      }
+     },
+     {
+      "id": "one",
+      "show": "A whole package of cereal holds 9 milligrams of iron. It has 3 servings.",
+      "a": "3 milligrams of iron",
+      "no": {
+       "2 milligrams of iron": "one-too-many",
+       "9 milligrams of iron": "one-is-the-whole"
+      }
+     },
+     {
+      "id": "some",
+      "show": "A package of dried apricots: 4 servings. One serving: 6 pieces. Today 3 servings are used.",
+      "a": "18 pieces",
+      "no": {
+       "6 pieces": "one-is-the-whole",
+       "9 pieces": "adds-instead"
+      }
+     },
+     {
+      "id": "some",
+      "show": "A package of lentil chips: 7 servings. One serving: 17 chips. Today 5 servings are used.",
+      "a": "85 chips",
+      "no": {
+       "119 chips": "wrong-way-round",
+       "102 chips": "one-too-many"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "A package of muesli: 3 servings. One serving: 7 grams of fiber.",
+      "a": "21 grams of fiber",
+      "no": {
+       "7 grams of fiber": "one-is-the-whole",
+       "28 grams of fiber": "one-too-many"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "A package of soy drink: 8 servings. One serving: 300 milligrams of calcium.",
+      "a": "2400 milligrams of calcium",
+      "no": {
+       "300 milligrams of calcium": "one-is-the-whole",
+       "308 milligrams of calcium": "adds-instead"
+      }
+     },
+     {
+      "id": "one",
+      "show": "A whole package of crackers holds 42 crackers. It has 7 servings.",
+      "a": "6 crackers",
+      "no": {
+       "42 crackers": "one-is-the-whole",
+       "35 crackers": "adds-instead"
+      }
+     },
+     {
+      "id": "one",
+      "show": "A whole package of trail mix holds 20 grams of fiber. It has 4 servings.",
+      "a": "5 grams of fiber",
+      "no": {
+       "4 grams of fiber": "one-too-many",
+       "20 grams of fiber": "one-is-the-whole"
+      }
+     },
+     {
+      "id": "some",
+      "show": "A package of bean soup: 7 servings. One serving: 12 grams of protein. Today 5 servings are used.",
+      "a": "60 grams of protein",
+      "no": {
+       "12 grams of protein": "one-is-the-whole",
+       "17 grams of protein": "adds-instead"
+      }
+     },
+     {
+      "id": "some",
+      "show": "A package of yogurt: 7 servings. One serving: 270 milligrams of calcium. Today 3 servings are used.",
+      "a": "810 milligrams of calcium",
+      "no": {
+       "1890 milligrams of calcium": "wrong-way-round",
+       "1080 milligrams of calcium": "one-too-many"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "A package of oat squares: 6 servings. One serving: 5 pieces.",
+      "a": "30 pieces",
+      "no": {
+       "5 pieces": "one-is-the-whole",
+       "35 pieces": "one-too-many"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "A package of cereal: 4 servings. One serving: 7 milligrams of iron.",
+      "a": "28 milligrams of iron",
+      "no": {
+       "7 milligrams of iron": "one-is-the-whole",
+       "11 milligrams of iron": "adds-instead"
+      }
+     },
+     {
+      "id": "one",
+      "show": "A whole package of dried apricots holds 35 pieces. It has 5 servings.",
+      "a": "7 pieces",
+      "no": {
+       "35 pieces": "one-is-the-whole",
+       "30 pieces": "adds-instead"
+      }
+     },
+     {
+      "id": "one",
+      "show": "A whole package of lentil chips holds 95 chips. It has 5 servings.",
+      "a": "19 chips",
+      "no": {
+       "18 chips": "one-too-many",
+       "95 chips": "one-is-the-whole"
+      }
+     },
+     {
+      "id": "some",
+      "show": "A package of muesli: 3 servings. One serving: 3 grams of fiber. Today 2 servings are used.",
+      "a": "6 grams of fiber",
+      "no": {
+       "3 grams of fiber": "one-is-the-whole",
+       "5 grams of fiber": "adds-instead"
+      }
+     },
+     {
+      "id": "some",
+      "show": "A package of soy drink: 5 servings. One serving: 240 milligrams of calcium. Today 2 servings are used.",
+      "a": "480 milligrams of calcium",
+      "no": {
+       "1200 milligrams of calcium": "wrong-way-round",
+       "720 milligrams of calcium": "one-too-many"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "A package of crackers: 4 servings. One serving: 5 crackers.",
+      "a": "20 crackers",
+      "no": {
+       "5 crackers": "one-is-the-whole",
+       "25 crackers": "one-too-many"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "A package of trail mix: 3 servings. One serving: 6 grams of fiber.",
+      "a": "18 grams of fiber",
+      "no": {
+       "6 grams of fiber": "one-is-the-whole",
+       "9 grams of fiber": "adds-instead"
+      }
+     },
+     {
+      "id": "one",
+      "show": "A whole package of bean soup holds 77 grams of protein. It has 7 servings.",
+      "a": "11 grams of protein",
+      "no": {
+       "77 grams of protein": "one-is-the-whole",
+       "70 grams of protein": "adds-instead"
+      }
+     },
+     {
+      "id": "one",
+      "show": "A whole package of yogurt holds 900 milligrams of calcium. It has 3 servings.",
+      "a": "300 milligrams of calcium",
+      "no": {
+       "290 milligrams of calcium": "one-too-many",
+       "900 milligrams of calcium": "one-is-the-whole"
+      }
+     },
+     {
+      "id": "some",
+      "show": "A package of oat squares: 6 servings. One serving: 6 pieces. Today 3 servings are used.",
+      "a": "18 pieces",
+      "no": {
+       "6 pieces": "one-is-the-whole",
+       "9 pieces": "adds-instead"
+      }
+     },
+     {
+      "id": "some",
+      "show": "A package of cereal: 6 servings. One serving: 7 milligrams of iron. Today 5 servings are used.",
+      "a": "35 milligrams of iron",
+      "no": {
+       "7 milligrams of iron": "one-is-the-whole",
+       "12 milligrams of iron": "adds-instead"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "low-or-high",
+   "can": "dv",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "dvread",
+    "groups": {
+     "low": "low: 5% or less",
+     "mid": "in between",
+     "high": "high: 20% or more"
+    },
+    "items": [
+     {
+      "t": "Label 1: vitamin D 0%",
+      "g": "low",
+      "e": {
+       "mid": "misreads-the-line",
+       "high": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 2: vitamin C 1%",
+      "g": "low",
+      "e": {
+       "mid": "misreads-the-line",
+       "high": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 3: fiber 2%",
+      "g": "low",
+      "e": {
+       "mid": "misreads-the-line",
+       "high": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 4: vitamin A 3%",
+      "g": "low",
+      "e": {
+       "mid": "misreads-the-line",
+       "high": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 5: potassium 4%",
+      "g": "low",
+      "e": {
+       "mid": "misreads-the-line",
+       "high": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 6: fiber 5%",
+      "g": "low",
+      "e": {
+       "mid": "misreads-the-line",
+       "high": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 7: calcium 0%",
+      "g": "low",
+      "e": {
+       "mid": "misreads-the-line",
+       "high": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 8: vitamin A 2%",
+      "g": "low",
+      "e": {
+       "mid": "misreads-the-line",
+       "high": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 9: potassium 3%",
+      "g": "low",
+      "e": {
+       "mid": "misreads-the-line",
+       "high": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 10: calcium 4%",
+      "g": "low",
+      "e": {
+       "mid": "misreads-the-line",
+       "high": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 11: potassium 5%",
+      "g": "low",
+      "e": {
+       "mid": "misreads-the-line",
+       "high": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 12: potassium 1%",
+      "g": "low",
+      "e": {
+       "mid": "misreads-the-line",
+       "high": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 13: vitamin D 5%",
+      "g": "low",
+      "e": {
+       "mid": "misreads-the-line",
+       "high": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 14: protein 6%",
+      "g": "mid",
+      "e": {
+       "low": "misreads-the-line",
+       "high": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 15: vitamin A 7%",
+      "g": "mid",
+      "e": {
+       "low": "misreads-the-line",
+       "high": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 16: iron 8%",
+      "g": "mid",
+      "e": {
+       "low": "misreads-the-line",
+       "high": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 17: fiber 9%",
+      "g": "mid",
+      "e": {
+       "low": "misreads-the-line",
+       "high": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 18: potassium 10%",
+      "g": "mid",
+      "e": {
+       "low": "misreads-the-line",
+       "high": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 19: vitamin C 11%",
+      "g": "mid",
+      "e": {
+       "low": "misreads-the-line",
+       "high": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 20: potassium 12%",
+      "g": "mid",
+      "e": {
+       "low": "misreads-the-line",
+       "high": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 21: vitamin C 13%",
+      "g": "mid",
+      "e": {
+       "low": "misreads-the-line",
+       "high": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 22: iron 14%",
+      "g": "mid",
+      "e": {
+       "low": "misreads-the-line",
+       "high": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 23: vitamin D 15%",
+      "g": "mid",
+      "e": {
+       "low": "misreads-the-line",
+       "high": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 24: vitamin C 17%",
+      "g": "mid",
+      "e": {
+       "low": "misreads-the-line",
+       "high": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 25: fiber 18%",
+      "g": "mid",
+      "e": {
+       "low": "misreads-the-line",
+       "high": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 26: vitamin C 19%",
+      "g": "mid",
+      "e": {
+       "low": "misreads-the-line",
+       "high": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 27: vitamin D 20%",
+      "g": "high",
+      "e": {
+       "low": "misreads-the-line",
+       "mid": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 28: vitamin D 21%",
+      "g": "high",
+      "e": {
+       "low": "misreads-the-line",
+       "mid": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 29: vitamin C 22%",
+      "g": "high",
+      "e": {
+       "low": "misreads-the-line",
+       "mid": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 30: iron 25%",
+      "g": "high",
+      "e": {
+       "low": "misreads-the-line",
+       "mid": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 31: vitamin D 28%",
+      "g": "high",
+      "e": {
+       "low": "misreads-the-line",
+       "mid": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 32: protein 30%",
+      "g": "high",
+      "e": {
+       "low": "misreads-the-line",
+       "mid": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 33: protein 35%",
+      "g": "high",
+      "e": {
+       "low": "misreads-the-line",
+       "mid": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 34: protein 40%",
+      "g": "high",
+      "e": {
+       "low": "misreads-the-line",
+       "mid": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 35: fiber 45%",
+      "g": "high",
+      "e": {
+       "low": "misreads-the-line",
+       "mid": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 36: fiber 50%",
+      "g": "high",
+      "e": {
+       "low": "misreads-the-line",
+       "mid": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 37: iron 60%",
+      "g": "high",
+      "e": {
+       "low": "misreads-the-line",
+       "mid": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 38: potassium 70%",
+      "g": "high",
+      "e": {
+       "low": "misreads-the-line",
+       "mid": "misreads-the-line"
+      }
+     },
+     {
+      "t": "Label 39: vitamin C 100%",
+      "g": "high",
+      "e": {
+       "low": "misreads-the-line",
+       "mid": "misreads-the-line"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "what-the-label-says",
+   "can": "mean",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "lab",
+    "items": [
+     {
+      "id": "dv",
+      "show": "A cereal: iron 25% DV for one serving.",
+      "a": "A quarter of a day's iron",
+      "no": {
+       "A quarter of the cereal is iron": "dv-is-share-of-food",
+       "A quarter of the package is one serving": "one-is-the-whole"
+      }
+     },
+     {
+      "id": "order",
+      "show": "Ingredients: oats, raisins, honey, almonds, salt.",
+      "a": "Oats",
+      "no": {
+       "Salt, since it stands last": "order-is-by-chance",
+       "Nobody can tell from a list": "order-is-by-chance"
+      }
+     },
+     {
+      "id": "last",
+      "show": "Ingredients: tomatoes, onions, oil, salt, basil.",
+      "a": "Basil",
+      "no": {
+       "Onions": "order-is-by-chance",
+       "It is the same amount": "order-is-by-chance"
+      }
+     },
+     {
+      "id": "rule",
+      "show": "A box says: serving size 8 crackers. Tom is hungry and eats 10.",
+      "a": "No, a serving is only a measure",
+      "no": {
+       "Yes, 8 is the most you may eat": "serving-is-an-order",
+       "Yes, the numbers are wrong after that": "serving-is-an-order"
+      }
+     },
+     {
+      "id": "add",
+      "show": "One label: fiber 20%, calcium 10%, iron 45%, vitamin D 0%.",
+      "a": "No, each has its own day's amount",
+      "no": {
+       "Yes, or the label is wrong": "dv-is-share-of-food",
+       "Yes, the rest is water and air": "dv-is-share-of-food"
+      }
+     },
+     {
+      "id": "nut",
+      "show": "Mia has a nut allergy. A cookie label lists no nuts and has no warning.",
+      "a": "Let a grown-up check and decide",
+      "no": {
+       "Eat it, as no warning means it is safe": "no-warning-means-safe",
+       "Smell it, for nuts can always be smelled": "no-warning-means-safe"
+      }
+     },
+     {
+      "id": "same",
+      "show": "Yogurt A: 12 grams of protein in 150 grams. Yogurt B: 8 grams of protein in 100 grams.",
+      "a": "Both have the same",
+      "no": {
+       "Yogurt A has more": "skips-the-serving-size",
+       "Yogurt B has more": "skips-the-serving-size"
+      }
+     },
+     {
+      "id": "front",
+      "show": "On the front of a box stands in big letters: WITH REAL BERRIES. In the list berries come in eleventh place.",
+      "a": "There are some, but not many",
+      "no": {
+       "It is mostly berries": "order-is-by-chance",
+       "There are no berries in it": "order-is-by-chance"
+      }
+     },
+     {
+      "id": "new",
+      "show": "Last month the family checked a snack for sesame. Today they buy it again.",
+      "a": "Yes, makers change recipes",
+      "no": {
+       "No, a label is for ever": "no-warning-means-safe",
+       "No, once is enough": "no-warning-means-safe"
+      }
+     },
+     {
+      "id": "apple",
+      "show": "An apple from the market has no label.",
+      "a": "Fresh fruit often comes without one",
+      "no": {
+       "There is nothing useful in it": "label-as-judge",
+       "It must not be eaten": "label-as-judge"
+      }
+     },
+     {
+      "id": "good",
+      "show": "A friend says: the label shows that this food is bad.",
+      "a": "It shows numbers, not good or bad",
+      "no": {
+       "True, low numbers always mean bad": "label-as-judge",
+       "True, a long list always means bad": "label-as-judge"
+      }
+     }
+    ]
+   },
+   "items": 7
+  },
+  {
+   "id": "two-packages",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pair": "two kinds of bread",
+      "look": "fiber",
+      "why": "slices can be of different weight, so compare the grams of one serving first"
+     },
+     {
+      "pair": "two drinks, such as milk and a plant drink",
+      "look": "calcium",
+      "why": "many plant drinks have added calcium, and some have none"
+     },
+     {
+      "pair": "two breakfast cereals",
+      "look": "iron",
+      "why": "some have iron added; the serving can be a light or a heavy one"
+     }
+    ]
+   },
+   "materials": "two closed packages: {pair} | paper and pencil",
+   "setup": "you pick them from what is there, or find pictures of labels | nothing is opened",
+   "ask": "ask first: how big is one serving on each? is it the same weight? | your child reads for each: serving size, servings in the package, {look} in %DV | write them side by side | ask: is it low, high or in between? (5 or less, 20 or more) | ask: which one gives more {look} for one serving? is the comparison fair? | keep in mind: {why} | ask: what can the label not tell us? (how it tastes, what we need today)",
+   "watch": [
+    {
+     "see": "compares the numbers without the serving",
+     "means": "the numbers catch the eye",
+     "next": "say: one is for a big slice, the other for a small one. is that fair?"
+    },
+    {
+     "see": "calls one of them bad",
+     "means": "has heard it that way",
+     "next": "say: the label counts, it does not judge. what does each one give?"
+    }
+   ],
+   "safety": "food allergy in the home: a grown-up reads the whole label every time, and nobody opens or tastes for this card | talk about what is on the label, not about bodies, weight or who eats what; no food is good or bad | cans and glass: you hold them"
+  },
+  {
+   "id": "guess-the-list",
+   "can": "list",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "tomato sauce",
+      "a": "usually tomatoes first; salt and herbs near the end"
+     },
+     {
+      "f": "bread",
+      "a": "usually flour first, then water; yeast and salt near the end"
+     },
+     {
+      "f": "peanut butter, or another spread if there is a peanut allergy",
+      "a": "usually the nut or seed first; salt near the end"
+     },
+     {
+      "f": "a fruit drink",
+      "a": "often water first, not the fruit"
+     }
+    ]
+   },
+   "materials": "a closed package of {f}, or a photo of its list | five slips of paper",
+   "setup": "you write five of its ingredients on the slips, one on each, without showing the list",
+   "ask": "say: these are in {f} | your child lays them in the order that the label will have, with the most at the top | then compare with the list | usual: {a} | ask: what surprised you? | ask: why does salt often stand near the end, though one can taste it? | ask: what does the list not tell? (how many grams of each)",
+   "watch": [
+    {
+     "see": "puts the best-known one first",
+     "means": "the name of a food makes one think so",
+     "next": "ask: what would you need most of if you made it?"
+    },
+    {
+     "see": "knows why salt comes late",
+     "means": "thinks in weights",
+     "next": "ask: how much salt goes into a loaf at home? a spoon or two"
+    }
+   ],
+   "safety": "food allergy in the home: a grown-up reads the whole label every time, and nobody opens or tastes for this card | talk about what is on the label, not about bodies, weight or who eats what; no food is good or bad"
+  },
+  {
+   "id": "label-for-a-new-snack",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "Moon Mix: 200 grams of oats, 100 grams of raisins, 50 grams of pumpkin seeds, a pinch of salt",
+      "s": "7 servings of 50 grams",
+      "l": "oats, raisins, pumpkin seeds, salt",
+      "al": "none of the nine by name; but seeds bother some people, and oats can hold traces of wheat"
+     },
+     {
+      "n": "Bee Bars: 300 grams of oats, 120 grams of honey, 60 grams of butter, 20 grams of sesame",
+      "s": "10 servings of 50 grams",
+      "l": "oats, honey, butter, sesame",
+      "al": "milk (in the butter) and sesame"
+     },
+     {
+      "n": "River Crackers: 250 grams of wheat flour, 100 grams of water, 40 grams of cheese, 10 grams of salt",
+      "s": "8 servings of 50 grams, weighed before baking",
+      "l": "wheat flour, water, cheese, salt",
+      "al": "wheat and milk"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say: this snack is made up, nobody bakes it: {n}",
+   "ask": "your child writes the label: name, serving size, how many servings, ingredients from most to least, then: contains ... | servings: {s} | list: {l} | allergens to name: {al} | the nine that must be named in the United States: milk, eggs, fish, shellfish such as shrimp, tree nuts, peanuts, wheat, soybeans, sesame | then you are the buyer and ask: what is it mostly? how many people can share it? may I eat it with a milk allergy?",
+   "watch": [
+    {
+     "see": "forgets that butter is milk",
+     "means": "the word milk does not stand there",
+     "next": "ask: what is butter made of? that is why labels must name it"
+    },
+    {
+     "see": "writes the list by taste or by chance",
+     "means": "the rule is new",
+     "next": "ask: which one is the heaviest pile?"
+    }
+   ],
+   "safety": "paper only; in real life a grown-up checks for allergies, every time"
+  }
+ ],
+ "left_out": {
+  "calories, sugar and fat to cut down": "no counting of calories, no diet talk with children; fiber, calcium, iron and pieces teach the same skill",
+  "sorting foods into groups": "covered by food-groups-and-balanced-diet"
+ },
+ "sources": [
+  "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label",
+  "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+  "https://www.fda.gov/food/food-additives-and-gras-ingredients-information-consumers/types-food-ingredients (opened)"
+ ]
+}

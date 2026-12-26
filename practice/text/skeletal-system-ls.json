@@ -1,0 +1,159 @@
+{
+ "title": "The skeletal system",
+ "intro": "Your child is learning what bones are for, how they grow and mend, and why they are built the way they are.",
+ "errors": {
+  "sees-only-the-frame": {
+   "means": "Your child may put everything under holding up and moving, since the frame is what one sees.",
+   "next": "Ask, \"What does it do for the brain? For the blood?\""
+  },
+  "mixes-marrow-and-minerals": {
+   "means": "Your child may mix up making blood cells and storing minerals. Both happen inside the bone, out of sight.",
+   "next": "Ask, \"Is something new made here, or is something put away and taken out?\""
+  },
+  "thinks-bone-is-dead": {
+   "means": "Your child may treat bone like stone or wood, since bones in a museum are dry and dead.",
+   "next": "Ask, \"Could a stone mend itself?\""
+  },
+  "thinks-bones-move-themselves": {
+   "means": "Your child may see the bone move and not the muscle.",
+   "next": "Ask, \"Who pulls?\""
+  },
+  "thinks-solid-is-best": {
+   "means": "Your child may take heavy and solid for strong in every case, since thick things look strong.",
+   "next": "Ask, \"Who has to carry it all day?\""
+  },
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Read it aloud together and say what makes it belong there."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may be starting from the end, or may have read the question the other way round.",
+   "next": "Ask, \"Where does the question begin?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the steps and not yet what leads to what. With three steps this can also be a guess.",
+   "next": "Tell the steps as a short story and listen for what cannot come yet."
+  },
+  "picks-an-odd-reason": {
+   "means": "Your child may not link the part and its job yet.",
+   "next": "Ask, \"What would go wrong without it?\""
+  }
+ },
+ "tasks": {
+  "four-jobs-of-bones": {
+   "title": "Four jobs of bones",
+   "about": "This checks whether your child can say which job of the skeleton something shows."
+  },
+  "mend-grow-move": {
+   "title": "Mend, grow, move",
+   "about": "This checks whether your child can put mending, growing or moving in order."
+  },
+  "why-that-shape": {
+   "title": "Why that shape?",
+   "about": "This checks whether your child can explain the shape or build of a bone by its job."
+  },
+  "paper-bones": {
+   "title": "Paper bones",
+   "materials": "Two like sheets of paper, tape and some thin paperback books. For the version with seven tubes, also scissors.",
+   "setup": "Compare {shape}. First bone: {a} Second bone: {b} Tape them and stand them on a low table or the floor.",
+   "say": "Ask, \"Which one will carry more? Why?\" Lay on one thin book at a time, flat, with both hands, and count. What may happen: {res} Ask, \"What has that to do with bones?\" {link} Ask, \"What can a real bone do that paper cannot?\" It can mend, grow and get stronger by use.",
+   "watch": [
+    {
+     "see": "Says it is the same paper in another shape, with another strength.",
+     "means": "Your child may see that shape does the work.",
+     "next": "Ask, \"How would you build a leg for an elephant?\""
+    },
+    {
+     "see": "Gets another result than the one here.",
+     "means": "This often happens, with a dent or a tilted book.",
+     "next": "Say, \"Build it again and see if it comes out the same.\""
+    },
+    {
+     "see": "Says solid would be strongest.",
+     "means": "That is true for the same height with much more paper.",
+     "next": "Ask, \"And what would it weigh?\""
+    }
+   ],
+   "safety": "Use thin, light books only, piled low. Keep feet and faces away, hands off before it tips. A grown-up is there when scissors are used, blunt ones, sitting down.",
+   "values": {
+    "roll one sheet into a round tube as wide as a soup can": "Roll one sheet into a round tube as wide as a soup can.",
+    "fold the other in half four times in the same direction, to a flat strip as high as the tube": "Fold the other in half four times in the same direction, to a flat strip as high as the tube.",
+    "fold the other into three equal walls, a tube with corners, as high as the first": "Fold the other into three equal walls, a tube with corners, as high as the first.",
+    "cut the other into seven strips as long as the tube is high, roll each to a thin tube, and tape them into a bundle": "Cut the other into seven strips as long as the tube is high, roll each to a thin tube, and tape them into a bundle.",
+    "the strip tips over or bends at once, also when you hold it upright at first; the tube often holds several thin books": "The strip tips over or bends at once, also when you hold it upright at first. The tube often holds several thin books.",
+    "most often the round one holds more; the other one gives way at its corners": "Most often the round one holds more. The other one gives way at its corners.",
+    "it can go either way; the bundle does not buckle so soon": "It can go either way. The bundle does not buckle so soon.",
+    "the thigh bone is a tube as well": "The thigh bone is a tube as well.",
+    "the shaft of the thigh bone is nearly round": "The shaft of the thigh bone is nearly round.",
+    "the spongy ends of bones have many small struts": "The spongy ends of bones have many small struts."
+   }
+  },
+  "a-skeleton-to-order": {
+   "title": "A skeleton to order",
+   "materials": "Paper and a pencil.",
+   "setup": "Your child is the builder. The order says: {an}.",
+   "say": "Say, \"Draw its skeleton. Simple lines will do.\" Ask, \"Which bones must be strong? Which long? Which light? What has to be guarded? Where must it bend?\" After the drawing ask, \"What can it do well, and what did you have to give up for it?\" The order needs {need}. The price: {give}. Ask, \"Do you know a real animal like that?\" One of them is {real}. Ask, \"Which bones of yours would be of no use to it?\"",
+   "watch": [
+    {
+     "see": "Gives a reason for each bone.",
+     "means": "Your child may link shape and life.",
+     "next": "Ask, \"What if this animal had to live in water?\""
+    },
+    {
+     "see": "Makes all bones thick, so that nothing breaks.",
+     "means": "Your child is thinking of strength only.",
+     "next": "Ask, \"How will it get off the ground, or get up?\""
+    },
+    {
+     "see": "Draws the muscles as well.",
+     "means": "Your child knows that bones do not move alone.",
+     "next": "Ask, \"Where do they have to be tied on?\""
+    },
+    {
+     "see": "Tells about a broken bone of their own.",
+     "means": "Your child may be proud or still frightened.",
+     "next": "Listen, and ask what helped."
+    }
+   ],
+   "safety": "This is drawing only. Do not touch bones or dead animals found outside, and tell a grown-up.",
+   "values": {
+    "the tortoise; its shell has grown together with ribs and backbone": "the tortoise, whose shell has grown together with ribs and backbone"
+   }
+  }
+ },
+ "lines": {
+  "bonejob": "Which job of the skeleton is this? Tap one. Then tap the check mark.",
+  "bonejob.guard": "Hard bone stands between a soft part and a knock.",
+  "bonejob.move": "The body gets its shape here, or a muscle uses the bone as a lever.",
+  "bonejob.make": "Red marrow inside some bones makes new blood cells.",
+  "bonejob.store": "Bone takes minerals in and gives them back when they are needed.",
+  "mend": "A broken bone mends. Begin with the break. Tap them in order. Then tap the check mark.",
+  "mend.why": "Clot, soft, hard, smooth. A cast only holds the parts still, and the bone mends.",
+  "grow": "How does a leg bone get longer? Begin before birth. Tap them in order. Then tap the check mark.",
+  "grow.why": "Soft model, hard middle, growing plates, closed plates. Then no longer, but still rebuilt.",
+  "kick": "A foot kicks a ball. Begin in the brain. Tap them in order. Then tap the check mark.",
+  "kick.why": "Signal, muscle, bone, movement. The bone is the last to know.",
+  "bonewhy.tube": "What is good about that? Tap one. Then tap the check mark.",
+  "bonewhy.tube.why": "The outside carries the most. The room inside holds marrow.",
+  "bonewhy.ribs": "Why do the ribs not form a box? Tap one. Then tap the check mark.",
+  "bonewhy.ribs.why": "With each breath the cage gets wider. The brain needs no such room.",
+  "bonewhy.bird": "Why? Tap one. Then tap the check mark.",
+  "bonewhy.bird.why": "The struts keep them stiff. Divers such as penguins have more solid bones.",
+  "bonewhy.spine": "What can you do because of that? Tap one. Then tap the check mark.",
+  "bonewhy.spine.why": "Each joint moves only a little, but all together make a curve.",
+  "bonewhy.cast": "What does the cast do? Tap one. Then tap the check mark.",
+  "bonewhy.cast.why": "Living cells of the bone do the mending.",
+  "bonewhy.baby": "Where did the others go? Tap one. Then tap the check mark.",
+  "bonewhy.baby.why": "The skull of a newborn, for example, is made of several plates that join later.",
+  "bonewhy.space": "Why? Tap one. Then tap the check mark.",
+  "bonewhy.space.why": "Bone answers to use. So astronauts exercise for about two hours a day.",
+  "bonewhy.cartilage": "What would happen without it? Tap one. Then tap the check mark.",
+  "bonewhy.cartilage.why": "That hurts and makes a joint stiff. Some older people have it.",
+  "bonewhy.museum": "Is a bone in your leg like that? Tap one. Then tap the check mark.",
+  "bonewhy.museum.why": "Living bone has cells, blood vessels and nerves. About a third of it is not mineral.",
+  "bonewhy.leg": "What does the metal leg do? Tap one. Then tap the check mark.",
+  "bonewhy.leg.why": "It does one job of bones, and her other bones do the rest. A growing child gets new ones.",
+  "bonewhy.diet": "Where does the body get it at once? Tap one. Then tap the check mark.",
+  "bonewhy.diet.why": "Bone is a store. Later, food fills it up again."
+ }
+}

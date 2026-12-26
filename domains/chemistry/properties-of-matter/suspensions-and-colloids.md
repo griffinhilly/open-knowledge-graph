@@ -18,36 +18,46 @@ status: validated
 # Suspensions: Mixtures That Don't Dissolve
 
 ## Core Idea
-Not all mixtures are solutions. When you mix something into a liquid and the pieces are big enough to see or eventually settle to the bottom, you have a suspension. Muddy water is a good example — tiny bits of dirt float around in the water for a while, but if you let it sit, the dirt slowly sinks to the bottom. Unlike solutions, suspensions look cloudy because the particles are big enough to block light. You can separate a suspension by letting it settle or by filtering it.
+Not everything that you stir into water dissolves. A suspension, such as muddy water or sand in water, is cloudy at first, and its bits sink or float up when it stands, so you can part it by waiting or with a filter. A solution, such as salt water, is clear and stays mixed. A third kind lies between: a colloid, such as milk or fog. It is cloudy, and yet nothing settles, because its bits are very small.
 
 ## How It's Best Learned
-Have students make three mixtures: salt in water (solution), sand in water (suspension), and flour in water (suspension). Compare clarity, settle time, and whether filtering separates the mixture. Shake a jar of Italian salad dressing to show how oil and vinegar form a suspension that separates when left still.
+1. Fill three clear plastic cups with cool water. Stir salt into one, clean sand into the next and cornstarch into the third.
+2. Look at once. Which are clear, and which are cloudy?
+3. Wait an hour without moving them. What lies on the bottom?
+4. Make a fourth cup with water and a few drops of milk. It stays cloudy, and that is a colloid.
+5. In a dim room, hold a flashlight against the side of each cup. Look from the front, never into the lamp. Where do you see the beam?
+6. Pour each through a coffee filter. What stays in the paper?
+
+Use cornstarch, not flour, because raw flour can carry germs. Nobody drinks from the cups. With a milk allergy, leave the milk out. Keep sand out of eyes. The flashlight's battery cover is screwed shut. If a button battery is swallowed, or maybe swallowed, go to the emergency room at once. Wipe up spills, and pour the milk away the same day. Empty every cup after, and never leave water standing where a small child can reach it: a small child can drown even in a little water.
+
+If you are stuck, ask two questions: is it clear, and does it settle?
 
 ## Common Misconceptions
-- Thinking all mixtures with liquid are solutions.
-- Believing muddy water is a solution because the dirt is "mixed in."
-- Not understanding that the particles in a suspension will eventually settle if left alone.
-- Confusing cloudy appearance with a different kind of liquid rather than recognizing floating particles.
+- "Everything mixed into a liquid has dissolved." Let it stand. If something sinks, it was not dissolved.
+- "Cloudy always means suspension." Milk is cloudy and does not settle. It is a colloid.
+- "A colored liquid is cloudy." Clear apple juice has a color, and you can read through it.
+- "A shaken mix stays mixed." Set it down and look again after ten minutes.
+- "A filter can part every mixture." Salt water and milk go right through the paper.
 
 ## Questions
 
 ```yaml
-- question: "You shake a jar of sand and water. The water turns cloudy brown. After 10 minutes, the sand is sitting at the bottom and the water is clear again. What type of mixture is this?"
+- question: "You shake a closed jar of sand and water. It looks brown and cloudy. Ten minutes later the sand lies at the bottom. What kind of mixture was it?"
   type: multiple-choice
   options:
-    - "A solution — because the sand mixed with the water when you shook it"
-    - "A suspension — because the sand particles were temporarily spread through the water but settled out"
-    - "A pure substance — because the sand and water separated on their own"
-    - "A chemical reaction — because the water changed color"
+    - "A solution, because the sand was mixed all through the water"
+    - "A suspension, because the sand sank when the jar stood still"
+    - "A colloid, because it was cloudy right after you had shaken it"
+    - "A single pure stuff, because in the end it came apart by itself"
   answer: 1
-  explanation: "This is a suspension. The sand particles were spread through the water by shaking, making it look cloudy, but they were too large to truly dissolve. Given time, gravity pulled them to the bottom. In a true solution, the particles would not settle out."
+  explanation: "In a suspension the bits are big enough to sink. In a solution or a colloid nothing would settle."
 
 - question: "Orange juice with pulp is a suspension."
   type: true-false
   answer: true
   explanation: "True. The pulp pieces are tiny bits of orange fruit floating in the juice. They are too large to dissolve, and if you let the juice sit long enough, pulp settles toward the bottom. That is why orange juice cartons say 'shake well' — the suspension separates over time."
 
-- question: "How can you tell the difference between a solution and a suspension just by looking?"
+- question: "How can you tell a solution from a suspension by looking, now and again an hour later?"
   type: short-answer
   answer: "A solution is usually clear because the dissolved particles are too small to see or block light. A suspension looks cloudy or murky because the particles are large enough to scatter light. A suspension will also settle over time if left undisturbed."
   explanation: "Clarity is the quickest visual test. Solutions let light pass straight through, while suspensions scatter it, making the mixture look foggy or opaque. Watching whether the mixture separates on its own is another reliable test."
@@ -55,12 +65,18 @@ Have students make three mixtures: salt in water (solution), sand in water (susp
 
 ## Explainer
 
-You learned that a solution is a mixture where the solute dissolves completely and spreads out so evenly that the mixture looks perfectly clear. But not every mixture works that way. Sometimes the particles you add to a liquid are too big to dissolve. They float around, making the liquid look cloudy, and eventually they settle to the bottom. This kind of mixture is called a **suspension**.
+Some things dissolve in water. Salt does. It makes a **solution** that looks clear, and nothing ever settles out of it.
 
-Think about what happens when you stir dirt into a glass of water. The water turns brown and murky. Tiny bits of soil are floating throughout the water, bumping around and blocking light. But wait ten minutes and look again — the dirt is slowly sinking, and the water near the top is getting clearer. That settling is the telltale sign of a suspension. In a true solution, like salt water, nothing ever settles out no matter how long you wait.
+Other things do not dissolve. Their bits float around and make the water look cloudy. In the end the bits settle to the bottom. This is called a **suspension**.
 
-**Muddy puddles**, **flour mixed into water**, and **orange juice with pulp** are all everyday suspensions. Italian salad dressing is a great example too. When you shake the bottle, the oil and vinegar mix together and the herbs spread throughout. Set it down and watch — within a minute, the oil floats to the top, the vinegar sinks below, and the herbs drift to the bottom. The ingredients never truly dissolved into each other; they were just temporarily pushed together by the shaking.
+Here is an example. Stir dirt into a glass of water. The water turns brown and cloudy. Wait ten minutes. The dirt is slowly sinking, and the water near the top is getting clearer. Sand in water and orange juice with pulp are suspensions too.
 
-You can separate a suspension easily. **Filtering** works well — pour muddy water through a coffee filter and the dirt stays behind while clear water drips through. This would not work with a solution: if you filter salt water, the salt passes right through with the water because the dissolved particles are too tiny for the filter to catch. **Settling** is the even easier method — just leave the suspension alone and let gravity do the work.
+Milk, fog and mayonnaise are **colloids**. Their bits or drops are so small that they do not settle. They still make them look white or foggy.
 
-Understanding the difference between solutions and suspensions matters in real life. Water treatment plants use settling and filtering to remove suspended dirt and germs from drinking water. Doctors need to know whether medicine is a solution or a suspension — suspensions must be shaken before use because the medicine particles settle to the bottom. Whenever you see "shake well before use" on a label, you are looking at a suspension.
+In shaken oil and vinegar, the oil is soon on top again. That is drops of one liquid in another.
+
+You can part a suspension by waiting. You can also filter it. Pour sandy water through a coffee filter, and the sand stays behind. Very fine mud can still slip through. Even clear water from a filter is not for drinking. A filter cannot catch dissolved salt.
+
+In a water plant, dirt settles and is filtered out. Then the water is treated to kill germs.
+
+Some medicine settles in its bottle. A grown-up shakes it, measures it and gives it. **Shake well** means that something in it settles or parts when it stands.

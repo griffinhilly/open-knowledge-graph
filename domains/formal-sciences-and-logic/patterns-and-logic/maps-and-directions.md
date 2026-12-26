@@ -77,12 +77,14 @@ Stuck with left and right? Turn the sheet until the robot points away from you.
 
 ## Explainer
 
-You have been learning about sequences and ordinal reasoning — the idea that order matters. Now you are going to apply that to the physical world: **maps and directions**. Giving directions is like writing an algorithm for movement through space.
+A **map** is a simple picture of a real place. It shows the place from above, the way a bird sees it. A map shows where things are. The school may be north of the park. The library may be east of the school. Maps use signs, colors and words to stand for real things. You look at the flat map and match it to the place where you walk.
 
-A **map** is a simplified picture of a real place, seen from above (a bird's-eye view). It shows where things are relative to each other: the school is north of the park, the library is east of the school. Maps use symbols, colors, and labels to represent real-world features. The key skill is **translation**: converting between the map (a flat picture) and the real space (where you actually walk around).
+**Directions** tell how to get from one place to another. The steps must be clear, in the right order, and none may be missing. Here is an example: "Walk two blocks north. Turn right on Oak Street. Walk one block. The library is on your left." Each step says what to do.
 
-**Directions** are the algorithm for getting from one place to another. Like any algorithm, they must be ordered, specific, and complete. "Walk two blocks north, turn right on Oak Street, walk one block, the library is on your left" — each step tells you exactly what to do, in what order. Miss a step or do them out of order, and you end up in the wrong place.
+Some words change when you turn. **Left**, **right**, **forward** and **backward** depend on which way you face. Face north, and east is on your right. Turn to face south, and west is on your right.
 
-There are two kinds of directional language, and understanding both is important. **Relative directions** — left, right, forward, backward — depend on which way you are facing. If you face north, right is east. If you turn around and face south, right is west. Same word, different directions. **Compass directions** — north, south, east, west — are fixed. East is always east, no matter which way you face. Compass words are the same for everybody, whichever way they face, but the walker must know where north is. Left and right need no compass, but you must say from where. Landmarks help with both.
+**North**, **south**, **east** and **west** stay fixed. East is always east, no matter which way you face. But the walker must know where north is.
 
-In a good description of a way, each step says which way and where to stop, and the steps stand in the right order. Test it: somebody moves a finger on the map and does just what the words say.
+Left and right need no compass. But you must say where the walker starts from and faces. Landmarks, such as a big tree or a shop, help with both kinds of words.
+
+A good step says which way and where to stop. Test your directions. Somebody moves a finger on the map and does just what your words say.

@@ -1,0 +1,1128 @@
+{
+ "topic": "density-how-packed-together",
+ "understand": {
+  "what": "density: how much mass there is in one cubic centimeter; mass divided by volume",
+  "packed": "press the same material into less room and it gets denser; the mass stays the same",
+  "atoms": "some materials are dense because their atoms are heavy as well as close together, such as gold",
+  "id_": "every pure material has its own density, so the number is a clue to what a thing is made of",
+  "water": "water has 1 gram in each cubic centimeter; a solid lump with more sinks, with less floats",
+  "layers": "liquids that do not mix lie in layers, the densest at the bottom",
+  "find": "for a stone: weigh it, then see how much the water rises"
+ },
+ "can": {
+  "compare": {
+   "claim": "explain",
+   "does": "compares mass and volume with water in the head"
+  },
+  "identify": {
+   "claim": "transfer",
+   "does": "uses density to find out what a lump is made of"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "explains density with room, mass and packing"
+  },
+  "squash": {
+   "claim": "explain",
+   "does": "changes the density and not the mass, and proves it"
+  },
+  "measure": {
+   "claim": "produce",
+   "does": "finds the density of a thing with no straight sides"
+  },
+  "layers": {
+   "claim": "explain",
+   "does": "builds layers and reads the order of densities from them"
+  }
+ },
+ "errors": {
+  "other-guess": {
+   "looks": "picks an answer that does not fit the story",
+   "suggests": "may be a guess, or a word that is new",
+   "next": "ask: which words in the story helped you?"
+  },
+  "goes-by-mass": {
+   "looks": "looks only at the grams",
+   "suggests": "heavy sounds like dense",
+   "next": "ask: how much room does it take up?"
+  },
+  "goes-by-volume": {
+   "looks": "looks only at the cubic centimeters",
+   "suggests": "big sounds like floating, or like dense",
+   "next": "ask: and how many grams are in all that room?"
+  },
+  "mixes-up-the-division": {
+   "looks": "turns the numbers round or picks a near one",
+   "suggests": "the division is new",
+   "next": "ask: how many grams does one cubic centimeter have?"
+  },
+  "pressing-adds-mass": {
+   "looks": "thinks pressing makes a thing heavier, or loosening makes it lighter",
+   "suggests": "it feels firmer in the hand",
+   "next": "weigh it before and after"
+  },
+  "thick-is-dense": {
+   "looks": "takes thick or sticky for dense",
+   "suggests": "honey is both",
+   "next": "ask: which one lies on top, oil or water? which one is thicker?"
+  },
+  "cutting-changes-density": {
+   "looks": "says a piece has another density than the whole",
+   "suggests": "the piece is lighter, and that is true",
+   "next": "half the mass, and half the room: divide again"
+  },
+  "only-packing": {
+   "looks": "says only the packing counts",
+   "suggests": "the picture of packed balls says so",
+   "next": "ask: a box of marbles and a box of steel balls, packed alike: which is heavier?"
+  },
+  "water-level-is-mass": {
+   "looks": "takes the rise of the water for the mass",
+   "suggests": "both are numbers for the same stone",
+   "next": "ask: which tool shows grams, and which shows room?"
+  }
+ },
+ "lines": {
+  "dw": "a solid lump has this mass and this volume; you let go of it under water; what does it do? water has 1 gram in each cubic centimeter",
+  "dw.floats": "it has fewer grams than cubic centimeters, so it is less dense than water",
+  "dw.sinks": "it has more grams than cubic centimeters, so it is denser than water",
+  "dw.same": "there is just 1 gram in each cubic centimeter, as in water",
+  "mat.m0": "what is it made of?",
+  "mat.m0.why": "9 ÷ 10 = 0.9 grams in one cubic centimeter, and that is wax",
+  "mat.m1": "what is it made of?",
+  "mat.m1.why": "445 ÷ 50 = 8.9 grams in one cubic centimeter, and that is copper",
+  "mat.m2": "what is it made of?",
+  "mat.m2.why": "1050 ÷ 100 = 10.5 grams in one cubic centimeter, and that is silver",
+  "mat.m3": "what is it made of?",
+  "mat.m3.why": "108 ÷ 40 = 2.7 grams in one cubic centimeter, and that is aluminum",
+  "mat.m4": "what is it made of?",
+  "mat.m4.why": "579 ÷ 30 = 19.3 grams in one cubic centimeter, and that is gold",
+  "mat.m5": "what is it made of?",
+  "mat.m5.why": "158 ÷ 20 = 7.9 grams in one cubic centimeter, and that is iron",
+  "mat.m6": "what is it made of?",
+  "mat.m6.why": "158 ÷ 20 = 7.9 grams in one cubic centimeter, and that is iron",
+  "mat.m7": "what is it made of?",
+  "mat.m7.why": "79 ÷ 10 = 7.9 grams in one cubic centimeter, and that is iron",
+  "mat.m8": "what is it made of?",
+  "mat.m8.why": "965 ÷ 50 = 19.3 grams in one cubic centimeter, and that is gold",
+  "mat.m9": "what is it made of?",
+  "mat.m9.why": "1050 ÷ 100 = 10.5 grams in one cubic centimeter, and that is silver",
+  "mat.m10": "what is it made of?",
+  "mat.m10.why": "108 ÷ 40 = 2.7 grams in one cubic centimeter, and that is aluminum",
+  "mat.m11": "what is it made of?",
+  "mat.m11.why": "81 ÷ 30 = 2.7 grams in one cubic centimeter, and that is aluminum",
+  "mat.m12": "what is it made of?",
+  "mat.m12.why": "579 ÷ 30 = 19.3 grams in one cubic centimeter, and that is gold",
+  "mat.m13": "what is it made of?",
+  "mat.m13.why": "178 ÷ 20 = 8.9 grams in one cubic centimeter, and that is copper",
+  "mat.m14": "what is it made of?",
+  "mat.m14.why": "89 ÷ 10 = 8.9 grams in one cubic centimeter, and that is copper",
+  "mat.m15": "what is it made of?",
+  "mat.m15.why": "45 ÷ 50 = 0.9 grams in one cubic centimeter, and that is wax",
+  "mat.m16": "what is it made of?",
+  "mat.m16.why": "890 ÷ 100 = 8.9 grams in one cubic centimeter, and that is copper",
+  "mat.m17": "what is it made of?",
+  "mat.m17.why": "420 ÷ 40 = 10.5 grams in one cubic centimeter, and that is silver",
+  "mat.m21": "what is it made of?",
+  "mat.m21.why": "79 ÷ 10 = 7.9 grams in one cubic centimeter, and that is iron",
+  "mat.m22": "what is it made of?",
+  "mat.m22.why": "395 ÷ 50 = 7.9 grams in one cubic centimeter, and that is iron",
+  "mat.m23": "what is it made of?",
+  "mat.m23.why": "1930 ÷ 100 = 19.3 grams in one cubic centimeter, and that is gold",
+  "mat.m27": "what is it made of?",
+  "mat.m27.why": "386 ÷ 20 = 19.3 grams in one cubic centimeter, and that is gold",
+  "mat.m28": "what is it made of?",
+  "mat.m28.why": "89 ÷ 10 = 8.9 grams in one cubic centimeter, and that is copper",
+  "mat.m29": "what is it made of?",
+  "mat.m29.why": "445 ÷ 50 = 8.9 grams in one cubic centimeter, and that is copper",
+  "pck.bread": "what has become of its density?",
+  "pck.bread.why": "the same mass in less room is denser",
+  "pck.bread2": "how much does the ball weigh?",
+  "pck.bread2.why": "pressing takes air out and changes the room, not the mass of the bread",
+  "pck.snow": "what has stayed the same?",
+  "pck.snow.why": "all the snow is still there, in half the room, so it is twice as dense",
+  "pck.oil": "which one is denser?",
+  "pck.oil.why": "what lies below is denser; how slowly it flows is another thing",
+  "pck.tower": "what is the order from most to least dense?",
+  "pck.tower.why": "the denser liquid goes below the less dense one",
+  "pck.grape": "where does its density fit in?",
+  "pck.grape.why": "it sinks in what is less dense than the grape and floats on what is denser",
+  "pck.half": "what is the density of one piece?",
+  "pck.half.why": "half the mass in half the room gives the same number",
+  "pck.atoms": "why is gold so much denser?",
+  "pck.atoms.why": "density depends on both: how heavy the atoms are and how close they sit",
+  "pck.rise": "what do you know now?",
+  "pck.rise.why": "the stone pushes up as much water as it takes up room; 1 milliliter is 1 cubic centimeter",
+  "pck.stone": "what is its density?",
+  "pck.stone.why": "130 ÷ 50 = 2.6",
+  "pck.ring": "what can you say?",
+  "pck.ring.why": "a small piece of gold has the same density as a big one",
+  "pck.feather": "which one is denser?",
+  "pck.feather.why": "the same mass sits in far less room",
+  "pck.air": "what is true of the solid lump that is left?",
+  "pck.air.why": "without the air the same plastic takes up much less room",
+  "pck.warm": "what does warm air do in a cold room?",
+  "pck.warm.why": "the same mass in more room is less dense, so it is pushed up",
+  "pck.box": "which full box has the higher density?",
+  "pck.box.why": "more mass in the same room",
+  "pck.cubes": "What can you say?",
+  "pck.cubes.why": "Three times the mass sits in the same room.",
+  "pck.lumps": "Which one is denser?",
+  "pck.lumps.why": "A has 2 grams in each cubic centimeter, B has 5.",
+  "pck.log": "Why?",
+  "pck.log.why": "Compare the grams in one cubic centimeter, not the whole mass.",
+  "pck.ice": "What does that tell you?",
+  "pck.ice.why": "What floats is less dense. Ice is only a little less dense.",
+  "pck.sand": "What is true of the sand now?",
+  "pck.sand.why": "No sand came or went. The gaps between the grains got smaller.",
+  "pck.layers": "What do you know?",
+  "pck.layers.why": "The denser liquid lies below. Thick is another thing.",
+  "pck.bowl": "Why does the bowl float?",
+  "pck.bowl.why": "Steel and air together are less dense than water.",
+  "pck.potato": "What follows from that?",
+  "pck.potato.why": "99 ÷ 90 = 1.1. Water has 1 gram in each cubic centimeter.",
+  "pck.balls": "Which box is denser?",
+  "pck.balls.why": "Packing is not all. It also counts how heavy each piece is."
+ },
+ "tasks": [
+  {
+   "id": "denser-than-water",
+   "can": "compare",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "dw",
+    "groups": {
+     "floats": "it rises and floats",
+     "sinks": "it sinks",
+     "same": "it hangs still"
+    },
+    "items": [
+     {
+      "t": "9 grams in 10 cubic centimeters",
+      "g": "floats",
+      "e": {
+       "sinks": "mixes-up-the-division",
+       "same": "mixes-up-the-division"
+      }
+     },
+     {
+      "t": "45 grams in 50 cubic centimeters",
+      "g": "floats",
+      "e": {
+       "sinks": "mixes-up-the-division",
+       "same": "mixes-up-the-division"
+      }
+     },
+     {
+      "t": "300 grams in 400 cubic centimeters",
+      "g": "floats",
+      "e": {
+       "sinks": "goes-by-mass",
+       "same": "mixes-up-the-division"
+      }
+     },
+     {
+      "t": "72 grams in 80 cubic centimeters",
+      "g": "floats",
+      "e": {
+       "sinks": "goes-by-mass",
+       "same": "mixes-up-the-division"
+      }
+     },
+     {
+      "t": "15 grams in 60 cubic centimeters",
+      "g": "floats",
+      "e": {
+       "sinks": "mixes-up-the-division",
+       "same": "mixes-up-the-division"
+      }
+     },
+     {
+      "t": "700 grams in 1000 cubic centimeters",
+      "g": "floats",
+      "e": {
+       "sinks": "goes-by-mass",
+       "same": "mixes-up-the-division"
+      }
+     },
+     {
+      "t": "28 grams in 30 cubic centimeters",
+      "g": "floats",
+      "e": {
+       "sinks": "mixes-up-the-division",
+       "same": "mixes-up-the-division"
+      }
+     },
+     {
+      "t": "120 grams in 200 cubic centimeters",
+      "g": "floats",
+      "e": {
+       "sinks": "goes-by-mass",
+       "same": "mixes-up-the-division"
+      }
+     },
+     {
+      "t": "4 grams in 5 cubic centimeters",
+      "g": "floats",
+      "e": {
+       "sinks": "mixes-up-the-division",
+       "same": "mixes-up-the-division"
+      }
+     },
+     {
+      "t": "95 grams in 100 cubic centimeters",
+      "g": "floats",
+      "e": {
+       "sinks": "goes-by-mass",
+       "same": "mixes-up-the-division"
+      }
+     },
+     {
+      "t": "560 grams in 800 cubic centimeters",
+      "g": "floats",
+      "e": {
+       "sinks": "goes-by-mass",
+       "same": "mixes-up-the-division"
+      }
+     },
+     {
+      "t": "18 grams in 24 cubic centimeters",
+      "g": "floats",
+      "e": {
+       "sinks": "mixes-up-the-division",
+       "same": "mixes-up-the-division"
+      }
+     },
+     {
+      "t": "850 grams in 900 cubic centimeters",
+      "g": "floats",
+      "e": {
+       "sinks": "goes-by-mass",
+       "same": "mixes-up-the-division"
+      }
+     },
+     {
+      "t": "12 grams in 10 cubic centimeters",
+      "g": "sinks",
+      "e": {
+       "floats": "goes-by-mass",
+       "same": "mixes-up-the-division"
+      }
+     },
+     {
+      "t": "54 grams in 20 cubic centimeters",
+      "g": "sinks",
+      "e": {
+       "floats": "goes-by-volume",
+       "same": "mixes-up-the-division"
+      }
+     },
+     {
+      "t": "400 grams in 300 cubic centimeters",
+      "g": "sinks",
+      "e": {
+       "floats": "goes-by-volume",
+       "same": "mixes-up-the-division"
+      }
+     },
+     {
+      "t": "80 grams in 72 cubic centimeters",
+      "g": "sinks",
+      "e": {
+       "floats": "goes-by-volume",
+       "same": "mixes-up-the-division"
+      }
+     },
+     {
+      "t": "60 grams in 15 cubic centimeters",
+      "g": "sinks",
+      "e": {
+       "floats": "goes-by-volume",
+       "same": "mixes-up-the-division"
+      }
+     },
+     {
+      "t": "1000 grams in 700 cubic centimeters",
+      "g": "sinks",
+      "e": {
+       "floats": "goes-by-volume",
+       "same": "mixes-up-the-division"
+      }
+     },
+     {
+      "t": "33 grams in 30 cubic centimeters",
+      "g": "sinks",
+      "e": {
+       "floats": "goes-by-mass",
+       "same": "mixes-up-the-division"
+      }
+     },
+     {
+      "t": "210 grams in 200 cubic centimeters",
+      "g": "sinks",
+      "e": {
+       "floats": "goes-by-volume",
+       "same": "mixes-up-the-division"
+      }
+     },
+     {
+      "t": "6 grams in 5 cubic centimeters",
+      "g": "sinks",
+      "e": {
+       "floats": "goes-by-mass",
+       "same": "mixes-up-the-division"
+      }
+     },
+     {
+      "t": "105 grams in 100 cubic centimeters",
+      "g": "sinks",
+      "e": {
+       "floats": "goes-by-volume",
+       "same": "mixes-up-the-division"
+      }
+     },
+     {
+      "t": "27 grams in 10 cubic centimeters",
+      "g": "sinks",
+      "e": {
+       "floats": "goes-by-mass",
+       "same": "mixes-up-the-division"
+      }
+     },
+     {
+      "t": "24 grams in 18 cubic centimeters",
+      "g": "sinks",
+      "e": {
+       "floats": "goes-by-mass",
+       "same": "mixes-up-the-division"
+      }
+     },
+     {
+      "t": "790 grams in 100 cubic centimeters",
+      "g": "sinks",
+      "e": {
+       "floats": "goes-by-volume",
+       "same": "mixes-up-the-division"
+      }
+     },
+     {
+      "t": "8 grams in 8 cubic centimeters",
+      "g": "same",
+      "e": {
+       "floats": "other-guess",
+       "sinks": "goes-by-mass"
+      }
+     },
+     {
+      "t": "25 grams in 25 cubic centimeters",
+      "g": "same",
+      "e": {
+       "floats": "other-guess",
+       "sinks": "goes-by-mass"
+      }
+     },
+     {
+      "t": "60 grams in 60 cubic centimeters",
+      "g": "same",
+      "e": {
+       "floats": "other-guess",
+       "sinks": "goes-by-mass"
+      }
+     },
+     {
+      "t": "150 grams in 150 cubic centimeters",
+      "g": "same",
+      "e": {
+       "floats": "other-guess",
+       "sinks": "goes-by-mass"
+      }
+     },
+     {
+      "t": "400 grams in 400 cubic centimeters",
+      "g": "same",
+      "e": {
+       "floats": "other-guess",
+       "sinks": "goes-by-mass"
+      }
+     },
+     {
+      "t": "37 grams in 37 cubic centimeters",
+      "g": "same",
+      "e": {
+       "floats": "other-guess",
+       "sinks": "goes-by-mass"
+      }
+     },
+     {
+      "t": "12 grams in 12 cubic centimeters",
+      "g": "same",
+      "e": {
+       "floats": "other-guess",
+       "sinks": "goes-by-mass"
+      }
+     },
+     {
+      "t": "95 grams in 95 cubic centimeters",
+      "g": "same",
+      "e": {
+       "floats": "other-guess",
+       "sinks": "goes-by-mass"
+      }
+     },
+     {
+      "t": "210 grams in 210 cubic centimeters",
+      "g": "same",
+      "e": {
+       "floats": "other-guess",
+       "sinks": "goes-by-mass"
+      }
+     },
+     {
+      "t": "1000 grams in 1000 cubic centimeters",
+      "g": "same",
+      "e": {
+       "floats": "other-guess",
+       "sinks": "goes-by-mass"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-material-is-it",
+   "can": "identify",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "mat",
+    "items": [
+     {
+      "id": "m0",
+      "show": "Grams in one cubic centimeter: wax 0.9, aluminum 2.7, iron 7.9. A solid lump has 9 grams and takes up 10 cubic centimeters.",
+      "a": "Wax",
+      "no": {
+       "Aluminum": "goes-by-mass",
+       "Iron": "goes-by-mass"
+      }
+     },
+     {
+      "id": "m1",
+      "show": "Grams in one cubic centimeter: aluminum 2.7, iron 7.9, copper 8.9. A solid lump has 445 grams and takes up 50 cubic centimeters.",
+      "a": "Copper",
+      "no": {
+       "Aluminum": "goes-by-volume",
+       "Iron": "goes-by-volume"
+      }
+     },
+     {
+      "id": "m2",
+      "show": "Grams in one cubic centimeter: iron 7.9, silver 10.5, gold 19.3. A solid lump has 1050 grams and takes up 100 cubic centimeters.",
+      "a": "Silver",
+      "no": {
+       "Iron": "goes-by-volume",
+       "Gold": "goes-by-mass"
+      }
+     },
+     {
+      "id": "m3",
+      "show": "Grams in one cubic centimeter: aluminum 2.7, copper 8.9, gold 19.3. A solid lump has 108 grams and takes up 40 cubic centimeters.",
+      "a": "Aluminum",
+      "no": {
+       "Copper": "goes-by-mass",
+       "Gold": "goes-by-mass"
+      }
+     },
+     {
+      "id": "m4",
+      "show": "Grams in one cubic centimeter: copper 8.9, silver 10.5, gold 19.3. A solid lump has 579 grams and takes up 30 cubic centimeters.",
+      "a": "Gold",
+      "no": {
+       "Copper": "goes-by-volume",
+       "Silver": "goes-by-volume"
+      }
+     },
+     {
+      "id": "m5",
+      "show": "Grams in one cubic centimeter: wax 0.9, aluminum 2.7, iron 7.9. A solid lump has 158 grams and takes up 20 cubic centimeters.",
+      "a": "Iron",
+      "no": {
+       "Wax": "goes-by-volume",
+       "Aluminum": "goes-by-volume"
+      }
+     },
+     {
+      "id": "m6",
+      "show": "Grams in one cubic centimeter: aluminum 2.7, iron 7.9, copper 8.9. A solid lump has 158 grams and takes up 20 cubic centimeters.",
+      "a": "Iron",
+      "no": {
+       "Aluminum": "goes-by-volume",
+       "Copper": "goes-by-mass"
+      }
+     },
+     {
+      "id": "m7",
+      "show": "Grams in one cubic centimeter: iron 7.9, silver 10.5, gold 19.3. A solid lump has 79 grams and takes up 10 cubic centimeters.",
+      "a": "Iron",
+      "no": {
+       "Silver": "goes-by-mass",
+       "Gold": "goes-by-mass"
+      }
+     },
+     {
+      "id": "m8",
+      "show": "Grams in one cubic centimeter: aluminum 2.7, copper 8.9, gold 19.3. A solid lump has 965 grams and takes up 50 cubic centimeters.",
+      "a": "Gold",
+      "no": {
+       "Aluminum": "goes-by-volume",
+       "Copper": "goes-by-volume"
+      }
+     },
+     {
+      "id": "m9",
+      "show": "Grams in one cubic centimeter: copper 8.9, silver 10.5, gold 19.3. A solid lump has 1050 grams and takes up 100 cubic centimeters.",
+      "a": "Silver",
+      "no": {
+       "Copper": "goes-by-volume",
+       "Gold": "goes-by-mass"
+      }
+     },
+     {
+      "id": "m10",
+      "show": "Grams in one cubic centimeter: wax 0.9, aluminum 2.7, iron 7.9. A solid lump has 108 grams and takes up 40 cubic centimeters.",
+      "a": "Aluminum",
+      "no": {
+       "Wax": "goes-by-volume",
+       "Iron": "goes-by-mass"
+      }
+     },
+     {
+      "id": "m11",
+      "show": "Grams in one cubic centimeter: aluminum 2.7, iron 7.9, copper 8.9. A solid lump has 81 grams and takes up 30 cubic centimeters.",
+      "a": "Aluminum",
+      "no": {
+       "Iron": "goes-by-mass",
+       "Copper": "goes-by-mass"
+      }
+     },
+     {
+      "id": "m12",
+      "show": "Grams in one cubic centimeter: iron 7.9, silver 10.5, gold 19.3. A solid lump has 579 grams and takes up 30 cubic centimeters.",
+      "a": "Gold",
+      "no": {
+       "Iron": "goes-by-volume",
+       "Silver": "goes-by-volume"
+      }
+     },
+     {
+      "id": "m13",
+      "show": "Grams in one cubic centimeter: aluminum 2.7, copper 8.9, gold 19.3. A solid lump has 178 grams and takes up 20 cubic centimeters.",
+      "a": "Copper",
+      "no": {
+       "Aluminum": "goes-by-volume",
+       "Gold": "goes-by-mass"
+      }
+     },
+     {
+      "id": "m14",
+      "show": "Grams in one cubic centimeter: copper 8.9, silver 10.5, gold 19.3. A solid lump has 89 grams and takes up 10 cubic centimeters.",
+      "a": "Copper",
+      "no": {
+       "Silver": "goes-by-mass",
+       "Gold": "goes-by-mass"
+      }
+     },
+     {
+      "id": "m15",
+      "show": "Grams in one cubic centimeter: wax 0.9, aluminum 2.7, iron 7.9. A solid lump has 45 grams and takes up 50 cubic centimeters.",
+      "a": "Wax",
+      "no": {
+       "Aluminum": "goes-by-mass",
+       "Iron": "goes-by-mass"
+      }
+     },
+     {
+      "id": "m16",
+      "show": "Grams in one cubic centimeter: aluminum 2.7, iron 7.9, copper 8.9. A solid lump has 890 grams and takes up 100 cubic centimeters.",
+      "a": "Copper",
+      "no": {
+       "Aluminum": "goes-by-volume",
+       "Iron": "goes-by-volume"
+      }
+     },
+     {
+      "id": "m17",
+      "show": "Grams in one cubic centimeter: iron 7.9, silver 10.5, gold 19.3. A solid lump has 420 grams and takes up 40 cubic centimeters.",
+      "a": "Silver",
+      "no": {
+       "Iron": "goes-by-volume",
+       "Gold": "goes-by-mass"
+      }
+     },
+     {
+      "id": "m21",
+      "show": "Grams in one cubic centimeter: aluminum 2.7, iron 7.9, copper 8.9. A solid lump has 79 grams and takes up 10 cubic centimeters.",
+      "a": "Iron",
+      "no": {
+       "Aluminum": "goes-by-volume",
+       "Copper": "goes-by-mass"
+      }
+     },
+     {
+      "id": "m22",
+      "show": "Grams in one cubic centimeter: iron 7.9, silver 10.5, gold 19.3. A solid lump has 395 grams and takes up 50 cubic centimeters.",
+      "a": "Iron",
+      "no": {
+       "Silver": "goes-by-mass",
+       "Gold": "goes-by-mass"
+      }
+     },
+     {
+      "id": "m23",
+      "show": "Grams in one cubic centimeter: aluminum 2.7, copper 8.9, gold 19.3. A solid lump has 1930 grams and takes up 100 cubic centimeters.",
+      "a": "Gold",
+      "no": {
+       "Aluminum": "goes-by-volume",
+       "Copper": "goes-by-volume"
+      }
+     },
+     {
+      "id": "m27",
+      "show": "Grams in one cubic centimeter: iron 7.9, silver 10.5, gold 19.3. A solid lump has 386 grams and takes up 20 cubic centimeters.",
+      "a": "Gold",
+      "no": {
+       "Iron": "goes-by-volume",
+       "Silver": "goes-by-volume"
+      }
+     },
+     {
+      "id": "m28",
+      "show": "Grams in one cubic centimeter: aluminum 2.7, copper 8.9, gold 19.3. A solid lump has 89 grams and takes up 10 cubic centimeters.",
+      "a": "Copper",
+      "no": {
+       "Aluminum": "goes-by-volume",
+       "Gold": "goes-by-mass"
+      }
+     },
+     {
+      "id": "m29",
+      "show": "Grams in one cubic centimeter: copper 8.9, silver 10.5, gold 19.3. A solid lump has 445 grams and takes up 50 cubic centimeters.",
+      "a": "Copper",
+      "no": {
+       "Silver": "goes-by-mass",
+       "Gold": "goes-by-mass"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "packed-or-heavy",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "pck",
+    "items": [
+     {
+      "id": "bread",
+      "show": "You press a slice of soft bread into a small tight ball. No crumb is lost.",
+      "a": "It is higher.",
+      "no": {
+       "It is lower.": "mixes-up-the-division",
+       "It is the same.": "pressing-adds-mass"
+      }
+     },
+     {
+      "id": "bread2",
+      "show": "A slice of bread weighs 30 grams. You press it into a tight ball.",
+      "a": "30 grams",
+      "no": {
+       "60 grams": "pressing-adds-mass",
+       "10 grams": "pressing-adds-mass"
+      }
+     },
+     {
+      "id": "snow",
+      "show": "A bucket is full of loose snow. You press it down, and it fills only half the bucket.",
+      "a": "The mass",
+      "no": {
+       "The volume": "goes-by-volume",
+       "The density": "mixes-up-the-division"
+      }
+     },
+     {
+      "id": "oil",
+      "show": "Cooking oil flows more slowly than water. It floats on top of water.",
+      "a": "Water",
+      "no": {
+       "Oil, as it is thicker": "thick-is-dense",
+       "Neither one of them": "other-guess"
+      }
+     },
+     {
+      "id": "tower",
+      "show": "In a clear cup, honey lies at the bottom, water in the middle, oil on top.",
+      "a": "Honey, water, oil",
+      "no": {
+       "Oil, water, honey": "mixes-up-the-division",
+       "Honey, oil, water": "thick-is-dense"
+      }
+     },
+     {
+      "id": "grape",
+      "show": "A grape sinks through oil and water and comes to rest on the honey.",
+      "a": "Between water and honey",
+      "no": {
+       "Between oil and water": "mixes-up-the-division",
+       "Above that of the honey": "mixes-up-the-division"
+      }
+     },
+     {
+      "id": "half",
+      "show": "A bar of soap has a density of 1.1. You cut it in two equal pieces.",
+      "a": "1.1",
+      "no": {
+       "0.55": "cutting-changes-density",
+       "2.2": "cutting-changes-density"
+      }
+     },
+     {
+      "id": "atoms",
+      "show": "Gold atoms are much heavier than aluminum atoms. In both metals the atoms sit close together.",
+      "a": "Mostly as its atoms are heavier",
+      "no": {
+       "Only as they are packed far closer": "only-packing",
+       "Because gold is worth much more money": "other-guess",
+       "Gold is yellow": "other-guess"
+      }
+     },
+     {
+      "id": "rise",
+      "show": "The water in a measuring cup stands at 200 milliliters. You lower a stone in, and it stands at 250.",
+      "a": "The volume: 50 milliliters",
+      "no": {
+       "The mass of the stone: 50 grams": "water-level-is-mass",
+       "The density of the stone: 250": "water-level-is-mass",
+       "The mass: 250 grams": "other-guess"
+      }
+     },
+     {
+      "id": "stone",
+      "show": "A stone weighs 130 grams. It makes the water rise by 50 milliliters.",
+      "a": "2.6 grams in each cm³",
+      "no": {
+       "80 grams in each cm³": "mixes-up-the-division",
+       "180 grams in each cm³": "mixes-up-the-division"
+      }
+     },
+     {
+      "id": "ring",
+      "show": "A ring looks like gold. Its density is 8.5. Gold has 19.3.",
+      "a": "It is not pure gold.",
+      "no": {
+       "It is gold, but a small piece.": "cutting-changes-density",
+       "It is gold, as it shines like gold.": "other-guess",
+       "It is pure gold.": "other-guess"
+      }
+     },
+     {
+      "id": "feather",
+      "show": "A sack of feathers and a stone both weigh 2 kilograms.",
+      "a": "The stone",
+      "no": {
+       "The sack, as it is bigger": "goes-by-volume",
+       "Neither, both weigh 2 kilograms": "goes-by-mass"
+      }
+     },
+     {
+      "id": "air",
+      "show": "A foam block is full of tiny air bubbles. You melt it down, and all the air gets out.",
+      "a": "It is smaller and denser.",
+      "no": {
+       "It is smaller and less dense.": "mixes-up-the-division",
+       "It is just as big and lighter.": "goes-by-volume",
+       "It is lighter in mass.": "other-guess"
+      }
+     },
+     {
+      "id": "warm",
+      "show": "Warm air takes up more room than the same air when it was cold.",
+      "a": "It rises.",
+      "no": {
+       "It sinks.": "mixes-up-the-division",
+       "It gets heavier.": "pressing-adds-mass"
+      }
+     },
+     {
+      "id": "box",
+      "show": "Box A is packed with 20 equal balls. Box B, just as big, holds 35 balls of the same kind.",
+      "a": "Box B",
+      "no": {
+       "Box A": "other-guess",
+       "The same": "goes-by-volume"
+      }
+     },
+     {
+      "id": "cubes",
+      "show": "Two cubes are equally big. One has 80 grams, the other has 240 grams.",
+      "a": "The second one is three times as dense.",
+      "no": {
+       "Both have the same density.": "goes-by-volume",
+       "The first one is denser.": "mixes-up-the-division"
+      }
+     },
+     {
+      "id": "lumps",
+      "show": "Lump A and lump B both have 100 grams. A takes up 50 cubic centimeters, B takes up 20.",
+      "a": "Lump B, with the same mass in less room",
+      "no": {
+       "Lump A, since it is bigger": "goes-by-volume",
+       "Neither, both have 100 grams": "goes-by-mass"
+      }
+     },
+     {
+      "id": "log",
+      "show": "A huge log floats on a lake. A small pebble sinks.",
+      "a": "The log is less dense than water, the pebble denser.",
+      "no": {
+       "The log has less mass than the pebble.": "goes-by-mass",
+       "Big things float and small ones sink.": "goes-by-volume"
+      }
+     },
+     {
+      "id": "ice",
+      "show": "A block of ice floats. Most of it is under the water, and a little is above.",
+      "a": "Ice is a little less dense than water.",
+      "no": {
+       "Ice is much denser than water.": "mixes-up-the-division",
+       "Ice has hardly any mass.": "goes-by-mass"
+      }
+     },
+     {
+      "id": "sand",
+      "show": "A jar of dry sand is shaken. The sand settles and takes up less room.",
+      "a": "It is denser, with the same mass as before.",
+      "no": {
+       "It is heavier than it was before.": "pressing-adds-mass",
+       "It is less dense than before.": "mixes-up-the-division"
+      }
+     },
+     {
+      "id": "layers",
+      "show": "Two liquids lie in layers. The blue one is below, the yellow one above.",
+      "a": "The blue one is denser than the yellow one.",
+      "no": {
+       "The blue one must be thicker.": "thick-is-dense",
+       "The yellow one has more mass.": "goes-by-mass"
+      }
+     },
+     {
+      "id": "bowl",
+      "show": "A solid steel ball sinks. A steel bowl with the same mass floats.",
+      "a": "It counts together with the air inside it.",
+      "no": {
+       "It has less mass than the ball.": "goes-by-mass",
+       "Its steel is less dense.": "cutting-changes-density"
+      }
+     },
+     {
+      "id": "potato",
+      "show": "A potato weighs 99 grams. It makes the water rise by 90 milliliters.",
+      "a": "It is a little denser than water, so it sinks.",
+      "no": {
+       "It is less dense than water, so it floats.": "mixes-up-the-division",
+       "It has a mass of 90 grams.": "water-level-is-mass"
+      }
+     },
+     {
+      "id": "balls",
+      "show": "Two equal boxes hold 100 balls each, packed alike. One has steel balls, one has glass balls of the same size.",
+      "a": "The steel one, as each ball has more mass",
+      "no": {
+       "Neither, both are packed alike": "only-packing",
+       "The glass one, as glass is hard": "other-guess"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "squash-it",
+   "can": "squash",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "stuff": "a slice of soft white bread",
+      "short": "the slice"
+     },
+     {
+      "stuff": "two sheets of paper towel, loosely crumpled",
+      "short": "the crumpled paper"
+     },
+     {
+      "stuff": "a big handful of clean cotton wool",
+      "short": "the cotton wool"
+     }
+    ]
+   },
+   "materials": "{stuff} | a kitchen scale that shows grams | a ruler | a plastic measuring cup or a small box",
+   "setup": "let {short} lie loose; measure how much room it takes: length, width and height with the ruler, or how full the cup is | weigh it | write both down",
+   "ask": "say: now make it denser. nothing may be added or taken away | your child presses it together as small as it will go | measure the room again; ask before you weigh: heavier, lighter or the same? | usual result: far less room, the same grams | ask: what went out? | answer: mostly air | ask: how many times as dense is it about? if it takes a third of the room, it is three times as dense | can you make it less dense again?",
+   "watch": [
+    {
+     "see": "says the same material in less room",
+     "means": "has the idea of packed",
+     "next": "ask: what else can be pressed? what cannot: water? a stone?"
+    },
+    {
+     "see": "expects it to be heavier",
+     "means": "it feels firmer and heavier in the hand",
+     "next": "weigh it once more, loose and pressed"
+    },
+    {
+     "see": "it springs back",
+     "means": "air gets in again",
+     "next": "hold it pressed in the cup with a spoon while you read the size"
+    },
+    {
+     "see": "the scale shows a gram less",
+     "means": "a crumb or bit has fallen off",
+     "next": "look for it and put it on the scale too"
+    }
+   ],
+   "safety": "nobody eats the test bread | wash hands | small bits of stuffing or paper: choking risk for a child under 3 or one who mouths things; count them before and after"
+  },
+  {
+   "id": "density-of-a-stone",
+   "can": "measure",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a smooth stone as big as an egg",
+      "r": "about 2.5 to 3 for many stones"
+     },
+     {
+      "thing": "a handful of large steel screws or bolts, picked by you, with blunt ends",
+      "r": "nearly 8"
+     },
+     {
+      "thing": "a raw potato",
+      "r": "a little over 1, about 1.1"
+     }
+    ]
+   },
+   "materials": "{thing}, clean | a kitchen scale | a clear plastic measuring cup with marks for milliliters | cool water | paper and pencil",
+   "setup": "weigh it dry and write down the grams | fill the cup to an easy mark, high enough to cover {thing}; write it down",
+   "ask": "ask before: will it be more or less than 1 gram for each cubic centimeter? how do you know? | your child lowers it in gently and reads the new mark with eyes level | take the first mark from the second: that is its room; 1 milliliter is 1 cubic centimeter | divide grams by milliliters | usual result: {r} | do it twice; do the numbers agree? | ask: why do we not just use a ruler?",
+   "watch": [
+    {
+     "see": "gets about the usual number",
+     "means": "can measure both and divide",
+     "next": "ask: what would half of it have? test a smaller one"
+    },
+    {
+     "see": "gets a very odd number",
+     "means": "one reading was off, or the marks are coarse",
+     "next": "use two or three of them together; the error gets smaller"
+    },
+    {
+     "see": "divides the wrong way round",
+     "means": "both numbers look alike",
+     "next": "ask: do you want grams for one, or room for one?"
+    },
+    {
+     "see": "water splashes out",
+     "means": "then the rise is too small",
+     "next": "start again and lower it slowly with a spoon"
+    }
+   ],
+   "safety": "stay beside your child at the water; empty every tub, bowl and cup at once after | never leave the water standing alone: a small child can drown even in a little water | wipe the wet floor | plastic cup, not glass | stones not from near old painted walls, busy roads or places cats and dogs use; wash hands | stones, screws and bits: choking risk for a child under 3 or one who mouths things; count them before and after"
+  },
+  {
+   "id": "liquid-tower",
+   "can": "layers",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "probe": "a whole grape",
+      "r": "it sinks through oil and water and rests on the syrup"
+     },
+     {
+      "probe": "a small piece of a plastic bottle cap, the hard kind from a milk jug",
+      "r": "it sinks in the oil or hangs at its lower edge, and floats on the water"
+     },
+     {
+      "probe": "a piece of dry pasta",
+      "r": "it sinks through oil and water; in the syrup it stops or sinks very slowly"
+     }
+    ]
+   },
+   "materials": "a tall clear plastic cup | syrup or honey | water with a drop of food coloring | cooking oil | {probe} | a spoon",
+   "setup": "your child pours slowly, one after the other, down the back of the spoon: syrup, then water, then oil",
+   "ask": "ask before each one: where will it settle, on top, in the middle or below? | wait two minutes | usual result: syrup or honey at the bottom, water in the middle, oil on top | ask: which one is the densest? is it because it is thick? | hint: oil flows more slowly than water and still lies on top | now drop in {probe}: where will it stop? | usual result: {r} | ask: so between which two is its density?",
+   "watch": [
+    {
+     "see": "reads the density of the solid from the place where it stops",
+     "means": "uses the tower as a measuring tool",
+     "next": "ask: what would hang between water and oil?"
+    },
+    {
+     "see": "says honey is at the bottom because it is thick",
+     "means": "thick and dense go together here",
+     "next": "point at oil and water: which one is thicker?"
+    },
+    {
+     "see": "syrup and water mix",
+     "means": "they do when poured fast or stirred",
+     "next": "pour the next one along the wall, very slowly"
+    },
+    {
+     "see": "the thing floats although it should sink",
+     "means": "air bubbles cling to it",
+     "next": "push it under once with the spoon"
+    }
+   ],
+   "safety": "stay beside your child at the water; empty every tub, bowl and cup at once after | never leave the water standing alone: a small child can drown even in a little water | wipe the wet floor | nobody tastes or drinks a test | plastic cup, not glass; oil on the floor is slippery: wipe it up with paper towel, then soap | after: the grown-up pours the oil into an old plastic bottle, shuts it, trash, not down the drain; oily paper into a zip bag filled with water, kept shut | grapes, caps and pasta: choking risk for a child under 3 or one who mouths things; count them before and after | no honey for a baby under one year"
+  }
+ ],
+ "left_out": {
+  "floating and ships": "in density-intro and floating-and-sinking",
+  "salt water": "in density-intro"
+ },
+ "sources": [
+  "https://gchem.cm.utexas.edu/data/densities.php/1000",
+  "https://waps.cfa.harvard.edu/mosart/misconceptions.php (summary only)",
+  "https://idahopotato.com/dr-potato/idaho-potatoes-and-specific-gravity (opened by an earlier research step for density-intro)"
+ ]
+}

@@ -33,61 +33,82 @@ status: validated
 # Three-Digit Subtraction
 
 ## Core Idea
-Subtracting three-digit numbers extends borrowing to three columns: subtract ones (borrow from tens if needed), subtract tens (borrow from hundreds if needed), then subtract hundreds. Some problems require borrowing across a zero — for example, 400 − 163 requires borrowing from the hundreds when the tens digit is zero. Checking answers by adding (result + subtrahend = minuend) reinforces the addition-subtraction relationship.
+You take away place by place: ones, tens, hundreds. If there are too few, open one of the next larger place: a ten gives ten ones, a hundred gives ten tens. In 400 − 163 there are no tens to open, so open a hundred first, then one of its tens, and 9 tens stay. Check with plus: 237 + 163 = 400.
 
 ## How It's Best Learned
-Spend extra time on the 'borrowing across zero' case using base-ten blocks. Have students use addition to check every subtraction answer. Estimation before computing ('about 240') helps catch large errors.
+1. Count down together past a full hundred: 430, 420, 410, 400, 390. Ask, "Which digits changed at once? Why?"
+2. Write 403 − 168 and ask, "Are there enough ones? Are there tens to open?"
+3. Your child opens a hundred: 3 hundreds and 10 tens. Then your child opens one of those tens: 9 tens and 13 ones. Now take away, and 235 is left.
+4. Check with plus: 235 + 168 = 403.
+5. Hide the start: ⬚ − 163 = 237. Ask, "What was there before?" Put both together: 400.
+
+If your child is stuck, draw 4 squares. Change one into ten lines and one line into ten dots.
 
 ## Common Misconceptions
-- Subtracting the smaller digit from the larger regardless of which is on top.
-- Errors when borrowing across a zero in the tens place (e.g., in 400 − 163, forgetting that borrowing from the hundreds gives the tens 9, not 10).
-- Not reducing the column borrowed from.
+- Your child takes the small digit from the large one, so 403 − 168 becomes 365. Check with plus: 365 + 168 = 533, not 403.
+- Your child leaves 10 tens after one ten was opened, so 403 − 168 becomes 245. Ask, "Where did the ten for the ones come from?"
+- Your child opens a hundred and does not cross it out, and gets 335. Ask, "How many squares are left?"
+- Your child takes away again when the start is hidden, as in ⬚ − 163 = 237. Ask, "Is the start more or less than 237?"
 
 ## Questions
 
 ```yaml
-- question: "In solving 300 − 154, after borrowing from the hundreds because the tens digit is 0, what value should appear in the tens column before performing the tens subtraction?"
+- question: "You work out 300 − 154. A hundred was opened into ten tens, and one of these tens was opened for the ones. How many tens are there now?"
   type: multiple-choice
   options:
-    - "10 — borrowing one hundred gives ten tens, and the tens column now holds 10"
-    - "9 — after giving one of those tens to the ones column, the tens column holds 9"
-    - "0 — the tens column started at 0 and nothing changed"
-    - "1 — because exactly one ten was borrowed from the hundreds"
-  answer: 1
-  explanation: "Borrowing across a zero requires two steps. First, borrow from the hundreds: the hundreds drop by 1 and the tens gain 10. Second, borrow one of those tens for the ones column: the tens drop from 10 to 9, and the ones gain 10. The tens column ends up with 9, not 10. Students who skip the second step and leave 10 in the tens column get the wrong answer in the tens subtraction."
+    - "10, as many as a hundred gives"
+    - "0, because 300 has no tens at all"
+    - "1, because one ten was opened just now"
+    - "9, since one of the ten was opened"
+  answer: 3
+  explanation: "A hundred gives 10 tens. One of them becomes ten ones, so 9 stay. The answer is 146."
 
-- question: "How can you verify that 783 − 248 = 535 is correct without redoing the subtraction?"
+- question: "How can you prove that 783 − 248 = 535 is right without taking away again?"
   type: multiple-choice
   options:
-    - "Check that each digit in 535 is smaller than the corresponding digit in 783"
-    - "Add 535 + 248 and confirm the result equals 783"
-    - "Subtract 535 − 248 and check that the result is 0"
-    - "Round both numbers to the nearest hundred and compare"
+    - "See whether each digit of 535 is smaller than in 783"
+    - "Add 535 and 248, which must make 783"
+    - "Take 248 away from 535, which must make 0"
+    - "Round both numbers to hundreds and compare them"
   answer: 1
-  explanation: "Subtraction and addition are inverse operations — subtracting a number and then adding it back should return you to the original. So result + subtrahend = minuend is always true for a correct subtraction. Adding 535 + 248 = 783 confirms the answer. This strategy works for numbers of any size and reinforces the relationship between the two operations."
+  explanation: "Put back what was taken away, and you have the first number again: 535 + 248 = 783."
 
-- question: "When solving a problem like 400 − 163, you can borrow directly from the tens column to handle the ones column because borrowing is always done from the column immediately to the left."
+- question: "In 400 − 163 you can open a ten at once to get more ones."
   type: true-false
   answer: false
-  explanation: "When the tens digit is 0, there is nothing to borrow from the tens column. You must first borrow from the hundreds: hundreds decrease by 1 and tens gain 10. Then borrow one of those tens for the ones column, leaving the tens with 9. Blindly going to the adjacent column without checking whether it has anything to lend is the most common source of error in three-digit subtraction."
+  explanation: "There are 0 tens. Open a hundred first, which gives ten tens. Then open one of these for the ones, so 9 tens stay. The answer is 237."
 
-- question: "Adding your subtraction answer back to the number you subtracted should always equal the original starting number — this is a reliable check for any subtraction."
+- question: "The answer and what was taken away must always make the first number together."
   type: true-false
   answer: true
-  explanation: "Correct. If you computed A − B = C, then C + B must equal A. This is the inverse relationship between subtraction and addition. It works for any numbers regardless of size, and it catches almost all arithmetic errors including regrouping mistakes and column mix-ups. The check is most valuable precisely for the problems where errors are most likely — those involving borrowing."
+  explanation: "You put back what was taken away. For 400 − 163 = 237 the check is 237 + 163 = 400. If it does not fit, there is a slip."
 
-- question: "Why does the tens digit become 9 (not 10) after borrowing across a zero in a problem like 500 − 247?"
+- question: "You work out 500 − 247 in columns. Why are there 9 tens at the end, and not 10?"
   type: short-answer
-  answer: "When you borrow from the hundreds, the tens column temporarily receives 10. But then you must immediately borrow one of those tens for the ones column. That removes one ten from the tens, leaving 10 − 1 = 9. Students who forget this second step write 10 in the tens column and then subtract incorrectly."
-  explanation: "The two-step nature of borrowing across a zero is what makes it the trickiest case in three-digit subtraction. Step 1: borrow from hundreds (tens gets 10). Step 2: borrow from tens for ones (tens goes from 10 to 9, ones get 10). Writing it out explicitly — showing the tens as 9 after both steps — prevents the most common error."
+  answer: "There are no tens, so you open a hundred, and that gives ten tens. Then you open one of these tens for the ones. So 9 tens stay."
+  explanation: "If you forget the second step and keep 10 tens, your answer is ten too large: 263, not 253."
 ```
 
 ## Explainer
 
-Three-digit subtraction builds directly on what you already know about subtracting two-digit numbers. You start at the ones column, move to the tens, and finish with the hundreds — and whenever a column's top digit is smaller than the bottom digit, you **borrow** (also called **regrouping**) from the column to the left. The new piece is simply that you now have three columns instead of two.
+To take away three-digit numbers, you go place by place: ones, then tens, then hundreds. If a place has too few, open one of the next larger place.
 
-The ordinary case — no borrowing needed — is straightforward. For 785 − 342, subtract each column: 5 − 2 = 3, 8 − 4 = 4, 7 − 3 = 4, giving 443. One-column borrowing works just like you practiced with two-digit numbers: if you can't subtract ones, borrow a ten from the tens place, making the ones digit 10 bigger and the tens digit 1 smaller. Then move left and finish the subtraction.
+Here is an example: 400 − 163.
 
-The genuinely new challenge in three-digit subtraction is **borrowing across a zero**. Consider 400 − 163. You need to subtract 3 from 0, so you want to borrow from the tens place — but the tens digit is also 0. There's nothing to borrow there. You have to go all the way to the hundreds first: borrow one hundred from the 4, making the hundreds 3 and giving 10 tens to the tens place. Now borrow one of those tens for the ones place: the tens digit drops from 10 to 9, and the ones become 10. Now you can subtract: 10 − 3 = 7, 9 − 6 = 3, 3 − 1 = 2, giving 237.
+You cannot take 3 from 0. There are no tens to open. So open a hundred first. Now you have 3 hundreds and 10 tens.
 
-The most reliable way to check any subtraction is to add your answer back to the number you subtracted: 237 + 163 should equal 400. If it does, your subtraction was correct. This inverse relationship — subtraction undone by addition — is one of the most useful checking strategies in arithmetic, and it works for numbers of any size.
+Then open one of those tens. Now you have 9 tens and 10 ones.
+
+Ones: 10 − 3 = 7.
+
+Tens: 9 − 6 = 3.
+
+Hundreds: 3 − 1 = 2.
+
+The answer is 237.
+
+Check with plus: 237 + 163 = 400.
+
+Plus also helps when the start is hidden: ⬚ − 163 = 237. What is left and what went away were together before. So put them together. The start was 400.
+
+Counting down shows the 9 tens too. Count 402, 401, 400, 399. After 400 comes 399, with 9 tens and 9 ones.

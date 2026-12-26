@@ -1,0 +1,965 @@
+{
+ "topic": "commonly-confused-words",
+ "understand": {
+  "sound": "some words sound alike or nearly alike and are written in different ways: there, their, they're; to, too, two",
+  "long": "test one: say the long form: it is, you are, they are, who is; if it fits, write it's, you're, they're, who's",
+  "job": "test two: ask what the word does: then tells when, than compares; affect is mostly something one does, effect mostly a thing",
+  "checker": "a spell-checker may let these pass, since each is a real word",
+  "all": "grown-up writers mix them too when they hurry; so look for them at the end"
+ },
+ "can": {
+  "there": {
+   "claim": "recognize",
+   "does": "chooses there, their or they're by its job"
+  },
+  "pairs": {
+   "claim": "recognize",
+   "does": "chooses between two look-alikes by the sense"
+  },
+  "trick": {
+   "claim": "produce",
+   "does": "makes up a memory trick for a pair and tests it"
+  },
+  "hunt": {
+   "claim": "transfer",
+   "does": "finds what the spell-checker missed"
+  }
+ },
+ "errors": {
+  "long-form-missed": {
+   "looks": "does not see that they are is meant",
+   "suggests": "they sound the same",
+   "next": "say they are in that place: does it work?"
+  },
+  "long-form-that-does-not-fit": {
+   "looks": "writes they're where they are does not fit",
+   "suggests": "may go by the sound, for all three sound the same",
+   "next": "say they are in that place: does it work?"
+  },
+  "place-or-owner": {
+   "looks": "mixes up there and their",
+   "suggests": "they sound the same",
+   "next": "ask: whose is it? if there is an answer, their; here and there share four letters"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "mixes-up-near-ones": {
+   "looks": "takes the one that looks or sounds nearly the same",
+   "suggests": "may know the pair, but not yet which is which",
+   "next": "say both in a sentence and ask what changes"
+  }
+ },
+ "tasks": [
+  {
+   "id": "there-their-they-are",
+   "can": "there",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "there",
+    "groups": {
+     "h": "there",
+     "r": "their",
+     "a": "they're"
+    },
+    "items": [
+     {
+      "t": "___ is a frog in the sink.",
+      "g": "h",
+      "e": {
+       "r": "place-or-owner",
+       "a": "long-form-that-does-not-fit"
+      }
+     },
+     {
+      "t": "Put the box over ___.",
+      "g": "h",
+      "e": {
+       "r": "place-or-owner",
+       "a": "long-form-that-does-not-fit"
+      }
+     },
+     {
+      "t": "We have never been ___ before.",
+      "g": "h",
+      "e": {
+       "r": "place-or-owner",
+       "a": "long-form-that-does-not-fit"
+      }
+     },
+     {
+      "t": "Are ___ any plums left?",
+      "g": "h",
+      "e": {
+       "r": "place-or-owner",
+       "a": "long-form-that-does-not-fit"
+      }
+     },
+     {
+      "t": "Is anybody ___?",
+      "g": "h",
+      "e": {
+       "r": "place-or-owner",
+       "a": "long-form-that-does-not-fit"
+      }
+     },
+     {
+      "t": "I can see it ___, behind the shed.",
+      "g": "h",
+      "e": {
+       "r": "place-or-owner",
+       "a": "long-form-that-does-not-fit"
+      }
+     },
+     {
+      "t": "___ were nine of us.",
+      "g": "h",
+      "e": {
+       "r": "place-or-owner",
+       "a": "long-form-that-does-not-fit"
+      }
+     },
+     {
+      "t": "Stay ___ and wait.",
+      "g": "h",
+      "e": {
+       "r": "place-or-owner",
+       "a": "long-form-that-does-not-fit"
+      }
+     },
+     {
+      "t": "Look, ___ goes our bus!",
+      "g": "h",
+      "e": {
+       "r": "place-or-owner",
+       "a": "long-form-that-does-not-fit"
+      }
+     },
+     {
+      "t": "Once ___ was a king with a goat.",
+      "g": "h",
+      "e": {
+       "r": "place-or-owner",
+       "a": "long-form-that-does-not-fit"
+      }
+     },
+     {
+      "t": "I think ___ is a mistake here.",
+      "g": "h",
+      "e": {
+       "r": "place-or-owner",
+       "a": "long-form-that-does-not-fit"
+      }
+     },
+     {
+      "t": "The lake is cold, but we swim ___.",
+      "g": "h",
+      "e": {
+       "r": "place-or-owner",
+       "a": "long-form-that-does-not-fit"
+      }
+     },
+     {
+      "t": "Who put this ___?",
+      "g": "h",
+      "e": {
+       "r": "place-or-owner",
+       "a": "long-form-that-does-not-fit"
+      }
+     },
+     {
+      "t": "Tomorrow ___ will be cake.",
+      "g": "h",
+      "e": {
+       "r": "place-or-owner",
+       "a": "long-form-that-does-not-fit"
+      }
+     },
+     {
+      "t": "The twins lost ___ ball.",
+      "g": "r",
+      "e": {
+       "h": "place-or-owner",
+       "a": "long-form-that-does-not-fit"
+      }
+     },
+     {
+      "t": "___ house has a red door.",
+      "g": "r",
+      "e": {
+       "h": "place-or-owner",
+       "a": "long-form-that-does-not-fit"
+      }
+     },
+     {
+      "t": "We fed ___ goats last week.",
+      "g": "r",
+      "e": {
+       "h": "place-or-owner",
+       "a": "long-form-that-does-not-fit"
+      }
+     },
+     {
+      "t": "Birds warm ___ eggs.",
+      "g": "r",
+      "e": {
+       "h": "place-or-owner",
+       "a": "long-form-that-does-not-fit"
+      }
+     },
+     {
+      "t": "Somebody left ___ umbrella here.",
+      "g": "r",
+      "e": {
+       "h": "place-or-owner",
+       "a": "long-form-that-does-not-fit"
+      }
+     },
+     {
+      "t": "The players shook ___ heads.",
+      "g": "r",
+      "e": {
+       "h": "place-or-owner",
+       "a": "long-form-that-does-not-fit"
+      }
+     },
+     {
+      "t": "I like ___ music.",
+      "g": "r",
+      "e": {
+       "h": "place-or-owner",
+       "a": "long-form-that-does-not-fit"
+      }
+     },
+     {
+      "t": "Have you met ___ uncle?",
+      "g": "r",
+      "e": {
+       "h": "place-or-owner",
+       "a": "long-form-that-does-not-fit"
+      }
+     },
+     {
+      "t": "The trees drop ___ leaves.",
+      "g": "r",
+      "e": {
+       "h": "place-or-owner",
+       "a": "long-form-that-does-not-fit"
+      }
+     },
+     {
+      "t": "The cooks washed ___ hands.",
+      "g": "r",
+      "e": {
+       "h": "place-or-owner",
+       "a": "long-form-that-does-not-fit"
+      }
+     },
+     {
+      "t": "Alex uses they. This is ___ bag.",
+      "g": "r",
+      "e": {
+       "h": "place-or-owner",
+       "a": "long-form-that-does-not-fit"
+      }
+     },
+     {
+      "t": "___ boat is faster than ours.",
+      "g": "r",
+      "e": {
+       "h": "place-or-owner",
+       "a": "long-form-that-does-not-fit"
+      }
+     },
+     {
+      "t": "My aunts sold ___ car.",
+      "g": "r",
+      "e": {
+       "h": "place-or-owner",
+       "a": "long-form-that-does-not-fit"
+      }
+     },
+     {
+      "t": "The bees guard ___ queen.",
+      "g": "r",
+      "e": {
+       "h": "place-or-owner",
+       "a": "long-form-that-does-not-fit"
+      }
+     },
+     {
+      "t": "___ climbing up the tree!",
+      "g": "a",
+      "e": {
+       "h": "long-form-missed",
+       "r": "long-form-missed"
+      }
+     },
+     {
+      "t": "I hope ___ hungry.",
+      "g": "a",
+      "e": {
+       "h": "long-form-missed",
+       "r": "long-form-missed"
+      }
+     },
+     {
+      "t": "The plums are good, and ___ cheap.",
+      "g": "a",
+      "e": {
+       "h": "long-form-missed",
+       "r": "long-form-missed"
+      }
+     },
+     {
+      "t": "Call the twins when ___ awake.",
+      "g": "a",
+      "e": {
+       "h": "long-form-missed",
+       "r": "long-form-missed"
+      }
+     },
+     {
+      "t": "___ making a raft.",
+      "g": "a",
+      "e": {
+       "h": "long-form-missed",
+       "r": "long-form-missed"
+      }
+     },
+     {
+      "t": "I think ___ right.",
+      "g": "a",
+      "e": {
+       "h": "long-form-missed",
+       "r": "long-form-missed"
+      }
+     },
+     {
+      "t": "My gloves? ___ still wet.",
+      "g": "a",
+      "e": {
+       "h": "long-form-missed",
+       "r": "long-form-missed"
+      }
+     },
+     {
+      "t": "If ___ lost, they will phone.",
+      "g": "a",
+      "e": {
+       "h": "long-form-missed",
+       "r": "long-form-missed"
+      }
+     },
+     {
+      "t": "She says ___ sisters.",
+      "g": "a",
+      "e": {
+       "h": "long-form-missed",
+       "r": "long-form-missed"
+      }
+     },
+     {
+      "t": "___ not my shoes.",
+      "g": "a",
+      "e": {
+       "h": "long-form-missed",
+       "r": "long-form-missed"
+      }
+     },
+     {
+      "t": "Are you sure ___ coming?",
+      "g": "a",
+      "e": {
+       "h": "long-form-missed",
+       "r": "long-form-missed"
+      }
+     },
+     {
+      "t": "___ the best team in town.",
+      "g": "a",
+      "e": {
+       "h": "long-form-missed",
+       "r": "long-form-missed"
+      }
+     },
+     {
+      "t": "We wait because ___ slow.",
+      "g": "a",
+      "e": {
+       "h": "long-form-missed",
+       "r": "long-form-missed"
+      }
+     },
+     {
+      "t": "___ afraid of the goat.",
+      "g": "a",
+      "e": {
+       "h": "long-form-missed",
+       "r": "long-form-missed"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-of-the-two",
+   "can": "pairs",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "pair",
+    "pairs": [
+     {
+      "q": "The cat licked ___ paw.",
+      "a": "its",
+      "near": [
+       "it's"
+      ],
+      "w": "its"
+     },
+     {
+      "q": "The tree has lost ___ leaves.",
+      "a": "its",
+      "near": [
+       "it's"
+      ],
+      "w": "its"
+     },
+     {
+      "q": "The team won ___ first game.",
+      "a": "its",
+      "near": [
+       "it's"
+      ],
+      "w": "its"
+     },
+     {
+      "q": "___ raining again.",
+      "a": "it's",
+      "near": [
+       "its"
+      ],
+      "w": "itis"
+     },
+     {
+      "q": "I think ___ too late now.",
+      "a": "it's",
+      "near": [
+       "its"
+      ],
+      "w": "itis"
+     },
+     {
+      "q": "___ been a long day.",
+      "a": "it's",
+      "near": [
+       "its"
+      ],
+      "w": "ithas"
+     },
+     {
+      "q": "Is this ___ coat?",
+      "a": "your",
+      "near": [
+       "you're"
+      ],
+      "w": "your"
+     },
+     {
+      "q": "Put on ___ boots.",
+      "a": "your",
+      "near": [
+       "you're"
+      ],
+      "w": "your"
+     },
+     {
+      "q": "I like ___ idea.",
+      "a": "your",
+      "near": [
+       "you're"
+      ],
+      "w": "your"
+     },
+     {
+      "q": "I hope ___ hungry.",
+      "a": "you're",
+      "near": [
+       "your"
+      ],
+      "w": "youare"
+     },
+     {
+      "q": "___ standing on my foot.",
+      "a": "you're",
+      "near": [
+       "your"
+      ],
+      "w": "youare"
+     },
+     {
+      "q": "Tell me when ___ ready.",
+      "a": "you're",
+      "near": [
+       "your"
+      ],
+      "w": "youare"
+     },
+     {
+      "q": "We ate, and ___ we slept.",
+      "a": "then",
+      "near": [
+       "than"
+      ],
+      "w": "then"
+     },
+     {
+      "q": "First knock, ___ come in.",
+      "a": "then",
+      "near": [
+       "than"
+      ],
+      "w": "then"
+     },
+     {
+      "q": "Back ___, no bridge was here.",
+      "a": "then",
+      "near": [
+       "than"
+      ],
+      "w": "then"
+     },
+     {
+      "q": "I am taller ___ my aunt.",
+      "a": "than",
+      "near": [
+       "then"
+      ],
+      "w": "than"
+     },
+     {
+      "q": "She has more hats ___ I do.",
+      "a": "than",
+      "near": [
+       "then"
+      ],
+      "w": "than"
+     },
+     {
+      "q": "It is colder ___ yesterday.",
+      "a": "than",
+      "near": [
+       "then"
+      ],
+      "w": "than"
+     },
+     {
+      "q": "Do not ___ your ticket.",
+      "a": "lose",
+      "near": [
+       "loose"
+      ],
+      "w": "lose"
+     },
+     {
+      "q": "Did we ___ the game?",
+      "a": "lose",
+      "near": [
+       "loose"
+      ],
+      "w": "lose"
+     },
+     {
+      "q": "I always ___ my keys.",
+      "a": "lose",
+      "near": [
+       "loose"
+      ],
+      "w": "lose"
+     },
+     {
+      "q": "My tooth is ___.",
+      "a": "loose",
+      "near": [
+       "lose"
+      ],
+      "w": "loose"
+     },
+     {
+      "q": "The goat got ___ in the night.",
+      "a": "loose",
+      "near": [
+       "lose"
+      ],
+      "w": "loose"
+     },
+     {
+      "q": "These pants are too ___.",
+      "a": "loose",
+      "near": [
+       "lose"
+      ],
+      "w": "loose"
+     },
+     {
+      "q": "Does the noise ___ your sleep?",
+      "a": "affect",
+      "near": [
+       "effect"
+      ],
+      "w": "affect"
+     },
+     {
+      "q": "Rain will ___ the game.",
+      "a": "affect",
+      "near": [
+       "effect"
+      ],
+      "w": "affect"
+     },
+     {
+      "q": "Cold can ___ a battery.",
+      "a": "affect",
+      "near": [
+       "effect"
+      ],
+      "w": "affect"
+     },
+     {
+      "q": "The joke had no ___ on him.",
+      "a": "effect",
+      "near": [
+       "affect"
+      ],
+      "w": "effect"
+     },
+     {
+      "q": "What is the ___ of salt on ice?",
+      "a": "effect",
+      "near": [
+       "affect"
+      ],
+      "w": "effect"
+     },
+     {
+      "q": "The paint gives a nice ___.",
+      "a": "effect",
+      "near": [
+       "affect"
+      ],
+      "w": "effect"
+     },
+     {
+      "q": "Please ___ this gift.",
+      "a": "accept",
+      "near": [
+       "except"
+      ],
+      "w": "accept"
+     },
+     {
+      "q": "The club will ___ new members.",
+      "a": "accept",
+      "near": [
+       "except"
+      ],
+      "w": "accept"
+     },
+     {
+      "q": "I ___ your offer.",
+      "a": "accept",
+      "near": [
+       "except"
+      ],
+      "w": "accept"
+     },
+     {
+      "q": "Everybody came ___ Ben.",
+      "a": "except",
+      "near": [
+       "accept"
+      ],
+      "w": "except"
+     },
+     {
+      "q": "We are open every day ___ Monday.",
+      "a": "except",
+      "near": [
+       "accept"
+      ],
+      "w": "except"
+     },
+     {
+      "q": "I ate it all ___ the crust.",
+      "a": "except",
+      "near": [
+       "accept"
+      ],
+      "w": "except"
+     },
+     {
+      "q": "___ hat is this?",
+      "a": "whose",
+      "near": [
+       "who's"
+      ],
+      "w": "whose"
+     },
+     {
+      "q": "I know ___ dog that is.",
+      "a": "whose",
+      "near": [
+       "who's"
+      ],
+      "w": "whose"
+     },
+     {
+      "q": "The girl ___ bike broke walked home.",
+      "a": "whose",
+      "near": [
+       "who's"
+      ],
+      "w": "whose"
+     },
+     {
+      "q": "___ at the door?",
+      "a": "who's",
+      "near": [
+       "whose"
+      ],
+      "w": "whois"
+     },
+     {
+      "q": "I know ___ coming.",
+      "a": "who's",
+      "near": [
+       "whose"
+      ],
+      "w": "whois"
+     },
+     {
+      "q": "Guess ___ been here.",
+      "a": "who's",
+      "near": [
+       "whose"
+      ],
+      "w": "whohas"
+     },
+     {
+      "q": "Please be ___ in the library.",
+      "a": "quiet",
+      "near": [
+       "quite"
+      ],
+      "w": "quiet"
+     },
+     {
+      "q": "The house was ___ at night.",
+      "a": "quiet",
+      "near": [
+       "quite"
+      ],
+      "w": "quiet"
+     },
+     {
+      "q": "We live on a ___ street.",
+      "a": "quiet",
+      "near": [
+       "quite"
+      ],
+      "w": "quiet"
+     },
+     {
+      "q": "I am ___ sure.",
+      "a": "quite",
+      "near": [
+       "quiet"
+      ],
+      "w": "quite"
+     },
+     {
+      "q": "That is not ___ right.",
+      "a": "quite",
+      "near": [
+       "quiet"
+      ],
+      "w": "quite"
+     },
+     {
+      "q": "It is ___ cold today.",
+      "a": "quite",
+      "near": [
+       "quiet"
+      ],
+      "w": "quite"
+     }
+    ],
+    "choices": 2
+   }
+  },
+  {
+   "id": "make-a-trick",
+   "can": "trick",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "there and their",
+      "e": "here is inside there: a place; heir is inside their: somebody who gets things"
+     },
+     {
+      "a": "loose and lose",
+      "e": "lose has lost an o"
+     },
+     {
+      "a": "to, too and two",
+      "e": "too has one o too many: too much; two and twice begin alike"
+     },
+     {
+      "a": "then and than",
+      "e": "then, when: both tell time; than, compare: both have an a"
+     },
+     {
+      "a": "quiet and quite",
+      "e": "the e in quiet stands before the t, as in diet: two beats, qui-et"
+     }
+    ]
+   },
+   "materials": "paper and thick pencils",
+   "setup": "write large: {a}",
+   "ask": "say: many people mix these up; invent a trick that nobody forgets: a picture in the letters, a rhyme, a silly line | if stuck, here is one: {e} | child draws it | next day child asks you: you write each word in a sentence, and child checks with the trick | ask: does it tell the meaning, or only that they differ?",
+   "watch": [
+    {
+     "see": "makes a picture that shows only one of the two",
+     "means": "one is enough: the other is what is left",
+     "next": "ask: and how do you know which one it is?"
+    },
+    {
+     "see": "likes your trick better",
+     "means": "fine",
+     "next": "let child draw it in another way"
+    },
+    {
+     "see": "makes a trick that works the wrong way round",
+     "means": "happens to all of us",
+     "next": "test it on three sentences"
+    },
+    {
+     "see": "has a trick for another pair",
+     "means": "may know which ones are hard",
+     "next": "make that one too"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-the-checker-missed",
+   "can": "hunt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Their going too the lake. Its to cold for me. Your welcome too come along.",
+      "a": "They're going to the lake. It's too cold for me. You're welcome to come along.",
+      "n": "six"
+     },
+     {
+      "x": "Whose there? I hope its not you're goat again. It is bigger then our shed.",
+      "a": "Who's there? I hope it's not your goat again. It is bigger than our shed.",
+      "n": "four"
+     },
+     {
+      "x": "I will except your gift. The parcel was lose, but nobody will loose it now. Be quite!",
+      "a": "I will accept your gift. The parcel was loose, but nobody will lose it now. Be quiet!",
+      "n": "four"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write it just like this: {x}",
+   "ask": "say: the spell-checker found nothing, since each word is a real word; there are {n} | child finds them and says for each one which test helped: say the long form, or ask what the word does | answer: {a} | then child writes such a text for you, with a list of answers kept in secret",
+   "watch": [
+    {
+     "see": "finds those with a mark first",
+     "means": "the long form is a quick test",
+     "next": "say: now the ones without a mark"
+    },
+    {
+     "see": "changes a word that was right",
+     "means": "sees traps everywhere",
+     "next": "ask: what made you change it?"
+    },
+    {
+     "see": "reads over one",
+     "means": "the ear is content, for they sound alike",
+     "next": "read that line with the long form"
+    },
+    {
+     "see": "looks through an own text after that",
+     "means": "may see what the test is for",
+     "next": "look for one pair at a time"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "theirs": "possessive-pronouns-mine-yours-theirs has it",
+  "two and too": "on the page and on a card",
+  "fewer or less, farther or further": "usage differs",
+  "effect as a verb": "rare; later"
+ },
+ "sources": [
+  "https://niu.edu/writingtutorial/grammar/commonly-confused-words.shtml"
+ ],
+ "lines": {
+  "there": "which one goes into the gap?",
+  "there.h": "it points to a place, or it says that something is or was: there is, there are, there was",
+  "there.r": "it tells whose: something belongs to them",
+  "there.a": "they are fits into the gap",
+  "pair": "which one goes into the gap?",
+  "pair.why": "only this one gives the sentence sense",
+  "pair.its": "its shows an owner; it is does not fit here",
+  "pair.itis": "it is fits here, so write it's",
+  "pair.ithas": "it has fits here, so write it's",
+  "pair.your": "it tells whose; you are does not fit here",
+  "pair.youare": "you are fits here, so write you're",
+  "pair.then": "then tells when, or what comes next",
+  "pair.than": "than compares two",
+  "pair.lose": "lose is what you do when something gets lost or the others win",
+  "pair.loose": "loose means not tight, or free",
+  "pair.affect": "here somebody or something does it: affect means to change or to touch",
+  "pair.effect": "here it is a thing: the effect is what comes of something",
+  "pair.accept": "accept means to take or to say yes",
+  "pair.except": "except means: but not",
+  "pair.whose": "it asks or tells who the owner is; who is does not fit here",
+  "pair.whois": "who is fits here, so write who's",
+  "pair.whohas": "who has fits here, so write who's",
+  "pair.quiet": "quiet means with little noise",
+  "pair.quite": "quite means rather, or fully"
+ }
+}

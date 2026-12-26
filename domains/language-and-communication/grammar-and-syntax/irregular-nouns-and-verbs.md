@@ -20,60 +20,84 @@ status: validated
 # Irregular Nouns and Verbs
 
 ## Core Idea
-Most English nouns and verbs follow regular patterns (adding '-s' for plurals, '-ed' for past tense), but some common ones are irregular and must be memorized (e.g., 'child/children', 'go/went/gone'). Knowing these exceptions prevents errors in everyday writing and speech.
+Most words follow the main rule: one cat, two cats, and “I walk, I walked”. Some old and very common ones go their own way, like child, children and go, went, gone. Many of these belong to families, such as sing, sang, sung and ring, rang, rung. When you know one of a family, the others are easier.
 
 ## How It's Best Learned
-Study lists of common irregular nouns and verbs. Create flashcards for the most frequently used ones and practice using them in sentences.
+1. Say a verb in three lines: “today I sing”, “yesterday I sang”, “I have sung”.
+2. Find a relative, such as ring, rang, rung.
+3. Write families on a sheet. Put sing with ring, keep with sleep, and foot with tooth.
+4. Look for the words that only look alike: blink, blinked and house, houses.
+5. Cover one form on each line and ask yourself again tomorrow.
+
+If you are stuck, a dictionary gives all the forms. Read them aloud in a sentence.
 
 ## Common Misconceptions
-- Irregular verbs are rare; many common verbs (be, have, go, do) are irregular.
-- Once you learn an irregular form, you'll never forget it; regular practice and review are essential for retention.
+- You think odd words are few and rare. They are few, but you use them all day, like is, have, go and said.
+- You go by the sound. The past of think is thought. “Blink” is not like “drink”, so write “blinked”.
+- You make two gooses. That is a good use of the main rule, but people say geese.
+- You say “one feet” or “two mens”. “Feet” and “men” mean many already, so say “one foot” and “two men”.
+- You think there is always only one right form. Dreamed and dreamt are both in use.
 
 ## Questions
 
 ```yaml
-- question: "A student trying to learn irregular verbs makes an alphabetical list of every exception and reviews it daily. Why might this approach be less effective than it seems?"
+- question: "Which verb belongs to the family of sing, sang, sung?"
   type: multiple-choice
   options:
-    - "Because irregular verbs are rare and not worth the study time"
-    - "Because irregular verbs should be studied alongside irregular nouns, not separately"
-    - "Because many irregulars belong to recognizable pattern families — treating them as a random list forces pure rote memorization instead of pattern recognition, which is far less reliable"
-    - "Because daily repetition causes interference and actually impairs retention"
-  answer: 2
-  explanation: "The key insight is that irregulars are not random. Many irregular verb forms follow predictable vowel-change patterns: sing/sang/sung, ring/rang/rung, swim/swam/swum all follow the same i→a→u ablaut pattern. Similarly, man/men, tooth/teeth, goose/geese all follow the same umlaut vowel-change rule for plurals. A student who recognizes these patterns can infer an unfamiliar form or at least narrow down the possibilities. Treating all irregulars as isolated entries to memorize discards this structural information."
+    - "ring"
+    - "bring"
+    - "think"
+    - "blink"
+  answer: 0
+  explanation: "It goes ring, rang, rung. The others go bring, brought; think, thought; and blink, blinked."
 
-- question: "Why are the most common English verbs — be, have, go, do — irregular?"
+- question: "Why did words such as go and foot keep odd forms?"
   type: multiple-choice
   options:
-    - "They were borrowed from French after the Norman Conquest, which introduced irregular forms"
-    - "They are among the oldest, most frequently used words in the language, predating the '-ed' suffix rule — high frequency preserved their ancient forms from regularization"
-    - "Linguists invented these irregular forms to make English grammar more interesting to teach"
-    - "They are irregular by accident; there is no historical explanation for their irregular forms"
-  answer: 1
-  explanation: "Frequency is the key to understanding irregularity in English. The '-ed' past tense and '-s' plural are productive suffixes — they apply automatically to new words. But words used constantly since Old English were reinforced so frequently in their existing forms that speakers never 'corrected' them toward the regular pattern. Go/went is the extreme example: it is suppletive — two entirely different words (go from Old English gān, went from wend) that merged into one paradigm. Irregularity is a historical fossil, preserved precisely because these words are used too often to change."
+    - "They are borrowed from French."
+    - "They are easy to spell now."
+    - "A teacher once chose them."
+    - "Everybody says them often."
+  answer: 3
+  explanation: "Words that are heard every day keep their old forms more easily."
 
-- question: "The words 'sing/sang/sung,' 'ring/rang/rung,' and 'swim/swam/swum' all follow the same vowel-change pattern, so learning one of these helps you recognize others in the same family."
-  type: true-false
-  answer: true
-  explanation: "These verbs all follow the same ablaut pattern: i in the base form, a in the past tense, u in the past participle (i→a→u). This is a genuine linguistic pattern inherited from Proto-Germanic, and there are a dozen or more English verbs that follow it. Recognizing the family means that if you encounter 'begin/began/begun' and know the pattern, you can both recognize it as belonging to this group and predict the forms you haven't memorized yet. Pattern recognition converts isolated exceptions into a learnable system."
-
-- question: "Irregular noun and verb forms are distributed randomly throughout English vocabulary — unusual irregular forms are just as likely to appear in rare, specialized words as in everyday speech."
+- question: "“Bring” has the same pattern as “ring”: “bring, brang, brung”."
   type: true-false
   answer: false
-  explanation: "Irregularity is not random — it clusters in the most frequent, basic vocabulary. This is because frequency is what preserves irregular forms. Words used constantly are reinforced so often that speakers never regularize them. Words used rarely don't receive that reinforcement, so over time speakers who are unsure of the irregular form default to the regular '-ed' or '-s' pattern. The practical consequence: the irregulars you will actually encounter in everyday writing are concentrated in the same small core vocabulary — be, have, go, do, say, make, take, see, come, know — that you use every day."
+  explanation: "In school English it is “bring, brought, brought”. Some people do say “brung” at home."
 
-- question: "Why do irregular noun and verb forms exist in English at all? What does the history of the language tell us about why these exceptions survived?"
+- question: "Most of the odd verbs are words that people hardly ever use."
+  type: true-false
+  answer: false
+  explanation: "Be, have, go, do, say and make are among the verbs we use most."
+
+- question: "A new verb comes into English: to zib. What will people most likely say for yesterday, and why?"
   type: short-answer
-  answer: "Irregular forms are ancient forms that survived because the words they belong to are used constantly. English's regular patterns (the '-s' plural and '-ed' past tense) are relatively recent innovations. Words that existed before these rules solidified kept their older forms — vowel changes (foot/feet, sing/sang), suppletive pairings (go/went), or other older patterns. High frequency is what preserved them: a word used thousands of times a day by millions of speakers is never 'corrected' toward the regular pattern, because everyone already knows the form. Rare words, by contrast, often get regularized over generations as speakers default to the productive suffix when unsure."
-  explanation: "This historical explanation transforms irregulars from an arbitrary annoyance into a legible phenomenon. The corollary is that English will continue to regularize irregular forms at the edges of the vocabulary over time — 'dived' and 'dove' are both acceptable, but 'digged' has mostly become 'dug'; 'dreamed' and 'dreamt' coexist; 'snuck' has largely replaced 'sneaked' in American English. Language is always in flux, and irregulars are the slow-moving battleground between historical forms and modern regularization pressure."
+  answer: "Zibbed, for new words mostly take the main rule."
+  explanation: "Texted and googled did the same."
 ```
 
 ## Explainer
 
-From your earlier study of irregular plurals and irregular verb forms, you already know the most common exceptions by heart: *child/children*, *mouse/mice*, *go/went/gone*, *be/was/were*. What this topic asks you to do is step back and see these as a **unified phenomenon** — irregularity itself — rather than two separate lists to memorize. Both irregular nouns and irregular verbs share the same origin story: they are the oldest, most frequently used words in English, and old words resist the regularization that sweeps through a language over centuries.
+The main rules are easy to say. Add **-s** for more than one, and **-ed** for the past. New words use them: **two robots**, **I texted**.
 
-English's regular patterns are relatively recent innovations. The "-s" plural and "-ed" past tense are productive **suffixes** — they apply automatically to new words (we say "I Googled it," not "I Gwugle it"). But words that entered the language before those rules solidified kept their older forms. That's why *foot/feet* uses a vowel change (called **umlaut**, a holdover from Old English) rather than *foots*, and why *go/went* is a **suppletive pair** — two entirely different words that merged into one paradigm over time. Frequency is the key: irregular forms survive because speakers encounter them so often that no one "corrects" them toward the regular pattern.
+Some words do not: **foot, feet**; **child, children**; **go, went, gone**; **put, put, put**; **man, men**; **woman, women**; **mouse, mice**; **ox, oxen**; **sheep, sheep**; **deer, deer**.
 
-The practical consequence for you as a writer is that irregulars cluster in the most basic vocabulary. If you can write fluently about everyday topics, you've already internalized hundreds of irregular forms. The difficulty is not frequency — it's edge cases: the verb *lie* versus *lay*, the plural *data* (technically "datum/data," though *datas* appears increasingly in informal use), or irregular forms for less common words like *staff/staves* or *index/indices*. These require deliberate attention because you encounter them rarely enough that your automatic memory doesn't consolidate them.
+They are mostly old words that people say every day. Everyone kept hearing the old form, so it stayed.
 
-The most effective learning strategy builds on this insight: instead of treating irregulars as a random list, **group them by pattern**. Many irregular noun plurals follow the same vowel-change rule (*man/men*, *tooth/teeth*, *goose/geese*). Many irregular verbs follow an ablaut pattern where the vowel changes in predictable ways across the verb's principal parts (*sing/sang/sung*, *ring/rang/rung*, *swim/swam/swum*). Recognizing these patterns turns memorization into pattern recognition, which is far more reliable. When you encounter an irregular you haven't seen before, ask which family it belongs to — you may already know the pattern.
+A rare word loses its odd form more easily. People once said **holp**, and today they say **helped**.
+
+It can go the other way too. **Dug** and **wore** are newer than **digged** and **weared**.
+
+Look for families:
+
+- **sing, sang, sung**; **ring, rang, rung**; **swim, swam, swum**
+- **buy, bought**; **bring, brought**; **think, thought**
+- **keep, kept**; **sleep, slept**
+- **foot, feet**; **tooth, teeth**; **goose, geese**
+
+Be careful with words that only look alike: **boot, boots**; **blink, blinked**; **house, houses**.
+
+**Went** is a guest in **go, went, gone**. Long ago it belonged to another verb, **wend**.
+
+Learn these words in families, say them in sentences, and look them up when you are not sure.

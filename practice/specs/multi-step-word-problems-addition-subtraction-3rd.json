@@ -1,0 +1,1263 @@
+{
+ "topic": "multi-step-word-problems-addition-subtraction-3rd",
+ "understand": {
+  "middle": "between the story and the end there is often a question that nobody asks aloud; find it first",
+  "end": "the first answer is not the end; go back to what was asked",
+  "words": "one word, such as more, does not tell the sum; picture what happens",
+  "gone": "some stories do not tell enough, and some tell more than you need",
+  "order": "things that come and go give the same end in any order, if the story allows it"
+ },
+ "can": {
+  "one": {
+   "claim": "produce",
+   "does": "works out one step when a word sets a trap"
+  },
+  "two": {
+   "claim": "produce",
+   "does": "works out two steps"
+  },
+  "plan": {
+   "claim": "recognize",
+   "does": "tells how many sums a story needs, or that a number is missing"
+  },
+  "hidden": {
+   "claim": "explain",
+   "does": "finds the question in the middle"
+  },
+  "order": {
+   "claim": "explain",
+   "does": "says what a change of order does"
+  },
+  "write": {
+   "claim": "transfer",
+   "does": "writes a story for two sums"
+  }
+ },
+ "errors": {
+  "follows-the-word": {
+   "looks": "goes by one word, such as more or left",
+   "suggests": "may not picture what happens in the story",
+   "next": "read it without the numbers: who has more at the end?"
+  },
+  "leaves-a-number-out": {
+   "looks": "uses only two of the three numbers",
+   "suggests": "may not have read to the end",
+   "next": "put a finger on each number: what does it do in the story?"
+  },
+  "misses-that-a-number-is-gone": {
+   "looks": "wants to work it out although something is not told",
+   "suggests": "may think that every story can be worked out",
+   "next": "ask: which number would you need? where does it stand?"
+  },
+  "one-off": {
+   "looks": "is off by one",
+   "suggests": "may have miscounted",
+   "next": "check it the other way round"
+  },
+  "other-way-round": {
+   "looks": "takes away for add, or the other way round",
+   "suggests": "may not see what is asked",
+   "next": "draw the story as bars"
+  },
+  "repeats-a-number": {
+   "looks": "gives a number that is in the question",
+   "suggests": "may not know how to begin",
+   "next": "draw it, or say it as a story"
+  },
+  "sees-too-few-steps": {
+   "looks": "thinks one sum is enough",
+   "suggests": "may answer an easier question",
+   "next": "say the first sum aloud: does it answer the question?"
+  },
+  "sees-too-many-steps": {
+   "looks": "thinks that every number must be used in its own step",
+   "suggests": "may count numbers and not steps",
+   "next": "ask: what is the question? what do you need for it?"
+  },
+  "stops-after-the-first-step": {
+   "looks": "gives the number from the first step",
+   "suggests": "may forget what was asked",
+   "next": "read only the question again: does your number answer it?"
+  },
+  "thinks-something-is-missing": {
+   "looks": "says a number is missing, though all is there",
+   "suggests": "may not see that the first step gives the number",
+   "next": "ask: can you find that number out from the others?"
+  },
+  "turns-one-step-round": {
+   "looks": "adds in one step where something goes away, or the other way round",
+   "suggests": "may read past what happens",
+   "next": "ask at each step: does it get more or less?"
+  },
+  "wrong-group": {
+   "looks": "picks a group that does not fit",
+   "suggests": "may be guessing, or may not know yet what the question means",
+   "next": "say in your own words what the question asks, then try one easy number"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-step-with-a-trap",
+   "can": "one",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "storySum",
+   "params": {
+    "max": 300,
+    "only": [
+     "gave-start",
+     "away-start",
+     "compare-bigger-turned",
+     "compare-smaller-turned",
+     "join-start",
+     "join-middle",
+     "compare-more"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "two-steps-to-the-end",
+   "can": "two",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "two",
+    "items": [
+     {
+      "id": "z0",
+      "show": "Ana has 351 stickers, gets 27 more and gives 66 away. How many does Ana have now?",
+      "a": "312",
+      "no": {
+       "378": "stops-after-the-first-step",
+       "444": "turns-one-step-round"
+      }
+     },
+     {
+      "id": "z1",
+      "show": "A train has 413 people. 55 get off and 23 get on. How many are on the train now?",
+      "a": "381",
+      "no": {
+       "358": "stops-after-the-first-step",
+       "436": "leaves-a-number-out"
+      }
+     },
+     {
+      "id": "z2",
+      "show": "A book has 186 pages. Mia read 76 pages on Monday and 19 on Tuesday. How many are left to read?",
+      "a": "91",
+      "no": {
+       "95": "stops-after-the-first-step",
+       "110": "leaves-a-number-out"
+      }
+     },
+     {
+      "id": "z3",
+      "show": "Leo has 262 beads. A friend has 29 fewer. How many beads do they have together?",
+      "a": "495",
+      "no": {
+       "233": "stops-after-the-first-step",
+       "291": "leaves-a-number-out"
+      }
+     },
+     {
+      "id": "z4",
+      "show": "265 children are in the hall. 26 of them are girls. Then 28 boys go out. How many boys are left?",
+      "a": "211",
+      "no": {
+       "267": "turns-one-step-round",
+       "237": "leaves-a-number-out"
+      }
+     },
+     {
+      "id": "z5",
+      "show": "Dee saves $45 and then $53. A game costs $144. How many dollars are missing?",
+      "a": "46",
+      "no": {
+       "98": "stops-after-the-first-step",
+       "242": "turns-one-step-round"
+      }
+     },
+     {
+      "id": "z6",
+      "show": "Omar has 356 stickers, gets 39 more and gives 24 away. How many does Omar have now?",
+      "a": "371",
+      "no": {
+       "395": "stops-after-the-first-step",
+       "332": "leaves-a-number-out"
+      }
+     },
+     {
+      "id": "z7",
+      "show": "A train has 267 people. 76 get off and 43 get on. How many are on the train now?",
+      "a": "234",
+      "no": {
+       "191": "stops-after-the-first-step",
+       "148": "turns-one-step-round"
+      }
+     },
+     {
+      "id": "z8",
+      "show": "A book has 419 pages. Ana read 72 pages on Monday and 46 on Tuesday. How many are left to read?",
+      "a": "301",
+      "no": {
+       "118": "stops-after-the-first-step",
+       "347": "leaves-a-number-out"
+      }
+     },
+     {
+      "id": "z9",
+      "show": "Ben has 177 beads. A friend has 69 fewer. How many beads do they have together?",
+      "a": "285",
+      "no": {
+       "108": "stops-after-the-first-step",
+       "246": "leaves-a-number-out"
+      }
+     },
+     {
+      "id": "z10",
+      "show": "199 children are in the hall. 93 of them are girls. Then 63 boys go out. How many boys are left?",
+      "a": "43",
+      "no": {
+       "169": "turns-one-step-round",
+       "136": "leaves-a-number-out"
+      }
+     },
+     {
+      "id": "z11",
+      "show": "Leo saves $78 and then $35. A game costs $176. How many dollars are missing?",
+      "a": "63",
+      "no": {
+       "113": "stops-after-the-first-step",
+       "289": "turns-one-step-round"
+      }
+     },
+     {
+      "id": "z12",
+      "show": "Eli has 197 stickers, gets 45 more and gives 35 away. How many does Eli have now?",
+      "a": "207",
+      "no": {
+       "242": "stops-after-the-first-step",
+       "162": "leaves-a-number-out"
+      }
+     },
+     {
+      "id": "z13",
+      "show": "A train has 376 people. 88 get off and 55 get on. How many are on the train now?",
+      "a": "343",
+      "no": {
+       "288": "stops-after-the-first-step",
+       "233": "turns-one-step-round"
+      }
+     },
+     {
+      "id": "z14",
+      "show": "A book has 303 pages. Omar read 94 pages on Monday and 47 on Tuesday. How many are left to read?",
+      "a": "162",
+      "no": {
+       "141": "stops-after-the-first-step",
+       "209": "leaves-a-number-out"
+      }
+     },
+     {
+      "id": "z15",
+      "show": "Rosa has 143 beads. A friend has 59 fewer. How many beads do they have together?",
+      "a": "227",
+      "no": {
+       "84": "stops-after-the-first-step",
+       "202": "leaves-a-number-out"
+      }
+     },
+     {
+      "id": "z16",
+      "show": "453 children are in the hall. 46 of them are girls. Then 58 boys go out. How many boys are left?",
+      "a": "349",
+      "no": {
+       "407": "stops-after-the-first-step",
+       "395": "leaves-a-number-out"
+      }
+     },
+     {
+      "id": "z17",
+      "show": "Ben saves $26 and then $37. A game costs $107. How many dollars are missing?",
+      "a": "44",
+      "no": {
+       "63": "stops-after-the-first-step",
+       "81": "leaves-a-number-out"
+      }
+     },
+     {
+      "id": "z18",
+      "show": "Mia has 199 stickers, gets 58 more and gives 67 away. How many does Mia have now?",
+      "a": "190",
+      "no": {
+       "257": "stops-after-the-first-step",
+       "132": "leaves-a-number-out"
+      }
+     },
+     {
+      "id": "z19",
+      "show": "A train has 343 people. 34 get off and 61 get on. How many are on the train now?",
+      "a": "370",
+      "no": {
+       "309": "stops-after-the-first-step",
+       "248": "turns-one-step-round"
+      }
+     },
+     {
+      "id": "z20",
+      "show": "A book has 453 pages. Eli read 59 pages on Monday and 28 on Tuesday. How many are left to read?",
+      "a": "366",
+      "no": {
+       "87": "stops-after-the-first-step",
+       "394": "leaves-a-number-out"
+      }
+     },
+     {
+      "id": "z21",
+      "show": "Dee has 298 beads. A friend has 61 fewer. How many beads do they have together?",
+      "a": "535",
+      "no": {
+       "237": "stops-after-the-first-step",
+       "359": "leaves-a-number-out"
+      }
+     },
+     {
+      "id": "z22",
+      "show": "188 children are in the hall. 57 of them are girls. Then 55 boys go out. How many boys are left?",
+      "a": "76",
+      "no": {
+       "186": "turns-one-step-round",
+       "133": "leaves-a-number-out"
+      }
+     },
+     {
+      "id": "z23",
+      "show": "Rosa saves $84 and then $38. A game costs $158. How many dollars are missing?",
+      "a": "36",
+      "no": {
+       "280": "turns-one-step-round",
+       "74": "leaves-a-number-out"
+      }
+     },
+     {
+      "id": "z24",
+      "show": "Ana has 238 stickers, gets 41 more and gives 47 away. How many does Ana have now?",
+      "a": "232",
+      "no": {
+       "326": "turns-one-step-round",
+       "191": "leaves-a-number-out"
+      }
+     },
+     {
+      "id": "z25",
+      "show": "A train has 343 people. 27 get off and 28 get on. How many are on the train now?",
+      "a": "344",
+      "no": {
+       "316": "stops-after-the-first-step",
+       "288": "turns-one-step-round"
+      }
+     },
+     {
+      "id": "z26",
+      "show": "A book has 238 pages. Mia read 92 pages on Monday and 56 on Tuesday. How many are left to read?",
+      "a": "90",
+      "no": {
+       "202": "turns-one-step-round",
+       "146": "leaves-a-number-out"
+      }
+     },
+     {
+      "id": "z27",
+      "show": "Leo has 473 beads. A friend has 42 fewer. How many beads do they have together?",
+      "a": "904",
+      "no": {
+       "431": "stops-after-the-first-step",
+       "988": "turns-one-step-round"
+      }
+     },
+     {
+      "id": "z28",
+      "show": "203 children are in the hall. 24 of them are girls. Then 39 boys go out. How many boys are left?",
+      "a": "140",
+      "no": {
+       "218": "turns-one-step-round",
+       "164": "leaves-a-number-out"
+      }
+     },
+     {
+      "id": "z29",
+      "show": "Dee saves $72 and then $42. A game costs $169. How many dollars are missing?",
+      "a": "55",
+      "no": {
+       "114": "stops-after-the-first-step",
+       "283": "turns-one-step-round"
+      }
+     },
+     {
+      "id": "z30",
+      "show": "Omar has 244 stickers, gets 82 more and gives 63 away. How many does Omar have now?",
+      "a": "263",
+      "no": {
+       "389": "turns-one-step-round",
+       "181": "leaves-a-number-out"
+      }
+     },
+     {
+      "id": "z31",
+      "show": "A train has 345 people. 79 get off and 46 get on. How many are on the train now?",
+      "a": "312",
+      "no": {
+       "266": "stops-after-the-first-step",
+       "220": "turns-one-step-round"
+      }
+     },
+     {
+      "id": "z32",
+      "show": "A book has 164 pages. Ana read 38 pages on Monday and 21 on Tuesday. How many are left to read?",
+      "a": "105",
+      "no": {
+       "59": "stops-after-the-first-step",
+       "147": "turns-one-step-round"
+      }
+     },
+     {
+      "id": "z33",
+      "show": "Ben has 426 beads. A friend has 44 fewer. How many beads do they have together?",
+      "a": "808",
+      "no": {
+       "382": "stops-after-the-first-step",
+       "470": "leaves-a-number-out"
+      }
+     },
+     {
+      "id": "z34",
+      "show": "283 children are in the hall. 57 of them are girls. Then 66 boys go out. How many boys are left?",
+      "a": "160",
+      "no": {
+       "292": "turns-one-step-round",
+       "217": "leaves-a-number-out"
+      }
+     },
+     {
+      "id": "z35",
+      "show": "Leo saves $33 and then $91. A game costs $144. How many dollars are missing?",
+      "a": "20",
+      "no": {
+       "124": "stops-after-the-first-step",
+       "111": "leaves-a-number-out"
+      }
+     },
+     {
+      "id": "z36",
+      "show": "Leo gives 35 cards away, then gets 20 new ones. Now Leo has 90. How many were there at the start?",
+      "a": "105",
+      "no": {
+       "70": "stops-after-the-first-step",
+       "125": "leaves-a-number-out"
+      }
+     },
+     {
+      "id": "z37",
+      "show": "Rosa gives 48 cards away, then gets 25 new ones. Now Rosa has 130. How many were there at the start?",
+      "a": "153",
+      "no": {
+       "105": "stops-after-the-first-step",
+       "178": "leaves-a-number-out"
+      }
+     },
+     {
+      "id": "z38",
+      "show": "Ben gives 56 cards away, then gets 18 new ones. Now Ben has 84. How many were there at the start?",
+      "a": "122",
+      "no": {
+       "66": "stops-after-the-first-step",
+       "46": "turns-one-step-round"
+      }
+     },
+     {
+      "id": "z39",
+      "show": "Ana scores 48 points and then 37. Ben scores 69 in all. How many more points does Ana have?",
+      "a": "16",
+      "no": {
+       "85": "stops-after-the-first-step",
+       "154": "turns-one-step-round"
+      }
+     },
+     {
+      "id": "z40",
+      "show": "Omar scores 75 points and then 68. Mia scores 119 in all. How many more points does Omar have?",
+      "a": "24",
+      "no": {
+       "44": "leaves-a-number-out",
+       "262": "turns-one-step-round"
+      }
+     },
+     {
+      "id": "z41",
+      "show": "Dee scores 126 points and then 57. Eli scores 145 in all. How many more points does Dee have?",
+      "a": "38",
+      "no": {
+       "183": "stops-after-the-first-step",
+       "328": "turns-one-step-round"
+      }
+     },
+     {
+      "id": "z42",
+      "show": "Mia picks 34 plums. Eli picks 18 more than Mia. Dee picks 9 more than Eli. How many does Dee pick?",
+      "a": "61",
+      "no": {
+       "52": "stops-after-the-first-step",
+       "43": "leaves-a-number-out"
+      }
+     },
+     {
+      "id": "z43",
+      "show": "Ben picks 57 plums. Ana picks 26 more than Ben. Leo picks 15 more than Ana. How many does Leo pick?",
+      "a": "98",
+      "no": {
+       "83": "stops-after-the-first-step",
+       "72": "leaves-a-number-out"
+      }
+     },
+     {
+      "id": "z44",
+      "show": "Rosa picks 125 plums. Omar picks 40 more than Rosa. Mia picks 35 more than Omar. How many does Mia pick?",
+      "a": "200",
+      "no": {
+       "165": "stops-after-the-first-step",
+       "160": "leaves-a-number-out"
+      }
+     },
+     {
+      "id": "z45",
+      "show": "The small hall has 125 seats. The large hall has 40 more. How many seats do both halls have together?",
+      "a": "290",
+      "no": {
+       "165": "stops-after-the-first-step",
+       "210": "turns-one-step-round"
+      }
+     },
+     {
+      "id": "z46",
+      "show": "The small hall has 210 seats. The large hall has 65 more. How many seats do both halls have together?",
+      "a": "485",
+      "no": {
+       "275": "stops-after-the-first-step",
+       "355": "turns-one-step-round"
+      }
+     },
+     {
+      "id": "z47",
+      "show": "The small hall has 86 seats. The large hall has 28 more. How many seats do both halls have together?",
+      "a": "200",
+      "no": {
+       "114": "stops-after-the-first-step",
+       "144": "turns-one-step-round"
+      }
+     },
+     {
+      "id": "z48",
+      "show": "A tank can hold 300 gallons. It has 180 in it, then 75 run out. How many gallons are missing until it is full?",
+      "a": "195",
+      "no": {
+       "105": "stops-after-the-first-step",
+       "120": "leaves-a-number-out"
+      }
+     },
+     {
+      "id": "z49",
+      "show": "A tank can hold 250 gallons. It has 140 in it, then 65 run out. How many gallons are missing until it is full?",
+      "a": "175",
+      "no": {
+       "75": "stops-after-the-first-step",
+       "325": "turns-one-step-round"
+      }
+     },
+     {
+      "id": "z50",
+      "show": "A tank can hold 420 gallons. It has 260 in it, then 90 run out. How many gallons are missing until it is full?",
+      "a": "250",
+      "no": {
+       "170": "stops-after-the-first-step",
+       "590": "turns-one-step-round"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-two-or-not-at-all",
+   "can": "plan",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "steps",
+    "groups": {
+     "one": "one sum",
+     "two": "two sums",
+     "gone": "a number is missing"
+    },
+    "items": [
+     {
+      "t": "Ana has 45 cards and buys 12. Then she wins 8. How many does she have now?",
+      "g": "two",
+      "e": {
+       "one": "sees-too-few-steps",
+       "gone": "thinks-something-is-missing"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "A train with 3 cars has 210 seats. 135 are taken. How many are free?",
+      "g": "one",
+      "e": {
+       "two": "sees-too-many-steps",
+       "gone": "thinks-something-is-missing"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Leo has 60 cents. He buys a pen and an 8-cent eraser. How much is left?",
+      "g": "gone",
+      "e": {
+       "one": "misses-that-a-number-is-gone",
+       "two": "misses-that-a-number-is-gone"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A film starts at 3 and is 95 minutes long. Ben has seen 40 minutes. How many are left?",
+      "g": "one",
+      "e": {
+       "two": "sees-too-many-steps",
+       "gone": "thinks-something-is-missing"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "32 birds sit in a tree. 14 fly away, 9 come. How many now?",
+      "g": "two",
+      "e": {
+       "one": "sees-too-few-steps",
+       "gone": "thinks-something-is-missing"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Mia is 9 years old and 50 inches tall. Her sister is older. How old is the sister?",
+      "g": "gone",
+      "e": {
+       "one": "misses-that-a-number-is-gone",
+       "two": "misses-that-a-number-is-gone"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A shop had 80 rolls. It sold 35 before noon and 28 after. How many are left?",
+      "g": "two",
+      "e": {
+       "one": "sees-too-few-steps",
+       "gone": "thinks-something-is-missing"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Two bags weigh 14 and 9 pounds. The table weighs 40. How heavy are the bags together?",
+      "g": "one",
+      "e": {
+       "two": "sees-too-many-steps",
+       "gone": "thinks-something-is-missing"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Eli reads 20 pages a day. How many pages are left in the book?",
+      "g": "gone",
+      "e": {
+       "one": "misses-that-a-number-is-gone",
+       "two": "misses-that-a-number-is-gone"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Rosa has 52 beads. Dee has 17 fewer. How many do they have together?",
+      "g": "two",
+      "e": {
+       "one": "sees-too-few-steps",
+       "gone": "thinks-something-is-missing"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A rope is 1 inch thick and 90 feet long. 34 feet are cut off. How long is it now?",
+      "g": "one",
+      "e": {
+       "two": "sees-too-many-steps",
+       "gone": "thinks-something-is-missing"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "There are 120 cups in 4 boxes. Some break. How many are whole?",
+      "g": "gone",
+      "e": {
+       "one": "misses-that-a-number-is-gone",
+       "two": "misses-that-a-number-is-gone"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A class has 13 boys and 15 girls. 4 are ill. How many are here?",
+      "g": "two",
+      "e": {
+       "one": "sees-too-few-steps",
+       "gone": "thinks-something-is-missing"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Sam has 38 stamps. That is 9 more than Omar has. How many does Omar have?",
+      "g": "one",
+      "e": {
+       "two": "sees-too-many-steps",
+       "gone": "thinks-something-is-missing"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A bus is full. 12 people get off and 5 get on. How many are on it now?",
+      "g": "gone",
+      "e": {
+       "one": "misses-that-a-number-is-gone",
+       "two": "misses-that-a-number-is-gone"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Ana saved $25 and $18. A ball costs $50. How much is missing?",
+      "g": "two",
+      "e": {
+       "one": "sees-too-few-steps",
+       "gone": "thinks-something-is-missing"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "In June 14 books came and in July 22. The shelf is 6 feet long. How many books came?",
+      "g": "one",
+      "e": {
+       "two": "sees-too-many-steps",
+       "gone": "thinks-something-is-missing"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Dee has 30 cards and buys 5. Ben has more. How many do they have together?",
+      "g": "gone",
+      "e": {
+       "one": "misses-that-a-number-is-gone",
+       "two": "misses-that-a-number-is-gone"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A trip is 200 miles. 85 miles, a rest, then 60 miles. How many are left?",
+      "g": "two",
+      "e": {
+       "one": "sees-too-few-steps",
+       "gone": "thinks-something-is-missing"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "56 plums are in a basket. 19 are eaten. How many are left?",
+      "g": "one",
+      "e": {
+       "two": "sees-too-many-steps",
+       "gone": "thinks-something-is-missing"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Leo had some marbles. He found 3 and gave 6 away. How many does he have left?",
+      "g": "gone",
+      "e": {
+       "one": "misses-that-a-number-is-gone",
+       "two": "misses-that-a-number-is-gone"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A shelf has 48 books. 11 are lent out and 5 come back. How many stand there?",
+      "g": "two",
+      "e": {
+       "one": "sees-too-few-steps",
+       "gone": "thinks-something-is-missing"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A tree is 31 feet high, a house 24 feet, a car 5 feet. How much higher is the tree than the house?",
+      "g": "one",
+      "e": {
+       "two": "sees-too-many-steps",
+       "gone": "thinks-something-is-missing"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Mia gets some coins from her aunt and 10 from her uncle. How many does she have?",
+      "g": "gone",
+      "e": {
+       "one": "misses-that-a-number-is-gone",
+       "two": "misses-that-a-number-is-gone"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Tickets cost $7 for Omar and $12 for his dad. They pay with $20. How much comes back?",
+      "g": "two",
+      "e": {
+       "one": "sees-too-few-steps",
+       "gone": "thinks-something-is-missing"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "75 chairs stand in the hall and 40 in the yard. How many chairs are there?",
+      "g": "one",
+      "e": {
+       "two": "sees-too-many-steps",
+       "gone": "thinks-something-is-missing"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A cat weighs 9 pounds. A dog weighs less than 50. How much more does the dog weigh?",
+      "g": "gone",
+      "e": {
+       "one": "misses-that-a-number-is-gone",
+       "two": "misses-that-a-number-is-gone"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Ben has 26 shells. He finds 15 and gives 10 to Ana. How many does he have?",
+      "g": "two",
+      "e": {
+       "one": "sees-too-few-steps",
+       "gone": "thinks-something-is-missing"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Red team 48 points, blue team 39. By how many points does red lead?",
+      "g": "one",
+      "e": {
+       "two": "sees-too-many-steps",
+       "gone": "thinks-something-is-missing"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "64 children go by bus and 5 by car. The others walk. How many walk?",
+      "g": "gone",
+      "e": {
+       "one": "misses-that-a-number-is-gone",
+       "two": "misses-that-a-number-is-gone"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "100 seats. 42 children and 23 grown-ups sit down. How many seats are free?",
+      "g": "two",
+      "e": {
+       "one": "sees-too-few-steps",
+       "gone": "thinks-something-is-missing"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Yesterday 17 eggs, today 21. How many eggs in both days?",
+      "g": "one",
+      "e": {
+       "two": "sees-too-many-steps",
+       "gone": "thinks-something-is-missing"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Rosa runs 3 laps. How many feet is that?",
+      "g": "gone",
+      "e": {
+       "one": "misses-that-a-number-is-gone",
+       "two": "misses-that-a-number-is-gone"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Omar has 35 coins. Eli has 8 more. How many do they have together?",
+      "g": "two",
+      "e": {
+       "one": "sees-too-few-steps",
+       "gone": "thinks-something-is-missing"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "The red rope is 60 feet long, the blue one 15 feet shorter. How long are they end to end?",
+      "g": "two",
+      "e": {
+       "one": "sees-too-few-steps",
+       "gone": "thinks-something-is-missing"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "Mia read 20 pages today and 6 fewer yesterday. How many pages in both days?",
+      "g": "two",
+      "e": {
+       "one": "sees-too-few-steps",
+       "gone": "thinks-something-is-missing"
+      },
+      "w": "w35"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-question-in-the-middle",
+   "can": "hidden",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "A farm has 85 hens. It sells 27 hens and buys 40 ducks. How many birds does it have now?",
+      "q": "how many hens are left?",
+      "w": "85 − 27 = 58, then 58 + 40 = 98"
+     },
+     {
+      "s": "Ana has 64 cards. Leo has 18 fewer. How many cards do they have together?",
+      "q": "how many cards does Leo have?",
+      "w": "64 − 18 = 46, then 64 + 46 = 110"
+     },
+     {
+      "s": "Tickets for a play: 120 on Friday, 95 on Saturday. The hall has 300 seats for the two days together. How many seats were empty?",
+      "q": "how many tickets were sold on both days?",
+      "w": "120 + 95 = 215, then 300 − 215 = 85"
+     },
+     {
+      "s": "A ribbon is 150 inches long. You cut off 48 inches and then 37 inches. How long is the rest?",
+      "q": "how much was cut off altogether?",
+      "w": "48 + 37 = 85, then 150 − 85 = 65; or first 150 − 48 = 102, then 102 − 37 = 65"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write or read aloud: {s}",
+   "ask": "ask: what do you have to find out first, before you can answer? write that as a question of its own | then work out both | ask: does the answer make sense? how can you tell? | answer: first: {q}; {w}",
+   "watch": [
+    {
+     "see": "writes a middle question that the last one needs",
+     "means": "may see how the two steps hang together",
+     "next": "ask: is there another way with another middle question?"
+    },
+    {
+     "see": "goes straight to a sum with two of the numbers",
+     "means": "may take the first numbers it meets",
+     "next": "ask: what would that sum tell us?"
+    },
+    {
+     "see": "gives the middle number as the answer",
+     "means": "may stop too early",
+     "next": "read only the last question again"
+    },
+    {
+     "see": "draws bars or a line first",
+     "means": "a very good way",
+     "next": "ask: where in the drawing is the thing we look for?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "may-the-steps-trade-places",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a school has 125 children; 38 come, then 15 leave",
+      "a": "125 + 38 − 15 = 148",
+      "b": "the other way round: 125 − 15 + 38 = 148, the same, and it could happen"
+     },
+     {
+      "s": "a bus has 20 people; at the first stop 30 get on, at the second stop 35 get off",
+      "a": "20 + 30 − 35 = 15",
+      "b": "the other way round it cannot happen: 35 people cannot get off when only 20 are there"
+     },
+     {
+      "s": "a jar has 60 beans; you take out 25 and put in 40",
+      "a": "60 − 25 + 40 = 75",
+      "b": "the other way round: 60 + 40 − 25 = 75, the same, and it could happen, if the jar is large enough"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "tell: {s}",
+   "ask": "ask: which sums fit? work it out | then: what if the two things happened in the other order? would the end be the same? could it even happen that way? | answer: {a} | {b}",
+   "watch": [
+    {
+     "see": "says that the end is the same because the same things came and went",
+     "means": "may see why the order of plus and minus steps does not change the end",
+     "next": "ask: would it also be so with three things?"
+    },
+    {
+     "see": "sees that a real story can still forbid it",
+     "means": "may keep both the numbers and the story in mind",
+     "next": "ask: how many must be there before so many can go?"
+    },
+    {
+     "see": "works out both and compares",
+     "means": "a good proof for these numbers",
+     "next": "ask: will it be so with other numbers?"
+    },
+    {
+     "see": "changes the order of the numbers and leaves the signs where they were",
+     "means": "then what came goes away, and what went away comes",
+     "next": "ask: who came and who left?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "here-are-the-sums",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "45 + 18 = 63, 63 − 20 = 43",
+      "e": 43,
+      "x": "Mia had 45 shells, found 18 and gave 20 away; how many does she have now?"
+     },
+     {
+      "s": "90 − 35 = 55, 55 − 12 = 43",
+      "e": 43,
+      "x": "a book has 90 pages; you read 35 and then 12; how many are left?"
+     },
+     {
+      "s": "70 − 24 = 46, 70 + 46 = 116",
+      "e": 116,
+      "x": "Ben has 70 cards, Rosa has 24 fewer; how many do they have together?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {s}",
+   "ask": "say: write a short story that needs these two sums, one after the other. Do not say in the story what the first sum gives | swap: I solve your story | ask: did I need both sums? | answer: the end is {e}; an example: {x}",
+   "watch": [
+    {
+     "see": "lets the reader find the middle number alone",
+     "means": "may see what makes a story one of two steps",
+     "next": "ask: can you add a number that nobody needs?"
+    },
+    {
+     "see": "writes the middle number into the story",
+     "means": "then only one step is left",
+     "next": "ask: what is there still to find out in the first step?"
+    },
+    {
+     "see": "writes two small stories that have nothing to do with each other",
+     "means": "may see the sums one at a time",
+     "next": "ask: how does the first answer get into the second story?"
+    },
+    {
+     "see": "uses words such as more for a minus sum",
+     "means": "that is allowed and tricky",
+     "next": "ask: how can the reader find out what fits?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "one step with two-digit numbers": "addition-word-problems-2nd",
+  "times and dividing in stories": "multi-step-word-problems-3rd",
+  "graphs": "data-analysis-word-problems-3rd"
+ },
+ "sources": [
+  "https://scholarworks.umt.edu/tme/vol10/iss1/17",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8558208 (summary only)"
+ ],
+ "lines": {
+  "two.z0": "Read to the end, then find the answer.",
+  "two.z0.why": "351 + 27 = 378, then 378 − 66 = 312",
+  "two.z1": "Read to the end, then find the answer.",
+  "two.z1.why": "413 − 55 = 358, then 358 + 23 = 381",
+  "two.z2": "Read to the end, then find the answer.",
+  "two.z2.why": "76 + 19 = 95 are read, then 186 − 95 = 91",
+  "two.z3": "Read to the end, then find the answer.",
+  "two.z3.why": "the friend has 262 − 29 = 233, together 262 + 233 = 495",
+  "two.z4": "Read to the end, then find the answer.",
+  "two.z4.why": "265 − 26 = 239 boys, then 239 − 28 = 211",
+  "two.z5": "Read to the end, then find the answer.",
+  "two.z5.why": "45 + 53 = 98 saved, then 144 − 98 = 46",
+  "two.z6": "Read to the end, then find the answer.",
+  "two.z6.why": "356 + 39 = 395, then 395 − 24 = 371",
+  "two.z7": "Read to the end, then find the answer.",
+  "two.z7.why": "267 − 76 = 191, then 191 + 43 = 234",
+  "two.z8": "Read to the end, then find the answer.",
+  "two.z8.why": "72 + 46 = 118 are read, then 419 − 118 = 301",
+  "two.z9": "Read to the end, then find the answer.",
+  "two.z9.why": "the friend has 177 − 69 = 108, together 177 + 108 = 285",
+  "two.z10": "Read to the end, then find the answer.",
+  "two.z10.why": "199 − 93 = 106 boys, then 106 − 63 = 43",
+  "two.z11": "Read to the end, then find the answer.",
+  "two.z11.why": "78 + 35 = 113 saved, then 176 − 113 = 63",
+  "two.z12": "Read to the end, then find the answer.",
+  "two.z12.why": "197 + 45 = 242, then 242 − 35 = 207",
+  "two.z13": "Read to the end, then find the answer.",
+  "two.z13.why": "376 − 88 = 288, then 288 + 55 = 343",
+  "two.z14": "Read to the end, then find the answer.",
+  "two.z14.why": "94 + 47 = 141 are read, then 303 − 141 = 162",
+  "two.z15": "Read to the end, then find the answer.",
+  "two.z15.why": "the friend has 143 − 59 = 84, together 143 + 84 = 227",
+  "two.z16": "Read to the end, then find the answer.",
+  "two.z16.why": "453 − 46 = 407 boys, then 407 − 58 = 349",
+  "two.z17": "Read to the end, then find the answer.",
+  "two.z17.why": "26 + 37 = 63 saved, then 107 − 63 = 44",
+  "two.z18": "Read to the end, then find the answer.",
+  "two.z18.why": "199 + 58 = 257, then 257 − 67 = 190",
+  "two.z19": "Read to the end, then find the answer.",
+  "two.z19.why": "343 − 34 = 309, then 309 + 61 = 370",
+  "two.z20": "Read to the end, then find the answer.",
+  "two.z20.why": "59 + 28 = 87 are read, then 453 − 87 = 366",
+  "two.z21": "Read to the end, then find the answer.",
+  "two.z21.why": "the friend has 298 − 61 = 237, together 298 + 237 = 535",
+  "two.z22": "Read to the end, then find the answer.",
+  "two.z22.why": "188 − 57 = 131 boys, then 131 − 55 = 76",
+  "two.z23": "Read to the end, then find the answer.",
+  "two.z23.why": "84 + 38 = 122 saved, then 158 − 122 = 36",
+  "two.z24": "Read to the end, then find the answer.",
+  "two.z24.why": "238 + 41 = 279, then 279 − 47 = 232",
+  "two.z25": "Read to the end, then find the answer.",
+  "two.z25.why": "343 − 27 = 316, then 316 + 28 = 344",
+  "two.z26": "Read to the end, then find the answer.",
+  "two.z26.why": "92 + 56 = 148 are read, then 238 − 148 = 90",
+  "two.z27": "Read to the end, then find the answer.",
+  "two.z27.why": "the friend has 473 − 42 = 431, together 473 + 431 = 904",
+  "two.z28": "Read to the end, then find the answer.",
+  "two.z28.why": "203 − 24 = 179 boys, then 179 − 39 = 140",
+  "two.z29": "Read to the end, then find the answer.",
+  "two.z29.why": "72 + 42 = 114 saved, then 169 − 114 = 55",
+  "two.z30": "Read to the end, then find the answer.",
+  "two.z30.why": "244 + 82 = 326, then 326 − 63 = 263",
+  "two.z31": "Read to the end, then find the answer.",
+  "two.z31.why": "345 − 79 = 266, then 266 + 46 = 312",
+  "two.z32": "Read to the end, then find the answer.",
+  "two.z32.why": "38 + 21 = 59 are read, then 164 − 59 = 105",
+  "two.z33": "Read to the end, then find the answer.",
+  "two.z33.why": "the friend has 426 − 44 = 382, together 426 + 382 = 808",
+  "two.z34": "Read to the end, then find the answer.",
+  "two.z34.why": "283 − 57 = 226 boys, then 226 − 66 = 160",
+  "two.z35": "Read to the end, then find the answer.",
+  "two.z35.why": "33 + 91 = 124 saved, then 144 − 124 = 20",
+  "steps": "Do not work it out. What does this story need?",
+  "steps.one": "one sum answers the question",
+  "steps.two": "the first sum gives a number that the second one needs",
+  "steps.gone": "without that number nobody can work it out",
+  "steps.w0": "45 + 12, then + 8",
+  "steps.w1": "210 − 135; the cars do not matter",
+  "steps.w2": "the price of the pen is not told",
+  "steps.w3": "95 − 40; the start does not matter",
+  "steps.w4": "32 − 14, then + 9",
+  "steps.w5": "how much older is not told",
+  "steps.w6": "35 + 28 are sold, then take that from 80",
+  "steps.w7": "14 + 9; the table does not matter",
+  "steps.w8": "how long the book is, is not told, nor for how many days",
+  "steps.w9": "first find out what Dee has: 52 − 17",
+  "steps.w10": "90 − 34; how thick it is does not matter",
+  "steps.w11": "how many break is not told",
+  "steps.w12": "13 + 15, then − 4",
+  "steps.w13": "38 − 9; the word more does not mean plus here",
+  "steps.w14": "how many a full bus holds is not told",
+  "steps.w15": "25 + 18, then take that from 50",
+  "steps.w16": "14 + 22; the shelf does not matter",
+  "steps.w17": "how many more is not told",
+  "steps.w18": "85 + 60 are done, then take that from 200",
+  "steps.w19": "56 − 19",
+  "steps.w20": "how many he had at first is not told",
+  "steps.w21": "48 − 11, then + 5",
+  "steps.w22": "31 − 24; the car does not matter",
+  "steps.w23": "how many the aunt gave is not told",
+  "steps.w24": "7 + 12, then take that from 20",
+  "steps.w25": "75 + 40",
+  "steps.w26": "less than 50 is no exact number",
+  "steps.w27": "26 + 15, then − 10",
+  "steps.w28": "48 − 39",
+  "steps.w29": "how many children there are is not told",
+  "steps.w30": "42 + 23 are taken, then take that from 100",
+  "steps.w31": "17 + 21",
+  "steps.w32": "how long one lap is, is not told",
+  "steps.w33": "first find out what Eli has: 35 + 8",
+  "steps.w34": "first find out how long the blue one is: 60 − 15",
+  "steps.w35": "first find out how many she read yesterday: 20 − 6",
+  "two.z36": "Read to the end, then find the answer.",
+  "two.z36.why": "before the new ones there were 90 − 20 = 70, then 70 + 35 = 105",
+  "two.z37": "Read to the end, then find the answer.",
+  "two.z37.why": "before the new ones there were 130 − 25 = 105, then 105 + 48 = 153",
+  "two.z38": "Read to the end, then find the answer.",
+  "two.z38.why": "before the new ones there were 84 − 18 = 66, then 66 + 56 = 122",
+  "two.z39": "Read to the end, then find the answer.",
+  "two.z39.why": "48 + 37 = 85, then 85 − 69 = 16",
+  "two.z40": "Read to the end, then find the answer.",
+  "two.z40.why": "75 + 68 = 143, then 143 − 119 = 24",
+  "two.z41": "Read to the end, then find the answer.",
+  "two.z41.why": "126 + 57 = 183, then 183 − 145 = 38",
+  "two.z42": "Read to the end, then find the answer.",
+  "two.z42.why": "Eli has 34 + 18 = 52, Dee has 52 + 9 = 61",
+  "two.z43": "Read to the end, then find the answer.",
+  "two.z43.why": "Ana has 57 + 26 = 83, Leo has 83 + 15 = 98",
+  "two.z44": "Read to the end, then find the answer.",
+  "two.z44.why": "Omar has 125 + 40 = 165, Mia has 165 + 35 = 200",
+  "two.z45": "Read to the end, then find the answer.",
+  "two.z45.why": "the large hall has 125 + 40 = 165, together 125 + 165 = 290",
+  "two.z46": "Read to the end, then find the answer.",
+  "two.z46.why": "the large hall has 210 + 65 = 275, together 210 + 275 = 485",
+  "two.z47": "Read to the end, then find the answer.",
+  "two.z47.why": "the large hall has 86 + 28 = 114, together 86 + 114 = 200",
+  "two.z48": "Read to the end, then find the answer.",
+  "two.z48.why": "180 − 75 = 105 are in it, then 300 − 105 = 195",
+  "two.z49": "Read to the end, then find the answer.",
+  "two.z49.why": "140 − 65 = 75 are in it, then 250 − 75 = 175",
+  "two.z50": "Read to the end, then find the answer.",
+  "two.z50.why": "260 − 90 = 170 are in it, then 420 − 170 = 250"
+ }
+}

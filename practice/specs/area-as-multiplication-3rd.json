@@ -1,0 +1,859 @@
+{
+ "topic": "area-as-multiplication-3rd",
+ "understand": {
+  "rows": "a rectangle is filled by rows that are all alike, so rows times tiles in a row counts them all",
+  "two": "one full row and one full column tell you everything",
+  "back": "all the tiles divided by one row gives the number of rows; one more row adds one full row of tiles",
+  "only": "one product is enough only where all rows are alike",
+  "unit": "the answer is in square units"
+ },
+ "can": {
+  "fill": {
+   "claim": "produce",
+   "does": "finds the whole number of tiles from one row and one column"
+  },
+  "back": {
+   "claim": "produce",
+   "does": "finds the number of rows from all the tiles, and what one more row adds"
+  },
+  "real": {
+   "claim": "transfer",
+   "does": "finds out how many sheets cover a real thing with only a few sheets"
+  },
+  "when": {
+   "claim": "explain",
+   "does": "says for which shapes one product is enough, and why"
+  }
+ },
+ "errors": {
+  "adds-instead": {
+   "looks": "adds row and column",
+   "suggests": "may think of the edge",
+   "next": "ask: how many tiles in the second row? and the third?"
+  },
+  "counts-what-lies-there": {
+   "looks": "counts only the tiles that lie there",
+   "suggests": "may not see the empty places",
+   "next": "draw the empty places as squares"
+  },
+  "gives-the-rest": {
+   "looks": "gives the tiles still to be laid",
+   "suggests": "answered another question",
+   "next": "read again: the whole floor"
+  },
+  "one-row-too-many": {
+   "looks": "one row too many",
+   "suggests": "may count the first row twice",
+   "next": "count the rows again: the first row, then one for each tile below it"
+  },
+  "leaves-the-first-row-out": {
+   "looks": "one row too few",
+   "suggests": "may count only the rows below the first one",
+   "next": "ask: how many rows are there with the first one?"
+  },
+  "gives-the-whole-floor": {
+   "looks": "gives the whole floor",
+   "suggests": "took the first step of two",
+   "next": "some tiles lie there already: take them away"
+  },
+  "takes-the-corner-twice": {
+   "looks": "one too few",
+   "suggests": "may take the corner tile away twice",
+   "next": "the corner tile is in the row and in the column, but it is one tile"
+  },
+  "takes-away-instead": {
+   "looks": "takes one row away from all the tiles",
+   "suggests": "may not see rows",
+   "next": "ask: how many rows of that length make all the tiles?"
+  },
+  "multiplies-again": {
+   "looks": "multiplies the two numbers",
+   "suggests": "may multiply whenever it is about area",
+   "next": "all the tiles are counted already: how many times does one row fit?"
+  },
+  "repeats-a-number": {
+   "looks": "gives a number that stands in the question",
+   "suggests": "may have tapped too fast",
+   "next": "read again: what is asked, rows or tiles?"
+  },
+  "one-row-off": {
+   "looks": "one row too many or too few",
+   "suggests": "may have slipped in the times table",
+   "next": "multiply back and compare"
+  },
+  "adds-one-tile-only": {
+   "looks": "adds one tile, not one row",
+   "suggests": "may take a row for one thing",
+   "next": "draw the new row: how many tiles lie in it?"
+  },
+  "adds-the-wrong-side": {
+   "looks": "adds as many tiles as there are rows",
+   "suggests": "may mix up rows and tiles in a row",
+   "next": "ask: how many tiles lie in one row?"
+  }
+ },
+ "lines": {
+  "floor.full": "The floor is a rectangle. How many tiles cover the whole floor?",
+  "floor.full.why": "every row is like the first row; count the rows, the first one and one for each tile below it; then multiply",
+  "floor.left": "The floor is a rectangle. How many tiles are still missing?",
+  "floor.left.why": "find the whole floor first; then take away the tiles that lie there, and count the corner tile once",
+  "side.rows": "How many rows are there?",
+  "side.rows.why": "rows times tiles in a row makes all the tiles; so divide all the tiles by the tiles in one row",
+  "side.next": "How many tiles are there now?",
+  "side.next.why": "all rows are alike: divide to find one row, then add one more row"
+ },
+ "tasks": [
+  {
+   "id": "one-row-one-column",
+   "can": "fill",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "floor",
+    "items": [
+     {
+      "id": "left",
+      "show": "The first row has 3 tiles. The first column has 3 tiles. The corner tile is in both.",
+      "a": "4 tiles",
+      "no": {
+       "9 tiles": "gives-the-whole-floor",
+       "5 tiles": "counts-what-lies-there"
+      }
+     },
+     {
+      "id": "full",
+      "show": "The first row has 4 tiles. Under its first tile, 8 more tiles lie in a column.",
+      "a": "36 tiles",
+      "no": {
+       "32 tiles": "leaves-the-first-row-out",
+       "24 tiles": "gives-the-rest"
+      }
+     },
+     {
+      "id": "left",
+      "show": "The first row has 10 tiles. The first column has 9 tiles. The corner tile is in both.",
+      "a": "72 tiles",
+      "no": {
+       "90 tiles": "gives-the-whole-floor",
+       "71 tiles": "takes-the-corner-twice"
+      }
+     },
+     {
+      "id": "full",
+      "show": "The first row has 7 tiles. Under its first tile, 6 more tiles lie in a column.",
+      "a": "49 tiles",
+      "no": {
+       "42 tiles": "leaves-the-first-row-out",
+       "56 tiles": "one-row-too-many"
+      }
+     },
+     {
+      "id": "left",
+      "show": "The first row has 3 tiles. The first column has 4 tiles. The corner tile is in both.",
+      "a": "6 tiles",
+      "no": {
+       "12 tiles": "gives-the-whole-floor",
+       "5 tiles": "takes-the-corner-twice"
+      }
+     },
+     {
+      "id": "full",
+      "show": "The first row has 9 tiles. Under its first tile, 4 more tiles lie in a column.",
+      "a": "45 tiles",
+      "no": {
+       "13 tiles": "counts-what-lies-there",
+       "32 tiles": "gives-the-rest"
+      }
+     },
+     {
+      "id": "left",
+      "show": "The first row has 5 tiles. The first column has 9 tiles. The corner tile is in both.",
+      "a": "32 tiles",
+      "no": {
+       "13 tiles": "counts-what-lies-there",
+       "31 tiles": "takes-the-corner-twice"
+      }
+     },
+     {
+      "id": "full",
+      "show": "The first row has 5 tiles. Under its first tile, 6 more tiles lie in a column.",
+      "a": "35 tiles",
+      "no": {
+       "30 tiles": "leaves-the-first-row-out",
+       "40 tiles": "one-row-too-many"
+      }
+     },
+     {
+      "id": "left",
+      "show": "The first row has 10 tiles. The first column has 3 tiles. The corner tile is in both.",
+      "a": "18 tiles",
+      "no": {
+       "12 tiles": "counts-what-lies-there",
+       "17 tiles": "takes-the-corner-twice"
+      }
+     },
+     {
+      "id": "full",
+      "show": "The first row has 9 tiles. Under its first tile, 7 more tiles lie in a column.",
+      "a": "72 tiles",
+      "no": {
+       "56 tiles": "gives-the-rest",
+       "81 tiles": "one-row-too-many"
+      }
+     },
+     {
+      "id": "left",
+      "show": "The first row has 3 tiles. The first column has 5 tiles. The corner tile is in both.",
+      "a": "8 tiles",
+      "no": {
+       "15 tiles": "gives-the-whole-floor",
+       "7 tiles": "counts-what-lies-there"
+      }
+     },
+     {
+      "id": "full",
+      "show": "The first row has 9 tiles. Under its first tile, 5 more tiles lie in a column.",
+      "a": "54 tiles",
+      "no": {
+       "45 tiles": "leaves-the-first-row-out",
+       "40 tiles": "gives-the-rest"
+      }
+     },
+     {
+      "id": "left",
+      "show": "The first row has 5 tiles. The first column has 7 tiles. The corner tile is in both.",
+      "a": "24 tiles",
+      "no": {
+       "11 tiles": "counts-what-lies-there",
+       "23 tiles": "takes-the-corner-twice"
+      }
+     },
+     {
+      "id": "full",
+      "show": "The first row has 6 tiles. Under its first tile, 3 more tiles lie in a column.",
+      "a": "24 tiles",
+      "no": {
+       "18 tiles": "leaves-the-first-row-out",
+       "30 tiles": "one-row-too-many"
+      }
+     },
+     {
+      "id": "left",
+      "show": "The first row has 4 tiles. The first column has 5 tiles. The corner tile is in both.",
+      "a": "12 tiles",
+      "no": {
+       "8 tiles": "counts-what-lies-there",
+       "11 tiles": "takes-the-corner-twice"
+      }
+     },
+     {
+      "id": "full",
+      "show": "The first row has 10 tiles. Under its first tile, 7 more tiles lie in a column.",
+      "a": "80 tiles",
+      "no": {
+       "70 tiles": "leaves-the-first-row-out",
+       "63 tiles": "gives-the-rest"
+      }
+     },
+     {
+      "id": "left",
+      "show": "The first row has 6 tiles. The first column has 9 tiles. The corner tile is in both.",
+      "a": "40 tiles",
+      "no": {
+       "54 tiles": "gives-the-whole-floor",
+       "39 tiles": "takes-the-corner-twice"
+      }
+     },
+     {
+      "id": "full",
+      "show": "The first row has 8 tiles. Under its first tile, 3 more tiles lie in a column.",
+      "a": "32 tiles",
+      "no": {
+       "21 tiles": "gives-the-rest",
+       "40 tiles": "one-row-too-many"
+      }
+     },
+     {
+      "id": "left",
+      "show": "The first row has 6 tiles. The first column has 5 tiles. The corner tile is in both.",
+      "a": "20 tiles",
+      "no": {
+       "10 tiles": "counts-what-lies-there",
+       "19 tiles": "takes-the-corner-twice"
+      }
+     },
+     {
+      "id": "full",
+      "show": "The first row has 5 tiles. Under its first tile, 2 more tiles lie in a column.",
+      "a": "15 tiles",
+      "no": {
+       "7 tiles": "adds-instead",
+       "10 tiles": "leaves-the-first-row-out"
+      }
+     },
+     {
+      "id": "left",
+      "show": "The first row has 4 tiles. The first column has 6 tiles. The corner tile is in both.",
+      "a": "15 tiles",
+      "no": {
+       "24 tiles": "gives-the-whole-floor",
+       "14 tiles": "takes-the-corner-twice"
+      }
+     },
+     {
+      "id": "full",
+      "show": "The first row has 3 tiles. Under its first tile, 3 more tiles lie in a column.",
+      "a": "12 tiles",
+      "no": {
+       "9 tiles": "leaves-the-first-row-out",
+       "15 tiles": "one-row-too-many"
+      }
+     },
+     {
+      "id": "left",
+      "show": "The first row has 10 tiles. The first column has 6 tiles. The corner tile is in both.",
+      "a": "45 tiles",
+      "no": {
+       "15 tiles": "counts-what-lies-there",
+       "44 tiles": "takes-the-corner-twice"
+      }
+     },
+     {
+      "id": "full",
+      "show": "The first row has 10 tiles. Under its first tile, 6 more tiles lie in a column.",
+      "a": "70 tiles",
+      "no": {
+       "60 tiles": "leaves-the-first-row-out",
+       "54 tiles": "gives-the-rest"
+      }
+     },
+     {
+      "id": "left",
+      "show": "The first row has 5 tiles. The first column has 6 tiles. The corner tile is in both.",
+      "a": "20 tiles",
+      "no": {
+       "30 tiles": "gives-the-whole-floor",
+       "10 tiles": "counts-what-lies-there"
+      }
+     },
+     {
+      "id": "full",
+      "show": "The first row has 4 tiles. Under its first tile, 5 more tiles lie in a column.",
+      "a": "24 tiles",
+      "no": {
+       "15 tiles": "gives-the-rest",
+       "28 tiles": "one-row-too-many"
+      }
+     },
+     {
+      "id": "left",
+      "show": "The first row has 7 tiles. The first column has 6 tiles. The corner tile is in both.",
+      "a": "30 tiles",
+      "no": {
+       "12 tiles": "counts-what-lies-there",
+       "29 tiles": "takes-the-corner-twice"
+      }
+     },
+     {
+      "id": "full",
+      "show": "The first row has 6 tiles. Under its first tile, 4 more tiles lie in a column.",
+      "a": "30 tiles",
+      "no": {
+       "24 tiles": "leaves-the-first-row-out",
+       "20 tiles": "gives-the-rest"
+      }
+     },
+     {
+      "id": "left",
+      "show": "The first row has 5 tiles. The first column has 5 tiles. The corner tile is in both.",
+      "a": "16 tiles",
+      "no": {
+       "25 tiles": "gives-the-whole-floor",
+       "15 tiles": "takes-the-corner-twice"
+      }
+     },
+     {
+      "id": "full",
+      "show": "The first row has 7 tiles. Under its first tile, 8 more tiles lie in a column.",
+      "a": "63 tiles",
+      "no": {
+       "48 tiles": "gives-the-rest",
+       "70 tiles": "one-row-too-many"
+      }
+     },
+     {
+      "id": "left",
+      "show": "The first row has 5 tiles. The first column has 8 tiles. The corner tile is in both.",
+      "a": "28 tiles",
+      "no": {
+       "12 tiles": "counts-what-lies-there",
+       "27 tiles": "takes-the-corner-twice"
+      }
+     },
+     {
+      "id": "full",
+      "show": "The first row has 8 tiles. Under its first tile, 5 more tiles lie in a column.",
+      "a": "48 tiles",
+      "no": {
+       "40 tiles": "leaves-the-first-row-out",
+       "35 tiles": "gives-the-rest"
+      }
+     },
+     {
+      "id": "left",
+      "show": "The first row has 8 tiles. The first column has 5 tiles. The corner tile is in both.",
+      "a": "28 tiles",
+      "no": {
+       "40 tiles": "gives-the-whole-floor",
+       "12 tiles": "counts-what-lies-there"
+      }
+     },
+     {
+      "id": "full",
+      "show": "The first row has 4 tiles. Under its first tile, 4 more tiles lie in a column.",
+      "a": "20 tiles",
+      "no": {
+       "16 tiles": "leaves-the-first-row-out",
+       "24 tiles": "one-row-too-many"
+      }
+     },
+     {
+      "id": "left",
+      "show": "The first row has 8 tiles. The first column has 9 tiles. The corner tile is in both.",
+      "a": "56 tiles",
+      "no": {
+       "16 tiles": "counts-what-lies-there",
+       "55 tiles": "takes-the-corner-twice"
+      }
+     },
+     {
+      "id": "full",
+      "show": "The first row has 8 tiles. Under its first tile, 8 more tiles lie in a column.",
+      "a": "72 tiles",
+      "no": {
+       "64 tiles": "leaves-the-first-row-out",
+       "56 tiles": "gives-the-rest"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "how-many-rows-and-one-more",
+   "can": "back",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "side",
+    "items": [
+     {
+      "id": "rows",
+      "show": "18 tiles make a rectangle. In each row lie 6 tiles.",
+      "a": "3 rows",
+      "no": {
+       "12 rows": "takes-away-instead",
+       "6 rows": "repeats-a-number"
+      }
+     },
+     {
+      "id": "next",
+      "show": "3 rows make 18 tiles. Now one more row like them is laid.",
+      "a": "24 tiles",
+      "no": {
+       "19 tiles": "adds-one-tile-only",
+       "21 tiles": "adds-the-wrong-side"
+      }
+     },
+     {
+      "id": "rows",
+      "show": "28 tiles make a rectangle. In each row lie 7 tiles.",
+      "a": "4 rows",
+      "no": {
+       "3 rows": "one-row-off",
+       "5 rows": "one-row-off"
+      }
+     },
+     {
+      "id": "next",
+      "show": "4 rows make 28 tiles. Now one more row like them is laid.",
+      "a": "35 tiles",
+      "no": {
+       "29 tiles": "adds-one-tile-only",
+       "42 tiles": "one-row-off"
+      }
+     },
+     {
+      "id": "rows",
+      "show": "40 tiles make a rectangle. In each row lie 8 tiles.",
+      "a": "5 rows",
+      "no": {
+       "32 rows": "takes-away-instead",
+       "320 rows": "multiplies-again"
+      }
+     },
+     {
+      "id": "next",
+      "show": "5 rows make 40 tiles. Now one more row like them is laid.",
+      "a": "48 tiles",
+      "no": {
+       "45 tiles": "adds-the-wrong-side",
+       "40 tiles": "repeats-a-number"
+      }
+     },
+     {
+      "id": "rows",
+      "show": "54 tiles make a rectangle. In each row lie 9 tiles.",
+      "a": "6 rows",
+      "no": {
+       "5 rows": "one-row-off",
+       "486 rows": "multiplies-again"
+      }
+     },
+     {
+      "id": "next",
+      "show": "6 rows make 54 tiles. Now one more row like them is laid.",
+      "a": "63 tiles",
+      "no": {
+       "55 tiles": "adds-one-tile-only",
+       "72 tiles": "one-row-off"
+      }
+     },
+     {
+      "id": "rows",
+      "show": "28 tiles make a rectangle. In each row lie 4 tiles.",
+      "a": "7 rows",
+      "no": {
+       "4 rows": "repeats-a-number",
+       "6 rows": "one-row-off"
+      }
+     },
+     {
+      "id": "next",
+      "show": "7 rows make 28 tiles. Now one more row like them is laid.",
+      "a": "32 tiles",
+      "no": {
+       "35 tiles": "adds-the-wrong-side",
+       "36 tiles": "one-row-off"
+      }
+     },
+     {
+      "id": "rows",
+      "show": "24 tiles make a rectangle. In each row lie 3 tiles.",
+      "a": "8 rows",
+      "no": {
+       "3 rows": "repeats-a-number",
+       "7 rows": "one-row-off"
+      }
+     },
+     {
+      "id": "next",
+      "show": "8 rows make 24 tiles. Now one more row like them is laid.",
+      "a": "27 tiles",
+      "no": {
+       "32 tiles": "adds-the-wrong-side",
+       "30 tiles": "one-row-off"
+      }
+     },
+     {
+      "id": "rows",
+      "show": "45 tiles make a rectangle. In each row lie 5 tiles.",
+      "a": "9 rows",
+      "no": {
+       "40 rows": "takes-away-instead",
+       "5 rows": "repeats-a-number"
+      }
+     },
+     {
+      "id": "next",
+      "show": "9 rows make 45 tiles. Now one more row like them is laid.",
+      "a": "50 tiles",
+      "no": {
+       "46 tiles": "adds-one-tile-only",
+       "45 tiles": "repeats-a-number"
+      }
+     },
+     {
+      "id": "rows",
+      "show": "24 tiles make a rectangle. In each row lie 8 tiles.",
+      "a": "3 rows",
+      "no": {
+       "16 rows": "takes-away-instead",
+       "192 rows": "multiplies-again"
+      }
+     },
+     {
+      "id": "next",
+      "show": "3 rows make 24 tiles. Now one more row like them is laid.",
+      "a": "32 tiles",
+      "no": {
+       "25 tiles": "adds-one-tile-only",
+       "40 tiles": "one-row-off"
+      }
+     },
+     {
+      "id": "rows",
+      "show": "36 tiles make a rectangle. In each row lie 9 tiles.",
+      "a": "4 rows",
+      "no": {
+       "9 rows": "repeats-a-number",
+       "324 rows": "multiplies-again"
+      }
+     },
+     {
+      "id": "next",
+      "show": "4 rows make 36 tiles. Now one more row like them is laid.",
+      "a": "45 tiles",
+      "no": {
+       "37 tiles": "adds-one-tile-only",
+       "40 tiles": "adds-the-wrong-side"
+      }
+     },
+     {
+      "id": "rows",
+      "show": "42 tiles make a rectangle. In each row lie 7 tiles.",
+      "a": "6 rows",
+      "no": {
+       "35 rows": "takes-away-instead",
+       "5 rows": "one-row-off"
+      }
+     },
+     {
+      "id": "next",
+      "show": "6 rows make 42 tiles. Now one more row like them is laid.",
+      "a": "49 tiles",
+      "no": {
+       "43 tiles": "adds-one-tile-only",
+       "48 tiles": "adds-the-wrong-side"
+      }
+     },
+     {
+      "id": "rows",
+      "show": "56 tiles make a rectangle. In each row lie 8 tiles.",
+      "a": "7 rows",
+      "no": {
+       "8 rows": "repeats-a-number",
+       "448 rows": "multiplies-again"
+      }
+     },
+     {
+      "id": "next",
+      "show": "7 rows make 56 tiles. Now one more row like them is laid.",
+      "a": "64 tiles",
+      "no": {
+       "63 tiles": "adds-the-wrong-side",
+       "72 tiles": "one-row-off"
+      }
+     },
+     {
+      "id": "rows",
+      "show": "48 tiles make a rectangle. In each row lie 6 tiles.",
+      "a": "8 rows",
+      "no": {
+       "6 rows": "repeats-a-number",
+       "7 rows": "one-row-off"
+      }
+     },
+     {
+      "id": "next",
+      "show": "8 rows make 48 tiles. Now one more row like them is laid.",
+      "a": "54 tiles",
+      "no": {
+       "56 tiles": "adds-the-wrong-side",
+       "60 tiles": "one-row-off"
+      }
+     },
+     {
+      "id": "rows",
+      "show": "20 tiles make a rectangle. In each row lie 4 tiles.",
+      "a": "5 rows",
+      "no": {
+       "16 rows": "takes-away-instead",
+       "4 rows": "repeats-a-number"
+      }
+     },
+     {
+      "id": "next",
+      "show": "5 rows make 20 tiles. Now one more row like them is laid.",
+      "a": "24 tiles",
+      "no": {
+       "25 tiles": "adds-the-wrong-side",
+       "28 tiles": "one-row-off"
+      }
+     },
+     {
+      "id": "rows",
+      "show": "63 tiles make a rectangle. In each row lie 7 tiles.",
+      "a": "9 rows",
+      "no": {
+       "7 rows": "repeats-a-number",
+       "8 rows": "one-row-off"
+      }
+     },
+     {
+      "id": "next",
+      "show": "9 rows make 63 tiles. Now one more row like them is laid.",
+      "a": "70 tiles",
+      "no": {
+       "64 tiles": "adds-one-tile-only",
+       "72 tiles": "adds-the-wrong-side"
+      }
+     },
+     {
+      "id": "rows",
+      "show": "18 tiles make a rectangle. In each row lie 3 tiles.",
+      "a": "6 rows",
+      "no": {
+       "15 rows": "takes-away-instead",
+       "54 rows": "multiplies-again"
+      }
+     },
+     {
+      "id": "next",
+      "show": "6 rows make 18 tiles. Now one more row like them is laid.",
+      "a": "21 tiles",
+      "no": {
+       "19 tiles": "adds-one-tile-only",
+       "18 tiles": "repeats-a-number"
+      }
+     },
+     {
+      "id": "rows",
+      "show": "35 tiles make a rectangle. In each row lie 7 tiles.",
+      "a": "5 rows",
+      "no": {
+       "4 rows": "one-row-off",
+       "245 rows": "multiplies-again"
+      }
+     },
+     {
+      "id": "next",
+      "show": "5 rows make 35 tiles. Now one more row like them is laid.",
+      "a": "42 tiles",
+      "no": {
+       "36 tiles": "adds-one-tile-only",
+       "40 tiles": "adds-the-wrong-side"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "only-a-few-sheets",
+   "can": "real",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a table top with four straight edges"
+     },
+     {
+      "t": "a rug that is a rectangle"
+     },
+     {
+      "t": "a bed, with the cover pulled flat"
+     }
+    ]
+   },
+   "materials": "10 to 15 sheets of paper, all the same size | {t}",
+   "setup": "say: we want to know how many sheets would cover it, but we do not have enough sheets to cover it",
+   "ask": "ask: how can we find out with only these? | child tries | one way: one row along the long side, one column along the short side, then multiply | ask: what do you do with the strip at the end that is too narrow for a sheet? | then: turn the sheets the other way and find out again; is the number about the same?",
+   "watch": [
+    {
+     "see": "lays one row and one column and multiplies",
+     "means": "sees that all rows are alike",
+     "next": "ask: how do you know what the middle looks like without laying it?"
+    },
+    {
+     "see": "moves the sheets on and counts them all",
+     "means": "right; counting comes before multiplying",
+     "next": "ask: how many in each row? could you stop earlier?"
+    },
+    {
+     "see": "adds the row and the column",
+     "means": "may think of the edge",
+     "next": "ask: how many sheets would lie in the second row?"
+    },
+    {
+     "see": "leaves gaps or overlaps",
+     "means": "then the number does not fit",
+     "next": "ask: does every sheet show in full, with no gaps between?"
+    }
+   ],
+   "safety": "pick up sheets from the floor after: paper slides underfoot"
+  },
+  {
+   "id": "is-one-product-enough",
+   "can": "when",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a rectangle, 6 by 4, drawn standing up",
+      "a": "yes: 6 rows of 4, or 4 columns of 6"
+     },
+     {
+      "s": "an L: 3 rows of 2 squares, and under them 2 rows of 5",
+      "a": "no: the rows are not alike; 3 × 2 and 2 × 5 make 16"
+     },
+     {
+      "s": "a triangle: half of a 6 by 4 rectangle, cut from corner to corner",
+      "a": "no: the rows get shorter; it is half of 24, so 12"
+     },
+     {
+      "s": "a square, 5 by 5",
+      "a": "yes: 5 rows of 5; a square is a special rectangle"
+     }
+    ]
+   },
+   "materials": "squared paper | pencil",
+   "setup": "draw this on the lines: {s}",
+   "ask": "say: Leo says that length times width always works | ask: does one times sum give the space inside here? how can you tell from the rows? | answer: {a} | then child draws one shape where it works and one where it does not",
+   "watch": [
+    {
+     "see": "looks whether all rows are alike",
+     "means": "has the reason",
+     "next": "ask: which other shape has rows that are all alike?"
+    },
+    {
+     "see": "multiplies the longest by the widest",
+     "means": "uses the rule without looking",
+     "next": "draw the full rectangle around it: what is too much?"
+    },
+    {
+     "see": "counts squares one by one",
+     "means": "right, and safe for odd shapes",
+     "next": "ask: where could you use a times sum for a part of it?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "cutting a side into tens and ones": "distributive-property-intro",
+  "measuring two sides of a real thing": "area-of-rectangles-3rd",
+  "stepped shapes": "area-rectilinear-shapes",
+  "the other side from area and side": "area-of-rectangles"
+ },
+ "sources": [
+  "https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=57309&section=3",
+  "https://teachers.yale.edu/curriculum/units/2019/5/1/2"
+ ]
+}

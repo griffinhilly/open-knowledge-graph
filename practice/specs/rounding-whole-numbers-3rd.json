@@ -1,0 +1,710 @@
+{
+ "topic": "rounding-whole-numbers-3rd",
+ "understand": {
+  "two": "one number has a nearest ten and a nearest hundred; read which one is asked",
+  "digit": "for the ten the ones digit decides, for the hundred the tens digit",
+  "from_": "always start from the number itself",
+  "middle": "right in the middle, people agreed to go up",
+  "use": "what the number is for tells which place to take, or to keep it exact"
+ },
+ "can": {
+  "both": {
+   "claim": "produce",
+   "does": "rounds to the ten or the hundred, as asked"
+  },
+  "which": {
+   "claim": "recognize",
+   "does": "tells to which place a number was rounded"
+  },
+  "same": {
+   "claim": "explain",
+   "does": "finds the numbers whose nearest ten and hundred are the same"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "rounds the same number in both ways"
+  },
+  "suit": {
+   "claim": "transfer",
+   "does": "chooses the place that suits the use"
+  }
+ },
+ "errors": {
+  "forgets-that-both-can-fit": {
+   "looks": "names one place, though the answer fits both",
+   "suggests": "may stop at the first place that fits",
+   "next": "round it to the other place too and compare"
+  },
+  "goes-the-wrong-way": {
+   "looks": "takes the round number on the other side",
+   "suggests": "may always go up, may always go down, or not know which way the middle goes",
+   "next": "draw a line between the two round numbers, mark the middle, put the number in"
+  },
+  "mixes-ten-and-hundred": {
+   "looks": "takes a ten for a hundred, or a hundred for a ten",
+   "suggests": "may look only for zeros at the end",
+   "next": "round the number both ways, then look which answer stands here"
+  },
+  "rounds-to-a-bigger-place": {
+   "looks": "rounds to a bigger place than asked",
+   "suggests": "may have read the question too fast",
+   "next": "say the place aloud, then count in steps of it: which two is the number between?"
+  },
+  "rounds-to-a-smaller-place": {
+   "looks": "rounds to a smaller place than asked",
+   "suggests": "may have read the question too fast",
+   "next": "say the place aloud, then count in steps of it: which two is the number between?"
+  },
+  "says-both-too-soon": {
+   "looks": "says both, though only one fits",
+   "suggests": "may think that a hundred always counts as a ten",
+   "next": "a hundred is a ten too, but is it the nearest ten? count"
+  },
+  "wrong-group": {
+   "looks": "picks a group that does not fit",
+   "suggests": "may be guessing, or may not know yet what the question means",
+   "next": "say in your own words what the question asks, then try one easy number"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-the-place",
+   "can": "both",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "roundTo",
+   "params": {
+    "to": [
+     10,
+     100
+    ],
+    "max": 999
+   },
+   "items": 8
+  },
+  {
+   "id": "which-place-was-it",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "place",
+    "groups": {
+     "ten": "to the nearest ten",
+     "hun": "to the nearest hundred",
+     "both": "both give this"
+    },
+    "items": [
+     {
+      "t": "807 → 810",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-ten-and-hundred",
+       "both": "says-both-too-soon"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "289 → 290",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-ten-and-hundred",
+       "both": "says-both-too-soon"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "751 → 750",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-ten-and-hundred",
+       "both": "says-both-too-soon"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "147 → 150",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-ten-and-hundred",
+       "both": "says-both-too-soon"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "587 → 590",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-ten-and-hundred",
+       "both": "says-both-too-soon"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "336 → 340",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-ten-and-hundred",
+       "both": "says-both-too-soon"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "274 → 270",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-ten-and-hundred",
+       "both": "says-both-too-soon"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "241 → 240",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-ten-and-hundred",
+       "both": "says-both-too-soon"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "218 → 220",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-ten-and-hundred",
+       "both": "says-both-too-soon"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "429 → 430",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-ten-and-hundred",
+       "both": "says-both-too-soon"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "666 → 670",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-ten-and-hundred",
+       "both": "says-both-too-soon"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "141 → 140",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-ten-and-hundred",
+       "both": "says-both-too-soon"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "581 → 580",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-ten-and-hundred",
+       "both": "says-both-too-soon"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "464 → 500",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-ten-and-hundred",
+       "both": "says-both-too-soon"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "494 → 500",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-ten-and-hundred",
+       "both": "says-both-too-soon"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "783 → 800",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-ten-and-hundred",
+       "both": "says-both-too-soon"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "731 → 700",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-ten-and-hundred",
+       "both": "says-both-too-soon"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "178 → 200",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-ten-and-hundred",
+       "both": "says-both-too-soon"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "709 → 700",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-ten-and-hundred",
+       "both": "says-both-too-soon"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "314 → 300",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-ten-and-hundred",
+       "both": "says-both-too-soon"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "348 → 300",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-ten-and-hundred",
+       "both": "says-both-too-soon"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "487 → 500",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-ten-and-hundred",
+       "both": "says-both-too-soon"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "105 → 100",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-ten-and-hundred",
+       "both": "says-both-too-soon"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "463 → 500",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-ten-and-hundred",
+       "both": "says-both-too-soon"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "981 → 1,000",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-ten-and-hundred",
+       "both": "says-both-too-soon"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "524 → 500",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-ten-and-hundred",
+       "both": "says-both-too-soon"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "202 → 200",
+      "g": "both",
+      "e": {
+       "ten": "forgets-that-both-can-fit",
+       "hun": "forgets-that-both-can-fit"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "699 → 700",
+      "g": "both",
+      "e": {
+       "ten": "forgets-that-both-can-fit",
+       "hun": "forgets-that-both-can-fit"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "496 → 500",
+      "g": "both",
+      "e": {
+       "ten": "forgets-that-both-can-fit",
+       "hun": "forgets-that-both-can-fit"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "198 → 200",
+      "g": "both",
+      "e": {
+       "ten": "forgets-that-both-can-fit",
+       "hun": "forgets-that-both-can-fit"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "403 → 400",
+      "g": "both",
+      "e": {
+       "ten": "forgets-that-both-can-fit",
+       "hun": "forgets-that-both-can-fit"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "596 → 600",
+      "g": "both",
+      "e": {
+       "ten": "forgets-that-both-can-fit",
+       "hun": "forgets-that-both-can-fit"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "498 → 500",
+      "g": "both",
+      "e": {
+       "ten": "forgets-that-both-can-fit",
+       "hun": "forgets-that-both-can-fit"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "398 → 400",
+      "g": "both",
+      "e": {
+       "ten": "forgets-that-both-can-fit",
+       "hun": "forgets-that-both-can-fit"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "397 → 400",
+      "g": "both",
+      "e": {
+       "ten": "forgets-that-both-can-fit",
+       "hun": "forgets-that-both-can-fit"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "803 → 800",
+      "g": "both",
+      "e": {
+       "ten": "forgets-that-both-can-fit",
+       "hun": "forgets-that-both-can-fit"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "902 → 900",
+      "g": "both",
+      "e": {
+       "ten": "forgets-that-both-can-fit",
+       "hun": "forgets-that-both-can-fit"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "598 → 600",
+      "g": "both",
+      "e": {
+       "ten": "forgets-that-both-can-fit",
+       "hun": "forgets-that-both-can-fit"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "499 → 500",
+      "g": "both",
+      "e": {
+       "ten": "forgets-that-both-can-fit",
+       "hun": "forgets-that-both-can-fit"
+      },
+      "w": "w38"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-answer-for-two-questions",
+   "can": "same",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": 400,
+      "a": 395,
+      "b": 404,
+      "x": 408,
+      "rx": 410,
+      "x2": 393,
+      "rx2": 390
+     },
+     {
+      "h": 700,
+      "a": 695,
+      "b": 704,
+      "x": 712,
+      "rx": 710,
+      "x2": 688,
+      "rx2": 690
+     },
+     {
+      "h": 200,
+      "a": 195,
+      "b": 204,
+      "x": 206,
+      "rx": 210,
+      "x2": 191,
+      "rx2": 190
+     },
+     {
+      "h": 500,
+      "a": 495,
+      "b": 504,
+      "x": 511,
+      "rx": 510,
+      "x2": 487,
+      "rx2": 490
+     },
+     {
+      "h": 900,
+      "a": 895,
+      "b": 904,
+      "x": 907,
+      "rx": 910,
+      "x2": 892,
+      "rx2": 890
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {h}",
+   "ask": "say: a number is {h} to the nearest ten and also {h} to the nearest hundred | ask: which number could it be? find them all | then: someone says {x} fits too, because it is close to {h}. What do you say? and {x2}? | answer: {a} to {b}; {x} goes to {rx} and {x2} to {rx2} when you round to ten",
+   "watch": [
+    {
+     "see": "finds numbers above {h} only",
+     "means": "may think that rounding just cuts off digits",
+     "next": "ask: which numbers just below {h} go up to it?"
+    },
+    {
+     "see": "gives numbers such as {x}",
+     "means": "may have checked only the hundred",
+     "next": "ask: now round it to the nearest ten"
+    },
+    {
+     "see": "finds all ten and knows that there are no more",
+     "means": "may keep both questions in mind",
+     "next": "ask: why are there exactly ten?"
+    },
+    {
+     "see": "leaves out {a}",
+     "means": "it lies in the middle and goes up by agreement",
+     "next": "ask: how far is it from both tens?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "three-digits-six-numbers",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "2, 5, 8",
+      "t": "258: 260 and 300; 285: 290 and 300; 528: 530 and 500; 582: 580 and 600; 825: 830 and 800; 852: 850 and 900",
+      "s": "258 and 285 both go to 300"
+     },
+     {
+      "d": "3, 4, 7",
+      "t": "347: 350 and 300; 374: 370 and 400; 437: 440 and 400; 473: 470 and 500; 734: 730 and 700; 743: 740 and 700",
+      "s": "374 and 437 both go to 400; 734 and 743 both go to 700"
+     },
+     {
+      "d": "1, 6, 9",
+      "t": "169: 170 and 200; 196: 200 and 200; 619: 620 and 600; 691: 690 and 700; 916: 920 and 900; 961: 960 and 1,000",
+      "s": "169 and 196 both go to 200"
+     }
+    ]
+   },
+   "materials": "three slips of paper with the digits {d}, paper and a pencil",
+   "setup": "lay out the three digits",
+   "ask": "say: make every number with three digits that you can. Round each one twice: to the nearest ten, then to the nearest hundred, both times from the number itself | ask: do any two go to the same hundred? | answer, ten and hundred: {t} | {s}",
+   "watch": [
+    {
+     "see": "rounds the ten to a hundred, not the number itself",
+     "means": "a slip that often does no harm, but is not safe",
+     "next": "say: go back to the number you made"
+    },
+    {
+     "see": "finds fewer than six numbers",
+     "means": "may have no order",
+     "next": "ask: what can you make that starts with the first digit? and with the second?"
+    },
+    {
+     "see": "gives the ten twice, or the hundred twice",
+     "means": "may mix up the two questions",
+     "next": "write ten and hundred above two columns"
+    },
+    {
+     "see": "sees which digit to ask for each question",
+     "means": "may know why the two answers differ",
+     "next": "ask: which digit never matters for the hundred?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "which-round-number-helps",
+   "can": "suit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a book has 283 pages, and a friend asks if it is long",
+      "a": "about 280 or about 300, both tell the friend enough"
+     },
+     {
+      "s": "two teams have 283 and 279 points, and you must say who won",
+      "a": "the exact numbers; to the nearest ten both have 280"
+     },
+     {
+      "s": "283 guests each need a chair",
+      "a": "the exact number, or some more; with 280 chairs three guests would stand"
+     },
+     {
+      "s": "a town built three bridges, 212, 243 and 238 feet long, and you want to say which is longest without the exact number",
+      "a": "the nearest ten: 210, 240 and 240 already leaves two alike, and the nearest hundred makes all three 200; so here you need the exact numbers"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "tell: {s}",
+   "ask": "ask: which would you use here: the exact number, the nearest ten or the nearest hundred? why? | answer: {a} | then: find a case at home for each of the three",
+   "watch": [
+    {
+     "see": "gives a reason that fits the use",
+     "means": "may see that rounding serves a purpose",
+     "next": "ask: when would your choice be a bad one?"
+    },
+    {
+     "see": "always wants the exact number",
+     "means": "it is never wrong, only sometimes more than anyone needs",
+     "next": "ask: would you say it like that to a friend?"
+    },
+    {
+     "see": "chooses another way with a good reason",
+     "means": "right too; the reason is what counts",
+     "next": "ask what would change their mind"
+    },
+    {
+     "see": "always takes the hundred because it is easy",
+     "means": "may not think of what gets lost",
+     "next": "ask: what would go wrong here?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "one place at a time": "rounding-to-nearest-ten, rounding-to-nearest-hundred",
+  "rounding twice in a row": "rounding-nearest-hundred-3rd",
+  "thousands": "rounding-whole-numbers"
+ },
+ "sources": [
+  "https://tasks.illustrativemathematics.org/content-standards/tasks/1807",
+  "https://www.ncetm.org.uk/media/plwiuq5p/pska-num-q7.pdf",
+  "https://doe.virginia.gov/home/showpublisheddocument/30476/638046499570600000 (summary only)"
+ ],
+ "lines": {
+  "place": "This number was rounded. How?",
+  "place.ten": "the answer is the nearest ten, not the nearest hundred",
+  "place.hun": "the answer is the nearest hundred, not the nearest ten",
+  "place.both": "the nearest ten is also the nearest hundred",
+  "place.w0": "the nearest ten is 810; the nearest hundred would be 800",
+  "place.w1": "the nearest ten is 290; the nearest hundred would be 300",
+  "place.w2": "the nearest ten is 750; the nearest hundred would be 800",
+  "place.w3": "the nearest ten is 150; the nearest hundred would be 100",
+  "place.w4": "the nearest ten is 590; the nearest hundred would be 600",
+  "place.w5": "the nearest ten is 340; the nearest hundred would be 300",
+  "place.w6": "the nearest ten is 270; the nearest hundred would be 300",
+  "place.w7": "the nearest ten is 240; the nearest hundred would be 200",
+  "place.w8": "the nearest ten is 220; the nearest hundred would be 200",
+  "place.w9": "the nearest ten is 430; the nearest hundred would be 400",
+  "place.w10": "the nearest ten is 670; the nearest hundred would be 700",
+  "place.w11": "the nearest ten is 140; the nearest hundred would be 100",
+  "place.w12": "the nearest ten is 580; the nearest hundred would be 600",
+  "place.w13": "the nearest hundred is 500; the nearest ten would be 460",
+  "place.w14": "the nearest hundred is 500; the nearest ten would be 490",
+  "place.w15": "the nearest hundred is 800; the nearest ten would be 780",
+  "place.w16": "the nearest hundred is 700; the nearest ten would be 730",
+  "place.w17": "the nearest hundred is 200; the nearest ten would be 180",
+  "place.w18": "the nearest hundred is 700; the nearest ten would be 710",
+  "place.w19": "the nearest hundred is 300; the nearest ten would be 310",
+  "place.w20": "the nearest hundred is 300; the nearest ten would be 350",
+  "place.w21": "the nearest hundred is 500; the nearest ten would be 490",
+  "place.w22": "the nearest hundred is 100; the nearest ten would be 110",
+  "place.w23": "the nearest hundred is 500; the nearest ten would be 460",
+  "place.w24": "the nearest hundred is 1000; the nearest ten would be 980",
+  "place.w25": "the nearest hundred is 500; the nearest ten would be 520",
+  "place.w26": "202 is 2 from 200, and no other ten is nearer",
+  "place.w27": "699 is 1 from 700, and no other ten is nearer",
+  "place.w28": "496 is 4 from 500, and no other ten is nearer",
+  "place.w29": "198 is 2 from 200, and no other ten is nearer",
+  "place.w30": "403 is 3 from 400, and no other ten is nearer",
+  "place.w31": "596 is 4 from 600, and no other ten is nearer",
+  "place.w32": "498 is 2 from 500, and no other ten is nearer",
+  "place.w33": "398 is 2 from 400, and no other ten is nearer",
+  "place.w34": "397 is 3 from 400, and no other ten is nearer",
+  "place.w35": "803 is 3 from 800, and no other ten is nearer",
+  "place.w36": "902 is 2 from 900, and no other ten is nearer",
+  "place.w37": "598 is 2 from 600, and no other ten is nearer",
+  "place.w38": "499 is 1 from 500, and no other ten is nearer"
+ }
+}

@@ -25,48 +25,63 @@ status: validated
 # Artificial Selection and Selective Breeding
 
 ## Core Idea
-Artificial selection, or selective breeding, happens when people choose which plants or animals get to reproduce based on traits they want. Over many generations, the chosen traits become more common and more pronounced in the population. Dog breeds and crop plants were shaped this way, starting from wild ancestors. Artificial selection works like natural selection, except that people decide which traits are favored, and it only works on traits that vary and are passed from parents to offspring.
+Artificial selection, or selective breeding, happens when people choose which plants or animals get to reproduce based on traits they want. After many rounds, more and more of them have the wanted feature, and it gets stronger. Dog breeds and crop plants were shaped this way, starting from wild ancestors. Artificial selection works like natural selection, except that people decide which traits are favored, and it only works on traits that vary and are passed from parents to offspring.
 
 ## How It's Best Learned
-Show pictures of broccoli, cabbage, kale, cauliflower and Brussels sprouts and reveal that they all come from one wild mustard species. Then run a simple simulation: start with a population of paper "plants" of different heights, let students choose the tallest to "breed" each round, and track the average height. Compare the results with a round in which the environment, not the students, picks survivors.
+1. At a store or in pictures, look at cabbage, kale, broccoli, cauliflower, Brussels sprouts and kohlrabi. All six were bred from one wild plant. Which part of each got large: leaves, one big bud, side buds, flower buds or stem?
+2. Be the breeder with paper and one die. Write six plants with the heights 8, 9, 10, 10, 11 and 12. Choose the two tallest as parents. Each has three young. A young one is as tall as its parent, changed by the die: 1 is two less, 2 is one less, 3 and 4 no change, 5 is one more, 6 two more. Play four rounds. How did the average change?
+3. Do it again and pick the parents with closed eyes. What is different?
+4. Ask of each story: did people pick the parents, nature decide, or only one living thing change?
+5. Think of a wish for a new breed. Can it work? Is it fair to the animal?
+
+A die is a choking risk for a child under 3 or one who mouths things.
+
+If you are stuck, ask, "What would the young of this one be born like?"
 
 ## Common Misconceptions
-- Breeders can create any trait they want. (Selection can only work with variation that already exists in the population or that arises by mutation; it cannot produce a trait from nothing.)
-- Selective breeding is the same as genetic engineering. (Selective breeding chooses which individuals mate; genetic engineering changes DNA directly in the laboratory.)
-- Traits favored by breeders always help the organism survive. (Many bred traits, such as very short snouts in some dog breeds, can harm the animal's health and would be selected against in the wild.)
+- You may think breeders can make any feature. They can only choose among differences that are there and are passed on. Now and then a new difference turns up by chance.
+- You may think training, good food or a cut tail is breeding. That changes one body. Its young are born without it.
+- You may think breeding and changing DNA in a lab are the same. A breeder only chooses the parents.
+- You may think a bred animal is always better off. People choose what they like. Some dogs with very short faces have trouble breathing.
 
 ## Questions
 
 ```yaml
-- question: "Broccoli, cabbage, kale and cauliflower look very different. What do they have in common?"
+- question: "Broccoli, cabbage, kale and cauliflower look very different. Where do they come from?"
   type: multiple-choice
-  options: ["They come from four different wild plants", "They were all bred by people from one wild mustard species", "They are the same plant grown in different soils", "They were made by genetic engineering in the last 50 years"]
+  options: ["Four wild plants from four countries", "One wild plant, bred for different parts", "One plant, grown in four kinds of soil", "A lab, where they were made some 50 years ago"]
   answer: 1
-  explanation: "All of these vegetables belong to the species Brassica oleracea. Farmers over many centuries selected different parts of the wild plant: large leaves for kale, a tight leaf bud for cabbage, and flower clusters for broccoli and cauliflower."
+  explanation: "All are one species, Brassica oleracea. Over many centuries farmers chose for different parts: open leaves gave kale, a tight leaf bud gave cabbage, and thick flower buds gave broccoli and cauliflower."
 - question: "A farmer can breed a cow that gives purple milk as long as she keeps selecting for it, even if no cow has ever had any trace of that trait."
   type: true-false
   answer: false
-  explanation: "Selection can only act on heritable variation that exists. If no cow carries genes for purple milk, choosing parents cannot produce it. Breeders can only make existing traits more common or more extreme."
+  explanation: "Choosing works only with differences that are there and are passed on. If no cow carries genes for purple milk, choosing parents cannot produce it. Breeders can only make existing traits more common or more extreme."
 - question: "How is artificial selection similar to natural selection, and how is it different?"
   type: short-answer
   answer: "In both, individuals with certain heritable traits reproduce more, so those traits become more common over generations. In artificial selection people choose which traits are favored; in natural selection the environment does, by affecting which individuals survive and reproduce."
   explanation: "Charles Darwin used this comparison in On the Origin of Species (1859), whose first chapter discusses variation in domesticated animals and plants such as pigeons, before he turned to natural selection."
-- question: "Corn (maize) was bred from a wild grass called teosinte. What did early farmers most likely do?"
+- question: "Corn was bred from a wild grass called teosinte. What did farmers most likely do?"
   type: multiple-choice
-  options: ["They planted seeds only from plants with the largest, most useful ears, generation after generation", "They waited for teosinte to change by itself in one year", "They mixed teosinte with wheat to make corn", "They grew teosinte in the dark"]
+  options: ["They sowed seed from the plants they liked best", "They waited until the grass changed by itself", "They crossed the grass with wheat and with barley", "They fed one plant until it became corn"]
   answer: 0
-  explanation: "By saving and planting seeds from the plants with the traits they liked, such as larger ears and kernels that stayed on the cob, farmers in what is now Mexico gradually turned teosinte into maize over thousands of years."
+  explanation: "Again and again, people sowed seed from the best plants, such as those with more and softer grains that stayed on the cob. Over thousands of years, in what is now Mexico, the wild grass became corn."
 ```
 
 ## Explainer
-A Chihuahua and a Great Dane look nothing alike, yet both are dogs, and both descend from wolves. How did one species turn into hundreds of different-looking breeds? The answer is artificial selection.
+A tiny Chihuahua and a huge Great Dane are both dogs. Both come from wolves. How did that happen?
 
-Every population has variation. Some wolves were calmer around people, some puppies were smaller, some plants had bigger seeds. Many of these differences are inherited, passed from parents to offspring through their genes. When people choose which individuals get to breed, they decide which of these inherited traits get passed on. If a breeder lets only the smallest dogs have puppies, and then lets only the smallest of those puppies breed, the dogs get smaller generation after generation.
+No two living things are quite alike. One wolf was calmer near people than another. Some differences like this are passed on from parents to their young.
 
-Crops show the same process. The wild mustard plant Brassica oleracea grows along European coasts. Farmers who favored plants with big leaves eventually produced kale. Those who favored a tight cluster of leaves at the top produced cabbage. Those who favored large flower clusters produced broccoli and cauliflower. All of these vegetables are still one species. Corn, or maize, came from a wild grass called teosinte in what is now Mexico. Teosinte has a tiny ear with a few hard kernels. Over thousands of years, farmers who saved seed from the best plants turned it into the large, many-kerneled ears we eat today.
+People can choose the parents. This is selective breeding.
 
-Charles Darwin paid close attention to breeders. The first chapter of On the Origin of Species, published in 1859, is about variation in domesticated animals and plants, including the many breeds of pigeons. Darwin argued that if people could change a species so much in a few thousand years, nature could do the same over much longer times. In nature, the "breeder" is the environment. Individuals whose traits help them survive and reproduce leave more offspring. Darwin called this natural selection.
+Say a breeder wants small dogs. Only the smallest ones get to have puppies. Then the smallest of those puppies are picked as parents. After many rounds, the dogs are smaller than at the start.
 
-Artificial selection has limits. It can only work with traits that already vary and are inherited. It is also different from genetic engineering, in which scientists change an organism's DNA directly. Finally, traits people want are not always good for the organism. Some dog breeds have such short snouts that they have trouble breathing, and some crop plants could not survive without farmers to plant and protect them.
+Farmers did the same with one wild plant, a kind of mustard. Big leaves gave kale. A tight bud of leaves gave cabbage. Flower buds gave broccoli and cauliflower. Side buds gave Brussels sprouts, and a thick stem gave kohlrabi.
 
-Artificial selection shows, on a timescale people can watch, how choosing which individuals reproduce changes the traits of a population.
+Corn came from a wild grass in Mexico called teosinte. Its ear has only ten to twelve kernels, each in a hard case. Farmers saved seed from the best plants and got the big ears we eat.
+
+Charles Darwin studied breeders. He saw that nature can choose too: those with features that help them live leave more young.
+
+Breeding works only with differences that are passed on. A trained dog has puppies that must learn everything anew.
+
+What people like is not always good for an animal. Some dogs with very short faces have trouble breathing. Breeders can choose parents that breathe freely.

@@ -1,0 +1,113 @@
+{
+ "title": "Describing parts in the wrong place",
+ "intro": "Your child is learning that a reader ties a describing part to the words beside it, so a part in the wrong place can say something silly.",
+ "errors": {
+  "reads-what-is-meant": {
+   "means": "Your child knows what is meant and reads that.",
+   "next": "Draw just what the words say."
+  },
+  "each-beginning-is-wrong": {
+   "means": "Your child may have learned to be careful with such beginnings.",
+   "next": "Ask, \"Who is meant? Is that one named in the beginning, or right after the comma?\""
+  },
+  "mixes-the-two-kinds": {
+   "means": "Your child may not yet look for the part that causes the trouble.",
+   "next": "Ask, \"Which words make you laugh? Where do they stand?\""
+  },
+  "taps-the-one-meant": {
+   "means": "Your child is reading for the sense.",
+   "next": "Ask, \"Who or what stands right after the comma?\""
+  },
+  "taps-inside-the-beginning": {
+   "means": "Your child may not see where the beginning ends.",
+   "next": "Cover everything up to the comma."
+  },
+  "taps-another-word": {
+   "means": "Your child may be guessing, or may not know the question yet.",
+   "next": "Read the sentence aloud and ask the question again, word by word."
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups are not clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "clear-or-silly": {
+   "title": "Clear or silly?",
+   "about": "This checks whether your child can tell a clear sentence from two kinds of misplaced parts."
+  },
+  "who-is-it-tied-to": {
+   "title": "Who is it tied to?",
+   "about": "This checks whether your child can find the word that the beginning is tied to."
+  },
+  "draw-what-it-says": {
+   "title": "Draw what it says",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this sentence: {l}",
+   "say": "Say, \"Draw just what the words say, and not what the writer meant.\" The silly picture shows {p}. Then say, \"Mend the sentence so that the picture is a normal one.\" One way: {a} Ask, \"Did you move a part, or did you name who did it?\" Then your child writes a silly sentence for you to draw.",
+   "values": {
+    "While I was running for the bus, my hat fell off. / Running for the bus, I lost my hat.": "While I was running for the bus, my hat fell off. Another way: Running for the bus, I lost my hat."
+   },
+   "watch": [
+    {
+     "see": "Draws the normal picture.",
+     "means": "Your child reads what is meant, as all good readers do.",
+     "next": "Ask, \"Who stands right after the comma?\" or \"What stands just before the last part?\""
+    },
+    {
+     "see": "Mends it with two short sentences.",
+     "means": "That is a good way.",
+     "next": "Ask, \"Can you also do it in one?\""
+    },
+    {
+     "see": "Keeps the silly one.",
+     "means": "Jokes work like that.",
+     "next": "Ask, \"Where would you want it, and where not?\""
+    },
+    {
+     "see": "Says that everybody understands it anyway.",
+     "means": "That is often true.",
+     "next": "Ask, \"Which one did you have to read twice?\""
+    }
+   ]
+  },
+  "almost-in-two-places": {
+   "title": "Almost in two places",
+   "materials": "Paper and a pencil. Play it with blocks or socks.",
+   "setup": "Write both sentences: {a} {b}",
+   "say": "Say, \"Draw or play both. What is different?\" The answer: {n}. Ask, \"Which word does the small word lean on?\" In talk, many people put it in front of the verb and mean the other thing, and the voice helps. Then your child makes a pair of sentences with only, almost, nearly or just.",
+   "watch": [
+    {
+     "see": "Says both are the same.",
+     "means": "In talk the two are often used alike.",
+     "next": "Ask, \"How many eggs are on the floor?\""
+    },
+    {
+     "see": "Sees both readings in one of them.",
+     "means": "That is right. Some sentences keep two.",
+     "next": "Ask, \"How could you write it so that only one is left?\""
+    },
+    {
+     "see": "Plays it with things.",
+     "means": "That is the best proof.",
+     "next": "Use blocks or socks, not eggs."
+    },
+    {
+     "see": "Puts the small word in a third place.",
+     "means": "This is worth a try.",
+     "next": "Read it aloud and ask, \"What does it say now?\""
+    }
+   ],
+   "safety": "Play it with blocks or socks."
+  }
+ },
+ "lines": {
+  "spot": "Read it just as it stands. Is it clear? Tap one. Then tap the check mark.",
+  "spot.k": "Each part stands beside the word it belongs to.",
+  "spot.o": "Ask who or what the beginning is meant for. That one is not named right after the comma.",
+  "spot.p": "The last part is tied to the word just before it, and it was meant for another.",
+  "tied": "Read it just as it stands, even if it is silly. Who or what does the beginning tell about? Tap one word. Then tap the check mark.",
+  "tied.why": "The beginning is tied to the one that the main part is about. If that is silly, the sentence needs mending.",
+  "spot.named": "The beginning itself names who does it. So nobody can be mixed up."
+ }
+}

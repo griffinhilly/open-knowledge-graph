@@ -1,0 +1,192 @@
+{
+ "title": "How people grow and change",
+ "intro": "Your child is learning that people change all life long: some changes the body makes by itself, some are learned and some are agreed on by people.",
+ "errors": {
+  "thinks-skills-come-by-themselves": {
+   "means": "It may look to your child as if a skill just came one day.",
+   "next": "Ask, \"Would it come without ever trying?\""
+  },
+  "thinks-rules-are-nature": {
+   "means": "Your child may take a rule of people for a change of the body, since birthdays feel like nature.",
+   "next": "Ask, \"Is it the same in all countries?\""
+  },
+  "thinks-growing-is-learned": {
+   "means": "Your child may think that one can practice a change of the body.",
+   "next": "Ask, \"Could you practice getting taller?\""
+  },
+  "thinks-all-go-at-one-speed": {
+   "means": "Your child may be comparing with others and expect one timetable for all.",
+   "next": "Say, \"Bodies have their own clocks, and early is not better.\""
+  },
+  "thinks-grown-means-finished": {
+   "means": "Change in grown people is slow and hard to see.",
+   "next": "Ask, \"What might a grandparent learn this year?\""
+  },
+  "thinks-size-tells-age": {
+   "means": "Your child may read age or ability from size, since larger ones are often older.",
+   "next": "Ask, \"Who do you know in a story who is small and old?\""
+  },
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Read it aloud together and say what makes it belong there."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may be starting from the end, or may have read the question the other way round.",
+   "next": "Ask, \"Where does the question begin?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the steps and not yet what leads to what. With three steps this can also be a guess.",
+   "next": "Tell the steps as a short story and listen for what cannot come yet."
+  },
+  "picks-an-odd-reason": {
+   "means": "Your child may not link the part and its job yet.",
+   "next": "Ask, \"What would go wrong without it?\""
+  }
+ },
+ "tasks": {
+  "body-learned-agreed": {
+   "title": "Body, learned or agreed?",
+   "about": "This checks whether your child can tell a change of the body, something learned and something agreed on apart."
+  },
+  "small-steps": {
+   "title": "Small steps",
+   "about": "This checks whether your child can put small steps on the way in order."
+  },
+  "what-would-you-say": {
+   "title": "What would you say?",
+   "about": "This checks whether your child can give a reason in a made-up case."
+  },
+  "a-place-for-everyone": {
+   "title": "A place for everyone",
+   "materials": "Large paper and a pencil.",
+   "setup": "Plan {spot} for five made-up people: a baby of eight months, a toddler, a child of nine, a teenager and somebody of eighty.",
+   "say": "Say, \"Each of the five must have a good hour here.\" Ask for each, \"What can this person do by now? What is hard? What do they need?\" Your child draws one thing for each, such as {few}. Often forgotten are {miss}. Then say, \"One of the five uses a wheelchair. What do you change?\" Ask, \"Could you know that from the age?\" No.",
+   "watch": [
+    {
+     "see": "Thinks from what the person can do and wants.",
+     "means": "Your child may see the stage from the inside.",
+     "next": "Ask, \"What would the teenager say about your plan?\""
+    },
+    {
+     "see": "Gives the old person only a chair.",
+     "means": "Your child may see only what gets harder.",
+     "next": "Ask, \"What could they be very good at?\""
+    },
+    {
+     "see": "Leaves the teenager out.",
+     "means": "This often happens in real plans too.",
+     "next": "Ask, \"Where do teenagers go in our town?\""
+    },
+    {
+     "see": "Tells about a baby or a grandparent at home.",
+     "means": "Your child may know a lot.",
+     "next": "Listen. Do not ask further if your child does not want to."
+    }
+   ],
+   "safety": "This is a plan on paper only, and nothing is built."
+  },
+  "one-message-four-ages": {
+   "title": "One message, four ages",
+   "materials": "You need nothing.",
+   "setup": "The message is: {msg}.",
+   "say": "Say, \"Tell this to a toddler, to somebody of your age, to a teenager and to somebody of eighty. I play them one by one.\" Possible ways. Toddler: {tod} Your child's age: {child} Teenager: {teen} Eighty: {old} Ask, \"What did you change? What stayed the same?\" The truth, and being kind.",
+   "watch": [
+    {
+     "see": "Changes how much is said, and keeps the truth.",
+     "means": "Your child may think about what the other one can use.",
+     "next": "Ask, \"What if the toddler cannot hear?\""
+    },
+    {
+     "see": "Talks to the old person like to a toddler.",
+     "means": "This is often heard, and it is not kind.",
+     "next": "Ask, \"What does somebody of eighty know that you do not?\""
+    },
+    {
+     "see": "Says the same to all four.",
+     "means": "Your child may not have met many ages.",
+     "next": "Play the toddler and do not understand a word."
+    }
+   ],
+   "safety": "This is only talk, with no real stove.",
+   "values": {
+    "show the shoes: shoes on! then we go. ten minutes mean nothing yet": "show the shoes and say, \"Shoes on! Then we go.\" Ten minutes mean nothing yet.",
+    "we go in ten minutes. finish your page and put on your shoes": "\"We go in ten minutes. Finish your page and put on your shoes.\"",
+    "the bus leaves at 4:15. can you be at the door by five past?": "\"The bus leaves at 4:15. Can you be at the door by five past?\"",
+    "we leave at five past four, if that is good for you. do you need anything?": "\"We leave at five past four, if that is good for you. Do you need anything?\"",
+    "stop! hot! and carry them away; words alone are not enough": "say, \"Stop! Hot!\" and carry them away. Words alone are not enough.",
+    "the stove is hot, also when it no longer glows. stay behind this line": "\"The stove is hot, also when it no longer glows. Stay behind this line.\"",
+    "cat sleeps. shh. and go to another room together": "say, \"Cat sleeps. Shh.\" Then go to another room together.",
+    "the cat is ill. noise frightens her, so we play next door today": "\"The cat is ill. Noise frightens her, so we play next door today.\"",
+    "the vet says no noise until Friday. could you use headphones?": "\"The vet says no noise until Friday. Could you use headphones?\"",
+    "the cat is ill, so we keep the radio low. would you like to sit with her?": "\"The cat is ill, so we keep the radio low. Would you like to sit with her?\"",
+    "the burner stays hot for a while after it is off. turn the handles in": "\"The burner stays hot for a while after it is off. Turn the handles in.\"",
+    "careful, I have just used the left burner": "\"Careful, I have just used the left burner.\""
+   }
+  },
+  "how-i-learned-it": {
+   "title": "How I learned it",
+   "materials": "Paper and a pencil, if you like.",
+   "setup": "Your child picks {ask1}. Small things count as well.",
+   "say": "Say, \"Show it or tell me.\" Ask, \"Which steps were there on the way?\" Draw them as stairs, three to five of them. Ask, \"{more}\" Ask, \"Did your body have to change for it, or did you have to practice, or both?\" Then tell your child something that you are learning yourself.",
+   "watch": [
+    {
+     "see": "Finds small steps.",
+     "means": "Your child may see how learning goes.",
+     "next": "Ask, \"What will the next stair be?\""
+    },
+    {
+     "see": "Says, \"I cannot do anything new.\"",
+     "means": "Your child may be tired, or be comparing.",
+     "next": "Name one small thing that you have seen, and leave it there."
+    },
+    {
+     "see": "Compares with a brother, sister or friend.",
+     "means": "That is easy to do.",
+     "next": "Say, \"This is about your stairs only.\""
+    }
+   ],
+   "safety": "Nothing dangerous is shown.",
+   "values": {
+    "who or what helped?": "Who or what helped?",
+    "what gets easier already?": "What gets easier already?",
+    "where do most people get stuck?": "Where do most people get stuck?"
+   }
+  }
+ },
+ "lines": {
+  "whatkind": "What kind of change is this? Tap one. Then tap the check mark.",
+  "whatkind.body": "Nobody has to practice it. The body does it in its own time.",
+  "whatkind.learned": "It takes trying, showing and practice.",
+  "whatkind.agreed": "It is a rule or a custom. Elsewhere, or long ago, it can be different.",
+  "talk": "On the way to talking, for many people. Begin with the newborn. Tap them in order. Then tap the check mark.",
+  "talk.why": "Each step uses the one before. Some people talk with signs or a device, in much alike steps.",
+  "hands": "What can hands do, for many people? Begin with the baby. Tap them in order. Then tap the check mark.",
+  "hands.why": "It goes from whole hand to fingertips. Hands differ, and there are other ways to write.",
+  "teeth-shoes": "One made-up life. Begin with the youngest. Tap them in order. Then tap the check mark.",
+  "teeth-shoes.why": "Baby, child, late teens, grown up. The years differ a lot from person to person.",
+  "move": "On the way to walking, for many people. Begin with the youngest. Tap them in order. Then tap the check mark.",
+  "move.why": "Some skip crawling, some walk early or late, and some use wheels all their life.",
+  "grow.taller": "What does that tell you? Tap one. Then tap the check mark.",
+  "grow.taller.why": "People of one age differ a lot, and it says nothing about what they can do.",
+  "grow.wheel": "Which stage of life is Sam in? Tap one. Then tap the check mark.",
+  "grow.wheel.why": "A stage is about age, not about one skill. People do things in different ways.",
+  "grow.adult": "Is he an adult? Tap one. Then tap the check mark.",
+  "grow.adult.why": "Grown people can live in many ways. Some have children, some do not.",
+  "grow.piano": "What do you think? Tap one. Then tap the check mark.",
+  "grow.piano.why": "It may take her more time, but learning does not stop.",
+  "grow.vote": "Why is it not the same? Tap one. Then tap the check mark.",
+  "grow.vote.why": "Laws differ from place to place. Bodies do not follow laws.",
+  "grow.talkless": "What is the crying good for? Tap one. Then tap the check mark.",
+  "grow.talkless.why": "Crying is the first way to say, \"I need something.\"",
+  "grow.early": "What is true? Tap one. Then tap the check mark.",
+  "grow.early.why": "These changes begin years apart. With questions, ask a grown-up you trust or a doctor.",
+  "grow.edge": "What will be different in the morning? Tap one. Then tap the check mark.",
+  "grow.edge.why": "The names of the stages have no sharp edges. Change is slow.",
+  "grow.teen": "What follows from that? Tap one. Then tap the check mark.",
+  "grow.teen.why": "The brain ripens until the middle or late twenties. Planning ahead gets easier.",
+  "grow.old": "What helps to keep them strong? Tap one. Then tap the check mark.",
+  "grow.old.why": "Bodies answer to use at every age.",
+  "grow.back": "Is she a toddler now? Tap one. Then tap the check mark.",
+  "grow.back.why": "A skill can be lost and learned again. The person keeps the years they have lived."
+ }
+}

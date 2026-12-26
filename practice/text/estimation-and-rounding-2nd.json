@@ -1,0 +1,125 @@
+{
+ "title": "Rounding and estimating",
+ "intro": "Your child is learning to round to the nearest ten or hundred, and to use round numbers to see about how large an answer must be. An estimate finds big slips, not small ones.",
+ "errors": {
+  "goes-the-wrong-way": {
+   "means": "Your child may always go down, always go up, or not know that the middle goes up.",
+   "next": "Draw a line between the two round numbers and mark the middle."
+  },
+  "rounds-to-a-smaller-place": {
+   "means": "Your child may be rounding to another place than the one asked.",
+   "next": "Read the question again and ask, \"Which steps do we count in?\""
+  },
+  "rounds-to-a-bigger-place": {
+   "means": "Your child may be rounding to another place than the one asked.",
+   "next": "Read the question again and ask, \"Which steps do we count in?\""
+  },
+  "misses-the-slip": {
+   "means": "Your child may not have rounded first.",
+   "next": "Round both numbers, work with them and ask, \"Is the answer near?\""
+  },
+  "sees-a-slip-that-is-not-there": {
+   "means": "Your child may have rounded wrongly, or read past the sign.",
+   "next": "Round both numbers and say the sign aloud."
+  },
+  "turns-the-direction-round": {
+   "means": "Your child may be mixing up too small and too large.",
+   "next": "Put the estimate and the answer on a line and ask, \"Which is farther right?\""
+  },
+  "mixes-tens-and-hundreds": {
+   "means": "Your child may not yet know what a full ten and a full hundred look like.",
+   "next": "Ask, \"What does the rounded number end in?\""
+  },
+  "calls-it-wrong": {
+   "means": "Your child may know only one kind of rounding.",
+   "next": "Ask, \"Between which two full tens, or full hundreds, does it lie?\""
+  },
+  "misses-the-wrong-way": {
+   "means": "Your child may be looking at the zeros only.",
+   "next": "Draw both neighbors on a line and ask, \"Which is nearer?\""
+  }
+ },
+ "tasks": {
+  "tens-or-hundreds": {
+   "title": "Tens or hundreds",
+   "about": "This checks whether your child can round to the ten or hundred that is asked for."
+  },
+  "how-was-it-rounded": {
+   "title": "How was it rounded?",
+   "about": "This checks whether your child can tell to which place a number was rounded."
+  },
+  "can-that-be-right": {
+   "title": "Can that be right?",
+   "about": "This checks whether your child can use an estimate to judge an answer."
+  },
+  "about-how-many": {
+   "title": "About how many?",
+   "materials": "For this one: {t}. Paper and pencil, and a calculator if you like.",
+   "setup": "Look at it for a moment, with no counting.",
+   "say": "You both write down a guess first. How many of these are there: {t}? Then count {o} and round to the nearest ten. Count {m}. Add the rounded number once for each of them, counting on in steps or with the calculator. Ask, \"How near was your guess? Is this the exact number? Why not?\" Say it with \"about\".",
+   "watch": [
+    {
+     "see": "Wants to count every single one.",
+     "means": "Your child may not trust an estimate yet.",
+     "next": "Say, \"We only want to know about how many. Is it nearer to 100 or to 500?\""
+    },
+    {
+     "see": "Gives an exact-sounding number, such as 243.",
+     "means": "Your child may not see that the count was rounded.",
+     "next": "Ask, \"Could it be 240 or 250 just as well?\""
+    },
+    {
+     "see": "Says that short lines or empty places make it less.",
+     "means": "Your child sees where the estimate is off.",
+     "next": "Ask, \"Is our number too large or too small, then?\""
+    },
+    {
+     "see": "Changes the first guess afterward.",
+     "means": "Your child may think a guess must be right.",
+     "next": "Say, \"A guess shows what we thought before. Leave it there.\""
+    }
+   ]
+  },
+  "two-reports-one-number": {
+   "title": "Two reports, one number",
+   "materials": "Paper and pencil.",
+   "setup": "Tell your child that two people counted the visitors of a fair, and both counted right. One says about {h}. The other says about {t}.",
+   "say": "Ask, \"Can both be right about the same day? How?\" Then, \"Which number may they have counted? Find one that fits both, then all of them.\" Answer: one rounded to the nearest hundred, the other to the nearest ten. One such number is {x}. All that fit are {a}. That is {k} numbers.",
+   "watch": [
+    {
+     "see": "Says one of them must be wrong.",
+     "means": "Your child may think a number has only one rounded number.",
+     "next": "Round 347 to the nearest ten, then to the nearest hundred."
+    },
+    {
+     "see": "Names a number that fits only one report.",
+     "means": "Your child may have checked only one of the two.",
+     "next": "Round it to the nearest ten, then to the nearest hundred, and ask, \"Does it fit both?\""
+    },
+    {
+     "see": "Finds one number and tries its neighbors.",
+     "means": "Your child is searching in order.",
+     "next": "Ask, \"How do you know where to stop?\""
+    },
+    {
+     "see": "Asks which report is better.",
+     "means": "That is a good question.",
+     "next": "Ask, \"Which one is nearer to the real number? When is that important?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "fit": "Do not work it out. Round to hundreds first. Can this answer be right? Tap one. Then tap the check mark.",
+  "fit.plus.low": "Round both numbers and add them. The answer given lies far below that.",
+  "fit.plus.ok": "Round both numbers and add them. The answer given is close to that. This one is also exactly right.",
+  "fit.plus.high": "Round both numbers and add them. The answer given lies far above that.",
+  "fit.minus.low": "Round both numbers and take away. The answer given lies far below that.",
+  "fit.minus.ok": "Round both numbers and take away. The answer given is close to that. This one is also exactly right.",
+  "fit.minus.high": "Round both numbers and take away. The answer given lies far above that.",
+  "how": "How was the first number rounded? Tap one. Then tap the check mark.",
+  "how.ten": "It went to the nearest full ten.",
+  "how.hun": "It went to the nearest full hundred.",
+  "how.bad": "It went to the neighbor that is farther away."
+ }
+}

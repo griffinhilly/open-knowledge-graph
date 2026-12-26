@@ -1,0 +1,682 @@
+{
+ "topic": "three-digit-addition-with-regrouping",
+ "understand": {
+  "twice": "ten ones make a ten, ten tens make a hundred: the same trade, one place on",
+  "amount": "a trade changes the pieces, not the amount: 12 tens and 1 hundred 2 tens are the same",
+  "lost": "a lost ten makes the answer ten too small, a lost hundred makes it a hundred too small"
+ },
+ "can": {
+  "once": {
+   "claim": "produce",
+   "does": "adds with one trade"
+  },
+  "twice": {
+   "claim": "produce",
+   "does": "adds with two trades"
+  },
+  "find": {
+   "claim": "explain",
+   "does": "tells which trade was lost"
+  },
+  "amount": {
+   "claim": "explain",
+   "does": "explains why a sum with 12 tens is no wrong amount"
+  },
+  "count": {
+   "claim": "transfer",
+   "does": "checks trades by counting pieces"
+  }
+ },
+ "errors": {
+  "forgets-the-new-ten": {
+   "looks": "adds each column, but no new ten or hundred goes on to the next place",
+   "suggests": "may drop it, or may not know where it belongs",
+   "next": "say the ones as tens and ones: 12 ones are 1 ten and 2 ones; where does the ten go?"
+  },
+  "writes-both-digits": {
+   "looks": "writes a two-digit number into one column",
+   "suggests": "may add each column by itself and not trade",
+   "next": "ask: how many hundreds, tens and ones does your answer have? can it be that large?"
+  },
+  "other-sum": {
+   "looks": "takes away instead of adding",
+   "suggests": "may have read past the sign",
+   "next": "point to the sign and say aloud what it asks"
+  },
+  "misses-the-slip": {
+   "looks": "says that a wrong sum is right",
+   "suggests": "may not have checked",
+   "next": "add the ones first and say where the new ten goes"
+  },
+  "sees-a-slip-that-is-not-there": {
+   "looks": "finds a slip in a right sum",
+   "suggests": "may have forgotten a trade while checking",
+   "next": "write the trades down while you check"
+  },
+  "takes-one-slip-for-the-other": {
+   "looks": "sees that it is wrong, but names the other trade",
+   "suggests": "may mix up what is ten and what is a hundred",
+   "next": "work it out: is the answer 10 or 100 too small?"
+  }
+ },
+ "lines": {
+  "lost": "somebody worked this out; is it right?",
+  "lost.ok": "the new ten and the new hundred are both counted",
+  "lost.ten": "the ones make a new ten; it is missing among the tens, so the answer is ten too small",
+  "lost.hun": "the tens make a new hundred; it is missing among the hundreds, so the answer is a hundred too small"
+ },
+ "tasks": [
+  {
+   "id": "one-trade",
+   "can": "once",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "params": {
+    "op": "+",
+    "a": [
+     115,
+     680
+    ],
+    "b": [
+     112,
+     319
+    ],
+    "trades": [
+     1,
+     1
+    ],
+    "max": 999
+   },
+   "items": 8
+  },
+  {
+   "id": "two-trades",
+   "can": "twice",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "calc",
+   "params": {
+    "op": "+",
+    "a": [
+     125,
+     688
+    ],
+    "b": [
+     115,
+     299
+    ],
+    "trades": [
+     2,
+     2
+    ],
+    "max": 999
+   },
+   "items": 8
+  },
+  {
+   "id": "which-trade-got-lost",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "lost",
+    "groups": {
+     "ok": "yes, it is right",
+     "ten": "no, a new ten is missing",
+     "hun": "no, a new hundred is missing"
+    },
+    "items": [
+     {
+      "t": "259 + 382 = 641",
+      "g": "ok",
+      "e": {
+       "ten": "sees-a-slip-that-is-not-there",
+       "hun": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "198 + 444 = 632",
+      "g": "ten",
+      "e": {
+       "ok": "misses-the-slip",
+       "hun": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "746 + 174 = 820",
+      "g": "hun",
+      "e": {
+       "ok": "misses-the-slip",
+       "ten": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "468 + 257 = 725",
+      "g": "ok",
+      "e": {
+       "ten": "sees-a-slip-that-is-not-there",
+       "hun": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "497 + 486 = 973",
+      "g": "ten",
+      "e": {
+       "ok": "misses-the-slip",
+       "hun": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "397 + 116 = 413",
+      "g": "hun",
+      "e": {
+       "ok": "misses-the-slip",
+       "ten": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "358 + 197 = 555",
+      "g": "ok",
+      "e": {
+       "ten": "sees-a-slip-that-is-not-there",
+       "hun": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "263 + 198 = 451",
+      "g": "ten",
+      "e": {
+       "ok": "misses-the-slip",
+       "hun": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "345 + 579 = 824",
+      "g": "hun",
+      "e": {
+       "ok": "misses-the-slip",
+       "ten": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "497 + 286 = 783",
+      "g": "ok",
+      "e": {
+       "ten": "sees-a-slip-that-is-not-there",
+       "hun": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "269 + 554 = 813",
+      "g": "ten",
+      "e": {
+       "ok": "misses-the-slip",
+       "hun": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "645 + 269 = 814",
+      "g": "hun",
+      "e": {
+       "ok": "misses-the-slip",
+       "ten": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "673 + 179 = 852",
+      "g": "ok",
+      "e": {
+       "ten": "sees-a-slip-that-is-not-there",
+       "hun": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "179 + 176 = 345",
+      "g": "ten",
+      "e": {
+       "ok": "misses-the-slip",
+       "hun": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "283 + 497 = 680",
+      "g": "hun",
+      "e": {
+       "ok": "misses-the-slip",
+       "ten": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "367 + 176 = 543",
+      "g": "ok",
+      "e": {
+       "ten": "sees-a-slip-that-is-not-there",
+       "hun": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "667 + 156 = 813",
+      "g": "ten",
+      "e": {
+       "ok": "misses-the-slip",
+       "hun": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "468 + 252 = 620",
+      "g": "hun",
+      "e": {
+       "ok": "misses-the-slip",
+       "ten": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "178 + 756 = 934",
+      "g": "ok",
+      "e": {
+       "ten": "sees-a-slip-that-is-not-there",
+       "hun": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "379 + 166 = 535",
+      "g": "ten",
+      "e": {
+       "ok": "misses-the-slip",
+       "hun": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "254 + 196 = 350",
+      "g": "hun",
+      "e": {
+       "ok": "misses-the-slip",
+       "ten": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "295 + 259 = 554",
+      "g": "ok",
+      "e": {
+       "ten": "sees-a-slip-that-is-not-there",
+       "hun": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "649 + 176 = 815",
+      "g": "ten",
+      "e": {
+       "ok": "misses-the-slip",
+       "hun": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "196 + 119 = 215",
+      "g": "hun",
+      "e": {
+       "ok": "misses-the-slip",
+       "ten": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "377 + 298 = 675",
+      "g": "ok",
+      "e": {
+       "ten": "sees-a-slip-that-is-not-there",
+       "hun": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "157 + 177 = 324",
+      "g": "ten",
+      "e": {
+       "ok": "misses-the-slip",
+       "hun": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "378 + 392 = 670",
+      "g": "hun",
+      "e": {
+       "ok": "misses-the-slip",
+       "ten": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "198 + 274 = 472",
+      "g": "ok",
+      "e": {
+       "ten": "sees-a-slip-that-is-not-there",
+       "hun": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "364 + 499 = 853",
+      "g": "ten",
+      "e": {
+       "ok": "misses-the-slip",
+       "hun": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "369 + 356 = 625",
+      "g": "hun",
+      "e": {
+       "ok": "misses-the-slip",
+       "ten": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "499 + 253 = 752",
+      "g": "ok",
+      "e": {
+       "ten": "sees-a-slip-that-is-not-there",
+       "hun": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "378 + 465 = 833",
+      "g": "ten",
+      "e": {
+       "ok": "misses-the-slip",
+       "hun": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "429 + 484 = 813",
+      "g": "hun",
+      "e": {
+       "ok": "misses-the-slip",
+       "ten": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "156 + 378 = 534",
+      "g": "ok",
+      "e": {
+       "ten": "sees-a-slip-that-is-not-there",
+       "hun": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "387 + 587 = 964",
+      "g": "ten",
+      "e": {
+       "ok": "misses-the-slip",
+       "hun": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "286 + 478 = 664",
+      "g": "hun",
+      "e": {
+       "ok": "misses-the-slip",
+       "ten": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "199 + 537 = 736",
+      "g": "ok",
+      "e": {
+       "ten": "sees-a-slip-that-is-not-there",
+       "hun": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "155 + 757 = 902",
+      "g": "ten",
+      "e": {
+       "ok": "misses-the-slip",
+       "hun": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "334 + 296 = 530",
+      "g": "hun",
+      "e": {
+       "ok": "misses-the-slip",
+       "ten": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "447 + 493 = 940",
+      "g": "ok",
+      "e": {
+       "ten": "sees-a-slip-that-is-not-there",
+       "hun": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "187 + 589 = 766",
+      "g": "ten",
+      "e": {
+       "ok": "misses-the-slip",
+       "hun": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "234 + 288 = 422",
+      "g": "hun",
+      "e": {
+       "ok": "misses-the-slip",
+       "ten": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "285 + 569 = 854",
+      "g": "ok",
+      "e": {
+       "ten": "sees-a-slip-that-is-not-there",
+       "hun": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "568 + 377 = 935",
+      "g": "ten",
+      "e": {
+       "ok": "misses-the-slip",
+       "hun": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "276 + 376 = 552",
+      "g": "hun",
+      "e": {
+       "ok": "misses-the-slip",
+       "ten": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "657 + 278 = 935",
+      "g": "ok",
+      "e": {
+       "ten": "sees-a-slip-that-is-not-there",
+       "hun": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "482 + 169 = 641",
+      "g": "ten",
+      "e": {
+       "ok": "misses-the-slip",
+       "hun": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "549 + 194 = 643",
+      "g": "hun",
+      "e": {
+       "ok": "misses-the-slip",
+       "ten": "takes-one-slip-for-the-other"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "is-twelve-tens-wrong",
+   "can": "amount",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 187,
+      "b": 125,
+      "r": "2 hundreds, 10 tens and 12 ones",
+      "x": "21012",
+      "s": 312,
+      "st": "12 ones are 1 ten and 2 ones; then 11 tens are 1 hundred and 1 ten"
+     },
+     {
+      "a": 364,
+      "b": 278,
+      "r": "5 hundreds, 13 tens and 12 ones",
+      "x": "51312",
+      "s": 642,
+      "st": "12 ones are 1 ten and 2 ones; then 14 tens are 1 hundred and 4 tens"
+     },
+     {
+      "a": 456,
+      "b": 278,
+      "r": "6 hundreds, 12 tens and 14 ones",
+      "x": "61214",
+      "s": 734,
+      "st": "14 ones are 1 ten and 4 ones; then 13 tens are 1 hundred and 3 tens"
+     },
+     {
+      "a": 273,
+      "b": 158,
+      "r": "3 hundreds, 12 tens and 11 ones",
+      "x": "31211",
+      "s": 431,
+      "st": "11 ones are 1 ten and 1 one; then 13 tens are 1 hundred and 3 tens"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {a} + {b} | Kim says: that is {r}",
+   "ask": "ask: is that the right amount? | then: Kim writes it as {x}; what goes wrong now? | your child sorts it into a proper number: draw it if you like, a square is a hundred, a line is a ten, a dot is a one | answer: the amount is right, only not yet traded | {st} | {s}",
+   "watch": [
+    {
+     "see": "says that Kim is wrong from the start",
+     "means": "may think that no place can hold more than 9",
+     "next": "draw it: how much is there altogether?"
+    },
+    {
+     "see": "reads {x} as a very large number and laughs",
+     "means": "sees that places matter",
+     "next": "ask: how many digits should the answer have?"
+    },
+    {
+     "see": "trades the ones and leaves the tens",
+     "means": "may stop after one trade",
+     "next": "ask: how many lines are there now? may that stay?"
+    },
+    {
+     "see": "starts with the tens and changes them once more later",
+     "means": "also right",
+     "next": "ask: which way saves crossing out?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "count-the-pieces",
+   "can": "count",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 187,
+      "b": 125,
+      "s": 312,
+      "n": 24,
+      "m": 6,
+      "k": "2 trades",
+      "l": 18
+     },
+     {
+      "a": 268,
+      "b": 175,
+      "s": 443,
+      "n": 29,
+      "m": 11,
+      "k": "2 trades",
+      "l": 18
+     },
+     {
+      "a": 356,
+      "b": 278,
+      "s": 634,
+      "n": 31,
+      "m": 13,
+      "k": "2 trades",
+      "l": 18
+     },
+     {
+      "a": 149,
+      "b": 236,
+      "s": 385,
+      "n": 25,
+      "m": 16,
+      "k": "1 trade",
+      "l": 9
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "agree how to draw numbers: a square is a hundred, a line is a ten, a dot is a one | your child draws {a} and {b}",
+   "ask": "count all the pieces, squares, lines and dots alike | then trade: ring ten dots, cross them out, draw one line; do the same with ten lines and one square | count the pieces again | ask: how many fewer are there? why just that many? | then try with other numbers: can you tell the number of trades from the pieces? | answer: {n} pieces before, {m} after | {k}: {l} fewer | total {s} | each trade takes ten pieces and gives one back: 9 fewer",
+   "watch": [
+    {
+     "see": "says that some of the amount is gone",
+     "means": "may count pieces for the amount",
+     "next": "ask: what is one line worth? what were the ten dots worth?"
+    },
+    {
+     "see": "says 10 fewer for each trade",
+     "means": "may forget the new piece",
+     "next": "count what is crossed out and what is new"
+    },
+    {
+     "see": "sees 9 fewer each time and can say why",
+     "means": "understands the trade",
+     "next": "ask: could there be a trade that makes 5 pieces fewer?"
+    },
+    {
+     "see": "loses count of the pieces",
+     "means": "the drawing may be too crowded",
+     "next": "draw dots in rows of five"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "seeing trades before adding": "three-digit-addition",
+  "the little 1 over the tens": "regrouping-addition-trading-ones-for-tens"
+ },
+ "sources": [
+  "https://files.eric.ed.gov/fulltext/ED578875.pdf",
+  "https://karenfusonmath.net/wp-content/uploads/2023/06/47-MD-Methods-Conceptual-Structures-JRME-1997.pdf"
+ ]
+}

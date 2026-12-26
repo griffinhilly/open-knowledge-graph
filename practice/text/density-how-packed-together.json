@@ -1,0 +1,245 @@
+{
+ "title": "Density: how much in how much room",
+ "intro": "Your child is learning what density is: how many grams there are in one cubic centimeter of a thing.",
+ "errors": {
+  "other-guess": {
+   "means": "This may be a guess, or a word that is new to your child.",
+   "next": "Ask, \"Which words in the story helped you?\""
+  },
+  "goes-by-mass": {
+   "means": "Heavy may sound to your child like dense, so only the grams get looked at.",
+   "next": "Ask, \"How much room does it take up?\""
+  },
+  "goes-by-volume": {
+   "means": "Big may sound to your child like floating or dense, so only the size gets looked at.",
+   "next": "Ask, \"And how many grams are in all that room?\""
+  },
+  "mixes-up-the-division": {
+   "means": "The division is new, and your child may turn the numbers round or pick a near one.",
+   "next": "Ask, \"How many grams does one cubic centimeter have?\""
+  },
+  "pressing-adds-mass": {
+   "means": "A pressed thing feels firmer in the hand, so your child may think it got heavier.",
+   "next": "Weigh it before and after."
+  },
+  "thick-is-dense": {
+   "means": "Honey is both thick and dense, and your child may take thick or sticky to mean dense.",
+   "next": "Ask, \"Which one lies on top, oil or water? Which one is thicker?\""
+  },
+  "cutting-changes-density": {
+   "means": "A cut piece is lighter, and your child may think its density changed too.",
+   "next": "Half the mass and half the room: divide again."
+  },
+  "only-packing": {
+   "means": "Pictures of packed balls may lead your child to think only the packing counts.",
+   "next": "Ask, \"A box of marbles and a box of steel balls, packed alike: which is heavier?\""
+  },
+  "water-level-is-mass": {
+   "means": "Your child may take the rise of the water for the mass, since both are numbers for the same stone.",
+   "next": "Ask, \"Which tool shows grams, and which shows room?\""
+  }
+ },
+ "tasks": {
+  "denser-than-water": {
+   "title": "Sink or float?",
+   "about": "This checks whether your child can compare mass and volume with water in the head."
+  },
+  "which-material-is-it": {
+   "title": "Which material is it?",
+   "about": "This checks whether your child can use density to find out what a lump is made of."
+  },
+  "packed-or-heavy": {
+   "title": "Packed or heavy?",
+   "about": "This checks whether your child can explain density with room, mass and packing."
+  },
+  "squash-it": {
+   "title": "Squash it",
+   "materials": "You need {stuff}, a kitchen scale that shows grams, a ruler, and a plastic measuring cup or a small box.",
+   "setup": "Let {short} lie loose. Measure its room: length, width and height with the ruler, or how full the cup is. Weigh it and write both down.",
+   "say": "Say, \"Now make it denser. Nothing may be added or taken away.\" Your child presses it together as small as it will go. Measure the room again. Before you weigh, ask, \"Heavier, lighter or the same?\" Usual result: far less room, the same grams. Ask, \"What went out?\" Mostly air. Ask, \"About how many times as dense is it?\" A third of the room means three times as dense. Ask, \"Can you make it less dense again?\"",
+   "watch": [
+    {
+     "see": "Says the same material in less room.",
+     "means": "Your child has the idea of packed.",
+     "next": "Ask, \"What else can be pressed? What cannot: water? a stone?\""
+    },
+    {
+     "see": "Expects it to be heavier.",
+     "means": "It feels firmer and heavier in the hand.",
+     "next": "Weigh it once more, loose and pressed."
+    },
+    {
+     "see": "Sees it spring back.",
+     "means": "Air gets in again.",
+     "next": "Hold it pressed in the cup with a spoon while you read the size."
+    },
+    {
+     "see": "Sees the scale show a gram less.",
+     "means": "A crumb or bit has fallen off.",
+     "next": "Look for it and put it on the scale too."
+    }
+   ],
+   "safety": "Nobody eats the test bread. Wash hands. Small bits of stuffing or paper are a choking risk for a child under 3 or one who mouths things, so count them before and after."
+  },
+  "density-of-a-stone": {
+   "title": "Density of a stone",
+   "materials": "You need {thing}, clean, a kitchen scale, a clear plastic measuring cup with marks for milliliters, cool water, paper and a pencil.",
+   "setup": "Weigh it dry and write down the grams. Fill the cup to an easy mark, high enough to cover {thing}, and write it down.",
+   "say": "Ask first, \"More or less than 1 gram for each cubic centimeter? How do you know?\" Your child lowers it in gently and reads the new mark with eyes level. Take the first mark from the second: that is its room, and 1 milliliter is 1 cubic centimeter. Divide grams by milliliters. Usual result: {r}. Do it twice and compare. Ask, \"Why do we not just use a ruler?\"",
+   "watch": [
+    {
+     "see": "Gets about the usual number.",
+     "means": "Your child can measure both and divide.",
+     "next": "Ask, \"What would half of it have?\" Test a smaller one."
+    },
+    {
+     "see": "Gets a very odd number.",
+     "means": "One reading was off, or the marks are coarse.",
+     "next": "Use two or three of them together, and the error gets smaller."
+    },
+    {
+     "see": "Divides the wrong way round.",
+     "means": "Both numbers look alike.",
+     "next": "Ask, \"Do you want grams for one, or room for one?\""
+    },
+    {
+     "see": "Splashes water out.",
+     "means": "Then the rise is too small.",
+     "next": "Start again and lower it slowly with a spoon."
+    }
+   ],
+   "safety": "Stay beside your child at the water, and empty every tub, bowl and cup at once after. Never leave the water standing alone: a small child can drown even in a little water. Wipe the wet floor. Use a plastic cup, not glass. Take no stones from near old painted walls, busy roads or places cats and dogs use, and wash hands. Stones, screws and bits are a choking risk for a child under 3 or one who mouths things, so count them before and after."
+  },
+  "liquid-tower": {
+   "title": "Liquid tower",
+   "materials": "You need a tall clear plastic cup, syrup or honey, water with a drop of food coloring, cooking oil, {probe} and a spoon.",
+   "setup": "Your child pours slowly down the back of the spoon, one after the other: syrup, then water, then oil.",
+   "say": "Ask before each one, \"Where will it settle: top, middle or below?\" Wait two minutes. Usual result: syrup or honey at the bottom, water in the middle, oil on top. Ask, \"Which is the densest? Is it because it is thick?\" Oil flows more slowly than water and still lies on top. Drop in {probe} and ask where it will stop. Usual result: {r}. Ask, \"So between which two is its density?\"",
+   "watch": [
+    {
+     "see": "Reads the density of the solid from the place where it stops.",
+     "means": "Your child is using the tower as a measuring tool.",
+     "next": "Ask, \"What would hang between water and oil?\""
+    },
+    {
+     "see": "Says honey is at the bottom because it is thick.",
+     "means": "Thick and dense go together here.",
+     "next": "Point at oil and water and ask, \"Which one is thicker?\""
+    },
+    {
+     "see": "Sees syrup and water mix.",
+     "means": "They do when poured fast or stirred.",
+     "next": "Pour the next one along the wall, very slowly."
+    },
+    {
+     "see": "Sees the thing float although it should sink.",
+     "means": "Air bubbles cling to it.",
+     "next": "Push it under once with the spoon."
+    }
+   ],
+   "safety": "Stay beside your child at the water, and empty every tub, bowl and cup at once after. Never leave the water standing alone: a small child can drown even in a little water. Wipe the wet floor. Nobody tastes or drinks a test. Use a plastic cup, not glass. Oil on the floor is slippery: wipe it up with paper towel, then soap. Afterward pour the oil into an old plastic bottle, shut it and put it in the trash, not down the drain. Put the oily paper into a zip bag filled with water and keep it shut. Grapes, caps and pasta are a choking risk for a child under 3 or one who mouths things, so count them before and after. No honey for a baby under one year."
+  }
+ },
+ "lines": {
+  "dw": "A solid lump has this mass and volume. Water has 1 gram per cubic centimeter. You let go of it under water. What does it do?",
+  "dw.floats": "It has fewer grams than cubic centimeters, so it is less dense than water.",
+  "dw.sinks": "It has more grams than cubic centimeters, so it is denser than water.",
+  "dw.same": "There is just 1 gram in each cubic centimeter, as in water.",
+  "mat.m0": "What is it made of? Tap one. Then tap the check mark.",
+  "mat.m0.why": "9 ÷ 10 = 0.9 grams in one cubic centimeter, and that is wax.",
+  "mat.m1": "What is it made of? Tap one. Then tap the check mark.",
+  "mat.m1.why": "445 ÷ 50 = 8.9 grams in one cubic centimeter, and that is copper.",
+  "mat.m2": "What is it made of? Tap one. Then tap the check mark.",
+  "mat.m2.why": "1050 ÷ 100 = 10.5 grams in one cubic centimeter, and that is silver.",
+  "mat.m3": "What is it made of? Tap one. Then tap the check mark.",
+  "mat.m3.why": "108 ÷ 40 = 2.7 grams in one cubic centimeter, and that is aluminum.",
+  "mat.m4": "What is it made of? Tap one. Then tap the check mark.",
+  "mat.m4.why": "579 ÷ 30 = 19.3 grams in one cubic centimeter, and that is gold.",
+  "mat.m5": "What is it made of? Tap one. Then tap the check mark.",
+  "mat.m5.why": "158 ÷ 20 = 7.9 grams in one cubic centimeter, and that is iron.",
+  "mat.m6": "What is it made of? Tap one. Then tap the check mark.",
+  "mat.m6.why": "158 ÷ 20 = 7.9 grams in one cubic centimeter, and that is iron.",
+  "mat.m7": "What is it made of? Tap one. Then tap the check mark.",
+  "mat.m7.why": "79 ÷ 10 = 7.9 grams in one cubic centimeter, and that is iron.",
+  "mat.m8": "What is it made of? Tap one. Then tap the check mark.",
+  "mat.m8.why": "965 ÷ 50 = 19.3 grams in one cubic centimeter, and that is gold.",
+  "mat.m9": "What is it made of? Tap one. Then tap the check mark.",
+  "mat.m9.why": "1050 ÷ 100 = 10.5 grams in one cubic centimeter, and that is silver.",
+  "mat.m10": "What is it made of? Tap one. Then tap the check mark.",
+  "mat.m10.why": "108 ÷ 40 = 2.7 grams in one cubic centimeter, and that is aluminum.",
+  "mat.m11": "What is it made of? Tap one. Then tap the check mark.",
+  "mat.m11.why": "81 ÷ 30 = 2.7 grams in one cubic centimeter, and that is aluminum.",
+  "mat.m12": "What is it made of? Tap one. Then tap the check mark.",
+  "mat.m12.why": "579 ÷ 30 = 19.3 grams in one cubic centimeter, and that is gold.",
+  "mat.m13": "What is it made of? Tap one. Then tap the check mark.",
+  "mat.m13.why": "178 ÷ 20 = 8.9 grams in one cubic centimeter, and that is copper.",
+  "mat.m14": "What is it made of? Tap one. Then tap the check mark.",
+  "mat.m14.why": "89 ÷ 10 = 8.9 grams in one cubic centimeter, and that is copper.",
+  "mat.m15": "What is it made of? Tap one. Then tap the check mark.",
+  "mat.m15.why": "45 ÷ 50 = 0.9 grams in one cubic centimeter, and that is wax.",
+  "mat.m16": "What is it made of? Tap one. Then tap the check mark.",
+  "mat.m16.why": "890 ÷ 100 = 8.9 grams in one cubic centimeter, and that is copper.",
+  "mat.m17": "What is it made of? Tap one. Then tap the check mark.",
+  "mat.m17.why": "420 ÷ 40 = 10.5 grams in one cubic centimeter, and that is silver.",
+  "mat.m21": "What is it made of? Tap one. Then tap the check mark.",
+  "mat.m21.why": "79 ÷ 10 = 7.9 grams in one cubic centimeter, and that is iron.",
+  "mat.m22": "What is it made of? Tap one. Then tap the check mark.",
+  "mat.m22.why": "395 ÷ 50 = 7.9 grams in one cubic centimeter, and that is iron.",
+  "mat.m23": "What is it made of? Tap one. Then tap the check mark.",
+  "mat.m23.why": "1930 ÷ 100 = 19.3 grams in one cubic centimeter, and that is gold.",
+  "mat.m27": "What is it made of? Tap one. Then tap the check mark.",
+  "mat.m27.why": "386 ÷ 20 = 19.3 grams in one cubic centimeter, and that is gold.",
+  "mat.m28": "What is it made of? Tap one. Then tap the check mark.",
+  "mat.m28.why": "89 ÷ 10 = 8.9 grams in one cubic centimeter, and that is copper.",
+  "mat.m29": "What is it made of? Tap one. Then tap the check mark.",
+  "mat.m29.why": "445 ÷ 50 = 8.9 grams in one cubic centimeter, and that is copper.",
+  "pck.bread": "What has become of its density? Tap one. Then tap the check mark.",
+  "pck.bread.why": "The same mass in less room is denser.",
+  "pck.bread2": "How much does the ball weigh? Tap one. Then tap the check mark.",
+  "pck.bread2.why": "Pressing takes air out and changes the room, not the mass of the bread.",
+  "pck.snow": "What has stayed the same? Tap one. Then tap the check mark.",
+  "pck.snow.why": "All the snow is still there, in half the room, so it is twice as dense.",
+  "pck.oil": "Which one is denser? Tap one. Then tap the check mark.",
+  "pck.oil.why": "What lies below is denser. How slowly it flows is another thing.",
+  "pck.tower": "What is the order from most to least dense? Tap one. Then tap the check mark.",
+  "pck.tower.why": "The denser liquid goes below the less dense one.",
+  "pck.grape": "Where does its density fit in? Tap one. Then tap the check mark.",
+  "pck.grape.why": "It sinks in what is less dense than the grape and floats on what is denser.",
+  "pck.half": "What is the density of one piece? Tap one. Then tap the check mark.",
+  "pck.half.why": "Half the mass in half the room gives the same number.",
+  "pck.atoms": "Why is gold so much denser? Tap one. Then tap the check mark.",
+  "pck.atoms.why": "Density depends on both: how heavy the atoms are and how close they sit.",
+  "pck.rise": "What do you know now? Tap one. Then tap the check mark.",
+  "pck.rise.why": "The stone pushes up as much water as it takes up room. 1 milliliter is 1 cubic centimeter.",
+  "pck.stone": "What is its density? Tap one. Then tap the check mark.",
+  "pck.stone.why": "130 ÷ 50 = 2.6.",
+  "pck.ring": "What can you say? Tap one. Then tap the check mark.",
+  "pck.ring.why": "A small piece of gold has the same density as a big one.",
+  "pck.feather": "Which one is denser? Tap one. Then tap the check mark.",
+  "pck.feather.why": "The same mass sits in far less room.",
+  "pck.air": "What is true of the solid lump that is left? Tap one. Then tap the check mark.",
+  "pck.air.why": "Without the air the same plastic takes up much less room.",
+  "pck.warm": "What does warm air do in a cold room? Tap one. Then tap the check mark.",
+  "pck.warm.why": "The same mass in more room is less dense, so it is pushed up.",
+  "pck.box": "Which full box has the higher density? Tap one. Then tap the check mark.",
+  "pck.box.why": "More mass in the same room.",
+  "pck.cubes": "What can you say? Tap one. Then tap the check mark.",
+  "pck.cubes.why": "Three times the mass sits in the same room.",
+  "pck.lumps": "Which one is denser? Tap one. Then tap the check mark.",
+  "pck.lumps.why": "A has 2 grams in each cubic centimeter, B has 5.",
+  "pck.log": "Why? Tap one. Then tap the check mark.",
+  "pck.log.why": "Compare the grams in one cubic centimeter, not the whole mass.",
+  "pck.ice": "What does that tell you? Tap one. Then tap the check mark.",
+  "pck.ice.why": "What floats is less dense. Ice is only a little less dense.",
+  "pck.sand": "What is true of the sand now? Tap one. Then tap the check mark.",
+  "pck.sand.why": "No sand came or went. The gaps between the grains got smaller.",
+  "pck.layers": "What do you know? Tap one. Then tap the check mark.",
+  "pck.layers.why": "The denser liquid lies below. Thick is another thing.",
+  "pck.bowl": "Why does the bowl float? Tap one. Then tap the check mark.",
+  "pck.bowl.why": "Steel and air together are less dense than water.",
+  "pck.potato": "What follows from that? Tap one. Then tap the check mark.",
+  "pck.potato.why": "99 ÷ 90 = 1.1. Water has 1 gram in each cubic centimeter.",
+  "pck.balls": "Which box is denser? Tap one. Then tap the check mark.",
+  "pck.balls.why": "Packing is not all. It also counts how heavy each piece is."
+ }
+}

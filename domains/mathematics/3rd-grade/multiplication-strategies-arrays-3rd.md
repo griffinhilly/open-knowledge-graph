@@ -78,8 +78,20 @@ If you are stuck, cut after the fifth column. The fives are easy to count.
 
 ## Explainer
 
-You've worked with arrays before as a way to see what multiplication looks like. Now you're using them as a thinking tool — a way to break hard facts into easier ones. The key insight is that you can split any array into two smaller arrays whose answers you already know, add those answers, and get the fact you wanted. This is called the **break-apart strategy** (or decomposition), and arrays make it visible.
+You know that an array shows multiplication with rows and columns. An array can also help you with a hard fact. You cut it into two smaller arrays that you know. Then you add the two answers. This is called the **break-apart strategy**.
 
-Suppose you want to figure out 4 × 7, and you're not sure of that fact yet. Draw a 4-by-7 array. Now draw a vertical line after the 5th column, splitting it into a 4×5 array and a 4×2 array. You know 4 × 5 = 20 (skip-count by 5s four times) and 4 × 2 = 8. Put them together: 20 + 8 = 28. So 4 × 7 = 28 — and you figured it out from facts you already knew. The array is the visual proof that this split is legal: the 28 tiles in the full array really do equal the 20 tiles plus the 8 tiles.
+Here is an example. You want to find 4 × 7. Draw 4 rows with 7 squares in each row. Now draw a line from top to bottom after the 5th column.
 
-You may cut after any column or below any row. Choose the cut that gives you facts you know. The cut takes no tile away and adds none, so the two parts always make the whole. This is called the **distributive property**. Turning the array is another idea: 4 rows of 6 become 6 rows of 4, and nothing is cut. Later you will use rows of tiles to find the area of a rectangle.
+On one side you have 4 rows of 5. 4 × 5 = 20. You can count by fives four times.
+
+On the other side you have 4 rows of 2. 4 × 2 = 8.
+
+Put the two parts together: 20 + 8 = 28. So 4 × 7 = 28. You found it from facts you already knew.
+
+The cut takes no square away and adds none. So the two parts always make the whole.
+
+You may cut after any column or below any row. The two parts do not have to be the same size. Pick the cut that gives you facts you know. This is called the **distributive property**.
+
+Turning an array is another idea. 4 rows of 6 become 6 rows of 4. Nothing is cut.
+
+Later you will use rows of squares to find the area of a rectangle.

@@ -1,0 +1,1404 @@
+{
+ "topic": "dividing-decimals",
+ "understand": {
+  "fit": "dividing by 0.3 asks: how many times does 0.3 fit?",
+  "small": "a small piece fits often, so the answer can be larger than the number you began with",
+  "both": "make both numbers ten times as large, and the piece fits just as often",
+  "whole": "when you divide by a whole number, the point stays above its place",
+  "check": "answer times divisor gives back the first number"
+ },
+ "can": {
+  "quo": {
+   "claim": "produce",
+   "does": "divides by whole numbers and by decimals"
+  },
+  "same": {
+   "claim": "recognize",
+   "does": "tells what a change of one or both numbers does to the answer"
+  },
+  "story": {
+   "claim": "recognize",
+   "does": "picks the line that fits a story"
+  },
+  "strip": {
+   "claim": "transfer",
+   "does": "cuts a strip and finds the same answer in meters and in centimeters"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "tests claims about dividing by decimals"
+  }
+ },
+ "errors": {
+  "one-place-off": {
+   "looks": "ten or a hundred times too large or too small",
+   "suggests": "may have changed one number only, or put the point in the wrong place",
+   "next": "multiply back: does it give the first number?"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "may not see that something is split or fitted in",
+   "next": "say it as a question: how many times does the second number fit into the first?"
+  },
+  "takes-away-instead": {
+   "looks": "takes away once",
+   "suggests": "may stop after one piece",
+   "next": "ask: how often can you take that piece away?"
+  },
+  "thinks-both-changes-count": {
+   "looks": "says that the answer changes though both numbers changed alike",
+   "suggests": "may think larger numbers give a larger answer",
+   "next": "think of a strip: larger strip, pieces larger in the same way: still as many pieces"
+  },
+  "misses-that-only-one-changed": {
+   "looks": "says the same though only one number changed",
+   "suggests": "may look at the digits, not at the points",
+   "next": "compare the two numbers one at a time: did both change?"
+  },
+  "wrong-direction": {
+   "looks": "sees the change, but the wrong way",
+   "suggests": "may think that a larger piece gives more pieces",
+   "next": "ask: do larger pieces fit more often, or less often?"
+  },
+  "turns-it-round": {
+   "looks": "divides the wrong way round",
+   "suggests": "may think that the smaller or the first number goes first",
+   "next": "ask: what is the whole that gets cut or shared?"
+  },
+  "divides-instead": {
+   "looks": "divides",
+   "suggests": "may expect dividing on this page",
+   "next": "ask: is something split here?"
+  },
+  "adds-instead": {
+   "looks": "adds",
+   "suggests": "may take the first idea",
+   "next": "act the story out with easy whole numbers"
+  }
+ },
+ "lines": {
+  "quo.whole": "What is the answer?",
+  "quo.whole.why": "share as with whole numbers and keep the point above its place; check by multiplying back",
+  "quo.tenth": "What is the answer?",
+  "quo.tenth.why": "make both numbers ten times as large, so that you divide by a whole number; the answer stays the same",
+  "quo.hund": "What is the answer?",
+  "quo.hund.why": "make both numbers a hundred times as large, so that you divide by a whole number; the answer stays the same",
+  "same": "Compare the two answers, without working them out.",
+  "same.same": "both numbers changed in the same way, so the piece fits just as often",
+  "same.moreall": "only the first number is ten times as large: the piece fits ten times as often",
+  "same.smallpart": "only the piece is ten times smaller: it fits ten times as often",
+  "same.bigpart": "only the piece is ten times as large: it fits only a tenth as often",
+  "same.lessall": "only the first number is ten times smaller: the piece fits only a tenth as often",
+  "same.ten": "only one number changed",
+  "same.tenth": "only one number changed",
+  "story.cut": "Which line fits the story?",
+  "story.cut.why": "how many times does one piece fit into the whole: divide the whole by the piece",
+  "story.pour": "Which line fits the story?",
+  "story.pour.why": "how many times does the glass fit into the can: divide the whole by one glass",
+  "story.share": "Which line fits the story?",
+  "story.share.why": "fair shares: divide the amount by the number of friends",
+  "story.bags": "Which line fits the story?",
+  "story.bags.why": "the same amount again and again: multiply",
+  "story.longer": "Which line fits the story?",
+  "story.longer.why": "compare two lengths: take the shorter one away",
+  "story.times": "Which line fits the story?",
+  "story.times.why": "the same way again and again: multiply",
+  "story.both": "Which line fits the story?",
+  "story.both.why": "two lengths are put together: add"
+ },
+ "tasks": [
+  {
+   "id": "how-often-does-it-fit",
+   "can": "quo",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "quo",
+    "items": [
+     {
+      "id": "whole",
+      "show": "38.4 ÷ 6",
+      "a": "6.4",
+      "no": {
+       "64": "one-place-off",
+       "0.64": "one-place-off"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "3.6 ÷ 0.2",
+      "a": "18",
+      "no": {
+       "0.72": "multiplies-instead",
+       "3.4": "takes-away-instead"
+      }
+     },
+     {
+      "id": "hund",
+      "show": "1.2 ÷ 0.12",
+      "a": "10",
+      "no": {
+       "0.144": "multiplies-instead",
+       "1.08": "takes-away-instead"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "37.6 ÷ 8",
+      "a": "4.7",
+      "no": {
+       "47": "one-place-off",
+       "300.8": "multiplies-instead"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "19.6 ÷ 0.7",
+      "a": "28",
+      "no": {
+       "280": "one-place-off",
+       "18.9": "takes-away-instead"
+      }
+     },
+     {
+      "id": "hund",
+      "show": "1.56 ÷ 0.12",
+      "a": "13",
+      "no": {
+       "130": "one-place-off",
+       "0.1872": "multiplies-instead"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "35.4 ÷ 6",
+      "a": "5.9",
+      "no": {
+       "59": "one-place-off",
+       "29.4": "takes-away-instead"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "8.4 ÷ 0.7",
+      "a": "12",
+      "no": {
+       "5.88": "multiplies-instead",
+       "7.7": "takes-away-instead"
+      }
+     },
+     {
+      "id": "hund",
+      "show": "0.55 ÷ 0.05",
+      "a": "11",
+      "no": {
+       "0.0275": "multiplies-instead",
+       "0.5": "takes-away-instead"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "68.8 ÷ 8",
+      "a": "8.6",
+      "no": {
+       "86": "one-place-off",
+       "0.86": "one-place-off"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "7.8 ÷ 0.3",
+      "a": "26",
+      "no": {
+       "260": "one-place-off",
+       "2.34": "multiplies-instead"
+      }
+     },
+     {
+      "id": "hund",
+      "show": "3.5 ÷ 0.25",
+      "a": "14",
+      "no": {
+       "140": "one-place-off",
+       "3.25": "takes-away-instead"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "26.4 ÷ 8",
+      "a": "3.3",
+      "no": {
+       "33": "one-place-off",
+       "211.2": "multiplies-instead"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "9.6 ÷ 0.6",
+      "a": "16",
+      "no": {
+       "9": "takes-away-instead",
+       "5.76": "multiplies-instead"
+      }
+     },
+     {
+      "id": "hund",
+      "show": "0.45 ÷ 0.15",
+      "a": "3",
+      "no": {
+       "0.3": "one-place-off",
+       "0.0675": "multiplies-instead"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "81.9 ÷ 9",
+      "a": "9.1",
+      "no": {
+       "91": "one-place-off",
+       "72.9": "takes-away-instead"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "16 ÷ 0.8",
+      "a": "20",
+      "no": {
+       "2": "one-place-off",
+       "200": "one-place-off"
+      }
+     },
+     {
+      "id": "hund",
+      "show": "2.4 ÷ 0.12",
+      "a": "20",
+      "no": {
+       "0.288": "multiplies-instead",
+       "2.28": "takes-away-instead"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "21.7 ÷ 7",
+      "a": "3.1",
+      "no": {
+       "31": "one-place-off",
+       "14.7": "takes-away-instead"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "6.6 ÷ 0.6",
+      "a": "11",
+      "no": {
+       "6": "takes-away-instead",
+       "3.96": "multiplies-instead"
+      }
+     },
+     {
+      "id": "hund",
+      "show": "2.75 ÷ 0.25",
+      "a": "11",
+      "no": {
+       "110": "one-place-off",
+       "0.6875": "multiplies-instead"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "16.2 ÷ 2",
+      "a": "8.1",
+      "no": {
+       "0.81": "one-place-off",
+       "14.2": "takes-away-instead"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "25.6 ÷ 0.8",
+      "a": "32",
+      "no": {
+       "20.48": "multiplies-instead",
+       "24.8": "takes-away-instead"
+      }
+     },
+     {
+      "id": "hund",
+      "show": "2.4 ÷ 0.15",
+      "a": "16",
+      "no": {
+       "160": "one-place-off",
+       "0.36": "multiplies-instead"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "14.4 ÷ 2",
+      "a": "7.2",
+      "no": {
+       "72": "one-place-off",
+       "12.4": "takes-away-instead"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "3.3 ÷ 0.3",
+      "a": "11",
+      "no": {
+       "3": "takes-away-instead",
+       "110": "one-place-off"
+      }
+     },
+     {
+      "id": "hund",
+      "show": "1.75 ÷ 0.25",
+      "a": "7",
+      "no": {
+       "0.4375": "multiplies-instead",
+       "1.5": "takes-away-instead"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "11.2 ÷ 7",
+      "a": "1.6",
+      "no": {
+       "78.4": "multiplies-instead",
+       "4.2": "takes-away-instead"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "17.6 ÷ 0.8",
+      "a": "22",
+      "no": {
+       "14.08": "multiplies-instead",
+       "16.8": "takes-away-instead"
+      }
+     },
+     {
+      "id": "hund",
+      "show": "0.48 ÷ 0.08",
+      "a": "6",
+      "no": {
+       "60": "one-place-off",
+       "0.0384": "multiplies-instead"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "29.4 ÷ 6",
+      "a": "4.9",
+      "no": {
+       "49": "one-place-off",
+       "0.49": "one-place-off"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "8.4 ÷ 0.3",
+      "a": "28",
+      "no": {
+       "280": "one-place-off",
+       "2.52": "multiplies-instead"
+      }
+     },
+     {
+      "id": "hund",
+      "show": "0.6 ÷ 0.12",
+      "a": "5",
+      "no": {
+       "0.072": "multiplies-instead",
+       "0.48": "takes-away-instead"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "11.4 ÷ 3",
+      "a": "3.8",
+      "no": {
+       "34.2": "multiplies-instead",
+       "8.4": "takes-away-instead"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "20 ÷ 0.5",
+      "a": "40",
+      "no": {
+       "10": "multiplies-instead",
+       "19.5": "takes-away-instead"
+      }
+     },
+     {
+      "id": "hund",
+      "show": "0.95 ÷ 0.05",
+      "a": "19",
+      "no": {
+       "190": "one-place-off",
+       "0.9": "takes-away-instead"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "30.6 ÷ 6",
+      "a": "5.1",
+      "no": {
+       "51": "one-place-off",
+       "183.6": "multiplies-instead"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "16 ÷ 0.4",
+      "a": "40",
+      "no": {
+       "4": "one-place-off",
+       "400": "one-place-off"
+      }
+     },
+     {
+      "id": "hund",
+      "show": "1.44 ÷ 0.08",
+      "a": "18",
+      "no": {
+       "0.1152": "multiplies-instead",
+       "1.36": "takes-away-instead"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "47.5 ÷ 5",
+      "a": "9.5",
+      "no": {
+       "95": "one-place-off",
+       "42.5": "takes-away-instead"
+      }
+     },
+     {
+      "id": "tenth",
+      "show": "15.5 ÷ 0.5",
+      "a": "31",
+      "no": {
+       "15": "takes-away-instead",
+       "7.75": "multiplies-instead"
+      }
+     },
+     {
+      "id": "hund",
+      "show": "0.25 ÷ 0.05",
+      "a": "5",
+      "no": {
+       "0.0125": "multiplies-instead",
+       "0.2": "takes-away-instead"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "did-both-change",
+   "can": "same",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "same",
+    "groups": {
+     "same": "both are the same",
+     "ten": "the second is ten times the first",
+     "tenth": "the second is a tenth of the first"
+    },
+    "items": [
+     {
+      "g": "same",
+      "t": "2.7 ÷ 0.3 and 27 ÷ 3",
+      "w": "same",
+      "e": {
+       "ten": "thinks-both-changes-count",
+       "tenth": "thinks-both-changes-count"
+      }
+     },
+     {
+      "g": "same",
+      "t": "3.4 ÷ 0.2 and 340 ÷ 20",
+      "w": "same",
+      "e": {
+       "ten": "thinks-both-changes-count",
+       "tenth": "thinks-both-changes-count"
+      }
+     },
+     {
+      "g": "same",
+      "t": "2.7 ÷ 0.3 and 0.27 ÷ 0.03",
+      "w": "same",
+      "e": {
+       "ten": "thinks-both-changes-count",
+       "tenth": "thinks-both-changes-count"
+      }
+     },
+     {
+      "g": "same",
+      "t": "8.8 ÷ 0.8 and 88 ÷ 8",
+      "w": "same",
+      "e": {
+       "ten": "thinks-both-changes-count",
+       "tenth": "thinks-both-changes-count"
+      }
+     },
+     {
+      "g": "same",
+      "t": "11.9 ÷ 0.7 and 1,190 ÷ 70",
+      "w": "same",
+      "e": {
+       "ten": "thinks-both-changes-count",
+       "tenth": "thinks-both-changes-count"
+      }
+     },
+     {
+      "g": "same",
+      "t": "2.4 ÷ 0.4 and 0.24 ÷ 0.04",
+      "w": "same",
+      "e": {
+       "ten": "thinks-both-changes-count",
+       "tenth": "thinks-both-changes-count"
+      }
+     },
+     {
+      "g": "same",
+      "t": "2.6 ÷ 0.2 and 26 ÷ 2",
+      "w": "same",
+      "e": {
+       "ten": "thinks-both-changes-count",
+       "tenth": "thinks-both-changes-count"
+      }
+     },
+     {
+      "g": "same",
+      "t": "4.8 ÷ 0.6 and 480 ÷ 60",
+      "w": "same",
+      "e": {
+       "ten": "thinks-both-changes-count",
+       "tenth": "thinks-both-changes-count"
+      }
+     },
+     {
+      "g": "same",
+      "t": "9.8 ÷ 0.7 and 0.98 ÷ 0.07",
+      "w": "same",
+      "e": {
+       "ten": "thinks-both-changes-count",
+       "tenth": "thinks-both-changes-count"
+      }
+     },
+     {
+      "g": "same",
+      "t": "12.8 ÷ 0.8 and 128 ÷ 8",
+      "w": "same",
+      "e": {
+       "ten": "thinks-both-changes-count",
+       "tenth": "thinks-both-changes-count"
+      }
+     },
+     {
+      "g": "same",
+      "t": "2.4 ÷ 0.2 and 240 ÷ 20",
+      "w": "same",
+      "e": {
+       "ten": "thinks-both-changes-count",
+       "tenth": "thinks-both-changes-count"
+      }
+     },
+     {
+      "g": "same",
+      "t": "13.6 ÷ 0.8 and 1.36 ÷ 0.08",
+      "w": "same",
+      "e": {
+       "ten": "thinks-both-changes-count",
+       "tenth": "thinks-both-changes-count"
+      }
+     },
+     {
+      "g": "same",
+      "t": "1.5 ÷ 0.5 and 15 ÷ 5",
+      "w": "same",
+      "e": {
+       "ten": "thinks-both-changes-count",
+       "tenth": "thinks-both-changes-count"
+      }
+     },
+     {
+      "g": "same",
+      "t": "14.4 ÷ 0.8 and 1,440 ÷ 80",
+      "w": "same",
+      "e": {
+       "ten": "thinks-both-changes-count",
+       "tenth": "thinks-both-changes-count"
+      }
+     },
+     {
+      "g": "ten",
+      "t": "0.9 ÷ 0.3 and 9 ÷ 0.3",
+      "w": "moreall",
+      "e": {
+       "same": "misses-that-only-one-changed",
+       "tenth": "wrong-direction"
+      }
+     },
+     {
+      "g": "ten",
+      "t": "6.8 ÷ 0.4 and 6.8 ÷ 0.04",
+      "w": "smallpart",
+      "e": {
+       "same": "misses-that-only-one-changed",
+       "tenth": "wrong-direction"
+      }
+     },
+     {
+      "g": "ten",
+      "t": "10.5 ÷ 0.7 and 105 ÷ 0.7",
+      "w": "moreall",
+      "e": {
+       "same": "misses-that-only-one-changed",
+       "tenth": "wrong-direction"
+      }
+     },
+     {
+      "g": "ten",
+      "t": "1.6 ÷ 0.4 and 1.6 ÷ 0.04",
+      "w": "smallpart",
+      "e": {
+       "same": "misses-that-only-one-changed",
+       "tenth": "wrong-direction"
+      }
+     },
+     {
+      "g": "ten",
+      "t": "5.6 ÷ 0.4 and 56 ÷ 0.4",
+      "w": "moreall",
+      "e": {
+       "same": "misses-that-only-one-changed",
+       "tenth": "wrong-direction"
+      }
+     },
+     {
+      "g": "ten",
+      "t": "1.6 ÷ 0.2 and 1.6 ÷ 0.02",
+      "w": "smallpart",
+      "e": {
+       "same": "misses-that-only-one-changed",
+       "tenth": "wrong-direction"
+      }
+     },
+     {
+      "g": "ten",
+      "t": "5.4 ÷ 0.6 and 54 ÷ 0.6",
+      "w": "moreall",
+      "e": {
+       "same": "misses-that-only-one-changed",
+       "tenth": "wrong-direction"
+      }
+     },
+     {
+      "g": "ten",
+      "t": "2.4 ÷ 0.6 and 2.4 ÷ 0.06",
+      "w": "smallpart",
+      "e": {
+       "same": "misses-that-only-one-changed",
+       "tenth": "wrong-direction"
+      }
+     },
+     {
+      "g": "ten",
+      "t": "4.4 ÷ 0.4 and 44 ÷ 0.4",
+      "w": "moreall",
+      "e": {
+       "same": "misses-that-only-one-changed",
+       "tenth": "wrong-direction"
+      }
+     },
+     {
+      "g": "ten",
+      "t": "4.8 ÷ 0.8 and 4.8 ÷ 0.08",
+      "w": "smallpart",
+      "e": {
+       "same": "misses-that-only-one-changed",
+       "tenth": "wrong-direction"
+      }
+     },
+     {
+      "g": "ten",
+      "t": "2.4 ÷ 0.6 and 24 ÷ 0.6",
+      "w": "moreall",
+      "e": {
+       "same": "misses-that-only-one-changed",
+       "tenth": "wrong-direction"
+      }
+     },
+     {
+      "g": "ten",
+      "t": "6.3 ÷ 0.7 and 6.3 ÷ 0.07",
+      "w": "smallpart",
+      "e": {
+       "same": "misses-that-only-one-changed",
+       "tenth": "wrong-direction"
+      }
+     },
+     {
+      "g": "ten",
+      "t": "8.4 ÷ 0.6 and 84 ÷ 0.6",
+      "w": "moreall",
+      "e": {
+       "same": "misses-that-only-one-changed",
+       "tenth": "wrong-direction"
+      }
+     },
+     {
+      "g": "ten",
+      "t": "7.2 ÷ 0.6 and 7.2 ÷ 0.06",
+      "w": "smallpart",
+      "e": {
+       "same": "misses-that-only-one-changed",
+       "tenth": "wrong-direction"
+      }
+     },
+     {
+      "g": "tenth",
+      "t": "1.6 ÷ 0.4 and 1.6 ÷ 4",
+      "w": "bigpart",
+      "e": {
+       "same": "misses-that-only-one-changed",
+       "ten": "wrong-direction"
+      }
+     },
+     {
+      "g": "tenth",
+      "t": "5.7 ÷ 0.3 and 0.57 ÷ 0.3",
+      "w": "lessall",
+      "e": {
+       "same": "misses-that-only-one-changed",
+       "ten": "wrong-direction"
+      }
+     },
+     {
+      "g": "tenth",
+      "t": "3.6 ÷ 0.6 and 3.6 ÷ 6",
+      "w": "bigpart",
+      "e": {
+       "same": "misses-that-only-one-changed",
+       "ten": "wrong-direction"
+      }
+     },
+     {
+      "g": "tenth",
+      "t": "6.4 ÷ 0.8 and 0.64 ÷ 0.8",
+      "w": "lessall",
+      "e": {
+       "same": "misses-that-only-one-changed",
+       "ten": "wrong-direction"
+      }
+     },
+     {
+      "g": "tenth",
+      "t": "7.7 ÷ 0.7 and 7.7 ÷ 7",
+      "w": "bigpart",
+      "e": {
+       "same": "misses-that-only-one-changed",
+       "ten": "wrong-direction"
+      }
+     },
+     {
+      "g": "tenth",
+      "t": "4.8 ÷ 0.8 and 0.48 ÷ 0.8",
+      "w": "lessall",
+      "e": {
+       "same": "misses-that-only-one-changed",
+       "ten": "wrong-direction"
+      }
+     },
+     {
+      "g": "tenth",
+      "t": "3.8 ÷ 0.2 and 3.8 ÷ 2",
+      "w": "bigpart",
+      "e": {
+       "same": "misses-that-only-one-changed",
+       "ten": "wrong-direction"
+      }
+     },
+     {
+      "g": "tenth",
+      "t": "9.8 ÷ 0.7 and 0.98 ÷ 0.7",
+      "w": "lessall",
+      "e": {
+       "same": "misses-that-only-one-changed",
+       "ten": "wrong-direction"
+      }
+     },
+     {
+      "g": "tenth",
+      "t": "1.5 ÷ 0.5 and 1.5 ÷ 5",
+      "w": "bigpart",
+      "e": {
+       "same": "misses-that-only-one-changed",
+       "ten": "wrong-direction"
+      }
+     },
+     {
+      "g": "tenth",
+      "t": "2.4 ÷ 0.2 and 0.24 ÷ 0.2",
+      "w": "lessall",
+      "e": {
+       "same": "misses-that-only-one-changed",
+       "ten": "wrong-direction"
+      }
+     },
+     {
+      "g": "tenth",
+      "t": "5.6 ÷ 0.4 and 5.6 ÷ 4",
+      "w": "bigpart",
+      "e": {
+       "same": "misses-that-only-one-changed",
+       "ten": "wrong-direction"
+      }
+     },
+     {
+      "g": "tenth",
+      "t": "3.6 ÷ 0.4 and 0.36 ÷ 0.4",
+      "w": "lessall",
+      "e": {
+       "same": "misses-that-only-one-changed",
+       "ten": "wrong-direction"
+      }
+     },
+     {
+      "g": "tenth",
+      "t": "10.8 ÷ 0.9 and 10.8 ÷ 9",
+      "w": "bigpart",
+      "e": {
+       "same": "misses-that-only-one-changed",
+       "ten": "wrong-direction"
+      }
+     },
+     {
+      "g": "tenth",
+      "t": "5.5 ÷ 0.5 and 0.55 ÷ 0.5",
+      "w": "lessall",
+      "e": {
+       "same": "misses-that-only-one-changed",
+       "ten": "wrong-direction"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "which-line-fits",
+   "can": "story",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "story",
+    "items": [
+     {
+      "id": "cut",
+      "show": "A ribbon 5.4 m long is cut into pieces of 0.6 m each. How many pieces?",
+      "a": "5.4 ÷ 0.6",
+      "no": {
+       "0.6 ÷ 5.4": "turns-it-round",
+       "5.4 × 0.6": "multiplies-instead"
+      }
+     },
+     {
+      "id": "pour",
+      "show": "A can holds 5.6 L. A glass holds 0.8 L. How many glasses can be filled?",
+      "a": "5.6 ÷ 0.8",
+      "no": {
+       "0.8 ÷ 5.6": "turns-it-round",
+       "5.6 × 0.8": "multiplies-instead"
+      }
+     },
+     {
+      "id": "share",
+      "show": "4 friends share 2.4 kg of nuts fairly. How much does each get?",
+      "a": "2.4 ÷ 4",
+      "no": {
+       "4 ÷ 2.4": "turns-it-round",
+       "2.4 × 4": "multiplies-instead"
+      }
+     },
+     {
+      "id": "bags",
+      "show": "There are 8 bags with 0.9 kg of rice in each. How much rice is that?",
+      "a": "8 × 0.9",
+      "no": {
+       "8 ÷ 0.9": "divides-instead",
+       "8 + 0.9": "adds-instead"
+      }
+     },
+     {
+      "id": "longer",
+      "show": "A red rope is 6.4 m long, a blue one 0.8 m. How much longer is the red one?",
+      "a": "6.4 − 0.8",
+      "no": {
+       "6.4 ÷ 0.8": "divides-instead",
+       "6.4 + 0.8": "adds-instead"
+      }
+     },
+     {
+      "id": "times",
+      "show": "One lap is 0.4 km. Lin runs 9 laps. How far is that?",
+      "a": "9 × 0.4",
+      "no": {
+       "9 ÷ 0.4": "divides-instead",
+       "9 + 0.4": "adds-instead"
+      }
+     },
+     {
+      "id": "cut",
+      "show": "A ribbon 1.2 m long is cut into pieces of 0.3 m each. How many pieces?",
+      "a": "1.2 ÷ 0.3",
+      "no": {
+       "0.3 ÷ 1.2": "turns-it-round",
+       "1.2 × 0.3": "multiplies-instead"
+      }
+     },
+     {
+      "id": "pour",
+      "show": "A can holds 1.5 L. A glass holds 0.3 L. How many glasses can be filled?",
+      "a": "1.5 ÷ 0.3",
+      "no": {
+       "0.3 ÷ 1.5": "turns-it-round",
+       "1.5 × 0.3": "multiplies-instead"
+      }
+     },
+     {
+      "id": "share",
+      "show": "3 friends share 1.8 kg of nuts fairly. How much does each get?",
+      "a": "1.8 ÷ 3",
+      "no": {
+       "3 ÷ 1.8": "turns-it-round",
+       "1.8 × 3": "multiplies-instead"
+      }
+     },
+     {
+      "id": "bags",
+      "show": "There are 6 bags with 0.9 kg of rice in each. How much rice is that?",
+      "a": "6 × 0.9",
+      "no": {
+       "6 ÷ 0.9": "divides-instead",
+       "6 + 0.9": "adds-instead"
+      }
+     },
+     {
+      "id": "longer",
+      "show": "A red rope is 7.2 m long, a blue one 0.9 m. How much longer is the red one?",
+      "a": "7.2 − 0.9",
+      "no": {
+       "7.2 ÷ 0.9": "divides-instead",
+       "7.2 + 0.9": "adds-instead"
+      }
+     },
+     {
+      "id": "times",
+      "show": "One lap is 0.6 km. Lin runs 3 laps. How far is that?",
+      "a": "3 × 0.6",
+      "no": {
+       "3 ÷ 0.6": "divides-instead",
+       "3 + 0.6": "adds-instead"
+      }
+     },
+     {
+      "id": "cut",
+      "show": "A ribbon 1.8 m long is cut into pieces of 0.2 m each. How many pieces?",
+      "a": "1.8 ÷ 0.2",
+      "no": {
+       "0.2 ÷ 1.8": "turns-it-round",
+       "1.8 × 0.2": "multiplies-instead"
+      }
+     },
+     {
+      "id": "pour",
+      "show": "A can holds 5.4 L. A glass holds 0.6 L. How many glasses can be filled?",
+      "a": "5.4 ÷ 0.6",
+      "no": {
+       "0.6 ÷ 5.4": "turns-it-round",
+       "5.4 × 0.6": "multiplies-instead"
+      }
+     },
+     {
+      "id": "share",
+      "show": "3 friends share 0.6 kg of nuts fairly. How much does each get?",
+      "a": "0.6 ÷ 3",
+      "no": {
+       "3 ÷ 0.6": "turns-it-round",
+       "0.6 × 3": "multiplies-instead"
+      }
+     },
+     {
+      "id": "bags",
+      "show": "There are 3 bags with 0.7 kg of rice in each. How much rice is that?",
+      "a": "3 × 0.7",
+      "no": {
+       "3 ÷ 0.7": "divides-instead",
+       "3 + 0.7": "adds-instead"
+      }
+     },
+     {
+      "id": "longer",
+      "show": "A red rope is 2.7 m long, a blue one 0.3 m. How much longer is the red one?",
+      "a": "2.7 − 0.3",
+      "no": {
+       "2.7 ÷ 0.3": "divides-instead",
+       "2.7 + 0.3": "adds-instead"
+      }
+     },
+     {
+      "id": "times",
+      "show": "One lap is 0.9 km. Lin runs 8 laps. How far is that?",
+      "a": "8 × 0.9",
+      "no": {
+       "8 ÷ 0.9": "divides-instead",
+       "8 + 0.9": "adds-instead"
+      }
+     },
+     {
+      "id": "cut",
+      "show": "A ribbon 1.8 m long is cut into pieces of 0.3 m each. How many pieces?",
+      "a": "1.8 ÷ 0.3",
+      "no": {
+       "0.3 ÷ 1.8": "turns-it-round",
+       "1.8 × 0.3": "multiplies-instead"
+      }
+     },
+     {
+      "id": "pour",
+      "show": "A can holds 6.3 L. A glass holds 0.7 L. How many glasses can be filled?",
+      "a": "6.3 ÷ 0.7",
+      "no": {
+       "0.7 ÷ 6.3": "turns-it-round",
+       "6.3 × 0.7": "multiplies-instead"
+      }
+     },
+     {
+      "id": "share",
+      "show": "4 friends share 3.2 kg of nuts fairly. How much does each get?",
+      "a": "3.2 ÷ 4",
+      "no": {
+       "4 ÷ 3.2": "turns-it-round",
+       "3.2 × 4": "multiplies-instead"
+      }
+     },
+     {
+      "id": "bags",
+      "show": "There are 9 bags with 0.3 kg of rice in each. How much rice is that?",
+      "a": "9 × 0.3",
+      "no": {
+       "9 ÷ 0.3": "divides-instead",
+       "9 + 0.3": "adds-instead"
+      }
+     },
+     {
+      "id": "longer",
+      "show": "A red rope is 4.9 m long, a blue one 0.7 m. How much longer is the red one?",
+      "a": "4.9 − 0.7",
+      "no": {
+       "4.9 ÷ 0.7": "divides-instead",
+       "4.9 + 0.7": "adds-instead"
+      }
+     },
+     {
+      "id": "times",
+      "show": "One lap is 0.6 km. Lin runs 4 laps. How far is that?",
+      "a": "4 × 0.6",
+      "no": {
+       "4 ÷ 0.6": "divides-instead",
+       "4 + 0.6": "adds-instead"
+      }
+     },
+     {
+      "id": "cut",
+      "show": "A ribbon 3.5 m long is cut into pieces of 0.7 m each. How many pieces?",
+      "a": "3.5 ÷ 0.7",
+      "no": {
+       "0.7 ÷ 3.5": "turns-it-round",
+       "3.5 × 0.7": "multiplies-instead"
+      }
+     },
+     {
+      "id": "pour",
+      "show": "A can holds 2.5 L. A glass holds 0.5 L. How many glasses can be filled?",
+      "a": "2.5 ÷ 0.5",
+      "no": {
+       "0.5 ÷ 2.5": "turns-it-round",
+       "2.5 × 0.5": "multiplies-instead"
+      }
+     },
+     {
+      "id": "share",
+      "show": "3 friends share 1.2 kg of nuts fairly. How much does each get?",
+      "a": "1.2 ÷ 3",
+      "no": {
+       "3 ÷ 1.2": "turns-it-round",
+       "1.2 × 3": "multiplies-instead"
+      }
+     },
+     {
+      "id": "bags",
+      "show": "There are 6 bags with 0.7 kg of rice in each. How much rice is that?",
+      "a": "6 × 0.7",
+      "no": {
+       "6 ÷ 0.7": "divides-instead",
+       "6 + 0.7": "adds-instead"
+      }
+     },
+     {
+      "id": "longer",
+      "show": "A red rope is 4.8 m long, a blue one 0.8 m. How much longer is the red one?",
+      "a": "4.8 − 0.8",
+      "no": {
+       "4.8 ÷ 0.8": "divides-instead",
+       "4.8 + 0.8": "adds-instead"
+      }
+     },
+     {
+      "id": "times",
+      "show": "One lap is 0.3 km. Lin runs 3 laps. How far is that?",
+      "a": "3 × 0.3",
+      "no": {
+       "3 ÷ 0.3": "divides-instead",
+       "3 + 0.3": "adds-instead"
+      }
+     },
+     {
+      "id": "cut",
+      "show": "A ribbon 4.8 m long is cut into pieces of 0.8 m each. How many pieces?",
+      "a": "4.8 ÷ 0.8",
+      "no": {
+       "0.8 ÷ 4.8": "turns-it-round",
+       "4.8 × 0.8": "multiplies-instead"
+      }
+     },
+     {
+      "id": "pour",
+      "show": "A can holds 4.2 L. A glass holds 0.7 L. How many glasses can be filled?",
+      "a": "4.2 ÷ 0.7",
+      "no": {
+       "0.7 ÷ 4.2": "turns-it-round",
+       "4.2 × 0.7": "multiplies-instead"
+      }
+     },
+     {
+      "id": "share",
+      "show": "8 friends share 6.4 kg of nuts fairly. How much does each get?",
+      "a": "6.4 ÷ 8",
+      "no": {
+       "8 ÷ 6.4": "turns-it-round",
+       "6.4 × 8": "multiplies-instead"
+      }
+     },
+     {
+      "id": "bags",
+      "show": "There are 4 bags with 0.3 kg of rice in each. How much rice is that?",
+      "a": "4 × 0.3",
+      "no": {
+       "4 ÷ 0.3": "divides-instead",
+       "4 + 0.3": "adds-instead"
+      }
+     },
+     {
+      "id": "longer",
+      "show": "A red rope is 2.5 m long, a blue one 0.5 m. How much longer is the red one?",
+      "a": "2.5 − 0.5",
+      "no": {
+       "2.5 ÷ 0.5": "divides-instead",
+       "2.5 + 0.5": "adds-instead"
+      }
+     },
+     {
+      "id": "times",
+      "show": "One lap is 0.8 km. Lin runs 7 laps. How far is that?",
+      "a": "7 × 0.8",
+      "no": {
+       "7 ÷ 0.8": "divides-instead",
+       "7 + 0.8": "adds-instead"
+      }
+     },
+     {
+      "id": "both",
+      "show": "A path of 1.4 km and a path of 0.7 km are joined end to end. How long is the new path?",
+      "a": "1.4 + 0.7",
+      "no": {
+       "1.4 × 0.7": "multiplies-instead",
+       "1.4 ÷ 0.7": "divides-instead"
+      }
+     },
+     {
+      "id": "both",
+      "show": "A path of 2.5 km and a path of 0.5 km are joined end to end. How long is the new path?",
+      "a": "2.5 + 0.5",
+      "no": {
+       "2.5 × 0.5": "multiplies-instead",
+       "2.5 ÷ 0.5": "divides-instead"
+      }
+     },
+     {
+      "id": "both",
+      "show": "A path of 3.6 km and a path of 0.9 km are joined end to end. How long is the new path?",
+      "a": "3.6 + 0.9",
+      "no": {
+       "3.6 × 0.9": "multiplies-instead",
+       "3.6 ÷ 0.9": "divides-instead"
+      }
+     },
+     {
+      "id": "both",
+      "show": "A path of 4.8 km and a path of 0.6 km are joined end to end. How long is the new path?",
+      "a": "4.8 + 0.6",
+      "no": {
+       "4.8 × 0.6": "multiplies-instead",
+       "4.8 ÷ 0.6": "divides-instead"
+      }
+     },
+     {
+      "id": "both",
+      "show": "A path of 2.4 km and a path of 0.8 km are joined end to end. How long is the new path?",
+      "a": "2.4 + 0.8",
+      "no": {
+       "2.4 × 0.8": "multiplies-instead",
+       "2.4 ÷ 0.8": "divides-instead"
+      }
+     },
+     {
+      "id": "both",
+      "show": "A path of 6.3 km and a path of 0.9 km are joined end to end. How long is the new path?",
+      "a": "6.3 + 0.9",
+      "no": {
+       "6.3 × 0.9": "multiplies-instead",
+       "6.3 ÷ 0.9": "divides-instead"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-strip-two-units",
+   "can": "strip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "0.3 m",
+      "c": "30 cm",
+      "n": "4"
+     },
+     {
+      "p": "0.2 m",
+      "c": "20 cm",
+      "n": "6"
+     },
+     {
+      "p": "0.15 m",
+      "c": "15 cm",
+      "n": "8"
+     }
+    ]
+   },
+   "materials": "a paper strip or ribbon, 1.2 m long | tape measure | blunt scissors",
+   "setup": "say: this strip is 1.2 m long; we cut pieces of {p}",
+   "ask": "ask before cutting: how many pieces will there be? | child marks and cuts, then counts | answer: {n} | say: write it as a line with ÷, once in meters and once in centimeters: 120 cm and {c} | ask: why is the answer the same, though the numbers are larger? | then: what if I write 120 ÷ {p}, with the piece still in meters?",
+   "watch": [
+    {
+     "see": "says that strip and piece both got 100 times as many, so it fits as often",
+     "means": "has the reason for moving both points",
+     "next": "ask: could we use millimeters too?"
+    },
+    {
+     "see": "expects fewer pieces because of the point",
+     "means": "may think dividing makes smaller",
+     "next": "lay one piece along the strip: how often does it fit?"
+    },
+    {
+     "see": "changes one number only",
+     "means": "the usual slip",
+     "next": "ask: strip in centimeters and piece in meters: do they match?"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down | ribbon never around a neck; put it away after"
+  },
+  {
+   "id": "is-that-so",
+   "can": "claim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Dividing always makes a number smaller.",
+      "a": "no: 6 ÷ 2 is 3, 6 ÷ 1 is 6, but 6 ÷ 0.5 is 12, because a half fits 12 times into 6"
+     },
+     {
+      "s": "4.8 ÷ 0.6 is the same as 48 ÷ 6.",
+      "a": "yes: both are 8, since both numbers became ten times as large"
+     },
+     {
+      "s": "4.8 ÷ 0.6 is the same as 48 ÷ 0.6.",
+      "a": "no: 8 and 80, since only one number changed"
+     },
+     {
+      "s": "You have to move the point in 9.6 ÷ 3 before you can divide.",
+      "a": "no: 3 is a whole number already; 9.6 ÷ 3 is 3.2"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "read it out as if you had heard it somewhere: {s}",
+   "ask": "ask: is that so? show it with a drawing, a strip or numbers | answer: {a} | then child makes up one for you, true or false",
+   "watch": [
+    {
+     "see": "shows it with \"how often does it fit\"",
+     "means": "thinks of the meaning, not only of a rule",
+     "next": "ask: what happens when you divide by 0.1?"
+    },
+    {
+     "see": "gives the rule only: move both points",
+     "means": "right; ask for the reason",
+     "next": "ask: why may you do that?"
+    },
+    {
+     "see": "tests it with one example",
+     "means": "enough to show that \"always\" is wrong, not enough to show that it is right",
+     "next": "ask: can you find one where it goes wrong?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "dividing by fractions": "dividing-fractions",
+  "multiplying decimals": "multiplying-decimals"
+ },
+ "sources": [
+  "https://www.themathdoctors.org/?p=13554",
+  "https://www.mdpi.com/2071-1050/12/23/10217 (opened, last part not read)"
+ ]
+}

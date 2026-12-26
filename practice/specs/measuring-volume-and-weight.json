@@ -1,0 +1,1007 @@
+{
+ "topic": "measuring-volume-and-weight",
+ "understand": {
+  "two": "volume says how much room something takes, weight how heavy it is; a cup is always the same room, but not the same weight",
+  "tools": "things that pour: clear cup with lines, read at eye level; dry things: cup or spoon, filled and leveled; grams: kitchen scale",
+  "pack": "powders and flakes can be loose or packed: so one cup can hold more or less of them; grams stay the same",
+  "tare": "zero button: the scale takes off the weight of the bowl",
+  "when": "for a cake small differences matter more than for soup"
+ },
+ "can": {
+  "tool": {
+   "claim": "transfer",
+   "does": "chooses the tool from the thing and the unit"
+  },
+  "tare": {
+   "claim": "transfer",
+   "does": "works with bowl, zero button and grams per cup"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains why a cup is not always the same amount"
+  },
+  "test": {
+   "claim": "produce",
+   "does": "tests how much one cup can differ"
+  },
+  "convert": {
+   "claim": "transfer",
+   "does": "rewrites a recipe with a chart"
+  },
+  "zero": {
+   "claim": "explain",
+   "does": "explains what the zero button does"
+  }
+ },
+ "errors": {
+  "cup-is-weight": {
+   "looks": "thinks a cup of anything weighs the same",
+   "suggests": "the cup is the same",
+   "next": "weigh a cup of oats and a cup of water"
+  },
+  "forgets-the-bowl": {
+   "looks": "counts the bowl as food",
+   "suggests": "the scale shows one number for all",
+   "next": "ask: what does the empty bowl weigh? is that food?"
+  },
+  "adds-the-bowl": {
+   "looks": "adds the bowl a second time",
+   "suggests": "knows that the bowl matters, but not which way",
+   "next": "ask: is there more food or less than the scale shows?"
+  },
+  "wrong-number-of-cups": {
+   "looks": "counts one cup too many or too few, or adds",
+   "suggests": "a slip in counting",
+   "next": "draw the cups and write the grams into each"
+  },
+  "wrong-tool": {
+   "looks": "chooses a tool that cannot do it well",
+   "suggests": "may know one tool only",
+   "next": "ask: does it pour? is there a gram number? can you level it?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be a guess, or the groups are new",
+   "next": "read the reason together, then ask for one more thing that belongs there"
+  },
+  "still-counts-the-bowl": {
+   "looks": "still counts the bowl after zero was pressed",
+   "suggests": "may not know that zero makes the scale forget the bowl",
+   "next": "put a bowl on, press zero and look: what does the scale show now?"
+  },
+  "not-what-is-missing": {
+   "looks": "gives the whole amount, or adds what is already there",
+   "suggests": "may not have asked how much is still missing",
+   "next": "ask: how much is there already? how much is still to come?"
+  },
+  "slip-in-numbers": {
+   "looks": "is a little off",
+   "suggests": "probably a slip in taking away",
+   "next": "count up together from the smaller number to the bigger one"
+  },
+  "loose-or-packed": {
+   "looks": "mixes up what loose and packed do",
+   "suggests": "the two words may be new",
+   "next": "press a level cup of oats down and top it up: what has changed?"
+  },
+  "reads-from-above": {
+   "looks": "reads the line from above",
+   "suggests": "may not know that the line looks shifted from there",
+   "next": "bend down until the eye is level with the line, then look from above again"
+  },
+  "thick-is-heavy": {
+   "looks": "takes thick for heavy, or doubts the measuring",
+   "suggests": "oil runs slowly, so it seems heavy",
+   "next": "look at oil on water: which one is on top?"
+  },
+  "all-recipes-alike": {
+   "looks": "thinks a soup needs the same care as a cake",
+   "suggests": "may not have baked yet",
+   "next": "ask: can you add something to a soup at the end? and to a baked cake?"
+  }
+ },
+ "lines": {
+  "mtool": "which tool fits best?",
+  "mtool.scale": "grams, ounces and pounds of solid things are weights, and a scale also makes equal portions",
+  "mtool.liquid": "it pours, and there is room above the line, so nothing spills",
+  "mtool.dry": "dry grains and powders by the cup or spoon: fill it and scrape the top flat",
+  "gr.bowl": "how much is in the bowl?",
+  "gr.bowl.why": "take the empty bowl off: the scale shows bowl and food together",
+  "gr.zero": "how much food is in the bowl?",
+  "gr.zero.why": "after zero the scale no longer counts the bowl",
+  "gr.more": "how much more has to go in?",
+  "gr.more.why": "what is needed minus what is there",
+  "gr.cups": "how many grams is that?",
+  "gr.cups.why": "take the grams of one cup as many times as there are cups",
+  "cg.eq": "which one is heavier?",
+  "cg.eq.why": "there is much air between oat flakes; a cup of water is more than twice as heavy",
+  "cg.two": "who has more sugar?",
+  "cg.two.why": "the cup is the same, but pressed powder has less air in it",
+  "cg.best": "which note helps most?",
+  "cg.best.why": "grams do not change when flour is loose or packed",
+  "cg.soup": "where will you notice it more?",
+  "cg.soup.why": "too much flour makes a cake dry and heavy; soup forgives much",
+  "cg.eye": "which one counts?",
+  "cg.eye.why": "set the cup on a flat table and bend down to it; from above the line looks wrong",
+  "cg.oil": "what does that tell you?",
+  "cg.oil.why": "that is why oil floats on water; so not every liquid weighs the same as water",
+  "cg.ounce": "are these the same kind of ounce?",
+  "cg.ounce.why": "fluid ounces are read on a cup, ounces of a solid on a scale",
+  "cg.honey": "what is a clever way?",
+  "cg.honey.why": "press zero with the bowl on the scale, then pour until it shows 100",
+  "cg.brown": "what do you do?",
+  "cg.brown.why": "packed means just that: pressed, then leveled; here the recipe has counted on it"
+ },
+ "tasks": [
+  {
+   "id": "which-tool",
+   "can": "tool",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "mtool",
+    "groups": {
+     "scale": "kitchen scale",
+     "liquid": "clear cup with lines and a spout",
+     "dry": "cup or spoon that you level"
+    },
+    "items": [
+     {
+      "t": "150 grams of oats",
+      "g": "scale",
+      "e": {
+       "liquid": "wrong-tool",
+       "dry": "wrong-tool"
+      }
+     },
+     {
+      "t": "A quarter pound of cheese",
+      "g": "scale",
+      "e": {
+       "liquid": "wrong-tool",
+       "dry": "wrong-tool"
+      }
+     },
+     {
+      "t": "90 grams of nuts",
+      "g": "scale",
+      "e": {
+       "liquid": "wrong-tool",
+       "dry": "wrong-tool"
+      }
+     },
+     {
+      "t": "Dough for six rolls, all equally heavy",
+      "g": "scale",
+      "e": {
+       "liquid": "wrong-tool",
+       "dry": "wrong-tool"
+      }
+     },
+     {
+      "t": "60 grams of raisins",
+      "g": "scale",
+      "e": {
+       "liquid": "wrong-tool",
+       "dry": "wrong-tool"
+      }
+     },
+     {
+      "t": "Half a pound of carrots",
+      "g": "scale",
+      "e": {
+       "liquid": "wrong-tool",
+       "dry": "wrong-tool"
+      }
+     },
+     {
+      "t": "250 grams of flour",
+      "g": "scale",
+      "e": {
+       "liquid": "wrong-tool",
+       "dry": "wrong-tool"
+      }
+     },
+     {
+      "t": "35 grams of cocoa",
+      "g": "scale",
+      "e": {
+       "liquid": "wrong-tool",
+       "dry": "wrong-tool"
+      }
+     },
+     {
+      "t": "Eight ounces, by weight, of chocolate",
+      "g": "scale",
+      "e": {
+       "liquid": "wrong-tool",
+       "dry": "wrong-tool"
+      }
+     },
+     {
+      "t": "Berries shared out evenly by weight",
+      "g": "scale",
+      "e": {
+       "liquid": "wrong-tool",
+       "dry": "wrong-tool"
+      }
+     },
+     {
+      "t": "113 grams of butter",
+      "g": "scale",
+      "e": {
+       "liquid": "wrong-tool",
+       "dry": "wrong-tool"
+      }
+     },
+     {
+      "t": "One cup of milk",
+      "g": "liquid",
+      "e": {
+       "scale": "wrong-tool",
+       "dry": "wrong-tool"
+      }
+     },
+     {
+      "t": "Three quarters of a cup of water",
+      "g": "liquid",
+      "e": {
+       "scale": "wrong-tool",
+       "dry": "wrong-tool"
+      }
+     },
+     {
+      "t": "Two cups of broth, cold",
+      "g": "liquid",
+      "e": {
+       "scale": "wrong-tool",
+       "dry": "wrong-tool"
+      }
+     },
+     {
+      "t": "Half a cup of orange juice",
+      "g": "liquid",
+      "e": {
+       "scale": "wrong-tool",
+       "dry": "wrong-tool"
+      }
+     },
+     {
+      "t": "One and a half cups of buttermilk",
+      "g": "liquid",
+      "e": {
+       "scale": "wrong-tool",
+       "dry": "wrong-tool"
+      }
+     },
+     {
+      "t": "200 milliliters of water",
+      "g": "liquid",
+      "e": {
+       "scale": "wrong-tool",
+       "dry": "wrong-tool"
+      }
+     },
+     {
+      "t": "One cup of cold tea",
+      "g": "liquid",
+      "e": {
+       "scale": "wrong-tool",
+       "dry": "wrong-tool"
+      }
+     },
+     {
+      "t": "Half a liter of milk",
+      "g": "liquid",
+      "e": {
+       "scale": "wrong-tool",
+       "dry": "wrong-tool"
+      }
+     },
+     {
+      "t": "Two thirds of a cup of cream",
+      "g": "liquid",
+      "e": {
+       "scale": "wrong-tool",
+       "dry": "wrong-tool"
+      }
+     },
+     {
+      "t": "Half a cup of cooking oil",
+      "g": "liquid",
+      "e": {
+       "scale": "wrong-tool",
+       "dry": "wrong-tool"
+      }
+     },
+     {
+      "t": "300 milliliters of apple juice",
+      "g": "liquid",
+      "e": {
+       "scale": "wrong-tool",
+       "dry": "wrong-tool"
+      }
+     },
+     {
+      "t": "One cup of rice",
+      "g": "dry",
+      "e": {
+       "scale": "wrong-tool",
+       "liquid": "wrong-tool"
+      }
+     },
+     {
+      "t": "Half a cup of sugar",
+      "g": "dry",
+      "e": {
+       "scale": "wrong-tool",
+       "liquid": "wrong-tool"
+      }
+     },
+     {
+      "t": "A teaspoon of baking powder",
+      "g": "dry",
+      "e": {
+       "scale": "wrong-tool",
+       "liquid": "wrong-tool"
+      }
+     },
+     {
+      "t": "A third of a cup of cornmeal",
+      "g": "dry",
+      "e": {
+       "scale": "wrong-tool",
+       "liquid": "wrong-tool"
+      }
+     },
+     {
+      "t": "Half a teaspoon of salt",
+      "g": "dry",
+      "e": {
+       "scale": "wrong-tool",
+       "liquid": "wrong-tool"
+      }
+     },
+     {
+      "t": "Two cups of rolled oats",
+      "g": "dry",
+      "e": {
+       "scale": "wrong-tool",
+       "liquid": "wrong-tool"
+      }
+     },
+     {
+      "t": "A tablespoon of cocoa",
+      "g": "dry",
+      "e": {
+       "scale": "wrong-tool",
+       "liquid": "wrong-tool"
+      }
+     },
+     {
+      "t": "A quarter cup of powdered sugar",
+      "g": "dry",
+      "e": {
+       "scale": "wrong-tool",
+       "liquid": "wrong-tool"
+      }
+     },
+     {
+      "t": "A teaspoon of cinnamon",
+      "g": "dry",
+      "e": {
+       "scale": "wrong-tool",
+       "liquid": "wrong-tool"
+      }
+     },
+     {
+      "t": "One cup of dry lentils",
+      "g": "dry",
+      "e": {
+       "scale": "wrong-tool",
+       "liquid": "wrong-tool"
+      }
+     },
+     {
+      "t": "Three tablespoons of sesame seeds",
+      "g": "dry",
+      "e": {
+       "scale": "wrong-tool",
+       "liquid": "wrong-tool"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "read-the-scale",
+   "can": "tare",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "gr",
+    "items": [
+     {
+      "id": "bowl",
+      "show": "The empty bowl weighs 290 grams. With oats in it the scale shows 410 grams.",
+      "a": "120 grams",
+      "no": {
+       "410 grams": "forgets-the-bowl",
+       "700 grams": "adds-the-bowl"
+      }
+     },
+     {
+      "id": "zero",
+      "show": "A bowl of 150 grams stands on the scale. You press zero. Then oats go in until it shows 90 grams.",
+      "a": "90 grams",
+      "no": {
+       "240 grams": "still-counts-the-bowl",
+       "60 grams": "still-counts-the-bowl"
+      }
+     },
+     {
+      "id": "more",
+      "show": "You need 330 grams. After zero with the bowl on, the scale shows 130 grams so far.",
+      "a": "200 grams",
+      "no": {
+       "330 grams": "not-what-is-missing",
+       "170 grams": "slip-in-numbers"
+      }
+     },
+     {
+      "id": "cups",
+      "show": "On a chart: one cup of oats is 89 grams. The recipe needs 2 cups.",
+      "a": "178 grams",
+      "no": {
+       "91 grams": "wrong-number-of-cups",
+       "89 grams": "wrong-number-of-cups"
+      }
+     },
+     {
+      "id": "bowl",
+      "show": "The empty bowl weighs 320 grams. With sugar in it the scale shows 370 grams.",
+      "a": "50 grams",
+      "no": {
+       "370 grams": "forgets-the-bowl",
+       "40 grams": "slip-in-numbers"
+      }
+     },
+     {
+      "id": "zero",
+      "show": "A bowl of 270 grams stands on the scale. You press zero. Then sugar goes in until it shows 150 grams.",
+      "a": "150 grams",
+      "no": {
+       "420 grams": "still-counts-the-bowl",
+       "120 grams": "still-counts-the-bowl"
+      }
+     },
+     {
+      "id": "more",
+      "show": "You need 420 grams. After zero with the bowl on, the scale shows 140 grams so far.",
+      "a": "280 grams",
+      "no": {
+       "420 grams": "not-what-is-missing",
+       "560 grams": "not-what-is-missing"
+      }
+     },
+     {
+      "id": "cups",
+      "show": "On a chart: one cup of sugar is 198 grams. The recipe needs 3 cups.",
+      "a": "594 grams",
+      "no": {
+       "201 grams": "wrong-number-of-cups",
+       "792 grams": "wrong-number-of-cups"
+      }
+     },
+     {
+      "id": "bowl",
+      "show": "The empty bowl weighs 250 grams. With rice in it the scale shows 400 grams.",
+      "a": "150 grams",
+      "no": {
+       "400 grams": "forgets-the-bowl",
+       "650 grams": "adds-the-bowl"
+      }
+     },
+     {
+      "id": "zero",
+      "show": "A bowl of 250 grams stands on the scale. You press zero. Then rice goes in until it shows 50 grams.",
+      "a": "50 grams",
+      "no": {
+       "300 grams": "still-counts-the-bowl",
+       "200 grams": "still-counts-the-bowl"
+      }
+     },
+     {
+      "id": "more",
+      "show": "You need 290 grams. After zero with the bowl on, the scale shows 150 grams so far.",
+      "a": "140 grams",
+      "no": {
+       "290 grams": "not-what-is-missing",
+       "110 grams": "slip-in-numbers"
+      }
+     },
+     {
+      "id": "cups",
+      "show": "On a chart: one cup of flour is 120 grams. The recipe needs 4 cups.",
+      "a": "480 grams",
+      "no": {
+       "124 grams": "wrong-number-of-cups",
+       "600 grams": "wrong-number-of-cups"
+      }
+     },
+     {
+      "id": "bowl",
+      "show": "The empty bowl weighs 280 grams. With raisins in it the scale shows 430 grams.",
+      "a": "150 grams",
+      "no": {
+       "430 grams": "forgets-the-bowl",
+       "140 grams": "slip-in-numbers"
+      }
+     },
+     {
+      "id": "zero",
+      "show": "A bowl of 220 grams stands on the scale. You press zero. Then raisins go in until it shows 160 grams.",
+      "a": "160 grams",
+      "no": {
+       "380 grams": "still-counts-the-bowl",
+       "60 grams": "still-counts-the-bowl"
+      }
+     },
+     {
+      "id": "more",
+      "show": "You need 390 grams. After zero with the bowl on, the scale shows 150 grams so far.",
+      "a": "240 grams",
+      "no": {
+       "390 grams": "not-what-is-missing",
+       "540 grams": "not-what-is-missing"
+      }
+     },
+     {
+      "id": "cups",
+      "show": "On a chart: one cup of water is 227 grams. The recipe needs 2 cups.",
+      "a": "454 grams",
+      "no": {
+       "229 grams": "wrong-number-of-cups",
+       "227 grams": "wrong-number-of-cups"
+      }
+     },
+     {
+      "id": "bowl",
+      "show": "The empty bowl weighs 180 grams. With berries in it the scale shows 260 grams.",
+      "a": "80 grams",
+      "no": {
+       "260 grams": "forgets-the-bowl",
+       "440 grams": "adds-the-bowl"
+      }
+     },
+     {
+      "id": "zero",
+      "show": "A bowl of 150 grams stands on the scale. You press zero. Then berries go in until it shows 90 grams.",
+      "a": "90 grams",
+      "no": {
+       "240 grams": "still-counts-the-bowl",
+       "60 grams": "still-counts-the-bowl"
+      }
+     },
+     {
+      "id": "more",
+      "show": "You need 200 grams. After zero with the bowl on, the scale shows 80 grams so far.",
+      "a": "120 grams",
+      "no": {
+       "200 grams": "not-what-is-missing",
+       "90 grams": "slip-in-numbers"
+      }
+     },
+     {
+      "id": "cups",
+      "show": "On a chart: one cup of honey is 336 grams. The recipe needs 3 cups.",
+      "a": "1008 grams",
+      "no": {
+       "339 grams": "wrong-number-of-cups",
+       "1344 grams": "wrong-number-of-cups"
+      }
+     },
+     {
+      "id": "bowl",
+      "show": "The empty bowl weighs 370 grams. With flour in it the scale shows 520 grams.",
+      "a": "150 grams",
+      "no": {
+       "520 grams": "forgets-the-bowl",
+       "140 grams": "slip-in-numbers"
+      }
+     },
+     {
+      "id": "zero",
+      "show": "A bowl of 380 grams stands on the scale. You press zero. Then flour goes in until it shows 50 grams.",
+      "a": "50 grams",
+      "no": {
+       "430 grams": "still-counts-the-bowl",
+       "330 grams": "still-counts-the-bowl"
+      }
+     },
+     {
+      "id": "more",
+      "show": "You need 340 grams. After zero with the bowl on, the scale shows 200 grams so far.",
+      "a": "140 grams",
+      "no": {
+       "340 grams": "not-what-is-missing",
+       "540 grams": "not-what-is-missing"
+      }
+     },
+     {
+      "id": "cups",
+      "show": "On a chart: one cup of raisins is 149 grams. The recipe needs 4 cups.",
+      "a": "596 grams",
+      "no": {
+       "153 grams": "wrong-number-of-cups",
+       "745 grams": "wrong-number-of-cups"
+      }
+     },
+     {
+      "id": "bowl",
+      "show": "The empty bowl weighs 370 grams. With yogurt in it the scale shows 520 grams.",
+      "a": "150 grams",
+      "no": {
+       "520 grams": "forgets-the-bowl",
+       "890 grams": "adds-the-bowl"
+      }
+     },
+     {
+      "id": "zero",
+      "show": "A bowl of 150 grams stands on the scale. You press zero. Then yogurt goes in until it shows 90 grams.",
+      "a": "90 grams",
+      "no": {
+       "240 grams": "still-counts-the-bowl",
+       "60 grams": "still-counts-the-bowl"
+      }
+     },
+     {
+      "id": "more",
+      "show": "You need 270 grams. After zero with the bowl on, the scale shows 150 grams so far.",
+      "a": "120 grams",
+      "no": {
+       "270 grams": "not-what-is-missing",
+       "90 grams": "slip-in-numbers"
+      }
+     },
+     {
+      "id": "cups",
+      "show": "On a chart: one cup of cocoa is 84 grams. The recipe needs 2 cups.",
+      "a": "168 grams",
+      "no": {
+       "86 grams": "wrong-number-of-cups",
+       "84 grams": "wrong-number-of-cups"
+      }
+     },
+     {
+      "id": "bowl",
+      "show": "The empty bowl weighs 290 grams. With nuts in it the scale shows 380 grams.",
+      "a": "90 grams",
+      "no": {
+       "380 grams": "forgets-the-bowl",
+       "80 grams": "slip-in-numbers"
+      }
+     },
+     {
+      "id": "zero",
+      "show": "A bowl of 310 grams stands on the scale. You press zero. Then nuts go in until it shows 60 grams.",
+      "a": "60 grams",
+      "no": {
+       "370 grams": "still-counts-the-bowl",
+       "250 grams": "still-counts-the-bowl"
+      }
+     },
+     {
+      "id": "more",
+      "show": "You need 310 grams. After zero with the bowl on, the scale shows 210 grams so far.",
+      "a": "100 grams",
+      "no": {
+       "310 grams": "not-what-is-missing",
+       "520 grams": "not-what-is-missing"
+      }
+     },
+     {
+      "id": "cups",
+      "show": "On a chart: one cup of rice is 198 grams. The recipe needs 3 cups.",
+      "a": "594 grams",
+      "no": {
+       "201 grams": "wrong-number-of-cups",
+       "792 grams": "wrong-number-of-cups"
+      }
+     },
+     {
+      "id": "bowl",
+      "show": "The empty bowl weighs 310 grams. With cheese in it the scale shows 440 grams.",
+      "a": "130 grams",
+      "no": {
+       "440 grams": "forgets-the-bowl",
+       "750 grams": "adds-the-bowl"
+      }
+     },
+     {
+      "id": "zero",
+      "show": "A bowl of 380 grams stands on the scale. You press zero. Then cheese goes in until it shows 70 grams.",
+      "a": "70 grams",
+      "no": {
+       "450 grams": "still-counts-the-bowl",
+       "310 grams": "still-counts-the-bowl"
+      }
+     },
+     {
+      "id": "more",
+      "show": "You need 380 grams. After zero with the bowl on, the scale shows 150 grams so far.",
+      "a": "230 grams",
+      "no": {
+       "380 grams": "not-what-is-missing",
+       "200 grams": "slip-in-numbers"
+      }
+     },
+     {
+      "id": "cups",
+      "show": "On a chart: one cup of chocolate chips is 170 grams. The recipe needs 4 cups.",
+      "a": "680 grams",
+      "no": {
+       "174 grams": "wrong-number-of-cups",
+       "850 grams": "wrong-number-of-cups"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "cup-or-gram",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "cg",
+    "items": [
+     {
+      "id": "eq",
+      "show": "One cup of oats and one cup of water stand side by side, both full.",
+      "a": "The water",
+      "no": {
+       "The oats": "cup-is-weight",
+       "Both weigh the same": "cup-is-weight"
+      }
+     },
+     {
+      "id": "two",
+      "show": "Ana and Ben each fill one cup with powdered sugar. Ana spoons it in loosely. Ben presses it down.",
+      "a": "Ben",
+      "no": {
+       "Ana": "loose-or-packed",
+       "Both have the same, one cup is one cup": "cup-is-weight"
+      }
+     },
+     {
+      "id": "best",
+      "show": "A cake turned out well on Sunday. The baker wants just the same one again.",
+      "a": "240 grams of flour",
+      "no": {
+       "2 big cups of flour, more or less full": "cup-is-weight",
+       "Flour until it looks right to you": "wrong-tool"
+      }
+     },
+     {
+      "id": "soup",
+      "show": "A soup gets half a cup more carrots than the recipe says. A cake gets half a cup more flour.",
+      "a": "In the cake",
+      "no": {
+       "In the soup": "all-recipes-alike",
+       "In neither one": "all-recipes-alike"
+      }
+     },
+     {
+      "id": "eye",
+      "show": "Milk stands in a clear cup. Seen from above it seems to be at one line, at eye level at another.",
+      "a": "The line at eye level",
+      "no": {
+       "The line seen from above": "reads-from-above",
+       "The middle between the two": "reads-from-above"
+      }
+     },
+     {
+      "id": "oil",
+      "show": "One cup of water weighs 227 grams. One cup of oil weighs 198 grams.",
+      "a": "Oil is lighter for its size",
+      "no": {
+       "The oil cup was not full": "thick-is-heavy",
+       "Oil is thicker, so it is heavier": "thick-is-heavy"
+      }
+     },
+     {
+      "id": "ounce",
+      "show": "A recipe says 8 fluid ounces of milk. Another says 8 ounces of cheese.",
+      "a": "No, one is volume, one is weight",
+      "no": {
+       "Yes, an ounce is always an ounce": "cup-is-weight",
+       "Yes, as long as both are cold": "cup-is-weight"
+      }
+     },
+     {
+      "id": "honey",
+      "show": "You need 100 grams of honey. A cup gets sticky, and half of it stays inside.",
+      "a": "Weigh it straight into the bowl",
+      "no": {
+       "Fill the cup twice to be sure": "wrong-tool",
+       "Count the drops": "wrong-tool"
+      }
+     },
+     {
+      "id": "brown",
+      "show": "A recipe says: one cup of brown sugar, packed.",
+      "a": "Press it down until the cup is full",
+      "no": {
+       "Sift it in as loosely as you can": "loose-or-packed",
+       "Fill it and leave a heap on top": "loose-or-packed"
+      }
+     }
+    ]
+   },
+   "items": 7
+  },
+  {
+   "id": "five-times-one-cup",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "rolled oats",
+      "r": "scooped and shaken cups are heavier than loosely spooned ones, often by 10 grams or more",
+      "why": "flakes slide closer together"
+     },
+     {
+      "x": "dry rice",
+      "r": "all cups are nearly the same",
+      "why": "hard, smooth grains always lie about equally close"
+     },
+     {
+      "x": "powdered sugar",
+      "r": "pressed cups can be much heavier than spooned ones",
+      "why": "a fine powder holds a lot of air"
+     }
+    ]
+   },
+   "materials": "a kitchen scale | a measuring cup, one cup or half a cup | {x} | a bowl | a flat knife back or a card for leveling | paper with two columns: spooned, scooped",
+   "setup": "you or your child press zero with the empty cup on the scale | today: {x}",
+   "ask": "ask before: will it be the same number each time? | your child fills the cup five times by spoon and levels it, then five times by scooping and tapping, and writes each weight down | usual result: {r} | ask: which column is closer together? | ask: how far apart are the lightest and the heaviest? | reason: {why} | ask: for which things is a cup good enough?",
+   "watch": [
+    {
+     "see": "writes down the differences",
+     "means": "sees that measuring always wobbles",
+     "next": "ask: how could we make the wobble smaller?"
+    },
+    {
+     "see": "forgets to level",
+     "means": "the top looks nearly flat",
+     "next": "level it and weigh again: how many grams was the heap?"
+    },
+    {
+     "see": "the scale shows a number with nothing on it",
+     "means": "zero was not pressed",
+     "next": "press zero and start again"
+    }
+   ],
+   "safety": "no raw flour for this: it can carry germs, and flour dust gets into eyes and noses | clean hands and cups, then the food can be used later | food allergies: choose another version | wipe up spilled grains: slippery | scale with a button battery: its cover must be screwed shut; a button battery swallowed, or maybe swallowed: emergency room at once"
+  },
+  {
+   "id": "recipe-in-grams",
+   "can": "convert",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rec": "2 cups of oats, half a cup of honey, 1 cup of raisins",
+      "ch": "one cup: oats 89, honey 336, raisins 149",
+      "ans": "178, 168 and 149 grams; together 495"
+     },
+     {
+      "rec": "1 cup of rice, 2 cups of water, half a cup of raisins",
+      "ch": "one cup: rice 198, water 227, raisins 149",
+      "ans": "198, 454 and about 75 grams; together about 727"
+     },
+     {
+      "rec": "3 cups of flour, 1 cup of sugar, half a cup of cocoa",
+      "ch": "one cup: flour 120, sugar 198, cocoa 84",
+      "ans": "360, 198 and 42 grams; together 600"
+     }
+    ]
+   },
+   "materials": "paper and pencil | a calculator to check, if you like",
+   "setup": "say: a cook in a country without cup measures asks for help | the recipe: {rec} | the chart, in grams: {ch}",
+   "ask": "your child writes the recipe in grams and adds it up | answer: {ans} | ask: which one is the heaviest? is it also the one that takes the most room? | ask: the bowl weighs 400 grams. what will the scale show at the end if nobody presses zero? | ask: what else would you tell the cook? (how full, how packed)",
+   "watch": [
+    {
+     "see": "takes the biggest cup number for the heaviest",
+     "means": "mixes up room and weight",
+     "next": "ask: what weighs more, two cups of oats or one cup of honey?"
+    },
+    {
+     "see": "finds half a cup by halving",
+     "means": "uses the chart well",
+     "next": "ask: and a quarter cup?"
+    }
+   ],
+   "safety": "paper only"
+  },
+  {
+   "id": "zero-button-puzzle",
+   "can": "zero",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "do": "put a bowl on, press zero, put in some rice, take the bowl off",
+      "see": "a minus number: the weight of the bowl",
+      "q": "why is it below zero?",
+      "a": "zero was set with the bowl on; now the bowl is missing"
+     },
+     {
+      "do": "put a bowl on, press zero, add rice up to 50, press zero again, add raisins up to 30",
+      "see": "30",
+      "q": "how much is in the bowl in all?",
+      "a": "80 grams: the second zero hid the first 50"
+     },
+     {
+      "do": "press zero with nothing on, put a full cup of rice on, pour the rice out, put the empty cup back",
+      "see": "the weight of the empty cup",
+      "q": "how do you get the weight of the rice from the two numbers?",
+      "a": "full minus empty"
+     }
+    ]
+   },
+   "materials": "a kitchen scale | a light bowl or cup | dry rice and raisins | paper",
+   "setup": "set the scale on a flat table | write down each number as you go",
+   "ask": "before each step ask: what will it show now? | then do it: {do} | at the end it shows: {see} | ask: {q} | answer: {a} | then your child makes up a puzzle for you with the zero button",
+   "watch": [
+    {
+     "see": "expects 80 after the second zero",
+     "means": "thinks the scale adds everything up",
+     "next": "press zero again and watch: what has the scale forgotten?"
+    },
+    {
+     "see": "explains it as starting from here",
+     "means": "has the idea",
+     "next": "ask: how does this help when you bake in one bowl?"
+    }
+   ],
+   "safety": "dry rice and raisins: choking risk for a child under 3 or one who mouths things; raisins are harmful to dogs | scale with a button battery: its cover must be screwed shut; a button battery swallowed, or maybe swallowed: emergency room at once"
+  }
+ ],
+ "left_out": {
+  "leveling a cup; same volume in different cups": "covered by measuring-ingredients-volume-basics",
+  "packing raw flour by hand": "raw flour can carry germs; oats do the same job"
+ },
+ "sources": [
+  "https://www.kingarthurbaking.com/learn/ingredient-weight-chart (opened by the checker: old-fashioned oats 89 g a cup)",
+  "https://www.kingarthurbaking.com/blog/2023/10/13/measure-flour (opened by the checker: densely packed flour up to 160 g a cup)"
+ ]
+}

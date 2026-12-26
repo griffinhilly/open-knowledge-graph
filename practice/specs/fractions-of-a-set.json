@@ -1,0 +1,549 @@
+{
+ "topic": "fractions-of-a-set",
+ "understand": {
+  "split": "the bottom number tells into how many equal groups to split the set",
+  "take": "the top number tells how many of those groups to take",
+  "even": "it comes out in whole things only when the set can be split evenly",
+  "check": "3/4 of a set and 1/4 of it together are the whole set"
+ },
+ "can": {
+  "reckon": {
+   "claim": "produce",
+   "does": "works out several parts of a number"
+  },
+  "even": {
+   "claim": "recognize",
+   "does": "tells whether a part comes out in whole things"
+  },
+  "deal": {
+   "claim": "explain",
+   "does": "deals out a set and says what each number of the fraction does"
+  },
+  "clap": {
+   "claim": "transfer",
+   "does": "does part of 12 claps, hops or steps"
+  }
+ },
+ "errors": {
+  "repeats-a-number": {
+   "looks": "gives a number that stands in the question",
+   "suggests": "may not know yet what is asked",
+   "next": "tell the story again in own words: what do we want to find?"
+  },
+  "stops-at-one-part": {
+   "looks": "gives one part when several were asked for",
+   "suggests": "took the first step of two",
+   "next": "ask: how many of these parts do we want?"
+  },
+  "gives-the-other-part": {
+   "looks": "gives what is left over instead of the part",
+   "suggests": "may have taken the wrong pile",
+   "next": "ask: which pile did the question want?"
+  },
+  "takes-away-the-bottom": {
+   "looks": "takes the bottom number away: 1/3 of 12 is 9",
+   "suggests": "may read the 3 as three things, not as three equal shares",
+   "next": "deal the things out into that many piles"
+  },
+  "divides-by-the-top": {
+   "looks": "says 2/3 of 14 comes out because 14 can be halved",
+   "suggests": "may use the top number for the split",
+   "next": "ask: how many equal groups does the fraction want?"
+  },
+  "does-not-check-the-split": {
+   "looks": "says it comes out though something would be left",
+   "suggests": "may not have tried the split",
+   "next": "count up by the bottom number: do you land on the set?"
+  },
+  "misses-a-fair-split": {
+   "looks": "says it does not come out though it does",
+   "suggests": "may be unsure of the times table",
+   "next": "count up by the bottom number: do you land on the set?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "part-of-a-number",
+   "can": "reckon",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "fracOf",
+   "params": {
+    "parts": [
+     3,
+     6
+    ],
+    "max": 48
+   },
+   "items": 8
+  },
+  {
+   "id": "will-it-come-out",
+   "can": "even",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "even",
+    "groups": {
+     "yes": "it comes out in whole things",
+     "no": "something would have to be cut"
+    },
+    "items": [
+     {
+      "t": "1/2 of 6 stickers",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-fair-split"
+      }
+     },
+     {
+      "t": "1/8 of 24 books",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-fair-split"
+      }
+     },
+     {
+      "t": "1/5 of 20 marbles",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-fair-split"
+      }
+     },
+     {
+      "t": "2/3 of 15 buttons",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-fair-split"
+      }
+     },
+     {
+      "t": "1/5 of 30 buttons",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-fair-split"
+      }
+     },
+     {
+      "t": "5/6 of 6 crayons",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-fair-split"
+      }
+     },
+     {
+      "t": "2/3 of 27 buttons",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-fair-split"
+      }
+     },
+     {
+      "t": "7/8 of 16 stickers",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-fair-split"
+      }
+     },
+     {
+      "t": "3/5 of 10 crayons",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-fair-split"
+      }
+     },
+     {
+      "t": "2/3 of 9 marbles",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-fair-split"
+      }
+     },
+     {
+      "t": "4/5 of 25 marbles",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-fair-split"
+      }
+     },
+     {
+      "t": "1/2 of 10 crayons",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-fair-split"
+      }
+     },
+     {
+      "t": "1/6 of 18 buttons",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-fair-split"
+      }
+     },
+     {
+      "t": "3/4 of 20 crayons",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-fair-split"
+      }
+     },
+     {
+      "t": "1/2 of 12 stickers",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-fair-split"
+      }
+     },
+     {
+      "t": "3/8 of 40 cards",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-fair-split"
+      }
+     },
+     {
+      "t": "1/3 of 21 cards",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-fair-split"
+      }
+     },
+     {
+      "t": "1/3 of 6 crayons",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-fair-split"
+      }
+     },
+     {
+      "t": "1/6 of 12 cards",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-fair-split"
+      }
+     },
+     {
+      "t": "3/8 of 8 buttons",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-fair-split"
+      }
+     },
+     {
+      "t": "2/3 of 16 crayons",
+      "g": "no",
+      "e": {
+       "yes": "divides-by-the-top"
+      }
+     },
+     {
+      "t": "3/8 of 15 crayons",
+      "g": "no",
+      "e": {
+       "yes": "divides-by-the-top"
+      }
+     },
+     {
+      "t": "5/8 of 20 buttons",
+      "g": "no",
+      "e": {
+       "yes": "divides-by-the-top"
+      }
+     },
+     {
+      "t": "4/5 of 36 marbles",
+      "g": "no",
+      "e": {
+       "yes": "divides-by-the-top"
+      }
+     },
+     {
+      "t": "4/5 of 8 cards",
+      "g": "no",
+      "e": {
+       "yes": "divides-by-the-top"
+      }
+     },
+     {
+      "t": "5/6 of 10 buttons",
+      "g": "no",
+      "e": {
+       "yes": "divides-by-the-top"
+      }
+     },
+     {
+      "t": "3/8 of 33 marbles",
+      "g": "no",
+      "e": {
+       "yes": "divides-by-the-top"
+      }
+     },
+     {
+      "t": "2/5 of 22 stickers",
+      "g": "no",
+      "e": {
+       "yes": "divides-by-the-top"
+      }
+     },
+     {
+      "t": "4/5 of 17 buttons",
+      "g": "no",
+      "e": {
+       "yes": "does-not-check-the-split"
+      }
+     },
+     {
+      "t": "5/8 of 38 marbles",
+      "g": "no",
+      "e": {
+       "yes": "does-not-check-the-split"
+      }
+     },
+     {
+      "t": "1/3 of 22 marbles",
+      "g": "no",
+      "e": {
+       "yes": "does-not-check-the-split"
+      }
+     },
+     {
+      "t": "7/8 of 26 books",
+      "g": "no",
+      "e": {
+       "yes": "does-not-check-the-split"
+      }
+     },
+     {
+      "t": "1/3 of 32 books",
+      "g": "no",
+      "e": {
+       "yes": "does-not-check-the-split"
+      }
+     },
+     {
+      "t": "1/6 of 21 marbles",
+      "g": "no",
+      "e": {
+       "yes": "does-not-check-the-split"
+      }
+     },
+     {
+      "t": "1/4 of 14 stickers",
+      "g": "no",
+      "e": {
+       "yes": "does-not-check-the-split"
+      }
+     },
+     {
+      "t": "4/5 of 19 buttons",
+      "g": "no",
+      "e": {
+       "yes": "does-not-check-the-split"
+      }
+     },
+     {
+      "t": "4/5 of 34 crayons",
+      "g": "no",
+      "e": {
+       "yes": "does-not-check-the-split"
+      }
+     },
+     {
+      "t": "3/8 of 6 cards",
+      "g": "no",
+      "e": {
+       "yes": "divides-by-the-top"
+      }
+     },
+     {
+      "t": "1/8 of 18 marbles",
+      "g": "no",
+      "e": {
+       "yes": "does-not-check-the-split"
+      }
+     },
+     {
+      "t": "1/8 of 13 marbles",
+      "g": "no",
+      "e": {
+       "yes": "does-not-check-the-split"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "deal-and-take",
+   "can": "deal",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "2/3",
+      "w": "12",
+      "d": "3",
+      "q": "4",
+      "n": "2",
+      "a": "8",
+      "left": "4, or 1/3"
+     },
+     {
+      "f": "3/4",
+      "w": "12",
+      "d": "4",
+      "q": "3",
+      "n": "3",
+      "a": "9",
+      "left": "3, or 1/4"
+     },
+     {
+      "f": "2/5",
+      "w": "15",
+      "d": "5",
+      "q": "3",
+      "n": "2",
+      "a": "6",
+      "left": "9, or 3/5"
+     },
+     {
+      "f": "5/6",
+      "w": "12",
+      "d": "6",
+      "q": "2",
+      "n": "5",
+      "a": "10",
+      "left": "2, or 1/6"
+     },
+     {
+      "f": "3/5",
+      "w": "20",
+      "d": "5",
+      "q": "4",
+      "n": "3",
+      "a": "12",
+      "left": "8, or 2/5"
+     }
+    ]
+   },
+   "materials": "{w} counters, all the same | paper and pencil",
+   "setup": "draw {d} circles on the paper, side by side; put the counters in a heap",
+   "ask": "say: I would like {f} of the counters | let your child begin alone | ask while they work: what does the {d} tell you to do? what does the {n} tell you? | answer: {d} groups of {q}, take {n} of them: {a} | then: how many are left? what part is that? | answer: {left}",
+   "watch": [
+    {
+     "see": "deals into {d} groups, then takes {n} of them",
+     "means": "may know what both numbers do",
+     "next": "cover the counters and ask for another part of {w}"
+    },
+    {
+     "see": "takes {n} counters",
+     "means": "may read the top number as things",
+     "next": "ask: {n} what? {n} counters or {n} groups?"
+    },
+    {
+     "see": "makes groups of {d}",
+     "means": "the other way of sharing, a common slip",
+     "next": "count the groups: are there {d} of them?"
+    },
+    {
+     "see": "multiplies first and then splits",
+     "means": "right too: the answer is the same",
+     "next": "ask: why does that come out the same?"
+    }
+   ],
+   "safety": "counters: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "clap-part-of-it",
+   "can": "clap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "1/2",
+      "a": "6",
+      "b": "1/2",
+      "c": "12"
+     },
+     {
+      "f": "1/3",
+      "a": "4",
+      "b": "2/3",
+      "c": "8"
+     },
+     {
+      "f": "2/3",
+      "a": "8",
+      "b": "1/3",
+      "c": "16"
+     },
+     {
+      "f": "3/4",
+      "a": "9",
+      "b": "1/4",
+      "c": "18"
+     },
+     {
+      "f": "5/6",
+      "a": "10",
+      "b": "1/6",
+      "c": "20"
+     }
+    ]
+   },
+   "materials": "nothing",
+   "setup": "the whole is 12 claps",
+   "ask": "say: out of 12, clap {f}. I clap the rest | your child says how many before starting | then both clap and count | answer: {a}, and you clap {b} of the 12 | then do it with 24 claps: how many now? answer: {c} | ask: why did the number change, though the fraction is the same?",
+   "watch": [
+    {
+     "see": "works it out before clapping",
+     "means": "may use the fraction without things to touch",
+     "next": "ask: which part of 12 cannot be clapped evenly? one fifth, for example"
+    },
+    {
+     "see": "claps the top number of times",
+     "means": "may read the top number as claps",
+     "next": "make 12 dots and draw rings round equal groups"
+    },
+    {
+     "see": "starts clapping and stops somewhere",
+     "means": "may guess",
+     "next": "ask for the number first"
+    },
+    {
+     "see": "is not in the mood to clap",
+     "means": "steps, hops or taps will do",
+     "next": "take 12 steps across the room"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "finding the whole set, or the fraction": "fractions-of-a-set-3rd",
+  "comparing two sets": "fractions-of-a-set-comparison-3rd"
+ },
+ "sources": [
+  "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2013.00715/full"
+ ],
+ "lines": {
+  "even": "Can you take this part without cutting anything?",
+  "even.yes": "the set splits into as many equal groups as the bottom number says, with nothing over",
+  "even.no": "when you split the set into as many equal groups as the bottom number says, some things are left over"
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "title": "Heating, cooling and the air at home",
+ "intro": "Your child is learning how a home warms, cools and moves its air, and whose job each part is. Your child's part is to notice and tell.",
+ "errors": {
+  "child-does-too-much": {
+   "means": "Your child may want to help, and takes a job that belongs to a grown-up or a technician.",
+   "next": "Ask, \"Does a cover have to come off? Is there gas, power or a fan? Then it is not for you.\""
+  },
+  "needs-an-expert-for-all": {
+   "means": "Your child is careful, and calls a technician for a thing that a grown-up at home can do.",
+   "next": "Ask, \"Does it need special tools, or gas and wires? If not, a grown-up can do it.\""
+  },
+  "too-small-a-job-for-you": {
+   "means": "Your child may not see that noticing is a job, and leaves to others what a child can do well.",
+   "next": "Ask, \"Could you do this with your eyes, ears or voice only?\""
+  },
+  "higher-is-faster": {
+   "means": "Your child may think a higher number heats faster, since it works like that with a faucet.",
+   "next": "Ask, \"Does a light get brighter if you press the switch harder?\""
+  },
+  "makes-new-air": {
+   "means": "Your child may think the system pumps in new air all the time, since air comes out of a vent.",
+   "next": "Ask, \"Where does the air go in?\" Look for the large grille."
+  },
+  "blames-the-machine": {
+   "means": "Your child may think at once that the machine is broken. The cause may be small and near.",
+   "next": "Ask, \"What could be in the way of the air?\""
+  },
+  "waits-at-an-alarm": {
+   "means": "Your child may want to wait, look for the cause or phone from inside, and may think there is time, or that one has to be sure first.",
+   "next": "Say, \"Out first, then call. No looking round.\""
+  },
+  "wrong-group": {
+   "means": "It may be a guess, or the groups may be new to your child.",
+   "next": "Read the reason together, then ask for one more thing that belongs in that group."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have read the order from the other end.",
+   "next": "Ask, \"Which of these must be there before the others can happen?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the parts but not yet the order.",
+   "next": "Act it out or draw it, one step at a time."
+  },
+  "gives-the-filter-another-job": {
+   "means": "Your child may not know yet what a filter holds back, and gives it a job that it does not have.",
+   "next": "Ask, \"What is in the folds of an old filter? Where would that be without a filter?\""
+  }
+ },
+ "tasks": {
+  "whose-job": {
+   "title": "Whose job?",
+   "about": "This checks whether your child knows whose job it is."
+  },
+  "round-trip-of-the-air": {
+   "title": "Round trip of the air",
+   "about": "This checks whether your child can put the round trip of the air in order."
+  },
+  "air-detective": {
+   "title": "Air detective",
+   "about": "This checks whether your child can explain what the system does and what gets in its way."
+  },
+  "air-map": {
+   "title": "Air map",
+   "materials": "Paper and pencils in two colors, and a strip of tissue paper as long as a hand.",
+   "setup": "Walk through together and choose what fits you: {home}.",
+   "say": "Your child draws the rooms and marks where air or warmth comes in and where air goes back. Ask, \"Does the strip blow away or get pulled when you hold it a step away from a vent?\" Look for {look}. Ask, \"{ask2}\" Ask, \"What is one thing that we could move so that the air has a free way?\" You move heavy things.",
+   "watch": [
+    {
+     "see": "Finds a vent that is covered.",
+     "means": "This is a real help.",
+     "next": "Ask, \"What will change in this room now?\" Check tomorrow."
+    },
+    {
+     "see": "Marks all vents as blowing.",
+     "means": "The way back is easy to miss.",
+     "next": "Ask, \"If air only came in, where would it all go?\" Look for a large grille."
+    }
+   ],
+   "safety": "Look only. Nobody opens the furnace, a panel or a vent. The outdoor unit has a sharp, fast fan and live wires, so hands and sticks stay away. Nothing is pushed into a vent, not even paper. Radiators and stoves can burn: look, do not touch. If a carbon monoxide alarm sounds: Everyone goes out to fresh air at once, also when nobody feels ill. Then call 911 from outside. Go back only when the responders say so.",
+   "values": {
+    "small vents that blow and one or more large grilles that pull; toys, rugs or beds in the way": "small vents that blow, one or more large grilles that pull, and toys, rugs or beds in the way",
+    "which vent is farthest from the machine? is its air as strong?": "Which vent is farthest from the machine? Is its air as strong?",
+    "which wall is the coldest? why might radiators often stand under windows?": "Which wall is the coldest? Why might radiators often stand under windows?",
+    "what has to be outdoors, and why?": "What has to be outdoors, and why?"
+   }
+  },
+  "be-the-thermostat": {
+   "title": "Be the thermostat",
+   "materials": "Paper with the set number on it, and slips with the numbers.",
+   "setup": "Your child is the thermostat, and you are the furnace or the cooling. The set number is {set}. The rule in winter: below the set number say on, at it or above say off. In summer: above it say on, at it or below say off.",
+   "say": "You call out how warm the room is: {nums}. Your child says on or off, and you start to blow or stop. Answers: {ans}. Ask, \"How hard did you blow each time?\" (Always the same.) Ask, \"{q}\" Answer: {a}. Then change over.",
+   "watch": [
+    {
+     "see": "Wants the furnace to blow harder for a bigger gap.",
+     "means": "This is the most common idea about thermostats.",
+     "next": "Say, \"My furnace knows only on and off.\" Ask, \"What can you change then?\" (The time.)"
+    },
+    {
+     "see": "Switches on and off at each small step.",
+     "means": "Your child follows the rule closely.",
+     "next": "Say, \"Real ones wait a little on purpose, so that the machine does not start all the time.\""
+    }
+   ],
+   "safety": "Play only. At home a grown-up sets the thermostat.",
+   "values": {
+    "a visitor turns you up to 80. what changes in your work?": "A visitor turns you up to 80. What changes in your work?",
+    "somebody opens the window in winter. what will you do?": "Somebody opens the window in winter. What will you do?",
+    "what is the other way round now?": "What is the other way round now?",
+    "nothing in how hard it heats; you just call: on, for longer": "nothing in how hard it heats, and you just call on, for longer",
+    "you call: on, again and again, and much heat is lost": "you call on again and again, and much heat is lost",
+    "cooling goes on when it is too warm, not when it is too cold": "cooling goes on when it is too warm, not when it is too cold"
+   }
+  },
+  "help-desk": {
+   "title": "Help desk",
+   "materials": "Paper as a note pad.",
+   "setup": "You call the help desk, and your child answers. Say, \"{call}\"",
+   "say": "Your child asks two questions, then names a likely cause and whose job it is. One good answer: {ans}. Ask, \"What would you check first, because it is easy and safe? Which calls must not wait?\" Say the words for the alarm together: out first, then call.",
+   "watch": [
+    {
+     "see": "Asks since when, and in which rooms.",
+     "means": "Your child searches step by step.",
+     "next": "Ask, \"What does each answer rule out?\""
+    },
+    {
+     "see": "Asks questions at the alarm call.",
+     "means": "That is polite, but too slow.",
+     "next": "Play it again. The first word is \"Out.\""
+    }
+   ],
+   "safety": "If a carbon monoxide alarm sounds: Everyone goes out to fresh air at once, also when nobody feels ill. Then call 911 from outside. Go back only when the responders say so. If there is a smell of gas: Everyone goes out at once. Touch no switch, light no flame, use no phone inside. Call 911 or the gas company from well away outside. Go back only when they say so. This card is play only: nobody opens or switches anything.",
+   "values": {
+    "maybe the bed stands on the vent; a grown-up moves it": "maybe the bed stands on the vent, and a grown-up moves it",
+    "maybe the filter is full; a grown-up switches the system off and changes it; if that does not help: a technician": "maybe the filter is full, so a grown-up switches the system off and changes it, and if that does not help, a technician comes",
+    "no questions: everyone out at once, call 911 from outside, and go back only when the responders say so": "no questions, everyone out at once, call 911 from outside, and go back only when the responders say so",
+    "stay away from it; a grown-up switches it off, then clears the branches; if it still scrapes: a technician": "stay away from it, and a grown-up switches it off, then clears the branches, and if it still scrapes, a technician comes"
+   }
+  }
+ },
+ "lines": {
+  "hjob": "Whose job is this? Tap one. Then tap the check mark.",
+  "hjob.you": "It takes only eyes, ears, a pencil or your voice, and no cover comes off.",
+  "hjob.adult": "A grown-up can do this at home. Where a cover comes off or a fan could start, the system is switched off first.",
+  "hjob.tech": "Gas, wires, cooling liquid or the inside of the machine need training and special tools.",
+  "winter": "It is winter, and the air sets out from a chilly room. What is the order? Tap them in order. Then tap the check mark.",
+  "winter.why": "The filter comes before the fan and the furnace, so that no dust gets into the machine.",
+  "thermostat": "The heat goes on by itself, and later off. What is the order? Tap them in order. Then tap the check mark.",
+  "thermostat.why": "The thermostat compares the room with the number you set. It only switches on or off.",
+  "hv.fast": "What happens? Tap one. Then tap the check mark.",
+  "hv.fast.why": "Most furnaces are either on or off. With 85 it just does not stop at 68.",
+  "hv.sofa": "What is the likeliest reason? Tap one. Then tap the check mark.",
+  "hv.sofa.why": "The other rooms are warm, so the machine works. The air cannot get out into this one.",
+  "hv.grille": "What is it? Tap one. Then tap the check mark.",
+  "hv.grille.why": "The system takes the air of the room, warms or cools it, and sends it back.",
+  "hv.alarm": "What do you do? Tap one. Then tap the check mark.",
+  "hv.alarm.why": "This gas cannot be seen or smelled and can kill within minutes. The responders say when you may go back in.",
+  "hv.summer": "Where does that warmth come from? Tap one. Then tap the check mark.",
+  "hv.summer.why": "An air conditioner carries warmth from inside to outside.",
+  "hv.before": "Why is it there? Tap one. Then tap the check mark.",
+  "hv.before.why": "Dust on the fan and the coils makes them work badly. The rooms get cleaner air too.",
+  "hv.gray": "What should be tried first? Tap one. Then tap the check mark.",
+  "hv.gray.why": "A full filter lets little air through. The grown-up switches the system off first.",
+  "hv.close": "Why is that often no good idea? Tap one. Then tap the check mark.",
+  "hv.close.why": "The system is built for a certain flow of air. Too many closed vents strain it. Ask a technician.",
+  "hv.year": "What is the most important reason? Tap one. Then tap the check mark.",
+  "hv.year.why": "A crack or a blocked chimney pipe can let carbon monoxide into the home.",
+  "hv.none": "Is something missing? Tap one. Then tap the check mark.",
+  "hv.none.why": "Radiators, stoves, heat pumps and floor heating do the job as well.",
+  "hv.smell": "What comes first? Tap one. Then tap the check mark.",
+  "hv.smell.why": "A spark from a switch or a phone can light the gas. The call is made from well away outside."
+ }
+}

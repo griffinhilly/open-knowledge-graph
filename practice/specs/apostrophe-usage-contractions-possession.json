@@ -1,0 +1,916 @@
+{
+ "topic": "apostrophe-usage-contractions-possession",
+ "understand": {
+  "two": "an apostrophe has two main jobs: it stands where letters were left out (do not, don't), and it shows who something belongs to (the dog's bowl)",
+  "many": "just more than one takes no apostrophe: two dogs, fresh apples",
+  "where": "write the owner first; owner without an s at the end: add 's (the dog's bowl, the children's coats); more than one owner with an s at the end: add only the apostrophe (the dogs' bowls)",
+  "its": "his, hers, ours, yours, theirs, its and whose show an owner without an apostrophe",
+  "names": "names that end in s: James's hat and James' hat are both used; style guides differ",
+  "letters": "p's and q's: some writers use the mark for more than one small letter, so that it can be read"
+ },
+ "can": {
+  "place": {
+   "claim": "recognize",
+   "does": "decides between s, apostrophe with s, and s with apostrophe"
+  },
+  "short": {
+   "claim": "recognize",
+   "does": "matches short forms and long forms"
+  },
+  "fold": {
+   "claim": "produce",
+   "does": "makes a short form by folding letters away and writes the mark in the gap"
+  },
+  "sign": {
+   "claim": "explain",
+   "does": "mends a sign and gives the reason"
+  }
+ },
+ "errors": {
+  "mark-for-many": {
+   "looks": "puts an apostrophe where there is only more than one",
+   "suggests": "may think that each s at the end needs one",
+   "next": "ask: does something belong to them here?"
+  },
+  "owner-without-mark": {
+   "looks": "writes the owner like a plain word for many",
+   "suggests": "you cannot hear the mark, so it is easy to leave out",
+   "next": "ask: whose is it?"
+  },
+  "one-or-many-owners": {
+   "looks": "puts the mark on the wrong side of the s",
+   "suggests": "may not yet write the owner down first",
+   "next": "ask: who owns it? write that word, and only then add the mark"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes one that does not fit at all",
+   "suggests": "may be guessing",
+   "next": "look at the right one together and use it in a sentence"
+  },
+  "mixes-up-near-ones": {
+   "looks": "takes the one that looks or sounds nearly the same",
+   "suggests": "may know the pair, but not yet which is which",
+   "next": "say both in a sentence and ask what changes"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-does-the-mark-go",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "place",
+    "groups": {
+     "n": "just s",
+     "a": "apostrophe, then s",
+     "p": "s, then apostrophe"
+    },
+    "items": [
+     {
+      "t": "DOG: Two ___ ran past our gate.",
+      "g": "n",
+      "e": {
+       "a": "mark-for-many",
+       "p": "mark-for-many"
+      }
+     },
+     {
+      "t": "CAT: Three ___ sat on the wall.",
+      "g": "n",
+      "e": {
+       "a": "mark-for-many",
+       "p": "mark-for-many"
+      }
+     },
+     {
+      "t": "TEACHER: Both ___ waved from the bus.",
+      "g": "n",
+      "e": {
+       "a": "mark-for-many",
+       "p": "mark-for-many"
+      }
+     },
+     {
+      "t": "APPLE: Fresh ___ for sale!",
+      "g": "n",
+      "e": {
+       "a": "mark-for-many",
+       "p": "mark-for-many"
+      }
+     },
+     {
+      "t": "GIRL: Six ___ are building a raft.",
+      "g": "n",
+      "e": {
+       "a": "mark-for-many",
+       "p": "mark-for-many"
+      }
+     },
+     {
+      "t": "BIKE: No ___ on the grass, please.",
+      "g": "n",
+      "e": {
+       "a": "mark-for-many",
+       "p": "mark-for-many"
+      }
+     },
+     {
+      "t": "NURSE: Four ___ work on this floor.",
+      "g": "n",
+      "e": {
+       "a": "mark-for-many",
+       "p": "mark-for-many"
+      }
+     },
+     {
+      "t": "BIRD: The ___ have all flown south.",
+      "g": "n",
+      "e": {
+       "a": "mark-for-many",
+       "p": "mark-for-many"
+      }
+     },
+     {
+      "t": "TACO: We sell hot ___ on Fridays.",
+      "g": "n",
+      "e": {
+       "a": "mark-for-many",
+       "p": "mark-for-many"
+      }
+     },
+     {
+      "t": "TWIN: The ___ live next door.",
+      "g": "n",
+      "e": {
+       "a": "mark-for-many",
+       "p": "mark-for-many"
+      }
+     },
+     {
+      "t": "KITE: I can see nine ___ in the sky.",
+      "g": "n",
+      "e": {
+       "a": "mark-for-many",
+       "p": "mark-for-many"
+      }
+     },
+     {
+      "t": "BAKER: The two ___ get up at three.",
+      "g": "n",
+      "e": {
+       "a": "mark-for-many",
+       "p": "mark-for-many"
+      }
+     },
+     {
+      "t": "PHOTO: We took many ___ at the lake.",
+      "g": "n",
+      "e": {
+       "a": "mark-for-many",
+       "p": "mark-for-many"
+      }
+     },
+     {
+      "t": "BOOK: These ___ belong to Omar.",
+      "g": "n",
+      "e": {
+       "a": "mark-for-many",
+       "p": "mark-for-many"
+      }
+     },
+     {
+      "t": "DOG: My ___ name is Pip.",
+      "g": "a",
+      "e": {
+       "n": "owner-without-mark",
+       "p": "one-or-many-owners"
+      }
+     },
+     {
+      "t": "CAT: This one ___ tail is white.",
+      "g": "a",
+      "e": {
+       "n": "owner-without-mark",
+       "p": "one-or-many-owners"
+      }
+     },
+     {
+      "t": "TEACHER: Our ___ name is Mr. Sosa.",
+      "g": "a",
+      "e": {
+       "n": "owner-without-mark",
+       "p": "one-or-many-owners"
+      }
+     },
+     {
+      "t": "GIRL: One ___ shoe fell into the mud.",
+      "g": "a",
+      "e": {
+       "n": "owner-without-mark",
+       "p": "one-or-many-owners"
+      }
+     },
+     {
+      "t": "BIKE: This ___ front wheel is bent.",
+      "g": "a",
+      "e": {
+       "n": "owner-without-mark",
+       "p": "one-or-many-owners"
+      }
+     },
+     {
+      "t": "BIRD: That ___ left wing is hurt.",
+      "g": "a",
+      "e": {
+       "n": "owner-without-mark",
+       "p": "one-or-many-owners"
+      }
+     },
+     {
+      "t": "GRANDPA: This is ___ old chair.",
+      "g": "a",
+      "e": {
+       "n": "owner-without-mark",
+       "p": "one-or-many-owners"
+      }
+     },
+     {
+      "t": "MIA: Have you seen ___ blue scarf?",
+      "g": "a",
+      "e": {
+       "n": "owner-without-mark",
+       "p": "one-or-many-owners"
+      }
+     },
+     {
+      "t": "BABY: Our ___ first tooth is here!",
+      "g": "a",
+      "e": {
+       "n": "owner-without-mark",
+       "p": "one-or-many-owners"
+      }
+     },
+     {
+      "t": "TREE: This old ___ top is dry.",
+      "g": "a",
+      "e": {
+       "n": "owner-without-mark",
+       "p": "one-or-many-owners"
+      }
+     },
+     {
+      "t": "CHILDREN: The ___ coats are all wet.",
+      "g": "a",
+      "w": "irr",
+      "e": {
+       "n": "owner-without-mark",
+       "p": "one-or-many-owners"
+      }
+     },
+     {
+      "t": "WOMEN: The ___ team won the game.",
+      "g": "a",
+      "w": "irr",
+      "e": {
+       "n": "owner-without-mark",
+       "p": "one-or-many-owners"
+      }
+     },
+     {
+      "t": "MEN: The ___ choir sings tonight.",
+      "g": "a",
+      "w": "irr",
+      "e": {
+       "n": "owner-without-mark",
+       "p": "one-or-many-owners"
+      }
+     },
+     {
+      "t": "GEESE: We heard the ___ loud calls.",
+      "g": "a",
+      "w": "irr",
+      "e": {
+       "n": "owner-without-mark",
+       "p": "one-or-many-owners"
+      }
+     },
+     {
+      "t": "DOG: All six ___ bowls are empty.",
+      "g": "p",
+      "e": {
+       "n": "owner-without-mark",
+       "a": "one-or-many-owners"
+      }
+     },
+     {
+      "t": "CAT: Both ___ tails are white.",
+      "g": "p",
+      "e": {
+       "n": "owner-without-mark",
+       "a": "one-or-many-owners"
+      }
+     },
+     {
+      "t": "TEACHER: The two ___ desks stand side by side.",
+      "g": "p",
+      "e": {
+       "n": "owner-without-mark",
+       "a": "one-or-many-owners"
+      }
+     },
+     {
+      "t": "GIRL: Three ___ bikes stood outside.",
+      "g": "p",
+      "e": {
+       "n": "owner-without-mark",
+       "a": "one-or-many-owners"
+      }
+     },
+     {
+      "t": "BIKE: Both ___ bells are broken.",
+      "g": "p",
+      "e": {
+       "n": "owner-without-mark",
+       "a": "one-or-many-owners"
+      }
+     },
+     {
+      "t": "BIRD: Many ___ nests fell in the storm.",
+      "g": "p",
+      "e": {
+       "n": "owner-without-mark",
+       "a": "one-or-many-owners"
+      }
+     },
+     {
+      "t": "TWIN: Both ___ hats are red.",
+      "g": "p",
+      "e": {
+       "n": "owner-without-mark",
+       "a": "one-or-many-owners"
+      }
+     },
+     {
+      "t": "NURSE: The four ___ lockers are full.",
+      "g": "p",
+      "e": {
+       "n": "owner-without-mark",
+       "a": "one-or-many-owners"
+      }
+     },
+     {
+      "t": "BAKER: Those two ___ ovens are never cold.",
+      "g": "p",
+      "e": {
+       "n": "owner-without-mark",
+       "a": "one-or-many-owners"
+      }
+     },
+     {
+      "t": "COUSIN: My three ___ house is by the sea.",
+      "g": "p",
+      "e": {
+       "n": "owner-without-mark",
+       "a": "one-or-many-owners"
+      }
+     },
+     {
+      "t": "NEIGHBOR: Both ___ lights were out.",
+      "g": "p",
+      "e": {
+       "n": "owner-without-mark",
+       "a": "one-or-many-owners"
+      }
+     },
+     {
+      "t": "HORSE: The five ___ stalls are clean.",
+      "g": "p",
+      "e": {
+       "n": "owner-without-mark",
+       "a": "one-or-many-owners"
+      }
+     },
+     {
+      "t": "PLAYER: All eleven ___ names are on the wall.",
+      "g": "p",
+      "e": {
+       "n": "owner-without-mark",
+       "a": "one-or-many-owners"
+      }
+     },
+     {
+      "t": "FRIEND: My two ___ tent blew away.",
+      "g": "p",
+      "e": {
+       "n": "owner-without-mark",
+       "a": "one-or-many-owners"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "short-and-long",
+   "can": "short",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "short",
+    "pairs": [
+     {
+      "q": "I am",
+      "a": "I'm",
+      "near": [
+       "I've",
+       "I'll"
+      ]
+     },
+     {
+      "q": "you are",
+      "a": "you're",
+      "near": [
+       "you've",
+       "you'll"
+      ]
+     },
+     {
+      "q": "he is",
+      "a": "he's",
+      "near": [
+       "he'll",
+       "she's"
+      ]
+     },
+     {
+      "q": "she is",
+      "a": "she's",
+      "near": [
+       "she'll",
+       "he's"
+      ]
+     },
+     {
+      "q": "it is",
+      "a": "it's",
+      "near": [
+       "it'll",
+       "isn't"
+      ]
+     },
+     {
+      "q": "we are",
+      "a": "we're",
+      "near": [
+       "we've",
+       "we'll"
+      ]
+     },
+     {
+      "q": "they are",
+      "a": "they're",
+      "near": [
+       "they've",
+       "they'll"
+      ]
+     },
+     {
+      "q": "I have",
+      "a": "I've",
+      "near": [
+       "I'm",
+       "I'll"
+      ]
+     },
+     {
+      "q": "you have",
+      "a": "you've",
+      "near": [
+       "you're",
+       "you'll"
+      ]
+     },
+     {
+      "q": "we have",
+      "a": "we've",
+      "near": [
+       "we're",
+       "we'll"
+      ]
+     },
+     {
+      "q": "they have",
+      "a": "they've",
+      "near": [
+       "they're",
+       "they'll"
+      ]
+     },
+     {
+      "q": "I will",
+      "a": "I'll",
+      "near": [
+       "I'm",
+       "I've"
+      ]
+     },
+     {
+      "q": "you will",
+      "a": "you'll",
+      "near": [
+       "you're",
+       "you've"
+      ]
+     },
+     {
+      "q": "he will",
+      "a": "he'll",
+      "near": [
+       "he's",
+       "she'll"
+      ]
+     },
+     {
+      "q": "she will",
+      "a": "she'll",
+      "near": [
+       "she's",
+       "he'll"
+      ]
+     },
+     {
+      "q": "it will",
+      "a": "it'll",
+      "near": [
+       "it's",
+       "isn't"
+      ]
+     },
+     {
+      "q": "we will",
+      "a": "we'll",
+      "near": [
+       "we're",
+       "we've"
+      ]
+     },
+     {
+      "q": "they will",
+      "a": "they'll",
+      "near": [
+       "they're",
+       "they've"
+      ]
+     },
+     {
+      "q": "is not",
+      "a": "isn't",
+      "near": [
+       "it's",
+       "wasn't"
+      ]
+     },
+     {
+      "q": "are not",
+      "a": "aren't",
+      "near": [
+       "weren't",
+       "isn't"
+      ]
+     },
+     {
+      "q": "was not",
+      "a": "wasn't",
+      "near": [
+       "weren't",
+       "isn't"
+      ]
+     },
+     {
+      "q": "were not",
+      "a": "weren't",
+      "near": [
+       "wasn't",
+       "aren't"
+      ]
+     },
+     {
+      "q": "do not",
+      "a": "don't",
+      "near": [
+       "doesn't",
+       "didn't"
+      ]
+     },
+     {
+      "q": "does not",
+      "a": "doesn't",
+      "near": [
+       "don't",
+       "didn't"
+      ]
+     },
+     {
+      "q": "did not",
+      "a": "didn't",
+      "near": [
+       "don't",
+       "hadn't"
+      ]
+     },
+     {
+      "q": "has not",
+      "a": "hasn't",
+      "near": [
+       "haven't",
+       "hadn't"
+      ]
+     },
+     {
+      "q": "have not",
+      "a": "haven't",
+      "near": [
+       "hasn't",
+       "hadn't"
+      ]
+     },
+     {
+      "q": "had not",
+      "a": "hadn't",
+      "near": [
+       "hasn't",
+       "didn't"
+      ]
+     },
+     {
+      "q": "cannot",
+      "a": "can't",
+      "near": [
+       "couldn't",
+       "won't"
+      ]
+     },
+     {
+      "q": "could not",
+      "a": "couldn't",
+      "near": [
+       "can't",
+       "wouldn't"
+      ]
+     },
+     {
+      "q": "should not",
+      "a": "shouldn't",
+      "near": [
+       "couldn't",
+       "wouldn't"
+      ]
+     },
+     {
+      "q": "would not",
+      "a": "wouldn't",
+      "near": [
+       "won't",
+       "couldn't"
+      ]
+     },
+     {
+      "q": "will not",
+      "a": "won't",
+      "near": [
+       "wouldn't",
+       "can't"
+      ],
+      "w": "wont"
+     },
+     {
+      "q": "must not",
+      "a": "mustn't",
+      "near": [
+       "shouldn't",
+       "isn't"
+      ]
+     },
+     {
+      "q": "let us",
+      "a": "let's",
+      "near": [
+       "it's",
+       "that's"
+      ]
+     },
+     {
+      "q": "that is",
+      "a": "that's",
+      "near": [
+       "what's",
+       "there's"
+      ]
+     },
+     {
+      "q": "there is",
+      "a": "there's",
+      "near": [
+       "that's",
+       "where's"
+      ]
+     },
+     {
+      "q": "what is",
+      "a": "what's",
+      "near": [
+       "that's",
+       "who's"
+      ]
+     },
+     {
+      "q": "where is",
+      "a": "where's",
+      "near": [
+       "there's",
+       "what's"
+      ]
+     },
+     {
+      "q": "who is",
+      "a": "who's",
+      "near": [
+       "what's",
+       "where's"
+      ]
+     }
+    ],
+    "flip": true
+   }
+  },
+  {
+   "id": "fold-the-letters-away",
+   "can": "fold",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "do not",
+      "f": "the o of not",
+      "r": "don't"
+     },
+     {
+      "l": "we are",
+      "f": "the a",
+      "r": "we're"
+     },
+     {
+      "l": "she will",
+      "f": "wi",
+      "r": "she'll"
+     },
+     {
+      "l": "they have",
+      "f": "ha",
+      "r": "they've"
+     },
+     {
+      "l": "could not",
+      "f": "the o of not",
+      "r": "couldn't"
+     },
+     {
+      "l": "it is",
+      "f": "the i of is",
+      "r": "it's"
+     }
+    ]
+   },
+   "materials": "a strip of paper, a pencil",
+   "setup": "write in big letters on the strip: {l}",
+   "ask": "child says it fast, as in talk, and hears what goes missing | folds that part of the strip away so that it is hidden: {f} | writes the mark on the fold | answer: {r} | unfolds it: the long form is back | then child makes a strip for you with other words",
+   "watch": [
+    {
+     "see": "puts the mark between the two words and not in the gap",
+     "means": "may see the mark as a sign for two words",
+     "next": "open the fold: which letters went away? there it stands"
+    },
+    {
+     "see": "hides other letters than you said",
+     "means": "the ear is a guide, and spelling is a habit",
+     "next": "look it up together"
+    },
+    {
+     "see": "asks about won't or ain't",
+     "means": "won't is an old form with a changed vowel; ain't is common in talk in many places and is not used in most school writing",
+     "next": "say so, and write both on a list of odd ones"
+    },
+    {
+     "see": "gets it right and finds more",
+     "means": "may see what the mark is for",
+     "next": "ask for one with two letters gone and one with a single letter gone"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "help-the-sign-painter",
+   "can": "sign",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "APPLE'S AND PLUM'S",
+      "a": "APPLES AND PLUMS",
+      "y": "only more than one; nothing belongs to the apples"
+     },
+     {
+      "s": "KOFIS BIKE SHOP",
+      "a": "KOFI'S BIKE SHOP",
+      "y": "the shop belongs to Kofi"
+     },
+     {
+      "s": "THE DOG LOST IT'S BALL",
+      "a": "THE DOG LOST ITS BALL",
+      "y": "its shows an owner, as his and her do, with no mark"
+     },
+     {
+      "s": "CHILDRENS' BOOKS",
+      "a": "CHILDREN'S BOOKS",
+      "y": "write the owners first: children; then the mark and an s"
+     },
+     {
+      "s": "WE DO NOT OPEN ON SUNDAYS",
+      "a": "it is right as it is",
+      "y": "Sundays are only more than one"
+     }
+    ]
+   },
+   "materials": "paper, a thick pencil",
+   "setup": "write it large, like a sign: {s}",
+   "ask": "say: the painter asks: is my sign right? | child checks every s at the end of a word: is it only more than one, or does something belong to somebody? | answer: {a} | the reason: {y} | child tells the painter kindly and paints a better one | then look for a real sign with an apostrophe: which job does it do?",
+   "watch": [
+    {
+     "see": "takes all apostrophes away",
+     "means": "may have learned: when in doubt, none",
+     "next": "ask at each one: whose is it? is a letter gone?"
+    },
+    {
+     "see": "puts one before each s",
+     "means": "the most common slip on real signs",
+     "next": "ask: what belongs to the apples?"
+    },
+    {
+     "see": "finds a shop name with no mark",
+     "means": "many shops leave it out on purpose; a name is up to its owner",
+     "next": "say: names may do as they like, our sentences follow the rule"
+    },
+    {
+     "see": "says why it is right or wrong",
+     "means": "may have the two jobs clear",
+     "next": "ask child to paint a sign with one slip for you"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "its and it's, your and you're": "commonly-confused-words has them",
+  "names such as James": "two ways are in use, so it is not scored"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/punctuation/apostrophe_introduction.html",
+  "https://en.wikipedia.org/wiki/English_possessive (used from memory, not opened)"
+ ],
+ "lines": {
+  "place": "how does the word at the front go into the gap?",
+  "place.n": "it only means more than one; nothing belongs to them here",
+  "place.a": "write the owner first, then add the mark and an s",
+  "place.p": "there is more than one owner, and that word ends in s already; add only the mark",
+  "place.irr": "this word means many already and has no s at the end, so it takes the mark and then an s",
+  "short": "which one is the short form?",
+  "short.why": "the mark stands where letters were left out",
+  "short.flip": "which one is the long form?",
+  "short.wont": "a very old surprise: will not became won't, with an o; here more has changed than letters left out"
+ }
+}

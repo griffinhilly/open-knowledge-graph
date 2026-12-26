@@ -1,0 +1,869 @@
+{
+ "topic": "opinion-writing-early",
+ "understand": {
+  "job": "opinion writing says what you think and gives reasons, so that a reader can follow you",
+  "three": "three jobs: say clearly what you think, say why, and keep out what does not help",
+  "not": "saying it again in other words is not a reason",
+  "other": "you can also name a point of the other side and answer it; a short text can be good without it",
+  "reader": "choose the reasons that matter to the one who reads it",
+  "taste": "about pure taste, liking it is enough; about what everybody should do, others need more",
+  "differ": "two people can think different things and both write well",
+  "way": "saying it to somebody who writes, typing, speaking into a recorder, signing or drawing all count; spelling and handwriting are looked at another day"
+ },
+ "can": {
+  "lack": {
+   "claim": "recognize",
+   "does": "finds what a short opinion text still lacks"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "tells a new reason from the same opinion said again and from a point against it"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes or says an opinion with reasons for a real reader"
+  },
+  "other": {
+   "claim": "explain",
+   "does": "answers a point of the other side"
+  },
+  "reader": {
+   "claim": "transfer",
+   "does": "chooses other reasons for another reader"
+  }
+ },
+ "errors": {
+  "misses-the-opinion": {
+   "looks": "does not notice that the writer never says what they think",
+   "suggests": "one guesses it from the facts",
+   "next": "ask: which sentence says what should be done?"
+  },
+  "repeat-taken-for-reason": {
+   "looks": "takes the opinion said again for a reason",
+   "suggests": "it is said with force",
+   "next": "put because in front of it: does it tell why?"
+  },
+  "misses-the-stray": {
+   "looks": "does not see the sentence that has nothing to do with it",
+   "suggests": "it is true and about the same thing",
+   "next": "ask of each sentence: does it help the opinion?"
+  },
+  "sees-a-lack-that-is-not-there": {
+   "looks": "asks for something that the text has",
+   "suggests": "may have read quickly",
+   "next": "look for it: which sentence says what they think? which says why?"
+  },
+  "reason-taken-for-repeat": {
+   "looks": "takes a reason for the opinion said again",
+   "suggests": "may expect a reason to begin with because",
+   "next": "ask: does it tell something new?"
+  },
+  "against-taken-for-for": {
+   "looks": "takes a point against for one that helps",
+   "suggests": "may look only at the topic",
+   "next": "ask: would somebody who wants to leave the yard as it is say this?"
+  },
+  "for-taken-for-against": {
+   "looks": "takes a point that helps for one against it",
+   "suggests": "may have lost sight of the opinion",
+   "next": "read the opinion again, then the sentence"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-still-missing",
+   "can": "lack",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "lack",
+    "items": [
+     {
+      "id": "a1",
+      "show": "The bench by the pond is broken. Two boards are loose. Old people like to sit there.",
+      "a": "what the writer thinks",
+      "no": {
+       "a reason": "misses-the-opinion",
+       "nothing: take one sentence out": "misses-the-opinion"
+      }
+     },
+     {
+      "id": "a2",
+      "show": "Some classes go out at ten. Some go out at eleven. The yard is full at ten.",
+      "a": "what the writer thinks",
+      "no": {
+       "a reason": "misses-the-opinion",
+       "nothing: take one sentence out": "misses-the-opinion"
+      }
+     },
+     {
+      "id": "a3",
+      "show": "Chess is quiet. Tag is loud. Both are played at recess.",
+      "a": "what the writer thinks",
+      "no": {
+       "a reason": "misses-the-opinion",
+       "nothing: take one sentence out": "misses-the-opinion"
+      }
+     },
+     {
+      "id": "a4",
+      "show": "The library has forty comics. Many are always borrowed. A new one costs little.",
+      "a": "what the writer thinks",
+      "no": {
+       "a reason": "misses-the-opinion",
+       "nothing: take one sentence out": "misses-the-opinion"
+      }
+     },
+     {
+      "id": "a5",
+      "show": "A train takes one hour. A bus takes two hours and costs less.",
+      "a": "what the writer thinks",
+      "no": {
+       "a reason": "misses-the-opinion",
+       "nothing: take one sentence out": "misses-the-opinion"
+      }
+     },
+     {
+      "id": "a6",
+      "show": "The path to school is dark in winter. There is one lamp. It is often out.",
+      "a": "what the writer thinks",
+      "no": {
+       "a reason": "misses-the-opinion",
+       "nothing: take one sentence out": "misses-the-opinion"
+      }
+     },
+     {
+      "id": "a7",
+      "show": "Our club has nine members. The room holds six. The hall next door is empty on Fridays.",
+      "a": "what the writer thinks",
+      "no": {
+       "a reason": "misses-the-opinion",
+       "nothing: take one sentence out": "misses-the-opinion"
+      }
+     },
+     {
+      "id": "a8",
+      "show": "Paper cups go into the trash. A mug can be washed. We drink cocoa every Friday.",
+      "a": "what the writer thinks",
+      "no": {
+       "a reason": "misses-the-opinion",
+       "nothing: take one sentence out": "misses-the-opinion"
+      }
+     },
+     {
+      "id": "a9",
+      "show": "Pencils can be erased. Pens cannot. Our teacher lets us use both.",
+      "a": "what the writer thinks",
+      "no": {
+       "a reason": "misses-the-opinion",
+       "nothing: take one sentence out": "misses-the-opinion"
+      }
+     },
+     {
+      "id": "a10",
+      "show": "The pool opens at noon. Many people wait at the gate from ten on.",
+      "a": "what the writer thinks",
+      "no": {
+       "a reason": "misses-the-opinion",
+       "nothing: take one sentence out": "misses-the-opinion"
+      }
+     },
+     {
+      "id": "b1",
+      "show": "I think we should have a school garden. A garden would be great. We really need one!",
+      "a": "a reason",
+      "no": {
+       "what the writer thinks": "sees-a-lack-that-is-not-there",
+       "nothing: take one sentence out": "repeat-taken-for-reason"
+      }
+     },
+     {
+      "id": "b2",
+      "show": "In my opinion the green path is the best way. No other way is as good.",
+      "a": "a reason",
+      "no": {
+       "what the writer thinks": "sees-a-lack-that-is-not-there",
+       "nothing: take one sentence out": "repeat-taken-for-reason"
+      }
+     },
+     {
+      "id": "b3",
+      "show": "We should read outside more often. That is what I think, and many others think so too.",
+      "a": "a reason",
+      "no": {
+       "what the writer thinks": "sees-a-lack-that-is-not-there",
+       "nothing: take one sentence out": "repeat-taken-for-reason"
+      }
+     },
+     {
+      "id": "b4",
+      "show": "The new song is better than the old one. It is just better. Everybody should hear it.",
+      "a": "a reason",
+      "no": {
+       "what the writer thinks": "sees-a-lack-that-is-not-there",
+       "nothing: take one sentence out": "repeat-taken-for-reason"
+      }
+     },
+     {
+      "id": "b5",
+      "show": "Our team needs a new name. The name has to change, and it should be soon.",
+      "a": "a reason",
+      "no": {
+       "what the writer thinks": "sees-a-lack-that-is-not-there",
+       "nothing: take one sentence out": "repeat-taken-for-reason"
+      }
+     },
+     {
+      "id": "b6",
+      "show": "I believe that museums should be free. They ought to cost nothing.",
+      "a": "a reason",
+      "no": {
+       "what the writer thinks": "sees-a-lack-that-is-not-there",
+       "nothing: take one sentence out": "repeat-taken-for-reason"
+      }
+     },
+     {
+      "id": "b7",
+      "show": "Winter is the best season. I say so every year. Nothing beats winter.",
+      "a": "a reason",
+      "no": {
+       "what the writer thinks": "sees-a-lack-that-is-not-there",
+       "nothing: take one sentence out": "repeat-taken-for-reason"
+      }
+     },
+     {
+      "id": "b8",
+      "show": "The class play should be a comedy. A comedy is the right choice for us.",
+      "a": "a reason",
+      "no": {
+       "what the writer thinks": "sees-a-lack-that-is-not-there",
+       "nothing: take one sentence out": "repeat-taken-for-reason"
+      }
+     },
+     {
+      "id": "b9",
+      "show": "We should not have to line up. Lining up is wrong. Please stop it.",
+      "a": "a reason",
+      "no": {
+       "what the writer thinks": "sees-a-lack-that-is-not-there",
+       "nothing: take one sentence out": "repeat-taken-for-reason"
+      }
+     },
+     {
+      "id": "b10",
+      "show": "Maple Street needs a crossing. It must have one. A crossing has to come.",
+      "a": "a reason",
+      "no": {
+       "what the writer thinks": "sees-a-lack-that-is-not-there",
+       "nothing: take one sentence out": "repeat-taken-for-reason"
+      }
+     },
+     {
+      "id": "c1",
+      "show": "We should buy a second ball. Now half of us stand and wait. The ball is white. Two games could go on at once.",
+      "a": "nothing: take one sentence out",
+      "no": {
+       "what the writer thinks": "misses-the-stray",
+       "a reason": "misses-the-stray"
+      }
+     },
+     {
+      "id": "c2",
+      "show": "I think the shelter needs blankets. Nights are cold now. My blanket has stars. The old ones have holes.",
+      "a": "nothing: take one sentence out",
+      "no": {
+       "what the writer thinks": "misses-the-stray",
+       "a reason": "misses-the-stray"
+      }
+     },
+     {
+      "id": "c3",
+      "show": "Dogs should be on a leash in this park. Small children play here. Dogs have four legs. Some people are afraid.",
+      "a": "nothing: take one sentence out",
+      "no": {
+       "what the writer thinks": "misses-the-stray",
+       "a reason": "misses-the-stray"
+      }
+     },
+     {
+      "id": "c4",
+      "show": "Let us walk to the fair. Parking is hard to find. It is only ten minutes. Last year I won a frog.",
+      "a": "nothing: take one sentence out",
+      "no": {
+       "what the writer thinks": "misses-the-stray",
+       "a reason": "misses-the-stray"
+      }
+     },
+     {
+      "id": "c5",
+      "show": "Homework should be shorter. We are tired after school. My desk is by the window. We learn little when we are tired.",
+      "a": "nothing: take one sentence out",
+      "no": {
+       "what the writer thinks": "misses-the-stray",
+       "a reason": "misses-the-stray"
+      }
+     },
+     {
+      "id": "c6",
+      "show": "I am for a longer lunch. The line is long. Peas are green. Slow eaters go back hungry.",
+      "a": "nothing: take one sentence out",
+      "no": {
+       "what the writer thinks": "misses-the-stray",
+       "a reason": "misses-the-stray"
+      }
+     },
+     {
+      "id": "c7",
+      "show": "Our street should have more trees. They give shade. They keep the air cool. The street has a post office.",
+      "a": "nothing: take one sentence out",
+      "no": {
+       "what the writer thinks": "misses-the-stray",
+       "a reason": "misses-the-stray"
+      }
+     },
+     {
+      "id": "c8",
+      "show": "We should keep the old piano. It still sounds good. A new one is expensive. Pianos have black and white keys.",
+      "a": "nothing: take one sentence out",
+      "no": {
+       "what the writer thinks": "misses-the-stray",
+       "a reason": "misses-the-stray"
+      }
+     },
+     {
+      "id": "c9",
+      "show": "The hall needs softer lights. These ones buzz. My cousin is tall. Some of us get headaches from them.",
+      "a": "nothing: take one sentence out",
+      "no": {
+       "what the writer thinks": "misses-the-stray",
+       "a reason": "misses-the-stray"
+      }
+     },
+     {
+      "id": "c10",
+      "show": "Let us share the art room. It is empty in the morning. Our own room is tiny. Art is spelled with three letters.",
+      "a": "nothing: take one sentence out",
+      "no": {
+       "what the writer thinks": "misses-the-stray",
+       "a reason": "misses-the-stray"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "new-reason-or-the-same-again",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "shade",
+    "groups": {
+     "r": "gives a reason for it",
+     "s": "says the same again",
+     "a": "speaks against it"
+    },
+    "items": [
+     {
+      "t": "In June the slide gets too hot to touch.",
+      "g": "r",
+      "e": {
+       "s": "reason-taken-for-repeat",
+       "a": "for-taken-for-against"
+      }
+     },
+     {
+      "t": "There ought to be more shady places in our yard.",
+      "g": "s",
+      "e": {
+       "r": "repeat-taken-for-reason",
+       "a": "for-taken-for-against"
+      }
+     },
+     {
+      "t": "New trees would take up room for ball games.",
+      "g": "a",
+      "e": {
+       "r": "against-taken-for-for",
+       "s": "against-taken-for-for"
+      }
+     },
+     {
+      "t": "We could read outside without squinting.",
+      "g": "r",
+      "e": {
+       "s": "reason-taken-for-repeat",
+       "a": "for-taken-for-against"
+      }
+     },
+     {
+      "t": "A yard like ours should have more shade.",
+      "g": "s",
+      "e": {
+       "r": "repeat-taken-for-reason",
+       "a": "for-taken-for-against"
+      }
+     },
+     {
+      "t": "Big shade cloths cost a lot of money.",
+      "g": "a",
+      "e": {
+       "r": "against-taken-for-for",
+       "s": "against-taken-for-for"
+      }
+     },
+     {
+      "t": "Some of us get sunburned at recess.",
+      "g": "r",
+      "e": {
+       "s": "reason-taken-for-repeat",
+       "a": "for-taken-for-against"
+      }
+     },
+     {
+      "t": "More shade is what this yard needs.",
+      "g": "s",
+      "e": {
+       "r": "repeat-taken-for-reason",
+       "a": "for-taken-for-against"
+      }
+     },
+     {
+      "t": "In winter we are glad about every bit of sun.",
+      "g": "a",
+      "e": {
+       "r": "against-taken-for-for",
+       "s": "against-taken-for-for"
+      }
+     },
+     {
+      "t": "With trees, more birds could nest here, too.",
+      "g": "r",
+      "e": {
+       "s": "reason-taken-for-repeat",
+       "a": "for-taken-for-against"
+      }
+     },
+     {
+      "t": "It is time for more shade at our school.",
+      "g": "s",
+      "e": {
+       "r": "repeat-taken-for-reason",
+       "a": "for-taken-for-against"
+      }
+     },
+     {
+      "t": "Somebody would have to rake up all the leaves.",
+      "g": "a",
+      "e": {
+       "r": "against-taken-for-for",
+       "s": "against-taken-for-for"
+      }
+     },
+     {
+      "t": "The class next to the yard would stay cooler.",
+      "g": "r",
+      "e": {
+       "s": "reason-taken-for-repeat",
+       "a": "for-taken-for-against"
+      }
+     },
+     {
+      "t": "Our yard has too little shade, and that must change.",
+      "g": "s",
+      "e": {
+       "r": "repeat-taken-for-reason",
+       "a": "for-taken-for-against"
+      }
+     },
+     {
+      "t": "It takes many years until a tree gives shade.",
+      "g": "a",
+      "e": {
+       "r": "against-taken-for-for",
+       "s": "against-taken-for-for"
+      }
+     },
+     {
+      "t": "Older visitors could sit there in summer.",
+      "g": "r",
+      "e": {
+       "s": "reason-taken-for-repeat",
+       "a": "for-taken-for-against"
+      }
+     },
+     {
+      "t": "Shade is missing here, and we should have it.",
+      "g": "s",
+      "e": {
+       "r": "repeat-taken-for-reason",
+       "a": "for-taken-for-against"
+      }
+     },
+     {
+      "t": "The money could buy more books instead.",
+      "g": "a",
+      "e": {
+       "r": "against-taken-for-for",
+       "s": "against-taken-for-for"
+      }
+     },
+     {
+      "t": "Now everybody crowds under one small roof.",
+      "g": "r",
+      "e": {
+       "s": "reason-taken-for-repeat",
+       "a": "for-taken-for-against"
+      }
+     },
+     {
+      "t": "We are for a yard with much more shade.",
+      "g": "s",
+      "e": {
+       "r": "repeat-taken-for-reason",
+       "a": "for-taken-for-against"
+      }
+     },
+     {
+      "t": "Roots could lift the paving stones.",
+      "g": "a",
+      "e": {
+       "r": "against-taken-for-for",
+       "s": "against-taken-for-for"
+      }
+     },
+     {
+      "t": "The grass dries out where the sun burns all day.",
+      "g": "r",
+      "e": {
+       "s": "reason-taken-for-repeat",
+       "a": "for-taken-for-against"
+      }
+     },
+     {
+      "t": "Please let there be more shade where we play.",
+      "g": "s",
+      "e": {
+       "r": "repeat-taken-for-reason",
+       "a": "for-taken-for-against"
+      }
+     },
+     {
+      "t": "The yard is in the shade of the gym from noon on.",
+      "g": "a",
+      "e": {
+       "r": "against-taken-for-for",
+       "s": "against-taken-for-for"
+      }
+     },
+     {
+      "t": "Ball games stop early on hot days.",
+      "g": "r",
+      "e": {
+       "s": "reason-taken-for-repeat",
+       "a": "for-taken-for-against"
+      }
+     },
+     {
+      "t": "Shade! That is the thing for our yard.",
+      "g": "s",
+      "e": {
+       "r": "repeat-taken-for-reason",
+       "a": "for-taken-for-against"
+      }
+     },
+     {
+      "t": "We are outside for only fifteen minutes.",
+      "g": "a",
+      "e": {
+       "r": "against-taken-for-for",
+       "s": "against-taken-for-for"
+      }
+     },
+     {
+      "t": "Some medicines make skin burn faster in the sun.",
+      "g": "r",
+      "e": {
+       "s": "reason-taken-for-repeat",
+       "a": "for-taken-for-against"
+      }
+     },
+     {
+      "t": "Nobody should have to do without shade here.",
+      "g": "s",
+      "e": {
+       "r": "repeat-taken-for-reason",
+       "a": "for-taken-for-against"
+      }
+     },
+     {
+      "t": "The view from the windows would be blocked.",
+      "g": "a",
+      "e": {
+       "r": "against-taken-for-for",
+       "s": "against-taken-for-for"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-letter-that-could-be-sent",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "to": "the people who run the library",
+      "w": "one thing they could change or keep"
+     },
+     {
+      "to": "a friend",
+      "w": "a game, a book or a film they should try"
+     },
+     {
+      "to": "the school",
+      "w": "something about the yard, the hall or the lunch line"
+     },
+     {
+      "to": "the town",
+      "w": "something small in your street or park"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a keyboard",
+   "setup": "the reader: {to} | the topic: {w} | your child chooses what to write about; nothing private is needed",
+   "ask": "say it first: what do you think? why? why else? | then one sentence that says it, two or three reasons, each one new, and a last sentence: what should the reader do? | read it aloud and ask of each sentence: does it say what you think, does it say why, or can it go? | whether the letter is sent is decided together with you",
+   "watch": [
+    {
+     "see": "says it again louder where a reason should stand",
+     "means": "very common",
+     "next": "ask: and why? what would be better then?"
+    },
+    {
+     "see": "the reasons are all about: because I like it",
+     "means": "enough for a favorite color; for a change others need more",
+     "next": "ask: what would the reader get out of it?"
+    },
+    {
+     "see": "has a view that you do not share",
+     "means": "that is not a mistake",
+     "next": "ask only about the reasons"
+    },
+    {
+     "see": "says it well and does not want to write",
+     "means": "thinking is the skill here",
+     "next": "write it down word for word, or record it"
+    },
+    {
+     "see": "has no opinion about it",
+     "means": "an honest answer",
+     "next": "choose another topic, or write: I am not sure, because"
+    }
+   ],
+   "safety": "a real letter: no address, no photo and no last name without you; you send it"
+  },
+  {
+   "id": "some-people-say",
+   "can": "other",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "op": "Recess should come before lunch.",
+      "say": "many would come late to lunch",
+      "an": "a bell five minutes earlier would help"
+     },
+     {
+      "op": "Libraries should lend out tools.",
+      "say": "tools could break",
+      "an": "books get torn, too, and are mended"
+     },
+     {
+      "op": "Everybody should learn to cook one meal.",
+      "say": "not everybody has time",
+      "an": "one meal is learned in an afternoon"
+     },
+     {
+      "op": "Our town should have one day without cars.",
+      "say": "some people cannot walk far",
+      "an": "then buses and cars for those who need them may drive"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the opinion: {op} | your child may be for it or against it",
+   "ask": "if your child is for it, you say: some people do not agree, because {say} | your child answers it: Some people say ..., but ... | one answer: {an} | if your child is against it, change places: your child brings the point, you answer | then ask: which point of the other side was the best? is it right in part? | write the two sentences down",
+   "watch": [
+    {
+     "see": "answers the point itself",
+     "means": "takes the other side seriously",
+     "next": "ask: what would they say to that?"
+    },
+    {
+     "see": "says: that is silly",
+     "means": "may not know what to answer",
+     "next": "say: they mean it; what are they worried about?"
+    },
+    {
+     "see": "changes the own mind",
+     "means": "that can happen when reasons are good",
+     "next": "say: write down what changed it"
+    },
+    {
+     "see": "says: they are partly right",
+     "means": "a strong move",
+     "next": "begin with: It is true that ..., still ..."
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-wish-two-readers",
+   "can": "reader",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "wish": "a bench at the bus stop",
+      "one": "the bus company",
+      "two": "the shop beside it",
+      "hint": "the bus company: people wait more happily; the shop: those who sit there may come in"
+     },
+     {
+      "wish": "a quiet corner in the school",
+      "one": "the principal",
+      "two": "other children",
+      "hint": "the principal: fewer quarrels at recess; children: a place to read or rest"
+     },
+     {
+      "wish": "a chess table in the park",
+      "one": "the gardener of the park",
+      "two": "the neighbors",
+      "hint": "the gardener: it needs no water and no mowing; neighbors: a place to meet, and it is not loud"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the wish: {wish}",
+   "ask": "ask: what does each one care about: {one}; {two}? | your child gives each of them one reason that matters to them | for you: {hint} | read both aloud; you play the reader and say what you would answer | ask: were both reasons true? | it is fair to choose what matters to the reader, and not fair to make something up",
+   "watch": [
+    {
+     "see": "gives two different reasons",
+     "means": "thinks of the reader",
+     "next": "ask: which reason would be good for both?"
+    },
+    {
+     "see": "gives both the same reason",
+     "means": "thinks of the own wish",
+     "next": "play the reader: why should I pay for it?"
+    },
+    {
+     "see": "promises something that is not so",
+     "means": "wants to win",
+     "next": "ask: what happens when they find out?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what makes evidence strong": "opinions-and-evidence",
+  "what counts as a reason, spoken": "giving-reasons-for-opinions",
+  "opinions on faith, politics, how people look or how families live": "not for practice"
+ },
+ "sources": [
+  "https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/writing_pg_062612.pdf",
+  "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.664160/full (opened: on average, texts that name the other side persuade no more and no less than texts that do not)",
+  "https://thewindwardinstitute.org/institute-blogs/teaching-sophisticated-counterclaims-in-argumentative-writing/ (opened: opposing claims come in the middle grades)"
+ ],
+ "lines": {
+  "lack.a1": "a short opinion text. what does it lack?",
+  "lack.a1.why": "three facts, but not what should be done: mend it, move it, take it away?",
+  "lack.a2": "a short opinion text. what does it lack?",
+  "lack.a2.why": "the facts are there, but what does the writer want?",
+  "lack.a3": "a short opinion text. what does it lack?",
+  "lack.a3.why": "we do not hear which one the writer is for",
+  "lack.a4": "a short opinion text. what does it lack?",
+  "lack.a4.why": "it hints at something, but it never says: we should buy more",
+  "lack.a5": "a short opinion text. what does it lack?",
+  "lack.a5.why": "which one does the writer think is better?",
+  "lack.a6": "a short opinion text. what does it lack?",
+  "lack.a6.why": "no sentence says what the writer thinks should be done",
+  "lack.a7": "a short opinion text. what does it lack?",
+  "lack.a7.why": "we can guess it, but the writer has not said it",
+  "lack.a8": "a short opinion text. what does it lack?",
+  "lack.a8.why": "the writer’s own view is missing",
+  "lack.a9": "a short opinion text. what does it lack?",
+  "lack.a9.why": "it compares, but it does not say what the writer prefers",
+  "lack.a10": "a short opinion text. what does it lack?",
+  "lack.a10.why": "should it open earlier? the writer does not say",
+  "lack.b1": "a short opinion text. what does it lack?",
+  "lack.b1.why": "great and really need one say the same thing again; why a garden?",
+  "lack.b2": "a short opinion text. what does it lack?",
+  "lack.b2.why": "why is it the best? nothing tells us",
+  "lack.b3": "a short opinion text. what does it lack?",
+  "lack.b3.why": "that many think so does not tell us why",
+  "lack.b4": "a short opinion text. what does it lack?",
+  "lack.b4.why": "just better is the opinion once more",
+  "lack.b5": "a short opinion text. what does it lack?",
+  "lack.b5.why": "what is wrong with the old name?",
+  "lack.b6": "a short opinion text. what does it lack?",
+  "lack.b6.why": "free and cost nothing mean the same",
+  "lack.b7": "a short opinion text. what does it lack?",
+  "lack.b7.why": "we do not hear what is good about it",
+  "lack.b8": "a short opinion text. what does it lack?",
+  "lack.b8.why": "why is it right for this class?",
+  "lack.b9": "a short opinion text. what does it lack?",
+  "lack.b9.why": "what is bad about lining up? no reason is given",
+  "lack.b10": "a short opinion text. what does it lack?",
+  "lack.b10.why": "three times the same, and no reason",
+  "lack.c1": "a short opinion text. what does it lack?",
+  "lack.c1.why": "the color of the ball does not help the opinion",
+  "lack.c2": "a short opinion text. what does it lack?",
+  "lack.c2.why": "the stars say nothing about the shelter",
+  "lack.c3": "a short opinion text. what does it lack?",
+  "lack.c3.why": "four legs are true and do not matter here",
+  "lack.c4": "a short opinion text. what does it lack?",
+  "lack.c4.why": "the frog has nothing to do with walking",
+  "lack.c5": "a short opinion text. what does it lack?",
+  "lack.c5.why": "where the desk stands does not matter",
+  "lack.c6": "a short opinion text. what does it lack?",
+  "lack.c6.why": "the peas do not help",
+  "lack.c7": "a short opinion text. what does it lack?",
+  "lack.c7.why": "the post office is beside the point",
+  "lack.c8": "a short opinion text. what does it lack?",
+  "lack.c8.why": "all pianos have such keys; that is no reason to keep this one",
+  "lack.c9": "a short opinion text. what does it lack?",
+  "lack.c9.why": "how tall somebody is does not matter for the lights",
+  "lack.c10": "a short opinion text. what does it lack?",
+  "lack.c10.why": "the spelling is true but no reason",
+  "shade": "somebody writes: our school yard needs more shade. what does this sentence do?",
+  "shade.r": "it tells something new that shows why shade would be good",
+  "shade.s": "it says in other words that there should be more shade; it does not tell why",
+  "shade.a": "it tells why one could leave the yard as it is"
+ }
+}

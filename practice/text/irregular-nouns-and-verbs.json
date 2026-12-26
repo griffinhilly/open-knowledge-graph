@@ -1,0 +1,105 @@
+{
+ "title": "Odd plurals and odd past forms",
+ "intro": "Your child is learning that most nouns and verbs follow a main rule, while a small group goes its own way, often in families such as sing, sang, sung.",
+ "errors": {
+  "looks-like-an-odd-one": {
+   "means": "Your child is looking for patterns, which is a good habit.",
+   "next": "Say it in a sentence with \"yesterday\", or with \"two\"."
+  },
+  "main-rule-for-all": {
+   "means": "Your child is using the main rule.",
+   "next": "Say it aloud with \"yesterday\", or with \"two\", and ask, \"What do people say?\""
+  },
+  "misses-a-difference": {
+   "means": "Your child may have said only two of the three forms.",
+   "next": "Say three lines: \"Today I...\", \"Yesterday I...\", \"I have...\""
+  },
+  "sees-a-difference-too-many": {
+   "means": "Your child may be thinking of another verb.",
+   "next": "Say three lines: \"Today I...\", \"Yesterday I...\", \"I have...\""
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups are not clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "three-forms-which-family": {
+   "title": "Which verb family?",
+   "about": "This checks whether your child can sort verbs by the pattern of their three forms."
+  },
+  "main-rule-or-its-own-way": {
+   "title": "Main rule or not?",
+   "about": "This checks whether your child can decide if a noun or a verb follows the main rule, also when it looks like an odd one."
+  },
+  "the-word-nobody-knows": {
+   "title": "The word nobody knows",
+   "materials": "Paper and a pencil.",
+   "setup": "Say, \"Here is a word that nobody knows: {w}.\" Read this and stop at the gaps: {u}",
+   "say": "Say, \"Fill the gaps with whatever sounds good.\" Then ask this: {q} Say, \"All of these have a pattern: {a}.\" None is wrong, for the word is new. Ask, \"Which one would most people say?\" Mostly it is the one with the main rule. Then your child invents a word and says what it means, and you fill the gaps.",
+   "values": {
+    "which verbs did you think of?": "Which verbs did you think of?",
+    "which nouns did you think of?": "Which nouns did you think of?"
+   },
+   "watch": [
+    {
+     "see": "Uses the main rule.",
+     "means": "That is what most people do with new words.",
+     "next": "Ask, \"And if it were a very old word?\""
+    },
+    {
+     "see": "Makes a form like \"sang\".",
+     "means": "Your child hears a family.",
+     "next": "Ask for the third form too."
+    },
+    {
+     "see": "Wants to know the right answer.",
+     "means": "Most tasks have one.",
+     "next": "Say, \"Here you are the first speaker. What you say becomes the word.\""
+    },
+    {
+     "see": "Gives three different answers in turn.",
+     "means": "Your child is playing with the patterns.",
+     "next": "Write them all down and vote."
+    }
+   ]
+  },
+  "family-poster": {
+   "title": "A family poster",
+   "materials": "A big sheet of paper and thick pencils.",
+   "setup": "Write this at the top, like a family name: {f}.",
+   "say": "Say, \"Look for relatives by ear and write all their forms.\" Some that belong: {m}. Then ask your child to look at the edge of the sheet and say, \"Who knocks at the door and does not belong?\" For example: {x}. Hang it up. The next day, cover one form on each line and ask somebody.",
+   "watch": [
+    {
+     "see": "Finds one that does not belong and lets it in.",
+     "means": "Your child is going by the sound of the first form.",
+     "next": "Say all the forms in a sentence, starting with \"Yesterday...\""
+    },
+    {
+     "see": "Finds fewer than you.",
+     "means": "Small families are normal.",
+     "next": "Keep the sheet and add one when it turns up in a book."
+    },
+    {
+     "see": "Knows two forms for one verb.",
+     "means": "\"Swept\" is the common one, and for some verbs two forms are in use.",
+     "next": "Look it up. Write both if the dictionary has both."
+    },
+    {
+     "see": "Says a form from home speech.",
+     "means": "Forms differ by place.",
+     "next": "Write it on a second list with its own title."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "family": "Say it in three lines: \"today I...\", \"yesterday I...\", \"I have...\" Which family is it? Tap one. Then tap the check mark.",
+  "family.s": "Nothing changes. Today, yesterday and after have, it is the same word.",
+  "family.t": "The form for yesterday and the one after have are the same, as in bought and have bought.",
+  "family.d": "All three differ, as in sing, sang, have sung.",
+  "rule": "More than one, or yesterday: does this word follow the main rule? Tap one. Then tap the check mark.",
+  "rule.r": "It follows the main rule, even if it sounds like a word that does not.",
+  "rule.i": "You cannot get its form from the main rule. People keep the old one."
+ }
+}

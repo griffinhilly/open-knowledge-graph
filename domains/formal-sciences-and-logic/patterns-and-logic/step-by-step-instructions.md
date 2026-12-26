@@ -82,14 +82,14 @@ Stuck? Say aloud what your hands are doing.
 
 ## Explainer
 
-You have learned about sequences (order matters), ordinal reasoning (first, second, third), and cause-and-effect chains (one event triggers the next). Now you are going to combine all of these ideas into something practical and powerful: **algorithms** — step-by-step instructions for accomplishing a task.
+An **algorithm** is a list of steps that leads to a goal. A recipe is one. So are directions to school: turn left, go three blocks, turn right.
 
-You already follow algorithms every day. A recipe is an algorithm: step 1, step 2, step 3, until the cake is done. Directions to school are an algorithm: turn left, go three blocks, turn right. Brushing your teeth has steps too: put toothpaste on the brush, brush the top teeth, brush the bottom teeth, spit. Do not rinse with water straight after, because the fluoride should stay on your teeth. What makes these algorithms — rather than just random actions — is that the steps are **ordered**, **specific**, and **complete**.
+Here is an example. To brush your teeth, put toothpaste on the brush. Brush the top teeth. Brush the bottom teeth. Spit. Do not rinse with water straight after, because the fluoride should stay on your teeth.
 
-**Ordered** means the steps must happen in the right sequence. You cannot frost a cake before baking it. You cannot pour milk into a bowl before getting a bowl out. Each step depends on the ones before it. Still, some steps may trade places: the forks can go on the table before the cups or after them. Ask: does this step need what the other one has done?
+Good steps are **in order**. You cannot frost a cake before you bake it. You cannot pour milk into a bowl before you get the bowl out. But some steps may trade places. The forks can go on the table before the cups or after them. Ask: does this step need what the other one has done?
 
-**Specific** means each step is clear enough that anyone can do it. "Make a sandwich" is not specific. "Spread one spoon of jam on one side of a slice of bread" is specific. The test is: if someone who has never made a sandwich reads your instructions, can they succeed? If any step requires guessing, it needs to be more specific.
+Good steps are **clear**. "Make a sandwich" is not a clear step. "Spread one spoon of jam on one side of a slice of bread" is clear. Think of somebody who has never made a sandwich. Can they do it from your words? If they have to guess, fix the step.
 
-**Complete** means no steps are missing. If you write "spread jam on bread" but never say "open the jar," a robot following your steps would stand before a closed jar. Good algorithms account for every action, even ones that seem obvious.
+In good steps, **none is missing**. Say you write "spread jam on bread" but never write "open the jar." A robot that follows your steps would stand in front of a closed jar. So write the small things too.
 
-Here is why algorithms matter beyond the kitchen. When a mathematician describes a method for solving equations, that is an algorithm. When a computer programmer writes code, they are writing an algorithm. When a scientist describes an experimental procedure, that is an algorithm. The ability to break complex tasks into clear, ordered, complete steps is one of the most universally useful thinking skills. You are learning it right now with sandwiches and recipes. You will use it everywhere.
+Algorithms are used in many places. A way to solve a math problem can be one. A computer program uses them. A scientist writes down the steps of a test. You can use this skill almost anywhere.

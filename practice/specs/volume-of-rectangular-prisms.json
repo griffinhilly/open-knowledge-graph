@@ -1,0 +1,1241 @@
+{
+ "topic": "volume-of-rectangular-prisms",
+ "understand": {
+  "layer": "the bottom layer, taken as many times as there are layers, fills the box",
+  "three": "you need three lengths: long, wide, high",
+  "turn": "a box holds as much when it lies on another side",
+  "unit": "the answer is in cubic units: little cubes",
+  "back": "the space divided by the bottom gives the height"
+ },
+ "can": {
+  "fill": {
+   "claim": "produce",
+   "does": "finds the space in a box from its layers or its three lengths"
+  },
+  "back": {
+   "claim": "produce",
+   "does": "finds the height from the space and the bottom"
+  },
+  "more": {
+   "claim": "recognize",
+   "does": "tells which of two boxes holds more"
+  },
+  "fold": {
+   "claim": "transfer",
+   "does": "makes boxes from one sheet and finds the largest"
+  },
+  "turn": {
+   "claim": "explain",
+   "does": "shows that the bottom can be any side"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "finds what is wrong in a claim about space"
+  }
+ },
+ "errors": {
+  "one-layer-only": {
+   "looks": "gives the bottom layer",
+   "suggests": "may work as with a flat shape",
+   "next": "ask: how many such layers are there?"
+  },
+  "adds-the-sides": {
+   "looks": "adds the three lengths",
+   "suggests": "may not think of cubes",
+   "next": "build or draw the bottom layer first, then stack"
+  },
+  "adds-the-height": {
+   "looks": "adds the height to the bottom layer",
+   "suggests": "may not see that each layer has as many cubes",
+   "next": "ask: how many cubes come with the second layer?"
+  },
+  "covers-the-outside": {
+   "looks": "gives the paper needed to wrap the box",
+   "suggests": "may mix up filling and wrapping",
+   "next": "ask: do we count cubes inside or squares outside?"
+  },
+  "one-layer-off": {
+   "looks": "one layer too many or too few",
+   "suggests": "may have slipped when counting on",
+   "next": "multiply back and compare"
+  },
+  "takes-away-instead": {
+   "looks": "takes the bottom away from the space",
+   "suggests": "may not see layers",
+   "next": "ask: how many layers of that size make the whole?"
+  },
+  "gives-the-bottom": {
+   "looks": "gives the bottom layer",
+   "suggests": "took the first step of two",
+   "next": "now ask: how many layers?"
+  },
+  "uses-one-side-only": {
+   "looks": "divides by one side of the bottom only",
+   "suggests": "may forget that the bottom has two lengths",
+   "next": "find the bottom layer first"
+  },
+  "does-not-work-it-out": {
+   "looks": "chooses without working out both",
+   "suggests": "may have guessed from one number",
+   "next": "multiply the three numbers for each box, then compare"
+  }
+ },
+ "lines": {
+  "fill.lay": "How much space do all the layers fill?",
+  "fill.lay.why": "rows times cubes in a row makes one layer; each layer has as many: multiply by the number of layers",
+  "fill.box": "How much space is in the box?",
+  "fill.box.why": "long times wide gives the bottom layer; times the height gives all the layers",
+  "back.high": "How high is the box inside?",
+  "back.high.why": "find the bottom layer first; then ask how many such layers make the whole space",
+  "more": "Inside sizes in cm. Which box holds more?",
+  "more.a": "multiply the three numbers for each box: the product of the first is larger",
+  "more.b": "multiply the three numbers for each box: the product of the second is larger",
+  "more.same": "multiply the three numbers for each box: both products are the same"
+ },
+ "tasks": [
+  {
+   "id": "layer-upon-layer",
+   "can": "fill",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "fill",
+    "items": [
+     {
+      "id": "lay",
+      "show": "One layer: 4 rows of 3 cubes. There are 9 layers. Each cube is 1 cubic cm.",
+      "a": "108 cubic cm",
+      "no": {
+       "150 cubic cm": "covers-the-outside",
+       "120 cubic cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "box",
+      "show": "Inside, a box is 11 cm long, 8 cm wide and 5 cm high.",
+      "a": "440 cubic cm",
+      "no": {
+       "88 cubic cm": "one-layer-only",
+       "528 cubic cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "lay",
+      "show": "One layer: 5 rows of 3 cubes. There are 4 layers. Each cube is 1 cubic cm.",
+      "a": "60 cubic cm",
+      "no": {
+       "15 cubic cm": "one-layer-only",
+       "12 cubic cm": "adds-the-sides"
+      }
+     },
+     {
+      "id": "box",
+      "show": "Inside, a box is 11 cm long, 4 cm wide and 5 cm high.",
+      "a": "220 cubic cm",
+      "no": {
+       "238 cubic cm": "covers-the-outside",
+       "264 cubic cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "lay",
+      "show": "One layer: 5 rows of 4 cubes. There are 4 layers. Each cube is 1 cubic cm.",
+      "a": "80 cubic cm",
+      "no": {
+       "20 cubic cm": "one-layer-only",
+       "112 cubic cm": "covers-the-outside"
+      }
+     },
+     {
+      "id": "box",
+      "show": "Inside, a box is 5 cm long, 5 cm wide and 4 cm high.",
+      "a": "100 cubic cm",
+      "no": {
+       "25 cubic cm": "one-layer-only",
+       "14 cubic cm": "adds-the-sides"
+      }
+     },
+     {
+      "id": "lay",
+      "show": "One layer: 9 rows of 4 cubes. There are 7 layers. Each cube is 1 cubic cm.",
+      "a": "252 cubic cm",
+      "no": {
+       "254 cubic cm": "covers-the-outside",
+       "288 cubic cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "box",
+      "show": "Inside, a box is 10 cm long, 4 cm wide and 9 cm high.",
+      "a": "360 cubic cm",
+      "no": {
+       "40 cubic cm": "one-layer-only",
+       "400 cubic cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "lay",
+      "show": "One layer: 4 rows of 2 cubes. There are 4 layers. Each cube is 1 cubic cm.",
+      "a": "32 cubic cm",
+      "no": {
+       "8 cubic cm": "one-layer-only",
+       "10 cubic cm": "adds-the-sides"
+      }
+     },
+     {
+      "id": "box",
+      "show": "Inside, a box is 5 cm long, 3 cm wide and 8 cm high.",
+      "a": "120 cubic cm",
+      "no": {
+       "158 cubic cm": "covers-the-outside",
+       "135 cubic cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "lay",
+      "show": "One layer: 12 rows of 6 cubes. There are 7 layers. Each cube is 1 cubic cm.",
+      "a": "504 cubic cm",
+      "no": {
+       "72 cubic cm": "one-layer-only",
+       "576 cubic cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "box",
+      "show": "Inside, a box is 7 cm long, 6 cm wide and 4 cm high.",
+      "a": "168 cubic cm",
+      "no": {
+       "42 cubic cm": "one-layer-only",
+       "126 cubic cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "lay",
+      "show": "One layer: 8 rows of 2 cubes. There are 6 layers. Each cube is 1 cubic cm.",
+      "a": "96 cubic cm",
+      "no": {
+       "152 cubic cm": "covers-the-outside",
+       "112 cubic cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "box",
+      "show": "Inside, a box is 5 cm long, 5 cm wide and 6 cm high.",
+      "a": "150 cubic cm",
+      "no": {
+       "25 cubic cm": "one-layer-only",
+       "170 cubic cm": "covers-the-outside"
+      }
+     },
+     {
+      "id": "lay",
+      "show": "One layer: 9 rows of 6 cubes. There are 5 layers. Each cube is 1 cubic cm.",
+      "a": "270 cubic cm",
+      "no": {
+       "54 cubic cm": "one-layer-only",
+       "216 cubic cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "box",
+      "show": "Inside, a box is 6 cm long, 4 cm wide and 3 cm high.",
+      "a": "72 cubic cm",
+      "no": {
+       "108 cubic cm": "covers-the-outside",
+       "96 cubic cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "lay",
+      "show": "One layer: 6 rows of 6 cubes. There are 5 layers. Each cube is 1 cubic cm.",
+      "a": "180 cubic cm",
+      "no": {
+       "36 cubic cm": "one-layer-only",
+       "192 cubic cm": "covers-the-outside"
+      }
+     },
+     {
+      "id": "box",
+      "show": "Inside, a box is 7 cm long, 5 cm wide and 6 cm high.",
+      "a": "210 cubic cm",
+      "no": {
+       "35 cubic cm": "one-layer-only",
+       "175 cubic cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "lay",
+      "show": "One layer: 6 rows of 4 cubes. There are 5 layers. Each cube is 1 cubic cm.",
+      "a": "120 cubic cm",
+      "no": {
+       "148 cubic cm": "covers-the-outside",
+       "144 cubic cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "box",
+      "show": "Inside, a box is 6 cm long, 5 cm wide and 4 cm high.",
+      "a": "120 cubic cm",
+      "no": {
+       "30 cubic cm": "one-layer-only",
+       "148 cubic cm": "covers-the-outside"
+      }
+     },
+     {
+      "id": "lay",
+      "show": "One layer: 9 rows of 3 cubes. There are 6 layers. Each cube is 1 cubic cm.",
+      "a": "162 cubic cm",
+      "no": {
+       "27 cubic cm": "one-layer-only",
+       "135 cubic cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "box",
+      "show": "Inside, a box is 4 cm long, 4 cm wide and 7 cm high.",
+      "a": "112 cubic cm",
+      "no": {
+       "144 cubic cm": "covers-the-outside",
+       "128 cubic cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "lay",
+      "show": "One layer: 12 rows of 10 cubes. There are 3 layers. Each cube is 1 cubic cm.",
+      "a": "360 cubic cm",
+      "no": {
+       "120 cubic cm": "one-layer-only",
+       "372 cubic cm": "covers-the-outside"
+      }
+     },
+     {
+      "id": "box",
+      "show": "Inside, a box is 12 cm long, 5 cm wide and 6 cm high.",
+      "a": "360 cubic cm",
+      "no": {
+       "60 cubic cm": "one-layer-only",
+       "324 cubic cm": "covers-the-outside"
+      }
+     },
+     {
+      "id": "lay",
+      "show": "One layer: 5 rows of 2 cubes. There are 5 layers. Each cube is 1 cubic cm.",
+      "a": "50 cubic cm",
+      "no": {
+       "90 cubic cm": "covers-the-outside",
+       "60 cubic cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "box",
+      "show": "Inside, a box is 7 cm long, 3 cm wide and 4 cm high.",
+      "a": "84 cubic cm",
+      "no": {
+       "21 cubic cm": "one-layer-only",
+       "122 cubic cm": "covers-the-outside"
+      }
+     },
+     {
+      "id": "lay",
+      "show": "One layer: 12 rows of 11 cubes. There are 5 layers. Each cube is 1 cubic cm.",
+      "a": "660 cubic cm",
+      "no": {
+       "132 cubic cm": "one-layer-only",
+       "137 cubic cm": "adds-the-height"
+      }
+     },
+     {
+      "id": "box",
+      "show": "Inside, a box is 7 cm long, 2 cm wide and 7 cm high.",
+      "a": "98 cubic cm",
+      "no": {
+       "154 cubic cm": "covers-the-outside",
+       "112 cubic cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "lay",
+      "show": "One layer: 11 rows of 11 cubes. There are 6 layers. Each cube is 1 cubic cm.",
+      "a": "726 cubic cm",
+      "no": {
+       "121 cubic cm": "one-layer-only",
+       "847 cubic cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "box",
+      "show": "Inside, a box is 9 cm long, 8 cm wide and 3 cm high.",
+      "a": "216 cubic cm",
+      "no": {
+       "72 cubic cm": "one-layer-only",
+       "144 cubic cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "lay",
+      "show": "One layer: 4 rows of 3 cubes. There are 3 layers. Each cube is 1 cubic cm.",
+      "a": "36 cubic cm",
+      "no": {
+       "66 cubic cm": "covers-the-outside",
+       "48 cubic cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "box",
+      "show": "Inside, a box is 4 cm long, 4 cm wide and 8 cm high.",
+      "a": "128 cubic cm",
+      "no": {
+       "16 cubic cm": "one-layer-only",
+       "160 cubic cm": "covers-the-outside"
+      }
+     },
+     {
+      "id": "lay",
+      "show": "One layer: 10 rows of 6 cubes. There are 9 layers. Each cube is 1 cubic cm.",
+      "a": "540 cubic cm",
+      "no": {
+       "60 cubic cm": "one-layer-only",
+       "408 cubic cm": "covers-the-outside"
+      }
+     },
+     {
+      "id": "box",
+      "show": "Inside, a box is 10 cm long, 2 cm wide and 5 cm high.",
+      "a": "100 cubic cm",
+      "no": {
+       "160 cubic cm": "covers-the-outside",
+       "120 cubic cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "lay",
+      "show": "One layer: 4 rows of 4 cubes. There are 5 layers. Each cube is 1 cubic cm.",
+      "a": "80 cubic cm",
+      "no": {
+       "16 cubic cm": "one-layer-only",
+       "112 cubic cm": "covers-the-outside"
+      }
+     },
+     {
+      "id": "box",
+      "show": "Inside, a box is 6 cm long, 5 cm wide and 3 cm high.",
+      "a": "90 cubic cm",
+      "no": {
+       "30 cubic cm": "one-layer-only",
+       "33 cubic cm": "adds-the-height"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "how-high-must-it-be",
+   "can": "back",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "back",
+    "items": [
+     {
+      "id": "high",
+      "show": "The box holds 220 cubic cm. The bottom is 5 cm by 4 cm.",
+      "a": "11 cm",
+      "no": {
+       "200 cm": "takes-away-instead",
+       "20 cm": "gives-the-bottom"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The box holds 24 cubic cm. The bottom is 3 cm by 2 cm.",
+      "a": "4 cm",
+      "no": {
+       "18 cm": "takes-away-instead",
+       "3 cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The box holds 48 cubic cm. The bottom is 3 cm by 2 cm.",
+      "a": "8 cm",
+      "no": {
+       "6 cm": "gives-the-bottom",
+       "7 cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The box holds 256 cubic cm. The bottom is 8 cm by 8 cm.",
+      "a": "4 cm",
+      "no": {
+       "192 cm": "takes-away-instead",
+       "64 cm": "gives-the-bottom"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The box holds 100 cubic cm. The bottom is 5 cm by 4 cm.",
+      "a": "5 cm",
+      "no": {
+       "80 cm": "takes-away-instead",
+       "4 cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The box holds 88 cubic cm. The bottom is 4 cm by 2 cm.",
+      "a": "11 cm",
+      "no": {
+       "8 cm": "gives-the-bottom",
+       "10 cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The box holds 126 cubic cm. The bottom is 3 cm by 7 cm.",
+      "a": "6 cm",
+      "no": {
+       "105 cm": "takes-away-instead",
+       "21 cm": "gives-the-bottom"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The box holds 192 cubic cm. The bottom is 4 cm by 8 cm.",
+      "a": "6 cm",
+      "no": {
+       "160 cm": "takes-away-instead",
+       "5 cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The box holds 66 cubic cm. The bottom is 3 cm by 2 cm.",
+      "a": "11 cm",
+      "no": {
+       "6 cm": "gives-the-bottom",
+       "10 cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The box holds 63 cubic cm. The bottom is 7 cm by 3 cm.",
+      "a": "3 cm",
+      "no": {
+       "42 cm": "takes-away-instead",
+       "21 cm": "gives-the-bottom"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The box holds 162 cubic cm. The bottom is 9 cm by 3 cm.",
+      "a": "6 cm",
+      "no": {
+       "135 cm": "takes-away-instead",
+       "5 cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The box holds 54 cubic cm. The bottom is 3 cm by 2 cm.",
+      "a": "9 cm",
+      "no": {
+       "6 cm": "gives-the-bottom",
+       "8 cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The box holds 84 cubic cm. The bottom is 7 cm by 3 cm.",
+      "a": "4 cm",
+      "no": {
+       "63 cm": "takes-away-instead",
+       "21 cm": "gives-the-bottom"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The box holds 96 cubic cm. The bottom is 8 cm by 4 cm.",
+      "a": "3 cm",
+      "no": {
+       "64 cm": "takes-away-instead",
+       "2 cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The box holds 80 cubic cm. The bottom is 4 cm by 2 cm.",
+      "a": "10 cm",
+      "no": {
+       "8 cm": "gives-the-bottom",
+       "9 cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The box holds 144 cubic cm. The bottom is 6 cm by 3 cm.",
+      "a": "8 cm",
+      "no": {
+       "126 cm": "takes-away-instead",
+       "18 cm": "gives-the-bottom"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The box holds 132 cubic cm. The bottom is 4 cm by 3 cm.",
+      "a": "11 cm",
+      "no": {
+       "120 cm": "takes-away-instead",
+       "10 cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The box holds 96 cubic cm. The bottom is 4 cm by 2 cm.",
+      "a": "12 cm",
+      "no": {
+       "8 cm": "gives-the-bottom",
+       "11 cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The box holds 198 cubic cm. The bottom is 6 cm by 3 cm.",
+      "a": "11 cm",
+      "no": {
+       "180 cm": "takes-away-instead",
+       "18 cm": "gives-the-bottom"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The box holds 54 cubic cm. The bottom is 9 cm by 2 cm.",
+      "a": "3 cm",
+      "no": {
+       "36 cm": "takes-away-instead",
+       "2 cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The box holds 72 cubic cm. The bottom is 3 cm by 2 cm.",
+      "a": "12 cm",
+      "no": {
+       "6 cm": "gives-the-bottom",
+       "11 cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The box holds 576 cubic cm. The bottom is 9 cm by 8 cm.",
+      "a": "8 cm",
+      "no": {
+       "504 cm": "takes-away-instead",
+       "72 cm": "gives-the-bottom"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The box holds 240 cubic cm. The bottom is 4 cm by 6 cm.",
+      "a": "10 cm",
+      "no": {
+       "216 cm": "takes-away-instead",
+       "9 cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The box holds 120 cubic cm. The bottom is 5 cm by 2 cm.",
+      "a": "12 cm",
+      "no": {
+       "10 cm": "gives-the-bottom",
+       "11 cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The box holds 560 cubic cm. The bottom is 7 cm by 8 cm.",
+      "a": "10 cm",
+      "no": {
+       "504 cm": "takes-away-instead",
+       "80 cm": "uses-one-side-only"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The box holds 144 cubic cm. The bottom is 6 cm by 6 cm.",
+      "a": "4 cm",
+      "no": {
+       "108 cm": "takes-away-instead",
+       "3 cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The box holds 60 cubic cm. The bottom is 3 cm by 2 cm.",
+      "a": "10 cm",
+      "no": {
+       "6 cm": "gives-the-bottom",
+       "9 cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The box holds 84 cubic cm. The bottom is 3 cm by 7 cm.",
+      "a": "4 cm",
+      "no": {
+       "63 cm": "takes-away-instead",
+       "21 cm": "gives-the-bottom"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The box holds 504 cubic cm. The bottom is 7 cm by 8 cm.",
+      "a": "9 cm",
+      "no": {
+       "448 cm": "takes-away-instead",
+       "8 cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The box holds 108 cubic cm. The bottom is 3 cm by 3 cm.",
+      "a": "12 cm",
+      "no": {
+       "9 cm": "gives-the-bottom",
+       "11 cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The box holds 350 cubic cm. The bottom is 7 cm by 5 cm.",
+      "a": "10 cm",
+      "no": {
+       "315 cm": "takes-away-instead",
+       "35 cm": "gives-the-bottom"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The box holds 125 cubic cm. The bottom is 5 cm by 5 cm.",
+      "a": "5 cm",
+      "no": {
+       "100 cm": "takes-away-instead",
+       "4 cm": "one-layer-off"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The box holds 99 cubic cm. The bottom is 3 cm by 3 cm.",
+      "a": "11 cm",
+      "no": {
+       "9 cm": "gives-the-bottom",
+       "10 cm": "one-layer-off"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-box-holds-more",
+   "can": "more",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "more",
+    "groups": {
+     "a": "the first",
+     "same": "both the same",
+     "b": "the second"
+    },
+    "items": [
+     {
+      "g": "a",
+      "t": "5 by 4 by 5 or 4 by 6 by 3",
+      "e": {
+       "same": "does-not-work-it-out",
+       "b": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "a",
+      "t": "6 by 2 by 6 or 2 by 5 by 7",
+      "e": {
+       "same": "adds-the-sides",
+       "b": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "a",
+      "t": "4 by 4 by 7 or 5 by 4 by 4",
+      "e": {
+       "same": "does-not-work-it-out",
+       "b": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "a",
+      "t": "2 by 3 by 5 or 2 by 2 by 7",
+      "e": {
+       "same": "does-not-work-it-out",
+       "b": "adds-the-sides"
+      }
+     },
+     {
+      "g": "a",
+      "t": "3 by 6 by 4 or 6 by 2 by 5",
+      "e": {
+       "same": "adds-the-sides",
+       "b": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "a",
+      "t": "4 by 2 by 4 or 2 by 5 by 2",
+      "e": {
+       "same": "does-not-work-it-out",
+       "b": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "a",
+      "t": "3 by 4 by 4 or 5 by 4 by 2",
+      "e": {
+       "same": "adds-the-sides",
+       "b": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "a",
+      "t": "5 by 5 by 3 or 3 by 3 by 7",
+      "e": {
+       "same": "adds-the-sides",
+       "b": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "a",
+      "t": "2 by 3 by 8 or 4 by 3 by 3",
+      "e": {
+       "same": "does-not-work-it-out",
+       "b": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "a",
+      "t": "3 by 3 by 8 or 4 by 5 by 3",
+      "e": {
+       "same": "does-not-work-it-out",
+       "b": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "a",
+      "t": "6 by 4 by 2 or 5 by 2 by 4",
+      "e": {
+       "same": "does-not-work-it-out",
+       "b": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "a",
+      "t": "5 by 5 by 4 or 6 by 5 by 2",
+      "e": {
+       "same": "does-not-work-it-out",
+       "b": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "a",
+      "t": "2 by 4 by 3 or 2 by 5 by 2",
+      "e": {
+       "same": "adds-the-sides",
+       "b": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "same",
+      "t": "2 by 2 by 8 or 4 by 2 by 4",
+      "e": {
+       "a": "adds-the-sides",
+       "b": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "same",
+      "t": "4 by 2 by 6 or 4 by 4 by 3",
+      "e": {
+       "a": "adds-the-sides",
+       "b": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "same",
+      "t": "2 by 6 by 5 or 5 by 3 by 4",
+      "e": {
+       "a": "adds-the-sides",
+       "b": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "same",
+      "t": "6 by 6 by 8 or 4 by 8 by 9",
+      "e": {
+       "a": "does-not-work-it-out",
+       "b": "adds-the-sides"
+      }
+     },
+     {
+      "g": "same",
+      "t": "6 by 2 by 3 or 3 by 3 by 4",
+      "e": {
+       "a": "adds-the-sides",
+       "b": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "same",
+      "t": "3 by 5 by 8 or 6 by 4 by 5",
+      "e": {
+       "a": "adds-the-sides",
+       "b": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "same",
+      "t": "5 by 6 by 2 or 3 by 4 by 5",
+      "e": {
+       "a": "adds-the-sides",
+       "b": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "same",
+      "t": "6 by 6 by 2 or 4 by 6 by 3",
+      "e": {
+       "a": "adds-the-sides",
+       "b": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "same",
+      "t": "4 by 5 by 2 or 10 by 2 by 2",
+      "e": {
+       "a": "does-not-work-it-out",
+       "b": "adds-the-sides"
+      }
+     },
+     {
+      "g": "same",
+      "t": "6 by 5 by 2 or 3 by 5 by 4",
+      "e": {
+       "a": "adds-the-sides",
+       "b": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "same",
+      "t": "5 by 4 by 6 or 3 by 5 by 8",
+      "e": {
+       "a": "does-not-work-it-out",
+       "b": "adds-the-sides"
+      }
+     },
+     {
+      "g": "same",
+      "t": "4 by 3 by 4 or 3 by 2 by 8",
+      "e": {
+       "a": "does-not-work-it-out",
+       "b": "adds-the-sides"
+      }
+     },
+     {
+      "g": "same",
+      "t": "5 by 4 by 3 or 6 by 2 by 5",
+      "e": {
+       "a": "does-not-work-it-out",
+       "b": "adds-the-sides"
+      }
+     },
+     {
+      "g": "b",
+      "t": "4 by 4 by 2 or 4 by 3 by 3",
+      "e": {
+       "a": "does-not-work-it-out",
+       "same": "adds-the-sides"
+      }
+     },
+     {
+      "g": "b",
+      "t": "2 by 4 by 8 or 6 by 4 by 3",
+      "e": {
+       "a": "adds-the-sides",
+       "same": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "b",
+      "t": "3 by 2 by 7 or 5 by 3 by 5",
+      "e": {
+       "a": "does-not-work-it-out",
+       "same": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "b",
+      "t": "6 by 2 by 3 or 3 by 3 by 5",
+      "e": {
+       "a": "does-not-work-it-out",
+       "same": "adds-the-sides"
+      }
+     },
+     {
+      "g": "b",
+      "t": "6 by 4 by 3 or 5 by 5 by 3",
+      "e": {
+       "a": "does-not-work-it-out",
+       "same": "adds-the-sides"
+      }
+     },
+     {
+      "g": "b",
+      "t": "2 by 2 by 8 or 2 by 4 by 8",
+      "e": {
+       "a": "does-not-work-it-out",
+       "same": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "b",
+      "t": "2 by 6 by 8 or 3 by 5 by 7",
+      "e": {
+       "a": "adds-the-sides",
+       "same": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "b",
+      "t": "2 by 5 by 8 or 6 by 4 by 4",
+      "e": {
+       "a": "adds-the-sides",
+       "same": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "b",
+      "t": "5 by 2 by 8 or 2 by 6 by 7",
+      "e": {
+       "a": "does-not-work-it-out",
+       "same": "adds-the-sides"
+      }
+     },
+     {
+      "g": "b",
+      "t": "6 by 4 by 4 or 5 by 5 by 7",
+      "e": {
+       "a": "does-not-work-it-out",
+       "same": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "b",
+      "t": "3 by 4 by 6 or 3 by 6 by 5",
+      "e": {
+       "a": "does-not-work-it-out",
+       "same": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "b",
+      "t": "3 by 5 by 7 or 5 by 5 by 8",
+      "e": {
+       "a": "does-not-work-it-out",
+       "same": "does-not-work-it-out"
+      }
+     },
+     {
+      "g": "b",
+      "t": "6 by 2 by 7 or 5 by 6 by 3",
+      "e": {
+       "a": "adds-the-sides",
+       "same": "does-not-work-it-out"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "one-sheet-many-boxes",
+   "can": "fold",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "2 cm",
+      "b": "4 cm",
+      "x": "16 by 10 by 2 cm, 320 cubic cm",
+      "y": "12 by 6 by 4 cm, 288 cubic cm"
+     },
+     {
+      "a": "1 cm",
+      "b": "3 cm",
+      "x": "18 by 12 by 1 cm, 216 cubic cm",
+      "y": "14 by 8 by 3 cm, 336 cubic cm"
+     },
+     {
+      "a": "1 cm",
+      "b": "4 cm",
+      "x": "18 by 12 by 1 cm, 216 cubic cm",
+      "y": "12 by 6 by 4 cm, 288 cubic cm"
+     }
+    ]
+   },
+   "materials": "two sheets of paper, each cut to 20 cm by 14 cm | ruler | blunt scissors | tape",
+   "setup": "say: we cut a square out of each corner, fold up the sides and tape them: that is an open box | one sheet gets corner squares of {a}, the other of {b}",
+   "ask": "ask before cutting: which box will hold more? why? | child makes both, measures them inside and works out the space | answer: the first {x}; the second {y} | ask: which corner square would be best of all? how would you find out? | with whole centimeters it is 3 cm: 336 cubic cm",
+   "watch": [
+    {
+     "see": "says that the bottom shrinks while the height grows",
+     "means": "sees both changes",
+     "next": "ask: what happens with corner squares of 7 cm? (nothing is left between them)"
+    },
+    {
+     "see": "chooses the higher or the larger bottom at once",
+     "means": "may look at one length only",
+     "next": "work out both and compare"
+    },
+    {
+     "see": "takes 20 by 14 for the bottom",
+     "means": "may forget what was cut off at both ends",
+     "next": "measure the bottom of the folded box"
+    },
+    {
+     "see": "the box is a little smaller than the numbers",
+     "means": "folds and tape take some room",
+     "next": "round to whole centimeters"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down"
+  },
+  {
+   "id": "turn-the-box",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "an empty cereal box"
+     },
+     {
+      "b": "an empty tea box"
+     },
+     {
+      "b": "a shoe box with its lid"
+     }
+    ]
+   },
+   "materials": "{b} | ruler with centimeters | paper and pencil",
+   "setup": "child measures the three lengths to the nearest whole centimeter and writes each on the box",
+   "ask": "say: stand the box up; work out the bottom, then the space | ask before: now I lay it on its side. Will the bottom number change? will the space change? | child works it out again, then once more on the third side | ask: why is it always the same number? what would be the easiest order to multiply?",
+   "watch": [
+    {
+     "see": "says that the bottom changes and the height too, and the space stays",
+     "means": "has the idea",
+     "next": "ask: which way up gives the easiest sum in your head?"
+    },
+    {
+     "see": "thinks a tall box holds more than the same box lying down",
+     "means": "very common",
+     "next": "ask: did anything go in or out when we turned it?"
+    },
+    {
+     "see": "measures one length twice",
+     "means": "easy to do",
+     "next": "mark each edge with a color: one color for each direction"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-is-wrong-here",
+   "can": "claim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "A tank is 30 cm long, 20 cm wide and 15 cm high. Its space is 600 square cm.",
+      "a": "that is only the bottom, and square cm; the space is 9,000 cubic cm"
+     },
+     {
+      "s": "A box is 4 by 3 by 2 cm. If every side gets twice as long, it holds twice as much.",
+      "a": "it holds 8 times as much: 192 and not 24 cubic cm, since each of the three directions doubles"
+     },
+     {
+      "s": "A box of 5 by 4 by 3 cm holds as much as one of 10 by 2 by 3 cm.",
+      "a": "right: both 60 cubic cm"
+     },
+     {
+      "s": "Paper that wraps a box and cubes that fill it are the same number.",
+      "a": "no: paper is counted in squares on the outside, space in cubes inside"
+     }
+    ]
+   },
+   "materials": "paper | pencil | cubes, if you have some",
+   "setup": "read it out: {s}",
+   "ask": "ask: is that right? how could you show it, with a drawing, with cubes or with numbers? | answer: {a} | ask: what did the person think of?",
+   "watch": [
+    {
+     "see": "asks what is counted: squares or cubes",
+     "means": "uses the unit as a check",
+     "next": "ask: which unit would the wrapping paper have?"
+    },
+    {
+     "see": "only works out the right number",
+     "means": "half of the job",
+     "next": "ask: which picture did the other person have in mind?"
+    },
+    {
+     "see": "says a right one is wrong",
+     "means": "may expect a mistake each time",
+     "next": "ask: how can you be sure?"
+    }
+   ],
+   "safety": "small cubes: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "blocks joined together": "volume-with-unit-cubes",
+  "filling a box with water": "measuring-volume"
+ },
+ "sources": [
+  "https://crdg.hawaii.edu/developing-teacher-expertise-mathematics/modules/facilitator-resources/facilitator-geometric-measurement-resources/Session8/resources/s08_slides_3-per-page-2.pdf",
+  "https://dspace.ankara.edu.tr/items/9c7749ee-b19b-4bde-a45f-e2e23dde8447"
+ ]
+}

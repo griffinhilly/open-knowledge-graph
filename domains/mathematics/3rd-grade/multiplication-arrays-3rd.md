@@ -81,10 +81,14 @@ Use blunt scissors, and sit down to cut. Paper cards and squares are a choking r
 
 ## Explainer
 
-You've already seen multiplication as equal groups — for example, 3 groups of 4 objects equals 12 objects total. An **array** is a way of organizing those same groups into a grid of **rows** (horizontal lines) and **columns** (vertical lines). A 3-by-4 array has 3 rows and 4 columns, with 4 objects in each row. Count all the objects: 3 × 4 = 12. The array and the equal-groups picture describe the same multiplication, just arranged differently.
+You know that multiplication can show equal groups. An **array** puts those groups in **rows** and **columns**, with none missing. Rows go across, like rows of seats in a movie theater. Columns go up and down, like the columns of a building.
 
-The power of arrays is what they reveal about multiplication. Rotate a 3-by-4 array 90 degrees and you get a 4-by-3 array — 4 rows of 3. Both have 12 objects. This is a visual proof of the **commutative property**: 3 × 4 = 4 × 3. With equal groups, this is hard to see. With an array, it's obvious — turning the grid sideways swaps rows and columns but doesn't change the total count.
+Here is an example. Make 3 rows with 4 tiles in each row. You have 3 × 4 = 12 tiles. This is called a 3-by-4 array. On this page we say the rows first. Not everybody does, so say which is which.
 
-Arrays also connect multiplication directly to area. A 3-by-4 rectangle drawn on grid paper covers exactly 12 unit squares — one for each element of the 3-by-4 array. This means every multiplication problem is secretly asking: "How many unit squares fit in a rectangle with these dimensions?" That connection between multiplication and area is one of the most important ideas in geometry, and it starts right here with arrays on grid paper.
+Now give the array a quarter turn. The old columns are rows now. You see 4 rows with 3 tiles in each. That is 4 × 3. No tile was added and no tile was taken away. So there are still 12. 3 × 4 = 4 × 3.
 
-To avoid the common mix-up between rows and columns: **rows run across** (like the rows of seats in a movie theater), and **columns run up and down** (like the columns of a building). On this page a 3-by-4 array has 3 rows and 4 columns. Not everybody writes the rows first, so say which is which. Consistent labeling matters because 3 × 4 and 4 × 3 give the same product, but they describe different arrangements — and when you get to area problems with rectangles, keeping rows and columns straight will help you label length and width correctly.
+The two arrays have the same total, but they look different. One has 3 rows, and the other has 4 rows.
+
+Arrays can also fill a shape. Draw a rectangle on squared paper. Make it 3 squares high and 4 squares wide. Inside are 3 rows of 4 squares. That makes 12 squares. The number of squares that fill a rectangle is its **area**. So the area of this rectangle is 12 squares.
+
+This is why rows and columns matter later. They help you tell which side of a rectangle is which.

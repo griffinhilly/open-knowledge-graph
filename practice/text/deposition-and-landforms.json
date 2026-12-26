@@ -1,0 +1,158 @@
+{
+ "title": "Where rivers, wind and ice drop things",
+ "intro": "Your child is learning that water and wind drop what they carry when they slow down, and ice drops it when it melts. The dropped material builds new land.",
+ "errors": {
+  "names-another-builder": {
+   "means": "Your child may be naming another force. The landforms are new, or two forces work close together.",
+   "next": "Ask, \"What was moving here, and where did it slow down?\""
+  },
+  "light-first": {
+   "means": "Your child may think fine bits come down first, perhaps thinking of small things as weak.",
+   "next": "Shake a jar with sand and soil. Ask, \"What lies at the bottom after a minute?\""
+  },
+  "drops-at-random": {
+   "means": "Your child may think water or wind drops things anywhere, and may not yet link dropping to slowing.",
+   "next": "Ask, \"What changed for the water just here?\""
+  },
+  "stays-forever": {
+   "means": "Your child may think land that was built stays as it is, since maps look fixed.",
+   "next": "Ask, \"What does the next storm do to the beach?\""
+  },
+  "faster-drops-more": {
+   "means": "Your child may think fast water drops more, since fast water does carry more.",
+   "next": "Ask, \"When do you put a heavy bag down: while you run or when you are tired?\""
+  },
+  "wrong-group": {
+   "means": "It may be a guess, or the groups may be new to your child.",
+   "next": "Read the reason together, then ask for one more thing that belongs in that group."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have read the order from the other end.",
+   "next": "Ask, \"Which of these must be there before the others can happen?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the parts but not yet the order.",
+   "next": "Act it out or draw it, one step at a time."
+  }
+ },
+ "tasks": {
+  "who-built-it": {
+   "title": "Who built it?",
+   "about": "This checks whether your child can tell who dropped the material."
+  },
+  "where-does-it-stop": {
+   "title": "Where does it stop?",
+   "about": "This checks whether your child can link dropping to slowing down and to the size of the bits."
+  },
+  "heavy-to-light": {
+   "title": "Heavy to light",
+   "about": "This checks whether your child can put in order what settles from a slowing river."
+  },
+  "build-a-delta": {
+   "title": "Build a delta",
+   "materials": "A long plastic tray with damp play sand in the upper half and the lower half left empty for the lake, a book in a plastic bag under the sandy end, a plastic cup and water, and a pencil.",
+   "setup": "Your child draws a river groove in the sand down to the lake. You fill the lake. First try: {c}. Second try: {d}.",
+   "say": "Ask first, \"Where will the sand come to rest?\" Mark the place outside the tray with tape. Pour at the top of the groove. Look from above and draw the shape. Usual result: {r}. Ask, \"What happens to the speed of the water at the edge of the lake? Where in the world have you seen this shape on a map?\" (The Nile, the Mississippi.) Ask, \"What would happen to it if somebody built a dam above?\"",
+   "watch": [
+    {
+     "see": "Says the sand stops because the water stops.",
+     "means": "Your child has the main idea.",
+     "next": "Ask, \"What comes down first, and what goes farthest?\""
+    },
+    {
+     "see": "The banks fall in.",
+     "means": "The groove is too deep or the sand too wet.",
+     "next": "Press the sand down and draw a flatter groove."
+    },
+    {
+     "see": "No fan can be seen.",
+     "means": "Too little sand was carried.",
+     "next": "Pour three more cups in the same groove."
+    }
+   ],
+   "safety": "Do it outdoors or over a tub, away from any stream. Use clean play sand, and keep it out of eyes and drains. Use plastic, not glass. Wipe up spills at once, because wet floors are slippery. Empty every cup and bowl after. Never leave water standing where a small child can reach it: a small child can drown even in a little water.",
+   "values": {
+    "the slow pour makes a small, neat fan; the fast one pushes sand farther out": "the slow pour makes a small, neat fan, and the fast one pushes sand farther out",
+    "in the shallow lake the fan soon reaches the surface; in the deep one it stays under water longer": "in the shallow lake the fan soon reaches the surface, and in the deep one it stays under water longer"
+   }
+  },
+  "layers-in-a-jar": {
+   "title": "Layers in a jar",
+   "materials": "A tall clear plastic jar with a tight lid, three quarters full of water, {m}, tape and a pencil.",
+   "setup": "All of it goes in, with the lid on tight. Your child shakes it ten times, sets the jar down and does not move it any more. With a second helping, open the lid gently and pour, and do not shake.",
+   "say": "Ask first, \"Draw the layers you expect.\" Look after one minute, ten minutes, one hour and the next day, and mark the top of each layer with tape. Usual result: {r}. Ask, \"Which bits came down first? Why? When is a river like the jar just after shaking, and when like the jar an hour later?\" Ask, \"{q}\"",
+   "watch": [
+    {
+     "see": "Says small ones fall first.",
+     "means": "Your child may be mixing up small and quick.",
+     "next": "Drop a pebble and a pinch of soil in a cup of water at the same moment."
+    },
+    {
+     "see": "Expects clear water after ten minutes.",
+     "means": "Sand is that fast, but clay is not.",
+     "next": "Say, \"The finest bits need days.\" Ask, \"What does that say about the sea near a river mouth?\""
+    }
+   ],
+   "safety": "Take no soil from beside old painted walls or busy roads (lead), or places cats and dogs use. Use soil that is damp, not dusty. Keep it out of mouth and eyes, cover cuts, and wash hands after. Gravel is a choking risk for a child under 3 or one who mouths things. Nobody drinks the water: pour it on a flower bed, not down the drain. Use plastic, not glass. Wipe up spills at once, because wet floors are slippery. Empty every cup and bowl after. Never leave water standing where a small child can reach it: a small child can drown even in a little water.",
+   "values": {
+    "gravel at the bottom, then sand, then fine soil; the water stays cloudy for hours or days, and some plant bits float": "gravel at the bottom, then sand, then fine soil, while the water stays cloudy for hours or days and some plant bits float",
+    "sand, fine soil, sand, fine soil: two floods, two sets of layers": "sand, fine soil, sand, fine soil, so two floods make two sets of layers"
+   }
+  },
+  "sand-detective": {
+   "title": "Sand detective",
+   "materials": "Paper and pencil, and if you like, a camera.",
+   "setup": "Choose a place: {place}.",
+   "say": "Ask, \"Where does stuff lie that was not born here?\" For each find ask, \"Who carried it? What made the carrier slow down just here?\" Possible finds: {find}. Draw one of them with an arrow for the flow. Ask, \"What will be left after the next storm?\"",
+   "watch": [
+    {
+     "see": "Finds the thing that slowed the flow.",
+     "means": "Your child sees the cause.",
+     "next": "Ask, \"Could you make a new pile by laying a stick here?\" Try it and look next week."
+    },
+    {
+     "see": "Says somebody swept it there.",
+     "means": "That may be true.",
+     "next": "Ask, \"How could we tell a broom from the wind?\""
+    }
+   ],
+   "safety": "Stay off the road and away from storm drains, ditches and streams: after rain the water rises fast. Never climb or dig in dunes, sand heaps or steep banks: they can slide and bury a person. Holes in sand go no deeper than the knees of the smallest person. Touch no trash or broken glass, and wash hands after. Do not rub eyes when dust flies.",
+   "values": {
+    "little fans of sand where the ground gets flat; leaves and grit in front of a twig": "little fans of sand where the ground gets flat, and leaves and grit in front of a twig"
+   }
+  }
+ },
+ "lines": {
+  "built": "Who put this down here? Tap one. Then tap the check mark.",
+  "built.river": "Running water slowed down here and let go of its sand or mud.",
+  "built.wind": "Moving air slowed down and dropped dry, fine grains.",
+  "built.ice": "Ice carried stones and mud of all sizes and dropped them when it melted.",
+  "built.waves": "Waves push sand, pebbles, shells and seaweed up the shore and move them along the coast.",
+  "drop.first": "What stops first? Tap one. Then tap the check mark.",
+  "drop.first.why": "The heaviest pieces need the strongest push. As soon as the water slows, they stay behind.",
+  "drop.far": "Where do you expect the finest mud? Tap one. Then tap the check mark.",
+  "drop.far.why": "Fine mud floats on for a long time. It settles only in very slow water.",
+  "drop.bend": "Where does a sandbank grow? Tap one. Then tap the check mark.",
+  "drop.bend.why": "Slow water lets the sand go.",
+  "drop.delta": "Why does land grow just there? Tap one. Then tap the check mark.",
+  "drop.delta.why": "Without speed the water cannot carry. Layer upon layer builds up a delta, new land at the river mouth.",
+  "drop.dune": "Where does the sand pile up? Tap one. Then tap the check mark.",
+  "drop.dune.why": "Behind the bush the air is slower. That is how many dunes, or sand hills, begin.",
+  "drop.layers": "What did the water do here over time? Tap one. Then tap the check mark.",
+  "drop.layers.why": "Gravel needs fast water. Mud settles only when the water is nearly still.",
+  "drop.beach": "Where was the sand? Tap one. Then tap the check mark.",
+  "drop.beach.why": "Big waves pull sand out, and gentle waves push it back. A beach is always moving.",
+  "drop.dam": "Why do the beaches get smaller? Tap one. Then tap the check mark.",
+  "drop.dam.why": "The still water of the lake lets the sand sink. So less of it reaches the sea.",
+  "drop.ice": "Why is nothing sorted? Tap one. Then tap the check mark.",
+  "drop.ice.why": "Water and wind drop things by weight. Melting ice lets go of everything at once.",
+  "drop.farm": "What is the good side of the floods? Tap one. Then tap the check mark.",
+  "drop.farm.why": "Water that spreads over the land slows down. It drops fine mud, which is good for plants.",
+  "drop.move": "Where will the dune be in ten years? Tap one. Then tap the check mark.",
+  "drop.move.why": "Grains go up the gentle side and slide down the steep one. So the whole dune creeps on.",
+  "settling": "A wild river gets slower and slower. What does it drop first, next and after that? Tap them in order. Then tap the check mark.",
+  "settling.why": "The bigger the piece, the more push it needs. So the biggest stop first and the fine mud last.",
+  "delta-grows": "Soil from a hill becomes new land. What is the order? Tap them in order. Then tap the check mark.",
+  "delta-grows.why": "First the soil must be carried. It is dropped where the water stops, and only then can the pile grow."
+ }
+}

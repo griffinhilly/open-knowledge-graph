@@ -23,61 +23,74 @@ status: validated
 # Making Change in Simple Transactions
 
 ## Core Idea
-Making change means finding the difference between the amount paid and the price. If an item costs 28¢ and you pay 50¢, the change is 22¢. This is subtraction applied to real situations.
+Change is what comes back when you pay more than the price. Something costs 28¢ and you pay 50¢, so 22¢ come back. Price and change together make what was paid: 28 + 22 = 50. So if you know two of the three, you can find the third.
 
 ## How It's Best Learned
-Use play money and role-play transactions. Have students physically count up from the price to the amount paid ('start at 28, count up to 50'). Also solve with subtraction (50 - 28 = 22).
+1. Lay out some coins and name a price. Ask, "Is that enough?" It can be not enough yet, just right, or change comes back.
+2. Play shop: the price is 28¢ and your child pays 50¢. Your child counts up, 2 to 30 and 20 to 50, so 22¢ come back.
+3. Turn it round: 50¢ were paid and 22¢ came back. What was the price?
+4. Once more: the price is 28¢ and 22¢ came back. How much was paid?
+5. Play a shop with 100¢ in its box. Three people buy. Your child writes what is in the box after each one. At the end it has grown by just the three prices.
+
+Make up the prices, and do not talk about your family's own money. If your child is stuck, draw a bar for what was paid and cut it into price and change.
+
+Safety: Coins are a choking risk for a child under 3 or one who mouths things. Count them out and back in, and wash hands after. A swallowed coin, or maybe swallowed: call a doctor at once, also when your child seems fine. It could have been a button battery: emergency room at once. Trouble breathing, or cannot cough or talk: call 911 at once.
 
 ## Common Misconceptions
-- Confusing change with the amount paid.
-- Subtracting in the wrong direction (price - amount paid instead of amount paid - price).
-- Not recognizing that coins can be exchanged for equivalent amounts.
+- Your child gives back the price. Ask, "What does the shop keep, and what goes back?"
+- Your child takes away in every story. When price and change are known, what was paid is both together: 28 + 22 = 50.
+- Your child takes the number of coins for their worth. Show that two quarters, 50¢, are more than three dimes, 30¢.
+- Your child thinks the box grows by what was paid. Ask, "What goes out again as change?"
 
 ## Questions
 
 ```yaml
-- question: "An item costs 35¢. A customer pays with 50¢. The cashier hands back 35¢, saying 'that's what the item cost.' What error did the cashier make?"
+- question: "Something costs 35¢. You pay 50¢. The cashier gives you 35¢ back. What went wrong?"
   type: multiple-choice
   options:
-    - "The cashier added the price and payment together instead of subtracting"
-    - "The cashier confused the price with the amount of change — change is 50 − 35 = 15¢, not 35¢"
-    - "The cashier subtracted in the wrong direction, computing 35 − 50 instead of 50 − 35"
-    - "The cashier should only accept exact change to avoid this kind of error"
+    - "Nothing went wrong, because the price is 35¢"
+    - "The cashier gave back the price, not the change"
+    - "The cashier gave back 15¢ too little, not too much"
+    - "You paid too little, so nothing should come back"
   answer: 1
-  explanation: "The cashier made the classic error of confusing the price with the change. The price (35¢) is what the store keeps. The change is what the store returns — only the difference between what was paid (50¢) and what was owed (35¢). Change = 50 − 35 = 15¢. The customer paid 15¢ more than the item cost, so only 15¢ is returned, not 35¢."
+  explanation: "The shop keeps the price, 35¢. The change is the rest: 50 − 35 = 15, so 15¢."
 
-- question: "Which equation correctly calculates the change when an item costs 42¢ and the customer pays 75¢?"
+- question: "Something costs 42¢ and you pay 75¢. Which sum gives the change?"
   type: multiple-choice
   options:
     - "42 + 75 = 117¢"
-    - "42 − 75 = −33¢"
+    - "75 − 75 = 0¢"
     - "75 − 42 = 33¢"
-    - "75 + 42 = 117¢"
+    - "42 + 42 = 84¢"
   answer: 2
-  explanation: "Change = amount paid − price = 75 − 42 = 33¢. The direction is always payment minus price, because the customer paid more than the item costs and receives the excess back. Option B (42 − 75) subtracts in the wrong direction, giving a negative number — which tells you the customer didn't pay enough, the opposite situation. Change is always a positive number when the customer paid at least the price."
+  explanation: "Start with what was paid and take the price away: 75 − 42 = 33, so 33¢ come back. Check: 42 + 33 = 75."
 
-- question: "If you pay for a 28¢ item with a 50¢ coin, your change is 28¢."
+- question: "Something costs 28¢ and you pay with two quarters. Your change is 28¢."
   type: true-false
   answer: false
-  explanation: "The change is 50 − 28 = 22¢, not 28¢. The confusion here is mixing up the price (28¢) with the amount of change. The price is what the store keeps. The change is only the excess — how much more you paid than the item costs. Since you paid 50¢ and owed 28¢, the store keeps 28¢ and returns 22¢. Checking: 28 + 22 = 50 ✓."
+  explanation: "Two quarters are 50¢. The shop keeps 28¢ and gives back the rest: 50 − 28 = 22, so 22¢."
 
-- question: "Counting up from the price to the amount paid gives the same answer as subtracting the price from the amount paid."
+- question: "Counting up from the price gives the same change as taking the price away."
   type: true-false
   answer: true
-  explanation: "Both strategies find the same difference — just by moving in opposite directions. Subtracting: 50 − 28 = 22¢. Counting up: start at 28, hop to 30 (+2), hop to 50 (+20), total = 22¢. They must give the same answer because change is defined as the difference between payment and price, and subtraction and counting up are two different ways to find that same difference."
+  explanation: "Both find how far it is from the price to what was paid. 50 − 28 = 22. Counting up, it is 2 to 30 and 20 to 50, and that makes 22 too."
 
-- question: "An item costs 46¢ and the customer pays 60¢. Find the change using both strategies — subtraction and counting up — and explain why they give the same answer."
+- question: "Something costs 46¢ and you pay 60¢. Find the change in two ways. Why do both give the same?"
   type: short-answer
-  answer: "Subtraction: 60 − 46 = 14¢. Counting up: start at 46, add 4 to reach 50 (a friendly ten), then add 10 to reach 60. Total added: 4 + 10 = 14¢. They give the same answer because both are finding the gap between 46 and 60 — the size of the difference. Subtraction computes it directly; counting up builds it by collecting hops. The difference between two numbers is the same no matter which direction you measure it from."
-  explanation: "This dual-strategy understanding is the heart of making change. Many experienced cashiers count up naturally because hops to friendly tens are easier to track mentally. But the arithmetic is identical — both methods answer the question 'how far apart are these two amounts?' Knowing both strategies lets you choose whichever is easier for a given problem and gives you a way to check your answer."
+  answer: "Taking away: 60 − 46 = 14, so 14¢. Counting up: 4 to 50 and 10 to 60, so 14¢. Both times you find how far it is from 46 to 60."
+  explanation: "Take the way that is easier with the numbers you have. Then check with the other one."
 ```
 
 ## Explainer
 
-You already know how to count collections of coins, and you can subtract numbers within 100. Making change is where those two skills meet in a real-world situation with a clear purpose: making sure a transaction is fair. When a customer pays more than an item costs, the store owes the customer the difference back.
+**Change** is what comes back when you pay more than the price. The store owes you the difference.
 
-The core question is always: **how much more than the price did the customer pay?** If something costs 28¢ and the customer hands over 50¢, the change is 50 − 28 = 22¢. The structure is always the same: price is what you owe, payment is what you hand over, and change is the difference. The direction matters — you subtract the price from the payment, not the other way around, because the customer is receiving money back, not paying more.
+Before you buy, look at your coins. Are they less than the price, just the price, or more?
 
-There are two strategies for finding change, and both are worth knowing. The first is **subtraction**: write the equation directly and calculate. The second is **counting up**: start at the price and add amounts until you reach what was paid. Starting at 28¢, you might count up 2¢ to reach 30¢, then 20¢ more to reach 50¢ — so the change is 2 + 20 = 22¢. Counting up is how many experienced cashiers reason through it mentally, and it connects naturally to your prior work on number lines and "how much more" situations.
+Here is an example. Something costs 28¢. You pay 50¢. Count up from 28. Add 2 to get to 30. Add 20 to get to 50. 2 + 20 = 22. So 22¢ come back. You can also take away: 50 − 28 = 22.
 
-A common trap is confusing the amount of change with the amount paid. If you pay 50¢, the change is not 50¢ — the store keeps 28¢ and returns only the rest. Another trap is subtracting in the wrong direction. Keeping the story clear — who paid, what was the price, who gets the difference back — prevents both errors. Every time you buy something and count your change, you're doing exactly this arithmetic in the real world.
+Price and change together are what was paid: 28 + 22 = 50.
+
+So if you know two of the three, you can find the third. If you paid 50¢ and got 22¢ back, take away to find the price. If you know the price and the change, put them together to find what you paid.
+
+Think about the shop's box. Your money goes in, and the change goes out. So after a sale, the box has just the price more. That is true however you paid.

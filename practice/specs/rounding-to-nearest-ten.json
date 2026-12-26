@@ -1,0 +1,1136 @@
+{
+ "topic": "rounding-to-nearest-ten",
+ "understand": {
+  "near": "rounding to the nearest ten means: which ten has the shortest way?",
+  "digits": "the nearest number may begin with other digits: 268 is nearer to 270 than 275 is",
+  "middle": "a number that ends in 5 is 5 steps from both tens; people agreed to go up",
+  "long": "a long number works the same: only the two tens around it matter",
+  "back": "one ten stands for ten numbers: 75 to 84 all round to 80"
+ },
+ "can": {
+  "nearest": {
+   "claim": "recognize",
+   "does": "picks the number that lies nearest to a ten"
+  },
+  "steps": {
+   "claim": "recognize",
+   "does": "tells how many steps it is to the nearest ten"
+  },
+  "long": {
+   "claim": "produce",
+   "does": "rounds numbers with up to four digits to the nearest ten"
+  },
+  "place": {
+   "claim": "explain",
+   "does": "places a number between two tens and says which is nearer"
+  },
+  "back": {
+   "claim": "transfer",
+   "does": "finds the numbers behind a round number"
+  }
+ },
+ "errors": {
+  "goes-by-the-first-digits": {
+   "looks": "takes the number that begins with the same digits",
+   "suggests": "may look at the digits and not at the distance",
+   "next": "count the steps from each number"
+  },
+  "goes-the-wrong-way": {
+   "looks": "takes the round number on the other side",
+   "suggests": "may always go up, may always go down, or not know which way the middle goes",
+   "next": "draw a line between the two round numbers, mark the middle, put the number in"
+  },
+  "miscounts-the-steps": {
+   "looks": "gives a distance that does not fit",
+   "suggests": "may count to the wrong ten, or lose count",
+   "next": "find both tens first, then count to each"
+  },
+  "one-step-off-the-count": {
+   "looks": "is one step off",
+   "suggests": "may count the marks and not the steps between them",
+   "next": "put a finger on the number and count each jump"
+  },
+  "rounds-to-a-bigger-place": {
+   "looks": "rounds to a bigger place than asked",
+   "suggests": "may have read the question too fast",
+   "next": "say the place aloud, then count in steps of it: which two is the number between?"
+  },
+  "takes-one-farther-away": {
+   "looks": "takes a number that is farther away",
+   "suggests": "may not have counted the steps on both sides",
+   "next": "count the steps from each number"
+  },
+  "wrong-group": {
+   "looks": "picks a group that does not fit",
+   "suggests": "may be guessing, or may not know yet what the question means",
+   "next": "say in your own words what the question asks, then try one easy number"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-one-lies-nearest",
+   "can": "nearest",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "near",
+    "items": [
+     {
+      "id": "n270",
+      "a": "267",
+      "no": {
+       "279": "goes-by-the-first-digits",
+       "278": "goes-by-the-first-digits"
+      }
+     },
+     {
+      "id": "n40",
+      "a": "39",
+      "no": {
+       "49": "goes-by-the-first-digits",
+       "35": "takes-one-farther-away"
+      }
+     },
+     {
+      "id": "n130",
+      "a": "131",
+      "no": {
+       "125": "takes-one-farther-away",
+       "126": "takes-one-farther-away"
+      }
+     },
+     {
+      "id": "n600",
+      "a": "598",
+      "no": {
+       "603": "goes-by-the-first-digits",
+       "609": "goes-by-the-first-digits"
+      }
+     },
+     {
+      "id": "n80",
+      "a": "76",
+      "no": {
+       "86": "goes-by-the-first-digits",
+       "72": "takes-one-farther-away"
+      }
+     },
+     {
+      "id": "n350",
+      "a": "351",
+      "no": {
+       "342": "takes-one-farther-away",
+       "347": "takes-one-farther-away"
+      }
+     },
+     {
+      "id": "n200",
+      "a": "198",
+      "no": {
+       "203": "goes-by-the-first-digits",
+       "209": "goes-by-the-first-digits"
+      }
+     },
+     {
+      "id": "n90",
+      "a": "88",
+      "no": {
+       "96": "goes-by-the-first-digits",
+       "85": "takes-one-farther-away"
+      }
+     },
+     {
+      "id": "n410",
+      "a": "412",
+      "no": {
+       "406": "takes-one-farther-away",
+       "402": "takes-one-farther-away"
+      }
+     },
+     {
+      "id": "n160",
+      "a": "156",
+      "no": {
+       "166": "goes-by-the-first-digits",
+       "169": "goes-by-the-first-digits"
+      }
+     },
+     {
+      "id": "n520",
+      "a": "518",
+      "no": {
+       "527": "goes-by-the-first-digits",
+       "513": "takes-one-farther-away"
+      }
+     },
+     {
+      "id": "n70",
+      "a": "74",
+      "no": {
+       "65": "takes-one-farther-away",
+       "61": "takes-one-farther-away"
+      }
+     },
+     {
+      "id": "n780",
+      "a": "778",
+      "no": {
+       "784": "goes-by-the-first-digits",
+       "789": "goes-by-the-first-digits"
+      }
+     },
+     {
+      "id": "n300",
+      "a": "299",
+      "no": {
+       "305": "goes-by-the-first-digits",
+       "295": "takes-one-farther-away"
+      }
+     },
+     {
+      "id": "n240",
+      "a": "242",
+      "no": {
+       "236": "takes-one-farther-away",
+       "231": "takes-one-farther-away"
+      }
+     },
+     {
+      "id": "n630",
+      "a": "628",
+      "no": {
+       "635": "goes-by-the-first-digits",
+       "639": "goes-by-the-first-digits"
+      }
+     },
+     {
+      "id": "n110",
+      "a": "108",
+      "no": {
+       "117": "goes-by-the-first-digits",
+       "102": "takes-one-farther-away"
+      }
+     },
+     {
+      "id": "n860",
+      "a": "862",
+      "no": {
+       "851": "takes-one-farther-away",
+       "853": "takes-one-farther-away"
+      }
+     },
+     {
+      "id": "n450",
+      "a": "448",
+      "no": {
+       "458": "goes-by-the-first-digits",
+       "459": "goes-by-the-first-digits"
+      }
+     },
+     {
+      "id": "n60",
+      "a": "56",
+      "no": {
+       "67": "goes-by-the-first-digits",
+       "55": "takes-one-farther-away"
+      }
+     },
+     {
+      "id": "n390",
+      "a": "393",
+      "no": {
+       "385": "takes-one-farther-away",
+       "383": "takes-one-farther-away"
+      }
+     },
+     {
+      "id": "n720",
+      "a": "716",
+      "no": {
+       "726": "goes-by-the-first-digits",
+       "729": "goes-by-the-first-digits"
+      }
+     },
+     {
+      "id": "n150",
+      "a": "147",
+      "no": {
+       "154": "goes-by-the-first-digits",
+       "144": "takes-one-farther-away"
+      }
+     },
+     {
+      "id": "n940",
+      "a": "943",
+      "no": {
+       "931": "takes-one-farther-away",
+       "936": "takes-one-farther-away"
+      }
+     },
+     {
+      "id": "n30",
+      "a": "29",
+      "no": {
+       "37": "goes-by-the-first-digits",
+       "39": "goes-by-the-first-digits"
+      }
+     },
+     {
+      "id": "n580",
+      "a": "577",
+      "no": {
+       "586": "goes-by-the-first-digits",
+       "574": "takes-one-farther-away"
+      }
+     },
+     {
+      "id": "n210",
+      "a": "214",
+      "no": {
+       "202": "takes-one-farther-away",
+       "201": "takes-one-farther-away"
+      }
+     },
+     {
+      "id": "n670",
+      "a": "667",
+      "no": {
+       "675": "goes-by-the-first-digits",
+       "679": "goes-by-the-first-digits"
+      }
+     },
+     {
+      "id": "n400",
+      "a": "396",
+      "no": {
+       "406": "goes-by-the-first-digits",
+       "395": "takes-one-farther-away"
+      }
+     },
+     {
+      "id": "n830",
+      "a": "833",
+      "no": {
+       "823": "takes-one-farther-away",
+       "821": "takes-one-farther-away"
+      }
+     },
+     {
+      "id": "n50",
+      "a": "49",
+      "no": {
+       "57": "goes-by-the-first-digits",
+       "59": "goes-by-the-first-digits"
+      }
+     },
+     {
+      "id": "n190",
+      "a": "189",
+      "no": {
+       "198": "goes-by-the-first-digits",
+       "183": "takes-one-farther-away"
+      }
+     },
+     {
+      "id": "n760",
+      "a": "764",
+      "no": {
+       "752": "takes-one-farther-away",
+       "754": "takes-one-farther-away"
+      }
+     },
+     {
+      "id": "n340",
+      "a": "339",
+      "no": {
+       "349": "goes-by-the-first-digits",
+       "348": "goes-by-the-first-digits"
+      }
+     },
+     {
+      "id": "n900",
+      "a": "898",
+      "no": {
+       "907": "goes-by-the-first-digits",
+       "896": "takes-one-farther-away"
+      }
+     },
+     {
+      "id": "n120",
+      "a": "121",
+      "no": {
+       "112": "takes-one-farther-away",
+       "118": "takes-one-farther-away"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "how-many-steps",
+   "can": "steps",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "far",
+    "groups": {
+     "s1": "1 step",
+     "s2": "2 steps",
+     "s3": "3 steps",
+     "s4": "4 steps",
+     "s5": "5 steps"
+    },
+    "items": [
+     {
+      "t": "979",
+      "g": "s1",
+      "e": {
+       "s2": "one-step-off-the-count",
+       "s3": "miscounts-the-steps",
+       "s4": "miscounts-the-steps",
+       "s5": "miscounts-the-steps"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "331",
+      "g": "s1",
+      "e": {
+       "s2": "one-step-off-the-count",
+       "s3": "miscounts-the-steps",
+       "s4": "miscounts-the-steps",
+       "s5": "miscounts-the-steps"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "609",
+      "g": "s1",
+      "e": {
+       "s2": "one-step-off-the-count",
+       "s3": "miscounts-the-steps",
+       "s4": "miscounts-the-steps",
+       "s5": "miscounts-the-steps"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "461",
+      "g": "s1",
+      "e": {
+       "s2": "one-step-off-the-count",
+       "s3": "miscounts-the-steps",
+       "s4": "miscounts-the-steps",
+       "s5": "miscounts-the-steps"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "669",
+      "g": "s1",
+      "e": {
+       "s2": "one-step-off-the-count",
+       "s3": "miscounts-the-steps",
+       "s4": "miscounts-the-steps",
+       "s5": "miscounts-the-steps"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "471",
+      "g": "s1",
+      "e": {
+       "s2": "one-step-off-the-count",
+       "s3": "miscounts-the-steps",
+       "s4": "miscounts-the-steps",
+       "s5": "miscounts-the-steps"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "689",
+      "g": "s1",
+      "e": {
+       "s2": "one-step-off-the-count",
+       "s3": "miscounts-the-steps",
+       "s4": "miscounts-the-steps",
+       "s5": "miscounts-the-steps"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "341",
+      "g": "s1",
+      "e": {
+       "s2": "one-step-off-the-count",
+       "s3": "miscounts-the-steps",
+       "s4": "miscounts-the-steps",
+       "s5": "miscounts-the-steps"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "608",
+      "g": "s2",
+      "e": {
+       "s1": "one-step-off-the-count",
+       "s3": "one-step-off-the-count",
+       "s4": "miscounts-the-steps",
+       "s5": "miscounts-the-steps"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "152",
+      "g": "s2",
+      "e": {
+       "s1": "one-step-off-the-count",
+       "s3": "one-step-off-the-count",
+       "s4": "miscounts-the-steps",
+       "s5": "miscounts-the-steps"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "768",
+      "g": "s2",
+      "e": {
+       "s1": "one-step-off-the-count",
+       "s3": "one-step-off-the-count",
+       "s4": "miscounts-the-steps",
+       "s5": "miscounts-the-steps"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "972",
+      "g": "s2",
+      "e": {
+       "s1": "one-step-off-the-count",
+       "s3": "one-step-off-the-count",
+       "s4": "miscounts-the-steps",
+       "s5": "miscounts-the-steps"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "488",
+      "g": "s2",
+      "e": {
+       "s1": "one-step-off-the-count",
+       "s3": "one-step-off-the-count",
+       "s4": "miscounts-the-steps",
+       "s5": "miscounts-the-steps"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "392",
+      "g": "s2",
+      "e": {
+       "s1": "one-step-off-the-count",
+       "s3": "one-step-off-the-count",
+       "s4": "miscounts-the-steps",
+       "s5": "miscounts-the-steps"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "58",
+      "g": "s2",
+      "e": {
+       "s1": "one-step-off-the-count",
+       "s3": "one-step-off-the-count",
+       "s4": "miscounts-the-steps",
+       "s5": "miscounts-the-steps"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "572",
+      "g": "s2",
+      "e": {
+       "s1": "one-step-off-the-count",
+       "s3": "one-step-off-the-count",
+       "s4": "miscounts-the-steps",
+       "s5": "miscounts-the-steps"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "127",
+      "g": "s3",
+      "e": {
+       "s1": "miscounts-the-steps",
+       "s2": "one-step-off-the-count",
+       "s4": "one-step-off-the-count",
+       "s5": "miscounts-the-steps"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "283",
+      "g": "s3",
+      "e": {
+       "s1": "miscounts-the-steps",
+       "s2": "one-step-off-the-count",
+       "s4": "one-step-off-the-count",
+       "s5": "miscounts-the-steps"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "447",
+      "g": "s3",
+      "e": {
+       "s1": "miscounts-the-steps",
+       "s2": "one-step-off-the-count",
+       "s4": "one-step-off-the-count",
+       "s5": "miscounts-the-steps"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "673",
+      "g": "s3",
+      "e": {
+       "s1": "miscounts-the-steps",
+       "s2": "one-step-off-the-count",
+       "s4": "one-step-off-the-count",
+       "s5": "miscounts-the-steps"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "797",
+      "g": "s3",
+      "e": {
+       "s1": "miscounts-the-steps",
+       "s2": "one-step-off-the-count",
+       "s4": "one-step-off-the-count",
+       "s5": "miscounts-the-steps"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "483",
+      "g": "s3",
+      "e": {
+       "s1": "miscounts-the-steps",
+       "s2": "one-step-off-the-count",
+       "s4": "one-step-off-the-count",
+       "s5": "miscounts-the-steps"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "197",
+      "g": "s3",
+      "e": {
+       "s1": "miscounts-the-steps",
+       "s2": "one-step-off-the-count",
+       "s4": "one-step-off-the-count",
+       "s5": "miscounts-the-steps"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "453",
+      "g": "s3",
+      "e": {
+       "s1": "miscounts-the-steps",
+       "s2": "one-step-off-the-count",
+       "s4": "one-step-off-the-count",
+       "s5": "miscounts-the-steps"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "366",
+      "g": "s4",
+      "e": {
+       "s1": "miscounts-the-steps",
+       "s2": "miscounts-the-steps",
+       "s3": "one-step-off-the-count",
+       "s5": "one-step-off-the-count"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "914",
+      "g": "s4",
+      "e": {
+       "s1": "miscounts-the-steps",
+       "s2": "miscounts-the-steps",
+       "s3": "one-step-off-the-count",
+       "s5": "one-step-off-the-count"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "706",
+      "g": "s4",
+      "e": {
+       "s1": "miscounts-the-steps",
+       "s2": "miscounts-the-steps",
+       "s3": "one-step-off-the-count",
+       "s5": "one-step-off-the-count"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "134",
+      "g": "s4",
+      "e": {
+       "s1": "miscounts-the-steps",
+       "s2": "miscounts-the-steps",
+       "s3": "one-step-off-the-count",
+       "s5": "one-step-off-the-count"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "406",
+      "g": "s4",
+      "e": {
+       "s1": "miscounts-the-steps",
+       "s2": "miscounts-the-steps",
+       "s3": "one-step-off-the-count",
+       "s5": "one-step-off-the-count"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "894",
+      "g": "s4",
+      "e": {
+       "s1": "miscounts-the-steps",
+       "s2": "miscounts-the-steps",
+       "s3": "one-step-off-the-count",
+       "s5": "one-step-off-the-count"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "416",
+      "g": "s4",
+      "e": {
+       "s1": "miscounts-the-steps",
+       "s2": "miscounts-the-steps",
+       "s3": "one-step-off-the-count",
+       "s5": "one-step-off-the-count"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "414",
+      "g": "s4",
+      "e": {
+       "s1": "miscounts-the-steps",
+       "s2": "miscounts-the-steps",
+       "s3": "one-step-off-the-count",
+       "s5": "one-step-off-the-count"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "235",
+      "g": "s5",
+      "e": {
+       "s1": "miscounts-the-steps",
+       "s2": "miscounts-the-steps",
+       "s3": "miscounts-the-steps",
+       "s4": "one-step-off-the-count"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "125",
+      "g": "s5",
+      "e": {
+       "s1": "miscounts-the-steps",
+       "s2": "miscounts-the-steps",
+       "s3": "miscounts-the-steps",
+       "s4": "one-step-off-the-count"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "815",
+      "g": "s5",
+      "e": {
+       "s1": "miscounts-the-steps",
+       "s2": "miscounts-the-steps",
+       "s3": "miscounts-the-steps",
+       "s4": "one-step-off-the-count"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "215",
+      "g": "s5",
+      "e": {
+       "s1": "miscounts-the-steps",
+       "s2": "miscounts-the-steps",
+       "s3": "miscounts-the-steps",
+       "s4": "one-step-off-the-count"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "935",
+      "g": "s5",
+      "e": {
+       "s1": "miscounts-the-steps",
+       "s2": "miscounts-the-steps",
+       "s3": "miscounts-the-steps",
+       "s4": "one-step-off-the-count"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "905",
+      "g": "s5",
+      "e": {
+       "s1": "miscounts-the-steps",
+       "s2": "miscounts-the-steps",
+       "s3": "miscounts-the-steps",
+       "s4": "one-step-off-the-count"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "405",
+      "g": "s5",
+      "e": {
+       "s1": "miscounts-the-steps",
+       "s2": "miscounts-the-steps",
+       "s3": "miscounts-the-steps",
+       "s4": "one-step-off-the-count"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "635",
+      "g": "s5",
+      "e": {
+       "s1": "miscounts-the-steps",
+       "s2": "miscounts-the-steps",
+       "s3": "miscounts-the-steps",
+       "s4": "one-step-off-the-count"
+      },
+      "w": "w39"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "long-numbers",
+   "can": "long",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "roundTo",
+   "params": {
+    "to": [
+     10
+    ],
+    "max": 9999
+   },
+   "items": 8
+  },
+  {
+   "id": "only-three-marks",
+   "can": "place",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "lo": 60,
+      "hi": 70,
+      "n": 63,
+      "m": 65,
+      "side": "left of",
+      "ten": 60
+     },
+     {
+      "lo": 110,
+      "hi": 120,
+      "n": 118,
+      "m": 115,
+      "side": "right of",
+      "ten": 120
+     },
+     {
+      "lo": 290,
+      "hi": 300,
+      "n": 297,
+      "m": 295,
+      "side": "right of",
+      "ten": 300
+     },
+     {
+      "lo": 340,
+      "hi": 350,
+      "n": 342,
+      "m": 345,
+      "side": "left of",
+      "ten": 340
+     },
+     {
+      "lo": 990,
+      "hi": 1000,
+      "n": 996,
+      "m": 995,
+      "side": "right of",
+      "ten": 1000
+     }
+    ]
+   },
+   "materials": "paper, a pencil, a ruler",
+   "setup": "draw a line about 8 inches long | write only {lo} at the left end and {hi} at the right end, make a mark in the middle | write {n} on a slip",
+   "ask": "ask: where does {n} go? put your finger there | then: how do you know which side of the middle it is on? | which ten is nearer? | check: draw the nine small marks and count | answer: the middle is {m}; {n} goes {side} it, so {ten} is nearer | then your child writes a number for you to place",
+   "watch": [
+    {
+     "see": "puts it on the right side of the middle and says why",
+     "means": "may see the number as a place, not only as digits",
+     "next": "ask: and where would a number go for which it is hard to say?"
+    },
+    {
+     "see": "goes by the ones digit and does not look at the line",
+     "means": "right too, and quick",
+     "next": "ask: why does the ones digit tell you the side?"
+    },
+    {
+     "see": "puts it on the wrong side",
+     "means": "may not have found the number in the middle",
+     "next": "ask first: which number is in the middle?"
+    },
+    {
+     "see": "puts it close, but not exactly",
+     "means": "fine; the side of the middle is what counts",
+     "next": "draw the small marks together"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "ten-numbers-with-one-name",
+   "can": "back",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": 80,
+      "s": 14,
+      "a": 75,
+      "b": 84,
+      "ans": "77"
+     },
+     {
+      "r": 130,
+      "s": 5,
+      "a": 125,
+      "b": 134,
+      "ans": "131"
+     },
+     {
+      "r": 60,
+      "s": 9,
+      "a": 55,
+      "b": 64,
+      "ans": "63"
+     },
+     {
+      "r": 200,
+      "s": 19,
+      "a": 195,
+      "b": 204,
+      "ans": "199"
+     },
+     {
+      "r": 40,
+      "s": 8,
+      "a": 35,
+      "b": 44,
+      "ans": "35 or 44: this clue leaves two; add that the number is odd, and only 35 is left"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say: I have a secret whole number. To the nearest ten it is {r}. Its digits add up to {s}",
+   "ask": "ask: which number can it be? how did you find out? | a way that always works: write all ten numbers that round to {r}, from {a} to {b}, then add the digits of each | answer: {ans} | then your child hides a number for you: say the ten, then one more clue",
+   "watch": [
+    {
+     "see": "looks only at numbers that begin with the same digit",
+     "means": "may forget the five numbers below the ten",
+     "next": "ask: which numbers below {r} are still nearer to it?"
+    },
+    {
+     "see": "writes the ten numbers in order",
+     "means": "may see that one round number stands for ten real ones",
+     "next": "ask: could I give a clue that leaves only one?"
+    },
+    {
+     "see": "leaves out {a}",
+     "means": "it lies in the middle; people agreed to go up from there",
+     "next": "say: {a} is as far from the ten below; the agreement sends it up"
+    },
+    {
+     "see": "finds the answer by trying",
+     "means": "right too",
+     "next": "ask: how can you be sure that there is no other one?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "numbers that end in 5, one by one; all that round to 50; is it enough money": "rounding-nearest-ten-3rd",
+  "hundreds": "rounding-to-nearest-hundred"
+ },
+ "sources": [
+  "https://tasks.illustrativemathematics.org/content-standards/tasks/1807",
+  "https://www.ncetm.org.uk/media/plwiuq5p/pska-num-q7.pdf",
+  "https://doe.virginia.gov/home/showpublisheddocument/30476/638046499570600000 (summary only)"
+ ],
+ "lines": {
+  "near.n270": "Which number is nearest to 270?",
+  "near.n270.why": "267 is 3 steps away; 279 is 9 and 278 is 8",
+  "near.n40": "Which number is nearest to 40?",
+  "near.n40.why": "39 is 1 step away; 49 is 9 and 35 is 5",
+  "near.n130": "Which number is nearest to 130?",
+  "near.n130.why": "131 is 1 step away; 125 is 5 and 126 is 4",
+  "near.n600": "Which number is nearest to 600?",
+  "near.n600.why": "598 is 2 steps away; 603 is 3 and 609 is 9",
+  "near.n80": "Which number is nearest to 80?",
+  "near.n80.why": "76 is 4 steps away; 86 is 6 and 72 is 8",
+  "near.n350": "Which number is nearest to 350?",
+  "near.n350.why": "351 is 1 step away; 342 is 8 and 347 is 3",
+  "near.n200": "Which number is nearest to 200?",
+  "near.n200.why": "198 is 2 steps away; 203 is 3 and 209 is 9",
+  "near.n90": "Which number is nearest to 90?",
+  "near.n90.why": "88 is 2 steps away; 96 is 6 and 85 is 5",
+  "near.n410": "Which number is nearest to 410?",
+  "near.n410.why": "412 is 2 steps away; 406 is 4 and 402 is 8",
+  "near.n160": "Which number is nearest to 160?",
+  "near.n160.why": "156 is 4 steps away; 166 is 6 and 169 is 9",
+  "near.n520": "Which number is nearest to 520?",
+  "near.n520.why": "518 is 2 steps away; 527 is 7 and 513 is 7",
+  "near.n70": "Which number is nearest to 70?",
+  "near.n70.why": "74 is 4 steps away; 65 is 5 and 61 is 9",
+  "near.n780": "Which number is nearest to 780?",
+  "near.n780.why": "778 is 2 steps away; 784 is 4 and 789 is 9",
+  "near.n300": "Which number is nearest to 300?",
+  "near.n300.why": "299 is 1 step away; 305 is 5 and 295 is 5",
+  "near.n240": "Which number is nearest to 240?",
+  "near.n240.why": "242 is 2 steps away; 236 is 4 and 231 is 9",
+  "near.n630": "Which number is nearest to 630?",
+  "near.n630.why": "628 is 2 steps away; 635 is 5 and 639 is 9",
+  "near.n110": "Which number is nearest to 110?",
+  "near.n110.why": "108 is 2 steps away; 117 is 7 and 102 is 8",
+  "near.n860": "Which number is nearest to 860?",
+  "near.n860.why": "862 is 2 steps away; 851 is 9 and 853 is 7",
+  "near.n450": "Which number is nearest to 450?",
+  "near.n450.why": "448 is 2 steps away; 458 is 8 and 459 is 9",
+  "near.n60": "Which number is nearest to 60?",
+  "near.n60.why": "56 is 4 steps away; 67 is 7 and 55 is 5",
+  "near.n390": "Which number is nearest to 390?",
+  "near.n390.why": "393 is 3 steps away; 385 is 5 and 383 is 7",
+  "near.n720": "Which number is nearest to 720?",
+  "near.n720.why": "716 is 4 steps away; 726 is 6 and 729 is 9",
+  "near.n150": "Which number is nearest to 150?",
+  "near.n150.why": "147 is 3 steps away; 154 is 4 and 144 is 6",
+  "near.n940": "Which number is nearest to 940?",
+  "near.n940.why": "943 is 3 steps away; 931 is 9 and 936 is 4",
+  "near.n30": "Which number is nearest to 30?",
+  "near.n30.why": "29 is 1 step away; 37 is 7 and 39 is 9",
+  "near.n580": "Which number is nearest to 580?",
+  "near.n580.why": "577 is 3 steps away; 586 is 6 and 574 is 6",
+  "near.n210": "Which number is nearest to 210?",
+  "near.n210.why": "214 is 4 steps away; 202 is 8 and 201 is 9",
+  "near.n670": "Which number is nearest to 670?",
+  "near.n670.why": "667 is 3 steps away; 675 is 5 and 679 is 9",
+  "near.n400": "Which number is nearest to 400?",
+  "near.n400.why": "396 is 4 steps away; 406 is 6 and 395 is 5",
+  "near.n830": "Which number is nearest to 830?",
+  "near.n830.why": "833 is 3 steps away; 823 is 7 and 821 is 9",
+  "near.n50": "Which number is nearest to 50?",
+  "near.n50.why": "49 is 1 step away; 57 is 7 and 59 is 9",
+  "near.n190": "Which number is nearest to 190?",
+  "near.n190.why": "189 is 1 step away; 198 is 8 and 183 is 7",
+  "near.n760": "Which number is nearest to 760?",
+  "near.n760.why": "764 is 4 steps away; 752 is 8 and 754 is 6",
+  "near.n340": "Which number is nearest to 340?",
+  "near.n340.why": "339 is 1 step away; 349 is 9 and 348 is 8",
+  "near.n900": "Which number is nearest to 900?",
+  "near.n900.why": "898 is 2 steps away; 907 is 7 and 896 is 4",
+  "near.n120": "Which number is nearest to 120?",
+  "near.n120.why": "121 is 1 step away; 112 is 8 and 118 is 2",
+  "far": "How many steps is it from this number to the nearest ten?",
+  "far.s1": "count to the ten below and to the ten above; the shorter way has 1 steps",
+  "far.s2": "count to the ten below and to the ten above; the shorter way has 2 steps",
+  "far.s3": "count to the ten below and to the ten above; the shorter way has 3 steps",
+  "far.s4": "count to the ten below and to the ten above; the shorter way has 4 steps",
+  "far.s5": "count to the ten below and to the ten above; the shorter way has 5 steps",
+  "far.w0": "979 is 9 from 970 and 1 from 980, so 980 is nearer",
+  "far.w1": "331 is 1 from 330 and 9 from 340, so 330 is nearer",
+  "far.w2": "609 is 9 from 600 and 1 from 610, so 610 is nearer",
+  "far.w3": "461 is 1 from 460 and 9 from 470, so 460 is nearer",
+  "far.w4": "669 is 9 from 660 and 1 from 670, so 670 is nearer",
+  "far.w5": "471 is 1 from 470 and 9 from 480, so 470 is nearer",
+  "far.w6": "689 is 9 from 680 and 1 from 690, so 690 is nearer",
+  "far.w7": "341 is 1 from 340 and 9 from 350, so 340 is nearer",
+  "far.w8": "608 is 8 from 600 and 2 from 610, so 610 is nearer",
+  "far.w9": "152 is 2 from 150 and 8 from 160, so 150 is nearer",
+  "far.w10": "768 is 8 from 760 and 2 from 770, so 770 is nearer",
+  "far.w11": "972 is 2 from 970 and 8 from 980, so 970 is nearer",
+  "far.w12": "488 is 8 from 480 and 2 from 490, so 490 is nearer",
+  "far.w13": "392 is 2 from 390 and 8 from 400, so 390 is nearer",
+  "far.w14": "58 is 8 from 50 and 2 from 60, so 60 is nearer",
+  "far.w15": "572 is 2 from 570 and 8 from 580, so 570 is nearer",
+  "far.w16": "127 is 7 from 120 and 3 from 130, so 130 is nearer",
+  "far.w17": "283 is 3 from 280 and 7 from 290, so 280 is nearer",
+  "far.w18": "447 is 7 from 440 and 3 from 450, so 450 is nearer",
+  "far.w19": "673 is 3 from 670 and 7 from 680, so 670 is nearer",
+  "far.w20": "797 is 7 from 790 and 3 from 800, so 800 is nearer",
+  "far.w21": "483 is 3 from 480 and 7 from 490, so 480 is nearer",
+  "far.w22": "197 is 7 from 190 and 3 from 200, so 200 is nearer",
+  "far.w23": "453 is 3 from 450 and 7 from 460, so 450 is nearer",
+  "far.w24": "366 is 6 from 360 and 4 from 370, so 370 is nearer",
+  "far.w25": "914 is 4 from 910 and 6 from 920, so 910 is nearer",
+  "far.w26": "706 is 6 from 700 and 4 from 710, so 710 is nearer",
+  "far.w27": "134 is 4 from 130 and 6 from 140, so 130 is nearer",
+  "far.w28": "406 is 6 from 400 and 4 from 410, so 410 is nearer",
+  "far.w29": "894 is 4 from 890 and 6 from 900, so 890 is nearer",
+  "far.w30": "416 is 6 from 410 and 4 from 420, so 420 is nearer",
+  "far.w31": "414 is 4 from 410 and 6 from 420, so 410 is nearer",
+  "far.w32": "235 is 5 from 230 and 5 from 240; right in the middle",
+  "far.w33": "125 is 5 from 120 and 5 from 130; right in the middle",
+  "far.w34": "815 is 5 from 810 and 5 from 820; right in the middle",
+  "far.w35": "215 is 5 from 210 and 5 from 220; right in the middle",
+  "far.w36": "935 is 5 from 930 and 5 from 940; right in the middle",
+  "far.w37": "905 is 5 from 900 and 5 from 910; right in the middle",
+  "far.w38": "405 is 5 from 400 and 5 from 410; right in the middle",
+  "far.w39": "635 is 5 from 630 and 5 from 640; right in the middle"
+ }
+}

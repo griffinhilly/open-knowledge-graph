@@ -26,59 +26,82 @@ status: validated
 # Measuring Volume and Weight Accurately
 
 ## Core Idea
-Cooking requires precise measurements using cups, tablespoons, teaspoons, or grams depending on the ingredient type. Volume measurements (cups) work differently for liquids than for dry ingredients—dry ingredients should be leveled off, not packed. Weight measurements (grams) are most accurate and don't vary based on how tightly you pack ingredients.
+A recipe tells you how much of each thing you need. With cups and spoons you can measure how much room it takes: that is volume. With a scale you can measure how heavy it is, in grams: that is weight. A cup of flour can be loose or packed, so it does not always hold the same amount, but grams stay the same. Things that pour go into a clear cup with lines, and dry things go into a cup that you level.
 
 ## How It's Best Learned
-Measure the same flour using the dip-and-level method versus the spoon-and-level method to see how much variation occurs. Practice measuring various ingredients and comparing results. Use a kitchen scale to convert volume measurements to weights.
+1. Set a kitchen scale on a flat table, put a measuring cup on it and press zero.
+2. Fill the cup with rolled oats by spoon, level it and write down the grams. Do it three times.
+3. Now scoop and tap the cup. What does it weigh?
+4. Do the same with dry rice. Which one changes more?
+5. Weigh a cup of water: about 227 grams. Is it more than the oats?
+6. Write one recipe in grams, with a chart.
+
+Use oats, rice or powdered sugar for practice, not flour: raw flour can carry germs, and flour dust gets into eyes and noses. If you do handle flour, taste nothing and wash your hands. With a food allergy, choose another food. Wipe up spilled grains and water, which are slippery. Rice is a choking risk for a child under 3 or one who mouths things. A scale with a button battery must have its cover screwed shut. If a button battery is swallowed, or maybe swallowed, go to the emergency room at once.
+
+If you are stuck, ask whether the recipe wants room (cups) or weight (grams).
 
 ## Common Misconceptions
-- A cup of flour weighs the same as a cup of sugar (flour is less dense; a cup of all-purpose flour is about 120g while sugar is about 200g). - You should pack flour down to fit more in the cup (this creates too dense a mixture). - Liquid and dry measuring cups are interchangeable (dry cups have a rim for leveling, liquid cups have a spout).
+- "One cup of anything weighs the same." A cup of flour is about 120 grams, and a cup of sugar about 198.
+- "Press flour down to fill the cup." Then there is too much in it, and the cake gets heavy. Only brown sugar is often packed, and the recipe says so.
+- "One kind of cup does for all." Clear cups with lines are for things that pour. Cups you can level are for dry things.
+- "The scale shows how much food is there." It does only if you took off the bowl with the zero button.
+- "An ounce is always the same." Fluid ounces are volume, and ounces are weight.
 
 ## Questions
 
 ```yaml
-- question: "A recipe calls for 2 cups of all-purpose flour. Baker A dips the measuring cup into the flour bag and packs it down; Baker B spoons flour gently into the cup and levels it off. Which statement is correct?"
+- question: "One baker presses flour into the cup. Another spoons it in loosely and levels it. Both use one cup. What is true?"
   type: multiple-choice
   options:
-    - "Both methods produce the same amount because a cup is a standardized unit of volume"
-    - "The packing method can produce significantly more flour by weight, potentially making the baked product too dense"
-    - "The spooning method gives more flour because you fill the cup more carefully and completely"
-    - "Only the weight matters, so the method of filling the cup is irrelevant"
+    - "Both have the same weight, because one cup is always one cup"
+    - "The pressed cup holds more flour than the loose one does"
+    - "The loose cup holds more flour, since it was filled with more care"
+    - "Nobody can find out, because flour cannot be put on a scale"
   answer: 1
-  explanation: "This is the core problem with volume measurements for dry ingredients: the same volume can hold very different masses depending on how the ingredient is packed. Dipping and packing can produce 150–160g of flour versus 120g from the spoon-and-level method — a 25–33% difference. This is enough to make a cake dense and gummy instead of light. 'A cup is a cup' is true for volume, but volume doesn't equal mass when density varies."
+  explanation: "Pressed flour has less air in it. A loose cup is about 120 grams, and a pressed one can be 150 or more. That can make a cake heavy and dry."
 
-- question: "Why do professional bakers prefer to measure ingredients by weight rather than by volume?"
+- question: "Why do many bakers weigh flour instead of using cups?"
   type: multiple-choice
   options:
-    - "Scales are expensive, so using them signals professional equipment and skill"
-    - "Weight measurements eliminate variation caused by differences in ingredient density and packing"
-    - "Volume measurements cannot be used accurately for liquid ingredients"
-    - "Weight is the official measurement system required in commercial kitchens by law"
+    - "Because a scale is quicker to wash than any cup or spoon"
+    - "Because grams stay the same for loose and for packed flour"
+    - "Because cups are allowed only for milk, water and other liquids"
+    - "Because flour gets lighter when it stands on a scale for a while"
   answer: 1
-  explanation: "Weight is unambiguous and reproducible: 240g of flour is 240g every time, regardless of how settled or airy the flour is. Volume measurements depend on density, which varies by ingredient and packing method. For baking — where precise ratios of flour, fat, and leavening determine whether a chemical reaction works — that reproducibility is essential. This is why 'use a scale' is universal advice in serious baking."
+  explanation: "240 grams are 240 grams, however the flour lies. Two cups can hold more or less."
 
-- question: "A cup of all-purpose flour and a cup of granulated sugar weigh the same amount."
+- question: "A cup of flour and a cup of sugar weigh the same."
   type: true-false
   answer: false
-  explanation: "They have very different densities. A cup of all-purpose flour weighs about 120g, while a cup of granulated sugar weighs about 200g — nearly 70% more by weight. This is because sugar crystals pack more tightly than flour particles. This misconception — that equal volumes imply equal weights — is one reason why substituting by volume across different ingredients produces unpredictable results."
+  explanation: "A cup of flour is about 120 grams, and a cup of white sugar about 198. There is more air between the flour bits. So do not swap cups of one for cups of the other."
 
-- question: "For most watery liquids like milk or broth, measuring by volume is accurate enough because their density is close to that of water."
+- question: "You can measure water or milk well with a clear cup that has lines."
   type: true-false
   answer: true
-  explanation: "Water is defined such that 1 milliliter equals 1 gram, and most watery liquids (milk, broth, vinegar, juice) are dense enough to water that the approximation holds well for cooking purposes. This is why liquid measuring cups — with a spout and fill lines read at eye level — are reliable for liquids, even though they would be inappropriate for dry ingredients where density variation matters."
+  explanation: "Liquids have no air gaps and cannot be packed, so the same line is the same amount each time. Set the cup on a flat table and read it at eye level."
 
-- question: "Explain why '2 cups of flour' is a less precise instruction than '240 grams of flour,' and when does this difference matter most?"
+- question: "Why is 240 grams of flour clearer than 2 cups of flour? When does it matter?"
   type: short-answer
-  answer: "Two cups of flour depends on how the flour is packed — dipping can add 30–40% more flour than the spoon-and-level method. '240 grams' gives the same result every time, regardless of packing. This difference matters most in baking, where flour, fat, and leavening must be in precise ratios for the chemical reaction of rising to work correctly. In cooking — soups, sauces, stir-fries — small variations rarely affect the outcome, so volume measurements are usually sufficient."
-  explanation: "The underlying concept is density: volume × density = mass, and density varies by ingredient and packing method. Weight measurements bypass the density problem entirely. Knowing which context requires which level of precision — baking versus cooking — is itself a practical skill that improves results. This is why professional bakers use scales and home cooks often get away with cups."
+  answer: "Two cups can hold more or less, because flour can be loose or packed. 240 grams is always the same. It matters most in baking."
+  explanation: "One pressed cup can hold 150 grams instead of 120, which is a quarter more. In a cake you notice it, but in a soup a little more or less hardly matters."
 ```
 
 ## Explainer
 
-You already know how to convert between units — cups to tablespoons, ounces to grams — and you're familiar with standard measurement tools from your study of customary and metric units. The next question is: why does measurement precision matter in cooking, and which method gives the most reproducible results? The answer hinges on **density** — the same volume holds very different masses depending on what's inside, and most cooking failures trace directly to this variation.
+There are two ways to say how much. Volume is the room a thing takes. Weight is how heavy it is.
 
-Consider flour as the clearest example. If you dip a measuring cup directly into the bag and press down, you can easily fit 150–160g into the cup by compacting the flour. If you spoon flour gently into the cup and level it off with a straight edge, you get closer to 120g. If you use a kitchen scale and weigh out exactly 120g, you get the same result every time regardless of how settled or airy the flour happens to be. That 30–40g difference — roughly 25–33% — is enough to make a cake dense and gummy instead of light and tender. This is why professional bakers almost universally use **weight measurements** rather than volume measurements: weight is unambiguous and reproducible.
+Fill the same cup with different things. Rolled oats are about 89 grams, flour 120, sugar 198, water 227 and honey 336. The room is the same, but the weight is not.
 
-For liquids, volume and weight happen to agree well because water is defined so that 1 milliliter equals 1 gram, and most watery liquids (milk, broth, vinegar) are close enough to water density that the approximation holds. **Liquid measuring cups** — designed with a spout and fill lines you read at eye level — are reliable and appropriate for measuring water, milk, or oil by volume. But **dry measuring cups**, designed so you can level off the top with a straight edge, are meant for solid or powdery ingredients where you control the fill method. They are not interchangeable tools because they serve different measurement strategies.
+Even one thing can differ. Flour spooned in loosely is about 120 grams a cup. Pressed down, it can be 150, which is a quarter more. The pressed flour has less air in it. So a cake can turn out dry and heavy, though you took two cups both times.
 
-The underlying principle connects to your prerequisite knowledge: the conversion between volume and weight is **density**, and density varies by ingredient. When a recipe says "2 cups of flour," it implicitly assumes a standard packing density. Substituting by weight (240g for 2 cups of all-purpose flour) bypasses the ambiguity entirely. For baking — where flour, leavening agents, and fats must be in precise ratios for the chemistry of rising to work — use a scale. For cooking (soups, sauces, stir-fries), where you're not depending on a chemical reaction, volume measurements are usually sufficient. Knowing which context demands which level of precision is itself a practical skill that improves your results.
+That is why bakers like to weigh. 240 grams are 240 grams.
+
+A scale has a zero button. Put the bowl on, press zero, and the scale counts only what you add. For the next thing, press zero again.
+
+Liquids cannot be packed, so a clear cup with lines works well. Set it on a flat table and bend down until your eye is level with the line. Oil is lighter than water: a cup is about 198 grams.
+
+For dry things, use a cup or spoon that you fill and level with a straight edge.
+
+When does it matter? It matters much in a cake and little in a soup.
+
+Raw flour can carry germs. Taste no dough or batter, and wash your hands after.

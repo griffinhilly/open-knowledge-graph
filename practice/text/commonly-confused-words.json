@@ -1,0 +1,118 @@
+{
+ "title": "Words that are easy to mix up",
+ "intro": "Your child is learning to choose between words that sound or look alike, such as there, their and they're, by saying the long form or asking what the word does.",
+ "errors": {
+  "long-form-missed": {
+   "means": "The words sound the same, so your child may not see that \"they are\" is meant.",
+   "next": "Ask, \"Say 'they are' in that place. Does it work?\""
+  },
+  "long-form-that-does-not-fit": {
+   "means": "Your child may go by the sound, for all three sound the same.",
+   "next": "Ask, \"Say 'they are' in that place. Does it work?\""
+  },
+  "place-or-owner": {
+   "means": "\"There\" and \"their\" sound the same.",
+   "next": "Ask, \"Whose is it?\" If there is an answer, it is \"their\". The word \"here\" is inside \"there\", and both tell a place."
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups are not clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may know the pair, but not yet which is which.",
+   "next": "Say both in a sentence and ask what changes."
+  }
+ },
+ "tasks": {
+  "there-their-they-are": {
+   "title": "There, their, they're",
+   "about": "This checks whether your child can choose there, their or they're by its job."
+  },
+  "which-of-the-two": {
+   "title": "Which of the two?",
+   "about": "This checks whether your child can choose between two look-alike words by the sense."
+  },
+  "make-a-trick": {
+   "title": "Invent a memory trick",
+   "materials": "Paper and thick pencils.",
+   "setup": "Write this large: {a}",
+   "say": "Say, \"Many people mix these up. Invent a trick that nobody forgets: a picture in the letters, a rhyme or a silly line.\" If your child is stuck, here is one: {e}. Your child draws it. The next day your child asks you. You write each word in a sentence, and your child checks with the trick. Ask, \"Does the trick tell the meaning, or only that they differ?\"",
+   "watch": [
+    {
+     "see": "Makes a picture that shows only one of the two.",
+     "means": "One is enough. The other is what is left.",
+     "next": "Ask, \"And how do you know which one it is?\""
+    },
+    {
+     "see": "Likes your trick better.",
+     "means": "That is fine.",
+     "next": "Let your child draw it in another way."
+    },
+    {
+     "see": "Makes a trick that works the wrong way round.",
+     "means": "That happens to all of us.",
+     "next": "Test it on three sentences."
+    },
+    {
+     "see": "Has a trick for another pair.",
+     "means": "Your child may know which ones are hard.",
+     "next": "Make that one too."
+    }
+   ]
+  },
+  "what-the-checker-missed": {
+   "title": "What the checker missed",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this just as it stands: {x}",
+   "say": "Say, \"The spell-checker found nothing, since each word is a real word. There are {n} mistakes.\" Your child finds them and says which test helped with each one: say the long form, or ask what the word does. The answer: {a} Then your child writes a text like this for you and keeps a list of the answers secret.",
+   "watch": [
+    {
+     "see": "Finds those with a mark first.",
+     "means": "The long form is a quick test.",
+     "next": "Say, \"Now find the ones without a mark.\""
+    },
+    {
+     "see": "Changes a word that was right.",
+     "means": "Your child may be seeing traps everywhere.",
+     "next": "Ask, \"What made you change it?\""
+    },
+    {
+     "see": "Reads over one.",
+     "means": "The ear is content, for the words sound alike.",
+     "next": "Read that line with the long form."
+    },
+    {
+     "see": "Looks through a text of their own after that.",
+     "means": "Your child may see what the test is for.",
+     "next": "Look for one pair at a time."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "there": "Which one goes into the gap? Tap one. Then tap the check mark.",
+  "there.h": "It points to a place. Or it says that something is or was. Think of \"there is\", \"there are\" and \"there was\".",
+  "there.r": "It tells whose. Something belongs to them.",
+  "there.a": "The words \"they are\" fit into the gap.",
+  "pair": "Which one goes into the gap? Tap one. Then tap the check mark.",
+  "pair.why": "Only this one gives the sentence sense.",
+  "pair.its": "\"Its\" shows an owner. \"It is\" does not fit here.",
+  "pair.itis": "\"It is\" fits here, so write \"it's\".",
+  "pair.ithas": "\"It has\" fits here, so write \"it's\".",
+  "pair.your": "It tells whose. \"You are\" does not fit here.",
+  "pair.youare": "\"You are\" fits here, so write \"you're\".",
+  "pair.then": "\"Then\" tells when, or what comes next.",
+  "pair.than": "\"Than\" compares two.",
+  "pair.lose": "\"Lose\" is what you do when something gets lost or the others win.",
+  "pair.loose": "\"Loose\" means not tight, or free.",
+  "pair.affect": "Here somebody or something does it. \"Affect\" means to change or to touch.",
+  "pair.effect": "Here it is a thing. The \"effect\" is what comes of something.",
+  "pair.accept": "\"Accept\" means to take or to say yes.",
+  "pair.except": "\"Except\" means \"but not\".",
+  "pair.whose": "It asks or tells who the owner is. \"Who is\" does not fit here.",
+  "pair.whois": "\"Who is\" fits here, so write \"who's\".",
+  "pair.whohas": "\"Who has\" fits here, so write \"who's\".",
+  "pair.quiet": "\"Quiet\" means with little noise.",
+  "pair.quite": "\"Quite\" means rather, or fully."
+ }
+}

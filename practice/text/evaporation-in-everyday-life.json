@@ -1,0 +1,161 @@
+{
+ "title": "How things dry",
+ "intro": "Your child is learning that water leaves wet things and goes into the air as a gas nobody can see. This is called evaporation, and it happens without boiling.",
+ "errors": {
+  "water-is-gone": {
+   "means": "Your child may think the water stopped existing, since what cannot be seen seems to be nowhere.",
+   "next": "Hold a cold cup in a warm room. Ask, \"Where do the drops on the outside come from?\""
+  },
+  "must-boil": {
+   "means": "Your child may think water must be hot or boiling to become a gas, since steam over a pot is the best-known case.",
+   "next": "Ask, \"Did the wet floor boil?\""
+  },
+  "sun-does-it-all": {
+   "means": "Your child may be giving the sun as the only cause, since puddles do dry fastest in the sun.",
+   "next": "Ask, \"How does hair dry at night?\""
+  },
+  "soaked-in-only": {
+   "means": "Your child may say that it soaked in or ran away, which is often a part of the truth for soil or cloth.",
+   "next": "Ask, \"And from a plastic plate?\""
+  },
+  "goes-by-amount": {
+   "means": "Your child may be looking only at how much water there is. More water does take longer when all else is the same.",
+   "next": "Ask, \"How much of it touches the air?\""
+  },
+  "wrong-way-round": {
+   "means": "Your child may think a change works the other way. It may also be a guess.",
+   "next": "Try it with two wet spots on a plate."
+  },
+  "everything-leaves": {
+   "means": "Your child may think what was in the water leaves with it, since the whole drop seems to go.",
+   "next": "Let a drop of salty water dry and look closely."
+  },
+  "wrong-group": {
+   "means": "It may be a guess, or the groups may be new to your child.",
+   "next": "Read the reason together, then ask for one more thing that belongs in that group."
+  }
+ },
+ "tasks": {
+  "faster-or-slower": {
+   "title": "Faster or slower?",
+   "about": "This checks whether your child can say what a change does to drying."
+  },
+  "where-is-the-water": {
+   "title": "Where is the water?",
+   "about": "This checks whether your child can explain drying without boiling, vanishing or a thirsty sun."
+  },
+  "the-fastest-way-to-dry-it": {
+   "title": "The fastest way to dry it",
+   "materials": "{thing}, a bowl of cool water, a clock, a piece of cardboard, and paper and pencil.",
+   "setup": "Both are dipped in the same water and wrung the same way. One is only laid down in a heap: that is the one to beat. The rule of the game is this: {rule}.",
+   "say": "Your child plans first and writes what will be done and why it should help. Start the clock, and feel both every fifteen minutes. Ask, \"Which of your steps helped most? How could we find out?\" Some good ideas: {idea}. To find out, change only one step the next time. Ask, \"Where is the water now?\"",
+   "watch": [
+    {
+     "see": "Wants to heat it with a hair dryer or on a heater.",
+     "means": "Your child knows that warmth helps.",
+     "next": "Say, \"Those are off limits: cloth on a heater can catch fire, and cords and wet hands do not go together.\" Ask, \"What else helps?\""
+    },
+    {
+     "see": "Changes one thing at a time.",
+     "means": "Your child is thinking like a scientist.",
+     "next": "Ask, \"What would you test next?\""
+    },
+    {
+     "see": "Says the water is gone.",
+     "means": "Your child may mean that it cannot be seen.",
+     "next": "Ask, \"If it is in the air, how could we get some back?\" A very cold cup shows it."
+    }
+   ],
+   "safety": "Put nothing on heaters, stoves or lamps. Use no hair dryer and no electric fan: wet hands and cords do not go together. Hang things on a chair or rack, with no loose cord. Use plastic, not glass. Wipe up spills at once, because wet floors are slippery. Empty every cup and bowl after. Never leave water standing where a small child can reach it: a small child can drown even in a little water."
+  },
+  "cool-spot": {
+   "title": "The cool spot",
+   "materials": "Water that has stood in the room for an hour, so that it is no colder than the room, a paper towel and a piece of cardboard.",
+   "setup": "First both of you check that the water is not cold: dip a finger. Then {do}.",
+   "say": "Ask first, \"Will you feel a difference?\" Usual result: {r}. Ask, \"The water was as warm as the room, so who took the warmth?\" Answer: the water that left as a gas took it along. Ask, \"{use}\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Says the water was cold.",
+     "means": "This is the first thing most people think.",
+     "next": "Let the water stand longer and feel it again. Then try the wet spot without wind and with wind."
+    },
+    {
+     "see": "Links it to sweat.",
+     "means": "Your child is using the idea on the body.",
+     "next": "Ask, \"Why does sweat cool less on a damp day?\""
+    },
+    {
+     "see": "Feels no difference.",
+     "means": "The air may be damp or still.",
+     "next": "Fan harder, or try in another room."
+    }
+   ],
+   "safety": "Stop when your child feels cold. Wipe up drips, which are slippery."
+  },
+  "two-cups-for-a-week": {
+   "title": "Two cups for a week",
+   "materials": "{a}, {b}, half a cup of water for each, tape and a pencil (or a marker for the outside) and a calendar.",
+   "setup": "Fill both to the same height or with the same half cup. Mark the water line on the outside with tape. Stand them side by side, high up where nobody bumps into them.",
+   "say": "Ask first, \"Where will the lines be in a week?\" Each day at the same time your child marks the line and writes the date. Usual result: {r}. Ask, \"{q}\" Ask, \"On which days did it sink most? What was the weather like?\"",
+   "watch": [
+    {
+     "see": "Marks the guess before looking.",
+     "means": "Your child is learning to bet first and look after.",
+     "next": "Ask, \"How sure are you, from one to five?\""
+    },
+    {
+     "see": "Says somebody drank it.",
+     "means": "It is a sensible guess until it is ruled out.",
+     "next": "Ask, \"How could we make sure that nobody did?\""
+    },
+    {
+     "see": "There is hardly any change.",
+     "means": "The room is cool or damp.",
+     "next": "Move both cups to a warmer, airy spot and go on."
+    }
+   ],
+   "safety": "You put on the plastic wrap and throw it away after. It never goes over a face. Nobody drinks from the cups, and you keep them from small children and pets. Use plastic, not glass. Wipe up spills at once, because wet floors are slippery. Empty every cup and bowl after. Never leave water standing where a small child can reach it: a small child can drown even in a little water.",
+   "values": {
+    "the open one sinks day by day; the covered one hardly changes, and drops hang under its lid": "the open one sinks day by day, while the covered one hardly changes and drops hang under its lid",
+    "both sink; when they are dry, only the salty one has a white crust": "both sink, and when they are dry only the salty one has a white crust",
+    "both lost water only from the top. what is different about their tops?": "Both lost water only from the top. What is different about their tops?"
+   }
+  }
+ },
+ "lines": {
+  "dry": "This is done to something wet. Will it dry faster, slower or just the same? Tap one. Then tap the check mark.",
+  "dry.fast": "Warmth, wind, dry air and more open surface all speed drying up.",
+  "dry.slow": "Cold, still or damp air and a small open surface slow drying down.",
+  "dry.same": "This changes nothing that drying depends on.",
+  "dry.r1": "More of the wet part touches the air.",
+  "dry.r2": "Moving air carries the damp air away and brings drier air.",
+  "dry.r3": "Warmer water lets go of more bits each minute.",
+  "dry.r4": "Dry air can take up a lot more water.",
+  "dry.r5": "Less of the wet part touches the air.",
+  "dry.r6": "The damp air stays put over the wet place, so less can leave.",
+  "dry.r7": "The air there already has much water in it.",
+  "dry.r8": "In the cold fewer bits leave each minute.",
+  "evap.night": "What does this show? Tap one. Then tap the check mark.",
+  "evap.night.why": "Sunshine only speeds drying up. It goes on in the dark too.",
+  "evap.plate": "Where is the water? Tap one. Then tap the check mark.",
+  "evap.plate.why": "Plastic soaks up nothing. The water is in the air, spread out so finely that nobody can see it.",
+  "evap.juice": "Why is the spot sticky? Tap one. Then tap the check mark.",
+  "evap.juice.why": "Only the water becomes a gas. What was dissolved in it stays.",
+  "evap.lid": "Why does the lid matter? Tap one. Then tap the check mark.",
+  "evap.lid.why": "Water still leaves the surface. But it stays under the lid and turns back into drops.",
+  "evap.pool": "Why do you feel cold? Tap one. Then tap the check mark.",
+  "evap.pool.why": "The water that leaves takes warmth along. Sweat cools you in the same way.",
+  "evap.same": "Which one is empty first? Tap one. Then tap the check mark.",
+  "evap.same.why": "In the pan much more water touches the air.",
+  "evap.winter": "Can that be? Tap one. Then tap the check mark.",
+  "evap.winter.why": "Some water leaves at any temperature, and wind helps.",
+  "evap.salt": "What is left in the bowl? Tap one. Then tap the check mark.",
+  "evap.salt.why": "The salt cannot leave as a gas, in the shade or in the sun.",
+  "evap.dryer": "What does the blowing do? Tap one. Then tap the check mark.",
+  "evap.dryer.why": "Still air fills up with damp, and then drying slows down.",
+  "evap.sweat": "On which day does sweat cool you better? Tap one. Then tap the check mark.",
+  "evap.sweat.why": "Sweat cools only when it leaves the skin. In dry air it leaves faster.",
+  "evap.fair": "What is wrong with her test? Tap one. Then tap the check mark.",
+  "evap.fair.why": "Two things changed at once: the place and the amount of water."
+ }
+}

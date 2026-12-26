@@ -1,0 +1,103 @@
+{
+ "title": "Interjections and exclamations",
+ "intro": "Your child is learning about words that show a feeling, such as \"wow\" and \"ouch\", and about sentences said with strong feeling.",
+ "errors": {
+  "short-means-interjection": {
+   "means": "Your child may be going by length or by the mark.",
+   "next": "Ask, \"Who does what?\" If there is an answer, it is a sentence."
+  },
+  "overlooks-the-interjection": {
+   "means": "The feeling word is small and the sentence is long, so your child may not see it.",
+   "next": "Lift the small word out and ask, \"Does the rest still work?\""
+  },
+  "adds-an-interjection": {
+   "means": "Your child may think that strong feeling needs a feeling word.",
+   "next": "Ask, \"Which word could you lift out?\""
+  },
+  "other-feeling": {
+   "means": "Your child may use the word in another way at home.",
+   "next": "Ask, \"What would you say?\" Then say, \"Where I heard it, it is mostly for this,\" and name what it fits."
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups are not clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "feeling-word-or-sentence": {
+   "title": "Feeling word or sentence?",
+   "about": "This checks whether your child can tell an interjection, a strong sentence and both together apart."
+  },
+  "what-would-you-cry": {
+   "title": "What would you call out?",
+   "about": "This checks whether your child can choose the interjection that fits what happens."
+  },
+  "one-word-two-marks": {
+   "title": "One word, two marks",
+   "materials": "Paper and a pencil.",
+   "setup": "Write only this word: {w}",
+   "say": "Say, \"Say it calmly. Now say it loudly. For each way, write a line that shows what happened. Put a comma or an exclamation point after the word.\" For example, calm: {c} Loud: {l} Read the lines aloud to each other and ask, \"What did the mark tell the voice?\" Many choices are right, and the writer decides.",
+   "watch": [
+    {
+     "see": "Puts an exclamation point after both.",
+     "means": "That is allowed. The reader then hears both as loud.",
+     "next": "Read it aloud just as it is written and ask, \"Is that what you wanted?\""
+    },
+    {
+     "see": "Uses three or four marks.",
+     "means": "That is fun in messages.",
+     "next": "Ask, \"Which single one would be the strongest?\""
+    },
+    {
+     "see": "Writes only the word and no line.",
+     "means": "A feeling word needs a reason to make sense.",
+     "next": "Ask, \"What happened just before?\""
+    },
+    {
+     "see": "Knows a word like this from another language.",
+     "means": "Feeling words differ between languages.",
+     "next": "Let your child teach it to you, and write it down."
+    }
+   ]
+  },
+  "a-comic-with-few-words": {
+   "title": "A comic with few words",
+   "materials": "Paper folded into three boxes and a pencil.",
+   "setup": "Tell your child the three pictures: {p}.",
+   "say": "Say, \"Draw them quickly. Stick figures are fine. Add at most three interjections and one sentence with an exclamation point.\" Then ask this: {q} Read the comic aloud as an actor. Ask, \"What would change if it were a report for a newspaper?\" Say it once like that.",
+   "watch": [
+    {
+     "see": "Covers everything with words.",
+     "means": "Your child has a lot to tell.",
+     "next": "Cover one with your thumb and ask, \"Is it missed?\""
+    },
+    {
+     "see": "Uses only \"pow\" and \"bang\".",
+     "means": "These are words for noises, and comics are full of them.",
+     "next": "Ask, \"And what does the one who hears it feel?\""
+    },
+    {
+     "see": "Makes the report without any feeling words.",
+     "means": "Your child may see that the place decides.",
+     "next": "Ask where else one leaves them out."
+    },
+    {
+     "see": "Does not want to draw.",
+     "means": "The drawing is not the point.",
+     "next": "Play the three pictures with toys."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "parts": "What do you see here? Tap one. Then tap the check mark.",
+  "parts.i": "There is only a cry or a feeling word. It does not say who does what or is what.",
+  "parts.s": "This is a sentence said with feeling. There is no feeling word to lift out.",
+  "parts.b": "Lift the feeling word out, and a whole sentence is left.",
+  "cry": "Which one do people mostly say in English when this happens? Tap one. Then tap the check mark.",
+  "cry.o": "Ouch is for something that hurts.",
+  "cry.y": "Yuck is for something that smells, tastes or feels nasty.",
+  "cry.s": "Shh asks others to be quiet.",
+  "cry.p": "Oops is for a small slip."
+ }
+}

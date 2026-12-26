@@ -1,0 +1,1150 @@
+{
+ "topic": "growing-patterns",
+ "understand": {
+  "jumps": "look at the jumps between the steps: they tell how it grows",
+  "kinds": "it can grow by the same each time, by more and more, or by less and less",
+  "picture": "the picture shows why: something stays, something is added",
+  "table": "a table with step number and count helps to find a far step",
+  "back": "from the count one can find the step"
+ },
+ "can": {
+  "table": {
+   "claim": "produce",
+   "does": "gets the count from the step number"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "tells how the growth itself goes"
+  },
+  "next": {
+   "claim": "recognize",
+   "does": "goes on when the jumps grow"
+  },
+  "picture": {
+   "claim": "explain",
+   "does": "finds the numbers in the picture"
+  },
+  "back": {
+   "claim": "transfer",
+   "does": "finds the step from the count"
+  },
+  "double": {
+   "claim": "explain",
+   "does": "sees how doubling differs from adding"
+  }
+ },
+ "errors": {
+  "adds-the-first-jump": {
+   "looks": "adds the first jump again",
+   "suggests": "may keep to the first thing it saw",
+   "next": "write the jumps in a row under the numbers"
+  },
+  "adds-the-last-jump-again": {
+   "looks": "adds the same as the last time",
+   "suggests": "may forget that the jump changes too",
+   "next": "ask: how large was each jump? what comes next in that row?"
+  },
+  "goes-one-step-too-far": {
+   "looks": "makes the jump grow by one step too many",
+   "suggests": "may skip a jump",
+   "next": "write the jumps in a row under the numbers"
+  },
+  "mixes-up-the-growth": {
+   "looks": "sees that it changes, but not which way",
+   "suggests": "may look at the numbers and not at the jumps",
+   "next": "write each jump between the numbers and read only those"
+  },
+  "one-off": {
+   "looks": "is off by one",
+   "suggests": "may have miscounted",
+   "next": "check it the other way round"
+  },
+  "sees-growth-as-all-the-same": {
+   "looks": "says the growth is the same though it changes",
+   "suggests": "may look only at the first jump",
+   "next": "write each jump between the numbers"
+  },
+  "stops-after-one-step": {
+   "looks": "does only the times part",
+   "suggests": "may not see that something is added too",
+   "next": "try your rule on the first row: does it fit exactly?"
+  },
+  "takes-the-number-after-the-next": {
+   "looks": "goes on two steps",
+   "suggests": "may count one step in the head and write the next",
+   "next": "say each step aloud and write its number"
+  },
+  "thinks-the-growth-changes": {
+   "looks": "says it changes though each jump is the same",
+   "suggests": "may think that larger numbers mean larger jumps",
+   "next": "write each jump between the numbers"
+  },
+  "uses-one-row-only": {
+   "looks": "takes the step from one row and adds it everywhere",
+   "suggests": "may not test the rule on every row",
+   "next": "say the rule aloud and try it on each row"
+  },
+  "wrong-group": {
+   "looks": "picks a group that does not fit",
+   "suggests": "may be guessing, or may not know yet what the question means",
+   "next": "say in your own words what the question asks, then try one easy number"
+  }
+ },
+ "tasks": [
+  {
+   "id": "step-number-in-count-out",
+   "can": "table",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "machine",
+   "params": {
+    "two": true,
+    "max": 55
+   },
+   "items": 8
+  },
+  {
+   "id": "how-does-it-grow",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "grow",
+    "groups": {
+     "same": "the same each time",
+     "more": "more each time",
+     "less": "less each time"
+    },
+    "items": [
+     {
+      "t": "9, 17, 25, 33, 41",
+      "g": "same",
+      "e": {
+       "more": "thinks-the-growth-changes",
+       "less": "thinks-the-growth-changes"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "7, 13, 19, 25, 31",
+      "g": "same",
+      "e": {
+       "more": "thinks-the-growth-changes",
+       "less": "thinks-the-growth-changes"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "7, 23, 39, 55, 71",
+      "g": "same",
+      "e": {
+       "more": "thinks-the-growth-changes",
+       "less": "thinks-the-growth-changes"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "4, 11, 18, 25, 32",
+      "g": "same",
+      "e": {
+       "more": "thinks-the-growth-changes",
+       "less": "thinks-the-growth-changes"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "16, 27, 38, 49, 60",
+      "g": "same",
+      "e": {
+       "more": "thinks-the-growth-changes",
+       "less": "thinks-the-growth-changes"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "20, 26, 32, 38, 44",
+      "g": "same",
+      "e": {
+       "more": "thinks-the-growth-changes",
+       "less": "thinks-the-growth-changes"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "5, 16, 27, 38, 49",
+      "g": "same",
+      "e": {
+       "more": "thinks-the-growth-changes",
+       "less": "thinks-the-growth-changes"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "17, 20, 23, 26, 29",
+      "g": "same",
+      "e": {
+       "more": "thinks-the-growth-changes",
+       "less": "thinks-the-growth-changes"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "9, 12, 15, 18, 21",
+      "g": "same",
+      "e": {
+       "more": "thinks-the-growth-changes",
+       "less": "thinks-the-growth-changes"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "16, 21, 26, 31, 36",
+      "g": "same",
+      "e": {
+       "more": "thinks-the-growth-changes",
+       "less": "thinks-the-growth-changes"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "7, 18, 29, 40, 51",
+      "g": "same",
+      "e": {
+       "more": "thinks-the-growth-changes",
+       "less": "thinks-the-growth-changes"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "13, 18, 23, 28, 33",
+      "g": "same",
+      "e": {
+       "more": "thinks-the-growth-changes",
+       "less": "thinks-the-growth-changes"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "11, 19, 27, 35, 43",
+      "g": "same",
+      "e": {
+       "more": "thinks-the-growth-changes",
+       "less": "thinks-the-growth-changes"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "4, 8, 12, 16, 20",
+      "g": "same",
+      "e": {
+       "more": "thinks-the-growth-changes",
+       "less": "thinks-the-growth-changes"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "3, 6, 12, 24, 48",
+      "g": "more",
+      "e": {
+       "same": "sees-growth-as-all-the-same",
+       "less": "mixes-up-the-growth"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "18, 22, 28, 36, 46",
+      "g": "more",
+      "e": {
+       "same": "sees-growth-as-all-the-same",
+       "less": "mixes-up-the-growth"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "8, 10, 13, 17, 22",
+      "g": "more",
+      "e": {
+       "same": "sees-growth-as-all-the-same",
+       "less": "mixes-up-the-growth"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "2, 4, 8, 16, 32",
+      "g": "more",
+      "e": {
+       "same": "sees-growth-as-all-the-same",
+       "less": "mixes-up-the-growth"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "18, 22, 27, 33, 40",
+      "g": "more",
+      "e": {
+       "same": "sees-growth-as-all-the-same",
+       "less": "mixes-up-the-growth"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "4, 10, 18, 28, 40",
+      "g": "more",
+      "e": {
+       "same": "sees-growth-as-all-the-same",
+       "less": "mixes-up-the-growth"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "1, 2, 4, 8, 16",
+      "g": "more",
+      "e": {
+       "same": "sees-growth-as-all-the-same",
+       "less": "mixes-up-the-growth"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "4, 9, 18, 31, 48",
+      "g": "more",
+      "e": {
+       "same": "sees-growth-as-all-the-same",
+       "less": "mixes-up-the-growth"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "3, 8, 14, 21, 29",
+      "g": "more",
+      "e": {
+       "same": "sees-growth-as-all-the-same",
+       "less": "mixes-up-the-growth"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "4, 8, 16, 32, 64",
+      "g": "more",
+      "e": {
+       "same": "sees-growth-as-all-the-same",
+       "less": "mixes-up-the-growth"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "18, 19, 23, 30, 40",
+      "g": "more",
+      "e": {
+       "same": "sees-growth-as-all-the-same",
+       "less": "mixes-up-the-growth"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "17, 18, 23, 32, 45",
+      "g": "more",
+      "e": {
+       "same": "sees-growth-as-all-the-same",
+       "less": "mixes-up-the-growth"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "5, 10, 20, 40, 80",
+      "g": "more",
+      "e": {
+       "same": "sees-growth-as-all-the-same",
+       "less": "mixes-up-the-growth"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "17, 19, 23, 29, 37",
+      "g": "more",
+      "e": {
+       "same": "sees-growth-as-all-the-same",
+       "less": "mixes-up-the-growth"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "19, 43, 63, 79, 91",
+      "g": "less",
+      "e": {
+       "same": "sees-growth-as-all-the-same",
+       "more": "mixes-up-the-growth"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "5, 26, 46, 65, 83",
+      "g": "less",
+      "e": {
+       "same": "sees-growth-as-all-the-same",
+       "more": "mixes-up-the-growth"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "2, 12, 20, 26, 30",
+      "g": "less",
+      "e": {
+       "same": "sees-growth-as-all-the-same",
+       "more": "mixes-up-the-growth"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "2, 22, 38, 50, 58",
+      "g": "less",
+      "e": {
+       "same": "sees-growth-as-all-the-same",
+       "more": "mixes-up-the-growth"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "4, 21, 33, 40, 42",
+      "g": "less",
+      "e": {
+       "same": "sees-growth-as-all-the-same",
+       "more": "mixes-up-the-growth"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "19, 43, 66, 88, 109",
+      "g": "less",
+      "e": {
+       "same": "sees-growth-as-all-the-same",
+       "more": "mixes-up-the-growth"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "16, 28, 39, 49, 58",
+      "g": "less",
+      "e": {
+       "same": "sees-growth-as-all-the-same",
+       "more": "mixes-up-the-growth"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "10, 21, 31, 40, 48",
+      "g": "less",
+      "e": {
+       "same": "sees-growth-as-all-the-same",
+       "more": "mixes-up-the-growth"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "16, 36, 52, 64, 72",
+      "g": "less",
+      "e": {
+       "same": "sees-growth-as-all-the-same",
+       "more": "mixes-up-the-growth"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "19, 28, 36, 43, 49",
+      "g": "less",
+      "e": {
+       "same": "sees-growth-as-all-the-same",
+       "more": "mixes-up-the-growth"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "16, 29, 41, 52, 62",
+      "g": "less",
+      "e": {
+       "same": "sees-growth-as-all-the-same",
+       "more": "mixes-up-the-growth"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "1, 17, 32, 46, 59",
+      "g": "less",
+      "e": {
+       "same": "sees-growth-as-all-the-same",
+       "more": "mixes-up-the-growth"
+      },
+      "w": "w39"
+     },
+     {
+      "t": "15, 27, 37, 45, 51",
+      "g": "less",
+      "e": {
+       "same": "sees-growth-as-all-the-same",
+       "more": "mixes-up-the-growth"
+      },
+      "w": "w40"
+     },
+     {
+      "t": "8, 25, 40, 53, 64",
+      "g": "less",
+      "e": {
+       "same": "sees-growth-as-all-the-same",
+       "more": "mixes-up-the-growth"
+      },
+      "w": "w41"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-jump-grows-too",
+   "can": "next",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "next",
+    "items": [
+     {
+      "id": "g0",
+      "show": "2, 4, 7, 11. The jumps grow by 1 each time.",
+      "a": "16",
+      "no": {
+       "17": "goes-one-step-too-far",
+       "22": "takes-the-number-after-the-next"
+      }
+     },
+     {
+      "id": "g1",
+      "show": "3, 4, 6, 9. The jumps grow by 1 each time.",
+      "a": "13",
+      "no": {
+       "12": "adds-the-last-jump-again",
+       "14": "goes-one-step-too-far"
+      }
+     },
+     {
+      "id": "g2",
+      "show": "4, 10, 19, 31. The jumps grow by 3 each time.",
+      "a": "46",
+      "no": {
+       "43": "adds-the-last-jump-again",
+       "37": "adds-the-first-jump"
+      }
+     },
+     {
+      "id": "g3",
+      "show": "7, 12, 20, 31. The jumps grow by 3 each time.",
+      "a": "45",
+      "no": {
+       "48": "goes-one-step-too-far",
+       "62": "takes-the-number-after-the-next"
+      }
+     },
+     {
+      "id": "g4",
+      "show": "12, 17, 24, 33. The jumps grow by 2 each time.",
+      "a": "44",
+      "no": {
+       "42": "adds-the-last-jump-again",
+       "46": "goes-one-step-too-far"
+      }
+     },
+     {
+      "id": "g5",
+      "show": "8, 13, 20, 29. The jumps grow by 2 each time.",
+      "a": "40",
+      "no": {
+       "38": "adds-the-last-jump-again",
+       "34": "adds-the-first-jump"
+      }
+     },
+     {
+      "id": "g6",
+      "show": "10, 17, 25, 34. The jumps grow by 1 each time.",
+      "a": "44",
+      "no": {
+       "45": "goes-one-step-too-far",
+       "55": "takes-the-number-after-the-next"
+      }
+     },
+     {
+      "id": "g7",
+      "show": "5, 10, 17, 26. The jumps grow by 2 each time.",
+      "a": "37",
+      "no": {
+       "35": "adds-the-last-jump-again",
+       "39": "goes-one-step-too-far"
+      }
+     },
+     {
+      "id": "g8",
+      "show": "5, 9, 14, 20. The jumps grow by 1 each time.",
+      "a": "27",
+      "no": {
+       "26": "adds-the-last-jump-again",
+       "24": "adds-the-first-jump"
+      }
+     },
+     {
+      "id": "g9",
+      "show": "1, 6, 13, 22. The jumps grow by 2 each time.",
+      "a": "33",
+      "no": {
+       "35": "goes-one-step-too-far",
+       "46": "takes-the-number-after-the-next"
+      }
+     },
+     {
+      "id": "g10",
+      "show": "2, 3, 5, 8. The jumps grow by 1 each time.",
+      "a": "12",
+      "no": {
+       "11": "adds-the-last-jump-again",
+       "13": "goes-one-step-too-far"
+      }
+     },
+     {
+      "id": "g11",
+      "show": "12, 14, 17, 21. The jumps grow by 1 each time.",
+      "a": "26",
+      "no": {
+       "25": "adds-the-last-jump-again",
+       "23": "adds-the-first-jump"
+      }
+     },
+     {
+      "id": "g12",
+      "show": "2, 8, 15, 23. The jumps grow by 1 each time.",
+      "a": "32",
+      "no": {
+       "33": "goes-one-step-too-far",
+       "42": "takes-the-number-after-the-next"
+      }
+     },
+     {
+      "id": "g13",
+      "show": "9, 11, 16, 24. The jumps grow by 3 each time.",
+      "a": "35",
+      "no": {
+       "32": "adds-the-last-jump-again",
+       "38": "goes-one-step-too-far"
+      }
+     },
+     {
+      "id": "g14",
+      "show": "2, 9, 18, 29. The jumps grow by 2 each time.",
+      "a": "42",
+      "no": {
+       "40": "adds-the-last-jump-again",
+       "36": "adds-the-first-jump"
+      }
+     },
+     {
+      "id": "g15",
+      "show": "3, 4, 8, 15. The jumps grow by 3 each time.",
+      "a": "25",
+      "no": {
+       "28": "goes-one-step-too-far",
+       "38": "takes-the-number-after-the-next"
+      }
+     },
+     {
+      "id": "g16",
+      "show": "7, 10, 15, 22. The jumps grow by 2 each time.",
+      "a": "31",
+      "no": {
+       "29": "adds-the-last-jump-again",
+       "33": "goes-one-step-too-far"
+      }
+     },
+     {
+      "id": "g17",
+      "show": "8, 13, 21, 32. The jumps grow by 3 each time.",
+      "a": "46",
+      "no": {
+       "43": "adds-the-last-jump-again",
+       "37": "adds-the-first-jump"
+      }
+     },
+     {
+      "id": "g18",
+      "show": "7, 9, 14, 22. The jumps grow by 3 each time.",
+      "a": "33",
+      "no": {
+       "36": "goes-one-step-too-far",
+       "47": "takes-the-number-after-the-next"
+      }
+     },
+     {
+      "id": "g19",
+      "show": "7, 14, 23, 34. The jumps grow by 2 each time.",
+      "a": "47",
+      "no": {
+       "45": "adds-the-last-jump-again",
+       "49": "goes-one-step-too-far"
+      }
+     },
+     {
+      "id": "g20",
+      "show": "5, 12, 20, 29. The jumps grow by 1 each time.",
+      "a": "39",
+      "no": {
+       "38": "adds-the-last-jump-again",
+       "36": "adds-the-first-jump"
+      }
+     },
+     {
+      "id": "g21",
+      "show": "9, 12, 17, 24. The jumps grow by 2 each time.",
+      "a": "33",
+      "no": {
+       "35": "goes-one-step-too-far",
+       "44": "takes-the-number-after-the-next"
+      }
+     },
+     {
+      "id": "g22",
+      "show": "4, 11, 20, 31. The jumps grow by 2 each time.",
+      "a": "44",
+      "no": {
+       "42": "adds-the-last-jump-again",
+       "46": "goes-one-step-too-far"
+      }
+     },
+     {
+      "id": "g23",
+      "show": "6, 13, 23, 36. The jumps grow by 3 each time.",
+      "a": "52",
+      "no": {
+       "49": "adds-the-last-jump-again",
+       "43": "adds-the-first-jump"
+      }
+     },
+     {
+      "id": "g24",
+      "show": "11, 15, 22, 32. The jumps grow by 3 each time.",
+      "a": "45",
+      "no": {
+       "48": "goes-one-step-too-far",
+       "61": "takes-the-number-after-the-next"
+      }
+     },
+     {
+      "id": "g25",
+      "show": "11, 16, 23, 32. The jumps grow by 2 each time.",
+      "a": "43",
+      "no": {
+       "41": "adds-the-last-jump-again",
+       "45": "goes-one-step-too-far"
+      }
+     },
+     {
+      "id": "g26",
+      "show": "9, 14, 21, 30. The jumps grow by 2 each time.",
+      "a": "41",
+      "no": {
+       "39": "adds-the-last-jump-again",
+       "35": "adds-the-first-jump"
+      }
+     },
+     {
+      "id": "g27",
+      "show": "5, 9, 16, 26. The jumps grow by 3 each time.",
+      "a": "39",
+      "no": {
+       "42": "goes-one-step-too-far",
+       "55": "takes-the-number-after-the-next"
+      }
+     },
+     {
+      "id": "g28",
+      "show": "9, 16, 26, 39. The jumps grow by 3 each time.",
+      "a": "55",
+      "no": {
+       "52": "adds-the-last-jump-again",
+       "58": "goes-one-step-too-far"
+      }
+     },
+     {
+      "id": "g29",
+      "show": "11, 14, 18, 23. The jumps grow by 1 each time.",
+      "a": "29",
+      "no": {
+       "28": "adds-the-last-jump-again",
+       "26": "adds-the-first-jump"
+      }
+     },
+     {
+      "id": "g30",
+      "show": "5, 11, 18, 26. The jumps grow by 1 each time.",
+      "a": "35",
+      "no": {
+       "36": "goes-one-step-too-far",
+       "45": "takes-the-number-after-the-next"
+      }
+     },
+     {
+      "id": "g31",
+      "show": "3, 5, 9, 15. The jumps grow by 2 each time.",
+      "a": "23",
+      "no": {
+       "21": "adds-the-last-jump-again",
+       "25": "goes-one-step-too-far"
+      }
+     },
+     {
+      "id": "g32",
+      "show": "12, 13, 15, 18. The jumps grow by 1 each time.",
+      "a": "22",
+      "no": {
+       "21": "adds-the-last-jump-again",
+       "19": "adds-the-first-jump"
+      }
+     },
+     {
+      "id": "g33",
+      "show": "10, 15, 23, 34. The jumps grow by 3 each time.",
+      "a": "48",
+      "no": {
+       "51": "goes-one-step-too-far",
+       "65": "takes-the-number-after-the-next"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "see-it-in-the-picture",
+   "can": "picture",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a square pool with a row of tiles all around it; pool 1 by 1, then 2 by 2, then 3 by 3",
+      "u": "tiles",
+      "a": "8, 12, 16",
+      "b": 20,
+      "j": 4,
+      "t": 44,
+      "w": "four sides of as many tiles as the pool is wide, and four corners"
+     },
+     {
+      "s": "one square table with four chairs; then two tables side by side in one block, then three",
+      "u": "chairs",
+      "a": "4, 6, 8",
+      "b": 10,
+      "j": 2,
+      "t": 22,
+      "w": "two chairs for each table, and one at each end"
+     },
+     {
+      "s": "a plus sign made of 5 squares; then each of its four arms gets one square longer, and so on",
+      "u": "squares",
+      "a": "5, 9, 13",
+      "b": 17,
+      "j": 4,
+      "t": 41,
+      "w": "four arms as long as the step number, and one square in the middle"
+     },
+     {
+      "s": "a square drawn with 4 lines; then two squares in a row that share a line, then three",
+      "u": "lines",
+      "a": "4, 7, 10",
+      "b": 13,
+      "j": 3,
+      "t": 31,
+      "w": "three lines for each square, and one more to begin with"
+     }
+    ]
+   },
+   "materials": "squared paper, pencils in two colors",
+   "setup": "draw or tell: {s}",
+   "ask": "say: draw the first three steps | write under each how many {u} there are | ask before drawing step 4: how many will there be? | then: show me in the picture what is new, and what stays the same in every step | ask: and step 10, without drawing it? | answer: {a}, then {b}; always {j} more; step 10 has {t}: {w}",
+   "watch": [
+    {
+     "see": "explains the number with parts of the picture",
+     "means": "may see why it grows as it does",
+     "next": "ask: how many for step 100?"
+    },
+    {
+     "see": "adds {j} again and again up to step 10",
+     "means": "right, but long",
+     "next": "ask: which part of the picture has to do with the step number?"
+    },
+    {
+     "see": "doubles step 5 to get step 10",
+     "means": "the part that stays the same is then counted twice",
+     "next": "draw step 1 and step 2 and test that idea on them"
+    },
+    {
+     "see": "counts one part twice",
+     "means": "easy to do",
+     "next": "color each part and count part by part"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "which-step-is-it",
+   "can": "back",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "tiles around a square pool: 8, 12, 16, always 4 more",
+      "q": 60,
+      "a": "step 14: 60 − 8 = 52, that is 13 jumps of 4 after step 1"
+     },
+     {
+      "s": "chairs at tables in one block: 4, 6, 8, always 2 more",
+      "q": 30,
+      "a": "step 14: 30 − 4 = 26, that is 13 jumps of 2 after step 1"
+     },
+     {
+      "s": "squares in a growing plus sign: 5, 9, 13, always 4 more",
+      "q": 41,
+      "a": "step 10: 41 − 5 = 36, that is 9 jumps of 4 after step 1"
+     },
+     {
+      "s": "lines for squares in a row: 4, 7, 10, always 3 more",
+      "q": 40,
+      "a": "step 13: 40 − 4 = 36, that is 12 jumps of 3 after step 1"
+     },
+     {
+      "s": "blocks in a growing L: 1, 3, 5, always 2 more",
+      "q": 25,
+      "a": "step 13: 25 − 1 = 24, that is 12 jumps of 2 after step 1"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "tell: {s}",
+   "ask": "ask: at which step are there exactly {q}? how can you find out without writing all steps? | answer: {a} | then ask: is there a step with one more than {q}? how do you know?",
+   "watch": [
+    {
+     "see": "takes away the start and counts the jumps",
+     "means": "may run the rule backward",
+     "next": "ask: why is the step number one more than the number of jumps?"
+    },
+    {
+     "see": "gives the number of jumps",
+     "means": "one short",
+     "next": "ask: how many jumps lead to step 2?"
+    },
+    {
+     "see": "goes up step by step",
+     "means": "right too",
+     "next": "ask: could you take ten jumps at once?"
+    },
+    {
+     "see": "says that one more can never come",
+     "means": "may see that only every so many numbers are met",
+     "next": "ask: which numbers are met?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "fold-and-fold-again",
+   "can": "double",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "how many layers would six folds make?",
+      "a": "six folds make 64"
+     },
+     {
+      "q": "after which fold are there more than 30 layers?",
+      "a": "five folds make 32"
+     },
+     {
+      "q": "if it could be folded eight times, how many layers would there be?",
+      "a": "eight folds make 256"
+     },
+     {
+      "q": "which fold takes you from 32 layers to 64?",
+      "a": "the sixth fold does that"
+     }
+    ]
+   },
+   "materials": "one sheet of thin paper",
+   "setup": "nothing is folded yet: there is 1 layer",
+   "ask": "ask: how many layers will there be after one fold in half? after two? three? write them in a row | your child folds and counts at the edge | ask: what are the jumps? | ask: {q} | answer: 1, 2, 4, 8, 16: it doubles, so each jump is as large as all that was there before; {a}",
+   "watch": [
+    {
+     "see": "sees that the jumps are the same numbers again",
+     "means": "may see what is special about doubling",
+     "next": "ask: compare it with adding 2 each time"
+    },
+    {
+     "see": "says 1, 2, 3, 4 or 2, 4, 6",
+     "means": "may add where it doubles",
+     "next": "fold again and count"
+    },
+    {
+     "see": "finds that the paper will not fold any more",
+     "means": "that is so after about six or seven folds: too thick and too small",
+     "next": "go on with numbers only"
+    },
+    {
+     "see": "is surprised how fast it grows",
+     "means": "most people are",
+     "next": "ask: how many more folds until there are over 100? 7 folds make 128"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "L shapes and stairs of blocks": "shape-patterns",
+  "wording a rule": "pattern-rules",
+  "two savers, one doubling": "number-patterns-logic"
+ },
+ "sources": [
+  "https://merga.net.au/wp-content/uploads/DOCS/common/Uploaded%20files/Annual%20Conference%20Proceedings/2016%20Annual%20Conference%20Proceedings/Miller.pdf (opened; Year 3: step to step comes before the rule by step number)",
+  "https://merga.net.au/wp-content/uploads/DOCS/common/Uploaded%20files/Annual%20Conference%20Proceedings/2005%20Annual%20Conference%20Proceedings/Warren%20RP882005.pdf (opened; about nine and a half years old: children tend to look down the table, not across)"
+ ],
+ "lines": {
+  "grow": "Look at the jumps. How does it grow?",
+  "grow.same": "every jump is the same",
+  "grow.more": "each jump is larger than the one before",
+  "grow.less": "each jump is smaller than the one before, but it still grows",
+  "grow.w0": "the jumps are 8, 8, 8, 8",
+  "grow.w1": "the jumps are 6, 6, 6, 6",
+  "grow.w2": "the jumps are 16, 16, 16, 16",
+  "grow.w3": "the jumps are 7, 7, 7, 7",
+  "grow.w4": "the jumps are 11, 11, 11, 11",
+  "grow.w5": "the jumps are 6, 6, 6, 6",
+  "grow.w6": "the jumps are 11, 11, 11, 11",
+  "grow.w7": "the jumps are 3, 3, 3, 3",
+  "grow.w8": "the jumps are 3, 3, 3, 3",
+  "grow.w9": "the jumps are 5, 5, 5, 5",
+  "grow.w10": "the jumps are 11, 11, 11, 11",
+  "grow.w11": "the jumps are 5, 5, 5, 5",
+  "grow.w12": "the jumps are 8, 8, 8, 8",
+  "grow.w13": "the jumps are 4, 4, 4, 4",
+  "grow.w14": "the jumps are 3, 6, 12, 24",
+  "grow.w15": "the jumps are 4, 6, 8, 10",
+  "grow.w16": "the jumps are 2, 3, 4, 5",
+  "grow.w17": "the jumps are 2, 4, 8, 16",
+  "grow.w18": "the jumps are 4, 5, 6, 7",
+  "grow.w19": "the jumps are 6, 8, 10, 12",
+  "grow.w20": "the jumps are 1, 2, 4, 8",
+  "grow.w21": "the jumps are 5, 9, 13, 17",
+  "grow.w22": "the jumps are 5, 6, 7, 8",
+  "grow.w23": "the jumps are 4, 8, 16, 32",
+  "grow.w24": "the jumps are 1, 4, 7, 10",
+  "grow.w25": "the jumps are 1, 5, 9, 13",
+  "grow.w26": "the jumps are 5, 10, 20, 40",
+  "grow.w27": "the jumps are 2, 4, 6, 8",
+  "grow.w28": "the jumps are 24, 20, 16, 12",
+  "grow.w29": "the jumps are 21, 20, 19, 18",
+  "grow.w30": "the jumps are 10, 8, 6, 4",
+  "grow.w31": "the jumps are 20, 16, 12, 8",
+  "grow.w32": "the jumps are 17, 12, 7, 2",
+  "grow.w33": "the jumps are 24, 23, 22, 21",
+  "grow.w34": "the jumps are 12, 11, 10, 9",
+  "grow.w35": "the jumps are 11, 10, 9, 8",
+  "grow.w36": "the jumps are 20, 16, 12, 8",
+  "grow.w37": "the jumps are 9, 8, 7, 6",
+  "grow.w38": "the jumps are 13, 12, 11, 10",
+  "grow.w39": "the jumps are 16, 15, 14, 13",
+  "grow.w40": "the jumps are 12, 10, 8, 6",
+  "grow.w41": "the jumps are 17, 15, 13, 11",
+  "next.g0": "Which number comes next?",
+  "next.g0.why": "the jumps are 2, 3, 4, and then 5: 11 + 5 = 16",
+  "next.g1": "Which number comes next?",
+  "next.g1.why": "the jumps are 1, 2, 3, and then 4: 9 + 4 = 13",
+  "next.g2": "Which number comes next?",
+  "next.g2.why": "the jumps are 6, 9, 12, and then 15: 31 + 15 = 46",
+  "next.g3": "Which number comes next?",
+  "next.g3.why": "the jumps are 5, 8, 11, and then 14: 31 + 14 = 45",
+  "next.g4": "Which number comes next?",
+  "next.g4.why": "the jumps are 5, 7, 9, and then 11: 33 + 11 = 44",
+  "next.g5": "Which number comes next?",
+  "next.g5.why": "the jumps are 5, 7, 9, and then 11: 29 + 11 = 40",
+  "next.g6": "Which number comes next?",
+  "next.g6.why": "the jumps are 7, 8, 9, and then 10: 34 + 10 = 44",
+  "next.g7": "Which number comes next?",
+  "next.g7.why": "the jumps are 5, 7, 9, and then 11: 26 + 11 = 37",
+  "next.g8": "Which number comes next?",
+  "next.g8.why": "the jumps are 4, 5, 6, and then 7: 20 + 7 = 27",
+  "next.g9": "Which number comes next?",
+  "next.g9.why": "the jumps are 5, 7, 9, and then 11: 22 + 11 = 33",
+  "next.g10": "Which number comes next?",
+  "next.g10.why": "the jumps are 1, 2, 3, and then 4: 8 + 4 = 12",
+  "next.g11": "Which number comes next?",
+  "next.g11.why": "the jumps are 2, 3, 4, and then 5: 21 + 5 = 26",
+  "next.g12": "Which number comes next?",
+  "next.g12.why": "the jumps are 6, 7, 8, and then 9: 23 + 9 = 32",
+  "next.g13": "Which number comes next?",
+  "next.g13.why": "the jumps are 2, 5, 8, and then 11: 24 + 11 = 35",
+  "next.g14": "Which number comes next?",
+  "next.g14.why": "the jumps are 7, 9, 11, and then 13: 29 + 13 = 42",
+  "next.g15": "Which number comes next?",
+  "next.g15.why": "the jumps are 1, 4, 7, and then 10: 15 + 10 = 25",
+  "next.g16": "Which number comes next?",
+  "next.g16.why": "the jumps are 3, 5, 7, and then 9: 22 + 9 = 31",
+  "next.g17": "Which number comes next?",
+  "next.g17.why": "the jumps are 5, 8, 11, and then 14: 32 + 14 = 46",
+  "next.g18": "Which number comes next?",
+  "next.g18.why": "the jumps are 2, 5, 8, and then 11: 22 + 11 = 33",
+  "next.g19": "Which number comes next?",
+  "next.g19.why": "the jumps are 7, 9, 11, and then 13: 34 + 13 = 47",
+  "next.g20": "Which number comes next?",
+  "next.g20.why": "the jumps are 7, 8, 9, and then 10: 29 + 10 = 39",
+  "next.g21": "Which number comes next?",
+  "next.g21.why": "the jumps are 3, 5, 7, and then 9: 24 + 9 = 33",
+  "next.g22": "Which number comes next?",
+  "next.g22.why": "the jumps are 7, 9, 11, and then 13: 31 + 13 = 44",
+  "next.g23": "Which number comes next?",
+  "next.g23.why": "the jumps are 7, 10, 13, and then 16: 36 + 16 = 52",
+  "next.g24": "Which number comes next?",
+  "next.g24.why": "the jumps are 4, 7, 10, and then 13: 32 + 13 = 45",
+  "next.g25": "Which number comes next?",
+  "next.g25.why": "the jumps are 5, 7, 9, and then 11: 32 + 11 = 43",
+  "next.g26": "Which number comes next?",
+  "next.g26.why": "the jumps are 5, 7, 9, and then 11: 30 + 11 = 41",
+  "next.g27": "Which number comes next?",
+  "next.g27.why": "the jumps are 4, 7, 10, and then 13: 26 + 13 = 39",
+  "next.g28": "Which number comes next?",
+  "next.g28.why": "the jumps are 7, 10, 13, and then 16: 39 + 16 = 55",
+  "next.g29": "Which number comes next?",
+  "next.g29.why": "the jumps are 3, 4, 5, and then 6: 23 + 6 = 29",
+  "next.g30": "Which number comes next?",
+  "next.g30.why": "the jumps are 6, 7, 8, and then 9: 26 + 9 = 35",
+  "next.g31": "Which number comes next?",
+  "next.g31.why": "the jumps are 2, 4, 6, and then 8: 15 + 8 = 23",
+  "next.g32": "Which number comes next?",
+  "next.g32.why": "the jumps are 1, 2, 3, and then 4: 18 + 4 = 22",
+  "next.g33": "Which number comes next?",
+  "next.g33.why": "the jumps are 5, 8, 11, and then 14: 34 + 14 = 48"
+ }
+}

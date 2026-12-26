@@ -1,0 +1,657 @@
+{
+ "topic": "erosion-by-wind-and-ice",
+ "understand": {
+  "wind": "wind lifts dust high, bounces sand close to the ground and leaves pebbles behind; it needs dry, loose, bare ground",
+  "ice": "a glacier is a river of ice that creeps downhill; stones frozen into it scratch and plane the rock",
+  "shape": "a river cuts a V, a glacier widens it to a U",
+  "left": "scratches, big strange boulders and ridges of rubble show where ice has been",
+  "cover": "wet ground and plants stop the wind from taking soil",
+  "arches": "natural arches are mostly the work of water and frost, not of wind"
+ },
+ "can": {
+  "who": {
+   "claim": "recognize",
+   "does": "tells from the traces who was at work"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains how wind and ice work"
+  },
+  "ice": {
+   "claim": "explain",
+   "does": "shows what the stones in the ice do"
+  },
+  "wind": {
+   "claim": "produce",
+   "does": "tests what wind can move and what stops it"
+  },
+  "shape": {
+   "claim": "transfer",
+   "does": "reads landscapes from drawings and photos"
+  }
+ },
+ "errors": {
+  "mixes-the-agents": {
+   "looks": "names another force",
+   "suggests": "several can work in one place",
+   "next": "ask: which trace is left here: fine sorted sand, scratches, or a winding channel?"
+  },
+  "ice-stands-still": {
+   "looks": "thinks a glacier does not move",
+   "suggests": "it is too slow to see",
+   "next": "ask: how did a stone from the mountain get into the valley?"
+  },
+  "wind-lifts-all": {
+   "looks": "thinks wind can carry big stones as water can",
+   "suggests": "a storm feels so strong",
+   "next": "ask: what stays on the beach when sand flies?"
+  },
+  "wind-only-desert": {
+   "looks": "thinks wind takes soil only in deserts",
+   "suggests": "dunes are the best-known picture",
+   "next": "ask: what happens to a dry field in a storm?"
+  },
+  "ice-is-clean": {
+   "looks": "thinks ice itself does the scratching",
+   "suggests": "clean ice looks hard enough",
+   "next": "rub a clean ice cube on clay, then one with sand in it"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be a guess, or the groups are new",
+   "next": "read the reason together, then ask for one more thing that belongs there"
+  }
+ },
+ "lines": {
+  "agent": "who did this?",
+  "agent.wind": "only light, dry bits were moved: wind takes dust and sand and leaves the heavier stones",
+  "agent.ice": "a huge, slow mass of ice drags stones of every size and scrapes the rock below",
+  "agent.river": "running water follows one winding bed, cuts down and makes stones round",
+  "agent.r1": "flying sand bounces low, so it rubs most near the ground",
+  "agent.r2": "the big glacier dug deeper than the small one at its side",
+  "agent.r3": "the gray is rock ground to powder under the ice",
+  "wi.move": "what does that show?",
+  "wi.move.why": "a glacier is so heavy that it slowly flows, slides and bends",
+  "wi.melt": "did the ice flow uphill?",
+  "wi.melt.why": "ice still flows down, but at the end more melts than arrives",
+  "wi.scratch": "what made them?",
+  "wi.scratch.why": "the ice holds the stones and pushes them over the rock like sandpaper",
+  "wi.arch": "what does the park say?",
+  "wi.arch.why": "water loosens the sand grains, ice splits the rock, and pieces fall out",
+  "wi.height": "why?",
+  "wi.height.why": "dust rises high, but sand is too heavy for that",
+  "wi.stones": "where is the rest?",
+  "wi.stones.why": "wind sorts: light grains go, heavy ones stay",
+  "wi.field": "which one loses soil?",
+  "wi.field.why": "stems slow the wind at the ground and roots hold the soil",
+  "wi.wet": "why not?",
+  "wi.wet.why": "wind can take only dry, loose grains",
+  "wi.boulder": "how did it get there?",
+  "wi.boulder.why": "neither wind nor a brook can move such a stone; ice can carry any size",
+  "wi.u": "what will it look like when the ice is gone?",
+  "wi.u.why": "the ice scrapes the floor and both sides at once",
+  "wi.sort": "which one did a glacier leave?",
+  "wi.sort.why": "melting ice drops all it holds at once; wind sorts by weight",
+  "agent.r4": "running water carries mud, gravel and logs along, and drops them where it slows down"
+ },
+ "tasks": [
+  {
+   "id": "wind-ice-or-river",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "agent",
+    "groups": {
+     "wind": "wind",
+     "ice": "a glacier",
+     "river": "a river"
+    },
+    "items": [
+     {
+      "t": "Red dust from a desert falls on cars far away.",
+      "g": "wind",
+      "e": {
+       "ice": "mixes-the-agents",
+       "river": "mixes-the-agents"
+      }
+     },
+     {
+      "t": "A dune creeps over a fence, year after year.",
+      "g": "wind",
+      "e": {
+       "ice": "mixes-the-agents",
+       "river": "mixes-the-agents"
+      }
+     },
+     {
+      "t": "Dry topsoil flies off a bare field.",
+      "g": "wind",
+      "e": {
+       "ice": "wind-only-desert",
+       "river": "wind-only-desert"
+      }
+     },
+     {
+      "t": "Fine sand is gone, and only pebbles cover the desert floor.",
+      "g": "wind",
+      "e": {
+       "ice": "mixes-the-agents",
+       "river": "mixes-the-agents"
+      }
+     },
+     {
+      "t": "Desert fence posts are worn thin near the ground.",
+      "g": "wind",
+      "e": {
+       "ice": "mixes-the-agents",
+       "river": "mixes-the-agents"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Sand ripples run across a dry beach above the waves.",
+      "g": "wind",
+      "e": {
+       "ice": "mixes-the-agents",
+       "river": "mixes-the-agents"
+      }
+     },
+     {
+      "t": "The sky turns brown, and grit crunches between teeth.",
+      "g": "wind",
+      "e": {
+       "ice": "mixes-the-agents",
+       "river": "mixes-the-agents"
+      }
+     },
+     {
+      "t": "Ash from a volcano comes down in the next country.",
+      "g": "wind",
+      "e": {
+       "ice": "mixes-the-agents",
+       "river": "mixes-the-agents"
+      }
+     },
+     {
+      "t": "Dry sand piles up behind a bush.",
+      "g": "wind",
+      "e": {
+       "ice": "mixes-the-agents",
+       "river": "mixes-the-agents"
+      }
+     },
+     {
+      "t": "A beach house window gets dull from flying grains.",
+      "g": "wind",
+      "e": {
+       "ice": "mixes-the-agents",
+       "river": "mixes-the-agents"
+      }
+     },
+     {
+      "t": "A bank of dry sand blocks the road, with no rain for months.",
+      "g": "wind",
+      "e": {
+       "ice": "mixes-the-agents",
+       "river": "mixes-the-agents"
+      }
+     },
+     {
+      "t": "A broad valley has the shape of a U.",
+      "g": "ice",
+      "e": {
+       "wind": "mixes-the-agents",
+       "river": "mixes-the-agents"
+      }
+     },
+     {
+      "t": "Long scratches run side by side over flat rock.",
+      "g": "ice",
+      "e": {
+       "wind": "ice-is-clean",
+       "river": "ice-is-clean"
+      }
+     },
+     {
+      "t": "A boulder as big as a house lies alone in a flat field.",
+      "g": "ice",
+      "e": {
+       "wind": "wind-lifts-all",
+       "river": "wind-lifts-all"
+      }
+     },
+     {
+      "t": "A ridge of clay, sand and boulders lies across a valley.",
+      "g": "ice",
+      "e": {
+       "wind": "wind-lifts-all",
+       "river": "wind-lifts-all"
+      }
+     },
+     {
+      "t": "Rock is polished smooth, with grooves as wide as a hand.",
+      "g": "ice",
+      "e": {
+       "wind": "ice-is-clean",
+       "river": "ice-is-clean"
+      }
+     },
+     {
+      "t": "Stones of all sizes were dropped in one unsorted heap.",
+      "g": "ice",
+      "e": {
+       "wind": "mixes-the-agents",
+       "river": "mixes-the-agents"
+      }
+     },
+     {
+      "t": "A side valley ends high up in the wall of a deeper one.",
+      "g": "ice",
+      "e": {
+       "wind": "mixes-the-agents",
+       "river": "mixes-the-agents"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A deep bowl is scooped out just below a mountain top.",
+      "g": "ice",
+      "e": {
+       "wind": "mixes-the-agents",
+       "river": "mixes-the-agents"
+      }
+     },
+     {
+      "t": "Milky gray water drips from a cave of blue walls.",
+      "g": "ice",
+      "e": {
+       "wind": "mixes-the-agents",
+       "river": "mixes-the-agents"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A stone from the far north lies hundreds of miles south, unworn.",
+      "g": "ice",
+      "e": {
+       "wind": "wind-lifts-all",
+       "river": "wind-lifts-all"
+      }
+     },
+     {
+      "t": "Rubble lies in long strips high on both sides of a broad mountain valley.",
+      "g": "ice",
+      "e": {
+       "wind": "mixes-the-agents",
+       "river": "mixes-the-agents"
+      }
+     },
+     {
+      "t": "A steep valley has the shape of a V.",
+      "g": "river",
+      "e": {
+       "wind": "mixes-the-agents",
+       "ice": "mixes-the-agents"
+      }
+     },
+     {
+      "t": "A winding channel cuts through a flat meadow.",
+      "g": "river",
+      "e": {
+       "wind": "mixes-the-agents",
+       "ice": "mixes-the-agents"
+      }
+     },
+     {
+      "t": "Pebbles in a bed are round and smooth.",
+      "g": "river",
+      "e": {
+       "wind": "mixes-the-agents",
+       "ice": "mixes-the-agents"
+      }
+     },
+     {
+      "t": "The outer bank of a bend has caved in.",
+      "g": "river",
+      "e": {
+       "wind": "mixes-the-agents",
+       "ice": "mixes-the-agents"
+      }
+     },
+     {
+      "t": "A narrow canyon has matching layers on both walls.",
+      "g": "river",
+      "e": {
+       "wind": "mixes-the-agents",
+       "ice": "mixes-the-agents"
+      }
+     },
+     {
+      "t": "Round holes were drilled in a bed by spinning stones.",
+      "g": "river",
+      "e": {
+       "wind": "ice-is-clean",
+       "ice": "ice-is-clean"
+      }
+     },
+     {
+      "t": "Mud lies on a meadow after the flood.",
+      "g": "river",
+      "e": {
+       "wind": "wind-lifts-all",
+       "ice": "wind-lifts-all"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A fan of sand grows out where a stream meets a lake.",
+      "g": "river",
+      "e": {
+       "wind": "wind-lifts-all",
+       "ice": "wind-lifts-all"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A gorge gets deeper below a waterfall.",
+      "g": "river",
+      "e": {
+       "wind": "mixes-the-agents",
+       "ice": "mixes-the-agents"
+      }
+     },
+     {
+      "t": "Logs and gravel hang in the bushes after a storm.",
+      "g": "river",
+      "e": {
+       "wind": "wind-lifts-all",
+       "ice": "wind-lifts-all"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A small island of gravel splits the current in two.",
+      "g": "river",
+      "e": {
+       "wind": "mixes-the-agents",
+       "ice": "mixes-the-agents"
+      },
+      "w": "r4"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "wind-and-ice-why",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "wi",
+    "items": [
+     {
+      "id": "move",
+      "show": "Marks on the ice of a glacier are ten meters further down the valley after a year.",
+      "a": "The ice creeps downhill",
+      "no": {
+       "The marks were washed away": "ice-stands-still",
+       "The mountain slid backward": "ice-stands-still"
+      }
+     },
+     {
+      "id": "melt",
+      "show": "The end of a glacier is higher up the valley than fifty years ago.",
+      "a": "No, the end melted faster than ice came",
+      "no": {
+       "Yes, glaciers go up in warm years": "ice-stands-still",
+       "No, ice never moves at all": "ice-stands-still"
+      }
+     },
+     {
+      "id": "scratch",
+      "show": "Clean ice is softer than rock. Still, there are deep scratches in the rock under a glacier.",
+      "a": "Stones frozen into the ice",
+      "no": {
+       "The cold of the ice": "ice-is-clean",
+       "Water dripping from above": "mixes-the-agents"
+      }
+     },
+     {
+      "id": "arch",
+      "show": "In Arches National Park there are huge windows in the sandstone. Many think wind made them.",
+      "a": "Mostly water and frost",
+      "no": {
+       "Only wind, year after year": "mixes-the-agents",
+       "A glacier with a round tip": "mixes-the-agents"
+      }
+     },
+     {
+      "id": "height",
+      "show": "A wind full of sand has worn a pole near its foot. Above the height of your knee it looks almost new.",
+      "a": "Sand grains bounce close to the ground",
+      "no": {
+       "Wind blows only near the ground": "wind-lifts-all",
+       "The pole is softer at its foot": "mixes-the-agents"
+      }
+     },
+     {
+      "id": "stones",
+      "show": "After years of wind only pebbles lie on top of the desert ground.",
+      "a": "The wind took the lighter grains",
+      "no": {
+       "The wind brought the pebbles": "wind-lifts-all",
+       "The sand turned into pebbles": "wind-lifts-all"
+      }
+     },
+     {
+      "id": "field",
+      "show": "Two dry fields lie side by side in a storm. One has stubble and grass, one was plowed and is bare.",
+      "a": "The bare one",
+      "no": {
+       "The one with stubble": "wind-only-desert",
+       "Neither, this is no desert": "wind-only-desert"
+      }
+     },
+     {
+      "id": "wet",
+      "show": "A beach is wet after rain. The wind is strong, but no sand flies.",
+      "a": "Water sticks the grains together",
+      "no": {
+       "Wet wind has no force": "wind-lifts-all",
+       "Rain has washed all sand away": "mixes-the-agents"
+      }
+     },
+     {
+      "id": "boulder",
+      "show": "In a flat field lies a boulder as big as a truck. The rock is of a kind found only far to the north.",
+      "a": "Ice carried it and then melted",
+      "no": {
+       "A very strong storm blew it in": "wind-lifts-all",
+       "A small brook rolled it along": "mixes-the-agents"
+      }
+     },
+     {
+      "id": "u",
+      "show": "A valley was a narrow V. Then a glacier filled it for thousands of years.",
+      "a": "Wider, with a rounder floor",
+      "no": {
+       "Narrower and deeper, like a crack": "mixes-the-agents",
+       "As before, since ice only lies there": "ice-stands-still"
+      }
+     },
+     {
+      "id": "sort",
+      "show": "Heap A: only fine sand of one size. Heap B: clay, sand and boulders all together.",
+      "a": "Heap B",
+      "no": {
+       "Heap A": "mixes-the-agents",
+       "Both of them": "wind-lifts-all"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "two-ice-cubes",
+   "can": "ice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pull": "push each cube once, with the same press, over flat playdough",
+      "r": "the clean cube leaves a wet, smooth track; the sandy one leaves scratches in the direction of the push",
+      "q": "how could you tell from old scratches which way the ice moved?"
+     },
+     {
+      "pull": "push the sandy cube along a narrow V-shaped groove in playdough, back and forth ten times",
+      "r": "the groove gets wider and rounder at the bottom: nearer to a U",
+      "q": "why does a river leave a V and ice a U?"
+     },
+     {
+      "pull": "push the sandy cube to the middle of the playdough and let it melt there",
+      "r": "a small heap of sand is left where the cube stopped, with all sizes mixed",
+      "q": "what would you call the ridge that a real glacier leaves? (a moraine)"
+     }
+    ]
+   },
+   "materials": "two open plastic cups or an ice tray: one part with plain water, one with water, a spoon of play sand and some grit, frozen overnight | playdough rolled flat | a dry cloth | a tray",
+   "setup": "you take the cubes out | your child holds a cube with the dry cloth, sandy side down",
+   "ask": "ask before: which cube will leave marks? | then: {pull} | usual result: {r} | ask: what did the ice do, and what did the sand do? | the ice carries, the stones scratch | ask: {q}",
+   "watch": [
+    {
+     "see": "says the ice scratched",
+     "means": "ice and stones work as one",
+     "next": "look at the track of the clean cube again: what is missing?"
+    },
+    {
+     "see": "uses the word push or carry for the ice",
+     "means": "sees the two jobs",
+     "next": "ask: how thick would the ice have to be to press down hard?"
+    },
+    {
+     "see": "no scratches",
+     "means": "the sand sits in the middle of the cube",
+     "next": "let it melt a little until sand shows, then try again"
+    }
+   ],
+   "safety": "freeze water only in an open plastic cup or tray, never in glass or a closed bottle | ice: with a dry cloth, not for long; if it sticks to the skin, do not pull: lukewarm water over it; choking risk for a child under 3 or one who mouths things | playdough from a shop, or a recipe that cooks the dough; never dough made with raw flour; not for eating; many contain wheat: check for allergy; keep from pets (salt); the test dough goes in the trash, sand is in it | sand and grit: keep from eyes and mouths; wash hands; wipe up water"
+  },
+  {
+   "id": "wind-in-a-box",
+   "can": "wind",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "dry sand mixed with some small pebbles",
+      "r": "the sand moves, the pebbles stay",
+      "q": "what will be left on top after a hundred windy years?"
+     },
+     {
+      "c": "one half of the sand dry, the other half damp",
+      "r": "the dry half moves, the damp half stays",
+      "q": "why do dust storms come after a drought?"
+     },
+     {
+      "c": "dry sand with a row of twigs stuck in it",
+      "r": "sand is caught behind the twigs",
+      "q": "where have you seen fences or bushes used like this?"
+     }
+    ]
+   },
+   "materials": "a deep, clear plastic box | play sand | {c} | a stiff piece of cardboard | goggles for everybody",
+   "setup": "you put it all in the box: {c} | set the box on the ground outdoors on a calm day, or on a wide sheet indoors | everybody stands on the side the wind comes from",
+   "ask": "ask before: what will move, and what will stay? | your child waves the cardboard slowly, low over the rim, ten times | look from the side | usual result: {r} | ask: {q} | ask: how is this different from what water does? (water can move bigger stones)",
+   "watch": [
+    {
+     "see": "waves so hard that sand flies out",
+     "means": "it is fun",
+     "next": "stop, put the cardboard down, and agree on ten slow waves"
+    },
+    {
+     "see": "says that wind takes the light grains and leaves the heavy ones",
+     "means": "has the idea of sorting",
+     "next": "ask: where would the light ones come down?"
+    },
+    {
+     "see": "nothing moves",
+     "means": "the sand is damp or the box too deep",
+     "next": "use dry sand and fill the box a little higher"
+    }
+   ],
+   "safety": "clean play sand only; your child and you wear goggles; nobody stands or sits downwind; no blowing with the mouth or a straw, no fan: sand flies into eyes and dust can be breathed in; sand in an eye: do not rub, rinse with clean lukewarm water, and see a doctor if it still hurts; sweep the floor: slippery | asthma or a cough: watch a video of a dune instead"
+  },
+  {
+   "id": "whose-valley",
+   "can": "shape",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pic": "a V-shaped valley, a U-shaped valley and a field with one huge boulder",
+      "ans": "V: river; U: glacier; boulder: carried by ice"
+     },
+     {
+      "pic": "a dune with one gentle and one steep side, a winding river, a rock with parallel scratches",
+      "ans": "dune: wind, which blew from the gentle side; winding bed: river; scratches: ice, along their direction"
+     },
+     {
+      "pic": "a stone arch, a desert floor of pebbles, a ridge of mixed rubble",
+      "ans": "arch: mostly water and frost; pebbles: wind took the sand; ridge: left by a glacier"
+     }
+    ]
+   },
+   "materials": "paper and pencils | if you like, photos from a park website",
+   "setup": "draw or find three pictures: {pic}",
+   "ask": "your child is the land detective: who was here? what is the evidence? how sure are you, from one to five? | answer: {ans} | ask: which other force may have worked here later? | ask: what would you look for on the ground to be more sure?",
+   "watch": [
+    {
+     "see": "names a trace as a reason",
+     "means": "argues from evidence",
+     "next": "ask: could another force leave the same trace?"
+    },
+    {
+     "see": "says wind made the arch",
+     "means": "very common, also in old books",
+     "next": "ask: what does water do in a crack in the stone when it freezes?"
+    }
+   ],
+   "safety": "pictures only; on a real trip: cliffs, steep banks and quarries: stay well back from the edge and well away from the foot, no climbing: they can break without warning; never on or under a glacier or a dune slope without a grown-up who knows the place"
+  }
+ ],
+ "left_out": {
+  "ice that breaks rock in cracks": "covered by mechanical-weathering",
+  "windbreaks and farming": "in soil-conservation"
+ },
+ "sources": [
+  "https://www.nps.gov/arch/learn/nature/geologicformations.htm",
+  "https://www.nps.gov/subjects/geology/aeolian-landforms.htm",
+  "https://nsidc.org/learn/parts-cryosphere/glaciers/science-glaciers",
+  "https://www.usgs.gov/centers/new-york-water-science-center/science/long-island-topography (opened by the checker: two moraines and an outwash plain, ice age about 22,000 years ago)",
+  "https://www.usgs.gov/geology-and-ecology-of-national-parks/geology-cape-cod-national-seashore (opened by the checker: moraines and outwash; ice about 23,000 years ago, gone 15,000 years ago)"
+ ]
+}

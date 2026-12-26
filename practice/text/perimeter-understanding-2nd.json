@@ -1,0 +1,126 @@
+{
+ "title": "Perimeter: the way around a shape",
+ "intro": "Your child is learning that perimeter is how far it is along the edge of a shape, once all the way around and back to the start. It works for every shape with straight sides, and lines inside the shape do not count.",
+ "errors": {
+  "leaves-a-side-out": {
+   "means": "Your child may have missed a side.",
+   "next": "Ask your child to touch each number while adding it, and to stop when back at the start."
+  },
+  "walks-past-the-start": {
+   "means": "Your child may have counted the first side again at the end.",
+   "next": "Mark the start and say, \"The walk ends there.\""
+  },
+  "stops-at-the-next-corner": {
+   "means": "Your child may read \"back\" as \"to a corner.\"",
+   "next": "The walk ends where it began. Ask your child to put a finger there."
+  },
+  "gives-the-whole-way": {
+   "means": "Your child may have taken only the first of two steps.",
+   "next": "Some of the way is behind the ant. Ask your child to take it away."
+  },
+  "repeats-a-number": {
+   "means": "Your child may have mixed up what is done and what is left.",
+   "next": "Ask, \"Is this behind the ant or in front of it?\""
+  }
+ },
+ "tasks": {
+  "once-around-for-the-ant": {
+   "title": "Once around for the ant",
+   "about": "This checks whether your child can add all the sides of any shape."
+  },
+  "how-far-is-it-still": {
+   "title": "How far is it still?",
+   "about": "This checks whether your child can find how far it still is when part of the way is walked."
+  },
+  "walk-the-tape": {
+   "title": "Walk the tape",
+   "materials": "Tape that comes off the floor easily, a free piece of floor, paper and a pencil.",
+   "setup": "Tape this shape on the floor: {s}. Make each side at least three of your child’s shoes long. Choose a corner for the start and mark it.",
+   "say": "Say, \"Walk along the tape once around, heel to toe, and count your steps.\" First ask, \"Which side will take the most steps?\" Your child counts each side alone, and you write the numbers. Ask, \"How many steps is it all the way around? How do you know that you are done?\" There should be {n} numbers. Then ask, \"Would it change if you started at another corner?\"",
+   "watch": [
+    {
+     "see": "Adds all the numbers, one for each side, and stops at the start.",
+     "means": "Your child has the idea of once around.",
+     "next": "Ask, \"How many steps for two times around?\""
+    },
+    {
+     "see": "Goes on past the start.",
+     "means": "Your child may be counting and not looking for the start.",
+     "next": "Put a toy on the start corner."
+    },
+    {
+     "see": "Steps across the inside.",
+     "means": "Your child may be thinking of the space and not of the edge.",
+     "next": "Say, \"The ant may only walk on the tape.\""
+    },
+    {
+     "see": "Gets another number the second time.",
+     "means": "That is normal, since steps are not all alike.",
+     "next": "Ask, \"What could we use that is always the same length?\""
+    }
+   ],
+   "safety": "Clear the floor around the tape. Take the tape off afterward, since loose ends can trip somebody."
+  },
+  "small-shape-long-walk": {
+   "title": "Small shape, long walk",
+   "materials": "Squared paper with large squares, and two pencils of different colors.",
+   "setup": "Draw two shapes on the lines. First draw {a}. Then draw {b}.",
+   "say": "Before counting ask, \"An ant walks around each one. Which walk is longer? Make a mark on your guess.\" Your child goes around with a colored pencil, one step for each side of a small square, and counts. Then count the squares inside. Answer for the longer walk: {y}. To check: {x}. Ask, \"How can that be?\"",
+   "watch": [
+    {
+     "see": "Says that bends make the edge longer, or that the squares inside do not tell the walk.",
+     "means": "Your child keeps the edge and the inside apart.",
+     "next": "Ask, \"Can you draw two shapes with 8 squares each, one with a short walk and one with a long walk?\""
+    },
+    {
+     "see": "Chooses the one that looks larger.",
+     "means": "That is a very common first guess.",
+     "next": "Let the ant walk both, with a finger."
+    },
+    {
+     "see": "Counts squares when you ask for steps.",
+     "means": "Your child may be mixing the inside with the edge.",
+     "next": "Say, \"A step is one side of a square, on the line.\""
+    },
+    {
+     "see": "Misses steps inside a bend.",
+     "means": "That is easy to do.",
+     "next": "Mark the start and color every step."
+    }
+   ]
+  },
+  "does-this-line-count": {
+   "title": "Does this line count?",
+   "materials": "Paper, a pencil and a ruler.",
+   "setup": "Draw this, about as large as your hand: {d}.",
+   "say": "Say, \"Mia wants to know the way around the whole shape. She added every line she saw.\" Ask, \"Is that right? Which lines would the ant walk on?\" Your child goes over them in color. Answer: {a}. Then your child draws a shape with a line that is only there to fool you.",
+   "watch": [
+    {
+     "see": "Colors only the outer edge and says why.",
+     "means": "Your child knows what the edge is.",
+     "next": "Ask, \"Could a line inside ever be part of the walk? Around which shape?\""
+    },
+    {
+     "see": "Colors every line.",
+     "means": "Your child may take perimeter for all the lines of a drawing.",
+     "next": "Cut the shape out and ask, \"What do your fingers feel when they go around?\""
+    },
+    {
+     "see": "Says that the inner line is the way around another, smaller shape.",
+     "means": "That is true, and a good thought.",
+     "next": "Ask, \"Around which shape would that be?\""
+    }
+   ],
+   "safety": "If you cut the shape out, use blunt scissors, sitting down. Put them away after."
+  }
+ },
+ "lines": {
+  "walk": "An ant walks along the edge, once around. How far? Tap one. Then tap the check mark.",
+  "walk.tri": "An ant walks along the edge, once around. How far does it walk? Tap one. Then tap the check mark.",
+  "walk.tri.why": "A triangle has three sides. Put all three together, and the ant is back at the start.",
+  "walk.more": "An ant walks along the edge, once around. How far does it walk? Tap one. Then tap the check mark.",
+  "walk.more.why": "Put every side in once. Count the sides and count your numbers: they must match.",
+  "still.left": "How far is it still, until the ant is back at its start? Tap one. Then tap the check mark.",
+  "still.left.why": "Find the whole way around first, with all the sides together. Then take away what the ant has walked."
+ }
+}

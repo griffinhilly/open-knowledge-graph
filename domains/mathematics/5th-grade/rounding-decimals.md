@@ -24,61 +24,75 @@ status: validated
 # Rounding Decimals
 
 ## Core Idea
-Rounding decimals works exactly like rounding whole numbers: identify the place you are rounding to, look at the digit one place to the right, and round up or keep. Rounding 3.847 to the nearest tenth means looking at 4 (the hundredths digit): since 4 < 5, round down to 3.8. Rounding to the nearest hundredth: 3.847 rounds to 3.85 (since 7 >= 5). Rounding decimals is essential for reporting measurements to an appropriate precision, estimating calculations with decimals, and working with money (rounding to the nearest cent = nearest hundredth).
+Rounding to a tenth means finding the closest tenth, so 3.847 goes to 3.8. Look at the next digit to the right: if it is less than 5, your digit stays, and if it is 5 or more, it goes up. Just in the middle, both are equally close, and people agreed to go up. Round once, from the number you were given. To the nearest hundredth, 3.847 is 3.85, so say which place you round to.
 
 ## How It's Best Learned
-Use number lines showing intervals between consecutive tenths or hundredths to visualize "which is closer." Connect to money contexts: rounding $3.847 to the nearest cent. Practice rounding the same number to different places (nearest whole, tenth, hundredth) to reinforce that the target place determines the result.
+You need a ruler, paper and a pencil.
+
+1. Draw a line 10 centimeters long. Write 2.4 at the left end and 2.5 at the right end. Each centimeter is one hundredth.
+2. Mark the middle: 2.45.
+3. Where does 2.449 lie? It is just before the middle, so it is closer to 2.4.
+4. Now the short way. The digit after the tenths is 4, less than 5, so it stays 2.4.
+5. Round 6.97, which lies between 6.9 and 7.0. You get 7.0, and the zero shows that you rounded to tenths.
+6. Turn it around. Which numbers round to 3.8? Those from 3.75 up to just below 3.85.
+7. Think how exact you need to be. A price needs cents. For a shelf that must fit, do not round up.
+
+If you are stuck, write the two neighbors down and ask which is closer.
 
 ## Common Misconceptions
-- Rounding sequentially (rounding 2.449 to nearest tenth by first rounding to 2.45, then to 2.5) instead of looking at the digit directly after the target place.
-- Confusion about which digit to examine (looking at the digit in the target place instead of the digit after it).
-- Truncating instead of rounding (just dropping digits after the target place without checking whether to round up).
+- You may round twice: 2.449 to 2.45 to 2.5. Look at the number itself, which lies before the middle.
+- You may just cut off. 2.78 is closer to 2.8 than to 2.7.
+- You may always go up. 2.73 is closer to 2.7.
+- You may take one away when the digit stays. 2.73 is not 2.6.
+- You may lose the zero. 6.97 to the nearest tenth is 7.0.
 
 ## Questions
 
 ```yaml
-- question: "A student rounds 2.449 to the nearest tenth by first rounding to 2.45 (the 9 rounds up), then rounding 2.45 to 2.5. Their answer is 2.5. What is wrong?"
+- question: "Somebody rounds 2.449 to the nearest tenth: first to 2.45, then to 2.5. What is wrong?"
   type: multiple-choice
   options:
-    - "Nothing — 2.5 is the correct answer when rounding 2.449 to the nearest tenth"
-    - "Rounding should always be done right to left, not left to right"
-    - "Rounding twice is wrong — look only at the hundredths digit (4), which gives 2.4"
-    - "The student should look at all digits after the tenths place and average them"
+    - "Nothing: 2.5 is right"
+    - "You must start at the left digit, so it should have been 3"
+    - "Rounding twice: 2.449 lies closer to 2.4"
+    - "It should be 2.45, because all digits but the last one stay"
   answer: 2
-  explanation: "Rounding is a single-step operation: identify the target place (tenths = 4), look one digit to the right (hundredths = 4), and since 4 < 5, keep the tenths digit as 4. Answer: 2.4. Rounding twice is the most common error — the student lets the distant 9 'cascade' through successive roundings to change the answer. The rule is absolute: look only at the single digit directly after the target place."
+  explanation: "The middle between 2.4 and 2.5 is 2.45, and 2.449 lies before it. Look only at the hundredths, 4: it stays 2.4."
 
-- question: "What is 4.862 rounded to the nearest tenth?"
+- question: "What is 4.862, rounded to the nearest tenth?"
   type: multiple-choice
   options:
-    - "4.8 — the tenths digit is 8, so keep it"
-    - "4.9 — the hundredths digit is 6, which is ≥ 5, so round the tenths digit up from 8 to 9"
-    - "4.86 — keep two decimal places"
-    - "5.0 — round up to the nearest whole number"
+    - "4.8: the 8 stays and the rest is cut off"
+    - "4.9: it is closer to 4.9 than to 4.8"
+    - "4.86: the last digit is cut off, the rest stays"
+    - "5: it is closer to 5"
   answer: 1
-  explanation: "Target place: tenths (digit = 8). Look one place right: hundredths digit = 6. Since 6 ≥ 5, round up the tenths digit: 8 becomes 9. Result: 4.9. The trap answers are 4.8 (rounding down when you shouldn't) and 4.86 (not actually rounding — just truncating at two places). Option D over-rounds to the whole number place, which wasn't asked."
+  explanation: "The tenths digit is 8 and the next one is 6, which is 5 or more, so go up to 4.9. 4.86 is right to the nearest hundredth, and 5 to the nearest whole number."
 
 - question: "To round 3.7453 to the nearest hundredth, you look at the thousandths digit (5) and round up, giving 3.75."
   type: true-false
   answer: true
-  explanation: "Target place: hundredths (digit = 4). Look one place right: thousandths digit = 5. Since 5 ≥ 5, round up the hundredths digit from 4 to 5. Result: 3.75. This is the rule applied correctly — the thousandths digit (5) is the single digit examined, it meets the threshold, and the hundredths digit increments by 1. The digits beyond thousandths (the 3) are irrelevant."
+  explanation: "The next digit is 5, so 4 hundredths become 5. The answer is 3.75."
 
 - question: "Rounding 6.95 to the nearest tenth gives 6.9, because 9 is already the digit in the tenths place so you keep it."
   type: true-false
   answer: false
-  explanation: "The digit in the tenths place (9) is what you're rounding — don't look at it to decide whether to round, look at the digit after it. The hundredths digit is 5. Since 5 ≥ 5, you round UP the tenths digit: 9 + 1 = 10. That carries over, so the tenths become 0 and the ones digit increases: 6.95 rounds to 7.0. This carry-over case trips up many students because it changes more than just the tenths digit."
+  explanation: "6.95 is just in the middle, so go up. Ten tenths make a whole, so you get 7.0."
 
 - question: "A classmate rounds 5.349 to the nearest tenth by first rounding to 5.35, then to 5.4. Explain why this is wrong and give the correct answer."
   type: short-answer
-  answer: "The classmate rounded twice — this is the cascade error. The correct procedure is to look at only the single digit immediately after the tenths place. The tenths digit is 3; look one place right to the hundredths digit, which is 4. Since 4 < 5, keep the tenths digit as 3 and drop everything after it. The correct answer is 5.3. The 9 in the thousandths place is never consulted — it does not matter."
-  explanation: "Cascading roundings compound errors. The first round (to 5.35) incorrectly elevated the hundredths digit from 4 to 5; then the second round used that inflated digit to push the tenths up. Each rounding step introduces distortion — real rounding is always one look to the right of the target, full stop. This is why the rule 'look only at the digit directly after the target place' exists as an absolute."
+  answer: "The classmate rounded twice. 5.349 lies before the middle, 5.35, so it rounds to 5.3."
+  explanation: "Look at only the hundredths digit, 4. It is less than 5, so the tenths stay 3."
 ```
 
 ## Explainer
 
-You already know how to round whole numbers — rounding 347 to the nearest ten means asking whether 347 is closer to 340 or 350, and since 7 ≥ 5 you round up to 350. Rounding decimals works by exactly the same rule: identify the **target place** you want to round to, look at the digit **one place to the right**, and round up if that digit is 5 or greater, or keep (round down) if it is less than 5. The place value system you learned for decimals — tenths, hundredths, thousandths — simply extends the same structure to the right of the decimal point.
+You already know how to round whole numbers. To round 347 to the nearest ten, you ask whether it is closer to 340 or 350. The next digit is 7, which is 5 or more, so you round up to 350.
 
-Let's walk through 3.847 rounded to the nearest tenth. The tenths place holds the digit 8. Look one place to the right: the hundredths digit is 4. Since 4 < 5, you keep the tenths digit as is and drop everything after it: 3.8. Now round the same number to the nearest hundredth. The hundredths place holds 4. Look one place to the right: the thousandths digit is 7. Since 7 ≥ 5, round up the hundredths digit from 4 to 5: 3.85. Your ability to **compare decimals** — knowing that 3.847 is between 3.84 and 3.85, and closer to 3.85 — is what makes the "which way do I round?" question visually intuitive on a number line.
+Decimals work the same way. First find the place you want to round to. Then look at the digit just to the right of it. If that digit is 5 or more, round up. If it is less than 5, keep your digit as it is.
 
-The most important rule to remember is: look only at the single digit directly after your target place. Do not cascade. If you want to round 2.449 to the nearest tenth, look only at the hundredths digit (4) — not at the thousandths digit (9). Since 4 < 5, the answer is 2.4. It does not matter that there is a 9 lurking two places out. Rounding is always a single-step look-right operation, not a chain of successive roundings.
+Try 3.847, rounded to the nearest tenth. The tenths digit is 8. The next digit is 4, which is less than 5. So the answer is 3.8. Now round 3.847 to the nearest hundredth. The hundredths digit is 4. The next digit is 7, so the 4 goes up to 5. The answer is 3.85. On a number line, 3.847 lies between 3.84 and 3.85, closer to 3.85.
 
-The practical value of rounding decimals shows up immediately in money and measurement. A price computed as $12.847 rounds to $12.85 (nearest cent = nearest hundredth). A measured length of 4.8362 meters rounds to 4.8 meters (nearest tenth) for a construction estimate. Rounding is about choosing an **appropriate precision** — keeping enough digits that the number is still useful, but not so many that you are reporting more accuracy than the situation warrants. Your estimation skills tell you when a rounded answer is sensible; your decimal place value knowledge tells you exactly how to produce it.
+Remember to look at only one digit, the one right after your place. Round 2.449 to the nearest tenth. Look at the 4 in the hundredths. It is less than 5, so the answer is 2.4. The 9 at the end does not matter. Do not round one step at a time.
+
+You will use this with money and measuring. A price of $12.847 rounds to $12.85, which is to the nearest cent. A length of 4.8362 meters rounds to 4.8 meters. Keep enough digits to be useful, but not more than you need.

@@ -1,0 +1,1013 @@
+{
+ "topic": "sequences-and-series-logic",
+ "understand": {
+  "order": "in a sequence the place counts: 3, 5, 7 is not 7, 5, 3",
+  "set_": "in a set only what is in it counts",
+  "any_": "a sequence needs no rule, and it need not be made of numbers",
+  "series": "a series is what you write when you add the numbers of a sequence; its sum can be found from both ends when the step is always the same"
+ },
+ "can": {
+  "down": {
+   "claim": "produce",
+   "does": "finds a missing number in a row that goes down"
+  },
+  "order": {
+   "claim": "recognize",
+   "does": "tells whether the order changes something"
+  },
+  "add": {
+   "claim": "produce",
+   "does": "adds the first numbers of a row"
+  },
+  "orders": {
+   "claim": "produce",
+   "does": "finds all orders of three things"
+  },
+  "ends": {
+   "claim": "explain",
+   "does": "adds a long row in pairs and says why it works"
+  },
+  "must": {
+   "claim": "transfer",
+   "does": "finds which steps must stay in order"
+  }
+ },
+ "errors": {
+  "adds-one-too-few": {
+   "looks": "leaves out one number",
+   "suggests": "may lose count, or skip the first one",
+   "next": "put a mark under each number you add"
+  },
+  "adds-one-too-many": {
+   "looks": "adds one number too many",
+   "suggests": "may lose count",
+   "next": "put a mark under each number you add"
+  },
+  "adds-them-all": {
+   "looks": "adds every number that is shown",
+   "suggests": "may read past how many are asked for",
+   "next": "put a mark under each number you add"
+  },
+  "counts-on-by-one": {
+   "looks": "goes on by one",
+   "suggests": "may not see the step",
+   "next": "write each step between the numbers"
+  },
+  "gives-the-last-number": {
+   "looks": "gives the last of the numbers, not the sum",
+   "suggests": "may mix up the place and the sum",
+   "next": "ask: what does add mean here? put plus signs between the numbers"
+  },
+  "gives-the-step": {
+   "looks": "gives the step, not the number",
+   "suggests": "may stop when the step is found",
+   "next": "ask: which number stands in the empty place?"
+  },
+  "goes-the-wrong-way": {
+   "looks": "adds the step where the row goes down",
+   "suggests": "may see the step, but not that the numbers get smaller",
+   "next": "read the row aloud and ask: does it get larger or smaller?"
+  },
+  "thinks-order-always-matters": {
+   "looks": "says the order matters, though nothing changes",
+   "suggests": "may think of a usual order",
+   "next": "swap two of them: is anything different?"
+  },
+  "thinks-order-does-not-matter": {
+   "looks": "says the order does not matter, though it changes the thing",
+   "suggests": "may look only at what is there",
+   "next": "swap two of them: is it still the same?"
+  },
+  "wrong-group": {
+   "looks": "picks a group that does not fit",
+   "suggests": "may be guessing, or may not know yet what the question means",
+   "next": "say in your own words what the question asks, then try one easy number"
+  }
+ },
+ "tasks": [
+  {
+   "id": "down-the-stairs",
+   "can": "down",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "numberRule",
+   "params": {
+    "kinds": [
+     "take"
+    ],
+    "step": [
+     6,
+     25
+    ],
+    "max": 400,
+    "missing": true
+   },
+   "items": 8
+  },
+  {
+   "id": "does-the-order-matter",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "order",
+    "groups": {
+     "yes": "then it is something else",
+     "no": "then it is still the same"
+    },
+    "items": [
+     {
+      "t": "the digits of a phone number",
+      "g": "yes",
+      "e": {
+       "no": "thinks-order-does-not-matter"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "the letters in the word tar",
+      "g": "yes",
+      "e": {
+       "no": "thinks-order-does-not-matter"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "the notes of a tune",
+      "g": "yes",
+      "e": {
+       "no": "thinks-order-does-not-matter"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "the numbers 3, 5, 7 as a sequence",
+      "g": "yes",
+      "e": {
+       "no": "thinks-order-does-not-matter"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "socks and shoes, when you put them on",
+      "g": "yes",
+      "e": {
+       "no": "thinks-order-does-not-matter"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "the digits of 123",
+      "g": "yes",
+      "e": {
+       "no": "thinks-order-does-not-matter"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "the cars of a train, when you want to say which is first",
+      "g": "yes",
+      "e": {
+       "no": "thinks-order-does-not-matter"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "the pages of a story",
+      "g": "yes",
+      "e": {
+       "no": "thinks-order-does-not-matter"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "the words in: the dog sees the cat",
+      "g": "yes",
+      "e": {
+       "no": "thinks-order-does-not-matter"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "the turns on the way to school",
+      "g": "yes",
+      "e": {
+       "no": "thinks-order-does-not-matter"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "the letters of a secret word for a door",
+      "g": "yes",
+      "e": {
+       "no": "thinks-order-does-not-matter"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "first place, second place, third place in a race",
+      "g": "yes",
+      "e": {
+       "no": "thinks-order-does-not-matter"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "open the door, walk through",
+      "g": "yes",
+      "e": {
+       "no": "thinks-order-does-not-matter"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "the numbers in 10 − 4",
+      "g": "yes",
+      "e": {
+       "no": "thinks-order-does-not-matter"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "add 1, then double",
+      "g": "yes",
+      "e": {
+       "no": "thinks-order-does-not-matter"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "the rows of a flag with three different stripes",
+      "g": "yes",
+      "e": {
+       "no": "thinks-order-does-not-matter"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "put a letter in an envelope, close the envelope",
+      "g": "yes",
+      "e": {
+       "no": "thinks-order-does-not-matter"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "the coins in your pocket",
+      "g": "no",
+      "e": {
+       "yes": "thinks-order-always-matters"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "the numbers 3, 5, 7 as a set",
+      "g": "no",
+      "e": {
+       "yes": "thinks-order-always-matters"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "the numbers in 4 + 9 + 6",
+      "g": "no",
+      "e": {
+       "yes": "thinks-order-always-matters"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "the apples in a bag",
+      "g": "no",
+      "e": {
+       "yes": "thinks-order-always-matters"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "the friends you invite to a party",
+      "g": "no",
+      "e": {
+       "yes": "thinks-order-always-matters"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "the things on a shopping list",
+      "g": "no",
+      "e": {
+       "yes": "thinks-order-always-matters"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "the colors in a box of crayons",
+      "g": "no",
+      "e": {
+       "yes": "thinks-order-always-matters"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "the numbers in 2 × 5 × 3",
+      "g": "no",
+      "e": {
+       "yes": "thinks-order-always-matters"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "the names of all children in a class",
+      "g": "no",
+      "e": {
+       "yes": "thinks-order-always-matters"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "which toppings lie on a salad",
+      "g": "no",
+      "e": {
+       "yes": "thinks-order-always-matters"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "the cards you hold in your hand in a game",
+      "g": "no",
+      "e": {
+       "yes": "thinks-order-always-matters"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "the stamps in a collection",
+      "g": "no",
+      "e": {
+       "yes": "thinks-order-always-matters"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "the players of a team",
+      "g": "no",
+      "e": {
+       "yes": "thinks-order-always-matters"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "the factors of 6: 1, 2, 3, 6",
+      "g": "no",
+      "e": {
+       "yes": "thinks-order-always-matters"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "the animals that live on a farm",
+      "g": "no",
+      "e": {
+       "yes": "thinks-order-always-matters"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "the socks in a drawer",
+      "g": "no",
+      "e": {
+       "yes": "thinks-order-always-matters"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "the weights on one side of a scale",
+      "g": "no",
+      "e": {
+       "yes": "thinks-order-always-matters"
+      },
+      "w": "w33"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "add-the-first-ones",
+   "can": "add",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "add",
+    "items": [
+     {
+      "id": "s0",
+      "show": "16, 21, 26, 31, 36, 41 …",
+      "a": "63",
+      "no": {
+       "94": "adds-one-too-many",
+       "171": "adds-them-all"
+      }
+     },
+     {
+      "id": "s1",
+      "show": "9, 13, 17, 21, 25, 29 …",
+      "a": "85",
+      "no": {
+       "25": "gives-the-last-number",
+       "114": "adds-one-too-many"
+      }
+     },
+     {
+      "id": "s2",
+      "show": "17, 14, 11, 8, 5, 2 …",
+      "a": "55",
+      "no": {
+       "5": "gives-the-last-number",
+       "50": "adds-one-too-few"
+      }
+     },
+     {
+      "id": "s3",
+      "show": "3, 8, 13, 18, 23, 28 …",
+      "a": "24",
+      "no": {
+       "42": "adds-one-too-many",
+       "93": "adds-them-all"
+      }
+     },
+     {
+      "id": "s4",
+      "show": "17, 22, 27, 32, 37, 42 …",
+      "a": "135",
+      "no": {
+       "37": "gives-the-last-number",
+       "177": "adds-one-too-many"
+      }
+     },
+     {
+      "id": "s5",
+      "show": "14, 24, 34, 44, 54, 64 …",
+      "a": "170",
+      "no": {
+       "54": "gives-the-last-number",
+       "116": "adds-one-too-few"
+      }
+     },
+     {
+      "id": "s6",
+      "show": "18, 21, 24, 27, 30, 33 …",
+      "a": "63",
+      "no": {
+       "90": "adds-one-too-many",
+       "153": "adds-them-all"
+      }
+     },
+     {
+      "id": "s7",
+      "show": "9, 16, 23, 30, 37, 44 …",
+      "a": "115",
+      "no": {
+       "37": "gives-the-last-number",
+       "159": "adds-one-too-many"
+      }
+     },
+     {
+      "id": "s8",
+      "show": "11, 9, 7, 5, 3, 1 …",
+      "a": "27",
+      "no": {
+       "7": "gives-the-last-number",
+       "20": "adds-one-too-few"
+      }
+     },
+     {
+      "id": "s9",
+      "show": "4, 6, 8, 10, 12, 14 …",
+      "a": "18",
+      "no": {
+       "28": "adds-one-too-many",
+       "54": "adds-them-all"
+      }
+     },
+     {
+      "id": "s10",
+      "show": "14, 16, 18, 20, 22, 24 …",
+      "a": "68",
+      "no": {
+       "20": "gives-the-last-number",
+       "90": "adds-one-too-many"
+      }
+     },
+     {
+      "id": "s11",
+      "show": "7, 9, 11, 13, 15, 17 …",
+      "a": "55",
+      "no": {
+       "15": "gives-the-last-number",
+       "40": "adds-one-too-few"
+      }
+     },
+     {
+      "id": "s12",
+      "show": "10, 14, 18, 22, 26, 30 …",
+      "a": "64",
+      "no": {
+       "90": "adds-one-too-many",
+       "120": "adds-them-all"
+      }
+     },
+     {
+      "id": "s13",
+      "show": "9, 11, 13, 15, 17, 19 …",
+      "a": "65",
+      "no": {
+       "17": "gives-the-last-number",
+       "84": "adds-one-too-many"
+      }
+     },
+     {
+      "id": "s14",
+      "show": "17, 23, 29, 35, 41, 47 …",
+      "a": "69",
+      "no": {
+       "29": "gives-the-last-number",
+       "40": "adds-one-too-few"
+      }
+     },
+     {
+      "id": "s15",
+      "show": "12, 15, 18, 21, 24, 27 …",
+      "a": "45",
+      "no": {
+       "66": "adds-one-too-many",
+       "117": "adds-them-all"
+      }
+     },
+     {
+      "id": "s16",
+      "show": "12, 22, 32, 42, 52, 62 …",
+      "a": "66",
+      "no": {
+       "32": "gives-the-last-number",
+       "108": "adds-one-too-many"
+      }
+     },
+     {
+      "id": "s17",
+      "show": "1, 8, 15, 22, 29, 36 …",
+      "a": "24",
+      "no": {
+       "15": "gives-the-last-number",
+       "9": "adds-one-too-few"
+      }
+     },
+     {
+      "id": "s18",
+      "show": "5, 8, 11, 14, 17, 20 …",
+      "a": "38",
+      "no": {
+       "55": "adds-one-too-many",
+       "75": "adds-them-all"
+      }
+     },
+     {
+      "id": "s19",
+      "show": "1, 8, 15, 22, 29, 36 …",
+      "a": "46",
+      "no": {
+       "22": "gives-the-last-number",
+       "75": "adds-one-too-many"
+      }
+     },
+     {
+      "id": "s20",
+      "show": "13, 18, 23, 28, 33, 38 …",
+      "a": "115",
+      "no": {
+       "33": "gives-the-last-number",
+       "82": "adds-one-too-few"
+      }
+     },
+     {
+      "id": "s21",
+      "show": "5, 8, 11, 14, 17, 20 …",
+      "a": "24",
+      "no": {
+       "38": "adds-one-too-many",
+       "75": "adds-them-all"
+      }
+     },
+     {
+      "id": "s22",
+      "show": "1, 5, 9, 13, 17, 21 …",
+      "a": "15",
+      "no": {
+       "9": "gives-the-last-number",
+       "28": "adds-one-too-many"
+      }
+     },
+     {
+      "id": "s23",
+      "show": "8, 15, 22, 29, 36, 43 …",
+      "a": "110",
+      "no": {
+       "36": "gives-the-last-number",
+       "74": "adds-one-too-few"
+      }
+     },
+     {
+      "id": "s24",
+      "show": "1, 11, 21, 31, 41, 51 …",
+      "a": "33",
+      "no": {
+       "64": "adds-one-too-many",
+       "156": "adds-them-all"
+      }
+     },
+     {
+      "id": "s25",
+      "show": "14, 17, 20, 23, 26, 29 …",
+      "a": "100",
+      "no": {
+       "26": "gives-the-last-number",
+       "129": "adds-one-too-many"
+      }
+     },
+     {
+      "id": "s26",
+      "show": "12, 10, 8, 6, 4, 2 …",
+      "a": "36",
+      "no": {
+       "6": "gives-the-last-number",
+       "30": "adds-one-too-few"
+      }
+     },
+     {
+      "id": "s27",
+      "show": "12, 15, 18, 21, 24, 27 …",
+      "a": "66",
+      "no": {
+       "90": "adds-one-too-many",
+       "117": "adds-them-all"
+      }
+     },
+     {
+      "id": "s28",
+      "show": "17, 22, 27, 32, 37, 42 …",
+      "a": "66",
+      "no": {
+       "27": "gives-the-last-number",
+       "98": "adds-one-too-many"
+      }
+     },
+     {
+      "id": "s29",
+      "show": "2, 7, 12, 17, 22, 27 …",
+      "a": "38",
+      "no": {
+       "17": "gives-the-last-number",
+       "21": "adds-one-too-few"
+      }
+     },
+     {
+      "id": "s30",
+      "show": "11, 14, 17, 20, 23, 26 …",
+      "a": "62",
+      "no": {
+       "85": "adds-one-too-many",
+       "111": "adds-them-all"
+      }
+     },
+     {
+      "id": "s31",
+      "show": "10, 15, 20, 25, 30, 35 …",
+      "a": "45",
+      "no": {
+       "20": "gives-the-last-number",
+       "70": "adds-one-too-many"
+      }
+     },
+     {
+      "id": "s32",
+      "show": "15, 13, 11, 9, 7, 5 …",
+      "a": "55",
+      "no": {
+       "7": "gives-the-last-number",
+       "48": "adds-one-too-few"
+      }
+     },
+     {
+      "id": "s33",
+      "show": "1, 7, 13, 19, 25, 31 …",
+      "a": "21",
+      "no": {
+       "40": "adds-one-too-many",
+       "96": "adds-them-all"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "all-the-orders",
+   "can": "orders",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "3, 5 and 7",
+      "n": 6,
+      "a": "357, 375, 537, 573, 735, 753, each read as three numbers"
+     },
+     {
+      "c": "the letters A, R and T",
+      "n": 6,
+      "a": "ART, ATR, RAT, RTA, TAR, TRA; three of them are words"
+     },
+     {
+      "c": "the letters A, E and T",
+      "n": 6,
+      "a": "AET, ATE, EAT, ETA, TAE, TEA; ATE, EAT and TEA are words"
+     },
+     {
+      "c": "two red squares and one blue circle, the red ones just alike",
+      "n": 3,
+      "a": "blue first, blue in the middle, blue last; two slips that are alike make fewer orders"
+     }
+    ]
+   },
+   "materials": "slips of paper with {c}",
+   "setup": "lay the slips in a row",
+   "ask": "say: this is one sequence. Make all the others that use each slip once, and write them down | ask before: how many will there be? | ask: how do you know that you have them all? | then: how many sets are they? | answer: {n} sequences: {a}; but only one set, since the same slips are in all of them",
+   "watch": [
+    {
+     "see": "keeps the first one still and changes the rest",
+     "means": "may have a way that finds all of them",
+     "next": "ask: how many begin with each slip?"
+    },
+    {
+     "see": "writes the same one twice",
+     "means": "may have no order",
+     "next": "read the list together and cross out twins"
+    },
+    {
+     "see": "guesses the number of orders from the number of slips",
+     "means": "may think only of who stands first",
+     "next": "lay them out: does the guess hold?"
+    },
+    {
+     "see": "says they are all the same",
+     "means": "may think of the set",
+     "next": "ask: would you read them the same way aloud?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "from-both-ends",
+   "can": "ends",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "1 + 2 + 3 + … + 10",
+      "n": 10,
+      "p": 5,
+      "q": 11,
+      "e": "1 + 10, 2 + 9, 3 + 8",
+      "t": 55
+     },
+     {
+      "r": "1 + 2 + 3 + … + 20",
+      "n": 20,
+      "p": 10,
+      "q": 21,
+      "e": "1 + 20, 2 + 19, 3 + 18",
+      "t": 210
+     },
+     {
+      "r": "3 + 6 + 9 + … + 24",
+      "n": 8,
+      "p": 4,
+      "q": 27,
+      "e": "3 + 24, 6 + 21, 9 + 18",
+      "t": 108
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {r}, a row of {n} numbers with the same step",
+   "ask": "ask: how much is it altogether? guess first | then: add the first and the last; the second and the second to last; what do you notice? | ask: how many such pairs are there? | ask: why do the pairs all make the same? | answer: {e}: always {q}; {p} pairs, {p} × {q} = {t}",
+   "watch": [
+    {
+     "see": "says that one side goes up as much as the other goes down",
+     "means": "may see why it works",
+     "next": "ask: does it work for 1 + 2 + 4 + 8? no: the steps differ"
+    },
+    {
+     "see": "adds one by one",
+     "means": "right too, but long",
+     "next": "ask: which two make a round number?"
+    },
+    {
+     "see": "counts the pairs twice",
+     "means": "may take as many pairs as numbers",
+     "next": "cross out each number once it is used"
+    },
+    {
+     "see": "asks what happens with an odd number of numbers",
+     "means": "a good question",
+     "next": "try 1 + 2 + 3 + 4 + 5: the one in the middle stays alone"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "must-it-be-in-that-order",
+   "can": "must",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "put on the left sock, put on the right sock, put on the left shoe, put on the right shoe",
+      "a": "each sock comes before its own shoe; left and right may trade places"
+     },
+     {
+      "s": "write a letter, fold it, put it in the envelope, close the envelope, write the address on the envelope",
+      "a": "write, fold, put in, close must stay in this order; the address can be written at any time"
+     },
+     {
+      "s": "take a bowl, put in cereal, put in cold milk, get a spoon, eat",
+      "a": "the bowl comes first of the three with cereal and milk, and eating is last; the spoon can come at any time before eating; cereal or milk first is a matter of taste"
+     }
+    ]
+   },
+   "materials": "slips of paper, a pencil",
+   "setup": "write each step on a slip and mix them: {s}",
+   "ask": "ask: which order works? is there more than one? | find two steps that may trade places, and two that may not; say why | answer: {a}",
+   "watch": [
+    {
+     "see": "says why a step needs another one before it",
+     "means": "may see what order is for",
+     "next": "ask: which step needs the most others before it?"
+    },
+    {
+     "see": "gives the order as it is always done at home",
+     "means": "a habit is not a must",
+     "next": "ask: what would go wrong the other way round?"
+    },
+    {
+     "see": "finds more than one order that works",
+     "means": "right",
+     "next": "write them side by side"
+    },
+    {
+     "see": "thinks that everything can be swapped",
+     "means": "may not act it out",
+     "next": "play it with empty hands, step by step"
+    }
+   ],
+   "safety": "only pretend, no food is needed"
+  }
+ ],
+ "left_out": {
+  "rules in words": "pattern-rules",
+  "rows that grow by more and more": "growing-patterns",
+  "sums without end": "later topic"
+ },
+ "sources": [
+  "https://www.mathsisfun.com/algebra/sequences-series.html"
+ ],
+ "lines": {
+  "add.s0": "Add the first three numbers of this row. What do you get?",
+  "add.s0.why": "16 + 21 + 26 = 63",
+  "add.s1": "Add the first five numbers of this row. What do you get?",
+  "add.s1.why": "9 + 13 + 17 + 21 + 25 = 85",
+  "add.s2": "Add the first five numbers of this row. What do you get?",
+  "add.s2.why": "17 + 14 + 11 + 8 + 5 = 55",
+  "add.s3": "Add the first three numbers of this row. What do you get?",
+  "add.s3.why": "3 + 8 + 13 = 24",
+  "add.s4": "Add the first five numbers of this row. What do you get?",
+  "add.s4.why": "17 + 22 + 27 + 32 + 37 = 135",
+  "add.s5": "Add the first five numbers of this row. What do you get?",
+  "add.s5.why": "14 + 24 + 34 + 44 + 54 = 170",
+  "add.s6": "Add the first three numbers of this row. What do you get?",
+  "add.s6.why": "18 + 21 + 24 = 63",
+  "add.s7": "Add the first five numbers of this row. What do you get?",
+  "add.s7.why": "9 + 16 + 23 + 30 + 37 = 115",
+  "add.s8": "Add the first three numbers of this row. What do you get?",
+  "add.s8.why": "11 + 9 + 7 = 27",
+  "add.s9": "Add the first three numbers of this row. What do you get?",
+  "add.s9.why": "4 + 6 + 8 = 18",
+  "add.s10": "Add the first four numbers of this row. What do you get?",
+  "add.s10.why": "14 + 16 + 18 + 20 = 68",
+  "add.s11": "Add the first five numbers of this row. What do you get?",
+  "add.s11.why": "7 + 9 + 11 + 13 + 15 = 55",
+  "add.s12": "Add the first four numbers of this row. What do you get?",
+  "add.s12.why": "10 + 14 + 18 + 22 = 64",
+  "add.s13": "Add the first five numbers of this row. What do you get?",
+  "add.s13.why": "9 + 11 + 13 + 15 + 17 = 65",
+  "add.s14": "Add the first three numbers of this row. What do you get?",
+  "add.s14.why": "17 + 23 + 29 = 69",
+  "add.s15": "Add the first three numbers of this row. What do you get?",
+  "add.s15.why": "12 + 15 + 18 = 45",
+  "add.s16": "Add the first three numbers of this row. What do you get?",
+  "add.s16.why": "12 + 22 + 32 = 66",
+  "add.s17": "Add the first three numbers of this row. What do you get?",
+  "add.s17.why": "1 + 8 + 15 = 24",
+  "add.s18": "Add the first four numbers of this row. What do you get?",
+  "add.s18.why": "5 + 8 + 11 + 14 = 38",
+  "add.s19": "Add the first four numbers of this row. What do you get?",
+  "add.s19.why": "1 + 8 + 15 + 22 = 46",
+  "add.s20": "Add the first five numbers of this row. What do you get?",
+  "add.s20.why": "13 + 18 + 23 + 28 + 33 = 115",
+  "add.s21": "Add the first three numbers of this row. What do you get?",
+  "add.s21.why": "5 + 8 + 11 = 24",
+  "add.s22": "Add the first three numbers of this row. What do you get?",
+  "add.s22.why": "1 + 5 + 9 = 15",
+  "add.s23": "Add the first five numbers of this row. What do you get?",
+  "add.s23.why": "8 + 15 + 22 + 29 + 36 = 110",
+  "add.s24": "Add the first three numbers of this row. What do you get?",
+  "add.s24.why": "1 + 11 + 21 = 33",
+  "add.s25": "Add the first five numbers of this row. What do you get?",
+  "add.s25.why": "14 + 17 + 20 + 23 + 26 = 100",
+  "add.s26": "Add the first four numbers of this row. What do you get?",
+  "add.s26.why": "12 + 10 + 8 + 6 = 36",
+  "add.s27": "Add the first four numbers of this row. What do you get?",
+  "add.s27.why": "12 + 15 + 18 + 21 = 66",
+  "add.s28": "Add the first three numbers of this row. What do you get?",
+  "add.s28.why": "17 + 22 + 27 = 66",
+  "add.s29": "Add the first four numbers of this row. What do you get?",
+  "add.s29.why": "2 + 7 + 12 + 17 = 38",
+  "add.s30": "Add the first four numbers of this row. What do you get?",
+  "add.s30.why": "11 + 14 + 17 + 20 = 62",
+  "add.s31": "Add the first three numbers of this row. What do you get?",
+  "add.s31.why": "10 + 15 + 20 = 45",
+  "add.s32": "Add the first five numbers of this row. What do you get?",
+  "add.s32.why": "15 + 13 + 11 + 9 + 7 = 55",
+  "add.s33": "Add the first three numbers of this row. What do you get?",
+  "add.s33.why": "1 + 7 + 13 = 21",
+  "order": "What if you change the order?",
+  "order.yes": "the order carries something",
+  "order.no": "only what is there counts",
+  "order.w0": "another order calls somebody else",
+  "order.w1": "rat and art are other words",
+  "order.w2": "another order is another tune",
+  "order.w3": "7, 5, 3 is another sequence",
+  "order.w4": "shoes first, and the sock cannot go on",
+  "order.w5": "321 is another number",
+  "order.w6": "another car is first",
+  "order.w7": "the end would come before the beginning",
+  "order.w8": "the cat sees the dog says something else",
+  "order.w9": "another order leads to another place",
+  "order.w10": "another order does not open it",
+  "order.w11": "another runner would win",
+  "order.w12": "you cannot walk through first",
+  "order.w13": "4 − 10 is something else",
+  "order.w14": "double, then add 1 gives another number",
+  "order.w15": "another order is another flag",
+  "order.w16": "once it is closed, the letter cannot go in",
+  "order.w17": "the money stays the same",
+  "order.w18": "7, 5, 3 is the same set",
+  "order.w19": "the sum is 19 in any order",
+  "order.w20": "it is the same bag of apples",
+  "order.w21": "the same friends come",
+  "order.w22": "you come home with the same things",
+  "order.w23": "the same colors are there",
+  "order.w24": "it makes 30 in any order",
+  "order.w25": "it is the same class",
+  "order.w26": "the same toppings are in it",
+  "order.w27": "you hold the same cards",
+  "order.w28": "it is the same collection",
+  "order.w29": "it is the same team",
+  "order.w30": "the same numbers are factors",
+  "order.w31": "the same animals live there",
+  "order.w32": "the same socks are there",
+  "order.w33": "together they weigh the same"
+ }
+}

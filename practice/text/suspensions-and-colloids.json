@@ -1,0 +1,161 @@
+{
+ "title": "Three kinds of mixtures",
+ "intro": "Your child is learning to tell three kinds of mixture apart. A solution is clear, a suspension settles when it stands, and a colloid is cloudy but stays mixed.",
+ "errors": {
+  "cloudy-is-one-thing": {
+   "means": "Your child may take every cloudy liquid for the same kind, since cloudy is what the eye sees first.",
+   "next": "Let it stand for an hour. Ask, \"Does anything sink?\""
+  },
+  "mixed-is-dissolved": {
+   "means": "Your child may think all that is stirred in has dissolved, since after stirring it all looks even.",
+   "next": "Wait and look at the bottom."
+  },
+  "color-is-cloudy": {
+   "means": "Your child may take a colored clear liquid for a cloudy one, since color and cloudiness both change the look.",
+   "next": "Ask, \"Can you read print through it?\""
+  },
+  "stays-mixed-forever": {
+   "means": "Your child may think a shaken mix will stay so, since it looks even right after shaking.",
+   "next": "Set it down and look again after ten minutes."
+  },
+  "filter-does-all": {
+   "means": "Your child may think a filter can part everything, since it works so well with sand.",
+   "next": "Pour milk through a coffee filter. Ask, \"What stays behind?\""
+  },
+  "wrong-group": {
+   "means": "It may be a guess, or the groups may be new to your child.",
+   "next": "Read the reason together, then ask for one more thing that belongs in that group."
+  }
+ },
+ "tasks": {
+  "solution-suspension-colloid": {
+   "title": "Which of three?",
+   "about": "This checks whether your child can sort mixtures by clear or cloudy, settles or stays."
+  },
+  "what-gives-it-away": {
+   "title": "What gives it away?",
+   "about": "This checks whether your child can use standing, light and filtering as tests."
+  },
+  "stripe-of-light": {
+   "title": "A stripe of light",
+   "materials": "Two clear plastic cups of cool water, {a}, {b}, a small LED flashlight, a dim room and a clock.",
+   "setup": "Stir {a} into one cup and {b} into the other. Your child holds the flashlight against the side of the cup and looks from the front, never into the lamp.",
+   "say": "Ask first, \"In which cup will you see the beam?\" Then look. You may see this: {r}. Ask, \"What in the water throws the light back to us?\" Now leave both cups standing for an hour and look at the bottom. Answer: {k}. Ask, \"Which two tests do you need to be sure?\"",
+   "watch": [
+    {
+     "see": "Calls the colored water cloudy.",
+     "means": "Color and cloudiness get mixed up.",
+     "next": "Hold print behind the cup. Ask, \"Can you read it?\""
+    },
+    {
+     "see": "Says you must wait to know.",
+     "means": "Your child understands why one look is not enough.",
+     "next": "Ask, \"What will you look for?\""
+    },
+    {
+     "see": "Sees a faint stripe in the salt water.",
+     "means": "Dust or the powder in table salt can do that.",
+     "next": "Compare the two cups side by side. Ask, \"Which stripe is stronger?\""
+    }
+   ],
+   "safety": "Never shine the flashlight into eyes. Its battery cover is screwed shut. If a button battery is swallowed, or maybe swallowed, go to the emergency room at once, do not wait for signs. The National Battery Ingestion Hotline is 1-800-498-8666. Nobody drinks from the test cups. With a milk allergy in the home, take a different version. Take no soil from beside old painted walls or busy roads (lead), or places cats and dogs use, and wash hands after. Use plastic, not glass. Wipe up spills at once, because wet floors are slippery. Empty every cup and bowl after. Never leave water standing where a small child can reach it: a small child can drown even in a little water.",
+   "values": {
+    "salt water: hardly any stripe; water with milk: a clear stripe of light": "salt water shows hardly any stripe, and water with milk shows a clear stripe of light",
+    "sugar water: hardly any stripe; starch water: so cloudy that the beam gets lost; after an hour a white layer lies below": "sugar water shows hardly any stripe, starch water is so cloudy that the beam gets lost, and after an hour a white layer lies below",
+    "colored water: you can see through it and find no clear stripe; soil water: brown and dull at first, clearer from the top down as it stands": "you can see through colored water and find no clear stripe, and soil water is brown and dull at first, then clearer from the top down as it stands",
+    "the milky one is a colloid: it still looks the same tomorrow (pour it away tonight: milk goes bad)": "the milky one is a colloid, which still looks the same tomorrow (pour it away tonight, because milk goes bad)",
+    "color does not make a liquid cloudy; soil water is a suspension": "color does not make a liquid cloudy, and soil water is a suspension"
+   }
+  },
+  "settling-clock": {
+   "title": "The settling clock",
+   "materials": "Two clear plastic jars with tight lids, half full of cool water, a spoon of {x}, a spoon of {y}, a clock and paper.",
+   "setup": "Put one stuff in each jar, lids on tight. Your child shakes both ten times and sets them down together.",
+   "say": "Ask first, \"Which one will be clear first?\" Draw both jars right away, after one minute, after ten and after an hour. Usual result: {r}. Ask, \"What does the size of the bits have to do with it?\" Big, heavy bits sink fast, and tiny ones slowly. Ask, \"Which of these would need the words shake well on the label?\"",
+   "watch": [
+    {
+     "see": "Draws the cloudy part getting lower.",
+     "means": "Your child watches closely.",
+     "next": "Ask, \"Where is the line now?\" Mark it on the jar with tape."
+    },
+    {
+     "see": "Says it has dissolved, since it looks even.",
+     "means": "Right after shaking all mixes look alike.",
+     "next": "Ask, \"What would you see tomorrow if that were so?\""
+    }
+   ],
+   "safety": "Put only water with these things in the jars: nothing that fizzes, for gas can burst a closed jar. Take no soil from beside old painted walls or busy roads (lead), or places cats and dogs use, and wash hands after. Nobody drinks it. Keep sand out of eyes. Soil and sand go outside, not down the drain. Use plastic, not glass. Wipe up spills at once, because wet floors are slippery. Empty every cup and bowl after. Never leave water standing where a small child can reach it: a small child can drown even in a little water.",
+   "values": {
+    "the sand lies on the bottom within seconds; the soil water can stay cloudy for hours": "the sand lies on the bottom within seconds, while the soil water can stay cloudy for hours",
+    "the starch makes the water white and settles in an hour or so; the salt sinks at first and then dissolves and settles no more": "the starch makes the water white and settles in an hour or so, while the salt sinks at first and then dissolves and settles no more",
+    "sand is down at once; many grounds float or drift for a long time": "sand is down at once, while many grounds float or drift for a long time"
+   }
+  },
+  "shake-well-hunt": {
+   "title": "Shake well hunt",
+   "materials": "Paper with three columns (clear, settles, milky and stays), and a pencil.",
+   "setup": "Look together at {where}. You take things out, and your child reads and looks.",
+   "say": "Ask for each, \"Clear or cloudy? Is there a layer at the bottom or the top? Does the label say shake?\" Your child places it in a column. Examples: {some}. Ask, \"Why does nobody write shake well on a bottle of clear vinegar? Which one was hard to place?\"",
+   "watch": [
+    {
+     "see": "Places a thing in two columns.",
+     "means": "Some things are mixtures of both kinds.",
+     "next": "Ask, \"Which part settles, and which stays?\""
+    },
+    {
+     "see": "Goes only by the label.",
+     "means": "It is a good clue, but not every maker writes it.",
+     "next": "Ask, \"What can you see without the label?\""
+    }
+   ],
+   "safety": "Use food, glue and paint only, with no medicines and no cleaners: those are for a grown-up to handle. Keep bottles closed, and never shake a fizzy drink, since it can burst out. You hold any glass bottles.",
+   "values": {
+    "shake: juice with pulp, salad dressing; no need: milk from the shop, mayonnaise": "shake juice with pulp and salad dressing, with no need for milk from the shop or mayonnaise",
+    "shake or stir: poster paint; no need: white glue": "shake or stir poster paint, with no need for white glue",
+    "shake: cocoa drinks, some plant drinks, nail polish; no need: clear soda, and there shaking makes a mess": "shake cocoa drinks, some plant drinks and nail polish, with no need for clear soda, where shaking makes a mess"
+   }
+  }
+ },
+ "lines": {
+  "kind": "Clear or cloudy? Does it settle when it stands? Which kind is it? Tap one. Then tap the check mark.",
+  "kind.sol": "The bits are so tiny that light goes straight through and nothing ever sinks.",
+  "kind.sus": "The bits are big enough to sink or float up when nobody stirs.",
+  "kind.col": "The bits are too small to sink but big enough to scatter light. So it looks milky or foggy.",
+  "kind.r1": "Clear can have a color. You can still read print through it.",
+  "kind.r2": "It is yellow but clear, and nothing sinks in it.",
+  "kind.r3": "It looks like milk at first. After some time a white layer lies on the bottom.",
+  "kind.r4": "Fat and protein float in it as tiny bits. Milk from the shop does not settle in a glass.",
+  "kind.r5": "It is drops so small that they hang in the air.",
+  "kind.r6": "It has tiny drops of oil in water and vinegar. Egg keeps them apart.",
+  "kind.r7": "It has tiny bubbles of air in cream.",
+  "kind.r8": "It has tiny drops of fat in water, too small to part while it stands.",
+  "kind.r9": "It is solid bits so small that they float in the air.",
+  "kind.r10": "It has tiny drops of water in fat.",
+  "kind.r11": "It has tiny bubbles of gas in soapy water.",
+  "kind.r12": "It has tiny bubbles of air in a sugar mass.",
+  "kind.r13": "It has tiny bits spread in water that do not sink.",
+  "kind.r14": "It is drops so small that rising air holds them up.",
+  "susp.wait": "What was in that one? Tap one. Then tap the check mark.",
+  "susp.wait.why": "Starch grains sink. Milk stays milky, and salt water is clear.",
+  "susp.beam": "Which one is a solution? Tap one. Then tap the check mark.",
+  "susp.beam.why": "In a solution the bits are too tiny to throw the light sideways.",
+  "susp.tea": "Is it cloudy? Tap one. Then tap the check mark.",
+  "susp.tea.why": "Cloudy means that you cannot see sharply through it. Color is another matter.",
+  "susp.label": "What could happen if the grown-up forgot to shake it? Tap one. Then tap the check mark.",
+  "susp.label.why": "The medicine sinks, so the top has little of it and the bottom much. A grown-up shakes and measures it.",
+  "susp.filter": "What do you find? Tap one. Then tap the check mark.",
+  "susp.filter.why": "The bits in milk are smaller than the holes of the paper.",
+  "susp.dressing": "Did the oil dissolve? Tap one. Then tap the check mark.",
+  "susp.dressing.why": "It was drops of a liquid in another liquid. Without a helper such as egg or mustard they join again.",
+  "susp.egg": "What does the egg do? Tap one. Then tap the check mark.",
+  "susp.egg.why": "The drops stay tiny and cannot join. That makes it a colloid.",
+  "susp.salt": "How much salt lies on the bottom? Tap one. Then tap the check mark.",
+  "susp.salt.why": "Dissolved bits never settle. Only when water leaves does salt come out.",
+  "susp.fog": "Why do you see a stripe in fog? Tap one. Then tap the check mark.",
+  "susp.fog.why": "Fog is a colloid: drops of water in air.",
+  "susp.size": "Which one is in the middle? Tap one. Then tap the check mark.",
+  "susp.size.why": "Sugar in a solution is the tiniest and sand the biggest. So a colloid lies between a solution and a suspension.",
+  "susp.pond": "What happened? Tap one. Then tap the check mark.",
+  "susp.pond.why": "Mud in water is a suspension. When the water is still, the bits settle."
+ }
+}

@@ -1,0 +1,782 @@
+{
+ "topic": "comparing-life-cycles",
+ "understand": {
+  "same": "every kind begins, grows, has young, and the round starts anew; each single one also dies",
+  "ways": "they differ in how they begin, whether the body changes shape, how long they take, how many young there are, and who cares for them",
+  "trade": "many young with little care, or few with much care: both ways can keep a kind going",
+  "best": "long is not better than short; a way of life fits a place",
+  "group": "eggs do not make a bird: compare by what is true, not by the group name"
+ },
+ "can": {
+  "both": {
+   "claim": "recognize",
+   "does": "says what is true of both, or only of one"
+  },
+  "scale": {
+   "claim": "produce",
+   "does": "puts kinds in order by time or by number of young"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "gives the reason for a difference"
+  },
+  "ask": {
+   "claim": "produce",
+   "does": "finds a living thing by questions about its life cycle"
+  },
+  "invent": {
+   "claim": "transfer",
+   "does": "invents a life cycle that fits a place"
+  }
+ },
+ "errors": {
+  "sees-only-one": {
+   "looks": "gives to one what both have",
+   "suggests": "may stop at the first one that fits",
+   "next": "ask: and the other one? check it as well"
+  },
+  "thinks-both-must-share-it": {
+   "looks": "gives to both what only one has",
+   "suggests": "may go by what most animals do",
+   "next": "ask: tell me how the second one does it"
+  },
+  "mixes-first-and-second": {
+   "looks": "swaps the two",
+   "suggests": "may lose sight of the order of the names",
+   "next": "read the two names aloud again"
+  },
+  "thinks-only-birds-lay-eggs": {
+   "looks": "takes eggs for a sign of birds",
+   "suggests": "the best-known eggs are those of hens",
+   "next": "ask: where do young turtles come from?"
+  },
+  "thinks-longer-is-better": {
+   "looks": "takes a long life for a better one",
+   "suggests": "long sounds like winning",
+   "next": "ask: which kind is there more of, flies or tortoises?"
+  },
+  "thinks-every-young-grows-up": {
+   "looks": "lets all the young grow up",
+   "suggests": "may not think of those that are eaten",
+   "next": "ask: what would the sea look like then?"
+  },
+  "thinks-plants-have-none": {
+   "looks": "leaves plants out",
+   "suggests": "life cycles are mostly shown with animals",
+   "next": "ask: where did the bean plant come from, and what will it leave?"
+  },
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud together and say what makes it belong there"
+  },
+  "starts-at-the-end": {
+   "looks": "taps the steps in exactly the opposite order",
+   "suggests": "may be starting from the end, or may have read the question the other way round",
+   "next": "ask: where does the question begin?"
+  },
+  "swaps-two-steps": {
+   "looks": "has the steps in a mixed order",
+   "suggests": "may know the steps and not yet what leads to what; with three steps this can also be a guess",
+   "next": "tell the three as a short story and listen for what cannot come yet"
+  },
+  "picks-an-odd-reason": {
+   "looks": "gives a reason that does not fit",
+   "suggests": "may not link the part and its job yet",
+   "next": "ask: what would go wrong without it?"
+  }
+ },
+ "lines": {
+  "twokinds": "two living things. of which one is this true?",
+  "twokinds.both": "it holds for both",
+  "twokinds.first": "the second one does it another way",
+  "twokinds.second": "the first one does it another way",
+  "twokinds.w1": "both begin in an egg",
+  "twokinds.w2": "tadpole to frog, caterpillar to butterfly",
+  "twokinds.w3": "both are mammals",
+  "twokinds.w4": "one hard and one like leather, but both have a shell",
+  "twokinds.w5": "both are plants with seeds",
+  "twokinds.w6": "every kind does",
+  "twokinds.w7": "that closes the circle, fast or slow",
+  "twokinds.w8": "both change inside a quiet case",
+  "twokinds.w9": "fish lay eggs too",
+  "twokinds.w10": "each single one does; the kind goes on",
+  "twokinds.w11": "both are mammals, also the one in the sea",
+  "twokinds.w12": "a puppy only grows and changes a little",
+  "twokinds.w13": "kittens are born alive",
+  "twokinds.w14": "a cod lays millions of eggs",
+  "twokinds.w15": "an elephant takes ten years or more",
+  "twokinds.w16": "a hen begins in an egg",
+  "twokinds.w17": "a young turtle breathes air from the start",
+  "twokinds.w18": "a sea turtle buries her eggs and leaves",
+  "twokinds.w19": "ducklings walk and swim behind their mother",
+  "twokinds.w20": "an oak can live for hundreds of years",
+  "twokinds.w21": "most dogs live 10 to 15 years",
+  "twokinds.w22": "a young grasshopper hops in the grass",
+  "twokinds.w23": "puppies are born alive",
+  "twokinds.w24": "a chick only grows and changes its feathers",
+  "twokinds.w25": "a cod leaves its eggs to the sea",
+  "twokinds.w26": "an oak bears its first acorns after many years",
+  "twokinds.w27": "kittens are born alive",
+  "twokinds.w28": "a young grasshopper looks like a small one without wings",
+  "twokinds.w29": "only mammals give milk",
+  "twokinds.w30": "a sea turtle lays about a hundred eggs",
+  "twokinds.w31": "a young lizard looks like a small lizard",
+  "twokinds.w32": "a mouse is grown in some weeks",
+  "twokinds.w33": "ducklings hatch; a bat is a mammal",
+  "grown": "who is grown up soonest? tap from the shortest time to the longest",
+  "grown.why": "the round is the same, the time is not",
+  "young": "how many young at one time? tap from the fewest to the most",
+  "young.why": "one, about four, about a hundred, millions; the less care, the more eggs",
+  "hatch": "how long must these eggs be kept warm? tap from the shortest time to the longest",
+  "hatch.why": "larger birds mostly need longer",
+  "live": "who can live longest? tap from the shortest life to the longest",
+  "live.why": "weeks, a few years, ten to fifteen years, decades, over a hundred years",
+  "whydiff.cod": "Why not?",
+  "whydiff.cod.why": "only a few of millions grow up, and that is enough to keep the kind going",
+  "whydiff.elephant": "How can so few young be enough?",
+  "whydiff.elephant.why": "much care for a few works as well as little care for many",
+  "whydiff.better": "Which life cycle is better?",
+  "whydiff.better.why": "both kinds have been here for a very long time",
+  "whydiff.platypus": "Is it a bird?",
+  "whydiff.platypus.why": "eggs alone do not tell the group; milk and fur make it a mammal",
+  "whydiff.pond": "What is good about that?",
+  "whydiff.pond.why": "where young and grown ones live differently, they do not compete",
+  "whydiff.puddle": "What must its tadpoles do?",
+  "whydiff.puddle.why": "only the fast ones get legs before the water is gone",
+  "whydiff.plant": "What would you answer?",
+  "whydiff.plant.why": "seed, seedling, plant, flower, new seeds: that is a full round",
+  "whydiff.chicks": "Which one needs more care?",
+  "whydiff.chicks.why": "both hatch from eggs, and yet they start very differently",
+  "whydiff.same": "What is the same in all three life cycles?",
+  "whydiff.same.why": "begin, grow, have young, begin again",
+  "whydiff.mayfly": "How long is its life?",
+  "whydiff.mayfly.why": "the young stage counts too, and often it is the longest one",
+  "whydiff.no-young": "Did she have a life cycle?",
+  "whydiff.no-young.why": "the circle belongs to the kind; not every single one has young"
+ },
+ "tasks": [
+  {
+   "id": "true-of-which",
+   "can": "both",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 12,
+   "about": "story",
+   "gen": "sortInto",
+   "params": {
+    "ask": "twokinds",
+    "groups": {
+     "both": "of both",
+     "first": "only of the first",
+     "second": "only of the second"
+    },
+    "items": [
+     {
+      "t": "Frog, butterfly: hatches from an egg.",
+      "g": "both",
+      "e": {
+       "first": "sees-only-one",
+       "second": "sees-only-one"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Frog, butterfly: changes its shape on the way.",
+      "g": "both",
+      "e": {
+       "first": "sees-only-one",
+       "second": "sees-only-one"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Dog, elephant: the young drink milk.",
+      "g": "both",
+      "e": {
+       "first": "sees-only-one",
+       "second": "sees-only-one"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Hen, sea turtle: lays eggs with a shell.",
+      "g": "both",
+      "e": {
+       "first": "sees-only-one",
+       "second": "sees-only-one"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Sunflower, bean: begins as a seed.",
+      "g": "both",
+      "e": {
+       "first": "sees-only-one",
+       "second": "sees-only-one"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Oak, mouse: grows before it has young.",
+      "g": "both",
+      "e": {
+       "first": "sees-only-one",
+       "second": "sees-only-one"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Fruit fly, elephant: has young when it is grown.",
+      "g": "both",
+      "e": {
+       "first": "sees-only-one",
+       "second": "sees-only-one"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Bee, ladybug: has a pupa.",
+      "g": "both",
+      "e": {
+       "first": "sees-only-one",
+       "second": "sees-only-one"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Salmon, hen: hatches from an egg.",
+      "g": "both",
+      "e": {
+       "first": "sees-only-one",
+       "second": "sees-only-one"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Tortoise, sunflower: dies one day.",
+      "g": "both",
+      "e": {
+       "first": "sees-only-one",
+       "second": "sees-only-one"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Cat, whale: is born alive.",
+      "g": "both",
+      "e": {
+       "first": "sees-only-one",
+       "second": "sees-only-one"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Butterfly, dog: goes through a pupa.",
+      "g": "first",
+      "e": {
+       "both": "thinks-both-must-share-it",
+       "second": "mixes-first-and-second"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Hen, cat: hatches from an egg.",
+      "g": "first",
+      "e": {
+       "both": "thinks-both-must-share-it",
+       "second": "mixes-first-and-second"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Elephant, cod: has one young at a time.",
+      "g": "first",
+      "e": {
+       "both": "thinks-both-must-share-it",
+       "second": "mixes-first-and-second"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Fruit fly, elephant: is grown in under a month.",
+      "g": "first",
+      "e": {
+       "both": "thinks-both-must-share-it",
+       "second": "mixes-first-and-second"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Bean, hen: begins as a seed.",
+      "g": "first",
+      "e": {
+       "both": "thinks-both-must-share-it",
+       "second": "mixes-first-and-second"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Frog, turtle: has gills when it is young.",
+      "g": "first",
+      "e": {
+       "both": "thinks-both-must-share-it",
+       "second": "mixes-first-and-second"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Robin, sea turtle: feeds its young in the nest.",
+      "g": "first",
+      "e": {
+       "both": "thinks-both-must-share-it",
+       "second": "mixes-first-and-second"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Kangaroo, duck: the young ride in a pouch.",
+      "g": "first",
+      "e": {
+       "both": "thinks-both-must-share-it",
+       "second": "mixes-first-and-second"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Sunflower, oak: lives for one summer only.",
+      "g": "first",
+      "e": {
+       "both": "thinks-both-must-share-it",
+       "second": "mixes-first-and-second"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Giant tortoise, dog: can live over 100 years.",
+      "g": "first",
+      "e": {
+       "both": "thinks-both-must-share-it",
+       "second": "mixes-first-and-second"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Mosquito, grasshopper: lives in water when young.",
+      "g": "first",
+      "e": {
+       "both": "thinks-both-must-share-it",
+       "second": "mixes-first-and-second"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Dog, ladybug: hatches from an egg.",
+      "g": "second",
+      "e": {
+       "both": "thinks-both-must-share-it",
+       "first": "mixes-first-and-second"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Hen, butterfly: goes through a pupa.",
+      "g": "second",
+      "e": {
+       "both": "thinks-both-must-share-it",
+       "first": "mixes-first-and-second"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Cod, elephant: cares for its young for years.",
+      "g": "second",
+      "e": {
+       "both": "thinks-both-must-share-it",
+       "first": "mixes-first-and-second"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Oak, mouse: can have young in its first year.",
+      "g": "second",
+      "e": {
+       "both": "thinks-both-must-share-it",
+       "first": "mixes-first-and-second"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Cat, sunflower: begins as a seed.",
+      "g": "second",
+      "e": {
+       "both": "thinks-both-must-share-it",
+       "first": "mixes-first-and-second"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Grasshopper, bee: is a white grub when young.",
+      "g": "second",
+      "e": {
+       "both": "thinks-both-must-share-it",
+       "first": "mixes-first-and-second"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Snake, dog: the young drink milk.",
+      "g": "second",
+      "e": {
+       "both": "thinks-both-must-share-it",
+       "first": "mixes-first-and-second"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Sea turtle, elephant: has one young at a time.",
+      "g": "second",
+      "e": {
+       "both": "thinks-both-must-share-it",
+       "first": "mixes-first-and-second"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Lizard, toad: begins life with a swimming tail.",
+      "g": "second",
+      "e": {
+       "both": "thinks-both-must-share-it",
+       "first": "mixes-first-and-second"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Mouse, green turtle: needs 25 years or more to grow up.",
+      "g": "second",
+      "e": {
+       "both": "thinks-both-must-share-it",
+       "first": "mixes-first-and-second"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Duck, bat: is born alive.",
+      "g": "second",
+      "e": {
+       "both": "thinks-both-must-share-it",
+       "first": "mixes-first-and-second"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "fast-to-slow",
+   "can": "scale",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "about": "story",
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "grown",
+      "steps": [
+       "fruit fly: about ten days",
+       "monarch butterfly: about a month",
+       "house cat: some months",
+       "elephant: ten years or so",
+       "green turtle: 25 years or more"
+      ]
+     },
+     {
+      "id": "young",
+      "steps": [
+       "elephant",
+       "house cat",
+       "green turtle",
+       "cod"
+      ]
+     },
+     {
+      "id": "hatch",
+      "steps": [
+       "Japanese quail: 17 days",
+       "hen: 21 days",
+       "most ducks: 28 days",
+       "goose: about 33 days"
+      ]
+     },
+     {
+      "id": "live",
+      "steps": [
+       "fruit fly",
+       "mouse",
+       "dog",
+       "elephant",
+       "giant tortoise"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-so-different",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 10,
+   "about": "story",
+   "gen": "askAbout",
+   "params": {
+    "ask": "whydiff",
+    "items": [
+     {
+      "id": "cod",
+      "show": "A cod lays millions of eggs. The sea is not full of cod.",
+      "a": "Most are eaten very young.",
+      "no": {
+       "Cod lay eggs only once": "picks-an-odd-reason",
+       "All of them hide well": "thinks-every-young-grows-up"
+      }
+     },
+     {
+      "id": "elephant",
+      "show": "An elephant has one calf at a time and cares for it for years.",
+      "a": "Most calves are well guarded.",
+      "no": {
+       "Elephants never die, so no more are needed": "picks-an-odd-reason",
+       "It is not enough, a cod does it better": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "better",
+      "show": "A tortoise can live over 100 years, a fruit fly a few weeks.",
+      "a": "Neither, each one works.",
+      "no": {
+       "That of the tortoise": "thinks-longer-is-better",
+       "That of the fly": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "platypus",
+      "show": "A platypus lays eggs, and its young drink milk.",
+      "a": "No, a mammal that lays eggs",
+      "no": {
+       "Yes, as it lays eggs": "thinks-only-birds-lay-eggs",
+       "It is half a bird and half a fish": "thinks-only-birds-lay-eggs"
+      }
+     },
+     {
+      "id": "pond",
+      "show": "A tadpole eats green slime. A grown frog eats insects.",
+      "a": "They do not eat each other's food.",
+      "no": {
+       "The frog can teach the tadpole": "picks-an-odd-reason",
+       "They always meet for lunch": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "puddle",
+      "show": "A desert toad lays eggs in puddles that dry up in a few weeks.",
+      "a": "Grow up fast",
+      "no": {
+       "Stay tadpoles for many years": "picks-an-odd-reason",
+       "Wait inside a hard seed": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "plant",
+      "show": "Zoe says: a bean has no life cycle, for it does not move.",
+      "a": "It has one: seed to seed.",
+      "no": {
+       "Right, only animals have a life cycle": "thinks-plants-have-none",
+       "Right, a bean begins and ends as a bean plant": "thinks-plants-have-none"
+      }
+     },
+     {
+      "id": "chicks",
+      "show": "A duckling can walk and swim within a day. A young robin is bare and blind.",
+      "a": "The robin",
+      "no": {
+       "The duckling": "mixes-first-and-second",
+       "Neither, both are birds": "thinks-both-must-share-it"
+      }
+     },
+     {
+      "id": "same",
+      "show": "A fly, a whale and an oak",
+      "a": "They grow and leave young.",
+      "no": {
+       "All hatch from an egg": "thinks-both-must-share-it",
+       "Nothing at all": "sees-only-one"
+      }
+     },
+     {
+      "id": "mayfly",
+      "show": "A mayfly lives in a stream for a year or so, and has wings for only a day or two.",
+      "a": "About a year",
+      "no": {
+       "A day or two": "picks-an-odd-reason",
+       "It has no life before the wings": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "no-young",
+      "show": "One hen never has chicks. She grows old in a yard.",
+      "a": "Yes, her kind goes on through others.",
+      "no": {
+       "No, she had no chicks": "picks-an-odd-reason",
+       "No, a life cycle needs an egg that hatches": "picks-an-odd-reason"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "twenty-questions",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pick": "a frog",
+      "facts": "egg in jelly; tadpole with gills; changes shape; lays many eggs; most kinds give no care",
+      "near": "a turtle: also eggs and also near water, but no change of shape"
+     },
+     {
+      "pick": "a sea turtle",
+      "facts": "egg in the sand; the small one looks like the big one; about 100 eggs; no care; 25 years or more until grown",
+      "near": "a hen: also eggs with a shell, but few at a time and much care"
+     },
+     {
+      "pick": "a ladybug",
+      "facts": "egg; larva; pupa; grown in some weeks; no care",
+      "near": "a grasshopper: also an insect and also eggs, but no pupa"
+     },
+     {
+      "pick": "a bat",
+      "facts": "born alive; drinks milk; most often one young a year; the small one looks like the big one; can live over 20 years",
+      "near": "a robin: also flies, but hatches from an egg"
+     },
+     {
+      "pick": "an oak",
+      "facts": "begins as an acorn, a fruit with a seed in it; needs many years until it has acorns; can live for hundreds of years; no care",
+      "near": "a sunflower: also begins with a seed, but lives one summer"
+     }
+    ]
+   },
+   "materials": "paper and pencil for notes",
+   "setup": "keep this to yourself: you are {pick} | its life cycle: {facts}",
+   "ask": "say: I am a living thing. find out which. I answer yes or no | only the life cycle counts: how it begins, how it changes, how long it takes, how many young, who cares for them | after five questions ask: what have you ruled out? | after the guess ask: who would have fooled us? ({near}) | ask: which one question splits the two? | then swap",
+   "watch": [
+    {
+     "see": "asks questions that rule out about half",
+     "means": "may see what splits a group well",
+     "next": "ask: which question did the most work?"
+    },
+    {
+     "see": "guesses names from the start",
+     "means": "guessing is fun, but slow",
+     "next": "say: a guess costs two questions"
+    },
+    {
+     "see": "asks: is it a bird? as soon as there are eggs",
+     "means": "may think that only birds lay eggs",
+     "next": "ask: who else lays eggs?"
+    },
+    {
+     "see": "you do not know an answer",
+     "means": "happens to everybody",
+     "next": "say so, and look it up together"
+    }
+   ],
+   "safety": "talk and paper only"
+  },
+  {
+   "id": "a-life-cycle-for-a-place",
+   "can": "invent",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "a pond that is dry for ten months of the year",
+      "need": "be very fast while there is water, and have a stage that can wait: a hard egg, a seed, or a sleeper in the mud",
+      "real": "fairy shrimp do it with eggs that wait in dry mud for years"
+     },
+     {
+      "place": "a bare island of sand, full of hungry gulls",
+      "need": "hide or guard the young, or have so many at once that the gulls cannot eat them all",
+      "real": "many sea turtles hatch on the same night and run together"
+     },
+     {
+      "place": "a cave, dark and cool, with little food all year",
+      "need": "grow slowly, use little, have few young with a large store of food each",
+      "real": "the olm, a cave salamander, grows slowly and can live for many decades"
+     },
+     {
+      "place": "a forest that burns every twenty years or so",
+      "need": "have a stage that lives through fire: seeds in hard cones, or roots deep down",
+      "real": "some pines have cones that open in the heat of a fire"
+     }
+    ]
+   },
+   "materials": "paper, colored pencils",
+   "setup": "draw a large circle for a living thing that nobody has seen yet | it lives here: {place}",
+   "ask": "say: invent an animal or a plant that can live here, and draw its stages around the circle | ask: how does it begin? how long is each stage? how many young, and who cares for them? | ask: how does it get through the hardest time? | what the place asks for: {need} | ask: which real living thing is a bit like yours? (one from nature: {real})",
+   "watch": [
+    {
+     "see": "each choice has a reason in the place",
+     "means": "may see that a life cycle fits a place",
+     "next": "ask: what if the place changed?"
+    },
+    {
+     "see": "draws a fine creature, but no circle",
+     "means": "the animal is more fun than its life",
+     "next": "ask: how does the next one come about?"
+    },
+    {
+     "see": "gives it all the best at once: many young, much care, long life",
+     "means": "may not see that each thing costs something",
+     "next": "ask: who finds the food for all of that?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "small copy or new shape": "covered by animal-life-cycles",
+  "drawing two circles side by side": "covered by what-is-a-life-cycle",
+  "keeping or catching animals": "harms them; look only",
+  "human families": "no family history is asked"
+ },
+ "sources": [
+  "https://nationalzoo.si.edu/animals/asian-elephant",
+  "https://nationalzoo.si.edu/animals/aldabra-tortoise",
+  "https://www.fisheries.noaa.gov/species/green-turtle",
+  "https://www.fisheries.noaa.gov/species/atlantic-cod",
+  "https://extension.msstate.edu/agriculture/livestock/poultry/incubation-duration-periods",
+  "from memory: robin and duckling, bat, mayfly, spadefoot toad, fairy shrimp, olm, fire pines, mouse and dog life spans"
+ ]
+}

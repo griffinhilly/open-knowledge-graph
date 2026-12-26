@@ -1,0 +1,965 @@
+{
+ "topic": "subordinating-conjunctions",
+ "understand": {
+  "what": "words such as because, although, if, when, until and unless tie a part to a main sentence and tell how the two belong together",
+  "four": "they can tell a time (when, while, until), a reason (because, since), a surprise or a contrast (although, while) or a condition (if, unless)",
+  "double": "some do two jobs: since we moved here (time), since you are ill (reason); while I slept (time), while my sister loves snow, I do not (contrast)",
+  "place": "the tied part can come first or last; first: a comma after it; last: mostly none",
+  "because": "a sentence may begin with because, if the main part follows",
+  "unless": "unless means if ... not"
+ },
+ "can": {
+  "choose": {
+   "claim": "recognize",
+   "does": "chooses because, although or if by the sense"
+  },
+  "tie": {
+   "claim": "recognize",
+   "does": "tells what the joining word says, also for words with two jobs"
+  },
+  "swap": {
+   "claim": "explain",
+   "does": "swaps the word and says what becomes of the story"
+  },
+  "turn": {
+   "claim": "produce",
+   "does": "turns the two parts round and sets the comma"
+  }
+ },
+ "errors": {
+  "because-for-although": {
+   "looks": "mixes up the reason and the surprise",
+   "suggests": "may see that both belong together and not how",
+   "next": "ask: did that make it happen, or did it happen in spite of that?"
+  },
+  "if-or-because": {
+   "looks": "mixes up what is so and what may be so",
+   "suggests": "may not ask if it has happened",
+   "next": "ask: has it happened, or is it only possible?"
+  },
+  "one-word-one-job": {
+   "looks": "goes by the usual job of the word",
+   "suggests": "since, while and as have two jobs; may go by the usual one",
+   "next": "put because or although in its place: does the sentence still say the same?"
+  },
+  "time-for-if": {
+   "looks": "takes a condition for a time",
+   "suggests": "if and when are close",
+   "next": "ask: is it sure to happen?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "because-although-if",
+   "can": "choose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "choose",
+    "groups": {
+     "b": "because",
+     "a": "although",
+     "i": "if"
+    },
+    "items": [
+     {
+      "t": "Yesterday we stayed in ___ it rained all day.",
+      "g": "b",
+      "e": {
+       "a": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "The baby is crying ___ she has lost her bear.",
+      "g": "b",
+      "e": {
+       "a": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "I am wearing two sweaters ___ I am cold.",
+      "g": "b",
+      "e": {
+       "a": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "We missed the train yesterday ___ our clock was slow.",
+      "g": "b",
+      "e": {
+       "a": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "The goat got onto the roof ___ somebody had left a ladder there.",
+      "g": "b",
+      "e": {
+       "a": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "He whispered ___ the baby had just fallen asleep.",
+      "g": "b",
+      "e": {
+       "a": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "She thanked me ___ I had found her ring.",
+      "g": "b",
+      "e": {
+       "a": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "The soup tasted odd ___ Dad had put sugar in it.",
+      "g": "b",
+      "e": {
+       "a": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "The lamp went out ___ the battery was empty.",
+      "g": "b",
+      "e": {
+       "a": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "Omar laughed ___ the clown sat on a cake.",
+      "g": "b",
+      "e": {
+       "a": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "The road was closed ___ a tree had fallen on it.",
+      "g": "b",
+      "e": {
+       "a": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "Mia got a prize ___ her raft was the fastest.",
+      "g": "b",
+      "e": {
+       "a": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "I was late this morning ___ I had lost a shoe.",
+      "g": "b",
+      "e": {
+       "a": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "We cut the cake into nine pieces ___ there were nine of us.",
+      "g": "b",
+      "e": {
+       "a": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "Are you crying ___ your knee hurts?",
+      "g": "b",
+      "e": {
+       "a": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "Did you laugh ___ the joke was so funny?",
+      "g": "b",
+      "e": {
+       "a": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "You got wet ___ you had left your umbrella here.",
+      "g": "b",
+      "e": {
+       "a": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "We had a fine picnic ___ it rained all day.",
+      "g": "a",
+      "e": {
+       "b": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "He still wore a thin shirt ___ it was freezing.",
+      "g": "a",
+      "e": {
+       "b": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "She smiled ___ her tooth hurt badly.",
+      "g": "a",
+      "e": {
+       "b": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "We lost the game ___ we had played very well.",
+      "g": "a",
+      "e": {
+       "b": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "I stayed awake ___ I was very tired.",
+      "g": "a",
+      "e": {
+       "b": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "The shop was still open ___ it was nearly midnight.",
+      "g": "a",
+      "e": {
+       "b": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "The bike runs well ___ it is old and rusty.",
+      "g": "a",
+      "e": {
+       "b": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "Nobody laughed ___ the joke was really funny.",
+      "g": "a",
+      "e": {
+       "b": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "The dog slept on ___ a stranger had come in.",
+      "g": "a",
+      "e": {
+       "b": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "Omar ate all the soup ___ he did not like it.",
+      "g": "a",
+      "e": {
+       "b": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "The cup did not break ___ it fell off the roof.",
+      "g": "a",
+      "e": {
+       "b": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "We were on time ___ the bus had broken down.",
+      "g": "a",
+      "e": {
+       "b": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "Lin was not afraid ___ the cave was very dark.",
+      "g": "a",
+      "e": {
+       "b": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "They went on singing ___ their throats hurt.",
+      "g": "a",
+      "e": {
+       "b": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "You came to help us ___ you were so tired yourself.",
+      "g": "a",
+      "e": {
+       "b": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "You went swimming this morning ___ the water was icy!",
+      "g": "a",
+      "e": {
+       "b": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "You found us ___ we had hidden so well!",
+      "g": "a",
+      "e": {
+       "b": "because-for-although",
+       "i": "if-or-because"
+      }
+     },
+     {
+      "t": "Call me ___ you get lost.",
+      "g": "i",
+      "e": {
+       "b": "if-or-because",
+       "a": "if-or-because"
+      }
+     },
+     {
+      "t": "What happens to ice ___ you leave it in the sun?",
+      "g": "i",
+      "e": {
+       "b": "if-or-because",
+       "a": "if-or-because"
+      }
+     },
+     {
+      "t": "We will play indoors tomorrow ___ it rains.",
+      "g": "i",
+      "e": {
+       "b": "if-or-because",
+       "a": "if-or-because"
+      }
+     },
+     {
+      "t": "Do you mind ___ I take this apple?",
+      "g": "i",
+      "e": {
+       "b": "if-or-because",
+       "a": "if-or-because"
+      }
+     },
+     {
+      "t": "What would you do ___ you found a key?",
+      "g": "i",
+      "e": {
+       "b": "if-or-because",
+       "a": "if-or-because"
+      }
+     },
+     {
+      "t": "What will you say ___ Mia calls tonight?",
+      "g": "i",
+      "e": {
+       "b": "if-or-because",
+       "a": "if-or-because"
+      }
+     },
+     {
+      "t": "Who will help you ___ you do not ask?",
+      "g": "i",
+      "e": {
+       "b": "if-or-because",
+       "a": "if-or-because"
+      }
+     },
+     {
+      "t": "An alarm will ring ___ you open this door.",
+      "g": "i",
+      "e": {
+       "b": "if-or-because",
+       "a": "if-or-because"
+      }
+     },
+     {
+      "t": "You will be cold tonight ___ you forget your coat.",
+      "g": "i",
+      "e": {
+       "b": "if-or-because",
+       "a": "if-or-because"
+      }
+     },
+     {
+      "t": "Would you tell me ___ I had soup on my chin?",
+      "g": "i",
+      "e": {
+       "b": "if-or-because",
+       "a": "if-or-because"
+      }
+     },
+     {
+      "t": "What will happen to the beans ___ nobody waters them?",
+      "g": "i",
+      "e": {
+       "b": "if-or-because",
+       "a": "if-or-because"
+      }
+     },
+     {
+      "t": "We can still catch the bus ___ we run.",
+      "g": "i",
+      "e": {
+       "b": "if-or-because",
+       "a": "if-or-because"
+      }
+     },
+     {
+      "t": "You may borrow my bike ___ you bring it back by six.",
+      "g": "i",
+      "e": {
+       "b": "if-or-because",
+       "a": "if-or-because"
+      }
+     },
+     {
+      "t": "I would buy a boat ___ I had enough money.",
+      "g": "i",
+      "e": {
+       "b": "if-or-because",
+       "a": "if-or-because"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-tie-say",
+   "can": "tie",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tie",
+    "groups": {
+     "t": "a time",
+     "r": "a reason",
+     "c": "a contrast or surprise",
+     "i": "a condition"
+    },
+    "items": [
+     {
+      "t": "WHILE I SLEPT, it snowed.",
+      "g": "t",
+      "e": {
+       "r": "one-word-one-job",
+       "c": "one-word-one-job"
+      }
+     },
+     {
+      "t": "SINCE WE MOVED HERE, I have made three friends.",
+      "g": "t",
+      "e": {
+       "r": "one-word-one-job",
+       "c": "one-word-one-job"
+      }
+     },
+     {
+      "t": "WHEN THE BELL RANG, we ran out.",
+      "g": "t",
+      "e": {
+       "r": "wrong-group",
+       "c": "wrong-group"
+      }
+     },
+     {
+      "t": "She waited UNTIL THE BUS CAME.",
+      "g": "t",
+      "e": {
+       "r": "wrong-group",
+       "c": "wrong-group"
+      }
+     },
+     {
+      "t": "BEFORE YOU EAT, wash your hands.",
+      "g": "t",
+      "e": {
+       "r": "wrong-group",
+       "c": "wrong-group"
+      }
+     },
+     {
+      "t": "I was six WHEN WE GOT THE DOG.",
+      "g": "t",
+      "e": {
+       "r": "wrong-group",
+       "c": "wrong-group"
+      }
+     },
+     {
+      "t": "JUST AS I OPENED THE DOOR, a moth flew in.",
+      "g": "t",
+      "e": {
+       "r": "one-word-one-job",
+       "c": "one-word-one-job"
+      }
+     },
+     {
+      "t": "AFTER THE FILM ENDED, nobody spoke.",
+      "g": "t",
+      "e": {
+       "r": "wrong-group",
+       "c": "wrong-group"
+      }
+     },
+     {
+      "t": "It has been quiet EVER SINCE THE GEESE FLEW SOUTH.",
+      "g": "t",
+      "e": {
+       "r": "one-word-one-job",
+       "c": "one-word-one-job"
+      }
+     },
+     {
+      "t": "Omar hums WHILE HE COOKS.",
+      "g": "t",
+      "e": {
+       "r": "one-word-one-job",
+       "c": "one-word-one-job"
+      }
+     },
+     {
+      "t": "AS SOON AS IT IS DARK, the owl calls.",
+      "g": "t",
+      "e": {
+       "r": "one-word-one-job",
+       "c": "one-word-one-job"
+      }
+     },
+     {
+      "t": "SINCE YOU ARE ILL, you should stay in bed.",
+      "g": "r",
+      "e": {
+       "t": "one-word-one-job",
+       "c": "because-for-although"
+      }
+     },
+     {
+      "t": "We walked BECAUSE THE BUS HAD LEFT.",
+      "g": "r",
+      "e": {
+       "t": "wrong-group",
+       "c": "because-for-although"
+      }
+     },
+     {
+      "t": "AS IT WAS SO LATE, we took a taxi.",
+      "g": "r",
+      "e": {
+       "t": "one-word-one-job",
+       "c": "because-for-although"
+      }
+     },
+     {
+      "t": "SINCE NOBODY WAS HOME, we left a note.",
+      "g": "r",
+      "e": {
+       "t": "one-word-one-job",
+       "c": "because-for-although"
+      }
+     },
+     {
+      "t": "BECAUSE THE ROAD WAS ICY, we walked slowly.",
+      "g": "r",
+      "e": {
+       "t": "wrong-group",
+       "c": "because-for-although"
+      }
+     },
+     {
+      "t": "I cannot sing today, SINCE I HAVE A COLD.",
+      "g": "r",
+      "e": {
+       "t": "one-word-one-job",
+       "c": "because-for-although"
+      }
+     },
+     {
+      "t": "He smiled BECAUSE SHE REMEMBERED HIS NAME.",
+      "g": "r",
+      "e": {
+       "t": "wrong-group",
+       "c": "because-for-although"
+      }
+     },
+     {
+      "t": "AS I HAD NO KEY, I rang the bell.",
+      "g": "r",
+      "e": {
+       "t": "one-word-one-job",
+       "c": "because-for-although"
+      }
+     },
+     {
+      "t": "SINCE YOU ASK, I will tell you.",
+      "g": "r",
+      "e": {
+       "t": "one-word-one-job",
+       "c": "because-for-although"
+      }
+     },
+     {
+      "t": "The cat hid BECAUSE THE DRUM WAS LOUD.",
+      "g": "r",
+      "e": {
+       "t": "wrong-group",
+       "c": "because-for-although"
+      }
+     },
+     {
+      "t": "The shop is shut, SINCE TODAY IS A HOLIDAY.",
+      "g": "r",
+      "e": {
+       "t": "one-word-one-job",
+       "c": "because-for-although"
+      }
+     },
+     {
+      "t": "ALTHOUGH IT RAINED, we went out.",
+      "g": "c",
+      "e": {
+       "t": "wrong-group",
+       "r": "because-for-although"
+      }
+     },
+     {
+      "t": "WHILE MY SISTER LOVES SNOW, I like the sun.",
+      "g": "c",
+      "e": {
+       "t": "one-word-one-job",
+       "r": "because-for-although"
+      }
+     },
+     {
+      "t": "EVEN THOUGH HE WAS TIRED, he danced.",
+      "g": "c",
+      "e": {
+       "t": "wrong-group",
+       "r": "because-for-although"
+      }
+     },
+     {
+      "t": "She sang, THOUGH HER THROAT HURT.",
+      "g": "c",
+      "e": {
+       "t": "wrong-group",
+       "r": "because-for-although"
+      }
+     },
+     {
+      "t": "Omar is tall, WHILE HIS TWIN IS SHORT.",
+      "g": "c",
+      "e": {
+       "t": "one-word-one-job",
+       "r": "because-for-although"
+      }
+     },
+     {
+      "t": "ALTHOUGH THE BOX IS SMALL, it is heavy.",
+      "g": "c",
+      "e": {
+       "t": "wrong-group",
+       "r": "because-for-although"
+      }
+     },
+     {
+      "t": "We lost ALTHOUGH WE PLAYED WELL.",
+      "g": "c",
+      "e": {
+       "t": "wrong-group",
+       "r": "because-for-although"
+      }
+     },
+     {
+      "t": "WHILE LEMONS ARE SOUR, plums are sweet.",
+      "g": "c",
+      "e": {
+       "t": "one-word-one-job",
+       "r": "because-for-although"
+      }
+     },
+     {
+      "t": "The house is cold EVEN THOUGH THE HEATER IS ON.",
+      "g": "c",
+      "e": {
+       "t": "wrong-group",
+       "r": "because-for-although"
+      }
+     },
+     {
+      "t": "THOUGH NOBODY HELPED HER, she finished the raft.",
+      "g": "c",
+      "e": {
+       "t": "wrong-group",
+       "r": "because-for-although"
+      }
+     },
+     {
+      "t": "Goats climb well, WHILE COWS DO NOT.",
+      "g": "c",
+      "e": {
+       "t": "one-word-one-job",
+       "r": "because-for-although"
+      }
+     },
+     {
+      "t": "IF IT SNOWS, school will be closed.",
+      "g": "i",
+      "e": {
+       "t": "time-for-if"
+      }
+     },
+     {
+      "t": "You cannot go in UNLESS YOU HAVE A TICKET.",
+      "g": "i",
+      "e": {
+       "t": "time-for-if"
+      }
+     },
+     {
+      "t": "Call me IF YOU NEED HELP.",
+      "g": "i",
+      "e": {
+       "t": "time-for-if"
+      }
+     },
+     {
+      "t": "UNLESS WE HURRY, we will miss the boat.",
+      "g": "i",
+      "e": {
+       "t": "time-for-if"
+      }
+     },
+     {
+      "t": "You may stay ONLY IF YOU ARE QUIET.",
+      "g": "i",
+      "e": {
+       "t": "time-for-if"
+      }
+     },
+     {
+      "t": "IF YOU MIX BLUE AND YELLOW PAINT, you get green.",
+      "g": "i",
+      "e": {
+       "t": "time-for-if"
+      }
+     },
+     {
+      "t": "The plant will dry up UNLESS YOU WATER IT.",
+      "g": "i",
+      "e": {
+       "t": "time-for-if"
+      }
+     },
+     {
+      "t": "IF I WERE A BIRD, I would fly south.",
+      "g": "i",
+      "e": {
+       "t": "time-for-if"
+      }
+     },
+     {
+      "t": "You can have my seat IF YOU GIVE IT BACK.",
+      "g": "i",
+      "e": {
+       "t": "time-for-if"
+      }
+     },
+     {
+      "t": "We will eat outside UNLESS IT RAINS.",
+      "g": "i",
+      "e": {
+       "t": "time-for-if"
+      }
+     },
+     {
+      "t": "What would you do IF YOU FOUND A KEY?",
+      "g": "i",
+      "e": {
+       "t": "time-for-if"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-word-another-story",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "Because she was tired",
+      "b": "she ran faster",
+      "x": "Although she was tired",
+      "q": "what did she want? where was she going?"
+     },
+     {
+      "a": "When the lion sang",
+      "b": "everybody left",
+      "x": "Although the lion sang",
+      "q": "does the lion sing well?"
+     },
+     {
+      "a": "If the soup is green",
+      "b": "I will eat it",
+      "x": "Unless the soup is green",
+      "q": "who likes green soup, and who does not?"
+     },
+     {
+      "a": "Until you laugh",
+      "b": "I will tell jokes",
+      "x": "Because you laugh",
+      "q": "when do the jokes stop?"
+     }
+    ]
+   },
+   "materials": "two strips of paper and small slips",
+   "setup": "write the two parts: {a}, | {b} | then the same with another beginning: {x}",
+   "ask": "read both aloud | ask: what changed? {q} | child tells the little story behind each one | ask: which word did that? | then child writes more joining words on slips, draws one and tries it: does it still make sense? if not, what would have to change? | keep the funniest",
+   "watch": [
+    {
+     "see": "finds a story for a pair that sounds impossible",
+     "means": "may see what the word claims",
+     "next": "write that story down in three lines"
+    },
+    {
+     "see": "says that one is wrong",
+     "means": "it may only be unusual",
+     "next": "ask: in which world would it be true?"
+    },
+    {
+     "see": "takes unless for if",
+     "means": "a hard word",
+     "next": "say it with if ... not"
+    },
+    {
+     "see": "changes the second part so that it fits",
+     "means": "a good solution",
+     "next": "ask why it had to change"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "turn-it-round",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "We will stay in if it rains.",
+      "a": "If it rains, we will stay in."
+     },
+     {
+      "l": "The dog barked because the bell rang.",
+      "a": "Because the bell rang, the dog barked."
+     },
+     {
+      "l": "Ana danced although her foot hurt.",
+      "a": "Although her foot hurt, Ana danced."
+     },
+     {
+      "l": "Nobody spoke until the king sat down.",
+      "a": "Until the king sat down, nobody spoke."
+     }
+    ]
+   },
+   "materials": "a strip of paper, scissors, pencil",
+   "setup": "write on a strip: {l}",
+   "ask": "child cuts just before the joining word and changes the places | writes the capital and the comma that are needed now | answer: {a} | read both aloud | ask: does it say the same? what do you hear first now, and what stays in your ear? | say: somebody told me that one must not begin with because; is that so? | it is fine if the main part follows",
+   "watch": [
+    {
+     "see": "puts the comma in the first one too",
+     "means": "no great matter; mostly there is none, and before although some writers use one",
+     "next": "say: when the tied part comes first, it helps most"
+    },
+    {
+     "see": "moves the joining word to the other part",
+     "means": "then the meaning turns: the bell rang because the dog barked",
+     "next": "ask: what made what happen now?"
+    },
+    {
+     "see": "leaves the tied part alone as a sentence",
+     "means": "the cut makes it look complete",
+     "next": "say it and stop: does anybody wait for more?"
+    },
+    {
+     "see": "likes one of the two better",
+     "means": "writers choose what they want to say last",
+     "next": "ask why"
+    }
+   ],
+   "safety": "sitting down with the scissors"
+  }
+ ],
+ "left_out": {
+  "finding the joining word": "dependent-clauses has the game",
+  "before, after, since, until with a noun": "prepositions-and-conjunctions"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Conjunction_(grammar)",
+  "https://owl.purdue.edu/owl/general_writing/punctuation/independent_and_dependent_clauses/index.html"
+ ],
+ "lines": {
+  "choose": "which word ties the two parts together so that it makes sense?",
+  "choose.b": "the second part is the reason: it made the first one happen",
+  "choose.a": "the first part is true in spite of the second one: a surprise",
+  "choose.i": "nobody knows yet, or it is only a thought: it may or may not be so",
+  "tie": "what does the part in capitals tell?",
+  "tie.t": "it tells when, or from when, or until when",
+  "tie.r": "the joining word means because here: this part made the other one happen",
+  "tie.c": "it goes the other way from the main part",
+  "tie.i": "one thing depends on the other: only if this is so"
+ }
+}

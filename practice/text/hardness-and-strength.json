@@ -1,0 +1,277 @@
+{
+ "title": "Hard and strong",
+ "intro": "Your child is learning that hard and strong are two different things. Hard is about scratches and dents, and strong is about carrying without breaking.",
+ "errors": {
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Ask, \"What made you choose that one?\""
+  },
+  "other-guess": {
+   "means": "This may be a guess, or a word that is new to your child.",
+   "next": "Ask, \"Which words in the story helped you?\""
+  },
+  "hard-is-strong": {
+   "means": "In daily talk hard and strong are nearly the same, and your child may take them for one thing.",
+   "next": "Ask, \"Does it get scratched, or does it break?\""
+  },
+  "strong-is-hard": {
+   "means": "Both words sound tough, so your child may take a test of carrying for a test of hardness.",
+   "next": "Ask, \"Did anybody scratch or dent it?\""
+  },
+  "other-property": {
+   "means": "Heavy things often seem strong, and your child may take weight, color or warmth for hardness or strength.",
+   "next": "Ask, \"Does it say anything about breaking or scratching?\""
+  },
+  "harder-gets-scratched": {
+   "means": "Your child may have turned the rule round.",
+   "next": "Rub chalk on a tile and ask, \"Which one loses?\""
+  },
+  "no-scratch": {
+   "means": "Your child may not have used the two numbers.",
+   "next": "Ask, \"Which number is lower?\""
+  },
+  "misses-equal": {
+   "means": "In most rounds one of the two loses, so your child may expect that here.",
+   "next": "Ask, \"Is one of the numbers lower?\""
+  },
+  "heavy-is-strong": {
+   "means": "Thick things do carry more, and your child may be going by weight or thickness.",
+   "next": "Ask, \"Are both pieces equally thick?\""
+  }
+ },
+ "tasks": {
+  "hard-or-strong": {
+   "title": "Hard or strong?",
+   "about": "This checks whether your child can tell reports about hardness from reports about strength."
+  },
+  "which-one-gets-the-scratch": {
+   "title": "Which gets the scratch?",
+   "about": "This checks whether your child can use hardness numbers to say which one gets the scratch."
+  },
+  "fit-the-property": {
+   "title": "Fit the property",
+   "about": "This checks whether your child can use the two words rightly and choose a material."
+  },
+  "two-tests-each": {
+   "title": "Two tests each",
+   "materials": "You need {things}, your fingernails and paper with two columns: scratched or dented? torn or broken?",
+   "setup": "Cut pieces of equal length where you can. Elbows stay on the table, hands low.",
+   "say": "Ask first, \"Which is hardest? Which is strongest?\" Write down both bets. Test 1: press and draw a fingernail over each one. Is there a line, a dent or nothing? Test 2: hold it at both ends and pull slowly, straight apart, harder and harder. Stop when your arms say stop. Usual result: {r}. Ask, \"Did the same one win both tests? What does that tell us?\"",
+   "watch": [
+    {
+     "see": "Says that one is soft and still strong.",
+     "means": "Your child has the main idea.",
+     "next": "Ask for something hard that is easily broken, such as an eggshell or a cup, and do not test it."
+    },
+    {
+     "see": "Uses strong for both tests.",
+     "means": "These are daily words.",
+     "next": "Say \"scratch test\" and \"pull test\", and name the test each time."
+    },
+    {
+     "see": "Sees nothing break at all.",
+     "means": "Your hands are not strong enough, and that is a result.",
+     "next": "Write \"stronger than my arms\"."
+    },
+    {
+     "see": "Says the thick one won because it is thick.",
+     "means": "That is a very good objection.",
+     "next": "Ask, \"How can we make it fair?\" Take pieces equally thick."
+    }
+   ],
+   "safety": "Pull slowly with hands low and faces back, so that nothing flies up. Use only soft, blunt things: no wire, glass, sticks, rubber bands or hard plastic. String never goes around a finger, wrist or neck; put it away after. Use scissors with round tips: sit down, carry them with the blades closed in the palm, and have a grown-up in the room."
+  },
+  "stone-detective": {
+   "title": "Stone detective",
+   "materials": "You need paper and a pencil, and the helpers in a row: talc 1, gypsum 2, fingernail 2.5, calcite 3, copper coin 3.5, fluorite 4, apatite 5, window glass 5.5, feldspar 6, quartz 7.",
+   "setup": "Nothing is scratched, since the notes come from a museum helper. Read them out: {notes}.",
+   "say": "Say, \"Draw a line from 1 to 10 and mark the helpers on it.\" Ask, \"Where can the stone lie? Shade that part.\" Ask, \"Which stone from the row could it be?\" Answer: {ans}. Ask, \"Which test would you ask for next, to be surer?\" Then your child thinks of a stone, gives you two notes, and you guess.",
+   "watch": [
+    {
+     "see": "Shades from both sides.",
+     "means": "Your child uses each note as a limit.",
+     "next": "Ask, \"Which note told you more?\""
+    },
+    {
+     "see": "Takes the first note only.",
+     "means": "One clue feels like enough.",
+     "next": "Cover the shaded part that the second note rules out."
+    },
+    {
+     "see": "Turns the rule round.",
+     "means": "This is easy to do.",
+     "next": "Ask, \"Who gets the scratch, the softer or the harder?\""
+    },
+    {
+     "see": "Says color would help.",
+     "means": "That is a true idea, since other clues count as well.",
+     "next": "Say, \"Museums use color, shine and weight too.\""
+    }
+   ],
+   "safety": "This is paper only: no glass, knife, nail or hammer, since chips fly into eyes."
+  },
+  "say-it-better": {
+   "title": "Say it better",
+   "materials": "You need paper and a pencil.",
+   "setup": "Read it out: \"{claim}\"",
+   "say": "Ask, \"Which word is wrong here, or what is missing?\" Your child writes it so that a builder could use it. One good answer: {good}. Another true way is just as good. Ask, \"How would you test it, if you had a safe place and a helper?\"",
+   "watch": [
+    {
+     "see": "Names a test for the word.",
+     "means": "For hard it is a scratch, for strong a load.",
+     "next": "Ask, \"And what test would tell about a knock?\""
+    },
+    {
+     "see": "Changes nothing.",
+     "means": "It sounds right in daily talk.",
+     "next": "Ask, \"Could a builder be fooled by it?\""
+    },
+    {
+     "see": "Says it depends on how thick it is.",
+     "means": "That is right, and important.",
+     "next": "Write \"with equal thickness\"."
+    },
+    {
+     "see": "Wants to try it with glass.",
+     "means": "Your child is curious, and this is dangerous.",
+     "next": "Say no: broken glass cuts and flies. We use words and pictures."
+    }
+   ],
+   "safety": "This is talk and writing only: nothing is hit, dropped or broken."
+  }
+ },
+ "lines": {
+  "hs": "What does this report tell you about? Tap one. Then tap the check mark.",
+  "hs.h": "It is about scratches or dents in the surface.",
+  "hs.s": "It is about carrying, pulling or breaking.",
+  "hs.o": "It says nothing about scratches, dents, loads or breaking.",
+  "scr.s0": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.s0.why": "Window glass has the lower number. So it is the softer one and gets the scratch.",
+  "scr.s1": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.s1.why": "Talc has the lower number. So it is the softer one and gets the scratch.",
+  "scr.s2": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.s2.why": "Apatite has the lower number. So it is the softer one and gets the scratch.",
+  "scr.s3": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.s3.why": "Talc has the lower number. So it is the softer one and gets the scratch.",
+  "scr.s4": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.s4.why": "Feldspar has the lower number. So it is the softer one and gets the scratch.",
+  "scr.s5": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.s5.why": "Talc has the lower number. So it is the softer one and gets the scratch.",
+  "scr.s6": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.s6.why": "Feldspar has the lower number. So it is the softer one and gets the scratch.",
+  "scr.s7": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.s7.why": "Gypsum has the lower number. So it is the softer one and gets the scratch.",
+  "scr.s8": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.s8.why": "Corundum has the lower number. So it is the softer one and gets the scratch.",
+  "scr.s9": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.s9.why": "Gypsum has the lower number. So it is the softer one and gets the scratch.",
+  "scr.s10": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.s10.why": "A fingernail has the lower number. So it is the softer one and gets the scratch.",
+  "scr.s11": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.s11.why": "Gypsum has the lower number. So it is the softer one and gets the scratch.",
+  "scr.s12": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.s12.why": "Fluorite has the lower number. So it is the softer one and gets the scratch.",
+  "scr.s13": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.s13.why": "Calcite has the lower number. So it is the softer one and gets the scratch.",
+  "scr.s14": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.s14.why": "Gypsum has the lower number. So it is the softer one and gets the scratch.",
+  "scr.s15": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.s15.why": "Calcite has the lower number. So it is the softer one and gets the scratch.",
+  "scr.s16": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.s16.why": "Fluorite has the lower number. So it is the softer one and gets the scratch.",
+  "scr.s17": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.s17.why": "Calcite has the lower number. So it is the softer one and gets the scratch.",
+  "scr.s18": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.s18.why": "A copper coin has the lower number. So it is the softer one and gets the scratch.",
+  "scr.s19": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.s19.why": "Apatite has the lower number. So it is the softer one and gets the scratch.",
+  "scr.s20": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.s20.why": "Apatite has the lower number. So it is the softer one and gets the scratch.",
+  "scr.s21": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.s21.why": "Apatite has the lower number. So it is the softer one and gets the scratch.",
+  "scr.s22": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.s22.why": "Fluorite has the lower number. So it is the softer one and gets the scratch.",
+  "scr.s23": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.s23.why": "Quartz has the lower number. So it is the softer one and gets the scratch.",
+  "scr.s24": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.s24.why": "Calcite has the lower number. So it is the softer one and gets the scratch.",
+  "scr.s25": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.s25.why": "Topaz has the lower number. So it is the softer one and gets the scratch.",
+  "scr.s26": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.s26.why": "Calcite has the lower number. So it is the softer one and gets the scratch.",
+  "scr.s27": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.s27.why": "Topaz has the lower number. So it is the softer one and gets the scratch.",
+  "scr.s28": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.s28.why": "Fluorite has the lower number. So it is the softer one and gets the scratch.",
+  "scr.s29": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.s29.why": "Quartz has the lower number. So it is the softer one and gets the scratch.",
+  "scr.s30": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.s30.why": "Window glass has the lower number. So it is the softer one and gets the scratch.",
+  "scr.s31": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.s31.why": "Feldspar has the lower number. So it is the softer one and gets the scratch.",
+  "scr.e0": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.e0.why": "The numbers are equal, so neither one wins. Both get worn or scratched. Size does not matter.",
+  "scr.e1": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.e1.why": "The numbers are equal, so neither one wins. Both get worn or scratched. Size does not matter.",
+  "scr.e2": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.e2.why": "The numbers are equal, so neither one wins. Both get worn or scratched. Size does not matter.",
+  "scr.e3": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.e3.why": "The numbers are equal, so neither one wins. Both get worn or scratched. Size does not matter.",
+  "scr.e4": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.e4.why": "The numbers are equal, so neither one wins. Both get worn or scratched. Size does not matter.",
+  "scr.e5": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.e5.why": "The numbers are equal, so neither one wins. Both get worn or scratched. Size does not matter.",
+  "scr.e6": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.e6.why": "The numbers are equal, so neither one wins. Both get worn or scratched. Size does not matter.",
+  "scr.e7": "Which one gets the scratch? Tap one. Then tap the check mark.",
+  "scr.e7.why": "The numbers are equal, so neither one wins. Both get worn or scratched. Size does not matter.",
+  "fit.glass": "Which sentence is right? Tap one. Then tap the check mark.",
+  "fit.glass.why": "Scratches tell about hardness, the crack tells about breaking.",
+  "fit.rope": "What is it? Tap one. Then tap the check mark.",
+  "fit.rope.why": "The dent shows that it is soft, the piano shows that it is strong.",
+  "fit.counter": "What must its top layer be? Tap one. Then tap the check mark.",
+  "fit.counter.why": "Scratches and dents are kept away by hardness.",
+  "fit.cable": "What must it be, above all? Tap one. Then tap the check mark.",
+  "fit.cable.why": "The load pulls on it. Whether it gets scratched hardly counts.",
+  "fit.diamond": "What may a hard knock in the wrong place do to it? Tap one. Then tap the check mark.",
+  "fit.diamond.why": "Hardness keeps scratches away, not cracks.",
+  "fit.ten": "What do the numbers say? Tap one. Then tap the check mark.",
+  "fit.ten.why": "The numbers are places in a row, like places in a race.",
+  "fit.thick": "Is wood stronger than steel? Tap one. Then tap the check mark.",
+  "fit.thick.why": "Compare pieces of equal size. Then steel wins.",
+  "fit.sand": "Why does it work? Tap one. Then tap the check mark.",
+  "fit.sand.why": "The harder grains scratch tiny bits off the softer wood.",
+  "fit.cloth": "What makes the scratches? Tap one. Then tap the check mark.",
+  "fit.cloth.why": "Cloth is softer than the lens. Sand is harder.",
+  "fit.pencil": "What does that say about the gray stuff in it? Tap one. Then tap the check mark.",
+  "fit.pencil.why": "Thin layers rub off on the paper.",
+  "fit.strap": "What is nylon like? Tap one. Then tap the check mark.",
+  "fit.strap.why": "Holding is strength. Being scratched shows that it is not hard.",
+  "fit.stone": "Where does its hardness lie? Tap one. Then tap the check mark.",
+  "fit.stone.why": "It beats the fingernail and loses against the coin.",
+  "fit.helmet": "What is the foam for? Tap one. Then tap the check mark.",
+  "fit.helmet.why": "The soft part gives way, so the head stops more slowly. After a crash the helmet is replaced.",
+  "fit.chalk": "How can she check? Tap one. Then tap the check mark.",
+  "fit.chalk.why": "Chalk dust wipes off. Then the chalk was the softer one.",
+  "fit.heavy": "What does that show? Tap one. Then tap the check mark.",
+  "fit.heavy.why": "Weight and hardness are two different properties.",
+  "fit.hall": "What should the floor be? Tap one. Then tap the check mark.",
+  "fit.hall.why": "Hardness keeps dents and scratches away.",
+  "fit.silk": "What is the thread like? Tap one. Then tap the check mark.",
+  "fit.silk.why": "Holding a load is strength. Soft things can be strong.",
+  "fit.tile": "How hard is the tile? Tap one. Then tap the check mark.",
+  "fit.tile.why": "Quartz won against it, and fluorite did not.",
+  "fit.load": "What is he testing? Tap one. Then tap the check mark.",
+  "fit.load.why": "Carrying and tearing are about strength.",
+  "fit.line": "What is she testing? Tap one. Then tap the check mark.",
+  "fit.line.why": "Scratches are about hardness.",
+  "fit.gold": "Why? Tap one. Then tap the check mark.",
+  "fit.gold.why": "The softer one gets the scratch.",
+  "fit.marbles": "Which one gets scratches? Tap one. Then tap the check mark.",
+  "fit.marbles.why": "Size does not matter. The same glass is equally hard.",
+  "fit.strips": "Which material is stronger? Tap one. Then tap the check mark.",
+  "fit.strips.why": "Compare equal sizes. Twice as thick, A would carry 8 pounds.",
+  "fit.plank": "What is the plank like? Tap one. Then tap the check mark.",
+  "fit.plank.why": "The dent tells about hardness, the load about strength."
+ }
+}

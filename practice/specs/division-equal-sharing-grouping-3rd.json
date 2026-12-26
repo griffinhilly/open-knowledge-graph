@@ -1,0 +1,813 @@
+{
+ "topic": "division-equal-sharing-grouping-3rd",
+ "understand": {
+  "two": "÷ answers two questions: how many in one group, or how many groups",
+  "total": "the number before ÷ is everything; if it is what we look for, the story needs ×",
+  "same": "rows and columns of one picture show both",
+  "even": "every group has the same number",
+  "big": "a large ÷ can be split: first ten groups, then the rest"
+ },
+ "can": {
+  "facts": {
+   "claim": "produce",
+   "does": "finds any number in ÷ facts with 6 to 9"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "tells what a story lets you find out"
+  },
+  "rows": {
+   "claim": "explain",
+   "does": "reads both sums from one picture"
+  },
+  "ask": {
+   "claim": "produce",
+   "does": "writes the question that fits"
+  },
+  "split": {
+   "claim": "transfer",
+   "does": "works out a larger ÷ in two parts"
+  }
+ },
+ "errors": {
+  "divides-where-it-is-times": {
+   "looks": "divides although the total is what is asked",
+   "suggests": "may see groups and think of ÷",
+   "next": "ask: do we know how many there are altogether?"
+  },
+  "mixes-up-the-two-divisions": {
+   "looks": "takes the number of groups for the size of a group, or the other way round",
+   "suggests": "may read the numbers without what they count",
+   "next": "draw what is known: one full bag, or the row of empty plates"
+  },
+  "one-group-off": {
+   "looks": "has one group too many or too few",
+   "suggests": "may lose count of the groups",
+   "next": "count the groups again, one finger for each"
+  },
+  "one-off": {
+   "looks": "is off by one",
+   "suggests": "may have miscounted",
+   "next": "check it the other way round"
+  },
+  "repeats-a-number": {
+   "looks": "gives a number that is in the question",
+   "suggests": "may not know how to begin",
+   "next": "draw it, or say it as a story"
+  },
+  "takes-away-instead": {
+   "looks": "takes away once instead of dividing",
+   "suggests": "may see ÷ as minus",
+   "next": "ask: how many times does the small number fit in?"
+  },
+  "takes-times-for-dividing": {
+   "looks": "thinks the total is asked, though it is given",
+   "suggests": "may see groups and think of ×",
+   "next": "ask: which number in the story counts everything?"
+  },
+  "uses-the-sign-it-sees": {
+   "looks": "does what the sign says with the two numbers in sight",
+   "suggests": "may not see which number is missing",
+   "next": "say it as a story, then try the answer in the empty place"
+  },
+  "wrong-group": {
+   "looks": "picks a group that does not fit",
+   "suggests": "may be guessing, or may not know yet what the question means",
+   "next": "say in your own words what the question asks, then try one easy number"
+  }
+ },
+ "tasks": [
+  {
+   "id": "facts-with-six-to-nine",
+   "can": "facts",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "params": {
+    "op": "÷",
+    "a": [
+     3,
+     10
+    ],
+    "b": [
+     6,
+     9
+    ],
+    "empty": "any"
+   },
+   "items": 8
+  },
+  {
+   "id": "three-kinds-of-story",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "each": "how many in one group",
+     "many": "how many groups",
+     "all": "how many altogether"
+    },
+    "items": [
+     {
+      "t": "48 stickers fill 8 pages, the same number on each.",
+      "g": "each",
+      "e": {
+       "many": "mixes-up-the-two-divisions",
+       "all": "takes-times-for-dividing"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "48 stickers, always 6 on one page.",
+      "g": "many",
+      "e": {
+       "each": "mixes-up-the-two-divisions",
+       "all": "takes-times-for-dividing"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "8 pages get the same number of stickers: 6 on each.",
+      "g": "all",
+      "e": {
+       "each": "divides-where-it-is-times",
+       "many": "divides-where-it-is-times"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "9 boxes hold 54 eggs, the same number in each.",
+      "g": "each",
+      "e": {
+       "many": "mixes-up-the-two-divisions",
+       "all": "takes-times-for-dividing"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "6 eggs fit in one box. There are 54 eggs.",
+      "g": "many",
+      "e": {
+       "each": "mixes-up-the-two-divisions",
+       "all": "takes-times-for-dividing"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "6 eggs are in every box. There are 9 boxes.",
+      "g": "all",
+      "e": {
+       "each": "divides-where-it-is-times",
+       "many": "divides-where-it-is-times"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "56 chairs go into 8 rows, the same number in each.",
+      "g": "each",
+      "e": {
+       "many": "mixes-up-the-two-divisions",
+       "all": "takes-times-for-dividing"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "56 chairs go into rows, the same number in each: 7.",
+      "g": "many",
+      "e": {
+       "each": "mixes-up-the-two-divisions",
+       "all": "takes-times-for-dividing"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "8 rows are full, with 7 chairs to a row.",
+      "g": "all",
+      "e": {
+       "each": "divides-where-it-is-times",
+       "many": "divides-where-it-is-times"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "36 players fill 4 teams, the same number in each.",
+      "g": "each",
+      "e": {
+       "many": "mixes-up-the-two-divisions",
+       "all": "takes-times-for-dividing"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "36 players, always 9 in one team.",
+      "g": "many",
+      "e": {
+       "each": "mixes-up-the-two-divisions",
+       "all": "takes-times-for-dividing"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "4 teams get the same number of players: 9 in each.",
+      "g": "all",
+      "e": {
+       "each": "divides-where-it-is-times",
+       "many": "divides-where-it-is-times"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "7 shelves hold 56 books, the same number on each.",
+      "g": "each",
+      "e": {
+       "many": "mixes-up-the-two-divisions",
+       "all": "takes-times-for-dividing"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "8 books fit on one shelf. There are 56 books.",
+      "g": "many",
+      "e": {
+       "each": "mixes-up-the-two-divisions",
+       "all": "takes-times-for-dividing"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "8 books are on every shelf. There are 7 shelves.",
+      "g": "all",
+      "e": {
+       "each": "divides-where-it-is-times",
+       "many": "divides-where-it-is-times"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "63 beads go onto 7 strings, the same number on each.",
+      "g": "each",
+      "e": {
+       "many": "mixes-up-the-two-divisions",
+       "all": "takes-times-for-dividing"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "63 beads go onto strings, the same number on each: 9.",
+      "g": "many",
+      "e": {
+       "each": "mixes-up-the-two-divisions",
+       "all": "takes-times-for-dividing"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "7 strings are full, with 9 beads to a string.",
+      "g": "all",
+      "e": {
+       "each": "divides-where-it-is-times",
+       "many": "divides-where-it-is-times"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "32 photos fill 8 pages, the same number on each.",
+      "g": "each",
+      "e": {
+       "many": "mixes-up-the-two-divisions",
+       "all": "takes-times-for-dividing"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "32 photos, always 4 on one page.",
+      "g": "many",
+      "e": {
+       "each": "mixes-up-the-two-divisions",
+       "all": "takes-times-for-dividing"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "8 pages get the same number of photos: 4 on each.",
+      "g": "all",
+      "e": {
+       "each": "divides-where-it-is-times",
+       "many": "divides-where-it-is-times"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "6 beds hold 42 plants, the same number in each.",
+      "g": "each",
+      "e": {
+       "many": "mixes-up-the-two-divisions",
+       "all": "takes-times-for-dividing"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "7 plants fit in one bed. There are 42 plants.",
+      "g": "many",
+      "e": {
+       "each": "mixes-up-the-two-divisions",
+       "all": "takes-times-for-dividing"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "7 plants are in every bed. There are 6 beds.",
+      "g": "all",
+      "e": {
+       "each": "divides-where-it-is-times",
+       "many": "divides-where-it-is-times"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "42 cards go into 7 piles, the same number in each.",
+      "g": "each",
+      "e": {
+       "many": "mixes-up-the-two-divisions",
+       "all": "takes-times-for-dividing"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "42 cards go into piles, the same number in each: 6.",
+      "g": "many",
+      "e": {
+       "each": "mixes-up-the-two-divisions",
+       "all": "takes-times-for-dividing"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "7 piles are full, with 6 cards to a pile.",
+      "g": "all",
+      "e": {
+       "each": "divides-where-it-is-times",
+       "many": "divides-where-it-is-times"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "72 apples fill 9 bags, the same number in each.",
+      "g": "each",
+      "e": {
+       "many": "mixes-up-the-two-divisions",
+       "all": "takes-times-for-dividing"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "72 apples, always 8 in one bag.",
+      "g": "many",
+      "e": {
+       "each": "mixes-up-the-two-divisions",
+       "all": "takes-times-for-dividing"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "9 bags get the same number of apples: 8 in each.",
+      "g": "all",
+      "e": {
+       "each": "divides-where-it-is-times",
+       "many": "divides-where-it-is-times"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "6 cups hold 54 pencils, the same number in each.",
+      "g": "each",
+      "e": {
+       "many": "mixes-up-the-two-divisions",
+       "all": "takes-times-for-dividing"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "9 pencils fit in one cup. There are 54 pencils.",
+      "g": "many",
+      "e": {
+       "each": "mixes-up-the-two-divisions",
+       "all": "takes-times-for-dividing"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "9 pencils are in every cup. There are 6 cups.",
+      "g": "all",
+      "e": {
+       "each": "divides-where-it-is-times",
+       "many": "divides-where-it-is-times"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "72 tiles go into 8 rows, the same number in each.",
+      "g": "each",
+      "e": {
+       "many": "mixes-up-the-two-divisions",
+       "all": "takes-times-for-dividing"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "72 tiles go into rows, the same number in each: 9.",
+      "g": "many",
+      "e": {
+       "each": "mixes-up-the-two-divisions",
+       "all": "takes-times-for-dividing"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "8 rows are full, with 9 tiles to a row.",
+      "g": "all",
+      "e": {
+       "each": "divides-where-it-is-times",
+       "many": "divides-where-it-is-times"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "27 cookies fill 9 plates, the same number on each.",
+      "g": "each",
+      "e": {
+       "many": "mixes-up-the-two-divisions",
+       "all": "takes-times-for-dividing"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "27 cookies, always 3 on one plate.",
+      "g": "many",
+      "e": {
+       "each": "mixes-up-the-two-divisions",
+       "all": "takes-times-for-dividing"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "9 plates get the same number of cookies: 3 on each.",
+      "g": "all",
+      "e": {
+       "each": "divides-where-it-is-times",
+       "many": "divides-where-it-is-times"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "6 sheets hold 48 stamps, the same number on each.",
+      "g": "each",
+      "e": {
+       "many": "mixes-up-the-two-divisions",
+       "all": "takes-times-for-dividing"
+      },
+      "w": "w39"
+     },
+     {
+      "t": "8 stamps fit on one sheet. There are 48 stamps.",
+      "g": "many",
+      "e": {
+       "each": "mixes-up-the-two-divisions",
+       "all": "takes-times-for-dividing"
+      },
+      "w": "w40"
+     },
+     {
+      "t": "8 stamps are on every sheet. There are 6 sheets.",
+      "g": "all",
+      "e": {
+       "each": "divides-where-it-is-times",
+       "many": "divides-where-it-is-times"
+      },
+      "w": "w41"
+     },
+     {
+      "t": "72 bottles go into 12 crates, the same number in each.",
+      "g": "each",
+      "e": {
+       "many": "mixes-up-the-two-divisions",
+       "all": "takes-times-for-dividing"
+      },
+      "w": "w42"
+     },
+     {
+      "t": "72 bottles go into crates, the same number in each: 6.",
+      "g": "many",
+      "e": {
+       "each": "mixes-up-the-two-divisions",
+       "all": "takes-times-for-dividing"
+      },
+      "w": "w43"
+     },
+     {
+      "t": "12 crates are full, with 6 bottles to a crate.",
+      "g": "all",
+      "e": {
+       "each": "divides-where-it-is-times",
+       "many": "divides-where-it-is-times"
+      },
+      "w": "w44"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "read-the-rows-two-ways",
+   "can": "rows",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": 4,
+      "k": 7,
+      "n": 28
+     },
+     {
+      "r": 3,
+      "k": 8,
+      "n": 24
+     },
+     {
+      "r": 6,
+      "k": 7,
+      "n": 42
+     },
+     {
+      "r": 5,
+      "k": 9,
+      "n": 45
+     }
+    ]
+   },
+   "materials": "paper and a pencil in two colors",
+   "setup": "your child draws {r} rows of {k} dots, straight below one another",
+   "ask": "say: with one color, put a ring around each row | ask: how many rings? how many dots in one? write it with ÷ | then with the other color: put a ring around each column that goes down | ask the same | ask: does each ÷ fit a story about sharing and one about packing? | answer: rings around rows: {r} rings of {k}, {n} ÷ {k} = {r} or {n} ÷ {r} = {k}; around columns: {k} rings of {r}, the same two sums, with the numbers in the other job",
+   "watch": [
+    {
+     "see": "sees that the same picture gives both sums",
+     "means": "may see how × and ÷ belong together",
+     "next": "ask: which × can you read from it?"
+    },
+    {
+     "see": "writes {n} ÷ {r} = {k} for both",
+     "means": "right, if your child can say what each number counts",
+     "next": "ask: which rings does the {r} count?"
+    },
+    {
+     "see": "counts all the dots again each time",
+     "means": "may not trust that nothing changed",
+     "next": "ask: did we add any dots?"
+    },
+    {
+     "see": "draws crooked rows",
+     "means": "the columns get lost",
+     "next": "use squared paper, one dot to a square"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-question-is-missing",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "42 stickers are put on 6 pages, the same number on each page.",
+      "n": 42,
+      "d": 6,
+      "q": 7,
+      "o": "how many stickers go on one page",
+      "e1": "how many stickers are on one page? 7",
+      "e2": "42 stickers, 6 on each page; how many pages? 7"
+     },
+     {
+      "s": "63 chairs stand in rows, 9 in each row.",
+      "n": 63,
+      "d": 9,
+      "q": 7,
+      "o": "how many rows there are",
+      "e1": "how many rows are there? 7",
+      "e2": "63 chairs stand in 9 equal rows; how many are in one row? 7"
+     },
+     {
+      "s": "56 children make 8 teams of the same size.",
+      "n": 56,
+      "d": 8,
+      "q": 7,
+      "o": "how many children are in one team",
+      "e1": "how many children are in one team? 7",
+      "e2": "56 children make teams of 8; how many teams? 7"
+     },
+     {
+      "s": "48 pencils are put into 6 cups, the same number in each cup.",
+      "n": 48,
+      "d": 6,
+      "q": 8,
+      "o": "how many pencils go into one cup",
+      "e1": "how many pencils are in one cup? 8",
+      "e2": "48 pencils, 6 in each cup; how many cups? 8"
+     },
+     {
+      "s": "27 plants stand in beds, 9 in each bed.",
+      "n": 27,
+      "d": 9,
+      "q": 3,
+      "o": "how many beds there are",
+      "e1": "how many beds are there? 3",
+      "e2": "27 plants stand in 9 equal beds; how many are in one bed? 3"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {s}",
+   "ask": "say: there is no question here. Write one that you can answer with {n} ÷ {d} | then: change the story a little, so that {d} now tells {o} | ask: what does the answer {q} count each time? | answer: for example: {e1}; changed: {e2}",
+   "watch": [
+    {
+     "see": "asks a question that fits and says what {q} counts",
+     "means": "may see what each number does in a story",
+     "next": "ask: now make one that needs ×"
+    },
+    {
+     "see": "writes a question that the story already answers",
+     "means": "may not see which number is missing",
+     "next": "ask: what do we not know yet?"
+    },
+    {
+     "see": "changes the numbers instead of the story",
+     "means": "may not see that the same numbers can do two jobs",
+     "next": "say: the numbers stay, only their jobs change"
+    },
+    {
+     "see": "makes a story with uneven groups",
+     "means": "÷ needs the same number in every group",
+     "next": "ask: does everybody get the same?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "split-a-big-one",
+   "can": "split",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 96,
+      "d": 8,
+      "q": 12,
+      "t": 80,
+      "r": 16,
+      "x": 2
+     },
+     {
+      "n": 78,
+      "d": 6,
+      "q": 13,
+      "t": 60,
+      "r": 18,
+      "x": 3
+     },
+     {
+      "n": 98,
+      "d": 7,
+      "q": 14,
+      "t": 70,
+      "r": 28,
+      "x": 4
+     },
+     {
+      "n": 96,
+      "d": 6,
+      "q": 16,
+      "t": 60,
+      "r": 36,
+      "x": 6
+     },
+     {
+      "n": 91,
+      "d": 7,
+      "q": 13,
+      "t": 70,
+      "r": 21,
+      "x": 3
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {n} ÷ {d} | tell: {n} beads, {d} on each string",
+   "ask": "ask: how many strings, if you do not know this one by heart? | hint: how many beads do 10 strings take? how many beads are left then? | answer: 10 strings take {t}, {r} are left, that is {x} more; {n} ÷ {d} = {q} | then ask: does it also work when {n} beads are shared among {d} people? why?",
+   "watch": [
+    {
+     "see": "takes ten groups off first, then sees to the rest",
+     "means": "may use facts that are known to find one that is not",
+     "next": "ask: could you also take off five groups first?"
+    },
+    {
+     "see": "forgets the ten at the end",
+     "means": "may answer only for the rest",
+     "next": "ask: how many strings did you make altogether?"
+    },
+    {
+     "see": "counts by {d} up to {n}",
+     "means": "right, but long",
+     "next": "ask: which of those steps could you jump over?"
+    },
+    {
+     "see": "checks with ×",
+     "means": "a sure way",
+     "next": "write both sums side by side"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what the answer counts": "division-grouping-2nd",
+  "what is still to find out in short stories; why both give the same number": "division-as-grouping",
+  "what is left over": "division-with-remainders-3rd"
+ },
+ "sources": [
+  "https://merga.net.au/wp-content/uploads/DOCS/common/Uploaded%20files/Annual%20Conference%20Proceedings/2008%20Annual%20Conference%20Proceedings/Downton%20RP172008.pdf",
+  "https://acuresearchbank.acu.edu.au/download/79c657e650f7fd1612c7781b9aa8fd509ca958e6d73e3bb96b58cd15680c1090/144747/OA_Downton_2009_It_seems_to_matters_not_whether.pdf (summary only)"
+ ],
+ "lines": {
+  "kind": "What can you find out here?",
+  "kind.each": "the total and the number of groups are known",
+  "kind.many": "the total and the size of one group are known",
+  "kind.all": "the number of groups and the size of one are known",
+  "kind.w0": "48 is everything and 8 is how many pages; 48 ÷ 8 = 6 stickers on one page",
+  "kind.w1": "48 is everything and 6 is the size of one group; 48 ÷ 6 = 8 pages",
+  "kind.w2": "the total is not given; 8 groups of 6 make 48",
+  "kind.w3": "54 is everything and 9 is how many boxes; 54 ÷ 9 = 6 eggs in one box",
+  "kind.w4": "54 is everything and 6 is the size of one group; 54 ÷ 6 = 9 boxes",
+  "kind.w5": "the total is not given; 9 groups of 6 make 54",
+  "kind.w6": "56 is everything and 8 is how many rows; 56 ÷ 8 = 7 chairs in one row",
+  "kind.w7": "56 is everything and 7 is the size of one group; 56 ÷ 7 = 8 rows",
+  "kind.w8": "the total is not given; 8 groups of 7 make 56",
+  "kind.w9": "36 is everything and 4 is how many teams; 36 ÷ 4 = 9 players in one team",
+  "kind.w10": "36 is everything and 9 is the size of one group; 36 ÷ 9 = 4 teams",
+  "kind.w11": "the total is not given; 4 groups of 9 make 36",
+  "kind.w12": "56 is everything and 7 is how many shelves; 56 ÷ 7 = 8 books on one shelf",
+  "kind.w13": "56 is everything and 8 is the size of one group; 56 ÷ 8 = 7 shelves",
+  "kind.w14": "the total is not given; 7 groups of 8 make 56",
+  "kind.w15": "63 is everything and 7 is how many strings; 63 ÷ 7 = 9 beads on one string",
+  "kind.w16": "63 is everything and 9 is the size of one group; 63 ÷ 9 = 7 strings",
+  "kind.w17": "the total is not given; 7 groups of 9 make 63",
+  "kind.w18": "32 is everything and 8 is how many pages; 32 ÷ 8 = 4 photos on one page",
+  "kind.w19": "32 is everything and 4 is the size of one group; 32 ÷ 4 = 8 pages",
+  "kind.w20": "the total is not given; 8 groups of 4 make 32",
+  "kind.w21": "42 is everything and 6 is how many beds; 42 ÷ 6 = 7 plants in one bed",
+  "kind.w22": "42 is everything and 7 is the size of one group; 42 ÷ 7 = 6 beds",
+  "kind.w23": "the total is not given; 6 groups of 7 make 42",
+  "kind.w24": "42 is everything and 7 is how many piles; 42 ÷ 7 = 6 cards in one pile",
+  "kind.w25": "42 is everything and 6 is the size of one group; 42 ÷ 6 = 7 piles",
+  "kind.w26": "the total is not given; 7 groups of 6 make 42",
+  "kind.w27": "72 is everything and 9 is how many bags; 72 ÷ 9 = 8 apples in one bag",
+  "kind.w28": "72 is everything and 8 is the size of one group; 72 ÷ 8 = 9 bags",
+  "kind.w29": "the total is not given; 9 groups of 8 make 72",
+  "kind.w30": "54 is everything and 6 is how many cups; 54 ÷ 6 = 9 pencils in one cup",
+  "kind.w31": "54 is everything and 9 is the size of one group; 54 ÷ 9 = 6 cups",
+  "kind.w32": "the total is not given; 6 groups of 9 make 54",
+  "kind.w33": "72 is everything and 8 is how many rows; 72 ÷ 8 = 9 tiles in one row",
+  "kind.w34": "72 is everything and 9 is the size of one group; 72 ÷ 9 = 8 rows",
+  "kind.w35": "the total is not given; 8 groups of 9 make 72",
+  "kind.w36": "27 is everything and 9 is how many plates; 27 ÷ 9 = 3 cookies on one plate",
+  "kind.w37": "27 is everything and 3 is the size of one group; 27 ÷ 3 = 9 plates",
+  "kind.w38": "the total is not given; 9 groups of 3 make 27",
+  "kind.w39": "48 is everything and 6 is how many sheets; 48 ÷ 6 = 8 stamps on one sheet",
+  "kind.w40": "48 is everything and 8 is the size of one group; 48 ÷ 8 = 6 sheets",
+  "kind.w41": "the total is not given; 6 groups of 8 make 48",
+  "kind.w42": "72 is everything and 12 is how many crates; 72 ÷ 12 = 6 bottles in one crate",
+  "kind.w43": "72 is everything and 6 is the size of one group; 72 ÷ 6 = 12 crates",
+  "kind.w44": "the total is not given; 12 groups of 6 make 72"
+ }
+}

@@ -21,60 +21,79 @@ status: validated
 # Three-Digit Addition Without Regrouping
 
 ## Core Idea
-Three-digit addition without regrouping combines place values independently: add ones place, add tens place, add hundreds place separately. No trading is needed when sums in each place are less than 10.
+You add three-digit numbers place by place. Put ones with ones, tens with tens and hundreds with hundreds. In 413 + 532, the ones make 5, the tens make 4 and the hundreds make 9, so you get 945. You do not need to trade as long as each place stays below ten.
 
 ## How It's Best Learned
-Use base-ten blocks to show each place value separately, then write the digits. Practice with problems like 231 + 145 where each column sums to less than 10.
+1. Write 342 + 215 on paper, ones under ones. Your child draws squares, lines and dots for both numbers and reads the total: 557.
+2. Ask, "May you start with the hundreds here?" Yes, because nothing goes over.
+3. Write 342 + 5 and 342 + 50. Ask, "Where does the 5 stand?" The totals, 347 and 392, are not the same.
+4. Leave a hole: 342 + ⬚ = 557. Your child goes place by place.
+5. Draw a number with an empty place. 3 squares and 4 dots are 304. Ask, "What does the 0 do?"
+
+If your child is stuck, write H, T and O above the columns and put each digit under its letter.
 
 ## Common Misconceptions
-- Treating the problem as single numbers rather than separate place values.
-- Forgetting to align digits by place value.
+- Your child writes the shorter number at the wrong end, so 342 + 5 becomes 842. Ask, "5 what?"
+- Your child leaves out a 0, so 3 hundreds and 4 ones become 34. Draw it and ask, "Are there any squares?"
+- Your child adds when a number is missing, as in 342 + ⬚ = 557. Ask, "Is the hidden number more than 557?"
 
 ## Questions
 
 ```yaml
-- question: "A student solves 342 + 215 by adding column by column: ones (2+5=7), tens (4+1=5), hundreds (3+2=5), getting 557. Is this correct?"
+- question: "Kim works out 342 + 215: 7 ones, 5 tens and 5 hundreds, so 557. Is that right?"
   type: multiple-choice
   options:
-    - "No — you always need to carry digits between columns in three-digit addition"
-    - "No — you must add the full numbers together as one large calculation, not in columns"
-    - "Yes — adding each place value independently gives the correct answer of 557"
-    - "No — the hundreds column should be added before the ones and tens"
+    - "No, because you always have to trade"
+    - "No, because you may not add place by place"
+    - "Yes, because each place is added by itself"
+    - "No, because the hundreds must come first"
   answer: 2
-  explanation: "Adding place values independently is exactly the right approach. Ones + ones = 7, tens + tens = 5, hundreds + hundreds = 5, so the answer is 557. Option A is wrong because no column sum exceeds 9 here, so no carrying is needed. Option B misunderstands the algorithm — the whole point of column-by-column addition is to break a large calculation into small, manageable steps. Option D (right-to-left order) is a convention but doesn't affect correctness when no regrouping is needed."
+  explanation: "Ones: 2 + 5 = 7. Tens: 4 + 1 = 5. Hundreds: 3 + 2 = 5. No place makes ten, so nothing goes over. Here you may start with any place."
 
-- question: "Why does aligning digits by place value matter when writing a three-digit addition problem vertically?"
+- question: "You write 342 and 215 one under the other. Why do the ones stand under the ones?"
   type: multiple-choice
   options:
-    - "It makes the problem look neat so errors are easier to spot"
-    - "It ensures you are always adding ones to ones, tens to tens, and hundreds to hundreds"
-    - "It reminds you to always start your calculation from the left side"
-    - "It prevents the answer from having more than three digits"
+    - "It looks neater, and that is the only reason"
+    - "Then you add things of the same worth"
+    - "Then the answer can never be more than 999"
+    - "Then you do not have to add the hundreds"
   answer: 1
-  explanation: "Alignment ensures that you add like quantities to like quantities. Adding a hundreds digit to a ones digit would be mathematically meaningless — like adding cartons of eggs to individual eggs. The column structure makes place-value grouping visible on the page. Neatness (option A) is a side effect, not the purpose. Starting from the left (option C) is incorrect — you typically work right to left. Option D is not guaranteed; sums can exceed three digits."
+  explanation: "2 ones and 5 ones are 7 ones. 2 ones and 2 hundreds do not make 4 of anything."
 
-- question: "In three-digit addition without regrouping, every column sum is 9 or less, so no digit needs to be moved to the next column."
+- question: "If every place makes 9 or less, nothing has to be traded."
   type: true-false
   answer: true
-  explanation: "This is precisely the 'no regrouping' condition. When ones + ones ≤ 9, tens + tens ≤ 9, and hundreds + hundreds ≤ 9, each column produces a single digit and no carrying is needed. The algorithm is simply: add independently, write the result. This condition is what makes this problem type the ideal bridge between two-digit addition and the full three-digit algorithm, which introduces the carrying step."
+  explanation: "One place can hold up to 9. In 342 + 215 the places make 7, 5 and 5, so nothing goes over."
 
-- question: "Three-digit addition requires a mostly different algorithm than two-digit addition, with new rules for handling the hundreds column."
+- question: "To add three-digit numbers, you need quite different rules than for two-digit numbers."
   type: true-false
   answer: false
-  explanation: "Three-digit addition without regrouping extends the exact same logic as two-digit addition: add ones to ones, tens to tens — and now also hundreds to hundreds. There are no new rules, just one additional column. The conceptual foundation — each place value is independent — is identical. Students who understand two-digit addition already understand why three-digit addition works; they are just applying the same pattern one step further."
+  explanation: "The rule is the same: ones with ones, tens with tens. Now you also put hundreds with hundreds."
 
-- question: "Why is it important to add each place value separately (ones to ones, tens to tens, hundreds to hundreds) rather than treating the numbers as single quantities?"
+- question: "Why do you add ones to ones, tens to tens and hundreds to hundreds?"
   type: short-answer
-  answer: "Each position in a numeral represents a different unit of value. Adding a ones digit to a tens digit would mix different-sized units, producing a meaningless result. By adding within each place value column separately, you ensure that you're combining equal-sized groups — ones with ones, tens with tens, hundreds with hundreds — which preserves the meaning of the digits."
-  explanation: "The algorithm works because of place value: 342 means 3 hundreds + 4 tens + 2 ones, and 215 means 2 hundreds + 1 ten + 5 ones. Adding like to like (hundreds + hundreds, etc.) is equivalent to combining the same types of objects — 3 hundred-blocks plus 2 hundred-blocks is 5 hundred-blocks. Mixing place values would be like adding the number of eggs to the number of egg cartons — the result has no coherent meaning."
+  answer: "They are not worth the same. 3 hundreds and 2 hundreds are 5 hundreds. But 3 hundreds and 5 ones are not 8 of anything."
+  explanation: "It is like eggs and boxes of eggs. 2 full boxes and 5 eggs are not 7 boxes, and they are not 7 eggs."
 ```
 
 ## Explainer
 
-Two-digit addition taught you to add ones to ones and tens to tens. Three-digit addition without regrouping extends exactly that pattern one column further: you now also add hundreds to hundreds. The logic is identical — each place value is independent, and because no column sums to 10 or more, nothing needs to be traded between columns.
+To add three-digit numbers, you add place by place. Ones go with ones, tens with tens and hundreds with hundreds.
 
-Consider 342 + 215. Break it apart by place: ones are 2 + 5 = 7, tens are 4 + 1 = 5, hundreds are 3 + 2 = 5. Reassemble: 557. You can check this by imagining base-ten blocks — 3 hundred-flats plus 2 hundred-flats is 5 hundred-flats, 4 ten-rods plus 1 ten-rod is 5 ten-rods, 2 unit-cubes plus 5 unit-cubes is 7 unit-cubes. The blocks don't interfere with each other any more than the columns on paper do.
+Here is an example: 342 + 215.
 
-The written algorithm makes the column structure visible by aligning digits vertically. The ones digits go in the rightmost column, tens in the middle, hundreds on the left. This alignment is not just a formatting rule — it ensures you're adding like quantities to like quantities. Adding a hundreds digit to a ones digit would be like adding individual eggs to full egg cartons; the numbers would become meaningless.
+Write the numbers in columns, ones under ones.
 
-The condition "no regrouping" means every column sum is 9 or less. This is the bridge between the simpler two-column work you know and the full algorithm that comes next. Once you can fluently add three-digit numbers column by column with no trading, the only new skill needed for regrouping problems is knowing what to do when a column sum exceeds 9 — carrying, or trading 10 units for 1 of the next-larger unit. The place-value logic stays exactly the same.
+Ones: 2 + 5 = 7.
+
+Tens: 4 + 1 = 5.
+
+Hundreds: 3 + 2 = 5.
+
+The answer is 557.
+
+No place makes 10 or more. So you do not need to trade. Then you may even start with the hundreds.
+
+Be careful with a shorter number. In 342 + 50, the 5 means 5 tens. It goes under the tens. The answer is 392.
+
+A number can be hidden too: 342 + ⬚ = 557. Go place by place and ask what makes the total.
