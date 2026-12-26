@@ -1,0 +1,114 @@
+{
+ "title": "Respecting differences",
+ "intro": "Your child is learning that a place can shut people out, that the trouble lies in the place, and to ask people what would help.",
+ "errors": {
+  "mixes-up-barriers": {
+   "means": "Several things can be in the way at once, so your child may be mixing them up.",
+   "next": "Ask, \"Could this person get in? Understand it? Come at that time?\""
+  },
+  "person-is-the-problem": {
+   "means": "The place may seem normal to your child.",
+   "next": "Ask, \"What if the place were changed?\""
+  },
+  "same-for-all": {
+   "means": "The same for all may feel just.",
+   "next": "Ask, \"Can all of them use it?\""
+  },
+  "decides-for-others": {
+   "means": "Your child wants to help.",
+   "next": "Ask, \"Have we asked?\""
+  },
+  "respect-is-agreeing": {
+   "means": "Both sound kind, so your child may think they are one.",
+   "next": "Ask, \"Can you be fair to somebody who thinks otherwise?\""
+  },
+  "nice-is-enough": {
+   "means": "Being friendly is good.",
+   "next": "Ask, \"Can the person come in now?\""
+  }
+ },
+ "tasks": {
+  "what-shuts-people-out": {
+   "title": "What shuts people out?",
+   "about": "This checks whether your child can find what in a place keeps people out."
+  },
+  "change-the-place": {
+   "title": "Change the place",
+   "about": "This checks whether your child looks for the trouble in the place and asks people."
+  },
+  "walk-through-a-place": {
+   "title": "Walk through a place",
+   "materials": "Paper and a pencil.",
+   "setup": "The place is {place}. These people come by: {who}.",
+   "say": "For each one ask, \"How does this person find it, get in, find out what is going on, and get out?\" Your child draws a small cross where something is in the way. Ask, \"Is that trouble in the person or in the place?\" Your child draws one change for each cross. Ask, \"Whom else would it help? What can we not know without asking?\" Write one question for each.",
+   "watch": [
+    {
+     "see": "Finds a change that helps many.",
+     "means": "Your child looks at the place and not for something lacking in a person.",
+     "next": "Say, \"That is how cut curbs came to help strollers.\""
+    },
+    {
+     "see": "Says, \"Somebody can carry them in.\"",
+     "means": "Your child wants to help.",
+     "next": "Ask, \"How would you like to be carried in each time?\""
+    },
+    {
+     "see": "Would like to try it with eyes shut.",
+     "means": "Your child is curious.",
+     "next": "Say, \"A minute in the dark does not show how a blind person lives, who has skills. We ask or read instead.\""
+    }
+   ],
+   "safety": "Look and draw. No eyes shut, no borrowed crutches or wheelchairs, and no pointing at real people."
+  },
+  "an-invitation-for-all": {
+   "title": "An invitation for all",
+   "materials": "Paper and pencils.",
+   "setup": "This event is made up: {ev}.",
+   "say": "Your child makes a sheet with day, hour, place and what happens, in big letters, short words and one picture for each. Add what one can count on: a ramp, a quiet corner, food without meat. Add one friendly question: \"What do you need so that you can come?\" Read it as three people: one who reads little English, one who works at night, one who does not hear. After each, your child changes one thing. Ask, \"What can we not make right for all? What could we do then?\"",
+   "watch": [
+    {
+     "see": "Asks and does not guess.",
+     "means": "Your child has understood it.",
+     "next": "Ask, \"And if somebody writes something we had not thought of?\""
+    },
+    {
+     "see": "Writes, \"Everybody is welcome.\"",
+     "means": "Your child means it.",
+     "next": "Ask, \"How can somebody tell from the sheet?\""
+    },
+    {
+     "see": "Makes a special corner for some.",
+     "means": "Your child wants to do them good.",
+     "next": "Ask, \"Would you like to sit there, away from the others?\""
+    }
+   ],
+   "safety": "Keep it made up, with no real names, addresses or phone numbers."
+  }
+ },
+ "lines": {
+  "bar": "These places are made up. What is in the way for some people? Tap one. Then tap the check mark.",
+  "bar.g": "With stairs, narrow doors or high shelves, the body has no way.",
+  "bar.u": "The message is given in a way that not everybody can read, hear or understand.",
+  "bar.t": "The hour or the day does not fit their life.",
+  "place.steps": "What is the problem? Tap one. Then tap the check mark.",
+  "place.steps.why": "With a ramp Noor would simply be a guest.",
+  "place.grab": "What would be better? Tap one. Then tap the check mark.",
+  "place.grab.why": "Perhaps he is only waiting for a friend. Being grabbed is frightening.",
+  "place.same": "What is fair? Tap one. Then tap the check mark.",
+  "place.same.why": "Fair can mean that each one gets what is needed to join in.",
+  "place.eat": "What helps? Tap one. Then tap the check mark.",
+  "place.eat.why": "Nobody has to say why. \"What can you eat?\" is enough.",
+  "place.think": "What is true? Tap one. Then tap the check mark.",
+  "place.think.why": "Respect is about how one treats people.",
+  "place.smile": "What is still missing? Tap one. Then tap the check mark.",
+  "place.smile.why": "Kind people and a good form are both needed.",
+  "place.caption": "What does this show? Tap one. Then tap the check mark.",
+  "place.caption.why": "It is like cut curbs, which help strollers and suitcases.",
+  "place.talk": "What would be better? Tap one. Then tap the check mark.",
+  "place.talk.why": "Talk to the person, not about the person.",
+  "place.plan": "What is missing? Tap one. Then tap the check mark.",
+  "place.plan.why": "Disabled people say, \"Nothing about us without us.\"",
+  "place.joke": "What helps most? Tap one. Then tap the check mark.",
+  "place.joke.why": "If it feels unsafe, fetch a grown-up. That is help, too."
+ }
+}

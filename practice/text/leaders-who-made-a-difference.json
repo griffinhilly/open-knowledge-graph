@@ -1,0 +1,146 @@
+{
+ "title": "Leaders who made a difference",
+ "intro": "Your child is learning what leaders do, who helped them, and how to tell both the good deeds and the wrongs.",
+ "errors": {
+  "mixes-up-the-moves": {
+   "means": "Both are good things, so they may look alike.",
+   "next": "Ask, \"What does this person do right now: hear others, do the work, or speak of a mistake?\""
+  },
+  "title-makes-leader": {
+   "means": "Presidents are in the books, so your child may think only a title makes a leader.",
+   "next": "Ask, \"Who followed this person, and why?\""
+  },
+  "perfect-hero": {
+   "means": "Holidays tell only the good part.",
+   "next": "Ask, \"Who was hurt by it?\""
+  },
+  "all-bad": {
+   "means": "Your child may be angry about something unfair.",
+   "next": "Say one sentence with both halves."
+  },
+  "one-alone": {
+   "means": "Often one name stands on the sign.",
+   "next": "Ask, \"Who printed, drove, cooked, planned?\""
+  },
+  "loud-is-strong": {
+   "means": "Loud people are easy to see.",
+   "next": "Ask, \"What did the group get done because of this person?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may know part of it.",
+   "next": "Put the two side by side. Ask which word in the clue fits only one of them."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met it yet, or may be guessing.",
+   "next": "Read the lesson lines again, two at a time."
+  }
+ },
+ "tasks": {
+  "three-things-good-leaders-do": {
+   "title": "What leaders do",
+   "about": "This checks whether your child can name what a good leader is doing."
+  },
+  "who-led-what": {
+   "title": "Who led what?",
+   "about": "This checks whether your child knows leaders of many peoples by what they did."
+  },
+  "look-at-the-whole-leader": {
+   "title": "The whole leader",
+   "about": "This checks whether your child can keep the deed, the fault and the helpers in view."
+  },
+  "lead-something-small": {
+   "title": "Lead something small",
+   "materials": "Paper and a pencil.",
+   "setup": "Today your child leads, and you are in the group. The job: {job}.",
+   "say": "Before the start, your child asks each one, \"What can you do? What do you not like to do?\" Then your child says who does what, and takes a part that is no fun. Halfway, say honestly, \"I do not know what to do now.\" Afterward each one says what helped and what did not. Your child says one thing to do another way next time. Next time somebody else leads.",
+   "watch": [
+    {
+     "see": "Asks and then decides.",
+     "means": "Your child leads with the others.",
+     "next": "Ask, \"How did you choose who does what?\""
+    },
+    {
+     "see": "Gives orders from the chair.",
+     "means": "Your child may think that is what leaders do.",
+     "next": "Say as yourself, \"I would like it better if you did it with me.\""
+    },
+    {
+     "see": "Does it all alone.",
+     "means": "Your child wants it right.",
+     "next": "Ask, \"What could I have done?\""
+    },
+    {
+     "see": "Does not like to lead.",
+     "means": "That is fine.",
+     "next": "Let your child be the one who asks each person how it went."
+    }
+   ],
+   "safety": "No job with the stove, blades, heavy things or a ladder."
+  },
+  "names-under-the-name": {
+   "title": "Names under the name",
+   "materials": "Paper and a pencil.",
+   "setup": "Read this out: {day}.",
+   "say": "Your child draws the leader small in the middle, and then everybody who had to be there, at least eight. Some examples: {ex}. Ask, \"What would have gone wrong without each one?\" Your child chooses one of them, gives a made-up name, writes what this person tells at home that evening, and marks it \"made up.\" Ask, \"Who should be on the stamp?\" You two may differ.",
+   "watch": [
+    {
+     "see": "Finds people whom nobody sees.",
+     "means": "Your child looks behind the stage.",
+     "next": "Ask, \"How could we find a real name?\""
+    },
+    {
+     "see": "Finds only other famous people.",
+     "means": "They are in the books.",
+     "next": "Ask, \"Who carried it? Who cooked?\""
+    },
+    {
+     "see": "Asks about the danger.",
+     "means": "Your child may have heard that some were hurt.",
+     "next": "Say in one plain sentence what is true, and who helped."
+    }
+   ],
+   "safety": "Tell it and draw it, and do not act it out."
+  }
+ },
+ "lines": {
+  "lead": "What is the leader doing here? Tap one. Then tap the check mark.",
+  "lead.l": "The leader finds out what others know, need or think before deciding.",
+  "lead.w": "The leader takes a share of the work or the risk and does not only give orders.",
+  "lead.m": "The leader says what went wrong and does not blame somebody else.",
+  "ldr": "Who was it? Tap one. Then tap the check mark.",
+  "ldr.why": "Look for the word that fits only this person.",
+  "ldr.m1": "In Bell, Oklahoma, neighbors laid 16 miles of pipe themselves. She was the first woman elected chief there.",
+  "ldr.m2": "Anna Murray, a free woman, gave him money for the ticket to freedom.",
+  "ldr.m3": "Her name had been Isabella. She then spoke all over the country against slavery and for women.",
+  "ldr.m4": "A mob wrecked her newspaper. In 1913 she was told to march at the back of a parade, and she did not.",
+  "ldr.m5": "She was arrested and did not pay the fine. Elizabeth Cady Stanton worked with her for fifty years.",
+  "ldr.m6": "He walked about 240 miles, because Britain put a tax on salt in India. Sarojini Naidu led on when he was in jail.",
+  "ldr.m7": "He was president from 1994 to 1999. Walter Sisulu, Ahmed Kathrada and many others had been in prison with him.",
+  "ldr.m8": "Some wanted him hidden because he was gay. He saw to buses, water, toilets and loudspeakers.",
+  "ldr.m9": "In 1962 she lost her home because she had tried to vote. In 1969 she founded a farm that people owned together.",
+  "ldr.m10": "In 1893 a group of mostly American businessmen, helped by American marines, took her throne. Hawaiians still sing her Aloha ʻOe.",
+  "ldr.m11": "Soldiers were driving his people from their land, and other leaders went with him. He asked for the rest of his life to go home.",
+  "ldr.m12": "He then made free people work on the big farms by force. Haiti became independent soon after his death.",
+  "ldr.m13": "She got the prize in 2014, together with Kailash Satyarthi of India.",
+  "full.lincoln": "How do we tell about him? Tap one. Then tap the check mark.",
+  "full.lincoln.why": "Dakota people remember the 38 each December. Black Americans remember the end of slavery. Both are true.",
+  "full.anthony": "Which sentence is fair? Tap one. Then tap the check mark.",
+  "full.anthony.why": "She had also worked against slavery. Black women such as Ida B. Wells worked for the vote for all.",
+  "full.gandhi": "What do we do with this? Tap one. Then tap the check mark.",
+  "full.gandhi.why": "People can change, and the wrong words were still said.",
+  "full.march": "Who made the day? Tap one. Then tap the check mark.",
+  "full.march.why": "Without a plan so many people could not even have found water.",
+  "full.kid": "Who is leading? Tap one. Then tap the check mark.",
+  "full.kid.why": "Being loud is not leading.",
+  "full.office": "What is true? Tap one. Then tap the check mark.",
+  "full.office.why": "A title gives power. Leading is what one does with it.",
+  "full.hamer": "Why did people follow her? Tap one. Then tap the check mark.",
+  "full.hamer.why": "She had courage, songs and truth. No office was needed.",
+  "full.bus": "What would have been missing without the others? Tap one. Then tap the check mark.",
+  "full.bus.why": "A leader without people who act is only somebody talking.",
+  "full.wrong": "Is Tom right? Tap one. Then tap the check mark.",
+  "full.wrong.why": "Who hides a mistake makes the next one worse.",
+  "full.joseph": "Why is that important? Tap one. Then tap the check mark.",
+  "full.joseph.why": "Looking Glass, Toohoolhoolzote and others had led, too. Nez Perce people live in Idaho, Washington and Oregon today."
+ }
+}

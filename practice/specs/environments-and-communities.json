@@ -1,0 +1,713 @@
+{
+ "topic": "environments-and-communities",
+ "understand": {
+  "gives": "land, water and weather give people something to work with, and make other things hard",
+  "answer": "people find answers, and in one and the same place more than one",
+  "change": "people change the land, too: dams, terraces, cities, drained lakes",
+  "trade": "what a place does not have can come from elsewhere",
+  "today": "most people in every climate live in modern homes today; old ways and new ones stand side by side",
+  "not-fate": "nature does not decide what people do; money, rules, neighbors and ideas count, too"
+ },
+ "can": {
+  "gives": {
+   "claim": "recognize",
+   "does": "tells what the land gives, what it makes hard and what people did"
+  },
+  "answer": {
+   "claim": "recognize",
+   "does": "finds the building that answers a certain trouble"
+  },
+  "change": {
+   "claim": "explain",
+   "does": "sees that people choose, change the land and trade"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "uses what a place gives, answers what is hard, and asks who is there already"
+  },
+  "two": {
+   "claim": "transfer",
+   "does": "compares answers from different places fairly"
+  }
+ },
+ "errors": {
+  "gift-or-trouble": {
+   "looks": "mixes up what nature gives and what it makes hard",
+   "suggests": "one and the same thing can be both",
+   "next": "ask: in this sentence, does it help or does it get in the way?"
+  },
+  "nature-or-people": {
+   "looks": "mixes up what nature does and what people did",
+   "suggests": "both stand in one picture",
+   "next": "ask: would that be there if no people lived here?"
+  },
+  "nature-decides-all": {
+   "looks": "thinks that the land decides how people live",
+   "suggests": "books say: they live in the desert, so ...",
+   "next": "ask: do all of them do that? what else could they do?"
+  },
+  "stuck-in-old-times": {
+   "looks": "thinks people elsewhere live as long ago",
+   "suggests": "picture books show old houses",
+   "next": "ask: what might such a town look like this morning?"
+  },
+  "nobody-could-live-there": {
+   "looks": "thinks nobody can live there",
+   "suggests": "it looks hard from outside",
+   "next": "ask: what do people there have that we do not see?"
+  },
+  "not-in-the-story": {
+   "looks": "picks something that the text does not say",
+   "suggests": "may have read fast",
+   "next": "put a finger on the words"
+  },
+  "mixes-up-near-ones": {
+   "looks": "mixes up two that are alike in some way",
+   "suggests": "may know part of it",
+   "next": "put the two side by side: which word in the clue fits only one of them?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does not fit at all",
+   "suggests": "has not met it yet, or is guessing",
+   "next": "read the lesson lines again, two at a time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "gift-trouble-or-answer",
+   "can": "gives",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "env",
+    "groups": {
+     "n": "something the place gives people",
+     "h": "something that is hard here",
+     "p": "something people did about it"
+    },
+    "items": [
+     {
+      "t": "Fish swim close to the shore.",
+      "g": "n",
+      "e": {
+       "h": "gift-or-trouble",
+       "p": "nature-or-people"
+      }
+     },
+     {
+      "t": "For six months hardly any rain falls.",
+      "g": "h",
+      "e": {
+       "n": "gift-or-trouble",
+       "p": "nature-or-people"
+      }
+     },
+     {
+      "t": "The houses stand on tall posts.",
+      "g": "p",
+      "e": {
+       "n": "nature-or-people",
+       "h": "nature-or-people"
+      }
+     },
+     {
+      "t": "The black soil lets nearly everything grow.",
+      "g": "n",
+      "e": {
+       "h": "gift-or-trouble",
+       "p": "nature-or-people"
+      }
+     },
+     {
+      "t": "The ground is frozen, and no shovel gets in.",
+      "g": "h",
+      "e": {
+       "n": "gift-or-trouble",
+       "p": "nature-or-people"
+      }
+     },
+     {
+      "t": "A long wall holds back the sea.",
+      "g": "p",
+      "e": {
+       "n": "nature-or-people",
+       "h": "nature-or-people"
+      }
+     },
+     {
+      "t": "Clay for bricks lies just under the grass.",
+      "g": "n",
+      "e": {
+       "h": "gift-or-trouble",
+       "p": "nature-or-people"
+      }
+     },
+     {
+      "t": "Each fall storms push the sea over the road.",
+      "g": "h",
+      "e": {
+       "n": "gift-or-trouble",
+       "p": "nature-or-people"
+      }
+     },
+     {
+      "t": "Roofs are so steep that snow slides off.",
+      "g": "p",
+      "e": {
+       "n": "nature-or-people",
+       "h": "nature-or-people"
+      }
+     },
+     {
+      "t": "Tall straight trees stand near the village.",
+      "g": "n",
+      "e": {
+       "h": "gift-or-trouble",
+       "p": "nature-or-people"
+      }
+     },
+     {
+      "t": "The nearest tree is a day’s walk away.",
+      "g": "h",
+      "e": {
+       "n": "gift-or-trouble",
+       "p": "nature-or-people"
+      }
+     },
+     {
+      "t": "A tunnel leads through the mountain.",
+      "g": "p",
+      "e": {
+       "n": "nature-or-people",
+       "h": "nature-or-people"
+      }
+     },
+     {
+      "t": "A deep bay keeps big ships safe from waves.",
+      "g": "n",
+      "e": {
+       "h": "gift-or-trouble",
+       "p": "nature-or-people"
+      }
+     },
+     {
+      "t": "In winter the sun does not rise for weeks.",
+      "g": "h",
+      "e": {
+       "n": "gift-or-trouble",
+       "p": "nature-or-people"
+      }
+     },
+     {
+      "t": "Rain from the roof runs into a tank.",
+      "g": "p",
+      "e": {
+       "n": "nature-or-people",
+       "h": "nature-or-people"
+      }
+     },
+     {
+      "t": "The wind blows on most days and can turn mills.",
+      "g": "n",
+      "e": {
+       "h": "gift-or-trouble",
+       "p": "nature-or-people"
+      }
+     },
+     {
+      "t": "The slope is so steep that soil slides down.",
+      "g": "h",
+      "e": {
+       "n": "gift-or-trouble",
+       "p": "nature-or-people"
+      }
+     },
+     {
+      "t": "The fields are cut into steps.",
+      "g": "p",
+      "e": {
+       "n": "nature-or-people",
+       "h": "nature-or-people"
+      }
+     },
+     {
+      "t": "Hot water comes out of the ground all year.",
+      "g": "n",
+      "e": {
+       "h": "gift-or-trouble",
+       "p": "nature-or-people"
+      }
+     },
+     {
+      "t": "The river floods the low fields every spring.",
+      "g": "h",
+      "e": {
+       "n": "gift-or-trouble",
+       "p": "nature-or-people"
+      }
+     },
+     {
+      "t": "School starts at seven, before the heat.",
+      "g": "p",
+      "e": {
+       "n": "nature-or-people",
+       "h": "nature-or-people"
+      }
+     },
+     {
+      "t": "Snow from the hills fills the river in spring.",
+      "g": "n",
+      "e": {
+       "h": "gift-or-trouble",
+       "p": "nature-or-people"
+      }
+     },
+     {
+      "t": "Sand blows into eyes, food and engines.",
+      "g": "h",
+      "e": {
+       "n": "gift-or-trouble",
+       "p": "nature-or-people"
+      }
+     },
+     {
+      "t": "A canal brings water from the far river.",
+      "g": "p",
+      "e": {
+       "n": "nature-or-people",
+       "h": "nature-or-people"
+      }
+     },
+     {
+      "t": "The sun shines on 300 days and can make power.",
+      "g": "n",
+      "e": {
+       "h": "gift-or-trouble",
+       "p": "nature-or-people"
+      }
+     },
+     {
+      "t": "The pass is closed by snow until May.",
+      "g": "h",
+      "e": {
+       "n": "gift-or-trouble",
+       "p": "nature-or-people"
+      }
+     },
+     {
+      "t": "Rows of bushes stop the blowing sand.",
+      "g": "p",
+      "e": {
+       "n": "nature-or-people",
+       "h": "nature-or-people"
+      }
+     },
+     {
+      "t": "Sheep find grass on the slopes all summer.",
+      "g": "n",
+      "e": {
+       "h": "gift-or-trouble",
+       "p": "nature-or-people"
+      }
+     },
+     {
+      "t": "Mosquitoes breed in the wet land all summer.",
+      "g": "h",
+      "e": {
+       "n": "gift-or-trouble",
+       "p": "nature-or-people"
+      }
+     },
+     {
+      "t": "The market moves indoors for the winter.",
+      "g": "p",
+      "e": {
+       "n": "nature-or-people",
+       "h": "nature-or-people"
+      }
+     },
+     {
+      "t": "Salt lies dry on the edge of the lake.",
+      "g": "n",
+      "e": {
+       "h": "gift-or-trouble",
+       "p": "nature-or-people"
+      }
+     },
+     {
+      "t": "The lake water is too salty to drink.",
+      "g": "h",
+      "e": {
+       "n": "gift-or-trouble",
+       "p": "nature-or-people"
+      }
+     },
+     {
+      "t": "Walls are a yard thick to keep rooms cool.",
+      "g": "p",
+      "e": {
+       "n": "nature-or-people",
+       "h": "nature-or-people"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "homes-that-answer",
+   "can": "answer",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "home",
+    "pairs": [
+     {
+      "q": "The sea comes in and goes out under the floor twice a day",
+      "a": "a house on posts",
+      "near": [
+       "a house on a heap of earth",
+       "a boat with a roof"
+      ],
+      "w": "m1"
+     },
+     {
+      "q": "Many times a year high water covers the meadows of the whole small island",
+      "a": "a house on a heap of earth",
+      "near": [
+       "a house on posts"
+      ],
+      "w": "m2"
+     },
+     {
+      "q": "A hunting trip over the ice, and no wood or stone around",
+      "a": "a dome of snow blocks",
+      "near": [
+       "a tent of thick felt",
+       "a house with grass on its walls"
+      ],
+      "w": "m3"
+     },
+     {
+      "q": "The herd needs new grass, so the home must come along",
+      "a": "a tent of thick felt",
+      "near": [
+       "a dome of snow blocks",
+       "a boat with a roof"
+      ],
+      "w": "m4"
+     },
+     {
+      "q": "Over 100 degrees in summer, and miners who can dig",
+      "a": "rooms dug into the rock",
+      "near": [
+       "walls of mud brick",
+       "a house with grass on its walls"
+      ],
+      "w": "m5"
+     },
+     {
+      "q": "Cold wind, few trees, and thick turf everywhere",
+      "a": "a house with grass on its walls",
+      "near": [
+       "a cedar-plank hall",
+       "a dome of snow blocks"
+      ],
+      "w": "m6"
+     },
+     {
+      "q": "Hot days, cool nights, hardly any wood, but clay and straw",
+      "a": "walls of mud brick",
+      "near": [
+       "rooms dug into the rock",
+       "a tent of thick felt"
+      ],
+      "w": "m7"
+     },
+     {
+      "q": "Rain, huge trees, and many families under one roof",
+      "a": "a cedar-plank hall",
+      "near": [
+       "a house with grass on its walls"
+      ],
+      "w": "m8"
+     },
+     {
+      "q": "The fishing ground moves, and the family follows it by sea",
+      "a": "a boat with a roof",
+      "near": [
+       "a house on posts",
+       "a tent of thick felt"
+      ],
+      "w": "m9"
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "does-the-land-decide",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "land",
+    "items": [
+     {
+      "id": "two",
+      "show": "On one bay lie two towns. One lives from fishing. The other makes software.",
+      "a": "One place allows more than one way of life",
+      "no": {
+       "One of the two towns must be in the wrong place": "nature-decides-all",
+       "By the sea everybody has to fish": "nature-decides-all"
+      }
+     },
+     {
+      "id": "oranges",
+      "show": "In a town in the far north oranges lie in the store all winter. No orange tree could live there.",
+      "a": "They come from far away by ship and truck",
+      "no": {
+       "The people there have learned to live without fruit all winter": "not-in-the-story",
+       "Oranges grow in snow": "nature-decides-all"
+      }
+     },
+     {
+      "id": "dutch",
+      "show": "Long ago the Dutch built walls against the sea and pumped the water out. Today towns stand on the floor of former lakes.",
+      "a": "People change the land, too",
+      "no": {
+       "The sea went away by itself one day": "nature-or-people",
+       "Nobody can live near the sea": "nobody-could-live-there"
+      }
+     },
+     {
+      "id": "igloo",
+      "show": "Leo says: “Inuit live in igloos.”",
+      "a": "Today they live in houses",
+      "no": {
+       "All Inuit have always lived in snow houses, all year long": "stuck-in-old-times",
+       "Nobody can live so far north": "nobody-could-live-there"
+      }
+     },
+     {
+      "id": "dam",
+      "show": "A dam gives a dry valley water. Below the dam the river gets thin, and the fishers there catch less.",
+      "a": "One answer can make trouble for others",
+      "no": {
+       "The dam is good for everybody along the whole river": "not-in-the-story",
+       "The fishers should not live there": "nature-decides-all"
+      }
+     },
+     {
+      "id": "hot",
+      "show": "In Abu Dhabi two glass towers have shades that open and close with the sun. Old houses in hot lands have carved wooden screens in the windows.",
+      "a": "Both keep the sun out and let light in",
+      "no": {
+       "Both are very old": "not-in-the-story",
+       "Both were made because nobody there likes light": "not-in-the-story"
+      }
+     },
+     {
+      "id": "flat",
+      "show": "In a snowy town one house has a flat roof. It is built of strong concrete.",
+      "a": "No, there is more than one answer to snow",
+      "no": {
+       "Yes, for in snowy lands all roofs have to be steep": "nature-decides-all",
+       "Yes, for nobody lives in such cold": "nobody-could-live-there"
+      }
+     },
+     {
+      "id": "empty",
+      "show": "A photo shows sand up to the horizon. Tom says: “Nobody lives in deserts.”",
+      "a": "One photo does not show the towns",
+      "no": {
+       "Right, for one can see that there is nobody": "nobody-could-live-there",
+       "Right, for there is no water in any desert": "nobody-could-live-there"
+      }
+     },
+     {
+      "id": "poor",
+      "show": "Two villages lie on the same river. One has a wall against floods. The other has no money for one.",
+      "a": "Because of the money, not only the river",
+      "no": {
+       "Because the river likes the first village better than the other": "not-in-the-story",
+       "Because of the river alone": "nature-decides-all"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "found-a-town",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "a wide river that floods each spring, black soil, few trees, wind all year",
+      "hint": "fields low, houses high; wind for power; wood has to be bought"
+     },
+     {
+      "place": "a bay with fish, high rocks behind it, storms in the fall, a forest",
+      "hint": "harbor on the quiet side, houses up the slope; what if the fish run out?"
+     },
+     {
+      "place": "dry land with one spring, hot days and cold nights, clay, sun on most days",
+      "hint": "thick walls, shade, a tank; who decides about the spring?"
+     },
+     {
+      "place": "a high valley, snow for five months, grass, one narrow road out",
+      "hint": "stores for the winter, no house below the bare slope; what comes in before the snow?"
+     }
+    ]
+   },
+   "materials": "a big sheet of paper, pencils",
+   "setup": "a made-up place: {place}",
+   "ask": "your child writes three lists: what it gives, what is hard, what we could do | draws where houses, fields, water and road go, and says why | you ask: who lives here already? have we asked them? (a made-up village by the water) | ask: what has to come from elsewhere, and what can we give for it? | some thoughts, if needed: {hint} | then a change: the thing that you live from is gone; what now? | ask: could another group live here in quite another way?",
+   "watch": [
+    {
+     "see": "gives a reason for each place on the map",
+     "means": "links land and life",
+     "next": "ask: what would be a bad spot, and why?"
+    },
+    {
+     "see": "draws its own town again",
+     "means": "knows that one best",
+     "next": "ask: what happens to it in spring here?"
+    },
+    {
+     "see": "puts everything beside the water",
+     "means": "water is needed",
+     "next": "ask: and when it rises?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "same-trouble-two-answers",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "trouble": "heat in summer",
+      "ans": "thick mud walls; a cooling machine; a long rest at noon",
+      "ask": "which one needs no power? which one works in an apartment on the tenth floor?"
+     },
+     {
+      "trouble": "much snow",
+      "ans": "steep roofs; strong flat roofs; a snowplow; covered walks between houses",
+      "ask": "where does the snow go each time?"
+     },
+     {
+      "trouble": "floods",
+      "ans": "houses on posts; a wall; a meadow that may fill up; moving uphill",
+      "ask": "which one helps the neighbors, too? which one might harm them?"
+     },
+     {
+      "trouble": "little water",
+      "ans": "a tank under the roof; a long canal; plants that need little; washing water used again",
+      "ask": "which one can a family do, and which one only a whole town?"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "the trouble: {trouble} | answers from different places: {ans}",
+   "ask": "for each answer your child writes: what does it cost? who can have it? what is bad about it? | ask: {ask} | then puts them in order for a made-up town with little money; and again for a rich one | invents a fifth answer | ask: is there one at your own place? look out of the window",
+   "watch": [
+    {
+     "see": "says: it depends",
+     "means": "judges by the place",
+     "next": "ask: on what?"
+    },
+    {
+     "see": "says: the old way is for poor people",
+     "means": "has seen new as better",
+     "next": "ask: which one still works when the power is out?"
+    },
+    {
+     "see": "finds something of the kind outside",
+     "means": "takes it home",
+     "next": "ask: who thought of it, and when?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "plants and animals of each climate": "biomes-overview, adaptations-for-survival",
+  "details of coast, desert and mountains": "each has its own page",
+  "model villages of other peoples": "soon a cartoon; replaced by planning for a made-up place"
+ },
+ "sources": [
+  "https://www.wwf.de/themen-projekte/projektregionen/wattenmeer/climate-change-threatens-hallig-islands",
+  "https://en.wikipedia.org/wiki/Igloo",
+  "https://en.wikipedia.org/wiki/Stilt_house",
+  "https://en.wikipedia.org/wiki/Icelandic_turf_house",
+  "https://en.wikipedia.org/wiki/Yurt",
+  "https://en.wikipedia.org/wiki/Coober_Pedy",
+  "https://en.wikipedia.org/wiki/Hallig",
+  "https://en.wikipedia.org/wiki/Living_root_bridge",
+  "https://en.wikipedia.org/wiki/Sama-Bajau",
+  "https://en.wikipedia.org/wiki/Makah",
+  "https://en.wikipedia.org/wiki/Polder",
+  "https://en.wikipedia.org/wiki/Al_Bahr_Towers",
+  "https://en.wikipedia.org/wiki/Terrace_(earthworks)",
+  "https://www.usbr.gov/lc/phoenix/AZ100/1899/firstfarmers.html"
+ ],
+ "lines": {
+  "env": "about one place. what is this?",
+  "env.n": "nature has it here, and people can use it",
+  "env.h": "nature makes it difficult, and people have to find an answer",
+  "env.p": "people built, made or arranged it",
+  "home": "which one do people build, or did they build, for this?",
+  "home.why": "ask what the trouble is and what is at hand",
+  "home.m1": "in Southeast Asia, on Pacific islands and elsewhere; Sama-Bajau families live in such homes over the water today",
+  "home.m2": "on the Halligen, islands in the North Sea: the sea covers the meadows, and the houses stay dry",
+  "home.m3": "Inuit of the Central Arctic built it; Inuit live in houses today, and some still know how to build one",
+  "home.m4": "the Mongolian ger comes apart and is loaded up; many people in Mongolia live in one today, with a stove and often a TV",
+  "home.m5": "in Coober Pedy, Australia, it stays mild down there all year",
+  "home.m6": "in Iceland, for about a thousand years; today most people there live in houses of concrete",
+  "home.m7": "the thick walls warm up slowly; people build with adobe in New Mexico, Mali and Peru to this day",
+  "home.m8": "peoples of the Northwest coast such as the Makah built longhouses; the Makah live there today in modern homes",
+  "home.m9": "some Sama-Bajau families in Southeast Asia still live so; most have moved into houses",
+  "land.two": "What does this show?",
+  "land.two.why": "the land offers; people choose, and ideas and money count, too",
+  "land.oranges": "How can that be?",
+  "land.oranges.why": "trade brings what a place does not have",
+  "land.dutch": "What does this show?",
+  "land.dutch.why": "and it has to be looked after each day, or the water comes back",
+  "land.igloo": "What is true?",
+  "land.igloo.why": "snow houses were built in some parts of the Arctic, often on hunting trips; some still know how",
+  "land.dam": "What is right?",
+  "land.dam.why": "before building, ask those who live downstream",
+  "land.hot": "What have the two in common?",
+  "land.hot.why": "a new answer can grow out of an old one",
+  "land.flat": "Is that wrong?",
+  "land.flat.why": "a steep roof lets it slide, a strong roof carries it",
+  "land.empty": "What do you say?",
+  "land.empty.why": "Phoenix, Cairo and Dubai are desert cities with millions of people",
+  "land.poor": "Why does the flood hit one of them harder?",
+  "land.poor.why": "nature brings the water; what it does also depends on what people could build"
+ }
+}

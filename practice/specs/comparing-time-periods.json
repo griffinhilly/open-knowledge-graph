@@ -1,0 +1,604 @@
+{
+ "topic": "comparing-time-periods",
+ "understand": {
+  "both": "look for what changed and for what stayed",
+  "fair": "compare like with like: the same kind of place, person and thing; only the time is different",
+  "inside": "people of one time lived very differently: city and farm, rich and poor, and by law also Black and white",
+  "whom": "better or worse? ask for whom",
+  "proof": "one photo shows one family, not all",
+  "numbers": "a count of many homes tells more than one story"
+ },
+ "can": {
+  "fair": {
+   "claim": "recognize",
+   "does": "sees change, sees what stayed, and spots an unfair comparison"
+  },
+  "say": {
+   "claim": "explain",
+   "does": "draws a careful conclusion from a number or a picture"
+  },
+  "table": {
+   "claim": "produce",
+   "does": "compares two times fairly, with the same questions for both"
+  },
+  "two": {
+   "claim": "transfer",
+   "does": "shows that one time held very different lives"
+  }
+ },
+ "errors": {
+  "overlooks-what-stayed": {
+   "looks": "sees a change where nothing changed",
+   "suggests": "then and now sounds like: all is different",
+   "next": "ask: what did people do then, and what do they do now?"
+  },
+  "overlooks-the-change": {
+   "looks": "says that it stayed though it changed",
+   "suggests": "may look only at what it is for",
+   "next": "ask: how was it done then, and how now?"
+  },
+  "unfair-match": {
+   "looks": "compares two things that do not go together",
+   "suggests": "then and now stand beside each other, so it looks right",
+   "next": "ask: is anything else different besides the time?"
+  },
+  "sees-no-match": {
+   "looks": "says that one cannot compare though one can",
+   "suggests": "may look for exactly the same words",
+   "next": "ask: is it about the same thing?"
+  },
+  "all-alike-back-then": {
+   "looks": "thinks that all people of one time lived alike",
+   "suggests": "books show one picture for a time",
+   "next": "ask: a farm or a city? rich or poor?"
+  },
+  "golden-or-dark": {
+   "looks": "thinks the old time was all good or all bad",
+   "suggests": "stories like it plain",
+   "next": "ask: who would say so? who would not?"
+  },
+  "people-were-less-clever": {
+   "looks": "thinks people of old times knew less",
+   "suggests": "they did not have our machines",
+   "next": "ask: what could they do that we cannot?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "is-it-a-fair-match",
+   "can": "fair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "cmp",
+    "groups": {
+     "ch": "something changed",
+     "st": "something stayed the same",
+     "un": "no fair match"
+    },
+    "items": [
+     {
+      "t": "1930: few farms had electric light. Today: nearly all do.",
+      "g": "ch",
+      "e": {
+       "st": "overlooks-the-change",
+       "un": "sees-no-match"
+      }
+     },
+     {
+      "t": "1900: babies cried at night. Today: babies cry at night.",
+      "g": "st",
+      "e": {
+       "ch": "overlooks-what-stayed",
+       "un": "sees-no-match"
+      }
+     },
+     {
+      "t": "1900: a rich girl’s party. Today: a poor boy’s lunch.",
+      "g": "un",
+      "e": {
+       "ch": "unfair-match",
+       "st": "unfair-match"
+      }
+     },
+     {
+      "t": "1940: nearly half the homes lacked full plumbing. Today: very few.",
+      "g": "ch",
+      "e": {
+       "st": "overlooks-the-change",
+       "un": "sees-no-match"
+      }
+     },
+     {
+      "t": "1920: friends told jokes. Today: friends tell jokes.",
+      "g": "st",
+      "e": {
+       "ch": "overlooks-what-stayed",
+       "un": "sees-no-match"
+      }
+     },
+     {
+      "t": "1920: a farm in the hills. Today: a city.",
+      "g": "un",
+      "e": {
+       "ch": "unfair-match",
+       "st": "unfair-match"
+      }
+     },
+     {
+      "t": "1900: many boys of 12 had jobs. Today: few do.",
+      "g": "ch",
+      "e": {
+       "st": "overlooks-the-change",
+       "un": "sees-no-match"
+      }
+     },
+     {
+      "t": "1900: farmers watched the sky. Today: farmers watch the sky.",
+      "g": "st",
+      "e": {
+       "ch": "overlooks-what-stayed",
+       "un": "sees-no-match"
+      }
+     },
+     {
+      "t": "1950: a day in July. Today: a day in January.",
+      "g": "un",
+      "e": {
+       "ch": "unfair-match",
+       "st": "unfair-match"
+      }
+     },
+     {
+      "t": "1910: ice cooled the milk. Today: a refrigerator does.",
+      "g": "ch",
+      "e": {
+       "st": "overlooks-the-change",
+       "un": "sees-no-match"
+      }
+     },
+     {
+      "t": "1930: dogs ran after sticks. Today: dogs run after sticks.",
+      "g": "st",
+      "e": {
+       "ch": "overlooks-what-stayed",
+       "un": "sees-no-match"
+      }
+     },
+     {
+      "t": "1900: what people ate. Today: what people wear.",
+      "g": "un",
+      "e": {
+       "ch": "unfair-match",
+       "st": "unfair-match"
+      }
+     },
+     {
+      "t": "1910: most women could not vote. Today: women can.",
+      "g": "ch",
+      "e": {
+       "st": "overlooks-the-change",
+       "un": "sees-no-match"
+      }
+     },
+     {
+      "t": "1950: cooks tasted the soup. Today: cooks taste the soup.",
+      "g": "st",
+      "e": {
+       "ch": "overlooks-what-stayed",
+       "un": "sees-no-match"
+      }
+     },
+     {
+      "t": "1930: the fastest train. Today: the slowest bus.",
+      "g": "un",
+      "e": {
+       "ch": "unfair-match",
+       "st": "unfair-match"
+      }
+     },
+     {
+      "t": "1950: a dance band on a record. Today: on a phone.",
+      "g": "ch",
+      "e": {
+       "st": "overlooks-the-change",
+       "un": "sees-no-match"
+      }
+     },
+     {
+      "t": "1900: people sang at weddings. Today: people sing at weddings.",
+      "g": "st",
+      "e": {
+       "ch": "overlooks-what-stayed",
+       "un": "sees-no-match"
+      }
+     },
+     {
+      "t": "1910: a school day. Today: a holiday.",
+      "g": "un",
+      "e": {
+       "ch": "unfair-match",
+       "st": "unfair-match"
+      }
+     },
+     {
+      "t": "1955: Southern buses split riders by skin color. Today: forbidden.",
+      "g": "ch",
+      "e": {
+       "st": "overlooks-the-change",
+       "un": "sees-no-match"
+      }
+     },
+     {
+      "t": "1940: a week had seven days. Today: seven days.",
+      "g": "st",
+      "e": {
+       "ch": "overlooks-what-stayed",
+       "un": "sees-no-match"
+      }
+     },
+     {
+      "t": "1950: a doctor’s pay. Today: a gardener’s pay.",
+      "g": "un",
+      "e": {
+       "ch": "unfair-match",
+       "st": "unfair-match"
+      }
+     },
+     {
+      "t": "1900: a horse pulled the milk wagon. Today: a truck.",
+      "g": "ch",
+      "e": {
+       "st": "overlooks-the-change",
+       "un": "sees-no-match"
+      }
+     },
+     {
+      "t": "1910: children lost baby teeth. Today: children lose baby teeth.",
+      "g": "st",
+      "e": {
+       "ch": "overlooks-what-stayed",
+       "un": "sees-no-match"
+      }
+     },
+     {
+      "t": "1900: a rich family’s bedroom. Today: a small apartment.",
+      "g": "un",
+      "e": {
+       "ch": "unfair-match",
+       "st": "unfair-match"
+      }
+     },
+     {
+      "t": "1920: washing took one whole day. Today: a machine helps.",
+      "g": "ch",
+      "e": {
+       "st": "overlooks-the-change",
+       "un": "sees-no-match"
+      }
+     },
+     {
+      "t": "1920: people missed friends far away. Today: people miss them.",
+      "g": "st",
+      "e": {
+       "ch": "overlooks-what-stayed",
+       "un": "sees-no-match"
+      }
+     },
+     {
+      "t": "1940: a wedding. Today: a plain Tuesday.",
+      "g": "un",
+      "e": {
+       "ch": "unfair-match",
+       "st": "unfair-match"
+      }
+     },
+     {
+      "t": "1960: a call from a phone on the wall. Today: from anywhere.",
+      "g": "ch",
+      "e": {
+       "st": "overlooks-the-change",
+       "un": "sees-no-match"
+      }
+     },
+     {
+      "t": "1950: soccer teams had eleven players. Today: eleven players.",
+      "g": "st",
+      "e": {
+       "ch": "overlooks-what-stayed",
+       "un": "sees-no-match"
+      }
+     },
+     {
+      "t": "1920: a baby’s bed. Today: a grown-up’s desk.",
+      "g": "un",
+      "e": {
+       "ch": "unfair-match",
+       "st": "unfair-match"
+      }
+     },
+     {
+      "t": "1900: a letter took days. Today: a message takes seconds.",
+      "g": "ch",
+      "e": {
+       "st": "overlooks-the-change",
+       "un": "sees-no-match"
+      }
+     },
+     {
+      "t": "1900: bakers got up early. Today: bakers get up early.",
+      "g": "st",
+      "e": {
+       "ch": "overlooks-what-stayed",
+       "un": "sees-no-match"
+      }
+     },
+     {
+      "t": "1960: a harbor town. Today: a village in the mountains.",
+      "g": "un",
+      "e": {
+       "ch": "unfair-match",
+       "st": "unfair-match"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "what-is-fair-to-say",
+   "can": "say",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "per",
+    "items": [
+     {
+      "id": "pipes",
+      "show": "Homes in the United States without full plumbing: in 1940 nearly half, in 1950 about a third, in 1990 about 1 in 100.",
+      "a": "The change took many years, and some waited long",
+      "no": {
+       "In 1940 nobody in the whole country had a bathroom at home": "all-alike-back-then",
+       "After 1950 all homes had it": "all-alike-back-then"
+      }
+     },
+     {
+      "id": "light",
+      "show": "Around 1935 electric light was common in cities. Only about one farm in nine had it.",
+      "a": "It depended on where they lived",
+      "no": {
+       "Yes, by then all people had electric light": "all-alike-back-then",
+       "No, nobody had it": "all-alike-back-then"
+      }
+     },
+     {
+      "id": "work",
+      "show": "A count in 1900 found that about 18 of every 100 children from 10 to 15 had a job.",
+      "a": "Nearly one in five had a job",
+      "no": {
+       "All children worked, and none went to school": "all-alike-back-then",
+       "Children only had fun": "golden-or-dark"
+      }
+     },
+     {
+      "id": "better",
+      "show": "Mrs. Hall says: “In 1950 summer was better. We swam each day.” Mr. Reed, who is Black, was not let into that pool.",
+      "a": "For her, but not for him",
+      "no": {
+       "Yes, for Mrs. Hall was there and must know": "golden-or-dark",
+       "No, nobody had a good day in 1950": "golden-or-dark"
+      }
+     },
+     {
+      "id": "photo",
+      "show": "Kim finds a photo of 1925: a family in fine clothes beside a big car.",
+      "a": "How one family wished to be seen",
+      "no": {
+       "That all families of that time had a big car like this": "all-alike-back-then",
+       "That life was fun": "golden-or-dark"
+      }
+     },
+     {
+      "id": "need",
+      "show": "1910: a block of ice keeps the milk cold. Today: a refrigerator does.",
+      "a": "The wish for fresh milk",
+      "no": {
+       "The block of ice in the kitchen": "overlooks-the-change",
+       "Nothing at all": "overlooks-what-stayed"
+      }
+     },
+     {
+      "id": "fit",
+      "show": "Ben wants to know: is a school day longer now than in 1950?",
+      "a": "The hours in two like schools",
+      "no": {
+       "A school then and a workshop now": "unfair-match",
+       "The clothes of children then and now": "unfair-match"
+      }
+     },
+     {
+      "id": "smart",
+      "show": "Leo says: “In 1900 they had no computers. So people were less clever.”",
+      "a": "No, they knew other things",
+      "no": {
+       "Right, for clever people would have had computers": "people-were-less-clever",
+       "Right, for nobody could read in those days": "all-alike-back-then"
+      }
+     },
+     {
+      "id": "vote",
+      "show": "In 1920 the Constitution was changed: no state could keep a woman from voting because she was a woman. Many Black women in the South were still kept away by other rules until 1965.",
+      "a": "Many could vote now, and many still could not",
+      "no": {
+       "From then on every single woman in the country could go and vote": "all-alike-back-then",
+       "Nothing at all changed in that year": "overlooks-the-change"
+      }
+     },
+     {
+      "id": "tv",
+      "show": "In 1955 six families on a street watched one TV together. Today each home there has its own.",
+      "a": "Something was won, and something lost",
+      "no": {
+       "It is better in every way, for more is always better": "golden-or-dark",
+       "It is worse in every way": "golden-or-dark"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "table-with-two-columns",
+   "can": "table",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "an ordinary school morning",
+      "qs": "how did one get there? what did one write with? what was forbidden? what was fun?"
+     },
+     {
+      "what": "cooking supper",
+      "qs": "where did the heat come from? how long did it take? who did it? what was on the plate?"
+     },
+     {
+      "what": "being ill in bed",
+      "qs": "who came? what helped? what did one do all day? what was one afraid of?"
+     },
+     {
+      "what": "a free Sunday",
+      "qs": "where did people go? what did it cost? what music was there? who had to work?"
+     }
+    ]
+   },
+   "materials": "paper, a pencil; two library books or the web page of a museum, looked at together",
+   "setup": "choose one place and two years about 100 years apart, the same place for both | the subject: {what}",
+   "ask": "first your child guesses and writes in pencil | the same four questions for both: {qs} | then look for answers; write where you found each | mark in one color what changed, in another what stayed | ask: what surprised you? | ask: did all people there live like that? who did not? | ask: what would you take from then, and what would you never give back?",
+   "watch": [
+    {
+     "see": "finds something that stayed",
+     "means": "sees both halves",
+     "next": "ask: why did just that stay?"
+    },
+    {
+     "see": "has only changes",
+     "means": "then sounds like: other",
+     "next": "ask: what were they glad about? what made them laugh?"
+    },
+    {
+     "see": "writes: everybody",
+     "means": "makes one picture of a time",
+     "next": "ask: on a farm, too? with little money, too?"
+    },
+    {
+     "see": "leaves a box empty",
+     "means": "did not find it: that is honest",
+     "next": "write a question mark in it; it is an answer, too"
+    }
+   ],
+   "safety": "on the internet together; your own family’s story only if you both like"
+  },
+  {
+   "id": "same-year-two-lives",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "Ruth, 11, lives in a city apartment: electric lamp, faucet, school all year",
+      "two": "Carl, 11, lives on a farm without electric light: he carries water, and at harvest time he misses school",
+      "year": "1930"
+     },
+     {
+      "one": "Nell, 10, goes to a school with new books",
+      "two": "James, 10, is Black and in the South: his school gets the old books of the white school",
+      "year": "1950"
+     },
+     {
+      "one": "Otto, 12, goes to school, and his father owns a shop",
+      "two": "Rosa, 12, works in a mill all day; her pay helps to buy bread",
+      "year": "1900"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "made-up children in the United States, {year}: | {one} | {two}",
+   "ask": "your child draws a line down the page and writes for each: morning, noon, evening | ask: what did both have? | ask: what would each one have told us about {year}? if only one of them had left a diary, what would we believe? | ask: was the difference nature, money, or a rule? who could change it? | write one sentence about {year} with the word some",
+   "watch": [
+    {
+     "see": "says some, many, or most",
+     "means": "speaks with care",
+     "next": "ask: how could one find out how many?"
+    },
+    {
+     "see": "says: poor thing, then all was bad",
+     "means": "feels with one of them",
+     "next": "ask: what may have been good in this day?"
+    },
+    {
+     "see": "says: that was simply so then",
+     "means": "takes a rule for nature",
+     "next": "ask: who made the rule? who said no to it?"
+    }
+   ],
+   "safety": "about work and unfair rules; told, not acted out"
+  }
+ ],
+ "left_out": {
+  "your own family’s past": "private; not every family has it or wants to tell",
+  "one object then and now": "long-ago-vs-today, old-vs-new-technology and the pages on homes, jobs, schools",
+  "a museum display": "needs a class"
+ },
+ "sources": [
+  "https://www.census.gov/data/tables/time-series/dec/coh-plumbing.html",
+  "https://en.wikipedia.org/wiki/Rural_Electrification_Act",
+  "https://en.wikipedia.org/wiki/Child_labor_in_the_United_States",
+  "https://www.archives.gov/milestone-documents/19th-amendment",
+  "https://www.archives.gov/milestone-documents/voting-rights-act",
+  "https://www.archives.gov/milestone-documents/civil-rights-act",
+  "https://www.history.org.uk/primary/resource/9424/what-confuses-primary-pupils-in-history-part-2 (opened: the public part only)",
+  "from memory: iceboxes, records, party of eleven in soccer"
+ ],
+ "lines": {
+  "cmp": "both lines are about the United States. what do they show?",
+  "cmp.ch": "it is about the same thing at two times, and it is done or ruled in another way now",
+  "cmp.st": "it is about the same thing at two times, and people still do it",
+  "cmp.un": "more than the time is different: also the place, the person or the thing; so one cannot tell what time did",
+  "per.pipes": "What is fair to say?",
+  "per.pipes.why": "half did not have it, so half did; and in 1950 a third were still waiting",
+  "per.light": "Did people have electric light in 1935?",
+  "per.light.why": "one year, and two kinds of evenings: a lamp at the switch, or a lamp with oil",
+  "per.work": "What does this number tell?",
+  "per.work.why": "18 of 100 is close to 20 of 100, and that is one in five; most did not have a job, and still far more did than today",
+  "per.better": "Was it better?",
+  "per.better.why": "both remember truly; since 1964 a law forbids keeping people out like that",
+  "per.photo": "What does it tell about 1925?",
+  "per.photo.why": "one photo shows one family on one day; for many families one needs a count",
+  "per.need": "What stayed?",
+  "per.need.why": "tools change faster than what people need them for",
+  "per.fit": "What should he compare?",
+  "per.fit.why": "only the time may be different; then the answer tells about the time",
+  "per.smart": "What is a good answer?",
+  "per.smart.why": "many could mend a harness, find their way by the stars or do long sums on paper; a machine is no measure of a mind",
+  "per.vote": "What is fair to say about 1920?",
+  "per.vote.why": "one year can mean two things; that is why one asks: for whom?",
+  "per.tv": "Is that better?",
+  "per.tv.why": "each can choose what to watch, and the full living room is gone"
+ }
+}

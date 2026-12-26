@@ -1,0 +1,654 @@
+{
+ "topic": "cause-and-effect-in-history",
+ "understand": {
+  "cause": "a cause is a reason why something happened; an effect is what came of it",
+  "many": "most big events have several causes that work together",
+  "order": "first and then does not yet mean because: one has to say how the one led to the other",
+  "chain": "an effect can be the cause of the next thing",
+  "late": "some effects show only after years",
+  "whom": "one event can help some people and harm others",
+  "people": "behind most causes stand people who chose something"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "tells a reason, an effect and an unrelated fact apart"
+  },
+  "weigh": {
+   "claim": "explain",
+   "does": "weighs several causes, late effects and false links"
+  },
+  "chain": {
+   "claim": "produce",
+   "does": "builds a chain of reasons and one of effects, link by link"
+  },
+  "without": {
+   "claim": "transfer",
+   "does": "tests a cause by taking it away"
+  }
+ },
+ "errors": {
+  "effect-for-cause": {
+   "looks": "takes what came of it for a reason",
+   "suggests": "may look only for: belongs to the event",
+   "next": "ask: was that there before it, or did it come from it?"
+  },
+  "cause-for-effect": {
+   "looks": "takes a reason for something that came of it",
+   "suggests": "may look only for: belongs to the event",
+   "next": "ask: could the event have happened without it?"
+  },
+  "sees-a-link-that-is-not-there": {
+   "looks": "ties a fact to the event that has nothing to do with it",
+   "suggests": "it stands beside it",
+   "next": "say it with: because. does it make sense?"
+  },
+  "misses-the-link": {
+   "looks": "says that a reason or an effect has nothing to do with it",
+   "suggests": "may not see how it works",
+   "next": "ask: how could this lead to that? go step by step"
+  },
+  "before-so-because": {
+   "looks": "takes what came first for the reason",
+   "suggests": "one thing after the other sounds like a story",
+   "next": "ask: how did the first one do it?"
+  },
+  "one-cause-only": {
+   "looks": "wants one single reason",
+   "suggests": "one reason is easier to tell",
+   "next": "take one reason away: would it still have happened like that?"
+  },
+  "story-is-proof": {
+   "looks": "takes a well-known story for a fact",
+   "suggests": "it is told everywhere",
+   "next": "ask: who saw it? who wrote it down?"
+  },
+  "must-be-at-once": {
+   "looks": "does not count an effect that comes late",
+   "suggests": "at home effects come at once",
+   "next": "ask: what was different there ten years later?"
+  },
+  "good-for-all": {
+   "looks": "thinks that a new thing helps everybody",
+   "suggests": "books often tell only the good side",
+   "next": "ask: who had more work, or lost something?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "reason-effect-or-neither",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "why",
+    "groups": {
+     "c": "a reason why it happened",
+     "e": "something that came of it",
+     "n": "nothing to do with it"
+    },
+    "items": [
+     {
+      "t": "The bread burned: nobody heard the timer.",
+      "g": "c",
+      "e": {
+       "e": "cause-for-effect",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "The bread burned: the baker had none to sell.",
+      "g": "e",
+      "e": {
+       "c": "effect-for-cause",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "The bread burned: the baker has a brother named Tom.",
+      "g": "n",
+      "e": {
+       "c": "sees-a-link-that-is-not-there",
+       "e": "sees-a-link-that-is-not-there"
+      }
+     },
+     {
+      "t": "Chicago burned, 1871: rain had hardly fallen for weeks.",
+      "g": "c",
+      "e": {
+       "e": "cause-for-effect",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "Chicago burned, 1871: the city made stricter building rules.",
+      "g": "e",
+      "e": {
+       "c": "effect-for-cause",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "Chicago burned, 1871: the fire began on a Sunday.",
+      "g": "n",
+      "e": {
+       "c": "sees-a-link-that-is-not-there",
+       "e": "sees-a-link-that-is-not-there"
+      }
+     },
+     {
+      "t": "The game was called off: thunder was near.",
+      "g": "c",
+      "e": {
+       "e": "cause-for-effect",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "The game was called off: they played on Sunday instead.",
+      "g": "e",
+      "e": {
+       "c": "effect-for-cause",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "The game was called off: the ball was red.",
+      "g": "n",
+      "e": {
+       "c": "sees-a-link-that-is-not-there",
+       "e": "sees-a-link-that-is-not-there"
+      }
+     },
+     {
+      "t": "Chicago burned, 1871: most buildings were made of wood.",
+      "g": "c",
+      "e": {
+       "e": "cause-for-effect",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "Chicago burned, 1871: about 100,000 people had no home.",
+      "g": "e",
+      "e": {
+       "c": "effect-for-cause",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "The Titanic sank, 1912: its name has seven letters.",
+      "g": "n",
+      "e": {
+       "c": "sees-a-link-that-is-not-there",
+       "e": "sees-a-link-that-is-not-there"
+      }
+     },
+     {
+      "t": "The Titanic sank, 1912: warnings of ice were not heeded.",
+      "g": "c",
+      "e": {
+       "e": "cause-for-effect",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "The Titanic sank, 1912: ships had to carry more lifeboats.",
+      "g": "e",
+      "e": {
+       "c": "effect-for-cause",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "The canal opened, 1825: the year before had a February 29.",
+      "g": "n",
+      "e": {
+       "c": "sees-a-link-that-is-not-there",
+       "e": "sees-a-link-that-is-not-there"
+      }
+     },
+     {
+      "t": "Dust storms, 1930s: farmers had plowed up the deep-rooted grass.",
+      "g": "c",
+      "e": {
+       "e": "cause-for-effect",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "The Titanic sank, 1912: a patrol now watches for ice.",
+      "g": "e",
+      "e": {
+       "c": "effect-for-cause",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "The shop closed: the letter S stood on its door.",
+      "g": "n",
+      "e": {
+       "c": "sees-a-link-that-is-not-there",
+       "e": "sees-a-link-that-is-not-there"
+      }
+     },
+     {
+      "t": "The shop closed: a cheaper one had opened nearby.",
+      "g": "c",
+      "e": {
+       "e": "cause-for-effect",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "Dust storms, 1930s: many families left the dry plains.",
+      "g": "e",
+      "e": {
+       "c": "effect-for-cause",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "Dust storms, 1930s: people there also liked to dance.",
+      "g": "n",
+      "e": {
+       "c": "sees-a-link-that-is-not-there",
+       "e": "sees-a-link-that-is-not-there"
+      }
+     },
+     {
+      "t": "Many left Ireland, 1840s: a disease rotted the potatoes.",
+      "g": "c",
+      "e": {
+       "e": "cause-for-effect",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "Dust storms, 1930s: farmers learned to plow in new ways.",
+      "g": "e",
+      "e": {
+       "c": "effect-for-cause",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "Bus boycott in Montgomery, 1955: it began on a Monday.",
+      "g": "n",
+      "e": {
+       "c": "sees-a-link-that-is-not-there",
+       "e": "sees-a-link-that-is-not-there"
+      }
+     },
+     {
+      "t": "Bus boycott in Montgomery, 1955: Black riders lost their seats.",
+      "g": "c",
+      "e": {
+       "e": "cause-for-effect",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "Bus boycott in Montgomery, 1955: a rule about seats fell.",
+      "g": "e",
+      "e": {
+       "c": "effect-for-cause",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "Many left Ireland, 1840s: the island has green hills.",
+      "g": "n",
+      "e": {
+       "c": "sees-a-link-that-is-not-there",
+       "e": "sees-a-link-that-is-not-there"
+      }
+     },
+     {
+      "t": "New York dug a canal, 1817: carts were slow and cost a lot.",
+      "g": "c",
+      "e": {
+       "e": "cause-for-effect",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "The canal opened, 1825: Buffalo grew into a city.",
+      "g": "e",
+      "e": {
+       "c": "effect-for-cause",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "The class got a pet: the room is number 12.",
+      "g": "n",
+      "e": {
+       "c": "sees-a-link-that-is-not-there",
+       "e": "sees-a-link-that-is-not-there"
+      }
+     },
+     {
+      "t": "The class got a pet: they had asked for months.",
+      "g": "c",
+      "e": {
+       "e": "cause-for-effect",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "The canal opened, 1825: sending flour got much cheaper.",
+      "g": "e",
+      "e": {
+       "c": "effect-for-cause",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "Chicago burned, 1871: the city’s name has seven letters.",
+      "g": "n",
+      "e": {
+       "c": "sees-a-link-that-is-not-there",
+       "e": "sees-a-link-that-is-not-there"
+      }
+     },
+     {
+      "t": "Dust storms, 1930s: it stayed dry for years.",
+      "g": "c",
+      "e": {
+       "e": "cause-for-effect",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "The class got a pet: somebody feeds it on weekends.",
+      "g": "e",
+      "e": {
+       "c": "effect-for-cause",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "The game was called off: one player likes math.",
+      "g": "n",
+      "e": {
+       "c": "sees-a-link-that-is-not-there",
+       "e": "sees-a-link-that-is-not-there"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "how-does-it-hang-together",
+   "can": "weigh",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "link",
+    "items": [
+     {
+      "id": "rooster",
+      "show": "Each morning the rooster crows. Then the sun comes up.",
+      "a": "No, it only crows earlier",
+      "no": {
+       "Yes, for it comes first each time": "before-so-because",
+       "Yes, but only on farms": "sees-a-link-that-is-not-there"
+      }
+     },
+     {
+      "id": "three",
+      "show": "Chicago, 1871: hardly any rain for weeks, wooden houses, a strong wind. A small fire became a huge one.",
+      "a": "All three together",
+      "no": {
+       "Only the wind, for it blew the hardest": "one-cause-only",
+       "Only the last thing that came": "before-so-because"
+      }
+     },
+     {
+      "id": "cow",
+      "show": "People said that a cow kicked over a lamp and so began the Chicago fire. Later a reporter said that he had made this up.",
+      "a": "Drop it, and say: we do not know how it began",
+      "no": {
+       "Keep it, for everybody in Chicago has told it like that for years": "story-is-proof",
+       "Say that there was no fire": "misses-the-link"
+      }
+     },
+     {
+      "id": "buffalo",
+      "show": "The Erie Canal reached Buffalo in 1825. In 1820 about 2,000 people lived there, and in 1840 more than 18,000.",
+      "a": "Some effects take years before one can see them",
+      "no": {
+       "The canal had no effect, for nothing changed in 1825": "must-be-at-once",
+       "The people came first, and so the canal was dug": "effect-for-cause"
+      }
+     },
+     {
+      "id": "ireland",
+      "show": "In the 1840s a disease rotted the potatoes in Ireland, and many poor families had little else. Ships still took other food from Ireland to England.",
+      "a": "No, what people decided counted, too",
+      "no": {
+       "Yes, for a plant disease cannot be stopped by anybody": "one-cause-only",
+       "Yes, for it came first": "before-so-because"
+      }
+     },
+     {
+      "id": "brake",
+      "show": "A dog runs into the road. A driver brakes. The road is wet, and the car slides into a fence.",
+      "a": "The car may stop in time",
+      "no": {
+       "The dog would stay at home": "sees-a-link-that-is-not-there",
+       "Nothing, for the dog was the reason": "one-cause-only"
+      }
+     },
+     {
+      "id": "press",
+      "show": "About 1440 a printing press was built in Germany. Books got cheaper. More people learned to read.",
+      "a": "More people could read",
+      "no": {
+       "Somebody built a press": "cause-for-effect",
+       "Nothing, for books are only paper": "misses-the-link"
+      }
+     },
+     {
+      "id": "gin",
+      "show": "In 1794 Eli Whitney got a patent for a machine that cleaned cotton fast. Now slaveholders wanted more land, and they forced more people to work in the fields.",
+      "a": "A new machine can bring harm",
+      "no": {
+       "New machines make work easier for everybody": "good-for-all",
+       "The machine had nothing to do with it": "misses-the-link"
+      }
+     },
+     {
+      "id": "bus",
+      "show": "For more than a year Black people in Montgomery stayed off the buses. They walked and shared cars. Then the highest court said that the rule about the seats was against the law.",
+      "a": "Many people acted, and a court ruled",
+      "no": {
+       "Rosa Parks ended it all by herself in one day": "one-cause-only",
+       "The buses had become too old to be used": "sees-a-link-that-is-not-there"
+      }
+     },
+     {
+      "id": "ice",
+      "show": "In hot weeks more ice cream is sold. In hot weeks more people go swimming.",
+      "a": "No, the hot weather is behind both of them",
+      "no": {
+       "Yes, for both of them go up in the same hot weeks": "sees-a-link-that-is-not-there",
+       "No, swimming makes people buy ice cream": "effect-for-cause"
+      }
+     },
+     {
+      "id": "rail",
+      "show": "In 1869 rails first joined the East and the West of the United States. Travel got faster. Towns grew along it. More and more settlers came onto the land of Native nations.",
+      "a": "Good for some and bad for others",
+      "no": {
+       "Good for everybody, for trains are fast": "good-for-all",
+       "It changed nothing for anybody": "misses-the-link"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "why-five-times",
+   "can": "chain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "start": "the town pool is closed this summer",
+      "ex": "closed, because the pump broke, because nobody had looked after it, because there was no money for it, because the town had built a new road first"
+     },
+     {
+      "start": "the baker sells no bread today",
+      "ex": "no bread, because there was no flour, because the truck was late, because the bridge was closed, because the river had risen"
+     },
+     {
+      "start": "a new bike path runs past the school",
+      "ex": "a path, because the council paid for it, because many had written to it, because the road was not safe, because it had been built for cars only"
+     },
+     {
+      "start": "an old mill has become a museum",
+      "ex": "a museum, because the mill stood empty, because its work had gone to a bigger one, because new machines could do more, because more cloth was wanted"
+     }
+    ]
+   },
+   "materials": "9 slips of paper, a pencil",
+   "setup": "write in the middle: {start}",
+   "ask": "to the left: your child asks why? and writes a reason; then why? about that reason; up to four slips | to the right: and what came of it? up to four slips | rule: a slip stays only if your child can say how the one leads to the next | one way to do the left side: {ex} | then take one slip out on the left: would it still have happened? | ask: at which slip could somebody have chosen something else?",
+   "watch": [
+    {
+     "see": "says how one leads to the next",
+     "means": "tests the link, not only the order",
+     "next": "ask: is there a second reason for this same slip? lay it beside it"
+    },
+    {
+     "see": "says: and then, and then",
+     "means": "tells the order",
+     "next": "put the word because between the two slips and read it aloud"
+    },
+    {
+     "see": "stops after two",
+     "means": "may be content with the first reason",
+     "next": "be the reporter: why was that so?"
+    },
+    {
+     "see": "blames one person",
+     "means": "looks for somebody at fault",
+     "next": "ask: what made this person do it?"
+    }
+   ],
+   "safety": "made-up events; if your child brings a sad event of its own, listen, and leave the slips"
+  },
+  {
+   "id": "take-one-away",
+   "can": "without",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "Chicago, October 1871: a fire burns for two days",
+      "causes": "hardly any rain for weeks; most buildings of wood; a strong wind; the pumping station burned, so water ran out"
+     },
+     {
+      "what": "The Titanic, April 1912: more than 1,500 people die",
+      "causes": "ice lay in the way; warnings were not heeded; the boats had room for about half of the people; the old rule did not ask for more boats"
+     },
+     {
+      "what": "The Great Plains, 1930s: storms of dust",
+      "causes": "the grass that held the soil had been plowed up; no rain for years; strong winds; fields left bare in winter"
+     }
+    ]
+   },
+   "materials": "4 slips, a pencil",
+   "setup": "read out: {what} | write each cause on a slip: {causes}",
+   "ask": "your child sorts them: could people have done something about it, or not? | then takes one slip away and says what may have gone otherwise; puts it back and takes the next | ask: which one matters most to you? you say yours; you may differ, and each gives a reason | ask: what did people change afterward so that it would not come again? | last: what else would we need to know?",
+   "watch": [
+    {
+     "see": "says: it might still have happened, but smaller",
+     "means": "sees causes work together",
+     "next": "ask: which two are the worst pair?"
+    },
+    {
+     "see": "says: only this one counts",
+     "means": "wants one reason",
+     "next": "ask: that was so for years, too: why not earlier?"
+    },
+    {
+     "see": "is sad about the people",
+     "means": "it was sad",
+     "next": "say so, and tell what was made safer because of it"
+    }
+   ],
+   "safety": "real events in which people died: say it plainly, without pictures of it; nobody acts it out"
+  }
+ ],
+ "left_out": {
+  "quick or slow change": "how-things-change-over-time has it",
+  "before is not because, on a timeline": "one item only; timelines-and-sequencing has it",
+  "chains with real wars": "too much for one card",
+  "the names cause and consequence as words to learn": "the idea counts"
+ },
+ "sources": [
+  "https://sni.org/",
+  "https://en.wikipedia.org/wiki/Great_Chicago_Fire",
+  "https://blogs.loc.gov/law/2012/04/failure-to-update-the-law-a-titanic-mistake/",
+  "https://en.wikipedia.org/wiki/Changes_in_safety_practices_after_the_sinking_of_the_Titanic",
+  "https://en.wikipedia.org/wiki/Dust_Bowl",
+  "https://en.wikipedia.org/wiki/Great_Famine_(Ireland)",
+  "https://en.wikipedia.org/wiki/Erie_Canal",
+  "https://en.wikipedia.org/wiki/Buffalo,_New_York",
+  "https://www.nps.gov/articles/montgomery-bus-boycott.htm",
+  "https://en.wikipedia.org/wiki/Montgomery_bus_boycott",
+  "https://www.archives.gov/education/lessons/cotton-gin-patent",
+  "https://en.wikipedia.org/wiki/Printing_press",
+  "https://www.nps.gov/gosp/learn/historyculture/chinese-labor-and-the-iron-road.htm",
+  "worked out, not looked up: weekdays, leap year, letters in a name"
+ ],
+ "lines": {
+  "why": "first the event, then a fact. what is the fact?",
+  "why.c": "it was there before, and one can say how it led to the event",
+  "why.e": "it came later, and it came from the event",
+  "why.n": "it is true or could be true, but it neither led to the event nor came from it",
+  "link.rooster": "Does the rooster make the sun rise?",
+  "link.rooster.why": "the sun also comes up where there is no rooster; to say because, one must show how",
+  "link.three": "What made it so big?",
+  "link.three.why": "take one away, and the fire may have stayed smaller; the wooden houses alone had stood there for years",
+  "link.cow": "What do we do with the cow?",
+  "link.cow.why": "a good story is no proof; the family that owned the cow was blamed for something nobody had seen",
+  "link.buffalo": "What does this show?",
+  "link.buffalo.why": "boats brought goods and work, and year by year more people came; Seneca people had lived there long before, and they live nearby today",
+  "link.ireland": "Was the disease the only reason for the hunger?",
+  "link.ireland.why": "there was food, but the poor could not pay for it, and many landlords put families out of their homes",
+  "link.brake": "We change one thing: the road is dry. What may change?",
+  "link.brake.why": "the dog was one reason and the wet road another; taking one away shows what it did",
+  "link.press": "What came of the cheaper books?",
+  "link.press.why": "the press led to cheaper books, and these led to more readers: a link in a chain is an effect and a cause; people in China and Korea had printed books before",
+  "link.gin": "What does this show?",
+  "link.gin.why": "the machine did one job faster, and slaveholders used it to grow more cotton; people chose to do that",
+  "link.bus": "Why did the rule end?",
+  "link.bus.why": "women had printed leaflets, drivers gave rides, lawyers went to court: many causes, and all of them were people",
+  "link.ice": "Does ice cream make people swim?",
+  "link.ice.why": "two things can go up together because of a third one",
+  "link.rail": "Was that good?",
+  "link.rail.why": "one event has many effects; ask each time: for whom?"
+ }
+}

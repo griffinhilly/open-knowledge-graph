@@ -1,0 +1,593 @@
+{
+ "topic": "how-communities-work-together",
+ "understand": {
+  "different": "people do different jobs that fit together",
+  "tell": "they tell each other what is going on",
+  "order": "some things must be ready before others can begin",
+  "share": "each one has a job, and all jobs have somebody",
+  "disagree": "one can disagree and go on working together",
+  "unseen": "much of the work is not seen"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "finds what a group lacked"
+  },
+  "different": {
+   "claim": "explain",
+   "does": "sees how different parts make one whole"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "makes a plan in which jobs fit together"
+  },
+  "half": {
+   "claim": "produce",
+   "does": "tells each other enough to make one thing in two places"
+  }
+ },
+ "errors": {
+  "talk-for-jobs": {
+   "looks": "mixes up telling each other and sharing out jobs",
+   "suggests": "better talk would help with both",
+   "next": "ask: did they know who does it, or did they not know what was going on?"
+  },
+  "jobs-for-talk": {
+   "looks": "takes missing news for a missing job",
+   "suggests": "something was not done",
+   "next": "ask: did somebody have the job? what did this person not know?"
+  },
+  "things-overlooked": {
+   "looks": "does not see that a thing or tool is missing",
+   "suggests": "looks at the people first",
+   "next": "ask: with all their good will, what could they not do?"
+  },
+  "things-for-all": {
+   "looks": "thinks that a thing was missing",
+   "suggests": "a thing is easy to name",
+   "next": "ask: was it there? who knew that?"
+  },
+  "all-the-same-job": {
+   "looks": "thinks that all must do the same",
+   "suggests": "same looks fair",
+   "next": "ask: what if all of them painted and nobody mixed?"
+  },
+  "one-does-it-all": {
+   "looks": "leaves it to one person",
+   "suggests": "one is quick and good at it",
+   "next": "ask: and if this person is ill?"
+  },
+  "no-arguing": {
+   "looks": "thinks that arguing spoils it",
+   "suggests": "arguing feels bad",
+   "next": "ask: what would they have missed without it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-was-missing",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "miss",
+    "groups": {
+     "n": "telling each other",
+     "j": "sharing out the jobs",
+     "m": "the right thing or tool"
+    },
+    "items": [
+     {
+      "t": "The time was changed, and half of them came too late.",
+      "g": "n",
+      "e": {
+       "j": "talk-for-jobs",
+       "m": "things-for-all"
+      }
+     },
+     {
+      "t": "All of them painted, and nobody washed the brushes.",
+      "g": "j",
+      "e": {
+       "n": "jobs-for-talk",
+       "m": "things-for-all"
+      }
+     },
+     {
+      "t": "Twelve people were ready to dig, with one shovel.",
+      "g": "m",
+      "e": {
+       "n": "things-overlooked",
+       "j": "things-overlooked"
+      }
+     },
+     {
+      "t": "Ana knew that the hall was locked, and said nothing.",
+      "g": "n",
+      "e": {
+       "j": "talk-for-jobs",
+       "m": "things-for-all"
+      }
+     },
+     {
+      "t": "Five people brought salad, and nobody brought bread.",
+      "g": "j",
+      "e": {
+       "n": "jobs-for-talk",
+       "m": "things-for-all"
+      }
+     },
+     {
+      "t": "The soup was good, but there were no bowls.",
+      "g": "m",
+      "e": {
+       "n": "things-overlooked",
+       "j": "things-overlooked"
+      }
+     },
+     {
+      "t": "The cooks were not told that 20 more would come.",
+      "g": "n",
+      "e": {
+       "j": "talk-for-jobs",
+       "m": "things-for-all"
+      }
+     },
+     {
+      "t": "Everybody thought that somebody else would lock up.",
+      "g": "j",
+      "e": {
+       "n": "jobs-for-talk",
+       "m": "things-for-all"
+      }
+     },
+     {
+      "t": "The paint ran out at the third wall.",
+      "g": "m",
+      "e": {
+       "n": "things-overlooked",
+       "j": "things-overlooked"
+      }
+     },
+     {
+      "t": "Tom was ill at home, and nobody knew.",
+      "g": "n",
+      "e": {
+       "j": "talk-for-jobs",
+       "m": "things-for-all"
+      }
+     },
+     {
+      "t": "Leo did it all alone while nine stood by.",
+      "g": "j",
+      "e": {
+       "n": "jobs-for-talk",
+       "m": "things-for-all"
+      }
+     },
+     {
+      "t": "They had a tent and no poles.",
+      "g": "m",
+      "e": {
+       "n": "things-overlooked",
+       "j": "things-overlooked"
+      }
+     },
+     {
+      "t": "Two groups dug from two sides and did not meet.",
+      "g": "n",
+      "e": {
+       "j": "talk-for-jobs",
+       "m": "things-for-all"
+      }
+     },
+     {
+      "t": "No one was asked to look after the little ones.",
+      "g": "j",
+      "e": {
+       "n": "jobs-for-talk",
+       "m": "things-for-all"
+      }
+     },
+     {
+      "t": "All knew their song, but the piano was broken.",
+      "g": "m",
+      "e": {
+       "n": "things-overlooked",
+       "j": "things-overlooked"
+      }
+     },
+     {
+      "t": "The gate had moved, but the drivers never heard of it.",
+      "g": "n",
+      "e": {
+       "j": "talk-for-jobs",
+       "m": "things-for-all"
+      }
+     },
+     {
+      "t": "Two people were at the door, and none at the stove.",
+      "g": "j",
+      "e": {
+       "n": "jobs-for-talk",
+       "m": "things-for-all"
+      }
+     },
+     {
+      "t": "The truck was too small for the boards.",
+      "g": "m",
+      "e": {
+       "n": "things-overlooked",
+       "j": "things-overlooked"
+      }
+     },
+     {
+      "t": "He had seen the hole in the tent, but kept quiet.",
+      "g": "n",
+      "e": {
+       "j": "talk-for-jobs",
+       "m": "things-for-all"
+      }
+     },
+     {
+      "t": "Who had to feed the hens? It was on no list.",
+      "g": "j",
+      "e": {
+       "n": "jobs-for-talk",
+       "m": "things-for-all"
+      }
+     },
+     {
+      "t": "The nails were too short to hold.",
+      "g": "m",
+      "e": {
+       "n": "things-overlooked",
+       "j": "things-overlooked"
+      }
+     },
+     {
+      "t": "The band did not know that the show was off.",
+      "g": "n",
+      "e": {
+       "j": "talk-for-jobs",
+       "m": "things-for-all"
+      }
+     },
+     {
+      "t": "All wanted to speak, so no one took the tickets.",
+      "g": "j",
+      "e": {
+       "n": "jobs-for-talk",
+       "m": "things-for-all"
+      }
+     },
+     {
+      "t": "The bulb was burned out, and there was no spare.",
+      "g": "m",
+      "e": {
+       "n": "things-overlooked",
+       "j": "things-overlooked"
+      }
+     },
+     {
+      "t": "Mia moved the paint and told no one where.",
+      "g": "n",
+      "e": {
+       "j": "talk-for-jobs",
+       "m": "things-for-all"
+      }
+     },
+     {
+      "t": "Three people wrote the letter, and none sent it.",
+      "g": "j",
+      "e": {
+       "n": "jobs-for-talk",
+       "m": "things-for-all"
+      }
+     },
+     {
+      "t": "The rope did not reach the other side.",
+      "g": "m",
+      "e": {
+       "n": "things-overlooked",
+       "j": "things-overlooked"
+      }
+     },
+     {
+      "t": "The plan had changed; the sheet on the wall had not.",
+      "g": "n",
+      "e": {
+       "j": "talk-for-jobs",
+       "m": "things-for-all"
+      }
+     },
+     {
+      "t": "After the party all went home, and the chairs stood there.",
+      "g": "j",
+      "e": {
+       "n": "jobs-for-talk",
+       "m": "things-for-all"
+      }
+     },
+     {
+      "t": "There was glue for paper, but none for wood.",
+      "g": "m",
+      "e": {
+       "n": "things-overlooked",
+       "j": "things-overlooked"
+      }
+     },
+     {
+      "t": "She did not understand the plan and kept quiet.",
+      "g": "n",
+      "e": {
+       "j": "talk-for-jobs",
+       "m": "things-for-all"
+      }
+     },
+     {
+      "t": "Each one waited for another to begin.",
+      "g": "j",
+      "e": {
+       "n": "jobs-for-talk",
+       "m": "things-for-all"
+      }
+     },
+     {
+      "t": "The map they had showed another town.",
+      "g": "m",
+      "e": {
+       "n": "things-overlooked",
+       "j": "things-overlooked"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "how-it-fits-together",
+   "can": "different",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "fit",
+    "items": [
+     {
+      "id": "bridge",
+      "show": "In Peru four Quechua villages renew a bridge of grass each year. Each family brings a thin rope. Out of these thicker ones are made. In three days the bridge hangs over the river.",
+      "a": "Many small parts are brought together",
+      "no": {
+       "One strong man makes all of the ropes himself in three days": "one-does-it-all",
+       "All of them do the same job at the same time": "all-the-same-job"
+      }
+     },
+     {
+      "id": "barn",
+      "show": "In some farm villages neighbors put up a barn together in a day or two. The wood has been cut and measured weeks before.",
+      "a": "It was well prepared, and each one has a job",
+      "no": {
+       "Because nobody talks and all of them just hammer away": "no-arguing",
+       "Because one man is so quick": "one-does-it-all"
+      }
+     },
+     {
+      "id": "tequio",
+      "show": "In villages of Oaxaca in Mexico people take a day off now and then for common work, such as a school or a road. It is not paid. It is called tequio.",
+      "a": "a school and a road that all can use",
+      "no": {
+       "nothing at all, for there is no pay for their work": "one-does-it-all",
+       "a prize for the best village": "all-the-same-job"
+      }
+     },
+     {
+      "id": "snow",
+      "show": "London, 1854. Dr. Snow thinks that a sickness comes from the water. Pastor Whitehead knows the families on the street. At first he does not believe Snow.",
+      "a": "Each of them knew something that the other did not",
+      "no": {
+       "They thought the same from the very first day and never argued": "no-arguing",
+       "One of the two would have been enough": "one-does-it-all"
+      }
+     },
+     {
+      "id": "roots",
+      "show": "In Meghalaya in India Khasi people lead the roots of living trees over a river. It takes many years until one can walk on them.",
+      "a": "People who go on with what others began",
+      "no": {
+       "One person who is in a great hurry to be done": "one-does-it-all",
+       "Nothing, for trees build bridges by themselves": "one-does-it-all"
+      }
+     },
+     {
+      "id": "same",
+      "show": "Six children make a play. Jo says: “It is only fair if all of us act.” Two would rather do the light and the sound.",
+      "a": "Each takes a part that the play needs",
+      "no": {
+       "All act, for only then have all of them done the same amount": "all-the-same-job",
+       "Jo does it all": "one-does-it-all"
+      }
+     },
+     {
+      "id": "argue",
+      "show": "Two builders argue: posts of wood or of metal? After a while they find: metal in the wet ground, wood above it.",
+      "a": "It led to a better plan",
+      "no": {
+       "It spoiled the work, for good teams never argue about anything": "no-arguing",
+       "Nothing, for one of them simply gave in": "no-arguing"
+      }
+     },
+     {
+      "id": "pillar",
+      "show": "Mrs. Fox has run the street party for ten years. She has all the phone numbers in her head. This year she is ill.",
+      "a": "More than one must know how it is done",
+      "no": {
+       "Without her there can never again be a party on the street": "one-does-it-all",
+       "Mrs. Fox should not get ill": "one-does-it-all"
+      }
+     },
+     {
+      "id": "unseen",
+      "show": "After the concert all clap for the singers. Kim has set up 200 chairs and will put them away again.",
+      "a": "Without her nobody could have sat down",
+      "no": {
+       "Her work does not count, for she was not on the stage": "all-the-same-job",
+       "She should sing next time": "all-the-same-job"
+      }
+     },
+     {
+      "id": "order",
+      "show": "A group wants to paint a wall. One brings paint, one washes the wall, one tapes the edges. The painter begins right away.",
+      "a": "Painting comes after washing and taping",
+      "no": {
+       "There were too many people, for one person can do it alone": "one-does-it-all",
+       "All of them should have painted": "all-the-same-job"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "who-waits-for-whom",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "ev": "a puppet show for the neighbors, in one week",
+      "jobs": "write the story, make puppets, make a stage, invite people, practice, set up chairs, clean up",
+      "turn": "on Wednesday the puppet maker gets ill"
+     },
+     {
+      "ev": "a soup lunch for 20 people, on Saturday",
+      "jobs": "ask who eats what, write the list, shop, cook (a grown-up), set the tables, make signs, wash up",
+      "turn": "on Friday ten more people say that they will come"
+     },
+     {
+      "ev": "a swap table for books, in the school hall",
+      "jobs": "ask for the hall, make the rules, collect books, sort them, make posters, look after the table, take the rest away",
+      "turn": "the hall is free only half as long"
+     }
+    ]
+   },
+   "materials": "slips of paper, a pencil",
+   "setup": "a made-up event: {ev} | write each job on a slip: {jobs}",
+   "ask": "your child lays the slips in order: what must be ready before the next can begin? which can go on at the same time, side by side? | gives each job to one of five made-up helpers; nobody has all, nobody has none | ask: which job does nobody like? how do we share it? | then you say: {turn} | your child changes the plan | ask: who has to be told now? | ask: which job will nobody see on the day?",
+   "watch": [
+    {
+     "see": "lays some slips side by side",
+     "means": "sees what can go on at the same time",
+     "next": "ask: what does that need? enough people and things"
+    },
+    {
+     "see": "gives the best jobs to one",
+     "means": "this one is good at it",
+     "next": "ask: and if this helper is ill?"
+    },
+    {
+     "see": "forgets the end",
+     "means": "the event feels like the end",
+     "next": "ask: it is over: what does the hall look like?"
+    }
+   ],
+   "safety": "a plan on paper; if you really do it, a grown-up cooks and is there"
+  },
+  {
+   "id": "one-picture-two-halves",
+   "can": "half",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pic": "a bridge",
+      "meet": "the road must meet in the middle at the same height"
+     },
+     {
+      "pic": "a dragon with a head on one sheet and a tail on the other",
+      "meet": "the body must be equally thick at the edge"
+     },
+     {
+      "pic": "a house with a roof over both sheets",
+      "meet": "the roof line and the floor must meet"
+     }
+    ]
+   },
+   "materials": "4 sheets of paper, 2 pencils, a big book as a wall",
+   "setup": "two sheets lie side by side; a book stands between you; together you draw {pic}; {meet}",
+   "ask": "first round: no talking, two minutes; push the sheets together and look | talk: what did we not know of each other? | second round, new sheets: you may talk, but not look | ask: which words helped: thick, or as wide as two fingers? | ask: when do people build from two sides? a tunnel, a bridge, a street with pipes",
+   "watch": [
+    {
+     "see": "says measures",
+     "means": "knows what the other one needs",
+     "next": "ask: what else could go wrong at the edge?"
+    },
+    {
+     "see": "says: you know, like so",
+     "means": "forgets that you cannot see it",
+     "next": "say: I cannot see your hand: tell me more"
+    },
+    {
+     "see": "is cross that it does not fit",
+     "means": "wanted it nice",
+     "next": "say: good, now we know what to tell each other"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "finding the cause of a problem": "how-communities-solve-problems",
+  "which worker does what": "community-helpers-and-their-jobs",
+  "contests between groups": "spoil it"
+ },
+ "sources": [
+  "https://ich.unesco.org/en/RL/knowledge-skills-and-rituals-related-to-the-annual-renewal-of-the-q-eswachaka-bridge-00594",
+  "https://en.wikipedia.org/wiki/Barn_raising",
+  "https://en.wikipedia.org/wiki/Tequio",
+  "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak",
+  "https://en.wikipedia.org/wiki/Living_root_bridge",
+  "plain reasoning; other groups are made up"
+ ],
+ "lines": {
+  "miss": "made-up groups. it went wrong. what was missing?",
+  "miss.n": "somebody knew it and did not say so",
+  "miss.j": "nobody had the job, or too many had the same one",
+  "miss.m": "the people were ready, but something they needed was not there",
+  "fit.bridge": "What makes it work?",
+  "fit.bridge.why": "some twist, some carry, a few masters weave the bridge; the skill is handed down in families",
+  "fit.barn": "Why does it go so fast?",
+  "fit.barn.why": "next time the others come to help the next family",
+  "fit.tequio": "What do they get out of it?",
+  "fit.tequio.why": "it is an old custom of Indigenous peoples in Mexico, and it is alive today",
+  "fit.snow": "What was good about it?",
+  "fit.snow.why": "Whitehead set out to prove Snow wrong, and he found proof that Snow was right",
+  "fit.roots": "What does such work need?",
+  "fit.roots.why": "working together can also go over many lives",
+  "fit.same": "What is best?",
+  "fit.same.why": "without light nobody sees them; without a text nobody speaks",
+  "fit.argue": "What did the arguing do?",
+  "fit.argue.why": "arguing about the thing helps; being mean to each other does not",
+  "fit.pillar": "What does the group learn?",
+  "fit.pillar.why": "write it down, and do it in twos",
+  "fit.unseen": "What is true?",
+  "fit.unseen.why": "thank those one does not see, too",
+  "fit.order": "What went wrong?",
+  "fit.order.why": "some jobs can be done at the same time, and some must wait"
+ }
+}

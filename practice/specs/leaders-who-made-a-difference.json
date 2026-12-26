@@ -1,0 +1,766 @@
+{
+ "topic": "leaders-who-made-a-difference",
+ "understand": {
+  "what": "a leader helps a group to do something together; a title is not needed, and a title is not enough",
+  "how": "good leaders ask and listen, do the hard part too, and own up to mistakes",
+  "many": "nobody leads alone: others plan, pay, cook, print, march",
+  "peoples": "leaders came from many peoples and countries",
+  "whole": "leaders did wrong things, too; say both",
+  "judge": "one can look at what a leader did and for whom it was good"
+ },
+ "can": {
+  "how": {
+   "claim": "recognize",
+   "does": "names what a good leader is doing"
+  },
+  "peoples": {
+   "claim": "recognize",
+   "does": "knows leaders of many peoples by what they did"
+  },
+  "whole": {
+   "claim": "explain",
+   "does": "keeps deed, fault and helpers in view"
+  },
+  "lead": {
+   "claim": "produce",
+   "does": "leads a small job by asking, sharing the work and looking back"
+  },
+  "helpers": {
+   "claim": "transfer",
+   "does": "finds the people behind a leader"
+  }
+ },
+ "errors": {
+  "mixes-up-the-moves": {
+   "looks": "mixes up two things that good leaders do",
+   "suggests": "both are good, so they look alike",
+   "next": "ask: what does this person do right now: hear others, do the work, or speak of a mistake?"
+  },
+  "title-makes-leader": {
+   "looks": "thinks that only a title makes a leader",
+   "suggests": "presidents are in the books",
+   "next": "ask: who followed this person, and why?"
+  },
+  "perfect-hero": {
+   "looks": "thinks a great leader did only good",
+   "suggests": "holidays tell only the good part",
+   "next": "ask: who was hurt by it?"
+  },
+  "all-bad": {
+   "looks": "drops all that a leader did because of a wrong",
+   "suggests": "is angry about something unfair",
+   "next": "say one sentence with both halves"
+  },
+  "one-alone": {
+   "looks": "gives it to the leader only",
+   "suggests": "one name stands on the sign",
+   "next": "ask: who printed, drove, cooked, planned?"
+  },
+  "loud-is-strong": {
+   "looks": "takes the loudest for the leader",
+   "suggests": "loud people are easy to see",
+   "next": "ask: what did the group get done because of this person?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "mixes up two that are alike in some way",
+   "suggests": "may know part of it",
+   "next": "put the two side by side: which word in the clue fits only one of them?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does not fit at all",
+   "suggests": "has not met it yet, or is guessing",
+   "next": "read the lesson lines again, two at a time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "three-things-good-leaders-do",
+   "can": "how",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "lead",
+    "groups": {
+     "l": "listening first",
+     "w": "doing the hard part, too",
+     "m": "owning up to a mistake"
+    },
+    "items": [
+     {
+      "t": "“Ana, you have not said anything yet. What do you think?”",
+      "g": "l",
+      "e": {
+       "w": "mixes-up-the-moves",
+       "m": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "The captain scrubs the deck with all the others.",
+      "g": "w",
+      "e": {
+       "l": "mixes-up-the-moves",
+       "m": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "“I read the map wrong. We have to go back.”",
+      "g": "m",
+      "e": {
+       "l": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "The coach asks the slowest runner what would help.",
+      "g": "l",
+      "e": {
+       "w": "mixes-up-the-moves",
+       "m": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "The director carries chairs until the hall is full.",
+      "g": "w",
+      "e": {
+       "l": "mixes-up-the-moves",
+       "m": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "“The date was my error, not Tom’s.”",
+      "g": "m",
+      "e": {
+       "l": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "Before the plan is made, she visits all six rooms.",
+      "g": "l",
+      "e": {
+       "w": "mixes-up-the-moves",
+       "m": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "She takes the first cold watch at night herself.",
+      "g": "w",
+      "e": {
+       "l": "mixes-up-the-moves",
+       "m": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "“I was unfair to you yesterday. I am sorry.”",
+      "g": "m",
+      "e": {
+       "l": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "He writes down each idea, also the odd ones.",
+      "g": "l",
+      "e": {
+       "w": "mixes-up-the-moves",
+       "m": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "The team leader stays and washes the last pots.",
+      "g": "w",
+      "e": {
+       "l": "mixes-up-the-moves",
+       "m": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "He tells the team that his plan did not work.",
+      "g": "m",
+      "e": {
+       "l": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "“Tell me why you are against it,” says the captain.",
+      "g": "l",
+      "e": {
+       "w": "mixes-up-the-moves",
+       "m": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "He walks at the front, where the wind is strongest.",
+      "g": "w",
+      "e": {
+       "l": "mixes-up-the-moves",
+       "m": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "“I promised too much, and I say so today.”",
+      "g": "m",
+      "e": {
+       "l": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "The chief sits with the elders for a whole evening.",
+      "g": "l",
+      "e": {
+       "w": "mixes-up-the-moves",
+       "m": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "The boss works the holiday so that others can be home.",
+      "g": "w",
+      "e": {
+       "l": "mixes-up-the-moves",
+       "m": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "She puts right in the paper what she had said wrong.",
+      "g": "m",
+      "e": {
+       "l": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "“What did I not see?” asks the boss.",
+      "g": "l",
+      "e": {
+       "w": "mixes-up-the-moves",
+       "m": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "She eats last, when all have something on their plate.",
+      "g": "w",
+      "e": {
+       "l": "mixes-up-the-moves",
+       "m": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "“You warned me, and you were right.”",
+      "g": "m",
+      "e": {
+       "l": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "She lets the quiet ones speak before the loud ones.",
+      "g": "l",
+      "e": {
+       "w": "mixes-up-the-moves",
+       "m": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "The head of the choir sweeps the stage, too.",
+      "g": "w",
+      "e": {
+       "l": "mixes-up-the-moves",
+       "m": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "“I forgot to order the paint. I will tell the others.”",
+      "g": "m",
+      "e": {
+       "l": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "The mayor asks bus riders, and then draws the bus line.",
+      "g": "l",
+      "e": {
+       "w": "mixes-up-the-moves",
+       "m": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "He carries the heaviest pack up the hill.",
+      "g": "w",
+      "e": {
+       "l": "mixes-up-the-moves",
+       "m": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "“We lost that goal because of my pass,” says the captain.",
+      "g": "m",
+      "e": {
+       "l": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "“Say that again, please. I want to get it right.”",
+      "g": "l",
+      "e": {
+       "w": "mixes-up-the-moves",
+       "m": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "The teacher digs beside the class until the bed is done.",
+      "g": "w",
+      "e": {
+       "l": "mixes-up-the-moves",
+       "m": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "“That rule of mine was bad. We drop it.”",
+      "g": "m",
+      "e": {
+       "l": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "He asks the new cook how she did it before.",
+      "g": "l",
+      "e": {
+       "w": "mixes-up-the-moves",
+       "m": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "She goes to the angry neighbor herself.",
+      "g": "w",
+      "e": {
+       "l": "mixes-up-the-moves",
+       "m": "mixes-up-the-moves"
+      }
+     },
+     {
+      "t": "He gives back the prize, for he had counted wrong.",
+      "g": "m",
+      "e": {
+       "l": "mixes-up-the-moves",
+       "w": "mixes-up-the-moves"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "who-led-what",
+   "can": "peoples",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "ldr",
+    "pairs": [
+     {
+      "q": "Led the Cherokee Nation from 1985 on; first got water to a village",
+      "a": "Wilma Mankiller",
+      "near": [
+       "Chief Joseph",
+       "Liliʻuokalani"
+      ],
+      "w": "m1"
+     },
+     {
+      "q": "Escaped from slavery, printed the North Star, spoke for women’s votes, too",
+      "a": "Frederick Douglass",
+      "near": [
+       "Sojourner Truth",
+       "Bayard Rustin"
+      ],
+      "w": "m2"
+     },
+     {
+      "q": "Freed herself, and won her son back in court in 1828",
+      "a": "Sojourner Truth",
+      "near": [
+       "Ida B. Wells",
+       "Fannie Lou Hamer"
+      ],
+      "w": "m3"
+     },
+     {
+      "q": "Journalist who wrote down the murders of Black people",
+      "a": "Ida B. Wells",
+      "near": [
+       "Sojourner Truth",
+       "Susan B. Anthony"
+      ],
+      "w": "m4"
+     },
+     {
+      "q": "Voted in 1872 though women were not allowed to",
+      "a": "Susan B. Anthony",
+      "near": [
+       "Fannie Lou Hamer",
+       "Ida B. Wells"
+      ],
+      "w": "m5"
+     },
+     {
+      "q": "Walked to the sea in 1930 to make salt",
+      "a": "Mahatma Gandhi",
+      "near": [
+       "Nelson Mandela",
+       "Toussaint Louverture"
+      ],
+      "w": "m6"
+     },
+     {
+      "q": "27 years in prison, then president of South Africa",
+      "a": "Nelson Mandela",
+      "near": [
+       "Mahatma Gandhi",
+       "Toussaint Louverture"
+      ],
+      "w": "m7"
+     },
+     {
+      "q": "Planned the March on Washington of 1963, and stayed in the background",
+      "a": "Bayard Rustin",
+      "near": [
+       "Frederick Douglass",
+       "Nelson Mandela"
+      ],
+      "w": "m8"
+     },
+     {
+      "q": "Farm worker in Mississippi who brought people to vote",
+      "a": "Fannie Lou Hamer",
+      "near": [
+       "Wilma Mankiller",
+       "Sojourner Truth"
+      ],
+      "w": "m9"
+     },
+     {
+      "q": "Last queen of Hawaii, and a writer of songs",
+      "a": "Liliʻuokalani",
+      "near": [
+       "Wilma Mankiller",
+       "Malala Yousafzai"
+      ],
+      "w": "m10"
+     },
+     {
+      "q": "Spoke for the Nez Perce after their march of over 1,000 miles in 1877",
+      "a": "Chief Joseph",
+      "near": [
+       "Wilma Mankiller",
+       "Frederick Douglass"
+      ],
+      "w": "m11"
+     },
+     {
+      "q": "Born in slavery; led the people of Haiti to free themselves",
+      "a": "Toussaint Louverture",
+      "near": [
+       "Nelson Mandela",
+       "Mahatma Gandhi"
+      ],
+      "w": "m12"
+     },
+     {
+      "q": "At 11 she wrote about school in Pakistan; Nobel Prize at 17",
+      "a": "Malala Yousafzai",
+      "near": [
+       "Liliʻuokalani",
+       "Ida B. Wells"
+      ],
+      "w": "m13"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "look-at-the-whole-leader",
+   "can": "whole",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "full",
+    "items": [
+     {
+      "id": "lincoln",
+      "show": "President Lincoln worked for the amendment that ended slavery in 1865. In 1862, after a war, he let 38 Dakota men be put to death after unfair trials. He had taken more than 260 others off the list.",
+      "a": "With what he ended, and with the 38 men",
+      "no": {
+       "Only with the end of slavery, for that was what mattered most": "perfect-hero",
+       "As a man who did only harm": "all-bad"
+      }
+     },
+     {
+      "id": "anthony",
+      "show": "Susan B. Anthony worked all her life for votes for women. When Black men were to get the vote before women, she was against it, and she said hurtful things about them.",
+      "a": "She fought for one right and hurt others",
+      "no": {
+       "She was right in everything, for she fought for a good cause": "perfect-hero",
+       "Her work was worth nothing": "all-bad"
+      }
+     },
+     {
+      "id": "gandhi",
+      "show": "As a young lawyer in South Africa Gandhi wrote down African people as less than Indians. Later he led millions in India without weapons.",
+      "a": "Tell both, and when each was",
+      "no": {
+       "Leave out the first part, for it spoils a good story for children": "perfect-hero",
+       "Leave out the second part": "all-bad"
+      }
+     },
+     {
+      "id": "march",
+      "show": "In 1963 about 250,000 people came to Washington. Martin Luther King Jr. gave a great speech. Bayard Rustin had planned buses, food and toilets for all of them.",
+      "a": "the speaker, the planner and those who came",
+      "no": {
+       "the speaker, for it is his speech that we still hear today": "one-alone",
+       "nobody, it just happened": "one-alone"
+      }
+     },
+     {
+      "id": "kid",
+      "show": "Five children build a raft of cardboard for a play. Max shouts orders. Ida asks who can do what, and soon all are at work.",
+      "a": "Ida, for she gets the group going",
+      "no": {
+       "Max, for one can hear him best of all": "loud-is-strong",
+       "nobody, for there is no teacher": "title-makes-leader"
+      }
+     },
+     {
+      "id": "office",
+      "show": "Mr. Stone has been head of the club for years. He comes late, decides alone and forgets what he promised.",
+      "a": "He has the title, and he does not lead well",
+      "no": {
+       "He leads, for his name is on the door of the club": "title-makes-leader",
+       "He leads, for nobody dares to say anything": "loud-is-strong"
+      }
+     },
+     {
+      "id": "hamer",
+      "show": "Fannie Lou Hamer picked cotton and had little schooling. She stood up in halls and told how she had been kept from voting.",
+      "a": "She said what they had lived through",
+      "no": {
+       "She had a high office in the government": "title-makes-leader",
+       "She was richer than the others": "title-makes-leader"
+      }
+     },
+     {
+      "id": "bus",
+      "show": "For more than a year Black people in Montgomery did not take the bus. King spoke for them. Jo Ann Robinson had leaflets printed in one night. Drivers gave rides.",
+      "a": "nearly everything but the speech",
+      "no": {
+       "nothing, for King did it": "one-alone",
+       "the bus drivers of the city, who were paid each week": "loud-is-strong"
+      }
+     },
+     {
+      "id": "wrong",
+      "show": "A captain says: “I sent us the wrong way. We lose an hour. I am sorry.” Tom whispers: “A real leader does not say that.”",
+      "a": "No, now they know they can trust him",
+      "no": {
+       "Yes, for a leader has to look strong at all times": "perfect-hero",
+       "Yes, and he should now give up being captain": "all-bad"
+      }
+     },
+     {
+      "id": "joseph",
+      "show": "In 1877 Chief Joseph spoke for the Nez Perce when they had to give up. Many people thought that he alone had led the whole march. There had been several leaders.",
+      "a": "The others are left out",
+      "no": {
+       "It is not, for one name is easier to learn": "one-alone",
+       "It shows that he had told lies about himself": "all-bad"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "lead-something-small",
+   "can": "lead",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "set the table and clear it so that it is done in ten minutes"
+     },
+     {
+      "job": "plan a picnic on the living-room floor"
+     },
+     {
+      "job": "put one shelf in order"
+     },
+     {
+      "job": "get everybody ready to go out, with nothing forgotten"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "today your child leads, and you are in the group: {job}",
+   "ask": "before: your child asks each one: what can you do? what do you not like to do? | then says who does what, and takes a part itself that is no fun | halfway you say honestly: I do not know what to do now | afterward each one says: this helped me; this did not | your child says one thing that it would do another way | next time somebody else leads",
+   "watch": [
+    {
+     "see": "asks and then decides",
+     "means": "leads with the others",
+     "next": "ask: how did you choose who does what?"
+    },
+    {
+     "see": "gives orders from the chair",
+     "means": "thinks that is what leaders do",
+     "next": "say as yourself: I would like it better if you did it with me"
+    },
+    {
+     "see": "does it all alone",
+     "means": "wants it right",
+     "next": "ask: what could I have done?"
+    },
+    {
+     "see": "does not like to lead",
+     "means": "that is fine",
+     "next": "let your child be the one who asks each person how it went"
+    }
+   ],
+   "safety": "no job with the stove, blades, heavy things or a ladder"
+  },
+  {
+   "id": "names-under-the-name",
+   "can": "helpers",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "day": "the March on Washington, 1963, led by A. Philip Randolph: about 250,000 people come",
+      "ex": "bus drivers, cooks who made lunches, nurses, people who set up loudspeakers, those who gave a dollar"
+     },
+     {
+      "day": "water for Bell, Oklahoma, early 1980s, led by Wilma Mankiller: neighbors lay 16 miles of pipe",
+      "ex": "families who dug, engineers who drew the line, cooks, those who looked after the little ones"
+     },
+     {
+      "day": "the Salt March in India, 1930, led by Mahatma Gandhi: 240 miles on foot",
+      "ex": "villagers who gave food and a place to sleep, women who led on when others were in jail, people who mended shoes"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "read out: {day}",
+   "ask": "your child draws the leader small in the middle and then all who had to be there; at least eight | some: {ex} | ask: what would have gone wrong without each one? | choose one of them, give a made-up name, and write what this person tells at home that evening; mark it: made up | ask: who should be on the stamp? you two may differ",
+   "watch": [
+    {
+     "see": "finds people whom nobody sees",
+     "means": "looks behind the stage",
+     "next": "ask: how could we find a real name?"
+    },
+    {
+     "see": "finds only other famous people",
+     "means": "they are in the books",
+     "next": "ask: who carried it? who cooked?"
+    },
+    {
+     "see": "asks about the danger",
+     "means": "has heard that some were hurt",
+     "next": "say in one plain sentence what is true, and who helped"
+    }
+   ],
+   "safety": "told and drawn, not acted out"
+  }
+ ],
+ "left_out": {
+  "living politicians": "no praise and no blame; the page keeps Malala Yousafzai, who holds no office",
+  "the names of historical-figures-for-kids": "Tubman, Parks, Colvin, Maathai and others are there",
+  "acting out slavery, prison or a protest that was attacked": "not a game",
+  "how the leaders died": "left out on cards; books tell it"
+ },
+ "sources": [
+  "https://www.mnhs.org/usdakotawar/stories/history/aftermath/trials-hanging",
+  "https://www.nps.gov/people/abraham-lincoln.htm",
+  "https://en.wikipedia.org/wiki/Dakota_War_of_1862",
+  "https://www.nps.gov/people/frederick-douglass.htm",
+  "https://www.nps.gov/people/idabwells.htm",
+  "https://www.nps.gov/people/sojourner-truth.htm",
+  "https://www.nps.gov/people/susan-b-anthony.htm",
+  "https://en.wikipedia.org/wiki/Susan_B._Anthony",
+  "https://www.womenshistory.org/education-resources/biographies/wilma-mankiller",
+  "https://www.womenshistory.org/education-resources/biographies/fannie-lou-hamer",
+  "https://www.nps.gov/people/bayard-rustin.htm",
+  "https://www.nelsonmandela.org/biography",
+  "https://en.wikipedia.org/wiki/Salt_March",
+  "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+  "https://en.wikipedia.org/wiki/Liliʻuokalani",
+  "https://en.wikipedia.org/wiki/Chief_Joseph",
+  "https://en.wikipedia.org/wiki/Toussaint_Louverture",
+  "https://en.wikipedia.org/wiki/Malala_Yousafzai",
+  "https://en.wikipedia.org/wiki/Montgomery_bus_boycott",
+  "from memory, please check: King’s speech of August 28, 1963; Mandela’s people voted for the first time in 1994; Nez Perce call themselves Nimiipuu"
+ ],
+ "lines": {
+  "lead": "what is the leader doing here?",
+  "lead.l": "the leader finds out what others know, need or think before deciding",
+  "lead.w": "the leader takes a share of the work or the risk and does not only give orders",
+  "lead.m": "the leader says what went wrong and does not blame somebody else",
+  "ldr": "who was it?",
+  "ldr.why": "look for the word that fits only this person",
+  "ldr.m1": "in Bell, Oklahoma, neighbors laid 16 miles of pipe themselves; she was the first woman elected chief there",
+  "ldr.m2": "Anna Murray, a free woman, gave him money for the ticket to freedom",
+  "ldr.m3": "her name had been Isabella; she then spoke all over the country against slavery and for women",
+  "ldr.m4": "a mob wrecked her newspaper; in 1913 she was told to march at the back of a parade, and she did not",
+  "ldr.m5": "she was arrested and did not pay the fine; Elizabeth Cady Stanton worked with her for fifty years",
+  "ldr.m6": "about 240 miles, because Britain put a tax on salt in India; Sarojini Naidu led on when he was in jail",
+  "ldr.m7": "from 1994 to 1999; Walter Sisulu, Ahmed Kathrada and many others had been in prison with him",
+  "ldr.m8": "some wanted him hidden because he was gay; he saw to buses, water, toilets and loudspeakers",
+  "ldr.m9": "in 1962 she lost her home because she had tried to vote; in 1969 she founded a farm that people owned together",
+  "ldr.m10": "in 1893 a group of mostly American businessmen, helped by American marines, took her throne; Hawaiians still sing her Aloha ʻOe",
+  "ldr.m11": "soldiers were driving them from their land; other leaders went with him; he asked for the rest of his life to go home",
+  "ldr.m12": "he then made free people work on the big farms by force; Haiti became independent soon after his death",
+  "ldr.m13": "in 2014, together with Kailash Satyarthi of India",
+  "full.lincoln": "How do we tell about him?",
+  "full.lincoln.why": "Dakota people remember the 38 each December; Black Americans remember the end of slavery; both are true",
+  "full.anthony": "Which sentence is fair?",
+  "full.anthony.why": "she had also worked against slavery; Black women such as Ida B. Wells worked for the vote for all",
+  "full.gandhi": "What do we do with this?",
+  "full.gandhi.why": "people can change, and the wrong words were still said",
+  "full.march": "Who made the day?",
+  "full.march.why": "without a plan so many people could not even have found water",
+  "full.kid": "Who is leading?",
+  "full.kid.why": "being loud is not leading",
+  "full.office": "What is true?",
+  "full.office.why": "a title gives power; leading is what one does with it",
+  "full.hamer": "Why did people follow her?",
+  "full.hamer.why": "courage, songs and truth; no office was needed",
+  "full.bus": "What would have been missing without the others?",
+  "full.bus.why": "a leader without people who act is only somebody talking",
+  "full.wrong": "Is Tom right?",
+  "full.wrong.why": "who hides a mistake makes the next one worse",
+  "full.joseph": "Why is that important?",
+  "full.joseph.why": "Looking Glass, Toohoolhoolzote and others had led, too; Nez Perce people live in Idaho, Washington and Oregon today"
+ }
+}

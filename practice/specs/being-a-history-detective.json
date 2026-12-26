@@ -1,0 +1,596 @@
+{
+ "topic": "being-a-history-detective",
+ "understand": {
+  "see": "first say what is there, then what you think it means",
+  "ask": "good questions: who made it, when, where, for whom, why?",
+  "join": "one clue allows many stories; a second and third clue shut some of them out",
+  "date": "a coin with a year tells only: not before this year",
+  "other": "look for a clue that would prove you wrong",
+  "open": "say how sure you are; some cases stay open"
+ },
+ "can": {
+  "see": {
+   "claim": "recognize",
+   "does": "keeps apart what is seen, what is guessed and what is still open"
+  },
+  "join": {
+   "claim": "explain",
+   "does": "draws from clues what they allow, and no more"
+  },
+  "case": {
+   "claim": "produce",
+   "does": "makes clues that allow one story and shut out others"
+  },
+  "two": {
+   "claim": "transfer",
+   "does": "finds a second story for the same clues and a way to decide"
+  }
+ },
+ "errors": {
+  "guess-as-seen": {
+   "looks": "takes a guess for something that one can see",
+   "suggests": "the guess comes so fast that it feels like seeing",
+   "next": "ask: put your finger on it: where is it?"
+  },
+  "seen-as-guess": {
+   "looks": "takes something that one can see for a guess",
+   "suggests": "is careful with everything",
+   "next": "ask: could everybody here point to it?"
+  },
+  "question-as-answer": {
+   "looks": "mixes up a question that is still open with an answer",
+   "suggests": "may have looked at the topic only",
+   "next": "ask: do we know that already, or do we want to know it?"
+  },
+  "date-too-sharp": {
+   "looks": "takes the year on one thing for the year of all",
+   "suggests": "a number looks sure",
+   "next": "ask: could an old coin lie in a new box?"
+  },
+  "first-story-wins": {
+   "looks": "stays with the first story",
+   "suggests": "it fits, so it seems right",
+   "next": "ask: what other story fits, too?"
+  },
+  "says-too-much": {
+   "looks": "says more than the clues show",
+   "suggests": "likes a full story",
+   "next": "ask: which clue tells you that?"
+  },
+  "gives-up": {
+   "looks": "says that one can know nothing",
+   "suggests": "one answer is missing",
+   "next": "ask: what do we know for sure?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "see-it-guess-it-ask-it",
+   "can": "see",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "see",
+    "groups": {
+     "s": "one can see it or read it there",
+     "g": "somebody worked it out or guessed it",
+     "q": "it is still a question"
+    },
+    "items": [
+     {
+      "t": "The woman in the photo wears a hat.",
+      "g": "s",
+      "e": {
+       "g": "seen-as-guess",
+       "q": "question-as-answer"
+      }
+     },
+     {
+      "t": "The woman in the photo is rich.",
+      "g": "g",
+      "e": {
+       "s": "guess-as-seen",
+       "q": "question-as-answer"
+      }
+     },
+     {
+      "t": "Who stood behind the camera?",
+      "g": "q",
+      "e": {
+       "s": "question-as-answer",
+       "g": "question-as-answer"
+      }
+     },
+     {
+      "t": "On the back it says: May 1931.",
+      "g": "s",
+      "e": {
+       "g": "seen-as-guess",
+       "q": "question-as-answer"
+      }
+     },
+     {
+      "t": "She was sad on that day.",
+      "g": "g",
+      "e": {
+       "s": "guess-as-seen",
+       "q": "question-as-answer"
+      }
+     },
+     {
+      "t": "It is not clear who wrote this.",
+      "g": "q",
+      "e": {
+       "s": "question-as-answer",
+       "g": "question-as-answer"
+      }
+     },
+     {
+      "t": "Two of the seven boys have no shoes.",
+      "g": "s",
+      "e": {
+       "g": "seen-as-guess",
+       "q": "question-as-answer"
+      }
+     },
+     {
+      "t": "The boys are brothers.",
+      "g": "g",
+      "e": {
+       "s": "guess-as-seen",
+       "q": "question-as-answer"
+      }
+     },
+     {
+      "t": "Was the hat her own?",
+      "g": "q",
+      "e": {
+       "s": "question-as-answer",
+       "g": "question-as-answer"
+      }
+     },
+     {
+      "t": "The key is as long as a finger.",
+      "g": "s",
+      "e": {
+       "g": "seen-as-guess",
+       "q": "question-as-answer"
+      }
+     },
+     {
+      "t": "The key belonged to a church.",
+      "g": "g",
+      "e": {
+       "s": "guess-as-seen",
+       "q": "question-as-answer"
+      }
+     },
+     {
+      "t": "Nobody has found out what the key opens.",
+      "g": "q",
+      "e": {
+       "s": "question-as-answer",
+       "g": "question-as-answer"
+      }
+     },
+     {
+      "t": "The word flour is crossed out.",
+      "g": "s",
+      "e": {
+       "g": "seen-as-guess",
+       "q": "question-as-answer"
+      }
+     },
+     {
+      "t": "They had run out of flour.",
+      "g": "g",
+      "e": {
+       "s": "guess-as-seen",
+       "q": "question-as-answer"
+      }
+     },
+     {
+      "t": "Which year was the card made?",
+      "g": "q",
+      "e": {
+       "s": "question-as-answer",
+       "g": "question-as-answer"
+      }
+     },
+     {
+      "t": "One corner of the card is burned.",
+      "g": "s",
+      "e": {
+       "g": "seen-as-guess",
+       "q": "question-as-answer"
+      }
+     },
+     {
+      "t": "Somebody wanted to burn the card.",
+      "g": "g",
+      "e": {
+       "s": "guess-as-seen",
+       "q": "question-as-answer"
+      }
+     },
+     {
+      "t": "We still have to look up what this word means.",
+      "g": "q",
+      "e": {
+       "s": "question-as-answer",
+       "g": "question-as-answer"
+      }
+     },
+     {
+      "t": "There is a clock on the wall, and it says ten.",
+      "g": "s",
+      "e": {
+       "g": "seen-as-guess",
+       "q": "question-as-answer"
+      }
+     },
+     {
+      "t": "The photo was taken before noon.",
+      "g": "g",
+      "e": {
+       "s": "guess-as-seen",
+       "q": "question-as-answer"
+      }
+     },
+     {
+      "t": "Did Rosa ever write back?",
+      "g": "q",
+      "e": {
+       "s": "question-as-answer",
+       "g": "question-as-answer"
+      }
+     },
+     {
+      "t": "The spoon has four small dents.",
+      "g": "s",
+      "e": {
+       "g": "seen-as-guess",
+       "q": "question-as-answer"
+      }
+     },
+     {
+      "t": "A baby has bitten on the spoon.",
+      "g": "g",
+      "e": {
+       "s": "guess-as-seen",
+       "q": "question-as-answer"
+      }
+     },
+     {
+      "t": "How did the coin get into the wall?",
+      "g": "q",
+      "e": {
+       "s": "question-as-answer",
+       "g": "question-as-answer"
+      }
+     },
+     {
+      "t": "The letter begins with: Dear Rosa.",
+      "g": "s",
+      "e": {
+       "g": "seen-as-guess",
+       "q": "question-as-answer"
+      }
+     },
+     {
+      "t": "Rosa was his best friend.",
+      "g": "g",
+      "e": {
+       "s": "guess-as-seen",
+       "q": "question-as-answer"
+      }
+     },
+     {
+      "t": "It is unknown who the third boy is.",
+      "g": "q",
+      "e": {
+       "s": "question-as-answer",
+       "g": "question-as-answer"
+      }
+     },
+     {
+      "t": "A dog lies under the table.",
+      "g": "s",
+      "e": {
+       "g": "seen-as-guess",
+       "q": "question-as-answer"
+      }
+     },
+     {
+      "t": "The dog belongs to the cook.",
+      "g": "g",
+      "e": {
+       "s": "guess-as-seen",
+       "q": "question-as-answer"
+      }
+     },
+     {
+      "t": "What was in the box before?",
+      "g": "q",
+      "e": {
+       "s": "question-as-answer",
+       "g": "question-as-answer"
+      }
+     },
+     {
+      "t": "The coin shows a ship.",
+      "g": "s",
+      "e": {
+       "g": "seen-as-guess",
+       "q": "question-as-answer"
+      }
+     },
+     {
+      "t": "A sailor carried this coin for luck.",
+      "g": "g",
+      "e": {
+       "s": "guess-as-seen",
+       "q": "question-as-answer"
+      }
+     },
+     {
+      "t": "Is there a second photo of that day?",
+      "g": "q",
+      "e": {
+       "s": "question-as-answer",
+       "g": "question-as-answer"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "what-do-the-clues-allow",
+   "can": "join",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "case",
+    "items": [
+     {
+      "id": "coin",
+      "show": "Behind a wall in an old house workers find a tin box. In it lies a coin from 1923.",
+      "a": "In that year or a later one",
+      "no": {
+       "In 1923, for that is what the coin says": "date-too-sharp",
+       "Before 1923": "date-too-sharp"
+      }
+     },
+     {
+      "id": "three",
+      "show": "In a box lie a coin from 1923, a bus ticket from 1931 and a photo without a date.",
+      "a": "1931",
+      "no": {
+       "1923": "date-too-sharp",
+       "One cannot say anything": "gives-up"
+      }
+     },
+     {
+      "id": "farm",
+      "show": "A box holds a letter about a farm in Ohio, a seed bag and a photo of a woman.",
+      "a": "The things may have to do with a farm in Ohio",
+      "no": {
+       "The woman in the photo was a farmer in Ohio for her whole life": "says-too-much",
+       "Nothing at all": "gives-up"
+      }
+     },
+     {
+      "id": "shoes",
+      "show": "A school photo of 1910 shows many children without shoes. Kim says: “They were all poor.” Raj finds out: it was taken on a hot day in June.",
+      "a": "There are two stories that fit",
+      "no": {
+       "Kim is right, for she said it first": "first-story-wins",
+       "Raj is right, and no one there was poor": "first-story-wins"
+      }
+     },
+     {
+      "id": "same",
+      "show": "Two notes are signed with the letter M. One is in blue ink with round letters, the other in pencil with sharp ones.",
+      "a": "We cannot tell yet",
+      "no": {
+       "Yes, for both have the letter M at the end": "first-story-wins",
+       "No, for one person has only one pen": "says-too-much"
+      }
+     },
+     {
+      "id": "against",
+      "show": "Ana thinks: this building was a school. She has found a bell and a long bench.",
+      "a": "an old sign that says: fire station",
+      "no": {
+       "a second bench of the same length in the next room": "first-story-wins",
+       "some chalk in a drawer": "first-story-wins"
+      }
+     },
+     {
+      "id": "map",
+      "show": "An old map shows a pond in the park. On a photo of 1960 there is a playground in that spot.",
+      "a": "Some time between the two the pond went away",
+      "no": {
+       "The map is wrong, for there is no pond": "first-story-wins",
+       "Somebody fell into the pond, and so it was filled up in a hurry": "says-too-much"
+      }
+     },
+     {
+      "id": "diary",
+      "show": "In a diary from 1944 a page has been torn out.",
+      "a": "One page is missing",
+      "no": {
+       "She had a secret and did not want anybody to know": "says-too-much",
+       "It is worthless": "gives-up"
+      }
+     },
+     {
+      "id": "two",
+      "show": "Two good books tell the end of a strike in two ways. Both used real letters.",
+      "a": "They had different letters, or read them in another way",
+      "no": {
+       "One of the two writers must be lying, for only one book can be right": "first-story-wins",
+       "Letters are never true": "gives-up"
+      }
+     },
+     {
+      "id": "done",
+      "show": "After weeks Leo knows who is in the photo and where it was taken. He cannot find out who took it.",
+      "a": "what he knows, and what is open",
+      "no": {
+       "a name that sounds right for the time": "says-too-much",
+       "nothing, for the case is not solved": "gives-up"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "build-a-case",
+   "can": "case",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a woman who drove a mail truck in 1935",
+      "trap": "one clue that points to a pilot"
+     },
+     {
+      "who": "a boy who sold newspapers in 1912",
+      "trap": "one clue that points to a rich family"
+     },
+     {
+      "who": "a cook on a river boat in 1880",
+      "trap": "one clue that points to a farm"
+     },
+     {
+      "who": "two sisters who had a music shop in 1955",
+      "trap": "one clue that points to a school"
+     }
+    ]
+   },
+   "materials": "paper, pencils, an envelope",
+   "setup": "one of you makes the case, the other solves it | the secret person, made up: {who} | and {trap}",
+   "ask": "the maker writes or draws five clues on slips: a list, a ticket, a piece of a letter, a drawing of a thing, a map with a cross; nobody is named | at least two clues must help with the year | the solver lays them out and says for each: I see ...; it may mean ... | then tells a story and says how sure: very, fairly, hardly | the maker tells what was so | talk: which clue misled? which one was missing? | swap",
+   "watch": [
+    {
+     "see": "says what is there before saying what it means",
+     "means": "keeps the two apart",
+     "next": "ask: which clue could prove you wrong?"
+    },
+    {
+     "see": "has the story after the first clue",
+     "means": "quick and full of ideas",
+     "next": "say: find a second story that fits this clue"
+    },
+    {
+     "see": "makes a clue that gives it all away",
+     "means": "wants to be understood",
+     "next": "ask: how could it say half as much?"
+    }
+   ],
+   "safety": "made-up things on paper; no real letters of others; nobody digs or goes through old boxes alone"
+  },
+  {
+   "id": "one-photo-two-stories",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "first": "a photo: a man stands in a doorway with a suitcase",
+      "idea": "he is leaving; he has just come home; he sells what is in the suitcase"
+     },
+     {
+      "first": "a photo: a long table with thirty plates and nobody there",
+      "idea": "before a wedding; after a meal; a room to rent"
+     },
+     {
+      "first": "a photo: a street under water, and a woman in a boat who laughs",
+      "idea": "a flood that is over soon; a town with canals; a boat race"
+     },
+     {
+      "first": "a photo: a class outside under a tree",
+      "idea": "it is hot; the school has burned down; it is the last day"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "read it out: {first}",
+   "ask": "your child draws it as heard, and adds nothing | you look: what did we draw that was not said? | then each of you tells one story that fits | find a third; some: {idea} | for each: which clue would we have to find to believe it? where could one look: a newspaper, a map, the back of the photo? | ask: which story do you like best? which one is most likely? is that the same one?",
+   "watch": [
+    {
+     "see": "has a story and a way to test it",
+     "means": "thinks like a detective",
+     "next": "ask: and if you do not find it?"
+    },
+    {
+     "see": "will not let go of the first story",
+     "means": "it is a good one",
+     "next": "say: keep it, and lay another one beside it"
+    },
+    {
+     "see": "asks for the right answer",
+     "means": "most tasks have one",
+     "next": "say: nobody knows; that is how it is with many photos"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "kinds of traces": "how-we-know-about-the-past",
+  "from then or made later": "primary-sources-photos-letters-artifacts",
+  "an attic, real old boxes, digging": "old paint, blades, dust; what lies in the ground stays there",
+  "real strangers’ letters": "private"
+ },
+ "sources": [
+  "https://www.history.org.uk/primary/resource/9424/what-confuses-primary-pupils-in-history-part-2 (opened: the public part only)",
+  "https://www.nps.gov/teachers/classrooms/primary-and-secondary-sources-in-archeology.htm (from the finished twin, not opened again)",
+  "plain reasoning; all cases are made up"
+ ],
+ "lines": {
+  "see": "about old photos and things. what kind of sentence is it?",
+  "see.s": "everybody who looks can point to it",
+  "see.g": "it may be right, but it is not there to point to",
+  "see.q": "it says what we do not know yet",
+  "case.coin": "When was the box put there?",
+  "case.coin.why": "a coin can be used for many years; it only shuts out all the years before 1923",
+  "case.three": "What is the earliest year in which the box can have been closed?",
+  "case.three.why": "the latest thing counts: the ticket was not there before 1931",
+  "case.farm": "What can we say?",
+  "case.farm.why": "perhaps she is the writer’s sister in New York; the photo does not say so",
+  "case.shoes": "What now?",
+  "case.shoes.why": "look for a photo of the same class in winter: that clue could decide it",
+  "case.same": "Were they written by one person?",
+  "case.same.why": "one needs more pages by each hand; a name that begins with M is common",
+  "case.against": "Which find would speak against her?",
+  "case.against.why": "a good detective also looks for what would prove her wrong; a fire station has a bell and a bench, too",
+  "case.map": "What follows?",
+  "case.map.why": "the date on the map would tell when to begin the search",
+  "case.diary": "What can we say for sure?",
+  "case.diary.why": "perhaps she needed paper for a list; the gap is a clue, but we cannot read it",
+  "case.two": "How can that be?",
+  "case.two.why": "ask both: which clues did you use? then one can judge which is the better story",
+  "case.done": "What does he write?",
+  "case.done.why": "the next detective will be glad to know where to go on"
+ }
+}

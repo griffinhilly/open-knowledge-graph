@@ -24,48 +24,58 @@ status: draft
 # Environments and Communities
 
 ## Core Idea
-The natural environment — the land, water, weather, and resources in an area — shapes how communities develop. People who live near the ocean build and work differently from people who live in the desert or in the mountains. Every community adapts to its environment by using available resources, building suitable shelters, and developing ways of life that fit the local landscape and climate.
+Land, water and weather give people things to use, and they make other things hard. People find answers, such as thick walls, steep roofs and canals. In one place there can be many ways to live. People also change the land, and they trade for what they do not have. People live in nearly every kind of place on Earth.
 
 ## How It's Best Learned
-Show photographs of communities in different environments (desert, coast, mountains, plains, forests) and have children compare how houses, clothing, and jobs differ. Create a class chart matching environments to the resources and challenges they present. Watch short videos about daily life in different environments. Build model communities for different environments using craft materials.
+1. Choose one place: a bay, a dry plain or a high valley.
+2. Write what it gives and what is hard there.
+3. For each hard thing, find two answers.
+4. Look in a library book for a real place of that kind. What do the homes there look like today?
+5. Look for one thing there that you did not expect.
+6. Ask: What comes from elsewhere?
+7. Now do the same for the place where you live. Use only what is outside the window.
+
+If you are stuck, begin with water. Where does it come from, and where does it go?
 
 ## Common Misconceptions
-- Children may think people choose where to live based only on preference, not realizing that environment affects jobs, housing, and daily life.
-- Some children believe only one type of community can exist in a given environment.
-- Children may think environments with harsh conditions (deserts, cold mountains) have no communities at all.
+- You may think: the land decides how people live. On one bay there can be fishers and people who write software.
+- You may think: people in the north live in snow houses. Inuit live in houses today.
+- You may think: nobody lives in deserts or high mountains. Millions of people do.
+- You may think: there is one right house for each climate. A steep roof lets snow slide off, and a strong flat one carries it.
+- You may think: only nature changes people. People dam rivers and drain lakes.
 
 ## Questions
 
 ```yaml
-- question: "How does the environment affect a community?"
+- question: "On one bay lie two towns. One lives from fishing, the other from making software. What does this show?"
   type: multiple-choice
   options:
-    - "The environment has no effect on communities"
-    - "The land, water, weather, and resources shape how people live, work, and build"
-    - "Only the weather matters"
-    - "The environment only affects what people eat"
-  answer: 1
-  explanation: "The environment shapes almost every aspect of community life. It affects what kind of homes people build, what jobs are available, what food they eat, what clothes they wear, and what activities they do. A coastal community looks and functions very differently from a mountain community."
+    - "By the sea everybody has to fish."
+    - "One of the towns is in the wrong place."
+    - "One place allows different ways to live."
+    - "The sea has no effect on the two towns at all."
+  answer: 2
+  explanation: "The land offers something. People choose what to do with it, and they also trade."
 
 - question: "People live in many different environments, including deserts and mountains."
   type: true-false
   answer: true
   explanation: "People are incredibly adaptable and have built communities in almost every type of environment on Earth — from hot deserts to cold mountains, from tropical islands to frozen tundra. In each place, people have found ways to use local resources and adapt to local conditions."
 
-- question: "Give an example of how people adapt to their environment."
+- question: "Name one thing that is hard in a dry, a cold or a wet place, and two answers that people have found."
   type: short-answer
-  answer: "People in very hot desert environments build houses with thick walls to keep the inside cool. People near the coast often work as fishers and build their homes to withstand strong ocean winds. People in cold, snowy mountains wear warm clothing and build steep roofs so snow slides off."
-  explanation: "A good answer gives a specific example of how people change their homes, jobs, clothing, or daily habits to fit their environment. The key idea is that humans adapt their way of life to match the conditions around them."
+  answer: "In snowy places a roof has to deal with much snow. One can build it steep, so that the snow slides off, or so strong that it carries the snow."
+  explanation: "A good answer names the trouble first and has two answers that work in different ways."
 
-- question: "Which environment would most likely have a community built around fishing?"
+- question: "Which of these did people do about a trouble that nature makes?"
   type: multiple-choice
   options:
-    - "A desert far from water"
-    - "A community along an ocean coast"
-    - "A mountain peak"
-    - "A flat prairie"
-  answer: 1
-  explanation: "A community along an ocean coast would most likely have fishing as an important part of life. The ocean provides fish and seafood, and coastal communities have historically depended on the sea for food and trade. Deserts, mountaintops, and prairies are far from large bodies of water."
+    - "Fish swim close to the shore."
+    - "The river floods the fields in spring."
+    - "Black soil lies in the valley."
+    - "The houses stand on posts."
+  answer: 3
+  explanation: "The flood is the trouble, and the posts are an answer. Fish and soil are things that the place gives."
 
 - question: "No one lives in harsh environments like deserts or very cold places."
   type: true-false
@@ -77,8 +87,10 @@ Show photographs of communities in different environments (desert, coast, mounta
 
 Look outside your window. What do you see? Maybe flat land with trees, or rolling hills, or a city skyline, or the ocean in the distance. Whatever you see is part of your **environment** — the natural world around you, including the land, water, weather, plants, and animals. And here is an important idea: your environment has a huge influence on how your community works.
 
-Think about a community built along the **ocean coast**. The people there might earn their living by **fishing** or running boat tours. They build houses that can handle salty air and strong storms. They eat a lot of seafood. Their children grow up swimming and learning about the tides. Now think about a community in the **desert**. There is very little rain, so water is precious. People might grow crops using special **irrigation** methods. Houses have thick walls to stay cool in extreme heat. The food, jobs, and daily routines are completely different from the coast.
+Think of a town by the **sea**. Some people there fish, some run a harbor and some work in an office. Storms and salty air are hard on the houses. Now think of a town in a **dry land**, where water is scarce. Some fields get it through canals. Thick walls or cooling machines keep rooms cool. Many people work in shops, schools and offices, as elsewhere. The land offers some things and makes others hard. What people do with it differs from town to town.
 
-The same is true for **mountain** communities, **forest** communities, **river valley** communities, and **plains** communities. Each environment offers different **resources** (things people can use, like water, wood, fertile soil, or fish) and different **challenges** (things people have to deal with, like extreme heat, heavy snow, flooding, or dry spells). The way a community develops depends heavily on what its environment provides and what difficulties it presents.
+The same is true for **mountain** communities, **forest** communities, **river valley** communities, and **plains** communities. Each environment offers different **resources** (things people can use, like water, wood, fertile soil, or fish) and different **challenges** (things people have to deal with, like extreme heat, heavy snow, flooding, or dry spells). What the land offers and makes hard counts for much in how a community develops. What people know, can pay for and decide counts, too.
+
+Homes answer the land, too. In **Iceland**, with cold wind and few trees, people put thick grass turf on their houses for about a thousand years. Where a herd needs new grass, as in **Mongolia**, a felt tent can come along. With rain and huge trees on the Northwest coast, peoples such as the **Makah** built plank halls for many families. On a hunting trip over the ice, with no wood or stone around, **Inuit** built domes of snow blocks. Some **Sama-Bajau** families follow the fishing ground in a boat with a roof. Today most people in Iceland live in concrete houses, Makah and Inuit people live in modern homes, and most Sama-Bajau families have moved into houses.
 
 The really amazing thing is that humans have figured out how to live in almost every environment on Earth. From the frozen Arctic to the scorching Sahara Desert, from tiny tropical islands to high mountain valleys — people have built communities and found ways to thrive. They adapt their **homes** to local conditions, find **food sources** that work with the local climate, and develop **traditions and skills** suited to their surroundings. Understanding how environments shape communities helps you appreciate both the diversity of human life and the creativity people show when adapting to the world around them.

@@ -24,45 +24,55 @@ status: draft
 People are different from each other in many ways — appearance, language, culture, religion, abilities, and family background. Respecting differences means treating everyone with kindness and fairness, even when they are not like you. A community is stronger and more interesting when it includes many kinds of people and everyone feels welcome.
 
 ## How It's Best Learned
-Read books featuring characters from diverse backgrounds and discuss what makes each character special. Play "same and different" games where children find things they share with a partner and things that make them unique. Practice responding to differences with curiosity instead of judgment. Discuss real scenarios about inclusion and exclusion, and role-play kind responses.
+1. Think of a place that you know well: the library, the pool or the bus.
+2. Ask: Who might have trouble here, getting in, understanding or coming at that time?
+3. Say what is in the way: the step, not the wheelchair.
+4. Think up one change.
+5. Ask: Whom else would it help?
+6. With people you meet, ask before you help, and speak to the person.
+7. If you think otherwise, say so in a friendly way.
+
+If you are stuck, ask: What would I need if I came here for the first time and did not know the language?
 
 ## Common Misconceptions
-- Children may think that being different means being wrong or weird.
-- Some children believe respecting differences means you have to agree with everyone or like everything.
-- Children may think that people who look different from them cannot be their friends.
+- You may think: the trouble is that somebody uses a wheelchair. Take away the step, and the trouble is gone.
+- You may think: fair is the same for all. A book with small letters is no use to somebody who cannot see them.
+- You may think: respect means agreeing. You can think otherwise and be fair and kind.
+- You may think: I know what would help. Ask first.
+- You may think: people who look or talk in another way cannot be my friends. Try a game together and see.
 
 ## Questions
 
 ```yaml
-- question: "What does it mean to respect differences?"
+- question: "Noor uses a wheelchair. A shop has two steps and no ramp. What keeps Noor out?"
   type: multiple-choice
   options:
-    - "Pretending everyone is exactly the same"
-    - "Only being friends with people who are like you"
-    - "Treating everyone with kindness and fairness, even when they are different from you"
-    - "Ignoring people who are different"
-  answer: 2
-  explanation: "Respecting differences means treating everyone with kindness and fairness, regardless of how they look, where they come from, or what they believe. It does not mean pretending differences do not exist — it means valuing people even when they are not like you."
+    - "the wheelchair she sits in"
+    - "the steps"
+    - "the other guests in the shop"
+    - "the color of the door"
+  answer: 1
+  explanation: "With a ramp Noor would roll in like any other guest. The trouble lies in the place, and places can be changed."
 
 - question: "A community is weaker when it includes many different kinds of people."
   type: true-false
   answer: false
   explanation: "A community is actually stronger when it includes many different kinds of people. Different people bring different ideas, skills, and perspectives. This diversity helps a community solve problems in creative ways and makes it a more interesting place to live."
 
-- question: "Describe a time when someone who was different from you taught you something new."
+- question: "Think of a place such as a library or a pool. What could shut somebody out there, and what could be changed?"
   type: short-answer
-  answer: "A friend from another country might have taught you a word in their language or shown you a food you had never tried. A classmate who is very good at art might have shown you a new drawing technique. Someone who uses a wheelchair might have taught you about accessibility."
-  explanation: "A good answer gives a specific example of learning from someone who is different and shows appreciation for what that person shared. The key idea is that differences can be a source of learning and growth."
+  answer: "The sign at the pool is in one language and small letters. Somebody may not be able to read it. One could add pictures and bigger letters."
+  explanation: "A good answer finds the trouble in the place, not in the person, and has a change that one can make."
 
-- question: "If a new student joins your class and speaks a different language, what is the best thing to do?"
+- question: "A blind woman stands at the edge of the street. You would like to help. What do you do?"
   type: multiple-choice
   options:
-    - "Avoid them because you cannot understand each other"
-    - "Make fun of how they talk"
-    - "Be friendly and try to include them, maybe learning a few words in their language"
-    - "Pretend they are not there"
+    - "take her arm and pull her across the street"
+    - "say to others how sad that is"
+    - "ask: May I help you?"
+    - "shout: Stop!"
   answer: 2
-  explanation: "The best response is to be friendly, welcoming, and try to include the new student. You could smile, use gestures, learn a few words in their language, or invite them to join your activity. Everyone deserves to feel welcome, especially when they are in a new place."
+  explanation: "Perhaps she is only waiting for somebody. If she says yes, ask how. If she says no, that is fine, too."
 
 - question: "Respecting someone's differences means you have to agree with everything they believe."
   type: true-false
@@ -72,10 +82,10 @@ Read books featuring characters from diverse backgrounds and discuss what makes 
 
 ## Explainer
 
-Look around your classroom, your neighborhood, or your family. You will see people who are different from each other in all kinds of ways. Some people have light skin and some have dark skin. Some speak English at home and some speak Spanish, Arabic, Mandarin, or other languages. Some families celebrate Christmas, some celebrate Eid, some celebrate Diwali, and some do not celebrate any religious holidays. Some people can see and hear perfectly, and some use glasses, hearing aids, or wheelchairs. **Differences are everywhere**, and they are a completely normal part of life.
+People differ in the color of their skin, in the language they speak at home, in what they believe and which days they keep, and in how they see, hear and move. There is no normal one and no odd one. Some differences can be seen, and some cannot. Nobody has to explain why he or she is that way.
 
 **Respecting differences** means treating every person with **kindness and fairness**, no matter how different they are from you. It does not mean you have to be the same as everyone else, and it does not mean you have to agree with everyone. It means you recognize that every person has value and deserves to be treated well. When someone looks, speaks, or lives differently from you, the respectful response is **curiosity**, not judgment. Ask questions politely, listen to the answers, and keep an open mind.
 
-Think about what makes a garden beautiful. Is it a garden where every flower is exactly the same color? Or is it a garden with red, yellow, purple, white, and orange flowers all growing together? Most people would say the garden with variety is more beautiful. **Communities work the same way.** When a community includes people from different backgrounds, cultures, and abilities, it becomes richer and more creative. Different people bring different ideas, skills, and experiences to the table, and that helps the whole community thrive.
+Sometimes nobody means any harm, and still somebody is left out. A shop has two steps, and a person in a wheelchair cannot get in. A sign is in one language only. A meeting is at an hour when some work or pray. Then **the trouble lies in the place** and not in the person, and a place can be changed with a ramp, a second language or another hour. Curbs were cut down for wheelchairs, and now strollers and suitcases roll over them, too. Ask people what they need, and do not guess.
 
 Of course, respecting differences is not always easy. Sometimes you might meet someone whose customs or beliefs seem strange to you. When that happens, remember: your customs might seem strange to them too. Instead of thinking "that is weird," try thinking "that is interesting — I wonder why they do it that way." That small shift from judgment to curiosity is the heart of respect. You do not have to understand everything about someone to treat them well. You just have to remember that they are a person who deserves kindness, just like you.

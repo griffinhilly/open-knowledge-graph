@@ -21,58 +21,64 @@ status: draft
 Deserts are dry areas that receive very little rain. Despite harsh conditions, people have built thriving communities in deserts around the world for thousands of years. Desert communities adapt by conserving water, building homes that stay cool, and making use of the resources the land provides. From the Sahara in Africa to the American Southwest, desert communities show how creative and resourceful people can be.
 
 ## How It's Best Learned
-Show photographs and short videos of desert communities around the world (Sahara, Sonoran, Arabian). Compare desert homes to homes in the children's own community. Experiment with how different materials (dark vs light colors, thick vs thin walls) react to heat. Draw or build a model desert community and explain the design choices. Read stories from desert cultures.
+1. Write down what you think a desert is like.
+2. With a grown-up, look at four photos: the Sahara, the Gobi, Phoenix and Antarctica. What is the same in all of them? Hardly any rain or snow falls.
+3. Choose one and find out: Where does the water come from?
+4. How do people use less of it?
+5. How do they stay cool, or warm?
+6. What does a child there do on a school day? Look for something you did not expect.
+7. Change your first list.
+
+If you are stuck, follow one cup of water from its spring to the drain.
+
+Do your tests indoors, not out in the heat.
 
 ## Common Misconceptions
-- Children may think deserts are empty places where nobody lives.
-- Some children believe deserts are always hot, not knowing that some deserts are cold (like the Gobi Desert) and desert nights can be very cold.
-- Children may think desert communities have no water at all, rather than understanding they have found clever ways to find and conserve water.
+- You may think: deserts are hot. The Gobi can be 40 degrees below zero.
+- You may think: a desert is sand. Only about one fifth of them is, and most is rock, stones or ice.
+- You may think: nobody lives there. Phoenix and Cairo are big cities in the desert.
+- You may think: desert people live in tents. Some do, and most live in houses, in villages and cities.
+- You may think: there is no water. There is a little, often deep down, and it has to be shared.
 
 ## Questions
 
 ```yaml
-- question: "How do people in desert communities deal with the lack of water?"
+- question: "In Iran people dug long tunnels from the hills to their fields. What were they for?"
   type: multiple-choice
-  options:
-    - "They do not need water in the desert"
-    - "They find underground water sources, collect rainwater, and use irrigation systems"
-    - "They only drink from rivers that are always nearby"
-    - "They wait for it to rain every day"
+  options: ["to hide in when enemies came to the town", "to bring water", "to dig for gold", "to travel in the shade"]
   answer: 1
-  explanation: "Desert communities have developed many clever ways to get water. They dig wells to reach underground water, build systems to collect the little rain that falls, and create irrigation channels to bring water from distant sources to their crops. Water conservation is central to desert life."
+  explanation: "The tunnels are called qanats. The water runs down inside them by itself and does not dry up in the sun. Some are still used today."
 
-- question: "Deserts are always extremely hot."
+- question: "Deserts are always very hot."
   type: true-false
   answer: false
-  explanation: "Not all deserts are hot. The Gobi Desert in Asia and parts of Antarctica are cold deserts. Even hot deserts can get very cold at night because dry air does not hold heat well. A desert is defined by how little rain it gets, not by how hot it is."
+  explanation: "The Gobi in Asia is icy cold in winter, and nearly all of Antarctica is a desert, too. Hot deserts can get cold at night, because dry air under a clear sky lets the heat go. A desert is a place with hardly any rain or snow."
 
-- question: "Describe one way that desert homes are designed differently from homes in rainy areas."
+- question: "Name one thing in a hot desert town that keeps people cool. How does it work?"
   type: short-answer
-  answer: "Desert homes often have thick walls made of adobe or mud brick, which keeps the inside cool during hot days and warm at night. They may have small windows to keep out heat and sand. Roofs are usually flat because there is little rain or snow to worry about."
-  explanation: "A good answer describes a specific building feature (thick walls, light colors, small windows, flat roofs) and explains how it helps people live comfortably in a hot, dry environment."
+  answer: "A house with thick walls of mud brick. The heat needs many hours to get through, so it stays cool inside during the day."
+  explanation: "A good answer names one thing, such as thick walls, small windows, narrow streets or rooms in the ground, and says how it keeps the heat out."
 
-- question: "What defines a desert?"
+- question: "What makes a place a desert?"
   type: multiple-choice
-  options:
-    - "A place with lots of sand dunes"
-    - "A place that is always over 100 degrees"
-    - "A dry area that receives very little rainfall"
-    - "A place with no plants or animals"
+  options: ["It has high dunes of sand.", "It is over 100 degrees there on most days of the year.", "Hardly any rain or snow falls.", "No plants or animals live there."]
   answer: 2
-  explanation: "A desert is defined by how little rain it receives — typically less than 10 inches per year. While many people picture sand dunes, deserts can also be rocky, icy, or covered in scrub plants. And while deserts can be very hot, some are actually cold."
+  explanation: "Most deserts get less than about 10 inches of rain a year. They can be sandy, stony or icy, hot or cold, and many plants and animals live in them."
 
-- question: "People have lived in desert communities for thousands of years."
+- question: "People have lived in deserts for thousands of years."
   type: true-false
   answer: true
-  explanation: "Humans have built communities in deserts for thousands of years. Ancient civilizations thrived in desert regions — like the Egyptians along the Nile in the Sahara, the Pueblo peoples in the American Southwest, and the Nabataeans who built the city of Petra in the Arabian Desert. Desert communities have long, rich histories."
+  explanation: "Egyptians built cities along the Nile, and in Arizona ancestors of the O’odham dug long canals by hand. Hopi, O’odham, Tuareg and many other peoples live in deserts today."
 ```
 
 ## Explainer
 
 When you picture a desert, you might imagine miles and miles of sand with nothing around. But **deserts are home to millions of people** who have figured out how to live and thrive in one of Earth's most challenging environments. A desert is any area that gets very little **rainfall** — usually less than 10 inches per year. That is much less than most places, which means **water** is the most precious resource in any desert community.
 
-Desert communities have developed amazing ways to **find and conserve water**. Some dig deep **wells** to reach water that exists underground. Others build channels and ditches to carry water from rivers or springs to their farms — a system called **irrigation**. In some desert cultures, people collect **dew** or the small amounts of rain that fall using specially designed surfaces. Every drop counts, and wasting water is something desert communities simply cannot afford.
+People in deserts get water from rivers, from deep **wells** and through canals. In Iran they also get it through long tunnels from the hills, called **qanats**. In Morocco, nets on a hill catch drops from the fog. People also **save water**. They let drops fall right at the roots, grow plants that need little, and clean water to use it again. Water has to be shared, because what one village takes is missing for the next.
 
-**Homes** in the desert look different from homes in wetter places. Many desert homes are built with thick walls made of **adobe** (a mixture of mud and straw that dries hard in the sun). These thick walls keep the inside cool during the blazing hot day and warm during the surprisingly cold night. Walls and roofs are often painted **light colors** to reflect sunlight. Windows are sometimes small to keep out heat and blowing sand. Roofs tend to be **flat** because there is no heavy rain or snow to worry about.
+Where days are hot, **homes** keep the heat out. Thick walls of mud brick, called **adobe**, warm up so slowly that the rooms stay cool until evening. Small windows, white paint, narrow shady streets and rooms dug into the rock help, too. Many roofs are **flat**, for it seldom rains. When it does, it can pour. Many people today live in houses with cooling machines, and these need much power.
 
-The **Sahara Desert** in Africa, the **Arabian Desert** in the Middle East, the **Sonoran Desert** in the American Southwest, and the **Gobi Desert** in Asia all have communities that have adapted to desert life in their own ways. Some are farming communities that grow dates, olives, or other crops suited to dry conditions. Some are trading communities that connect distant places across vast stretches of sand. And some are modern cities — like Phoenix, Arizona, or Dubai in the United Arab Emirates — that use technology to bring water and comfort to the desert. Desert communities prove that with creativity and determination, people can make a home almost anywhere.
+People live in many deserts, and in many ways. In the **Gobi Desert** in Asia, some families move with their animals and live in round felt tents, and others live in towns. **Tuareg** people live in the **Sahara** in Africa. Some keep animals or farm, and many work in towns. In Arizona, ancestors of the **O’odham** dug hundreds of miles of canals by hand. **Phoenix** grew up in the same place, and O’odham people live there today. The city gets part of its water through a canal of over 300 miles. Big cities need much water, and a river has only so much, so they have to share and save.
+
+In **Coober Pedy** in Australia, miners dig for opals and live in rooms under the ground, where it stays mild all year. In **Las Vegas**, water from sinks goes back to the lake, and new houses may not have lawns.

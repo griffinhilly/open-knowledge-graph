@@ -1,0 +1,124 @@
+{
+ "title": "Volunteering and helping",
+ "intro": "Your child is learning that volunteering is help by choice and without pay, and that good help is asked for, safe and kept up.",
+ "errors": {
+  "pay-overlooked": {
+   "means": "The work helps people, so it may look like volunteering.",
+   "next": "Ask, \"Does this person get money for it?\""
+  },
+  "must-overlooked": {
+   "means": "No money is named, so your child may miss that somebody has to do it.",
+   "next": "Ask, \"Could this person say no?\""
+  },
+  "free-will-overlooked": {
+   "means": "It looks like work.",
+   "next": "Ask, \"Who told this person to do it? Is there pay?\""
+  },
+  "helps-without-asking": {
+   "means": "Your child means well.",
+   "next": "Ask, \"Do we know that this is needed?\""
+  },
+  "bigger-is-better": {
+   "means": "Big deeds are in the news, so your child may think only big help counts.",
+   "next": "Ask, \"What would be missing without the small one?\""
+  },
+  "unsafe-help": {
+   "means": "Your child wants to do something real.",
+   "next": "Say, \"Ask a grown-up which job is right for you.\""
+  },
+  "for-the-thanks": {
+   "means": "Being thanked is nice.",
+   "next": "Ask, \"And if nobody saw it?\""
+  }
+ },
+ "tasks": {
+  "choice-pay-or-duty": {
+   "title": "Choice, pay or duty",
+   "about": "This checks whether your child can tell volunteering from paid work and from duty."
+  },
+  "help-that-helps": {
+   "title": "Help that helps",
+   "about": "This checks whether your child can choose help that is wanted, safe and kept up."
+  },
+  "helping-plan": {
+   "title": "A helping plan",
+   "materials": "Paper and a pencil.",
+   "setup": "The idea is {idea}. A grown-up from home is there the whole time. You make the call or write, not your child alone.",
+   "say": "First your child writes three questions. Then ask this: \"{ask}\" After the answer, ask, \"Does our idea still fit?\" Change it if not. Your child plans what, with whom, on which day, how long and what you need, so small that it is surely done. Do it together, or leave it at the plan. Ask, \"What was needed, and what was not? Would we do it again? How was it for the others? How could we know?\"",
+   "watch": [
+    {
+     "see": "Changes the plan after the answer.",
+     "means": "Your child helps those who need it, not only themselves.",
+     "next": "Say, \"That is the hard part, and you did it.\""
+    },
+    {
+     "see": "Plans something huge.",
+     "means": "Your child wants to do a lot.",
+     "next": "Ask, \"Which part of it could be done by Saturday?\""
+    },
+    {
+     "see": "Is sad that nobody wants the idea.",
+     "means": "Your child has put heart in it.",
+     "next": "Say, \"A no saves work.\" Ask, \"What do they need?\""
+    }
+   ],
+   "safety": "A grown-up from home is there the whole time. No visits to people you do not know. No names, addresses or photos on cards. Litter, glass and needles are for grown-ups only.",
+   "values": {
+    "the home: do you take cards? what should be in them, and what not?": "Do you, at the home, take cards? What should be in them, and what not?",
+    "the library: do you need books? which ones?": "Does the library need books? Which ones?",
+    "the teacher who looks after it: what may be planted, and where?": "You look after the garden. What may be planted, and where?",
+    "the food bank: what do you need this month?": "What does the food bank need this month?"
+   }
+  },
+  "offer-and-answer": {
+   "title": "Offer and answer",
+   "materials": "Nothing but the two of you.",
+   "setup": "This is a game at home. You play {who}.",
+   "say": "First round: your child offers help in one sentence. Say, \"Yes, please.\" Your child asks, \"How?\" Second round: you say, \"{no}\" Your child answers in a friendly way and lets it be. Third round: swap. Ask, \"Which felt better: May I help? or Let me do that? How can we see that somebody wants no help?\"",
+   "watch": [
+    {
+     "see": "Asks how.",
+     "means": "Your child lets the other one lead.",
+     "next": "Ask, \"What if you cannot do it?\""
+    },
+    {
+     "see": "Helps on after the no.",
+     "means": "Your child means well.",
+     "next": "Say as yourself, \"I had said no. I would like you to believe me.\""
+    },
+    {
+     "see": "Is hurt by the no.",
+     "means": "The offer came from the heart.",
+     "next": "Say, \"It is no to the help, not to you.\""
+    }
+   ],
+   "safety": "This is a game at home. Outside, your child offers help to people you do not know only when you are beside your child."
+  }
+ },
+ "lines": {
+  "vol": "These people are made up. Is it volunteering? Tap one. Then tap the check mark.",
+  "vol.v": "Nobody has to do it, and nobody pays for it.",
+  "vol.p": "It helps people, and there is pay for it.",
+  "vol.m": "There is no free choice, because of a law, a rule or a promise of the job.",
+  "helps.coats": "What went wrong? Tap one. Then tap the check mark.",
+  "helps.coats.why": "Things that nobody needs make work. Ask first.",
+  "helps.bags": "What do you do? Tap one. Then tap the check mark.",
+  "helps.bags.why": "Help is an offer. A no is a good answer, too.",
+  "helps.garden": "What would have helped? Tap one. Then tap the check mark.",
+  "helps.garden.why": "Whoever looks after the garden knows it.",
+  "helps.glass": "What is right? Tap one. Then tap the check mark.",
+  "helps.glass.why": "Telling is the help here. Litter outside is for grown-ups.",
+  "helps.visit": "How do you do it? Tap one. Then tap the check mark.",
+  "helps.visit.why": "Never go into somebody’s home alone. A visit is good when both sides want it.",
+  "helps.bird": "Does one person’s count matter? Tap one. Then tap the check mark.",
+  "helps.bird.why": "No scientist could be in so many places at once.",
+  "helps.weather": "What makes their help so good? Tap one. Then tap the check mark.",
+  "helps.weather.why": "Help that one can count on is worth a lot.",
+  "helps.promise": "What is fair? Tap one. Then tap the check mark.",
+  "helps.promise.why": "You were free to say yes. Now others count on it.",
+  "helps.food": "What is a good question for it? Tap one. Then tap the check mark.",
+  "helps.food.why": "Who comes there is private.",
+  "helps.photo": "Which helped more? Tap one. Then tap the check mark.",
+  "helps.photo.why": "Being thanked is nice. The flowers grow without it."
+ }
+}

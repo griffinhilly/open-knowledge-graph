@@ -1,0 +1,147 @@
+{
+ "title": "How we know about the past",
+ "intro": "Your child is learning that we know about the past from writing, things, pictures and what people tell, and how sure these can make us.",
+ "errors": {
+  "only-writing-counts": {
+   "means": "School often uses books, so your child may trust only what is written.",
+   "next": "Ask, \"What could a pot or a tree tell?\""
+  },
+  "thing-or-picture": {
+   "means": "A picture is a thing, too.",
+   "next": "Ask, \"Do we learn from what it shows, or from what it is?\""
+  },
+  "told-or-written": {
+   "means": "Many stories are in books now.",
+   "next": "Ask, \"How did it come down to us: by ear or on paper?\""
+  },
+  "wrong-kind": {
+   "means": "Your child may be guessing.",
+   "next": "Say it aloud: \"What do we use here: words on paper, a thing, a picture or a voice?\""
+  },
+  "we-know-it-all": {
+   "means": "Books sound sure.",
+   "next": "Ask, \"What could nobody have written down?\""
+  },
+  "we-know-nothing": {
+   "means": "Nobody alive was there, so your child may think one can never know.",
+   "next": "Ask, \"Which two traces say the same?\""
+  },
+  "not-in-the-trace": {
+   "means": "Your child may like a full story.",
+   "next": "Put a finger on the part that shows it."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may know part of it.",
+   "next": "Put the two side by side. Ask which word in the clue fits only one of them."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met it yet, or may be guessing.",
+   "next": "Read the lesson lines again, two at a time."
+  }
+ },
+ "tasks": {
+  "four-kinds-of-traces": {
+   "title": "Four kinds of traces",
+   "about": "This checks whether your child can sort what we know from into four kinds."
+  },
+  "which-trace-answers-it": {
+   "title": "Which trace answers it?",
+   "about": "This checks whether your child can find the trace that can answer the question."
+  },
+  "how-sure-can-we-be": {
+   "title": "How sure can we be?",
+   "about": "This checks whether your child can put traces together and say how sure they make us."
+  },
+  "what-will-last": {
+   "title": "What will last?",
+   "materials": "6 slips of paper and a pencil.",
+   "setup": "Read this out: {who}. Write each thing on a slip: {things}.",
+   "say": "Your child lays the slips in a row. Ask, \"What is gone first? What lasts longest? Why, for each one? What would somebody learn from what is left after 200 years? What would they get wrong? What would they never know?\" Your child chooses one thing that should last and finds a way to keep it. Ask, \"Whose things are kept in museums? Whose are not?\"",
+   "watch": [
+    {
+     "see": "Says that things on a phone or computer may be lost early.",
+     "means": "Your child is thinking of what one needs to read them.",
+     "next": "Ask, \"How could we save it?\""
+    },
+    {
+     "see": "Puts paper last.",
+     "means": "Your child may be thinking of old books.",
+     "next": "Say, \"Paper lasts long when it is dry and dark, and not long in the rain.\""
+    },
+    {
+     "see": "Finds what is left out.",
+     "means": "Your child sees the gap.",
+     "next": "Ask, \"How would you leave a trace of the song?\""
+    }
+   ],
+   "safety": "Do this on paper. Nobody digs in trash cans or in the ground.",
+   "values": {
+    "a paper lunch bag, a spoon of steel, a chat on a phone, a painted mug, a song that they made up, a banana": "a paper lunch bag, a steel spoon, a chat on a phone, a painted mug, a song that they made up and a banana",
+    "a metal badge, a paper map, a voice message, a wool scarf, a plastic key ring, a joke that all drivers know": "a metal badge, a paper map, a voice message, a wool scarf, a plastic key ring and a joke that all drivers know",
+    "a stone oven, a recipe on a card, a photo on a phone, a wooden shovel, a smell, a tin box": "a stone oven, a recipe on a card, a photo on a phone, a wooden shovel, a smell and a tin box"
+   }
+  },
+  "known-likely-open": {
+   "title": "Known, likely, open",
+   "materials": "Paper and a pencil.",
+   "setup": "This is made up. Read it out twice: {scene}.",
+   "say": "Your child writes three lists: known, likely and open. For each likely thing, your child adds \"because ...\" One way: {ex}. Then say a sentence that goes too far, so that your child can stop you and ask, \"How do you know?\" Ask, \"Which trace would help with one of the open things? Where could we look?\" Then your child writes three sentences for a museum sign, in which each word is true.",
+   "watch": [
+    {
+     "see": "Uses words such as \"perhaps\" and \"probably.\"",
+     "means": "Your child knows how sure it is.",
+     "next": "Ask, \"What would make you surer?\""
+    },
+    {
+     "see": "Writes a whole story under \"known.\"",
+     "means": "Your child likes it full.",
+     "next": "Say, \"Put a finger on the word that shows it.\""
+    },
+    {
+     "see": "Writes, \"We can know nothing.\"",
+     "means": "Your child is very careful.",
+     "next": "Ask, \"Is there not one thing that is written there?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "kind": "How does it tell us about the past? Tap one. Then tap the check mark.",
+  "kind.w": "Somebody wrote it down, and we read it.",
+  "kind.t": "We look at what it is made of, how it is worn and what it was for.",
+  "kind.p": "Somebody drew, painted or filmed what it looked like.",
+  "kind.o": "It came to us by ear, from one person to the next.",
+  "way": "Which trace can answer this question? Tap one. Then tap the check mark.",
+  "way.why": "Ask what each trace can show and what it cannot.",
+  "way.m1": "Each year a tree adds a ring, wide or narrow. The pattern can be matched with other trees.",
+  "way.m2": "The man called Ötzi lived over 5,300 years ago. He had eaten wild goat and wheat.",
+  "way.m3": "Families share a pattern called DNA. So a king’s bones were named in England in 2013.",
+  "way.m4": "Only she could write that down. A list or a pot cannot tell thoughts.",
+  "way.m5": "Names were written down at the harbor.",
+  "way.m6": "Lay it beside a new one, and the difference shows.",
+  "way.m7": "Writing shows words, but not the tune of them.",
+  "way.m8": "A coin with a year on it was made in that year, so the wall was closed then or later.",
+  "way.m9": "Wear shows use.",
+  "way.m10": "It says what people were told to do. Whether they did so is another question.",
+  "sure.wave": "Why are scientists so sure of the earthquake? Tap one. Then tap the check mark.",
+  "sure.wave.why": "Writing gave the day, trees gave the season, and the people of the coast had never forgotten it.",
+  "sure.erebus": "What does this show? Tap one. Then tap the check mark.",
+  "sure.erebus.why": "Searchers used what Inuit had told to choose where to look. Inuit help to care for the wrecks today.",
+  "sure.khipu": "What is right to say? Tap one. Then tap the check mark.",
+  "sure.khipu.why": "A record need not be ink on paper. Quechua people live in the Andes today.",
+  "sure.burial": "Why was this find so important? Tap one. Then tap the check mark.",
+  "sure.burial.why": "Bones and graves showed how hard they had worked, and with how much care they were buried. Today it is a national monument.",
+  "sure.vikings": "What do we know now? Tap one. Then tap the check mark.",
+  "sure.vikings.why": "Wood, walls and stories fit together. Indigenous peoples had lived in Newfoundland for thousands of years, and Mi’kmaq people live there today.",
+  "sure.bowl": "What do we know? Tap one. Then tap the check mark.",
+  "sure.bowl.why": "What the notches mean is a guess. One can look for other bowls with notches.",
+  "sure.fire": "What do you say? Tap one. Then tap the check mark.",
+  "sure.fire.why": "Papers in other towns may help, too. But some things are lost for good.",
+  "sure.two": "What now? Tap one. Then tap the check mark.",
+  "sure.two.why": "Both may be right in different places. One keeps looking.",
+  "sure.book": "Why do books change? Tap one. Then tap the check mark.",
+  "sure.book.why": "The old writer used what there was. That is how knowledge grows.",
+  "sure.servant": "What is fair to write? Tap one. Then tap the check mark.",
+  "sure.servant.why": "It was not by chance who could write, and whose papers were kept. Say so and look for other traces."
+ }
+}

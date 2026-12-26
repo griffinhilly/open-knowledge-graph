@@ -19,24 +19,35 @@ status: draft
 # Explorers and Discovery
 
 ## Core Idea
-Throughout history, explorers traveled to places that were unknown to their own people — crossing oceans, climbing mountains, and mapping new lands. Some were looking for trade routes, some wanted to learn about the natural world, and some sought adventure. While explorers made important discoveries and connected different parts of the world, their journeys also had complicated consequences for the people who already lived in those places. Learning about explorers teaches us about bravery, curiosity, and the importance of seeing history from more than one side.
+An explorer goes to a place that he or she does not know, to find something out. Most lands that explorers reached were not empty. People had lived there for a long time, and the land was new only to the travelers. Explorers from many peoples needed helpers who knew the way. Their coming brought trade, and also sickness, theft and war. People still explore the deep sea, caves and space.
 
 ## How It's Best Learned
-Use maps and globes to trace the routes of famous explorers. Read age-appropriate books about explorers from different cultures and time periods. Discuss both what explorers discovered and how their arrival affected the people already living there. Create a "passport" project where children learn about each explorer's journey and stamp their passport at each destination. Compare what maps looked like before and after major explorations.
+1. Choose one trip from a library book.
+2. Write down who went, from where, when, and what they were looking for.
+3. Find the place on a map. Who lived there already? Find the name of the people.
+4. Write two short reports of the same day: one from the ship and one from the shore.
+5. Look for the helpers. Who knew the way, the plants, the language?
+6. Look up where the people live today.
+
+If you are stuck, ask: Who was standing on the beach?
+
+Do not dress up as another people, and do not act out a landing. The harm was real.
 
 ## Common Misconceptions
-- Children may think explorers "discovered" places that were empty (most places explorers traveled to already had people living there, often for thousands of years).
-- Some children believe all explorers were heroes with only good intentions (exploration had mixed consequences — sometimes positive, sometimes very harmful to existing populations).
-- Children may think exploration only happened long ago (people still explore today — deep oceans, remote areas, and space).
+- You may think: "discovered" means nobody was there. When Columbus landed in 1492, Taíno people lived there.
+- You may think: explorers did it alone. Tupaia drew the islands for Cook, and Henson built Peary’s sleds.
+- You may think: explorers were heroes, or they were bad. Ask what each did, and to whom.
+- You may think: those peoples are gone. Taíno, Chamorro, Kumeyaay and many others live today.
+- You may think: everything has been found. People have seen less than 1 part in 100,000 of the deep sea floor.
 
 ## Questions
 
 ```yaml
-- question: "Why did many explorers go on long, dangerous voyages?"
+- question: "In 1542 Cabrillo sailed into San Diego Bay. Who was already there?"
   type: multiple-choice
-  options: ["They were on vacation", "They were looking for new trade routes, lands, or knowledge about the world", "They were lost and could not find their way home", "They wanted to play a game"]
+  options: ["nobody at all", "Kumeyaay people", "sailors from an earlier Spanish trip", "a town of Spanish farmers"]
   answer: 1
-  explanation: "Many explorers traveled to find new trade routes for buying and selling goods, to claim new lands for their countries, or to learn about unknown parts of the world. These voyages were planned and purposeful, though often very dangerous."
+  explanation: "The Kumeyaay had lived there for thousands of years, and Kumeyaay people live in the area today. The bay was new only to the sailors."
 
 - question: "When explorers 'discovered' a new land, it meant no one had ever lived there before."
   type: true-false
@@ -48,11 +59,11 @@ Use maps and globes to trace the routes of famous explorers. Read age-appropriat
   answer: "It is important because those people had their own history, culture, and way of life. Understanding their perspective gives us a more complete and fair picture of what really happened."
   explanation: "A good answer explains that history has more than one side. The people already living in a place had their own stories and were deeply affected by explorers arriving. Learning about everyone involved helps us understand history more fully and honestly."
 
-- question: "Which of these is an example of modern exploration?"
+- question: "Which of these is exploring today?"
   type: multiple-choice
-  options: ["Driving to the grocery store", "Sending robots to explore the surface of Mars", "Watching a movie about pirates", "Eating lunch at school"]
-  answer: 1
-  explanation: "Exploration continues today. Scientists send robots and spacecraft to explore Mars and other planets. Researchers dive to the deepest parts of the ocean. Exploration did not stop in the past — it just moved to new frontiers."
+  options: ["driving to the store in a new car", "reading an old map of the city at home", "mapping the floor of the deep sea", "watching a movie about a pirate ship"]
+  answer: 2
+  explanation: "Most of the deep sea floor has never been seen by anybody. Ships measure it with sound, and robots take pictures."
 
 - question: "Exploration only happened hundreds of years ago and does not happen anymore."
   type: true-false
@@ -62,12 +73,16 @@ Use maps and globes to trace the routes of famous explorers. Read age-appropriat
 
 ## Explainer
 
-Imagine leaving your home on a small wooden ship, sailing across an ocean with no GPS, no weather forecast, and only the stars to guide you. You do not know exactly where you are going or what you will find. This is what life was like for many **explorers** throughout history — and it took incredible bravery and curiosity.
+Imagine a wooden ship on a sea that nobody aboard knows. It takes courage to sail on. People who go to places they do not know, to find something out, are called **explorers**.
 
-Explorers traveled to places that were **unknown to their own people**. Some sailed across oceans looking for faster **trade routes** to buy and sell valuable goods like spices, silk, and gold. Some wanted to **claim new lands** for their countries. Others were driven by pure **curiosity** — they wanted to know what was beyond the horizon, what animals lived in distant jungles, or what the top of a mountain looked like.
+Why did they go? Some wanted **trade**, some wanted land for a king, some went for their faith, and some wanted to know what was there.
 
-Famous explorers include **Christopher Columbus**, who sailed from Spain across the Atlantic Ocean in 1492; **Sacagawea**, a Lemhi Shoshone woman who helped guide the Lewis and Clark expedition across North America; and **Ibn Battuta**, a Moroccan traveler who journeyed across Africa, Asia, and Europe in the 1300s, covering about 75,000 miles.
+From 1405 to 1433, **Zheng He** led seven fleets from China to India, Arabia and East Africa. In 1492 **Christopher Columbus** sailed west from Spain. He looked for Asia and came to islands where **Taíno** people lived. He did not discover empty land. It was new only to him. The Spanish forced Taíno people to work for them, and new sicknesses came. Within about 30 years most of them had died. Taíno people live in the Caribbean today.
 
-But there is an important part of the exploration story that we must not forget: the places explorers traveled to were almost never empty. **People already lived there** — often for thousands of years. They had their own cultures, languages, governments, and ways of life. When explorers arrived, it sometimes led to trade and exchange, but it also often led to **conflict, disease, and suffering** for the people already there. Understanding exploration means looking at the story from **all sides**, not just the explorer's perspective.
+Explorers needed people who knew more than they did. **Tupaia**, a navigator from Raiatea, showed Cook the way between islands and spoke with the Māori for him. **Sacagawea**, a Lemhi Shoshone woman of about 16, found food for Lewis and Clark and helped them get horses. **York**, held in slavery by Clark, hunted and nursed, and got no pay.
 
-Today, exploration has not stopped — it has just changed. Instead of sailing across oceans in wooden ships, modern explorers dive to the **deepest parts of the ocean**, travel to the **poles** of the Earth, and send robots and spacecraft to **Mars** and beyond. The human desire to explore and discover is as strong as ever.
+**Matthew Henson** built the sleds and led the way to the far north in 1909, with Peary and four Inuit men. **Estevanico**, born in Morocco and sold into slavery, walked from Texas to Mexico and spoke for his group. **Juan Sebastián Elcano** brought Magellan’s last ship home in 1522, the first to go around the world. **Marie Tharp** drew the floor of the ocean, though women were kept off the ships. **Tenzing Norgay**, a Sherpa, stood on the top of Everest in 1953 with Edmund Hillary, and in 1975 **Junko Tabei** was the first woman there. **Mau Piailug** sailed a canoe from Hawaii to Tahiti in 1976 with no instruments. In the Apollo 11 flight of 1969, **Buzz Aldrin** walked on the Moon with Neil Armstrong.
+
+Some places really had no people, such as the Moon, the South Pole and the floor of the deep sea. Exploring goes on. A robot has been on **Mars** since 2021, and most of the deep sea has never been seen.
+
+A good explorer comes as a guest, asks first and names the helpers.

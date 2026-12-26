@@ -1,0 +1,118 @@
+{
+ "title": "How communities solve problems",
+ "intro": "Your child is learning to find out what is wrong, think up ways, try one and check whether it worked.",
+ "errors": {
+  "skips-finding-out": {
+   "means": "An answer may come to mind at once.",
+   "next": "Ask, \"Do we know yet why it is so?\""
+  },
+  "idea-for-deed": {
+   "means": "The idea was said aloud, so it may feel done.",
+   "next": "Ask, \"Is anything different outside already?\""
+  },
+  "deed-for-check": {
+   "means": "Both come late, so your child may be mixing them up.",
+   "next": "Ask, \"Do they change something, or do they look at what has changed?\""
+  },
+  "sign-for-cause": {
+   "means": "What one sees first is easy to see.",
+   "next": "Ask, \"And why is that so?\""
+  },
+  "done-is-solved": {
+   "means": "The work is finished, so it may seem solved.",
+   "next": "Ask, \"How would we know that it helped?\""
+  },
+  "loud-or-first": {
+   "means": "Your child may want to begin.",
+   "next": "Ask, \"What is bad about it? Who has another?\""
+  },
+  "only-the-mayor": {
+   "means": "The government has the power, so your child may leave it all there.",
+   "next": "Ask, \"Which part could neighbors do?\""
+  }
+ },
+ "tasks": {
+  "which-step-are-they-at": {
+   "title": "Which step is it?",
+   "about": "This checks whether your child knows at which step of solving a problem people are."
+  },
+  "look-behind-the-sign": {
+   "title": "Look behind it",
+   "about": "This checks whether your child looks for the cause, asks people and checks."
+  },
+  "why-why-why": {
+   "title": "Why, why, why?",
+   "materials": "Paper and a pencil.",
+   "setup": "The problem is made up: {p}. Keep one possible chain of causes to yourself: {chain}.",
+   "say": "Your child asks \"Why?\" You give one answer. Your child asks again, at least four times, and writes the answers one below the other. Ask, \"At which of these could we do something? What would it be?\" Find a second way at another place in the chain. Ask, \"How would we know after a month that it helped? What would we count? Whom should we ask before we begin?\"",
+   "watch": [
+    {
+     "see": "Chooses a cause and not the sign.",
+     "means": "Your child looks behind it.",
+     "next": "Ask, \"And what would still be left?\""
+    },
+    {
+     "see": "Has an answer after the first \"Why?\"",
+     "means": "Your child wants to help fast.",
+     "next": "Write it down, then go on asking."
+    },
+    {
+     "see": "Finds somebody to blame.",
+     "means": "That is a kind of answer, too.",
+     "next": "Ask, \"And why did this person do so?\""
+    }
+   ],
+   "safety": "This is talk and paper. Blocked drains, lamps and litter outside are work for grown-ups."
+  },
+  "two-ways-and-a-test": {
+   "title": "Two ways and a test",
+   "materials": "Paper and a pencil.",
+   "setup": "This is made up: {p}. Way one: {a}. Way two: {b}.",
+   "say": "Your child makes a table: what each way costs, who is helped and who has a new bother. Ask, \"Whom should we ask first? What might this person say?\" Play that person. Your child chooses one way, mixes the two or finds a third. Then plan the test. Ask, \"What do we count before? What do we count after? When? At which number would we say it did not work?\"",
+   "watch": [
+    {
+     "see": "Asks the one who has the problem.",
+     "means": "Your child knows who knows most.",
+     "next": "Ask, \"What if there are two people with two wishes?\""
+    },
+    {
+     "see": "Looks at the cost only.",
+     "means": "Your child is thrifty.",
+     "next": "Ask, \"Who pays in another way, with time or with being left out?\""
+    },
+    {
+     "see": "Has no test.",
+     "means": "Your child may think that done is solved.",
+     "next": "Ask, \"How will the principal know in a month?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "step": "This is a made-up town. What are the people doing? Tap one. Then tap the check mark.",
+  "step.f": "They ask, look and count. Nobody has chosen a way yet.",
+  "step.i": "They say what one could do. Nothing has been done yet.",
+  "step.d": "Something in the town is being changed.",
+  "step.c": "It is done, and they look at what is different now.",
+  "behind.pump": "What did his questions help to find? Tap one. Then tap the check mark.",
+  "behind.pump.why": "The water was dirty. A pastor, Henry Whitehead, knew the families and helped to find out how it had begun.",
+  "behind.bins": "What is probably behind it? Tap one. Then tap the check mark.",
+  "behind.bins.why": "If one only cleans up, it looks the same next week.",
+  "behind.swing": "What would help? Tap one. Then tap the check mark.",
+  "behind.swing.why": "The people who have the problem often know the cause.",
+  "behind.curb": "What does this show? Tap one. Then tap the check mark.",
+  "behind.curb.why": "Disabled people had pushed for it. People call it the curb-cut effect.",
+  "behind.sign": "What now? Tap one. Then tap the check mark.",
+  "behind.sign.why": "Done is not yet solved. They knew it because they had measured again.",
+  "behind.loud": "What helps the group? Tap one. Then tap the check mark.",
+  "behind.loud.why": "The best idea may sit with somebody quiet.",
+  "behind.mayor": "What is the next good step? Tap one. Then tap the check mark.",
+  "behind.mayor.why": "Lamps are work for trained people, but they have to hear of it.",
+  "behind.some": "Is it solved? Tap one. Then tap the check mark.",
+  "behind.some.why": "Perhaps the flour truck may come in before eight.",
+  "behind.class": "What can children do first? Tap one. Then tap the check mark.",
+  "behind.class.why": "With a list in hand it is easy to write a good letter.",
+  "behind.food": "What is missing? Tap one. Then tap the check mark.",
+  "behind.food.why": "Ask first, \"What can you use right now?\""
+ }
+}

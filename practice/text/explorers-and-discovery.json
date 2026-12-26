@@ -1,0 +1,180 @@
+{
+ "title": "Explorers and discovery",
+ "intro": "Your child is learning that most places explorers reached already had people, that others helped the explorers, and that an arrival has more than one side.",
+ "errors": {
+  "empty-land": {
+   "means": "The word \"discovered\" may sound like \"empty.\"",
+   "next": "Ask, \"Who stood on the beach when the ship came?\""
+  },
+  "always-somebody": {
+   "means": "Your child may have learned that lands were not empty.",
+   "next": "Ask, \"Could one live there? Is it a sea floor, an ice cap, a far island?\""
+  },
+  "hero-alone": {
+   "means": "Often one name stands in the book.",
+   "next": "Ask, \"Who knew the way? Who spoke the language?\""
+  },
+  "only-good": {
+   "means": "Explorers are often told as heroes.",
+   "next": "Ask, \"What would the people on the shore tell?\""
+  },
+  "gone-people": {
+   "means": "Those peoples are often told about only in the past.",
+   "next": "Say, \"They live today,\" and name where."
+  },
+  "nothing-left": {
+   "means": "Maps look full, so your child may think everything has been explored.",
+   "next": "Ask, \"How much of the sea floor has anybody seen?\""
+  },
+  "misreads-the-scene": {
+   "means": "Your child may have read fast or may be guessing.",
+   "next": "Put a finger on the words that show it."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may know part of it.",
+   "next": "Put the two side by side. Ask which word in the clue fits only one of them."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met it yet, or may be guessing.",
+   "next": "Read the lesson lines again, two at a time."
+  }
+ },
+ "tasks": {
+  "did-anybody-live-there": {
+   "title": "Did anybody live there?",
+   "about": "This checks whether your child can tell new to the travelers from new to all people."
+  },
+  "who-went-there": {
+   "title": "Who went there?",
+   "about": "This checks whether your child knows explorers from many peoples, and those who made the trip possible."
+  },
+  "tell-it-from-the-shore": {
+   "title": "Tell it from the shore",
+   "about": "This checks whether your child can tell an arrival from more than one side."
+  },
+  "write-the-sentence-anew": {
+   "title": "Write it again",
+   "materials": "Paper and a pencil.",
+   "setup": "Read this sentence out: {old}",
+   "say": "Your child underlines the word that hides somebody. Ask, \"Who was already there? Who helped? Who says that it was the first time?\" Your child writes the sentence again, with the people in it, and with no name-calling. One way: \"{one}\" Then look up together what {who} say about themselves today, on a page or in a museum of their own. Ask, \"What would you like to ask them?\"",
+   "watch": [
+    {
+     "see": "Puts the people into the sentence.",
+     "means": "Your child sees more than one side.",
+     "next": "Ask, \"How would they begin the story?\""
+    },
+    {
+     "see": "Writes only, \"He was bad.\"",
+     "means": "Your child is angry about the wrong.",
+     "next": "Ask, \"What happened, exactly?\" Let the facts say it."
+    },
+    {
+     "see": "Writes about the people in the past only.",
+     "means": "Books often do.",
+     "next": "Say, \"They live today. Put one word about today in your sentence.\""
+    }
+   ],
+   "safety": "Go on the internet together. No costumes, and no playing a people.",
+   "values": {
+    "“Cook discovered Hawaii in 1778.”": "\"Cook discovered Hawaii in 1778.\"",
+    "“Lewis and Clark were the first to cross the empty west.”": "\"Lewis and Clark were the first to cross the empty west.\"",
+    "“Hudson found a river, and it was named after him.”": "\"Hudson found a river, and it was named after him.\"",
+    "“Peary reached the far north alone with his flag.”": "\"Peary reached the far north alone with his flag.\""
+   }
+  },
+  "come-as-a-guest": {
+   "title": "Come as a guest",
+   "materials": "Paper and a pencil.",
+   "setup": "Plan a trip on paper to {trip}. At home there: {host}.",
+   "say": "Your child writes three lists: what we want to find out, what we need, and who can teach us something before we go. Then your child writes five rules for the crew. Ask, \"{q} Who decides whether we may come? Who will be named in the report?\" Last, your child writes the first page of the report, with thanks.",
+   "watch": [
+    {
+     "see": "Asks first and thanks the helpers.",
+     "means": "Your child travels as a guest.",
+     "next": "Ask, \"What could we give back?\""
+    },
+    {
+     "see": "Wants to put up a flag and name things.",
+     "means": "That is how it looks in books.",
+     "next": "Ask, \"What do those who live there call it?\""
+    },
+    {
+     "see": "Packs for an hour.",
+     "means": "Your child likes the gear.",
+     "next": "Say, \"Only ten things fit. Which ones?\""
+    }
+   ],
+   "safety": "This is a trip on paper only. Visit caves, water and mountains for real only with a grown-up who knows them.",
+   "values": {
+    "how do we look without breaking anything?": "How do we look without breaking anything?",
+    "what if they say: please do not come ashore today?": "What if they say, please do not come ashore today?",
+    "what may we take home: a photo, a stone, a story?": "What may we take home: a photo, a stone, a story?",
+    "how do we keep our germs from getting there?": "How do we keep our germs from getting there?"
+   }
+  }
+ },
+ "lines": {
+  "new": "Somebody arrived there. Did people already live there? Tap one. Then tap the check mark.",
+  "new.y": "People had lived there for a very long time. It was new only to the travelers.",
+  "new.n": "No people lived there before. Here the word \"discover\" fits.",
+  "new.x1": "Taíno people lived there. Many people in the Caribbean are Taíno today.",
+  "new.x2": "Nobody had ever been there.",
+  "new.x3": "Kumeyaay people had lived there for thousands of years, and they live in the area today.",
+  "new.x4": "It lies on thick ice, and nobody can live there without supplies from outside.",
+  "new.x5": "Chamorro people lived there, and they live there today.",
+  "new.x6": "It had no people of its own.",
+  "new.x7": "The islands had no people until the ships came.",
+  "new.x8": "Calusa, Tequesta and other peoples lived there. Seminole and Miccosukee people live there today.",
+  "new.x9": "This far island in the Atlantic had no people.",
+  "new.x10": "Tupiniquim people met the ships. There are Tupiniquim villages in Brazil today.",
+  "new.x11": "The island had no people then.",
+  "new.x12": "Lenape and Mohican people lived along it, and both nations live on today.",
+  "new.x13": "No trace of earlier people has been found.",
+  "new.x14": "Māori people lived there and live there today.",
+  "new.x15": "A volcano had just made it. Only a few scientists may land there.",
+  "new.x16": "Hawaiians had lived there for hundreds of years, and they live there today.",
+  "new.x17": "Nobody can live nearly 7 miles under water.",
+  "new.x18": "People whom we call Guanches had lived there for more than a thousand years, and many islanders today come from them.",
+  "new.x19": "Nobody lived there before them, so they were the discoverers.",
+  "new.x20": "Nobody had lived there. Sailors from other islands found it long before Cook.",
+  "new.x21": "Sherpa people live in the valleys below, but nobody lives on the top.",
+  "new.x22": "No person has ever been there.",
+  "new.x23": "No people have ever had their homes there. Scientists only stay for a time.",
+  "new.x24": "Clatsop, Chinook and other peoples lived there, and they live there today.",
+  "new.x25": "It lies in the dark, deep under the sea. Marie Tharp found it by drawing measurements.",
+  "exp": "Who was it? Tap one. Then tap the check mark.",
+  "exp.why": "Look for the word that fits only this person.",
+  "exp.m1": "This was a priest and navigator from Raiatea. He also spoke with the Māori for Cook, for he understood them. He died on the way in 1770.",
+  "exp.m2": "The fleets went from 1405 to 1433, to India, Arabia and East Africa. He was a Muslim from a Hui family.",
+  "exp.m3": "She was about 16. She found food, spoke with her people, and helped the group get horses.",
+  "exp.m4": "The others got double pay and land. He had to wait until after 1815 to be free.",
+  "exp.m5": "He went with Peary and the Inuit men Ootah, Seegloo, Egingwah and Ooqueah. People still argue about whether they stood just at the North Pole.",
+  "exp.m6": "Bruce Heezen brought the measurements, and she drew them. Her great valley was first laughed off as girl talk.",
+  "exp.m7": "She came from Japan and climbed with the Sherpa guide Ang Tsering. Later she led clean-ups of the mountain.",
+  "exp.m8": "They were part of a large British team with many Sherpa carriers.",
+  "exp.m9": "He walked about 2,000 miles, until 1536. He learned the languages on the way and spoke for the group.",
+  "exp.m10": "He came from the island of Satawal. Stars, waves and birds showed him the way.",
+  "exp.m11": "He got home in 1522, with about 18 of some 270 men. Magellan had died in the Philippines in 1521.",
+  "exp.m12": "This was in July 1969, while Michael Collins flew around the Moon.",
+  "side.word": "What is truer? Tap one. Then tap the check mark.",
+  "side.word.why": "He was looking for a way to Asia. Millions of people already lived in the Americas.",
+  "side.after": "How do we tell about Columbus? Tap one. Then tap the check mark.",
+  "side.after.why": "The voyage changed the world, and for the Taíno it was a disaster. Both belong in the story.",
+  "side.today": "What is missing? Tap one. Then tap the check mark.",
+  "side.today.why": "In Puerto Rico, Cuba, the Dominican Republic and elsewhere many people are Taíno. Some work to bring the language back.",
+  "side.guam": "What would a Chamorro child have told? Tap one. Then tap the check mark.",
+  "side.guam.why": "The ship’s book tells one side. Ask each time who is not in it. Chamorro people live on Guam today.",
+  "side.york": "What does this show? Tap one. Then tap the check mark.",
+  "side.york.why": "He hunted, nursed the sick and saved lives in a flood. He asked for his freedom and was refused for years.",
+  "side.guide": "What fits better? Tap one. Then tap the check mark.",
+  "side.guide.why": "A true picture is not a smaller one. With a baby on her back she did work that nobody else could do.",
+  "side.magellan": "Did Magellan sail around the world? Tap one. Then tap the check mark.",
+  "side.magellan.why": "About 18 of some 270 men came back on that ship. One name often stands for many people.",
+  "side.tharp": "What does this show? Tap one. Then tap the check mark.",
+  "side.tharp.why": "Her partner looked again and saw that she was right. The map changed how people see the Earth.",
+  "side.floor": "Is Tom right? Tap one. Then tap the check mark.",
+  "side.floor.why": "About 29 of 100 parts of the sea floor have been mapped closely, and far less has been seen.",
+  "side.canoe": "What did he show? Tap one. Then tap the check mark.",
+  "side.canoe.why": "He had learned it from his family. Today the canoe still sails and young people learn it."
+ }
+}

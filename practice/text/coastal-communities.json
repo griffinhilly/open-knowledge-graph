@@ -1,0 +1,143 @@
+{
+ "title": "Coastal communities",
+ "intro": "Your child is learning how people live at the edge of an ocean, a sea or a very large lake: what the water gives them and how they guard against it.",
+ "errors": {
+  "food-or-trade": {
+   "means": "Both have to do with boats, so your child may be mixing them up.",
+   "next": "Ask, \"Does it come out of the sea, or is it only carried over it?\""
+  },
+  "guard-overlooked": {
+   "means": "Dunes and posts may look like scenery.",
+   "next": "Ask, \"What would happen here in a storm without it?\""
+  },
+  "takes-it-for-guarding": {
+   "means": "The sea is often told as dangerous, so your child may see a guard here.",
+   "next": "Ask, \"What is it there for on a calm day?\""
+  },
+  "all-coasts-alike": {
+   "means": "Your child may be thinking of vacation pictures.",
+   "next": "Ask, \"Who lives there in winter?\""
+  },
+  "walls-stop-all": {
+   "means": "Walls look strong.",
+   "next": "Ask, \"And when the water is higher than the wall?\""
+  },
+  "stay-and-look": {
+   "means": "Big waves are exciting.",
+   "next": "Say, \"The water is faster than you. Go at once.\""
+  },
+  "not-in-the-story": {
+   "means": "Your child may have read fast.",
+   "next": "Put a finger on the words together."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may know part of it.",
+   "next": "Put the two side by side. Ask which word in the clue fits only one of them."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met it yet, or may be guessing.",
+   "next": "Read the lesson lines again, two at a time."
+  }
+ },
+ "tasks": {
+  "food-goods-or-guard": {
+   "title": "Food, travel or guard",
+   "about": "This checks whether your child can sort what coast towns do with the sea and against it."
+  },
+  "who-lives-by-which-sea": {
+   "title": "Who lives where",
+   "about": "This checks whether your child knows how different coast communities are."
+  },
+  "live-with-the-sea": {
+   "title": "Living with the sea",
+   "about": "This checks whether your child understands how people use the sea and guard themselves."
+  },
+  "beach-in-a-tray": {
+   "title": "A beach in a tray",
+   "materials": "A plastic tray or baking dish, damp clean play sand, a cup of cool water, small stones or blocks, twigs, a flat piece of plastic, two paper houses and towels.",
+   "setup": "Stay beside your child. At one end build a beach with sand sloping down and two paper houses on top. Pour water in at the other end. The test is {way}.",
+   "say": "Ask, \"What will happen?\" With the flat plastic, your child pushes ten slow waves toward the sand, each the same. Ask, \"Where did the sand go? How far did the water come?\" Draw it. Try the second way with the same ten waves. Ask, \"What did it guard, and what happened beside it? A real wall costs a lot, and the beach in front of it can wash away. Who should decide?\" Then add half a cup of water, try again and ask, \"What if the sea stands higher?\"",
+   "watch": [
+    {
+     "see": "Makes the waves the same each time.",
+     "means": "Your child is testing fairly.",
+     "next": "Ask, \"Why does that matter?\""
+    },
+    {
+     "see": "Makes a giant wave.",
+     "means": "Your child is having fun.",
+     "next": "Say, \"That is a storm. Which way stands it best?\""
+    },
+    {
+     "see": "Says, \"The wall wins.\"",
+     "means": "Your child may be looking at the houses.",
+     "next": "Ask, \"And the beach in front of it?\""
+    }
+   ],
+   "safety": "Stay beside your child the whole time. Empty the tray and cup at once after. Use plastic, not glass, and wipe a wet floor. Use clean play sand only, none from beside old walls, roads or places animals use. No small stones with a child who puts things in the mouth. Wash hands after.",
+   "values": {
+    "nothing at all, then a wall of stones or blocks": "first no guard at all, then a wall of stones or blocks",
+    "a low heap of sand, then a high dune with twigs stuck in close together": "first a low heap of sand, then a high dune with twigs stuck in close together",
+    "a wall right at the water, then a wall farther back": "first a wall right at the water, then a wall farther back"
+   }
+  },
+  "storm-plan-for-a-town": {
+   "title": "A storm plan",
+   "materials": "Paper and a pencil.",
+   "setup": "Read out this made-up town: {town}. In two days a hurricane comes.",
+   "say": "Ask your child to draw the town and the way out, then to list what happens two days before, one day before and in the last hours. Say, \"Think of people who cannot walk well, pets, people who do not read the language, boats, water and food.\" Then say, \"Here is the catch: {catch}. What has to happen earlier now?\" Ask, \"Who tells people, and how? What if somebody does not want to go? What do we do on a sunny day a year before?\"",
+   "watch": [
+    {
+     "see": "Puts the hard things first.",
+     "means": "Your child is thinking back from the end.",
+     "next": "Ask, \"What must be done before the way out is closed?\""
+    },
+    {
+     "see": "Lets a hero save everyone at the last minute.",
+     "means": "Your child may like a good story.",
+     "next": "Say, \"The best plan has no hero, because everybody is long gone.\""
+    },
+    {
+     "see": "Is afraid of storms.",
+     "means": "It may feel close.",
+     "next": "Say, \"People get warnings days before, and grown-ups plan for it.\""
+    }
+   ],
+   "safety": "This is a made-up town. If you live by the coast, show your child on another day where your own family would go."
+  }
+ },
+ "lines": {
+  "sea": "What is this about? Tap one. Then tap the check mark.",
+  "sea.f": "Something to eat comes out of the water.",
+  "sea.g": "The water is used like a road.",
+  "sea.p": "It is there for storms, floods or hungry waves.",
+  "coast": "Which place or people is it? Tap one. Then tap the check mark.",
+  "coast.why": "Look for the word that fits only one of them.",
+  "coast.m1": "They go down about 30 feet and decide together when nobody may dive, so that enough is left.",
+  "coast.m2": "Giant gates on the way to the sea close in a storm.",
+  "coast.m3": "Many of them are Native people. Since 2022 many have moved together to higher ground, about 40 miles away.",
+  "coast.m4": "About 300 people live there.",
+  "coast.m5": "It is in the Philippines, Malaysia and Indonesia.",
+  "coast.m6": "Many Makah earn their living from salmon and halibut.",
+  "coast.m7": "They go from house to house, and people go to strong shelters.",
+  "coast.m8": "A coast can also be on a very large lake.",
+  "live.winter": "What does Lou not see? Tap one. Then tap the check mark.",
+  "live.winter.why": "Fishers, dock workers, teachers and nurses live there. Many coasts have rocks, ice or cranes.",
+  "live.divers": "Why? Tap one. Then tap the check mark.",
+  "live.divers.why": "Whoever takes everything has nothing next year.",
+  "live.leave": "What do families do? Tap one. Then tap the check mark.",
+  "live.leave.why": "Later the roads may be under water. Go when you are told.",
+  "live.shake": "What do people do as soon as it stops? Tap one. Then tap the check mark.",
+  "live.shake.why": "A strong quake can send huge waves. The shaking is the warning.",
+  "live.wall": "Is he right? Tap one. Then tap the check mark.",
+  "live.wall.why": "So they also need warnings, a way out and somebody who looks after the wall.",
+  "live.dune": "What had held the sand? Tap one. Then tap the check mark.",
+  "live.dune.why": "So there are fences and paths in dunes.",
+  "live.move": "What is true? Tap one. Then tap the check mark.",
+  "live.move.why": "Homes, graves and work are there, and the sea is rising in many places.",
+  "live.port": "What do they do? Tap one. Then tap the check mark.",
+  "live.port.why": "Much of what is in our stores has crossed the sea.",
+  "live.flood": "What is right? Tap one. Then tap the check mark.",
+  "live.flood.why": "Six inches of fast water can knock a grown-up down. One cannot see holes under it."
+ }
+}

@@ -1,0 +1,604 @@
+{
+ "topic": "why-people-move-and-migrate",
+ "understand": {
+  "why": "some things drive people away from a place, others draw them to a new one; often both at once",
+  "forced": "some people are given no choice: they are taken or driven out",
+  "who": "whole peoples, families, single people; most who flee stay near home, many in their own country",
+  "both": "the one who comes and the place that takes them in both change",
+  "hard": "moving can be sad, hopeful or both",
+  "private": "why a family moved is its own business; nobody has to tell"
+ },
+ "can": {
+  "why": {
+   "claim": "recognize",
+   "does": "tells apart what drives away, what draws near, and force"
+  },
+  "real": {
+   "claim": "explain",
+   "does": "sees several reasons, force and choice in real moves"
+  },
+  "decide": {
+   "claim": "transfer",
+   "does": "weighs reasons on both sides of a move"
+  },
+  "welcome": {
+   "claim": "produce",
+   "does": "thinks of what a newcomer needs, without prying"
+  }
+ },
+ "errors": {
+  "push-for-pull": {
+   "looks": "takes what drives away for what draws near",
+   "suggests": "both are reasons to go",
+   "next": "ask: is that about the old place or the new one?"
+  },
+  "pull-for-push": {
+   "looks": "takes what draws near for what drives away",
+   "suggests": "both are reasons to go",
+   "next": "ask: is that about the old place or the new one?"
+  },
+  "calls-force-a-choice": {
+   "looks": "takes being driven out for a choice",
+   "suggests": "books say: they moved",
+   "next": "ask: could they have stayed?"
+  },
+  "calls-a-choice-force": {
+   "looks": "sees force though people decided themselves",
+   "suggests": "a hard choice feels like none",
+   "next": "ask: did somebody make them go, or did they decide?"
+  },
+  "one-reason-only": {
+   "looks": "looks for one reason",
+   "suggests": "one is easier to tell",
+   "next": "ask: what was bad there, and what was good here?"
+  },
+  "asks-what-is-private": {
+   "looks": "wants to ask about something private",
+   "suggests": "is curious and means well",
+   "next": "ask: what could I say that lets the other one choose?"
+  },
+  "long-ago-only": {
+   "looks": "thinks people moved only in old times",
+   "suggests": "pictures of ships are old",
+   "next": "say: people move on each day of this year"
+  },
+  "not-in-the-story": {
+   "looks": "picks something that the story does not say",
+   "suggests": "may have read fast",
+   "next": "put a finger on the words"
+  }
+ },
+ "tasks": [
+  {
+   "id": "away-toward-or-forced",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "mov",
+    "groups": {
+     "a": "something bad there drives them away",
+     "d": "something good draws them to the new place",
+     "f": "others make them go: no choice"
+    },
+    "items": [
+     {
+      "t": "For three years no rain has fallen on their fields.",
+      "g": "a",
+      "e": {
+       "d": "push-for-pull",
+       "f": "calls-a-choice-force"
+      }
+     },
+     {
+      "t": "In the city a hospital is looking for nurses.",
+      "g": "d",
+      "e": {
+       "a": "pull-for-push",
+       "f": "calls-a-choice-force"
+      }
+     },
+     {
+      "t": "Soldiers give them one hour to leave the village.",
+      "g": "f",
+      "e": {
+       "a": "calls-force-a-choice",
+       "d": "calls-force-a-choice"
+      }
+     },
+     {
+      "t": "The mine has closed, and there is no work left.",
+      "g": "a",
+      "e": {
+       "d": "push-for-pull",
+       "f": "calls-a-choice-force"
+      }
+     },
+     {
+      "t": "Her sister lives there and has a spare room.",
+      "g": "d",
+      "e": {
+       "a": "pull-for-push",
+       "f": "calls-a-choice-force"
+      }
+     },
+     {
+      "t": "She is caught, sold, and put on a ship.",
+      "g": "f",
+      "e": {
+       "a": "calls-force-a-choice",
+       "d": "calls-force-a-choice"
+      }
+     },
+     {
+      "t": "Each spring the river floods their house again.",
+      "g": "a",
+      "e": {
+       "d": "push-for-pull",
+       "f": "calls-a-choice-force"
+      }
+     },
+     {
+      "t": "He wants to study stars, and they teach it there.",
+      "g": "d",
+      "e": {
+       "a": "pull-for-push",
+       "f": "calls-a-choice-force"
+      }
+     },
+     {
+      "t": "The king orders that all of their faith must go.",
+      "g": "f",
+      "e": {
+       "a": "calls-force-a-choice",
+       "d": "calls-force-a-choice"
+      }
+     },
+     {
+      "t": "Here her people may not pray as they wish.",
+      "g": "a",
+      "e": {
+       "d": "push-for-pull",
+       "f": "calls-a-choice-force"
+      }
+     },
+     {
+      "t": "By the sea his cough gets better.",
+      "g": "d",
+      "e": {
+       "a": "pull-for-push",
+       "f": "calls-a-choice-force"
+      }
+     },
+     {
+      "t": "Their land is to be a lake: guards clear the houses.",
+      "g": "f",
+      "e": {
+       "a": "calls-force-a-choice",
+       "d": "calls-force-a-choice"
+      }
+     },
+     {
+      "t": "The bakery in their village earns too little to live on.",
+      "g": "a",
+      "e": {
+       "d": "push-for-pull",
+       "f": "calls-a-choice-force"
+      }
+     },
+     {
+      "t": "There is good soil there, and a farm is for rent.",
+      "g": "d",
+      "e": {
+       "a": "pull-for-push",
+       "f": "calls-a-choice-force"
+      }
+     },
+     {
+      "t": "He is held in slavery and is sent to another farm.",
+      "g": "f",
+      "e": {
+       "a": "calls-force-a-choice",
+       "d": "calls-force-a-choice"
+      }
+     },
+     {
+      "t": "A sickness has killed all of his vines.",
+      "g": "a",
+      "e": {
+       "d": "push-for-pull",
+       "f": "calls-a-choice-force"
+      }
+     },
+     {
+      "t": "A choir in the capital wants her to sing.",
+      "g": "d",
+      "e": {
+       "a": "pull-for-push",
+       "f": "calls-a-choice-force"
+      }
+     },
+     {
+      "t": "The army marches the whole nation to the west.",
+      "g": "f",
+      "e": {
+       "a": "calls-force-a-choice",
+       "d": "calls-force-a-choice"
+      }
+     },
+     {
+      "t": "The last school in the valley has shut its doors.",
+      "g": "a",
+      "e": {
+       "d": "push-for-pull",
+       "f": "calls-a-choice-force"
+      }
+     },
+     {
+      "t": "They dream of living near the mountains.",
+      "g": "d",
+      "e": {
+       "a": "pull-for-push",
+       "f": "calls-a-choice-force"
+      }
+     },
+     {
+      "t": "A judge sends the thief across the sea for life.",
+      "g": "f",
+      "e": {
+       "a": "calls-force-a-choice",
+       "d": "calls-force-a-choice"
+      }
+     },
+     {
+      "t": "The noise and smoke of the factory make him ill.",
+      "g": "a",
+      "e": {
+       "d": "push-for-pull",
+       "f": "calls-a-choice-force"
+      }
+     },
+     {
+      "t": "The new town pays teachers well.",
+      "g": "d",
+      "e": {
+       "a": "pull-for-push",
+       "f": "calls-a-choice-force"
+      }
+     },
+     {
+      "t": "Men with guns take the farm and drive them out.",
+      "g": "f",
+      "e": {
+       "a": "calls-force-a-choice",
+       "d": "calls-force-a-choice"
+      }
+     },
+     {
+      "t": "Rent in this town has become too high for them.",
+      "g": "a",
+      "e": {
+       "d": "push-for-pull",
+       "f": "calls-a-choice-force"
+      }
+     },
+     {
+      "t": "He fell in love with a woman from the island.",
+      "g": "d",
+      "e": {
+       "a": "pull-for-push",
+       "f": "calls-a-choice-force"
+      }
+     },
+     {
+      "t": "Guards bring them to a camp far from home.",
+      "g": "f",
+      "e": {
+       "a": "calls-force-a-choice",
+       "d": "calls-force-a-choice"
+      }
+     },
+     {
+      "t": "At home a cruel law keeps her from learning.",
+      "g": "a",
+      "e": {
+       "d": "push-for-pull",
+       "f": "calls-a-choice-force"
+      }
+     },
+     {
+      "t": "There one can learn to build ships.",
+      "g": "d",
+      "e": {
+       "a": "pull-for-push",
+       "f": "calls-a-choice-force"
+      }
+     },
+     {
+      "t": "The ruler gives their land to others and sends them off.",
+      "g": "f",
+      "e": {
+       "a": "calls-force-a-choice",
+       "d": "calls-force-a-choice"
+      }
+     },
+     {
+      "t": "They are tired of the long, dark winters here.",
+      "g": "a",
+      "e": {
+       "d": "push-for-pull",
+       "f": "calls-a-choice-force"
+      }
+     },
+     {
+      "t": "Their grandchildren live just around the corner there.",
+      "g": "d",
+      "e": {
+       "a": "pull-for-push",
+       "f": "calls-a-choice-force"
+      }
+     },
+     {
+      "t": "A lord turns them out and burns the roof.",
+      "g": "f",
+      "e": {
+       "a": "calls-force-a-choice",
+       "d": "calls-force-a-choice"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "real-people-on-the-move",
+   "can": "real",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "real",
+    "items": [
+     {
+      "id": "great",
+      "show": "From about 1910 to the 1970s some six million Black Americans left the South. There, unfair laws and violence made life hard. In the North and West there were jobs in factories.",
+      "a": "Away from danger, and toward work",
+      "no": {
+       "Only for the factory jobs that were waiting in the North and West": "one-reason-only",
+       "Because the army sent them": "calls-a-choice-force"
+      }
+     },
+     {
+      "id": "slave",
+      "show": "For more than 300 years ships carried about 12 million Africans over the ocean. They had been caught and sold.",
+      "a": "They were taken by force",
+      "no": {
+       "They moved to find better work": "calls-force-a-choice",
+       "They went on a long trip to see the world": "calls-force-a-choice"
+      }
+     },
+     {
+      "id": "cherokee",
+      "show": "In 1838 soldiers drove Cherokee families from their homes in the Southeast. They had to go hundreds of miles west. About 4,000 died.",
+      "a": "It hides that they were driven out",
+      "no": {
+       "Nothing, for they live in Oklahoma today": "calls-force-a-choice",
+       "They had wished for better farms in the west": "calls-force-a-choice"
+      }
+     },
+     {
+      "id": "dust",
+      "show": "In the 1930s dust storms and drought ruined farms on the Great Plains. Many families drove to California to pick fruit.",
+      "a": "the hope of work",
+      "no": {
+       "the dust in their houses and on their fields": "push-for-pull",
+       "an order of the government": "calls-a-choice-force"
+      }
+     },
+     {
+      "id": "near",
+      "show": "In 2023 about 76 million people had fled from war or disaster inside their own country.",
+      "a": "Many who flee do not cross a border",
+      "no": {
+       "All who flee go to a country far across the sea": "not-in-the-story",
+       "Fleeing is something of long ago": "long-ago-only"
+      }
+     },
+     {
+      "id": "back",
+      "show": "Lea’s made-up neighbor Ivo worked in another country for ten years. Then he went back to his village and opened a shop.",
+      "a": "Some people move back",
+      "no": {
+       "Who has once left can never return to that place": "not-in-the-story",
+       "He was sent away": "calls-a-choice-force"
+      }
+     },
+     {
+      "id": "new",
+      "show": "A new boy sits down beside you in class. You would like to get to know him.",
+      "a": "Would you like to play with us?",
+      "no": {
+       "Why did your family leave, and where are you really from?": "asks-what-is-private",
+       "Do you have papers?": "asks-what-is-private"
+      }
+     },
+     {
+      "id": "ask",
+      "show": "Your friend says: “I do not like to talk about our move.”",
+      "a": "All right. Shall we go on with our game?",
+      "no": {
+       "Come on, just tell me, I will not say it to anybody else!": "asks-what-is-private",
+       "Then I will ask your sister": "asks-what-is-private"
+      }
+     },
+     {
+      "id": "gain",
+      "show": "Bakers from another country open a shop on Elm Street. Soon others bake their flat bread, too. The bakers learn to make apple pie.",
+      "a": "both the newcomers and the street",
+      "no": {
+       "only the newcomers, for they have to become like the others": "not-in-the-story",
+       "nobody at all": "not-in-the-story"
+      }
+     },
+     {
+      "id": "sea",
+      "show": "A small island in Louisiana has lost nearly all of its land to the sea. Most families have moved away. Many of them are Native people whose families had lived there for more than 150 years.",
+      "a": "the water that took the land",
+      "no": {
+       "a wish for a bigger city": "pull-for-push",
+       "soldiers who came to the island one night": "calls-a-choice-force"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "a-made-up-family-decides",
+   "can": "decide",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "fam": "the Marins live by a lake; fish are getting fewer each year",
+      "new": "a harbor town, two days away: there is work in a cannery",
+      "stay": "the grandmother does not want to leave; the boat is not paid off"
+     },
+     {
+      "fam": "the Okoros run a small repair shop; the road past it has been moved",
+      "new": "a city where a cousin has a big workshop",
+      "stay": "the daughter is in a team that she loves; apartments there are small"
+     },
+     {
+      "fam": "the Lunds farm on a hill; for three years there has been too little rain",
+      "new": "a valley with a river; land there must be rented",
+      "stay": "the farm has been theirs for 80 years; a neighbor would lend them water"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, small slips",
+   "setup": "made-up people: {fam} | the new place: {new} | what holds them: {stay}",
+   "ask": "your child writes slips: what drives them away, what draws them, what holds them here | lays them on two sides: go, stay | each of you speaks for one person in the family | ask: what do they need to know before they decide? | decide together; there is no right answer | ask: what would they take with them if each had one bag? what would they miss? | ask: what if they had been forced? what would be different?",
+   "watch": [
+    {
+     "see": "finds reasons on both sides",
+     "means": "weighs",
+     "next": "ask: which slip weighs most for the grandmother?"
+    },
+    {
+     "see": "decides at once",
+     "means": "has a clear wish",
+     "next": "ask: who in the family would be sad about it?"
+    },
+    {
+     "see": "tells of a real move",
+     "means": "it is close",
+     "next": "listen as long as your child likes; ask no more than it wants to tell"
+    }
+   ],
+   "safety": "made-up people only; no question about your own or another family’s move, reasons or papers"
+  },
+  {
+   "id": "first-week-sheet",
+   "can": "welcome",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "somebody who comes in the middle of the school year"
+     },
+     {
+      "who": "somebody who does not speak the language of the school yet"
+     },
+     {
+      "who": "somebody who comes from a farm and has never lived in a town"
+     },
+     {
+      "who": "somebody who has moved five times and says: I will be gone again soon"
+     }
+    ]
+   },
+   "materials": "paper, pencils",
+   "setup": "a made-up newcomer: {who}",
+   "ask": "your child makes a sheet for the first week with pictures and few words: where things are; what one must know that nobody says aloud; three words that help; who can help | leaves two boxes empty: what I can teach you; what I like | reads it as the newcomer: is it clear without help? | ask: which questions would be nice to be asked? which ones would be too much? | rule: ask about games, food one likes, music; not why somebody came",
+   "watch": [
+    {
+     "see": "leaves room for the other one to give",
+     "means": "sees that newcomers bring something",
+     "next": "ask: what might we learn?"
+    },
+    {
+     "see": "writes a page of rules",
+     "means": "wants to do it right",
+     "next": "ask: which three does one need on day one?"
+    },
+    {
+     "see": "says: I would ask why they came",
+     "means": "is curious",
+     "next": "ask: how would it be if you did not like to tell?"
+    }
+   ],
+   "safety": "no addresses and no real names on the sheet"
+  }
+ ],
+ "left_out": {
+  "where your family comes from, why it moved, what papers it has": "private; never asked, on no card",
+  "who should be let in": "a dispute of today; not here",
+  "acting out flight or slavery": "never",
+  "animals that migrate": "another page"
+ },
+ "sources": [
+  "https://locd.la.gov/programs/isle-de-jean-charles-resettlement-project",
+  "https://www.archives.gov/research/african-americans/migrations/great-migration",
+  "https://en.wikipedia.org/wiki/Dust_Bowl",
+  "https://en.wikipedia.org/wiki/Great_Famine_(Ireland)",
+  "https://en.wikipedia.org/wiki/Atlantic_slave_trade",
+  "https://www.nps.gov/trte/learn/historyculture/what-happened-on-the-trail-of-tears.htm",
+  "https://en.wikipedia.org/wiki/Internally_displaced_person",
+  "https://www.archives.gov/milestone-documents/chinese-exclusion-act",
+  "https://en.wikipedia.org/wiki/Isle_de_Jean_Charles,_Louisiana",
+  "https://en.wikipedia.org/wiki/History_of_New_Zealand",
+  "plain reasoning; all single persons are made up"
+ ],
+ "lines": {
+  "mov": "made-up people. what is this about?",
+  "mov.a": "it is about the old place, and they decide to leave it",
+  "mov.d": "it is about the new place, and they decide to go there",
+  "mov.f": "somebody with power takes them away or drives them out",
+  "real.great": "Why did they go?",
+  "real.great.why": "something drove them away and something drew them: most moves have both; it is called the Great Migration",
+  "real.slave": "Which word is right?",
+  "real.slave.why": "nobody of them had chosen it; up to two million died on the way; many millions of people in the Americas have them as ancestors",
+  "real.cherokee": "A book says: “The Cherokee moved to Oklahoma.” What is wrong?",
+  "real.cherokee.why": "the Cherokee Nation is in Oklahoma today; the Eastern Band is still in North Carolina",
+  "real.dust": "What drew them there?",
+  "real.dust.why": "the dust drove them away, and the hope of work drew them; many found only poor pay",
+  "real.near": "What does this show?",
+  "real.near.why": "they are in another town, often not far off, and many hope to go home",
+  "real.back": "What does this show?",
+  "real.back.why": "moves are not always for good; some go back and forth each year",
+  "real.new": "What do you say?",
+  "real.new.why": "why somebody moved can be sad or private; whoever wants to tell will tell",
+  "real.ask": "What is a good answer?",
+  "real.ask.why": "a friend can stop asking",
+  "real.gain": "Who has changed?",
+  "real.gain.why": "food, words and songs go in both directions",
+  "real.sea": "What drove them away?",
+  "real.sea.why": "the island is called Isle de Jean Charles; since 2022 many have moved together to higher ground"
+ }
+}

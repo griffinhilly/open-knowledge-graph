@@ -1,0 +1,599 @@
+{
+ "topic": "volunteering-and-helping-others",
+ "understand": {
+  "what": "volunteering is helping by one’s own choice and without pay",
+  "not": "paid work and duties help, too, but they are something else",
+  "ask": "ask first what is needed, and take no for an answer",
+  "fit": "small help that fits is better than big help that nobody needs",
+  "keep": "who has promised comes, or says so in time",
+  "safe": "a grown-up from home is there; litter outside, glass and needles are not for children; never into somebody’s home alone"
+ },
+ "can": {
+  "what": {
+   "claim": "recognize",
+   "does": "tells volunteering from paid work and from duty"
+  },
+  "ask": {
+   "claim": "explain",
+   "does": "chooses help that is wanted, safe and kept up"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "plans help that is needed, safe and small enough to keep up"
+  },
+  "offer": {
+   "claim": "produce",
+   "does": "offers help and takes a no"
+  }
+ },
+ "errors": {
+  "pay-overlooked": {
+   "looks": "overlooks that somebody is paid",
+   "suggests": "the work helps people, so it looks like volunteering",
+   "next": "ask: does this person get money for it?"
+  },
+  "must-overlooked": {
+   "looks": "overlooks that somebody has to do it",
+   "suggests": "no money is named",
+   "next": "ask: could this person say no?"
+  },
+  "free-will-overlooked": {
+   "looks": "does not see that it is done by choice",
+   "suggests": "it looks like work",
+   "next": "ask: who told this person to do it? is there pay?"
+  },
+  "helps-without-asking": {
+   "looks": "helps without asking",
+   "suggests": "means well",
+   "next": "ask: do we know that this is needed?"
+  },
+  "bigger-is-better": {
+   "looks": "thinks only big help counts",
+   "suggests": "big deeds are in the news",
+   "next": "ask: what would be missing without the small one?"
+  },
+  "unsafe-help": {
+   "looks": "chooses help that is not safe",
+   "suggests": "wants to do something real",
+   "next": "say: ask a grown-up; which job is right for you?"
+  },
+  "for-the-thanks": {
+   "looks": "thinks one helps to be praised",
+   "suggests": "being thanked is nice",
+   "next": "ask: and if nobody saw it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "choice-pay-or-duty",
+   "can": "what",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "vol",
+    "groups": {
+     "v": "yes: by choice and without pay",
+     "p": "no: it is paid work",
+     "m": "no: the person has to do it"
+    },
+    "items": [
+     {
+      "t": "After work Mr. Lee coaches the soccer team for free.",
+      "g": "v",
+      "e": {
+       "p": "free-will-overlooked",
+       "m": "free-will-overlooked"
+      }
+     },
+     {
+      "t": "The librarian reads to children; it is part of her job.",
+      "g": "p",
+      "e": {
+       "v": "pay-overlooked",
+       "m": "must-overlooked"
+      }
+     },
+     {
+      "t": "A judge orders him to clean the park.",
+      "g": "m",
+      "e": {
+       "v": "must-overlooked",
+       "p": "pay-overlooked"
+      }
+     },
+     {
+      "t": "Ida likes to read to people in a home on Saturdays.",
+      "g": "v",
+      "e": {
+       "p": "free-will-overlooked",
+       "m": "free-will-overlooked"
+      }
+     },
+     {
+      "t": "A gardener plants trees for the town and gets a wage.",
+      "g": "p",
+      "e": {
+       "v": "pay-overlooked",
+       "m": "must-overlooked"
+      }
+     },
+     {
+      "t": "By law drivers must stop at a school bus’s red lights.",
+      "g": "m",
+      "e": {
+       "v": "must-overlooked",
+       "p": "pay-overlooked"
+      }
+     },
+     {
+      "t": "Raj gives a free hour to sort cans for the food bank.",
+      "g": "v",
+      "e": {
+       "p": "free-will-overlooked",
+       "m": "free-will-overlooked"
+      }
+     },
+     {
+      "t": "The nurse is paid to sit with patients at night.",
+      "g": "p",
+      "e": {
+       "v": "pay-overlooked",
+       "m": "must-overlooked"
+      }
+     },
+     {
+      "t": "The teacher says that all have to stack the chairs.",
+      "g": "m",
+      "e": {
+       "v": "must-overlooked",
+       "p": "pay-overlooked"
+      }
+     },
+     {
+      "t": "Mrs. Cole knits hats for the clinic and gives them away.",
+      "g": "v",
+      "e": {
+       "p": "free-will-overlooked",
+       "m": "free-will-overlooked"
+      }
+     },
+     {
+      "t": "Leo gets ten dollars for walking the dog.",
+      "g": "p",
+      "e": {
+       "v": "pay-overlooked",
+       "m": "must-overlooked"
+      }
+     },
+     {
+      "t": "He has to pay taxes for the new road.",
+      "g": "m",
+      "e": {
+       "v": "must-overlooked",
+       "p": "pay-overlooked"
+      }
+     },
+     {
+      "t": "A dentist treats people for free on her day off.",
+      "g": "v",
+      "e": {
+       "p": "free-will-overlooked",
+       "m": "free-will-overlooked"
+      }
+     },
+     {
+      "t": "A driver is paid to bring meals to people.",
+      "g": "p",
+      "e": {
+       "v": "pay-overlooked",
+       "m": "must-overlooked"
+      }
+     },
+     {
+      "t": "All of the class must do a poster for the grade.",
+      "g": "m",
+      "e": {
+       "v": "must-overlooked",
+       "p": "pay-overlooked"
+      }
+     },
+     {
+      "t": "Kim offers to teach her neighbors chess, just so.",
+      "g": "v",
+      "e": {
+       "p": "free-will-overlooked",
+       "m": "free-will-overlooked"
+      }
+     },
+     {
+      "t": "The coach of the city team earns a salary.",
+      "g": "p",
+      "e": {
+       "v": "pay-overlooked",
+       "m": "must-overlooked"
+      }
+     },
+     {
+      "t": "She has been called to serve on a jury.",
+      "g": "m",
+      "e": {
+       "v": "must-overlooked",
+       "p": "pay-overlooked"
+      }
+     },
+     {
+      "t": "Students plan a book swap in their free time.",
+      "g": "v",
+      "e": {
+       "p": "free-will-overlooked",
+       "m": "free-will-overlooked"
+      }
+     },
+     {
+      "t": "A tutor teaches math for twenty dollars an hour.",
+      "g": "p",
+      "e": {
+       "v": "pay-overlooked",
+       "m": "must-overlooked"
+      }
+     },
+     {
+      "t": "The rule says: whoever spills must wipe it up.",
+      "g": "m",
+      "e": {
+       "v": "must-overlooked",
+       "p": "pay-overlooked"
+      }
+     },
+     {
+      "t": "A retired pilot shows visitors around the museum without pay.",
+      "g": "v",
+      "e": {
+       "p": "free-will-overlooked",
+       "m": "free-will-overlooked"
+      }
+     },
+     {
+      "t": "The museum guide gets her pay on Friday.",
+      "g": "p",
+      "e": {
+       "v": "pay-overlooked",
+       "m": "must-overlooked"
+      }
+     },
+     {
+      "t": "The school rule says: each class sweeps its room.",
+      "g": "m",
+      "e": {
+       "v": "must-overlooked",
+       "p": "pay-overlooked"
+      }
+     },
+     {
+      "t": "Ben counts birds for a big list, just for joy.",
+      "g": "v",
+      "e": {
+       "p": "free-will-overlooked",
+       "m": "free-will-overlooked"
+      }
+     },
+     {
+      "t": "Firefighters in this town are hired and paid.",
+      "g": "p",
+      "e": {
+       "v": "pay-overlooked",
+       "m": "must-overlooked"
+      }
+     },
+     {
+      "t": "Everybody has to shovel snow by the door: town law.",
+      "g": "m",
+      "e": {
+       "v": "must-overlooked",
+       "p": "pay-overlooked"
+      }
+     },
+     {
+      "t": "Neighbors offer to set up chairs for the street party.",
+      "g": "v",
+      "e": {
+       "p": "free-will-overlooked",
+       "m": "free-will-overlooked"
+      }
+     },
+     {
+      "t": "A cook makes the school lunch for her wage.",
+      "g": "p",
+      "e": {
+       "v": "pay-overlooked",
+       "m": "must-overlooked"
+      }
+     },
+     {
+      "t": "As a punishment he has to rake the leaves.",
+      "g": "m",
+      "e": {
+       "v": "must-overlooked",
+       "p": "pay-overlooked"
+      }
+     },
+     {
+      "t": "Ana signs up to water the school garden all summer.",
+      "g": "v",
+      "e": {
+       "p": "free-will-overlooked",
+       "m": "free-will-overlooked"
+      }
+     },
+     {
+      "t": "The cleaner earns money for sweeping the park.",
+      "g": "p",
+      "e": {
+       "v": "pay-overlooked",
+       "m": "must-overlooked"
+      }
+     },
+     {
+      "t": "The law says that people must send in the form.",
+      "g": "m",
+      "e": {
+       "v": "must-overlooked",
+       "p": "pay-overlooked"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "help-that-helps",
+   "can": "ask",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "helps",
+    "items": [
+     {
+      "id": "coats",
+      "show": "After a flood in a warm land people send thousands of winter coats. They fill the hall. The helpers have no room for water.",
+      "a": "Nobody had asked what was needed",
+      "no": {
+       "People should not have helped after the flood at all": "for-the-thanks",
+       "There were not enough coats": "bigger-is-better"
+      }
+     },
+     {
+      "id": "bags",
+      "show": "Mrs. Park carries two bags. You ask: “May I carry one?” She says: “No, thank you.”",
+      "a": "say “All right” and let her carry them",
+      "no": {
+       "take one bag anyway, for helping is always the right thing": "helps-without-asking",
+       "be cross, for you meant well": "for-the-thanks"
+      }
+     },
+     {
+      "id": "garden",
+      "show": "Tim wants to surprise the school garden and pulls out all of the weeds. They were carrots.",
+      "a": "asking the teacher which plants to pull",
+      "no": {
+       "working faster, so that he is done before the bell": "bigger-is-better",
+       "not telling anybody": "for-the-thanks"
+      }
+     },
+     {
+      "id": "glass",
+      "show": "On the way to school you see broken glass and an old battery. You would like to help.",
+      "a": "Do not touch it, and tell a grown-up",
+      "no": {
+       "Pick it up with care and carry it to the nearest trash can": "unsafe-help",
+       "Push it aside with a stick": "unsafe-help"
+      }
+     },
+     {
+      "id": "visit",
+      "show": "Your family knows old Mr. Bell next door. He is often alone. You would like to visit him.",
+      "a": "Ask him first, and go with a grown-up from home",
+      "no": {
+       "Go over by yourself after school and surprise him": "unsafe-help",
+       "Send somebody you do not know": "unsafe-help"
+      }
+     },
+     {
+      "id": "bird",
+      "show": "Since 1900 people have counted birds around Christmas. At first there were 27 of them. Today there are more than 70,000. One person counts for a few hours.",
+      "a": "Yes, for all of the small counts make one big map",
+      "no": {
+       "No, only the people who began it in 1900 really count": "bigger-is-better",
+       "Yes, but only when the paper prints the name": "for-the-thanks"
+      }
+     },
+     {
+      "id": "weather",
+      "show": "More than 8,700 people in the United States write down the weather for the Weather Service each day. Most are volunteers.",
+      "a": "They do it each day, year after year",
+      "no": {
+       "They get a high salary for it from the government": "pay-overlooked",
+       "They all do something great and dangerous": "bigger-is-better"
+      }
+     },
+     {
+      "id": "promise",
+      "show": "You have promised to water the plants on Friday. Now you would rather go to a party.",
+      "a": "to say so in time and find somebody else",
+      "no": {
+       "to stay away, for nobody can make a volunteer do anything": "free-will-overlooked",
+       "to say on Monday: I forgot": "free-will-overlooked"
+      }
+     },
+     {
+      "id": "food",
+      "show": "A food bank gets most of its food from farms, factories and stores. It has to store and drive it. It says: “Money helps us, and so do hands.”",
+      "a": "What do you need most this month?",
+      "no": {
+       "May we bring you our old food that is past its date?": "helps-without-asking",
+       "Which families come to you for food?": "helps-without-asking"
+      }
+     },
+     {
+      "id": "photo",
+      "show": "Two groups help in a park with grown-ups. One takes photos of itself for an hour. The other plants fifty flowers, and nobody sees it.",
+      "a": "the one that planted",
+      "no": {
+       "the one with the photos, for now all know how good it is": "for-the-thanks",
+       "neither, for flowers are too small a thing": "bigger-is-better"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "helping-plan",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "idea": "cards for people in a home or a hospital",
+      "ask": "the home: do you take cards? what should be in them, and what not?"
+     },
+     {
+      "idea": "books for a children’s shelf",
+      "ask": "the library: do you need books? which ones?"
+     },
+     {
+      "idea": "flowers in the school garden",
+      "ask": "the teacher who looks after it: what may be planted, and where?"
+     },
+     {
+      "idea": "a box for the food bank",
+      "ask": "the food bank: what do you need this month?"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "one idea: {idea} | you make the call or write, not your child alone; ask: {ask}",
+   "ask": "before you ask, your child writes three questions | after the answer: does our idea still fit? change it | your child plans: what, with whom, on which day, how long, what do we need? make it so small that it is surely done | do it together, or leave it at the plan | afterward ask: what was needed, what was not? would we do it again? | ask: how was it for the others? how could we know?",
+   "watch": [
+    {
+     "see": "changes the plan after the answer",
+     "means": "helps those who need it, not itself",
+     "next": "say: that is the hard part, and you did it"
+    },
+    {
+     "see": "plans something huge",
+     "means": "wants to do a lot",
+     "next": "ask: which part of it could be done by Saturday?"
+    },
+    {
+     "see": "is sad that nobody wants the idea",
+     "means": "has put heart in it",
+     "next": "say: a no saves work; what do they need?"
+    }
+   ],
+   "safety": "a grown-up from home is there the whole time; no visits to people you do not know; no names, addresses or photos on cards; no litter, glass or needles: for grown-ups"
+  },
+  {
+   "id": "offer-and-answer",
+   "can": "offer",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "somebody who is carrying a big box",
+      "no": "No, thank you, I have it well balanced."
+     },
+     {
+      "who": "a new boy who is looking for the music room",
+      "no": "No, thanks, I would like to find it myself."
+     },
+     {
+      "who": "somebody whose tower of blocks has fallen down",
+      "no": "No, I want to be left alone for a bit."
+     },
+     {
+      "who": "a cook who has much to do",
+      "no": "No, but you could set the table."
+     }
+    ]
+   },
+   "materials": "nothing",
+   "setup": "you play: {who}",
+   "ask": "first round: your child offers help in one sentence; you say: yes, please; your child asks: how? | second round: you say: {no} | your child answers in a friendly way and lets it be | third round: swap | ask: which felt better: may I help? or: let me do that!? | ask: how can one see that somebody wants no help?",
+   "watch": [
+    {
+     "see": "asks how",
+     "means": "lets the other one lead",
+     "next": "ask: what if you cannot do it?"
+    },
+    {
+     "see": "helps on after the no",
+     "means": "means well",
+     "next": "say as yourself: I had said no; I would like you to believe me"
+    },
+    {
+     "see": "is hurt by the no",
+     "means": "the offer came from the heart",
+     "next": "say: it is no to the help, not to you"
+    }
+   ],
+   "safety": "a game at home; outside, your child offers help to people you do not know only when you are beside it"
+  }
+ ],
+ "left_out": {
+  "visits to people one does not know": "only with a grown-up from home, to neighbors the family knows",
+  "picking up litter": "for grown-ups",
+  "chores at home as volunteering": "family rules differ",
+  "who gets food from a food bank": "private"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Volunteering",
+  "https://en.wikipedia.org/wiki/Christmas_Bird_Count",
+  "https://www.weather.gov/coop/overview",
+  "https://www.feedingamerica.org/our-work/how-food-banks-work",
+  "the page itself, safety lines corrected on 2026-12-24",
+  "plain reasoning"
+ ],
+ "lines": {
+  "vol": "made-up people. is it volunteering?",
+  "vol.v": "nobody has to do it, and nobody pays for it",
+  "vol.p": "it helps people, and there is pay for it",
+  "vol.m": "there is no free choice, because of a law, a rule or a promise of the job",
+  "helps.coats": "What went wrong?",
+  "helps.coats.why": "things that nobody needs make work; ask first",
+  "helps.bags": "What do you do?",
+  "helps.bags.why": "help is an offer; no is a good answer, too",
+  "helps.garden": "What would have helped?",
+  "helps.garden.why": "whoever looks after the garden knows it",
+  "helps.glass": "What is right?",
+  "helps.glass.why": "telling is the help here; litter outside is for grown-ups",
+  "helps.visit": "How do you do it?",
+  "helps.visit.why": "never go into somebody’s home alone; a visit is good when both sides want it",
+  "helps.bird": "Does one person’s count matter?",
+  "helps.bird.why": "no scientist could be in so many places at once",
+  "helps.weather": "What makes their help so good?",
+  "helps.weather.why": "help that one can count on is worth a lot",
+  "helps.promise": "What is fair?",
+  "helps.promise.why": "you were free to say yes; now others count on it",
+  "helps.food": "What is a good question for it?",
+  "helps.food.why": "who comes there is private",
+  "helps.photo": "Which helped more?",
+  "helps.photo.why": "being thanked is nice; the flowers grow without it"
+ }
+}

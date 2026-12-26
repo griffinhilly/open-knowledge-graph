@@ -1,0 +1,699 @@
+{
+ "topic": "mountain-communities",
+ "understand": {
+  "steep": "on steep ground soil slides and roads wind: people build steps for fields, tunnels, cable cars",
+  "air": "higher up there is less air in each breath; visitors get out of breath, people who live there are used to it",
+  "cold": "it gets colder the higher one goes: stores, steep roofs, closed passes, avalanches",
+  "cities": "there are big cities in high mountains",
+  "peoples": "peoples such as Quechua, Aymara, Sherpa and Tibetans live there today, with many kinds of work",
+  "link": "mountains keep places apart, and people find ways to join them"
+ },
+ "can": {
+  "steep": {
+   "claim": "recognize",
+   "does": "finds what in the mountains is behind something"
+  },
+  "peoples": {
+   "claim": "recognize",
+   "does": "knows real mountain places and peoples"
+  },
+  "link": {
+   "claim": "explain",
+   "does": "explains mountain life by slope, air and cold, and sees many ways of living"
+  },
+  "model": {
+   "claim": "transfer",
+   "does": "shows with a model what steps do on a slope"
+  },
+  "pass": {
+   "claim": "produce",
+   "does": "plans for months without a road"
+  }
+ },
+ "errors": {
+  "steep-or-cold": {
+   "looks": "mixes up what comes from the slope and what comes from the cold",
+   "suggests": "both are found on mountains",
+   "next": "ask: would it be so on flat ground in the same cold?"
+  },
+  "air-overlooked": {
+   "looks": "does not see that thin air is behind it",
+   "suggests": "one cannot see air",
+   "next": "ask: what would the body notice up there?"
+  },
+  "air-for-everything": {
+   "looks": "puts it down to the thin air",
+   "suggests": "thin air is what is special",
+   "next": "ask: would a deep breath help here?"
+  },
+  "nobody-lives-there": {
+   "looks": "thinks nobody can live so high",
+   "suggests": "mountains look bare",
+   "next": "ask: what about La Paz?"
+  },
+  "people-is-a-job": {
+   "looks": "takes a people for a job",
+   "suggests": "Sherpa is used in this way in the news",
+   "next": "say: Sherpa is the name of a people, like Quechua"
+  },
+  "all-ski": {
+   "looks": "thinks of vacation only",
+   "suggests": "has seen ski pictures",
+   "next": "ask: what do they do there in June?"
+  },
+  "not-in-the-story": {
+   "looks": "picks something that the text does not say",
+   "suggests": "may have read fast",
+   "next": "put a finger on the words"
+  },
+  "mixes-up-near-ones": {
+   "looks": "mixes up two that are alike in some way",
+   "suggests": "may know part of it",
+   "next": "put the two side by side: which word in the clue fits only one of them?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does not fit at all",
+   "suggests": "has not met it yet, or is guessing",
+   "next": "read the lesson lines again, two at a time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "slope-air-or-cold",
+   "can": "steep",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "mt",
+    "groups": {
+     "s": "the steep ground",
+     "a": "the thin air",
+     "c": "the cold and the snow"
+    },
+    "items": [
+     {
+      "t": "Fields are cut into steps.",
+      "g": "s",
+      "e": {
+       "a": "air-for-everything",
+       "c": "steep-or-cold"
+      }
+     },
+     {
+      "t": "Visitors pant after ten steps on flat ground.",
+      "g": "a",
+      "e": {
+       "s": "air-overlooked",
+       "c": "air-overlooked"
+      }
+     },
+     {
+      "t": "Roofs are so pointed that nothing stays on them.",
+      "g": "c",
+      "e": {
+       "s": "steep-or-cold",
+       "a": "air-for-everything"
+      }
+     },
+     {
+      "t": "The road winds back and forth nineteen times.",
+      "g": "s",
+      "e": {
+       "a": "air-for-everything",
+       "c": "steep-or-cold"
+      }
+     },
+     {
+      "t": "Runners train up there to get used to less oxygen.",
+      "g": "a",
+      "e": {
+       "s": "air-overlooked",
+       "c": "air-overlooked"
+      }
+     },
+     {
+      "t": "The pass is closed from November to May.",
+      "g": "c",
+      "e": {
+       "s": "steep-or-cold",
+       "a": "air-for-everything"
+      }
+     },
+     {
+      "t": "Small walls of stone keep the soil from sliding.",
+      "g": "s",
+      "e": {
+       "a": "air-for-everything",
+       "c": "steep-or-cold"
+      }
+     },
+     {
+      "t": "A guest gets a headache on the first day.",
+      "g": "a",
+      "e": {
+       "s": "air-overlooked",
+       "c": "air-overlooked"
+      }
+     },
+     {
+      "t": "Potatoes freeze at night and are dried by day.",
+      "g": "c",
+      "e": {
+       "s": "steep-or-cold",
+       "a": "air-for-everything"
+      }
+     },
+     {
+      "t": "A cable car goes over the roofs of the city.",
+      "g": "s",
+      "e": {
+       "a": "air-for-everything",
+       "c": "steep-or-cold"
+      }
+     },
+     {
+      "t": "Climbers carry bottles of oxygen.",
+      "g": "a",
+      "e": {
+       "s": "air-overlooked",
+       "c": "air-overlooked"
+      }
+     },
+     {
+      "t": "The hay must be in the barn by October.",
+      "g": "c",
+      "e": {
+       "s": "steep-or-cold",
+       "a": "air-for-everything"
+      }
+     },
+     {
+      "t": "The back door is one floor higher than the front door.",
+      "g": "s",
+      "e": {
+       "a": "air-for-everything",
+       "c": "steep-or-cold"
+      }
+     },
+     {
+      "t": "The visiting team is out of breath by halftime.",
+      "g": "a",
+      "e": {
+       "s": "air-overlooked",
+       "c": "air-overlooked"
+      }
+     },
+     {
+      "t": "The stove burns even in June.",
+      "g": "c",
+      "e": {
+       "s": "steep-or-cold",
+       "a": "air-for-everything"
+      }
+     },
+     {
+      "t": "A ball that is kicked too far is gone.",
+      "g": "s",
+      "e": {
+       "a": "air-for-everything",
+       "c": "steep-or-cold"
+      }
+     },
+     {
+      "t": "The doctor says: go lower down to breathe better.",
+      "g": "a",
+      "e": {
+       "s": "air-overlooked",
+       "c": "air-overlooked"
+      }
+     },
+     {
+      "t": "Wool from llamas becomes thick ponchos.",
+      "g": "c",
+      "e": {
+       "s": "steep-or-cold",
+       "a": "air-for-everything"
+      }
+     },
+     {
+      "t": "Goats graze where no tractor can drive.",
+      "g": "s",
+      "e": {
+       "a": "air-for-everything",
+       "c": "steep-or-cold"
+      }
+     },
+     {
+      "t": "People born there need no extra breath on the stairs.",
+      "g": "a",
+      "e": {
+       "s": "air-overlooked",
+       "c": "air-overlooked"
+      }
+     },
+     {
+      "t": "A snowplow drives ahead of the bus.",
+      "g": "c",
+      "e": {
+       "s": "steep-or-cold",
+       "a": "air-for-everything"
+      }
+     },
+     {
+      "t": "There is hardly a flat place for a soccer field.",
+      "g": "s",
+      "e": {
+       "a": "air-for-everything",
+       "c": "steep-or-cold"
+      }
+     },
+     {
+      "t": "The hotel has a tank to breathe from.",
+      "g": "a",
+      "e": {
+       "s": "air-overlooked",
+       "c": "air-overlooked"
+      }
+     },
+     {
+      "t": "The herds come down to the valley in the fall.",
+      "g": "c",
+      "e": {
+       "s": "steep-or-cold",
+       "a": "air-for-everything"
+      }
+     },
+     {
+      "t": "After heavy rain mud slides over the road.",
+      "g": "s",
+      "e": {
+       "a": "air-for-everything",
+       "c": "steep-or-cold"
+      }
+     },
+     {
+      "t": "Guests rest for two days before they walk far.",
+      "g": "a",
+      "e": {
+       "s": "air-overlooked",
+       "c": "air-overlooked"
+      }
+     },
+     {
+      "t": "Pipes lie deep so that they do not burst.",
+      "g": "c",
+      "e": {
+       "s": "steep-or-cold",
+       "a": "air-for-everything"
+      }
+     },
+     {
+      "t": "The train goes up on a rail with teeth.",
+      "g": "s",
+      "e": {
+       "a": "air-for-everything",
+       "c": "steep-or-cold"
+      }
+     },
+     {
+      "t": "A singer from the coast cannot hold her long notes.",
+      "g": "a",
+      "e": {
+       "s": "air-overlooked",
+       "c": "air-overlooked"
+      }
+     },
+     {
+      "t": "The school bus has chains on its wheels.",
+      "g": "c",
+      "e": {
+       "s": "steep-or-cold",
+       "a": "air-for-everything"
+      }
+     },
+     {
+      "t": "Rocks roll down, so nets hang above the road.",
+      "g": "s",
+      "e": {
+       "a": "air-for-everything",
+       "c": "steep-or-cold"
+      }
+     },
+     {
+      "t": "The guide walks slowly so that all can breathe.",
+      "g": "a",
+      "e": {
+       "s": "air-overlooked",
+       "c": "air-overlooked"
+      }
+     },
+     {
+      "t": "Jars of beans and fruit fill the cellar for winter.",
+      "g": "c",
+      "e": {
+       "s": "steep-or-cold",
+       "a": "air-for-everything"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "mountain-places",
+   "can": "peoples",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "mtp",
+    "pairs": [
+     {
+      "q": "A city at about 12,000 feet; cable cars are its city trains",
+      "a": "La Paz, Bolivia",
+      "near": [
+       "Leadville, Colorado",
+       "Quechua and Aymara villages, Andes"
+      ],
+      "w": "m1"
+     },
+     {
+      "q": "Rice grows on steps that were built by hand up the whole slope",
+      "a": "Ifugao villages, Philippines",
+      "near": [
+       "Quechua and Aymara villages, Andes",
+       "Sherpa villages, Nepal"
+      ],
+      "w": "m2"
+     },
+     {
+      "q": "Potatoes are frozen at night and dried in the sun; they keep for years",
+      "a": "Quechua and Aymara villages, Andes",
+      "near": [
+       "Ifugao villages, Philippines",
+       "highlands of Ethiopia"
+      ],
+      "w": "m3"
+     },
+     {
+      "q": "People near Mount Everest: farmers, traders, hotel owners, doctors, some also guides",
+      "a": "Sherpa villages, Nepal",
+      "near": [
+       "herders of Lesotho",
+       "Swiss Alps"
+      ],
+      "w": "m4"
+     },
+     {
+      "q": "More than 20 million people live above 8,000 feet in this African country",
+      "a": "highlands of Ethiopia",
+      "near": [
+       "herders of Lesotho",
+       "La Paz, Bolivia"
+      ],
+      "w": "m5"
+     },
+     {
+      "q": "A tunnel of 35 miles runs under the peaks",
+      "a": "Swiss Alps",
+      "near": [
+       "Leadville, Colorado",
+       "Sherpa villages, Nepal"
+      ],
+      "w": "m6"
+     },
+     {
+      "q": "For the summer they take sheep and cattle up to high pastures, in a small land in southern Africa",
+      "a": "herders of Lesotho",
+      "near": [
+       "highlands of Ethiopia",
+       "Swiss Alps"
+      ],
+      "w": "m7"
+     },
+     {
+      "q": "Silver was found here at 10,000 feet, and a town grew overnight",
+      "a": "Leadville, Colorado",
+      "near": [
+       "La Paz, Bolivia",
+       "Swiss Alps"
+      ],
+      "w": "m8"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "why-is-it-done-so",
+   "can": "link",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "whym",
+    "items": [
+     {
+      "id": "breath",
+      "show": "Tim flies from the coast to a city at 12,000 feet. He climbs one flight of stairs and has to sit down. A girl who lives there runs past him.",
+      "a": "Her body is used to the thin air",
+      "no": {
+       "Tim is lazy and has not slept enough": "not-in-the-story",
+       "The stairs are steeper for him than they are for her": "air-overlooked"
+      }
+     },
+     {
+      "id": "sick",
+      "show": "On the first day high up your head hurts badly, and you feel sick.",
+      "a": "Tell a grown-up at once",
+      "no": {
+       "Keep going up, for it will get better higher up": "air-overlooked",
+       "Say nothing, so that the hike does not have to stop": "air-overlooked"
+      }
+     },
+     {
+      "id": "city",
+      "show": "A book says: “High mountains are too hard to live in.” Around La Paz, Bolivia, more than a million people live above 11,000 feet.",
+      "a": "Many people live very high up",
+      "no": {
+       "Nothing, for they are only there on vacation": "all-ski",
+       "Nothing, for La Paz lies down by the sea": "nobody-lives-there"
+      }
+     },
+     {
+      "id": "sherpa",
+      "show": "The news says: “He hired three sherpas.” Pasang says: “I am Sherpa, and I am a nurse.”",
+      "a": "Sherpa is the name of her people",
+      "no": {
+       "She used to carry bags up the mountain before she was a nurse": "people-is-a-job",
+       "She is not a real Sherpa": "people-is-a-job"
+      }
+     },
+     {
+      "id": "steps",
+      "show": "A farmer plows straight down the slope. After a storm the soil lies at the bottom.",
+      "a": "level steps with small walls",
+      "no": {
+       "to plow even deeper, so that the rain gets in faster than before": "not-in-the-story",
+       "to plant it in thinner air": "air-for-everything"
+      }
+     },
+     {
+      "id": "pass",
+      "show": "The pass to a valley is closed from November to May. In October the store orders flour, medicine and spare parts.",
+      "a": "Because later no truck gets through",
+      "no": {
+       "Because all of it is cheaper in October than in any other month": "not-in-the-story",
+       "Because the air is thicker then": "air-for-everything"
+      }
+     },
+     {
+      "id": "june",
+      "show": "Lara thinks: people in the Alps ski. What do they do in June?",
+      "a": "they farm, build, teach, make cheese, bake",
+      "no": {
+       "they wait at home until the snow comes back and they can ski": "all-ski",
+       "they move to the sea": "nobody-lives-there"
+      }
+     },
+     {
+      "id": "tunnel",
+      "show": "Two valleys lie side by side. A high ridge is between them. People there speak in two different ways.",
+      "a": "For a long time they met only seldom",
+      "no": {
+       "Thin air changes the voice, so words sound different there": "air-for-everything",
+       "They did not like each other": "not-in-the-story"
+      }
+     },
+     {
+      "id": "guests",
+      "show": "More and more hikers come. The village earns money. In summer the water runs short, and rents go up.",
+      "a": "Guests bring money and also trouble",
+      "no": {
+       "Guests are only good, for they bring money to the village": "not-in-the-story",
+       "Nobody has ever come there": "nobody-lives-there"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "slope-and-steps",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a smooth slope",
+      "b": "a slope with four steps"
+     },
+     {
+      "a": "a slope with four steps that tip downhill",
+      "b": "a slope with four level steps, each with a small rim"
+     },
+     {
+      "a": "a bare slope",
+      "b": "a slope covered with pieces of sponge, like roots and grass"
+     }
+    ]
+   },
+   "materials": "a plastic tray, damp clean play sand or potting soil, a paper cup with small holes in the bottom, cool water, towels",
+   "setup": "A grown-up is beside you and stays | the grown-up makes the holes in the cup | prop up one end of the tray a little | build side by side: {a} and {b}",
+   "ask": "your child says first where the soil will go | let half a cup of rain fall on each from the same height | look: how muddy is the water below? where is the soil now? | draw both | ask: why do people do so much work with stones and baskets? | ask: who has to look after the steps, and what happens if nobody does? | build the second one better and rain again",
+   "watch": [
+    {
+     "see": "uses the same rain for both",
+     "means": "tests fairly",
+     "next": "ask: what else was the same?"
+    },
+    {
+     "see": "pours it all out at once",
+     "means": "likes a flood",
+     "next": "say: that was a storm; which one stood it better?"
+    },
+    {
+     "see": "says: the steps are only for looks",
+     "means": "has seen photos",
+     "next": "ask: where did the water stop?"
+    }
+   ],
+   "safety": "stay beside your child the whole time; empty tray and cups at once after; plastic, not glass; wipe a wet floor; clean play sand or new potting soil, none from beside old walls, roads or places animals use; none in the mouth; wash hands"
+  },
+  {
+   "id": "the-pass-is-closed",
+   "can": "pass",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a made-up village with 60 people, 20 goats, one small shop",
+      "turn": "in January the shop finds that mice have eaten half of the flour"
+     },
+     {
+      "who": "a made-up mountain school with 25 children and two teachers",
+      "turn": "in February one teacher is ill for three weeks"
+     },
+     {
+      "who": "a made-up inn with 8 people and a radio",
+      "turn": "the snow stays a month longer than ever before"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "{who} | the pass is closed from November to March",
+   "ask": "your child writes what must be there in October: food, wood, medicine, things to do, spare parts | crosses out until only the ten most needed are left, and says why | asks: what can we make or mend ourselves? who knows how to do what? | then you say: {turn}; what now? | ask: what would be nice about such a winter? | ask: a tunnel could be built; what would get better, what would be lost?",
+   "watch": [
+    {
+     "see": "thinks of who can do what",
+     "means": "sees people as a store, too",
+     "next": "ask: what would you teach the others?"
+    },
+    {
+     "see": "thinks of food only",
+     "means": "that comes first",
+     "next": "ask: somebody has a toothache: what now?"
+    },
+    {
+     "see": "would build the tunnel at once",
+     "means": "looks for a lasting way",
+     "next": "ask: who would come through it then?"
+    }
+   ],
+   "safety": "made-up; talk and paper only"
+  }
+ ],
+ "left_out": {
+  "climbing, steep slopes, ice": "not for a card",
+  "why the air gets thinner, in numbers": "a physics page",
+  "avalanche rescue": "for trained people; children: only with a grown-up, and stay on open paths"
+ },
+ "sources": [
+  "https://theworld.org/stories/2025/03/10/la-pazs-cable-car-system-the-worlds-longest-and-highest-is-cutting-down-commute-times",
+  "https://www.culturalsurvival.org/publications/cultural-survival-quarterly/native-american-reservations-africa",
+  "https://en.wikipedia.org/wiki/La_Paz",
+  "https://en.wikipedia.org/wiki/Terrace_(earthworks)",
+  "https://en.wikipedia.org/wiki/Rice_Terraces_of_the_Philippine_Cordilleras",
+  "https://en.wikipedia.org/wiki/Chuño",
+  "https://en.wikipedia.org/wiki/Sherpa_people",
+  "https://en.wikipedia.org/wiki/High-altitude_adaptation_in_humans",
+  "https://en.wikipedia.org/wiki/Altitude_sickness",
+  "https://en.wikipedia.org/wiki/Gotthard_Base_Tunnel",
+  "https://en.wikipedia.org/wiki/Transhumance",
+  "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+  "https://en.wikipedia.org/wiki/Yak",
+  "avalanche knowledge of Switzerland and Austria: UNESCO list 2018",
+  "from memory, please check: water boils at a lower heat high up, so beans take longer"
+ ],
+ "lines": {
+  "mt": "high in the mountains. what is behind it?",
+  "mt.s": "on a slope things roll, slide and are hard to reach",
+  "mt.a": "there is less air in each breath up there",
+  "mt.c": "it gets colder the higher one goes",
+  "mtp": "which place or people is it?",
+  "mtp.why": "look for the word that fits only one of them",
+  "mtp.m1": "about 750,000 people live there; for many the way to work is much shorter by cable car than on the crowded streets",
+  "mtp.m2": "water comes from the forest above; Ifugao people still farm there",
+  "mtp.m3": "they are called chuño",
+  "mtp.m4": "Sherpa is the name of a people and not of a job",
+  "mtp.m5": "most of them farm; their bodies are used to the thin air",
+  "mtp.m6": "opened in 2016, for trains; people there have also long known how to read the snow",
+  "mtp.m7": "they come down before the cold; people in many mountains do so",
+  "mtp.m8": "it is still one of the highest towns in the United States",
+  "whym.breath": "Why?",
+  "whym.breath.why": "each breath holds less oxygen up there; after some days Tim will do better",
+  "whym.sick": "What do you do?",
+  "whym.sick.why": "it can be the height; then one goes no higher, and goes down if it does not get better",
+  "whym.city": "What is wrong with the book?",
+  "whym.city.why": "they have schools, buses, markets and a university there",
+  "whym.sherpa": "What does she mean?",
+  "whym.sherpa.why": "many guides on Everest are Sherpa; many Sherpa are something else",
+  "whym.steps": "What would help?",
+  "whym.steps.why": "on a step the water stands still and sinks in; people do this in the Andes, in Asia and in many other places",
+  "whym.pass": "Why in October?",
+  "whym.pass.why": "who lives there plans half a year ahead",
+  "whym.june": "What is a good answer?",
+  "whym.june.why": "most people there have the same kinds of jobs as elsewhere",
+  "whym.tunnel": "How may that have come about?",
+  "whym.tunnel.why": "mountains can keep people apart; a tunnel or a road can join them",
+  "whym.guests": "What is true?",
+  "whym.guests.why": "some places let in only a certain number of people a day"
+ }
+}

@@ -1,0 +1,139 @@
+{
+ "title": "Big events in United States history",
+ "intro": "Your child is learning about events that changed how people live in the United States, and to ask for whom things changed and who had to wait.",
+ "errors": {
+  "event-for-effect": {
+   "means": "Both are told in one breath, so your child may be mixing them up.",
+   "next": "Ask, \"Is that what happened on the day, or what was different afterward?\""
+  },
+  "effect-for-event": {
+   "means": "Both are told in one breath, so your child may be mixing them up.",
+   "next": "Ask, \"What did somebody do on that day?\""
+  },
+  "free-for-all-at-once": {
+   "means": "The words of the law say \"all.\"",
+   "next": "Ask, \"Who still had to wait?\""
+  },
+  "one-person-did-it": {
+   "means": "One name stands on the holiday.",
+   "next": "Ask, \"Who wrote, walked, paid, went to court?\""
+  },
+  "long-gone": {
+   "means": "It is long ago, so it may seem to have nothing to do with today.",
+   "next": "Ask, \"What would be different today without it?\""
+  },
+  "only-good-days": {
+   "means": "Holidays are about good days.",
+   "next": "Ask, \"Who would tell this day differently?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may know part of it.",
+   "next": "Put the two side by side. Ask which word in the clue fits only one of them."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met it yet, or may be guessing.",
+   "next": "Read the lesson lines again, two at a time."
+  }
+ },
+ "tasks": {
+  "what-happened-or-what-changed": {
+   "title": "Happened or changed?",
+   "about": "This checks whether your child can tell an event from what it changed."
+  },
+  "what-is-behind-this-day": {
+   "title": "What is behind it?",
+   "about": "This checks whether your child can find the event behind something we see today."
+  },
+  "who-had-to-wait": {
+   "title": "Who had to wait?",
+   "about": "This checks whether your child can ask for whom an event changed something."
+  },
+  "before-and-after": {
+   "title": "Before and after",
+   "materials": "Paper and a pencil.",
+   "setup": "These people are made up, in a real time: {who}. The event is {ev}.",
+   "say": "Your child draws or writes two boxes: a day before the event, and a day some years after it. Ask, \"What is different? What is the same? Who had worked for it?\" Look for one name in a library book, best one that is not famous. Then say, \"Think of {not}. For whom was it not over?\" Your child writes one sentence: \"This event matters today, because ...\"",
+   "watch": [
+    {
+     "see": "Names a change that one can see in a day.",
+     "means": "Your child has grasped why it matters.",
+     "next": "Ask, \"What would be so today if it had not happened?\""
+    },
+    {
+     "see": "Writes the date and the name of the law only.",
+     "means": "Your child may have learned that it is about dates.",
+     "next": "Ask, \"And what does the person do at noon?\""
+    },
+    {
+     "see": "Says, \"Then all was well.\"",
+     "means": "Your child likes a good end.",
+     "next": "Ask, \"Who was still waiting?\""
+    }
+   ],
+   "safety": "Tell it and draw it, and do not act it out. If your family has lived through such a thing, your child may tell of it or not."
+  },
+  "a-big-day-elsewhere": {
+   "title": "A big day elsewhere",
+   "materials": "A library book or an encyclopedia, looked at together. Paper and a pencil.",
+   "setup": "The country is {c}.",
+   "say": "Look together for its most important holiday. Ask, \"What happened on that day?\" Your child answers five questions: What was it like before? Who worked for a change? What changed? Who had to wait? What do people do on that day now? Ask, \"Is there something like it in the United States? What is different? Which event would a child in {c} find strange that it is missing in our books?\" Your child writes a card with three sentences for this day.",
+   "watch": [
+    {
+     "see": "Finds what is alike and what is not.",
+     "means": "Your child compares fairly.",
+     "next": "Ask, \"Did the two countries know of each other then?\""
+    },
+    {
+     "see": "Says, \"Ours is more important.\"",
+     "means": "Your child loves home.",
+     "next": "Say, \"For us it is. And for a child there?\""
+    },
+    {
+     "see": "Finds two sources that differ.",
+     "means": "Your child reads closely.",
+     "next": "Write down both, and look for a third."
+    }
+   ],
+   "safety": "Go on the internet together."
+  }
+ },
+ "lines": {
+  "ev": "This is about the United States. What happened, or what was different afterward? Tap one. Then tap the check mark.",
+  "ev.h": "Somebody did it on a certain day.",
+  "ev.d": "It is what the event changed for people, for a long time.",
+  "root": "We see this today in the United States. What is behind it? Tap one. Then tap the check mark.",
+  "root.why": "Ask what must have happened first.",
+  "root.m1": "On July 4, 1776 the colonies said that they did not belong to Britain any more. Most names were signed in August.",
+  "root.m2": "On June 19, 1865 about 250,000 people there heard that they were free, more than two years after the paper that said so.",
+  "root.m3": "Since 1791 the government may not forbid free speech or a free press.",
+  "root.m4": "Women had worked for it for more than 70 years.",
+  "root.m5": "In 1838 and 1839 soldiers forced Cherokee people to leave, and about 4,000 died. The nation lives on, and in North Carolina the Eastern Band, too.",
+  "root.m6": "In 1954 the highest court said that separate schools are not equal.",
+  "root.m7": "Before that, many hotels, restaurants and pools did just that.",
+  "root.m8": "It was signed in 1990, after disabled people had left their wheelchairs and crawled up the steps of the Capitol.",
+  "root.m9": "In 1872 it became the first national park. Native peoples had lived and hunted there for thousands of years, and 27 tribes have ties to it today.",
+  "root.m10": "There is no air there. Armstrong and Aldrin walked, Collins flew around the Moon, and thousands had worked on it.",
+  "root.m11": "About 122,000 people had been locked up, and nearly 70,000 were citizens. They had done nothing wrong.",
+  "root.m12": "It was finished in 1869. About 10,000 Chinese workers had built the hardest part, for less pay than others.",
+  "whose.equal": "What is true? Tap one. Then tap the check mark.",
+  "whose.equal.why": "People who fought against slavery used these words later. They asked the country to keep what it had written.",
+  "whose.texas": "Why did it take so long? Tap one. Then tap the check mark.",
+  "whose.texas.why": "The war had to be won first. Then an army came with the order.",
+  "whose.women": "What is fair to say about 1920? Tap one. Then tap the check mark.",
+  "whose.women.why": "It was one step for many, and others had to go on working for it.",
+  "whose.native": "What does this show? Tap one. Then tap the check mark.",
+  "whose.native.why": "Two states with many Native people gave in only after court cases in 1948.",
+  "whose.rail": "What is missing? Tap one. Then tap the check mark.",
+  "whose.rail.why": "They got less pay than others, and 13 years later a law kept other Chinese workers out.",
+  "whose.camps": "Why do we learn about it? Tap one. Then tap the check mark.",
+  "whose.camps.why": "People had been locked up because of where their families came from. A country can name its own wrong.",
+  "whose.king": "What would you add? Tap one. Then tap the check mark.",
+  "whose.king.why": "People walked, sat in, went to jail, taught and sued.",
+  "whose.stairs": "What did they show? Tap one. Then tap the check mark.",
+  "whose.stairs.why": "Everybody could see it now. They had asked for the law for years.",
+  "whose.other": "Which country is \"our country\" for him? Tap one. Then tap the check mark.",
+  "whose.other.why": "\"Our country\" is a word that points to whoever says it. So a good page says which one it means.",
+  "whose.moon": "What is right? Tap one. Then tap the check mark.",
+  "whose.moon.why": "Some people sewed the suits, others wrote the programs. The day is only the tip of it."
+ }
+}

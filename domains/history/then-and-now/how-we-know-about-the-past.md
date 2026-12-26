@@ -24,21 +24,32 @@ status: draft
 We were not alive hundreds of years ago, so how do we know what happened? Historians use many kinds of evidence to learn about the past: written records like books and diaries, physical objects like tools and buildings, photographs and paintings, and stories passed down through generations. By studying this evidence carefully, we can piece together a picture of how people lived, what they believed, and what happened long ago. The more evidence we find, the better we understand the past.
 
 ## How It's Best Learned
-Play a "history mystery" game: give children a set of clues (a photo, an object, a short written description) and have them figure out what time period the clues are from and what life was like. Discuss the different types of evidence historians use and have children sort examples into categories (written, physical, visual, oral). Visit a library or museum to see how evidence is preserved. Have children think about what evidence of THEIR lives might survive for future historians.
+1. Ask one question about old times, such as: What did people eat in winter?
+2. Think of four kinds of traces: written words, things, pictures, and what people tell.
+3. Which of them could answer it? Think of a cookbook, a pot, a painting of a kitchen or an old cook.
+4. With a grown-up, look for two of them in a library or on the page of a museum.
+5. Do they agree? Then you can be surer.
+6. Write what is known, what is likely and what is open.
+
+If you are stuck, ask: Who could have known it? How could it have come down to us?
+
+Things in the ground stay there. Tell a grown-up or a museum.
 
 ## Common Misconceptions
-- Children may think we know everything about the past (there is a lot we do not know, especially about times and places where few records survived).
-- Some children believe history is just memorizing facts (history is actually about asking questions, gathering evidence, and interpreting what it means).
-- Children may think only written records count as evidence (physical artifacts, art, buildings, and oral traditions are all important sources of knowledge about the past).
+- You may think: only writing counts. Peoples of the Pacific coast told of a great earthquake for 300 years. Trees and a Japanese book agree with them.
+- You may think: we know all of it. Many knots in the cords of the Inca cannot be read yet.
+- You may think: nobody can know, for nobody was there. When several traces say the same, we can be quite sure.
+- You may think: history is a list of dates. It begins with a question.
+- You may think: no letters, no story. Many people could not write or were not allowed to. Look for other traces of them.
 
 ## Questions
 
 ```yaml
-- question: "Which of these helps historians learn about the past?"
+- question: "You want to know in which year a beam in an old house was cut. What can tell you?"
   type: multiple-choice
-  options: ["Only textbooks written recently", "Written records, artifacts, photographs, buildings, and oral stories", "Only things they see on television", "Only things they imagine"]
+  options: ["a song about the house", "the rings in the wood", "the color of the front door", "a photo of the street from last summer"]
   answer: 1
-  explanation: "Historians use many types of evidence: written records like diaries and letters, physical artifacts like tools and clothing, visual sources like photographs and paintings, buildings and ruins, and oral stories passed down through generations."
+  explanation: "A tree adds one ring each year, wide in good years and narrow in dry ones. The pattern can be matched with other old wood."
 
 - question: "We know everything there is to know about every time period in history."
   type: true-false
@@ -50,11 +61,11 @@ Play a "history mystery" game: give children a set of clues (a photo, an object,
   answer: "Photographs, videos, websites, books, buildings, everyday objects like phones and toys, and stories told by people alive today would all be evidence of life in our time."
   explanation: "A good answer names several types of evidence that people create today — digital records, physical objects, buildings, media — and explains that these would serve as primary sources for future historians."
 
-- question: "What do historians do when they study the past?"
+- question: "Two letters tell of the same storm. They do not agree. What does a historian do?"
   type: multiple-choice
-  options: ["They make up stories based on their imagination", "They gather evidence from many sources, ask questions, and piece together a picture of what happened", "They only read one book and accept everything it says", "They use a time machine"]
-  answer: 1
-  explanation: "Historians are like detectives. They gather evidence from many different sources, ask questions about what the evidence means, consider different perspectives, and carefully piece together an understanding of what happened in the past."
+  options: ["choose the letter with the nicer handwriting", "say that there was no storm", "look for a third trace", "mix the two and guess the rest"]
+  answer: 2
+  explanation: "A ship’s log, a newspaper or a broken roof beam may help. The more kinds of traces agree, the surer we can be."
 
 - question: "The only way to learn about the past is by reading books."
   type: true-false
@@ -72,4 +83,4 @@ Some of the most interesting evidence comes from **oral traditions** — stories
 
 But evidence does not always give us the full picture. Sometimes records have been lost or destroyed. Sometimes the only accounts that survived were written by one group of people and do not include other perspectives. That is why historians try to find **as many different sources as possible** and compare them. When multiple sources agree, historians can be more confident about what happened. When sources disagree, they have to think carefully about why.
 
-**What about you?** Think about the evidence your life is creating right now. The photos your family takes, the objects in your room, the stories your grandparents tell — all of these could be evidence for future historians trying to understand life in our time. In a way, we are all leaving clues for the future, every single day.
+**And today?** Think about the traces that a town leaves now: signs, buildings, bills, songs and messages on phones. Which will still be there in 200 years? Some will be gone, and nobody will be able to open the old files. What would people then get wrong about us? So historians say what they know, what is likely and what is still open.

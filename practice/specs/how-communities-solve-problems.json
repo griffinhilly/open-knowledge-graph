@@ -1,0 +1,622 @@
+{
+ "topic": "how-communities-solve-problems",
+ "understand": {
+  "steps": "find out what is wrong, think up ways, do one, check whether it worked",
+  "cause": "what one sees first is often only the sign; the cause lies behind it",
+  "ask": "ask those who have the problem",
+  "pick": "each way costs something and helps somebody more than others",
+  "check": "count before and after; if it did not work, begin again",
+  "who": "neighbors and government both do it; children can notice, count, ask and write"
+ },
+ "can": {
+  "steps": {
+   "claim": "recognize",
+   "does": "knows at which step of solving a problem people are"
+  },
+  "cause": {
+   "claim": "explain",
+   "does": "looks for the cause, asks people, and checks"
+  },
+  "why": {
+   "claim": "produce",
+   "does": "asks on until it comes to a cause that one can change"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "compares two ways and plans how to check"
+  }
+ },
+ "errors": {
+  "skips-finding-out": {
+   "looks": "jumps over finding out",
+   "suggests": "an answer comes to mind at once",
+   "next": "ask: do we know yet why it is so?"
+  },
+  "idea-for-deed": {
+   "looks": "takes an idea for the deed",
+   "suggests": "it was said aloud, so it feels done",
+   "next": "ask: is anything different outside already?"
+  },
+  "deed-for-check": {
+   "looks": "mixes up doing it and checking it",
+   "suggests": "both come late",
+   "next": "ask: do they change something or do they look what has changed?"
+  },
+  "sign-for-cause": {
+   "looks": "stays with what one sees first",
+   "suggests": "the sign is easy to see",
+   "next": "ask: and why is that so?"
+  },
+  "done-is-solved": {
+   "looks": "thinks that done means solved",
+   "suggests": "the work is finished",
+   "next": "ask: how would we know that it helped?"
+  },
+  "loud-or-first": {
+   "looks": "takes the first or the loudest idea",
+   "suggests": "wants to begin",
+   "next": "ask: what is bad about it? who has another?"
+  },
+  "only-the-mayor": {
+   "looks": "leaves it to the government or to one person",
+   "suggests": "they have the power",
+   "next": "ask: which part could neighbors do?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-step-are-they-at",
+   "can": "steps",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "step",
+    "groups": {
+     "f": "finding out what is wrong",
+     "i": "thinking up ways",
+     "d": "doing it",
+     "c": "checking whether it worked"
+    },
+    "items": [
+     {
+      "t": "They count how many cars pass the school at eight.",
+      "g": "f",
+      "e": {
+       "i": "skips-finding-out",
+       "d": "skips-finding-out",
+       "c": "deed-for-check"
+      }
+     },
+     {
+      "t": "“We could put a bench there, or two.”",
+      "g": "i",
+      "e": {
+       "f": "skips-finding-out",
+       "d": "idea-for-deed",
+       "c": "deed-for-check"
+      }
+     },
+     {
+      "t": "Workers paint the stripes on the street.",
+      "g": "d",
+      "e": {
+       "f": "skips-finding-out",
+       "i": "idea-for-deed",
+       "c": "deed-for-check"
+      }
+     },
+     {
+      "t": "After a month they count the cars again.",
+      "g": "c",
+      "e": {
+       "f": "skips-finding-out",
+       "i": "idea-for-deed",
+       "d": "done-is-solved"
+      }
+     },
+     {
+      "t": "“Since when has the light been out?”",
+      "g": "f",
+      "e": {
+       "i": "skips-finding-out",
+       "d": "skips-finding-out",
+       "c": "deed-for-check"
+      }
+     },
+     {
+      "t": "Each one writes three ideas on a card.",
+      "g": "i",
+      "e": {
+       "f": "skips-finding-out",
+       "d": "idea-for-deed",
+       "c": "deed-for-check"
+      }
+     },
+     {
+      "t": "A crew screws in the new lamp.",
+      "g": "d",
+      "e": {
+       "f": "skips-finding-out",
+       "i": "idea-for-deed",
+       "c": "deed-for-check"
+      }
+     },
+     {
+      "t": "“Is it easier for you now with the ramp?”",
+      "g": "c",
+      "e": {
+       "f": "skips-finding-out",
+       "i": "idea-for-deed",
+       "d": "done-is-solved"
+      }
+     },
+     {
+      "t": "They ask bus riders why they are late.",
+      "g": "f",
+      "e": {
+       "i": "skips-finding-out",
+       "d": "skips-finding-out",
+       "c": "deed-for-check"
+      }
+     },
+     {
+      "t": "“What if the bus came ten minutes earlier?”",
+      "g": "i",
+      "e": {
+       "f": "skips-finding-out",
+       "d": "idea-for-deed",
+       "c": "deed-for-check"
+      }
+     },
+     {
+      "t": "The first bus leaves ten minutes earlier today.",
+      "g": "d",
+      "e": {
+       "f": "skips-finding-out",
+       "i": "idea-for-deed",
+       "c": "deed-for-check"
+      }
+     },
+     {
+      "t": "They compare the photos from before and after.",
+      "g": "c",
+      "e": {
+       "f": "skips-finding-out",
+       "i": "idea-for-deed",
+       "d": "done-is-solved"
+      }
+     },
+     {
+      "t": "Two people write down where the water stands after rain.",
+      "g": "f",
+      "e": {
+       "i": "skips-finding-out",
+       "d": "skips-finding-out",
+       "c": "deed-for-check"
+      }
+     },
+     {
+      "t": "They compare what a fence and a hedge would cost.",
+      "g": "i",
+      "e": {
+       "f": "skips-finding-out",
+       "d": "idea-for-deed",
+       "c": "deed-for-check"
+      }
+     },
+     {
+      "t": "Six neighbors set up the bench.",
+      "g": "d",
+      "e": {
+       "f": "skips-finding-out",
+       "i": "idea-for-deed",
+       "c": "deed-for-check"
+      }
+     },
+     {
+      "t": "The bench is there, but does anybody sit on it?",
+      "g": "c",
+      "e": {
+       "f": "skips-finding-out",
+       "i": "idea-for-deed",
+       "d": "done-is-solved"
+      }
+     },
+     {
+      "t": "“Who has trouble with the heavy gate, and why?”",
+      "g": "f",
+      "e": {
+       "i": "skips-finding-out",
+       "d": "skips-finding-out",
+       "c": "deed-for-check"
+      }
+     },
+     {
+      "t": "“A sign might do it, or a painted line.”",
+      "g": "i",
+      "e": {
+       "f": "skips-finding-out",
+       "d": "idea-for-deed",
+       "c": "deed-for-check"
+      }
+     },
+     {
+      "t": "The town puts a ramp beside the steps.",
+      "g": "d",
+      "e": {
+       "f": "skips-finding-out",
+       "i": "idea-for-deed",
+       "c": "deed-for-check"
+      }
+     },
+     {
+      "t": "The list shows: only half as many falls as last year.",
+      "g": "c",
+      "e": {
+       "f": "skips-finding-out",
+       "i": "idea-for-deed",
+       "d": "done-is-solved"
+      }
+     },
+     {
+      "t": "They ask children why nobody uses the swings.",
+      "g": "f",
+      "e": {
+       "i": "skips-finding-out",
+       "d": "skips-finding-out",
+       "c": "deed-for-check"
+      }
+     },
+     {
+      "t": "They vote on which of the four plans to try.",
+      "g": "i",
+      "e": {
+       "f": "skips-finding-out",
+       "d": "idea-for-deed",
+       "c": "deed-for-check"
+      }
+     },
+     {
+      "t": "The library opens on a Sunday for the first time.",
+      "g": "d",
+      "e": {
+       "f": "skips-finding-out",
+       "i": "idea-for-deed",
+       "c": "deed-for-check"
+      }
+     },
+     {
+      "t": "They ask whether the new lamp shines in bedrooms.",
+      "g": "c",
+      "e": {
+       "f": "skips-finding-out",
+       "i": "idea-for-deed",
+       "d": "done-is-solved"
+      }
+     },
+     {
+      "t": "She notes on which days the bins are full.",
+      "g": "f",
+      "e": {
+       "i": "skips-finding-out",
+       "d": "skips-finding-out",
+       "c": "deed-for-check"
+      }
+     },
+     {
+      "t": "“How about sharing one snow shovel?”",
+      "g": "i",
+      "e": {
+       "f": "skips-finding-out",
+       "d": "idea-for-deed",
+       "c": "deed-for-check"
+      }
+     },
+     {
+      "t": "Twenty new trees go into the ground.",
+      "g": "d",
+      "e": {
+       "f": "skips-finding-out",
+       "i": "idea-for-deed",
+       "c": "deed-for-check"
+      }
+     },
+     {
+      "t": "Since the change, is the bus really on time?",
+      "g": "c",
+      "e": {
+       "f": "skips-finding-out",
+       "i": "idea-for-deed",
+       "d": "done-is-solved"
+      }
+     },
+     {
+      "t": "They look on a map where people have fallen.",
+      "g": "f",
+      "e": {
+       "i": "skips-finding-out",
+       "d": "skips-finding-out",
+       "c": "deed-for-check"
+      }
+     },
+     {
+      "t": "They ask another town for ideas.",
+      "g": "i",
+      "e": {
+       "f": "skips-finding-out",
+       "d": "idea-for-deed",
+       "c": "deed-for-check"
+      }
+     },
+     {
+      "t": "The clerk hangs up signs in three languages.",
+      "g": "d",
+      "e": {
+       "f": "skips-finding-out",
+       "i": "idea-for-deed",
+       "c": "deed-for-check"
+      }
+     },
+     {
+      "t": "The bins are still full: it did not help.",
+      "g": "c",
+      "e": {
+       "f": "skips-finding-out",
+       "i": "idea-for-deed",
+       "d": "done-is-solved"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "look-behind-the-sign",
+   "can": "cause",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "behind",
+    "items": [
+     {
+      "id": "pump",
+      "show": "London, 1854: many people on one street fall ill and die. Dr. John Snow asks from door to door. Most of the sick had drunk from one water pump. The handle of the pump is taken off.",
+      "a": "where the sickness came from",
+      "no": {
+       "who in the street was to blame for being ill": "sign-for-cause",
+       "how one makes sick people well": "idea-for-deed"
+      }
+     },
+     {
+      "id": "bins",
+      "show": "Paper lies all over the park. The one trash can is full by noon.",
+      "a": "There are too few cans, or they are emptied too seldom",
+      "no": {
+       "Paper likes to lie on grass": "sign-for-cause",
+       "All of the people who come to this park are bad people who do not care": "sign-for-cause"
+      }
+     },
+     {
+      "id": "swing",
+      "show": "Nobody uses the new playground. The town wants to buy a bigger slide. Then somebody asks the children. They say: “There is no shade.”",
+      "a": "trees or a roof for shade",
+      "no": {
+       "the bigger slide, for that is what the town has already chosen": "loud-or-first",
+       "a sign that says: please play": "sign-for-cause"
+      }
+     },
+     {
+      "id": "curb",
+      "show": "Curbs were cut down so that wheelchairs can cross the street. Now people with strollers, suitcases and carts use them, too.",
+      "a": "What helps some can help many",
+      "no": {
+       "It was wrong, for it was meant for wheelchairs only and not for all": "done-is-solved",
+       "Nobody needed it": "sign-for-cause"
+      }
+     },
+     {
+      "id": "sign",
+      "show": "In May the town hangs up a sign: slow down! In June cars go as fast as before.",
+      "a": "Try another way, such as a bump in the road",
+      "no": {
+       "Be content, for the sign has been put up and the work is done": "done-is-solved",
+       "Hang up the same sign once more": "loud-or-first"
+      }
+     },
+     {
+      "id": "loud",
+      "show": "At a meeting Mr. Hall is the loudest: “A fence!” Two others have ideas, but they do not get a word in.",
+      "a": "Each one says or writes an idea before they choose",
+      "no": {
+       "Take the fence, for then the meeting is over": "loud-or-first",
+       "Send all of them home and let the mayor decide everything alone": "only-the-mayor"
+      }
+     },
+     {
+      "id": "mayor",
+      "show": "An old lamp on Elm Street has been dark for weeks. All think: the town must know that by now.",
+      "a": "Somebody tells the town office about it",
+      "no": {
+       "Wait, for the mayor walks down each street every single night": "only-the-mayor",
+       "Hang up a sign that says: it is dark here": "idea-for-deed"
+      }
+     },
+     {
+      "id": "some",
+      "show": "A town closes a street to cars. Children can play now. The old baker can no longer get his flour.",
+      "a": "For some it is, and a new problem has come up",
+      "no": {
+       "Yes, for the children can play and that was the plan": "done-is-solved",
+       "No, so all must be as it was": "loud-or-first"
+      }
+     },
+     {
+      "id": "class",
+      "show": "The bus to school is late each Monday. Your class would like to help.",
+      "a": "Write down for three weeks when it comes",
+      "no": {
+       "Nothing at all, for only grown-ups can do something about buses": "only-the-mayor",
+       "Tell the driver that he is lazy": "sign-for-cause"
+      }
+     },
+     {
+      "id": "food",
+      "show": "After a flood many people have no kitchen. The food bank has plenty of rice and dry beans.",
+      "a": "Meals that are cooked already",
+      "no": {
+       "Even more rice, for one can never have enough of it in a flood": "skips-finding-out",
+       "Nothing, for there is food": "sign-for-cause"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "why-why-why",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "the library is empty on Saturdays",
+      "chain": "people cannot get there; the bus does not run then; the town thinks nobody rides on Saturdays; nobody has asked"
+     },
+     {
+      "p": "on the way to school there is a big puddle each time it rains",
+      "chain": "the water does not run off; the drain is blocked by leaves; in fall nobody clears it"
+     },
+     {
+      "p": "the new neighbors never come to the street party",
+      "chain": "they did not know of it; the note was in one language only; nobody had thought of it"
+     },
+     {
+      "p": "the lost-and-found box is so full that nobody finds a thing",
+      "chain": "things lie there for months; no names in them; nobody has the job of sorting"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "a made-up problem: {p} | keep one possible chain in mind: {chain}",
+   "ask": "your child asks: why? you give one answer; it asks again; at least four times | your child writes the answers one below the other | ask: at which of these could one do something? what would it be? | find a second way at another place in the chain | ask: how would we know after a month that it helped? what would we count? | ask: whom should we ask before we begin?",
+   "watch": [
+    {
+     "see": "chooses a cause and not the sign",
+     "means": "looks behind it",
+     "next": "ask: and what would still be left?"
+    },
+    {
+     "see": "has an answer after the first why",
+     "means": "wants to help fast",
+     "next": "write it down, then go on asking"
+    },
+    {
+     "see": "finds somebody to blame",
+     "means": "that is a kind of answer, too",
+     "next": "ask: and why did this person do so?"
+    }
+   ],
+   "safety": "talk and paper; blocked drains, lamps and litter outside are work for grown-ups"
+  },
+  {
+   "id": "two-ways-and-a-test",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "at noon the line for lunch is so long that some have no time to eat",
+      "a": "two groups come one after the other",
+      "b": "a second table with cold food"
+     },
+     {
+      "p": "balls from the playground land in Mrs. Ito’s garden",
+      "a": "a high net",
+      "b": "the goal moves to the other side"
+     },
+     {
+      "p": "the elevator is broken for two weeks, and one boy uses a wheelchair",
+      "a": "his class moves down to the ground floor",
+      "b": "his lessons are sent home to him"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "made-up: {p} | way one: {a} | way two: {b}",
+   "ask": "your child makes a table: what does it cost, who is helped, who has a new bother? | ask: whom should we ask first? what might this person say? | play that person, as yourself | your child chooses, or mixes the two, or finds a third | then the test: what do we count before? what do we count after? when? | ask: at which number would we say: it did not work?",
+   "watch": [
+    {
+     "see": "asks the one who has the problem",
+     "means": "knows who knows most",
+     "next": "ask: what if there are two people with two wishes?"
+    },
+    {
+     "see": "looks at the cost only",
+     "means": "thrifty",
+     "next": "ask: who pays in another way, with time or with being left out?"
+    },
+    {
+     "see": "has no test",
+     "means": "thinks that done is solved",
+     "next": "ask: how will the principal know in a month?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "who does what, and in which order": "how-communities-work-together",
+  "who has to pay and who decides": "citizenship and government pages",
+  "children who pick up litter": "glass, needles, batteries: for grown-ups",
+  "two groups against each other": "conflict-in-communities"
+ },
+ "sources": [
+  "https://ssir.org/articles/entry/the_curb_cut_effect",
+  "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak",
+  "https://en.wikipedia.org/wiki/Curb_cut_effect",
+  "plain reasoning; all towns are made up"
+ ],
+ "lines": {
+  "step": "a made-up town. what are the people doing?",
+  "step.f": "they ask, look and count; nobody has chosen a way yet",
+  "step.i": "they say what one could do; nothing has been done yet",
+  "step.d": "something in the town is being changed",
+  "step.c": "it is done, and they look what is different now",
+  "behind.pump": "What did his questions help to find?",
+  "behind.pump.why": "the water was dirty; a pastor, Henry Whitehead, knew the families and helped to find out how it had begun",
+  "behind.bins": "What is probably behind it?",
+  "behind.bins.why": "if one only cleans up, it looks the same next week",
+  "behind.swing": "What would help?",
+  "behind.swing.why": "the people who have the problem often know the cause",
+  "behind.curb": "What does this show?",
+  "behind.curb.why": "disabled people had pushed for it; people call it the curb-cut effect",
+  "behind.sign": "What now?",
+  "behind.sign.why": "done is not yet solved; they knew it because they had measured again",
+  "behind.loud": "What helps the group?",
+  "behind.loud.why": "the best idea may sit with somebody quiet",
+  "behind.mayor": "What is the next good step?",
+  "behind.mayor.why": "lamps are work for trained people, but they have to hear of it",
+  "behind.some": "Is it solved?",
+  "behind.some.why": "perhaps the flour truck may come in before eight",
+  "behind.class": "What can children do first?",
+  "behind.class.why": "with a list in hand it is easy to write a good letter",
+  "behind.food": "What is missing?",
+  "behind.food.why": "ask first: what can you use right now?"
+ }
+}

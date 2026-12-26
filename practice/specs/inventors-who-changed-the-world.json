@@ -1,0 +1,785 @@
+{
+ "topic": "inventors-who-changed-the-world",
+ "understand": {
+  "steps": "inventing is: notice a problem, use ideas that are there, try, change, try again",
+  "chain": "nearly every invention stands on older ones",
+  "team": "behind one name stand helpers, and sometimes somebody who was cheated of the honor",
+  "who": "inventors were women and men of many peoples; some had to fight to be allowed",
+  "two-sides": "an invention can help some and harm others, sometimes much later",
+  "whole": "inventors had faults like other people"
+ },
+ "can": {
+  "steps": {
+   "claim": "recognize",
+   "does": "knows three things that inventors do again and again"
+  },
+  "who": {
+   "claim": "recognize",
+   "does": "knows inventors of many peoples and what they made"
+  },
+  "whole": {
+   "claim": "explain",
+   "does": "sees helpers, older ideas and harm behind a famous name"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "goes through noticing, trying and changing with paper"
+  },
+  "need": {
+   "claim": "transfer",
+   "does": "finds out what somebody needs before thinking up a thing"
+  }
+ },
+ "errors": {
+  "takes-trying-for-noticing": {
+   "looks": "mixes up seeing the problem and trying something out",
+   "suggests": "both are about something that does not work",
+   "next": "ask: does somebody only see it, or do something?"
+  },
+  "overlooks-the-older-idea": {
+   "looks": "does not see that an older idea is used",
+   "suggests": "inventions are told as brand-new",
+   "next": "ask: where did they get that from?"
+  },
+  "takes-all-for-borrowing": {
+   "looks": "calls it an older idea though it is the own work",
+   "suggests": "may look at the thing and not at what is done",
+   "next": "ask: what does the person do here?"
+  },
+  "flash-of-genius": {
+   "looks": "thinks that it came in one moment",
+   "suggests": "movies show a lamp over the head",
+   "next": "ask: how many tries does the story tell of?"
+  },
+  "one-alone": {
+   "looks": "gives it to one person",
+   "suggests": "one name stands in the book",
+   "next": "ask: who built it, paid, tested, or had done half of it before?"
+  },
+  "always-good": {
+   "looks": "thinks that an invention is good for all",
+   "suggests": "we hear what it can do",
+   "next": "ask: who was worse off with it?"
+  },
+  "not-allowed-so-not-able": {
+   "looks": "thinks that somebody who was shut out could not do it",
+   "suggests": "few of them are in the books",
+   "next": "ask: what stood in the way?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "mixes up two that are alike in some way",
+   "suggests": "may know part of it",
+   "next": "put the two side by side: which word in the clue fits only one of them?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does not fit at all",
+   "suggests": "has not met it yet, or is guessing",
+   "next": "read the lesson lines again, two at a time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-step-is-it",
+   "can": "steps",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "step",
+    "groups": {
+     "s": "noticing a problem",
+     "b": "using an idea that is already there",
+     "t": "trying it out and changing it"
+    },
+    "items": [
+     {
+      "t": "Ana sees her grandfather struggle with small buttons.",
+      "g": "s",
+      "e": {
+       "b": "takes-all-for-borrowing",
+       "t": "takes-trying-for-noticing"
+      }
+     },
+     {
+      "t": "Her clip works like the claw of a crab.",
+      "g": "b",
+      "e": {
+       "s": "overlooks-the-older-idea",
+       "t": "overlooks-the-older-idea"
+      }
+     },
+     {
+      "t": "The third lid leaks, so she makes the edge thicker.",
+      "g": "t",
+      "e": {
+       "s": "takes-trying-for-noticing",
+       "b": "takes-all-for-borrowing"
+      }
+     },
+     {
+      "t": "“Why do the plates chip each time?” asks Mrs. Cook.",
+      "g": "s",
+      "e": {
+       "b": "takes-all-for-borrowing",
+       "t": "takes-trying-for-noticing"
+      }
+     },
+     {
+      "t": "He takes the wheel from an old bike for his cart.",
+      "g": "b",
+      "e": {
+       "s": "overlooks-the-older-idea",
+       "t": "overlooks-the-older-idea"
+      }
+     },
+     {
+      "t": "He lets the model fly forty times and writes it down.",
+      "g": "t",
+      "e": {
+       "s": "takes-trying-for-noticing",
+       "b": "takes-all-for-borrowing"
+      }
+     },
+     {
+      "t": "Leo counts how often the bus door jams.",
+      "g": "s",
+      "e": {
+       "b": "takes-all-for-borrowing",
+       "t": "takes-trying-for-noticing"
+      }
+     },
+     {
+      "t": "The weaving machine gave her the thought of cards with holes.",
+      "g": "b",
+      "e": {
+       "s": "overlooks-the-older-idea",
+       "t": "overlooks-the-older-idea"
+      }
+     },
+     {
+      "t": "The strap breaks, and they take a wider one.",
+      "g": "t",
+      "e": {
+       "s": "takes-trying-for-noticing",
+       "b": "takes-all-for-borrowing"
+      }
+     },
+     {
+      "t": "The driver has to stop to wipe off the snow.",
+      "g": "s",
+      "e": {
+       "b": "takes-all-for-borrowing",
+       "t": "takes-trying-for-noticing"
+      }
+     },
+     {
+      "t": "She reads how others have built such a lamp.",
+      "g": "b",
+      "e": {
+       "s": "overlooks-the-older-idea",
+       "t": "overlooks-the-older-idea"
+      }
+     },
+     {
+      "t": "She gives it to five neighbors to use for a week.",
+      "g": "t",
+      "e": {
+       "s": "takes-trying-for-noticing",
+       "b": "takes-all-for-borrowing"
+      }
+     },
+     {
+      "t": "Kim watches people trip over the same step.",
+      "g": "s",
+      "e": {
+       "b": "takes-all-for-borrowing",
+       "t": "takes-trying-for-noticing"
+      }
+     },
+     {
+      "t": "The wing is bent like the wing of a gull.",
+      "g": "b",
+      "e": {
+       "s": "overlooks-the-older-idea",
+       "t": "overlooks-the-older-idea"
+      }
+     },
+     {
+      "t": "With a longer handle it works better, he finds.",
+      "g": "t",
+      "e": {
+       "s": "takes-trying-for-noticing",
+       "b": "takes-all-for-borrowing"
+      }
+     },
+     {
+      "t": "“My bag falls over and all the apples roll out!”",
+      "g": "s",
+      "e": {
+       "b": "takes-all-for-borrowing",
+       "t": "takes-trying-for-noticing"
+      }
+     },
+     {
+      "t": "They ask an old carpenter how he joins wood.",
+      "g": "b",
+      "e": {
+       "s": "overlooks-the-older-idea",
+       "t": "overlooks-the-older-idea"
+      }
+     },
+     {
+      "t": "The bridge of paper falls at the sixth coin.",
+      "g": "t",
+      "e": {
+       "s": "takes-trying-for-noticing",
+       "b": "takes-all-for-borrowing"
+      }
+     },
+     {
+      "t": "A nurse writes down what takes her too long.",
+      "g": "s",
+      "e": {
+       "b": "takes-all-for-borrowing",
+       "t": "takes-trying-for-noticing"
+      }
+     },
+     {
+      "t": "His pump works like a drinking straw.",
+      "g": "b",
+      "e": {
+       "s": "overlooks-the-older-idea",
+       "t": "overlooks-the-older-idea"
+      }
+     },
+     {
+      "t": "They change one screw and measure again.",
+      "g": "t",
+      "e": {
+       "s": "takes-trying-for-noticing",
+       "b": "takes-all-for-borrowing"
+      }
+     },
+     {
+      "t": "Raj sees that birds eat all his seeds.",
+      "g": "s",
+      "e": {
+       "b": "takes-all-for-borrowing",
+       "t": "takes-trying-for-noticing"
+      }
+     },
+     {
+      "t": "She puts two known things together: a cart and a sail.",
+      "g": "b",
+      "e": {
+       "s": "overlooks-the-older-idea",
+       "t": "overlooks-the-older-idea"
+      }
+     },
+     {
+      "t": "The first soup powder tastes of nothing; she dries it longer.",
+      "g": "t",
+      "e": {
+       "s": "takes-trying-for-noticing",
+       "b": "takes-all-for-borrowing"
+      }
+     },
+     {
+      "t": "The street is too loud for the baby, says Ida.",
+      "g": "s",
+      "e": {
+       "b": "takes-all-for-borrowing",
+       "t": "takes-trying-for-noticing"
+      }
+     },
+     {
+      "t": "The zipper of her jacket will close her tent.",
+      "g": "b",
+      "e": {
+       "s": "overlooks-the-older-idea",
+       "t": "overlooks-the-older-idea"
+      }
+     },
+     {
+      "t": "He pulls until the rope tears, and writes it down.",
+      "g": "t",
+      "e": {
+       "s": "takes-trying-for-noticing",
+       "b": "takes-all-for-borrowing"
+      }
+     },
+     {
+      "t": "A cook burns his fingers on the lid each day.",
+      "g": "s",
+      "e": {
+       "b": "takes-all-for-borrowing",
+       "t": "takes-trying-for-noticing"
+      }
+     },
+     {
+      "t": "He copies how burrs stick to a dog.",
+      "g": "b",
+      "e": {
+       "s": "overlooks-the-older-idea",
+       "t": "overlooks-the-older-idea"
+      }
+     },
+     {
+      "t": "Wire number nine glows longer than number eight.",
+      "g": "t",
+      "e": {
+       "s": "takes-trying-for-noticing",
+       "b": "takes-all-for-borrowing"
+      }
+     },
+     {
+      "t": "Tom asks why nobody can open the jar.",
+      "g": "s",
+      "e": {
+       "b": "takes-all-for-borrowing",
+       "t": "takes-trying-for-noticing"
+      }
+     },
+     {
+      "t": "Her folding chair comes from a folding fan.",
+      "g": "b",
+      "e": {
+       "s": "overlooks-the-older-idea",
+       "t": "overlooks-the-older-idea"
+      }
+     },
+     {
+      "t": "It tips over, so she puts the weight at the bottom.",
+      "g": "t",
+      "e": {
+       "s": "takes-trying-for-noticing",
+       "b": "takes-all-for-borrowing"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "who-made-it",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "inv",
+    "pairs": [
+     {
+      "q": "Made carbon wire for lamps that lasted longer",
+      "a": "Lewis Latimer",
+      "near": [
+       "Garrett Morgan",
+       "Jan Matzeliger"
+      ],
+      "w": "m1"
+     },
+     {
+      "q": "Hood for breathing in smoke; traffic signal with a third sign",
+      "a": "Garrett Morgan",
+      "near": [
+       "Lewis Latimer",
+       "Jerry Lawson"
+      ],
+      "w": "m2"
+     },
+     {
+      "q": "Fiber for vests that stop bullets",
+      "a": "Stephanie Kwolek",
+      "near": [
+       "Hedy Lamarr",
+       "Margaret Knight"
+      ],
+      "w": "m3"
+     },
+     {
+      "q": "Dishwashing machine, because her good plates chipped",
+      "a": "Josephine Cochran",
+      "near": [
+       "Margaret Knight",
+       "Mary Anderson"
+      ],
+      "w": "m4"
+     },
+     {
+      "q": "Machine that folds paper bags with a flat bottom",
+      "a": "Margaret Knight",
+      "near": [
+       "Josephine Cochran",
+       "Stephanie Kwolek"
+      ],
+      "w": "m5"
+     },
+     {
+      "q": "Radio signals that hop about so that nobody can disturb them",
+      "a": "Hedy Lamarr",
+      "near": [
+       "Grace Hopper",
+       "Stephanie Kwolek"
+      ],
+      "w": "m6"
+     },
+     {
+      "q": "Machine that joined the top of a shoe to its sole",
+      "a": "Jan Matzeliger",
+      "near": [
+       "Lewis Latimer",
+       "Margaret Knight"
+      ],
+      "w": "m7"
+     },
+     {
+      "q": "Hair care for Black women, sold by thousands of women",
+      "a": "Madam C. J. Walker",
+      "near": [
+       "Mary Anderson",
+       "Josephine Cochran"
+      ],
+      "w": "m8"
+     },
+     {
+      "q": "Better paper from bark, rags and old fishing nets",
+      "a": "Cai Lun",
+      "near": [
+       "Ismail al-Jazari",
+       "Momofuku Ando"
+      ],
+      "w": "m9"
+     },
+     {
+      "q": "A clock in the shape of an elephant, more than 800 years ago",
+      "a": "Ismail al-Jazari",
+      "near": [
+       "Cai Lun",
+       "Momofuku Ando"
+      ],
+      "w": "m10"
+     },
+     {
+      "q": "Wiper for the windows of streetcars and cars",
+      "a": "Mary Anderson",
+      "near": [
+       "Garrett Morgan",
+       "Josephine Cochran"
+      ],
+      "w": "m11"
+     },
+     {
+      "q": "Games in small boxes that one can change",
+      "a": "Jerry Lawson",
+      "near": [
+       "Hedy Lamarr",
+       "Garrett Morgan"
+      ],
+      "w": "m12"
+     },
+     {
+      "q": "Let people write to a computer in words",
+      "a": "Grace Hopper",
+      "near": [
+       "Hedy Lamarr",
+       "Jerry Lawson"
+      ],
+      "w": "m13"
+     },
+     {
+      "q": "Noodles that are ready in minutes",
+      "a": "Momofuku Ando",
+      "near": [
+       "Cai Lun",
+       "Ismail al-Jazari"
+      ],
+      "w": "m14"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "the-story-behind-the-name",
+   "can": "whole",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "name",
+    "items": [
+     {
+      "id": "bulb",
+      "show": "Electric lamps had been tried before Edison was born. They went out in minutes. In 1879 his team tested thread after thread. One glowed for more than 13 hours.",
+      "a": "He and his team made the lamp last",
+      "no": {
+       "He was the first man on Earth who ever had the idea of an electric lamp": "one-alone",
+       "He had one lucky moment": "flash-of-genius"
+      }
+     },
+     {
+      "id": "latimer",
+      "show": "Later Lewis Latimer made a better carbon wire for lamps. He also drew plans for Bell. Many books do not name him.",
+      "a": "He did a part that others built on",
+      "no": {
+       "He invented the first lamp of all": "one-alone",
+       "No reason, for he only made it better and did not begin it": "overlooks-the-older-idea"
+      }
+     },
+     {
+      "id": "wright",
+      "show": "In 1903 the Wright brothers flew 120 feet. Charlie Taylor had built the engine in six weeks. Men from a lifesaving station helped to move the plane.",
+      "a": "The brothers, with others’ help",
+      "no": {
+       "Orville alone, for he was the one who lay in the plane": "one-alone",
+       "Nobody, it was the wind": "flash-of-genius"
+      }
+     },
+     {
+      "id": "bell",
+      "show": "Alexander Graham Bell got the patent for the telephone. He also taught Deaf children, and he wanted schools to teach them to speak and not to sign. Many Deaf people say this did great harm.",
+      "a": "With the telephone and with the harm",
+      "no": {
+       "Only with the telephone, for that is what he is famous for": "always-good",
+       "As a man who never did anything right": "one-alone"
+      }
+     },
+     {
+      "id": "gin",
+      "show": "Eli Whitney’s machine of 1794 cleaned cotton fast. Slaveholders grew more cotton and forced more people to work for them.",
+      "a": "It worked well, and it made slavery grow",
+      "no": {
+       "Yes, for a machine that works well is always good for everybody": "always-good",
+       "No, for it did not work": "flash-of-genius"
+      }
+     },
+     {
+      "id": "lead",
+      "show": "Thomas Midgley put lead into gasoline, and engines ran more smoothly. Lead is a poison. For more than fifty years it went into the air of cities.",
+      "a": "Ask early whom it may harm",
+      "no": {
+       "Nothing at all": "always-good",
+       "Smooth engines are worth it, for all want to drive well": "always-good"
+      }
+     },
+     {
+      "id": "kwolek",
+      "show": "Stephanie Kwolek’s liquid was cloudy and thin. It looked like a mistake. She had it spun anyway. The fiber was stronger than any before.",
+      "a": "She tested what others would throw out",
+      "no": {
+       "She knew at once what it would be good for, before any test was made": "flash-of-genius",
+       "She made no mistakes in her life": "flash-of-genius"
+      }
+     },
+     {
+      "id": "anderson",
+      "show": "In 1903 Mary Anderson showed companies her wiper. They said it was of no use. Years later all cars had wipers, and she had earned nothing.",
+      "a": "A good idea can come too early",
+      "no": {
+       "Her idea was bad, for nobody bought it": "not-allowed-so-not-able",
+       "She had not tried hard enough": "not-allowed-so-not-able"
+      }
+     },
+     {
+      "id": "morgan",
+      "show": "Garrett Morgan hired a white man to sell his smoke hood. When people learned that a Black man had made it, some took back their orders.",
+      "a": "What other people thought of him",
+      "no": {
+       "His hood did not work, for smoke got in": "not-allowed-so-not-able",
+       "He did not want to be named": "not-allowed-so-not-able"
+      }
+     },
+     {
+      "id": "peanut",
+      "show": "Many books say that George Washington Carver invented hundreds of things from peanuts and made peanut butter. Peanut butter had its patent before him.",
+      "a": "He helped poor farmers to care for their soil",
+      "no": {
+       "He did nothing, for the peanut butter was not his": "one-alone",
+       "He invented peanut butter, for so it says in many children’s books": "one-alone"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "a-bag-that-stands",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "goal": "it stands by itself, open, and does not tip over"
+     },
+     {
+      "goal": "it holds three small oranges when you lift it"
+     },
+     {
+      "goal": "it can be folded flat and opened again five times"
+     }
+    ]
+   },
+   "materials": "4 sheets of paper, tape, a pencil; 3 small oranges or balls of socks",
+   "setup": "first look at a paper bag from a shop, if you have one, or fold a sheet to a tube and close one end | the goal: {goal}",
+   "ask": "your child writes what is wrong with the first bag | makes a second one and changes one thing only | tests it in the same way and writes down what happened | makes a third one | ask: what did you take from the shop’s bag? then you used an older idea, and that is allowed | say: in the 1860s Margaret Knight made a machine that folded bags with a flat bottom; before that many bags were like envelopes | ask: whose name goes on your bag, if I held the paper?",
+   "watch": [
+    {
+     "see": "changes one thing and tests again",
+     "means": "works like an inventor",
+     "next": "ask: how do you know that it was this change?"
+    },
+    {
+     "see": "starts all over each time",
+     "means": "is after the perfect one",
+     "next": "ask: what was good about the last one? keep it"
+    },
+    {
+     "see": "gives up after the first",
+     "means": "a miss feels like the end",
+     "next": "say: this one has told us something: what?"
+    },
+    {
+     "see": "copies the shop’s bag",
+     "means": "a good way to learn",
+     "next": "ask: why did they fold it here?"
+    }
+   ],
+   "safety": "paper bags only, and no plastic bags; no bag over a head or a face"
+  },
+  {
+   "id": "ask-before-you-invent",
+   "can": "need",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Mr. Bell, 80, whose hands hurt: he cannot open jars",
+      "hid": "he likes to cook alone and does not want anybody to do it for him"
+     },
+     {
+      "who": "Sara, who is blind, and whose socks all feel the same",
+      "hid": "she has tried labels, and they come off in the wash"
+     },
+     {
+      "who": "the crew of a trash truck: bags tear on the way",
+      "hid": "gloves make it hard to hold thin handles"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "a made-up person: {who} | you play this person as yourself, not as a copy | keep to yourself: {hid}",
+   "ask": "your child may not say an idea yet: first five questions | you answer; if asked what was tried or what matters, tell what you keep to yourself | then your child draws one idea and explains it | you say honestly: this would help me; this would not | your child changes it once | ask: who might be bothered by it? could it harm somebody? | ask: who should be paid if it is sold?",
+   "watch": [
+    {
+     "see": "asks what has been tried",
+     "means": "knows that the person knows most",
+     "next": "ask: what else would only this person know?"
+    },
+    {
+     "see": "has a machine at once",
+     "means": "full of ideas",
+     "next": "say: hold it for five questions; then see if it still fits"
+    },
+    {
+     "see": "is hurt when you say no",
+     "means": "the idea was dear",
+     "next": "say: that is what testing is for; what can stay?"
+    }
+   ],
+   "safety": "drawn on paper; nothing for real with tools, power or heat"
+  }
+ ],
+ "left_out": {
+  "one idea after another, in order": "old-vs-new-technology has the lines of telephone, sound and light",
+  "egg drop": "raw egg, a ladder; and it needs no reason",
+  "invention challenge as a contest": "who wins is not the point",
+  "living business leaders": "left out"
+ },
+ "sources": [
+  "https://www.unep.org/news-and-stories/press-release/era-leaded-petrol-over-eliminating-major-threat-human-and-planetary",
+  "https://invent.org/inductees/lewis-latimer",
+  "https://www.uspto.gov/learning-and-resources/journeys-innovation/historical-stories/courage-and-caution",
+  "https://www.invent.org/inductees/stephanie-louise-kwolek",
+  "https://en.wikipedia.org/wiki/Stephanie_Kwolek",
+  "https://www.invent.org/inductees/josephine-garis-cochran",
+  "https://www.invent.org/inductees/margaret-e-knight",
+  "https://www.invent.org/inductees/hedy-lamarr",
+  "https://www.invent.org/inductees/jan-ernst-matzeliger",
+  "https://en.wikipedia.org/wiki/Madam_C._J._Walker",
+  "https://en.wikipedia.org/wiki/Cai_Lun",
+  "https://en.wikipedia.org/wiki/Ismail_al-Jazari",
+  "https://en.wikipedia.org/wiki/Mary_Anderson_(inventor)",
+  "https://en.wikipedia.org/wiki/Jerry_Lawson_(engineer)",
+  "https://en.wikipedia.org/wiki/Grace_Hopper",
+  "https://en.wikipedia.org/wiki/Momofuku_Ando",
+  "https://en.wikipedia.org/wiki/Thomas_Midgley_Jr.",
+  "https://www.nps.gov/edis/learn/kidsyouth/the-electric-light-system-phonograph-motion-pictures.htm",
+  "https://en.wikipedia.org/wiki/Incandescent_light_bulb",
+  "https://www.archives.gov/milestone-documents/thomas-edisons-patent-application-for-the-light-bulb",
+  "https://en.wikipedia.org/wiki/Alexander_Graham_Bell",
+  "https://en.wikipedia.org/wiki/Oralism",
+  "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+  "https://en.wikipedia.org/wiki/Charlie_Taylor_(mechanic)",
+  "https://www.archives.gov/education/lessons/cotton-gin-patent",
+  "https://en.wikipedia.org/wiki/George_Washington_Carver",
+  "from memory, please check: Latimer’s parents had fled from slavery; leaded gasoline for cars is gone nearly everywhere; Morgan mended sewing machines"
+ ],
+ "lines": {
+  "step": "what is the inventor doing here?",
+  "step.s": "somebody sees that something is hard, slow or unsafe; nothing has been made yet",
+  "step.b": "the idea comes from an older thing, from nature or from somebody else",
+  "step.t": "something is there already, and it is tested or made better",
+  "inv": "who was it?",
+  "inv.why": "look for the word that fits only this person",
+  "inv.m1": "in the 1880s; he had taught himself to draw plans, and he drew the ones for Bell’s telephone patent, too",
+  "inv.m2": "in 1916 he went with his hoods into a tunnel full of gas and helped to save men; as he was Black, some cities took back their orders",
+  "inv.m3": "the liquid in her test looked cloudy, and others would have thrown it out; it became Kevlar",
+  "inv.m4": "patent of 1886; the young mechanic George Butters helped her to build it",
+  "inv.m5": "a man who had seen her machine tried to steal it; she showed her drawings in court and won, in 1871",
+  "inv.m6": "a movie actress; patent of 1942 together with the composer George Antheil",
+  "inv.m7": "born in Suriname; patent of 1883; from 50 pairs a day it went up to 700, and shoes got cheaper",
+  "inv.m8": "her name was Sarah Breedlove; she had first sold the goods of Annie Malone, another Black businesswoman",
+  "inv.m9": "in China in the year 105; there had been a rougher kind of paper before him",
+  "inv.m10": "his book of 1206 shows how to build his machines step by step",
+  "inv.m11": "patent of 1903; nobody wanted to buy it, and later all cars had wipers",
+  "inv.m12": "he and his team brought out the first game console of this kind in 1976",
+  "inv.m13": "in 1952 she had a program that turned her signs into the numbers of the machine; many had said it could not be done",
+  "inv.m14": "born in Taiwan; in Japan in 1958, after many tries, he dried noodles in hot oil",
+  "name.bulb": "What did Edison do?",
+  "name.bulb.why": "others had begun it, among them Joseph Swan in England; the team also built switches and wires",
+  "name.latimer": "Why should a book name him?",
+  "name.latimer.why": "making something better is inventing, too; he was the son of parents who had fled from slavery",
+  "name.wright": "Who made the flight happen?",
+  "name.wright.why": "they had also learned from people who had built gliders before them",
+  "name.bell": "How do we tell about him?",
+  "name.bell.why": "in 1880 a meeting of teachers voted signing out of schools; Deaf people kept their languages alive",
+  "name.gin": "Was it a good invention?",
+  "name.gin.why": "a machine does not choose; people choose what they do with it",
+  "name.lead": "What can we learn?",
+  "name.lead.why": "he was told that lead was a danger and said it was safe; since 2021 no country sells it for cars any more",
+  "name.kwolek": "What did she do right?",
+  "name.kwolek.why": "a surprise is a question; she asked it",
+  "name.anderson": "What does this show?",
+  "name.anderson.why": "few people had cars in 1903; her patent ran out in 1920, before every car had wipers",
+  "name.morgan": "What stood in his way?",
+  "name.morgan.why": "in 1916 the hood helped to save men from a tunnel full of gas; so it worked well",
+  "name.peanut": "What is worth telling?",
+  "name.peanut.why": "he taught farmers to plant other crops in turn with cotton, so that tired soil could rest; a true story is enough"
+ }
+}

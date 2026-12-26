@@ -23,24 +23,34 @@ status: draft
 # Cause and Effect in History
 
 ## Core Idea
-In history, events do not just happen randomly — they have causes (reasons why they happened) and effects (what happened because of them). Understanding cause and effect helps us see how events are connected, like links in a chain. When the light bulb was invented (cause), people could work and read after dark (effect). When people wanted to travel faster (cause), they invented trains and cars (effect). Thinking about cause and effect is one of the most important thinking skills for understanding history.
+A cause is a reason why something happened, and an effect is what came of it. Most big events have several causes that work together. An effect can be the cause of the next thing, like links in a chain. "First this, then that" does not yet mean "because": you must be able to say how. Some effects show only after years.
 
 ## How It's Best Learned
-Use simple cause-and-effect chains that children can relate to (it rained, so the game was canceled; the road was muddy, so they built a sidewalk). Then apply the same thinking to historical events. Create cause-and-effect graphic organizers with arrows showing connections. Read a historical story and pause to ask: "Why did that happen? What happened next because of it?" Play a "because/so" game: one child states a cause, the next states an effect.
+1. Take something small from this week, such as burned bread.
+2. Ask "Why?" and write the reason to the left. Ask "Why?" again about that reason.
+3. Ask, "And what came of it?" Write that to the right.
+4. Say each link aloud with "because". Can you say how? If not, take it out.
+5. Look for a second reason for the same thing.
+6. Now do it with an event from a book, such as the Chicago fire of 1871: dry weeks, wooden houses, a strong wind.
+7. Take one reason away. What might have gone otherwise?
+
+If you are stuck, ask, "What had to be there so that it could happen?"
 
 ## Common Misconceptions
-- Children may think historical events have only one cause (most events have multiple causes working together).
-- Some children confuse the order of events with cause and effect (just because one thing happened before another does not mean it caused it).
-- Children may think effects always happen immediately (some effects take years or decades to become visible).
+- You may think: there is one reason. Dry weeks, wooden houses and wind together made the Chicago fire of 1871 so big.
+- You may think: it came first, so it was the reason. The rooster crows before sunrise, and the sun would rise without it.
+- You may think: effects come at once. Buffalo grew for years after the canal had opened in 1825.
+- You may think: a new thing is good for everybody. Ask for whom it was good, and for whom not.
+- You may think: it had to happen. People chose, and they could have chosen something else.
 
 ## Questions
 
 ```yaml
-- question: "What does 'cause and effect' mean in history?"
+- question: "Chicago burned in 1871. Which of these is a reason why the fire got so big?"
   type: multiple-choice
-  options: ["Two random events that have nothing to do with each other", "One event (the cause) leads to or creates another event (the effect)", "A type of timeline", "A kind of primary source"]
+  options: ["The city made stricter building rules.", "Hardly any rain had fallen for weeks.", "About 100,000 people had no home.", "The city was built up again in a few years."]
   answer: 1
-  explanation: "Cause and effect means that one event (the cause) leads to another event (the effect). The cause is the reason something happened, and the effect is what happened as a result. In history, understanding this helps us see how events are connected."
+  explanation: "The dry weeks were there before the fire and helped it to spread. The other three came after it: they are effects."
 
 - question: "If event A happened before event B, then event A must have caused event B."
   type: true-false
@@ -52,11 +62,11 @@ Use simple cause-and-effect chains that children can relate to (it rained, so th
   answer: "The invention of the car (cause) led to the building of roads and highways (effect). People needed smooth, connected roads to drive their cars on, so new roads were built across the country."
   explanation: "A good answer clearly identifies a cause and its effect, showing how one event led to another. Examples can be from daily life (it snowed, so school was canceled) or from history (the printing press was invented, so more people could read books)."
 
-- question: "Which of these is an effect of the invention of electric lights?"
+- question: "In 1825 a canal reached Buffalo. In the next fifteen years the small town became a city. What does this show?"
   type: multiple-choice
-  options: ["People stopped eating food", "People could work, read, and do activities after dark much more easily", "Horses became faster", "Schools were closed forever"]
-  answer: 1
-  explanation: "Before electric lights, people relied on candles and oil lamps, which were dim and limited. Electric lights made it possible to work, read, study, and do activities after dark much more easily and safely. That is an effect of the invention."
+  options: ["The canal had no effect.", "The city was there first, and so the canal was dug.", "Some effects take years.", "Every town by the water becomes a city."]
+  answer: 2
+  explanation: "Boats brought goods and work, and year by year more people came. An effect need not come at once."
 
 - question: "Most important historical events have only one single cause."
   type: true-false
@@ -66,9 +76,9 @@ Use simple cause-and-effect chains that children can relate to (it rained, so th
 
 ## Explainer
 
-Think about this: you forgot your umbrella, and then you got wet in the rain. The **cause** is that you forgot your umbrella. The **effect** is that you got wet. One thing led to another. This is called **cause and effect**, and it is one of the most useful ways to understand why things happen — both in your life and in history.
+Think about this: you forgot your umbrella, it rained, and you got wet. The reason why something happened is a **cause**, and what comes of it is an **effect**. Here there are two causes, the rain and the forgotten umbrella. Take one away and you stay dry. You can find **cause and effect** in your day and in history.
 
-In history, cause and effect works the same way, just on a bigger scale. Why did people invent the **light bulb**? Because they wanted a better way to see after dark (cause). What happened after the light bulb was invented? People could work, read, and live more actively at night (effect). That effect then became a cause of something else — factories could run around the clock, cities grew brighter, and nighttime became a much more active time.
+Before 1880 people lit their rooms with candles, oil lamps and gas. Many inventors tried to make an electric **light bulb** that would burn for long. In 1879 a lamp of Edison’s team burned for more than 13 hours. What were the causes? People wanted safer light, and others had tried before, so there was something to build on. What were the effects? Reading at night got easier, and streets and shops got brighter. Also, some people now had to work at night. An effect can be welcome to one person and not to another.
 
 This is what makes cause and effect so interesting: effects can become causes of new events, creating **chains of connected events**. The invention of the printing press (cause) made books cheaper and more available (effect). More available books (now a cause) meant more people learned to read (effect). More people reading (cause) meant ideas spread faster (effect). One thing leads to another, which leads to another.
 

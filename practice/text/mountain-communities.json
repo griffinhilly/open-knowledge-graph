@@ -1,0 +1,138 @@
+{
+ "title": "Mountain communities",
+ "intro": "Your child is learning how people live high in the mountains, where the ground is steep, the air is thinner and the winters are long.",
+ "errors": {
+  "steep-or-cold": {
+   "means": "Both are found on mountains, so your child may be mixing them up.",
+   "next": "Ask, \"Would it be so on flat ground in the same cold?\""
+  },
+  "air-overlooked": {
+   "means": "One cannot see air.",
+   "next": "Ask, \"What would the body notice up there?\""
+  },
+  "air-for-everything": {
+   "means": "Thin air is what is special, so your child may put everything down to it.",
+   "next": "Ask, \"Would a deep breath help here?\""
+  },
+  "nobody-lives-there": {
+   "means": "Mountains look bare.",
+   "next": "Ask, \"What about La Paz?\""
+  },
+  "people-is-a-job": {
+   "means": "The word Sherpa is used this way in the news.",
+   "next": "Say, \"Sherpa is the name of a people, like Quechua.\""
+  },
+  "all-ski": {
+   "means": "Your child may have seen ski pictures.",
+   "next": "Ask, \"What do they do there in June?\""
+  },
+  "not-in-the-story": {
+   "means": "Your child may have read fast.",
+   "next": "Put a finger on the words together."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may know part of it.",
+   "next": "Put the two side by side. Ask which word in the clue fits only one of them."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met it yet, or may be guessing.",
+   "next": "Read the lesson lines again, two at a time."
+  }
+ },
+ "tasks": {
+  "slope-air-or-cold": {
+   "title": "Slope, air or cold?",
+   "about": "This checks whether your child can find what in the mountains is behind something."
+  },
+  "mountain-places": {
+   "title": "Mountain places",
+   "about": "This checks whether your child knows real mountain places and peoples."
+  },
+  "why-is-it-done-so": {
+   "title": "Why is it done so?",
+   "about": "This checks whether your child can explain mountain life by slope, air and cold, and sees many ways of living."
+  },
+  "slope-and-steps": {
+   "title": "Slope and steps",
+   "materials": "A plastic tray, damp clean play sand or new potting soil, a paper cup, cool water and towels.",
+   "setup": "Stay beside your child. You make small holes in the bottom of the cup. Prop up one end of the tray a little. Build side by side {a} and {b}.",
+   "say": "Ask, \"Where will the soil go?\" Let half a cup of rain fall on each from the same height. Ask, \"How muddy is the water below? Where is the soil now?\" Draw both. Ask, \"Why do people do so much work with stones and baskets? Who has to look after the steps, and what happens if nobody does?\" Build the second one better and let it rain again.",
+   "watch": [
+    {
+     "see": "Uses the same rain for both.",
+     "means": "Your child is testing fairly.",
+     "next": "Ask, \"What else was the same?\""
+    },
+    {
+     "see": "Pours it all out at once.",
+     "means": "Your child likes a flood.",
+     "next": "Say, \"That was a storm. Which one stood it better?\""
+    },
+    {
+     "see": "Says, \"The steps are only for looks.\"",
+     "means": "Your child may have seen photos.",
+     "next": "Ask, \"Where did the water stop?\""
+    }
+   ],
+   "safety": "Stay beside your child the whole time. Empty the tray and cups at once after. Use plastic, not glass, and wipe a wet floor. Use clean play sand or new potting soil, none from beside old walls, roads or places animals use. None goes in the mouth. Wash hands after."
+  },
+  "the-pass-is-closed": {
+   "title": "The pass is closed",
+   "materials": "Paper and a pencil.",
+   "setup": "Read this out: {who}. The mountain pass is closed from November to March.",
+   "say": "Ask your child to write what must be there in October: food, wood, medicine, things to do and spare parts. Then your child crosses out until only the ten most needed are left, and says why. Ask, \"What can we make or mend ourselves? Who knows how to do what?\" Then say, \"Here is a change: {turn}. What now?\" Ask, \"What would be nice about such a winter? A tunnel could be built. What would get better, and what would be lost?\"",
+   "watch": [
+    {
+     "see": "Thinks of who can do what.",
+     "means": "Your child sees that people are a store, too.",
+     "next": "Ask, \"What would you teach the others?\""
+    },
+    {
+     "see": "Thinks of food only.",
+     "means": "That comes first.",
+     "next": "Ask, \"Somebody has a toothache. What now?\""
+    },
+    {
+     "see": "Would build the tunnel at once.",
+     "means": "Your child looks for a lasting way.",
+     "next": "Ask, \"Who would come through it then?\""
+    }
+   ],
+   "safety": "This is made up. It is for talk and paper only."
+  }
+ },
+ "lines": {
+  "mt": "This is high in the mountains. What is behind it? Tap one. Then tap the check mark.",
+  "mt.s": "On a slope things roll, slide and are hard to reach.",
+  "mt.a": "There is less air in each breath up there.",
+  "mt.c": "It gets colder the higher one goes.",
+  "mtp": "Which place or people is it? Tap one. Then tap the check mark.",
+  "mtp.why": "Look for the word that fits only one of them.",
+  "mtp.m1": "About 750,000 people live there. For many the way to work is much shorter by cable car than on the crowded streets.",
+  "mtp.m2": "Water comes from the forest above. Ifugao people still farm there.",
+  "mtp.m3": "These dried potatoes are called chuño.",
+  "mtp.m4": "Sherpa is the name of a people and not of a job.",
+  "mtp.m5": "Most of them farm, and their bodies are used to the thin air.",
+  "mtp.m6": "The tunnel opened in 2016, for trains. People there have also long known how to read the snow.",
+  "mtp.m7": "They come down before the cold. People in many mountains do so.",
+  "mtp.m8": "It is still one of the highest towns in the United States.",
+  "whym.breath": "Why? Tap one. Then tap the check mark.",
+  "whym.breath.why": "Each breath holds less oxygen up there. After some days Tim will do better.",
+  "whym.sick": "What do you do? Tap one. Then tap the check mark.",
+  "whym.sick.why": "It can be the height. Then one goes no higher, and goes down if it does not get better.",
+  "whym.city": "What is wrong with the book? Tap one. Then tap the check mark.",
+  "whym.city.why": "They have schools, buses, markets and a university there.",
+  "whym.sherpa": "What does she mean? Tap one. Then tap the check mark.",
+  "whym.sherpa.why": "Many guides on Everest are Sherpa. Many Sherpa are something else.",
+  "whym.steps": "What would help? Tap one. Then tap the check mark.",
+  "whym.steps.why": "On a step the water stands still and sinks in. People do this in the Andes, in Asia and in many other places.",
+  "whym.pass": "Why in October? Tap one. Then tap the check mark.",
+  "whym.pass.why": "Whoever lives there plans half a year ahead.",
+  "whym.june": "What is a good answer? Tap one. Then tap the check mark.",
+  "whym.june.why": "Most people there have the same kinds of jobs as elsewhere.",
+  "whym.tunnel": "How may that have come about? Tap one. Then tap the check mark.",
+  "whym.tunnel.why": "Mountains can keep people apart. A tunnel or a road can join them.",
+  "whym.guests": "What is true? Tap one. Then tap the check mark.",
+  "whym.guests.why": "Some places let in only a certain number of people a day."
+ }
+}

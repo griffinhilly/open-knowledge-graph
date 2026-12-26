@@ -1,0 +1,696 @@
+{
+ "topic": "coastal-communities",
+ "understand": {
+  "what": "a town at the edge of an ocean, a sea or a very large lake",
+  "uses": "the water gives food, carries goods and people, and brings visitors",
+  "danger": "storms, floods and waves that eat the shore: people guard themselves with walls, dunes, high houses, warnings and leaving in time",
+  "differ": "harbor city, fishing village, island: very different lives",
+  "change": "the sea is rising; some places build, some move",
+  "today": "sea peoples live and work there today"
+ },
+ "can": {
+  "uses": {
+   "claim": "recognize",
+   "does": "sorts what coast towns do with the sea and against it"
+  },
+  "differ": {
+   "claim": "recognize",
+   "does": "knows how different coast communities are"
+  },
+  "danger": {
+   "claim": "explain",
+   "does": "understands how people use the sea and guard themselves"
+  },
+  "model": {
+   "claim": "transfer",
+   "does": "tests how a shore can be guarded and what each way costs"
+  },
+  "storm": {
+   "claim": "produce",
+   "does": "plans in time for a made-up coast town"
+  }
+ },
+ "errors": {
+  "food-or-trade": {
+   "looks": "mixes up taking food and moving goods",
+   "suggests": "both have to do with boats",
+   "next": "ask: does it come out of the sea, or is it only carried over it?"
+  },
+  "guard-overlooked": {
+   "looks": "does not see that something guards against the sea",
+   "suggests": "dunes and posts look like scenery",
+   "next": "ask: what would happen here in a storm without it?"
+  },
+  "takes-it-for-guarding": {
+   "looks": "sees protection where people only use the sea",
+   "suggests": "the sea is told as dangerous",
+   "next": "ask: what is it there for on a calm day?"
+  },
+  "all-coasts-alike": {
+   "looks": "thinks that all coasts are beaches",
+   "suggests": "vacation pictures",
+   "next": "ask: who lives there in winter?"
+  },
+  "walls-stop-all": {
+   "looks": "thinks that a wall is enough",
+   "suggests": "walls look strong",
+   "next": "ask: and when the water is higher than the wall?"
+  },
+  "stay-and-look": {
+   "looks": "would stay and look at the danger",
+   "suggests": "big waves are exciting",
+   "next": "say: the water is faster than you; go at once"
+  },
+  "not-in-the-story": {
+   "looks": "picks something that the text does not say",
+   "suggests": "may have read fast",
+   "next": "put a finger on the words"
+  },
+  "mixes-up-near-ones": {
+   "looks": "mixes up two that are alike in some way",
+   "suggests": "may know part of it",
+   "next": "put the two side by side: which word in the clue fits only one of them?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does not fit at all",
+   "suggests": "has not met it yet, or is guessing",
+   "next": "read the lesson lines again, two at a time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "food-goods-or-guard",
+   "can": "uses",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "sea",
+    "groups": {
+     "f": "getting food from the sea",
+     "g": "moving goods or people over the sea",
+     "p": "guarding people and land from the sea"
+    },
+    "items": [
+     {
+      "t": "Nets are mended for the morning.",
+      "g": "f",
+      "e": {
+       "g": "food-or-trade",
+       "p": "takes-it-for-guarding"
+      }
+     },
+     {
+      "t": "A ferry takes children to school on the next island.",
+      "g": "g",
+      "e": {
+       "f": "food-or-trade",
+       "p": "takes-it-for-guarding"
+      }
+     },
+     {
+      "t": "Two giant gates close when a storm comes.",
+      "g": "p",
+      "e": {
+       "f": "guard-overlooked",
+       "g": "guard-overlooked"
+      }
+     },
+     {
+      "t": "Oysters grow on ropes in the bay.",
+      "g": "f",
+      "e": {
+       "g": "food-or-trade",
+       "p": "takes-it-for-guarding"
+      }
+     },
+     {
+      "t": "Cranes lift boxes off a huge ship.",
+      "g": "g",
+      "e": {
+       "f": "food-or-trade",
+       "p": "takes-it-for-guarding"
+      }
+     },
+     {
+      "t": "Nobody may walk on the grassy dunes.",
+      "g": "p",
+      "e": {
+       "f": "guard-overlooked",
+       "g": "guard-overlooked"
+      }
+     },
+     {
+      "t": "Women dive for shellfish off Jeju Island.",
+      "g": "f",
+      "e": {
+       "g": "food-or-trade",
+       "p": "takes-it-for-guarding"
+      }
+     },
+     {
+      "t": "A tugboat pulls a tanker into the harbor.",
+      "g": "g",
+      "e": {
+       "f": "food-or-trade",
+       "p": "takes-it-for-guarding"
+      }
+     },
+     {
+      "t": "Houses stand on tall posts.",
+      "g": "p",
+      "e": {
+       "f": "guard-overlooked",
+       "g": "guard-overlooked"
+      }
+     },
+     {
+      "t": "Crab traps are stacked on the dock.",
+      "g": "f",
+      "e": {
+       "g": "food-or-trade",
+       "p": "takes-it-for-guarding"
+      }
+     },
+     {
+      "t": "Bananas arrive after two weeks at sea.",
+      "g": "g",
+      "e": {
+       "f": "food-or-trade",
+       "p": "takes-it-for-guarding"
+      }
+     },
+     {
+      "t": "Signs point the way to high ground.",
+      "g": "p",
+      "e": {
+       "f": "guard-overlooked",
+       "g": "guard-overlooked"
+      }
+     },
+     {
+      "t": "At low tide people dig for clams.",
+      "g": "f",
+      "e": {
+       "g": "food-or-trade",
+       "p": "takes-it-for-guarding"
+      }
+     },
+     {
+      "t": "Cars roll out of the belly of a ship.",
+      "g": "g",
+      "e": {
+       "f": "food-or-trade",
+       "p": "takes-it-for-guarding"
+      }
+     },
+     {
+      "t": "A siren calls everybody to leave.",
+      "g": "p",
+      "e": {
+       "f": "guard-overlooked",
+       "g": "guard-overlooked"
+      }
+     },
+     {
+      "t": "Salmon hang in the smokehouse.",
+      "g": "f",
+      "e": {
+       "g": "food-or-trade",
+       "p": "takes-it-for-guarding"
+      }
+     },
+     {
+      "t": "A pilot guides the big ship through the channel.",
+      "g": "g",
+      "e": {
+       "f": "food-or-trade",
+       "p": "takes-it-for-guarding"
+      }
+     },
+     {
+      "t": "A stone wall runs along the beach road.",
+      "g": "p",
+      "e": {
+       "f": "guard-overlooked",
+       "g": "guard-overlooked"
+      }
+     },
+     {
+      "t": "Seaweed dries on lines by the shore.",
+      "g": "f",
+      "e": {
+       "g": "food-or-trade",
+       "p": "takes-it-for-guarding"
+      }
+     },
+     {
+      "t": "Mail comes to the island by boat.",
+      "g": "g",
+      "e": {
+       "f": "food-or-trade",
+       "p": "takes-it-for-guarding"
+      }
+     },
+     {
+      "t": "Trucks bring new sand after the winter.",
+      "g": "p",
+      "e": {
+       "f": "guard-overlooked",
+       "g": "guard-overlooked"
+      }
+     },
+     {
+      "t": "The boats are back; the fish market opens.",
+      "g": "f",
+      "e": {
+       "g": "food-or-trade",
+       "p": "takes-it-for-guarding"
+      }
+     },
+     {
+      "t": "Workers load grain for another country.",
+      "g": "g",
+      "e": {
+       "f": "food-or-trade",
+       "p": "takes-it-for-guarding"
+      }
+     },
+     {
+      "t": "The village stands on a heap of earth.",
+      "g": "p",
+      "e": {
+       "f": "guard-overlooked",
+       "g": "guard-overlooked"
+      }
+     },
+     {
+      "t": "A cook buys shrimp right from the boat.",
+      "g": "f",
+      "e": {
+       "g": "food-or-trade",
+       "p": "takes-it-for-guarding"
+      }
+     },
+     {
+      "t": "A cruise ship lets off three thousand visitors.",
+      "g": "g",
+      "e": {
+       "f": "food-or-trade",
+       "p": "takes-it-for-guarding"
+      }
+     },
+     {
+      "t": "People board up their windows and drive inland.",
+      "g": "p",
+      "e": {
+       "f": "guard-overlooked",
+       "g": "guard-overlooked"
+      }
+     },
+     {
+      "t": "Hooks are baited before sunrise.",
+      "g": "f",
+      "e": {
+       "g": "food-or-trade",
+       "p": "takes-it-for-guarding"
+      }
+     },
+     {
+      "t": "Trucks wait at the port for toys from overseas.",
+      "g": "g",
+      "e": {
+       "f": "food-or-trade",
+       "p": "takes-it-for-guarding"
+      }
+     },
+     {
+      "t": "Mangrove trees are planted to break the waves.",
+      "g": "p",
+      "e": {
+       "f": "guard-overlooked",
+       "g": "guard-overlooked"
+      }
+     },
+     {
+      "t": "Herring go into barrels with salt.",
+      "g": "f",
+      "e": {
+       "g": "food-or-trade",
+       "p": "takes-it-for-guarding"
+      }
+     },
+     {
+      "t": "A sailboat carries roof tiles along the coast.",
+      "g": "g",
+      "e": {
+       "f": "food-or-trade",
+       "p": "takes-it-for-guarding"
+      }
+     },
+     {
+      "t": "A strong hall on a hill is open during storms.",
+      "g": "p",
+      "e": {
+       "f": "guard-overlooked",
+       "g": "guard-overlooked"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "who-lives-by-which-sea",
+   "can": "differ",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "coast",
+    "pairs": [
+     {
+      "q": "Women, some over 80, dive without air tanks",
+      "a": "Jeju Island, South Korea",
+      "near": [
+       "Sama-Bajau villages, Southeast Asia",
+       "Neah Bay, home of the Makah"
+      ],
+      "w": "m1"
+     },
+     {
+      "q": "The largest port of Europe",
+      "a": "Rotterdam, the Netherlands",
+      "near": [
+       "Halligen, islands of Germany",
+       "Jeju Island, South Korea"
+      ],
+      "w": "m2"
+     },
+     {
+      "q": "Nearly all of the island has sunk into the water, and most families have moved",
+      "a": "Isle de Jean Charles, Louisiana",
+      "near": [
+       "Halligen, islands of Germany",
+       "Neah Bay, home of the Makah"
+      ],
+      "w": "m3"
+     },
+     {
+      "q": "Meadows go under in storms, and the houses stand on small hills made by people",
+      "a": "Halligen, islands of Germany",
+      "near": [
+       "Isle de Jean Charles, Louisiana",
+       "Rotterdam, the Netherlands"
+      ],
+      "w": "m4"
+     },
+     {
+      "q": "Homes stand over the water; some families still live on boats",
+      "a": "Sama-Bajau villages, Southeast Asia",
+      "near": [
+       "Jeju Island, South Korea",
+       "Coast of Bangladesh"
+      ],
+      "w": "m5"
+     },
+     {
+      "q": "People of the far northwest corner of Washington, with a museum of their own",
+      "a": "Neah Bay, home of the Makah",
+      "near": [
+       "Isle de Jean Charles, Louisiana",
+       "Sama-Bajau villages, Southeast Asia"
+      ],
+      "w": "m6"
+     },
+     {
+      "q": "Tens of thousands of volunteers warn their neighbors of cyclones",
+      "a": "Coast of Bangladesh",
+      "near": [
+       "Rotterdam, the Netherlands",
+       "Jeju Island, South Korea"
+      ],
+      "w": "m7"
+     },
+     {
+      "q": "A city of skyscrapers by fresh water so wide that it has waves and a port",
+      "a": "Chicago on Lake Michigan",
+      "near": [
+       "Rotterdam, the Netherlands",
+       "Halligen, islands of Germany"
+      ],
+      "w": "m8"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "live-with-the-sea",
+   "can": "danger",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "live",
+    "items": [
+     {
+      "id": "winter",
+      "show": "Lou was at the beach in July. “There one only swims and eats ice cream.”",
+      "a": "People live and work there all year long",
+      "no": {
+       "That there is no sea at the beach in winter": "not-in-the-story",
+       "Nothing, for so it is on every coast": "all-coasts-alike"
+      }
+     },
+     {
+      "id": "divers",
+      "show": "The divers of Jeju do not dive in some months. They have agreed on it.",
+      "a": "So that shellfish can grow back",
+      "no": {
+       "Because the water is dry in those months": "not-in-the-story",
+       "Because they have had enough of the sea and want to stop": "not-in-the-story"
+      }
+     },
+     {
+      "id": "leave",
+      "show": "A hurricane is coming. The radio says: “Leave now.” It is still sunny.",
+      "a": "They leave at once, while the roads are dry",
+      "no": {
+       "They wait until they can see the storm from the window": "stay-and-look",
+       "They go down to look at the waves": "stay-and-look"
+      }
+     },
+     {
+      "id": "shake",
+      "show": "By the sea the ground shakes hard and for a long time.",
+      "a": "go to high ground without waiting",
+      "no": {
+       "go to the beach to see whether the water has moved": "stay-and-look",
+       "wait at home for the siren": "stay-and-look"
+      }
+     },
+     {
+      "id": "wall",
+      "show": "A town has a wall ten feet high. Mr. Hill says: “Now nothing can happen to us ever again.”",
+      "a": "No, the water can come higher than the wall",
+      "no": {
+       "Yes, for ten feet is higher than any wave in the whole world": "walls-stop-all",
+       "Yes, for walls last forever": "walls-stop-all"
+      }
+     },
+     {
+      "id": "dune",
+      "show": "Children slide down the dunes until the grass is gone. In the next storm the sea breaks through there.",
+      "a": "the roots of the grass",
+      "no": {
+       "the wind that blows from the sea": "guard-overlooked",
+       "nothing, sand always stays where it is anyway": "guard-overlooked"
+      }
+     },
+     {
+      "id": "move",
+      "show": "A small island is losing its land to the sea. Some people want to build a wall. Others want to move together to higher ground.",
+      "a": "Both cost something, and it is hard to choose",
+      "no": {
+       "A wall is always best, for then nobody has to leave a home": "walls-stop-all",
+       "It is easy, for all coasts are alike": "all-coasts-alike"
+      }
+     },
+     {
+      "id": "port",
+      "show": "A harbor city catches hardly any fish. Still, thousands of people work at the water.",
+      "a": "They unload, repair and guide ships",
+      "no": {
+       "They all lie on the beach and wait for summer visitors": "all-coasts-alike",
+       "They count the waves": "not-in-the-story"
+      }
+     },
+     {
+      "id": "flood",
+      "show": "After a storm water runs over the road. It is only as high as an ankle. Tom would like to wade through.",
+      "a": "Turn around, and go no farther",
+      "no": {
+       "Go through quickly, for it is only up to the ankle": "stay-and-look",
+       "Take off his shoes and walk slowly": "stay-and-look"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "beach-in-a-tray",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "way": "nothing at all, then a wall of stones or blocks"
+     },
+     {
+      "way": "a low heap of sand, then a high dune with twigs stuck in close together"
+     },
+     {
+      "way": "a wall right at the water, then a wall farther back"
+     }
+    ]
+   },
+   "materials": "a plastic tray or baking dish, damp clean play sand, a cup of cool water, small stones or blocks, twigs, a flat piece of plastic, two paper houses, towels",
+   "setup": "A grown-up is beside you and stays | build a beach at one end: sand sloping down, two paper houses on top; pour in water at the other end | the test: {way}",
+   "ask": "your child says first what will happen | with the flat piece of plastic push ten slow waves toward the sand, the same each time | look: where did the sand go? how far did the water come? | draw it | then the second way, with the same ten waves | ask: what did it guard, and what happened beside it? | ask: a real wall costs a lot, and the beach in front of it can wash away; who should decide? | ask: what if the sea stands higher? add half a cup of water and try again",
+   "watch": [
+    {
+     "see": "makes the waves the same each time",
+     "means": "tests fairly",
+     "next": "ask: why does that matter?"
+    },
+    {
+     "see": "makes a giant wave",
+     "means": "is having fun",
+     "next": "say: that is a storm; which way stands it best?"
+    },
+    {
+     "see": "says: the wall wins",
+     "means": "looks at the houses",
+     "next": "ask: and the beach in front of it?"
+    }
+   ],
+   "safety": "stay beside your child the whole time; empty the tray and cup at once after; plastic, not glass; wipe a wet floor; clean play sand only, none from beside old walls, roads or places animals use; no small stones with a child who puts things in the mouth; wash hands"
+  },
+  {
+   "id": "storm-plan-for-a-town",
+   "can": "storm",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "town": "a fishing village: 40 houses, one road out over a low bridge, 12 boats",
+      "catch": "the bridge is under water six hours before the storm"
+     },
+     {
+      "town": "a harbor city: 3 hospitals, a big port, buses",
+      "catch": "many people have no car"
+     },
+     {
+      "town": "an island with 200 people, a ferry, a school on a hill",
+      "catch": "the ferry stops when the wind gets strong"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "a made-up town: {town} | in two days a hurricane comes",
+   "ask": "your child draws the town and the way out | writes a list with times: what happens two days before, one day before, in the last hours? | think of: people who cannot walk well, pets, those who do not read the language, boats, water and food | then you say: {catch}; ask: what has to happen earlier now? | ask: who tells people, and how? what if somebody does not want to go? | ask: what do we do on a sunny day a year before?",
+   "watch": [
+    {
+     "see": "puts the hard things first",
+     "means": "thinks back from the end",
+     "next": "ask: what must be done before the bridge is gone?"
+    },
+    {
+     "see": "lets a hero save all at the last minute",
+     "means": "likes a good story",
+     "next": "say: the best plan has no hero; everybody is long gone"
+    },
+    {
+     "see": "is afraid of storms",
+     "means": "it feels close",
+     "next": "say: people get warnings days before, and grown-ups plan for it"
+    }
+   ],
+   "safety": "made-up; if you live by the coast, show your child on another day where your own family would go"
+  }
+ ],
+ "left_out": {
+  "rip currents and swimming": "only with a grown-up; the rule is in SAFETY-FACTS",
+  "why there are tides": "an earth science page",
+  "pictures of a real flood": "too heavy for a game"
+ },
+ "sources": [
+  "https://locd.la.gov/programs/isle-de-jean-charles-resettlement-project",
+  "https://ich.unesco.org/en/RL/culture-of-jeju-haenyeo-women-divers-01068",
+  "https://en.wikipedia.org/wiki/Maeslantkering",
+  "https://en.wikipedia.org/wiki/Rotterdam",
+  "https://en.wikipedia.org/wiki/Isle_de_Jean_Charles,_Louisiana",
+  "https://en.wikipedia.org/wiki/Hallig",
+  "https://en.wikipedia.org/wiki/Sama-Bajau",
+  "https://en.wikipedia.org/wiki/Makah",
+  "https://en.wikipedia.org/wiki/Mangrove",
+  "https://en.wikipedia.org/wiki/Cyclone_Preparedness_Programme",
+  "https://www.tsunami.gov/",
+  "https://www.ready.gov/hurricanes",
+  "https://www.weather.gov/safety/flood-turn-around-dont-drown",
+  "practice/SAFETY-FACTS.md, rows Water, Sea, Soil and sand",
+  "from memory, please check: many towns lie on the Great Lakes; Chicago is on Lake Michigan"
+ ],
+ "lines": {
+  "sea": "what is this about?",
+  "sea.f": "something to eat comes out of the water",
+  "sea.g": "the water is used like a road",
+  "sea.p": "it is there for storms, floods or hungry waves",
+  "coast": "which place or people is it?",
+  "coast.why": "look for the word that fits only one of them",
+  "coast.m1": "they go down about 30 feet and decide together when nobody may dive, so that enough is left",
+  "coast.m2": "giant gates on the way to the sea close in a storm",
+  "coast.m3": "many of them are Native people; since 2022 many have moved together to higher ground, about 40 miles away",
+  "coast.m4": "about 300 people live there",
+  "coast.m5": "in the Philippines, Malaysia and Indonesia",
+  "coast.m6": "many Makah earn their living from salmon and halibut",
+  "coast.m7": "they go from house to house, and people go to strong shelters",
+  "coast.m8": "a coast can also be on a very large lake",
+  "live.winter": "What does Lou not see?",
+  "live.winter.why": "fishers, dock workers, teachers and nurses live there; and many coasts have rocks, ice or cranes",
+  "live.divers": "Why?",
+  "live.divers.why": "whoever takes everything has nothing next year",
+  "live.leave": "What do families do?",
+  "live.leave.why": "later the roads may be under water; go when you are told",
+  "live.shake": "What do people do as soon as it stops?",
+  "live.shake.why": "a strong quake can send huge waves; the shaking is the warning",
+  "live.wall": "Is he right?",
+  "live.wall.why": "so they also need warnings, a way out and somebody who looks after the wall",
+  "live.dune": "What had held the sand?",
+  "live.dune.why": "so there are fences and paths in dunes",
+  "live.move": "What is true?",
+  "live.move.why": "homes, graves and work are there; and the sea is rising in many places",
+  "live.port": "What do they do?",
+  "live.port.why": "much of what is in our stores has crossed the sea",
+  "live.flood": "What is right?",
+  "live.flood.why": "six inches of fast water can knock a grown-up down; one cannot see holes under it"
+ }
+}

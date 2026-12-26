@@ -21,55 +21,75 @@ status: draft
 # Inventors Who Changed the World
 
 ## Core Idea
-Inventors are people who create new things or find new ways to solve problems. Throughout history, inventors have changed the world by creating tools, machines, and ideas that transformed daily life — from the light bulb and the telephone to the airplane and the computer. Most inventions do not come from a single "eureka" moment but from years of hard work, experimentation, and learning from failure. Studying inventors helps us see that creativity and persistence can change the world.
+An inventor sees a problem and makes something new, or makes an old thing better. It takes many tries. Nearly every invention stands on older ideas and on the work of helpers. Inventors were women and men of many peoples, and some of them had to fight for their name. An invention can help, and it can harm, so ask: for whom?
 
 ## How It's Best Learned
-Read picture-book biographies of inventors from different backgrounds (Thomas Edison, Alexander Graham Bell, Madam C.J. Walker, the Wright Brothers, George Washington Carver). Have children try an "invention challenge" — give them a problem (keep an egg from breaking when dropped) and let them design solutions. Create trading cards for famous inventors with their picture, invention, and fun facts. Discuss: what problem did each invention solve?
+1. For one day, write down what is a bother: a lid, a bag, a knot.
+2. Choose one. Who else has this problem? Ask them what they have tried.
+3. Look how others have solved something like it.
+4. Draw three ideas, also a silly one.
+5. Build one from paper, cardboard and tape.
+6. Test it, change one thing and test it again. Write down each try.
+7. Read about one inventor. Look for the helpers and for those who were harmed.
+
+If you are stuck, take a thing that works and ask why it does.
+
+Use nothing with power, heat, blades or glass.
 
 ## Common Misconceptions
-- Children may think inventions happen by magic or in a single moment (most inventions take years of work, many failed attempts, and building on earlier ideas).
-- Some children believe inventions are always made by one person working alone (many inventions are the result of teamwork or build on other people's work).
-- Children may only know about a few famous inventors and not realize that inventors have come from every background and country.
+- You may think: it came in a flash. Edison’s team tested thread after thread before one glowed for more than 13 hours.
+- You may think: one person did it. Charlie Taylor built the engine for the Wright brothers.
+- You may think: it must be brand-new. Cai Lun made better paper, and there had been paper before.
+- You may think: inventors are always good for the world. Lead in gasoline poisoned the air for many years.
+- You may think: only a few people have good ideas. Many were not let in or not named.
 
 ## Questions
 
 ```yaml
-- question: "What did Thomas Edison help invent that changed how people light their homes?"
+- question: "Electric lamps had been tried before Edison was born. What did he and his team do in 1879?"
   type: multiple-choice
-  options: ["The television", "The practical electric light bulb", "The automobile", "The refrigerator"]
+  options: ["They had the idea of electric light first.", "They made the lamp burn for many hours.", "They found electricity in a thunderstorm on a summer night.", "They bought a lamp from Bell."]
   answer: 1
-  explanation: "Thomas Edison and his team developed a practical electric light bulb that could burn for many hours. Before this, people relied on candles, oil lamps, and gas lights. The light bulb transformed daily life by making it easy to have reliable, bright light indoors."
+  explanation: "The older lamps went out in minutes. One of the team’s lamps glowed for more than 13 hours. Later Lewis Latimer made a better wire."
 
-- question: "Most great inventions were created in a single day with no mistakes."
+- question: "Most inventions were made in one day and without a mistake."
   type: true-false
   answer: false
-  explanation: "Most inventions took years of hard work and many failed experiments. Thomas Edison is famous for saying he tried thousands of different materials before finding one that worked for his light bulb. Failure and persistence are a normal and important part of inventing."
+  explanation: "Edison’s team tried many kinds of thread for their lamp, and Momofuku Ando tried for a long time before his noodles were right. A miss tells you what to change."
 
 - question: "Why is it important to learn about inventors?"
   type: short-answer
   answer: "Learning about inventors shows us how creative problem-solving has shaped the world. It teaches us that anyone with curiosity and persistence can make a difference."
   explanation: "A good answer explains that inventors changed daily life through their creations, and their stories show the value of curiosity, hard work, and not giving up after failures. They also show that innovation comes from all kinds of people."
 
-- question: "The Wright Brothers are famous for being the first to successfully fly what?"
+- question: "In 1903 the Wright brothers flew a plane with an engine. Who had built the engine?"
   type: multiple-choice
-  options: ["A hot air balloon", "A helicopter", "A powered airplane", "A kite"]
+  options: ["a car company", "Alexander Graham Bell and his helper", "their mechanic, Charlie Taylor", "a school for engineers in France"]
   answer: 2
-  explanation: "In 1903, Orville and Wilbur Wright made the first successful powered airplane flight at Kitty Hawk, North Carolina. Their invention eventually led to the modern aviation industry that connects people around the world."
+  explanation: "Charlie Taylor built it in six weeks. Behind a famous name there are nearly always other people."
 
 - question: "Only scientists in big laboratories can be inventors."
   type: true-false
   answer: false
-  explanation: "Inventors come from all backgrounds and work in all kinds of settings. Some worked in simple workshops or even their own kitchens. Madam C.J. Walker invented hair care products and became one of the first self-made female millionaires. George Washington Carver was born into slavery and became a brilliant agricultural inventor. Anyone with a problem to solve and the creativity to try can be an inventor."
+  explanation: "Josephine Cochran wanted a machine that did not chip her plates. Garrett Morgan had learned to mend sewing machines. Margaret Knight worked in a paper bag factory. Each of them saw a problem and went on trying."
 ```
 
 ## Explainer
 
-Think about the electric **light bulb**. Before it was invented, people used candles and oil lamps that flickered, smoked, and could start fires. Then **Thomas Edison** and his team spent years experimenting with different materials to create a light bulb that would glow brightly and last for hours. It was not easy — Edison tried thousands of different filaments (the thin wire inside the bulb) before finding one that worked. His persistence changed the world.
+Think of a paper bag that stands by itself. In the 1860s **Margaret Knight** built a machine that folded such bags. A man tried to steal it, and she won in court with her drawings.
 
-Or think about the **telephone**. Before it existed, if you wanted to talk to someone far away, you had to write a letter and wait days or weeks for a reply. **Alexander Graham Bell** invented the telephone in 1876, making it possible to hear another person's voice across long distances for the first time. Today, we carry phones in our pockets that would have seemed like magic to people back then.
+**Inventing** has three parts that come again and again: you notice a **problem**, you use ideas that are there, and you try and change.
 
-The **Wright Brothers**, Orville and Wilbur, were bicycle mechanics who dreamed of flying. After years of studying how birds fly and building test gliders, they successfully flew the first powered airplane in 1903. The flight lasted only 12 seconds and covered about 120 feet — shorter than a basketball court. But it proved that human flight was possible, and it led to the airplanes that now fly millions of people around the world every day.
+Take the electric **light bulb**. Others had tried before **Thomas Edison** was born, and their lamps went out in minutes. In 1879 his team had one that glowed for more than 13 hours. Later **Lewis Latimer** made a longer-lasting wire.
 
-Not all famous inventors look the same or come from the same background. **George Washington Carver**, born into slavery, became a brilliant scientist who found hundreds of uses for peanuts, sweet potatoes, and other crops, helping farmers across the South. **Madam C.J. Walker** invented hair care products and built a business empire, becoming one of the first self-made female millionaires in America. Inventors have come from every country, every background, and every walk of life.
+Or take the plane. In December 1903 the **Wright brothers** flew 120 feet at Kitty Hawk. **Charlie Taylor** had built the engine.
 
-One thing all inventors share is that they saw a **problem** and refused to give up until they found a **solution**. They experimented, they failed, and they tried again. Their stories teach us that creativity and persistence can truly change the world — and that the next great inventor might just be you.
+Inventors came from many peoples. **Cai Lun** in China made better paper in the year 105. **Ismail al-Jazari** drew his machines in 1206. **Jan Matzeliger** from Suriname built a shoe machine. **Garrett Morgan** made a hood against smoke.
+
+Not all got the honor. When people learned that Morgan was Black, some of his orders were taken back.
+
+An invention can also harm. Eli Whitney’s cotton machine of 1794 made slavery grow. Lead in gasoline poisoned the air.
+
+**Stephanie Kwolek** made a fiber for vests that stop bullets. **Hedy Lamarr**, a movie actress, had a patent with George Antheil for radio signals that hop about. **Madam C. J. Walker** made hair care for Black women, and thousands of women sold it. **Mary Anderson** thought of a wiper for the windows of streetcars and cars. **Jerry Lawson** and his team made a game console with games one can change. **Grace Hopper** let people write to a computer in words.
+
+So ask three things of each invention: Who had the problem? Who helped? Who was harmed?

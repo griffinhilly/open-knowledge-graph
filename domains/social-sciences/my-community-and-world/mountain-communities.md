@@ -18,48 +18,59 @@ status: draft
 # Mountain Communities
 
 ## Core Idea
-Mountain communities are built on or near mountains, where the land is steep, the air is thinner, and the weather can be harsh. People in mountain communities have adapted by building terraced farms on hillsides, raising animals like goats and llamas, and constructing sturdy homes that can handle heavy snow and strong winds. Mountain communities exist on every continent and have rich traditions shaped by their unique environment.
+In the mountains the ground is steep, the air is thinner and the winters are long. People have found answers: fields cut in steps, steep roofs, stores for the winter, tunnels and cable cars. Some keep goats, sheep, llamas or yaks, and many work in shops, schools, mines or hotels. There are villages and also big cities high up. People live in the mountains of every continent but Antarctica.
 
 ## How It's Best Learned
-Show photographs of mountain communities from different continents (Swiss Alps, Andes, Himalayas, Appalachians). Compare life at high altitude to life at sea level. Build a model of a terraced farm on a hillside. Discuss how thin air and cold weather affect daily life. Read folktales from mountain cultures around the world.
+1. Choose one mountain place: the Andes, the Alps, Nepal or Ethiopia.
+2. Write three lists: steep, thin air, cold.
+3. Look in a library book. What do people there do about each?
+4. Find out what people work at today. Look for a job you did not expect.
+5. Ask: How do things get up there, and what comes down?
+6. With a grown-up, build a slope of damp clean sand in a tray, once smooth and once with steps. Let rain fall on it.
+
+If you are stuck, ask: Would it be so on flat ground?
+
+In real mountains, go only with a grown-up, on open paths. If your head hurts high up, say so at once.
 
 ## Common Misconceptions
-- Children may think mountain areas are too cold or steep for anyone to live there.
-- Some children believe mountains only have snow at the top, not realizing that weather varies at different elevations.
-- Children may not realize that some of the world's largest cities (like La Paz, Bolivia) are in mountain regions.
+- You may think: it is too hard to live there. La Paz in Bolivia lies at about 12,000 feet and has about 750,000 people.
+- You may think: mountains are always white. Many are green in summer, and only the highest keep their snow.
+- You may think: people there ski. Most of them farm, teach, build or sell things.
+- You may think: Sherpa means somebody who carries bags. It is the name of a people in Nepal.
+- You may think: the air has another mix up there. It is the same mix, but there is less of it in each breath.
 
 ## Questions
 
 ```yaml
-- question: "How do mountain communities grow food on steep hillsides?"
+- question: "Why do farmers cut a steep slope into level steps?"
   type: multiple-choice
   options:
-    - "They do not grow any food — they import everything"
-    - "They flatten the entire mountain"
-    - "They build terraces — flat steps carved into the hillside"
-    - "They only grow food at the very top of the mountain"
-  answer: 2
-  explanation: "Mountain communities build terraces — flat, step-like levels carved into the hillside. Each terrace is a small, level field where crops can be planted. Terracing prevents soil from washing down the steep slopes and creates usable farmland where flat ground is scarce."
+    - "So that visitors can climb up more easily."
+    - "So that rain does not wash the soil away."
+    - "So that the air gets thicker."
+    - "So that it looks nice in photos from the other side."
+  answer: 1
+  explanation: "On a level step water stands still and sinks in. The soil stays, and one can plant there."
 
-- question: "Mountain communities exist on every continent."
+- question: "There are towns or villages in the mountains of every continent but Antarctica."
   type: true-false
   answer: true
-  explanation: "People live in mountain communities all over the world — in the Alps of Europe, the Andes of South America, the Himalayas of Asia, the Rockies of North America, the mountains of East Africa, and many more places. Wherever there are mountains, people have found ways to build communities."
+  explanation: "People live in the Andes, the Rockies, the Alps, the Himalayas, the highlands of Ethiopia and the mountains of Australia. In Antarctica there are only stations where scientists stay for a time."
 
 - question: "What is one way that mountain homes are different from homes in flat areas?"
   type: short-answer
   answer: "Mountain homes often have steep, slanted roofs so heavy snow can slide off instead of piling up and collapsing the roof. They may be built with thick stone or wood walls for insulation against the cold. Some are built into the hillside itself for protection from wind."
   explanation: "A good answer describes a specific building feature (steep roof, thick walls, stone construction) and explains how it helps people deal with mountain conditions like heavy snow, cold temperatures, or strong winds."
 
-- question: "Why is the air thinner at high altitudes in the mountains?"
+- question: "Tim comes from the coast to a city at 12,000 feet. After a few stairs he is out of breath. Why?"
   type: multiple-choice
   options:
-    - "Because the mountains block the air"
-    - "Because there is less atmosphere above you, so the air has less pressure and less oxygen"
-    - "Because the wind blows all the air away"
-    - "The air in the mountains is not actually thinner"
-  answer: 1
-  explanation: "At higher elevations, there is less atmosphere above you, which means the air pressure is lower and each breath contains less oxygen. People who live at high altitudes for generations have adapted to this thinner air, but visitors from lower elevations often feel out of breath at first."
+    - "The mountains block the air."
+    - "The wind has blown all of the air away from the city."
+    - "Each breath holds less oxygen there."
+    - "The stairs are longer there."
+  answer: 2
+  explanation: "High up the air is thinner. The body gets used to it after some days or weeks. If somebody gets a bad headache or feels sick, a grown-up must know at once."
 
 - question: "The only thing people do in mountain communities is ski."
   type: true-false
@@ -73,8 +84,10 @@ Mountains are some of the most dramatic landscapes on Earth — towering peaks c
 
 Living in the mountains presents unique **challenges**. The land is **steep**, which makes building and farming more difficult than on flat ground. The **weather** can be harsh — cold temperatures, heavy snowfall, and fierce winds. At high elevations, the **air is thinner**, meaning each breath gives you less oxygen. Traveling between communities can be difficult because of narrow, winding roads and passes that close in winter.
 
-Mountain people have come up with brilliant **adaptations** to meet these challenges. For farming, they build **terraces** — flat, step-like platforms carved into the hillside. These terraces create level ground for growing crops and prevent soil from washing downhill in the rain. Instead of cattle, which need flat pastures, mountain communities often raise **goats**, **sheep**, and **llamas** — animals that are sure-footed on steep terrain. Homes are built with **steep roofs** so heavy snow slides off instead of piling up and crushing the structure. Walls are made thick from **stone** or **timber** to insulate against the cold.
+Mountain people have come up with brilliant **adaptations** to meet these challenges. For farming, they build **terraces** — flat, step-like platforms carved into the hillside. These terraces create level ground for growing crops and prevent soil from washing downhill in the rain. People keep animals that can walk on slopes: **goats**, **sheep**, **llamas** in the Andes, yaks in the Himalayas and cows in the Alps. In many mountains the herds go up in summer and come down before the snow. Homes are built with **steep roofs** so heavy snow slides off instead of piling up and crushing the structure. Walls are made thick from **stone** or **timber** to insulate against the cold.
 
-Mountain communities have also developed rich **cultures and traditions**. The Sherpas of Nepal are famous for their mountaineering skills and hospitality. The Quechua people of the Andes have farmed high-altitude crops like potatoes and quinoa for centuries. The Swiss have a long tradition of dairy farming, cheese making, and watchmaking in their Alpine valleys. Each mountain culture reflects the creativity and resilience of people who have learned to flourish in a demanding environment.
+Many peoples live in mountains, and each has its own languages and its own ways. **Sherpa** people of Nepal farm, trade, run hotels, teach and nurse, and some are guides on the highest mountains. **Quechua** and **Aymara** people of the Andes grow hundreds of kinds of potatoes. Some they freeze at night and dry in the sun, so that they keep for years. In the **Swiss** Alps cows go up to high meadows in summer, and cheese is made there. These people live today like others, with phones, schools and buses, and keep what is dear to them.
+
+In the Philippines, **Ifugao** people farm rice on steps that were built by hand up the whole slope. The dried potatoes of the Andes are called **chuño**. In the highlands of **Ethiopia**, more than 20 million people live above 8,000 feet, and most of them farm. In **Lesotho**, a small land in southern Africa, herders take sheep and cattle up to high pastures for the summer. **Leadville** in Colorado grew overnight when silver was found there, at 10,000 feet. In the Swiss Alps the **Gotthard** tunnel, 35 miles long, runs under the peaks.
 
 Today, many mountain communities also benefit from **tourism** — people from flat and coastal areas visit to hike, ski, climb, and enjoy the stunning scenery. This brings income but also new challenges, like protecting the natural environment from too many visitors. Mountain communities continue to adapt, just as they have for thousands of years, balancing tradition with change.

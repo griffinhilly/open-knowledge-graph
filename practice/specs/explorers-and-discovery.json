@@ -1,0 +1,780 @@
+{
+ "topic": "explorers-and-discovery",
+ "understand": {
+  "new": "discovered mostly means: new to the travelers; people already lived there",
+  "known": "some places really had no people: the Moon, the deep sea floor, some islands",
+  "helpers": "explorers lived on what others knew: guides, pilots, interpreters, cooks",
+  "sides": "arrival brought trade and also sickness, theft and war; tell both sides",
+  "today": "the peoples are still here; exploring goes on, on the sea floor and on Mars",
+  "all": "explorers came from many peoples, not only from Europe"
+ },
+ "can": {
+  "lived": {
+   "claim": "recognize",
+   "does": "tells new to the travelers from new to all people"
+  },
+  "who": {
+   "claim": "recognize",
+   "does": "knows explorers from many peoples, and those who made the trip possible"
+  },
+  "sides": {
+   "claim": "explain",
+   "does": "tells an arrival from more than one side"
+  },
+  "rewrite": {
+   "claim": "transfer",
+   "does": "rewrites a one-sided sentence so that all people in it can be seen"
+  },
+  "guest": {
+   "claim": "produce",
+   "does": "plans a trip to a place that others know better"
+  }
+ },
+ "errors": {
+  "empty-land": {
+   "looks": "thinks nobody lived there",
+   "suggests": "the word discovered sounds like: empty",
+   "next": "ask: who stood on the beach when the ship came?"
+  },
+  "always-somebody": {
+   "looks": "thinks people had lived there, though nobody had",
+   "suggests": "has learned that lands were not empty",
+   "next": "ask: could one live there? is it a sea floor, an ice cap, a far island?"
+  },
+  "hero-alone": {
+   "looks": "gives all the honor to one person",
+   "suggests": "one name stands in the book",
+   "next": "ask: who knew the way? who spoke the language?"
+  },
+  "only-good": {
+   "looks": "sees only the brave side",
+   "suggests": "explorers are often told as heroes",
+   "next": "ask: what would the people on the shore tell?"
+  },
+  "gone-people": {
+   "looks": "thinks the people of that place are gone",
+   "suggests": "they are told about only in the past",
+   "next": "say: they live today; name where"
+  },
+  "nothing-left": {
+   "looks": "thinks all has been explored",
+   "suggests": "maps look full",
+   "next": "ask: how much of the sea floor has anybody seen?"
+  },
+  "misreads-the-scene": {
+   "looks": "picks something that the text does not say",
+   "suggests": "may have read fast or may be guessing",
+   "next": "put a finger on the words that show it"
+  },
+  "mixes-up-near-ones": {
+   "looks": "mixes up two that are alike in some way",
+   "suggests": "may know part of it",
+   "next": "put the two side by side: which word in the clue fits only one of them?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does not fit at all",
+   "suggests": "has not met it yet, or is guessing",
+   "next": "read the lesson lines again, two at a time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "did-anybody-live-there",
+   "can": "lived",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "new",
+    "groups": {
+     "y": "yes, people lived there",
+     "n": "no, nobody lived there"
+    },
+    "items": [
+     {
+      "t": "The Bahamas, when Columbus came in 1492",
+      "g": "y",
+      "e": {
+       "n": "empty-land"
+      },
+      "w": "x1"
+     },
+     {
+      "t": "The Moon, when Apollo 11 landed in 1969",
+      "g": "n",
+      "e": {
+       "y": "always-somebody"
+      },
+      "w": "x2"
+     },
+     {
+      "t": "San Diego Bay, when Cabrillo came in 1542",
+      "g": "y",
+      "e": {
+       "n": "empty-land"
+      },
+      "w": "x3"
+     },
+     {
+      "t": "The South Pole, when Amundsen came in 1911",
+      "g": "n",
+      "e": {
+       "y": "always-somebody"
+      },
+      "w": "x4"
+     },
+     {
+      "t": "Guam, when Spanish ships came in 1521",
+      "g": "y",
+      "e": {
+       "n": "empty-land"
+      },
+      "w": "x5"
+     },
+     {
+      "t": "Bermuda, when a Spanish ship came soon after 1500",
+      "g": "n",
+      "e": {
+       "y": "always-somebody"
+      },
+      "w": "x6"
+     },
+     {
+      "t": "The Philippines, when Magellan came in 1521",
+      "g": "y",
+      "e": {
+       "n": "empty-land"
+      }
+     },
+     {
+      "t": "Cape Verde, when Portuguese ships came in the 1400s",
+      "g": "n",
+      "e": {
+       "y": "always-somebody"
+      },
+      "w": "x7"
+     },
+     {
+      "t": "Florida, when Ponce de León came in 1513",
+      "g": "y",
+      "e": {
+       "n": "empty-land"
+      },
+      "w": "x8"
+     },
+     {
+      "t": "Saint Helena, when Portuguese ships came in 1502",
+      "g": "n",
+      "e": {
+       "y": "always-somebody"
+      },
+      "w": "x9"
+     },
+     {
+      "t": "The coast of Brazil, when Portuguese ships came in 1500",
+      "g": "y",
+      "e": {
+       "n": "empty-land"
+      },
+      "w": "x10"
+     },
+     {
+      "t": "Madeira, when Portuguese ships came in 1419",
+      "g": "n",
+      "e": {
+       "y": "always-somebody"
+      },
+      "w": "x11"
+     },
+     {
+      "t": "The Hudson River, when Hudson came in 1609",
+      "g": "y",
+      "e": {
+       "n": "empty-land"
+      },
+      "w": "x12"
+     },
+     {
+      "t": "Lord Howe Island, when a ship came in 1788",
+      "g": "n",
+      "e": {
+       "y": "always-somebody"
+      },
+      "w": "x13"
+     },
+     {
+      "t": "New Zealand, when Tasman came in 1642",
+      "g": "y",
+      "e": {
+       "n": "empty-land"
+      },
+      "w": "x14"
+     },
+     {
+      "t": "Surtsey, when it rose from the sea in 1963",
+      "g": "n",
+      "e": {
+       "y": "always-somebody"
+      },
+      "w": "x15"
+     },
+     {
+      "t": "Hawaii, when Cook came in 1778",
+      "g": "y",
+      "e": {
+       "n": "empty-land"
+      },
+      "w": "x16"
+     },
+     {
+      "t": "The deepest sea floor, when two men dived there in 1960",
+      "g": "n",
+      "e": {
+       "y": "always-somebody"
+      },
+      "w": "x17"
+     },
+     {
+      "t": "The Canary Islands, when Spanish ships came",
+      "g": "y",
+      "e": {
+       "n": "empty-land"
+      },
+      "w": "x18"
+     },
+     {
+      "t": "New Zealand, when Māori ancestors came about 1300",
+      "g": "n",
+      "e": {
+       "y": "always-somebody"
+      },
+      "w": "x19"
+     },
+     {
+      "t": "The east coast of Australia, when Cook came in 1770",
+      "g": "y",
+      "e": {
+       "n": "empty-land"
+      }
+     },
+     {
+      "t": "Hawaii, when the first Polynesian canoes came",
+      "g": "n",
+      "e": {
+       "y": "always-somebody"
+      },
+      "w": "x20"
+     },
+     {
+      "t": "Tahiti, when Cook came in 1769",
+      "g": "y",
+      "e": {
+       "n": "empty-land"
+      }
+     },
+     {
+      "t": "The top of Everest, when climbers came in 1953",
+      "g": "n",
+      "e": {
+       "y": "always-somebody"
+      },
+      "w": "x21"
+     },
+     {
+      "t": "Mexico, when Cortés came in 1519",
+      "g": "y",
+      "e": {
+       "n": "empty-land"
+      }
+     },
+     {
+      "t": "The ground of Mars, when a robot landed in 2021",
+      "g": "n",
+      "e": {
+       "y": "always-somebody"
+      },
+      "w": "x22"
+     },
+     {
+      "t": "Peru, when Pizarro came in 1532",
+      "g": "y",
+      "e": {
+       "n": "empty-land"
+      }
+     },
+     {
+      "t": "Antarctica, when ships first saw its ice about 1820",
+      "g": "n",
+      "e": {
+       "y": "always-somebody"
+      },
+      "w": "x23"
+     },
+     {
+      "t": "The Pacific coast, when Lewis and Clark came in 1805",
+      "g": "y",
+      "e": {
+       "n": "empty-land"
+      },
+      "w": "x24"
+     },
+     {
+      "t": "The hidden valley in the Atlantic floor, mapped in 1952",
+      "g": "n",
+      "e": {
+       "y": "always-somebody"
+      },
+      "w": "x25"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "who-went-there",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "exp",
+    "pairs": [
+     {
+      "q": "Knew the islands of the South Seas by heart and drew them for Cook",
+      "a": "Tupaia",
+      "near": [
+       "Mau Piailug",
+       "Zheng He"
+      ],
+      "w": "m1"
+     },
+     {
+      "q": "Led seven great fleets from China, almost 90 years before Columbus",
+      "a": "Zheng He",
+      "near": [
+       "Tupaia",
+       "Juan Sebastián Elcano"
+      ],
+      "w": "m2"
+     },
+     {
+      "q": "Lemhi Shoshone; crossed the west with Lewis and Clark and a baby",
+      "a": "Sacagawea",
+      "near": [
+       "York",
+       "Junko Tabei"
+      ],
+      "w": "m3"
+     },
+     {
+      "q": "Crossed the west with Clark, was held in slavery, and got no pay",
+      "a": "York",
+      "near": [
+       "Matthew Henson",
+       "Estevanico"
+      ],
+      "w": "m4"
+     },
+     {
+      "q": "Built the sleds and led the way to the far north in 1909",
+      "a": "Matthew Henson",
+      "near": [
+       "York",
+       "Tenzing Norgay"
+      ],
+      "w": "m5"
+     },
+     {
+      "q": "Drew the floor of the ocean though women were kept off the ships",
+      "a": "Marie Tharp",
+      "near": [
+       "Junko Tabei",
+       "Sacagawea"
+      ],
+      "w": "m6"
+     },
+     {
+      "q": "First woman on the top of Everest, in 1975",
+      "a": "Junko Tabei",
+      "near": [
+       "Marie Tharp",
+       "Tenzing Norgay"
+      ],
+      "w": "m7"
+     },
+     {
+      "q": "Sherpa; stood on the top of Everest in 1953 with Edmund Hillary",
+      "a": "Tenzing Norgay",
+      "near": [
+       "Junko Tabei",
+       "Matthew Henson"
+      ],
+      "w": "m8"
+     },
+     {
+      "q": "Born in Morocco, sold into slavery; walked from Texas to Mexico",
+      "a": "Estevanico",
+      "near": [
+       "York",
+       "Zheng He"
+      ],
+      "w": "m9"
+     },
+     {
+      "q": "Sailed a canoe from Hawaii to Tahiti in 1976 with no instruments",
+      "a": "Mau Piailug",
+      "near": [
+       "Tupaia",
+       "Juan Sebastián Elcano"
+      ],
+      "w": "m10"
+     },
+     {
+      "q": "Brought Magellan’s last ship home, first around the world",
+      "a": "Juan Sebastián Elcano",
+      "near": [
+       "Mau Piailug",
+       "Zheng He"
+      ],
+      "w": "m11"
+     },
+     {
+      "q": "Walked on the Moon with Neil Armstrong",
+      "a": "Buzz Aldrin",
+      "near": [
+       "Tenzing Norgay",
+       "Matthew Henson"
+      ],
+      "w": "m12"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "tell-it-from-the-shore",
+   "can": "sides",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "side",
+    "items": [
+     {
+      "id": "word",
+      "show": "A book says: “In 1492 Columbus discovered America.”",
+      "a": "He came to where Taíno people lived",
+      "no": {
+       "He was the first person who ever set foot in America": "empty-land",
+       "He never crossed the sea": "misreads-the-scene"
+      }
+     },
+     {
+      "id": "after",
+      "show": "After 1492 the Spanish forced Taíno people to work in mines and fields. New sicknesses came, too. Within about 30 years most Taíno had died.",
+      "a": "With the voyage and with the harm",
+      "no": {
+       "Only with the brave voyage across the unknown ocean": "only-good",
+       "Not at all, for it is too sad": "misreads-the-scene"
+      }
+     },
+     {
+      "id": "today",
+      "show": "Ana says: “The Taíno were a people long ago.”",
+      "a": "Taíno people live today",
+      "no": {
+       "Nothing, for all of them are gone": "gone-people",
+       "The name of the ship that brought Columbus there": "misreads-the-scene"
+      }
+     },
+     {
+      "id": "guam",
+      "show": "Guam, 1521: Chamorro people came aboard and took ropes and a boat. They may have thought it was a trade. Magellan’s men called it stealing, killed several people and burned houses.",
+      "a": "Strangers came and burned our homes",
+      "no": {
+       "Brave sailors found our island and made a map of it": "only-good",
+       "Nobody was there that day": "empty-land"
+      }
+     },
+     {
+      "id": "york",
+      "show": "After the trip with Lewis and Clark, each man got double pay and land. York got nothing and was still held in slavery.",
+      "a": "His work counted, and he was cheated",
+      "no": {
+       "He had not done anything on the trip": "misreads-the-scene",
+       "The trip was fair to everybody who had been on it": "only-good"
+      }
+     },
+     {
+      "id": "guide",
+      "show": "Many books call Sacagawea the guide of Lewis and Clark. She knew some places from her childhood. Most of the way was new to her, too.",
+      "a": "helper, food finder and interpreter",
+      "no": {
+       "leader who showed the men each step of the whole way": "hero-alone",
+       "traveler who only came along": "misreads-the-scene"
+      }
+     },
+     {
+      "id": "magellan",
+      "show": "Magellan set out to sail to the Spice Islands. He died in the Philippines in 1521. Elcano brought one ship home in 1522.",
+      "a": "No, his ship got home without him",
+      "no": {
+       "Yes, for the whole trip carries his name": "hero-alone",
+       "No, all ships were lost": "misreads-the-scene"
+      }
+     },
+     {
+      "id": "tharp",
+      "show": "Marie Tharp found a long valley in the sea floor by drawing numbers from ships. Women were not let aboard then. Her partner first called her find “girl talk”.",
+      "a": "One can also explore at a desk, with a pen",
+      "no": {
+       "Only somebody on a ship can find something out about the sea": "hero-alone",
+       "Her find was wrong": "misreads-the-scene"
+      }
+     },
+     {
+      "id": "floor",
+      "show": "Tom says: “All has been explored.” Scientists say: people have seen less than 1 part in 100,000 of the deep sea floor.",
+      "a": "No, most of the deep sea is unseen",
+      "no": {
+       "Yes, for there are maps of the whole world": "nothing-left",
+       "Yes, for the sea floor is only sand": "nothing-left"
+      }
+     },
+     {
+      "id": "canoe",
+      "show": "Some people said: Polynesians drifted to their islands by chance. In 1976 Mau Piailug steered a canoe from Hawaii to Tahiti by stars and waves.",
+      "a": "One can find the way on purpose",
+      "no": {
+       "Islands can only be reached by a lucky wind": "misreads-the-scene",
+       "Nobody lived on the islands before 1976": "empty-land"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "write-the-sentence-anew",
+   "can": "rewrite",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "old": "“Cook discovered Hawaii in 1778.”",
+      "one": "In 1778 Cook’s ships came to Hawaii, where Hawaiians had lived for hundreds of years.",
+      "who": "Hawaiians"
+     },
+     {
+      "old": "“Lewis and Clark were the first to cross the empty west.”",
+      "one": "From 1804 to 1806 Lewis and Clark crossed lands of many Native nations, with much help from them.",
+      "who": "the Lemhi Shoshone"
+     },
+     {
+      "old": "“Hudson found a river, and it was named after him.”",
+      "one": "In 1609 Hudson sailed up a river that the Lenape and Mohican people already had names for.",
+      "who": "the Lenape"
+     },
+     {
+      "old": "“Peary reached the far north alone with his flag.”",
+      "one": "In 1909 Peary, Henson and four Inuit men traveled to the far north with sleds that Henson had built.",
+      "who": "the Inuit"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "read out: {old}",
+   "ask": "your child underlines the word that hides somebody | asks: who was already there? who helped? who says that it was the first time? | writes the sentence anew, with the people in it, and with no name-calling | one way: {one} | then look up together what {who} say about themselves today: a page or a museum of their own | ask: what would you like to ask them?",
+   "watch": [
+    {
+     "see": "puts the people into the sentence",
+     "means": "sees more than one side",
+     "next": "ask: how would they begin the story?"
+    },
+    {
+     "see": "writes only: he was bad",
+     "means": "is angry about the wrong",
+     "next": "ask: what happened, exactly? let the facts say it"
+    },
+    {
+     "see": "writes about the people in the past only",
+     "means": "books often do",
+     "next": "say: they live today; put one word about today in it"
+    }
+   ],
+   "safety": "on the internet together; no costumes, no playing a people"
+  },
+  {
+   "id": "come-as-a-guest",
+   "can": "guest",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "trip": "the deep sea, in a small submarine",
+      "host": "nobody lives there, but animals do",
+      "q": "how do we look without breaking anything?"
+     },
+     {
+      "trip": "a made-up island where people speak a language that you do not know",
+      "host": "the islanders",
+      "q": "what if they say: please do not come ashore today?"
+     },
+     {
+      "trip": "a cave that a village has cared for since long ago",
+      "host": "the people of the village",
+      "q": "what may we take home: a photo, a stone, a story?"
+     },
+     {
+      "trip": "Mars, with a crew of six",
+      "host": "nobody, as far as we know",
+      "q": "how do we keep our germs from getting there?"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "a trip on paper to {trip} | who is at home there: {host}",
+   "ask": "your child writes three lists: what we want to find out; what we need; who can teach us something before we go | then five rules for the crew | ask: {q} | ask: who decides whether we may come? | ask: who will be named in the report? | last: write the first page of the report, with thanks",
+   "watch": [
+    {
+     "see": "asks first and thanks the helpers",
+     "means": "travels as a guest",
+     "next": "ask: what could we give back?"
+    },
+    {
+     "see": "wants to put up a flag and name things",
+     "means": "that is how it looks in books",
+     "next": "ask: what is it called by those who live there?"
+    },
+    {
+     "see": "packs for an hour",
+     "means": "likes the gear",
+     "next": "say: only ten things fit: which?"
+    }
+   ],
+   "safety": "a trip on paper only; caves, water and mountains for real only with a grown-up who knows them"
+  }
+ ],
+ "left_out": {
+  "routes on a map to trace": "no drawing game for it",
+  "acting out a landing or a meeting": "the harm was real; never a game",
+  "Ibn Battuta": "historical-figures-for-kids has him",
+  "numbers of the dead": "estimates differ; said as: most died"
+ },
+ "sources": [
+  "https://www.nps.gov/people/sacagawea.htm",
+  "https://www.nps.gov/people/york.htm",
+  "https://www.nhm.ac.uk/discover/on-tour-with-tupaia.html",
+  "https://en.wikipedia.org/wiki/Tupaia_(navigator)",
+  "https://en.wikipedia.org/wiki/Zheng_He",
+  "https://www.nationalgeographic.com/adventure/article/the-legacy-of-arctic-explorer-matthew-henson",
+  "https://en.wikipedia.org/wiki/Marie_Tharp",
+  "https://en.wikipedia.org/wiki/Junko_Tabei",
+  "https://en.wikipedia.org/wiki/Tenzing_Norgay",
+  "https://en.wikipedia.org/wiki/Estevanico",
+  "https://en.wikipedia.org/wiki/Hōkūleʻa",
+  "https://en.wikipedia.org/wiki/Ferdinand_Magellan",
+  "https://www.nasa.gov/mission/apollo-11/",
+  "https://science.nasa.gov/mission/mars-2020-perseverance/",
+  "https://oceanexplorer.noaa.gov/facts/explored.html",
+  "https://www.loc.gov/exhibits/1492/columbus.html",
+  "https://en.wikipedia.org/wiki/Taíno",
+  "https://www.nps.gov/cabr/learn/historyculture/juan-rodriguez-cabrillo.htm",
+  "https://en.wikipedia.org/wiki/Bermuda",
+  "https://en.wikipedia.org/wiki/Cape_Verde",
+  "https://en.wikipedia.org/wiki/Saint_Helena",
+  "https://en.wikipedia.org/wiki/Madeira",
+  "https://en.wikipedia.org/wiki/Lord_Howe_Island",
+  "https://en.wikipedia.org/wiki/Surtsey",
+  "https://en.wikipedia.org/wiki/South_Pole",
+  "https://en.wikipedia.org/wiki/Challenger_Deep",
+  "https://en.wikipedia.org/wiki/History_of_New_Zealand",
+  "https://en.wikipedia.org/wiki/Hawaii",
+  "https://en.wikipedia.org/wiki/Canary_Islands",
+  "https://en.wikipedia.org/wiki/Henry_Hudson",
+  "https://en.wikipedia.org/wiki/Juan_Ponce_de_León",
+  "https://en.wikipedia.org/wiki/Pedro_Álvares_Cabral",
+  "https://en.wikipedia.org/wiki/Ibn_Battuta",
+  "from memory, please check: people in Tahiti, Australia, Peru, Mexico and at the Columbia River when the ships came; Antarctica first seen about 1820; Tupiniquim villages today; the digging of the Erie Canal began in 1817 (other spec); Tharp’s valley is in the Atlantic floor"
+ ],
+ "lines": {
+  "new": "somebody arrived there. did people already live there?",
+  "new.y": "people had lived there for a very long time; it was new only to the travelers",
+  "new.n": "no people lived there before; here the word discover fits",
+  "new.x1": "Taíno people lived there; many people in the Caribbean are Taíno today",
+  "new.x2": "nobody had ever been there",
+  "new.x3": "Kumeyaay people had lived there for thousands of years, and they live in the area today",
+  "new.x4": "it lies on thick ice, and nobody can live there without supplies from outside",
+  "new.x5": "Chamorro people lived there, and they live there today",
+  "new.x6": "it had no people of its own",
+  "new.x7": "the islands had no people until the ships came",
+  "new.x8": "Calusa, Tequesta and other peoples lived there; Seminole and Miccosukee people live there today",
+  "new.x9": "this far island in the Atlantic had no people",
+  "new.x10": "Tupiniquim people met the ships; there are Tupiniquim villages in Brazil today",
+  "new.x11": "the island had no people then",
+  "new.x12": "Lenape and Mohican people lived along it, and both nations live on today",
+  "new.x13": "no trace of earlier people has been found",
+  "new.x14": "Māori people lived there and live there today",
+  "new.x15": "a volcano had just made it; only a few scientists may land there",
+  "new.x16": "Hawaiians had lived there for hundreds of years, and they live there today",
+  "new.x17": "nobody can live nearly 7 miles under water",
+  "new.x18": "people whom we call Guanches had lived there for more than a thousand years, and many islanders today come from them",
+  "new.x19": "nobody lived there before them: they were the discoverers",
+  "new.x20": "nobody had lived there; sailors from other islands found it long before Cook",
+  "new.x21": "Sherpa people live in the valleys below, but nobody lives on the top",
+  "new.x22": "no person has ever been there",
+  "new.x23": "no people have ever had their homes there; scientists only stay for a time",
+  "new.x24": "Clatsop, Chinook and other peoples lived there, and they live there today",
+  "new.x25": "it lies in the dark, deep under the sea; Marie Tharp found it by drawing measurements",
+  "exp": "who was it?",
+  "exp.why": "look for the word that fits only this person",
+  "exp.m1": "a priest and navigator from Raiatea; he also spoke with the Māori for Cook, for he understood them; he died on the way in 1770",
+  "exp.m2": "from 1405 to 1433, to India, Arabia and East Africa; he was a Muslim from a Hui family",
+  "exp.m3": "she was about 16; she found food, spoke with her people, and helped the group get horses",
+  "exp.m4": "the others got double pay and land; he had to wait until after 1815 to be free",
+  "exp.m5": "with Peary and the Inuit men Ootah, Seegloo, Egingwah and Ooqueah; whether they stood just at the North Pole is still argued about",
+  "exp.m6": "Bruce Heezen brought the measurements, and she drew them; her great valley was first laughed off as girl talk",
+  "exp.m7": "from Japan, with the Sherpa guide Ang Tsering; later she led clean-ups of the mountain",
+  "exp.m8": "they were part of a large British team with many Sherpa carriers",
+  "exp.m9": "about 2,000 miles, until 1536; he learned the languages on the way and spoke for the group",
+  "exp.m10": "from the island of Satawal; stars, waves and birds showed him the way",
+  "exp.m11": "in 1522, with about 18 of some 270 men; Magellan had died in the Philippines in 1521",
+  "exp.m12": "in July 1969, while Michael Collins flew around the Moon",
+  "side.word": "What is truer?",
+  "side.word.why": "he was looking for a way to Asia; millions of people already lived in the Americas",
+  "side.after": "How do we tell about Columbus?",
+  "side.after.why": "the voyage changed the world, and for the Taíno it was a disaster; both belong in the story",
+  "side.today": "What is missing?",
+  "side.today.why": "in Puerto Rico, Cuba, the Dominican Republic and elsewhere many people are Taíno, and some work to bring the language back",
+  "side.guam": "What would a Chamorro child have told?",
+  "side.guam.why": "the ship’s book tells one side; ask each time who is not in it; Chamorro people live on Guam today",
+  "side.york": "What does this show?",
+  "side.york.why": "he hunted, nursed the sick and saved lives in a flood; he asked for his freedom and was refused for years",
+  "side.guide": "What fits better?",
+  "side.guide.why": "a true picture is not a smaller one: with a baby on her back she did work that nobody else could do",
+  "side.magellan": "Did Magellan sail around the world?",
+  "side.magellan.why": "about 18 of some 270 men came back on that ship; one name often stands for many people",
+  "side.tharp": "What does this show?",
+  "side.tharp.why": "her partner looked again and saw that she was right; the map changed how people see the Earth",
+  "side.floor": "Is Tom right?",
+  "side.floor.why": "about 29 of 100 parts of the sea floor have been mapped closely, and far less has been seen",
+  "side.canoe": "What did he show?",
+  "side.canoe.why": "he had learned it from his family; today the canoe still sails and young people learn it"
+ }
+}

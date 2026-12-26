@@ -1,0 +1,151 @@
+{
+ "title": "Inventors and their inventions",
+ "intro": "Your child is learning how inventing works, who helped behind a famous name, and that an invention can help and harm.",
+ "errors": {
+  "takes-trying-for-noticing": {
+   "means": "Both are about something that does not work, so your child may be mixing them up.",
+   "next": "Ask, \"Does somebody only see it, or do something?\""
+  },
+  "overlooks-the-older-idea": {
+   "means": "Inventions are often told as brand-new.",
+   "next": "Ask, \"Where did they get that from?\""
+  },
+  "takes-all-for-borrowing": {
+   "means": "Your child may be looking at the thing and not at what is done.",
+   "next": "Ask, \"What does the person do here?\""
+  },
+  "flash-of-genius": {
+   "means": "Movies show a lamp over the head, so your child may think it came in one moment.",
+   "next": "Ask, \"How many tries does the story tell of?\""
+  },
+  "one-alone": {
+   "means": "Often one name stands in the book.",
+   "next": "Ask, \"Who built it, paid, tested, or had done half of it before?\""
+  },
+  "always-good": {
+   "means": "We mostly hear what an invention can do.",
+   "next": "Ask, \"Who was worse off with it?\""
+  },
+  "not-allowed-so-not-able": {
+   "means": "Few of those who were shut out are in the books.",
+   "next": "Ask, \"What stood in the way?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may know part of it.",
+   "next": "Put the two side by side. Ask which word in the clue fits only one of them."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met it yet, or may be guessing.",
+   "next": "Read the lesson lines again, two at a time."
+  }
+ },
+ "tasks": {
+  "which-step-is-it": {
+   "title": "Which step is it?",
+   "about": "This checks whether your child knows three things that inventors do again and again."
+  },
+  "who-made-it": {
+   "title": "Who made it?",
+   "about": "This checks whether your child knows inventors of many peoples and what they made."
+  },
+  "the-story-behind-the-name": {
+   "title": "Behind the name",
+   "about": "This checks whether your child can see helpers, older ideas and harm behind a famous name."
+  },
+  "a-bag-that-stands": {
+   "title": "A bag that stands",
+   "materials": "4 sheets of paper, tape, a pencil, and 3 small oranges or balls of socks.",
+   "setup": "First look at a paper bag from a shop, if you have one. Or fold a sheet to a tube and close one end. The goal: {goal}. Use paper bags only, and no plastic bags.",
+   "say": "Your child writes what is wrong with the first bag, makes a second one and changes one thing only, tests it in the same way, writes down what happened, and makes a third. Ask, \"What did you take from the shop’s bag? Then you used an older idea, and that is allowed.\" Say, \"In the 1860s Margaret Knight made a machine that folded bags with a flat bottom. Before that many bags were like envelopes.\" Ask, \"Whose name goes on your bag, if I held the paper?\"",
+   "watch": [
+    {
+     "see": "Changes one thing and tests again.",
+     "means": "Your child works like an inventor.",
+     "next": "Ask, \"How do you know that it was this change?\""
+    },
+    {
+     "see": "Starts all over each time.",
+     "means": "Your child is after the perfect one.",
+     "next": "Ask, \"What was good about the last one?\" Keep it."
+    },
+    {
+     "see": "Gives up after the first.",
+     "means": "A miss may feel like the end.",
+     "next": "Say, \"This one has told us something. What?\""
+    },
+    {
+     "see": "Copies the shop’s bag.",
+     "means": "That is a good way to learn.",
+     "next": "Ask, \"Why did they fold it here?\""
+    }
+   ],
+   "safety": "Use paper bags only, and no plastic bags. No bag goes over a head or a face."
+  },
+  "ask-before-you-invent": {
+   "title": "Ask, then invent",
+   "materials": "Paper and a pencil.",
+   "setup": "This person is made up: {who}. You play this person as yourself, not as a copy. Keep to yourself: {hid}.",
+   "say": "Say, \"No ideas yet. First ask me five questions.\" Answer them. If asked what was tried or what matters, tell what you kept to yourself. Then your child draws one idea and explains it. Say honestly what would help and what would not. Your child changes the idea once. Ask, \"Who might be bothered by it? Could it harm somebody? Who should be paid if it is sold?\"",
+   "watch": [
+    {
+     "see": "Asks what has been tried.",
+     "means": "Your child knows that the person knows most.",
+     "next": "Ask, \"What else would only this person know?\""
+    },
+    {
+     "see": "Has a machine at once.",
+     "means": "Your child is full of ideas.",
+     "next": "Say, \"Hold it for five questions. Then see if it still fits.\""
+    },
+    {
+     "see": "Is hurt when you say no.",
+     "means": "The idea was dear.",
+     "next": "Say, \"That is what testing is for. What can stay?\""
+    }
+   ],
+   "safety": "Draw it on paper. Nothing is built for real with tools, power or heat."
+  }
+ },
+ "lines": {
+  "step": "What is the inventor doing here? Tap one. Then tap the check mark.",
+  "step.s": "Somebody sees that something is hard, slow or unsafe. Nothing has been made yet.",
+  "step.b": "The idea comes from an older thing, from nature or from somebody else.",
+  "step.t": "Something is there already, and it is tested or made better.",
+  "inv": "Who was it? Tap one. Then tap the check mark.",
+  "inv.why": "Look for the word that fits only this person.",
+  "inv.m1": "This was in the 1880s. He had taught himself to draw plans, and he drew the ones for Bell’s telephone patent, too.",
+  "inv.m2": "In 1916 he went with his hoods into a tunnel full of gas and helped to save men. As he was Black, some cities took back their orders.",
+  "inv.m3": "The liquid in her test looked cloudy, and others would have thrown it out. It became Kevlar.",
+  "inv.m4": "Her patent is from 1886. The young mechanic George Butters helped her to build it.",
+  "inv.m5": "A man who had seen her machine tried to steal it. She showed her drawings in court and won, in 1871.",
+  "inv.m6": "She was a movie actress. She got the patent in 1942 together with the composer George Antheil.",
+  "inv.m7": "He was born in Suriname, and his patent is from 1883. From 50 pairs a day it went up to 700, and shoes got cheaper.",
+  "inv.m8": "Her name was Sarah Breedlove. She had first sold the goods of Annie Malone, another Black businesswoman.",
+  "inv.m9": "This was in China in the year 105. There had been a rougher kind of paper before him.",
+  "inv.m10": "His book of 1206 shows how to build his machines step by step.",
+  "inv.m11": "Her patent is from 1903. Nobody wanted to buy it, and later all cars had wipers.",
+  "inv.m12": "He and his team brought out the first game console of this kind in 1976.",
+  "inv.m13": "In 1952 she had a program that turned her signs into the numbers of the machine. Many had said it could not be done.",
+  "inv.m14": "He was born in Taiwan. In Japan in 1958, after many tries, he dried noodles in hot oil.",
+  "name.bulb": "What did Edison do? Tap one. Then tap the check mark.",
+  "name.bulb.why": "Others had begun it, among them Joseph Swan in England. The team also built switches and wires.",
+  "name.latimer": "Why should a book name him? Tap one. Then tap the check mark.",
+  "name.latimer.why": "Making something better is inventing, too. He was the son of parents who had fled from slavery.",
+  "name.wright": "Who made the flight happen? Tap one. Then tap the check mark.",
+  "name.wright.why": "They had also learned from people who had built gliders before them.",
+  "name.bell": "How do we tell about him? Tap one. Then tap the check mark.",
+  "name.bell.why": "In 1880 a meeting of teachers voted signing out of schools. Deaf people kept their languages alive.",
+  "name.gin": "Was it a good invention? Tap one. Then tap the check mark.",
+  "name.gin.why": "A machine does not choose. People choose what they do with it.",
+  "name.lead": "What can we learn? Tap one. Then tap the check mark.",
+  "name.lead.why": "He was told that lead was a danger and said it was safe. Since 2021 no country sells it for cars any more.",
+  "name.kwolek": "What did she do right? Tap one. Then tap the check mark.",
+  "name.kwolek.why": "A surprise is a question, and she asked it.",
+  "name.anderson": "What does this show? Tap one. Then tap the check mark.",
+  "name.anderson.why": "Few people had cars in 1903. Her patent ran out in 1920, before every car had wipers.",
+  "name.morgan": "What stood in his way? Tap one. Then tap the check mark.",
+  "name.morgan.why": "In 1916 the hood helped to save men from a tunnel full of gas. So it worked well.",
+  "name.peanut": "What is worth telling? Tap one. Then tap the check mark.",
+  "name.peanut.why": "He taught farmers to plant other crops in turn with cotton, so that tired soil could rest. A true story is enough."
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "title": "Causes and effects in history",
+ "intro": "Your child is learning why things happened and what came of them, and how to test whether one thing really led to another.",
+ "errors": {
+  "effect-for-cause": {
+   "means": "Your child may be looking only for what belongs to the event.",
+   "next": "Ask, \"Was that there before it, or did it come from it?\""
+  },
+  "cause-for-effect": {
+   "means": "Your child may be looking only for what belongs to the event.",
+   "next": "Ask, \"Could the event have happened without it?\""
+  },
+  "sees-a-link-that-is-not-there": {
+   "means": "The fact stands beside the event, so it may look tied to it.",
+   "next": "Say it with \"because\". Ask, \"Does it make sense?\""
+  },
+  "misses-the-link": {
+   "means": "Your child may not see how it works.",
+   "next": "Ask, \"How could this lead to that?\" Go step by step."
+  },
+  "before-so-because": {
+   "means": "One thing after the other may sound like a story.",
+   "next": "Ask, \"How did the first one do it?\""
+  },
+  "one-cause-only": {
+   "means": "One reason may be easier to tell.",
+   "next": "Take one reason away. Ask, \"Would it still have happened like that?\""
+  },
+  "story-is-proof": {
+   "means": "The story is told everywhere, so it may seem to be a fact.",
+   "next": "Ask, \"Who saw it? Who wrote it down?\""
+  },
+  "must-be-at-once": {
+   "means": "At home effects often come at once.",
+   "next": "Ask, \"What was different there ten years later?\""
+  },
+  "good-for-all": {
+   "means": "Books often tell only the good side.",
+   "next": "Ask, \"Who had more work, or lost something?\""
+  }
+ },
+ "tasks": {
+  "reason-effect-or-neither": {
+   "title": "Reason, effect or neither",
+   "about": "This checks whether your child can tell a reason, an effect and an unrelated fact apart."
+  },
+  "how-does-it-hang-together": {
+   "title": "How it hangs together",
+   "about": "This checks whether your child can weigh several causes, late effects and false links."
+  },
+  "why-five-times": {
+   "title": "Why, and why again",
+   "materials": "9 slips of paper and a pencil.",
+   "setup": "Write on a slip in the middle: {start}.",
+   "say": "On the left, your child asks \"Why?\" and writes a reason. Then your child asks \"Why?\" about that reason, for up to four slips. On the right, ask, \"And what came of it?\" for up to four slips. A slip stays only if your child can say how the one leads to the next. One way to do the left side: {ex}. Then take one slip out on the left and ask, \"Would it still have happened?\" Ask, \"At which slip could somebody have chosen something else?\"",
+   "watch": [
+    {
+     "see": "Says how one leads to the next.",
+     "means": "Your child tests the link, not only the order.",
+     "next": "Ask, \"Is there a second reason for this same slip?\" Lay it beside it."
+    },
+    {
+     "see": "Says, \"And then, and then.\"",
+     "means": "Your child is telling the order.",
+     "next": "Put the word \"because\" between the two slips and read it aloud."
+    },
+    {
+     "see": "Stops after two.",
+     "means": "Your child may be content with the first reason.",
+     "next": "Be the reporter and ask, \"Why was that so?\""
+    },
+    {
+     "see": "Blames one person.",
+     "means": "Your child may be looking for somebody at fault.",
+     "next": "Ask, \"What made this person do it?\""
+    }
+   ],
+   "safety": "Use made-up events. If your child brings up a sad event of their own, listen, and leave the slips."
+  },
+  "take-one-away": {
+   "title": "Take one cause away",
+   "materials": "4 slips of paper and a pencil.",
+   "setup": "Read out: {what}. Write each of these causes on a slip: {causes}.",
+   "say": "Your child sorts the slips and says for each, \"People could do something about it\" or \"They could not.\" Then your child takes one slip away and says what may have gone otherwise, puts it back and takes the next. Ask, \"Which one matters most to you?\" You say yours, too. You may differ, and each gives a reason. Ask, \"What did people change afterward so that it would not come again?\" Last, ask, \"What else would we need to know?\"",
+   "watch": [
+    {
+     "see": "Says, \"It might still have happened, but smaller.\"",
+     "means": "Your child sees causes work together.",
+     "next": "Ask, \"Which two are the worst pair?\""
+    },
+    {
+     "see": "Says, \"Only this one counts.\"",
+     "means": "Your child may want one reason.",
+     "next": "Ask, \"That was so for years, too. Why not earlier?\""
+    },
+    {
+     "see": "Is sad about the people.",
+     "means": "It was sad.",
+     "next": "Say so, and tell what was made safer because of it."
+    }
+   ],
+   "safety": "These are real events in which people died. Say it plainly, without pictures of it. Nobody acts it out."
+  }
+ },
+ "lines": {
+  "why": "First comes the event, then a fact. What is the fact? A boycott means people agree not to use or buy something. Tap one. Then tap the check mark.",
+  "why.c": "It was there before, and one can say how it led to the event.",
+  "why.e": "It came later, and it came from the event.",
+  "why.n": "It is true or could be true, but it neither led to the event nor came from it.",
+  "link.rooster": "Does the rooster make the sun rise? Tap one. Then tap the check mark.",
+  "link.rooster.why": "The sun also comes up where there is no rooster. To say \"because\", one must show how.",
+  "link.three": "What made it so big? Tap one. Then tap the check mark.",
+  "link.three.why": "Take one away, and the fire may have stayed smaller. The wooden houses alone had stood there for years.",
+  "link.cow": "What do we do with the cow? Tap one. Then tap the check mark.",
+  "link.cow.why": "A good story is no proof. The family that owned the cow was blamed for something nobody had seen.",
+  "link.buffalo": "What does this show? Tap one. Then tap the check mark.",
+  "link.buffalo.why": "Boats brought goods and work, and year by year more people came. Seneca people had lived there long before, and they live nearby today.",
+  "link.ireland": "Was the disease the only reason for the hunger? Tap one. Then tap the check mark.",
+  "link.ireland.why": "There was food, but the poor could not pay for it. Many landlords put families out of their homes.",
+  "link.brake": "We change one thing: the road is dry. What may change? Tap one. Then tap the check mark.",
+  "link.brake.why": "The dog was one reason and the wet road another. Taking one away shows what it did.",
+  "link.press": "What came of the cheaper books? Tap one. Then tap the check mark.",
+  "link.press.why": "The press led to cheaper books, and these led to more readers. A link in a chain is an effect and a cause. People in China and Korea had printed books before.",
+  "link.gin": "What does this show? Tap one. Then tap the check mark.",
+  "link.gin.why": "The machine did one job faster, and slaveholders used it to grow more cotton. People chose to do that.",
+  "link.bus": "Why did the rule end? Tap one. Then tap the check mark.",
+  "link.bus.why": "Women had printed leaflets, drivers gave rides and lawyers went to court. There were many causes, and all of them were people.",
+  "link.ice": "Does ice cream make people swim? Tap one. Then tap the check mark.",
+  "link.ice.why": "Two things can go up together because of a third one.",
+  "link.rail": "Was that good? Tap one. Then tap the check mark.",
+  "link.rail.why": "One event has many effects. Ask each time, \"For whom?\""
+ }
+}

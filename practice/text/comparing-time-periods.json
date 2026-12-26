@@ -1,0 +1,129 @@
+{
+ "title": "Comparing then and now",
+ "intro": "Your child is learning to compare two times: to look for what changed and what stayed, and to compare like with like.",
+ "errors": {
+  "overlooks-what-stayed": {
+   "means": "\"Then and now\" may sound like \"all is different.\"",
+   "next": "Ask, \"What did people do then, and what do they do now?\""
+  },
+  "overlooks-the-change": {
+   "means": "Your child may be looking only at what the thing is for.",
+   "next": "Ask, \"How was it done then, and how now?\""
+  },
+  "unfair-match": {
+   "means": "\"Then\" and \"now\" stand beside each other, so it may look right.",
+   "next": "Ask, \"Is anything else different besides the time?\""
+  },
+  "sees-no-match": {
+   "means": "Your child may be looking for exactly the same words.",
+   "next": "Ask, \"Is it about the same thing?\""
+  },
+  "all-alike-back-then": {
+   "means": "Books often show one picture for a time.",
+   "next": "Ask, \"A farm or a city? Rich or poor?\""
+  },
+  "golden-or-dark": {
+   "means": "Stories often make a time all good or all bad.",
+   "next": "Ask, \"Who would say so? Who would not?\""
+  },
+  "people-were-less-clever": {
+   "means": "People of old times did not have our machines, so your child may think they knew less.",
+   "next": "Ask, \"What could they do that we cannot?\""
+  }
+ },
+ "tasks": {
+  "is-it-a-fair-match": {
+   "title": "Is it a fair match?",
+   "about": "This checks whether your child can see change, see what stayed and spot an unfair comparison."
+  },
+  "what-is-fair-to-say": {
+   "title": "What is fair to say?",
+   "about": "This checks whether your child can draw a careful conclusion from a number or a picture."
+  },
+  "table-with-two-columns": {
+   "title": "Two times side by side",
+   "materials": "Paper and a pencil. Two library books or the web page of a museum, looked at together.",
+   "setup": "Choose one place and two years about 100 years apart. The subject is {what}.",
+   "say": "Say, \"First guess, and write it in pencil.\" Then ask the same four questions about both times: \"{qs}\" Look for answers and write where you found each. Mark in one color what changed, and in another what stayed. Ask, \"What surprised you? Did all people there live like that? Who did not? What would you take from then, and what would you never give back?\"",
+   "watch": [
+    {
+     "see": "Finds something that stayed.",
+     "means": "Your child sees both halves.",
+     "next": "Ask, \"Why did just that stay?\""
+    },
+    {
+     "see": "Has only changes.",
+     "means": "\"Then\" may sound like \"other.\"",
+     "next": "Ask, \"What were they glad about? What made them laugh?\""
+    },
+    {
+     "see": "Writes, \"Everybody.\"",
+     "means": "Your child is making one picture of a time.",
+     "next": "Ask, \"On a farm, too? With little money, too?\""
+    },
+    {
+     "see": "Leaves a box empty.",
+     "means": "Your child did not find it, and says so honestly.",
+     "next": "Write a question mark in it. It is an answer, too."
+    }
+   ],
+   "safety": "Go on the internet together. Use your own family’s story only if you both like.",
+   "values": {
+    "how did one get there? what did one write with? what was forbidden? what was fun?": "How did one get there? What did one write with? What was forbidden? What was fun?",
+    "where did the heat come from? how long did it take? who did it? what was on the plate?": "Where did the heat come from? How long did it take? Who did it? What was on the plate?",
+    "who came? what helped? what did one do all day? what was one afraid of?": "Who came? What helped? What did one do all day? What was one afraid of?",
+    "where did people go? what did it cost? what music was there? who had to work?": "Where did people go? What did it cost? What music was there? Who had to work?"
+   }
+  },
+  "same-year-two-lives": {
+   "title": "One year, two lives",
+   "materials": "Paper and a pencil.",
+   "setup": "These children are made up. They live in the United States in {year}. Read out: {one}. Then: {two}.",
+   "say": "Ask your child to draw a line down the page and write morning, noon and evening for each. Ask, \"What did both have? What would each one have told us about {year}? If only one of them had left a diary, what would we believe? Was the difference nature, money or a rule? Who could change it?\" Then say, \"Write one sentence about {year} with the word some.\"",
+   "watch": [
+    {
+     "see": "Says \"some,\" \"many\" or \"most.\"",
+     "means": "Your child is speaking with care.",
+     "next": "Ask, \"How could we find out how many?\""
+    },
+    {
+     "see": "Says, \"Poor thing,\" and then, \"All was bad.\"",
+     "means": "Your child feels with one of them.",
+     "next": "Ask, \"What may have been good in this day?\""
+    },
+    {
+     "see": "Says, \"That was simply so then.\"",
+     "means": "Your child may be taking a rule for nature.",
+     "next": "Ask, \"Who made the rule? Who said no to it?\""
+    }
+   ],
+   "safety": "This is about work and unfair rules. Tell it, and do not act it out."
+  }
+ },
+ "lines": {
+  "cmp": "Both lines are about the United States. What do they show? Tap one. Then tap the check mark.",
+  "cmp.ch": "It is about the same thing at two times, and it is done or ruled in another way now.",
+  "cmp.st": "It is about the same thing at two times, and people still do it.",
+  "cmp.un": "More than the time is different: also the place, the person or the thing. So one cannot tell what time did.",
+  "per.pipes": "What is fair to say? Tap one. Then tap the check mark.",
+  "per.pipes.why": "Nearly half did not have it, so more than half did. In 1950 a third were still waiting.",
+  "per.light": "Did people have electric light in 1935? Tap one. Then tap the check mark.",
+  "per.light.why": "There was one year, and two kinds of evenings: a lamp at the switch, or a lamp with oil.",
+  "per.work": "What does this number tell? Tap one. Then tap the check mark.",
+  "per.work.why": "18 of 100 is close to 20 of 100, and that is one in five. Most did not have a job, and still far more did than today.",
+  "per.better": "Was it better? Tap one. Then tap the check mark.",
+  "per.better.why": "Both remember truly. Since 1964 a law forbids keeping people out like that.",
+  "per.photo": "What does it tell about 1925? Tap one. Then tap the check mark.",
+  "per.photo.why": "One photo shows one family on one day. To know about many families, one needs a count.",
+  "per.need": "What stayed? Tap one. Then tap the check mark.",
+  "per.need.why": "Tools change faster than what people need them for.",
+  "per.fit": "What should he compare? Tap one. Then tap the check mark.",
+  "per.fit.why": "Only the time may be different. Then the answer tells about the time.",
+  "per.smart": "What is a good answer? Tap one. Then tap the check mark.",
+  "per.smart.why": "Many could mend a harness, find their way by the stars or do long sums on paper. A machine is no measure of a mind.",
+  "per.vote": "What is fair to say about 1920? Tap one. Then tap the check mark.",
+  "per.vote.why": "One year can mean two things. That is why one asks, \"For whom?\"",
+  "per.tv": "Is that better? Tap one. Then tap the check mark.",
+  "per.tv.why": "Each can choose what to watch, and the full living room is gone."
+ }
+}

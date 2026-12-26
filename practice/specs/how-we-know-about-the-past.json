@@ -1,0 +1,752 @@
+{
+ "topic": "how-we-know-about-the-past",
+ "understand": {
+  "kinds": "we know from writing, from things, from pictures and from what people tell",
+  "question": "the question decides which trace helps",
+  "join": "it is strongest when different kinds of traces agree",
+  "tell": "peoples without writing have kept knowledge for hundreds of years by telling it",
+  "gaps": "much is lost; some people were never written about, or only by those who held power over them",
+  "open": "what we know can change when something new is found; we do not know is a good answer"
+ },
+ "can": {
+  "kinds": {
+   "claim": "recognize",
+   "does": "sorts what we know from into four kinds"
+  },
+  "question": {
+   "claim": "recognize",
+   "does": "finds the trace that can answer the question"
+  },
+  "join": {
+   "claim": "explain",
+   "does": "puts traces together and says how sure they make us"
+  },
+  "last": {
+   "claim": "transfer",
+   "does": "thinks about which traces last and what they can tell"
+  },
+  "sure2": {
+   "claim": "produce",
+   "does": "says how sure one can be, and why"
+  }
+ },
+ "errors": {
+  "only-writing-counts": {
+   "looks": "trusts only what is written",
+   "suggests": "school often uses books",
+   "next": "ask: what could a pot or a tree tell?"
+  },
+  "thing-or-picture": {
+   "looks": "mixes up a thing and a picture of it",
+   "suggests": "a picture is a thing, too",
+   "next": "ask: do we learn from what it shows, or from what it is?"
+  },
+  "told-or-written": {
+   "looks": "mixes up telling and writing",
+   "suggests": "many stories are in books now",
+   "next": "ask: how did it come down to us: by ear or on paper?"
+  },
+  "wrong-kind": {
+   "looks": "picks another kind, with no clear pattern",
+   "suggests": "may be guessing",
+   "next": "say it aloud: what do we use here: words on paper, a thing, a picture or a voice?"
+  },
+  "we-know-it-all": {
+   "looks": "thinks that all is known",
+   "suggests": "books sound sure",
+   "next": "ask: what could nobody have written down?"
+  },
+  "we-know-nothing": {
+   "looks": "thinks that one can never know",
+   "suggests": "nobody alive was there",
+   "next": "ask: which two traces say the same?"
+  },
+  "not-in-the-trace": {
+   "looks": "says more than the trace shows",
+   "suggests": "likes a full story",
+   "next": "put a finger on the part that shows it"
+  },
+  "mixes-up-near-ones": {
+   "looks": "mixes up two that are alike in some way",
+   "suggests": "may know part of it",
+   "next": "put the two side by side: which word in the clue fits only one of them?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does not fit at all",
+   "suggests": "has not met it yet, or is guessing",
+   "next": "read the lesson lines again, two at a time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "four-kinds-of-traces",
+   "can": "kinds",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "w": "in written words",
+     "t": "as a thing people used or made",
+     "p": "as a picture",
+     "o": "by being told aloud"
+    },
+    "items": [
+     {
+      "t": "a list of names from a ship",
+      "g": "w",
+      "e": {
+       "t": "wrong-kind",
+       "p": "wrong-kind",
+       "o": "told-or-written"
+      }
+     },
+     {
+      "t": "a clay pot with a crack",
+      "g": "t",
+      "e": {
+       "w": "only-writing-counts",
+       "p": "thing-or-picture",
+       "o": "wrong-kind"
+      }
+     },
+     {
+      "t": "a horse painted on a cave wall",
+      "g": "p",
+      "e": {
+       "w": "only-writing-counts",
+       "t": "thing-or-picture",
+       "o": "wrong-kind"
+      }
+     },
+     {
+      "t": "a song that sailors learned by ear",
+      "g": "o",
+      "e": {
+       "w": "told-or-written",
+       "t": "wrong-kind",
+       "p": "wrong-kind"
+      }
+     },
+     {
+      "t": "a diary from 1900",
+      "g": "w",
+      "e": {
+       "t": "wrong-kind",
+       "p": "wrong-kind",
+       "o": "told-or-written"
+      }
+     },
+     {
+      "t": "a worn-out leather shoe",
+      "g": "t",
+      "e": {
+       "w": "only-writing-counts",
+       "p": "thing-or-picture",
+       "o": "wrong-kind"
+      }
+     },
+     {
+      "t": "a street, photographed in 1910",
+      "g": "p",
+      "e": {
+       "w": "only-writing-counts",
+       "t": "thing-or-picture",
+       "o": "wrong-kind"
+      }
+     },
+     {
+      "t": "what an old baker says about his first day",
+      "g": "o",
+      "e": {
+       "w": "told-or-written",
+       "t": "wrong-kind",
+       "p": "wrong-kind"
+      }
+     },
+     {
+      "t": "the tax book of a town",
+      "g": "w",
+      "e": {
+       "t": "wrong-kind",
+       "p": "wrong-kind",
+       "o": "told-or-written"
+      }
+     },
+     {
+      "t": "a stone ax",
+      "g": "t",
+      "e": {
+       "w": "only-writing-counts",
+       "p": "thing-or-picture",
+       "o": "wrong-kind"
+      }
+     },
+     {
+      "t": "a film of a parade in 1930",
+      "g": "p",
+      "e": {
+       "w": "only-writing-counts",
+       "t": "thing-or-picture",
+       "o": "wrong-kind"
+      }
+     },
+     {
+      "t": "a flood that elders have spoken of for 300 years",
+      "g": "o",
+      "e": {
+       "w": "told-or-written",
+       "t": "wrong-kind",
+       "p": "wrong-kind"
+      }
+     },
+     {
+      "t": "a newspaper from 1912",
+      "g": "w",
+      "e": {
+       "t": "wrong-kind",
+       "p": "wrong-kind",
+       "o": "told-or-written"
+      }
+     },
+     {
+      "t": "a rusty key",
+      "g": "t",
+      "e": {
+       "w": "only-writing-counts",
+       "p": "thing-or-picture",
+       "o": "wrong-kind"
+      }
+     },
+     {
+      "t": "a sketch made in a courtroom",
+      "g": "p",
+      "e": {
+       "w": "only-writing-counts",
+       "t": "thing-or-picture",
+       "o": "wrong-kind"
+      }
+     },
+     {
+      "t": "a rhyme that no one ever wrote down",
+      "g": "o",
+      "e": {
+       "w": "told-or-written",
+       "t": "wrong-kind",
+       "p": "wrong-kind"
+      }
+     },
+     {
+      "t": "a school report from 1950",
+      "g": "w",
+      "e": {
+       "t": "wrong-kind",
+       "p": "wrong-kind",
+       "o": "told-or-written"
+      }
+     },
+     {
+      "t": "a bone comb",
+      "g": "t",
+      "e": {
+       "w": "only-writing-counts",
+       "p": "thing-or-picture",
+       "o": "wrong-kind"
+      }
+     },
+     {
+      "t": "a queen, painted in oil",
+      "g": "p",
+      "e": {
+       "w": "only-writing-counts",
+       "t": "thing-or-picture",
+       "o": "wrong-kind"
+      }
+     },
+     {
+      "t": "the names of ancestors, said by heart",
+      "g": "o",
+      "e": {
+       "w": "told-or-written",
+       "t": "wrong-kind",
+       "p": "wrong-kind"
+      }
+     },
+     {
+      "t": "a bill from a shoe shop",
+      "g": "w",
+      "e": {
+       "t": "wrong-kind",
+       "p": "wrong-kind",
+       "o": "told-or-written"
+      }
+     },
+     {
+      "t": "a wooden spoon",
+      "g": "t",
+      "e": {
+       "w": "only-writing-counts",
+       "p": "thing-or-picture",
+       "o": "wrong-kind"
+      }
+     },
+     {
+      "t": "a market scene on a church window",
+      "g": "p",
+      "e": {
+       "w": "only-writing-counts",
+       "t": "thing-or-picture",
+       "o": "wrong-kind"
+      }
+     },
+     {
+      "t": "a story that a fisher heard from her father",
+      "g": "o",
+      "e": {
+       "w": "told-or-written",
+       "t": "wrong-kind",
+       "p": "wrong-kind"
+      }
+     },
+     {
+      "t": "a law from 1863",
+      "g": "w",
+      "e": {
+       "t": "wrong-kind",
+       "p": "wrong-kind",
+       "o": "told-or-written"
+      }
+     },
+     {
+      "t": "a glass bottle",
+      "g": "t",
+      "e": {
+       "w": "only-writing-counts",
+       "p": "thing-or-picture",
+       "o": "wrong-kind"
+      }
+     },
+     {
+      "t": "a ship, drawn by a sailor",
+      "g": "p",
+      "e": {
+       "w": "only-writing-counts",
+       "t": "thing-or-picture",
+       "o": "wrong-kind"
+      }
+     },
+     {
+      "t": "an old nurse, answering questions on tape",
+      "g": "o",
+      "e": {
+       "w": "told-or-written",
+       "t": "wrong-kind",
+       "p": "wrong-kind"
+      }
+     },
+     {
+      "t": "a letter that was never sent",
+      "g": "w",
+      "e": {
+       "t": "wrong-kind",
+       "p": "wrong-kind",
+       "o": "told-or-written"
+      }
+     },
+     {
+      "t": "the wall of a very old house",
+      "g": "t",
+      "e": {
+       "w": "only-writing-counts",
+       "p": "thing-or-picture",
+       "o": "wrong-kind"
+      }
+     },
+     {
+      "t": "a class in rows, photographed in 1925",
+      "g": "p",
+      "e": {
+       "w": "only-writing-counts",
+       "t": "thing-or-picture",
+       "o": "wrong-kind"
+      }
+     },
+     {
+      "t": "a tale told by the fire each winter",
+      "g": "o",
+      "e": {
+       "w": "told-or-written",
+       "t": "wrong-kind",
+       "p": "wrong-kind"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "which-trace-answers-it",
+   "can": "question",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "way",
+    "pairs": [
+     {
+      "q": "In which year was the tree for this roof beam cut?",
+      "a": "the rings in the wood",
+      "near": [
+       "a coin under the stones",
+       "an old map"
+      ],
+      "w": "m1"
+     },
+     {
+      "q": "What did the man in the ice eat last?",
+      "a": "what is left in his belly",
+      "near": [
+       "the soles of old shoes",
+       "a cookbook"
+      ],
+      "w": "m2"
+     },
+     {
+      "q": "Whose bones are these? A far relative is alive.",
+      "a": "a test of body cells",
+      "near": [
+       "a list of passengers",
+       "the rings in the wood"
+      ],
+      "w": "m3"
+     },
+     {
+      "q": "What did she think about on that evening?",
+      "a": "a diary",
+      "near": [
+       "a list of passengers",
+       "a cookbook"
+      ],
+      "w": "m4"
+     },
+     {
+      "q": "Who came on this ship?",
+      "a": "a list of passengers",
+      "near": [
+       "a diary",
+       "an old map"
+      ],
+      "w": "m5"
+     },
+     {
+      "q": "Where did the river run before the dam?",
+      "a": "an old map",
+      "near": [
+       "the rings in the wood",
+       "a diary"
+      ],
+      "w": "m6"
+     },
+     {
+      "q": "How did the language of this village sound in 1950?",
+      "a": "a tape with voices",
+      "near": [
+       "a diary",
+       "a list of passengers"
+      ],
+      "w": "m7"
+     },
+     {
+      "q": "This wall cannot be older than which year?",
+      "a": "a coin under the stones",
+      "near": [
+       "the rings in the wood",
+       "an old map"
+      ],
+      "w": "m8"
+     },
+     {
+      "q": "How did people walk: a lot, and on rough ground?",
+      "a": "the soles of old shoes",
+      "near": [
+       "what is left in his belly",
+       "a tape with voices"
+      ],
+      "w": "m9"
+     },
+     {
+      "q": "How much sugar went into a cake in 1900?",
+      "a": "a cookbook",
+      "near": [
+       "what is left in his belly",
+       "a diary"
+      ],
+      "w": "m10"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "how-sure-can-we-be",
+   "can": "join",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "sure",
+    "items": [
+     {
+      "id": "wave",
+      "show": "In January 1700 a great wave hit Japan. In Oregon and Washington dead trees have their last ring from 1699. Peoples of that coast tell of an earthquake at night and a flood.",
+      "a": "Three kinds of traces fit together",
+      "no": {
+       "It is written in a Japanese book, and only writing counts": "only-writing-counts",
+       "They are not sure of anything": "we-know-nothing"
+      }
+     },
+     {
+      "id": "erebus",
+      "show": "A British ship was lost in the ice of northern Canada in the 1840s. Inuit told for generations where a ship had been seen. In 2014 the wreck was found in the area to the south that they had spoken of.",
+      "a": "What is told can hold true knowledge for a very long time",
+      "no": {
+       "Told stories are always wrong, for nobody wrote them down at the time": "only-writing-counts",
+       "The ship was never lost": "not-in-the-trace"
+      }
+     },
+     {
+      "id": "khipu",
+      "show": "In the Andes the Inca kept records with knots in cords. People can read many of the numbers today. Much of the rest nobody can read yet.",
+      "a": "We know a part of it, and a part is still open",
+      "no": {
+       "All of the knots have been read by now": "we-know-it-all",
+       "The knots mean nothing, for they are not letters": "only-writing-counts"
+      }
+     },
+     {
+      "id": "burial",
+      "show": "In 1991 workers in New York dug for a new tower. Deep down they found the graves of African people, free and enslaved. Hardly any book told of them.",
+      "a": "It told of people whom books had left out",
+      "no": {
+       "It showed that nobody had been there before the tower": "not-in-the-trace",
+       "It was the first grave ever found": "not-in-the-trace"
+      }
+     },
+     {
+      "id": "vikings",
+      "show": "In Newfoundland house walls and a bit of iron work were found. The wood there was cut in the year 1021 with metal tools. Old stories from Iceland tell of a trip west.",
+      "a": "Norse people were there in 1021",
+      "no": {
+       "Norse people were the first who ever lived there": "not-in-the-trace",
+       "Nothing, for old stories are only made up": "we-know-nothing"
+      }
+     },
+     {
+      "id": "bowl",
+      "show": "A bowl of wood is found with three small notches on the rim.",
+      "a": "It has three notches",
+      "no": {
+       "It was a present for a king who had three sons": "not-in-the-trace",
+       "Three people ate from it at each meal": "not-in-the-trace"
+      }
+     },
+     {
+      "id": "fire",
+      "show": "All papers of a town burned in 1890. Kim says: “So nobody can find out anything about the time before.”",
+      "a": "Try graves, houses, old maps and stories",
+      "no": {
+       "Right, without papers there is no history": "only-writing-counts",
+       "No, we know all about it anyway": "we-know-it-all"
+      }
+     },
+     {
+      "id": "two",
+      "show": "Two people write about the same storm. One says: it began at noon. The other says: it began at three.",
+      "a": "Look for a third trace, such as a ship’s log",
+      "no": {
+       "Take the one with the nicer handwriting and drop the other": "not-in-the-trace",
+       "Give up, for one can never know": "we-know-nothing"
+      }
+     },
+     {
+      "id": "book",
+      "show": "A book of 1950 says one thing about a king. In 2012 his bones are found, and a new book says another.",
+      "a": "New finds can change what we know",
+      "no": {
+       "The old writer lied on purpose": "not-in-the-trace",
+       "Books never change, one of the two is a mistake": "we-know-it-all"
+      }
+     },
+     {
+      "id": "servant",
+      "show": "In an old house the letters of the owner are kept in a box. Of the cook we have only her name, in a list.",
+      "a": "We know little about the cook, and here is why",
+      "no": {
+       "The cook had nothing to say": "not-in-the-trace",
+       "The cook did not matter, or there would be letters from her": "only-writing-counts"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "what-will-last",
+   "can": "last",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a made-up school class",
+      "things": "a paper lunch bag, a spoon of steel, a chat on a phone, a painted mug, a song that they made up, a banana"
+     },
+     {
+      "who": "a made-up bus driver",
+      "things": "a metal badge, a paper map, a voice message, a wool scarf, a plastic key ring, a joke that all drivers know"
+     },
+     {
+      "who": "a made-up family of bakers",
+      "things": "a stone oven, a recipe on a card, a photo on a phone, a wooden shovel, a smell, a tin box"
+     }
+    ]
+   },
+   "materials": "6 slips of paper, a pencil",
+   "setup": "{who} | write each thing on a slip: {things}",
+   "ask": "your child lays them in a row: what is gone first, what lasts longest? for each: why? | ask: what would somebody learn from what is left after 200 years? | ask: what would they get wrong? what would they never know? | your child chooses one thing that should last and finds a way to keep it | ask: whose things are kept in museums? whose are not?",
+   "watch": [
+    {
+     "see": "says that digital things may be lost early",
+     "means": "thinks of what one needs to read them",
+     "next": "ask: how could one save it?"
+    },
+    {
+     "see": "puts paper last",
+     "means": "thinks of old books",
+     "next": "say: paper lasts long when it is dry and dark, and not long in the rain"
+    },
+    {
+     "see": "finds what is left out",
+     "means": "sees the gap",
+     "next": "ask: how would you leave a trace of the song?"
+    }
+   ],
+   "safety": "on paper; nobody digs in trash cans or in the ground"
+  },
+  {
+   "id": "known-likely-open",
+   "can": "sure2",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "scene": "an empty house by the sea: over the door is the year 1882; inside hang two hooks, one high and one low; on a shelf lies a net",
+      "ex": "known: somebody cut the year 1882 in stone; likely: people here fished; open: who hung something on the low hook"
+     },
+     {
+      "scene": "an old school photo: 24 children, 3 of them without shoes; on the board it says May 1908",
+      "ex": "known: the board said May 1908; likely: some families had little money, or it was warm; open: what they thought of the day"
+     },
+     {
+      "scene": "a page from a shop book: Mrs. Lee, flour, 5 pounds; Mrs. Lee, flour, 5 pounds; Mrs. Lee, flour, 20 pounds",
+      "ex": "known: three times somebody wrote flour for Mrs. Lee; likely: the third time she baked for many; open: why"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "made-up; read it out twice: {scene}",
+   "ask": "your child writes three lists: known, likely, open | for each likely thing: because ... | one way: {ex} | you say a sentence that goes too far, and your child stops you: how do you know? | ask: which trace would help with one of the open things? where could one look? | then your child writes three sentences for a museum sign, in which each word is true",
+   "watch": [
+    {
+     "see": "uses words such as perhaps and probably",
+     "means": "knows how sure it is",
+     "next": "ask: what would make you surer?"
+    },
+    {
+     "see": "writes a whole story under known",
+     "means": "likes it full",
+     "next": "say: put a finger on the word that shows it"
+    },
+    {
+     "see": "writes: we can know nothing",
+     "means": "is very careful",
+     "next": "ask: is there not one thing that is written there?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "from the time or made later": "primary-sources-photos-letters-artifacts has it",
+  "I see and I think": "being-a-history-detective",
+  "digging, taking finds home": "what lies in the ground stays there",
+  "your family’s own things": "private"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/1700_Cascadia_earthquake",
+  "https://parks.canada.ca/lhn-nhs/nu/epaveswrecks/culture/archeologie-archeology/recherche-search",
+  "https://www.iceman.it/en/the-iceman/",
+  "https://en.wikipedia.org/wiki/Ötzi",
+  "https://en.wikipedia.org/wiki/Exhumation_and_reburial_of_Richard_III_of_England",
+  "https://en.wikipedia.org/wiki/L%27Anse_aux_Meadows",
+  "https://en.wikipedia.org/wiki/Quipu",
+  "https://www.nps.gov/afbg/learn/historyculture/index.htm",
+  "https://en.wikipedia.org/wiki/African_Burial_Ground_National_Monument",
+  "https://en.wikipedia.org/wiki/Dendrochronology"
+ ],
+ "lines": {
+  "kind": "how does it tell us about the past?",
+  "kind.w": "somebody wrote it down, and we read it",
+  "kind.t": "we look at what it is made of, how it is worn and what it was for",
+  "kind.p": "somebody drew, painted or filmed what it looked like",
+  "kind.o": "it came to us by ear, from one person to the next",
+  "way": "which trace can answer this question?",
+  "way.why": "ask what each trace can show and what it cannot",
+  "way.m1": "each year a tree adds a ring, wide or narrow; the pattern can be matched with other trees",
+  "way.m2": "the man called Ötzi lived over 5,300 years ago; he had eaten wild goat and wheat",
+  "way.m3": "families share a pattern called DNA; so a king’s bones were named in England in 2013",
+  "way.m4": "only she could write that down; a list or a pot cannot tell thoughts",
+  "way.m5": "names were written down at the harbor",
+  "way.m6": "lay it beside a new one, and the difference shows",
+  "way.m7": "writing shows words, but not the tune of them",
+  "way.m8": "a coin with a year on it was made in that year, so the wall was closed then or later",
+  "way.m9": "wear shows use",
+  "way.m10": "it says what people were told to do; whether they did so is another question",
+  "sure.wave": "Why are scientists so sure of the earthquake?",
+  "sure.wave.why": "writing gave the day, trees gave the season, and the people of the coast had never forgotten it",
+  "sure.erebus": "What does this show?",
+  "sure.erebus.why": "searchers used what Inuit had told to choose where to look; Inuit help to care for the wrecks today",
+  "sure.khipu": "What is right to say?",
+  "sure.khipu.why": "a record need not be ink on paper; Quechua people live in the Andes today",
+  "sure.burial": "Why was this find so important?",
+  "sure.burial.why": "bones and graves showed how hard they had worked, and with how much care they were buried; today it is a national monument",
+  "sure.vikings": "What do we know now?",
+  "sure.vikings.why": "wood and walls and stories fit together; Indigenous peoples had lived in Newfoundland for thousands of years, and Mi’kmaq people live there today",
+  "sure.bowl": "What do we know?",
+  "sure.bowl.why": "what the notches mean is a guess; one can look for other bowls with notches",
+  "sure.fire": "What do you say?",
+  "sure.fire.why": "papers in other towns may help, too; but some things are lost for good",
+  "sure.two": "What now?",
+  "sure.two.why": "both may be right in different places; one keeps looking",
+  "sure.book": "Why do books change?",
+  "sure.book.why": "the old writer used what there was; that is how knowledge grows",
+  "sure.servant": "What is fair to write?",
+  "sure.servant.why": "who could write, and whose papers were kept, was not an accident; say so and look for other traces"
+ }
+}

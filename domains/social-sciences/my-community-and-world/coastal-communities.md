@@ -22,25 +22,36 @@ status: draft
 Coastal communities are built along the edges of oceans, seas, or large lakes. The water shapes nearly every part of life there — from the jobs people do (fishing, shipping, tourism) to the food they eat (seafood) to the challenges they face (storms, flooding, erosion). Coastal communities around the world have learned to use the sea's resources while protecting themselves from its dangers.
 
 ## How It's Best Learned
-Show photographs of coastal communities from different parts of the world (fishing villages, port cities, beach towns). Compare coastal jobs to jobs in inland communities. Explore how tides work using a simple demonstration. Build a model coastal community and discuss what protections it would need from storms. Read stories about life by the sea.
+1. Look at three coasts on a map: a harbor city, a fishing village and an island.
+2. For each one, ask: What does the sea give? What does it take?
+3. Find out how people there earn their living today.
+4. Look for what guards them: dunes, walls, posts, high ground and warnings.
+5. Draw one coast with all of it.
+6. Now the sea stands three feet higher. What changes in your drawing?
+
+If you are stuck, begin with the boats. What is in them?
+
+At real water, go only with a grown-up beside you, and never turn your back on the waves.
 
 ## Common Misconceptions
-- Children may think all coastal communities are beach resorts or vacation towns.
-- Some children do not realize how dangerous the ocean can be — storms, flooding, and rising waters are serious challenges.
-- Children may think coastal life is the same everywhere, not understanding that a fishing village in Japan is very different from a port city in Brazil.
+- You may think: a coast is a beach for vacations. People work there all year, and many coasts are rock, mud or harbor walls.
+- You may think: a wall keeps out every flood. Water can rise higher than the wall, so people also need warnings and a way out.
+- You may think: all coast towns are alike. A harbor city and an island with 300 people have little in common but the sea.
+- You may think: one can wait and look at the storm. When people are told to go, they go at once.
+- You may think: there is always enough fish. The divers of Jeju stop for part of the year so that shellfish can grow back.
 
 ## Questions
 
 ```yaml
-- question: "What is a coastal community?"
+- question: "Which of these is a coastal community?"
   type: multiple-choice
   options:
-    - "A community in the middle of a desert"
-    - "A community built along the edge of an ocean, sea, or large lake"
-    - "Any community that has a swimming pool"
-    - "A community on top of a mountain"
-  answer: 1
-  explanation: "A coastal community is one that is built along the shoreline of an ocean, sea, or large lake. The water is a central part of life there, affecting jobs, food, transportation, and even the weather."
+    - "a town in the middle of a wide dry plain with a river"
+    - "a village high up beside a waterfall"
+    - "a town on the shore of a very large lake"
+    - "a town with a big swimming pool"
+  answer: 2
+  explanation: "A coast is the edge of an ocean, a sea or a very large lake. Such a lake has waves, storms and ports, too."
 
 - question: "Fishing is an important job in many coastal communities."
   type: true-false
@@ -52,15 +63,15 @@ Show photographs of coastal communities from different parts of the world (fishi
   answer: "A benefit is access to fresh seafood and the beauty of living near the water. A challenge is the danger of storms and hurricanes that can bring flooding and damage to homes. Coastal communities must also deal with erosion, where the ocean slowly wears away the shoreline."
   explanation: "A good answer names a real advantage (food, beauty, recreation, trade) and a real challenge (storms, flooding, erosion). This shows understanding that coastal life has both benefits and risks."
 
-- question: "What is one challenge that coastal communities often face?"
+- question: "A hurricane is coming. The sun still shines, and people are told to leave. What do they do?"
   type: multiple-choice
   options:
-    - "Not enough sunlight"
-    - "Hurricanes and flooding from the ocean"
-    - "Too many mountains blocking the view"
-    - "Not enough sand"
-  answer: 1
-  explanation: "Coastal communities are vulnerable to storms, hurricanes, and flooding. The ocean can be powerful and dangerous, and communities along the coast must build sea walls, evacuate during major storms, and protect their homes from water damage and erosion."
+    - "wait until the storm can be seen"
+    - "go down and look at the waves"
+    - "leave at once"
+    - "close the curtains and stay in bed"
+  answer: 2
+  explanation: "Later the roads may be flooded. Whoever goes early gets out while the roads are dry."
 
 - question: "All coastal communities around the world look and function the same."
   type: true-false
@@ -74,6 +85,8 @@ If you have ever visited a beach or stood at the edge of the ocean, you know how
 
 The ocean shapes almost everything about coastal life. Many coastal communities depend on **fishing** as a major source of food and income. Fishers head out in boats to catch fish, shrimp, crab, lobster, and other seafood. This food feeds the local community and is often shipped to markets and restaurants far away. Some coastal communities are **port cities** — places where large ships dock to load and unload goods. Ports are trading hubs that connect countries across the ocean. Others are **tourist towns** where people come to enjoy beaches, surfing, whale watching, and other water activities.
 
-But living near the ocean also comes with **challenges**. The biggest is **storms**. Hurricanes and typhoons bring powerful winds, heavy rain, and dangerous flooding to coastal areas. Communities must build strong structures, have emergency plans, and sometimes evacuate (leave quickly) when a major storm is coming. Another challenge is **erosion** — the gradual wearing away of the shoreline by waves. Over time, the ocean can eat into the land, threatening homes and buildings. Coastal communities use **sea walls**, **sand dunes**, and other barriers to slow erosion and protect their land.
+But living near the ocean also comes with **challenges**. The greatest danger is **storms**: a hurricane or typhoon pushes the sea over the land. People guard themselves with **walls**, gates, **sand dunes** with grass whose roots hold the sand, houses on posts and high ground. No wall is high enough for every flood. So there are warnings, and when people are told to leave, they leave at once. Waves also eat away the shore bit by bit, which is called **erosion**, and the sea is slowly rising. Some towns build, and a few have begun to move.
 
-Coastal communities exist all over the world, and each one is unique. A **fishing village** in Southeast Asia, built on stilts over the water, looks nothing like the skyscrapers of **Miami** facing the Atlantic Ocean. A small harbor town in **Maine** has a completely different feel from a tropical beach community in **Hawaii**. What they all share is a deep connection to the water — it feeds them, connects them to the wider world, challenges them, and defines who they are. Coastal people around the globe have learned to live with the sea, respecting its power while making the most of its gifts.
+Coasts are very different. Sama-Bajau families in Malaysia, Indonesia and the Philippines live in houses on posts over the water. Most are fishers, and many have phones and go to school like others. In **Rotterdam** in the Netherlands, cranes unload ships day and night. The **Makah** live at the northwest corner of Washington State and fish for salmon and halibut. On **Jeju Island** in South Korea, women dive for shellfish without air tanks. These people share the sea. It feeds them, carries ships and sometimes threatens them.
+
+On the **Halligen**, islands of Germany, meadows go under in storms, and the houses stand on small hills made by people. Nearly all of **Isle de Jean Charles** in Louisiana has sunk into the water, and most families have moved away from it. On the coast of **Bangladesh**, tens of thousands of volunteers warn their neighbors of cyclones. **Chicago** stands on Lake Michigan, a lake so big that it has waves and a port.

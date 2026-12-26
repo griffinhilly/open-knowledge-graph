@@ -1,0 +1,712 @@
+{
+ "topic": "desert-communities",
+ "understand": {
+  "what": "a desert is a place with very little rain or snow; it can be hot or cold, sandy or stony",
+  "water": "people get water from rivers, wells, tunnels, canals, fog; and they use little and use it again",
+  "cool": "thick walls, shade, rooms in the ground, loose clothes, rest at noon, cooling machines",
+  "cities": "big cities stand in deserts",
+  "share": "water has to be shared, and what one takes is missing for another",
+  "today": "desert peoples live there today: in tents, in villages and in cities"
+ },
+ "can": {
+  "water": {
+   "claim": "recognize",
+   "does": "sorts what desert towns do about water and heat"
+  },
+  "today": {
+   "claim": "recognize",
+   "does": "knows real desert places and what people do there"
+  },
+  "share": {
+   "claim": "explain",
+   "does": "understands what makes a desert and what sharing water means"
+  },
+  "cool": {
+   "claim": "transfer",
+   "does": "tests what keeps heat out"
+  },
+  "budget": {
+   "claim": "produce",
+   "does": "shares out a small amount of water and gives reasons"
+  }
+ },
+ "errors": {
+  "get-or-save": {
+   "looks": "mixes up getting water and saving it",
+   "suggests": "both are about water",
+   "next": "ask: is there more water now, or is less used up?"
+  },
+  "cool-or-water": {
+   "looks": "mixes up help against heat and against thirst",
+   "suggests": "in a hot desert both come together",
+   "next": "ask: what gets better: the heat or the water?"
+  },
+  "all-sand-and-hot": {
+   "looks": "thinks a desert is hot sand",
+   "suggests": "pictures show dunes",
+   "next": "ask: how much rain falls there? that alone counts"
+  },
+  "nobody-lives-there": {
+   "looks": "thinks nobody lives there",
+   "suggests": "pictures show it empty",
+   "next": "ask: what about Phoenix or Cairo?"
+  },
+  "all-in-tents": {
+   "looks": "thinks desert people all live in tents",
+   "suggests": "picture books show camels",
+   "next": "ask: what might they do for work today?"
+  },
+  "water-without-end": {
+   "looks": "thinks that wells and rivers never run out",
+   "suggests": "it comes from the tap",
+   "next": "ask: who else takes from it?"
+  },
+  "dark-or-thin": {
+   "looks": "picks something that lets the heat in",
+   "suggests": "has not yet tried it",
+   "next": "indoors, wrap one ice cube in a thin cloth and one in a thick towel: which lasts longer?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "mixes up two that are alike in some way",
+   "suggests": "may know part of it",
+   "next": "put the two side by side: which word in the clue fits only one of them?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does not fit at all",
+   "suggests": "has not met it yet, or is guessing",
+   "next": "read the lesson lines again, two at a time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "get-save-or-cool",
+   "can": "water",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "des",
+    "groups": {
+     "g": "getting water",
+     "s": "using less water",
+     "c": "staying cool"
+    },
+    "items": [
+     {
+      "t": "A tunnel leads water down from the hills.",
+      "g": "g",
+      "e": {
+       "s": "get-or-save",
+       "c": "cool-or-water"
+      }
+     },
+     {
+      "t": "Water drips right onto the roots, drop by drop.",
+      "g": "s",
+      "e": {
+       "g": "get-or-save",
+       "c": "cool-or-water"
+      }
+     },
+     {
+      "t": "Walls of mud are two feet thick.",
+      "g": "c",
+      "e": {
+       "g": "cool-or-water",
+       "s": "cool-or-water"
+      }
+     },
+     {
+      "t": "Nets on a hill catch drops from the fog.",
+      "g": "g",
+      "e": {
+       "s": "get-or-save",
+       "c": "cool-or-water"
+      }
+     },
+     {
+      "t": "Stones and cactus grow in the yard, and no grass.",
+      "g": "s",
+      "e": {
+       "g": "get-or-save",
+       "c": "cool-or-water"
+      }
+     },
+     {
+      "t": "Shops close at noon and open again at four.",
+      "g": "c",
+      "e": {
+       "g": "cool-or-water",
+       "s": "cool-or-water"
+      }
+     },
+     {
+      "t": "A canal brings river water from far away.",
+      "g": "g",
+      "e": {
+       "s": "get-or-save",
+       "c": "cool-or-water"
+      }
+     },
+     {
+      "t": "Water from the shower goes to the trees.",
+      "g": "s",
+      "e": {
+       "g": "get-or-save",
+       "c": "cool-or-water"
+      }
+     },
+     {
+      "t": "The rooms are dug into the rock.",
+      "g": "c",
+      "e": {
+       "g": "cool-or-water",
+       "s": "cool-or-water"
+      }
+     },
+     {
+      "t": "They dig a well down to wet sand.",
+      "g": "g",
+      "e": {
+       "s": "get-or-save",
+       "c": "cool-or-water"
+      }
+     },
+     {
+      "t": "The town mends leaking pipes.",
+      "g": "s",
+      "e": {
+       "g": "get-or-save",
+       "c": "cool-or-water"
+      }
+     },
+     {
+      "t": "Streets are so narrow that they lie in the shade.",
+      "g": "c",
+      "e": {
+       "g": "cool-or-water",
+       "s": "cool-or-water"
+      }
+     },
+     {
+      "t": "A roof is built so that rain runs into a tank.",
+      "g": "g",
+      "e": {
+       "s": "get-or-save",
+       "c": "cool-or-water"
+      }
+     },
+     {
+      "t": "Fields are watered at night, so less dries up.",
+      "g": "s",
+      "e": {
+       "g": "get-or-save",
+       "c": "cool-or-water"
+      }
+     },
+     {
+      "t": "People wear long, loose, light clothes.",
+      "g": "c",
+      "e": {
+       "g": "cool-or-water",
+       "s": "cool-or-water"
+      }
+     },
+     {
+      "t": "A pump lifts water from deep in the ground.",
+      "g": "g",
+      "e": {
+       "s": "get-or-save",
+       "c": "cool-or-water"
+      }
+     },
+     {
+      "t": "Water from drains is cleaned and used again.",
+      "g": "s",
+      "e": {
+       "g": "get-or-save",
+       "c": "cool-or-water"
+      }
+     },
+     {
+      "t": "The houses are painted white.",
+      "g": "c",
+      "e": {
+       "g": "cool-or-water",
+       "s": "cool-or-water"
+      }
+     },
+     {
+      "t": "A factory takes the salt out of sea water.",
+      "g": "g",
+      "e": {
+       "s": "get-or-save",
+       "c": "cool-or-water"
+      }
+     },
+     {
+      "t": "The car wash uses the same water many times.",
+      "g": "s",
+      "e": {
+       "g": "get-or-save",
+       "c": "cool-or-water"
+      }
+     },
+     {
+      "t": "A tower on the roof lets the wind in.",
+      "g": "c",
+      "e": {
+       "g": "cool-or-water",
+       "s": "cool-or-water"
+      }
+     },
+     {
+      "t": "A pipe comes from a lake behind a dam.",
+      "g": "g",
+      "e": {
+       "s": "get-or-save",
+       "c": "cool-or-water"
+      }
+     },
+     {
+      "t": "Farmers grow dates and no rice.",
+      "g": "s",
+      "e": {
+       "g": "get-or-save",
+       "c": "cool-or-water"
+      }
+     },
+     {
+      "t": "Shades on the tower open and close with the sun.",
+      "g": "c",
+      "e": {
+       "g": "cool-or-water",
+       "s": "cool-or-water"
+      }
+     },
+     {
+      "t": "A truck fills the village tank each week.",
+      "g": "g",
+      "e": {
+       "s": "get-or-save",
+       "c": "cool-or-water"
+      }
+     },
+     {
+      "t": "A lid keeps the pool from drying up.",
+      "g": "s",
+      "e": {
+       "g": "get-or-save",
+       "c": "cool-or-water"
+      }
+     },
+     {
+      "t": "School begins at seven in the morning.",
+      "g": "c",
+      "e": {
+       "g": "cool-or-water",
+       "s": "cool-or-water"
+      }
+     },
+     {
+      "t": "Rain from the road is led into a big tank.",
+      "g": "g",
+      "e": {
+       "s": "get-or-save",
+       "c": "cool-or-water"
+      }
+     },
+     {
+      "t": "Taps shut off by themselves.",
+      "g": "s",
+      "e": {
+       "g": "get-or-save",
+       "c": "cool-or-water"
+      }
+     },
+     {
+      "t": "Windows are small and have wooden screens.",
+      "g": "c",
+      "e": {
+       "g": "cool-or-water",
+       "s": "cool-or-water"
+      }
+     },
+     {
+      "t": "They clean out the old spring so that it runs again.",
+      "g": "g",
+      "e": {
+       "s": "get-or-save",
+       "c": "cool-or-water"
+      }
+     },
+     {
+      "t": "Straw lies around the plants so the soil stays wet.",
+      "g": "s",
+      "e": {
+       "g": "get-or-save",
+       "c": "cool-or-water"
+      }
+     },
+     {
+      "t": "A bus stop has a roof and a fan.",
+      "g": "c",
+      "e": {
+       "g": "cool-or-water",
+       "s": "cool-or-water"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "desert-places",
+   "can": "today",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "where",
+    "pairs": [
+     {
+      "q": "Miners live in rooms under the ground",
+      "a": "Coober Pedy, Australia",
+      "near": [
+       "Phoenix, Arizona",
+       "the Hopi villages, Arizona"
+      ],
+      "w": "m1"
+     },
+     {
+      "q": "Tunnels bring water from the hills, some of them over 2,000 years old",
+      "a": "Iran and its qanats",
+      "near": [
+       "Anti-Atlas mountains, Morocco",
+       "Las Vegas, Nevada"
+      ],
+      "w": "m2"
+     },
+     {
+      "q": "Nets catch fog, and women no longer walk for hours to fetch water",
+      "a": "Anti-Atlas mountains, Morocco",
+      "near": [
+       "Iran and its qanats",
+       "the Gobi, Mongolia"
+      ],
+      "w": "m3"
+     },
+     {
+      "q": "A cold desert: far below zero in winter; round tents of felt",
+      "a": "the Gobi, Mongolia",
+      "near": [
+       "the Sahara, home of the Tuareg",
+       "Coober Pedy, Australia"
+      ],
+      "w": "m4"
+     },
+     {
+      "q": "A city of over a million where people once dug hundreds of miles of canals by hand",
+      "a": "Phoenix, Arizona",
+      "near": [
+       "Las Vegas, Nevada",
+       "the Hopi villages, Arizona"
+      ],
+      "w": "m5"
+     },
+     {
+      "q": "Old towns on high flat hills, one of them about 900 years old",
+      "a": "the Hopi villages, Arizona",
+      "near": [
+       "Phoenix, Arizona",
+       "Coober Pedy, Australia"
+      ],
+      "w": "m6"
+     },
+     {
+      "q": "Blue cloths around the head against sun and sand; many now live in towns",
+      "a": "the Sahara, home of the Tuareg",
+      "near": [
+       "the Gobi, Mongolia",
+       "Iran and its qanats"
+      ],
+      "w": "m7"
+     },
+     {
+      "q": "Water from sinks goes back to the lake; new houses may not have lawns",
+      "a": "Las Vegas, Nevada",
+      "near": [
+       "Phoenix, Arizona",
+       "Anti-Atlas mountains, Morocco"
+      ],
+      "w": "m8"
+     },
+     {
+      "q": "The largest desert of all, and it is covered with ice",
+      "a": "Antarctica",
+      "near": [
+       "the Gobi, Mongolia",
+       "the Sahara, home of the Tuareg"
+      ],
+      "w": "m9"
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "think-like-a-desert-town",
+   "can": "share",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "dry",
+    "items": [
+     {
+      "id": "what",
+      "show": "In the Gobi it can be 40 degrees below zero. Hardly any rain or snow falls. Much of it is bare rock.",
+      "a": "Yes, for hardly any rain or snow falls",
+      "no": {
+       "No, for a desert is always hot": "all-sand-and-hot",
+       "No, for a desert has to be covered with sand from one end to the other": "all-sand-and-hot"
+      }
+     },
+     {
+      "id": "empty",
+      "show": "A photo shows dunes and nobody there. Tom says: “Nobody lives in a desert.”",
+      "a": "Millions do, in cities, too",
+      "no": {
+       "Right, for there is no water anywhere in it": "nobody-lives-there",
+       "Right, for the photo would show them": "nobody-lives-there"
+      }
+     },
+     {
+      "id": "tent",
+      "show": "Moussa is Tuareg. He studies to be an engineer in a town.",
+      "a": "Desert people live in many ways today",
+      "no": {
+       "He cannot be Tuareg, for they all live in tents": "all-in-tents",
+       "He must have lost his camel on the way to the big town": "all-in-tents"
+      }
+     },
+     {
+      "id": "river",
+      "show": "A city takes more water from a river each year. Far below, the river is only a thin line. Farmers there lose their fields.",
+      "a": "What one takes is missing for others",
+      "no": {
+       "The farmers have used the water up": "water-without-end",
+       "None, for a river always brings enough water for everybody on it": "water-without-end"
+      }
+     },
+     {
+      "id": "well",
+      "show": "A village pumps water out of the ground faster than rain can fill it up. Each year the well has to be deeper.",
+      "a": "One day the well will be dry",
+      "no": {
+       "Nothing, for there is always more water farther down in the ground": "water-without-end",
+       "The rain will get stronger": "water-without-end"
+      }
+     },
+     {
+      "id": "clock",
+      "show": "In old Iran a tunnel brought water to many fields. A man with a water clock said when each farmer’s turn was over.",
+      "a": "So that each of the farmers got a fair share",
+      "no": {
+       "So that the water ran faster down the hill to the fields": "get-or-save",
+       "So that more water came out of the hill": "water-without-end"
+      }
+     },
+     {
+      "id": "wall",
+      "show": "Two huts stand in the sun. One has walls of thin metal. The other has walls of thick mud.",
+      "a": "the one with thick walls",
+      "no": {
+       "the one of metal, for metal feels cold when one touches it": "dark-or-thin",
+       "both are the same": "dark-or-thin"
+      }
+     },
+     {
+      "id": "night",
+      "show": "In a hot desert the sun goes down. The sky is clear, the air is dry.",
+      "a": "much cooler than the day",
+      "no": {
+       "just as hot as the day, for a desert stays hot day and night": "all-sand-and-hot",
+       "rainy": "all-sand-and-hot"
+      }
+     },
+     {
+      "id": "grass",
+      "show": "Two gardens in Las Vegas: one with grass, one with stones and desert plants.",
+      "a": "the one with desert plants",
+      "no": {
+       "the one with grass, for green is always better for nature": "water-without-end",
+       "both need the same amount of water": "get-or-save"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "keep-the-ice",
+   "can": "cool",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pair": "one cup wrapped in one sheet of paper, one wrapped in ten sheets",
+      "like": "a thin wall and a thick one"
+     },
+     {
+      "pair": "one cup with nothing around it, one in a thick wool sock",
+      "like": "a bare hut and one with thick walls"
+     },
+     {
+      "pair": "one cup in the warm light of the window, one behind a cardboard screen",
+      "like": "a house in the sun and one in the shade"
+     }
+    ]
+   },
+   "materials": "2 equal plastic cups, 2 equal ice cubes, paper, a wool sock, cardboard, tape, a clock, a towel",
+   "setup": "A grown-up is beside you and stays | take the ice from the freezer with a dry cloth | put one ice cube in each cup | the test: {pair}; that is like {like}",
+   "ask": "your child says which ice will last longer, and why | look every ten minutes, without touching; draw how big each cube is | meanwhile ask: why do walls in many desert towns have no big windows? | when one is gone: how much is left of the other? | ask: did one of the two ways make cold, or did it only keep the heat out? | ask: how would you build a house here?",
+   "watch": [
+    {
+     "see": "says: it keeps the heat out",
+     "means": "has the idea",
+     "next": "ask: what would a thick wall do on a cold night?"
+    },
+    {
+     "see": "thinks that wrapping makes the ice warm",
+     "means": "a coat makes people warm",
+     "next": "say: your body makes the warmth; a coat only holds it"
+    },
+    {
+     "see": "changes two things at once",
+     "means": "likes to try",
+     "next": "ask: how will we know which one did it?"
+    }
+   ],
+   "safety": "indoors, not out in the heat; no ice cubes or small parts near a child who puts things in the mouth; plastic, not glass; empty the cups and wipe the floor at once after"
+  },
+  {
+   "id": "one-day-of-water",
+   "can": "budget",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a made-up village with 10 families and 100 buckets a day",
+      "use": "drinking and cooking 30, washing 30, goats 20, gardens 60",
+      "turn": "the well now gives only 70"
+     },
+     {
+      "who": "a made-up desert school with 40 buckets a day",
+      "use": "drinking 10, washing hands 10, cleaning 10, trees 20",
+      "turn": "a new class comes and needs 5 more"
+     },
+     {
+      "who": "a made-up inn on a desert road with 60 buckets a day",
+      "use": "drinking and cooking 15, showers 30, washing sheets 20, flowers 10",
+      "turn": "the truck with water comes only every second day"
+     }
+    ]
+   },
+   "materials": "paper, a pencil; dry noodles or slips of paper as buckets, if you like",
+   "setup": "{who} | they would like to use, in buckets: {use}",
+   "ask": "your child adds it up: is there enough? | decides what gets how much, and says why | ask: which water could be used twice? | then: {turn} | ask: who should decide? what if somebody secretly takes more? make one rule | ask: what could bring more water, what could save some?",
+   "watch": [
+    {
+     "see": "puts drinking first",
+     "means": "weighs what is needed most",
+     "next": "ask: and after that?"
+    },
+    {
+     "see": "gives all the same",
+     "means": "wants to be fair",
+     "next": "ask: does a goat need as much as a garden?"
+    },
+    {
+     "see": "uses the washing water for the trees",
+     "means": "finds water twice",
+     "next": "ask: what must not be in it then?"
+    }
+   ],
+   "safety": "a game on paper: your child itself drinks as much as it wants; no small parts near a child who puts things in the mouth"
+  }
+ ],
+ "left_out": {
+  "going out into the heat to test it": "heat stroke",
+  "cactus water": "a dangerous tale: it can make people sick",
+  "how plants and animals live there": "adaptations-for-survival"
+ },
+ "sources": [
+  "https://www.snwa.com/conservation/understand-laws-ordinances/index.html",
+  "https://en.wikipedia.org/wiki/Desert",
+  "https://en.wikipedia.org/wiki/Gobi_Desert",
+  "https://en.wikipedia.org/wiki/Qanat",
+  "https://en.wikipedia.org/wiki/Coober_Pedy",
+  "https://en.wikipedia.org/wiki/Matmata,_Tunisia",
+  "https://www.usbr.gov/lc/phoenix/AZ100/1899/firstfarmers.html",
+  "https://en.wikipedia.org/wiki/Central_Arizona_Project",
+  "https://en.wikipedia.org/wiki/Fog_collection",
+  "https://www.snwa.com/",
+  "https://en.wikipedia.org/wiki/Hopi",
+  "https://en.wikipedia.org/wiki/Tuareg_people",
+  "https://en.wikipedia.org/wiki/Yurt",
+  "https://en.wikipedia.org/wiki/Al_Bahr_Towers",
+  "practice/SAFETY-FACTS.md, rows Small parts, Heat stroke"
+ ],
+ "lines": {
+  "des": "in a desert town. what is it for?",
+  "des.g": "it brings water that was not there before",
+  "des.s": "the same water lasts longer",
+  "des.c": "it keeps the heat away from people",
+  "where": "which place or people is it?",
+  "where.why": "look for the word that fits only one of them",
+  "where.m1": "they dig for opals; down there it stays mild all year",
+  "where.m2": "the water runs down by itself; people shared it out by the clock",
+  "where.m3": "the drops run down into pipes",
+  "where.m4": "a ger comes apart quickly, can be loaded up, and has a stove",
+  "where.m5": "that was the work of ancestors of the Akimel and Tohono O’odham, who live there today",
+  "where.m6": "Oraibi is one of the oldest towns in the United States where people have always lived; Hopi people live there today",
+  "where.m7": "in Niger, Mali, Algeria and Libya; the men wear the cloth",
+  "where.m8": "what goes down the drain is cleaned and used again",
+  "where.m9": "hardly any snow falls there; nobody has a home there, scientists stay for a time",
+  "dry.what": "Is it a desert?",
+  "dry.what.why": "only about one fifth of the deserts on Earth is sand",
+  "dry.empty": "What do you say?",
+  "dry.empty.why": "Phoenix, Cairo and Dubai are in deserts",
+  "dry.tent": "What does this show?",
+  "dry.tent.why": "some keep animals, some farm, many live and work in towns",
+  "dry.river": "What is the trouble?",
+  "dry.river.why": "so towns and farms have to agree how much each may take",
+  "dry.well": "What will happen if nothing changes?",
+  "dry.well.why": "some of this water has been down there for thousands of years",
+  "dry.clock": "Why did they need the clock?",
+  "dry.clock.why": "sharing is as hard as digging",
+  "dry.wall": "Which is cooler inside at noon?",
+  "dry.wall.why": "the heat needs hours to get through thick mud; by then it is evening",
+  "dry.night": "What will the night be like?",
+  "dry.night.why": "dry air and a clear sky let the heat go; so people take warm clothes, too",
+  "dry.grass": "Which one fits the place better?",
+  "dry.grass.why": "grass there drinks a great deal; new houses there may not have lawns"
+ }
+}

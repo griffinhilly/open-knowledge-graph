@@ -1,0 +1,139 @@
+{
+ "title": "Desert communities",
+ "intro": "Your child is learning that a desert is a place with very little rain or snow, and how people there get water, share it and stay cool.",
+ "errors": {
+  "get-or-save": {
+   "means": "Both are about water, so your child may be mixing them up.",
+   "next": "Ask, \"Is there more water now, or is less used up?\""
+  },
+  "cool-or-water": {
+   "means": "In a hot desert, help against heat and against thirst come together.",
+   "next": "Ask, \"What gets better: the heat or the water?\""
+  },
+  "all-sand-and-hot": {
+   "means": "Pictures show dunes, so your child may think a desert is hot sand.",
+   "next": "Ask, \"How much rain falls there? That alone counts.\""
+  },
+  "nobody-lives-there": {
+   "means": "Pictures often show the desert empty.",
+   "next": "Ask, \"What about Phoenix or Cairo?\""
+  },
+  "all-in-tents": {
+   "means": "Picture books show camels, so your child may think everybody lives in a tent.",
+   "next": "Ask, \"What might they do for work today?\""
+  },
+  "water-without-end": {
+   "means": "At home water comes from the tap, so it may seem to have no end.",
+   "next": "Ask, \"Who else takes from it?\""
+  },
+  "dark-or-thin": {
+   "means": "Your child may not have tried it yet.",
+   "next": "Indoors, wrap one ice cube in a thin cloth and one in a thick towel. Ask, \"Which lasts longer?\" Ice cubes are a choking risk for a child under 3 or one who mouths things."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may know part of it.",
+   "next": "Put the two side by side. Ask which word in the clue fits only one of them."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met it yet, or may be guessing.",
+   "next": "Read the lesson lines again, two at a time."
+  }
+ },
+ "tasks": {
+  "get-save-or-cool": {
+   "title": "Get, save or cool",
+   "about": "This checks whether your child can sort what desert towns do about water and heat."
+  },
+  "desert-places": {
+   "title": "Desert places",
+   "about": "This checks whether your child knows real desert places and what people do there."
+  },
+  "think-like-a-desert-town": {
+   "title": "Think like a desert town",
+   "about": "This checks whether your child understands what makes a desert and what sharing water means."
+  },
+  "keep-the-ice": {
+   "title": "Keep the ice",
+   "materials": "2 equal plastic cups, 2 equal ice cubes, paper, a wool sock, cardboard, tape, a clock and a towel.",
+   "setup": "Do this indoors, and stay beside your child. Take the ice from the freezer with a dry cloth. Put one cube in each cup. The test is {pair}. That is like {like}.",
+   "say": "Ask, \"Which ice will last longer, and why?\" Look every ten minutes without touching, and draw how big each cube is. Meanwhile ask, \"Why do walls in many desert towns have no big windows?\" When one cube is gone, ask, \"How much is left of the other? Did one of the two ways make cold, or did it only keep the heat out? How would you build a house here?\"",
+   "watch": [
+    {
+     "see": "Says, \"It keeps the heat out.\"",
+     "means": "Your child has the idea.",
+     "next": "Ask, \"What would a thick wall do on a cold night?\""
+    },
+    {
+     "see": "Thinks that wrapping makes the ice warm.",
+     "means": "A coat makes people warm.",
+     "next": "Say, \"Your body makes the warmth. A coat only holds it.\""
+    },
+    {
+     "see": "Changes two things at once.",
+     "means": "Your child likes to try.",
+     "next": "Ask, \"How will we know which one did it?\""
+    }
+   ],
+   "safety": "Do this indoors, not out in the heat. No ice cubes or small parts near a child who puts things in the mouth. Use plastic, not glass. Empty the cups and wipe the floor at once after."
+  },
+  "one-day-of-water": {
+   "title": "One day of water",
+   "materials": "Paper and a pencil. Dry noodles or slips of paper as buckets, if you like.",
+   "setup": "Read out: {who}. This is what they would like to use, in buckets: {use}.",
+   "say": "Ask your child to add it up: \"Is there enough?\" Your child decides what gets how much, and says why. Ask, \"Which water could be used twice?\" Then say, \"Here is a change: {turn}.\" Ask, \"Who should decide? What if somebody secretly takes more?\" Make one rule together. Ask, \"What could bring more water? What could save some?\"",
+   "watch": [
+    {
+     "see": "Puts drinking first.",
+     "means": "Your child weighs what is needed most.",
+     "next": "Ask, \"And after that?\""
+    },
+    {
+     "see": "Gives all the same.",
+     "means": "Your child wants to be fair.",
+     "next": "Ask what each one needs, and whether all need the same."
+    },
+    {
+     "see": "Uses the washing water for the trees.",
+     "means": "Your child finds water twice.",
+     "next": "Ask, \"What must not be in it then?\""
+    }
+   ],
+   "safety": "This is a game on paper. Your child drinks as much water as they want. No small parts near a child who puts things in the mouth."
+  }
+ },
+ "lines": {
+  "des": "This is in a desert town. What is it for? Tap one. Then tap the check mark.",
+  "des.g": "It brings water that was not there before.",
+  "des.s": "The same water lasts longer.",
+  "des.c": "It keeps the heat away from people.",
+  "where": "Which place or people is it? Tap one. Then tap the check mark.",
+  "where.why": "Look for the word that fits only one of them.",
+  "where.m1": "They dig for opals. Down there it stays mild all year.",
+  "where.m2": "The water runs down by itself. People shared it out by the clock.",
+  "where.m3": "The drops run down into pipes.",
+  "where.m4": "A ger comes apart quickly, can be loaded up, and has a stove.",
+  "where.m5": "That was the work of ancestors of the Akimel and Tohono O’odham, who live there today.",
+  "where.m6": "Oraibi is one of the oldest towns in the United States where people have always lived. Hopi people live there today.",
+  "where.m7": "They live in Niger, Mali, Algeria and Libya. The men wear the cloth.",
+  "where.m8": "What goes down the drain is cleaned and used again.",
+  "where.m9": "Hardly any snow falls there. Nobody has a home there, and scientists stay for a time.",
+  "dry.what": "Is it a desert? Tap one. Then tap the check mark.",
+  "dry.what.why": "Only about one fifth of the deserts on Earth is sand.",
+  "dry.empty": "What do you say? Tap one. Then tap the check mark.",
+  "dry.empty.why": "Phoenix, Cairo and Dubai are in deserts.",
+  "dry.tent": "What does this show? Tap one. Then tap the check mark.",
+  "dry.tent.why": "Some keep animals, some farm, and many live and work in towns.",
+  "dry.river": "What is the trouble? Tap one. Then tap the check mark.",
+  "dry.river.why": "So towns and farms have to agree how much each may take.",
+  "dry.well": "What will happen if nothing changes? Tap one. Then tap the check mark.",
+  "dry.well.why": "Some of this water has been down there for thousands of years.",
+  "dry.clock": "Why did they need the clock? Tap one. Then tap the check mark.",
+  "dry.clock.why": "Sharing is as hard as digging.",
+  "dry.wall": "Which is cooler inside at noon? Tap one. Then tap the check mark.",
+  "dry.wall.why": "The heat needs hours to get through thick mud. By then it is evening.",
+  "dry.night": "What will the night be like? Tap one. Then tap the check mark.",
+  "dry.night.why": "Dry air and a clear sky let the heat go. So people take warm clothes, too.",
+  "dry.grass": "Which one fits the place better? Tap one. Then tap the check mark.",
+  "dry.grass.why": "Grass there drinks a great deal. New houses there may not have lawns."
+ }
+}

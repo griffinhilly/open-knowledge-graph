@@ -1,0 +1,584 @@
+{
+ "topic": "respecting-differences-in-communities",
+ "understand": {
+  "barrier": "a place can shut people out without anybody meaning to: by stairs, by words, by its hours",
+  "place": "the trouble lies in the place and not in the person",
+  "ask": "ask people what would help; do not guess, and do not grab",
+  "disagree": "one can respect somebody and think otherwise",
+  "more": "fair is not always the same for all",
+  "friendly": "being friendly is a beginning; a ramp is also needed"
+ },
+ "can": {
+  "barrier": {
+   "claim": "recognize",
+   "does": "finds what in a place keeps people out"
+  },
+  "ask": {
+   "claim": "explain",
+   "does": "looks for the trouble in the place and asks people"
+  },
+  "walk": {
+   "claim": "transfer",
+   "does": "looks at a place through what different people need"
+  },
+  "invite": {
+   "claim": "produce",
+   "does": "makes an invitation that asks what people need"
+  }
+ },
+ "errors": {
+  "mixes-up-barriers": {
+   "looks": "mixes up what keeps people out",
+   "suggests": "several things can be in the way at once",
+   "next": "ask: could this person get in? understand it? come at that time?"
+  },
+  "person-is-the-problem": {
+   "looks": "sees the trouble in the person",
+   "suggests": "the place seems normal",
+   "next": "ask: what if the place were different?"
+  },
+  "same-for-all": {
+   "looks": "takes the same for fair",
+   "suggests": "same feels just",
+   "next": "ask: can all of them use it?"
+  },
+  "decides-for-others": {
+   "looks": "decides for the other person",
+   "suggests": "wants to help",
+   "next": "ask: have we asked?"
+  },
+  "respect-is-agreeing": {
+   "looks": "thinks that respect means agreeing",
+   "suggests": "both sound kind",
+   "next": "ask: can you be fair to somebody who thinks otherwise?"
+  },
+  "nice-is-enough": {
+   "looks": "thinks that smiling is enough",
+   "suggests": "being friendly is good",
+   "next": "ask: can the person come in now?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-shuts-people-out",
+   "can": "barrier",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "bar",
+    "groups": {
+     "g": "they cannot get in or around",
+     "u": "they cannot read, hear or understand it",
+     "t": "they cannot come at that time"
+    },
+    "items": [
+     {
+      "t": "The only way into the bank is up nine steps.",
+      "g": "g",
+      "e": {
+       "u": "mixes-up-barriers",
+       "t": "mixes-up-barriers"
+      }
+     },
+     {
+      "t": "The movie has no words at the bottom.",
+      "g": "u",
+      "e": {
+       "g": "mixes-up-barriers",
+       "t": "mixes-up-barriers"
+      }
+     },
+     {
+      "t": "The clinic closes before most people finish work.",
+      "g": "t",
+      "e": {
+       "g": "mixes-up-barriers",
+       "u": "mixes-up-barriers"
+      }
+     },
+     {
+      "t": "The bathroom door is too narrow for a wheelchair.",
+      "g": "g",
+      "e": {
+       "u": "mixes-up-barriers",
+       "t": "mixes-up-barriers"
+      }
+     },
+     {
+      "t": "The notice about water is in English only.",
+      "g": "u",
+      "e": {
+       "g": "mixes-up-barriers",
+       "t": "mixes-up-barriers"
+      }
+     },
+     {
+      "t": "The test is on a holy day of some families.",
+      "g": "t",
+      "e": {
+       "g": "mixes-up-barriers",
+       "u": "mixes-up-barriers"
+      }
+     },
+     {
+      "t": "All bus stops have a high curb.",
+      "g": "g",
+      "e": {
+       "u": "mixes-up-barriers",
+       "t": "mixes-up-barriers"
+      }
+     },
+     {
+      "t": "The train change is called out, not shown.",
+      "g": "u",
+      "e": {
+       "g": "mixes-up-barriers",
+       "t": "mixes-up-barriers"
+      }
+     },
+     {
+      "t": "The meeting is at bedtime, and nobody looks after small children.",
+      "g": "t",
+      "e": {
+       "g": "mixes-up-barriers",
+       "u": "mixes-up-barriers"
+      }
+     },
+     {
+      "t": "The best books stand on the top shelf.",
+      "g": "g",
+      "e": {
+       "u": "mixes-up-barriers",
+       "t": "mixes-up-barriers"
+      }
+     },
+     {
+      "t": "The menu is in tiny gray letters.",
+      "g": "u",
+      "e": {
+       "g": "mixes-up-barriers",
+       "t": "mixes-up-barriers"
+      }
+     },
+     {
+      "t": "The team trains on Saturday, when some must rest.",
+      "g": "t",
+      "e": {
+       "g": "mixes-up-barriers",
+       "u": "mixes-up-barriers"
+      }
+     },
+     {
+      "t": "The path to the lake is deep sand.",
+      "g": "g",
+      "e": {
+       "u": "mixes-up-barriers",
+       "t": "mixes-up-barriers"
+      }
+     },
+     {
+      "t": "The form is full of hard words.",
+      "g": "u",
+      "e": {
+       "g": "mixes-up-barriers",
+       "t": "mixes-up-barriers"
+      }
+     },
+     {
+      "t": "The office opens only on Tuesday mornings.",
+      "g": "t",
+      "e": {
+       "g": "mixes-up-barriers",
+       "u": "mixes-up-barriers"
+      }
+     },
+     {
+      "t": "Boxes stand all over the hallway.",
+      "g": "g",
+      "e": {
+       "u": "mixes-up-barriers",
+       "t": "mixes-up-barriers"
+      }
+     },
+     {
+      "t": "The museum has signs, but nothing to touch or hear.",
+      "g": "u",
+      "e": {
+       "g": "mixes-up-barriers",
+       "t": "mixes-up-barriers"
+      }
+     },
+     {
+      "t": "The party ends when the night nurses wake up.",
+      "g": "t",
+      "e": {
+       "g": "mixes-up-barriers",
+       "u": "mixes-up-barriers"
+      }
+     },
+     {
+      "t": "The buttons in the elevator are up very high.",
+      "g": "g",
+      "e": {
+       "u": "mixes-up-barriers",
+       "t": "mixes-up-barriers"
+      }
+     },
+     {
+      "t": "The alarm only rings and has no flashing light.",
+      "g": "u",
+      "e": {
+       "g": "mixes-up-barriers",
+       "t": "mixes-up-barriers"
+      }
+     },
+     {
+      "t": "The last bus leaves before the concert is over.",
+      "g": "t",
+      "e": {
+       "g": "mixes-up-barriers",
+       "u": "mixes-up-barriers"
+      }
+     },
+     {
+      "t": "The stage can be reached by a ladder only.",
+      "g": "g",
+      "e": {
+       "u": "mixes-up-barriers",
+       "t": "mixes-up-barriers"
+      }
+     },
+     {
+      "t": "The map’s red and green look alike to some.",
+      "g": "u",
+      "e": {
+       "g": "mixes-up-barriers",
+       "t": "mixes-up-barriers"
+      }
+     },
+     {
+      "t": "The feast is at noon in a month when some fast.",
+      "g": "t",
+      "e": {
+       "g": "mixes-up-barriers",
+       "u": "mixes-up-barriers"
+      }
+     },
+     {
+      "t": "The picnic tables have benches fixed on all sides.",
+      "g": "g",
+      "e": {
+       "u": "mixes-up-barriers",
+       "t": "mixes-up-barriers"
+      }
+     },
+     {
+      "t": "The speaker turns her back while she talks.",
+      "g": "u",
+      "e": {
+       "g": "mixes-up-barriers",
+       "t": "mixes-up-barriers"
+      }
+     },
+     {
+      "t": "The course is in harvest week, when farmers work late.",
+      "g": "t",
+      "e": {
+       "g": "mixes-up-barriers",
+       "u": "mixes-up-barriers"
+      }
+     },
+     {
+      "t": "The ramp ends at a heavy door that one must pull.",
+      "g": "g",
+      "e": {
+       "u": "mixes-up-barriers",
+       "t": "mixes-up-barriers"
+      }
+     },
+     {
+      "t": "The rules of the pool are told once, very fast.",
+      "g": "u",
+      "e": {
+       "g": "mixes-up-barriers",
+       "t": "mixes-up-barriers"
+      }
+     },
+     {
+      "t": "The library is shut all weekend.",
+      "g": "t",
+      "e": {
+       "g": "mixes-up-barriers",
+       "u": "mixes-up-barriers"
+      }
+     },
+     {
+      "t": "The gate turns so tightly that no stroller fits.",
+      "g": "g",
+      "e": {
+       "u": "mixes-up-barriers",
+       "t": "mixes-up-barriers"
+      }
+     },
+     {
+      "t": "No reading program can read the class letter aloud.",
+      "g": "u",
+      "e": {
+       "g": "mixes-up-barriers",
+       "t": "mixes-up-barriers"
+      }
+     },
+     {
+      "t": "The vote is on one day only, from nine to noon.",
+      "g": "t",
+      "e": {
+       "g": "mixes-up-barriers",
+       "u": "mixes-up-barriers"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "change-the-place",
+   "can": "ask",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "place",
+    "items": [
+     {
+      "id": "steps",
+      "show": "Noor uses a wheelchair. The ice cream shop has two steps and no ramp.",
+      "a": "the steps",
+      "no": {
+       "the wheelchair that Noor sits in all day long": "person-is-the-problem",
+       "that Noor likes ice cream": "person-is-the-problem"
+      }
+     },
+     {
+      "id": "grab",
+      "show": "A blind man stands at the edge of the street. Tom wants to help and takes hold of his arm.",
+      "a": "to ask first: may I help you?",
+      "no": {
+       "to pull him over the street quickly before the light turns red": "decides-for-others",
+       "to say to others: poor man": "person-is-the-problem"
+      }
+     },
+     {
+      "id": "same",
+      "show": "For a story hour each child gets the same small printed book. Ada cannot see small letters.",
+      "a": "Ada gets one with big letters",
+      "no": {
+       "All get the same, for that is always the fairest way there is": "same-for-all",
+       "Ada listens at the back and has no book": "person-is-the-problem"
+      }
+     },
+     {
+      "id": "eat",
+      "show": "At the class party there is one dish. Two children do not eat meat, one of them because of his religion.",
+      "a": "to find out before what people can eat",
+      "no": {
+       "to tell them that one little bite has never hurt anybody": "respect-is-agreeing",
+       "to give them only water": "same-for-all"
+      }
+     },
+     {
+      "id": "think",
+      "show": "Two neighbors believe different things about God. They water each other’s plants and are kind to each other.",
+      "a": "One can respect somebody and not agree",
+      "no": {
+       "One of them must give in, or they cannot be good neighbors at all": "respect-is-agreeing",
+       "They only pretend to be kind": "respect-is-agreeing"
+      }
+     },
+     {
+      "id": "smile",
+      "show": "The town hall has a kind doorman. He smiles at all. The form that people need is in one language only.",
+      "a": "a form that more people can read",
+      "no": {
+       "a second doorman who smiles even more than the first one": "nice-is-enough",
+       "nothing, for he is so kind": "nice-is-enough"
+      }
+     },
+     {
+      "id": "caption",
+      "show": "A theater adds written words to all its films. It was meant for deaf people. Now people who are learning English like to come, too.",
+      "a": "A change for some can help others as well",
+      "no": {
+       "The words were a mistake, for hearing people read them, too": "same-for-all",
+       "Deaf people do not need them": "decides-for-others"
+      }
+     },
+     {
+      "id": "talk",
+      "show": "Mia comes with her mother, who speaks for her in sign language and voice. The clerk looks only at the mother and asks: “What does she want?”",
+      "a": "to look at Mia and speak to her",
+      "no": {
+       "to speak much louder to both of them, so that Mia can hear it": "decides-for-others",
+       "to ask the mother to come alone": "person-is-the-problem"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "A town plans a playground “for all”. It has not asked anybody who uses a wheelchair, crutches or a cane.",
+      "a": "the people who know what is in the way",
+      "no": {
+       "more money, for with money everything comes out right by itself": "decides-for-others",
+       "a sign that says: for all": "nice-is-enough"
+      }
+     },
+     {
+      "id": "joke",
+      "show": "Somebody laughs about how Mr. Diaz talks. Others laugh, too. You do not like it.",
+      "a": "Say: “Not funny,” and go on talking with him",
+      "no": {
+       "Laugh along quietly, so that nobody turns on you as well": "nice-is-enough",
+       "Tell Mr. Diaz to practice more": "person-is-the-problem"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "walk-through-a-place",
+   "can": "walk",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "your own front door and hallway",
+      "who": "somebody with a stroller; somebody on crutches; somebody who cannot see"
+     },
+     {
+      "place": "your library, or a drawing of one",
+      "who": "somebody who does not read English yet; somebody four years old; somebody in a wheelchair"
+     },
+     {
+      "place": "a drawing of a bus stop",
+      "who": "somebody who cannot hear; somebody with heavy bags; somebody who mixes up red and green"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "the place: {place} | these come by: {who}",
+   "ask": "for each one: how does this person find it, get in, find out what is going on, and get out? | your child draws a small cross where something is in the way | ask: is that trouble in the person or in the place? | your child draws one change for each cross | ask: whom else would it help? | ask: what can we not know without asking? write one question for each",
+   "watch": [
+    {
+     "see": "finds a change that helps many",
+     "means": "sees the place and not a lack",
+     "next": "say: that is how cut curbs came to help strollers"
+    },
+    {
+     "see": "says: somebody can carry them in",
+     "means": "wants to help",
+     "next": "ask: how would you like to be carried in each time?"
+    },
+    {
+     "see": "would like to try it with eyes shut",
+     "means": "is curious",
+     "next": "say: a minute in the dark does not show how a blind person lives, who has skills; we ask or read instead"
+    }
+   ],
+   "safety": "look and draw; no eyes shut, no borrowed crutches or wheelchairs, no pointing at real people"
+  },
+  {
+   "id": "an-invitation-for-all",
+   "can": "invite",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "ev": "a story hour in the library"
+     },
+     {
+      "ev": "a soccer afternoon in the park"
+     },
+     {
+      "ev": "a dinner where each one brings a dish"
+     },
+     {
+      "ev": "a music evening in the school hall"
+     }
+    ]
+   },
+   "materials": "paper, pencils",
+   "setup": "a made-up event: {ev}",
+   "ask": "your child makes a sheet with day, hour, place and what happens, in big letters, short words and one picture for each | adds what one can count on: is there a ramp, a quiet corner, food without meat? | adds one friendly line with a question: what do you need so that you can come? | you read it as three people: one who reads little English, one who works at night, one who does not hear | after each your child changes one thing | ask: what can one not make right for all? what could one do then?",
+   "watch": [
+    {
+     "see": "asks and does not guess",
+     "means": "has understood it",
+     "next": "ask: and if somebody writes something we had not thought of?"
+    },
+    {
+     "see": "writes: everybody is welcome!",
+     "means": "means it",
+     "next": "ask: how can one tell from the sheet?"
+    },
+    {
+     "see": "makes a special corner for some",
+     "means": "wants to do them good",
+     "next": "ask: would you like to sit there, away from the others?"
+    }
+   ],
+   "safety": "made-up; no real names, addresses or phone numbers"
+  }
+ ],
+ "left_out": {
+  "says how it is or looks down on it": "respecting-differences has it",
+  "greetings and words": "different-cultures-around-us",
+  "which differences your child sees in real people": "nobody is pointed at",
+  "blindfolds or playing at being disabled": "gives a wrong picture"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Curb_cut_effect",
+  "https://www.ada.gov/topics/intro-to-ada/",
+  "https://en.wikipedia.org/wiki/Americans_with_Disabilities_Act_of_1990",
+  "plain reasoning; all people and places are made up"
+ ],
+ "lines": {
+  "bar": "made-up places. what is in the way for some people?",
+  "bar.g": "stairs, narrow doors, high shelves: the body has no way",
+  "bar.u": "the message is given in a way that not everybody can read, hear or understand",
+  "bar.t": "the hour or the day does not fit their life",
+  "place.steps": "What is the problem?",
+  "place.steps.why": "with a ramp Noor would simply be a guest",
+  "place.grab": "What would be better?",
+  "place.grab.why": "perhaps he is only waiting for a friend; being grabbed is frightening",
+  "place.same": "What is fair?",
+  "place.same.why": "fair can mean that each one gets what is needed to join in",
+  "place.eat": "What helps?",
+  "place.eat.why": "nobody has to say why; “what can you eat?” is enough",
+  "place.think": "What is true?",
+  "place.think.why": "respect is about how one treats people",
+  "place.smile": "What is still missing?",
+  "place.smile.why": "kind people and a good form: both are needed",
+  "place.caption": "What does this show?",
+  "place.caption.why": "it is like cut curbs, which help strollers and suitcases",
+  "place.talk": "What would be better?",
+  "place.talk.why": "talk to the person, not about the person",
+  "place.plan": "What is missing?",
+  "place.plan.why": "disabled people say: nothing about us without us",
+  "place.joke": "What helps most?",
+  "place.joke.why": "if it feels unsafe, fetch a grown-up; that is help, too"
+ }
+}

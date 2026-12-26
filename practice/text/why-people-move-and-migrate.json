@@ -1,0 +1,122 @@
+{
+ "title": "Why people move",
+ "intro": "Your child is learning what drives people from a place and what draws them to a new one, and that some people are given no choice.",
+ "errors": {
+  "push-for-pull": {
+   "means": "Both are reasons to go, so your child may be mixing them up.",
+   "next": "Ask, \"Is that about the old place or the new one?\""
+  },
+  "pull-for-push": {
+   "means": "Both are reasons to go, so your child may be mixing them up.",
+   "next": "Ask, \"Is that about the old place or the new one?\""
+  },
+  "calls-force-a-choice": {
+   "means": "Books often say, \"They moved,\" also of people who were driven out.",
+   "next": "Ask, \"Could they have stayed?\""
+  },
+  "calls-a-choice-force": {
+   "means": "A hard choice may feel like none.",
+   "next": "Ask, \"Did somebody make them go, or did they decide?\""
+  },
+  "one-reason-only": {
+   "means": "One reason may be easier to tell.",
+   "next": "Ask, \"What was bad there, and what was good here?\""
+  },
+  "asks-what-is-private": {
+   "means": "Your child is curious and means well.",
+   "next": "Ask, \"What could you say that lets the other one choose?\""
+  },
+  "long-ago-only": {
+   "means": "Pictures of ships are old, so your child may think it was long ago.",
+   "next": "Say, \"People move on each day of this year.\""
+  },
+  "not-in-the-story": {
+   "means": "Your child may have read fast.",
+   "next": "Put a finger on the words together."
+  }
+ },
+ "tasks": {
+  "away-toward-or-forced": {
+   "title": "Away, toward or forced",
+   "about": "This checks whether your child can tell apart what drives away, what draws near, and force."
+  },
+  "real-people-on-the-move": {
+   "title": "Real moves",
+   "about": "This checks whether your child can see several reasons, force and choice in real moves."
+  },
+  "a-made-up-family-decides": {
+   "title": "A family decides",
+   "materials": "Paper, a pencil and small slips.",
+   "setup": "These people are made up: {fam}. The new place: {new}. What holds them: {stay}.",
+   "say": "Your child writes slips: what drives them away, what draws them and what holds them here. Lay them on two sides, \"go\" and \"stay\". Each of you speaks for one person in the family. Ask, \"What do they need to know before they decide?\" Decide together. There is no right answer. Ask, \"What would they take with them if each had one bag? What would they miss? What if they had been forced? What would be different?\"",
+   "watch": [
+    {
+     "see": "Finds reasons on both sides.",
+     "means": "Your child is weighing.",
+     "next": "Ask, \"Which slip weighs most for one person in the family?\""
+    },
+    {
+     "see": "Decides at once.",
+     "means": "Your child has a clear wish.",
+     "next": "Ask, \"Who in the family would be sad about it?\""
+    },
+    {
+     "see": "Tells of a real move.",
+     "means": "It is close.",
+     "next": "Listen as long as your child likes, and ask no more than your child wants to tell."
+    }
+   ],
+   "safety": "Use made-up people only. Ask no question about your own or another family’s move, reasons or papers."
+  },
+  "first-week-sheet": {
+   "title": "A first-week sheet",
+   "materials": "Paper and pencils.",
+   "setup": "This newcomer is made up: {who}.",
+   "say": "Your child makes a sheet for the first week with pictures and few words: where things are, what one must know that nobody says aloud, three words that help and who can help. Leave two boxes empty: \"what I can teach you\" and \"what I like\". Ask, \"Read it as the newcomer. Is it clear without help? Which questions would be nice to be asked? Which ones would be too much?\" The rule: ask about games, food one likes and music, not why somebody came.",
+   "watch": [
+    {
+     "see": "Leaves room for the other one to give.",
+     "means": "Your child sees that newcomers bring something.",
+     "next": "Ask, \"What might we learn?\""
+    },
+    {
+     "see": "Writes a page of rules.",
+     "means": "Your child wants to do it right.",
+     "next": "Ask, \"Which three does one need on day one?\""
+    },
+    {
+     "see": "Says, \"I would ask why they came.\"",
+     "means": "Your child is curious.",
+     "next": "Ask, \"How would it be if you did not like to tell?\""
+    }
+   ],
+   "safety": "Put no addresses and no real names on the sheet."
+  }
+ },
+ "lines": {
+  "mov": "These people are made up. What is this about? Tap one. Then tap the check mark.",
+  "mov.a": "It is about the old place, and they decide to leave it.",
+  "mov.d": "It is about the new place, and they decide to go there.",
+  "mov.f": "Somebody with power takes them away or drives them out.",
+  "real.great": "Why did they go? Tap one. Then tap the check mark.",
+  "real.great.why": "Something drove them away and something drew them. Most moves have both. It is called the Great Migration.",
+  "real.slave": "Which words are right? Tap one. Then tap the check mark.",
+  "real.slave.why": "Not one of them had chosen it, and up to two million died on the way. Many millions of people in the Americas have them as ancestors.",
+  "real.cherokee": "A book says, \"The Cherokee moved to Oklahoma.\" What is wrong? Tap one. Then tap the check mark.",
+  "real.cherokee.why": "The Cherokee Nation is in Oklahoma today. The Eastern Band is still in North Carolina.",
+  "real.dust": "What drew them there? Tap one. Then tap the check mark.",
+  "real.dust.why": "The dust drove them away, and the hope of work drew them. Many found only poor pay.",
+  "real.near": "What does this show? Tap one. Then tap the check mark.",
+  "real.near.why": "They are in another town, often not far off, and many hope to go home.",
+  "real.back": "What does this show? Tap one. Then tap the check mark.",
+  "real.back.why": "Moves are not always for good. Some people go back and forth each year.",
+  "real.new": "What do you say? Tap one. Then tap the check mark.",
+  "real.new.why": "Why somebody moved can be sad or private. Whoever wants to tell will tell.",
+  "real.ask": "What is a good answer? Tap one. Then tap the check mark.",
+  "real.ask.why": "A friend can stop asking.",
+  "real.gain": "Who has changed? Tap one. Then tap the check mark.",
+  "real.gain.why": "Food, words and songs go in both directions.",
+  "real.sea": "What drove them away? Tap one. Then tap the check mark.",
+  "real.sea.why": "The island is called Isle de Jean Charles. Since 2022 many have moved together to higher ground."
+ }
+}

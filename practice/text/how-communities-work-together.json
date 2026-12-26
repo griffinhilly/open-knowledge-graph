@@ -1,0 +1,122 @@
+{
+ "title": "Working together",
+ "intro": "Your child is learning how people do different jobs that fit together: they share out the jobs, put them in order and tell each other what is going on.",
+ "errors": {
+  "talk-for-jobs": {
+   "means": "Better talk would help with both, so your child may be mixing them up.",
+   "next": "Ask, \"Did they not know who does it, or did they not know what was going on?\""
+  },
+  "jobs-for-talk": {
+   "means": "Something was not done, so your child may see a missing job.",
+   "next": "Ask, \"Did somebody have the job? What did this person not know?\""
+  },
+  "things-overlooked": {
+   "means": "Your child may be looking at the people first.",
+   "next": "Ask, \"With all their good will, what could they not do?\""
+  },
+  "things-for-all": {
+   "means": "A thing is easy to name.",
+   "next": "Ask, \"Was it there? Who knew that?\""
+  },
+  "all-the-same-job": {
+   "means": "Doing the same may look fair.",
+   "next": "Ask, \"What if all of them painted and nobody mixed?\""
+  },
+  "one-does-it-all": {
+   "means": "One person may be quick and good at it.",
+   "next": "Ask, \"And if this person is ill?\""
+  },
+  "no-arguing": {
+   "means": "Arguing feels bad.",
+   "next": "Ask, \"What would they have missed without it?\""
+  }
+ },
+ "tasks": {
+  "what-was-missing": {
+   "title": "What was missing?",
+   "about": "This checks whether your child can find what a group lacked."
+  },
+  "how-it-fits-together": {
+   "title": "How it fits together",
+   "about": "This checks whether your child can see how different parts make one whole."
+  },
+  "who-waits-for-whom": {
+   "title": "Who waits for whom?",
+   "materials": "Slips of paper and a pencil.",
+   "setup": "This event is made up: {ev}. Write each of these jobs on a slip: {jobs}.",
+   "say": "Your child lays the slips in order. Ask, \"What must be ready before the next can begin? Which can go on at the same time, side by side?\" Your child gives each job to one of five made-up helpers. Nobody has all, and nobody has none. Ask, \"Which job does nobody like? How do we share it?\" Then say, \"Here is a change: {turn}.\" Your child changes the plan. Ask, \"Who has to be told now? Which job will nobody see on the day?\"",
+   "watch": [
+    {
+     "see": "Lays some slips side by side.",
+     "means": "Your child sees what can go on at the same time.",
+     "next": "Ask, \"What does that need?\" Think of enough people and things."
+    },
+    {
+     "see": "Gives the best jobs to one.",
+     "means": "This one may be good at it.",
+     "next": "Ask, \"And if this helper is ill?\""
+    },
+    {
+     "see": "Forgets the end.",
+     "means": "The event may feel like the end.",
+     "next": "Ask, \"It is over. What does the place look like?\""
+    }
+   ],
+   "safety": "This is a plan on paper. If you really do it, a grown-up cooks and is there.",
+   "values": {
+    "write the story, make puppets, make a stage, invite people, practice, set up chairs, clean up": "write the story, make puppets, make a stage, invite people, practice, set up chairs and clean up",
+    "ask who eats what, write the list, shop, cook (a grown-up), set the tables, make signs, wash up": "ask who eats what, write the list, shop, cook (a grown-up does this), set the tables, make signs and wash up",
+    "ask for the hall, make the rules, collect books, sort them, make posters, look after the table, take the rest away": "ask for the hall, make the rules, collect books, sort them, make posters, look after the table and take the rest away"
+   }
+  },
+  "one-picture-two-halves": {
+   "title": "One picture, two halves",
+   "materials": "4 sheets of paper, 2 pencils and a big book to use as a wall.",
+   "setup": "Lay two sheets side by side and stand the book between you. Together you draw {pic}. The rule: {meet}.",
+   "say": "First round: say, \"No talking, two minutes.\" Push the sheets together and look. Ask, \"What did we not know of each other?\" Second round, on new sheets, you may talk but not look. Ask, \"Which words helped: thick, or as wide as two fingers? When do people build from two sides?\" Think of a tunnel, a bridge or a street with pipes.",
+   "watch": [
+    {
+     "see": "Says measures.",
+     "means": "Your child knows what the other one needs.",
+     "next": "Ask, \"What else could go wrong at the edge?\""
+    },
+    {
+     "see": "Says, \"You know, like so.\"",
+     "means": "Your child may forget that you cannot see it.",
+     "next": "Say, \"I cannot see your hand. Tell me more.\""
+    },
+    {
+     "see": "Is cross that it does not fit.",
+     "means": "Your child wanted it nice.",
+     "next": "Say, \"Good, now we know what to tell each other.\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "miss": "These groups are made up. It went wrong. What was missing? Tap one. Then tap the check mark.",
+  "miss.n": "Somebody knew it and did not say so.",
+  "miss.j": "Nobody had the job, or too many had the same one.",
+  "miss.m": "The people were ready, but something they needed was not there.",
+  "fit.bridge": "What makes it work? Tap one. Then tap the check mark.",
+  "fit.bridge.why": "Some twist, some carry, and a few masters weave the bridge. The skill is handed down in families.",
+  "fit.barn": "Why does it go so fast? Tap one. Then tap the check mark.",
+  "fit.barn.why": "Next time the others come to help the next family.",
+  "fit.tequio": "What do they get out of it? Tap one. Then tap the check mark.",
+  "fit.tequio.why": "It is an old custom of Indigenous peoples in Mexico, and it is alive today.",
+  "fit.snow": "What was good about it? Tap one. Then tap the check mark.",
+  "fit.snow.why": "Whitehead set out to prove Snow wrong, and he found proof that Snow was right.",
+  "fit.roots": "What does such work need? Tap one. Then tap the check mark.",
+  "fit.roots.why": "Working together can also go over many lives.",
+  "fit.same": "What is best? Tap one. Then tap the check mark.",
+  "fit.same.why": "Without light nobody sees them, and without a text nobody speaks.",
+  "fit.argue": "What did the arguing do? Tap one. Then tap the check mark.",
+  "fit.argue.why": "Arguing about the thing helps. Being mean to each other does not.",
+  "fit.pillar": "What does the group learn? Tap one. Then tap the check mark.",
+  "fit.pillar.why": "Write it down, and do it in twos.",
+  "fit.unseen": "What is true? Tap one. Then tap the check mark.",
+  "fit.unseen.why": "Thank those one does not see, too.",
+  "fit.order": "What went wrong? Tap one. Then tap the check mark.",
+  "fit.order.why": "Some jobs can be done at the same time, and some must wait."
+ }
+}

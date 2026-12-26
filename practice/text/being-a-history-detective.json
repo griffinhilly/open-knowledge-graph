@@ -1,0 +1,117 @@
+{
+ "title": "Being a history detective",
+ "intro": "Your child is learning to use clues about the past: to say what is there, what it may mean, and what is still open.",
+ "errors": {
+  "guess-as-seen": {
+   "means": "The guess may come so fast that it feels like seeing.",
+   "next": "Ask, \"Put your finger on it. Where is it?\""
+  },
+  "seen-as-guess": {
+   "means": "Your child may be careful with everything.",
+   "next": "Ask, \"Could everybody here point to it?\""
+  },
+  "question-as-answer": {
+   "means": "Your child may have looked at the topic only.",
+   "next": "Ask, \"Do we know that already, or do we want to know it?\""
+  },
+  "date-too-sharp": {
+   "means": "A number may look sure to your child.",
+   "next": "Ask, \"Could an old coin lie in a new box?\""
+  },
+  "first-story-wins": {
+   "means": "The first story fits, so it may seem right.",
+   "next": "Ask, \"What other story fits, too?\""
+  },
+  "says-too-much": {
+   "means": "Your child may like a full story.",
+   "next": "Ask, \"Which clue tells you that?\""
+  },
+  "gives-up": {
+   "means": "Your child may feel that with one answer missing, nothing is known.",
+   "next": "Ask, \"What do we know for sure?\""
+  }
+ },
+ "tasks": {
+  "see-it-guess-it-ask-it": {
+   "title": "See, guess or ask",
+   "about": "This checks whether your child can keep apart what is seen, what is guessed and what is still open."
+  },
+  "what-do-the-clues-allow": {
+   "title": "What do clues allow?",
+   "about": "This checks whether your child can draw from clues what they allow, and no more."
+  },
+  "build-a-case": {
+   "title": "Build a case",
+   "materials": "Paper, pencils and an envelope.",
+   "setup": "One of you makes the case and the other solves it. The secret person is made up: {who}. Put in {trap}.",
+   "say": "Tell the maker: \"Write or draw five clues on slips.\" They may be a list, a ticket, a piece of a letter, a drawing of a thing or a map with a cross. Nobody is named. At least two clues must help with the year. The solver lays them out and says for each, \"I see ... It may mean ...\" Then the solver tells a story and says how sure: very, fairly or hardly. The maker tells what was so. Ask, \"Which clue misled? Which one was missing?\" Then swap.",
+   "watch": [
+    {
+     "see": "Says what is there before saying what it means.",
+     "means": "Your child keeps the two apart.",
+     "next": "Ask, \"Which clue could prove you wrong?\""
+    },
+    {
+     "see": "Has the story after the first clue.",
+     "means": "Your child may be quick and full of ideas.",
+     "next": "Say, \"Find a second story that fits this clue.\""
+    },
+    {
+     "see": "Makes a clue that gives it all away.",
+     "means": "Your child may want to be understood.",
+     "next": "Ask, \"How could it say half as much?\""
+    }
+   ],
+   "safety": "Use made-up things on paper, and no real letters of other people. Nobody digs or goes through old boxes alone."
+  },
+  "one-photo-two-stories": {
+   "title": "One photo, two stories",
+   "materials": "Paper and a pencil.",
+   "setup": "Read this out to your child, and describe nothing more: {first}.",
+   "say": "Say, \"Draw it as you heard it, and add nothing.\" Then look together and ask, \"What did we draw that was not said?\" Each of you tells one story that fits. Find a third. Some ideas: {idea}. For each story ask, \"Which clue would we have to find to believe it? Where could we look: a newspaper, a map, the back of the photo?\" Then ask, \"Which story do you like best? Which one is most likely? Is it the same one?\"",
+   "watch": [
+    {
+     "see": "Has a story and a way to test it.",
+     "means": "Your child thinks like a detective.",
+     "next": "Ask, \"And if you do not find it?\""
+    },
+    {
+     "see": "Will not let go of the first story.",
+     "means": "It may be a good one.",
+     "next": "Say, \"Keep it, and lay another one beside it.\""
+    },
+    {
+     "see": "Asks for the right answer.",
+     "means": "Most tasks have one.",
+     "next": "Say, \"Nobody knows. That is how it is with many photos.\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "see": "This is about old photos and things. What kind of sentence is it? Tap one. Then tap the check mark.",
+  "see.s": "Everybody who looks can point to it.",
+  "see.g": "It may be right, but it is not there to point to.",
+  "see.q": "It says what we do not know yet.",
+  "case.coin": "When was the box put there? Tap one. Then tap the check mark.",
+  "case.coin.why": "A coin can be used for many years. It only shuts out all the years before 1923.",
+  "case.three": "What is the earliest year in which the box can have been closed? Tap one. Then tap the check mark.",
+  "case.three.why": "The latest thing counts. The ticket was not there before 1931.",
+  "case.farm": "What can we say? Tap one. Then tap the check mark.",
+  "case.farm.why": "Perhaps she is the writer’s sister in New York. The photo does not say so.",
+  "case.shoes": "What now? Tap one. Then tap the check mark.",
+  "case.shoes.why": "Look for a photo of the same class in winter. That clue could decide it.",
+  "case.same": "Were they written by one person? Tap one. Then tap the check mark.",
+  "case.same.why": "One needs more pages by each hand. A name that begins with M is common.",
+  "case.against": "Which find would speak against her? Tap one. Then tap the check mark.",
+  "case.against.why": "A good detective also looks for what would prove her wrong. A fire station has a bell and a bench, too.",
+  "case.map": "What follows? Tap one. Then tap the check mark.",
+  "case.map.why": "The date on the map would tell when to begin the search.",
+  "case.diary": "What can we say for sure? Tap one. Then tap the check mark.",
+  "case.diary.why": "Perhaps she needed paper for a list. The gap is a clue, but we cannot read it.",
+  "case.two": "How can that be? Tap one. Then tap the check mark.",
+  "case.two.why": "Ask both which clues they used. Then one can judge which is the better story.",
+  "case.done": "What does he write? Tap one. Then tap the check mark.",
+  "case.done.why": "The next detective will be glad to know where to go on."
+ }
+}

@@ -1,0 +1,707 @@
+{
+ "topic": "important-events-in-our-country",
+ "understand": {
+  "which": "this page is about the United States; each country has its own events",
+  "why": "an event matters because of what changed for people afterward",
+  "whom": "ask each time: for whom did it change, and who had to wait or was harmed?",
+  "long": "behind one day stand years of work by many people",
+  "hard": "wrongs belong to the story, too: slavery, the removal of Native nations, camps in World War II",
+  "today": "the peoples and the laws of these events are here today"
+ },
+ "can": {
+  "why": {
+   "claim": "recognize",
+   "does": "tells an event from what it changed"
+  },
+  "today": {
+   "claim": "recognize",
+   "does": "finds the event behind something we see today"
+  },
+  "whom": {
+   "claim": "explain",
+   "does": "asks for whom an event changed something"
+  },
+  "before": {
+   "claim": "transfer",
+   "does": "shows with one made-up person what an event changed"
+  },
+  "else": {
+   "claim": "transfer",
+   "does": "looks at how another country tells its own events"
+  }
+ },
+ "errors": {
+  "event-for-effect": {
+   "looks": "takes the event itself for what came of it",
+   "suggests": "both are told in one breath",
+   "next": "ask: is that what happened on the day, or what was different afterward?"
+  },
+  "effect-for-event": {
+   "looks": "takes what came of it for the event",
+   "suggests": "both are told in one breath",
+   "next": "ask: what did somebody do on that day?"
+  },
+  "free-for-all-at-once": {
+   "looks": "thinks that from then on it held for everybody",
+   "suggests": "the words of the law say all",
+   "next": "ask: who still had to wait?"
+  },
+  "one-person-did-it": {
+   "looks": "gives it to one famous person",
+   "suggests": "one name stands on the holiday",
+   "next": "ask: who wrote, walked, paid, went to court?"
+  },
+  "long-gone": {
+   "looks": "thinks it has nothing to do with today",
+   "suggests": "it is long ago",
+   "next": "ask: what would be different today without it?"
+  },
+  "only-good-days": {
+   "looks": "leaves out what was wrong",
+   "suggests": "holidays are about good days",
+   "next": "ask: who would tell this day differently?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "mixes up two that are alike in some way",
+   "suggests": "may know part of it",
+   "next": "put the two side by side: which word in the clue fits only one of them?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does not fit at all",
+   "suggests": "has not met it yet, or is guessing",
+   "next": "read the lesson lines again, two at a time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-happened-or-what-changed",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "ev",
+    "groups": {
+     "h": "what happened",
+     "d": "what was different afterward"
+    },
+    "items": [
+     {
+      "t": "1776: men from the colonies vote for a paper.",
+      "g": "h",
+      "e": {
+       "d": "effect-for-event"
+      }
+     },
+     {
+      "t": "1776: from now on the colonies obey no king.",
+      "g": "d",
+      "e": {
+       "h": "event-for-effect"
+      }
+     },
+     {
+      "t": "1791: enough states say yes to ten additions.",
+      "g": "h",
+      "e": {
+       "d": "effect-for-event"
+      }
+     },
+     {
+      "t": "1791: people may say that the government is wrong.",
+      "g": "d",
+      "e": {
+       "h": "event-for-effect"
+      }
+     },
+     {
+      "t": "1865: a general gives out an order in Galveston, Texas.",
+      "g": "h",
+      "e": {
+       "d": "effect-for-event"
+      }
+     },
+     {
+      "t": "1865: slavery is against the law in the whole country.",
+      "g": "d",
+      "e": {
+       "h": "event-for-effect"
+      }
+     },
+     {
+      "t": "1865: the last needed state says yes to Amendment 13.",
+      "g": "h",
+      "e": {
+       "d": "effect-for-event"
+      }
+     },
+     {
+      "t": "1869: crossing the country takes days, not months.",
+      "g": "d",
+      "e": {
+       "h": "event-for-effect"
+      }
+     },
+     {
+      "t": "1869: in Utah the last rail is laid.",
+      "g": "h",
+      "e": {
+       "d": "effect-for-event"
+      }
+     },
+     {
+      "t": "1872: nobody may buy or settle this land of hot springs.",
+      "g": "d",
+      "e": {
+       "h": "event-for-effect"
+      }
+     },
+     {
+      "t": "1872: Congress votes on a law about Yellowstone.",
+      "g": "h",
+      "e": {
+       "d": "effect-for-event"
+      }
+     },
+     {
+      "t": "1882: for 61 years most Chinese workers are kept out.",
+      "g": "d",
+      "e": {
+       "h": "event-for-effect"
+      }
+     },
+     {
+      "t": "1882: Congress votes for a law about Chinese workers.",
+      "g": "h",
+      "e": {
+       "d": "effect-for-event"
+      }
+     },
+     {
+      "t": "1838: the Cherokee Nation has to begin again far from home.",
+      "g": "d",
+      "e": {
+       "h": "event-for-effect"
+      }
+     },
+     {
+      "t": "1838: soldiers take Cherokee families out of their homes.",
+      "g": "h",
+      "e": {
+       "d": "effect-for-event"
+      }
+     },
+     {
+      "t": "1920: being a woman is no reason to refuse a vote.",
+      "g": "d",
+      "e": {
+       "h": "event-for-effect"
+      }
+     },
+     {
+      "t": "1920: enough states say yes to Amendment 19.",
+      "g": "h",
+      "e": {
+       "d": "effect-for-event"
+      }
+     },
+     {
+      "t": "1924: Native people born here are citizens.",
+      "g": "d",
+      "e": {
+       "h": "event-for-effect"
+      }
+     },
+     {
+      "t": "1924: a president signs a law about Native people.",
+      "g": "h",
+      "e": {
+       "d": "effect-for-event"
+      }
+     },
+     {
+      "t": "1942: about 122,000 Japanese Americans live in guarded camps.",
+      "g": "d",
+      "e": {
+       "h": "event-for-effect"
+      }
+     },
+     {
+      "t": "1942: a president signs Order 9066.",
+      "g": "h",
+      "e": {
+       "d": "effect-for-event"
+      }
+     },
+     {
+      "t": "1954: schools split by skin color are against the law.",
+      "g": "d",
+      "e": {
+       "h": "event-for-effect"
+      }
+     },
+     {
+      "t": "1954: nine judges read out what they have decided.",
+      "g": "h",
+      "e": {
+       "d": "effect-for-event"
+      }
+     },
+     {
+      "t": "1964: a restaurant must serve people of every color.",
+      "g": "d",
+      "e": {
+       "h": "event-for-effect"
+      }
+     },
+     {
+      "t": "1964: President Johnson signs a law in July.",
+      "g": "h",
+      "e": {
+       "d": "effect-for-event"
+      }
+     },
+     {
+      "t": "1965: the South may no longer use reading tests for voters.",
+      "g": "d",
+      "e": {
+       "h": "event-for-effect"
+      }
+     },
+     {
+      "t": "1965: a law about voting is signed in August.",
+      "g": "h",
+      "e": {
+       "d": "effect-for-event"
+      }
+     },
+     {
+      "t": "1969: scientists can study rocks from the Moon.",
+      "g": "d",
+      "e": {
+       "h": "event-for-effect"
+      }
+     },
+     {
+      "t": "1969: two men climb down a ladder on the Moon.",
+      "g": "h",
+      "e": {
+       "d": "effect-for-event"
+      }
+     },
+     {
+      "t": "1990: town halls and shops need ways in for wheelchairs.",
+      "g": "d",
+      "e": {
+       "h": "event-for-effect"
+      }
+     },
+     {
+      "t": "1990: a president signs a law for disabled people.",
+      "g": "h",
+      "e": {
+       "d": "effect-for-event"
+      }
+     },
+     {
+      "t": "2021: June 19 is now a national holiday.",
+      "g": "d",
+      "e": {
+       "h": "event-for-effect"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "what-is-behind-this-day",
+   "can": "today",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "root",
+    "pairs": [
+     {
+      "q": "Fireworks on the Fourth of July",
+      "a": "the Declaration of Independence",
+      "near": [
+       "the Bill of Rights"
+      ],
+      "w": "m1"
+     },
+     {
+      "q": "June 19 is a holiday",
+      "a": "the order that ended slavery in Texas",
+      "near": [
+       "the Civil Rights Act of 1964"
+      ],
+      "w": "m2"
+     },
+     {
+      "q": "A newspaper may write: the president is wrong",
+      "a": "the Bill of Rights",
+      "near": [
+       "the Declaration of Independence"
+      ],
+      "w": "m3"
+     },
+     {
+      "q": "No state can say: women may not vote",
+      "a": "the 19th Amendment of 1920",
+      "near": [
+       "the Civil Rights Act of 1964",
+       "the Bill of Rights"
+      ],
+      "w": "m4"
+     },
+     {
+      "q": "The Cherokee Nation has its capital in Oklahoma, far from Georgia",
+      "a": "the Trail of Tears",
+      "near": [
+       "the first railroad across the country"
+      ],
+      "w": "m5"
+     },
+     {
+      "q": "Black, white and other children learn in one classroom",
+      "a": "the court case Brown v. Board of Education",
+      "near": [
+       "the Civil Rights Act of 1964"
+      ],
+      "w": "m6"
+     },
+     {
+      "q": "A hotel may not send guests away because of their skin color",
+      "a": "the Civil Rights Act of 1964",
+      "near": [
+       "the court case Brown v. Board of Education"
+      ],
+      "w": "m7"
+     },
+     {
+      "q": "A ramp and wide doors at the town hall",
+      "a": "the Americans with Disabilities Act",
+      "near": [
+       "the Civil Rights Act of 1964"
+      ],
+      "w": "m8"
+     },
+     {
+      "q": "Hot springs and bears on land that is not for sale",
+      "a": "the law for Yellowstone",
+      "near": [
+       "the first railroad across the country"
+      ],
+      "w": "m9"
+     },
+     {
+      "q": "Shoe prints in dust that no wind blows away",
+      "a": "the Moon landing of 1969",
+      "near": [
+       "the first railroad across the country"
+      ],
+      "w": "m10"
+     },
+     {
+      "q": "In 1988 the country said sorry to Japanese Americans",
+      "a": "the camps of World War II",
+      "near": [
+       "the Trail of Tears"
+      ],
+      "w": "m11"
+     },
+     {
+      "q": "A park in Utah marks where the last spike was put in",
+      "a": "the first railroad across the country",
+      "near": [
+       "the Moon landing of 1969",
+       "the law for Yellowstone"
+      ],
+      "w": "m12"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "who-had-to-wait",
+   "can": "whom",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "whose",
+    "items": [
+     {
+      "id": "equal",
+      "show": "In 1776 the Declaration said: all men are created equal. Hundreds of thousands of people were held in slavery in the colonies.",
+      "a": "The words were great, and they were not kept",
+      "no": {
+       "From that day on everybody was free and equal": "free-for-all-at-once",
+       "The words were of no use to anybody later on": "long-gone"
+      }
+     },
+     {
+      "id": "texas",
+      "show": "In January 1863 a paper by President Lincoln said that people held in slavery in the rebel states were free. In Texas they heard it on June 19, 1865.",
+      "a": "Nobody who held power there obeyed it",
+      "no": {
+       "The people there did not wish to be free": "only-good-days",
+       "The letter with the news was lost": "event-for-effect"
+      }
+     },
+     {
+      "id": "women",
+      "show": "In 1920 women won the right to vote. In many states of the South Black women were still turned away, until a law of 1965.",
+      "a": "It was a big step, and not the last one",
+      "no": {
+       "From then on every woman in the country could vote": "free-for-all-at-once",
+       "It changed nothing at all": "long-gone"
+      }
+     },
+     {
+      "id": "native",
+      "show": "Native people lived here long before the United States was founded. In 1924 a law made all of them citizens. Some states let them vote only in 1948 or later.",
+      "a": "A right on paper can still be refused",
+      "no": {
+       "They came to the country only in the year 1924": "event-for-effect",
+       "After 1924 they could all vote": "free-for-all-at-once"
+      }
+     },
+     {
+      "id": "rail",
+      "show": "A photo of 1869 shows the men at the last rail. Chinese workers had built the hardest part. One hardly sees them in the photo.",
+      "a": "Those who had done much of the work",
+      "no": {
+       "The president, for he had built the railroad": "one-person-did-it",
+       "Nothing, for a photo shows all who took part": "only-good-days"
+      }
+     },
+     {
+      "id": "camps",
+      "show": "In 1942 the government sent about 122,000 Japanese Americans to camps with guards. Most were citizens. In 1988 it said sorry.",
+      "a": "So that such a wrong is seen in time",
+      "no": {
+       "So that we feel good about our country": "only-good-days",
+       "It has nothing to do with us any more": "long-gone"
+      }
+     },
+     {
+      "id": "king",
+      "show": "On Martin Luther King Jr. Day a child says: “He ended the unfair laws.”",
+      "a": "and many thousands of others with him",
+      "no": {
+       "nothing, for he did it all alone, day after day": "one-person-did-it",
+       "and then everything was fair at once": "free-for-all-at-once"
+      }
+     },
+     {
+      "id": "stairs",
+      "show": "In 1990 disabled people left their wheelchairs and crawled up the many steps of the Capitol. Soon after, the law for ramps and wide doors was signed.",
+      "a": "What a building without a ramp does",
+      "no": {
+       "That they did not need wheelchairs": "event-for-effect",
+       "That one famous leader had done it for them": "one-person-did-it"
+      }
+     },
+     {
+      "id": "other",
+      "show": "Kwame lives in Ghana. In his book the big day is March 6, 1957. That day Ghana became free from Britain.",
+      "a": "Ghana, with its own big days",
+      "no": {
+       "The United States, for it has the most important days": "only-good-days",
+       "None, for his book is wrong": "long-gone"
+      }
+     },
+     {
+      "id": "moon",
+      "show": "Ben says: “The Moon landing took one day.” In fact people had worked on it for eight years.",
+      "a": "One day was seen; years were behind it",
+      "no": {
+       "Ben is right, for it was on one day, July 20, 1969": "effect-for-event",
+       "It was the work of one brave man": "one-person-did-it"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "before-and-after",
+   "can": "before",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Ellen, 30, a teacher in 1919 in a state where women may not vote",
+      "ev": "the 19th Amendment, 1920",
+      "not": "her Black colleague Mary in the South, who is still turned away"
+     },
+     {
+      "who": "Paul, 25, who uses a wheelchair in 1989 and would like to see the town council",
+      "ev": "the Americans with Disabilities Act, 1990",
+      "not": "his friend in an old house with stairs and no money for a ramp"
+     },
+     {
+      "who": "the Greens, a Black family on a car trip in 1960, looking for a place to eat",
+      "ev": "the Civil Rights Act, 1964",
+      "not": "people in towns where the owners went on saying no and one had to sue"
+     },
+     {
+      "who": "a family that would like to see hot springs in 1880, and not a fence with a ticket booth of some rich man",
+      "ev": "the law for Yellowstone, 1872",
+      "not": "Native families who had hunted there and were sent away"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "made-up people in a real time: {who} | the event: {ev}",
+   "ask": "your child draws or writes two boxes: a day before it, a day some years after | ask: what is different? what is the same? | ask: who had worked for it? look for one name in a library book, best one that is not famous | ask: for whom was it not over? think of {not} | write one sentence: this event matters today, because ...",
+   "watch": [
+    {
+     "see": "names a change that one can see in a day",
+     "means": "has grasped why it matters",
+     "next": "ask: what would be so today if it had not happened?"
+    },
+    {
+     "see": "writes the date and the name of the law only",
+     "means": "has learned that it is about dates",
+     "next": "ask: and what does the person do at noon?"
+    },
+    {
+     "see": "says: then all was well",
+     "means": "likes a good end",
+     "next": "ask: who was still waiting?"
+    }
+   ],
+   "safety": "told and drawn, not acted out; if your family has lived through such a thing, your child may tell of it or not"
+  },
+  {
+   "id": "a-big-day-elsewhere",
+   "can": "else",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Ghana"
+     },
+     {
+      "c": "Mexico"
+     },
+     {
+      "c": "India"
+     },
+     {
+      "c": "Haiti"
+     }
+    ]
+   },
+   "materials": "a library book or an encyclopedia, looked at together; paper, a pencil",
+   "setup": "the country: {c}",
+   "ask": "look together for its most important holiday: what happened on that day? | your child answers five questions: what was it like before? who worked for a change? what changed? who had to wait? what do people do on that day now? | ask: is there something like it in the United States? what is different? | ask: which event would a child in {c} find strange that it is missing in our books? | write a card with three sentences for this day",
+   "watch": [
+    {
+     "see": "finds what is alike and what is not",
+     "means": "compares fairly",
+     "next": "ask: did the two countries know of each other then?"
+    },
+    {
+     "see": "says: ours is more important",
+     "means": "loves home",
+     "next": "say: for us it is; and for a child there?"
+    },
+    {
+     "see": "finds two sources that differ",
+     "means": "reads closely",
+     "next": "write down both, and look for a third"
+    }
+   ],
+   "safety": "on the internet together"
+  }
+ ],
+ "left_out": {
+  "who is for or against what today": "no living politician, no current dispute",
+  "putting dates in order": "timelines-and-sequencing",
+  "flags and monuments": "national-symbols-and-landmarks",
+  "whether a family has papers or a vote": "private",
+  "September 11, wars in detail": "too heavy without a grown-up"
+ },
+ "sources": [
+  "https://www.archives.gov/milestone-documents/declaration-of-independence",
+  "https://www.archives.gov/milestone-documents/13th-amendment",
+  "https://www.archives.gov/milestone-documents/19th-amendment",
+  "https://www.archives.gov/milestone-documents/chinese-exclusion-act",
+  "https://www.archives.gov/milestone-documents/executive-order-9066",
+  "https://www.archives.gov/milestone-documents/brown-v-board-of-education",
+  "https://www.archives.gov/milestone-documents/civil-rights-act",
+  "https://www.archives.gov/milestone-documents/voting-rights-act",
+  "https://www.archives.gov/milestone-documents/act-establishing-yellowstone-national-park",
+  "https://www.nps.gov/gosp/learn/historyculture/chinese-labor-and-the-iron-road.htm",
+  "https://www.nps.gov/trte/learn/historyculture/what-happened-on-the-trail-of-tears.htm",
+  "https://en.wikipedia.org/wiki/Juneteenth",
+  "https://en.wikipedia.org/wiki/Indian_Citizenship_Act",
+  "https://en.wikipedia.org/wiki/Americans_with_Disabilities_Act_of_1990",
+  "https://www.ada.gov/topics/intro-to-ada/",
+  "https://en.wikipedia.org/wiki/United_States_Bill_of_Rights",
+  "https://www.archives.gov/founding-docs/bill-of-rights/what-does-it-say",
+  "https://www.nasa.gov/mission/apollo-11/",
+  "from memory, please check: Apollo 11 brought Moon rocks home"
+ ],
+ "lines": {
+  "ev": "about the United States. what happened, or what was different afterward?",
+  "ev.h": "somebody did it on a certain day",
+  "ev.d": "it is what the event changed for people, for a long time",
+  "root": "we see this today in the United States. what is behind it?",
+  "root.why": "ask what must have happened first",
+  "root.m1": "on July 4, 1776 the colonies said: we do not belong to Britain any more; most names were signed in August",
+  "root.m2": "on June 19, 1865 about 250,000 people there heard that they were free, more than two years after the paper that said so",
+  "root.m3": "since 1791 the government may not forbid free speech or a free press",
+  "root.m4": "women had worked for it for more than 70 years",
+  "root.m5": "in 1838 and 1839 soldiers forced Cherokee people to leave; about 4,000 died; the nation lives on, and in North Carolina the Eastern Band, too",
+  "root.m6": "in 1954 the highest court said that separate schools are not equal",
+  "root.m7": "before that, many hotels, restaurants and pools did just that",
+  "root.m8": "signed in 1990, after disabled people had left their wheelchairs and crawled up the steps of the Capitol",
+  "root.m9": "in 1872 it became the first national park; Native peoples had lived and hunted there for thousands of years, and 27 tribes have ties to it today",
+  "root.m10": "there is no air there; Armstrong and Aldrin walked, Collins flew around the Moon, and thousands had worked on it",
+  "root.m11": "about 122,000 people had been locked up; nearly 70,000 were citizens; they had done nothing wrong",
+  "root.m12": "finished in 1869; about 10,000 Chinese workers had built the hardest part, for less pay than others",
+  "whose.equal": "What is true?",
+  "whose.equal.why": "people who fought against slavery used these words later: you wrote it, now keep it",
+  "whose.texas": "Why did it take so long?",
+  "whose.texas.why": "the war had to be won first; then an army came with the order",
+  "whose.women": "What is fair to say about 1920?",
+  "whose.women.why": "one step for many, and others had to go on working for it",
+  "whose.native": "What does this show?",
+  "whose.native.why": "two states with many Native people gave in only after court cases in 1948",
+  "whose.rail": "What is missing?",
+  "whose.rail.why": "they got less pay than others, and 13 years later a law kept other Chinese workers out",
+  "whose.camps": "Why do we learn about it?",
+  "whose.camps.why": "people had been locked up because of where their families came from; a country can name its own wrong",
+  "whose.king": "What would you add?",
+  "whose.king.why": "people walked, sat in, went to jail, taught and sued",
+  "whose.stairs": "What did they show?",
+  "whose.stairs.why": "everybody could see it now; they had asked for the law for years",
+  "whose.other": "Which country is “our country” for him?",
+  "whose.other.why": "our country is a word that points to whoever says it; so a good page says which one it means",
+  "whose.moon": "What is right?",
+  "whose.moon.why": "sewers made the suits, others wrote the programs; the day is only the tip of it"
+ }
+}

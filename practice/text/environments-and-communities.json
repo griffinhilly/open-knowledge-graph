@@ -1,0 +1,144 @@
+{
+ "title": "Land and the people on it",
+ "intro": "Your child is learning what a place gives people and makes hard for them, and that people answer in more than one way.",
+ "errors": {
+  "gift-or-trouble": {
+   "means": "One and the same thing can be both, so your child may be mixing them up.",
+   "next": "Ask, \"In this sentence, does it help or does it get in the way?\""
+  },
+  "nature-or-people": {
+   "means": "Both stand in one picture, so your child may be mixing up what nature does and what people did.",
+   "next": "Ask, \"Would that be there if no people lived here?\""
+  },
+  "nature-decides-all": {
+   "means": "Books often say, \"They live in the desert, so ...\"",
+   "next": "Ask, \"Do all of them do that? What else could they do?\""
+  },
+  "stuck-in-old-times": {
+   "means": "Picture books often show old houses.",
+   "next": "Ask, \"What might such a town look like this morning?\""
+  },
+  "nobody-could-live-there": {
+   "means": "The place may look hard from outside.",
+   "next": "Ask, \"What do people there have that we do not see?\""
+  },
+  "not-in-the-story": {
+   "means": "Your child may have read fast.",
+   "next": "Put a finger on the words together."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may know part of it.",
+   "next": "Put the two side by side. Ask which word in the clue fits only one of them."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met it yet, or may be guessing.",
+   "next": "Read the lesson lines again, two at a time."
+  }
+ },
+ "tasks": {
+  "gift-trouble-or-answer": {
+   "title": "Gift, trouble or answer",
+   "about": "This checks whether your child can tell what the land gives, what it makes hard and what people did."
+  },
+  "homes-that-answer": {
+   "title": "Homes that answer",
+   "about": "This checks whether your child can find the building that answers a certain trouble."
+  },
+  "does-the-land-decide": {
+   "title": "Does the land decide?",
+   "about": "This checks whether your child sees that people choose, change the land and trade."
+  },
+  "found-a-town": {
+   "title": "Start a town",
+   "materials": "A big sheet of paper and pencils.",
+   "setup": "This is a made-up place: {place}.",
+   "say": "Ask your child to write three lists: what the place gives, what is hard, and what we could do. Then your child draws where houses, fields, water and road go, and says why. Ask, \"Who lives here already? Have we asked them?\" Pretend there is a village by the water. Ask, \"What has to come from elsewhere, and what can we give for it?\" If needed, share this thought: {hint}. Then say, \"The thing you live from is gone. What now?\" Ask, \"Could another group live here in quite another way?\"",
+   "watch": [
+    {
+     "see": "Gives a reason for each place on the map.",
+     "means": "Your child links land and life.",
+     "next": "Ask, \"What would be a bad spot, and why?\""
+    },
+    {
+     "see": "Draws your own town again.",
+     "means": "Your child knows that one best.",
+     "next": "Ask, \"What happens to it here in spring?\""
+    },
+    {
+     "see": "Puts everything beside the water.",
+     "means": "Water is needed.",
+     "next": "Ask, \"And when it rises?\""
+    }
+   ],
+   "values": {
+    "harbor on the quiet side, houses up the slope; what if the fish run out?": "harbor on the quiet side, houses up the slope, and a plan in case the fish run out",
+    "thick walls, shade, a tank; who decides about the spring?": "thick walls, shade, a tank, and a way to decide about the spring",
+    "stores for the winter, no house below the bare slope; what comes in before the snow?": "stores for the winter, no house below the bare slope, and a list of what must come in before the snow"
+   }
+  },
+  "same-trouble-two-answers": {
+   "title": "One trouble, many answers",
+   "materials": "Paper and a pencil.",
+   "setup": "The trouble is {trouble}. These answers come from different places: {ans}.",
+   "say": "For each answer, your child writes what it costs, who can have it and what is bad about it. Then ask, \"{ask}\" Your child puts the answers in order for a made-up town with little money, and again for a rich one. Then your child invents a new answer. Ask, \"Is there one where we live? Look out of the window.\"",
+   "watch": [
+    {
+     "see": "Says, \"It depends.\"",
+     "means": "Your child is judging by the place.",
+     "next": "Ask, \"On what?\""
+    },
+    {
+     "see": "Says, \"The old way is for poor people.\"",
+     "means": "Your child may see new as better.",
+     "next": "Ask, \"Which one still works when the power is out?\""
+    },
+    {
+     "see": "Finds something of the kind outside.",
+     "means": "Your child brings the idea home.",
+     "next": "Ask, \"Who thought of it, and when?\""
+    }
+   ],
+   "values": {
+    "which one needs no power? which one works in an apartment on the tenth floor?": "Which one needs no power? Which one works in an apartment on the tenth floor?",
+    "where does the snow go each time?": "Where does the snow go each time?",
+    "which one helps the neighbors, too? which one might harm them?": "Which one helps the neighbors, too? Which one might harm them?",
+    "which one can a family do, and which one only a whole town?": "Which one can a family do, and which one only a whole town?"
+   }
+  }
+ },
+ "lines": {
+  "env": "This is about one place. What is this? Tap one. Then tap the check mark.",
+  "env.n": "Nature has it here, and people can use it.",
+  "env.h": "Nature makes it difficult, and people have to find an answer.",
+  "env.p": "People built, made or arranged it.",
+  "home": "Which one do people build, or did they build, for this? Tap one. Then tap the check mark.",
+  "home.why": "Ask what the trouble is and what is at hand.",
+  "home.m1": "People build these in Southeast Asia, on Pacific islands and elsewhere. Sama-Bajau families live in such homes over the water today.",
+  "home.m2": "This is done on the Halligen, islands in the North Sea. The sea covers the meadows, and the houses stay dry.",
+  "home.m3": "Inuit of the Central Arctic built it. Inuit live in houses today, and some still know how to build one.",
+  "home.m4": "The Mongolian ger comes apart and is loaded up. Many people in Mongolia live in one today, with a stove and often a TV.",
+  "home.m5": "In Coober Pedy, Australia, it stays mild down there all year.",
+  "home.m6": "People did this in Iceland for about a thousand years. Today most people there live in houses of concrete.",
+  "home.m7": "The thick walls warm up slowly. People build with adobe in New Mexico, Mali and Peru to this day.",
+  "home.m8": "Peoples of the Northwest coast such as the Makah built longhouses. The Makah live there today in modern homes.",
+  "home.m9": "Some Sama-Bajau families in Southeast Asia still live so. Most have moved into houses.",
+  "land.two": "What does this show? Tap one. Then tap the check mark.",
+  "land.two.why": "The land offers. People choose, and ideas and money count, too.",
+  "land.oranges": "How can that be? Tap one. Then tap the check mark.",
+  "land.oranges.why": "Trade brings what a place does not have.",
+  "land.dutch": "What does this show? Tap one. Then tap the check mark.",
+  "land.dutch.why": "And the land has to be looked after each day, or the water comes back.",
+  "land.igloo": "What is true? Tap one. Then tap the check mark.",
+  "land.igloo.why": "Snow houses were built in some parts of the Arctic, often on hunting trips. Some people still know how.",
+  "land.dam": "What is right? Tap one. Then tap the check mark.",
+  "land.dam.why": "Before building, ask those who live downstream.",
+  "land.hot": "What have the two in common? Tap one. Then tap the check mark.",
+  "land.hot.why": "A new answer can grow out of an old one.",
+  "land.flat": "Is that wrong? Tap one. Then tap the check mark.",
+  "land.flat.why": "A steep roof lets snow slide off, and a strong roof carries it.",
+  "land.empty": "What do you say? Tap one. Then tap the check mark.",
+  "land.empty.why": "Phoenix, Cairo and Dubai are desert cities with millions of people.",
+  "land.poor": "Why does the flood hit one of them harder? Tap one. Then tap the check mark.",
+  "land.poor.why": "Nature brings the water. What it does also depends on what people could build."
+ }
+}
