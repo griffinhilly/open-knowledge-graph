@@ -21,61 +21,92 @@ status: validated
 # Rational Functions and Asymptotes
 
 ## Core Idea
-A rational function is a ratio of two polynomials: f(x) = p(x)/q(x). Vertical asymptotes occur at values where q(x) = 0 and p(x) != 0. Horizontal asymptotes depend on the degree comparison: if deg(p) < deg(q), the HA is y = 0; if deg(p) = deg(q), the HA is y = (leading coefficient of p)/(leading coefficient of q); if deg(p) > deg(q), there is no horizontal asymptote (but there may be an oblique asymptote found via polynomial long division). Holes occur where both p and q share a common factor.
+A rational function is a fraction of two polynomials, such as y = (2x + 1)/(x − 1). Where the bottom is 0, here at x = 1, it has no value. Such an x is called a gap.
+
+If the top is not 0 there, the graph shoots up or down beside a vertical asymptote. If the factor cancels completely, the graph has only a hole there. Far out, only the greatest powers count. Here that is 2x/x, so the graph comes close to the level line y = 2, its horizontal asymptote.
 
 ## How It's Best Learned
-Analyze the function algebraically before graphing: find domain restrictions, factor numerator and denominator, identify holes vs. vertical asymptotes, determine horizontal/oblique asymptotes by degree comparison. Build understanding incrementally with simpler rational functions (1/x, 1/x^2) before more complex ones.
+1. Put 1.1, 1.01, 0.9 and 0.99 into y = (2x + 1)/(x − 1).
+2. Put in 10, 100 and 1,000. You get about 2.33, 2.03 and 2.003.
+3. Name both lines: x = 1 and y = 2.
+4. Factor top and bottom before you say hole or asymptote.
+5. Compare degrees. A greater one below gives y = 0. With equal degrees, divide the leading numbers. A greater one above gives no level line.
+6. Check a formula with x = 1,000.
+
+If you are stuck, ask which question it is: near the gap, or far out?
 
 ## Common Misconceptions
-- Confusing holes and vertical asymptotes (holes occur when a factor cancels; VAs occur when it does not).
-- Thinking the graph cannot cross a horizontal asymptote (it can, in the middle of its domain; HAs describe end behavior only).
-- Not factoring before identifying asymptotes, leading to missed holes.
+- “A bottom of 0 means an asymptote.” The function (x² − 9)/(x − 3) has a hole at 3.
+- “A common factor means a hole.” But (x − 2)/(x − 2)² is 1/(x − 2), with an asymptote.
+- “(8x + 3)/(4x² − 1) comes close to 2.” The bottom has the greater degree, so it comes close to 0.
+- “The graph never crosses y = 0.” The graph of x/(x² + 1) does, at 0. Only vertical asymptotes are never crossed.
+- “(x² − 4)/(x + 2) is x − 2 everywhere.” It is so everywhere but at −2.
 
 ## Questions
 
 ```yaml
-- question: "Given f(x) = (x − 2)(x + 3) / [(x − 2)(x − 5)], what happens at x = 2?"
+- question: "y = (x − 2)(x + 3)/((x − 2)(x − 5)). What happens at x = 2?"
   type: multiple-choice
   options:
-    - "There is a vertical asymptote at x = 2 because the denominator equals zero there"
-    - "There is a hole (removable discontinuity) at x = 2 because the factor (x − 2) cancels"
-    - "The function equals zero at x = 2 because the numerator equals zero there"
-    - "The function is defined and continuous at x = 2 after simplification"
+    - "a zero of the function"
+    - "a hole in the graph"
+    - "a vertical asymptote"
+    - "the highest point"
   answer: 1
-  explanation: "When (x − 2) appears in both numerator and denominator, it cancels — but the function is still undefined at x = 2 (you cannot substitute 2 into the original expression). This creates a hole (removable discontinuity): the graph approaches a finite value at x = 2 but has a missing point. A vertical asymptote only occurs at x = 5, where (x − 5) remains in the denominator after cancellation. Skipping the factoring step leads to misclassifying x = 2 as a vertical asymptote."
+  explanation: "The factor x − 2 cancels completely. Near 2 the graph follows (x + 3)/(x − 5), which is −5/3 there. At 2 itself there is no value."
 
-- question: "For the rational function f(x) = (3x³ + x) / (6x³ − 2x² + 1), what is the horizontal asymptote?"
+- question: "What does y = (3x³ + x)/(6x³ − 2x² + 1) come close to for very large x?"
   type: multiple-choice
   options:
-    - "y = 0, because rational functions always have y = 0 as the horizontal asymptote"
-    - "y = 1/2, because the leading coefficients are 3 and 6, and 3/6 = 1/2"
-    - "There is no horizontal asymptote because the degree of the numerator exceeds the denominator"
-    - "y = 3, because the leading coefficient of the numerator is 3"
+    - "0"
+    - "1/2"
+    - "3"
+    - "no level line"
   answer: 1
-  explanation: "When the numerator and denominator have equal degree (both degree 3 here), the horizontal asymptote is the ratio of leading coefficients: 3/6 = 1/2. The rule: if deg(numerator) < deg(denominator), HA is y = 0; if equal, HA is leading-coefficient ratio; if numerator's degree is greater by 1, there's an oblique asymptote (no horizontal). Answer A is wrong — y = 0 only applies when the denominator has higher degree."
+  explanation: "The degrees are equal, so divide the leading numbers: 3/6 = 1/2."
 
-- question: "A rational function's graph can never cross its horizontal asymptote."
+- question: "The graph of a rational function can never cross its horizontal asymptote."
   type: true-false
   answer: false
-  explanation: "This is a common but incorrect belief. Horizontal asymptotes describe end behavior — what happens as x → ±∞ — but say nothing about behavior at finite x-values. The graph is free to cross the horizontal asymptote for finite values of x; it just must eventually approach the asymptote as x grows very large. Vertical asymptotes, by contrast, cannot be crossed because the function is literally undefined at those x-values."
+  explanation: "y = x/(x² + 1) has the asymptote y = 0 and is 0 at x = 0. The line only tells what happens far out."
 
-- question: "If the factor (x − 4) appears in both the numerator and denominator of a rational function, then x = 4 is a vertical asymptote."
+- question: "y = (x − 4)/((x − 4)(x + 1)) has a vertical asymptote at x = 4."
   type: true-false
   answer: false
-  explanation: "A shared factor creates a hole (removable discontinuity), not a vertical asymptote. When (x − 4) cancels from both numerator and denominator, the function is undefined at x = 4, but the graph approaches a finite value there — a missing point, not an asymptote. A vertical asymptote occurs only where the denominator is zero after all cancellation is complete. This distinction is why factoring before analyzing asymptotes is essential."
+  explanation: "The factor x − 4 cancels completely, so there is a hole at height 1/5. The asymptote is at x = −1."
 
-- question: "Why must you fully factor a rational function before identifying its vertical asymptotes and holes, rather than simply finding where the denominator equals zero?"
+- question: "Why should you factor before you call x = 3 a vertical asymptote of y = (x² − 9)/(x − 3)?"
   type: short-answer
-  answer: "Because a zero of the denominator might also be a zero of the numerator. When a factor cancels from both numerator and denominator, that x-value produces a hole (removable discontinuity) rather than a vertical asymptote — the graph approaches a finite value there but has a missing point. Only denominator zeros that survive after cancellation produce vertical asymptotes. Without factoring first, you cannot distinguish between these two fundamentally different features."
-  explanation: "The practical consequence: f(x) = (x−2)/(x−2)(x−5) and g(x) = 1/(x−5) have the same formula after simplification, but f(x) has a hole at x = 2 while g(x) doesn't. Treating f as if it had a vertical asymptote at x = 2 would be wrong. Factoring is the step that surfaces this difference."
+  answer: "Top and bottom are both 0 at 3. Factored, it is (x − 3)(x + 3)/(x − 3), so x − 3 cancels. The graph is the line y = x + 3 with a hole at height 6."
+  explanation: "Test it: at 3.01 the value is 6.01, not a huge number."
 ```
 
 ## Explainer
 
-A **rational function** is simply a fraction where both numerator and denominator are polynomials. From your study of polynomial functions and long division, you know how polynomials behave: degree controls end behavior, roots control zeros. A rational function inherits this, but the denominator adds new phenomena — places where the function breaks down or grows without bound.
+Look at 20/x. For x = 1, 0.1 and 0.01 you get 20, 200 and 2,000. For x = 10, 100 and 1,000 you get 2, 0.2 and 0.02.
 
-The first thing to do with any rational function is **factor completely**. Why? Because a shared factor in numerator and denominator signals a **hole** (removable discontinuity), not a vertical asymptote. If f(x) = (x−2)(x+3)/[(x−2)(x−5)], then (x−2) cancels, leaving a hole at x = 2 (the function is undefined there but the graph approaches a finite value) and a vertical asymptote only at x = 5 (where the denominator is zero but the numerator isn't). Skipping factoring means misclassifying these features every time.
+So the graph comes closer and closer to two lines, x = 0 and y = 0. Such lines are called **asymptotes**.
 
-**Vertical asymptotes** occur where the denominator is zero after cancellation — the function grows without bound near these x-values. **Horizontal asymptotes** describe end behavior: what happens as x → ±∞. You can determine this by comparing the degrees of numerator and denominator, using the intuition that the highest-degree terms dominate. If the denominator wins (higher degree), the fraction shrinks toward 0. If they tie, the ratio of leading coefficients survives. If the numerator wins (higher degree by exactly 1), polynomial long division extracts an oblique (slant) asymptote — the quotient from the division is the line the function approaches. This is why polynomial long division was a prerequisite: it directly produces the oblique asymptote.
+A **rational function** is one polynomial divided by another. The bottom must not be 0.
 
-One subtlety worth sitting with: a horizontal asymptote describes *end behavior only*. The function can cross the horizontal asymptote at finite x-values — the asymptote is not a barrier, just a destination. This contrasts with vertical asymptotes, which the function can never cross (because it's undefined there). Keeping this distinction clear — vertical asymptotes are domain restrictions, horizontal asymptotes are behavioral limits — helps you sketch rational functions accurately and interpret them in applied contexts like rates and concentrations.
+**Vertical lines.** Factor top and bottom, then cancel. A factor that is still 0 below gives a vertical asymptote. A factor that is gone completely leaves a **hole**, one missing point.
+
+**Level lines.** Far out, only the greatest terms count, so divide them. The **degree**, the greatest exponent, gives three cases:
+
+- 7/(x − 4) has the greater degree below. It comes close to y = 0.
+- (6x − 1)/(2x + 5) has equal degrees. It comes close to y = 3.
+- (x² + 1)/(x − 2) has the greater degree above. It has no level line.
+
+**One example from start to end.** Read y = (2x² − 8)/(x² − 5x + 6).
+
+Factored, it is 2(x − 2)(x + 2)/((x − 2)(x − 3)). So 2 and 3 are not allowed.
+
+The factor x − 2 cancels. There is a hole at 2, with the height 2 · 4/(−1) = −8. There is a vertical asymptote at x = 3.
+
+Far out, the graph comes close to y = 2.
+
+Check with x = 1,000: the value is 1,999,992/995,006, about 2.01. Check near the hole: at 2.01 it is about −8.1.
+
+The graph may cross a level line in the middle, since that line only tells what happens far out. It never crosses a vertical asymptote, because there is no value at that x.
+
+So ask first which question you have: near a gap, or far out?

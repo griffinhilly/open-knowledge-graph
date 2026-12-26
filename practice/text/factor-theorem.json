@@ -1,0 +1,185 @@
+{
+ "title": "The factor theorem",
+ "intro": "You are learning how a zero of a polynomial gives you a factor, and how to take the polynomial apart.",
+ "errors": {
+  "accepts-almost-zero": {
+   "means": "You accepted a value that is only close to 0. A factor leaves 0 and nothing else.",
+   "next": "Check that the remainder is exactly 0."
+  },
+  "allows-too-many-zeros": {
+   "means": "You allowed more zeros than the degree. Each zero needs a factor with x.",
+   "next": "Count the factors."
+  },
+  "believes-in-a-mirror": {
+   "means": "You judged the opposite number without a test. One zero says nothing about its opposite.",
+   "next": "Make up an example of each kind."
+  },
+  "exchanges-number-and-value-here": {
+   "means": "You mixed up the number put in and the number that comes out. Only an outcome of 0 gives a factor.",
+   "next": "Ask what the remainder is."
+  },
+  "expects-a-list-from-the-test": {
+   "means": "The theorem tests a number that you bring. It does not find one.",
+   "next": "Ask where your number comes from."
+  },
+  "forgets-that-touching-needs-pairs": {
+   "means": "One factor alone makes the graph cross. To touch, the sign must stay the same.",
+   "next": "Think of the graphs of x and x²."
+  },
+  "forgets-the-number-in-front-here": {
+   "means": "Your zeros fit, but a number in front changes the values.",
+   "next": "Put 0 in and compare."
+  },
+  "goes-by-divisible-numbers": {
+   "means": "A number that divides the last one is only a candidate. The value must be 0.",
+   "next": "Put the number in."
+  },
+  "goes-on-trying": {
+   "means": "You did more work than needed. Each factor found makes the rest smaller.",
+   "next": "Divide now."
+  },
+  "lowers-the-exponents-only": {
+   "means": "You copied the old numbers. The quotient has numbers of its own.",
+   "next": "Divide with long or synthetic division."
+  },
+  "misses-one-sign": {
+   "means": "One of your factors has the wrong sign.",
+   "next": "Test each factor at its zero."
+  },
+  "misses-the-real-slip": {
+   "means": "You named a step that is right, or passed over the wrong one.",
+   "next": "Compare each line with the line above it."
+  },
+  "mixes-up-the-two-axes-here": {
+   "means": "A zero lies on the x-axis. At (6, 0), x is 6 and the height is 0.",
+   "next": "Ask which number is the height."
+  },
+  "mixes-up-two-terms": {
+   "means": "You took one word or number for the one beside it.",
+   "next": "Say in your own words what each one means."
+  },
+  "overlooks-the-factor-x-here": {
+   "means": "The letter x alone is also a factor, and it is 0 at 0.",
+   "next": "Put 0 in."
+  },
+  "picks-numbers-that-do-not-fit": {
+   "means": "Your two numbers do not fit both the sum and the product.",
+   "next": "Put them in, or look at the number under the root."
+  },
+  "slips-in-the-equation-for-k-here": {
+   "means": "Your equation for k did not come out right.",
+   "next": "Put your k in and see whether the value is 0."
+  },
+  "slips-with-powers-of-a-negative-number": {
+   "means": "You got a sign wrong. An even power is above 0, an odd one below.",
+   "next": "Work out each power alone."
+  },
+  "tests-the-opposite-number": {
+   "means": "Your number and your factor do not belong together. The factor x − c is 0 at c.",
+   "next": "Ask for which x your factor is 0."
+  },
+  "turns-the-half-around": {
+   "means": "You mixed up 2 and 1/2. The factor 2x − 1 is 0 at 1/2.",
+   "next": "Put your zero into each factor."
+  }
+ },
+ "tasks": {
+  "zeros-of-a-product": {
+   "title": "Zeros of a product",
+   "about": "This checks that you can read the zeros from the factors. Type them all with commas between them."
+  },
+  "factor-to-the-end": {
+   "title": "Factor to the end",
+   "about": "This checks that you can factor completely. Type it such as 4(x−3)(x+3), with the factors in any order."
+  },
+  "test-and-peel": {
+   "title": "Test and take apart",
+   "about": "This checks that you can use zeros to find factors, and factors to find zeros."
+  },
+  "take-apart-and-rebuild": {
+   "title": "Take it apart and rebuild it",
+   "materials": "Paper and a pencil.",
+   "setup": "The polynomial is {f}.",
+   "say": "Put in {l}, one after another, until one gives 0. Check your values in this order: {v}.\nWrite the factor that belongs to your first zero. Divide by it, and check the quotient: {q}.\nFactor the quotient. Name all zeros and check: {z}.\nMultiply everything out again: {p} must give {f}.\nSay what the graph does at each zero: does it cross or touch?\nWhich of your steps does the theorem allow, and which is only trying?",
+   "watch": [
+    {
+     "see": "If your division leaves a remainder:",
+     "means": "The number was no zero, or the divisor has the wrong sign.",
+     "next": "Put the number in once more."
+    },
+    {
+     "see": "If the product does not give the polynomial back:",
+     "means": "One factor has the wrong sign.",
+     "next": "Check that each factor is 0 at its zero."
+    },
+    {
+     "see": "If you went on trying numbers after the first zero:",
+     "means": "After one division only a quadratic is left.",
+     "next": "Factor it or use the quadratic formula."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "fac.i1": "Is it a factor? Tap one. Then tap the check mark.",
+  "fac.i1.why": "8 − 8 = 0.",
+  "fac.i2": "Is it a factor? Tap one. Then tap the check mark.",
+  "fac.i2.why": "For x − 2 you must put in 2. The factor is x + 2.",
+  "fac.i3": "Is it a factor? Tap one. Then tap the check mark.",
+  "fac.i3.why": "(−3)² = 9, and 9 + 9 = 18.",
+  "fac.i4": "Is it a factor? Tap one. Then tap the check mark.",
+  "fac.i4.why": "(−1)⁵ = −1, and −1 − (−1) = 0.",
+  "fac.i5": "Is it a factor? Tap one. Then tap the check mark.",
+  "fac.i5.why": "x is x − 0. Every term holds an x.",
+  "fac.i6": "What is left after dividing? Tap one. Then tap the check mark.",
+  "fac.i6.why": "(x − 1)(x² + x − 6). Next: (x − 2)(x + 3).",
+  "fac.i7": "What is left after dividing? Tap one. Then tap the check mark.",
+  "fac.i7.why": "Divide by x + 1: 1, 1, −6, 0.",
+  "fac.i8": "What are all zeros? Tap one. Then tap the check mark.",
+  "fac.i8.why": "x² − 2x − 3 = (x − 3)(x + 1).",
+  "fac.i9": "Which polynomial fits? Tap one. Then tap the check mark.",
+  "fac.i9.why": "Each factor is 0 at its own zero.",
+  "fac.i10": "Which polynomial fits? Tap one. Then tap the check mark.",
+  "fac.i10.why": "At 0 it is 2 · (−9).",
+  "fac.i11": "Which polynomial fits? Tap one. Then tap the check mark.",
+  "fac.i11.why": "The factor stands twice: x² − 8x + 16.",
+  "fac.i12": "Which polynomial fits? Tap one. Then tap the check mark.",
+  "fac.i12.why": "2 · 1/2 − 1 = 0.",
+  "fac.i13": "What does it say about f(−7)? Tap one. Then tap the check mark.",
+  "fac.i13.why": "(x − 7) is a factor. Whether x + 7 is one too, you must test.",
+  "fac.i14": "What do you know? Tap one. Then tap the check mark.",
+  "fac.i14.why": "The remainder is 3, not 0.",
+  "fac.i15": "Can 4 be a zero as well? Tap one. Then tap the check mark.",
+  "fac.i15.why": "Four factors with x multiply to degree 4.",
+  "fac.i16": "Where does the graph of f meet the x-axis for sure? Tap one. Then tap the check mark.",
+  "fac.i16.why": "At 6 the first factor is 0.",
+  "fac.i17": "Which statement is right? Tap one. Then tap the check mark.",
+  "fac.i17.why": "1 and −1 both give 2. Its factors need i: (x − i)(x + i).",
+  "fac.i18": "What is k? Tap one. Then tap the check mark.",
+  "fac.i18.why": "27 + 3k − 12 = 0, so 3k = −15.",
+  "fac.i19": "Which factor do you see at once? Tap one. Then tap the check mark.",
+  "fac.i19.why": "Putting in 1 means adding the numbers: 1 − 6 + 11 − 6 = 0.",
+  "fac.i20": "What is the best next step? Tap one. Then tap the check mark.",
+  "fac.i20.why": "The rest has one degree less, so it is easier.",
+  "fac.i21": "Are there more real zeros? Tap one. Then tap the check mark.",
+  "fac.i21.why": "The number under the root is −16. The other two zeros are complex.",
+  "fac.i22": "Which statement fits its factors? Tap one. Then tap the check mark.",
+  "fac.i22.why": "(x − 2)(x − 3) = x² − 5x + 6.",
+  "fac.i23": "Which factor does it always have? Tap one. Then tap the check mark.",
+  "fac.i23.why": "1 to every power is 1. −1 gives 0 only if n is even.",
+  "fac.i24": "What do the other two edges multiply to? Tap one. Then tap the check mark.",
+  "fac.i24.why": "(x + 1)(x² + 5x + 6). The edges can be x + 2 and x + 3.",
+  "fac.i25": "What do you say? Tap one. Then tap the check mark.",
+  "fac.i25.why": "x² − 4.01 has −0.01 at 2, and x − 2 is still no factor.",
+  "fac.i26": "Is June right? Tap one. Then tap the check mark.",
+  "fac.i26.why": "For numbers worth trying there is the rational root theorem.",
+  "fac.i27": "What went wrong? Tap one. Then tap the check mark.",
+  "fac.i27.why": "−1 is the zero, and x − (−1) = x + 1.",
+  "fac.i28": "What went wrong? Tap one. Then tap the check mark.",
+  "fac.i28.why": "The factor x is 0 at 0.",
+  "fac.i29": "What went wrong? Tap one. Then tap the check mark.",
+  "fac.i29.why": "A number in front changes no zero.",
+  "fac.i30": "Which factor does the polynomial have? Tap one. Then tap the check mark.",
+  "fac.i30.why": "If the factor stood there once, the graph would cross. It may even stand there four times, and then (x − 3)² is still a factor."
+ }
+}

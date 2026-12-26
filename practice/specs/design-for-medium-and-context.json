@@ -473,7 +473,7 @@
      },
      {
       "id": "i9",
-      "show": "The same poster now hangs in the hall where people wait 20 minutes.",
+      "show": "A poster with a map, three paragraphs and a title moves from an escalator to a hall where people wait 20 minutes.",
       "a": "The long text can be worth reading.",
       "no": {
        "The title is no longer needed at all.": "shrinks-the-poster",

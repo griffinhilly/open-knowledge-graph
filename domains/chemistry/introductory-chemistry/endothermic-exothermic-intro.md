@@ -23,46 +23,73 @@ status: validated
 # Endothermic and Exothermic Reactions
 
 ## Core Idea
-Every chemical reaction either releases energy or absorbs energy. Reactions that release energy (usually as heat) are called exothermic — the surroundings warm up. Reactions that absorb energy from the surroundings are called endothermic — the surroundings cool down. Burning wood is exothermic (you feel heat). A cold pack activating is endothermic (it absorbs heat from your skin). The energy change comes from the difference between the energy needed to break bonds in the reactants and the energy released when new bonds form in the products.
+Some chemical reactions give off energy, and some take it in. When energy goes out, the surroundings get warmer; this is exothermic, as in rusting and burning. When energy goes in, the surroundings get colder, or heat or light must keep coming. This is endothermic, as in a leaf making sugar. Breaking bonds costs energy, forming bonds sets it free, and the larger part decides.
 
 ## How It's Best Learned
-Use two hands-on experiences: mix baking soda and vinegar and feel the container get slightly cooler (endothermic), then have a grown-up open a shop-bought hand warmer and lay it on the table, and hold a thermometer to it or touch it briefly through a cloth (exothermic); do not wear it on bare skin or tear the packet open. A burning candle is only talked about, not lit. Wear goggles for the baking soda and vinegar, and mix them only in an open cup. Measuring temperature before and after each reaction with a thermometer makes the concept quantitative and real.
+Work on paper, alone or with a partner. Nothing is mixed, lit or cut open.
+
+1. Make a table with these heads: before, after, up or down, in or out.
+2. Fill it in for 21 to 34 °C, for 20 to 3 °C, and for 19 to 27 °C. “In or out” means which way the energy went.
+3. Draw a circle for the reaction. Draw an arrow for the energy, in or out.
+4. Do the same for a leaf, a rusting nail and a kiln, an oven for heating stone or clay.
+5. Ask for each one: does it go on by itself, or does it need a supply?
+
+If you are stuck, ask where the energy is afterward.
+
+If you want to see one, watch a film.
 
 ## Common Misconceptions
-- Endothermic reactions do not create cold — they absorb heat from the surroundings, which makes the surroundings feel cooler.
-- Exothermic does not mean explosive — many exothermic reactions are slow and gentle (like rusting iron).
-- Both exothermic and endothermic reactions are genuine chemical reactions — absorbing energy does not make a reaction "less real."
-- The energy in reactions comes from bond changes, not from atoms themselves gaining or losing energy directly.
+- “Cold comes out of a cold pack.” Heat goes into the pack.
+- “A spark is needed, so it is endothermic.” What follows the spark is what counts.
+- You may think “exothermic means fire.” Rusting and your own body are exothermic too.
+- “Breaking bonds sets energy free.” Breaking costs energy, and forming bonds gives it.
+- “Melting ice is an endothermic reaction.” Ice takes in energy, but no new substance forms.
 
 ## Questions
 
 ```yaml
-- question: "A student mixes two chemicals in a beaker and the beaker gets noticeably hotter. What type of reaction is occurring?"
+- question: "A gas heater needs a spark to start. Then it burns by itself and warms the room. What kind of reaction is it?"
   type: multiple-choice
-  options: ["Endothermic", "Exothermic", "Nuclear", "Physical change"]
+  options: ["Endothermic, because it needs a spark.", "Exothermic, because more energy comes out.", "Endothermic, because the gas is used up.", "Neither, because it does not start by itself."]
   answer: 1
-  explanation: "If the beaker gets hotter, the reaction is releasing energy (heat) into the surroundings. Reactions that release energy are exothermic. In an endothermic reaction, the beaker would get cooler because the reaction absorbs heat from the surroundings."
+  explanation: "The spark puts in a little energy at the start. Then far more goes out to the room. What counts is the balance."
 
-- question: "An endothermic reaction releases heat into the surroundings."
+- question: "In a cold pack, cold flows out of the pack into your hand."
   type: true-false
   answer: false
-  explanation: "Endothermic reactions absorb heat from the surroundings, causing the surroundings to cool down. It is exothermic reactions that release heat. The prefix 'endo-' means 'into' (energy goes into the reaction), while 'exo-' means 'out of' (energy comes out of the reaction)."
+  explanation: "Heat flows from your hand into the pack. Cold is not a stuff; it means that something has less heat to give."
 
-- question: "Explain why an instant cold pack feels cold when you activate it."
+- question: "A mix in a lab cools from 20 °C to 12 °C while it reacts. An hour later it is back at 20 °C. What happened to the energy both times?"
   type: short-answer
-  answer: "The chemical reaction inside the cold pack is endothermic — it absorbs heat from your skin and the surrounding area, making it feel cold."
-  explanation: "Instant cold packs often contain ammonium nitrate and water, separated by a barrier. The pack stays shut, with a cloth between it and the skin: never cut one open or use what is inside. When the barrier is broken and they mix, the dissolving process absorbs energy from the surroundings. Your skin loses heat to the pack, which is why it feels cold. The cold is not being created — heat is being absorbed."
+  answer: "First energy went from the liquid into the reaction. Then heat from the warmer room went into the liquid."
+  explanation: "The fall shows an endothermic reaction. The climb afterward is no reaction; the room only evens out the difference."
 ```
 
 ## Explainer
-Chemical reactions do not just rearrange atoms — they also involve **energy changes**. Every reaction either releases energy to its surroundings or absorbs energy from its surroundings. Understanding which direction the energy flows is one of the most important concepts in chemistry.
+A chemical reaction makes new substances. It also moves energy. You can ask one simple thing about each reaction: which way does the energy go?
 
-**Exothermic reactions** release energy, usually in the form of heat. The word "exothermic" comes from Greek roots: "exo" means out, and "thermic" refers to heat — so energy flows *out* of the reaction. When wood, natural gas, or a candle burns, heat radiates outward. Burning is one of the most dramatic exothermic processes, but many quieter reactions are exothermic too. Rusting iron releases a small amount of heat (so slowly you do not notice it). Hand warmers use exothermic reactions — the iron powder inside reacts with oxygen, and the released heat warms your hands.
+There is one word for each way. In “exothermic,” exo means out. In “endothermic,” endo means in. Thermic is about heat.
 
-**Endothermic reactions** absorb energy from their surroundings. "Endo" means in — energy flows *into* the reaction. When you activate an instant cold pack, chemicals inside mix and undergo an endothermic process, pulling heat away from your skin and making the pack feel cold. Mixing baking soda and vinegar is slightly endothermic — if you touch the container, it feels cooler afterward. Photosynthesis is also endothermic: plants absorb light energy from the sun to drive the reaction that turns carbon dioxide and water into glucose and oxygen.
+The surroundings are everything around the reaction, such as the water, the glass and the air. They tell you the direction. If they get warmer, energy came out of the reaction.
 
-Where does this energy come from, or go to? The answer is **chemical bonds**. Breaking bonds in the reactants requires energy (it takes effort to pull atoms apart). Forming new bonds in the products releases energy (atoms settling into new bonds give off energy). If the energy released by forming new bonds is **greater** than the energy needed to break old bonds, the reaction is exothermic — there is leftover energy that escapes as heat. If the energy required to break bonds is **greater** than the energy released by forming new bonds, the reaction is endothermic — extra energy must be absorbed from the surroundings to make up the difference.
+Here is a worked example. A mix in a lab goes from 22 °C to 15 °C.
 
-You can often detect the energy change in a reaction simply by monitoring temperature. If the temperature of the surroundings increases, the reaction is exothermic. If the temperature decreases, it is endothermic. This simple temperature check is one of the most practical tools for classifying reactions in the lab.
+Step 1: The temperature went down by 7 °C.
 
-Understanding energy in reactions matters far beyond the classroom. The engines in cars run on exothermic combustion reactions. Cooking food involves both exothermic and endothermic processes. Your own body runs on exothermic reactions that release energy from food molecules to power your muscles and brain. Energy is at the heart of every chemical change.
+Step 2: So the liquid lost energy.
+
+Step 3: That energy went into the reaction.
+
+Step 4: The reaction is endothermic.
+
+An hour later the mix is at 22 °C again, because the room sends heat in.
+
+Why does energy move? Atoms are held together by bonds. Breaking bonds costs energy. Forming new bonds gives energy off. The larger part decides which way it goes on the whole.
+
+Some reactions need a spark to start. A gas heater needs one, and then it warms the house. It is exothermic.
+
+Not every exothermic reaction is a fire. Iron rusts inside a hand warmer and warms it. Your cells use sugar and keep you warm. A leaf does the opposite: it takes in light and stores the energy in sugar.
+
+Dissolving, melting and drying take in or give off energy too. They make no new substance, though. Many cold packs work by dissolving.
+
+Warm packs and cold packs stay shut. Put a cloth between a cold pack and your skin.

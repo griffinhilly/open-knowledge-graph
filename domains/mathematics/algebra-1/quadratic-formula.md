@@ -28,45 +28,74 @@ status: validated
 # The Quadratic Formula
 
 ## Core Idea
-The quadratic formula solves any quadratic equation ax² + bx + c = 0: x = (−b ± sqrt(b² − 4ac)) / (2a). It works for every quadratic — factorable or not — making it the most powerful tool for finding roots. The formula is derived by completing the square on the general quadratic equation. The ± symbol indicates there can be two solutions. The expression under the square root, b² − 4ac, is the discriminant and determines the nature of the solutions. The quadratic formula is one of the most important formulas in all of mathematics.
+The equation ax² + bx + c = 0 has the solutions x = (−b ± √(b² − 4ac)) / (2a). Here a is not 0. This formula works for every quadratic equation, also when nothing can be factored. The sign ± means once with plus and once with minus. If a negative number stands under the root, there is no real solution. That means no number on the number line fits.
 
 ## How It's Best Learned
-First use it on equations that can also be factored, so students can verify their answers. Then apply it to non-factorable quadratics. Emphasize careful substitution — especially handling negative b and negative c. Practice simplifying the radical and the fraction. Show the derivation via completing the square for advanced students. Use it alongside factoring to build judgment about which method is faster.
+1. Bring all terms to one side, and write down a, b and c with their signs.
+2. Work out b² − 4ac first, and by itself.
+3. For 2x² + 3x − 5 = 0 you get 9 + 40 = 49, and the root is 7.
+4. Put it into the formula: (−3 ± 7) / 4.
+5. Calculate twice: 4/4 = 1 and −10/4 = −5/2.
+6. Put both into the equation.
+7. Take an equation that you can factor, and compare.
+8. Then try x² − 6x + 7 = 0, which gives 3 ± √2.
+
+If you get stuck, put each number into parentheses: (−6)² − 4 · (1) · (7).
 
 ## Common Misconceptions
-- Forgetting the 2a in the denominator (dividing only by a or only by 2).
-- Not putting the entire numerator over 2a (computing −b ± sqrt(...)/2a instead of (−b ± sqrt(...))/2a).
-- Sign errors when b is negative (−b becomes positive, and b² is always positive).
-- Not simplifying the final answer (leaving sqrt(32) instead of 4sqrt(2)).
+- “(−6 ± √28) / 2 is −6 ± √7.” The −6 is halved too: −3 ± √7.
+- “b = −4, so b² = −16.” The square is 16.
+- “b = −6, so the formula begins with −6.” The formula begins with −b, which is 6.
+- “x² + 5x = 3, so c = 3.” First bring it to 0, and then c = −3.
+- “√(9 + 16) = 3 + 4.” First add, then take the root, which is 5.
 
 ## Questions
 
 ```yaml
-- question: "The equation 2x² + 3x - 5 = 0 has a = 2, b = 3, c = -5. What is the value of the discriminant (b² - 4ac)?"
+- question: "What is b² − 4ac for 2x² + 3x − 5 = 0?"
   type: multiple-choice
-  options: ["-31", "9", "49", "-49"]
+  options:
+    - "−31"
+    - "9"
+    - "49"
+    - "−49"
   answer: 2
-  explanation: "b² - 4ac = (3)² - 4(2)(-5) = 9 + 40 = 49. A common error is computing 4(2)(-5) as -40 instead of +40, since multiplying two negatives (the 4ac term with c = -5) yields a positive contribution when subtracted."
+  explanation: "You get 3² − 4 · 2 · (−5) = 9 − (−40) = 9 + 40. The value −31 comes out if the minus of −5 is lost."
 
-- question: "When using the quadratic formula on x² - 6x + 9 = 0, you get x = (6 ± 0) / 2. This means the equation has two different real solutions."
+- question: "For x² − 6x + 9 = 0 the formula gives x = (6 ± 0) / 2, so there are two different solutions."
   type: true-false
   answer: false
-  explanation: "When the discriminant equals zero, the ± contributes nothing — both 'solutions' collapse to the same value (x = 3). The quadratic has exactly one repeated root, not two distinct solutions. Geometrically, the parabola just touches the x-axis at one point."
+  explanation: "Both 6 + 0 and 6 − 0 are equal, so there is only x = 3."
 
-- question: "Why does the quadratic formula work on equations that factoring cannot easily solve?"
+- question: "Why does the formula help where factoring gets stuck?"
   type: short-answer
-  answer: "The quadratic formula is derived by completing the square on the general form ax² + bx + c = 0, so it works for any values of a, b, and c — including irrational or complex roots that have no simple integer factors."
-  explanation: "Factoring relies on finding integer (or simple rational) pairs that multiply to ac and add to b. Many quadratics have irrational roots (like sqrt(2)) that cannot be found by factoring. The quadratic formula bypasses this limitation because it is an algebraic derivation that handles all cases."
+  answer: "Factoring with whole numbers needs a pair that fits. The formula only needs a, b and c, and it also gives solutions with a root."
+  explanation: "For example, x² + 3x − 7 = 0 has no such pair. Its solutions are (−3 ± √37) / 2, about 1.5 and −4.5."
 ```
 
 ## Explainer
 
-When you learned to solve quadratics by factoring, you found that some equations factor neatly — like x² - 5x + 6 = (x - 2)(x - 3) — but others resist factoring entirely. Try factoring x² + 3x - 7 = 0 and you will quickly get stuck. The quadratic formula exists precisely for this reason: it solves *every* quadratic equation, factorable or not.
+Some equations, such as x² + 3x − 7 = 0, have no pair of whole numbers. They still have solutions. The quadratic formula finds them.
 
-The formula comes from completing the square on the general equation ax² + bx + c = 0. If you divide by a, move the constant term, complete the square on the left, and then take the square root of both sides, you arrive at x = (-b ± sqrt(b² - 4ac)) / (2a). Every step is algebra you already know; the formula just packages the result so you never have to repeat those steps. The ± symbol is doing critical work: when you take a square root, both the positive and negative values are valid, which is why quadratics can have two solutions.
+For ax² + bx + c = 0 it says x = (−b ± √(b² − 4ac)) / (2a). It begins with −b. The sign ± means two calculations. The root covers b² − 4ac. This part is called the discriminant. The 2a goes below the whole top.
 
-The expression under the square root — b² - 4ac — is called the discriminant, and it tells you what kind of answers to expect before you even compute them. If it is positive, you get two distinct real roots. If it is zero, both roots collapse to the same value (a repeated root). If it is negative, you are trying to take the square root of a negative number, which leads to complex numbers — a topic you will encounter soon.
+Here is a full example: 2x² − 4x = 3.
 
-When applying the formula, the most common source of errors is not the formula itself but careless substitution. Pay special attention to the sign of b: if b = -4, then -b = 4 and b² = 16 (not -16). Also, the entire expression (-b ± sqrt(...)) is the numerator, all divided by 2a — not just the square root part. Writing out the substitution step explicitly before simplifying will save you from most mistakes.
+First bring it to zero:
+2x² − 4x − 3 = 0
 
-Finally, remember that the quadratic formula does not replace factoring — it supplements it. On an exam, if you can see the factors quickly, factoring is faster. If you cannot, or if the coefficients are messy, the formula is your reliable fallback. Developing judgment about which method to use is part of algebraic fluency.
+So a = 2, b = −4 and c = −3. Work out what is under the root:
+16 − 4 · 2 · (−3) = 16 + 24 = 40
+
+Now put everything in:
+x = (4 ± √40) / 4
+
+This simplifies to 1 ± √10/2. The two solutions are about 2.58 and −0.58.
+
+Check 2.58: 2 · 6.66 − 10.32 is about 3. The small rest comes from rounding. For −0.58 you get 2 · 0.34 + 2.32, which is about 3 as well.
+
+The parts have a meaning. The value −b/(2a) is the middle of the two solutions, the x of the vertex. The vertex is the lowest or highest point of the curve. The root part is the step to each side.
+
+What is under the root tells how many solutions there are. Above 0 there are two, at 0 there is one, and below 0 there is none among the real numbers.
+
+If you see the factors at once, factor, because it is quicker. Otherwise the formula always works.

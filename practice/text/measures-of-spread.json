@@ -1,0 +1,164 @@
+{
+ "title": "Measures of spread",
+ "intro": "You are learning to say how widely data are spread. Range, quartile distance and standard deviation each answer this in their own way.",
+ "errors": {
+  "finds-the-wrong-slip": {
+   "means": "The line follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "claims-too-much": {
+   "means": "A true special case may have been taken for a rule.",
+   "next": "Look for one case in which the facts hold and the claim fails."
+  },
+  "may-be-guessing": {
+   "means": "May be a guess.",
+   "next": "Say in your own words what is asked."
+  },
+  "mixes-up-variance-and-deviation": {
+   "means": "The variance is in squared units.",
+   "next": "Ask: which unit does the answer have?"
+  },
+  "takes-the-other-divisor": {
+   "means": "Population: n; sample that stands for more: n − 1.",
+   "next": "Read whether the data are all or only a sample."
+  },
+  "calls-it-the-mean-distance": {
+   "means": "Squares give far values more weight.",
+   "next": "Compare with the mean absolute deviation."
+  },
+  "lets-one-far-value-decide": {
+   "means": "IQR hardly moves then.",
+   "next": "Leave the far value out and see what changes."
+  },
+  "thinks-adding-changes-the-spread": {
+   "means": "All values move together, the distances stay.",
+   "next": "Draw the values before and after."
+  },
+  "scales-it-wrongly": {
+   "means": "Distances grow by the factor c, squared ones by c².",
+   "next": "Try it with 0 and 1."
+  },
+  "mixes-up-center-and-spread": {
+   "means": "They are two separate questions.",
+   "next": "Cover the mean and look only at the distances."
+  },
+  "counts-the-values": {
+   "means": "It is about distances, not about how many.",
+   "next": "Double every value of a small set and calculate again."
+  }
+ },
+ "tasks": {
+  "three-distances": {
+   "title": "Three distances",
+   "about": "This checks that you can find the range, the quartile distance and the mean distance."
+  },
+  "how-far-apart": {
+   "title": "How far apart?",
+   "about": "This checks that you can choose, compare and transform measures of spread and find slips."
+  },
+  "build-the-spread": {
+   "title": "Build the spread",
+   "materials": "paper; a pencil; a calculator if you like",
+   "setup": "You need {n} whole numbers from 0 to 20 with the mean 10.",
+   "say": "Write a set with the smallest standard deviation you can find, then one with the largest.\nSay for each why there can be no better one.\nNow build a set with {c}.\nReplace the largest value by 100: what happens to the range, the standard deviation and the IQR?\nAdd 5 to every value, then double every value: say first what happens to each measure, then calculate.\nCompare. Check afterwards: {a}.",
+   "watch": [
+    {
+     "see": "If your set with the largest spread has values in the middle:",
+     "means": "Values at both ends give larger squares.",
+     "next": "Move two values the same distance apart, one up and one down, and watch the sum of squares."
+    },
+    {
+     "see": "If the mean is no longer 10:",
+     "means": "Every step up needs an equal step down.",
+     "next": "Add all values: is the sum right?"
+    },
+    {
+     "see": "If your quartiles differ from the ones of a program:",
+     "means": "There are several rules.",
+     "next": "Say which rule you used and keep to it."
+    }
+   ]
+  },
+  "why-one-less": {
+   "title": "Why one less?",
+   "materials": "paper; a pencil; a calculator",
+   "setup": "A tiny population: {p}; its variance, dividing by n, is {v}",
+   "say": "Check the variance.\nWrite all {k} samples of two values, where the same value may be drawn twice and the order counts.\nFor each sample work out the variance twice: divided by 2, and divided by 1.\nTake the mean over all samples for each way.\nCompare: divided by 2 gives {h}, divided by 1 gives {v}.\nWhich way hits the population on average?\nSay in your own words why the values of a sample lie closer to their own mean than to the true mean.\nWhen would you divide by n all the same?",
+   "watch": [
+    {
+     "see": "If you left out samples such as the same value twice:",
+     "means": "Then the means come out differently.",
+     "next": "Make a table with first draw and second draw."
+    },
+    {
+     "see": "If you say that n − 1 makes each sample right:",
+     "means": "It is right on average over all samples only.",
+     "next": "Look at the samples with two equal values: they give 0 both ways."
+    },
+    {
+     "see": "If you say that s is now right on average too:",
+     "means": "That holds for the variance; its root still comes out a little too small on average.",
+     "next": "Take the root for each sample and then the mean."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "spr.i1": "What is the variance? Tap one. Then tap the check mark.",
+  "spr.i1.why": "Mean 5, squared distances 9, 1, 1, 9: 20/4.",
+  "spr.i2": "What is the usual sample variance s²? Tap one. Then tap the check mark.",
+  "spr.i2.why": "Mean 5, squared distances 9, 1, 1, 9: 20/(4 − 1).",
+  "spr.i3": "What is the standard deviation? Tap one. Then tap the check mark.",
+  "spr.i3.why": "The root of 49, back in the unit of the data.",
+  "spr.i4": "In which unit is the variance? Tap one. Then tap the check mark.",
+  "spr.i4.why": "The distances are squared. Its root, the standard deviation, is in inches again.",
+  "spr.i5": "What is its standard deviation? Tap one. Then tap the check mark.",
+  "spr.i5.why": "The root of a number below 1 is larger than the number.",
+  "spr.i6": "What is the standard deviation? Tap one. Then tap the check mark.",
+  "spr.i6.why": "No value differs from the mean.",
+  "spr.i7": "What do you know? Tap one. Then tap the check mark.",
+  "spr.i7.why": "A sum of squares is 0 only if each square is 0.",
+  "spr.i8": "How do the standard deviations compare? Tap one. Then tap the check mark.",
+  "spr.i8.why": "All values moved by 100, and so did the mean. The distances stay.",
+  "spr.i9": "What happens to the standard deviation? Tap one. Then tap the check mark.",
+  "spr.i9.why": "Every distance from the mean is doubled.",
+  "spr.i10": "What happens to the variance? Tap one. Then tap the check mark.",
+  "spr.i10.why": "The distances double, so their squares are four times as large.",
+  "spr.i11": "What is it in °F? Tap one. Then tap the check mark.",
+  "spr.i11.why": "Times 1.8. The 32 moves all values alike.",
+  "spr.i12": "What happens to the standard deviation? Tap one. Then tap the check mark.",
+  "spr.i12.why": "Twice as many squares, divided by twice as many values.",
+  "spr.i13": "Which one has the larger standard deviation? Tap one. Then tap the check mark.",
+  "spr.i13.why": "In A all are 5 from the mean, in B only two are.",
+  "spr.i14": "Which measure describes the spread of most people best? Tap one. Then tap the check mark.",
+  "spr.i14.why": "One value, 400, makes the range 370. The middle half reaches from about 32 to about 38; quartile rules differ a little.",
+  "spr.i15": "Which measure hardly changes? Tap one. Then tap the check mark.",
+  "spr.i15.why": "The order of the values stays, so Q1 and Q3 do not move under any usual quartile rule.",
+  "spr.i16": "Which one fills more evenly? Tap one. Then tap the check mark.",
+  "spr.i16.why": "Evenness is a matter of spread: 2 g against 9 g.",
+  "spr.i17": "What is wrong? Tap one. Then tap the check mark.",
+  "spr.i17.why": "The average distance is the mean absolute deviation. The standard deviation is the root of the mean square and is never smaller.",
+  "spr.i18": "Mean 2, mean distance 3.2. How large is the standard deviation? Tap one. Then tap the check mark.",
+  "spr.i18.why": "Squares 4, 4, 4, 4, 64: 80/5 = 16, root 4. The far value counts for more.",
+  "spr.i19": "What is the likeliest reason? Tap one. Then tap the check mark.",
+  "spr.i19.why": "There are several customs. Say which one you use, and do not mix them in one comparison.",
+  "spr.i20": "Which one divides by n? Tap one. Then tap the check mark.",
+  "spr.i20.why": "A larger divisor gives a smaller result. σ stands for the whole population.",
+  "spr.i21": "By which number do you divide the sum of squares? Tap one. Then tap the check mark.",
+  "spr.i21.why": "These are all the people you ask about. With a sample that stands for a town, 23 would be usual.",
+  "spr.i22": "How much does it matter whether you divide by n or by n − 1? Tap one. Then tap the check mark.",
+  "spr.i22.why": "The standard deviations differ by a factor of √(1000/999), about 1.0005.",
+  "spr.i23": "What happens to the standard deviation (dividing by n)? Tap one. Then tap the check mark.",
+  "spr.i23.why": "The mean stays 70. The same squares, 200 in all, are shared among 4.",
+  "spr.i24": "What is right? Tap one. Then tap the check mark.",
+  "spr.i24.why": "About a quarter lies below Q1 and about a quarter above Q3.",
+  "spr.i25": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "spr.i25.why": "The distances with signs always add up to 0. That is why they are squared (or their size is taken).",
+  "spr.i26": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "spr.i26.why": "13 is the variance s². s = √13, about 3.6.",
+  "spr.i27": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "spr.i27.why": "All values there are: divide by n = 4.",
+  "spr.i28": "What do you learn from this? Tap one. Then tap the check mark.",
+  "spr.i28.why": "A has two values in the middle, B none. One number cannot show the shape: draw the data."
+ }
+}

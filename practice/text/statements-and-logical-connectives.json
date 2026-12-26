@@ -1,0 +1,193 @@
+{
+ "title": "Statements and logical connectives",
+ "intro": "You are learning what “and”, “or”, “not” and “if … then” mean in mathematics. There “or” includes both.",
+ "errors": {
+  "finds-the-wrong-slip": {
+   "means": "The line follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "claims-too-much": {
+   "means": "A true special case may have been taken for a rule.",
+   "next": "Look for one case in which the facts hold and the claim fails."
+  },
+  "may-be-guessing": {
+   "means": "May be a guess.",
+   "next": "Say in your own words what is asked."
+  },
+  "reads-or-as-one-only": {
+   "means": "The “or” of mathematics lets both be true.",
+   "next": "“either … or, but not both” is said in full when it is meant."
+  },
+  "calls-an-idle-conditional-false": {
+   "means": "The promise covers only the case that P holds.",
+   "next": "Ask: was there a case with P true and Q false?"
+  },
+  "overlooks-the-broken-case": {
+   "means": "This is the one case that breaks it.",
+   "next": "Find the truth value of P first, then of Q."
+  },
+  "is-content-with-one-part": {
+   "means": "“and” needs both.",
+   "next": "Check the second part as well."
+  },
+  "turns-the-arrow-around": {
+   "means": "“only if” and “is necessary” put the condition behind the arrow.",
+   "next": "Say which case is forbidden."
+  },
+  "negates-the-parts-only": {
+   "means": "The opposite of “both” is “not both”.",
+   "next": "List the four cases and mark where the first sentence is false."
+  },
+  "asks-for-a-cause": {
+   "means": "Logic looks only at true and false.",
+   "next": "Work out the value of each part."
+  }
+ },
+ "tasks": {
+  "true-as-a-whole": {
+   "title": "True as a whole?",
+   "about": "This checks that you can work out the truth value of a compound statement."
+  },
+  "from-sentence-to-symbols": {
+   "title": "Sentence to symbols",
+   "about": "This checks that you can move between sentences and symbols and find the wrong step."
+  },
+  "say-exactly-the-opposite": {
+   "title": "Say exactly the opposite",
+   "materials": "paper; a pencil",
+   "setup": "The sentence: {s}",
+   "say": "Mark the two parts P and Q, and the link between them.\nWrite the formula.\nWrite the sentence that is true in exactly the cases in which this one is false; do not begin with “it is not true that”.\nCheck all four cases of P and Q: the two sentences must have opposite values every time.\nCompare. Check afterwards: {a}.",
+   "watch": [
+    {
+     "see": "If you kept the link and put “not” on both parts:",
+     "means": "That is usually too strong or something else.",
+     "next": "Find a case in which both sentences are false, or both are true."
+    },
+    {
+     "see": "If you wrote a new “if … then”:",
+     "means": "The opposite of a conditional is no conditional: it reports the broken case.",
+     "next": "Name the one case in which the promise is broken."
+    },
+    {
+     "see": "If your words differ but all four cases come out opposite:",
+     "means": "That is right; the words are free.",
+     "next": "Write it once more, as short as you can."
+    }
+   ]
+  },
+  "why-an-idle-promise-is-kept": {
+   "title": "An idle promise",
+   "materials": "paper; a pencil",
+   "setup": "Somebody says: “{p} That is nonsense, the first part is not even true. So the whole sentence is false.”",
+   "say": "Name P and Q.\nWrite down the single case that would break the promise.\nDid that case happen?\nWrite three sentences that explain to this person why the whole counts as true.\nAdd the strongest thing to be said for the other side: how does the “if” of daily speech differ?\nSwap the two parts: is the new sentence true as well? (Check afterwards: {b}.)",
+   "watch": [
+    {
+     "see": "If you argue that P causes Q:",
+     "means": "The arrow does not claim a cause.",
+     "next": "Use only the words true, false and case."
+    },
+    {
+     "see": "If you say that the sentence is true because Q is true:",
+     "means": "That is not needed: with a false P it is true for any Q.",
+     "next": "Change Q to something false and look again."
+    },
+    {
+     "see": "If you say the other side has no point at all:",
+     "means": "In daily speech an “if” often promises a link or a reason.",
+     "next": "Give one sentence in which that matters, such as “if I had called, …”."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "val": "Read “or” and “if … then” as in mathematics. Is the whole statement true or false? Tap one. Then tap the check mark.",
+  "val.w1": "Both parts are true.",
+  "val.w2": "The second part is false, and “and” needs both.",
+  "val.w3": "The first part is false, and “and” needs both.",
+  "val.w4": "Both parts are true.",
+  "val.w5": "Neither part is true.",
+  "val.w6": "The second part is false, and “and” needs both.",
+  "val.w7": "Both parts are true, and “or” allows that.",
+  "val.w8": "The first part is true, and one is enough.",
+  "val.w9": "The second part is true, and one is enough.",
+  "val.w10": "Neither part is true.",
+  "val.w11": "Both parts are true, and “or” allows that.",
+  "val.w12": "Neither part is true.",
+  "val.w13": "Neither part is true.",
+  "val.w14": "Both parts are true, so the forbidden case “first true, second false” does not occur.",
+  "val.w15": "The first part is true and the second is false: the one case that breaks a conditional.",
+  "val.w16": "The first part is false. The conditional claims nothing about that case, so it counts as true.",
+  "val.w17": "The first part is false, so the case “first true, second false” does not occur.",
+  "val.w18": "The first part is true and the second is false: the one case that breaks a conditional.",
+  "val.w19": "The first part is false. The conditional claims nothing about that case, so it counts as true.",
+  "val.w20": "The first part is false, so the case “first true, second false” does not occur.",
+  "val.w21": "The first part is true and the second is false: the one case that breaks a conditional.",
+  "val.w22": "Both parts are true, so the forbidden case “first true, second false” does not occur.",
+  "val.w23": "The first part is true and the second is false: the one case that breaks a conditional.",
+  "val.w24": "Both parts are false, so both denials are right.",
+  "val.w25": "The first denial fails.",
+  "val.w26": "The second denial fails.",
+  "val.w27": "Both parts are false, so both denials are right.",
+  "val.w28": "Both parts are true, so both denials fail.",
+  "val.w29": "Both hold, and that is just what is denied.",
+  "val.w30": "The second one fails, so they do not both hold.",
+  "val.w31": "Neither of them holds, so they do not both hold.",
+  "val.w32": "Both hold, and that is just what is denied.",
+  "sym.i1": "Which formula fits? Tap one. Then tap the check mark.",
+  "sym.i1.why": "“But” joins like “and”. The contrast is a matter of tone, not of truth.",
+  "sym.i2": "Which formula fits? Tap one. Then tap the check mark.",
+  "sym.i2.why": "Both must stay away. ¬(P ∧ Q) would still allow one of them.",
+  "sym.i3": "Which formula fits? Tap one. Then tap the check mark.",
+  "sym.i3.why": "One of them may come. Only the case with both is ruled out.",
+  "sym.i4": "Which formula fits? Tap one. Then tap the check mark.",
+  "sym.i4.why": "Forbidden is: entering without a ticket. A ticket alone may not be enough.",
+  "sym.i5": "Which formula fits? Tap one. Then tap the check mark.",
+  "sym.i5.why": "The part after “if” is the condition, wherever it stands in the sentence.",
+  "sym.i6": "Which formula is the usual reading in logic? Tap one. Then tap the check mark.",
+  "sym.i6.why": "If it does not rain, we play: ¬P → Q, the same as P ∨ Q. In daily speech many also hear “if it rains, we do not”.",
+  "sym.i7": "Which formula fits? Tap one. Then tap the check mark.",
+  "sym.i7.why": "Without “even” there is no “divisible by 4”. 6 shows that “even” is not enough.",
+  "sym.i8": "Which formula fits? Tap one. Then tap the check mark.",
+  "sym.i8.why": "Sufficient: as soon as P holds, Q holds.",
+  "sym.i9": "Which formula fits? Tap one. Then tap the check mark.",
+  "sym.i9.why": "At least one, and not both. P ∨ Q alone would allow both.",
+  "sym.i10": "Does Mia fit the sentence, read as in mathematics? Tap one. Then tap the check mark.",
+  "sym.i10.why": "Inclusive “or”: at least one of the two.",
+  "sym.i11": "What do you know about P → Q? Tap one. Then tap the check mark.",
+  "sym.i11.why": "The only way to break it is a true P with a false Q.",
+  "sym.i12": "What do you know about Q? Tap one. Then tap the check mark.",
+  "sym.i12.why": "With P true and Q false the conditional would be false.",
+  "sym.i13": "What do you know about P? Tap one. Then tap the check mark.",
+  "sym.i13.why": "Both true → true and false → true count as true.",
+  "sym.i14": "What do you know about P and Q? Tap one. Then tap the check mark.",
+  "sym.i14.why": "There is only one row in which a conditional is false.",
+  "sym.i15": "What follows? Tap one. Then tap the check mark.",
+  "sym.i15.why": "At least one holds, and it is not P.",
+  "sym.i16": "What follows? Tap one. Then tap the check mark.",
+  "sym.i16.why": "If Q were true as well, P ∧ Q would be true.",
+  "sym.i17": "Which one says exactly this? Tap one. Then tap the check mark.",
+  "sym.i17.why": "One missing part is enough to make an “and” false.",
+  "sym.i18": "Which one says exactly this? Tap one. Then tap the check mark.",
+  "sym.i18.why": "¬(P ∨ Q) is the same as ¬P ∧ ¬Q.",
+  "sym.i19": "Which one says exactly this? Tap one. Then tap the check mark.",
+  "sym.i19.why": "A conditional is broken by one case only: P and not Q.",
+  "sym.i20": "Which one says exactly this? Tap one. Then tap the check mark.",
+  "sym.i20.why": "3 itself is not greater than 3, so it belongs to the denial.",
+  "sym.i21": "Which one says exactly this? Tap one. Then tap the check mark.",
+  "sym.i21.why": "Neither less than 2 nor greater than 8. “x ≥ 2 or x ≤ 8” would be true for every number.",
+  "sym.i22": "What does 9 do to the claim? Tap one. Then tap the check mark.",
+  "sym.i22.why": "A counterexample would be divisible by 6 and not by 3.",
+  "sym.i23": "Why is this true in logic? Tap one. Then tap the check mark.",
+  "sym.i23.why": "The arrow compares truth values. It says nothing about a reason.",
+  "sym.i24": "Why does the arrow P → Q not capture this sentence? Tap one. Then tap the check mark.",
+  "sym.i24.why": "We judge such a sentence by what would have happened. The arrow looks only at what is the case.",
+  "sym.i25": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "sym.i25.why": "With P true and Q false, line 1 would fail.",
+  "sym.i26": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "sym.i26.why": "A trout lives in water. The arrow does not run backward.",
+  "sym.i27": "What is its truth value? Tap one. Then tap the check mark.",
+  "sym.i27.why": "¬P is true, and one true part is enough. The same value as P → Q.",
+  "sym.i28": "What does the sign say, with the “or” of mathematics? Tap one. Then tap the check mark.",
+  "sym.i28.why": "At least one condition holds."
+ }
+}

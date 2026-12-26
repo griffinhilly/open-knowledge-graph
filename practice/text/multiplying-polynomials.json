@@ -1,0 +1,166 @@
+{
+ "title": "Multiplying polynomials",
+ "intro": "You are learning to let each term meet each term, so that no product is left out.",
+ "errors": {
+  "counts-by-adding": {
+   "means": "Each term of one side meets all terms of the other, so you multiply the counts.",
+   "next": "Draw the grid and count its boxes."
+  },
+  "leaves-a-box-empty": {
+   "means": "Each pair of terms gives a product, and one is missing.",
+   "next": "Draw the grid and find the empty box."
+  },
+  "thinks-foil-always-fits": {
+   "means": "With three terms there are six products, not four.",
+   "next": "Count the terms in each pair of parentheses."
+  },
+  "loses-a-power": {
+   "means": "The product x · x² has three factors x.",
+   "next": "Write out each x."
+  },
+  "adds-a-power-too-many": {
+   "means": "A plain number such as 4 brings no x.",
+   "next": "Multiply the number and copy the x."
+  },
+  "keeps-the-old-power": {
+   "means": "The powers of both factors count.",
+   "next": "Write out each x."
+  },
+  "does-not-combine": {
+   "means": "Terms of one kind can be added.",
+   "next": "Look for two terms with the same power."
+  },
+  "subtracts-instead-of-multiplying": {
+   "means": "The dot means times, not take away.",
+   "next": "Try it with −1 · 5."
+  },
+  "claims-too-much": {
+   "means": "Your choice says more than is true.",
+   "next": "Look for one case that breaks it."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim may have sounded right, but it was not tried.",
+   "next": "Put numbers in, or try one case."
+  },
+  "doubts-nothing": {
+   "means": "A line holds a mistake, though the work looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to that answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "one-term-times-two": {
+   "title": "One term times two",
+   "about": "This checks that you can multiply a sum by a term with x. Type it without parentheses, such as 6x² − 6x; ^ types a square."
+  },
+  "two-terms-times-three": {
+   "title": "Two times three",
+   "about": "This checks that you can multiply two terms by three and combine. Type it without parentheses, such as x³ − x² + 2x + 4; x^3 types a cube."
+  },
+  "no-box-left-empty": {
+   "title": "No box left empty",
+   "about": "This checks counting products, grids, powers, areas, tests at 10 and slips."
+  },
+  "the-grid-at-ten": {
+   "title": "The grid at ten",
+   "materials": "squared paper, a pencil",
+   "setup": "The product today: ({p})({q}).",
+   "say": "1. Draw a grid with 2 rows and 3 columns. Write the first factor down the side and the second on top, with signs.\n2. Fill all six boxes. Check: {b}.\n3. Circle boxes of the same kind. Why do they lie on slanted lines here?\n4. Write the result. Check: {r}.\n5. With x = 10 the factors are {u} and {v}. Multiply them by hand, and put 10 into your result. Both give {w}.\n6. Cover one box. How far off is the result at 10?\n7. How many boxes do 3 and 4 terms need, and why is FOIL not enough?",
+   "watch": [
+    {
+     "see": "If one box is empty:",
+     "means": "One pair of terms has not met.",
+     "next": "Say each row aloud: this times that, box by box."
+    },
+    {
+     "see": "If your two results at x = 10 differ:",
+     "means": "The signs in the lower row are a likely cause.",
+     "next": "Work out each box for x = 10 and add."
+    },
+    {
+     "see": "If you combined boxes of different kinds:",
+     "means": "The terms x² and x are two kinds.",
+     "next": "Color each kind."
+    },
+    {
+     "see": "If you have tested only at x = 10:",
+     "means": "One number may fit by chance.",
+     "next": "Try x = 2 as well."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "timespol.i1": "What is the product? Tap one. Then tap the check mark.",
+  "timespol.i1.why": "3 · 2 = 6, and x · x · x is x³.",
+  "timespol.i2": "Multiply out. Tap one. Then tap the check mark.",
+  "timespol.i2.why": "3x meets all three terms.",
+  "timespol.i3": "Multiply out and combine. Tap one. Then tap the check mark.",
+  "timespol.i3.why": "The x² terms give −2 + 3 = 1, and the x terms give 1 − 6 = −5.",
+  "timespol.i4": "How many products are there before you combine? Tap one. Then tap the check mark.",
+  "timespol.i4.why": "Each of the 2 meets each of the 3.",
+  "timespol.i5": "How large is the grid? Tap one. Then tap the check mark.",
+  "timespol.i5.why": "3 rows with 4 boxes each.",
+  "timespol.i6": "Multiply out. Tap one. Then tap the check mark.",
+  "timespol.i6.why": "−2x² times −5 is plus.",
+  "timespol.i7": "What belongs in the empty box? Tap one. Then tap the check mark.",
+  "timespol.i7.why": "Row 4, column 5x: 4 · 5x.",
+  "timespol.i8": "What is the result? Tap one. Then tap the check mark.",
+  "timespol.i8.why": "5x² + 4x² = 9x² and 2x + 20x = 22x.",
+  "timespol.i9": "Which term with the highest power does the product have? Tap one. Then tap the check mark.",
+  "timespol.i9.why": "The two highest terms meet: 2 · 5 and 3 + 2.",
+  "timespol.i10": "What is the highest power in the product? Tap one. Then tap the check mark.",
+  "timespol.i10.why": "The top product is x² · x² = x⁴, in x⁴ + 4x² + 3.",
+  "timespol.i11": "Which plain number stands at the end of the product? Tap one. Then tap the check mark.",
+  "timespol.i11.why": "Only 3 · 1 has no x.",
+  "timespol.i12": "What must the result give? Tap one. Then tap the check mark.",
+  "timespol.i12.why": "The second factor is 1 − 2 + 1 = 0, and 4 · 0 = 0. Indeed 1 + 1 − 5 + 3 = 0.",
+  "timespol.i13": "What ties them together? Tap one. Then tap the check mark.",
+  "timespol.i13.why": "At x = 10, x + 3 is 13 and x² + 2x + 1 is 121. Both ways give 1,573.",
+  "timespol.i14": "What is its volume? Tap one. Then tap the check mark.",
+  "timespol.i14.why": "(x + 2)(x + 5) = x² + 7x + 10, then times x.",
+  "timespol.i15": "What is it? Tap one. Then tap the check mark.",
+  "timespol.i15.why": "2 + 3 = 5 and 2 + 1 = 3.",
+  "timespol.i16": "Multiply out. Tap one. Then tap the check mark.",
+  "timespol.i16.why": "Four products, and none of them are alike.",
+  "timespol.i17": "Which product shows that this is wrong? Tap one. Then tap the check mark.",
+  "timespol.i17.why": "FOIL names four products. Here there are 2 · 3 = 6.",
+  "timespol.i18": "Multiply out. What happens? Tap one. Then tap the check mark.",
+  "timespol.i18.why": "The terms x² and −x² cancel, and so do x and −x.",
+  "timespol.i19": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "timespol.i19.why": "−2 times −3 is plus 6.",
+  "timespol.i20": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "timespol.i20.why": "All three products are right. Nothing is alike, so it is finished.",
+  "timespol.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "timespol.i21.why": "Adding x² and 5x² gives 6x², and x and 5x give 6x. Powers stay when you add.",
+  "timespol.i22": "Which product is not in the result? Tap one. Then tap the check mark.",
+  "timespol.i22.why": "The letters c and d stand in the same parentheses, so they never meet.",
+  "timespol.i23": "What is the product? Tap one. Then tap the check mark.",
+  "timespol.i23.why": "Numbers are multiplied, exponents added.",
+  "timespol.i24": "Which two products make the x-term? Tap one. Then tap the check mark.",
+  "timespol.i24.why": "6x − x = 5x. The other pairs give x³, x² or a number.",
+  "timespol.i25": "How many factors x + 1 are there? Tap one. Then tap the check mark.",
+  "timespol.i25.why": "Multiplied out it is x³ + 3x² + 3x + 1.",
+  "timespol.i26": "What is its area? Tap one. Then tap the check mark.",
+  "timespol.i26.why": "2x meets both parts of the width.",
+  "timespol.i27": "Are the results equal? Tap one. Then tap the check mark.",
+  "timespol.i27.why": "The grid is only turned on its side.",
+  "timespol.i28": "What does the factor −1 do? Tap one. Then tap the check mark.",
+  "timespol.i28.why": "So subtracting a polynomial is multiplying it by −1 and adding.",
+  "timespol.i29": "What is a good way? Tap one. Then tap the check mark.",
+  "timespol.i29.why": "First (x + 2)(x + 3) = x² + 5x + 6. Times x − 1 that is x³ + 4x² + x − 6.",
+  "timespol.i30": "Which polynomial stands on top of the grid? Tap one. Then tap the check mark.",
+  "timespol.i30.why": "Divide each box by 2x."
+ }
+}

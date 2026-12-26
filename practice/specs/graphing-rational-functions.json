@@ -1,0 +1,615 @@
+{
+ "topic": "graphing-rational-functions",
+ "learner": "self",
+ "understand": {
+  "plan": "factor; gaps and holes; zeros; y-intercept; level line; signs in each piece; draw",
+  "pieces": "the number line is cut at the zeros of the top and at the gaps of the bottom",
+  "sign": "a sign can change at a zero and at a vertical asymptote",
+  "even": "a factor that stands twice does not change the sign",
+  "cross": "the graph never crosses a vertical asymptote; whether it meets the level line you find with an equation"
+ },
+ "can": {
+  "work": {
+   "claim": "produce",
+   "does": "factors a quadratic, the first step"
+  },
+  "work2": {
+   "claim": "produce",
+   "does": "finds the vertical or the horizontal asymptote"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "cuts the line into pieces, finds signs and builds the sketch"
+  },
+  "show": {
+   "claim": "explain",
+   "does": "sketches a rational function from five facts and tests the sketch with one point in each piece"
+  }
+ },
+ "errors": {
+  "changes-the-sign-at-a-double-zero": {
+   "looks": "the factor stands twice",
+   "suggests": "a square keeps its sign",
+   "next": "test both sides of it"
+  },
+  "draws-across-the-gap": {
+   "looks": "joins what is separate",
+   "suggests": "there is no point at the gap",
+   "next": "lift the pencil"
+  },
+  "exchanges-the-two-moves": {
+   "looks": "right and up are mixed up",
+   "suggests": "right changes x, up changes y",
+   "next": "where is the new gap?"
+  },
+  "forbids-what-is-allowed": {
+   "looks": "thinks that the level line is a wall",
+   "suggests": "it may be met near the middle",
+   "next": "set the function equal to the height"
+  },
+  "forgets-the-gap-as-a-cut": {
+   "looks": "misses the change at the asymptote or puts it in the wrong place",
+   "suggests": "the bottom changes its sign there",
+   "next": "where is the bottom 0?"
+  },
+  "forgets-the-zeros-as-cuts": {
+   "looks": "thinks that only gaps change the sign",
+   "suggests": "at a simple zero the graph crosses the axis",
+   "next": "where is the top 0?"
+  },
+  "gets-the-sign-of-a-piece-wrong": {
+   "looks": "above and below are exchanged",
+   "suggests": "work out top and bottom apart",
+   "next": "put one number in"
+  },
+  "invents-a-zero": {
+   "looks": "the fraction is 0 only if the top is 0",
+   "suggests": "the top never becomes 0 here",
+   "next": "can the top be 0?"
+  },
+  "leaves-a-zero-in": {
+   "looks": "the top is 0 somewhere",
+   "suggests": "“never 0” needs a top that is never 0",
+   "next": "put 0 in"
+  },
+  "leaves-out-the-gap": {
+   "looks": "the bottom is never 0, or there is none",
+   "suggests": "a gap needs a factor below",
+   "next": "where is the bottom 0?"
+  },
+  "makes-an-asymptote-instead-of-a-hole": {
+   "looks": "the factor stands only below",
+   "suggests": "for a hole it must stand above too",
+   "next": "what cancels?"
+  },
+  "miscounts-the-parts": {
+   "looks": "one part is missing",
+   "suggests": "each gap cuts once more",
+   "next": "draw the dashed lines"
+  },
+  "misreads-a-square-below": {
+   "looks": "one side is turned the wrong way",
+   "suggests": "a square is above 0 on both sides, a plain factor changes",
+   "next": "test both sides"
+  },
+  "misses-the-real-slip": {
+   "looks": "names a step that is right",
+   "suggests": "the end was judged, not each line",
+   "next": "compare each line with the line above it"
+  },
+  "mixes-up-level-and-height": {
+   "looks": "takes the level line, or a wrong one",
+   "suggests": "the level line belongs to very large x",
+   "next": "what is asked: x = 0 or far out?"
+  },
+  "mixes-up-the-two-axes": {
+   "looks": "gives a number from the other axis or the top",
+   "suggests": "y-axis means x = 0",
+   "next": "put 0 in for x"
+  },
+  "mixes-up-top-and-bottom": {
+   "looks": "takes the zero of the wrong part",
+   "suggests": "the top gives zeros",
+   "next": "which part is 0 there?"
+  },
+  "picks-an-example-that-fits": {
+   "looks": "it agrees with the claim",
+   "suggests": "it must break the claim",
+   "next": "is there a zero?"
+  },
+  "puts-a-point-on-the-gap": {
+   "looks": "there is no value at this x",
+   "suggests": "no value, no meeting",
+   "next": "is the bottom 0 there?"
+  },
+  "says-none-too-soon": {
+   "looks": "says there is no answer although there is one",
+   "suggests": "something unusual was taken for impossible",
+   "next": "put a few numbers in and look"
+  },
+  "slips-in-the-arithmetic": {
+   "looks": "the plan is right, one product or sum is off",
+   "suggests": "a step was done too fast in the head",
+   "next": "work the step out on paper again"
+  },
+  "starts-without-a-plan": {
+   "looks": "points alone hide the gaps",
+   "suggests": "the factors tell where to look",
+   "next": "what can you read off?"
+  },
+  "takes-a-hole-for-something-else": {
+   "looks": "the factor canceled",
+   "suggests": "there is no value at this x, and no asymptote",
+   "next": "cancel and look again"
+  },
+  "takes-more-than-the-story-allows": {
+   "looks": "numbers that make no sense",
+   "suggests": "count friends",
+   "next": "can there be −0.5 friends?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "factor-first",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "factor",
+   "items": 8,
+   "params": {
+    "forms": [
+     "trinomial"
+    ]
+   },
+   "about_facts": "typed answer: two factors such as (x−2)(x−4), in any order"
+  },
+  {
+   "id": "two-dashed-lines",
+   "can": "work2",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "polyFact",
+   "items": 8,
+   "params": {
+    "forms": [
+     "vertical",
+     "horizontal"
+    ]
+   },
+   "about_facts": "typed answer: only the number after x = or y =; a fraction as −4/3"
+  },
+  {
+   "id": "signs-in-the-pieces",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "grf",
+    "items": [
+     {
+      "id": "i1",
+      "show": "y = (x − 1)/(x − 4)",
+      "a": "at 1 and at 4",
+      "no": {
+       "only at 4": "forgets-the-zeros-as-cuts",
+       "only at 1": "forgets-the-gap-as-a-cut"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "y = (x − 1)/(x − 4), between 1 and 4",
+      "a": "below it",
+      "no": {
+       "above it": "gets-the-sign-of-a-piece-wrong",
+       "both, it crosses": "forgets-the-zeros-as-cuts"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "y = (x − 1)/(x − 4), right of 4",
+      "a": "above it",
+      "no": {
+       "below it": "gets-the-sign-of-a-piece-wrong",
+       "both, it crosses": "forgets-the-zeros-as-cuts"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "y = 1/(x + 2)²",
+      "a": "Both sides go up.",
+      "no": {
+       "One goes up, one down.": "misreads-a-square-below",
+       "Both sides go down.": "gets-the-sign-of-a-piece-wrong"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "y = 1/(x + 2)",
+      "a": "left down, right up",
+      "no": {
+       "left up, right down": "gets-the-sign-of-a-piece-wrong",
+       "Both sides go up.": "misreads-a-square-below"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "y = −3/(x − 5)",
+      "a": "left up, right down",
+      "no": {
+       "left down, right up": "gets-the-sign-of-a-piece-wrong",
+       "Both sides go down.": "misreads-a-square-below"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "y = (x² − 4)/(x − 1)",
+      "a": "2 and −2",
+      "no": {
+       "only 1": "mixes-up-top-and-bottom",
+       "only 2": "finds-one-answer-only"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "y = (x² − 4)/(x − 2)",
+      "a": "only −2",
+      "no": {
+       "2 and −2": "takes-a-hole-for-something-else",
+       "there are none": "says-none-too-soon"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "y = 6/(x² + 3)",
+      "a": "there are none",
+      "no": {
+       "only 6": "invents-a-zero",
+       "only −3": "mixes-up-top-and-bottom"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "y = (2x + 6)/(x − 3)",
+      "a": "at −2",
+      "no": {
+       "at −3": "mixes-up-the-two-axes",
+       "at 2": "mixes-up-level-and-height"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "y = 5/x",
+      "a": "nowhere",
+      "no": {
+       "at 5": "mixes-up-the-two-axes",
+       "at 0": "mixes-up-level-and-height"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "y = (2x + 1)/(x − 1)",
+      "a": "No, 1 would have to be −2.",
+      "no": {
+       "Yes, at x = 1.": "puts-a-point-on-the-gap",
+       "Yes, at x = 2.": "slips-in-the-arithmetic"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "y = x/(x² − 4)",
+      "a": "Yes, at x = 0.",
+      "no": {
+       "No, that is not allowed.": "forbids-what-is-allowed",
+       "Yes, at x = 2.": "puts-a-point-on-the-gap"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "y = x/(x² − 4)",
+      "a": "4",
+      "no": {
+       "3": "forgets-the-zeros-as-cuts",
+       "2": "forgets-the-zeros-as-cuts"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "y = (x − 3)²/(x + 1)",
+      "a": "only at −1",
+      "no": {
+       "at 3 and at −1": "changes-the-sign-at-a-double-zero",
+       "only at 3": "forgets-the-gap-as-a-cut"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "a graph with two vertical asymptotes",
+      "a": "3",
+      "no": {
+       "2": "miscounts-the-parts",
+       "1": "miscounts-the-parts"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "What do you do first?",
+      "a": "Factor top and bottom.",
+      "no": {
+       "Work out thirty points.": "starts-without-a-plan",
+       "Join the points you have.": "starts-without-a-plan"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You have points on both sides of a vertical asymptote.",
+      "a": "No, the graph is cut there.",
+      "no": {
+       "Yes, with a steep line.": "draws-across-the-gap",
+       "Yes, with a dashed line.": "draws-across-the-gap"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "zero at −1, asymptotes x = 2 and y = 1",
+      "a": "y = (x + 1)/(x − 2)",
+      "no": {
+       "y = (x − 2)/(x + 1)": "mixes-up-top-and-bottom",
+       "y = 1/(x − 2) + 2": "mixes-up-level-and-height"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "asymptotes x = 1 and x = −1, never 0, level y = 0",
+      "a": "y = 1/(x² − 1)",
+      "no": {
+       "y = x/(x² − 1)": "leaves-a-zero-in",
+       "y = 1/(x² + 1)": "leaves-out-the-gap"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "hole at x = 3, otherwise the line y = x − 1",
+      "a": "y = (x − 1)(x − 3)/(x − 3)",
+      "no": {
+       "y = (x − 1)/(x − 3)": "makes-an-asymptote-instead-of-a-hole",
+       "y = (x − 1)(x − 3)": "leaves-out-the-gap"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Eli: “Between two vertical asymptotes the sign is always the same.”",
+      "a": "y = x/(x² − 1)",
+      "no": {
+       "y = 1/(x² − 1)": "picks-an-example-that-fits",
+       "y = 5/(x² − 1)": "picks-an-example-that-fits"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Sara: “y = 3 is the asymptote, so the graph never has the height 3.”",
+      "a": "y = 3 + x/(x² + 1)",
+      "no": {
+       "y = 3 + 1/x": "picks-an-example-that-fits",
+       "y = 3 + 1/(x² + 1)": "picks-an-example-that-fits"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "12 dollars for a gift are shared by x friends and you: 12/(x + 1).",
+      "a": "only x = 0, 1, 2, 3, …",
+      "no": {
+       "the whole graph": "takes-more-than-the-story-allows",
+       "only x between −1 and 0": "takes-more-than-the-story-allows"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Mix 2 liters of juice with x liters of water. The share of juice is 2/(2 + x).",
+      "a": "It falls toward 0.",
+      "no": {
+       "It falls to 0 at x = 2.": "invents-a-zero",
+       "It rises toward 1.": "mixes-up-level-and-height"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: y = (x + 2)/(x − 3)\nLine 2: only cut: x = 3\nLine 3: test 0: it is −2/3, so below 0 left of 3",
+      "a": "Line 2: the zero −2 is a cut too.",
+      "no": {
+       "Line 3: at 0 it is 2/3.": "blames-a-later-line",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: y = (x − 5)/(x² − 25)\nLine 2: = 1/(x + 5)\nLine 3: asymptotes x = 5 and x = −5",
+      "a": "Line 3: at 5 there is a hole.",
+      "no": {
+       "Line 2: it is 1/(x − 5).": "takes-the-wrong-sign",
+       "Nothing is wrong.": "takes-a-hole-for-something-else"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: y = 4x/(x − 2)\nLine 2: level line y = 4\nLine 3: right of 2 it comes from below y = 4",
+      "a": "Line 3: at 10 it is 5, above 4.",
+      "no": {
+       "Line 2: it is y = −2.": "misses-the-real-slip",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "top degree 2, bottom degree 1",
+      "a": "no level line",
+      "no": {
+       "the level line y = 0": "mixes-up-level-and-height",
+       "the level line y = 2": "mixes-up-level-and-height"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "y = 1/x is moved 3 to the right and 2 up.",
+      "a": "x = 3 and y = 2",
+      "no": {
+       "x = −3 and y = 2": "takes-the-wrong-sign",
+       "x = 2 and y = 3": "exchanges-the-two-moves"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "five-facts-one-sketch",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "y = (x + 2)/(x − 1)",
+      "g": "x = 1",
+      "z": "−2",
+      "y": "−2",
+      "l": "y = 1",
+      "t": "−5, −1 and 4",
+      "v": "0.5, −0.5 and 2",
+      "s": "above, below, above"
+     },
+     {
+      "f": "y = (2x − 4)/(x + 1)",
+      "g": "x = −1",
+      "z": "2",
+      "y": "−4",
+      "l": "y = 2",
+      "t": "−3, 1 and 5",
+      "v": "5, −1 and 1",
+      "s": "above, below, above"
+     },
+     {
+      "f": "y = (x − 3)/(x − 1)",
+      "g": "x = 1",
+      "z": "3",
+      "y": "3",
+      "l": "y = 1",
+      "t": "−1, 2 and 5",
+      "v": "2, −1 and 0.5",
+      "s": "above, below, above"
+     },
+     {
+      "f": "y = (3 − x)/(x + 2)",
+      "g": "x = −2",
+      "z": "3",
+      "y": "1.5",
+      "l": "y = −1",
+      "t": "−3, 0.5 and 8",
+      "v": "−6, 1 and −0.5",
+      "s": "below, above, below"
+     }
+    ]
+   },
+   "materials": "paper with squares, a pencil",
+   "setup": "draw axes from −8 to 8; the function is {f}",
+   "ask": "draw the vertical asymptote dashed ({g}) and the level line dashed ({l}) | mark the zero ({z}) and the point on the y-axis ({y}) | cut the x-axis at the zero and at the gap: three pieces | test one number in each piece, {t}: {v} | say for each piece above or below ({s}) | now draw both parts, close to the dashed lines at their ends | does your graph meet the level line? set the function equal to that height and see what happens",
+   "watch": [
+    {
+     "see": "you join the two parts across the dashed line",
+     "means": "there is no value at the gap",
+     "next": "each part ends beside the line, going up or down"
+    },
+    {
+     "see": "a test point lies on the wrong side of your curve",
+     "means": "a zero was not used as a cut",
+     "next": "the sign changes at zeros as well as at gaps"
+    },
+    {
+     "see": "the equation for the level line ends in something false, such as 2 = −1",
+     "means": "then the graph never has that height",
+     "next": "that is the answer, not a mistake"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what the two kinds of asymptotes are": "the page rational-functions-and-asymptotes",
+  "picking the right graph among four": "no generator draws rational functions"
+ },
+ "sources": [
+  "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-6-rational-functions"
+ ],
+ "lines": {
+  "grf.i1": "At which x can the sign change? Tap one. Then tap the check mark.",
+  "grf.i1.why": "At a zero the top changes its sign, at the gap the bottom.",
+  "grf.i2": "Is it above or below the x-axis there? Tap one. Then tap the check mark.",
+  "grf.i2.why": "At 2 it is 1/(−2).",
+  "grf.i3": "Is it above or below the x-axis there? Tap one. Then tap the check mark.",
+  "grf.i3.why": "At 5 it is 4/1 = 4.",
+  "grf.i4": "What happens on the two sides of x = −2? Tap one. Then tap the check mark.",
+  "grf.i4.why": "A square is above 0 on both sides.",
+  "grf.i5": "What happens on the two sides of x = −2? Tap one. Then tap the check mark.",
+  "grf.i5.why": "At −2.1 it is −10, at −1.9 it is 10.",
+  "grf.i6": "What happens on the two sides of x = 5? Tap one. Then tap the check mark.",
+  "grf.i6.why": "At 4 it is 3, at 6 it is −3.",
+  "grf.i7": "What are the zeros? Tap one. Then tap the check mark.",
+  "grf.i7.why": "The top is 0 at 2 and −2, and the bottom is not 0 there.",
+  "grf.i8": "What are the zeros? Tap one. Then tap the check mark.",
+  "grf.i8.why": "At 2 there is a hole. The graph is y = x + 2 without that point.",
+  "grf.i9": "What are the zeros? Tap one. Then tap the check mark.",
+  "grf.i9.why": "The top is always 6, never 0.",
+  "grf.i10": "Where does it cross the y-axis? Tap one. Then tap the check mark.",
+  "grf.i10.why": "6/(−3) = −2. −3 is the zero, and 2 is the level far out.",
+  "grf.i11": "Where does it cross the y-axis? Tap one. Then tap the check mark.",
+  "grf.i11.why": "x = 0 is not allowed. The y-axis itself is the asymptote.",
+  "grf.i12": "Does it meet its level line y = 2? Tap one. Then tap the check mark.",
+  "grf.i12.why": "2x + 1 = 2(x − 1) means 1 = −2, and that is false.",
+  "grf.i13": "Does it meet its level line y = 0? Tap one. Then tap the check mark.",
+  "grf.i13.why": "The top is 0 there and the bottom is −4.",
+  "grf.i14": "Into how many pieces do zeros and gaps cut the x-axis? Tap one. Then tap the check mark.",
+  "grf.i14.why": "Cuts at −2, 0 and 2. The signs are −, +, −, +.",
+  "grf.i15": "At which x can the sign change? Tap one. Then tap the check mark.",
+  "grf.i15.why": "The square is above 0 on both sides of 3. The graph touches the axis there.",
+  "grf.i16": "How many separate parts can it have? Tap one. Then tap the check mark.",
+  "grf.i16.why": "Each gap cuts it once: left, middle, right.",
+  "grf.i17": "Choose the best first step. Tap one. Then tap the check mark.",
+  "grf.i17.why": "The factors show zeros, holes and gaps at once.",
+  "grf.i18": "May you join them? Tap one. Then tap the check mark.",
+  "grf.i18.why": "The dashed line is only a help. No point of the graph lies on it.",
+  "grf.i19": "Which rule fits? Tap one. Then tap the check mark.",
+  "grf.i19.why": "Top 0 at −1, bottom 0 at 2, x/x = 1 far out.",
+  "grf.i20": "Which rule fits? Tap one. Then tap the check mark.",
+  "grf.i20.why": "The bottom is 0 at 1 and −1, and the top is never 0.",
+  "grf.i21": "Which rule fits? Tap one. Then tap the check mark.",
+  "grf.i21.why": "x − 3 cancels, but 3 stays forbidden.",
+  "grf.i22": "Which rule shows that Eli is wrong? Tap one. Then tap the check mark.",
+  "grf.i22.why": "Between −1 and 1 it has the zero 0: above the axis at −0.5, below it at 0.5.",
+  "grf.i23": "Which rule shows that Sara is wrong? Tap one. Then tap the check mark.",
+  "grf.i23.why": "At x = 0 it is 3. In the other two something is always added that is not 0.",
+  "grf.i24": "Which part of the graph belongs to the story? Tap one. Then tap the check mark.",
+  "grf.i24.why": "The number of friends is a whole number, 0 or more.",
+  "grf.i25": "What does the graph do as x grows? Tap one. Then tap the check mark.",
+  "grf.i25.why": "At x = 0 it is 1, at 2 it is 1/2, at 18 it is 1/10.",
+  "grf.i26": "What went wrong? Tap one. Then tap the check mark.",
+  "grf.i26.why": "At −3 it is −1/(−6), above 0.",
+  "grf.i27": "What went wrong? Tap one. Then tap the check mark.",
+  "grf.i27.why": "x − 5 is gone. The hole has the height 1/10.",
+  "grf.i28": "What went wrong? Tap one. Then tap the check mark.",
+  "grf.i28.why": "40/8 = 5. One test point shows on which side the graph lies.",
+  "grf.i29": "What does the graph have far out? Tap one. Then tap the check mark.",
+  "grf.i29.why": "It grows or falls without end, like the quotient of the division.",
+  "grf.i30": "Which lines are its asymptotes? Tap one. Then tap the check mark.",
+  "grf.i30.why": "y = 1/(x − 3) + 2. The lines move along with the graph."
+ }
+}

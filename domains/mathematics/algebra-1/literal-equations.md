@@ -24,61 +24,85 @@ status: validated
 # Literal Equations
 
 ## Core Idea
-A literal equation is an equation with two or more variables, and the task is to solve for one variable in terms of the others. For example, solving A = (1/2)bh for h gives h = 2A/b. The same inverse-operation rules apply — you are "undoing" operations to isolate the target variable — but instead of getting a number, you get an expression. This skill is essential for rearranging formulas in science (d = rt solved for t gives t = d/r), converting between forms of linear equations, and deriving the quadratic formula.
+A formula ties several letters together. To solve it for one letter means to get that letter alone on one side. Treat the other letters like numbers, and undo the steps on both sides. So d = r · t becomes t = d / r, if r is not 0. The answer is an expression, and you can put numbers in whenever you need them.
 
 ## How It's Best Learned
-Start with familiar formulas (area, perimeter, distance = rate × time) and solve for different variables. Emphasize that the process is identical to solving a regular equation — the presence of other letters does not change the rules. Practice with formulas involving fractions, squares, and square roots. Include the conversion between slope-intercept and standard form as an applied example.
+1. Solve 3x + 6 = 21 and write each step.
+2. Solve ax + b = c with the same steps. You get x = (c − b) / a, if a is not 0.
+3. Take A = (1/2) · b · h and get h alone: h = 2A / b.
+4. Test it. With b = 6 and h = 4 you get A = 12, and 2 × 12 / 6 is 4 again.
+5. Try one with parentheses, y = 3(x − k). First divide, then add.
+6. Try one where the letter stands twice: ax + bx = c. Take x out to get x(a + b) = c.
+
+If you get stuck, write a small number above each letter except the one you want. Do the steps, then put the letters back.
 
 ## Common Misconceptions
-- Freezing when there is no numerical answer — students expect a number and feel lost when the result is an expression.
-- Dividing by a variable expression without considering whether it could be zero.
-- Incorrectly distributing or factoring when the target variable appears in multiple terms.
+- “There are no numbers, so I cannot solve it.” The answer is an expression, such as t = d / r.
+- “w = P / 2 − 2l.” The whole side must be divided, so the 2l is halved too.
+- You cannot always divide by a. You can do it only if a is not 0.
+- “x = (c − bx) / a is solved.” The x still stands on both sides, so gather it first.
 
 ## Questions
 
 ```yaml
-- question: "The area of a triangle is given by A = (1/2)bh. Solving for b gives:"
+- question: "The area of a triangle is A = (1/2) · b · h. What is b?"
   type: multiple-choice
   options:
     - "b = 2A − h"
-    - "b = 2Ah"
-    - "b = 2A/h"
-    - "b = A/(2h)"
+    - "b = 2A · h"
+    - "b = 2A / h"
+    - "b = A / (2h)"
   answer: 2
-  explanation: "To isolate b, first undo the multiplication by 1/2 by multiplying both sides by 2: 2A = bh. Then divide both sides by h: b = 2A/h. The process is identical to solving a numeric equation — apply inverse operations in sequence to peel away everything that isn't the target variable. Option A is wrong because subtraction is never a step here; options B and D result from applying the operations in the wrong order or direction."
+  explanation: "Double both sides to get 2A = b · h, then divide by h. Test it with b = 6, h = 4 and A = 12: 24 / 4 = 6."
 
-- question: "A student is asked to solve d = rt for t and responds, 'I can't — there are no numbers to work with.' What misunderstanding does this reveal?"
+- question: "Somebody says about d = r · t: “I cannot solve it for t, there are no numbers.” What would help them?"
   type: multiple-choice
   options:
-    - "The student is correct: without numbers you cannot isolate a variable"
-    - "The student needs to choose specific values for d and r before solving"
-    - "The student expects a numerical answer, but the goal of a literal equation is an expression showing how t relates to d and r in general"
-    - "The student is applying the wrong formula and needs to use a different equation"
-  answer: 2
-  explanation: "The key insight about literal equations is that the answer is an expression, not a number — and that is more powerful, not less. Solving d = rt for t gives t = d/r, which is true for every possible trip at every possible speed. The student's confusion comes from expecting the same type of answer as numeric equations. The letters r and d are simply constants whose values happen to be unknown; the inverse-operation rules are identical."
+    - "You always need a second equation with numbers."
+    - "The answer may be an expression, t = d / r."
+    - "Pick values for d and r before you begin."
+    - "Only formulas with a plus sign can be turned."
+  answer: 1
+  explanation: "The steps are the same as with numbers. The result holds for each trip in which r is not 0."
 
-- question: "When solving a literal equation, you must treat every letter in the equation as a variable and cannot isolate just one of them."
-  type: true-false
-  answer: false
-  explanation: "The entire point of solving a literal equation is to isolate one specific target variable while treating all other letters as constants. Just as in a numeric equation where you isolate x while treating the numbers as fixed, in a literal equation you isolate the target variable (say, h) while treating everything else (A, b) as if they were known constants. The rules of algebra do not change — only the form of the answer changes from a number to an expression."
-
-- question: "The process of isolating a variable in a literal equation uses the same inverse-operation rules as solving a numeric equation like 3x + 6 = 15."
+- question: "To solve a formula for one letter, you treat all the other letters like numbers."
   type: true-false
   answer: true
-  explanation: "This is the central insight of literal equations. The inverse operations — adding/subtracting to undo addition/subtraction, multiplying/dividing to undo multiplication/division — are identical regardless of whether the other quantities in the equation are specific numbers or letters standing in for numbers. A letter is just an unknown constant. The algebraic rules do not care whether the constant is '6' or 'b'; the procedure is the same."
+  explanation: "They stand for numbers, only you do not know yet for which. So the usual steps work."
 
-- question: "What do you do differently when the target variable appears in two or more separate terms of a literal equation, and why does this require a technique beyond basic inverse operations?"
+- question: "P = 2l + 2w gives w = P / 2 − 2l."
+  type: true-false
+  answer: false
+  explanation: "The whole side is halved, so 2l becomes l: w = P / 2 − l. With P = 24 and l = 7 that is 5, and 2 × 7 + 2 × 5 = 24."
+
+- question: "In ax + b = cx + d the letter x stands on both sides. How do you solve for x, and what must be true of a and c?"
   type: short-answer
-  answer: "When the target variable appears in multiple terms (e.g., ax + b = cx + d, solved for x), you must first collect all instances of the variable on one side of the equation (ax − cx = d − b), then factor out the variable (x(a − c) = d − b), and finally divide by the coefficient (x = (d − b)/(a − c)). Basic inverse operations work when the variable appears only once — you simply undo operations one step at a time. But when it appears multiple times, you cannot isolate it without first combining those occurrences into a single term through factoring, which is the only genuinely new technique in literal equations beyond what you already know from numeric equations."
-  explanation: "The factoring step is the key additional maneuver. Students who attempt to solve by inverse operations alone when the variable appears twice will get stuck. Recognizing when to collect and factor is the skill that unlocks this class of problem."
+  answer: "Gather to get ax − cx = d − b. Take x out: x(a − c) = d − b. Divide: x = (d − b) / (a − c). The numbers a and c must not be equal."
+  explanation: "If a = c, you would divide by 0. The x-terms cancel, and there is either no solution or each number is one."
 ```
 
 ## Explainer
 
-You already know how to solve equations like 3x + 12 = 27 by applying inverse operations in sequence: subtract 12, then divide by 3. A literal equation uses the exact same technique — the only difference is that instead of specific numbers, some of those numbers have been replaced by letters. The letter standing in for a number is still just a number; it is fixed for the purpose of the problem. You isolate the target variable by undoing whatever operations surround it, treating every other letter as if it were a constant you happen not to know.
+A formula is an equation with several letters. One you may know is d = r · t: distance equals speed times time.
 
-Take the distance formula d = rt (distance equals rate times time). If you want to solve for t, ask yourself: what is being done to t? It is being multiplied by r. To undo multiplication, divide both sides by r: t = d/r. That is the entire procedure. Notice that d/r is not a number you can simplify further — and that is fine. The answer is an expression, not a value, because the answer tells you how t relates to d and r in general, not for one specific trip. This is actually more powerful than a numerical answer: it works for every possible trip at once.
+Sometimes you want a different letter alone. You use the same steps as with numbers. To solve 3x + 12 = 27, you take 12 away and divide by 3. To solve ax + b = c, you take b away and divide by a.
 
-Now try a slightly more involved formula: A = (1/2)bh, solved for h. First, undo the multiplication by 1/2 by multiplying both sides by 2: 2A = bh. Then divide both sides by b: h = 2A/b. Same process — just two steps instead of one. The formula for slope-intercept form, y = mx + b, solved for x follows the same logic: subtract b from both sides to get y - b = mx, then divide by m to get x = (y - b)/m. You are rearranging a known relationship so that a different variable sits alone on one side.
+Here is a full example. The perimeter of a rectangle is P = 2l + 2w. Solve for w.
 
-The real payoff comes when the target variable appears more than once. In that case you must collect all instances of it first. For example, to solve ax + b = cx + d for x: move all x-terms to one side (ax - cx = d - b), factor out x (x(a - c) = d - b), then divide (x = (d - b)/(a - c)). This factoring step is the only genuinely new maneuver in literal equations. You have done it with numbers — it is the same move, just with letters. Every formula in physics, geometry, and chemistry is a literal equation waiting to be rearranged, and the skill you practice here is the one that lets you use those formulas flexibly.
+Take 2l away from both sides:
+P − 2l = 2w
+
+Divide the whole side by 2:
+w = (P − 2l) / 2
+
+Check with numbers. With l = 7 and w = 5, the perimeter is 24. Put P = 24 and l = 7 back in: (24 − 14) / 2 = 5. It matches.
+
+The area of a triangle works the same way. In A = (1/2) · b · h, double both sides and divide by b to get h = 2A / b. With b = 6 and A = 12 the height is 4.
+
+Watch for one slip. Writing P / 2 − 2l divides only one part. For the same rectangle it gives −2, and no side is that long.
+
+Sometimes the letter stands twice, as in ax + b = cx + d. Gather the x-terms and take x out: x(a − c) = d − b. Then divide by a − c, which must not be 0.
+
+This is a general rule. Before you divide by a letter, say that it is not 0.
+
+Why do all this? One turned formula answers the same question for every rectangle. You only put in new numbers. Later in this course, the quadratic formula is made in the same way.

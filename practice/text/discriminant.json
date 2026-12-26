@@ -1,0 +1,182 @@
+{
+ "title": "The discriminant",
+ "intro": "You are learning how one number, b² − 4ac, tells how many solutions an equation has before you solve it.",
+ "errors": {
+  "thinks-d-is-the-solution": {
+   "means": "The discriminant only tells how many solutions there are, not what they are.",
+   "next": "Put it into the whole formula."
+  },
+  "mixes-up-zero-and-none": {
+   "means": "The root of 0 is 0, so D = 0 leaves one solution.",
+   "next": "Solve x² − 2x + 1 = 0 and count."
+  },
+  "reads-before-it-is-zero": {
+   "means": "The numbers a, b and c are read from an equation that ends in “= 0”.",
+   "next": "Bring all terms to one side first."
+  },
+  "mixes-up-value-and-number": {
+   "means": "The size of D is not the number of solutions.",
+   "next": "Ask only whether D is above, at or below 0."
+  },
+  "drops-the-last-product": {
+   "means": "The part 4ac was left out, and b² is only the start.",
+   "next": "Write b² − 4 · a · c with all the numbers."
+  },
+  "mixes-up-above-the-axis-and-above-zero": {
+   "means": "D above 0 means the curve crosses the axis, not that it stays above.",
+   "next": "Draw y = x² + 1 and work out D."
+  },
+  "thinks-every-root-stays": {
+   "means": "The root of a square number comes out whole, as √49 = 7.",
+   "next": "Ask whether D is a square number."
+  },
+  "thinks-every-root-comes-out": {
+   "means": "Not each root comes out whole, and √5 does not.",
+   "next": "Ask which values of D are square numbers."
+  },
+  "turns-the-comparison-around": {
+   "means": "A larger c makes D smaller.",
+   "next": "Try c = 10 and work D out."
+  },
+  "takes-a-missing-term-for-d": {
+   "means": "A missing term has the number 0, and D is still b² − 4ac.",
+   "next": "Write the 0 in and work D out."
+  },
+  "divides-by-x-and-loses-zero": {
+   "means": "Dividing by x loses the solution 0, since x may be 0.",
+   "next": "Take x out as a factor instead."
+  },
+  "forgets-the-two-below": {
+   "means": "The bottom of the formula is 2a, not a.",
+   "next": "Write 2 · a with its number."
+  },
+  "thinks-d-cannot-be-negative": {
+   "means": "The part 4ac can be larger than b², so D can be negative.",
+   "next": "Work D out for x² + 1 = 0."
+  },
+  "claims-too-much": {
+   "means": "Your choice holds for some cases, but not for all of them.",
+   "next": "Look for one case that breaks it."
+  },
+  "doubts-nothing": {
+   "means": "A line holds a mistake, though the work looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to that answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "how-many-solutions": {
+   "title": "How many solutions?",
+   "about": "This checks that you can count solutions without solving. Type only 0, 1 or 2."
+  },
+  "work-out-the-discriminant": {
+   "title": "Work out D",
+   "about": "This checks that you can work out b² − 4ac with the right signs. Type one number, with a minus if it is below zero."
+  },
+  "what-does-it-tell": {
+   "title": "What does D tell?",
+   "about": "This checks what D says about solutions, graphs and stories, and finds slips."
+  },
+  "lift-the-curve": {
+   "title": "Lift the curve",
+   "materials": "squared paper, a pencil, three colors",
+   "setup": "The three curves are y = {q} + c with c = {c}.",
+   "say": "1. Make a table for x = {t} with the smallest c. Check: {v}. For the other two, add 1 each time.\n2. Draw the three curves in one picture, each in its own color.\n3. How often does each meet the x-axis?\n4. Work out D for each and write it beside its curve. Check: {d}.\n5. For which c does the curve just touch, and at which x? Check: {h}.\n6. Say what happens to the two solutions while c grows.\n7. Find a c with D = {k}. Where does that curve cross? Check: {r}.\n8. Write the three cases in your own words, without the letter D.",
+   "watch": [
+    {
+     "see": "If the three curves differ in width:",
+     "means": "Only the height changes, and the shape stays.",
+     "next": "Compare the steps from the vertex, the lowest point."
+    },
+    {
+     "see": "If D came out the same for all three:",
+     "means": "The number c stands in 4ac too.",
+     "next": "Write c with its number."
+    },
+    {
+     "see": "If you wrote “no solution” beside the touching curve:",
+     "means": "It meets the axis once.",
+     "next": "Put the x of the vertex into the equation."
+    },
+    {
+     "see": "If the curve does not touch although D = 0:",
+     "means": "A height in the table is wrong.",
+     "next": "Work out the height at the vertex again."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "discr.i1": "How many real solutions are there? Tap one. Then tap the check mark.",
+  "discr.i1.why": "−b + 0 and −b − 0 are the same.",
+  "discr.i2": "What does this say about the equation? Tap one. Then tap the check mark.",
+  "discr.i2.why": "No real number has the square −7.",
+  "discr.i3": "What does this say about the equation? Tap one. Then tap the check mark.",
+  "discr.i3.why": "Above 0: once plus the root, once minus the root.",
+  "discr.i4": "What is D? Tap one. Then tap the check mark.",
+  "discr.i4.why": "Here b² is 36 and 4ac is 36, so they cancel.",
+  "discr.i5": "What is D? Tap one. Then tap the check mark.",
+  "discr.i5.why": "You get 9 − 4 · 2 · 4 = 9 − 32.",
+  "discr.i6": "What is D? Tap one. Then tap the check mark.",
+  "discr.i6.why": "First write x² + 4x + 4 = 0, so D = 16 − 16.",
+  "discr.i7": "What is its D? Tap one. Then tap the check mark.",
+  "discr.i7.why": "It never meets the axis, so y = 0 has no real solution.",
+  "discr.i8": "What is its D? Tap one. Then tap the check mark.",
+  "discr.i8.why": "One meeting, one solution.",
+  "discr.i9": "What do you know beyond “two solutions”? Tap one. Then tap the check mark.",
+  "discr.i9.why": "√49 = 7 comes out whole, so nothing with a root is left. Then it can be factored.",
+  "discr.i10": "Can it be factored with whole numbers? Tap one. Then tap the check mark.",
+  "discr.i10.why": "It has two solutions, but they keep √5.",
+  "discr.i11": "What does this tell you? Tap one. Then tap the check mark.",
+  "discr.i11.why": "No real time fits. Its highest point is 21 meters, after 2 seconds.",
+  "discr.i12": "For which height is D = 0? Tap one. Then tap the check mark.",
+  "discr.i12.why": "Only the highest point is reached just once: 4t² − 16t + 16 = 0.",
+  "discr.i13": "What is c? Tap one. Then tap the check mark.",
+  "discr.i13.why": "You need 36 − 4c = 0, and then the equation is (x + 3)² = 0.",
+  "discr.i14": "For which c is there no real solution? Tap one. Then tap the check mark.",
+  "discr.i14.why": "36 − 4c is below 0 then. A larger c lifts the curve off the axis.",
+  "discr.i15": "What do you know about D? Tap one. Then tap the check mark.",
+  "discr.i15.why": "−4ac is positive then, and b² is not negative.",
+  "discr.i16": "Why does D alone tell the number of solutions? Tap one. Then tap the check mark.",
+  "discr.i16.why": "If √D is 0, both ways end in the same number; if it does not exist, there is none.",
+  "discr.i17": "Which part of D is right? Tap one. Then tap the check mark.",
+  "discr.i17.why": "The whole number with its sign is squared.",
+  "discr.i18": "What is D? Tap one. Then tap the check mark.",
+  "discr.i18.why": "With b = 0 you get D = 0 − 4 · 3 · (−12). The solutions are 2 and −2.",
+  "discr.i19": "How many real solutions are there? Tap one. Then tap the check mark.",
+  "discr.i19.why": "With c = 0 you get D = b². The solutions are 0 and 2.",
+  "discr.i20": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "discr.i20.why": "Since c = −4, D = 9 + 16 = 25. The solutions are 4 and −1.",
+  "discr.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "discr.i21.why": "D = 0 means one solution: −1.",
+  "discr.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "discr.i22.why": "(−4)² = 16 and 4 · 2 · 3 = 24.",
+  "discr.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "discr.i23.why": "With 0 on one side c is −2: D = 1 + 24 = 25. The solutions are 2/3 and −1.",
+  "discr.i24": "What is its solution? Tap one. Then tap the check mark.",
+  "discr.i24.why": "The formula leaves −b / (2a) = 12/18.",
+  "discr.i25": "What does this mean? Tap one. Then tap the check mark.",
+  "discr.i25.why": "The equation is x² − 10x + 30 = 0. With 20 m you get at most 25 m².",
+  "discr.i26": "For which b is there just one solution? Tap one. Then tap the check mark.",
+  "discr.i26.why": "You need D = 0, so b² = 16.",
+  "discr.i27": "Which one has more solutions? Tap one. Then tap the check mark.",
+  "discr.i27.why": "Above 0 is above 0. With the same a the solutions only lie further apart.",
+  "discr.i28": "How often do they meet? Tap one. Then tap the check mark.",
+  "discr.i28.why": "The line touches the curve at (1, 1).",
+  "discr.i29": "What do you say? Tap one. Then tap the check mark.",
+  "discr.i29.why": "Check the signs once more. If they are right, there is no real solution.",
+  "discr.i30": "What happens to D = 5? Tap one. Then tap the check mark.",
+  "discr.i30.why": "36 − 16 = 20. The solutions stay the same."
+ }
+}

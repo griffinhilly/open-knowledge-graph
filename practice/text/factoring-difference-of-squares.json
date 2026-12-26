@@ -1,0 +1,190 @@
+{
+ "title": "Difference of squares",
+ "intro": "You are learning when two terms with a minus between them split into a sum times a difference.",
+ "errors": {
+  "uses-it-for-a-sum": {
+   "means": "With a plus sign the middle terms do not cancel as this pattern needs.",
+   "next": "Multiply your parentheses out."
+  },
+  "gives-both-the-same-sign": {
+   "means": "With the same sign in both parentheses, a middle term is left.",
+   "next": "Multiply out and look for the x-term."
+  },
+  "forgets-to-take-the-root": {
+   "means": "You kept the square where its root belongs.",
+   "next": "Ask which number times itself gives it."
+  },
+  "sees-squares-everywhere": {
+   "means": "The squares start 1, 4, 9, 16, 25, 36, 49, 64, 81, 100.",
+   "next": "Look for a whole number times itself."
+  },
+  "misses-the-common-factor": {
+   "means": "All the terms share a factor, so take it out first.",
+   "next": "Divide both terms by the same number."
+  },
+  "thinks-the-middle-is-missing": {
+   "means": "This pattern needs no x-term, because the middle cancels.",
+   "next": "Multiply (x + 7)(x − 7) out."
+  },
+  "takes-out-a-factor-that-is-not-shared": {
+   "means": "A common factor has to divide each term.",
+   "next": "Divide each term by it."
+  },
+  "places-the-point-wrongly": {
+   "means": "The decimal point went to the wrong place, since 0.05 · 0.05 is 0.0025.",
+   "next": "Think of 0.5 as one half."
+  },
+  "takes-the-whole-width": {
+   "means": "Both numbers are 1 away from 100, not 2.",
+   "next": "Write 101 = 100 + 1 and 99 = 100 − 1."
+  },
+  "thinks-the-middle-always-cancels": {
+   "means": "The middle goes only because 8x and −8x are opposites.",
+   "next": "Add the two middle products."
+  },
+  "subtracts-before-squaring": {
+   "means": "You subtracted first and squared then, which gives another number.",
+   "next": "Work out both squares on their own."
+  },
+  "halves-instead-of-the-root": {
+   "means": "You took half, but 8 · 8 is 64, not 16.",
+   "next": "Ask which number times itself gives 16."
+  },
+  "takes-the-wrong-neighbor": {
+   "means": "The two factors are one more and one less than n.",
+   "next": "Test with 8, which gives 9 · 7."
+  },
+  "sees-primes-too-soon": {
+   "means": "Numbers such as 15 and 35 are products, not primes.",
+   "next": "Look for a number that divides it."
+  },
+  "drops-a-part": {
+   "means": "All that stands in the parentheses is squared.",
+   "next": "Cover the ² and read what is under it."
+  },
+  "miscalculates-the-check": {
+   "means": "The check holds a slip, since 8 − 8 is 0 and 8 + 8 is 16.",
+   "next": "Work out both parentheses once more."
+  },
+  "claims-too-much": {
+   "means": "Your choice holds for some cases, but not for all of them.",
+   "next": "Look for one case that breaks it."
+  },
+  "doubts-nothing": {
+   "means": "A line holds a mistake, though the work looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to that answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "two-squares-and-a-minus": {
+   "title": "Two squares, one minus",
+   "about": "This checks that you can factor a difference of squares. Type two pairs of parentheses, such as (x + 5)(x − 5), in any order."
+  },
+  "sum-times-difference": {
+   "title": "Sum times difference",
+   "about": "This checks that you can multiply a sum by a difference. Type it without parentheses, such as x² − 25; ^ types a square."
+  },
+  "is-it-a-difference-of-squares": {
+   "title": "Does the pattern fit?",
+   "about": "This checks whether the pattern fits, finding both roots, quick sums and slips."
+  },
+  "cut-the-corner": {
+   "title": "Cut the corner",
+   "materials": "squared paper, scissors, a pencil, a ruler",
+   "setup": "Draw a square with {a} boxes on each side. Mark a square of {b} × {b} boxes in one corner.",
+   "say": "1. How many boxes has the large square, and the small one? Check: {q}.\n2. Cut the small corner off. How many boxes are left? Check: {l}.\n3. Cut the rest along one line into two rectangles. Lay them into one long rectangle. How long and wide is it? Check: {r}.\n4. Call the large side a and the small one b. What did you cut, and what did you lay?\n5. Which length is the sum, and which the difference?\n6. Somebody says ({a} − {b})² is the same. How many boxes is that? Check: {f}.",
+   "watch": [
+    {
+     "see": "If the two pieces do not fit together:",
+     "means": "One of them must be turned.",
+     "next": "Lay the sides that are {d} long against each other."
+    },
+    {
+     "see": "If your long rectangle is only {a} long:",
+     "means": "The second piece adds {b} to the length.",
+     "next": "Measure along the whole edge."
+    },
+    {
+     "see": "If some boxes are missing:",
+     "means": "The corner was cut along the wrong line.",
+     "next": "Count the edge boxes beside the cut, and there should be {d}."
+    },
+    {
+     "see": "If the two numbers of boxes seem equal to you:",
+     "means": "The rest of the area is not a small square.",
+     "next": "Compare {l} with {f}."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "dsq.i1": "Factor it. Tap one. Then tap the check mark.",
+  "dsq.i1.why": "Since 9 · 9 = 81, the terms −9x and 9x cancel.",
+  "dsq.i2": "Factor it. Tap one. Then tap the check mark.",
+  "dsq.i2.why": "The two squares are (5x)² and 2².",
+  "dsq.i3": "Can the pattern be used? Tap one. Then tap the check mark.",
+  "dsq.i3.why": "The product (x + 4)(x + 4) has 8x in it, and (x + 4)(x − 4) ends with −16.",
+  "dsq.i4": "Can it be factored? Tap one. Then tap the check mark.",
+  "dsq.i4.why": "The pattern does not fit, but both terms share 4.",
+  "dsq.i5": "Why does it not split with whole numbers? Tap one. Then tap the check mark.",
+  "dsq.i5.why": "No whole number times itself gives 50.",
+  "dsq.i6": "What is the first step? Tap one. Then tap the check mark.",
+  "dsq.i6.why": "Taking out 2 gives 2(x² − 25) = 2(x + 5)(x − 5).",
+  "dsq.i7": "How far can it be factored with whole numbers? Tap one. Then tap the check mark.",
+  "dsq.i7.why": "The part x² − 9 splits again, but x² + 9 does not.",
+  "dsq.i8": "Factor it. Tap one. Then tap the check mark.",
+  "dsq.i8.why": "The first term is 49, so 7 stands first in both.",
+  "dsq.i9": "Are they equal? Tap one. Then tap the check mark.",
+  "dsq.i9.why": "Test x = 5: 16 and 4.",
+  "dsq.i10": "What is the other one? Tap one. Then tap the check mark.",
+  "dsq.i10.why": "−12 · 12 = −144.",
+  "dsq.i11": "Which way is right? Tap one. Then tap the check mark.",
+  "dsq.i11.why": "101 = 100 + 1 and 99 = 100 − 1.",
+  "dsq.i12": "What is a quick way? Tap one. Then tap the check mark.",
+  "dsq.i12.why": "(17 + 13)(17 − 13) = 120. And 289 − 169 = 120.",
+  "dsq.i13": "What is left of its area? Tap one. Then tap the check mark.",
+  "dsq.i13.why": "The area is a² − b².",
+  "dsq.i14": "Is this a difference of squares? Tap one. Then tap the check mark.",
+  "dsq.i14.why": "Since (x³)² = x⁶, it is (x³ + 5)(x³ − 5).",
+  "dsq.i15": "Is this a difference of two squares with whole powers? Tap one. Then tap the check mark.",
+  "dsq.i15.why": "Both terms must be squares. A square such as (x²)² = x⁴ has an even exponent, and 3 is odd.",
+  "dsq.i16": "Which two terms stand in the parentheses? Tap one. Then tap the check mark.",
+  "dsq.i16.why": "It factors as (4x + 3y)(4x − 3y).",
+  "dsq.i17": "What is it in another order? Tap one. Then tap the check mark.",
+  "dsq.i17.why": "So it is (6 + x)(6 − x).",
+  "dsq.i18": "Why is there no x-term? Tap one. Then tap the check mark.",
+  "dsq.i18.why": "The outer and the inner product are opposites.",
+  "dsq.i19": "Factor it. Tap one. Then tap the check mark.",
+  "dsq.i19.why": "1 is a square: 1 · 1.",
+  "dsq.i20": "Factor it as far as you can. Tap one. Then tap the check mark.",
+  "dsq.i20.why": "First take out 3: 3(x² − 4). Then the pattern fits.",
+  "dsq.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "dsq.i21.why": "One sum and one difference: (3x + 4)(3x − 4).",
+  "dsq.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "dsq.i22.why": "First the common factor, then the pattern.",
+  "dsq.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "dsq.i23.why": "16 · 4 = 64, and 100 − 36 = 64.",
+  "dsq.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "dsq.i24.why": "(x + 7)(x + 7) is x² + 14x + 49.",
+  "dsq.i25": "What is the difference of their squares? Tap one. Then tap the check mark.",
+  "dsq.i25.why": "Sum times difference. The numbers are 13 and 7: 169 − 49.",
+  "dsq.i26": "What is n² − 1 for n = 12? Tap one. Then tap the check mark.",
+  "dsq.i26.why": "The factors (n + 1)(n − 1) are the neighbors of 12, so it is 143.",
+  "dsq.i27": "What do you say? Tap one. Then tap the check mark.",
+  "dsq.i27.why": "It is (n + 1)(n − 1), and both factors are above 1.",
+  "dsq.i28": "Can it be factored? Tap one. Then tap the check mark.",
+  "dsq.i28.why": "0.5 · 0.5 = 0.25.",
+  "dsq.i29": "What are the two “roots” here? Tap one. Then tap the check mark.",
+  "dsq.i29.why": "So it is (x + 3 + 4)(x + 3 − 4) = (x + 7)(x − 1).",
+  "dsq.i30": "Which x gives a quick check? Tap one. Then tap the check mark.",
+  "dsq.i30.why": "At 8 it is 16 · 0, at 1 it is 9 · (−7)."
+ }
+}

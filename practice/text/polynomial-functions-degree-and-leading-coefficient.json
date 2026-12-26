@@ -1,0 +1,161 @@
+{
+ "title": "Degree and leading coefficient",
+ "intro": "You are learning to name a polynomial’s degree and leading coefficient, and what they limit.",
+ "errors": {
+  "adds-the-numbers": {
+   "means": "You added numbers that are multiplied, or counted them in.",
+   "next": "Write only the greatest term of each factor and multiply."
+  },
+  "adds-up-the-exponents": {
+   "means": "You added exponents, or took any one of them. Only the greatest counts.",
+   "next": "List the exponents and compare."
+  },
+  "does-not-combine-first": {
+   "means": "You left terms that join or cancel.",
+   "next": "Collect the terms with the same power first."
+  },
+  "forbids-too-much": {
+   "means": "You banned fractions or roots in front. Only the exponents are limited.",
+   "next": "Look at the exponents alone."
+  },
+  "goes-by-the-largest-number": {
+   "means": "You took the number that stands out. The exponent decides.",
+   "next": "Underline the greatest exponent."
+  },
+  "goes-by-the-look": {
+   "means": "The terms only look right. The exponents of x must be 0, 1, 2 and so on.",
+   "next": "Write each term as a power of x."
+  },
+  "looks-at-one-factor-only": {
+   "means": "You looked at one factor. Every factor brings its greatest term.",
+   "next": "Multiply the greatest terms of all factors."
+  },
+  "misreads-x-and-plain-numbers": {
+   "means": "The letter x is x¹, and a plain number goes with x⁰.",
+   "next": "Write the exponent in."
+  },
+  "misses-the-one-less": {
+   "means": "You mixed up crossings and turns. Between n crossings lie at least n − 1 turns.",
+   "next": "Draw a wave through the crossings."
+  },
+  "misses-the-real-slip": {
+   "means": "You named a step that is right, or passed over the wrong one.",
+   "next": "Compare each line with the line above it."
+  },
+  "multiplies-the-exponents-here": {
+   "means": "You multiplied exponents. In a product they add.",
+   "next": "Write x³ as x · x · x."
+  },
+  "picks-an-example-that-fits": {
+   "means": "Your example agrees with the claim. You need one that breaks it.",
+   "next": "Count both numbers the claim names."
+  },
+  "takes-the-limit-for-the-count": {
+   "means": "The degree gives the most, not the exact number.",
+   "next": "Think of x⁴ + 1."
+  },
+  "takes-the-plain-number": {
+   "means": "You gave the number without x. The leading one stands before the greatest power.",
+   "next": "Underline the greatest power."
+  }
+ },
+ "tasks": {
+  "greatest-exponent": {
+   "title": "The greatest exponent",
+   "about": "This checks that you can read the degree. Type a whole number."
+  },
+  "number-in-front": {
+   "title": "The number in front",
+   "about": "This checks that you can find the leading coefficient. Type it with its sign."
+  },
+  "degree-by-thinking": {
+   "title": "Degree by thinking",
+   "about": "This checks degrees of products and sums, what is a polynomial and what the degree limits."
+  },
+  "draw-to-the-limit": {
+   "title": "Draw to the limit",
+   "materials": "Squared paper and a pencil.",
+   "setup": "Draw an x-axis from −3 to 3 in the middle of the page.",
+   "say": "Draw a smooth curve from left to right that crosses the axis {z} times. How many turning points does it need at least? Check: {t}.\nWhich is the least degree that allows this? Check: {d}.\nWork out {x} for x = −3, −2, −1, 0, 1, 2, 3. Check: {v}.\nWhat is its degree? Count one x from each factor.\nWrite a product for a curve with one crossing more.\nName a polynomial of the same degree with fewer crossings. That shows the degree is a limit, not a count.",
+   "watch": [
+    {
+     "see": "If your curve goes back to the left:",
+     "means": "Each x may have one height only.",
+     "next": "Keep the pencil moving to the right."
+    },
+    {
+     "see": "If you say that the curve must have exactly {d} crossings:",
+     "means": "That is the most it can have.",
+     "next": "Move the whole curve up and watch the crossings."
+    },
+    {
+     "see": "If two values come out as 0 in a row:",
+     "means": "The table has only whole x, and the curve may dip in between.",
+     "next": "Work out x = 1.5."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "deg.i1": "What is the degree? Tap one. Then tap the check mark.",
+  "deg.i1.why": "Each factor brings one x: x · x · x.",
+  "deg.i2": "What is the degree? Tap one. Then tap the check mark.",
+  "deg.i2.why": "x² · x³ = x⁵. The exponents add.",
+  "deg.i3": "What is the leading coefficient? Tap one. Then tap the check mark.",
+  "deg.i3.why": "2x · 3x² = 6x³.",
+  "deg.i4": "What is the leading coefficient? Tap one. Then tap the check mark.",
+  "deg.i4.why": "(−x) · (−x) = x².",
+  "deg.i5": "What is the leading coefficient? Tap one. Then tap the check mark.",
+  "deg.i5.why": "(−x)³ = −x³.",
+  "deg.i6": "What is the degree? Tap one. Then tap the check mark.",
+  "deg.i6.why": "4x³ − 4x³ is 0. What is left is 2x + 7.",
+  "deg.i7": "What is the leading coefficient? Tap one. Then tap the check mark.",
+  "deg.i7.why": "3x² + 5x² = 8x².",
+  "deg.i8": "What is the degree? Tap one. Then tap the check mark.",
+  "deg.i8.why": "12 is 12 · x⁰.",
+  "deg.i9": "What is the degree? Tap one. Then tap the check mark.",
+  "deg.i9.why": "x is x¹.",
+  "deg.i10": "Is it a polynomial? Tap one. Then tap the check mark.",
+  "deg.i10.why": "√x is x to the power 1/2.",
+  "deg.i11": "Is it a polynomial? Tap one. Then tap the check mark.",
+  "deg.i11.why": "The exponents must be 0, 1, 2 and so on.",
+  "deg.i12": "Is it a polynomial? Tap one. Then tap the check mark.",
+  "deg.i12.why": "The numbers in front may be fractions and roots. Only the exponents of x must be whole.",
+  "deg.i13": "Is it a polynomial? Tap one. Then tap the check mark.",
+  "deg.i13.why": "In a polynomial x stands below, and the exponent is a fixed whole number.",
+  "deg.i14": "How many x-intercepts can the graph have? Tap one. Then tap the check mark.",
+  "deg.i14.why": "x⁴ + 1 has none, x⁴ has one, x²(x − 1)(x − 2) has three.",
+  "deg.i15": "How many turning points can the graph have? Tap one. Then tap the check mark.",
+  "deg.i15.why": "x³ has none, and x³ − 3x has two. The limit is one below the degree.",
+  "deg.i16": "What is the least possible degree? Tap one. Then tap the check mark.",
+  "deg.i16.why": "Degree n has at most n − 1 turning points.",
+  "deg.i17": "Which degree is not possible? Tap one. Then tap the check mark.",
+  "deg.i17.why": "Degree 2 gives at most two crossings.",
+  "deg.i18": "Which one shows that Nils is wrong? Tap one. Then tap the check mark.",
+  "deg.i18.why": "It has two terms and degree 5. In the other two the numbers agree by chance.",
+  "deg.i19": "Which one shows that Kaya is wrong? Tap one. Then tap the check mark.",
+  "deg.i19.why": "The greatest exponent stands in the second term.",
+  "deg.i20": "What can the degree of the sum be? Tap one. Then tap the check mark.",
+  "deg.i20.why": "x³ + 1 and −x³ + x add up to x + 1.",
+  "deg.i21": "What is the degree of the product? Tap one. Then tap the check mark.",
+  "deg.i21.why": "x³ · x³ = x⁶.",
+  "deg.i22": "What degree does its volume have? Tap one. Then tap the check mark.",
+  "deg.i22.why": "Three lengths with one x each are multiplied.",
+  "deg.i23": "What degree does the area of the border have? Tap one. Then tap the check mark.",
+  "deg.i23.why": "(x + 2)² − x² = 4x + 4. The squares cancel.",
+  "deg.i24": "What went wrong? Tap one. Then tap the check mark.",
+  "deg.i24.why": "Leading means: in front of the greatest power, not in front of the line.",
+  "deg.i25": "What went wrong? Tap one. Then tap the check mark.",
+  "deg.i25.why": "Three factors and two factors make five.",
+  "deg.i26": "What is the leading coefficient? Tap one. Then tap the check mark.",
+  "deg.i26.why": "(2x)³ = 2 · 2 · 2 · x³.",
+  "deg.i27": "What is the degree? Tap one. Then tap the check mark.",
+  "deg.i27.why": "It is y = mx + b with m not 0. A level line has degree 0.",
+  "deg.i28": "What is the leading coefficient? Tap one. Then tap the check mark.",
+  "deg.i28.why": "−x⁶ is −1 · x⁶. How large the other numbers are does not matter.",
+  "deg.i29": "Which one is it? Tap one. Then tap the check mark.",
+  "deg.i29.why": "The greatest exponent is 5, and −2 stands before it.",
+  "deg.i30": "What is the degree? Tap one. Then tap the check mark.",
+  "deg.i30.why": "0 · x⁷ is 0, so this term is not there."
+ }
+}

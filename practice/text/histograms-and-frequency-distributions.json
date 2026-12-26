@@ -1,0 +1,197 @@
+{
+ "title": "Histograms",
+ "intro": "You are learning to read and draw histograms. You also learn what the bars do not tell you about the data.",
+ "errors": {
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "May be a guess.",
+   "next": "Say in your own words what is asked."
+  },
+  "calls-it-certain": {
+   "means": "The values inside a bin are not known.",
+   "next": "Move all values to the lower end of their bins, then to the upper end."
+  },
+  "rules-out-too-much": {
+   "means": "One fitting data set is enough for “may”.",
+   "next": "Try to place the values so that it comes true."
+  },
+  "overlooks-a-certainty": {
+   "means": "The counts of the bins are fixed.",
+   "next": "Add up the counts on each side."
+  },
+  "reads-the-height-in-place-of-the-area": {
+   "means": "A wide bar holds more at the same height.",
+   "next": "Multiply height by width."
+  },
+  "names-the-skew-after-the-peak": {
+   "means": "The name goes by the long tail.",
+   "next": "Where does the tail reach?"
+  },
+  "explains-a-gap-away": {
+   "means": "In a histogram the axis is a number line, and an empty bin means no values there.",
+   "next": "Say which values are missing."
+  },
+  "takes-the-picture-for-the-data": {
+   "means": "Bumps may come and go with the bins.",
+   "next": "Draw it again with other bins."
+  },
+  "mixes-up-histogram-and-bar-chart": {
+   "means": "Bins have an order and a width.",
+   "next": "Ask: could I change the order of the bars?"
+  },
+  "puts-a-border-value-in-both-bins": {
+   "means": "Each value belongs to exactly one bin.",
+   "next": "Read the rule for the borders."
+  },
+  "mixes-up-count-and-share": {
+   "means": "The share is the count divided by the total.",
+   "next": "Add up all bars."
+  }
+ },
+ "tasks": {
+  "must-may-or-cannot": {
+   "title": "Must, may or cannot",
+   "about": "This checks that you can tell what follows from a histogram for sure."
+  },
+  "bars-areas-and-shapes": {
+   "title": "Bars, areas and shapes",
+   "about": "This checks that you can read counts, shares and densities, judge shapes and find slips."
+  },
+  "same-data-two-pictures": {
+   "title": "Same data, two pictures",
+   "materials": "paper with squares; a ruler; a pencil",
+   "setup": "16 values: {d}\nRule: a value on a border goes into the bin that begins there.",
+   "say": "Draw a histogram with bins of width 10 that begin at {a}; note the counts. (Check afterwards: {c}.)\nDraw a second one with bins of width 10 that begin at {b}. (Check afterwards: {e}.)\nWrite one sentence on the shape of each, as if you had never seen the other.\nWhich statements hold for both?\nChoose a third width yourself and test your statements again.\nWrite a caption that is honest about the choice of bins.",
+   "watch": [
+    {
+     "see": "If your counts do not add up to 16:",
+     "means": "A value was left out or put in twice.",
+     "next": "Cross out each value as you count it."
+    },
+    {
+     "see": "If a border value stands in the wrong bin:",
+     "means": "The bin that begins there takes it.",
+     "next": "Read the rule again."
+    },
+    {
+     "see": "If your caption names only the shape:",
+     "means": "A reader cannot see how much depends on the bins.",
+     "next": "Add width and start of the bins, and what stays the same under other choices."
+    }
+   ]
+  },
+  "repair-the-wide-bar": {
+   "title": "Repair the wide bar",
+   "materials": "paper with squares; a ruler; a pencil; a calculator if you like",
+   "setup": "A made-up table, {q}\nSomebody has drawn bars whose height is the share.",
+   "say": "Draw the wrong picture as described.\nWhat does it make a reader believe about the last group?\nWork out height = share/width for each bin. Check afterwards: {h}.\nDraw the right picture; check that the areas add up to 1.\nSay in two sentences why area, and not height, has to show the share.\nWhen is the simple way, height = count, good enough?",
+   "watch": [
+    {
+     "see": "If your areas do not add up to 1:",
+     "means": "A width is wrong or a share was not divided.",
+     "next": "Write a small table: share, width, height, area."
+    },
+    {
+     "see": "If the last bar became very low and you doubt it:",
+     "means": "Right: the same share is spread over a wide piece.",
+     "next": "Shade one square for each hundredth of the values."
+    },
+    {
+     "see": "If your last answer is “never”:",
+     "means": "With bins of equal width it is fine.",
+     "next": "Halve all widths in thought: do the proportions of the heights change?"
+    }
+   ]
+  }
+ },
+ "lines": {
+  "cer": "You see the bars as counts. Does the claim follow, for whole-number data? Tap one. Then tap the check mark.",
+  "cer.w1": "4 + 7 = 11 of the 20 rides lie below 20.",
+  "cer.w2": "Three rides lie in the last bin, which begins at 30.",
+  "cer.w3": "All values lie from 0 to under 40.",
+  "cer.w4": "6 + 3 = 9, and 20 itself belongs to the bin that begins there.",
+  "cer.w5": "The tenth and eleventh of the 20 values both lie in the bin from 10 to under 20.",
+  "cer.w6": "Six values lie between 20 and 30, but where is not recorded.",
+  "cer.w7": "With all values at the lower ends the mean is 14, at the upper ends 23.",
+  "cer.w8": "Three equal values 35 are possible, with all others different from one another. The tallest bar need not hold the most frequent value.",
+  "cer.w9": "The four shortest may lie between 5 and 10.",
+  "cer.w10": "The first two bins hold 11.",
+  "cer.w11": "The tenth and eleventh values both lie below 20.",
+  "cer.w12": "40 would open a new bin, which is not there.",
+  "cer.w13": "The bin from 30 to under 40 is empty.",
+  "cer.w14": "The eighth of 15 people lies in the bin from 40: five are younger than 30, then come nine.",
+  "cer.w15": "9 + 1 = 10 of 15.",
+  "cer.w16": "The oldest is 50 or more, the youngest is 29 or less.",
+  "cer.w17": "Someone may be 25 and someone 55. It can be anything from 21 to 39.",
+  "cer.w18": "It is possible; the bar only says that all five are from 20 to 29.",
+  "cer.w19": "At the lower ends the mean is 34, at the upper ends 43.",
+  "cer.w20": "All values lie below 60.",
+  "cer.w21": "Even with everybody at the upper end of the bin the mean is only 43.",
+  "cer.w22": "5 + 0 = 5.",
+  "cer.w23": "Only one person is 50 or older.",
+  "cer.w24": "The bars are a mirror image, but the values inside the bins need not be.",
+  "cer.w25": "8 + 8 = 16.",
+  "cer.w26": "The tenth value lies in the sixties, the eleventh in the seventies. 69 and 71 give 70.",
+  "cer.w27": "It lies halfway between a value in the sixties and one in the seventies.",
+  "cer.w28": "Each bin has ten whole numbers and at most eight values.",
+  "cer.w29": "It is 2 of 20, a tenth.",
+  "cer.w30": "Even with all values at the upper ends the mean is only 74.",
+  "his.i1": "Where does it go? Tap one. Then tap the check mark.",
+  "his.i1.why": "“Under 10” leaves 10 out. Other texts put it into the first bin; one rule, kept throughout.",
+  "his.i2": "What share of the values lies in the second bin? Tap one. Then tap the check mark.",
+  "his.i2.why": "9 of 20.",
+  "his.i3": "What is the last one? Tap one. Then tap the check mark.",
+  "his.i3.why": "All shares add up to 1.",
+  "his.i4": "What height does it have in a density histogram? Tap one. Then tap the check mark.",
+  "his.i4.why": "Share 12/60 = 0.2, divided by the width 10.",
+  "his.i5": "Which bar holds more values? Tap one. Then tap the check mark.",
+  "his.i5.why": "Area: 5 · 0.06 = 0.30 and 20 · 0.02 = 0.40.",
+  "his.i6": "Where are the values packed more closely? Tap one. Then tap the check mark.",
+  "his.i6.why": "Height is share per unit. This is just what the height of a density histogram shows.",
+  "his.i7": "What is the third height? Tap one. Then tap the check mark.",
+  "his.i7.why": "Areas 0.4 and 0.3 leave 0.3, and 0.3/5 = 0.06.",
+  "his.i8": "What does the height of a bar tell you? Tap one. Then tap the check mark.",
+  "his.i8.why": "Area = height · 1. For other equal widths, heights are still in proportion to shares.",
+  "his.i9": "What is this shape called? Tap one. Then tap the check mark.",
+  "his.i9.why": "The name goes by the tail.",
+  "his.i10": "Which is most likely larger? Tap one. Then tap the check mark.",
+  "his.i10.why": "The few long times pull the mean up. The median counts only places.",
+  "his.i11": "What is right? Tap one. Then tap the check mark.",
+  "his.i11.why": "With few whole-number values it can fail, as in counts of children per family. Work out both.",
+  "his.i12": "What may that point to? Tap one. Then tap the check mark.",
+  "his.i12.why": "Two groups with different typical heights may be mixed. It can also come from the choice of bins, so try others.",
+  "his.i13": "What should you do? Tap one. Then tap the check mark.",
+  "his.i13.why": "Very narrow bins show chance, very wide ones hide shape. What stays under several choices is worth a comment.",
+  "his.i14": "How many bins does the square-root rule suggest as a start? Tap one. Then tap the check mark.",
+  "his.i14.why": "√400 = 20. It is a rule of thumb, and other rules give other numbers.",
+  "his.i15": "Can the two pictures look different? Tap one. Then tap the check mark.",
+  "his.i15.why": "A cluster around 10 is split by a border at 10, but not by borders at 5 and 15.",
+  "his.i16": "Which chart fits? Tap one. Then tap the check mark.",
+  "his.i16.why": "Colors have no order and no width. The bars could stand in any order.",
+  "his.i17": "What does that say? Tap one. Then tap the check mark.",
+  "his.i17.why": "The axis is a number line, so the empty place has a meaning.",
+  "his.i18": "What happens? Tap one. Then tap the check mark.",
+  "his.i18.why": "Each bar stands over its own piece of the number line.",
+  "his.i19": "What is the usual estimate of the mean, with the middles of the bins? Tap one. Then tap the check mark.",
+  "his.i19.why": "(4 · 5 + 10 · 15 + 6 · 25)/20 = 320/20. An estimate, because the values are not known.",
+  "his.i20": "In which bin is the median? Tap one. Then tap the check mark.",
+  "his.i20.why": "Values number 10 and 11 of 20: the second bin holds numbers 5 to 14.",
+  "his.i21": "Which vertical axis helps? Tap one. Then tap the check mark.",
+  "his.i21.why": "With counts, the bars of the larger school would be about ten times as high.",
+  "his.i22": "What does a histogram with bar height = share show wrongly? Tap one. Then tap the check mark.",
+  "his.i22.why": "The last bar is 8 times as wide. With height = share/width its area is again a third.",
+  "his.i23": "A density histogram is wanted. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "his.i23.why": "0.2/5 = 0.04 and 0.6/15 = 0.04: the same density.",
+  "his.i24": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "his.i24.why": "65 is an estimate. All eight could be 61.",
+  "his.i25": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "his.i25.why": "11/20 = 0.55."
+ }
+}

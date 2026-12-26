@@ -1,0 +1,937 @@
+{
+ "topic": "combustion-reactions",
+ "learner": "self",
+ "understand": {
+  "what": "burning: a fuel reacts fast with oxygen, with heat and light",
+  "full": "a fuel of carbon and hydrogen, with plenty of oxygen, gives carbon dioxide and water",
+  "poor": "with too little oxygen carbon monoxide and soot form as well; carbon monoxide has no smell and no color and can kill",
+  "three": "fuel, oxygen and enough heat are needed; take away one, and the fire ends",
+  "count": "each C makes one CO₂, each two H make one H₂O; then count the oxygen",
+  "rule": "exceptions: hydrogen gives no carbon dioxide, and magnesium can burn even in nitrogen",
+  "alarm": "Carbon monoxide alarm: Everyone goes out to fresh air at once, also when nobody feels ill. Then call 911 from outside. Go back only when the responders say so.",
+  "gas": "Gas, a smell of rotten eggs or a hiss: Everyone goes out at once. Touch no switch, light no flame, use no phone inside. Call 911 or the gas company from well away outside. Go back only when they say so.",
+  "clothes": "Clothes on fire: Stop, drop and roll. Burn: Get away from the heat and shout for a grown-up. Hold the burn under cool running water at once, for 20 minutes. Use no ice, butter, oil or cream. Rings, watch and clothes near it come off, but what sticks stays on. Then cover it loosely with something clean, and open no blisters. A grown-up asks a doctor or nurse about any burn on a child. Call 911 if it is large or deep, on the face or private parts, from electricity or a chemical, or if smoke was breathed in."
+ },
+ "can": {
+  "predict": {
+   "claim": "produce",
+   "does": "works out products and oxygen for a fuel, and what to do in danger"
+  },
+  "sort": {
+   "claim": "recognize",
+   "does": "tells full burning, starved burning and no burning apart"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "balances a burning reaction with paper atoms"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "judges what is wrong or dangerous in a claim"
+  }
+ },
+ "errors": {
+  "counts-the-hydrogen": {
+   "looks": "uses the hydrogen where the carbon counts",
+   "suggests": "each CO₂ holds one carbon",
+   "next": "how many C are in the fuel?"
+  },
+  "counts-the-carbon": {
+   "looks": "uses the carbon where the hydrogen counts",
+   "suggests": "each H₂O holds two hydrogens",
+   "next": "how many H are in the fuel?"
+  },
+  "one-h-for-water": {
+   "looks": "uses one H for each H₂O",
+   "suggests": "two are needed",
+   "next": "what is half of the H?"
+  },
+  "atoms-for-pairs": {
+   "looks": "counts O atoms, not O₂",
+   "suggests": "they come in pairs",
+   "next": "what is half of the O atoms?"
+  },
+  "forgets-the-water": {
+   "looks": "leaves out the water or its oxygen",
+   "suggests": "CO₂ and H₂O both hold oxygen",
+   "next": "which products hold O?"
+  },
+  "carbon-from-nowhere": {
+   "looks": "lets atoms appear or vanish",
+   "suggests": "what is not in the fuel or the air cannot come out",
+   "next": "which elements went in?"
+  },
+  "forgets-the-air": {
+   "looks": "overlooks the oxygen",
+   "suggests": "a fire needs a steady supply",
+   "next": "what does the air bring?"
+  },
+  "one-is-enough": {
+   "looks": "names one condition only, or leaves out what matters",
+   "suggests": "several belong together",
+   "next": "fuel, oxygen, heat: which ones are there?"
+  },
+  "danger-ignored": {
+   "looks": "stays or waits in danger",
+   "suggests": "out at once, and call 911 from outside; if clothes burn: stop, drop and roll",
+   "next": "what comes before everything else?"
+  },
+  "looks-before-leaving": {
+   "looks": "searches or runs first",
+   "suggests": "out first, then call 911 from outside; if clothes burn: stop, drop and roll",
+   "next": "what comes before everything else?"
+  },
+  "tell-as-f": {
+   "looks": "puts it under “burning with enough oxygen”, wrongly",
+   "suggests": "a flame alone does not show that it has enough oxygen",
+   "next": "is there a sign of soot or of carbon monoxide?"
+  },
+  "tell-as-p": {
+   "looks": "puts it under “burning with too little oxygen”, wrongly",
+   "suggests": "it looks dangerous or odd, but that does not mean that oxygen is short",
+   "next": "is the air shut in, or is there soot?"
+  },
+  "tell-as-n": {
+   "looks": "puts it under “no burning”, wrongly",
+   "suggests": "no flame is named, but something does react fast with oxygen",
+   "next": "are all three there: fuel, oxygen, heat?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "burn-it-on-paper",
+   "can": "predict",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "One molecule of butane, C₄H₁₀, burns fully.",
+      "a": "5",
+      "no": {
+       "10": "one-h-for-water",
+       "4": "counts-the-carbon"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "One molecule of butene, C₄H₈, burns fully.",
+      "a": "4",
+      "no": {
+       "8": "counts-the-hydrogen",
+       "12": "counts-the-hydrogen"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "One molecule of pentane, C₅H₁₂, burns fully.",
+      "a": "5",
+      "no": {
+       "12": "counts-the-hydrogen",
+       "17": "counts-the-hydrogen"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "One molecule of hexane, C₆H₁₄, burns fully.",
+      "a": "7",
+      "no": {
+       "14": "one-h-for-water",
+       "6": "counts-the-carbon"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "One molecule of ethane, C₂H₆, burns fully.",
+      "a": "3",
+      "no": {
+       "6": "one-h-for-water",
+       "2": "counts-the-carbon"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "C₂H₄ + ? O₂ → 2 CO₂ + 2 H₂O",
+      "a": "3",
+      "no": {
+       "6": "atoms-for-pairs",
+       "2": "forgets-the-water"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "C₅H₁₂ + ? O₂ → 5 CO₂ + 6 H₂O",
+      "a": "8",
+      "no": {
+       "16": "atoms-for-pairs",
+       "5": "forgets-the-water"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "C₇H₁₆ + ? O₂ → 7 CO₂ + 8 H₂O",
+      "a": "11",
+      "no": {
+       "22": "atoms-for-pairs",
+       "7": "forgets-the-water"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Hydrogen, H₂, burns in a rocket engine.",
+      "a": "water vapor",
+      "no": {
+       "carbon dioxide": "carbon-from-nowhere",
+       "helium": "carbon-from-nowhere"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Pure carbon burns with plenty of oxygen.",
+      "a": "carbon dioxide",
+      "no": {
+       "water vapor": "carbon-from-nowhere",
+       "only carbon monoxide": "forgets-the-air"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A fuel of carbon and hydrogen burns with too little oxygen.",
+      "a": "carbon monoxide",
+      "no": {
+       "nitrogen": "carbon-from-nowhere",
+       "water vapor": "forgets-the-air"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A carbon monoxide alarm sounds. Nobody feels ill.",
+      "a": "Everyone goes out to fresh air at once.",
+      "no": {
+       "Open a window and wait for a while.": "danger-ignored",
+       "Look first for where it comes from.": "looks-before-leaving"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "It smells of rotten eggs near a heater.",
+      "a": "Everyone goes out and touches no switch.",
+      "no": {
+       "Find the leak first, then go out.": "looks-before-leaving",
+       "Air the room and go on as before.": "danger-ignored"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A sleeve catches fire.",
+      "a": "stop, drop and roll",
+      "no": {
+       "run to find some water": "looks-before-leaving",
+       "wait until it goes out": "danger-ignored"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The power is out, and somebody wants to bring a charcoal grill indoors for warmth.",
+      "a": "It must never burn inside.",
+      "no": {
+       "It is fine beside an open window.": "danger-ignored",
+       "It is fine once the coals only glow.": "danger-ignored"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The blue flame of a gas heater has turned yellow and leaves soot.",
+      "a": "too little oxygen",
+      "no": {
+       "too much oxygen": "forgets-the-air",
+       "a cooler, safer flame": "danger-ignored"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Three things are needed for a fire.",
+      "a": "fuel, oxygen, enough heat",
+      "no": {
+       "fuel, water, wind": "forgets-the-air",
+       "oxygen, smoke, light": "one-is-enough"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A fire needs fuel, oxygen and heat. Firefighters lay foam over burning fuel.",
+      "a": "the oxygen",
+      "no": {
+       "the fuel": "one-is-enough",
+       "the smoke": "forgets-the-air"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A fire needs fuel, oxygen and heat. A forest crew clears a strip of all trees and brush.",
+      "a": "the fuel",
+      "no": {
+       "the oxygen": "forgets-the-air",
+       "the heat": "one-is-enough"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "In winter a white cloud of tiny drops rises from the chimney of a gas heater.",
+      "a": "hydrogen from the fuel, oxygen from the air",
+      "no": {
+       "rain that ran into the chimney before": "carbon-from-nowhere",
+       "carbon from the fuel, oxygen from the air": "counts-the-carbon"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "12 g of carbon burns to 44 g of carbon dioxide in a lab.",
+      "a": "from oxygen in the air",
+      "no": {
+       "from the heat of the flame": "forgets-the-air",
+       "from new carbon atoms": "carbon-from-nowhere"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Coal is mostly carbon. Natural gas is mostly CH₄.",
+      "a": "natural gas",
+      "no": {
+       "coal": "counts-the-carbon",
+       "neither gives any": "forgets-the-water"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A log burns, a nail rusts. Both take up oxygen.",
+      "a": "It is fast, with heat and light.",
+      "no": {
+       "It needs no oxygen from the air.": "forgets-the-air",
+       "It makes no new substances.": "one-is-enough"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“Wood is a hydrocarbon.”",
+      "a": "It holds oxygen as well.",
+      "no": {
+       "It holds no carbon.": "carbon-from-nowhere",
+       "It holds no hydrogen.": "counts-the-carbon"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Alcohol, C₂H₆O, burns fully.",
+      "a": "CO₂ and H₂O",
+      "no": {
+       "CO₂, H₂O and O₂": "forgets-the-air",
+       "only H₂O": "counts-the-hydrogen"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "2 C₂H₆ + 7 O₂ → 4 CO₂ + ? H₂O",
+      "a": "6",
+      "no": {
+       "12": "one-h-for-water",
+       "4": "counts-the-carbon"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Carbon can burn to CO₂ or to CO.",
+      "a": "how much oxygen there is",
+      "no": {
+       "how old the coal is": "one-is-enough",
+       "how much nitrogen there is": "forgets-the-air"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A flame goes out in a closed chamber of a lab.",
+      "a": "No, only too little is left.",
+      "no": {
+       "Yes, every last bit of it.": "forgets-the-air",
+       "No, air plays no part in it.": "one-is-enough"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A scout leader lights a campfire with a match.",
+      "a": "Its own heat lights more wood.",
+      "no": {
+       "The match keeps on giving heat.": "one-is-enough",
+       "The wood makes its own oxygen.": "carbon-from-nowhere"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Magnesium burns with a white light.",
+      "a": "There is no carbon in it.",
+      "no": {
+       "The light uses it up.": "carbon-from-nowhere",
+       "It burns without oxygen.": "forgets-the-air"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "full-starved-or-none",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "f": "burning with enough oxygen",
+     "p": "burning with too little oxygen",
+     "n": "no burning"
+    },
+    "items": [
+     {
+      "t": "A gas flame is steady and blue.",
+      "g": "f",
+      "e": {
+       "p": "tell-as-p",
+       "n": "tell-as-n"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "C₂H₄ + 3 O₂ → 2 CO₂ + 2 H₂O",
+      "g": "f",
+      "e": {
+       "p": "tell-as-p",
+       "n": "tell-as-n"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Hydrogen burns in a rocket and leaves only water vapor.",
+      "g": "f",
+      "e": {
+       "p": "tell-as-p",
+       "n": "tell-as-n"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A fuel burns, and a lab finds no soot and no carbon monoxide.",
+      "g": "f",
+      "e": {
+       "p": "tell-as-p",
+       "n": "tell-as-n"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A splint flares up in a jar of pure oxygen, in a film.",
+      "g": "f",
+      "e": {
+       "p": "tell-as-p",
+       "n": "tell-as-n"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Fine drops of fuel meet a strong stream of air in a jet engine.",
+      "g": "f",
+      "e": {
+       "p": "tell-as-p",
+       "n": "tell-as-n"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "All the carbon of a fuel ends up with two O each.",
+      "g": "f",
+      "e": {
+       "p": "tell-as-p",
+       "n": "tell-as-n"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "C + O₂ → CO₂",
+      "g": "f",
+      "e": {
+       "p": "tell-as-p",
+       "n": "tell-as-n"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A heater passes its yearly test: plenty of air, no carbon monoxide.",
+      "g": "f",
+      "e": {
+       "p": "tell-as-p",
+       "n": "tell-as-n"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Alcohol burns with a pale blue flame in a chemistry room.",
+      "g": "f",
+      "e": {
+       "p": "tell-as-p",
+       "n": "tell-as-n"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A power plant blows extra air through its coal fire.",
+      "g": "f",
+      "e": {
+       "p": "tell-as-p",
+       "n": "tell-as-n"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Black soot settles above an oil lamp in an old house.",
+      "g": "p",
+      "e": {
+       "f": "tell-as-f",
+       "n": "tell-as-n"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "2 CH₄ + 3 O₂ → 2 CO + 4 H₂O",
+      "g": "p",
+      "e": {
+       "f": "tell-as-f",
+       "n": "tell-as-n"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Charcoal glows in a tent, and people get headaches.",
+      "g": "p",
+      "e": {
+       "f": "tell-as-f",
+       "n": "tell-as-n"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "An engine runs in a garage with the door shut.",
+      "g": "p",
+      "e": {
+       "f": "tell-as-f",
+       "n": "tell-as-n"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A bird’s nest blocks the chimney of a gas heater that is on.",
+      "g": "p",
+      "e": {
+       "f": "tell-as-f",
+       "n": "tell-as-n"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A flame in a film turns long, yellow and smoky.",
+      "g": "p",
+      "e": {
+       "f": "tell-as-f",
+       "n": "tell-as-n"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "2 C + O₂ → 2 CO",
+      "g": "p",
+      "e": {
+       "f": "tell-as-f",
+       "n": "tell-as-n"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A couch smolders and fills a room with thick smoke.",
+      "g": "p",
+      "e": {
+       "f": "tell-as-f",
+       "n": "tell-as-n"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "An old diesel engine puffs a black cloud.",
+      "g": "p",
+      "e": {
+       "f": "tell-as-f",
+       "n": "tell-as-n"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A gas flame turns lazy and yellow and blackens a pot.",
+      "g": "p",
+      "e": {
+       "f": "tell-as-f",
+       "n": "tell-as-n"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A generator runs in a basement after a storm.",
+      "g": "p",
+      "e": {
+       "f": "tell-as-f",
+       "n": "tell-as-n"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A nail turns red-brown over a year.",
+      "g": "n",
+      "e": {
+       "f": "tell-as-f",
+       "p": "tell-as-p"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The wire of an old light bulb glows in argon.",
+      "g": "n",
+      "e": {
+       "f": "tell-as-f",
+       "p": "tell-as-p"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Wax gets soft in warm sun.",
+      "g": "n",
+      "e": {
+       "f": "tell-as-f",
+       "p": "tell-as-p"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Paper lies on a table in ordinary air.",
+      "g": "n",
+      "e": {
+       "f": "tell-as-f",
+       "p": "tell-as-p"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Neon glows red in a sign.",
+      "g": "n",
+      "e": {
+       "f": "tell-as-f",
+       "p": "tell-as-p"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Wood gets very hot in a tank of pure nitrogen.",
+      "g": "n",
+      "e": {
+       "f": "tell-as-f",
+       "p": "tell-as-p"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Your cells use sugar and oxygen.",
+      "g": "n",
+      "e": {
+       "f": "tell-as-f",
+       "p": "tell-as-p"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "2 H₂O → 2 H₂ + O₂",
+      "g": "n",
+      "e": {
+       "f": "tell-as-f",
+       "p": "tell-as-p"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Drops of water turn to steam on a hot stone.",
+      "g": "n",
+      "e": {
+       "f": "tell-as-f",
+       "p": "tell-as-p"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "The Sun shines.",
+      "g": "n",
+      "e": {
+       "f": "tell-as-f",
+       "p": "tell-as-p"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "A glow stick lights up.",
+      "g": "n",
+      "e": {
+       "f": "tell-as-f",
+       "p": "tell-as-p"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "balance-the-burning",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "one C₂H₄",
+      "r": "C₂H₄ + 3 O₂ → 2 CO₂ + 2 H₂O",
+      "t": "one O₂"
+     },
+     {
+      "f": "one C₅H₁₂",
+      "r": "C₅H₁₂ + 8 O₂ → 5 CO₂ + 6 H₂O",
+      "t": "two O₂"
+     },
+     {
+      "f": "two C₂H₆",
+      "r": "2 C₂H₆ + 7 O₂ → 4 CO₂ + 6 H₂O; one alone would need three and a half pairs",
+      "t": "two O₂"
+     },
+     {
+      "f": "two CH₄O, methanol",
+      "r": "2 CH₄O + 3 O₂ → 2 CO₂ + 4 H₂O; one alone would need one and a half pairs",
+      "t": "one O₂"
+     },
+     {
+      "f": "two H₂",
+      "r": "2 H₂ + O₂ → 2 H₂O; no carbon, so no CO₂",
+      "t": "the O₂"
+     }
+    ]
+   },
+   "materials": "paper, pencil; small paper pieces marked C, H and O",
+   "setup": "lay the atoms of {f} beside one another as a model",
+   "ask": "build CO₂ and H₂O from the C and H, and fetch oxygen only as O₂ pairs | how many O₂ did you need? | write the equation | compare: {r} | now take away {t}: what can form instead?",
+   "watch": [
+    {
+     "see": "one O is left over",
+     "means": "oxygen comes in pairs",
+     "next": "double the fuel and count again"
+    },
+    {
+     "see": "with less oxygen you leave out the water",
+     "means": "in this model the water forms first and the carbon goes short",
+     "next": "make CO or single C, that is carbon monoxide or soot"
+    },
+    {
+     "see": "hydrogen without O₂ gives you nothing new",
+     "means": "that is right: without oxygen it cannot burn",
+     "next": "write which of the three conditions is missing"
+    }
+   ],
+   "safety": "paper only, nothing is lit; to see a flame, watch a film | Carbon monoxide alarm: Everyone goes out to fresh air at once, also when nobody feels ill. Then call 911 from outside. Go back only when the responders say so."
+  },
+  {
+   "id": "judge-the-fire-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "A grill in the garage is safe if the door is half open.",
+      "e": "carbon monoxide gathers all the same; no grill, camp stove or generator inside a home, tent, garage or vehicle, also not with open windows"
+     },
+     {
+      "x": "You would smell carbon monoxide.",
+      "e": "it has no smell and no color; an alarm warns you"
+     },
+     {
+      "x": "Water puts out every fire.",
+      "e": "on burning oil it throws the fire about, and near electricity it can give a shock; you do not fight a fire: get out, shout for a grown-up and call 911 from outside"
+     },
+     {
+      "x": "It smells of gas, so I turn on the light to look for the leak.",
+      "e": "a switch can make a spark; everyone goes out at once, touches no switch, uses no phone inside and calls 911 or the gas company from well away outside"
+     },
+     {
+      "x": "The alarm sounds, but I feel fine, so I can stay.",
+      "e": "everyone goes out to fresh air at once, also when nobody feels ill; then 911 from outside"
+     },
+     {
+      "x": "When a sleeve burns, run for water.",
+      "e": "running brings the flames more air; stop, drop and roll, then cool running water on the burn at once, for 20 minutes, and call 911"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody claims: “{x}”",
+   "ask": "what is forgotten here: fuel, oxygen, heat, or a gas? | why could it be dangerous to believe it? | compare: {e} | write a warning sign of ten words or fewer",
+   "watch": [
+    {
+     "see": "your sign gives a reason only",
+     "means": "a sign needs an order",
+     "next": "begin with a verb: go out, call, never burn"
+    },
+    {
+     "see": "you want to test the claim",
+     "means": "no claim about fire is tested",
+     "next": "explain it with the three conditions"
+    }
+   ],
+   "safety": "paper only | Carbon monoxide alarm: Everyone goes out to fresh air at once, also when nobody feels ill. Then call 911 from outside. Go back only when the responders say so. | Gas, a smell of rotten eggs or a hiss: Everyone goes out at once. Touch no switch, light no flame, use no phone inside. Call 911 or the gas company from well away outside. Go back only when they say so. | Clothes on fire: Stop, drop and roll. Burn: Get away from the heat and shout for a grown-up. Hold the burn under cool running water at once, for 20 minutes. Use no ice, butter, oil or cream. Rings, watch and clothes near it come off, but what sticks stays on. Then cover it loosely with something clean, and open no blisters. A grown-up asks a doctor or nurse about any burn on a child. Call 911 if it is large or deep, on the face or private parts, from electricity or a chemical, or if smoke was breathed in. | Smoke or fire: Everybody gets out at once, takes nothing and shuts doors behind them. Feel a shut door with the back of your hand. If it is hot or has smoke behind it, it stays shut: use another way out. If there is no other way out, stay behind the shut door, call 911 and signal at the window. Crawl low under smoke only if that is the only way out. Go to the meeting place, call 911 from outside and never go back in. | Fire in a pan or in the oven: Get out and shout for a grown-up. Do not fight the fire, and put no water on it. If no grown-up comes at once, or the fire does not go out, everyone leaves the home and calls 911 from outside."
+  }
+ ],
+ "lines": {
+  "num.i1": "how many H₂O molecules form? | Tap one. Then tap the check mark.",
+  "num.i1.why": "10 hydrogen atoms, two in each H₂O",
+  "num.i2": "how many CO₂ molecules form? | Tap one. Then tap the check mark.",
+  "num.i2.why": "4 carbon atoms, one in each CO₂",
+  "num.i3": "how many CO₂ molecules form? | Tap one. Then tap the check mark.",
+  "num.i3.why": "5 carbon atoms, one in each CO₂",
+  "num.i4": "how many H₂O molecules form? | Tap one. Then tap the check mark.",
+  "num.i4.why": "14 hydrogen atoms, two in each H₂O",
+  "num.i5": "how many H₂O molecules form? | Tap one. Then tap the check mark.",
+  "num.i5.why": "6 hydrogen atoms, two in each H₂O",
+  "num.i6": "how many O₂ are needed? | Tap one. Then tap the check mark.",
+  "num.i6.why": "4 + 2 = 6 O atoms, so 3 pairs",
+  "num.i7": "how many O₂ are needed? | Tap one. Then tap the check mark.",
+  "num.i7.why": "10 + 6 = 16 O atoms, so 8 pairs",
+  "num.i8": "how many O₂ are needed? | Tap one. Then tap the check mark.",
+  "num.i8.why": "14 + 8 = 22 O atoms, so 11 pairs",
+  "num.i9": "what comes out? | Tap one. Then tap the check mark.",
+  "num.i9.why": "no carbon in the fuel, so none in the gas",
+  "num.i10": "what forms? | Tap one. Then tap the check mark.",
+  "num.i10.why": "no hydrogen, so no water",
+  "num.i11": "which gas can form that has no smell and can kill? | Tap one. Then tap the check mark.",
+  "num.i11.why": "CO: only one O for each C",
+  "num.i12": "what is right? | Tap one. Then tap the check mark.",
+  "num.i12.why": "then call 911 from outside; go back only when the responders say so",
+  "num.i13": "what is right? | Tap one. Then tap the check mark.",
+  "num.i13.why": "light no flame, use no phone inside; call 911 or the gas company from well away outside",
+  "num.i14": "what does this person do at once? | Tap one. Then tap the check mark.",
+  "num.i14.why": "then hold the burn under cool running water for 20 minutes and call 911",
+  "num.i15": "what is right? | Tap one. Then tap the check mark.",
+  "num.i15.why": "also not with open windows: glowing charcoal gives off carbon monoxide",
+  "num.i16": "what does that point to? | Tap one. Then tap the check mark.",
+  "num.i16.why": "everyone goes out to fresh air at once, then calls 911 from outside. A trained person repairs it",
+  "num.i17": "which set is right? | Tap one. Then tap the check mark.",
+  "num.i17.why": "take away one, and it goes out",
+  "num.i18": "what does the foam mostly keep away? | Tap one. Then tap the check mark.",
+  "num.i18.why": "foam lies between the fuel and the air; it also cools",
+  "num.i19": "what is missing on the strip? | Tap one. Then tap the check mark.",
+  "num.i19.why": "the fire finds nothing more to burn",
+  "num.i20": "where does the water come from? | Tap one. Then tap the check mark.",
+  "num.i20.why": "the vapor cools in the cold air and turns into drops",
+  "num.i21": "where do the other 32 g come from? | Tap one. Then tap the check mark.",
+  "num.i21.why": "two O joined each C",
+  "num.i22": "which one gives more water when 1 kg of it burns? | Tap one. Then tap the check mark.",
+  "num.i22.why": "four H for each C",
+  "num.i23": "what sets burning apart? | Tap one. Then tap the check mark.",
+  "num.i23.why": "rusting is slow",
+  "num.i24": "why is that not right? | Tap one. Then tap the check mark.",
+  "num.i24.why": "a hydrocarbon holds only C and H; wood is mostly made of C, H and O",
+  "num.i25": "what forms? | Tap one. Then tap the check mark.",
+  "num.i25.why": "the O in it ends up there, too",
+  "num.i26": "which number is missing? | Tap one. Then tap the check mark.",
+  "num.i26.why": "12 H atoms; and 14 O = 8 + 6",
+  "num.i27": "what makes the difference? | Tap one. Then tap the check mark.",
+  "num.i27.why": "CO holds half as much oxygen for each carbon as CO₂",
+  "num.i28": "is all the oxygen gone by then? | Tap one. Then tap the check mark.",
+  "num.i28.why": "flames fail while some oxygen remains",
+  "num.i29": "why does it burn on without the match? | Tap one. Then tap the check mark.",
+  "num.i29.why": "more energy comes out than the match put in",
+  "num.i30": "why does no carbon dioxide form? | Tap one. Then tap the check mark.",
+  "num.i30.why": "magnesium oxide forms",
+  "tell.r1": "clean, no soot",
+  "tell.r2": "all the carbon became CO₂",
+  "tell.r3": "no carbon in the fuel",
+  "tell.r4": "enough oxygen",
+  "tell.r5": "more than enough",
+  "tell.r6": "mixed well with air",
+  "tell.r7": "CO₂",
+  "tell.r8": "two O for each C",
+  "tell.r9": "a trained person tests it",
+  "tell.r10": "hardly any soot",
+  "tell.r11": "so that nearly all the carbon becomes CO₂",
+  "tell.r12": "carbon that did not find enough oxygen",
+  "tell.r13": "carbon with only one O each",
+  "tell.r14": "carbon monoxide: everyone out to fresh air at once, then call 911 from outside",
+  "tell.r15": "carbon monoxide gathers: everyone out to fresh air at once, then call 911 from outside",
+  "tell.r16": "carbon monoxide can gather: everyone out to fresh air at once, then call 911 from outside",
+  "tell.r17": "glowing soot",
+  "tell.r18": "half of the oxygen that CO₂ would need",
+  "tell.r19": "everybody out at once, doors shut, call 911 from outside",
+  "tell.r20": "carbon specks",
+  "tell.r21": "carbon monoxide can form: everyone out to fresh air at once, then call 911 from outside",
+  "tell.r22": "carbon monoxide: everyone out to fresh air at once, then call 911 from outside",
+  "tell.r23": "oxygen, but slow and without flame: rusting",
+  "tell.r24": "no oxygen; current makes it hot",
+  "tell.r25": "only the state changes",
+  "tell.r26": "fuel and oxygen, but not enough heat",
+  "tell.r27": "current, no reaction",
+  "tell.r28": "no oxygen: it chars but does not burn",
+  "tell.r29": "much the same sum, but slow, in water, without flame",
+  "tell.r30": "a splitting; no fuel meets oxygen",
+  "tell.r31": "a change of state",
+  "tell.r32": "nuclei join there; it needs no oxygen",
+  "tell.r33": "a reaction that gives light, but no fire",
+  "tell": "what is going on here? | Tap one. Then tap the check mark.",
+  "tell.f": "a fuel and plenty of oxygen: no soot and no carbon monoxide",
+  "tell.p": "soot or carbon monoxide shows it",
+  "tell.n": "fuel, oxygen or heat is missing, or it is a slow or different change"
+ },
+ "jobs": {
+  "number or prediction": "burn-it-on-paper",
+  "sorting with counterexamples": "full-starved-or-none",
+  "make": "balance-the-burning",
+  "find the error": "judge-the-fire-claim"
+ },
+ "left_out": {
+  "fuels and climate": "fossil fuel lessons",
+  "putting out a fire": "a child gets out and calls for help"
+ },
+ "sources": [
+  "https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions",
+  "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations",
+  "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers (row in practice/SAFETY-FACTS.md)",
+  "https://medlineplus.gov/ency/article/000030.htm (clothes on fire: stop, drop and roll)",
+  "https://portal.ct.gov/pura/gas-pipeline-safety/what-to-do-if--you-smell-natural-gas (row in practice/SAFETY-FACTS.md)",
+  "practice/HAZARD-RULE.md"
+ ]
+}

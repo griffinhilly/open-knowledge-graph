@@ -1,0 +1,194 @@
+{
+ "title": "Graphing quadratics",
+ "intro": "You are learning to read a parabola from its equation: which way it opens, where its turning point is, and where it crosses.",
+ "errors": {
+  "looks-at-b-for-the-direction": {
+   "means": "Only the number in front of x² decides the direction.",
+   "next": "Put in a large x, such as 100."
+  },
+  "forgets-the-minus-in-front-of-b": {
+   "means": "The vertex sits at −b/(2a), with a minus in front.",
+   "next": "Compare the heights one step left and right."
+  },
+  "gives-the-y-axis-point": {
+   "means": "The number c is the height at x = 0, not at the vertex.",
+   "next": "Ask which x the vertex has."
+  },
+  "reads-larger-as-wider": {
+   "means": "A larger number in front makes it rise faster, so it is narrower.",
+   "next": "Compare the heights at x = 1."
+  },
+  "thinks-no-crossing-means-no-graph": {
+   "means": "Each x gives a height, so there is a graph without crossings.",
+   "next": "Put in x = 0, 1 and 2."
+  },
+  "gives-the-x-of-the-vertex": {
+   "means": "On the y-axis x is 0, not the x of the vertex.",
+   "next": "Put 0 in for x."
+  },
+  "reads-a-factor-as-a-shift": {
+   "means": "A factor such as 1/4 multiplies each height; it does not shift.",
+   "next": "Compare the heights at x = 0 and x = 4."
+  },
+  "gives-the-point-on-the-mirror": {
+   "means": "The mirror point lies as far on the other side of the line.",
+   "next": "Count the steps to the mirror line."
+  },
+  "mirrors-at-the-wrong-line": {
+   "means": "The mirror line here is x = 2, not another line.",
+   "next": "Count the steps to 2, then go as far again."
+  },
+  "halves-the-gap-only": {
+   "means": "Half the gap is a distance from the first crossing, not the x.",
+   "next": "Add both numbers and halve."
+  },
+  "takes-a-crossing-for-the-vertex": {
+   "means": "At a crossing the height is 0, not the highest or lowest.",
+   "next": "Ask which point lies in the middle."
+  },
+  "thinks-zero-means-none-here": {
+   "means": "This curve begins below the axis, which changes the count.",
+   "next": "Draw the vertex and the two arms."
+  },
+  "takes-each-rise-for-a-line": {
+   "means": "A line has equal steps, and rising alone is not enough.",
+   "next": "Write down the steps between the heights."
+  },
+  "mixes-up-the-two-axes-here": {
+   "means": "Left and right are mirrored, so the mirror line stands upright.",
+   "next": "Fold the picture in your mind."
+  },
+  "measures-from-zero-only": {
+   "means": "The vertex began at the height 3, not at 0.",
+   "next": "Count from 3 down to −1."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim may have sounded right, but it was not tried.",
+   "next": "Put numbers in, or try one case."
+  },
+  "doubts-nothing": {
+   "means": "A line holds a mistake, though the work looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to that answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  },
+  "takes-the-wrong-side": {
+   "means": "A curve that opens up has everything above its vertex. One that opens down has everything below.",
+   "next": "Sketch the vertex and the two arms."
+  }
+ },
+ "tasks": {
+  "find-the-vertex": {
+   "title": "Find the vertex",
+   "about": "This checks that you can work out the vertex. Type x and y with a comma between them, x first, such as −2, 7."
+  },
+  "read-the-curve": {
+   "title": "Read the curve",
+   "about": "This checks that you can read a drawn curve. Type two numbers with a comma between them; for the vertex, x comes first."
+  },
+  "which-way-does-it-open": {
+   "title": "Which way does it open?",
+   "about": "This checks direction, width, mirror line, crossings and slips."
+  },
+  "fold-the-curve": {
+   "title": "Fold the curve",
+   "materials": "thin squared paper, a dark pencil, a ruler",
+   "setup": "The curve today: y = {e}.",
+   "say": "1. Make a table for x = {t}. Check: {v}.\n2. Draw both axes. Mark the points strongly and join them with a smooth curve.\n3. Fold the paper so the two halves lie together. Hold it to the light.\n4. Unfold. At which x is the fold? Check: {m}. Compare with −b/(2a).\n5. Read the vertex ({p}), the height on the y-axis ({c}) and the x-crossings ({z}).\n6. Name two points that lay together. What is equal?\n7. Change only the sign before x². Guess where the vertex goes, then test.",
+   "watch": [
+    {
+     "see": "If one point does not fit the curve:",
+     "means": "A value is wrong, often the square of a negative x.",
+     "next": "Write (−1)² with parentheses."
+    },
+    {
+     "see": "If you joined the points with straight lines:",
+     "means": "There are more points between them.",
+     "next": "Work out one half step."
+    },
+    {
+     "see": "If the fold is not at −b/(2a):",
+     "means": "The minus or the 2 was forgotten.",
+     "next": "Compare with the middle of two equal heights."
+    },
+    {
+     "see": "If you guessed that the vertex stays when the sign changes:",
+     "means": "The number a stands in −b/(2a) too.",
+     "next": "Put the numbers in again."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "para.i1": "Which way does it open? Tap one. Then tap the check mark.",
+  "para.i1.why": "Far out −3x² is stronger than all the rest.",
+  "para.i2": "At which x is the vertex? Tap one. Then tap the check mark.",
+  "para.i2.why": "−8 / (2 · 2). Test the mirror: x = −3 and x = −1 both give −3.",
+  "para.i3": "What is the vertex? Tap one. Then tap the check mark.",
+  "para.i3.why": "The vertex has x = 6/2 = 3, and 9 − 18 + 5 = −4.",
+  "para.i4": "Where does it meet the y-axis? Tap one. Then tap the check mark.",
+  "para.i4.why": "Put in x = 0. Only c is left.",
+  "para.i5": "Does it have a graph? Tap one. Then tap the check mark.",
+  "para.i5.why": "Its lowest point is (0, 1).",
+  "para.i6": "Which curve is narrower? Tap one. Then tap the check mark.",
+  "para.i6.why": "At x = 1 it is already 3 high, the other 1.",
+  "para.i7": "How does it lie beside y = x²? Tap one. Then tap the check mark.",
+  "para.i7.why": "At x = 2 it is 1 high, the other 4.",
+  "para.i8": "Which other point must lie on it? Tap one. Then tap the check mark.",
+  "para.i8.why": "0 is two steps left of 2. Two steps right is 4, with the same height.",
+  "para.i9": "At which x is its vertex? Tap one. Then tap the check mark.",
+  "para.i9.why": "In the middle: (−1 + 5) / 2.",
+  "para.i10": "How often does it meet the x-axis? Tap one. Then tap the check mark.",
+  "para.i10.why": "(x − 2)² = 0 only for 2. The vertex touches the axis.",
+  "para.i11": "What is its highest point? Tap one. Then tap the check mark.",
+  "para.i11.why": "Here b is 0, so the vertex is at x = 0.",
+  "para.i12": "Where does it meet the x-axis? Tap one. Then tap the check mark.",
+  "para.i12.why": "(x + 1)(x + 5) = 0.",
+  "para.i13": "How often does it meet the x-axis? Tap one. Then tap the check mark.",
+  "para.i13.why": "It begins below the axis and rises on both sides.",
+  "para.i14": "How often does it meet the x-axis? Tap one. Then tap the check mark.",
+  "para.i14.why": "Its highest point is below the axis.",
+  "para.i15": "What is the vertex? Tap one. Then tap the check mark.",
+  "para.i15.why": "The heights mirror around x = 2. The equation is y = x² − 4x + 7.",
+  "para.i16": "Is this a line, or can it be a parabola? Tap one. Then tap the check mark.",
+  "para.i16.why": "The steps are 2, 6, 10. They grow by 4 each time: y = 2x² + 1.",
+  "para.i17": "What is its mirror line? Tap one. Then tap the check mark.",
+  "para.i17.why": "It is 0 at 0 and 6, and the middle is 3. It stands upright.",
+  "para.i18": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "para.i18.why": "The x comes first, so the vertex is (4, −6).",
+  "para.i19": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "para.i19.why": "Here a is −1, and −4 / (−2) = 2. The vertex is (2, 5).",
+  "para.i20": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "para.i20.why": "The vertex is (−1, −3). At 0 and −2 it is −1 both times.",
+  "para.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "para.i21.why": "On the y-axis x is 0, so the height is −3. 1 and −3 are the crossings with the x-axis.",
+  "para.i22": "What does the vertex (3, 10) tell you? Tap one. Then tap the check mark.",
+  "para.i22.why": "The second number is the height: 10 meters above the ground.",
+  "para.i23": "For which x is the area largest? Tap one. Then tap the check mark.",
+  "para.i23.why": "The area is 0 at 0 and 10. The vertex lies in the middle: 25 m².",
+  "para.i24": "What is b? Tap one. Then tap the check mark.",
+  "para.i24.why": "−b/2 = 0. Then the y-axis is the mirror.",
+  "para.i25": "What do the two graphs have in common? Tap one. Then tap the check mark.",
+  "para.i25.why": "One is the other, mirrored at the x-axis.",
+  "para.i26": "Somebody gives (1, 2) as the vertex. Which quick check helps? Tap one. Then tap the check mark.",
+  "para.i26.why": "Both are 3. So the mirror stands at 1.",
+  "para.i27": "What is its vertex? Tap one. Then tap the check mark.",
+  "para.i27.why": "All other points lie above it.",
+  "para.i28": "Which graph is a parabola? Tap one. Then tap the check mark.",
+  "para.i28.why": "Without x² it is a straight line.",
+  "para.i29": "What is the height at the vertex? Tap one. Then tap the check mark.",
+  "para.i29.why": "The vertex is at x = 5: 25 − 50 + 21.",
+  "para.i30": "How far does it move? Tap one. Then tap the check mark.",
+  "para.i30.why": "From the height 3 to the height −1."
+ }
+}

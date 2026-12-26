@@ -1,0 +1,597 @@
+{
+ "topic": "factoring-difference-of-squares",
+ "learner": "self",
+ "understand": {
+  "pattern": "a² − b² = (a + b)(a − b); the two middle products cancel",
+  "see": "two terms, a minus between them, both are squares",
+  "roots": "a and b are the roots of the two terms: 9x² = (3x)²",
+  "sum": "a sum such as x² + 9 has no factors with whole numbers in front and no common factor",
+  "first": "take out a common factor first: 2x² − 18 = 2(x² − 9)",
+  "again": "a factor can be a difference of squares again: x⁴ − 16"
+ },
+ "can": {
+  "squares": {
+   "claim": "produce",
+   "does": "factors a difference of two squares"
+  },
+  "back": {
+   "claim": "produce",
+   "does": "multiplies a sum by a difference"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "decides whether the pattern fits, finds both roots, calculates with it and finds slips"
+  },
+  "cut": {
+   "claim": "explain",
+   "does": "cuts a square corner out of a square and lays a rectangle from the rest"
+  }
+ },
+ "errors": {
+  "uses-it-for-a-sum": {
+   "looks": "uses the pattern for a sum",
+   "suggests": "with a plus the middle does not cancel",
+   "next": "multiply your parentheses out"
+  },
+  "gives-both-the-same-sign": {
+   "looks": "gives both parentheses the same sign",
+   "suggests": "then a middle term is left",
+   "next": "multiply out and look for the x-term"
+  },
+  "forgets-to-take-the-root": {
+   "looks": "keeps the square instead of its root",
+   "suggests": "16 is 4 · 4, so 4 belongs in the parentheses",
+   "next": "which number times itself gives it?"
+  },
+  "sees-squares-everywhere": {
+   "looks": "takes a number for a square that is not one",
+   "suggests": "1, 4, 9, 16, 25, 36, 49, 64, 81, 100 are squares",
+   "next": "look for a whole number times itself"
+  },
+  "misses-the-common-factor": {
+   "looks": "misses a common factor",
+   "suggests": "first look what all the terms share",
+   "next": "divide both numbers by the same number"
+  },
+  "thinks-the-middle-is-missing": {
+   "looks": "thinks that an x-term is needed",
+   "suggests": "in this pattern the middle cancels",
+   "next": "multiply (x + 7)(x − 7) out"
+  },
+  "takes-out-a-factor-that-is-not-shared": {
+   "looks": "takes out something that not every term has",
+   "suggests": "a common factor divides each term",
+   "next": "divide every term by it"
+  },
+  "places-the-point-wrongly": {
+   "looks": "puts the decimal point in the wrong place",
+   "suggests": "0.05 · 0.05 is 0.0025",
+   "next": "think of 0.5 as one half"
+  },
+  "takes-the-whole-width": {
+   "looks": "takes the whole gap between the two numbers",
+   "suggests": "101 and 99 are each 1 away from 100",
+   "next": "write 101 = 100 + 1"
+  },
+  "thinks-the-middle-always-cancels": {
+   "looks": "lets the middle vanish without a reason",
+   "suggests": "it cancels because 8 and −8 are opposites",
+   "next": "add the two middle products"
+  },
+  "subtracts-before-squaring": {
+   "looks": "subtracts first and squares then",
+   "suggests": "17² − 13² is not 4²",
+   "next": "work out both squares"
+  },
+  "halves-instead-of-the-root": {
+   "looks": "halves instead of taking the root",
+   "suggests": "8 · 8 is 64, not 16",
+   "next": "which number times itself gives 16?"
+  },
+  "takes-the-wrong-neighbor": {
+   "looks": "takes one neighbor and the number itself",
+   "suggests": "it is one more and one less",
+   "next": "test with 8: 9 · 7"
+  },
+  "sees-primes-too-soon": {
+   "looks": "takes 15 or 35 for prime numbers",
+   "suggests": "both are products",
+   "next": "look for a number that divides it"
+  },
+  "drops-a-part": {
+   "looks": "leaves a part of the square out",
+   "suggests": "all that stands in the parentheses is squared",
+   "next": "cover the ² and read what is under it"
+  },
+  "miscalculates-the-check": {
+   "looks": "makes a slip in the check",
+   "suggests": "8 − 8 is 0 and 8 + 8 is 16",
+   "next": "work out both parentheses once more"
+  },
+  "claims-too-much": {
+   "looks": "says always, or never, where it is only sometimes",
+   "suggests": "some examples fit, others do not",
+   "next": "look for one case that breaks it"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "two-squares-and-a-minus",
+   "can": "squares",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "factor",
+   "items": 8,
+   "params": {
+    "forms": [
+     "squares"
+    ]
+   },
+   "typing": "type two pairs of parentheses, such as (x + 5)(x − 5); their order does not matter"
+  },
+  {
+   "id": "sum-times-difference",
+   "can": "back",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "simplify",
+   "items": 8,
+   "params": {
+    "forms": [
+     "conj"
+    ]
+   },
+   "typing": "type it without parentheses, such as x² − 25; ^ types a square on a keyboard"
+  },
+  {
+   "id": "is-it-a-difference-of-squares",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "dsq",
+    "items": [
+     {
+      "id": "i1",
+      "show": "x² − 81",
+      "a": "(x + 9)(x − 9)",
+      "no": {
+       "(x − 9)(x − 9)": "gives-both-the-same-sign",
+       "(x + 81)(x − 1)": "forgets-to-take-the-root"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "25x² − 4",
+      "a": "(5x + 2)(5x − 2)",
+      "no": {
+       "(25x + 4)(x − 1)": "forgets-to-take-the-root",
+       "(5x − 2)(5x − 2)": "gives-both-the-same-sign"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "x² + 16",
+      "a": "no, there is a plus between",
+      "no": {
+       "yes, it is (x + 4)(x + 4)": "uses-it-for-a-sum",
+       "yes, it is (x + 4)(x − 4)": "uses-it-for-a-sum"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "4x² + 100",
+      "a": "yes, 4(x² + 25)",
+      "no": {
+       "no, it is a sum of squares": "misses-the-common-factor",
+       "yes, (2x + 10)(2x − 10)": "uses-it-for-a-sum"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "x² − 50",
+      "a": "50 is not a square.",
+      "no": {
+       "50 is not a prime number.": "may-be-guessing",
+       "There is no x-term.": "thinks-the-middle-is-missing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "2x² − 50",
+      "a": "take out 2",
+      "no": {
+       "take the root of 2x²": "misses-the-common-factor",
+       "nothing, 50 is not a square": "misses-the-common-factor"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "x⁴ − 81",
+      "a": "(x² + 9)(x + 3)(x − 3)",
+      "no": {
+       "(x² + 9)(x² + 9)": "gives-both-the-same-sign",
+       "(x + 3)²(x − 3)²": "uses-it-for-a-sum"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "49 − y²",
+      "a": "(7 + y)(7 − y)",
+      "no": {
+       "(y + 7)(y − 7)": "takes-the-wrong-sign",
+       "(7 − y)(7 − y)": "gives-both-the-same-sign"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "x² − 9 and (x − 3)²",
+      "a": "no, the square has −6x in it",
+      "no": {
+       "yes, both are made of x and 3": "gives-both-the-same-sign",
+       "only the signs are different": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The product is x² − 144. One factor is x − 12.",
+      "a": "x + 12",
+      "no": {
+       "x − 12": "gives-both-the-same-sign",
+       "x + 144": "forgets-to-take-the-root"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "101 · 99",
+      "a": "100² − 1², so 9,999",
+      "no": {
+       "100² + 1², so 10,001": "uses-it-for-a-sum",
+       "100² − 2², so 9,996": "takes-the-whole-width"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "17² − 13²",
+      "a": "30 · 4",
+      "no": {
+       "4²": "subtracts-before-squaring",
+       "30²": "uses-it-for-a-sum"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A square plate with the side a has a square hole with the side b.",
+      "a": "(a + b)(a − b)",
+      "no": {
+       "(a − b)²": "subtracts-before-squaring",
+       "(a + b)²": "uses-it-for-a-sum"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "x⁶ − 25",
+      "a": "yes, x³ and 5",
+      "no": {
+       "yes, x⁴ and 5": "subtracts-the-exponents",
+       "no, 6 is not a square": "sees-squares-everywhere"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "x³ − 9",
+      "a": "no, x³ is not a square",
+      "no": {
+       "yes, (x + 3)(x − 3)": "sees-squares-everywhere",
+       "yes, because 9 is a square": "sees-squares-everywhere"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "16x² − 9y²",
+      "a": "4x and 3y",
+      "no": {
+       "16x and 9y": "forgets-to-take-the-root",
+       "8x and 4.5y": "halves-instead-of-the-root"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "−x² + 36",
+      "a": "36 − x²",
+      "no": {
+       "x² − 36": "takes-the-wrong-sign",
+       "x² + 36": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "(x + 8)(x − 8)",
+      "a": "−8x and 8x make 0",
+      "no": {
+       "x-terms are always dropped": "thinks-the-middle-always-cancels",
+       "8 and −8 are multiplied": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "x² − 1",
+      "a": "(x + 1)(x − 1)",
+      "no": {
+       "(x − 1)(x − 1)": "gives-both-the-same-sign",
+       "x(x − 1)": "takes-out-a-factor-that-is-not-shared"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "3x² − 12",
+      "a": "3(x + 2)(x − 2)",
+      "no": {
+       "3(x − 2)(x − 2)": "gives-both-the-same-sign",
+       "3(x + 4)(x − 1)": "forgets-to-take-the-root"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1: 9x² − 16\nLine 2: (3x)² − 4²\nLine 3: (3x − 4)(3x − 4)",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: 5x² − 45\nLine 2: 5(x² − 9)\nLine 3: 5(x + 3)(x − 3)",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: x² − 36\nLine 2: x² − 6²\nLine 3: (x + 6)(x − 6)\nLine 4: at x = 10 it is 16 · 4 = 56",
+      "a": "in line 4",
+      "no": {
+       "in line 3": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: x² + 49\nLine 2: x² + 7²\nLine 3: (x + 7)(x + 7)",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Two whole numbers have the sum 20 and the difference 6.",
+      "a": "120",
+      "no": {
+       "36": "subtracts-before-squaring",
+       "26": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "n² − 1 for n = 8 is 63 = 9 · 7.",
+      "a": "13 · 11",
+      "no": {
+       "12 · 11": "takes-the-wrong-neighbor",
+       "13 · 12": "takes-the-wrong-neighbor"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Can n² − 1 be a prime number for a whole n above 2?",
+      "a": "no, it is a product",
+      "no": {
+       "yes, for n = 4 it is 15": "sees-primes-too-soon",
+       "yes, for n = 6 it is 35": "sees-primes-too-soon"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "x² − 0.25",
+      "a": "yes, (x + 0.5)(x − 0.5)",
+      "no": {
+       "yes, (x + 0.05)(x − 0.05)": "places-the-point-wrongly",
+       "no, it is not whole": "claims-too-much"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "(x + 3)² − 16",
+      "a": "x + 3 and 4",
+      "no": {
+       "x and 4": "drops-a-part",
+       "x + 3 and 16": "forgets-to-take-the-root"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Test: x² − 64 = (x + 8)(x − 8)",
+      "a": "x = 10: 36 = 18 · 2",
+      "no": {
+       "x = 8: 0 = 0 · 8": "miscalculates-the-check",
+       "x = 1: −63 = 9 · 7": "takes-the-wrong-sign"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "cut-the-corner",
+   "can": "cut",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "9",
+      "b": "4",
+      "q": "81 and 16",
+      "l": "65",
+      "r": "13 by 5",
+      "f": "25",
+      "d": "5"
+     },
+     {
+      "a": "10",
+      "b": "3",
+      "q": "100 and 9",
+      "l": "91",
+      "r": "13 by 7",
+      "f": "49",
+      "d": "7"
+     },
+     {
+      "a": "8",
+      "b": "5",
+      "q": "64 and 25",
+      "l": "39",
+      "r": "13 by 3",
+      "f": "9",
+      "d": "3"
+     },
+     {
+      "a": "12",
+      "b": "5",
+      "q": "144 and 25",
+      "l": "119",
+      "r": "17 by 7",
+      "f": "49",
+      "d": "7"
+     }
+    ]
+   },
+   "materials": "squared paper, scissors, a pencil, a ruler",
+   "setup": "draw a square with {a} boxes on each side; mark a square of {b} times {b} in one corner",
+   "ask": "how many boxes does the large square have, and how many the small one? ({q}) | cut the small corner off; how many boxes are left? ({l}) | cut the rest along one line into two rectangles and lay them together to one long rectangle; how long and how wide is it? ({r}) | count again: does the number of boxes fit? | write with letters: a for the large side, b for the small one; what is cut, what is laid? | which of your two lengths is the sum, which one the difference? | a friend says that ({a} − {b})² is the same; how many boxes would that be? ({f})",
+   "watch": [
+    {
+     "see": "the two pieces do not fit together",
+     "means": "one of them must be turned",
+     "next": "lay the sides that are {d} long against each other"
+    },
+    {
+     "see": "the length is {a}",
+     "means": "the second piece adds {b} to it",
+     "next": "measure along the whole edge"
+    },
+    {
+     "see": "some boxes are missing",
+     "means": "the small corner was cut at the wrong line",
+     "next": "count the boxes on the edge: {d} are left"
+    },
+    {
+     "see": "the friend seems to be right",
+     "means": "the area of the rest is not a small square",
+     "next": "compare {l} with {f}"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "fresh tasks with a common factor or with x⁴": "no generator form; the statement game has six",
+  "a² + b² with other kinds of numbers": "a later course"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/7-4-factor-special-products",
+  "https://openstax.org/books/elementary-algebra-2e/pages/6-4-special-products"
+ ],
+ "lines": {
+  "dsq.i1": "Factor it. Tap one. Then tap the check mark.",
+  "dsq.i1.why": "9 · 9 = 81, and −9x + 9x cancel.",
+  "dsq.i2": "Factor it. Tap one. Then tap the check mark.",
+  "dsq.i2.why": "(5x)² and 2².",
+  "dsq.i3": "Can the pattern be used? Tap one. Then tap the check mark.",
+  "dsq.i3.why": "(x + 4)(x + 4) has an 8x in it, and (x + 4)(x − 4) ends with −16.",
+  "dsq.i4": "Can it be factored? Tap one. Then tap the check mark.",
+  "dsq.i4.why": "The pattern does not fit, but both terms share 4.",
+  "dsq.i5": "Why does it not split with whole numbers? Tap one. Then tap the check mark.",
+  "dsq.i5.why": "No whole number times itself gives 50.",
+  "dsq.i6": "What is the first step? Tap one. Then tap the check mark.",
+  "dsq.i6.why": "2(x² − 25) = 2(x + 5)(x − 5).",
+  "dsq.i7": "How far can it be factored with whole numbers? Tap one. Then tap the check mark.",
+  "dsq.i7.why": "x² − 9 is a difference of squares again, x² + 9 is not.",
+  "dsq.i8": "Factor it. Tap one. Then tap the check mark.",
+  "dsq.i8.why": "The first term is 49, so 7 stands first in both.",
+  "dsq.i9": "Are they equal? Tap one. Then tap the check mark.",
+  "dsq.i9.why": "Test x = 5: 16 and 4.",
+  "dsq.i10": "What is the other one? Tap one. Then tap the check mark.",
+  "dsq.i10.why": "−12 · 12 = −144.",
+  "dsq.i11": "Which way is right? Tap one. Then tap the check mark.",
+  "dsq.i11.why": "101 = 100 + 1 and 99 = 100 − 1.",
+  "dsq.i12": "What is a quick way? Tap one. Then tap the check mark.",
+  "dsq.i12.why": "(17 + 13)(17 − 13) = 120. And 289 − 169 = 120.",
+  "dsq.i13": "What is left of its area? Tap one. Then tap the check mark.",
+  "dsq.i13.why": "The area is a² − b².",
+  "dsq.i14": "Is this a difference of squares? Tap one. Then tap the check mark.",
+  "dsq.i14.why": "(x³)² = x⁶. So (x³ + 5)(x³ − 5).",
+  "dsq.i15": "Is this a difference of two squares with whole powers? Tap one. Then tap the check mark.",
+  "dsq.i15.why": "Both terms must be squares. A square such as (x²)² = x⁴ has an even exponent, and 3 is odd.",
+  "dsq.i16": "Which two terms stand in the parentheses? Tap one. Then tap the check mark.",
+  "dsq.i16.why": "(4x + 3y)(4x − 3y).",
+  "dsq.i17": "What is it in another order? Tap one. Then tap the check mark.",
+  "dsq.i17.why": "So it is (6 + x)(6 − x).",
+  "dsq.i18": "Why is there no x-term? Tap one. Then tap the check mark.",
+  "dsq.i18.why": "The outer and the inner product are opposites.",
+  "dsq.i19": "Factor it. Tap one. Then tap the check mark.",
+  "dsq.i19.why": "1 is a square: 1 · 1.",
+  "dsq.i20": "Factor it as far as you can. Tap one. Then tap the check mark.",
+  "dsq.i20.why": "First take out 3: 3(x² − 4). Then the pattern fits.",
+  "dsq.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "dsq.i21.why": "One sum and one difference: (3x + 4)(3x − 4).",
+  "dsq.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "dsq.i22.why": "First the common factor, then the pattern.",
+  "dsq.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "dsq.i23.why": "16 · 4 = 64, and 100 − 36 = 64.",
+  "dsq.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "dsq.i24.why": "(x + 7)(x + 7) is x² + 14x + 49.",
+  "dsq.i25": "What is the difference of their squares? Tap one. Then tap the check mark.",
+  "dsq.i25.why": "Sum times difference. The numbers are 13 and 7: 169 − 49.",
+  "dsq.i26": "What is n² − 1 for n = 12? Tap one. Then tap the check mark.",
+  "dsq.i26.why": "(n + 1)(n − 1): the two neighbors of 12. It is 143.",
+  "dsq.i27": "What do you say? Tap one. Then tap the check mark.",
+  "dsq.i27.why": "(n + 1)(n − 1), and both factors are above 1.",
+  "dsq.i28": "Can it be factored? Tap one. Then tap the check mark.",
+  "dsq.i28.why": "0.5 · 0.5 = 0.25.",
+  "dsq.i29": "What are the two “roots” here? Tap one. Then tap the check mark.",
+  "dsq.i29.why": "So it is (x + 3 + 4)(x + 3 − 4) = (x + 7)(x − 1).",
+  "dsq.i30": "Which x gives a quick check? Tap one. Then tap the check mark.",
+  "dsq.i30.why": "At 8 it is 16 · 0, at 1 it is 9 · (−7)."
+ }
+}

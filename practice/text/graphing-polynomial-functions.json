@@ -1,0 +1,185 @@
+{
+ "title": "Sketching polynomial graphs",
+ "intro": "You are learning how to sketch a polynomial from its factors, without a long table.",
+ "errors": {
+  "adds-the-factors": {
+   "means": "You added where the factors are multiplied.",
+   "next": "Put 0 in and write out the product."
+  },
+  "does-not-look-at-the-ends": {
+   "means": "Your zeros fit, but the ends do not. The sign in front turns the graph over.",
+   "next": "Put in a large x."
+  },
+  "forgets-the-number-in-front": {
+   "means": "Your zeros fit, but a height does not. A number in front changes all heights, not the zeros.",
+   "next": "Put 0 in and compare."
+  },
+  "forgets-the-real-box": {
+   "means": "You allowed cuts that are too large. Each side is cut at both of its corners.",
+   "next": "Work out how long the side is after the cuts."
+  },
+  "forgets-the-square": {
+   "means": "You took a squared factor only once.",
+   "next": "Write it out twice."
+  },
+  "misreads-a-factored-square": {
+   "means": "Your numbers are not the zeros.",
+   "next": "Factor to the end, set each factor to 0 and put your number in."
+  },
+  "misses-a-zero": {
+   "means": "One factor is 0 there, so the whole product is 0.",
+   "next": "Put the number in."
+  },
+  "misses-the-flat-place": {
+   "means": "Three or more equal factors make the graph flat there, not straight or cornered.",
+   "next": "Work out a point one tenth beside it."
+  },
+  "misses-the-one-less-here": {
+   "means": "You miscounted the turns. There is at least one turn between two neighboring zeros.",
+   "next": "Draw a wave through the zeros."
+  },
+  "misses-the-real-slip": {
+   "means": "You named a step that is right, or passed over the wrong one.",
+   "next": "Compare each line with the line above it."
+  },
+  "mixes-up-cross-and-touch": {
+   "means": "An odd number of equal factors changes the sign. An even number does not.",
+   "next": "Find the sign left and right of the zero."
+  },
+  "overlooks-the-factor-x": {
+   "means": "You did not see the zero 0. The letter x alone is a factor too.",
+   "next": "Put 0 in."
+  },
+  "picks-a-graph-without-the-mirror": {
+   "means": "Your rule gives different heights at x and −x.",
+   "next": "Work out the heights at 1 and at −1."
+  },
+  "picks-an-example-that-fits": {
+   "means": "Your example agrees with the claim. You need one that breaks it.",
+   "next": "Count its zeros."
+  },
+  "slips-in-the-arithmetic": {
+   "means": "Your plan may be right, but one product or sum is off.",
+   "next": "Work that step out again on paper."
+  },
+  "slips-with-the-signs-of-the-product": {
+   "means": "You lost a sign. An even number of negative factors gives plus.",
+   "next": "Count the negative factors."
+  },
+  "takes-the-most-for-the-count": {
+   "means": "You read a limit as a fixed number. The degree only gives the most.",
+   "next": "Think of an example with fewer."
+  },
+  "takes-the-wrong-pieces": {
+   "means": "You swapped above and below.",
+   "next": "Test one number in each piece, and put 0 in first."
+  },
+  "tests-more-than-needed": {
+   "means": "One test point is enough. The graph changes sides only at a zero.",
+   "next": "Ask what would have to lie between two test points."
+  },
+  "underrates-the-plan": {
+   "means": "The plan does tell you this, since you know the ends and the zeros.",
+   "next": "Ask what is still free after the plan."
+  }
+ },
+ "tasks": {
+  "zeros-from-factors": {
+   "title": "Zeros from factors",
+   "about": "This checks that you can read the zeros from the factors. Type them all with commas between them."
+  },
+  "arrows-first": {
+   "title": "Arrows first",
+   "about": "This checks that you can pick the two end arrows. Tap one picture."
+  },
+  "cross-or-touch": {
+   "title": "Cross or touch",
+   "about": "This checks what a graph does at its zeros, where it lies and how often it turns."
+  },
+  "sketch-before-you-plot": {
+   "title": "Sketch before you plot",
+   "materials": "Squared paper, a pencil, a colored pencil.",
+   "setup": "Draw an x-axis from −4 to 5. Leave room for heights from −16 to 16. The rule is {f}.",
+   "say": "Say where the ends go and draw two short arrows. Check: {e}.\nMark the zeros and note cross or touch. Check: {z}. Mark the point on the y-axis, at height {y}.\nSketch the whole curve in pencil without working out more.\nNow work out the heights at {t}. Check: {v}.\nDraw the curve through these points in color. What did the plan get right, and what could it not know?",
+   "watch": [
+    {
+     "see": "If your curve crosses where it should touch:",
+     "means": "A factor that stands twice keeps its sign.",
+     "next": "Work out one point on each side of this zero."
+    },
+    {
+     "see": "If the hills of your sketch are too high or too low:",
+     "means": "The plan does not tell heights, so that is no mistake.",
+     "next": "Take the heights from the points."
+    },
+    {
+     "see": "If your curve has one turn too many:",
+     "means": "Degree 3 allows two turns at most.",
+     "next": "Count the turns and smooth out the smallest."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "gpf.i1": "What does the graph do there? Tap one. Then tap the check mark.",
+  "gpf.i1.why": "The factor stands twice, so the sign does not change.",
+  "gpf.i2": "What does the graph do there? Tap one. Then tap the check mark.",
+  "gpf.i2.why": "The factor stands once: below 0 before 2, above 0 after it.",
+  "gpf.i3": "What does the graph do there? Tap one. Then tap the check mark.",
+  "gpf.i3.why": "An odd number of equal factors: the sign changes. At 1.1 it is only 0.001.",
+  "gpf.i4": "What does the graph do there? Tap one. Then tap the check mark.",
+  "gpf.i4.why": "x⁴ is above 0 on both sides, and 0.1⁴ is only 0.0001.",
+  "gpf.i5": "Where does it cross the y-axis? Tap one. Then tap the check mark.",
+  "gpf.i5.why": "1 · (−2) · (−4) = 8.",
+  "gpf.i6": "Where does it cross the y-axis? Tap one. Then tap the check mark.",
+  "gpf.i6.why": "(−3)² · 1 = 9.",
+  "gpf.i7": "Where does it cross the y-axis? Tap one. Then tap the check mark.",
+  "gpf.i7.why": "The factor x² is 0 there, so the product is 0.",
+  "gpf.i8": "Which rule fits? Tap one. Then tap the check mark.",
+  "gpf.i8.why": "Each factor is 0 at its zero, and x³ goes up on the right.",
+  "gpf.i9": "Which rule fits? Tap one. Then tap the check mark.",
+  "gpf.i9.why": "The factor for 4 stands twice, the factor x once.",
+  "gpf.i10": "Which rule fits? Tap one. Then tap the check mark.",
+  "gpf.i10.why": "1 − x² has its hill between the zeros.",
+  "gpf.i11": "Which rule fits? Tap one. Then tap the check mark.",
+  "gpf.i11.why": "At 0 the product is −6 without a number in front.",
+  "gpf.i12": "Where is it above the axis? Tap one. Then tap the check mark.",
+  "gpf.i12.why": "At 0 it is 12, at 2 it is −10, at 5 it is 32.",
+  "gpf.i13": "Where is it above the axis? Tap one. Then tap the check mark.",
+  "gpf.i13.why": "The square is never below 0, so x − 3 decides.",
+  "gpf.i14": "How many turning points may it have? Tap one. Then tap the check mark.",
+  "gpf.i14.why": "The limit is 4. The ends go opposite ways, so the number of turns is even.",
+  "gpf.i15": "How many turning points does it need at least? Tap one. Then tap the check mark.",
+  "gpf.i15.why": "Between two neighboring zeros it must turn at least once.",
+  "gpf.i16": "What are the zeros? Tap one. Then tap the check mark.",
+  "gpf.i16.why": "x(x² − 9) = x(x − 3)(x + 3).",
+  "gpf.i17": "What are the zeros? Tap one. Then tap the check mark.",
+  "gpf.i17.why": "x(x − 3)². At 3 it touches the axis.",
+  "gpf.i18": "What are the real zeros? Tap one. Then tap the check mark.",
+  "gpf.i18.why": "Every term is 0 or more, and 4 is always added.",
+  "gpf.i19": "What do you still not know? Tap one. Then tap the check mark.",
+  "gpf.i19.why": "For this you work out more points between the zeros.",
+  "gpf.i20": "How many test points show whether it is above or below? Tap one. Then tap the check mark.",
+  "gpf.i20.why": "Without a zero it cannot change sides.",
+  "gpf.i21": "Which one shows that Pia is wrong? Tap one. Then tap the check mark.",
+  "gpf.i21.why": "It has degree 4 and only the zeros 0 and 1.",
+  "gpf.i22": "Which one shows that Raj is wrong? Tap one. Then tap the check mark.",
+  "gpf.i22.why": "Every even number of equal factors makes it touch. (x − 1)³ crosses.",
+  "gpf.i23": "Which x make sense? Tap one. Then tap the check mark.",
+  "gpf.i23.why": "At x = 5 two cuts take up the whole side.",
+  "gpf.i24": "Which of these x gives the largest volume? Tap one. Then tap the check mark.",
+  "gpf.i24.why": "1 gives 64, 2 gives 72, 3 gives 48.",
+  "gpf.i25": "What went wrong? Tap one. Then tap the check mark.",
+  "gpf.i25.why": "(x + 1)² is above 0 on both sides of −1.",
+  "gpf.i26": "What went wrong? Tap one. Then tap the check mark.",
+  "gpf.i26.why": "−1 · (−2) · 4 = 8, so it lies above.",
+  "gpf.i27": "What went wrong? Tap one. Then tap the check mark.",
+  "gpf.i27.why": "The zeros are 0 (touched) and 4 (crossed).",
+  "gpf.i28": "How often does it meet the x-axis? Tap one. Then tap the check mark.",
+  "gpf.i28.why": "x² + 4 is never 0 for real x.",
+  "gpf.i29": "Which rule has this mirror form? Tap one. Then tap the check mark.",
+  "gpf.i29.why": "x² − 16 has the same value for x and −x.",
+  "gpf.i30": "What do both graphs share? Tap one. Then tap the check mark.",
+  "gpf.i30.why": "3 · 0 is 0. All other heights are three times as large."
+ }
+}

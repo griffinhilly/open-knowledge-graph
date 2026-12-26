@@ -19,61 +19,93 @@ status: validated
 # Factor Theorem
 
 ## Core Idea
-The Factor Theorem is a corollary of the Remainder Theorem: (x - c) is a factor of f(x) if and only if f(c) = 0. In other words, c is a zero (root) of f(x) exactly when (x - c) divides f(x) evenly. This connects the algebraic concept of factoring with the graphical concept of x-intercepts: every zero of the polynomial corresponds to a linear factor.
+The factor theorem says that x − c is a factor of a polynomial f(x) exactly when f(c) = 0. “Exactly when” means both ways. A factor gives a zero, and a zero gives a factor.
+
+For example, x³ − 7x + 6 is 0 at x = 1, so x − 1 is a factor. Divide by it, and you are left with x² + x − 6. This rest is one degree lower and easier. The other zeros are the zeros of the rest.
 
 ## How It's Best Learned
-Given a polynomial and a candidate zero, use synthetic division or direct evaluation to test whether it is a root. If the remainder is 0, write the factorization. Practice finding all factors of a polynomial by combining the factor theorem with the rational root theorem. Connect zeros to x-intercepts on the graph.
+1. Multiply (x − 1)(x − 2)(x + 3) to get x³ − 7x + 6. Put in 1, 2 and −3. You always get 0.
+2. Put in 3. You get 12, so x − 3 is no factor.
+3. Begin with a new one, x³ − 2x² − 5x + 6. Try 1, which gives 0.
+4. Divide by x − 1. You get x² − x − 6.
+5. Factor that into (x − 3)(x + 2).
+6. Draw a graph and look for the zeros 1, 3 and −2.
+
+If you are stuck, ask for which x the factor is 0. Put that number into the polynomial.
 
 ## Common Misconceptions
-- Confusing roots (values of x where f(x) = 0) with factors ((x - c) divides f(x)).
-- Forgetting the sign: if c is a root, the factor is (x - c), not (x + c).
-- Thinking the factor theorem provides a method for finding roots (it only tests candidates; the rational root theorem provides candidates).
+- “f(3) = 0, so x + 3 is a factor.” The factor x + 3 is 0 at −3. Here the factor is x − 3.
+- “9 is divisible by 3, so x + 3 divides x² + 9.” Putting in −3 gives 18, not 0.
+- “The theorem finds the zeros.” It only tests a number.
+- “x³ + x² − 12x has the zeros 3 and −4.” It has 0 as well, because of the factor x.
 
 ## Questions
 
 ```yaml
-- question: "You are told that f(3) = 0. Which of the following is therefore a factor of f(x)?"
+- question: "You know that f(3) = 0. Which is a factor of f(x)?"
   type: multiple-choice
   options:
-    - "(x + 3)"
-    - "(x − 3)"
-    - "(3x)"
-    - "(x · f(3))"
+    - "x + 3"
+    - "x − 3"
+    - "3x"
+    - "x³"
   answer: 1
-  explanation: "The Factor Theorem states: if c is a root (f(c) = 0), then (x − c) is a factor. With c = 3, the factor is (x − 3), not (x + 3). The sign flip is the most common error: students see the root '3' and write '+3' in the factor. Remember the factor always uses subtraction: (x minus the root)."
+  explanation: "The factor x − 3 is 0 at 3. The factor x + 3 would belong to f(−3) = 0."
 
-- question: "A student evaluates f(2) = 0 for the polynomial f(x) = x³ − 6x² + 11x − 6. What is the correct next step to find all remaining roots?"
+- question: "x³ − 6x² + 11x − 6 is 0 at x = 2. What is left after dividing by x − 2?"
   type: multiple-choice
   options:
-    - "Evaluate f at several other integers until finding values where f(c) = 0, then list all such c as roots"
-    - "Divide f(x) by (x − 2) to obtain a quotient polynomial of lower degree, then factor or solve that quotient"
-    - "Apply the quadratic formula to f(x) after substituting x = 2 into the quadratic terms"
-    - "Conclude that x = 2 is the only root, since the Factor Theorem was already applied"
-  answer: 1
-  explanation: "Once (x − 2) is confirmed as a factor, synthetic or long division peels it off: f(x) ÷ (x − 2) gives a degree-2 quotient that can be factored by inspection or the quadratic formula. This 'testing and peeling' process dismantles the polynomial one factor at a time. Option A is the brute-force approach and misses the efficiency of division; option D incorrectly assumes a cubic has only one real root."
+    - "x² − 6x + 11"
+    - "x² − 8x + 27"
+    - "x² − 4x + 3"
+    - "x² + 4x − 3"
+  answer: 2
+  explanation: "The bottom row in synthetic division, a short way to divide, is 1, −4, 3, 0. Next, x² − 4x + 3 = (x − 1)(x − 3), so the zeros are 1, 2 and 3."
 
-- question: "The Factor Theorem tells you which values of c to test as potential roots of a polynomial."
+- question: "The factor theorem tells you which numbers to try."
   type: true-false
   answer: false
-  explanation: "The Factor Theorem only confirms or refutes a candidate: if you evaluate f(c) and get 0, the theorem tells you (x − c) is a factor. It does not supply the candidates to try. That job belongs to the Rational Root Theorem, which lists all possible rational roots based on the leading coefficient and constant term. The two theorems work in tandem: Rational Root Theorem provides the candidates; Factor Theorem tests them."
+  explanation: "It only tests a number that you bring. The rational root theorem tells which ones are worth trying."
 
-- question: "If (x − c) is a factor of f(x), then the graph of y = f(x) crosses or touches the x-axis at the point (c, 0)."
+- question: "If x − 4 is a factor of f(x), the graph of f meets the x-axis at 4."
   type: true-false
   answer: true
-  explanation: "This is the geometric leg of the three-way equivalence at the heart of the Factor Theorem: c is a zero of f (f(c) = 0) ↔ (x − c) is a factor of f(x) ↔ the graph of y = f(x) has an x-intercept at (c, 0). Each description says the same thing in a different language — algebraic (root), algebraic-structural (factor), and geometric (intercept)."
+  explanation: "Then f(4) = 0, so the graph crosses or touches the axis there. A factor x − 2i gives no such point, since 2i is not on that axis."
 
-- question: "Explain the three-way equivalence stated in the Factor Theorem, connecting the concepts of a zero, a factor, and an x-intercept."
+- question: "“4 is a zero of f”, “x − 4 is a factor of f(x)”, “the graph meets the x-axis at 4”: why do these three say the same?"
   type: short-answer
-  answer: "For a polynomial f(x), these three statements are all equivalent — if any one is true, all three are true: (1) c is a zero of f, meaning f(c) = 0; (2) (x − c) is a factor of f(x), meaning f(x) = (x − c)·q(x) for some polynomial q with no remainder; (3) (c, 0) is an x-intercept of the graph of y = f(x). Finding a root graphically tells you a factor; confirming a factor algebraically tells you an x-intercept. The theorem bridges the algebraic and geometric representations of polynomials."
-  explanation: "This three-way equivalence is what makes the Factor Theorem powerful rather than a mere corollary of the Remainder Theorem. It means you can move freely between representations: use a graph to spot an approximate intercept, test the nearby integer with f(c), and if it's zero, write the factor and divide it out. Each representation gives you information the others make use of."
+  answer: "A zero means f(4) = 0. Then the remainder on division by x − 4 is 0, so x − 4 is a factor. And f(4) = 0 means that the point (4, 0) lies on the graph."
+  explanation: "It also works backward: a factor x − 4 makes the product 0 at 4."
 ```
 
 ## Explainer
 
-The **Remainder Theorem**, your prerequisite, tells you that when you divide a polynomial f(x) by (x − c), the remainder is exactly f(c). The Factor Theorem asks: what if the remainder is zero? If f(c) = 0, then (x − c) divides f(x) with no remainder — meaning (x − c) is a **factor** of f(x). And if (x − c) is a factor, then substituting x = c into f(x) gives zero. These two directions together form an "if and only if": c is a root of f exactly when (x − c) is a factor.
+Start with a product:
 
-This creates a three-way equivalence connecting algebra and geometry. For a polynomial f(x): (1) c is a **zero** — f(c) = 0. (2) (x − c) is a **factor** — f(x) = (x − c) · q(x) for some polynomial q. (3) c is an **x-intercept** — the graph of y = f(x) crosses or touches the x-axis at the point (c, 0). These three descriptions say the same thing. When you find a root graphically, you know the factor. When you confirm a factor algebraically, you know the intercept.
+(x − 1)(x − 2)(x + 3) = x³ − 7x + 6
 
-In practice, the theorem is used as a testing and peeling tool. Suppose f(x) = x³ − 6x² + 11x − 6 and you suspect x = 2 is a root. Evaluate: f(2) = 8 − 24 + 22 − 6 = 0. ✓ So (x − 2) is a factor. Divide f(x) by (x − 2) — using synthetic division or long division — to get the quotient q(x) = x² − 4x + 3. Now factor q: (x − 1)(x − 3). The full factorization is (x − 2)(x − 1)(x − 3), and all three roots appear as the constants with reversed sign: 1, 2, 3.
+Put in 1, then 2, then −3. You get 0 each time, because one factor is 0.
 
-Notice what the theorem does and does not do: it **confirms** a root and **extracts** the corresponding factor, but it does not tell you which c to try first. That job belongs to the Rational Root Theorem, which provides the candidates. The Factor Theorem is the test — once you have a candidate, evaluate f(c); if the result is zero, you've found a factor. Together, these two tools let you systematically dismantle a polynomial into linear (and eventually irreducible quadratic) pieces, which is the foundation for everything from solving higher-degree equations to analyzing rational functions.
+Now go backward. You are given only x³ − 7x + 6, and you find that 1 gives 0. Is x − 1 a factor?
+
+When you divide a polynomial f(x) by x − c, the number left over is f(c). This number is called the remainder. Here the remainder is f(1) = 0, so x − 1 divides without a remainder.
+
+This is the **factor theorem**: x − c is a factor exactly when f(c) = 0.
+
+A **zero** is a number that makes the polynomial 0. A **factor** is one of the parts that are multiplied. With the theorem you can peel off one factor after another. Each time, what is left has a lower **degree**, which is its greatest exponent.
+
+**One example from start to end.** Take apart x³ − 2x² − 5x + 6.
+
+Try 1: 1 − 2 − 5 + 6 = 0. So x − 1 is a factor.
+
+Divide by x − 1. Synthetic division, a short way to divide, gives 1, −1, −6 and then 0. So what is left is x² − x − 6, which is (x − 3)(x + 2).
+
+The zeros are 1, 3 and −2.
+
+Check 3: 27 − 18 − 15 + 6 = 0. Check −2: −8 − 8 + 10 + 6 = 0. Both work.
+
+On a graph, every real zero is a point on the x-axis.
+
+The theorem works both ways. A factor x − c always means that c is a zero, because the factor is 0 there.
+
+One thing the theorem does not do: it does not tell you which number to try. It only tests the number that you bring.

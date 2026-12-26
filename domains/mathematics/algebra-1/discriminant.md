@@ -20,63 +20,81 @@ status: validated
 # The Discriminant
 
 ## Core Idea
-The discriminant is the expression b² − 4ac from inside the square root of the quadratic formula. Its value determines the number and type of solutions to ax² + bx + c = 0 without actually solving the equation. If b² − 4ac > 0, there are two distinct real solutions. If b² − 4ac = 0, there is exactly one real solution (a repeated root). If b² − 4ac < 0, there are no real solutions (the solutions are complex numbers). The discriminant also has a geometric interpretation: it tells you how many times the parabola y = ax² + bx + c crosses the x-axis.
+The discriminant is D = b² − 4ac. It is the part under the root in the quadratic formula. If D is above 0, there are two real solutions. Real numbers are all the numbers on the number line. If D = 0, there is one solution, and if D is below 0, there is no real solution. On a graph, the parabola meets the x-axis twice, once or never. So you know how many solutions there are before you solve.
 
 ## How It's Best Learned
-Compute the discriminant for several quadratics, predict the number of solutions, then solve to verify. Connect to graphing: show parabolas that cross the x-axis twice (D > 0), touch it once (D = 0), and miss it entirely (D < 0). Practice using the discriminant to answer "how many solutions?" questions without solving. Include word problems where the discriminant determines whether a scenario is possible.
+1. Bring the equation to the form “… = 0”. Write down a, b and c with their signs.
+2. Work out b² first, then 4ac, and then subtract.
+3. Try three equations. For x² − 5x + 6 you get 25 − 24 = 1, so two solutions. For x² − 6x + 9 you get 36 − 36 = 0, so one. For x² + 2x + 5 you get 4 − 20 = −16, so none.
+4. Solve the first two and compare.
+5. Draw all three and count the meetings with the x-axis.
+6. Try a story: can a ball that is 16t − 4t² + 5 meters high reach 25 meters?
+
+If you get stuck, put each number into parentheses: (−5)² − 4 · (1) · (6).
 
 ## Common Misconceptions
-- Computing b² − 4ac incorrectly (forgetting to square b, or computing b² − 4a × c with wrong grouping).
-- Thinking D = 0 means "no solution" instead of "one repeated solution."
-- Confusing "no real solutions" with "no solutions at all" — complex solutions exist but are beyond algebra 1.
+- “D = 0 means no solution.” It means one solution, −b/(2a).
+- “D = 25, so the solution is 25.” D only tells how many there are.
+- “b = −3, so b² = −9.” The square is 9.
+- “x² + 4x = −4 has c = −4.” First bring it to 0, and then c = 4.
+- A negative D does not always mean a mistake. It can mean that there is no real solution.
 
 ## Questions
 
 ```yaml
-- question: "A ball is launched upward. Its height in meters at time t is h(t) = −4t² + 16t + 5. An engineer wants to know if the ball ever reaches 25 meters. Setting h(t) = 25 gives 4t² − 16t + 20 = 0. What does the discriminant tell the engineer?"
+- question: "A ball is 16t − 4t² + 5 meters high after t seconds. For 25 meters you get 4t² − 16t + 20 = 0. What does the discriminant tell?"
   type: multiple-choice
   options:
-    - "D = (16)² − 4(4)(20) = 256 − 320 = −64; the ball never reaches 25 meters — no real solution exists"
-    - "D = 16² + 4(4)(20) = 576; the ball reaches 25 meters at two times"
-    - "D = (−4)² − 4(16)(20) = −1264; the setup equation must be wrong"
-    - "More information is needed — the discriminant counts solutions but cannot determine if the height is achievable"
-  answer: 0
-  explanation: "Computing D = b² − 4ac = (−16)² − 4(4)(20) = 256 − 320 = −64. Since D < 0, there is no real time when the ball reaches 25 meters. This is the discriminant's practical power: a single calculation settles the existence question without solving the full equation. Option B incorrectly adds instead of subtracting 4ac — a common arithmetic error that produces a positive discriminant and a false positive answer."
-
-- question: "For the quadratic 9x² − 12x + 4 = 0, the discriminant is (−12)² − 4(9)(4) = 144 − 144 = 0. What does this tell us about the solutions?"
-  type: multiple-choice
-  options:
-    - "There are no real solutions — a zero discriminant means no output"
-    - "There are two distinct real solutions, one positive and one negative"
-    - "There is exactly one real solution, a repeated root at x = −b/2a = 2/3"
-    - "There are two complex solutions that cancel each other out"
+    - "It is 576, so the ball gets there twice."
+    - "It is −64, so the ball needs 64 seconds."
+    - "It is −64, so the ball never gets that high."
+    - "It is 0, so the ball just gets there."
   answer: 2
-  explanation: "D = 0 means the ± in the quadratic formula contributes nothing: both solutions collapse to x = −b/2a = 12/18 = 2/3. This is a repeated root, not zero solutions. Geometrically, the parabola's vertex sits exactly on the x-axis and touches it at one point. Option A is the most common error: confusing 'discriminant equals zero' with 'no solution.' Zero solutions corresponds to D < 0, not D = 0."
+  explanation: "You get (−16)² − 4 · 4 · 20 = 256 − 320 = −64. The value 576 comes out if you add the two parts. The highest point of the ball is 21 meters."
 
-- question: "If the discriminant of a quadratic is positive but not a perfect square, the quadratic cannot be factored over the integers and the solutions are irrational."
+- question: "The discriminant of 9x² − 12x + 4 = 0 is 144 − 144 = 0. What do you know?"
+  type: multiple-choice
+  options:
+    - "There is no real solution."
+    - "There is one real solution, 2/3."
+    - "There is one real solution, 0."
+    - "There are two, 2/3 and −2/3."
+  answer: 1
+  explanation: "The one solution is −b/(2a) = 12/18 = 2/3. Check: 9 · 4/9 − 12 · 2/3 + 4 = 4 − 8 + 4 = 0."
+
+- question: "If a, b and c are whole numbers and D is above 0 but no square number, the equation has two solutions and cannot be factored with whole numbers."
   type: true-false
   answer: true
-  explanation: "A perfect-square discriminant (like 9, 25, 100) yields rational solutions — the square root simplifies, and the quadratic factors nicely over the integers. A positive but non-perfect-square discriminant (like 5, 7, 11) produces an irreducible square root, giving irrational solutions. This means integer factoring is impossible, and the quadratic formula is the only path to exact answers. The discriminant thus tells you not just how many solutions exist, but what kind."
+  explanation: "The root stays in the solutions. For example, x² − 4x − 1 = 0 has D = 20 and the solutions 2 ± √5."
 
-- question: "A discriminant of zero means the quadratic equation has no real solution."
+- question: "A discriminant of 0 means that there is no real solution."
   type: true-false
   answer: false
-  explanation: "This is the most persistent misconception about the discriminant. D = 0 means exactly one real solution (a repeated root), where the formula gives x = −b/2a. Geometrically, the parabola's vertex touches the x-axis at exactly one point — not zero. 'No real solution' corresponds to D < 0, where the parabola floats above or below the x-axis without intersecting it. Confusing D = 0 with 'no solution' is a very common exam error."
+  explanation: "There is one, −b/(2a). The vertex of the parabola touches the x-axis. “None” belongs to D below 0."
 
-- question: "Explain the geometric meaning of the discriminant. How does each of the three cases (D > 0, D = 0, D < 0) correspond to the graph of y = ax² + bx + c?"
+- question: "What do the three cases of the discriminant look like on the graph of y = ax² + bx + c?"
   type: short-answer
-  answer: "The solutions of ax² + bx + c = 0 are the x-intercepts of y = ax² + bx + c. D > 0 means two distinct real solutions — the parabola crosses the x-axis at two points. D = 0 means one repeated solution — the parabola's vertex touches the x-axis at exactly one point. D < 0 means no real solutions — the parabola is entirely above or entirely below the x-axis and never intersects it."
-  explanation: "The geometric interpretation connects algebra to the graph in a direct way: the discriminant doesn't just predict the number of solutions abstractly, it tells you the visual relationship between the parabola and the x-axis. This also explains why D < 0 produces complex (not real) solutions: to find where a parabola that misses the x-axis 'would' intersect it, you need to extend to complex numbers."
+  answer: "If D is above 0, the curve crosses the x-axis at two points. If D = 0, its vertex touches the axis. If D is below 0, it lies wholly above or below the axis."
+  explanation: "The solutions of ax² + bx + c = 0 are the places where the height is 0."
 ```
 
 ## Explainer
 
-You already know the quadratic formula: x = (−b ± √(b² − 4ac)) / 2a. The **discriminant** is simply the expression under the square root, D = b² − 4ac. The reason it deserves its own name is that it single-handedly determines the nature of the solutions before you do any division or subtraction. It is a diagnostic tool built into the formula.
+The quadratic formula is x = (−b ± √D) / (2a). In it, D = b² − 4ac is called the discriminant. Only D decides whether the sign ± brings two numbers, one or none.
 
-The logic is geometric as well as algebraic. The parabola y = ax² + bx + c intersects the x-axis exactly where y = 0, i.e., at the solutions of the quadratic equation. If D > 0, the square root is a positive real number, and the ± gives two distinct values — two x-intercepts. If D = 0, the square root is zero, and the ± produces the same value both times: x = −b/2a. This is the vertex of the parabola sitting exactly on the x-axis — one **repeated root**. If D < 0, you are taking the square root of a negative number, which has no real value — the parabola misses the x-axis entirely, floating above or below it.
+There are three cases, and each has its picture. If D is above 0, you add the root once and subtract it once. The parabola crosses the x-axis twice. If D = 0, both ways give the same number. The curve only touches the axis. If D is below 0, no real number is the root. The curve never meets the axis. Later you will meet numbers that go further.
 
-The discriminant also tells you about the quality of the solutions. If D is a perfect square (like 9, 25, 100), then the solutions are rational numbers — the quadratic factors nicely over the integers. If D > 0 but not a perfect square (like 7 or 11), the solutions are irrational, involving an irreducible square root. This means factoring over integers is impossible; the quadratic formula is the only clean route to exact solutions.
+Here is a full example. Does 3x² − 5x + 1 = 0 have solutions, and of which kind?
 
-A practical use of the discriminant is checking feasibility without solving. Suppose a projectile's height is h(t) = −5t² + 20t + 3, and you want to know whether it ever reaches a height of 30 meters. Setting h(t) = 30 gives −5t² + 20t − 27 = 0, or equivalently 5t² − 20t + 27 = 0. Compute D = (−20)² − 4(5)(27) = 400 − 540 = −140. Since D < 0, there is no real time when the projectile reaches 30 meters — the answer is no, without solving. The discriminant lets you answer existence questions about solutions before you ever commit to the full calculation.
+Read off a = 3, b = −5 and c = 1. Then work out D:
+D = (−5)² − 4 · 3 · 1 = 25 − 12 = 13
+
+The value 13 is above 0, so there are two real solutions. It is not a square number, so they keep a root: (5 ± √13) / 6. These are about 1.43 and 0.23.
+
+Check them. Their sum is about 1.66, close to 5/3, as the formula says it should be. Put 0.23 into the equation: 3 · 0.0529 − 1.15 + 1 is about 0.01, which is nearly 0.
+
+Square numbers are special. If a, b and c are whole and D is 1, 4, 9, 25 and so on, you can factor the expression.
+
+Here is a use. Can a fence of 20 m go around a garden of 30 m²? One side is x, the other 10 − x. So x(10 − x) = 30, which becomes x² − 10x + 30 = 0. Here D = 100 − 120 = −20. It cannot be done.
 
 

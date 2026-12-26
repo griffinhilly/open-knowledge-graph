@@ -1,0 +1,203 @@
+{
+ "title": "Counting principles",
+ "intro": "You are learning when to multiply, add, subtract or divide in a count. The plan you choose decides whether the number is right.",
+ "errors": {
+  "doubts-nothing": {
+   "means": "The last line looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "claims-too-much": {
+   "means": "A true special case may have been taken for a rule.",
+   "next": "Look for one case in which the facts hold and the claim fails."
+  },
+  "may-be-guessing": {
+   "means": "May be a guess.",
+   "next": "Say in your own words what is asked."
+  },
+  "adds-where-it-multiplies": {
+   "means": "Every way of the first step goes with every way of the second.",
+   "next": "Draw the first two branches of a tree."
+  },
+  "multiplies-where-it-adds": {
+   "means": "“either this or that” puts two lists one after the other.",
+   "next": "Write the first results of each case."
+  },
+  "counts-the-overlap-twice": {
+   "means": "A result in both lists is counted twice.",
+   "next": "Ask which results lie in both."
+  },
+  "forgets-what-was-used-up": {
+   "means": "Without repeats one fewer is left each time.",
+   "next": "Write how many are left for each place."
+  },
+  "takes-away-although-repeats-are-allowed": {
+   "means": "Nothing is used up here.",
+   "next": "Ask whether the same thing may come again."
+  },
+  "overlooks-equal-results": {
+   "means": "The order makes no difference here.",
+   "next": "Write two rows that mean the same."
+  },
+  "divides-although-order-counts": {
+   "means": "Each order is a result of its own.",
+   "next": "Swap two items: is it a new result?"
+  },
+  "forgets-to-take-the-rest": {
+   "means": "“at least one” is all minus none.",
+   "next": "Write what the opposite is and count it."
+  },
+  "sets-the-choice-in-a-bad-order": {
+   "means": "The place with a condition comes first.",
+   "next": "Fill the place with the strictest rule first."
+  },
+  "swaps-base-and-power": {
+   "means": "The number of ways is the base, the number of steps the exponent.",
+   "next": "Write one factor per step."
+  }
+ },
+ "tasks": {
+  "which-plan": {
+   "title": "Which plan?",
+   "about": "This checks that you can choose the plan for a count."
+  },
+  "count-it": {
+   "title": "Count it",
+   "about": "This checks that you can count in new situations and find the flaw in a count."
+  },
+  "a-tree-with-uneven-branches": {
+   "title": "A tree with uneven branches",
+   "materials": "paper; a pencil",
+   "setup": "{s}",
+   "say": "Guess the number of results.\nDraw the tree: one branch for each first choice, and from each of them the branches that are possible then.\nCount the ends. (Check afterwards: {n}.)\nDoes every first branch have the same number of ends?\nWrite the count as a sum over the first branches.\nChange the rule so that one single product is enough, and give the product.\nExplain in two sentences when the ways may be multiplied.",
+   "watch": [
+    {
+     "see": "If you multiplied right away:",
+     "means": "Then every branch would need the same number of ends.",
+     "next": "Count the ends of two different branches."
+    },
+    {
+     "see": "If a branch ends early and you are not sure it counts:",
+     "means": "It counts only if it keeps the whole rule. Two games won end the play, so AA counts; a number a with no fitting b does not.",
+     "next": "Read the rule again and cross out what does not reach the end."
+    },
+    {
+     "see": "If your explanation says “the choices must not influence each other”:",
+     "means": "That is too strict: the ways may change, their number may not.",
+     "next": "Think of codes with two different digits."
+    }
+   ]
+  },
+  "count-it-twice": {
+   "title": "Count it twice",
+   "materials": "paper; a pencil",
+   "setup": "Count this in two different ways: {s}",
+   "say": "First way: go straight to it, with cases.\nSecond way: count all, then take away what does not fit.\nThe two numbers must agree. Check afterwards: {n}.\nIf not, write a smaller version of the task and list all its results.\nSay which way you would choose next time, and why.",
+   "watch": [
+    {
+     "see": "If your straight count is too large:",
+     "means": "One result may sit in two of your cases.",
+     "next": "Make the cases separate: exactly one, exactly two, …"
+    },
+    {
+     "see": "If you find no opposite:",
+     "means": "Say the task in a sentence and put “not” in front of it.",
+     "next": "“at least one” turns into “none”."
+    },
+    {
+     "see": "If both ways give the same wrong number:",
+     "means": "That can happen: the same slip in both.",
+     "next": "List the small version by hand."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "pln": "What is the last step of the shortest plan? Tap one. Then tap the check mark.",
+  "pln.w1": "Every shirt goes with every pair: 4 · 3 = 12.",
+  "pln.w2": "10 ways for each place: 10 · 10 · 10 = 1,000.",
+  "pln.w3": "8 · 7 · 6 = 336. The runners left change, but their number does not depend on who came first.",
+  "pln.w4": "2 ways for each question: 2¹⁰ = 1,024.",
+  "pln.w5": "Each first road goes with each second road: 3 · 5 = 15.",
+  "pln.w6": "26 · 26 · 10 · 10 = 67,600.",
+  "pln.w7": "5 · 4 · 3 = 60.",
+  "pln.w8": "6 · 6 = 36, since red 2, blue 5 differs from red 5, blue 2.",
+  "pln.w9": "One list after the other: 4 + 6 = 10.",
+  "pln.w10": "You take just one of them: 3 + 2 = 5.",
+  "pln.w11": "Two separate cases, each a product: 100 + 1,000 = 1,100.",
+  "pln.w12": "One book, two lists without overlap: 12 + 7 = 19.",
+  "pln.w13": "Two kinds of flag that exclude each other: 5 + 2 = 7.",
+  "pln.w14": "3 results give 4, and 2 give 11: 3 + 2 = 5.",
+  "pln.w15": "One course in all: 8 + 5 = 13.",
+  "pln.w16": "2 + 4 + 8 = 14: one product for each length, then a sum.",
+  "pln.w17": "All minus those without a 7: 10,000 − 6,561 = 3,439.",
+  "pln.w18": "142 + 90 counts the multiples of 77 twice: − 12 gives 220.",
+  "pln.w19": "All minus “only tails”: 32 − 1 = 31.",
+  "pln.w20": "All minus the 10 with one digit throughout: 100,000 − 10 = 99,990.",
+  "pln.w21": "All minus those with no repeat: 64 − 24 = 40.",
+  "pln.w22": "All minus those without a 6: 216 − 125 = 91.",
+  "pln.w23": "20 + 15 counts the 6 twice: 29.",
+  "pln.w24": "All minus the two rows of equal signs: 256 − 2 = 254.",
+  "pln.w25": "7 · 6 counts each handshake from both ends: 42 / 2 = 21.",
+  "pln.w26": "9 · 8 counts each pair in two orders: 72 / 2 = 36.",
+  "pln.w27": "6 · 5 · 4 counts each choice in 6 orders: 120 / 6 = 20.",
+  "pln.w28": "20 choices for one team, but each split is counted from both sides: 20 / 2 = 10.",
+  "pln.w29": "10 · 9 / 2 = 45, since A against B is the same game as B against A.",
+  "pln.w30": "5 · 4 counts each pair of friends twice: 20 / 2 = 10.",
+  "pln.w31": "6 · 4 counts each edge on two faces: 24 / 2 = 12.",
+  "pln.w32": "7 · 6 · 5 counts each triangle in 6 orders: 210 / 6 = 35.",
+  "cnt.i1": "How many meals are there? Tap one. Then tap the check mark.",
+  "cnt.i1.why": "3 · 5 · 2.",
+  "cnt.i2": "How many meals are there? Tap one. Then tap the check mark.",
+  "cnt.i2.why": "“None” is a way too: (3 + 1) · 5 · (2 + 1).",
+  "cnt.i3": "How many are there? Tap one. Then tap the check mark.",
+  "cnt.i3.why": "Fill the last place first: 2 ways (2 or 4). Then 4 and 3 ways are left.",
+  "cnt.i4": "How many have three different digits? Tap one. Then tap the check mark.",
+  "cnt.i4.why": "The first digit is not 0: 9 ways. The second may be 0: 9 ways. Then 8 are left.",
+  "cnt.i5": "How many have only odd digits? Tap one. Then tap the check mark.",
+  "cnt.i5.why": "Five odd digits for each of three places: 5 · 5 · 5.",
+  "cnt.i6": "How many ways are there to fill in the sheet? Tap one. Then tap the check mark.",
+  "cnt.i6.why": "One factor 4 for each question: 4⁵.",
+  "cnt.i7": "How many answer sheets have at least one wrong answer? Tap one. Then tap the check mark.",
+  "cnt.i7.why": "All 32 minus the single sheet that is all right.",
+  "cnt.i8": "How many settings show at least one 0? Tap one. Then tap the check mark.",
+  "cnt.i8.why": "1,000 minus the 9 · 9 · 9 settings without a 0.",
+  "cnt.i9": "How many are divisible by 3 or by 4? Tap one. Then tap the check mark.",
+  "cnt.i9.why": "20 + 15 counts the multiples of 12 twice. There are 5 of them.",
+  "cnt.i10": "How many orders are there? Tap one. Then tap the check mark.",
+  "cnt.i10.why": "Ana first: 2 ends. The other three: 3 · 2 · 1.",
+  "cnt.i11": "How many orders are there? Tap one. Then tap the check mark.",
+  "cnt.i11.why": "The two as one block: 3 · 2 · 1 orders, and the block has 2.",
+  "cnt.i12": "How many round trips are there? Tap one. Then tap the check mark.",
+  "cnt.i12.why": "3 ways there, and 2 are left for the way back.",
+  "cnt.i13": "How many trips are there? Tap one. Then tap the check mark.",
+  "cnt.i13.why": "Two separate cases: 2 · 4 + 3 · 3.",
+  "cnt.i14": "How many ways are there? Tap one. Then tap the check mark.",
+  "cnt.i14.why": "6 · 5. Chair Ana with deputy Ben is not the same as the reverse.",
+  "cnt.i15": "How many ways are there? Tap one. Then tap the check mark.",
+  "cnt.i15.why": "6 · 5 counts each pair twice.",
+  "cnt.i16": "How many subsets does it have? Tap one. Then tap the check mark.",
+  "cnt.i16.why": "In or out for each element: 2 · 2 · 2 · 2 · 2 · 2.",
+  "cnt.i17": "How many ways are there? Tap one. Then tap the check mark.",
+  "cnt.i17.why": "Each letter has 5 boxes: 5 · 5 · 5.",
+  "cnt.i18": "How many codes are there? Tap one. Then tap the check mark.",
+  "cnt.i18.why": "26 · 26 · 10 + 26 · 10 · 10 = 6,760 + 2,600.",
+  "cnt.i19": "How many pairs (a, b) of whole numbers from 1 to 4 are there? Tap one. Then tap the check mark.",
+  "cnt.i19.why": "The number of ways for b depends on a: 0 + 1 + 2 + 3. One product will not do.",
+  "cnt.i20": "How many orders are there? Tap one. Then tap the check mark.",
+  "cnt.i20.why": "The second step has 3 ways after tea and 2 after juice: 3 + 2.",
+  "cnt.i21": "What is right? Tap one. Then tap the check mark.",
+  "cnt.i21.why": "What counts is the number of ways, not which ones. It is 9 after any first digit.",
+  "cnt.i22": "What is wrong with this count? Tap one. Then tap the check mark.",
+  "cnt.i22.why": "AAB comes up with the A in place 1 and in place 2. Right is 125 − 64 = 61.",
+  "cnt.i23": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "cnt.i23.why": "The first digit may not be 0. It has 8 or 7 ways, depending on whether 0 is used. Fill the first place first.",
+  "cnt.i24": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "cnt.i24.why": "Each hug is counted from both sides, so 10.",
+  "cnt.i25": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "cnt.i25.why": "The pair (6, 6) is in both groups and is taken away once."
+ }
+}

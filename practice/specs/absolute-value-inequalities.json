@@ -1,0 +1,547 @@
+{
+ "topic": "absolute-value-inequalities",
+ "learner": "self",
+ "understand": {
+  "near": "|x − 4| < 6: x is less than 6 away from 4, so −2 < x < 10, one piece",
+  "far": "|x − 4| > 6: x is more than 6 away from 4, so x < −2 or x > 10, two pieces",
+  "alone": "get the bars alone first; divide by a negative number and the sign turns",
+  "zero": "a distance is never negative: |x| < −2 has no solution, |x| > −2 fits every number",
+  "middle": "the middle of the two borders is the number the distance is measured from",
+  "tolerance": "an allowed error is such an inequality: |L − 80| ≤ 2"
+ },
+ "can": {
+  "borders": {
+   "claim": "produce",
+   "does": "finds the two borders by solving the equation with bars"
+  },
+  "pieces": {
+   "claim": "produce",
+   "does": "solves an inequality with bars in symbols"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "reads distances, tolerances and special cases, gets the bars alone, finds slips"
+  },
+  "tolerance": {
+   "claim": "explain",
+   "does": "writes an allowed error with bars, tests guesses against it and finds the borders"
+  }
+ },
+ "errors": {
+  "swaps-near-and-far": {
+   "looks": "takes near for far",
+   "suggests": "< means near, one piece; > means far, two pieces",
+   "next": "test the middle number"
+  },
+  "halves-only-one-side": {
+   "looks": "solves only one of the two borders",
+   "suggests": "there is a border on each side of the middle",
+   "next": "go the same way to the left"
+  },
+  "mixes-up-none-and-all": {
+   "looks": "mixes up no number and every number",
+   "suggests": "a distance is always 0 or more",
+   "next": "test 0"
+  },
+  "splits-too-early": {
+   "looks": "splits before the bars are alone",
+   "suggests": "the number outside is not part of the distance",
+   "next": "undo what stands outside first"
+  },
+  "counts-a-point-on-the-border-wrongly": {
+   "looks": "keeps the border out although ≤ lets it in",
+   "suggests": "at most 2 off: exactly 2 is allowed",
+   "next": "read the sign once more"
+  },
+  "measures-from-the-edge": {
+   "looks": "measures from one end",
+   "suggests": "the bars measure from the middle to both sides",
+   "next": "add both ends and halve"
+  },
+  "takes-the-whole-width": {
+   "looks": "takes a way that is twice as long",
+   "suggests": "it is the way from the middle to one end",
+   "next": "go from the middle to the end"
+  },
+  "writes-an-impossible-chain": {
+   "looks": "writes a chain that no number fits",
+   "suggests": "no number is below −9 and above 9",
+   "next": "write two parts with “or”"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "find-both-borders",
+   "can": "borders",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "absSolve",
+   "items": 8,
+   "params": {
+    "forms": [
+     "shift",
+     "lead"
+    ]
+   },
+   "typing": "type both numbers with a comma between them, in any order, such as 12, 4"
+  },
+  {
+   "id": "one-piece-or-two",
+   "can": "pieces",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "inequality",
+   "items": 8,
+   "params": {
+    "forms": [
+     "abs"
+    ],
+    "as": "symbols"
+   }
+  },
+  {
+   "id": "within-or-beyond",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "barineq",
+    "items": [
+     {
+      "id": "i1",
+      "show": "|x − 4| < 6",
+      "a": "−2 < x < 10",
+      "no": {
+       "−2 < x < 8": "halves-only-one-side",
+       "x < −2 or x > 10": "swaps-near-and-far"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "|x + 1| ≥ 5",
+      "a": "x ≤ −6 or x ≥ 4",
+      "no": {
+       "−6 ≤ x ≤ 4": "swaps-near-and-far",
+       "x ≤ −4 or x ≥ 6": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "|2x| < 10",
+      "a": "−5 < x < 5",
+      "no": {
+       "−20 < x < 20": "does-the-same-instead-of-the-opposite",
+       "x < 5": "halves-only-one-side"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "|x| < −3",
+      "a": "no number at all",
+      "no": {
+       "−3 < x < 3": "mixes-up-none-and-all",
+       "every number": "mixes-up-none-and-all"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "|x − 7| > −2",
+      "a": "all",
+      "no": {
+       "none": "mixes-up-none-and-all",
+       "x < 5 or x > 9": "thinks-distance-can-be-negative"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "|x| ≤ 0",
+      "a": "only 0",
+      "no": {
+       "no number": "mixes-up-none-and-all",
+       "all numbers below 0": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "|x| > 0",
+      "a": "all except 0",
+      "no": {
+       "every number": "mixes-up-none-and-all",
+       "only the positive ones": "halves-only-one-side"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "|x − 3| + 2 < 7",
+      "a": "take away 2",
+      "no": {
+       "write −7 < x − 3 + 2 < 7": "splits-too-early",
+       "add 3 to both sides": "undoes-in-the-wrong-order"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "−2|x| < −8",
+      "a": "|x| > 4",
+      "no": {
+       "|x| < 4": "forgets-to-turn-the-sign",
+       "No number fits.": "mixes-up-none-and-all"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "5 − |x| > 2",
+      "a": "−3 < x < 3",
+      "no": {
+       "x < −3 or x > 3": "forgets-to-turn-the-sign",
+       "−7 < x < 7": "does-the-same-instead-of-the-opposite"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A rod should be 80 mm long. It may be off by 2 mm at most.",
+      "a": "|L − 80| ≤ 2",
+      "no": {
+       "|L − 2| ≤ 80": "swaps-the-two-numbers",
+       "|L − 80| ≥ 2": "swaps-near-and-far"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "|L − 80| ≤ 2\nL: length of a rod in mm",
+      "a": "82.5 mm",
+      "no": {
+       "82 mm": "counts-a-point-on-the-border-wrongly",
+       "78.5 mm": "halves-only-one-side"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "20 ≤ T ≤ 26",
+      "a": "|T − 23| ≤ 3",
+      "no": {
+       "|T − 20| ≤ 6": "measures-from-the-edge",
+       "|T − 23| ≤ 6": "takes-the-whole-width"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "x < 1 or x > 9",
+      "a": "|x − 5| > 4",
+      "no": {
+       "|x − 5| < 4": "swaps-near-and-far",
+       "|x − 1| > 8": "measures-from-the-edge"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "|x − 2| < 3 for whole numbers",
+      "a": "5",
+      "no": {
+       "7": "counts-a-point-on-the-border",
+       "3": "halves-only-one-side"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "|3x − 6| ≤ 9",
+      "a": "−9 ≤ 3x − 6 ≤ 9",
+      "no": {
+       "0 ≤ 3x − 6 ≤ 9": "halves-only-one-side",
+       "−9 ≤ 3x + 6 ≤ 9": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "|3x − 6| > 9",
+      "a": "below −9 or above 9",
+      "no": {
+       "above −9 or above 9": "forgets-to-turn-the-sign",
+       "below −9 and above 9": "writes-an-impossible-chain"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "|x − 4| < 6 has the borders −2 and 10.",
+      "a": "4, the middle of both borders",
+      "no": {
+       "−2, one of the borders": "counts-a-point-on-the-border",
+       "100, far away": "swaps-near-and-far"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The graph of y = |x| lies below the level line y = 3.",
+      "a": "for −3 < x < 3",
+      "no": {
+       "for x < −3 or x > 3": "swaps-near-and-far",
+       "for x < 3": "halves-only-one-side"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Line 1: |x + 2| > 7\nLine 2: x + 2 > 7 or x + 2 > −7\nLine 3: x > 5 or x > −9",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1: |x − 1| − 3 ≤ 2\nLine 2: |x − 1| ≤ 5\nLine 3: −5 ≤ x − 1 ≤ 5\nLine 4: −4 ≤ x ≤ 6",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 4": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: |2x − 1| < 5\nLine 2: −5 < 2x − 1 < 5\nLine 3: −5 < 2x < 6",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: |x| + 6 > 4\nLine 2: |x| > −2\nLine 3: No number fits.",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A bus is on time if it is at most 3 minutes off. It should come 12 minutes after nine.",
+      "a": "minutes 9 to 15",
+      "no": {
+       "minutes 12 to 15": "halves-only-one-side",
+       "minutes 6 to 18": "takes-the-whole-width"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "|x − 5| < k has no solution.",
+      "a": "k is 0 or less",
+      "no": {
+       "k is less than 5": "swaps-the-two-numbers",
+       "k is more than 5": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "|x| < 4 and |x| > 4",
+      "a": "both 4 and −4",
+      "no": {
+       "only 4": "halves-only-one-side",
+       "there are none": "counts-a-point-on-the-border"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "|6 − x| ≤ 1 and |x − 6| ≤ 1",
+      "a": "yes, both times 5 ≤ x ≤ 7",
+      "no": {
+       "no, the first turns the sign": "turns-the-sign-without-reason",
+       "no, the first has none": "mixes-up-none-and-all"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Joy says: |x| > 2 means x > 2.",
+      "a": "−3",
+      "no": {
+       "3": "does-not-test-the-claim",
+       "−1": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "4|x| ≤ 12",
+      "a": "−3 ≤ x ≤ 3",
+      "no": {
+       "−12 ≤ x ≤ 12": "stops-one-step-early",
+       "−8 ≤ x ≤ 8": "subtracts-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "|x + 5| < 1",
+      "a": "−5",
+      "no": {
+       "5": "takes-the-wrong-sign",
+       "1": "swaps-the-two-numbers"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "guess-the-strip",
+   "can": "tolerance",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "2",
+      "r": "|g − t| ≤ 2",
+      "t": "14",
+      "c": "12 ≤ g ≤ 16",
+      "b": "g < 12 or g > 16"
+     },
+     {
+      "e": "3",
+      "r": "|g − t| ≤ 3",
+      "t": "20",
+      "c": "17 ≤ g ≤ 23",
+      "b": "g < 17 or g > 23"
+     },
+     {
+      "e": "1.5",
+      "r": "|g − t| ≤ 1.5",
+      "t": "10",
+      "c": "8.5 ≤ g ≤ 11.5",
+      "b": "g < 8.5 or g > 11.5"
+     }
+    ]
+   },
+   "materials": "6 paper strips cut without measuring, a ruler, a pencil",
+   "setup": "the rule of the game: a guess is good if it is at most {e} cm off",
+   "ask": "guess the length of each strip in cm, write g, then measure and write t | work out |g − t| for each; how many guesses are good? | write the rule with bars ({r}) | a strip is really {t} cm long: which guesses are good? as a chain: {c} | draw that on a number line with the right circles | turn the question around: which guesses are bad? how many pieces are that? ({b}) | make the rule stricter, less than 1 cm: what changes in the drawing? | write a sentence: why does “at most this far off” give one piece and “more than this far off” two?",
+   "watch": [
+    {
+     "see": "a guess that was too short counts as a minus",
+     "means": "the bars take the distance, so short and long count alike",
+     "next": "write |5 − 7| and |9 − 7|"
+    },
+    {
+     "see": "the piece begins at {t}",
+     "means": "the guesses below it are missing",
+     "next": "go the same way to the left of {t}"
+    },
+    {
+     "see": "the bad guesses are written as one chain",
+     "means": "two pieces need the word “or”",
+     "next": "test {t} in your chain"
+    },
+    {
+     "see": "the circles are open for “at most”",
+     "means": "“at most” lets the border in",
+     "next": "test the border"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "fresh tasks that show the solutions on a number line": "the generator writes this form in symbols only, whatever “as” says; the card draws it",
+  "fresh tasks with a number in front of or outside the bars": "the generator has |x − a| only; the statement game has nine others"
+ },
+ "sources": [
+  "https://openstax.org/books/intermediate-algebra-2e/pages/2-7-solve-absolute-value-inequalities"
+ ],
+ "lines": {
+  "barineq.i1": "What are the solutions? Tap one. Then tap the check mark.",
+  "barineq.i1.why": "Less than 6 away from 4: from 4 − 6 to 4 + 6.",
+  "barineq.i2": "What are the solutions? Tap one. Then tap the check mark.",
+  "barineq.i2.why": "The middle is −1. At least 5 away: −6 and below, 4 and above.",
+  "barineq.i3": "Where does x lie? Tap one. Then tap the check mark.",
+  "barineq.i3.why": "2x lies between −10 and 10. Halve all three parts.",
+  "barineq.i4": "Which numbers fit? Tap one. Then tap the check mark.",
+  "barineq.i4.why": "No distance is less than 0.",
+  "barineq.i5": "Which numbers fit? Tap one. Then tap the check mark.",
+  "barineq.i5.why": "Each distance is 0 or more, so it is above −2.",
+  "barineq.i6": "Which numbers fit? Tap one. Then tap the check mark.",
+  "barineq.i6.why": "Only 0 has the distance 0.",
+  "barineq.i7": "Which numbers fit? Tap one. Then tap the check mark.",
+  "barineq.i7.why": "−5 is 5 away from zero, and 5 > 0.",
+  "barineq.i8": "What is the first step? Tap one. Then tap the check mark.",
+  "barineq.i8.why": "|x − 3| < 5, so −2 < x < 8.",
+  "barineq.i9": "What comes next? Tap one. Then tap the check mark.",
+  "barineq.i9.why": "Dividing by −2 turns the sign. Then x < −4 or x > 4.",
+  "barineq.i10": "What are the solutions? Tap one. Then tap the check mark.",
+  "barineq.i10.why": "−|x| > −3, so |x| < 3. Test 0: 5 > 2.",
+  "barineq.i11": "Which line fits the length L? Tap one. Then tap the check mark.",
+  "barineq.i11.why": "Allowed are 78 mm to 82 mm, ends included.",
+  "barineq.i12": "Which rod is thrown out? Tap one. Then tap the check mark.",
+  "barineq.i12.why": "82.5 is 2.5 away from 80. 82 is exactly 2 away, and that is allowed.",
+  "barineq.i13": "Which line with bars says the same? Tap one. Then tap the check mark.",
+  "barineq.i13.why": "The middle is 23, and both ends are 3 away.",
+  "barineq.i14": "Which line with bars says the same? Tap one. Then tap the check mark.",
+  "barineq.i14.why": "The middle is 5. Both borders are 4 away from it.",
+  "barineq.i15": "How many solutions are there? Tap one. Then tap the check mark.",
+  "barineq.i15.why": "0, 1, 2, 3 and 4. The ends −1 and 5 do not count.",
+  "barineq.i16": "Which chain belongs to it? Tap one. Then tap the check mark.",
+  "barineq.i16.why": "The inside lies between −9 and 9. Then −1 ≤ x ≤ 5.",
+  "barineq.i17": "Where does 3x − 6 lie? Tap one. Then tap the check mark.",
+  "barineq.i17.why": "3x − 6 lies far to the left or far to the right.",
+  "barineq.i18": "Which one number tests the piece between them? Tap one. Then tap the check mark.",
+  "barineq.i18.why": "4 is 0 away from 4, and 0 < 6. So the middle piece fits.",
+  "barineq.i19": "For which x is that so? Tap one. Then tap the check mark.",
+  "barineq.i19.why": "It is the picture of |x| < 3.",
+  "barineq.i20": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "barineq.i20.why": "Far to the left means x + 2 < −7, so x < −9.",
+  "barineq.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "barineq.i21.why": "Bars alone, then the chain, then add 1 to all three parts.",
+  "barineq.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "barineq.i22.why": "Add 1 on the left too: −4 < 2x < 6, so −2 < x < 3.",
+  "barineq.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "barineq.i23.why": "Each distance is above −2. Every number fits.",
+  "barineq.i24": "When is it on time? Tap one. Then tap the check mark.",
+  "barineq.i24.why": "|m − 12| ≤ 3: early and late both count.",
+  "barineq.i25": "What do you know about k? Tap one. Then tap the check mark.",
+  "barineq.i25.why": "With k = 0 the distance would have to be below 0.",
+  "barineq.i26": "Which numbers are in neither of them? Tap one. Then tap the check mark.",
+  "barineq.i26.why": "They are exactly 4 away from zero.",
+  "barineq.i27": "Do they have the same solutions? Tap one. Then tap the check mark.",
+  "barineq.i27.why": "From 6 to x is as far as from x to 6.",
+  "barineq.i28": "Which number shows that this is not all? Tap one. Then tap the check mark.",
+  "barineq.i28.why": "−3 is 3 away from zero, but −3 > 2 is false.",
+  "barineq.i29": "Divide first. What comes out? Tap one. Then tap the check mark.",
+  "barineq.i29.why": "Divide by 4: |x| ≤ 3.",
+  "barineq.i30": "Around which number do the solutions lie? Tap one. Then tap the check mark.",
+  "barineq.i30.why": "x + 5 is 0 at x = −5. So −6 < x < −4."
+ }
+}

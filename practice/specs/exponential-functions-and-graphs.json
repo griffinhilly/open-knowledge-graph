@@ -1,0 +1,577 @@
+{
+ "topic": "exponential-functions-and-graphs",
+ "learner": "self",
+ "understand": {
+  "shape": "y = a · bˣ: x stands in the exponent; the base b is above 0 and not 1",
+  "step": "each step of 1 in x multiplies y by b",
+  "start": "at x = 0 the power is 1, so y = a",
+  "grow": "for a above 0: b above 1 grows, b between 0 and 1 shrinks toward 0",
+  "zero": "y never becomes 0: the x-axis is the horizontal asymptote, a line the graph comes closer and closer to"
+ },
+ "can": {
+  "work": {
+   "claim": "produce",
+   "does": "works out a · bˣ for a given x"
+  },
+  "work2": {
+   "claim": "produce",
+   "does": "picks the graph that belongs to y = a · bˣ"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "reads tables, stories and claims about growth and decay"
+  },
+  "show": {
+   "claim": "explain",
+   "does": "plays a decay with coins and compares it with the rule"
+  }
+ },
+ "errors": {
+  "adds-instead-of-multiplying-each-step": {
+   "looks": "takes a fixed amount for a fixed factor",
+   "suggests": "each step multiplies what is there at that moment",
+   "next": "divide each value by the one before it"
+  },
+  "goes-by-halves-of-x": {
+   "looks": "halves x or y in place of undoing the power",
+   "suggests": "one step back halves the value",
+   "next": "go back one step at a time"
+  },
+  "lets-it-reach-zero": {
+   "looks": "thinks the values become 0",
+   "suggests": "half of something is always something",
+   "next": "halve 1 ten times and look at the last number"
+  },
+  "makes-a-negative-exponent-negative": {
+   "looks": "makes the value negative",
+   "suggests": "a negative exponent means divide by the power",
+   "next": "work out 2² , 2¹ , 2⁰ , 2⁻¹ in a row"
+  },
+  "misses-that-power-zero-is-one": {
+   "looks": "takes the value of another x for the start",
+   "suggests": "at x = 0 the power is 1",
+   "next": "put x = 0 in"
+  },
+  "misses-the-real-slip": {
+   "looks": "names a step that is right",
+   "suggests": "the end was judged, not each line",
+   "next": "compare each line with the line above it"
+  },
+  "mixes-up-growth-and-shrinking": {
+   "looks": "lets it grow where it shrinks, or the reverse",
+   "suggests": "a factor below 1 makes a number smaller",
+   "next": "multiply 100 by the factor and look"
+  },
+  "mixes-up-two-terms": {
+   "looks": "takes one term for its neighbor",
+   "suggests": "the two terms often stand side by side",
+   "next": "say in your own words what each term means"
+  },
+  "multiplies-base-and-exponent-here": {
+   "looks": "multiplies by the number of steps",
+   "suggests": "the exponent counts how often the factor is used",
+   "next": "write all the factors out"
+  },
+  "says-none-too-soon": {
+   "looks": "says there is no answer although there is one",
+   "suggests": "something unusual was taken for impossible",
+   "next": "put a few numbers in and look"
+  },
+  "slips-in-the-arithmetic": {
+   "looks": "the plan is right, one product or sum is off",
+   "suggests": "a step was done too fast in the head",
+   "next": "work the step out on paper again"
+  },
+  "swaps-start-and-factor": {
+   "looks": "takes the factor for the start",
+   "suggests": "the number in front is the start, the base is the factor",
+   "next": "put x = 0 in"
+  },
+  "takes-one-fitting-example-for-proof": {
+   "looks": "picks a pair that fits by chance",
+   "suggests": "one fitting pair proves nothing",
+   "next": "check whether the pair breaks the claim"
+  },
+  "takes-the-change-for-the-factor": {
+   "looks": "uses the percent that changes",
+   "suggests": "the factor is what you have afterwards, compared with before",
+   "next": "how much of 100 is there after one step?"
+  },
+  "takes-the-x-axis-every-time": {
+   "looks": "names the x-axis although the graph was moved",
+   "suggests": "a number added at the end moves the whole graph",
+   "next": "what does the power come close to far on the left?"
+  },
+  "trusts-a-rule-that-fails": {
+   "looks": "takes a statement as true in every case",
+   "suggests": "it holds in some cases only",
+   "next": "look for one case where it fails"
+  }
+ },
+ "tasks": [
+  {
+   "id": "power-first",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "evaluate",
+   "items": 8,
+   "params": {
+    "forms": [
+     "expo"
+    ]
+   },
+   "about_facts": "the power first, then the number in front; typed answer: a number"
+  },
+  {
+   "id": "graph-for-the-rule",
+   "can": "work2",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "graphPick",
+   "items": 8,
+   "params": {
+    "forms": [
+     "exponential"
+    ]
+   },
+   "about_facts": "four small graphs; look at x = 0 first, then at whether the curve leaves the x-axis or comes near it"
+  },
+  {
+   "id": "times-the-same-each-step",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "gro",
+    "items": [
+     {
+      "id": "i1",
+      "show": "x: 0, 1, 2, 3\ny: 5, 10, 20, 40",
+      "a": "y = 5 · 2ˣ",
+      "no": {
+       "y = 2 · 5ˣ": "swaps-start-and-factor",
+       "y = 5 + 5x": "adds-instead-of-multiplying-each-step"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "x: 0, 1, 2, 3\ny: 3, 5, 7, 9",
+      "a": "No, 2 is added at each step.",
+      "no": {
+       "Yes, it grows at every step.": "trusts-a-rule-that-fails",
+       "Yes, the start is above 0.": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "x: 0, 1, 2, 3\ny: 80, 40, 20, 10",
+      "a": "y = 80 · (1/2)ˣ",
+      "no": {
+       "y = 80 · 2ˣ": "mixes-up-growth-and-shrinking",
+       "y = 80 − 40x": "adds-instead-of-multiplying-each-step"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "y = 7 · 3ˣ",
+      "a": "at 7",
+      "no": {
+       "at 3": "swaps-start-and-factor",
+       "at 21": "misses-that-power-zero-is-one"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "y = 2ˣ",
+      "a": "1/8",
+      "no": {
+       "−8": "makes-a-negative-exponent-negative",
+       "−6": "makes-a-negative-exponent-negative"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "y = 2ˣ",
+      "a": "5",
+      "no": {
+       "16": "goes-by-halves-of-x",
+       "30": "adds-instead-of-multiplying-each-step"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "y = 3ˣ, and x is far to the left, such as −20",
+      "a": "y is tiny but above 0.",
+      "no": {
+       "y is exactly 0 there.": "lets-it-reach-zero",
+       "y is a large negative number.": "makes-a-negative-exponent-negative"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Nia: “The graph of y = 2ˣ crosses the x-axis somewhere far to the left.”",
+      "a": "No, no power of 2 is 0.",
+      "no": {
+       "Yes, somewhere below x = −100.": "lets-it-reach-zero",
+       "Yes, at x = 0.": "misses-that-power-zero-is-one"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "y = x² and y = 2ˣ",
+      "a": "x²",
+      "no": {
+       "2ˣ": "trusts-a-rule-that-fails",
+       "They are equal.": "slips-in-the-arithmetic"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "y = x² and y = 2ˣ",
+      "a": "2ˣ",
+      "no": {
+       "x²": "mixes-up-two-terms",
+       "They are equal.": "slips-in-the-arithmetic"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "y = x² and y = 2ˣ",
+      "a": "x = 4",
+      "no": {
+       "x = 3": "slips-in-the-arithmetic",
+       "x = 5": "slips-in-the-arithmetic"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "(1/2)ˣ",
+      "a": "2⁻ˣ",
+      "no": {
+       "−2ˣ": "makes-a-negative-exponent-negative",
+       "2ˣ − 1": "adds-instead-of-multiplying-each-step"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A yeast dough has a volume of 2 cups. It doubles every hour for the first 3 hours.",
+      "a": "16 cups",
+      "no": {
+       "12 cups": "multiplies-base-and-exponent-here",
+       "8 cups": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A phone has 100% charge. Each hour it loses a tenth of what is still there.",
+      "a": "81%",
+      "no": {
+       "80%": "adds-instead-of-multiplying-each-step",
+       "90%": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A pond has 5 square meters of water lilies. The patch doubles each week. After 6 weeks the pond is full.",
+      "a": "after 5 weeks",
+      "no": {
+       "after 3 weeks": "goes-by-halves-of-x",
+       "after 2 weeks": "slips-in-the-arithmetic"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A sheet of paper is 0.1 mm thick. You fold it in half 5 times.",
+      "a": "3.2 mm",
+      "no": {
+       "1 mm": "multiplies-base-and-exponent-here",
+       "0.5 mm": "multiplies-base-and-exponent-here"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "One pane of tinted glass lets half of the light through.",
+      "a": "1/16",
+      "no": {
+       "1/8": "stops-one-step-early",
+       "none": "lets-it-reach-zero"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A town of 1,000 people grows by 10% each year.",
+      "a": "1,000 · 1.1ˣ",
+      "no": {
+       "1,000 · 0.1ˣ": "takes-the-change-for-the-factor",
+       "1,000 + 0.1x": "adds-instead-of-multiplying-each-step"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A town of 1,000 people gets smaller by 10% each year.",
+      "a": "1,000 · 0.9ˣ",
+      "no": {
+       "1,000 · 0.1ˣ": "takes-the-change-for-the-factor",
+       "1,000 · 1.1ˣ": "mixes-up-growth-and-shrinking"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "y = 6 · 0.5ˣ",
+      "a": "It halves.",
+      "no": {
+       "It falls by 0.5.": "adds-instead-of-multiplying-each-step",
+       "It grows by half.": "mixes-up-growth-and-shrinking"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Factors: 1.02, 0.98, 1, 2.5",
+      "a": "0.98",
+      "no": {
+       "1": "mixes-up-two-terms",
+       "1.02": "mixes-up-growth-and-shrinking"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "y = 1ˣ",
+      "a": "It is always 1.",
+      "no": {
+       "It grows too fast.": "mixes-up-two-terms",
+       "It has no graph.": "says-none-too-soon"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "y = (−2)ˣ",
+      "a": "At x = 1/2 there is no real value.",
+      "no": {
+       "The values would all be negative.": "trusts-a-rule-that-fails",
+       "The values would never change.": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: y = 4 · 3ˣ at x = 2\nLine 2: y = 12²\nLine 3: y = 144",
+      "a": "Line 2: only 3 is squared.",
+      "no": {
+       "Line 3: 12² is 24.": "blames-a-later-line",
+       "Nothing, y is 144.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: 200 loses 50% each step.\nLine 2: after 1 step, 100\nLine 3: after 2 steps, 0",
+      "a": "Line 3: 50% of 100 is 50.",
+      "no": {
+       "Line 2: it should be 150.": "misses-the-real-slip",
+       "Nothing, 50% twice is all.": "lets-it-reach-zero"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "y = 2ˣ + 3",
+      "a": "y = 3",
+      "no": {
+       "y = 0": "takes-the-x-axis-every-time",
+       "x = 3": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "y = −2ˣ, that is, −(2ˣ)",
+      "a": "below the x-axis",
+      "no": {
+       "above the x-axis": "takes-the-wrong-sign",
+       "on both sides of it": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "y = a · bˣ goes through (0, 4) and (1, 12).",
+      "a": "3",
+      "no": {
+       "8": "adds-instead-of-multiplying-each-step",
+       "12": "misses-that-power-zero-is-one"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "y = a · bˣ goes through (0, 9) and (2, 1), with b above 0.",
+      "a": "1/3",
+      "no": {
+       "1/9": "stops-one-step-early",
+       "−4": "adds-instead-of-multiplying-each-step"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Kim: “If I double x in y = 2ˣ, then y doubles too.”",
+      "a": "2² = 4, 2⁴ = 16",
+      "no": {
+       "2¹ = 2, 2² = 4": "takes-one-fitting-example-for-proof",
+       "2⁰ = 1, 2¹ = 2": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Offer A: 10 coins more each day.\nOffer B: twice as many coins each day.\nBoth start with 10 coins on day 1.",
+      "a": "110",
+      "no": {
+       "0": "slips-in-the-arithmetic",
+       "30": "multiplies-base-and-exponent-here"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "y = 5 · 2ˣ",
+      "a": "2",
+      "no": {
+       "5": "swaps-start-and-factor",
+       "10": "mixes-up-two-terms"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "coins-that-drop-out",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "32",
+      "v": "32, 16, 8, 4, 2, 1",
+      "r": "32 · (1/2)ˣ"
+     },
+     {
+      "c": "24",
+      "v": "24, 12, 6, 3, 1.5",
+      "r": "24 · (1/2)ˣ"
+     },
+     {
+      "c": "40",
+      "v": "40, 20, 10, 5, 2.5",
+      "r": "40 · (1/2)ˣ"
+     },
+     {
+      "c": "16",
+      "v": "16, 8, 4, 2, 1",
+      "r": "16 · (1/2)ˣ"
+     }
+    ]
+   },
+   "materials": "{c} coins of any kind, or {c} paper slips with a dot on one side; a pencil; paper with squares",
+   "setup": "make a table with two rows: throw number x, and coins left y; at x = 0, y is {c}",
+   "ask": "shake the coins and lay them on the table | take away every coin that shows heads (or the dot); write down how many are left | throw the rest again; go on until 1 or 0 coins are left | draw your points: x across, y up | beside them draw the points of the rule y = {r}: {v} | where do the two lie close together, where not? | say why the rule never gives 0 and your coins do",
+   "watch": [
+    {
+     "see": "your numbers are not exactly half each time",
+     "means": "chance decides each throw; the rule tells what happens on average",
+     "next": "do the whole thing three times and take the mean for each throw"
+    },
+    {
+     "see": "you took the same number away each time",
+     "means": "that is a straight line, not a halving",
+     "next": "take away only the coins that show heads"
+    },
+    {
+     "see": "the curve gets flatter to the right",
+     "means": "fewer coins are left, so fewer can drop out",
+     "next": "how many drop out of 100 coins, and how many out of 4?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "geometric sequences": "their page; there the steps are whole numbers",
+  "logarithms and the number e": "later pages; not named in the games",
+  "shifts to the side": "later; only one item adds a number at the end"
+ },
+ "sources": [
+  "https://openstax.org/books/algebra-and-trigonometry-2e/pages/6-2-graphs-of-exponential-functions"
+ ],
+ "lines": {
+  "gro.i1": "Which rule fits? Tap one. Then tap the check mark.",
+  "gro.i1.why": "At x = 0 it is 5, and each step doubles it.",
+  "gro.i2": "Is this exponential? Tap one. Then tap the check mark.",
+  "gro.i2.why": "Exponential means multiplied by the same number each time. Here the same number is added.",
+  "gro.i3": "Which rule fits? Tap one. Then tap the check mark.",
+  "gro.i3.why": "Each step halves the value. At x = 2 the rule with −40x would already give 0.",
+  "gro.i4": "Where does the graph cross the y-axis? Tap one. Then tap the check mark.",
+  "gro.i4.why": "The y-axis is at x = 0. There 3⁰ is 1, so y is 7.",
+  "gro.i5": "What is y at x = −3? Tap one. Then tap the check mark.",
+  "gro.i5.why": "2⁻³ is 1 divided by 2³, so it is small but above 0.",
+  "gro.i6": "At which x is y equal to 32? Tap one. Then tap the check mark.",
+  "gro.i6.why": "2 · 2 · 2 · 2 · 2 is 32: five factors.",
+  "gro.i7": "What is right? Tap one. Then tap the check mark.",
+  "gro.i7.why": "1 divided by a huge number is tiny. It is never 0 and never negative.",
+  "gro.i8": "Is Nia right? Tap one. Then tap the check mark.",
+  "gro.i8.why": "Halving a number above 0 always leaves something above 0.",
+  "gro.i9": "Which is greater at x = 3? Tap one. Then tap the check mark.",
+  "gro.i9.why": "3² is 9 and 2³ is 8. The exponential one wins only later.",
+  "gro.i10": "Which is greater at x = 10? Tap one. Then tap the check mark.",
+  "gro.i10.why": "2¹⁰ is 1,024 and 10² is 100.",
+  "gro.i11": "At which of these x are the two equal? Tap one. Then tap the check mark.",
+  "gro.i11.why": "4² is 16 and 2⁴ is 16.",
+  "gro.i12": "Which one is the same for every x? Tap one. Then tap the check mark.",
+  "gro.i12.why": "1/2 is 2⁻¹, so the power is 2⁻ˣ. Its graph is the mirror image of the graph of 2ˣ across the y-axis.",
+  "gro.i13": "How much is it after 3 hours? Tap one. Then tap the check mark.",
+  "gro.i13.why": "2 · 2³ = 2 · 8 = 16. Only the first hours follow this rule.",
+  "gro.i14": "How much is left after 2 hours? Tap one. Then tap the check mark.",
+  "gro.i14.why": "100 → 90 → 81. The second tenth is a tenth of 90.",
+  "gro.i15": "When was it half full? Tap one. Then tap the check mark.",
+  "gro.i15.why": "One week before the end it was half as large.",
+  "gro.i16": "How thick is the pile? Tap one. Then tap the check mark.",
+  "gro.i16.why": "Each fold doubles it: 0.1 · 2⁵ = 0.1 · 32.",
+  "gro.i17": "How much light passes 4 panes? Tap one. Then tap the check mark.",
+  "gro.i17.why": "(1/2)⁴ = 1/16. Each pane halves what is left.",
+  "gro.i18": "Which rule fits? Tap one. Then tap the check mark.",
+  "gro.i18.why": "100% stay and 10% come on top. That is 110%, the factor 1.1.",
+  "gro.i19": "Which rule fits? Tap one. Then tap the check mark.",
+  "gro.i19.why": "90% stay each year, so the factor is 0.9.",
+  "gro.i20": "What happens to y with each step to the right? Tap one. Then tap the check mark.",
+  "gro.i20.why": "0.5 is the factor, not an amount to take away.",
+  "gro.i21": "Which one shrinks an amount? Tap one. Then tap the check mark.",
+  "gro.i21.why": "Only a factor below 1 makes it smaller. The factor 1 changes nothing.",
+  "gro.i22": "Why is this not called an exponential function? Tap one. Then tap the check mark.",
+  "gro.i22.why": "1 times 1 stays 1, so the graph is a level line.",
+  "gro.i23": "Why must the base be above 0? Tap one. Then tap the check mark.",
+  "gro.i23.why": "(−2)² is 4, so they are not all negative. But at 1/2 you would need the square root of −2.",
+  "gro.i24": "What went wrong? Tap one. Then tap the check mark.",
+  "gro.i24.why": "The power belongs to 3 only: 4 · 9 = 36.",
+  "gro.i25": "What went wrong? Tap one. Then tap the check mark.",
+  "gro.i25.why": "The second half is taken from 100, not from 200.",
+  "gro.i26": "Which line does the graph come close to on the left? Tap one. Then tap the check mark.",
+  "gro.i26.why": "2ˣ goes to 0 on the left, so 2ˣ + 3 goes to 3.",
+  "gro.i27": "Where does the graph lie? Tap one. Then tap the check mark.",
+  "gro.i27.why": "2ˣ is always above 0, so its opposite is always below.",
+  "gro.i28": "What is b? Tap one. Then tap the check mark.",
+  "gro.i28.why": "a is 4. One step makes 12 out of 4, so the factor is 12/4.",
+  "gro.i29": "What is b? Tap one. Then tap the check mark.",
+  "gro.i29.why": "Two steps together give the factor 1/9. One step is its square root, 1/3.",
+  "gro.i30": "Which pair shows that Kim is wrong? Tap one. Then tap the check mark.",
+  "gro.i30.why": "From 2 to 4 the x doubles, but y becomes 4 times as large. From 1 to 2 it fits by chance.",
+  "gro.i31": "How many more does B give on day 5? Tap one. Then tap the check mark.",
+  "gro.i31.why": "A gives 50 on day 5. B gives 10 · 2⁴ = 160.",
+  "gro.i32": "Between x = 7 and x = 8, y is multiplied by what? Tap one. Then tap the check mark.",
+  "gro.i32.why": "Every step of 1 multiplies by the base, near the start and far out alike."
+ }
+}

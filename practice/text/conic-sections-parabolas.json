@@ -1,0 +1,141 @@
+{
+ "title": "Parabolas as conic sections",
+ "intro": "You are learning how one point and one line make a parabola, and how to read its equation.",
+ "errors": {
+  "forgets-the-4": {
+   "means": "You took 4p for p, or p for 4p. The number in the equation is 4 times p.",
+   "next": "Divide that number by 4."
+  },
+  "misjudges-a-distance": {
+   "means": "One of your two distances counts only one direction.",
+   "next": "Use a right triangle to the focus, and go straight down to the line."
+  },
+  "misses-the-real-slip": {
+   "means": "You named a step that is right, or passed over the wrong one.",
+   "next": "Compare each line with the line above it."
+  },
+  "mixes-up-two-terms": {
+   "means": "You took one word or number for the one beside it.",
+   "next": "Say in your own words what each one means."
+  },
+  "picks-an-equation-that-fits": {
+   "means": "Your curve opens up or down, so it agrees with the claim.",
+   "next": "Look for an equation where y is squared."
+  },
+  "puts-point-and-line-on-one-side": {
+   "means": "You put the line on the side of the focus. The vertex lies between them.",
+   "next": "Draw the vertex, the focus and the line."
+  },
+  "takes-the-vertex-for-the-focus": {
+   "means": "You stopped at the vertex. The focus lies farther inside the bend.",
+   "next": "Go p from the vertex."
+  },
+  "turns-the-function-test-around": {
+   "means": "You tested the wrong letter. A function gives each x only one y.",
+   "next": "Find two points that lie straight above each other."
+  },
+  "turns-wide-and-narrow-around": {
+   "means": "You turned the effect around. A large p makes the curve rise slowly.",
+   "next": "Compare x² = 4y and x² = 40y at x = 4."
+  }
+ },
+ "tasks": {
+  "where-the-square-is-zero": {
+   "title": "Find the vertex",
+   "about": "On a parabola, the vertex lies halfway between the focus and the directrix. This checks that you can read it from an equation. Type x and y with a comma between them."
+  },
+  "match-the-graph": {
+   "title": "Match the graph",
+   "about": "This checks that you can match an equation to its parabola. Find the vertex first. Then see whether it opens up or down, toward the focus."
+  },
+  "focus-and-line": {
+   "title": "Focus and line",
+   "about": "This checks focus, directrix, direction and distances."
+  },
+  "fold-a-point-to-a-line": {
+   "title": "Fold a parabola",
+   "materials": "A sheet of thin paper, a pencil, a ruler.",
+   "setup": "The lower edge of the paper is the directrix. Mark a point F in the middle, {d} above the edge.",
+   "say": "Fold so that the lower edge runs exactly through F. Press the fold and open it. Do this about 20 times, each time with another place of the edge on F.\nWhat shape do the folds leave free around F? Mark its lowest point. How far is it from the edge and from F? Check: {p} each.\nMeasured from that point, the equation is {e}. Find the height {x} to the side and mark that point. Check: {y} high.\nMeasure from there to F and straight down to the edge. Both should be {s}.\nExplain why a fold makes two distances equal.",
+   "watch": [
+    {
+     "see": "If the folds make a mess and no curve:",
+     "means": "There are too few folds, or they are all in the middle.",
+     "next": "Fold also so that the edge meets F near its left and right ends."
+    },
+    {
+     "see": "If your two distances differ by a few millimeters:",
+     "means": "Paper folds are not exact.",
+     "next": "Measure a second point before you decide."
+    },
+    {
+     "see": "If you measured to the edge on a slant:",
+     "means": "The distance to a line is the shortest way.",
+     "next": "Lay the corner of a sheet on the edge to measure straight down."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "par.i1": "Where is the focus? Tap one. Then tap the check mark.",
+  "par.i1.why": "4p = 8, so p = 2. It opens up.",
+  "par.i2": "Which line is the directrix? Tap one. Then tap the check mark.",
+  "par.i2.why": "It lies 2 below the vertex, as far as the focus lies above it.",
+  "par.i3": "Where is the focus? Tap one. Then tap the check mark.",
+  "par.i3.why": "4p = −12 gives p = −3, so it opens down.",
+  "par.i4": "Where is the focus? Tap one. Then tap the check mark.",
+  "par.i4.why": "y is squared, so it opens to the right, with p = 1.",
+  "par.i5": "Which way does it open? Tap one. Then tap the check mark.",
+  "par.i5.why": "y is squared: left or right. The minus means left.",
+  "par.i6": "Which way does it open? Tap one. Then tap the check mark.",
+  "par.i6.why": "x is squared: up or down. x² is 0 or more, so y must be 0 or less.",
+  "par.i7": "Which way does it open? Tap one. Then tap the check mark.",
+  "par.i7.why": "y is squared and p = −2.",
+  "par.i8": "What is the vertex? Tap one. Then tap the check mark.",
+  "par.i8.why": "Both sides are 0 at x = −1 and y = 2.",
+  "par.i9": "Where is the focus? Tap one. Then tap the check mark.",
+  "par.i9.why": "The vertex is (3, 1) and p = 1, so go 1 up.",
+  "par.i10": "Which equation is it? Tap one. Then tap the check mark.",
+  "par.i10.why": "p = 3 and 4p = 12.",
+  "par.i11": "Which equation is it? Tap one. Then tap the check mark.",
+  "par.i11.why": "p = −2. It opens to the left, toward the focus.",
+  "par.i12": "How far is P from the directrix? Tap one. Then tap the check mark.",
+  "par.i12.why": "That is the definition: both distances are equal.",
+  "par.i13": "Is it on the parabola? Tap one. Then tap the check mark.",
+  "par.i13.why": "To the focus √(16 + 9) = 5, to the line 4 + 1 = 5.",
+  "par.i14": "Is it on the parabola? Tap one. Then tap the check mark.",
+  "par.i14.why": "To the focus √(9 + 1), to the line 2 + 1.",
+  "par.i15": "What is p? Tap one. Then tap the check mark.",
+  "par.i15.why": "x² = 1 · y, so 4p = 1.",
+  "par.i16": "Where is the focus? Tap one. Then tap the check mark.",
+  "par.i16.why": "x² = y/2, so 4p = 1/2 and p = 1/8.",
+  "par.i17": "Where is the focus? Tap one. Then tap the check mark.",
+  "par.i17.why": "x² = 16y, so 4p = 16.",
+  "par.i18": "How does the parabola change? Tap one. Then tap the check mark.",
+  "par.i18.why": "x² = 4p · y: with a large p the height grows slowly.",
+  "par.i19": "What is it called? Tap one. Then tap the check mark.",
+  "par.i19.why": "It is equally far from both and nearest to them.",
+  "par.i20": "Which equation shows that Zack is wrong? Tap one. Then tap the check mark.",
+  "par.i20.why": "It holds (0, 0), (1, 1), (1, −1), (4, 2), so it opens to the right.",
+  "par.i21": "Why is it not the graph of a function of x? Tap one. Then tap the check mark.",
+  "par.i21.why": "At x = 4 both y = 4 and y = −4 fit.",
+  "par.i22": "Why is that wrong? Tap one. Then tap the check mark.",
+  "par.i22.why": "Points of the curve are equally far from both. The focus is 2p away from the line.",
+  "par.i23": "Where does the receiver sit? Tap one. Then tap the check mark.",
+  "par.i23.why": "All signals that arrive along the axis are sent to this one point.",
+  "par.i24": "How far above the lowest point is the focus? Tap one. Then tap the check mark.",
+  "par.i24.why": "6,400 = 4p · 40, so 4p = 160 and p = 40.",
+  "par.i25": "What do all the creases show? Tap one. Then tap the check mark.",
+  "par.i25.why": "Each crease touches the curve at the point that is equally far from the point and the line.",
+  "par.i26": "What went wrong? Tap one. Then tap the check mark.",
+  "par.i26.why": "The focus is at (0, −4), and the line lies on the other side.",
+  "par.i27": "What went wrong? Tap one. Then tap the check mark.",
+  "par.i27.why": "x is squared, so it opens up. The focus is (−2, 7).",
+  "par.i28": "What went wrong? Tap one. Then tap the check mark.",
+  "par.i28.why": "(x + 3)² = 1 · y, so p = 1/4 and the focus is (−3, 1/4).",
+  "par.i29": "Which equation is it? Tap one. Then tap the check mark.",
+  "par.i29.why": "16 = 4p · 2, so 4p = 8. x² = y also goes through the point but opens up.",
+  "par.i30": "Which one has a directrix but only one focus, and no second branch? Tap one. Then tap the check mark.",
+  "par.i30.why": "It uses one point and one line. An ellipse and a hyperbola have two foci each."
+ }
+}

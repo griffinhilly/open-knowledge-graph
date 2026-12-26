@@ -1,0 +1,165 @@
+{
+ "title": "Absolute value equations again",
+ "intro": "You are going over equations with bars, which mean distance from zero, and why some results need a check.",
+ "errors": {
+  "accepts-a-negative-distance": {
+   "means": "You solved although the bars would have to be negative. Bars never give a number below 0.",
+   "next": "Read the bars as a distance."
+  },
+  "doubts-a-true-statement": {
+   "means": "You said no to a statement that holds, maybe because it looked odd.",
+   "next": "Test the statement with small numbers."
+  },
+  "expects-two-every-time": {
+   "means": "There are not always two. With 0 there is one, and with a negative number none.",
+   "next": "Look at what stands on the other side of the bars."
+  },
+  "is-put-off-by-a-minus": {
+   "means": "A minus alone does not rule it out. It may stand outside the bars or inside them.",
+   "next": "Work both sides out."
+  },
+  "leaves-out-the-check": {
+   "means": "You kept a number that does not fit. A right side with x may turn negative.",
+   "next": "Put each number into both sides."
+  },
+  "misses-the-real-slip": {
+   "means": "You named a step that is right, or passed over the wrong one.",
+   "next": "Compare each line with the line above it."
+  },
+  "mixes-up-two-terms": {
+   "means": "You took one word or number for the one beside it.",
+   "next": "Say in your own words what each one means."
+  },
+  "picks-an-example-outside-the-claim": {
+   "means": "Your example does not start the way the claim does.",
+   "next": "Check that the “if” part is true first."
+  },
+  "picks-an-example-that-fits": {
+   "means": "Your number agrees with the claim. You need one that breaks it.",
+   "next": "Work out both sides."
+  },
+  "says-none-at-zero": {
+   "means": "A right side of 0 is not “no solution”. One number is at distance 0.",
+   "next": "Ask for which x the inside is 0."
+  },
+  "says-none-too-soon": {
+   "means": "There is an answer, although it may look unusual.",
+   "next": "Put a few numbers in and look again."
+  },
+  "sees-only-the-border-number": {
+   "means": "You found one of many solutions. Here a whole stretch may fit.",
+   "next": "Try a number on each side."
+  },
+  "splits-before-the-bars-are-alone": {
+   "means": "You made the two cases too early.",
+   "next": "First undo what stands outside the bars."
+  },
+  "takes-the-numbers-inside": {
+   "means": "You gave the numbers inside the bars. They only tell where the distance starts.",
+   "next": "Put your number in."
+  },
+  "turns-the-first-answer-around": {
+   "means": "You took the opposite of the first solution. The opposite belongs to the inside, not to x.",
+   "next": "Write the second case as an equation."
+  }
+ },
+ "tasks": {
+  "two-cases": {
+   "title": "Two cases",
+   "about": "This checks that you can solve both cases. Type both numbers with a comma between them."
+  },
+  "two-cases-with-a-number-in-front": {
+   "title": "A number in front of x",
+   "about": "This checks both cases when x has a number in front. Type both numbers with a comma between them."
+  },
+  "does-each-one-fit": {
+   "title": "Does each one fit",
+   "about": "This checks how many solutions there are, which fit and why."
+  },
+  "two-coins-one-middle": {
+   "title": "Two coins, one middle",
+   "materials": "A number line from −10 to 10 on paper, three coins or slips of paper, a pencil.",
+   "setup": "Lay one coin on {m}.",
+   "say": "Write with bars: {e}. Lay the other two coins at distance {c}, one on each side. Read off the solutions, check {s}, and put them into the equation.\nNow x stands on both sides: {f}. Write it with bars, then write the two cases and solve both.\nYou get {k} and {b}. Put each into the new equation, left and right side apart.\nWhich one fails, and why can you see it from the right side alone?\nWrite one rule: when is a check a good habit, and when is it needed?",
+   "watch": [
+    {
+     "see": "If your middle has the other sign:",
+     "means": "The bars hold a difference, so x + 2 is x − (−2).",
+     "next": "Ask for which x the inside is 0."
+    },
+    {
+     "see": "If both numbers seem to fit:",
+     "means": "The right side was not looked at.",
+     "next": "Work out the right side alone and see whether it is below 0."
+    },
+    {
+     "see": "When you throw out {b}:",
+     "means": "Each case gave a true step, but a distance can never be negative.",
+     "next": "Make an equation of this kind where both fit."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "abv.i1": "How many solutions does it have? Tap one. Then tap the check mark.",
+  "abv.i1.why": "Only −4 is at distance 0.",
+  "abv.i2": "How many solutions does it have? Tap one. Then tap the check mark.",
+  "abv.i2.why": "A distance is never negative.",
+  "abv.i3": "How many solutions does it have? Tap one. Then tap the check mark.",
+  "abv.i3.why": "With the bars alone it says |x − 1| = −3.",
+  "abv.i4": "How many solutions does it have? Tap one. Then tap the check mark.",
+  "abv.i4.why": "Multiply by −1: |x| = 8, so 8 and −8.",
+  "abv.i5": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "abv.i5.why": "First divide by 2: |x − 3| = 5.",
+  "abv.i6": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "abv.i6.why": "First take 6 away: |x| = 3.",
+  "abv.i7": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "abv.i7.why": "x + 1 = 3x − 5 gives 3. x + 1 = −3x + 5 gives 1.",
+  "abv.i8": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "abv.i8.why": "−2 is halfway between 2 and −6. The other case, −2 = 6, has no solution.",
+  "abv.i9": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "abv.i9.why": "|−7| is 7, so |x| = 7.",
+  "abv.i10": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "abv.i10.why": "2 · 6 = 12 = 6 + 6, and |−4| = 4 = −2 + 6. Both fit.",
+  "abv.i11": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "abv.i11.why": "For −3 the right side is −3, and a distance is never that.",
+  "abv.i12": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "abv.i12.why": "For −1/3 the right side is −2/3, below 0.",
+  "abv.i13": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "abv.i13.why": "If x − 4 is 0 or more, the bars change nothing. For x = 0 it says 4 = −4.",
+  "abv.i14": "Does x = 1 solve it? Tap one. Then tap the check mark.",
+  "abv.i14.why": "|−2| = 2 and 3 − 1 = 2.",
+  "abv.i15": "Which equation says this? Tap one. Then tap the check mark.",
+  "abv.i15.why": "The distance from −1 is |x − (−1)|.",
+  "abv.i16": "Which equation has them? Tap one. Then tap the check mark.",
+  "abv.i16.why": "The middle is 6 and each is 4 away.",
+  "abv.i17": "Which equation gives the two limits? Tap one. Then tap the check mark.",
+  "abv.i17.why": "The limits are 492 g and 508 g, each 8 away from 500.",
+  "abv.i18": "Which equation finds it? Tap one. Then tap the check mark.",
+  "abv.i18.why": "Both distances are equal at mile 35.",
+  "abv.i19": "For which c is there just one solution? Tap one. Then tap the check mark.",
+  "abv.i19.why": "The distance 0 fits only the number 3.",
+  "abv.i20": "What do the crossing points show? Tap one. Then tap the check mark.",
+  "abv.i20.why": "The V meets the line at −5 and at 5.",
+  "abv.i21": "Why do they never cross? Tap one. Then tap the check mark.",
+  "abv.i21.why": "The lowest point of the V is at (2, 0).",
+  "abv.i22": "What is missing? Tap one. Then tap the check mark.",
+  "abv.i22.why": "It gives x = −4, and |−9| = 9.",
+  "abv.i23": "What went wrong? Tap one. Then tap the check mark.",
+  "abv.i23.why": "Bars are never −12. For x = 2 they give 12.",
+  "abv.i24": "What went wrong? Tap one. Then tap the check mark.",
+  "abv.i24.why": "x + 5 = −7 gives −12. |−2 + 5| is 3.",
+  "abv.i25": "What went wrong? Tap one. Then tap the check mark.",
+  "abv.i25.why": "|x| = 7, so 7 and −7. For −13 the left side is 16.",
+  "abv.i26": "Which x shows that Gus is wrong? Tap one. Then tap the check mark.",
+  "abv.i26.why": "|−1 + 3| is 2, but |−1| + 3 is 4. For 0 and above it fits.",
+  "abv.i27": "Which pair shows that Pia is wrong? Tap one. Then tap the check mark.",
+  "abv.i27.why": "They have the same distance from zero, yet they differ. The pair 6 and −5 has different distances.",
+  "abv.i28": "Which equation shows that Fay is wrong? Tap one. Then tap the check mark.",
+  "abv.i28.why": "−7 and −11 solve it. The result of the bars may not be negative; x may.",
+  "abv.i29": "For which numbers is it true? Tap one. Then tap the check mark.",
+  "abv.i29.why": "|−3| is 3, not −3.",
+  "abv.i30": "How do they compare? Tap one. Then tap the check mark.",
+  "abv.i30.why": "5 − x and x − 5 are opposites, so they have the same distance from zero."
+ }
+}

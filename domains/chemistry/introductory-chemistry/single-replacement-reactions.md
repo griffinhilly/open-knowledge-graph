@@ -21,46 +21,79 @@ status: validated
 # Single Replacement Reactions
 
 ## Core Idea
-In a single replacement reaction, one element takes the place of another element in a compound. The general pattern is A + BC → AC + B, where element A replaces element B. This only happens when the incoming element is more reactive than the element it replaces. For example, if you place a piece of zinc metal in a copper sulfate solution, the zinc replaces the copper because zinc is more reactive — the solution changes color and copper metal appears. An activity series ranks elements by reactivity to predict whether a replacement will occur.
+Sometimes a free element takes the place of another one in a compound: A + BC → AC + B. This happens only if the free one is more reactive. When a teacher puts zinc in copper sulfate solution, zinc goes into the solution and copper comes out as metal. The activity series lists the metals in order of how reactive they are. Chemists call this pattern single replacement.
 
 ## How It's Best Learned
-A teacher does this in a science room, with goggles and gloves on, in a small open beaker, and learners look with goggles on. Copper sulfate badly irritates eyes and is poisonous when swallowed: no crystals or solution in a child's hands, no tasting, and hands are washed. Leftovers go in a labeled waste container, not in the sink: copper harms fish. If it gets in an eye, rinse at once for at least 20 minutes. If it is swallowed or in an eye, call Poison Help, 1-800-222-1222, and never make the person throw up. If somebody collapses, has a seizure, has trouble breathing or cannot be woken, call 911. At home, watch a video. The teacher drops a piece of zinc or iron into a blue copper sulfate solution. Watch the changes — the solution loses its blue color and a reddish coating of copper metal appears on the zinc. This dramatic, visible reaction makes the concept of one metal "kicking out" another very intuitive.
+Work on paper, alone or with a partner.
+
+1. Write the series on slips, one metal each: magnesium, zinc, iron, tin, lead, copper, silver, gold.
+2. Draw two slips. One metal is free, and the other is bound in a salt.
+3. Does the free one stand higher? Then it takes the place.
+4. Write the result in words, or write “nothing happens.”
+5. Watch a film of zinc in copper sulfate solution. The blue fades, and copper grows on the zinc.
+
+If you are stuck, compare the two metals only. Leave the rest of the compound alone.
+
+This is not for home. Copper sulfate badly irritates eyes and is poisonous when swallowed. A teacher shows it in a science room.
+
+A chemical on the skin or in the eyes: Shout for a grown-up and rinse at once under running water, lukewarm for the eyes, for at least 20 minutes. Clothes with the chemical on them come off meanwhile. Then call Poison Help, 1-800-222-1222. If it was swallowed, call Poison Help at once and never make the person throw up. If somebody collapses, has a seizure, has trouble breathing or cannot be woken, call 911.
 
 ## Common Misconceptions
-- Not any element can replace any other — the replacing element must be more reactive than the one being replaced.
-- The displaced element does not disappear — it becomes a free element (often depositing as a solid or forming a gas).
-- Single replacement is different from double replacement — in single replacement, one element swaps; in double replacement, two compounds swap partners.
-- Reactivity is an inherent property of each element, not something that changes based on the situation.
+- “Any metal can push out any other.” Only one that stands higher can.
+- “What is pushed out is gone.” It is there as a free element.
+- You may think that “zinc takes the place of the sulfate.” A metal takes the place of a metal.
+- “Only metals do this.” Chlorine pushes out bromine.
+- “The series settles everything.” Aluminum stands high, but its oxide skin holds it back.
 
 ## Questions
 
 ```yaml
-- question: "In the reaction Zn + CuSO4 → ZnSO4 + Cu, what is being replaced?"
+- question: "Lead lies in a solution of iron sulfate. Lead stands below iron in the series. What happens?"
   type: multiple-choice
-  options: ["Zinc is replaced by copper", "Copper is replaced by zinc", "Sulfur is replaced by zinc", "Oxygen is replaced by copper"]
+  options: ["Iron metal grows on the lead.", "Nothing, for lead is less reactive.", "Sulfur comes out as a yellow powder.", "The lead turns into iron."]
   answer: 1
-  explanation: "Zinc (more reactive) replaces copper (less reactive) in the copper sulfate compound. Copper is pushed out and appears as free copper metal, while zinc takes copper's place in the compound, forming zinc sulfate."
+  explanation: "Only a more reactive element can push another one out. Lead stands below iron, so the iron ions stay in the solution."
 
 - question: "A single replacement reaction will always occur when you mix an element with a compound."
   type: true-false
   answer: false
   explanation: "A single replacement reaction only occurs if the free element is more reactive than the element it would replace. For example, copper cannot replace zinc in zinc sulfate because copper is less reactive than zinc. An activity series helps predict whether a given replacement will occur."
 
-- question: "What determines whether a single replacement reaction will occur between a metal and a compound containing a different metal?"
+- question: "Made-up metal A pushes B out of its salt. B pushes C out of its salt. What happens if C is placed in a salt of A? Why?"
   type: short-answer
-  answer: "The relative reactivity of the two metals — the free metal must be more reactive than the metal in the compound."
-  explanation: "Elements have an inherent tendency to react, called reactivity. An activity series ranks metals from most to least reactive. A metal higher on the series can replace a metal lower on the series from a compound, but not the other way around. This is why zinc can replace copper but copper cannot replace zinc."
+  answer: "Nothing. C stands below B, and B below A, so C cannot push A out."
+  explanation: "The results give the order A, B, C. Only a metal that stands higher can take the place of another."
 ```
 
 ## Explainer
-You have learned about synthesis reactions (combining) and decomposition reactions (breaking apart). A **single replacement reaction** is a third type where one element essentially trades places with another element inside a compound.
+In a film, a gray strip of zinc stands in a blue solution of copper sulfate. Slowly the blue fades. A red-brown crust grows on the zinc.
 
-The general pattern looks like this: **A + BC → AC + B**. Element A starts as a free element (not bonded to anything). It encounters a compound BC. If A is more reactive than B, then A takes B's place: A bonds with C, and B is released as a free element. Think of it like a game of musical chairs — the more competitive player (more reactive element) takes the seat, and the other player is left standing.
+What happened? Each zinc atom gave two electrons to a copper ion, a copper atom that was two electrons short. The zinc went into the solution. The copper came out as metal. The sulfate stayed where it was.
 
-A classic example involves dropping a piece of **zinc metal** into a solution of **copper sulfate** (CuSO4), which is bright blue. Zinc is more reactive than copper, so zinc atoms replace copper in the compound. Over time, the blue color fades (copper sulfate is being consumed), and reddish-brown copper metal appears on the surface of the zinc. The equation is: Zn + CuSO4 → ZnSO4 + Cu. The zinc has "pushed out" the copper.
+This is a single replacement: one free element takes the place of another in a compound. It works only when the free element is more reactive. A list called the activity series puts metals in that order.
 
-But this reaction only works in one direction. If you dropped a piece of **copper** into a solution of **zinc sulfate**, nothing would happen. Copper is less reactive than zinc, so it cannot replace zinc in the compound. This is where the **activity series** becomes essential. The activity series is a ranked list of metals from most reactive to least reactive. Potassium and sodium are near the top (very reactive), gold and platinum are near the bottom (very unreactive). A metal can only replace another metal that is below it on the series.
+Here is a series for school, most reactive first: magnesium, aluminum, zinc, iron, nickel, tin, lead, copper, silver, gold.
 
-Single replacement reactions are not limited to metals. Nonmetals can replace other nonmetals too. For example, chlorine gas can replace bromine in a sodium bromide solution because chlorine is more reactive than bromine: Cl2 + 2NaBr → 2NaCl + Br2. The same principle applies — the more reactive element displaces the less reactive one.
+Here is a worked example. Will iron push copper out of copper sulfate?
 
-These reactions matter in the real world. The process of extracting metals from their ores often involves single replacement. The way batteries generate electricity relies on differences in metal reactivity. Even corrosion — like zinc coatings protecting steel from rust — is explained by single replacement principles. Understanding which metals are more reactive than others gives you the power to predict and control these processes.
+Step 1: The free metal is iron. The bound metal is copper.
+
+Step 2: Look at the series. Iron stands above copper.
+
+Step 3: So yes, it will.
+
+Step 4: Write it: “Fe + CuSO₄ → FeSO₄ + Cu”.
+
+Step 5: Check both sides: one Fe, one Cu, one S and four O on each.
+
+The other way round, copper in iron sulfate, nothing happens.
+
+How could you find such a series? You test pairs. The winner of each test goes above the loser.
+
+The idea is useful. Steel can have a coat of zinc. When the coat is scratched, the zinc reacts first and the iron stays.
+
+Nonmetals do it too. Chlorine stands above bromine:
+
+“Cl₂ + 2 NaBr → 2 NaCl + Br₂”
+
+The series has a limit. Aluminum stands high, but it has a thin skin of oxide. So it hardly reacts.

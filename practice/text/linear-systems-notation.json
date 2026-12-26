@@ -1,0 +1,179 @@
+{
+ "title": "Linear systems in matrix notation",
+ "intro": "You are learning to write a linear system as Ax = b and to read how many solutions it has. One system can be seen as rows, as columns or as one table.",
+ "errors": {
+  "finds-the-wrong-slip": {
+   "means": "The line follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "takes-a-zero-row-for-a-contradiction": {
+   "means": "0 = 0 is always true.",
+   "next": "Write the row as an equation."
+  },
+  "overlooks-the-contradiction": {
+   "means": "A row such as 0 = 4 can never be true.",
+   "next": "Read every row as an equation, from the bottom up."
+  },
+  "overlooks-a-free-unknown": {
+   "means": "A column without a leading entry is free.",
+   "next": "Count the leading entries, then the unknowns."
+  },
+  "sees-a-free-unknown-that-is-not-there": {
+   "means": "A zero row does not make an unknown free.",
+   "next": "Give the value of each unknown."
+  },
+  "goes-by-the-shape": {
+   "means": "Equations may repeat or contradict one another.",
+   "next": "Look at the equations themselves."
+  },
+  "swaps-rows-and-columns": {
+   "means": "A row is an equation, a column belongs to an unknown.",
+   "next": "Write the unknowns above the columns."
+  },
+  "loses-a-coefficient": {
+   "means": "A missing unknown has the number 0.",
+   "next": "Write every unknown in every equation first."
+  },
+  "believes-in-exactly-two": {
+   "means": "The middle between two solutions is a solution too.",
+   "next": "Test the middle."
+  }
+ },
+ "tasks": {
+  "none-one-or-many": {
+   "title": "None, one or many",
+   "about": "This checks that you can read the number of solutions from a simplified augmented matrix."
+  },
+  "four-ways-to-say-it": {
+   "title": "Four ways to say it",
+   "about": "This checks that you can move between equations, Ax = b, columns and the augmented matrix, and find slips."
+  },
+  "one-system-three-faces": {
+   "title": "One system, three faces",
+   "materials": "paper with squares; a pencil",
+   "setup": "{s}",
+   "say": "Write it as Ax = b with a matrix; say its size.\nWrite it with columns: x · (…) + y · (…) = (…).\nSolve the first two equations and test the third. (Check afterwards: {a}.)\nChange one right side so that no solution is left; which other right sides would still work?\nDraw the three lines: what do you see before and after the change?\nSay in one sentence what “b can be reached by the columns” has to do with it.",
+   "watch": [
+    {
+     "see": "If your matrix has two rows:",
+     "means": "A row belongs to an equation, and there are three.",
+     "next": "Write the unknowns above the columns."
+    },
+    {
+     "see": "If after the change there is still a solution:",
+     "means": "Then the new right side fits by chance.",
+     "next": "Put the old solution into the changed equation."
+    },
+    {
+     "see": "If in the drawing the lines meet, but the numbers do not fit:",
+     "means": "One line is drawn wrongly.",
+     "next": "Calculate two points for each line."
+    }
+   ]
+  },
+  "never-exactly-two": {
+   "title": "Never exactly two",
+   "materials": "paper; a pencil",
+   "setup": "The system: {s}\nTwo solutions: {u} and {v}",
+   "say": "Test both solutions.\nFind the point halfway between them and test it.\nTest the point you get when you go from the first through the second and as far again.\nWrite all solutions with one letter t.\nWrite the general reason: suppose Au = b and Av = b, and work out A(u + t(v − u)).\nWhere did you use that the equations are linear?\nFind an equation that is not linear and has exactly two solutions.",
+   "watch": [
+    {
+     "see": "If you only tested numbers:",
+     "means": "That shows it for this system.",
+     "next": "Go on with u, v and t."
+    },
+    {
+     "see": "If you cannot find the place where “linear” is used:",
+     "means": "A(u + w) = Au + Aw and A(tu) = tAu are the point.",
+     "next": "Test whether (u + w)² is u² + w²."
+    },
+    {
+     "see": "If your formula with t looks different from somebody else’s:",
+     "means": "The same line can be written with many starting points.",
+     "next": "Put t = 0 and t = 1 into both."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "nom": "Each line is an equation, the numbers behind the bar are the right sides. How many real solutions are there? Tap one. Then tap the check mark.",
+  "nom.w1": "No row is a contradiction, and each of the 2 unknowns has a leading entry, so each is fixed.",
+  "nom.w2": "No row is a contradiction, and each of the 3 unknowns has a leading entry, so each is fixed.",
+  "nom.w3": "No row is a contradiction, and each of the 2 unknowns has a leading entry, so each is fixed.",
+  "nom.w4": "No row is a contradiction, and each of the 2 unknowns has a leading entry, so each is fixed.",
+  "nom.w5": "No row is a contradiction, and each of the 2 unknowns has a leading entry, so each is fixed.",
+  "nom.w6": "No row is a contradiction, and each of the 2 unknowns has a leading entry, so each is fixed.",
+  "nom.w7": "No row is a contradiction, and each of the 3 unknowns has a leading entry, so each is fixed.",
+  "nom.w8": "No row is a contradiction, and each of the 3 unknowns has a leading entry, so each is fixed.",
+  "nom.w9": "No row is a contradiction, and each of the 2 unknowns has a leading entry, so each is fixed.",
+  "nom.w10": "No row is a contradiction, and each of the 2 unknowns has a leading entry, so each is fixed.",
+  "nom.w11": "One row says 0 = 5. No numbers can make that true.",
+  "nom.w12": "One row says 0 = 2. No numbers can make that true.",
+  "nom.w13": "One row says 0 = 1. No numbers can make that true.",
+  "nom.w14": "One row says 0 = −1. No numbers can make that true.",
+  "nom.w15": "One row says 0 = 7. No numbers can make that true.",
+  "nom.w16": "One row says 0 = 3. No numbers can make that true.",
+  "nom.w17": "One row says 0 = 1. No numbers can make that true.",
+  "nom.w18": "One row says 0 = 8. No numbers can make that true.",
+  "nom.w19": "One row says 0 = 4. No numbers can make that true.",
+  "nom.w20": "One row says 0 = 5. No numbers can make that true.",
+  "nom.w21": "No row is a contradiction. Unknown number 3 has no leading entry in its column and may be chosen freely.",
+  "nom.w22": "No row is a contradiction. Unknown number 2 has no leading entry in its column and may be chosen freely.",
+  "nom.w23": "No row is a contradiction. Unknown number 2 has no leading entry in its column and may be chosen freely.",
+  "nom.w24": "No row is a contradiction. Unknown number 3 has no leading entry in its column and may be chosen freely.",
+  "nom.w25": "No row is a contradiction. The unknowns number 2 and 3 have no leading entry in their columns and may be chosen freely.",
+  "nom.w26": "No row is a contradiction. Unknown number 2 has no leading entry in its column and may be chosen freely.",
+  "nom.w27": "No row is a contradiction. Unknown number 1 has no leading entry in its column and may be chosen freely.",
+  "nom.w28": "No row is a contradiction. Unknown number 3 has no leading entry in its column and may be chosen freely.",
+  "nom.w29": "No row is a contradiction. Unknown number 2 has no leading entry in its column and may be chosen freely.",
+  "nom.w30": "No row is a contradiction. Unknown number 3 has no leading entry in its column and may be chosen freely.",
+  "lsn.i1": "What size does A have? Tap one. Then tap the check mark.",
+  "lsn.i1.why": "One row for each equation, one column for each unknown. 5 × 4 is the size of [A | b].",
+  "lsn.i2": "How many entries do x and b have in Ax = b? Tap one. Then tap the check mark.",
+  "lsn.i2.why": "x has one entry per column, b one per row.",
+  "lsn.i3": "What is [A | b], with the order x, y, z? Tap one. Then tap the check mark.",
+  "lsn.i3.why": "Every unknown keeps its column. Where it is missing stands a 0.",
+  "lsn.i4": "Which equations are these (unknowns x and y)? Tap one. Then tap the check mark.",
+  "lsn.i4.why": "The second column belongs to y.",
+  "lsn.i5": "What is x? Tap one. Then tap the check mark.",
+  "lsn.i5.why": "y = 3, so x = 5 + 2 · 3.",
+  "lsn.i6": "Which system is this? Tap one. Then tap the check mark.",
+  "lsn.i6.why": "First entries: x + 2y. Second entries: 3x − y.",
+  "lsn.i7": "For which b does Ax = b have a solution? Tap one. Then tap the check mark.",
+  "lsn.i7.why": "The weights must be 3 and 4, and then the last entry is 2 · 3 + 4 = 10.",
+  "lsn.i8": "Which x surely solves Ax = b? Tap one. Then tap the check mark.",
+  "lsn.i8.why": "Once the first column and nothing of the others.",
+  "lsn.i9": "What can you say for every matrix A? Tap one. Then tap the check mark.",
+  "lsn.i9.why": "x = 0 always works. There may be more.",
+  "lsn.i10": "What can you say about Ax = 0? Tap one. Then tap the check mark.",
+  "lsn.i10.why": "At most 3 of the 5 unknowns are fixed by leading entries, so at least 2 are free.",
+  "lsn.i11": "Two equations, three unknowns: how many solutions? Tap one. Then tap the check mark.",
+  "lsn.i11.why": "Twice the first says 2, not 5. Fewer equations than unknowns is no guarantee.",
+  "lsn.i12": "Three equations, two unknowns: how many solutions? Tap one. Then tap the check mark.",
+  "lsn.i12.why": "(2, 1) fits all three: 3, 1 and 5.",
+  "lsn.i13": "How many solutions are there? Tap one. Then tap the check mark.",
+  "lsn.i13.why": "The second equation is three times the first and says nothing new.",
+  "lsn.i14": "For which c is there no solution? Tap one. Then tap the check mark.",
+  "lsn.i14.why": "Three times the first says 3x + 6y = 12.",
+  "lsn.i15": "For which k is there no solution? Tap one. Then tap the check mark.",
+  "lsn.i15.why": "With k = 3 the left side is three times the first, but 5 is not 12. For all other k there is exactly one.",
+  "lsn.i16": "Which one is a solution as well? Tap one. Then tap the check mark.",
+  "lsn.i16.why": "A(u + v)/2 = (b + b)/2 = b. But A(u + v) = 2b and A(u − v) = 0.",
+  "lsn.i17": "What is wrong with it? Tap one. Then tap the check mark.",
+  "lsn.i17.why": "Every point on the line through both is a solution. x² = 4 is not linear.",
+  "lsn.i18": "Choose one. Tap one. Then tap the check mark.",
+  "lsn.i18.why": "Each unknown has only a fixed number in front of it. √2 is such a number.",
+  "lsn.i19": "Which case cannot occur? Tap one. Then tap the check mark.",
+  "lsn.i19.why": "Parallel planes share nothing. Otherwise they share a line or everything.",
+  "lsn.i20": "Which b can be reached? Tap one. Then tap the check mark.",
+  "lsn.i20.why": "Both columns are multiples of (1, 2), so b has to be one too.",
+  "lsn.i21": "Order x, y, z. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "lsn.i21.why": "Three unknowns need three columns: 1 0 3 | 2 and 2 −1 0 | 1.",
+  "lsn.i22": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "lsn.i22.why": "0 = 0 forbids nothing. The third unknown is free: infinitely many solutions.",
+  "lsn.i23": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "lsn.i23.why": "It depends on b. For b = 0, x = 0 is a solution.",
+  "lsn.i24": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "lsn.i24.why": "Line 3 adds something that A turns into 0. Every number in place of 5 works as well."
+ }
+}

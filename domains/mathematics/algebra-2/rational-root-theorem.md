@@ -18,62 +18,92 @@ status: validated
 # Rational Root Theorem
 
 ## Core Idea
-The Rational Root Theorem states that if a polynomial with integer coefficients has a rational root p/q (in lowest terms), then p divides the constant term and q divides the leading coefficient. This narrows the search for rational roots to a finite list of candidates, which can then be tested using synthetic division. Combined with the factor theorem, it provides a systematic method for factoring polynomials.
+Take a polynomial whose numbers are all whole, such as 2x³ + x² − 7x − 6. Suppose a fraction p/q in lowest terms is a zero. Then p divides the last number, and q divides the leading number. So only a few numbers are worth a try. Here they are ±1, ±2, ±3, ±6, ±1/2 and ±3/2.
+
+The list says maybe, never surely, so put each candidate in. If none fits, no zero is rational. There can still be zeros such as √2 or 2i.
 
 ## How It's Best Learned
-State the theorem and practice listing all possible rational roots for given polynomials. Test candidates systematically using synthetic division. Once one root is found, reduce the polynomial degree and repeat. Discuss limitations: the theorem only finds rational roots; irrational and complex roots require other methods.
+1. Solve 2x − 3 = 0 to get 3/2. The last number stands above, the leading number below.
+2. Write both lists of divisors for 2x³ + x² − 7x − 6: 1, 2, 3, 6 and 1, 2.
+3. Build the fractions with both signs. Strike out doubles, such as 2/2 and 6/2.
+4. Try 1 and −1 first. You get −10 and 0.
+5. Divide by x + 1 to get 2x² − x − 6. Solve it: 2 and −3/2.
+6. If the last number is 0, take out x first.
+
+If you are stuck, test the rule with 2x − 1, whose zero is 1/2.
 
 ## Common Misconceptions
-- Listing candidates incorrectly (p divides the constant, q divides the leading coefficient, not vice versa).
-- Forgetting negative candidates.
-- Thinking every candidate in the list is actually a root (most are not; they must be tested).
-- Assuming all polynomials have rational roots (many do not).
+- “p comes from the leading number.” The polynomial 2x − 3 is 0 at 3/2, so the 3 is above.
+- “1/2 is on the list, so it is a zero.” Put it in, since only 0 counts.
+- “No candidate fits, so there is no zero.” The polynomial x² − 2 has √2 and −√2.
+- “No rational zero, so no factors.” x⁴ + 4 = (x² + 2x + 2)(x² − 2x + 2).
+- “I try 1, 2, 3 and 6.” The negative ones belong to the list as well.
 
 ## Questions
 
 ```yaml
-- question: "A polynomial f(x) = 3x³ + 5x² − 4x + 6 is being analyzed using the Rational Root Theorem. Which of the following is a valid list of ALL possible rational root candidates?"
+- question: "Which list holds all candidates for rational zeros of 3x³ + 5x² − 4x + 6?"
   type: multiple-choice
   options:
-    - "±1, ±2, ±3, ±6"
+    - "±1, ±3, ±1/2, ±3/2, ±1/6"
     - "±1, ±2, ±3, ±6, ±1/3, ±2/3"
-    - "±1, ±3, ±1/2, ±1/6, ±3/2, ±3/6"
-    - "±1, ±2, ±6, ±1/3, ±2/3, ±6/3"
+    - "±1, ±2, ±3, ±6"
+    - "±1, ±5, ±4, ±6, ±5/3"
   answer: 1
-  explanation: "The constant term is 6 with divisors ±1, ±2, ±3, ±6 (p values). The leading coefficient is 3 with divisors ±1, ±3 (q values). Possible rational roots are p/q: ±1, ±2, ±3, ±6, ±1/3, ±2/3. A common error is swapping p and q — dividing the constant's divisors by the leading coefficient's divisors, not the other way."
+  explanation: "Above stand the divisors of 6, below those of 3. The fractions 3/3 and 6/3 are already there as 1 and 2."
 
-- question: "After listing all rational root candidates for a degree-4 polynomial, none of them produce a remainder of zero when tested by synthetic division. What can you conclude?"
+- question: "No candidate gives 0 for a polynomial of degree 4 with whole numbers. What follows for sure?"
   type: multiple-choice
   options:
-    - "You made an arithmetic error — every polynomial with integer coefficients must have at least one rational root"
-    - "The polynomial has no rational roots; its roots are irrational or complex"
-    - "You need to test more candidates from a different formula"
-    - "The polynomial can still be factored over the rationals"
+    - "It has no zeros at all"
+    - "It has no rational zero"
+    - "It cannot be factored"
+    - "It has four real zeros"
   answer: 1
-  explanation: "When all rational root candidates fail the test, the conclusion is definitive: the polynomial has no rational roots. This is not a failure — it is a proof. The theorem guarantees the complete list of candidates; exhausting them without a hit proves no rational roots exist. Option D is wrong because rational factorization would require rational roots."
+  explanation: "The list holds every rational number that could be a zero. There may be zeros such as √2 or 2i. The case x⁴ + 4 shows that there can still be factors."
 
-- question: "If synthetic division of f(x) by (x − 3) gives a remainder of zero, then 3 is confirmed as a root of f(x)."
+- question: "If dividing f(x) by x − 3 leaves 0, then 3 is a zero of f."
   type: true-false
   answer: true
-  explanation: "True. A remainder of zero from synthetic division when dividing by (x − r) is equivalent to f(r) = 0, by the Factor Theorem. If synthetic division by (x − 3) gives remainder 0, then 3 is confirmed as a root and (x − 3) is a factor."
+  explanation: "The remainder of that division is f(3)."
 
-- question: "The Rational Root Theorem guarantees that every polynomial with integer coefficients has at least one rational root."
+- question: "Every polynomial with whole numbers has at least one rational zero."
   type: true-false
   answer: false
-  explanation: "False. The theorem only guarantees a finite list of candidates to check. Many polynomials have no rational roots at all — for example, x² − 2 has candidates ±1, neither of which is a root (the actual roots are ±√2, which are irrational). The theorem is a filtering tool, not an existence guarantee."
+  explanation: "The polynomial x² − 2 has only the zeros √2 and −√2."
 
-- question: "In the Rational Root Theorem, what do p and q represent in the candidate p/q, and why must the fraction be in lowest terms?"
+- question: "In the candidate p/q, where do p and q come from? Why must the fraction be in lowest terms?"
   type: short-answer
-  answer: "p is a divisor of the constant term (a₀), and q is a divisor of the leading coefficient (aₙ). The fraction must be in lowest terms so that each distinct rational number appears exactly once in the candidate list — allowing non-reduced fractions would produce duplicates (e.g., 2/4 and 1/2 are the same candidate). The proof requires that p and q share no common factors so the divisibility conditions are tight."
-  explanation: "The lowest-terms requirement is a technical condition in the theorem's proof, not just a convention. Without it, the same rational number could appear under different forms, obscuring which coefficient plays which role. In practice, listing all p/q in lowest terms — and including negatives — ensures you have exactly the right set of candidates, no more and no fewer."
+  answer: "p divides the last number, and q divides the leading number. This is always true in lowest terms. For 2x − 1 the zero is 1/2. Written as 2/4, it would break the rule, since 2 does not divide 1."
+  explanation: "Lowest terms also means that no candidate stands on the list twice."
 ```
 
 ## Explainer
 
-Factoring polynomials of degree 3 and higher requires a place to start. You know from the **Factor Theorem** that if r is a root of a polynomial f, then (x − r) is a factor. The challenge is finding r when you can't guess it. For polynomials with integer coefficients, the **Rational Root Theorem** provides a finite candidate list — transforming a search over all of ℝ into a manageable checklist.
+Solve 2x − 3 = 0. You get 3/2. The last number, 3, stands above. The leading number, 2, stands below.
 
-The theorem states: if f(x) = aₙxⁿ + ... + a₀ has integer coefficients and p/q is a rational root in lowest terms, then p divides a₀ (the constant term) and q divides aₙ (the leading coefficient). For f(x) = 2x³ − 3x² − 11x + 6, the constant term is 6 with divisors ±1, ±2, ±3, ±6, and the leading coefficient is 2 with divisors ±1, ±2. Every possible rational root has the form (divisor of 6)/(divisor of 2), giving candidates: ±1, ±2, ±3, ±6, ±1/2, ±3/2. That's 12 values to test instead of infinitely many.
+Multiply (2x − 3)(x + 5) to get 2x² + 7x − 15. The 3 divides 15, and the 2 divides 2.
 
-To test candidates, use **synthetic division**: divide f(x) by (x − r) and check whether the remainder is zero. If it is, r is a root and the quotient is the reduced polynomial. Testing x = 3 on the example above: synthetic division gives remainder 0 and quotient 2x² + 3x − 2, which factors as (2x − 1)(x + 2). Full factorization: (x − 3)(2x − 1)(x + 2). The strategy is systematic: work through candidates in order, and once you find one root, use the reduced polynomial to search for others (it has lower degree, so fewer candidates).
+The **rational root theorem** says this for every polynomial with whole numbers. If p/q in lowest terms is a zero, then p divides the last number and q divides the leading number. A **zero** is also called a root. A rational number is one that can be written as a fraction.
 
-The theorem's limitations are as important as its power. It only finds **rational** roots. The polynomial x² − 2 has candidates ±1, neither of which works — its roots ±√2 are irrational, beyond the theorem's reach. Many degree-3 and higher polynomials have no rational roots at all. When every candidate fails, you've proven the polynomial has no rational factors — a conclusive result, not a failure. The theorem is a filter: it efficiently rules out rational roots and confirms them when they exist, but irrational and complex roots require other methods entirely.
+Why? Take a whole zero c of x³ + 2x + 6. Then c(c² + 2) = −6. So c divides 6.
+
+To make the list, write the divisors that may stand above and those that may stand below. Take both signs and drop doubles.
+
+**One example from start to end.** Find the zeros of 2x³ + x² − 7x − 6.
+
+The list is ±1, ±2, ±3, ±6, ±1/2 and ±3/2.
+
+Try 1: you get −10. Try −1: −2 + 1 + 7 − 6 = 0. So −1 is a zero.
+
+Divide by x + 1. Synthetic division, a short way to divide, gives 2, −1, −6 and 0. So what is left is 2x² − x − 6, which is (2x + 3)(x − 2).
+
+The zeros are −1, 2 and −3/2.
+
+Check 2: 16 + 4 − 14 − 6 = 0.
+
+If the last number is 0, take out x first. If there are fractions in front, multiply them away first.
+
+If no candidate fits, there is no rational zero. Still, x² − 2 has √2. And x⁴ + 4 has no real zero, yet it has two factors with whole numbers.
+
+So the list tells you where to look. It does not promise that you will find anything there.

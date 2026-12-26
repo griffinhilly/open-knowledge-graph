@@ -21,45 +21,65 @@ status: validated
 # What Chemical Formulas Tell Us
 
 ## Core Idea
-A chemical formula does more than name a substance — it tells you the exact ratio of atoms in that substance. From a formula, you can determine which elements are present, how many atoms of each element are in one unit (molecule or formula unit), and the ratio between them. For example, H2O tells you that water always has hydrogen and oxygen in a 2:1 atom ratio. Understanding these ratios is essential for predicting how substances combine and react.
+A chemical formula gives a fixed ratio of atoms. Water has two hydrogens for each oxygen, in a drop and in a sea. Change a small number, and you name another substance: H₂O is water, H₂O₂ is hydrogen peroxide. A number behind parentheses counts for everything inside, so Ca(OH)₂ has 2 O and 2 H. A formula does not tell shape, look or danger.
 
 ## How It's Best Learned
-Practice extracting information from formulas of increasing complexity. Start with H2O (2:1 ratio of H to O), move to CO2 (1:2 ratio of C to O), then try C6H12O6 (glucose: 6:12:6, which simplifies to 1:2:1). Connecting formulas to ratios makes them feel like puzzles rather than memorization.
+Work on paper, alone or with a partner.
+
+1. Write the ratio of atoms for H₂O, CO₂ and NH₃.
+2. Make the ratio of C₆H₁₂O₆ as small as you can. It is 1:2:1.
+3. Write out Ca(OH)₂ as Ca, O H, O H. Then count the atoms.
+4. Cut paper atoms: 10 H and 8 O. Use round-tipped scissors, sitting down. How many H₂O can you build?
+5. Name what ran out and what is left.
+
+If you are stuck, divide each pile by its small number in the formula. The smallest result wins.
 
 ## Common Misconceptions
-- A formula does not tell you the shape or structure of a molecule — it only tells you the types and numbers of atoms.
-- The subscripts in a formula are fixed for a given compound — you cannot change them without creating a different substance (H2O is water; H2O2 is hydrogen peroxide).
-- A ratio of 2:1 does not mean there are always exactly 2 atoms and 1 atom in a sample — it means for every 2 atoms of one type, there is 1 atom of the other, no matter how many molecules you have.
+- “2:1 means two-thirds of the weight.” The ratio counts atoms, not weight.
+- “In Ca(OH)₂ only the H is doubled.” Everything inside is doubled.
+- You may think that “one more oxygen makes it stronger.” It makes another substance.
+- “A bigger bottle has another ratio.” The ratio stays the same.
+- “The simplest ratio is the formula.” Glucose is C₆H₁₂O₆, not CH₂O.
 
 ## Questions
 
 ```yaml
-- question: "What is the ratio of carbon to oxygen atoms in carbon dioxide (CO2)?"
+- question: "How many oxygen atoms are in one unit of Mg(NO₃)₂?"
   type: multiple-choice
-  options: ["2:1", "1:2", "1:1", "2:2"]
-  answer: 1
-  explanation: "In CO2, there is 1 carbon atom and 2 oxygen atoms per molecule, giving a carbon-to-oxygen ratio of 1:2. This ratio holds no matter how many molecules of CO2 you have."
+  options: ["2", "3", "5", "6"]
+  answer: 3
+  explanation: "The group NO₃ has 3 oxygen atoms, and the 2 outside the parentheses doubles the whole group. 5 comes from adding 3 and 2."
 
 - question: "Changing the subscripts in a chemical formula creates a different substance."
   type: true-false
   answer: true
-  explanation: "Subscripts define which compound a formula represents. H2O (water) has 2 hydrogen atoms per oxygen atom. H2O2 (hydrogen peroxide) has 2 hydrogen atoms and 2 oxygen atoms — a different ratio and a completely different substance with different properties. Altering subscripts means altering the compound."
+  explanation: "Subscripts define which compound a formula represents. H₂O (water) has 2 hydrogen atoms for each oxygen atom. H₂O₂ (hydrogen peroxide) has 2 of each. That is another ratio and another substance. Altering subscripts means altering the compound."
 
-- question: "A molecule has the formula C2H6. How many total atoms are in one molecule, and what is the ratio of carbon to hydrogen?"
+- question: "You have 9 carbon atoms and 20 hydrogen atoms. How many whole molecules of CH₄ can you build, and what is left?"
   type: short-answer
-  answer: "8 total atoms (2 carbon + 6 hydrogen), with a carbon-to-hydrogen ratio of 2:6, which simplifies to 1:3."
-  explanation: "The subscript after C is 2 (2 carbon atoms) and after H is 6 (6 hydrogen atoms), giving 8 atoms total. The ratio 2:6 reduces to 1:3, meaning for every carbon atom there are three hydrogen atoms. This compound is ethane."
+  answer: "5 molecules; 4 carbon atoms are left."
+  explanation: "Each molecule needs 4 hydrogen atoms: 20 ÷ 4 = 5. That uses 5 of the 9 carbon atoms."
 ```
 
 ## Explainer
-You have already learned how to read chemical formulas — identifying which elements are present and counting atoms using subscripts. Now it is time to go deeper and understand what those formulas really **tell** you about a substance and why the information matters.
+A chemical formula is a fixed recipe, not a rough guide. It says which atoms a substance holds, and in what ratio. “H₂O” means 2 hydrogen atoms for each oxygen atom. The small number counts the element in front of it. No number means one.
 
-The most fundamental thing a chemical formula communicates is a **fixed ratio of atoms**. Water is always H2O — two hydrogen atoms for every one oxygen atom. Not sometimes 3:1, not sometimes 1:1, but always 2:1. Carbon dioxide is always CO2 — one carbon for every two oxygens. This fixed ratio is not a coincidence; it is a direct consequence of how atoms bond. The bonds in water require exactly two hydrogen atoms per oxygen atom to satisfy each atom's need for a stable electron arrangement.
+Here is a worked example. You have 10 hydrogen atoms and 8 oxygen atoms, and you build water.
 
-This means that changing the subscripts in a formula does not just change the numbers — it creates an entirely **different substance**. **H2O** is water, a harmless liquid essential for life. **H2O2** is hydrogen peroxide, a reactive chemical used as a disinfectant and bleaching agent. The only difference in the formula is one extra oxygen atom, but the properties are dramatically different. Similarly, **CO** (carbon monoxide) is a deadly, odorless gas, while **CO2** (carbon dioxide) is the gas you exhale with every breath. Subscripts matter enormously.
+Step 1: Each H₂O needs 2 H and 1 O.
 
-Chemical formulas also let you work with **ratios** in a powerful way. If you know that glucose is C6H12O6, you know that the carbon-to-hydrogen-to-oxygen ratio is 6:12:6, which simplifies to 1:2:1. This ratio holds whether you have one molecule of glucose or a trillion. It means that in any sample of pure glucose, there are always twice as many hydrogen atoms as carbon atoms, and equal numbers of carbon and oxygen atoms. Scientists use these ratios to calculate how much of each element is present in a sample and to predict how substances will combine in chemical reactions.
+Step 2: For hydrogen, 10 ÷ 2 = 5. For oxygen, 8 ÷ 1 = 8.
 
-Think of a chemical formula as a recipe. A recipe for a peanut butter sandwich calls for 2 slices of bread and 1 scoop of peanut butter (2:1 ratio). Whether you make one sandwich or a hundred, the ratio stays the same — you always need twice as many bread slices as scoops of peanut butter. Chemical formulas work the same way: they lock in the ratio of ingredients (atoms) that define a particular substance.
+Step 3: The smaller number wins. You can build 5 molecules.
 
-As you advance in chemistry, you will use formula ratios to balance chemical equations, calculate masses of reactants and products, and determine the composition of unknown substances. The ability to extract ratio information from a formula is one of the most practical skills in all of chemistry.
+Step 4: You use 5 oxygen atoms, and 3 are left. Without more hydrogen, they cannot become water.
+
+Some formulas have parentheses. A group inside them is counted as one block. “Mg(NO₃)₂” holds the group NO₃ twice. So it has 1 Mg, 2 N and 6 O.
+
+Change the recipe, and you get another substance. CO is a poisonous gas. CO₂ is in the air you breathe out.
+
+Remember that the ratio counts atoms. It does not weigh them. In water, 2 H weigh 2 units and 1 O weighs 16. So most of the weight is oxygen, although most of the atoms are hydrogen.
+
+A formula also leaves things out. It does not tell you the shape, color or smell of a substance. It does not tell you whether it is dangerous.
+
+A mixture can have any ratio, such as more or less sugar in water. A compound has only one ratio. That is why its formula never changes, whether you have a drop or a lake.

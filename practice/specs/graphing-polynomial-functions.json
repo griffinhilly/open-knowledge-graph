@@ -1,0 +1,586 @@
+{
+ "topic": "graphing-polynomial-functions",
+ "learner": "self",
+ "understand": {
+  "plan": "ends, zeros, y-intercept, a test point in each piece",
+  "mult": "how often a factor stands there is called its multiplicity: odd crosses, even touches and turns back",
+  "flat": "three times or more often: the graph is flat near the zero",
+  "turns": "degree n: at most n − 1 turning points",
+  "limit": "the plan gives a rough sketch; how high the hills are needs more points"
+ },
+ "can": {
+  "work": {
+   "claim": "produce",
+   "does": "reads all zeros from a product"
+  },
+  "work2": {
+   "claim": "produce",
+   "does": "picks the ends of the graph"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "decides crossing and touching, signs between zeros, and matches graphs and rules"
+  },
+  "show": {
+   "claim": "explain",
+   "does": "sketches a polynomial graph from its plan and then checks the sketch with points"
+  }
+ },
+ "errors": {
+  "adds-the-factors": {
+   "looks": "adds in place of multiplying",
+   "suggests": "the factors are multiplied",
+   "next": "put 0 in and write the product"
+  },
+  "does-not-look-at-the-ends": {
+   "looks": "the zeros fit but the ends do not",
+   "suggests": "the sign in front turns the graph over",
+   "next": "put in a large x"
+  },
+  "forgets-the-number-in-front": {
+   "looks": "the zeros fit, a height does not",
+   "suggests": "a number in front changes all heights but not the zeros",
+   "next": "put 0 in"
+  },
+  "forgets-the-real-box": {
+   "looks": "allows cuts that are too large",
+   "suggests": "both corners of a side need room",
+   "next": "how long is the side after the cuts?"
+  },
+  "forgets-the-square": {
+   "looks": "takes the squared factor once",
+   "suggests": "it stands twice",
+   "next": "write it out twice"
+  },
+  "misreads-a-factored-square": {
+   "looks": "takes numbers as zeros that do not fit",
+   "suggests": "factor to the end, then set each factor to 0",
+   "next": "put your number in"
+  },
+  "misses-a-zero": {
+   "looks": "thinks the graph stays away",
+   "suggests": "a factor that is 0 makes the product 0",
+   "next": "put the number in"
+  },
+  "misses-the-flat-place": {
+   "looks": "sees a straight line or a corner",
+   "suggests": "three or more equal factors make the graph flat there",
+   "next": "work out a point one tenth beside it"
+  },
+  "misses-the-one-less-here": {
+   "looks": "miscounts the turns",
+   "suggests": "one turn between two neighbors",
+   "next": "draw a wave through the zeros"
+  },
+  "misses-the-real-slip": {
+   "looks": "names a step that is right",
+   "suggests": "the end was judged, not each line",
+   "next": "compare each line with the line above it"
+  },
+  "mixes-up-cross-and-touch": {
+   "looks": "takes one for the other",
+   "suggests": "an odd number of equal factors changes the sign, an even one does not",
+   "next": "what is the sign left and right of it?"
+  },
+  "overlooks-the-factor-x": {
+   "looks": "the zero 0 is not seen",
+   "suggests": "x alone is a factor too",
+   "next": "put 0 in"
+  },
+  "picks-a-graph-without-the-mirror": {
+   "looks": "x and −x give different heights",
+   "suggests": "compare at 1 and −1",
+   "next": "work out both"
+  },
+  "picks-an-example-that-fits": {
+   "looks": "it agrees with the claim",
+   "suggests": "it must break the claim",
+   "next": "count the zeros"
+  },
+  "slips-in-the-arithmetic": {
+   "looks": "the plan is right, one product or sum is off",
+   "suggests": "a step was done too fast in the head",
+   "next": "work the step out on paper again"
+  },
+  "slips-with-the-signs-of-the-product": {
+   "looks": "one sign is lost",
+   "suggests": "count the negative factors",
+   "next": "an even number of them gives plus"
+  },
+  "takes-the-most-for-the-count": {
+   "looks": "says always",
+   "suggests": "the degree is a limit",
+   "next": "think of an example with fewer"
+  },
+  "takes-the-wrong-pieces": {
+   "looks": "above and below are exchanged",
+   "suggests": "test one number in each piece",
+   "next": "put 0 in first"
+  },
+  "tests-more-than-needed": {
+   "looks": "thinks one is not enough",
+   "suggests": "it changes sides only at a zero",
+   "next": "what would have to lie between?"
+  },
+  "underrates-the-plan": {
+   "looks": "the plan does tell this",
+   "suggests": "ends and zeros are known",
+   "next": "what is still free?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "zeros-from-factors",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "polyFact",
+   "items": 8,
+   "params": {
+    "forms": [
+     "zeros"
+    ]
+   },
+   "about_facts": "typed answer: all zeros with commas between them"
+  },
+  {
+   "id": "arrows-first",
+   "can": "work2",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "polyFact",
+   "items": 8,
+   "params": {
+    "forms": [
+     "ends"
+    ]
+   },
+   "about_facts": "four small pictures, one arrow at each end"
+  },
+  {
+   "id": "cross-or-touch",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "gpf",
+    "items": [
+     {
+      "id": "i1",
+      "show": "y = (x − 2)(x + 5)², at x = −5",
+      "a": "It touches the axis and turns back.",
+      "no": {
+       "It crosses the axis.": "mixes-up-cross-and-touch",
+       "It does not reach the axis.": "misses-a-zero"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "y = (x − 2)(x + 5)², at x = 2",
+      "a": "It crosses the axis.",
+      "no": {
+       "It touches the axis and turns back.": "mixes-up-cross-and-touch",
+       "It does not reach the axis.": "misses-a-zero"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "y = (x − 1)³, at x = 1",
+      "a": "It crosses and is flat there.",
+      "no": {
+       "It touches and turns back.": "mixes-up-cross-and-touch",
+       "It crosses in a straight line.": "misses-the-flat-place"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "y = x⁴, at x = 0",
+      "a": "It touches and is flat there.",
+      "no": {
+       "It crosses the axis.": "mixes-up-cross-and-touch",
+       "It has a corner there.": "misses-the-flat-place"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "y = (x + 1)(x − 2)(x − 4)",
+      "a": "at 8",
+      "no": {
+       "at −8": "slips-with-the-signs-of-the-product",
+       "at 7": "adds-the-factors"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "y = (x − 3)²(x + 1)",
+      "a": "at 9",
+      "no": {
+       "at −9": "slips-with-the-signs-of-the-product",
+       "at −3": "forgets-the-square"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "y = x²(x − 7)",
+      "a": "at 0",
+      "no": {
+       "at −7": "overlooks-the-factor-x",
+       "at 7": "overlooks-the-factor-x"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "zeros −2, 1, 3, all crossed, right end up",
+      "a": "(x + 2)(x − 1)(x − 3)",
+      "no": {
+       "(x − 2)(x + 1)(x + 3)": "takes-the-wrong-sign",
+       "−(x + 2)(x − 1)(x − 3)": "does-not-look-at-the-ends"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "touches at 4, crosses at 0, right end up",
+      "a": "x(x − 4)²",
+      "no": {
+       "x²(x − 4)": "mixes-up-cross-and-touch",
+       "x(x + 4)²": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "crosses at −1 and 1, right end down",
+      "a": "−(x − 1)(x + 1)",
+      "no": {
+       "(x − 1)(x + 1)": "does-not-look-at-the-ends",
+       "−(x − 1)²(x + 1)²": "mixes-up-cross-and-touch"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "zeros 1, 2, 3 and the y-axis at −12",
+      "a": "2(x − 1)(x − 2)(x − 3)",
+      "no": {
+       "(x − 1)(x − 2)(x − 3)": "forgets-the-number-in-front",
+       "−12(x − 1)(x − 2)(x − 3)": "forgets-the-number-in-front"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "y = (x + 3)(x − 1)(x − 4)",
+      "a": "between −3 and 1, and right of 4",
+      "no": {
+       "left of −3, and between 1 and 4": "takes-the-wrong-pieces",
+       "everywhere right of −3": "takes-the-wrong-pieces"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "y = (x + 2)²(x − 3)",
+      "a": "only right of 3",
+      "no": {
+       "only left of −2": "takes-the-wrong-pieces",
+       "everywhere but at −2 and 3": "takes-the-wrong-pieces"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "a graph of degree 5",
+      "a": "0, 2 or 4",
+      "no": {
+       "always 4": "takes-the-most-for-the-count",
+       "5 at most": "misses-the-one-less-here"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "a graph with zeros −2, 0 and 5, each crossed once",
+      "a": "2",
+      "no": {
+       "1": "misses-the-one-less-here",
+       "3": "misses-the-one-less-here"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "y = x³ − 9x",
+      "a": "−3, 0 and 3",
+      "no": {
+       "−3 and 3": "overlooks-the-factor-x",
+       "0 and 9": "misreads-a-factored-square"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "y = x³ − 6x² + 9x",
+      "a": "0 and 3",
+      "no": {
+       "0, 3 and −3": "misreads-a-factored-square",
+       "only 3": "overlooks-the-factor-x"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "y = x⁴ + 5x² + 4",
+      "a": "none",
+      "no": {
+       "−1 and −4": "misreads-a-factored-square",
+       "−1, 1, −2 and 2": "misreads-a-factored-square"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You know the ends, the zeros and the y-intercept.",
+      "a": "how high the hills are",
+      "no": {
+       "on which side the ends lie": "underrates-the-plan",
+       "how often it meets the axis": "underrates-the-plan"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "between two neighboring zeros",
+      "a": "one",
+      "no": {
+       "two": "tests-more-than-needed",
+       "one for each whole number": "tests-more-than-needed"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Pia: “Degree 4, so four zeros on the axis.”",
+      "a": "x²(x − 1)²",
+      "no": {
+       "x(x − 1)(x − 2)(x − 3)": "picks-an-example-that-fits",
+       "(x² − 1)(x² − 4)": "picks-an-example-that-fits"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Raj: “If a graph touches the axis, the factor stands just twice.”",
+      "a": "(x − 1)⁴",
+      "no": {
+       "(x − 1)²": "picks-an-example-that-fits",
+       "(x − 1)³": "picks-an-example-that-fits"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A box without a lid: corners x by x are cut from a sheet 10 by 10. Volume: x(10 − 2x)²",
+      "a": "between 0 and 5",
+      "no": {
+       "between 0 and 10": "forgets-the-real-box",
+       "every x above 0": "forgets-the-real-box"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A box: x(10 − 2x)²",
+      "a": "2",
+      "no": {
+       "1": "slips-in-the-arithmetic",
+       "3": "slips-in-the-arithmetic"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: y = (x + 1)²(x − 2)\nLine 2: zeros −1 and 2\nLine 3: it crosses at both",
+      "a": "Line 3: at −1 it only touches.",
+      "no": {
+       "Line 2: they are 1 and −2.": "takes-the-wrong-sign",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: y = −x(x − 3)(x + 3)\nLine 2: greatest term −x³\nLine 3: between 0 and 3 it is below the axis",
+      "a": "Line 3: test 1, it gives 8.",
+      "no": {
+       "Line 2: it is x³.": "takes-the-wrong-sign",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: y = x³ − 4x²\nLine 2: = x²(x − 4)\nLine 3: zeros −4 and 0",
+      "a": "Line 3: x − 4 is 0 at 4.",
+      "no": {
+       "Line 2: it is x(x − 4).": "forgets-the-square",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "y = (x − 1)(x² + 4)",
+      "a": "once",
+      "no": {
+       "three times": "takes-the-most-for-the-count",
+       "twice": "takes-the-most-for-the-count"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A graph has the zeros −4 and 4. It is its own mirror image across the y-axis.",
+      "a": "(x − 4)(x + 4)",
+      "no": {
+       "(x − 4)(x + 4)x": "picks-a-graph-without-the-mirror",
+       "(x − 4)²(x + 4)": "picks-a-graph-without-the-mirror"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "y = 3(x − 2)(x + 6) and y = (x − 2)(x + 6)",
+      "a": "the zeros",
+      "no": {
+       "the y-intercept": "forgets-the-number-in-front",
+       "the lowest point": "forgets-the-number-in-front"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sketch-before-you-plot",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "y = x(x − 2)(x + 2)",
+      "z": "−2, 0 and 2, all crossed",
+      "y": "0",
+      "e": "left down, right up",
+      "t": "−3, −1, 1 and 3",
+      "v": "−15, 3, −3 and 15"
+     },
+     {
+      "f": "y = (x − 1)²(x + 2)",
+      "z": "−2 crossed, 1 touched",
+      "y": "2",
+      "e": "left down, right up",
+      "t": "−3, −1, 0.5 and 2",
+      "v": "−16, 4, about 0.6 and 4"
+     },
+     {
+      "f": "y = −(x + 1)²(x − 2)",
+      "z": "−1 touched, 2 crossed",
+      "y": "2",
+      "e": "left up, right down",
+      "t": "−2, 0, 1 and 3",
+      "v": "4, 2, 4 and −16"
+     },
+     {
+      "f": "y = x²(x − 3)",
+      "z": "0 touched, 3 crossed",
+      "y": "0",
+      "e": "left down, right up",
+      "t": "−1, 1, 2 and 4",
+      "v": "−4, −2, −4 and 16"
+     }
+    ]
+   },
+   "materials": "paper with squares, a pencil, a colored pencil",
+   "setup": "draw an x-axis from −4 to 5; leave room for heights from −16 to 16; the rule is {f}",
+   "ask": "say where the ends go ({e}) and draw two short arrows | mark the zeros and note cross or touch: {z} | mark the point on the y-axis: {y} | sketch the whole curve in pencil without working out more | now work out the heights at {t}: {v} | draw the curve through these points in color | compare: what did the plan get right, and what could it not know?",
+   "watch": [
+    {
+     "see": "your curve crosses where it should touch",
+     "means": "a factor that stands twice keeps its sign",
+     "next": "work out one point on each side of this zero"
+    },
+    {
+     "see": "the hills of the sketch are too high or too low",
+     "means": "the plan does not tell heights",
+     "next": "that is no mistake; the points give them"
+    },
+    {
+     "see": "there is one turn too many",
+     "means": "degree 3 allows two turns at most",
+     "next": "count them and smooth out the smallest"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "only the ends": "the page end-behavior-of-polynomials",
+  "finding zeros that are not given as factors": "the pages factor-theorem and rational-root-theorem"
+ },
+ "sources": [
+  "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-3-graphs-of-polynomial-functions"
+ ],
+ "lines": {
+  "gpf.i1": "What does the graph do there? Tap one. Then tap the check mark.",
+  "gpf.i1.why": "The factor stands twice, so the sign does not change.",
+  "gpf.i2": "What does the graph do there? Tap one. Then tap the check mark.",
+  "gpf.i2.why": "The factor stands once: below 0 before 2, above 0 after it.",
+  "gpf.i3": "What does the graph do there? Tap one. Then tap the check mark.",
+  "gpf.i3.why": "An odd number of equal factors: the sign changes. At 1.1 it is only 0.001.",
+  "gpf.i4": "What does the graph do there? Tap one. Then tap the check mark.",
+  "gpf.i4.why": "x⁴ is above 0 on both sides, and 0.1⁴ is only 0.0001.",
+  "gpf.i5": "Where does it cross the y-axis? Tap one. Then tap the check mark.",
+  "gpf.i5.why": "1 · (−2) · (−4) = 8.",
+  "gpf.i6": "Where does it cross the y-axis? Tap one. Then tap the check mark.",
+  "gpf.i6.why": "(−3)² · 1 = 9.",
+  "gpf.i7": "Where does it cross the y-axis? Tap one. Then tap the check mark.",
+  "gpf.i7.why": "The factor x² is 0 there, so the product is 0.",
+  "gpf.i8": "Which rule fits? Tap one. Then tap the check mark.",
+  "gpf.i8.why": "Each factor is 0 at its zero, and x³ goes up on the right.",
+  "gpf.i9": "Which rule fits? Tap one. Then tap the check mark.",
+  "gpf.i9.why": "The factor for 4 stands twice, the factor x once.",
+  "gpf.i10": "Which rule fits? Tap one. Then tap the check mark.",
+  "gpf.i10.why": "1 − x² has its hill between the zeros.",
+  "gpf.i11": "Which rule fits? Tap one. Then tap the check mark.",
+  "gpf.i11.why": "At 0 the product is −6 without a number in front.",
+  "gpf.i12": "Where is it above the axis? Tap one. Then tap the check mark.",
+  "gpf.i12.why": "At 0 it is 12, at 2 it is −10, at 5 it is 32.",
+  "gpf.i13": "Where is it above the axis? Tap one. Then tap the check mark.",
+  "gpf.i13.why": "The square is never below 0, so x − 3 decides.",
+  "gpf.i14": "How many turning points may it have? Tap one. Then tap the check mark.",
+  "gpf.i14.why": "The limit is 4. The ends go opposite ways, so the number of turns is even.",
+  "gpf.i15": "How many turning points does it need at least? Tap one. Then tap the check mark.",
+  "gpf.i15.why": "Between two neighboring zeros it must turn at least once.",
+  "gpf.i16": "What are the zeros? Tap one. Then tap the check mark.",
+  "gpf.i16.why": "x(x² − 9) = x(x − 3)(x + 3).",
+  "gpf.i17": "What are the zeros? Tap one. Then tap the check mark.",
+  "gpf.i17.why": "x(x − 3)². At 3 it touches the axis.",
+  "gpf.i18": "What are the real zeros? Tap one. Then tap the check mark.",
+  "gpf.i18.why": "Every term is 0 or more, and 4 is always added.",
+  "gpf.i19": "What do you still not know? Tap one. Then tap the check mark.",
+  "gpf.i19.why": "For this you work out more points between the zeros.",
+  "gpf.i20": "How many test points show whether it is above or below? Tap one. Then tap the check mark.",
+  "gpf.i20.why": "Without a zero it cannot change sides.",
+  "gpf.i21": "Which one shows that Pia is wrong? Tap one. Then tap the check mark.",
+  "gpf.i21.why": "It has degree 4 and only the zeros 0 and 1.",
+  "gpf.i22": "Which one shows that Raj is wrong? Tap one. Then tap the check mark.",
+  "gpf.i22.why": "Every even number of equal factors makes it touch. (x − 1)³ crosses.",
+  "gpf.i23": "Which x make sense? Tap one. Then tap the check mark.",
+  "gpf.i23.why": "At x = 5 two cuts take up the whole side.",
+  "gpf.i24": "Which of these x gives the largest volume? Tap one. Then tap the check mark.",
+  "gpf.i24.why": "1 gives 64, 2 gives 72, 3 gives 48.",
+  "gpf.i25": "What went wrong? Tap one. Then tap the check mark.",
+  "gpf.i25.why": "(x + 1)² is above 0 on both sides of −1.",
+  "gpf.i26": "What went wrong? Tap one. Then tap the check mark.",
+  "gpf.i26.why": "−1 · (−2) · 4 = 8, so it lies above.",
+  "gpf.i27": "What went wrong? Tap one. Then tap the check mark.",
+  "gpf.i27.why": "The zeros are 0 (touched) and 4 (crossed).",
+  "gpf.i28": "How often does it meet the x-axis? Tap one. Then tap the check mark.",
+  "gpf.i28.why": "x² + 4 is never 0 for real x.",
+  "gpf.i29": "Which rule has this mirror form? Tap one. Then tap the check mark.",
+  "gpf.i29.why": "x² − 16 has the same value for x and −x.",
+  "gpf.i30": "What do both graphs share? Tap one. Then tap the check mark.",
+  "gpf.i30.why": "3 · 0 is 0. All other heights are three times as large."
+ }
+}

@@ -1,0 +1,572 @@
+{
+ "topic": "systems-of-three-variables",
+ "learner": "self",
+ "understand": {
+  "fit": "a solution is three numbers that make all three equations true",
+  "plan": "remove the same letter from two different pairs; two equations with two letters are left; then go back",
+  "three": "three equations may have one solution, none, or endlessly many",
+  "none": "a line such as 0 = 5 means no solution",
+  "many": "a line 0 = 0 means that one equation said nothing new; if the others do not contradict each other, there are endlessly many solutions",
+  "plane": "each equation is a flat sheet in space, a plane"
+ },
+ "can": {
+  "work": {
+   "claim": "produce",
+   "does": "solves three equations that stand like stairs"
+  },
+  "work2": {
+   "claim": "produce",
+   "does": "tells how many solutions two equations have"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "tests triples, plans the elimination and reads 0 = 0 and 0 = 5"
+  },
+  "show": {
+   "claim": "explain",
+   "does": "makes a system from three secret numbers, solves it and finds that a careless third clue gives nothing new"
+  }
+ },
+ "errors": {
+  "adds-where-it-should-subtract": {
+   "looks": "the wrong sign between the equations",
+   "suggests": "equal signs in front of a letter call for subtracting, opposite ones for adding",
+   "next": "what happens to the letter you want to lose?"
+  },
+  "checks-two-equations-only": {
+   "looks": "the triple fits some of the equations",
+   "suggests": "a solution must fit all three",
+   "next": "put it into the one you left out"
+  },
+  "does-not-match-the-numbers-first": {
+   "looks": "the numbers in front do not cancel yet",
+   "suggests": "they must be equal or opposite",
+   "next": "multiply one equation first"
+  },
+  "expects-one-solution-every-time": {
+   "looks": "counts letters and equations",
+   "suggests": "equations can repeat or contradict each other",
+   "next": "compare their left sides"
+  },
+  "gives-an-answer-where-there-is-none": {
+   "looks": "gives a number although nothing fits",
+   "suggests": "the steps were done without a look at the result",
+   "next": "put the number back into the question"
+  },
+  "gives-the-price-of-another-thing": {
+   "looks": "gives a number that belongs to another letter",
+   "suggests": "the question asks for one letter",
+   "next": "write a letter for each thing"
+  },
+  "misses-the-real-slip": {
+   "looks": "names a step that is right",
+   "suggests": "the end was judged, not each line",
+   "next": "compare each line with the line above it"
+  },
+  "mixes-up-none-and-many": {
+   "looks": "takes one case for the other",
+   "suggests": "0 = 5 is never true, 0 = 0 is always true",
+   "next": "read the line aloud: is it true?"
+  },
+  "mixes-up-two-terms": {
+   "looks": "takes one term for its neighbor",
+   "suggests": "the two terms often stand side by side",
+   "next": "say in your own words what each term means"
+  },
+  "picks-a-system-with-one-solution": {
+   "looks": "the example fits the claim",
+   "suggests": "a counterexample must break it",
+   "next": "solve the one you picked"
+  },
+  "removes-another-letter": {
+   "looks": "two different letters are removed",
+   "suggests": "the two new equations must hold the same two letters",
+   "next": "write down which letters are left"
+  },
+  "slips-in-the-arithmetic": {
+   "looks": "the plan is right, one product or sum is off",
+   "suggests": "a step was done too fast in the head",
+   "next": "work the step out on paper again"
+  },
+  "starts-where-two-letters-are-unknown": {
+   "looks": "begins with an equation that has too many letters",
+   "suggests": "begin with the equation that has one letter",
+   "next": "count the letters in each"
+  },
+  "stops-after-the-first-check": {
+   "looks": "looks at one equation",
+   "suggests": "all three must be true at once",
+   "next": "go through them one by one"
+  },
+  "takes-0-equals-0-for-the-whole-answer": {
+   "looks": "sees 0 = 0 and stops",
+   "suggests": "it tells only that two equations agree",
+   "next": "look at the third equation"
+  },
+  "trusts-a-rule-that-fails": {
+   "looks": "takes a statement as true in every case",
+   "suggests": "it holds in some cases only",
+   "next": "look for one case where it fails"
+  },
+  "uses-the-same-pair-twice": {
+   "looks": "works with the same two equations again",
+   "suggests": "that gives the same result again",
+   "next": "take the third equation into play"
+  }
+ },
+ "tasks": [
+  {
+   "id": "from-the-short-one-up",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "system",
+   "items": 8,
+   "params": {
+    "forms": [
+     "three"
+    ]
+   },
+   "about_facts": "typed answer: x, y and z in this order, with commas"
+  },
+  {
+   "id": "one-none-or-many",
+   "can": "work2",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "system",
+   "items": 8,
+   "params": {
+    "forms": [
+     "count"
+    ]
+   },
+   "about_facts": "three choices; the same three cases come with three letters"
+  },
+  {
+   "id": "three-at-once",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "thr",
+    "items": [
+     {
+      "id": "i1",
+      "show": "x + y + z = 6\nx − y = 0\nz = 2",
+      "a": "(2, 2, 2)",
+      "no": {
+       "(3, 3, 2)": "checks-two-equations-only",
+       "(3, 1, 2)": "checks-two-equations-only"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "x + y = 5\ny + z = 7\nx + z = 6",
+      "a": "(2, 3, 4)",
+      "no": {
+       "(1, 4, 3)": "checks-two-equations-only",
+       "(3, 2, 5)": "checks-two-equations-only"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "x + y + z = 6\n2x − y + z = 3\nx + 2y − z = 2\nthe triple (1, 2, 3)",
+      "a": "Yes, it gives 6, 3 and 2.",
+      "no": {
+       "No, only the first one.": "stops-after-the-first-check",
+       "No, the third gives 8.": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "x + y + z = 9\nx − y + z = 3\nx + y − z = 1\nthe triple (4, 3, 2)",
+      "a": "No, the third one fails.",
+      "no": {
+       "Yes, the first two fit.": "stops-after-the-first-check",
+       "No, not one of them fits.": "slips-in-the-arithmetic"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Eq. 1: x + y + z = 10\nEq. 2: x − y + z = 4",
+      "a": "2y = 6",
+      "no": {
+       "2x + 2z = 14": "adds-where-it-should-subtract",
+       "0 = 6": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Eq. 1: 2x + y + z = 7\nEq. 2: x − y + 3z = 8",
+      "a": "3x + 4z = 15",
+      "no": {
+       "x − 2z = −1": "adds-where-it-should-subtract",
+       "3x + 2y + 4z = 15": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Eq. 1: x + y + 2z = 9\nEq. 2: 3x + y − z = 4",
+      "a": "Eq. 1 + 2 · Eq. 2",
+      "no": {
+       "Eq. 1 + Eq. 2": "does-not-match-the-numbers-first",
+       "Eq. 1 − 2 · Eq. 2": "adds-where-it-should-subtract"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You removed z from Eq. 1 and Eq. 2.",
+      "a": "Remove z from another pair.",
+      "no": {
+       "Remove x from another pair.": "removes-another-letter",
+       "Remove z from the same pair.": "uses-the-same-pair-twice"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "You removed z from Eq. 1 and 2. Then you removed x from Eq. 2 and 3.",
+      "a": "The two results hold different letters.",
+      "no": {
+       "You must always remove x before y and z.": "trusts-a-rule-that-fails",
+       "You may use Eq. 2 only once.": "trusts-a-rule-that-fails"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You found x = 2 and y = 5.",
+      "a": "Put both into an equation with z.",
+      "no": {
+       "Add the two, because x + y gives z.": "trusts-a-rule-that-fails",
+       "Stop, the system is solved.": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You found (x, y, z).",
+      "a": "in all three first equations",
+      "no": {
+       "only in the last equation you used": "stops-after-the-first-check",
+       "in the one you like best": "stops-after-the-first-check"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You add equations correctly and get 0 = 5.",
+      "a": "There is no solution.",
+      "no": {
+       "z is 5.": "gives-an-answer-where-there-is-none",
+       "There are endlessly many.": "mixes-up-none-and-many"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "x + y + z = 1\nx + y + z = 1\nx + y + z = 2",
+      "a": "none",
+      "no": {
+       "endlessly many": "takes-0-equals-0-for-the-whole-answer",
+       "one": "expects-one-solution-every-time"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "x + y + z = 3\n2x + 2y + 2z = 6\nx − y = 0",
+      "a": "endlessly many",
+      "no": {
+       "one": "expects-one-solution-every-time",
+       "none": "mixes-up-none-and-many"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "x + y = 4\ny + z = 4\nx − z = 1",
+      "a": "none",
+      "no": {
+       "one": "expects-one-solution-every-time",
+       "endlessly many": "mixes-up-none-and-many"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Ida: “Three equations with three letters always have just one solution.”",
+      "a": "x = 1, x = 2, y + z = 3",
+      "no": {
+       "x = 1, y = 2, z = 3": "picks-a-system-with-one-solution",
+       "x = y, y = 4, z = 0": "picks-a-system-with-one-solution"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Only two equations, with the letters x, y and z",
+      "a": "No, one letter stays free.",
+      "no": {
+       "Yes, always.": "expects-one-solution-every-time",
+       "Yes, if the numbers are small.": "trusts-a-rule-that-fails"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Each equation is a flat sheet in space, a plane.",
+      "a": "a point on all three sheets",
+      "no": {
+       "a point on one sheet": "stops-after-the-first-check",
+       "all points of the three sheets together": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Two walls and the floor of a room meet in a corner.",
+      "a": "one solution",
+      "no": {
+       "no solution": "mixes-up-none-and-many",
+       "endlessly many solutions": "mixes-up-none-and-many"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The floors of three stories in a tall house",
+      "a": "no solution",
+      "no": {
+       "one solution": "expects-one-solution-every-time",
+       "endlessly many solutions": "mixes-up-none-and-many"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Three pages of an open book, seen as endless flat sheets",
+      "a": "endlessly many solutions",
+      "no": {
+       "one solution": "expects-one-solution-every-time",
+       "no solution": "mixes-up-none-and-many"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "An apple, a pear and a plum cost 6 coins.\nAn apple and a pear cost 5.\nA pear and a plum cost 3.",
+      "a": "2 coins",
+      "no": {
+       "1 coin": "gives-the-price-of-another-thing",
+       "3 coins": "gives-the-price-of-another-thing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Three numbers add up to 12. The second is twice the first. The third is three times the first.",
+      "a": "2, 4, 6",
+      "no": {
+       "3, 4, 5": "checks-two-equations-only",
+       "1, 2, 9": "checks-two-equations-only"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Coins of 5, 10 and 25 cents. There are 8 coins in all, worth 95 cents.",
+      "a": "5x + 10y + 25z = 95",
+      "no": {
+       "x + y + z = 95": "mixes-up-two-terms",
+       "5x + 10y + 25z = 8": "swaps-the-two-numbers"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: x + y + z = 6, x − y + 2z = 5\nLine 2: subtract: 2y + z = 1",
+      "a": "Line 2: z − 2z is −z.",
+      "no": {
+       "Line 2: y + y is 0.": "adds-where-it-should-subtract",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: 3x + 2y = 12\nLine 2: x = 2, so 6 + 2y = 12\nLine 3: 2y = 18",
+      "a": "Line 3: 12 − 6 is 6.",
+      "no": {
+       "Line 2: 3 · 2 is 5.": "misses-the-real-slip",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: 2 · (x + y − z = 4)\nLine 2: 2x + 2y − 2z = 4",
+      "a": "Line 2: the 4 must double too.",
+      "no": {
+       "Line 2: it must be −z.": "misses-the-real-slip",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "z = 2\ny + z = 5\nx + y + z = 9",
+      "a": "z, then y, then x",
+      "no": {
+       "x, then y, then z": "starts-where-two-letters-are-unknown",
+       "y, then z, then x": "starts-where-two-letters-are-unknown"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A parabola y = ax² + bx + c goes through three known points.",
+      "a": "There are three unknown numbers.",
+      "no": {
+       "A parabola has three ends.": "mixes-up-two-terms",
+       "Each point gives three equations.": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "x + y + z = 7\nx + y = 7",
+      "a": "z = 0",
+      "no": {
+       "z = 7": "takes-the-wrong-sign",
+       "x = y": "trusts-a-rule-that-fails"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-secret-numbers",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "2, 5 and 4",
+      "a": "x + y + z = 11",
+      "b": "x − y + z = 1",
+      "c": "2x + y − z = 5",
+      "r": "2y = 10",
+      "k": "2x + 2z = 12"
+     },
+     {
+      "s": "3, 1 and 6",
+      "a": "x + y + z = 10",
+      "b": "x − y + z = 8",
+      "c": "2x + y − z = 1",
+      "r": "2y = 2",
+      "k": "2x + 2z = 18"
+     },
+     {
+      "s": "4, 2 and 3",
+      "a": "x + y + z = 9",
+      "b": "x − y + z = 5",
+      "c": "2x + y − z = 7",
+      "r": "2y = 4",
+      "k": "2x + 2z = 14"
+     },
+     {
+      "s": "1, 6 and 5",
+      "a": "x + y + z = 12",
+      "b": "x − y + z = 0",
+      "c": "2x + y − z = 3",
+      "r": "2y = 12",
+      "k": "2x + 2z = 12"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "write three clues at the top: {a} ; {b} ; {c}",
+   "ask": "take the second clue away from the first: {r} | put y into the first and the third clue; now two letters are left | solve these two, then write x, y and z | put them into all three clues (the numbers were {s}) | now use {k} in place of the third clue: it is the sum of the first two; try to solve again: what happens? | make up three clues of your own for three secret numbers; keep them for tomorrow or give them to a partner",
+   "watch": [
+    {
+     "see": "one clue does not come out",
+     "means": "a sign or a sum went wrong on the way",
+     "next": "check clue by clue where it leaves the track"
+    },
+    {
+     "see": "with the new clue you reach 0 = 0",
+     "means": "it says nothing that the first two did not say",
+     "next": "find a second triple that fits all three"
+    },
+    {
+     "see": "your own clues have more than one answer",
+     "means": "one of them follows from the others",
+     "next": "change one number in it, or one sign"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the solution with rows of numbers": "the page matrices-intro",
+  "a rule for all solutions of an endless case": "later"
+ },
+ "sources": [
+  "https://openstax.org/books/algebra-and-trigonometry-2e/pages/11-2-systems-of-linear-equations-three-variables"
+ ],
+ "lines": {
+  "thr.i1": "Which triple (x, y, z) fits? Tap one. Then tap the check mark.",
+  "thr.i1.why": "x and y are equal and make 4 together.",
+  "thr.i2": "Which triple (x, y, z) fits? Tap one. Then tap the check mark.",
+  "thr.i2.why": "All three sums must come out: 5, 7, 6.",
+  "thr.i3": "Does it fit all three? Tap one. Then tap the check mark.",
+  "thr.i3.why": "1 + 2 + 3, then 2 − 2 + 3, then 1 + 4 − 3.",
+  "thr.i4": "Does it fit all three? Tap one. Then tap the check mark.",
+  "thr.i4.why": "4 + 3 + 2 = 9 and 4 − 3 + 2 = 3, but 4 + 3 − 2 = 5.",
+  "thr.i5": "What do you get from Eq. 1 − Eq. 2? Tap one. Then tap the check mark.",
+  "thr.i5.why": "x and z drop out, y − (−y) is 2y.",
+  "thr.i6": "What do you get from Eq. 1 + Eq. 2? Tap one. Then tap the check mark.",
+  "thr.i6.why": "y − y is 0. The rest is added.",
+  "thr.i7": "How do you remove z? Tap one. Then tap the check mark.",
+  "thr.i7.why": "2z + 2 · (−z) = 0.",
+  "thr.i8": "What do you do next? Tap one. Then tap the check mark.",
+  "thr.i8.why": "You need two equations with the same two letters.",
+  "thr.i9": "Why does this not help? Tap one. Then tap the check mark.",
+  "thr.i9.why": "One has x and y, the other y and z. Together that is still three letters.",
+  "thr.i10": "What do you do next? Tap one. Then tap the check mark.",
+  "thr.i10.why": "z is still missing. Any equation that holds z will do.",
+  "thr.i11": "How do you check it? Tap one. Then tap the check mark.",
+  "thr.i11.why": "A slip can hide in an equation that you did not use at the end.",
+  "thr.i12": "What does it mean? Tap one. Then tap the check mark.",
+  "thr.i12.why": "No numbers can make 0 equal to 5. So no triple fits all equations.",
+  "thr.i13": "Subtracting the first two gives 0 = 0. How many solutions are there? Tap one. Then tap the check mark.",
+  "thr.i13.why": "The same sum cannot be 1 and 2. A line 0 = 0 alone does not settle it.",
+  "thr.i14": "How many solutions are there? Tap one. Then tap the check mark.",
+  "thr.i14.why": "The second equation says the same as the first. (1, 1, 1) fits, and so does (0, 0, 3).",
+  "thr.i15": "How many solutions are there? Tap one. Then tap the check mark.",
+  "thr.i15.why": "First minus second gives x − z = 0. That cannot also be 1.",
+  "thr.i16": "Which system shows that Ida is wrong? Tap one. Then tap the check mark.",
+  "thr.i16.why": "x cannot be 1 and 2. The other two have one solution each.",
+  "thr.i17": "Can there be just one solution? Tap one. Then tap the check mark.",
+  "thr.i17.why": "Two sheets in space never meet in just one point. They meet in a line, or not at all, or they are the same.",
+  "thr.i18": "What is a solution then? Tap one. Then tap the check mark.",
+  "thr.i18.why": "All three equations are true there.",
+  "thr.i19": "Which case does this show? Tap one. Then tap the check mark.",
+  "thr.i19.why": "The three flat sheets share only the corner point.",
+  "thr.i20": "Which case do these three sheets show? Tap one. Then tap the check mark.",
+  "thr.i20.why": "They are parallel and never meet.",
+  "thr.i21": "Which case do they show? Tap one. Then tap the check mark.",
+  "thr.i21.why": "They share the whole line of the spine.",
+  "thr.i22": "What does the pear cost? Tap one. Then tap the check mark.",
+  "thr.i22.why": "The plum is 6 − 5 = 1, so the pear is 3 − 1 = 2. The apple is 3.",
+  "thr.i23": "What are they? Tap one. Then tap the check mark.",
+  "thr.i23.why": "x + 2x + 3x = 6x = 12.",
+  "thr.i24": "Which equation tells the worth? Tap one. Then tap the check mark.",
+  "thr.i24.why": "Each coin counts with its worth. The number of coins is x + y + z = 8.",
+  "thr.i25": "What went wrong? Tap one. Then tap the check mark.",
+  "thr.i25.why": "x drops out, y − (−y) = 2y, z − 2z = −z: 2y − z = 1.",
+  "thr.i26": "What went wrong? Tap one. Then tap the check mark.",
+  "thr.i26.why": "Take 6 away on both sides: 2y = 6, y = 3.",
+  "thr.i27": "What went wrong? Tap one. Then tap the check mark.",
+  "thr.i27.why": "Both sides are multiplied: 2x + 2y − 2z = 8.",
+  "thr.i28": "In which order do you find them? Tap one. Then tap the check mark.",
+  "thr.i28.why": "Start where only one letter stands: z = 2, y = 3, x = 4.",
+  "thr.i29": "Why do you need three points? Tap one. Then tap the check mark.",
+  "thr.i29.why": "Each point gives one equation for a, b and c.",
+  "thr.i30": "What follows at once? Tap one. Then tap the check mark.",
+  "thr.i30.why": "The difference of the two equations is z = 0."
+ }
+}

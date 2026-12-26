@@ -1,0 +1,568 @@
+{
+ "topic": "rational-functions-and-asymptotes",
+ "learner": "self",
+ "understand": {
+  "def": "a rational function is a fraction with a polynomial above and one below",
+  "gap": "where the bottom is 0 the function has no value",
+  "vert": "bottom 0 and top not 0: vertical asymptote, the graph shoots up or down beside it",
+  "hole": "a factor that cancels completely leaves a hole; if some of it stays below, there is still an asymptote",
+  "horiz": "far out compare the degrees: bottom greater: y = 0; equal: divide the leading numbers; top greater: no level line",
+  "cross": "the graph may cross its horizontal asymptote, never a vertical one"
+ },
+ "can": {
+  "work": {
+   "claim": "produce",
+   "does": "finds the vertical asymptote x = …"
+  },
+  "work2": {
+   "claim": "produce",
+   "does": "finds the horizontal asymptote y = …"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "tells hole from asymptote, compares degrees and explains with stories"
+  },
+  "show": {
+   "claim": "explain",
+   "does": "finds a vertical and a horizontal asymptote by filling a table toward the gap and far out"
+  }
+ },
+ "errors": {
+  "cancels-before-looking": {
+   "looks": "the gap that canceled is forgotten",
+   "suggests": "look at the bottom of the first form",
+   "next": "which x made it 0?"
+  },
+  "crosses-a-vertical-asymptote": {
+   "looks": "there is no value at this x",
+   "suggests": "no value, no point",
+   "next": "put the number in"
+  },
+  "does-not-compare-the-degrees": {
+   "looks": "takes the wrong case",
+   "suggests": "bottom greater: 0; equal: divide the leading numbers; top greater: no level line",
+   "next": "put in 1,000"
+  },
+  "exchanges-the-two-asymptotes": {
+   "looks": "puts the numbers in the wrong places",
+   "suggests": "x = … from the bottom, y = … from far out",
+   "next": "check both"
+  },
+  "forbids-a-crossing-that-is-allowed": {
+   "looks": "thinks the level line is a wall",
+   "suggests": "it only tells what happens far out",
+   "next": "solve: function = that height"
+  },
+  "forgets-that-two-factors-are-needed": {
+   "looks": "one factor gives one gap",
+   "suggests": "hole and asymptote need a factor each",
+   "next": "count the gaps"
+  },
+  "gives-a-value-to-something-over-zero": {
+   "looks": "divides by 0 or calls 0 below a value",
+   "suggests": "nothing can be divided by 0",
+   "next": "which number times 0 gives it?"
+  },
+  "invents-zeros-of-the-bottom": {
+   "looks": "the bottom is never 0",
+   "suggests": "x² + 1 is at least 1",
+   "next": "put your number in"
+  },
+  "lets-it-reach-the-asymptote": {
+   "looks": "thinks it arrives in the end",
+   "suggests": "it comes closer without end",
+   "next": "is 20/x ever 0?"
+  },
+  "misses-the-real-slip": {
+   "looks": "names a step that is right",
+   "suggests": "the end was judged, not each line",
+   "next": "compare each line with the line above it"
+  },
+  "mixes-up-hole-and-asymptote": {
+   "looks": "judges without canceling",
+   "suggests": "cancels completely: hole; something stays below: asymptote",
+   "next": "write both parts as products"
+  },
+  "mixes-up-near-the-gap-and-far-out": {
+   "looks": "answers the other question",
+   "suggests": "x near the gap: vertical; x very large: horizontal",
+   "next": "which x is meant?"
+  },
+  "mixes-up-top-and-bottom": {
+   "looks": "takes the zero of the wrong part",
+   "suggests": "the top gives zeros, the bottom gives gaps",
+   "next": "which part is 0 there?"
+  },
+  "mixes-up-two-terms": {
+   "looks": "takes one term for its neighbor",
+   "suggests": "the two terms often stand side by side",
+   "next": "say in your own words what each term means"
+  },
+  "picks-an-example-that-fits": {
+   "looks": "it agrees with the claim",
+   "suggests": "it must break the claim",
+   "next": "cancel first"
+  },
+  "slips-in-the-arithmetic": {
+   "looks": "the plan is right, one product or sum is off",
+   "suggests": "a step was done too fast in the head",
+   "next": "work the step out on paper again"
+  },
+  "takes-the-first-number": {
+   "looks": "goes by the order of writing",
+   "suggests": "the greatest power counts",
+   "next": "order the terms"
+  },
+  "uses-the-plain-numbers": {
+   "looks": "divides the numbers without x",
+   "suggests": "far out they no longer count",
+   "next": "which terms are large at 1,000?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-the-bottom-is-zero",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "polyFact",
+   "items": 8,
+   "params": {
+    "forms": [
+     "vertical"
+    ]
+   },
+   "about_facts": "typed answer: only the number after x =; a fraction is typed as −4/3"
+  },
+  {
+   "id": "level-far-out",
+   "can": "work2",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "polyFact",
+   "items": 8,
+   "params": {
+    "forms": [
+     "horizontal"
+    ]
+   },
+   "about_facts": "typed answer: only the number after y =; a fraction is typed as 2/5"
+  },
+  {
+   "id": "gap-hole-or-wall",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "rat",
+    "items": [
+     {
+      "id": "i1",
+      "show": "y = 1/(x − 3), at x = 3",
+      "a": "a vertical asymptote",
+      "no": {
+       "a hole": "mixes-up-hole-and-asymptote",
+       "a zero": "mixes-up-top-and-bottom"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "y = (x − 3)/(x + 1), at x = 3",
+      "a": "a zero",
+      "no": {
+       "a vertical asymptote": "mixes-up-top-and-bottom",
+       "a hole": "mixes-up-hole-and-asymptote"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "y = (x² − 9)/(x − 3), at x = 3",
+      "a": "a hole at height 6",
+      "no": {
+       "a vertical asymptote": "mixes-up-hole-and-asymptote",
+       "a zero, 0 ÷ 0 is 0": "gives-a-value-to-something-over-zero"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "y = (x − 2)/(x − 2)², at x = 2",
+      "a": "a vertical asymptote",
+      "no": {
+       "a hole at height 1": "mixes-up-hole-and-asymptote",
+       "a hole at height 0": "mixes-up-hole-and-asymptote"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "y = 1/(x² + 1)",
+      "a": "none",
+      "no": {
+       "one, at −1": "invents-zeros-of-the-bottom",
+       "two, at 1 and −1": "invents-zeros-of-the-bottom"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "y = 1/(x² − 25)",
+      "a": "x = 5 and x = −5",
+      "no": {
+       "only x = 5": "finds-one-answer-only",
+       "x = 25": "forgets-the-root"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "y = 7/(x − 4)",
+      "a": "It comes close to y = 0.",
+      "no": {
+       "It comes close to y = 7.": "does-not-compare-the-degrees",
+       "It comes close to y = 4.": "mixes-up-near-the-gap-and-far-out"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "y = (6x − 1)/(2x + 5)",
+      "a": "It comes close to y = 3.",
+      "no": {
+       "It comes close to y = 0.": "does-not-compare-the-degrees",
+       "It comes close to y = −1/5.": "uses-the-plain-numbers"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "y = (x² + 1)/(x − 2)",
+      "a": "It grows without a level line.",
+      "no": {
+       "It comes close to the line y = 1.": "does-not-compare-the-degrees",
+       "It comes close to y = 0.": "does-not-compare-the-degrees"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "y = (4x² + x)/(2x³ − 1)",
+      "a": "It comes close to y = 0.",
+      "no": {
+       "It comes close to y = 2.": "does-not-compare-the-degrees",
+       "It grows without a level line.": "does-not-compare-the-degrees"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "y = (5 − 3x²)/(x² + 4)",
+      "a": "It comes close to y = −3.",
+      "no": {
+       "It comes close to y = 5.": "takes-the-first-number",
+       "It comes close to y = 5/4.": "uses-the-plain-numbers"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "y = 2 + 1/x",
+      "a": "It comes close to y = 2.",
+      "no": {
+       "It comes close to y = 0.": "does-not-compare-the-degrees",
+       "It comes close to y = 1.": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "y = x/(x² + 1)",
+      "a": "Yes, at x = 0.",
+      "no": {
+       "No, that is never allowed.": "forbids-a-crossing-that-is-allowed",
+       "Yes, at x = 1.": "slips-in-the-arithmetic"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "y = 5/(x + 2)",
+      "a": "No, there is no value there.",
+      "no": {
+       "Yes, far enough up.": "crosses-a-vertical-asymptote",
+       "Yes, once at y = 5.": "crosses-a-vertical-asymptote"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "y = (x + 6)/(x + 2)",
+      "a": "−2",
+      "no": {
+       "−6": "mixes-up-top-and-bottom",
+       "2": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "y = x/(x² − 3x)",
+      "a": "0 and 3",
+      "no": {
+       "only 3": "cancels-before-looking",
+       "only 0": "finds-one-answer-only"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "20 dollars for the bus are shared by x children.",
+      "a": "It comes close to 0.",
+      "no": {
+       "It comes close to 20.": "mixes-up-two-terms",
+       "It becomes 0 at last.": "lets-it-reach-the-asymptote"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A printer costs 200 dollars, each page 0.05 dollars. The cost per page is (200 + 0.05x)/x.",
+      "a": "0.05 dollars",
+      "no": {
+       "0 dollars": "does-not-compare-the-degrees",
+       "200 dollars": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A 100-mile trip takes 100/v hours at v miles per hour.",
+      "a": "Very slow travel takes very long.",
+      "no": {
+       "Very fast travel takes no time.": "mixes-up-near-the-gap-and-far-out",
+       "At v = 0 the trip takes 100 hours.": "gives-a-value-to-something-over-zero"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "0/5 and 5/0",
+      "a": "only 0/5",
+      "no": {
+       "only 5/0": "gives-a-value-to-something-over-zero",
+       "both of them": "gives-a-value-to-something-over-zero"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "top 0 and bottom 0 at the same x",
+      "a": "Factor, cancel and look again.",
+      "no": {
+       "Write down that the value is 0.": "gives-a-value-to-something-over-zero",
+       "Write the value 1 there.": "gives-a-value-to-something-over-zero"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "an asymptote at x = 4 and a zero at x = 1",
+      "a": "y = (x − 1)/(x − 4)",
+      "no": {
+       "y = (x − 4)/(x − 1)": "mixes-up-top-and-bottom",
+       "y = (x + 1)/(x + 4)": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "asymptotes x = 2 and y = 3",
+      "a": "y = 3x/(x − 2)",
+      "no": {
+       "y = 2x/(x − 3)": "exchanges-the-two-asymptotes",
+       "y = 3/(x − 2)": "does-not-compare-the-degrees"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Joel: “A zero below always gives a vertical asymptote.”",
+      "a": "y = x²/x",
+      "no": {
+       "y = x/x²": "picks-an-example-that-fits",
+       "y = 2/x": "picks-an-example-that-fits"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Nora: “A graph never meets its horizontal asymptote.”",
+      "a": "y = x/(x² + 4)",
+      "no": {
+       "y = 1/x": "picks-an-example-that-fits",
+       "y = 1/(x² + 4)": "picks-an-example-that-fits"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: y = (x − 2)(x + 3) / ((x − 2)(x − 5))\nLine 2: bottom 0 at 2 and 5\nLine 3: two vertical asymptotes",
+      "a": "Line 3: at 2 there is a hole.",
+      "no": {
+       "Line 2: bottom 0 at −3.": "mixes-up-top-and-bottom",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: y = (8x + 3)/(4x² − 1)\nLine 2: 8 ÷ 4 = 2\nLine 3: horizontal asymptote y = 2",
+      "a": "Line 2: first compare the degrees.",
+      "no": {
+       "Line 3: it is y = −3.": "blames-a-later-line",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: y = (x² − 4)/(x + 2)\nLine 2: = x − 2\nLine 3: so the value at −2 is −4",
+      "a": "Line 3: at −2 there is no value.",
+      "no": {
+       "Line 2: it is x + 2.": "takes-the-wrong-sign",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "y = (x³ − 1)/(x² + 1)",
+      "a": "the slanted line y = x",
+      "no": {
+       "the level line y = 1": "does-not-compare-the-degrees",
+       "the level line y = −1": "uses-the-plain-numbers"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "a graph with both a hole and an asymptote",
+      "a": "(x − 1)(x − 6)",
+      "no": {
+       "x − 1": "forgets-that-two-factors-are-needed",
+       "x² + 1": "invents-zeros-of-the-bottom"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "closer-and-closer",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "y = (2x + 1)/(x − 1)",
+      "g": "1",
+      "n": "32, 302 and −28, −298",
+      "h": "about 2.33, 2.03 and 2.003",
+      "l": "2",
+      "p": "1.1, 1.01 and 0.9, 0.99"
+     },
+     {
+      "f": "y = (3x − 2)/(x − 2)",
+      "g": "2",
+      "n": "43, 403 and −37, −397",
+      "h": "3.5, about 3.04 and 3.004",
+      "l": "3",
+      "p": "2.1, 2.01 and 1.9, 1.99"
+     },
+     {
+      "f": "y = (x + 4)/(x − 3)",
+      "g": "3",
+      "n": "71, 701 and −69, −699",
+      "h": "2, about 1.07 and 1.007",
+      "l": "1",
+      "p": "3.1, 3.01 and 2.9, 2.99"
+     }
+    ]
+   },
+   "materials": "paper with squares, a pencil; a calculator is allowed",
+   "setup": "the function is {f}",
+   "ask": "which x is not allowed, and why? ({g}) | go toward it from both sides: put in {p}; the values are {n} | say in your own words what happens there | now go far out: put in 10, 100 and 1,000; the values are {h} | which level line does it come close to? ({l}) | draw both lines dashed and the two parts of the graph | explain without a calculator why only the first terms matter for x = 1,000",
+   "watch": [
+    {
+     "see": "one side goes up and the other down",
+     "means": "the bottom changes its sign at the gap",
+     "next": "work out the sign of the bottom on each side"
+    },
+    {
+     "see": "you draw a line across the gap",
+     "means": "there is no value at this x, so the parts are not joined",
+     "next": "lift the pencil at the dashed line"
+    },
+    {
+     "see": "the values far out never quite reach the line",
+     "means": "that is right: they come closer and closer",
+     "next": "how far away is it at x = 1,000?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the whole sketch with signs": "the page graphing-rational-functions"
+ },
+ "sources": [
+  "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-6-rational-functions"
+ ],
+ "lines": {
+  "rat.i1": "What happens there? Tap one. Then tap the check mark.",
+  "rat.i1.why": "1/0 has no value. At 3.01 it is 100, at 2.99 it is −100.",
+  "rat.i2": "What happens there? Tap one. Then tap the check mark.",
+  "rat.i2.why": "The top is 0, the bottom is 4.",
+  "rat.i3": "What happens there? Tap one. Then tap the check mark.",
+  "rat.i3.why": "(x − 3)(x + 3)/(x − 3) is x + 3 for all x but 3.",
+  "rat.i4": "What happens there? Tap one. Then tap the check mark.",
+  "rat.i4.why": "One factor cancels, one stays below: 1/(x − 2).",
+  "rat.i5": "How many vertical asymptotes are there? Tap one. Then tap the check mark.",
+  "rat.i5.why": "x² + 1 is never 0 for real x.",
+  "rat.i6": "Where are the vertical asymptotes? Tap one. Then tap the check mark.",
+  "rat.i6.why": "The bottom is (x − 5)(x + 5).",
+  "rat.i7": "What does the graph do far out? Tap one. Then tap the check mark.",
+  "rat.i7.why": "7 divided by a huge number is almost 0.",
+  "rat.i8": "What does the graph do far out? Tap one. Then tap the check mark.",
+  "rat.i8.why": "6x/(2x) = 3. The −1 and the 5 no longer matter.",
+  "rat.i9": "What does the graph do far out? Tap one. Then tap the check mark.",
+  "rat.i9.why": "The top has the greater degree. At 1,000 it is about 1,002.",
+  "rat.i10": "What does the graph do far out? Tap one. Then tap the check mark.",
+  "rat.i10.why": "The bottom has the greater degree.",
+  "rat.i11": "What does the graph do far out? Tap one. Then tap the check mark.",
+  "rat.i11.why": "−3x²/x² = −3. The order of the terms does not matter.",
+  "rat.i12": "What does the graph do far out? Tap one. Then tap the check mark.",
+  "rat.i12.why": "1/x goes to 0, and 2 stays. It is (2x + 1)/x.",
+  "rat.i13": "Does it ever meet its horizontal asymptote y = 0? Tap one. Then tap the check mark.",
+  "rat.i13.why": "0/(0 + 1) = 0. Asymptotes for far out may be crossed.",
+  "rat.i14": "Can the graph cross the line x = −2? Tap one. Then tap the check mark.",
+  "rat.i14.why": "A crossing would be a value at x = −2, and 5/0 has none.",
+  "rat.i15": "Which x is not allowed? Tap one. Then tap the check mark.",
+  "rat.i15.why": "The bottom must not be 0.",
+  "rat.i16": "Which x are not allowed? Tap one. Then tap the check mark.",
+  "rat.i16.why": "Look at the bottom before you cancel: x(x − 3). At 0 there is a hole, at 3 an asymptote.",
+  "rat.i17": "What does 20/x do as x grows? Tap one. Then tap the check mark.",
+  "rat.i17.why": "Each share gets smaller, but there is always one.",
+  "rat.i18": "What does it come close to for many pages? Tap one. Then tap the check mark.",
+  "rat.i18.why": "200/x goes to 0, and 0.05 stays.",
+  "rat.i19": "What does the asymptote at v = 0 mean? Tap one. Then tap the check mark.",
+  "rat.i19.why": "At 1 mile per hour it is 100 hours, at 0.1 it is 1,000.",
+  "rat.i20": "Which one has a value? Tap one. Then tap the check mark.",
+  "rat.i20.why": "0 ÷ 5 = 0. No number times 0 gives 5.",
+  "rat.i21": "What do you do? Tap one. Then tap the check mark.",
+  "rat.i21.why": "It can be a hole or an asymptote. The factors tell.",
+  "rat.i22": "Which rule fits? Tap one. Then tap the check mark.",
+  "rat.i22.why": "The zero comes from the top, the asymptote from the bottom.",
+  "rat.i23": "Which rule fits? Tap one. Then tap the check mark.",
+  "rat.i23.why": "3x/x = 3 far out, and the bottom is 0 at 2.",
+  "rat.i24": "Which rule shows that Joel is wrong? Tap one. Then tap the check mark.",
+  "rat.i24.why": "x²/x is x with a hole at 0. x/x² is 1/x, so it has the asymptote.",
+  "rat.i25": "Which rule shows that Nora is wrong? Tap one. Then tap the check mark.",
+  "rat.i25.why": "It is 0 at x = 0, and y = 0 is its asymptote. The other two never become 0.",
+  "rat.i26": "What went wrong? Tap one. Then tap the check mark.",
+  "rat.i26.why": "x − 2 cancels completely. The hole is at height −5/3.",
+  "rat.i27": "What went wrong? Tap one. Then tap the check mark.",
+  "rat.i27.why": "Degree 1 above, 2 below: y = 0.",
+  "rat.i28": "What went wrong? Tap one. Then tap the check mark.",
+  "rat.i28.why": "Line 2 holds for all x but −2. The graph is a line with a hole.",
+  "rat.i29": "What does it come close to far out? Tap one. Then tap the check mark.",
+  "rat.i29.why": "Long division gives x, and the rest (−x − 1)/(x² + 1) goes to 0.",
+  "rat.i30": "Which bottom makes this possible? Tap one. Then tap the check mark.",
+  "rat.i30.why": "One factor can cancel and the other stay, for example with x − 1 above."
+ }
+}

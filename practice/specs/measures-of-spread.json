@@ -1,0 +1,549 @@
+{
+ "topic": "measures-of-spread",
+ "learner": "self",
+ "understand": {
+  "range_": "range = largest − smallest; one far value decides it",
+  "iqr": "IQR = Q3 − Q1, the width of the middle half; books and programs find quartiles by different rules",
+  "sd": "standard deviation: the root of the mean squared distance from the mean; divide by n for a whole population (σ), by n − 1 for a sample that stands for more (s)",
+  "change": "adding a number to all values changes no measure of spread; multiplying by c multiplies range, IQR and standard deviation by |c| and the variance by c²",
+  "limit": "one number does not show the shape: two very different sets can have the same standard deviation"
+ },
+ "can": {
+  "find": {
+   "claim": "produce",
+   "does": "finds range, quartile distance and mean distance from data"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "chooses, compares and transforms measures of spread and finds slips"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "builds data sets with a given spread"
+  },
+  "sample": {
+   "claim": "explain",
+   "does": "explains by trying all samples why n − 1 is used"
+  }
+ },
+ "errors": {
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "claims-too-much": {
+   "looks": "takes more from the facts than they hold",
+   "suggests": "a true special case may have been taken for a rule",
+   "next": "look for one case in which the facts hold and the claim fails"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "mixes-up-variance-and-deviation": {
+   "looks": "gives the variance for the standard deviation or the reverse",
+   "suggests": "the variance is in squared units",
+   "next": "ask: which unit does the answer have?"
+  },
+  "takes-the-other-divisor": {
+   "looks": "divides by n where n − 1 is meant, or the reverse",
+   "suggests": "population: n; sample that stands for more: n − 1",
+   "next": "read whether the data are all or only a sample"
+  },
+  "calls-it-the-mean-distance": {
+   "looks": "takes the standard deviation for the mean distance from the mean",
+   "suggests": "squares give far values more weight",
+   "next": "compare with the mean absolute deviation"
+  },
+  "lets-one-far-value-decide": {
+   "looks": "trusts the range or the standard deviation although one value is far out",
+   "suggests": "IQR hardly moves then",
+   "next": "leave the far value out and see what changes"
+  },
+  "thinks-adding-changes-the-spread": {
+   "looks": "adds the same number to the spread",
+   "suggests": "all values move together, the distances stay",
+   "next": "draw the values before and after"
+  },
+  "scales-it-wrongly": {
+   "looks": "multiplies the variance by c, or leaves the spread unchanged",
+   "suggests": "distances grow by the factor c, squared ones by c²",
+   "next": "try it with 0 and 1"
+  },
+  "mixes-up-center-and-spread": {
+   "looks": "reads a high mean as a wide spread, or the reverse",
+   "suggests": "they are two separate questions",
+   "next": "cover the mean and look only at the distances"
+  },
+  "counts-the-values": {
+   "looks": "thinks that more values mean more spread",
+   "suggests": "it is about distances, not about how many",
+   "next": "double every value of a small set and calculate again"
+  }
+ },
+ "tasks": [
+  {
+   "id": "three-distances",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "dataSet",
+   "items": 9,
+   "params": {
+    "forms": [
+     "range",
+     "iqr",
+     "mad"
+    ]
+   }
+  },
+  {
+   "id": "how-far-apart",
+   "can": "choose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "spr",
+    "items": [
+     {
+      "id": "i1",
+      "show": "2, 4, 6, 8 (all the values there are)",
+      "a": "5",
+      "no": {
+       "2": "mixes-up-variance-and-deviation",
+       "20/3": "takes-the-other-divisor"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "2, 4, 6, 8 (a sample from many)",
+      "a": "20/3",
+      "no": {
+       "5": "takes-the-other-divisor",
+       "20": "takes-the-other-divisor"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The variance is 49 square points.",
+      "a": "7 points",
+      "no": {
+       "49 points": "mixes-up-variance-and-deviation",
+       "24.5 points": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Heights in inches",
+      "a": "square inches",
+      "no": {
+       "inches": "mixes-up-variance-and-deviation",
+       "no unit at all": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The variance of a set is 0.25.",
+      "a": "0.5",
+      "no": {
+       "0.0625": "mixes-up-variance-and-deviation",
+       "0.125": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "5, 5, 5, 5, 5",
+      "a": "0",
+      "no": {
+       "5": "mixes-up-center-and-spread",
+       "1": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The standard deviation of a set is 0.",
+      "a": "All values are equal.",
+      "no": {
+       "The mean is 0.": "mixes-up-center-and-spread",
+       "There is one value only.": "counts-the-values"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Set A: 1, 5, 9. Set B: 101, 105, 109.",
+      "a": "They are equal.",
+      "no": {
+       "B's is 100 larger.": "thinks-adding-changes-the-spread",
+       "B's is 100 times as large.": "scales-it-wrongly"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "All prices are doubled.",
+      "a": "It doubles.",
+      "no": {
+       "It grows by 2.": "thinks-adding-changes-the-spread",
+       "It becomes four times as large.": "mixes-up-variance-and-deviation"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "All prices are doubled.",
+      "a": "It becomes four times as large.",
+      "no": {
+       "It doubles.": "scales-it-wrongly",
+       "It stays the same.": "thinks-adding-changes-the-spread"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Temperatures in °C have a standard deviation of 5. F = 1.8 · C + 32",
+      "a": "9",
+      "no": {
+       "41": "thinks-adding-changes-the-spread",
+       "37": "thinks-adding-changes-the-spread"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Every value of a set is written down twice. All are the whole population.",
+      "a": "It stays the same.",
+      "no": {
+       "It doubles.": "counts-the-values",
+       "It is halved.": "counts-the-values"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Set A: 0, 0, 10, 10. Set B: 0, 5, 5, 10.",
+      "a": "A",
+      "no": {
+       "B": "mixes-up-center-and-spread",
+       "They are equal, as the ranges are.": "lets-one-far-value-decide"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Pay in a firm (thousand dollars): 30, 32, 33, 35, 36, 38, 400",
+      "a": "the IQR",
+      "no": {
+       "the range": "lets-one-far-value-decide",
+       "the standard deviation": "lets-one-far-value-decide"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "30, 32, 33, 35, 36, 38, 400: the 400 turns out to be a typing error for 40.",
+      "a": "the IQR",
+      "no": {
+       "the range": "lets-one-far-value-decide",
+       "the standard deviation": "lets-one-far-value-decide"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Two machines fill bags of 500 g. A: mean 500, s = 2. B: mean 503, s = 9.",
+      "a": "A",
+      "no": {
+       "B, its mean is higher": "mixes-up-center-and-spread",
+       "You need the number of bags.": "counts-the-values"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A teacher writes: “On average the scores were 8 points away from the mean.” The 8 is the standard deviation.",
+      "a": "That would be another measure.",
+      "no": {
+       "Nothing, this is its definition.": "calls-it-the-mean-distance",
+       "It should be 64 points.": "mixes-up-variance-and-deviation"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "0, 0, 0, 0, 10 (all the values there are)",
+      "a": "4",
+      "no": {
+       "3.2": "calls-it-the-mean-distance",
+       "16": "mixes-up-variance-and-deviation"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "One program gives Q1 = 25.5 for a list, another gives 15.",
+      "a": "They use different quartile rules.",
+      "no": {
+       "One of the two has an error.": "claims-too-much",
+       "The list was not in order.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Your calculator has two buttons, σx and sx, and shows 4.0 and 4.5.",
+      "a": "σx, 4.0",
+      "no": {
+       "sx, 4.5": "takes-the-other-divisor",
+       "neither, both divide by n − 1": "takes-the-other-divisor"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You know the ages of all 24 people in a room and want the spread in this room.",
+      "a": "by 24",
+      "no": {
+       "by 23": "takes-the-other-divisor",
+       "by 25": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "n = 1,000 values",
+      "a": "hardly at all",
+      "no": {
+       "a great deal": "takes-the-other-divisor",
+       "by a factor of 2": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Scores 60, 70, 80. One more student with 70 joins.",
+      "a": "It gets smaller.",
+      "no": {
+       "It stays the same.": "mixes-up-center-and-spread",
+       "It gets larger.": "counts-the-values"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“The IQR of my data is 12, so all values lie within 12 of each other.”",
+      "a": "Only the middle half does.",
+      "no": {
+       "Yes, that is what it says.": "lets-one-far-value-decide",
+       "Half of them lie above 12.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: 3, 5, 10 (mean 6)\nLine 2: distances −3, −1, 4\nLine 3: their mean is 0, so there is no spread.",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "mixes-up-center-and-spread"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: 1, 3, 8 as a sample, mean 4\nLine 2: squares 9 + 1 + 16 = 26\nLine 3: s = 26/2 = 13",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "mixes-up-variance-and-deviation"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: 2, 4, 4, 6 are all the values, mean 4\nLine 2: squares 4 + 0 + 0 + 4 = 8\nLine 3: σ = √(8/4), about 1.4",
+      "a": "Nothing is wrong.",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3: divide by 3": "takes-the-other-divisor"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Set A: 0, 10, 10, 20 and set B: 3, 3, 17, 17, both with mean 10 and σ about 7",
+      "a": "Equal spread, unlike shapes.",
+      "no": {
+       "The two sets must be equal.": "claims-too-much",
+       "One of the values is wrong.": "may-be-guessing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "build-the-spread",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "10",
+      "c": "range 20 and exactly eight values equal to the mean",
+      "a": "smallest ten times 10 with 0; largest five times 0 and five times 20 with σ = 10; then 0, eight times 10, and 20"
+     },
+     {
+      "n": "6",
+      "c": "range 20 and exactly four values equal to the mean",
+      "a": "smallest six times 10 with 0; largest 0, 0, 0, 20, 20, 20 with σ = 10; then 0, 10, 10, 10, 10, 20"
+     },
+     {
+      "n": "8",
+      "c": "range 4 and no value equal to the mean",
+      "a": "smallest eight times 10 with 0; largest four times 0 and four times 20 with σ = 10; then for example 8, 8, 8, 9, 11, 12, 12, 12"
+     }
+    ]
+   },
+   "materials": "paper; a pencil; a calculator if you like",
+   "setup": "you need {n} whole numbers from 0 to 20 with the mean 10",
+   "ask": "write a set with the smallest standard deviation you can find, then one with the largest | say for each why there can be no better one | now build a set with {c} | replace the largest value by 100: what happens to the range, the standard deviation and the IQR? | add 5 to every value, then double every value: say first what happens to each measure, then calculate | compare: {a}",
+   "watch": [
+    {
+     "see": "your set with the largest spread has values in the middle",
+     "means": "values at both ends give larger squares",
+     "next": "move two values the same distance apart, one up and one down, and watch the sum of squares"
+    },
+    {
+     "see": "the mean is no longer 10",
+     "means": "every step up needs an equal step down",
+     "next": "add all values: is the sum right?"
+    },
+    {
+     "see": "your quartiles differ from the ones of a program",
+     "means": "there are several rules",
+     "next": "say which rule you used and keep to it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "why-one-less",
+   "can": "sample",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "0, 3, 6",
+      "v": "6",
+      "k": "9",
+      "h": "3"
+     },
+     {
+      "p": "1, 2, 6",
+      "v": "14/3, about 4.67",
+      "k": "9",
+      "h": "7/3, about 2.33"
+     },
+     {
+      "p": "0, 6",
+      "v": "9",
+      "k": "4",
+      "h": "4.5"
+     },
+     {
+      "p": "2, 4, 9",
+      "v": "26/3, about 8.67",
+      "k": "9",
+      "h": "13/3, about 4.33"
+     }
+    ]
+   },
+   "materials": "paper; a pencil; a calculator",
+   "setup": "a tiny population: {p}; its variance, dividing by n, is {v}",
+   "ask": "check the variance | write all {k} samples of two values, where the same value may be drawn twice and the order counts | for each sample work out the variance twice: divided by 2, and divided by 1 | take the mean over all samples for each way | compare: divided by 2 gives {h}, divided by 1 gives {v} | which way hits the population on average? | say in your own words why the values of a sample lie closer to their own mean than to the true mean | when would you divide by n all the same?",
+   "watch": [
+    {
+     "see": "you left out samples such as the same value twice",
+     "means": "then the means come out differently",
+     "next": "make a table with first draw and second draw"
+    },
+    {
+     "see": "you say that n − 1 makes each sample right",
+     "means": "it is right on average over all samples only",
+     "next": "look at the samples with two equal values: they give 0 both ways"
+    },
+    {
+     "see": "you say that s is now right on average too",
+     "means": "that holds for the variance; its root still comes out a little too small on average",
+     "next": "take the root for each sample and then the mean"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "median and quartiles step by step": "box-and-whisker-plots",
+  "mean absolute deviation": "mean-absolute-deviation",
+  "rule 68-95-99.7": "normal-distribution",
+  "why n − 1 (proof)": "later topic"
+ },
+ "sources": [
+  "https://openstax.org/books/introductory-statistics-2e/pages/2-7-measures-of-the-spread-of-the-data",
+  "https://en.wikipedia.org/wiki/Quartile"
+ ],
+ "lines": {
+  "spr.i1": "What is the variance? Tap one. Then tap the check mark.",
+  "spr.i1.why": "Mean 5, squared distances 9, 1, 1, 9: 20/4.",
+  "spr.i2": "What is the usual sample variance s²? Tap one. Then tap the check mark.",
+  "spr.i2.why": "Mean 5, squared distances 9, 1, 1, 9: 20/(4 − 1).",
+  "spr.i3": "What is the standard deviation? Tap one. Then tap the check mark.",
+  "spr.i3.why": "The root of 49, back in the unit of the data.",
+  "spr.i4": "In which unit is the variance? Tap one. Then tap the check mark.",
+  "spr.i4.why": "The distances are squared. Its root, the standard deviation, is in inches again.",
+  "spr.i5": "What is its standard deviation? Tap one. Then tap the check mark.",
+  "spr.i5.why": "The root of a number below 1 is larger than the number.",
+  "spr.i6": "What is the standard deviation? Tap one. Then tap the check mark.",
+  "spr.i6.why": "No value differs from the mean.",
+  "spr.i7": "What do you know? Tap one. Then tap the check mark.",
+  "spr.i7.why": "A sum of squares is 0 only if each square is 0.",
+  "spr.i8": "How do the standard deviations compare? Tap one. Then tap the check mark.",
+  "spr.i8.why": "All values moved by 100, and so did the mean. The distances stay.",
+  "spr.i9": "What happens to the standard deviation? Tap one. Then tap the check mark.",
+  "spr.i9.why": "Every distance from the mean is doubled.",
+  "spr.i10": "What happens to the variance? Tap one. Then tap the check mark.",
+  "spr.i10.why": "The distances double, so their squares are four times as large.",
+  "spr.i11": "What is it in °F? Tap one. Then tap the check mark.",
+  "spr.i11.why": "Times 1.8. The 32 moves all values alike.",
+  "spr.i12": "What happens to the standard deviation? Tap one. Then tap the check mark.",
+  "spr.i12.why": "Twice as many squares, divided by twice as many values.",
+  "spr.i13": "Which one has the larger standard deviation? Tap one. Then tap the check mark.",
+  "spr.i13.why": "In A all are 5 from the mean, in B only two are.",
+  "spr.i14": "Which measure describes the spread of most people best? Tap one. Then tap the check mark.",
+  "spr.i14.why": "One value, 400, makes the range 370. The middle half reaches from about 32 to about 38; quartile rules differ a little.",
+  "spr.i15": "Which measure hardly changes? Tap one. Then tap the check mark.",
+  "spr.i15.why": "The order of the values stays, so Q1 and Q3 do not move under any usual quartile rule.",
+  "spr.i16": "Which one fills more evenly? Tap one. Then tap the check mark.",
+  "spr.i16.why": "Evenness is a matter of spread: 2 g against 9 g.",
+  "spr.i17": "What is wrong? Tap one. Then tap the check mark.",
+  "spr.i17.why": "The average distance is the mean absolute deviation. The standard deviation is the root of the mean square and is never smaller.",
+  "spr.i18": "Mean 2, mean distance 3.2. How large is the standard deviation? Tap one. Then tap the check mark.",
+  "spr.i18.why": "Squares 4, 4, 4, 4, 64: 80/5 = 16, root 4. The far value counts for more.",
+  "spr.i19": "What is the likeliest reason? Tap one. Then tap the check mark.",
+  "spr.i19.why": "There are several customs. Say which one you use, and do not mix them in one comparison.",
+  "spr.i20": "Which one divides by n? Tap one. Then tap the check mark.",
+  "spr.i20.why": "A larger divisor gives a smaller result. σ stands for the whole population.",
+  "spr.i21": "By which number do you divide the sum of squares? Tap one. Then tap the check mark.",
+  "spr.i21.why": "These are all the people you ask about. With a sample that stands for a town, 23 would be usual.",
+  "spr.i22": "How much does it matter whether you divide by n or by n − 1? Tap one. Then tap the check mark.",
+  "spr.i22.why": "The standard deviations differ by a factor of √(1000/999), about 1.0005.",
+  "spr.i23": "What happens to the standard deviation (dividing by n)? Tap one. Then tap the check mark.",
+  "spr.i23.why": "The mean stays 70. The same squares, 200 in all, are shared among 4.",
+  "spr.i24": "What is right? Tap one. Then tap the check mark.",
+  "spr.i24.why": "About a quarter lies below Q1 and about a quarter above Q3.",
+  "spr.i25": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "spr.i25.why": "The distances with signs always add up to 0. That is why they are squared (or their size is taken).",
+  "spr.i26": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "spr.i26.why": "13 is the variance s². s = √13, about 3.6.",
+  "spr.i27": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "spr.i27.why": "All values there are: divide by n = 4.",
+  "spr.i28": "What do you learn from this? Tap one. Then tap the check mark.",
+  "spr.i28.why": "A has two values in the middle, B none. One number cannot show the shape: draw the data."
+ }
+}

@@ -1,0 +1,542 @@
+{
+ "topic": "arithmetic-sequences-and-series",
+ "learner": "self",
+ "understand": {
+  "step": "the same number d, the common difference, is added each time",
+  "nth": "aₙ = a₁ + (n − 1) · d: to term n there are n − 1 steps",
+  "pair": "first and last term, second and second to last: every pair has the same sum",
+  "sum": "Sₙ = n · (a₁ + aₙ) / 2",
+  "which": "a term is one number of the list; a sum adds the first n of them",
+  "seq": "sequence: the list; series: the sum of its terms"
+ },
+ "can": {
+  "work": {
+   "claim": "produce",
+   "does": "finds a far term"
+  },
+  "work2": {
+   "claim": "produce",
+   "does": "adds the first n terms"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "decides between term and sum, works backwards and finds slips"
+  },
+  "show": {
+   "claim": "explain",
+   "does": "builds a sum twice and turns it into a rectangle"
+  }
+ },
+ "errors": {
+  "doubts-a-true-statement": {
+   "looks": "says no to a statement that holds",
+   "suggests": "one odd-looking case was taken for a failure",
+   "next": "test the statement with small numbers"
+  },
+  "forgets-to-halve-the-pairs": {
+   "looks": "counts every pair twice",
+   "suggests": "n terms make half as many pairs",
+   "next": "count the pairs of 1 to 4"
+  },
+  "is-one-step-off": {
+   "looks": "uses n steps for term n, or one too few",
+   "suggests": "the first term needs no step",
+   "next": "test with term 2"
+  },
+  "looks-at-one-part-only": {
+   "looks": "uses one number and leaves out the other",
+   "suggests": "a second part of the question was passed over",
+   "next": "name every part of the question first"
+  },
+  "miscounts-the-terms": {
+   "looks": "has one term or pair too few or too many",
+   "suggests": "steps are one fewer than terms",
+   "next": "number the terms 1, 2, 3"
+  },
+  "misses-the-real-slip": {
+   "looks": "names a step that is right",
+   "suggests": "the end was judged, not each line",
+   "next": "compare each line with the line above it"
+  },
+  "mixes-up-term-and-sum": {
+   "looks": "gives one number of the list for the total, or the reverse",
+   "suggests": "a term is one row, a sum is all rows",
+   "next": "say in words what is counted"
+  },
+  "mixes-up-two-terms": {
+   "looks": "takes one term for its neighbor",
+   "suggests": "the two terms often stand side by side",
+   "next": "say in your own words what each term means"
+  },
+  "slips-in-the-arithmetic": {
+   "looks": "the plan is right, one product or sum is off",
+   "suggests": "a step was done too fast in the head",
+   "next": "work the step out on paper again"
+  },
+  "trusts-a-rule-that-fails": {
+   "looks": "takes a statement as true in every case",
+   "suggests": "it holds in some cases only",
+   "next": "look for one case where it fails"
+  }
+ },
+ "tasks": [
+  {
+   "id": "term-far-out",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sequence",
+   "items": 8,
+   "params": {
+    "forms": [
+     "nth"
+    ]
+   },
+   "about_facts": "typed answer: a number"
+  },
+  {
+   "id": "sum-by-pairs",
+   "can": "work2",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sequence",
+   "items": 8,
+   "params": {
+    "forms": [
+     "sum"
+    ]
+   },
+   "about_facts": "typed answer: a number; first find the last term, then use the pairs"
+  },
+  {
+   "id": "term-or-sum",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "ser",
+    "items": [
+     {
+      "id": "i1",
+      "show": "1 + 2 + 3 + … + 20",
+      "a": "210",
+      "no": {
+       "190": "miscounts-the-terms",
+       "200": "miscounts-the-terms"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "2 + 4 + 6 + … + 20",
+      "a": "110",
+      "no": {
+       "90": "miscounts-the-terms",
+       "100": "miscounts-the-terms"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "1 + 3 + 5 + 7 + 9",
+      "a": "25",
+      "no": {
+       "30": "miscounts-the-terms",
+       "50": "forgets-to-halve-the-pairs"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "30 + 27 + 24 + … + 3",
+      "a": "165",
+      "no": {
+       "135": "miscounts-the-terms",
+       "330": "forgets-to-halve-the-pairs"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "−4 + (−2) + 0 + 2 + 4",
+      "a": "0",
+      "no": {
+       "12": "takes-the-wrong-sign",
+       "−12": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Row 1 of a hall has 12 seats. Each row has 2 seats more than the one before.",
+      "a": "30",
+      "no": {
+       "32": "is-one-step-off",
+       "210": "mixes-up-term-and-sum"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Row 1 of a hall has 12 seats. Each row has 2 seats more than the one before. The hall has 10 rows.",
+      "a": "210",
+      "no": {
+       "30": "mixes-up-term-and-sum",
+       "180": "miscounts-the-terms"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Logs lie in layers: 9 below, then 8, and so on up to 1 on top.",
+      "a": "45",
+      "no": {
+       "50": "miscounts-the-terms",
+       "90": "forgets-to-halve-the-pairs"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "You read 10 pages on day 1 and 3 pages more each day.",
+      "a": "day 8",
+      "no": {
+       "day 7": "is-one-step-off",
+       "day 21": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You save 5 coins in week 1, 7 in week 2, 9 in week 3, and so on.",
+      "a": "what you have after week 10",
+      "no": {
+       "what you save in week 10": "mixes-up-term-and-sum",
+       "what you save in a year": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The 20th term of 6, 10, 14, …",
+      "a": "6 + 19 · 4",
+      "no": {
+       "6 + 20 · 4": "is-one-step-off",
+       "4 + 19 · 6": "swaps-the-two-numbers"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“How many chairs stand in the last row?”",
+      "a": "one term",
+      "no": {
+       "a sum": "mixes-up-term-and-sum",
+       "the common difference": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“How many chairs are there in the hall?”",
+      "a": "a sum",
+      "no": {
+       "one term": "mixes-up-term-and-sum",
+       "the number of terms": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“By how many chairs does each row grow?”",
+      "a": "the common difference",
+      "no": {
+       "the first term": "mixes-up-two-terms",
+       "a sum": "mixes-up-term-and-sum"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "7, 7, 7, 7, …",
+      "a": "Yes, with d = 0.",
+      "no": {
+       "No, nothing is added.": "doubts-a-true-statement",
+       "No, there is no pattern.": "doubts-a-true-statement"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "1, 4, 9, 16, …",
+      "a": "No, the steps are 3, 5, 7.",
+      "no": {
+       "Yes, it has a clear pattern.": "trusts-a-rule-that-fails",
+       "Yes, it always grows.": "trusts-a-rule-that-fails"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "2, 6, 18, 54, …",
+      "a": "times 3",
+      "no": {
+       "plus 4": "trusts-a-rule-that-fails",
+       "plus 3": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Term 1 is 5. Term 4 is 17. The steps are equal.",
+      "a": "4",
+      "no": {
+       "3": "is-one-step-off",
+       "12": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Term 3 is 11. Term 5 is 19. The steps are equal.",
+      "a": "3",
+      "no": {
+       "7": "stops-one-step-early",
+       "−1": "is-one-step-off"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The first term is 8 and the last is 32. There are 7 terms with equal steps.",
+      "a": "140",
+      "no": {
+       "160": "miscounts-the-terms",
+       "280": "forgets-to-halve-the-pairs"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Sums: 1, 1 + 3, 1 + 3 + 5, 1 + 3 + 5 + 7",
+      "a": "squares: 1, 4, 9, 16",
+      "no": {
+       "odd ones: 1, 3, 5, 7": "mixes-up-term-and-sum",
+       "even ones: 2, 4, 6, 8": "slips-in-the-arithmetic"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: sum of 3, 5, 7, …, 21\nLine 2: (21 − 3) / 2 = 9, so 9 terms\nLine 3: 9 · 24 / 2 = 108",
+      "a": "Line 2: there are 10 terms.",
+      "no": {
+       "Line 3: do not halve.": "blames-a-later-line",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: 4, 9, 14, …, term 50\nLine 2: 4 + 50 · 5\nLine 3: 254",
+      "a": "Line 2: it is 49 steps.",
+      "no": {
+       "Line 3: it is 270.": "blames-a-later-line",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: 1 + 2 + … + 50\nLine 2: 50 pairs of 51\nLine 3: 2,550",
+      "a": "Line 2: it is 25 pairs.",
+      "no": {
+       "Line 2: a pair makes 50.": "misses-the-real-slip",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Sam: “Pairing works only if the number of terms is even.”",
+      "a": "No, write the list twice and pair.",
+      "no": {
+       "Yes, one term is left over.": "trusts-a-rule-that-fails",
+       "Yes, the sum is then a fraction.": "trusts-a-rule-that-fails"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Why do all pairs have the same sum?",
+      "a": "One term goes up d, its partner down d.",
+      "no": {
+       "All terms are nearly equal.": "mixes-up-two-terms",
+       "The steps add up to 0.": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The points (1, 5), (2, 8), (3, 11), (4, 14) show a sequence.",
+      "a": "a straight line",
+      "no": {
+       "a curve that bends up": "trusts-a-rule-that-fails",
+       "a level line": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A taxi costs 4 dollars to start and 3 dollars for each mile.",
+      "a": "7, 10, 13, …",
+      "no": {
+       "4, 7, 10, …": "is-one-step-off",
+       "3, 6, 9, …": "looks-at-one-part-only"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "aₙ = 9 − 2n",
+      "a": "7, 5, 3",
+      "no": {
+       "9, 7, 5": "is-one-step-off",
+       "−2, 7, 16": "swaps-the-two-numbers"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Sₙ = n · (a₁ + aₙ) / 2",
+      "a": "the mean of all terms",
+      "no": {
+       "the middle of the steps": "mixes-up-two-terms",
+       "half of the sum": "mixes-up-two-terms"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-staircases",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "2 squares",
+      "d": "2",
+      "k": "5",
+      "v": "2, 4, 6, 8, 10",
+      "w": "12",
+      "r": "5 × 12 = 60",
+      "s": "30"
+     },
+     {
+      "f": "1 square",
+      "d": "2",
+      "k": "6",
+      "v": "1, 3, 5, 7, 9, 11",
+      "w": "12",
+      "r": "6 × 12 = 72",
+      "s": "36"
+     },
+     {
+      "f": "3 squares",
+      "d": "1",
+      "k": "6",
+      "v": "3, 4, 5, 6, 7, 8",
+      "w": "11",
+      "r": "6 × 11 = 66",
+      "s": "33"
+     },
+     {
+      "f": "1 square",
+      "d": "3",
+      "k": "5",
+      "v": "1, 4, 7, 10, 13",
+      "w": "14",
+      "r": "5 × 14 = 70",
+      "s": "35"
+     }
+    ]
+   },
+   "materials": "paper with squares, a pencil, a colored pencil, scissors",
+   "setup": "the first row has {f}, each next row {d} more, {k} rows in all",
+   "ask": "draw the rows under each other, all starting at the left edge: {v} | draw the same staircase again beside it, color it and cut it out | turn the colored one upside down and lay it against the first: what shape do you get? | how many squares are in each row of it now ({w})? how many in all ({r})? | how many belong to one staircase ({s})? | count the squares one by one to check | write the rule for {k} rows, then for n rows",
+   "watch": [
+    {
+     "see": "the two do not fit together",
+     "means": "the second one was not turned by half a turn",
+     "next": "turn it so that its longest row meets the shortest one"
+    },
+    {
+     "see": "your sum is twice as large",
+     "means": "that is the whole rectangle",
+     "next": "two equal staircases are in it: halve"
+    },
+    {
+     "see": "every row has the same length",
+     "means": "what one row gains, its partner loses",
+     "next": "which two rows of the first staircase are partners?"
+    }
+   ],
+   "safety": "scissors: cut away from your fingers; put them away where small children cannot reach them"
+  }
+ ],
+ "left_out": {
+  "multiplying each time": "the page geometric-sequences",
+  "the sign Σ": "a later page"
+ },
+ "sources": [
+  "https://openstax.org/books/algebra-and-trigonometry-2e/pages/13-4-series-and-their-notations",
+  "https://openstax.org/books/algebra-and-trigonometry-2e/pages/13-2-arithmetic-sequences"
+ ],
+ "lines": {
+  "ser.i1": "How much is it? Tap one. Then tap the check mark.",
+  "ser.i1.why": "10 pairs of 21.",
+  "ser.i2": "How much is it? Tap one. Then tap the check mark.",
+  "ser.i2.why": "10 terms make 5 pairs of 22.",
+  "ser.i3": "How much is it? Tap one. Then tap the check mark.",
+  "ser.i3.why": "5 terms with the middle term 5.",
+  "ser.i4": "How much is it? Tap one. Then tap the check mark.",
+  "ser.i4.why": "There are 10 terms: 5 pairs of 33.",
+  "ser.i5": "How much is it? Tap one. Then tap the check mark.",
+  "ser.i5.why": "Each pair cancels: −4 + 4 and −2 + 2.",
+  "ser.i6": "How many seats are in row 10? Tap one. Then tap the check mark.",
+  "ser.i6.why": "9 steps of 2 from 12.",
+  "ser.i7": "How many in all? Tap one. Then tap the check mark.",
+  "ser.i7.why": "Row 10 has 30. 10 · (12 + 30) / 2 = 210.",
+  "ser.i8": "How many in all? Tap one. Then tap the check mark.",
+  "ser.i8.why": "9 layers: 9 · (9 + 1) / 2 = 45.",
+  "ser.i9": "On which day do you read 31 pages? Tap one. Then tap the check mark.",
+  "ser.i9.why": "31 − 10 = 21 is 7 steps. After day 1 that is day 8.",
+  "ser.i10": "What does 5 + 7 + 9 + … + 23 tell you? Tap one. Then tap the check mark.",
+  "ser.i10.why": "It is a sum of all weeks up to the one with 23 coins. That is week 10.",
+  "ser.i11": "Which of these gives it? Tap one. Then tap the check mark.",
+  "ser.i11.why": "From term 1 to term 20 there are 19 steps.",
+  "ser.i12": "What is asked for? Tap one. Then tap the check mark.",
+  "ser.i12.why": "One row is one number of the list.",
+  "ser.i13": "What is asked for? Tap one. Then tap the check mark.",
+  "ser.i13.why": "All rows are added.",
+  "ser.i14": "What is asked for? Tap one. Then tap the check mark.",
+  "ser.i14.why": "It is the number added at every step.",
+  "ser.i15": "Is this an arithmetic sequence? Tap one. Then tap the check mark.",
+  "ser.i15.why": "The same number is added each time, and that number is 0.",
+  "ser.i16": "Is this an arithmetic sequence? Tap one. Then tap the check mark.",
+  "ser.i16.why": "The steps would have to be equal.",
+  "ser.i17": "What kind of step is it? Tap one. Then tap the check mark.",
+  "ser.i17.why": "6 − 2 is 4, but 18 − 6 is 12. The quotient is always 3.",
+  "ser.i18": "What is d? Tap one. Then tap the check mark.",
+  "ser.i18.why": "12 is spread over 3 steps.",
+  "ser.i19": "What is term 1? Tap one. Then tap the check mark.",
+  "ser.i19.why": "Two steps make 8, so d = 4. Two steps back from 11 is 3.",
+  "ser.i20": "What is the sum? Tap one. Then tap the check mark.",
+  "ser.i20.why": "7 · (8 + 32) / 2 = 140. The steps are not needed.",
+  "ser.i21": "Which numbers are these? Tap one. Then tap the check mark.",
+  "ser.i21.why": "The sum of the first n odd numbers is n².",
+  "ser.i22": "What went wrong? Tap one. Then tap the check mark.",
+  "ser.i22.why": "9 is the number of steps. The first term counts too: 10 · 24 / 2 = 120.",
+  "ser.i23": "What went wrong? Tap one. Then tap the check mark.",
+  "ser.i23.why": "4 + 49 · 5 = 249.",
+  "ser.i24": "What went wrong? Tap one. Then tap the check mark.",
+  "ser.i24.why": "50 numbers make 25 pairs: 25 · 51 = 1,275.",
+  "ser.i25": "Is Sam right? Tap one. Then tap the check mark.",
+  "ser.i25.why": "List and reversed list give n pairs. Half of that is the sum, also for 5 terms.",
+  "ser.i26": "Choose the reason. Tap one. Then tap the check mark.",
+  "ser.i26.why": "What you gain at the front you lose at the back.",
+  "ser.i27": "What do they lie on? Tap one. Then tap the check mark.",
+  "ser.i27.why": "Each step across goes up 3, so the slope is 3.",
+  "ser.i28": "What do 1, 2, 3, … miles cost? Tap one. Then tap the check mark.",
+  "ser.i28.why": "After 1 mile you pay 4 + 3.",
+  "ser.i29": "What are the first three terms? Tap one. Then tap the check mark.",
+  "ser.i29.why": "Put 1, 2 and 3 in place of n.",
+  "ser.i30": "What does (a₁ + aₙ) / 2 mean? Tap one. Then tap the check mark.",
+  "ser.i30.why": "The terms lie evenly around it. So the sum is the mean times the number of terms."
+ }
+}

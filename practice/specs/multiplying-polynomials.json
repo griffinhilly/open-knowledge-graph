@@ -1,0 +1,575 @@
+{
+ "topic": "multiplying-polynomials",
+ "learner": "self",
+ "understand": {
+  "each": "every term of the first polynomial is multiplied by every term of the second",
+  "count": "two terms times three terms give 2 · 3 = 6 products before you combine",
+  "powers": "numbers are multiplied, exponents of the same letter are added: 3x · 2x² = 6x³",
+  "grid": "a grid has one box for each pair, so none is forgotten",
+  "combine": "then like terms are combined",
+  "ten": "with x = 10 it is long multiplication"
+ },
+ "can": {
+  "mono": {
+   "claim": "produce",
+   "does": "multiplies a sum by a term with x"
+  },
+  "tri": {
+   "claim": "produce",
+   "does": "multiplies two terms by three and combines"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "counts products, reads grids, predicts the highest power, uses areas and x = 10, finds slips"
+  },
+  "grid": {
+   "claim": "explain",
+   "does": "multiplies with a grid, tests the result as long multiplication and explains why no product can be forgotten"
+  }
+ },
+ "errors": {
+  "counts-by-adding": {
+   "looks": "adds the numbers of terms",
+   "suggests": "each term of one side meets all terms of the other",
+   "next": "draw the grid and count its boxes"
+  },
+  "leaves-a-box-empty": {
+   "looks": "leaves one product out",
+   "suggests": "each pair of terms gives a product",
+   "next": "draw the grid; one box is still empty"
+  },
+  "thinks-foil-always-fits": {
+   "looks": "uses the four products of two pairs for longer sums",
+   "suggests": "with three terms there are six",
+   "next": "count the terms on both sides"
+  },
+  "loses-a-power": {
+   "looks": "counts one x too few",
+   "suggests": "x · x² has three factors x",
+   "next": "write out all the x"
+  },
+  "adds-a-power-too-many": {
+   "looks": "adds an x that is not there",
+   "suggests": "4 has no x",
+   "next": "multiply the number and copy the x"
+  },
+  "keeps-the-old-power": {
+   "looks": "keeps the power of one factor",
+   "suggests": "the powers of both factors count",
+   "next": "write out all the x"
+  },
+  "does-not-combine": {
+   "looks": "leaves like terms side by side",
+   "suggests": "terms of one kind can be added",
+   "next": "look for two terms with the same power"
+  },
+  "subtracts-instead-of-multiplying": {
+   "looks": "subtracts 1 instead of multiplying by −1",
+   "suggests": "the dot means times",
+   "next": "try it with 5: −1 · 5"
+  },
+  "claims-too-much": {
+   "looks": "says always, or never, where it is only sometimes",
+   "suggests": "some examples fit, others do not",
+   "next": "look for one case that breaks it"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-term-times-two",
+   "can": "mono",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "simplify",
+   "items": 8,
+   "params": {
+    "forms": [
+     "mono"
+    ]
+   },
+   "typing": "type it without parentheses, such as 6x² − 6x; ^ types a square on a keyboard"
+  },
+  {
+   "id": "two-terms-times-three",
+   "can": "tri",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "simplify",
+   "items": 8,
+   "params": {
+    "forms": [
+     "tri"
+    ]
+   },
+   "typing": "type it without parentheses, such as x³ − x² + 2x + 4; x^3 types a cube"
+  },
+  {
+   "id": "no-box-left-empty",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "timespol",
+    "items": [
+     {
+      "id": "i1",
+      "show": "3x · 2x²",
+      "a": "6x³",
+      "no": {
+       "6x²": "loses-a-power",
+       "5x³": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "3x(2x² − 4x + 1)",
+      "a": "6x³ − 12x² + 3x",
+      "no": {
+       "6x³ − 4x + 1": "multiplies-one-part-only",
+       "6x³ + 12x² + 3x": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "(x + 3)(x² − 2x + 1)",
+      "a": "x³ + x² − 5x + 3",
+      "no": {
+       "x³ − 2x² + x + 3": "multiplies-one-part-only",
+       "x³ + 5x² + 7x + 3": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "two terms times three terms",
+      "a": "6",
+      "no": {
+       "5": "counts-by-adding",
+       "4": "thinks-foil-always-fits"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "three terms times four terms",
+      "a": "12 boxes",
+      "no": {
+       "7 boxes": "counts-by-adding",
+       "16 boxes": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "−2x²(x − 5)",
+      "a": "−2x³ + 10x²",
+      "no": {
+       "−2x³ − 10x²": "takes-the-wrong-sign",
+       "−2x³ − 5": "multiplies-one-part-only"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A grid for (x + 4)(x² + 5x + 2)\nrow x: x³, 5x², 2x\nrow 4: 4x², ?, 8",
+      "a": "20x",
+      "no": {
+       "20x²": "adds-a-power-too-many",
+       "9x": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A grid for (x + 4)(x² + 5x + 2)\nrow x: x³, 5x², 2x\nrow 4: 4x², 20x, 8",
+      "a": "x³ + 9x² + 22x + 8",
+      "no": {
+       "x³ + 5x² + 20x + 8": "leaves-a-box-empty",
+       "x³ + 9x² + 40x + 8": "multiplies-instead"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "(2x³ + …)(5x² + …)",
+      "a": "10x⁵",
+      "no": {
+       "10x⁶": "multiplies-the-exponents",
+       "7x⁵": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "(x² + 1)(x² + 3)",
+      "a": "x⁴",
+      "no": {
+       "x²": "keeps-the-old-power",
+       "x⁸": "raises-the-exponent"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "(x + 3)(x² − 2x + 1) = …",
+      "a": "3",
+      "no": {
+       "4": "adds-instead-of-multiplying",
+       "1": "multiplies-one-part-only"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You test a product at x = 1: (x + 3)(x² − 2x + 1)",
+      "a": "0",
+      "no": {
+       "16": "loses-the-minus",
+       "4": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "13 · 121 and (x + 3)(x² + 2x + 1)",
+      "a": "The second gives the first at x = 10.",
+      "no": {
+       "Both products have the same number of digits.": "may-be-guessing",
+       "They are equal for every x.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A box has the sides x, x + 2 and x + 5.",
+      "a": "x³ + 7x² + 10x",
+      "no": {
+       "x³ + 10x": "leaves-a-box-empty",
+       "3x + 7": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "x²(x³ + x)",
+      "a": "x⁵ + x³",
+      "no": {
+       "x⁶ + x²": "multiplies-the-exponents",
+       "x⁵ + x": "multiplies-one-part-only"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "(x + 2)(x² + 3)\nThere is no x-term in the second factor.",
+      "a": "x³ + 2x² + 3x + 6",
+      "no": {
+       "x³ + 5x² + 6": "joins-unlike-terms",
+       "x³ + 6": "multiplies-first-and-last-only"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Leo: FOIL works for every product of polynomials.",
+      "a": "(x + 1)(x² + x + 4)",
+      "no": {
+       "(x + 1)(x² + 4)": "does-not-test-the-claim",
+       "(2x − 3)(x + 7)": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "(x − 1)(x² + x + 1)",
+      "a": "Only x³ − 1 is left.",
+      "no": {
+       "Only x³ + 1 is left.": "takes-the-wrong-sign",
+       "All six products stay.": "does-not-combine"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Line 1: (x − 2)(x² + 4x − 3)\nLine 2: x³ + 4x² − 3x − 2x² − 8x − 6\nLine 3: x³ + 2x² − 11x − 6",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Line 1: 4x(x² − x + 2)\nLine 2: 4x³ − 4x² + 8x",
+      "a": "there is none",
+      "no": {
+       "in line 2, at −4x²": "finds-the-wrong-slip",
+       "in line 2, at 8x": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1: (x + 5)(x² + x + 1)\nLine 2: x³ + x² + x + 5x² + 5x + 5\nLine 3: x³ + 6x⁴ + 6x² + 5",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "(a + b)(c + d + e)",
+      "a": "cd",
+      "no": {
+       "ad": "leaves-a-box-empty",
+       "be": "leaves-a-box-empty"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "5x² · (−3x⁴)",
+      "a": "−15x⁶",
+      "no": {
+       "−15x⁸": "multiplies-the-exponents",
+       "2x⁶": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "(2x + 1)(x² − x + 3)",
+      "a": "2x · 3 and 1 · (−x)",
+      "no": {
+       "2x · 3 and 1 · 3": "joins-unlike-terms",
+       "2x · (−x) and 1 · x²": "joins-unlike-terms"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "(x + 1)² · (x + 1)",
+      "a": "3",
+      "no": {
+       "2": "one-factor-too-few",
+       "4": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A poster is x + 6 wide and 2x high. A border of paper is not counted.",
+      "a": "2x² + 12x",
+      "no": {
+       "2x² + 6": "multiplies-one-part-only",
+       "6x + 12": "goes-around-instead"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "(x + 3)(x² − 2x + 1) and (x² − 2x + 1)(x + 3)",
+      "a": "yes, the order does not matter",
+      "no": {
+       "no, one has more products": "may-be-guessing",
+       "only if you use a grid": "claims-too-much"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "−1 · (3x² − 7x + 2)",
+      "a": "It changes every sign.",
+      "no": {
+       "It changes the first sign.": "minus-reaches-one-part-only",
+       "It takes 1 away.": "subtracts-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "(x + 2)(x + 3)(x − 1)",
+      "a": "Multiply two of them, then the third.",
+      "no": {
+       "Multiply the three last numbers only.": "multiplies-first-and-last-only",
+       "Add the first two, then multiply.": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A product has the grid row 2x: 6x³, −2x², 10x",
+      "a": "3x² − x + 5",
+      "no": {
+       "3x² − 2x + 5": "divides-one-part-only",
+       "4x² − 4x + 8": "subtracts-instead-of-dividing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-grid-at-ten",
+   "can": "grid",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "x + 2",
+      "q": "x² + 3x + 1",
+      "b": "x³, 3x², x and 2x², 6x, 2",
+      "r": "x³ + 5x² + 7x + 2",
+      "u": "12",
+      "v": "131",
+      "w": "1,572"
+     },
+     {
+      "p": "x + 4",
+      "q": "x² + x + 2",
+      "b": "x³, x², 2x and 4x², 4x, 8",
+      "r": "x³ + 5x² + 6x + 8",
+      "u": "14",
+      "v": "112",
+      "w": "1,568"
+     },
+     {
+      "p": "x + 1",
+      "q": "2x² + 3x + 4",
+      "b": "2x³, 3x², 4x and 2x², 3x, 4",
+      "r": "2x³ + 5x² + 7x + 4",
+      "u": "11",
+      "v": "234",
+      "w": "2,574"
+     },
+     {
+      "p": "2x + 1",
+      "q": "x² + 2x + 3",
+      "b": "2x³, 4x², 6x and x², 2x, 3",
+      "r": "2x³ + 5x² + 8x + 3",
+      "u": "21",
+      "v": "123",
+      "w": "2,583"
+     },
+     {
+      "p": "x − 2",
+      "q": "x² + 4x + 5",
+      "b": "x³, 4x², 5x and −2x², −8x, −10",
+      "r": "x³ + 2x² − 3x − 10",
+      "u": "8",
+      "v": "145",
+      "w": "1,160"
+     }
+    ]
+   },
+   "materials": "squared paper, a pencil",
+   "setup": "the product today: ({p})({q})",
+   "ask": "draw a grid with 2 rows and 3 columns; write the terms of the first factor on the left and of the second on top, with their signs | fill all six boxes ({b}) | circle boxes of the same kind; in this grid they lie on slanted lines; why? | write the result: {r} | now let x be 10: the factors are {u} and {v}; multiply them by hand and put 10 into your result; both should be {w} | cover one box with a coin: by how much is the result at x = 10 off? | write two sentences: how many boxes does a grid for 3 and 4 terms have, and why does FOIL not name them all?",
+   "watch": [
+    {
+     "see": "one box is empty",
+     "means": "then a pair of terms has not met",
+     "next": "say each row aloud: this times that, times that, times that"
+    },
+    {
+     "see": "the two results at x = 10 differ",
+     "means": "look at the signs in the lower row first",
+     "next": "work out every box for x = 10 and add"
+    },
+    {
+     "see": "boxes of a different kind were combined",
+     "means": "x² and x are two kinds",
+     "next": "color each kind"
+    },
+    {
+     "see": "your test fits only at x = 10",
+     "means": "one number may fit by chance",
+     "next": "try x = 2 as well"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "two terms times two terms": "multiplying-binomials-foil",
+  "fresh products with a number in front of both highest terms": "the generator has 1 there; the statement game has some"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/6-3-multiply-polynomials"
+ ],
+ "lines": {
+  "timespol.i1": "What is the product? Tap one. Then tap the check mark.",
+  "timespol.i1.why": "3 · 2 = 6, and x · x · x is x³.",
+  "timespol.i2": "Multiply out. Tap one. Then tap the check mark.",
+  "timespol.i2.why": "3x meets all three terms.",
+  "timespol.i3": "Multiply out and combine. Tap one. Then tap the check mark.",
+  "timespol.i3.why": "x² with 3x²: −2 + 3 = 1. x with −6x: 1 − 6 = −5.",
+  "timespol.i4": "How many products are there before you combine? Tap one. Then tap the check mark.",
+  "timespol.i4.why": "Each of the 2 meets each of the 3.",
+  "timespol.i5": "How large is the grid? Tap one. Then tap the check mark.",
+  "timespol.i5.why": "3 rows with 4 boxes each.",
+  "timespol.i6": "Multiply out. Tap one. Then tap the check mark.",
+  "timespol.i6.why": "−2x² times −5 is plus.",
+  "timespol.i7": "What belongs in the empty box? Tap one. Then tap the check mark.",
+  "timespol.i7.why": "Row 4, column 5x: 4 · 5x.",
+  "timespol.i8": "What is the result? Tap one. Then tap the check mark.",
+  "timespol.i8.why": "5x² + 4x² = 9x² and 2x + 20x = 22x.",
+  "timespol.i9": "Which term with the highest power does the product have? Tap one. Then tap the check mark.",
+  "timespol.i9.why": "The two highest terms meet: 2 · 5 and 3 + 2.",
+  "timespol.i10": "What is the highest power in the product? Tap one. Then tap the check mark.",
+  "timespol.i10.why": "x² · x² = x⁴. The product is x⁴ + 4x² + 3.",
+  "timespol.i11": "Which plain number stands at the end of the product? Tap one. Then tap the check mark.",
+  "timespol.i11.why": "Only 3 · 1 has no x.",
+  "timespol.i12": "What must the result give? Tap one. Then tap the check mark.",
+  "timespol.i12.why": "The second factor is 1 − 2 + 1 = 0, and 4 · 0 = 0. Indeed 1 + 1 − 5 + 3 = 0.",
+  "timespol.i13": "What ties them together? Tap one. Then tap the check mark.",
+  "timespol.i13.why": "x + 3 is 13 and x² + 2x + 1 is 121 then. Both give 1,573.",
+  "timespol.i14": "What is its volume? Tap one. Then tap the check mark.",
+  "timespol.i14.why": "(x + 2)(x + 5) = x² + 7x + 10, then times x.",
+  "timespol.i15": "What is it? Tap one. Then tap the check mark.",
+  "timespol.i15.why": "2 + 3 = 5 and 2 + 1 = 3.",
+  "timespol.i16": "Multiply out. Tap one. Then tap the check mark.",
+  "timespol.i16.why": "Four products, and none of them are alike.",
+  "timespol.i17": "Which product shows that this is wrong? Tap one. Then tap the check mark.",
+  "timespol.i17.why": "FOIL names four products. Here there are 2 · 3 = 6.",
+  "timespol.i18": "Multiply out. What happens? Tap one. Then tap the check mark.",
+  "timespol.i18.why": "x² − x² and x − x cancel.",
+  "timespol.i19": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "timespol.i19.why": "−2 times −3 is plus 6.",
+  "timespol.i20": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "timespol.i20.why": "All three products are right. Nothing is alike, so it is finished.",
+  "timespol.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "timespol.i21.why": "x² + 5x² is 6x², and x + 5x is 6x. Powers stay when you add.",
+  "timespol.i22": "Which product is not in the result? Tap one. Then tap the check mark.",
+  "timespol.i22.why": "c and d stand in the same parentheses. They never meet.",
+  "timespol.i23": "What is the product? Tap one. Then tap the check mark.",
+  "timespol.i23.why": "Numbers are multiplied, exponents added.",
+  "timespol.i24": "Which two products make the x-term? Tap one. Then tap the check mark.",
+  "timespol.i24.why": "6x − x = 5x. The other pairs give x³, x² or a number.",
+  "timespol.i25": "How many factors x + 1 are there? Tap one. Then tap the check mark.",
+  "timespol.i25.why": "Multiplied out it is x³ + 3x² + 3x + 1.",
+  "timespol.i26": "What is its area? Tap one. Then tap the check mark.",
+  "timespol.i26.why": "2x meets both parts of the width.",
+  "timespol.i27": "Are the results equal? Tap one. Then tap the check mark.",
+  "timespol.i27.why": "The grid is only turned on its side.",
+  "timespol.i28": "What does the factor −1 do? Tap one. Then tap the check mark.",
+  "timespol.i28.why": "So subtracting a polynomial is multiplying it by −1 and adding.",
+  "timespol.i29": "What is a good way? Tap one. Then tap the check mark.",
+  "timespol.i29.why": "x² + 5x + 6 times x − 1 is x³ + 4x² + x − 6.",
+  "timespol.i30": "Which polynomial stands on top of the grid? Tap one. Then tap the check mark.",
+  "timespol.i30.why": "Divide each box by 2x."
+ }
+}

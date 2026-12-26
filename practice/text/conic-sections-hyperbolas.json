@@ -1,0 +1,185 @@
+{
+ "title": "Hyperbolas",
+ "intro": "You are learning about a curve with two branches. You will find its vertices, its foci and the lines it comes near.",
+ "errors": {
+  "adds-without-squares": {
+   "means": "You added a and b. Their squares are added, and then you take the root.",
+   "next": "Square both numbers first."
+  },
+  "draws-the-curve-too-soon": {
+   "means": "You began the curve without a guide.",
+   "next": "Draw the box, then the diagonals, the vertices and the branches."
+  },
+  "forgets-the-center-here": {
+   "means": "You started from (0, 0), but the center is somewhere else.",
+   "next": "Mark the center first and count from there."
+  },
+  "goes-by-the-larger-number": {
+   "means": "You took the larger number for a. The plus sign decides, not the size.",
+   "next": "Find the part that is positive."
+  },
+  "lets-the-curve-cross-its-asymptote": {
+   "means": "You let the curve meet its asymptote. The gap shrinks, but it stays.",
+   "next": "Compare the equation of the curve with that of the lines."
+  },
+  "miscounts-the-branches": {
+   "means": "You saw only one branch, or put them in the wrong place.",
+   "next": "Put in the opposite number and see that it fits too."
+  },
+  "misses-the-real-slip": {
+   "means": "You named a step that is right, or passed over the wrong one.",
+   "next": "Compare each line with the line above it."
+  },
+  "mixes-up-a-and-2a": {
+   "means": "You halved too early or too late. The difference of the distances is 2a.",
+   "next": "Find 2a first and then halve it."
+  },
+  "mixes-up-two-terms": {
+   "means": "You took one word or number for the one beside it.",
+   "next": "Say in your own words what each one means."
+  },
+  "overlooks-the-sign-between": {
+   "means": "You went by the numbers below. Plus closes the curve, and minus opens it.",
+   "next": "Look at the sign first."
+  },
+  "picks-an-equation-that-fits": {
+   "means": "Your equation agrees with the claim. You need one that breaks it.",
+   "next": "See which number stands under the positive part."
+  },
+  "picks-no-hyperbola": {
+   "means": "You chose a curve that is no hyperbola. The claim is about hyperbolas.",
+   "next": "Look for a minus between the two parts."
+  },
+  "says-none-too-soon": {
+   "means": "There is an answer, although it may look unusual.",
+   "next": "Put a few numbers in and look again."
+  },
+  "slips-in-the-arithmetic": {
+   "means": "Your plan may be right, but one product or sum is off.",
+   "next": "Work that step out again on paper."
+  },
+  "subtracts-as-in-an-ellipse": {
+   "means": "You subtracted the squares as in an ellipse. Here the foci lie beyond the vertices.",
+   "next": "Check that your c is more than a."
+  },
+  "takes-the-box-for-the-curve-here": {
+   "means": "You gave a corner or an edge of the box. The box is only a help.",
+   "next": "Put the numbers into the equation."
+  },
+  "takes-the-sum-for-the-difference": {
+   "means": "You added the two distances. A hyperbola keeps their difference.",
+   "next": "Subtract the smaller from the larger."
+  },
+  "takes-the-vertices": {
+   "means": "You gave the turning points. The foci lie farther out.",
+   "next": "Work out c."
+  },
+  "turns-the-direction-around-here": {
+   "means": "You took the other axis. The vertices lie on the axis of the positive part.",
+   "next": "Put 0 for the other letter and solve."
+  },
+  "turns-the-slope-over": {
+   "means": "You put the way across over the way up. Slope is up divided by across.",
+   "next": "Draw the box and go from the center to a corner."
+  }
+ },
+ "tasks": {
+  "vertex-distance": {
+   "title": "How far to a vertex",
+   "about": "This checks that you can read a from the positive part. Type a number."
+  },
+  "box-diagonal": {
+   "title": "The diagonal of the box",
+   "about": "This checks the right triangle of a hyperbola: a and b are the short sides and c is the longest. Type a number."
+  },
+  "box-first": {
+   "title": "Box, branches and foci",
+   "about": "This checks direction, foci, asymptotes and kinds of curves."
+  },
+  "box-and-branches": {
+   "title": "Draw a box, then the branches",
+   "materials": "Squared paper, a pencil, a ruler.",
+   "setup": "Draw axes from −8 to 8, one centimeter or one square for each unit. The equation is {e}.",
+   "say": "Which part is positive? Mark the vertices and check: {v}.\nDraw the box, {w} from the center to each side. Draw its long diagonals, with slopes {s} and −{s}.\nWork out one more point, such as {p}, and mark its mirror points. Draw both branches. Start at a vertex and come close to the diagonals without touching them.\nMark the foci, {f}. Measure from {p} to both foci and subtract. You should get about {d}, which is 2a.\nSay one thing that is the same and one that is different in an ellipse.",
+   "watch": [
+    {
+     "see": "If a branch touches or crosses a diagonal:",
+     "means": "The branch bends too little near the end.",
+     "next": "Work out a point farther out and see on which side it lies."
+    },
+    {
+     "see": "If your branches lie in the wrong two spaces:",
+     "means": "The positive part was not looked for first.",
+     "next": "Put 0 for x, then 0 for y, and see which gives real points."
+    },
+    {
+     "see": "If your difference is not quite {d}:",
+     "means": "A ruler shows millimeters and nothing finer, so a small gap is fine.",
+     "next": "Try a second point of the curve."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "hyp.i1": "Which way does it open? Tap one. Then tap the check mark.",
+  "hyp.i1.why": "The part with x² is positive.",
+  "hyp.i2": "Which way does it open? Tap one. Then tap the check mark.",
+  "hyp.i2.why": "The part with y² is positive. That 25 is larger does not matter.",
+  "hyp.i3": "How far are the foci from the center? Tap one. Then tap the check mark.",
+  "hyp.i3.why": "c² = 9 + 16 = 25.",
+  "hyp.i4": "How far are the foci from the center? Tap one. Then tap the check mark.",
+  "hyp.i4.why": "c² = 144 + 25 = 169.",
+  "hyp.i5": "Where are the foci? Tap one. Then tap the check mark.",
+  "hyp.i5.why": "It opens up and down, and c² = 36 + 64.",
+  "hyp.i6": "What are the asymptotes? Tap one. Then tap the check mark.",
+  "hyp.i6.why": "The box is 3 across and 4 up, so its diagonals have the slopes 4/3 and −4/3.",
+  "hyp.i7": "What are the asymptotes? Tap one. Then tap the check mark.",
+  "hyp.i7.why": "The box is 5 across and 2 up.",
+  "hyp.i8": "What are the asymptotes? Tap one. Then tap the check mark.",
+  "hyp.i8.why": "a and b are both 1. The box is a square.",
+  "hyp.i9": "What kind of curve is it? Tap one. Then tap the check mark.",
+  "hyp.i9.why": "Plus between the parts, with two different numbers below.",
+  "hyp.i10": "What kind of curve is it? Tap one. Then tap the check mark.",
+  "hyp.i10.why": "The minus decides. Equal numbers only make the box a square.",
+  "hyp.i11": "What kind of curve is it? Tap one. Then tap the check mark.",
+  "hyp.i11.why": "Plus, and the same number for both parts.",
+  "hyp.i12": "What kind of curve is it? Tap one. Then tap the check mark.",
+  "hyp.i12.why": "Only x is squared.",
+  "hyp.i13": "How far are the vertices from the center? Tap one. Then tap the check mark.",
+  "hyp.i13.why": "Divide by 36: x²/9 − y²/4 = 1.",
+  "hyp.i14": "Which y belongs to it? Tap one. Then tap the check mark.",
+  "hyp.i14.why": "y² would have to be −9. The two branches leave the middle empty.",
+  "hyp.i15": "Which x belong to it? Tap one. Then tap the check mark.",
+  "hyp.i15.why": "x² = 16. These are the vertices.",
+  "hyp.i16": "Where does it lie? Tap one. Then tap the check mark.",
+  "hyp.i16.why": "25/16 − 5.0625/9 = 1.5625 − 0.5625 = 1.",
+  "hyp.i17": "What is 2a? Tap one. Then tap the check mark.",
+  "hyp.i17.why": "The difference is the same for all points: 13 − 5.",
+  "hyp.i18": "What kind of curve is it? Tap one. Then tap the check mark.",
+  "hyp.i18.why": "A sum gives a closed curve, a difference gives two open branches.",
+  "hyp.i19": "What do they form? Tap one. Then tap the check mark.",
+  "hyp.i19.why": "The other branch has the points that are 4 closer to G.",
+  "hyp.i20": "What do you know about the place? Tap one. Then tap the check mark.",
+  "hyp.i20.why": "Sound needs time. A fixed difference of distances gives one branch of a hyperbola.",
+  "hyp.i21": "Which equation shows that Tia is wrong? Tap one. Then tap the check mark.",
+  "hyp.i21.why": "a² = 4 stands under the positive part, and b² = 9 is larger.",
+  "hyp.i22": "Is Max right? Tap one. Then tap the check mark.",
+  "hyp.i22.why": "x² − y² = 0 on the lines y = x and y = −x, but 1 on the curve x² − y² = 1.",
+  "hyp.i23": "What passes through it? Tap one. Then tap the check mark.",
+  "hyp.i23.why": "The curve itself stays at least a away from the center.",
+  "hyp.i24": "What are the vertices? Tap one. Then tap the check mark.",
+  "hyp.i24.why": "From the center (1, 2) go 3 to the right and to the left.",
+  "hyp.i25": "What went wrong? Tap one. Then tap the check mark.",
+  "hyp.i25.why": "a = 3, and the vertices are (0, 3) and (0, −3).",
+  "hyp.i26": "What went wrong? Tap one. Then tap the check mark.",
+  "hyp.i26.why": "c² = 25 + 144 = 169, so c = 13. The foci lie beyond the vertices.",
+  "hyp.i27": "What do you draw first? Tap one. Then tap the check mark.",
+  "hyp.i27.why": "The diagonals show where the branches go. Then each branch starts at a vertex.",
+  "hyp.i28": "How do the branches look? Tap one. Then tap the check mark.",
+  "hyp.i28.why": "The box is narrow and tall, so its diagonals are steep.",
+  "hyp.i29": "Which points fit? Tap one. Then tap the check mark.",
+  "hyp.i29.why": "The product must be 12. This curve is a hyperbola too, with the axes as asymptotes.",
+  "hyp.i30": "Which way does it open? Tap one. Then tap the check mark.",
+  "hyp.i30.why": "Multiply by −1: y²/9 − x²/4 = 1."
+ }
+}

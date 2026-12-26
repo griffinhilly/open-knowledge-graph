@@ -1,0 +1,178 @@
+{
+ "title": "Factoring trinomials",
+ "intro": "You are learning to find the two numbers that fit the product and the sum, and to check by multiplying back.",
+ "errors": {
+  "takes-a-pair-with-the-wrong-sum": {
+   "means": "The pair has the right product, but the sum is off.",
+   "next": "Add the two numbers and compare."
+  },
+  "takes-a-pair-with-the-wrong-product": {
+   "means": "The pair may give the sum, but the product is off.",
+   "next": "Multiply the two numbers and compare."
+  },
+  "gives-the-sign-to-the-wrong-number": {
+   "means": "The larger number takes the sign of the middle term.",
+   "next": "Add the two numbers with their signs."
+  },
+  "forgets-the-number-in-front": {
+   "means": "The first two terms have to multiply to the whole x²-term.",
+   "next": "Multiply your first terms."
+  },
+  "gives-up-too-soon": {
+   "means": "There are only a few pairs, and not all were tried.",
+   "next": "Write out each pair with the product c."
+  },
+  "takes-out-a-factor-that-is-not-shared": {
+   "means": "A common factor has to divide each term.",
+   "next": "Divide each term by it."
+  },
+  "drops-a-letter": {
+   "means": "The last term has y² in it, so y has to appear.",
+   "next": "Multiply out and compare the letters."
+  },
+  "misses-the-common-factor": {
+   "means": "All three numbers share a factor, so take it out first.",
+   "next": "Divide each number by the same factor."
+  },
+  "loses-the-one": {
+   "means": "The part x + 3 is 1 times x + 3, so a 1 is needed.",
+   "next": "Write the 1 in front of the parentheses."
+  },
+  "puts-the-numbers-the-wrong-way-around": {
+   "means": "With a number in front, the order of the last numbers matters.",
+   "next": "Multiply outer and inner, and add them."
+  },
+  "forgets-the-negative-pairs": {
+   "means": "Two minus signs also give a plus, since −3 · (−4) is 12.",
+   "next": "Write each pair once more with minus signs."
+  },
+  "forgets-to-divide": {
+   "means": "You took the last number itself as the missing one.",
+   "next": "Ask what 4 must be multiplied by to give 28."
+  },
+  "claims-too-much": {
+   "means": "Your choice holds for some cases, but not for all of them.",
+   "next": "Look for one case that breaks it."
+  },
+  "doubts-nothing": {
+   "means": "A line holds a mistake, though the work looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to that answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "two-numbers-for-the-puzzle": {
+   "title": "Two numbers",
+   "about": "This checks that you can factor when x² stands alone. Type two pairs of parentheses, such as (x + 3)(x − 5), in any order."
+  },
+  "with-a-number-in-front": {
+   "title": "A number in front",
+   "about": "This checks that you can factor with a number before x². Type two pairs of parentheses, such as (2x + 1)(x − 4), in any order."
+  },
+  "which-pair-fits": {
+   "title": "Which pair fits?",
+   "about": "This checks product and sum, signs, cases where nothing fits, and slips."
+  },
+  "lay-a-rectangle": {
+   "title": "Lay a rectangle",
+   "materials": "paper, scissors, a ruler, a pencil",
+   "setup": "Cut one square of side 6 cm (x²), {b} strips of 6 cm by 1 cm (x) and {c} squares of 1 cm (1). Together they are {t}.",
+   "say": "1. Lay all pieces into one rectangle with no gaps. Put x² in a corner, strips along two sides, small squares in the last corner.\n2. How many strips lie along each side? Check: {p}.\n3. How do these numbers relate to {b} and {c}?\n4. Read the two sides. Check: {f}.\n5. Multiply the sides out and compare.\n6. Take one strip away. Why can you not make a rectangle now? Check: {n}.\n7. Which other numbers of strips work with {c} small squares? Check: {o}.",
+   "watch": [
+    {
+     "see": "If a gap stays in the corner:",
+     "means": "The strips are split the wrong way.",
+     "next": "Move one strip from one side to the other."
+    },
+    {
+     "see": "If small squares are left over:",
+     "means": "The corner must match both groups of strips.",
+     "next": "Multiply your two numbers of strips."
+    },
+    {
+     "see": "If all the strips lie on one side:",
+     "means": "Then there is no corner for the small squares.",
+     "next": "Move some strips to the second side."
+    },
+    {
+     "see": "If you read the sides as numbers only:",
+     "means": "The long side of a strip is x, however long it is.",
+     "next": "Write x plus the number of strips."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "trin.i1": "Which two numbers do you need? Tap one. Then tap the check mark.",
+  "trin.i1.why": "3 · 4 = 12 and 3 + 4 = 7.",
+  "trin.i2": "Which two numbers do you need? Tap one. Then tap the check mark.",
+  "trin.i2.why": "−4 · 3 = −12 and −4 + 3 = −1.",
+  "trin.i3": "Factor it. Tap one. Then tap the check mark.",
+  "trin.i3.why": "The product is plus, the sum minus: both are negative.",
+  "trin.i4": "Factor it. Tap one. Then tap the check mark.",
+  "trin.i4.why": "6 − 4 = 2 and 6 · (−4) = −24.",
+  "trin.i5": "What do you know about the two numbers? Tap one. Then tap the check mark.",
+  "trin.i5.why": "Only different signs give a negative product.",
+  "trin.i6": "What do you know about the two numbers? Tap one. Then tap the check mark.",
+  "trin.i6.why": "Like signs for a positive product. The sum is negative, so both are.",
+  "trin.i7": "Can it be split with whole numbers? Tap one. Then tap the check mark.",
+  "trin.i7.why": "The number 3 has only the pairs 1, 3 and −1, −3.",
+  "trin.i8": "Split the middle: two numbers with the product 6 and the sum 7. Tap one. Then tap the check mark.",
+  "trin.i8.why": "The product is 2 · 3, the number in front times the last one.",
+  "trin.i9": "What comes next? Tap one. Then tap the check mark.",
+  "trin.i9.why": "Both pairs show x + 3. The result is (2x + 1)(x + 3).",
+  "trin.i10": "Factor it. Tap one. Then tap the check mark.",
+  "trin.i10.why": "6x + 4x = 10x. The other order gives 12x + 2x.",
+  "trin.i11": "Factor it. Tap one. Then tap the check mark.",
+  "trin.i11.why": "−6x + x = −5x.",
+  "trin.i12": "Both end with 18. Which one is x² + 9x + 18? Tap one. Then tap the check mark.",
+  "trin.i12.why": "3 + 6 = 9. The other has 11x.",
+  "trin.i13": "What is special here? Tap one. Then tap the check mark.",
+  "trin.i13.why": "5 + 5 = 10 and 5 · 5 = 25: the same number twice.",
+  "trin.i14": "What do you do first? Tap one. Then tap the check mark.",
+  "trin.i14.why": "4(x² + 5x + 6) = 4(x + 2)(x + 3).",
+  "trin.i15": "What is a good first step? Tap one. Then tap the check mark.",
+  "trin.i15.why": "−(x² − 5x + 6) = −(x − 2)(x − 3).",
+  "trin.i16": "It splits with whole numbers. Which number cannot stand there? Tap one. Then tap the check mark.",
+  "trin.i16.why": "The pairs for 10 are 1, 10 and 2, 5. Their sums are 11 and 7.",
+  "trin.i17": "Which number makes it split into (x + 2)(x + ?)? Tap one. Then tap the check mark.",
+  "trin.i17.why": "2 and 4 have the sum 6. Their product is 8.",
+  "trin.i18": "How long is it? Tap one. Then tap the check mark.",
+  "trin.i18.why": "4 · 7 = 28 and 4 + 7 = 11.",
+  "trin.i19": "Which product fits this check? Tap one. Then tap the check mark.",
+  "trin.i19.why": "4 + 9 = 13. The others give 52 and 49.",
+  "trin.i20": "Are both right for x² + 3x − 10? Tap one. Then tap the check mark.",
+  "trin.i20.why": "Factors may be swapped, as in 3 · 4 and 4 · 3.",
+  "trin.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "trin.i21.why": "5 − 2 is 3, not −3. It must be −5 and 2.",
+  "trin.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "trin.i22.why": "Check at x = 1: 30 = 5 · 6.",
+  "trin.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "trin.i23.why": "The numbers 8 and 1 only split the middle: 2x² + 8x + x + 4 = (2x + 1)(x + 4).",
+  "trin.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "trin.i24.why": "Both numbers are negative: (x − 1)(x − 6).",
+  "trin.i25": "What do you count? Tap one. Then tap the check mark.",
+  "trin.i25.why": "1, 12 and 2, 6 and 3, 4, each also with two minus signs.",
+  "trin.i26": "Is there a pair with the product 4 and the sum 0? Tap one. Then tap the check mark.",
+  "trin.i26.why": "For 2 and −2 the product is −4, and for 2 and 2 the sum is 4. So x² + 4 does not split.",
+  "trin.i27": "Which product and sum do you look for to split the middle? Tap one. Then tap the check mark.",
+  "trin.i27.why": "4 and −3: 6x² + 4x − 3x − 2 = (2x − 1)(3x + 2).",
+  "trin.i28": "Which trinomial belongs to it? Tap one. Then tap the check mark.",
+  "trin.i28.why": "The sum stands in front of x, the product stands alone. The numbers are 3 and 7.",
+  "trin.i29": "What does this check miss? Tap one. Then tap the check mark.",
+  "trin.i29.why": "Many pairs have the product 12. Only the middle tells which is right.",
+  "trin.i30": "Which factors fit? Tap one. Then tap the check mark.",
+  "trin.i30.why": "The middle gives xy + 2xy = 3xy, and the end y · 2y = 2y²."
+ }
+}

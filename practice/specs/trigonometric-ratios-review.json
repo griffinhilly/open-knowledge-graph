@@ -1,0 +1,512 @@
+{
+ "topic": "trigonometric-ratios-review",
+ "learner": "self",
+ "understand": {
+  "ratio": "sin = opposite/hypotenuse, cos = adjacent/hypotenuse, tan = opposite/adjacent, seen from the chosen acute angle; similar triangles give the same ratios",
+  "recip": "csc = 1/sin, sec = 1/cos, cot = 1/tan; sin⁻¹ is another thing: it gives the angle",
+  "links": "sin²θ + cos²θ = 1, tan θ = sin θ / cos θ, sin(90° − θ) = cos θ",
+  "special": "30°: 1/2, √3/2, √3/3; 45°: √2/2, √2/2, 1; 60°: √3/2, 1/2, √3",
+  "limit": "the triangle definition works only between 0° and 90°; the unit circle extends it"
+ },
+ "can": {
+  "find": {
+   "claim": "produce",
+   "does": "finds the three ratios and the sides of the special triangles from a drawing"
+  },
+  "form": {
+   "claim": "produce",
+   "does": "writes a ratio with a root in the usual form"
+  },
+  "link": {
+   "claim": "transfer",
+   "does": "uses all six ratios, the links between them and rough size to solve and to find slips"
+  },
+  "measure": {
+   "claim": "explain",
+   "does": "measures ratios on three triangles and explains why they agree"
+  }
+ },
+ "errors": {
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "claims-too-much": {
+   "looks": "takes more from the facts than they hold",
+   "suggests": "a true special case may have been taken for a rule",
+   "next": "look for one case in which the facts hold and the claim fails"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "mixes-up-opposite-and-adjacent": {
+   "looks": "takes the leg beside the angle for the one across from it",
+   "suggests": "the names change with the angle",
+   "next": "put a finger on the angle: which leg does it not touch?"
+  },
+  "mixes-up-the-reciprocals": {
+   "looks": "takes sec for 1/sin or csc for 1/cos",
+   "suggests": "the initial letters mislead: s goes with c",
+   "next": "pair them: csc with sin, sec with cos, cot with tan"
+  },
+  "takes-the-inverse-for-the-reciprocal": {
+   "looks": "reads sin⁻¹ as 1/sin",
+   "suggests": "sin⁻¹ gives an angle, csc gives a ratio",
+   "next": "ask: is the answer an angle or a ratio?"
+  },
+  "lets-the-ratio-grow-with-the-triangle": {
+   "looks": "thinks that larger sides give larger ratios",
+   "suggests": "both sides of the fraction grow by the same factor",
+   "next": "double both sides and cancel"
+  },
+  "overlooks-a-value-that-cannot-be": {
+   "looks": "accepts a sine or cosine above 1 for an acute angle",
+   "suggests": "the hypotenuse is the longest side",
+   "next": "compare the top and the bottom of the fraction"
+  },
+  "doubles-the-ratio-with-the-angle": {
+   "looks": "takes sin 60° for twice sin 30°",
+   "suggests": "the ratios do not grow in step with the angle",
+   "next": "compare with the special triangles"
+  },
+  "sets-up-the-wrong-equation": {
+   "looks": "multiplies where it should divide, or takes the wrong ratio",
+   "suggests": "the unknown may stand in the bottom",
+   "next": "write the ratio as a fraction first, then solve"
+  },
+  "has-the-wrong-angle-unit": {
+   "looks": "overlooks that the calculator is set to radians",
+   "suggests": "30 radians is not 30 degrees",
+   "next": "test with sin 30° = 0.5"
+  }
+ },
+ "tasks": [
+  {
+   "id": "ratios-and-special-triangles",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "rightTri",
+   "items": 10,
+   "params": {
+    "forms": [
+     "sin",
+     "cos",
+     "tan",
+     "half30",
+     "half45"
+    ]
+   }
+  },
+  {
+   "id": "no-root-below",
+   "can": "form",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "radical",
+   "items": 8,
+   "params": {
+    "forms": [
+     "rationalize"
+    ]
+   }
+  },
+  {
+   "id": "six-ratios-one-triangle",
+   "can": "link",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "tri",
+    "items": [
+     {
+      "id": "i1",
+      "show": "sin θ = 5/13, θ acute",
+      "a": "12/13",
+      "no": {
+       "8/13": "mixes-up-opposite-and-adjacent",
+       "13/5": "mixes-up-the-reciprocals"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "sin θ = 5/13, θ acute",
+      "a": "13/5",
+      "no": {
+       "13/12": "mixes-up-the-reciprocals",
+       "12/13": "mixes-up-opposite-and-adjacent"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "cos θ = 3/5, θ acute",
+      "a": "5/3",
+      "no": {
+       "5/4": "mixes-up-the-reciprocals",
+       "4/5": "mixes-up-opposite-and-adjacent"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "tan θ = 3/4, θ acute",
+      "a": "3/5",
+      "no": {
+       "3/4": "sets-up-the-wrong-equation",
+       "4/5": "mixes-up-opposite-and-adjacent"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "tan θ = 2, θ acute",
+      "a": "1/2",
+      "no": {
+       "−2": "takes-the-inverse-for-the-reciprocal",
+       "2/√5": "mixes-up-the-reciprocals"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "sec θ = 2, θ acute",
+      "a": "60°",
+      "no": {
+       "30°": "mixes-up-the-reciprocals",
+       "45°": "doubles-the-ratio-with-the-angle"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "sin 25° is about 0.423.",
+      "a": "about 0.423",
+      "no": {
+       "about 0.577": "sets-up-the-wrong-equation",
+       "about 0.906": "mixes-up-opposite-and-adjacent"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "sin θ = 0.6, θ acute",
+      "a": "0.8",
+      "no": {
+       "0.4": "sets-up-the-wrong-equation",
+       "0.6": "mixes-up-opposite-and-adjacent"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "sin 30° = 0.5",
+      "a": "It is about 0.87.",
+      "no": {
+       "It is 1, twice as much.": "doubles-the-ratio-with-the-angle",
+       "It is 0.25, half as much.": "doubles-the-ratio-with-the-angle"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Triangle A has the sides 3, 4, 5, triangle B the sides 30, 40, 50.",
+      "a": "They are equal.",
+      "no": {
+       "B's is ten times as large.": "lets-the-ratio-grow-with-the-triangle",
+       "B's is a tenth of A's.": "lets-the-ratio-grow-with-the-triangle"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A classmate gets sin θ = 1.25 for an acute angle.",
+      "a": "The fraction is upside down.",
+      "no": {
+       "Nothing, θ is just large.": "overlooks-a-value-that-cannot-be",
+       "θ is close to 90°.": "overlooks-a-value-that-cannot-be"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "tan θ = 1.25 for an acute angle",
+      "a": "Yes, if θ is over 45°.",
+      "no": {
+       "No, ratios stay below 1.": "claims-too-much",
+       "Yes, if θ is under 45°.": "mixes-up-opposite-and-adjacent"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "θ grows from 10° to 80°.",
+      "a": "It falls.",
+      "no": {
+       "It grows.": "mixes-up-opposite-and-adjacent",
+       "It stays the same.": "lets-the-ratio-grow-with-the-triangle"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "sin⁻¹(0.5) on a calculator in degree mode",
+      "a": "30",
+      "no": {
+       "2": "takes-the-inverse-for-the-reciprocal",
+       "0.5": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Your calculator says sin 30 = −0.988.",
+      "a": "It is set to radians.",
+      "no": {
+       "sin 30° is negative.": "has-the-wrong-angle-unit",
+       "It has shown csc 30°.": "takes-the-inverse-for-the-reciprocal"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The angle is 40°, the opposite leg is 9.",
+      "a": "9 / sin 40°",
+      "no": {
+       "9 · sin 40°": "sets-up-the-wrong-equation",
+       "9 / cos 40°": "mixes-up-opposite-and-adjacent"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The angle is 40°, the opposite leg is 9.",
+      "a": "9 / tan 40°",
+      "no": {
+       "9 · tan 40°": "sets-up-the-wrong-equation",
+       "9 / sin 40°": "sets-up-the-wrong-equation"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The legs are 7 and 7.",
+      "a": "√2/2",
+      "no": {
+       "1/2": "doubles-the-ratio-with-the-angle",
+       "1": "mixes-up-opposite-and-adjacent"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "In a drawing a ladder leans on a wall. It is 5 m long, and its foot is 1.4 m from the wall.",
+      "a": "0.28",
+      "no": {
+       "0.96": "mixes-up-opposite-and-adjacent",
+       "3.57": "overlooks-a-value-that-cannot-be"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "From a point 50 m from a tower the top is seen at 30° above the level line.",
+      "a": "29 m",
+      "no": {
+       "87 m": "sets-up-the-wrong-equation",
+       "25 m": "sets-up-the-wrong-equation"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A road sign shows a grade of 12 percent: 12 m up for 100 m across.",
+      "a": "the tangent of the angle",
+      "no": {
+       "the sine of the angle": "mixes-up-opposite-and-adjacent",
+       "the angle in degrees": "takes-the-inverse-for-the-reciprocal"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "sin θ / cos θ",
+      "a": "tan θ",
+      "no": {
+       "cot θ": "mixes-up-the-reciprocals",
+       "1": "sets-up-the-wrong-equation"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "sin²θ + cos²θ = 1",
+      "a": "the Pythagorean theorem",
+      "no": {
+       "the sum of the angles, 180°": "may-be-guessing",
+       "similar triangles alone": "lets-the-ratio-grow-with-the-triangle"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "sin θ · csc θ, θ acute",
+      "a": "1",
+      "no": {
+       "sin²θ": "takes-the-inverse-for-the-reciprocal",
+       "tan θ": "mixes-up-the-reciprocals"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: Angle 60°, adjacent leg 8, hypotenuse c.\nLine 2: cos 60° = 8/c\nLine 3: c = 8 · cos 60° = 4",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "overlooks-a-value-that-cannot-be"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: In some right triangle tan θ = 5/12.\nLine 2: So its legs must be exactly 5 and 12 long.\nLine 3: sin θ = 5/13",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-wrong-slip",
+       "Nothing is wrong.": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: Right angle at C, AC = 8, BC = 15, AB = 17.\nLine 2: Seen from B, the opposite side is AC.\nLine 3: So tan B = 8/15.",
+      "a": "Nothing is wrong.",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "mixes-up-opposite-and-adjacent"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“sin 120° cannot exist, for no right triangle has an angle of 120°.”",
+      "a": "Another definition covers it.",
+      "no": {
+       "Right, it does not exist.": "claims-too-much",
+       "It exists and is above 1.": "overlooks-a-value-that-cannot-be"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-triangles-by-ruler",
+   "can": "measure",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "25°",
+      "v": "0.42, 0.91, 0.47"
+     },
+     {
+      "d": "35°",
+      "v": "0.57, 0.82, 0.70"
+     },
+     {
+      "d": "50°",
+      "v": "0.77, 0.64, 1.19"
+     },
+     {
+      "d": "65°",
+      "v": "0.91, 0.42, 2.14"
+     }
+    ]
+   },
+   "materials": "paper; a ruler; a protractor; a calculator",
+   "setup": "the angle: {d}",
+   "ask": "draw a right triangle with this angle, any size; draw a second and a third of clearly different sizes | measure all sides of each to the nearest millimeter | work out opposite/hypotenuse, adjacent/hypotenuse and opposite/adjacent for each, to two decimals | compare with the calculator (degree mode): {v} | which of your three triangles comes closest, and why? | explain in two sentences why the size of the triangle does not matter | without measuring: what are sine and cosine of the other acute angle?",
+   "watch": [
+    {
+     "see": "your values differ by 0.01 or 0.02",
+     "means": "that is the limit of ruler and protractor",
+     "next": "use a larger triangle: the same millimeter counts for less"
+    },
+    {
+     "see": "sine and cosine are swapped",
+     "means": "you took the names from the other angle",
+     "next": "mark the angle with color and name the sides again"
+    },
+    {
+     "see": "one value is far off",
+     "means": "the right angle or one side may be wrong",
+     "next": "test a² + b² against c²"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "names of the sides": "right-triangle-trigonometry-intro",
+  "choosing one ratio for one side": "sine-cosine-tangent-ratios",
+  "angles above 90°": "unit-circle",
+  "triangles without a right angle": "law-of-sines, law-of-cosines"
+ },
+ "sources": [
+  "https://openstax.org/books/precalculus-2e/pages/5-4-right-triangle-trigonometry (from memory)"
+ ],
+ "lines": {
+  "tri.i1": "What is cos θ? Tap one. Then tap the check mark.",
+  "tri.i1.why": "The other leg is √(13² − 5²) = 12.",
+  "tri.i2": "What is csc θ? Tap one. Then tap the check mark.",
+  "tri.i2.why": "csc θ = 1/sin θ.",
+  "tri.i3": "What is sec θ? Tap one. Then tap the check mark.",
+  "tri.i3.why": "sec θ = 1/cos θ. The names do not go by the first letter.",
+  "tri.i4": "What is sin θ? Tap one. Then tap the check mark.",
+  "tri.i4.why": "Legs 3 and 4 give the hypotenuse 5, and 3 lies opposite θ.",
+  "tri.i5": "What is cot θ? Tap one. Then tap the check mark.",
+  "tri.i5.why": "cot θ = 1/tan θ.",
+  "tri.i6": "What is θ? Tap one. Then tap the check mark.",
+  "tri.i6.why": "cos θ = 1/2. In the triangle 1, √3, 2 this is the angle beside the side 1.",
+  "tri.i7": "What is cos 65°? Tap one. Then tap the check mark.",
+  "tri.i7.why": "25° and 65° are the acute angles of one triangle. The leg opposite one lies beside the other.",
+  "tri.i8": "What is sin(90° − θ)? Tap one. Then tap the check mark.",
+  "tri.i8.why": "It is cos θ = √(1 − 0.36).",
+  "tri.i9": "Which statement about sin 60° is right? Tap one. Then tap the check mark.",
+  "tri.i9.why": "sin 60° = √3/2. The angle doubles, the ratio does not.",
+  "tri.i10": "How do the sines of their smallest angles compare? Tap one. Then tap the check mark.",
+  "tri.i10.why": "3/5 = 30/50. The triangles are similar.",
+  "tri.i11": "What went wrong most likely? Tap one. Then tap the check mark.",
+  "tri.i11.why": "The hypotenuse is the longest side, so sin θ stays below 1. 1.25 may be csc θ = 5/4.",
+  "tri.i12": "Is that possible? Tap one. Then tap the check mark.",
+  "tri.i12.why": "The opposite leg may be longer than the adjacent one. At 45° they are equal.",
+  "tri.i13": "What happens to cos θ? Tap one. Then tap the check mark.",
+  "tri.i13.why": "With a fixed hypotenuse the adjacent leg gets shorter and shorter.",
+  "tri.i14": "What does it show? Tap one. Then tap the check mark.",
+  "tri.i14.why": "sin⁻¹ asks: which angle has the sine 0.5? The reciprocal 2 is csc 30°.",
+  "tri.i15": "What is the matter? Tap one. Then tap the check mark.",
+  "tri.i15.why": "30 radians is almost five full turns. In degree mode it shows 0.5.",
+  "tri.i16": "Which one gives the hypotenuse? Tap one. Then tap the check mark.",
+  "tri.i16.why": "sin 40° = 9/c, so c = 9/sin 40°, about 14.",
+  "tri.i17": "Which one gives the adjacent leg? Tap one. Then tap the check mark.",
+  "tri.i17.why": "tan 40° = 9/b, so b = 9/tan 40° = 9 · cot 40°, about 10.7.",
+  "tri.i18": "What is the sine of an acute angle? Tap one. Then tap the check mark.",
+  "tri.i18.why": "The hypotenuse is 7√2, and 7/(7√2) = 1/√2 = √2/2.",
+  "tri.i19": "What is the cosine of the angle at the floor? Tap one. Then tap the check mark.",
+  "tri.i19.why": "The floor side lies beside the angle: 1.4/5.",
+  "tri.i20": "About how high is the top above eye level? Tap one. Then tap the check mark.",
+  "tri.i20.why": "50 · tan 30° = 28.9. The value 25 would be 50 · sin 30°, with 50 as the hypotenuse.",
+  "tri.i21": "Which ratio is 0.12? Tap one. Then tap the check mark.",
+  "tri.i21.why": "Up over across is opposite over adjacent. The angle is about 6.8°.",
+  "tri.i22": "Which ratio is it? Tap one. Then tap the check mark.",
+  "tri.i22.why": "(opposite/hypotenuse) divided by (adjacent/hypotenuse) leaves opposite/adjacent.",
+  "tri.i23": "Which theorem stands behind it? Tap one. Then tap the check mark.",
+  "tri.i23.why": "Divide a² + b² = c² by c².",
+  "tri.i24": "What is its value? Tap one. Then tap the check mark.",
+  "tri.i24.why": "csc θ is 1/sin θ.",
+  "tri.i25": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "tri.i25.why": "0.5 = 8/c gives c = 16. A hypotenuse of 4 could not be longer than the leg 8.",
+  "tri.i26": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "tri.i26.why": "The sides may be 10 and 24 as well: only the ratio is known. Line 3 is still right, for every size.",
+  "tri.i27": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "tri.i27.why": "B touches BC and AB. Across from B lies AC.",
+  "tri.i28": "What is the best answer? Tap one. Then tap the check mark.",
+  "tri.i28.why": "The triangle definition ends below 90°. The unit circle gives sin 120° = √3/2, and agrees with the triangle for acute angles."
+ }
+}

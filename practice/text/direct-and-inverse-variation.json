@@ -1,0 +1,166 @@
+{
+ "title": "Direct and inverse variation",
+ "intro": "You are learning what stays the same when two quantities change together: their ratio, their product, or neither.",
+ "errors": {
+  "goes-by-up-and-down": {
+   "means": "Up or down alone does not settle it, because many rules go down.",
+   "next": "Work out x · y in two rows."
+  },
+  "misses-the-start-amount": {
+   "means": "A fixed amount at the start means y / x does not stay the same.",
+   "next": "Ask what y is when x is 0."
+  },
+  "thinks-one-of-them-must-fit": {
+   "means": "Most rules are neither direct nor inverse.",
+   "next": "Test the ratio and the product, both of them."
+  },
+  "halves-and-doubles-the-wrong-way": {
+   "means": "In direct variation y goes along with x, and in inverse it goes against.",
+   "next": "Try it with small numbers."
+  },
+  "subtracts-the-change": {
+   "means": "The change is by a factor, not by taking an amount away.",
+   "next": "Test your idea with two pairs."
+  },
+  "checks-one-row-only": {
+   "means": "One row fits many rules.",
+   "next": "Work out the next row too."
+  },
+  "goes-on-by-subtracting": {
+   "means": "The x-values do not rise in equal steps, and y does not fall evenly.",
+   "next": "Multiply x by y in the first two rows."
+  },
+  "forgets-that-zero-is-left-out": {
+   "means": "A number divided by 0 has no value.",
+   "next": "Try to work out k / 0."
+  },
+  "claims-too-much": {
+   "means": "Your choice holds for some cases, but not for all of them.",
+   "next": "Look for one case that breaks it."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim may have sounded right, but it was not tried.",
+   "next": "Put numbers in, or try one case."
+  },
+  "doubts-nothing": {
+   "means": "A line holds a mistake, though the work looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to that answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "multiply-along": {
+   "title": "Multiply along",
+   "about": "This checks that you can find a missing value in direct variation. Type the number; a fraction or an exact decimal is fine."
+  },
+  "keep-the-product": {
+   "title": "Keep the product",
+   "about": "This checks that you can find a missing value in inverse variation. Type the number; a fraction or an exact decimal is fine."
+  },
+  "ratio-or-product": {
+   "title": "Ratio or product?",
+   "about": "This checks that you can tell direct, inverse and neither apart in tables, stories and graphs."
+  },
+  "rows-and-towers": {
+   "title": "Rows and towers",
+   "materials": "24 equal coins, buttons or beans, squared paper, a pencil",
+   "setup": "First use exactly {n} coins. Lay them in {r} equal rows, then in other numbers of equal rows.",
+   "say": "1. Note x rows of y coins. Find five pairs: {p}.\n2. Work out x · y and y / x in each line. Which one stays the same?\n3. Now build towers of {k} coins. For x towers you need y coins. Use x = {q}. Check: {v}.\n4. Work out x · y and y / x again. Which one stays now?\n5. Draw both tables as points. Which points lie on a line through (0, 0)?\n6. Show with y = 10 − x that “one up, one down” is not enough.\n7. Write both rules with your own numbers.",
+   "watch": [
+    {
+     "see": "If 7 rows do not come out even:",
+     "means": "Whole coins do not allow it, but the rule does.",
+     "next": "Write it on paper as y = {n} / 7."
+    },
+    {
+     "see": "If you joined the first points with a ruler:",
+     "means": "The curve bends, so it is not straight between two points.",
+     "next": "Mark the point for x = 1.5 as well."
+    },
+    {
+     "see": "If both tables seem to keep the ratio:",
+     "means": "One of them was probably worked out as a product.",
+     "next": "Write y / x as a fraction in each line."
+    },
+    {
+     "see": "If y = 10 − x gives products 9, 16, 21:",
+     "means": "That is right: the product changes, so it is not inverse.",
+     "next": "Write down what does stay: x + y."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "vary.i1": "What kind of rule is it? Tap one. Then tap the check mark.",
+  "vary.i1.why": "6/2, 12/4 and 15/5 are all 3.",
+  "vary.i2": "What kind of rule is it? Tap one. Then tap the check mark.",
+  "vary.i2.why": "2 · 12, 3 · 8 and 6 · 4 are all 24.",
+  "vary.i3": "What kind of rule is it? Tap one. Then tap the check mark.",
+  "vary.i3.why": "The products are 10, 16, 18 and the ratios 10, 4, 2. Nothing stays.",
+  "vary.i4": "What kind of rule is it? Tap one. Then tap the check mark.",
+  "vary.i4.why": "In each row y / x is −2, and k may be negative.",
+  "vary.i5": "What is y when x is 7? Tap one. Then tap the check mark.",
+  "vary.i5.why": "From k = 12 / 4 = 3 you get 3 · 7 = 21.",
+  "vary.i6": "What is y when x is 6? Tap one. Then tap the check mark.",
+  "vary.i6.why": "The product is 4 · 12 = 48, and 48 / 6 = 8.",
+  "vary.i7": "Which rule ties them? Tap one. Then tap the check mark.",
+  "vary.i7.why": "Speed times time is the distance, and that is fixed at 300 km.",
+  "vary.i8": "You buy three times as much. What happens to the price? Tap one. Then tap the check mark.",
+  "vary.i8.why": "Direct variation: x times 3 makes y times 3.",
+  "vary.i9": "How long would eight need? Tap one. Then tap the check mark.",
+  "vary.i9.why": "4 · 6 = 24 hours of work, shared by 8.",
+  "vary.i10": "Is the price in direct variation with the miles? Tap one. Then tap the check mark.",
+  "vary.i10.why": "1 mile costs 6, 2 miles cost 8. That is not double.",
+  "vary.i11": "Which of them is not direct variation? Tap one. Then tap the check mark.",
+  "vary.i11.why": "The second one gives 1 at x = 0. Its ratio y / x is not fixed.",
+  "vary.i12": "Here x grows and y falls. What is it? Tap one. Then tap the check mark.",
+  "vary.i12.why": "The ratio y / x is always −4. Inverse would be y = −4 / x.",
+  "vary.i13": "Is it direct variation? Tap one. Then tap the check mark.",
+  "vary.i13.why": "Direct variation gives y = 0 at x = 0.",
+  "vary.i14": "What happens near x = 0? Tap one. Then tap the check mark.",
+  "vary.i14.why": "At x = 0.1 you get y = 200, but 0 · y is never 20.",
+  "vary.i15": "If x is doubled, what happens to y? Tap one. Then tap the check mark.",
+  "vary.i15.why": "For example 18/3 = 6 and 18/6 = 3.",
+  "vary.i16": "How far does it stretch for 5 newtons? Tap one. Then tap the check mark.",
+  "vary.i16.why": "3 / 2 = 1.5 cm for each newton. 1.5 · 5 = 7.5.",
+  "vary.i17": "How are length and width tied? Tap one. Then tap the check mark.",
+  "vary.i17.why": "Twice as long means half as wide, if the area stays.",
+  "vary.i18": "The longer, the narrower. Is that inverse variation? Tap one. Then tap the check mark.",
+  "vary.i18.why": "9 · 1 = 9, but 6 · 4 = 24. Only the sum l + w = 10 stays.",
+  "vary.i19": "What is k? Tap one. Then tap the check mark.",
+  "vary.i19.why": "Divide y by x: k = 4 / 6.",
+  "vary.i20": "Which point is on it too? Tap one. Then tap the check mark.",
+  "vary.i20.why": "The product must be 24 again: 3 · 8.",
+  "vary.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "vary.i21.why": "For inverse variation k is the product, 40, so y = 40 / x.",
+  "vary.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "vary.i22.why": "The number k is y / x, and y = kx.",
+  "vary.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "vary.i23.why": "Multiply: 2 · 5 = 10. Two steps of x bring two steps of 2.",
+  "vary.i24": "Which statement is right? Tap one. Then tap the check mark.",
+  "vary.i24.why": "1/1 = 1, but 4/2 = 2. Here y is x · x.",
+  "vary.i25": "It is inverse variation. What is missing? Tap one. Then tap the check mark.",
+  "vary.i25.why": "The product is 20 each time: 10 · 2.",
+  "vary.i26": "How many such pipes fill it in 4 minutes? Tap one. Then tap the check mark.",
+  "vary.i26.why": "12 · 2 = 24, and 24 / 4 = 6. A third of the time needs three times the pipes.",
+  "vary.i27": "Why must k not be 0 in inverse variation? Tap one. Then tap the check mark.",
+  "vary.i27.why": "With k = 0, y would not change with x, so nothing would vary.",
+  "vary.i28": "How many turns for 45 meters? Tap one. Then tap the check mark.",
+  "vary.i28.why": "45 is 5 times 9, so 5 times 5 turns.",
+  "vary.i29": "At which x do both give the same y? Tap one. Then tap the check mark.",
+  "vary.i29.why": "6x = 6 / x means x · x = 1. At 0 the second one has no value.",
+  "vary.i30": "More people sit down. Which rule gives the slices for each? Tap one. Then tap the check mark.",
+  "vary.i30.why": "People times slices for each is 8. Two get 4 each, four get 2 each."
+ }
+}

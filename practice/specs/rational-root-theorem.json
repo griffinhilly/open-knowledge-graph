@@ -1,0 +1,587 @@
+{
+ "topic": "rational-root-theorem",
+ "learner": "self",
+ "understand": {
+  "thm": "if all numbers are whole and p/q in lowest terms is a zero, then p divides the last number and q divides the leading number",
+  "list": "so there is a finite list of fractions to try, with plus and minus",
+  "test": "candidates are only candidates; put them in",
+  "none": "if none fits there is no rational zero; there may be others with roots or i",
+  "zero": "last number 0: take out x first",
+  "one": "leading number 1: only whole numbers need a try"
+ },
+ "can": {
+  "work": {
+   "claim": "produce",
+   "does": "finds the number that can be a rational zero"
+  },
+  "work2": {
+   "claim": "produce",
+   "does": "solves quadratics with a number before x²"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "builds lists of candidates, tests them and knows what the list does not say"
+  },
+  "show": {
+   "claim": "explain",
+   "does": "writes candidates on paper strips, removes those that cannot be right and tests the rest"
+  }
+ },
+ "errors": {
+  "crosses-out-a-real-candidate": {
+   "looks": "it does fit the rule",
+   "suggests": "above divides the last number, below the leading one",
+   "next": "check both"
+  },
+  "does-not-use-the-last-number": {
+   "looks": "too many or too few numbers",
+   "suggests": "c divides the last number",
+   "next": "what divides 7?"
+  },
+  "doubts-a-true-statement": {
+   "looks": "says no to a statement that holds",
+   "suggests": "one odd-looking case was taken for a failure",
+   "next": "test the statement with small numbers"
+  },
+  "forgets-some-of-the-list": {
+   "looks": "leaves out the negative numbers or the 1",
+   "suggests": "each divisor counts with plus and minus, 1 too",
+   "next": "how many divisors are there?"
+  },
+  "forgets-the-fractions": {
+   "looks": "the leading number is not used",
+   "suggests": "it may stand below",
+   "next": "which divisors has it?"
+  },
+  "looks-at-the-wrong-side": {
+   "looks": "the negative ones must be tried",
+   "suggests": "above 0 every term is above 0 here",
+   "next": "put in 1 and look at each term"
+  },
+  "miscounts-the-degrees": {
+   "looks": "two quadratics make degree 4",
+   "suggests": "the degrees add up to 3",
+   "next": "1 + 2"
+  },
+  "mixes-up-two-terms": {
+   "looks": "takes one term for its neighbor",
+   "suggests": "the two terms often stand side by side",
+   "next": "say in your own words what each term means"
+  },
+  "names-a-number-that-is-not-on-the-list": {
+   "looks": "the leading number is 1",
+   "suggests": "only whole numbers are candidates",
+   "next": "put it in"
+  },
+  "picks-an-example-that-fits": {
+   "looks": "it agrees with the claim",
+   "suggests": "it must break the claim",
+   "next": "put the number in"
+  },
+  "takes-a-candidate-for-a-zero": {
+   "looks": "the list only says maybe",
+   "suggests": "the value must be 0",
+   "next": "put it in"
+  },
+  "takes-no-fraction-for-no-zero": {
+   "looks": "there can be zeros that are no fractions",
+   "suggests": "the list holds only rational numbers",
+   "next": "think of √2"
+  },
+  "takes-no-zero-for-no-factor": {
+   "looks": "two quadratics are possible from degree 4 on",
+   "suggests": "no linear factor does not mean no factor",
+   "next": "multiply the two parentheses"
+  },
+  "tries-without-a-plan": {
+   "looks": "works, but takes much longer",
+   "suggests": "each zero found makes the rest smaller",
+   "next": "divide, or look for a change of sign"
+  },
+  "trusts-a-candidate-without-a-test": {
+   "looks": "it is on the list but gives another value",
+   "suggests": "only 0 counts",
+   "next": "put it in"
+  },
+  "trusts-a-rule-that-fails": {
+   "looks": "takes a statement as true in every case",
+   "suggests": "it holds in some cases only",
+   "next": "look for one case where it fails"
+  },
+  "turns-the-fraction-over": {
+   "looks": "above and below are exchanged",
+   "suggests": "last number above, leading number below",
+   "next": "test with 2x − 1: its zero is 1/2"
+  },
+  "uses-all-numbers-in-the-line": {
+   "looks": "takes divisors of numbers in the middle",
+   "suggests": "only the last and the leading number count",
+   "next": "underline these two"
+  },
+  "uses-the-rule-without-whole-numbers": {
+   "looks": "the rule needs whole numbers",
+   "suggests": "multiply all by a common denominator",
+   "next": "what clears both fractions?"
+  },
+  "works-with-a-last-number-0": {
+   "looks": "every number divides 0",
+   "suggests": "x is a factor: take it out",
+   "next": "which zero do you see at once?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "is-it-on-the-list",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "polyFact",
+   "items": 8,
+   "params": {
+    "forms": [
+     "candidate"
+    ]
+   },
+   "about_facts": "choices to tap"
+  },
+  {
+   "id": "zeros-that-are-fractions",
+   "can": "work2",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "quadratic",
+   "items": 8,
+   "params": {
+    "forms": [
+     "lead"
+    ]
+   },
+   "about_facts": "typed answer: both numbers with a comma between them; a fraction as 3/2"
+  },
+  {
+   "id": "sort-the-candidates",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "rrt",
+    "items": [
+     {
+      "id": "i1",
+      "show": "x³ + 2x² − 5x + 3",
+      "a": "1, 3, −1, −3",
+      "no": {
+       "1, 3": "forgets-some-of-the-list",
+       "1, 2, 3, 5, −1, −2, −3, −5": "uses-all-numbers-in-the-line"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "2x³ − x + 5",
+      "a": "±1, ±5, ±1/2, ±5/2",
+      "no": {
+       "±1, ±2, ±1/5, ±2/5": "turns-the-fraction-over",
+       "±1, ±5": "forgets-the-fractions"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "3x² + x − 1",
+      "a": "±1, ±1/3",
+      "no": {
+       "±1, ±3": "turns-the-fraction-over",
+       "±1": "forgets-the-fractions"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "4x³ − 7",
+      "a": "4/7",
+      "no": {
+       "7/4": "crosses-out-a-real-candidate",
+       "−7/2": "crosses-out-a-real-candidate"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "x⁴ − 3x + 10",
+      "a": "3",
+      "no": {
+       "5": "crosses-out-a-real-candidate",
+       "−10": "crosses-out-a-real-candidate"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "x³ + 6x² − 8",
+      "a": "1/2",
+      "no": {
+       "8": "crosses-out-a-real-candidate",
+       "−2": "crosses-out-a-real-candidate"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "6x³ + 5x − 1",
+      "a": "2/3",
+      "no": {
+       "1/6": "crosses-out-a-real-candidate",
+       "−1/3": "crosses-out-a-real-candidate"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "x³ − 2x² − 5x + 6",
+      "a": "3",
+      "no": {
+       "2": "trusts-a-candidate-without-a-test",
+       "−1": "trusts-a-candidate-without-a-test"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "2x³ + x² − 7x − 6",
+      "a": "−3/2",
+      "no": {
+       "1": "trusts-a-candidate-without-a-test",
+       "3/2": "trusts-a-candidate-without-a-test"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "3x³ − x² + 3x − 1",
+      "a": "1/3",
+      "no": {
+       "1": "trusts-a-candidate-without-a-test",
+       "−1/3": "trusts-a-candidate-without-a-test"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "x³ + 4x² + x + 2",
+      "a": "1 and 2",
+      "no": {
+       "−1 and −2": "looks-at-the-wrong-side",
+       "all four": "looks-at-the-wrong-side"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "x² − 2",
+      "a": "The zeros are not rational.",
+      "no": {
+       "There are no zeros of any kind.": "takes-no-fraction-for-no-zero",
+       "The list was too short.": "doubts-a-true-statement"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "x⁴ + 4",
+      "a": "Yes: (x² + 2x + 2)(x² − 2x + 2)",
+      "no": {
+       "No, never without a rational zero.": "takes-no-zero-for-no-factor",
+       "No, a sum has no factors.": "takes-no-zero-for-no-factor"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "x³ + x + 1",
+      "a": "No, one factor would have degree 1.",
+      "no": {
+       "Yes, into two quadratics.": "miscounts-the-degrees",
+       "Yes, every cubic can.": "trusts-a-rule-that-fails"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "x³ + x + 1",
+      "a": "Yes, but it is no fraction.",
+      "no": {
+       "No, the list shows that there is none.": "takes-no-fraction-for-no-zero",
+       "Yes, it is 1/2.": "names-a-number-that-is-not-on-the-list"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "x³ − 5x² + 6x",
+      "a": "Take out x first.",
+      "no": {
+       "List the divisors of 0.": "works-with-a-last-number-0",
+       "List the divisors of 5.": "works-with-a-last-number-0"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "x²/2 − x/3 − 1 = 0",
+      "a": "Multiply by 6.",
+      "no": {
+       "Use the 2 and the 3 as they are.": "uses-the-rule-without-whole-numbers",
+       "Leave the fractions out.": "uses-the-rule-without-whole-numbers"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "12 as last number, leading number 1",
+      "a": "12",
+      "no": {
+       "6": "forgets-some-of-the-list",
+       "24": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "2x² + 3x + 4: candidates ±1, ±2, ±4, ±1/2",
+      "a": "It is 1, already there.",
+      "no": {
+       "2 may not stand below.": "turns-the-fraction-over",
+       "2 may not stand above.": "turns-the-fraction-over"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You found that 1 is a zero of x³ − 7x + 6.",
+      "a": "Divide by x − 1, solve the quadratic.",
+      "no": {
+       "Try all the other candidates as well.": "tries-without-a-plan",
+       "Make a new list with the divisors of 7.": "uses-all-numbers-in-the-line"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Why can only divisors of the last number stand above? For x³ + 2x + 6 and a whole zero c",
+      "a": "c(c² + 2) = −6, so c divides 6.",
+      "no": {
+       "c must be a number smaller than 6.": "mixes-up-two-terms",
+       "6 is an even number.": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Is 5/3 a possible zero of 3x³ + 2x² − 10?",
+      "a": "Yes, it is a candidate.",
+      "no": {
+       "Yes, it is surely a zero.": "takes-a-candidate-for-a-zero",
+       "No, 5 is not in the rule.": "crosses-out-a-real-candidate"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A cube-shaped box with edge x gets 2 longer and 1 wider. Its volume is then 12: x³ + 3x² + 2x = 12. No candidate from 1 to 12 fits.",
+      "a": "It exists, but is no fraction.",
+      "no": {
+       "A box with this volume cannot exist.": "takes-no-fraction-for-no-zero",
+       "You have to try 13 and 14.": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Fay: “If a number is on the list, it is a zero.”",
+      "a": "x² + 1 with the number 1",
+      "no": {
+       "x² − 1 with the number 1": "picks-an-example-that-fits",
+       "x² − 1 with the number −1": "picks-an-example-that-fits"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Gus: “A polynomial always has at least one rational zero.”",
+      "a": "x² − 3",
+      "no": {
+       "x² − 4": "picks-an-example-that-fits",
+       "x² − x": "picks-an-example-that-fits"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: 2x³ + 3x − 9\nLine 2: above: divisors of 2\nLine 3: candidates such as 2/9",
+      "a": "Line 2: above belongs the 9.",
+      "no": {
+       "Line 3: it is 2/3 only.": "blames-a-later-line",
+       "Nothing is wrong.": "turns-the-fraction-over"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: x³ − 3x² + 4\nLine 2: try 2: 8 − 12 + 4 = 0\nLine 3: so x + 2 is a factor",
+      "a": "Line 3: it is x − 2.",
+      "no": {
+       "Line 2: it is 24.": "takes-the-wrong-sign",
+       "Nothing is wrong.": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: x³ + x² − 4x − 4\nLine 2: tried 1, 2, 4: only 2 fits\nLine 3: so 2 is the only rational zero",
+      "a": "Line 2: the negative ones are missing.",
+      "no": {
+       "Line 2: 1 fits as well.": "trusts-a-candidate-without-a-test",
+       "Nothing is wrong.": "forgets-some-of-the-list"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "a whole number c is a zero of x³ + ax² + bx + 7, a and b whole",
+      "a": "1, −1, 7 or −7",
+      "no": {
+       "any whole number": "does-not-use-the-last-number",
+       "only 7 or −7": "forgets-some-of-the-list"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "the list for 6x³ + … + 6 is long",
+      "a": "a rough sketch or table of values",
+      "no": {
+       "the order in which you wrote it": "tries-without-a-plan",
+       "always the largest fraction": "tries-without-a-plan"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "candidates-on-strips",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "2x³ − 3x² − 8x − 3",
+      "l": "±1, ±3, ±1/2, ±3/2",
+      "n": "8",
+      "z": "−1",
+      "q": "2x² − 5x − 3",
+      "a": "−1, 3 and −1/2"
+     },
+     {
+      "f": "2x³ + 3x² − 8x + 3",
+      "l": "±1, ±3, ±1/2, ±3/2",
+      "n": "8",
+      "z": "1",
+      "q": "2x² + 5x − 3",
+      "a": "1, −3 and 1/2"
+     },
+     {
+      "f": "3x³ − 4x² − 5x + 2",
+      "l": "±1, ±2, ±1/3, ±2/3",
+      "n": "8",
+      "z": "−1",
+      "q": "3x² − 7x + 2",
+      "a": "−1, 2 and 1/3"
+     },
+     {
+      "f": "3x³ + 4x² − 5x − 2",
+      "l": "±1, ±2, ±1/3, ±2/3",
+      "n": "8",
+      "z": "1",
+      "q": "3x² + 7x + 2",
+      "a": "1, −2 and −1/3"
+     }
+    ]
+   },
+   "materials": "eight small strips of paper, a pencil",
+   "setup": "the polynomial is {f}",
+   "ask": "which numbers may stand above, and which below? | write each candidate on its own strip, plus and minus apart: {l}; you need {n} strips | begin with 1 and −1: which one gives 0? ({z}) | divide by the factor that belongs to it: {q} | compare the last and the leading number of the quotient with those of {f}: can they rule out any more strips? (no: apart from the sign they are the same two numbers) | solve the quadratic and name all zeros: {a} | are all of them among your strips? | say in one sentence what the list promises, and what it does not promise",
+   "watch": [
+    {
+     "see": "one of the zeros is on no strip",
+     "means": "a sign or a fraction is missing in the list, or the zero is wrong",
+     "next": "count: four numbers, each with plus and minus"
+    },
+    {
+     "see": "no strip fits",
+     "means": "a value was worked out wrongly",
+     "next": "take the easiest, 1 and −1, once more"
+    },
+    {
+     "see": "you say that the list gives the zeros",
+     "means": "it gives only numbers worth a try",
+     "next": "how many of your eight strips were right?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "why a zero gives a factor": "the page factor-theorem",
+  "irrational and complex zeros": "the pages quadratic-formula-review and fundamental-theorem-of-algebra"
+ },
+ "sources": [
+  "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-5-zeros-of-polynomial-functions"
+ ],
+ "lines": {
+  "rrt.i1": "Which list is complete? Tap one. Then tap the check mark.",
+  "rrt.i1.why": "The divisors of 3, with both signs. The leading number is 1.",
+  "rrt.i2": "Which list is complete? Tap one. Then tap the check mark.",
+  "rrt.i2.why": "Above a divisor of 5, below a divisor of 2.",
+  "rrt.i3": "Which list is complete? Tap one. Then tap the check mark.",
+  "rrt.i3.why": "Above only 1, below 1 or 3.",
+  "rrt.i4": "Which number cannot be a zero? Tap one. Then tap the check mark.",
+  "rrt.i4.why": "7 stands above, and 4 below. In 4/7 it is the other way around.",
+  "rrt.i5": "Which number cannot be a zero? Tap one. Then tap the check mark.",
+  "rrt.i5.why": "3 does not divide 10. That it stands before x does not matter.",
+  "rrt.i6": "Which number cannot be a zero? Tap one. Then tap the check mark.",
+  "rrt.i6.why": "With the leading number 1 only whole numbers can be rational zeros.",
+  "rrt.i7": "Which number cannot be a zero? Tap one. Then tap the check mark.",
+  "rrt.i7.why": "Above only 1 is allowed, since the last number is −1.",
+  "rrt.i8": "Which candidate is a zero? Tap one. Then tap the check mark.",
+  "rrt.i8.why": "27 − 18 − 15 + 6 = 0. 2 gives −4, and −1 gives 8.",
+  "rrt.i9": "Which candidate is a zero? Tap one. Then tap the check mark.",
+  "rrt.i9.why": "−27/4 + 9/4 + 21/2 − 6 = 0. 3/2 gives −7.5, and 1 gives −10.",
+  "rrt.i10": "Which candidate is a zero? Tap one. Then tap the check mark.",
+  "rrt.i10.why": "1/9 − 1/9 + 1 − 1 = 0.",
+  "rrt.i11": "Which candidates need no try, because all terms are above 0? Tap one. Then tap the check mark.",
+  "rrt.i11.why": "Above 0 every term is above 0, so the sum cannot be 0.",
+  "rrt.i12": "None of the candidates 1, −1, 2, −2 fits. What follows? Tap one. Then tap the check mark.",
+  "rrt.i12.why": "√2 and −√2 are zeros. They are no fractions.",
+  "rrt.i13": "No candidate fits. Can it still be factored with whole numbers? Tap one. Then tap the check mark.",
+  "rrt.i13.why": "Multiply it out: all middle terms cancel. From degree 4 on this can happen.",
+  "rrt.i14": "Neither 1 nor −1 is a zero. Can it be factored with rational numbers? Tap one. Then tap the check mark.",
+  "rrt.i14.why": "Degree 3 is 1 + 2 or 1 + 1 + 1. A factor of degree 1 would give a rational zero.",
+  "rrt.i15": "Neither 1 nor −1 is a zero. Is there a real zero? Tap one. Then tap the check mark.",
+  "rrt.i15.why": "It is −1 at x = −1 and 1 at x = 0, so it crosses in between, near −0.68.",
+  "rrt.i16": "The last number is 0. What do you do? Tap one. Then tap the check mark.",
+  "rrt.i16.why": "x(x² − 5x + 6). Then the last number is 6. Zeros: 0, 2 and 3.",
+  "rrt.i17": "The numbers are not whole. What do you do? Tap one. Then tap the check mark.",
+  "rrt.i17.why": "3x² − 2x − 6 = 0 has the same solutions.",
+  "rrt.i18": "How many candidates are there? Tap one. Then tap the check mark.",
+  "rrt.i18.why": "1, 2, 3, 4, 6, 12, each with plus and minus.",
+  "rrt.i19": "Why is 2/2 not on the list? Tap one. Then tap the check mark.",
+  "rrt.i19.why": "Lowest terms: each number appears only once.",
+  "rrt.i20": "What is the shortest way on? Tap one. Then tap the check mark.",
+  "rrt.i20.why": "x² + x − 6 = (x − 2)(x + 3).",
+  "rrt.i21": "Choose the reason. Tap one. Then tap the check mark.",
+  "rrt.i21.why": "All other terms hold the factor c, so the last one must hold it too.",
+  "rrt.i22": "Choose one. Tap one. Then tap the check mark.",
+  "rrt.i22.why": "5 divides 10 and 3 divides 3. A try gives 85/9, so it is no zero.",
+  "rrt.i23": "What about the edge? Tap one. Then tap the check mark.",
+  "rrt.i23.why": "At 1 the volume is 6, at 2 it is 24. So the edge lies between 1 and 2.",
+  "rrt.i24": "Which polynomial shows that Fay is wrong? Tap one. Then tap the check mark.",
+  "rrt.i24.why": "1 is on the list, but 1 + 1 = 2.",
+  "rrt.i25": "Which one shows that Gus is wrong? Tap one. Then tap the check mark.",
+  "rrt.i25.why": "Its zeros are √3 and −√3.",
+  "rrt.i26": "What went wrong? Tap one. Then tap the check mark.",
+  "rrt.i26.why": "Last number above, leading number below: 9/2, 3/2, 1/2 and so on.",
+  "rrt.i27": "What went wrong? Tap one. Then tap the check mark.",
+  "rrt.i27.why": "x − 2 is 0 at 2. The whole is (x − 2)²(x + 1).",
+  "rrt.i28": "What went wrong? Tap one. Then tap the check mark.",
+  "rrt.i28.why": "−1 and −2 fit too.",
+  "rrt.i29": "What can c be? Tap one. Then tap the check mark.",
+  "rrt.i29.why": "c must divide 7, whatever a and b are.",
+  "rrt.i30": "What helps you to choose what to try first? Tap one. Then tap the check mark.",
+  "rrt.i30.why": "If the value changes its sign between 1 and 2, try a candidate from there."
+ }
+}

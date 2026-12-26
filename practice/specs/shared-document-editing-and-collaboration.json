@@ -375,7 +375,7 @@
      },
      {
       "id": "i2",
-      "show": "The same case. You want the paragraph and the ending.",
+      "show": "Ada deleted a paragraph at 3:00. Ben wrote a new ending from 3:10 to 3:40. You want both, the paragraph and the ending.",
       "a": "copy the paragraph from the old version",
       "no": {
        "restore the old version first, then the newest one": "old-version-saves-all",

@@ -1,0 +1,562 @@
+{
+ "topic": "direct-and-inverse-variation",
+ "learner": "self",
+ "understand": {
+  "direct": "y = kx: y / x is always the same number k",
+  "inverse": "y = k / x: x · y is always the same number k; x is never 0",
+  "test": "work out y / x and x · y in every row; one of them must stay the same",
+  "not enough": "one goes up, the other goes down is not enough for inverse variation",
+  "double": "direct: twice x gives twice y; inverse: twice x gives half of y",
+  "graph": "direct: a straight line through (0, 0); inverse: a curve that never meets the axes"
+ },
+ "can": {
+  "direct": {
+   "claim": "produce",
+   "does": "finds a missing value in direct variation"
+  },
+  "inverse": {
+   "claim": "produce",
+   "does": "finds a missing value in inverse variation"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "tells direct, inverse and neither apart in tables, stories and graphs"
+  },
+  "both": {
+   "claim": "explain",
+   "does": "builds one direct and one inverse variation from the same coins and tells them apart by ratio and product"
+  }
+ },
+ "errors": {
+  "goes-by-up-and-down": {
+   "looks": "decides by up and down only",
+   "suggests": "many rules go down, and only one of them is inverse",
+   "next": "work out x · y in two rows"
+  },
+  "misses-the-start-amount": {
+   "looks": "overlooks a fixed amount at the start",
+   "suggests": "then y / x is not the same everywhere",
+   "next": "ask what y is when x is 0"
+  },
+  "thinks-one-of-them-must-fit": {
+   "looks": "thinks that one of the two must fit",
+   "suggests": "most rules are neither",
+   "next": "test the ratio and the product, both"
+  },
+  "halves-and-doubles-the-wrong-way": {
+   "looks": "changes y in the wrong direction",
+   "suggests": "direct goes along, inverse goes against",
+   "next": "try it with small numbers"
+  },
+  "subtracts-the-change": {
+   "looks": "takes an amount away",
+   "suggests": "the change is by a factor, not by an amount",
+   "next": "test it with two pairs"
+  },
+  "checks-one-row-only": {
+   "looks": "looks at one row only",
+   "suggests": "one row fits many rules",
+   "next": "work out the next row too"
+  },
+  "goes-on-by-subtracting": {
+   "looks": "goes on with a step",
+   "suggests": "x does not go up in equal steps, and y does not go down in equal steps",
+   "next": "multiply x by y in the first two rows"
+  },
+  "forgets-that-zero-is-left-out": {
+   "looks": "takes x = 0 for inverse variation",
+   "suggests": "k / 0 has no value",
+   "next": "try to work it out"
+  },
+  "claims-too-much": {
+   "looks": "says always, or never, where it is only sometimes",
+   "suggests": "some examples fit, others do not",
+   "next": "look for one case that breaks it"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "multiply-along",
+   "can": "direct",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "direct"
+    ]
+   },
+   "typing": "type the number; a fraction or an exact decimal is fine"
+  },
+  {
+   "id": "keep-the-product",
+   "can": "inverse",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "inverse"
+    ]
+   },
+   "typing": "type the number; a fraction or an exact decimal is fine"
+  },
+  {
+   "id": "ratio-or-product",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "vary",
+    "items": [
+     {
+      "id": "i1",
+      "show": "x: 2, 4, 5\ny: 6, 12, 15",
+      "a": "direct, y = 3x",
+      "no": {
+       "inverse, x · y = 12": "does-not-test-the-claim",
+       "neither of the two": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "x: 2, 3, 6\ny: 12, 8, 4",
+      "a": "inverse, x · y = 24",
+      "no": {
+       "direct, y = 6x": "mixes-up-direct-and-inverse",
+       "neither of the two": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "x: 1, 2, 3\ny: 10, 8, 6",
+      "a": "neither of the two",
+      "no": {
+       "inverse, because y goes down": "goes-by-up-and-down",
+       "direct, because the steps are even": "misses-the-start-amount"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "x: 1, 2, 3\ny: −2, −4, −6",
+      "a": "direct, y = −2x",
+      "no": {
+       "inverse, because y goes down": "goes-by-up-and-down",
+       "neither, because of the minus": "claims-too-much"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "y varies directly with x. y is 12 when x is 4.",
+      "a": "21",
+      "no": {
+       "15": "adds-instead-of-scaling",
+       "48/7": "mixes-up-direct-and-inverse"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "y varies inversely with x. y is 12 when x is 4.",
+      "a": "8",
+      "no": {
+       "18": "mixes-up-direct-and-inverse",
+       "14": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "300 km to go. x is the speed in km an hour, y the time in hours.",
+      "a": "x · y = 300",
+      "no": {
+       "y = 300x": "mixes-up-direct-and-inverse",
+       "x + y = 300": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Apples cost 2 dollars a pound.",
+      "a": "It is three times as high.",
+      "no": {
+       "It is a third of it.": "halves-and-doubles-the-wrong-way",
+       "It goes up by 3 dollars.": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Four friends need 6 hours to paint a fence, all at the same speed.",
+      "a": "3 hours",
+      "no": {
+       "12 hours": "halves-and-doubles-the-wrong-way",
+       "2 hours": "subtracts-the-change"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A taxi costs 4 dollars plus 2 dollars a mile.",
+      "a": "No, at 0 miles it is not 0.",
+      "no": {
+       "Yes, it grows evenly.": "misses-the-start-amount",
+       "No, it is inverse variation.": "thinks-one-of-them-must-fit"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "y = 5x and y = 5x + 1",
+      "a": "only y = 5x + 1",
+      "no": {
+       "only y = 5x": "may-be-guessing",
+       "neither, both are direct": "misses-the-start-amount"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "y = −4x",
+      "a": "direct variation with k = −4",
+      "no": {
+       "inverse variation with k = −4": "goes-by-up-and-down",
+       "inverse variation with k = 4": "goes-by-up-and-down"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A graph is a straight line through (0, 3) and (2, 7).",
+      "a": "No, it misses (0, 0).",
+      "no": {
+       "Yes, the line is straight.": "misses-the-start-amount",
+       "No, lines are inverse variation.": "mixes-up-direct-and-inverse"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "x · y = 20, and x is not negative",
+      "a": "y gets very large; 0 has no y.",
+      "no": {
+       "y gets close to 0.": "halves-and-doubles-the-wrong-way",
+       "y gets close to 20.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "y = 18 / x",
+      "a": "It is half of what it was.",
+      "no": {
+       "It is doubled.": "halves-and-doubles-the-wrong-way",
+       "It gets 2 smaller.": "subtracts-the-change"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A spring stretches 3 cm for a load of 2 newtons, and stretch varies directly with load.",
+      "a": "7.5 cm",
+      "no": {
+       "6 cm": "adds-instead-of-scaling",
+       "1.2 cm": "mixes-up-direct-and-inverse"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Rectangles with the area 36 cm²",
+      "a": "by inverse variation, l · w = 36",
+      "no": {
+       "by direct variation, l = 36w": "mixes-up-direct-and-inverse",
+       "by neither, l + w = 36": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Rectangles with the perimeter 20 cm",
+      "a": "No, the product changes.",
+      "no": {
+       "Yes, one goes up and one goes down.": "goes-by-up-and-down",
+       "No, it is direct variation.": "thinks-one-of-them-must-fit"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "y varies directly with x. The point (6, 4) is on the graph.",
+      "a": "2/3",
+      "no": {
+       "3/2": "divides-the-wrong-way-around",
+       "24": "mixes-up-direct-and-inverse"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "y varies inversely with x. The point (6, 4) is on the graph.",
+      "a": "(3, 8)",
+      "no": {
+       "(3, 2)": "mixes-up-direct-and-inverse",
+       "(12, 8)": "mixes-up-direct-and-inverse"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1: y varies inversely with x; (5, 8) fits\nLine 2: k = 8 / 5\nLine 3: y = (8/5) / x",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: y varies directly with x; (4, 10) fits\nLine 2: k = 10 / 4 = 2.5\nLine 3: for x = 6: 2.5 · 6 = 15",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: y varies directly with x; (3, 6) fits\nLine 2: k = 2\nLine 3: for x = 5: 6 + 2 = 8",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "x: 1, 2, 4\ny: 1, 4, 16",
+      "a": "It is neither direct nor inverse.",
+      "no": {
+       "It is direct, both numbers grow.": "goes-by-up-and-down",
+       "It is direct, the first ratio is 1.": "checks-one-row-only"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "x: 2, 5, 10\ny: 10, 4, ?",
+      "a": "2",
+      "no": {
+       "−2": "goes-on-by-subtracting",
+       "20": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A tank fills in 12 minutes with 2 equal pipes.",
+      "a": "6",
+      "no": {
+       "4": "may-be-guessing",
+       "2/3": "mixes-up-direct-and-inverse"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "xy = k with k = 0?",
+      "a": "Then y = 0 / x is always 0.",
+      "no": {
+       "Then y would be too large.": "may-be-guessing",
+       "Then x and y would be equal.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A wheel turns 5 times for each 9 meters. Direct variation.",
+      "a": "25",
+      "no": {
+       "41": "adds-instead-of-scaling",
+       "81": "divides-the-wrong-way-around"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "y = kx and y = k / x, both with k = 6",
+      "a": "x = 1 and x = −1",
+      "no": {
+       "x = 6 only": "may-be-guessing",
+       "x = 0 only": "forgets-that-zero-is-left-out"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "8 slices of pizza are shared equally.",
+      "a": "y = 8 / x",
+      "no": {
+       "y = 8x": "mixes-up-direct-and-inverse",
+       "y = 8 − x": "subtracts-the-change"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "rows-and-towers",
+   "can": "both",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "24",
+      "r": "2",
+      "p": "1 and 24, 2 and 12, 3 and 8, 4 and 6, 6 and 4",
+      "k": "3",
+      "q": "1, 2, 4, 6",
+      "v": "3, 6, 12, 18"
+     },
+     {
+      "n": "12",
+      "r": "3",
+      "p": "1 and 12, 2 and 6, 3 and 4, 4 and 3, 6 and 2",
+      "k": "4",
+      "q": "1, 2, 3, 5",
+      "v": "4, 8, 12, 20"
+     },
+     {
+      "n": "18",
+      "r": "2",
+      "p": "1 and 18, 2 and 9, 3 and 6, 6 and 3, 9 and 2",
+      "k": "5",
+      "q": "1, 2, 3, 4",
+      "v": "5, 10, 15, 20"
+     },
+     {
+      "n": "20",
+      "r": "4",
+      "p": "1 and 20, 2 and 10, 4 and 5, 5 and 4, 10 and 2",
+      "k": "2",
+      "q": "1, 3, 5, 8",
+      "v": "2, 6, 10, 16"
+     }
+    ]
+   },
+   "materials": "24 equal coins, buttons or beans, squared paper, a pencil",
+   "setup": "first use exactly {n} coins; lay them in {r} equal rows, then in other numbers of equal rows",
+   "ask": "write a table: x rows, y coins in each row; find at least five pairs ({p}) | work out x · y and y / x in every line; which one stays the same? | now the second table: towers of {k} coins each; x towers need y coins; x = {q} ({v}) | again x · y and y / x: which one stays now? | draw both tables as points in one picture; which points lie on a line through (0, 0)? | a friend says: “inverse means that one goes up and the other goes down”; show with y = 10 − x that this is not enough | write both rules with your own numbers",
+   "watch": [
+    {
+     "see": "a pair such as 7 rows does not come out even",
+     "means": "whole coins do not allow it, but the rule does",
+     "next": "give each row a part of a coin on paper: y = {n} / 7"
+    },
+    {
+     "see": "the points of the first table are joined with a ruler",
+     "means": "the curve bends; between two points it is not straight",
+     "next": "mark the point for x = 1.5 as well"
+    },
+    {
+     "see": "both tables seem to keep the ratio",
+     "means": "one of them was worked out as a product",
+     "next": "write y / x as a fraction in each line"
+    },
+    {
+     "see": "for y = 10 − x you find the products 9, 16, 21",
+     "means": "that is right: the product changes, so it is not inverse",
+     "next": "write down what does stay: x + y"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "fresh tables to sort into direct, inverse or neither": "no generator; the statement game has seven",
+  "joint variation and squares": "not on the page"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/8-9-use-direct-and-inverse-variation"
+ ],
+ "lines": {
+  "vary.i1": "What kind of rule is it? Tap one. Then tap the check mark.",
+  "vary.i1.why": "6/2, 12/4 and 15/5 are all 3.",
+  "vary.i2": "What kind of rule is it? Tap one. Then tap the check mark.",
+  "vary.i2.why": "2 · 12, 3 · 8 and 6 · 4 are all 24.",
+  "vary.i3": "What kind of rule is it? Tap one. Then tap the check mark.",
+  "vary.i3.why": "The products are 10, 16, 18 and the ratios 10, 4, 2. Nothing stays.",
+  "vary.i4": "What kind of rule is it? Tap one. Then tap the check mark.",
+  "vary.i4.why": "y / x is −2 in every row. k may be negative.",
+  "vary.i5": "What is y when x is 7? Tap one. Then tap the check mark.",
+  "vary.i5.why": "k = 12 / 4 = 3, and 3 · 7 = 21.",
+  "vary.i6": "What is y when x is 6? Tap one. Then tap the check mark.",
+  "vary.i6.why": "k = 4 · 12 = 48, and 48 / 6 = 8.",
+  "vary.i7": "Which rule ties them? Tap one. Then tap the check mark.",
+  "vary.i7.why": "Speed times time is the distance, and that is fixed at 300 km.",
+  "vary.i8": "You buy three times as much. What happens to the price? Tap one. Then tap the check mark.",
+  "vary.i8.why": "Direct variation: x times 3 makes y times 3.",
+  "vary.i9": "How long would eight need? Tap one. Then tap the check mark.",
+  "vary.i9.why": "4 · 6 = 24 hours of work, shared by 8.",
+  "vary.i10": "Is the price in direct variation with the miles? Tap one. Then tap the check mark.",
+  "vary.i10.why": "1 mile costs 6, 2 miles cost 8. That is not double.",
+  "vary.i11": "Which of them is not direct variation? Tap one. Then tap the check mark.",
+  "vary.i11.why": "The second one gives 1 at x = 0. Its ratio y / x is not fixed.",
+  "vary.i12": "x grows and y falls. What is it? Tap one. Then tap the check mark.",
+  "vary.i12.why": "y / x is always −4. Inverse would be y = −4 / x.",
+  "vary.i13": "Is it direct variation? Tap one. Then tap the check mark.",
+  "vary.i13.why": "Direct variation gives y = 0 at x = 0.",
+  "vary.i14": "What happens near x = 0? Tap one. Then tap the check mark.",
+  "vary.i14.why": "x = 0.1 gives 200. But 0 · y is never 20.",
+  "vary.i15": "x is doubled. What happens to y? Tap one. Then tap the check mark.",
+  "vary.i15.why": "For example 18/3 = 6 and 18/6 = 3.",
+  "vary.i16": "How far does it stretch for 5 newtons? Tap one. Then tap the check mark.",
+  "vary.i16.why": "3 / 2 = 1.5 cm for each newton. 1.5 · 5 = 7.5.",
+  "vary.i17": "How are length and width tied? Tap one. Then tap the check mark.",
+  "vary.i17.why": "Twice as long means half as wide, if the area stays.",
+  "vary.i18": "The longer, the narrower. Is that inverse variation? Tap one. Then tap the check mark.",
+  "vary.i18.why": "9 · 1 = 9, but 6 · 4 = 24. Only the sum l + w = 10 stays.",
+  "vary.i19": "What is k? Tap one. Then tap the check mark.",
+  "vary.i19.why": "k = y / x = 4 / 6.",
+  "vary.i20": "Which point is on it too? Tap one. Then tap the check mark.",
+  "vary.i20.why": "The product must be 24 again: 3 · 8.",
+  "vary.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "vary.i21.why": "For inverse variation k is the product: 40. So y = 40 / x.",
+  "vary.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "vary.i22.why": "k is y / x, and y = kx.",
+  "vary.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "vary.i23.why": "Multiply: 2 · 5 = 10. Two steps of x bring two steps of 2.",
+  "vary.i24": "Which statement is right? Tap one. Then tap the check mark.",
+  "vary.i24.why": "1/1 = 1, but 4/2 = 2. Here y is x · x.",
+  "vary.i25": "It is inverse variation. What is missing? Tap one. Then tap the check mark.",
+  "vary.i25.why": "The product is 20 each time: 10 · 2.",
+  "vary.i26": "How many such pipes fill it in 4 minutes? Tap one. Then tap the check mark.",
+  "vary.i26.why": "12 · 2 = 24, and 24 / 4 = 6. A third of the time needs three times the pipes.",
+  "vary.i27": "Why must k not be 0 in inverse variation? Tap one. Then tap the check mark.",
+  "vary.i27.why": "y would not change with x at all, and nothing would vary.",
+  "vary.i28": "How many turns for 45 meters? Tap one. Then tap the check mark.",
+  "vary.i28.why": "45 is 5 times 9, so 5 times 5 turns.",
+  "vary.i29": "At which x do both give the same y? Tap one. Then tap the check mark.",
+  "vary.i29.why": "6x = 6 / x means x · x = 1. At 0 the second one has no value.",
+  "vary.i30": "More people sit down. Which rule gives the slices for each? Tap one. Then tap the check mark.",
+  "vary.i30.why": "People times slices for each is 8. Two get 4 each, four get 2 each."
+ }
+}

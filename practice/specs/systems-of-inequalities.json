@@ -1,0 +1,553 @@
+{
+ "topic": "systems-of-inequalities",
+ "learner": "self",
+ "understand": {
+  "half": "one inequality with x and y fits all the points on one side of a line, a half-plane",
+  "line": "< and >: dashed line, its points do not count; ≤ and ≥: solid line, they do",
+  "both": "a system fits the points where all shadings overlap",
+  "test": "test a point that is not on the line, such as (0, 0)",
+  "empty": "the overlap may be empty",
+  "story": "in a story x and y are often whole numbers and not negative"
+ },
+ "can": {
+  "side": {
+   "claim": "produce",
+   "does": "picks the graph with the right side and the right line"
+  },
+  "point": {
+   "claim": "produce",
+   "does": "finds the point that makes both true"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "tests points, reads limits from stories, decides about borders and empty regions, finds slips"
+  },
+  "plan": {
+   "claim": "explain",
+   "does": "draws two limits from a story, finds the overlap and lists whole solutions"
+  }
+ },
+ "errors": {
+  "takes-any-shaded-point": {
+   "looks": "takes a point that fits only one of them",
+   "suggests": "a system wants all of them at once",
+   "next": "test the point in each line"
+  },
+  "tests-on-the-line": {
+   "looks": "takes a test point that lies on the line",
+   "suggests": "it shows neither side",
+   "next": "take a point beside the line"
+  },
+  "goes-by-the-sign-only": {
+   "looks": "goes by the sign without solving for y",
+   "suggests": "−y turns the sign",
+   "next": "test (0, 0)"
+  },
+  "thinks-of-corners-only": {
+   "looks": "thinks that only the corner counts",
+   "suggests": "the whole overlap fits",
+   "next": "test a point in the middle of it"
+  },
+  "thinks-there-is-always-one": {
+   "looks": "expects a solution where there is none",
+   "suggests": "the two sides do not meet",
+   "next": "try to name one point that fits both"
+  },
+  "reads-the-limit-the-wrong-way": {
+   "looks": "turns “at most” and “at least” around",
+   "suggests": "at most 40 means 40 or less",
+   "next": "name one amount that is allowed"
+  },
+  "counts-money-as-things": {
+   "looks": "adds things and compares with dollars",
+   "suggests": "x tickets cost 5x dollars",
+   "next": "write the unit under each term"
+  },
+  "mixes-up-the-two-axes-here": {
+   "looks": "draws a level line for x = 3",
+   "suggests": "x = 3 fixes the place across, y is free",
+   "next": "mark (3, 0), (3, 1) and (3, 2)"
+  },
+  "thinks-of-an-equation-system": {
+   "looks": "looks for the crossing point",
+   "suggests": "the crossing makes both sides equal; here one side may be larger",
+   "next": "test a point away from the lines"
+  },
+  "claims-too-much": {
+   "looks": "says always, or never, where it is only sometimes",
+   "suggests": "some examples fit, others do not",
+   "next": "look for one case that breaks it"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-side-is-shaded",
+   "can": "side",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "graphPick",
+   "items": 8,
+   "params": {
+    "forms": [
+     "region"
+    ]
+   }
+  },
+  {
+   "id": "a-point-for-both",
+   "can": "point",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "region",
+   "items": 8,
+   "params": {
+    "forms": [
+     "two"
+    ]
+   }
+  },
+  {
+   "id": "inside-all-the-limits",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "sysi",
+    "items": [
+     {
+      "id": "i1",
+      "show": "y > x\ny < 4",
+      "a": "yes, it fits both",
+      "no": {
+       "no, it fits only y < 4": "does-not-test-the-claim",
+       "no, it lies on one of the lines": "counts-a-point-on-the-border"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "y > x\ny < 4",
+      "a": "no, y > x fails",
+      "no": {
+       "yes, since 2 is less than 4": "takes-any-shaded-point",
+       "no, y < 4 fails": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "2x + y < 5",
+      "a": "dashed, along 2x + y = 5",
+      "no": {
+       "solid, along 2x + y = 5": "mixes-up-solid-and-dashed",
+       "dashed, along y = 5": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "y ≥ −x + 2",
+      "a": "yes, it is on the solid line",
+      "no": {
+       "no, points on a line never count": "mixes-up-solid-and-dashed",
+       "no, 0 is less than 2": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "y > 2x",
+      "a": "(0, 0)",
+      "no": {
+       "(1, 0)": "tests-on-the-line",
+       "(0, 3)": "tests-on-the-line"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "x + y ≤ 6\nYou test (0, 0): 0 ≤ 6.",
+      "a": "the side with (0, 0)",
+      "no": {
+       "the other side": "shades-the-wrong-side",
+       "both sides of the line": "claims-too-much"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "x − y < 3",
+      "a": "y > x − 3",
+      "no": {
+       "y < x − 3": "forgets-to-turn-the-sign",
+       "y > 3 − x": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "−y ≥ 2x − 1",
+      "a": "below, y ≤ −2x + 1",
+      "no": {
+       "above, the sign is ≥": "goes-by-the-sign-only",
+       "above, y ≥ −2x + 1": "forgets-to-turn-the-sign"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "y > 5\ny < 2",
+      "a": "nothing",
+      "no": {
+       "the strip from 2 to 5": "thinks-there-is-always-one",
+       "the whole plane": "mixes-up-and-with-or"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "y > x + 3\ny < x − 1",
+      "a": "There are none.",
+      "no": {
+       "the strip between the lines": "thinks-there-is-always-one",
+       "both outer parts": "takes-any-shaded-point"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "y < x + 3\ny > x − 1",
+      "a": "the strip between the lines",
+      "no": {
+       "no points at all": "does-not-test-the-claim",
+       "both parts outside the lines": "shades-the-wrong-side"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Tickets cost 5 dollars (x) and 8 dollars (y). You may spend at most 40 dollars.",
+      "a": "5x + 8y ≤ 40",
+      "no": {
+       "5x + 8y ≥ 40": "reads-the-limit-the-wrong-way",
+       "x + y ≤ 40": "counts-money-as-things"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "5x + 8y ≤ 40\nx + y ≥ 6\nx and y count tickets.",
+      "a": "6 of the first, 1 of the second",
+      "no": {
+       "4 of the first, 4 of the second": "takes-any-shaded-point",
+       "4 of the first, 1 of the second": "takes-any-shaded-point"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "x ≥ 0 and y ≥ 0",
+      "a": "the upper right quarter with its edges",
+      "no": {
+       "the whole upper half of the plane with its edge": "takes-any-shaded-point",
+       "only the point (0, 0)": "thinks-of-corners-only"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "x ≥ 0, y ≥ 0, x + y ≤ 4",
+      "a": "a triangle",
+      "no": {
+       "a strip": "may-be-guessing",
+       "a square": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "x ≥ 0, y ≥ 0, x + y ≤ 4, whole numbers only",
+      "a": "15",
+      "no": {
+       "3": "thinks-of-corners-only",
+       "16": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Ida shades every point that fits y > x or y < 4.",
+      "a": "She used “or” for “and”.",
+      "no": {
+       "She should shade the two lines only.": "thinks-of-corners-only",
+       "She began with the wrong line.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "x ≤ 3",
+      "a": "upright and solid, at x = 3",
+      "no": {
+       "level and solid, at y = 3": "mixes-up-the-two-axes-here",
+       "upright and dashed, at x = 3": "mixes-up-solid-and-dashed"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The lines of a system cross at (2, 5). Both are dashed.",
+      "a": "no, it is on both borders",
+      "no": {
+       "yes, it is the solution": "thinks-of-an-equation-system",
+       "yes, dashed lines count": "mixes-up-solid-and-dashed"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "y ≤ 2x + 1 and y ≥ 2x + 1",
+      "a": "all points on the line",
+      "no": {
+       "no point at all": "does-not-test-the-claim",
+       "the whole plane": "mixes-up-and-with-or"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1: 3x + y > 6\nLine 2: y > −3x + 6\nLine 3: test (0, 0): 0 > 6 is false\nLine 4: shade the side with (0, 0)",
+      "a": "in line 4",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: 2x − y ≤ 4\nLine 2: −y ≤ −2x + 4\nLine 3: y ≤ 2x − 4",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: x + 2y < 8\nLine 2: 2y < −x + 8\nLine 3: y < −(1/2)x + 4",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A study plan: at most 10 hours a week in all, at least 4 of them on math. x hours of math, y hours of the rest.",
+      "a": "x + y ≤ 10, x ≥ 4",
+      "no": {
+       "x + y ≥ 10, x ≤ 4": "reads-the-limit-the-wrong-way",
+       "x + y ≤ 10, y ≥ 4": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "x + y ≤ 10\nx ≥ 4\ny ≥ 0",
+      "a": "6",
+      "no": {
+       "10": "takes-any-shaded-point",
+       "4": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A point lies in the overlap of two shadings.",
+      "a": "It fits both statements.",
+      "no": {
+       "It makes both sides equal.": "thinks-of-an-equation-system",
+       "It has whole numbers in it.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "y > x and y < 4\nThe point is (0, 3).",
+      "a": "No, 3 > 0 is true as well.",
+      "no": {
+       "Yes, 0 is less than 3.": "swaps-x-and-y",
+       "Yes, it lies on the line.": "counts-a-point-on-the-border"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You add a third inequality to a system.",
+      "a": "It shrinks or stays the same.",
+      "no": {
+       "It grows or stays the same.": "mixes-up-and-with-or",
+       "It always gets smaller.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "y ≥ x − 2 and y ≤ 3 and x ≥ 0",
+      "a": "(5, 3)",
+      "no": {
+       "(3, 5)": "swaps-x-and-y",
+       "(0, 0)": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A van takes at most 6 crates, x large and y small, and at least 1 large one.",
+      "a": "(2.5, 1)",
+      "no": {
+       "(2, 4)": "does-not-test-the-claim",
+       "(6, 0)": "does-not-test-the-claim"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-pencils-one-corner",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "tarts cost 2 dollars and cakes 5; you spend at most 20 dollars and buy at least 4 things",
+      "i": "2x + 5y ≤ 20 and x + y ≥ 4",
+      "w": "such as (5, 1), (4, 2), (10, 0)",
+      "c": "(0, 4)"
+     },
+     {
+      "s": "a shelf has room for at most 8 boxes, and there must be at least twice as many blue ones (y) as red ones (x)",
+      "i": "x + y ≤ 8 and y ≥ 2x",
+      "w": "such as (1, 4), (2, 5), (0, 3)",
+      "c": "(8/3, 16/3), so no whole point"
+     },
+     {
+      "s": "a class sells pens for 1 dollar and mugs for 4; it wants at least 24 dollars and has at most 12 things",
+      "i": "x + 4y ≥ 24 and x + y ≤ 12",
+      "w": "such as (4, 6), (0, 7), (8, 4)",
+      "c": "(8, 4)"
+     },
+     {
+      "s": "a playlist has short songs of 2 minutes and long ones of 5; it lasts at most 30 minutes and has at least 9 songs",
+      "i": "2x + 5y ≤ 30 and x + y ≥ 9",
+      "w": "such as (8, 2), (10, 1), (7, 3)",
+      "c": "(5, 4)"
+     }
+    ]
+   },
+   "materials": "squared paper, a ruler, two colored pencils",
+   "setup": "a story with two limits: {s}",
+   "ask": "write what x and y count, and one inequality for each limit ({i}) | draw both border lines; solid or dashed? | test a point beside each line, such as (0, 0), or (0, 3) if the line goes through (0, 0), and shade the right side in its own color | the overlap: write three whole points in it and check each in the story, not in the formula ({w}) | choose a point with only one color: which limit does it break? | where do the two borders cross? ({c}) is that point allowed? | write two sentences: why are points with x below 0 left out, although the inequalities let them in?",
+   "watch": [
+    {
+     "see": "the shading lies on the wrong side",
+     "means": "the sign was read off without a test",
+     "next": "put a point beside the line in once more"
+    },
+    {
+     "see": "points with a part of a thing are listed",
+     "means": "the inequality lets them in, the story does not",
+     "next": "mark whole points only"
+    },
+    {
+     "see": "the crossing point was left out",
+     "means": "both borders are solid, so it counts",
+     "next": "put it into both lines"
+    },
+    {
+     "see": "only one color is on the page",
+     "means": "the second limit is still missing",
+     "next": "read the story again and underline two limits"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "drawing the shading on the screen": "no generator for drawing; the card does it",
+  "the best point of a region": "linear programming, a later page",
+  "three or more limits, fresh each time": "the statement game has five"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/5-6-graphing-systems-of-linear-inequalities"
+ ],
+ "lines": {
+  "sysi.i1": "Is (1, 3) a solution? Tap one. Then tap the check mark.",
+  "sysi.i1.why": "3 > 1 and 3 < 4.",
+  "sysi.i2": "Is (5, 2) a solution? Tap one. Then tap the check mark.",
+  "sysi.i2.why": "2 > 5 is false. One failure is enough.",
+  "sysi.i3": "How is its border drawn? Tap one. Then tap the check mark.",
+  "sysi.i3.why": "< keeps the points of the line out.",
+  "sysi.i4": "Does the point (2, 0) belong to it? Tap one. Then tap the check mark.",
+  "sysi.i4.why": "0 ≥ −2 + 2 says 0 ≥ 0. That is true.",
+  "sysi.i5": "Which point can you not use as a test point? Tap one. Then tap the check mark.",
+  "sysi.i5.why": "(0, 0) lies on the line y = 2x. It tells nothing about the sides.",
+  "sysi.i6": "Which side do you shade? Tap one. Then tap the check mark.",
+  "sysi.i6.why": "The test came out true, so that side fits.",
+  "sysi.i7": "You solve it for y. What comes out? Tap one. Then tap the check mark.",
+  "sysi.i7.why": "−y < 3 − x. Times −1 turns the sign.",
+  "sysi.i8": "Below or above the line? Tap one. Then tap the check mark.",
+  "sysi.i8.why": "Dividing by −1 turns the sign. Test (0, 0): 0 ≥ −1 fits.",
+  "sysi.i9": "What do the two shadings have in common? Tap one. Then tap the check mark.",
+  "sysi.i9.why": "No height is above 5 and below 2.",
+  "sysi.i10": "What are the solutions? Tap one. Then tap the check mark.",
+  "sysi.i10.why": "The lines are parallel. Above the upper one is never below the lower one.",
+  "sysi.i11": "What are the solutions? Tap one. Then tap the check mark.",
+  "sysi.i11.why": "Test (0, 0): 0 < 3 and 0 > −1.",
+  "sysi.i12": "Which line fits? Tap one. Then tap the check mark.",
+  "sysi.i12.why": "Each term is an amount in dollars, and 40 is allowed.",
+  "sysi.i13": "Which choice is allowed? Tap one. Then tap the check mark.",
+  "sysi.i13.why": "30 + 8 = 38 dollars and 7 tickets. Four of each cost 52 dollars, and 4 and 1 are only 5 tickets.",
+  "sysi.i14": "Which part of the plane is it? Tap one. Then tap the check mark.",
+  "sysi.i14.why": "Right of the y-axis and above the x-axis, axes included.",
+  "sysi.i15": "Which shape is it? Tap one. Then tap the check mark.",
+  "sysi.i15.why": "Its corners are (0, 0), (4, 0) and (0, 4).",
+  "sysi.i16": "How many points fit? Tap one. Then tap the check mark.",
+  "sysi.i16.why": "On y = 0 there are 5, then 4, 3, 2 and 1.",
+  "sysi.i17": "What did she do wrong? Tap one. Then tap the check mark.",
+  "sysi.i17.why": "In a system all lines must be true. (5, 2) fits only one.",
+  "sysi.i18": "How does its border look in the plane? Tap one. Then tap the check mark.",
+  "sysi.i18.why": "All points with x = 3 lie above each other.",
+  "sysi.i19": "Is (2, 5) a solution? Tap one. Then tap the check mark.",
+  "sysi.i19.why": "With equations the crossing is the answer. Here the border does not count.",
+  "sysi.i20": "Which points fit both? Tap one. Then tap the check mark.",
+  "sysi.i20.why": "Both together say y = 2x + 1.",
+  "sysi.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sysi.i21.why": "The test failed, so the other side fits.",
+  "sysi.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sysi.i22.why": "Times −1 turns the sign: y ≥ 2x − 4. Test (0, 0) in both.",
+  "sysi.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sysi.i23.why": "Taking x away and dividing by 2 turn nothing.",
+  "sysi.i24": "Which system fits? Tap one. Then tap the check mark.",
+  "sysi.i24.why": "At most is ≤, at least is ≥, and x is the math.",
+  "sysi.i25": "How large can y be at most? Tap one. Then tap the check mark.",
+  "sysi.i25.why": "With x = 4 there are 6 left. More x leaves less.",
+  "sysi.i26": "What can you be sure of? Tap one. Then tap the check mark.",
+  "sysi.i26.why": "Each shading holds the points that fit one statement.",
+  "sysi.i27": "Somebody says: (0, 3) fits y < 4, but not y > x. Is this right? Tap one. Then tap the check mark.",
+  "sysi.i27.why": "In (0, 3) x is 0 and y is 3. So it fits both.",
+  "sysi.i28": "What can happen to the overlap? Tap one. Then tap the check mark.",
+  "sysi.i28.why": "One more condition never lets new points in.",
+  "sysi.i29": "Which corner does the overlap have? Tap one. Then tap the check mark.",
+  "sysi.i29.why": "y = 3 meets y = x − 2 at x = 5. The point fits all three.",
+  "sysi.i30": "Which point means nothing in this story? Tap one. Then tap the check mark.",
+  "sysi.i30.why": "It lies in the shading, but there is no half crate."
+ }
+}

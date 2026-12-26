@@ -1,0 +1,583 @@
+{
+ "topic": "complex-numbers-intro",
+ "learner": "self",
+ "understand": {
+  "need": "no real number has the square −1",
+  "def": "i is a new number with i² = −1",
+  "form": "a + bi: a is the real part, b the imaginary part (the number in front of i)",
+  "all": "every real number is a complex number with b = 0",
+  "roots": "√−9 is written 3i; both 3i and −3i have the square −9",
+  "cycle": "i, −1, −i, 1, and again"
+ },
+ "can": {
+  "work": {
+   "claim": "produce",
+   "does": "works out powers of i"
+  },
+  "work2": {
+   "claim": "produce",
+   "does": "adds complex numbers"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "reads parts, roots, points and claims about i"
+  },
+  "show": {
+   "claim": "explain",
+   "does": "finds powers of i by turning an arrow and says why the pattern repeats"
+  }
+ },
+ "errors": {
+  "doubts-a-true-statement": {
+   "looks": "says no to a statement that holds",
+   "suggests": "one odd-looking case was taken for a failure",
+   "next": "test the statement with small numbers"
+  },
+  "gives-the-i-as-well": {
+   "looks": "names the part together with i",
+   "suggests": "the imaginary part is the number in front of i",
+   "next": "cover the letter i"
+  },
+  "goes-the-wrong-way-on-an-axis": {
+   "looks": "mixes left and right or up and down",
+   "suggests": "real part across, imaginary part up",
+   "next": "say each part with its direction"
+  },
+  "halves-under-the-root": {
+   "looks": "halves the number instead of taking the root",
+   "suggests": "the root of 8 is not a whole number",
+   "next": "square your answer"
+  },
+  "is-one-step-off-in-the-round": {
+   "looks": "stops one place too early or too late",
+   "suggests": "the round has four places",
+   "next": "divide the exponent by 4 and use the remainder"
+  },
+  "joins-the-two-parts": {
+   "looks": "adds real and imaginary part",
+   "suggests": "they are two kinds, like 3 and 5x",
+   "next": "put x for i and look"
+  },
+  "keeps-real-and-complex-apart": {
+   "looks": "thinks a real number is not complex",
+   "suggests": "b may be 0",
+   "next": "write 7 as 7 + 0i"
+  },
+  "leaves-out-the-i": {
+   "looks": "gives a real number",
+   "suggests": "real squares are never negative",
+   "next": "square your answer: do you get a negative number?"
+  },
+  "looks-for-i-on-the-number-line": {
+   "looks": "puts i between real numbers",
+   "suggests": "no real number has a negative square",
+   "next": "square the number that stands there"
+  },
+  "loses-the-sign-of-a-part": {
+   "looks": "leaves out the minus",
+   "suggests": "the sign belongs to the part",
+   "next": "write it as a plus: 4 + (−7)i"
+  },
+  "misses-the-real-slip": {
+   "looks": "names a step that is right",
+   "suggests": "the end was judged, not each line",
+   "next": "compare each line with the line above it"
+  },
+  "mixes-up-two-terms": {
+   "looks": "takes one term for its neighbor",
+   "suggests": "the two terms often stand side by side",
+   "next": "say in your own words what each term means"
+  },
+  "multiplies-instead-of-raising": {
+   "looks": "multiplies i by the exponent",
+   "suggests": "a power is i times i times i",
+   "next": "write the factors out"
+  },
+  "puts-the-minus-in-front": {
+   "looks": "pulls the minus out of the root",
+   "suggests": "a negative number times itself is positive",
+   "next": "square your answer"
+  },
+  "says-none-too-soon": {
+   "looks": "says there is no answer although there is one",
+   "suggests": "something unusual was taken for impossible",
+   "next": "put a few numbers in and look"
+  },
+  "swaps-real-and-imaginary-part": {
+   "looks": "takes one part for the other",
+   "suggests": "the part without i is the real one",
+   "next": "write it as a + bi with a 0 where a part is missing"
+  },
+  "takes-any-minus-for-an-i": {
+   "looks": "writes i because there is a minus somewhere",
+   "suggests": "i is needed only for a minus under the root",
+   "next": "what stands under the root?"
+  },
+  "takes-i-for-an-unknown": {
+   "looks": "treats i as a letter to solve for",
+   "suggests": "i is a fixed number",
+   "next": "compare it with π"
+  },
+  "takes-i-squared-as-one-here": {
+   "looks": "makes the square of i positive",
+   "suggests": "i is defined by the square −1",
+   "next": "say the definition aloud"
+  },
+  "trusts-a-rule-that-fails": {
+   "looks": "takes a statement as true in every case",
+   "suggests": "it holds in some cases only",
+   "next": "look for one case where it fails"
+  }
+ },
+ "tasks": [
+  {
+   "id": "round-the-four-powers",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "complexNum",
+   "items": 8,
+   "params": {
+    "forms": [
+     "power"
+    ]
+   },
+   "about_facts": "typed answer: 1, -1, i or -i"
+  },
+  {
+   "id": "add-like-with-like",
+   "can": "work2",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "complexNum",
+   "items": 8,
+   "params": {
+    "forms": [
+     "add"
+    ]
+   },
+   "about_facts": "typed answer with i, the plain number first, for example 4-3i; no spaces needed"
+  },
+  {
+   "id": "what-i-can-do",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "imi",
+    "items": [
+     {
+      "id": "i1",
+      "show": "√−25",
+      "a": "5i",
+      "no": {
+       "−5": "puts-the-minus-in-front",
+       "25i": "forgets-the-root"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "√−49",
+      "a": "7i",
+      "no": {
+       "−7": "puts-the-minus-in-front",
+       "7": "leaves-out-the-i"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "−√16",
+      "a": "−4",
+      "no": {
+       "4i": "takes-any-minus-for-an-i",
+       "−4i": "takes-any-minus-for-an-i"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "√−8",
+      "a": "2√2 · i",
+      "no": {
+       "4i": "halves-under-the-root",
+       "8i": "forgets-the-root"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "4 − 7i",
+      "a": "−7",
+      "no": {
+       "7": "loses-the-sign-of-a-part",
+       "−7i": "gives-the-i-as-well"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "4 − 7i",
+      "a": "4",
+      "no": {
+       "−7": "swaps-real-and-imaginary-part",
+       "−3": "joins-the-two-parts"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "5i",
+      "a": "0",
+      "no": {
+       "5": "swaps-real-and-imaginary-part",
+       "1": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "−3",
+      "a": "0",
+      "no": {
+       "−3": "swaps-real-and-imaginary-part",
+       "1": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "i²",
+      "a": "−1",
+      "no": {
+       "1": "takes-i-squared-as-one-here",
+       "2i": "multiplies-instead-of-raising"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "i³",
+      "a": "−i",
+      "no": {
+       "3i": "multiplies-instead-of-raising",
+       "−1": "is-one-step-off-in-the-round"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "i⁴",
+      "a": "1",
+      "no": {
+       "−1": "is-one-step-off-in-the-round",
+       "4i": "multiplies-instead-of-raising"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "i¹⁰⁰",
+      "a": "1",
+      "no": {
+       "i": "is-one-step-off-in-the-round",
+       "100i": "multiplies-instead-of-raising"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "i⁶ · i",
+      "a": "−i",
+      "no": {
+       "i": "is-one-step-off-in-the-round",
+       "i⁶": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "x² = −9",
+      "a": "3i and −3i",
+      "no": {
+       "3 and −3": "leaves-out-the-i",
+       "only −3": "puts-the-minus-in-front"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "x² + 16 = 0",
+      "a": "4i and −4i",
+      "no": {
+       "4 and −4": "leaves-out-the-i",
+       "16i and −16i": "forgets-the-root"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "x² − 9 = 0",
+      "a": "3 and −3",
+      "no": {
+       "3i and −3i": "takes-any-minus-for-an-i",
+       "9 and −9": "forgets-the-root"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Lee: “i is like x. It stands for a number we still have to find.”",
+      "a": "No, i is one fixed number.",
+      "no": {
+       "Yes, it changes with the task.": "takes-i-for-an-unknown",
+       "Yes, it is usually 1.": "takes-i-squared-as-one-here"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Ada: “Real numbers and complex numbers have nothing in common.”",
+      "a": "No, every real number is complex.",
+      "no": {
+       "Yes, complex ones all hold an i.": "keeps-real-and-complex-apart",
+       "Yes, only 0 is in both.": "keeps-real-and-complex-apart"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Ben: “The square of a number is never negative.”",
+      "a": "for all real numbers",
+      "no": {
+       "for all complex numbers": "trusts-a-rule-that-fails",
+       "for no numbers at all": "doubts-a-true-statement"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "the number i",
+      "a": "nowhere on that line",
+      "no": {
+       "between 0 and 1": "looks-for-i-on-the-number-line",
+       "at −1": "looks-for-i-on-the-number-line"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A complex number is drawn as a point: the real part across, the imaginary part up.\n3 + 2i",
+      "a": "(3, 2)",
+      "no": {
+       "(2, 3)": "swaps-x-and-y",
+       "(3, 2i)": "gives-the-i-as-well"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A complex number is drawn as a point: the real part across, the imaginary part up.\nthe point (0, −4)",
+      "a": "−4i",
+      "no": {
+       "−4": "swaps-real-and-imaginary-part",
+       "4i": "loses-the-sign-of-a-part"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Points: 2 + i, −2 + i, 2 − i",
+      "a": "−2 + i",
+      "no": {
+       "2 + i": "goes-the-wrong-way-on-an-axis",
+       "2 − i": "goes-the-wrong-way-on-an-axis"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: √−4 · √−9\nLine 2: 2i · 3i\nLine 3: 6i² = 6",
+      "a": "Line 3: i² is −1.",
+      "no": {
+       "Line 2: it is −2 · −3.": "misses-the-real-slip",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: x² = −36\nLine 2: x = √−36\nLine 3: x = 6i",
+      "a": "the solution −6i",
+      "no": {
+       "the solution 6": "leaves-out-the-i",
+       "nothing, there is one": "finds-one-answer-only"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "3 + 5i",
+      "a": "No, they are of two kinds.",
+      "no": {
+       "Yes, to 8i.": "joins-the-two-parts",
+       "Yes, to 15i.": "joins-the-two-parts"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Which of these squares is a negative number?",
+      "a": "(4i)²",
+      "no": {
+       "(−4)²": "puts-the-minus-in-front",
+       "(0.4)²": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "x² + 2 = 0",
+      "a": "It has two complex solutions.",
+      "no": {
+       "It has two real solutions.": "leaves-out-the-i",
+       "It has no solution of any kind.": "says-none-too-soon"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "i⁰, i¹, i², i³, i⁴, …",
+      "a": "4",
+      "no": {
+       "2": "is-one-step-off-in-the-round",
+       "endlessly many": "multiplies-instead-of-raising"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "2 + 0i and 0 + 2i",
+      "a": "Only the first one is real.",
+      "no": {
+       "Both are real.": "swaps-real-and-imaginary-part",
+       "The two are equal.": "joins-the-two-parts"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "quarter-turns",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "1",
+      "v": "i, −1, −i, 1",
+      "w": "i⁹",
+      "a": "i",
+      "p": "(1, 0)"
+     },
+     {
+      "s": "2",
+      "v": "2i, −2, −2i, 2",
+      "w": "2 · i¹⁰",
+      "a": "−2",
+      "p": "(2, 0)"
+     },
+     {
+      "s": "3",
+      "v": "3i, −3, −3i, 3",
+      "w": "3 · i¹¹",
+      "a": "−3i",
+      "p": "(3, 0)"
+     },
+     {
+      "s": "4",
+      "v": "4i, −4, −4i, 4",
+      "w": "4 · i¹²",
+      "a": "4",
+      "p": "(4, 0)"
+     }
+    ]
+   },
+   "materials": "paper with squares, a strip of paper a little longer than 4 squares, a pencil",
+   "setup": "draw two axes that cross in the middle; write numbers across and i, 2i, 3i, 4i up, −i, −2i, −3i, −4i down; an arrow drawn on the strip goes from the middle to {p}",
+   "ask": "your arrow shows the number {s} | multiply {s} by i and mark the answer on the page | hold the strip at the middle and turn it to the new point: how far did it turn, and which way? | multiply by i again, three more times; mark each answer: {v} | after how many turns are you back? | use the turns to find {w}: {a} | write two sentences: why does multiplying by i twice turn {s} into its opposite?",
+   "watch": [
+    {
+     "see": "your arrow gets longer",
+     "means": "it was multiplied by a number that belongs to another place",
+     "next": "i changes the direction only; the length stays"
+    },
+    {
+     "see": "you turn to the right, like a clock",
+     "means": "the way around got mixed up",
+     "next": "{s} times i lies on the upward axis: turn toward it"
+    },
+    {
+     "see": "every turn is a quarter turn",
+     "means": "two quarter turns are a half turn: from {s} to its opposite, because i² = −1",
+     "next": "which power gives three quarter turns?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "multiplying and dividing with two parts": "the page operations-with-complex-numbers",
+  "that every equation can be solved": "the page fundamental-theorem-of-algebra"
+ },
+ "sources": [
+  "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-4-complex-numbers"
+ ],
+ "lines": {
+  "imi.i1": "Which one is equal to it? Tap one. Then tap the check mark.",
+  "imi.i1.why": "5i times 5i is 25 · i² = −25.",
+  "imi.i2": "Which one is equal to it? Tap one. Then tap the check mark.",
+  "imi.i2.why": "−7 times −7 is 49, not −49. The square of 7i is −49.",
+  "imi.i3": "Which one is equal to it? Tap one. Then tap the check mark.",
+  "imi.i3.why": "The minus stands outside the root. So it is the opposite of 4, and no i is needed.",
+  "imi.i4": "Which one is equal to it? Tap one. Then tap the check mark.",
+  "imi.i4.why": "−8 = 4 · 2 · (−1), and the roots are 2, √2 and i.",
+  "imi.i5": "What is the imaginary part? Tap one. Then tap the check mark.",
+  "imi.i5.why": "The imaginary part is the real number in front of i, with its sign.",
+  "imi.i6": "What is the real part? Tap one. Then tap the check mark.",
+  "imi.i6.why": "The real part is the number without i.",
+  "imi.i7": "What is the real part? Tap one. Then tap the check mark.",
+  "imi.i7.why": "5i is 0 + 5i.",
+  "imi.i8": "What is the imaginary part? Tap one. Then tap the check mark.",
+  "imi.i8.why": "−3 is −3 + 0i. Every real number is also a complex number.",
+  "imi.i9": "Which one is equal to it? Tap one. Then tap the check mark.",
+  "imi.i9.why": "That is how i is defined.",
+  "imi.i10": "Which one is equal to it? Tap one. Then tap the check mark.",
+  "imi.i10.why": "i³ = i² · i = −1 · i.",
+  "imi.i11": "Which one is equal to it? Tap one. Then tap the check mark.",
+  "imi.i11.why": "i⁴ = i² · i² = (−1)(−1).",
+  "imi.i12": "Which one is equal to it? Tap one. Then tap the check mark.",
+  "imi.i12.why": "100 is 25 times 4, so you make 25 full rounds.",
+  "imi.i13": "Which one is equal to it? Tap one. Then tap the check mark.",
+  "imi.i13.why": "i⁷ has the remainder 3 when 7 is divided by 4, so it is i³.",
+  "imi.i14": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "imi.i14.why": "(−3i)² = 9i² = −9 as well.",
+  "imi.i15": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "imi.i15.why": "x² = −16. The square of 4i is −16.",
+  "imi.i16": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "imi.i16.why": "x² = 9 has two real solutions. No i is needed.",
+  "imi.i17": "Is Lee right? Tap one. Then tap the check mark.",
+  "imi.i17.why": "i is always the same number, as π is. Its square is −1.",
+  "imi.i18": "Is Ada right? Tap one. Then tap the check mark.",
+  "imi.i18.why": "7 is 7 + 0i.",
+  "imi.i19": "For which numbers is this true? Tap one. Then tap the check mark.",
+  "imi.i19.why": "The square of i is −1, but i is not real.",
+  "imi.i20": "Where does it stand on the number line? Tap one. Then tap the check mark.",
+  "imi.i20.why": "The line holds the real numbers. i needs a second axis.",
+  "imi.i21": "Which point is it? Tap one. Then tap the check mark.",
+  "imi.i21.why": "Across 3, up 2.",
+  "imi.i22": "Which number is it? Tap one. Then tap the check mark.",
+  "imi.i22.why": "Nothing across, 4 down.",
+  "imi.i23": "Which one lies left of the middle and above it? Tap one. Then tap the check mark.",
+  "imi.i23.why": "A negative real part goes left. A positive imaginary part goes up.",
+  "imi.i24": "What went wrong? Tap one. Then tap the check mark.",
+  "imi.i24.why": "6i² = 6 · (−1) = −6.",
+  "imi.i25": "What is missing? Tap one. Then tap the check mark.",
+  "imi.i25.why": "(−6i)² = 36i² = −36 too.",
+  "imi.i26": "Can you join the two parts into one number? Tap one. Then tap the check mark.",
+  "imi.i26.why": "Real and imaginary parts stay apart, like terms with x and plain numbers.",
+  "imi.i27": "Choose one. Tap one. Then tap the check mark.",
+  "imi.i27.why": "(4i)² = 16 · (−1) = −16. The other two are above 0.",
+  "imi.i28": "What is right? Tap one. Then tap the check mark.",
+  "imi.i28.why": "They are √2 · i and −√2 · i. No real number fits.",
+  "imi.i29": "How many different values are in this list? Tap one. Then tap the check mark.",
+  "imi.i29.why": "1, i, −1, −i, and then it starts again.",
+  "imi.i30": "What is right? Tap one. Then tap the check mark.",
+  "imi.i30.why": "0 + 2i is 2i, and its square is −4."
+ }
+}

@@ -435,7 +435,7 @@
      },
      {
       "id": "q6",
-      "show": "The same study counts only burglaries without force.",
+      "show": "In a US study 57 percent came through an unlocked or open door or window. The study counts only burglaries without force.",
       "a": "No, those with force are not in it",
       "no": {
        "Yes, a study is a study": "counts-it-wrong",

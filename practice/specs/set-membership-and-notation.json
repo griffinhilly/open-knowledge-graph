@@ -1,0 +1,869 @@
+{
+ "topic": "set-membership-and-notation",
+ "learner": "self",
+ "understand": {
+  "member": "x ∈ A says that x is an element of A; x ⊆ A says that x is itself a set and all its elements are in A",
+  "nested": "a set can be an element: {1} ∈ {{1}, 2}, but {1} ⊆ {{1}, 2} is false, because 1 is not an element there",
+  "empty": "∅ = {} has no elements, {∅} has one element; ∅ ⊆ A always, ∅ ∈ A only if ∅ is listed",
+  "signs": "{3, 5} a set, (3, 5) an ordered pair or an open interval, [3, 5] a closed interval; the text must say which",
+  "convention": "ℕ starts at 0 in some books and at 1 in others"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "decides whether something is an element, a subset, both or neither"
+  },
+  "read": {
+   "claim": "transfer",
+   "does": "reads and writes set notation and finds what is wrong with it"
+  },
+  "pack": {
+   "claim": "explain",
+   "does": "models nested sets with envelopes and explains ∈ and ⊆ with them"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes the same set by a list and by a rule"
+  }
+ },
+ "errors": {
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "claims-too-much": {
+   "looks": "takes more from the facts than they hold",
+   "suggests": "a true special case may have been taken for a rule",
+   "next": "look for one case in which the facts hold and the claim fails"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "takes-a-subset-for-an-element": {
+   "looks": "calls a set an element although only its elements are listed",
+   "suggests": "its elements are inside, but the set itself is not listed",
+   "next": "read the list between the outer braces item by item"
+  },
+  "takes-an-element-for-a-subset": {
+   "looks": "calls something a subset because it is listed",
+   "suggests": "for a subset, each of its own elements has to be listed",
+   "next": "open the inner braces and look for what was in them"
+  },
+  "says-both-too-soon": {
+   "looks": "takes ∈ and ⊆ as two words for one thing",
+   "suggests": "they ask two different questions",
+   "next": "ask first “is it listed?”, then “are its elements listed?”"
+  },
+  "overlooks-a-hit": {
+   "looks": "finds neither although one of the two holds",
+   "suggests": "∅ and doubled braces are easily missed",
+   "next": "∅ is always a subset; for ∈ look at the items one by one"
+  },
+  "mixes-up-the-empty-set-and-its-box": {
+   "looks": "takes ∅, {∅} and {0} for the same",
+   "suggests": "an empty box inside a box is something",
+   "next": "count the elements"
+  },
+  "counts-inside-the-inner-braces": {
+   "looks": "counts or uses elements of an element",
+   "suggests": "only the items between the outer braces count",
+   "next": "mark the outer braces and count the items they hold"
+  },
+  "mixes-up-the-brackets": {
+   "looks": "reads braces, parentheses and square brackets as the same",
+   "suggests": "each kind means another object",
+   "next": "say the name: set, pair, interval"
+  },
+  "misreads-the-condition": {
+   "looks": "takes a wrong element in or leaves one out",
+   "suggests": "the part before the bar or a border was skipped",
+   "next": "test the border numbers, and read where x comes from"
+  }
+ },
+ "tasks": [
+  {
+   "id": "listed-or-contained",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "eos",
+    "groups": {
+     "e": "x ∈ A only",
+     "s": "x ⊆ A only",
+     "b": "both x ∈ A and x ⊆ A",
+     "n": "neither of the two"
+    },
+    "items": [
+     {
+      "t": "x = 1\nA = {1, 2, 3}",
+      "g": "e",
+      "w": "w1",
+      "e": {
+       "s": "takes-an-element-for-a-subset",
+       "b": "says-both-too-soon",
+       "n": "overlooks-a-hit"
+      }
+     },
+     {
+      "t": "x = {1}\nA = {{1}, 2}",
+      "g": "e",
+      "w": "w2",
+      "e": {
+       "s": "takes-an-element-for-a-subset",
+       "b": "says-both-too-soon",
+       "n": "overlooks-a-hit"
+      }
+     },
+     {
+      "t": "x = {2}\nA = {{1}, {2}, 3}",
+      "g": "e",
+      "w": "w3",
+      "e": {
+       "s": "takes-an-element-for-a-subset",
+       "b": "says-both-too-soon",
+       "n": "overlooks-a-hit"
+      }
+     },
+     {
+      "t": "x = {1, 2}\nA = {{1, 2}, 3}",
+      "g": "e",
+      "w": "w4",
+      "e": {
+       "s": "takes-an-element-for-a-subset",
+       "b": "says-both-too-soon",
+       "n": "overlooks-a-hit"
+      }
+     },
+     {
+      "t": "x = {a}\nA = {{a}, b, c}",
+      "g": "e",
+      "w": "w5",
+      "e": {
+       "s": "takes-an-element-for-a-subset",
+       "b": "says-both-too-soon",
+       "n": "overlooks-a-hit"
+      }
+     },
+     {
+      "t": "x = 4\nA = {4, {5}}",
+      "g": "e",
+      "w": "w6",
+      "e": {
+       "s": "takes-an-element-for-a-subset",
+       "b": "says-both-too-soon",
+       "n": "overlooks-a-hit"
+      }
+     },
+     {
+      "t": "x = {∅}\nA = {{∅}, 1}",
+      "g": "e",
+      "w": "w7",
+      "e": {
+       "s": "takes-an-element-for-a-subset",
+       "b": "says-both-too-soon",
+       "n": "overlooks-a-hit"
+      }
+     },
+     {
+      "t": "x = {3, 4}\nA = {3, {3, 4}, 5}",
+      "g": "e",
+      "w": "w8",
+      "e": {
+       "s": "takes-an-element-for-a-subset",
+       "b": "says-both-too-soon",
+       "n": "overlooks-a-hit"
+      }
+     },
+     {
+      "t": "x = {1}\nA = {1, 2, 3}",
+      "g": "s",
+      "w": "w9",
+      "e": {
+       "e": "takes-a-subset-for-an-element",
+       "b": "says-both-too-soon",
+       "n": "overlooks-a-hit"
+      }
+     },
+     {
+      "t": "x = {1, 2}\nA = {1, 2, {3}}",
+      "g": "s",
+      "w": "w10",
+      "e": {
+       "e": "takes-a-subset-for-an-element",
+       "b": "says-both-too-soon",
+       "n": "overlooks-a-hit"
+      }
+     },
+     {
+      "t": "x = ∅\nA = {1, 2}",
+      "g": "s",
+      "w": "w11",
+      "e": {
+       "e": "takes-a-subset-for-an-element",
+       "b": "says-both-too-soon",
+       "n": "overlooks-a-hit"
+      }
+     },
+     {
+      "t": "x = ∅\nA = {{1}, {2}}",
+      "g": "s",
+      "w": "w12",
+      "e": {
+       "e": "takes-a-subset-for-an-element",
+       "b": "says-both-too-soon",
+       "n": "overlooks-a-hit"
+      }
+     },
+     {
+      "t": "x = {{1}}\nA = {{1}, 2}",
+      "g": "s",
+      "w": "w13",
+      "e": {
+       "e": "takes-a-subset-for-an-element",
+       "b": "says-both-too-soon",
+       "n": "overlooks-a-hit"
+      }
+     },
+     {
+      "t": "x = {∅}\nA = {∅, 1}",
+      "g": "s",
+      "w": "w14",
+      "e": {
+       "e": "takes-a-subset-for-an-element",
+       "b": "says-both-too-soon",
+       "n": "overlooks-a-hit"
+      }
+     },
+     {
+      "t": "x = {a, b}\nA = {a, b, {c}}",
+      "g": "s",
+      "w": "w15",
+      "e": {
+       "e": "takes-a-subset-for-an-element",
+       "b": "says-both-too-soon",
+       "n": "overlooks-a-hit"
+      }
+     },
+     {
+      "t": "x = {2, {3}}\nA = {1, 2, {3}}",
+      "g": "s",
+      "w": "w16",
+      "e": {
+       "e": "takes-a-subset-for-an-element",
+       "b": "says-both-too-soon",
+       "n": "overlooks-a-hit"
+      }
+     },
+     {
+      "t": "x = ∅\nA = {0}",
+      "g": "s",
+      "w": "w17",
+      "e": {
+       "e": "takes-a-subset-for-an-element",
+       "b": "says-both-too-soon",
+       "n": "overlooks-a-hit"
+      }
+     },
+     {
+      "t": "x = {1}\nA = {1, {1}}",
+      "g": "b",
+      "w": "w18",
+      "e": {
+       "e": "takes-a-subset-for-an-element",
+       "s": "takes-an-element-for-a-subset",
+       "n": "overlooks-a-hit"
+      }
+     },
+     {
+      "t": "x = ∅\nA = {∅}",
+      "g": "b",
+      "w": "w19",
+      "e": {
+       "e": "takes-a-subset-for-an-element",
+       "s": "takes-an-element-for-a-subset",
+       "n": "overlooks-a-hit"
+      }
+     },
+     {
+      "t": "x = ∅\nA = {∅, {1}}",
+      "g": "b",
+      "w": "w20",
+      "e": {
+       "e": "takes-a-subset-for-an-element",
+       "s": "takes-an-element-for-a-subset",
+       "n": "overlooks-a-hit"
+      }
+     },
+     {
+      "t": "x = {2}\nA = {2, {2}, 3}",
+      "g": "b",
+      "w": "w21",
+      "e": {
+       "e": "takes-a-subset-for-an-element",
+       "s": "takes-an-element-for-a-subset",
+       "n": "overlooks-a-hit"
+      }
+     },
+     {
+      "t": "x = {∅}\nA = {∅, {∅}}",
+      "g": "b",
+      "w": "w22",
+      "e": {
+       "e": "takes-a-subset-for-an-element",
+       "s": "takes-an-element-for-a-subset",
+       "n": "overlooks-a-hit"
+      }
+     },
+     {
+      "t": "x = {a}\nA = {a, b, {a}}",
+      "g": "b",
+      "w": "w23",
+      "e": {
+       "e": "takes-a-subset-for-an-element",
+       "s": "takes-an-element-for-a-subset",
+       "n": "overlooks-a-hit"
+      }
+     },
+     {
+      "t": "x = {1, 2}\nA = {1, 2, {1, 2}}",
+      "g": "b",
+      "w": "w24",
+      "e": {
+       "e": "takes-a-subset-for-an-element",
+       "s": "takes-an-element-for-a-subset",
+       "n": "overlooks-a-hit"
+      }
+     },
+     {
+      "t": "x = ∅\nA = {∅, 0}",
+      "g": "b",
+      "w": "w25",
+      "e": {
+       "e": "takes-a-subset-for-an-element",
+       "s": "takes-an-element-for-a-subset",
+       "n": "overlooks-a-hit"
+      }
+     },
+     {
+      "t": "x = 3\nA = {1, 2, {3}}",
+      "g": "n",
+      "w": "w26",
+      "e": {
+       "e": "takes-a-subset-for-an-element",
+       "s": "takes-an-element-for-a-subset",
+       "b": "says-both-too-soon"
+      }
+     },
+     {
+      "t": "x = {3}\nA = {1, 2, {{3}}}",
+      "g": "n",
+      "w": "w27",
+      "e": {
+       "e": "takes-a-subset-for-an-element",
+       "s": "takes-an-element-for-a-subset",
+       "b": "says-both-too-soon"
+      }
+     },
+     {
+      "t": "x = {1, 2}\nA = {1, {2}}",
+      "g": "n",
+      "w": "w28",
+      "e": {
+       "e": "takes-a-subset-for-an-element",
+       "s": "takes-an-element-for-a-subset",
+       "b": "says-both-too-soon"
+      }
+     },
+     {
+      "t": "x = {0}\nA = {∅, 1}",
+      "g": "n",
+      "w": "w29",
+      "e": {
+       "e": "takes-a-subset-for-an-element",
+       "s": "takes-an-element-for-a-subset",
+       "b": "says-both-too-soon"
+      }
+     },
+     {
+      "t": "x = 1\nA = {{1}, {1, 2}}",
+      "g": "n",
+      "w": "w30",
+      "e": {
+       "e": "takes-a-subset-for-an-element",
+       "s": "takes-an-element-for-a-subset",
+       "b": "says-both-too-soon"
+      }
+     },
+     {
+      "t": "x = {{1}}\nA = {1, 2}",
+      "g": "n",
+      "w": "w31",
+      "e": {
+       "e": "takes-a-subset-for-an-element",
+       "s": "takes-an-element-for-a-subset",
+       "b": "says-both-too-soon"
+      }
+     },
+     {
+      "t": "x = {a, b}\nA = {{a}, {b}}",
+      "g": "n",
+      "w": "w32",
+      "e": {
+       "e": "takes-a-subset-for-an-element",
+       "s": "takes-an-element-for-a-subset",
+       "b": "says-both-too-soon"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-the-signs-say",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "smn",
+    "items": [
+     {
+      "id": "i1",
+      "show": "{1, {2, 3}}",
+      "a": "2",
+      "no": {
+       "3": "counts-inside-the-inner-braces",
+       "1": "counts-inside-the-inner-braces"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "{∅}",
+      "a": "1",
+      "no": {
+       "0": "mixes-up-the-empty-set-and-its-box",
+       "2": "counts-inside-the-inner-braces"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "{∅, {∅}, {∅, {∅}}}",
+      "a": "3",
+      "no": {
+       "0": "mixes-up-the-empty-set-and-its-box",
+       "6": "counts-inside-the-inner-braces"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "{1, {1}, {1, 1}, {{1}}}",
+      "a": "3",
+      "no": {
+       "4": "counts-inside-the-inner-braces",
+       "1": "mixes-up-the-empty-set-and-its-box"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Which sign fits: 3 ▢ {3, 5}",
+      "a": "∈",
+      "no": {
+       "⊆": "takes-an-element-for-a-subset",
+       "=": "says-both-too-soon"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“2 ⊆ {1, 2, 3}”",
+      "a": "write {2} for 2",
+      "no": {
+       "write (2) for 2": "mixes-up-the-brackets",
+       "leave it: it is true": "takes-an-element-for-a-subset"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "(2, 5) = (5, 2), read as ordered pairs",
+      "a": "No, the order counts.",
+      "no": {
+       "Yes, the order never counts.": "mixes-up-the-brackets",
+       "Yes, both hold the same numbers.": "mixes-up-the-brackets"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“The solutions lie in (2, 5).” The text is about real numbers x.",
+      "a": "all numbers between 2 and 5",
+      "no": {
+       "the two numbers 2 and 5": "mixes-up-the-brackets",
+       "the numbers 3 and 4": "misreads-the-condition"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The interval (2, 5) of real numbers",
+      "a": "4.99",
+      "no": {
+       "5": "misreads-the-condition",
+       "{3}": "takes-a-subset-for-an-element"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "[2, 5] and {2, 5}",
+      "a": "endlessly many, and 2",
+      "no": {
+       "4, and 2": "misreads-the-condition",
+       "2, and 2": "mixes-up-the-brackets"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "{x ∈ ℤ | −2 ≤ x < 2}",
+      "a": "{−2, −1, 0, 1}",
+      "no": {
+       "{−2, −1, 0, 1, 2}": "misreads-the-condition",
+       "{−1, 0, 1}": "misreads-the-condition"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "{x ∈ ℝ | −2 ≤ x < 2}",
+      "a": "−0.5",
+      "no": {
+       "2": "misreads-the-condition",
+       "{0}": "takes-a-subset-for-an-element"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "{2n + 1 | n ∈ {0, 1, 2, 3}}",
+      "a": "{1, 3, 5, 7}",
+      "no": {
+       "{0, 1, 2, 3}": "misreads-the-condition",
+       "{3, 5, 7, 9}": "misreads-the-condition"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "{x ∈ ℝ | x² = −1}",
+      "a": "∅",
+      "no": {
+       "{∅}": "mixes-up-the-empty-set-and-its-box",
+       "{0}": "mixes-up-the-empty-set-and-its-box"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "{x ∈ ℤ | x² = x}",
+      "a": "{0, 1}",
+      "no": {
+       "{1}": "misreads-the-condition",
+       "{−1, 0, 1}": "misreads-the-condition"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "{x | x ∈ ℤ and x is a factor of 7}",
+      "a": "4",
+      "no": {
+       "2": "misreads-the-condition",
+       "1": "misreads-the-condition"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“{vowels} has five elements.”",
+      "a": "one element: the word in them",
+      "no": {
+       "five elements: a, e, i, o, u": "counts-inside-the-inner-braces",
+       "no element, since no letter is listed": "mixes-up-the-empty-set-and-its-box"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Is 0 an element of ℕ?",
+      "a": "It depends on the book's definition.",
+      "no": {
+       "Yes, in every book.": "claims-too-much",
+       "No, in no book.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A = {x ∈ ℤ | x > 5} and B = {y ∈ ℤ | y > 5}",
+      "a": "They are equal.",
+      "no": {
+       "They differ in their letters, so no.": "misreads-the-condition",
+       "You need to know x and y.": "misreads-the-condition"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A = {1, 2}. Someone writes A ∈ {1, 2, 3}.",
+      "a": "A itself is not listed.",
+      "no": {
+       "Nothing, both elements are there.": "takes-a-subset-for-an-element",
+       "A has too few elements.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "x ∈ A and A ∈ B",
+      "a": "no: take x = 1, B = {{1}}",
+      "no": {
+       "yes, as with ⊆": "counts-inside-the-inner-braces",
+       "yes, if A has one element": "claims-too-much"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: A = {2, 4, {6}}\nLine 2: So A has three elements.\nLine 3: One of them is the number 6.",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: ∅ ⊆ {1, 2}\nLine 2: So {1, 2} contains ∅ as an element.\nLine 3: So {1, 2} has three elements.",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "in line 1": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: B = {x ∈ ℤ | x² < 10}\nLine 2: The largest element of B is 3.\nLine 3: The smallest element of B is −3.",
+      "a": "Nothing is wrong.",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "envelopes-in-envelopes",
+   "can": "pack",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "{1, {1}}",
+      "n": "2 things: a slip and an envelope",
+      "z": "no, ∅ is not an element here"
+     },
+     {
+      "s": "{∅, 1}",
+      "n": "2 things: an empty envelope and a slip",
+      "z": "yes, ∅ is an element here"
+     },
+     {
+      "s": "{{∅}, 2}",
+      "n": "2 things: an envelope and a slip",
+      "z": "no, it lies one envelope deeper"
+     },
+     {
+      "s": "{∅, {∅}}",
+      "n": "2 things: an empty envelope and a filled one",
+      "z": "yes, ∅ is an element here"
+     }
+    ]
+   },
+   "materials": "5 small envelopes or folded sheets that can hold something; slips of paper; a pencil",
+   "setup": "an envelope is a set, what lies directly in it are its elements; an empty envelope is ∅ | pack this set: {s}",
+   "ask": "pack it; open only the outer envelope and count what you see ({n}) | write “∈” on one slip and “⊆” on another | hold up ∅, an empty envelope: is it one of the things you see? ({z}) | for ⊆ ask another question: is everything that lies in the small envelope also lying directly in the big one? | explain with the envelopes why ∅ ⊆ your set is true in any case",
+   "watch": [
+    {
+     "see": "you counted things in the inner envelopes too",
+     "means": "these are elements of elements",
+     "next": "close the inner envelopes and count again"
+    },
+    {
+     "see": "you left the empty envelope out of the count",
+     "means": "an empty envelope is something, though nothing is in it",
+     "next": "lift it out: did you see one thing or none?"
+    },
+    {
+     "see": "your reason for ∅ ⊆ A is “nothing in it can be missing outside”",
+     "means": "that is the full reason",
+     "next": "use the same words for ∅ ⊆ ∅"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-ways-to-write-it",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "{−3, −2, −1, 0, 1, 2, 3}",
+      "a": "for example {x ∈ ℤ | x² < 10}"
+     },
+     {
+      "s": "{x ∈ ℤ | 3 ≤ x² ≤ 17}",
+      "a": "{−4, −3, −2, 2, 3, 4}"
+     },
+     {
+      "s": "{1, 4, 9, 16, 25}",
+      "a": "for example {n² | n ∈ ℤ and 1 ≤ n ≤ 5}"
+     },
+     {
+      "s": "{x ∈ ℤ | x is a factor of 6}",
+      "a": "{−6, −3, −2, −1, 1, 2, 3, 6}"
+     }
+    ]
+   },
+   "materials": "paper; a pencil",
+   "setup": "the set: {s}",
+   "ask": "write it the other way: a list if you see a rule, a rule if you see a list | name where x comes from: ℤ or ℝ | test the two border elements in your rule | change ℤ to ℝ, or ℝ to ℤ: which elements come in or drop out? | write a second rule that gives the same set | compare: {a}",
+   "watch": [
+    {
+     "see": "your rule lets in a number that is not in the set",
+     "means": "the rule is too wide",
+     "next": "add one more condition, or name ℤ"
+    },
+    {
+     "see": "your rule has no word about where x comes from",
+     "means": "then nobody knows if 2.5 may be in it",
+     "next": "begin with x ∈ ℤ or x ∈ ℝ"
+    },
+    {
+     "see": "your rule looks different from the one given here",
+     "means": "many rules give the same set",
+     "next": "check that both have the same elements"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "rules and lists with whole numbers": "set-notation-basics",
+  "proofs about subsets": "set-theory-basics",
+  "ordered pairs in depth": "cartesian-product-and-ordered-pairs"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Natural_number",
+  "https://en.wikipedia.org/wiki/Subset",
+  "https://en.wikipedia.org/wiki/Empty_set (from memory)"
+ ],
+ "lines": {
+  "eos": "Numbers and letters count as plain objects here, not as sets. Which signs fit between x and A? Tap one. Then tap the check mark.",
+  "eos.w1": "1 is listed between the outer braces. It is no set here, so ⊆ does not apply.",
+  "eos.w2": "{1} is listed between the outer braces. An element of it is missing from the list, so ⊆ fails.",
+  "eos.w3": "{2} is listed between the outer braces. An element of it is missing from the list, so ⊆ fails.",
+  "eos.w4": "{1, 2} is listed between the outer braces. An element of it is missing from the list, so ⊆ fails.",
+  "eos.w5": "{a} is listed between the outer braces. An element of it is missing from the list, so ⊆ fails.",
+  "eos.w6": "4 is listed between the outer braces. It is no set here, so ⊆ does not apply.",
+  "eos.w7": "{∅} is listed between the outer braces. An element of it is missing from the list, so ⊆ fails.",
+  "eos.w8": "{3, 4} is listed between the outer braces. An element of it is missing from the list, so ⊆ fails.",
+  "eos.w9": "{1} is not listed between the outer braces. All of its own elements are, so ⊆ holds.",
+  "eos.w10": "{1, 2} is not listed between the outer braces. All of its own elements are, so ⊆ holds.",
+  "eos.w11": "∅ is not listed between the outer braces. It has no element that could be missing.",
+  "eos.w12": "∅ is not listed between the outer braces. It has no element that could be missing.",
+  "eos.w13": "{{1}} is not listed between the outer braces. All of its own elements are, so ⊆ holds.",
+  "eos.w14": "{∅} is not listed between the outer braces. All of its own elements are, so ⊆ holds.",
+  "eos.w15": "{a, b} is not listed between the outer braces. All of its own elements are, so ⊆ holds.",
+  "eos.w16": "{2, {3}} is not listed between the outer braces. All of its own elements are, so ⊆ holds.",
+  "eos.w17": "∅ is not listed between the outer braces. It has no element that could be missing.",
+  "eos.w18": "{1} is listed between the outer braces. Its own elements are listed too.",
+  "eos.w19": "∅ is listed between the outer braces. It has no element that could be missing.",
+  "eos.w20": "∅ is listed between the outer braces. It has no element that could be missing.",
+  "eos.w21": "{2} is listed between the outer braces. Its own elements are listed too.",
+  "eos.w22": "{∅} is listed between the outer braces. Its own elements are listed too.",
+  "eos.w23": "{a} is listed between the outer braces. Its own elements are listed too.",
+  "eos.w24": "{1, 2} is listed between the outer braces. Its own elements are listed too.",
+  "eos.w25": "∅ is listed between the outer braces. It has no element that could be missing.",
+  "eos.w26": "3 is not listed between the outer braces. It is no set here, so ⊆ does not apply.",
+  "eos.w27": "{3} is not listed between the outer braces. An element of it is missing from the list, so ⊆ fails.",
+  "eos.w28": "{1, 2} is not listed between the outer braces. An element of it is missing from the list, so ⊆ fails.",
+  "eos.w29": "{0} is not listed between the outer braces. An element of it is missing from the list, so ⊆ fails.",
+  "eos.w30": "1 is not listed between the outer braces. It is no set here, so ⊆ does not apply.",
+  "eos.w31": "{{1}} is not listed between the outer braces. An element of it is missing from the list, so ⊆ fails.",
+  "eos.w32": "{a, b} is not listed between the outer braces. An element of it is missing from the list, so ⊆ fails.",
+  "smn.i1": "How many elements does this set have? Tap one. Then tap the check mark.",
+  "smn.i1.why": "The items are 1 and {2, 3}.",
+  "smn.i2": "How many elements does this set have? Tap one. Then tap the check mark.",
+  "smn.i2.why": "Its one element is the empty set. A box with an empty box in it is not empty.",
+  "smn.i3": "How many elements does this set have? Tap one. Then tap the check mark.",
+  "smn.i3.why": "Three items stand between the outer braces, and they differ from one another.",
+  "smn.i4": "How many elements does this set have? Tap one. Then tap the check mark.",
+  "smn.i4.why": "{1, 1} is the same set as {1}. That leaves 1, {1} and {{1}}.",
+  "smn.i5": "Choose the sign that makes a true statement. Tap one. Then tap the check mark.",
+  "smn.i5.why": "3 is a number in the list. {3} ⊆ {3, 5} would be right as well, but with braces.",
+  "smn.i6": "How do you mend this with one small change? Tap one. Then tap the check mark.",
+  "smn.i6.why": "⊆ stands between two sets. {2} ⊆ {1, 2, 3} is true, and so is 2 ∈ {1, 2, 3}.",
+  "smn.i7": "Is the statement true? Tap one. Then tap the check mark.",
+  "smn.i7.why": "In a pair the first place and the second place mean different things. {2, 5} = {5, 2} is true.",
+  "smn.i8": "What does (2, 5) most likely mean? Tap one. Then tap the check mark.",
+  "smn.i8.why": "Here it is an open interval. The two solutions 2 and 5 would be written {2, 5}.",
+  "smn.i9": "Which one is an element of it? Tap one. Then tap the check mark.",
+  "smn.i9.why": "4.99 lies between 2 and 5. The borders are left out, and {3} is a set, not a number.",
+  "smn.i10": "How many elements do the two sets have? (real numbers) Tap one. Then tap the check mark.",
+  "smn.i10.why": "The interval holds every real number from 2 to 5. The braces hold just the two that are listed.",
+  "smn.i11": "Which list is it? Tap one. Then tap the check mark.",
+  "smn.i11.why": "≤ lets −2 in, < keeps 2 out.",
+  "smn.i12": "Which one is an element of it? Tap one. Then tap the check mark.",
+  "smn.i12.why": "x may be any real number here, also one with a decimal part. 2 is left out.",
+  "smn.i13": "Which list is it? Tap one. Then tap the check mark.",
+  "smn.i13.why": "Put 0, 1, 2 and 3 in for n and collect the results.",
+  "smn.i14": "Which way of writing fits this set? Tap one. Then tap the check mark.",
+  "smn.i14.why": "No real number has the square −1, so the set has no element at all.",
+  "smn.i15": "Which list is it? Tap one. Then tap the check mark.",
+  "smn.i15.why": "0² = 0 and 1² = 1, but (−1)² = 1 is not −1.",
+  "smn.i16": "How many elements does the set have? Tap one. Then tap the check mark.",
+  "smn.i16.why": "ℤ holds negative numbers too: −7, −1, 1, 7.",
+  "smn.i17": "What do the braces say, read strictly? Tap one. Then tap the check mark.",
+  "smn.i17.why": "Between braces stand the elements themselves. Write {a, e, i, o, u} or {x | x is a vowel}.",
+  "smn.i18": "What is the best answer? Tap one. Then tap the check mark.",
+  "smn.i18.why": "Both customs are in use. A careful text says which it follows, or writes “positive integers”.",
+  "smn.i19": "How are A and B related? Tap one. Then tap the check mark.",
+  "smn.i19.why": "The letter is only a placeholder inside the braces.",
+  "smn.i20": "What is wrong? Tap one. Then tap the check mark.",
+  "smn.i20.why": "The items are 1, 2 and 3. A ⊆ {1, 2, 3} is what is meant.",
+  "smn.i21": "Does x ∈ B follow? Tap one. Then tap the check mark.",
+  "smn.i21.why": "With A = {1}, A is an element of B, but 1 is not. For ⊆ the chain rule holds, for ∈ it does not.",
+  "smn.i22": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "smn.i22.why": "The third element is the set {6}. The number 6 is one level deeper.",
+  "smn.i23": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "smn.i23.why": "Being a subset does not make ∅ an element. The list shows only 1 and 2.",
+  "smn.i24": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "smn.i24.why": "3² = (−3)² = 9 and 4² = 16."
+ }
+}

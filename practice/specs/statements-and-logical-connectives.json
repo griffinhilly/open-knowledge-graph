@@ -1,0 +1,827 @@
+{
+ "topic": "statements-and-logical-connectives",
+ "learner": "self",
+ "understand": {
+  "four": "and: both; or: at least one, also both; not: the other value; if P then Q: false only when P is true and Q is false",
+  "words": "but = and; unless = or; only if puts the condition behind the arrow; neither = not and not",
+  "arrow": "P → Q says nothing about a cause; with a false P it counts as true; it is not Q → P",
+  "limit": "the arrow of logic is not every “if” of daily speech: “if I had called …” is judged differently"
+ },
+ "can": {
+  "values": {
+   "claim": "recognize",
+   "does": "works out the truth value of a compound statement from facts"
+  },
+  "translate": {
+   "claim": "transfer",
+   "does": "puts sentences into symbols and back, and finds the wrong step"
+  },
+  "negate": {
+   "claim": "produce",
+   "does": "writes the exact negation of a compound sentence"
+  },
+  "explain": {
+   "claim": "explain",
+   "does": "explains why a conditional with a false first part counts as true"
+  }
+ },
+ "errors": {
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "claims-too-much": {
+   "looks": "takes more from the facts than they hold",
+   "suggests": "a true special case may have been taken for a rule",
+   "next": "look for one case in which the facts hold and the claim fails"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "reads-or-as-one-only": {
+   "looks": "calls “P or Q” false when both hold",
+   "suggests": "the “or” of mathematics lets both be true",
+   "next": "“either … or, but not both” is said in full when it is meant"
+  },
+  "calls-an-idle-conditional-false": {
+   "looks": "calls “if P then Q” false because P is false",
+   "suggests": "the promise covers only the case that P holds",
+   "next": "ask: was there a case with P true and Q false?"
+  },
+  "overlooks-the-broken-case": {
+   "looks": "calls a conditional true although P holds and Q fails",
+   "suggests": "this is the one case that breaks it",
+   "next": "find the truth value of P first, then of Q"
+  },
+  "is-content-with-one-part": {
+   "looks": "takes “and” as true when one part holds",
+   "suggests": "“and” needs both",
+   "next": "check the second part as well"
+  },
+  "turns-the-arrow-around": {
+   "looks": "swaps condition and result",
+   "suggests": "“only if” and “is necessary” put the condition behind the arrow",
+   "next": "say which case is forbidden"
+  },
+  "negates-the-parts-only": {
+   "looks": "puts “not” on both parts and keeps the link",
+   "suggests": "the opposite of “both” is “not both”",
+   "next": "list the four cases and mark where the first sentence is false"
+  },
+  "asks-for-a-cause": {
+   "looks": "wants the two parts to have to do with each other",
+   "suggests": "logic looks only at true and false",
+   "next": "work out the value of each part"
+  }
+ },
+ "tasks": [
+  {
+   "id": "true-as-a-whole",
+   "can": "values",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 12,
+   "params": {
+    "ask": "val",
+    "groups": {
+     "t": "true",
+     "f": "false"
+    },
+    "items": [
+     {
+      "t": "3² = 9, and 5 is odd.",
+      "g": "t",
+      "w": "w1",
+      "e": {
+       "f": "is-content-with-one-part"
+      }
+     },
+     {
+      "t": "A square has four sides, and 3² = 6.",
+      "g": "f",
+      "w": "w2",
+      "e": {
+       "t": "is-content-with-one-part"
+      }
+     },
+     {
+      "t": "8 is odd, and 1/2 = 0.5.",
+      "g": "f",
+      "w": "w3",
+      "e": {
+       "t": "is-content-with-one-part"
+      }
+     },
+     {
+      "t": "6 is even, and 0 is an integer.",
+      "g": "t",
+      "w": "w4",
+      "e": {
+       "f": "is-content-with-one-part"
+      }
+     },
+     {
+      "t": "A cube has five faces, and 1/3 = 0.3.",
+      "g": "f",
+      "w": "w5",
+      "e": {
+       "t": "is-content-with-one-part"
+      }
+     },
+     {
+      "t": "A triangle has three angles, and 7 is even.",
+      "g": "f",
+      "w": "w6",
+      "e": {
+       "t": "is-content-with-one-part"
+      }
+     },
+     {
+      "t": "10 > 3, or 12 is divisible by 4.",
+      "g": "t",
+      "w": "w7",
+      "e": {
+       "f": "reads-or-as-one-only"
+      }
+     },
+     {
+      "t": "2 + 2 = 4, or 1/2 is an integer.",
+      "g": "t",
+      "w": "w8",
+      "e": {
+       "f": "reads-or-as-one-only"
+      }
+     },
+     {
+      "t": "0 > 1, or −5 < −2.",
+      "g": "t",
+      "w": "w9",
+      "e": {
+       "f": "reads-or-as-one-only"
+      }
+     },
+     {
+      "t": "3 > 10, or 10 is divisible by 4.",
+      "g": "f",
+      "w": "w10",
+      "e": {
+       "t": "is-content-with-one-part"
+      }
+     },
+     {
+      "t": "7 is prime, or 3² = 9.",
+      "g": "t",
+      "w": "w11",
+      "e": {
+       "f": "reads-or-as-one-only"
+      }
+     },
+     {
+      "t": "2 + 2 = 5, or −2 < −5.",
+      "g": "f",
+      "w": "w12",
+      "e": {
+       "t": "is-content-with-one-part"
+      }
+     },
+     {
+      "t": "9 is prime, or 3² = 6.",
+      "g": "f",
+      "w": "w13",
+      "e": {
+       "t": "is-content-with-one-part"
+      }
+     },
+     {
+      "t": "If 5 is odd, then a square has four sides.",
+      "g": "t",
+      "w": "w14",
+      "e": {
+       "f": "asks-for-a-cause"
+      }
+     },
+     {
+      "t": "If 1/2 = 0.5, then 8 is odd.",
+      "g": "f",
+      "w": "w15",
+      "e": {
+       "t": "overlooks-the-broken-case"
+      }
+     },
+     {
+      "t": "If a cube has five faces, then 6 is even.",
+      "g": "t",
+      "w": "w16",
+      "e": {
+       "f": "calls-an-idle-conditional-false"
+      }
+     },
+     {
+      "t": "If 1/3 = 0.3, then 7 is even.",
+      "g": "t",
+      "w": "w17",
+      "e": {
+       "f": "calls-an-idle-conditional-false"
+      }
+     },
+     {
+      "t": "If 0 is an integer, then 1/2 is an integer.",
+      "g": "f",
+      "w": "w18",
+      "e": {
+       "t": "overlooks-the-broken-case"
+      }
+     },
+     {
+      "t": "If 0 > 1, then a triangle has three angles.",
+      "g": "t",
+      "w": "w19",
+      "e": {
+       "f": "calls-an-idle-conditional-false"
+      }
+     },
+     {
+      "t": "If 3 > 10, then 10 is divisible by 4.",
+      "g": "t",
+      "w": "w20",
+      "e": {
+       "f": "calls-an-idle-conditional-false"
+      }
+     },
+     {
+      "t": "If 10 > 3, then 2 + 2 = 5.",
+      "g": "f",
+      "w": "w21",
+      "e": {
+       "t": "overlooks-the-broken-case"
+      }
+     },
+     {
+      "t": "If 12 is divisible by 4, then 2 + 2 = 4.",
+      "g": "t",
+      "w": "w22",
+      "e": {
+       "f": "asks-for-a-cause"
+      }
+     },
+     {
+      "t": "If −5 < −2, then −2 < −5.",
+      "g": "f",
+      "w": "w23",
+      "e": {
+       "t": "overlooks-the-broken-case"
+      }
+     },
+     {
+      "t": "It is not true that 9 is prime, and it is not true that 3² = 6.",
+      "g": "t",
+      "w": "w24",
+      "e": {
+       "f": "negates-the-parts-only"
+      }
+     },
+     {
+      "t": "It is not true that 7 is prime, and it is not true that 8 is odd.",
+      "g": "f",
+      "w": "w25",
+      "e": {
+       "t": "negates-the-parts-only"
+      }
+     },
+     {
+      "t": "It is not true that a cube has five faces, and it is not true that 3² = 9.",
+      "g": "f",
+      "w": "w26",
+      "e": {
+       "t": "negates-the-parts-only"
+      }
+     },
+     {
+      "t": "It is not true that 1/3 = 0.3, and it is not true that 7 is even.",
+      "g": "t",
+      "w": "w27",
+      "e": {
+       "f": "negates-the-parts-only"
+      }
+     },
+     {
+      "t": "It is not true that 5 is odd, and it is not true that a square has four sides.",
+      "g": "f",
+      "w": "w28",
+      "e": {
+       "t": "negates-the-parts-only"
+      }
+     },
+     {
+      "t": "It is not true that both hold: 1/2 = 0.5; 6 is even.",
+      "g": "f",
+      "w": "w29",
+      "e": {
+       "t": "negates-the-parts-only"
+      }
+     },
+     {
+      "t": "It is not true that both hold: 0 is an integer; 1/2 is an integer.",
+      "g": "t",
+      "w": "w30",
+      "e": {
+       "f": "negates-the-parts-only"
+      }
+     },
+     {
+      "t": "It is not true that both hold: 0 > 1; 3 > 10.",
+      "g": "t",
+      "w": "w31",
+      "e": {
+       "f": "negates-the-parts-only"
+      }
+     },
+     {
+      "t": "It is not true that both hold: a triangle has three angles; 10 > 3.",
+      "g": "f",
+      "w": "w32",
+      "e": {
+       "t": "negates-the-parts-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "from-sentence-to-symbols",
+   "can": "translate",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "sym",
+    "items": [
+     {
+      "id": "i1",
+      "show": "P: the road is wet. Q: the road is icy.\n“The road is wet but not icy.”",
+      "a": "P ∧ ¬Q",
+      "no": {
+       "P ∨ ¬Q": "reads-or-as-one-only",
+       "P → ¬Q": "turns-the-arrow-around"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "P: Ada comes. Q: Ben comes.\n“Neither Ada nor Ben comes.”",
+      "a": "¬P ∧ ¬Q",
+      "no": {
+       "¬P ∨ ¬Q": "negates-the-parts-only",
+       "¬(P ∧ Q)": "negates-the-parts-only"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "P: Ada comes. Q: Ben comes.\n“Ada and Ben do not both come.”",
+      "a": "¬(P ∧ Q)",
+      "no": {
+       "¬P ∧ ¬Q": "negates-the-parts-only",
+       "¬(P ∨ Q)": "negates-the-parts-only"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "P: you have a ticket. Q: you may enter.\n“You may enter only if you have a ticket.”",
+      "a": "Q → P",
+      "no": {
+       "P → Q": "turns-the-arrow-around",
+       "P ∧ Q": "is-content-with-one-part"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "P: you have a ticket. Q: you may enter.\n“You may enter if you have a ticket.”",
+      "a": "P → Q",
+      "no": {
+       "Q → P": "turns-the-arrow-around",
+       "P ∧ Q": "is-content-with-one-part"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "P: it rains. Q: we play.\n“We play unless it rains.”",
+      "a": "P ∨ Q",
+      "no": {
+       "P ∧ Q": "is-content-with-one-part",
+       "P → Q": "turns-the-arrow-around"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "P: n is divisible by 4. Q: n is even.\n“Being even is necessary for being divisible by 4.”",
+      "a": "P → Q",
+      "no": {
+       "Q → P": "turns-the-arrow-around",
+       "P ∧ Q": "is-content-with-one-part"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "P: n is divisible by 4. Q: n is even.\n“Being divisible by 4 is sufficient for being even.”",
+      "a": "P → Q",
+      "no": {
+       "Q → P": "turns-the-arrow-around",
+       "¬P → ¬Q": "turns-the-arrow-around"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "P: the light is on. Q: the door is open.\n“Either the light is on or the door is open, but not both.”",
+      "a": "(P ∨ Q) ∧ ¬(P ∧ Q)",
+      "no": {
+       "P ∨ Q": "reads-or-as-one-only",
+       "¬(P ∧ Q)": "reads-or-as-one-only"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“Every student in the course has passed test A or test B.”\nMia passed both.",
+      "a": "Yes, “or” allows both.",
+      "no": {
+       "No, she passed one too many.": "reads-or-as-one-only",
+       "You cannot tell.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "P is false.",
+      "a": "It is true.",
+      "no": {
+       "It is false.": "calls-an-idle-conditional-false",
+       "It depends on Q.": "calls-an-idle-conditional-false"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "P → Q is true, and P is true.",
+      "a": "Q is true.",
+      "no": {
+       "Q is false.": "overlooks-the-broken-case",
+       "Nothing: Q may be either.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "P → Q is true, and Q is true.",
+      "a": "Nothing: P may be either.",
+      "no": {
+       "P is true.": "turns-the-arrow-around",
+       "P is false.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "P → Q is false.",
+      "a": "P is true, Q is false.",
+      "no": {
+       "P is false, Q is true.": "turns-the-arrow-around",
+       "Both are false.": "calls-an-idle-conditional-false"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "P ∨ Q is true, and P is false.",
+      "a": "Q is true.",
+      "no": {
+       "Q is false.": "reads-or-as-one-only",
+       "Q may be either.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "P ∧ Q is false, and P is true.",
+      "a": "Q is false.",
+      "no": {
+       "Q is true.": "is-content-with-one-part",
+       "Q may be either.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Not true: “The soup is hot and salty.”",
+      "a": "It is not hot or not salty.",
+      "no": {
+       "It is not hot and not salty.": "negates-the-parts-only",
+       "It is cold and sweet.": "negates-the-parts-only"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Not true: “The key is in the bag or in the coat.”",
+      "a": "It is in neither of the two.",
+      "no": {
+       "It is missing from at least one of them.": "negates-the-parts-only",
+       "It is in both of them.": "reads-or-as-one-only"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Not true: “If the alarm rings, the door opens.”",
+      "a": "It rang, and the door stayed shut.",
+      "no": {
+       "If it rings, the door stays shut.": "negates-the-parts-only",
+       "It did not ring, and the door opened.": "turns-the-arrow-around"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Not true: x > 3 (x a real number)",
+      "a": "x ≤ 3",
+      "no": {
+       "x < 3": "negates-the-parts-only",
+       "x > −3": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Not true: “x is less than 2 or greater than 8.”",
+      "a": "2 ≤ x ≤ 8",
+      "no": {
+       "2 < x < 8": "negates-the-parts-only",
+       "x ≥ 2 or x ≤ 8": "negates-the-parts-only"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“If a number is divisible by 6, it is divisible by 3.”\nTest it with 9.",
+      "a": "Nothing: the if-part fails.",
+      "no": {
+       "It refutes it: 9 is not divisible by 6.": "calls-an-idle-conditional-false",
+       "It proves it: 9 is divisible by 3.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“If 2 + 2 = 4, then Oslo is in Norway.”",
+      "a": "Both parts are true.",
+      "no": {
+       "It is not true: one has no bearing on the other.": "asks-for-a-cause",
+       "The sum explains where Oslo is.": "asks-for-a-cause"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“If I had left at eight, I would have caught the train.”",
+      "a": "It would be true just because P is false.",
+      "no": {
+       "Its two parts are false.": "calls-an-idle-conditional-false",
+       "It names no cause.": "asks-for-a-cause"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: P → Q is true.\nLine 2: Q is false.\nLine 3: So P is false.",
+      "a": "Nothing is wrong.",
+      "no": {
+       "in line 3: P may be either": "turns-the-arrow-around",
+       "in line 2: Q must be true": "overlooks-the-broken-case"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: If it is a whale, it lives in water.\nLine 2: This animal lives in water.\nLine 3: So it is a whale.",
+      "a": "in line 3",
+      "no": {
+       "in line 1": "finds-the-wrong-slip",
+       "Nothing is wrong.": "turns-the-arrow-around"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“¬P ∨ Q”, with P false and Q false",
+      "a": "true",
+      "no": {
+       "false": "reads-or-as-one-only",
+       "It cannot be decided.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A sign: “Free entry for children or members.”\nLeo is a child and a member.",
+      "a": "Leo enters free.",
+      "no": {
+       "Leo has to pay.": "reads-or-as-one-only",
+       "Leo must choose one of the two.": "reads-or-as-one-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "say-exactly-the-opposite",
+   "can": "negate",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "The train is late and the bus is full.",
+      "a": "The train is not late, or the bus is not full. (P ∧ Q becomes ¬P ∨ ¬Q)"
+     },
+     {
+      "s": "We eat outside or we order in.",
+      "a": "We do not eat outside, and we do not order in. (P ∨ Q becomes ¬P ∧ ¬Q)"
+     },
+     {
+      "s": "If the file is open, the save button is grey.",
+      "a": "The file is open, and the save button is not grey. (P → Q becomes P ∧ ¬Q)"
+     },
+     {
+      "s": "The door is locked, and it is not raining.",
+      "a": "The door is not locked, or it is raining. (P ∧ ¬Q becomes ¬P ∨ Q)"
+     }
+    ]
+   },
+   "materials": "paper; a pencil",
+   "setup": "the sentence: {s}",
+   "ask": "mark the two parts P and Q, and the link between them | write the formula | write the sentence that is true in exactly the cases in which this one is false; do not begin with “it is not true that” | check all four cases of P and Q: the two sentences must have opposite values every time | compare: {a}",
+   "watch": [
+    {
+     "see": "you kept the link and put “not” on both parts",
+     "means": "that is usually too strong or something else",
+     "next": "find a case in which both sentences are false, or both are true"
+    },
+    {
+     "see": "you wrote a new “if … then”",
+     "means": "the opposite of a conditional is no conditional: it reports the broken case",
+     "next": "name the one case in which the promise is broken"
+    },
+    {
+     "see": "your words differ but all four cases come out opposite",
+     "means": "that is right; the words are free",
+     "next": "write it once more, as short as you can"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "why-an-idle-promise-is-kept",
+   "can": "explain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "If 5 is even, then 6 is odd.",
+      "b": "yes: 6 is not odd, so the first part is false again"
+     },
+     {
+      "p": "If 1 = 2, then 1 is positive.",
+      "b": "no: 1 is positive is true, and 1 = 2 is false"
+     },
+     {
+      "p": "If 0 > 1, then 0 = 0.",
+      "b": "no: 0 = 0 is true, and 0 > 1 is false"
+     },
+     {
+      "p": "If a triangle has four sides, then 9 is prime.",
+      "b": "yes: 9 is not prime, so the first part is false again"
+     }
+    ]
+   },
+   "materials": "paper; a pencil",
+   "setup": "somebody says: “{p} That is nonsense, the first part is not even true. So the whole sentence is false.”",
+   "ask": "name P and Q | write down the single case that would break the promise | did that case happen? | write three sentences that explain to this person why the whole counts as true | add the strongest thing to be said for the other side: how does the “if” of daily speech differ? | swap the two parts: is the new sentence true as well? {b}",
+   "watch": [
+    {
+     "see": "you argue that P causes Q",
+     "means": "the arrow does not claim a cause",
+     "next": "use only the words true, false and case"
+    },
+    {
+     "see": "you say that the sentence is true because Q is true",
+     "means": "that is not needed: with a false P it is true for any Q",
+     "next": "change Q to something false and look again"
+    },
+    {
+     "see": "you say the other side has no point at all",
+     "means": "in daily speech an “if” often promises a link or a reason",
+     "next": "give one sentence in which that matters, such as “if I had called, …”"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "full truth tables": "truth-tables-introduction",
+  "equivalent formulas": "logical-equivalence-intro",
+  "what counts as a statement": "truth-values-and-statements",
+  "proof by contrapositive": "later topic"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Material_conditional (from memory)",
+  "https://en.wikipedia.org/wiki/Principle_of_bivalence"
+ ],
+ "lines": {
+  "val": "Read “or” and “if … then” as in mathematics. Is the whole statement true or false? Tap one. Then tap the check mark.",
+  "val.w1": "Both parts are true.",
+  "val.w2": "The second part is false, and “and” needs both.",
+  "val.w3": "The first part is false, and “and” needs both.",
+  "val.w4": "Both parts are true.",
+  "val.w5": "Neither part is true.",
+  "val.w6": "The second part is false, and “and” needs both.",
+  "val.w7": "Both parts are true, and “or” allows that.",
+  "val.w8": "The first part is true, and one is enough.",
+  "val.w9": "The second part is true, and one is enough.",
+  "val.w10": "Neither part is true.",
+  "val.w11": "Both parts are true, and “or” allows that.",
+  "val.w12": "Neither part is true.",
+  "val.w13": "Neither part is true.",
+  "val.w14": "Both parts are true, so the forbidden case “first true, second false” does not occur.",
+  "val.w15": "The first part is true and the second is false: the one case that breaks a conditional.",
+  "val.w16": "The first part is false. The conditional claims nothing about that case, so it counts as true.",
+  "val.w17": "The first part is false, so the case “first true, second false” does not occur.",
+  "val.w18": "The first part is true and the second is false: the one case that breaks a conditional.",
+  "val.w19": "The first part is false. The conditional claims nothing about that case, so it counts as true.",
+  "val.w20": "The first part is false, so the case “first true, second false” does not occur.",
+  "val.w21": "The first part is true and the second is false: the one case that breaks a conditional.",
+  "val.w22": "Both parts are true, so the forbidden case “first true, second false” does not occur.",
+  "val.w23": "The first part is true and the second is false: the one case that breaks a conditional.",
+  "val.w24": "Both parts are false, so both denials are right.",
+  "val.w25": "The first denial fails.",
+  "val.w26": "The second denial fails.",
+  "val.w27": "Both parts are false, so both denials are right.",
+  "val.w28": "Both parts are true, so both denials fail.",
+  "val.w29": "Both hold, and that is just what is denied.",
+  "val.w30": "The second one fails, so they do not both hold.",
+  "val.w31": "Neither of them holds, so they do not both hold.",
+  "val.w32": "Both hold, and that is just what is denied.",
+  "sym.i1": "Which formula fits? Tap one. Then tap the check mark.",
+  "sym.i1.why": "“But” joins like “and”. The contrast is a matter of tone, not of truth.",
+  "sym.i2": "Which formula fits? Tap one. Then tap the check mark.",
+  "sym.i2.why": "Both must stay away. ¬(P ∧ Q) would still allow one of them.",
+  "sym.i3": "Which formula fits? Tap one. Then tap the check mark.",
+  "sym.i3.why": "One of them may come. Only the case with both is ruled out.",
+  "sym.i4": "Which formula fits? Tap one. Then tap the check mark.",
+  "sym.i4.why": "Forbidden is: entering without a ticket. A ticket alone may not be enough.",
+  "sym.i5": "Which formula fits? Tap one. Then tap the check mark.",
+  "sym.i5.why": "The part after “if” is the condition, wherever it stands in the sentence.",
+  "sym.i6": "Which formula is the usual reading in logic? Tap one. Then tap the check mark.",
+  "sym.i6.why": "If it does not rain, we play: ¬P → Q, the same as P ∨ Q. In daily speech many also hear “if it rains, we do not”.",
+  "sym.i7": "Which formula fits? Tap one. Then tap the check mark.",
+  "sym.i7.why": "Without “even” there is no “divisible by 4”. 6 shows that “even” is not enough.",
+  "sym.i8": "Which formula fits? Tap one. Then tap the check mark.",
+  "sym.i8.why": "Sufficient: as soon as P holds, Q holds.",
+  "sym.i9": "Which formula fits? Tap one. Then tap the check mark.",
+  "sym.i9.why": "At least one, and not both. P ∨ Q alone would allow both.",
+  "sym.i10": "Does Mia fit the sentence, read as in mathematics? Tap one. Then tap the check mark.",
+  "sym.i10.why": "Inclusive “or”: at least one of the two.",
+  "sym.i11": "What do you know about P → Q? Tap one. Then tap the check mark.",
+  "sym.i11.why": "The only way to break it is a true P with a false Q.",
+  "sym.i12": "What do you know about Q? Tap one. Then tap the check mark.",
+  "sym.i12.why": "With P true and Q false the conditional would be false.",
+  "sym.i13": "What do you know about P? Tap one. Then tap the check mark.",
+  "sym.i13.why": "Both true → true and false → true count as true.",
+  "sym.i14": "What do you know about P and Q? Tap one. Then tap the check mark.",
+  "sym.i14.why": "There is only one row in which a conditional is false.",
+  "sym.i15": "What follows? Tap one. Then tap the check mark.",
+  "sym.i15.why": "At least one holds, and it is not P.",
+  "sym.i16": "What follows? Tap one. Then tap the check mark.",
+  "sym.i16.why": "If Q were true as well, P ∧ Q would be true.",
+  "sym.i17": "Which one says exactly this? Tap one. Then tap the check mark.",
+  "sym.i17.why": "One missing part is enough to make an “and” false.",
+  "sym.i18": "Which one says exactly this? Tap one. Then tap the check mark.",
+  "sym.i18.why": "¬(P ∨ Q) is the same as ¬P ∧ ¬Q.",
+  "sym.i19": "Which one says exactly this? Tap one. Then tap the check mark.",
+  "sym.i19.why": "A conditional is broken by one case only: P and not Q.",
+  "sym.i20": "Which one says exactly this? Tap one. Then tap the check mark.",
+  "sym.i20.why": "3 itself is not greater than 3, so it belongs to the denial.",
+  "sym.i21": "Which one says exactly this? Tap one. Then tap the check mark.",
+  "sym.i21.why": "Neither less than 2 nor greater than 8. “x ≥ 2 or x ≤ 8” would be true for every number.",
+  "sym.i22": "What does 9 do to the claim? Tap one. Then tap the check mark.",
+  "sym.i22.why": "A counterexample would be divisible by 6 and not by 3.",
+  "sym.i23": "Why is this true in logic? Tap one. Then tap the check mark.",
+  "sym.i23.why": "The arrow compares truth values. It says nothing about a reason.",
+  "sym.i24": "Why does the arrow P → Q not capture this sentence? Tap one. Then tap the check mark.",
+  "sym.i24.why": "We judge such a sentence by what would have happened. The arrow looks only at what is the case.",
+  "sym.i25": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "sym.i25.why": "With P true and Q false, line 1 would fail.",
+  "sym.i26": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "sym.i26.why": "A trout lives in water. The arrow does not run backward.",
+  "sym.i27": "What is its truth value? Tap one. Then tap the check mark.",
+  "sym.i27.why": "¬P is true, and one true part is enough. The same value as P → Q.",
+  "sym.i28": "What does the sign say, with the “or” of mathematics? Tap one. Then tap the check mark.",
+  "sym.i28.why": "At least one condition holds."
+ }
+}

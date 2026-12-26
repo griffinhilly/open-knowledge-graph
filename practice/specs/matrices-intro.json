@@ -1,0 +1,566 @@
+{
+ "topic": "matrices-intro",
+ "learner": "self",
+ "understand": {
+  "grid": "a matrix is a block of numbers in rows (across) and columns (down)",
+  "size": "the size is told as rows × columns; 2 × 3 means 2 rows, 3 columns",
+  "place": "the entry in row r, column c; the row is always named first",
+  "system": "a system of equations written without its letters: each row an equation, each column a letter, the last column the right sides (augmented matrix)",
+  "ops": "swap two rows, multiply a row by a number other than 0, add a multiple of one row to another: the solution stays the same"
+ },
+ "can": {
+  "work": {
+   "claim": "produce",
+   "does": "finds a place by row and column in a sum of two matrices"
+  },
+  "work2": {
+   "claim": "produce",
+   "does": "solves a system by adding equations, the work that rows will copy"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "reads sizes, places and systems from a matrix"
+  },
+  "show": {
+   "claim": "explain",
+   "does": "solves a system beside its matrix and shows that each row step is an equation step"
+  }
+ },
+ "errors": {
+  "adds-rows-and-columns": {
+   "looks": "adds instead of multiplying",
+   "suggests": "each row holds that many numbers",
+   "next": "draw the block"
+  },
+  "changes-a-part-of-the-row-only": {
+   "looks": "leaves the last number as it was",
+   "suggests": "a step goes through the whole row",
+   "next": "do the step number by number"
+  },
+  "copies-numbers-out-of-order": {
+   "looks": "writes the numbers as they stand",
+   "suggests": "each column belongs to one letter",
+   "next": "bring all letters to the left, in the same order"
+  },
+  "doubts-a-true-statement": {
+   "looks": "says no to a statement that holds",
+   "suggests": "one odd-looking case was taken for a failure",
+   "next": "test the statement with small numbers"
+  },
+  "gives-an-answer-where-there-is-none": {
+   "looks": "gives a number although nothing fits",
+   "suggests": "the steps were done without a look at the result",
+   "next": "put the number back into the question"
+  },
+  "goes-by-the-number-of-entries": {
+   "looks": "looks only at how many numbers there are",
+   "suggests": "size means rows and columns, in this order",
+   "next": "draw both blocks"
+  },
+  "looks-at-one-part-only": {
+   "looks": "uses one number and leaves out the other",
+   "suggests": "a second part of the question was passed over",
+   "next": "name every part of the question first"
+  },
+  "miscounts-rows-or-columns": {
+   "looks": "has one too few or takes a square",
+   "suggests": "rows and columns are counted one by one",
+   "next": "count the numbers in one row"
+  },
+  "misses-the-real-slip": {
+   "looks": "names a step that is right",
+   "suggests": "the end was judged, not each line",
+   "next": "compare each line with the line above it"
+  },
+  "mixes-up-two-terms": {
+   "looks": "takes one term for its neighbor",
+   "suggests": "the two terms often stand side by side",
+   "next": "say in your own words what each term means"
+  },
+  "reads-the-wrong-column": {
+   "looks": "takes a number that means something else",
+   "suggests": "the last column holds the right sides",
+   "next": "write the row as an equation again"
+  },
+  "says-none-too-soon": {
+   "looks": "says there is no answer although there is one",
+   "suggests": "something unusual was taken for impossible",
+   "next": "put a few numbers in and look"
+  },
+  "swaps-rows-and-columns": {
+   "looks": "names the column first",
+   "suggests": "the row is always named first",
+   "next": "point across for a row, down for a column"
+  },
+  "takes-the-place-beside-it": {
+   "looks": "is one place off",
+   "suggests": "the place was counted from the wrong end or too far",
+   "next": "put a finger on the row, then count"
+  },
+  "trusts-a-rule-that-fails": {
+   "looks": "takes a statement as true in every case",
+   "suggests": "it holds in some cases only",
+   "next": "look for one case where it fails"
+  },
+  "writes-0-for-x-alone": {
+   "looks": "puts 0 where a letter has no number",
+   "suggests": "x is 1 times x",
+   "next": "ask how many x there are"
+  }
+ },
+ "tasks": [
+  {
+   "id": "find-the-place",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matrixEntry",
+   "items": 8,
+   "params": {
+    "forms": [
+     "add"
+    ]
+   },
+   "about_facts": "typed answer: one number; the row is named first"
+  },
+  {
+   "id": "solve-the-system-first",
+   "can": "work2",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "system",
+   "items": 8,
+   "params": {
+    "forms": [
+     "elimination"
+    ]
+   },
+   "about_facts": "typed answer: x and y with a comma between them"
+  },
+  {
+   "id": "rows-for-equations",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "mat",
+    "items": [
+     {
+      "id": "i1",
+      "show": "[ 4  1  7 ]\n[ 2  9  5 ]",
+      "a": "2 × 3",
+      "no": {
+       "3 × 2": "swaps-rows-and-columns",
+       "2 × 2": "miscounts-rows-or-columns"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "[ 6 ]\n[ 0 ]\n[ 8 ]\n[ 3 ]",
+      "a": "4 × 1",
+      "no": {
+       "1 × 4": "swaps-rows-and-columns",
+       "4 × 4": "miscounts-rows-or-columns"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "[ 5  −2  0  1 ]",
+      "a": "1 × 4",
+      "no": {
+       "4 × 1": "swaps-rows-and-columns",
+       "4 × 4": "miscounts-rows-or-columns"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "[ 4  1  7 ]\n[ 2  9  5 ]",
+      "a": "5",
+      "no": {
+       "1": "swaps-rows-and-columns",
+       "9": "takes-the-place-beside-it"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "[ 4  1  7 ]\n[ 2  9  5 ]",
+      "a": "row 1, column 3",
+      "no": {
+       "row 3, column 1": "swaps-rows-and-columns",
+       "row 1, column 2": "takes-the-place-beside-it"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A 5 × 3 matrix",
+      "a": "15",
+      "no": {
+       "5": "miscounts-rows-or-columns",
+       "8": "adds-rows-and-columns"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A matrix with 12 numbers",
+      "a": "5 × 3",
+      "no": {
+       "2 × 6": "goes-by-the-number-of-entries",
+       "12 × 1": "goes-by-the-number-of-entries"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "2x + 3y = 7\nx − y = 1",
+      "a": "[ 2  3 | 7 ] and [ 1  −1 | 1 ]",
+      "no": {
+       "[ 2  3 | 7 ] and [ 1  1 | 1 ]": "takes-the-wrong-sign",
+       "[ 2  1 | 7 ] and [ 3  −1 | 1 ]": "swaps-rows-and-columns"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "x + 4y = 9\n3x = 6",
+      "a": "[ 1  4 | 9 ] and [ 3  0 | 6 ]",
+      "no": {
+       "[ 0  4 | 9 ] and [ 3  0 | 6 ]": "writes-0-for-x-alone",
+       "[ 1  4 | 9 ] and [ 0  3 | 6 ]": "takes-the-place-beside-it"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "y = 2x + 5\nx + y = 8",
+      "a": "Bring x to the left: −2x + y = 5.",
+      "no": {
+       "Nothing, just copy: 1, 2, 5.": "copies-numbers-out-of-order",
+       "Leave the first equation out.": "looks-at-one-part-only"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "[ 1  0 | 4 ]\n[ 0  1 | −3 ]",
+      "a": "(4, −3)",
+      "no": {
+       "(−3, 4)": "swaps-x-and-y",
+       "(1, 1)": "reads-the-wrong-column"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "[ 1  2 | 8 ]\n[ 0  1 | 3 ]",
+      "a": "2",
+      "no": {
+       "3": "swaps-x-and-y",
+       "8": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "[ 2  0 | 10 ]\n[ 0  3 | 6 ]",
+      "a": "(5, 2)",
+      "no": {
+       "(10, 6)": "stops-one-step-early",
+       "(2, 3)": "reads-the-wrong-column"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "[ 5  −1 | 2 ]\n[ 1  4 | 0 ]",
+      "a": "5x − y = 2 and x + 4y = 0",
+      "no": {
+       "5x − y = 2 and x + 4y = 1": "reads-the-wrong-column",
+       "5x + y = 2 and x − 4y = 0": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You swap row 1 and row 2.",
+      "a": "Yes, the order does not matter.",
+      "no": {
+       "No, x and y change places.": "doubts-a-true-statement",
+       "Only if both rows are equal.": "doubts-a-true-statement"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You multiply every number of row 1 by 5.",
+      "a": "Yes, both sides grow alike.",
+      "no": {
+       "No, the numbers get too large.": "doubts-a-true-statement",
+       "No, x grows 5 times too.": "doubts-a-true-statement"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You multiply row 1 by 0.",
+      "a": "No, one equation is lost.",
+      "no": {
+       "Yes, any number is allowed.": "trusts-a-rule-that-fails",
+       "Yes, 0 = 0 is true.": "trusts-a-rule-that-fails"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You add 2 times row 1 to row 2.",
+      "a": "Yes, equal things are added.",
+      "no": {
+       "No, two rows get mixed.": "doubts-a-true-statement",
+       "Only if row 1 is erased.": "doubts-a-true-statement"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You add 3 to every number of row 1.",
+      "a": "No, that is not the same equation.",
+      "no": {
+       "Yes, both sides get 3 more.": "trusts-a-rule-that-fails",
+       "Yes, all numbers change alike.": "trusts-a-rule-that-fails"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You multiply only the last number of row 1 by 2.",
+      "a": "No, one side only has changed.",
+      "no": {
+       "Yes, the letters keep their numbers.": "looks-at-one-part-only",
+       "Yes, that is a row step.": "trusts-a-rule-that-fails"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "[ 1  3 | 10 ]\n[ 2  1 | 5 ]\nNew row 2 = row 2 − 2 · row 1",
+      "a": "[ 0  −5 | −15 ]",
+      "no": {
+       "[ 0  −5 | 5 ]": "changes-a-part-of-the-row-only",
+       "[ 0  7 | 25 ]": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "[ 1  3 | 10 ]\n[ 0  −5 | −15 ]",
+      "a": "(1, 3)",
+      "no": {
+       "(3, 1)": "swaps-x-and-y",
+       "(10, −15)": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "[ 1  1 | 4 ]\n[ 0  0 | 6 ]",
+      "a": "There is no solution.",
+      "no": {
+       "y is 6.": "gives-an-answer-where-there-is-none",
+       "Every pair is a solution.": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "[ 1  1 | 4 ]\n[ 0  0 | 0 ]",
+      "a": "Many pairs fit: x + y = 4.",
+      "no": {
+       "Both are 0.": "reads-the-wrong-column",
+       "There is no solution.": "says-none-too-soon"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Mo: “A 2 × 3 matrix and a 3 × 2 matrix have the same shape.”",
+      "a": "No, one is wide, one is tall.",
+      "no": {
+       "Yes, both hold 6 numbers.": "goes-by-the-number-of-entries",
+       "Yes, the order is only a habit.": "swaps-rows-and-columns"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Rows: Monday, Tuesday, Wednesday\nColumns: apples, pears\nThe matrix holds what a shop sold.",
+      "a": "row 2, column 2",
+      "no": {
+       "row 3, column 2": "takes-the-place-beside-it",
+       "row 2, column 1": "takes-the-place-beside-it"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Rows: 3 classes. Columns: 5 school days.\nEach entry tells how many books were borrowed.",
+      "a": "the books of one class in the week",
+      "no": {
+       "the books of all on one day": "swaps-rows-and-columns",
+       "the number of classes": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: 2x + y = 7 and x + y = 4\nLine 2: [ 2  1 | 7 ], [ 1  1 | 4 ]\nLine 3: row 1 − row 2: [ 1  0 | 11 ]\nLine 4: x = 11",
+      "a": "Line 3: 7 − 4 is 3.",
+      "no": {
+       "Line 2: it should hold x and y.": "misses-the-real-slip",
+       "Line 4: x is 1.": "blames-a-later-line"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A system with 3 equations and the letters x, y, z",
+      "a": "3 × 4",
+      "no": {
+       "3 × 3": "miscounts-rows-or-columns",
+       "4 × 3": "swaps-rows-and-columns"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Why may you leave the letters out?",
+      "a": "The column tells which letter it is.",
+      "no": {
+       "The letters are all equal.": "mixes-up-two-terms",
+       "The letters have no meaning.": "mixes-up-two-terms"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-system-two-ways",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "x + 2y = 11",
+      "b": "3x + y = 13",
+      "m": "“1, 2, 11” and “3, 1, 13”",
+      "k": "3",
+      "r": "“0, −5, −20”",
+      "s": "x = 3, y = 4"
+     },
+     {
+      "a": "x + y = 9",
+      "b": "2x − y = 6",
+      "m": "“1, 1, 9” and “2, −1, 6”",
+      "k": "2",
+      "r": "“0, −3, −12”",
+      "s": "x = 5, y = 4"
+     },
+     {
+      "a": "x − 2y = 1",
+      "b": "4x + y = 22",
+      "m": "“1, −2, 1” and “4, 1, 22”",
+      "k": "4",
+      "r": "“0, 9, 18”",
+      "s": "x = 5, y = 2"
+     },
+     {
+      "a": "x + 3y = 5",
+      "b": "2x + 5y = 9",
+      "m": "“1, 3, 5” and “2, 5, 9”",
+      "k": "2",
+      "r": "“0, −1, −1”",
+      "s": "x = 2, y = 1"
+     }
+    ]
+   },
+   "materials": "a sheet of paper folded down the middle, a pencil",
+   "setup": "left side: the equations {a} and {b}; right side: only their numbers",
+   "ask": "write the numbers of both equations as two rows, with a line before the last column: {m} | left: take {k} times the first equation away from the second; right: do the same with the rows; compare: {r} | find y, then x | put both numbers into the two equations you started with; do they fit? ({s}) | swap the two rows at the start and solve again: what changes, what stays? | say aloud what a row, a column and the last column stand for",
+   "watch": [
+    {
+     "see": "the right side has a number where a letter is missing on the left",
+     "means": "a missing letter means 0 of it",
+     "next": "write 0 in its column"
+    },
+    {
+     "see": "the last column did not change in the step",
+     "means": "the right sides belong to the equations too",
+     "next": "do the same step on every number of the row"
+    },
+    {
+     "see": "both sides end in the same x and y",
+     "means": "a row step is an equation step without letters",
+     "next": "which step would you not be allowed to do?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "adding and multiplying matrices": "the page matrix-operations; the first game only adds, to train the places",
+  "systems with three letters": "the page systems-of-three-variables"
+ },
+ "sources": [
+  "https://openstax.org/books/algebra-and-trigonometry-2e/pages/11-5-matrices-and-matrix-operations"
+ ],
+ "lines": {
+  "mat.i1": "What size is it, rows × columns? Tap one. Then tap the check mark.",
+  "mat.i1.why": "Two rows across, three columns down.",
+  "mat.i2": "What size is it, rows × columns? Tap one. Then tap the check mark.",
+  "mat.i2.why": "Four rows with one number each.",
+  "mat.i3": "What size is it, rows × columns? Tap one. Then tap the check mark.",
+  "mat.i3.why": "One row, four columns.",
+  "mat.i4": "Which number stands in row 2, column 3? Tap one. Then tap the check mark.",
+  "mat.i4.why": "Second row down, then the third number.",
+  "mat.i5": "Where does the 7 stand? Tap one. Then tap the check mark.",
+  "mat.i5.why": "Top row, third column.",
+  "mat.i6": "How many numbers are in it? Tap one. Then tap the check mark.",
+  "mat.i6.why": "5 rows with 3 numbers each.",
+  "mat.i7": "Which size is not possible? Tap one. Then tap the check mark.",
+  "mat.i7.why": "Rows times columns must be 12. 5 × 3 makes 15.",
+  "mat.i8": "Which matrix goes with it? Tap one. Then tap the check mark.",
+  "mat.i8.why": "Each equation is one row. −y means −1 times y.",
+  "mat.i9": "Which matrix goes with it? Tap one. Then tap the check mark.",
+  "mat.i9.why": "x alone means 1 times x. The missing y in the second equation gets a 0.",
+  "mat.i10": "What must you do before you write the matrix? Tap one. Then tap the check mark.",
+  "mat.i10.why": "In each column the same letter must stand: x, then y, then the plain number.",
+  "mat.i11": "What is the solution (x, y)? Tap one. Then tap the check mark.",
+  "mat.i11.why": "The rows say x = 4 and y = −3.",
+  "mat.i12": "What is x? Tap one. Then tap the check mark.",
+  "mat.i12.why": "y is 3, so x + 6 = 8.",
+  "mat.i13": "What is the solution (x, y)? Tap one. Then tap the check mark.",
+  "mat.i13.why": "2x = 10 and 3y = 6.",
+  "mat.i14": "Which system is it, with the letters x and y? Tap one. Then tap the check mark.",
+  "mat.i14.why": "The last column holds the right sides, 2 and 0.",
+  "mat.i15": "Does this step keep the solution? Tap one. Then tap the check mark.",
+  "mat.i15.why": "Two equations stay true in any order. Swapping columns would change the letters.",
+  "mat.i16": "Does this step keep the solution? Tap one. Then tap the check mark.",
+  "mat.i16.why": "If 2x = 6, then 10x = 30 has the same solution.",
+  "mat.i17": "Does this step keep the solution? Tap one. Then tap the check mark.",
+  "mat.i17.why": "The row 0 = 0 says nothing about x and y any more.",
+  "mat.i18": "Does this step keep the solution? Tap one. Then tap the check mark.",
+  "mat.i18.why": "If both equations are true, so is their sum. Row 1 stays as it is.",
+  "mat.i19": "Does this step keep the solution? Tap one. Then tap the check mark.",
+  "mat.i19.why": "x + y = 2 would become 4x + 4y = 5, that is, x + y = 1.25.",
+  "mat.i20": "Does this step keep the solution? Tap one. Then tap the check mark.",
+  "mat.i20.why": "x + y = 3 would become x + y = 6.",
+  "mat.i21": "What is the new row 2? Tap one. Then tap the check mark.",
+  "mat.i21.why": "2 − 2, 1 − 6, 5 − 20. The step goes through the whole row.",
+  "mat.i22": "What is the solution (x, y)? Tap one. Then tap the check mark.",
+  "mat.i22.why": "−5y = −15 gives y = 3. Then x + 9 = 10.",
+  "mat.i23": "What does the second row tell you? Tap one. Then tap the check mark.",
+  "mat.i23.why": "0x + 0y is 0 and can never be 6.",
+  "mat.i24": "What do you know about x and y? Tap one. Then tap the check mark.",
+  "mat.i24.why": "The second row is true for all numbers. One equation is left. (1, 3) and (4, 0) both fit.",
+  "mat.i25": "Is Mo right? Tap one. Then tap the check mark.",
+  "mat.i25.why": "Rows come first: 2 rows of 3, or 3 rows of 2.",
+  "mat.i26": "Where do you find the pears of Tuesday? Tap one. Then tap the check mark.",
+  "mat.i26.why": "Tuesday is the second row and pears are the second column.",
+  "mat.i27": "What does the sum of one row tell you? Tap one. Then tap the check mark.",
+  "mat.i27.why": "A row stays with one class and goes through the days.",
+  "mat.i28": "What went wrong? Tap one. Then tap the check mark.",
+  "mat.i28.why": "The last column takes part in the step: x = 3, y = 1.",
+  "mat.i29": "What size is its matrix with the right sides? Tap one. Then tap the check mark.",
+  "mat.i29.why": "Three rows. Three columns for the letters and one for the right sides.",
+  "mat.i30": "Choose the reason. Tap one. Then tap the check mark.",
+  "mat.i30.why": "That is why each letter keeps its own column in every row."
+ }
+}

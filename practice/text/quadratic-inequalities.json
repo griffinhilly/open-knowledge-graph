@@ -1,0 +1,185 @@
+{
+ "title": "Quadratic inequalities",
+ "intro": "You are learning to find all x for which a quadratic is above 0 or below 0.",
+ "errors": {
+  "divides-by-x-here": {
+   "means": "You divided by x, which may be negative or 0.",
+   "next": "Bring all to one side and factor."
+  },
+  "does-not-flip-the-sign": {
+   "means": "You left the inequality sign as it was. Multiplying by a negative number turns it around.",
+   "next": "Test one number in both lines."
+  },
+  "doubts-a-true-statement": {
+   "means": "You said no to a statement that holds, maybe because it looked odd.",
+   "next": "Test the statement with small numbers."
+  },
+  "finds-one-piece-only": {
+   "means": "One side is missing or too much. Negative numbers count too.",
+   "next": "Test a number far to the left."
+  },
+  "invents-zeros": {
+   "means": "Nothing is 0 at your numbers.",
+   "next": "Put your number in and look."
+  },
+  "misses-the-real-slip": {
+   "means": "You named a step that is right, or passed over the wrong one.",
+   "next": "Compare each line with the line above it."
+  },
+  "misses-the-special-case": {
+   "means": "You mixed up all, none and one number. Without a sign change, one test decides for all.",
+   "next": "Ask what the least value of the square is."
+  },
+  "mistakes-the-border": {
+   "means": "At a zero the value is 0. You took the ends in or left them out wrongly.",
+   "next": "Ask whether the sign allows 0."
+  },
+  "mixes-up-and-with-or-here": {
+   "means": "You joined the pieces with the wrong word. A chain means both at once.",
+   "next": "Test a number against your answer."
+  },
+  "mixes-up-two-terms": {
+   "means": "You took one word or number for the one beside it.",
+   "next": "Say in your own words what each one means."
+  },
+  "picks-an-example-that-does-not-decide": {
+   "means": "Your example agrees with the claim or does not belong to it.",
+   "next": "Test both parts of the claim."
+  },
+  "slips-in-the-arithmetic": {
+   "means": "Your plan may be right, but one product or sum is off.",
+   "next": "Work that step out again on paper."
+  },
+  "slips-with-a-negative-number": {
+   "means": "You lost a sign when you put a negative number in.",
+   "next": "Use parentheses, as in (−1)² = 1."
+  },
+  "takes-a-root-too-soon": {
+   "means": "A root on both sides hides the negative numbers.",
+   "next": "Get 0 on the right side and factor."
+  },
+  "takes-the-wrong-piece": {
+   "means": "You picked the pieces with the other sign.",
+   "next": "Put 0 or another easy number in."
+  },
+  "tests-at-the-zeros": {
+   "means": "At a zero the value is 0. A test number must lie inside a piece.",
+   "next": "Take numbers between the zeros and outside them."
+  },
+  "tests-one-piece-three-times": {
+   "means": "All your test numbers lie in the same piece.",
+   "next": "Mark the zeros on a line and test each piece."
+  },
+  "trusts-a-rule-that-fails": {
+   "means": "You took a statement as true in every case. It holds only in some.",
+   "next": "Look for one case where it fails."
+  },
+  "turns-some-signs-only": {
+   "means": "You changed only some terms.",
+   "next": "Go term by term and change them all."
+  },
+  "writes-the-ends-in-the-wrong-order": {
+   "means": "The smaller number comes first.",
+   "next": "Look at the number line from left to right."
+  }
+ },
+ "tasks": {
+  "between-or-outside": {
+   "title": "Between or outside",
+   "about": "This checks that you can pick the solution of a quadratic inequality. Tap one of four."
+  },
+  "zeros-first": {
+   "title": "Zeros first",
+   "about": "This checks that you can find the two zeros. Type both numbers with a comma between them."
+  },
+  "test-each-piece": {
+   "title": "Test each piece",
+   "about": "This checks solutions, ends, special cases and common slips."
+  },
+  "sign-strip": {
+   "title": "A strip of signs",
+   "materials": "A long strip of paper, a pencil, two colors.",
+   "setup": "Draw a number line from −6 to 7 on the strip. The expression is {q}.",
+   "say": "Find the zeros and mark them. Check: {z}.\nPut one number from each piece into the expression. With {t} you should get {v}.\nColor the pieces, one color for above 0 and another for below 0.\nRead off where it is below 0, and check: {l}. Read off where it is above 0, and check: {g}.\nWhich numbers belong to neither color?\nUse a drawing of the curve to say why one test number is enough for a whole piece.",
+   "watch": [
+    {
+     "see": "If two pieces side by side have the same color:",
+     "means": "At a simple zero the curve crosses, so the sign changes.",
+     "next": "Work out the test numbers again, with parentheses."
+    },
+    {
+     "see": "If you wrote one chain for two outer pieces:",
+     "means": "A chain means “and”.",
+     "next": "Write two parts with “or”."
+    },
+    {
+     "see": "If your colors do not fit your drawing:",
+     "means": "The number in front of x² tells whether the curve opens up or down.",
+     "next": "Draw the curve through the zeros once more."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "qin.i1": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "qin.i1.why": "At 0 the product is 6, at 7 it is 6, at 3 it is −6.",
+  "qin.i2": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "qin.i2.why": "At 0 it is −6. The zeros count too, because of the ≤.",
+  "qin.i3": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "qin.i3.why": "−9 is below 5, but its square is 81.",
+  "qin.i4": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "qin.i4.why": "(−4)² is 16, so −4 fits too.",
+  "qin.i5": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "qin.i5.why": "x² is never below 0, so x² + 1 is at least 1.",
+  "qin.i6": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "qin.i6.why": "The left side is at least 4.",
+  "qin.i7": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "qin.i7.why": "A square is never below 0, and it is 0 only at x = 5.",
+  "qin.i8": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "qin.i8.why": "At 5 it is 0, and 0 > 0 is false.",
+  "qin.i9": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "qin.i9.why": "At 0 it is 4, at 3 it is −5. The curve opens down.",
+  "qin.i10": "What do you get? Tap one. Then tap the check mark.",
+  "qin.i10.why": "Every sign turns, and so does the inequality sign.",
+  "qin.i11": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "qin.i11.why": "Dividing by x would be wrong, since x can be negative. −1 gives 1 + 3 = 4.",
+  "qin.i12": "What do you do first? Tap one. Then tap the check mark.",
+  "qin.i12.why": "x² − 4x ≥ 0 has 0 on the right. Then find the zeros 0 and 4.",
+  "qin.i13": "Does this number solve it? Tap one. Then tap the check mark.",
+  "qin.i13.why": "16 − 8 − 8 = 0, and 0 < 0 is false.",
+  "qin.i14": "Does this number solve it? Tap one. Then tap the check mark.",
+  "qin.i14.why": "2 + 5 − 3 = 4.",
+  "qin.i15": "Where is it below the x-axis? Tap one. Then tap the check mark.",
+  "qin.i15.why": "The arms go up on both sides, and the dip lies between the zeros.",
+  "qin.i16": "Where is it below the x-axis? Tap one. Then tap the check mark.",
+  "qin.i16.why": "The hill lies between the zeros. Both arms go down.",
+  "qin.i17": "What do you know? Tap one. Then tap the check mark.",
+  "qin.i17.why": "Without a zero the curve cannot get to the other side of the axis.",
+  "qin.i18": "Which three test numbers are enough? Tap one. Then tap the check mark.",
+  "qin.i18.why": "One from each piece. At the zeros themselves the value is 0. 3, 5 and 7 all lie in one piece.",
+  "qin.i19": "When is it higher than 15 meters? Tap one. Then tap the check mark.",
+  "qin.i19.why": "It is at 15 meters at t = 1 and t = 3, and at 20 meters at t = 2.",
+  "qin.i20": "Which widths fit? Tap one. Then tap the check mark.",
+  "qin.i20.why": "x(10 − x) is 21 at 3 and at 7, and 25 at 5.",
+  "qin.i21": "Where does it lie below the river? Tap one. Then tap the check mark.",
+  "qin.i21.why": "(x − 2)(x − 7) is negative only between the zeros.",
+  "qin.i22": "Which number shows that Gia is wrong? Tap one. Then tap the check mark.",
+  "qin.i22.why": "25 is more than 16, but −5 is not above 4. 9 is not above 16, so −3 shows nothing.",
+  "qin.i23": "Which one shows that Hugo is wrong? Tap one. Then tap the check mark.",
+  "qin.i23.why": "It has one piece: −3 < x < 3.",
+  "qin.i24": "What went wrong? Tap one. Then tap the check mark.",
+  "qin.i24.why": "0 fits, so the piece between the zeros is right: −3 < x < 4.",
+  "qin.i25": "What went wrong? Tap one. Then tap the check mark.",
+  "qin.i25.why": "For −10 it says 100 ≤ −60, which is false. The solution is 0 ≤ x ≤ 6.",
+  "qin.i26": "What went wrong? Tap one. Then tap the check mark.",
+  "qin.i26.why": "Without zeros the sign never changes. At 0 it is 10, so it is above 0 everywhere.",
+  "qin.i27": "How do you write it as an interval? Tap one. Then tap the check mark.",
+  "qin.i27.why": "The sign ≤ takes both ends in. The smaller number comes first.",
+  "qin.i28": "Why is “3 < x < 1” wrong? Tap one. Then tap the check mark.",
+  "qin.i28.why": "A chain means “and”. Two pieces need “or”.",
+  "qin.i29": "Does the sign of y change at 2? Tap one. Then tap the check mark.",
+  "qin.i29.why": "At 1 and at 3 it is 1. The curve touches the axis and turns back.",
+  "qin.i30": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "qin.i30.why": "(x − 1)² is 0 at 1 and above 0 elsewhere, never below."
+ }
+}

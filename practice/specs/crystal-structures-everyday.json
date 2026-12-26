@@ -1,0 +1,917 @@
+{
+ "topic": "crystal-structures-everyday",
+ "learner": "self",
+ "understand": {
+  "crystal": "a solid whose particles stand in a pattern that repeats in all directions",
+  "common": "salt, sugar, ice, quartz and nearly all metals are crystals",
+  "glass": "glass and many plastics are solids without a repeating pattern: amorphous",
+  "shape": "flat faces come from the inner order, but a broken or crowded crystal has none; and cut glass has faces without being a crystal",
+  "same-atoms": "the same atoms in another pattern make another stuff: graphite and diamond are both carbon",
+  "proof": "looks do not prove it; X-rays that pass through show the pattern"
+ },
+ "can": {
+  "predict": {
+   "claim": "explain",
+   "does": "continues a pattern and explains a property from it"
+  },
+  "sort": {
+   "claim": "recognize",
+   "does": "tells crystals, solids without order and doubtful evidence apart"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "grows a paper lattice and finds its smallest repeating piece"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends claims about crystals"
+  }
+ },
+ "errors": {
+  "trusts-the-outside": {
+   "looks": "judges by shine, clearness or shape",
+   "suggests": "a crystal is about the inside",
+   "next": "could cut glass look like that?"
+  },
+  "breaks-the-pattern": {
+   "looks": "puts the wrong particle in the next place",
+   "suggests": "the pattern goes on the same way",
+   "next": "say it aloud: plus, minus, plus ..."
+  },
+  "forgets-a-direction": {
+   "looks": "counts neighbors in the plane only",
+   "suggests": "a crystal goes up and down as well",
+   "next": "what is above and below?"
+  },
+  "only-gems": {
+   "looks": "thinks that crystals are rare stones",
+   "suggests": "the salt shaker is full of them",
+   "next": "which metals and foods are crystals?"
+  },
+  "atoms-not-pattern": {
+   "looks": "explains by the kind of atom alone",
+   "suggests": "the same atoms can stand in different patterns",
+   "next": "how are they arranged?"
+  },
+  "tell-as-c": {
+   "looks": "puts it under “a repeating pattern”, wrongly",
+   "suggests": "a neat outside or a clear look is not enough",
+   "next": "does it speak of the inside?"
+  },
+  "tell-as-a": {
+   "looks": "puts it under “no repeating pattern”, wrongly",
+   "suggests": "soft or dull stuff may be ordered all the same, as metals are",
+   "next": "is anything said about disorder, or slow softening?"
+  },
+  "tell-as-d": {
+   "looks": "puts it under “it does not tell”, wrongly",
+   "suggests": "some everyday words do tell: salt, ice, metal; and glass",
+   "next": "could both a glass and a crystal be like this?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "go-on-with-the-pattern",
+   "can": "predict",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A row of a salt crystal: Na⁺ Cl⁻ Na⁺ Cl⁻ …",
+      "a": "Na⁺",
+      "no": {
+       "Cl⁻": "breaks-the-pattern",
+       "nothing": "forgets-a-direction"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A layer of salt is a checkerboard.",
+      "a": "Cl⁻",
+      "no": {
+       "another Na⁺": "breaks-the-pattern",
+       "always a gap": "forgets-a-direction"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A flat checkerboard of ions, endless",
+      "a": "4",
+      "no": {
+       "6": "forgets-a-direction",
+       "8": "breaks-the-pattern"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "An ion deep inside a salt crystal, a checkerboard in all three directions",
+      "a": "6",
+      "no": {
+       "4": "forgets-a-direction",
+       "2": "breaks-the-pattern"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "In diamond each carbon is joined to 4 others.",
+      "a": "not all of them",
+      "no": {
+       "all 4 of them": "forgets-a-direction",
+       "none, it stands alone": "breaks-the-pattern"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Graphite and diamond hold only carbon.",
+      "a": "Their atoms are joined differently.",
+      "no": {
+       "Graphite is made of lighter carbon atoms.": "atoms-not-pattern",
+       "Diamond is polished.": "trusts-the-outside"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Graphite marks paper.",
+      "a": "Its layers slip off easily.",
+      "no": {
+       "Its atoms are dark inside.": "atoms-not-pattern",
+       "Its crystal is always tiny.": "trusts-the-outside"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A window pane and a quartz crystal are both clear.",
+      "a": "a look inside with X-rays",
+      "no": {
+       "looking through each one in bright light": "trusts-the-outside",
+       "asking which costs more": "only-gems"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A crystal glass bowl has sharp, flat faces.",
+      "a": "No, it is cut glass.",
+      "no": {
+       "Yes, flat faces prove it.": "trusts-the-outside",
+       "Yes, the name says so.": "only-gems"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A steel spoon has no flat faces.",
+      "a": "Yes, in many tiny grains.",
+      "no": {
+       "No, crystals have corners.": "trusts-the-outside",
+       "No, crystals are clear stones.": "only-gems"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Powdered sugar looks like dust.",
+      "a": "Yes, each speck is ordered.",
+      "no": {
+       "No, such fine dust has no pattern.": "trusts-the-outside",
+       "No, sugar is a food.": "only-gems"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A salt cube splits along flat faces.",
+      "a": "Its ions lie in flat layers.",
+      "no": {
+       "Salt is cut into cubes in a factory.": "trusts-the-outside",
+       "Sodium atoms are cubes.": "atoms-not-pattern"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Snow crystals have six arms or sides.",
+      "a": "from the six-sided pattern in ice",
+      "no": {
+       "from the shape of the cloud": "trusts-the-outside",
+       "from six atoms in each molecule": "atoms-not-pattern"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Someone says: “Water molecules are six-sided, so snow is too.”",
+      "a": "Only the pattern is six-sided.",
+      "no": {
+       "Snow is never six-sided in nature.": "trusts-the-outside",
+       "Snow has no water molecules.": "atoms-not-pattern"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Heated window glass has no sharp melting point; it gets softer and softer.",
+      "a": "It has no strict order inside.",
+      "no": {
+       "It is a crystal of very great purity.": "breaks-the-pattern",
+       "It is a metal.": "only-gems"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Ice stays at 0 °C until it has melted.",
+      "a": "All places in it are held alike.",
+      "no": {
+       "It has no order inside.": "breaks-the-pattern",
+       "It is a glass.": "trusts-the-outside"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Clear hard candy from a factory is sugar, yet it holds no crystals.",
+      "a": "It was cooled too fast for one.",
+      "no": {
+       "A pattern did form, for the candy is clear.": "trusts-the-outside",
+       "The sugar became real glass, of sand.": "atoms-not-pattern"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Melted rock cools for thousands of years deep down, for seconds in water.",
+      "a": "deep down",
+      "no": {
+       "in the water": "breaks-the-pattern",
+       "the same in both": "trusts-the-outside"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Black volcanic glass has the same atoms as some rocks with crystals.",
+      "a": "how fast it cooled",
+      "no": {
+       "which atoms it has": "atoms-not-pattern",
+       "how old the volcano is": "only-gems"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Pattern: A B C A B C A …",
+      "a": "3",
+      "no": {
+       "2": "breaks-the-pattern",
+       "7": "forgets-a-direction"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Pattern: ● ○ ○ ● ○ ○ ● …",
+      "a": "● ○ ○",
+      "no": {
+       "● ○": "breaks-the-pattern",
+       "● ○ ○ ●": "forgets-a-direction"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Row: ● ○ ● ● ○ ○ ● ○ ○ ○",
+      "a": "No, nothing repeats.",
+      "no": {
+       "Yes, it has only two signs.": "atoms-not-pattern",
+       "Yes, it is in a line.": "trusts-the-outside"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A crate holds oranges, each in the dip between those below.",
+      "a": "a metal crystal",
+      "no": {
+       "window glass": "breaks-the-pattern",
+       "a gas": "forgets-a-direction"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A heap of tangled threads",
+      "a": "many plastics",
+      "no": {
+       "table salt": "breaks-the-pattern",
+       "a diamond": "only-gems"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A grain of salt is 0.3 mm wide; the ions lie 0.28 millionths of a mm apart.",
+      "a": "a million",
+      "no": {
+       "a hundred": "forgets-a-direction",
+       "ten": "breaks-the-pattern"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Two clear grains: one is a cube, one a long block with slanted ends.",
+      "a": "two different patterns",
+      "no": {
+       "one is a real crystal, one is a fake": "only-gems",
+       "one was carved": "trusts-the-outside"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A crystal grows in a crowded pot and ends up with no neat faces.",
+      "a": "Yes, the inside is ordered.",
+      "no": {
+       "No, a crystal needs neat faces.": "trusts-the-outside",
+       "Only if it is clear.": "only-gems"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A ruby and a colorless sapphire: both are Al₂O₃.",
+      "a": "a little chromium in the pattern",
+      "no": {
+       "a different grid of glass": "trusts-the-outside",
+       "aluminum that has rusted": "atoms-not-pattern"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A wall of bricks",
+      "a": "one brick with its joint",
+      "no": {
+       "the whole wall": "forgets-a-direction",
+       "the paint on the wall": "trusts-the-outside"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Rubber stretches, salt shatters.",
+      "a": "Rubber is tangled, salt is a grid.",
+      "no": {
+       "Rubber has softer atoms than salt has.": "atoms-not-pattern",
+       "Salt is a gem, rubber is not.": "only-gems"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "A shop sells “healing crystals”.",
+      "a": "something about its order",
+      "no": {
+       "that the stone can heal": "only-gems",
+       "that it is rare": "trusts-the-outside"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "ordered-or-not",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "c": "a repeating pattern",
+     "a": "no repeating pattern",
+     "d": "it does not tell"
+    },
+    "items": [
+     {
+      "t": "X-rays pass through and give a regular set of dots.",
+      "g": "c",
+      "e": {
+       "a": "tell-as-a",
+       "d": "tell-as-d"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "It is a grain of table salt.",
+      "g": "c",
+      "e": {
+       "a": "tell-as-a",
+       "d": "tell-as-d"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "It is an ice cube.",
+      "g": "c",
+      "e": {
+       "a": "tell-as-a",
+       "d": "tell-as-d"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "It is a copper pipe.",
+      "g": "c",
+      "e": {
+       "a": "tell-as-a",
+       "d": "tell-as-d"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Every carbon in it is joined to four others, again and again.",
+      "g": "c",
+      "e": {
+       "a": "tell-as-a",
+       "d": "tell-as-d"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Two kinds of ion take turns in all three directions.",
+      "g": "c",
+      "e": {
+       "a": "tell-as-a",
+       "d": "tell-as-d"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "It is table sugar, even ground to powder.",
+      "g": "c",
+      "e": {
+       "a": "tell-as-a",
+       "d": "tell-as-d"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "It is quartz from a mountain.",
+      "g": "c",
+      "e": {
+       "a": "tell-as-a",
+       "d": "tell-as-d"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "It melts at one exact temperature, and no part softens earlier.",
+      "g": "c",
+      "e": {
+       "a": "tell-as-a",
+       "d": "tell-as-d"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Move a certain step in any direction, and all looks the same again.",
+      "g": "c",
+      "e": {
+       "a": "tell-as-a",
+       "d": "tell-as-d"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "It is a flake of snow.",
+      "g": "c",
+      "e": {
+       "a": "tell-as-a",
+       "d": "tell-as-d"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "It is a window pane.",
+      "g": "a",
+      "e": {
+       "c": "tell-as-c",
+       "d": "tell-as-d"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "When a lab warms it, it gets softer little by little.",
+      "g": "a",
+      "e": {
+       "c": "tell-as-c",
+       "d": "tell-as-d"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "It is black volcanic glass.",
+      "g": "a",
+      "e": {
+       "c": "tell-as-c",
+       "d": "tell-as-d"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Its long molecules lie tangled like cooked noodles.",
+      "g": "a",
+      "e": {
+       "c": "tell-as-c",
+       "d": "tell-as-d"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "It cooled so fast that the particles stuck where they were.",
+      "g": "a",
+      "e": {
+       "c": "tell-as-c",
+       "d": "tell-as-d"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "It is a rubber band.",
+      "g": "a",
+      "e": {
+       "c": "tell-as-c",
+       "d": "tell-as-d"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "It is amber, the hard resin of ancient trees.",
+      "g": "a",
+      "e": {
+       "c": "tell-as-c",
+       "d": "tell-as-d"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "X-rays give only a blurred ring, no sharp dots.",
+      "g": "a",
+      "e": {
+       "c": "tell-as-c",
+       "d": "tell-as-d"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "It is a glass marble, as round and clear as can be.",
+      "g": "a",
+      "e": {
+       "c": "tell-as-c",
+       "d": "tell-as-d"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Its particles are as mixed up as in a liquid, but stay put.",
+      "g": "a",
+      "e": {
+       "c": "tell-as-c",
+       "d": "tell-as-d"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "It is clear, hard candy.",
+      "g": "a",
+      "e": {
+       "c": "tell-as-c",
+       "d": "tell-as-d"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "It is clear, and you can read through it.",
+      "g": "d",
+      "e": {
+       "c": "tell-as-c",
+       "a": "tell-as-a"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "It has flat faces that somebody has polished.",
+      "g": "d",
+      "e": {
+       "c": "tell-as-c",
+       "a": "tell-as-a"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "It sparkles in a ring.",
+      "g": "d",
+      "e": {
+       "c": "tell-as-c",
+       "a": "tell-as-a"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "It is hard and breaks when it falls.",
+      "g": "d",
+      "e": {
+       "c": "tell-as-c",
+       "a": "tell-as-a"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "It costs a lot in the shop.",
+      "g": "d",
+      "e": {
+       "c": "tell-as-c",
+       "a": "tell-as-a"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "It is white.",
+      "g": "d",
+      "e": {
+       "c": "tell-as-c",
+       "a": "tell-as-a"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The label says “crystal”.",
+      "g": "d",
+      "e": {
+       "c": "tell-as-c",
+       "a": "tell-as-a"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "It is heavy for its size.",
+      "g": "d",
+      "e": {
+       "c": "tell-as-c",
+       "a": "tell-as-a"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "It is found in the ground.",
+      "g": "d",
+      "e": {
+       "c": "tell-as-c",
+       "a": "tell-as-a"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "It does not dissolve in water.",
+      "g": "d",
+      "e": {
+       "c": "tell-as-c",
+       "a": "tell-as-a"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "It holds silicon and oxygen.",
+      "g": "d",
+      "e": {
+       "c": "tell-as-c",
+       "a": "tell-as-a"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "smallest-piece",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "colors take turns like a checkerboard",
+      "a": "2 by 2 is the easiest; shifted by a slanted step, 2 squares are enough",
+      "s": "leave one square empty, as in a real crystal with a gap"
+     },
+     {
+      "r": "each row: color 1, color 1, color 2, and so on; all rows alike",
+      "a": "3 squares in a row",
+      "s": "swap two squares in the middle"
+     },
+     {
+      "r": "row 1 all color 1, row 2 all color 2, and so on",
+      "a": "2 squares, one above the other",
+      "s": "bend one row by one square, like a slipped layer"
+     },
+     {
+      "r": "color 1 in every second square of every second row, the rest color 2",
+      "a": "2 by 2 with one square of color 1",
+      "s": "color one wrong square, like the chromium in a ruby"
+     },
+     {
+      "r": "row 1: 1 2 3 of three signs again and again; each next row starts one sign later",
+      "a": "3 squares in a row, shifted with each row; or 3 by 3",
+      "s": "let one row start at the wrong sign"
+     }
+    ]
+   },
+   "materials": "squared paper, two colored pencils",
+   "setup": "fill a field of 8 by 8 squares with this rule: {r}",
+   "ask": "draw a frame round the smallest piece that builds the whole field when it is only shifted | count what is in it | compare: {a} | now spoil the field in one spot: {s} | write whether the rest is still ordered",
+   "watch": [
+    {
+     "see": "your piece is larger than needed",
+     "means": "it also builds the field",
+     "next": "try to cut it in half"
+    },
+    {
+     "see": "your piece leaves gaps when it is shifted",
+     "means": "it does not repeat",
+     "next": "lay tracing paper over it and move it"
+    },
+    {
+     "see": "you ask how a crystal can have flaws",
+     "means": "real ones have many",
+     "next": "the pattern goes on around the flaw"
+    }
+   ],
+   "safety": "paper only"
+  },
+  {
+   "id": "mend-the-crystal-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Crystals are rare, clear stones.",
+      "e": "salt, sugar, ice and nearly every metal are crystals"
+     },
+     {
+      "x": "You know a crystal by its flat faces.",
+      "e": "cut glass has faces and no order; a steel spoon has order and no faces"
+     },
+     {
+      "x": "Glass is just a very pure crystal.",
+      "e": "glass has no repeating pattern"
+     },
+     {
+      "x": "Glass is a liquid that flows slowly down the window.",
+      "e": "glass is a solid without order; old panes were uneven when they were made"
+     },
+     {
+      "x": "Diamond is hard because carbon atoms are hard.",
+      "e": "graphite has the same atoms and is soft; the pattern makes the difference"
+     },
+     {
+      "x": "Snowflakes are six-sided because water has six atoms.",
+      "e": "H₂O has three atoms; the order in ice is six-sided"
+     }
+    ]
+   },
+   "materials": "paper and pencil; if you like, a few grains of salt and of sugar on dark paper, seen through a phone camera zoomed in",
+   "setup": "a sign in a shop says: “{x}”",
+   "ask": "name one thing that fits and one that breaks it | compare: {e} | rewrite the sign so that it speaks about the inside | say what one could measure to check it",
+   "watch": [
+    {
+     "see": "you look at the grains and find rounded ones",
+     "means": "they rubbed against each other in the box",
+     "next": "look for the few with sharp corners"
+    },
+    {
+     "see": "you write “crystals are ordered”",
+     "means": "say what is ordered and that it repeats",
+     "next": "add: particles, repeating, in all directions"
+    }
+   ],
+   "safety": "taste nothing that was on the paper and wipe the table; use no magnifying glass in the sun, and never look at the sun with it: it can start a fire and burn the eye"
+  }
+ ],
+ "lines": {
+  "num.i1": "what stands in place 9? | Tap one. Then tap the check mark.",
+  "num.i1.why": "odd places are Na⁺",
+  "num.i2": "what lies right above a Na⁺? | Tap one. Then tap the check mark.",
+  "num.i2.why": "the pattern takes turns upward too",
+  "num.i3": "how many nearest neighbors has one ion in the layer? | Tap one. Then tap the check mark.",
+  "num.i3.why": "left, right, front, back",
+  "num.i4": "how many nearest neighbors has it? | Tap one. Then tap the check mark.",
+  "num.i4.why": "4 in the layer, 1 above, 1 below",
+  "num.i5": "how many of them lie in one flat layer with it? | Tap one. Then tap the check mark.",
+  "num.i5.why": "they point to the corners of a pyramid, so it is stiff in all directions",
+  "num.i6": "why is one soft and one hard? | Tap one. Then tap the check mark.",
+  "num.i6.why": "layers that slide, or a net in all directions",
+  "num.i7": "what in its pattern explains that? | Tap one. Then tap the check mark.",
+  "num.i7.why": "strong within a layer, weak between layers",
+  "num.i8": "what tells them apart for sure? | Tap one. Then tap the check mark.",
+  "num.i8.why": "glass has no repeating order",
+  "num.i9": "is it a crystal? | Tap one. Then tap the check mark.",
+  "num.i9.why": "the shape was made from outside",
+  "num.i10": "is steel crystalline? | Tap one. Then tap the check mark.",
+  "num.i10.why": "nearly all metals are",
+  "num.i11": "is it still crystalline? | Tap one. Then tap the check mark.",
+  "num.i11.why": "breaking makes the pieces smaller, not disordered",
+  "num.i12": "why flat? | Tap one. Then tap the check mark.",
+  "num.i12.why": "the break runs between the layers",
+  "num.i13": "where does the six come from? | Tap one. Then tap the check mark.",
+  "num.i13.why": "water has three atoms; the order in ice is hexagonal",
+  "num.i14": "what is wrong? | Tap one. Then tap the check mark.",
+  "num.i14.why": "each molecule is bent: H–O–H",
+  "num.i15": "what does that suggest? | Tap one. Then tap the check mark.",
+  "num.i15.why": "in a crystal all places are alike and give way together",
+  "num.i16": "what does that suggest? | Tap one. Then tap the check mark.",
+  "num.i16.why": "a repeating pattern gives one melting point",
+  "num.i17": "why did no pattern form? | Tap one. Then tap the check mark.",
+  "num.i17.why": "a factory cools it fast, so it becomes a glassy solid of sugar",
+  "num.i18": "where are the crystals larger? | Tap one. Then tap the check mark.",
+  "num.i18.why": "slow cooling gives particles time to find their places",
+  "num.i19": "what differs? | Tap one. Then tap the check mark.",
+  "num.i19.why": "obsidian cooled too fast for order",
+  "num.i20": "how long is the piece that repeats? | Tap one. Then tap the check mark.",
+  "num.i20.why": "A B C",
+  "num.i21": "which piece builds the row by repeating? | Tap one. Then tap the check mark.",
+  "num.i21.why": "the fourth sign starts the next piece",
+  "num.i22": "is this a crystal in one direction? | Tap one. Then tap the check mark.",
+  "num.i22.why": "the pieces grow or change",
+  "num.i23": "what kind of solid is this a picture of? | Tap one. Then tap the check mark.",
+  "num.i23.why": "equal balls packed tightly in layers",
+  "num.i24": "what kind of solid is this a picture of? | Tap one. Then tap the check mark.",
+  "num.i24.why": "long molecules without order",
+  "num.i25": "about how many ions stand along one edge? | Tap one. Then tap the check mark.",
+  "num.i25.why": "0.3 ÷ 0.00000028 is about 1,070,000",
+  "num.i26": "what may explain that? | Tap one. Then tap the check mark.",
+  "num.i26.why": "each stuff grows in its own way",
+  "num.i27": "is it still a crystal? | Tap one. Then tap the check mark.",
+  "num.i27.why": "neighbors were in the way",
+  "num.i28": "what makes a ruby red? | Tap one. Then tap the check mark.",
+  "num.i28.why": "a few places are taken by another ion",
+  "num.i29": "what is the repeating piece of a crystal like in this picture? | Tap one. Then tap the check mark.",
+  "num.i29.why": "repeat it and you get the wall",
+  "num.i30": "what fits both facts? | Tap one. Then tap the check mark.",
+  "num.i30.why": "when a grid shifts, like charges meet",
+  "num.i31": "what does the word “crystal” say in science? | Tap one. Then tap the check mark.",
+  "num.i31.why": "the word is about order, no more; for an illness ask a doctor",
+  "tell.r1": "that is the best proof",
+  "tell.r2": "sodium and chloride ions take turns",
+  "tell.r3": "water molecules in a six-sided order, also when the cube is cloudy",
+  "tell.r4": "tiny grains, each one ordered",
+  "tell.r5": "diamond",
+  "tell.r6": "an ionic grid",
+  "tell.r7": "each speck is ordered",
+  "tell.r8": "silicon and oxygen in an order",
+  "tell.r9": "all places are held alike",
+  "tell.r10": "that is the definition",
+  "tell.r11": "single crystals of ice, or many stuck together",
+  "tell.r12": "glass",
+  "tell.r13": "places are held differently",
+  "tell.r14": "the lava cooled too fast",
+  "tell.r15": "many plastics",
+  "tell.r16": "no time for order",
+  "tell.r17": "tangled long molecules",
+  "tell.r18": "large molecules, mixed up and stuck in place",
+  "tell.r19": "no order over long distances",
+  "tell.r20": "glass",
+  "tell.r21": "a good description of glass",
+  "tell.r22": "sugar without order: cooled too fast",
+  "tell.r23": "both glass and quartz are",
+  "tell.r24": "cut glass has them too",
+  "tell.r25": "glass stones sparkle as well",
+  "tell.r26": "glass and salt both do",
+  "tell.r27": "price says nothing",
+  "tell.r28": "sugar is, and so is a plastic cup",
+  "tell.r29": "crystal glass is glass",
+  "tell.r30": "lead glass is heavy, too",
+  "tell.r31": "quartz is, and volcanic glass, too",
+  "tell.r32": "neither glass nor quartz does",
+  "tell.r33": "sand does, and window glass does",
+  "tell": "what does this tell you about the inside of the solid? | Tap one. Then tap the check mark.",
+  "tell.c": "the particles stand in an order that repeats",
+  "tell.a": "the particles are fixed but without order",
+  "tell.d": "color, shine, price, use or a cut shape say nothing about the order"
+ },
+ "jobs": {
+  "number or prediction": "go-on-with-the-pattern",
+  "sorting with counterexamples": "ordered-or-not",
+  "make": "smallest-piece",
+  "find the error": "mend-the-crystal-claim"
+ },
+ "left_out": {
+  "names of the crystal systems": "later course",
+  "growing crystals from hot solution": "needs hot water; not a task here"
+ },
+ "sources": [
+  "https://openstax.org/books/chemistry-2e/pages/10-5-the-solid-state-of-matter",
+  "https://openstax.org/books/chemistry-2e/pages/10-6-lattice-structures-in-crystalline-solids",
+  "http://www.snowcrystals.com/science/science.html"
+ ]
+}

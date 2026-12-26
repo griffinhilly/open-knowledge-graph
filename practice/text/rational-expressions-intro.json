@@ -1,0 +1,170 @@
+{
+ "title": "Fractions with polynomials",
+ "intro": "You are learning what may be canceled in a fraction with x, and which numbers x must never be.",
+ "errors": {
+  "cancels-terms": {
+   "means": "Only a factor of the whole top and the whole bottom may go.",
+   "next": "Test your result with a number for x."
+  },
+  "forgets-the-left-out-number": {
+   "means": "The first form has no value at one number, even after canceling.",
+   "next": "Ask which x makes the first bottom zero."
+  },
+  "looks-at-the-top": {
+   "means": "A zero on top gives the value 0, and only the bottom must not be zero.",
+   "next": "Put the number in and see."
+  },
+  "loses-the-one-below": {
+   "means": "Something divided by itself is 1, not 0.",
+   "next": "Try it with 7/7."
+  },
+  "takes-the-shortened-form": {
+   "means": "The left-out numbers come from the first bottom, not the shortened one.",
+   "next": "Go back to the first line."
+  },
+  "cancels-one-side-only": {
+   "means": "A factor goes from the top and the bottom together.",
+   "next": "Write out all the factors."
+  },
+  "leaves-out-zero-by-habit": {
+   "means": "The bottom must not be 0, which does not mean that x cannot be 0.",
+   "next": "Put x = 0 in and look at the bottom."
+  },
+  "cancels-too-much": {
+   "means": "Each x below takes away only one x on top.",
+   "next": "Write out all the factors."
+  },
+  "answers-another-question": {
+   "means": "In this story all the money is divided by the number of persons.",
+   "next": "Try it with 10 persons."
+  },
+  "moves-the-letter-to-the-top": {
+   "means": "Here x divides, so it stays below.",
+   "next": "Test with x = 3."
+  },
+  "doubts-nothing": {
+   "means": "A line holds a mistake, though the work looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to that answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  },
+  "does-not-test-the-claim": {
+   "means": "At your number both sides are equal. One such number cannot show that the claim fails, or that it always holds.",
+   "next": "Look for a number where the two sides differ."
+  }
+ },
+ "tasks": {
+  "factor-then-cancel": {
+   "title": "Factor, then cancel",
+   "about": "This checks that you can factor the top and cancel. Type what is left without parentheses, such as x − 3."
+  },
+  "see-the-factors": {
+   "title": "See the factors",
+   "about": "This checks that you can turn a sum into factors. Type two pairs of parentheses, such as (x + 3)(x − 5), in any order."
+  },
+  "may-it-be-canceled": {
+   "title": "May it be canceled?",
+   "about": "This checks canceling, left-out numbers, number tests and slips. The sign ≠ means “is not equal to”."
+  },
+  "a-table-with-a-hole": {
+   "title": "A table with a hole",
+   "materials": "squared paper, a pencil, a ruler",
+   "setup": "The fraction is {f}.",
+   "say": "1. Make a table for x = {t}. Put each number into top and bottom, and divide.\n2. What happens at one place? Check: {g}.\n3. Factor, cancel and write the short form. Check: {s}. Fill in a second row for it.\n4. Where do the two rows differ?\n5. Draw the points of the first row along a ruler. Put an open circle at {p}.\n6. Somebody writes “{s} for every x”. Which word is wrong?\n7. Invent such a fraction with a gap at x = 4.",
+   "watch": [
+    {
+     "see": "If your fraction gives 0 at the gap:",
+     "means": "0/0 has no value, while 0/5 would be 0.",
+     "next": "Look at the bottom first."
+    },
+    {
+     "see": "If the rows differ in many places:",
+     "means": "A sign went wrong in the factors.",
+     "next": "Multiply your factors out."
+    },
+    {
+     "see": "If your points do not lie on a line:",
+     "means": "One value is wrong.",
+     "next": "Check a negative x, since its square is positive."
+    },
+    {
+     "see": "If your own fraction has no gap:",
+     "means": "Its bottom must be 0 at x = 4.",
+     "next": "Put x − 4 below and also on top."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "ratio.i1": "What is it for x ≠ −2? Tap one. Then tap the check mark.",
+  "ratio.i1.why": "The top is (x + 2)(x − 2). Test x = 3: 5/5 = 1 and 3 − 2 = 1.",
+  "ratio.i2": "Can it be made shorter? Tap one. Then tap the check mark.",
+  "ratio.i2.why": "The x is added here, not multiplied. At x = 1 the value is 3/5.",
+  "ratio.i3": "What is left? Tap one. Then tap the check mark.",
+  "ratio.i3.why": "3x is a factor of both: 3x · 1 and 3x · 2.",
+  "ratio.i4": "Which number is left out? Tap one. Then tap the check mark.",
+  "ratio.i4.why": "The bottom x − 3 is 0 for x = 3.",
+  "ratio.i5": "What happens at x = 5? Tap one. Then tap the check mark.",
+  "ratio.i5.why": "0/6 is 0. The number left out is −1.",
+  "ratio.i6": "Which numbers are left out? Tap one. Then tap the check mark.",
+  "ratio.i6.why": "The bottom is x² − 9 = (x + 3)(x − 3).",
+  "ratio.i7": "Which numbers are left out? Tap one. Then tap the check mark.",
+  "ratio.i7.why": "The bottom x² + 1 is at least 1, so it is never 0.",
+  "ratio.i8": "Is this true at x = 3? Tap one. Then tap the check mark.",
+  "ratio.i8.why": "At 3 the left side is 0/0. Everywhere else both agree.",
+  "ratio.i9": "What is it? Tap one. Then tap the check mark.",
+  "ratio.i9.why": "Something divided by itself is 1, if it is not 0.",
+  "ratio.i10": "What is it for x ≠ −5? Tap one. Then tap the check mark.",
+  "ratio.i10.why": "The top is x(x + 5), so the factor x + 5 goes.",
+  "ratio.i11": "Which number is it always? Tap one. Then tap the check mark.",
+  "ratio.i11.why": "Top and bottom are opposites. At x = 5: 2/(−2).",
+  "ratio.i12": "Divide. What comes out? Tap one. Then tap the check mark.",
+  "ratio.i12.why": "2(x + 3) / 2. Both terms have the factor 2.",
+  "ratio.i13": "Can the 6 be canceled? Tap one. Then tap the check mark.",
+  "ratio.i13.why": "At x = 6 it is 12/6 = 2. The other two give 6 and 7.",
+  "ratio.i14": "What do you do first? Tap one. Then tap the check mark.",
+  "ratio.i14.why": "(x + 3)(x + 4) / (x + 3) is x + 4 for x ≠ −3.",
+  "ratio.i15": "Which x shows that it does not? Tap one. Then tap the check mark.",
+  "ratio.i15.why": "At 2 the fraction is 5/3, not 2. At 1 both are 1, so that test shows no difference. At −1 it has no value.",
+  "ratio.i16": "Which numbers are left out? Tap one. Then tap the check mark.",
+  "ratio.i16.why": "Canceling x + 1 does not bring −1 back.",
+  "ratio.i17": "Cancel what is shared. What is left? Tap one. Then tap the check mark.",
+  "ratio.i17.why": "4x² = 2x · 2x.",
+  "ratio.i18": "What does (60 + 8x) / x tell you? Tap one. Then tap the check mark.",
+  "ratio.i18.why": "All the money is divided by all the persons. With 0 persons there is no cost for each.",
+  "ratio.i19": "What is another way to write it? Tap one. Then tap the check mark.",
+  "ratio.i19.why": "Each term on top is divided by x. Ten persons: 6 + 8 = 14.",
+  "ratio.i20": "What is it, for the numbers that are allowed? Tap one. Then tap the check mark.",
+  "ratio.i20.why": "(x + 5)(x − 5) / (x(x + 5)). Left out are 0 and −5.",
+  "ratio.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "ratio.i21.why": "The result x + 1 is right, but 1 stays left out.",
+  "ratio.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "ratio.i22.why": "In x − 6 the x is a term, not a factor, so line 3 is the end.",
+  "ratio.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "ratio.i23.why": "Only the factor x − 4 goes, so 3 is left. That x is not 4 was written down.",
+  "ratio.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "ratio.i24.why": "The sum must be 5: (x + 2)(x + 3). Then x + 3 is left.",
+  "ratio.i25": "What was canceled here? Tap one. Then tap the check mark.",
+  "ratio.i25.why": "6 · 2 and 6 · 3. With letters it works the same way.",
+  "ratio.i26": "Why can only the first one be shortened? Tap one. Then tap the check mark.",
+  "ratio.i26.why": "In the second one x is only a part of two sums.",
+  "ratio.i27": "What does it look like? Tap one. Then tap the check mark.",
+  "ratio.i27.why": "Only the point at x = −2 is missing.",
+  "ratio.i28": "Which bottom fits? Tap one. Then tap the check mark.",
+  "ratio.i28.why": "The product is 0 exactly at 4 and −1.",
+  "ratio.i29": "What is it? Tap one. Then tap the check mark.",
+  "ratio.i29.why": "Only the factor 2 is shared. At x = 3 it is 1.",
+  "ratio.i30": "What is it? Tap one. Then tap the check mark.",
+  "ratio.i30.why": "This is x(x + 1) / (x · x), so one x stays below."
+ }
+}

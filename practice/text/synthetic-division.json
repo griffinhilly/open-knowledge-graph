@@ -1,0 +1,165 @@
+{
+ "title": "Synthetic division",
+ "intro": "You are learning a short way to divide a polynomial by x − c, with numbers only.",
+ "errors": {
+  "distrusts-the-scheme": {
+   "means": "The short way gives just as much. It is the same work without letters.",
+   "next": "Do one example both ways."
+  },
+  "does-not-order-the-powers": {
+   "means": "You wrote the numbers as they stood. The greatest power comes first.",
+   "next": "Put the terms in order first."
+  },
+  "doubts-a-true-statement": {
+   "means": "You said no to a statement that holds, maybe because it looked odd.",
+   "next": "Test the statement with small numbers."
+  },
+  "forgets-to-multiply": {
+   "means": "You added the number in the box itself. First multiply the last bottom number by it.",
+   "next": "Say “times, plus” at each step."
+  },
+  "ignores-the-number-before-x": {
+   "means": "You put the plain number in the box. It must make the divisor 0.",
+   "next": "Take the number before x out first."
+  },
+  "keeps-the-old-degree": {
+   "means": "Your quotient starts at the wrong power. Dividing lowers the degree by one.",
+   "next": "Work out x³ ÷ x."
+  },
+  "leaves-out-a-zero": {
+   "means": "Your row is too short or too long. Each missing power needs a 0.",
+   "next": "Count: degree plus one."
+  },
+  "misreads-the-last-zero": {
+   "means": "A remainder of 0 means it divides evenly.",
+   "next": "Say which number is the remainder."
+  },
+  "misses-the-real-slip": {
+   "means": "You named a step that is right, or passed over the wrong one.",
+   "next": "Compare each line with the line above it."
+  },
+  "mixes-up-two-terms": {
+   "means": "You took one word or number for the one beside it.",
+   "next": "Say in your own words what each one means."
+  },
+  "puts-the-remainder-into-the-quotient": {
+   "means": "You used the last number in the quotient. It is what is left over.",
+   "next": "Draw a line before it."
+  },
+  "puts-the-wrong-sign-in-the-box": {
+   "means": "You copied the number from the divisor. The box holds its zero.",
+   "next": "Ask for which x the divisor is 0."
+  },
+  "slips-at-a-zero": {
+   "means": "A step with 0 went wrong. 0 times the box is 0.",
+   "next": "Write the 0 down and add."
+  },
+  "subtracts-as-in-long-division": {
+   "means": "You took away instead of adding. The sign is already turned in the box.",
+   "next": "Add in every column."
+  },
+  "uses-it-for-a-square-divisor": {
+   "means": "One number cannot stand for this divisor. The box belongs to x − c.",
+   "next": "Factor the divisor."
+  }
+ },
+ "tasks": {
+  "multiply-then-add": {
+   "title": "Multiply, then add",
+   "about": "This checks the basic step of synthetic division. Type a number."
+  },
+  "divide-without-rest": {
+   "title": "Divide without a remainder",
+   "about": "This checks that you can find a quotient. Type it like x−4."
+  },
+  "numbers-in-a-row": {
+   "title": "Numbers in a row",
+   "about": "This checks the box, the row, how to read the result and common slips."
+  },
+  "two-ways-side-by-side": {
+   "title": "Two ways side by side",
+   "materials": "A sheet of paper folded down the middle, a pencil and a colored pencil.",
+   "setup": "On the left you do long division, on the right synthetic division. Both times divide {f} by {d}.",
+   "say": "Left: divide with letters, row by row. Right: write the box {c} and the row {r}.\nBring the first number down, multiply by {c}, add, and go on. Check the middle row, {n}, and the bottom row, {b}.\nRead off the result and check: {q}.\nCircle in color each number on the left that you also find on the right.\nWhich signs differ, and why?\nCheck your work: multiply {d} by the quotient and add the remainder.",
+   "watch": [
+    {
+     "see": "If the two sides give different results:",
+     "means": "Most often a 0 is missing or the box has the wrong sign.",
+     "next": "Count the numbers in the row: one more than the degree."
+    },
+    {
+     "see": "If all signs in the middle row are turned:",
+     "means": "That is right, since the box holds the opposite sign and so you add.",
+     "next": "Compare one step on both sides."
+    },
+    {
+     "see": "If you wrote the last number into the quotient:",
+     "means": "It is the remainder.",
+     "next": "Draw a line before the last number."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "syn.i1": "Which number stands in the box? Tap one. Then tap the check mark.",
+  "syn.i1.why": "x + 6 is x − (−6), and at −6 it is 0.",
+  "syn.i2": "Which number stands in the box? Tap one. Then tap the check mark.",
+  "syn.i2.why": "At 9 the divisor is 0.",
+  "syn.i3": "Which number stands in the box? Tap one. Then tap the check mark.",
+  "syn.i3.why": "x is x − 0. Every number is simply brought down.",
+  "syn.i4": "Which row do you write? Tap one. Then tap the check mark.",
+  "syn.i4.why": "The powers 3 and 2 are missing. Degree 4 needs five numbers.",
+  "syn.i5": "How many numbers stand in the row? Tap one. Then tap the check mark.",
+  "syn.i5.why": "From x⁵ down to the plain number there are six places.",
+  "syn.i6": "Which row do you write? Tap one. Then tap the check mark.",
+  "syn.i6.why": "Order the powers first: 2x³ − x² + 0x + 4.",
+  "syn.i7": "What is the next bottom number? Tap one. Then tap the check mark.",
+  "syn.i7.why": "3 · 2 = 6, and 1 + 6 = 7.",
+  "syn.i8": "What is the next bottom number? Tap one. Then tap the check mark.",
+  "syn.i8.why": "1 · (−3) = −3, and 5 − 3 = 2.",
+  "syn.i9": "What is the last bottom number? Tap one. Then tap the check mark.",
+  "syn.i9.why": "0 · 4 = 0, and 7 + 0 = 7.",
+  "syn.i10": "What is the quotient? Tap one. Then tap the check mark.",
+  "syn.i10.why": "The last 1 is the remainder. The others begin one degree lower.",
+  "syn.i11": "What does the bottom row tell you? Tap one. Then tap the check mark.",
+  "syn.i11.why": "The last number is the remainder, and it is 0. It was x³ + 8.",
+  "syn.i12": "What is the quotient? Tap one. Then tap the check mark.",
+  "syn.i12.why": "1x² + 0x + 0, and the remainder is 5.",
+  "syn.i13": "What is the bottom row? Tap one. Then tap the check mark.",
+  "syn.i13.why": "Row 1, 0, −6, 4 with the box 2.",
+  "syn.i14": "What is the bottom row? Tap one. Then tap the check mark.",
+  "syn.i14.why": "1 · (−5) = −5, 3 − 5 = −2, (−2)(−5) = 10, −10 + 10 = 0.",
+  "syn.i15": "What is the quotient? Tap one. Then tap the check mark.",
+  "syn.i15.why": "Row 1, 0, 0, 0, −1 gives 1, 1, 1, 1, 0.",
+  "syn.i16": "Can you use the box with one number? Tap one. Then tap the check mark.",
+  "syn.i16.why": "It is (x − 1)(x − 2). You could do two rounds, one for 1 and one for 2.",
+  "syn.i17": "How can you still use synthetic division? Tap one. Then tap the check mark.",
+  "syn.i17.why": "2x − 6 = 2(x − 3). The remainder stays as it is.",
+  "syn.i18": "Why is this right? Tap one. Then tap the check mark.",
+  "syn.i18.why": "x − 2 becomes 2. So minus (−2) times a number becomes plus 2 times it.",
+  "syn.i19": "What does the first bottom number always equal? Tap one. Then tap the check mark.",
+  "syn.i19.why": "Nothing has been added to it yet: 5.",
+  "syn.i20": "Which degree was divided? Tap one. Then tap the check mark.",
+  "syn.i20.why": "Degree 3 has four numbers. The first comes down, three more follow.",
+  "syn.i21": "Which statement is right? Tap one. Then tap the check mark.",
+  "syn.i21.why": "It leaves out the letters, not the steps.",
+  "syn.i22": "What is it, multiplied out? Tap one. Then tap the check mark.",
+  "syn.i22.why": "Read from inside: times x, then add. Synthetic division does just that with a number for x.",
+  "syn.i23": "What did Kim really divide? Tap one. Then tap the check mark.",
+  "syn.i23.why": "Three numbers mean degree 2. The 0 for x is missing.",
+  "syn.i24": "How can Sam check it? Tap one. Then tap the check mark.",
+  "syn.i24.why": "It gives x² + 2x + 1, the polynomial of the row.",
+  "syn.i25": "What went wrong? Tap one. Then tap the check mark.",
+  "syn.i25.why": "With −2 you get 1, −9, 21.",
+  "syn.i26": "What went wrong? Tap one. Then tap the check mark.",
+  "syn.i26.why": "Row 1, 0, −2, 1 gives 1, 3, 7, 22.",
+  "syn.i27": "What went wrong? Tap one. Then tap the check mark.",
+  "syn.i27.why": "−1 + 6 = 5, then 4 + 15 = 19.",
+  "syn.i28": "What went wrong? Tap one. Then tap the check mark.",
+  "syn.i28.why": "The last number is the remainder, and the degree drops by one.",
+  "syn.i29": "What is the last bottom number? Tap one. Then tap the check mark.",
+  "syn.i29.why": "4, 40, 407. It is 4 · 10² + 0 · 10 + 7, the number 407.",
+  "syn.i30": "What is the last bottom number then? Tap one. Then tap the check mark.",
+  "syn.i30.why": "Times 1 changes nothing, so you only add."
+ }
+}

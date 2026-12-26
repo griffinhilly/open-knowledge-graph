@@ -1,0 +1,154 @@
+{
+ "title": "Compound inequalities",
+ "intro": "You are learning what “and” and “or” do when two inequalities are joined.",
+ "errors": {
+  "forgets-one-part": {
+   "means": "All three parts stay in balance only if each gets the same step.",
+   "next": "Write the step under each of the parts."
+  },
+  "thinks-there-is-always-one": {
+   "means": "No number can be in both stretches here.",
+   "next": "Try to name one number that fits both."
+  },
+  "mixes-up-none-and-all": {
+   "means": "“And” can leave nothing, and “or” can take in everything.",
+   "next": "Test 5 in both parts."
+  },
+  "writes-an-impossible-chain": {
+   "means": "A chain says that the left end is less than the right end.",
+   "next": "Read only the two outer numbers."
+  },
+  "answers-the-opposite-side": {
+   "means": "You named the numbers that the question does not ask for.",
+   "next": "Test a number such as 20 in the story."
+  },
+  "reads-or-as-only-one": {
+   "means": "In mathematics “or” means at least one, and both is fine too.",
+   "next": "Read it as “at least one of these is true”."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim may have sounded right, but it was not tried.",
+   "next": "Put numbers in, or try one case."
+  },
+  "doubts-nothing": {
+   "means": "A line holds a mistake, though the work looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to that answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "between-two-numbers": {
+   "title": "Between two numbers",
+   "about": "This checks that you can solve a chain of two signs and pick its number line."
+  },
+  "one-piece-at-a-time": {
+   "title": "One part at a time",
+   "about": "This checks that you can solve one part, and turn the sign where needed."
+  },
+  "both-or-at-least-one": {
+   "title": "Both or at least one",
+   "about": "This checks “and” against “or” in stories, empty and full solutions, and slips."
+  },
+  "two-colors-on-one-line": {
+   "title": "Two colors, one line",
+   "materials": "paper, a ruler, two colored pencils",
+   "setup": "The two parts are {p} and {q}.",
+   "say": "1. Solve each part by itself. Check: {s}.\n2. Draw a number line from −8 to 8. Color the first solution above it and the second below, with the right circles.\n3. Where are both colors? That is “and”. Check: {a}.\n4. Where is at least one color? That is “or”. Check: {o}.\n5. Test the number {t} in both parts. Does it fit your drawing?\n6. Turn both signs around and solve again. What are “and” and “or” now?\n7. Write two sentences: which word can only shrink the stretch, and which only widen it?",
+   "watch": [
+    {
+     "see": "If the overlap is empty:",
+     "means": "That can be right, and then “and” has no solution.",
+     "next": "Look for one number that has both colors."
+    },
+    {
+     "see": "If you left the overlap out of “or”:",
+     "means": "The word “or” includes both.",
+     "next": "Draw a pencil line wherever there is at least one color."
+    },
+    {
+     "see": "If a circle is filled for < or >:",
+     "means": "A filled circle would make the end a solution.",
+     "next": "Put the end number into its part."
+    },
+    {
+     "see": "If “and” and “or” change shape after turning the signs:",
+     "means": "That is right, because a piece and a gap change places.",
+     "next": "Test 0 and the two ends."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "comp.i1": "How is it written in short? Tap one. Then tap the check mark.",
+  "comp.i1.why": "The solutions lie between −3 and 7, with the smaller number on the left.",
+  "comp.i2": "Solve it in two steps. What comes out? Tap one. Then tap the check mark.",
+  "comp.i2.why": "Take 1 from all three parts, then halve all three.",
+  "comp.i3": "What are the solutions? Tap one. Then tap the check mark.",
+  "comp.i3.why": "No number is above 8 and below 3 at once.",
+  "comp.i4": "What are the solutions? Tap one. Then tap the check mark.",
+  "comp.i4.why": "Each number is below 10 or above 2, and 5 is both.",
+  "comp.i5": "Which number is a solution? Tap one. Then tap the check mark.",
+  "comp.i5.why": "6 is above 5. One of the two is enough.",
+  "comp.i6": "Which one says the same? Tap one. Then tap the check mark.",
+  "comp.i6.why": "All numbers below 4 are below 9 anyway.",
+  "comp.i7": "Which one says the same? Tap one. Then tap the check mark.",
+  "comp.i7.why": "Both must hold, so the narrower one decides.",
+  "comp.i8": "Which line describes when it is safe? Tap one. Then tap the check mark.",
+  "comp.i8.why": "Both conditions must hold. “T < −5 or T > 40” says when it must be off. “T > −5 or T < 40” is true at every temperature.",
+  "comp.i9": "When does it ring? Tap one. Then tap the check mark.",
+  "comp.i9.why": "No temperature is both. One of them is enough for the alarm.",
+  "comp.i10": "Which end belongs to the solutions? Tap one. Then tap the check mark.",
+  "comp.i10.why": "The sign ≤ lets −4 in, and < keeps 2 out.",
+  "comp.i11": "How many are there? Tap one. Then tap the check mark.",
+  "comp.i11.why": "−4, −3, −2, −1, 0 and 1.",
+  "comp.i12": "What are the solutions? Tap one. Then tap the check mark.",
+  "comp.i12.why": "Dividing by −2 turns the first sign.",
+  "comp.i13": "Divide by −3. What comes out? Tap one. Then tap the check mark.",
+  "comp.i13.why": "Both signs turn: 2 > x > −3. From small to large that is −3 < x < 2.",
+  "comp.i14": "Where does x lie? Tap one. Then tap the check mark.",
+  "comp.i14.why": "Take 3 from all three parts.",
+  "comp.i15": "Which numbers fit? Tap one. Then tap the check mark.",
+  "comp.i15.why": "3 is the only number that is neither below nor above 3.",
+  "comp.i16": "Which numbers are left out? Tap one. Then tap the check mark.",
+  "comp.i16.why": "Every other number is above or below 3.",
+  "comp.i17": "Which word joins the two parts? Tap one. Then tap the check mark.",
+  "comp.i17.why": "Between means above one number and below the other.",
+  "comp.i18": "Mo is 5 and has a red card. Does Mo pay less? Tap one. Then tap the check mark.",
+  "comp.i18.why": "In mathematics “or” means at least one.",
+  "comp.i19": "Which one allows numbers that the other leaves out? Tap one. Then tap the check mark.",
+  "comp.i19.why": "“Or” takes in every number here, “and” only those between 1 and 6.",
+  "comp.i20": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "comp.i20.why": "The 5 comes off the right part too, which gives 6, so x < 2.",
+  "comp.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "comp.i21.why": "Times −1 turns both signs: 2 > x > −3, so −3 < x < 2.",
+  "comp.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "comp.i22.why": "Each part was solved by itself, and the “or” stayed.",
+  "comp.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "comp.i23.why": "The chain means “and”, and 6 < 2 is false. Two pieces cannot be written as one chain.",
+  "comp.i24": "Which line fits? Tap one. Then tap the check mark.",
+  "comp.i24.why": "60 and 79 both count.",
+  "comp.i25": "What is t? Tap one. Then tap the check mark.",
+  "comp.i25.why": "24 ≤ 3t ≤ 36, all three parts divided by 3.",
+  "comp.i26": "Where are the solutions of “blue or red”? Tap one. Then tap the check mark.",
+  "comp.i26.why": "The part with both colors belongs to it as well.",
+  "comp.i27": "What are the solutions? Tap one. Then tap the check mark.",
+  "comp.i27.why": "Above 5 is above 2 as well.",
+  "comp.i28": "Which numbers are meant? Tap one. Then tap the check mark.",
+  "comp.i28.why": "What is not between lies on one side or on the other. 2 and 6 were in, so now they are out.",
+  "comp.i29": "What is left? Tap one. Then tap the check mark.",
+  "comp.i29.why": "Where all three conditions hold.",
+  "comp.i30": "For which k is there no solution? Tap one. Then tap the check mark.",
+  "comp.i30.why": "Nothing lies between 5 and 5, so k = 5 leaves no number."
+ }
+}

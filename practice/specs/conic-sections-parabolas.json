@@ -1,0 +1,531 @@
+{
+ "topic": "conic-sections-parabolas",
+ "learner": "self",
+ "understand": {
+  "def": "a parabola is all points equally far from a point, the focus, and a line, the directrix",
+  "p": "p is the way from the vertex to the focus; the directrix is as far on the other side",
+  "eq": "(x − h)² = 4p(y − k) opens up or down, (y − k)² = 4p(x − h) opens right or left",
+  "sign": "p above 0: up or right; below 0: down or left",
+  "old": "y = ax² has p = 1/(4a)"
+ },
+ "can": {
+  "work": {
+   "claim": "produce",
+   "does": "reads the vertex"
+  },
+  "work2": {
+   "claim": "produce",
+   "does": "picks the graph of a parabola"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "finds focus, directrix and direction, tests the equal distances"
+  },
+  "show": {
+   "claim": "explain",
+   "does": "folds a parabola out of a sheet of paper and checks the equal distances"
+  }
+ },
+ "errors": {
+  "forgets-the-4": {
+   "looks": "takes 4p for p, or the reverse",
+   "suggests": "the number is 4 times the way to the focus",
+   "next": "divide it by 4"
+  },
+  "misjudges-a-distance": {
+   "looks": "counts one direction only",
+   "suggests": "to the focus use the right triangle, to the line go straight down",
+   "next": "work out both again"
+  },
+  "misses-the-real-slip": {
+   "looks": "names a step that is right",
+   "suggests": "the end was judged, not each line",
+   "next": "compare each line with the line above it"
+  },
+  "mixes-up-two-terms": {
+   "looks": "takes one term for its neighbor",
+   "suggests": "the two terms often stand side by side",
+   "next": "say in your own words what each term means"
+  },
+  "picks-an-equation-that-fits": {
+   "looks": "it opens up or down",
+   "suggests": "it must break the claim",
+   "next": "which letter is squared?"
+  },
+  "puts-point-and-line-on-one-side": {
+   "looks": "the line lies where the focus lies",
+   "suggests": "the vertex is in the middle",
+   "next": "draw vertex, focus and line"
+  },
+  "takes-the-vertex-for-the-focus": {
+   "looks": "stops at the vertex",
+   "suggests": "the focus lies p farther in",
+   "next": "go p from the vertex"
+  },
+  "turns-the-function-test-around": {
+   "looks": "looks at the wrong letter",
+   "suggests": "a function gives each x only one y",
+   "next": "find two points above each other"
+  },
+  "turns-wide-and-narrow-around": {
+   "looks": "thinks a far focus makes it narrow",
+   "suggests": "with a large p the curve rises slowly",
+   "next": "compare x² = 4y and x² = 40y at x = 4"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-the-square-is-zero",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "quadratic",
+   "items": 8,
+   "params": {
+    "forms": [
+     "vertexForm"
+    ]
+   },
+   "about_facts": "typed answer: x and y with a comma between them"
+  },
+  {
+   "id": "match-the-graph",
+   "can": "work2",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "graphPick",
+   "items": 8,
+   "params": {
+    "forms": [
+     "parabola"
+    ]
+   },
+   "about_facts": "four small graphs; find the vertex first, then the direction"
+  },
+  {
+   "id": "focus-and-line",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "par",
+    "items": [
+     {
+      "id": "i1",
+      "show": "x² = 8y",
+      "a": "(0, 2)",
+      "no": {
+       "(0, 8)": "forgets-the-4",
+       "(2, 0)": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "x² = 8y",
+      "a": "y = −2",
+      "no": {
+       "y = 2": "puts-point-and-line-on-one-side",
+       "x = −2": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "x² = −12y",
+      "a": "(0, −3)",
+      "no": {
+       "(0, 3)": "takes-the-wrong-sign",
+       "(0, −12)": "forgets-the-4"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "y² = 4x",
+      "a": "(1, 0)",
+      "no": {
+       "(0, 1)": "swaps-x-and-y",
+       "(4, 0)": "forgets-the-4"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "y² = −20x",
+      "a": "to the left",
+      "no": {
+       "to the right": "takes-the-wrong-sign",
+       "down": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "x² = −y",
+      "a": "down",
+      "no": {
+       "to the left": "swaps-x-and-y",
+       "up": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "(y − 2)² = −8(x + 1)",
+      "a": "to the left",
+      "no": {
+       "down": "swaps-x-and-y",
+       "to the right": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "(y − 2)² = −8(x + 1)",
+      "a": "(−1, 2)",
+      "no": {
+       "(2, −1)": "swaps-x-and-y",
+       "(1, −2)": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "(x − 3)² = 4(y − 1)",
+      "a": "(3, 2)",
+      "no": {
+       "(3, 1)": "takes-the-vertex-for-the-focus",
+       "(4, 1)": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "focus (0, 3), directrix y = −3",
+      "a": "x² = 12y",
+      "no": {
+       "x² = 3y": "forgets-the-4",
+       "y² = 12x": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "focus (−2, 0), directrix x = 2",
+      "a": "y² = −8x",
+      "no": {
+       "y² = 8x": "takes-the-wrong-sign",
+       "x² = −8y": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "focus (0, 3), directrix y = −3\nA point P of the parabola is 7 from the focus.",
+      "a": "7",
+      "no": {
+       "4": "mixes-up-two-terms",
+       "10": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "focus (0, 1), directrix y = −1, the point (4, 4)",
+      "a": "Yes, it is 5 from both.",
+      "no": {
+       "No, it is 4 from the focus.": "misjudges-a-distance",
+       "No, it is 3 from the line.": "misjudges-a-distance"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "focus (0, 1), directrix y = −1, the point (3, 2)",
+      "a": "No, √10 and 3 differ.",
+      "no": {
+       "Yes, it is 3 from both.": "misjudges-a-distance",
+       "Yes, it is 2 from both.": "misjudges-a-distance"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "y = x²",
+      "a": "1/4",
+      "no": {
+       "1": "forgets-the-4",
+       "4": "forgets-the-4"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "y = 2x²",
+      "a": "(0, 1/8)",
+      "no": {
+       "(0, 2)": "forgets-the-4",
+       "(0, 1/2)": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "y = x²/16",
+      "a": "(0, 4)",
+      "no": {
+       "(0, 16)": "forgets-the-4",
+       "(0, 1/16)": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The focus moves away from the vertex.",
+      "a": "It gets wider.",
+      "no": {
+       "It gets narrower.": "turns-wide-and-narrow-around",
+       "It turns around.": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "the point in the middle between focus and directrix",
+      "a": "the vertex",
+      "no": {
+       "the center": "mixes-up-two-terms",
+       "the second focus": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Zack: “A parabola always opens up or down.”",
+      "a": "x = y²",
+      "no": {
+       "y = −x²": "picks-an-equation-that-fits",
+       "y = x² − 5": "picks-an-equation-that-fits"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "y² = 4x",
+      "a": "One x has two values of y.",
+      "no": {
+       "One y has two values of x.": "turns-the-function-test-around",
+       "It has no y at x = 4.": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Mia: “The focus lies on the parabola.”",
+      "a": "It would be 0 from itself, not from the line.",
+      "no": {
+       "It lies on the directrix.": "puts-point-and-line-on-one-side",
+       "It lies beside the axis.": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A dish antenna is shaped like a turned parabola. Signals arrive side by side, along its axis.",
+      "a": "at the focus",
+      "no": {
+       "at the vertex": "takes-the-vertex-for-the-focus",
+       "on the rim": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A dish antenna: x² = 4p · y. It is 40 cm deep at x = 80 cm.",
+      "a": "40 cm",
+      "no": {
+       "160 cm": "forgets-the-4",
+       "80 cm": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You fold a point onto a line, again and again at new places.",
+      "a": "the edge of a parabola",
+      "no": {
+       "the edge of a circle": "mixes-up-two-terms",
+       "a grid of squares": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: x² = −16y\nLine 2: p = −4\nLine 3: directrix y = −4",
+      "a": "Line 3: it is y = 4.",
+      "no": {
+       "Line 2: it is −16.": "forgets-the-4",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: (x + 2)² = 8(y − 5)\nLine 2: vertex (−2, 5), p = 2\nLine 3: focus (0, 5)",
+      "a": "Line 3: go 2 up, not right.",
+      "no": {
+       "Line 2: the vertex is (2, −5).": "takes-the-wrong-sign",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: y = x² + 6x + 9\nLine 2: y = (x + 3)²\nLine 3: focus at the vertex (−3, 0)",
+      "a": "Line 3: the focus is 1/4 higher.",
+      "no": {
+       "Line 2: it must be (x + 9)².": "misses-the-real-slip",
+       "Line 3: the vertex is (3, 0).": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "vertex (0, 0), it opens to the right and goes through (2, 4)",
+      "a": "y² = 8x",
+      "no": {
+       "y² = 2x": "mixes-up-two-terms",
+       "x² = y": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "circle, ellipse, parabola, hyperbola",
+      "a": "the parabola",
+      "no": {
+       "the ellipse": "mixes-up-two-terms",
+       "the circle": "mixes-up-two-terms"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fold-a-point-to-a-line",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "4 cm",
+      "p": "2 cm",
+      "e": "x² = 8y",
+      "x": "4 cm",
+      "y": "2 cm",
+      "s": "4 cm"
+     },
+     {
+      "d": "3 cm",
+      "p": "1.5 cm",
+      "e": "x² = 6y",
+      "x": "6 cm",
+      "y": "6 cm",
+      "s": "7.5 cm"
+     },
+     {
+      "d": "5 cm",
+      "p": "2.5 cm",
+      "e": "x² = 10y",
+      "x": "5 cm",
+      "y": "2.5 cm",
+      "s": "5 cm"
+     },
+     {
+      "d": "6 cm",
+      "p": "3 cm",
+      "e": "x² = 12y",
+      "x": "6 cm",
+      "y": "3 cm",
+      "s": "6 cm"
+     }
+    ]
+   },
+   "materials": "a sheet of thin paper, a pencil, a ruler",
+   "setup": "the lower edge of the paper is the directrix; mark a point F in the middle, {d} above the edge",
+   "ask": "fold so that the lower edge runs exactly through F, press the fold and open it again | do it about 20 times, each time with another place of the edge on F | what shape do the folds leave free around F? | mark its lowest point: how far is it from the edge and from F? ({p} each) | the equation, measured from that lowest point, is {e}: find the height at {x} to the side ({y}) and mark that point | measure from there to F and straight down to the edge: both should be {s} | explain why a fold makes two distances equal",
+   "watch": [
+    {
+     "see": "the folds make a mess and no curve",
+     "means": "too few folds, or all in the middle",
+     "next": "fold also so that the edge meets F near its left and right ends"
+    },
+    {
+     "see": "your two distances differ by a few millimeters",
+     "means": "paper folds are not exact",
+     "next": "measure a second point before you decide"
+    },
+    {
+     "see": "you measured to the edge on a slant",
+     "means": "the distance to a line is the shortest way",
+     "next": "lay the corner of a sheet on the edge"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "graphs of quadratic functions": "the page graphing-quadratic-functions",
+  "fresh tasks on the focus": "no generator draws or asks for it"
+ },
+ "sources": [
+  "https://openstax.org/books/algebra-and-trigonometry-2e/pages/12-3-the-parabola"
+ ],
+ "lines": {
+  "par.i1": "Where is the focus? Tap one. Then tap the check mark.",
+  "par.i1.why": "4p = 8, so p = 2. It opens up.",
+  "par.i2": "Which line is the directrix? Tap one. Then tap the check mark.",
+  "par.i2.why": "It lies 2 below the vertex, as far as the focus lies above it.",
+  "par.i3": "Where is the focus? Tap one. Then tap the check mark.",
+  "par.i3.why": "4p = −12 gives p = −3, so it opens down.",
+  "par.i4": "Where is the focus? Tap one. Then tap the check mark.",
+  "par.i4.why": "y is squared, so it opens to the right, with p = 1.",
+  "par.i5": "Which way does it open? Tap one. Then tap the check mark.",
+  "par.i5.why": "y is squared: left or right. The minus means left.",
+  "par.i6": "Which way does it open? Tap one. Then tap the check mark.",
+  "par.i6.why": "x is squared: up or down. x² is 0 or more, so y must be 0 or less.",
+  "par.i7": "Which way does it open? Tap one. Then tap the check mark.",
+  "par.i7.why": "y is squared and p = −2.",
+  "par.i8": "What is the vertex? Tap one. Then tap the check mark.",
+  "par.i8.why": "Both sides are 0 at x = −1 and y = 2.",
+  "par.i9": "Where is the focus? Tap one. Then tap the check mark.",
+  "par.i9.why": "The vertex is (3, 1) and p = 1, so go 1 up.",
+  "par.i10": "Which equation is it? Tap one. Then tap the check mark.",
+  "par.i10.why": "p = 3 and 4p = 12.",
+  "par.i11": "Which equation is it? Tap one. Then tap the check mark.",
+  "par.i11.why": "p = −2. It opens to the left, toward the focus.",
+  "par.i12": "How far is P from the directrix? Tap one. Then tap the check mark.",
+  "par.i12.why": "That is the definition: both distances are equal.",
+  "par.i13": "Is it on the parabola? Tap one. Then tap the check mark.",
+  "par.i13.why": "To the focus √(16 + 9) = 5, to the line 4 + 1 = 5.",
+  "par.i14": "Is it on the parabola? Tap one. Then tap the check mark.",
+  "par.i14.why": "To the focus √(9 + 1), to the line 2 + 1.",
+  "par.i15": "What is p? Tap one. Then tap the check mark.",
+  "par.i15.why": "x² = 1 · y, so 4p = 1.",
+  "par.i16": "Where is the focus? Tap one. Then tap the check mark.",
+  "par.i16.why": "x² = y/2, so 4p = 1/2 and p = 1/8.",
+  "par.i17": "Where is the focus? Tap one. Then tap the check mark.",
+  "par.i17.why": "x² = 16y, so 4p = 16.",
+  "par.i18": "How does the parabola change? Tap one. Then tap the check mark.",
+  "par.i18.why": "x² = 4p · y: with a large p the height grows slowly.",
+  "par.i19": "What is it called? Tap one. Then tap the check mark.",
+  "par.i19.why": "It is equally far from both and nearest to them.",
+  "par.i20": "Which equation shows that Zack is wrong? Tap one. Then tap the check mark.",
+  "par.i20.why": "It holds (0, 0), (1, 1), (1, −1), (4, 2), so it opens to the right.",
+  "par.i21": "Why is it not the graph of a function of x? Tap one. Then tap the check mark.",
+  "par.i21.why": "At x = 4 both y = 4 and y = −4 fit.",
+  "par.i22": "Why is that wrong? Tap one. Then tap the check mark.",
+  "par.i22.why": "Points of the curve are equally far from both. The focus is 2p away from the line.",
+  "par.i23": "Where does the receiver sit? Tap one. Then tap the check mark.",
+  "par.i23.why": "All signals that arrive along the axis are sent to this one point.",
+  "par.i24": "How far above the lowest point is the focus? Tap one. Then tap the check mark.",
+  "par.i24.why": "6,400 = 4p · 40, so 4p = 160 and p = 40.",
+  "par.i25": "What do all the creases show? Tap one. Then tap the check mark.",
+  "par.i25.why": "Each crease touches the curve at the point that is equally far from the point and the line.",
+  "par.i26": "What went wrong? Tap one. Then tap the check mark.",
+  "par.i26.why": "The focus is at (0, −4), and the line lies on the other side.",
+  "par.i27": "What went wrong? Tap one. Then tap the check mark.",
+  "par.i27.why": "x is squared, so it opens up. The focus is (−2, 7).",
+  "par.i28": "What went wrong? Tap one. Then tap the check mark.",
+  "par.i28.why": "(x + 3)² = 1 · y, so p = 1/4 and the focus is (−3, 1/4).",
+  "par.i29": "Which equation is it? Tap one. Then tap the check mark.",
+  "par.i29.why": "16 = 4p · 2, so 4p = 8. x² = y also goes through the point but opens up.",
+  "par.i30": "Which one has a directrix but only one focus, and no second branch? Tap one. Then tap the check mark.",
+  "par.i30.why": "It uses one point and one line. An ellipse and a hyperbola have two foci each."
+ }
+}

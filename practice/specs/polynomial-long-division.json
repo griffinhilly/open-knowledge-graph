@@ -1,0 +1,556 @@
+{
+ "topic": "polynomial-long-division",
+ "learner": "self",
+ "understand": {
+  "form": "f(x) = d(x) · q(x) + r(x): what you divide equals divisor times quotient plus remainder",
+  "step": "divide the greatest terms, multiply back, subtract, bring down",
+  "stop": "stop when what is left has a lower degree than the divisor",
+  "zero": "a missing power gets a place with 0 in front",
+  "degree": "degree of the quotient = degree of f minus degree of d"
+ },
+ "can": {
+  "work": {
+   "claim": "produce",
+   "does": "subtracts one polynomial from another, the step where most signs are lost"
+  },
+  "work2": {
+   "claim": "produce",
+   "does": "multiplies divisor and quotient, as in the check"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "chooses the next term, stops in time, checks and finds slips in a division"
+  },
+  "show": {
+   "claim": "explain",
+   "does": "builds a division backward, divides on paper and compares line by line"
+  }
+ },
+ "errors": {
+  "adds-the-row": {
+   "looks": "adds instead of subtracting",
+   "suggests": "the row is taken away",
+   "next": "change all signs, then add"
+  },
+  "allows-a-remainder-that-is-too-big": {
+   "looks": "the degree is too high or not a polynomial",
+   "suggests": "below the degree of the divisor",
+   "next": "would the divisor fit once more?"
+  },
+  "divides-term-against-term": {
+   "looks": "treats the parts apart",
+   "suggests": "the divisor is one whole",
+   "next": "multiply back"
+  },
+  "divides-the-wrong-terms": {
+   "looks": "takes a wrong first term",
+   "suggests": "greatest term divided by greatest term",
+   "next": "what times x gives x³?"
+  },
+  "does-not-divide-the-remainder": {
+   "looks": "adds the plain remainder",
+   "suggests": "it stays over the divisor",
+   "next": "put in x = 0"
+  },
+  "fills-the-gaps-wrongly": {
+   "looks": "a place is missing or the value changed",
+   "suggests": "each missing power gets a 0",
+   "next": "count down the powers"
+  },
+  "loses-a-sign-in-the-row": {
+   "looks": "one sign was not changed",
+   "suggests": "minus a minus is plus",
+   "next": "write the row in parentheses"
+  },
+  "loses-the-remainder": {
+   "looks": "the remainder is left out or put in the wrong place",
+   "suggests": "divisor times quotient, plus remainder",
+   "next": "try it with 17 and 5"
+  },
+  "misses-the-real-slip": {
+   "looks": "names a step that is right",
+   "suggests": "the end was judged, not each line",
+   "next": "compare each line with the line above it"
+  },
+  "mixes-up-remainder-and-quotient": {
+   "looks": "looks at the wrong result",
+   "suggests": "a factor leaves nothing over",
+   "next": "what is left over?"
+  },
+  "mixes-up-two-terms": {
+   "looks": "takes one term for its neighbor",
+   "suggests": "the two terms often stand side by side",
+   "next": "say in your own words what each term means"
+  },
+  "stops-too-soon-or-too-late": {
+   "looks": "misjudges when it is finished",
+   "suggests": "finished when the rest has a lower degree than the divisor",
+   "next": "compare the two degrees"
+  },
+  "subtracts-or-divides-the-numbers-only": {
+   "looks": "takes numbers apart from the pattern",
+   "suggests": "the numbers in front are divided, and rows are multiplied back",
+   "next": "multiply your answer back"
+  },
+  "trusts-one-number-that-fits": {
+   "looks": "one fit or a look is taken for proof",
+   "suggests": "one failure refutes, one fit proves nothing",
+   "next": "try a second number"
+  }
+ },
+ "tasks": [
+  {
+   "id": "subtract-a-row",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "simplify",
+   "items": 8,
+   "params": {
+    "forms": [
+     "subtract"
+    ]
+   },
+   "about_facts": "typed answer: the terms in falling powers, for example 3x²−5x−2; the power keys are on the screen"
+  },
+  {
+   "id": "multiply-it-back",
+   "can": "work2",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "simplify",
+   "items": 8,
+   "params": {
+    "forms": [
+     "tri"
+    ]
+   },
+   "about_facts": "typed answer: four terms in falling powers"
+  },
+  {
+   "id": "one-row-at-a-time",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "div",
+    "items": [
+     {
+      "id": "i1",
+      "show": "(x³ + 4x² − x + 2) ÷ (x + 1)",
+      "a": "x²",
+      "no": {
+       "x³": "divides-the-wrong-terms",
+       "4x": "divides-the-wrong-terms"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "(6x³ − x + 5) ÷ (2x + 1)",
+      "a": "3x²",
+      "no": {
+       "4x²": "subtracts-or-divides-the-numbers-only",
+       "6x²": "divides-the-wrong-terms"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "(x⁴ − 16) ÷ (x² + 4)",
+      "a": "x²",
+      "no": {
+       "x⁴": "divides-the-wrong-terms",
+       "x³": "divides-the-wrong-terms"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "x² + 5x + 9 minus x² + 3x",
+      "a": "2x + 9",
+      "no": {
+       "8x + 9": "adds-the-row",
+       "2x² + 2x + 9": "adds-the-row"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "x² − 5x + 9 minus x² − 3x",
+      "a": "−2x + 9",
+      "no": {
+       "−8x + 9": "loses-a-sign-in-the-row",
+       "2x + 9": "loses-a-sign-in-the-row"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "4x² + 0x − 7 minus 4x² − 8x",
+      "a": "8x − 7",
+      "no": {
+       "−8x − 7": "loses-a-sign-in-the-row",
+       "8x + 7": "loses-a-sign-in-the-row"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "You divide by x − 3. What is left is 5.",
+      "a": "No, 5 has no x left.",
+      "no": {
+       "Yes, until 0 is left.": "stops-too-soon-or-too-late",
+       "Yes, one more step.": "stops-too-soon-or-too-late"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You divide by x² + 1. What is left is 4x − 3.",
+      "a": "No, 4x − 3 has a lower degree.",
+      "no": {
+       "Yes, there is still an x.": "stops-too-soon-or-too-late",
+       "Yes, until 0 is left.": "stops-too-soon-or-too-late"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "You divide by x + 2. What is left is 3x + 10.",
+      "a": "Yes, x fits into 3x.",
+      "no": {
+       "No, 3x + 10 is the remainder.": "stops-too-soon-or-too-late",
+       "No, it is not 0.": "stops-too-soon-or-too-late"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "(x³ − 8) ÷ (x − 2)",
+      "a": "x³ + 0x² + 0x − 8",
+      "no": {
+       "x³ + 0x − 8": "fills-the-gaps-wrongly",
+       "x³ + x² + x − 8": "fills-the-gaps-wrongly"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "(x³ − 8) ÷ (x − 2)",
+      "a": "x² + 2x + 4",
+      "no": {
+       "x² − 4": "divides-term-against-term",
+       "x² + 4": "divides-term-against-term"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "(x² + 7x + 12) ÷ (x + 3)",
+      "a": "x + 4",
+      "no": {
+       "x + 9": "subtracts-or-divides-the-numbers-only",
+       "x + 10": "subtracts-or-divides-the-numbers-only"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "(x² + 7x + 15) ÷ (x + 3)",
+      "a": "3",
+      "no": {
+       "15": "stops-too-soon-or-too-late",
+       "−3": "loses-a-sign-in-the-row"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "(x² − 2x − 9) ÷ (x − 4)",
+      "a": "−1",
+      "no": {
+       "−17": "loses-a-sign-in-the-row",
+       "1": "loses-a-sign-in-the-row"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "quotient x − 2, divisor x + 5, remainder 3",
+      "a": "x² + 3x − 7",
+      "no": {
+       "x² + 3x − 10": "loses-the-remainder",
+       "x² + 3x − 13": "loses-a-sign-in-the-row"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "17 ÷ 5 = 3, remainder 2",
+      "a": "17 = 5 · 3 + 2",
+      "no": {
+       "17 = 5 · (3 + 2)": "loses-the-remainder",
+       "17 = 5 + 3 · 2": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The remainder of a division by x − 6",
+      "a": "a plain number",
+      "no": {
+       "a number times x": "allows-a-remainder-that-is-too-big",
+       "anything with x²": "allows-a-remainder-that-is-too-big"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The remainder of a division by x² − 6",
+      "a": "2x + 1",
+      "no": {
+       "x² + 1": "allows-a-remainder-that-is-too-big",
+       "2x³": "allows-a-remainder-that-is-too-big"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Degree 7 is divided by degree 3.",
+      "a": "4",
+      "no": {
+       "10": "divides-the-wrong-terms",
+       "3": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A rectangle has the area x² + 9x + 20 and one side x + 4.",
+      "a": "x + 5",
+      "no": {
+       "x + 16": "subtracts-or-divides-the-numbers-only",
+       "x + 24": "subtracts-or-divides-the-numbers-only"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "y = (x² + 3x + 5) / (x + 1)",
+      "a": "x + 2 + 3/(x + 1)",
+      "no": {
+       "x + 2 + 3": "does-not-divide-the-remainder",
+       "x + 8": "divides-term-against-term"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Ada: “x − 2 is a factor of x² + x − 6.”",
+      "a": "The remainder is 0.",
+      "no": {
+       "The quotient is 0.": "mixes-up-remainder-and-quotient",
+       "The remainder is −6.": "mixes-up-remainder-and-quotient"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Ben says: (x³ + 1) ÷ (x + 1) = x² + 1.",
+      "a": "Put in x = 1: 2 ÷ 2 is not 2.",
+      "no": {
+       "Put in x = 0: 1 ÷ 1 is 1, so it is right.": "trusts-one-number-that-fits",
+       "Count the terms: two and two, so it is right.": "trusts-one-number-that-fits"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: (x² + 6x + 1) ÷ (x + 2)\nLine 2: first x, then x² + 2x\nLine 3: subtract: 8x + 1",
+      "a": "Line 3: 6x − 2x is 4x.",
+      "no": {
+       "Line 2: it must be x² + 2.": "misses-the-real-slip",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: (x³ + 2x − 5) ÷ (x − 1)\nLine 2: x² · (x − 1) = x³ − x²\nLine 3: subtract: 2x − x² − 5",
+      "a": "Line 3: 0x² − (−x²) is +x².",
+      "no": {
+       "Line 2: it must be x³ − 1.": "misses-the-real-slip",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: (2x² + 3x + 4) ÷ (2x + 1)\nLine 2: quotient x, left: 2x + 4\nLine 3: remainder 2x + 4",
+      "a": "Line 3: 2x fits in once more.",
+      "no": {
+       "Line 2: 3x + 4 is left.": "misses-the-real-slip",
+       "Nothing is wrong.": "stops-too-soon-or-too-late"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "To test a finished division",
+      "a": "divisor · quotient + remainder",
+      "no": {
+       "divisor + quotient · remainder": "loses-the-remainder",
+       "quotient · remainder + divisor": "loses-the-remainder"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "(x² + 1) ÷ (x³ − 2)",
+      "a": "0 and x² + 1",
+      "no": {
+       "1/x and 0": "allows-a-remainder-that-is-too-big",
+       "x and 1": "divides-the-wrong-terms"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "(x³ + 5x − 3) ÷ (x² − 1)",
+      "a": "x and 6x − 3",
+      "no": {
+       "x and 5x − 3": "loses-the-remainder",
+       "x + 6 and −3": "stops-too-soon-or-too-late"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "(8x² + 4x) ÷ (2x)",
+      "a": "No, divide each term: 4x + 2.",
+      "no": {
+       "No, divide the first: 4x + 4x.": "divides-term-against-term",
+       "Yes, with a remainder of 4x.": "mixes-up-two-terms"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "hidden-factors",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "x − 2",
+      "q": "x² + 3x − 1",
+      "r": "4",
+      "f": "x³ + x² − 7x + 6",
+      "a": "x² (first), then 3x, then −1",
+      "n": "4"
+     },
+     {
+      "d": "x + 3",
+      "q": "x² − 2x + 4",
+      "r": "−5",
+      "f": "x³ + x² − 2x + 7",
+      "a": "x² (first), then −2x, then 4",
+      "n": "15"
+     },
+     {
+      "d": "x − 1",
+      "q": "x² + 4",
+      "r": "3",
+      "f": "x³ − x² + 4x − 1",
+      "a": "x² (first), then 0x, then 4",
+      "n": "11"
+     },
+     {
+      "d": "x + 2",
+      "q": "x² − 5",
+      "r": "6",
+      "f": "x³ + 2x² − 5x − 4",
+      "a": "x² (first), then 0x, then −5",
+      "n": "2"
+     }
+    ]
+   },
+   "materials": "paper with squares, a pencil, a second sheet to cover up with",
+   "setup": "write each power of x in its own column: x³, x², x, plain numbers",
+   "ask": "multiply ({d}) by ({q}) and add {r}; you should get {f} | cover this work with the second sheet | now divide {f} by {d}, one row for each step; the terms of the quotient come in this order: {a} | in every subtraction change all signs of the row, then add | uncover and compare: same quotient, same remainder {r}? | test with x = 2: both ways of writing give {n} | tell why the remainder must be a plain number here",
+   "watch": [
+    {
+     "see": "the second row is off, and all rows after it",
+     "means": "a minus sign was lost in the subtraction",
+     "next": "write the row with all signs changed and add it"
+    },
+    {
+     "see": "the columns do not line up",
+     "means": "a power is missing in one row",
+     "next": "write 0x² or 0x in its place"
+    },
+    {
+     "see": "you go on after a plain number is left",
+     "means": "x does not fit into a plain number",
+     "next": "compare the degrees and stop"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the short way with numbers only": "the page synthetic-division",
+  "fresh whole divisions with quotient and remainder": "no generator has two answers of this kind"
+ },
+ "sources": [
+  "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-4-dividing-polynomials"
+ ],
+ "lines": {
+  "div.i1": "What is the first term of the quotient? Tap one. Then tap the check mark.",
+  "div.i1.why": "x³ / x = x².",
+  "div.i2": "What is the first term of the quotient? Tap one. Then tap the check mark.",
+  "div.i2.why": "6x³ / (2x) = 3x².",
+  "div.i3": "What is the first term of the quotient? Tap one. Then tap the check mark.",
+  "div.i3.why": "x⁴ / x² = x². The whole quotient is x² − 4.",
+  "div.i4": "What is left after this step? Tap one. Then tap the check mark.",
+  "div.i4.why": "5x − 3x = 2x. The squares are gone.",
+  "div.i5": "What is left after this step? Tap one. Then tap the check mark.",
+  "div.i5.why": "−5x − (−3x) = −5x + 3x.",
+  "div.i6": "What is left after this step? Tap one. Then tap the check mark.",
+  "div.i6.why": "0x − (−8x) = 8x, and −7 comes down.",
+  "div.i7": "Do you go on? Tap one. Then tap the check mark.",
+  "div.i7.why": "The rest has degree 0, below the 1 of the divisor.",
+  "div.i8": "Do you go on? Tap one. Then tap the check mark.",
+  "div.i8.why": "Compare with the divisor: 1 is less than 2.",
+  "div.i9": "Do you go on? Tap one. Then tap the check mark.",
+  "div.i9.why": "3 · (x + 2) = 3x + 6, and then 4 is left.",
+  "div.i10": "How do you write x³ − 8 first? Tap one. Then tap the check mark.",
+  "div.i10.why": "Two powers are missing: x² and x. The value must stay the same.",
+  "div.i11": "What is the quotient? Tap one. Then tap the check mark.",
+  "div.i11.why": "(x − 2)(x² + 2x + 4) gives x³ − 8.",
+  "div.i12": "What is the quotient? Tap one. Then tap the check mark.",
+  "div.i12.why": "(x + 3)(x + 4) = x² + 7x + 12.",
+  "div.i13": "What is the remainder? Tap one. Then tap the check mark.",
+  "div.i13.why": "(x + 3)(x + 4) = x² + 7x + 12. So 3 is left.",
+  "div.i14": "What is the remainder? Tap one. Then tap the check mark.",
+  "div.i14.why": "(x − 4)(x + 2) = x² − 2x − 8, and −9 − (−8) = −1.",
+  "div.i15": "What was divided? Tap one. Then tap the check mark.",
+  "div.i15.why": "(x + 5)(x − 2) = x² + 3x − 10, and 3 is added.",
+  "div.i16": "Which line says the same? Tap one. Then tap the check mark.",
+  "div.i16.why": "Polynomials follow the same pattern: divisor times quotient, plus remainder.",
+  "div.i17": "What can it look like? Tap one. Then tap the check mark.",
+  "div.i17.why": "Its degree must be below 1.",
+  "div.i18": "What is possible? Tap one. Then tap the check mark.",
+  "div.i18.why": "Its degree must be below 2.",
+  "div.i19": "What degree has the quotient? Tap one. Then tap the check mark.",
+  "div.i19.why": "x⁷ / x³ = x⁴.",
+  "div.i20": "How long is the other side? Tap one. Then tap the check mark.",
+  "div.i20.why": "(x + 4)(x + 5) = x² + 9x + 20.",
+  "div.i21": "How can you write it? Tap one. Then tap the check mark.",
+  "div.i21.why": "The remainder 3 is still divided by x + 1.",
+  "div.i22": "How does a division show it? Tap one. Then tap the check mark.",
+  "div.i22.why": "x² + x − 6 = (x − 2)(x + 3) + 0.",
+  "div.i23": "How can you check it fast? Tap one. Then tap the check mark.",
+  "div.i23.why": "One number that fails is enough to refute. One that fits does not prove. The quotient is x² − x + 1.",
+  "div.i24": "What went wrong? Tap one. Then tap the check mark.",
+  "div.i24.why": "The row was added. The quotient is x + 4, the remainder −7.",
+  "div.i25": "What went wrong? Tap one. Then tap the check mark.",
+  "div.i25.why": "With the place 0x² written down you see it: x² + 2x − 5 is left.",
+  "div.i26": "What went wrong? Tap one. Then tap the check mark.",
+  "div.i26.why": "2x ÷ 2x = 1. The quotient is x + 1, the remainder 3.",
+  "div.i27": "What do you do? Tap one. Then tap the check mark.",
+  "div.i27.why": "It must give back what you divided, term by term.",
+  "div.i28": "What are quotient and remainder? Tap one. Then tap the check mark.",
+  "div.i28.why": "x³ does not fit into x², as 7 does not fit into 5.",
+  "div.i29": "What are quotient and remainder? Tap one. Then tap the check mark.",
+  "div.i29.why": "x · (x² − 1) = x³ − x, and 5x − (−x) = 6x.",
+  "div.i30": "Do you need long division here? Tap one. Then tap the check mark.",
+  "div.i30.why": "A divisor with one term is easy: 8x² / 2x and 4x / 2x."
+ }
+}

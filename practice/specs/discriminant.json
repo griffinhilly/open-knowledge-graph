@@ -1,0 +1,580 @@
+{
+ "topic": "discriminant",
+ "learner": "self",
+ "understand": {
+  "what": "D = b² − 4ac is what stands under the root in the quadratic formula",
+  "three cases": "D above 0: two real solutions; D = 0: one; D below 0: no real solution",
+  "graph": "the same as two, one or no meetings of the parabola with the x-axis",
+  "square": "if a, b, c are whole and D is a square number, the solutions are fractions and it can be factored",
+  "use": "it tells whether something is possible before you solve: does the ball reach 25 m?",
+  "zero": "D = 0 does not mean “no solution” and not “the solution is 0”"
+ },
+ "can": {
+  "count": {
+   "claim": "produce",
+   "does": "tells the number of solutions without solving"
+  },
+  "work": {
+   "claim": "produce",
+   "does": "works out b² − 4ac with the right signs"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "reads the number and kind of solutions from the discriminant, uses graphs and stories, finds slips"
+  },
+  "lift": {
+   "claim": "explain",
+   "does": "changes only the last number and watches the solutions meet and vanish"
+  }
+ },
+ "errors": {
+  "thinks-d-is-the-solution": {
+   "looks": "takes the discriminant for the solution",
+   "suggests": "it only tells how many there are",
+   "next": "use the whole formula"
+  },
+  "mixes-up-zero-and-none": {
+   "looks": "takes D = 0 for “no solution”",
+   "suggests": "the root of 0 is 0, so one number is left",
+   "next": "solve x² − 2x + 1 = 0"
+  },
+  "reads-before-it-is-zero": {
+   "looks": "reads a, b and c before one side is 0",
+   "suggests": "D belongs to … = 0",
+   "next": "bring all to one side"
+  },
+  "mixes-up-value-and-number": {
+   "looks": "takes the size of D for the number of solutions",
+   "suggests": "only above, at or below 0 counts here",
+   "next": "say the three cases aloud"
+  },
+  "drops-the-last-product": {
+   "looks": "leaves 4ac out",
+   "suggests": "b² is only the first part",
+   "next": "write b² − 4 · a · c with all numbers"
+  },
+  "mixes-up-above-the-axis-and-above-zero": {
+   "looks": "mixes up “above the axis” and “D above 0”",
+   "suggests": "D above 0 means that the curve crosses the axis",
+   "next": "draw y = x² + 1 and work out D"
+  },
+  "thinks-every-root-stays": {
+   "looks": "thinks that a root always stays",
+   "suggests": "√49 is 7",
+   "next": "is D a square number?"
+  },
+  "thinks-every-root-comes-out": {
+   "looks": "thinks that each root comes out whole",
+   "suggests": "√5 does not",
+   "next": "which D could give a whole number?"
+  },
+  "turns-the-comparison-around": {
+   "looks": "turns the comparison around",
+   "suggests": "a larger c makes D smaller",
+   "next": "try c = 10"
+  },
+  "takes-a-missing-term-for-d": {
+   "looks": "stumbles over a missing term",
+   "suggests": "its number is 0, and D is still b² − 4ac",
+   "next": "write the 0 and work D out"
+  },
+  "divides-by-x-and-loses-zero": {
+   "looks": "divides by x and loses the solution 0",
+   "suggests": "x may be 0",
+   "next": "take x out instead"
+  },
+  "forgets-the-two-below": {
+   "looks": "divides by a and forgets the 2",
+   "suggests": "the bottom is 2a",
+   "next": "write 2 · a with its number"
+  },
+  "thinks-d-cannot-be-negative": {
+   "looks": "thinks that D is never negative",
+   "suggests": "b² is never negative, but 4ac can be larger",
+   "next": "work D out for x² + 1 = 0"
+  },
+  "claims-too-much": {
+   "looks": "says always, or never, where it is only sometimes",
+   "suggests": "some examples fit, others do not",
+   "next": "look for one case that breaks it"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-many-solutions",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "quadratic",
+   "items": 8,
+   "params": {
+    "forms": [
+     "count"
+    ]
+   },
+   "typing": "type only 0, 1 or 2"
+  },
+  {
+   "id": "work-out-the-discriminant",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "quadratic",
+   "items": 8,
+   "params": {
+    "forms": [
+     "discriminant"
+    ]
+   },
+   "typing": "type one number, with a minus if it is below zero"
+  },
+  {
+   "id": "what-does-it-tell",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "discr",
+    "items": [
+     {
+      "id": "i1",
+      "show": "D = 0",
+      "a": "one",
+      "no": {
+       "none": "mixes-up-zero-and-none",
+       "two": "thinks-there-are-always-two"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "D = −7",
+      "a": "It has no real solution.",
+      "no": {
+       "Its solution is −7.": "thinks-d-is-the-solution",
+       "It has two negative solutions.": "mixes-up-value-and-number"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "D = 5",
+      "a": "It has two real solutions.",
+      "no": {
+       "It has five real solutions.": "mixes-up-value-and-number",
+       "It has the solution 5.": "thinks-d-is-the-solution"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "x² − 6x + 9 = 0",
+      "a": "0",
+      "no": {
+       "72": "takes-the-wrong-sign",
+       "−72": "keeps-a-square-negative"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "2x² + 3x + 4 = 0",
+      "a": "−23",
+      "no": {
+       "41": "takes-the-wrong-sign",
+       "−26": "doubles-instead-of-squaring"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "x² + 4x = −4",
+      "a": "0",
+      "no": {
+       "32": "reads-before-it-is-zero",
+       "16": "drops-the-last-product"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A parabola lies entirely above the x-axis.",
+      "a": "below 0",
+      "no": {
+       "0": "mixes-up-zero-and-none",
+       "above 0": "mixes-up-above-the-axis-and-above-zero"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A parabola touches the x-axis with its vertex.",
+      "a": "0",
+      "no": {
+       "below 0": "mixes-up-zero-and-none",
+       "above 0": "thinks-there-are-always-two"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "D = 49, and a, b, c are whole numbers.",
+      "a": "They are whole numbers or fractions.",
+      "no": {
+       "They are 7 and −7.": "thinks-d-is-the-solution",
+       "They keep a root.": "thinks-every-root-stays"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "D = 20, and a, b, c are whole numbers.",
+      "a": "no, 20 is not a square",
+      "no": {
+       "yes, 20 is above 0": "claims-too-much",
+       "no, it has no solution": "mixes-up-value-and-number"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A ball is 16t − 4t² + 5 meters high after t seconds.\nFor 25 meters: 4t² − 16t + 20 = 0, D = −64",
+      "a": "It never gets 25 meters high.",
+      "no": {
+       "It gets there after 64 seconds.": "thinks-d-is-the-solution",
+       "It gets there at two times.": "thinks-there-are-always-two"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A ball is 16t − 4t² + 5 meters high after t seconds.",
+      "a": "21 meters, its highest point",
+      "no": {
+       "5 meters, where it starts": "may-be-guessing",
+       "0 meters, on the ground": "mixes-up-zero-and-none"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "x² + 6x + c = 0 has exactly one solution.",
+      "a": "9",
+      "no": {
+       "0": "mixes-up-zero-and-none",
+       "36": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "x² + 6x + c = 0",
+      "a": "for c above 9",
+      "no": {
+       "for c below 9": "turns-the-comparison-around",
+       "for c = 9": "mixes-up-zero-and-none"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "a is positive and c is negative.",
+      "a": "It is above 0.",
+      "no": {
+       "It is below 0.": "takes-the-wrong-sign",
+       "Nothing, b is missing.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "D is used in x = (−b ± √D) / (2a).",
+      "a": "√D is what ± adds and takes away.",
+      "no": {
+       "√D is always a whole number.": "thinks-every-root-comes-out",
+       "√D is the same as the solution.": "thinks-d-is-the-solution"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "b = −5",
+      "a": "(−5)² = 25",
+      "no": {
+       "−5² = −25": "keeps-a-square-negative",
+       "−5 · 2 = −10": "doubles-instead-of-squaring"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "3x² − 12 = 0",
+      "a": "144",
+      "no": {
+       "−144": "takes-the-wrong-sign",
+       "0": "takes-a-missing-term-for-d"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "5x² − 10x = 0",
+      "a": "two, D = 100",
+      "no": {
+       "one, c is missing": "takes-a-missing-term-for-d",
+       "one, since 10 / 5 is 2": "divides-by-x-and-loses-zero"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Line 1: x² − 3x − 4 = 0\nLine 2: D = 9 − 16 = −7\nLine 3: no real solution",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1: x² + 2x + 1 = 0\nLine 2: D = 4 − 4 = 0\nLine 3: no real solution",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: 2x² − 4x + 3 = 0\nLine 2: D = 16 − 24 = −8\nLine 3: no real solution",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: 3x² + x = 2\nLine 2: D = 1 − 4 · 3 · 2 = −23\nLine 3: no real solution",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "9x² − 12x + 4 = 0 has D = 0.",
+      "a": "2/3",
+      "no": {
+       "0": "thinks-d-is-the-solution",
+       "4/3": "forgets-the-two-below"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A garden of 30 m² shall have a fence of 20 m.\nx(10 − x) = 30 gives D = −20",
+      "a": "This cannot be done.",
+      "no": {
+       "One side is 20 m long.": "thinks-d-is-the-solution",
+       "There are two such gardens.": "thinks-there-are-always-two"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "x² + bx + 4 = 0",
+      "a": "for 4 and −4",
+      "no": {
+       "only for 4": "finds-one-answer-only",
+       "for 16 and −16": "forgets-to-take-the-root"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Two equations have D = 9 and D = 900.",
+      "a": "Both have two.",
+      "no": {
+       "the one with 900": "mixes-up-value-and-number",
+       "the one with 9": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The line y = 2x − 1 and the curve y = x² meet where x² − 2x + 1 = 0.",
+      "a": "once, since D is 0",
+      "no": {
+       "never, since D is 0": "mixes-up-zero-and-none",
+       "twice, since D is 8": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Tia: D is −9, so I made a mistake.",
+      "a": "Not for sure; D may be negative.",
+      "no": {
+       "Yes, D is never negative.": "thinks-d-cannot-be-negative",
+       "Yes, it must be 9.": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "An equation is multiplied by 2: x² − 3x + 1 = 0 becomes 2x² − 6x + 2 = 0.",
+      "a": "It becomes 20, still above 0.",
+      "no": {
+       "It becomes 10, still above 0.": "forgets-the-square",
+       "It stays 5, for nothing changes.": "may-be-guessing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lift-the-curve",
+   "can": "lift",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "x² − 4x",
+      "c": "3, 4, 5",
+      "t": "0, 1, 2, 3, 4",
+      "v": "3, 0, −1, 0, 3",
+      "d": "4, 0, −4",
+      "h": "c = 4, at x = 2",
+      "k": "16",
+      "r": "c = 0: 0 and 4"
+     },
+     {
+      "q": "x² + 2x",
+      "c": "0, 1, 2",
+      "t": "−3, −2, −1, 0, 1",
+      "v": "3, 0, −1, 0, 3",
+      "d": "4, 0, −4",
+      "h": "c = 1, at x = −1",
+      "k": "16",
+      "r": "c = −3: −3 and 1"
+     },
+     {
+      "q": "x² − 6x",
+      "c": "8, 9, 10",
+      "t": "1, 2, 3, 4, 5",
+      "v": "3, 0, −1, 0, 3",
+      "d": "4, 0, −4",
+      "h": "c = 9, at x = 3",
+      "k": "16",
+      "r": "c = 5: 1 and 5"
+     }
+    ]
+   },
+   "materials": "squared paper, a pencil, three colors",
+   "setup": "the three curves are y = {q} + c with c = {c}",
+   "ask": "make one table for x = {t} with the smallest c ({v}); for the other two just add 1 each time | draw the three curves into one picture, each in its own color | how often does each meet the x-axis? | work out D = b² − 4ac for each ({d}) and write it beside its curve | for which c does the curve just touch? at which x? ({h}) | say what happens to the two solutions while c grows | find a c for which D is {k}; where are the crossings? ({r}) | write the three cases in your own words, without the letter D",
+   "watch": [
+    {
+     "see": "all three curves look different in width",
+     "means": "only the height changes, the shape stays",
+     "next": "compare the steps from the vertex"
+    },
+    {
+     "see": "D is the same for all three",
+     "means": "c stands in 4ac too",
+     "next": "write c with its number"
+    },
+    {
+     "see": "beside the touching curve you wrote “no solution”",
+     "means": "it meets the axis once",
+     "next": "put the x of the vertex in"
+    },
+    {
+     "see": "the curve does not touch for D = 0",
+     "means": "a height is wrong",
+     "next": "work out the height at the vertex again"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "complex numbers": "a later page; here only “no real solution”",
+  "stories with D, fresh each time": "no generator; the statement game has five"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/10-3-solve-quadratic-equations-using-the-quadratic-formula"
+ ],
+ "lines": {
+  "discr.i1": "How many real solutions are there? Tap one. Then tap the check mark.",
+  "discr.i1.why": "−b + 0 and −b − 0 are the same.",
+  "discr.i2": "What does this say about the equation? Tap one. Then tap the check mark.",
+  "discr.i2.why": "No real number has the square −7.",
+  "discr.i3": "What does this say about the equation? Tap one. Then tap the check mark.",
+  "discr.i3.why": "Above 0: once plus the root, once minus the root.",
+  "discr.i4": "What is D? Tap one. Then tap the check mark.",
+  "discr.i4.why": "36 − 36.",
+  "discr.i5": "What is D? Tap one. Then tap the check mark.",
+  "discr.i5.why": "9 − 4 · 2 · 4 = 9 − 32.",
+  "discr.i6": "What is D? Tap one. Then tap the check mark.",
+  "discr.i6.why": "x² + 4x + 4 = 0, so 16 − 16.",
+  "discr.i7": "What is its D? Tap one. Then tap the check mark.",
+  "discr.i7.why": "It never meets the axis, so y = 0 has no real solution.",
+  "discr.i8": "What is its D? Tap one. Then tap the check mark.",
+  "discr.i8.why": "One meeting, one solution.",
+  "discr.i9": "What do you know beyond “two solutions”? Tap one. Then tap the check mark.",
+  "discr.i9.why": "√49 = 7 comes out whole, so nothing with a root is left. Then it can be factored.",
+  "discr.i10": "Can it be factored with whole numbers? Tap one. Then tap the check mark.",
+  "discr.i10.why": "It has two solutions, but they keep √5.",
+  "discr.i11": "What does this tell you? Tap one. Then tap the check mark.",
+  "discr.i11.why": "No real time fits. Its highest point is 21 meters, after 2 seconds.",
+  "discr.i12": "For which height is D = 0? Tap one. Then tap the check mark.",
+  "discr.i12.why": "Only the highest point is reached just once: 4t² − 16t + 16 = 0.",
+  "discr.i13": "What is c? Tap one. Then tap the check mark.",
+  "discr.i13.why": "36 − 4c = 0. It is (x + 3)² = 0.",
+  "discr.i14": "For which c is there no real solution? Tap one. Then tap the check mark.",
+  "discr.i14.why": "36 − 4c is below 0 then. A larger c lifts the curve off the axis.",
+  "discr.i15": "What do you know about D? Tap one. Then tap the check mark.",
+  "discr.i15.why": "−4ac is positive then, and b² is not negative.",
+  "discr.i16": "Why does D alone tell the number of solutions? Tap one. Then tap the check mark.",
+  "discr.i16.why": "If √D is 0, both ways end in the same number; if it does not exist, there is none.",
+  "discr.i17": "Which part of D is right? Tap one. Then tap the check mark.",
+  "discr.i17.why": "The whole number with its sign is squared.",
+  "discr.i18": "What is D? Tap one. Then tap the check mark.",
+  "discr.i18.why": "b is 0: 0 − 4 · 3 · (−12). The solutions are 2 and −2.",
+  "discr.i19": "How many real solutions are there? Tap one. Then tap the check mark.",
+  "discr.i19.why": "c is 0, so D = b². The solutions are 0 and 2.",
+  "discr.i20": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "discr.i20.why": "c is −4, so D = 9 + 16 = 25. The solutions are 4 and −1.",
+  "discr.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "discr.i21.why": "D = 0 means one solution: −1.",
+  "discr.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "discr.i22.why": "(−4)² = 16 and 4 · 2 · 3 = 24.",
+  "discr.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "discr.i23.why": "With 0 on one side c is −2: D = 1 + 24 = 25. The solutions are 2/3 and −1.",
+  "discr.i24": "What is its solution? Tap one. Then tap the check mark.",
+  "discr.i24.why": "−b / (2a) = 12/18.",
+  "discr.i25": "What does this mean? Tap one. Then tap the check mark.",
+  "discr.i25.why": "x² − 10x + 30 = 0. At most 25 m² are possible with 20 m.",
+  "discr.i26": "For which b is there just one solution? Tap one. Then tap the check mark.",
+  "discr.i26.why": "b² = 16.",
+  "discr.i27": "Which one has more solutions? Tap one. Then tap the check mark.",
+  "discr.i27.why": "Above 0 is above 0. With the same a the solutions only lie further apart.",
+  "discr.i28": "How often do they meet? Tap one. Then tap the check mark.",
+  "discr.i28.why": "The line touches the curve at (1, 1).",
+  "discr.i29": "What do you say? Tap one. Then tap the check mark.",
+  "discr.i29.why": "Check the signs once more. If they are right, there is no real solution.",
+  "discr.i30": "What happens to D = 5? Tap one. Then tap the check mark.",
+  "discr.i30.why": "36 − 16 = 20. The solutions stay the same."
+ }
+}

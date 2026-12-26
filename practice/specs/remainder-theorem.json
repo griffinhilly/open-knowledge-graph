@@ -1,0 +1,580 @@
+{
+ "topic": "remainder-theorem",
+ "learner": "self",
+ "understand": {
+  "thm": "divide f(x) by x − c; the remainder is f(c)",
+  "why": "f(x) = (x − c) · q(x) + r; put in c: the first part is 0, so f(c) = r",
+  "two": "two ways to the same number: put c in, or divide",
+  "back": "a known remainder gives an equation for a missing number",
+  "lin": "for x + 4 put in −4; the remainder is a plain number"
+ },
+ "can": {
+  "work": {
+   "claim": "produce",
+   "does": "works out a quadratic at a number"
+  },
+  "work2": {
+   "claim": "produce",
+   "does": "works out a cubic at a number"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "finds remainders, missing numbers and values from the theorem"
+  },
+  "show": {
+   "claim": "explain",
+   "does": "forecasts a remainder by putting a number in and then checks it by dividing"
+  }
+ },
+ "errors": {
+  "claims-more-than-two-values-tell": {
+   "looks": "two equal values do not make it level",
+   "suggests": "other values are unknown",
+   "next": "draw a curve through both points"
+  },
+  "drops-the-remainder": {
+   "looks": "the remainder is not seen",
+   "suggests": "r has no factor that becomes 0",
+   "next": "what is added at the end?"
+  },
+  "exchanges-number-and-value": {
+   "looks": "c and the remainder change places",
+   "suggests": "c goes in, the remainder comes out",
+   "next": "f(in) = out"
+  },
+  "misses-the-real-slip": {
+   "looks": "names a step that is right",
+   "suggests": "the end was judged, not each line",
+   "next": "compare each line with the line above it"
+  },
+  "misses-the-zero-factor": {
+   "looks": "works out the second factor only",
+   "suggests": "0 times 24 is 0",
+   "next": "what is the first factor?"
+  },
+  "mixes-up-quotient-and-remainder-here": {
+   "looks": "gives the other part",
+   "suggests": "the quotient is multiplied by the divisor",
+   "next": "divisor · quotient + remainder"
+  },
+  "mixes-up-the-axes": {
+   "looks": "takes the other axis",
+   "suggests": "the value is 0 at x = 6",
+   "next": "which point is (6, 0)?"
+  },
+  "mixes-up-two-terms": {
+   "looks": "takes one term for its neighbor",
+   "suggests": "the two terms often stand side by side",
+   "next": "say in your own words what each term means"
+  },
+  "multiplies-by-the-exponent": {
+   "looks": "1¹⁰⁰ is not 100",
+   "suggests": "1 times 1 times 1 … is 1",
+   "next": "write a few factors"
+  },
+  "puts-in-one": {
+   "looks": "adds the numbers in front",
+   "suggests": "that is the value at 1",
+   "next": "which number belongs to this divisor?"
+  },
+  "puts-in-the-opposite-number": {
+   "looks": "takes the number with the wrong sign",
+   "suggests": "the number must make the divisor 0",
+   "next": "for x + 2: which x gives 0?"
+  },
+  "slips-in-the-equation-for-k": {
+   "looks": "one step of the equation is wrong",
+   "suggests": "put your k in and test",
+   "next": "what does the polynomial give now?"
+  },
+  "squares-too-much": {
+   "looks": "multiplies before it squares",
+   "suggests": "the power comes first",
+   "next": "3 · 10² is 3 · 100"
+  },
+  "takes-the-long-way-here": {
+   "looks": "right, but much longer",
+   "suggests": "only the remainder is asked",
+   "next": "put c in"
+  },
+  "takes-the-plain-number-for-the-remainder": {
+   "looks": "gives the last term",
+   "suggests": "that is the value at 0 only",
+   "next": "put c in"
+  },
+  "takes-the-plain-number-of-the-divisor": {
+   "looks": "it does not make the divisor 0",
+   "suggests": "solve: divisor = 0",
+   "next": "2x − 6 = 0"
+  },
+  "trusts-a-rule-that-fails": {
+   "looks": "takes a statement as true in every case",
+   "suggests": "it holds in some cases only",
+   "next": "look for one case where it fails"
+  }
+ },
+ "tasks": [
+  {
+   "id": "put-the-number-in",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "evaluate",
+   "items": 8,
+   "params": {
+    "forms": [
+     "poly"
+    ]
+   },
+   "about_facts": "typed answer: a number, maybe negative"
+  },
+  {
+   "id": "put-it-into-a-cubic",
+   "can": "work2",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "evaluate",
+   "items": 8,
+   "params": {
+    "forms": [
+     "cubic"
+    ]
+   },
+   "about_facts": "typed answer: a number, maybe negative"
+  },
+  {
+   "id": "remainder-without-dividing",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "rem",
+    "items": [
+     {
+      "id": "i1",
+      "show": "x² + 3x + 5 divided by x − 2",
+      "a": "15",
+      "no": {
+       "3": "puts-in-the-opposite-number",
+       "5": "takes-the-plain-number-for-the-remainder"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "x² + 3x + 5 divided by x + 2",
+      "a": "3",
+      "no": {
+       "5": "takes-the-plain-number-for-the-remainder",
+       "15": "puts-in-the-opposite-number"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "x³ − 7 divided by x + 1",
+      "a": "−8",
+      "no": {
+       "−6": "puts-in-the-opposite-number",
+       "−7": "takes-the-plain-number-for-the-remainder"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "x³ − 4x² + 9 divided by x",
+      "a": "9",
+      "no": {
+       "0": "mixes-up-two-terms",
+       "6": "puts-in-one"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "x¹⁰⁰ + 1 divided by x − 1",
+      "a": "2",
+      "no": {
+       "1": "takes-the-plain-number-for-the-remainder",
+       "101": "multiplies-by-the-exponent"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "x⁹⁹ + 5 divided by x + 1",
+      "a": "4",
+      "no": {
+       "5": "takes-the-plain-number-for-the-remainder",
+       "6": "puts-in-the-opposite-number"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "f(x) divided by x − 5 leaves 12.",
+      "a": "f(5) = 12",
+      "no": {
+       "f(12) = 5": "exchanges-number-and-value",
+       "f(−5) = 12": "puts-in-the-opposite-number"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "f(−3) = 7",
+      "a": "f(x) divided by x + 3",
+      "no": {
+       "f(x) divided by x − 3": "puts-in-the-opposite-number",
+       "f(x) divided by x − 7": "exchanges-number-and-value"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "f(x) = (x − 4)(x² + 8) + 6",
+      "a": "6",
+      "no": {
+       "0": "drops-the-remainder",
+       "24": "misses-the-zero-factor"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "f(x) = (x − 4)(x² + 8) + 6",
+      "a": "6",
+      "no": {
+       "8": "mixes-up-quotient-and-remainder-here",
+       "x² + 8": "mixes-up-quotient-and-remainder-here"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "x² + kx + 1 divided by x − 1 leaves 5.",
+      "a": "3",
+      "no": {
+       "4": "slips-in-the-equation-for-k",
+       "5": "slips-in-the-equation-for-k"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "x² + kx + 6 divided by x + 2 leaves 0.",
+      "a": "5",
+      "no": {
+       "1": "slips-in-the-equation-for-k",
+       "−5": "puts-in-the-opposite-number"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "x³ + kx − 4 divided by x − 2 leaves 10.",
+      "a": "3",
+      "no": {
+       "6": "slips-in-the-equation-for-k",
+       "7": "slips-in-the-equation-for-k"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "2x² − x + k divided by x − 3 leaves 0.",
+      "a": "−15",
+      "no": {
+       "15": "slips-in-the-equation-for-k",
+       "−21": "puts-in-the-opposite-number"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You divide by x − c.",
+      "a": "Its degree must be below 1.",
+      "no": {
+       "The quotient takes all numbers.": "mixes-up-two-terms",
+       "c is a plain number too.": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "f(x) = (x − c) · q(x) + r\nx = c is put in",
+      "a": "the part with q",
+      "no": {
+       "the remainder r": "drops-the-remainder",
+       "the whole right side": "drops-the-remainder"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "f(10) for f(x) = 3x² + 4x + 7",
+      "a": "347",
+      "no": {
+       "14": "puts-in-one",
+       "947": "squares-too-much"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Dividing by x − 2 leaves 5, dividing by x − 3 leaves 5.",
+      "a": "f(2) and f(3) are equal.",
+      "no": {
+       "f(5) is 2 or 3.": "exchanges-number-and-value",
+       "f(x) is always 5.": "claims-more-than-two-values-tell"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "f(x) and f(x) + 4 are both divided by x − 1.",
+      "a": "by 4",
+      "no": {
+       "not at all": "drops-the-remainder",
+       "by the factor 4": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "f(x) and 2 · f(x) are both divided by x − 1.",
+      "a": "One is twice the other.",
+      "no": {
+       "One is 2 more than the other.": "mixes-up-two-terms",
+       "They are the same.": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Which way is shorter for x³ + 2x² − x + 1 divided by x − 1?",
+      "a": "put in 1",
+      "no": {
+       "long division": "takes-the-long-way-here",
+       "trying out factors": "takes-the-long-way-here"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You need the quotient and the remainder.",
+      "a": "No, it gives only the remainder.",
+      "no": {
+       "Yes, the quotient is f(c).": "mixes-up-quotient-and-remainder-here",
+       "Yes, the quotient is f(c) divided by c.": "mixes-up-quotient-and-remainder-here"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Dividing by 2x − 6",
+      "a": "3",
+      "no": {
+       "6": "takes-the-plain-number-of-the-divisor",
+       "−6": "takes-the-plain-number-of-the-divisor"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Dividing by x² − 1",
+      "a": "No, it may hold an x.",
+      "no": {
+       "Yes, always.": "trusts-a-rule-that-fails",
+       "Yes, if f(1) is not 0.": "trusts-a-rule-that-fails"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Ole finds: x³ − 2x + 5 divided by x − 2 leaves 7.",
+      "a": "Put in 2: 8 − 4 + 5 = 9, so it is wrong.",
+      "no": {
+       "Put in −2: −8 + 4 + 5 = 1, so it is wrong.": "puts-in-the-opposite-number",
+       "Put in 0: that gives 5, so it is wrong.": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: x² − 5x + 1 divided by x + 3\nLine 2: put in 3: 9 − 15 + 1\nLine 3: remainder −5",
+      "a": "Line 2: put in −3.",
+      "no": {
+       "Line 3: 9 − 15 + 1 is 5.": "blames-a-later-line",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: −x² + 4x divided by x − 3\nLine 2: put in 3: (−3)² + 12\nLine 3: remainder 21",
+      "a": "Line 2: it is −(3²) = −9.",
+      "no": {
+       "Line 3: 9 + 12 is 3.": "blames-a-later-line",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: x³ + kx + 1 leaves 3 for x − 2\nLine 2: 8 + 2k + 1 = 0\nLine 3: k = −4.5",
+      "a": "Line 2: it must equal 3.",
+      "no": {
+       "Line 3: k is 4.5.": "blames-a-later-line",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Remainder 0 when you divide by x − 6",
+      "a": "It meets the x-axis at 6.",
+      "no": {
+       "It meets the y-axis at 6.": "mixes-up-the-axes",
+       "It passes through (0, 6).": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "the graph of f passes through (4, −2)",
+      "a": "−2",
+      "no": {
+       "2": "takes-the-wrong-sign",
+       "4": "exchanges-number-and-value"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "remainder-forecast",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "x³ − 2x² + 3x + 1",
+      "d": "x − 2",
+      "c": "2",
+      "v": "8 − 8 + 6 + 1 = 7",
+      "r": "7",
+      "q": "x² + 3",
+      "m": "x + 1",
+      "u": "−5"
+     },
+     {
+      "f": "x³ + x² − 4x + 2",
+      "d": "x + 1",
+      "c": "−1",
+      "v": "−1 + 1 + 4 + 2 = 6",
+      "r": "6",
+      "q": "x² − 4",
+      "m": "x − 2",
+      "u": "6"
+     },
+     {
+      "f": "2x³ − 5x² + 4",
+      "d": "x − 3",
+      "c": "3",
+      "v": "54 − 45 + 4 = 13",
+      "r": "13",
+      "q": "2x² + x + 3",
+      "m": "x + 1",
+      "u": "−3"
+     },
+     {
+      "f": "x³ − 6x + 5",
+      "d": "x + 3",
+      "c": "−3",
+      "v": "−27 + 18 + 5 = −4",
+      "r": "−4",
+      "q": "x² − 3x + 3",
+      "m": "x − 1",
+      "u": "0"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "write down: {f} divided by {d}",
+   "ask": "do not divide yet: which number makes {d} equal to 0? ({c}) | put it into the polynomial and write down your forecast: {v} | now divide, long or short: quotient {q}, remainder {r} | was the forecast right? | write the result as one line: polynomial = divisor times quotient plus remainder, and put {c} in on both sides | explain why the part with the quotient is gone | forecast the remainder for {m} without dividing ({u})",
+   "watch": [
+    {
+     "see": "forecast and division do not agree",
+     "means": "most often a sign: {c} is the number that makes the divisor 0",
+     "next": "work out each power on its own line"
+    },
+    {
+     "see": "the division went wrong at an empty place",
+     "means": "a missing power needs a 0",
+     "next": "write all four numbers before you begin"
+    },
+    {
+     "see": "your reason is “because it is the rule”",
+     "means": "the reason is one zero",
+     "next": "which factor becomes 0 when you put {c} in?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "remainder 0 and factors": "the page factor-theorem",
+  "the scheme itself": "the page synthetic-division"
+ },
+ "sources": [
+  "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-5-zeros-of-polynomial-functions",
+  "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-4-dividing-polynomials"
+ ],
+ "lines": {
+  "rem.i1": "What is the remainder? Tap one. Then tap the check mark.",
+  "rem.i1.why": "Put in 2: 4 + 6 + 5.",
+  "rem.i2": "What is the remainder? Tap one. Then tap the check mark.",
+  "rem.i2.why": "Put in −2: 4 − 6 + 5.",
+  "rem.i3": "What is the remainder? Tap one. Then tap the check mark.",
+  "rem.i3.why": "(−1)³ = −1, and −1 − 7 = −8.",
+  "rem.i4": "What is the remainder? Tap one. Then tap the check mark.",
+  "rem.i4.why": "Dividing by x means c = 0. Only the 9 is left.",
+  "rem.i5": "What is the remainder? Tap one. Then tap the check mark.",
+  "rem.i5.why": "1¹⁰⁰ = 1. Nobody has to divide a hundred times.",
+  "rem.i6": "What is the remainder? Tap one. Then tap the check mark.",
+  "rem.i6.why": "(−1)⁹⁹ = −1, since 99 is odd.",
+  "rem.i7": "Which value do you know? Tap one. Then tap the check mark.",
+  "rem.i7.why": "c is 5, and the remainder is the value there.",
+  "rem.i8": "Which division do you know the remainder of? Tap one. Then tap the check mark.",
+  "rem.i8.why": "x − (−3) is x + 3. The remainder is 7.",
+  "rem.i9": "What is f(4)? Tap one. Then tap the check mark.",
+  "rem.i9.why": "The first part is 0 · 24 = 0, and 6 is left.",
+  "rem.i10": "What is the remainder when you divide by x − 4? Tap one. Then tap the check mark.",
+  "rem.i10.why": "It is already written as divisor times quotient plus remainder.",
+  "rem.i11": "What is k? Tap one. Then tap the check mark.",
+  "rem.i11.why": "1 + k + 1 = 5.",
+  "rem.i12": "What is k? Tap one. Then tap the check mark.",
+  "rem.i12.why": "4 − 2k + 6 = 0 gives 2k = 10.",
+  "rem.i13": "What is k? Tap one. Then tap the check mark.",
+  "rem.i13.why": "8 + 2k − 4 = 10, so 2k = 6.",
+  "rem.i14": "What is k? Tap one. Then tap the check mark.",
+  "rem.i14.why": "18 − 3 + k = 0.",
+  "rem.i15": "Why is the remainder a plain number? Tap one. Then tap the check mark.",
+  "rem.i15.why": "As long as an x is left, x − c fits in once more.",
+  "rem.i16": "What becomes 0? Tap one. Then tap the check mark.",
+  "rem.i16.why": "c − c = 0, and 0 times anything is 0. r is left.",
+  "rem.i17": "What do you get? Tap one. Then tap the check mark.",
+  "rem.i17.why": "300 + 40 + 7. It is also the remainder on division by x − 10.",
+  "rem.i18": "What do you know? Tap one. Then tap the check mark.",
+  "rem.i18.why": "Only these two values are known. In between anything can happen.",
+  "rem.i19": "How do the remainders differ? Tap one. Then tap the check mark.",
+  "rem.i19.why": "Every value goes up by 4, also the one at 1.",
+  "rem.i20": "How do the remainders differ? Tap one. Then tap the check mark.",
+  "rem.i20.why": "Every value is doubled, also the one at 1.",
+  "rem.i21": "Choose one. Tap one. Then tap the check mark.",
+  "rem.i21.why": "1 + 2 − 1 + 1 = 3. But if you need the quotient too, you must divide.",
+  "rem.i22": "Is f(c) enough? Tap one. Then tap the check mark.",
+  "rem.i22.why": "For the quotient you divide, for example with synthetic division.",
+  "rem.i23": "Which number do you put in for the remainder? Tap one. Then tap the check mark.",
+  "rem.i23.why": "The part with the quotient must become 0: 2x − 6 = 0 at 3.",
+  "rem.i24": "Does f(1) give the whole remainder? Tap one. Then tap the check mark.",
+  "rem.i24.why": "The divisor has degree 2, so the remainder can be such as 6x − 3.",
+  "rem.i25": "How can Ole check it fast? Tap one. Then tap the check mark.",
+  "rem.i25.why": "Only the number that makes x − 2 zero belongs here.",
+  "rem.i26": "What went wrong? Tap one. Then tap the check mark.",
+  "rem.i26.why": "9 + 15 + 1 = 25.",
+  "rem.i27": "What went wrong? Tap one. Then tap the check mark.",
+  "rem.i27.why": "Square first, then the minus: −9 + 12 = 3.",
+  "rem.i28": "What went wrong? Tap one. Then tap the check mark.",
+  "rem.i28.why": "2k = 3 − 9 = −6, so k = −3.",
+  "rem.i29": "What does it tell about the graph? Tap one. Then tap the check mark.",
+  "rem.i29.why": "f(6) = 0. So x − 6 is a factor.",
+  "rem.i30": "What is the remainder on division by x − 4? Tap one. Then tap the check mark.",
+  "rem.i30.why": "The height at 4 is f(4)."
+ }
+}

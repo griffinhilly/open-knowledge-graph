@@ -27,62 +27,87 @@ status: validated
 # Fundamental Theorem of Algebra
 
 ## Core Idea
-The Fundamental Theorem of Algebra states that every non-constant polynomial with complex coefficients has at least one complex root. A corollary: a degree-n polynomial has exactly n roots (counted with multiplicity) in the complex numbers. Complex roots of polynomials with real coefficients come in conjugate pairs: if a + bi is a root, so is a - bi. This theorem guarantees that the complex number system is "complete" for polynomial equations.
+Every polynomial of degree 1 or more has at least one zero among the complex numbers. From this follows that degree n means exactly n zeros. Count each zero as often as its factor stands there.
+
+For example, x³ + 4x = x(x² + 4) has the zeros 0, 2i and −2i. If all numbers in front are real, zeros that are not real come in pairs, such as 3 + 2i and 3 − 2i. The theorem says that the zeros exist, not how to find them.
 
 ## How It's Best Learned
-Start with examples: a degree-2 polynomial has 2 roots, a degree-3 has 3, etc. Show cases where some roots are complex (x^2 + 1 has roots i and -i). Emphasize the conjugate pairs property for real-coefficient polynomials. Practice writing polynomials given their roots (including complex ones). Do NOT attempt to prove the theorem; it requires analysis beyond Algebra 2.
+1. Find the zeros of x² − 4, x² − 4x + 4 and x² + 4. You get 2 and −2, then 2 twice, then 2i and −2i.
+2. Factor x⁴ − 16 to the end. Its zeros are 2, −2, 2i and −2i.
+3. Make a table with three columns: degree, real zeros and other zeros.
+4. Use the pair rule. How many real zeros can degree 3, 4 and 5 have, if the numbers in front are real?
+5. Build a polynomial with real numbers in front from the zeros 2 and 3i.
+
+If you are stuck, write the product with one factor for each zero.
 
 ## Common Misconceptions
-- Thinking real roots and complex roots are separate categories (real numbers are complex numbers with imaginary part 0).
-- Forgetting to count roots with multiplicity (x^2 = 0 has root x = 0 with multiplicity 2).
-- Not recognizing the conjugate pairs requirement for real-coefficient polynomials.
-- Thinking a degree-3 polynomial must have 3 real roots (it has 3 complex roots, of which 1 or 3 are real).
+- “x² + 4 has no zeros.” It has no real ones, but 2i and −2i are zeros.
+- “(x − 3)² has one zero, so the rule fails.” The 3 counts twice.
+- “Degree 4 means four points on the axis.” The graph of x⁴ + 1 has none.
+- “All three zeros of degree 3 may be non-real.” Not with real numbers in front, since such zeros come in pairs.
+- “The partner of 4 − 7i is −4 + 7i.” Only the part with i turns, so it is 4 + 7i.
 
 ## Questions
 
 ```yaml
-- question: "A degree-4 polynomial with real coefficients has roots 2, -1, and 3 + 2i. What must the fourth root be?"
+- question: "A polynomial of degree 4 with real numbers in front has the zeros 2, −1 and 3 + 2i. What is the fourth?"
   type: multiple-choice
   options:
-    - "3 - 2i"
-    - "-3 + 2i"
-    - "-3 - 2i"
-    - "There is no fourth root — a degree-4 polynomial can have fewer than 4 roots if one has high multiplicity"
+    - "3 − 2i"
+    - "−3 + 2i"
+    - "−3 − 2i"
+    - "−2"
   answer: 0
-  explanation: "For a polynomial with real coefficients, complex roots always come in conjugate pairs: if a + bi is a root, then a - bi must also be a root. The conjugate of 3 + 2i is 3 - 2i, so that must be the fourth root. By the Fundamental Theorem, a degree-4 polynomial has exactly 4 roots counted with multiplicity — here all four are accounted for: 2, -1, 3 + 2i, and 3 - 2i. Option D is wrong: the theorem guarantees exactly n roots counted with multiplicity; a degree-4 polynomial always has 4."
+  explanation: "Zeros that are not real come in pairs. Only the sign of the part with i turns."
 
-- question: "A student argues that the cubic polynomial p(x) = x³ + x² + x + 1 might have no real roots, since all three roots could be complex. Is this argument valid?"
+- question: "x³ + x² + x + 1 has real numbers in front. Can all three zeros be non-real?"
   type: multiple-choice
   options:
-    - "Yes — the roots of a cubic depend entirely on its coefficients, and complex roots are always possible"
-    - "No — for a polynomial with real coefficients of odd degree, complex roots come in conjugate pairs, so at least one root must be real"
-    - "Yes — x³ + x² + x + 1 has no positive real roots by Descartes' Rule, confirming they could all be complex"
-    - "No — the Fundamental Theorem guarantees all roots of a real polynomial are real numbers"
+    - "yes, the theorem allows it"
+    - "no, one must be real"
+    - "yes, if the graph misses the axis"
+    - "no, all three must be real"
   answer: 1
-  explanation: "Complex (non-real) roots of real-coefficient polynomials come in conjugate pairs, each pair accounting for 2 roots. A degree-3 polynomial has 3 roots total. If any non-real complex roots exist, they come in pairs — but you cannot have 1.5 pairs. The remaining unpaired root must be real. Therefore, any odd-degree real polynomial has at least one real root. (In this specific case, x = -1 is a root.) Option D is wrong — real polynomials can certainly have non-real complex roots; they just can't all be non-real when the degree is odd."
+  explanation: "Pairs use up two zeros. The third has no partner, so it is real. Here it is −1, and the pair is i and −i."
 
-- question: "A degree-5 polynomial with real coefficients can have exactly 1 real root and 4 non-real complex roots."
+- question: "A polynomial of degree 5 with real numbers in front can have just 1 real zero."
   type: true-false
   answer: true
-  explanation: "Four non-real complex roots can occur as two conjugate pairs — (a + bi, a - bi) and (c + di, c - di) — which is perfectly consistent with real coefficients. Together with 1 real root, that accounts for all 5 roots that a degree-5 polynomial must have. This is a valid root structure. In contrast, a degree-5 polynomial cannot have exactly 2 real and 3 non-real complex roots, because 3 non-real roots cannot all be arranged in conjugate pairs."
+  explanation: "In x⁵ + x = x(x⁴ + 1), the zero 0 is real, and the other four form two pairs."
 
-- question: "The polynomial x² - 6x + 9 = (x - 3)² has two distinct roots because it is a degree-2 polynomial and the Fundamental Theorem guarantees exactly two roots."
+- question: "x² − 6x + 9 has two different zeros, because its degree is 2."
   type: true-false
   answer: false
-  explanation: "The Fundamental Theorem guarantees exactly 2 roots counted *with multiplicity*, not 2 distinct roots. The polynomial (x - 3)² has root x = 3 with multiplicity 2 — it is a double root, not two separate roots. There is only one distinct root value. Multiplicity counts how many times a factor (x - r) appears in the complete factorization. Confusing 'n roots counted with multiplicity' with 'n distinct roots' is a common error: a degree-n polynomial can have fewer than n distinct roots, but always exactly n when multiplicity is counted."
+  explanation: "(x − 3)² has only the zero 3, which counts twice. The count of 2 includes repeats."
 
-- question: "A student argues: 'x² + 4 has no roots because there is no real number whose square equals -4.' How does the Fundamental Theorem of Algebra respond to this claim?"
+- question: "“x² + 4 has no zeros, since no real number has the square −4.” What is right here, and what is missing?"
   type: short-answer
-  answer: "The student is correct over the real numbers but wrong overall. The Fundamental Theorem guarantees that x² + 4 has exactly 2 roots in the complex numbers: x = 2i and x = -2i. These are non-real complex numbers (imaginary part ≠ 0) that satisfy the equation: (2i)² + 4 = -4 + 4 = 0. The theorem's key claim is that the complex number system is algebraically closed — every non-constant polynomial has exactly as many roots as its degree when complex numbers are allowed. Real numbers are not algebraically closed because polynomials like x² + 4 escape them."
-  explanation: "The student's argument shows why real numbers alone are insufficient for polynomial algebra: some degree-n polynomials have fewer than n real roots (or none at all), breaking the elegant count that the Fundamental Theorem promises. Complex numbers were historically introduced precisely to fix this gap. Once you accept complex numbers, x² + 4 behaves like any other degree-2 polynomial — two roots, found by solving x² = -4, which gives x = ±√(-4) = ±2i. The theorem transforms a patchwork of special cases into a single universal guarantee."
+  answer: "No real number is a zero, that is right. But 2i and −2i are complex zeros: (2i)² + 4 = −4 + 4 = 0. The theorem counts these too, so there are two."
+  explanation: "The graph never meets the x-axis, because it shows only real x."
 ```
 
 ## Explainer
 
-You've already studied complex numbers and the Factor Theorem. Now you have the tools to appreciate one of the most satisfying guarantees in all of mathematics. The **Fundamental Theorem of Algebra** says: every polynomial equation of degree n ≥ 1 has exactly n roots — but only if you allow complex numbers. Over the real numbers, polynomials can run out of roots (x² + 1 = 0 has no real solution). Over the complex numbers, they never do.
+Look at three quadratics. The zeros of x² − 4 are 2 and −2. In x² − 4x + 4 the zero 2 comes twice. The zeros of x² + 4 are 2i and −2i. So you always count two, if repeats and complex numbers count.
 
-The Factor Theorem tells you that if r is a root of p(x), then (x - r) is a factor. The Fundamental Theorem guarantees the first root always exists, so you can always factor out at least one linear factor. Apply the theorem again to the remaining degree-(n-1) polynomial — it too has a root, so factor out another linear factor. Repeat until you've extracted all n factors. The conclusion: every degree-n polynomial factors completely as p(x) = a(x - r₁)(x - r₂)···(x - rₙ), where r₁, ..., rₙ are the n roots (counted with **multiplicity**) in ℂ. Multiplicity matters: x² = (x - 0)(x - 0) has root 0 with multiplicity 2, which still counts as 2 roots.
+The **fundamental theorem of algebra** says that every polynomial of degree 1 or more has at least one complex zero. A **zero** is a number that makes it 0. The **degree** is its greatest exponent.
 
-For polynomials with real coefficients, complex roots always come in **conjugate pairs**: if a + bi is a root, so is a - bi. This is because the coefficients are real, so taking the complex conjugate of the equation p(r) = 0 gives p(r̄) = 0. Practically: a degree-4 real polynomial with roots 2 and 3 + i must also have root 3 - i, accounting for 3 of its 4 roots. The fourth root must be real (since complex roots come in pairs). Similarly, a real polynomial of odd degree must have at least one real root — complex non-real roots pair up, and a single root is left over that must be real.
+From one zero you get to all of them. Take a zero c and divide by x − c. What is left has one degree less. Do this again and again. So degree n gives n factors, and n zeros.
 
-Think of the theorem as a completeness certificate. The real numbers are not **algebraically closed** — they leave x² + 1 = 0 unsolved. The complex numbers are algebraically closed: you never need to invent a new number system to solve polynomial equations. This is why complex numbers are not just useful in algebra, but central to it. In practice, the theorem guides every polynomial factoring problem: know the degree, know the exact count of roots, apply the conjugate pairs rule to constrain which roots are real.
+If the numbers in front are real, zeros that are not real come in **pairs**, such as 3 + 2i and 3 − 2i. Their two factors multiply to x² − 6x + 13, where all numbers are real. So an odd degree with real numbers has at least one real zero.
+
+**One example from start to end.** Find all zeros of x³ − 2x² + 9x − 18.
+
+Try 2: 8 − 8 + 18 − 18 = 0. So 2 is a zero.
+
+Divide by x − 2. What is left is x² + 9, with the zeros 3i and −3i.
+
+That makes three zeros for degree 3.
+
+Check 3i: its cube is −27i, and its square is −9. So you get −27i + 18 + 27i − 18 = 0.
+
+The graph shows only the real zeros. Here it meets the x-axis once, at 2.
+
+The theorem does not say how to find the zeros. You need other tools for that. Its proof also needs more mathematics than this page has.
+
+When you meet a polynomial, first read its degree. That tells you how many zeros to look for.

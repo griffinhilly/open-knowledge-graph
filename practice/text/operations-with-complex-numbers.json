@@ -1,0 +1,177 @@
+{
+ "title": "Calculating with complex numbers",
+ "intro": "You are learning to add, multiply and divide complex numbers, and to find how far one lies from 0.",
+ "errors": {
+  "adds-the-parts-for-the-distance": {
+   "means": "You added or subtracted the two parts. The distance is the slanted side of a right triangle.",
+   "next": "Use the Pythagorean theorem."
+  },
+  "changes-both-signs-here": {
+   "means": "You turned the real part too. Only the imaginary part changes its sign.",
+   "next": "Cover the real part and leave it alone."
+  },
+  "changes-the-wrong-sign": {
+   "means": "A conjugate keeps the real part and turns the sign of the imaginary part.",
+   "next": "Add the two numbers and see whether the sum is real."
+  },
+  "divides-one-part-only-here": {
+   "means": "You divided only one part. The number below belongs to both.",
+   "next": "Write two fractions."
+  },
+  "divides-part-by-part": {
+   "means": "You divided part by part. That works only for a real number below the line.",
+   "next": "Check by multiplying back."
+  },
+  "doubts-a-true-statement": {
+   "means": "You said no to a statement that holds, maybe because it looked odd.",
+   "next": "Test the statement with small numbers."
+  },
+  "drops-the-bottom": {
+   "means": "You left out the division at the end.",
+   "next": "Work out the bottom too."
+  },
+  "forgets-that-i-squared-is-minus-one": {
+   "means": "You left i² standing, or took it as 1. It is −1.",
+   "next": "Write i² first, then put −1 for it."
+  },
+  "joins-real-and-imaginary-part": {
+   "means": "You added a number with i to one without. They are two kinds.",
+   "next": "Keep the form a + bi."
+  },
+  "looks-at-one-part-only": {
+   "means": "You used one number and left another out.",
+   "next": "Name every part of the question first."
+  },
+  "loses-the-i-on-the-way": {
+   "means": "An i went missing or came from nowhere. It goes away only when i · i becomes −1.",
+   "next": "Write each step with its i."
+  },
+  "misses-the-real-slip": {
+   "means": "You named a step that is right, or passed over the wrong one.",
+   "next": "Compare each line with the line above it."
+  },
+  "mixes-up-two-terms": {
+   "means": "You took one word or number for the one beside it.",
+   "next": "Say in your own words what each one means."
+  },
+  "picks-an-example-that-fits": {
+   "means": "Your numbers do not break the claim. You need numbers that make it false.",
+   "next": "Work it out for your choice."
+  },
+  "squares-each-part-only-here": {
+   "means": "You left out the middle product. It comes twice.",
+   "next": "Write the parentheses two times and multiply."
+  },
+  "takes-a-negative-distance": {
+   "means": "You gave a distance with a minus. A distance is 0 or more.",
+   "next": "Count the squares."
+  },
+  "takes-the-minus-for-one-part": {
+   "means": "The minus reached only the first part. It belongs to the whole second number.",
+   "next": "Change both of its signs, then add."
+  },
+  "trusts-a-rule-that-fails": {
+   "means": "You took a statement as true in every case. It holds only in some.",
+   "next": "Look for one case where it fails."
+  }
+ },
+ "tasks": {
+  "take-away-both-parts": {
+   "title": "Take away both parts",
+   "about": "This checks that you can subtract complex numbers. Type the form a+bi, such as 3-2i."
+  },
+  "part-times-part": {
+   "title": "Part times part",
+   "about": "This checks that you can multiply complex numbers. Put −1 for i² and type the form a+bi."
+  },
+  "conjugate-and-distance": {
+   "title": "Conjugates and distance",
+   "about": "This checks conjugates, division, distance from 0 and common slips."
+  },
+  "conjugate-on-squared-paper": {
+   "title": "A conjugate on squared paper",
+   "materials": "Squared paper, a pencil, a strip of paper.",
+   "setup": "Draw two axes, with the real part across and the imaginary part up. Mark {z}.",
+   "say": "Mark the conjugate too. Check: {c}. Where does it lie?\nMultiply the two on paper, all four products, and replace i². Check: {s}.\nMark the distance from 0 to {z} on the strip and lay it along the squares. Check: {m}.\nWork the distance out as the square root of {s}. Check: {d}.\nWhy do both ways lead to {s}? Look at the right triangle with its corner on the real axis.\nWrite 1 divided by {z} with a real number below the line.",
+   "watch": [
+    {
+     "see": "If your product still has an i:",
+     "means": "The two middle products did not cancel.",
+     "next": "Look at their signs: one is plus and one is minus."
+    },
+    {
+     "see": "If your product is a difference of two squares:",
+     "means": "You took i² as 1.",
+     "next": "Use the fact that −i² is +1."
+    },
+    {
+     "see": "If your strip is shorter or longer by a hair:",
+     "means": "Pencil marks are never exact.",
+     "next": "Trust the root, since the strip only checks it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "cop.i1": "What is the conjugate? Tap one. Then tap the check mark.",
+  "cop.i1.why": "Only the sign of the imaginary part changes.",
+  "cop.i2": "What is the conjugate? Tap one. Then tap the check mark.",
+  "cop.i2.why": "The real part stays −3.",
+  "cop.i3": "What is the conjugate? Tap one. Then tap the check mark.",
+  "cop.i3.why": "7i is 0 + 7i, so the conjugate is 0 − 7i.",
+  "cop.i4": "What is the conjugate? Tap one. Then tap the check mark.",
+  "cop.i4.why": "6 is 6 + 0i. There is no imaginary part to change.",
+  "cop.i5": "What is the result? Tap one. Then tap the check mark.",
+  "cop.i5.why": "4 − 9i² = 4 + 9.",
+  "cop.i6": "What is the result? Tap one. Then tap the check mark.",
+  "cop.i6.why": "1 − i² = 1 + 1.",
+  "cop.i7": "What is the modulus, the distance from 0? Tap one. Then tap the check mark.",
+  "cop.i7.why": "√(9 + 16) = √25.",
+  "cop.i8": "What is the modulus, the distance from 0? Tap one. Then tap the check mark.",
+  "cop.i8.why": "√(36 + 64) = √100. A minus does not matter after squaring.",
+  "cop.i9": "What is the modulus, the distance from 0? Tap one. Then tap the check mark.",
+  "cop.i9.why": "The point lies 9 below 0. A distance is never negative.",
+  "cop.i10": "Which one is farther from 0? Tap one. Then tap the check mark.",
+  "cop.i10.why": "1 + i is √2 away, about 1.41.",
+  "cop.i11": "By what do you multiply top and bottom? Tap one. Then tap the check mark.",
+  "cop.i11.why": "(1 + i)(1 − i) = 2 has no i. (1 + i)² = 2i still has one.",
+  "cop.i12": "What is the result? Tap one. Then tap the check mark.",
+  "cop.i12.why": "4(1 − i) / 2 = 2 − 2i. Check: (2 − 2i)(1 + i) = 4.",
+  "cop.i13": "What is the result? Tap one. Then tap the check mark.",
+  "cop.i13.why": "(3 + i)(1 − 2i) = 5 − 5i, and that over 5 is 1 − i.",
+  "cop.i14": "What is the result? Tap one. Then tap the check mark.",
+  "cop.i14.why": "−10i · i = −10 · (−1) = 10.",
+  "cop.i15": "What is the result? Tap one. Then tap the check mark.",
+  "cop.i15.why": "A real number divides both parts.",
+  "cop.i16": "What is the result? Tap one. Then tap the check mark.",
+  "cop.i16.why": "9 + 12i + 4i² = 9 + 12i − 4.",
+  "cop.i17": "What is the result? Tap one. Then tap the check mark.",
+  "cop.i17.why": "4i − 3i² = 4i + 3.",
+  "cop.i18": "What is the result? Tap one. Then tap the check mark.",
+  "cop.i18.why": "i − (−i) = 2i.",
+  "cop.i19": "Why is the sum real? Tap one. Then tap the check mark.",
+  "cop.i19.why": "6i − 6i = 0. A number plus its conjugate is twice its real part.",
+  "cop.i20": "Which numbers show that Tom is wrong? Tap one. Then tap the check mark.",
+  "cop.i20.why": "(1 + i)² = 2i, not 2. With b = 0 it fits by chance.",
+  "cop.i21": "Why is Eva right? Tap one. Then tap the check mark.",
+  "cop.i21.why": "−abi and +abi add to 0. What is left is a² + b².",
+  "cop.i22": "Which product shows that Rob is wrong? Tap one. Then tap the check mark.",
+  "cop.i22.why": "2i · 3i = 6i² = −6. The other two are 6i and −2 + 2i.",
+  "cop.i23": "What went wrong? Tap one. Then tap the check mark.",
+  "cop.i23.why": "i² is −1, so −i² is 1. The result is 7 − i.",
+  "cop.i24": "What went wrong? Tap one. Then tap the check mark.",
+  "cop.i24.why": "The minus reaches both parts: −3 + 7i.",
+  "cop.i25": "What went wrong? Tap one. Then tap the check mark.",
+  "cop.i25.why": "Top and bottom get the same factor. Then the bottom is 5 and the result is 2 − i.",
+  "cop.i26": "How do they lie to each other? Tap one. Then tap the check mark.",
+  "cop.i26.why": "The same step to the right, one 2 up, the other 2 down.",
+  "cop.i27": "What do they form? Tap one. Then tap the check mark.",
+  "cop.i27.why": "All of them are 5 away from 0, also 3 + 4i and 5i.",
+  "cop.i28": "Where does the point go? Tap one. Then tap the check mark.",
+  "cop.i28.why": "3 · i = 3i. The distance from 0 stays 3.",
+  "cop.i29": "What is the result? Tap one. Then tap the check mark.",
+  "cop.i29.why": "2i · 2i = 4i². Write the i first, then multiply.",
+  "cop.i30": "What is z? Tap one. Then tap the check mark.",
+  "cop.i30.why": "Take 2i away on both sides: −i − 2i = −3i."
+ }
+}

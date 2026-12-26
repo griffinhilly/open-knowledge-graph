@@ -1,0 +1,206 @@
+{
+ "title": "Probability axioms",
+ "intro": "You are learning the three axioms that every assignment of probabilities must keep. The other rules follow from them.",
+ "errors": {
+  "doubts-nothing": {
+   "means": "The last line looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "claims-too-much": {
+   "means": "A true special case may have been taken for a rule.",
+   "next": "Look for one case in which the facts hold and the claim fails."
+  },
+  "may-be-guessing": {
+   "means": "May be a guess.",
+   "next": "Say in your own words what is asked."
+  },
+  "overlooks-a-negative-value": {
+   "means": "A value below 0 can hide in a total of 1.",
+   "next": "Look at every single value before you add."
+  },
+  "does-not-check-the-total": {
+   "means": "Each value alone looked possible.",
+   "next": "Add the probabilities of all outcomes."
+  },
+  "does-not-check-the-parts": {
+   "means": "The union was not compared with the sum of its disjoint parts.",
+   "next": "Add the parts that share no outcome, then compare."
+  },
+  "adds-although-they-overlap": {
+   "means": "The shared part is then counted twice.",
+   "next": "Take the shared part away once."
+  },
+  "mixes-up-disjoint-and-independent": {
+   "means": "Both words sound like “nothing to do with each other”.",
+   "next": "Ask first: can both happen at once?"
+  },
+  "turns-the-relation-around": {
+   "means": "The smaller event has the smaller probability.",
+   "next": "Draw the events as one circle inside another."
+  },
+  "expects-equal-chances": {
+   "means": "The axioms do not ask for that.",
+   "next": "Read which values are given."
+  }
+ },
+ "tasks": {
+  "which-axiom-breaks": {
+   "title": "Which axiom breaks?",
+   "about": "This checks that you can tell which axiom an assignment of probabilities breaks."
+  },
+  "from-three-axioms": {
+   "title": "From three axioms",
+   "about": "This checks that you can work out probabilities from the axioms and find the error in an argument."
+  },
+  "prove-it-from-the-axioms": {
+   "title": "Prove it from the axioms",
+   "materials": "paper; a pencil",
+   "setup": "The claim: {c}\nYou may use only the three axioms and facts about sets.\nHint: {h}",
+   "say": "Draw S as a box and the events in it.\nCut the box into parts that share no outcome; name each part.\nWrite P of a whole as the sum of its parts, and name the axiom beside each line.\nArrive at the claim.\nCover your proof and say it aloud in four sentences.\nWhich line would fail if P(A) could be −0.1?",
+   "watch": [
+    {
+     "see": "If a line has no reason beside it:",
+     "means": "Then it may be the claim itself in disguise.",
+     "next": "Write which axiom or which fact about sets gives this line."
+    },
+    {
+     "see": "If two parts that you added share an outcome:",
+     "means": "Then Axiom 3 does not allow the sum.",
+     "next": "Cut again until no parts overlap."
+    },
+    {
+     "see": "If your last lines are like this ({e}):",
+     "means": "The proof is complete.",
+     "next": "Test it with numbers of your own."
+    },
+    {
+     "see": "If no line would fail if P(A) could be below 0:",
+     "means": "Some of these rules need only Axioms 2 and 3.",
+     "next": "Check whether you wrote ≤ or ≥ anywhere; if not, that is the right answer."
+    }
+   ]
+  },
+  "a-spinner-that-is-not-fair": {
+   "title": "A spinner that is not fair",
+   "materials": "paper; a pencil; a calculator if you like",
+   "setup": "S = {s}\nYour model has to satisfy: {w}",
+   "say": "Give every outcome a probability so that the condition and all three axioms hold.\nWrite the sum of all values.\nWrite two disjoint events of your own, and check that their values add up for the union.\nWrite two events that overlap, and show that plain adding fails.\nChange one single value: which others must change, and why?\nIs there a second model with the same condition? (Check afterwards: {a}.)",
+   "watch": [
+    {
+     "see": "If the values do not add up to 1:",
+     "means": "Axiom 2 fails.",
+     "next": "Keep the ratios and divide every value by the sum."
+    },
+    {
+     "see": "If all your values are equal:",
+     "means": "The condition is probably broken; the axioms never ask for equal values.",
+     "next": "Read the condition again."
+    },
+    {
+     "see": "If plain adding did not fail for your overlapping events:",
+     "means": "The shared outcome has probability 0, or the events do not overlap.",
+     "next": "Choose events that share an outcome with a positive value."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "ax": "The outcomes named exclude one another; “single outcomes” lists all of S, and larger events get the sum. Which axiom fails, if any? Tap one. Then tap the check mark.",
+  "ax.w1": "0.5 + 0.3 + 0.2 = 1, and no value is below 0.",
+  "ax.w2": "0 + 1 + 0 = 1, and no value is below 0.",
+  "ax.w3": "0.15 + 0.05 + 0.8 = 1, and no value is below 0.",
+  "ax.w4": "0.7 + 0.3 = 1, and no value is below 0.",
+  "ax.w5": "0.4 + 0.3 + 0.2 + 0.1 = 1, and no value is below 0.",
+  "ax.w6": "0.25 + 0.25 + 0.5 + 0 = 1, and no value is below 0.",
+  "ax.w7": "0.6 + 0.5 + (−0.1) = 1, but P(c) is below 0.",
+  "ax.w8": "1.2 + 0 + (−0.2) = 1, but P(lose) is below 0.",
+  "ax.w9": "0.5 + 0.5 + 0.25 + (−0.25) = 1, but P(4) is below 0.",
+  "ax.w10": "1.1 + (−0.1) = 1, but P(tails) is below 0.",
+  "ax.w11": "0.45 + (−0.05) + 0.6 = 1, but P(blue) is below 0.",
+  "ax.w12": "(−0.3) + 0.4 + 0.4 + 0.5 = 1, but P(w) is below 0.",
+  "ax.w13": "(−1) + 1 + 1 = 1, but P(a) is below 0.",
+  "ax.w14": "0.8 + 0.35 + (−0.15) = 1, but P(foot) is below 0.",
+  "ax.w15": "0.5 + 0.4 + 0.2 = 1.1. All outcomes together are S, so this has to be 1.",
+  "ax.w16": "0.4 + 0.1 + 0.4 = 0.9. All outcomes together are S, so this has to be 1.",
+  "ax.w17": "0.3 + 0.3 + 0.3 + 0.3 = 1.2. All outcomes together are S, so this has to be 1.",
+  "ax.w18": "0.6 + 0.6 = 1.2. All outcomes together are S, so this has to be 1.",
+  "ax.w19": "0.3 + 0.3 + 0.3 = 0.9. All outcomes together are S, so this has to be 1.",
+  "ax.w20": "0.7 + 0.1 + 0.1 + 0.05 = 0.95. All outcomes together are S, so this has to be 1.",
+  "ax.w21": "0 + 0 + 0 = 0. All outcomes together are S, so this has to be 1.",
+  "ax.w22": "0.55 + 0.25 + 0.3 = 1.1. All outcomes together are S, so this has to be 1.",
+  "ax.w23": "0.2 + 0.3 = 0.5, and not 0.6.",
+  "ax.w24": "0.4 + 0.1 = 0.5, and not 0.4.",
+  "ax.w25": "0.25 + 0.35 = 0.6, and not 0.5.",
+  "ax.w26": "0.1 + 0.1 = 0.2, and not 0.01.",
+  "ax.w27": "0.5 + 0.4 = 0.9, and not 1.",
+  "ax.w28": "0.3 + 0.8 = 1.1, and not 1.",
+  "ax.w29": "0.2 + 0.3 = 0.5, and not 0.06.",
+  "ax.w30": "0.6 + 0.1 = 0.7, and not 0.6.",
+  "ax.w31": "0.2 + 0.3 = 0.5, as the axiom asks. The rest of S gets 0.5.",
+  "ax.w32": "0.15 + 0.45 = 0.6, as the axiom asks. The rest of S gets 0.4.",
+  "der.i1": "What is the probability that A does not happen? Tap one. Then tap the check mark.",
+  "der.i1.why": "A and its opposite are disjoint and make up S: 1 − 0.35.",
+  "der.i2": "What is P(A or B)? Tap one. Then tap the check mark.",
+  "der.i2.why": "Disjoint events: the values add, 0.2 + 0.45.",
+  "der.i3": "What is P(A and B)? Tap one. Then tap the check mark.",
+  "der.i3.why": "“Cannot both happen” means that A and B share no outcome, and P(∅) = 0.",
+  "der.i4": "What is P(A or B)? Tap one. Then tap the check mark.",
+  "der.i4.why": "0.6 + 0.5 counts the shared 0.3 twice. Take it away once.",
+  "der.i5": "What is P(A and B)? Tap one. Then tap the check mark.",
+  "der.i5.why": "0.7 + 0.4 − 0.9. The product would need independence, which is not given.",
+  "der.i6": "What is the smallest value that P(A and B) can have? Tap one. Then tap the check mark.",
+  "der.i6.why": "P(A or B) is at most 1, so at least 0.7 + 0.6 − 1 is shared.",
+  "der.i7": "What is the largest value that P(A and B) can have? Tap one. Then tap the check mark.",
+  "der.i7.why": "The shared part lies inside B. It is 0.6 when all of B lies inside A.",
+  "der.i8": "What can you say about P(B)? Tap one. Then tap the check mark.",
+  "der.i8.why": "B is A plus a disjoint rest, and the rest has a probability of 0 or more.",
+  "der.i9": "What is the probability of “B but not A”? Tap one. Then tap the check mark.",
+  "der.i9.why": "B splits into A and “B but not A”. So 0.5 = 0.3 + x.",
+  "der.i10": "What is k? Tap one. Then tap the check mark.",
+  "der.i10.why": "2k + 3k + 5k = 10k has to be 1.",
+  "der.i11": "What is the probability of a 1? Tap one. Then tap the check mark.",
+  "der.i11.why": "The five faces share 1 − 0.4 = 0.6.",
+  "der.i12": "What is the probability of an even number? Tap one. Then tap the check mark.",
+  "der.i12.why": "P(2) + P(4) + P(6) = 0.12 + 0.12 + 0.4.",
+  "der.i13": "Are A and B independent? Tap one. Then tap the check mark.",
+  "der.i13.why": "Independent would mean P(A and B) = 0.3 · 0.4 = 0.12. Disjoint makes it 0.",
+  "der.i14": "What fits A and B? Tap one. Then tap the check mark.",
+  "der.i14.why": "0.5 · 0.4 = 0.2, and the shared part is not empty.",
+  "der.i15": "What fits A and B? Tap one. Then tap the check mark.",
+  "der.i15.why": "P(A) = 1/6, P(B) = 1/6, P(A and B) = 1/36, from the one outcome (3, 4).",
+  "der.i16": "What fits A and B? Tap one. Then tap the check mark.",
+  "der.i16.why": "No even number is 5, so P(A and B) = 0, while P(A) · P(B) = 1/12.",
+  "der.i17": "Does it follow that A contains no outcome? Tap one. Then tap the check mark.",
+  "der.i17.why": "In {a, b, c} with values 0, 1, 0 the event {a} is not empty, yet it has probability 0.",
+  "der.i18": "What do the axioms say? Tap one. Then tap the check mark.",
+  "der.i18.why": "Disjoint events would give 0.6 + 0.7 = 1.3 for the union, more than P(S).",
+  "der.i19": "What is wrong? Tap one. Then tap the check mark.",
+  "der.i19.why": "The events overlap. The union is 1 minus the shared part, so 1 only if they never happen together.",
+  "der.i20": "Nothing is said about how A and B are related. Where is the first unjustified step? Tap one. Then tap the check mark.",
+  "der.i20.why": "Axiom 3 holds for disjoint events only. In general the shared part is taken away.",
+  "der.i21": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "der.i21.why": "Line 2 is Axiom 3, line 3 uses Axiom 2. So P(∅) = 0.",
+  "der.i22": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "der.i22.why": "Axiom 1 says P(Aᶜ) ≥ 0. With that, P(A) = 1 − P(Aᶜ) ≤ 1 follows.",
+  "der.i23": "Why may the two values be added here? Tap one. Then tap the check mark.",
+  "der.i23.why": "Axiom 3 asks for disjoint events and nothing else.",
+  "der.i24": "What do the axioms say about this? Tap one. Then tap the check mark.",
+  "der.i24.why": "The axioms check only that the values fit together. Whether they fit your coin is a question for data.",
+  "der.i25": "Which fact, proved from the axioms, rules this out? Tap one. Then tap the check mark.",
+  "der.i25.why": "P(Aᶜ) cannot be below 0, so P(A) cannot be above 1.",
+  "der.i26": "What is P(B)? Tap one. Then tap the check mark.",
+  "der.i26.why": "B and C share 0.75 as 2 to 1.",
+  "der.i27": "What is P(B)? Tap one. Then tap the check mark.",
+  "der.i27.why": "0.8 = 0.5 + P(B).",
+  "der.i28": "What is P(B)? Tap one. Then tap the check mark.",
+  "der.i28.why": "0.8 = 0.5 + x − 0.5x, so 0.3 = 0.5x."
+ }
+}

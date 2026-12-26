@@ -1,0 +1,189 @@
+{
+ "title": "Geometric sequences and series",
+ "intro": "You are learning about sequences with a constant ratio and the sums of their terms. Some endless sums close in on a number and some do not.",
+ "errors": {
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "May be a guess.",
+   "next": "Say in your own words what is asked."
+  },
+  "trusts-small-terms-only": {
+   "means": "|r| decides.",
+   "next": "Divide a term by the one before it and drop the sign."
+  },
+  "uses-the-formula-outside-its-range": {
+   "means": "The formula gives a number there, but no sum.",
+   "next": "Write the first four partial sums."
+  },
+  "overlooks-the-swinging": {
+   "means": "The sums jump from side to side.",
+   "next": "Write the partial sums one below the other."
+  },
+  "miscounts-the-terms": {
+   "means": "The first term has the exponent 0.",
+   "next": "Count the exponents from 0."
+  },
+  "loses-the-sign-of-r": {
+   "means": "Minus a negative is plus.",
+   "next": "Put r in parentheses."
+  },
+  "starts-at-the-wrong-term": {
+   "means": "The formula needs the first term of this very sum.",
+   "next": "Write the first term down before you use the formula."
+  },
+  "adds-instead-of-multiplying": {
+   "means": "The ratio is constant here, not the difference.",
+   "next": "Divide neighbors."
+  },
+  "keeps-it-below-for-ever": {
+   "means": "The sum is the number that the partial sums close in on.",
+   "next": "Ask how far the partial sums are from it."
+  }
+ },
+ "tasks": {
+  "settle-grow-fall-or-jump": {
+   "title": "Settle, grow, fall, jump",
+   "about": "This checks that you can tell from the first terms what the partial sums do."
+  },
+  "sums-with-and-without-end": {
+   "title": "Sums with and without end",
+   "about": "This checks that you can find sums, count terms and spot a slip."
+  },
+  "one-sheet-endless-sum": {
+   "title": "One sheet, endless sum",
+   "materials": "one sheet of paper; scissors with round tips, or tear by hand; a pencil",
+   "setup": "The rule: {s}",
+   "say": "The sheet is 1. Write down the sum that the rule asks for, step by step. Check afterwards: {p}.\nAfter 4 steps: how large is your sum, how much is still in your hand?\nWrite the part in your hand after n steps.\nChoose a tiny number, such as 1/1000: after how many steps is less than that left?\nSay what your sum is if you never stop ({v}), and what “sum of endlessly many parts” means here.\nCheck with a₁/(1 − r).",
+   "watch": [
+    {
+     "see": "If you say “it never quite gets there”:",
+     "means": "No partial sum gets there, that is right; the sum is the number they close in on.",
+     "next": "Name a gap, and find the step after which the gap is smaller."
+    },
+    {
+     "see": "If the pieces get too small to cut:",
+     "means": "Paper ends, numbers do not.",
+     "next": "Go on with a pencil."
+    },
+    {
+     "see": "If the formula gives another value:",
+     "means": "Look at a₁: it is the first part laid aside, not 1.",
+     "next": "Write the first two parts and divide."
+    }
+   ]
+  },
+  "the-trick-that-cancels": {
+   "title": "The trick that cancels",
+   "materials": "paper; a pencil",
+   "setup": "The sum: {s}",
+   "say": "Write S = … with the first three and the last two terms.\nBelow it write r · S, moved one place to the right, so that equal terms stand under each other.\nSubtract: which two terms are left?\nSolve for S and test it with small numbers. Check afterwards: {t}.\nMark the step at which r = 1 is forbidden.\nFor r between −1 and 1, let the number of terms grow: which part of your result fades away?\nExplain why the step fails for r = 2.",
+   "watch": [
+    {
+     "see": "If more than two terms are left:",
+     "means": "The lower row is not moved by one place.",
+     "next": "Write each term with its exponent."
+    },
+    {
+     "see": "If your last exponent is off by one:",
+     "means": "Count the terms: exponents 0 to n − 1 are n terms.",
+     "next": "Test with n = 2."
+    },
+    {
+     "see": "If your formula has r − 1 where a book has 1 − r:",
+     "means": "Both are right if the top is turned around too.",
+     "next": "Multiply top and bottom by −1."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "fat": "The terms go on with the same ratio. What do the partial sums do? Tap one. Then tap the check mark.",
+  "fat.w1": "r = 1/2 lies between −1 and 1. The sum is 8 divided by 1 − 1/2: 16.",
+  "fat.w2": "r = 1/3 lies between −1 and 1. The sum is 1 divided by 1 − 1/3: 3/2.",
+  "fat.w3": "r = −1/3 lies between −1 and 1. The sum is 9 divided by 1 − (−1/3): 27/4.",
+  "fat.w4": "r = 1/2 lies between −1 and 1. The sum is −6 divided by 1 − 1/2: −12.",
+  "fat.w5": "r = 9/10 lies between −1 and 1. The sum is 100 divided by 1 − 9/10: 1000.",
+  "fat.w6": "r = −3/4 lies between −1 and 1. The sum is 4 divided by 1 − (−3/4): 16/7.",
+  "fat.w7": "r = 1/10 lies between −1 and 1. The sum is 3/10 divided by 1 − 1/10: 1/3.",
+  "fat.w8": "r = −1/5 lies between −1 and 1. The sum is −5 divided by 1 − (−1/5): −25/6.",
+  "fat.w9": "r = 3/2. Each term adds at least 1, so the sums pass every bound.",
+  "fat.w10": "r = 1. Each term adds at least 5, so the sums pass every bound.",
+  "fat.w11": "r = 2. Each term adds at least 1/100, so the sums pass every bound.",
+  "fat.w12": "r = 3. Each term adds at least 2, so the sums pass every bound.",
+  "fat.w13": "r = 5/4. Each term adds at least 4, so the sums pass every bound.",
+  "fat.w14": "r = 3. Each term adds at least 1/9, so the sums pass every bound.",
+  "fat.w15": "r = 11/10. Each term adds at least 10, so the sums pass every bound.",
+  "fat.w16": "r = 1. Each term adds at least 1/2, so the sums pass every bound.",
+  "fat.w17": "r = 2. Each term takes away at least 1, so the sums fall below every bound.",
+  "fat.w18": "r = 1. Each term takes away at least 3, so the sums fall below every bound.",
+  "fat.w19": "r = 10. Each term takes away at least 1/10, so the sums fall below every bound.",
+  "fat.w20": "r = 3/2. Each term takes away at least 8, so the sums fall below every bound.",
+  "fat.w21": "r = 6/5. Each term takes away at least 2, so the sums fall below every bound.",
+  "fat.w22": "r = 2. Each term takes away at least 1/4, so the sums fall below every bound.",
+  "fat.w23": "r = 4/3. Each term takes away at least 7, so the sums fall below every bound.",
+  "fat.w24": "r = 11/10. Each term takes away at least 20, so the sums fall below every bound.",
+  "fat.w25": "The partial sums are 1, 0, 1, 0, … and settle nowhere.",
+  "fat.w26": "The partial sums are 1, −1, 3, −5, … and settle nowhere.",
+  "fat.w27": "The partial sums are −3, 0, −3, 0, … and settle nowhere.",
+  "fat.w28": "The partial sums are 6, −3, 21/2, −39/4, … and settle nowhere.",
+  "fat.w29": "The partial sums are 1/100, −9/100, 91/100, −909/100, … and settle nowhere.",
+  "fat.w30": "The partial sums are −4, 1, −21/4, 41/16, … and settle nowhere.",
+  "fat.w31": "The partial sums are 5, −1, 31/5, −61/25, … and settle nowhere.",
+  "fat.w32": "The partial sums are −1, 2, −7, 20, … and settle nowhere.",
+  "ser.i1": "How many terms are there? Tap one. Then tap the check mark.",
+  "ser.i1.why": "512 = 2⁹, and the exponents run from 0 to 9.",
+  "ser.i2": "What is the sum? Tap one. Then tap the check mark.",
+  "ser.i2.why": "(1 − 2¹⁰)/(1 − 2) = 1,024 − 1.",
+  "ser.i3": "Which expression gives the sum? Tap one. Then tap the check mark.",
+  "ser.i3.why": "Five terms, a₁ = 3, r = 2: 3 · 31 = 93.",
+  "ser.i4": "What is the sum of the first 20 terms? Tap one. Then tap the check mark.",
+  "ser.i4.why": "5 + 5 + … + 5, twenty times. The formula does not fit, the sum exists all the same.",
+  "ser.i5": "What is the sum of the first 7 terms? Tap one. Then tap the check mark.",
+  "ser.i5.why": "6 − 6 + 6 − 6 + 6 − 6 + 6.",
+  "ser.i6": "What is the sum of the endless series? Tap one. Then tap the check mark.",
+  "ser.i6.why": "12/(1 − 1/2). 22.5 is only the sum of the first four terms.",
+  "ser.i7": "What is the sum of the endless series? Tap one. Then tap the check mark.",
+  "ser.i7.why": "r = −1/3, so 9/(1 + 1/3) = 9 · 3/4.",
+  "ser.i8": "Which fraction is it? Tap one. Then tap the check mark.",
+  "ser.i8.why": "0.4/(1 − 0.1) = 0.4/0.9.",
+  "ser.i9": "What are a₁ and r if you write it as a geometric series? Tap one. Then tap the check mark.",
+  "ser.i9.why": "0.12 + 0.0012 + 0.000012 + … = 12/99 = 4/33.",
+  "ser.i10": "How does it compare with 1? Tap one. Then tap the check mark.",
+  "ser.i10.why": "0.9/(1 − 0.1) = 1. The partial sums close in on 1; the number itself does not move.",
+  "ser.i11": "What is the first term? Tap one. Then tap the check mark.",
+  "ser.i11.why": "a₁ = S · (1 − r) = 10 · 4/5.",
+  "ser.i12": "What is r? Tap one. Then tap the check mark.",
+  "ser.i12.why": "1 − r = 15/10, so r = −1/2. Check: 15 − 7.5 + 3.75 − …",
+  "ser.i13": "Someone gets 2/(1 − 1.5) = −4. What is the matter? Tap one. Then tap the check mark.",
+  "ser.i13.why": "Terms above 0 cannot have a negative sum. The formula needs |r| < 1.",
+  "ser.i14": "What do the partial sums do? Tap one. Then tap the check mark.",
+  "ser.i14.why": "1, 0, 1, 0, … There is no sum in the usual sense. (Some advanced methods assign the value 1/2, but that is another definition.)",
+  "ser.i15": "Is this a geometric series? Tap one. Then tap the check mark.",
+  "ser.i15.why": "(1/2)/1 = 1/2, but (1/3)/(1/2) = 2/3. Its sums even pass every bound, so shrinking terms alone prove nothing.",
+  "ser.i16": "Which sum is there right after the 4th payment? Tap one. Then tap the check mark.",
+  "ser.i16.why": "100 + 105 + 110.25 + 115.76, about $431.01. The newest payment has not grown yet.",
+  "ser.i17": "How far does it travel in all, up and down, if this went on without end? Tap one. Then tap the check mark.",
+  "ser.i17.why": "Down: 8 + 4 + 2 + … = 16. Up: 4 + 2 + 1 + … = 8.",
+  "ser.i18": "Toward which amount does the level right after a pill settle? Tap one. Then tap the check mark.",
+  "ser.i18.why": "100 + 30 + 9 + 2.7 + … = 100/(1 − 0.3).",
+  "ser.i19": "What do the parts 1/2 + 1/4 + 1/8 + … add up to? Tap one. Then tap the check mark.",
+  "ser.i19.why": "After n cuts 1/2ⁿ is missing. For every gap you name, the sums get closer still.",
+  "ser.i20": "What is S − rS? Tap one. Then tap the check mark.",
+  "ser.i20.why": "All middle terms cancel. S has n + 1 terms here.",
+  "ser.i21": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "ser.i21.why": "There are five terms: S = 242.",
+  "ser.i22": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "ser.i22.why": "1 − (−2/3) = 5/3, and 5 divided by 5/3 is 3.",
+  "ser.i23": "Which step is not allowed? Tap one. Then tap the check mark.",
+  "ser.i23.why": "You can calculate with S only if the sum exists. Here the partial sums grow beyond every bound.",
+  "ser.i24": "About series in general: where is the first mistake? Tap one. Then tap the check mark.",
+  "ser.i24.why": "1 + 1/2 + 1/3 + 1/4 + … shows it. For geometric series it is true, because there |r| < 1 follows."
+ }
+}

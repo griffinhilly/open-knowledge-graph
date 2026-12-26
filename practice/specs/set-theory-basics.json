@@ -1,0 +1,890 @@
+{
+ "topic": "set-theory-basics",
+ "learner": "self",
+ "understand": {
+  "equal": "two sets are equal when they have the same elements; order, repetition and the way of describing them do not count",
+  "subset": "A ⊆ B: every element of A is in B. A is a proper subset if B has something more. ⊂ means “proper subset” in some books and “subset” in others; ⊊ is clear",
+  "empty": "∅ is a subset of every set; it has no elements and exactly one subset",
+  "proof": "to show A ⊆ B take any x in A and show that it is in B; to show A = B do it both ways; one element outside refutes it",
+  "limit": "not every description gives a set: “all sets that are not elements of themselves” leads to a contradiction"
+ },
+ "can": {
+  "compare": {
+   "claim": "recognize",
+   "does": "decides how two described sets are related"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "draws conclusions about sets and finds the flaw in a proof"
+  },
+  "prove": {
+   "claim": "explain",
+   "does": "proves a subset relation with an arbitrary element, or refutes it with one"
+  },
+  "count": {
+   "claim": "produce",
+   "does": "builds all subsets and explains their number"
+  }
+ },
+ "errors": {
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put numbers in, or try one extreme case"
+  },
+  "claims-too-much": {
+   "looks": "takes more from the facts than they hold",
+   "suggests": "a true special case may have been taken for a rule",
+   "next": "look for one case in which the facts hold and the claim fails"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "turns-the-inclusion-around": {
+   "looks": "says that the larger set lies inside the smaller one",
+   "suggests": "the arrow of ⊆ was read the wrong way",
+   "next": "name one element of the larger set and ask whether the smaller one has it"
+  },
+  "goes-by-the-description": {
+   "looks": "takes sets for equal, or for different, because of how they are written",
+   "suggests": "the elements were not listed",
+   "next": "write out the first elements of both sets"
+  },
+  "overlooks-an-inclusion": {
+   "looks": "sees two unrelated sets where one holds the other",
+   "suggests": "one odd element at the edge may have caught the eye",
+   "next": "go through the smaller set element by element"
+  },
+  "slips-at-the-edge": {
+   "looks": "counts a border element in or out by mistake",
+   "suggests": "< and ≤, 0 and negative numbers decide here",
+   "next": "test the border numbers one by one"
+  },
+  "distrusts-the-empty-set": {
+   "looks": "treats ∅ as nothing at all, or as an element of every set",
+   "suggests": "∅ is a set, and nothing in it can be missing from another set",
+   "next": "ask: which element of ∅ would be missing?"
+  },
+  "argues-from-one-element": {
+   "looks": "proves a rule for all elements with one example",
+   "suggests": "one example can refute but not prove",
+   "next": "start with “let x be any element of A”"
+  },
+  "miscounts-the-subsets": {
+   "looks": "forgets ∅ or the set itself, or adds where it should double",
+   "suggests": "each new element doubles the number",
+   "next": "decide for every element: in or out"
+  }
+ },
+ "tasks": [
+  {
+   "id": "equal-inside-or-neither",
+   "can": "compare",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "rel",
+    "groups": {
+     "e": "A = B",
+     "p": "A is a proper subset of B",
+     "s": "B is a proper subset of A",
+     "n": "neither lies inside the other"
+    },
+    "items": [
+     {
+      "t": "A = {x ∈ ℤ | x² = 9}\nB = {−3, 3}",
+      "g": "e",
+      "w": "w1",
+      "e": {
+       "p": "goes-by-the-description",
+       "s": "goes-by-the-description",
+       "n": "overlooks-an-inclusion"
+      }
+     },
+     {
+      "t": "A = {x ∈ ℤ | 0 < x < 5}\nB = {4, 3, 2, 1}",
+      "g": "e",
+      "w": "w2",
+      "e": {
+       "p": "goes-by-the-description",
+       "s": "goes-by-the-description",
+       "n": "overlooks-an-inclusion"
+      }
+     },
+     {
+      "t": "A = the integers divisible by 2 and by 3\nB = the integers divisible by 6",
+      "g": "e",
+      "w": "w3",
+      "e": {
+       "p": "goes-by-the-description",
+       "s": "goes-by-the-description",
+       "n": "overlooks-an-inclusion"
+      }
+     },
+     {
+      "t": "A = the prime numbers below 10\nB = {2, 3, 5, 7}",
+      "g": "e",
+      "w": "w4",
+      "e": {
+       "p": "goes-by-the-description",
+       "s": "goes-by-the-description",
+       "n": "overlooks-an-inclusion"
+      }
+     },
+     {
+      "t": "A = {x ∈ ℤ | x² < 0}\nB = ∅",
+      "g": "e",
+      "w": "w5",
+      "e": {
+       "p": "goes-by-the-description",
+       "s": "goes-by-the-description",
+       "n": "overlooks-an-inclusion"
+      }
+     },
+     {
+      "t": "A = {x ∈ ℤ | |x| ≤ 2}\nB = {x ∈ ℤ | x² < 5}",
+      "g": "e",
+      "w": "w6",
+      "e": {
+       "p": "goes-by-the-description",
+       "s": "goes-by-the-description",
+       "n": "overlooks-an-inclusion"
+      }
+     },
+     {
+      "t": "A = the odd square numbers below 30\nB = {1, 9, 25}",
+      "g": "e",
+      "w": "w7",
+      "e": {
+       "p": "goes-by-the-description",
+       "s": "goes-by-the-description",
+       "n": "overlooks-an-inclusion"
+      }
+     },
+     {
+      "t": "A = {2k + 1 | k ∈ ℤ}\nB = {2k − 1 | k ∈ ℤ}",
+      "g": "e",
+      "w": "w8",
+      "e": {
+       "p": "goes-by-the-description",
+       "s": "goes-by-the-description",
+       "n": "overlooks-an-inclusion"
+      }
+     },
+     {
+      "t": "A = the integers divisible by 4\nB = the even integers",
+      "g": "p",
+      "w": "w9",
+      "e": {
+       "e": "goes-by-the-description",
+       "s": "turns-the-inclusion-around",
+       "n": "overlooks-an-inclusion"
+      }
+     },
+     {
+      "t": "A = {3}\nB = {x ∈ ℤ | x² = 9}",
+      "g": "p",
+      "w": "w10",
+      "e": {
+       "e": "goes-by-the-description",
+       "s": "turns-the-inclusion-around",
+       "n": "overlooks-an-inclusion"
+      }
+     },
+     {
+      "t": "A = ∅\nB = {0}",
+      "g": "p",
+      "w": "w11",
+      "e": {
+       "e": "goes-by-the-description",
+       "s": "turns-the-inclusion-around",
+       "n": "overlooks-an-inclusion"
+      }
+     },
+     {
+      "t": "A = {x ∈ ℤ | 2 < x < 5}\nB = {x ∈ ℤ | 2 ≤ x ≤ 5}",
+      "g": "p",
+      "w": "w12",
+      "e": {
+       "e": "goes-by-the-description",
+       "s": "turns-the-inclusion-around",
+       "n": "overlooks-an-inclusion"
+      }
+     },
+     {
+      "t": "A = the prime numbers above 2\nB = the odd integers",
+      "g": "p",
+      "w": "w13",
+      "e": {
+       "e": "goes-by-the-description",
+       "s": "turns-the-inclusion-around",
+       "n": "overlooks-an-inclusion"
+      }
+     },
+     {
+      "t": "A = the integers divisible by 10\nB = the integers divisible by 5",
+      "g": "p",
+      "w": "w14",
+      "e": {
+       "e": "goes-by-the-description",
+       "s": "turns-the-inclusion-around",
+       "n": "overlooks-an-inclusion"
+      }
+     },
+     {
+      "t": "A = {6k | k ∈ ℤ}\nB = {3k | k ∈ ℤ}",
+      "g": "p",
+      "w": "w15",
+      "e": {
+       "e": "goes-by-the-description",
+       "s": "turns-the-inclusion-around",
+       "n": "overlooks-an-inclusion"
+      }
+     },
+     {
+      "t": "A = {x ∈ ℤ | x > 7}\nB = {x ∈ ℤ | x > 4}",
+      "g": "p",
+      "w": "w16",
+      "e": {
+       "e": "goes-by-the-description",
+       "s": "turns-the-inclusion-around",
+       "n": "overlooks-an-inclusion"
+      }
+     },
+     {
+      "t": "A = the even integers\nB = {2, 4, 6, 8}",
+      "g": "s",
+      "w": "w17",
+      "e": {
+       "e": "goes-by-the-description",
+       "p": "turns-the-inclusion-around",
+       "n": "overlooks-an-inclusion"
+      }
+     },
+     {
+      "t": "A = {x ∈ ℤ | x² ≤ 4}\nB = {0, 1, 2}",
+      "g": "s",
+      "w": "w18",
+      "e": {
+       "e": "goes-by-the-description",
+       "p": "turns-the-inclusion-around",
+       "n": "overlooks-an-inclusion"
+      }
+     },
+     {
+      "t": "A = {x ∈ ℤ | x < 9}\nB = {x ∈ ℤ | x < 6}",
+      "g": "s",
+      "w": "w19",
+      "e": {
+       "e": "goes-by-the-description",
+       "p": "turns-the-inclusion-around",
+       "n": "overlooks-an-inclusion"
+      }
+     },
+     {
+      "t": "A = the integers divisible by 3\nB = the integers divisible by 9",
+      "g": "s",
+      "w": "w20",
+      "e": {
+       "e": "goes-by-the-description",
+       "p": "turns-the-inclusion-around",
+       "n": "overlooks-an-inclusion"
+      }
+     },
+     {
+      "t": "A = {0, 1}\nB = {x ∈ ℤ | 0 < x ≤ 1}",
+      "g": "s",
+      "w": "w21",
+      "e": {
+       "e": "goes-by-the-description",
+       "p": "turns-the-inclusion-around",
+       "n": "overlooks-an-inclusion"
+      }
+     },
+     {
+      "t": "A = the odd integers above 1\nB = the prime numbers above 2",
+      "g": "s",
+      "w": "w22",
+      "e": {
+       "e": "goes-by-the-description",
+       "p": "turns-the-inclusion-around",
+       "n": "overlooks-an-inclusion"
+      }
+     },
+     {
+      "t": "A = {x ∈ ℤ | x² > 0}\nB = {x ∈ ℤ | x > 0}",
+      "g": "s",
+      "w": "w23",
+      "e": {
+       "e": "goes-by-the-description",
+       "p": "turns-the-inclusion-around",
+       "n": "overlooks-an-inclusion"
+      }
+     },
+     {
+      "t": "A = {0}\nB = ∅",
+      "g": "s",
+      "w": "w24",
+      "e": {
+       "e": "goes-by-the-description",
+       "p": "turns-the-inclusion-around",
+       "n": "overlooks-an-inclusion"
+      }
+     },
+     {
+      "t": "A = the prime numbers\nB = the odd integers",
+      "g": "n",
+      "w": "w25",
+      "e": {
+       "e": "goes-by-the-description",
+       "p": "slips-at-the-edge",
+       "s": "slips-at-the-edge"
+      }
+     },
+     {
+      "t": "A = the integers divisible by 4\nB = the integers divisible by 6",
+      "g": "n",
+      "w": "w26",
+      "e": {
+       "e": "goes-by-the-description",
+       "p": "slips-at-the-edge",
+       "s": "slips-at-the-edge"
+      }
+     },
+     {
+      "t": "A = {x ∈ ℤ | x > 3}\nB = {x ∈ ℤ | x < 8}",
+      "g": "n",
+      "w": "w27",
+      "e": {
+       "e": "goes-by-the-description",
+       "p": "slips-at-the-edge",
+       "s": "slips-at-the-edge"
+      }
+     },
+     {
+      "t": "A = the square numbers\nB = the even integers",
+      "g": "n",
+      "w": "w28",
+      "e": {
+       "e": "goes-by-the-description",
+       "p": "slips-at-the-edge",
+       "s": "slips-at-the-edge"
+      }
+     },
+     {
+      "t": "A = {0, 1, 2}\nB = {1, 2, 3}",
+      "g": "n",
+      "w": "w29",
+      "e": {
+       "e": "goes-by-the-description",
+       "p": "slips-at-the-edge",
+       "s": "slips-at-the-edge"
+      }
+     },
+     {
+      "t": "A = {x ∈ ℤ | x² = 4}\nB = {2, 4}",
+      "g": "n",
+      "w": "w30",
+      "e": {
+       "e": "goes-by-the-description",
+       "p": "slips-at-the-edge",
+       "s": "slips-at-the-edge"
+      }
+     },
+     {
+      "t": "A = the prime numbers\nB = the divisors of 12 that are above 0",
+      "g": "n",
+      "w": "w31",
+      "e": {
+       "e": "goes-by-the-description",
+       "p": "slips-at-the-edge",
+       "s": "slips-at-the-edge"
+      }
+     },
+     {
+      "t": "A = {1}\nB = {2}",
+      "g": "n",
+      "w": "w32",
+      "e": {
+       "e": "goes-by-the-description",
+       "p": "slips-at-the-edge",
+       "s": "slips-at-the-edge"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-follows-for-sets",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "stb",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A ⊆ B, B ⊆ C, C ⊆ A",
+      "a": "A = B = C",
+      "no": {
+       "A and C may still differ": "goes-by-the-description",
+       "all three are empty": "distrusts-the-empty-set"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "You want to show that A ⊆ B is false.",
+      "a": "one x in A that is not in B",
+      "no": {
+       "one x in B that is not in A": "turns-the-inclusion-around",
+       "one x that lies in both sets": "argues-from-one-element"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "You want to show that A = B.",
+      "a": "A ⊆ B and B ⊆ A",
+      "no": {
+       "only A ⊆ B": "turns-the-inclusion-around",
+       "that both have as many elements": "goes-by-the-description"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“Let x be any even integer. Then x = 2k, so x² = 4k², and x² is even.”",
+      "a": "the square of every even integer is even",
+      "no": {
+       "every even integer is a square": "turns-the-inclusion-around",
+       "every even square has an even root": "turns-the-inclusion-around"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Claim: every integer divisible by 6 is divisible by 3.\nProof: “12 is divisible by 6 and by 3.”",
+      "a": "It checks one number only.",
+      "no": {
+       "The claim itself is false.": "does-not-test-the-claim",
+       "12 is not divisible by 6.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Claim: ∅ ⊆ B for every set B.",
+      "a": "an element of ∅ outside B",
+      "no": {
+       "an element of B outside ∅": "turns-the-inclusion-around",
+       "a set B that is empty too": "distrusts-the-empty-set"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A has 4 elements.",
+      "a": "16",
+      "no": {
+       "8": "miscounts-the-subsets",
+       "15": "miscounts-the-subsets"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A has 5 elements.",
+      "a": "31",
+      "no": {
+       "32": "miscounts-the-subsets",
+       "30": "miscounts-the-subsets"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A = ∅",
+      "a": "1",
+      "no": {
+       "0": "distrusts-the-empty-set",
+       "2": "miscounts-the-subsets"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A has 6 elements, and one of them is z.",
+      "a": "32",
+      "no": {
+       "64": "miscounts-the-subsets",
+       "6": "miscounts-the-subsets"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A = {1, 2, 3, 4}",
+      "a": "6",
+      "no": {
+       "12": "miscounts-the-subsets",
+       "4": "miscounts-the-subsets"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "{1, 2} ⊆ X ⊆ {1, 2, 3, 4}",
+      "a": "4",
+      "no": {
+       "2": "miscounts-the-subsets",
+       "16": "miscounts-the-subsets"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A ⊆ B, and B has 10 elements.",
+      "a": "It is 10 or less.",
+      "no": {
+       "It is less than 10.": "slips-at-the-edge",
+       "It is 10 or more.": "turns-the-inclusion-around"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A and B are finite, A ⊆ B, and both have 7 elements.",
+      "a": "A = B",
+      "no": {
+       "A is a proper subset of B": "goes-by-the-description",
+       "nothing about equality": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "E is the set of even integers. E lies properly inside ℤ.",
+      "a": "Yes, pair n with 2n.",
+      "no": {
+       "No, E has only half as many.": "claims-too-much",
+       "No, ℤ has elements that E lacks.": "argues-from-one-element"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "One book writes A ⊂ A, another calls that false.",
+      "a": "They use ⊂ differently.",
+      "no": {
+       "One of the books has a misprint.": "claims-too-much",
+       "Some sets are not subsets of themselves.": "distrusts-the-empty-set"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Book 1: ℕ = {0, 1, 2, …}. Book 2: ℕ = {1, 2, 3, …}.",
+      "a": "{1, 2} ⊆ ℕ",
+      "no": {
+       "0 ∈ ℕ": "slips-at-the-edge",
+       "{0, 1} is no subset of ℕ": "slips-at-the-edge"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "{x ∈ ℝ | x² = 2} and {x ∈ ℚ | x² = 2}",
+      "a": "two elements against none",
+      "no": {
+       "They are equal.": "goes-by-the-description",
+       "one element against none": "slips-at-the-edge"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "{x ∈ ℤ | x² ≤ 10}",
+      "a": "7",
+      "no": {
+       "3": "slips-at-the-edge",
+       "4": "slips-at-the-edge"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "{n² | n ∈ {−2, −1, 0, 1, 2}}",
+      "a": "3",
+      "no": {
+       "5": "goes-by-the-description",
+       "2": "slips-at-the-edge"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1: Let x ∈ A.\nLine 2: Since A ⊆ B, x ∈ B.\nLine 3: Since C ⊆ B, x ∈ C.\nLine 4: So A ⊆ C.",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: Let x be divisible by 4.\nLine 2: Then x = 4k for an integer k.\nLine 3: So x = 2 · (2k), and x is even.",
+      "a": "Nothing is wrong.",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: Let x² be a positive number.\nLine 2: Then x is positive.\nLine 3: So {x | x² > 0} ⊆ {x | x > 0}.",
+      "a": "in line 2",
+      "no": {
+       "in line 1": "finds-the-wrong-slip",
+       "Nothing is wrong.": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“The set of all large numbers”",
+      "a": "No rule says which are large.",
+      "no": {
+       "There are infinitely many.": "claims-too-much",
+       "Nobody can list them all.": "goes-by-the-description"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "R is to hold every set that is not an element of itself.",
+      "a": "Either answer leads to its opposite.",
+      "no": {
+       "The answer is yes.": "does-not-test-the-claim",
+       "The answer is no.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "All members of the choir are over 60. Kim is over 60.",
+      "a": "nothing about the choir",
+      "no": {
+       "Kim is in the choir.": "turns-the-inclusion-around",
+       "Kim is not in the choir.": "may-be-guessing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "let-x-be-any",
+   "can": "prove",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "A: the integers divisible by 10; B: the integers divisible by 5",
+      "c": "A ⊆ B",
+      "a": "true, 10k = 5 · (2k); the way back fails, 5 is in B only"
+     },
+     {
+      "g": "A: the integers of the form 4k + 1; B: the odd integers",
+      "c": "A ⊆ B",
+      "a": "true, 4k + 1 = 2 · (2k) + 1; the way back fails, 3 is in B only"
+     },
+     {
+      "g": "A: the prime numbers; B: the odd integers",
+      "c": "A ⊆ B",
+      "a": "false, 2 is prime and even; the way back fails too, 9 is odd and not prime"
+     },
+     {
+      "g": "A, B and C are any sets with A ⊆ B and B ⊆ C",
+      "c": "A ⊆ C",
+      "a": "true, x goes from A to B and from B to C; the way back C ⊆ A can fail, as in {1}, {1}, {1, 2}"
+     }
+    ]
+   },
+   "materials": "paper; a pencil",
+   "setup": "{g}\nclaim: {c}",
+   "ask": "try the claim with three elements first: do you believe it? | if yes: write “let x be any element of ...” and go in small steps to the end; name the reason for each step | if no: write one single element that breaks it | turn the claim around: does the other direction hold as well? prove it or break it",
+   "watch": [
+    {
+     "see": "you started with one number, such as 12",
+     "means": "that shows one case, not all",
+     "next": "write x = ... with a letter that stands for every case"
+    },
+    {
+     "see": "you started with the thing you wanted to reach",
+     "means": "then you proved the other direction",
+     "next": "the first line takes x from the set on the left of ⊆"
+    },
+    {
+     "see": "your result is: {a}",
+     "means": "claim and way back are both settled",
+     "next": "explain to somebody why the two directions are two different tasks"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "in-or-out",
+   "can": "count",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "{a, b, c}",
+      "n": "8"
+     },
+     {
+      "s": "{0, 1, 2, 3}",
+      "n": "16"
+     },
+     {
+      "s": "{∅, 5}, a set with two elements, one of them the empty set",
+      "n": "4"
+     },
+     {
+      "s": "{x ∈ ℤ | x² = 16 or x = 0}; list its elements first",
+      "n": "8"
+     }
+    ]
+   },
+   "materials": "paper; a pencil",
+   "setup": "the set: {s}",
+   "ask": "guess the number of subsets | write one branch point per element: left for “in”, right for “out” | follow every path to its end and write the subset there | count the ends ({n}) | find ∅ and the whole set among them | now add one more element of your own: do not draw, say how many there are now and why",
+   "watch": [
+    {
+     "see": "a subset is missing or stands there twice",
+     "means": "the paths were not followed in order",
+     "next": "go from the leftmost end to the rightmost"
+    },
+    {
+     "see": "you find no place for ∅",
+     "means": "it is the path with “out” every time",
+     "next": "walk that path with a finger"
+    },
+    {
+     "see": "you say the number grows by one or two",
+     "means": "every old subset gives two new ones: without and with the new element",
+     "next": "write the old subsets in one column and add the new element in a second column"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "true or false with signs": "subsets-and-supersets-intro",
+  "union, intersection, complement": "set-operations-and-venn-diagrams",
+  "sets as elements": "set-membership-and-notation"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Subset",
+  "https://en.wikipedia.org/wiki/Natural_number"
+ ],
+ "lines": {
+  "rel": "ℤ stands for all integers. How are A and B related? Tap one. Then tap the check mark.",
+  "rel.w1": "Both hold −3, 3.",
+  "rel.w2": "Both hold 1, 2, 3, 4.",
+  "rel.w3": "Both hold the same numbers: each rule can be turned into the other.",
+  "rel.w4": "Both hold 2, 3, 5, 7.",
+  "rel.w5": "Both hold no element.",
+  "rel.w6": "Both hold −2, −1, 0, 1, 2.",
+  "rel.w7": "Both hold 1, 9, 25.",
+  "rel.w8": "Both hold the same numbers: each rule can be turned into the other.",
+  "rel.w9": "Every element of A is in B, and B also has 2.",
+  "rel.w10": "Every element of A is in B, and B also has −3.",
+  "rel.w11": "∅ has no element that could be missing from B, and B has 0.",
+  "rel.w12": "Every element of A is in B, and B also has 2.",
+  "rel.w13": "Every element of A is in B, and B also has 1.",
+  "rel.w14": "Every element of A is in B, and B also has 5.",
+  "rel.w15": "Every element of A is in B, and B also has 3.",
+  "rel.w16": "Every element of A is in B, and B also has 5.",
+  "rel.w17": "Every element of B is in A, and A also has 0.",
+  "rel.w18": "Every element of B is in A, and A also has −1.",
+  "rel.w19": "Every element of B is in A, and A also has 6.",
+  "rel.w20": "Every element of B is in A, and A also has 3.",
+  "rel.w21": "Every element of B is in A, and A also has 0.",
+  "rel.w22": "Every element of B is in A, and A also has 9.",
+  "rel.w23": "Every element of B is in A, and A also has −1.",
+  "rel.w24": "∅ has no element that could be missing from A, and A has 0.",
+  "rel.w25": "Only A has 2, and only B has 1.",
+  "rel.w26": "Only A has 4, and only B has 6.",
+  "rel.w27": "Only A has 8, and only B has 0.",
+  "rel.w28": "Only A has 1, and only B has 2.",
+  "rel.w29": "Only A has 0, and only B has 3.",
+  "rel.w30": "Only A has −2, and only B has 4.",
+  "rel.w31": "Only A has 5, and only B has 1.",
+  "rel.w32": "Only A has 1, and only B has 2.",
+  "stb.i1": "What follows? Tap one. Then tap the check mark.",
+  "stb.i1.why": "A ⊆ C and C ⊆ A give A = C, and B lies between them.",
+  "stb.i2": "What is enough? Tap one. Then tap the check mark.",
+  "stb.i2.why": "⊆ is a claim about every element of A. One failure refutes it.",
+  "stb.i3": "What has to be shown? Tap one. Then tap the check mark.",
+  "stb.i3.why": "Same size is not enough: {1, 2} and {3, 4}.",
+  "stb.i4": "Which claim does this prove? Tap one. Then tap the check mark.",
+  "stb.i4.why": "It starts with an even x and ends with x² even. The way back is another claim.",
+  "stb.i5": "What is wrong with the proof? Tap one. Then tap the check mark.",
+  "stb.i5.why": "A proof takes any x = 6k and writes it as 3 · (2k).",
+  "stb.i6": "What would a counterexample need? Tap one. Then tap the check mark.",
+  "stb.i6.why": "There is no element of ∅ at all, so there is no counterexample.",
+  "stb.i7": "How many subsets does A have? Tap one. Then tap the check mark.",
+  "stb.i7.why": "Each element is in or out: 2 · 2 · 2 · 2. ∅ and A count too.",
+  "stb.i8": "How many proper subsets does A have, with ∅ counted? Tap one. Then tap the check mark.",
+  "stb.i8.why": "2⁵ = 32 subsets, and only A itself is not proper. ∅ is proper here.",
+  "stb.i9": "How many subsets does A have? Tap one. Then tap the check mark.",
+  "stb.i9.why": "∅ is a subset of itself, and there is no other: 2⁰ = 1.",
+  "stb.i10": "How many subsets of A contain z? Tap one. Then tap the check mark.",
+  "stb.i10.why": "z is fixed. The other five are free: 2⁵.",
+  "stb.i11": "How many subsets of A have exactly two elements? Tap one. Then tap the check mark.",
+  "stb.i11.why": "{1,2}, {1,3}, {1,4}, {2,3}, {2,4}, {3,4}. Order does not count.",
+  "stb.i12": "How many sets X fit? Tap one. Then tap the check mark.",
+  "stb.i12.why": "1 and 2 must be in. 3 and 4 are free: 2 · 2.",
+  "stb.i13": "What can you say about the size of A? Tap one. Then tap the check mark.",
+  "stb.i13.why": "A = B is allowed by ⊆.",
+  "stb.i14": "What follows? Tap one. Then tap the check mark.",
+  "stb.i14.why": "If B had an extra element, B would have at least 8.",
+  "stb.i15": "Can the elements of E and ℤ still be paired off one to one? Tap one. Then tap the check mark.",
+  "stb.i15.why": "Every integer n gets the partner 2n, and none is left over. For infinite sets a proper part can match the whole.",
+  "stb.i16": "What is the likely reason? Tap one. Then tap the check mark.",
+  "stb.i16.why": "Some authors use ⊂ like ⊆, others for proper subsets. Look for the definition; ⊊ is clear.",
+  "stb.i17": "Which statement is true in both books? Tap one. Then tap the check mark.",
+  "stb.i17.why": "The books differ only about 0. Both choices are in use, so say which one you take.",
+  "stb.i18": "How do the two sets compare? Tap one. Then tap the check mark.",
+  "stb.i18.why": "√2 and −√2 are real but not fractions. The set you draw from belongs to the description.",
+  "stb.i19": "How many elements does the set have? Tap one. Then tap the check mark.",
+  "stb.i19.why": "−3, −2, −1, 0, 1, 2, 3.",
+  "stb.i20": "How many elements does the set have? Tap one. Then tap the check mark.",
+  "stb.i20.why": "The values are 4, 1, 0, 1, 4. As a set: {0, 1, 4}.",
+  "stb.i21": "Given: A ⊆ B and C ⊆ B. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "stb.i21.why": "C ⊆ B leads from C to B, not back. A = {1}, C = {2}, B = {1, 2} shows it.",
+  "stb.i22": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "stb.i22.why": "2k is an integer, so x is twice an integer. The multiples of 4 lie inside the even integers.",
+  "stb.i23": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "stb.i23.why": "x = −3 has x² = 9. One such element refutes the inclusion.",
+  "stb.i24": "Why is this no good description of a set? Tap one. Then tap the check mark.",
+  "stb.i24.why": "Infinite sets are fine. But for each thing it must be settled whether it belongs.",
+  "stb.i25": "What happens when you ask whether R ∈ R? Tap one. Then tap the check mark.",
+  "stb.i25.why": "If R is in R, it must not be; if it is not, it must be. So not every description gives a set (Russell's paradox).",
+  "stb.i26": "With sets: what do you know about Kim? Tap one. Then tap the check mark.",
+  "stb.i26.why": "The choir lies inside the set of people over 60. Kim may be in the larger set only."
+ }
+}

@@ -24,62 +24,89 @@ status: validated
 # Conic Sections: Parabolas
 
 ## Core Idea
-A parabola is the set of all points equidistant from a fixed point (focus) and a fixed line (directrix). Standard forms: vertical axis (x-h)^2 = 4p(y-k) or horizontal axis (y-k)^2 = 4p(x-h), where (h,k) is the vertex and p is the distance from vertex to focus. If p > 0, the parabola opens toward the focus. This geometric definition extends the algebraic view from quadratic functions and connects parabolas to the family of conic sections.
+Take a fixed point, the focus, and a fixed line, the directrix. A parabola is made of all points that are equally far from both. Its turning point, the vertex, lies in the middle between them.
+
+With the vertex at (0, 0), the curve x² = 4p · y opens up if p is above 0. It opens down if p is below 0, and the focus is (0, p). The curve y² = 4p · x opens to the right or to the left. The graph of every y = ax² + bx + c, where a is not 0, is such a curve.
 
 ## How It's Best Learned
-Start from the distance definition: derive the equation by setting distance to focus equal to distance to directrix. Identify the vertex, focus, directrix, and axis of symmetry from the equation. Practice converting between standard form and general form via completing the square. Graph using key features. Discuss reflective properties (satellite dishes, headlights).
+1. Fold a parabola. Bring the lower edge of a sheet through a marked point, many times.
+2. Measure from one point of the curve to the marked point and to the edge.
+3. Read x² = 8y. Here 4p = 8, so p = 2. The focus is (0, 2), and the directrix is y = −2. Test (4, 2): both distances are 4.
+4. Look at which letter is squared. With x² the curve opens up or down. With y² it opens left or right.
+5. Look at the sign of p for the direction.
+6. Move the vertex, as in (x − 3)² = 4(y − 1).
+7. Write y = 2x² as x² = y/2. Then p = 1/8.
+
+If you are stuck, draw the vertex, focus and directrix before you write anything.
 
 ## Common Misconceptions
-- Thinking all parabolas open upward (they can open in any of four directions).
-- Confusing the vertex with the focus.
-- Getting the sign of p wrong and placing the focus on the wrong side of the vertex.
-- Not recognizing that y = ax^2 + bx + c is a special case of the conic section parabola.
+- “x² = 8y has its focus at (0, 8).” The 8 is 4p, so p = 2 and the focus is (0, 2).
+- “Focus and directrix lie on the same side.” The vertex is halfway between them.
+- “y² = −8x opens down.” Here y is squared, so it goes left or right. The minus means left.
+- “The focus is the turning point.” The turning point is the vertex. The focus lies inside the bend.
+- “Only y = ax² + bx + c gives a parabola.” The curve x = y² is one too.
 
 ## Questions
 
 ```yaml
-- question: "A parabola has equation (y − 2)² = −8(x + 1). In which direction does it open?"
+- question: "Which way does (y − 2)² = −8(x + 1) open?"
   type: multiple-choice
   options:
-    - "Upward, because 4p = −8 is negative"
-    - "Downward, because the y-term is squared"
-    - "Left, because y is squared and p < 0"
-    - "Right, because y is squared"
+    - "up"
+    - "down"
+    - "left"
+    - "right"
   answer: 2
-  explanation: "When y is squared, the axis of symmetry is horizontal and the equation has the form (y−k)² = 4p(x−h). The parabola opens right when p > 0 and left when p < 0. Here 4p = −8, so p = −2 < 0, giving a leftward-opening parabola. Options A and B are the typical errors: assuming all parabolas open up or down and reading the sign incorrectly."
+  explanation: "The y-part is squared, so the curve opens left or right. The number −8 is below 0, so it opens left."
 
-- question: "A point P lies on a parabola with focus F(0, 3) and directrix y = −3. The distance from P to the focus is 7. What is the distance from P to the directrix?"
+- question: "A parabola has the focus (0, 3) and the directrix y = −3. A point P on it is 7 from the focus. How far is P from the directrix?"
   type: multiple-choice
   options:
-    - "3 — the distance from the vertex to the directrix"
-    - "4 — the difference between the focus distance and the focal length"
-    - "7 — equal to the distance to the focus by definition"
-    - "10 — the sum of the focus distance and the focal length"
-  answer: 2
-  explanation: "The geometric definition of a parabola states that every point on it is equidistant from the focus and the directrix. If |PF| = 7, then the distance from P to the directrix must also equal 7. This is not a coincidence — it is the defining property. Students who confuse the focus with the directrix distance, or use the focal length (p = 3) instead, arrive at wrong answers."
+    - "3"
+    - "4"
+    - "10"
+    - "7"
+  answer: 3
+  explanation: "Every point of a parabola is equally far from the focus and the directrix."
 
-- question: "A horizontal-axis parabola of the form (y − k)² = 4p(x − h) is not a function because it fails the vertical line test."
+- question: "The curve y² = 4x is not the graph of a function of x."
   type: true-false
   answer: true
-  explanation: "A horizontal parabola opens left or right, so for a single x-value there are typically two y-values (one above and one below the axis of symmetry). This fails the vertical line test — the definition of a function. This is why algebra courses introduce only vertical parabolas: they are functions. As conic sections, both orientations are equally valid geometric objects."
+  explanation: "At x = 4, both y = 4 and y = −4 fit. A function gives only one y for each x."
 
-- question: "The vertex of a parabola and its focus are the same point."
+- question: "The vertex and the focus of a parabola are the same point."
   type: true-false
   answer: false
-  explanation: "The vertex is the turning point of the parabola; the focus is a distinct point located p units from the vertex along the axis of symmetry, inside the curve. They coincide only in the degenerate case p = 0, which is not a real parabola. Confusing vertex and focus is one of the most common errors in this topic — the vertex sits on the parabola, while the focus is interior to it."
+  explanation: "The vertex lies on the curve, halfway between the focus and the directrix. The focus lies inside the bend."
 
-- question: "Satellite dishes and headlight reflectors use a paraboloid shape to concentrate signals or light. What property of the parabola — derived from its geometric definition — makes this work?"
+- question: "What is special about signals that reach a dish antenna along its axis? Where must the receiver be?"
   type: short-answer
-  answer: "Any ray traveling parallel to the axis of symmetry reflects off the parabola and passes through the focus. This reflective property follows from the equidistance definition: the tangent at any point bisects the angle between the line to the focus and the perpendicular to the directrix, causing parallel rays to converge at the focus."
-  explanation: "This is not an incidental engineering trick — it is a geometric theorem. A satellite dish collects parallel rays from a distant source and focuses them at the receiver at the focus point. A car headlight reverses the process: a bulb at the focus emits rays that reflect off the paraboloid surface as parallel beams. Understanding that the reflective property is a consequence of the geometric definition (not a separate fact) shows mastery of what the definition is actually doing."
+  answer: "A dish is shaped like a parabola turned around its axis. All signals that arrive along the axis are sent to one point, the focus. The receiver sits there."
+  explanation: "A car’s headlight works the other way. Light from the focus leaves as a straight beam."
 ```
 
 ## Explainer
 
-You already know the parabola as the graph of a quadratic function f(x) = ax² + bx + c. That algebraic view is useful for solving equations, but it obscures the geometric essence. The **geometric definition** gives the parabola its real identity: it is the set of all points equidistant from a fixed point called the **focus** and a fixed line called the **directrix**. Every point P on a parabola satisfies |PF| = |PD|, where F is the focus and D is the nearest point on the directrix. This definition explains why parabolas have the shape they do — the curve is being "pulled" symmetrically toward a point and away from a line simultaneously.
+Mark a point F near the lower edge of a sheet of paper. Fold the paper so that the edge runs through F. Do this many times.
 
-To connect this to the algebra you know, take the focus at (0, p) and the directrix y = −p. A point (x, y) is on the parabola when its distance to (0, p) equals its distance to the line y = −p. Setting these equal: √(x² + (y − p)²) = |y + p|. Squaring and simplifying yields x² = 4py. This is the **standard form** for a vertical parabola with vertex at the origin. The number p — the **focal length** — is the distance from the vertex to the focus. If p > 0 the parabola opens upward (focus above vertex, directrix below); if p < 0 it opens downward. The completing-the-square technique you already know converts f(x) = ax² + bx + c into vertex form, which then maps onto (x − h)² = 4p(y − k) with p = 1/(4a). So your quadratic function was a vertical parabola all along, with focus at (h, k + p).
+Each crease holds points that are just as far from F as from one place on the edge. Together the folds surround a curve.
 
-The standard form reveals four possible orientations. A vertical parabola (x − h)² = 4p(y − k) opens up or down. A horizontal parabola (y − k)² = 4p(x − h) opens right or left. Horizontal-axis parabolas are not functions (they fail the vertical-line test), which is why your earlier algebra course only showed you the vertical case. But as geometric objects, all four orientations are on equal footing. The key skill is reading the equation: which variable is squared? That axis is the one perpendicular to the axis of symmetry. Then determine the sign of p to find which direction the parabola opens, and locate the focus exactly p units from the vertex along the axis of symmetry.
+That curve is a **parabola**: all points equally far from a point and a line. The point is the **focus**. The line is the **directrix**.
 
-The reflective property of parabolas is not incidental — it is a direct consequence of the focus-directrix definition. Any ray traveling parallel to the axis of symmetry reflects off the parabola and passes through the focus (and vice versa). This is why satellite dishes and headlight reflectors are paraboloids: signals from a distant source arrive as parallel rays, and the parabolic shape concentrates them at the focus where the receiver sits. Deriving this requires showing that the tangent at any point bisects the angle between the line to the focus and the perpendicular to the directrix — a proof that uses only the equidistance definition and basic geometry.
+The **vertex**, the turning point, lies halfway between them. The number p is the way from the vertex to the focus. It has a sign: up or right is plus, down or left is minus.
+
+With the vertex at (0, 0), a curve that opens up or down is x² = 4p · y. One that opens left or right is y² = 4p · x.
+
+**One example from start to end.** The focus is (0, 2) and the directrix is y = −2.
+
+The vertex is (0, 0) and p = 2. So the equation is x² = 8y. At x = 4 you get 16 = 8y, so y = 2.
+
+Check the point (4, 2). It is 4 from the focus. It is 2 + 2 = 4 above the line.
+
+Try x = 8 too. Then y = 8. The distance to the focus is √(64 + 36) = 10, and to the line it is 8 + 2 = 10.
+
+You may know the rule y = ax². It is the same curve, written x² = y/a, so p = 1/(4a). For y = x², the focus is (0, 1/4).
+
+For another vertex (h, k), write x − h in place of x and y − k in place of y. Take y = 2(x − 3)² + 1. It is (x − 3)² = (y − 1)/2, so the vertex is (3, 1) and p = 1/8.
+
+Dish antennas and headlights use this shape, because of the focus.

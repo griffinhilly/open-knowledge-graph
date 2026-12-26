@@ -1,0 +1,202 @@
+{
+ "title": "The quadratic formula",
+ "intro": "You are learning to solve any quadratic equation with one formula, keeping each sign and finishing the fraction.",
+ "errors": {
+  "reads-before-it-is-zero": {
+   "means": "The formula is made for an equation that ends in “= 0”.",
+   "next": "Bring all terms to one side first."
+  },
+  "divides-the-root-only": {
+   "means": "The 2a divides the whole top, not only the root.",
+   "next": "Write one long fraction bar under the top."
+  },
+  "forgets-the-minus-in-front-of-b": {
+   "means": "The formula begins with −b, so if b is −6, then −b is 6.",
+   "next": "Write −b with b in parentheses."
+  },
+  "divides-by-two-only": {
+   "means": "The bottom is 2a, not just 2.",
+   "next": "Write 2 · a with its number."
+  },
+  "splits-the-root": {
+   "means": "The root of a sum is not the sum of the roots: √(9 + 16) is 5.",
+   "next": "Finish what is under the root first."
+  },
+  "thinks-only-one-way-is-right": {
+   "means": "Both ways give the same solutions.",
+   "next": "Solve it both ways and compare."
+  },
+  "drops-the-last-product": {
+   "means": "The part 4ac was left out, and b² is only the start.",
+   "next": "Write b² − 4 · a · c with all the numbers."
+  },
+  "reads-a-lone-letter-as-zero": {
+   "means": "A lone −x is −1 times x, not 0.",
+   "next": "Write the 1 in front of it."
+  },
+  "takes-c-for-b": {
+   "means": "The number b stands in front of x.",
+   "next": "Write 0 · x where nothing stands."
+  },
+  "halves-instead-of-the-root": {
+   "means": "You took half, but 12.5 · 12.5 is not 25.",
+   "next": "Ask which number times itself gives 25."
+  },
+  "thinks-zero-means-none-under": {
+   "means": "A negative number under the root means no real solution.",
+   "next": "Work out 4 − 20 again."
+  },
+  "gives-up-at-a-root": {
+   "means": "A root is a number too, such as √3, about 1.73.",
+   "next": "Put it in and work it out."
+  },
+  "forgets-the-two-below": {
+   "means": "The bottom is 2a, not a.",
+   "next": "Write 2 · a with its number."
+  },
+  "divides-by-x-and-loses-zero": {
+   "means": "Dividing by x is not safe, since x may be 0.",
+   "next": "Bring all terms to one side."
+  },
+  "keeps-an-answer-the-story-forbids": {
+   "means": "A width cannot be negative in this story.",
+   "next": "Read the story once more."
+  },
+  "gives-the-root-part-only": {
+   "means": "The number in front of the root belongs to the solution.",
+   "next": "Write out both solutions as sums."
+  },
+  "drops-a-part": {
+   "means": "The 1 counts too, because the ball started 1 meter up.",
+   "next": "Put in t = 0."
+  },
+  "takes-a-rounded-number-for-exact": {
+   "means": "More digits follow, so this number is rounded.",
+   "next": "Square 1.41 and compare with 2."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim may have sounded right, but it was not tried.",
+   "next": "Put numbers in, or try one case."
+  },
+  "doubts-nothing": {
+   "means": "A line holds a mistake, though the work looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to that answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "under-the-root-first": {
+   "title": "Under the root first",
+   "about": "This checks that you can work out b² − 4ac with the right signs. Type one number, with a minus if it is below zero. The number b² − 4ac is called the discriminant."
+  },
+  "solve-with-the-formula": {
+   "title": "Solve with the formula",
+   "about": "This checks that you can find all solutions. Type them with a comma between them, in any order; fractions such as −3/4 are fine."
+  },
+  "one-formula-two-answers": {
+   "title": "One formula, two answers",
+   "about": "This checks a, b and c, signs, the finished fraction, the choice of way, and slips."
+  },
+  "a-side-that-is-not-whole": {
+   "title": "A side that is not whole",
+   "materials": "a ruler, paper, a pencil; a calculator is allowed",
+   "setup": "A rectangle is {d} cm longer than it is wide, with an area of {a} cm².",
+   "say": "1. Try whole numbers for the width w. Between which two does it lie? Check: {n}.\n2. Write the equation and bring it to zero. Check: {z}.\n3. Name a, b and c, and work out what is under the root. Check: {u}.\n4. Find that root by trying, to one decimal. Check: {q}.\n5. Finish the formula. Check: {f}. Which solution is a width?\n6. Draw the rectangle and multiply its measured sides. You get about {m} cm². Why not exactly {a}?\n7. When would you use the formula, and when factoring?",
+   "watch": [
+    {
+     "see": "If your width came out negative:",
+     "means": "The solution with the minus is no length.",
+     "next": "Take the plus."
+    },
+    {
+     "see": "If your width is far from your first guess:",
+     "means": "A sign or the −b may be wrong.",
+     "next": "Write the long fraction bar once more."
+    },
+    {
+     "see": "If your area is a little off:",
+     "means": "The side was rounded to millimeters.",
+     "next": "Try it with two decimals."
+    },
+    {
+     "see": "If you tried to factor it:",
+     "means": "No pair of whole numbers fits here.",
+     "next": "Write out the pairs for the last number."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "qform.i1": "What stands under the root? Tap one. Then tap the check mark.",
+  "qform.i1.why": "3² − 4 · 2 · (−5) = 9 + 40.",
+  "qform.i2": "What is −b? Tap one. Then tap the check mark.",
+  "qform.i2.why": "Here b is −6, so −b is 6.",
+  "qform.i3": "What is c? Tap one. Then tap the check mark.",
+  "qform.i3.why": "First x² + 5x − 3 = 0.",
+  "qform.i4": "What are a, b and c? Tap one. Then tap the check mark.",
+  "qform.i4.why": "The term −x is −1 · x, and each sign belongs to its number.",
+  "qform.i5": "What is b? Tap one. Then tap the check mark.",
+  "qform.i5.why": "There is no x-term. x² − 7 = 0 gives √7 and −√7.",
+  "qform.i6": "What are the solutions? Tap one. Then tap the check mark.",
+  "qform.i6.why": "6 + 0 and 6 − 0 are the same. The equation is x² − 6x + 9 = 0.",
+  "qform.i7": "What are the solutions? Tap one. Then tap the check mark.",
+  "qform.i7.why": "4/4 = 1 and −10/4 = −5/2. The equation is 2x² + 3x − 5 = 0.",
+  "qform.i8": "What is it, made as simple as it gets? Tap one. Then tap the check mark.",
+  "qform.i8.why": "√8 = 2√2, and both parts are divided by 2.",
+  "qform.i9": "What is it? Tap one. Then tap the check mark.",
+  "qform.i9.why": "First add: √25. So finish what is under the root before you take it.",
+  "qform.i10": "What does the formula show? Tap one. Then tap the check mark.",
+  "qform.i10.why": "Under the root stands 4 − 20 = −16. No real number has this square.",
+  "qform.i11": "Which way is quicker? Tap one. Then tap the check mark.",
+  "qform.i11.why": "The formula gives (5 ± 1) / 2, the same.",
+  "qform.i12": "Why do you take the formula here? Tap one. Then tap the check mark.",
+  "qform.i12.why": "The solutions are (−3 ± √37) / 2, about 1.54 and −4.54.",
+  "qform.i13": "What are the solutions, rounded? Tap one. Then tap the check mark.",
+  "qform.i13.why": "5.24 / 2 and 0.76 / 2.",
+  "qform.i14": "What is b²? Tap one. Then tap the check mark.",
+  "qform.i14.why": "You get (−4) · (−4), and a square is never negative.",
+  "qform.i15": "What is it? Tap one. Then tap the check mark.",
+  "qform.i15.why": "−4 · 2 · (−5): two minus signs make plus.",
+  "qform.i16": "By what is the whole top divided? Tap one. Then tap the check mark.",
+  "qform.i16.why": "2a = 2 · 3.",
+  "qform.i17": "What do you do first? Tap one. Then tap the check mark.",
+  "qform.i17.why": "Then b² − 4ac = 144 − 144 = 0. The only solution is 3/2.",
+  "qform.i18": "What does a check give? Tap one. Then tap the check mark.",
+  "qform.i18.why": "(2 + √3)² is 7 + 4√3. Then 7 + 4√3 − 8 − 4√3 + 1 = 0.",
+  "qform.i19": "What is their sum? Tap one. Then tap the check mark.",
+  "qform.i19.why": "The roots cancel. The middle of both is 1, that is −b/2.",
+  "qform.i20": "What is the width? Tap one. Then tap the check mark.",
+  "qform.i20.why": "−1 + 3.32. The length is about 4.3 cm, and 2.3 · 4.3 is about 9.9.",
+  "qform.i21": "What do you set equal to 0 to find when it lands? Tap one. Then tap the check mark.",
+  "qform.i21.why": "On the ground the height is 0. The formula gives about 2.5 seconds.",
+  "qform.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "qform.i22.why": "Since −b is 4, you get (4 ± 6) / 2, which is 5 or −1.",
+  "qform.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "qform.i23.why": "√28 = 2√7. The −6 is halved too: −3 ± √7.",
+  "qform.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "qform.i24.why": "Check 3: 18 − 21 + 3 = 0.",
+  "qform.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "qform.i25.why": "Moving 10 over makes c = −10. Then 9 + 40 = 49, and x = 2 or −5.",
+  "qform.i26": "Between which whole numbers does the larger one lie? Tap one. Then tap the check mark.",
+  "qform.i26.why": "1 + 1.4 is 2.4. The smaller one is about −0.4.",
+  "qform.i27": "Where do its two crossings with the x-axis lie? Tap one. Then tap the check mark.",
+  "qform.i27.why": "The solutions are 3 ± √2, and −b/(2a) is the middle.",
+  "qform.i28": "Which a is not allowed? Tap one. Then tap the check mark.",
+  "qform.i28.why": "You cannot divide by 2 · 0. Without x² it is no quadratic equation.",
+  "qform.i29": "Do they have the same solutions? Tap one. Then tap the check mark.",
+  "qform.i29.why": "Both sides times −1. Both have 2 ± √3.",
+  "qform.i30": "Which form is exact? Tap one. Then tap the check mark.",
+  "qform.i30.why": "The decimals of √2 never end. For drawing, 4.4 is good enough."
+ }
+}

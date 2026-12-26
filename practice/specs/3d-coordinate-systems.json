@@ -1,0 +1,840 @@
+{
+ "topic": "3d-coordinate-systems",
+ "learner": "self",
+ "understand": {
+  "triple": "(x, y, z): from the origin x along the first axis, y parallel to the second, z parallel to the third; each point has exactly one triple",
+  "planes": "xy-plane: z = 0; xz-plane: y = 0; yz-plane: x = 0; they cut space into eight octants",
+  "equation": "x = 2 is a point on a line, a line in the plane, a plane in space: a letter that is missing is free",
+  "hand": "right-handed: fingers from positive x to positive y, thumb along positive z; the way the picture is turned does not matter",
+  "limit": "“z is up” and “right-handed” are customs; many programs use y as up, some are left-handed"
+ },
+ "can": {
+  "hand": {
+   "claim": "recognize",
+   "does": "tells right-handed from left-handed axes"
+  },
+  "read": {
+   "claim": "transfer",
+   "does": "places points, reads simple equations as shapes and finds slips"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "builds a corner of a box and gives coordinates"
+  },
+  "describe": {
+   "claim": "explain",
+   "does": "explains what one equation means on a line, in the plane and in space"
+  }
+ },
+ "errors": {
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "judges-by-the-position": {
+   "looks": "thinks that axes are right-handed only if z points up",
+   "suggests": "only the order x, y, z counts",
+   "next": "curl the right hand from x to y and look at the thumb"
+  },
+  "mixes-up-the-order": {
+   "looks": "swaps two coordinates or two axes",
+   "suggests": "the first number is always x",
+   "next": "write x, y, z over the three numbers"
+  },
+  "mixes-up-axis-and-plane": {
+   "looks": "takes “x = 0” for the x-axis",
+   "suggests": "on the x-axis y and z are 0, and x is free",
+   "next": "write a few points that fit"
+  },
+  "forgets-the-free-letter": {
+   "looks": "reads an equation as it looks in the plane",
+   "suggests": "a letter that is missing may take any value",
+   "next": "let the missing letter run through 0, 1, 2 …"
+  },
+  "loses-a-sign": {
+   "looks": "mirrors in the wrong plane or drops a minus",
+   "suggests": "a mirror plane changes the coordinate that is 0 in it",
+   "next": "look at which coordinate leaves the plane"
+  },
+  "leaves-out-a-coordinate": {
+   "looks": "measures with two coordinates only",
+   "suggests": "a slanted way in space needs all three",
+   "next": "apply the Pythagorean theorem twice"
+  },
+  "takes-a-custom-for-a-law": {
+   "looks": "thinks there is just one allowed picture of the axes",
+   "suggests": "customs differ between books and programs",
+   "next": "ask what would really go wrong"
+  }
+ },
+ "tasks": [
+  {
+   "id": "right-or-left-handed",
+   "can": "hand",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 12,
+   "params": {
+    "ask": "hnd",
+    "groups": {
+     "r": "right-handed",
+     "l": "left-handed"
+    },
+    "items": [
+     {
+      "t": "x points away from you.\ny points up.\nz points right.",
+      "g": "r",
+      "w": "w1",
+      "e": {
+       "l": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points down.\ny points left.\nz points away from you.",
+      "g": "r",
+      "w": "w2",
+      "e": {
+       "l": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points up.\ny points left.\nz points toward you.",
+      "g": "r",
+      "w": "w3",
+      "e": {
+       "l": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points away from you.\ny points left.\nz points up.",
+      "g": "r",
+      "w": "w4",
+      "e": {
+       "l": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points toward you.\ny points up.\nz points left.",
+      "g": "r",
+      "w": "w5",
+      "e": {
+       "l": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points up.\ny points toward you.\nz points right.",
+      "g": "r",
+      "w": "w6",
+      "e": {
+       "l": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points left.\ny points up.\nz points away from you.",
+      "g": "r",
+      "w": "w7",
+      "e": {
+       "l": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points down.\ny points right.\nz points toward you.",
+      "g": "r",
+      "w": "w8",
+      "e": {
+       "l": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points left.\ny points toward you.\nz points up.",
+      "g": "r",
+      "w": "w9",
+      "e": {
+       "l": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points right.\ny points away from you.\nz points up.",
+      "g": "r",
+      "w": "w10",
+      "e": {
+       "l": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points away from you.\ny points down.\nz points left.",
+      "g": "r",
+      "w": "w11",
+      "e": {
+       "l": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points left.\ny points down.\nz points toward you.",
+      "g": "r",
+      "w": "w12",
+      "e": {
+       "l": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points down.\ny points away from you.\nz points right.",
+      "g": "r",
+      "w": "w13",
+      "e": {
+       "l": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points right.\ny points toward you.\nz points down.",
+      "g": "r",
+      "w": "w14",
+      "e": {
+       "l": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points toward you.\ny points left.\nz points down.",
+      "g": "r",
+      "w": "w15",
+      "e": {
+       "l": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points right.\ny points down.\nz points away from you.",
+      "g": "r",
+      "w": "w16",
+      "e": {
+       "l": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points left.\ny points away from you.\nz points down.",
+      "g": "r",
+      "w": "w17",
+      "e": {
+       "l": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points down.\ny points toward you.\nz points left.",
+      "g": "r",
+      "w": "w18",
+      "e": {
+       "l": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points up.\ny points away from you.\nz points right.",
+      "g": "l",
+      "w": "w19",
+      "e": {
+       "r": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points toward you.\ny points up.\nz points right.",
+      "g": "l",
+      "w": "w20",
+      "e": {
+       "r": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points up.\ny points left.\nz points away from you.",
+      "g": "l",
+      "w": "w21",
+      "e": {
+       "r": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points left.\ny points away from you.\nz points up.",
+      "g": "l",
+      "w": "w22",
+      "e": {
+       "r": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points left.\ny points toward you.\nz points down.",
+      "g": "l",
+      "w": "w23",
+      "e": {
+       "r": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points up.\ny points right.\nz points toward you.",
+      "g": "l",
+      "w": "w24",
+      "e": {
+       "r": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points right.\ny points down.\nz points toward you.",
+      "g": "l",
+      "w": "w25",
+      "e": {
+       "r": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points away from you.\ny points left.\nz points down.",
+      "g": "l",
+      "w": "w26",
+      "e": {
+       "r": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points toward you.\ny points right.\nz points down.",
+      "g": "l",
+      "w": "w27",
+      "e": {
+       "r": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points up.\ny points toward you.\nz points left.",
+      "g": "l",
+      "w": "w28",
+      "e": {
+       "r": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points away from you.\ny points right.\nz points up.",
+      "g": "l",
+      "w": "w29",
+      "e": {
+       "r": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points away from you.\ny points up.\nz points left.",
+      "g": "l",
+      "w": "w30",
+      "e": {
+       "r": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points right.\ny points away from you.\nz points down.",
+      "g": "l",
+      "w": "w31",
+      "e": {
+       "r": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points down.\ny points away from you.\nz points left.",
+      "g": "l",
+      "w": "w32",
+      "e": {
+       "r": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points down.\ny points left.\nz points toward you.",
+      "g": "l",
+      "w": "w33",
+      "e": {
+       "r": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points right.\ny points up.\nz points away from you.",
+      "g": "l",
+      "w": "w34",
+      "e": {
+       "r": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points toward you.\ny points left.\nz points up.",
+      "g": "l",
+      "w": "w35",
+      "e": {
+       "r": "judges-by-the-position"
+      }
+     },
+     {
+      "t": "x points toward you.\ny points down.\nz points left.",
+      "g": "l",
+      "w": "w36",
+      "e": {
+       "r": "judges-by-the-position"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "points-planes-and-equations",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "spc",
+    "items": [
+     {
+      "id": "i1",
+      "show": "(3, 0, −2)",
+      "a": "in the xz-plane",
+      "no": {
+       "in the yz-plane": "mixes-up-axis-and-plane",
+       "on the y-axis": "mixes-up-axis-and-plane"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "(0, −4, 0)",
+      "a": "on the y-axis",
+      "no": {
+       "in the xz-plane": "mixes-up-axis-and-plane",
+       "in no coordinate plane": "mixes-up-axis-and-plane"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "(2, 5, 7)",
+      "a": "7",
+      "no": {
+       "2": "mixes-up-the-order",
+       "√29": "leaves-out-a-coordinate"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "(2, 5, 7)",
+      "a": "2",
+      "no": {
+       "7": "mixes-up-the-order",
+       "√74": "leaves-out-a-coordinate"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "(3, 4, 12)",
+      "a": "13",
+      "no": {
+       "5": "leaves-out-a-coordinate",
+       "19": "leaves-out-a-coordinate"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "(3, 4, 12)",
+      "a": "5",
+      "no": {
+       "12": "mixes-up-the-order",
+       "13": "leaves-out-a-coordinate"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "(3, 4, 12)",
+      "a": "(3, 4, 0)",
+      "no": {
+       "(0, 0, 12)": "mixes-up-the-order",
+       "(3, 4, −12)": "loses-a-sign"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "(3, −4, 5) is mirrored in the xy-plane.",
+      "a": "(3, −4, −5)",
+      "no": {
+       "(−3, 4, 5)": "loses-a-sign",
+       "(3, 4, 5)": "mixes-up-the-order"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "(3, −4, 5) is mirrored in the yz-plane.",
+      "a": "(−3, −4, 5)",
+      "no": {
+       "(3, 4, −5)": "loses-a-sign",
+       "(3, −4, −5)": "mixes-up-the-order"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Start at the origin. Go 2 along x, −3 along y, 1 along z. Then 4 more along y.",
+      "a": "(2, 1, 1)",
+      "no": {
+       "(2, −7, 1)": "loses-a-sign",
+       "(6, −3, 1)": "mixes-up-the-order"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A box with edges along the axes has one corner at (0, 0, 0) and the opposite one at (4, 2, 3).",
+      "a": "(4, 0, 3)",
+      "no": {
+       "(3, 2, 4)": "mixes-up-the-order",
+       "(2, 1, 1.5)": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A box with edges along the axes has corners (1, 1, 1) and (4, 3, 6), opposite each other.",
+      "a": "30",
+      "no": {
+       "72": "leaves-out-a-coordinate",
+       "10": "leaves-out-a-coordinate"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "x = 2",
+      "a": "a line",
+      "no": {
+       "a point": "forgets-the-free-letter",
+       "a plane": "forgets-the-free-letter"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "x = 2",
+      "a": "a plane",
+      "no": {
+       "a line": "forgets-the-free-letter",
+       "a point": "forgets-the-free-letter"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "x = 2 and y = 5",
+      "a": "a line parallel to the z-axis",
+      "no": {
+       "the point (2, 5)": "forgets-the-free-letter",
+       "a line in the xy-plane": "forgets-the-free-letter"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "x² + y² = 9",
+      "a": "a round tube without end",
+      "no": {
+       "a circle": "forgets-the-free-letter",
+       "a sphere": "leaves-out-a-coordinate"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "x² + y² + z² = 9",
+      "a": "a sphere of radius 3",
+      "no": {
+       "a sphere of radius 9": "may-be-guessing",
+       "a round tube of radius 3": "forgets-the-free-letter"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "z = x² + y²",
+      "a": "5",
+      "no": {
+       "3": "mixes-up-the-order",
+       "9": "leaves-out-a-coordinate"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "z = 4",
+      "a": "the xy-plane",
+      "no": {
+       "the xz-plane": "mixes-up-axis-and-plane",
+       "the yz-plane": "mixes-up-axis-and-plane"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "x > 0, y > 0, z < 0",
+      "a": "one",
+      "no": {
+       "two": "may-be-guessing",
+       "four": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "xy = 0",
+      "a": "two planes",
+      "no": {
+       "two lines": "forgets-the-free-letter",
+       "only the origin": "mixes-up-axis-and-plane"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A program for games uses x right, y up, z toward you.",
+      "a": "No, both can be right-handed.",
+      "no": {
+       "Yes, z must always be up.": "takes-a-custom-for-a-law",
+       "Yes, the program is left-handed.": "judges-by-the-position"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You swap the names of the x-axis and the y-axis and leave z.",
+      "a": "Right-handed turns left-handed.",
+      "no": {
+       "Nothing, names do not matter.": "judges-by-the-position",
+       "All points get negative coordinates.": "loses-a-sign"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Two people use the same picture, one with right-handed and one with left-handed axes.",
+      "a": "distances between points",
+      "no": {
+       "the direction of a cross product": "takes-a-custom-for-a-law",
+       "the sign of every z": "takes-a-custom-for-a-law"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: P = (1, 2, 2), Q = (4, 6, 2)\nLine 2: The differences are 3, 4 and 0.\nLine 3: So the distance is 7.",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "leaves-out-a-coordinate"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: On the z-axis x = 0 and y = 0.\nLine 2: So the equation of the z-axis is z = 0.\nLine 3: z = 0 describes a plane.",
+      "a": "in line 2",
+      "no": {
+       "in line 1": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "corner-of-a-box",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "at the back on the left, at the bottom",
+      "k": "4"
+     },
+     {
+      "o": "at the front on the right, at the bottom",
+      "k": "6"
+     },
+     {
+      "o": "at the back on the right, at the bottom",
+      "k": "3"
+     },
+     {
+      "o": "at the front on the left, at the bottom",
+      "k": "5"
+     }
+    ]
+   },
+   "materials": "an empty carton or a shoebox; a pencil; a ruler; a dried bean or a small paper ball",
+   "setup": "put the open box in front of you; choose the inside corner {o} as the origin",
+   "ask": "write x, y and z on the three edges that leave the corner so that the axes are right-handed (fingers from x to y, thumb along z) | mark whole centimeters on each edge | lay the bean somewhere on the floor of the box: give its three coordinates; which one is 0? | hold a finger in the air inside the box and measure its three distances from the walls: in which order do you write them? | name the coordinates of all eight corners of the box | swap the names x and y: are the axes still right-handed? | where in the box is x = {k}? sweep the place with your flat hand",
+   "watch": [
+    {
+     "see": "your thumb points out of the box",
+     "means": "the axes are left-handed",
+     "next": "swap two of the three names"
+    },
+    {
+     "see": "for the last question you showed a line",
+     "means": "x is fixed, the other two are free",
+     "next": "move your hand up and down and also to the other free side"
+    },
+    {
+     "see": "your three distances do not fit any corner",
+     "means": "one was measured along a slanted way",
+     "next": "measure at right angles to each wall"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-equation-three-worlds",
+   "can": "describe",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "x = 3",
+      "n": "a line",
+      "a": "a point, a line, a plane; for example with y = 1"
+     },
+     {
+      "q": "x² = 4",
+      "n": "two lines",
+      "a": "two points, two lines, two planes; for example with z = 0"
+     },
+     {
+      "q": "y = x",
+      "n": "a line",
+      "a": "two letters, so no point on a number line; a slanted line; an upright plane; for example with z = 0"
+     },
+     {
+      "q": "x² + y² = 1",
+      "n": "a circle",
+      "a": "two letters, so no point on a number line; a circle; a round tube; for example with z = 2"
+     }
+    ]
+   },
+   "materials": "paper; a pencil",
+   "setup": "the equation: {q}",
+   "ask": "on a number line: which points fit? if it has a letter that the line lacks, say so | in the plane with x and y: write four points that fit, then draw all of them | in space: write four points that fit, with four different values of z; describe the whole shape in words | sketch it | add a second equation so that the shape in space becomes {n} | compare: {a}",
+   "watch": [
+    {
+     "see": "the shape in space looks the same as in the plane",
+     "means": "you left z at 0",
+     "next": "a letter that is missing may take every value"
+    },
+    {
+     "see": "your second equation gives something larger",
+     "means": "a second condition can only take points away",
+     "next": "test two of your points in both equations"
+    },
+    {
+     "see": "you have no word for the shape",
+     "means": "that is no matter",
+     "next": "say how you would cut it out of a block of cheese, or what it looks like from above"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "distance formula in general": "distance-and-distance-formula-3d",
+  "vectors and cross product": "vectors-in-3d",
+  "equations of slanted planes": "equations-lines-planes"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Right-hand_rule (from memory)",
+  "https://openstax.org/books/calculus-volume-3/pages/2-2-vectors-in-three-dimensions (from memory)"
+ ],
+ "lines": {
+  "hnd": "Positive directions, seen from your seat. Which kind of axes is it? Tap one. Then tap the check mark.",
+  "hnd.w1": "Curl the right hand from away from you to up: the thumb points right. So does z.",
+  "hnd.w2": "Curl the right hand from down to left: the thumb points away from you. So does z.",
+  "hnd.w3": "Curl the right hand from up to left: the thumb points toward you. So does z.",
+  "hnd.w4": "Curl the right hand from away from you to left: the thumb points up. So does z.",
+  "hnd.w5": "Curl the right hand from toward you to up: the thumb points left. So does z.",
+  "hnd.w6": "Curl the right hand from up to toward you: the thumb points right. So does z.",
+  "hnd.w7": "Curl the right hand from left to up: the thumb points away from you. So does z.",
+  "hnd.w8": "Curl the right hand from down to right: the thumb points toward you. So does z.",
+  "hnd.w9": "Curl the right hand from left to toward you: the thumb points up. So does z.",
+  "hnd.w10": "Curl the right hand from right to away from you: the thumb points up. So does z.",
+  "hnd.w11": "Curl the right hand from away from you to down: the thumb points left. So does z.",
+  "hnd.w12": "Curl the right hand from left to down: the thumb points toward you. So does z.",
+  "hnd.w13": "Curl the right hand from down to away from you: the thumb points right. So does z.",
+  "hnd.w14": "Curl the right hand from right to toward you: the thumb points down. So does z.",
+  "hnd.w15": "Curl the right hand from toward you to left: the thumb points down. So does z.",
+  "hnd.w16": "Curl the right hand from right to down: the thumb points away from you. So does z.",
+  "hnd.w17": "Curl the right hand from left to away from you: the thumb points down. So does z.",
+  "hnd.w18": "Curl the right hand from down to toward you: the thumb points left. So does z.",
+  "hnd.w19": "Curl the right hand from up to away from you: the thumb points left. z points right.",
+  "hnd.w20": "Curl the right hand from toward you to up: the thumb points left. z points right.",
+  "hnd.w21": "Curl the right hand from up to left: the thumb points toward you. z points away from you.",
+  "hnd.w22": "Curl the right hand from left to away from you: the thumb points down. z points up.",
+  "hnd.w23": "Curl the right hand from left to toward you: the thumb points up. z points down.",
+  "hnd.w24": "Curl the right hand from up to right: the thumb points away from you. z points toward you.",
+  "hnd.w25": "Curl the right hand from right to down: the thumb points away from you. z points toward you.",
+  "hnd.w26": "Curl the right hand from away from you to left: the thumb points up. z points down.",
+  "hnd.w27": "Curl the right hand from toward you to right: the thumb points up. z points down.",
+  "hnd.w28": "Curl the right hand from up to toward you: the thumb points right. z points left.",
+  "hnd.w29": "Curl the right hand from away from you to right: the thumb points down. z points up.",
+  "hnd.w30": "Curl the right hand from away from you to up: the thumb points right. z points left.",
+  "hnd.w31": "Curl the right hand from right to away from you: the thumb points up. z points down.",
+  "hnd.w32": "Curl the right hand from down to away from you: the thumb points right. z points left.",
+  "hnd.w33": "Curl the right hand from down to left: the thumb points away from you. z points toward you.",
+  "hnd.w34": "Curl the right hand from right to up: the thumb points toward you. z points away from you.",
+  "hnd.w35": "Curl the right hand from toward you to left: the thumb points down. z points up.",
+  "hnd.w36": "Curl the right hand from toward you to down: the thumb points right. z points left.",
+  "spc.i1": "Where does the point lie? Tap one. Then tap the check mark.",
+  "spc.i1.why": "y = 0, and the other two are free: that is the xz-plane.",
+  "spc.i2": "Where does the point lie? Tap one. Then tap the check mark.",
+  "spc.i2.why": "Only y differs from 0. The point also lies in the xy-plane and in the yz-plane.",
+  "spc.i3": "How far is the point from the xy-plane? Tap one. Then tap the check mark.",
+  "spc.i3.why": "Straight down to z = 0 it is 7. The value of z is the height over the xy-plane.",
+  "spc.i4": "How far is the point from the plane x = 0? Tap one. Then tap the check mark.",
+  "spc.i4.why": "x = 0 is the yz-plane, and x measures the distance from it.",
+  "spc.i5": "How far is the point from the origin? Tap one. Then tap the check mark.",
+  "spc.i5.why": "In the xy-plane √(9 + 16) = 5, then √(25 + 144).",
+  "spc.i6": "How far is the point from the z-axis? Tap one. Then tap the check mark.",
+  "spc.i6.why": "The nearest point of the z-axis is (0, 0, 12). What is left is √(9 + 16).",
+  "spc.i7": "Which point of the xy-plane lies straight below it? Tap one. Then tap the check mark.",
+  "spc.i7.why": "The way down changes z only.",
+  "spc.i8": "Where does it land? Tap one. Then tap the check mark.",
+  "spc.i8.why": "x and y stay, and the height z changes its sign.",
+  "spc.i9": "Where does it land? Tap one. Then tap the check mark.",
+  "spc.i9.why": "The yz-plane is x = 0, so x changes its sign.",
+  "spc.i10": "Where are you? Tap one. Then tap the check mark.",
+  "spc.i10.why": "−3 + 4 = 1.",
+  "spc.i11": "Which point is another corner? Tap one. Then tap the check mark.",
+  "spc.i11.why": "Each corner has x = 0 or 4, y = 0 or 2, z = 0 or 3.",
+  "spc.i12": "What is its volume? Tap one. Then tap the check mark.",
+  "spc.i12.why": "The edges are 3, 2 and 5.",
+  "spc.i13": "What does this equation describe in the xy-plane? Tap one. Then tap the check mark.",
+  "spc.i13.why": "All points (2, y): y is free.",
+  "spc.i14": "What does this equation describe in space? Tap one. Then tap the check mark.",
+  "spc.i14.why": "All points (2, y, z): y and z are both free.",
+  "spc.i15": "What do both together describe in space? Tap one. Then tap the check mark.",
+  "spc.i15.why": "All points (2, 5, z). In the plane it would be a point.",
+  "spc.i16": "What does this describe in space? Tap one. Then tap the check mark.",
+  "spc.i16.why": "z is free: the circle is repeated at every height.",
+  "spc.i17": "What does this describe in space? Tap one. Then tap the check mark.",
+  "spc.i17.why": "The distance from the origin is √9.",
+  "spc.i18": "What height does the surface have above (1, 2)? Tap one. Then tap the check mark.",
+  "spc.i18.why": "1² + 2². Over the points of the circle x² + y² = 5 the height is the same.",
+  "spc.i19": "Which plane is it parallel to? Tap one. Then tap the check mark.",
+  "spc.i19.why": "All points have the same height 4.",
+  "spc.i20": "How many of the eight octants does this describe? Tap one. Then tap the check mark.",
+  "spc.i20.why": "Three signs are fixed, so exactly one octant.",
+  "spc.i21": "What does this describe in space? Tap one. Then tap the check mark.",
+  "spc.i21.why": "x = 0 or y = 0: the yz-plane together with the xz-plane.",
+  "spc.i22": "A textbook draws z up. Do these clash? Tap one. Then tap the check mark.",
+  "spc.i22.why": "The program's axes are the textbook's, turned as a whole. Turning keeps right-handed axes right-handed.",
+  "spc.i23": "What happens? Tap one. Then tap the check mark.",
+  "spc.i23.why": "From the new x to the new y the hand curls the other way.",
+  "spc.i24": "What do they agree on? Tap one. Then tap the check mark.",
+  "spc.i24.why": "Mirroring keeps lengths. The usual formula for the cross product gives an arrow that points the other way.",
+  "spc.i25": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "spc.i25.why": "√(9 + 16 + 0) = 5. Seven would be the way along the axes.",
+  "spc.i26": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "spc.i26.why": "On the z-axis z is free. Its description is “x = 0 and y = 0”; z = 0 is the xy-plane."
+ }
+}

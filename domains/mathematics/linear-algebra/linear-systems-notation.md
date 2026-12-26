@@ -23,7 +23,7 @@ status: validated
 # Linear Systems: Notation and Solution Existence
 
 ## Core Idea
-A system of m linear equations in n unknowns is written as Ax = b, where A is m×n, x is the unknown vector, and b is the right-hand side. Solutions exist if and only if b is in the column space of A. The solution set is either empty, a single point, or an affine subspace (infinite solutions). Augmented matrices [A | b] encode the system compactly.
+A system of m linear equations in n unknowns is written as Ax = b, where A is m×n, x is the unknown vector, and b is the right-hand side. Ax is a sum of the columns of A, each multiplied by one of the unknowns. So a solution exists exactly when b can be built from the columns in this way; all vectors that can be built so form the column space of A. Over the real numbers a system has no solution, exactly one, or infinitely many (a whole line, a plane and so on). The augmented matrix [A | b] writes the system down without the letters.
 
 ## How It's Best Learned
 Write one small system three ways. Take x + 2y = 5, 3x − y = 1, x + y = 3 as equations, as Ax = b with a 3×2 matrix A, and as x(1,3,1) + y(2,−1,1) = (5,1,3). Solve to get x = 1, y = 2. Then change the last 3 to a 4. The column view shows why no x and y can now reach b.
@@ -36,35 +36,35 @@ Write one small system three ways. Take x + 2y = 5, 3x − y = 1, x + y = 3 as e
 ## Questions
 
 ```yaml
-- question: "A 3×2 matrix A has columns v₁ = [1, 0, 0] and v₂ = [0, 1, 0]. For which right-hand side b does the system Ax = b have a solution?"
+- question: "A 3 × 2 matrix A has the columns (1, 0, 0) and (0, 1, 0). For which b does Ax = b have no solution?"
   type: multiple-choice
   options:
-    - "b = [3, 5, 0] — because b is a linear combination of A's columns"
-    - "b = [3, 5, 7] — because b has three components matching A's three rows"
-    - "b = [0, 0, 0] — because only the trivial solution is guaranteed"
-    - "Any b — a 3×2 system always has at least one solution"
-  answer: 0
-  explanation: "A solution exists if and only if b lies in the column space of A — the set of all linear combinations of A's columns. Here col(A) = span{[1,0,0], [0,1,0]}, which is the xy-plane in ℝ³. b = [3, 5, 0] = 3v₁ + 5v₂ is in this span, so x = [3, 5] is the unique solution. b = [3, 5, 7] has a nonzero z-component that no combination of A's columns can produce, so there is no solution."
+    - "b = (3, 5, 0)"
+    - "b = (0, 0, 0)"
+    - "b = (3, 5, 7)"
+    - "b = (0, −2, 0)"
+  answer: 2
+  explanation: "Every combination of the columns has the form (x, y, 0). So the last entry of b must be 0, and 7 cannot be reached. The other three are fine, with the weights 3 and 5, 0 and 0, and 0 and −2. That b has three entries is necessary, but not enough."
 
-- question: "A homogeneous system Ax = 0 where A is 4×6 is solved. What can you conclude about the number of solutions?"
+- question: "A is a 4 × 6 matrix. How many solutions does Ax = 0 have?"
   type: multiple-choice
   options:
-    - "There are infinitely many solutions, since the null space of a 4×6 matrix is nontrivial"
-    - "There is exactly one solution: x = 0"
-    - "There may be zero, one, or infinitely many solutions"
-    - "There are exactly 2 solutions: x = 0 and one nonzero vector"
-  answer: 0
-  explanation: "For Ax = 0 (homogeneous system), x = 0 is always a solution — so there is never 'no solution.' A 4×6 matrix has 6 unknowns and at most 4 independent equations, so the null space has dimension at least 6 − 4 = 2. This means there are infinitely many solutions parameterized by a 2-dimensional subspace. The key fact: solution sets are always empty, a single point, or an infinite affine subspace — never exactly 2."
+    - "Exactly one, x = 0"
+    - "Infinitely many"
+    - "None or one, depending on A"
+    - "Exactly two, x = 0 and one more"
+  answer: 1
+  explanation: "x = 0 is always a solution, so “none” is impossible. Four equations can fix at most four of the six unknowns, so at least two are free. Each choice of the free ones gives a solution. Exactly two never happens: all multiples of a solution of Ax = 0 are solutions too."
 
 - question: "If the system Ax = b has more than one solution, it must have infinitely many solutions."
   type: true-false
   answer: true
   explanation: "Any two solutions x₁ and x₂ differ by a vector in the null space of A: x₁ − x₂ ∈ null(A). If the null space contains a nonzero vector v, then x₁ + tv is a solution for every scalar t, generating infinitely many. There is no way to have exactly 2 solutions: once you have 2, you have infinitely many by taking all scalar multiples of the difference in the null space direction."
 
-- question: "The system Ax = b has no solution if and only if A has more rows than columns."
+- question: "Ax = b has no solution whenever A has more rows than columns."
   type: true-false
   answer: false
-  explanation: "The existence of solutions depends on whether b lies in the column space of A, not on whether the system is overdetermined. A tall (m > n) system may be consistent if b happens to lie in col(A). Conversely, even a square system (m = n) can have no solution if A is singular and b is not in the column space. Shape alone does not determine consistency."
+  explanation: "It depends on b. More equations than unknowns make it harder for all to agree, but they can: x + y = 3, x − y = 1 and 2x + y = 5 have the solution (2, 1). And two equations in two unknowns can contradict each other: x + y = 1 and x + y = 2."
 
 - question: "Explain what it means geometrically for the system Ax = b to have no solution, exactly one solution, or infinitely many. What linear-algebraic condition determines which case applies?"
   type: short-answer
@@ -74,10 +74,14 @@ Write one small system three ways. Take x + 2y = 5, 3x − y = 1, x + y = 3 as e
 
 ## Explainer
 
-You already know how to solve a system of three equations in three unknowns by hand — substitution, elimination, back-substitution. You also know what a matrix is. The notation Ax = b packages everything you already know into a single symbolic object, and that packaging has enormous power.
+You already know how to solve a system of three equations in three unknowns by hand — substitution, elimination, back-substitution. You also know what a matrix is. The notation Ax = b puts the two together.
 
 In the system Ax = b, **A** is the **coefficient matrix** (m rows for equations, n columns for unknowns), **x** is the **unknown vector** (the column of variables you are solving for), and **b** is the **right-hand side vector** (the constants). The product Ax is a weighted sum of A's columns — specifically, the ith entry of Ax is the dot product of the ith row of A with x. Writing a system this way makes it easy to discuss systems of any size, not just 2×2 or 3×3.
 
 The **augmented matrix** [A | b] is a further shorthand: you stack the coefficient matrix and the right-hand side together, separated by a vertical bar. This is the object you actually row-reduce. Writing [A | b] captures the entire system without writing out variables, making manipulations purely mechanical — you work with numbers and rows, not algebraic expressions.
 
-The deepest idea in this topic is the **column space interpretation**. The product Ax is a linear combination of A's columns, using the entries of x as coefficients. So the question "does the system Ax = b have a solution?" becomes: "can b be written as a linear combination of A's columns?" If b lies in the column space of A, a solution exists. If not, there is no solution. Once a solution exists, there are exactly two cases: the solution is unique (if the null space of A contains only the zero vector) or there are infinitely many solutions (parameterized by the null space). These three outcomes — no solution, one solution, infinitely many — are the only possibilities for any linear system.
+The deepest idea in this topic is the **column space interpretation**. The product Ax is a linear combination of A's columns, using the entries of x as coefficients. So the question "does the system Ax = b have a solution?" becomes: "can b be written as a linear combination of A's columns?" If b lies in the column space of A, a solution exists. If not, there is no solution. Once a solution exists, there are two cases. If x = 0 is the only solution of Ax = 0, the solution is unique. If Ax = 0 has other solutions (together they form the null space of A), you can add each of them to your solution, and there are infinitely many. So a linear system over the real numbers has no solution, one, or infinitely many, and never exactly two.
+
+**A worked example.** Take x + 2y = 5, 3x − y = 1 and 2x − 3y = −4. As columns: x(1, 3, 2) + y(2, −1, −3) = (5, 1, −4). Step 1: from the first equation x = 5 − 2y. Step 2: put it into the second: 15 − 6y − y = 1, so y = 2 and x = 1. Step 3: test the third: 2 − 6 = −4. It fits, so b can be built from the columns, with the weights 1 and 2. There is exactly one solution. Step 4: change the last number to 0. The first two equations still force x = 1 and y = 2, but the third would say −4 = 0. No solution: the new b lies outside the column space.
+
+**What the shape does not tell you.** Three equations in two unknowns may have a solution, as here. Two equations in three unknowns may have none, if they contradict each other. Only this is certain: with fewer equations than unknowns there is never exactly one.

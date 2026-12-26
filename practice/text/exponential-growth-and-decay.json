@@ -1,0 +1,164 @@
+{
+ "title": "Exponential growth and decay",
+ "intro": "You are learning about amounts that change by the same factor in equal times. Percent changes, doubling times and half-lives all rest on this.",
+ "errors": {
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "claims-too-much": {
+   "means": "A true special case may have been taken for a rule.",
+   "next": "Look for one case in which the facts hold and the claim fails."
+  },
+  "may-be-guessing": {
+   "means": "May be a guess.",
+   "next": "Say in your own words what is asked."
+  },
+  "adds-instead-of-multiplying": {
+   "means": "Each step works on the new amount.",
+   "next": "Write the amounts for three steps."
+  },
+  "mixes-up-rate-and-factor": {
+   "means": "What stays is 100 % plus the change.",
+   "next": "Ask: what is 100 after one step?"
+  },
+  "takes-the-loss-for-the-rest": {
+   "means": "The factor is what is left.",
+   "next": "100 % minus the loss."
+  },
+  "takes-the-time-for-the-number-of-steps": {
+   "means": "Count how often the doubling or halving happens.",
+   "next": "Divide the time by the length of a step."
+  },
+  "lets-it-reach-zero": {
+   "means": "Half of the rest goes each time.",
+   "next": "Write 100, 50, 25, 12.5."
+  },
+  "goes-back-with-the-same-percent": {
+   "means": "The percent is now taken of another amount.",
+   "next": "Multiply the two factors."
+  },
+  "mixes-up-continuous-and-yearly-rate": {
+   "means": "Growth within the year grows too.",
+   "next": "Work out eᵏ."
+  },
+  "expects-it-to-go-on": {
+   "means": "Food, space or money run out.",
+   "next": "Say what would have to be true for the last value."
+  }
+ },
+ "tasks": {
+  "there-and-back-in-percent": {
+   "title": "There and back",
+   "about": "This checks that you can work with percent changes and the way back."
+  },
+  "factor-rate-and-time": {
+   "title": "Factor, rate and time",
+   "about": "This checks that you can build and read exponential models and find the slips."
+  },
+  "steady-against-percent": {
+   "title": "Steady against percent",
+   "materials": "paper with squares; a pencil; a calculator",
+   "setup": "Plan A: {a}\nPlan B: {b}\nBoth start at 100.",
+   "say": "Guess: which is ahead after 10 steps, and which after 50?\nMake a table for steps 0 to 10; keep B unrounded in the calculator.\nDraw both in one picture: steps across, amount up.\nWrite a formula for each.\nFind the first step at which B is ahead for good. Check afterwards: {c}.\nExplain why B must overtake in the end, however large the steady amount of A is.\nName one thing in the real world that could stop B.",
+   "watch": [
+    {
+     "see": "If B grows by the same amount each time:",
+     "means": "Then you took the percent of 100 every time.",
+     "next": "Take it of the last amount."
+    },
+    {
+     "see": "If B overtakes one step earlier or later in your table:",
+     "means": "You may have rounded on the way.",
+     "next": "Keep all decimals until the end."
+    },
+    {
+     "see": "If your reason is only “the numbers show it”:",
+     "means": "A table shows a few steps.",
+     "next": "Compare what B gains in one step with what A gains: which of the two keeps growing?"
+    }
+   ]
+  },
+  "halving-on-a-paper-strip": {
+   "title": "Halving on a paper strip",
+   "materials": "a strip of paper 32 cm long; a pencil; a ruler",
+   "setup": "The strip is {s}; its half-life is {h}",
+   "say": "Mark the left end 0 and the right end “start”.\nHalve the length again and again by folding or measuring, and write the time at each mark.\nWhat is left after {t}? (Check afterwards: {r}.)\nWhen is a tenth left? Give two marks between which it lies.\nHalf a half-life after the start: is more or less than three quarters left? Find the factor f with f · f = 1/2 on a calculator.\nWrite the formula.\nSay where the picture stops being true for real things.",
+   "watch": [
+    {
+     "see": "If you marked equal steps:",
+     "means": "Then the same amount goes each time, which is not a half-life.",
+     "next": "Always halve what is left."
+    },
+    {
+     "see": "If you say that a tenth is never reached exactly:",
+     "means": "Right for the marks, but it is reached at some time between two of them.",
+     "next": "Between 1/8 and 1/16."
+    },
+    {
+     "see": "If you find 0.75 for half a half-life:",
+     "means": "0.75 · 0.75 is 0.5625, too much.",
+     "next": "Try 0.7 and 0.71."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "exg.i1": "By how much does A grow per year? Tap one. Then tap the check mark.",
+  "exg.i1.why": "The factor 1.03 is 100 % plus 3 %.",
+  "exg.i2": "What happens each year? Tap one. Then tap the check mark.",
+  "exg.i2.why": "0.85 stays, so 1 − 0.85 goes.",
+  "exg.i3": "What is the yearly factor? Tap one. Then tap the check mark.",
+  "exg.i3.why": "0.4 % is 0.004.",
+  "exg.i4": "By how many percent does it grow per year? Tap one. Then tap the check mark.",
+  "exg.i4.why": "From 100 to 300 is 200 more.",
+  "exg.i5": "Which formula gives the number after t hours? Tap one. Then tap the check mark.",
+  "exg.i5.why": "After 4 hours the exponent has to be 1.",
+  "exg.i6": "How many are there after 2 hours? Tap one. Then tap the check mark.",
+  "exg.i6.why": "120/20 = 6 doublings: 100 · 64.",
+  "exg.i7": "What part is left after 24 days? Tap one. Then tap the check mark.",
+  "exg.i7.why": "Three half-lives: 1/2 · 1/2 · 1/2.",
+  "exg.i8": "What part is left after 4 days? Tap one. Then tap the check mark.",
+  "exg.i8.why": "Two equal steps of 4 days have to give 1/2. So one step is √(1/2).",
+  "exg.i9": "What is the half-life? Tap one. Then tap the check mark.",
+  "exg.i9.why": "80, 40, 20, 10: three halvings in 15 hours.",
+  "exg.i10": "How does it compare with the start? Tap one. Then tap the check mark.",
+  "exg.i10.why": "1.2 · 0.8 = 0.96.",
+  "exg.i11": "By how much in all? Tap one. Then tap the check mark.",
+  "exg.i11.why": "1.1 · 1.1 · 1.1 = 1.331.",
+  "exg.i12": "By how much per year? Tap one. Then tap the check mark.",
+  "exg.i12.why": "1.1 · 1.1 = 1.21.",
+  "exg.i13": "Which model fits? Tap one. Then tap the check mark.",
+  "exg.i13.why": "60/50 = 72/60 = 86.4/72 = 1.2.",
+  "exg.i14": "Which model fits? Tap one. Then tap the check mark.",
+  "exg.i14.why": "The first step alone would fit 1.2 as well. But 70/60 is not 1.2.",
+  "exg.i15": "What is the factor for one unit of t? Tap one. Then tap the check mark.",
+  "exg.i15.why": "The factor 4 belongs to two units, so one unit has √4.",
+  "exg.i16": "Which is larger after 40 years? Tap one. Then tap the check mark.",
+  "exg.i16.why": "Offer 1: 1,000 + 40 · 100 = 5,000. Offer 2: 1,000 · 1.05⁴⁰.",
+  "exg.i17": "Which is larger after 5 years? Tap one. Then tap the check mark.",
+  "exg.i17.why": "$1,500 against 1,000 · 1.05⁵, about $1,276. Percent growth needs time to overtake.",
+  "exg.i18": "By what percent does A grow in one year? Tap one. Then tap the check mark.",
+  "exg.i18.why": "e^0.06 is about 1.0618. The continuous rate 0.06 is not the growth per year.",
+  "exg.i19": "Which gives more after a year? Tap one. Then tap the check mark.",
+  "exg.i19.why": "1.005¹² is about 1.0617. Later months also earn on the earlier ones.",
+  "exg.i20": "What does the minus tell you? Tap one. Then tap the check mark.",
+  "exg.i20.why": "e^(−0.2) is about 0.819, so about 18.1 % go per unit.",
+  "exg.i21": "Which one is halved sooner? Tap one. Then tap the check mark.",
+  "exg.i21.why": "The half-life does not depend on how much there is.",
+  "exg.i22": "Someone computes the mass after 10 days. What is the best comment? Tap one. Then tap the check mark.",
+  "exg.i22.why": "2²⁴⁰ grams is far more than the Earth weighs (about 6 · 10²⁷ grams). The model fits only the first part.",
+  "exg.i23": "When was it half full? Tap one. Then tap the check mark.",
+  "exg.i23.why": "One doubling before the end.",
+  "exg.i24": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "exg.i24.why": "The factor is 1.02: 500 · 1.02³ is about 531.",
+  "exg.i25": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "exg.i25.why": "18 hours are 3 half-lives: 200/8 = 25 mg.",
+  "exg.i26": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "exg.i26.why": "70 % stay each year: 1,000, 700, 490.",
+  "exg.i27": "What is right? Tap one. Then tap the check mark.",
+  "exg.i27.why": "1.5 · 1.5.",
+  "exg.i28": "What part of the dose is left after 3 hours? Tap one. Then tap the check mark.",
+  "exg.i28.why": "0.75 · 0.75 · 0.75 = 0.421875."
+ }
+}

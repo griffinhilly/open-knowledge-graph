@@ -1,0 +1,577 @@
+{
+ "topic": "solving-quadratics-by-factoring",
+ "learner": "self",
+ "understand": {
+  "zero": "a product is 0 only if one of its factors is 0",
+  "order": "first bring all to one side, so that 0 stands on the other; then factor; then set each factor to 0",
+  "not six": "from x(x − 5) = 6 nothing follows for the single factors",
+  "how many": "two different factors give two solutions, (x − 3)² = 0 gives one",
+  "x zero": "x is a factor too: x² = 5x has the solutions 0 and 5; dividing by x loses 0",
+  "graph": "the solutions are where the graph meets the x-axis",
+  "limits": "if it does not split with whole numbers, another way is needed"
+ },
+ "can": {
+  "zeros": {
+   "claim": "produce",
+   "does": "reads the solutions from a product that is zero"
+  },
+  "solve": {
+   "claim": "produce",
+   "does": "factors a quadratic and finds all solutions"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "decides on the next step, counts solutions, uses areas and stories, finds slips"
+  },
+  "area": {
+   "claim": "explain",
+   "does": "turns an area into an equation, solves it by factoring and picks the solution that makes sense"
+  }
+ },
+ "errors": {
+  "splits-a-product-that-is-not-zero": {
+   "looks": "sets the factors to a number that is not 0",
+   "suggests": "only for 0 one factor must be 0",
+   "next": "bring all to one side first"
+  },
+  "divides-by-x-and-loses-zero": {
+   "looks": "divides by x and loses the solution 0",
+   "suggests": "x may be 0, and one cannot divide by 0",
+   "next": "bring all to one side and take x out"
+  },
+  "takes-the-number-as-it-stands": {
+   "looks": "takes the number in the parentheses as the solution",
+   "suggests": "x + 4 is 0 for x = −4",
+   "next": "put your number into the factor"
+  },
+  "thinks-zero-means-none": {
+   "looks": "takes the solution 0 for “no solution”",
+   "suggests": "0 is a number like others",
+   "next": "put 0 in"
+  },
+  "keeps-an-answer-the-story-forbids": {
+   "looks": "keeps a solution that makes no sense in the story",
+   "suggests": "a length is not negative",
+   "next": "read the story once more"
+  },
+  "miscalculates-the-check": {
+   "looks": "makes a slip in the check",
+   "suggests": "a negative number times itself is positive",
+   "next": "put the number in parentheses"
+  },
+  "reads-the-number-in-front-as-a-zero": {
+   "looks": "takes the number in front for a solution",
+   "suggests": "this factor has no x and is never 0",
+   "next": "put your number in"
+  },
+  "changes-one-side-only": {
+   "looks": "changes one side only",
+   "suggests": "both sides must get the same",
+   "next": "write the step under both sides"
+  },
+  "takes-a-pair-with-the-wrong-sum": {
+   "looks": "takes a pair with the wrong sum",
+   "suggests": "product and sum must both fit",
+   "next": "add the two numbers"
+  },
+  "takes-a-pair-with-the-wrong-product": {
+   "looks": "takes a pair with the wrong product",
+   "suggests": "product and sum must both fit",
+   "next": "multiply the two numbers"
+  },
+  "claims-too-much": {
+   "looks": "says always, or never, where it is only sometimes",
+   "suggests": "some examples fit, others do not",
+   "next": "look for one case that breaks it"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "thinks-there-are-always-two": {
+   "looks": "counts two solutions each time",
+   "suggests": "if both factors are the same, both give the same number",
+   "next": "set each factor to 0 and compare the two numbers"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-factor-must-be-zero",
+   "can": "zeros",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "quadratic",
+   "items": 8,
+   "params": {
+    "forms": [
+     "zeros"
+    ]
+   },
+   "typing": "type all solutions with a comma between them, in any order, such as −3, 1/2"
+  },
+  {
+   "id": "factor-and-solve",
+   "can": "solve",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "quadratic",
+   "items": 8,
+   "params": {
+    "forms": [
+     "monic",
+     "lead"
+    ]
+   },
+   "typing": "type all solutions with a comma between them, in any order; fractions such as 7/4 are fine"
+  },
+  {
+   "id": "zero-on-one-side",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "zpp",
+    "items": [
+     {
+      "id": "i1",
+      "show": "(x + 4)(x − 3) = 0",
+      "a": "−4 and 3",
+      "no": {
+       "4 and −3": "takes-the-number-as-it-stands",
+       "only 3": "finds-one-answer-only"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "x² − 5x + 6 = 0",
+      "a": "2 and 3",
+      "no": {
+       "−2 and −3": "takes-the-wrong-sign",
+       "1 and 6": "takes-a-pair-with-the-wrong-sum"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "x² − 5x = 6",
+      "a": "take 6 from both sides",
+      "no": {
+       "write x = 6 or x − 5 = 6": "splits-a-product-that-is-not-zero",
+       "divide both sides by x": "divides-by-x-and-loses-zero"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "x² = 7x",
+      "a": "0 and 7",
+      "no": {
+       "only 7": "divides-by-x-and-loses-zero",
+       "7 and −7": "just-changes-the-sign-of-the-first-answer"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "x² = 0",
+      "a": "only 0",
+      "no": {
+       "There are none.": "thinks-zero-means-none",
+       "0 and 1": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "x² − 6x + 9 = 0",
+      "a": "one",
+      "no": {
+       "two": "thinks-there-are-always-two",
+       "none": "thinks-zero-means-none"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "a · b = 0",
+      "a": "a or b is 0, maybe both",
+      "no": {
+       "a and b are both 0": "claims-too-much",
+       "a is 1 and b is 0": "claims-too-much"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "a · b = 12",
+      "a": "only that it is not 0",
+      "no": {
+       "It is 12 or 1.": "splits-a-product-that-is-not-zero",
+       "It is a whole number.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "(x + 2)(x − 3) = 6\nMax writes x + 2 = 6 and gets 4. It fits.",
+      "a": "It fits by luck; −3 is missing.",
+      "no": {
+       "His way is right, 4 is the answer.": "splits-a-product-that-is-not-zero",
+       "4 does not fit at all.": "miscalculates-the-check"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "x² − 49 = 0",
+      "a": "7 and −7",
+      "no": {
+       "only 7": "finds-one-answer-only",
+       "49 and −49": "forgets-to-take-the-root"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "3x² − 12x = 0",
+      "a": "0 and 4",
+      "no": {
+       "3 and 4": "reads-the-number-in-front-as-a-zero",
+       "only 4": "divides-by-x-and-loses-zero"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "5(x − 1)(x + 2) = 0",
+      "a": "two",
+      "no": {
+       "three": "reads-the-number-in-front-as-a-zero",
+       "one": "finds-one-answer-only"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "(2x − 5)(x + 1) = 0",
+      "a": "5/2 and −1",
+      "no": {
+       "5 and −1": "stops-one-step-early",
+       "−5/2 and 1": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The solutions are 2 and −6.",
+      "a": "(x − 2)(x + 6) = 0",
+      "no": {
+       "(x + 2)(x − 6) = 0": "takes-the-wrong-sign",
+       "(x − 2)(x + 6) = 1": "splits-a-product-that-is-not-zero"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A rectangle is 3 cm longer than wide. Its area is 40 cm².",
+      "a": "w(w + 3) = 40",
+      "no": {
+       "w(w − 3) = 40": "takes-the-wrong-sign",
+       "2w + 3 = 40": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "w² + 3w − 40 = 0 has the solutions 5 and −8. w is a width in cm.",
+      "a": "5 cm",
+      "no": {
+       "5 cm or −8 cm": "keeps-an-answer-the-story-forbids",
+       "8 cm": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Two whole numbers in a row have the product 56.",
+      "a": "7 and 8, or −8 and −7",
+      "no": {
+       "only 7 and 8": "finds-one-answer-only",
+       "4 and 14": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A ball is 20t − 5t² meters above the ground after t seconds.",
+      "a": "at 0 and at 4 seconds",
+      "no": {
+       "only at 4 seconds": "divides-by-x-and-loses-zero",
+       "at 20 and at 5 seconds": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "x² + 9 = 0",
+      "a": "none",
+      "no": {
+       "two, 3 and −3": "takes-the-wrong-sign",
+       "one, −3": "finds-one-answer-only"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "x² + 3x − 5 = 0",
+      "a": "no, no pair fits",
+      "no": {
+       "yes, with 5 and −2": "takes-a-pair-with-the-wrong-product",
+       "yes, with 5 and −1": "takes-a-pair-with-the-wrong-sum"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1: x² − 2x = 8\nLine 2: x² − 2x − 8 = 0\nLine 3: (x − 4)(x + 2) = 0\nLine 4: x = −4 or x = 2",
+      "a": "in line 4",
+      "no": {
+       "in line 3": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: x(x + 1) = 20\nLine 2: x = 20 or x + 1 = 20\nLine 3: x = 20 or x = 19",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: 2x² = 10x\nLine 2: 2x = 10\nLine 3: x = 5",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: x² + 8x + 16 = 0\nLine 2: (x + 4)² = 0\nLine 3: x = −4",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The graph of y = x² − 5x + 6 meets the x-axis at 2 and 3.",
+      "a": "It is 0 for 2 and 3.",
+      "no": {
+       "It is 2 for 3.": "swaps-x-and-y",
+       "It is 0 for −2 and −3.": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "x² − 4x − 12 = 0\nBo checks −2: 4 + 8 − 12",
+      "a": "It gives 0, so −2 is a solution.",
+      "no": {
+       "It gives 0, so there is no solution.": "thinks-zero-means-none",
+       "It gives 24, so −2 is wrong.": "miscalculates-the-check"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "x³ − 4x = 0",
+      "a": "three",
+      "no": {
+       "two": "divides-by-x-and-loses-zero",
+       "one": "finds-one-answer-only"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "(x − 1)² = 0 and (x − 1)(x + 1) = 0",
+      "a": "the second one",
+      "no": {
+       "the first one": "may-be-guessing",
+       "both have two": "thinks-there-are-always-two"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "−x² + 3x + 10 = 0",
+      "a": "multiply both sides by −1",
+      "no": {
+       "drop the minus in front": "loses-the-minus",
+       "add x² on the left only": "changes-one-side-only"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Why is 0 used and not 1? From a · b = 1 …",
+      "a": "nothing follows for a alone",
+      "no": {
+       "a or b must be 1": "splits-a-product-that-is-not-zero",
+       "a and b must be 1": "splits-a-product-that-is-not-zero"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-area-puzzle",
+   "can": "area",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "2",
+      "a": "24",
+      "s": "4 and 6",
+      "e": "x(x + 2) = 24",
+      "z": "x² + 2x − 24 = 0",
+      "f": "(x − 4)(x + 6) = 0",
+      "r": "4 and −6"
+     },
+     {
+      "d": "4",
+      "a": "45",
+      "s": "5 and 9",
+      "e": "x(x + 4) = 45",
+      "z": "x² + 4x − 45 = 0",
+      "f": "(x − 5)(x + 9) = 0",
+      "r": "5 and −9"
+     },
+     {
+      "d": "5",
+      "a": "36",
+      "s": "4 and 9",
+      "e": "x(x + 5) = 36",
+      "z": "x² + 5x − 36 = 0",
+      "f": "(x − 4)(x + 9) = 0",
+      "r": "4 and −9"
+     },
+     {
+      "d": "7",
+      "a": "30",
+      "s": "3 and 10",
+      "e": "x(x + 7) = 30",
+      "z": "x² + 7x − 30 = 0",
+      "f": "(x − 3)(x + 10) = 0",
+      "r": "3 and −10"
+     }
+    ]
+   },
+   "materials": "squared paper, a pencil",
+   "setup": "a rectangle is {d} boxes longer than it is wide and has {a} boxes",
+   "ask": "try first: draw rectangles until one fits; write its sides ({s}) | now with a letter: width x; write the equation for the area ({e}) | bring all to one side ({z}) and factor ({f}) | which two solutions come out? ({r}) | which one fits your drawing, and what is wrong with the other in this story? | put both solutions into your first equation: do both fit there? | a friend writes x = {a} or x + {d} = {a}; show with numbers that this fails",
+   "watch": [
+    {
+     "see": "only the positive solution is written",
+     "means": "the equation has two, the story uses one",
+     "next": "set the other factor to 0 as well"
+    },
+    {
+     "see": "the friend’s way seems right",
+     "means": "a product of {a} can come from many pairs",
+     "next": "put x = {a} in: how large is the area?"
+    },
+    {
+     "see": "the pair for factoring does not fit",
+     "means": "product −{a}, sum {d}",
+     "next": "the two sides of your drawing help"
+    },
+    {
+     "see": "the negative number is called wrong",
+     "means": "it solves the equation, but is no width",
+     "next": "put it in and see"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "equations that must first be brought to zero, fresh each time": "the generator wrongLine has this form, but the typed tasks begin with = 0; the statement game has six"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/7-6-quadratic-equations"
+ ],
+ "lines": {
+  "zpp.i1": "What are the solutions? Tap one. Then tap the check mark.",
+  "zpp.i1.why": "x + 4 = 0 or x − 3 = 0.",
+  "zpp.i2": "What are the solutions? Tap one. Then tap the check mark.",
+  "zpp.i2.why": "(x − 2)(x − 3) = 0. Check 2: 4 − 10 + 6 = 0.",
+  "zpp.i3": "What is the first step? Tap one. Then tap the check mark.",
+  "zpp.i3.why": "x² − 5x − 6 = 0, so (x − 6)(x + 1) = 0.",
+  "zpp.i4": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "zpp.i4.why": "x² − 7x = 0, so x(x − 7) = 0.",
+  "zpp.i5": "Which numbers fit? Tap one. Then tap the check mark.",
+  "zpp.i5.why": "0 · 0 = 0. That is one solution.",
+  "zpp.i6": "How many different solutions are there? Tap one. Then tap the check mark.",
+  "zpp.i6.why": "(x − 3)² = 0 gives 3 both times.",
+  "zpp.i7": "What follows? Tap one. Then tap the check mark.",
+  "zpp.i7.why": "7 · 0 = 0 is enough.",
+  "zpp.i8": "What do you know about a? Tap one. Then tap the check mark.",
+  "zpp.i8.why": "3 · 4, 24 · 0.5 and many more have the product 12.",
+  "zpp.i9": "What do you say? Tap one. Then tap the check mark.",
+  "zpp.i9.why": "x² − x − 12 = 0 gives 4 and −3. His other equation x − 3 = 6 gives 9, and that is wrong.",
+  "zpp.i10": "What are the solutions? Tap one. Then tap the check mark.",
+  "zpp.i10.why": "(x + 7)(x − 7) = 0.",
+  "zpp.i11": "What are the solutions? Tap one. Then tap the check mark.",
+  "zpp.i11.why": "3x(x − 4) = 0. The factor 3 is never 0.",
+  "zpp.i12": "How many solutions are there? Tap one. Then tap the check mark.",
+  "zpp.i12.why": "1 and −2. The factor 5 gives none.",
+  "zpp.i13": "For which x is it true? Tap one. Then tap the check mark.",
+  "zpp.i13.why": "2x − 5 = 0 gives 2x = 5.",
+  "zpp.i14": "Which equation has them? Tap one. Then tap the check mark.",
+  "zpp.i14.why": "Each factor must be 0 at its number.",
+  "zpp.i15": "Which equation gives the width w? Tap one. Then tap the check mark.",
+  "zpp.i15.why": "Width times length. w = 5, for 5 · 8 = 40.",
+  "zpp.i16": "What is the width? Tap one. Then tap the check mark.",
+  "zpp.i16.why": "A width is not negative. The equation is right, the story picks.",
+  "zpp.i17": "Which pairs are possible? Tap one. Then tap the check mark.",
+  "zpp.i17.why": "n(n + 1) = 56 has the solutions 7 and −8.",
+  "zpp.i18": "When is it on the ground? Tap one. Then tap the check mark.",
+  "zpp.i18.why": "5t(4 − t) = 0. At the start it lies on the ground too.",
+  "zpp.i19": "How many solutions are there on the number line? Tap one. Then tap the check mark.",
+  "zpp.i19.why": "x² + 9 is at least 9.",
+  "zpp.i20": "Can you solve it by factoring with whole numbers? Tap one. Then tap the check mark.",
+  "zpp.i20.why": "Product −5 allows the sums 4 and −4 only. Solutions exist, but they need another way.",
+  "zpp.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "zpp.i21.why": "x − 4 = 0 gives 4, and x + 2 = 0 gives −2.",
+  "zpp.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "zpp.i22.why": "The product is 20, not 0. x² + x − 20 = 0 gives 4 and −5.",
+  "zpp.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "zpp.i23.why": "Dividing by x loses the solution 0.",
+  "zpp.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "zpp.i24.why": "One solution is all there is.",
+  "zpp.i25": "What does that tell you about x² − 5x + 6? Tap one. Then tap the check mark.",
+  "zpp.i25.why": "On the x-axis y is 0.",
+  "zpp.i26": "What does the check show? Tap one. Then tap the check mark.",
+  "zpp.i26.why": "(−2)² = 4 and −4 · (−2) = 8. The other solution is 6.",
+  "zpp.i27": "How many solutions are there? Tap one. Then tap the check mark.",
+  "zpp.i27.why": "x(x + 2)(x − 2) = 0 gives 0, −2 and 2.",
+  "zpp.i28": "Which one has more solutions? Tap one. Then tap the check mark.",
+  "zpp.i28.why": "The first has only 1, the second has 1 and −1.",
+  "zpp.i29": "What is a good first step? Tap one. Then tap the check mark.",
+  "zpp.i29.why": "x² − 3x − 10 = 0. The other side stays 0. So 5 and −2.",
+  "zpp.i30": "How does the sentence go on? Tap one. Then tap the check mark.",
+  "zpp.i30.why": "2 · 0.5 is 1, and neither factor is 1."
+ }
+}

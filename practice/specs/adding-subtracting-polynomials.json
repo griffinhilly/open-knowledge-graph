@@ -1,0 +1,570 @@
+{
+ "topic": "adding-subtracting-polynomials",
+ "learner": "self",
+ "understand": {
+  "like": "only terms with the same letter and the same power go together; the numbers in front are added, the power stays",
+  "minus": "subtracting a polynomial means adding its opposite: every sign in it changes",
+  "columns": "x² under x², x under x, numbers under numbers; a missing term is 0",
+  "alone": "a term without a partner stays",
+  "check": "put in a small number for x, such as 2, before and after",
+  "degree": "the highest terms may cancel, so the degree can get smaller"
+ },
+ "can": {
+  "add": {
+   "claim": "produce",
+   "does": "adds two polynomials"
+  },
+  "subtract": {
+   "claim": "produce",
+   "does": "subtracts a polynomial and changes every sign"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "adds and subtracts with missing terms and higher powers, uses it for lengths, checks with a number, finds slips"
+  },
+  "opposites": {
+   "claim": "explain",
+   "does": "subtracts by turning slips to their opposite and proves the result with a number"
+  }
+ },
+ "errors": {
+  "drops-a-lonely-term": {
+   "looks": "drops a term that has no partner",
+   "suggests": "it is still there; its partner is 0",
+   "next": "count the kinds of terms before and after"
+  },
+  "keeps-a-term-that-cancels": {
+   "looks": "keeps a term that has become 0",
+   "suggests": "0 times x² is 0",
+   "next": "work out the number in front"
+  },
+  "subtracts-the-wrong-way-around-in-words": {
+   "looks": "begins with the wrong polynomial",
+   "suggests": "“take A from B” means B − A",
+   "next": "try it with 3 from 10"
+  },
+  "changes-the-sign-twice": {
+   "looks": "puts the minus in twice",
+   "suggests": "one minus already stands in front",
+   "next": "write it out without parentheses"
+  },
+  "doubles-instead": {
+   "looks": "takes the polynomial itself, not its opposite",
+   "suggests": "something plus itself is double, not 0",
+   "next": "add both and look"
+  },
+  "puts-a-term-in-the-wrong-column": {
+   "looks": "puts a term into the wrong column",
+   "suggests": "the 5 is a plain number",
+   "next": "read the power of each term"
+  },
+  "thinks-the-order-does-not-matter": {
+   "looks": "thinks that the order does not matter",
+   "suggests": "7 − 2 and 2 − 7 are opposites",
+   "next": "try it with two numbers"
+  },
+  "misses-what-zero-shows": {
+   "looks": "names the one part that the test does show",
+   "suggests": "at 0 the x-terms vanish and the number stays",
+   "next": "put 0 in and see what is left"
+  },
+  "claims-too-much": {
+   "looks": "says always, or never, where it is only sometimes",
+   "suggests": "some examples fit, others do not",
+   "next": "look for one case that breaks it"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "add-by-power",
+   "can": "add",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "simplify",
+   "items": 8,
+   "params": {
+    "forms": [
+     "add"
+    ]
+   },
+   "typing": "type it without parentheses, such as 4x² − 2x + 2; ^ types a square on a keyboard; the order of the terms does not matter"
+  },
+  {
+   "id": "subtract-every-term",
+   "can": "subtract",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "simplify",
+   "items": 8,
+   "params": {
+    "forms": [
+     "subtract",
+     "minusParen"
+    ]
+   },
+   "typing": "type it without parentheses, such as 2x² + 6x − 12"
+  },
+  {
+   "id": "does-every-sign-change",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "pluspol",
+    "items": [
+     {
+      "id": "i1",
+      "show": "(3x² + 2x − 5) + (x² − 4x + 7)",
+      "a": "4x² − 2x + 2",
+      "no": {
+       "4x² + 6x + 2": "loses-the-sign-in-front",
+       "4x⁴ − 2x² + 2": "adds-the-exponents"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "(3x² + 2x − 5) − (x² − 4x + 7)",
+      "a": "2x² + 6x − 12",
+      "no": {
+       "2x² − 2x + 2": "minus-reaches-one-part-only",
+       "4x² − 2x + 2": "adds-instead-of-subtracting"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "−(5x² − 3x + 1)",
+      "a": "−5x² + 3x − 1",
+      "no": {
+       "−5x² − 3x + 1": "minus-reaches-one-part-only",
+       "5x² + 3x − 1": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "5x³ + 2x and 3x² + x",
+      "a": "2x and x",
+      "no": {
+       "5x³ and 3x²": "joins-unlike-terms",
+       "all four": "joins-unlike-terms"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "(x³ + 5) + (2x² − 5)",
+      "a": "x³ + 2x²",
+      "no": {
+       "3x⁵": "joins-unlike-terms",
+       "x³ + 2x² + 10": "loses-the-sign-in-front"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "(4x² + x) − (4x² − 3)",
+      "a": "x + 3",
+      "no": {
+       "x − 3": "minus-reaches-one-part-only",
+       "4x² + x + 3": "keeps-a-term-that-cancels"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Take x² + 2x from 6x² − x.",
+      "a": "5x² − 3x",
+      "no": {
+       "−5x² + 3x": "subtracts-the-wrong-way-around-in-words",
+       "5x² + x": "minus-reaches-one-part-only"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "(x² + 3x + 1) − ( ? ) = 0",
+      "a": "x² + 3x + 1",
+      "no": {
+       "−x² − 3x − 1": "changes-the-sign-twice",
+       "x² − 3x − 1": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "(2x² − 5x + 3) + ( ? ) = 0",
+      "a": "−2x² + 5x − 3",
+      "no": {
+       "2x² − 5x + 3": "doubles-instead",
+       "−2x² − 5x + 3": "minus-reaches-one-part-only"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A triangle has the sides 2x + 1, 3x and x + 4.",
+      "a": "6x + 5",
+      "no": {
+       "5x + 5": "drops-a-lonely-term",
+       "11x": "joins-unlike-terms"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A rope of 5x + 8 meters loses a piece of 2x − 3 meters.",
+      "a": "3x + 11",
+      "no": {
+       "3x + 5": "minus-reaches-one-part-only",
+       "7x + 5": "adds-instead-of-subtracting"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "(x² + 4x) − (x² + x) at x = 2",
+      "a": "6",
+      "no": {
+       "10": "minus-reaches-one-part-only",
+       "18": "adds-instead-of-subtracting"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "7x² − 7x² + 2x",
+      "a": "2x",
+      "no": {
+       "x² + 2x": "keeps-a-term-that-cancels",
+       "2x³": "adds-the-exponents"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "(x³ − 2x) + (4x² + 2x)",
+      "a": "2",
+      "no": {
+       "3": "keeps-a-term-that-cancels",
+       "4": "counts-the-terms"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You write x³ + 5 in columns for x³, x², x and numbers.",
+      "a": "0x²",
+      "no": {
+       "5x²": "puts-a-term-in-the-wrong-column",
+       "1x²": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "(6x² − x + 2) − (6x² + 4)",
+      "a": "x",
+      "no": {
+       "x²": "keeps-a-term-that-cancels",
+       "There is no x.": "drops-a-lonely-term"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "−(−4x)",
+      "a": "+4x",
+      "no": {
+       "−4x": "loses-the-minus",
+       "−8x": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Line 1: (5x² − 2x) − (3x² − 6x)\nLine 2: 5x² − 2x − 3x² − 6x\nLine 3: 2x² − 8x",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Line 1: (x² + 3x) + (2x² − 5)\nLine 2: x² + 2x² + 3x − 5\nLine 3: 3x² − 2x",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Line 1: (4x − 1) − (x + 5)\nLine 2: 4x − 1 − x − 5\nLine 3: 3x − 6",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "(3a²b + ab) + (a²b − 4ab)",
+      "a": "4a²b − 3ab",
+      "no": {
+       "4a²b + 5ab": "loses-the-sign-in-front",
+       "a²b": "joins-unlike-terms"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Income of a school fair: 20x − 50\nCost: 8x + 30",
+      "a": "12x − 80",
+      "no": {
+       "12x − 20": "minus-reaches-one-part-only",
+       "28x − 20": "adds-instead-of-subtracting"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A − B = 3x − 2",
+      "a": "−3x + 2",
+      "no": {
+       "3x − 2": "thinks-the-order-does-not-matter",
+       "−3x − 2": "minus-reaches-one-part-only"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Jo: the sum of two polynomials of degree 2 has degree 2.",
+      "a": "(x² + x) + (−x² + 3)",
+      "no": {
+       "(x² + x) + (x² − x)": "does-not-test-the-claim",
+       "(3x² + 1) + (−x² − 2)": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "(2x + 3) − (x − 1) − (x + 4)",
+      "a": "0",
+      "no": {
+       "6": "minus-reaches-one-part-only",
+       "2x": "keeps-a-term-that-cancels"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "342 − 121 = 221 and (3x² + 4x + 2) − (x² + 2x + 1)",
+      "a": "It gives exactly 221 at x = 10.",
+      "no": {
+       "It gives 221 for every x.": "claims-too-much",
+       "Nothing, letters are different.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "(x² + 6) − (6 + x²)",
+      "a": "0",
+      "no": {
+       "2x²": "minus-reaches-one-part-only",
+       "2x² + 12": "adds-instead-of-subtracting"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Ada tests with x = 0 whether her answer 2x² + 9x − 12 is right.",
+      "a": "whether the 9x is right",
+      "no": {
+       "whether −12 is right": "misses-what-zero-shows",
+       "whether anything is right": "claims-too-much"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "( ? ) + (x² − 5x) = 4x² + 2x",
+      "a": "3x² + 7x",
+      "no": {
+       "3x² − 3x": "loses-the-sign-in-front",
+       "5x² − 3x": "adds-instead-of-subtracting"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "8x² − 3x − 9 and 8x² − 3x + 9",
+      "a": "18, whatever x you put in",
+      "no": {
+       "0, because they are nearly equal": "may-be-guessing",
+       "18 only for x = 0": "claims-too-much"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "turn-the-slips-over",
+   "can": "opposites",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "4x² − 3x + 1",
+      "q": "x² − 5x + 6",
+      "o": "−x², 5x, −6",
+      "r": "3x² + 2x − 5",
+      "u": "11",
+      "v": "0",
+      "w": "11",
+      "z": "3"
+     },
+     {
+      "p": "2x² + 5x − 4",
+      "q": "3x² + 2x − 7",
+      "o": "−3x², −2x, 7",
+      "r": "−x² + 3x + 3",
+      "u": "14",
+      "v": "9",
+      "w": "5",
+      "z": "−1"
+     },
+     {
+      "p": "5x² + 3",
+      "q": "2x² − 4x + 8",
+      "o": "−2x², 4x, −8",
+      "r": "3x² + 4x − 5",
+      "u": "23",
+      "v": "8",
+      "w": "15",
+      "z": "15 again, by chance; try x = 1"
+     },
+     {
+      "p": "x² + 6x − 2",
+      "q": "x² − x − 9",
+      "o": "−x², x, 9",
+      "r": "7x + 7",
+      "u": "14",
+      "v": "−7",
+      "w": "21",
+      "z": "−1"
+     }
+    ]
+   },
+   "materials": "12 paper slips, a pencil, a table",
+   "setup": "today: ({p}) − ({q}); one term goes on each slip, and on its back the opposite: 4x² on the front, −4x² on the back",
+   "ask": "lay both polynomials in two rows, x² under x², x under x, numbers under numbers | the minus is an order: turn over every slip of the lower row; read the new row: {o} | lay equal kinds together; pairs such as 3 and −3 go away | read the result: {r} | test with x = 2: the first gives {u}, the second {v}, the result {w}; does it fit? | turn over just the first slip and work it out again: what comes out at x = 2? ({z}) this is the slip that most people make | write one sentence: why must every slip be turned?",
+   "watch": [
+    {
+     "see": "one slip was not turned",
+     "means": "then that term is added, not taken away",
+     "next": "read the lower row aloud; every sign must be new"
+    },
+    {
+     "see": "a gap in one row was filled with a neighbor",
+     "means": "a missing kind is 0 of it",
+     "next": "leave the gap open or lay a slip with 0"
+    },
+    {
+     "see": "the number test does not fit",
+     "means": "a sign or a square went wrong",
+     "next": "work out each slip for x = 2 on its own"
+    },
+    {
+     "see": "a slip without a partner was put away",
+     "means": "it still belongs to the result",
+     "next": "lay it back"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "terms with x³ or a gap, fresh each time": "the generator has x², x and a number; the statement game has the others"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/6-1-add-and-subtract-polynomials"
+ ],
+ "lines": {
+  "pluspol.i1": "What is the sum? Tap one. Then tap the check mark.",
+  "pluspol.i1.why": "x² with x², x with x: 2x − 4x = −2x.",
+  "pluspol.i2": "What is the difference? Tap one. Then tap the check mark.",
+  "pluspol.i2.why": "The second one becomes −x² + 4x − 7.",
+  "pluspol.i3": "What is it without parentheses? Tap one. Then tap the check mark.",
+  "pluspol.i3.why": "Each sign inside changes, also the plus that is not written in front of 5x².",
+  "pluspol.i4": "You add them. Which terms go together? Tap one. Then tap the check mark.",
+  "pluspol.i4.why": "Only 2x and x have the same power. The sum is 5x³ + 3x² + 3x.",
+  "pluspol.i5": "What is the sum? Tap one. Then tap the check mark.",
+  "pluspol.i5.why": "5 and −5 make 0. x³ and 2x² stay apart.",
+  "pluspol.i6": "What is left? Tap one. Then tap the check mark.",
+  "pluspol.i6.why": "4x² − 4x² is 0, and minus −3 is plus 3.",
+  "pluspol.i7": "What do you get? Tap one. Then tap the check mark.",
+  "pluspol.i7.why": "Begin with 6x² − x: 6x² − x − x² − 2x.",
+  "pluspol.i8": "What stands in the second parentheses? Tap one. Then tap the check mark.",
+  "pluspol.i8.why": "Something minus itself is 0. The minus is already there.",
+  "pluspol.i9": "What do you have to add? Tap one. Then tap the check mark.",
+  "pluspol.i9.why": "The opposite: every sign the other way.",
+  "pluspol.i10": "How long is the way around it? Tap one. Then tap the check mark.",
+  "pluspol.i10.why": "2x + 3x + x = 6x, and 1 + 4 = 5.",
+  "pluspol.i11": "How much is left? Tap one. Then tap the check mark.",
+  "pluspol.i11.why": "8 − (−3) is 11. With x = 2: 18 − 1 = 17.",
+  "pluspol.i12": "What must the simplified form give? Tap one. Then tap the check mark.",
+  "pluspol.i12.why": "12 − 6 = 6, and the short form 3x gives 6 as well.",
+  "pluspol.i13": "What is it? Tap one. Then tap the check mark.",
+  "pluspol.i13.why": "7 − 7 = 0, and 0 · x² is 0.",
+  "pluspol.i14": "How many terms does the sum have? Tap one. Then tap the check mark.",
+  "pluspol.i14.why": "−2x + 2x is 0. x³ + 4x² is left.",
+  "pluspol.i15": "What stands in the x² column? Tap one. Then tap the check mark.",
+  "pluspol.i15.why": "There is no x² in it, and that is 0 of them. It keeps the columns in order.",
+  "pluspol.i16": "What is the highest power in the answer? Tap one. Then tap the check mark.",
+  "pluspol.i16.why": "6x² cancels. −x − 2 is left.",
+  "pluspol.i17": "The term −4x is subtracted. What happens? Tap one. Then tap the check mark.",
+  "pluspol.i17.why": "Taking away a debt of 4x is like getting 4x.",
+  "pluspol.i18": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pluspol.i18.why": "minus (−6x) is + 6x. The answer is 2x² + 4x.",
+  "pluspol.i19": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pluspol.i19.why": "3x and −5 are not alike. It stays 3x² + 3x − 5.",
+  "pluspol.i20": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pluspol.i20.why": "Both signs were changed. Test x = 2: 7 − 7 = 0 and 6 − 6 = 0.",
+  "pluspol.i21": "What is the sum? Tap one. Then tap the check mark.",
+  "pluspol.i21.why": "a²b and ab are two kinds, for a stands twice in one of them.",
+  "pluspol.i22": "What is left over after the cost? Tap one. Then tap the check mark.",
+  "pluspol.i22.why": "20x − 50 − 8x − 30. With x = 10: 150 − 110 = 40.",
+  "pluspol.i23": "What is B − A? Tap one. Then tap the check mark.",
+  "pluspol.i23.why": "Turning the difference around changes every sign.",
+  "pluspol.i24": "Which sum shows that this fails? Tap one. Then tap the check mark.",
+  "pluspol.i24.why": "x² and −x² cancel. x + 3 has degree 1.",
+  "pluspol.i25": "What is it? Tap one. Then tap the check mark.",
+  "pluspol.i25.why": "2x − x − x = 0 and 3 + 1 − 4 = 0.",
+  "pluspol.i26": "What does the second one have to do with the first? Tap one. Then tap the check mark.",
+  "pluspol.i26.why": "Hundreds, tens and ones are x², x and numbers. The difference is 2x² + 2x + 1.",
+  "pluspol.i27": "What is it? Tap one. Then tap the check mark.",
+  "pluspol.i27.why": "Both are the same in another order.",
+  "pluspol.i28": "What can this test not show? Tap one. Then tap the check mark.",
+  "pluspol.i28.why": "At 0 only the plain number is left. Take x = 2 as well.",
+  "pluspol.i29": "Which polynomial is missing? Tap one. Then tap the check mark.",
+  "pluspol.i29.why": "Take x² − 5x from 4x² + 2x: 2x + 5x = 7x.",
+  "pluspol.i30": "How much larger is the second one? Tap one. Then tap the check mark.",
+  "pluspol.i30.why": "Only the last terms differ: 9 − (−9) = 18."
+ }
+}

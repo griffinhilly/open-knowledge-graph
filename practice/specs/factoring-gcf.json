@@ -1,0 +1,552 @@
+{
+ "topic": "factoring-gcf",
+ "learner": "self",
+ "understand": {
+  "reverse": "taking out a common factor is multiplying out backwards: 6x³ + 9x² = 3x²(2x + 3)",
+  "two parts": "the greatest common factor has a number part and a letter part",
+  "lowest": "of a letter you can take out the lowest power that stands in every term",
+  "one": "a term that is taken out whole leaves 1, not 0",
+  "check": "multiply out; and look whether the terms inside still have something in common",
+  "minus": "you may take out a negative factor; then every sign inside changes"
+ },
+ "can": {
+  "number": {
+   "claim": "produce",
+   "does": "takes the greatest common number out of two terms"
+  },
+  "letter": {
+   "claim": "produce",
+   "does": "takes out a number and x together"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "finds the greatest common factor with higher powers and three terms, tells whether it is finished"
+  },
+  "pairs": {
+   "claim": "explain",
+   "does": "finds the greatest common factor from single factors and explains the 1 that stays"
+  }
+ },
+ "errors": {
+  "leaves-something-inside": {
+   "looks": "takes out a common factor that is not the greatest",
+   "suggests": "the terms inside still share a factor",
+   "next": "look once more: number and letter"
+  },
+  "takes-the-highest-power": {
+   "looks": "takes the highest power of the letter",
+   "suggests": "the shorter term does not have that many",
+   "next": "write x³ as x · x · x and compare"
+  },
+  "writes-zero-for-one": {
+   "looks": "writes 0 where the whole term was taken out",
+   "suggests": "6 = 6 · 1",
+   "next": "multiply out: does the term come back?"
+  },
+  "takes-out-too-much": {
+   "looks": "takes out more than every term has",
+   "suggests": "the factor must divide each term",
+   "next": "divide each term by it"
+  },
+  "keeps-the-old-signs": {
+   "looks": "keeps the signs although a minus was taken out",
+   "suggests": "a negative factor turns every sign inside",
+   "next": "multiply out again"
+  },
+  "counts-the-factor-twice": {
+   "looks": "counts the common factor twice",
+   "suggests": "it stands once in front of both",
+   "next": "multiply out and compare"
+  },
+  "reads-it-the-other-way": {
+   "looks": "names the opposite direction",
+   "suggests": "factoring turns a sum into a product",
+   "next": "say what you start with: a sum or a product?"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "take-the-number-out",
+   "can": "number",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "factor",
+   "items": 8,
+   "params": {
+    "forms": [
+     "gcf"
+    ]
+   },
+   "typing": "type the product with parentheses, such as 3(2x − 5); either order of the factors is fine"
+  },
+  {
+   "id": "take-number-and-letter-out",
+   "can": "letter",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "factor",
+   "items": 8,
+   "params": {
+    "forms": [
+     "gcfx"
+    ]
+   },
+   "typing": "type the product with parentheses, such as 4x(2x + 3)"
+  },
+  {
+   "id": "is-anything-left-inside",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "gcfx",
+    "items": [
+     {
+      "id": "i1",
+      "show": "6x³ + 9x²",
+      "a": "3x²",
+      "no": {
+       "3x³": "takes-the-highest-power",
+       "3x": "leaves-something-inside"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "12x⁴ + 8x² = 4(3x⁴ + 2x²)",
+      "a": "No, x² can still come out.",
+      "no": {
+       "Yes, 4 is the greatest number.": "leaves-something-inside",
+       "No, x⁴ can still come out.": "takes-the-highest-power"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "5x³ + 5x²",
+      "a": "5x²(x + 1)",
+      "no": {
+       "5x²(x + 0)": "writes-zero-for-one",
+       "5x²(x + 5)": "divides-one-part-only"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "8x + 12",
+      "a": "4",
+      "no": {
+       "1": "leaves-something-inside",
+       "4x": "takes-out-too-much"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "−4x − 10 = −2( … )",
+      "a": "2x + 5",
+      "no": {
+       "2x − 5": "keeps-the-old-signs",
+       "−2x − 5": "keeps-the-old-signs"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "10x² − 15x + 5",
+      "a": "5(2x² − 3x + 1)",
+      "no": {
+       "5(2x² − 3x)": "writes-zero-for-one",
+       "5x(2x − 3 + 1)": "takes-out-too-much"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "6x²y + 9xy²",
+      "a": "3xy",
+      "no": {
+       "3x²y²": "takes-the-highest-power",
+       "3x": "leaves-something-inside"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "7x + 9",
+      "a": "only the factor 1",
+      "no": {
+       "x": "takes-out-too-much",
+       "7": "takes-out-too-much"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "4x²(2x + 3)",
+      "a": "8x³ + 12x²",
+      "no": {
+       "8x³ + 3": "multiplies-one-part-only",
+       "6x³ + 7x²": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "x⁵ + x³",
+      "a": "x³(x² + 1)",
+      "no": {
+       "x⁵(1 + x²)": "takes-the-highest-power",
+       "x³(x² + 0)": "writes-zero-for-one"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "6x² + 9x = 3(2x² + 3x)",
+      "a": "the common x",
+      "no": {
+       "the common 6": "takes-out-too-much",
+       "the common 9": "takes-out-too-much"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "18 · 7 + 18 · 3",
+      "a": "18 · 10",
+      "no": {
+       "36 · 10": "counts-the-factor-twice",
+       "18 · 21": "multiplies-instead"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "x(x + 4) + 3(x + 4)",
+      "a": "(x + 4)(x + 3)",
+      "no": {
+       "(x + 4)(3x)": "multiplies-instead",
+       "2(x + 4)(x + 3)": "counts-the-factor-twice"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "12x³ − 18x² + 6x = 3x(4x² − 6x + 2)",
+      "a": "2",
+      "no": {
+       "x": "takes-out-too-much",
+       "nothing": "leaves-something-inside"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "9x − 9",
+      "a": "9(x − 1)",
+      "no": {
+       "9(x − 0)": "writes-zero-for-one",
+       "9(x − 9)": "divides-one-part-only"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "−3x² + 12x, take out −3x",
+      "a": "x − 4",
+      "no": {
+       "x + 4": "keeps-the-old-signs",
+       "−x + 4": "keeps-the-old-signs"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Zoe checks 3x(2x + 5) = 6x² + 5.",
+      "a": "She multiplied one term only.",
+      "no": {
+       "The factors are wrong.": "does-not-test-the-claim",
+       "Everything is right.": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A rectangle has the area 6x² + 10x. One side is 2x.",
+      "a": "3x + 5",
+      "no": {
+       "3x + 10": "divides-one-part-only",
+       "4x² + 8x": "subtracts-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Line 1: 15x³ + 10x\nLine 2: 5(3x³ + 2x)\nLine 3: 5x(3x² + 2)",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Line 1: 14x² − 7x\nLine 2: 7(2x² − x)\nLine 3: 7x(2x − 0)",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1: 8x³ + 20x²\nLine 2: 4x³(2 + 5x)\nLine 3: 4x³(5x + 2)",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "5x² + 10x",
+      "a": "40 and 40",
+      "no": {
+       "40 and 20": "loses-the-square",
+       "120 and 40": "squares-the-number-in-front-too"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "24x²y, 36xy",
+      "a": "12xy",
+      "no": {
+       "6xy": "leaves-something-inside",
+       "12x²y": "takes-the-highest-power"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "ab + ac + a",
+      "a": "a(b + c + 1)",
+      "no": {
+       "a(b + c)": "writes-zero-for-one",
+       "a(b + c + a)": "divides-one-part-only"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "How many terms stay inside after you take a common factor out of a sum of four terms?",
+      "a": "4",
+      "no": {
+       "3": "writes-zero-for-one",
+       "1": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "2(x + 5) and 5(x + 2)",
+      "a": "only the second one",
+      "no": {
+       "only the first one": "divides-one-part-only",
+       "both of them": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Three equal boxes hold 12x + 21 screws in all.",
+      "a": "4x + 7",
+      "no": {
+       "4x + 21": "divides-one-part-only",
+       "9x + 18": "subtracts-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "8x and 20",
+      "a": "2",
+      "no": {
+       "4": "gives-the-other-one",
+       "8": "takes-out-too-much"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "n · n + n",
+      "a": "n(n + 1)",
+      "no": {
+       "n(n + 0)": "writes-zero-for-one",
+       "n · n · 2": "joins-unlike-terms"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "x² · (x + 6) = x³ + 6x²",
+      "a": "A common factor was taken out.",
+      "no": {
+       "Like terms were combined.": "joins-unlike-terms",
+       "Parentheses were multiplied out.": "reads-it-the-other-way"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "slips-of-factors",
+   "can": "pairs",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "12x³ + 18x²",
+      "p": "2, 2, 3, x, x, x above and 2, 3, 3, x, x below",
+      "g": "6x²",
+      "f": "6x²(2x + 3)",
+      "t": "6x² + 6x",
+      "u": "6x(x + 1)"
+     },
+     {
+      "s": "20x² + 30x",
+      "p": "2, 2, 5, x, x above and 2, 3, 5, x below",
+      "g": "10x",
+      "f": "10x(2x + 3)",
+      "t": "5x³ + 5x²",
+      "u": "5x²(x + 1)"
+     },
+     {
+      "s": "8x³ + 28x²",
+      "p": "2, 2, 2, x, x, x above and 2, 2, 7, x, x below",
+      "g": "4x²",
+      "f": "4x²(2x + 7)",
+      "t": "10x² + 5x",
+      "u": "5x(2x + 1)"
+     },
+     {
+      "s": "18x² + 45x",
+      "p": "2, 3, 3, x, x above and 3, 3, 5, x below",
+      "g": "9x",
+      "f": "9x(2x + 5)",
+      "t": "6x³ + 3x",
+      "u": "3x(2x² + 1)"
+     }
+    ]
+   },
+   "materials": "about 20 small paper slips, a pencil, a sheet of paper",
+   "setup": "the sum is {s}; you will split each term into its smallest factors, one factor on each slip",
+   "ask": "lay two rows of slips: {p} | pair them off: each slip of the upper row with an equal one of the lower row; move the pairs to the left | read the pairs: that is the greatest common factor ({g}) | read what is left in each row; where nothing is left, what number belongs there? | write the product ({f}) and multiply out to check | now build the second sum, {t}, with slips and factor it ({u}) | write down why you may take out only as many x as the shorter row has",
+   "watch": [
+    {
+     "see": "a row is empty and you write 0",
+     "means": "the term is 1 times what you took out",
+     "next": "lay a slip with a 1 there and multiply out"
+    },
+    {
+     "see": "two equal slips are still left, one in each row",
+     "means": "the factor is not the greatest yet",
+     "next": "pair them off too"
+    },
+    {
+     "see": "a slip was moved without a partner",
+     "means": "the other term does not have this factor",
+     "next": "put it back and read the pairs again"
+    },
+    {
+     "see": "you wrote 4 or 9 on one slip",
+     "means": "it can be split further, and then more pairs may show",
+     "next": "split it into 2 · 2 or 3 · 3"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "fresh sums with x², x³ or three terms": "the generator stops at two terms and one x; the statement game and the card have them",
+  "grouping with four terms": "factoring-trinomials and factoring-completely"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/7-1-greatest-common-factor-and-factor-by-grouping"
+ ],
+ "lines": {
+  "gcfx.i1": "What is the greatest common factor of the two terms? Tap one. Then tap the check mark.",
+  "gcfx.i1.why": "3 divides 6 and 9, and both terms have at least x · x.",
+  "gcfx.i2": "It is true. Is it finished? Tap one. Then tap the check mark.",
+  "gcfx.i2.why": "Both terms inside have x². Finished it is 4x²(3x² + 2).",
+  "gcfx.i3": "Take out the greatest common factor. What is it then? Tap one. Then tap the check mark.",
+  "gcfx.i3.why": "Here 5x² divided by 5x² is 1, so a 1 stays inside.",
+  "gcfx.i4": "Which is the greatest factor that you can take out? Tap one. Then tap the check mark.",
+  "gcfx.i4.why": "4 is the largest number that divides both. 12 has no x.",
+  "gcfx.i5": "What stands inside? Tap one. Then tap the check mark.",
+  "gcfx.i5.why": "−2 times 2x is −4x, and −2 times 5 is −10.",
+  "gcfx.i6": "Factor it. Tap one. Then tap the check mark.",
+  "gcfx.i6.why": "All three terms are divided by 5. The last one leaves 1.",
+  "gcfx.i7": "What is the greatest common factor? Tap one. Then tap the check mark.",
+  "gcfx.i7.why": "Each term has 3, one x and one y for sure.",
+  "gcfx.i8": "What do both terms share? Tap one. Then tap the check mark.",
+  "gcfx.i8.why": "7 and 9 share only 1, and 9 has no x.",
+  "gcfx.i9": "Which sum is this? Tap one. Then tap the check mark.",
+  "gcfx.i9.why": "Multiply both terms by 4x². This is the check for factoring.",
+  "gcfx.i10": "Factor it. Tap one. Then tap the check mark.",
+  "gcfx.i10.why": "x³ is the lowest power, and x³ / x³ is 1.",
+  "gcfx.i11": "What was missed? Tap one. Then tap the check mark.",
+  "gcfx.i11.why": "It is true, but 3x can come out: 3x(2x + 3).",
+  "gcfx.i12": "What is the quick way? Tap one. Then tap the check mark.",
+  "gcfx.i12.why": "Take out 18: 18 · (7 + 3). That is 180.",
+  "gcfx.i13": "Both terms share a whole pair of parentheses. What comes out? Tap one. Then tap the check mark.",
+  "gcfx.i13.why": "x + 4 is the common factor. x and 3 are left.",
+  "gcfx.i14": "It is true. What do the terms inside still share? Tap one. Then tap the check mark.",
+  "gcfx.i14.why": "4, 6 and 2 are even. Finished it is 6x(2x² − 3x + 1).",
+  "gcfx.i15": "What is it as a product? Tap one. Then tap the check mark.",
+  "gcfx.i15.why": "9 / 9 is 1.",
+  "gcfx.i16": "What is left inside? Tap one. Then tap the check mark.",
+  "gcfx.i16.why": "−3x · x is −3x², and −3x · (−4) is 12x.",
+  "gcfx.i17": "What does her check show? Tap one. Then tap the check mark.",
+  "gcfx.i17.why": "It should be 6x² + 15x. A check needs care too.",
+  "gcfx.i18": "How long is the other side? Tap one. Then tap the check mark.",
+  "gcfx.i18.why": "Divide both terms by 2x.",
+  "gcfx.i19": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "gcfx.i19.why": "Taking out 5 first and x after it is allowed.",
+  "gcfx.i20": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "gcfx.i20.why": "x / x is 1: 7x(2x − 1).",
+  "gcfx.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "gcfx.i21.why": "20x² has only x². It must be 4x²(2x + 5).",
+  "gcfx.i22": "x is 2. What do the sum and the product 5x(x + 2) give? Tap one. Then tap the check mark.",
+  "gcfx.i22.why": "5 · 4 + 20 = 40 and 10 · 4 = 40. Equal for every x.",
+  "gcfx.i23": "Which one divides both terms and is the greatest? Tap one. Then tap the check mark.",
+  "gcfx.i23.why": "12 is the largest number, and 36xy has only one x.",
+  "gcfx.i24": "Factor it. Tap one. Then tap the check mark.",
+  "gcfx.i24.why": "Three terms go in, so three terms stay inside.",
+  "gcfx.i25": "What do you expect? Tap one. Then tap the check mark.",
+  "gcfx.i25.why": "Each term is divided by the factor. None of them vanishes.",
+  "gcfx.i26": "Which of them equals 5x + 10? Tap one. Then tap the check mark.",
+  "gcfx.i26.why": "5 · x + 5 · 2. The first one is 2x + 10.",
+  "gcfx.i27": "How many are in one box? Tap one. Then tap the check mark.",
+  "gcfx.i27.why": "12x + 21 = 3(4x + 7).",
+  "gcfx.i28": "Which one is a common factor, but not the greatest? Tap one. Then tap the check mark.",
+  "gcfx.i28.why": "2 and 4 divide both. 4 is the greatest. 8 does not divide 20.",
+  "gcfx.i29": "n is a whole number. Which product is it? Tap one. Then tap the check mark.",
+  "gcfx.i29.why": "So it is a number times its next neighbor, and one of the two is even.",
+  "gcfx.i30": "Read it from right to left. What was done? Tap one. Then tap the check mark.",
+  "gcfx.i30.why": "From the sum to the product is factoring. The other way is multiplying out."
+ }
+}

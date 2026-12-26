@@ -1,0 +1,174 @@
+{
+ "title": "Completing the square",
+ "intro": "You are learning to solve any quadratic equation by turning one side into a square.",
+ "errors": {
+  "adds-on-one-side-only": {
+   "means": "You left the right side as it was. Both sides must change alike.",
+   "next": "Add on the right what you added on the left."
+  },
+  "divides-by-x": {
+   "means": "Dividing by x loses the solution 0.",
+   "next": "Put 0 in and see."
+  },
+  "divides-some-terms-only": {
+   "means": "Not every term was divided.",
+   "next": "Go through both sides term by term."
+  },
+  "doubts-a-true-statement": {
+   "means": "You said no to a statement that holds, maybe because it looked odd.",
+   "next": "Test the statement with small numbers."
+  },
+  "gives-two-for-zero": {
+   "means": "You counted two solutions where there is one, or the reverse. Only 0 has the square 0.",
+   "next": "Ask what has this square."
+  },
+  "gives-two-values-to-the-root-sign": {
+   "means": "The root sign means one value, 0 or above. Two solutions come from the equation.",
+   "next": "Read √16 as one number."
+  },
+  "ignores-the-minus-on-the-right": {
+   "means": "You took the root as if the number were above 0. No real square is negative.",
+   "next": "Square your answer and compare."
+  },
+  "leaves-the-half-unsquared": {
+   "means": "You gave the side of the corner. The corner is a square.",
+   "next": "Multiply the half by itself."
+  },
+  "leaves-the-number-in-front": {
+   "means": "You completed with a number still before x². The pattern needs a plain x².",
+   "next": "Divide every term by it first."
+  },
+  "looks-at-the-wrong-number": {
+   "means": "You used the number that only shifts. The other number decides.",
+   "next": "Draw the curve and look."
+  },
+  "misses-the-real-slip": {
+   "means": "You named a step that is right, or passed over the wrong one.",
+   "next": "Compare each line with the line above it."
+  },
+  "mixes-up-two-terms": {
+   "means": "You took one word or number for the one beside it.",
+   "next": "Say in your own words what each one means."
+  },
+  "picks-an-equation-that-factors": {
+   "means": "Your equation has whole-number solutions. You need one that breaks the claim.",
+   "next": "Solve it and look."
+  },
+  "says-none-too-soon": {
+   "means": "There is an answer, although it may look unusual.",
+   "next": "Put a few numbers in and look again."
+  },
+  "takes-the-solution-that-does-not-fit": {
+   "means": "Your number solves the equation but not the story.",
+   "next": "Put it back into the story."
+  },
+  "turns-the-answer-around": {
+   "means": "You took the opposite of the first solution. The opposite belongs to the root.",
+   "next": "Write both root equations out."
+  },
+  "uses-the-whole-middle-number": {
+   "means": "You did not halve. The two equal strips lie on two sides.",
+   "next": "Take half of the number in front of x."
+  }
+ },
+ "tasks": {
+  "find-the-corner": {
+   "title": "Find the corner",
+   "about": "This checks that you can find the number that completes the square. Type a number."
+  },
+  "undo-the-square": {
+   "title": "Undo the square",
+   "about": "This checks that you can take both roots. Type all solutions with a comma between them."
+  },
+  "which-line-comes-next": {
+   "title": "Which line comes next",
+   "about": "This checks the steps, the solutions and what a completed square shows."
+  },
+  "square-with-a-missing-corner": {
+   "title": "A square with a missing corner",
+   "materials": "Paper, a ruler, scissors, a pencil.",
+   "setup": "Cut a square 10 cm by 10 cm. Call its side x, since nobody knows the number yet, and write x² on it. Cut a strip 10 cm long and {b} cm wide, and write {b}x on it.",
+   "say": "Cut the strip lengthwise into two equal strips. How wide is each? Check: {h}.\nLay one along the right side of the square and one along the bottom. A corner is missing.\nCut a piece that fits the corner. How large is it? Check: {c}. Write the side of the large square with x.\nNow solve {e}. Add the corner on both sides, and check the right side: {q}.\nTake both roots. Check: {s}.\nWhy can the picture show only one of the two solutions?",
+   "watch": [
+    {
+     "see": "If the whole strip lies on one side:",
+     "means": "That makes a rectangle, not a square.",
+     "next": "Halve the strip first."
+    },
+    {
+     "see": "If your corner is a number like {h}:",
+     "means": "That is its side, and its area is the side times itself.",
+     "next": "Count the square centimeters."
+    },
+    {
+     "see": "If you found one solution:",
+     "means": "The other one is negative, and no side of paper is negative.",
+     "next": "Put both into the equation."
+    }
+   ],
+   "safety": "Cut away from your fingers. Put the scissors where small children cannot reach them."
+  }
+ },
+ "lines": {
+  "csq.i1": "What is the next line? Tap one. Then tap the check mark.",
+  "csq.i1.why": "Half of 6 is 3. Add 9 on both sides.",
+  "csq.i2": "What is the next line? Tap one. Then tap the check mark.",
+  "csq.i2.why": "Half of −10 is −5. Add 25: −9 + 25 = 16.",
+  "csq.i3": "What do you add on both sides? Tap one. Then tap the check mark.",
+  "csq.i3.why": "Half of 3 is 3/2, and its square is 9/4.",
+  "csq.i4": "What do you add on both sides? Tap one. Then tap the check mark.",
+  "csq.i4.why": "The number in front of x is −1. Half of it is −1/2.",
+  "csq.i5": "What do you do first? Tap one. Then tap the check mark.",
+  "csq.i5.why": "Then it says x² + 6x = 7, and half of 6 squared is 9.",
+  "csq.i6": "What is the next line? Tap one. Then tap the check mark.",
+  "csq.i6.why": "Every term is divided by 3.",
+  "csq.i7": "What do you do first? Tap one. Then tap the check mark.",
+  "csq.i7.why": "x² + 8x = 5. Now there is room for the missing corner.",
+  "csq.i8": "What are the solutions? Tap one. Then tap the check mark.",
+  "csq.i8.why": "x − 4 is √7 or −√7. 7 is no square number, so the root stays.",
+  "csq.i9": "What are the solutions? Tap one. Then tap the check mark.",
+  "csq.i9.why": "Only 0 has the square 0.",
+  "csq.i10": "What are the solutions? Tap one. Then tap the check mark.",
+  "csq.i10.why": "x − 1 has a negative square, so it is 3i or −3i. No real number fits.",
+  "csq.i11": "What are the solutions? Tap one. Then tap the check mark.",
+  "csq.i11.why": "x + 5 is √5 or −√5. Take 5 away.",
+  "csq.i12": "What are the solutions? Tap one. Then tap the check mark.",
+  "csq.i12.why": "Dividing by x would lose the 0. With the square: (x − 6)² = 36.",
+  "csq.i13": "How large is the corner that is missing? Tap one. Then tap the check mark.",
+  "csq.i13.why": "The corner is 5 by 5. With it the whole is (x + 5)².",
+  "csq.i14": "How wide is each piece? Tap one. Then tap the check mark.",
+  "csq.i14.why": "That is why you halve: one piece goes on each side.",
+  "csq.i15": "How can you write it? Tap one. Then tap the check mark.",
+  "csq.i15.why": "7 + 7 = 14 and 7 · 7 = 49.",
+  "csq.i16": "What are the solutions? Tap one. Then tap the check mark.",
+  "csq.i16.why": "(x + 5)² = 9, so x + 5 is 3 or −3.",
+  "csq.i17": "What do you add? Tap one. Then tap the check mark.",
+  "csq.i17.why": "First halve, then square.",
+  "csq.i18": "What does the second line tell you? Tap one. Then tap the check mark.",
+  "csq.i18.why": "No real square is −5.",
+  "csq.i19": "When is there just one solution? Tap one. Then tap the check mark.",
+  "csq.i19.why": "With q above 0 there are two roots, with q = 0 only one.",
+  "csq.i20": "What is it with a completed square? Tap one. Then tap the check mark.",
+  "csq.i20.why": "Add 9 and take 9 away again: 11 − 9 = 2.",
+  "csq.i21": "What is the least value of y? Tap one. Then tap the check mark.",
+  "csq.i21.why": "The square is never below 0, and it is 0 at x = 3.",
+  "csq.i22": "How wide is it? Tap one. Then tap the check mark.",
+  "csq.i22.why": "(x + 3)² = 49 gives 4 or −10. A width is above 0.",
+  "csq.i23": "What went wrong? Tap one. Then tap the check mark.",
+  "csq.i23.why": "The 9 goes on both sides: (x + 3)² = 16.",
+  "csq.i24": "What is missing? Tap one. Then tap the check mark.",
+  "csq.i24.why": "x + 1 = −5 gives −6, and (−5)² is 25.",
+  "csq.i25": "What went wrong? Tap one. Then tap the check mark.",
+  "csq.i25.why": "(2x + 4)² is 4x² + 16x + 16. Divide by 2 first: x² + 4x = 5.",
+  "csq.i26": "What went wrong? Tap one. Then tap the check mark.",
+  "csq.i26.why": "The solutions are 5 and −1.",
+  "csq.i27": "Which equation has no whole-number solutions? Tap one. Then tap the check mark.",
+  "csq.i27.why": "(x + 1)² = 2 gives −1 + √2 and −1 − √2. The other two have the whole-number solutions 1, −3 and 2, −4.",
+  "csq.i28": "What is its value? Tap one. Then tap the check mark.",
+  "csq.i28.why": "The sign √ means one value, 0 or above. The equation x² = 16 has two solutions, √16 and −√16.",
+  "csq.i29": "Choose the reason. Tap one. Then tap the check mark.",
+  "csq.i29.why": "In x² + 6x the letter stands twice. In (x + 3)² it stands once, and you can undo step by step.",
+  "csq.i30": "What is the next line? Tap one. Then tap the check mark.",
+  "csq.i30.why": "Half of 2 is 1, and 1 is added on both sides."
+ }
+}

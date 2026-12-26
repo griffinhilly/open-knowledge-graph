@@ -1,0 +1,594 @@
+{
+ "topic": "factoring-completely",
+ "learner": "self",
+ "understand": {
+  "order": "first the common factor, then a pattern, then look at each factor again",
+  "by terms": "two terms: difference of squares? three terms: product and sum? four terms: in pairs?",
+  "end": "finished when no factor can be split further with whole numbers",
+  "keep": "the common factor stays in front to the end",
+  "prime": "x² + 4 and x² + 5x + 3 cannot be split with whole numbers",
+  "check": "multiply all factors, or put in a number such as 10"
+ },
+ "can": {
+  "down": {
+   "claim": "produce",
+   "does": "takes out what is common and goes on to the end"
+  },
+  "pattern": {
+   "claim": "produce",
+   "does": "tells squares, trinomials and perfect squares apart"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "chooses the first step, sees which factor can still be split, finds lost factors and slips"
+  },
+  "tree": {
+   "claim": "explain",
+   "does": "draws a factor tree for a polynomial and tests its lowest row with x = 10"
+  }
+ },
+ "errors": {
+  "stops-too-early-with-factors": {
+   "looks": "stops although a factor can be split again",
+   "suggests": "finished means that no factor can be split",
+   "next": "look at each factor once more"
+  },
+  "loses-a-factor-on-the-way": {
+   "looks": "loses the factor that was taken out first",
+   "suggests": "it belongs to the product to the end",
+   "next": "multiply everything out"
+  },
+  "chooses-a-pattern-that-does-not-fit": {
+   "looks": "chooses a pattern that does not fit",
+   "suggests": "count the terms and look at the signs",
+   "next": "multiply your answer out"
+  },
+  "splits-what-cannot-be-split": {
+   "looks": "splits something that has no such factors",
+   "suggests": "a sum of two squares stays as it is",
+   "next": "multiply your answer out"
+  },
+  "thinks-more-factors-are-better": {
+   "looks": "goes on although nothing can be split",
+   "suggests": "x + 2 has no smaller factors with x",
+   "next": "ask of each factor: is there a pattern?"
+  },
+  "takes-out-a-factor-that-is-not-shared": {
+   "looks": "takes out something that not every term has",
+   "suggests": "a common factor divides each term",
+   "next": "divide every term by it"
+  },
+  "sees-parentheses-and-is-content": {
+   "looks": "takes parentheses for a sign of a product",
+   "suggests": "the last step to be done is a plus",
+   "next": "which step comes last when x is 2?"
+  },
+  "forgets-to-take-the-root": {
+   "looks": "keeps the square instead of its root",
+   "suggests": "9 is 3 · 3, so 3 belongs in the parentheses",
+   "next": "which number times itself gives it?"
+  },
+  "puts-the-factor-into-the-square": {
+   "looks": "puts the common factor into the square",
+   "suggests": "then it is squared too",
+   "next": "multiply out: 4x² at the front"
+  },
+  "thinks-a-test-shows-nothing": {
+   "looks": "does not trust the test",
+   "suggests": "a wrong sign changes the value at 10",
+   "next": "test your answer with a wrong sign"
+  },
+  "thinks-only-one-way-is-right": {
+   "looks": "takes the other way for a mistake",
+   "suggests": "both products are equal, one is not finished",
+   "next": "multiply both out"
+  },
+  "counts-the-shared-factor-twice": {
+   "looks": "counts the shared factor twice",
+   "suggests": "ab + cb is (a + c)b, with one b",
+   "next": "try it with numbers: 5 · 7 − 3 · 7"
+  },
+  "reads-the-number-in-front-as-a-zero": {
+   "looks": "takes the number in front for a zero",
+   "suggests": "10 is a factor that is never 0",
+   "next": "put x = 10 in"
+  },
+  "halves-instead-of-the-root": {
+   "looks": "halves instead of taking the root",
+   "suggests": "3.5 · 3.5 is 12.25",
+   "next": "which number times itself gives 7?"
+  },
+  "gives-both-the-same-sign": {
+   "looks": "gives both parentheses the same sign",
+   "suggests": "then a middle term is left",
+   "next": "multiply out"
+  },
+  "takes-a-pair-with-the-wrong-sum": {
+   "looks": "takes a pair with the wrong sum",
+   "suggests": "product and sum must both fit",
+   "next": "add the two numbers"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "all-the-way-down",
+   "can": "down",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "factor",
+   "items": 8,
+   "params": {
+    "forms": [
+     "complete"
+    ]
+   },
+   "typing": "type all factors side by side, such as 3(x + 2)(x − 2); the order of the parentheses does not matter"
+  },
+  {
+   "id": "which-pattern-is-it",
+   "can": "pattern",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "factor",
+   "items": 8,
+   "params": {
+    "forms": [
+     "squares",
+     "trinomial",
+     "perfect"
+    ]
+   },
+   "typing": "type the factors side by side, such as (x + 3)(x − 5)"
+  },
+  {
+   "id": "is-it-finished",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "fully",
+    "items": [
+     {
+      "id": "i1",
+      "show": "3x³ − 12x",
+      "a": "take out 3x",
+      "no": {
+       "use the difference of squares": "chooses-a-pattern-that-does-not-fit",
+       "take out 3 only, then stop": "stops-too-early-with-factors"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "3x(x² − 4)",
+      "a": "no, x² − 4 splits again",
+      "no": {
+       "yes, the common factor is out": "stops-too-early-with-factors",
+       "no, 3x splits again": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "2x² + 10x + 12",
+      "a": "2(x + 2)(x + 3)",
+      "no": {
+       "(x + 2)(x + 3)": "loses-a-factor-on-the-way",
+       "2(x + 1)(x + 6)": "takes-a-pair-with-the-wrong-sum"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "5(x² + 9)",
+      "a": "yes, it stays",
+      "no": {
+       "no, it is 5(x + 3)(x + 3)": "splits-what-cannot-be-split",
+       "no, it is 5(x + 3)(x − 3)": "splits-what-cannot-be-split"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "x³ + 3x² + 2x + 6",
+      "a": "factor in pairs",
+      "no": {
+       "the difference of squares": "chooses-a-pattern-that-does-not-fit",
+       "product 6 and sum 2": "chooses-a-pattern-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "x⁴ − 1",
+      "a": "3",
+      "no": {
+       "2": "stops-too-early-with-factors",
+       "4": "splits-what-cannot-be-split"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Two terms, a minus, both are squares",
+      "a": "(a + b)(a − b)",
+      "no": {
+       "(a − b)²": "chooses-a-pattern-that-does-not-fit",
+       "(a + b)²": "chooses-a-pattern-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "x³ − 5x² + 6x",
+      "a": "x, x − 2, x − 3",
+      "no": {
+       "x, x + 2, x + 3": "takes-the-wrong-sign",
+       "x, x − 1, x − 6": "takes-a-pair-with-the-wrong-sum"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "4x² − 36",
+      "a": "take 2 out of both factors",
+      "no": {
+       "nothing, for it is a finished product": "stops-too-early-with-factors",
+       "take 2 out of one factor": "stops-too-early-with-factors"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "x² + 3x + 5",
+      "a": "It stays as it is.",
+      "no": {
+       "It is (x + 1)(x + 5).": "splits-what-cannot-be-split",
+       "It is x(x + 3) + 5.": "chooses-a-pattern-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "x(x + 3) + 5",
+      "a": "no, it is a sum",
+      "no": {
+       "yes, there are parentheses": "sees-parentheses-and-is-content",
+       "yes, x is taken out": "sees-parentheses-and-is-content"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "−2x² + 8",
+      "a": "−2(x + 2)(x − 2)",
+      "no": {
+       "−2(x² + 4)": "takes-the-wrong-sign",
+       "2(x + 2)(x − 2)": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "2x² + 12x + 18",
+      "a": "2(x + 3)²",
+      "no": {
+       "(2x + 3)²": "puts-the-factor-into-the-square",
+       "2(x + 9)(x + 1)": "takes-a-pair-with-the-wrong-sum"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Test with x = 10: 3x² − 27 is 273.",
+      "a": "3 · 13 · 7",
+      "no": {
+       "13 · 7": "loses-a-factor-on-the-way",
+       "3 · 7 · 7": "gives-both-the-same-sign"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "For 3x² − 27 Kai writes 3(x² − 9). At x = 10 both give 273.",
+      "a": "It is not finished.",
+      "no": {
+       "It has a wrong sign.": "thinks-a-test-shows-nothing",
+       "Nothing is wrong with it.": "stops-too-early-with-factors"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "6x² + 15x − 9",
+      "a": "take out 3",
+      "no": {
+       "take out 6": "takes-out-a-factor-that-is-not-shared",
+       "take out 3x": "takes-out-a-factor-that-is-not-shared"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "x³ − 4x² − 9x + 36",
+      "a": "(x − 4)(x + 3)(x − 3)",
+      "no": {
+       "(x − 4)(x + 9)(x − 9)": "forgets-to-take-the-root",
+       "(x − 4)(x − 3)²": "gives-both-the-same-sign"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A box has the volume x³ + 7x² + 10x.",
+      "a": "x, x + 2 and x + 5",
+      "no": {
+       "x, x + 1 and x + 10": "takes-a-pair-with-the-wrong-sum",
+       "x, 7x and 10x": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Line 1: 5x³ − 20x\nLine 2: 5x(x² − 4)\nLine 3: 5x(x − 2)(x − 2)",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Line 1: 3x² − 3x − 18\nLine 2: 3(x² − x − 6)\nLine 3: (x − 3)(x + 2)",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1: 4x³ + 8x² + 4x\nLine 2: 4x(x² + 2x)\nLine 3: 4x · x(x + 2)",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: x⁴ − 16\nLine 2: (x² + 4)(x² − 4)\nLine 3: (x² + 4)(x + 2)(x − 2)",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "24 = 2 · 12 and 24 = 2 · 2 · 2 · 3",
+      "a": "the second one",
+      "no": {
+       "the first, it is a product": "stops-too-early-with-factors",
+       "neither, 24 is a number": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "x² − 7",
+      "a": "no, 7 is not a square",
+      "no": {
+       "yes, (x + 7)(x − 1)": "chooses-a-pattern-that-does-not-fit",
+       "yes, (x + 3.5)(x − 3.5)": "halves-instead-of-the-root"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Ana takes out 2 first, Raj splits first: (2x + 2)(x + 5).",
+      "a": "Raj still has a 2 to take out.",
+      "no": {
+       "Raj has made a mistake.": "thinks-only-one-way-is-right",
+       "Ana has made a mistake.": "thinks-only-one-way-is-right"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "x²y − 9y",
+      "a": "y(x + 3)(x − 3)",
+      "no": {
+       "(x + 3)(x − 3)": "loses-a-factor-on-the-way",
+       "(xy + 3)(x − 3)": "chooses-a-pattern-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "x + 2",
+      "a": "no, there is nothing in common",
+      "no": {
+       "yes, into x and 2": "thinks-more-factors-are-better",
+       "yes, into 2(x + 1)": "takes-out-a-factor-that-is-not-shared"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "7x² + 14x",
+      "a": "7x(x + 2)",
+      "no": {
+       "x(x + 2)": "loses-a-factor-on-the-way",
+       "7x(x + 14)": "divides-one-part-only"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "x(x + 4) − 3(x + 4)",
+      "a": "(x − 3)(x + 4)",
+      "no": {
+       "(x − 3)(x + 4)²": "counts-the-shared-factor-twice",
+       "−3x(x + 4)": "multiplies-instead"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "10x² − 40 and 10(x + 2)(x − 2)",
+      "a": "for 2 and −2",
+      "no": {
+       "for 10, 2 and −2": "reads-the-number-in-front-as-a-zero",
+       "only for 2": "finds-one-answer-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-tree-down-to-the-end",
+   "can": "tree",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "2x³ − 18x",
+      "c": "2x",
+      "n": "two terms, x² − 9, difference of squares",
+      "r": "2x(x + 3)(x − 3)",
+      "v": "1,820",
+      "w": "20 · 13 · 7"
+     },
+     {
+      "p": "3x³ + 15x² + 18x",
+      "c": "3x",
+      "n": "three terms, x² + 5x + 6, product 6 and sum 5",
+      "r": "3x(x + 2)(x + 3)",
+      "v": "4,680",
+      "w": "30 · 12 · 13"
+     },
+     {
+      "p": "5x² − 10x − 40",
+      "c": "5",
+      "n": "three terms, x² − 2x − 8, product −8 and sum −2",
+      "r": "5(x − 4)(x + 2)",
+      "v": "360",
+      "w": "5 · 6 · 12"
+     },
+     {
+      "p": "4x⁴ − 64",
+      "c": "4",
+      "n": "two terms, x⁴ − 16, difference of squares, twice",
+      "r": "4(x² + 4)(x + 2)(x − 2)",
+      "v": "39,936",
+      "w": "4 · 104 · 12 · 8"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "today: {p}",
+   "ask": "draw a tree as for a number: first 24, down to 2, 2, 2, 3; then {p} | first branch: what do all terms share? ({c}) | next branch: how many terms are left, and which pattern fits? ({n}) | ask of each leaf: can it be split? write “end” under it if not | write the product of all leaves: {r} | test at x = 10: {p} is {v}; multiply your leaves with x = 10: {w} | stop one row earlier and test again: the number is the same! what does the test show, and what does it not show? | make a tree backwards: choose three leaves of your own and multiply them",
+   "watch": [
+    {
+     "see": "the first leaf is missing in the product",
+     "means": "every leaf belongs to it",
+     "next": "mark all the leaves before you write"
+    },
+    {
+     "see": "a leaf such as x² + 4 was split",
+     "means": "multiply your parts: a middle term or a minus appears",
+     "next": "write “end” under it"
+    },
+    {
+     "see": "the test gives another number",
+     "means": "a sign or a pair is wrong",
+     "next": "test row by row from the top"
+    },
+    {
+     "see": "the tree looks different from a friend’s",
+     "means": "the order may differ, the lowest row may not",
+     "next": "compare only the leaves"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "four terms and x⁴, fresh each time": "no generator form; the statement game has five",
+  "why the end result is always the same": "a later course"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/7-5-general-strategy-for-factoring-polynomials"
+ ],
+ "lines": {
+  "fully.i1": "What is the first step? Tap one. Then tap the check mark.",
+  "fully.i1.why": "3x(x² − 4). Now the pattern shows.",
+  "fully.i2": "Is it finished? Tap one. Then tap the check mark.",
+  "fully.i2.why": "3x(x + 2)(x − 2).",
+  "fully.i3": "What is it, fully factored? Tap one. Then tap the check mark.",
+  "fully.i3.why": "2(x² + 5x + 6). The 2 stays in front.",
+  "fully.i4": "Is it finished? Tap one. Then tap the check mark.",
+  "fully.i4.why": "Neither product gives x² + 9.",
+  "fully.i5": "Four terms and nothing in common. What do you try? Tap one. Then tap the check mark.",
+  "fully.i5.why": "x²(x + 3) + 2(x + 3) = (x² + 2)(x + 3).",
+  "fully.i6": "How many factors does it have in the end? Tap one. Then tap the check mark.",
+  "fully.i6.why": "(x² + 1)(x + 1)(x − 1).",
+  "fully.i7": "Which pattern fits? Tap one. Then tap the check mark.",
+  "fully.i7.why": "Multiplied out, (a + b)² and (a − b)² have three terms.",
+  "fully.i8": "Which three factors are left at the end? Tap one. Then tap the check mark.",
+  "fully.i8.why": "First x, then product 6 and sum −5.",
+  "fully.i9": "Tom writes (2x + 6)(2x − 6). What is still to do? Tap one. Then tap the check mark.",
+  "fully.i9.why": "2(x + 3) · 2(x − 3) = 4(x + 3)(x − 3). The product is right already.",
+  "fully.i10": "What does “fully factored” mean here? Tap one. Then tap the check mark.",
+  "fully.i10.why": "1 and 5 is the only pair for 5, and its sum is 6. x(x + 3) + 5 is a sum, not a product.",
+  "fully.i11": "Is it factored? Tap one. Then tap the check mark.",
+  "fully.i11.why": "A factored form is a product as a whole.",
+  "fully.i12": "What is it, fully factored? Tap one. Then tap the check mark.",
+  "fully.i12.why": "−2(x² − 4). Test x = 0: −2 · 2 · (−2) = 8.",
+  "fully.i13": "What is it, fully factored? Tap one. Then tap the check mark.",
+  "fully.i13.why": "Taking 2 out gives 2(x² + 6x + 9). The 2 does not belong inside the square.",
+  "fully.i14": "Which answer passes the test? Tap one. Then tap the check mark.",
+  "fully.i14.why": "3(x + 3)(x − 3) at 10: 3 · 13 · 7 = 273.",
+  "fully.i15": "What is still wrong with Kai's answer? Tap one. Then tap the check mark.",
+  "fully.i15.why": "The test shows the value, not the end. The part x² − 9 splits: 3(x + 3)(x − 3).",
+  "fully.i16": "What is the first step? Tap one. Then tap the check mark.",
+  "fully.i16.why": "3(2x² + 5x − 3) = 3(2x − 1)(x + 3).",
+  "fully.i17": "In pairs: x²(x − 4) − 9(x − 4). How does it end? Tap one. Then tap the check mark.",
+  "fully.i17.why": "x² − 9 is a difference of squares.",
+  "fully.i18": "Which sides are possible? Tap one. Then tap the check mark.",
+  "fully.i18.why": "x(x² + 7x + 10).",
+  "fully.i19": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "fully.i19.why": "x² − 4 = (x + 2)(x − 2).",
+  "fully.i20": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "fully.i20.why": "The 3 has been lost: 3(x − 3)(x + 2).",
+  "fully.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "fully.i21.why": "Here 4x divided by 4x is 1, so 4x(x² + 2x + 1) = 4x(x + 1)².",
+  "fully.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "fully.i22.why": "x² + 4 stays. Test x = 3: 65 = 13 · 5 · 1.",
+  "fully.i23": "Which one is like “factored completely”? Tap one. Then tap the check mark.",
+  "fully.i23.why": "12 can be split again, 2 and 3 cannot.",
+  "fully.i24": "Can it be split with whole numbers? Tap one. Then tap the check mark.",
+  "fully.i24.why": "With the root of 7 it works, but that is not a whole number.",
+  "fully.i25": "Both had 2x² + 12x + 10. How do they meet? Tap one. Then tap the check mark.",
+  "fully.i25.why": "2(x + 1)(x + 5) in the end, both times.",
+  "fully.i26": "Split it to the end. Tap one. Then tap the check mark.",
+  "fully.i26.why": "y is common, then the difference of squares.",
+  "fully.i27": "Can this factor be split further? Tap one. Then tap the check mark.",
+  "fully.i27.why": "x and 2 are added here, not multiplied.",
+  "fully.i28": "What is it as a product? Tap one. Then tap the check mark.",
+  "fully.i28.why": "Two steps: 7 and x. After that nothing splits.",
+  "fully.i29": "What is it as a product? Tap one. Then tap the check mark.",
+  "fully.i29.why": "x + 4 is common to both parts.",
+  "fully.i30": "For which x is it 0? Tap one. Then tap the check mark.",
+  "fully.i30.why": "The factor 10 is never 0. That is one use of factoring."
+ }
+}

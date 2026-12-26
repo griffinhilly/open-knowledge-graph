@@ -1,0 +1,577 @@
+{
+ "topic": "solving-inequalities",
+ "learner": "self",
+ "understand": {
+  "like": "the steps are those for equations: multiply out, gather, undo",
+  "turn": "the sign turns only when both sides are multiplied or divided by a negative number",
+  "side": "gather x so that the number in front is positive, and nothing has to turn",
+  "border": "the number that makes both sides equal is the border of the solutions",
+  "test": "test the border and one number from each side in the first line",
+  "special": "x may drop out: a true line means every number, a false line means none"
+ },
+ "can": {
+  "line": {
+   "claim": "produce",
+   "does": "solves inequalities with two steps and picks the number line"
+  },
+  "both": {
+   "claim": "produce",
+   "does": "solves inequalities with x on both sides"
+  },
+  "spot": {
+   "claim": "transfer",
+   "does": "finds the line that does not follow"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "writes limits from stories, decides about the border and whole numbers, finds slips"
+  },
+  "limit": {
+   "claim": "explain",
+   "does": "solves one limit in two ways, once with and once without turning the sign, and says why both agree"
+  }
+ },
+ "errors": {
+  "turns-the-statement-around": {
+   "looks": "changes the meaning when the sides change places",
+   "suggests": "6 ≥ x and x ≤ 6 say the same",
+   "next": "to which side does the sign open?"
+  },
+  "thinks-of-one-number": {
+   "looks": "gives one number as the answer",
+   "suggests": "an inequality usually has a whole stretch of solutions",
+   "next": "test the number next to it"
+  },
+  "rounds-over-the-limit": {
+   "looks": "rounds to a number that breaks the limit",
+   "suggests": "the limit decides, not the nearest whole number",
+   "next": "put your number in and look"
+  },
+  "reads-the-limit-the-wrong-way": {
+   "looks": "turns “at most” and “at least” around",
+   "suggests": "at most 60 means 60 or less",
+   "next": "name one number that is allowed"
+  },
+  "mixes-up-none-and-all": {
+   "looks": "mixes up no solution and every number",
+   "suggests": "a true line means all, a false line means none",
+   "next": "read the last line aloud"
+  },
+  "thinks-x-must-stay": {
+   "looks": "expects an x in the answer",
+   "suggests": "the x-terms were equal on both sides and are gone",
+   "next": "ask whether the line that is left is true"
+  },
+  "forgets-a-part-of-the-story": {
+   "looks": "leaves one fact of the story out",
+   "suggests": "the limit is 200 liters, not 0",
+   "next": "underline every number in the story"
+  },
+  "claims-too-much": {
+   "looks": "says always, or never, where it is only sometimes",
+   "suggests": "some examples fit, others do not",
+   "next": "look for one case that breaks it"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "two-steps-and-a-line",
+   "can": "line",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "inequality",
+   "items": 8,
+   "params": {
+    "forms": [
+     "two",
+     "flip"
+    ],
+    "as": "graph"
+   }
+  },
+  {
+   "id": "x-on-both-sides",
+   "can": "both",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "inequality",
+   "items": 8,
+   "params": {
+    "forms": [
+     "both"
+    ],
+    "as": "symbols"
+   }
+  },
+  {
+   "id": "where-does-it-break",
+   "can": "spot",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "wrongLine",
+   "items": 8,
+   "params": {
+    "forms": [
+     "inequality"
+    ]
+   }
+  },
+  {
+   "id": "limits-and-borders",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "ineqm",
+    "items": [
+     {
+      "id": "i1",
+      "show": "−3x + 7 > 1",
+      "a": "x < 2",
+      "no": {
+       "x > 2": "forgets-to-turn-the-sign",
+       "x < −2": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "4x − 5 ≤ 11",
+      "a": "x ≤ 4",
+      "no": {
+       "x ≤ 1.5": "does-the-same-instead-of-the-opposite",
+       "x ≥ 4": "turns-the-sign-without-reason"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "2(x + 3) < 16",
+      "a": "x < 5",
+      "no": {
+       "x < 6.5": "multiplies-one-part-only",
+       "x < 8": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "5x + 2 ≥ 3x + 10",
+      "a": "x ≥ 4",
+      "no": {
+       "x ≥ 6": "does-the-same-instead-of-the-opposite",
+       "x ≤ 4": "turns-the-sign-without-reason"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "2x + 9 < 5x",
+      "a": "x > 3",
+      "no": {
+       "x < 3": "turns-the-statement-around",
+       "x > −3": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "10 − x ≥ 4",
+      "a": "x ≤ 6",
+      "no": {
+       "x ≥ 6": "forgets-to-turn-the-sign",
+       "x ≤ −6": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "−3x > 12 in one step",
+      "a": "dividing both sides by −3",
+      "no": {
+       "adding 3 to both sides": "turns-the-sign-without-reason",
+       "dividing both sides by 3": "turns-the-sign-without-reason"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "−3x > 12\nTal adds 3x and takes 12 away: −12 > 3x",
+      "a": "−4 > x, and it is right",
+      "no": {
+       "x > −4, and it is right": "turns-the-statement-around",
+       "It is wrong without a turn.": "turns-the-sign-without-reason"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "−2x + 6 > 0",
+      "a": "2.9",
+      "no": {
+       "3": "counts-a-point-on-the-border",
+       "3.1": "takes-the-wrong-side"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Solutions: x < 2",
+      "a": "Both sides are equal.",
+      "no": {
+       "The left side is larger.": "takes-the-wrong-side",
+       "Nothing can be said.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A hall costs 18 dollars and 4 dollars for each guest. You have 60 dollars.",
+      "a": "18 + 4n ≤ 60",
+      "no": {
+       "18 + 4n ≥ 60": "reads-the-limit-the-wrong-way",
+       "22n ≤ 60": "joins-unlike-terms"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "18 + 4n ≤ 60 leads to n ≤ 10.5. n is the number of guests.",
+      "a": "10",
+      "no": {
+       "11": "rounds-over-the-limit",
+       "10.5": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A van must carry at least 100 boxes. It takes 12 on each trip.",
+      "a": "9",
+      "no": {
+       "8": "rounds-over-the-limit",
+       "8.3": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Two scores are 82 and 75. The mean of three scores must be at least 80.",
+      "a": "s ≥ 83",
+      "no": {
+       "s ≥ 80": "may-be-guessing",
+       "s > 83": "mixes-up-open-and-closed-circle"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "3x + 1 < 3x + 5",
+      "a": "every number",
+      "no": {
+       "no number": "mixes-up-none-and-all",
+       "x < 4": "thinks-x-must-stay"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "2(x − 1) > 2x + 3",
+      "a": "There are none.",
+      "no": {
+       "all numbers": "mixes-up-none-and-all",
+       "x > 5": "thinks-x-must-stay"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "x ≥ −1",
+      "a": "filled circle at −1, arrow to the right",
+      "no": {
+       "open circle at −1, arrow to the right": "mixes-up-open-and-closed-circle",
+       "filled circle at −1, arrow to the left": "takes-the-wrong-side"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Line 1: −4(x − 2) ≤ 20\nLine 2: −4x + 8 ≤ 20\nLine 3: −4x ≤ 12\nLine 4: x ≤ −3",
+      "a": "in line 4",
+      "no": {
+       "in line 3": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Line 1: 6 − 2x > 10\nLine 2: −2x > 4\nLine 3: x < −2",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Line 1: 3x − 7 < 5\nLine 2: 3x < −2\nLine 3: x < −2/3",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1: x + 5 ≥ 2x − 1\nLine 2: 6 ≥ x\nLine 3: x ≥ 6",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Nora solved an inequality: x > 5. Then she tested 5 and 6 only.",
+      "a": "a number below 5",
+      "no": {
+       "a number far above 6": "may-be-guessing",
+       "the number 5.5": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "8 − 3x = 2 has the solution 2.",
+      "a": "Its border is at 2.",
+      "no": {
+       "Its only solution is 2.": "thinks-of-one-number",
+       "It is true for x < 2.": "forgets-to-turn-the-sign"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "x/(−2) + 1 ≥ 4",
+      "a": "x ≤ −6",
+      "no": {
+       "x ≥ −6": "forgets-to-turn-the-sign",
+       "x ≤ −10": "does-the-same-instead-of-the-opposite"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“Buy at least 3 tickets; you have 50 dollars, a ticket costs 9.”",
+      "a": "3, 4 or 5",
+      "no": {
+       "3, 4, 5 or 6": "rounds-over-the-limit",
+       "1, 2 or 3": "reads-the-limit-the-wrong-way"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "−x < 8 and x > −8",
+      "a": "yes, one is the other turned",
+      "no": {
+       "no, the signs are different": "forgets-to-turn-the-sign",
+       "only for positive numbers": "claims-too-much"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "ax > 6 and a is negative",
+      "a": "x < 6 / a",
+      "no": {
+       "x > 6 / a": "forgets-to-turn-the-sign",
+       "x < −6 / a": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A pool holds 500 liters now and loses 20 an hour. The pump stops below 200.",
+      "a": "for 15 hours at most",
+      "no": {
+       "for 25 hours at most": "forgets-a-part-of-the-story",
+       "for 15 hours at least": "reads-the-limit-the-wrong-way"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "−5 < 3",
+      "a": "10 > −6",
+      "no": {
+       "10 < −6": "forgets-to-turn-the-sign",
+       "−10 < −6": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "7 < 2x + 1",
+      "a": "x > 3",
+      "no": {
+       "x < 3": "turns-the-statement-around",
+       "x > 4": "does-the-same-instead-of-the-opposite"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-ways-to-the-same-limit",
+   "can": "limit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "you have 50 dollars; a game costs 14, each extra card pack 6",
+      "a": "14 + 6n ≤ 50",
+      "b": "6n ≤ 36",
+      "c": "50 − 14 − 6n ≥ 0",
+      "d": "−6n ≥ −36",
+      "e": "n ≤ 6",
+      "f": "6"
+     },
+     {
+      "s": "a USB stick has 40 GB free; one film takes 9 GB, each album 2 GB",
+      "a": "9 + 2n ≤ 40",
+      "b": "2n ≤ 31",
+      "c": "40 − 9 − 2n ≥ 0",
+      "d": "−2n ≥ −31",
+      "e": "n ≤ 15.5",
+      "f": "15"
+     },
+     {
+      "s": "a shelf is 100 cm wide; a lamp takes 22 cm, each book 4 cm",
+      "a": "22 + 4n ≤ 100",
+      "b": "4n ≤ 78",
+      "c": "100 − 22 − 4n ≥ 0",
+      "d": "−4n ≥ −78",
+      "e": "n ≤ 19.5",
+      "f": "19"
+     },
+     {
+      "s": "a show may last 60 minutes; the opening takes 12, each act 8",
+      "a": "12 + 8n ≤ 60",
+      "b": "8n ≤ 48",
+      "c": "60 − 12 − 8n ≥ 0",
+      "d": "−8n ≥ −48",
+      "e": "n ≤ 6",
+      "f": "6"
+     }
+    ]
+   },
+   "materials": "paper, a ruler, a pencil, two colors",
+   "setup": "a story with a limit: {s}",
+   "ask": "way one: write what is spent: {a}; solve it ({b}) | way two: write what is left: {c}; solve it with the letter kept on the left ({d}) | both should end in {e}; in which step of way two did the sign turn, and why? | the letter counts whole things: what is the largest number allowed? ({f}) | test that number and the next one in the story | draw {e} on a number line: all of it in one color, the numbers that make sense in the story in the other | a friend forgot to turn the sign; with which one number do you show it?",
+   "watch": [
+    {
+     "see": "way two ends with the sign the other way",
+     "means": "the sign was not turned when you divided by a negative number",
+     "next": "test 0 in both lines"
+    },
+    {
+     "see": "you took {f} and one more",
+     "means": "the limit is passed",
+     "next": "work out what that costs"
+    },
+    {
+     "see": "0, 1, 2 and so on are marked, but nothing in between",
+     "means": "that is right for the story; the inequality itself allows 2.5 too",
+     "next": "use the second color for it"
+    },
+    {
+     "see": "your first line has ≥ and way two ≤",
+     "means": "spent and left are two sides of one thing",
+     "next": "put in 1 and see whether both are true"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "one step only": "one-step-inequalities",
+  "fresh stories with a limit": "no generator form; the statement game has six and the card four",
+  "inequalities where x drops out": "the statement game has two"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+ ],
+ "lines": {
+  "ineqm.i1": "What are the solutions? Tap one. Then tap the check mark.",
+  "ineqm.i1.why": "Take 7 away: −3x > −6. Dividing by −3 turns the sign. Test 0: 7 > 1.",
+  "ineqm.i2": "Which numbers fit? Tap one. Then tap the check mark.",
+  "ineqm.i2.why": "Add 5 and divide by 4. The 4 is positive, so the sign stays.",
+  "ineqm.i3": "What are the solutions? Tap one. Then tap the check mark.",
+  "ineqm.i3.why": "Divide by 2: x + 3 < 8. Then take 3 away.",
+  "ineqm.i4": "Gather x on the left. What comes out? Tap one. Then tap the check mark.",
+  "ineqm.i4.why": "Take 3x and 2 away: 2x ≥ 8.",
+  "ineqm.i5": "What are the solutions? Tap one. Then tap the check mark.",
+  "ineqm.i5.why": "Take 2x away: 9 < 3x, so 3 < x. That says x is more than 3.",
+  "ineqm.i6": "You may take away x. How large may x be? Tap one. Then tap the check mark.",
+  "ineqm.i6.why": "Add x: 10 ≥ 4 + x, so 6 ≥ x. No turn is needed this way.",
+  "ineqm.i7": "Which step turns the sign? Tap one. Then tap the check mark.",
+  "ineqm.i7.why": "Only times or divided by a negative number turns it: x < −4.",
+  "ineqm.i8": "Tal turned nothing. What is the end? Tap one. Then tap the check mark.",
+  "ineqm.i8.why": "Tal divided by 3, a positive number. −4 > x means x < −4.",
+  "ineqm.i9": "Which of these is a solution? Tap one. Then tap the check mark.",
+  "ineqm.i9.why": "The solutions are x < 3. At 3 the left side is exactly 0.",
+  "ineqm.i10": "You test 2 in the first inequality. What must happen? Tap one. Then tap the check mark.",
+  "ineqm.i10.why": "2 is the border. There the sign < is just missed.",
+  "ineqm.i11": "Which line fits, with n guests? Tap one. Then tap the check mark.",
+  "ineqm.i11.why": "The price may be 60 or less. The 18 is paid once.",
+  "ineqm.i12": "How many guests can come at most? Tap one. Then tap the check mark.",
+  "ineqm.i12.why": "11 guests would cost 62 dollars. Half a guest does not exist.",
+  "ineqm.i13": "How many trips are needed? Tap one. Then tap the check mark.",
+  "ineqm.i13.why": "12n ≥ 100 gives n ≥ 8.33…. Eight trips bring only 96.",
+  "ineqm.i14": "What must the third score s be? Tap one. Then tap the check mark.",
+  "ineqm.i14.why": "157 + s ≥ 240. With 83 the mean is exactly 80, and that counts.",
+  "ineqm.i15": "Which numbers fit? Tap one. Then tap the check mark.",
+  "ineqm.i15.why": "Taking 3x away leaves 1 < 5. That is true for each x.",
+  "ineqm.i16": "What are the solutions? Tap one. Then tap the check mark.",
+  "ineqm.i16.why": "2x − 2 > 2x + 3 leaves −2 > 3. That is false.",
+  "ineqm.i17": "How does it look on a number line? Tap one. Then tap the check mark.",
+  "ineqm.i17.why": "−1 belongs to it, and so do all larger numbers.",
+  "ineqm.i18": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "ineqm.i18.why": "Dividing by −4 turns the sign: x ≥ −3. Test 0: 8 ≤ 20.",
+  "ineqm.i19": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "ineqm.i19.why": "Taking 6 away turns nothing, dividing by −2 does. Test −3: 12 > 10.",
+  "ineqm.i20": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "ineqm.i20.why": "−7 is undone by adding 7: 3x < 12, so x < 4.",
+  "ineqm.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "ineqm.i21.why": "6 ≥ x says that x is 6 or less. Swapping the sides turns the sign.",
+  "ineqm.i22": "What did she leave out? Tap one. Then tap the check mark.",
+  "ineqm.i22.why": "A number below 5 must fail. If it fits, the sign points the wrong way.",
+  "ineqm.i23": "What does that tell about 8 − 3x < 2? Tap one. Then tap the check mark.",
+  "ineqm.i23.why": "The equation gives the border. A test tells the side: 3 gives −1 < 2.",
+  "ineqm.i24": "Undo both steps. What comes out? Tap one. Then tap the check mark.",
+  "ineqm.i24.why": "Take 1 away, then times −2, and the sign turns. Test −8: 5 ≥ 4.",
+  "ineqm.i25": "Which numbers of tickets are possible? Tap one. Then tap the check mark.",
+  "ineqm.i25.why": "9n ≤ 50 allows up to 5 tickets, 45 dollars. Six cost 54.",
+  "ineqm.i26": "Do they have the same solutions? Tap one. Then tap the check mark.",
+  "ineqm.i26.why": "Multiply both sides by −1. The order turns around.",
+  "ineqm.i27": "What do you know about x? Tap one. Then tap the check mark.",
+  "ineqm.i27.why": "With a = −2: −2x > 6 gives x < −3, and 6 / (−2) is −3.",
+  "ineqm.i28": "Until when may it run? Tap one. Then tap the check mark.",
+  "ineqm.i28.why": "500 − 20t ≥ 200 gives −20t ≥ −300, so t ≤ 15.",
+  "ineqm.i29": "Both sides are multiplied by −2. What is true? Tap one. Then tap the check mark.",
+  "ineqm.i29.why": "On the number line, times a negative number swaps left and right.",
+  "ineqm.i30": "Which one says the same? Tap one. Then tap the check mark.",
+  "ineqm.i30.why": "6 < 2x, so 3 < x. Read it from x: x is more than 3."
+ }
+}

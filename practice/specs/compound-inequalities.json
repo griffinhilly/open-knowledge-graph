@@ -1,0 +1,548 @@
+{
+ "topic": "compound-inequalities",
+ "learner": "self",
+ "understand": {
+  "and": "“and”: both must be true; the solutions are where the two stretches overlap",
+  "or": "“or”: at least one must be true; the solutions are everything that lies in one stretch or the other",
+  "short": "−3 < x < 7 is short for x > −3 and x < 7",
+  "three parts": "do the same to all three parts; dividing by a negative number turns both signs",
+  "empty": "“and” may leave nothing: x > 7 and x < 3",
+  "everything": "“or” may take in every number: x < 10 or x > 2",
+  "daily or": "in mathematics “or” includes both"
+ },
+ "can": {
+  "between": {
+   "claim": "produce",
+   "does": "solves a chain of two signs and picks the number line"
+  },
+  "piece": {
+   "claim": "produce",
+   "does": "solves one side of a compound inequality with a turn where needed"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "decides between and and or in stories, finds empty and full solutions, finds slips"
+  },
+  "colors": {
+   "claim": "explain",
+   "does": "solves both parts apart, colors them on one line and reads “and” and “or” from the colors"
+  }
+ },
+ "errors": {
+  "forgets-one-part": {
+   "looks": "works on two of the three parts only",
+   "suggests": "all three parts stay in balance together",
+   "next": "write the same step under each part"
+  },
+  "thinks-there-is-always-one": {
+   "looks": "expects a solution where there is none",
+   "suggests": "no number can be in both stretches",
+   "next": "try to name one number that fits"
+  },
+  "mixes-up-none-and-all": {
+   "looks": "mixes up no number and every number",
+   "suggests": "“and” can leave nothing, “or” can take in all",
+   "next": "test 5 in both parts"
+  },
+  "writes-an-impossible-chain": {
+   "looks": "writes a chain that no number fits",
+   "suggests": "a chain says that the left end is less than the right end",
+   "next": "read only the two outer numbers"
+  },
+  "answers-the-opposite-side": {
+   "looks": "names the numbers that do not fit",
+   "suggests": "the question asks for the others",
+   "next": "test 20 degrees"
+  },
+  "reads-or-as-only-one": {
+   "looks": "reads “or” as “one of them, but not both”",
+   "suggests": "in mathematics “or” means at least one",
+   "next": "read it as “at least one of these is true”"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "between-two-numbers",
+   "can": "between",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "inequality",
+   "items": 8,
+   "params": {
+    "forms": [
+     "compound"
+    ]
+   }
+  },
+  {
+   "id": "one-piece-at-a-time",
+   "can": "piece",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "inequality",
+   "items": 8,
+   "params": {
+    "forms": [
+     "two",
+     "flip"
+    ],
+    "as": "symbols"
+   }
+  },
+  {
+   "id": "both-or-at-least-one",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "comp",
+    "items": [
+     {
+      "id": "i1",
+      "show": "x > −3 and x < 7",
+      "a": "−3 < x < 7",
+      "no": {
+       "7 < x < −3": "writes-an-impossible-chain",
+       "−3 > x > 7": "writes-an-impossible-chain"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "−3 < 2x + 1 < 7",
+      "a": "−2 < x < 3",
+      "no": {
+       "−2 < x < 6": "forgets-one-part",
+       "−1 < x < 4": "does-the-same-instead-of-the-opposite"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "x > 8 and x < 3",
+      "a": "There are none.",
+      "no": {
+       "3 < x < 8": "thinks-there-is-always-one",
+       "x < 3 or x > 8": "mixes-up-and-with-or"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "x < 10 or x > 2",
+      "a": "every number",
+      "no": {
+       "2 < x < 10": "mixes-up-and-with-or",
+       "no number": "mixes-up-none-and-all"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "x < −2 or x > 5",
+      "a": "6",
+      "no": {
+       "0": "mixes-up-and-with-or",
+       "5": "counts-a-point-on-the-border"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "x < 4 or x < 9",
+      "a": "x < 9",
+      "no": {
+       "x < 4": "mixes-up-and-with-or",
+       "4 < x < 9": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "x < 4 and x < 9",
+      "a": "x < 4",
+      "no": {
+       "x < 9": "mixes-up-and-with-or",
+       "4 < x < 9": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A machine is safe above −5 °C and below 40 °C.",
+      "a": "T > −5 and T < 40",
+      "no": {
+       "T < −5 or T > 40": "answers-the-opposite-side",
+       "T > −5 or T < 40": "mixes-up-and-with-or"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A fridge gives an alarm below 1 °C and above 7 °C.",
+      "a": "T < 1 or T > 7",
+      "no": {
+       "T < 1 and T > 7": "thinks-there-is-always-one",
+       "1 < T < 7": "answers-the-opposite-side"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "−4 ≤ x < 2",
+      "a": "only −4",
+      "no": {
+       "only 2": "mixes-up-open-and-closed-circle",
+       "−4 and 2": "mixes-up-open-and-closed-circle"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "−4 ≤ x < 2, whole numbers only",
+      "a": "6",
+      "no": {
+       "7": "counts-a-point-on-the-border",
+       "5": "counts-one-step-too-few"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "−2x > 6 or x − 1 > 4",
+      "a": "x < −3 or x > 5",
+      "no": {
+       "x > −3 or x > 5": "forgets-to-turn-the-sign",
+       "−3 < x < 5": "mixes-up-and-with-or"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "−6 < −3x < 9",
+      "a": "−3 < x < 2",
+      "no": {
+       "2 < x < −3": "writes-an-impossible-chain",
+       "−2 < x < 3": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "5 ≤ x + 3 ≤ 10",
+      "a": "2 ≤ x ≤ 7",
+      "no": {
+       "2 ≤ x ≤ 10": "forgets-one-part",
+       "8 ≤ x ≤ 13": "does-the-same-instead-of-the-opposite"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "x ≥ 3 and x ≤ 3",
+      "a": "only the number 3",
+      "no": {
+       "every number": "mixes-up-none-and-all",
+       "no number": "mixes-up-none-and-all"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "x > 3 or x < 3",
+      "a": "only the number 3",
+      "no": {
+       "none of them": "mixes-up-none-and-all",
+       "all below 3": "mixes-up-and-with-or"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A drawing shows one piece between two circles.",
+      "a": "the word “and”",
+      "no": {
+       "the word “or”": "mixes-up-and-with-or",
+       "both words fit": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“You pay less if you are under 6 or have a red card.”",
+      "a": "yes, for both may be true",
+      "no": {
+       "no, only one may be true": "reads-or-as-only-one",
+       "no, 5 is under 6": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "x > 1 and x < 6\nx > 1 or x < 6",
+      "a": "the one that says “or”",
+      "no": {
+       "the one that says “and”": "mixes-up-and-with-or",
+       "neither, both allow the same": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Line 1: −1 ≤ 3x + 5 < 11\nLine 2: −6 ≤ 3x < 11\nLine 3: −2 ≤ x < 11/3",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is no mistake": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1: 4 < 6 − x < 9\nLine 2: −2 < −x < 3\nLine 3: 2 < x < −3",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is no mistake": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: x + 2 < 1 or 2x ≥ 8\nLine 2: x < −1 or x ≥ 4",
+      "a": "there is no mistake",
+      "no": {
+       "in line 2, on the left": "finds-the-wrong-slip",
+       "in line 2, on the right": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: x < 2 or x > 6\nLine 2: 6 < x < 2",
+      "a": "in line 2",
+      "no": {
+       "there is no mistake": "doubts-nothing",
+       "in line 1": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A test needs 60 to 79 points for the grade C. The points are p.",
+      "a": "60 ≤ p ≤ 79",
+      "no": {
+       "60 < p < 79": "mixes-up-open-and-closed-circle",
+       "p ≥ 60 or p ≤ 79": "mixes-up-and-with-or"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Three tickets cost between 24 and 36 dollars, ends included. t is the price of one.",
+      "a": "8 ≤ t ≤ 12",
+      "no": {
+       "8 ≤ t ≤ 36": "forgets-one-part",
+       "21 ≤ t ≤ 33": "subtracts-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Two overlapping strips on the number line, one blue, one red",
+      "a": "wherever there is any color, also both",
+      "no": {
+       "only where both colors lie": "mixes-up-and-with-or",
+       "only where one color lies alone": "reads-or-as-only-one"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "x > 2 and x > 5 and x < 9",
+      "a": "5 < x < 9",
+      "no": {
+       "2 < x < 9": "mixes-up-and-with-or",
+       "2 < x < 5": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Not (2 ≤ x ≤ 6)",
+      "a": "x < 2 or x > 6",
+      "no": {
+       "x < 2 and x > 6": "thinks-there-is-always-one",
+       "x ≤ 2 or x ≥ 6": "mixes-up-open-and-closed-circle"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "−1 < x < 4 and also x ≥ 2",
+      "a": "2 ≤ x < 4",
+      "no": {
+       "−1 < x < 4": "forgets-one-part",
+       "−1 < x ≤ 2": "takes-the-wrong-side"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "k < x < 5",
+      "a": "for k = 5",
+      "no": {
+       "for k = 0": "does-not-test-the-claim",
+       "for k = −5": "takes-the-wrong-sign"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-colors-on-one-line",
+   "can": "colors",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "2x + 1 > −5",
+      "q": "x − 3 ≤ 1",
+      "s": "x > −3 and x ≤ 4",
+      "a": "−3 < x ≤ 4",
+      "o": "every number",
+      "t": "5"
+     },
+     {
+      "p": "−2x > 4",
+      "q": "x + 1 ≥ 4",
+      "s": "x < −2 and x ≥ 3",
+      "a": "no number",
+      "o": "x < −2 or x ≥ 3",
+      "t": "0"
+     },
+     {
+      "p": "3x ≤ 15",
+      "q": "−x ≤ 2",
+      "s": "x ≤ 5 and x ≥ −2",
+      "a": "−2 ≤ x ≤ 5",
+      "o": "every number",
+      "t": "−4"
+     },
+     {
+      "p": "x/2 < −1",
+      "q": "4 − x < 0",
+      "s": "x < −2 and x > 4",
+      "a": "no number",
+      "o": "x < −2 or x > 4",
+      "t": "4"
+     }
+    ]
+   },
+   "materials": "paper, a ruler, two colored pencils",
+   "setup": "the two parts are {p} and {q}",
+   "ask": "solve each part by itself ({s}) | draw one number line from −8 to 8; color the first solution above the line, the second one below it, with the right circles | where do you see both colors? that is “and”: {a} | where do you see at least one color? that is “or”: {o} | test the number {t} in both parts of the task: does it fit your drawing? | turn both signs around and solve again: now what are “and” and “or”? | write two sentences for a friend: which word can only make the stretch smaller, and which only larger?",
+   "watch": [
+    {
+     "see": "the overlap is empty",
+     "means": "that can be right: then “and” has no solution",
+     "next": "look for one number that has both colors"
+    },
+    {
+     "see": "for “or” you left out the overlap",
+     "means": "“or” includes both",
+     "next": "draw a pencil line wherever there is at least one color"
+    },
+    {
+     "see": "a circle is filled for < or >",
+     "means": "then the end would be a solution",
+     "next": "put the end into its part"
+    },
+    {
+     "see": "after turning the signs, “and” and “or” give other shapes",
+     "means": "that is right: a piece and a gap change places",
+     "next": "test 0 and the two ends"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "fresh tasks with “or” or with a factor in front of x in the chain": "the generator has x + a in the middle only; the statement game and the card have the others",
+  "interval notation": "named once in the Explainer facts, not tested"
+ },
+ "sources": [
+  "https://openstax.org/books/intermediate-algebra-2e/pages/2-6-solve-compound-inequalities"
+ ],
+ "lines": {
+  "comp.i1": "How is it written in short? Tap one. Then tap the check mark.",
+  "comp.i1.why": "x lies between −3 and 7, the smaller number on the left.",
+  "comp.i2": "Solve it in two steps. What comes out? Tap one. Then tap the check mark.",
+  "comp.i2.why": "Take 1 from all three parts, then halve all three.",
+  "comp.i3": "What are the solutions? Tap one. Then tap the check mark.",
+  "comp.i3.why": "No number is above 8 and below 3 at the same time.",
+  "comp.i4": "What are the solutions? Tap one. Then tap the check mark.",
+  "comp.i4.why": "Each number is below 10 or above 2, and 5 is both.",
+  "comp.i5": "Which number is a solution? Tap one. Then tap the check mark.",
+  "comp.i5.why": "6 is above 5. One of the two is enough.",
+  "comp.i6": "Which one says the same? Tap one. Then tap the check mark.",
+  "comp.i6.why": "All numbers below 4 are below 9 anyway.",
+  "comp.i7": "Which one says the same? Tap one. Then tap the check mark.",
+  "comp.i7.why": "Both must hold, so the narrower one decides.",
+  "comp.i8": "Which line describes when it is safe? Tap one. Then tap the check mark.",
+  "comp.i8.why": "Both conditions must hold. “T < −5 or T > 40” says when it must be off. “T > −5 or T < 40” is true at every temperature.",
+  "comp.i9": "When does it ring? Tap one. Then tap the check mark.",
+  "comp.i9.why": "No temperature is both. One of them is enough for the alarm.",
+  "comp.i10": "Which end belongs to the solutions? Tap one. Then tap the check mark.",
+  "comp.i10.why": "≤ lets −4 in, < keeps 2 out.",
+  "comp.i11": "How many are there? Tap one. Then tap the check mark.",
+  "comp.i11.why": "−4, −3, −2, −1, 0 and 1.",
+  "comp.i12": "What are the solutions? Tap one. Then tap the check mark.",
+  "comp.i12.why": "Dividing by −2 turns the first sign.",
+  "comp.i13": "Divide by −3. What comes out? Tap one. Then tap the check mark.",
+  "comp.i13.why": "Both signs turn: 2 > x > −3. From small to large that is −3 < x < 2.",
+  "comp.i14": "Where does x lie? Tap one. Then tap the check mark.",
+  "comp.i14.why": "Take 3 from all three parts.",
+  "comp.i15": "Which numbers fit? Tap one. Then tap the check mark.",
+  "comp.i15.why": "3 is the only number that is neither below nor above 3.",
+  "comp.i16": "Which numbers are left out? Tap one. Then tap the check mark.",
+  "comp.i16.why": "Every other number is above or below 3.",
+  "comp.i17": "Which word joins the two parts? Tap one. Then tap the check mark.",
+  "comp.i17.why": "Between means above one number and below the other.",
+  "comp.i18": "Mo is 5 and has a red card. Does Mo pay less? Tap one. Then tap the check mark.",
+  "comp.i18.why": "In mathematics “or” means at least one.",
+  "comp.i19": "Which one allows numbers that the other leaves out? Tap one. Then tap the check mark.",
+  "comp.i19.why": "“Or” takes in every number here, “and” only those between 1 and 6.",
+  "comp.i20": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "comp.i20.why": "5 must go from the right part too: 6, so x < 2.",
+  "comp.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "comp.i21.why": "Times −1 turns both signs: 2 > x > −3, so −3 < x < 2.",
+  "comp.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "comp.i22.why": "Each part was solved by itself, and the “or” stayed.",
+  "comp.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "comp.i23.why": "The chain means “and”, and 6 < 2 is false. Two pieces cannot be written as one chain.",
+  "comp.i24": "Which line fits? Tap one. Then tap the check mark.",
+  "comp.i24.why": "60 and 79 both count.",
+  "comp.i25": "What is t? Tap one. Then tap the check mark.",
+  "comp.i25.why": "24 ≤ 3t ≤ 36, all three parts divided by 3.",
+  "comp.i26": "Where are the solutions of “blue or red”? Tap one. Then tap the check mark.",
+  "comp.i26.why": "The part with both colors belongs to it as well.",
+  "comp.i27": "What are the solutions? Tap one. Then tap the check mark.",
+  "comp.i27.why": "Above 5 is above 2 as well.",
+  "comp.i28": "Which numbers are meant? Tap one. Then tap the check mark.",
+  "comp.i28.why": "What is not between lies on one side or on the other. 2 and 6 were in, so now they are out.",
+  "comp.i29": "What is left? Tap one. Then tap the check mark.",
+  "comp.i29.why": "Where all three conditions hold.",
+  "comp.i30": "For which k is there no solution? Tap one. Then tap the check mark.",
+  "comp.i30.why": "Nothing lies between 5 and 5. For larger k there is nothing either."
+ }
+}

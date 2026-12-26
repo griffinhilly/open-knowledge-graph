@@ -164,7 +164,7 @@
   "order.i20.why": "10! = 3,628,800.",
   "order.i21": "About how long do you need for all orders? (86,400 seconds are a day) Tap one. Then tap the check mark.",
   "order.i21.why": "8! = 40,320 seconds, a little more than 11 hours.",
-  "order.i22": "About how long do you need? Tap one. Then tap the check mark.",
+  "order.i22": "About how long do you need for all orders? Tap one. Then tap the check mark.",
   "order.i22.why": "12! = 479,001,600 seconds. A year has about 31.5 million.",
   "order.i23": "What is it? Tap one. Then tap the check mark.",
   "order.i23.why": "All factors from 19 down to 1 cancel.",

@@ -1,0 +1,204 @@
+{
+ "title": "Set theory basics",
+ "intro": "You are learning when sets are equal and when one lies inside another. A proof about sets starts with any element.",
+ "errors": {
+  "doubts-nothing": {
+   "means": "The last line looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "does-not-test-the-claim": {
+   "means": "It may have sounded right.",
+   "next": "Put numbers in, or try one extreme case."
+  },
+  "claims-too-much": {
+   "means": "A true special case may have been taken for a rule.",
+   "next": "Look for one case in which the facts hold and the claim fails."
+  },
+  "may-be-guessing": {
+   "means": "May be a guess.",
+   "next": "Say in your own words what is asked."
+  },
+  "turns-the-inclusion-around": {
+   "means": "The arrow of ⊆ was read the wrong way.",
+   "next": "Name one element of the larger set and ask whether the smaller one has it."
+  },
+  "goes-by-the-description": {
+   "means": "The elements were not listed.",
+   "next": "Write out the first elements of both sets."
+  },
+  "overlooks-an-inclusion": {
+   "means": "One odd element at the edge may have caught the eye.",
+   "next": "Go through the smaller set element by element."
+  },
+  "slips-at-the-edge": {
+   "means": "< and ≤, 0 and negative numbers decide here.",
+   "next": "Test the border numbers one by one."
+  },
+  "distrusts-the-empty-set": {
+   "means": "∅ is a set, and nothing in it can be missing from another set.",
+   "next": "Ask: which element of ∅ would be missing?"
+  },
+  "argues-from-one-element": {
+   "means": "One example can refute but not prove.",
+   "next": "Start with “let x be any element of A”."
+  },
+  "miscounts-the-subsets": {
+   "means": "Each new element doubles the number.",
+   "next": "Decide for every element: in or out."
+  }
+ },
+ "tasks": {
+  "equal-inside-or-neither": {
+   "title": "Equal, inside or neither",
+   "about": "This checks that you can decide how two described sets are related."
+  },
+  "what-follows-for-sets": {
+   "title": "What follows?",
+   "about": "This checks that you can draw conclusions about sets and find the flaw in a proof."
+  },
+  "let-x-be-any": {
+   "title": "Let x be any",
+   "materials": "paper; a pencil",
+   "setup": "{g}\nClaim: {c}",
+   "say": "Try the claim with three elements first: do you believe it?\nIf yes: write “let x be any element of ...” and go in small steps to the end; name the reason for each step.\nIf no: write one single element that breaks it.\nTurn the claim around: does the other direction hold as well? Prove it or break it.",
+   "watch": [
+    {
+     "see": "If you started with one number, such as 12:",
+     "means": "That shows one case, not all.",
+     "next": "Write x = ... with a letter that stands for every case."
+    },
+    {
+     "see": "If you started with the thing you wanted to reach:",
+     "means": "Then you proved the other direction.",
+     "next": "The first line takes x from the set on the left of ⊆."
+    },
+    {
+     "see": "If your result is this ({a}):",
+     "means": "Claim and way back are both settled.",
+     "next": "Explain to somebody why the two directions are two different tasks."
+    }
+   ]
+  },
+  "in-or-out": {
+   "title": "In or out",
+   "materials": "paper; a pencil",
+   "setup": "The set: {s}",
+   "say": "Guess the number of subsets.\nWrite one branch point per element: left for “in”, right for “out”.\nFollow every path to its end and write the subset there.\nCount the ends. (Check afterwards: {n}.)\nFind ∅ and the whole set among them.\nNow add one more element of your own: do not draw, say how many there are now and why.",
+   "watch": [
+    {
+     "see": "If a subset is missing or stands there twice:",
+     "means": "The paths were not followed in order.",
+     "next": "Go from the leftmost end to the rightmost."
+    },
+    {
+     "see": "If you find no place for ∅:",
+     "means": "It is the path with “out” every time.",
+     "next": "Walk that path with a finger."
+    },
+    {
+     "see": "If you say the number grows by one or two:",
+     "means": "Every old subset gives two new ones: without and with the new element.",
+     "next": "Write the old subsets in one column and add the new element in a second column."
+    }
+   ],
+   "values": {
+    "{x ∈ ℤ | x² = 16 or x = 0}; list its elements first": "all x ∈ ℤ with x² = 16 or x = 0; list its elements first"
+   }
+  }
+ },
+ "lines": {
+  "rel": "ℤ stands for all integers. How are A and B related? Tap one. Then tap the check mark.",
+  "rel.w1": "Both hold −3, 3.",
+  "rel.w2": "Both hold 1, 2, 3, 4.",
+  "rel.w3": "Both hold the same numbers: each rule can be turned into the other.",
+  "rel.w4": "Both hold 2, 3, 5, 7.",
+  "rel.w5": "Both hold no element.",
+  "rel.w6": "Both hold −2, −1, 0, 1, 2.",
+  "rel.w7": "Both hold 1, 9, 25.",
+  "rel.w8": "Both hold the same numbers: each rule can be turned into the other.",
+  "rel.w9": "Every element of A is in B, and B also has 2.",
+  "rel.w10": "Every element of A is in B, and B also has −3.",
+  "rel.w11": "∅ has no element that could be missing from B, and B has 0.",
+  "rel.w12": "Every element of A is in B, and B also has 2.",
+  "rel.w13": "Every element of A is in B, and B also has 1.",
+  "rel.w14": "Every element of A is in B, and B also has 5.",
+  "rel.w15": "Every element of A is in B, and B also has 3.",
+  "rel.w16": "Every element of A is in B, and B also has 5.",
+  "rel.w17": "Every element of B is in A, and A also has 0.",
+  "rel.w18": "Every element of B is in A, and A also has −1.",
+  "rel.w19": "Every element of B is in A, and A also has 6.",
+  "rel.w20": "Every element of B is in A, and A also has 3.",
+  "rel.w21": "Every element of B is in A, and A also has 0.",
+  "rel.w22": "Every element of B is in A, and A also has 9.",
+  "rel.w23": "Every element of B is in A, and A also has −1.",
+  "rel.w24": "∅ has no element that could be missing from A, and A has 0.",
+  "rel.w25": "Only A has 2, and only B has 1.",
+  "rel.w26": "Only A has 4, and only B has 6.",
+  "rel.w27": "Only A has 8, and only B has 0.",
+  "rel.w28": "Only A has 1, and only B has 2.",
+  "rel.w29": "Only A has 0, and only B has 3.",
+  "rel.w30": "Only A has −2, and only B has 4.",
+  "rel.w31": "Only A has 5, and only B has 1.",
+  "rel.w32": "Only A has 1, and only B has 2.",
+  "stb.i1": "What follows? Tap one. Then tap the check mark.",
+  "stb.i1.why": "A ⊆ C and C ⊆ A give A = C, and B lies between them.",
+  "stb.i2": "What is enough? Tap one. Then tap the check mark.",
+  "stb.i2.why": "⊆ is a claim about every element of A. One failure refutes it.",
+  "stb.i3": "What has to be shown? Tap one. Then tap the check mark.",
+  "stb.i3.why": "Same size is not enough: {1, 2} and {3, 4}.",
+  "stb.i4": "Which claim does this prove? Tap one. Then tap the check mark.",
+  "stb.i4.why": "It starts with an even x and ends with x² even. The way back is another claim.",
+  "stb.i5": "What is wrong with the proof? Tap one. Then tap the check mark.",
+  "stb.i5.why": "A proof takes any x = 6k and writes it as 3 · (2k).",
+  "stb.i6": "What would a counterexample need? Tap one. Then tap the check mark.",
+  "stb.i6.why": "There is no element of ∅ at all, so there is no counterexample.",
+  "stb.i7": "How many subsets does A have? Tap one. Then tap the check mark.",
+  "stb.i7.why": "Each element is in or out: 2 · 2 · 2 · 2. ∅ and A count too.",
+  "stb.i8": "How many proper subsets does A have, with ∅ counted? Tap one. Then tap the check mark.",
+  "stb.i8.why": "2⁵ = 32 subsets, and only A itself is not proper. ∅ is proper here.",
+  "stb.i9": "How many subsets does A have? Tap one. Then tap the check mark.",
+  "stb.i9.why": "∅ is a subset of itself, and there is no other: 2⁰ = 1.",
+  "stb.i10": "How many subsets of A contain z? Tap one. Then tap the check mark.",
+  "stb.i10.why": "z is fixed. The other five are free: 2⁵.",
+  "stb.i11": "How many subsets of A have exactly two elements? Tap one. Then tap the check mark.",
+  "stb.i11.why": "{1,2}, {1,3}, {1,4}, {2,3}, {2,4}, {3,4}. Order does not count.",
+  "stb.i12": "How many sets X fit? Tap one. Then tap the check mark.",
+  "stb.i12.why": "1 and 2 must be in. 3 and 4 are free: 2 · 2.",
+  "stb.i13": "What can you say about the size of A? Tap one. Then tap the check mark.",
+  "stb.i13.why": "A = B is allowed by ⊆.",
+  "stb.i14": "What follows? Tap one. Then tap the check mark.",
+  "stb.i14.why": "If B had an extra element, B would have at least 8.",
+  "stb.i15": "Can the elements of E and ℤ still be paired off one to one? Tap one. Then tap the check mark.",
+  "stb.i15.why": "Every integer n gets the partner 2n, and none is left over. For infinite sets a proper part can match the whole.",
+  "stb.i16": "What is the likely reason? Tap one. Then tap the check mark.",
+  "stb.i16.why": "Some authors use ⊂ like ⊆, others for proper subsets. Look for the definition; ⊊ is clear.",
+  "stb.i17": "Which statement is true in both books? Tap one. Then tap the check mark.",
+  "stb.i17.why": "The books differ only about 0. Both choices are in use, so say which one you take.",
+  "stb.i18": "How do the two sets compare? Tap one. Then tap the check mark.",
+  "stb.i18.why": "√2 and −√2 are real but not fractions. The set you draw from belongs to the description.",
+  "stb.i19": "How many elements does the set have? Tap one. Then tap the check mark.",
+  "stb.i19.why": "−3, −2, −1, 0, 1, 2, 3.",
+  "stb.i20": "How many elements does the set have? Tap one. Then tap the check mark.",
+  "stb.i20.why": "The values are 4, 1, 0, 1, 4. As a set: {0, 1, 4}.",
+  "stb.i21": "Given: A ⊆ B and C ⊆ B. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "stb.i21.why": "C ⊆ B leads from C to B, not back. A = {1}, C = {2}, B = {1, 2} shows it.",
+  "stb.i22": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "stb.i22.why": "2k is an integer, so x is twice an integer. The multiples of 4 lie inside the even integers.",
+  "stb.i23": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "stb.i23.why": "x = −3 has x² = 9. One such element refutes the inclusion.",
+  "stb.i24": "Why is this no good description of a set? Tap one. Then tap the check mark.",
+  "stb.i24.why": "Infinite sets are fine. But for each thing it must be settled whether it belongs.",
+  "stb.i25": "What happens when you ask whether R ∈ R? Tap one. Then tap the check mark.",
+  "stb.i25.why": "If R is in R, it must not be; if it is not, it must be. So not every description gives a set (Russell's paradox).",
+  "stb.i26": "With sets: what do you know about Kim? Tap one. Then tap the check mark.",
+  "stb.i26.why": "The choir lies inside the set of people over 60. Kim may be in the larger set only."
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "title": "The quadratic formula again",
+ "intro": "You are going over the formula that solves every quadratic, and what the number under its root tells you.",
+ "errors": {
+  "chooses-a-way-that-fails": {
+   "means": "Your way loses a solution or cannot be done here.",
+   "next": "Look at the form first and try your way for one line."
+  },
+  "divides-a-part-of-the-top": {
+   "means": "You divided one part only. The bar goes under both parts.",
+   "next": "Split it into two fractions."
+  },
+  "does-not-look-whether-d-is-a-square": {
+   "means": "Only a square number lets the root go away.",
+   "next": "Ask whether a whole number has this square."
+  },
+  "doubts-a-true-statement": {
+   "means": "You said no to a statement that holds, maybe because it looked odd.",
+   "next": "Test the statement with small numbers."
+  },
+  "forgets-to-divide-by-2a": {
+   "means": "You left the top as it was. The whole top is divided by 2a.",
+   "next": "Draw the fraction bar long."
+  },
+  "ignores-the-minus-under-the-root": {
+   "means": "You took the root without the minus sign.",
+   "next": "Square your root and compare."
+  },
+  "keeps-the-sign-of-b": {
+   "means": "You did not turn the sign. The top begins with −b.",
+   "next": "Write −( ) and put b inside."
+  },
+  "leaves-the-square-out": {
+   "means": "The number a belongs to x², and you missed it.",
+   "next": "Write a 1 in front of a plain x²."
+  },
+  "misses-the-real-slip": {
+   "means": "You named a step that is right, or passed over the wrong one.",
+   "next": "Compare each line with the line above it."
+  },
+  "mixes-up-the-three-cases-of-d": {
+   "means": "You took one case for another. Above 0 gives two, 0 gives one, below 0 no real one.",
+   "next": "Think about what stands under the root."
+  },
+  "mixes-up-two-terms": {
+   "means": "You took one word or number for the one beside it.",
+   "next": "Say in your own words what each one means."
+  },
+  "reads-before-all-is-on-one-side": {
+   "means": "You read signs before 0 stood on the right.",
+   "next": "Bring every term to one side first."
+  },
+  "reads-in-the-order-of-writing": {
+   "means": "You took the numbers as they stand. The number a goes with x², b with x, c with neither.",
+   "next": "Name the letter beside each number."
+  },
+  "says-none-too-soon": {
+   "means": "There is an answer, although it may look unusual.",
+   "next": "Put a few numbers in and look again."
+  },
+  "takes-the-long-way": {
+   "means": "Your way works but is much longer. A shorter one fits this form.",
+   "next": "Look whether there is a term with x, or two easy factors."
+  },
+  "turns-the-real-part-too": {
+   "means": "You changed the wrong sign. Only the part with the root changes.",
+   "next": "Look at where the ± stands."
+  }
+ },
+ "tasks": {
+  "number-under-the-root": {
+   "title": "The number under the root",
+   "about": "This checks that you can work out b² − 4ac. Type a number, which may be negative."
+  },
+  "how-many-real-ones": {
+   "title": "How many real solutions",
+   "about": "This checks that you can count the real solutions. Type 0, 1 or 2."
+  },
+  "signs-and-roots": {
+   "title": "Signs and roots",
+   "about": "This checks reading a, b and c, simplifying roots and picking a quick way."
+  },
+  "four-cases-one-curve": {
+   "title": "Four cases, one curve",
+   "materials": "Squared paper, a pencil, thin paper you can see through, such as baking paper.",
+   "setup": "Draw the curve y = {f} on the thin paper, from a table of seven points around x = {v}. Draw two axes on the other sheet.",
+   "say": "The last number, c, moves the curve up or down. Take c = {l}, one after the other.\nFor each c, move the curve on the axes. How many times does it meet the x-axis?\nWork out b² − 4ac for each. Check: {d}.\nSolve each one with the formula. Check: {s}.\nWhat stays the same in all four solutions, and why?\nExplain how the number under the root knows what the curve does.",
+   "watch": [
+    {
+     "see": "If the picture and your number do not agree:",
+     "means": "The curve was moved the wrong way, or a sign is off.",
+     "next": "Move the curve up for c above 0."
+    },
+    {
+     "see": "If you wrote “no solution” in the last case:",
+     "means": "There is no real one, so the curve does not meet the axis.",
+     "next": "Go on with the square root: √−4 is 2i, and √−16 is 4i."
+    },
+    {
+     "see": "If you notice that the middle is always {v}:",
+     "means": "It is −b/(2a), and c does not stand in it.",
+     "next": "Say what you would change to move the middle."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "qfr.i1": "What are a, b and c, with 0 on the right side and x² on the left? Tap one. Then tap the check mark.",
+  "qfr.i1.why": "Bring all to the left: x² − 5x + 3 = 0.",
+  "qfr.i2": "What are a, b and c, with 0 on the right side and x² on the left? Tap one. Then tap the check mark.",
+  "qfr.i2.why": "In order of the powers: −2x² − x + 7 = 0.",
+  "qfr.i3": "What is b? Tap one. Then tap the check mark.",
+  "qfr.i3.why": "There is no term with x, so its number is 0.",
+  "qfr.i4": "What does the top begin with? Tap one. Then tap the check mark.",
+  "qfr.i4.why": "−b is −(−7) = 7.",
+  "qfr.i5": "What are the solutions? Tap one. Then tap the check mark.",
+  "qfr.i5.why": "D = 36 − 100 = −64, and √−64 is 8i. Half of 6 ± 8i is 3 ± 4i.",
+  "qfr.i6": "What are the solutions? Tap one. Then tap the check mark.",
+  "qfr.i6.why": "D = 16 − 52 = −36, so (−4 ± 6i) / 2.",
+  "qfr.i7": "What are the solutions? Tap one. Then tap the check mark.",
+  "qfr.i7.why": "(4 ± √12) / 2, and √12 is 2√3.",
+  "qfr.i8": "How can you write it more simply? Tap one. Then tap the check mark.",
+  "qfr.i8.why": "√20 is 2√5. Both parts are halved.",
+  "qfr.i9": "How can you write it more simply? Tap one. Then tap the check mark.",
+  "qfr.i9.why": "Both parts are divided by 4.",
+  "qfr.i10": "What do you know about the solutions? Tap one. Then tap the check mark.",
+  "qfr.i10.why": "√49 is 7, so the root goes away. With whole a, b, c they are fractions or whole numbers.",
+  "qfr.i11": "What do you know about the solutions? Tap one. Then tap the check mark.",
+  "qfr.i11.why": "12 is above 0 but no square number.",
+  "qfr.i12": "What do you know about the solutions? Tap one. Then tap the check mark.",
+  "qfr.i12.why": "The real part is the same, the parts with i are opposite.",
+  "qfr.i13": "What does the graph of the quadratic do? Tap one. Then tap the check mark.",
+  "qfr.i13.why": "One solution means one common point, the turning point.",
+  "qfr.i14": "What is the other one? Tap one. Then tap the check mark.",
+  "qfr.i14.why": "The two differ only in the sign before the root.",
+  "qfr.i15": "What number lies halfway between them? Tap one. Then tap the check mark.",
+  "qfr.i15.why": "Half the sum: 2 / 2. It is −b/(2a).",
+  "qfr.i16": "Which way is quickest? Tap one. Then tap the check mark.",
+  "qfr.i16.why": "There is no term with x: 9 and −9.",
+  "qfr.i17": "Which way is quickest? Tap one. Then tap the check mark.",
+  "qfr.i17.why": "3 + 4 = 7 and 3 · 4 = 12. The formula gives the same, with more work.",
+  "qfr.i18": "Which way is quickest? Tap one. Then tap the check mark.",
+  "qfr.i18.why": "No two whole numbers have the product 1 and the sum 5. D = 21.",
+  "qfr.i19": "Which way is quickest? Tap one. Then tap the check mark.",
+  "qfr.i19.why": "Dividing by x loses the solution 0.",
+  "qfr.i20": "When is it 15 meters high? Tap one. Then tap the check mark.",
+  "qfr.i20.why": "5t² − 20t + 15 = 0. It passes 15 meters going up and coming down.",
+  "qfr.i21": "What does that tell you? Tap one. Then tap the check mark.",
+  "qfr.i21.why": "Its highest point is 20 meters, at t = 2.",
+  "qfr.i22": "Which equation do you solve? Tap one. Then tap the check mark.",
+  "qfr.i22.why": "x(x + 2) = 24. The width is 4.",
+  "qfr.i23": "What went wrong? Tap one. Then tap the check mark.",
+  "qfr.i23.why": "b is −5, so −b is 5. The solutions are 2 and 3.",
+  "qfr.i24": "What went wrong? Tap one. Then tap the check mark.",
+  "qfr.i24.why": "The fraction bar goes under the whole top: −3 ± √5.",
+  "qfr.i25": "What went wrong? Tap one. Then tap the check mark.",
+  "qfr.i25.why": "D = 9 + 16 = 25.",
+  "qfr.i26": "What went wrong? Tap one. Then tap the check mark.",
+  "qfr.i26.why": "The bottom is 2a = 6. The solutions are 1 and −5/3.",
+  "qfr.i27": "What would make this true? Tap one. Then tap the check mark.",
+  "qfr.i27.why": "With complex numbers there are always two solutions here.",
+  "qfr.i28": "Is Uma right? Tap one. Then tap the check mark.",
+  "qfr.i28.why": "x² = 4 gives 2 and −2. x² = −4 gives 2i and −2i. For x² = 0 it is 0, its own opposite.",
+  "qfr.i29": "Why may a not be 0? Tap one. Then tap the check mark.",
+  "qfr.i29.why": "Then there is no x² either. Only bx + c = 0 is left.",
+  "qfr.i30": "Choose the right one. Tap one. Then tap the check mark.",
+  "qfr.i30.why": "Divide by a, add the square of half of b/a, and take the root."
+ }
+}

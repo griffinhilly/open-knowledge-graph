@@ -1,0 +1,573 @@
+{
+ "topic": "solving-quadratic-equations-completing-the-square",
+ "learner": "self",
+ "understand": {
+  "form": "(x + p)² = q can be solved by taking roots",
+  "piece": "x² + bx lacks a corner: (b/2)²",
+  "both": "what is added on the left is added on the right too",
+  "first": "a number in front of x² is divided away first",
+  "two": "q above 0: two real solutions; q = 0: one; q below 0: no real one, two complex ones",
+  "always": "it works for every quadratic equation, also when no whole numbers fit"
+ },
+ "can": {
+  "work": {
+   "claim": "produce",
+   "does": "finds the number that makes a perfect square"
+  },
+  "work2": {
+   "claim": "produce",
+   "does": "solves (x + p)² = q"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "chooses the next line, reads solutions with roots and finds slips"
+  },
+  "show": {
+   "claim": "explain",
+   "does": "builds x² + bx from paper and finds the corner that is missing"
+  }
+ },
+ "errors": {
+  "adds-on-one-side-only": {
+   "looks": "leaves the right side as it was",
+   "suggests": "both sides must change alike",
+   "next": "what was added on the left?"
+  },
+  "divides-by-x": {
+   "looks": "loses the solution 0",
+   "suggests": "x may be 0",
+   "next": "put 0 in"
+  },
+  "divides-some-terms-only": {
+   "looks": "not every term was divided",
+   "suggests": "both sides, all terms",
+   "next": "go through the terms one by one"
+  },
+  "doubts-a-true-statement": {
+   "looks": "says no to a statement that holds",
+   "suggests": "one odd-looking case was taken for a failure",
+   "next": "test the statement with small numbers"
+  },
+  "gives-two-for-zero": {
+   "looks": "lists two solutions where there is one, or the reverse",
+   "suggests": "0 has only one root",
+   "next": "what has the square 0?"
+  },
+  "gives-two-values-to-the-root-sign": {
+   "looks": "reads √ as plus and minus",
+   "suggests": "the sign means the value that is 0 or above",
+   "next": "two solutions come from the equation"
+  },
+  "ignores-the-minus-on-the-right": {
+   "looks": "takes the root as if the number were above 0",
+   "suggests": "no real square is negative",
+   "next": "square your answer"
+  },
+  "leaves-the-half-unsquared": {
+   "looks": "gives the side of the corner",
+   "suggests": "the corner is a square",
+   "next": "multiply the half by itself"
+  },
+  "leaves-the-number-in-front": {
+   "looks": "completes with a number before x²",
+   "suggests": "the pattern needs a plain x²",
+   "next": "divide every term by it"
+  },
+  "looks-at-the-wrong-number": {
+   "looks": "uses the number that only shifts",
+   "suggests": "the number on the right, or at the end, decides",
+   "next": "draw the curve"
+  },
+  "misses-the-real-slip": {
+   "looks": "names a step that is right",
+   "suggests": "the end was judged, not each line",
+   "next": "compare each line with the line above it"
+  },
+  "mixes-up-two-terms": {
+   "looks": "takes one term for its neighbor",
+   "suggests": "the two terms often stand side by side",
+   "next": "say in your own words what each term means"
+  },
+  "picks-an-equation-that-factors": {
+   "looks": "has whole-number solutions",
+   "suggests": "the example must break the claim",
+   "next": "solve it"
+  },
+  "says-none-too-soon": {
+   "looks": "says there is no answer although there is one",
+   "suggests": "something unusual was taken for impossible",
+   "next": "put a few numbers in and look"
+  },
+  "takes-the-solution-that-does-not-fit": {
+   "looks": "gives a number that solves the equation but not the story, or belongs elsewhere",
+   "suggests": "the story decides which one counts",
+   "next": "put it into the story"
+  },
+  "turns-the-answer-around": {
+   "looks": "takes the opposite of the first solution",
+   "suggests": "the opposite belongs to the root",
+   "next": "write x + 1 = −5"
+  },
+  "uses-the-whole-middle-number": {
+   "looks": "does not halve",
+   "suggests": "two equal strips lie on two sides of the square",
+   "next": "what is half of the number in front of x?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "find-the-corner",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "quadratic",
+   "items": 8,
+   "params": {
+    "forms": [
+     "complete"
+    ]
+   },
+   "about_facts": "typed answer: a number"
+  },
+  {
+   "id": "undo-the-square",
+   "can": "work2",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "quadratic",
+   "items": 8,
+   "params": {
+    "forms": [
+     "root"
+    ]
+   },
+   "about_facts": "typed answer: all solutions with a comma between them"
+  },
+  {
+   "id": "which-line-comes-next",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "csq",
+    "items": [
+     {
+      "id": "i1",
+      "show": "x² + 6x = 7",
+      "a": "(x + 3)² = 16",
+      "no": {
+       "(x + 3)² = 7": "adds-on-one-side-only",
+       "(x + 6)² = 43": "uses-the-whole-middle-number"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "x² − 10x = −9",
+      "a": "(x − 5)² = 16",
+      "no": {
+       "(x − 5)² = −9": "adds-on-one-side-only",
+       "(x + 5)² = 16": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "x² + 3x = 1",
+      "a": "9/4",
+      "no": {
+       "3/2": "leaves-the-half-unsquared",
+       "9": "uses-the-whole-middle-number"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "x² − x = 6",
+      "a": "1/4",
+      "no": {
+       "1/2": "leaves-the-half-unsquared",
+       "1": "uses-the-whole-middle-number"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "2x² + 12x = 14",
+      "a": "Divide everything by 2.",
+      "no": {
+       "Add 36 on both sides.": "leaves-the-number-in-front",
+       "Take the root on both sides.": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "3x² − 6x = 9",
+      "a": "x² − 2x = 3",
+      "no": {
+       "x² − 6x = 9": "divides-some-terms-only",
+       "x² − 2x = 9": "divides-some-terms-only"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "x² + 8x − 5 = 0",
+      "a": "Bring 5 to the right side.",
+      "no": {
+       "Add 16 on the left only.": "adds-on-one-side-only",
+       "Divide both sides by 8.": "divides-some-terms-only"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "(x − 4)² = 7",
+      "a": "4 + √7 and 4 − √7",
+      "no": {
+       "4 + √7 only": "finds-one-answer-only",
+       "11 and −3": "forgets-the-root"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "(x + 2)² = 0",
+      "a": "only −2",
+      "no": {
+       "2 and −2": "gives-two-for-zero",
+       "none": "says-none-too-soon"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "(x − 1)² = −9",
+      "a": "1 + 3i and 1 − 3i",
+      "no": {
+       "4 and −2": "ignores-the-minus-on-the-right",
+       "−8 and 10": "ignores-the-minus-on-the-right"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "(x + 5)² = 5",
+      "a": "−5 + √5 and −5 − √5",
+      "no": {
+       "5 + √5 and 5 − √5": "takes-the-wrong-sign",
+       "0 and −10": "forgets-the-root"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "x² = 12x",
+      "a": "0 and 12",
+      "no": {
+       "only 12": "divides-by-x",
+       "12 and −12": "divides-by-x"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A square with side x and two strips, each 5 wide and x long, along two sides",
+      "a": "25",
+      "no": {
+       "10": "leaves-the-half-unsquared",
+       "5": "leaves-the-half-unsquared"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A square with side x and a strip 8 wide and x long. The strip is cut into two halves.",
+      "a": "4",
+      "no": {
+       "8": "uses-the-whole-middle-number",
+       "16": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "x² + 14x + 49",
+      "a": "(x + 7)²",
+      "no": {
+       "(x + 14)²": "uses-the-whole-middle-number",
+       "(x + 49)²": "forgets-the-root"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "x² + 10x + 16 = 0",
+      "a": "−2 and −8",
+      "no": {
+       "2 and 8": "takes-the-wrong-sign",
+       "−2 only": "finds-one-answer-only"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "x² + bx, with b any number",
+      "a": "(b/2)²",
+      "no": {
+       "b²/2": "leaves-the-half-unsquared",
+       "2b²": "uses-the-whole-middle-number"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "x² + 4x + 9 = 0\n(x + 2)² = −5",
+      "a": "There is no real solution.",
+      "no": {
+       "There are two real solutions.": "ignores-the-minus-on-the-right",
+       "The first line was wrong.": "doubts-a-true-statement"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "(x + p)² = q",
+      "a": "when q is 0",
+      "no": {
+       "when p is 0": "looks-at-the-wrong-number",
+       "when q is 1": "gives-two-for-zero"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "y = x² − 6x + 11",
+      "a": "y = (x − 3)² + 2",
+      "no": {
+       "y = (x − 3)² + 11": "adds-on-one-side-only",
+       "y = (x − 6)² − 25": "uses-the-whole-middle-number"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "y = (x − 3)² + 2",
+      "a": "2",
+      "no": {
+       "3": "looks-at-the-wrong-number",
+       "0": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A field is x meters wide and x + 6 meters long. Its area is 40 square meters.",
+      "a": "4 meters",
+      "no": {
+       "10 meters": "takes-the-solution-that-does-not-fit",
+       "7 meters": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: x² + 6x = 7\nLine 2: x² + 6x + 9 = 7\nLine 3: (x + 3)² = 7",
+      "a": "Line 2: 9 is missing on the right.",
+      "no": {
+       "Line 2: 36 must be added.": "uses-the-whole-middle-number",
+       "Line 3: it must be (x + 9)².": "blames-a-later-line"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: (x + 1)² = 25\nLine 2: x + 1 = 5\nLine 3: x = 4",
+      "a": "the solution −6",
+      "no": {
+       "the solution −4": "turns-the-answer-around",
+       "nothing, 4 is right": "finds-one-answer-only"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: 2x² + 8x = 10\nLine 2: 2x² + 8x + 16 = 26\nLine 3: (2x + 4)² = 26",
+      "a": "Line 3: that square has 4x².",
+      "no": {
+       "Line 2: 26 must be 10.": "adds-on-one-side-only",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: (x − 2)² = 9\nLine 2: x − 2 = 3 or x − 2 = −3\nLine 3: x = 1 or x = −5",
+      "a": "Line 3: add 2, do not subtract.",
+      "no": {
+       "Line 2: the root is 4.5.": "halves-instead-of-taking-the-root",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Zoe: “Factoring is always enough. I do not need this.”",
+      "a": "x² + 2x = 1",
+      "no": {
+       "x² + 2x = 3": "picks-an-equation-that-factors",
+       "x² + 2x = 8": "picks-an-equation-that-factors"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "√16",
+      "a": "4",
+      "no": {
+       "4 and −4": "gives-two-values-to-the-root-sign",
+       "8": "halves-instead-of-taking-the-root"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Why do you complete the square?",
+      "a": "Then x stands in one place only.",
+      "no": {
+       "Then the equation has more solutions.": "mixes-up-two-terms",
+       "Then x² disappears at once.": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "x² + 2x = 5",
+      "a": "(x + 1)² = 6",
+      "no": {
+       "(x + 1)² = 5": "adds-on-one-side-only",
+       "(x + 2)² = 9": "uses-the-whole-middle-number"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "square-with-a-missing-corner",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "6",
+      "h": "3",
+      "c": "9",
+      "e": "x² + 6x = 40",
+      "q": "49",
+      "s": "4 or −10"
+     },
+     {
+      "b": "4",
+      "h": "2",
+      "c": "4",
+      "e": "x² + 4x = 45",
+      "q": "49",
+      "s": "5 or −9"
+     },
+     {
+      "b": "8",
+      "h": "4",
+      "c": "16",
+      "e": "x² + 8x = 48",
+      "q": "64",
+      "s": "4 or −12"
+     },
+     {
+      "b": "2",
+      "h": "1",
+      "c": "1",
+      "e": "x² + 2x = 35",
+      "q": "36",
+      "s": "5 or −7"
+     }
+    ]
+   },
+   "materials": "paper, a ruler, scissors, a pencil",
+   "setup": "cut a square of 10 cm by 10 cm; call its side x (nobody knows the number yet) and write x² on it; cut a strip 10 cm long and {b} cm wide and write {b}x on it",
+   "ask": "cut the strip lengthwise into two equal strips: how wide is each? ({h}) | lay one along the right side of the square and one along the bottom: a larger square, but a corner is missing | measure the corner and cut a piece that fits: how large is it? ({c}) | what is the side of the large square? write it with x | now solve {e}: add the corner on both sides, and the right side becomes {q} | take the root, both of them; you should find {s} | why can the picture show only one of the two solutions?",
+   "watch": [
+    {
+     "see": "the whole strip lies on one side",
+     "means": "that makes a rectangle, not a square",
+     "next": "halve the strip first"
+    },
+    {
+     "see": "your corner is a number like {h}",
+     "means": "that is its side; its area is the side times itself",
+     "next": "count the square centimeters"
+    },
+    {
+     "see": "you found one solution",
+     "means": "the other one is negative, and no side of paper is negative",
+     "next": "put both into the equation"
+    }
+   ],
+   "safety": "scissors: cut away from your fingers; put them away where small children cannot reach them"
+  }
+ ],
+ "left_out": {
+  "the general formula": "the page quadratic-formula-review",
+  "fresh whole tasks with roots in the answer": "no generator types answers such as 4 + √7"
+ },
+ "sources": [
+  "https://openstax.org/books/intermediate-algebra-2e/pages/9-2-solve-quadratic-equations-by-completing-the-square",
+  "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-5-quadratic-equations"
+ ],
+ "lines": {
+  "csq.i1": "What is the next line? Tap one. Then tap the check mark.",
+  "csq.i1.why": "Half of 6 is 3. Add 9 on both sides.",
+  "csq.i2": "What is the next line? Tap one. Then tap the check mark.",
+  "csq.i2.why": "Half of −10 is −5. Add 25: −9 + 25 = 16.",
+  "csq.i3": "What do you add on both sides? Tap one. Then tap the check mark.",
+  "csq.i3.why": "Half of 3 is 3/2, and its square is 9/4.",
+  "csq.i4": "What do you add on both sides? Tap one. Then tap the check mark.",
+  "csq.i4.why": "The number in front of x is −1. Half of it is −1/2.",
+  "csq.i5": "What do you do first? Tap one. Then tap the check mark.",
+  "csq.i5.why": "Then it says x² + 6x = 7, and half of 6 squared is 9.",
+  "csq.i6": "What is the next line? Tap one. Then tap the check mark.",
+  "csq.i6.why": "Every term is divided by 3.",
+  "csq.i7": "What do you do first? Tap one. Then tap the check mark.",
+  "csq.i7.why": "x² + 8x = 5. Now there is room for the missing corner.",
+  "csq.i8": "What are the solutions? Tap one. Then tap the check mark.",
+  "csq.i8.why": "x − 4 is √7 or −√7. 7 is no square number, so the root stays.",
+  "csq.i9": "What are the solutions? Tap one. Then tap the check mark.",
+  "csq.i9.why": "Only 0 has the square 0.",
+  "csq.i10": "What are the solutions? Tap one. Then tap the check mark.",
+  "csq.i10.why": "x − 1 has a negative square, so it is 3i or −3i. No real number fits.",
+  "csq.i11": "What are the solutions? Tap one. Then tap the check mark.",
+  "csq.i11.why": "x + 5 is √5 or −√5. Take 5 away.",
+  "csq.i12": "What are the solutions? Tap one. Then tap the check mark.",
+  "csq.i12.why": "Dividing by x would lose the 0. With the square: (x − 6)² = 36.",
+  "csq.i13": "How large is the corner that is missing? Tap one. Then tap the check mark.",
+  "csq.i13.why": "The corner is 5 by 5. With it the whole is (x + 5)².",
+  "csq.i14": "How wide is each piece? Tap one. Then tap the check mark.",
+  "csq.i14.why": "That is why you halve: one piece goes on each side.",
+  "csq.i15": "How can you write it? Tap one. Then tap the check mark.",
+  "csq.i15.why": "7 + 7 = 14 and 7 · 7 = 49.",
+  "csq.i16": "What are the solutions? Tap one. Then tap the check mark.",
+  "csq.i16.why": "(x + 5)² = 9, so x + 5 is 3 or −3.",
+  "csq.i17": "What do you add? Tap one. Then tap the check mark.",
+  "csq.i17.why": "First halve, then square.",
+  "csq.i18": "What does the second line tell you? Tap one. Then tap the check mark.",
+  "csq.i18.why": "No real square is −5.",
+  "csq.i19": "When is there just one solution? Tap one. Then tap the check mark.",
+  "csq.i19.why": "With q above 0 there are two roots, with q = 0 only one.",
+  "csq.i20": "What is it with a completed square? Tap one. Then tap the check mark.",
+  "csq.i20.why": "Add 9 and take 9 away again: 11 − 9 = 2.",
+  "csq.i21": "What is the least value of y? Tap one. Then tap the check mark.",
+  "csq.i21.why": "The square is never below 0, and it is 0 at x = 3.",
+  "csq.i22": "How wide is it? Tap one. Then tap the check mark.",
+  "csq.i22.why": "(x + 3)² = 49 gives 4 or −10. A width is above 0.",
+  "csq.i23": "What went wrong? Tap one. Then tap the check mark.",
+  "csq.i23.why": "The 9 goes on both sides: (x + 3)² = 16.",
+  "csq.i24": "What is missing? Tap one. Then tap the check mark.",
+  "csq.i24.why": "x + 1 = −5 gives −6, and (−5)² is 25.",
+  "csq.i25": "What went wrong? Tap one. Then tap the check mark.",
+  "csq.i25.why": "(2x + 4)² is 4x² + 16x + 16. Divide by 2 first: x² + 4x = 5.",
+  "csq.i26": "What went wrong? Tap one. Then tap the check mark.",
+  "csq.i26.why": "The solutions are 5 and −1.",
+  "csq.i27": "Which equation has no whole-number solutions? Tap one. Then tap the check mark.",
+  "csq.i27.why": "(x + 1)² = 2 gives −1 + √2 and −1 − √2. The other two have the whole-number solutions 1, −3 and 2, −4.",
+  "csq.i28": "What is its value? Tap one. Then tap the check mark.",
+  "csq.i28.why": "The sign √ means one value, 0 or above. The equation x² = 16 has two solutions, √16 and −√16.",
+  "csq.i29": "Choose the reason. Tap one. Then tap the check mark.",
+  "csq.i29.why": "In x² + 6x the letter stands twice. In (x + 3)² it stands once, and you can undo step by step.",
+  "csq.i30": "What is the next line? Tap one. Then tap the check mark.",
+  "csq.i30.why": "Half of 2 is 1, and 1 is added on both sides."
+ }
+}

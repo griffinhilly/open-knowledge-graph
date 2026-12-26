@@ -1,0 +1,189 @@
+{
+ "title": "Adding and multiplying matrices",
+ "intro": "You are learning how to add matrices, scale them and multiply them, a row with a column.",
+ "errors": {
+  "adds-everything": {
+   "means": "You added all the numbers. The pairs are multiplied first.",
+   "next": "Write each pair with a times sign."
+  },
+  "adds-matrices-of-different-size": {
+   "means": "You added although places are missing. Each place needs a partner.",
+   "next": "Draw the two blocks."
+  },
+  "adds-the-number-in-front": {
+   "means": "You added or took away. The number in front multiplies.",
+   "next": "Do it for one entry and check."
+  },
+  "changes-some-entries-only": {
+   "means": "You left some entries out. The number reaches every entry.",
+   "next": "Tick off each place."
+  },
+  "doubts-a-true-statement": {
+   "means": "You said no to a statement that holds, maybe because it looked odd.",
+   "next": "Test the statement with small numbers."
+  },
+  "misses-the-real-slip": {
+   "means": "You named a step that is right, or passed over the wrong one.",
+   "next": "Compare each line with the line above it."
+  },
+  "mistakes-the-matrix-that-changes-nothing": {
+   "means": "You did not see what the 1s and 0s do. A 1 keeps a number and a 0 leaves it out.",
+   "next": "Work out one entry."
+  },
+  "mixes-up-the-order": {
+   "means": "You took the matrices in the wrong order, or the wrong row. Rows come from the first, columns from the second.",
+   "next": "Put a finger on the row, then one on the column."
+  },
+  "mixes-up-two-terms": {
+   "means": "You took one word or number for the one beside it.",
+   "next": "Say in your own words what each one means."
+  },
+  "multiplies-everything": {
+   "means": "You multiplied all the numbers. The products of the pairs are added.",
+   "next": "Write a plus between the pairs."
+  },
+  "multiplies-place-by-place-here": {
+   "means": "You multiplied numbers in the same place. A whole row meets a whole column.",
+   "next": "Trace the row and the column."
+  },
+  "pairs-the-wrong-numbers": {
+   "means": "You paired numbers that do not belong together.",
+   "next": "Name what each number counts or costs."
+  },
+  "picks-an-example-that-fits": {
+   "means": "Your example does not break the claim. A counterexample must give two different results.",
+   "next": "Work both orders out."
+  },
+  "says-it-does-not-fit": {
+   "means": "This product does exist.",
+   "next": "Compare the columns of the first with the rows of the second."
+  },
+  "slips-in-the-arithmetic": {
+   "means": "Your plan may be right, but one product or sum is off.",
+   "next": "Work that step out again on paper."
+  },
+  "takes-ab-for-ba": {
+   "means": "You took the order not to matter. In BA other rows meet other columns.",
+   "next": "Work out one entry both ways."
+  },
+  "takes-the-change-for-the-rest": {
+   "means": "You used the part that goes away. The factor is what is left.",
+   "next": "Ask how much of 100 is left."
+  },
+  "takes-the-inner-numbers": {
+   "means": "You built the size from the numbers that must match. They only decide whether it fits.",
+   "next": "Cross them out and read what is left."
+  },
+  "trusts-a-rule-that-fails": {
+   "means": "You took a statement as true in every case. It holds only in some.",
+   "next": "Look for one case where it fails."
+  },
+  "uses-a-row-of-the-second": {
+   "means": "You went along a row of the second matrix. From the second you take a column.",
+   "next": "Move your finger down."
+  },
+  "works-as-in-adding": {
+   "means": "You used the rule for adding. Adding and multiplying work differently.",
+   "next": "Ask whether a row meets a column."
+  }
+ },
+ "tasks": {
+  "number-times-every-place": {
+   "title": "A number times a matrix",
+   "about": "This checks that you can scale or subtract matrices. Type one number. The row is named first."
+  },
+  "row-meets-column": {
+   "title": "Row meets column",
+   "about": "This checks that you can find one entry of a product. Type one number."
+  },
+  "does-the-product-exist": {
+   "title": "Does the product exist",
+   "about": "This checks sizes, entries, order and what a product means."
+  },
+  "bill-by-matrix": {
+   "title": "A bill from two matrices",
+   "materials": "Paper, a pencil, two narrow strips of paper.",
+   "setup": "List 1 is {a}. List 2 is {b}. At shop 1, the prices are: {p}. At shop 2, they are: {q}.",
+   "say": "Work out the four bills with plain sums: list 1 in shop 1, list 1 in shop 2, then list 2.\nWrite the lists as rows: {s}. Write the prices as columns, one for each shop. Read across, the price rows are {t}.\nLay one strip under a row and one beside a column. Multiply pair by pair and add.\nCompare with your four bills: {r}.\nNow multiply in the other order, prices first. Do the numbers mean anything?\nSay in one sentence why a row must meet a column.",
+   "watch": [
+    {
+     "see": "If your product has other numbers than the bills:",
+     "means": "Place was multiplied by place.",
+     "next": "Ask which price belongs to the first thing on the list."
+    },
+    {
+     "see": "If the four bills are right but stand in other places:",
+     "means": "Rows and columns changed places.",
+     "next": "Make each row a list and each column a shop."
+    },
+    {
+     "see": "If the other order gives numbers without a meaning:",
+     "means": "It adds prices of different shops.",
+     "next": "Say what you would have to change so that it fits."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "mop.i1": "What size is the product AB? Tap one. Then tap the check mark.",
+  "mop.i1.why": "The inner numbers match: 4 and 4. The outer ones give the size.",
+  "mop.i2": "What size is the product AB? Tap one. Then tap the check mark.",
+  "mop.i2.why": "A row of A has 3 numbers, but a column of B has only 2.",
+  "mop.i3": "What size is the product AB? Tap one. Then tap the check mark.",
+  "mop.i3.why": "One row meets one column: a single number.",
+  "mop.i4": "What size is the product AB? Tap one. Then tap the check mark.",
+  "mop.i4.why": "The inner numbers are 1 and 1. The outer ones are 3 and 3.",
+  "mop.i5": "What size is B? Tap one. Then tap the check mark.",
+  "mop.i5.why": "B needs 5 rows to fit A, and 3 columns for the result.",
+  "mop.i6": "Which of these exists? Tap one. Then tap the check mark.",
+  "mop.i6.why": "For BA a row of B has 3 numbers and a column of A only 2.",
+  "mop.i7": "Can you add A and B? Tap one. Then tap the check mark.",
+  "mop.i7.why": "Adding goes place by place, so rows and columns must agree.",
+  "mop.i8": "What is the result? Tap one. Then tap the check mark.",
+  "mop.i8.why": "1 · 3 + 2 · 4 = 11.",
+  "mop.i9": "What is the result? Tap one. Then tap the check mark.",
+  "mop.i9.why": "2 · 1 + 0 · 9 + 5 · 2 = 12.",
+  "mop.i10": "Which number comes in row 1, column 1? Tap one. Then tap the check mark.",
+  "mop.i10.why": "1 · 5 + 2 · 7 = 19.",
+  "mop.i11": "Which number comes in row 2, column 1? Tap one. Then tap the check mark.",
+  "mop.i11.why": "3 · 5 + 4 · 7 = 43.",
+  "mop.i12": "What is the result? Tap one. Then tap the check mark.",
+  "mop.i12.why": "The 3 reaches every number.",
+  "mop.i13": "What is the result? Tap one. Then tap the check mark.",
+  "mop.i13.why": "7 − (−2) = 9.",
+  "mop.i14": "What do you get? Tap one. Then tap the check mark.",
+  "mop.i14.why": "Each row picks one row of A and leaves it as it is.",
+  "mop.i15": "Why is the result not A? Tap one. Then tap the check mark.",
+  "mop.i15.why": "With 0s beside the 1s nothing would be added.",
+  "mop.i16": "What happens to A? Tap one. Then tap the check mark.",
+  "mop.i16.why": "It is 2 times the matrix that changes nothing.",
+  "mop.i17": "What shows that Rui is wrong? Tap one. Then tap the check mark.",
+  "mop.i17.why": "One counterexample is enough. With A and A both orders are the same product.",
+  "mop.i18": "Each has two rows. What is AB? Tap one. Then tap the check mark.",
+  "mop.i18.why": "Row 1 of A is 0, 1. The columns of B hold 1, 0 and 0, 0. BA is A, so the order matters.",
+  "mop.i19": "Must A or B be all zeros? Tap one. Then tap the check mark.",
+  "mop.i19.why": "Rows 0, 1 and 0, 0 times rows 1, 0 and 0, 0 give only zeros.",
+  "mop.i20": "Which product gives the bill? Tap one. Then tap the check mark.",
+  "mop.i20.why": "Number times price, then add: 2 · 4 + 3 · 5 = 23.",
+  "mop.i21": "What does the product show? Tap one. Then tap the check mark.",
+  "mop.i21.why": "2 × 3 times 3 × 2 is 2 × 2: families by shops. The goods have been added up.",
+  "mop.i22": "How do you get the weekend? Tap one. Then tap the check mark.",
+  "mop.i22.why": "Each place means the same thing in both.",
+  "mop.i23": "What do you do with it? Tap one. Then tap the check mark.",
+  "mop.i23.why": "90% of each price is left.",
+  "mop.i24": "What went wrong? Tap one. Then tap the check mark.",
+  "mop.i24.why": "A row times a column is one number: 11.",
+  "mop.i25": "What went wrong? Tap one. Then tap the check mark.",
+  "mop.i25.why": "The outer numbers give the size.",
+  "mop.i26": "What went wrong? Tap one. Then tap the check mark.",
+  "mop.i26.why": "1 times a matrix is the matrix.",
+  "mop.i27": "Why can you not work out A · A? Tap one. Then tap the check mark.",
+  "mop.i27.why": "Only a matrix with as many rows as columns has a square.",
+  "mop.i28": "How do they compare? Tap one. Then tap the check mark.",
+  "mop.i28.why": "In each place two numbers are added, and there the order does not matter.",
+  "mop.i29": "What is the result? Tap one. Then tap the check mark.",
+  "mop.i29.why": "a · 1 + b · 0 = a. So the column 1, 0 picks out the first column.",
+  "mop.i30": "What must you do? Tap one. Then tap the check mark.",
+  "mop.i30.why": "In BA other rows meet other columns, so nothing carries over."
+ }
+}

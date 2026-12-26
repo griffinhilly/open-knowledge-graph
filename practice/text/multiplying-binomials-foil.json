@@ -1,0 +1,158 @@
+{
+ "title": "Multiplying two binomials",
+ "intro": "You are learning to get all four products of two sums, and to see where the middle term comes from.",
+ "errors": {
+  "uses-the-wrong-pair": {
+   "means": "The middle comes from the outer and the inner product.",
+   "next": "Draw arrows between the terms."
+  },
+  "thinks-foil-always-fits": {
+   "means": "Three terms times two terms make six products, not four.",
+   "next": "Count the terms in each pair of parentheses."
+  },
+  "thinks-the-middle-always-cancels": {
+   "means": "The middle products cancel only if they are opposites.",
+   "next": "Add the two middle products."
+  },
+  "subtracts-the-numbers": {
+   "means": "Both have a plus, so 6x and 4x are added.",
+   "next": "Write out both middle products."
+  },
+  "drops-the-last-product": {
+   "means": "The two small parts are multiplied too.",
+   "next": "Name all four products."
+  },
+  "counts-one-side-only": {
+   "means": "A frame goes all around, so it adds on both sides.",
+   "next": "Draw the picture with its frame."
+  },
+  "claims-too-much": {
+   "means": "Your choice says more than is true.",
+   "next": "Look for one case that breaks it."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim may have sounded right, but it was not tried.",
+   "next": "Put numbers in, or try one case."
+  },
+  "doubts-nothing": {
+   "means": "A line holds a mistake, though the work looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to that answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "four-products": {
+   "title": "Four products",
+   "about": "This checks that you can multiply two binomials. Type it without parentheses, such as x² − 2x − 15; ^ types a square."
+  },
+  "squares-and-opposites": {
+   "title": "Squares and opposites",
+   "about": "This checks squares and sum times difference. Type it without parentheses, such as x² + 6x + 9."
+  },
+  "where-does-the-middle-come-from": {
+   "title": "Where is the middle from?",
+   "about": "This checks the middle term, the last number, quick sums and slips."
+  },
+  "a-square-in-four-pieces": {
+   "title": "A square in four pieces",
+   "materials": "squared paper, a pencil, two colors",
+   "setup": "You will draw a square with side x + {a}, taking x = {x} boxes.",
+   "say": "1. Draw it with {s} boxes a side. Mark x and {a} on two sides and draw both lines across.\n2. Write the area of each of the four pieces. Check: {p}.\n3. Color the two equal pieces.\n4. Add them up with numbers ({n}) and with x ({e}).\n5. Somebody writes {q}. Which pieces are missing? How many boxes? Check: {m}.\n6. Now use sides x + {a} and x + {b}. Write the area. Check: {r}.\n7. Write why there is a middle term, and when it vanishes.",
+   "watch": [
+    {
+     "see": "If only two pieces have a number:",
+     "means": "The two strips are missing.",
+     "next": "Cover the large square and the small corner, and look at the rest."
+    },
+    {
+     "see": "If your numbers do not add up to {n}:",
+     "means": "One strip was probably counted only once.",
+     "next": "Count the boxes in one strip."
+    },
+    {
+     "see": "If you gave each strip the area {a}:",
+     "means": "A strip is x long and {a} wide.",
+     "next": "Write length times width."
+    },
+    {
+     "see": "If you wrote “never” for the last question:",
+     "means": "With x + {a} and x − {a} the two middle products cancel.",
+     "next": "Multiply them out."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "foil.i1": "What is the product? Tap one. Then tap the check mark.",
+  "foil.i1.why": "−5x + 3x = −2x, and 3 · (−5) = −15.",
+  "foil.i2": "What is missing? Tap one. Then tap the check mark.",
+  "foil.i2.why": "Outer and inner are 5x each.",
+  "foil.i3": "What is the product? Tap one. Then tap the check mark.",
+  "foil.i3.why": "−7x and 7x cancel.",
+  "foil.i4": "What stands in front of x? Tap one. Then tap the check mark.",
+  "foil.i4.why": "6x + 4x. The product 24 is the last number.",
+  "foil.i5": "Which sign has the last number? Tap one. Then tap the check mark.",
+  "foil.i5.why": "The product is x² − 11x + 24.",
+  "foil.i6": "Which are the outer and the inner product? Tap one. Then tap the check mark.",
+  "foil.i6.why": "Outer: 2x · 4. Inner: 1 · x. Together 9x.",
+  "foil.i7": "What is the product? Tap one. Then tap the check mark.",
+  "foil.i7.why": "15x − 2x = 13x.",
+  "foil.i8": "Does FOIL name all the products here? Tap one. Then tap the check mark.",
+  "foil.i8.why": "Two terms times three terms make six products.",
+  "foil.i9": "What are they good for? Tap one. Then tap the check mark.",
+  "foil.i9.why": "Any order gives the same sum. What counts is that none is missing.",
+  "foil.i10": "The last number is negative. What do you know about a and b? Tap one. Then tap the check mark.",
+  "foil.i10.why": "Only plus times minus is negative.",
+  "foil.i11": "Which number is missing? Tap one. Then tap the check mark.",
+  "foil.i11.why": "2 + 5 = 7 and 2 · 5 = 10. Both fit.",
+  "foil.i12": "By how much does its area grow? Tap one. Then tap the check mark.",
+  "foil.i12.why": "(x + 3)² − x² = 6x + 9: two strips and one corner.",
+  "foil.i13": "What is it? Tap one. Then tap the check mark.",
+  "foil.i13.why": "50² − 2² = 2,500 − 4.",
+  "foil.i14": "What is it? Tap one. Then tap the check mark.",
+  "foil.i14.why": "900 + 2 · 30 + 1.",
+  "foil.i15": "What is the product? Tap one. Then tap the check mark.",
+  "foil.i15.why": "−6 · (−6) is 36, and −6x comes twice.",
+  "foil.i16": "Are they equal? Tap one. Then tap the check mark.",
+  "foil.i16.why": "The terms x − 4 and 4 − x are opposites, and opposites have equal squares.",
+  "foil.i17": "Which value shows that x² + 9 is wrong? Tap one. Then tap the check mark.",
+  "foil.i17.why": "5² is 25. The missing 6x is 12.",
+  "foil.i18": "Which is x² + 3x + 2? Tap one. Then tap the check mark.",
+  "foil.i18.why": "The sum is 2x + 3.",
+  "foil.i19": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "foil.i19.why": "9x − 2x is 7x.",
+  "foil.i20": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "foil.i20.why": "6x comes twice: 4x² + 12x + 9.",
+  "foil.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "foil.i21.why": "−5 · (−1) is plus 5.",
+  "foil.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "foil.i22.why": "All four products are there, and the middle ones cancel.",
+  "foil.i23": "Which multiplication is it? Tap one. Then tap the check mark.",
+  "foil.i23.why": "The product is x² + 7x + 10, which gives 100 + 70 + 10 = 180 = 12 · 15.",
+  "foil.i24": "How many terms does the finished product have? Tap one. Then tap the check mark.",
+  "foil.i24.why": "You get xy + 4x + 3y + 12, and no two of these are alike.",
+  "foil.i25": "How large is it with the frame? Tap one. Then tap the check mark.",
+  "foil.i25.why": "2 cm on the left and 2 cm on the right, also above and below.",
+  "foil.i26": "Which one has an x-term? Tap one. Then tap the check mark.",
+  "foil.i26.why": "In the square the two middle products are equal, so they add up to −12x.",
+  "foil.i27": "What is a? Tap one. Then tap the check mark.",
+  "foil.i27.why": "2a = 14 and a² = 49 both say 7.",
+  "foil.i28": "What is it? Tap one. Then tap the check mark.",
+  "foil.i28.why": "Multiply first: x² − x − 6. Then change every sign.",
+  "foil.i29": "What does it tell about 19 · 21? Tap one. Then tap the check mark.",
+  "foil.i29.why": "With n = 20 the product n² − 1 is 399.",
+  "foil.i30": "What is left? Tap one. Then tap the check mark.",
+  "foil.i30.why": "You get x² + 5x + 4 − x² − 4x − 4, so only x is left."
+ }
+}

@@ -1,0 +1,941 @@
+{
+ "topic": "chemical-formula-meaning",
+ "learner": "self",
+ "understand": {
+  "ratio": "a formula gives the fixed ratio of the atoms: H₂O is 2:1 in a drop and in a sea",
+  "par": "a number behind parentheses multiplies everything inside them",
+  "change": "other small numbers mean another substance",
+  "count": "the ratio counts atoms; it is not a ratio of weights",
+  "limit": "a formula says nothing about shape, color, danger or state",
+  "mix": "a mixture can have any ratio, a compound only one"
+ },
+ "can": {
+  "predict": {
+   "claim": "produce",
+   "does": "works with the ratio in both directions, also with parentheses"
+  },
+  "sort": {
+   "claim": "recognize",
+   "does": "tells what a formula says, contradicts or leaves open"
+  },
+  "ratio": {
+   "claim": "produce",
+   "does": "writes a ratio of two numbers in its simplest form"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "builds as many units as the atoms allow"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds the wrong step in somebody’s use of a formula"
+  }
+ },
+ "errors": {
+  "not-simplified": {
+   "looks": "leaves the ratio unsimplified",
+   "suggests": "right in value, but smaller whole numbers are possible",
+   "next": "which number divides all of them?"
+  },
+  "turned-round": {
+   "looks": "takes the ratio the wrong way",
+   "suggests": "the order of the question counts",
+   "next": "which element was named first?"
+  },
+  "ignores-the-numbers": {
+   "looks": "uses 1:1 or a wrong amount of each",
+   "suggests": "the small numbers matter",
+   "next": "how many of each does one unit need?"
+  },
+  "another-stuff": {
+   "looks": "thinks that a changed number leaves the same substance",
+   "suggests": "the ratio belongs to the substance",
+   "next": "what is H₂O with one more O?"
+  },
+  "parentheses": {
+   "looks": "does not multiply what is inside",
+   "suggests": "the number outside counts for all inside",
+   "next": "write the group out twice"
+  },
+  "adds-the-numbers": {
+   "looks": "adds inner and outer number",
+   "suggests": "they are multiplied",
+   "next": "2 groups of 3 are how many?"
+  },
+  "counts-all": {
+   "looks": "counts all atoms, or a whole bag",
+   "suggests": "one element or one unit is asked",
+   "next": "what exactly is asked?"
+  },
+  "tell-as-y": {
+   "looks": "puts it under “the formula says it”, wrongly",
+   "suggests": "a true fact about the stuff may still not stand in the formula",
+   "next": "can you count it from the symbols?"
+  },
+  "tell-as-n": {
+   "looks": "puts it under “the formula says otherwise”, wrongly",
+   "suggests": "not said is not the same as wrong",
+   "next": "which number speaks against it?"
+  },
+  "tell-as-o": {
+   "looks": "puts it under “the formula does not say”, wrongly",
+   "suggests": "count first: many statements can be worked out from the numbers",
+   "next": "is it about kinds and counts, or about something else?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "use-the-ratio",
+   "can": "predict",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Glucose, C₆H₁₂O₆",
+      "a": "1:2:1",
+      "no": {
+       "6:12:6": "not-simplified",
+       "1:1:1": "ignores-the-numbers"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Hydrogen peroxide, H₂O₂",
+      "a": "1:1",
+      "no": {
+       "2:2": "not-simplified",
+       "2:1": "another-stuff"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Ethane, C₂H₆",
+      "a": "1:3",
+      "no": {
+       "3:1": "turned-round",
+       "2:6": "not-simplified"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Butane, C₄H₁₀",
+      "a": "2:5",
+      "no": {
+       "4:10": "not-simplified",
+       "5:2": "turned-round"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Aluminum oxide, Al₂O₃",
+      "a": "2:3",
+      "no": {
+       "3:2": "turned-round",
+       "1:1": "ignores-the-numbers"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Ca(OH)₂",
+      "a": "2",
+      "no": {
+       "1": "parentheses",
+       "4": "ignores-the-numbers"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Mg(NO₃)₂",
+      "a": "6",
+      "no": {
+       "3": "parentheses",
+       "5": "adds-the-numbers"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Al₂(SO₄)₃",
+      "a": "12",
+      "no": {
+       "4": "parentheses",
+       "7": "adds-the-numbers"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "(NH₄)₂CO₃",
+      "a": "8",
+      "no": {
+       "4": "parentheses",
+       "6": "adds-the-numbers"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Ca(OH)₂, slaked lime",
+      "a": "5",
+      "no": {
+       "4": "parentheses",
+       "3": "ignores-the-numbers"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Al(OH)₃",
+      "a": "7",
+      "no": {
+       "5": "parentheses",
+       "3": "ignores-the-numbers"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "50 water molecules",
+      "a": "100",
+      "no": {
+       "50": "ignores-the-numbers",
+       "150": "counts-all"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A pile of CO₂ molecules holds 40 oxygen atoms.",
+      "a": "20",
+      "no": {
+       "80": "turned-round",
+       "40": "ignores-the-numbers"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Some ammonia, NH₃, holds 12 hydrogen atoms.",
+      "a": "4",
+      "no": {
+       "36": "turned-round",
+       "12": "ignores-the-numbers"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A crumb of Al₂O₃ holds 600 oxygen ions.",
+      "a": "400",
+      "no": {
+       "900": "turned-round",
+       "600": "ignores-the-numbers"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "9 C, 20 H; you build CH₄.",
+      "a": "5",
+      "no": {
+       "9": "ignores-the-numbers",
+       "20": "turned-round"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "10 H and 10 O; you build H₂O.",
+      "a": "5",
+      "no": {
+       "10": "ignores-the-numbers",
+       "20": "counts-all"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "CO and CO₂",
+      "a": "It is another substance.",
+      "no": {
+       "It is the same gas, only stronger.": "another-stuff",
+       "It changes only the weight.": "ignores-the-numbers"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "H₂O and H₂O₂",
+      "a": "the elements, not the ratio",
+      "no": {
+       "the ratio, not the elements": "turned-round",
+       "both, so they are one stuff": "another-stuff"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A lab finds H : O = 2 : 1 in rain, sea ice and steam.",
+      "a": "Pure water always has this ratio.",
+      "no": {
+       "Steam has lost its oxygen.": "another-stuff",
+       "Ice holds more hydrogen.": "ignores-the-numbers"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "C₂H₄ and C₃H₆",
+      "a": "the ratio 1:2",
+      "no": {
+       "the number of atoms": "counts-all",
+       "the ratio 2:1": "turned-round"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Somebody says: “H₂O has 2 : 1, so water is two-thirds hydrogen by weight.”",
+      "a": "The ratio counts atoms, not weight.",
+      "no": {
+       "The ratio is really 1 : 2.": "turned-round",
+       "Water has no fixed ratio.": "another-stuff"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Water: 2 H weigh 2 units, 1 O weighs 16.",
+      "a": "16 g",
+      "no": {
+       "6 g": "ignores-the-numbers",
+       "9 g": "turned-round"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Carbon weighs 12 units, oxygen 16.",
+      "a": "44 units",
+      "no": {
+       "28 units": "ignores-the-numbers",
+       "40 units": "turned-round"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "To mend “H₂ + O₂ → H₂O” a pupil writes H₂O₂ on the right.",
+      "a": "It names another substance.",
+      "no": {
+       "It has too few atoms.": "counts-all",
+       "Nothing, the atoms now match.": "another-stuff"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "MgCl₂",
+      "a": "2 chlorides for each magnesium",
+      "no": {
+       "2 chlorides in the bag": "counts-all",
+       "2 magnesiums for each chloride": "turned-round"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Recipe: 2 slices of bread, 1 slice of cheese. You have 14 and 9.",
+      "a": "7",
+      "no": {
+       "9": "ignores-the-numbers",
+       "14": "turned-round"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A tiny speck of alcohol, C₂H₆O, holds 6 billion billion H atoms.",
+      "a": "2 billion billion",
+      "no": {
+       "6 billion billion": "ignores-the-numbers",
+       "18 billion billion": "turned-round"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Fe₂O₃ and FeO",
+      "a": "Fe₂O₃",
+      "no": {
+       "FeO": "turned-round",
+       "both have the same": "ignores-the-numbers"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A lab finds 1 nitrogen atom for each 3 hydrogen atoms in a gas.",
+      "a": "NH₃",
+      "no": {
+       "N₃H": "turned-round",
+       "NH": "ignores-the-numbers"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "A mixture of iron and sulfur can be 1:1, 3:1 or 20:1.",
+      "a": "always 1:1",
+      "no": {
+       "any ratio as well": "another-stuff",
+       "always 2:1": "ignores-the-numbers"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "says-it-or-not",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "y": "the formula says it",
+     "n": "the formula says otherwise",
+     "o": "the formula does not say"
+    },
+    "items": [
+     {
+      "t": "Three elements are in it.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n",
+       "o": "tell-as-o"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "There are three times as many H as C.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n",
+       "o": "tell-as-o"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "One molecule has 9 atoms.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n",
+       "o": "tell-as-o"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "It is a compound.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n",
+       "o": "tell-as-o"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "For each O there are two C.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n",
+       "o": "tell-as-o"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Ten molecules hold 60 hydrogen atoms.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n",
+       "o": "tell-as-o"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "It holds no nitrogen.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n",
+       "o": "tell-as-o"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Hydrogen atoms are in the majority.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n",
+       "o": "tell-as-o"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The ratio C : H : O is 2 : 6 : 1.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n",
+       "o": "tell-as-o"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Half as many oxygen as carbon atoms are in it.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n",
+       "o": "tell-as-o"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A thousand molecules hold 9,000 atoms.",
+      "g": "y",
+      "e": {
+       "n": "tell-as-n",
+       "o": "tell-as-o"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Carbon and hydrogen come 1 : 1.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y",
+       "o": "tell-as-o"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "It is an element.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y",
+       "o": "tell-as-o"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "It holds no oxygen, for no number stands behind the O.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y",
+       "o": "tell-as-o"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "One molecule has 8 atoms.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y",
+       "o": "tell-as-o"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "It contains sulfur.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y",
+       "o": "tell-as-o"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "There are more C than H.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y",
+       "o": "tell-as-o"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The 6 counts the oxygen atoms.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y",
+       "o": "tell-as-o"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Five molecules hold 5 carbon atoms.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y",
+       "o": "tell-as-o"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "The atoms C, H, O come in equal numbers.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y",
+       "o": "tell-as-o"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "In a large bottle the ratio C : H changes.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y",
+       "o": "tell-as-o"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "It is a mixture of carbon, hydrogen and oxygen in any ratio you like.",
+      "g": "n",
+      "e": {
+       "y": "tell-as-y",
+       "o": "tell-as-o"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "It is a clear liquid at room temperature.",
+      "g": "o",
+      "e": {
+       "y": "tell-as-y",
+       "n": "tell-as-n"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "It smells sharp.",
+      "g": "o",
+      "e": {
+       "y": "tell-as-y",
+       "n": "tell-as-n"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "It evaporates quickly.",
+      "g": "o",
+      "e": {
+       "y": "tell-as-y",
+       "n": "tell-as-n"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The oxygen sits between two carbons.",
+      "g": "o",
+      "e": {
+       "y": "tell-as-y",
+       "n": "tell-as-n"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "It is poisonous to drink.",
+      "g": "o",
+      "e": {
+       "y": "tell-as-y",
+       "n": "tell-as-n"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "It dissolves in water.",
+      "g": "o",
+      "e": {
+       "y": "tell-as-y",
+       "n": "tell-as-n"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The molecule is bent in the middle.",
+      "g": "o",
+      "e": {
+       "y": "tell-as-y",
+       "n": "tell-as-n"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "It is made in a factory from corn.",
+      "g": "o",
+      "e": {
+       "y": "tell-as-y",
+       "n": "tell-as-n"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "It boils at 78 °C.",
+      "g": "o",
+      "e": {
+       "y": "tell-as-y",
+       "n": "tell-as-n"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "It is used in hand gel.",
+      "g": "o",
+      "e": {
+       "y": "tell-as-y",
+       "n": "tell-as-n"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "It costs less than gold.",
+      "g": "o",
+      "e": {
+       "y": "tell-as-y",
+       "n": "tell-as-n"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "simplest-ratio",
+   "can": "ratio",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "simplify"
+    ]
+   }
+  },
+  {
+   "id": "build-until-it-runs-out",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "10 H, 8 O",
+      "f": "H₂O",
+      "r": "5 units; H runs out, 3 O are left; add 6 H"
+     },
+     {
+      "s": "6 C, 8 O",
+      "f": "CO₂",
+      "r": "4 units; O runs out, 2 C are left; add 4 O"
+     },
+     {
+      "s": "4 N, 9 H",
+      "f": "NH₃",
+      "r": "3 units; H runs out, 1 N is left; add 3 H"
+     },
+     {
+      "s": "3 Mg, 10 Cl",
+      "f": "MgCl₂",
+      "r": "3 units; Mg runs out, 4 Cl are left; add 2 Mg"
+     },
+     {
+      "s": "4 Ca, 6 O, 6 H",
+      "f": "Ca(OH)₂",
+      "r": "3 units; O and H run out, 1 Ca is left; add 2 O and 2 H"
+     },
+     {
+      "s": "5 Al, 6 O",
+      "f": "Al₂O₃",
+      "r": "2 units; O runs out, 1 Al is left; to use it up you need 1 more Al and 3 O"
+     }
+    ]
+   },
+   "materials": "paper, pencil, scissors with round tips used sitting down; about 30 paper squares",
+   "setup": "make these paper atoms: {s}; you may build only {f}",
+   "ask": "guess how many whole units you will get | build them | what ran out first, and what is left? | compare: {r} | how many atoms of which kind would you add to use up everything?",
+   "watch": [
+    {
+     "see": "you guessed by the larger pile",
+     "means": "the ratio decides, not the pile",
+     "next": "divide each pile by its small number"
+    },
+    {
+     "see": "you want to build one unit with an atom missing",
+     "means": "that would be another substance or none",
+     "next": "leave the rest aside and write it down"
+    }
+   ],
+   "safety": "paper only"
+  },
+  {
+   "id": "find-the-ratio-slip",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "1 One unit of Mg(OH)₂ holds one O. 2 It holds one H. 3 So one unit has 3 atoms.",
+      "e": "sentence 1: the 2 outside doubles O and H; 5 atoms"
+     },
+     {
+      "x": "1 CO₂ has the ratio 1:2. 2 So a kilogram of it holds twice as much oxygen as carbon by weight.",
+      "e": "sentence 2: the ratio counts atoms; by weight it is 32 to 12"
+     },
+     {
+      "x": "1 Glucose is 6:12:6. 2 That is 1:2:1. 3 So glucose is CH₂O.",
+      "e": "sentence 3: the simplest ratio is not the molecule; one molecule has 24 atoms"
+     },
+     {
+      "x": "1 H₂O and H₂O₂ have the same elements. 2 So one can stand for the other.",
+      "e": "sentence 2: another ratio is another substance; hydrogen peroxide is no drink"
+     },
+     {
+      "x": "1 In 30 NH₃ there are 30 N. 2 There are 3 times as many H. 3 So there are 33 H.",
+      "e": "sentence 3: times, not plus: 90"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody reasons: {x}",
+   "ask": "which sentence is the first wrong one? | compare: {e} | give the right result | make up a new example with the same trap for a friend, or for yourself tomorrow",
+   "watch": [
+    {
+     "see": "you point at the last sentence at once",
+     "means": "the slip may come earlier",
+     "next": "check each sentence with a drawing"
+    },
+    {
+     "see": "your own example has two traps",
+     "means": "then nobody can tell which one worked",
+     "next": "keep one"
+    }
+   ],
+   "safety": "paper only; hydrogen peroxide is only named"
+  }
+ ],
+ "lines": {
+  "num.i1": "what is the simplest ratio C : H : O? | Tap one. Then tap the check mark.",
+  "num.i1.why": "6 : 12 : 6 = 1:2:1",
+  "num.i2": "what is the simplest ratio H : O? | Tap one. Then tap the check mark.",
+  "num.i2.why": "2 : 2 = 1:1",
+  "num.i3": "what is the simplest ratio C : H? | Tap one. Then tap the check mark.",
+  "num.i3.why": "2 : 6 = 1:3",
+  "num.i4": "what is the simplest ratio C : H? | Tap one. Then tap the check mark.",
+  "num.i4.why": "4 : 10 = 2:5",
+  "num.i5": "what is the simplest ratio Al : O? | Tap one. Then tap the check mark.",
+  "num.i5.why": "2 : 3, already the simplest",
+  "num.i6": "how many oxygen atoms are in one unit? | Tap one. Then tap the check mark.",
+  "num.i6.why": "the number behind the parentheses multiplies everything inside",
+  "num.i7": "how many oxygen atoms are in one unit? | Tap one. Then tap the check mark.",
+  "num.i7.why": "the number behind the parentheses multiplies everything inside",
+  "num.i8": "how many oxygen atoms are in one unit? | Tap one. Then tap the check mark.",
+  "num.i8.why": "the number behind the parentheses multiplies everything inside",
+  "num.i9": "how many hydrogen atoms are in one unit? | Tap one. Then tap the check mark.",
+  "num.i9.why": "the number behind the parentheses multiplies everything inside",
+  "num.i10": "how many atoms are in one unit, all together? | Tap one. Then tap the check mark.",
+  "num.i10.why": "1 Ca + 2 O + 2 H",
+  "num.i11": "how many atoms are in one unit, all together? | Tap one. Then tap the check mark.",
+  "num.i11.why": "1 Al + 3 O + 3 H",
+  "num.i12": "how many hydrogen atoms do they hold? | Tap one. Then tap the check mark.",
+  "num.i12.why": "2 for each molecule",
+  "num.i13": "how many carbon atoms does it hold? | Tap one. Then tap the check mark.",
+  "num.i13.why": "half as many",
+  "num.i14": "how many nitrogen atoms does it hold? | Tap one. Then tap the check mark.",
+  "num.i14.why": "12 ÷ 3",
+  "num.i15": "how many aluminum ions does it hold? | Tap one. Then tap the check mark.",
+  "num.i15.why": "2 for every 3: 600 ÷ 3 × 2",
+  "num.i16": "how many whole molecules can you make? | Tap one. Then tap the check mark.",
+  "num.i16.why": "each needs 4 H: 20 ÷ 4 = 5; 4 C are left over",
+  "num.i17": "how many whole molecules can you make? | Tap one. Then tap the check mark.",
+  "num.i17.why": "each needs 2 H; 5 O are left over",
+  "num.i18": "what does one more oxygen change? | Tap one. Then tap the check mark.",
+  "num.i18.why": "carbon monoxide is a poisonous gas; carbon dioxide is in every breath you let out",
+  "num.i19": "what do they share? | Tap one. Then tap the check mark.",
+  "num.i19.why": "2:1 against 1:1",
+  "num.i20": "what does that show? | Tap one. Then tap the check mark.",
+  "num.i20.why": "the state changes nothing in the formula",
+  "num.i21": "what do they share? | Tap one. Then tap the check mark.",
+  "num.i21.why": "2:4 and 3:6",
+  "num.i22": "what is wrong? | Tap one. Then tap the check mark.",
+  "num.i22.why": "an oxygen atom weighs about 16 times as much as a hydrogen atom",
+  "num.i23": "how much oxygen is in 18 g of water? | Tap one. Then tap the check mark.",
+  "num.i23.why": "16 of 18 units",
+  "num.i24": "what does one CO₂ weigh? | Tap one. Then tap the check mark.",
+  "num.i24.why": "12 + 16 + 16",
+  "num.i25": "what is wrong with that? | Tap one. Then tap the check mark.",
+  "num.i25.why": "change the big numbers, never the small ones",
+  "num.i26": "what does the 2 say about a whole bag of it? | Tap one. Then tap the check mark.",
+  "num.i26.why": "a ratio holds for any amount",
+  "num.i27": "how many sandwiches can you make? | Tap one. Then tap the check mark.",
+  "num.i27.why": "bread runs out first; atoms in a formula work the same way",
+  "num.i28": "how many C atoms are in the same speck? | Tap one. Then tap the check mark.",
+  "num.i28.why": "2 C for each 6 H",
+  "num.i29": "which one has more oxygen for each iron? | Tap one. Then tap the check mark.",
+  "num.i29.why": "3 for 2 is one and a half for each, against 1",
+  "num.i30": "which formula fits? | Tap one. Then tap the check mark.",
+  "num.i30.why": "the small number stands behind its own element",
+  "num.i31": "and the compound FeS? | Tap one. Then tap the check mark.",
+  "num.i31.why": "a formula stands for one fixed ratio",
+  "tell.r1": "C, H, O",
+  "tell.r2": "6 to 2",
+  "tell.r3": "2 + 6 + 1",
+  "tell.r4": "more than one element",
+  "tell.r5": "2 to 1",
+  "tell.r6": "10 × 6",
+  "tell.r7": "there is no N",
+  "tell.r8": "6 of 9",
+  "tell.r9": "as written",
+  "tell.r10": "1 to 2",
+  "tell.r11": "1,000 × 9",
+  "tell.r12": "2 to 6",
+  "tell.r13": "three kinds of atoms",
+  "tell.r14": "no number means one",
+  "tell.r15": "the O was forgotten: 9",
+  "tell.r16": "there is no S",
+  "tell.r17": "2 against 6",
+  "tell.r18": "it stands behind H",
+  "tell.r19": "5 × 2 = 10",
+  "tell.r20": "2, 6, 1",
+  "tell.r21": "it is the same in any amount",
+  "tell.r22": "a formula stands for one fixed ratio",
+  "tell.r23": "true for the alcohol, false for a gas with the same formula",
+  "tell.r24": "no smell stands in a formula",
+  "tell.r25": "look it up; the symbols do not tell",
+  "tell.r26": "that is so in one of two substances with this formula",
+  "tell.r27": "danger must be looked up",
+  "tell.r28": "not in the formula",
+  "tell.r29": "shape is left out",
+  "tell.r30": "origin is left out",
+  "tell.r31": "true for the alcohol; the formula does not say so",
+  "tell.r32": "use is left out",
+  "tell.r33": "price is left out",
+  "tell": "what does the formula C₂H₆O say about this statement? | Tap one. Then tap the check mark.",
+  "tell.y": "it follows from the symbols and the small numbers",
+  "tell.n": "the numbers contradict it",
+  "tell.o": "a formula leaves out shape, look, use, danger and state"
+ },
+ "jobs": {
+  "number or prediction": "use-the-ratio",
+  "sorting with counterexamples": "says-it-or-not",
+  "make": "build-until-it-runs-out",
+  "find the error": "find-the-ratio-slip"
+ },
+ "left_out": {
+  "reading a simple formula": "molecules-and-chemical-formulas",
+  "masses from formulas": "one step only"
+ },
+ "sources": [
+  "https://openstax.org/books/chemistry-2e/pages/2-4-chemical-formulas",
+  "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV"
+ ]
+}

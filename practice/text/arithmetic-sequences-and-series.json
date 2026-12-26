@@ -1,0 +1,146 @@
+{
+ "title": "Arithmetic sequences and series",
+ "intro": "You are learning about lists that grow or shrink by the same step. You will find a far term and add many terms at once.",
+ "errors": {
+  "doubts-a-true-statement": {
+   "means": "You said no to a statement that holds, maybe because one case looked odd.",
+   "next": "Test the statement with small numbers."
+  },
+  "forgets-to-halve-the-pairs": {
+   "means": "You counted every pair twice. The two written lists hold each term twice.",
+   "next": "Count the pairs you can make from 1, 2, 3, 4."
+  },
+  "is-one-step-off": {
+   "means": "You took one step too many or too few. The first term needs no step.",
+   "next": "Test your rule with term 2."
+  },
+  "looks-at-one-part-only": {
+   "means": "You used one number of the question and left another out.",
+   "next": "Name every part of the question first."
+  },
+  "miscounts-the-terms": {
+   "means": "You have a term or a pair too few or too many.",
+   "next": "Number the terms 1, 2, 3. The steps are one fewer than the terms."
+  },
+  "misses-the-real-slip": {
+   "means": "You named a step that is right, or passed over the wrong one.",
+   "next": "Compare each line with the line above it."
+  },
+  "mixes-up-term-and-sum": {
+   "means": "A term is one number of the list. A sum adds many of them.",
+   "next": "Say in words what is being counted."
+  },
+  "mixes-up-two-terms": {
+   "means": "You took one word or number for the one beside it.",
+   "next": "Say in your own words what each one means."
+  },
+  "slips-in-the-arithmetic": {
+   "means": "Your plan may be right, but one product or sum is off.",
+   "next": "Work that step out again on paper."
+  },
+  "trusts-a-rule-that-fails": {
+   "means": "You took a statement as true in every case. It holds only in some.",
+   "next": "Look for one case where it fails."
+  }
+ },
+ "tasks": {
+  "term-far-out": {
+   "title": "A far term",
+   "about": "This checks that you can find a term far along the list. Type a number."
+  },
+  "sum-by-pairs": {
+   "title": "Add by pairs",
+   "about": "This checks that you can add the first terms of a list: find the last term, then pair. Type a number."
+  },
+  "term-or-sum": {
+   "title": "One term or the sum",
+   "about": "This checks that you can tell a term from a sum, work backwards and find slips."
+  },
+  "two-staircases": {
+   "title": "Two staircases make a box",
+   "materials": "Squared paper, a pencil, a colored pencil, scissors.",
+   "setup": "Draw a staircase: the first row has {f}, each next row {d} more, {k} rows in all.",
+   "say": "Draw the rows under each other, all starting at the left edge: {v}. Draw the same staircase again beside it, color it and cut it out. Turn the colored one half a turn and lay it against the first. What shape do you get?\nHow many squares are in each row now? How many in all? How many belong to one staircase? Count them one by one.\nThen check: each row has {w}, in all {r}, one staircase {s}.\nWrite the rule for {k} rows, then for n rows.",
+   "watch": [
+    {
+     "see": "If the two staircases do not fit together:",
+     "means": "The second one was not turned by half a turn.",
+     "next": "Turn it so that its longest row meets the shortest row."
+    },
+    {
+     "see": "If your sum is twice as large:",
+     "means": "That is the whole rectangle, and two equal staircases are in it.",
+     "next": "Halve it."
+    },
+    {
+     "see": "If every row of the rectangle has the same length:",
+     "means": "What one row gains, its partner loses.",
+     "next": "Find two rows of one staircase that are partners."
+    }
+   ],
+   "safety": "Cut away from your fingers. Put the scissors where small children cannot reach them."
+  }
+ },
+ "lines": {
+  "ser.i1": "How much is it? Tap one. Then tap the check mark.",
+  "ser.i1.why": "10 pairs of 21.",
+  "ser.i2": "How much is it? Tap one. Then tap the check mark.",
+  "ser.i2.why": "10 terms make 5 pairs of 22.",
+  "ser.i3": "How much is it? Tap one. Then tap the check mark.",
+  "ser.i3.why": "5 terms with the middle term 5.",
+  "ser.i4": "How much is it? Tap one. Then tap the check mark.",
+  "ser.i4.why": "There are 10 terms: 5 pairs of 33.",
+  "ser.i5": "How much is it? Tap one. Then tap the check mark.",
+  "ser.i5.why": "Each pair cancels: −4 + 4 and −2 + 2.",
+  "ser.i6": "How many seats are in row 10? Tap one. Then tap the check mark.",
+  "ser.i6.why": "9 steps of 2 from 12.",
+  "ser.i7": "How many in all? Tap one. Then tap the check mark.",
+  "ser.i7.why": "Row 10 has 30. 10 · (12 + 30) / 2 = 210.",
+  "ser.i8": "How many in all? Tap one. Then tap the check mark.",
+  "ser.i8.why": "9 layers: 9 · (9 + 1) / 2 = 45.",
+  "ser.i9": "On which day do you read 31 pages? Tap one. Then tap the check mark.",
+  "ser.i9.why": "31 − 10 = 21 is 7 steps. After day 1 that is day 8.",
+  "ser.i10": "What does 5 + 7 + 9 + … + 23 tell you? Tap one. Then tap the check mark.",
+  "ser.i10.why": "It is a sum of all weeks up to the one with 23 coins. That is week 10.",
+  "ser.i11": "Which of these gives it? Tap one. Then tap the check mark.",
+  "ser.i11.why": "From term 1 to term 20 there are 19 steps.",
+  "ser.i12": "What is asked for? Tap one. Then tap the check mark.",
+  "ser.i12.why": "One row is one number of the list.",
+  "ser.i13": "What is asked for? Tap one. Then tap the check mark.",
+  "ser.i13.why": "All rows are added.",
+  "ser.i14": "What is asked for? Tap one. Then tap the check mark.",
+  "ser.i14.why": "It is the number added at every step.",
+  "ser.i15": "Is this an arithmetic sequence? Tap one. Then tap the check mark.",
+  "ser.i15.why": "The same number is added each time, and that number is 0.",
+  "ser.i16": "Is this an arithmetic sequence? Tap one. Then tap the check mark.",
+  "ser.i16.why": "The steps would have to be equal.",
+  "ser.i17": "What kind of step is it? Tap one. Then tap the check mark.",
+  "ser.i17.why": "6 − 2 is 4, but 18 − 6 is 12. The quotient is always 3.",
+  "ser.i18": "What is d? Tap one. Then tap the check mark.",
+  "ser.i18.why": "12 is spread over 3 steps.",
+  "ser.i19": "What is term 1? Tap one. Then tap the check mark.",
+  "ser.i19.why": "Two steps make 8, so d = 4. Two steps back from 11 is 3.",
+  "ser.i20": "What is the sum? Tap one. Then tap the check mark.",
+  "ser.i20.why": "7 · (8 + 32) / 2 = 140. The steps are not needed.",
+  "ser.i21": "Which numbers are these? Tap one. Then tap the check mark.",
+  "ser.i21.why": "The sum of the first n odd numbers is n².",
+  "ser.i22": "What went wrong? Tap one. Then tap the check mark.",
+  "ser.i22.why": "9 is the number of steps. The first term counts too: 10 · 24 / 2 = 120.",
+  "ser.i23": "What went wrong? Tap one. Then tap the check mark.",
+  "ser.i23.why": "4 + 49 · 5 = 249.",
+  "ser.i24": "What went wrong? Tap one. Then tap the check mark.",
+  "ser.i24.why": "50 numbers make 25 pairs: 25 · 51 = 1,275.",
+  "ser.i25": "Is Sam right? Tap one. Then tap the check mark.",
+  "ser.i25.why": "List and reversed list give n pairs. Half of that is the sum, also for 5 terms.",
+  "ser.i26": "Choose the reason. Tap one. Then tap the check mark.",
+  "ser.i26.why": "What you gain at the front you lose at the back.",
+  "ser.i27": "What do they lie on? Tap one. Then tap the check mark.",
+  "ser.i27.why": "Each step across goes up 3, so the slope is 3.",
+  "ser.i28": "What do 1, 2, 3, … miles cost? Tap one. Then tap the check mark.",
+  "ser.i28.why": "After 1 mile you pay 4 + 3.",
+  "ser.i29": "What are the first three terms? Tap one. Then tap the check mark.",
+  "ser.i29.why": "Put 1, 2 and 3 in place of n.",
+  "ser.i30": "What does (a₁ + aₙ) / 2 mean? Tap one. Then tap the check mark.",
+  "ser.i30.why": "The terms lie evenly around it. So the sum is the mean times the number of terms."
+ }
+}

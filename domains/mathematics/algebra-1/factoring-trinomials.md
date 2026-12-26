@@ -21,61 +21,82 @@ status: validated
 # Factoring Trinomials
 
 ## Core Idea
-Factoring a trinomial of the form x² + bx + c means finding two binomials (x + p)(x + q) whose product is the original trinomial. Since FOIL gives x² + (p+q)x + pq, we need p + q = b and p × q = c. For x² + 7x + 12, we need two numbers that add to 7 and multiply to 12: 3 and 4, giving (x + 3)(x + 4). When the leading coefficient is not 1 (ax² + bx + c with a > 1), techniques like the AC method or trial-and-error are used. Factoring trinomials is the reverse of FOIL and is the primary method for solving quadratic equations without the quadratic formula.
+A trinomial is a sum of three terms. To factor x² + bx + c into (x + p)(x + q), look for two numbers with the product c and the sum b. For x² + 7x + 12 they are 3 and 4, because 3 · 4 = 12 and 3 + 4 = 7. So you get (x + 3)(x + 4). If a number a stands in front of x², look for the product a · c and the sum b. Then split the middle term. Check by multiplying out.
 
 ## How It's Best Learned
-Start with simple trinomials (leading coefficient of 1) and practice finding the two numbers that satisfy the sum-and-product conditions. Use organized lists of factor pairs. Then introduce trinomials with leading coefficients greater than 1 using the AC method (multiply a × c, find factors that add to b, split the middle term, factor by grouping). Always check by FOILing the answer.
+1. Play with numbers first. Which two have product 12 and sum 7? Product −12 and sum −1?
+2. For x² + 7x + 12, write all pairs with the product 12 and add each pair.
+3. The pair with the sum 7 goes into the parentheses: (x + 3)(x + 4).
+4. Read the signs. If the last number is plus, both signs are alike. If it is minus, they differ.
+5. With a number in front, as in 2x² + 7x + 3, find the product 6 and sum 7: 6 and 1.
+6. Write 2x² + 6x + x + 3 = 2x(x + 3) + 1(x + 3) = (2x + 1)(x + 3).
+7. Multiply out as a check, and look at the x-term.
+
+If you get stuck, ask two things. Is there a common factor? Is your list of pairs complete?
 
 ## Common Misconceptions
-- Finding numbers that add to c instead of multiply to c (or vice versa).
-- Not considering negative factors when b or c is negative.
-- Struggling with the AC method — forgetting to split the middle term correctly or factor by grouping after splitting.
+- “x² − x − 12 = (x + 4)(x − 3).” That has +x. The larger number needs the minus: (x − 4)(x + 3).
+- “2 · 6 = 12, so (x + 2)(x + 6).” The sum has to fit too.
+- “2x² + 9x + 4 = (x + 8)(x + 1).” The numbers 8 and 1 only split the middle. The answer is (2x + 1)(x + 4).
+- Not every trinomial can be split. With whole numbers, x² + 5x + 3 cannot.
 
 ## Questions
 
 ```yaml
-- question: "A student factoring x² + 8x + 15 reasons: 'I need two numbers that multiply to 8 and add to 15.' What is the error, and what is the correct factorization?"
+- question: "Which two numbers do you need for x² − x − 12?"
   type: multiple-choice
   options:
-    - "The student should use the AC method since the leading coefficient is not 1. The answer is (x + 3)(x + 5)."
-    - "The student inverted the conditions. You need numbers that add to 8 and multiply to 15. The answer is (x + 3)(x + 5)."
-    - "The student's approach is correct; since no integer pair works, the trinomial is irreducible over the integers."
-    - "The student should use the quadratic formula instead of attempting to factor by inspection."
+    - "4 and −3"
+    - "−4 and 3"
+    - "−6 and 2"
+    - "−3 and −4"
   answer: 1
-  explanation: "In x² + bx + c, b comes from the sum of the two numbers and c comes from their product — because FOIL gives (x+p)(x+q) = x² + (p+q)x + pq. The most common error is reversing these roles. For x² + 8x + 15, we need p + q = 8 and p × q = 15. The pair (3, 5) satisfies both: 3 + 5 = 8 and 3 × 5 = 15, giving (x + 3)(x + 5)."
+  explanation: "You need the product −12 and the sum −1. The pair 4 and −3 has the sum 1, −6 and 2 the sum −4, and −3 and −4 the product 12."
 
-- question: "Which of the following is the correct factorization of x² − 3x − 10?"
+- question: "Which one is 2x² + 7x + 3?"
   type: multiple-choice
   options:
-    - "(x + 5)(x + 2)"
-    - "(x − 5)(x − 2)"
-    - "(x − 5)(x + 2)"
-    - "(x + 5)(x − 2)"
+    - "(2x + 3)(x + 1)"
+    - "(x + 6)(x + 1)"
+    - "(2x + 1)(x + 3)"
+    - "(2x + 7)(x + 3)"
   answer: 2
-  explanation: "We need p + q = −3 and p × q = −10. Since c is negative, one factor must be positive and one negative. Testing: (−5) + 2 = −3 ✓ and (−5)(2) = −10 ✓. So (x − 5)(x + 2) is correct. Verify by FOILing: x² + 2x − 5x − 10 = x² − 3x − 10. Option D, (x + 5)(x − 2), gives x² + 3x − 10 — the sign of b is flipped, a common error when negatives are involved."
+  explanation: "The x-term is 6x + x = 7x. The product (2x + 3)(x + 1) has 5x, and (x + 6)(x + 1) has x² without the 2."
 
-- question: "When factoring x² − 9x + 20, you should look for two negative numbers that add to −9 and multiply to 20."
+- question: "If the last number is positive and the middle one negative, both numbers in the parentheses are negative."
   type: true-false
   answer: true
-  explanation: "When c (the constant term) is positive and b (the middle coefficient) is negative, both numbers must be negative: a negative times a negative gives a positive product, and two negatives sum to a negative. For x² − 9x + 20, we need numbers that add to −9 and multiply to 20: that's −4 and −5, giving (x − 4)(x − 5). Forgetting to consider negative factors is one of the most common errors in factoring."
+  explanation: "The product is positive, so the signs are alike. The sum is negative, so both are negative, as in x² − 8x + 15 = (x − 3)(x − 5)."
 
-- question: "When the leading coefficient is greater than 1 (e.g., 2x² + 7x + 3), you can factor the trinomial by finding two numbers that add to 7 and multiply to 3."
+- question: "Every trinomial x² + bx + c with whole numbers b and c splits into two factors with whole numbers."
   type: true-false
   answer: false
-  explanation: "When a ≠ 1, you cannot simply find factors of c that add to b. The AC method is needed: multiply a × c (here, 2 × 3 = 6), then find factors of that product that add to b (here, 1 + 6 = 7). Use these to split the middle term: 2x² + x + 6x + 3, then factor by grouping: x(2x + 1) + 3(2x + 1) = (x + 3)(2x + 1). Applying the simpler method ignores the leading coefficient and produces incorrect results."
+  explanation: "The trinomial x² + 5x + 3 does not. The only positive pair for 3 is 1 and 3, and its sum is 4."
 
-- question: "Explain why factoring a trinomial of the form x² + bx + c is described as 'reversing FOIL,' and what two conditions the two numbers must satisfy."
+- question: "Why do you look for two numbers with the product c and the sum b?"
   type: short-answer
-  answer: "Factoring reverses FOIL because FOIL-ing (x + p)(x + q) produces x² + (p+q)x + pq — so b equals the sum p+q and c equals the product p×q. To factor, we find p and q such that p + q = b and p × q = c."
-  explanation: "This is why b and c play different roles: b comes from adding the two numbers while c comes from multiplying them. A student who searches for numbers that 'add to c' or 'multiply to b' has inverted the relationship. Always verify by FOILing the answer: if the result matches the original trinomial, the factors are correct."
+  answer: "Multiplying gives (x + p)(x + q) = x² + (p + q)x + pq. So the sum stands in front of x, and the product is the last number."
+  explanation: "Factoring reads this line backwards. For x² + 7x + 12 it is 3 + 4 and 3 · 4."
 ```
 
 ## Explainer
 
-Factoring trinomials is the reverse of the FOIL process you already know. When you multiplied (x + 3)(x + 4) using FOIL, you got x² + 7x + 12. Factoring runs that process backward: given x² + 7x + 12, find the two binomials. Because FOIL produces a coefficient of x equal to the sum of the two constants, and a constant term equal to their product, the problem reduces to: find two numbers p and q such that p + q = 7 and p × q = 12.
+Multiply (x + 3)(x + 4) and you get x² + 7x + 12. The sum 3 + 4 ends up in the middle, and the product 3 · 4 at the end. So factoring is a puzzle: find two numbers with the right product and the right sum.
 
-The most reliable approach is systematic: list factor pairs of 12 — (1, 12), (2, 6), (3, 4) — and check which pair sums to 7. The pair (3, 4) works: 3 + 4 = 7 and 3 × 4 = 12, so x² + 7x + 12 = (x + 3)(x + 4). Negative signs follow the same logic with signed numbers. For x² − x − 12, you need p + q = −1 and p × q = −12. The pair (3, −4) works: 3 + (−4) = −1 and 3 × (−4) = −12, giving (x + 3)(x − 4). When c is negative, one factor must be positive and one negative; when c is positive and b is negative, both factors are negative.
+The signs tell you a lot before you try. If the last number is plus, both numbers have the same sign as the middle term. If it is minus, one is positive and one negative.
 
-When the leading coefficient is not 1 — say 2x² + 7x + 3 — the **AC method** extends the same idea. Multiply the leading coefficient by the constant: 2 × 3 = 6. Find two numbers that multiply to 6 and add to 7: those are 1 and 6. Use these to split the middle term: 2x² + x + 6x + 3. Now factor by grouping — the GCF work you already know: x(2x + 1) + 3(2x + 1) = (x + 3)(2x + 1). The grouping step works precisely because both pairs share the binomial factor (2x + 1).
+Here is a full example: x² + 2x − 15.
 
-Always verify by FOILing your answer — this habit catches sign errors immediately. Factoring trinomials builds directly into solving quadratic equations: once you write ax² + bx + c as a product of two binomials, the **zero product property** lets you find roots by setting each factor to zero. A trinomial that doesn't factor over the integers is called **irreducible over ℤ** and requires the quadratic formula, which you'll encounter next.
+The pairs with the product −15 are 1 and −15, −1 and 15, 3 and −5, and −3 and 5. Their sums are −14, 14, −2 and 2. The pair −3 and 5 fits:
+(x − 3)(x + 5)
+
+Check by multiplying: x² + 5x − 3x − 15 = x² + 2x − 15. Or test x = 10: the first line gives 105, and 7 · 15 = 105.
+
+Sometimes a number stands in front, as in 3x² + 10x + 8. Now you need the product 3 · 8 = 24 and the sum 10. That is 6 and 4. Split the middle term and group:
+3x² + 6x + 4x + 8
+3x(x + 2) + 4(x + 2)
+(3x + 4)(x + 2)
+
+If no pair fits, the trinomial does not split with whole numbers. That happens with x² + 5x + 3.
+
+Always look for a common factor first. It makes the numbers smaller, as in 4x² + 20x + 24 = 4(x² + 5x + 6) = 4(x + 2)(x + 3).

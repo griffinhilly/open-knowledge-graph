@@ -1,0 +1,173 @@
+{
+ "title": "Exponential functions and their graphs",
+ "intro": "You are learning about rules that multiply by the same number at every step, and about their curves.",
+ "errors": {
+  "adds-instead-of-multiplying-each-step": {
+   "means": "You took a fixed amount for a fixed factor. Each step multiplies what is there at that moment.",
+   "next": "Divide each value by the one before it."
+  },
+  "goes-by-halves-of-x": {
+   "means": "You halved x or y instead of undoing the power.",
+   "next": "Go back one step at a time, halving the value once per step."
+  },
+  "lets-it-reach-zero": {
+   "means": "You let the values reach 0. Half of something above 0 is still something.",
+   "next": "Halve 1 ten times and look at the last number."
+  },
+  "makes-a-negative-exponent-negative": {
+   "means": "You made the value negative. A negative exponent means divide by the power.",
+   "next": "Work out 2², 2¹, 2⁰ and 2⁻¹ in a row."
+  },
+  "misses-that-power-zero-is-one": {
+   "means": "You took the value for another x as the start. At x = 0 the power is 1.",
+   "next": "Put x = 0 into the rule."
+  },
+  "misses-the-real-slip": {
+   "means": "You named a step that is right, or passed over the wrong one.",
+   "next": "Compare each line with the line above it."
+  },
+  "mixes-up-growth-and-shrinking": {
+   "means": "You let it grow where it shrinks, or the reverse. A factor below 1 makes a number smaller.",
+   "next": "Multiply 100 by the factor and look."
+  },
+  "mixes-up-two-terms": {
+   "means": "You took one word or number for the one beside it.",
+   "next": "Say in your own words what each one means."
+  },
+  "multiplies-base-and-exponent-here": {
+   "means": "You multiplied by the number of steps. The exponent counts how often the factor is used.",
+   "next": "Write all the factors out."
+  },
+  "says-none-too-soon": {
+   "means": "There is an answer, although it may look unusual.",
+   "next": "Put a few numbers in and look again."
+  },
+  "slips-in-the-arithmetic": {
+   "means": "Your plan may be right, but one product or sum is off.",
+   "next": "Work that step out again on paper."
+  },
+  "swaps-start-and-factor": {
+   "means": "You took the factor for the start. The number in front is the start.",
+   "next": "Put x = 0 in and see what is left."
+  },
+  "takes-one-fitting-example-for-proof": {
+   "means": "You picked a pair that fits by chance. One fitting pair proves nothing.",
+   "next": "Check whether your pair breaks the claim."
+  },
+  "takes-the-change-for-the-factor": {
+   "means": "You used the percent that changes. The factor shows what you have afterward.",
+   "next": "Ask how much of 100 is there after one step."
+  },
+  "takes-the-x-axis-every-time": {
+   "means": "You named the x-axis, although the graph was moved.",
+   "next": "See what the power comes close to far on the left, then add the last number."
+  },
+  "trusts-a-rule-that-fails": {
+   "means": "You took a statement as true in every case. It holds only in some.",
+   "next": "Look for one case where it fails."
+  }
+ },
+ "tasks": {
+  "power-first": {
+   "title": "The power first",
+   "about": "This checks that you can work out a value: the power first, then the number in front. Type a number."
+  },
+  "graph-for-the-rule": {
+   "title": "Graph for the rule",
+   "about": "This checks that you can match a rule to its curve. Look at x = 0 first, then see where the curve comes near the x-axis."
+  },
+  "times-the-same-each-step": {
+   "title": "Times the same each step",
+   "about": "This checks that you can use growth and shrinking by a fixed factor."
+  },
+  "coins-that-drop-out": {
+   "title": "Coins that drop out",
+   "materials": "{c} coins of any kind, or {c} paper slips with a dot on one side. A pencil and squared paper.",
+   "setup": "Make a table with two rows: the throw number x, and the coins left y. At x = 0, y is {c}.",
+   "say": "Shake the coins and lay them on the table. Take away every coin that shows heads, or the dot. Write down how many are left.\nThrow the rest again. Go on until 1 or 0 coins are left.\nDraw your points, with x across and y up. Beside them, draw the points of the rule y = {r}. Check them: {v}.\nWhere do your points and the rule lie close together, and where not? Say why the rule never gives 0 and your coins can.",
+   "watch": [
+    {
+     "see": "If your numbers are not exactly half each time:",
+     "means": "Chance decides each throw, and the rule tells what happens on average.",
+     "next": "Do the whole activity three times, and take the mean for each throw."
+    },
+    {
+     "see": "If you took the same number away each time:",
+     "means": "That makes a straight line, not a halving.",
+     "next": "Take away only the coins that show heads."
+    },
+    {
+     "see": "When the curve gets flatter to the right:",
+     "means": "Fewer coins are left, so fewer can drop out.",
+     "next": "Compare how many drop out of 100 coins and out of 4."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "gro.i1": "Which rule fits? Tap one. Then tap the check mark.",
+  "gro.i1.why": "At x = 0 it is 5, and each step doubles it.",
+  "gro.i2": "Is this exponential? Tap one. Then tap the check mark.",
+  "gro.i2.why": "Exponential means multiplied by the same number each time. Here the same number is added.",
+  "gro.i3": "Which rule fits? Tap one. Then tap the check mark.",
+  "gro.i3.why": "Each step halves the value. At x = 2 the rule with −40x would already give 0.",
+  "gro.i4": "Where does the graph cross the y-axis? Tap one. Then tap the check mark.",
+  "gro.i4.why": "The y-axis is at x = 0. There 3⁰ is 1, so y is 7.",
+  "gro.i5": "What is y at x = −3? Tap one. Then tap the check mark.",
+  "gro.i5.why": "2⁻³ is 1 divided by 2³, so it is small but above 0.",
+  "gro.i6": "At which x is y equal to 32? Tap one. Then tap the check mark.",
+  "gro.i6.why": "2 · 2 · 2 · 2 · 2 is 32: five factors.",
+  "gro.i7": "What is right? Tap one. Then tap the check mark.",
+  "gro.i7.why": "1 divided by a huge number is tiny. It is never 0 and never negative.",
+  "gro.i8": "Is Nia right? Tap one. Then tap the check mark.",
+  "gro.i8.why": "Halving a number above 0 always leaves something above 0.",
+  "gro.i9": "Which is greater at x = 3? Tap one. Then tap the check mark.",
+  "gro.i9.why": "3² is 9 and 2³ is 8. The exponential one wins only later.",
+  "gro.i10": "Which is greater at x = 10? Tap one. Then tap the check mark.",
+  "gro.i10.why": "2¹⁰ is 1,024 and 10² is 100.",
+  "gro.i11": "At which of these x are the two equal? Tap one. Then tap the check mark.",
+  "gro.i11.why": "4² is 16 and 2⁴ is 16.",
+  "gro.i12": "Which one is the same for every x? Tap one. Then tap the check mark.",
+  "gro.i12.why": "1/2 is 2⁻¹, so the power is 2⁻ˣ. Its graph is the mirror image of the graph of 2ˣ across the y-axis.",
+  "gro.i13": "How much is it after 3 hours? Tap one. Then tap the check mark.",
+  "gro.i13.why": "2 · 2³ = 2 · 8 = 16. Only the first hours follow this rule.",
+  "gro.i14": "How much is left after 2 hours? Tap one. Then tap the check mark.",
+  "gro.i14.why": "100 → 90 → 81. The second tenth is a tenth of 90.",
+  "gro.i15": "When was it half full? Tap one. Then tap the check mark.",
+  "gro.i15.why": "One week before the end it was half as large.",
+  "gro.i16": "How thick is the pile? Tap one. Then tap the check mark.",
+  "gro.i16.why": "Each fold doubles it: 0.1 · 2⁵ = 0.1 · 32.",
+  "gro.i17": "How much light passes 4 panes? Tap one. Then tap the check mark.",
+  "gro.i17.why": "(1/2)⁴ = 1/16. Each pane halves what is left.",
+  "gro.i18": "Which rule fits? Tap one. Then tap the check mark.",
+  "gro.i18.why": "100% stay and 10% come on top. That is 110%, the factor 1.1.",
+  "gro.i19": "Which rule fits? Tap one. Then tap the check mark.",
+  "gro.i19.why": "90% stay each year, so the factor is 0.9.",
+  "gro.i20": "What happens to y with each step to the right? Tap one. Then tap the check mark.",
+  "gro.i20.why": "0.5 is the factor, not an amount to take away.",
+  "gro.i21": "Which one shrinks an amount? Tap one. Then tap the check mark.",
+  "gro.i21.why": "Only a factor below 1 makes it smaller. The factor 1 changes nothing.",
+  "gro.i22": "Why is this not called an exponential function? Tap one. Then tap the check mark.",
+  "gro.i22.why": "1 times 1 stays 1, so the graph is a level line.",
+  "gro.i23": "Why must the base be above 0? Tap one. Then tap the check mark.",
+  "gro.i23.why": "(−2)² is 4, so they are not all negative. But at 1/2 you would need the square root of −2.",
+  "gro.i24": "What went wrong? Tap one. Then tap the check mark.",
+  "gro.i24.why": "The power belongs to 3 only: 4 · 9 = 36.",
+  "gro.i25": "What went wrong? Tap one. Then tap the check mark.",
+  "gro.i25.why": "The second half is taken from 100, not from 200.",
+  "gro.i26": "Which line does the graph come close to on the left? Tap one. Then tap the check mark.",
+  "gro.i26.why": "2ˣ goes to 0 on the left, so 2ˣ + 3 goes to 3.",
+  "gro.i27": "Where does the graph lie? Tap one. Then tap the check mark.",
+  "gro.i27.why": "2ˣ is always above 0, so its opposite is always below.",
+  "gro.i28": "What is b? Tap one. Then tap the check mark.",
+  "gro.i28.why": "a is 4. One step makes 12 out of 4, so the factor is 12/4.",
+  "gro.i29": "What is b? Tap one. Then tap the check mark.",
+  "gro.i29.why": "Two steps together give the factor 1/9. One step is its square root, 1/3.",
+  "gro.i30": "Which pair shows that Kim is wrong? Tap one. Then tap the check mark.",
+  "gro.i30.why": "From 2 to 4 the x doubles, but y becomes 4 times as large. From 1 to 2 it fits by chance.",
+  "gro.i31": "How many more does B give on day 5? Tap one. Then tap the check mark.",
+  "gro.i31.why": "A gives 50 on day 5. B gives 10 · 2⁴ = 160.",
+  "gro.i32": "Between x = 7 and x = 8, y is multiplied by what? Tap one. Then tap the check mark.",
+  "gro.i32.why": "Every step of 1 multiplies by the base, near the start and far out alike."
+ }
+}

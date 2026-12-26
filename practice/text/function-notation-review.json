@@ -1,0 +1,160 @@
+{
+ "title": "Function notation",
+ "intro": "You are learning to read and write f(x) and the expressions around it. The whole input goes in wherever the rule has x.",
+ "errors": {
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "May be a guess.",
+   "next": "Say in your own words what is asked."
+  },
+  "reads-f-as-a-factor": {
+   "means": "f is the name of a rule.",
+   "next": "Say “f of x” and do what the rule says."
+  },
+  "changes-the-output-for-the-input": {
+   "means": "What stands inside the parentheses happens first.",
+   "next": "Point at the parentheses: is the change inside or outside?"
+  },
+  "replaces-only-one-x": {
+   "means": "Every x stands for the same whole input.",
+   "next": "Write the rule with empty boxes in place of x, then fill every box."
+  },
+  "loses-a-sign": {
+   "means": "A minus reaches the whole input.",
+   "next": "Put the input in parentheses first."
+  },
+  "swaps-input-and-output": {
+   "means": "f(3) = 5 has the input 3 and the output 5.",
+   "next": "Write “in” and “out” over the numbers."
+  },
+  "goes-by-the-letter": {
+   "means": "The letter is only a name.",
+   "next": "Compare the values for the same input."
+  },
+  "reads-the-minus-one-as-a-power": {
+   "means": "f⁻¹ undoes f.",
+   "next": "Ask which input gives this value."
+  }
+ },
+ "tasks": {
+  "put-it-in": {
+   "title": "Put it in",
+   "about": "This checks that you can work out the value a rule gives for a number."
+  },
+  "inside-or-outside": {
+   "title": "Inside or outside",
+   "about": "This checks that you can read, build and compare expressions in function notation and find slips."
+  },
+  "does-it-hold-for-every-rule": {
+   "title": "True for every rule?",
+   "materials": "paper; a pencil",
+   "setup": "The equation: {q}\nYour rules: f(x) = 3x, f(x) = 3x + 1, f(x) = x², and one of your own.",
+   "say": "Guess for which rules it holds for every x.\nFor each rule write the left side and the right side with x and simplify both.\nIf they differ, give one number x that shows it.\nWhat do the rules for which it holds have in common?\nWhy is one failing x enough, and why are ten fitting ones not?\nCompare. Check afterwards: {a}.",
+   "watch": [
+    {
+     "see": "If left and right agree for your number, but not in letters:",
+     "means": "You hit a lucky x.",
+     "next": "Try another number, such as 5 or −1."
+    },
+    {
+     "see": "If you wrote f · x somewhere:",
+     "means": "f is a name and not a number.",
+     "next": "Write the rule with an empty box and put the input into it."
+    },
+    {
+     "see": "If you found another rule for which it holds:",
+     "means": "There may be more than the three can show; the absolute value function is one for doubling.",
+     "next": "Check your rule with a negative x too."
+    }
+   ]
+  },
+  "a-sentence-for-each-sign": {
+   "title": "A sentence for each sign",
+   "materials": "paper; a pencil",
+   "setup": "The function: {s}",
+   "say": "Write in words what these say, with units: f(3), f(3) = 20, f(x) = 20, f(x + 1), f(x) + 1, f(5) − f(3).\nWhich of them are numbers, which are claims, which ask for an x?\nWrite a sentence about the situation in words, then in signs.\nSay why f(x + 1) and f(x) + 1 differ here. Check afterwards: {d}.",
+   "watch": [
+    {
+     "see": "If f(x + 1) and f(x) + 1 got the same sentence:",
+     "means": "One changes the input, the other the output.",
+     "next": "Write the unit of what is added."
+    },
+    {
+     "see": "If you have no unit for the input:",
+     "means": "Then nobody knows what the 3 counts.",
+     "next": "Begin with “after 3 …” or “for 3 …”."
+    },
+    {
+     "see": "If f(3) = 20 is impossible in your situation:",
+     "means": "That is a fine finding: a claim may be false.",
+     "next": "Say why it cannot be."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "fno.i1": "What is f(a + 2)? Tap one. Then tap the check mark.",
+  "fno.i1.why": "4(a + 2) − 7 = 4a + 8 − 7.",
+  "fno.i2": "What is f(a) + 2? Tap one. Then tap the check mark.",
+  "fno.i2.why": "First the rule, 4a − 7. Then 2 is added.",
+  "fno.i3": "What is f(x + 3)? Tap one. Then tap the check mark.",
+  "fno.i3.why": "(x + 3)² has a middle term, 6x.",
+  "fno.i4": "What is f(−2)? Tap one. Then tap the check mark.",
+  "fno.i4.why": "(−2)² − (−2) = 4 + 2.",
+  "fno.i5": "What is f(a + 1)? Tap one. Then tap the check mark.",
+  "fno.i5.why": "(a + 1)² − (a + 1) = a² + 2a + 1 − a − 1.",
+  "fno.i6": "What is f(12)? Tap one. Then tap the check mark.",
+  "fno.i6.why": "The rule gives 5 for every input.",
+  "fno.i7": "Which one is the same as f(x + 1)? Tap one. Then tap the check mark.",
+  "fno.i7.why": "2(x + 1) = 2x + 2. The input grows by 1, the output by 2.",
+  "fno.i8": "What is g(3 − x)? Tap one. Then tap the check mark.",
+  "fno.i8.why": "3 − (3 − x) = 3 − 3 + x.",
+  "fno.i9": "Are f and h different functions? (same allowed inputs) Tap one. Then tap the check mark.",
+  "fno.i9.why": "For every input both give the square. Letters are names.",
+  "fno.i10": "Which point lies on the graph of f? Tap one. Then tap the check mark.",
+  "fno.i10.why": "Input across, output up.",
+  "fno.i11": "What is f(3)? Tap one. Then tap the check mark.",
+  "fno.i11.why": "Look for 3 in the row of inputs and read below it. 4 is the input that gives 3.",
+  "fno.i12": "For which x is f(x) = 1? Tap one. Then tap the check mark.",
+  "fno.i12.why": "Here the output is given, and the input is asked for. 1 stands below the input 2.",
+  "fno.i13": "What is f(f(1))? Tap one. Then tap the check mark.",
+  "fno.i13.why": "f(1) = 4, and f(4) = 3.",
+  "fno.i14": "For which x is f(x) = 0? Tap one. Then tap the check mark.",
+  "fno.i14.why": "2x + 6 = 0. The value f(0) = 6 answers another question.",
+  "fno.i15": "Which one is true for every x? Tap one. Then tap the check mark.",
+  "fno.i15.why": "3(x + 1) + 1 = 3x + 4. But f(2x) = 6x + 1 and 2 · f(x) = 6x + 2.",
+  "fno.i16": "What is f(5) − f(3)? Tap one. Then tap the check mark.",
+  "fno.i16.why": "25 − 9. f(5 − 3) = f(2) = 4 is something else.",
+  "fno.i17": "What is f(x + h) − f(x)? Tap one. Then tap the check mark.",
+  "fno.i17.why": "(x + h)² + 1 − x² − 1.",
+  "fno.i18": "What does C(200) = 14 say? Tap one. Then tap the check mark.",
+  "fno.i18.why": "The number in the parentheses is the input, the number of copies.",
+  "fno.i19": "What does C(n + 10) − C(n) stand for? Tap one. Then tap the check mark.",
+  "fno.i19.why": "The first 10 copies may cost more or less than the next 10. The expression compares n + 10 with n.",
+  "fno.i20": "Which sentence says “At 6 it was 4 degrees warmer than at midnight”? Tap one. Then tap the check mark.",
+  "fno.i20.why": "The 4 is added to an output, a temperature.",
+  "fno.i21": "What does P(t) = 9,000 ask for? Tap one. Then tap the check mark.",
+  "fno.i21.why": "The output is given, the input t is looked for.",
+  "fno.i22": "What is f⁻¹(10)? Tap one. Then tap the check mark.",
+  "fno.i22.why": "f⁻¹ undoes f: which input gives 10? The −1 is no exponent here.",
+  "fno.i23": "What is f(1/4)? Tap one. Then tap the check mark.",
+  "fno.i23.why": "1 divided by 1/4.",
+  "fno.i24": "Which point is on the graph of g(x) = f(x) + 3? Tap one. Then tap the check mark.",
+  "fno.i24.why": "g(2) = f(2) + 3 = 10. The input stays.",
+  "fno.i25": "Which point is on the graph of g(x) = f(x + 3)? Tap one. Then tap the check mark.",
+  "fno.i25.why": "g(−1) = f(−1 + 3) = f(2) = 7. The graph moves to the left.",
+  "fno.i26": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "fno.i26.why": "Without parentheses only 2 is squared. (−2)² + 6 = 10.",
+  "fno.i27": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "fno.i27.why": "2a − 2 + 5 = 2a + 3.",
+  "fno.i28": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "fno.i28.why": "f(25) = 5. A rule cannot be split over a sum, except for rules of the form f(x) = kx and a few strange ones."
+ }
+}

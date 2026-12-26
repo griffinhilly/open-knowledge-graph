@@ -1,0 +1,616 @@
+{
+ "topic": "quadratic-formula",
+ "learner": "self",
+ "understand": {
+  "formula": "ax² + bx + c = 0 has the solutions x = (−b ± √(b² − 4ac)) / (2a)",
+  "zero first": "one side must be 0 before you read a, b and c, each with its sign",
+  "whole top": "the 2a divides the whole top, not only the root",
+  "two": "± stands for two calculations, one with plus and one with minus",
+  "under the root": "above 0: two solutions; 0: one; below 0: no real solution",
+  "choice": "it always works; if you see the factors, factoring is quicker",
+  "exact": "3 + √2 is exact, 4.41 is rounded"
+ },
+ "can": {
+  "inside": {
+   "claim": "produce",
+   "does": "works out b² − 4ac with the right signs"
+  },
+  "solve": {
+   "claim": "produce",
+   "does": "finds all solutions when a number stands in front of x²"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "reads a, b and c, keeps the signs, finishes the fraction, chooses the way and finds slips"
+  },
+  "side": {
+   "claim": "explain",
+   "does": "finds a side with the formula, draws the rectangle and checks the area"
+  }
+ },
+ "errors": {
+  "reads-before-it-is-zero": {
+   "looks": "reads a, b and c before one side is 0",
+   "suggests": "the formula is made for … = 0",
+   "next": "bring all to one side"
+  },
+  "divides-the-root-only": {
+   "looks": "divides only the root by 2a",
+   "suggests": "the bar goes under the whole top",
+   "next": "write the long fraction bar"
+  },
+  "forgets-the-minus-in-front-of-b": {
+   "looks": "forgets the minus in front of b",
+   "suggests": "the formula begins with −b",
+   "next": "if b is −6, then −b is 6"
+  },
+  "divides-by-two-only": {
+   "looks": "divides by 2 and forgets a",
+   "suggests": "the bottom is 2a",
+   "next": "write 2 · a with its number"
+  },
+  "splits-the-root": {
+   "looks": "takes the root of each part by itself",
+   "suggests": "√(9 + 16) is 5, not 7",
+   "next": "finish what is under the root first"
+  },
+  "thinks-only-one-way-is-right": {
+   "looks": "thinks that only one way is allowed",
+   "suggests": "both ways give the same solutions",
+   "next": "solve it both ways"
+  },
+  "drops-the-last-product": {
+   "looks": "leaves 4ac out",
+   "suggests": "b² is only the first part",
+   "next": "write b² − 4 · a · c with all numbers"
+  },
+  "reads-a-lone-letter-as-zero": {
+   "looks": "takes a lone x for 0",
+   "suggests": "−x is −1 times x",
+   "next": "write the 1 in front of it"
+  },
+  "takes-c-for-b": {
+   "looks": "takes the wrong number for b",
+   "suggests": "b stands in front of x",
+   "next": "write 0 · x where nothing stands"
+  },
+  "halves-instead-of-the-root": {
+   "looks": "halves instead of taking the root",
+   "suggests": "12.5 · 12.5 is not 25",
+   "next": "which number times itself gives 25?"
+  },
+  "thinks-zero-means-none-under": {
+   "looks": "leaves the root away because it cannot be taken",
+   "suggests": "a negative number under the root means: no real solution",
+   "next": "look at 4 − 20"
+  },
+  "gives-up-at-a-root": {
+   "looks": "takes a root for a sign that there is no solution",
+   "suggests": "√3 is a number, about 1.73",
+   "next": "put it in and work it out"
+  },
+  "forgets-the-two-below": {
+   "looks": "divides by a and forgets the 2",
+   "suggests": "the bottom is 2a",
+   "next": "write 2 · a with its number"
+  },
+  "divides-by-x-and-loses-zero": {
+   "looks": "divides by x",
+   "suggests": "x may be 0, and x stays in the equation",
+   "next": "bring all to one side"
+  },
+  "keeps-an-answer-the-story-forbids": {
+   "looks": "keeps a solution that makes no sense in the story",
+   "suggests": "a width is not negative",
+   "next": "read the story once more"
+  },
+  "gives-the-root-part-only": {
+   "looks": "looks only at the part with the root",
+   "suggests": "the number in front of it belongs to the solution",
+   "next": "write out both solutions as sums"
+  },
+  "drops-a-part": {
+   "looks": "leaves the 1 out",
+   "suggests": "the ball started 1 meter above the ground",
+   "next": "put in t = 0"
+  },
+  "takes-a-rounded-number-for-exact": {
+   "looks": "takes a rounded number for exact",
+   "suggests": "more digits come after it",
+   "next": "square 1.41 and compare with 2"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "under-the-root-first",
+   "can": "inside",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "quadratic",
+   "items": 8,
+   "params": {
+    "forms": [
+     "discriminant"
+    ]
+   },
+   "typing": "type one number, with a minus if it is below zero"
+  },
+  {
+   "id": "solve-with-the-formula",
+   "can": "solve",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "quadratic",
+   "items": 8,
+   "params": {
+    "forms": [
+     "lead"
+    ]
+   },
+   "typing": "type all solutions with a comma between them, in any order; fractions such as −3/4 are fine"
+  },
+  {
+   "id": "one-formula-two-answers",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "qform",
+    "items": [
+     {
+      "id": "i1",
+      "show": "2x² + 3x − 5 = 0",
+      "a": "49",
+      "no": {
+       "−31": "takes-the-wrong-sign",
+       "9": "drops-the-last-product"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "x² − 6x + 4 = 0",
+      "a": "6",
+      "no": {
+       "−6": "forgets-the-minus-in-front-of-b",
+       "−3": "forgets-the-minus-in-front-of-b"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "x² + 5x = 3",
+      "a": "−3",
+      "no": {
+       "3": "reads-before-it-is-zero",
+       "0": "reads-before-it-is-zero"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "3x² − x − 2 = 0",
+      "a": "3, −1 and −2",
+      "no": {
+       "3, 1 and 2": "loses-the-minus",
+       "3, 0 and −2": "reads-a-lone-letter-as-zero"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "x² − 7 = 0",
+      "a": "0",
+      "no": {
+       "−7": "takes-c-for-b",
+       "1": "takes-c-for-b"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "x = (6 ± 0) / 2",
+      "a": "only 3",
+      "no": {
+       "3 and −3": "thinks-there-are-always-two",
+       "There are none.": "thinks-zero-means-none"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "x = (−3 ± 7) / 4",
+      "a": "1 and −5/2",
+      "no": {
+       "1 and −1": "just-changes-the-sign-of-the-first-answer",
+       "4 and −10": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "x = (6 ± √8) / 2",
+      "a": "3 ± √2",
+      "no": {
+       "3 ± √8": "divides-one-part-only",
+       "6 ± √4": "divides-the-root-only"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "√(9 + 16)",
+      "a": "5",
+      "no": {
+       "7": "splits-the-root",
+       "12.5": "halves-instead-of-the-root"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "x² + 2x + 5 = 0",
+      "a": "There is no real solution.",
+      "no": {
+       "The solutions are 1 and −3.": "loses-the-minus",
+       "The solution is −1.": "thinks-zero-means-none-under"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "x² − 5x + 6 = 0",
+      "a": "factoring, 2 and 3 are seen at once",
+      "no": {
+       "only the formula is allowed here": "thinks-only-one-way-is-right",
+       "neither, there is no solution": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "x² + 3x − 7 = 0",
+      "a": "No pair of whole numbers fits.",
+      "no": {
+       "It has a minus in it.": "may-be-guessing",
+       "It has no solution.": "gives-up-at-a-root"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "(3 ± √5) / 2, and √5 is about 2.24",
+      "a": "2.62 and 0.38",
+      "no": {
+       "4.12 and 1.88": "divides-the-root-only",
+       "2.62 and −2.62": "just-changes-the-sign-of-the-first-answer"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "b = −4",
+      "a": "16",
+      "no": {
+       "−16": "keeps-a-square-negative",
+       "−8": "doubles-instead-of-squaring"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "−4ac with a = 2 and c = −5",
+      "a": "40",
+      "no": {
+       "−40": "takes-the-wrong-sign",
+       "−7": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "3x² + 2x − 4 = 0",
+      "a": "6",
+      "no": {
+       "2": "divides-by-two-only",
+       "3": "forgets-the-two-below"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "4x² = 12x − 9",
+      "a": "write 4x² − 12x + 9 = 0",
+      "no": {
+       "take a = 4, b = 12, c = −9": "reads-before-it-is-zero",
+       "divide both sides by x": "divides-by-x-and-loses-zero"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Is 2 + √3 a solution of x² − 4x + 1 = 0?",
+      "a": "It gives 0, so yes.",
+      "no": {
+       "It gives −4√3, so no.": "squares-each-part-only",
+       "√3 is not whole, so no.": "gives-up-at-a-root"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "x² + bx + c = 0 has the solutions 1 + √6 and 1 − √6.",
+      "a": "2",
+      "no": {
+       "2√6": "takes-the-wrong-sign",
+       "0": "gives-the-root-part-only"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A rectangle is 2 cm longer than wide. Its area is 10 cm².\nw² + 2w − 10 = 0 gives w = −1 ± √11.",
+      "a": "about 2.3 cm",
+      "no": {
+       "about −4.3 cm": "keeps-an-answer-the-story-forbids",
+       "about 4.3 cm": "gives-the-other-number"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A ball is 1 + 12t − 5t² meters high after t seconds.",
+      "a": "the height 1 + 12t − 5t²",
+      "no": {
+       "the time t": "swaps-the-two-numbers",
+       "only 12t − 5t²": "drops-a-part"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: x² − 4x − 5 = 0\nLine 2: x = (−4 ± √(16 + 20)) / 2\nLine 3: x = (−4 ± 6) / 2\nLine 4: x = 1 or x = −5",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: x² + 6x + 2 = 0\nLine 2: x = (−6 ± √28) / 2\nLine 3: x = −6 ± √7",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: 2x² − 7x + 3 = 0\nLine 2: x = (7 ± √(49 − 24)) / 4\nLine 3: x = (7 ± 5) / 4\nLine 4: x = 3 or x = 1/2",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 4": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: x² + 3x = 10\nLine 2: a = 1, b = 3, c = 10\nLine 3: 9 − 40 = −31, so no solution",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "x² − 2x − 1 = 0 has the solutions 1 ± √2. √2 is about 1.4.",
+      "a": "2 and 3",
+      "no": {
+       "1 and 2": "gives-the-root-part-only",
+       "0 and 1": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The graph of y = x² − 6x + 7 has its vertex at x = 3.",
+      "a": "equally far left and right of 3",
+      "no": {
+       "one at 3 and one at −3": "just-changes-the-sign-of-the-first-answer",
+       "both to the right of 3": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The formula works for ax² + bx + c = 0.",
+      "a": "0",
+      "no": {
+       "1": "does-not-test-the-claim",
+       "−1": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "−x² + 4x − 1 = 0 and x² − 4x + 1 = 0",
+      "a": "yes, only the signs are turned",
+      "no": {
+       "no, a is different": "does-not-test-the-claim",
+       "no, one has none": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "x = 3 ± √2",
+      "a": "just this one",
+      "no": {
+       "4.41 and 1.59": "takes-a-rounded-number-for-exact",
+       "4.4142 and 1.5858": "takes-a-rounded-number-for-exact"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-side-that-is-not-whole",
+   "can": "side",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "2",
+      "a": "10",
+      "n": "2 and 3",
+      "z": "w² + 2w − 10 = 0",
+      "u": "44",
+      "q": "6.6",
+      "f": "(−2 ± 6.6) / 2, so 2.3 or −4.3",
+      "m": "9.9"
+     },
+     {
+      "d": "4",
+      "a": "10",
+      "n": "1 and 2",
+      "z": "w² + 4w − 10 = 0",
+      "u": "56",
+      "q": "7.5",
+      "f": "(−4 ± 7.5) / 2, so 1.75 or −5.75; with more decimals 1.74 and −5.74, so 1.7 for the drawing",
+      "m": "9.7"
+     },
+     {
+      "d": "1",
+      "a": "15",
+      "n": "3 and 4",
+      "z": "w² + w − 15 = 0",
+      "u": "61",
+      "q": "7.8",
+      "f": "(−1 ± 7.8) / 2, so 3.4 or −4.4",
+      "m": "14.96"
+     },
+     {
+      "d": "3",
+      "a": "20",
+      "n": "3 and 4",
+      "z": "w² + 3w − 20 = 0",
+      "u": "89",
+      "q": "9.4",
+      "f": "(−3 ± 9.4) / 2, so 3.2 or −6.2",
+      "m": "19.8"
+     }
+    ]
+   },
+   "materials": "a ruler, paper, a pencil; a calculator is allowed",
+   "setup": "a rectangle is {d} cm longer than it is wide and has an area of {a} cm²",
+   "ask": "try whole numbers for the width w; between which two does it lie? ({n}) | write the equation and bring it to zero ({z}) | what are a, b and c? work out what is under the root ({u}) | find the root by trying: which number with one decimal comes closest? ({q}) | finish the formula ({f}); which of the two solutions is a width? | draw the rectangle and multiply its measured sides: about {m} cm²; why not exactly {a}? | say in one sentence when you would take the formula and when factoring",
+   "watch": [
+    {
+     "see": "the width is negative",
+     "means": "the solution with the minus is no length",
+     "next": "take the plus"
+    },
+    {
+     "see": "the width is far from your first guess",
+     "means": "the −b was not halved, or a sign is wrong",
+     "next": "write the long fraction bar once more"
+    },
+    {
+     "see": "the area is a little off",
+     "means": "the side was rounded to millimeters",
+     "next": "try with two decimals"
+    },
+    {
+     "see": "you tried to factor it",
+     "means": "no pair of whole numbers fits here",
+     "next": "write the pairs for the last number"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "fresh equations whose solutions keep a root": "no generator; the statement game has ten",
+  "why the formula is true": "completing the square, a later page; the check by putting in stands here"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/10-3-solve-quadratic-equations-using-the-quadratic-formula"
+ ],
+ "lines": {
+  "qform.i1": "What stands under the root? Tap one. Then tap the check mark.",
+  "qform.i1.why": "3² − 4 · 2 · (−5) = 9 + 40.",
+  "qform.i2": "What is −b? Tap one. Then tap the check mark.",
+  "qform.i2.why": "b is −6, so −b is 6.",
+  "qform.i3": "What is c? Tap one. Then tap the check mark.",
+  "qform.i3.why": "First x² + 5x − 3 = 0.",
+  "qform.i4": "What are a, b and c? Tap one. Then tap the check mark.",
+  "qform.i4.why": "−x is −1 · x. The signs belong to the numbers.",
+  "qform.i5": "What is b? Tap one. Then tap the check mark.",
+  "qform.i5.why": "There is no x-term. x² − 7 = 0 gives √7 and −√7.",
+  "qform.i6": "What are the solutions? Tap one. Then tap the check mark.",
+  "qform.i6.why": "6 + 0 and 6 − 0 are the same. The equation is x² − 6x + 9 = 0.",
+  "qform.i7": "What are the solutions? Tap one. Then tap the check mark.",
+  "qform.i7.why": "4/4 = 1 and −10/4 = −5/2. The equation is 2x² + 3x − 5 = 0.",
+  "qform.i8": "What is it, made as simple as it gets? Tap one. Then tap the check mark.",
+  "qform.i8.why": "√8 = 2√2, and both parts are divided by 2.",
+  "qform.i9": "What is it? Tap one. Then tap the check mark.",
+  "qform.i9.why": "First add: √25. So finish what is under the root before you take it.",
+  "qform.i10": "What does the formula show? Tap one. Then tap the check mark.",
+  "qform.i10.why": "Under the root stands 4 − 20 = −16. No real number has this square.",
+  "qform.i11": "Which way is quicker? Tap one. Then tap the check mark.",
+  "qform.i11.why": "The formula gives (5 ± 1) / 2, the same.",
+  "qform.i12": "Why do you take the formula here? Tap one. Then tap the check mark.",
+  "qform.i12.why": "The solutions are (−3 ± √37) / 2, about 1.54 and −4.54.",
+  "qform.i13": "What are the solutions, rounded? Tap one. Then tap the check mark.",
+  "qform.i13.why": "5.24 / 2 and 0.76 / 2.",
+  "qform.i14": "What is b²? Tap one. Then tap the check mark.",
+  "qform.i14.why": "(−4) · (−4). b² is never negative.",
+  "qform.i15": "What is it? Tap one. Then tap the check mark.",
+  "qform.i15.why": "−4 · 2 · (−5): two minus signs make plus.",
+  "qform.i16": "By what is the whole top divided? Tap one. Then tap the check mark.",
+  "qform.i16.why": "2a = 2 · 3.",
+  "qform.i17": "What do you do first? Tap one. Then tap the check mark.",
+  "qform.i17.why": "Then b² − 4ac = 144 − 144 = 0. The only solution is 3/2.",
+  "qform.i18": "What does a check give? Tap one. Then tap the check mark.",
+  "qform.i18.why": "(2 + √3)² is 7 + 4√3. Then 7 + 4√3 − 8 − 4√3 + 1 = 0.",
+  "qform.i19": "What is their sum? Tap one. Then tap the check mark.",
+  "qform.i19.why": "The roots cancel. The middle of both is 1, that is −b/2.",
+  "qform.i20": "What is the width? Tap one. Then tap the check mark.",
+  "qform.i20.why": "−1 + 3.32. The length is about 4.3 cm, and 2.3 · 4.3 is about 9.9.",
+  "qform.i21": "What do you set equal to 0 to find when it lands? Tap one. Then tap the check mark.",
+  "qform.i21.why": "On the ground the height is 0. The formula gives about 2.5 seconds.",
+  "qform.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "qform.i22.why": "−b is 4. It gives (4 ± 6) / 2: 5 and −1.",
+  "qform.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "qform.i23.why": "√28 = 2√7. The −6 is halved too: −3 ± √7.",
+  "qform.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "qform.i24.why": "Check 3: 18 − 21 + 3 = 0.",
+  "qform.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "qform.i25.why": "c is −10 after bringing 10 over. Then 9 + 40 = 49, and x = 2 or −5.",
+  "qform.i26": "Between which whole numbers does the larger one lie? Tap one. Then tap the check mark.",
+  "qform.i26.why": "1 + 1.4 is 2.4. The smaller one is about −0.4.",
+  "qform.i27": "Where do its two crossings with the x-axis lie? Tap one. Then tap the check mark.",
+  "qform.i27.why": "x = 3 ± √2. In the formula −b/(2a) is the middle.",
+  "qform.i28": "Which a is not allowed? Tap one. Then tap the check mark.",
+  "qform.i28.why": "You cannot divide by 2 · 0. Without x² it is no quadratic equation.",
+  "qform.i29": "Do they have the same solutions? Tap one. Then tap the check mark.",
+  "qform.i29.why": "Both sides times −1. Both have 2 ± √3.",
+  "qform.i30": "Which form is exact? Tap one. Then tap the check mark.",
+  "qform.i30.why": "The decimals of √2 never end. For drawing, 4.4 is good enough."
+ }
+}

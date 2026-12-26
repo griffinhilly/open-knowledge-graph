@@ -1,0 +1,553 @@
+{
+ "topic": "exponential-growth-and-decay",
+ "learner": "self",
+ "understand": {
+  "model": "A(t) = A₀ · bᵗ: the same factor for equal times; b = 1 + r, with r as a decimal, negative for decay",
+  "rate": "growth of 6 % means the factor 1.06; a loss of 6 % means the factor 0.94",
+  "times": "doubling time and half-life do not depend on the amount; A(t) = A₀ · 2^(t/d), A(t) = A₀ · (1/2)^(t/h)",
+  "cont": "A₀ · e^(kt) with the continuous rate k; the yearly factor is eᵏ, so r = eᵏ − 1 is a little more than k for growth",
+  "limit": "no growth goes on like this for ever; near the last few atoms “half” is an average"
+ },
+ "can": {
+  "factor": {
+   "claim": "produce",
+   "does": "works with percent changes and the way back"
+  },
+  "model": {
+   "claim": "transfer",
+   "does": "builds and reads exponential models and finds the slips"
+  },
+  "compare": {
+   "claim": "explain",
+   "does": "compares steady and percent growth and explains who wins"
+  },
+  "half": {
+   "claim": "produce",
+   "does": "works with half-lives and doubling times without logarithms"
+  }
+ },
+ "errors": {
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "claims-too-much": {
+   "looks": "takes more from the facts than they hold",
+   "suggests": "a true special case may have been taken for a rule",
+   "next": "look for one case in which the facts hold and the claim fails"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "adds-instead-of-multiplying": {
+   "looks": "takes the same amount each time, or adds the percents",
+   "suggests": "each step works on the new amount",
+   "next": "write the amounts for three steps"
+  },
+  "mixes-up-rate-and-factor": {
+   "looks": "puts r in place of 1 + r, or 6 in place of 0.06",
+   "suggests": "what stays is 100 % plus the change",
+   "next": "ask: what is 100 after one step?"
+  },
+  "takes-the-loss-for-the-rest": {
+   "looks": "multiplies by the part that goes away",
+   "suggests": "the factor is what is left",
+   "next": "100 % minus the loss"
+  },
+  "takes-the-time-for-the-number-of-steps": {
+   "looks": "uses t although a step is longer or shorter than one unit",
+   "suggests": "count how often the doubling or halving happens",
+   "next": "divide the time by the length of a step"
+  },
+  "lets-it-reach-zero": {
+   "looks": "takes two half-lives for the end",
+   "suggests": "half of the rest goes each time",
+   "next": "write 100, 50, 25, 12.5"
+  },
+  "goes-back-with-the-same-percent": {
+   "looks": "takes −20 % to undo +20 %",
+   "suggests": "the percent is now taken of another amount",
+   "next": "multiply the two factors"
+  },
+  "mixes-up-continuous-and-yearly-rate": {
+   "looks": "takes k in e^(kt) for the growth per year",
+   "suggests": "growth within the year grows too",
+   "next": "work out eᵏ"
+  },
+  "expects-it-to-go-on": {
+   "looks": "uses the model far outside the data",
+   "suggests": "food, space or money run out",
+   "next": "say what would have to be true for the last value"
+  }
+ },
+ "tasks": [
+  {
+   "id": "there-and-back-in-percent",
+   "can": "factor",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "percent",
+   "items": 8,
+   "params": {
+    "forms": [
+     "change",
+     "reverse",
+     "up",
+     "down"
+    ]
+   }
+  },
+  {
+   "id": "factor-rate-and-time",
+   "can": "model",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "exg",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A = 200 · 1.03ᵗ, t in years",
+      "a": "by 3 %",
+      "no": {
+       "by 103 %": "mixes-up-rate-and-factor",
+       "by 1.03 %": "mixes-up-rate-and-factor"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A = 200 · 0.85ᵗ, t in years",
+      "a": "15 % is lost",
+      "no": {
+       "85 % is lost": "takes-the-loss-for-the-rest",
+       "0.85 is lost": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A town grows by 0.4 % a year.",
+      "a": "1.004",
+      "no": {
+       "1.4": "mixes-up-rate-and-factor",
+       "1.04": "mixes-up-rate-and-factor"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A quantity triples every year.",
+      "a": "200 %",
+      "no": {
+       "300 %": "mixes-up-rate-and-factor",
+       "3 %": "mixes-up-rate-and-factor"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Bacteria double every 4 hours. At the start there are 300.",
+      "a": "300 · 2^(t/4)",
+      "no": {
+       "300 · 2^(4t)": "takes-the-time-for-the-number-of-steps",
+       "300 · 2ᵗ": "takes-the-time-for-the-number-of-steps"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Bacteria double every 20 minutes. At the start there are 100.",
+      "a": "6,400",
+      "no": {
+       "400": "takes-the-time-for-the-number-of-steps",
+       "1,200": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A substance has a half-life of 8 days.",
+      "a": "1/8",
+      "no": {
+       "1/3": "adds-instead-of-multiplying",
+       "0": "lets-it-reach-zero"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A substance has a half-life of 8 days.",
+      "a": "about 71 %",
+      "no": {
+       "75 %": "adds-instead-of-multiplying",
+       "25 %": "takes-the-loss-for-the-rest"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "80 g of a substance shrink to 10 g in 15 hours.",
+      "a": "5 hours",
+      "no": {
+       "7.5 hours": "adds-instead-of-multiplying",
+       "3 hours": "takes-the-time-for-the-number-of-steps"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A price rises by 20 % and then falls by 20 %.",
+      "a": "4 % lower",
+      "no": {
+       "the same": "goes-back-with-the-same-percent",
+       "4 % higher": "goes-back-with-the-same-percent"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A value rose by 10 % a year, three years in a row.",
+      "a": "33.1 %",
+      "no": {
+       "30 %": "adds-instead-of-multiplying",
+       "31 %": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A value rose by 21 % in two years, by the same percent each year.",
+      "a": "10 %",
+      "no": {
+       "10.5 %": "adds-instead-of-multiplying",
+       "4.6 %": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "t: 0, 1, 2, 3\nA: 50, 60, 72, 86.4",
+      "a": "50 · 1.2ᵗ",
+      "no": {
+       "50 + 10t": "adds-instead-of-multiplying",
+       "50 · 0.2ᵗ": "mixes-up-rate-and-factor"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "t: 0, 1, 2, 3\nA: 50, 60, 70, 80",
+      "a": "50 + 10t",
+      "no": {
+       "50 · 1.2ᵗ": "adds-instead-of-multiplying",
+       "50 · 1.1ᵗ": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "t: 0, 2, 4, 6\nA: 5, 20, 80, 320",
+      "a": "2",
+      "no": {
+       "4": "takes-the-time-for-the-number-of-steps",
+       "7.5": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Offer 1: $100 more each year. Offer 2: 5 % more each year. Both start at $1,000.",
+      "a": "offer 2, about $7,040",
+      "no": {
+       "offer 1, $5,000": "adds-instead-of-multiplying",
+       "they are equal": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Offer 1: $100 more each year. Offer 2: 5 % more each year. Both start at $1,000.",
+      "a": "offer 1",
+      "no": {
+       "offer 2": "claims-too-much",
+       "they are equal": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A = 1,000 · e^(0.06t), t in years",
+      "a": "about 6.18 %",
+      "no": {
+       "exactly 6 %": "mixes-up-continuous-and-yearly-rate",
+       "about 106 %": "mixes-up-rate-and-factor"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Bank 1 pays 6 % once a year. Bank 2 pays 6 % a year, split into 0.5 % each month.",
+      "a": "bank 2, about 6.17 %",
+      "no": {
+       "bank 1, for 6 is more than 0.5": "mixes-up-rate-and-factor",
+       "both the same": "mixes-up-continuous-and-yearly-rate"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A = 40 · e^(−0.2t)",
+      "a": "A shrinks as t grows.",
+      "no": {
+       "A is negative.": "lets-it-reach-zero",
+       "A loses exactly 20 % per unit.": "mixes-up-continuous-and-yearly-rate"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two amounts shrink with the same half-life. One is 10 times as large.",
+      "a": "Both take the same time.",
+      "no": {
+       "the small one": "adds-instead-of-multiplying",
+       "the large one": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A culture of 1 gram doubles every hour.",
+      "a": "The food runs out long before.",
+      "no": {
+       "The rule holds, so it is right.": "expects-it-to-go-on",
+       "Doubling stops after a day by itself.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A lake: water plants double their area each day. On day 30 the lake is full.",
+      "a": "on day 29",
+      "no": {
+       "on day 15": "adds-instead-of-multiplying",
+       "on day 25": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: 500 people, 2 % more each year.\nLine 2: after 3 years 500 · 0.02³\nLine 3: = 0.004",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "mixes-up-rate-and-factor"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: Half-life 6 hours, 200 mg at the start.\nLine 2: after 18 hours 200 · (1/2)¹⁸\nLine 3: = less than 0.001 mg",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "takes-the-time-for-the-number-of-steps"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: A value falls by 30 % a year from 1,000.\nLine 2: after 2 years 1,000 · 0.7²\nLine 3: = 490",
+      "a": "Nothing is wrong.",
+      "no": {
+       "in line 2: 0.3²": "takes-the-loss-for-the-rest",
+       "in line 3: 400": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“It grew by 50 % this year and by 50 % last year, so it doubled.”",
+      "a": "It is 2.25 times the start.",
+      "no": {
+       "Yes, 50 % and 50 % make 100 %.": "adds-instead-of-multiplying",
+       "It is 1.5 times the start.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "One dose: 25 % of the drug in the blood is removed each hour. (a made-up drug)",
+      "a": "about 42 %",
+      "no": {
+       "25 %": "adds-instead-of-multiplying",
+       "about 2 %": "takes-the-loss-for-the-rest"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "steady-against-percent",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "10 more each step",
+      "b": "5 % more each step",
+      "c": "step 27 (370 against about 373)"
+     },
+     {
+      "a": "20 more each step",
+      "b": "10 % more each step",
+      "c": "step 15 (400 against about 418)"
+     },
+     {
+      "a": "50 more each step",
+      "b": "20 % more each step",
+      "c": "step 10 (600 against about 619)"
+     },
+     {
+      "a": "8 more each step",
+      "b": "4 % more each step",
+      "c": "step 33 (364 against about 365)"
+     }
+    ]
+   },
+   "materials": "paper with squares; a pencil; a calculator",
+   "setup": "plan A: {a}\nplan B: {b}\nboth start at 100",
+   "ask": "guess: which is ahead after 10 steps, and which after 50? | make a table for steps 0 to 10; keep B unrounded in the calculator | draw both in one picture: steps across, amount up | write a formula for each | find the first step at which B is ahead for good: {c} | explain why B must overtake in the end, however large the steady amount of A is | name one thing in the real world that could stop B",
+   "watch": [
+    {
+     "see": "B grows by the same amount each time",
+     "means": "then you took the percent of 100 every time",
+     "next": "take it of the last amount"
+    },
+    {
+     "see": "B overtakes one step earlier or later in your table",
+     "means": "you may have rounded on the way",
+     "next": "keep all decimals until the end"
+    },
+    {
+     "see": "your reason is only “the numbers show it”",
+     "means": "a table shows a few steps",
+     "next": "compare what B gains in one step with what A gains: which of the two keeps growing?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "halving-on-a-paper-strip",
+   "can": "half",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "32 mg of a substance",
+      "h": "6 hours",
+      "t": "18 hours",
+      "r": "4 mg"
+     },
+     {
+      "s": "32 g of a substance",
+      "h": "5 days",
+      "t": "20 days",
+      "r": "2 g"
+     },
+     {
+      "s": "320 atoms, 10 for each cm",
+      "h": "1 minute",
+      "t": "5 minutes",
+      "r": "10 atoms, on average"
+     },
+     {
+      "s": "a sound of strength 32",
+      "h": "0.2 seconds",
+      "t": "0.6 seconds",
+      "r": "strength 4"
+     }
+    ]
+   },
+   "materials": "a strip of paper 32 cm long; a pencil; a ruler",
+   "setup": "the strip is {s}; its half-life is {h}",
+   "ask": "mark the left end 0 and the right end “start” | halve the length again and again by folding or measuring, and write the time at each mark | what is left after {t}? ({r}) | when is a tenth left? give two marks between which it lies | half a half-life after the start: is more or less than three quarters left? find the factor f with f · f = 1/2 on a calculator | write the formula | say where the picture stops being true for real things",
+   "watch": [
+    {
+     "see": "you marked equal steps",
+     "means": "then the same amount goes each time, which is not a half-life",
+     "next": "always halve what is left"
+    },
+    {
+     "see": "you say that a tenth is never reached exactly",
+     "means": "right for the marks, but it is reached at some time between two of them",
+     "next": "between 1/8 and 1/16"
+    },
+    {
+     "see": "you find 0.75 for half a half-life",
+     "means": "0.75 · 0.75 is 0.5625, too much",
+     "next": "try 0.7 and 0.71"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "solving for the time with logarithms": "solving-exponential-equations",
+  "the number e": "natural-logarithm-and-e",
+  "graphs": "exponential-functions-and-graphs"
+ },
+ "sources": [
+  "https://openstax.org/books/precalculus-2e/pages/4-7-exponential-and-logarithmic-models (from memory)"
+ ],
+ "lines": {
+  "exg.i1": "By how much does A grow per year? Tap one. Then tap the check mark.",
+  "exg.i1.why": "The factor 1.03 is 100 % plus 3 %.",
+  "exg.i2": "What happens each year? Tap one. Then tap the check mark.",
+  "exg.i2.why": "0.85 stays, so 1 − 0.85 goes.",
+  "exg.i3": "What is the yearly factor? Tap one. Then tap the check mark.",
+  "exg.i3.why": "0.4 % is 0.004.",
+  "exg.i4": "By how many percent does it grow per year? Tap one. Then tap the check mark.",
+  "exg.i4.why": "From 100 to 300 is 200 more.",
+  "exg.i5": "Which formula gives the number after t hours? Tap one. Then tap the check mark.",
+  "exg.i5.why": "After 4 hours the exponent has to be 1.",
+  "exg.i6": "How many are there after 2 hours? Tap one. Then tap the check mark.",
+  "exg.i6.why": "120/20 = 6 doublings: 100 · 64.",
+  "exg.i7": "What part is left after 24 days? Tap one. Then tap the check mark.",
+  "exg.i7.why": "Three half-lives: 1/2 · 1/2 · 1/2.",
+  "exg.i8": "What part is left after 4 days? Tap one. Then tap the check mark.",
+  "exg.i8.why": "Two equal steps of 4 days have to give 1/2. So one step is √(1/2).",
+  "exg.i9": "What is the half-life? Tap one. Then tap the check mark.",
+  "exg.i9.why": "80, 40, 20, 10: three halvings in 15 hours.",
+  "exg.i10": "How does it compare with the start? Tap one. Then tap the check mark.",
+  "exg.i10.why": "1.2 · 0.8 = 0.96.",
+  "exg.i11": "By how much in all? Tap one. Then tap the check mark.",
+  "exg.i11.why": "1.1 · 1.1 · 1.1 = 1.331.",
+  "exg.i12": "By how much per year? Tap one. Then tap the check mark.",
+  "exg.i12.why": "1.1 · 1.1 = 1.21.",
+  "exg.i13": "Which model fits? Tap one. Then tap the check mark.",
+  "exg.i13.why": "60/50 = 72/60 = 86.4/72 = 1.2.",
+  "exg.i14": "Which model fits? Tap one. Then tap the check mark.",
+  "exg.i14.why": "The first step alone would fit 1.2 as well. But 70/60 is not 1.2.",
+  "exg.i15": "What is the factor for one unit of t? Tap one. Then tap the check mark.",
+  "exg.i15.why": "The factor 4 belongs to two units, so one unit has √4.",
+  "exg.i16": "Which is larger after 40 years? Tap one. Then tap the check mark.",
+  "exg.i16.why": "Offer 1: 1,000 + 40 · 100 = 5,000. Offer 2: 1,000 · 1.05⁴⁰.",
+  "exg.i17": "Which is larger after 5 years? Tap one. Then tap the check mark.",
+  "exg.i17.why": "$1,500 against 1,000 · 1.05⁵, about $1,276. Percent growth needs time to overtake.",
+  "exg.i18": "By what percent does A grow in one year? Tap one. Then tap the check mark.",
+  "exg.i18.why": "e^0.06 is about 1.0618. The continuous rate 0.06 is not the growth per year.",
+  "exg.i19": "Which gives more after a year? Tap one. Then tap the check mark.",
+  "exg.i19.why": "1.005¹² is about 1.0617. Later months also earn on the earlier ones.",
+  "exg.i20": "What does the minus tell you? Tap one. Then tap the check mark.",
+  "exg.i20.why": "e^(−0.2) is about 0.819, so about 18.1 % go per unit.",
+  "exg.i21": "Which one is halved sooner? Tap one. Then tap the check mark.",
+  "exg.i21.why": "The half-life does not depend on how much there is.",
+  "exg.i22": "Someone computes the mass after 10 days. What is the best comment? Tap one. Then tap the check mark.",
+  "exg.i22.why": "2²⁴⁰ grams is far more than the Earth weighs (about 6 · 10²⁷ grams). The model fits only the first part.",
+  "exg.i23": "When was it half full? Tap one. Then tap the check mark.",
+  "exg.i23.why": "One doubling before the end.",
+  "exg.i24": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "exg.i24.why": "The factor is 1.02: 500 · 1.02³ is about 531.",
+  "exg.i25": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "exg.i25.why": "18 hours are 3 half-lives: 200/8 = 25 mg.",
+  "exg.i26": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "exg.i26.why": "70 % stay each year: 1,000, 700, 490.",
+  "exg.i27": "What is right? Tap one. Then tap the check mark.",
+  "exg.i27.why": "1.5 · 1.5.",
+  "exg.i28": "What part of the dose is left after 3 hours? Tap one. Then tap the check mark.",
+  "exg.i28.why": "0.75 · 0.75 · 0.75 = 0.421875."
+ }
+}

@@ -24,61 +24,84 @@ status: validated
 # Introduction to Rational Expressions
 
 ## Core Idea
-A rational expression is a fraction where the numerator and/or denominator are polynomials, such as (x² − 4)/(x + 2). Simplifying a rational expression means factoring the numerator and denominator and canceling common factors: (x² − 4)/(x + 2) = (x + 2)(x − 2)/(x + 2) = x − 2, with the restriction that x cannot equal −2 (because the original expression is undefined there). The domain of a rational expression excludes all values that make the denominator zero. Rational expressions extend fraction skills to algebra and appear in rate problems, probability, and calculus.
+A rational expression is a fraction with polynomials on top and bottom. Factor both, then cancel the factors that both have. For example, (x² − 4)/(x + 2) = (x + 2)(x − 2)/(x + 2) = x − 2, for x ≠ −2. The sign ≠ means “is not equal to”. A value of x that makes the bottom zero is left out, also after you cancel.
 
 ## How It's Best Learned
-Review fraction simplification with numerical examples, then extend to polynomial fractions. Emphasize that you can only cancel factors, not terms — you cannot cancel the 2 in (x + 2)/(x + 4). Always factor before canceling. Practice finding excluded values (domain restrictions). Include multiplying and dividing rational expressions as extensions.
+1. Begin with numbers: 12/18 = (6 · 2)/(6 · 3) = 2/3. A common factor goes.
+2. Write down first which x makes the bottom zero.
+3. Factor the top of (x² + 7x + 12)/(x + 3) into (x + 3)(x + 4).
+4. Cancel x + 3. You have x + 4 left, for x ≠ −3.
+5. Test with x = 1: 20/4 = 5 and 1 + 4 = 5.
+6. Look at (x + 2)/(x + 4). Nothing is shared. At x = 1 it is 3/5, not 1/2.
+
+If you get stuck, put parentheses around the whole top and the whole bottom. Cancel only what multiplies the whole top and the whole bottom.
 
 ## Common Misconceptions
-- Canceling terms instead of factors: writing (x + 2)/(x + 4) = 2/4 = 1/2 by "canceling" x.
-- Forgetting domain restrictions — the simplified form has the same domain restrictions as the original.
-- Not factoring completely before trying to cancel.
+- “(x + 2)/(x + 4) = 2/4.” The x is added, not multiplied. At x = 1 the value is 3/5.
+- “(x² − 9)/(x − 3) is x + 3 for every x.” At 3 the first form has no value.
+- “x = 5 is left out in (x − 5)/(x + 1).” There the value is 0, and −1 is left out.
+- “(x + 7)/(x + 7) = 0.” Something divided by itself is 1.
 
 ## Questions
 
 ```yaml
-- question: "A student tries to simplify (x² + 5x)/(x + 5) by 'canceling the x' in both numerator and denominator, arriving at (x + 5)/1 = x + 5. What error did they make?"
+- question: "Somebody crosses out x in (x² + 5x)/(x + 5) and writes x + 5. What is right?"
   type: multiple-choice
   options:
-    - "They should have divided numerator and denominator by 5, not x"
-    - "In (x + 5), the x is being added, not multiplied — it is a term, not a factor, so it cannot be canceled. The correct step is to factor the numerator first: x(x + 5)/(x + 5) = x"
-    - "The simplification is actually correct; x + 5 is the right answer"
-    - "They should have used the quadratic formula to find values of x first"
-  answer: 1
-  explanation: "The cancellation rule applies only to factors — expressions that multiply the entire numerator or denominator. In (x + 5), the x is being added to 5; it does not multiply the whole expression. Writing (x² + 5x)/(x + 5) = (x + 5)/1 by crossing out x is the classic term-cancellation error. The correct procedure: factor the numerator as x(x + 5), then cancel the common factor (x + 5) to get x (with restriction x ≠ -5)."
+    - "x + 1, since x and 5 can be crossed out"
+    - "x + 5, since x is on top and below"
+    - "x, since x + 5 is a factor of both"
+    - "x² + 1, since 5x and 5 can be crossed out"
+  answer: 2
+  explanation: "Factor the top: x(x + 5)/(x + 5) = x for x ≠ −5. Test x = 1: the value is 6/6 = 1, but x + 5 would give 6."
 
-- question: "After simplifying (x² − 9)/(x − 3) = (x + 3)(x − 3)/(x − 3) = x + 3, which statement is correct about the domain of the result?"
+- question: "(x² − 9)/(x − 3) becomes x + 3. What do you know about x = 3?"
   type: multiple-choice
   options:
-    - "The simplified form x + 3 is defined for all real numbers since there is no longer a denominator"
-    - "The simplified form x + 3 must carry the restriction x ≠ 3, because the original expression was undefined at x = 3"
-    - "The domain restriction only applies if we're plugging in specific values"
-    - "The simplification changes the domain, so x = 3 is now a valid input"
+    - "It is allowed now, for no bottom is left."
+    - "It stays left out, for the first bottom is 0."
+    - "It gives 6 in both of the two forms."
+    - "It gives 0 in the first form and 6 in the second."
   answer: 1
-  explanation: "Simplification does not expand the domain. The original expression (x² − 9)/(x − 3) is undefined at x = 3 (division by zero). Even though the simplified form x + 3 would happily accept x = 3, the restriction must be carried forward — the two expressions are equivalent only on the domain where the original is defined. This is one of the most commonly forgotten steps in rational expression simplification."
+  explanation: "At 3 the first form is 0/0 and has no value. So you write x + 3, x ≠ 3."
 
-- question: "The expression (x + 7)/(x + 7) simplifies to 1 for all real values of x."
+- question: "(x + 7)/(x + 7) is 1 for every number x."
   type: true-false
   answer: false
-  explanation: "The expression equals 1 for all x ≠ −7. At x = −7, the denominator equals zero, making the expression undefined. Saying it equals 1 'for all real x' implicitly extends the domain beyond what the original expression allows. The correct simplified form is: 1, x ≠ −7."
+  explanation: "At −7 it is 0/0 and has no value. For all other numbers it is 1."
 
-- question: "To simplify a rational expression correctly, you must factor the numerator and denominator completely before attempting to cancel anything."
+- question: "If the top is a sum, look for its factors before you cancel anything."
   type: true-false
   answer: true
-  explanation: "Factoring first is the necessary prerequisite to canceling, because cancellation requires identifying common factors — things that multiply the entire numerator and denominator. Without factoring, expressions like (x² − 4)/(x + 2) appear to have no common parts, but after factoring the numerator as (x + 2)(x − 2), the common factor (x + 2) becomes visible. Attempting to cancel from unfactored expressions is the root cause of most rational expression errors."
+  explanation: "Only factors may be canceled. The sum x² − 4 shows none until you write it as (x + 2)(x − 2)."
 
-- question: "Explain why you can cancel (x − 2) in the expression (x − 2)(x + 3)/(x − 2) but cannot cancel the x in the expression (x + 3)/(x + 5), even though x appears in both numerator and denominator."
+- question: "Why can you cancel x − 2 in (x − 2)(x + 3)/(x − 2), but not x in (x + 3)/(x + 5)?"
   type: short-answer
-  answer: "In (x − 2)(x + 3)/(x − 2), the factor (x − 2) multiplies the entire numerator and is the entire denominator — it is a multiplicative factor of both. Canceling a factor means dividing both numerator and denominator by it, which is always valid (as long as it's not zero). In (x + 3)/(x + 5), the x in the numerator is part of a sum (x is being added to 3), not a factor multiplying the whole expression. Similarly in the denominator. There is no common multiplicative factor — x cannot be 'divided out' without changing the value of the expression for most x."
-  explanation: "The fundamental rule: you can only cancel what divides the entire numerator AND the entire denominator. A term inside a sum or difference does not divide the whole sum. This is why 5/7 ≠ /7 — you can't cross out the 5 just because 5 appears somewhere."
+  answer: "The part x − 2 multiplies the whole top and is the whole bottom. The x in the other fraction is only a part of two sums."
+  explanation: "Test x = 1: 4/6 is 2/3. If x could be crossed out, 3/5 would come out."
 ```
 
 ## Explainer
 
-You've already mastered two prerequisites that unlock rational expressions: factoring polynomials and simplifying numerical fractions. A **rational expression** is simply a fraction whose numerator and/or denominator are polynomials instead of plain numbers. The same logic that simplifies 6/8 to 3/4 — factor, cancel common factors — applies here, just with polynomials in place of integers.
+A rational expression is a fraction with polynomials on top and bottom. It follows the same rules as a fraction of numbers.
 
-Work through a concrete example: (x² − 4)/(x + 2). Factor the numerator using the difference of squares: x² − 4 = (x + 2)(x − 2). The expression becomes (x + 2)(x − 2)/(x + 2). Now the factor (x + 2) appears in both numerator and denominator — cancel it to get x − 2. Simple. But here is the critical subtlety: the original expression was undefined when x = −2 (division by zero), so even though the simplified form x − 2 looks perfectly happy at x = −2, you must carry forward the restriction x ≠ −2. The **domain** of the simplified expression is not larger than the original's domain.
+Start with the left-out numbers. You cannot divide by 0, so ask where the bottom is 0. Then factor, and cancel only factors.
 
-The most dangerous misconception is canceling *terms* rather than *factors*. You can only cancel something that is multiplied across the entire numerator and the entire denominator. In (x + 2)/(x + 4), the x's and the 2 and 4 are *added*, not multiplied — there is nothing to cancel. Writing (x + 2)/(x + 4) = 2/4 = 1/2 by "crossing out the x" is wrong for the same reason that 5/7 ≠ /7. Only factors — things that multiply the whole expression — can be canceled. This is why the rule is: **factor completely first, then cancel**.
+To find the factors, take out a common factor first. A difference of squares splits into a sum times a difference. For a trinomial, a sum of three terms, find two numbers with the right product and sum.
 
-Multiplying and dividing rational expressions extend the same logic. To multiply, factor all numerators and denominators, cancel any common factors across the numerators and denominators, then multiply what remains. To divide, multiply by the reciprocal of the divisor. These operations build directly on your fraction skills and prepare you for rational equations (where you solve for x in expressions like this) and, much later, for computing limits in calculus where expressions simplify after cancellation of the problematic factor.
+Here is a full example: (x² − 2x − 15)/(x² − 25).
+
+The bottom is (x + 5)(x − 5), so x ≠ 5 and x ≠ −5. The top is (x − 5)(x + 3). Cancel x − 5:
+(x + 3)/(x + 5)
+
+The two left-out numbers stay left out, 5 and −5.
+
+Check with x = 0. The first form gives −15/(−25) = 3/5, and the short form gives 3/5. With x = 1 both give 2/3.
+
+Why may terms not go? In (1 + 2)/(1 + 4) the value is 3/5. If you cross out the 1s, you get 2/4, which is wrong.
+
+A picture shows the gap. The graph of y = (x² − 4)/(x + 2) is the line y = x − 2. It has one missing point at x = −2.
+
+To multiply such fractions, factor everything, cancel, and multiply what is left. To divide, turn the second fraction over first and then multiply.
+
+Such fractions show up in stories. If a bus costs 60 dollars and each of x persons pays 8 more, each pays (60 + 8x)/x. That is 60/x + 8, so ten persons pay 14 dollars each.

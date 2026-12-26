@@ -594,7 +594,7 @@
      },
      {
       "id": "i18",
-      "show": "The same test, no foam, bag from three years ago.",
+      "show": "The yeast stands in warm water with a pinch of sugar. After ten minutes there is no foam. The bag is three years old.",
       "a": "take a new bag",
       "no": {
        "wait until tomorrow": "goes-by-the-clock",

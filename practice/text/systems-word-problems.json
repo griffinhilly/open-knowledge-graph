@@ -1,0 +1,162 @@
+{
+ "title": "Stories with two unknowns",
+ "intro": "You are learning to turn a story into two equations, solve them, and answer the question that was asked.",
+ "errors": {
+  "uses-one-fact-only": {
+   "means": "One equation with two letters has many solutions.",
+   "next": "Underline both facts in the story."
+  },
+  "counts-money-as-things": {
+   "means": "A number of things and an amount of money cannot be added.",
+   "next": "Write the unit under each term."
+  },
+  "answers-another-question": {
+   "means": "The answer fits a question that was not asked.",
+   "next": "Read the last sentence aloud."
+  },
+  "turns-the-comparison-around": {
+   "means": "In “x is 5 more than y” the 5 is added to y.",
+   "next": "Put in two numbers and see which is larger."
+  },
+  "takes-the-same-fact-twice": {
+   "means": "One fact written two ways is still one fact.",
+   "next": "Divide one equation by a number and compare."
+  },
+  "rounds-instead-of-looking-back": {
+   "means": "A part of a bike cannot be right, so the mistake is higher up.",
+   "next": "Check both equations against the story."
+  },
+  "does-not-give-each-its-time": {
+   "means": "A speed becomes a distance only when it is multiplied by the time.",
+   "next": "Write the unit under each term."
+  },
+  "forgets-the-second-person": {
+   "means": "Five years pass for both people.",
+   "next": "Write both ages in five years."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim may have sounded right, but it was not tried.",
+   "next": "Put numbers in, or try one case."
+  },
+  "doubts-nothing": {
+   "means": "A line holds a mistake, though the work looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to that answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "tickets-sold": {
+   "title": "Tickets sold",
+   "about": "This checks that you can find how many of one kind. Type only the number of tickets that is asked for."
+  },
+  "solve-what-you-set-up": {
+   "title": "Solve the system",
+   "about": "This checks that you can solve two equations. Type x and y with a comma between them, x first, such as 4, −1."
+  },
+  "two-facts-two-equations": {
+   "title": "Two facts, two equations",
+   "about": "This checks stories, what is asked, a missing second fact and slips."
+  },
+  "swap-one-coin": {
+   "title": "Swap one coin",
+   "materials": "15 dimes and 15 nickels, or two kinds of buttons; paper, a pencil",
+   "setup": "The puzzle: {n} coins, all dimes and nickels, are worth {v} cents.",
+   "say": "1. Lay {n} nickels. What are they worth? Check: {a}.\n2. Swap one nickel for a dime. How much does the value grow?\n3. How many swaps do you need? Lay the answer. Check: {s}.\n4. Say what d and n count. Write one equation for coins and one for cents. Check: {e}.\n5. Solve them. Take 5 times the first from the second. Where are your swaps?\n6. Somebody writes d + n = {v}. What is mixed up?\n7. Make up a puzzle with quarters and dimes that comes out whole.",
+   "watch": [
+    {
+     "see": "If you added coins instead of swapping:",
+     "means": "Then the number of coins is wrong.",
+     "next": "Count again, since it must stay {n}."
+    },
+    {
+     "see": "If your answer gives the number of the other kind:",
+     "means": "The swaps count the dimes.",
+     "next": "Write d and n on slips and lay them by the piles."
+    },
+    {
+     "see": "If your own puzzle gives part of a coin:",
+     "means": "The two facts do not fit together.",
+     "next": "Begin with the coins, then work out the facts."
+    },
+    {
+     "see": "If you see no link between swaps and equations:",
+     "means": "The part 5d is what stands above “all nickels”.",
+     "next": "Compare {v} − {a} with 5 times the swaps."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "sysw.i1": "Which equation is about the money? Tap one. Then tap the check mark.",
+  "sysw.i1.why": "Each term is an amount in cents. The other equation is n + d = 17.",
+  "sysw.i2": "How many dimes are there? Tap one. Then tap the check mark.",
+  "sysw.i2.why": "5 times the first is 5n + 5d = 85. Taking it away leaves 5d = 45.",
+  "sysw.i3": "Let x be the smaller. Which system fits? Tap one. Then tap the check mark.",
+  "sysw.i3.why": "The larger y is twice x and 8 more, so the numbers are 14 and 36.",
+  "sysw.i4": "Which second equation goes with 2l + 2w = 34? Tap one. Then tap the check mark.",
+  "sysw.i4.why": "Longer by 5: the length gets the 5. So l = 11 and w = 6.",
+  "sysw.i5": "Which system fits? Tap one. Then tap the check mark.",
+  "sysw.i5.why": "With the river the speeds add up, and against it the river takes some away. Here b = 10 and c = 2.",
+  "sysw.i6": "How fast is the river? Tap one. Then tap the check mark.",
+  "sysw.i6.why": "Subtract: 2c = 4.",
+  "sysw.i7": "After how many shirts is the money even? Tap one. Then tap the check mark.",
+  "sysw.i7.why": "480 + 12x = 20x gives 8x = 480.",
+  "sysw.i8": "What happens at x = 70? Tap one. Then tap the check mark.",
+  "sysw.i8.why": "Income 1,400, costs 1,320. The difference counts.",
+  "sysw.i9": "Take x liters of the first and y of the second. Which equation is about the sugar? Tap one. Then tap the check mark.",
+  "sysw.i9.why": "14 % of 5 liters is 0.7 liter. It takes 3 liters and 2 liters.",
+  "sysw.i10": "Which sugar content can the mixture not have? Tap one. Then tap the check mark.",
+  "sysw.i10.why": "A mixture lies between the two. This is a quick check of an answer.",
+  "sysw.i11": "What does the difference of the two purchases tell you? Tap one. Then tap the check mark.",
+  "sysw.i11.why": "The pads are the same in both. A pen costs 2 dollars, a pad 2.50.",
+  "sysw.i12": "Somebody got these two from a story. Are they enough? Tap one. Then tap the check mark.",
+  "sysw.i12.why": "Half of the second is the first. 1 and 9 fit, 4 and 6 fit too.",
+  "sysw.i13": "What do you need to find both numbers? Tap one. Then tap the check mark.",
+  "sysw.i13.why": "With 4 more red ones it is 22 and 18.",
+  "sysw.i14": "The question is: how many more tall ones than small ones? Tap one. Then tap the check mark.",
+  "sysw.i14.why": "15 + 15 = 30 and 120 + 75 = 195. The difference is 0.",
+  "sysw.i15": "What should Sam think? Tap one. Then tap the check mark.",
+  "sysw.i15.why": "Bikes come whole. Such a number is a signal to look again.",
+  "sysw.i16": "How many cars are there? Tap one. Then tap the check mark.",
+  "sysw.i16.why": "If all were bikes, there would be 24 wheels. The 10 extra wheels belong to 5 cars.",
+  "sysw.i17": "Which expression gives the miles of train B? Tap one. Then tap the check mark.",
+  "sysw.i17.why": "B rides one hour less than A. They are level at t = 4, after 240 miles.",
+  "sysw.i18": "From how many GB on is B cheaper? Tap one. Then tap the check mark.",
+  "sysw.i18.why": "10 + 4x = 25 + x at x = 5. Both cost 30 dollars there.",
+  "sysw.i19": "What is wrong with these letters? Tap one. Then tap the check mark.",
+  "sysw.i19.why": "Then x + y means nothing. Let both count coins.",
+  "sysw.i20": "Which equation says it? Tap one. Then tap the check mark.",
+  "sysw.i20.why": "Try 2 pads and 6 pens: 6 = 3 · 2.",
+  "sysw.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sysw.i21.why": "The 9 belongs to the count and the 27 to the money. Then a = 6 and b = 3.",
+  "sysw.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sysw.i22.why": "Here x − y is positive, so x is the larger one. The smaller one is 7.",
+  "sysw.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sysw.i23.why": "Check with the story: 4 · 5 + 3 · 2 = 26, and 5 is 3 more than 2.",
+  "sysw.i24": "Which equation is about the points? Tap one. Then tap the check mark.",
+  "sysw.i24.why": "Wrong ones take points away. With r + w = 20: r = 16 and w = 4.",
+  "sysw.i25": "What is a full check? Tap one. Then tap the check mark.",
+  "sysw.i25.why": "Both facts of the story must come out.",
+  "sysw.i26": "After t hours they meet. Which equation holds? Tap one. Then tap the check mark.",
+  "sysw.i26.why": "Both ways together fill the 18 km. They meet after 2 hours.",
+  "sysw.i27": "How many books does a large box hold? Tap one. Then tap the check mark.",
+  "sysw.i27.why": "The difference is 4 large boxes with 32 books. A small box holds 3.",
+  "sysw.i28": "What does that tell you? Tap one. Then tap the check mark.",
+  "sysw.i28.why": "One sum cannot have two values. Read the story again.",
+  "sysw.i29": "Which equation is about “in 5 years”? Tap one. Then tap the check mark.",
+  "sysw.i29.why": "Both get 5 years older. Now they are 40 and 10.",
+  "sysw.i30": "You find x = 4 and y = 6. The question is: how many people sit at tables for 6? Tap one. Then tap the check mark.",
+  "sysw.i30.why": "Six tables with six people each."
+ }
+}

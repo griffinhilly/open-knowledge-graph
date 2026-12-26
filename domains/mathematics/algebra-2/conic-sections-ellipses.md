@@ -23,62 +23,88 @@ status: validated
 # Conic Sections: Ellipses
 
 ## Core Idea
-An ellipse is the set of all points where the sum of distances to two fixed points (foci) is constant. Standard form: (x-h)^2/a^2 + (y-k)^2/b^2 = 1, where a > b means horizontal major axis. The center is (h,k), vertices are a units from the center along the major axis, co-vertices are b units along the minor axis, and foci are c units from the center where c^2 = a^2 - b^2. A circle is a special ellipse where a = b.
+Take two fixed points. An ellipse is made of all points whose two distances to them add up to the same number. The two points are called foci, and one of them is a focus.
+
+The equation x²/25 + y²/9 = 1 is an ellipse around (0, 0). It goes 5 to each side and 3 up and down. The letter a stands for the larger half, whether it belongs to x or to y. The foci lie on the long axis, at distance c from the center, where c² = a² − b².
 
 ## How It's Best Learned
-Start from the definition with two thumbtacks and a string (physically tracing an ellipse). Derive key relationships: a, b, c, and c^2 = a^2 - b^2. Practice identifying center, vertices, co-vertices, and foci from equations. Graph by plotting these key points. Convert from general form using completing the square. Discuss eccentricity (e = c/a) as a measure of "ovalness."
+1. Draw an ellipse with a string. Tape its ends down 16 cm apart, with 20 cm of string between them.
+2. Measure it. It is 20 cm long and 12 cm wide, so a = 10, b = 6 and c = 8.
+3. Take an equation such as x²/25 + y²/9 = 1. The roots 5 and 3 give the four ends. Join them with a smooth curve.
+4. Find the larger number below. It shows the long direction.
+5. Find the foci with c² = a² − b². Here 25 − 9 = 16, so c = 4.
+6. Test a point by putting it in. A result of 1 is on the curve, below 1 is inside, and above 1 is outside.
+
+If you are stuck, draw the right triangle from the top of the short axis to a focus.
 
 ## Common Misconceptions
-- Confusing a and b (a is always the larger denominator, regardless of whether it is under x or y).
-- Using c^2 = a^2 + b^2 (that is the hyperbola relationship; for ellipses it is c^2 = a^2 - b^2).
-- Thinking the foci are at the endpoints of the major axis (they are inside, between center and vertex).
-- Not recognizing that a circle is a special case with a = b.
+- “a is the number under x².” The number a² is the larger one, wherever it stands.
+- “c² = a² + b².” The foci lie inside, so c is less than a: c² = a² − b².
+- “The foci are the ends of the long axis.” They lie between the center and the ends.
+- “x²/25 + y²/9 = 1 goes 25 to each side.” Take the root of 25, which is 5.
+- “An ellipse and a circle have nothing in common.” A circle is the ellipse with a = b.
 
 ## Questions
 
 ```yaml
-- question: "An ellipse has equation (x-1)²/9 + (y+2)²/25 = 1. In which direction does the major axis run?"
+- question: "Which way does the long axis of (x − 1)²/9 + (y + 2)²/25 = 1 go?"
   type: multiple-choice
   options:
-    - "Horizontally, because the x-term appears first in the equation"
-    - "Horizontally, because 9 is the denominator under x"
-    - "Vertically, because 25 > 9 and 25 is under the y-term"
-    - "Vertically, because the center has a negative y-coordinate"
-  answer: 2
-  explanation: "The major axis runs in the direction of the larger denominator. Here a² = 25 (under the y-term), so a = 5 and the major axis is vertical — vertices are 5 units above and below the center (1, -2). The common mistake is assuming a² always goes under x; the rule is simply that whichever variable has the larger denominator determines the direction of the major axis, regardless of which variable appears first."
+    - "left and right, 6 long"
+    - "left and right, 10 long"
+    - "up and down, 6 long"
+    - "up and down, 10 long"
+  answer: 3
+  explanation: "The number 25 is larger than 9 and stands under the y-part. So a = 5, and the long axis is 10 long. The number 6 is the length of the short axis."
 
-- question: "An ellipse has a = 5 and b = 3. How far from the center are the foci located?"
+- question: "An ellipse has a = 5 and b = 3. How far are the foci from the center?"
   type: multiple-choice
   options:
-    - "√34, because c² = a² + b² = 25 + 9"
-    - "4, because c² = a² − b² = 25 − 9 = 16"
-    - "8, because c = a + b"
-    - "2, because c = a − b"
+    - "√34"
+    - "4"
+    - "8"
+    - "2"
   answer: 1
-  explanation: "For an ellipse, c² = a² − b² (not a² + b²; that formula belongs to hyperbolas). So c² = 25 − 9 = 16, giving c = 4. The foci are 4 units from the center along the major axis, inside the ellipse — not at the vertices. The most dangerous distractor uses c² = a² + b², which is the hyperbola relationship. Remembering the geometric derivation (a right triangle at the co-vertex endpoint with legs b and c, hypotenuse a) makes the ellipse formula unforgettable."
+  explanation: "Here c² = 25 − 9 = 16. The number √34 comes from adding, and it would put the foci outside the ellipse. The numbers 2 and 8 use 5 and 3 without squares."
 
-- question: "A circle is a special case of an ellipse in which both foci coincide at the center, because when a = b the value of c equals zero."
+- question: "In a circle, seen as an ellipse, both foci lie in the center."
   type: true-false
   answer: true
-  explanation: "When a = b, c² = a² − b² = 0, so c = 0 — both foci are at the same point (the center). With both foci at the center, the sum-of-distances definition reduces to twice the distance to the center, which is constant — exactly the definition of a circle. So every circle is an ellipse with eccentricity e = c/a = 0."
+  explanation: "When a = b, you get c² = 0, so c = 0."
 
-- question: "The foci of an ellipse are located at the endpoints of the major axis (the vertices)."
+- question: "The foci of an ellipse are the two ends of the long axis."
   type: true-false
   answer: false
-  explanation: "The foci are inside the ellipse, between the center and the vertices. The vertices are at distance a from the center; the foci are at distance c, where c² = a² − b² means c < a. Only if b = 0 would c equal a, but that collapses the ellipse to a degenerate line segment. Confusing foci with vertices is the most common geometric misconception about ellipses — remember that the foci are always in the interior."
+  explanation: "The ends are a away from the center. The foci are only c away, and c is less than a."
 
-- question: "Explain why the relationship between a, b, and c for an ellipse is c² = a² − b², not c² = a² + b². What geometric reasoning produces this formula?"
+- question: "Why is c² = a² − b² for an ellipse? Use the end of the short axis."
   type: short-answer
-  answer: "Consider an endpoint of the minor axis (a co-vertex). By symmetry, the two distances from this point to the two foci are equal. Since the defining sum of distances equals 2a, each distance from a co-vertex to a focus must equal a. This forms a right triangle with the focus, center, and co-vertex as vertices: the legs are c (center to focus) and b (center to co-vertex), and the hypotenuse is a (focus to co-vertex). By the Pythagorean theorem, a² = b² + c², which rearranges to c² = a² − b²."
-  explanation: "The formula c² = a² + b² (where b would be the hypotenuse) belongs to hyperbolas. For ellipses, a is always the largest parameter — it is the hypotenuse — because c < a and b < a. Keeping the co-vertex right-triangle picture in mind distinguishes the two cases and makes the formula self-deriving."
+  answer: "From the end of the short axis both foci are equally far away. The two distances add up to 2a, so each is a. The right triangle has the short sides b and c and the longest side a, so a² = b² + c²."
+  explanation: "With a = 5 and b = 3, you get 25 = 9 + 16, so c = 4."
 ```
 
 ## Explainer
 
-From circles, you know that a circle is the set of all points at a fixed distance from a single center point. An **ellipse** is the natural generalization: instead of one fixed point, you use two fixed points called **foci** (singular: focus), and instead of a fixed distance to one point, you require that the *sum* of distances to both foci is constant. Imagine pinning two thumbtacks in a corkboard, looping a string around them, pulling the string taut with a pencil, and tracing a curve — the resulting shape is an ellipse. As the two foci get closer together, the ellipse approaches a circle; when they coincide, it *is* a circle. This is why the circle is a special case of the ellipse (a = b, so c = 0, meaning both foci are at the center).
+Tape the two ends of a string to a sheet of paper. Put the tape 8 cm apart, with 10 cm of string between. Pull the string tight with a pencil and go all the way around.
 
-The standard equation **(x−h)²/a² + (y−k)²/b² = 1** encodes the geometry. The center is (h, k). The parameter **a** is always the larger denominator — it gives the distance from the center to the **vertices**, the endpoints of the longer (**major**) axis. The parameter **b** gives the distance to the **co-vertices**, the endpoints of the shorter (**minor**) axis. The **foci** are located at distance c from the center along the major axis, where **c² = a² − b²**. This relationship follows from the Pythagorean theorem applied to a right triangle formed by a, b, and c at a special point on the ellipse: at an endpoint of the minor axis, the two distances to the foci each equal a (since their sum equals 2a and by symmetry they are equal), so a² = b² + c².
+The string never changes its length. So the distances from your pencil to the two taped points always add up to 10 cm.
 
-To identify the orientation, look at which denominator is larger. If a² is under (x−h)², the major axis runs horizontally and the vertices are to the left and right of center. If a² is under (y−k)², the major axis is vertical. A common mistake is to assume x always gets a² — it does not. The rule is simply: a is the bigger number, whichever variable it goes with, and the major axis runs in that direction.
+That is what an **ellipse** is: all points whose distances to two fixed points have the same sum. The two fixed points are the **foci**. One of them is a focus.
 
-The **eccentricity** e = c/a measures how "stretched" the ellipse is, ranging from 0 (a perfect circle, c = 0) to just below 1 (a very elongated ellipse, c approaching a). Earth's orbit is an ellipse with eccentricity about 0.017 — nearly circular, with the Sun at one focus. Halley's comet has eccentricity about 0.97 — a dramatically elongated ellipse. Understanding eccentricity connects the geometric definition (ratio of distances) to the algebraic parameters and prepares you for hyperbolas, where eccentricity exceeds 1.
+In the direction of the foci, the curve goes 5 cm to each side of the center. That is half of the string. This half is called a, and the whole **long axis** is 2a = 10.
+
+Now hold the pencil at the top. The string makes two equal sides of 5. Each focus is 4 from the center, a distance called c. So there is a right triangle with 5² = 4² + b². That gives b = 3, half of the **short axis**.
+
+The rule is a² = b² + c². The equation of this ellipse is
+
+x²/25 + y²/9 = 1
+
+**Reading an equation.** Take the roots of the two numbers below. The larger one is a, and it shows the long direction. Parts such as (x − 1) move the center, as with circles.
+
+**One example from start to end.** Read x²/36 + y²/100 = 1.
+
+The roots are 6 and 10. So a = 10, and the long axis goes up and down. Then b = 6. Next, c² = 100 − 36 = 64, so c = 8. The foci are (0, 8) and (0, −8).
+
+Check with the point (6, 0), an end of the short axis. Its distance to each focus is √(36 + 64) = 10. Together that is 20, which is 2a.
+
+If a = b, both foci sit in the center, and you have a circle. The path of the Earth is an ellipse that is almost a circle, with the sun at one focus.

@@ -1,0 +1,185 @@
+{
+ "title": "Matrices and their special types",
+ "intro": "You are learning how a matrix is written and which special types have names. Row comes first, then column.",
+ "errors": {
+  "finds-the-wrong-slip": {
+   "means": "The line follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "May be a guess.",
+   "next": "Say in your own words what is asked."
+  },
+  "overlooks-a-broken-mirror-pair": {
+   "means": "Mirror every entry in the main diagonal.",
+   "next": "Compare a₁₂ with a₂₁, a₁₃ with a₃₁, a₂₃ with a₃₂."
+  },
+  "overlooks-an-entry-in-the-zero-corner": {
+   "means": "One corner must be all zeros.",
+   "next": "Look at the three places below, then at those above."
+  },
+  "misses-the-second-type": {
+   "means": "The types overlap.",
+   "next": "Test for both."
+  },
+  "misses-a-type": {
+   "means": "Zeros on the diagonal do not matter.",
+   "next": "Test the corners and the pairs one after the other."
+  },
+  "forgets-the-square-shape": {
+   "means": "Mirror and diagonal types need as many rows as columns.",
+   "next": "Count rows and columns first."
+  },
+  "swaps-rows-and-columns": {
+   "means": "Row first, always.",
+   "next": "Say “row, then column” and point."
+  },
+  "asks-for-numbers-on-the-diagonal": {
+   "means": "Only the other places are fixed.",
+   "next": "Read the condition again: which entries must be 0?"
+  },
+  "misapplies-the-rule": {
+   "means": "i is the row number, j the column number.",
+   "next": "Write i and j beside the grid."
+  }
+ },
+ "tasks": {
+  "which-types-fit": {
+   "title": "Which types fit?",
+   "about": "This checks that you can decide which special types a matrix belongs to."
+  },
+  "rows-columns-and-rules": {
+   "title": "Rows, columns and rules",
+   "about": "This checks that you can read sizes, entries, rules and transposes, and find slips."
+  },
+  "made-to-order": {
+   "title": "Made to order",
+   "materials": "paper; a pencil",
+   "setup": "The order: {o}",
+   "say": "Say which entries are fixed by the order and which are free.\nWrite one matrix that fits.\nWrite a second one that differs from it in as many places as possible.\nIs the zero matrix a solution?\nCheck each condition place by place.\nGive a rule for aᵢⱼ that makes such a matrix of any size.\nCompare. Check afterwards: {a}.",
+   "watch": [
+    {
+     "see": "If you find no solution:",
+     "means": "Every order here can be met, and in more than one way.",
+     "next": "Write the fixed entries first and see what is left."
+    },
+    {
+     "see": "If the order speaks of mirror pairs and one pair does not fit:",
+     "means": "The condition about mirror pairs fails.",
+     "next": "Fold the paper in thought along the main diagonal."
+    },
+    {
+     "see": "If your rule works for 3 × 3 only:",
+     "means": "It names numbers, not i and j.",
+     "next": "Say in words what happens below, on and above the diagonal."
+    }
+   ]
+  },
+  "a-map-as-a-matrix": {
+   "title": "A map as a matrix",
+   "materials": "paper; a pencil",
+   "setup": "Four places A, B, C, D and these one-way streets: {s}",
+   "say": "Draw the four places and the streets as arrows.\nWrite a 4 × 4 matrix: aᵢⱼ = 1 if a street leads from place i to place j, else 0.\nWhat does the sum of row 1 tell you? And the sum of column 1?\nMake all streets two-way: which special type does the matrix get, and why?\nDescribe the transpose of your first matrix in words.\nCould you draw the map back from the matrix alone? What is lost?\nCheck the row sums of the first matrix. Check afterwards: {r}.",
+   "watch": [
+    {
+     "see": "If your row sums are the column sums given here:",
+     "means": "You wrote “to” in the rows.",
+     "next": "The row is where the street starts."
+    },
+    {
+     "see": "If you put 1 on the diagonal:",
+     "means": "That would be a street from a place to itself.",
+     "next": "Look whether the list has one."
+    },
+    {
+     "see": "If you say that nothing is lost:",
+     "means": "The matrix keeps who is linked with whom, not where the places lie.",
+     "next": "Draw a second map with another shape and the same matrix."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "typ": "Which types fit? “Triangular” means upper or lower triangular. Tap one. Then tap the check mark.",
+  "typ.w1": "Every entry off the main diagonal is 0. So it equals its mirror image, and both corners hold only zeros.",
+  "typ.w2": "Every entry off the main diagonal is 0. So it equals its mirror image, and both corners hold only zeros.",
+  "typ.w3": "Every entry off the main diagonal is 0. So it equals its mirror image, and both corners hold only zeros.",
+  "typ.w4": "Every entry off the main diagonal is 0. So it equals its mirror image, and both corners hold only zeros.",
+  "typ.w5": "Every entry off the main diagonal is 0. So it equals its mirror image, and both corners hold only zeros.",
+  "typ.w6": "Every entry off the main diagonal is 0. So it equals its mirror image, and both corners hold only zeros.",
+  "typ.w7": "Every entry off the main diagonal is 0. So it equals its mirror image, and both corners hold only zeros.",
+  "typ.w8": "Every entry off the main diagonal is 0. So it equals its mirror image, and both corners hold only zeros.",
+  "typ.w9": "Each entry equals its mirror partner, but neither corner holds only zeros.",
+  "typ.w10": "Each entry equals its mirror partner, but neither corner holds only zeros.",
+  "typ.w11": "Each entry equals its mirror partner, but neither corner holds only zeros.",
+  "typ.w12": "Each entry equals its mirror partner, but neither corner holds only zeros.",
+  "typ.w13": "Each entry equals its mirror partner, but neither corner holds only zeros.",
+  "typ.w14": "Each entry equals its mirror partner, but neither corner holds only zeros.",
+  "typ.w15": "Each entry equals its mirror partner, but neither corner holds only zeros.",
+  "typ.w16": "Each entry equals its mirror partner, but neither corner holds only zeros.",
+  "typ.w17": "Below the main diagonal stand only zeros. a₁₂ = 2, but a₂₁ = 0.",
+  "typ.w18": "Above the main diagonal stand only zeros. a₁₂ = 0, but a₂₁ = 4.",
+  "typ.w19": "Below the main diagonal stand only zeros. a₁₂ = 2, but a₂₁ = 0.",
+  "typ.w20": "Above the main diagonal stand only zeros. a₁₂ = 0, but a₂₁ = 7.",
+  "typ.w21": "Below the main diagonal stand only zeros. a₁₂ = 1, but a₂₁ = 0.",
+  "typ.w22": "Below the main diagonal stand only zeros. a₁₃ = 6, but a₃₁ = 0.",
+  "typ.w23": "Above the main diagonal stand only zeros. a₁₂ = 0, but a₂₁ = 2.",
+  "typ.w24": "Below the main diagonal stand only zeros. a₁₂ = 1, but a₂₁ = 0.",
+  "typ.w25": "a₁₂ = 2, but a₂₁ = 3, and both corners hold a number other than 0.",
+  "typ.w26": "a₁₂ = 5, but a₂₁ = −5, and both corners hold a number other than 0.",
+  "typ.w27": "a₂₃ = 4, but a₃₂ = 5, and both corners hold a number other than 0.",
+  "typ.w28": "a₁₃ = 1, but a₃₁ = 2, and both corners hold a number other than 0.",
+  "typ.w29": "2 rows and 3 columns: these types are defined for square matrices only.",
+  "typ.w30": "3 rows and 2 columns: these types are defined for square matrices only.",
+  "typ.w31": "a₁₂ = 1, but a₂₁ = 0, and both corners hold a number other than 0.",
+  "typ.w32": "a₂₃ = 0, but a₃₂ = 1, and both corners hold a number other than 0.",
+  "mtd.i1": "What is a₂₁? Tap one. Then tap the check mark.",
+  "mtd.i1.why": "Row 2, column 1.",
+  "mtd.i2": "Which entry does not exist? Tap one. Then tap the check mark.",
+  "mtd.i2.why": "There are two rows only. a₁₃ = 3.",
+  "mtd.i3": "How many entries stand in one column of A? Tap one. Then tap the check mark.",
+  "mtd.i3.why": "A column has one entry for each row.",
+  "mtd.i4": "What size is the transpose Aᵀ? Tap one. Then tap the check mark.",
+  "mtd.i4.why": "Rows become columns.",
+  "mtd.i5": "Which entry of A equals b₄₂? Tap one. Then tap the check mark.",
+  "mtd.i5.why": "In the transpose the two numbers change places. A has no row 4.",
+  "mtd.i6": "What is the last row? Tap one. Then tap the check mark.",
+  "mtd.i6.why": "i = 3: 3 + 1, 3 + 2, 3 + 3.",
+  "mtd.i7": "Which type is it, for every n from 2 up? Tap one. Then tap the check mark.",
+  "mtd.i7.why": "i + j = j + i, so mirror partners are equal. No entry is 0.",
+  "mtd.i8": "Which statement is right? Tap one. Then tap the check mark.",
+  "mtd.i8.why": "Mirror partners have opposite signs, and the diagonal is 0.",
+  "mtd.i9": "Which type is it? Tap one. Then tap the check mark.",
+  "mtd.i9.why": "i > j means below the main diagonal. There the zeros stand.",
+  "mtd.i10": "What is the sum of all entries? Tap one. Then tap the check mark.",
+  "mtd.i10.why": "One 1 in each of the four rows. It is the identity matrix.",
+  "mtd.i11": "What is a₃₂? Tap one. Then tap the check mark.",
+  "mtd.i11.why": "a₃₂ = a₂₃. The sign stays.",
+  "mtd.i12": "How many entries can you choose freely? Tap one. Then tap the check mark.",
+  "mtd.i12.why": "4 on the diagonal and 6 above it. The 6 below follow.",
+  "mtd.i13": "How many entries have to be 0? Tap one. Then tap the check mark.",
+  "mtd.i13.why": "Below the diagonal: 1 + 2 + 3.",
+  "mtd.i14": "What follows? Tap one. Then tap the check mark.",
+  "mtd.i14.why": "Below and above the main diagonal all is 0. The diagonal is free.",
+  "mtd.i15": "Is it a diagonal matrix? Tap one. Then tap the check mark.",
+  "mtd.i15.why": "The condition speaks only about the entries off the diagonal.",
+  "mtd.i16": "Which one settles it? Tap one. Then tap the check mark.",
+  "mtd.i16.why": "Entries on the diagonal are their own mirror partners.",
+  "mtd.i17": "Which matrix refutes it? Tap one. Then tap the check mark.",
+  "mtd.i17.why": "It has to be symmetric and not diagonal. With a₁₂ = 2 and a₂₁ = 0 a matrix is not symmetric. The one with 3 and 8 is symmetric, but diagonal too.",
+  "mtd.i18": "Are the two matrices equal? Tap one. Then tap the check mark.",
+  "mtd.i18.why": "Equal means: same size and the same entry in each place.",
+  "mtd.i19": "What is a₂₃? Tap one. Then tap the check mark.",
+  "mtd.i19.why": "The row number comes first, and rows are shops.",
+  "mtd.i20": "What is the matrix of the numbers in front of x, y, z? Tap one. Then tap the check mark.",
+  "mtd.i20.why": "y is missing in the second equation, so its number is 0. The right sides belong to the augmented matrix.",
+  "mtd.i21": "Where does it keep the entry that mathematics calls a₂₃? Tap one. Then tap the check mark.",
+  "mtd.i21.why": "Both numbers are one smaller there. Many programming languages count from 0, some from 1.",
+  "mtd.i22": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "mtd.i22.why": "2 rows and 3 columns. Line 3 is right all the same.",
+  "mtd.i23": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "mtd.i23.why": "i = 1: 1, 2, 3. i = 2: 2, 4, 6.",
+  "mtd.i24": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "mtd.i24.why": "Diagonal entries are mirrored onto themselves. They may be anything: 1 and 8, for example."
+ }
+}

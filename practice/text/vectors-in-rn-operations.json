@@ -1,0 +1,186 @@
+{
+ "title": "Vectors in ℝⁿ",
+ "intro": "You are learning to add vectors, multiply them by numbers and combine the two. A vector in ℝⁿ is a list of n numbers in a fixed order.",
+ "errors": {
+  "finds-the-wrong-slip": {
+   "means": "The line follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "claims-too-much": {
+   "means": "A true special case may have been taken for a rule.",
+   "next": "Look for one case in which the facts hold and the claim fails."
+  },
+  "may-be-guessing": {
+   "means": "May be a guess.",
+   "next": "Say in your own words what is asked."
+  },
+  "adds-lists-of-different-length": {
+   "means": "The operation is defined for the same n only.",
+   "next": "Count the entries."
+  },
+  "rejects-what-is-allowed": {
+   "means": "Scalars may be negative, 0 or fractions.",
+   "next": "Work through it from the inside."
+  },
+  "names-the-wrong-space": {
+   "means": "Sums and multiples keep the number of entries.",
+   "next": "Write one with letters."
+  },
+  "adds-a-number-to-a-vector": {
+   "means": "A scalar multiplies all entries; adding it is not defined.",
+   "next": "Write out every entry."
+  },
+  "loses-a-sign": {
+   "means": "Minus times minus is plus.",
+   "next": "Write the second vector with changed signs, then add."
+  },
+  "turns-the-difference-around": {
+   "means": "“from A to B” is B − A.",
+   "next": "Test: start plus difference has to give the end."
+  },
+  "adds-the-lengths": {
+   "means": "That holds only for the same direction.",
+   "next": "Draw the walk."
+  },
+  "ties-the-vector-to-a-place": {
+   "means": "Only the entries count.",
+   "next": "Compare the steps across and up."
+  }
+ },
+ "tasks": {
+  "does-it-make-sense": {
+   "title": "Does it make sense?",
+   "about": "This checks that you can tell whether an expression is defined and where its result lives."
+  },
+  "walks-lists-and-slips": {
+   "title": "Walks, lists and slips",
+   "about": "This checks that you can calculate with vectors, solve for one and find slips."
+  },
+  "where-do-you-end-up": {
+   "title": "Where do you end up?",
+   "materials": "paper with squares; a pencil; a ruler",
+   "setup": "u = {u}, v = {v}",
+   "say": "Mark a start point; draw u and v from it.\nGuess where 2u − v ends; mark the guess.\nWalk it: u, u again, then v turned around; draw each arrow from the tip of the last one.\nCalculate 2u − v and compare with your drawing. Check afterwards: {r}.\nWalk −v + 2u, in the other order: same end?\nFind a and b so that a · u + b · v ends at {g}: first by drawing, then by calculating. (Check afterwards: {s}.)\nIs there any point of the plane that you cannot reach with u and v? Say why.",
+   "watch": [
+    {
+     "see": "If all arrows start at the same point:",
+     "means": "Then you have drawn them side by side, not a walk.",
+     "next": "Put the tail of the next arrow at the tip of the last one."
+    },
+    {
+     "see": "If the drawing and the calculation differ:",
+     "means": "Most often v was not turned around, or a minus is lost.",
+     "next": "Compare one step across and one step up at a time."
+    },
+    {
+     "see": "If you doubt that every point can be reached:",
+     "means": "u and v do not lie on one line here, so two equations with one solution each time.",
+     "next": "Write the two equations for a and b."
+    }
+   ]
+  },
+  "one-entry-is-enough": {
+   "title": "One entry is enough",
+   "materials": "paper; a pencil",
+   "setup": "The law: {l}, for all vectors of ℝⁿ.",
+   "say": "Test it with numbers of your own in ℝ³.\nSay why the test proves nothing.\nNow write uᵢ for the i-th entry of u, where i stands for any place from 1 to n.\nWrite the i-th entry of the left side, then of the right side.\nWhich law of numbers makes them equal? (Check afterwards: {w}.)\nFinish: “this holds for every i, so …”.\nWhere did you use how large n is?",
+   "watch": [
+    {
+     "see": "If you wrote out three entries and stopped:",
+     "means": "This proves the law for ℝ³ only.",
+     "next": "One line with i covers every place at once."
+    },
+    {
+     "see": "If you used the law for vectors as your reason:",
+     "means": "That is what you want to prove.",
+     "next": "The reason has to be about numbers."
+    },
+    {
+     "see": "If you found no place where n matters:",
+     "means": "Right: that is why the laws hold in every ℝⁿ.",
+     "next": "Say this in one sentence."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "dfn": "u and v are vectors in ℝ³, w and p are vectors in ℝ². What is the expression? Tap one. Then tap the check mark.",
+  "dfn.w1": "Two vectors of ℝ³ are stretched and added.",
+  "dfn.w2": "Both have three entries.",
+  "dfn.w3": "A negative scalar is allowed: every entry times −4.",
+  "dfn.w4": "The result is the zero vector (0, 0, 0), not the number 0.",
+  "dfn.w5": "First a sum in ℝ³, then half of it.",
+  "dfn.w6": "The inner difference lies in ℝ³, and so does the outer one.",
+  "dfn.w7": "2 + 5 is a number, and it multiplies a vector.",
+  "dfn.w8": "This is the zero vector of ℝ³.",
+  "dfn.w9": "All parts have three entries.",
+  "dfn.w10": "3 · 2 is a number, and 6u − v lies in ℝ³.",
+  "dfn.w11": "Two entries plus two entries.",
+  "dfn.w12": "Both have two entries.",
+  "dfn.w13": "The sum in ℝ², turned around.",
+  "dfn.w14": "0 · w is the zero vector of ℝ², so this is p.",
+  "dfn.w15": "Dividing by 3 is multiplying by 1/3.",
+  "dfn.w16": "All parts have two entries.",
+  "dfn.w17": "The zero vector (0, 0), not the number 0.",
+  "dfn.w18": "1 − 4 = −3 is a number and multiplies p.",
+  "dfn.w19": "The same as 2w + 2p.",
+  "dfn.w20": "A difference in ℝ², then half of it.",
+  "dfn.w21": "Three entries and two: there is no partner for the third.",
+  "dfn.w22": "A vector plus a number is not defined.",
+  "dfn.w23": "3v has three entries, p has two.",
+  "dfn.w24": "u + v lies in ℝ³, w in ℝ².",
+  "dfn.w25": "A vector minus a number is not defined.",
+  "dfn.w26": "The inner difference is not defined, so the 2 does not help.",
+  "dfn.w27": "0 · u is the zero vector of ℝ³ and has three entries.",
+  "dfn.w28": "0 · v is a vector. A number plus a vector is not defined.",
+  "dfn.w29": "u − v has three entries, w has two.",
+  "dfn.w30": "u + 1 is not defined.",
+  "dfn.w31": "w + p has two entries, v has three.",
+  "vec.i1": "What is 2u − v? Tap one. Then tap the check mark.",
+  "vec.i1.why": "(4, −2, 8) − (0, 3, −5). Minus −5 is plus 5.",
+  "vec.i2": "What is −(1/3)v? Tap one. Then tap the check mark.",
+  "vec.i2.why": "Every entry times −1/3.",
+  "vec.i3": "Which vector leads from A to B? Tap one. Then tap the check mark.",
+  "vec.i3.why": "B − A = (5 − 1, −1 − 2). Check: (1, 2) + (4, −3) = (5, −1).",
+  "vec.i4": "Where is its tip? Tap one. Then tap the check mark.",
+  "vec.i4.why": "Start plus vector: (4 + 3, 4 − 2).",
+  "vec.i5": "Do they show the same vector? Tap one. Then tap the check mark.",
+  "vec.i5.why": "5 − 3 = 2 and 6 − 1 = 5.",
+  "vec.i6": "What is x? Tap one. Then tap the check mark.",
+  "vec.i6.why": "x = (7, 0, 1) − u.",
+  "vec.i7": "What is x? Tap one. Then tap the check mark.",
+  "vec.i7.why": "3x = (6, 6), so x = (2, 2).",
+  "vec.i8": "What are a and b? Tap one. Then tap the check mark.",
+  "vec.i8.why": "The second entry gives b = 2, and then a + 2 = 5.",
+  "vec.i9": "Which vector cannot be reached? Tap one. Then tap the check mark.",
+  "vec.i9.why": "Both point along one line. All sums have the form (t, 2t), and 5 is not twice 3.",
+  "vec.i10": "Which vector points the opposite way and is twice as long? Tap one. Then tap the check mark.",
+  "vec.i10.why": "−2 turns it around and doubles it.",
+  "vec.i11": "Which vector is parallel to v? Tap one. Then tap the check mark.",
+  "vec.i11.why": "It is −1/2 times v. Adding 1 to both entries changes the direction.",
+  "vec.i12": "What can the length of u + v be? Tap one. Then tap the check mark.",
+  "vec.i12.why": "Same direction 10, opposite directions 0, all else in between. (3, 4) + (3, −4) = (6, 0) has length 6.",
+  "vec.i13": "How far are you from the start in a straight line? Tap one. Then tap the check mark.",
+  "vec.i13.why": "The sum is (3, 4), and √(9 + 16) = 5.",
+  "vec.i14": "From where to where does u − v lead? Tap one. Then tap the check mark.",
+  "vec.i14.why": "v + (u − v) = u: go along v first, then the difference brings you to u.",
+  "vec.i15": "Which one gives the new prices? Tap one. Then tap the check mark.",
+  "vec.i15.why": "Each price is multiplied by 1.1: (2.2, 5.5, 1.1).",
+  "vec.i16": "What does (m + t)/2 show? Tap one. Then tap the check mark.",
+  "vec.i16.why": "The operation works in each entry, so there is one mean for each shop.",
+  "vec.i17": "Someone adds the two lists. What is wrong? Tap one. Then tap the check mark.",
+  "vec.i17.why": "The calculation is defined, but age plus height means nothing. Same place has to mean same thing.",
+  "vec.i18": "Why is this true? Tap one. Then tap the check mark.",
+  "vec.i18.why": "The i-th entries are uᵢ + vᵢ and vᵢ + uᵢ, equal for every i.",
+  "vec.i19": "What follows? Tap one. Then tap the check mark.",
+  "vec.i19.why": "If c is not 0, divide each entry by c: every entry of v is 0.",
+  "vec.i20": "Are they the same? Tap one. Then tap the check mark.",
+  "vec.i20.why": "u + (0, 0, 0) = u. Adding the number 0 to a vector is not defined.",
+  "vec.i21": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "vec.i21.why": "−6 − 6 = −12, so (−5, −12).",
+  "vec.i22": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "vec.i22.why": "2 + 0, 6 − 4, −2 + 5.",
+  "vec.i23": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "vec.i23.why": "Q − P = (−3, −4). The length would not show the slip."
+ }
+}

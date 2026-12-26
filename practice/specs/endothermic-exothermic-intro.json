@@ -1,0 +1,911 @@
+{
+ "topic": "endothermic-exothermic-intro",
+ "learner": "self",
+ "understand": {
+  "out": "exothermic: energy goes from the reaction to the surroundings, which get warmer",
+  "in": "endothermic: energy goes from the surroundings into the reaction; they get colder, or light, current or heat must keep coming",
+  "bonds": "breaking bonds costs energy, forming bonds sets it free; the larger part decides",
+  "cold": "cold is not a stuff that comes out; energy goes in",
+  "start": "needing a spark to start does not make a reaction endothermic",
+  "slow": "exothermic can be slow and mild, like rusting",
+  "physical": "dissolving, melting and drying also take in or give off energy, without a new substance"
+ },
+ "can": {
+  "predict": {
+   "claim": "produce",
+   "does": "reads temperatures and says which way the energy goes"
+  },
+  "sort": {
+   "claim": "recognize",
+   "does": "tells giving off from taking in, and from no evidence"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "draws the arrow between a reaction and its surroundings"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "repairs a sentence about cold, sparks or fire"
+  }
+ },
+ "errors": {
+  "turns-the-arrow": {
+   "looks": "mixes up in and out",
+   "suggests": "warmer surroundings: energy came out",
+   "next": "where did the energy go?"
+  },
+  "miscounts": {
+   "looks": "subtracts wrongly, or compares the wrong amounts",
+   "suggests": "after minus before",
+   "next": "count from one number to the other"
+  },
+  "thinks-cold-comes-out": {
+   "looks": "treats cold as a stuff",
+   "suggests": "only energy moves",
+   "next": "what left the hand?"
+  },
+  "spark-means-endo": {
+   "looks": "takes the start for the whole",
+   "suggests": "a spark starts it, then much more comes out",
+   "next": "what comes after the spark?"
+  },
+  "only-fire": {
+   "looks": "thinks that energy moves only in fires",
+   "suggests": "many mild reactions give off a little",
+   "next": "does it get warmer, even slowly?"
+  },
+  "cause-mixed-up": {
+   "looks": "names something that has nothing to do with the energy",
+   "suggests": "look for a change in warmth, light or current",
+   "next": "what does the thermometer say?"
+  },
+  "tell-as-x": {
+   "looks": "puts it under “it gives energy off”, wrongly",
+   "suggests": "a spark, speed or bubbles look powerful, but they do not show which way the energy goes",
+   "next": "does it go on by itself and warm things?"
+  },
+  "tell-as-n": {
+   "looks": "puts it under “it takes energy in”, wrongly",
+   "suggests": "something is needed or happens slowly, but that is not a steady supply of energy",
+   "next": "does it stop when the supply stops?"
+  },
+  "tell-as-u": {
+   "looks": "puts it under “it does not tell”, wrongly",
+   "suggests": "there is a clue, only not as a number: warmer, colder, light, or a steady supply",
+   "next": "is any temperature or supply named?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-way-the-energy",
+   "can": "predict",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Mix 1 in a lab: 21 °C before, 34 °C after",
+      "a": "up 13 °C",
+      "no": {
+       "down 13 °C": "turns-the-arrow",
+       "up 55 °C": "miscounts"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Mix 2 in a lab: 20 °C before, 3 °C after",
+      "a": "down 17 °C",
+      "no": {
+       "up 17 °C": "turns-the-arrow",
+       "down 23 °C": "miscounts"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Mix 3 in a lab: 19 °C before, 27 °C after",
+      "a": "up 8 °C",
+      "no": {
+       "down 8 °C": "turns-the-arrow",
+       "up 46 °C": "miscounts"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The outside of a shut cold pack in a film: 23 °C before, -1 °C after",
+      "a": "down 24 °C",
+      "no": {
+       "up 24 °C": "turns-the-arrow",
+       "down 22 °C": "miscounts"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A thermometer in the liquid climbs during a reaction in it.",
+      "a": "from the reaction to the liquid",
+      "no": {
+       "from the liquid to the reaction": "turns-the-arrow",
+       "from the glass to the thermometer": "cause-mixed-up"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A cold pack lies on a knee, with a cloth between.",
+      "a": "heat from the knee to the pack",
+      "no": {
+       "cold from the pack to the knee": "thinks-cold-comes-out",
+       "nothing, it only feels like that": "only-fire"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Iron powder in a shut hand warmer meets air.",
+      "a": "exothermic: it warms the hands",
+      "no": {
+       "endothermic, for hands are cold": "turns-the-arrow",
+       "none, there is no flame": "only-fire"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A bridge rusts for years, and nobody feels warmth.",
+      "a": "exothermic, only slow",
+      "no": {
+       "endothermic, for it feels cool": "turns-the-arrow",
+       "neither, for it does not burn": "only-fire"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Limestone in a kiln turns to quicklime only as long as it is heated.",
+      "a": "endothermic: it needs heat all the time",
+      "no": {
+       "exothermic, for a kiln is hot": "turns-the-arrow",
+       "exothermic after the start": "spark-means-endo"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A leaf makes sugar from water and carbon dioxide.",
+      "a": "from sunlight",
+      "no": {
+       "from the cold ground": "thinks-cold-comes-out",
+       "from the green color itself": "cause-mixed-up"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Your cells use sugar and oxygen.",
+      "a": "exothermic: energy comes out",
+      "no": {
+       "endothermic, for you must eat": "spark-means-endo",
+       "neither, you do not burn": "only-fire"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“Endo” means inside, “exo” outside.",
+      "a": "endothermic, for heat goes in",
+      "no": {
+       "exothermic, for cold comes out": "thinks-cold-comes-out",
+       "neither, for it only cools": "only-fire"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A mix in a lab falls from 20 to 12 °C. An hour later it shows 20 °C.",
+      "a": "Heat came in from the room.",
+      "no": {
+       "The cold leaked out of the glass.": "thinks-cold-comes-out",
+       "The reaction ran backward.": "cause-mixed-up"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A mix in a lab climbs from 20 to 45 °C. An hour later it shows 20 °C.",
+      "a": "spread through the room",
+      "no": {
+       "gone, for energy wears out": "cause-mixed-up",
+       "back in the reaction": "turns-the-arrow"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Same amount of water: mix A warms it by 12 °C, mix B by 3 °C.",
+      "a": "A gave off more energy.",
+      "no": {
+       "B gave off more energy.": "turns-the-arrow",
+       "A took in more energy.": "thinks-cold-comes-out"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A reaction warms 100 g of water by 10 °C. Then a lab runs it in 200 g of water, with the same amounts.",
+      "a": "about half",
+      "no": {
+       "about double": "miscounts",
+       "exactly the same": "cause-mixed-up"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Mix A cools 100 g of water by 6 °C, mix B cools 200 g by 6 °C.",
+      "a": "B",
+      "no": {
+       "A": "miscounts",
+       "both the same": "cause-mixed-up"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Wet hair feels cold in the wind.",
+      "a": "No, water only dries off.",
+      "no": {
+       "Yes, for energy goes in.": "only-fire",
+       "Yes, cold is being made.": "thinks-cold-comes-out"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Ice melts in a glass, and the water around it cools.",
+      "a": "No, but it takes in energy.",
+      "no": {
+       "Yes, an endothermic reaction.": "cause-mixed-up",
+       "No, and no energy moves at all.": "only-fire"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Some cold packs hold a salt and water, kept apart until a squeeze.",
+      "a": "Dissolving this salt takes in heat.",
+      "no": {
+       "The salt was frozen before.": "thinks-cold-comes-out",
+       "Dissolving gives off heat.": "turns-the-arrow"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Concrete gets warm as it hardens.",
+      "a": "exothermic, also without a flame",
+      "no": {
+       "endothermic, for it gets hard": "turns-the-arrow",
+       "neither, there is no fire": "only-fire"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“Exothermic reactions make energy.”",
+      "a": "They pass on energy that was stored.",
+      "no": {
+       "They take energy in and hide it.": "turns-the-arrow",
+       "They need fire to get energy.": "only-fire"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A warm pack says: “lasts 8 hours”.",
+      "a": "Air gets in slowly, so it reacts slowly.",
+      "no": {
+       "It takes in heat for 8 hours.": "turns-the-arrow",
+       "It has a small flame inside.": "only-fire"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Reaction X warms a room, reaction Y grows a tree.",
+      "a": "Y",
+      "no": {
+       "X": "turns-the-arrow",
+       "neither": "only-fire"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "In a lab, water is split into hydrogen and oxygen as long as current flows.",
+      "a": "into the reaction",
+      "no": {
+       "out of the reaction": "turns-the-arrow",
+       "nowhere, for nothing gets hot": "only-fire"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A glow stick shines in the dark.",
+      "a": "out, as light",
+      "no": {
+       "in, for it stays cool": "turns-the-arrow",
+       "nowhere, for it is not hot": "only-fire"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A firework needs a fuse, a leaf needs light all day.",
+      "a": "the leaf",
+      "no": {
+       "the firework": "spark-means-endo",
+       "both of them": "miscounts"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Two notes on one reaction: “felt warm” and “23 °C before, 21 °C after”.",
+      "a": "the one with the thermometer",
+      "no": {
+       "the one with the feeling": "cause-mixed-up",
+       "neither, there was no flame": "only-fire"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A tank in a factory must be cooled all the time, or the reaction runs away.",
+      "a": "exothermic, for heat keeps coming",
+      "no": {
+       "endothermic, for it is cooled": "turns-the-arrow",
+       "none, the cooler does it": "cause-mixed-up"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A tank in a factory is heated all day, and the new substances store that heat.",
+      "a": "endothermic",
+      "no": {
+       "exothermic, for the tank is hot": "turns-the-arrow",
+       "none, for the heater does it": "cause-mixed-up"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "out-in-or-unknown",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "x": "it gives energy off",
+     "n": "it takes energy in",
+     "u": "it does not tell"
+    },
+    "items": [
+     {
+      "t": "Its glass gets warm, though nobody heats it.",
+      "g": "x",
+      "e": {
+       "n": "tell-as-n",
+       "u": "tell-as-u"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "It glows in the dark by itself.",
+      "g": "x",
+      "e": {
+       "n": "tell-as-n",
+       "u": "tell-as-u"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "One spark, and it goes on until the fuel is gone.",
+      "g": "x",
+      "e": {
+       "n": "tell-as-n",
+       "u": "tell-as-u"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "It keeps a mouse at 37 °C in the snow.",
+      "g": "x",
+      "e": {
+       "n": "tell-as-n",
+       "u": "tell-as-u"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Its tank has to be cooled in the factory, or it gets too hot.",
+      "g": "x",
+      "e": {
+       "n": "tell-as-n",
+       "u": "tell-as-u"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The thermometer climbs from 20 to 31 °C.",
+      "g": "x",
+      "e": {
+       "n": "tell-as-n",
+       "u": "tell-as-u"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Snow melts over it, though the air is at 0 °C.",
+      "g": "x",
+      "e": {
+       "n": "tell-as-n",
+       "u": "tell-as-u"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Compost steams in the middle on a cold morning.",
+      "g": "x",
+      "e": {
+       "n": "tell-as-n",
+       "u": "tell-as-u"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "It powers a flashlight without any plug.",
+      "g": "x",
+      "e": {
+       "n": "tell-as-n",
+       "u": "tell-as-u"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Concrete is sprayed with water, for it gets hot by itself.",
+      "g": "x",
+      "e": {
+       "n": "tell-as-n",
+       "u": "tell-as-u"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A shut pack warms a pocket for hours.",
+      "g": "x",
+      "e": {
+       "n": "tell-as-n",
+       "u": "tell-as-u"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Its new substances hold more energy than the old ones.",
+      "g": "n",
+      "e": {
+       "x": "tell-as-x",
+       "u": "tell-as-u"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "It runs only as long as light falls on the leaf.",
+      "g": "n",
+      "e": {
+       "x": "tell-as-x",
+       "u": "tell-as-u"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Current must flow all the time, or no gas rises.",
+      "g": "n",
+      "e": {
+       "x": "tell-as-x",
+       "u": "tell-as-u"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Its glass gets cold, and dew forms on the outside.",
+      "g": "n",
+      "e": {
+       "x": "tell-as-x",
+       "u": "tell-as-u"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The thermometer falls from 22 to 14 °C.",
+      "g": "n",
+      "e": {
+       "x": "tell-as-x",
+       "u": "tell-as-u"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A wet board freezes to the bottom of its beaker, in a lab film.",
+      "g": "n",
+      "e": {
+       "x": "tell-as-x",
+       "u": "tell-as-u"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A kiln has to burn fuel day and night to keep it going.",
+      "g": "n",
+      "e": {
+       "x": "tell-as-x",
+       "u": "tell-as-u"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Silver chloride turns gray only where light hits it.",
+      "g": "n",
+      "e": {
+       "x": "tell-as-x",
+       "u": "tell-as-u"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "In a warm bath in a lab, its flask stays cooler than the bath until the end.",
+      "g": "n",
+      "e": {
+       "x": "tell-as-x",
+       "u": "tell-as-u"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "It cools the liquid around it by 5 °C in a minute.",
+      "g": "n",
+      "e": {
+       "x": "tell-as-x",
+       "u": "tell-as-u"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Algae in a pond build sugar with it.",
+      "g": "n",
+      "e": {
+       "x": "tell-as-x",
+       "u": "tell-as-u"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Bubbles rise.",
+      "g": "u",
+      "e": {
+       "x": "tell-as-x",
+       "n": "tell-as-n"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The liquid turns from blue to colorless.",
+      "g": "u",
+      "e": {
+       "x": "tell-as-x",
+       "n": "tell-as-n"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "It is over in two seconds.",
+      "g": "u",
+      "e": {
+       "x": "tell-as-x",
+       "n": "tell-as-n"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A white powder sinks to the bottom.",
+      "g": "u",
+      "e": {
+       "x": "tell-as-x",
+       "n": "tell-as-n"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "It smells of vinegar.",
+      "g": "u",
+      "e": {
+       "x": "tell-as-x",
+       "n": "tell-as-n"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "It takes three weeks.",
+      "g": "u",
+      "e": {
+       "x": "tell-as-x",
+       "n": "tell-as-n"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Two substances become one.",
+      "g": "u",
+      "e": {
+       "x": "tell-as-x",
+       "n": "tell-as-n"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "It runs in a large steel tank.",
+      "g": "u",
+      "e": {
+       "x": "tell-as-x",
+       "n": "tell-as-n"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "A factory makes a medicine with it.",
+      "g": "u",
+      "e": {
+       "x": "tell-as-x",
+       "n": "tell-as-n"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "It runs twice as fast with more acid.",
+      "g": "u",
+      "e": {
+       "x": "tell-as-x",
+       "n": "tell-as-n"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "It needs three reactants.",
+      "g": "u",
+      "e": {
+       "x": "tell-as-x",
+       "n": "tell-as-n"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "draw-the-border",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "iron powder reacting in a shut hand warmer",
+      "r": "arrow out; it climbs; it goes on until the iron or the air is used up"
+     },
+     {
+      "s": "a leaf making sugar",
+      "r": "arrow in; light brings it; without light it stops"
+     },
+     {
+      "s": "limestone in a kiln",
+      "r": "arrow in; the fire of the kiln brings it; it stops when the kiln cools"
+     },
+     {
+      "s": "sugar and oxygen in a muscle",
+      "r": "arrow out; it climbs: you get warm when you run; it needs no supply of energy, only sugar and oxygen"
+     },
+     {
+      "s": "water split by current in a lab",
+      "r": "arrow in; current brings it; it stops with the current"
+     },
+     {
+      "s": "concrete hardening in a dam",
+      "r": "arrow out; it climbs; it goes on by itself, so the dam is cooled"
+     }
+    ]
+   },
+   "materials": "paper, two colored pencils",
+   "setup": "draw a circle and write into it: {s}; everything outside is the surroundings",
+   "ask": "draw an arrow for the energy, in or out | write beside it what a thermometer outside would show, or what brings the energy | write what would happen without a supply from outside | compare: {r} | add one sentence with “gives off” or “takes in”",
+   "watch": [
+    {
+     "see": "you draw an arrow for cold",
+     "means": "only energy moves",
+     "next": "turn the arrow round and call it heat"
+    },
+    {
+     "see": "you draw arrows both ways",
+     "means": "that is fine for the bonds inside: some break, some form",
+     "next": "draw only what is left over at the end"
+    },
+    {
+     "see": "you draw the spark as the main arrow",
+     "means": "it is small",
+     "next": "add the arrow for what follows"
+    }
+   ],
+   "safety": "paper only; warm packs and cold packs are not opened or used for this; nothing is mixed or lit"
+  },
+  {
+   "id": "mend-the-hot-and-cold-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "A cold pack makes cold.",
+      "e": "it takes in heat from the hand or the water"
+     },
+     {
+      "x": "It needs a match, so it is endothermic.",
+      "e": "the start costs a little; then far more comes out, as with a gas heater"
+     },
+     {
+      "x": "Exothermic means that it explodes.",
+      "e": "rusting and hand warmers are exothermic and mild"
+     },
+     {
+      "x": "Melting ice is an endothermic reaction.",
+      "e": "it takes in energy, but it is no reaction: H₂O stays H₂O"
+     },
+     {
+      "x": "In an endothermic reaction energy disappears.",
+      "e": "it is stored in the products; sugar in a leaf is an example"
+     },
+     {
+      "x": "A reaction in a hot oven must be exothermic.",
+      "e": "the oven brings the heat; what counts is whether the reaction itself gives off heat or takes it in"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{x}”",
+   "ask": "which way does the energy really go? | name an example against the claim | compare: {e} | say it again so that it is right",
+   "watch": [
+    {
+     "see": "you mend only one word",
+     "means": "sometimes that is enough",
+     "next": "read the new sentence aloud"
+    },
+    {
+     "see": "your example is a fire",
+     "means": "burning gives off energy, so it cannot speak against every claim",
+     "next": "look for a mild one as well"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "lines": {
+  "num.i1": "how did the temperature around it change? | Tap one. Then tap the check mark.",
+  "num.i1.why": "from 21 to 34: energy came out",
+  "num.i2": "how did the temperature around it change? | Tap one. Then tap the check mark.",
+  "num.i2.why": "from 20 to 3: energy went in",
+  "num.i3": "how did the temperature around it change? | Tap one. Then tap the check mark.",
+  "num.i3.why": "from 19 to 27: energy came out",
+  "num.i4": "how did the temperature around it change? | Tap one. Then tap the check mark.",
+  "num.i4.why": "from 23 to -1: energy went in",
+  "num.i5": "which way does the energy go? | Tap one. Then tap the check mark.",
+  "num.i5.why": "exothermic: out",
+  "num.i6": "what moves? | Tap one. Then tap the check mark.",
+  "num.i6.why": "cold is not a stuff",
+  "num.i7": "what kind of reaction is it? | Tap one. Then tap the check mark.",
+  "num.i7.why": "rusting, made faster",
+  "num.i8": "what kind of reaction is it? | Tap one. Then tap the check mark.",
+  "num.i8.why": "the heat spreads as fast as it forms",
+  "num.i9": "what kind of reaction is it? | Tap one. Then tap the check mark.",
+  "num.i9.why": "without the heat it stops",
+  "num.i10": "where does the energy come from? | Tap one. Then tap the check mark.",
+  "num.i10.why": "endothermic: light goes in",
+  "num.i11": "what kind of reaction is it? | Tap one. Then tap the check mark.",
+  "num.i11.why": "that is why your body stays warm",
+  "num.i12": "which word fits a reaction that cools its glass? | Tap one. Then tap the check mark.",
+  "num.i12.why": "energy goes in",
+  "num.i13": "why did it climb again? | Tap one. Then tap the check mark.",
+  "num.i13.why": "the room is warmer than the mix",
+  "num.i14": "where is the energy now? | Tap one. Then tap the check mark.",
+  "num.i14.why": "too spread out to notice",
+  "num.i15": "what follows? | Tap one. Then tap the check mark.",
+  "num.i15.why": "same water, larger rise",
+  "num.i16": "how large is the rise in temperature now? | Tap one. Then tap the check mark.",
+  "num.i16.why": "the same energy warms more water",
+  "num.i17": "which one took in more energy? | Tap one. Then tap the check mark.",
+  "num.i17.why": "twice the water lost heat",
+  "num.i18": "is that a chemical reaction? | Tap one. Then tap the check mark.",
+  "num.i18.why": "still H₂O; drying takes in heat",
+  "num.i19": "is that a chemical reaction? | Tap one. Then tap the check mark.",
+  "num.i19.why": "a change of state",
+  "num.i20": "why does the pack get cold? | Tap one. Then tap the check mark.",
+  "num.i20.why": "as it dissolves, the salt takes heat from the water. The pack stays shut",
+  "num.i21": "what kind of process is it? | Tap one. Then tap the check mark.",
+  "num.i21.why": "big dams have to be cooled as they set",
+  "num.i22": "what is better? | Tap one. Then tap the check mark.",
+  "num.i22.why": "energy is never made from nothing",
+  "num.i23": "why not one hot flash? | Tap one. Then tap the check mark.",
+  "num.i23.why": "little air, slow reaction. The pack stays shut",
+  "num.i24": "which one is endothermic? | Tap one. Then tap the check mark.",
+  "num.i24.why": "a tree stores energy of sunlight",
+  "num.i25": "which way does the energy go? | Tap one. Then tap the check mark.",
+  "num.i25.why": "current brings it",
+  "num.i26": "which way does the energy go? | Tap one. Then tap the check mark.",
+  "num.i26.why": "light is energy, too",
+  "num.i27": "which one takes in energy on the whole? | Tap one. Then tap the check mark.",
+  "num.i27.why": "the fuse only starts it",
+  "num.i28": "which note counts more? | Tap one. Then tap the check mark.",
+  "num.i28.why": "a warm or cold hand misleads; it fell by 2 °C",
+  "num.i29": "what kind of reaction is it? | Tap one. Then tap the check mark.",
+  "num.i29.why": "heat keeps coming out",
+  "num.i30": "what kind of reaction is it? | Tap one. Then tap the check mark.",
+  "num.i30.why": "the heat goes into the reaction and stays in the products",
+  "tell.r1": "heat comes out",
+  "tell.r2": "light is energy, too",
+  "tell.r3": "it feeds itself",
+  "tell.r4": "sugar and oxygen in its cells",
+  "tell.r5": "heat keeps coming out",
+  "tell.r6": "the liquid was warmed",
+  "tell.r7": "it warms the snow",
+  "tell.r8": "tiny living things use up sugar and oxygen",
+  "tell.r9": "energy goes out as current",
+  "tell.r10": "hardening gives off heat",
+  "tell.r11": "iron powder rusts in it",
+  "tell.r12": "the difference came in from outside",
+  "tell.r13": "light goes in",
+  "tell.r14": "splitting water",
+  "tell.r15": "heat went into the reaction",
+  "tell.r16": "the liquid lost heat",
+  "tell.r17": "it took so much heat from the water",
+  "tell.r18": "limestone to quicklime",
+  "tell.r19": "light splits it",
+  "tell.r20": "it keeps taking in heat",
+  "tell.r21": "heat went in",
+  "tell.r22": "light goes in, and its energy stays in the sugar",
+  "tell.r23": "gas can form either way",
+  "tell.r24": "color says nothing about energy",
+  "tell.r25": "fast is not the same as giving off",
+  "tell.r26": "a new solid forms either way",
+  "tell.r27": "smell says nothing",
+  "tell.r28": "slow reactions can go either way",
+  "tell.r29": "a pattern, not an energy",
+  "tell.r30": "the tank does not tell",
+  "tell.r31": "use says nothing",
+  "tell.r32": "speed is another question",
+  "tell.r33": "their number says nothing",
+  "tell": "what does this tell you about the energy of the reaction? | Tap one. Then tap the check mark.",
+  "tell.x": "heat, light or current comes out on the whole",
+  "tell.n": "heat, light or current must keep coming, or the surroundings cool",
+  "tell.u": "color, gas, speed or smell say nothing about the direction"
+ },
+ "jobs": {
+  "number or prediction": "which-way-the-energy",
+  "sorting with counterexamples": "out-in-or-unknown",
+  "make": "draw-the-border",
+  "find the error": "mend-the-hot-and-cold-claim"
+ },
+ "left_out": {
+  "bond sums": "energy-in-chemical-reactions",
+  "melting and boiling": "energy-in-phase-changes"
+ },
+ "sources": [
+  "https://openstax.org/books/chemistry-2e/pages/5-1-energy-basics",
+  "https://openstax.org/books/chemistry-2e/pages/5-3-enthalpy",
+  "https://openstax.org/books/chemistry-2e/pages/7-5-strengths-of-ionic-and-covalent-bonds"
+ ]
+}

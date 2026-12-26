@@ -1,0 +1,931 @@
+{
+ "topic": "conservation-of-mass",
+ "learner": "self",
+ "understand": {
+  "law": "in a chemical reaction the products weigh as much as the reactants",
+  "why": "the same atoms are there before and after",
+  "open": "in an open vessel gases can come in or go off, and the scale shows more or less",
+  "name": "Lavoisier in France in the late 1700s weighed closed vessels and showed it",
+  "use": "a missing mass can be worked out: total before minus what is known after",
+  "limit": "a scale cannot show the mass that goes with the energy of a reaction; it is far too small"
+ },
+ "can": {
+  "predict": {
+   "claim": "produce",
+   "does": "works out a missing mass and spots what was not weighed"
+  },
+  "sort": {
+   "claim": "recognize",
+   "does": "predicts whether a scale shows more, less or the same"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "plays a reaction with bricks or paper and keeps the books"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds the hole in a wrong conclusion"
+  }
+ },
+ "errors": {
+  "one-part-only": {
+   "looks": "uses only one of the numbers",
+   "suggests": "all that goes in, all that comes out",
+   "next": "what else is on the scale?"
+  },
+  "takes-the-difference": {
+   "looks": "subtracts where it must add",
+   "suggests": "two reactants join: add them",
+   "next": "is something added or taken away?"
+  },
+  "adds-wrongly": {
+   "looks": "adds where it must subtract",
+   "suggests": "the total is known, a part is missing",
+   "next": "which number is the total?"
+  },
+  "halves-it": {
+   "looks": "splits evenly",
+   "suggests": "the parts need not be equal",
+   "next": "what is total minus known part?"
+  },
+  "forgets-the-rest": {
+   "looks": "counts what is left over as used",
+   "suggests": "a rest does not react",
+   "next": "how much was really used?"
+  },
+  "forgets-the-gas": {
+   "looks": "leaves out a gas",
+   "suggests": "gases weigh something",
+   "next": "what came from the air, what went into it?"
+  },
+  "thinks-it-vanishes": {
+   "looks": "lets atoms disappear",
+   "suggests": "they are somewhere else",
+   "next": "where could they be now?"
+  },
+  "heat-has-weight": {
+   "looks": "gives heat or light a weight a scale could show",
+   "suggests": "energy is not stuff",
+   "next": "which atoms moved?"
+  },
+  "counts-molecules": {
+   "looks": "counts molecules instead of atoms",
+   "suggests": "the number of molecules may change",
+   "next": "count atom by atom"
+  },
+  "tell-as-l": {
+   "looks": "puts it under “less than before”, wrongly",
+   "suggests": "warmth, melting or dissolving take nothing away; ask what left",
+   "next": "did a gas or vapor get out?"
+  },
+  "tell-as-m": {
+   "looks": "puts it under “more than before”, wrongly",
+   "suggests": "getting larger or warmer is not getting heavier; ask what came in",
+   "next": "did atoms from the air join?"
+  },
+  "tell-as-s": {
+   "looks": "puts it under “the same”, wrongly",
+   "suggests": "an open vessel often loses or gains a gas; check for air",
+   "next": "is it closed, or is no gas involved?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "missing-mass",
+   "can": "predict",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A closed box in a lab: 12 g of A and 20 g of B react fully.",
+      "a": "32 g",
+      "no": {
+       "20 g": "one-part-only",
+       "8 g": "takes-the-difference"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "40 g of a powder is heated in a lab and leaves 31 g.",
+      "a": "9 g",
+      "no": {
+       "71 g": "adds-wrongly",
+       "31 g": "one-part-only"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "28 g of iron turns into 40 g of rust-like oxide.",
+      "a": "12 g",
+      "no": {
+       "68 g": "adds-wrongly",
+       "0 g": "forgets-the-gas"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "4 g of hydrogen and 32 g of oxygen become water.",
+      "a": "36 g",
+      "no": {
+       "28 g": "takes-the-difference",
+       "32 g": "one-part-only"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "18 g of water is split with current in a lab: 2 g is hydrogen.",
+      "a": "16 g",
+      "no": {
+       "20 g": "adds-wrongly",
+       "9 g": "halves-it"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "16 g of methane burns with 64 g of oxygen; 36 g of water forms.",
+      "a": "44 g",
+      "no": {
+       "80 g": "one-part-only",
+       "28 g": "takes-the-difference"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "24 g of magnesium and 20 g of oxygen; 4 g of oxygen is left over.",
+      "a": "40 g",
+      "no": {
+       "44 g": "forgets-the-rest",
+       "48 g": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A closed jar with a sealed lamp in it weighs 250 g. The lamp glows an hour.",
+      "a": "250 g",
+      "no": {
+       "less, for light went out": "thinks-it-vanishes",
+       "more, for it got warm": "heat-has-weight"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "An egg weighs 60 g. A chick forms inside; the shell lets gas through.",
+      "a": "Water vapor and gas went out.",
+      "no": {
+       "Growing uses up atoms.": "thinks-it-vanishes",
+       "A chick is lighter than yolk.": "one-part-only"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "30 g of sugar is stirred into 200 g of water, nothing spills.",
+      "a": "230 g",
+      "no": {
+       "200 g": "thinks-it-vanishes",
+       "170 g": "takes-the-difference"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A covered bowl with 5 ice cubes weighs 310 g. The ice melts, and the outside stays dry.",
+      "a": "310 g",
+      "no": {
+       "less, for water is lighter": "thinks-it-vanishes",
+       "more, for heat went in": "heat-has-weight"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A log of 1,000 g leaves 10 g of ash.",
+      "a": "in gases that rose into the air",
+      "no": {
+       "nowhere, fire destroys it": "thinks-it-vanishes",
+       "in the heat of the flame": "heat-has-weight"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A log of 1,000 g burns.",
+      "a": "more than 1,000 g",
+      "no": {
+       "exactly 1,000 g": "forgets-the-gas",
+       "less than 1,000 g": "thinks-it-vanishes"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A mix fizzes in an open glass in a lab: the scale drops from 180 g to 178 g.",
+      "a": "the gas that left",
+      "no": {
+       "the noise and bubbles’ skin": "thinks-it-vanishes",
+       "nothing, scales are inexact": "forgets-the-gas"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A nail weighs 5.0 g new and 5.3 g rusty.",
+      "a": "oxygen and water it took up",
+      "no": {
+       "the red color": "thinks-it-vanishes",
+       "the age of the nail": "heat-has-weight"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Left: 2 H₂ + O₂. Right: 2 H₂O.",
+      "a": "6 and 6",
+      "no": {
+       "3 and 2": "counts-molecules",
+       "6 and 4": "thinks-it-vanishes"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "4 molecules become 2: N₂ + 3 H₂ → 2 NH₃",
+      "a": "No, 8 atoms stay 8 atoms.",
+      "no": {
+       "Yes, 2 molecules are missing.": "counts-molecules",
+       "Yes, a gas weighs less.": "thinks-it-vanishes"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "H₂ + O₂ → H₂O",
+      "a": "One O atom is lost.",
+      "no": {
+       "One H atom is lost.": "one-part-only",
+       "Nothing, it is balanced.": "counts-molecules"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Mg + O₂ → MgO",
+      "a": "2 Mg + O₂ → 2 MgO",
+      "no": {
+       "Mg + O₂ → MgO₂": "counts-molecules",
+       "Mg + O → MgO₂": "one-part-only"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "C₃H₈ + 5 O₂ → 3 CO₂ + ? H₂O",
+      "a": "4",
+      "no": {
+       "8": "one-part-only",
+       "2": "halves-it"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "4 Fe + ? O₂ → 2 Fe₂O₃",
+      "a": "3",
+      "no": {
+       "6": "one-part-only",
+       "2": "halves-it"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Lavoisier closed the vessel before he heated it.",
+      "a": "No gas could enter or leave unseen.",
+      "no": {
+       "The metal got hotter that way.": "heat-has-weight",
+       "Closed vessels weigh less.": "thinks-it-vanishes"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A log has burned in a fireplace, and a friend weighs only the ash.",
+      "a": "the gases, in and out",
+      "no": {
+       "a second, equal log": "one-part-only",
+       "the weight of the flame": "heat-has-weight"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Dough of 500 g gives a loaf of 440 g.",
+      "a": "mostly water as steam",
+      "no": {
+       "the weight of the bubbles": "thinks-it-vanishes",
+       "the heat it took in": "heat-has-weight"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "50 g A + 50 g B give 80 g C, and nothing else can be found.",
+      "a": "20 g is left over or went off as gas",
+      "no": {
+       "20 g was destroyed": "thinks-it-vanishes",
+       "C is a lighter kind of atom": "counts-molecules"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A closed plastic box holds a brick model of 90 bricks. You take the model apart inside.",
+      "a": "as much as before",
+      "no": {
+       "less, the model is gone": "thinks-it-vanishes",
+       "more, loose bricks spread": "counts-molecules"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Water, 200 g, stands uncovered for a day. Then the glass holds 185 g.",
+      "a": "15 g went off as vapor.",
+      "no": {
+       "15 g turned into warmth.": "heat-has-weight",
+       "15 g of the water is no more.": "thinks-it-vanishes"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A power plant burns gas and leaves no ash.",
+      "a": "carbon dioxide and water vapor",
+      "no": {
+       "the heat": "heat-has-weight",
+       "only the smoke you can see": "forgets-the-gas"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "100 g of limestone gives 56 g of quicklime and a gas.",
+      "a": "28 g quicklime, 22 g gas",
+      "no": {
+       "56 g quicklime, 44 g gas": "one-part-only",
+       "6 g quicklime, 44 g gas": "takes-the-difference"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "12 g of carbon needs 32 g of oxygen. You have 12 g and 40 g.",
+      "a": "44 g",
+      "no": {
+       "52 g": "forgets-the-rest",
+       "28 g": "takes-the-difference"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-the-scale-shows",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "l": "less than before",
+     "m": "more than before",
+     "s": "the same"
+    },
+    "items": [
+     {
+      "t": "A puddle on a plate dries in the sun.",
+      "g": "l",
+      "e": {
+       "m": "tell-as-m",
+       "s": "tell-as-s"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "An open glass of soda water goes flat.",
+      "g": "l",
+      "e": {
+       "m": "tell-as-m",
+       "s": "tell-as-s"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A loaf of bread cools on a rack, still steaming.",
+      "g": "l",
+      "e": {
+       "m": "tell-as-m",
+       "s": "tell-as-s"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A truck, weighed with its fuel, drives 100 miles.",
+      "g": "l",
+      "e": {
+       "m": "tell-as-m",
+       "s": "tell-as-s"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Limestone is heated in an open kiln.",
+      "g": "l",
+      "e": {
+       "m": "tell-as-m",
+       "s": "tell-as-s"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Fresh mushrooms lie in a closed paper bag for a week.",
+      "g": "l",
+      "e": {
+       "m": "tell-as-m",
+       "s": "tell-as-s"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A plate of apple slices dries to chips.",
+      "g": "l",
+      "e": {
+       "m": "tell-as-m",
+       "s": "tell-as-s"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Compost shrinks for months in an open crate under a roof.",
+      "g": "l",
+      "e": {
+       "m": "tell-as-m",
+       "s": "tell-as-s"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Wet laundry hangs on a rack that stands on the scale.",
+      "g": "l",
+      "e": {
+       "m": "tell-as-m",
+       "s": "tell-as-s"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Cut flowers stand in a vase for a week, and nobody adds water.",
+      "g": "l",
+      "e": {
+       "m": "tell-as-m",
+       "s": "tell-as-s"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A log burns in a fireplace; the log and later its ash are weighed.",
+      "g": "l",
+      "e": {
+       "m": "tell-as-m",
+       "s": "tell-as-s"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Iron wool rusts for weeks in damp air.",
+      "g": "m",
+      "e": {
+       "l": "tell-as-l",
+       "s": "tell-as-s"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Copper on a roof turns green over many years.",
+      "g": "m",
+      "e": {
+       "l": "tell-as-l",
+       "s": "tell-as-s"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Magnesium turns to white ash in a lab, and every crumb is caught.",
+      "g": "m",
+      "e": {
+       "l": "tell-as-l",
+       "s": "tell-as-s"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A cold bottle from the refrigerator gets covered in dew.",
+      "g": "m",
+      "e": {
+       "l": "tell-as-l",
+       "s": "tell-as-s"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A dry sponge lies in damp air overnight.",
+      "g": "m",
+      "e": {
+       "l": "tell-as-l",
+       "s": "tell-as-s"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Crackers in a closed paper bag go soft in a damp room.",
+      "g": "m",
+      "e": {
+       "l": "tell-as-l",
+       "s": "tell-as-s"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A potted plant is not watered, but rain falls into the pot.",
+      "g": "m",
+      "e": {
+       "l": "tell-as-l",
+       "s": "tell-as-s"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Silver tarnishes until it is black.",
+      "g": "m",
+      "e": {
+       "l": "tell-as-l",
+       "s": "tell-as-s"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Powder that draws water turns into a wet lump.",
+      "g": "m",
+      "e": {
+       "l": "tell-as-l",
+       "s": "tell-as-s"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Quicklime lies open and slowly turns back to limestone.",
+      "g": "m",
+      "e": {
+       "l": "tell-as-l",
+       "s": "tell-as-s"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A bare aluminum sheet gets its gray skin.",
+      "g": "m",
+      "e": {
+       "l": "tell-as-l",
+       "s": "tell-as-s"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "An ice cube melts in a covered cup that stays dry outside.",
+      "g": "s",
+      "e": {
+       "l": "tell-as-l",
+       "m": "tell-as-m"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Sugar dissolves in a covered glass of water.",
+      "g": "s",
+      "e": {
+       "l": "tell-as-l",
+       "m": "tell-as-m"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A glow stick shines all night.",
+      "g": "s",
+      "e": {
+       "l": "tell-as-l",
+       "m": "tell-as-m"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A clay ball is pressed flat.",
+      "g": "s",
+      "e": {
+       "l": "tell-as-l",
+       "m": "tell-as-m"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Bricks of a toy house are pulled apart in a box.",
+      "g": "s",
+      "e": {
+       "l": "tell-as-l",
+       "m": "tell-as-m"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A sheet of paper is torn into 50 pieces, all kept.",
+      "g": "s",
+      "e": {
+       "l": "tell-as-l",
+       "m": "tell-as-m"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A nail rusts in a closed jar, and the whole jar is weighed.",
+      "g": "s",
+      "e": {
+       "l": "tell-as-l",
+       "m": "tell-as-m"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A phone in an airtight case runs until its battery is empty.",
+      "g": "s",
+      "e": {
+       "l": "tell-as-l",
+       "m": "tell-as-m"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "A screwed-shut bottle of water warms up on a table.",
+      "g": "s",
+      "e": {
+       "l": "tell-as-l",
+       "m": "tell-as-m"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Salt and sand are shaken together in a closed box.",
+      "g": "s",
+      "e": {
+       "l": "tell-as-l",
+       "m": "tell-as-m"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "A sealed bag of salad wilts.",
+      "g": "s",
+      "e": {
+       "l": "tell-as-l",
+       "m": "tell-as-m"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "keep-the-books",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "red O, white H",
+      "l": "two H₂ and one O₂",
+      "r": "two H₂O",
+      "c": "4 white and 2 red on both sides; if the water stays, nothing is lost"
+     },
+     {
+      "k": "gray C, red O, blue Ca",
+      "l": "two CaCO₃",
+      "r": "two CaO and two CO₂",
+      "c": "2 blue, 2 gray, 6 red on both sides; the open scale loses the two CO₂"
+     },
+     {
+      "k": "gray C, white H, red O",
+      "l": "one CH₄ and two O₂",
+      "r": "one CO₂ and two H₂O",
+      "c": "1 gray, 4 white, 4 red on both sides; everything may leave as gas"
+     },
+     {
+      "k": "blue Fe, red O",
+      "l": "four Fe and three O₂",
+      "r": "two Fe₂O₃",
+      "c": "4 blue, 6 red on both sides; an open scale shows more, for O₂ came from the air"
+     },
+     {
+      "k": "blue Mg, red O",
+      "l": "two Mg and one O₂",
+      "r": "two MgO",
+      "c": "2 blue, 2 red on both sides; the solid gains the two O"
+     }
+    ]
+   },
+   "materials": "12 to 20 toy bricks or paper squares in three colors; paper and pencil; a kitchen scale if you have one",
+   "setup": "write what each color stands for: {k}; build: {l}",
+   "ask": "make a table with two columns, before and after, and count each color | rebuild it as {r} | count again | then take away the pieces that would fly off as a gas and write what an open scale would show | compare: {c}",
+   "watch": [
+    {
+     "see": "your columns differ",
+     "means": "a piece was lost or added",
+     "next": "find it before you go on"
+    },
+    {
+     "see": "you say “fewer pieces, so lighter”",
+     "means": "the number of molecules may change",
+     "next": "count the colors, not the piles"
+    },
+    {
+     "see": "you weigh the bricks and the scale jumps by 1 g",
+     "means": "cheap scales round",
+     "next": "weigh the same pile three times"
+    }
+   ],
+   "safety": "bricks and paper only; small parts are kept away from small children; nothing is mixed, burned or closed up; never close a bottle in which gas forms, it can burst"
+  },
+  {
+   "id": "the-hole-in-the-proof",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "The ash is lighter than the wood, so fire destroys matter.",
+      "e": "the gases were not weighed, neither the oxygen that came in nor the gases that went off"
+     },
+     {
+      "x": "My rusty nail is heavier than when it was new, so rust creates matter.",
+      "e": "the oxygen and water from the air were not counted"
+     },
+     {
+      "x": "I put 10 g of salt in 100 g of water. The salt is gone, so it weighs 100 g.",
+      "e": "dissolved is not gone: 110 g"
+     },
+     {
+      "x": "My 80 g of wet clay dried to 62 g, so clay loses matter as it gets hard.",
+      "e": "18 g of water went into the air; the vapor was not counted"
+     },
+     {
+      "x": "The plant grew by 200 g, but the soil lost only 1 g, so the plant made matter.",
+      "e": "water and carbon dioxide came in; the air was not counted"
+     },
+     {
+      "x": "Two gases become one liquid, so half of the mass is lost.",
+      "e": "number of substances is not mass; 4 g and 32 g give 36 g of water"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody concludes: “{x}”",
+   "ask": "what was weighed, and what was not? | draw a line around everything that belongs to the experiment | compare: {e} | plan a fairer weighing in one sentence, on paper only",
+   "watch": [
+    {
+     "see": "you only write “gas”",
+     "means": "say which way it went",
+     "next": "in from the air, or out into it"
+    },
+    {
+     "see": "you plan to close a fizzing bottle",
+     "means": "gas can burst it",
+     "next": "plan it with a film or with paper only"
+    }
+   ],
+   "safety": "paper only; nothing is weighed that burns or fizzes"
+  }
+ ],
+ "lines": {
+  "num.i1": "what do the products weigh? | Tap one. Then tap the check mark.",
+  "num.i1.why": "12 + 20 = 32",
+  "num.i2": "how much gas went off? | Tap one. Then tap the check mark.",
+  "num.i2.why": "40 − 31 = 9",
+  "num.i3": "how much oxygen joined it? | Tap one. Then tap the check mark.",
+  "num.i3.why": "40 − 28 = 12",
+  "num.i4": "how much water forms? | Tap one. Then tap the check mark.",
+  "num.i4.why": "4 + 32 = 36",
+  "num.i5": "how much is oxygen? | Tap one. Then tap the check mark.",
+  "num.i5.why": "18 − 2 = 16",
+  "num.i6": "how much carbon dioxide forms? | Tap one. Then tap the check mark.",
+  "num.i6.why": "16 + 64 = 80; 80 − 36 = 44",
+  "num.i7": "how much magnesium oxide forms? | Tap one. Then tap the check mark.",
+  "num.i7.why": "24 + 16 = 40; the rest of 4 g stays oxygen",
+  "num.i8": "what does the jar weigh then? | Tap one. Then tap the check mark.",
+  "num.i8.why": "nothing that a scale could show went in or out",
+  "num.i9": "the egg weighs 53 g later. why? | Tap one. Then tap the check mark.",
+  "num.i9.why": "the shell has tiny pores",
+  "num.i10": "what does the drink weigh? | Tap one. Then tap the check mark.",
+  "num.i10.why": "dissolved is still there",
+  "num.i11": "what does the covered bowl weigh? | Tap one. Then tap the check mark.",
+  "num.i11.why": "the same molecules in another order",
+  "num.i12": "where is the rest? | Tap one. Then tap the check mark.",
+  "num.i12.why": "carbon dioxide and water vapor, with oxygen added from the air",
+  "num.i13": "what do all the gases and the ash weigh together? | Tap one. Then tap the check mark.",
+  "num.i13.why": "oxygen from the air is in them too",
+  "num.i14": "what weighed 2 g? | Tap one. Then tap the check mark.",
+  "num.i14.why": "carbon dioxide has mass",
+  "num.i15": "what weighs 0.3 g? | Tap one. Then tap the check mark.",
+  "num.i15.why": "atoms joined from the air",
+  "num.i16": "how many atoms stand on each side? | Tap one. Then tap the check mark.",
+  "num.i16.why": "molecules may change in number, atoms not",
+  "num.i17": "is mass lost? | Tap one. Then tap the check mark.",
+  "num.i17.why": "2 + 6 = 2 × 4",
+  "num.i18": "what is wrong here? | Tap one. Then tap the check mark.",
+  "num.i18.why": "2 O on the left, 1 on the right",
+  "num.i19": "which change mends it? | Tap one. Then tap the check mark.",
+  "num.i19.why": "never change the small numbers",
+  "num.i20": "which number is missing? | Tap one. Then tap the check mark.",
+  "num.i20.why": "8 H atoms make 4 H₂O; and 10 O = 6 + 4",
+  "num.i21": "which number is missing? | Tap one. Then tap the check mark.",
+  "num.i21.why": "6 O atoms are 3 pairs",
+  "num.i22": "why did that matter? | Tap one. Then tap the check mark.",
+  "num.i22.why": "he could weigh everything",
+  "num.i23": "what is missing from this experiment? | Tap one. Then tap the check mark.",
+  "num.i23.why": "without them nothing can be compared",
+  "num.i24": "what left the dough? | Tap one. Then tap the check mark.",
+  "num.i24.why": "bread dries as it bakes",
+  "num.i25": "what do you suspect? | Tap one. Then tap the check mark.",
+  "num.i25.why": "look for the missing 20 g",
+  "num.i26": "what does the box weigh now? | Tap one. Then tap the check mark.",
+  "num.i26.why": "the same bricks, a good picture for atoms",
+  "num.i27": "what does that show? | Tap one. Then tap the check mark.",
+  "num.i27.why": "the molecules are in the air of the room",
+  "num.i28": "what would you need to catch to weigh all that formed? | Tap one. Then tap the check mark.",
+  "num.i28.why": "most of it cannot be seen",
+  "num.i29": "what does 50 g of limestone give? | Tap one. Then tap the check mark.",
+  "num.i29.why": "half of both",
+  "num.i30": "how much carbon dioxide forms? | Tap one. Then tap the check mark.",
+  "num.i30.why": "8 g of oxygen is left over",
+  "tell.r1": "water vapor left",
+  "tell.r2": "carbon dioxide left",
+  "tell.r3": "water vapor left",
+  "tell.r4": "the burned fuel left as carbon dioxide and water vapor",
+  "tell.r5": "carbon dioxide left",
+  "tell.r6": "water vapor gets out through paper",
+  "tell.r7": "water left",
+  "tell.r8": "carbon dioxide and water vapor left",
+  "tell.r9": "the water went into the air",
+  "tell.r10": "water vapor left",
+  "tell.r11": "gases left; more than the oxygen that came in",
+  "tell.r12": "oxygen and water joined",
+  "tell.r13": "atoms from the air joined",
+  "tell.r14": "oxygen joined",
+  "tell.r15": "water from the air joined",
+  "tell.r16": "water vapor joined",
+  "tell.r17": "water vapor gets in through paper",
+  "tell.r18": "water came in",
+  "tell.r19": "sulfur joined",
+  "tell.r20": "water from the air joined",
+  "tell.r21": "carbon dioxide joined",
+  "tell.r22": "oxygen joined, though only a tiny amount",
+  "tell.r23": "the same molecules",
+  "tell.r24": "the sugar is still in it",
+  "tell.r25": "light carries off nothing that a scale could show",
+  "tell.r26": "another shape, the same clay",
+  "tell.r27": "the same bricks",
+  "tell.r28": "the same paper",
+  "tell.r29": "the oxygen was already in the jar",
+  "tell.r30": "nothing got in or out",
+  "tell.r31": "warmth has no weight that a scale shows",
+  "tell.r32": "mixing takes nothing away",
+  "tell.r33": "the water stays in the bag",
+  "tell": "everything named stands on the scale. what does it show afterward? | Tap one. Then tap the check mark.",
+  "tell.l": "something left into the air",
+  "tell.m": "something joined from the air",
+  "tell.s": "nothing came in and nothing went out"
+ },
+ "jobs": {
+  "number or prediction": "missing-mass",
+  "sorting with counterexamples": "what-the-scale-shows",
+  "make": "keep-the-books",
+  "find the error": "the-hole-in-the-proof"
+ },
+ "left_out": {
+  "balancing larger equations": "next course",
+  "mass and energy in the nucleus": "physics"
+ },
+ "sources": [
+  "https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter",
+  "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations",
+  "https://www.sciencehistory.org/education/scientific-biographies/antoine-laurent-lavoisier/"
+ ]
+}

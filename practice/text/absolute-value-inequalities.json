@@ -1,0 +1,167 @@
+{
+ "title": "Absolute value inequalities",
+ "intro": "You are learning what “near” and “far” look like with bars: one piece of the number line, or two.",
+ "errors": {
+  "swaps-near-and-far": {
+   "means": "You took near for far: < means near and one piece, > means far and two.",
+   "next": "Test the middle number."
+  },
+  "halves-only-one-side": {
+   "means": "There is a border on each side of the middle, and you took one side.",
+   "next": "Go the same distance to the left as to the right."
+  },
+  "mixes-up-none-and-all": {
+   "means": "A distance is always 0 or more, so check which side of the sign it meets.",
+   "next": "Test 0 and one negative number."
+  },
+  "splits-too-early": {
+   "means": "You split while a number still stood outside the bars.",
+   "next": "Undo what stands outside the bars first."
+  },
+  "counts-a-point-on-the-border-wrongly": {
+   "means": "You kept the border out, although ≤ lets it in.",
+   "next": "Read the sign once more."
+  },
+  "measures-from-the-edge": {
+   "means": "The bars measure from the middle to both sides, not from one end.",
+   "next": "Add both ends and halve to find the middle."
+  },
+  "takes-the-whole-width": {
+   "means": "You took the whole width, which is twice the distance needed.",
+   "next": "Go from the middle to one end only."
+  },
+  "writes-an-impossible-chain": {
+   "means": "No number is below −9 and above 9 at once.",
+   "next": "Write two parts joined with “or”."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim may have sounded right, but it was not tried.",
+   "next": "Put numbers in, or try one case."
+  },
+  "doubts-nothing": {
+   "means": "A line holds a mistake, though the work looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to that answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "find-both-borders": {
+   "title": "Find both borders",
+   "about": "This checks that you can find the two borders from the equation with bars. Type both numbers with a comma between them, in any order, such as 12, 4."
+  },
+  "one-piece-or-two": {
+   "title": "One piece or two",
+   "about": "This checks that you can solve an inequality with bars."
+  },
+  "within-or-beyond": {
+   "title": "Within or beyond",
+   "about": "This checks that you can read distances, allowed errors and special cases, and find slips."
+  },
+  "guess-the-strip": {
+   "title": "Guess the strip",
+   "materials": "6 paper strips cut without measuring, a ruler, a pencil",
+   "setup": "The rule of the game: a guess is good if it is at most {e} cm off.",
+   "say": "1. Guess each strip in cm and write g. Then measure it and write t.\n2. For each, work out the absolute value of g − t, written with two upright bars. Count the good guesses.\n3. Write the rule with bars. Check: {r}.\n4. A strip is really {t} cm long. Write the good guesses as a chain. Check: {c}.\n5. Draw it on a number line with the right circles.\n6. Now find the bad guesses. Check: {b}.\n7. Make the rule “less than 1 cm”. What changes in the drawing?\n8. Explain why “at most” gives one piece and “more than” gives two.",
+   "watch": [
+    {
+     "see": "If a short guess came out as a minus:",
+     "means": "The bars take the distance, so short and long count alike.",
+     "next": "Write out the absolute value of 5 − 7 and of 9 − 7."
+    },
+    {
+     "see": "If your piece begins at {t}:",
+     "means": "The guesses below it are missing.",
+     "next": "Go the same way to the left of {t}."
+    },
+    {
+     "see": "If you wrote the bad guesses as one chain:",
+     "means": "Two pieces need the word “or”.",
+     "next": "Test {t} in your chain."
+    },
+    {
+     "see": "If your circles are open for “at most”:",
+     "means": "The words “at most” let the border in.",
+     "next": "Test the border number."
+    }
+   ],
+   "values": {
+    "|g − t| ≤ 2": "the absolute value of (g − t) ≤ 2",
+    "|g − t| ≤ 3": "the absolute value of (g − t) ≤ 3",
+    "|g − t| ≤ 1.5": "the absolute value of (g − t) ≤ 1.5"
+   }
+  }
+ },
+ "lines": {
+  "barineq.i1": "What are the solutions? Tap one. Then tap the check mark.",
+  "barineq.i1.why": "Numbers less than 6 away from 4 run from 4 − 6 to 4 + 6.",
+  "barineq.i2": "What are the solutions? Tap one. Then tap the check mark.",
+  "barineq.i2.why": "The middle is −1, and at least 5 away means up to −6 or from 4 on.",
+  "barineq.i3": "Where does x lie? Tap one. Then tap the check mark.",
+  "barineq.i3.why": "2x lies between −10 and 10. Halve all three parts.",
+  "barineq.i4": "Which numbers fit? Tap one. Then tap the check mark.",
+  "barineq.i4.why": "A distance is 0 or more, so it is never below −3.",
+  "barineq.i5": "Which numbers fit? Tap one. Then tap the check mark.",
+  "barineq.i5.why": "Each distance is 0 or more, so it is above −2.",
+  "barineq.i6": "Which numbers fit? Tap one. Then tap the check mark.",
+  "barineq.i6.why": "Only 0 has the distance 0.",
+  "barineq.i7": "Which numbers fit? Tap one. Then tap the check mark.",
+  "barineq.i7.why": "−5 is 5 away from zero, and 5 > 0.",
+  "barineq.i8": "What is the first step? Tap one. Then tap the check mark.",
+  "barineq.i8.why": "Taking 2 from both sides gives |x − 3| < 5, so −2 < x < 8.",
+  "barineq.i9": "What comes next? Tap one. Then tap the check mark.",
+  "barineq.i9.why": "Dividing by −2 turns the sign. Then x < −4 or x > 4.",
+  "barineq.i10": "What are the solutions? Tap one. Then tap the check mark.",
+  "barineq.i10.why": "−|x| > −3, so |x| < 3. Test 0: 5 > 2.",
+  "barineq.i11": "Which line fits the length L? Tap one. Then tap the check mark.",
+  "barineq.i11.why": "Allowed are 78 mm to 82 mm, ends included.",
+  "barineq.i12": "Which rod is thrown out? Tap one. Then tap the check mark.",
+  "barineq.i12.why": "82.5 is 2.5 away from 80. 82 is exactly 2 away, and that is allowed.",
+  "barineq.i13": "Which line with bars says the same? Tap one. Then tap the check mark.",
+  "barineq.i13.why": "The middle is 23, and both ends are 3 away.",
+  "barineq.i14": "Which line with bars says the same? Tap one. Then tap the check mark.",
+  "barineq.i14.why": "The middle is 5. Both borders are 4 away from it.",
+  "barineq.i15": "How many solutions are there? Tap one. Then tap the check mark.",
+  "barineq.i15.why": "0, 1, 2, 3 and 4. The ends −1 and 5 do not count.",
+  "barineq.i16": "Which chain belongs to it? Tap one. Then tap the check mark.",
+  "barineq.i16.why": "The inside lies between −9 and 9. Then −1 ≤ x ≤ 5.",
+  "barineq.i17": "Where does 3x − 6 lie? Tap one. Then tap the check mark.",
+  "barineq.i17.why": "3x − 6 lies far to the left or far to the right.",
+  "barineq.i18": "Which one number tests the piece between them? Tap one. Then tap the check mark.",
+  "barineq.i18.why": "4 is 0 away from 4, and 0 < 6. So the middle piece fits.",
+  "barineq.i19": "For which x is that so? Tap one. Then tap the check mark.",
+  "barineq.i19.why": "The graph is below 3 exactly where |x| < 3.",
+  "barineq.i20": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "barineq.i20.why": "Far to the left means x + 2 < −7, so x < −9.",
+  "barineq.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "barineq.i21.why": "Bars alone, then the chain, then add 1 to all three parts.",
+  "barineq.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "barineq.i22.why": "Add 1 on the left too: −4 < 2x < 6, so −2 < x < 3.",
+  "barineq.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "barineq.i23.why": "Each distance is above −2. Every number fits.",
+  "barineq.i24": "When is it on time? Tap one. Then tap the check mark.",
+  "barineq.i24.why": "It may be 3 minutes early or late: |m − 12| ≤ 3.",
+  "barineq.i25": "What do you know about k? Tap one. Then tap the check mark.",
+  "barineq.i25.why": "With k = 0 the distance would have to be below 0.",
+  "barineq.i26": "Which numbers are in neither of them? Tap one. Then tap the check mark.",
+  "barineq.i26.why": "They are exactly 4 away from zero.",
+  "barineq.i27": "Do they have the same solutions? Tap one. Then tap the check mark.",
+  "barineq.i27.why": "From 6 to x is as far as from x to 6.",
+  "barineq.i28": "Which number shows that this is not all? Tap one. Then tap the check mark.",
+  "barineq.i28.why": "−3 is 3 away from zero, but −3 > 2 is false.",
+  "barineq.i29": "Divide first. What comes out? Tap one. Then tap the check mark.",
+  "barineq.i29.why": "Divide by 4: |x| ≤ 3.",
+  "barineq.i30": "Around which number do the solutions lie? Tap one. Then tap the check mark.",
+  "barineq.i30.why": "The inside x + 5 is 0 at x = −5, so −6 < x < −4."
+ }
+}

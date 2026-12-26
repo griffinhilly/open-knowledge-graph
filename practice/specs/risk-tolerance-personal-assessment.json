@@ -959,7 +959,7 @@
      },
      {
       "id": "i21",
-      "show": "The same person: 30,000 from a sold car needed in a year, 2,000 for a far-off dream.",
+      "show": "One person has 30,000 from a sold car that is needed in a year, and 2,000 for a far-off dream.",
       "a": "Yes, one for each purpose.",
       "no": {
        "No, a person has one number.": "form-knows-all",

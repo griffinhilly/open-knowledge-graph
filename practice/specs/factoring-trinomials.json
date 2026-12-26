@@ -1,0 +1,581 @@
+{
+ "topic": "factoring-trinomials",
+ "learner": "self",
+ "understand": {
+  "two numbers": "x² + bx + c = (x + p)(x + q) with p · q = c and p + q = b",
+  "signs": "c positive: both signs alike, and b tells which; c negative: different signs, the larger one has the sign of b",
+  "list": "write the pairs with the product c and look for the sum b",
+  "lead": "with a number a in front: two numbers with the product a · c and the sum b, then split the middle term",
+  "none": "if no pair fits, it does not split with whole numbers",
+  "check": "multiply out; the x-term decides"
+ },
+ "can": {
+  "pair": {
+   "claim": "produce",
+   "does": "factors a trinomial that begins with x²"
+  },
+  "lead": {
+   "claim": "produce",
+   "does": "factors a trinomial with a number in front of x²"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "finds pairs for product and sum, reads the signs, sees when nothing fits, finds slips"
+  },
+  "tiles": {
+   "claim": "explain",
+   "does": "lays paper tiles to a rectangle and reads the two factors from its sides"
+  }
+ },
+ "errors": {
+  "takes-a-pair-with-the-wrong-sum": {
+   "looks": "takes a pair with the right product, but another sum",
+   "suggests": "both must fit",
+   "next": "add the two numbers"
+  },
+  "takes-a-pair-with-the-wrong-product": {
+   "looks": "takes a pair with the right sum, but another product",
+   "suggests": "both must fit",
+   "next": "multiply the two numbers"
+  },
+  "gives-the-sign-to-the-wrong-number": {
+   "looks": "gives the minus to the wrong number",
+   "suggests": "the larger number has the sign of the middle term",
+   "next": "add them with their signs"
+  },
+  "forgets-the-number-in-front": {
+   "looks": "leaves the number in front of x² out",
+   "suggests": "the first two terms must multiply to it",
+   "next": "multiply the first terms"
+  },
+  "gives-up-too-soon": {
+   "looks": "says that nothing fits without trying all pairs",
+   "suggests": "there are only a few pairs",
+   "next": "write all pairs with the product c"
+  },
+  "takes-out-a-factor-that-is-not-shared": {
+   "looks": "takes out something that not every term has",
+   "suggests": "a common factor divides each term",
+   "next": "divide every term by it"
+  },
+  "drops-a-letter": {
+   "looks": "leaves a letter out",
+   "suggests": "the last term has y² in it",
+   "next": "multiply out and compare the letters"
+  },
+  "misses-the-common-factor": {
+   "looks": "misses a common factor",
+   "suggests": "all three numbers can be divided by 4",
+   "next": "first look what all the terms share"
+  },
+  "loses-the-one": {
+   "looks": "leaves the factor 1 out",
+   "suggests": "x + 3 is 1 times x + 3",
+   "next": "write the 1 in front of the parentheses"
+  },
+  "puts-the-numbers-the-wrong-way-around": {
+   "looks": "puts the two last numbers the wrong way around",
+   "suggests": "the number in front makes the order matter",
+   "next": "multiply outer and inner and add"
+  },
+  "forgets-the-negative-pairs": {
+   "looks": "forgets the pairs with two minus signs",
+   "suggests": "−3 · (−4) is 12 too",
+   "next": "write each pair once more with minus signs"
+  },
+  "forgets-to-divide": {
+   "looks": "takes the last number itself",
+   "suggests": "4 times the missing number gives 28",
+   "next": "divide 28 by 4"
+  },
+  "claims-too-much": {
+   "looks": "says always, or never, where it is only sometimes",
+   "suggests": "some examples fit, others do not",
+   "next": "look for one case that breaks it"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "two-numbers-for-the-puzzle",
+   "can": "pair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "factor",
+   "items": 8,
+   "params": {
+    "forms": [
+     "trinomial"
+    ]
+   },
+   "typing": "type two pairs of parentheses, such as (x + 3)(x − 5); their order does not matter"
+  },
+  {
+   "id": "with-a-number-in-front",
+   "can": "lead",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "factor",
+   "items": 8,
+   "params": {
+    "forms": [
+     "lead"
+    ]
+   },
+   "typing": "type two pairs of parentheses, such as (2x + 1)(x − 4); their order does not matter"
+  },
+  {
+   "id": "which-pair-fits",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "trin",
+    "items": [
+     {
+      "id": "i1",
+      "show": "x² + 7x + 12",
+      "a": "3 and 4",
+      "no": {
+       "2 and 6": "takes-a-pair-with-the-wrong-sum",
+       "2 and 5": "takes-a-pair-with-the-wrong-product"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "x² − x − 12",
+      "a": "−4 and 3",
+      "no": {
+       "4 and −3": "gives-the-sign-to-the-wrong-number",
+       "−6 and 2": "takes-a-pair-with-the-wrong-sum"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "x² − 8x + 15",
+      "a": "(x − 3)(x − 5)",
+      "no": {
+       "(x + 3)(x + 5)": "takes-the-wrong-sign",
+       "(x − 1)(x − 15)": "takes-a-pair-with-the-wrong-sum"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "x² + 2x − 24",
+      "a": "(x + 6)(x − 4)",
+      "no": {
+       "(x − 6)(x + 4)": "gives-the-sign-to-the-wrong-number",
+       "(x + 8)(x − 3)": "takes-a-pair-with-the-wrong-sum"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "x² + bx + c with c negative",
+      "a": "One is positive, one is negative.",
+      "no": {
+       "Both of them are negative.": "takes-the-wrong-sign",
+       "Both of them are positive.": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "x² + bx + c with c positive and b negative",
+      "a": "Both of them are negative.",
+      "no": {
+       "Both of them are positive.": "takes-the-wrong-sign",
+       "One is positive, one is negative.": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "x² + 5x + 3",
+      "a": "no, 1 and 3 give 4, not 5",
+      "no": {
+       "yes, (x + 5)(x + 3)": "takes-a-pair-with-the-wrong-product",
+       "yes, (x + 1)(x + 3)": "takes-a-pair-with-the-wrong-sum"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "2x² + 7x + 3",
+      "a": "6 and 1",
+      "no": {
+       "2 and 3": "takes-a-pair-with-the-wrong-sum",
+       "4 and 3": "takes-a-pair-with-the-wrong-product"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "2x² + 6x + x + 3",
+      "a": "2x(x + 3) + 1(x + 3)",
+      "no": {
+       "2x(x + 3) + 3": "loses-the-one",
+       "8x² + x + 3": "joins-unlike-terms"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "3x² + 10x + 8",
+      "a": "(3x + 4)(x + 2)",
+      "no": {
+       "(3x + 2)(x + 4)": "puts-the-numbers-the-wrong-way-around",
+       "(x + 4)(x + 2)": "forgets-the-number-in-front"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "2x² − 5x − 3",
+      "a": "(2x + 1)(x − 3)",
+      "no": {
+       "(2x − 1)(x + 3)": "takes-the-wrong-sign",
+       "(2x − 3)(x + 1)": "puts-the-numbers-the-wrong-way-around"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "(x + 2)(x + 9) or (x + 3)(x + 6)",
+      "a": "(x + 3)(x + 6)",
+      "no": {
+       "(x + 2)(x + 9)": "takes-a-pair-with-the-wrong-sum",
+       "both": "claims-too-much"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "x² + 10x + 25",
+      "a": "It is a square: (x + 5)².",
+      "no": {
+       "It is a square: (x + 25)².": "forgets-to-take-the-root",
+       "It cannot be split.": "gives-up-too-soon"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "4x² + 20x + 24",
+      "a": "take out 4",
+      "no": {
+       "look for the product 24": "misses-the-common-factor",
+       "halve the 20": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "−x² + 5x − 6",
+      "a": "take out −1",
+      "no": {
+       "drop the first minus": "loses-the-minus",
+       "take out x": "takes-out-a-factor-that-is-not-shared"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "x² + ?x + 10",
+      "a": "8",
+      "no": {
+       "7": "takes-a-pair-with-the-wrong-sum",
+       "11": "takes-a-pair-with-the-wrong-sum"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "x² + 6x + ?",
+      "a": "8",
+      "no": {
+       "12": "takes-a-pair-with-the-wrong-product",
+       "4": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A rectangle has the area x² + 11x + 28 and the width x + 4.",
+      "a": "x + 7",
+      "no": {
+       "x + 24": "subtracts-instead-of-dividing",
+       "x + 28": "forgets-to-divide"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "x² + 13x + 36 at x = 1 is 50.",
+      "a": "5 · 10, from (x + 4)(x + 9)",
+      "no": {
+       "4 · 13, from (x + 3)(x + 12)": "takes-a-pair-with-the-wrong-sum",
+       "7 · 7, from (x + 6)(x + 6)": "takes-a-pair-with-the-wrong-sum"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "(x + 5)(x − 2) and (x − 2)(x + 5)",
+      "a": "yes, the order does not matter",
+      "no": {
+       "no, 5 must stand first": "may-be-guessing",
+       "no, −2 must stand first": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1: x² − 3x − 10\nLine 2: product −10, sum −3: 5 and −2\nLine 3: (x + 5)(x − 2)",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: x² + 9x + 20\nLine 2: product 20, sum 9: 4 and 5\nLine 3: (x + 4)(x + 5)",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: 2x² + 9x + 4\nLine 2: product 8, sum 9: 8 and 1\nLine 3: (x + 8)(x + 1)",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: x² − 7x + 6\nLine 2: product 6, sum −7: −1 and −6\nLine 3: (x − 1)(x + 6)",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "How many pairs of whole numbers have the product 12, if −1 · (−12) counts too?",
+      "a": "6 pairs",
+      "no": {
+       "3 pairs": "forgets-the-negative-pairs",
+       "12 pairs": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "x² + 4",
+      "a": "no",
+      "no": {
+       "yes, 2 and −2": "takes-a-pair-with-the-wrong-product",
+       "yes, 2 and 2": "takes-a-pair-with-the-wrong-sum"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "6x² + x − 2",
+      "a": "product −12, sum 1",
+      "no": {
+       "product −2, sum 1": "forgets-the-number-in-front",
+       "product 12, sum 1": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A number puzzle: product 21, sum 10",
+      "a": "x² + 10x + 21",
+      "no": {
+       "x² + 21x + 10": "mixes-up-sum-and-product",
+       "x² + 31x + 210": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Ben checks only the last number: (x + 2)(x + 6) for x² + 7x + 12.",
+      "a": "the x-term, for 2 + 6 is 8",
+      "no": {
+       "the x²-term, for x · x is 2x": "doubles-instead-of-squaring",
+       "nothing, the product is right": "takes-a-pair-with-the-wrong-sum"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "x² + 3xy + 2y²",
+      "a": "(x + y)(x + 2y)",
+      "no": {
+       "(x + 1)(x + 2)": "drops-a-letter",
+       "(x + 3y)(x + 2y)": "takes-a-pair-with-the-wrong-product"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lay-a-rectangle",
+   "can": "tiles",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "5",
+      "c": "6",
+      "t": "x² + 5x + 6",
+      "p": "2 and 3",
+      "f": "x + 2 and x + 3",
+      "n": "with 4 strips the products are 3 and 4, never 6",
+      "o": "7 strips: 1 and 6"
+     },
+     {
+      "b": "6",
+      "c": "8",
+      "t": "x² + 6x + 8",
+      "p": "2 and 4",
+      "f": "x + 2 and x + 4",
+      "n": "with 5 strips the products are 4 and 6, never 8",
+      "o": "9 strips: 1 and 8"
+     },
+     {
+      "b": "7",
+      "c": "12",
+      "t": "x² + 7x + 12",
+      "p": "3 and 4",
+      "f": "x + 3 and x + 4",
+      "n": "with 6 strips the products are 5, 8 and 9, never 12",
+      "o": "8 strips: 2 and 6; 13 strips: 1 and 12"
+     },
+     {
+      "b": "6",
+      "c": "5",
+      "t": "x² + 6x + 5",
+      "p": "1 and 5",
+      "f": "x + 1 and x + 5",
+      "n": "with 5 strips the products are 4 and 6, never 5",
+      "o": "none; 5 has only the pair 1 and 5"
+     }
+    ]
+   },
+   "materials": "paper, scissors, a ruler, a pencil",
+   "setup": "cut one square of 6 cm (that is x²), {b} strips of 6 cm by 1 cm (each is x) and {c} small squares of 1 cm (each is 1); together they are {t}",
+   "ask": "lay all the tiles to one rectangle without gaps: x² in one corner, strips along two of its sides, small squares in the corner that is left | how many strips lie on one side, how many on the other? ({p}) | what do these two numbers have to do with {b} and with {c}? | read the sides: how long, how wide? ({f}) | multiply the two sides out and compare | take a strip away: can you still make a rectangle? why not? ({n}) | write which other numbers of strips would work with {c} small squares ({o})",
+   "watch": [
+    {
+     "see": "a gap stays in the corner",
+     "means": "the strips are split the wrong way",
+     "next": "move one strip from one side to the other"
+    },
+    {
+     "see": "small squares are left over",
+     "means": "the corner is as long as one group of strips and as wide as the other",
+     "next": "multiply your two numbers of strips"
+    },
+    {
+     "see": "all strips lie on one side",
+     "means": "then the corner needs no small squares",
+     "next": "where would the small squares go?"
+    },
+    {
+     "see": "the sides are read as numbers only",
+     "means": "the long side of a strip is x, whatever its length in cm",
+     "next": "write x plus the number of strips"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "a common factor first, or no pair that fits, fresh each time": "the statement game has four"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/7-2-factor-trinomials-of-the-form-x2-bx-c",
+  "https://openstax.org/books/elementary-algebra-2e/pages/7-5-general-strategy-for-factoring-polynomials"
+ ],
+ "lines": {
+  "trin.i1": "Which two numbers do you need? Tap one. Then tap the check mark.",
+  "trin.i1.why": "3 · 4 = 12 and 3 + 4 = 7.",
+  "trin.i2": "Which two numbers do you need? Tap one. Then tap the check mark.",
+  "trin.i2.why": "−4 · 3 = −12 and −4 + 3 = −1.",
+  "trin.i3": "Factor it. Tap one. Then tap the check mark.",
+  "trin.i3.why": "The product is plus, the sum minus: both are negative.",
+  "trin.i4": "Factor it. Tap one. Then tap the check mark.",
+  "trin.i4.why": "6 − 4 = 2 and 6 · (−4) = −24.",
+  "trin.i5": "What do you know about the two numbers? Tap one. Then tap the check mark.",
+  "trin.i5.why": "Only different signs give a negative product.",
+  "trin.i6": "What do you know about the two numbers? Tap one. Then tap the check mark.",
+  "trin.i6.why": "Like signs for a positive product. The sum is negative, so both are.",
+  "trin.i7": "Can it be split with whole numbers? Tap one. Then tap the check mark.",
+  "trin.i7.why": "3 has only the pairs 1, 3 and −1, −3.",
+  "trin.i8": "Split the middle: two numbers with the product 6 and the sum 7. Tap one. Then tap the check mark.",
+  "trin.i8.why": "6 is 2 · 3, the number in front times the last one.",
+  "trin.i9": "What comes next? Tap one. Then tap the check mark.",
+  "trin.i9.why": "Both pairs show x + 3. The result is (2x + 1)(x + 3).",
+  "trin.i10": "Factor it. Tap one. Then tap the check mark.",
+  "trin.i10.why": "6x + 4x = 10x. The other order gives 12x + 2x.",
+  "trin.i11": "Factor it. Tap one. Then tap the check mark.",
+  "trin.i11.why": "−6x + x = −5x.",
+  "trin.i12": "Both end with 18. Which one is x² + 9x + 18? Tap one. Then tap the check mark.",
+  "trin.i12.why": "3 + 6 = 9. The other has 11x.",
+  "trin.i13": "What is special here? Tap one. Then tap the check mark.",
+  "trin.i13.why": "5 + 5 = 10 and 5 · 5 = 25: the same number twice.",
+  "trin.i14": "What do you do first? Tap one. Then tap the check mark.",
+  "trin.i14.why": "4(x² + 5x + 6) = 4(x + 2)(x + 3).",
+  "trin.i15": "What is a good first step? Tap one. Then tap the check mark.",
+  "trin.i15.why": "−(x² − 5x + 6) = −(x − 2)(x − 3).",
+  "trin.i16": "It splits with whole numbers. Which number cannot stand there? Tap one. Then tap the check mark.",
+  "trin.i16.why": "The pairs for 10 are 1, 10 and 2, 5. Their sums are 11 and 7.",
+  "trin.i17": "Which number makes it split into (x + 2)(x + ?)? Tap one. Then tap the check mark.",
+  "trin.i17.why": "2 and 4 have the sum 6. Their product is 8.",
+  "trin.i18": "How long is it? Tap one. Then tap the check mark.",
+  "trin.i18.why": "4 · 7 = 28 and 4 + 7 = 11.",
+  "trin.i19": "Which product fits this check? Tap one. Then tap the check mark.",
+  "trin.i19.why": "4 + 9 = 13. The others give 52 and 49.",
+  "trin.i20": "Are both right for x² + 3x − 10? Tap one. Then tap the check mark.",
+  "trin.i20.why": "Factors may be swapped, as in 3 · 4 and 4 · 3.",
+  "trin.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "trin.i21.why": "5 − 2 is 3, not −3. It must be −5 and 2.",
+  "trin.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "trin.i22.why": "Check at x = 1: 30 = 5 · 6.",
+  "trin.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "trin.i23.why": "8 and 1 split the middle: 2x² + 8x + x + 4 = (2x + 1)(x + 4).",
+  "trin.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "trin.i24.why": "Both numbers are negative: (x − 1)(x − 6).",
+  "trin.i25": "What do you count? Tap one. Then tap the check mark.",
+  "trin.i25.why": "1, 12 and 2, 6 and 3, 4, each also with two minus signs.",
+  "trin.i26": "Is there a pair with the product 4 and the sum 0? Tap one. Then tap the check mark.",
+  "trin.i26.why": "2 · (−2) = −4 and 2 + 2 = 4. So x² + 4 does not split.",
+  "trin.i27": "Which product and sum do you look for to split the middle? Tap one. Then tap the check mark.",
+  "trin.i27.why": "4 and −3: 6x² + 4x − 3x − 2 = (2x − 1)(3x + 2).",
+  "trin.i28": "Which trinomial belongs to it? Tap one. Then tap the check mark.",
+  "trin.i28.why": "The sum stands in front of x, the product stands alone. The numbers are 3 and 7.",
+  "trin.i29": "What does this check miss? Tap one. Then tap the check mark.",
+  "trin.i29.why": "Many pairs have the product 12. Only the middle tells which is right.",
+  "trin.i30": "Which factors fit? Tap one. Then tap the check mark.",
+  "trin.i30.why": "xy + 2xy = 3xy and y · 2y = 2y²."
+ }
+}

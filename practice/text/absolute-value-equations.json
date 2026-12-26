@@ -1,0 +1,156 @@
+{
+ "title": "Absolute value equations",
+ "intro": "You are learning to solve equations with bars, and to tell whether there are two answers, one or none.",
+ "errors": {
+  "splits-too-early": {
+   "means": "You made two equations while a number still stood outside the bars.",
+   "next": "Undo what stands outside the bars first."
+  },
+  "thinks-bars-just-drop-the-minus": {
+   "means": "The bars work on the finished value inside, not on each minus sign.",
+   "next": "Work out the inside first, then take its distance from zero."
+  },
+  "gives-up-at-a-minus": {
+   "means": "A minus on the right does not mean “none” while the bars are not alone.",
+   "next": "Get the bars alone, then look at the other side."
+  },
+  "counts-two-for-zero": {
+   "means": "0 and −0 are the same number, so there is only one case.",
+   "next": "Write both cases and compare them."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim may have sounded right, but it was not tried.",
+   "next": "Put numbers in, or try one case."
+  },
+  "doubts-nothing": {
+   "means": "A line holds a mistake, though the work looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to that answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  },
+  "thinks-zero-means-none": {
+   "means": "Bars can give 0, when the inside is 0. Only a negative number means no solution.",
+   "next": "Ask which x makes the inside 0."
+  }
+ },
+ "tasks": {
+  "get-the-bars-alone": {
+   "title": "Get the bars alone",
+   "about": "This checks that you can undo what is outside the bars and find both solutions. Type both numbers with a comma between them, in any order, such as 3, −9."
+  },
+  "split-into-two": {
+   "title": "Split into two",
+   "about": "This checks that you can split into two equations and solve both. Type both numbers with a comma between them, in any order."
+  },
+  "two-one-or-none": {
+   "title": "Two, one or none",
+   "about": "This checks that you can count solutions, read a V-shaped graph and find slips."
+  },
+  "slide-the-ruler": {
+   "title": "Slide the ruler",
+   "materials": "squared paper, a pencil, a ruler",
+   "setup": "You will draw the graph of y = {e} and lay the ruler level across it. In writing, two upright bars mean absolute value.",
+   "say": "1. Make a table for x = {t}. You should get {v}.\n2. Mark the points and join them into a V. Find its tip. Check: {p}.\n3. Lay the ruler level at height 3. Read where it meets the V. Check: {s}. Put both into {e} = 3.\n4. Slide it to heights 1, 0 and −2. Count the meetings each time.\n5. Write the three equations and their solutions. Check: {r}.\n6. For which heights c are there two, one or no solutions?\n7. Why has {e} + 5 = 3 no solution, though 3 is positive?",
+   "watch": [
+    {
+     "see": "If your graph is one straight line:",
+     "means": "A value inside was not turned into a distance.",
+     "next": "Work out the bars again for the smallest x."
+    },
+    {
+     "see": "If the tip sits at the mirrored x:",
+     "means": "The sign inside was read off directly.",
+     "next": "Ask which x makes the inside 0."
+    },
+    {
+     "see": "If you wrote that height 0 has no solution:",
+     "means": "The ruler touches the tip, so there is one.",
+     "next": "Put the x of the tip into the equation."
+    },
+    {
+     "see": "If the last question seems strange:",
+     "means": "The bars are not alone yet: {e} = −2.",
+     "next": "Slide the ruler to height −2."
+    }
+   ],
+   "values": {
+    "|x − 2|": "the absolute value of (x − 2)",
+    "|x + 1|": "the absolute value of (x + 1)",
+    "|x − 3|": "the absolute value of (x − 3)",
+    "|x + 2|": "the absolute value of (x + 2)"
+   }
+  }
+ },
+ "lines": {
+  "bareq.i1": "What are the solutions? Tap one. Then tap the check mark.",
+  "bareq.i1.why": "2x − 3 = 7 gives 5, 2x − 3 = −7 gives −2.",
+  "bareq.i2": "What do you say? Tap one. Then tap the check mark.",
+  "bareq.i2.why": "|3x + 6| = 12. The solutions are 2 and −6. Check: 12 − 4 = 8.",
+  "bareq.i3": "How many solutions are there? Tap one. Then tap the check mark.",
+  "bareq.i3.why": "The bars give a distance, and a distance is never negative.",
+  "bareq.i4": "How many solutions are there? Tap one. Then tap the check mark.",
+  "bareq.i4.why": "First add 8: |x| = 2. So 2 and −2.",
+  "bareq.i5": "How many solutions are there? Tap one. Then tap the check mark.",
+  "bareq.i5.why": "The inside must be 0. Only −2 does that.",
+  "bareq.i6": "What is the first step? Tap one. Then tap the check mark.",
+  "bareq.i6.why": "The bars must be alone: |5x − 2| = 8. Then split.",
+  "bareq.i7": "What comes next? Tap one. Then tap the check mark.",
+  "bareq.i7.why": "Divide by 2. Then x is 6 or −4.",
+  "bareq.i8": "What does it say? Tap one. Then tap the check mark.",
+  "bareq.i8.why": "The whole inside is 9 or −9. So x is 5 or −13.",
+  "bareq.i9": "What does it say about x? Tap one. Then tap the check mark.",
+  "bareq.i9.why": "The inside is 2 or −2, so x is 8 or 4.",
+  "bareq.i10": "What is it worth? Tap one. Then tap the check mark.",
+  "bareq.i10.why": "First the inside: −4. Its distance from zero is 4.",
+  "bareq.i11": "What are the solutions? Tap one. Then tap the check mark.",
+  "bareq.i11.why": "The numbers x and −x are equally far from zero, so x is 5 or −5.",
+  "bareq.i12": "Divide first. How many numbers fit? Tap one. Then tap the check mark.",
+  "bareq.i12.why": "Dividing by −3 gives |x| = 4, so both 4 and −4 fit.",
+  "bareq.i13": "How many solutions are there? Tap one. Then tap the check mark.",
+  "bareq.i13.why": "4|x| = −8, so |x| = −2. No distance is negative.",
+  "bareq.i14": "What is k? Tap one. Then tap the check mark.",
+  "bareq.i14.why": "Only the distance 0 is reached once.",
+  "bareq.i15": "Which equation fits the place x of the bus? Tap one. Then tap the check mark.",
+  "bareq.i15.why": "The distance to 40 is 15, so the bus is at kilometer 25 or 55.",
+  "bareq.i16": "Which equation has them? Tap one. Then tap the check mark.",
+  "bareq.i16.why": "The number 7 lies in the middle, and both solutions are 4 away from it.",
+  "bareq.i17": "Do they have the same solutions? Tap one. Then tap the check mark.",
+  "bareq.i17.why": "|2x| is 2 · |x|, because 2 is positive.",
+  "bareq.i18": "What do the crossings tell you? Tap one. Then tap the check mark.",
+  "bareq.i18.why": "There both sides have the same height: at x = −1 and x = 5.",
+  "bareq.i19": "A level line at the height −1 never meets it. What does this mean? Tap one. Then tap the check mark.",
+  "bareq.i19.why": "The V never goes below 0.",
+  "bareq.i20": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "bareq.i20.why": "Line 2 must say |x − 3| = 7 first. Then x is 10 or −4.",
+  "bareq.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "bareq.i21.why": "2x = −10, so x = −5. Solve the second equation as well.",
+  "bareq.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "bareq.i22.why": "A minus in front of the bars is fine. Check: 5 − 3 = 2.",
+  "bareq.i23": "What is missing? Tap one. Then tap the check mark.",
+  "bareq.i23.why": "The second case, x − 4 = −6, gives −2. Checking one answer does not show the other.",
+  "bareq.i24": "Lea says: x cannot be negative, there are bars. What is right? Tap one. Then tap the check mark.",
+  "bareq.i24.why": "The bars make their result positive or 0, not x.",
+  "bareq.i25": "What are the solutions? Tap one. Then tap the check mark.",
+  "bareq.i25.why": "4x − 8 = 0. Both cases are the same here.",
+  "bareq.i26": "For which x is this true? Tap one. Then tap the check mark.",
+  "bareq.i26.why": "For a negative number like −3 it says 3 = −3, which is false.",
+  "bareq.i27": "Which equation gives the two extreme lengths? Tap one. Then tap the check mark.",
+  "bareq.i27.why": "They are 82 mm and 78 mm.",
+  "bareq.i28": "What are the solutions? Tap one. Then tap the check mark.",
+  "bareq.i28.why": "The inside, x/2, is 5 or −5. Multiply both by 2.",
+  "bareq.i29": "What is their middle? Tap one. Then tap the check mark.",
+  "bareq.i29.why": "Both are 4 away from 1. The middle is 0 only for |x| = c.",
+  "bareq.i30": "What is the solution? Tap one. Then tap the check mark.",
+  "bareq.i30.why": "Take 10 away: |x + 3| = 0."
+ }
+}

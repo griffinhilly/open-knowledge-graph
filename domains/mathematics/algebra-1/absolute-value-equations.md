@@ -19,61 +19,90 @@ status: validated
 # Absolute Value Equations
 
 ## Core Idea
-An absolute value equation like |2x − 3| = 7 asks: what values of x make the expression inside the bars exactly 7 units from zero? Since both 7 and −7 are 7 units from zero, this splits into two cases: 2x − 3 = 7 (giving x = 5) and 2x − 3 = −7 (giving x = −2). Always isolate the absolute value expression first before splitting into cases. If the absolute value equals a negative number (like |x + 1| = −4), there is no solution because absolute value cannot be negative. This topic deepens understanding of absolute value as distance and introduces the important algebraic technique of case analysis.
+An absolute value equation such as “|2x − 3| = 7” asks about a distance from zero. The bars say that 2x − 3 is 7 or −7. Solve both equations, and you get x = 5 or x = −2. Before you split, get the bars alone on one side. Bars equal to 0 give one solution, and bars equal to a negative number give none.
 
 ## How It's Best Learned
-Emphasize the distance interpretation: |expression| = k means the expression is k units from zero, which gives two directions. Always isolate the absolute value first, then split into two equations. Check both solutions in the original equation to catch extraneous solutions (which can arise in more complex absolute value equations). Use a number line to visualize both solutions.
+1. Say “|x| = 4” in words: x is 4 away from zero. Mark 4 and −4 on a number line.
+2. Solve “|x − 6| = 2”. The inside is 2 or −2, so x is 8 or 4.
+3. Solve “|2x − 3| = 7”. Put 5 and −2 back in to check them.
+4. Now add something outside: “|2x − 3| + 5 = 12”. Take 5 away first.
+5. Compare “|x| − 8 = −6” with “|x| = −6”. Only the second has no solution.
+6. Make up an equation with the solutions 1 and 9. The middle is 5 and the distance is 4.
+
+If you get stuck, cover the bars and everything in them with a coin. Ask which number must be under the coin.
 
 ## Common Misconceptions
-- Forgetting to consider the negative case (finding only one solution instead of two).
-- Not isolating the absolute value before splitting: solving |2x − 3| + 5 = 12 by writing 2x − 3 + 5 = 12 or 2x − 3 + 5 = −12.
-- Thinking |x| = −4 has a solution (it does not).
+- “|2x − 3| = 7, so x = 5.” The inside may also be −7, and then x = −2.
+- “The other answer is −5.” Solve the second equation. Do not just change the sign of the first answer.
+- “|2x − 3| + 5 = 12 gives 2x − 3 + 5 = −12.” Get the bars alone first.
+- “|x + 1| = −4 gives −5 and 3.” A distance is never negative, so there is no solution.
+- A minus on the right does not always mean none. In “|x| − 8 = −6” you add 8 first and get |x| = 2.
 
 ## Questions
 
 ```yaml
-- question: "A student solving |3x + 6| − 4 = 8 immediately writes: 3x + 6 = 12 and 3x + 6 = −12. What error did they make?"
+- question: "Somebody solves |3x + 6| − 4 = 8 and writes at once: 3x + 6 = 8 or 3x + 6 = −8. What went wrong?"
   type: multiple-choice
   options:
-    - "They set up the wrong pair of cases — they should use +8 and −8, not +12 and −12"
-    - "They failed to isolate the absolute value first; they should add 4 to both sides to get |3x + 6| = 12 before splitting"
-    - "They should only write one case, since the equation has a unique solution"
-    - "There is no error; this setup correctly leads to the right answers"
+    - "The second equation should not be there."
+    - "The 4 outside the bars was not undone first."
+    - "The 6 should have been taken away first."
+    - "Nothing, for both of the equations are right."
   answer: 1
-  explanation: "The rule is to isolate the absolute value expression before splitting into cases. With |3x + 6| − 4 = 8, the −4 is outside the bars. Splitting immediately — as if the equation were |3x + 6| = 8 — gives the wrong right-hand side. You must first add 4 to both sides to get |3x + 6| = 12, and only then write 3x + 6 = 12 and 3x + 6 = −12. The student's equations happen to use ±12 but for the wrong reason — they derived it by folding in the 4, which is precisely the procedure they should have done explicitly."
+  explanation: "Adding 4 to both sides gives |3x + 6| = 12. So 3x + 6 = 12 or −12, and x = 2 or x = −6. Check: |12| − 4 = 8 and |−12| − 4 = 8."
 
-- question: "What is the solution to |x − 5| = −3?"
+- question: "What are the solutions of |x − 5| = −3?"
   type: multiple-choice
   options:
-    - "x = 2 and x = 8"
-    - "x = 8 only"
-    - "No solution — absolute value cannot equal a negative number"
-    - "x = −2 and x = −8"
+    - "2 and also 8"
+    - "−2 and also −8"
+    - "There are none."
+    - "2, but not 8"
   answer: 2
-  explanation: "Absolute value measures distance from zero, and distance is never negative. For any value of x, |x − 5| ≥ 0 always. No number can be −3 units from zero, so there is no solution. You don't need to split into cases — you should recognize immediately that the right side is negative and conclude no solution exists. This saves work and builds the mathematical instinct that absolute value equations with negative right-hand sides are always unsolvable."
+  explanation: "The bars give a distance, and a distance is never negative. The numbers 2 and 8 solve |x − 5| = 3, which is a different equation."
 
-- question: "If the right side of an absolute value equation equals zero, there is no solution."
+- question: "If the bars stand alone and equal 0, there is no solution."
   type: true-false
   answer: false
-  explanation: "When |expression| = 0, there is exactly one solution: the value that makes the expression equal to zero. For example, |x + 2| = 0 has the solution x = −2. Zero is not negative — absolute value can equal zero when the expression inside evaluates to zero. The 'no solution' rule only applies when the right side is strictly negative. Confusing |expression| = 0 with |expression| = negative is a subtle but consequential error."
+  explanation: "There is exactly one: |x + 2| = 0 holds for x = −2. Only a negative number on the other side means there is none."
 
-- question: "To correctly solve |5x − 2| + 3 = 11, you must subtract 3 from both sides before splitting into two cases."
+- question: "To solve |5x − 2| + 3 = 11, first take 3 from both sides, then split."
   type: true-false
   answer: true
-  explanation: "The +3 is outside the absolute value bars, so it must be removed before the two-case split. Subtracting 3 from both sides gives |5x − 2| = 8, which then splits into 5x − 2 = 8 and 5x − 2 = −8. If you split too early with the +3 still present, you get the wrong right-hand side values (±11 instead of ±8) and both solutions will be incorrect. 'Isolate first, split second' is the non-negotiable order of operations."
+  explanation: "This gives |5x − 2| = 8, so 5x − 2 = 8 or −8. Then x = 2 or x = −6/5. Splitting at once would use the wrong numbers."
 
-- question: "Explain why solving |2x − 3| = 7 requires two separate equations rather than one, connecting your explanation to the definition of absolute value as distance."
+- question: "Why does |2x − 3| = 7 lead to two equations?"
   type: short-answer
-  answer: "Absolute value measures distance from zero on the number line. The equation |2x − 3| = 7 asks: for what values of x is the expression (2x − 3) exactly 7 units from zero? Two numbers are 7 units from zero: +7 and −7. Therefore the expression inside can equal either +7 or −7, producing two equations: 2x − 3 = 7 (giving x = 5) and 2x − 3 = −7 (giving x = −2). Considering only one case misses half the solutions by ignoring the symmetry of distance around zero."
-  explanation: "The two-case technique is not an arbitrary algebraic rule — it follows directly from what absolute value means. Because distance has two directions (positive and negative from zero), any equation setting a distance equal to a positive number has two candidate expressions. This 'case analysis' thinking — identifying a condition with two possibilities and solving each — is a pattern that transfers to piecewise functions, inequalities, and proof techniques encountered throughout later mathematics."
+  answer: "The bars say that 2x − 3 is 7 away from zero. Two numbers are that far away, 7 and −7. So 2x − 3 = 7 or 2x − 3 = −7."
+  explanation: "The two equations give x = 5 and x = −2. Both are solutions, because |7| = 7 and |−7| = 7."
 ```
 
 ## Explainer
 
-You already know that absolute value measures distance from zero on the number line — that is the key to understanding these equations. When you see |2x − 3| = 7, the question is: what values make the expression inside the bars exactly 7 units away from zero? There are always two numbers that are 7 units from zero: positive 7 and negative 7. So the expression inside can equal either 7 or −7. That is the entire logic of the **two-case split**: |expression| = k becomes expression = k or expression = −k.
+The bars around a number stand for its absolute value. That is its distance from zero on the number line. So |x| is the distance of x from zero.
 
-The critical first step is always to **isolate the absolute value** before splitting. Suppose you have |2x − 3| + 5 = 12. You cannot split immediately — the +5 is outside the bars. Subtract 5 from both sides first to get |2x − 3| = 7, and only then write your two equations: 2x − 3 = 7 and 2x − 3 = −7. Solving the first gives x = 5; solving the second gives x = −2. Both are valid solutions, and you can check: |2(5) − 3| = |7| = 7 ✓ and |2(−2) − 3| = |−7| = 7 ✓.
+An equation such as “|2x − 3| = 7” says that the inside, 2x − 3, is 7 away from zero. Two numbers are that far from zero: 7 and −7. So the inside is one or the other, and you solve both equations.
 
-What happens when the right side is negative, like |x + 1| = −4? Absolute value measures distance, and distance is never negative. No matter what x is, |x + 1| ≥ 0 always. So there are **no solutions** — you do not even need to split into cases. Recognizing this immediately saves work and builds sound mathematical instinct.
+Here is a full example: “|2x + 1| + 4 = 13”.
 
-This technique — splitting into cases based on what makes an expression positive or negative — is a pattern you will use far beyond absolute value. It appears in piecewise functions, inequalities, and eventually in analyzing cases in proofs. The absolute value equation is your first systematic encounter with **case analysis**: identifying the condition that determines which branch of a problem applies, solving each branch independently, and combining the results. That thinking skill transfers directly to more advanced mathematics.
+First get the bars alone. Take 4 away from both sides:
+|2x + 1| = 9
+
+Now split:
+2x + 1 = 9 or 2x + 1 = −9
+
+Take 1 from both sides of each:
+2x = 8 or 2x = −10
+
+Then divide by 2:
+x = 4 or x = −5
+
+Check both in the first equation. For 4 you get |9| + 4 = 13. For −5 you get |−9| + 4 = 13. Both work.
+
+The word “or” matters here. Each time, x is one number or the other. Both numbers belong to your answer.
+
+How many solutions can there be? Look at the other side once the bars are alone. A positive number gives two solutions. Zero gives one, because 0 and −0 are the same number. A negative number gives none, since no distance is below zero.
+
+Do not decide too early. The equation “|x| − 8 = −6” has a minus on the right. Add 8 to both sides and you get |x| = 2. So it still has two solutions, 2 and −2.
+
+A picture shows the three cases. The graph of y = |x − 2| is a V with its tip on the horizontal axis. Draw a level line across it. Above the tip it meets the V twice. Through the tip it meets it once. Below the tip it never meets it.

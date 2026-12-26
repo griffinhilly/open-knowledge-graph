@@ -1,0 +1,857 @@
+{
+ "topic": "geometric-sequences-and-series",
+ "learner": "self",
+ "understand": {
+  "terms": "aₙ = a₁ · rⁿ⁻¹ with a₁ and r not 0",
+  "finite": "S = a₁(1 − rⁿ)/(1 − r) for r ≠ 1, and n · a₁ for r = 1; proved by multiplying by r and subtracting",
+  "infinite": "for |r| < 1 the partial sums come as close as you like to a₁/(1 − r); for |r| ≥ 1 there is no sum in the usual sense",
+  "why": "not “the terms get smaller” is enough, but rⁿ → 0"
+ },
+ "can": {
+  "fate": {
+   "claim": "recognize",
+   "does": "tells what the partial sums do from the first terms"
+  },
+  "sum": {
+   "claim": "transfer",
+   "does": "finds sums, counts terms and spots the slip"
+  },
+  "paper": {
+   "claim": "explain",
+   "does": "shows an infinite sum with one sheet of paper"
+  },
+  "prove": {
+   "claim": "explain",
+   "does": "derives the sum formula and uses the same trick elsewhere"
+  }
+ },
+ "errors": {
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "trusts-small-terms-only": {
+   "looks": "looks at the sign or size of the first term, not at r",
+   "suggests": "|r| decides",
+   "next": "divide a term by the one before it and drop the sign"
+  },
+  "uses-the-formula-outside-its-range": {
+   "looks": "takes a₁/(1 − r) although |r| ≥ 1",
+   "suggests": "the formula gives a number there, but no sum",
+   "next": "write the first four partial sums"
+  },
+  "overlooks-the-swinging": {
+   "looks": "treats r ≤ −1 like r ≥ 1",
+   "suggests": "the sums jump from side to side",
+   "next": "write the partial sums one below the other"
+  },
+  "miscounts-the-terms": {
+   "looks": "takes the last exponent for the number of terms",
+   "suggests": "the first term has the exponent 0",
+   "next": "count the exponents from 0"
+  },
+  "loses-the-sign-of-r": {
+   "looks": "writes 1 − r as 1 − 1/2 when r is −1/2",
+   "suggests": "minus a negative is plus",
+   "next": "put r in parentheses"
+  },
+  "starts-at-the-wrong-term": {
+   "looks": "takes 1 for the first term, or r for a₁",
+   "suggests": "the formula needs the first term of this very sum",
+   "next": "write the first term down before you use the formula"
+  },
+  "adds-instead-of-multiplying": {
+   "looks": "treats it as a sequence with equal steps",
+   "suggests": "the ratio is constant here, not the difference",
+   "next": "divide neighbors"
+  },
+  "keeps-it-below-for-ever": {
+   "looks": "thinks an endless sum cannot have a value, or stays a little below it",
+   "suggests": "the sum is the number that the partial sums close in on",
+   "next": "ask how far the partial sums are from it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "settle-grow-fall-or-jump",
+   "can": "fate",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "fat",
+    "groups": {
+     "c": "they close in on one number",
+     "u": "they grow beyond every bound",
+     "d": "they fall below every bound",
+     "j": "they jump up and down and settle nowhere"
+    },
+    "items": [
+     {
+      "t": "8 + 4 + 2 + 1 + …",
+      "g": "c",
+      "w": "w1",
+      "e": {
+       "u": "trusts-small-terms-only",
+       "d": "trusts-small-terms-only",
+       "j": "overlooks-the-swinging"
+      }
+     },
+     {
+      "t": "1 + 1/3 + 1/9 + 1/27 + …",
+      "g": "c",
+      "w": "w2",
+      "e": {
+       "u": "trusts-small-terms-only",
+       "d": "trusts-small-terms-only",
+       "j": "overlooks-the-swinging"
+      }
+     },
+     {
+      "t": "9 − 3 + 1 − 1/3 + …",
+      "g": "c",
+      "w": "w3",
+      "e": {
+       "u": "trusts-small-terms-only",
+       "d": "trusts-small-terms-only",
+       "j": "overlooks-the-swinging"
+      }
+     },
+     {
+      "t": "−6 − 3 − 3/2 − 3/4 − …",
+      "g": "c",
+      "w": "w4",
+      "e": {
+       "u": "trusts-small-terms-only",
+       "d": "trusts-small-terms-only",
+       "j": "overlooks-the-swinging"
+      }
+     },
+     {
+      "t": "100 + 90 + 81 + 729/10 + …",
+      "g": "c",
+      "w": "w5",
+      "e": {
+       "u": "trusts-small-terms-only",
+       "d": "trusts-small-terms-only",
+       "j": "overlooks-the-swinging"
+      }
+     },
+     {
+      "t": "4 − 3 + 9/4 − 27/16 + …",
+      "g": "c",
+      "w": "w6",
+      "e": {
+       "u": "trusts-small-terms-only",
+       "d": "trusts-small-terms-only",
+       "j": "overlooks-the-swinging"
+      }
+     },
+     {
+      "t": "3/10 + 3/100 + 3/1000 + 3/10000 + …",
+      "g": "c",
+      "w": "w7",
+      "e": {
+       "u": "trusts-small-terms-only",
+       "d": "trusts-small-terms-only",
+       "j": "overlooks-the-swinging"
+      }
+     },
+     {
+      "t": "−5 + 1 − 1/5 + 1/25 − …",
+      "g": "c",
+      "w": "w8",
+      "e": {
+       "u": "trusts-small-terms-only",
+       "d": "trusts-small-terms-only",
+       "j": "overlooks-the-swinging"
+      }
+     },
+     {
+      "t": "1 + 3/2 + 9/4 + 27/8 + …",
+      "g": "u",
+      "w": "w9",
+      "e": {
+       "c": "uses-the-formula-outside-its-range",
+       "d": "trusts-small-terms-only",
+       "j": "overlooks-the-swinging"
+      }
+     },
+     {
+      "t": "5 + 5 + 5 + 5 + …",
+      "g": "u",
+      "w": "w10",
+      "e": {
+       "c": "uses-the-formula-outside-its-range",
+       "d": "trusts-small-terms-only",
+       "j": "overlooks-the-swinging"
+      }
+     },
+     {
+      "t": "1/100 + 1/50 + 1/25 + 2/25 + …",
+      "g": "u",
+      "w": "w11",
+      "e": {
+       "c": "uses-the-formula-outside-its-range",
+       "d": "trusts-small-terms-only",
+       "j": "overlooks-the-swinging"
+      }
+     },
+     {
+      "t": "2 + 6 + 18 + 54 + …",
+      "g": "u",
+      "w": "w12",
+      "e": {
+       "c": "uses-the-formula-outside-its-range",
+       "d": "trusts-small-terms-only",
+       "j": "overlooks-the-swinging"
+      }
+     },
+     {
+      "t": "4 + 5 + 25/4 + 125/16 + …",
+      "g": "u",
+      "w": "w13",
+      "e": {
+       "c": "uses-the-formula-outside-its-range",
+       "d": "trusts-small-terms-only",
+       "j": "overlooks-the-swinging"
+      }
+     },
+     {
+      "t": "1/9 + 1/3 + 1 + 3 + …",
+      "g": "u",
+      "w": "w14",
+      "e": {
+       "c": "uses-the-formula-outside-its-range",
+       "d": "trusts-small-terms-only",
+       "j": "overlooks-the-swinging"
+      }
+     },
+     {
+      "t": "10 + 11 + 121/10 + 1331/100 + …",
+      "g": "u",
+      "w": "w15",
+      "e": {
+       "c": "uses-the-formula-outside-its-range",
+       "d": "trusts-small-terms-only",
+       "j": "overlooks-the-swinging"
+      }
+     },
+     {
+      "t": "1/2 + 1/2 + 1/2 + 1/2 + …",
+      "g": "u",
+      "w": "w16",
+      "e": {
+       "c": "uses-the-formula-outside-its-range",
+       "d": "trusts-small-terms-only",
+       "j": "overlooks-the-swinging"
+      }
+     },
+     {
+      "t": "−1 − 2 − 4 − 8 − …",
+      "g": "d",
+      "w": "w17",
+      "e": {
+       "c": "uses-the-formula-outside-its-range",
+       "u": "trusts-small-terms-only",
+       "j": "overlooks-the-swinging"
+      }
+     },
+     {
+      "t": "−3 − 3 − 3 − 3 − …",
+      "g": "d",
+      "w": "w18",
+      "e": {
+       "c": "uses-the-formula-outside-its-range",
+       "u": "trusts-small-terms-only",
+       "j": "overlooks-the-swinging"
+      }
+     },
+     {
+      "t": "−1/10 − 1 − 10 − 100 − …",
+      "g": "d",
+      "w": "w19",
+      "e": {
+       "c": "uses-the-formula-outside-its-range",
+       "u": "trusts-small-terms-only",
+       "j": "overlooks-the-swinging"
+      }
+     },
+     {
+      "t": "−8 − 12 − 18 − 27 − …",
+      "g": "d",
+      "w": "w20",
+      "e": {
+       "c": "uses-the-formula-outside-its-range",
+       "u": "trusts-small-terms-only",
+       "j": "overlooks-the-swinging"
+      }
+     },
+     {
+      "t": "−2 − 12/5 − 72/25 − 432/125 − …",
+      "g": "d",
+      "w": "w21",
+      "e": {
+       "c": "uses-the-formula-outside-its-range",
+       "u": "trusts-small-terms-only",
+       "j": "overlooks-the-swinging"
+      }
+     },
+     {
+      "t": "−1/4 − 1/2 − 1 − 2 − …",
+      "g": "d",
+      "w": "w22",
+      "e": {
+       "c": "uses-the-formula-outside-its-range",
+       "u": "trusts-small-terms-only",
+       "j": "overlooks-the-swinging"
+      }
+     },
+     {
+      "t": "−7 − 28/3 − 112/9 − 448/27 − …",
+      "g": "d",
+      "w": "w23",
+      "e": {
+       "c": "uses-the-formula-outside-its-range",
+       "u": "trusts-small-terms-only",
+       "j": "overlooks-the-swinging"
+      }
+     },
+     {
+      "t": "−20 − 22 − 121/5 − 1331/50 − …",
+      "g": "d",
+      "w": "w24",
+      "e": {
+       "c": "uses-the-formula-outside-its-range",
+       "u": "trusts-small-terms-only",
+       "j": "overlooks-the-swinging"
+      }
+     },
+     {
+      "t": "1 − 1 + 1 − 1 + …",
+      "g": "j",
+      "w": "w25",
+      "e": {
+       "c": "uses-the-formula-outside-its-range",
+       "u": "overlooks-the-swinging",
+       "d": "overlooks-the-swinging"
+      }
+     },
+     {
+      "t": "1 − 2 + 4 − 8 + …",
+      "g": "j",
+      "w": "w26",
+      "e": {
+       "c": "uses-the-formula-outside-its-range",
+       "u": "overlooks-the-swinging",
+       "d": "overlooks-the-swinging"
+      }
+     },
+     {
+      "t": "−3 + 3 − 3 + 3 − …",
+      "g": "j",
+      "w": "w27",
+      "e": {
+       "c": "uses-the-formula-outside-its-range",
+       "u": "overlooks-the-swinging",
+       "d": "overlooks-the-swinging"
+      }
+     },
+     {
+      "t": "6 − 9 + 27/2 − 81/4 + …",
+      "g": "j",
+      "w": "w28",
+      "e": {
+       "c": "uses-the-formula-outside-its-range",
+       "u": "overlooks-the-swinging",
+       "d": "overlooks-the-swinging"
+      }
+     },
+     {
+      "t": "1/100 − 1/10 + 1 − 10 + …",
+      "g": "j",
+      "w": "w29",
+      "e": {
+       "c": "uses-the-formula-outside-its-range",
+       "u": "overlooks-the-swinging",
+       "d": "overlooks-the-swinging"
+      }
+     },
+     {
+      "t": "−4 + 5 − 25/4 + 125/16 − …",
+      "g": "j",
+      "w": "w30",
+      "e": {
+       "c": "uses-the-formula-outside-its-range",
+       "u": "overlooks-the-swinging",
+       "d": "overlooks-the-swinging"
+      }
+     },
+     {
+      "t": "5 − 6 + 36/5 − 216/25 + …",
+      "g": "j",
+      "w": "w31",
+      "e": {
+       "c": "uses-the-formula-outside-its-range",
+       "u": "overlooks-the-swinging",
+       "d": "overlooks-the-swinging"
+      }
+     },
+     {
+      "t": "−1 + 3 − 9 + 27 − …",
+      "g": "j",
+      "w": "w32",
+      "e": {
+       "c": "uses-the-formula-outside-its-range",
+       "u": "overlooks-the-swinging",
+       "d": "overlooks-the-swinging"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sums-with-and-without-end",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "ser",
+    "items": [
+     {
+      "id": "i1",
+      "show": "1 + 2 + 4 + 8 + … + 512",
+      "a": "10",
+      "no": {
+       "9": "miscounts-the-terms",
+       "512": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "1 + 2 + 4 + 8 + … + 512",
+      "a": "1,023",
+      "no": {
+       "1,024": "miscounts-the-terms",
+       "511": "miscounts-the-terms"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "3 + 6 + 12 + 24 + 48",
+      "a": "3 · (2⁵ − 1)",
+      "no": {
+       "3 · (2⁴ − 1)": "miscounts-the-terms",
+       "2⁵ − 1": "starts-at-the-wrong-term"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "a₁ = 5, r = 1",
+      "a": "100",
+      "no": {
+       "5": "uses-the-formula-outside-its-range",
+       "It has no value: you divide by 0.": "uses-the-formula-outside-its-range"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "a₁ = 6, r = −1",
+      "a": "6",
+      "no": {
+       "0": "overlooks-the-swinging",
+       "42": "loses-the-sign-of-r"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "12 + 6 + 3 + 3/2 + …",
+      "a": "24",
+      "no": {
+       "22.5": "keeps-it-below-for-ever",
+       "6": "uses-the-formula-outside-its-range"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "9 − 3 + 1 − 1/3 + …",
+      "a": "27/4",
+      "no": {
+       "27/2": "loses-the-sign-of-r",
+       "7": "keeps-it-below-for-ever"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "0.4 + 0.04 + 0.004 + …",
+      "a": "4/9",
+      "no": {
+       "4/99": "miscounts-the-terms",
+       "4/10": "keeps-it-below-for-ever"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "0.121212…",
+      "a": "12/100 and 1/100",
+      "no": {
+       "12/100 and 1/10": "miscounts-the-terms",
+       "1/10 and 2/10": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "0.999… (endlessly many nines)",
+      "a": "It is equal to 1.",
+      "no": {
+       "It is a tiny bit less.": "keeps-it-below-for-ever",
+       "It is always getting closer.": "keeps-it-below-for-ever"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The sum of an endless geometric series is 10, and r = 1/5.",
+      "a": "8",
+      "no": {
+       "2": "starts-at-the-wrong-term",
+       "50": "uses-the-formula-outside-its-range"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The sum of an endless geometric series is 10, and a₁ = 15.",
+      "a": "−1/2",
+      "no": {
+       "1/2": "loses-the-sign-of-r",
+       "2/3": "loses-the-sign-of-r"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "2 + 3 + 4.5 + 6.75 + …",
+      "a": "r is above 1, so there is no sum.",
+      "no": {
+       "The sign has to be dropped: 4.": "uses-the-formula-outside-its-range",
+       "a₁ has to be 1.": "starts-at-the-wrong-term"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "1 − 1 + 1 − 1 + …",
+      "a": "They jump between 1 and 0.",
+      "no": {
+       "They all are 0.": "overlooks-the-swinging",
+       "They close in on 1/2.": "uses-the-formula-outside-its-range"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "1 + 1/2 + 1/3 + 1/4 + …",
+      "a": "No, the ratios differ.",
+      "no": {
+       "Yes, with r = 1/2.": "adds-instead-of-multiplying",
+       "Yes, for its terms shrink to 0.": "trusts-small-terms-only"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You save $100 at the start of each year at 5 % a year.",
+      "a": "100 · (1.05⁴ − 1)/0.05",
+      "no": {
+       "100 · 1.05⁴": "starts-at-the-wrong-term",
+       "4 · 100 · 1.05": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A ball falls from 8 m and rises to half the height each time.",
+      "a": "24 m",
+      "no": {
+       "16 m": "starts-at-the-wrong-term",
+       "endlessly far": "keeps-it-below-for-ever"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A pill leaves 30 % of the drug in the body after a day. A patient takes 100 mg daily. (a made-up drug)",
+      "a": "about 143 mg",
+      "no": {
+       "130 mg": "miscounts-the-terms",
+       "It grows without end.": "keeps-it-below-for-ever"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A square of side 1 is halved, the rest is halved again, and so on.",
+      "a": "1",
+      "no": {
+       "a little less than 1": "keeps-it-below-for-ever",
+       "2": "starts-at-the-wrong-term"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "S = 1 + r + r² + … + rⁿ",
+      "a": "1 − rⁿ⁺¹",
+      "no": {
+       "1 − rⁿ": "miscounts-the-terms",
+       "1 + rⁿ⁺¹": "loses-the-sign-of-r"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1: 2 + 6 + 18 + 54 + 162\nLine 2: a₁ = 2, r = 3, n = 4\nLine 3: S = 2 · (3⁴ − 1)/(3 − 1) = 80",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "miscounts-the-terms"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: 5 − 10/3 + 20/9 − …\nLine 2: r = −2/3\nLine 3: S = 5/(1 + 2/3) = 3",
+      "a": "Nothing is wrong.",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3: 5/(1 − 2/3) = 15": "loses-the-sign-of-r"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: S = 1 + 2 + 4 + 8 + …\nLine 2: 2S = 2 + 4 + 8 + … = S − 1\nLine 3: So S = −1.",
+      "a": "line 1: S is taken for a number",
+      "no": {
+       "line 2: 2S is something else": "finds-the-wrong-slip",
+       "line 3: solved wrongly": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: The terms shrink to 0.\nLine 2: So the partial sums stay below some number.",
+      "a": "in line 2",
+      "no": {
+       "Nothing is wrong.": "trusts-small-terms-only",
+       "in line 1": "finds-the-wrong-slip"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-sheet-endless-sum",
+   "can": "paper",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "cut it into two equal parts, lay one aside, go on with the other",
+      "p": "1/2 + 1/4 + 1/8 + …",
+      "v": "1"
+     },
+     {
+      "s": "cut it into four equal parts; lay one aside for Ana and two for Ben; go on with the fourth; write down only what Ana gets",
+      "p": "1/4 + 1/16 + 1/64 + …",
+      "v": "1/3, since Ben gets twice as much"
+     },
+     {
+      "s": "cut it into three equal parts; lay one aside for Ana and one for Ben; go on with the third; write down only what Ana gets",
+      "p": "1/3 + 1/9 + 1/27 + …",
+      "v": "1/2, since Ben gets the same"
+     },
+     {
+      "s": "cut it into three equal parts, lay two aside, go on with the third",
+      "p": "2/3 + 2/9 + 2/27 + …",
+      "v": "1"
+     }
+    ]
+   },
+   "materials": "one sheet of paper; scissors with round tips, or tear by hand; a pencil",
+   "setup": "the rule: {s}",
+   "ask": "the sheet is 1. Write down the sum that the rule asks for, step by step: {p} | after 4 steps: how large is your sum, how much is still in your hand? | write the part in your hand after n steps | choose a tiny number, such as 1/1000: after how many steps is less than that left? | say what your sum is if you never stop ({v}), and what “sum of endlessly many parts” means here | check with a₁/(1 − r)",
+   "watch": [
+    {
+     "see": "you say “it never quite gets there”",
+     "means": "no partial sum gets there, that is right; the sum is the number they close in on",
+     "next": "name a gap, and find the step after which the gap is smaller"
+    },
+    {
+     "see": "the pieces get too small to cut",
+     "means": "paper ends, numbers do not",
+     "next": "go on with a pencil"
+    },
+    {
+     "see": "the formula gives another value",
+     "means": "look at a₁: it is the first part laid aside, not 1",
+     "next": "write the first two parts and divide"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-trick-that-cancels",
+   "can": "prove",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "S = 1 + r + r² + … + rⁿ⁻¹",
+      "t": "r = 3 and n = 4 give 1 + 3 + 9 + 27 = 40"
+     },
+     {
+      "s": "S = a + ar + ar² + … + arⁿ⁻¹",
+      "t": "a = 5, r = 2 and n = 3 give 5 + 10 + 20 = 35"
+     },
+     {
+      "s": "S = r + r² + … + rⁿ",
+      "t": "r = 2 and n = 4 give 2 + 4 + 8 + 16 = 30"
+     },
+     {
+      "s": "S = 1 − x + x² − … (n terms), so r = −x",
+      "t": "x = 2 and n = 4 give 1 − 2 + 4 − 8 = −5"
+     }
+    ]
+   },
+   "materials": "paper; a pencil",
+   "setup": "the sum: {s}",
+   "ask": "write S = … with the first three and the last two terms | below it write r · S, moved one place to the right, so that equal terms stand under each other | subtract: which two terms are left? | solve for S and test it with small numbers: {t} | mark the step at which r = 1 is forbidden | for r between −1 and 1, let the number of terms grow: which part of your result fades away? | explain why the step fails for r = 2",
+   "watch": [
+    {
+     "see": "more than two terms are left",
+     "means": "the lower row is not moved by one place",
+     "next": "write each term with its exponent"
+    },
+    {
+     "see": "your last exponent is off by one",
+     "means": "count the terms: exponents 0 to n − 1 are n terms",
+     "next": "test with n = 2"
+    },
+    {
+     "see": "your formula has r − 1 where a book has 1 − r",
+     "means": "both are right if the top is turned around too",
+     "next": "multiply top and bottom by −1"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "common ratio and single terms": "geometric-sequences",
+  "equal steps": "arithmetic-sequences-and-series",
+  "sigma notation": "sigma-notation",
+  "tests for other series": "later topic"
+ },
+ "sources": [
+  "https://openstax.org/books/precalculus-2e/pages/11-4-series-and-their-notations (from memory)"
+ ],
+ "lines": {
+  "fat": "The terms go on with the same ratio. What do the partial sums do? Tap one. Then tap the check mark.",
+  "fat.w1": "r = 1/2 lies between −1 and 1. The sum is 8 divided by 1 − 1/2: 16.",
+  "fat.w2": "r = 1/3 lies between −1 and 1. The sum is 1 divided by 1 − 1/3: 3/2.",
+  "fat.w3": "r = −1/3 lies between −1 and 1. The sum is 9 divided by 1 − (−1/3): 27/4.",
+  "fat.w4": "r = 1/2 lies between −1 and 1. The sum is −6 divided by 1 − 1/2: −12.",
+  "fat.w5": "r = 9/10 lies between −1 and 1. The sum is 100 divided by 1 − 9/10: 1000.",
+  "fat.w6": "r = −3/4 lies between −1 and 1. The sum is 4 divided by 1 − (−3/4): 16/7.",
+  "fat.w7": "r = 1/10 lies between −1 and 1. The sum is 3/10 divided by 1 − 1/10: 1/3.",
+  "fat.w8": "r = −1/5 lies between −1 and 1. The sum is −5 divided by 1 − (−1/5): −25/6.",
+  "fat.w9": "r = 3/2. Each term adds at least 1, so the sums pass every bound.",
+  "fat.w10": "r = 1. Each term adds at least 5, so the sums pass every bound.",
+  "fat.w11": "r = 2. Each term adds at least 1/100, so the sums pass every bound.",
+  "fat.w12": "r = 3. Each term adds at least 2, so the sums pass every bound.",
+  "fat.w13": "r = 5/4. Each term adds at least 4, so the sums pass every bound.",
+  "fat.w14": "r = 3. Each term adds at least 1/9, so the sums pass every bound.",
+  "fat.w15": "r = 11/10. Each term adds at least 10, so the sums pass every bound.",
+  "fat.w16": "r = 1. Each term adds at least 1/2, so the sums pass every bound.",
+  "fat.w17": "r = 2. Each term takes away at least 1, so the sums fall below every bound.",
+  "fat.w18": "r = 1. Each term takes away at least 3, so the sums fall below every bound.",
+  "fat.w19": "r = 10. Each term takes away at least 1/10, so the sums fall below every bound.",
+  "fat.w20": "r = 3/2. Each term takes away at least 8, so the sums fall below every bound.",
+  "fat.w21": "r = 6/5. Each term takes away at least 2, so the sums fall below every bound.",
+  "fat.w22": "r = 2. Each term takes away at least 1/4, so the sums fall below every bound.",
+  "fat.w23": "r = 4/3. Each term takes away at least 7, so the sums fall below every bound.",
+  "fat.w24": "r = 11/10. Each term takes away at least 20, so the sums fall below every bound.",
+  "fat.w25": "The partial sums are 1, 0, 1, 0, … and settle nowhere.",
+  "fat.w26": "The partial sums are 1, −1, 3, −5, … and settle nowhere.",
+  "fat.w27": "The partial sums are −3, 0, −3, 0, … and settle nowhere.",
+  "fat.w28": "The partial sums are 6, −3, 21/2, −39/4, … and settle nowhere.",
+  "fat.w29": "The partial sums are 1/100, −9/100, 91/100, −909/100, … and settle nowhere.",
+  "fat.w30": "The partial sums are −4, 1, −21/4, 41/16, … and settle nowhere.",
+  "fat.w31": "The partial sums are 5, −1, 31/5, −61/25, … and settle nowhere.",
+  "fat.w32": "The partial sums are −1, 2, −7, 20, … and settle nowhere.",
+  "ser.i1": "How many terms are there? Tap one. Then tap the check mark.",
+  "ser.i1.why": "512 = 2⁹, and the exponents run from 0 to 9.",
+  "ser.i2": "What is the sum? Tap one. Then tap the check mark.",
+  "ser.i2.why": "(1 − 2¹⁰)/(1 − 2) = 1,024 − 1.",
+  "ser.i3": "Which expression gives the sum? Tap one. Then tap the check mark.",
+  "ser.i3.why": "Five terms, a₁ = 3, r = 2: 3 · 31 = 93.",
+  "ser.i4": "What is the sum of the first 20 terms? Tap one. Then tap the check mark.",
+  "ser.i4.why": "5 + 5 + … + 5, twenty times. The formula does not fit, the sum exists all the same.",
+  "ser.i5": "What is the sum of the first 7 terms? Tap one. Then tap the check mark.",
+  "ser.i5.why": "6 − 6 + 6 − 6 + 6 − 6 + 6.",
+  "ser.i6": "What is the sum of the endless series? Tap one. Then tap the check mark.",
+  "ser.i6.why": "12/(1 − 1/2). 22.5 is only the sum of the first four terms.",
+  "ser.i7": "What is the sum of the endless series? Tap one. Then tap the check mark.",
+  "ser.i7.why": "r = −1/3, so 9/(1 + 1/3) = 9 · 3/4.",
+  "ser.i8": "Which fraction is it? Tap one. Then tap the check mark.",
+  "ser.i8.why": "0.4/(1 − 0.1) = 0.4/0.9.",
+  "ser.i9": "What are a₁ and r if you write it as a geometric series? Tap one. Then tap the check mark.",
+  "ser.i9.why": "0.12 + 0.0012 + 0.000012 + … = 12/99 = 4/33.",
+  "ser.i10": "How does it compare with 1? Tap one. Then tap the check mark.",
+  "ser.i10.why": "0.9/(1 − 0.1) = 1. The partial sums close in on 1; the number itself does not move.",
+  "ser.i11": "What is the first term? Tap one. Then tap the check mark.",
+  "ser.i11.why": "a₁ = S · (1 − r) = 10 · 4/5.",
+  "ser.i12": "What is r? Tap one. Then tap the check mark.",
+  "ser.i12.why": "1 − r = 15/10, so r = −1/2. Check: 15 − 7.5 + 3.75 − …",
+  "ser.i13": "Someone gets 2/(1 − 1.5) = −4. What is the matter? Tap one. Then tap the check mark.",
+  "ser.i13.why": "Terms above 0 cannot have a negative sum. The formula needs |r| < 1.",
+  "ser.i14": "What do the partial sums do? Tap one. Then tap the check mark.",
+  "ser.i14.why": "1, 0, 1, 0, … There is no sum in the usual sense. (Some advanced methods assign the value 1/2, but that is another definition.)",
+  "ser.i15": "Is this a geometric series? Tap one. Then tap the check mark.",
+  "ser.i15.why": "(1/2)/1 = 1/2, but (1/3)/(1/2) = 2/3. Its sums even pass every bound, so shrinking terms alone prove nothing.",
+  "ser.i16": "Which sum is there right after the 4th payment? Tap one. Then tap the check mark.",
+  "ser.i16.why": "100 + 105 + 110.25 + 115.76, about $431.01. The newest payment has not grown yet.",
+  "ser.i17": "How far does it travel in all, up and down, if this went on without end? Tap one. Then tap the check mark.",
+  "ser.i17.why": "Down: 8 + 4 + 2 + … = 16. Up: 4 + 2 + 1 + … = 8.",
+  "ser.i18": "Toward which amount does the level right after a pill settle? Tap one. Then tap the check mark.",
+  "ser.i18.why": "100 + 30 + 9 + 2.7 + … = 100/(1 − 0.3).",
+  "ser.i19": "What do the parts 1/2 + 1/4 + 1/8 + … add up to? Tap one. Then tap the check mark.",
+  "ser.i19.why": "After n cuts 1/2ⁿ is missing. For every gap you name, the sums get closer still.",
+  "ser.i20": "What is S − rS? Tap one. Then tap the check mark.",
+  "ser.i20.why": "All middle terms cancel. S has n + 1 terms here.",
+  "ser.i21": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "ser.i21.why": "There are five terms: S = 242.",
+  "ser.i22": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "ser.i22.why": "1 − (−2/3) = 5/3, and 5 divided by 5/3 is 3.",
+  "ser.i23": "Which step is not allowed? Tap one. Then tap the check mark.",
+  "ser.i23.why": "You can calculate with S only if the sum exists. Here the partial sums grow beyond every bound.",
+  "ser.i24": "About series in general: where is the first mistake? Tap one. Then tap the check mark.",
+  "ser.i24.why": "1 + 1/2 + 1/3 + 1/4 + … shows it. For geometric series it is true, because there |r| < 1 follows."
+ }
+}

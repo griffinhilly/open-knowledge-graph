@@ -19,15 +19,22 @@ status: validated
 # Truth Values and Statements
 
 ## Core Idea
-A statement is a declarative sentence that is either true or false, but not both. In mathematics, we work with statements that can be analyzed for their truth value. Understanding what counts as a mathematical statement is foundational to all proof work.
+A statement is a declarative sentence that is either true or false, but not both. False statements are statements too, and so are those whose truth value nobody knows yet. “x + 3 = 7” is no statement as long as x is free. It becomes one when you put in a number, or when you say “for all x” or “there is an x with”.
 
 ## How It's Best Learned
-Start with simple examples (e.g., '2 + 2 = 4' is true, '5 > 10' is false) and non-examples (e.g., 'What time is it?' is not a statement). Practice classifying sentences as statements or non-statements.
+1. Copy ten sentences from a textbook page and sort them: true, false, open (it depends on a free letter) or no claim.
+2. To test for a claim, put “it is true that” in front and see whether it makes sense.
+3. To test for an open sentence, put in two values. If the truth value changes, a letter is free.
+4. Make four sentences out of x² = x + 2: with x = 2, with x = 3, with “for all integers x” and with “there is an integer x with”. Give each its truth value. You should get true, false, false, true.
+
+If you are stuck on a “for all” sentence, look for one value that breaks it.
 
 ## Common Misconceptions
-- Assuming questions or commands are statements.
-- Thinking that statements must be true (false statements are still statements).
-- Confusing the meaning of a statement with its truth value.
+- “A false sentence is not a statement.” 5 > 10 is a statement. Its truth value is false.
+- “Nobody knows whether it is true, so it is no statement.” Goldbach’s conjecture is a statement; its value is not known yet.
+- “x + 3 = 7 is a statement, because it is an equation.” x is free. The sentence is true for 4 and false for 5.
+- “‘Let n be even’ or ‘solve for x’ is true or false.” Both claim nothing.
+- “One example proves a sentence with ‘for all’.” One example proves a “there is” sentence. One counterexample refutes a “for all” sentence.
 
 ## Questions
 
@@ -37,20 +44,20 @@ Start with simple examples (e.g., '2 + 2 = 4' is true, '5 > 10' is false) and no
   options:
     - "Solve for x in the equation x + 5 = 12"
     - "Is 17 a prime number?"
-    - "The square root of two is rational"
+    - "The square root of two is a fraction"
     - "x + 3 = 7"
   answer: 2
-  explanation: "A statement is a declarative sentence that is either true or false. 'The square root of two is rational' is a statement — it is false. Option A is a command (no truth value). Option B is a question (no truth value). Option D is an open sentence (predicate) — it depends on x and has no truth value until x is specified or quantified. A common misconception is that option D is a statement because it 'looks mathematical,' but it is a predicate: it becomes true for x=4 and false for x=5."
+  explanation: "“The square root of two is a fraction” claims something, and the claim is false. That is enough for a statement. “Solve for x …” is an order, and “Is 17 a prime number?” is a question. x + 3 = 7 is an open sentence: true for x = 4 and false for x = 5, so it has no single truth value."
 
-- question: "A student argues that 'x > 0' becomes a statement when we substitute x = 3. The student is:"
+- question: "What happens to the open sentence x > 0 when you put in −3 for x?"
   type: multiple-choice
   options:
-    - "Wrong — open sentences can never become statements, even with substitution"
-    - "Correct — substituting x = 3 gives '3 > 0', which is a true statement"
-    - "Wrong — we must also know the domain before it has a truth value"
-    - "Correct — any equation involving numbers automatically qualifies as a statement"
+    - "It stays open, because a value may still change"
+    - "It becomes a false statement"
+    - "It becomes an order to replace x"
+    - "It is no longer a statement, because it is false"
   answer: 1
-  explanation: "Substituting a specific value for the variable converts a predicate into a statement. '3 > 0' is a genuine statement — it is true. The key distinction is between a predicate like 'x > 0' (truth depends on x, so no single truth value) and a statement like '3 > 0' (definite truth value regardless of context). Option A is wrong: substitution is precisely one of the two ways to produce a statement from a predicate. Option C is wrong for this example — once x is replaced by a specific number, no domain ambiguity remains."
+  explanation: "“−3 > 0” has a definite truth value, false. So it is a statement. Putting in a value removes the free letter; nothing is left that could change. False sentences are statements as well."
 
 - question: "A false sentence is not a mathematical statement — it must be true to count as a statement."
   type: true-false
@@ -72,8 +79,10 @@ Start with simple examples (e.g., '2 + 2 = 4' is true, '5 > 10' is false) and no
 
 Mathematics runs on claims that are either true or false. Before you can reason about numbers, sets, functions, or proofs, you need a precise notion of what kinds of sentences can even have a truth value. A **statement** (also called a **proposition**) is a declarative sentence that is, in principle, either true or false — no other possibility exists. "Seven is prime" is a statement; it is true. "The square root of two is rational" is a statement; it is false. "What is the value of x?" is a question, not a statement — it cannot be true or false.
 
-This binary structure — true or false, and nothing else — is called the **law of the excluded middle**, a foundational assumption of classical logic. It is what makes proof by contradiction possible: if you assume something is false and derive a contradiction, you conclude it must be true, because there is no third option. The assumption is not trivially obvious — constructive mathematicians sometimes question it for certain kinds of statements about infinite objects. But in standard mathematics, every well-formed statement has exactly one **truth value**.
+That every statement has exactly one **truth value**, true or false, is called the **principle of bivalence**. Classical logic, the logic of most of mathematics, rests on it. Two laws go with it: “P or not P” always holds (the law of the excluded middle), and “P and not P” never does. This is why you may prove P by showing that “not P” leads to a contradiction. Constructive mathematics does without the excluded middle: there, “P or not P” may be claimed only when one of the two has been shown.
 
 Not every sentence in ordinary language qualifies. Commands ("Compute the integral") and questions ("Is 17 prime?") have no truth value. Open sentences like "x + 3 = 7" depend on the variable x — they become true or false only once x is specified or quantified. These are called **predicates**, and they become statements when the variable is either substituted with a specific value ("5 + 3 = 7" is false) or bound by a quantifier ("For all x, x + 3 = 7" is a statement — a false one). Recognizing this distinction between statements and predicates is the first step toward working with quantifiers, which will drive nearly all of proof logic.
 
-Being careful about what counts as a statement pays off throughout all proof work. A proof is a sequence of statements, each either a hypothesis, a previously established fact, or a logical consequence of earlier lines — every line must be a genuine statement with a definite truth value. A false statement is still a statement; what matters is not truth but the capacity to be true or false. From these simple building blocks — declarative sentences with binary truth values — all of mathematical logic is constructed: connectives combine statements, quantifiers range predicates over domains, and proofs chain statements together in truth-preserving steps.
+**A worked example.** Take the open sentence x² ≥ x. Step 1: put in x = 3. “9 ≥ 3” is a true statement. Step 2: put in x = 1/2. “1/4 ≥ 1/2” is a false statement. Step 3: bind x with “for all real numbers x”. One counterexample is enough, and step 2 has it: the statement is false. Step 4: bind x with “there is a real number x with”. One example is enough, and step 1 has it: true. Step 5: change the stock to “for all integers x”. Now 1/2 is no longer allowed. For 0 and 1 both sides are equal, and for every other integer the square is larger: true. The same signs are true in one setting and false in another.
+
+**Where this stops.** Not everything that looks like a claim can be true or false. “This sentence is false” is false if it is true, and true if it is false. And a truth value may exist without anyone knowing it: nobody has yet proved or refuted that every even number from 4 up is the sum of two primes.

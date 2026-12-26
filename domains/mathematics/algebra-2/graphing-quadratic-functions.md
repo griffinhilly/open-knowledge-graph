@@ -24,61 +24,90 @@ status: validated
 # Graphing Quadratic Functions: Vertex and Intercepts
 
 ## Core Idea
-The graph of f(x) = ax^2 + bx + c is a parabola. Key features: the vertex is at (-b/(2a), f(-b/(2a))), which is the minimum (a > 0) or maximum (a < 0); the axis of symmetry is x = -b/(2a); x-intercepts come from solving f(x) = 0; the y-intercept is c. Vertex form f(x) = a(x - h)^2 + k directly reveals the vertex (h, k). Converting between standard and vertex form via completing the square is essential.
+The graph of y = ax² + bx + c, with a not 0, is a parabola. It is a smooth curve with one turning point, the vertex. The vertex lies at x = −b/(2a). Put this x into the rule to find its height.
+
+If a is above 0, the curve opens up. If a is below 0, it opens down. Both sides are mirror images, so each point gives you a second one. The curve crosses the y-axis at c. It meets the x-axis at the real solutions of ax² + bx + c = 0, if there are any.
 
 ## How It's Best Learned
-Graph parabolas by finding the vertex, axis of symmetry, intercepts, and a few additional points. Practice converting between standard form and vertex form. Discuss how the sign and magnitude of a affect the parabola's direction and width. Use graphing technology to verify hand-drawn graphs.
+1. Look at a. Does the curve open up or down?
+2. Find the vertex. First x = −b/(2a), then y. For y = x² − 4x + 1 it is (2, −3).
+3. Mark the point on the y-axis, (0, 1), and its mirror point, (4, 1).
+4. Add one more point on each side: (1, −2) and (3, −2).
+5. Draw a smooth curve with no corners and no ruler.
+6. Solve the equation for the zeros. They are 2 ± √3, about 0.3 and 3.7. Do they fit your drawing?
+
+If you are stuck, make a table with the x of the vertex in the middle.
 
 ## Common Misconceptions
-- Getting the sign of h wrong when reading vertex form (y = a(x - h)^2 + k has vertex at (h, k), not (-h, k)).
-- Thinking the vertex is always at the y-intercept.
-- Not recognizing that a parabola with no real x-intercepts (D < 0) does not cross the x-axis.
+- “y = (x + 5)² − 3 has its vertex at 5.” The square is 0 at −5, so the vertex is (−5, −3).
+- “The vertex is where the curve meets the y-axis.” That happens only if b = 0.
+- “x = −b/(2a) is the highest value.” It tells where. Put it into the rule to get the height.
+- “Every parabola has two zeros.” The graph of y = x² + 1 has none.
+- “The larger a, the wider the curve.” The curve 5x² climbs faster than 0.2x², so it is narrower.
 
 ## Questions
 
 ```yaml
-- question: "What is the vertex of the parabola f(x) = (x + 5)² − 3?"
+- question: "What is the vertex of y = (x + 5)² − 3?"
   type: multiple-choice
   options:
-    - "(5, −3)"
+    - "(−3, −5)"
     - "(−5, −3)"
     - "(5, 3)"
     - "(−5, 3)"
   answer: 1
-  explanation: "In vertex form f(x) = a(x − h)² + k, the vertex is at (h, k). To read h correctly, rewrite (x + 5)² as (x − (−5))², so h = −5 and k = −3, giving vertex (−5, −3). The most common error is reading the vertex as (5, −3), taking the sign that appears in the expression rather than the actual value of h. The vertex is where the squared term equals zero, which happens when x = h = −5."
+  explanation: "The square is 0 at x = −5, and then y = −3."
 
-- question: "Before solving, you calculate the discriminant of a quadratic and get −4. What does this tell you about the graph?"
+- question: "For a quadratic function, b² − 4ac is −4. What does the graph do?"
   type: multiple-choice
   options:
-    - "The parabola opens downward"
-    - "The vertex is below the x-axis"
-    - "The parabola has no x-intercepts and lies entirely above or below the x-axis"
-    - "The parabola touches the x-axis at exactly one point"
+    - "It opens down"
+    - "It crosses the x-axis twice"
+    - "It never meets the x-axis"
+    - "It touches the x-axis at one point"
   answer: 2
-  explanation: "A negative discriminant (b² − 4ac < 0) means the quadratic equation has no real solutions — the roots are complex. Graphically, this means the parabola never crosses the x-axis. Whether it lies entirely above or below depends on the sign of a: if a > 0 (opens upward) and the vertex is above the x-axis, it stays above; if a < 0 (opens downward) and the vertex is below, it stays below. A discriminant of zero means exactly one x-intercept (tangent touch); positive means two x-intercepts."
+  explanation: "There is no real solution, so there is no point on the axis. A curve that opens up lies above it, and one that opens down lies below. The direction depends on a."
 
-- question: "The axis of symmetry of a parabola always passes through the vertex."
+- question: "The upright line through the vertex cuts the parabola into two mirror images."
   type: true-false
   answer: true
-  explanation: "By definition, the axis of symmetry is the vertical line x = h, where h is the x-coordinate of the vertex. Every parabola is symmetric about this line — if you fold the parabola along it, both halves match perfectly. This relationship also explains why the axis of symmetry is the midpoint of the two x-intercepts when they exist: the x-intercepts are equidistant from the vertex on either side."
+  explanation: "The same step to the left and to the right of the vertex gives the same height."
 
-- question: "A parabola with a positive leading coefficient (a > 0) always has two x-intercepts."
+- question: "A parabola that opens up always crosses the x-axis twice."
   type: true-false
   answer: false
-  explanation: "The number of x-intercepts depends on the discriminant, not the sign of a. A parabola with a > 0 opens upward, but if its vertex is above the x-axis (k > 0), it never crosses the x-axis and has no real x-intercepts. For example, f(x) = x² + 1 has vertex (0, 1), opens upward, and has no x-intercepts. The sign of a determines direction of opening, not the number of intercepts."
+  explanation: "The graph of y = x² + 1 opens up from the height 1 and never reaches 0."
 
-- question: "Without solving the quadratic, explain how the discriminant lets you predict the shape and position of the graph relative to the x-axis."
+- question: "Name five points of y = x² − 6x + 5 that are enough for a good sketch."
   type: short-answer
-  answer: "The discriminant b² − 4ac counts the real solutions to f(x) = 0, which are the x-intercepts. If positive: two real roots → parabola crosses the x-axis at two points. If zero: one repeated root → parabola touches the x-axis at exactly one point (the vertex is on the x-axis). If negative: no real roots → parabola doesn't cross the x-axis at all, lying entirely above (a > 0) or below (a < 0) it. Combined with the sign of a (direction) and the vertex coordinates, this gives a complete picture of the graph before any solving."
-  explanation: "The discriminant is powerful because it answers the qualitative question ('how does this parabola relate to the x-axis?') instantly, without the work of the quadratic formula. In applied contexts — like determining whether a projectile reaches a certain height — this qualitative answer is often all you need."
+  answer: "The vertex is at x = 3, so it is (3, −4). The y-axis is met at (0, 5), and its mirror point is (6, 5). The zeros give (1, 0) and (5, 0)."
+  explanation: "The mirror line is x = 3. Both 0 and 6 are 3 away from it, and 1 and 5 are 2 away. At x = 6, you get 36 − 36 + 5 = 5."
 ```
 
 ## Explainer
 
-You've already solved quadratic equations by completing the square and by the quadratic formula — both of which find the x-intercepts. Graphing quadratics draws on both skills but shifts the goal: instead of just finding specific x-values, you want to see the shape of the entire function and understand what determines it.
+Make a table for y = x² − 4x + 3. For x = 0, 1, 2, 3, 4 you get 3, 0, −1, 0, 3.
 
-The **vertex** is the most important feature of a parabola. It's the turning point — the minimum if the parabola opens upward (a > 0) or the maximum if it opens downward (a < 0). From standard form f(x) = ax² + bx + c, the vertex x-coordinate is x = −b/(2a). This formula isn't arbitrary: it's the midpoint of the two x-intercepts, which are symmetric about the axis of symmetry. You can derive it by completing the square on ax² + bx + c — the same process you practiced before — which transforms the expression directly into **vertex form** f(x) = a(x − h)² + k, where (h, k) is the vertex.
+The heights come back in reverse order. So there is a mirror line, here x = 2. On it lies the turning point (2, −1). This point is the **vertex**, and the curve is a **parabola**.
 
-The sign trap in vertex form trips almost everyone initially. In f(x) = a(x − h)² + k, the vertex is at x = h, not x = −h. Why? Because the expression (x − h)² equals zero when x = h, making the squared term vanish and leaving f(h) = k. If you see f(x) = (x + 3)² − 1, rewrite it as (x − (−3))² − 1 to read off h = −3, k = −1. The vertex is (−3, −1), not (3, −1).
+A rule tells you where the vertex is: x = −b/(2a). Here a = 1 and b = −4, so x = 4/2 = 2. The rule works even when the curve has no zeros.
 
-To graph a parabola systematically: (1) find the vertex, (2) note whether it opens up or down from the sign of a, (3) find the y-intercept by setting x = 0 (it's just c), and (4) find x-intercepts by solving ax² + bx + c = 0, using the quadratic formula if needed. The discriminant b² − 4ac tells you how many x-intercepts to expect before you solve: two if positive, one (a tangent touch) if zero, none (complex roots) if negative. Parabolas with no real x-intercepts live entirely above or entirely below the x-axis, and the vertex reveals which case you're in.
+The number a also gives the direction. Above 0, the curve opens up. Below 0, it opens down. With a = 5 the curve is narrow, and with a = 0.2 it is wide.
+
+Here is a plan for a sketch: the direction, the vertex, the point on the y-axis with its mirror point, and then the zeros. A **zero** is an x where the height is 0.
+
+**One example from start to end.** Sketch y = −x² + 2x + 8.
+
+Since a = −1, it opens down.
+
+At the vertex, x = −2/(−2) = 1. Then y = −1 + 2 + 8 = 9. So the vertex is (1, 9).
+
+The y-axis is met at 8. The mirror point of (0, 8) is (2, 8).
+
+For the zeros, solve x² − 2x − 8 = 0. You get 4 and −2.
+
+Check them: −16 + 8 + 8 = 0 and −4 − 4 + 8 = 0. Both are 3 away from x = 1, as mirror points should be.
+
+How many zeros can you expect? A curve that opens up has none if its vertex is above the axis. It has one if the vertex is on the axis, and two if it is below. For a curve that opens down, it is the other way around.
+
+Draw the curve round, never with a ruler.

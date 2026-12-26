@@ -1,0 +1,558 @@
+{
+ "topic": "equations-variables-both-sides",
+ "learner": "self",
+ "understand": {
+  "gather": "first bring the terms with x to one side and the plain numbers to the other, with the same step on both sides",
+  "side": "it does not matter on which side x ends up",
+  "none": "x drops out and a false line such as 1 = 5 is left: no number solves it",
+  "all": "x drops out and a true line such as 6 = 6 is left: every number solves it",
+  "zero": "3x = 0 has one solution, x = 0; that is not the same as no solution",
+  "check": "put the number into both sides of the first equation"
+ },
+ "can": {
+  "solve": {
+   "claim": "produce",
+   "does": "solves equations with x on both sides"
+  },
+  "spot": {
+   "claim": "transfer",
+   "does": "finds the one line in a worked solution that does not follow"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "tells one solution, none and all apart, sets up equations for two offers, finds slips"
+  },
+  "balance": {
+   "claim": "explain",
+   "does": "solves an equation with cups on both sides and explains no solution"
+  }
+ },
+ "errors": {
+  "reads-no-x-as-zero": {
+   "looks": "writes x = 0 when x has dropped out",
+   "suggests": "no x is left, so nothing says what x is",
+   "next": "ask whether the line that is left is true or false"
+  },
+  "takes-zero-for-none": {
+   "looks": "takes the solution 0 for no solution",
+   "suggests": "zero is a number and can solve an equation",
+   "next": "put 0 into both sides"
+  },
+  "mixes-up-none-and-all": {
+   "looks": "mixes up no solution and every number",
+   "suggests": "a false line means none, a true line means all",
+   "next": "read the last line aloud: is it true?"
+  },
+  "sees-the-next-step-only": {
+   "looks": "names a step that comes later",
+   "suggests": "the balance was broken before that",
+   "next": "compare both sides with the line above"
+  },
+  "leaves-the-letter-out": {
+   "looks": "leaves the letter out of one term",
+   "suggests": "the change comes again with every step of time",
+   "next": "ask what happens after two minutes"
+  },
+  "takes-the-wrong-side-to-add": {
+   "looks": "adds to the larger side",
+   "suggests": "20 more belongs to the smaller side to make both equal",
+   "next": "put in 4 and look which side is larger"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "gather-the-x-terms",
+   "can": "solve",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "solve",
+   "items": 8,
+   "params": {
+    "forms": [
+     "both"
+    ]
+   },
+   "typing": "type only the value of x, such as −3; a fraction such as 5/2 or an exact decimal is fine"
+  },
+  {
+   "id": "find-the-line-that-breaks",
+   "can": "spot",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "wrongLine",
+   "items": 8,
+   "params": {
+    "forms": [
+     "equation"
+    ]
+   }
+  },
+  {
+   "id": "one-none-or-every-number",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "bothx",
+    "items": [
+     {
+      "id": "i1",
+      "show": "5x + 3 = 2x + 15",
+      "a": "4",
+      "no": {
+       "6": "does-the-same-instead-of-the-opposite",
+       "12": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "7x − 4 = 3x + 8",
+      "a": "4x − 4 = 8",
+      "no": {
+       "10x − 4 = 8": "moves-a-term-without-changing-its-sign",
+       "4x + 4 = 8": "loses-the-sign-in-front"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "2x + 9 = 5x",
+      "a": "3",
+      "no": {
+       "9/7": "moves-a-term-without-changing-its-sign",
+       "9": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "4x + 1 = 4x + 6",
+      "a": "none",
+      "no": {
+       "one, x = 0": "reads-no-x-as-zero",
+       "all of them": "mixes-up-none-and-all"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "3(x + 2) = 3x + 6",
+      "a": "all of them",
+      "no": {
+       "one, x = 0": "reads-no-x-as-zero",
+       "none": "mixes-up-none-and-all"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "5x = 2x",
+      "a": "x = 0",
+      "no": {
+       "There is none.": "takes-zero-for-none",
+       "every number": "mixes-up-none-and-all"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "0 = 7",
+      "a": "No number solves the equation.",
+      "no": {
+       "The solution is 7.": "reads-no-x-as-zero",
+       "The solution is 0.": "reads-no-x-as-zero"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "5 = 5",
+      "a": "Every number is a solution.",
+      "no": {
+       "The only solution is 5.": "reads-no-x-as-zero",
+       "There is no solution.": "mixes-up-none-and-all"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "3x = 0",
+      "a": "x = 0",
+      "no": {
+       "no solution": "takes-zero-for-none",
+       "x = −3": "subtracts-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "6 − x = x",
+      "a": "3",
+      "no": {
+       "6": "stops-one-step-early",
+       "0": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "8 − 3x = 2x − 7",
+      "a": "3",
+      "no": {
+       "15": "stops-one-step-early",
+       "−3": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "−2x + 1 = 4x + 13",
+      "a": "−2",
+      "no": {
+       "2": "takes-the-wrong-sign",
+       "6": "moves-a-term-without-changing-its-sign"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "x/2 + 3 = x",
+      "a": "6",
+      "no": {
+       "2": "moves-a-term-without-changing-its-sign",
+       "3": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "9x + 4 = 9x + k",
+      "a": "only for k = 4",
+      "no": {
+       "only for k = 0": "reads-no-x-as-zero",
+       "for every k": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "ax + 5 = 3x + 8",
+      "a": "3",
+      "no": {
+       "−3": "takes-the-wrong-sign",
+       "0": "takes-zero-for-none"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "6x + 1 = 2x + 9\nKim: 4x + 1 = 2x + 9",
+      "a": "to take 2x from the right",
+      "no": {
+       "to take 1 from both sides": "sees-the-next-step-only",
+       "to divide both sides by 4": "sees-the-next-step-only"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "5x − 2 = 3x + 10",
+      "a": "taking 3x from both sides",
+      "no": {
+       "adding 3x to both sides": "does-the-same-instead-of-the-opposite",
+       "taking 5x from both sides": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "3x + 5 = x − 3\nx = −4",
+      "a": "−7 and −7",
+      "no": {
+       "−7 and −1": "takes-the-wrong-sign",
+       "17 and 1": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Climbing hall A: 24 dollars once, then 5 dollars a visit.\nHall B: 8 dollars a visit, nothing else.",
+      "a": "after 8 visits",
+      "no": {
+       "after 3 visits": "may-be-guessing",
+       "after 24 visits": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Hall A costs 24 + 5x dollars for x visits, hall B costs 8x.",
+      "a": "hall A, by 6 dollars",
+      "no": {
+       "hall B, by 6 dollars": "turns-the-subtraction-around",
+       "Both cost the same.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Tank 1 holds 90 liters and loses 4 each minute.\nTank 2 holds 30 liters and gains 6 each minute.",
+      "a": "90 − 4t = 30 + 6t",
+      "no": {
+       "90 + 4t = 30 + 6t": "takes-the-wrong-sign",
+       "90 − 4 = 30 + 6t": "leaves-the-letter-out"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: 4(x − 1) = 2x + 6\nLine 2: 4x − 4 = 2x + 6\nLine 3: 2x = 2\nLine 4: x = 1",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: 3x + 8 = 3x + 2\nLine 2: 8 = 2\nLine 3: x = 0",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: 5 − 2x = x − 4\nLine 2: 9 = 3x\nLine 3: 3 = x",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "2(3x + 1) = 6x + 1",
+      "a": "none",
+      "no": {
+       "one": "does-not-test-the-claim",
+       "all numbers": "mixes-up-none-and-all"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "4x + 7 = 2(2x + 3) + 1",
+      "a": "every number",
+      "no": {
+       "no number": "mixes-up-none-and-all",
+       "only x = 0": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "7x + 2 = 3x + 14\nAna first takes 3x away, Ben first takes 7x away.",
+      "a": "the same value for x",
+      "no": {
+       "opposite values for x": "takes-the-wrong-sign",
+       "Only Ana finds a value.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "−x = x",
+      "a": "only for x = 0",
+      "no": {
+       "for no number": "takes-zero-for-none",
+       "for every number": "mixes-up-none-and-all"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "5(x − 2) = ?",
+      "a": "5x − 10",
+      "no": {
+       "5x − 2": "multiplies-one-part-only",
+       "5x + 10": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Six times a number is 20 more than the number itself.",
+      "a": "6x = x + 20",
+      "no": {
+       "6x + 20 = x": "takes-the-wrong-side-to-add",
+       "6x = 20x": "multiplies-instead"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "0.5x + 2 = 0.25x + 5",
+      "a": "12",
+      "no": {
+       "4": "moves-a-term-without-changing-its-sign",
+       "3": "stops-one-step-early"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "cups-on-both-sides",
+   "can": "balance",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "3x + 2 = x + 8",
+      "l": "3 cups and 2 coins",
+      "r": "1 cup and 8 coins",
+      "s": "2x = 6, so 3",
+      "k": "11",
+      "f": "2x + 1 = 2x + 4"
+     },
+     {
+      "e": "4x + 1 = 2x + 9",
+      "l": "4 cups and 1 coin",
+      "r": "2 cups and 9 coins",
+      "s": "2x = 8, so 4",
+      "k": "17",
+      "f": "3x + 5 = 3x + 2"
+     },
+     {
+      "e": "2x + 7 = 5x + 1",
+      "l": "2 cups and 7 coins",
+      "r": "5 cups and 1 coin",
+      "s": "6 = 3x, so 2",
+      "k": "11",
+      "f": "x + 6 = x + 3"
+     },
+     {
+      "e": "x + 9 = 4x + 3",
+      "l": "1 cup and 9 coins",
+      "r": "4 cups and 3 coins",
+      "s": "6 = 3x, so 2",
+      "k": "11",
+      "f": "2x + 2 = 2x + 7"
+     }
+    ]
+   },
+   "materials": "about 40 coins or beans, 7 cups or bowls that cannot be seen through, paper, a pencil, a string or ruler as the equals sign",
+   "setup": "first equation: {e}; a cup stands for x, and equal cups hide equal numbers; left of the string: {l}; right: {r}",
+   "ask": "lay both sides | take away the same from both sides, first cups, then coins, until cups are alone on one side; write each step as an equation | share the coins out: how many belong under each cup? ({s}) | check: put that many under every cup of the first picture and count both sides: {k} each | now lay {f}: take the same number of cups from both sides; what is left, and can any number under the cups make both sides equal? | write one sentence: when does an equation have no solution? | change one number so that every number works, and say why it does",
+   "watch": [
+    {
+     "see": "cups are taken from one side only",
+     "means": "the two sides are not equal any more",
+     "next": "take the same number of cups from the other side"
+    },
+    {
+     "see": "the counts in the check differ",
+     "means": "a step was not the same on both sides",
+     "next": "go back to the last picture where you are sure"
+    },
+    {
+     "see": "you write x = 0 for the second equation",
+     "means": "no cup is left, so nothing is said about x",
+     "next": "ask whether the coins that are left are equal in number"
+    },
+    {
+     "see": "you made both coin piles equal in the last step",
+     "means": "that is right: the same on both sides fits every number",
+     "next": "test it with 1 and with 10 under each cup"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "fresh equations with no solution or with every number": "no generator form; the statement game and the card have them",
+  "parentheses first": "solving-multi-step-equations"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/2-3-solve-equations-with-variables-and-constants-on-both-sides",
+  "https://openstax.org/books/elementary-algebra-2e/pages/2-4-use-a-general-strategy-to-solve-linear-equations"
+ ],
+ "lines": {
+  "bothx.i1": "What is x? Tap one. Then tap the check mark.",
+  "bothx.i1.why": "Take 2x and 3 from both sides: 3x = 12. Check: 23 = 23.",
+  "bothx.i2": "Which line can come next? Tap one. Then tap the check mark.",
+  "bothx.i2.why": "Take 3x from both sides. The −4 stays as it is.",
+  "bothx.i3": "What is x? Tap one. Then tap the check mark.",
+  "bothx.i3.why": "Take 2x from both sides: 9 = 3x. It is fine that x ends up on the right.",
+  "bothx.i4": "How many numbers solve it? Tap one. Then tap the check mark.",
+  "bothx.i4.why": "Taking 4x away leaves 1 = 6. That is false for every x.",
+  "bothx.i5": "How many numbers solve it? Tap one. Then tap the check mark.",
+  "bothx.i5.why": "Both sides are the same expression, so they agree for each x.",
+  "bothx.i6": "What is the solution? Tap one. Then tap the check mark.",
+  "bothx.i6.why": "Take 2x away: 3x = 0, and 0 / 3 = 0. Check: 0 = 0.",
+  "bothx.i7": "All x-terms have dropped out and this is left. What does it mean? Tap one. Then tap the check mark.",
+  "bothx.i7.why": "The line is false, and no choice of x can change that.",
+  "bothx.i8": "All x-terms have dropped out and this is left. What does it mean? Tap one. Then tap the check mark.",
+  "bothx.i8.why": "The line is true whatever x is.",
+  "bothx.i9": "This is the last line but one. What comes out? Tap one. Then tap the check mark.",
+  "bothx.i9.why": "Divide both sides by 3. Here x is still there, so it has a value.",
+  "bothx.i10": "Which number is x? Tap one. Then tap the check mark.",
+  "bothx.i10.why": "Add x to both sides: 6 = 2x. Check: 6 − 3 = 3.",
+  "bothx.i11": "Which x makes both sides equal? Tap one. Then tap the check mark.",
+  "bothx.i11.why": "Add 3x and 7 to both sides: 15 = 5x. Check: −1 = −1.",
+  "bothx.i12": "What is x? Tap one. Then tap the check mark.",
+  "bothx.i12.why": "Add 2x and take 13 away: −12 = 6x. Check: 5 = 5.",
+  "bothx.i13": "Half of a number and 3 make the number. Which one? Tap one. Then tap the check mark.",
+  "bothx.i13.why": "Take x/2 from both sides: 3 is half of x.",
+  "bothx.i14": "For which k does it have solutions? Tap one. Then tap the check mark.",
+  "bothx.i14.why": "Taking 9x away leaves 4 = k. Then every x works. Any other k gives a false line.",
+  "bothx.i15": "For which a is there no solution? Tap one. Then tap the check mark.",
+  "bothx.i15.why": "With a = 3 the x-terms cancel and 5 = 8 is left. With any other a they do not.",
+  "bothx.i16": "What did Kim forget? Tap one. Then tap the check mark.",
+  "bothx.i16.why": "What you do on the left you also do on the right. It should read 4x + 1 = 9.",
+  "bothx.i17": "Which step clears the x-term from the right side? Tap one. Then tap the check mark.",
+  "bothx.i17.why": "3x − 3x is 0. Taking 5x away would clear the left side.",
+  "bothx.i18": "You check the answer. What do the two sides give? Tap one. Then tap the check mark.",
+  "bothx.i18.why": "3 × (−4) + 5 = −7 and −4 − 3 = −7. So −4 is right.",
+  "bothx.i19": "When have both cost the same? Tap one. Then tap the check mark.",
+  "bothx.i19.why": "24 + 5x = 8x gives 24 = 3x. Both cost 64 dollars then.",
+  "bothx.i20": "Which is cheaper for 10 visits? Tap one. Then tap the check mark.",
+  "bothx.i20.why": "A costs 74 and B costs 80. Before visit 8 it is the other way around.",
+  "bothx.i21": "Which equation says when both hold the same? Tap one. Then tap the check mark.",
+  "bothx.i21.why": "Losing is minus, gaining is plus, each for t minutes. It happens at t = 6.",
+  "bothx.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "bothx.i22.why": "−4 on the left is undone by adding 4: 2x = 10, so x = 5.",
+  "bothx.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "bothx.i23.why": "8 = 2 is false for every x. So there is no solution, and 0 is none either.",
+  "bothx.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "bothx.i24.why": "Adding 2x and 4 gives line 2. Check: −1 = −1.",
+  "bothx.i25": "Multiply out. How many solutions are there? Tap one. Then tap the check mark.",
+  "bothx.i25.why": "6x + 2 can never equal 6x + 1.",
+  "bothx.i26": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "bothx.i26.why": "The right side is 4x + 6 + 1, the same as the left.",
+  "bothx.i27": "What will they find? Tap one. Then tap the check mark.",
+  "bothx.i27.why": "Ana gets 4x = 12, Ben −12 = −4x. Both say x = 3.",
+  "bothx.i28": "When is this true? Tap one. Then tap the check mark.",
+  "bothx.i28.why": "0 is its own opposite. For 5 it says −5 = 5.",
+  "bothx.i29": "Which right side makes every number a solution? Tap one. Then tap the check mark.",
+  "bothx.i29.why": "It must be the same expression, multiplied out.",
+  "bothx.i30": "Which equation says this? Tap one. Then tap the check mark.",
+  "bothx.i30.why": "The larger one is 6x. Add 20 to the smaller one to reach it. The number is 4.",
+  "bothx.i31": "What is x? Tap one. Then tap the check mark.",
+  "bothx.i31.why": "0.25x = 3, and four quarters make a whole x. Check: 8 = 8."
+ }
+}

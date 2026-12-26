@@ -1,0 +1,161 @@
+{
+ "title": "Polynomial long division",
+ "intro": "You are learning to divide one polynomial by another, step by step, and to read what is left.",
+ "errors": {
+  "adds-the-row": {
+   "means": "You added the row. It has to be taken away.",
+   "next": "Change all its signs, then add."
+  },
+  "allows-a-remainder-that-is-too-big": {
+   "means": "Your rest has too high a degree, or is no polynomial. It must be below the degree of the divisor.",
+   "next": "Ask whether the divisor fits once more."
+  },
+  "divides-term-against-term": {
+   "means": "You treated the parts apart. The divisor is one whole.",
+   "next": "Multiply back and compare."
+  },
+  "divides-the-wrong-terms": {
+   "means": "Your first term does not fit. Divide the greatest term by the greatest term.",
+   "next": "Ask what times the first term of the divisor gives the first term here."
+  },
+  "does-not-divide-the-remainder": {
+   "means": "You added the plain remainder. It stays over the divisor.",
+   "next": "Put x = 0 into both sides and compare."
+  },
+  "fills-the-gaps-wrongly": {
+   "means": "A place is missing, or the value changed. Each missing power gets a 0.",
+   "next": "Count down the powers one by one."
+  },
+  "loses-a-sign-in-the-row": {
+   "means": "One sign did not change. Minus a minus is plus.",
+   "next": "Write the row in parentheses first."
+  },
+  "loses-the-remainder": {
+   "means": "You left the remainder out or put it in the wrong place. It is added after divisor times quotient.",
+   "next": "Try it with 17 divided by 5."
+  },
+  "misses-the-real-slip": {
+   "means": "You named a step that is right, or passed over the wrong one.",
+   "next": "Compare each line with the line above it."
+  },
+  "mixes-up-remainder-and-quotient": {
+   "means": "You looked at the wrong result. A factor leaves nothing over.",
+   "next": "Ask what is left over."
+  },
+  "mixes-up-two-terms": {
+   "means": "You took one word or number for the one beside it.",
+   "next": "Say in your own words what each one means."
+  },
+  "stops-too-soon-or-too-late": {
+   "means": "You are finished when the rest has a lower degree than the divisor.",
+   "next": "Compare the two degrees."
+  },
+  "subtracts-or-divides-the-numbers-only": {
+   "means": "You worked with the numbers apart from the powers.",
+   "next": "Multiply your answer back and compare."
+  },
+  "trusts-one-number-that-fits": {
+   "means": "One number that fits proves nothing. One failure is enough to refute.",
+   "next": "Try a second number."
+  }
+ },
+ "tasks": {
+  "subtract-a-row": {
+   "title": "Subtract a row",
+   "about": "This checks that you can subtract one polynomial from another. Type the terms with the greatest power first, such as 3x²−5x−2."
+  },
+  "multiply-it-back": {
+   "title": "Multiply it back",
+   "about": "This checks that you can multiply a divisor by a quotient. Type four terms with the greatest power first."
+  },
+  "one-row-at-a-time": {
+   "title": "One row at a time",
+   "about": "This checks single steps of long division, when to stop and how to test the result."
+  },
+  "hidden-factors": {
+   "title": "Build it, hide it, divide it",
+   "materials": "Squared paper, a pencil, a second sheet to cover your work.",
+   "setup": "Write each power of x in its own column: x³, x², x, plain numbers.",
+   "say": "Multiply ({d}) by ({q}) and add {r}. You should get {f}. Cover this work with the second sheet.\nNow divide {f} by {d}, one row for each step. Check the terms of the quotient in order: {a}.\nIn every subtraction, change all signs of the row, then add.\nUncover and compare. Do you have the same quotient and the same remainder, {r}?\nTest with x = 2. Both ways of writing should give {n}.\nSay why the remainder must be a plain number here.",
+   "watch": [
+    {
+     "see": "If your second row is off, and all rows after it:",
+     "means": "A minus sign was lost in the subtraction.",
+     "next": "Write the row with all signs changed and add it."
+    },
+    {
+     "see": "If your columns do not line up:",
+     "means": "A power is missing in one row.",
+     "next": "Write 0x² or 0x in its place."
+    },
+    {
+     "see": "If you go on after a plain number is left:",
+     "means": "The letter x does not fit into a plain number.",
+     "next": "Compare the degrees and stop."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "div.i1": "What is the first term of the quotient? Tap one. Then tap the check mark.",
+  "div.i1.why": "x³ / x = x².",
+  "div.i2": "What is the first term of the quotient? Tap one. Then tap the check mark.",
+  "div.i2.why": "6x³ / (2x) = 3x².",
+  "div.i3": "What is the first term of the quotient? Tap one. Then tap the check mark.",
+  "div.i3.why": "x⁴ / x² = x². The whole quotient is x² − 4.",
+  "div.i4": "What is left after this step? Tap one. Then tap the check mark.",
+  "div.i4.why": "5x − 3x = 2x. The squares are gone.",
+  "div.i5": "What is left after this step? Tap one. Then tap the check mark.",
+  "div.i5.why": "−5x − (−3x) = −5x + 3x.",
+  "div.i6": "What is left after this step? Tap one. Then tap the check mark.",
+  "div.i6.why": "0x − (−8x) = 8x, and −7 comes down.",
+  "div.i7": "Do you go on? Tap one. Then tap the check mark.",
+  "div.i7.why": "The rest has degree 0, below the 1 of the divisor.",
+  "div.i8": "Do you go on? Tap one. Then tap the check mark.",
+  "div.i8.why": "Compare with the divisor: 1 is less than 2.",
+  "div.i9": "Do you go on? Tap one. Then tap the check mark.",
+  "div.i9.why": "3 · (x + 2) = 3x + 6, and then 4 is left.",
+  "div.i10": "How do you write x³ − 8 first? Tap one. Then tap the check mark.",
+  "div.i10.why": "Two powers are missing: x² and x. The value must stay the same.",
+  "div.i11": "What is the quotient? Tap one. Then tap the check mark.",
+  "div.i11.why": "(x − 2)(x² + 2x + 4) gives x³ − 8.",
+  "div.i12": "What is the quotient? Tap one. Then tap the check mark.",
+  "div.i12.why": "(x + 3)(x + 4) = x² + 7x + 12.",
+  "div.i13": "What is the remainder? Tap one. Then tap the check mark.",
+  "div.i13.why": "(x + 3)(x + 4) = x² + 7x + 12. So 3 is left.",
+  "div.i14": "What is the remainder? Tap one. Then tap the check mark.",
+  "div.i14.why": "(x − 4)(x + 2) = x² − 2x − 8, and −9 − (−8) = −1.",
+  "div.i15": "What was divided? Tap one. Then tap the check mark.",
+  "div.i15.why": "(x + 5)(x − 2) = x² + 3x − 10, and 3 is added.",
+  "div.i16": "Which line says the same? Tap one. Then tap the check mark.",
+  "div.i16.why": "Polynomials follow the same pattern: divisor times quotient, plus remainder.",
+  "div.i17": "What can it look like? Tap one. Then tap the check mark.",
+  "div.i17.why": "Its degree must be below 1.",
+  "div.i18": "What is possible? Tap one. Then tap the check mark.",
+  "div.i18.why": "Its degree must be below 2.",
+  "div.i19": "What degree has the quotient? Tap one. Then tap the check mark.",
+  "div.i19.why": "x⁷ / x³ = x⁴.",
+  "div.i20": "How long is the other side? Tap one. Then tap the check mark.",
+  "div.i20.why": "(x + 4)(x + 5) = x² + 9x + 20.",
+  "div.i21": "How can you write it? Tap one. Then tap the check mark.",
+  "div.i21.why": "The remainder 3 is still divided by x + 1.",
+  "div.i22": "How does a division show it? Tap one. Then tap the check mark.",
+  "div.i22.why": "x² + x − 6 = (x − 2)(x + 3) + 0.",
+  "div.i23": "How can you check it fast? Tap one. Then tap the check mark.",
+  "div.i23.why": "One number that fails is enough to refute. One that fits does not prove. The quotient is x² − x + 1.",
+  "div.i24": "What went wrong? Tap one. Then tap the check mark.",
+  "div.i24.why": "The row was added. The quotient is x + 4, the remainder −7.",
+  "div.i25": "What went wrong? Tap one. Then tap the check mark.",
+  "div.i25.why": "With the place 0x² written down you see it: x² + 2x − 5 is left.",
+  "div.i26": "What went wrong? Tap one. Then tap the check mark.",
+  "div.i26.why": "2x ÷ 2x = 1. The quotient is x + 1, the remainder 3.",
+  "div.i27": "What do you do? Tap one. Then tap the check mark.",
+  "div.i27.why": "It must give back what you divided, term by term.",
+  "div.i28": "What are quotient and remainder? Tap one. Then tap the check mark.",
+  "div.i28.why": "x³ does not fit into x², as 7 does not fit into 5.",
+  "div.i29": "What are quotient and remainder? Tap one. Then tap the check mark.",
+  "div.i29.why": "x · (x² − 1) = x³ − x, and 5x − (−x) = 6x.",
+  "div.i30": "Do you need long division here? Tap one. Then tap the check mark.",
+  "div.i30.why": "A divisor with one term is easy: 8x² / 2x and 4x / 2x."
+ }
+}

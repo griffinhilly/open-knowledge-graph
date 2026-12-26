@@ -1,0 +1,880 @@
+{
+ "topic": "scatterplots-and-correlation",
+ "learner": "self",
+ "understand": {
+  "read": "each point is one case; describe direction, form (straight, curved, none), strength, and points far off",
+  "r": "r lies between −1 and 1 and measures only how closely the points follow a straight line; it has no unit and does not say how steep the line is",
+  "zero": "r = 0 does not mean “no link”: a U can have r = 0; one far point can make or destroy a high r",
+  "cause": "a correlation may come from A → B, B → A, a common cause, the choice of cases, or chance",
+  "limit": "cause needs more: an experiment, or many kinds of evidence together, as for smoking and lung cancer"
+ },
+ "can": {
+  "value": {
+   "claim": "recognize",
+   "does": "tells when r is exactly 1, −1 or 0"
+  },
+  "judge": {
+   "claim": "transfer",
+   "does": "reads plots and claims, and finds what does not follow"
+  },
+  "quartet": {
+   "claim": "produce",
+   "does": "plots two data sets with the same r and describes them"
+  },
+  "own": {
+   "claim": "explain",
+   "does": "collects pairs, predicts the direction and names other explanations"
+  }
+ },
+ "errors": {
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "takes-the-slope-for-r": {
+   "looks": "thinks that a steeper line has a larger r",
+   "suggests": "r measures closeness to a line, not its slope",
+   "next": "halve all y values: r stays"
+  },
+  "reads-zero-as-no-link": {
+   "looks": "takes r = 0 for “no relation at all”",
+   "suggests": "a curve can have r = 0",
+   "next": "draw the points"
+  },
+  "calls-a-curve-a-line": {
+   "looks": "gives r = 1 to points that rise on a curve",
+   "suggests": "1 needs all points on one straight line",
+   "next": "compare the steps between neighbors"
+  },
+  "mixes-up-the-direction": {
+   "looks": "takes falling for rising",
+   "suggests": "rising to the right is positive",
+   "next": "follow the points from left to right"
+  },
+  "turns-a-link-into-a-cause": {
+   "looks": "says that x brings about y because they move together",
+   "suggests": "other explanations fit the same picture",
+   "next": "name a common cause and the reverse direction"
+  },
+  "rejects-the-link-altogether": {
+   "looks": "says that without an experiment nothing can be learned",
+   "suggests": "the link is real information, for prediction too",
+   "next": "say what it does tell"
+  },
+  "overlooks-one-far-point": {
+   "looks": "trusts r although one point makes it",
+   "suggests": "cover the point and look again",
+   "next": "work it out without the point"
+  },
+  "misreads-the-size-of-r": {
+   "looks": "takes r for a percent, or −0.9 for weak",
+   "suggests": "strength goes by the distance from 0",
+   "next": "drop the sign first"
+  },
+  "goes-beyond-the-data": {
+   "looks": "uses the pattern far outside the points",
+   "suggests": "nothing is known there",
+   "next": "mark the range of the x values"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-minus-one-or-zero",
+   "can": "value",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "rrr",
+    "groups": {
+     "p": "exactly 1",
+     "n": "exactly −1",
+     "z": "exactly 0",
+     "o": "none of these three"
+    },
+    "items": [
+     {
+      "t": "(1, 2) (2, 4) (3, 6) (4, 8)",
+      "g": "p",
+      "w": "w1",
+      "e": {
+       "n": "mixes-up-the-direction",
+       "z": "takes-the-slope-for-r",
+       "o": "takes-the-slope-for-r"
+      }
+     },
+     {
+      "t": "(0, 5) (1, 6) (2, 7) (5, 10)",
+      "g": "p",
+      "w": "w2",
+      "e": {
+       "n": "mixes-up-the-direction",
+       "z": "takes-the-slope-for-r",
+       "o": "takes-the-slope-for-r"
+      }
+     },
+     {
+      "t": "(1, 10) (2, 10.5) (4, 11.5) (6, 12.5)",
+      "g": "p",
+      "w": "w3",
+      "e": {
+       "n": "mixes-up-the-direction",
+       "z": "takes-the-slope-for-r",
+       "o": "takes-the-slope-for-r"
+      }
+     },
+     {
+      "t": "(−2, −7) (0, −1) (1, 2) (3, 8)",
+      "g": "p",
+      "w": "w4",
+      "e": {
+       "n": "mixes-up-the-direction",
+       "z": "takes-the-slope-for-r",
+       "o": "takes-the-slope-for-r"
+      }
+     },
+     {
+      "t": "(2, 100) (3, 200) (4, 300) (6, 500)",
+      "g": "p",
+      "w": "w5",
+      "e": {
+       "n": "mixes-up-the-direction",
+       "z": "takes-the-slope-for-r",
+       "o": "takes-the-slope-for-r"
+      }
+     },
+     {
+      "t": "(0, 0) (4, 1) (8, 2) (20, 5)",
+      "g": "p",
+      "w": "w6",
+      "e": {
+       "n": "mixes-up-the-direction",
+       "z": "takes-the-slope-for-r",
+       "o": "takes-the-slope-for-r"
+      }
+     },
+     {
+      "t": "(1, 1) (3, 2) (5, 3) (6, 3.5)",
+      "g": "p",
+      "w": "w7",
+      "e": {
+       "n": "mixes-up-the-direction",
+       "z": "takes-the-slope-for-r",
+       "o": "takes-the-slope-for-r"
+      }
+     },
+     {
+      "t": "(10, −3) (20, −2) (30, −1) (50, 1)",
+      "g": "p",
+      "w": "w8",
+      "e": {
+       "n": "mixes-up-the-direction",
+       "z": "takes-the-slope-for-r",
+       "o": "takes-the-slope-for-r"
+      }
+     },
+     {
+      "t": "(1, 8) (2, 6) (3, 4) (4, 2)",
+      "g": "n",
+      "w": "w9",
+      "e": {
+       "p": "mixes-up-the-direction",
+       "z": "takes-the-slope-for-r",
+       "o": "takes-the-slope-for-r"
+      }
+     },
+     {
+      "t": "(0, 3) (1, 2) (2, 1) (5, −2)",
+      "g": "n",
+      "w": "w10",
+      "e": {
+       "p": "mixes-up-the-direction",
+       "z": "takes-the-slope-for-r",
+       "o": "takes-the-slope-for-r"
+      }
+     },
+     {
+      "t": "(1, 10) (2, 9.5) (4, 8.5) (6, 7.5)",
+      "g": "n",
+      "w": "w11",
+      "e": {
+       "p": "mixes-up-the-direction",
+       "z": "takes-the-slope-for-r",
+       "o": "takes-the-slope-for-r"
+      }
+     },
+     {
+      "t": "(−1, 4) (0, 0) (2, −8) (3, −12)",
+      "g": "n",
+      "w": "w12",
+      "e": {
+       "p": "mixes-up-the-direction",
+       "z": "takes-the-slope-for-r",
+       "o": "takes-the-slope-for-r"
+      }
+     },
+     {
+      "t": "(5, 900) (6, 800) (8, 600) (9, 500)",
+      "g": "n",
+      "w": "w13",
+      "e": {
+       "p": "mixes-up-the-direction",
+       "z": "takes-the-slope-for-r",
+       "o": "takes-the-slope-for-r"
+      }
+     },
+     {
+      "t": "(0, 1) (4, 0) (8, −1) (12, −2)",
+      "g": "n",
+      "w": "w14",
+      "e": {
+       "p": "mixes-up-the-direction",
+       "z": "takes-the-slope-for-r",
+       "o": "takes-the-slope-for-r"
+      }
+     },
+     {
+      "t": "(2, 2) (4, 1.5) (6, 1) (10, 0)",
+      "g": "n",
+      "w": "w15",
+      "e": {
+       "p": "mixes-up-the-direction",
+       "z": "takes-the-slope-for-r",
+       "o": "takes-the-slope-for-r"
+      }
+     },
+     {
+      "t": "(1, −1) (2, −2) (4, −4) (7, −7)",
+      "g": "n",
+      "w": "w16",
+      "e": {
+       "p": "mixes-up-the-direction",
+       "z": "takes-the-slope-for-r",
+       "o": "takes-the-slope-for-r"
+      }
+     },
+     {
+      "t": "(−2, 4) (−1, 1) (0, 0) (1, 1) (2, 4)",
+      "g": "z",
+      "w": "w17",
+      "e": {
+       "p": "calls-a-curve-a-line",
+       "n": "calls-a-curve-a-line",
+       "o": "reads-zero-as-no-link"
+      }
+     },
+     {
+      "t": "(1, 1) (1, 3) (3, 1) (3, 3)",
+      "g": "z",
+      "w": "w18",
+      "e": {
+       "p": "calls-a-curve-a-line",
+       "n": "calls-a-curve-a-line",
+       "o": "reads-zero-as-no-link"
+      }
+     },
+     {
+      "t": "(0, 0) (1, 2) (2, 0)",
+      "g": "z",
+      "w": "w19",
+      "e": {
+       "p": "calls-a-curve-a-line",
+       "n": "calls-a-curve-a-line",
+       "o": "reads-zero-as-no-link"
+      }
+     },
+     {
+      "t": "(1, 5) (2, 3) (3, 2) (4, 3) (5, 5)",
+      "g": "z",
+      "w": "w20",
+      "e": {
+       "p": "calls-a-curve-a-line",
+       "n": "calls-a-curve-a-line",
+       "o": "reads-zero-as-no-link"
+      }
+     },
+     {
+      "t": "(0, 1) (1, 0) (2, 1) (1, 2)",
+      "g": "z",
+      "w": "w21",
+      "e": {
+       "p": "calls-a-curve-a-line",
+       "n": "calls-a-curve-a-line",
+       "o": "reads-zero-as-no-link"
+      }
+     },
+     {
+      "t": "(1, 2) (2, 4) (3, 4) (4, 2)",
+      "g": "z",
+      "w": "w22",
+      "e": {
+       "p": "calls-a-curve-a-line",
+       "n": "calls-a-curve-a-line",
+       "o": "reads-zero-as-no-link"
+      }
+     },
+     {
+      "t": "(2, 0) (4, 3) (6, 3) (8, 0)",
+      "g": "z",
+      "w": "w23",
+      "e": {
+       "p": "calls-a-curve-a-line",
+       "n": "calls-a-curve-a-line",
+       "o": "reads-zero-as-no-link"
+      }
+     },
+     {
+      "t": "(1, 1) (2, 3) (3, 1) (4, 3) (5, 1)",
+      "g": "z",
+      "w": "w24",
+      "e": {
+       "p": "calls-a-curve-a-line",
+       "n": "calls-a-curve-a-line",
+       "o": "reads-zero-as-no-link"
+      }
+     },
+     {
+      "t": "(1, 1) (2, 4) (3, 9) (4, 16)",
+      "g": "o",
+      "w": "w25",
+      "e": {
+       "p": "calls-a-curve-a-line",
+       "n": "calls-a-curve-a-line",
+       "z": "reads-zero-as-no-link"
+      }
+     },
+     {
+      "t": "(1, 2) (2, 4) (3, 8) (4, 16)",
+      "g": "o",
+      "w": "w26",
+      "e": {
+       "p": "calls-a-curve-a-line",
+       "n": "calls-a-curve-a-line",
+       "z": "reads-zero-as-no-link"
+      }
+     },
+     {
+      "t": "(1, 1) (2, 2) (3, 3) (4, 5)",
+      "g": "o",
+      "w": "w27",
+      "e": {
+       "p": "calls-a-curve-a-line",
+       "n": "calls-a-curve-a-line",
+       "z": "reads-zero-as-no-link"
+      }
+     },
+     {
+      "t": "(1, 12) (2, 6) (3, 4) (4, 3)",
+      "g": "o",
+      "w": "w28",
+      "e": {
+       "p": "calls-a-curve-a-line",
+       "n": "calls-a-curve-a-line",
+       "z": "reads-zero-as-no-link"
+      }
+     },
+     {
+      "t": "(1, 1) (2, 2) (3, 4) (4, 3)",
+      "g": "o",
+      "w": "w29",
+      "e": {
+       "p": "calls-a-curve-a-line",
+       "n": "calls-a-curve-a-line",
+       "z": "reads-zero-as-no-link"
+      }
+     },
+     {
+      "t": "(1, 9) (2, 7) (3, 6) (4, 1)",
+      "g": "o",
+      "w": "w30",
+      "e": {
+       "p": "calls-a-curve-a-line",
+       "n": "calls-a-curve-a-line",
+       "z": "reads-zero-as-no-link"
+      }
+     },
+     {
+      "t": "(0, 0) (1, 1) (2, 2) (3, 3) (10, 3)",
+      "g": "o",
+      "w": "w31",
+      "e": {
+       "p": "calls-a-curve-a-line",
+       "n": "calls-a-curve-a-line",
+       "z": "reads-zero-as-no-link"
+      }
+     },
+     {
+      "t": "(1, 5) (2, 4) (3, 3) (4, 1)",
+      "g": "o",
+      "w": "w32",
+      "e": {
+       "p": "calls-a-curve-a-line",
+       "n": "calls-a-curve-a-line",
+       "z": "reads-zero-as-no-link"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-the-cloud-allows",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "sct",
+    "items": [
+     {
+      "id": "i1",
+      "show": "r = −0.92 for hours of use and battery charge",
+      "a": "strong, falling, close to a line",
+      "no": {
+       "weak, because it is below 0": "misreads-the-size-of-r",
+       "strong and rising": "mixes-up-the-direction"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Plot A has r = 0.4, plot B has r = −0.7.",
+      "a": "B",
+      "no": {
+       "A": "misreads-the-size-of-r",
+       "You cannot compare them.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "r = 0.6",
+      "a": "a clear rising trend with scatter",
+      "no": {
+       "60 % of the points lie on the line": "misreads-the-size-of-r",
+       "y rises by 0.6 for each unit of x": "takes-the-slope-for-r"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Heights are changed from inches to centimeters.",
+      "a": "It stays the same.",
+      "no": {
+       "It is multiplied by 2.54.": "takes-the-slope-for-r",
+       "It is divided by 2.54.": "takes-the-slope-for-r"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "You swap the axes: y goes across, x goes up.",
+      "a": "It stays the same.",
+      "no": {
+       "It changes its sign.": "mixes-up-the-direction",
+       "It becomes 1/r.": "takes-the-slope-for-r"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The points lie exactly on y = x², for x from −3 to 3 in steps of 1.",
+      "a": "r = 0, yet y depends fully on x",
+      "no": {
+       "r = 1, for all points lie on the curve": "calls-a-curve-a-line",
+       "r = 0, so x and y are not linked": "reads-zero-as-no-link"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The points lie exactly on y = x², for x = 1, 2, 3, 4, 5.",
+      "a": "r is high, but the form is curved",
+      "no": {
+       "r = 1, since y is fixed by x": "calls-a-curve-a-line",
+       "r = 0, since it is a parabola": "reads-zero-as-no-link"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The points lie on a level line: y = 7 for every x.",
+      "a": "It is not defined.",
+      "no": {
+       "1, all lie on a line": "calls-a-curve-a-line",
+       "−1": "mixes-up-the-direction"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Nine points form a round cloud. A tenth lies far up on the right.",
+      "a": "high, because of one point",
+      "no": {
+       "near 0, because of the nine": "overlooks-one-far-point",
+       "exactly 1": "calls-a-curve-a-line"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Four data sets have the same means, nearly the same spreads and r = 0.816.",
+      "a": "They may look quite different.",
+      "no": {
+       "They look nearly the same.": "overlooks-one-far-point",
+       "All follow a straight line.": "calls-a-curve-a-line"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "In summer more ice cream is sold, and more people drown. (a textbook example)",
+      "a": "Hot days raise both.",
+      "no": {
+       "Ice cream makes swimming dangerous.": "turns-a-link-into-a-cause",
+       "It must be chance.": "rejects-the-link-altogether"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Cities with more firefighters at a fire have more damage at that fire.",
+      "a": "Large fires bring both.",
+      "no": {
+       "Firefighters cause the damage.": "turns-a-link-into-a-cause",
+       "The numbers must be wrong.": "rejects-the-link-altogether"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The faster windmills turn, the stronger the wind that is measured.",
+      "a": "Windmills make the wind.",
+      "no": {
+       "The wind turns the windmills.": "may-be-guessing",
+       "Both have a third cause.": "turns-a-link-into-a-cause"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A study finds: people who sleep longer score better in a memory test. Nobody was told how long to sleep.",
+      "a": "Sleep and score go together.",
+      "no": {
+       "Sleeping longer raises the score.": "turns-a-link-into-a-cause",
+       "Sleep has no effect.": "rejects-the-link-altogether"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Researchers toss a coin to decide who of 200 people sleeps longer. The longer sleepers then do clearly better in a memory test.",
+      "a": "Chance made the groups alike.",
+      "no": {
+       "There were 200 people.": "may-be-guessing",
+       "The scores are measured exactly.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“There was never an experiment that made people smoke, so nobody can know that smoking causes lung cancer.”",
+      "a": "Many kinds of evidence agree.",
+      "no": {
+       "True: only an experiment can show it.": "rejects-the-link-altogether",
+       "One strong correlation is proof enough.": "turns-a-link-into-a-cause"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Among 200 pairs of unrelated number series, one has r = 0.9.",
+      "a": "With so many pairs, chance can do that.",
+      "no": {
+       "Such a high r cannot be chance.": "misreads-the-size-of-r",
+       "One series must cause the other.": "turns-a-link-into-a-cause"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A school admits people who are good at math or good at music. Among those admitted, math and music scores have a negative r.",
+      "a": "the choice of who is in the data",
+      "no": {
+       "math spoils the ear": "turns-a-link-into-a-cause",
+       "a mistake in the sign": "mixes-up-the-direction"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Children from 4 to 10: height grows by about 6 cm a year, r is near 1.",
+      "a": "nothing reliable",
+      "no": {
+       "about 120 cm more than at 10": "goes-beyond-the-data",
+       "that growth never stops": "goes-beyond-the-data"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A plot of shoe size and reading score for children from 6 to 12 rises clearly.",
+      "a": "The trend mostly vanishes.",
+      "no": {
+       "The trend stays just as strong.": "turns-a-link-into-a-cause",
+       "The trend becomes negative for sure.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Outside temperature and heating cost",
+      "a": "negative",
+      "no": {
+       "positive": "mixes-up-the-direction",
+       "none": "reads-zero-as-no-link"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Each point is a country: x is income per person, y is years of schooling. r = 0.7",
+      "a": "nothing directly",
+      "no": {
+       "the richer one went to school longer": "turns-a-link-into-a-cause",
+       "the same r holds for them": "misreads-the-size-of-r"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: r = 0.05 for age and time to solve a puzzle.\nLine 2: So there is hardly a straight-line trend.\nLine 3: So age plays no part.",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "reads-zero-as-no-link"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: Points (1, 3), (2, 5), (3, 7), (4, 9)\nLine 2: They lie on y = 2x + 1.\nLine 3: So r = 2.",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "takes-the-slope-for-r"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: x and y have r = 0.8.\nLine 2: So large x tend to go with large y.\nLine 3: So knowing x helps to predict y for similar cases.",
+      "a": "Nothing is wrong.",
+      "no": {
+       "in line 2: “tend” is too weak": "misreads-the-size-of-r",
+       "in line 3: only a cause can predict": "rejects-the-link-altogether"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“The scatterplot has a gap in the middle and two clouds. r = 0.85.”",
+      "a": "whether there are two groups",
+      "no": {
+       "whether r may be above 0.8": "misreads-the-size-of-r",
+       "whether x causes y": "turns-a-link-into-a-cause"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-sets-one-r",
+   "can": "quartet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "(4, 4.3) (5, 5.7) (6, 7.2) (7, 4.8) (8, 7.0) (9, 8.8) (10, 8.0) (11, 8.3) (12, 10.8) (13, 7.6) (14, 10.0)",
+      "b": "(4, 3.1) (5, 4.7) (6, 6.1) (7, 7.3) (8, 8.1) (9, 8.8) (10, 9.1) (11, 9.3) (12, 9.1) (13, 8.7) (14, 8.1)",
+      "c": "A is a rising straight cloud; B is a smooth curve that bends down at the end"
+     },
+     {
+      "a": "(4, 4.3) (5, 5.7) (6, 7.2) (7, 4.8) (8, 7.0) (9, 8.8) (10, 8.0) (11, 8.3) (12, 10.8) (13, 7.6) (14, 10.0)",
+      "b": "(4, 5.4) (5, 5.7) (6, 6.1) (7, 6.4) (8, 6.8) (9, 7.1) (10, 7.5) (11, 7.8) (12, 8.2) (13, 12.7) (14, 8.8)",
+      "c": "A is a rising straight cloud; B lies on a line except for one point far above it"
+     },
+     {
+      "a": "(4, 3.1) (5, 4.7) (6, 6.1) (7, 7.3) (8, 8.1) (9, 8.8) (10, 9.1) (11, 9.3) (12, 9.1) (13, 8.7) (14, 8.1)",
+      "b": "(4, 5.4) (5, 5.7) (6, 6.1) (7, 6.4) (8, 6.8) (9, 7.1) (10, 7.5) (11, 7.8) (12, 8.2) (13, 12.7) (14, 8.8)",
+      "c": "A is a smooth curve; B lies on a line except for one point far above it"
+     },
+     {
+      "a": "(4, 4.3) (5, 5.7) (6, 7.2) (7, 4.8) (8, 7.0) (9, 8.8) (10, 8.0) (11, 8.3) (12, 10.8) (13, 7.6) (14, 10.0)",
+      "b": "(8, 5.2) (8, 5.6) (8, 5.8) (8, 6.6) (8, 6.9) (8, 7.0) (8, 7.7) (8, 7.9) (8, 8.5) (8, 8.8) (19, 12.5)",
+      "c": "A is a rising straight cloud; in B all points but one have x = 8, and the last point makes the line alone"
+     }
+    ]
+   },
+   "materials": "paper with squares; a pencil; two colors",
+   "setup": "set A: {a}\nset B: {b}\nfor both, r is about 0.8 and the mean of x is 9",
+   "ask": "before you draw: write what you expect the two plots to look like | draw both, x from 0 to 20, y from 0 to 14 | describe each one: direction, form, strength, points far off | the best straight line is about y = 3 + 0.5x for both: draw it; for which set is it a good summary? | compare: {c} | cover one point of your choice in each plot: which single point changes the picture most? | finish the sentence: “r = 0.8 tells me … but not …”",
+   "watch": [
+    {
+     "see": "you described both with the same words",
+     "means": "you described the number r, not the plot",
+     "next": "cover the line and say what the points do"
+    },
+    {
+     "see": "a point seems to be missing",
+     "means": "two values may lie close together",
+     "next": "count the points: there are 11 in each set"
+    },
+    {
+     "see": "you ended with “r is useless”",
+     "means": "it is a good short summary for a straight cloud without far points",
+     "next": "say which plot must be seen before you trust it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "your-own-cloud",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "for ten books: number of pages and thickness in millimeters",
+      "m": "ten books and a ruler"
+     },
+     {
+      "p": "for ten words of a text: number of letters and number of times the word occurs on the page",
+      "m": "one printed page"
+     },
+     {
+      "p": "for ten songs of your choice: length in seconds and number of words in the title",
+      "m": "a list of songs with their lengths"
+     },
+     {
+      "p": "for ten spoons and forks of different kinds: length and greatest width in millimeters",
+      "m": "ten spoons and forks and a ruler"
+     }
+    ]
+   },
+   "materials": "paper with squares; a pencil; {m}",
+   "setup": "ten pairs: {p}",
+   "ask": "guess first: rising, falling or neither? strong or weak? | collect ten pairs; write them in a table | draw the plot; name each axis with its unit | give your guess for r: near 1, 0.5, 0, −0.5 or −1? | if there is a point far off, check it; do not throw it away without a reason | write two different explanations for what you see, one of them without “x makes y” | what would you have to change or keep fixed to tell the two apart?",
+   "watch": [
+    {
+     "see": "nearly all x values are alike",
+     "means": "then no trend can show",
+     "next": "add cases from the ends: very small and very large ones"
+    },
+    {
+     "see": "there is no trend, though you expected one",
+     "means": "that is a result too",
+     "next": "ask whether the ten cases were a poor choice"
+    },
+    {
+     "see": "your explanation says that x makes y",
+     "means": "it may be so, but the plot alone does not show it",
+     "next": "name something that could move both"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "formula of r": "correlation-coefficient",
+  "line of best fit": "linear-regression-basics",
+  "planning experiments": "later topic"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Anscombe%27s_quartet",
+  "https://en.wikipedia.org/wiki/Correlation_does_not_imply_causation"
+ ],
+ "lines": {
+  "rrr": "Sketch the points in your mind or on paper. What is the correlation coefficient r? Tap one. Then tap the check mark.",
+  "rrr.w1": "From point to point y rises by 2 for each step of 1 in x: all lie on one rising line. How steep it is does not count.",
+  "rrr.w2": "From point to point y rises by 1 for each step of 1 in x: all lie on one rising line. How steep it is does not count.",
+  "rrr.w3": "From point to point y rises by 0.5 for each step of 1 in x: all lie on one rising line. How steep it is does not count.",
+  "rrr.w4": "From point to point y rises by 3 for each step of 1 in x: all lie on one rising line. How steep it is does not count.",
+  "rrr.w5": "From point to point y rises by 100 for each step of 1 in x: all lie on one rising line. How steep it is does not count.",
+  "rrr.w6": "From point to point y rises by 0.25 for each step of 1 in x: all lie on one rising line. How steep it is does not count.",
+  "rrr.w7": "From point to point y rises by 0.5 for each step of 1 in x: all lie on one rising line. How steep it is does not count.",
+  "rrr.w8": "From point to point y rises by 0.1 for each step of 1 in x: all lie on one rising line. How steep it is does not count.",
+  "rrr.w9": "From point to point y falls by 2 for each step of 1 in x: all lie on one falling line.",
+  "rrr.w10": "From point to point y falls by 1 for each step of 1 in x: all lie on one falling line.",
+  "rrr.w11": "From point to point y falls by 0.5 for each step of 1 in x: all lie on one falling line.",
+  "rrr.w12": "From point to point y falls by 4 for each step of 1 in x: all lie on one falling line.",
+  "rrr.w13": "From point to point y falls by 100 for each step of 1 in x: all lie on one falling line.",
+  "rrr.w14": "From point to point y falls by 0.25 for each step of 1 in x: all lie on one falling line.",
+  "rrr.w15": "From point to point y falls by 0.25 for each step of 1 in x: all lie on one falling line.",
+  "rrr.w16": "From point to point y falls by 1 for each step of 1 in x: all lie on one falling line.",
+  "rrr.w17": "The left half and the right half cancel out: the best straight line is level, although the points may form a pattern.",
+  "rrr.w18": "The left half and the right half cancel out: the best straight line is level, although the points may form a pattern.",
+  "rrr.w19": "The left half and the right half cancel out: the best straight line is level, although the points may form a pattern.",
+  "rrr.w20": "The left half and the right half cancel out: the best straight line is level, although the points may form a pattern.",
+  "rrr.w21": "The left half and the right half cancel out: the best straight line is level, although the points may form a pattern.",
+  "rrr.w22": "The left half and the right half cancel out: the best straight line is level, although the points may form a pattern.",
+  "rrr.w23": "The left half and the right half cancel out: the best straight line is level, although the points may form a pattern.",
+  "rrr.w24": "The left half and the right half cancel out: the best straight line is level, although the points may form a pattern.",
+  "rrr.w25": "The points rise on the whole, but no single straight line holds them all. r is about 0.98.",
+  "rrr.w26": "The points rise on the whole, but no single straight line holds them all. r is about 0.96.",
+  "rrr.w27": "The points rise on the whole, but no single straight line holds them all. r is about 0.98.",
+  "rrr.w28": "The points fall on the whole, but no single straight line holds them all. r is about −0.93.",
+  "rrr.w29": "The points rise on the whole, but no single straight line holds them all. r is about 0.8.",
+  "rrr.w30": "The points fall on the whole, but no single straight line holds them all. r is about −0.95.",
+  "rrr.w31": "The points rise on the whole, but no single straight line holds them all. r is about 0.74.",
+  "rrr.w32": "The points fall on the whole, but no single straight line holds them all. r is about −0.98.",
+  "sct.i1": "What does it say? Tap one. Then tap the check mark.",
+  "sct.i1.why": "Strength goes by the distance from 0, direction by the sign.",
+  "sct.i2": "Which one follows a straight line more closely? Tap one. Then tap the check mark.",
+  "sct.i2.why": "0.7 is farther from 0 than 0.4.",
+  "sct.i3": "Which reading is right? Tap one. Then tap the check mark.",
+  "sct.i3.why": "r is neither a percent nor a slope.",
+  "sct.i4": "What happens to r between height and shoe size? Tap one. Then tap the check mark.",
+  "sct.i4.why": "r has no unit. Stretching an axis does not change how closely the points follow a line.",
+  "sct.i5": "What happens to r? Tap one. Then tap the check mark.",
+  "sct.i5.why": "x and y play the same part in r. The slope of a line would change.",
+  "sct.i6": "What is right? Tap one. Then tap the check mark.",
+  "sct.i6.why": "The left half falls, the right half rises, and they cancel.",
+  "sct.i7": "What is right? Tap one. Then tap the check mark.",
+  "sct.i7.why": "r is about 0.98. A high r does not prove that a line is the right form.",
+  "sct.i8": "What is r? Tap one. Then tap the check mark.",
+  "sct.i8.why": "y does not vary at all, and the formula would divide by 0.",
+  "sct.i9": "What will r most likely be? Tap one. Then tap the check mark.",
+  "sct.i9.why": "One far point can make a line out of nothing. Work out r with and without it.",
+  "sct.i10": "What do you know about their plots? Tap one. Then tap the check mark.",
+  "sct.i10.why": "Anscombe built such sets in 1973: a cloud along a line, a curve, a line with one far point, and one far point alone.",
+  "sct.i11": "What explains it best? Tap one. Then tap the check mark.",
+  "sct.i11.why": "A common cause: in the heat people buy ice cream, and more of them swim.",
+  "sct.i12": "What is the likeliest reason? Tap one. Then tap the check mark.",
+  "sct.i12.why": "The size of the fire stands behind both numbers.",
+  "sct.i13": "Which mistake would be “cause turned around”? Tap one. Then tap the check mark.",
+  "sct.i13.why": "The link is real, but the cause runs from the wind to the mill.",
+  "sct.i14": "What may be concluded? Tap one. Then tap the check mark.",
+  "sct.i14.why": "Age, health or stress may stand behind both. An experiment or more evidence is needed for a cause.",
+  "sct.i15": "Why does this say more about a cause? Tap one. Then tap the check mark.",
+  "sct.i15.why": "Other differences are spread over both groups by the coin.",
+  "sct.i16": "What is the best answer? Tap one. Then tap the check mark.",
+  "sct.i16.why": "Studies over many years, the amount smoked, falling risk after stopping and the chemistry of the smoke all point the same way.",
+  "sct.i17": "What is the best comment? Tap one. Then tap the check mark.",
+  "sct.i17.why": "Who searches long enough finds high values. Test the pair on new data.",
+  "sct.i18": "What may be behind it? Tap one. Then tap the check mark.",
+  "sct.i18.why": "Those who are weak in both are missing from the plot. That alone can make a falling cloud.",
+  "sct.i19": "What does the line say about age 30? Tap one. Then tap the check mark.",
+  "sct.i19.why": "20 more years times 6 cm would be 120 cm. The points end at 10, and people stop growing.",
+  "sct.i20": "What happens if you look at 9-year-olds only? Tap one. Then tap the check mark.",
+  "sct.i20.why": "Age stands behind both. With the age held fixed, little of the link is left.",
+  "sct.i21": "Which direction do you expect? Tap one. Then tap the check mark.",
+  "sct.i21.why": "The warmer it is, the less you heat.",
+  "sct.i22": "What does it say about two people in one country? Tap one. Then tap the check mark.",
+  "sct.i22.why": "A link between averages of groups need not hold for the people in a group.",
+  "sct.i23": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "sct.i23.why": "Young and old people may both need long, and those between be quick. Draw the points.",
+  "sct.i24": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "sct.i24.why": "2 is the slope. r is 1 and can never be more.",
+  "sct.i25": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "sct.i25.why": "You need no cause for a prediction, as long as the cases are of the same kind.",
+  "sct.i26": "What should you check first? Tap one. Then tap the check mark.",
+  "sct.i26.why": "Two groups with different averages give a high r, even if there is no trend inside either group."
+ }
+}

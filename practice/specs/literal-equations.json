@@ -1,0 +1,556 @@
+{
+ "topic": "literal-equations",
+ "learner": "self",
+ "understand": {
+  "letters": "the other letters stand for numbers, so they are treated like numbers",
+  "answer": "the answer is an expression, not one number",
+  "whole": "whatever you do, do it to the whole side: (P − 2w) / 2",
+  "zero": "dividing by a letter is allowed only if it is not 0",
+  "twice": "if the letter stands in two terms, gather them and take the letter out as a factor",
+  "use": "one rearranged formula answers many questions"
+ },
+ "can": {
+  "undo": {
+   "claim": "produce",
+   "does": "solves a formula for a letter, adding undone first"
+  },
+  "group": {
+   "claim": "produce",
+   "does": "solves a formula with parentheses or a fraction bar"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "rearranges formulas from daily life and science, watches for division by zero, finds slips"
+  },
+  "reuse": {
+   "claim": "explain",
+   "does": "rearranges a formula, tests it with numbers and says why it is worth doing once"
+  }
+ },
+ "errors": {
+  "solves-for-another-letter": {
+   "looks": "gives a different letter from the one asked for",
+   "suggests": "the letter asked for must stand alone",
+   "next": "underline the letter in the question"
+  },
+  "leaves-the-letter-on-both-sides": {
+   "looks": "leaves the letter on both sides",
+   "suggests": "then the formula still does not tell its value",
+   "next": "gather all terms with that letter first"
+  },
+  "wants-a-number": {
+   "looks": "thinks a formula must end in a number",
+   "suggests": "the answer says how one letter hangs on the others",
+   "next": "put numbers in for the others and see one come out"
+  },
+  "forgets-the-zero": {
+   "looks": "divides by a letter without a look at zero",
+   "suggests": "nothing can be divided by 0",
+   "next": "ask what happens if that letter is 0"
+  },
+  "loses-a-factor": {
+   "looks": "drops the 2 in front of a letter",
+   "suggests": "2l means that l is counted twice",
+   "next": "put numbers in and test"
+  },
+  "divides-instead": {
+   "looks": "divides where something was added",
+   "suggests": "adding is undone by subtracting",
+   "next": "ask how the letter is tied to the rest: plus or times?"
+  },
+  "stops-at-minus-y": {
+   "looks": "forgets the minus in front of the letter",
+   "suggests": "you found the opposite of the letter",
+   "next": "change every sign on both sides"
+  },
+  "multiplies-instead-of-adding-the-factors": {
+   "looks": "multiplies the two factors",
+   "suggests": "ax + bx is (a + b) times x",
+   "next": "try it with 2x + 3x"
+  },
+  "claims-too-much": {
+   "looks": "says always, or never, where it is only sometimes",
+   "suggests": "some examples fit, others do not",
+   "next": "look for one case that breaks it"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "undo-two-steps",
+   "can": "undo",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "literal",
+   "items": 8,
+   "params": {
+    "forms": [
+     "two"
+    ]
+   }
+  },
+  {
+   "id": "parentheses-or-a-bar",
+   "can": "group",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "literal",
+   "items": 8,
+   "params": {
+    "forms": [
+     "paren",
+     "over"
+    ]
+   }
+  },
+  {
+   "id": "turn-the-formula",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "formu",
+    "items": [
+     {
+      "id": "i1",
+      "show": "d = r · t",
+      "a": "t = d / r",
+      "no": {
+       "t = d · r": "multiplies-instead-of-dividing",
+       "t = r / d": "divides-the-wrong-way-around"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A = (1/2) · b · h",
+      "a": "h = 2A / b",
+      "no": {
+       "h = A / (2b)": "does-the-same-instead-of-the-opposite",
+       "h = 2A − b": "subtracts-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "P = 2l + 2w",
+      "a": "w = (P − 2l) / 2",
+      "no": {
+       "w = P − l": "divides-one-part-only",
+       "w = (P − l) / 2": "loses-a-factor"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "y = mx + b",
+      "a": "b = y − mx",
+      "no": {
+       "b = y / (mx)": "divides-instead",
+       "b = mx − y": "turns-the-subtraction-around"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "y = mx + b, m is not 0",
+      "a": "x = (y − b) / m",
+      "no": {
+       "x = y / m − b": "divides-one-part-only",
+       "x = (y + b) / m": "does-the-same-instead-of-the-opposite"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "4x + y = 9",
+      "a": "y = 9 − 4x",
+      "no": {
+       "y = 4x − 9": "turns-the-subtraction-around",
+       "y = 9 + 4x": "moves-a-term-without-changing-its-sign"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "2x − y = 5",
+      "a": "y = 2x − 5",
+      "no": {
+       "y = 5 − 2x": "stops-at-minus-y",
+       "y = 2x + 5": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "d = r · t, with t = d / r",
+      "a": "3 hours",
+      "no": {
+       "30 hours": "subtracts-instead-of-dividing",
+       "675 hours": "multiplies-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "C = (5/9)(F − 32)",
+      "a": "multiplying by 9/5",
+      "no": {
+       "adding 32 to both sides": "undoes-in-the-wrong-order",
+       "multiplying by 5/9": "does-the-same-instead-of-the-opposite"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "F = (9/5)C + 32",
+      "a": "68",
+      "no": {
+       "36": "stops-one-step-early",
+       "93.6": "works-in-the-wrong-order"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "V = l · w · h",
+      "a": "h = V / (l · w)",
+      "no": {
+       "h = V · l / w": "divides-one-part-only",
+       "h = V − l − w": "subtracts-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Ravi: I cannot solve d = r · t for t. There are no numbers.",
+      "a": "The answer may have letters.",
+      "no": {
+       "Choose two numbers first, then solve it.": "wants-a-number",
+       "You need a second equation for that.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "ax = b",
+      "a": "when a is not 0",
+      "no": {
+       "when b is not 0": "forgets-the-zero",
+       "always": "claims-too-much"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "ax + 4 = 3x + b",
+      "a": "gather the x-terms",
+      "no": {
+       "divide both sides by a": "leaves-the-letter-on-both-sides",
+       "divide both sides by x": "leaves-the-letter-on-both-sides"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "ax − 3x = b − 4, a is not 3",
+      "a": "x = (b − 4) / (a − 3)",
+      "no": {
+       "x = (b − 4) / a + 3": "divides-one-part-only",
+       "x = (b − 4 + 3x) / a": "leaves-the-letter-on-both-sides"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "ax + bx = c, a + b is not 0",
+      "a": "x = c / (a + b)",
+      "no": {
+       "x = c / a + b": "divides-one-part-only",
+       "x = c / (ab)": "multiplies-instead-of-adding-the-factors"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A = s², s is a length",
+      "a": "s = √A",
+      "no": {
+       "s = A / 2": "halves-instead-of-taking-the-root",
+       "s = A²": "does-the-same-instead-of-the-opposite"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "C = 2 · π · r",
+      "a": "r = C / (2π)",
+      "no": {
+       "r = C / 2 · π": "divides-one-part-only",
+       "r = C − 2π": "subtracts-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "T = 8 + 3k is the price of a boat ride for k people.",
+      "a": "the number of people",
+      "no": {
+       "how much one person pays": "solves-for-another-letter",
+       "what the ride costs in all": "solves-for-another-letter"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "w = (P − 2l) / 2",
+      "a": "w = P / 2 − l",
+      "no": {
+       "w = P / 2 − 2l": "divides-one-part-only",
+       "w = P − l": "divides-one-part-only"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1: P = 2l + 2w\nLine 2: P − 2l = 2w\nLine 3: P / 2 − 2l = w",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: y = 3(x − k)\nLine 2: y / 3 = x − k\nLine 3: y / 3 + k = x",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: s = (a + b) / 2\nLine 2: s − 2 = a + b\nLine 3: s − 2 − b = a",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "x + 2y = 10",
+      "a": "y = −(1/2)x + 5",
+      "no": {
+       "y = −2x + 10": "divides-the-wrong-way-around",
+       "y = −x + 5": "divides-one-part-only"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "m = (a + b + c) / 3 is the mean of three scores.",
+      "a": "10",
+      "no": {
+       "8": "may-be-guessing",
+       "24": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "x · y = 12",
+      "a": "0",
+      "no": {
+       "12": "may-be-guessing",
+       "−12": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "v = 3 + 2t",
+      "a": "3",
+      "no": {
+       "2": "swaps-the-two-numbers",
+       "0": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Mia solves S = n + n + 2 for n.",
+      "a": "n = (S − 2) / 2",
+      "no": {
+       "n = S − 2 − n": "leaves-the-letter-on-both-sides",
+       "n = S / 2 − 2": "divides-one-part-only"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "D = m / V, V is not 0",
+      "a": "V = m / D",
+      "no": {
+       "V = D / m": "divides-the-wrong-way-around",
+       "V = m · D": "multiplies-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "5 − k = p",
+      "a": "k = 5 − p",
+      "no": {
+       "k = p − 5": "stops-at-minus-y",
+       "k = 5 + p": "takes-the-wrong-sign"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-formula-many-questions",
+   "can": "reuse",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "24",
+      "l": "7",
+      "w": "5",
+      "m": "8, 10 and 3",
+      "v": "4, 2 and 9",
+      "z": "12"
+     },
+     {
+      "p": "30",
+      "l": "9",
+      "w": "6",
+      "m": "5, 11 and 14",
+      "v": "10, 4 and 1",
+      "z": "15"
+     },
+     {
+      "p": "18",
+      "l": "4",
+      "w": "5",
+      "m": "6, 8 and 2",
+      "v": "3, 1 and 7",
+      "z": "9"
+     },
+     {
+      "p": "26",
+      "l": "10",
+      "w": "3",
+      "m": "6, 9 and 12",
+      "v": "7, 4 and 1",
+      "z": "13"
+     }
+    ]
+   },
+   "materials": "squared paper, a pencil, a ruler",
+   "setup": "a rectangle has the perimeter P = 2l + 2w; today P is {p} squares",
+   "ask": "draw a rectangle with that perimeter and l = {l}; how wide is it? find it by trying ({w}) | now turn the formula: solve P = 2l + 2w for w, one step a line | put P = {p} and l = {l} into your new formula; does it give {w}? | use it three more times, for l = {m}: you should get {v}; draw one of them | which l makes w zero? ({z}) what would the drawing look like? | write two sentences: why is one turned formula better than solving four times? | extra: solve A = l · w for w, and say which l is not allowed",
+   "watch": [
+    {
+     "see": "the formula reads w = P − l",
+     "means": "only one part was divided by 2",
+     "next": "put your numbers in and compare with the drawing"
+    },
+    {
+     "see": "the formula gives {w} and the drawing does not",
+     "means": "one side may have been counted only once",
+     "next": "go around the drawing with a finger and count"
+    },
+    {
+     "see": "you got w = P / 2 − l",
+     "means": "that is right too: every part was halved",
+     "next": "show that it equals (P − 2l) / 2"
+    },
+    {
+     "see": "there is no answer to the last question",
+     "means": "you would divide by l, and nothing can be divided by 0",
+     "next": "say what a rectangle with l = 0 looks like"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "fresh formulas with the letter in two terms": "no generator form; the statement game has three",
+  "formulas with squares and roots": "one item only; the quadratic formula has its own page"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/2-6-solve-a-formula-for-a-specific-variable"
+ ],
+ "lines": {
+  "formu.i1": "Solve for t. Tap one. Then tap the check mark.",
+  "formu.i1.why": "t is multiplied by r, so divide both sides by r.",
+  "formu.i2": "Solve for h. Tap one. Then tap the check mark.",
+  "formu.i2.why": "Double both sides: 2A = b · h. Then divide by b.",
+  "formu.i3": "Solve for w. Tap one. Then tap the check mark.",
+  "formu.i3.why": "Take 2l away, then divide the whole side by 2.",
+  "formu.i4": "Solve for b. Tap one. Then tap the check mark.",
+  "formu.i4.why": "Take mx from both sides.",
+  "formu.i5": "Solve for x. Tap one. Then tap the check mark.",
+  "formu.i5.why": "Take b away first. Then divide the whole side by m.",
+  "formu.i6": "Solve for y. Tap one. Then tap the check mark.",
+  "formu.i6.why": "Take 4x from both sides.",
+  "formu.i7": "Solve for y. Tap one. Then tap the check mark.",
+  "formu.i7.why": "−y = 5 − 2x. Change every sign to get y.",
+  "formu.i8": "You ride 45 miles at 15 miles an hour. How long does it take? Tap one. Then tap the check mark.",
+  "formu.i8.why": "Put the numbers into t = d / r: 45 / 15.",
+  "formu.i9": "You want F alone. What is the first step? Tap one. Then tap the check mark.",
+  "formu.i9.why": "The parentheses are multiplied by 5/9. Undo that first, then add 32.",
+  "formu.i10": "It is 20 °C outside. What is F? Tap one. Then tap the check mark.",
+  "formu.i10.why": "9/5 of 20 is 36, and 36 + 32 = 68.",
+  "formu.i11": "Solve for h. Tap one. Then tap the check mark.",
+  "formu.i11.why": "h is multiplied by l and by w. Divide by both.",
+  "formu.i12": "What is the best answer to Ravi? Tap one. Then tap the check mark.",
+  "formu.i12.why": "t = d / r is true for every trip. You can put numbers in later.",
+  "formu.i13": "When may you write x = b / a? Tap one. Then tap the check mark.",
+  "formu.i13.why": "Dividing by 0 has no meaning. b may well be 0: then x is 0.",
+  "formu.i14": "What is a good first step to solve for x? Tap one. Then tap the check mark.",
+  "formu.i14.why": "x stands in two terms. Gather them: ax − 3x = b − 4.",
+  "formu.i15": "How do you get x alone? Tap one. Then tap the check mark.",
+  "formu.i15.why": "Take x out: x(a − 3) = b − 4. Then divide by a − 3.",
+  "formu.i16": "Solve for x. Tap one. Then tap the check mark.",
+  "formu.i16.why": "x(a + b) = c. Divide by the whole a + b.",
+  "formu.i17": "Solve for s. Tap one. Then tap the check mark.",
+  "formu.i17.why": "The root undoes the square. A length is not negative, so one root is enough.",
+  "formu.i18": "Solve for r. Tap one. Then tap the check mark.",
+  "formu.i18.why": "r is multiplied by the whole 2π.",
+  "formu.i19": "What does k = (T − 8) / 3 tell you? Tap one. Then tap the check mark.",
+  "formu.i19.why": "You put a price in, and the number of people comes out.",
+  "formu.i20": "Which formula is the same? Tap one. Then tap the check mark.",
+  "formu.i20.why": "Both parts are divided by 2: P / 2 and 2l / 2 = l.",
+  "formu.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "formu.i21.why": "The 2l must be halved too: P / 2 − l = w.",
+  "formu.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "formu.i22.why": "First divide by 3, then add k.",
+  "formu.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "formu.i23.why": "Dividing by 2 is undone by multiplying: 2s = a + b.",
+  "formu.i24": "You want y = mx + b. What is it? Tap one. Then tap the check mark.",
+  "formu.i24.why": "2y = −x + 10. Now halve every term.",
+  "formu.i25": "You have 6 and 8 and want the mean 8. Which score c do you need? Tap one. Then tap the check mark.",
+  "formu.i25.why": "c = 3m − a − b = 24 − 6 − 8.",
+  "formu.i26": "Which value of x has no y at all? Tap one. Then tap the check mark.",
+  "formu.i26.why": "y = 12 / x, and x = 0 is not allowed. Indeed 0 · y is never 12.",
+  "formu.i27": "What is v at t = 0? Tap one. Then tap the check mark.",
+  "formu.i27.why": "The part 2t is 0 then, and only the 3 is left.",
+  "formu.i28": "What does she get? Tap one. Then tap the check mark.",
+  "formu.i28.why": "n + n is 2n. So S − 2 = 2n.",
+  "formu.i29": "Solve for V. Tap one. Then tap the check mark.",
+  "formu.i29.why": "Times V first: D · V = m. Then divide by D.",
+  "formu.i30": "Solve for k. Tap one. Then tap the check mark.",
+  "formu.i30.why": "Add k and take p away: 5 − p = k. Try 5 − 2 = 3 and 5 − 3 = 2."
+ }
+}

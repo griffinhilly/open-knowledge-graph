@@ -1,0 +1,169 @@
+{
+ "title": "Matrices and systems of equations",
+ "intro": "You are learning what a matrix is and how its rows can carry a system of equations.",
+ "errors": {
+  "adds-rows-and-columns": {
+   "means": "You added where you need to multiply. Each row holds that many numbers.",
+   "next": "Draw the block and count."
+  },
+  "changes-a-part-of-the-row-only": {
+   "means": "You left part of the row as it was. A step goes through the whole row.",
+   "next": "Do the step number by number."
+  },
+  "copies-numbers-out-of-order": {
+   "means": "You wrote the numbers as they stand. Each column belongs to one letter.",
+   "next": "Bring all letters to the left, in the same order."
+  },
+  "doubts-a-true-statement": {
+   "means": "You said no to a statement that holds, maybe because it looked odd.",
+   "next": "Test the statement with small numbers."
+  },
+  "gives-an-answer-where-there-is-none": {
+   "means": "You gave a number although nothing fits.",
+   "next": "Put your number back into the question."
+  },
+  "goes-by-the-number-of-entries": {
+   "means": "You looked only at how many numbers there are. Size means rows and columns, in this order.",
+   "next": "Draw both blocks and compare."
+  },
+  "looks-at-one-part-only": {
+   "means": "You used one number and left another out.",
+   "next": "Name every part of the question first."
+  },
+  "miscounts-rows-or-columns": {
+   "means": "You miscounted the rows or the columns.",
+   "next": "Count the numbers in one row, then count the rows."
+  },
+  "misses-the-real-slip": {
+   "means": "You named a step that is right, or passed over the wrong one.",
+   "next": "Compare each line with the line above it."
+  },
+  "mixes-up-two-terms": {
+   "means": "You took one word or number for the one beside it.",
+   "next": "Say in your own words what each one means."
+  },
+  "reads-the-wrong-column": {
+   "means": "You took a number that means something else. The last column holds the right sides.",
+   "next": "Write the row as an equation again."
+  },
+  "says-none-too-soon": {
+   "means": "There is an answer, although it may look unusual.",
+   "next": "Put a few numbers in and look again."
+  },
+  "swaps-rows-and-columns": {
+   "means": "You named the column first. The row is always named first.",
+   "next": "Point across for a row, down for a column."
+  },
+  "takes-the-place-beside-it": {
+   "means": "You are one place off.",
+   "next": "Put a finger on the row, then count along it."
+  },
+  "trusts-a-rule-that-fails": {
+   "means": "You took a statement as true in every case. It holds only in some.",
+   "next": "Look for one case where it fails."
+  },
+  "writes-0-for-x-alone": {
+   "means": "A letter alone is not 0. The letter x is 1 times x.",
+   "next": "Ask how many x there are."
+  }
+ },
+ "tasks": {
+  "find-the-place": {
+   "title": "Find the place",
+   "about": "This checks that you can find one place after adding. To add two matrices, add the two numbers that stand in the same place. Type one number. The row is named first."
+  },
+  "solve-the-system-first": {
+   "title": "Solve the system first",
+   "about": "This checks that you can solve two equations. Type x and y with a comma between them."
+  },
+  "rows-for-equations": {
+   "title": "Rows for equations",
+   "about": "This checks size, places, rows of equations and which steps keep a solution."
+  },
+  "one-system-two-ways": {
+   "title": "One system, two ways",
+   "materials": "A sheet of paper folded down the middle, and a pencil.",
+   "setup": "On the left side, write the equations {a} and {b}. On the right side, write only their numbers.",
+   "say": "Write the numbers of both equations as two rows, with a line before the last column. Check: {m}.\nOn the left, take {k} times the first equation away from the second. On the right, do the same with the rows. Check the new second row: {r}.\nFind y, then x. Put both numbers into the two equations you started with. Check: {s}.\nSwap the two rows at the start and solve again. What changes, and what stays?\nSay aloud what a row, a column and the last column stand for.",
+   "watch": [
+    {
+     "see": "If the right side has a number where a letter is missing on the left:",
+     "means": "A missing letter means 0 of it.",
+     "next": "Write 0 in its column."
+    },
+    {
+     "see": "If the last column did not change in the step:",
+     "means": "The right sides belong to the equations too.",
+     "next": "Do the same step on every number of the row."
+    },
+    {
+     "see": "When both sides end in the same x and y:",
+     "means": "A row step is an equation step without letters.",
+     "next": "Say which step you would not be allowed to do."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "mat.i1": "What size is it, rows × columns? Tap one. Then tap the check mark.",
+  "mat.i1.why": "Two rows across, three columns down.",
+  "mat.i2": "What size is it, rows × columns? Tap one. Then tap the check mark.",
+  "mat.i2.why": "Four rows with one number each.",
+  "mat.i3": "What size is it, rows × columns? Tap one. Then tap the check mark.",
+  "mat.i3.why": "One row, four columns.",
+  "mat.i4": "Which number stands in row 2, column 3? Tap one. Then tap the check mark.",
+  "mat.i4.why": "Second row down, then the third number.",
+  "mat.i5": "Where does the 7 stand? Tap one. Then tap the check mark.",
+  "mat.i5.why": "Top row, third column.",
+  "mat.i6": "How many numbers are in it? Tap one. Then tap the check mark.",
+  "mat.i6.why": "5 rows with 3 numbers each.",
+  "mat.i7": "Which size is not possible? Tap one. Then tap the check mark.",
+  "mat.i7.why": "Rows times columns must be 12. 5 × 3 makes 15.",
+  "mat.i8": "Which matrix goes with it? Tap one. Then tap the check mark.",
+  "mat.i8.why": "Each equation is one row. −y means −1 times y.",
+  "mat.i9": "Which matrix goes with it? Tap one. Then tap the check mark.",
+  "mat.i9.why": "x alone means 1 times x. The missing y in the second equation gets a 0.",
+  "mat.i10": "What must you do before you write the matrix? Tap one. Then tap the check mark.",
+  "mat.i10.why": "In each column the same letter must stand: x, then y, then the plain number.",
+  "mat.i11": "What is the solution (x, y)? Tap one. Then tap the check mark.",
+  "mat.i11.why": "The rows say x = 4 and y = −3.",
+  "mat.i12": "What is x? Tap one. Then tap the check mark.",
+  "mat.i12.why": "y is 3, so x + 6 = 8.",
+  "mat.i13": "What is the solution (x, y)? Tap one. Then tap the check mark.",
+  "mat.i13.why": "2x = 10 and 3y = 6.",
+  "mat.i14": "Which system is it, with the letters x and y? Tap one. Then tap the check mark.",
+  "mat.i14.why": "The last column holds the right sides, 2 and 0.",
+  "mat.i15": "Does this step keep the solution? Tap one. Then tap the check mark.",
+  "mat.i15.why": "Two equations stay true in any order. Swapping columns would change the letters.",
+  "mat.i16": "Does this step keep the solution? Tap one. Then tap the check mark.",
+  "mat.i16.why": "If 2x = 6, then 10x = 30 has the same solution.",
+  "mat.i17": "Does this step keep the solution? Tap one. Then tap the check mark.",
+  "mat.i17.why": "The row 0 = 0 says nothing about x and y any more.",
+  "mat.i18": "Does this step keep the solution? Tap one. Then tap the check mark.",
+  "mat.i18.why": "If both equations are true, so is their sum. Row 1 stays as it is.",
+  "mat.i19": "Does this step keep the solution? Tap one. Then tap the check mark.",
+  "mat.i19.why": "x + y = 2 would become 4x + 4y = 5, that is, x + y = 1.25.",
+  "mat.i20": "Does this step keep the solution? Tap one. Then tap the check mark.",
+  "mat.i20.why": "x + y = 3 would become x + y = 6.",
+  "mat.i21": "What is the new row 2? Tap one. Then tap the check mark.",
+  "mat.i21.why": "2 − 2, 1 − 6, 5 − 20. The step goes through the whole row.",
+  "mat.i22": "What is the solution (x, y)? Tap one. Then tap the check mark.",
+  "mat.i22.why": "−5y = −15 gives y = 3. Then x + 9 = 10.",
+  "mat.i23": "What does the second row tell you? Tap one. Then tap the check mark.",
+  "mat.i23.why": "0x + 0y is 0 and can never be 6.",
+  "mat.i24": "What do you know about x and y? Tap one. Then tap the check mark.",
+  "mat.i24.why": "The second row is true for all numbers. One equation is left. (1, 3) and (4, 0) both fit.",
+  "mat.i25": "Is Mo right? Tap one. Then tap the check mark.",
+  "mat.i25.why": "Rows come first: 2 rows of 3, or 3 rows of 2.",
+  "mat.i26": "Where do you find the pears of Tuesday? Tap one. Then tap the check mark.",
+  "mat.i26.why": "Tuesday is the second row and pears are the second column.",
+  "mat.i27": "What does the sum of one row tell you? Tap one. Then tap the check mark.",
+  "mat.i27.why": "A row stays with one class and goes through the days.",
+  "mat.i28": "What went wrong? Tap one. Then tap the check mark.",
+  "mat.i28.why": "The last column takes part in the step: x = 3, y = 1.",
+  "mat.i29": "What size is its matrix with the right sides? Tap one. Then tap the check mark.",
+  "mat.i29.why": "Three rows. Three columns for the letters and one for the right sides.",
+  "mat.i30": "Choose the reason. Tap one. Then tap the check mark.",
+  "mat.i30.why": "That is why each letter keeps its own column in every row."
+ }
+}

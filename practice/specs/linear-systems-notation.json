@@ -1,0 +1,795 @@
+{
+ "topic": "linear-systems-notation",
+ "learner": "self",
+ "understand": {
+  "form": "m equations in n unknowns: Ax = b, A is m × n, x has n entries, b has m entries",
+  "columns": "Ax is a combination of the columns of A with the unknowns as weights; Ax = b can be solved exactly when b is such a combination",
+  "number": "over the real numbers there are none, exactly one or infinitely many solutions",
+  "aug": "[A | b] holds the whole system; a row 0 … 0 | c with c ≠ 0 means: no solution; a row of zeros says nothing",
+  "free": "solutions exist: one if no unknown is free, infinitely many if at least one is free",
+  "limit": "the number of equations and unknowns alone does not decide, except: fewer equations than unknowns never gives exactly one"
+ },
+ "can": {
+  "count": {
+   "claim": "recognize",
+   "does": "reads the number of solutions from a simplified augmented matrix"
+  },
+  "translate": {
+   "claim": "transfer",
+   "does": "moves between equations, Ax = b, columns and [A | b], and finds slips"
+  },
+  "three": {
+   "claim": "produce",
+   "does": "writes one system in three ways and changes b until it has no solution"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains why there are never exactly two solutions"
+  }
+ },
+ "errors": {
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "takes-a-zero-row-for-a-contradiction": {
+   "looks": "says “no solution” because of a row of zeros only",
+   "suggests": "0 = 0 is always true",
+   "next": "write the row as an equation"
+  },
+  "overlooks-the-contradiction": {
+   "looks": "misses a row with zeros before the bar and 4 behind it",
+   "suggests": "a row such as 0 = 4 can never be true",
+   "next": "read every row as an equation, from the bottom up"
+  },
+  "overlooks-a-free-unknown": {
+   "looks": "says “exactly one” although an unknown is free",
+   "suggests": "a column without a leading entry is free",
+   "next": "count the leading entries, then the unknowns"
+  },
+  "sees-a-free-unknown-that-is-not-there": {
+   "looks": "says “infinitely many” although every unknown is fixed",
+   "suggests": "a zero row does not make an unknown free",
+   "next": "give the value of each unknown"
+  },
+  "goes-by-the-shape": {
+   "looks": "decides by the number of equations and unknowns alone",
+   "suggests": "equations may repeat or contradict one another",
+   "next": "look at the equations themselves"
+  },
+  "swaps-rows-and-columns": {
+   "looks": "takes rows for unknowns or mixes the sizes of x and b",
+   "suggests": "a row is an equation, a column belongs to an unknown",
+   "next": "write the unknowns above the columns"
+  },
+  "loses-a-coefficient": {
+   "looks": "leaves out a 0, a 1 or a sign in the matrix",
+   "suggests": "a missing unknown has the number 0",
+   "next": "write every unknown in every equation first"
+  },
+  "believes-in-exactly-two": {
+   "looks": "counts two solutions and stops",
+   "suggests": "the middle between two solutions is a solution too",
+   "next": "test the middle"
+  }
+ },
+ "tasks": [
+  {
+   "id": "none-one-or-many",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "nom",
+    "groups": {
+     "z": "none",
+     "o": "exactly one",
+     "i": "infinitely many"
+    },
+    "items": [
+     {
+      "t": "[ 1  0 | 3 ]\n[ 0  1 | 5 ]",
+      "g": "o",
+      "w": "w1",
+      "e": {
+       "z": "takes-a-zero-row-for-a-contradiction",
+       "i": "sees-a-free-unknown-that-is-not-there"
+      }
+     },
+     {
+      "t": "[  1   0   0 |  2 ]\n[  0   1   0 | −1 ]\n[  0   0   1 |  4 ]",
+      "g": "o",
+      "w": "w2",
+      "e": {
+       "z": "takes-a-zero-row-for-a-contradiction",
+       "i": "sees-a-free-unknown-that-is-not-there"
+      }
+     },
+     {
+      "t": "[ 1  0 | 7 ]\n[ 0  1 | 0 ]\n[ 0  0 | 0 ]",
+      "g": "o",
+      "w": "w3",
+      "e": {
+       "z": "takes-a-zero-row-for-a-contradiction",
+       "i": "sees-a-free-unknown-that-is-not-there"
+      }
+     },
+     {
+      "t": "[ 1  2 | 3 ]\n[ 0  1 | 1 ]",
+      "g": "o",
+      "w": "w4",
+      "e": {
+       "z": "takes-a-zero-row-for-a-contradiction",
+       "i": "sees-a-free-unknown-that-is-not-there"
+      }
+     },
+     {
+      "t": "[ 1  0 | 0 ]\n[ 0  1 | 0 ]",
+      "g": "o",
+      "w": "w5",
+      "e": {
+       "z": "takes-a-zero-row-for-a-contradiction",
+       "i": "sees-a-free-unknown-that-is-not-there"
+      }
+     },
+     {
+      "t": "[  2   0 |  6 ]\n[  0   5 | 10 ]",
+      "g": "o",
+      "w": "w6",
+      "e": {
+       "z": "takes-a-zero-row-for-a-contradiction",
+       "i": "sees-a-free-unknown-that-is-not-there"
+      }
+     },
+     {
+      "t": "[ 1  1  0 | 4 ]\n[ 0  1  1 | 3 ]\n[ 0  0  1 | 1 ]",
+      "g": "o",
+      "w": "w7",
+      "e": {
+       "z": "takes-a-zero-row-for-a-contradiction",
+       "i": "sees-a-free-unknown-that-is-not-there"
+      }
+     },
+     {
+      "t": "[ 1  0  0 | 5 ]\n[ 0  1  0 | 6 ]\n[ 0  0  1 | 0 ]\n[ 0  0  0 | 0 ]",
+      "g": "o",
+      "w": "w8",
+      "e": {
+       "z": "takes-a-zero-row-for-a-contradiction",
+       "i": "sees-a-free-unknown-that-is-not-there"
+      }
+     },
+     {
+      "t": "[ 3  1 | 4 ]\n[ 0  2 | 0 ]",
+      "g": "o",
+      "w": "w9",
+      "e": {
+       "z": "takes-a-zero-row-for-a-contradiction",
+       "i": "sees-a-free-unknown-that-is-not-there"
+      }
+     },
+     {
+      "t": "[  1   0 |  2 ]\n[  0   1 | −3 ]\n[  0   0 |  0 ]\n[  0   0 |  0 ]",
+      "g": "o",
+      "w": "w10",
+      "e": {
+       "z": "takes-a-zero-row-for-a-contradiction",
+       "i": "sees-a-free-unknown-that-is-not-there"
+      }
+     },
+     {
+      "t": "[ 1  0 | 3 ]\n[ 0  0 | 5 ]",
+      "g": "z",
+      "w": "w11",
+      "e": {
+       "o": "overlooks-the-contradiction",
+       "i": "overlooks-the-contradiction"
+      }
+     },
+     {
+      "t": "[ 1  2  0 | 1 ]\n[ 0  0  1 | 4 ]\n[ 0  0  0 | 2 ]",
+      "g": "z",
+      "w": "w12",
+      "e": {
+       "o": "overlooks-the-contradiction",
+       "i": "overlooks-the-contradiction"
+      }
+     },
+     {
+      "t": "[ 1  0  0 | 2 ]\n[ 0  1  0 | 3 ]\n[ 0  0  0 | 1 ]",
+      "g": "z",
+      "w": "w13",
+      "e": {
+       "o": "overlooks-the-contradiction",
+       "i": "overlooks-the-contradiction"
+      }
+     },
+     {
+      "t": "[  1   4 |  2 ]\n[  0   0 | −1 ]",
+      "g": "z",
+      "w": "w14",
+      "e": {
+       "o": "overlooks-the-contradiction",
+       "i": "overlooks-the-contradiction"
+      }
+     },
+     {
+      "t": "[ 0  0 | 7 ]\n[ 1  1 | 0 ]",
+      "g": "z",
+      "w": "w15",
+      "e": {
+       "o": "overlooks-the-contradiction",
+       "i": "overlooks-the-contradiction"
+      }
+     },
+     {
+      "t": "[ 1  0 | 6 ]\n[ 0  1 | 2 ]\n[ 0  0 | 3 ]",
+      "g": "z",
+      "w": "w16",
+      "e": {
+       "o": "overlooks-the-contradiction",
+       "i": "overlooks-the-contradiction"
+      }
+     },
+     {
+      "t": "[ 1  1  1 | 0 ]\n[ 0  0  0 | 1 ]",
+      "g": "z",
+      "w": "w17",
+      "e": {
+       "o": "overlooks-the-contradiction",
+       "i": "overlooks-the-contradiction"
+      }
+     },
+     {
+      "t": "[ 1  0  0 | 0 ]\n[ 0  1  0 | 0 ]\n[ 0  0  1 | 0 ]\n[ 0  0  0 | 8 ]",
+      "g": "z",
+      "w": "w18",
+      "e": {
+       "o": "overlooks-the-contradiction",
+       "i": "overlooks-the-contradiction"
+      }
+     },
+     {
+      "t": "[ 2  6 | 1 ]\n[ 0  0 | 4 ]",
+      "g": "z",
+      "w": "w19",
+      "e": {
+       "o": "overlooks-the-contradiction",
+       "i": "overlooks-the-contradiction"
+      }
+     },
+     {
+      "t": "[  1  −1   0 |  3 ]\n[  0   0   0 |  5 ]\n[  0   0   0 |  0 ]",
+      "g": "z",
+      "w": "w20",
+      "e": {
+       "o": "overlooks-the-contradiction",
+       "i": "overlooks-the-contradiction"
+      }
+     },
+     {
+      "t": "[  1   0   2 |  3 ]\n[  0   1  −1 |  5 ]",
+      "g": "i",
+      "w": "w21",
+      "e": {
+       "z": "takes-a-zero-row-for-a-contradiction",
+       "o": "overlooks-a-free-unknown"
+      }
+     },
+     {
+      "t": "[ 1  4 | 2 ]\n[ 0  0 | 0 ]",
+      "g": "i",
+      "w": "w22",
+      "e": {
+       "z": "takes-a-zero-row-for-a-contradiction",
+       "o": "overlooks-a-free-unknown"
+      }
+     },
+     {
+      "t": "[ 1  2  0 | 1 ]\n[ 0  0  1 | 4 ]",
+      "g": "i",
+      "w": "w23",
+      "e": {
+       "z": "takes-a-zero-row-for-a-contradiction",
+       "o": "overlooks-a-free-unknown"
+      }
+     },
+     {
+      "t": "[ 1  0  0 | 2 ]\n[ 0  1  3 | 1 ]\n[ 0  0  0 | 0 ]",
+      "g": "i",
+      "w": "w24",
+      "e": {
+       "z": "takes-a-zero-row-for-a-contradiction",
+       "o": "overlooks-a-free-unknown"
+      }
+     },
+     {
+      "t": "[ 1  1  1 | 6 ]",
+      "g": "i",
+      "w": "w25",
+      "e": {
+       "z": "takes-a-zero-row-for-a-contradiction",
+       "o": "overlooks-a-free-unknown"
+      }
+     },
+     {
+      "t": "[  1  −2 |  0 ]\n[  0   0 |  0 ]",
+      "g": "i",
+      "w": "w26",
+      "e": {
+       "z": "takes-a-zero-row-for-a-contradiction",
+       "o": "overlooks-a-free-unknown"
+      }
+     },
+     {
+      "t": "[ 0  1 | 3 ]\n[ 0  0 | 0 ]",
+      "g": "i",
+      "w": "w27",
+      "e": {
+       "z": "takes-a-zero-row-for-a-contradiction",
+       "o": "overlooks-a-free-unknown"
+      }
+     },
+     {
+      "t": "[ 1  0  5 | 0 ]\n[ 0  1  2 | 0 ]",
+      "g": "i",
+      "w": "w28",
+      "e": {
+       "z": "takes-a-zero-row-for-a-contradiction",
+       "o": "overlooks-a-free-unknown"
+      }
+     },
+     {
+      "t": "[ 1  3  0  0 | 2 ]\n[ 0  0  1  0 | 1 ]\n[ 0  0  0  1 | 7 ]",
+      "g": "i",
+      "w": "w29",
+      "e": {
+       "z": "takes-a-zero-row-for-a-contradiction",
+       "o": "overlooks-a-free-unknown"
+      }
+     },
+     {
+      "t": "[ 1  0  1 | 4 ]\n[ 0  1  1 | 2 ]\n[ 0  0  0 | 0 ]",
+      "g": "i",
+      "w": "w30",
+      "e": {
+       "z": "takes-a-zero-row-for-a-contradiction",
+       "o": "overlooks-a-free-unknown"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "four-ways-to-say-it",
+   "can": "translate",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "lsn",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A system has 5 equations in 3 unknowns, written Ax = b.",
+      "a": "5 × 3",
+      "no": {
+       "3 × 5": "swaps-rows-and-columns",
+       "5 × 4": "loses-a-coefficient"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A is 4 × 6.",
+      "a": "x has 6, b has 4",
+      "no": {
+       "x has 4, b has 6": "swaps-rows-and-columns",
+       "both have 4": "swaps-rows-and-columns"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "3x − z = 7\ny + 2z = 0",
+      "a": "[ 3  0  −1 | 7 ]\n[ 0  1  2 | 0 ]",
+      "no": {
+       "[ 3  −1 | 7 ]\n[ 1  2 | 0 ]": "loses-a-coefficient",
+       "[ 3  0  −1 | 7 ]\n[ 1  2  0 | 0 ]": "swaps-rows-and-columns"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "[ 1  −2 | 5 ]\n[ 0  3 | 9 ]",
+      "a": "x − 2y = 5, 3y = 9",
+      "no": {
+       "x − 2y = 5, 3x = 9": "loses-a-coefficient",
+       "x = 5, −2x + 3y = 9": "swaps-rows-and-columns"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "[ 1  −2 | 5 ]\n[ 0  3 | 9 ]",
+      "a": "11",
+      "no": {
+       "5": "loses-a-coefficient",
+       "−1": "loses-a-coefficient"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "x · (1, 3) + y · (2, −1) = (8, 3)",
+      "a": "x + 2y = 8, 3x − y = 3",
+      "no": {
+       "x + 3y = 8, 2x − y = 3": "swaps-rows-and-columns",
+       "x + 2y = 3, 3x − y = 8": "loses-a-coefficient"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A has the columns (1, 0, 2) and (0, 1, 1).",
+      "a": "b = (3, 4, 10)",
+      "no": {
+       "b = (3, 4, 7)": "goes-by-the-shape",
+       "b = (0, 0, 1)": "goes-by-the-shape"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A is any matrix, b is the first column of A.",
+      "a": "x = (1, 0, …, 0)",
+      "no": {
+       "x = (1, 1, …, 1)": "loses-a-coefficient",
+       "You cannot tell.": "goes-by-the-shape"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Ax = 0",
+      "a": "There is at least one solution.",
+      "no": {
+       "There is exactly one solution.": "overlooks-a-free-unknown",
+       "There may be none.": "goes-by-the-shape"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A is 3 × 5.",
+      "a": "It has infinitely many solutions.",
+      "no": {
+       "It has just x = 0.": "overlooks-a-free-unknown",
+       "It may have no solution.": "overlooks-the-contradiction"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "x + y + z = 1\n2x + 2y + 2z = 5",
+      "a": "none",
+      "no": {
+       "infinitely many": "goes-by-the-shape",
+       "exactly one": "goes-by-the-shape"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "x + y = 3\nx − y = 1\n2x + y = 5",
+      "a": "exactly one",
+      "no": {
+       "none": "goes-by-the-shape",
+       "infinitely many": "sees-a-free-unknown-that-is-not-there"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "x + 2y = 4\n3x + 6y = 12",
+      "a": "infinitely many",
+      "no": {
+       "exactly one": "goes-by-the-shape",
+       "none": "takes-a-zero-row-for-a-contradiction"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "x + 2y = 4\n3x + 6y = c",
+      "a": "for every c except 12",
+      "no": {
+       "only for c = 12": "takes-a-zero-row-for-a-contradiction",
+       "for no c": "overlooks-the-contradiction"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "x + 2y = 4\nkx + 6y = 5",
+      "a": "k = 3",
+      "no": {
+       "k = 0": "goes-by-the-shape",
+       "k = 6": "loses-a-coefficient"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "u and v are two different solutions of Ax = b, and b is not 0.",
+      "a": "(u + v)/2",
+      "no": {
+       "u + v": "believes-in-exactly-two",
+       "u − v": "believes-in-exactly-two"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“This linear system has exactly two solutions.”",
+      "a": "Then there would be infinitely many.",
+      "no": {
+       "Nothing, x² = 4 has two as well.": "believes-in-exactly-two",
+       "A linear system has always one.": "goes-by-the-shape"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Which equation is linear in x and y?",
+      "a": "√2 · x − y/3 = 1",
+      "no": {
+       "xy = 6": "loses-a-coefficient",
+       "x² + y = 1": "loses-a-coefficient"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Two planes in space, given by two equations in x, y, z",
+      "a": "exactly one common point",
+      "no": {
+       "no common point": "goes-by-the-shape",
+       "endlessly many common points": "overlooks-a-free-unknown"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A is 2 × 2, its columns are (1, 2) and (3, 6).",
+      "a": "(4, 8)",
+      "no": {
+       "(4, 6)": "goes-by-the-shape",
+       "(1, 0)": "goes-by-the-shape"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1: x + 3z = 2, 2x − y = 1\nLine 2: [ 1  3 | 2 ]\n[ 2  −1 | 1 ]\nLine 3: So z = 3/7.",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-wrong-slip",
+       "Nothing is wrong.": "loses-a-coefficient"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: [ 1  0  2 | 3 ]\n[ 0  1  1 | 4 ]\n[ 0  0  0 | 0 ]\nLine 2: The last row says 0 = 0.\nLine 3: So there is no solution.",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "takes-a-zero-row-for-a-contradiction"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: A has 5 rows and 3 columns.\nLine 2: So there are more equations than unknowns.\nLine 3: So Ax = b has no solution.",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "goes-by-the-shape"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: Ax = b and Ay = b, x and y differ.\nLine 2: Then A(x − y) = b − b = 0.\nLine 3: So x + 5(x − y) solves Ax = b too.",
+      "a": "Nothing is wrong.",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-system-three-faces",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "x + y = 5\nx − y = 1\n2x + y = 8",
+      "a": "x = 3, y = 2; it fits"
+     },
+     {
+      "s": "x + 2y = 4\n3x − y = 5\nx + y = 3",
+      "a": "x = 2, y = 1; it fits"
+     },
+     {
+      "s": "2x + y = 1\nx + y = 0\nx − y = 2",
+      "a": "x = 1, y = −1; it fits"
+     },
+     {
+      "s": "x + 3y = 6\nx − y = 2\n2x + y = 7",
+      "a": "x = 3, y = 1; it fits"
+     }
+    ]
+   },
+   "materials": "paper with squares; a pencil",
+   "setup": "{s}",
+   "ask": "write it as Ax = b with a matrix; say its size | write it with columns: x · (…) + y · (…) = (…) | solve the first two equations and test the third ({a}) | change one right side so that no solution is left; which other right sides would still work? | draw the three lines: what do you see before and after the change? | say in one sentence what “b can be reached by the columns” has to do with it",
+   "watch": [
+    {
+     "see": "your matrix has two rows",
+     "means": "a row belongs to an equation, and there are three",
+     "next": "write the unknowns above the columns"
+    },
+    {
+     "see": "after the change there is still a solution",
+     "means": "then the new right side fits by chance",
+     "next": "put the old solution into the changed equation"
+    },
+    {
+     "see": "in the drawing the lines meet, but the numbers do not fit",
+     "means": "one line is drawn wrongly",
+     "next": "calculate two points for each line"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "never-exactly-two",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "x + y = 4",
+      "u": "(1, 3)",
+      "v": "(3, 1)"
+     },
+     {
+      "s": "2x − y = 1",
+      "u": "(1, 1)",
+      "v": "(3, 5)"
+     },
+     {
+      "s": "x + y + z = 6, z = 1",
+      "u": "(2, 3, 1)",
+      "v": "(4, 1, 1)"
+     },
+     {
+      "s": "x − 3y = 0",
+      "u": "(0, 0)",
+      "v": "(6, 2)"
+     }
+    ]
+   },
+   "materials": "paper; a pencil",
+   "setup": "the system: {s}\ntwo solutions: {u} and {v}",
+   "ask": "test both solutions | find the point halfway between them and test it | test the point you get when you go from the first through the second and as far again | write all solutions with one letter t | write the general reason: suppose Au = b and Av = b, and work out A(u + t(v − u)) | where did you use that the equations are linear? | find an equation that is not linear and has exactly two solutions",
+   "watch": [
+    {
+     "see": "you only tested numbers",
+     "means": "that shows it for this system",
+     "next": "go on with u, v and t"
+    },
+    {
+     "see": "you cannot find the place where “linear” is used",
+     "means": "A(u + w) = Au + Aw and A(tu) = tAu are the point",
+     "next": "test whether (u + w)² is u² + w²"
+    },
+    {
+     "see": "your formula with t looks different from somebody else’s",
+     "means": "the same line can be written with many starting points",
+     "next": "put t = 0 and t = 1 into both"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "row operations": "gaussian-elimination",
+  "null space and rank": "rank-nullity-theorem",
+  "solving three equations by hand": "systems-of-three-variables"
+ },
+ "sources": [
+  "https://textbooks.math.gatech.edu/ila/matrix-equations.html"
+ ],
+ "lines": {
+  "nom": "Each line is an equation, the numbers behind the bar are the right sides. How many real solutions are there? Tap one. Then tap the check mark.",
+  "nom.w1": "No row is a contradiction, and each of the 2 unknowns has a leading entry, so each is fixed.",
+  "nom.w2": "No row is a contradiction, and each of the 3 unknowns has a leading entry, so each is fixed.",
+  "nom.w3": "No row is a contradiction, and each of the 2 unknowns has a leading entry, so each is fixed.",
+  "nom.w4": "No row is a contradiction, and each of the 2 unknowns has a leading entry, so each is fixed.",
+  "nom.w5": "No row is a contradiction, and each of the 2 unknowns has a leading entry, so each is fixed.",
+  "nom.w6": "No row is a contradiction, and each of the 2 unknowns has a leading entry, so each is fixed.",
+  "nom.w7": "No row is a contradiction, and each of the 3 unknowns has a leading entry, so each is fixed.",
+  "nom.w8": "No row is a contradiction, and each of the 3 unknowns has a leading entry, so each is fixed.",
+  "nom.w9": "No row is a contradiction, and each of the 2 unknowns has a leading entry, so each is fixed.",
+  "nom.w10": "No row is a contradiction, and each of the 2 unknowns has a leading entry, so each is fixed.",
+  "nom.w11": "One row says 0 = 5. No numbers can make that true.",
+  "nom.w12": "One row says 0 = 2. No numbers can make that true.",
+  "nom.w13": "One row says 0 = 1. No numbers can make that true.",
+  "nom.w14": "One row says 0 = −1. No numbers can make that true.",
+  "nom.w15": "One row says 0 = 7. No numbers can make that true.",
+  "nom.w16": "One row says 0 = 3. No numbers can make that true.",
+  "nom.w17": "One row says 0 = 1. No numbers can make that true.",
+  "nom.w18": "One row says 0 = 8. No numbers can make that true.",
+  "nom.w19": "One row says 0 = 4. No numbers can make that true.",
+  "nom.w20": "One row says 0 = 5. No numbers can make that true.",
+  "nom.w21": "No row is a contradiction. Unknown number 3 has no leading entry in its column and may be chosen freely.",
+  "nom.w22": "No row is a contradiction. Unknown number 2 has no leading entry in its column and may be chosen freely.",
+  "nom.w23": "No row is a contradiction. Unknown number 2 has no leading entry in its column and may be chosen freely.",
+  "nom.w24": "No row is a contradiction. Unknown number 3 has no leading entry in its column and may be chosen freely.",
+  "nom.w25": "No row is a contradiction. The unknowns number 2 and 3 have no leading entry in their columns and may be chosen freely.",
+  "nom.w26": "No row is a contradiction. Unknown number 2 has no leading entry in its column and may be chosen freely.",
+  "nom.w27": "No row is a contradiction. Unknown number 1 has no leading entry in its column and may be chosen freely.",
+  "nom.w28": "No row is a contradiction. Unknown number 3 has no leading entry in its column and may be chosen freely.",
+  "nom.w29": "No row is a contradiction. Unknown number 2 has no leading entry in its column and may be chosen freely.",
+  "nom.w30": "No row is a contradiction. Unknown number 3 has no leading entry in its column and may be chosen freely.",
+  "lsn.i1": "What size does A have? Tap one. Then tap the check mark.",
+  "lsn.i1.why": "One row for each equation, one column for each unknown. 5 × 4 is the size of [A | b].",
+  "lsn.i2": "How many entries do x and b have in Ax = b? Tap one. Then tap the check mark.",
+  "lsn.i2.why": "x has one entry per column, b one per row.",
+  "lsn.i3": "What is [A | b], with the order x, y, z? Tap one. Then tap the check mark.",
+  "lsn.i3.why": "Every unknown keeps its column. Where it is missing stands a 0.",
+  "lsn.i4": "Which equations are these (unknowns x and y)? Tap one. Then tap the check mark.",
+  "lsn.i4.why": "The second column belongs to y.",
+  "lsn.i5": "What is x? Tap one. Then tap the check mark.",
+  "lsn.i5.why": "y = 3, so x = 5 + 2 · 3.",
+  "lsn.i6": "Which system is this? Tap one. Then tap the check mark.",
+  "lsn.i6.why": "First entries: x + 2y. Second entries: 3x − y.",
+  "lsn.i7": "For which b does Ax = b have a solution? Tap one. Then tap the check mark.",
+  "lsn.i7.why": "The weights must be 3 and 4, and then the last entry is 2 · 3 + 4 = 10.",
+  "lsn.i8": "Which x surely solves Ax = b? Tap one. Then tap the check mark.",
+  "lsn.i8.why": "Once the first column and nothing of the others.",
+  "lsn.i9": "What can you say for every matrix A? Tap one. Then tap the check mark.",
+  "lsn.i9.why": "x = 0 always works. There may be more.",
+  "lsn.i10": "What can you say about Ax = 0? Tap one. Then tap the check mark.",
+  "lsn.i10.why": "At most 3 of the 5 unknowns are fixed by leading entries, so at least 2 are free.",
+  "lsn.i11": "Two equations, three unknowns: how many solutions? Tap one. Then tap the check mark.",
+  "lsn.i11.why": "Twice the first says 2, not 5. Fewer equations than unknowns is no guarantee.",
+  "lsn.i12": "Three equations, two unknowns: how many solutions? Tap one. Then tap the check mark.",
+  "lsn.i12.why": "(2, 1) fits all three: 3, 1 and 5.",
+  "lsn.i13": "How many solutions are there? Tap one. Then tap the check mark.",
+  "lsn.i13.why": "The second equation is three times the first and says nothing new.",
+  "lsn.i14": "For which c is there no solution? Tap one. Then tap the check mark.",
+  "lsn.i14.why": "Three times the first says 3x + 6y = 12.",
+  "lsn.i15": "For which k is there no solution? Tap one. Then tap the check mark.",
+  "lsn.i15.why": "With k = 3 the left side is three times the first, but 5 is not 12. For all other k there is exactly one.",
+  "lsn.i16": "Which one is a solution as well? Tap one. Then tap the check mark.",
+  "lsn.i16.why": "A(u + v)/2 = (b + b)/2 = b. But A(u + v) = 2b and A(u − v) = 0.",
+  "lsn.i17": "What is wrong with it? Tap one. Then tap the check mark.",
+  "lsn.i17.why": "Every point on the line through both is a solution. x² = 4 is not linear.",
+  "lsn.i18": "Choose one. Tap one. Then tap the check mark.",
+  "lsn.i18.why": "Each unknown has only a fixed number in front of it. √2 is such a number.",
+  "lsn.i19": "Which case cannot occur? Tap one. Then tap the check mark.",
+  "lsn.i19.why": "Parallel planes share nothing. Otherwise they share a line or everything.",
+  "lsn.i20": "Which b can be reached? Tap one. Then tap the check mark.",
+  "lsn.i20.why": "Both columns are multiples of (1, 2), so b has to be one too.",
+  "lsn.i21": "Order x, y, z. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "lsn.i21.why": "Three unknowns need three columns: 1 0 3 | 2 and 2 −1 0 | 1.",
+  "lsn.i22": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "lsn.i22.why": "0 = 0 forbids nothing. The third unknown is free: infinitely many solutions.",
+  "lsn.i23": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "lsn.i23.why": "It depends on b. For b = 0, x = 0 is a solution.",
+  "lsn.i24": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "lsn.i24.why": "Line 3 adds something that A turns into 0. Every number in place of 5 works as well."
+ }
+}

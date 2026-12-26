@@ -1,0 +1,902 @@
+{
+ "topic": "reaction-rate-factors",
+ "learner": "self",
+ "understand": {
+  "crash": "particles react only when they meet hard enough and in the right position",
+  "warm": "warmer: more meetings and, above all, more of them are hard enough",
+  "crowded": "more particles in the same space: more meetings",
+  "surface": "a solid reacts at its surface; finer pieces have more of it",
+  "amount": "faster is not more: with the same amounts the same amount of product forms",
+  "fair": "to find one cause, change one thing only",
+  "rule": "for many reactions 10 °C more means about twice as fast; that is a rough rule"
+ },
+ "can": {
+  "predict": {
+   "claim": "produce",
+   "does": "reads times and tables and works out how much faster"
+  },
+  "sort": {
+   "claim": "recognize",
+   "does": "names the factor behind an everyday change"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "cuts a block on paper and counts its surface"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds the unfair comparison"
+  }
+ },
+ "errors": {
+  "faster-means-more": {
+   "looks": "takes speed for amount",
+   "suggests": "the amounts of reactants set the amount of product",
+   "next": "how much was there at the start?"
+  },
+  "turns-it-round": {
+   "looks": "takes a longer time for a faster reaction",
+   "suggests": "less time means faster",
+   "next": "which one was done first?"
+  },
+  "wrong-factor": {
+   "looks": "names another factor",
+   "suggests": "look at what was changed",
+   "next": "warmer, more crowded, or finer?"
+  },
+  "two-things-changed": {
+   "looks": "draws a conclusion though two things differ",
+   "suggests": "then nobody knows which one did it",
+   "next": "what else was different?"
+  },
+  "adds-instead-of-doubling": {
+   "looks": "adds the same step each time",
+   "suggests": "twice as fast again and again",
+   "next": "half of the time, then half of that"
+  },
+  "forgets-inner-faces": {
+   "looks": "counts too few faces",
+   "suggests": "each cut makes two new faces",
+   "next": "what did the knife open?"
+  },
+  "tell-as-t": {
+   "looks": "puts it under “temperature”, wrongly",
+   "suggests": "warmth is the best-known factor, so it comes to mind first, also when both cases are equally warm",
+   "next": "is one warmer than the other?"
+  },
+  "tell-as-c": {
+   "looks": "puts it under “how crowded the particles are”, wrongly",
+   "suggests": "more touching can look like more crowding, but here the solid was cut finer, or the warmth changed",
+   "next": "how many are there in each bit of space?"
+  },
+  "tell-as-s": {
+   "looks": "puts it under “the surface of a solid”, wrongly",
+   "suggests": "a solid is in the scene, but nobody cut it finer or left it whole",
+   "next": "is one cut finer?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-the-speed",
+   "can": "predict",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Test A is done after 20 s, test B after 80 s. Same amounts.",
+      "a": "A, 4 times",
+      "no": {
+       "B, 4 times": "turns-it-round",
+       "A, 60 times": "adds-instead-of-doubling"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Test C is done after 15 s, test D after 90 s. Same amounts.",
+      "a": "both the same",
+      "no": {
+       "C, for it was faster": "faster-means-more",
+       "D, for it took longer": "turns-it-round"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A reaction takes 40 min at 20 °C. Rule: 10 °C more, twice as fast.",
+      "a": "20 min",
+      "no": {
+       "80 min": "turns-it-round",
+       "30 min": "adds-instead-of-doubling"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A reaction takes 40 min at 20 °C. Rule: 10 °C more, twice as fast.",
+      "a": "10 min",
+      "no": {
+       "0 min": "adds-instead-of-doubling",
+       "160 min": "turns-it-round"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A dye in a lab fades in 6 days at 25 °C. Rule: 10 °C less, half as fast.",
+      "a": "12 days",
+      "no": {
+       "3 days": "turns-it-round",
+       "16 days": "adds-instead-of-doubling"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A cube has edges of 4 cm.",
+      "a": "96 cm²",
+      "no": {
+       "16 cm²": "forgets-inner-faces",
+       "64 cm²": "wrong-factor"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A cube of 4 cm is cut into 8 cubes of 2 cm.",
+      "a": "192 cm²",
+      "no": {
+       "96 cm²": "forgets-inner-faces",
+       "24 cm²": "turns-it-round"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A loaf is cut once across.",
+      "a": "2",
+      "no": {
+       "1": "forgets-inner-faces",
+       "4": "adds-instead-of-doubling"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A lab counts gas after 1, 2, 3, 4 min: 30, 45, 50, 50 mL.",
+      "a": "in the first minute",
+      "no": {
+       "in the last minute": "turns-it-round",
+       "at all times alike": "faster-means-more"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A lab counts gas after 1, 2, 3, 4 min: 30, 45, 50, 50 mL.",
+      "a": "One reactant was used up.",
+      "no": {
+       "The reaction got faster.": "turns-it-round",
+       "The gas became lighter.": "wrong-factor"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A lab counts gas after 1, 2, 3 min: 60, 90, 100 mL.",
+      "a": "Fewer particles are left.",
+      "no": {
+       "The particles get tired.": "wrong-factor",
+       "The gas is lighter now.": "faster-means-more"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Test 1: lumps, warm water. Test 2: powder, cold water. Test 1 wins.",
+      "a": "nothing yet about one cause",
+      "no": {
+       "Powder slows it down.": "two-things-changed",
+       "Warmth never matters.": "turns-it-round"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A film shows two tests: lumps at 20 °C, lumps at 40 °C.",
+      "a": "temperature",
+      "no": {
+       "surface": "wrong-factor",
+       "two things at once": "two-things-changed"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A film shows two tests: 1 g in lumps, 1 g as powder, same water.",
+      "a": "surface",
+      "no": {
+       "temperature": "wrong-factor",
+       "amount": "faster-means-more"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A film shows two tests: thin mix at 20 °C, thick mix at 35 °C.",
+      "a": "two things at once",
+      "no": {
+       "only how thick it is": "two-things-changed",
+       "only the warmth": "wrong-factor"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A model box holds 10 of A and 10 of B. Now it is 20 of A and 10 of B.",
+      "a": "twice as many meetings",
+      "no": {
+       "half as many meetings": "turns-it-round",
+       "twice as many of B": "faster-means-more"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The particles of a gas get half the space.",
+      "a": "They meet more often.",
+      "no": {
+       "They meet more rarely.": "turns-it-round",
+       "They become more.": "faster-means-more"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "It gets 10 °C warmer. The particles move only about 2% faster.",
+      "a": "More meetings are hard enough.",
+      "no": {
+       "Twice as many particles appear.": "faster-means-more",
+       "They meet exactly twice as often.": "adds-instead-of-doubling"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Dust in a grain silo can explode, a heap of whole grain cannot.",
+      "a": "surface",
+      "no": {
+       "temperature": "wrong-factor",
+       "more grain": "faster-means-more"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A blacksmith’s bellows blow air into the coals.",
+      "a": "more oxygen in the coals",
+      "no": {
+       "larger lumps of coal": "turns-it-round",
+       "colder coals": "wrong-factor"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A nail rusts in weeks, steel wool in days.",
+      "a": "Steel wool has more surface.",
+      "no": {
+       "Steel wool has more iron in it.": "faster-means-more",
+       "Steel wool is warmer inside.": "wrong-factor"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A lizard is slow on a cold morning.",
+      "a": "Those in its muscles run slower.",
+      "no": {
+       "It has fewer muscles in the cold.": "faster-means-more",
+       "Cold adds new reactions to it.": "turns-it-round"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A lump needs 60 s, the same mass as powder 15 s.",
+      "a": "4 times",
+      "no": {
+       "45 times": "adds-instead-of-doubling",
+       "a quarter": "turns-it-round"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A lab gets 50 mL gas from a lump in 10 min, from the same mass of powder in 2 min.",
+      "a": "100 mL",
+      "no": {
+       "50 mL": "wrong-factor",
+       "250 mL": "adds-instead-of-doubling"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Two reactants, plenty of A, little B. A lab adds more A.",
+      "a": "It stays the same.",
+      "no": {
+       "It doubles.": "faster-means-more",
+       "It halves.": "turns-it-round"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A table: 10 °C 64 s, 20 °C 32 s, 30 °C 16 s",
+      "a": "8 s",
+      "no": {
+       "0 s": "adds-instead-of-doubling",
+       "32 s": "turns-it-round"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A table: lump 90 s, crumbs 40 s, powder 12 s",
+      "a": "finer means faster",
+      "no": {
+       "finer means more product": "faster-means-more",
+       "finer means slower": "turns-it-round"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Food keeps longer in the refrigerator.",
+      "a": "No, reactions only run slower.",
+      "no": {
+       "Yes, cold stops all the reactions.": "turns-it-round",
+       "Yes, cold kills all of the germs.": "wrong-factor"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Two glasses in a lab, both 200 mL. One holds 4 spoons of a dye, the other 1.",
+      "a": "concentration",
+      "no": {
+       "temperature": "wrong-factor",
+       "surface": "two-things-changed"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A slab of 2 cm by 2 cm by 1 cm is one half of a cube.",
+      "a": "The cut opened two faces.",
+      "no": {
+       "The halves hold more stuff.": "faster-means-more",
+       "The halves have no inside.": "forgets-inner-faces"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-factor",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "t": "temperature",
+     "c": "how crowded the particles are",
+     "s": "the surface of a solid"
+    },
+    "items": [
+     {
+      "t": "Milk sours in a day on the table, in a week in the refrigerator.",
+      "g": "t",
+      "e": {
+       "c": "tell-as-c",
+       "s": "tell-as-s"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Bread dough rises slowly on a winter morning in an unheated room.",
+      "g": "t",
+      "e": {
+       "c": "tell-as-c",
+       "s": "tell-as-s"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Bananas ripen sooner beside a radiator than on a cool shelf.",
+      "g": "t",
+      "e": {
+       "c": "tell-as-c",
+       "s": "tell-as-s"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A glow stick from the freezer shines weakly but longer.",
+      "g": "t",
+      "e": {
+       "c": "tell-as-c",
+       "s": "tell-as-s"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Fireflies flash more slowly on cool evenings.",
+      "g": "t",
+      "e": {
+       "c": "tell-as-c",
+       "s": "tell-as-s"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Fish from the market lies on ice.",
+      "g": "t",
+      "e": {
+       "c": "tell-as-c",
+       "s": "tell-as-s"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A pond turtle digests its meal more slowly in autumn.",
+      "g": "t",
+      "e": {
+       "c": "tell-as-c",
+       "s": "tell-as-s"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Leaves rot faster in July than in November.",
+      "g": "t",
+      "e": {
+       "c": "tell-as-c",
+       "s": "tell-as-s"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A phone battery gives little current in frost.",
+      "g": "t",
+      "e": {
+       "c": "tell-as-c",
+       "s": "tell-as-s"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A factory brings a tank from 50 to 60 °C and halves the waiting time.",
+      "g": "t",
+      "e": {
+       "c": "tell-as-c",
+       "s": "tell-as-s"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Two-part glue sets in an hour in summer, in a day in a cold shed.",
+      "g": "t",
+      "e": {
+       "c": "tell-as-c",
+       "s": "tell-as-s"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A splint glows in air and flares up in pure oxygen, in a lab film.",
+      "g": "c",
+      "e": {
+       "t": "tell-as-t",
+       "s": "tell-as-s"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Wooden ships hardly rot deep in the Black Sea, where the water holds almost no oxygen.",
+      "g": "c",
+      "e": {
+       "t": "tell-as-t",
+       "s": "tell-as-s"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A factory puts half as much bleach into the same tank and waits twice as long.",
+      "g": "c",
+      "e": {
+       "t": "tell-as-t",
+       "s": "tell-as-s"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A reaction gives most of its gas in the first minute.",
+      "g": "c",
+      "e": {
+       "t": "tell-as-t",
+       "s": "tell-as-s"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A factory presses two gases together, and ammonia forms sooner.",
+      "g": "c",
+      "e": {
+       "t": "tell-as-t",
+       "s": "tell-as-s"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "In a photo lab, a fresh bath develops a picture sooner than a used one.",
+      "g": "c",
+      "e": {
+       "t": "tell-as-t",
+       "s": "tell-as-s"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Cut apples keep pale for longer in a pack with little oxygen.",
+      "g": "c",
+      "e": {
+       "t": "tell-as-t",
+       "s": "tell-as-s"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A lab spreads the same acid through twice as much liquid, and the fizzing gets calmer.",
+      "g": "c",
+      "e": {
+       "t": "tell-as-t",
+       "s": "tell-as-s"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "An iron tool hardly rusts in a museum case filled with nitrogen.",
+      "g": "c",
+      "e": {
+       "t": "tell-as-t",
+       "s": "tell-as-s"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A dye fades in an hour in strong bleach, in a day in weak bleach, in a lab.",
+      "g": "c",
+      "e": {
+       "t": "tell-as-t",
+       "s": "tell-as-s"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Chips stay fresh for longer in a bag that was filled with nitrogen.",
+      "g": "c",
+      "e": {
+       "t": "tell-as-t",
+       "s": "tell-as-s"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Sliced mushrooms turn brown sooner than whole ones.",
+      "g": "s",
+      "e": {
+       "t": "tell-as-t",
+       "c": "tell-as-c"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "You chew bread well, and it is digested sooner.",
+      "g": "s",
+      "e": {
+       "t": "tell-as-t",
+       "c": "tell-as-c"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Steel wool rusts in days, an iron bar in years.",
+      "g": "s",
+      "e": {
+       "t": "tell-as-t",
+       "c": "tell-as-c"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Iron filings rust in days, a bolt of the same mass takes months.",
+      "g": "s",
+      "e": {
+       "t": "tell-as-t",
+       "c": "tell-as-c"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Rain, a little acid, eats crumbled limestone sooner than a smooth block.",
+      "g": "s",
+      "e": {
+       "t": "tell-as-t",
+       "c": "tell-as-c"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Coal dust in a mine can explode, a lump of coal cannot.",
+      "g": "s",
+      "e": {
+       "t": "tell-as-t",
+       "c": "tell-as-c"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A whole coffee bean stays fresh for longer than ground coffee.",
+      "g": "s",
+      "e": {
+       "t": "tell-as-t",
+       "c": "tell-as-c"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Shredded leaves turn into soil in one season, whole ones take two.",
+      "g": "s",
+      "e": {
+       "t": "tell-as-t",
+       "c": "tell-as-c"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "A lab uses a metal as powder instead of a block.",
+      "g": "s",
+      "e": {
+       "t": "tell-as-t",
+       "c": "tell-as-c"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "A grated apple turns brown sooner than an apple cut in two.",
+      "g": "s",
+      "e": {
+       "t": "tell-as-t",
+       "c": "tell-as-c"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "Minced meat spoils sooner than a whole piece.",
+      "g": "s",
+      "e": {
+       "t": "tell-as-t",
+       "c": "tell-as-c"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "count-the-surface",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "3",
+      "r": "54 cm²; 27 cubes; 162 cm²; 3 times"
+     },
+     {
+      "e": "4",
+      "r": "96 cm²; 64 cubes; 384 cm²; 4 times"
+     },
+     {
+      "e": "5",
+      "r": "150 cm²; 125 cubes; 750 cm²; 5 times"
+     },
+     {
+      "e": "6",
+      "r": "216 cm²; 216 cubes; 1,296 cm²; 6 times"
+     },
+     {
+      "e": "10",
+      "r": "600 cm²; 1,000 cubes; 6,000 cm²; 10 times"
+     }
+    ]
+   },
+   "materials": "paper, pencil, ruler; if you like, equal toy cubes",
+   "setup": "a cube with edges of {e} cm",
+   "ask": "work out its whole surface | cut it on paper into cubes of 1 cm: how many are there? | work out their surface together | how many times as much is it? | compare: {r} | write two sentences: what did not change, and what does that mean for a reaction?",
+   "watch": [
+    {
+     "see": "you count only the faces you can see",
+     "means": "a cube has 6, also below and behind",
+     "next": "count: top, bottom, front, back, left, right"
+    },
+    {
+     "see": "you write that there is more stuff",
+     "means": "the stuff is the same",
+     "next": "work out the volume before and after"
+    },
+    {
+     "see": "the last number surprises you",
+     "means": "it is the edge length in cm each time",
+     "next": "explain why with one more cut"
+    }
+   ],
+   "safety": "paper or toy cubes only; nothing is crushed, dissolved or mixed"
+  },
+  {
+   "id": "find-the-unfair-test",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "lump in cold water, 90 s; powder in warm water, 15 s. So powder helps",
+      "e": "two differences, powder and warmth; no"
+     },
+     {
+      "x": "1 g in 100 mL, 60 s; 2 g in 100 mL, 60 s. So 2 g gave no more gas",
+      "e": "they measured time, not gas; twice the stuff can give twice the gas"
+     },
+     {
+      "x": "steel wool rusted in salt water in 2 days, a nail in tap water in 9 days. So salt speeds up rust",
+      "e": "two differences, wool and salt; no"
+     },
+     {
+      "x": "milk at 4 °C kept 7 days, juice at 20 °C kept 2 days. So cold helps",
+      "e": "two differences, the drink and the warmth; the guess is right, but this test does not show it"
+     },
+     {
+      "x": "powder 10 s, lump 70 s, same mass, same water, same warmth. So powder makes more product",
+      "e": "the test is fair, the conclusion is not: faster, not more"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "notes from a made-up test: {x}",
+   "ask": "what did they want to find out? | what differed between the two cases? | is the conclusion allowed? | compare: {e} | rewrite the plan on paper so that only one thing differs, or so that it measures the right thing",
+   "watch": [
+    {
+     "see": "you call it unfair because the numbers look odd",
+     "means": "fair means: one difference only",
+     "next": "list both cases in two columns"
+    },
+    {
+     "see": "your new plan changes nothing at all",
+     "means": "then there is nothing to compare",
+     "next": "change exactly one line"
+    }
+   ],
+   "safety": "paper only: the test is made up and is not carried out"
+  }
+ ],
+ "lines": {
+  "num.i1": "which one was faster, and how many times? | Tap one. Then tap the check mark.",
+  "num.i1.why": "80 ÷ 20",
+  "num.i2": "which one made more product in the end? | Tap one. Then tap the check mark.",
+  "num.i2.why": "equal amounts at the start",
+  "num.i3": "how long at 30 °C? | Tap one. Then tap the check mark.",
+  "num.i3.why": "half the time",
+  "num.i4": "how long at 40 °C? | Tap one. Then tap the check mark.",
+  "num.i4.why": "half, and half again",
+  "num.i5": "how long at 15 °C? | Tap one. Then tap the check mark.",
+  "num.i5.why": "half as fast means twice as long",
+  "num.i6": "how large is its whole surface? | Tap one. Then tap the check mark.",
+  "num.i6.why": "6 faces of 16 cm²",
+  "num.i7": "how large is the whole surface now? | Tap one. Then tap the check mark.",
+  "num.i7.why": "8 cubes with 6 faces of 4 cm² each",
+  "num.i8": "how many new faces appear? | Tap one. Then tap the check mark.",
+  "num.i8.why": "one on each piece",
+  "num.i9": "when was the reaction fastest? | Tap one. Then tap the check mark.",
+  "num.i9.why": "30 mL, then 15, 5 and 0",
+  "num.i10": "what happened after minute 3? | Tap one. Then tap the check mark.",
+  "num.i10.why": "no more gas comes",
+  "num.i11": "why does it slow down? | Tap one. Then tap the check mark.",
+  "num.i11.why": "the crowd thins out, so they meet less often",
+  "num.i12": "what can you conclude? | Tap one. Then tap the check mark.",
+  "num.i12.why": "two things were different",
+  "num.i13": "what is being tested? | Tap one. Then tap the check mark.",
+  "num.i13.why": "only the warmth differs",
+  "num.i14": "what is being tested? | Tap one. Then tap the check mark.",
+  "num.i14.why": "same mass, finer pieces",
+  "num.i15": "what is being tested? | Tap one. Then tap the check mark.",
+  "num.i15.why": "no fair test",
+  "num.i16": "what changes at first? | Tap one. Then tap the check mark.",
+  "num.i16.why": "each B meets A twice as often",
+  "num.i17": "what changes? | Tap one. Then tap the check mark.",
+  "num.i17.why": "more crowded",
+  "num.i18": "why can a reaction run twice as fast? | Tap one. Then tap the check mark.",
+  "num.i18.why": "only the hardest meetings count, and far more of them pass the limit",
+  "num.i19": "which factor makes the difference? | Tap one. Then tap the check mark.",
+  "num.i19.why": "each speck has air all around it",
+  "num.i20": "which factor is it? | Tap one. Then tap the check mark.",
+  "num.i20.why": "fresh oxygen arrives all the time",
+  "num.i21": "why? | Tap one. Then tap the check mark.",
+  "num.i21.why": "thin threads, air on all sides",
+  "num.i22": "what does this have to do with reactions? | Tap one. Then tap the check mark.",
+  "num.i22.why": "its body warms with its surroundings",
+  "num.i23": "how many times as fast is the powder? | Tap one. Then tap the check mark.",
+  "num.i23.why": "60 ÷ 15",
+  "num.i24": "how much gas would twice the powder give, with enough of the rest? | Tap one. Then tap the check mark.",
+  "num.i24.why": "twice the stuff, twice the gas",
+  "num.i25": "what happens to the final amount of product? | Tap one. Then tap the check mark.",
+  "num.i25.why": "B sets the limit",
+  "num.i26": "what comes at 40 °C? | Tap one. Then tap the check mark.",
+  "num.i26.why": "half each time",
+  "num.i27": "what is the pattern? | Tap one. Then tap the check mark.",
+  "num.i27.why": "less time means faster",
+  "num.i28": "does it keep for good? | Tap one. Then tap the check mark.",
+  "num.i28.why": "slower is not stopped",
+  "num.i29": "which word tells the difference? | Tap one. Then tap the check mark.",
+  "num.i29.why": "more particles in the same space",
+  "num.i30": "why have both halves together more surface than the cube? | Tap one. Then tap the check mark.",
+  "num.i30.why": "2 faces of 4 cm² are new",
+  "tell.r1": "cold slows it down",
+  "tell.r2": "the yeast works slower",
+  "tell.r3": "ripening is a set of reactions",
+  "tell.r4": "its reaction runs slower",
+  "tell.r5": "the reactions in them slow down",
+  "tell.r6": "spoiling is slowed",
+  "tell.r7": "its body is as cool as the water",
+  "tell.r8": "the tiny eaters work faster",
+  "tell.r9": "the reactions in it slow down",
+  "tell.r10": "the rough rule of doubling",
+  "tell.r11": "its hardening is a reaction",
+  "tell.r12": "about five times as much oxygen in each bit of space",
+  "tell.r13": "little oxygen to meet",
+  "tell.r14": "fewer meetings",
+  "tell.r15": "later fewer particles are left",
+  "tell.r16": "more particles in the same space",
+  "tell.r17": "fewer of the particles that react are left in the used bath",
+  "tell.r18": "less oxygen to meet",
+  "tell.r19": "the same particles have more space",
+  "tell.r20": "hardly any oxygen",
+  "tell.r21": "more bleach particles in each bit of liquid",
+  "tell.r22": "little oxygen to spoil the fat",
+  "tell.r23": "air reaches the cut faces",
+  "tell.r24": "small bits, more surface",
+  "tell.r25": "thin threads",
+  "tell.r26": "many tiny faces",
+  "tell.r27": "more stone meets the rain",
+  "tell.r28": "each speck meets air",
+  "tell.r29": "less of it meets the air",
+  "tell.r30": "more edges for the tiny eaters",
+  "tell.r31": "far more of it touches the liquid",
+  "tell.r32": "many more cut faces",
+  "tell.r33": "the germs reach far more of it",
+  "tell": "what makes the reaction faster or slower here? | Tap one. Then tap the check mark.",
+  "tell.t": "warmer or colder: the meetings become harder or weaker",
+  "tell.c": "more or fewer of them in the same space, or a fresh supply",
+  "tell.s": "finer or larger pieces: more or less of it touches the other stuff"
+ },
+ "jobs": {
+  "number or prediction": "read-the-speed",
+  "sorting with counterexamples": "which-factor",
+  "make": "count-the-surface",
+  "find the error": "find-the-unfair-test"
+ },
+ "left_out": {
+  "catalysts": "catalysts-intro",
+  "real tests": "for a teacher in a science room"
+ },
+ "sources": [
+  "https://openstax.org/books/chemistry-2e/pages/12-2-factors-affecting-reaction-rates",
+  "https://openstax.org/books/chemistry-2e/pages/9-5-the-kinetic-molecular-theory"
+ ]
+}

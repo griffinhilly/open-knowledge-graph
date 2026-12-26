@@ -24,44 +24,71 @@ status: validated
 # Polynomial Functions: Degree and Leading Coefficient
 
 ## Core Idea
-A polynomial function is a sum of terms of the form a_n*x^n. The degree is the highest power of x with a nonzero coefficient. The leading coefficient is the coefficient of the highest-degree term. The degree determines the maximum number of turning points (at most n-1) and x-intercepts (at most n). Polynomials are classified by degree: linear (1), quadratic (2), cubic (3), quartic (4), quintic (5).
+A polynomial is a sum of terms such as 4x³, −2x or 7. Each term is a number times x to a whole power. Combine like terms first. The greatest exponent that is left is the degree. The number in front of that power is the leading coefficient, wherever the term stands.
+
+A graph of degree n crosses the x-axis at most n times. It turns at most n − 1 times. It may do both less often.
 
 ## How It's Best Learned
-Identify degree and leading coefficient from various polynomial expressions, including those not in standard form (need to expand or combine like terms first). Graph examples of each degree to develop visual intuition. Discuss how degree affects the shape and complexity of the graph.
+1. Write 5x³ − 2x⁴ + x − 7 in order, greatest power first: −2x⁴ + 5x³ + x − 7.
+2. Read off the degree, 4, and the leading coefficient, −2.
+3. Combine first. The sum 4x³ + 2x − 4x³ has degree 1.
+4. For a product, take the greatest term of each factor and multiply. So (2x + 1)(3x² − x) begins with 6x³.
+5. Test what is allowed. The expression x² + 1/x is no polynomial, but x²/3 is one.
+6. Draw curves with 1, 2 and 3 turns. Name the least degree for each.
+
+If you are stuck, list all the exponents and circle the greatest.
 
 ## Common Misconceptions
-- Counting the number of terms instead of finding the highest power.
-- Not combining like terms before identifying the degree.
-- Thinking the degree equals the number of x-intercepts (it is the maximum number, not the exact number).
+- “x⁵ + 1 has degree 2, because it has two terms.” The greatest exponent is 5.
+- “In 7 − 2x + 3x⁴ the leading coefficient is 7.” It is 3, the number before x⁴.
+- “4x³ − 4x³ + 2x has degree 3.” The cubes cancel, so the degree is 1.
+- “Degree 4 means four x-intercepts.” It means four at most, and x⁴ + 1 has none.
+- “x³ · x² has degree 6.” The product is x⁵.
 
 ## Questions
 
 ```yaml
-- question: "What is the degree of the polynomial p(x) = 5x³ - 2x⁴ + x - 7?"
+- question: "What is the degree of 5x³ − 2x⁴ + x − 7?"
   type: multiple-choice
-  options: ["3", "4", "5", "1"]
+  options:
+    - "3"
+    - "4"
+    - "5"
+    - "1"
   answer: 1
-  explanation: "The degree is the highest power of x with a nonzero coefficient. Even though x⁴ is not the first term written, it is the highest-power term, so the degree is 4. This polynomial is not in standard form — the degree is determined by the highest power present, not the first term written."
+  explanation: "The greatest exponent is 4, although its term stands second. The 5 is a number in front, and 3 is only the first exponent."
 
-- question: "A degree-4 polynomial always has exactly 4 x-intercepts."
+- question: "A polynomial of degree 4 always has exactly 4 x-intercepts."
   type: true-false
   answer: false
-  explanation: "The degree gives the maximum number of real x-intercepts, not the exact count. A degree-4 polynomial can have 0, 1, 2, 3, or 4 real x-intercepts. For example, f(x) = x⁴ + 1 has no real x-intercepts because x⁴ + 1 > 0 for all real x. Some intercepts may be complex (non-real) or repeated."
+  explanation: "Four is the most. The graph of x⁴ + 1 has none, and x⁴ has one."
 
-- question: "What is the degree and leading coefficient of p(x) = (x + 2)(x - 1)(x + 3)? You do not need to fully expand."
+- question: "What are the degree and the leading coefficient of (x + 2)(x − 1)(x + 3)? You need not multiply everything out."
   type: short-answer
-  answer: "Degree: 3. Leading coefficient: 1."
-  explanation: "The highest-degree term comes from multiplying the leading x from each factor: x · x · x = x³. The coefficient of x³ is 1 (since each factor contributes a coefficient of 1). With three linear factors multiplied together, the degree must be 3. You can read off both values without expanding the entire product."
+  answer: "degree 3, leading coefficient 1"
+  explanation: "The greatest term is x · x · x = x³, and nothing else reaches the third power."
 ```
 
 ## Explainer
 
-You've worked extensively with quadratics — polynomials of degree 2. Polynomial functions generalize this: they're sums of terms where each term is a constant times a non-negative integer power of x, and the degree is just the highest power that appears. The degree and leading coefficient are the two most important numbers for understanding a polynomial's shape and behavior.
+A square with side x has the area x². A cube with edge x has the volume x³. Add such powers together, each times a number, and you get something like x³ + 2x² − 5.
 
-The **degree** tells you the maximum complexity of the graph. A linear polynomial (degree 1) is a straight line. A quadratic (degree 2) is a parabola — one possible "hill" or "valley." A cubic (degree 3) can have up to two turning points. Each additional degree adds the possibility of one more turning point and one more x-intercept. The degree sets an upper bound, not a guarantee: a degree-4 polynomial can have 0, 2, or 4 real x-intercepts (always even for even degrees if the leading coefficient is positive and constant term is positive — but the key idea is that the exact count can vary).
+That is a **polynomial**: a sum of numbers times whole powers of x. The exponents may be 0, 1, 2 and so on. So 1/x, √x and 2ˣ are not allowed. Fractions and roots are fine as numbers in front.
 
-The **leading coefficient** is the coefficient of the highest-degree term, once the polynomial is in standard form (highest power first). For 3x − 2x² + x⁴, written in standard form as x⁴ − 2x² + 3x, the leading coefficient is 1. For −5x³ + 2x − 1, it's −5. The sign and magnitude of the leading coefficient controls **end behavior** — what happens to the graph as x → +∞ and x → −∞ — which you'll study next.
+The **degree** is the greatest exponent that is left after you combine like terms. The **leading coefficient** is the number before that power, with its sign. It helps to write the greatest power first.
 
-A common source of confusion: when a polynomial is not in standard form, or when terms need to be combined, the leading term isn't obvious. For p(x) = 3x³ + x³ − 2x², you must first combine like terms: 4x³ − 2x², so the degree is 3 and the leading coefficient is 4. Similarly, when a polynomial is given as a product of factors like (x + 2)(x − 1)(x + 3), you can find the degree (3, since three linear factors multiply together) and leading coefficient (1, from x · x · x) without fully expanding.
+Some degrees have names. Degree 1 is linear, degree 2 is quadratic and degree 3 is cubic.
 
-The vocabulary — linear, quadratic, cubic, quartic, quintic — gives names to degrees 1 through 5. Each is worth graphing at least once to build a visual sense of how the degree shapes the curve. A cubic always has opposite end behaviors (one end up, one end down); an even-degree polynomial has the same end behavior on both sides (both up or both down depending on the leading coefficient's sign). These patterns all trace back to the degree and leading coefficient.
+In a product, you multiply the greatest terms. So the degrees add.
+
+**One example from start to end.** Find the degree and leading coefficient of (3 − 2x)(x² + 4x) + 5x.
+
+The greatest terms in the parentheses are −2x and x². Their product is −2x³. So the degree is 3 and the leading coefficient is −2.
+
+Check by multiplying everything out: 3x² + 12x − 2x³ − 8x² + 5x. Combined, this is −2x³ − 5x² + 17x. It agrees.
+
+The degree also limits the graph. With degree n, there are at most n places where it meets the x-axis, called x-intercepts. There are at most n − 1 **turning points**, the tops of hills and bottoms of valleys.
+
+These are limits, not counts. Look at degree 4. The graph of x⁴ + 1 has no x-intercept. The graph of x⁴ has one. The graph of x²(x − 1)(x − 2) has three.
+
+So when a graph shows three x-intercepts, you know the degree is at least 3. It may well be higher. You cannot read the exact degree from the crossings alone.

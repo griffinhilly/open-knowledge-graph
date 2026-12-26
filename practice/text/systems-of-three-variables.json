@@ -1,0 +1,173 @@
+{
+ "title": "Three equations, three letters",
+ "intro": "You are learning to find three numbers that make three equations true at once.",
+ "errors": {
+  "adds-where-it-should-subtract": {
+   "means": "You used the wrong sign between the equations. Equal signs call for subtracting, opposite ones for adding.",
+   "next": "Watch the letter you want to lose."
+  },
+  "checks-two-equations-only": {
+   "means": "Your triple fits only some equations. It must fit all three.",
+   "next": "Put it into the one you left out."
+  },
+  "does-not-match-the-numbers-first": {
+   "means": "The letter does not cancel yet. Its numbers must be equal or opposite.",
+   "next": "Multiply one equation first."
+  },
+  "expects-one-solution-every-time": {
+   "means": "There is not always one solution. Equations can repeat or contradict each other.",
+   "next": "Compare their left sides."
+  },
+  "gives-an-answer-where-there-is-none": {
+   "means": "You gave a number although nothing fits.",
+   "next": "Put it back into every equation."
+  },
+  "gives-the-price-of-another-thing": {
+   "means": "Your number belongs to another letter.",
+   "next": "Write a letter for each thing and check which is asked."
+  },
+  "misses-the-real-slip": {
+   "means": "You named a step that is right, or passed over the wrong one.",
+   "next": "Compare each line with the line above it."
+  },
+  "mixes-up-none-and-many": {
+   "means": "You took one case for the other. 0 = 5 is never true, and 0 = 0 is always true.",
+   "next": "Read the line aloud and ask if it is true."
+  },
+  "mixes-up-two-terms": {
+   "means": "You took one word or number for the one beside it.",
+   "next": "Say in your own words what each one means."
+  },
+  "picks-a-system-with-one-solution": {
+   "means": "Your system fits the claim. A counterexample must break it.",
+   "next": "Solve the one you picked."
+  },
+  "removes-another-letter": {
+   "means": "You removed two different letters. Both new equations must hold the same two.",
+   "next": "Write down which letters are left."
+  },
+  "slips-in-the-arithmetic": {
+   "means": "Your plan may be right, but one product or sum is off.",
+   "next": "Work that step out again on paper."
+  },
+  "starts-where-two-letters-are-unknown": {
+   "means": "You began with too many unknown letters. Begin where only one stands.",
+   "next": "Count the letters in each equation."
+  },
+  "stops-after-the-first-check": {
+   "means": "You looked at one equation only. All three must be true at once.",
+   "next": "Go through them one by one."
+  },
+  "takes-0-equals-0-for-the-whole-answer": {
+   "means": "0 = 0 tells only that two equations agree.",
+   "next": "Look at the third equation."
+  },
+  "trusts-a-rule-that-fails": {
+   "means": "You took a statement as true in every case. It holds only in some.",
+   "next": "Look for one case where it fails."
+  },
+  "uses-the-same-pair-twice": {
+   "means": "You used the same two equations again. That gives the same result.",
+   "next": "Bring in the third equation."
+  }
+ },
+ "tasks": {
+  "from-the-short-one-up": {
+   "title": "From the short one up",
+   "about": "This checks that you can solve from the shortest equation upward. Type x, y and z in this order, with commas."
+  },
+  "one-none-or-many": {
+   "title": "One, none or many",
+   "about": "This checks how many solutions there are. Tap one of three choices."
+  },
+  "three-at-once": {
+   "title": "Three at once",
+   "about": "This checks triples, the steps of the plan, special cases and common slips."
+  },
+  "three-secret-numbers": {
+   "title": "Three secret numbers",
+   "materials": "Paper and a pencil.",
+   "setup": "Write three clues at the top: {a}, then {b}, then {c}.",
+   "say": "Take the second clue away from the first. Check: {r}.\nPut y into the first and third clue, so two letters are left.\nSolve these two and write x, y and z. Put them into all three clues, and check: the numbers were {s}.\nNow use {k} in place of the third clue. It is the sum of the first two. Try to solve again. What happens?\nMake up three clues of your own for three secret numbers. Keep them for tomorrow or give them to a partner.",
+   "watch": [
+    {
+     "see": "If one clue does not come out:",
+     "means": "A sign or a sum went wrong on the way.",
+     "next": "Check clue by clue where it leaves the track."
+    },
+    {
+     "see": "If you reach 0 = 0 with the new clue:",
+     "means": "It says nothing that the first two did not say.",
+     "next": "Find a second set of three numbers that fits all three."
+    },
+    {
+     "see": "If your own clues have more than one answer:",
+     "means": "One of them may follow from the others.",
+     "next": "Change one number in it, or one sign."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "thr.i1": "Which triple (x, y, z) fits? Tap one. Then tap the check mark.",
+  "thr.i1.why": "x and y are equal and make 4 together.",
+  "thr.i2": "Which triple (x, y, z) fits? Tap one. Then tap the check mark.",
+  "thr.i2.why": "All three sums must come out: 5, 7, 6.",
+  "thr.i3": "Does it fit all three? Tap one. Then tap the check mark.",
+  "thr.i3.why": "1 + 2 + 3, then 2 − 2 + 3, then 1 + 4 − 3.",
+  "thr.i4": "Does it fit all three? Tap one. Then tap the check mark.",
+  "thr.i4.why": "4 + 3 + 2 = 9 and 4 − 3 + 2 = 3, but 4 + 3 − 2 = 5.",
+  "thr.i5": "What do you get from Eq. 1 − Eq. 2? Tap one. Then tap the check mark.",
+  "thr.i5.why": "x and z drop out, y − (−y) is 2y.",
+  "thr.i6": "What do you get from Eq. 1 + Eq. 2? Tap one. Then tap the check mark.",
+  "thr.i6.why": "y − y is 0. The rest is added.",
+  "thr.i7": "How do you remove z? Tap one. Then tap the check mark.",
+  "thr.i7.why": "2z + 2 · (−z) = 0.",
+  "thr.i8": "What do you do next? Tap one. Then tap the check mark.",
+  "thr.i8.why": "You need two equations with the same two letters.",
+  "thr.i9": "Why does this not help? Tap one. Then tap the check mark.",
+  "thr.i9.why": "One has x and y, the other y and z. Together that is still three letters.",
+  "thr.i10": "What do you do next? Tap one. Then tap the check mark.",
+  "thr.i10.why": "z is still missing. Any equation that holds z will do.",
+  "thr.i11": "How do you check it? Tap one. Then tap the check mark.",
+  "thr.i11.why": "A slip can hide in an equation that you did not use at the end.",
+  "thr.i12": "What does it mean? Tap one. Then tap the check mark.",
+  "thr.i12.why": "No numbers can make 0 equal to 5. So no triple fits all equations.",
+  "thr.i13": "Subtracting the first two gives 0 = 0. How many solutions are there? Tap one. Then tap the check mark.",
+  "thr.i13.why": "The same sum cannot be 1 and 2. A line 0 = 0 alone does not settle it.",
+  "thr.i14": "How many solutions are there? Tap one. Then tap the check mark.",
+  "thr.i14.why": "The second equation says the same as the first. (1, 1, 1) fits, and so does (0, 0, 3).",
+  "thr.i15": "How many solutions are there? Tap one. Then tap the check mark.",
+  "thr.i15.why": "First minus second gives x − z = 0. That cannot also be 1.",
+  "thr.i16": "Which system shows that Ida is wrong? Tap one. Then tap the check mark.",
+  "thr.i16.why": "x cannot be 1 and 2. The other two have one solution each.",
+  "thr.i17": "Can there be just one solution? Tap one. Then tap the check mark.",
+  "thr.i17.why": "Two sheets in space never meet in just one point. They meet in a line, or not at all, or they are the same.",
+  "thr.i18": "What is a solution then? Tap one. Then tap the check mark.",
+  "thr.i18.why": "All three equations are true there.",
+  "thr.i19": "Which case does this show? Tap one. Then tap the check mark.",
+  "thr.i19.why": "The three flat sheets share only the corner point.",
+  "thr.i20": "Which case do these three sheets show? Tap one. Then tap the check mark.",
+  "thr.i20.why": "They are parallel and never meet.",
+  "thr.i21": "Which case do they show? Tap one. Then tap the check mark.",
+  "thr.i21.why": "They share the whole line of the spine.",
+  "thr.i22": "What does the pear cost? Tap one. Then tap the check mark.",
+  "thr.i22.why": "The plum is 6 − 5 = 1, so the pear is 3 − 1 = 2. The apple is 3.",
+  "thr.i23": "What are they? Tap one. Then tap the check mark.",
+  "thr.i23.why": "x + 2x + 3x = 6x = 12.",
+  "thr.i24": "Which equation tells the worth? Tap one. Then tap the check mark.",
+  "thr.i24.why": "Each coin counts with its worth. The number of coins is x + y + z = 8.",
+  "thr.i25": "What went wrong? Tap one. Then tap the check mark.",
+  "thr.i25.why": "x drops out, y − (−y) = 2y, z − 2z = −z: 2y − z = 1.",
+  "thr.i26": "What went wrong? Tap one. Then tap the check mark.",
+  "thr.i26.why": "Take 6 away on both sides: 2y = 6, y = 3.",
+  "thr.i27": "What went wrong? Tap one. Then tap the check mark.",
+  "thr.i27.why": "Both sides are multiplied: 2x + 2y − 2z = 8.",
+  "thr.i28": "In which order do you find them? Tap one. Then tap the check mark.",
+  "thr.i28.why": "Start where only one letter stands: z = 2, y = 3, x = 4.",
+  "thr.i29": "Why do you need three points? Tap one. Then tap the check mark.",
+  "thr.i29.why": "Each point gives one equation for a, b and c.",
+  "thr.i30": "What follows at once? Tap one. Then tap the check mark.",
+  "thr.i30.why": "The difference of the two equations is z = 0."
+ }
+}

@@ -1,0 +1,185 @@
+{
+ "title": "Complex numbers",
+ "intro": "You are learning about i, a new number whose square is −1, and about the numbers built with it.",
+ "errors": {
+  "doubts-a-true-statement": {
+   "means": "You said no to a statement that holds, maybe because it looked odd.",
+   "next": "Test the statement with small numbers."
+  },
+  "gives-the-i-as-well": {
+   "means": "You named the imaginary part together with i. The part is only the number in front.",
+   "next": "Cover the letter i and read the number."
+  },
+  "goes-the-wrong-way-on-an-axis": {
+   "means": "You mixed up a direction. The real part goes across, and the imaginary part goes up or down.",
+   "next": "Say each part with its direction before you pick."
+  },
+  "halves-under-the-root": {
+   "means": "You halved a number where its root was needed.",
+   "next": "Square your answer and see whether you get the number back."
+  },
+  "is-one-step-off-in-the-round": {
+   "means": "You stopped one place too early or too late in the round of four powers.",
+   "next": "Divide the exponent by 4 and use the remainder."
+  },
+  "joins-the-two-parts": {
+   "means": "You added the real part to the imaginary part. They are two kinds, like 3 and 5x.",
+   "next": "Put x in place of i and look again."
+  },
+  "keeps-real-and-complex-apart": {
+   "means": "A real number is also complex, with 0 as its imaginary part.",
+   "next": "Write 7 as 7 + 0i."
+  },
+  "leaves-out-the-i": {
+   "means": "You gave a real number where i is needed.",
+   "next": "Square your answer. A real square is never negative."
+  },
+  "looks-for-i-on-the-number-line": {
+   "means": "You looked for i among the real numbers. No real number has a negative square.",
+   "next": "Square the number that stands at that place."
+  },
+  "loses-the-sign-of-a-part": {
+   "means": "You lost a minus sign. The sign belongs to its part.",
+   "next": "Write 4 − 7i as 4 + (−7)i and read each part."
+  },
+  "misses-the-real-slip": {
+   "means": "You named a step that is right, or passed over the wrong one.",
+   "next": "Compare each line with the line above it."
+  },
+  "mixes-up-two-terms": {
+   "means": "You took one word or number for the one beside it.",
+   "next": "Say in your own words what each one means."
+  },
+  "multiplies-instead-of-raising": {
+   "means": "You multiplied i by the exponent. A power means i times i, again and again.",
+   "next": "Write the factors out."
+  },
+  "puts-the-minus-in-front": {
+   "means": "You moved the minus out of the root to the front.",
+   "next": "Square your answer. You must get the number under the root."
+  },
+  "says-none-too-soon": {
+   "means": "There is an answer, although it may look unusual.",
+   "next": "Put a few numbers in and look again."
+  },
+  "swaps-real-and-imaginary-part": {
+   "means": "You took one part for the other. The part without i is the real one.",
+   "next": "Write the number as a + bi, with a 0 for a missing part."
+  },
+  "takes-any-minus-for-an-i": {
+   "means": "You wrote i because you saw a minus. It is needed only for a minus under the root.",
+   "next": "Look at what stands under the root."
+  },
+  "takes-i-for-an-unknown": {
+   "means": "You treated i as a letter to solve for. It is one fixed number.",
+   "next": "Compare i with π, which is also fixed."
+  },
+  "takes-i-squared-as-one-here": {
+   "means": "You made the square of i positive.",
+   "next": "Say the rule aloud: i squared is −1."
+  },
+  "trusts-a-rule-that-fails": {
+   "means": "You took a statement as true in every case. It holds only in some.",
+   "next": "Look for one case where it fails."
+  }
+ },
+ "tasks": {
+  "round-the-four-powers": {
+   "title": "Powers of i",
+   "about": "This checks that you can find a high power of i. Type 1, -1, i or -i."
+  },
+  "add-like-with-like": {
+   "title": "Add like with like",
+   "about": "This checks that you can add complex numbers. Type the plain number first, such as 4-3i. No spaces are needed."
+  },
+  "what-i-can-do": {
+   "title": "What i can do",
+   "about": "This checks that you can use i for roots, powers, parts and points."
+  },
+  "quarter-turns": {
+   "title": "Turn an arrow with i",
+   "materials": "Squared paper, a strip of paper a little longer than 4 squares, a pencil.",
+   "setup": "Draw two axes that cross in the middle. Write numbers across, i, 2i, 3i, 4i going up, and −i, −2i, −3i, −4i going down. Draw an arrow on the strip and lay it from the middle to {p}.",
+   "say": "Your arrow shows the number {s}. Multiply {s} by i and mark the answer on the page. Hold the strip at the middle and turn it to the new point. How far did it turn, and which way?\nMultiply by i three more times and mark each answer. Check your marks: {v}. After how many turns are you back?\nUse the turns to find {w}. Check: it is {a}.\nWrite two sentences: why does multiplying by i twice turn {s} into its opposite?",
+   "watch": [
+    {
+     "see": "If your arrow gets longer:",
+     "means": "Multiplying by i changes the direction only, and the length stays.",
+     "next": "Mark the answer as far from the middle as before."
+    },
+    {
+     "see": "If you turn to the right, like a clock:",
+     "means": "The way around got mixed up.",
+     "next": "Find {s} times i on the upward axis and turn toward it."
+    },
+    {
+     "see": "When every turn is a quarter turn:",
+     "means": "Two quarter turns are a half turn, to the opposite number, because i² = −1.",
+     "next": "Find the power that gives three quarter turns."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "imi.i1": "Which one is equal to it? Tap one. Then tap the check mark.",
+  "imi.i1.why": "5i times 5i is 25 · i² = −25.",
+  "imi.i2": "Which one is equal to it? Tap one. Then tap the check mark.",
+  "imi.i2.why": "−7 times −7 is 49, not −49. The square of 7i is −49.",
+  "imi.i3": "Which one is equal to it? Tap one. Then tap the check mark.",
+  "imi.i3.why": "The minus stands outside the root. So it is the opposite of 4, and no i is needed.",
+  "imi.i4": "Which one is equal to it? Tap one. Then tap the check mark.",
+  "imi.i4.why": "−8 = 4 · 2 · (−1), and the roots are 2, √2 and i.",
+  "imi.i5": "What is the imaginary part? Tap one. Then tap the check mark.",
+  "imi.i5.why": "The imaginary part is the real number in front of i, with its sign.",
+  "imi.i6": "What is the real part? Tap one. Then tap the check mark.",
+  "imi.i6.why": "The real part is the number without i.",
+  "imi.i7": "What is the real part? Tap one. Then tap the check mark.",
+  "imi.i7.why": "5i is 0 + 5i.",
+  "imi.i8": "What is the imaginary part? Tap one. Then tap the check mark.",
+  "imi.i8.why": "−3 is −3 + 0i. Every real number is also a complex number.",
+  "imi.i9": "Which one is equal to it? Tap one. Then tap the check mark.",
+  "imi.i9.why": "That is how i is defined.",
+  "imi.i10": "Which one is equal to it? Tap one. Then tap the check mark.",
+  "imi.i10.why": "i³ = i² · i = −1 · i.",
+  "imi.i11": "Which one is equal to it? Tap one. Then tap the check mark.",
+  "imi.i11.why": "i⁴ = i² · i² = (−1)(−1).",
+  "imi.i12": "Which one is equal to it? Tap one. Then tap the check mark.",
+  "imi.i12.why": "100 is 25 times 4, so you make 25 full rounds.",
+  "imi.i13": "Which one is equal to it? Tap one. Then tap the check mark.",
+  "imi.i13.why": "i⁷ has the remainder 3 when 7 is divided by 4, so it is i³.",
+  "imi.i14": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "imi.i14.why": "(−3i)² = 9i² = −9 as well.",
+  "imi.i15": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "imi.i15.why": "x² = −16. The square of 4i is −16.",
+  "imi.i16": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "imi.i16.why": "x² = 9 has two real solutions. No i is needed.",
+  "imi.i17": "Is Lee right? Tap one. Then tap the check mark.",
+  "imi.i17.why": "i is always the same number, as π is. Its square is −1.",
+  "imi.i18": "Is Ada right? Tap one. Then tap the check mark.",
+  "imi.i18.why": "7 is 7 + 0i.",
+  "imi.i19": "For which numbers is this true? Tap one. Then tap the check mark.",
+  "imi.i19.why": "The square of i is −1, but i is not real.",
+  "imi.i20": "Where does it stand on the number line? Tap one. Then tap the check mark.",
+  "imi.i20.why": "The line holds the real numbers. i needs a second axis.",
+  "imi.i21": "Which point is it? Tap one. Then tap the check mark.",
+  "imi.i21.why": "Across 3, up 2.",
+  "imi.i22": "Which number is it? Tap one. Then tap the check mark.",
+  "imi.i22.why": "Nothing across, 4 down.",
+  "imi.i23": "Which one lies left of the middle and above it? Tap one. Then tap the check mark.",
+  "imi.i23.why": "A negative real part goes left. A positive imaginary part goes up.",
+  "imi.i24": "What went wrong? Tap one. Then tap the check mark.",
+  "imi.i24.why": "6i² = 6 · (−1) = −6.",
+  "imi.i25": "What is missing? Tap one. Then tap the check mark.",
+  "imi.i25.why": "(−6i)² = 36i² = −36 too.",
+  "imi.i26": "Can you join the two parts into one number? Tap one. Then tap the check mark.",
+  "imi.i26.why": "Real and imaginary parts stay apart, like terms with x and plain numbers.",
+  "imi.i27": "Choose one. Tap one. Then tap the check mark.",
+  "imi.i27.why": "(4i)² = 16 · (−1) = −16. The other two are above 0.",
+  "imi.i28": "What is right? Tap one. Then tap the check mark.",
+  "imi.i28.why": "They are √2 · i and −√2 · i. No real number fits.",
+  "imi.i29": "How many different values are in this list? Tap one. Then tap the check mark.",
+  "imi.i29.why": "1, i, −1, −i, and then it starts again.",
+  "imi.i30": "What is right? Tap one. Then tap the check mark.",
+  "imi.i30.why": "0 + 2i is 2i, and its square is −4."
+ }
+}

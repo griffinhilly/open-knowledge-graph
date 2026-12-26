@@ -25,62 +25,94 @@ status: validated
 # Conic Sections: Circles
 
 ## Core Idea
-A circle is the set of all points at a fixed distance (radius r) from a center point (h, k). The standard form equation is (x-h)^2 + (y-k)^2 = r^2. The general form x^2 + y^2 + Dx + Ey + F = 0 can be converted to standard form by completing the square in both x and y. A circle is a special conic section (a degenerate ellipse where both axes are equal). Two circles can intersect in 0, 1, or 2 points.
+A circle is made of all points that have the same distance from one center, (h, k). That distance is the radius, r. The distance formula, squared, gives the equation (x − h)² + (y − k)² = r².
+
+The numbers in the parentheses have the opposite sign of the center. So x + 5 means that the center has x = −5. The right side is the radius squared, so take its root. A long form such as x² + y² − 6x + 4y = 3 turns into this form when you complete two squares.
 
 ## How It's Best Learned
-Start from the distance formula definition: sqrt((x-h)^2 + (y-k)^2) = r, then square both sides. Practice writing equations given center and radius, and identifying center and radius from equations. Convert from general form to standard form by completing the square. Graph circles and find intersection points with lines.
+1. Draw the circle around (0, 0) with radius 5. Check that (3, 4), (−4, 3) and (0, 5) fit x² + y² = 25.
+2. Move the center to (2, −1). The equation becomes (x − 2)² + (y + 1)² = 25.
+3. Read equations backward. For which x and y are the squares 0? That point is the center.
+4. Test points. A sum of squares below r² is inside, and above r² is outside.
+5. For a long form, put the x-terms together and the y-terms together. Complete both squares, and add both numbers on the right too.
+
+If you are stuck, draw the right triangle from the center to the point.
 
 ## Common Misconceptions
-- Forgetting to square the radius on the right side (writing r instead of r^2).
-- Not completing the square correctly when converting from general form.
-- Thinking (x-3)^2 + (y+2)^2 = 16 has center (3, 2) instead of (3, -2).
-- Confusing the equation of a circle with that of an ellipse.
+- “(x − 3)² + (y + 2)² = 16 has the center (3, 2).” The center is (3, −2), because both squares are 0 there.
+- “That circle has the radius 16.” The number 16 is r², so r = 4.
+- “I add 9 on the left and go on.” Add 9 on the right side as well.
+- “Every equation with x² and y² is a circle.” The curve x² + 4y² = 16 is not one. And x² + y² = −4 has no point at all.
 
 ## Questions
 
 ```yaml
-- question: "What are the center and radius of the circle (x − 4)² + (y + 3)² = 25?"
+- question: "What are the center and the radius of (x − 4)² + (y + 3)² = 25?"
   type: multiple-choice
   options:
-    - "Center (4, 3), radius 25"
-    - "Center (−4, −3), radius 5"
-    - "Center (4, −3), radius 5"
-    - "Center (4, 3), radius 5"
+    - "(4, 3) and 5"
+    - "(−4, 3) and 5"
+    - "(4, −3) and 5"
+    - "(4, −3) and 25"
   answer: 2
-  explanation: "The standard form is (x − h)² + (y − k)² = r². Matching: (x − 4)² tells us h = 4. The y-term is (y + 3)² = (y − (−3))², so k = −3. The radius is √25 = 5, not 25. Option D is the most common mistake — reading the y-coordinate as +3 instead of −3 because the equation shows '+3' inside the parentheses. The rule: the center's coordinate is the value you *subtract from* the variable to get the expression inside the parentheses, so (y + 3) = (y − (−3)) means y-coordinate is −3."
+  explanation: "Both squares are 0 at (4, −3). The right side is r² = 25, so r = 5. The number 25 is the square of the radius."
 
-- question: "A circle passes through all points exactly 6 units from (−2, 5). Which equation represents this circle?"
+- question: "Which equation describes all points 6 units from (−2, 5)?"
   type: multiple-choice
   options:
     - "(x + 2)² + (y − 5)² = 6"
-    - "(x − 2)² + (y + 5)² = 36"
     - "(x + 2)² + (y − 5)² = 36"
+    - "(x − 2)² + (y + 5)² = 36"
     - "(x − 2)² + (y + 5)² = 6"
-  answer: 2
-  explanation: "The center is (−2, 5), giving (x − (−2))² + (y − 5)² = (x + 2)² + (y − 5)². The radius is 6, so the right side is r² = 36, not 6. Option A uses the correct center but forgets to square the radius — the most common arithmetic error. Options B and D have the center signs flipped: center (−2, 5) requires (x + 2)² and (y − 5)², not (x − 2)² and (y + 5)²."
+  answer: 1
+  explanation: "At (−2, 5) both squares are 0, and 6² = 36. The other equations turn the signs or forget to square the 6."
 
-- question: "The equation (x − 3)² + (y + 2)² = 16 represents a circle with center (3, 2) and radius 16."
+- question: "The circle (x − 3)² + (y + 2)² = 16 has center (3, 2) and radius 16."
   type: true-false
   answer: false
-  explanation: "Two errors are packed into this statement. First, the center's y-coordinate is −2, not 2: (y + 2)² = (y − (−2))² means k = −2. Second, the radius is √16 = 4, not 16. The right side of the standard form equation is r², so you must take the square root to find r. These are the two most common circle equation errors: misreading the sign of the center and forgetting to take the square root of the right side."
+  explanation: "There are two slips. The center is (3, −2), and the radius is √16 = 4."
 
-- question: "The standard form of a circle's equation, (x − h)² + (y − k)² = r², is derived directly from the distance formula by squaring both sides of the equation for all points at distance r from center (h, k)."
+- question: "The equation of a circle is the Pythagorean theorem for the distance from the center."
   type: true-false
   answer: true
-  explanation: "The derivation is direct: start with the geometric definition (all points (x, y) at distance r from (h, k)), apply the distance formula (√((x−h)² + (y−k)²) = r), and square both sides to get (x−h)² + (y−k)² = r². This is not a formula to memorize in isolation — it is the algebraic encoding of the geometric definition. Understanding this origin makes sign errors less likely: you know the equation says 'the distance from (x, y) to (h, k) equals r,' which tells you exactly where h and k appear and why the right side is r² not r."
+  explanation: "The lengths x − h and y − k are the short sides, and r is the longest: (x − h)² + (y − k)² = r²."
 
-- question: "Explain why the x-coordinate of the center in (x + 5)² + (y − 2)² = 36 is −5, not 5. Use the geometric definition of a circle in your explanation."
+- question: "Why is the center of (x + 5)² + (y − 2)² = 36 at x = −5 and not at 5?"
   type: short-answer
-  answer: "A circle is the set of all points at distance r from the center (h, k). The distance formula gives √((x−h)² + (y−k)²) = r, and squaring both sides gives (x−h)² + (y−k)² = r². The term (x + 5)² must match the form (x − h)², so we rewrite it: (x + 5)² = (x − (−5))², revealing that h = −5. The center's x-coordinate is the value you subtract from x to get the expression — here, you subtract −5, so the center is at x = −5. Reading (x + 5)² as 'center at x = 5' confuses the sign because the standard form subtracts h, so a positive term inside means a negative center coordinate."
-  explanation: "This sign confusion is responsible for most errors in circle problems. The key habit is to rewrite the term in standard form before reading the center: always express as (x − h)², never read h directly from the coefficient. If the equation shows (x + 5), rewrite it as (x − (−5)) before identifying h = −5. The same logic applies to y: (y − 2)² directly gives k = 2, while (y + 3)² = (y − (−3))² gives k = −3."
+  answer: "The equation measures x − h, the way from the center. The term x + 5 is x − (−5), so h = −5. At the center both squares are 0."
+  explanation: "Test it: at x = −5 the first square is 0, but at x = 5 it is 100."
 ```
 
 ## Explainer
 
-A circle is defined geometrically as the set of all points equidistant from a fixed center. Translating that into algebra uses the distance formula you already know: the distance from (x, y) to center (h, k) is sqrt((x − h)² + (y − k)²). Setting this equal to r and squaring both sides gives the **standard form** (x − h)² + (y − k)² = r². This equation is not a formula to memorize in isolation — it is a direct algebraic encoding of the geometric definition.
+Take the point (3, 4). How far is it from (0, 0)? Go 3 across and 4 up, and you have a right triangle. The distance is √(9 + 16) = 5.
 
-Reading the equation correctly requires attention to signs. In (x − 3)² + (y + 2)² = 25, the center is (3, −2), not (3, 2). The y-term is (y − (−2))², so the y-coordinate of the center is −2. The radius is sqrt(25) = 5, not 25. These errors are the most common pitfalls, so it helps to always read the equation as "subtract h from x" and "subtract k from y" before identifying the center, then take the square root to find r.
+The points (4, 3), (−3, 4) and (0, 5) are also 5 away. All of them fit one equation:
 
-The **general form** x² + y² + Dx + Ey + F = 0 looks nothing like standard form, but your prerequisite skill — completing the square — converts it directly. Group the x-terms and y-terms, complete each square by adding (D/2)² and (E/2)² to both sides, then read off center and radius. For example: x² + y² − 6x + 4y − 3 = 0 → (x² − 6x + 9) + (y² + 4y + 4) = 3 + 9 + 4 → (x − 3)² + (y + 2)² = 16. Center (3, −2), radius 4. Completing the square in both variables simultaneously is the core algebraic technique for this conversion.
+x² + y² = 25
 
-As a **conic section**, a circle arises when a plane cuts a cone perpendicular to its axis. It is a special case of an ellipse — one where both axes are equal. This framing sets up the broader family you will study next: ellipses, parabolas, and hyperbolas each arise from tilting the cutting plane at a different angle. The circle is the most symmetric case, which is why it serves as the entry point into conics; its equation is the simplest, and the completing-the-square technique you practice here carries over unchanged to all the others.
+That is the equation of the circle with radius 5 around (0, 0). A **circle** is all points at one distance from its **center**. That distance is the **radius**.
+
+For another center (h, k), measure from there:
+
+(x − h)² + (y − k)² = r²
+
+**Reading an equation.** Ask where both squares are 0. In (x − 3)² + (y + 2)² = 16, that happens at (3, −2). So this point is the center. The right side is r², so the radius is 4.
+
+**Testing a point.** Put it into the left side. A sum below r² means the point is inside. A sum above r² means it is outside.
+
+**One example from start to end.** Find the center and radius of x² + y² − 6x + 4y − 3 = 0.
+
+Put the x-terms together and the y-terms together, and move the 3:
+
+x² − 6x + y² + 4y = 3
+
+Now complete both squares. Add 9 and 4 on both sides:
+
+(x − 3)² + (y + 2)² = 16
+
+The center is (3, −2), and the radius is 4. Check with the point (7, −2), which is 4 to the right of the center. In the first equation it gives 49 + 4 − 42 − 8 − 3 = 0, so it fits.
+
+Not every such equation is a circle. If the right side becomes 0, you get one point. If it is below 0, you get nothing.
+
+You also see a circle when you cut a cone level. That is why it belongs to the **conic sections**, the curves cut from a cone.

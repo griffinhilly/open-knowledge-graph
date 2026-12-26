@@ -1,0 +1,169 @@
+{
+ "title": "Circles and their equations",
+ "intro": "You are learning how one equation describes a circle. You will read its center and radius and test where a point lies.",
+ "errors": {
+  "adds-steps-instead-of-squares": {
+   "means": "You added the way across and the way up. The distance is the slanted side.",
+   "next": "Square both ways, add the squares and then compare."
+  },
+  "compares-the-wrong-way": {
+   "means": "You mixed up inside and outside. A sum below r² means inside.",
+   "next": "Work out the sum of the two squares first."
+  },
+  "completes-on-one-side-only": {
+   "means": "The right side did not get both added numbers.",
+   "next": "List what you added on the left, and add it on the right."
+  },
+  "doubles-or-halves-instead": {
+   "means": "You doubled or halved a number that had to be squared.",
+   "next": "Work out r · r."
+  },
+  "forgets-to-halve-the-middle": {
+   "means": "You put the whole number in front of x into the parentheses. Only half of it goes there.",
+   "next": "Multiply your square out and compare."
+  },
+  "goes-the-wrong-way-from-the-center": {
+   "means": "You went from the center in another direction than the question names.",
+   "next": "Draw the center and point the way asked for."
+  },
+  "leaves-the-number-in-front-here": {
+   "means": "You did not divide first. x² and y² must stand alone.",
+   "next": "Divide every part by the number in front."
+  },
+  "misses-the-real-slip": {
+   "means": "You named a step that is right, or passed over the wrong one.",
+   "next": "Compare each line with the line above it."
+  },
+  "mixes-up-r-and-r-squared": {
+   "means": "You took the radius for its square, or the square for the radius.",
+   "next": "The right side is r · r. Take the root or square it."
+  },
+  "mixes-up-two-terms": {
+   "means": "You took one word or number for the one beside it.",
+   "next": "Say in your own words what each one means."
+  },
+  "mixes-up-zero-and-below-zero": {
+   "means": "A right side of 0 leaves one point. Below 0 it leaves no point.",
+   "next": "Ask which points are at distance 0."
+  },
+  "picks-two-points-side-by-side": {
+   "means": "Your two points have different x-values. To break a function, one x needs two y-values.",
+   "next": "Look for points that lie straight above each other."
+  },
+  "says-none-too-soon": {
+   "means": "There is an answer, although it may look unusual.",
+   "next": "Put a few numbers in and look again."
+  },
+  "squares-the-diameter": {
+   "means": "You used the way across the whole circle. The radius is half of it.",
+   "next": "Ask how far it is from the center to the edge."
+  },
+  "takes-a-negative-for-a-square": {
+   "means": "You let a sum of squares be negative. Squares are 0 or more.",
+   "next": "Try any point and work out the left side."
+  },
+  "trusts-a-rule-that-fails": {
+   "means": "You took a statement as true in every case. It holds only in some.",
+   "next": "Look for one case where it fails."
+  }
+ },
+ "tasks": {
+  "center-and-radius": {
+   "title": "Center and radius",
+   "about": "This checks that you can read a circle equation. Type the center as x and y with a comma. Type the radius as a number."
+  },
+  "two-corners-to-fill": {
+   "title": "Complete the square",
+   "about": "This checks that you can find the number that completes a square. Type a number."
+  },
+  "circle-or-not": {
+   "title": "Circle or not",
+   "about": "This checks equations, centers, radii and points on, inside or outside a circle."
+  },
+  "circle-from-four-corners": {
+   "title": "Draw a circle from its equation",
+   "materials": "Squared paper, a pencil, a narrow strip of cardboard about 10 squares long.",
+   "setup": "Draw two axes from −8 to 8, one square for each unit. The equation is {e}.",
+   "say": "Read the center and the radius. Mark the center and check it: {c}, radius 5.\nMake two holes in the strip with the pencil point, 5 squares apart. Hold one on the center and draw with the pencil in the other.\nCount 3 and 4 squares from the center to reach a point such as {p}. Put it into the equation.\nIs {q} on the circle? Guess from the drawing, then work it out: {n}.\nMultiply the squares out and bring the plain numbers to the right: {l}. Later, give only this long form to a partner, or try it yourself. Find the center from it.",
+   "watch": [
+    {
+     "see": "If your center lies on the other side of an axis:",
+     "means": "The signs in the parentheses were copied.",
+     "next": "Ask for which x the first square is 0."
+    },
+    {
+     "see": "If {q} looks as if it were on the line:",
+     "means": "A drawing is only as exact as the pencil.",
+     "next": "Trust the sum: above 25 means outside."
+    },
+    {
+     "see": "If the long form does not lead back:",
+     "means": "The two squares were not added on both sides.",
+     "next": "Add the halves, squared, on both sides."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "cir.i1": "Which equation is it? Tap one. Then tap the check mark.",
+  "cir.i1.why": "The right side is the radius squared.",
+  "cir.i2": "Which equation is it? Tap one. Then tap the check mark.",
+  "cir.i2.why": "y − (−1) is y + 1, and 2² is 4.",
+  "cir.i3": "Which equation is it? Tap one. Then tap the check mark.",
+  "cir.i3.why": "From (−2, 5) to (−2, 9) it is 4.",
+  "cir.i4": "Which equation is it? Tap one. Then tap the check mark.",
+  "cir.i4.why": "The center is halfway, (4, 2). Half of 6 is 3.",
+  "cir.i5": "Where does the point lie? Tap one. Then tap the check mark.",
+  "cir.i5.why": "9 + 16 = 25.",
+  "cir.i6": "Where does the point lie? Tap one. Then tap the check mark.",
+  "cir.i6.why": "16 + 1 = 17, less than 20.",
+  "cir.i7": "Where does the point lie? Tap one. Then tap the check mark.",
+  "cir.i7.why": "4² + 0² = 16, more than 10.",
+  "cir.i8": "What is the highest point? Tap one. Then tap the check mark.",
+  "cir.i8.why": "One radius above the center (5, −6).",
+  "cir.i9": "What is the center? Tap one. Then tap the check mark.",
+  "cir.i9.why": "x² is (x − 0)².",
+  "cir.i10": "What is the radius? Tap one. Then tap the check mark.",
+  "cir.i10.why": "r² is 5. The root of 5 is about 2.24.",
+  "cir.i11": "What is the center? Tap one. Then tap the check mark.",
+  "cir.i11.why": "(x + 3)² + y² = 16.",
+  "cir.i12": "What is the radius? Tap one. Then tap the check mark.",
+  "cir.i12.why": "9 is added on both sides: 7 + 9 = 16, and its root is 4.",
+  "cir.i13": "What stands on the right after both squares are complete? Tap one. Then tap the check mark.",
+  "cir.i13.why": "Add 4 and 25: −4 + 4 + 25.",
+  "cir.i14": "What is it? Tap one. Then tap the check mark.",
+  "cir.i14.why": "(x − 1)² + (y + 4)² = 0. Only distance 0 fits.",
+  "cir.i15": "What do you see when you draw it? Tap one. Then tap the check mark.",
+  "cir.i15.why": "x² + y² would have to be −4. With real numbers that never happens.",
+  "cir.i16": "Which points fit? Tap one. Then tap the check mark.",
+  "cir.i16.why": "Two squares add up to 0 only if both are 0.",
+  "cir.i17": "What is the radius? Tap one. Then tap the check mark.",
+  "cir.i17.why": "Divide by 2 first: x² + y² = 16.",
+  "cir.i18": "Is this a circle? Tap one. Then tap the check mark.",
+  "cir.i18.why": "(4, 0) and (0, 2) both fit, but their distances from 0 differ.",
+  "cir.i19": "Is a bush at (6, 6) reached? Tap one. Then tap the check mark.",
+  "cir.i19.why": "4² + 3² = 25, and the root is 5.",
+  "cir.i20": "Which of these places is not reached? Tap one. Then tap the check mark.",
+  "cir.i20.why": "64 + 49 = 113 is more than 100. The others give 100 and 97.",
+  "cir.i21": "At which points do they meet? Tap one. Then tap the check mark.",
+  "cir.i21.why": "9 + y² = 25, so y² = 16.",
+  "cir.i22": "How often do they meet? Tap one. Then tap the check mark.",
+  "cir.i22.why": "x² would be 9 − 25 = −16. The line passes above the circle.",
+  "cir.i23": "How often do they meet? Tap one. Then tap the check mark.",
+  "cir.i23.why": "2 + 3 is just the distance of the centers. They touch at (2, 0).",
+  "cir.i24": "What went wrong? Tap one. Then tap the check mark.",
+  "cir.i24.why": "Both squares are 0 at (−4, 2).",
+  "cir.i25": "What went wrong? Tap one. Then tap the check mark.",
+  "cir.i25.why": "(x − 4)² + y² = 25, so the radius is 5.",
+  "cir.i26": "Which pair of points shows that Omar is wrong? Tap one. Then tap the check mark.",
+  "cir.i26.why": "All lie on x² + y² = 25. One x with two values of y is not allowed for a function.",
+  "cir.i27": "Choose the right one. Tap one. Then tap the check mark.",
+  "cir.i27.why": "x − h and y − k are the short sides of a right triangle, r is the longest side.",
+  "cir.i28": "What is the new right side? Tap one. Then tap the check mark.",
+  "cir.i28.why": "The radius grows from 3 to 6, and 6² is 36.",
+  "cir.i29": "What is its radius? Tap one. Then tap the check mark.",
+  "cir.i29.why": "The way straight down to the axis is 3.",
+  "cir.i30": "Which one is not on x² + y² = 1? Tap one. Then tap the check mark.",
+  "cir.i30.why": "1 + 1 = 2. It lies outside, √2 from the center."
+ }
+}

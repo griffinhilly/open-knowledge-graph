@@ -7,7 +7,8 @@
   const qs = new URLSearchParams(location.search), topic = (qs.get('topic') || '').replace(/[^A-Za-z0-9'-]/g, '');
   let seed = parseInt(qs.get('seed'), 10); if (!Number.isInteger(seed)) seed = Math.floor(Math.random() * 1e9);
   const nextSeed = () => seed++;
-  const fill = (t, vars) => String(t || '').replace(/\{(\w+)\}/g, (m, k) => (vars && k in vars ? vars[k] : m)).replace(/(^|\.{3}\s+|[.?!]\s+["“]?)([a-z])/g, (m, a, b, at, s) => (a.startsWith('...') || a[0] === '!' && /(\d|\b[nkr])$/.test(s.slice(0, at)) ? m : a + b.toUpperCase()));
+  // Fills {names} and gives a sentence its capital. A letter that stands for a number (x + y = 5, f(x), a² + b²) and a function name keep their small letter.
+  const fill = (t, vars) => String(t || '').replace(/\{(\w+)\}/g, (m, k) => (vars && k in vars ? vars[k] : m)).replace(/(^|\.{3}\s+|[.?!]\s+["“]?)((?!(?:sin|cos|tan|log|ln|lim|det|xy|ab|bc|ac|dx|dy|ax|bx|cx|mx|kx)(?![a-z])|[a-z]{1,2}[²³⁴ⁿ₀-₉]|[a-z]+\()[a-z](?=[a-z'’])|a(?= (?:\d+ [a-z]|[A-Z]-|(?!(?:and|or|is|has|stands|becomes|would|must|can|cannot|was|goes|does|gives|grows|plus(?! sign)|times|minus(?! number)|counts|comes|means|to|in|not|from|by|with|for|on|at|of|as|lies|drops|falls|stays|tells|may|will|ax|bx)\b)[A-Za-z]{2})))/g, (m, a, b, at, s) => (a.startsWith('...') || a[0] === '!' && /(\d|\b[nkr])$/.test(s.slice(0, at)) ? m : a + b.toUpperCase()));
   const wait = (ms) => new Promise((r) => setTimeout(r, ms));
   function el(tag, props, ...kids) { const n = document.createElement(tag);
     for (const [k, v] of Object.entries(props || {})) { if (k === 'class') n.className = v; else if (k.startsWith('on')) n.addEventListener(k.slice(2), v); else if (v !== false && v != null) n.setAttribute(k, v === true ? '' : v); }

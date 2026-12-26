@@ -1,0 +1,902 @@
+{
+ "topic": "truth-values-and-statements",
+ "learner": "self",
+ "understand": {
+  "statement": "a sentence that claims something and is either true or false; nobody has to know which",
+  "open": "a sentence with a free variable (x + 3 = 7) becomes a statement when a value is put in or when “for all” or “there is” binds the variable",
+  "quantifier": "“for all” is refuted by one counterexample; “there is” is proved by one example; the stock of values matters",
+  "limit": "questions, orders and open sentences have no truth value; “this sentence is false” cannot be given one"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "sorts sentences into true statements, false statements, open sentences and no claims"
+  },
+  "decide": {
+   "claim": "transfer",
+   "does": "finds the truth value of quantified sentences and the flaw in a reason"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "turns one open sentence into true and false statements"
+  },
+  "search": {
+   "claim": "explain",
+   "does": "tests a “for all” claim and says what a test can show"
+  }
+ },
+ "errors": {
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put numbers in, or try one extreme case"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "thinks-false-is-no-statement": {
+   "looks": "calls a false sentence “no statement” or gives it no truth value",
+   "suggests": "false is a truth value",
+   "next": "ask: does it claim something? only then: is it true?"
+  },
+  "overlooks-the-free-variable": {
+   "looks": "gives a truth value to a sentence with an open letter",
+   "suggests": "true for some values and false for others",
+   "next": "put in two different values and compare"
+  },
+  "overlooks-the-binding": {
+   "looks": "calls a sentence open although “for all”, “there is” or a rule binds the letter",
+   "suggests": "nothing is left to fill in",
+   "next": "look for the words that say which values are meant"
+  },
+  "takes-an-order-for-a-claim": {
+   "looks": "gives a truth value to a question, an order or a setting",
+   "suggests": "nothing is claimed",
+   "next": "put “it is true that” in front: does it make sense?"
+  },
+  "mixes-up-unknown-and-undecided": {
+   "looks": "thinks that a sentence has no truth value until somebody knows it",
+   "suggests": "not known is not the same as neither",
+   "next": "ask whether the facts settle it, not whether you can"
+  },
+  "proves-all-with-examples": {
+   "looks": "takes some fitting cases as proof of “for all”",
+   "suggests": "the next case may break it",
+   "next": "look for the case that is most likely to fail"
+  },
+  "mixes-up-all-and-some": {
+   "looks": "treats “there is” like “for all”, or the other way round",
+   "suggests": "one example settles “there is”, one counterexample settles “for all”",
+   "next": "say aloud what one single case can prove here"
+  },
+  "forgets-the-stock-of-values": {
+   "looks": "does not look at where the variable comes from",
+   "suggests": "the same words can be true for integers and false for real numbers",
+   "next": "list the kinds of number that are allowed"
+  },
+  "works-it-out-wrongly": {
+   "looks": "the kind is right, the truth value is not",
+   "suggests": "a slip in the working",
+   "next": "work it out once more, also with 0 and with negative numbers"
+  }
+ },
+ "tasks": [
+  {
+   "id": "claim-or-no-claim",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "t": "a true statement",
+     "f": "a false statement",
+     "o": "an open sentence: it depends on a free letter",
+     "q": "no claim at all"
+    },
+    "items": [
+     {
+      "t": "17 + 25 = 42",
+      "g": "t",
+      "w": "w1",
+      "e": {
+       "f": "works-it-out-wrongly",
+       "o": "overlooks-the-binding",
+       "q": "overlooks-the-binding"
+      }
+     },
+     {
+      "t": "91 is divisible by 7.",
+      "g": "t",
+      "w": "w2",
+      "e": {
+       "f": "works-it-out-wrongly",
+       "o": "overlooks-the-binding",
+       "q": "overlooks-the-binding"
+      }
+     },
+     {
+      "t": "For every real number x, x² ≥ 0.",
+      "g": "t",
+      "w": "w3",
+      "e": {
+       "f": "works-it-out-wrongly",
+       "o": "overlooks-the-binding",
+       "q": "overlooks-the-binding"
+      }
+     },
+     {
+      "t": "There is an integer n with n² = n + 6.",
+      "g": "t",
+      "w": "w4",
+      "e": {
+       "f": "works-it-out-wrongly",
+       "o": "overlooks-the-binding",
+       "q": "overlooks-the-binding"
+      }
+     },
+     {
+      "t": "2 is an even prime number.",
+      "g": "t",
+      "w": "w5",
+      "e": {
+       "f": "works-it-out-wrongly",
+       "o": "overlooks-the-binding",
+       "q": "overlooks-the-binding"
+      }
+     },
+     {
+      "t": "No integer lies between 7 and 8.",
+      "g": "t",
+      "w": "w6",
+      "e": {
+       "f": "works-it-out-wrongly",
+       "o": "overlooks-the-binding",
+       "q": "overlooks-the-binding"
+      }
+     },
+     {
+      "t": "The sum of any two odd integers is even.",
+      "g": "t",
+      "w": "w7",
+      "e": {
+       "f": "works-it-out-wrongly",
+       "o": "overlooks-the-binding",
+       "q": "overlooks-the-binding"
+      }
+     },
+     {
+      "t": "−3 is greater than −4.",
+      "g": "t",
+      "w": "w8",
+      "e": {
+       "f": "works-it-out-wrongly",
+       "o": "overlooks-the-binding",
+       "q": "overlooks-the-binding"
+      }
+     },
+     {
+      "t": "Some integers are equal to their own cube.",
+      "g": "t",
+      "w": "w9",
+      "e": {
+       "f": "works-it-out-wrongly",
+       "o": "overlooks-the-binding",
+       "q": "overlooks-the-binding"
+      }
+     },
+     {
+      "t": "5 > 10",
+      "g": "f",
+      "w": "w10",
+      "e": {
+       "t": "works-it-out-wrongly",
+       "o": "overlooks-the-binding",
+       "q": "thinks-false-is-no-statement"
+      }
+     },
+     {
+      "t": "51 is a prime number.",
+      "g": "f",
+      "w": "w11",
+      "e": {
+       "t": "works-it-out-wrongly",
+       "o": "overlooks-the-binding",
+       "q": "thinks-false-is-no-statement"
+      }
+     },
+     {
+      "t": "For every integer n, n + 1 > 2n.",
+      "g": "f",
+      "w": "w12",
+      "e": {
+       "t": "works-it-out-wrongly",
+       "o": "overlooks-the-binding",
+       "q": "thinks-false-is-no-statement"
+      }
+     },
+     {
+      "t": "There is an integer x with 2x = 7.",
+      "g": "f",
+      "w": "w13",
+      "e": {
+       "t": "works-it-out-wrongly",
+       "o": "overlooks-the-binding",
+       "q": "thinks-false-is-no-statement"
+      }
+     },
+     {
+      "t": "All prime numbers are odd.",
+      "g": "f",
+      "w": "w14",
+      "e": {
+       "t": "works-it-out-wrongly",
+       "o": "overlooks-the-binding",
+       "q": "thinks-false-is-no-statement"
+      }
+     },
+     {
+      "t": "The square root of 16 is 8.",
+      "g": "f",
+      "w": "w15",
+      "e": {
+       "t": "works-it-out-wrongly",
+       "o": "overlooks-the-binding",
+       "q": "thinks-false-is-no-statement"
+      }
+     },
+     {
+      "t": "Every rectangle is a square.",
+      "g": "f",
+      "w": "w16",
+      "e": {
+       "t": "works-it-out-wrongly",
+       "o": "overlooks-the-binding",
+       "q": "thinks-false-is-no-statement"
+      }
+     },
+     {
+      "t": "0.3 is equal to 1/3.",
+      "g": "f",
+      "w": "w17",
+      "e": {
+       "t": "works-it-out-wrongly",
+       "o": "overlooks-the-binding",
+       "q": "thinks-false-is-no-statement"
+      }
+     },
+     {
+      "t": "For all real numbers x, (x + 1)² = x² + 1.",
+      "g": "f",
+      "w": "w18",
+      "e": {
+       "t": "works-it-out-wrongly",
+       "o": "overlooks-the-binding",
+       "q": "thinks-false-is-no-statement"
+      }
+     },
+     {
+      "t": "x + 3 = 7",
+      "g": "o",
+      "w": "w19",
+      "e": {
+       "t": "overlooks-the-free-variable",
+       "f": "overlooks-the-free-variable",
+       "q": "overlooks-the-free-variable"
+      }
+     },
+     {
+      "t": "n is divisible by 3.",
+      "g": "o",
+      "w": "w20",
+      "e": {
+       "t": "overlooks-the-free-variable",
+       "f": "overlooks-the-free-variable",
+       "q": "overlooks-the-free-variable"
+      }
+     },
+     {
+      "t": "x² > x",
+      "g": "o",
+      "w": "w21",
+      "e": {
+       "t": "overlooks-the-free-variable",
+       "f": "overlooks-the-free-variable",
+       "q": "overlooks-the-free-variable"
+      }
+     },
+     {
+      "t": "y is an even prime number.",
+      "g": "o",
+      "w": "w22",
+      "e": {
+       "t": "overlooks-the-free-variable",
+       "f": "overlooks-the-free-variable",
+       "q": "overlooks-the-free-variable"
+      }
+     },
+     {
+      "t": "a + b = b",
+      "g": "o",
+      "w": "w23",
+      "e": {
+       "t": "overlooks-the-free-variable",
+       "f": "overlooks-the-free-variable",
+       "q": "overlooks-the-free-variable"
+      }
+     },
+     {
+      "t": "The integer k is less than its own square.",
+      "g": "o",
+      "w": "w24",
+      "e": {
+       "t": "overlooks-the-free-variable",
+       "f": "overlooks-the-free-variable",
+       "q": "overlooks-the-free-variable"
+      }
+     },
+     {
+      "t": "2x = x + x + y",
+      "g": "o",
+      "w": "w25",
+      "e": {
+       "t": "overlooks-the-free-variable",
+       "f": "overlooks-the-free-variable",
+       "q": "overlooks-the-free-variable"
+      }
+     },
+     {
+      "t": "For every real number x, x + c = x.",
+      "g": "o",
+      "w": "w26",
+      "e": {
+       "t": "overlooks-the-free-variable",
+       "f": "overlooks-the-free-variable",
+       "q": "overlooks-the-free-variable"
+      }
+     },
+     {
+      "t": "There is an integer m with m² = t.",
+      "g": "o",
+      "w": "w27",
+      "e": {
+       "t": "overlooks-the-free-variable",
+       "f": "overlooks-the-free-variable",
+       "q": "overlooks-the-free-variable"
+      }
+     },
+     {
+      "t": "Is 91 a prime number?",
+      "g": "q",
+      "w": "w28",
+      "e": {
+       "t": "takes-an-order-for-a-claim",
+       "f": "takes-an-order-for-a-claim",
+       "o": "takes-an-order-for-a-claim"
+      }
+     },
+     {
+      "t": "Solve x + 5 = 12.",
+      "g": "q",
+      "w": "w29",
+      "e": {
+       "t": "takes-an-order-for-a-claim",
+       "f": "takes-an-order-for-a-claim",
+       "o": "takes-an-order-for-a-claim"
+      }
+     },
+     {
+      "t": "Let n be an even number.",
+      "g": "q",
+      "w": "w30",
+      "e": {
+       "t": "takes-an-order-for-a-claim",
+       "f": "takes-an-order-for-a-claim",
+       "o": "takes-an-order-for-a-claim"
+      }
+     },
+     {
+      "t": "Suppose that r is a fraction.",
+      "g": "q",
+      "w": "w31",
+      "e": {
+       "t": "takes-an-order-for-a-claim",
+       "f": "takes-an-order-for-a-claim",
+       "o": "takes-an-order-for-a-claim"
+      }
+     },
+     {
+      "t": "Draw a triangle with sides 3, 4 and 5.",
+      "g": "q",
+      "w": "w32",
+      "e": {
+       "t": "takes-an-order-for-a-claim",
+       "f": "takes-an-order-for-a-claim",
+       "o": "takes-an-order-for-a-claim"
+      }
+     },
+     {
+      "t": "How many primes lie below 20?",
+      "g": "q",
+      "w": "w33",
+      "e": {
+       "t": "takes-an-order-for-a-claim",
+       "f": "takes-an-order-for-a-claim",
+       "o": "takes-an-order-for-a-claim"
+      }
+     },
+     {
+      "t": "Do not divide by zero!",
+      "g": "q",
+      "w": "w34",
+      "e": {
+       "t": "takes-an-order-for-a-claim",
+       "f": "takes-an-order-for-a-claim",
+       "o": "takes-an-order-for-a-claim"
+      }
+     },
+     {
+      "t": "3 · (4 + 5)",
+      "g": "q",
+      "w": "w35",
+      "e": {
+       "t": "takes-an-order-for-a-claim",
+       "f": "takes-an-order-for-a-claim",
+       "o": "takes-an-order-for-a-claim"
+      }
+     },
+     {
+      "t": "the largest prime number below 100",
+      "g": "q",
+      "w": "w36",
+      "e": {
+       "t": "takes-an-order-for-a-claim",
+       "f": "takes-an-order-for-a-claim",
+       "o": "takes-an-order-for-a-claim"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-case-or-all-cases",
+   "can": "decide",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "qnt",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Claim: for all integers n, n² + n is even.",
+      "a": "It holds for these 50.",
+      "no": {
+       "It is proved for all n.": "proves-all-with-examples",
+       "It is false.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Claim: n² + n + 41 is prime for every integer n ≥ 0.\nIt holds for n = 0, 1, …, 39.",
+      "a": "It fails: 41 divides it.",
+      "no": {
+       "It holds, as 40 cases show.": "proves-all-with-examples",
+       "It has no truth value.": "mixes-up-unknown-and-undecided"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Claim: for all real x, x² ≥ x.",
+      "a": "x = 1/2",
+      "no": {
+       "x = −1/2": "works-it-out-wrongly",
+       "x = 1": "works-it-out-wrongly"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Claim: for all integers x, x² ≥ x.",
+      "a": "Yes, for every integer.",
+      "no": {
+       "No, x = 1/2 breaks it.": "forgets-the-stock-of-values",
+       "No, x = −3 breaks it.": "works-it-out-wrongly"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Claim: there is a real number x with x² = 2.",
+      "a": "true",
+      "no": {
+       "false, since √2 is no fraction": "forgets-the-stock-of-values",
+       "none, since x is open": "overlooks-the-binding"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Claim: there is a fraction x with x² = 2.",
+      "a": "false",
+      "no": {
+       "true: x = 1.414": "works-it-out-wrongly",
+       "true: x = √2": "forgets-the-stock-of-values"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“There is a prime between 24 and 28.”",
+      "a": "check 25, 26 and 27: false",
+      "no": {
+       "find one number between them: true": "mixes-up-all-and-some",
+       "It stays open, no letter is given.": "overlooks-the-binding"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“Every even number from 4 up is the sum of two primes.” Nobody has proved or refuted this yet.",
+      "a": "Yes, true or false, though unknown.",
+      "no": {
+       "No, not before it is proved.": "mixes-up-unknown-and-undecided",
+       "No, it has a free variable.": "overlooks-the-binding"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“The number of stars in our galaxy is even.”",
+      "a": "Yes, though nobody knows its value.",
+      "no": {
+       "No, nobody can check it.": "mixes-up-unknown-and-undecided",
+       "It is an open sentence.": "overlooks-the-free-variable"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“This sentence is false.”",
+      "a": "Either value leads to the other.",
+      "no": {
+       "It is simply false.": "does-not-test-the-claim",
+       "It is simply true.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“x + 3 = 7”",
+      "a": "There is an integer x with x + 3 = 7.",
+      "no": {
+       "For all integers x, x + 3 = 7.": "mixes-up-all-and-some",
+       "Let x + 3 = 7.": "takes-an-order-for-a-claim"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“x + 3 = 7”",
+      "a": "Put 5 for x.",
+      "no": {
+       "Put 4 for x.": "works-it-out-wrongly",
+       "Put y for x.": "overlooks-the-free-variable"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“x · 0 = 0” with x free, for real numbers",
+      "a": "Yes, x is not bound.",
+      "no": {
+       "No, for it is always true.": "overlooks-the-free-variable",
+       "No, it is an order.": "takes-an-order-for-a-claim"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“For every x there is a y with y > x.” (real numbers)",
+      "a": "yes: take y = x + 1",
+      "no": {
+       "no: there is no largest number": "mixes-up-all-and-some",
+       "It is open: y is not given.": "overlooks-the-binding"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“There is a y with y > x for every x.” (one y for all real x)",
+      "a": "no: y + 1 is larger",
+      "no": {
+       "yes: take y = x + 1": "mixes-up-all-and-some",
+       "It is open: x is not given.": "overlooks-the-binding"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“All unicorns in my garden are blue.” There are none.",
+      "a": "true: none breaks it",
+      "no": {
+       "false: there are none": "mixes-up-all-and-some",
+       "no statement": "thinks-false-is-no-statement"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“For all integers n, 2n + 1 is odd.”",
+      "a": "2n is even, and one more is odd.",
+      "no": {
+       "3, 5, 7 and 9 are odd.": "proves-all-with-examples",
+       "There is an odd 2n + 1.": "mixes-up-all-and-some"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“Some prime numbers are even.”",
+      "a": "true, because of 2",
+      "no": {
+       "false, since most are odd": "mixes-up-all-and-some",
+       "false, since only one is even": "mixes-up-all-and-some"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“There is an integer x with x² = 9.”",
+      "a": "No, “there is” means at least one.",
+      "no": {
+       "Yes, it says exactly one.": "mixes-up-all-and-some",
+       "It is no statement.": "thinks-false-is-no-statement"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Line 1: The sentence is “9 is prime”.\nLine 2: 9 = 3 · 3, so it is false.\nLine 3: So it is not a statement.",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "thinks-false-is-no-statement"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1: The claim is “x² = 25 for all integers x”.\nLine 2: x = 5 gives 25.\nLine 3: So the claim is true.",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "proves-all-with-examples"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: The claim is “some integer n has n² < n”.\nLine 2: n = 2 gives 4 > 2.\nLine 3: So the claim is false.",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "mixes-up-all-and-some"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“If it is raining, take an umbrella.”",
+      "a": "No, it tells you what to do.",
+      "no": {
+       "Yes, all “if” sentences are.": "takes-an-order-for-a-claim",
+       "Yes, a false one.": "takes-an-order-for-a-claim"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“3 is a large number.”",
+      "a": "“Large” has no fixed meaning.",
+      "no": {
+       "It is false.": "does-not-test-the-claim",
+       "It has a free letter.": "overlooks-the-free-variable"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-sentence-five-fates",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "x² > x",
+      "a": "“for all” is false (x = 1), “there is” is true (x = 2); true for all x > 1"
+     },
+     {
+      "s": "x + 2 < 10",
+      "a": "“for all” is false (x = 8), “there is” is true (x = 0); true for all x < 8"
+     },
+     {
+      "s": "1/x < 1, x not 0",
+      "a": "“for all” is false (x = 1/2), “there is” is true (x = 2); true for all x > 1, and also for all x < 0"
+     },
+     {
+      "s": "x³ ≥ x",
+      "a": "“for all” is false (x = 1/2), “there is” is true (x = 2); true for all x ≥ 1"
+     }
+    ]
+   },
+   "materials": "paper; a pencil",
+   "setup": "the open sentence: {s}\nx stands for a real number",
+   "ask": "put in a value that makes it true, then one that makes it false; write both as full statements | put “for all real x” in front: true or false? give the reason | put “there is a real x with” in front: true or false? give the reason | now allow only a smaller stock of numbers, so that the “for all” sentence changes from false to true | compare: {a}",
+   "watch": [
+    {
+     "see": "your sentence still holds an x that nothing binds",
+     "means": "it is still open",
+     "next": "look for “for all” or “there is”, or put a number in"
+    },
+    {
+     "see": "you proved “for all” with examples",
+     "means": "examples prove only “there is”",
+     "next": "look for one x that breaks it"
+    },
+    {
+     "see": "your smaller stock differs from the one given here",
+     "means": "many answers are right",
+     "next": "try to break your own sentence with the largest, the smallest and a fraction"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "hunt-a-counterexample",
+   "can": "search",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "for all integers n ≥ 1, 2n + 1 is prime",
+      "a": "false, n = 4 gives 9; “is odd” is true"
+     },
+     {
+      "c": "for all real x, x + 1/x ≥ 2 (x not 0)",
+      "a": "false, x = −1 gives −2; true for all x > 0"
+     },
+     {
+      "c": "for all integers n, n³ − n is divisible by 6",
+      "a": "true: (n − 1) · n · (n + 1) holds a multiple of 2 and one of 3"
+     },
+     {
+      "c": "for all real a and b, |a + b| = |a| + |b|",
+      "a": "false, a = 1 and b = −1 give 0 and 2; with ≤ it is true"
+     }
+    ]
+   },
+   "materials": "paper; a pencil; a calculator if you like",
+   "setup": "the claim: {c}",
+   "ask": "say first what one fitting case shows, and what one failing case shows | test 0, 1, a negative number and a fraction, if they are allowed | test at least four more cases, the likeliest trouble first | decide: true, false or not yet known to you | if false, write the claim again so that it becomes true | compare: {a}",
+   "watch": [
+    {
+     "see": "all your cases fit and you wrote “proved”",
+     "means": "you have shown those cases only",
+     "next": "write “no counterexample found”, then look for a reason that covers every case"
+    },
+    {
+     "see": "you tested only small positive integers",
+     "means": "the failures often sit elsewhere",
+     "next": "read which numbers the claim allows"
+    },
+    {
+     "see": "you mended the claim so much that hardly anything is left",
+     "means": "it may be true but say little",
+     "next": "weaken the condition one step at a time until it breaks"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "and, or, if-then": "statements-and-logical-connectives",
+  "negating quantified sentences": "later topic",
+  "proof by contradiction": "later topic"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Principle_of_bivalence",
+  "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture (from memory)"
+ ],
+ "lines": {
+  "kind": "What is on the card? Letters without a meaning of their own stand for numbers. Tap one. Then tap the check mark.",
+  "kind.w1": "A claim, and the sum is right.",
+  "kind.w2": "A claim, and 7 · 13 = 91.",
+  "kind.w3": "“For every” binds x. No square of a real number is negative.",
+  "kind.w4": "“There is” binds n, and n = 3 works: 9 = 9.",
+  "kind.w5": "2 is even and has just the divisors 1 and 2.",
+  "kind.w6": "A claim about all integers. It leaves nothing to fill in.",
+  "kind.w7": "“Any” covers every pair: (2a + 1) + (2b + 1) = 2(a + b + 1).",
+  "kind.w8": "On the number line −3 lies to the right of −4.",
+  "kind.w9": "1 is one of them. “Some” needs only one.",
+  "kind.w10": "A claim that is wrong. Being false makes it no less a statement.",
+  "kind.w11": "3 · 17 = 51, so the claim is false.",
+  "kind.w12": "“For every” binds n, and n = 1 breaks it: 2 is not greater than 2.",
+  "kind.w13": "“There is” binds x, but only 3.5 would work.",
+  "kind.w14": "A claim about all primes. 2 breaks it.",
+  "kind.w15": "√16 = 4. The claim is false, and still a claim.",
+  "kind.w16": "A sheet of 20 by 30 is a rectangle and no square.",
+  "kind.w17": "1/3 is 0.333…, a little more than 0.3.",
+  "kind.w18": "x = 1 gives 4 on the left and 2 on the right.",
+  "kind.w19": "True for x = 4, false for x = 5. Nothing says which x is meant.",
+  "kind.w20": "True for 12, false for 13. The letter n is free.",
+  "kind.w21": "True for x = 2, false for x = 1/2.",
+  "kind.w22": "True for y = 2 only. As it stands, y is free.",
+  "kind.w23": "True when a is 0, false otherwise.",
+  "kind.w24": "True for k = 2, false for k = 1. No word says “every” or “some”.",
+  "kind.w25": "It depends on y: true for y = 0, false for y = 1.",
+  "kind.w26": "x is bound, but c is still free: true for c = 0 only.",
+  "kind.w27": "m is bound, t is free: true for t = 4, false for t = 5.",
+  "kind.w28": "A question claims nothing. The answer to it would be a statement.",
+  "kind.w29": "An order. You can carry it out, but it is not true or false.",
+  "kind.w30": "This sets the scene for what follows. It claims nothing.",
+  "kind.w31": "An assumption is made here. It is not claimed to be true.",
+  "kind.w32": "An order, not a claim about triangles.",
+  "kind.w33": "A question. “Eight primes lie below 20” would be a statement.",
+  "kind.w34": "An order. “Division by zero is not defined” would be a claim.",
+  "kind.w35": "A name for a number, not a sentence. “3 · (4 + 5) = 27” would be a statement.",
+  "kind.w36": "This names a number, 97. It says nothing about it.",
+  "qnt.i1": "You test n = 1 to 50, and it fits. What do you know? Tap one. Then tap the check mark.",
+  "qnt.i1.why": "The claim is true, but the test is no proof. n² + n = n(n + 1), and one of two neighbors is even.",
+  "qnt.i2": "What about n = 40? Tap one. Then tap the check mark.",
+  "qnt.i2.why": "40² + 40 + 41 = 40 · 41 + 41 = 41 · 41. Forty fitting cases, and still false.",
+  "qnt.i3": "Which x refutes it? Tap one. Then tap the check mark.",
+  "qnt.i3.why": "1/4 is less than 1/2. For −1/2 the square 1/4 is greater, and for 1 both are equal.",
+  "qnt.i4": "Is it true? Tap one. Then tap the check mark.",
+  "qnt.i4.why": "0 gives 0 ≥ 0, from 1 up x · x ≥ x, and a negative x has a positive square. For all real x it would fail, at x = 1/2.",
+  "qnt.i5": "What is its truth value? Tap one. Then tap the check mark.",
+  "qnt.i5.why": "“There is” binds x, and √2 is a real number.",
+  "qnt.i6": "What is its truth value? Tap one. Then tap the check mark.",
+  "qnt.i6.why": "√2 cannot be written as a fraction, and 1.414² = 1.999396.",
+  "qnt.i7": "What settles it? Tap one. Then tap the check mark.",
+  "qnt.i7.why": "25 = 5 · 5, 26 = 2 · 13, 27 = 3 · 9. To refute “there is” every case must be checked.",
+  "qnt.i8": "Is it a statement? Tap one. Then tap the check mark.",
+  "qnt.i8.why": "It is Goldbach's conjecture. The numbers settle it, whether or not we know how.",
+  "qnt.i9": "Is it a statement, if we fix a moment and what counts as a star? Tap one. Then tap the check mark.",
+  "qnt.i9.why": "Then there is one definite number, and it is even or odd.",
+  "qnt.i10": "What happens when you give it a truth value? Tap one. Then tap the check mark.",
+  "qnt.i10.why": "If true, it is false; if false, it is true. So not everything that looks like a claim is a statement.",
+  "qnt.i11": "Which change makes a true statement of it? Tap one. Then tap the check mark.",
+  "qnt.i11.why": "x = 4 is the example that “there is” needs.",
+  "qnt.i12": "Which change makes a false statement of it? Tap one. Then tap the check mark.",
+  "qnt.i12.why": "5 + 3 = 7 is a statement, and false. With y the sentence stays open.",
+  "qnt.i13": "It is true for every x. Is it still an open sentence? Tap one. Then tap the check mark.",
+  "qnt.i13.why": "By its form it is open. “For all x, x · 0 = 0” is the true statement behind it.",
+  "qnt.i14": "Is it true? Tap one. Then tap the check mark.",
+  "qnt.i14.why": "y may be chosen after x. That there is no largest number is just the reason why it is true.",
+  "qnt.i15": "Is it true? Tap one. Then tap the check mark.",
+  "qnt.i15.why": "Here one single y has to serve all x. The order of “every” and “there is” matters.",
+  "qnt.i16": "What does mathematics say about this “for all”? Tap one. Then tap the check mark.",
+  "qnt.i16.why": "A counterexample would be a unicorn that is not blue. There is none.",
+  "qnt.i17": "Which one is a proof? Tap one. Then tap the check mark.",
+  "qnt.i17.why": "It has to work for every n at once.",
+  "qnt.i18": "What is its truth value? Tap one. Then tap the check mark.",
+  "qnt.i18.why": "In mathematics “some” means “at least one”.",
+  "qnt.i19": "Somebody objects: “There are two!” Does this make it false? Tap one. Then tap the check mark.",
+  "qnt.i19.why": "3 is enough. “Exactly one” would have to be said.",
+  "qnt.i20": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "qnt.i20.why": "A false statement is a statement. Only a sentence without a truth value is none.",
+  "qnt.i21": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "qnt.i21.why": "One fitting case does not prove “for all”. x = 1 refutes it.",
+  "qnt.i22": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "qnt.i22.why": "One case that does not fit cannot refute “some”. The claim is false, but only because every integer fails.",
+  "qnt.i23": "Is it a statement in the sense of logic? Tap one. Then tap the check mark.",
+  "qnt.i23.why": "The second part is an order. “If it rains, I take an umbrella” is a claim.",
+  "qnt.i24": "Why is this a poor statement for mathematics? Tap one. Then tap the check mark.",
+  "qnt.i24.why": "First say what counts as large, such as “more than 1,000”. Then it is a clear claim, a false one."
+ }
+}

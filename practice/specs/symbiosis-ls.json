@@ -484,7 +484,7 @@
      },
      {
       "id": "i10",
-      "show": "The same test in rich soil: both fields grow alike.",
+      "show": "In poor soil, clover with its root bacteria grows twice as tall as clover without them. In rich soil both grow alike.",
       "a": "Clover needs the help less.",
       "no": {
        "The bacteria became kind.": "thinks-animals-make-a-plan",

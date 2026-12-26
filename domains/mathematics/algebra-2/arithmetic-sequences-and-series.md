@@ -19,21 +19,31 @@ status: validated
 # Arithmetic Sequences and Series
 
 ## Core Idea
-An arithmetic sequence has a constant difference d between consecutive terms: a_n = a_1 + (n-1)d. The sum of the first n terms (arithmetic series) is S_n = n(a_1 + a_n)/2 = n/2 * (2a_1 + (n-1)d). Arithmetic sequences model linear growth: equally spaced values. The formula for S_n can be derived by pairing terms from opposite ends of the sequence (Gauss's trick).
+Add the same number each time, as in 3, 5, 7, 9, and you get an arithmetic sequence. The number you add is called the common difference, d. Term number n is aₙ = a₁ + (n − 1) · d, where a₁ is the first term. The first term needs no step, so there are n − 1 steps.
+
+The sum of the terms is called a series. Pair the first term with the last, the second with the second to last. Every pair has the same sum. So the first n terms add up to Sₙ = n · (a₁ + aₙ) / 2.
 
 ## How It's Best Learned
-Start with pattern recognition: identify common differences. Derive the nth term formula. Use Gauss's pairing trick to derive the sum formula. Practice finding specific terms, common differences, and sums. Apply to real-world scenarios like stacking objects or salary increases.
+1. Write 3, 5, 7, 9, 11, 13 and mark the steps. Each one is “+ 2.”
+2. Count the steps. To reach term 6 there are 5 of them: 3 + 5 · 2 = 13.
+3. Write the same list backward underneath. Add column by column. You always get 16.
+4. Six columns of 16 are 96. You used the list twice, so the sum is 48. Check it by adding.
+5. Do the same with the numbers 1 to 20. The sum is 210. Then try a story, such as seats in rows or logs in layers.
+6. Before every task, ask: do I need one term or a sum?
+
+If you are stuck, work it out for only 4 terms and count.
 
 ## Common Misconceptions
-- Confusing the nth term formula with the sum formula.
-- Off-by-one errors with n (is the first term n = 0 or n = 1?).
-- Thinking all sequences with a pattern are arithmetic (geometric sequences also have a pattern but use multiplication).
-- Using the wrong formula for S_n when a_n vs. a_1 and d are given.
+- “Term 8 of 5, 8, 11, … is 5 + 8 · 3.” From term 1 to term 8 there are 7 steps: 5 + 7 · 3 = 26.
+- “Last minus first, divided by d, gives the number of terms.” It gives the number of steps. Add 1.
+- “The sum is n · (first + last).” That counts every term twice. Halve it.
+- “Every list with a pattern is arithmetic.” The list 2, 6, 18 multiplies. The list 1, 4, 9 has steps that grow.
+- “A sequence cannot go down.” The difference d may be negative, as in 30, 27, 24.
 
 ## Questions
 
 ```yaml
-- question: "An arithmetic sequence has a first term of 5 and a common difference of 3. What is the 8th term?"
+- question: "The first term is 5 and the common difference is 3. What is the 8th term?"
   type: multiple-choice
   options:
     - "24"
@@ -41,40 +51,64 @@ Start with pattern recognition: identify common differences. Derive the nth term
     - "29"
     - "21"
   answer: 1
-  explanation: "a_8 = 5 + (8−1)(3) = 5 + 21 = 26. The formula uses (n−1) because you apply the common difference one fewer time than the term number — you start at a_1 before adding any d. The most tempting wrong answer is option C (29), which comes from computing 5 + 8(3) and adding d eight times instead of seven. A quick check: a_2 = 5+3 = 8, a_3 = 11, a_4 = 14… a_8 = 26."
+  explanation: "From term 1 to term 8 there are 7 steps: 5 + 7 · 3 = 26. The number 29 adds the step 8 times. The number 24 is 8 · 3 and leaves out the start. The number 21 is only what is added."
 
-- question: "A sequence starts at 2 with a common difference of 4. Which expression correctly gives the sum of the first 10 terms?"
+- question: "A sequence starts at 2, with common difference 4. What is the sum of the first 10 terms?"
   type: multiple-choice
   options:
-    - "10 × 2 + 10 × 4"
-    - "(10/2)(2 × 2 + 9 × 4)"
-    - "2 + (10−1) × 4"
-    - "10 × (2 + 10 × 4) / 2"
-  answer: 1
-  explanation: "The sum formula is S_n = (n/2)(2a_1 + (n−1)d). With n=10, a_1=2, d=4: S_10 = (10/2)(4 + 36) = 5 × 40 = 200. Option C gives the 10th *term* a_10 = 2 + 9×4 = 38, not the sum — a classic confusion between the nth term formula and the sum formula. Options A and D are not valid formulas for either quantity."
+    - "400"
+    - "38"
+    - "200"
+    - "210"
+  answer: 2
+  explanation: "Term 10 is 2 + 9 · 4 = 38, so the sum is 10 · (2 + 38) / 2 = 200. The number 38 is one term. The number 400 was not halved. The number 210 takes 10 · 4 = 40 as the last term."
 
-- question: "An arithmetic sequence and a geometric sequence can both exhibit a regular, predictable pattern, so you must check whether the pattern is additive or multiplicative to distinguish them."
+- question: "A list with a regular pattern may still not be arithmetic."
   type: true-false
   answer: true
-  explanation: "Both sequence types are regular, but their regularity is structurally different. Arithmetic sequences add a constant difference each step (5, 8, 11, 14…). Geometric sequences multiply by a constant ratio each step (2, 6, 18, 54…). A student seeing a 'pattern' cannot assume arithmetic — they must check: are the differences constant? Or are the ratios constant? The formulas, sum formulas, and long-run behavior are completely different for the two types."
+  explanation: "The list 2, 6, 18, 54 is regular, but it multiplies by 3. Arithmetic means that the difference is always the same."
 
-- question: "In the formula a_n = a_1 + (n−1)d, the (n−1) factor appears because the first term does not count as an application of the common difference."
+- question: "To get from the first term to the 12th term, you add the common difference 12 times."
   type: true-false
-  answer: true
-  explanation: "This is the conceptual reason for the (n−1). The first term a_1 exists before any common difference has been added — it is the starting value. To reach the nth term, d is applied exactly (n−1) times: a_2 = a_1 + d (one application), a_3 = a_1 + 2d (two applications), a_n = a_1 + (n−1)d. The common error is writing a_1 + nd, which overcounts by one application and produces a value that is d too large."
+  answer: false
+  explanation: "The first term is there already, so there are 11 steps. That is why the rule has n − 1."
 
-- question: "Explain Gauss's trick for summing an arithmetic series. Why does pairing the first and last terms work?"
+- question: "Why can you add 1 + 2 + 3 + … + 100 by making pairs? What is the sum?"
   type: short-answer
-  answer: "Write the sum forwards and backwards, then add term-by-term. Each of the n pairs sums to (a_1 + a_n) because gaining one step from the front is exactly offset by losing one step from the back. So 2S_n = n(a_1 + a_n), giving S_n = n(a_1 + a_n)/2. For 1+2+…+100: pairing 1+100 = 101, 2+99 = 101, etc. gives 50 pairs × 101 = 5050."
-  explanation: "The trick works because in an arithmetic sequence, the common difference cancels when you pair symmetrically from opposite ends. Each step forward from a_1 adds d; each step backward from a_n subtracts d. The sum of any symmetric pair is therefore constant — always (a_1 + a_n) — regardless of which pair you pick. This elegant symmetry is what makes the sum formula so clean."
+  answer: "1 + 100, 2 + 99, 3 + 98 and so on all make 101. There are 50 pairs, so the sum is 50 · 101 = 5,050."
+  explanation: "Going in from the front adds 1. Going in from the back takes 1 away. So the sum of a pair never changes."
 ```
 
 ## Explainer
 
-An **arithmetic sequence** is simply linear growth — or decay — counted in discrete steps. If you know how to solve linear equations, you already understand the underlying structure: the nth term formula a_n = a₁ + (n − 1)d is exactly the slope-intercept form of a line in disguise. The **common difference** d plays the role of slope (how much the output changes per unit increase in n), and a₁ is the starting value. The only wrinkle is the (n − 1) instead of n: since the first term already gives you a₁ before any d has been added, the difference d is added one fewer time than the term number.
+Picture cans stacked in rows. The top row has 3 cans, and each row below has 2 more. The rows hold 3, 5, 7, 9, and so on.
 
-A concrete example: you stack cans in a display, with 3 cans on the top row and adding 2 cans to each successive row. The sequence is 3, 5, 7, 9, … with a₁ = 3 and d = 2. The 10th row has a₁₀ = 3 + 9(2) = 21 cans. Notice the pattern: you started at 3 and applied the common difference 9 times to reach the 10th term, not 10 times — that (n − 1) matters.
+This list is an **arithmetic sequence**: the same number is added each time. That number is called the **common difference**, d. Here d = 2. Each number in the list is called a **term**.
 
-The sum formula S_n = n(a₁ + a_n)/2 comes from a beautiful trick. Gauss — as a child, allegedly — was asked to sum 1 + 2 + 3 + … + 100. He noticed that pairing the first and last terms gives 101, pairing the second and second-to-last gives 101, and there are 50 such pairs, giving 50 × 101 = 5050. The formula generalizes this: write the sum forwards and backwards, add them term by term, and each of the n pairs sums to (a₁ + a_n). So 2S_n = n(a₁ + a_n), and dividing by 2 gives the formula. An equivalent form is S_n = n/2 · (2a₁ + (n − 1)d), which uses just a₁ and d when you don't know a_n directly.
+How many cans are in row 10? From row 1 to row 10 there are only 9 steps. So row 10 has 3 + 9 · 2 = 21 cans.
 
-The key conceptual distinction to keep straight is **arithmetic vs. geometric**: arithmetic sequences add a constant, geometric sequences multiply by a constant. The sequence 3, 6, 12, 24, … is geometric (multiply by 2 each time), not arithmetic. Both are regular patterns, but their sum formulas and long-run behavior are completely different — arithmetic sums grow quadratically in n, while geometric sums grow exponentially or converge, depending on the ratio. As you move toward geometric sequences and sigma notation, you'll see how both families are special cases of a broader theory of series.
+The same idea works for any such list:
+
+aₙ = a₁ + (n − 1) · d
+
+Here a₁ means the first term, and aₙ means term number n.
+
+Now a new question: how many cans are in all 10 rows together? Write the row sizes forward, and under them backward. Then add each column: 3 + 21, then 5 + 19, then 7 + 17. You always get 24.
+
+There are 10 columns of 24, which makes 240. But you wrote every row twice, so there are 120 cans.
+
+As a rule:
+
+Sₙ = n · (a₁ + aₙ) / 2
+
+Sₙ means the sum of the first n terms. Such a sum of terms is called a **series**.
+
+**One example from start to end.** A list begins 14, 11, 8. What do its first 8 terms add up to?
+
+Each step takes 3 away, so d = −3. Term 8 is 14 + 7 · (−3) = −7. The sum is 8 · (14 + (−7)) / 2 = 28.
+
+Check by adding them one by one: 14 + 11 + 8 + 5 + 2 − 1 − 4 − 7 = 28.
+
+Before you start a task, ask yourself: does it want one term, or the sum?
+
+A story says that Carl Friedrich Gauss found these pairs as a schoolboy. It is not certain that it happened just that way.

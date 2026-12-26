@@ -1,0 +1,569 @@
+{
+ "topic": "vertex-form",
+ "learner": "self",
+ "understand": {
+  "read": "y = a(x − h)² + k has the vertex (h, k)",
+  "sign": "h is the x that makes the parentheses zero: (x − 3)² gives 3, (x + 3)² gives −3",
+  "why": "a square is 0 or more, so a(x − h)² + k is lowest (or highest) where the square is 0",
+  "a": "a turns the curve over if it is negative; a larger size of a makes it narrower",
+  "same": "multiplied out it is y = ax² + bx + c, the same curve",
+  "back": "from ax² + bx + c: h = −b/(2a), k is the height there"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "reads the vertex from vertex form"
+  },
+  "match": {
+   "claim": "produce",
+   "does": "finds the graph that goes with an equation in vertex form"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "reads shifts and width, writes equations from a vertex, goes between both forms, finds slips"
+  },
+  "slide": {
+   "claim": "explain",
+   "does": "slides one drawn curve over the axes and writes its equation at each place"
+  }
+ },
+ "errors": {
+  "reads-the-sign-off-directly": {
+   "looks": "reads the sign in the parentheses as it stands",
+   "suggests": "the vertex is where the parentheses are 0",
+   "next": "solve x + 3 = 0"
+  },
+  "reads-larger-as-wider": {
+   "looks": "takes a larger number in front for a wider curve",
+   "suggests": "a larger number makes it rise faster",
+   "next": "compare the heights one step from the vertex"
+  },
+  "turns-the-last-number-too": {
+   "looks": "changes the sign of the last number too",
+   "suggests": "k stands outside; it is the height as it is",
+   "next": "put in the x of the vertex"
+  },
+  "reads-a-factor-as-a-shift": {
+   "looks": "reads a factor as a shift",
+   "suggests": "a stretches, it does not move",
+   "next": "where is the vertex of y = 3x²?"
+  },
+  "mixes-up-inside-and-outside": {
+   "looks": "mixes up what stands inside and outside",
+   "suggests": "inside the parentheses it moves to the side, outside up or down",
+   "next": "make a table with three x-values"
+  },
+  "drops-a-part": {
+   "looks": "leaves one part out",
+   "suggests": "each number in the form does something",
+   "next": "point to a, h and k"
+  },
+  "thinks-two-forms-are-two-curves": {
+   "looks": "takes two forms for two curves",
+   "suggests": "multiplied out both are equal",
+   "next": "put x = 0 and x = 3 into both"
+  },
+  "reads-the-end-as-the-start": {
+   "looks": "takes the last number for the height at x = 0",
+   "suggests": "at x = 0 the square is not 0 here",
+   "next": "put 0 in"
+  },
+  "mixes-up-the-two-axes-here": {
+   "looks": "makes the mirror line level",
+   "suggests": "left and right are mirrored, so it stands upright",
+   "next": "fold in your mind"
+  },
+  "mirrors-at-the-wrong-line": {
+   "looks": "mirrors at an axis",
+   "suggests": "the mirror stands at the x of the vertex",
+   "next": "count the steps to it"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-off-the-vertex",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "quadratic",
+   "items": 8,
+   "params": {
+    "forms": [
+     "vertexForm"
+    ]
+   },
+   "typing": "type x and y with a comma between them, x first, such as −3, 5"
+  },
+  {
+   "id": "which-curve-is-it",
+   "can": "match",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "graphPick",
+   "items": 8,
+   "params": {
+    "forms": [
+     "parabola"
+    ]
+   }
+  },
+  {
+   "id": "where-did-the-curve-go",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "vform",
+    "items": [
+     {
+      "id": "i1",
+      "show": "y = 3(x − 4)² + 7",
+      "a": "(4, 7)",
+      "no": {
+       "(−4, 7)": "reads-the-sign-off-directly",
+       "(4, −7)": "turns-the-last-number-too"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "y = (x + 3)² + 1",
+      "a": "(−3, 1)",
+      "no": {
+       "(3, 1)": "reads-the-sign-off-directly",
+       "(1, −3)": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "y = (x − 5)²",
+      "a": "5 steps to the right",
+      "no": {
+       "5 to the left": "reads-the-sign-off-directly",
+       "5 down": "mixes-up-inside-and-outside"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "y = x² − 5",
+      "a": "5 down",
+      "no": {
+       "5 to the right": "mixes-up-inside-and-outside",
+       "5 to the left": "mixes-up-inside-and-outside"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "y = (1/3)(x − 2)² + 1",
+      "a": "wider than y = x²",
+      "no": {
+       "narrower than y = x²": "reads-larger-as-wider",
+       "just as wide": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "y = −2(x − 1)² + 6",
+      "a": "6",
+      "no": {
+       "−2": "may-be-guessing",
+       "There is none, it opens up.": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The vertex is (2, −3), and a is 1.",
+      "a": "y = (x − 2)² − 3",
+      "no": {
+       "y = (x + 2)² − 3": "reads-the-sign-off-directly",
+       "y = (x − 3)² + 2": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "y = (x − 3)² + 1",
+      "a": "y = x² − 6x + 10",
+      "no": {
+       "y = x² + 10": "squares-each-part-only",
+       "y = x² − 6x + 9": "drops-a-part"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "y = 2(x + 1)² − 5",
+      "a": "y = 2x² + 4x − 3",
+      "no": {
+       "y = 4x² + 8x − 1": "squares-the-number-in-front-too",
+       "y = 2x² + 2x − 3": "forgets-to-double"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "y = x² − 8x + 19",
+      "a": "y = (x − 4)² + 3",
+      "no": {
+       "y = (x − 8)² + 19": "forgets-to-halve",
+       "y = (x + 4)² + 3": "reads-the-sign-off-directly"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "y = (x − 3)² + 1 and y = x² − 6x + 10",
+      "a": "Both are one curve, written in two ways.",
+      "no": {
+       "The first lies 3 to the right.": "thinks-two-forms-are-two-curves",
+       "They meet in one point only.": "thinks-two-forms-are-two-curves"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "y = 4(x − 1)² − 9",
+      "a": "at −5",
+      "no": {
+       "at −9": "reads-the-end-as-the-start",
+       "at 1": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "y = (x − 2)² + 5",
+      "a": "not at all",
+      "no": {
+       "two times": "takes-the-wrong-side",
+       "one time": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "y = (x − 2)² − 9",
+      "a": "at 5 and −1",
+      "no": {
+       "at 3 and −3": "drops-a-part",
+       "at 11 and −7": "forgets-to-take-the-root"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "y = −(x + 2)² + 4",
+      "a": "down, (−2, 4)",
+      "no": {
+       "up, (−2, 4)": "loses-the-minus",
+       "down, (2, 4)": "reads-the-sign-off-directly"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "y = 5(x − 1)² + 2 and y = 3(x − 1)² + 2",
+      "a": "only how fast they rise",
+      "no": {
+       "only where the vertex is": "reads-a-factor-as-a-shift",
+       "only the height of the vertex": "reads-a-factor-as-a-shift"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The vertex is (1, 2), and the curve goes through (3, 10).",
+      "a": "2",
+      "no": {
+       "8": "stops-one-step-early",
+       "4": "forgets-the-square"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "y = (x − h)² + k",
+      "a": "The curve moves 3 to the right.",
+      "no": {
+       "The curve moves 3 to the left.": "reads-the-sign-off-directly",
+       "The curve gets 3 times as narrow.": "reads-a-factor-as-a-shift"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "What is the mirror line of y = 2(x + 6)² − 1?",
+      "a": "x = −6",
+      "no": {
+       "x = 6": "reads-the-sign-off-directly",
+       "y = −1": "mixes-up-the-two-axes-here"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "y = (x − 4)² + 1\nThe point (6, 5) lies on it.",
+      "a": "(2, 5)",
+      "no": {
+       "(−6, 5)": "mirrors-at-the-wrong-line",
+       "(6, −5)": "mirrors-at-the-wrong-line"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1: y = 2(x − 3)² + 1\nLine 2: y = 2(x² − 6x + 9) + 1\nLine 3: y = 2x² − 12x + 18 + 1\nLine 4: y = 2x² − 12x + 19",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: y = 3(x − 2)² − 4\nLine 2: y = (3x − 6)² − 4\nLine 3: y = 9x² − 36x + 32",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: y = x² + 10x + 21\nLine 2: h = −10/2 = −5\nLine 3: k = 25 − 50 + 21 = −4\nLine 4: y = (x − 5)² − 4",
+      "a": "in line 4",
+      "no": {
+       "in line 3": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: y = (x + 4)² − 2\nLine 2: The square is 0 at x = 4.\nLine 3: The vertex is (4, −2).",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A fountain follows y = −(x − 2)² + 5, x and y in meters.",
+      "a": "5 m",
+      "no": {
+       "2 m": "swaps-x-and-y",
+       "1 m": "reads-the-end-as-the-start"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A seller earns y = −3(p − 8)² + 120 dollars a day at the price p.",
+      "a": "8 dollars",
+      "no": {
+       "120 dollars": "swaps-x-and-y",
+       "−8 dollars": "reads-the-sign-off-directly"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "y = x² is moved 2 to the left and 7 up.",
+      "a": "y = (x + 2)² + 7",
+      "no": {
+       "y = (x − 2)² + 7": "reads-the-sign-off-directly",
+       "y = (x + 7)² + 2": "mixes-up-inside-and-outside"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "(x − 1)² for x = −2, 0, 1, 3",
+      "a": "0, at x = 1",
+      "no": {
+       "−9, at x = −2": "keeps-a-square-negative",
+       "1, at x = 0": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You want to know the height at x = 0 of a parabola quickly.",
+      "a": "y = x² − 6x + 10",
+      "no": {
+       "y = (x − 3)² + 1": "reads-the-end-as-the-start",
+       "both forms equally": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "y = 2(x − 5)² + 3 and y = −2(x − 5)² + 3",
+      "a": "the vertex and the mirror line",
+      "no": {
+       "only the height at x = 0": "does-not-test-the-claim",
+       "every point": "loses-the-minus"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "slide-the-curve",
+   "can": "slide",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "(3, 2)",
+      "t": "2, 3, 5",
+      "v": "3, 2, 6",
+      "e": "y = (x − 3)² + 2",
+      "w": "y = (x + 3)² + 2",
+      "u": "27, 38, 66",
+      "m": "y = x² − 6x + 11"
+     },
+     {
+      "p": "(−2, 1)",
+      "t": "−4, −2, −1",
+      "v": "5, 1, 2",
+      "e": "y = (x + 2)² + 1",
+      "w": "y = (x − 2)² + 1",
+      "u": "37, 17, 10",
+      "m": "y = x² + 4x + 5"
+     },
+     {
+      "p": "(4, −3)",
+      "t": "2, 4, 5",
+      "v": "1, −3, −2",
+      "e": "y = (x − 4)² − 3",
+      "w": "y = (x + 4)² − 3",
+      "u": "33, 61, 78",
+      "m": "y = x² − 8x + 13"
+     },
+     {
+      "p": "(−1, −4)",
+      "t": "−3, −1, 2",
+      "v": "0, −4, 5",
+      "e": "y = (x + 1)² − 4",
+      "w": "y = (x − 1)² − 4",
+      "u": "12, 0, −3",
+      "m": "y = x² + 2x − 3"
+     }
+    ]
+   },
+   "materials": "squared paper, one thin sheet you can see through, a pencil",
+   "setup": "on the thin sheet you draw y = x² once, with the points for x = −3 to 3: 9, 4, 1, 0, 1, 4, 9",
+   "ask": "draw both axes on the squared paper, x from −8 to 8, y from −5 to 12 | lay the curve with its lowest point on {p}; guess the equation before you read on | read three points of the curve there: at x = {t} the heights are {v} | put the same x into {e}: does it fit? | put them into {w}, the wrong guess that many people make: what comes out? ({u}) | multiply {e} out ({m}) and test one x again | turn the sheet upside down with its tip on the same point: what is the equation now?",
+   "watch": [
+    {
+     "see": "the curve was turned a little",
+     "means": "its mirror line must stand upright",
+     "next": "lay its axis along the lines of the squared paper"
+    },
+    {
+     "see": "you wrote {w}",
+     "means": "that curve has its tip on the other side",
+     "next": "which x makes the parentheses zero?"
+    },
+    {
+     "see": "the heights are off by the same number",
+     "means": "the last number is wrong",
+     "next": "read the height of the tip"
+    },
+    {
+     "see": "for the turned sheet only the last number changed",
+     "means": "the minus belongs in front of the square",
+     "next": "one step from the tip it is now 1 lower"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "going from ax² + bx + c to vertex form, fresh each time": "the generator quadratic vertex is used on graphing-quadratics; completing the square has its own page"
+ },
+ "sources": [
+  "https://openstax.org/books/intermediate-algebra-2e/pages/9-7-graph-quadratic-functions-using-transformations"
+ ],
+ "lines": {
+  "vform.i1": "What is the vertex? Tap one. Then tap the check mark.",
+  "vform.i1.why": "At x = 4 the square is 0 and y is 7.",
+  "vform.i2": "Where is the lowest point? Tap one. Then tap the check mark.",
+  "vform.i2.why": "x + 3 is 0 for x = −3.",
+  "vform.i3": "How does it lie, compared with y = x²? Tap one. Then tap the check mark.",
+  "vform.i3.why": "The lowest point moves from 0 to 5.",
+  "vform.i4": "How does it lie, compared with y = x²? Tap one. Then tap the check mark.",
+  "vform.i4.why": "Every height is 5 smaller.",
+  "vform.i5": "How wide is it beside y = x²? Tap one. Then tap the check mark.",
+  "vform.i5.why": "Three steps from the vertex it is 3 higher, y = x² is 9 higher.",
+  "vform.i6": "What is its highest value? Tap one. Then tap the check mark.",
+  "vform.i6.why": "−2 times a square is 0 or less, so y is at most 6.",
+  "vform.i7": "Which equation fits? Tap one. Then tap the check mark.",
+  "vform.i7.why": "At x = 2 the square is 0 and −3 is left.",
+  "vform.i8": "What is it, multiplied out? Tap one. Then tap the check mark.",
+  "vform.i8.why": "x² − 6x + 9, and then 1 more.",
+  "vform.i9": "What is it, multiplied out? Tap one. Then tap the check mark.",
+  "vform.i9.why": "First the square: x² + 2x + 1, then times 2, then −5.",
+  "vform.i10": "What is it in vertex form? Tap one. Then tap the check mark.",
+  "vform.i10.why": "h = 8/2 = 4, and the height there is 16 − 32 + 19 = 3.",
+  "vform.i11": "What do they have to do with each other? Tap one. Then tap the check mark.",
+  "vform.i11.why": "One form shows the vertex, the other the height at x = 0.",
+  "vform.i12": "Where does it meet the y-axis? Tap one. Then tap the check mark.",
+  "vform.i12.why": "Put in x = 0: 4 · 1 − 9.",
+  "vform.i13": "How often does it meet the x-axis? Tap one. Then tap the check mark.",
+  "vform.i13.why": "Its lowest height is 5.",
+  "vform.i14": "Where does it meet the x-axis? Tap one. Then tap the check mark.",
+  "vform.i14.why": "(x − 2)² = 9, so x − 2 is 3 or −3.",
+  "vform.i15": "Which way does it open, and where is the vertex? Tap one. Then tap the check mark.",
+  "vform.i15.why": "The minus in front turns it over, x + 2 is 0 at −2.",
+  "vform.i16": "What is different? Tap one. Then tap the check mark.",
+  "vform.i16.why": "Both have the vertex (1, 2). One step from it they are 5 or 3 higher.",
+  "vform.i17": "What is a in y = a(x − 1)² + 2? Tap one. Then tap the check mark.",
+  "vform.i17.why": "10 = a · 4 + 2, so 4a = 8.",
+  "vform.i18": "You make h larger by 3. What happens? Tap one. Then tap the check mark.",
+  "vform.i18.why": "The vertex is (h, k).",
+  "vform.i19": "Choose one. Tap one. Then tap the check mark.",
+  "vform.i19.why": "It stands upright through the vertex (−6, −1).",
+  "vform.i20": "Which other point must lie on it? Tap one. Then tap the check mark.",
+  "vform.i20.why": "6 is two to the right of 4, and 2 is two to the left.",
+  "vform.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "vform.i21.why": "Check at x = 3: 18 − 36 + 19 = 1.",
+  "vform.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "vform.i22.why": "The square comes before the 3. It is 3x² − 12x + 8.",
+  "vform.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "vform.i23.why": "x − (−5) is x + 5: y = (x + 5)² − 4.",
+  "vform.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "vform.i24.why": "4 + 4 is 8. The square is 0 at −4.",
+  "vform.i25": "How high does the water rise? Tap one. Then tap the check mark.",
+  "vform.i25.why": "The vertex is (2, 5). At x = 0 the water leaves at 1 m.",
+  "vform.i26": "Which price brings the most? Tap one. Then tap the check mark.",
+  "vform.i26.why": "There the square is 0. Each other price takes something away.",
+  "vform.i27": "Which equation is it now? Tap one. Then tap the check mark.",
+  "vform.i27.why": "The vertex is (−2, 7).",
+  "vform.i28": "Which value is the smallest? Tap one. Then tap the check mark.",
+  "vform.i28.why": "The values are 9, 1, 0 and 4. No square is below 0.",
+  "vform.i29": "Which form shows it at once? Tap one. Then tap the check mark.",
+  "vform.i29.why": "At x = 0 only the last number 10 is left. In the other form you must calculate 9 + 1.",
+  "vform.i30": "What do they share? Tap one. Then tap the check mark.",
+  "vform.i30.why": "One opens up, the other down, from (5, 3)."
+ }
+}

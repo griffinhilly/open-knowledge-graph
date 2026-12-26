@@ -1,0 +1,197 @@
+{
+ "title": "Linear programming",
+ "intro": "You are learning to find the best value of a linear goal under conditions written as inequalities. The corners of the region carry the answer.",
+ "errors": {
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "May be a guess.",
+   "next": "Say in your own words what is asked."
+  },
+  "expects-a-best-value-always": {
+   "means": "An open region may let the goal grow without end.",
+   "next": "Walk far out along the open side and watch the goal."
+  },
+  "gives-up-on-an-open-region": {
+   "means": "The goal may get worse in the open direction.",
+   "next": "Test which way the goal grows."
+  },
+  "mixes-up-largest-and-smallest": {
+   "means": "The same line slides both ways.",
+   "next": "Put in two points and compare."
+  },
+  "walks-one-axis-only": {
+   "means": "The corner between two limits often wins.",
+   "next": "List all crossing points and test each against all conditions."
+  },
+  "takes-a-point-outside": {
+   "means": "Not every crossing point is a corner of the region.",
+   "next": "Test the point in every condition."
+  },
+  "goes-by-one-number": {
+   "means": "Both limits work together.",
+   "next": "Compare the values at the corners."
+  },
+  "mixes-up-at-most-and-at-least": {
+   "means": "“at most” is ≤, “at least” is ≥.",
+   "next": "Test the sentence with a number."
+  },
+  "looks-inside-or-rounds-blindly": {
+   "means": "Inside you can still move and improve; a rounded point may lie outside.",
+   "next": "Test the point, then a neighbor."
+  },
+  "overlooks-a-tie": {
+   "means": "The goal line runs along that edge.",
+   "next": "Compare the values of neighboring corners."
+  }
+ },
+ "tasks": {
+  "where-two-limits-meet": {
+   "title": "Where two limits meet",
+   "about": "This checks that you can find a corner by solving two equations."
+  },
+  "is-there-a-best-value": {
+   "title": "Is there a best value?",
+   "about": "This checks that you can tell whether a largest and a smallest value exist."
+  },
+  "set-up-solve-and-check": {
+   "title": "Set up, solve, check",
+   "about": "This checks that you can set up and solve small problems and find the flaw in a solution."
+  },
+  "slide-the-ruler": {
+   "title": "Slide the ruler",
+   "materials": "paper with squares; a ruler; a pencil",
+   "setup": "{s}\nx ≥ 0 and y ≥ 0.",
+   "say": "Say in words what x, y and each condition mean.\nDraw the border lines and mark the region.\nLay the ruler along the line P = {k}; slide it without turning until it is about to leave the region: which point does it touch last?\nFind that corner by calculating, not by reading it off.\nWork out P at every corner and compare. Check afterwards: {a}.\nChange the goal so that another corner wins; test it with the ruler.\nWould whole numbers change anything here?",
+   "watch": [
+    {
+     "see": "If the ruler touches a point where your numbers give a smaller P:",
+     "means": "The ruler has turned while sliding, or a line is drawn wrongly.",
+     "next": "Check two points of each border line."
+    },
+    {
+     "see": "If a crossing point lies outside the region:",
+     "means": "It is no corner.",
+     "next": "Test every crossing point in all conditions."
+    },
+    {
+     "see": "If your new goal still has the same best corner:",
+     "means": "The slope has not changed enough.",
+     "next": "Make one of the two profits five times as large."
+    }
+   ]
+  },
+  "why-corners-are-enough": {
+   "title": "Why corners are enough",
+   "materials": "paper; a pencil",
+   "setup": "A feasible region that is closed on all sides, with the goal {g}",
+   "say": "Draw any closed region with straight edges and choose a point strictly inside.\nName a direction in which the goal grows; can you go a little that way and stay inside? What does this say about inside points?\nNow choose a point on an edge that is no corner; you may move both ways along the edge.\nExplain why one of the two ways does not make the goal smaller.\nGo on until you must stop: where are you?\nWhat if the goal is the same all along the edge?\nWrite the whole reason in three sentences.\nWhich step fails if the region is open on one side?\nDirection to compare. Check afterwards: {d}.",
+   "watch": [
+    {
+     "see": "If you argue with one example:",
+     "means": "That shows it for one region only.",
+     "next": "Use “any point inside” and “any edge”."
+    },
+    {
+     "see": "If you say that only corners can be best:",
+     "means": "A whole edge may be best; its corners are then best too.",
+     "next": "Choose a goal line parallel to an edge."
+    },
+    {
+     "see": "If you find no gap for the open region:",
+     "means": "Along an open side you may never reach an end.",
+     "next": "Walk along the open side and watch the goal."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "ext": "x and y are real numbers. Which values does P reach on this region? Tap one. Then tap the check mark.",
+  "ext.w1": "The region is closed on every side. The largest value is 18, the smallest 0.",
+  "ext.w2": "The region is closed on every side. The largest value is 4, the smallest −8.",
+  "ext.w3": "The region is closed on every side. The largest value is 9, the smallest 3.",
+  "ext.w4": "The region is closed on every side. The largest value is 15, the smallest −7.",
+  "ext.w5": "The region is closed on every side. The largest value is 12, the smallest 0.",
+  "ext.w6": "The region is closed on every side. The largest value is 11, the smallest 0.",
+  "ext.w7": "The region is closed on every side. The largest value is 2, the smallest −4.",
+  "ext.w8": "The region is closed on every side. The largest value is 0, the smallest −6.",
+  "ext.w9": "P grows without end as you move out into the open side. The smallest value is 4.",
+  "ext.w10": "P grows without end as you move out into the open side. The smallest value is 0.",
+  "ext.w11": "P grows without end as you move out into the open side. The smallest value is 3.",
+  "ext.w12": "P grows without end as you move out into the open side. The smallest value is 23.",
+  "ext.w13": "P grows without end as you move out into the open side. The smallest value is 0.",
+  "ext.w14": "P grows without end as you move out into the open side. The smallest value is 1.",
+  "ext.w15": "P grows without end as you move out into the open side. The smallest value is 2.",
+  "ext.w16": "P grows without end as you move out into the open side. The smallest value is 7.",
+  "ext.w17": "P falls without end as you move out into the open side. The largest value is 8.",
+  "ext.w18": "P falls without end as you move out into the open side. The largest value is 0.",
+  "ext.w19": "P falls without end as you move out into the open side. The largest value is 2.",
+  "ext.w20": "P falls without end as you move out into the open side. The largest value is 10.",
+  "ext.w21": "P falls without end as you move out into the open side. The largest value is −3.",
+  "ext.w22": "P falls without end as you move out into the open side. The largest value is 7.",
+  "ext.w23": "P falls without end as you move out into the open side. The largest value is 12.",
+  "ext.w24": "P falls without end as you move out into the open side. The largest value is −2.",
+  "ext.w25": "There is an open direction in which P grows without end, and another in which it falls without end.",
+  "ext.w26": "There is an open direction in which P grows without end, and another in which it falls without end.",
+  "ext.w27": "There is an open direction in which P grows without end, and another in which it falls without end.",
+  "ext.w28": "There is an open direction in which P grows without end, and another in which it falls without end.",
+  "ext.w29": "There is an open direction in which P grows without end, and another in which it falls without end.",
+  "ext.w30": "There is an open direction in which P grows without end, and another in which it falls without end.",
+  "ext.w31": "There is an open direction in which P grows without end, and another in which it falls without end.",
+  "ext.w32": "There is an open direction in which P grows without end, and another in which it falls without end.",
+  "lp.i1": "Which condition fits? Tap one. Then tap the check mark.",
+  "lp.i1.why": "Hours for breads plus hours for cakes, at most 24.",
+  "lp.i2": "Which condition fits? Tap one. Then tap the check mark.",
+  "lp.i2.why": "Test it: 2 tables need 8 chairs or more, so (2, 8) must fit and (2, 7) must not.",
+  "lp.i3": "Which conditions fit, with x, y ≥ 0? Tap one. Then tap the check mark.",
+  "lp.i3.why": "At least is ≥, at most is ≤.",
+  "lp.i4": "Where is P largest? Tap one. Then tap the check mark.",
+  "lp.i4.why": "The values are 0, 12, 18 and 15.",
+  "lp.i5": "Where is P largest? Tap one. Then tap the check mark.",
+  "lp.i5.why": "The values are 0, 30, 19 and 5. In this goal y counts five times as much as x, so the highest corner wins.",
+  "lp.i6": "Which corner lies on both slanted lines? Tap one. Then tap the check mark.",
+  "lp.i6.why": "Subtract: 2y = 4, so y = 2 and x = 6.",
+  "lp.i7": "The lines x + y = 8 and x = 0 cross at (0, 8). Is it a corner? Tap one. Then tap the check mark.",
+  "lp.i7.why": "0 + 24 is over 12. Only crossing points that meet every condition are corners.",
+  "lp.i8": "What is the largest value of P? Tap one. Then tap the check mark.",
+  "lp.i8.why": "Corners (0, 0), (8, 0), (6, 2), (0, 4): the values are 0, 16, 18, 12.",
+  "lp.i9": "Where is P largest? Tap one. Then tap the check mark.",
+  "lp.i9.why": "Both corners give 12, and so does every point between them: the goal line runs along the border.",
+  "lp.i10": "What is the smallest cost? Tap one. Then tap the check mark.",
+  "lp.i10.why": "Corners (0, 8), (3, 2), (5, 0): 16, 13, 15.",
+  "lp.i11": "What is the largest cost? Tap one. Then tap the check mark.",
+  "lp.i11.why": "x and y may be as large as you like, so the cost has no upper end.",
+  "lp.i12": "What is the feasible region? Tap one. Then tap the check mark.",
+  "lp.i12.why": "No sum is at most 3 and at least 5. Then there is no solution at all.",
+  "lp.i13": "“So we should bake cakes only.” What is missing? Tap one. Then tap the check mark.",
+  "lp.i13.why": "If a cake needs three times the oven time of a bread, breads bring more per hour: 4 against 3.",
+  "lp.i14": "What does the line 4x + 5y = 41 do? Tap one. Then tap the check mark.",
+  "lp.i14.why": "A point of the region on it would have P = 41, more than the largest value.",
+  "lp.i15": "Can (2, 3) give the largest P? Tap one. Then tap the check mark.",
+  "lp.i15.why": "Inside you may go a little in every direction, so x can grow a little.",
+  "lp.i16": "What does the answer mean for whole pieces? Tap one. Then tap the check mark.",
+  "lp.i16.why": "(4, 2) may lie outside, and the best whole-number point may be somewhere else.",
+  "lp.i17": "Which point is best? Tap one. Then tap the check mark.",
+  "lp.i17.why": "The values are 8.2, 6.2 and 8. The corner (0, 8/3), with about 8.27, is not a whole-number point.",
+  "lp.i18": "What would help more? Tap one. Then tap the check mark.",
+  "lp.i18.why": "Flour is left over already. More of it changes nothing at this plan.",
+  "lp.i19": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "lp.i19.why": "4 + 6 = 10 and 12 + 3 = 15. The ends are (5, 0) and (0, 5).",
+  "lp.i20": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "lp.i20.why": "(6, 0) breaks 2x + y ≤ 6. Right is (3, 0) with 15.",
+  "lp.i21": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "lp.i21.why": "All points on the edge between the two give 24.",
+  "lp.i22": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "lp.i22.why": "The region is open. (10, 10) fits and gives 20.",
+  "lp.i23": "Does the rule about corners help here? Tap one. Then tap the check mark.",
+  "lp.i23.why": "The rule is for conditions with straight borders. Here (3, 4) gives 25, more than any point on an axis.",
+  "lp.i24": "What is the largest value of P? Tap one. Then tap the check mark.",
+  "lp.i24.why": "P comes as close to 6 as you like but never reaches it. That is why the borders have to belong to the region."
+ }
+}

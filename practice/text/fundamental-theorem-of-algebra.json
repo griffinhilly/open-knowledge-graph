@@ -1,0 +1,181 @@
+{
+ "title": "The fundamental theorem of algebra",
+ "intro": "You are learning how many zeros a polynomial has, once complex numbers count too.",
+ "errors": {
+  "builds-the-wrong-partner": {
+   "means": "You changed the wrong part. Only the sign of the part with i turns.",
+   "next": "Write the number as a + bi and turn the sign of b."
+  },
+  "counts-repeats-wrongly": {
+   "means": "You counted a repeated zero once, or a single one too often.",
+   "next": "Write the product out and count each factor."
+  },
+  "counts-the-real-ones-only": {
+   "means": "You stopped at the zeros on the axis. Complex zeros count too.",
+   "next": "Keep factoring with i."
+  },
+  "counts-the-terms": {
+   "means": "You counted the terms. The greatest exponent gives the number of zeros.",
+   "next": "Ask what the degree is."
+  },
+  "doubts-a-true-statement": {
+   "means": "You said no to a statement that holds, maybe because it looked odd.",
+   "next": "Test the statement with small numbers."
+  },
+  "forgets-the-partner": {
+   "means": "A zero with i does not come alone here. Such zeros come in twos.",
+   "next": "Count the pairs."
+  },
+  "gives-a-partner-where-none-is-needed": {
+   "means": "You gave a partner to a zero that needs none. Real zeros stand alone, and the rule needs real numbers in front.",
+   "next": "Write the zero as a + bi and see whether b is 0."
+  },
+  "gives-zeros-to-a-plain-number": {
+   "means": "A plain number such as 5 is never 0. The theorem begins with degree 1.",
+   "next": "Ask whether 5 = 0 is ever true."
+  },
+  "ignores-the-minus-here": {
+   "means": "You gave real numbers, whose squares are never below 0.",
+   "next": "Square your answer and compare."
+  },
+  "leaves-the-last-zero-open": {
+   "means": "The pair rule settles the last zero. A zero such as 2 + i brings its partner.",
+   "next": "Ask which partner is still missing."
+  },
+  "misreads-the-graph": {
+   "means": "You mixed up real and complex zeros. Only real zeros are points on the axis.",
+   "next": "Ask which way the ends go and where the axis is met."
+  },
+  "mixes-up-odd-and-even-here": {
+   "means": "An odd degree with real numbers has a real zero. An even degree may have none.",
+   "next": "Think of x⁴ + 1."
+  },
+  "mixes-up-two-terms": {
+   "means": "You took one word or number for the one beside it.",
+   "next": "Say in your own words what each one means."
+  },
+  "names-what-it-does-tell": {
+   "means": "The theorem does tell this. It gives existence and number, not a way to find them.",
+   "next": "Ask what is still to do after using it."
+  },
+  "picks-an-example-that-fits": {
+   "means": "Your example agrees with the claim. You need one that breaks it.",
+   "next": "Count its real zeros."
+  },
+  "picks-the-wrong-degree": {
+   "means": "Your example has another degree than the claim is about.",
+   "next": "Look at the greatest exponent."
+  },
+  "says-none-too-soon": {
+   "means": "There is an answer, although it may look unusual.",
+   "next": "Put a few numbers in and look again."
+  },
+  "slips-with-i-squared": {
+   "means": "You lost a sign with i. The product (x − i)(x + i) is x² + 1.",
+   "next": "Multiply it out and put −1 for i²."
+  },
+  "takes-all-for-real": {
+   "means": "You took all zeros to be real. The theorem counts complex numbers.",
+   "next": "Think of x⁵ + x."
+  }
+ },
+ "tasks": {
+  "how-many-zeros-in-all": {
+   "title": "How many zeros",
+   "about": "This checks that you can count all zeros from the degree. Type a whole number."
+  },
+  "how-many-are-real": {
+   "title": "How many are real",
+   "about": "This checks that you can find the number of real zeros of a quadratic. Type 0, 1 or 2."
+  },
+  "count-the-zeros": {
+   "title": "Count the zeros",
+   "about": "This checks counting with repeats, pairs, and what the theorem does not tell."
+  },
+  "plan-a-family-of-zeros": {
+   "title": "Build a polynomial from its zeros",
+   "materials": "Paper and a pencil.",
+   "setup": "You want a polynomial with real numbers in front, of as low a degree as possible. Its zeros include {z}.",
+   "say": "Which zero must you add so that all numbers in front are real? Check: {a}.\nHow many zeros are there now, and what is the degree? Check: {d}.\nMultiply the two factors of the pair first, so that i goes away. Then multiply by the rest. Check: {p} = {m}.\nPut one of the zeros with i into the last line. Do you get 0?\nHow many points on the x-axis does the graph have? Check: {n}.\nChange your polynomial so that a real zero counts twice. What happens to the degree?",
+   "watch": [
+    {
+     "see": "If an i is left in the last line:",
+     "means": "The two factors of the pair were not multiplied together, or one has the wrong sign.",
+     "next": "Work out x minus the zero, times x minus its partner, once more."
+    },
+    {
+     "see": "If the zero with i does not give 0:",
+     "means": "Most often i² was not turned into −1.",
+     "next": "Work out i² and i³ on the side."
+    },
+    {
+     "see": "If you expect as many points on the axis as the degree:",
+     "means": "Zeros that are not real are no points on the axis.",
+     "next": "Count the real ones only."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "fta.i1": "How many zeros are there, counted with repeats? Tap one. Then tap the check mark.",
+  "fta.i1.why": "The degree tells it.",
+  "fta.i2": "How many zeros are there, counted with repeats? Tap one. Then tap the check mark.",
+  "fta.i2.why": "2 counts three times, −1 once.",
+  "fta.i3": "How many different zeros are there? Tap one. Then tap the check mark.",
+  "fta.i3.why": "Only 2 and −1.",
+  "fta.i4": "What are all zeros of x⁴ − 16? Tap one. Then tap the check mark.",
+  "fta.i4.why": "(2i)⁴ = 16 · i⁴ = 16.",
+  "fta.i5": "How many complex numbers solve it? Tap one. Then tap the check mark.",
+  "fta.i5.why": "One is 2. The other two are −1 + √3 · i and −1 − √3 · i.",
+  "fta.i6": "What are the solutions? Tap one. Then tap the check mark.",
+  "fta.i6.why": "(5i)² = −25.",
+  "fta.i7": "Which other zero must there be? Tap one. Then tap the check mark.",
+  "fta.i7.why": "Only the sign of the part with i turns.",
+  "fta.i8": "Which other zero must there be? Tap one. Then tap the check mark.",
+  "fta.i8.why": "3i is 0 + 3i, its partner is 0 − 3i.",
+  "fta.i9": "Which other zero must there be? Tap one. Then tap the check mark.",
+  "fta.i9.why": "Only zeros that are not real need a partner.",
+  "fta.i10": "What is the fourth zero? Tap one. Then tap the check mark.",
+  "fta.i10.why": "2 + i needs its partner, and there is room for just one more.",
+  "fta.i11": "Is it possible? Tap one. Then tap the check mark.",
+  "fta.i11.why": "2 + i would be a fourth zero, too many for degree 3.",
+  "fta.i12": "Is it possible? Tap one. Then tap the check mark.",
+  "fta.i12.why": "Pairs use up an even number of zeros. Three is odd.",
+  "fta.i13": "Is it possible? Tap one. Then tap the check mark.",
+  "fta.i13.why": "Two pairs make four.",
+  "fta.i14": "How many real zeros can it have, counted with repeats? Tap one. Then tap the check mark.",
+  "fta.i14.why": "The others come in pairs, so an odd number is left.",
+  "fta.i15": "How many are not real? Tap one. Then tap the check mark.",
+  "fta.i15.why": "6 − 2 = 4, two pairs.",
+  "fta.i16": "What are the zeros? Tap one. Then tap the check mark.",
+  "fta.i16.why": "x² = −1 gives i and −i.",
+  "fta.i17": "Which polynomial is it? Tap one. Then tap the check mark.",
+  "fta.i17.why": "(x − i)(x + i) = x² + 1.",
+  "fta.i18": "Which quadratic has them? Tap one. Then tap the check mark.",
+  "fta.i18.why": "Sum 2, product 1 + 4 = 5.",
+  "fta.i19": "What does “two zeros” mean here? Tap one. Then tap the check mark.",
+  "fta.i19.why": "(x − 3)(x − 3). The factor stands there twice.",
+  "fta.i20": "Its one zero is i. Why is there no partner −i? Tap one. Then tap the check mark.",
+  "fta.i20.why": "The pair rule holds only if every number in the polynomial is real.",
+  "fta.i21": "How many zeros does it have? Tap one. Then tap the check mark.",
+  "fta.i21.why": "5 is never 0. That is why the theorem begins with degree 1.",
+  "fta.i22": "What do you know about its zeros? Tap one. Then tap the check mark.",
+  "fta.i22.why": "Only real zeros are points on the x-axis.",
+  "fta.i23": "What do you know about the other two zeros? Tap one. Then tap the check mark.",
+  "fta.i23.why": "Three zeros in all, one of them real.",
+  "fta.i24": "Choose one. Tap one. Then tap the check mark.",
+  "fta.i24.why": "For finding them you need other tools, such as the factor theorem.",
+  "fta.i25": "Which one shows that Ugo is wrong? Tap one. Then tap the check mark.",
+  "fta.i25.why": "x(x⁴ + 1) is 0 only at 0 for real x. x(x² − 1)(x² − 4) does have five points.",
+  "fta.i26": "Which one shows that Vera is wrong? Tap one. Then tap the check mark.",
+  "fta.i26.why": "4 − 20 is below 0. x³ + 5 has a real zero, as every odd degree with real numbers.",
+  "fta.i27": "What are all zeros? Tap one. Then tap the check mark.",
+  "fta.i27.why": "x(x² + 4).",
+  "fta.i28": "What went wrong? Tap one. Then tap the check mark.",
+  "fta.i28.why": "Four zeros for degree 4: 1, −1, i, −i.",
+  "fta.i29": "What went wrong? Tap one. Then tap the check mark.",
+  "fta.i29.why": "2i and 3 + i each need a partner: 5, 2i, −2i, 3 + i, 3 − i.",
+  "fta.i30": "Which list counts right? Tap one. Then tap the check mark.",
+  "fta.i30.why": "Four zeros for degree 4, and 1 counts twice."
+ }
+}

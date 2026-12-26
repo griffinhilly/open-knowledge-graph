@@ -1,0 +1,572 @@
+{
+ "topic": "operations-with-complex-numbers",
+ "learner": "self",
+ "understand": {
+  "like": "add and subtract real part with real part, imaginary with imaginary",
+  "times": "every part times every part, then i² becomes −1",
+  "conj": "the conjugate of a + bi is a − bi; their product is a² + b², a real number",
+  "div": "multiply top and bottom by the conjugate of the bottom",
+  "size": "the modulus is the distance of the point from 0: √(a² + b²)"
+ },
+ "can": {
+  "work": {
+   "claim": "produce",
+   "does": "subtracts complex numbers"
+  },
+  "work2": {
+   "claim": "produce",
+   "does": "multiplies two complex numbers"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "divides, finds conjugates and distances, and tests claims"
+  },
+  "show": {
+   "claim": "explain",
+   "does": "multiplies a number by its conjugate and finds the same number as a squared distance"
+  }
+ },
+ "errors": {
+  "adds-the-parts-for-the-distance": {
+   "looks": "adds or subtracts the two parts",
+   "suggests": "the way is the slanted side of a right triangle",
+   "next": "use the Pythagorean theorem"
+  },
+  "changes-both-signs-here": {
+   "looks": "turns the real part as well",
+   "suggests": "only the imaginary part changes its sign",
+   "next": "cover the real part and leave it alone"
+  },
+  "changes-the-wrong-sign": {
+   "looks": "changes no sign, or the one that should stay",
+   "suggests": "conjugate means: the same real part, the opposite imaginary part",
+   "next": "add the two: is the sum real?"
+  },
+  "divides-one-part-only-here": {
+   "looks": "divides only the first part",
+   "suggests": "the number below belongs to both parts",
+   "next": "write two fractions"
+  },
+  "divides-part-by-part": {
+   "looks": "divides real by real and imaginary by imaginary",
+   "suggests": "that works only for a real number below the line",
+   "next": "check by multiplying back"
+  },
+  "doubts-a-true-statement": {
+   "looks": "says no to a statement that holds",
+   "suggests": "one odd-looking case was taken for a failure",
+   "next": "test the statement with small numbers"
+  },
+  "drops-the-bottom": {
+   "looks": "leaves out the division at the end",
+   "suggests": "top and bottom both change",
+   "next": "work out the bottom too"
+  },
+  "forgets-that-i-squared-is-minus-one": {
+   "looks": "leaves i² or takes it as 1",
+   "suggests": "i² is −1",
+   "next": "write i² first, then put −1 for it"
+  },
+  "joins-real-and-imaginary-part": {
+   "looks": "adds a number with i to one without",
+   "suggests": "they are two kinds",
+   "next": "keep a + bi apart"
+  },
+  "looks-at-one-part-only": {
+   "looks": "uses one number and leaves out the other",
+   "suggests": "a second part of the question was passed over",
+   "next": "name every part of the question first"
+  },
+  "loses-the-i-on-the-way": {
+   "looks": "an i has gone missing or come from nowhere",
+   "suggests": "an i goes away only when i · i becomes −1",
+   "next": "write each step with its i"
+  },
+  "misses-the-real-slip": {
+   "looks": "names a step that is right",
+   "suggests": "the end was judged, not each line",
+   "next": "compare each line with the line above it"
+  },
+  "mixes-up-two-terms": {
+   "looks": "takes one term for its neighbor",
+   "suggests": "the two terms often stand side by side",
+   "next": "say in your own words what each term means"
+  },
+  "picks-an-example-that-fits": {
+   "looks": "the numbers chosen do not break the claim",
+   "suggests": "a counterexample must make the claim false",
+   "next": "work it out for your choice"
+  },
+  "squares-each-part-only-here": {
+   "looks": "leaves out the middle product",
+   "suggests": "the middle product comes twice",
+   "next": "write the parentheses two times"
+  },
+  "takes-a-negative-distance": {
+   "looks": "gives a distance with a minus",
+   "suggests": "a distance is 0 or more",
+   "next": "count the squares"
+  },
+  "takes-the-minus-for-one-part": {
+   "looks": "lets the minus reach the first part only",
+   "suggests": "the minus belongs to the whole second number",
+   "next": "change both signs, then add"
+  },
+  "trusts-a-rule-that-fails": {
+   "looks": "takes a statement as true in every case",
+   "suggests": "it holds in some cases only",
+   "next": "look for one case where it fails"
+  }
+ },
+ "tasks": [
+  {
+   "id": "take-away-both-parts",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "complexNum",
+   "items": 8,
+   "params": {
+    "forms": [
+     "subtract"
+    ]
+   },
+   "about_facts": "typed answer in the form a+bi, for example 3-2i"
+  },
+  {
+   "id": "part-times-part",
+   "can": "work2",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "complexNum",
+   "items": 8,
+   "params": {
+    "forms": [
+     "times"
+    ]
+   },
+   "about_facts": "typed answer in the form a+bi; replace i² by −1 before you type"
+  },
+  {
+   "id": "conjugate-and-distance",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "cop",
+    "items": [
+     {
+      "id": "i1",
+      "show": "5 − 2i",
+      "a": "5 + 2i",
+      "no": {
+       "−5 + 2i": "changes-both-signs-here",
+       "−5 − 2i": "changes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "−3 + 4i",
+      "a": "−3 − 4i",
+      "no": {
+       "3 − 4i": "changes-both-signs-here",
+       "3 + 4i": "changes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "7i",
+      "a": "−7i",
+      "no": {
+       "7": "loses-the-i-on-the-way",
+       "7i": "changes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "6",
+      "a": "6",
+      "no": {
+       "−6": "changes-both-signs-here",
+       "6i": "loses-the-i-on-the-way"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "(2 + 3i)(2 − 3i)",
+      "a": "13",
+      "no": {
+       "−5": "forgets-that-i-squared-is-minus-one",
+       "4 − 9i": "forgets-that-i-squared-is-minus-one"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "(1 + i)(1 − i)",
+      "a": "2",
+      "no": {
+       "0": "forgets-that-i-squared-is-minus-one",
+       "1 − i": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "3 + 4i",
+      "a": "5",
+      "no": {
+       "7": "adds-the-parts-for-the-distance",
+       "25": "forgets-the-root"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "−6 + 8i",
+      "a": "10",
+      "no": {
+       "2": "adds-the-parts-for-the-distance",
+       "14": "adds-the-parts-for-the-distance"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "−9i",
+      "a": "9",
+      "no": {
+       "−9": "takes-a-negative-distance",
+       "81": "forgets-the-root"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "1 + i and 2",
+      "a": "2",
+      "no": {
+       "1 + i": "adds-the-parts-for-the-distance",
+       "Both are 2 away.": "adds-the-parts-for-the-distance"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "1 / (1 + i)",
+      "a": "1 − i",
+      "no": {
+       "1 + i": "changes-the-wrong-sign",
+       "i": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "4 / (1 + i)",
+      "a": "2 − 2i",
+      "no": {
+       "4 − 4i": "drops-the-bottom",
+       "2 + 2i": "changes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "(3 + i) / (1 + 2i)",
+      "a": "1 − i",
+      "no": {
+       "3 + 0.5i": "divides-part-by-part",
+       "5 − 5i": "drops-the-bottom"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "10 / i",
+      "a": "−10i",
+      "no": {
+       "10i": "takes-the-wrong-sign",
+       "−10": "loses-the-i-on-the-way"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "(6 + 4i) / 2",
+      "a": "3 + 2i",
+      "no": {
+       "3 + 4i": "divides-one-part-only-here",
+       "5i": "joins-real-and-imaginary-part"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "(3 + 2i)²",
+      "a": "5 + 12i",
+      "no": {
+       "13": "squares-each-part-only-here",
+       "13 + 12i": "forgets-that-i-squared-is-minus-one"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "i(4 − 3i)",
+      "a": "3 + 4i",
+      "no": {
+       "4i − 3": "forgets-that-i-squared-is-minus-one",
+       "−3 + 4": "joins-real-and-imaginary-part"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "(5 + i) − (5 − i)",
+      "a": "2i",
+      "no": {
+       "0": "takes-the-minus-for-one-part",
+       "10": "changes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "(4 + 6i) + (4 − 6i)",
+      "a": "The parts with i cancel.",
+      "no": {
+       "Every such sum is real.": "trusts-a-rule-that-fails",
+       "The i turns into −1.": "forgets-that-i-squared-is-minus-one"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Tom: “(a + bi)² is a² + b².”",
+      "a": "a = 1, b = 1",
+      "no": {
+       "a = 1, b = 0": "picks-an-example-that-fits",
+       "a = 0, b = 0": "picks-an-example-that-fits"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Eva: “A number times its conjugate is always real.”",
+      "a": "The two middle products cancel.",
+      "no": {
+       "Both numbers are real already.": "changes-the-wrong-sign",
+       "The i turns into 1.": "forgets-that-i-squared-is-minus-one"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Rob: “The product of two numbers with i always has an i.”",
+      "a": "2i · 3i",
+      "no": {
+       "2i · 3": "picks-an-example-that-fits",
+       "(1 + i) · 2i": "picks-an-example-that-fits"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: (2 − i)(3 + i)\nLine 2: 6 + 2i − 3i − i²\nLine 3: 6 − i − 1\nLine 4: 5 − i",
+      "a": "Line 3: −i² is +1.",
+      "no": {
+       "Line 2: it should be +3i.": "misses-the-real-slip",
+       "Line 4: it should be 6 − i.": "blames-a-later-line"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: (1 + 5i) − (4 − 2i)\nLine 2: 1 + 5i − 4 − 2i\nLine 3: −3 + 3i",
+      "a": "Line 2: −(−2i) is +2i.",
+      "no": {
+       "Line 3: it should be −3 + 7.": "blames-a-later-line",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: 5 / (2 + i)\nLine 2: 5(2 − i) / (2 + i)\nLine 3: …",
+      "a": "Line 2: the bottom was not multiplied.",
+      "no": {
+       "Line 2: it must be 2 + i on top.": "misses-the-real-slip",
+       "Line 1: you cannot divide by i.": "doubts-a-true-statement"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "the points 3 + 2i and 3 − 2i",
+      "a": "mirrored across the real axis",
+      "no": {
+       "mirrored across the imaginary axis": "swaps-x-and-y",
+       "at the same place": "changes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "All points with modulus 5",
+      "a": "a circle around 0",
+      "no": {
+       "a straight line": "mixes-up-two-terms",
+       "only the points 5 and −5": "looks-at-one-part-only"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You multiply 3 + 0i by i.",
+      "a": "to 3i, a quarter turn",
+      "no": {
+       "to −3, a half turn": "stops-one-step-early",
+       "to 4, one step right": "joins-real-and-imaginary-part"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "√−4 · √−4",
+      "a": "−4",
+      "no": {
+       "4": "loses-the-i-on-the-way",
+       "4i": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "z + 2i = 5 − i",
+      "a": "5 − 3i",
+      "no": {
+       "5 + i": "does-the-same-instead-of-the-opposite",
+       "3 − i": "joins-real-and-imaginary-part"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conjugate-on-squared-paper",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "z": "3 + 4i",
+      "c": "3 − 4i",
+      "s": "25",
+      "d": "5",
+      "m": "5 squares"
+     },
+     {
+      "z": "4 + 2i",
+      "c": "4 − 2i",
+      "s": "20",
+      "d": "√20, about 4.5",
+      "m": "a little under 4.5 squares"
+     },
+     {
+      "z": "5 + i",
+      "c": "5 − i",
+      "s": "26",
+      "d": "√26, about 5.1",
+      "m": "5.1 squares"
+     },
+     {
+      "z": "2 + 3i",
+      "c": "2 − 3i",
+      "s": "13",
+      "d": "√13, about 3.6",
+      "m": "3.6 squares"
+     }
+    ]
+   },
+   "materials": "paper with squares, a pencil, a strip of paper",
+   "setup": "draw two axes; real part across, imaginary part up; mark {z}",
+   "ask": "mark the conjugate {c} too: where does it lie? | multiply the two on paper, all four products; replace i² ({s}) | now mark the distance from 0 to {z} on the strip and lay the strip along the squares: how many squares is it? ({m}) | work the distance out: the square root of {s} ({d}) | why do both ways lead to {s}? look at the right triangle with its corner on the real axis | write 1 divided by {z} with a real number below the line",
+   "watch": [
+    {
+     "see": "your product still has an i",
+     "means": "the two middle products did not cancel",
+     "next": "look at their signs: one plus, one minus"
+    },
+    {
+     "see": "your product is a difference of two squares",
+     "means": "i² was taken as 1",
+     "next": "−i² is +1"
+    },
+    {
+     "see": "your strip is shorter or longer by a hair",
+     "means": "pencil marks are never exact",
+     "next": "trust the root; the strip only checks it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "powers of i, reading the parts": "the page complex-numbers-intro",
+  "that lengths multiply, and turning": "later; one item turns by i"
+ },
+ "sources": [
+  "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-4-complex-numbers"
+ ],
+ "lines": {
+  "cop.i1": "What is the conjugate? Tap one. Then tap the check mark.",
+  "cop.i1.why": "Only the sign of the imaginary part changes.",
+  "cop.i2": "What is the conjugate? Tap one. Then tap the check mark.",
+  "cop.i2.why": "The real part stays −3.",
+  "cop.i3": "What is the conjugate? Tap one. Then tap the check mark.",
+  "cop.i3.why": "7i is 0 + 7i, so the conjugate is 0 − 7i.",
+  "cop.i4": "What is the conjugate? Tap one. Then tap the check mark.",
+  "cop.i4.why": "6 is 6 + 0i. There is no imaginary part to change.",
+  "cop.i5": "What is the result? Tap one. Then tap the check mark.",
+  "cop.i5.why": "4 − 9i² = 4 + 9.",
+  "cop.i6": "What is the result? Tap one. Then tap the check mark.",
+  "cop.i6.why": "1 − i² = 1 + 1.",
+  "cop.i7": "What is the modulus, the distance from 0? Tap one. Then tap the check mark.",
+  "cop.i7.why": "√(9 + 16) = √25.",
+  "cop.i8": "What is the modulus, the distance from 0? Tap one. Then tap the check mark.",
+  "cop.i8.why": "√(36 + 64) = √100. A minus does not matter after squaring.",
+  "cop.i9": "What is the modulus, the distance from 0? Tap one. Then tap the check mark.",
+  "cop.i9.why": "The point lies 9 below 0. A distance is never negative.",
+  "cop.i10": "Which one is farther from 0? Tap one. Then tap the check mark.",
+  "cop.i10.why": "1 + i is √2 away, about 1.41.",
+  "cop.i11": "By what do you multiply top and bottom? Tap one. Then tap the check mark.",
+  "cop.i11.why": "(1 + i)(1 − i) = 2 has no i. (1 + i)² = 2i still has one.",
+  "cop.i12": "What is the result? Tap one. Then tap the check mark.",
+  "cop.i12.why": "4(1 − i) / 2 = 2 − 2i. Check: (2 − 2i)(1 + i) = 4.",
+  "cop.i13": "What is the result? Tap one. Then tap the check mark.",
+  "cop.i13.why": "(3 + i)(1 − 2i) = 5 − 5i, and that over 5 is 1 − i.",
+  "cop.i14": "What is the result? Tap one. Then tap the check mark.",
+  "cop.i14.why": "−10i · i = −10 · (−1) = 10.",
+  "cop.i15": "What is the result? Tap one. Then tap the check mark.",
+  "cop.i15.why": "A real number divides both parts.",
+  "cop.i16": "What is the result? Tap one. Then tap the check mark.",
+  "cop.i16.why": "9 + 12i + 4i² = 9 + 12i − 4.",
+  "cop.i17": "What is the result? Tap one. Then tap the check mark.",
+  "cop.i17.why": "4i − 3i² = 4i + 3.",
+  "cop.i18": "What is the result? Tap one. Then tap the check mark.",
+  "cop.i18.why": "i − (−i) = 2i.",
+  "cop.i19": "Why is the sum real? Tap one. Then tap the check mark.",
+  "cop.i19.why": "6i − 6i = 0. A number plus its conjugate is twice its real part.",
+  "cop.i20": "Which numbers show that Tom is wrong? Tap one. Then tap the check mark.",
+  "cop.i20.why": "(1 + i)² = 2i, not 2. With b = 0 it fits by chance.",
+  "cop.i21": "Why is Eva right? Tap one. Then tap the check mark.",
+  "cop.i21.why": "−abi and +abi add to 0. What is left is a² + b².",
+  "cop.i22": "Which product shows that Rob is wrong? Tap one. Then tap the check mark.",
+  "cop.i22.why": "2i · 3i = 6i² = −6. The other two are 6i and −2 + 2i.",
+  "cop.i23": "What went wrong? Tap one. Then tap the check mark.",
+  "cop.i23.why": "i² is −1, so −i² is 1. The result is 7 − i.",
+  "cop.i24": "What went wrong? Tap one. Then tap the check mark.",
+  "cop.i24.why": "The minus reaches both parts: −3 + 7i.",
+  "cop.i25": "What went wrong? Tap one. Then tap the check mark.",
+  "cop.i25.why": "Top and bottom get the same factor. Then the bottom is 5 and the result is 2 − i.",
+  "cop.i26": "How do they lie to each other? Tap one. Then tap the check mark.",
+  "cop.i26.why": "The same step to the right, one 2 up, the other 2 down.",
+  "cop.i27": "What do they form? Tap one. Then tap the check mark.",
+  "cop.i27.why": "All of them are 5 away from 0, also 3 + 4i and 5i.",
+  "cop.i28": "Where does the point go? Tap one. Then tap the check mark.",
+  "cop.i28.why": "3 · i = 3i. The distance from 0 stays 3.",
+  "cop.i29": "What is the result? Tap one. Then tap the check mark.",
+  "cop.i29.why": "2i · 2i = 4i². Write the i first, then multiply.",
+  "cop.i30": "What is z? Tap one. Then tap the check mark.",
+  "cop.i30.why": "Take 2i away on both sides: −i − 2i = −3i."
+ }
+}

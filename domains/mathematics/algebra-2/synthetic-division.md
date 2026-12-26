@@ -18,62 +18,95 @@ status: validated
 # Synthetic Division
 
 ## Core Idea
-Synthetic division is a shorthand method for dividing a polynomial by a linear divisor of the form (x - c). It uses only the coefficients and is faster than long division. The process: write c and the coefficients, bring down, multiply, add, repeat. The last number is the remainder, and the others are the quotient coefficients. Synthetic division is a computational shortcut, not a separate concept from long division.
+Synthetic division is a short way to divide a polynomial by x − c. You write only the numbers in front of the powers, its coefficients. Bring the first one down, multiply by c, add to the next one, and go on.
+
+The last number is the remainder. The others belong to the quotient, which is one degree lower. For x − 2 the number c is 2, and for x + 3 it is −3. Every missing power needs a 0 in the row.
 
 ## How It's Best Learned
-First show synthetic division alongside long division for the same problem so students see the correspondence. Practice with various values of c, including negative and fractional. Emphasize including zero coefficients for missing terms. Show that it only works for linear divisors (x - c).
+1. Divide 2x³ − 3x² + x − 5 by x − 2 as long division.
+2. Now write only the numbers: 2 in the box, and the row 2, −3, 1, −5.
+3. Say “times, plus” as you go. The bottom row grows: 2, 1, 3, 1.
+4. Read it: 2x² + x + 3, remainder 1.
+5. Divide x⁴ − 1 by x − 1. The row is 1, 0, 0, 0, −1.
+6. Check by multiplying back.
+
+If you are stuck, ask for which x the divisor is 0. That number goes into the box.
 
 ## Common Misconceptions
-- Using the wrong sign for c (when dividing by x + 3, use c = -3, not +3).
-- Forgetting placeholder zeros for missing degree terms.
-- Trying to use synthetic division for divisors of degree 2 or higher (it only works for linear divisors).
-- Confusing addition and multiplication steps.
+- “For x + 4 the box holds 4.” It holds −4, the zero of x + 4.
+- “x³ − 2x + 1 has the row 1, −2, 1.” The row is 1, 0, −2, 1.
+- “I subtract, as in long division.” Here you add, since the sign was turned in the box.
+- “The row 2, 1, 3, 1 means 2x³ + x² + 3x + 1.” It means 2x² + x + 3, remainder 1.
+- “It works for every divisor.” This plain form works only for x − c.
 
 ## Questions
 
 ```yaml
-- question: "You want to divide p(x) = x³ + 2x² − 5x + 1 by (x + 4). What value of c should you write in the box for synthetic division?"
+- question: "You divide x³ + 2x² − 5x + 1 by x + 4. Which number goes into the box?"
   type: multiple-choice
   options:
     - "4"
-    - "-4"
-    - "-5"
+    - "−4"
     - "1"
+    - "−1"
   answer: 1
-  explanation: "Synthetic division divides by (x − c), so you use the value of c — the opposite of the sign in the divisor. Since x + 4 = x − (−4), c = −4. Using c = 4 is the most common error in synthetic division. The pattern to remember: when the divisor is (x + k), c = −k. Getting the sign wrong flips every multiplication step and produces a completely incorrect result."
+  explanation: "x + 4 is x − (−4), and it is 0 at −4."
 
-- question: "After performing synthetic division of p(x) by (x − 3), the last number in the synthetic division row is 7. What does this tell you about p(3)?"
+- question: "You divide x³ + 4x² − 7 by x + 3. Which row do you write?"
   type: multiple-choice
   options:
-    - "p(3) = 0, because the remainder represents the root at x = 3"
-    - "p(3) = 7, by the Remainder Theorem — the remainder equals the polynomial evaluated at x = c"
-    - "p(3) = 3, because c = 3 was used in the division"
-    - "p(3) cannot be determined from the remainder alone"
+    - "1, 4, −7"
+    - "1, 4, 0, −7"
+    - "3, 1, 4, −7"
+    - "1, 4, −7, 0"
   answer: 1
-  explanation: "The Remainder Theorem states that when p(x) is divided by (x − c), the remainder equals p(c). So a remainder of 7 means p(3) = 7. Synthetic division simultaneously divides the polynomial and evaluates it at x = c. If the remainder were 0, that would mean x = 3 is a root. This connection makes synthetic division the computational engine for testing potential roots via the Factor Theorem."
+  explanation: "The term with x is missing and needs its 0. Degree 3 takes four numbers, and the bottom row is then 1, 1, −3, 2."
 
-- question: "When using synthetic division to divide a degree-4 polynomial by (x − 2), you must write exactly 5 numbers in the coefficient row — one for each degree from x⁴ down to x⁰, inserting 0 for any missing terms."
+- question: "To divide a polynomial of degree 4 by x − 2 you write exactly 5 numbers in the row."
   type: true-false
   answer: true
-  explanation: "Every degree position must be represented, even if its coefficient is zero. If the polynomial has no x² term, you must write 0 in that slot. Skipping a missing term shifts all remaining coefficients one position to the left, making every subsequent multiplication and addition wrong and producing a quotient with incorrectly assigned degrees."
+  explanation: "There is one for x⁴, x³, x², x and the plain number. A missing power gets a 0."
 
-- question: "Synthetic division can be used to divide a polynomial by any divisor, including quadratics like (x² − 3x + 2)."
+- question: "With one number in the box you can divide by x² − 3x + 2 in one round."
   type: true-false
   answer: false
-  explanation: "Synthetic division only works for linear divisors of the form (x − c). The algorithm's multiply-and-add pattern relies on the divisor having exactly one degree. For divisors of degree 2 or higher, the pattern breaks down and produces meaningless results; polynomial long division must be used instead. This restriction is the most important limitation to remember when choosing which method to apply."
+  explanation: "The box fits x − c only. Here x² − 3x + 2 is (x − 1)(x − 2), so it takes two rounds, or long division."
 
-- question: "Explain why the remainder in synthetic division equals p(c), and why this makes synthetic division more than just a computational shortcut."
+- question: "Divide x³ + 4x² − 7 by x + 3 with synthetic division. Name the bottom row, the quotient and the remainder."
   type: short-answer
-  answer: "When p(x) is divided by (x − c), there exist quotient q(x) and remainder r such that p(x) = (x − c) · q(x) + r. Substituting x = c gives p(c) = (c − c) · q(c) + r = 0 + r = r. So the remainder must equal p(c). This means every synthetic division simultaneously divides the polynomial and evaluates it at x = c — making it a fast way to test whether c is a root (remainder = 0), which is the computational foundation of the Factor Theorem and Rational Root Theorem."
-  explanation: "This algebraic connection is what elevates synthetic division from arithmetic shortcut to root-finding tool. Every time you perform synthetic division, you are implicitly answering 'does this polynomial equal zero at x = c?' without needing a separate evaluation step. Understanding this connection — rather than just memorizing the bring-down-multiply-add procedure — makes the method useful in the broader context of polynomial analysis."
+  answer: "The box holds −3, and the row is 1, 4, 0, −7. The bottom row is 1, 1, −3, 2. The quotient is x² + x − 3, and the remainder is 2."
+  explanation: "Check: (x + 3)(x² + x − 3) + 2 = x³ + 4x² − 9 + 2."
 ```
 
 ## Explainer
 
-You learned polynomial long division by analogy with numerical long division: divide, multiply, subtract, bring down, repeat. Synthetic division compresses that same process into a row of numbers, eliminating the x symbols entirely. It works only when the divisor is linear — of the form (x - c) — but that covers the most common case, and understanding why it works makes it easier to remember.
+Divide 2x³ − 3x² + x − 5 by x − 2 the long way. Then cross out all that is written twice: the letters and the copies.
 
-Consider dividing 2x³ - 3x² + x - 5 by (x - 2). In long division, every step either multiplies by 2 (the value of c) or subtracts. Synthetic division strips out the variables and just tracks what happens to the coefficients. Write c = 2 in a box, then the coefficients 2, -3, 1, -5 in a row. The algorithm is: bring down the first coefficient (2), multiply it by c (2 × 2 = 4), add it to the next coefficient (-3 + 4 = 1), multiply that result by c (1 × 2 = 2), add to the next (1 + 2 = 3), multiply by c again (3 × 2 = 6), add to the last (-5 + 6 = 1). The row reads 2, 1, 3, 1 — meaning the quotient is 2x² + x + 3 with remainder 1.
+What is left is a row of numbers, 2, −3, 1 and −5, and the 2 from x − 2. Working with just these is **synthetic division**.
 
-The crucial sign rule: when you write (x - c), c is the number you put in the box. For (x - 2), c = 2. For (x + 3) = (x - (-3)), c = -3. Getting the sign wrong flips all your multiplications wrong. Also, if a degree is missing in the original polynomial — say you're dividing x⁴ - 1 — you must include a 0 coefficient for every missing term: 1, 0, 0, 0, -1. Otherwise the positions of your result coefficients will all be wrong.
+Here are the steps:
 
-The reason synthetic division is worth learning is not just speed — it connects directly to the **Remainder Theorem** (which you will see next): when you synthetically divide p(x) by (x - c), the remainder equals p(c). So synthetic division simultaneously divides the polynomial and evaluates it at x = c. This makes it a fast way to test whether c is a zero, which feeds directly into the Factor Theorem and the Rational Root Theorem. Synthetic division is not just a shortcut — it is the computational engine for root-finding.
+- Bring down 2.
+- 2 · 2 = 4, and −3 + 4 = 1.
+- 1 · 2 = 2, and 1 + 2 = 3.
+- 3 · 2 = 6, and −5 + 6 = 1.
+
+The bottom row is 2, 1, 3, 1. Its last number is the remainder, 1. The others belong to the quotient. It starts one degree lower, at x², so it is 2x² + x + 3.
+
+Check: (x − 2)(2x² + x + 3) + 1 = 2x³ − 3x² + x − 6 + 1.
+
+Why do you add? The divisor x − 2 holds −2. Taking away −2 times something is the same as adding 2 times it.
+
+**One example with a gap.** Divide x³ + 4x² − 7 by x + 3.
+
+The box holds −3, because x + 3 is 0 there. No term has a plain x, so write a 0 for it: 1, 4, 0, −7.
+
+Bring down 1. Then −3 and 1. Then −3 and −3. Then 9 and 2.
+
+The quotient is x² + x − 3, and the remainder is 2.
+
+Multiply back to check: (x + 3)(x² + x − 3) + 2 = x³ + 4x² − 9 + 2.
+
+There are limits. The divisor must look like x − c. For 2x − 6, which is 2(x − 3), divide by x − 3 and halve the quotient. For x² + 1, use long division.
+
+The remainder has a second meaning too. It is the value of the polynomial at c.

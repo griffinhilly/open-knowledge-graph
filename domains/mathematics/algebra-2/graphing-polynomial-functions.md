@@ -21,61 +21,89 @@ status: validated
 # Graphing Polynomial Functions
 
 ## Core Idea
-To graph a polynomial: (1) determine end behavior from the leading term, (2) find x-intercepts by factoring or using known zeros, (3) determine the behavior at each zero based on multiplicity (odd multiplicity: crosses the axis; even multiplicity: touches and turns), (4) find the y-intercept, (5) plot additional points as needed. The graph is smooth and continuous with at most n-1 turning points.
+You can sketch a polynomial written as a product without a long table. The greatest power tells where the two ends go. Each factor gives a zero, a place where the height is 0.
+
+At some zeros the graph crosses the axis, and at others it touches it and turns back. A factor that stands once or three times makes it cross. One that stands twice or four times makes it touch. The y-intercept is the value at x = 0. A test point in each piece between the zeros tells you above or below.
 
 ## How It's Best Learned
-Start with factored polynomials so zeros are immediate. Discuss multiplicity and its effect on the graph. Practice sketching by hand using end behavior, zeros, and sign analysis between zeros. Verify with graphing technology. Build from cubic to quartic to higher degrees.
+1. Compare y = x − 2, y = (x − 2)² and y = (x − 2)³ near x = 2. Note the sign left and right.
+2. Take y = (x − 1)²(x + 2). Find the ends, the zeros and the y-intercept, which is 2.
+3. Test one point in each piece.
+4. Sketch in pencil. Then work out four more points and correct the sketch.
+5. Count the turns. The number of turns is at most the degree minus 1.
+6. Go backward. Choose some zeros and write a rule that has them.
+
+If you are stuck, write a row of signs for each factor, one row below the other.
 
 ## Common Misconceptions
-- Not considering multiplicity (treating all zeros the same way).
-- Drawing sharp corners or breaks (polynomial graphs are smooth and continuous).
-- Assuming the maximum number of turning points always occurs (a degree-n polynomial has at most n-1, but may have fewer).
+- “(x − 3)² gives a crossing at 3.” The graph touches there, because both sides have the same sign.
+- “y = (x + 1)²(x − 2) has the zeros 1 and −2.” They are −1 and 2.
+- “Degree 6 always has 5 turning points.” It has five at most, and x⁶ has only one.
+- “The sketch shows how high the hill is.” It does not. Work out points for that.
 
 ## Questions
 
 ```yaml
-- question: "A polynomial has a factor of (x − 3)² and a factor of (x + 1). Which statement correctly describes the graph's behavior at x = 3 and x = −1?"
+- question: "y = (x − 3)²(x + 1). What does the graph do at x = 3 and at x = −1?"
   type: multiple-choice
   options:
-    - "The graph crosses the x-axis at both x = 3 and x = −1, since both are zeros"
-    - "The graph bounces off the x-axis at x = 3 and crosses at x = −1, because the multiplicity of 3 is even and the multiplicity of −1 is odd"
-    - "The graph crosses the x-axis at x = 3 and bounces at x = −1, since (x − 3)² is a larger factor"
-    - "The graph touches but does not cross at either zero, since both factors are squared in the expanded polynomial"
+    - "It crosses at both"
+    - "It touches at 3 and crosses at −1"
+    - "It crosses at 3 and touches at −1"
+    - "It touches at both"
   answer: 1
-  explanation: "Multiplicity determines the crossing behavior at each zero. The factor (x − 3)² gives x = 3 a multiplicity of 2 (even), so the graph touches the x-axis there and turns back — it bounces. The factor (x + 1) gives x = −1 a multiplicity of 1 (odd), so the graph crosses the x-axis there, changing sign. The rule is: even multiplicity → bounce (the factor squared is always non-negative, so the function doesn't change sign); odd multiplicity → cross (the factor changes sign as x passes through the zero). Treating all zeros the same way — always crossing — is the most common graphing error."
+  explanation: "The factor (x − 3)² does not change its sign, but x + 1 does."
 
-- question: "A polynomial has a negative leading coefficient and an odd degree. Which end behavior is correct?"
+- question: "A polynomial has odd degree and a number below 0 before its greatest power. Where do the ends go?"
   type: multiple-choice
   options:
-    - "The graph rises on both the left and right sides"
-    - "The graph falls on both the left and right sides"
-    - "The graph rises on the left and falls on the right"
-    - "The graph falls on the left and rises on the right"
+    - "both down"
+    - "left down, right up"
+    - "left up, right down"
+    - "both up"
   answer: 2
-  explanation: "End behavior is determined entirely by the leading term. For odd-degree polynomials with a positive leading coefficient, the graph falls left and rises right (like y = x³). With a negative leading coefficient, the behavior flips: the graph rises left and falls right (like y = −x³). For large |x|, the leading term dominates all others — all the lower-degree terms become negligible. Sketching the end behavior first 'sets the frame' of the graph before filling in zeros, turning points, and the y-intercept."
+  explanation: "Think of −x³. At x = −10 it is 1,000, and at x = 10 it is −1,000."
 
-- question: "A degree-6 polynomial always has exactly 5 turning points."
+- question: "Every polynomial of degree 6 has exactly 5 turning points."
   type: true-false
   answer: false
-  explanation: "A degree-n polynomial has *at most* n − 1 turning points — this is a maximum, not a guarantee. A degree-6 polynomial can have 5 turning points, but it might have only 3, or even 1. The actual number of turning points depends on the specific polynomial and its zeros and their multiplicities. For example, a polynomial with a zero of multiplicity 6 at the origin (y = x⁶) has only one turning point (the vertex). Confusing 'at most n − 1' with 'exactly n − 1' is a common misconception."
+  explanation: "Five is the most. The graph of x⁶ has only one."
 
-- question: "If a polynomial has a zero at x = 4 with even multiplicity, the graph touches the x-axis at x = 4 without crossing it."
+- question: "The graph of y = (x − 4)²(x + 1) touches the x-axis at 4 without crossing it."
   type: true-false
   answer: true
-  explanation: "When a zero has even multiplicity, the corresponding factor appears an even number of times — for example, (x − 4)². An even power is always non-negative regardless of whether x is slightly less than or slightly greater than 4. This means the polynomial does not change sign at x = 4: it approaches 0 from positive values (if the leading effect is positive), touches the axis, and returns to positive values. The graph 'bounces' like a parabola whose vertex sits on the x-axis. Odd multiplicity produces a sign change — crossing — because an odd power does change sign as x passes through the zero."
+  explanation: "At x = 3 the value is 4, and at x = 5 it is 6. Both are above 0."
 
-- question: "Why can you sketch an accurate graph of a polynomial function from just three features — end behavior, zeros with multiplicities, and the y-intercept — without plotting many individual points?"
+- question: "You know the ends, the zeros and the y-intercept of a polynomial. What can you sketch, and what is still open?"
   type: short-answer
-  answer: "These three features fully constrain the shape of the graph between its anchor points. End behavior tells you where the graph heads as x goes to ±∞, establishing the tails. Zeros with multiplicities tell you exactly where the graph intersects or touches the x-axis and whether it crosses (odd multiplicity) or bounces (even multiplicity). Sign analysis between consecutive zeros tells you whether the curve is above or below the x-axis in each interval. The y-intercept provides one concrete point at x = 0. Because polynomial graphs are smooth and continuous — no sharp corners or breaks — connecting these anchor points while respecting end behavior and sign gives an accurate sketch. You are reading the polynomial's structure, not sampling it."
-  explanation: "The deeper insight is that a polynomial's graph is entirely determined by its algebraic structure — degree, leading coefficient, and factored form — without any calculus. Each feature of the graph has a direct algebraic explanation, which is why reading the polynomial carefully is more powerful than plotting points."
+  answer: "You can sketch where the graph lies above and below the axis and where it crosses or touches. How high the hills and how deep the valleys are is still open. Extra points give that."
+  explanation: "y = x(x − 2)(x + 2) and 5 times as much have the same zeros, ends and y-intercept."
 ```
 
 ## Explainer
 
-A polynomial graph is determined almost entirely by three features you already know: the leading term's degree and sign (from end behavior), the zeros and their multiplicities (from factoring), and the y-intercept (from plugging in x = 0). Graphing by hand means assembling these features into a coherent picture — not plotting hundreds of points.
+Start with y = x(x − 2)(x + 2). A product is 0 if one of its factors is 0. So the **zeros** are 0, 2 and −2.
 
-**End behavior** sets the "frame" of the graph. Recall that for large |x|, the leading term dominates all others. A positive even-degree polynomial (like x⁴) rises on both sides; a negative even-degree polynomial falls on both sides; a positive odd-degree polynomial falls left and rises right; a negative odd-degree polynomial rises left and falls right. Sketch these tails first — they tell you where the graph heads as it leaves your view.
+The zeros cut the x-axis into pieces. Inside a piece, the graph stays on one side. So one test point per piece is enough. At −3 you get −15. At −1 you get 3. At 1 you get −3. At 3 you get 15.
 
-**Zeros and multiplicity** determine the graph's behavior at each x-intercept. You know from factoring quadratics that zeros come from setting factors equal to zero. For higher-degree polynomials, the same logic applies, but multiplicity adds nuance. If a zero x = a appears as a **simple zero** (multiplicity 1), the factor (x − a)¹ changes sign at a, so the graph crosses the x-axis there. If x = a is a **double zero** (multiplicity 2), the factor (x − a)² is always non-negative, so the graph touches the axis and bounces back — like a parabola's vertex sitting on the axis. Triple zeros (multiplicity 3) produce an S-shaped crossing that flattens near the axis, similar to y = x³ near the origin. The rule: odd multiplicity → crosses; even multiplicity → bounces.
+So before you draw anything, you know a good deal. You know where the graph meets the axis. You know on which side it lies between the zeros.
 
-With end behavior and zeros established, you can sketch the full graph by doing **sign analysis** between zeros. Pick a test point between consecutive zeros, substitute into the polynomial (or its factored form), and determine whether the output is positive or negative. This tells you whether the curve is above or below the x-axis in each interval. The graph must stay smooth — no sharp corners, no breaks — and can change direction at most n−1 times for a degree-n polynomial. Connecting the dots between your anchor points (zeros, y-intercept) while respecting sign and end behavior produces an accurate sketch without any calculus.
+Now look at a squared factor such as (x − 1)². It is never below 0. So the graph touches the axis at 1 and turns back.
+
+How often a factor stands there is called its **multiplicity**. An odd multiplicity means the graph crosses. An even one means it touches. With three or more, the graph is also flat near the zero.
+
+**One example from start to end.** Sketch y = (x − 1)²(x + 2).
+
+The greatest term is x³. So the left end goes down and the right end up.
+
+The zeros are 1, where the graph touches, and −2, where it crosses.
+
+On the y-axis you get 1 · 2 = 2.
+
+Test points: at −3 you get −16, at −1 you get 4, and at 2 you get 4.
+
+Check by multiplying out: x³ − 3x + 2. At −3 this gives −27 + 9 + 2 = −16, as before.
+
+A polynomial has at most one **turning point** fewer than its degree. A turning point is the top of a hill or the bottom of a valley.
+
+One thing stays open: how high the hills are. For that you need more points. A later subject, calculus, finds the exact tops.

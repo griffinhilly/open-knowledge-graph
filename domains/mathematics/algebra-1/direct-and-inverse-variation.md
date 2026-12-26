@@ -26,61 +26,85 @@ status: validated
 # Direct and Inverse Variation
 
 ## Core Idea
-In direct variation, y = kx: as x increases, y increases proportionally. The constant k is the constant of variation (or proportionality). The graph is a line through the origin. In inverse variation, y = k/x: as x increases, y decreases, and vice versa. The product xy is constant. The graph is a hyperbola. These two variation types model many real-world relationships: direct variation appears in unit pricing and Hooke's law; inverse variation appears in the relationship between speed and time for a fixed distance, or pressure and volume (Boyle's law).
+In direct variation, y = kx, and the ratio y / x is always the same number k. Twice x gives twice y. In inverse variation, y = k / x, and the product x · y is always the same number k. Twice x gives half of y. The first graph is a straight line through (0, 0), and the second is a curve that never meets the axes. To check for inverse variation, look at the product, not just at “one goes up, one goes down”.
 
 ## How It's Best Learned
-Use tables to identify which type of variation applies: if y/x is constant, it is direct; if xy is constant, it is inverse. Write the equation, find k from a given data point, and use it to find other values. Graph both types and compare their shapes. Use word problems from science and everyday life. Emphasize that direct variation is a special case of a linear function (with b = 0).
+1. Make a table for y = 3x with x = 1, 2 and 4. Work out y / x in each line.
+2. Make a table for y = 24 / x with x = 1, 2, 3, 4 and 6. Work out x · y.
+3. Make one for y = 10 − x. Neither the ratio nor the product stays the same.
+4. Find k from one pair. If y = 12 at x = 4, then k is 3 for direct and 48 for inverse.
+5. Use k. At x = 6, the direct rule gives 18 and the inverse rule gives 8.
+6. Take a story, such as speed and time for one road. Ask what stays the same.
+
+If you get stuck, double x in your head. Does y double, halve or do something else?
 
 ## Common Misconceptions
-- Confusing direct and inverse variation (not checking whether the ratio or the product is constant).
-- Thinking inverse variation means y = −kx (that is a line with negative slope, not inverse variation).
-- Forgetting that direct variation passes through the origin — if it has a y-intercept, it is not direct variation.
+- “y goes down, so it is inverse.” The rules y = 10 − x and y = −2x go down too. Test the product.
+- “Inverse variation is y = −kx.” That is a straight line. Inverse variation is y = k / x.
+- A straight line is direct variation only if it goes through (0, 0).
+- “Inverse variation has a value at x = 0.” You cannot divide by 0.
 
 ## Questions
 
 ```yaml
-- question: "A student claims: 'If y decreases when x increases, the relationship is inverse variation.' Which data table below disproves this claim?"
+- question: "Somebody says: “If y falls while x grows, it is inverse variation.” Which table shows that this is not always so?"
   type: multiple-choice
   options:
-    - "x=1, y=12; x=2, y=6; x=4, y=3 — product xy = 12 in each row"
-    - "x=1, y=−2; x=2, y=−4; x=3, y=−6 — ratio y/x = −2 in each row"
-    - "x=2, y=10; x=4, y=5; x=5, y=4 — product xy = 20 in each row"
-    - "x=1, y=8; x=2, y=4; x=4, y=2 — product xy = 8 in each row"
-  answer: 1
-  explanation: "Table B shows y decreasing as x increases, yet y/x is constant (= −2) — making this direct variation (y = −2x), not inverse variation. The student's claim confuses 'y decreases as x increases' with inverse variation, but a line with negative slope also has this property. Inverse variation requires the product xy to be constant, which is not the case in table B. Tables A, C, and D all have constant products and are genuine inverse variation."
+    - "x: 1, 2, 4 and y: 12, 6, 3"
+    - "x: 2, 4, 5 and y: 10, 5, 4"
+    - "x: 1, 2, 3 and y: −2, −4, −6"
+    - "x: 1, 2, 4 and y: 8, 4, 2"
+  answer: 2
+  explanation: "Here y / x is −2 in each column, so it is direct variation, y = −2x. In the other tables the product stays the same: 12, 20 and 8."
 
-- question: "A car travels a fixed distance of 300 km. As average speed increases, travel time decreases. What type of relationship describes speed and time?"
+- question: "A car has to go 300 km. How are its speed and its time tied?"
   type: multiple-choice
   options:
-    - "Direct variation — time = k × speed, where k = 300"
-    - "Inverse variation — speed × time = 300 (a constant product)"
-    - "Neither — the relationship is exponential because time decreases rapidly at first"
-    - "Direct variation, because distance acts as the constant of proportionality"
+    - "direct variation: time is 300 times speed"
+    - "inverse variation: speed times time is 300"
+    - "direct variation: time divided by speed is 300"
+    - "neither: speed plus time is 300 on every trip"
   answer: 1
-  explanation: "Speed × time = distance = 300, a constant. This is the definition of inverse variation: xy = k. As speed doubles, time halves; the product is always 300. Option A has the equation backwards — if time = k × speed, time would increase as speed increases, which is wrong. Options C and D misidentify the structure of the relationship."
+  explanation: "Twice the speed halves the time. The product is the distance, 300 km."
 
-- question: "In direct variation, the graph always passes through the origin (0, 0)."
+- question: "The graph of direct variation always goes through (0, 0)."
   type: true-false
   answer: true
-  explanation: "The defining equation y = kx produces y = 0 when x = 0, regardless of k. This is built into the equation — the origin is always on the line. This distinguishes direct variation from other linear functions like y = kx + b (b ≠ 0), which are proportional relationships but not direct variations. If a linear graph does not pass through the origin, it cannot be a direct variation."
+  explanation: "For x = 0 the rule y = kx gives y = 0. A line that misses (0, 0), such as y = 2x + 3, is linear but not direct variation."
 
-- question: "Inverse variation means y = −kx — the two quantities vary inversely because one is the negative of the other."
+- question: "Inverse variation means y = −kx."
   type: true-false
   answer: false
-  explanation: "Inverse variation means y = k/x (equivalently, xy = k), which produces a hyperbola — not a line. 'Inversely' here means the variables change in opposite directions with their product held constant. A line y = −kx with negative slope is actually direct variation with a negative constant of proportionality, because the ratio y/x = −k is constant. The graph of inverse variation never produces a straight line."
+  explanation: "The rule y = −kx is a straight line with a fixed ratio, so it is direct variation. Inverse variation is y = k / x, with a fixed product."
 
-- question: "How do you determine from a table of values whether two quantities have direct variation, inverse variation, or neither?"
+- question: "You have a table. How do you find out whether it is direct variation, inverse variation or neither?"
   type: short-answer
-  answer: "Compute two quantities for each row: the ratio y/x and the product xy. If y/x is constant across all rows, the relationship is direct variation and k = y/x. If xy is constant across all rows, the relationship is inverse variation and k = xy. If neither is constant, the relationship is neither type. Only one should be constant for any given non-trivial relationship."
-  explanation: "This diagnostic procedure is the practical core of the topic. It works because direct variation requires y = kx (so y/x = k), and inverse variation requires xy = k. Running both checks on a table quickly identifies the variation type and extracts the constant k, which then gives the full equation for predicting any additional values."
+  answer: "Work out y / x and x · y in each row. If y / x is always the same, it is direct. If x · y is always the same, it is inverse. Otherwise it is neither."
+  explanation: "One row is never enough. The number that stays the same is k."
 ```
 
 ## Explainer
 
-**Direct variation** means two quantities grow together in a fixed ratio: double one, and the other doubles; triple one, and the other triples. The defining equation is y = kx, where **k** is the **constant of variation**. You already know proportional relationships from your prerequisites — direct variation is exactly that, formalized as an equation. Its graph is always a straight line through the origin with slope k. The absence of a y-intercept is the defining visual feature: if the line doesn't pass through (0, 0), it's a linear function but not a direct variation.
+Two quantities can change together in many ways. Two of these ways are very common.
 
-**Inverse variation** means one quantity increases as the other decreases, with their product staying constant. The defining equation is y = k/x, equivalently xy = k. Double x and y is cut in half. Triple x and y becomes one-third. The graph is a **hyperbola** — two curved branches that approach but never touch the axes. There is no value at x = 0, which distinguishes it sharply from direct variation. The constant k tells you how "spread out" the hyperbola is.
+In direct variation, y = kx. The ratio y / x stays the same. Think of price and pounds: twice as many pounds cost twice as much. The graph is a straight line through (0, 0).
 
-To identify which type applies from a table of values, use two tests. Compute the ratio y/x for each row — if it's constant, you have direct variation and k = y/x. Compute the product xy for each row — if it's constant, you have inverse variation and k = xy. You only need one of these to be constant; the other will vary. Once you've identified the type and found k, the equation lets you find any missing value: if y varies directly with x and y = 12 when x = 4, then k = 12/4 = 3, so y = 3x, and when x = 7, y = 21.
+In inverse variation, y = k / x. The product x · y stays the same. Think of speed and time on one road: twice the speed takes half the time. The graph is a curve called a hyperbola. It has no value at x = 0.
 
-These two models appear throughout science. Direct variation: Hooke's law (force = k × stretch), unit pricing (total cost = price × quantity), distance at constant speed (d = rt). Inverse variation: speed and time for a fixed distance (speed × time = distance constant), Boyle's law for gases at fixed temperature (pressure × volume = constant). Recognizing which type of relationship a situation follows — by checking the ratio or the product — is the first step in building a mathematical model of any real-world problem.
+To tell which one you have, work out y / x and x · y in at least two rows.
+
+Here is a full example. Suppose y varies inversely with x, and y is 15 when x is 4. Find y when x is 10.
+
+First find k from the pair you know:
+k = 4 · 15 = 60
+
+The rule is y = 60 / x. Put in 10:
+y = 60 / 10 = 6
+
+Check it. The product 10 · 6 is 60, the same as 4 · 15. Also, x grew, so y had to shrink.
+
+Read the words closely. If the same numbers were direct variation, k would be 15 / 4 = 3.75. Then y at 10 would be 37.5.
+
+Watch for a trap. In y = 10 − x the value of y falls while x grows. But the products for x = 1, 2 and 3 are 9, 16 and 21. So it is not inverse variation.
+
+You meet both kinds in science. The stretch of a spring varies directly with its load, as long as it is not pulled too far. The pressure and volume of a gas kept at one temperature vary inversely.

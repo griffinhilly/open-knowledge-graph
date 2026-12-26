@@ -1,0 +1,158 @@
+{
+ "title": "Taking out a common factor",
+ "intro": "You are learning to multiply out backwards: to find the greatest factor that all terms share and put it in front.",
+ "errors": {
+  "leaves-something-inside": {
+   "means": "The terms inside still share a factor, so yours was not the greatest.",
+   "next": "Look once more at number and letter."
+  },
+  "takes-the-highest-power": {
+   "means": "The shorter term does not have that many of the letter.",
+   "next": "Write x³ as x · x · x and compare."
+  },
+  "writes-zero-for-one": {
+   "means": "A term taken out whole leaves 1, since 6 = 6 · 1.",
+   "next": "Multiply out and see whether the term comes back."
+  },
+  "takes-out-too-much": {
+   "means": "The factor has to divide each term, and yours does not.",
+   "next": "Divide each term by it."
+  },
+  "keeps-the-old-signs": {
+   "means": "A negative factor turns each sign inside.",
+   "next": "Multiply out again and compare."
+  },
+  "counts-the-factor-twice": {
+   "means": "The common factor stands once, in front of both.",
+   "next": "Multiply out and compare."
+  },
+  "reads-it-the-other-way": {
+   "means": "Factoring turns a sum into a product, not the other way.",
+   "next": "Say what you start with, a sum or a product."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim may have sounded right, but it was not tried.",
+   "next": "Put numbers in, or try one case."
+  },
+  "doubts-nothing": {
+   "means": "A line holds a mistake, though the work looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to that answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "take-the-number-out": {
+   "title": "Take the number out",
+   "about": "This checks that you can take out the greatest common number. Type a product with parentheses, such as 3(2x − 5), in either order."
+  },
+  "take-number-and-letter-out": {
+   "title": "Number and letter",
+   "about": "This checks that you can take out a number and x together. Type a product with parentheses, such as 4x(2x + 3)."
+  },
+  "is-anything-left-inside": {
+   "title": "Anything left inside?",
+   "about": "This checks higher powers, three terms, and whether the factoring is finished."
+  },
+  "slips-of-factors": {
+   "title": "Slips of factors",
+   "materials": "about 20 small paper slips, a pencil, a sheet of paper",
+   "setup": "The sum is {s}. Split each term into its smallest factors, one factor on each slip.",
+   "say": "1. Lay two rows of slips: {p}.\n2. Pair each upper slip with an equal lower one, and move the pairs left.\n3. Read the pairs. That is the greatest common factor. Check: {g}.\n4. Read what is left in each row. If nothing is left, which number belongs there?\n5. Write the product and multiply out. Check: {f}.\n6. Now factor {t} with slips. Check: {u}.\n7. Write why you may take out only as many x as the shorter row has.",
+   "watch": [
+    {
+     "see": "If a row is empty and you wrote 0:",
+     "means": "The term is 1 times what you took out.",
+     "next": "Lay a slip with a 1 there and multiply out."
+    },
+    {
+     "see": "If two equal slips are left, one in each row:",
+     "means": "The factor is not the greatest yet.",
+     "next": "Pair those two slips as well."
+    },
+    {
+     "see": "If you moved a slip that had no partner:",
+     "means": "The other term does not have this factor.",
+     "next": "Put it back and read the pairs again."
+    },
+    {
+     "see": "If you wrote 4 or 9 on one slip:",
+     "means": "It can be split further, and more pairs may show.",
+     "next": "Split it into 2 · 2 or 3 · 3."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "gcfx.i1": "What is the greatest common factor of the two terms? Tap one. Then tap the check mark.",
+  "gcfx.i1.why": "3 divides 6 and 9, and both terms have at least x · x.",
+  "gcfx.i2": "It is true. Is it finished? Tap one. Then tap the check mark.",
+  "gcfx.i2.why": "Both terms inside have x². Finished it is 4x²(3x² + 2).",
+  "gcfx.i3": "Take out the greatest common factor. What is it then? Tap one. Then tap the check mark.",
+  "gcfx.i3.why": "Here 5x² divided by 5x² is 1, so a 1 stays inside.",
+  "gcfx.i4": "Which is the greatest factor that you can take out? Tap one. Then tap the check mark.",
+  "gcfx.i4.why": "4 is the largest number that divides both. 12 has no x.",
+  "gcfx.i5": "What stands inside? Tap one. Then tap the check mark.",
+  "gcfx.i5.why": "Since −2 · 2x = −4x and −2 · 5 = −10, those terms stand inside.",
+  "gcfx.i6": "Factor it. Tap one. Then tap the check mark.",
+  "gcfx.i6.why": "All three terms are divided by 5. The last one leaves 1.",
+  "gcfx.i7": "What is the greatest common factor? Tap one. Then tap the check mark.",
+  "gcfx.i7.why": "Each term has 3, one x and one y for sure.",
+  "gcfx.i8": "What do both terms share? Tap one. Then tap the check mark.",
+  "gcfx.i8.why": "7 and 9 share only 1, and 9 has no x.",
+  "gcfx.i9": "Which sum is this? Tap one. Then tap the check mark.",
+  "gcfx.i9.why": "Multiply both terms by 4x². This is the check for factoring.",
+  "gcfx.i10": "Factor it. Tap one. Then tap the check mark.",
+  "gcfx.i10.why": "The lowest power is x³, and x³ / x³ is 1.",
+  "gcfx.i11": "What was missed? Tap one. Then tap the check mark.",
+  "gcfx.i11.why": "It is true, but 3x can come out: 3x(2x + 3).",
+  "gcfx.i12": "What is the quick way? Tap one. Then tap the check mark.",
+  "gcfx.i12.why": "Take out 18: 18 · (7 + 3). That is 180.",
+  "gcfx.i13": "Both terms share a whole pair of parentheses. What comes out? Tap one. Then tap the check mark.",
+  "gcfx.i13.why": "The pair x + 4 is common, so x and 3 are left.",
+  "gcfx.i14": "It is true. What do the terms inside still share? Tap one. Then tap the check mark.",
+  "gcfx.i14.why": "4, 6 and 2 are even. Finished it is 6x(2x² − 3x + 1).",
+  "gcfx.i15": "What is it as a product? Tap one. Then tap the check mark.",
+  "gcfx.i15.why": "9 / 9 is 1.",
+  "gcfx.i16": "What is left inside? Tap one. Then tap the check mark.",
+  "gcfx.i16.why": "−3x · x is −3x², and −3x · (−4) is 12x.",
+  "gcfx.i17": "What does her check show? Tap one. Then tap the check mark.",
+  "gcfx.i17.why": "It should be 6x² + 15x. A check needs care too.",
+  "gcfx.i18": "How long is the other side? Tap one. Then tap the check mark.",
+  "gcfx.i18.why": "Divide both terms by 2x.",
+  "gcfx.i19": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "gcfx.i19.why": "Taking out 5 first and x after it is allowed.",
+  "gcfx.i20": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "gcfx.i20.why": "Here x / x is 1, so it is 7x(2x − 1).",
+  "gcfx.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "gcfx.i21.why": "20x² has only x². It must be 4x²(2x + 5).",
+  "gcfx.i22": "Let x be 2. What do the sum and the product 5x(x + 2) give? Tap one. Then tap the check mark.",
+  "gcfx.i22.why": "5 · 4 + 20 = 40 and 10 · 4 = 40. Equal for every x.",
+  "gcfx.i23": "Which one divides both terms and is the greatest? Tap one. Then tap the check mark.",
+  "gcfx.i23.why": "12 is the largest number, and 36xy has only one x.",
+  "gcfx.i24": "Factor it. Tap one. Then tap the check mark.",
+  "gcfx.i24.why": "Three terms go in, so three terms stay inside.",
+  "gcfx.i25": "What do you expect? Tap one. Then tap the check mark.",
+  "gcfx.i25.why": "Each term is divided by the factor. None of them vanishes.",
+  "gcfx.i26": "Which of them equals 5x + 10? Tap one. Then tap the check mark.",
+  "gcfx.i26.why": "5 · x + 5 · 2. The first one is 2x + 10.",
+  "gcfx.i27": "How many are in one box? Tap one. Then tap the check mark.",
+  "gcfx.i27.why": "12x + 21 = 3(4x + 7).",
+  "gcfx.i28": "Which one is a common factor, but not the greatest? Tap one. Then tap the check mark.",
+  "gcfx.i28.why": "2 and 4 divide both. 4 is the greatest. 8 does not divide 20.",
+  "gcfx.i29": "For a whole number n, which product is it? Tap one. Then tap the check mark.",
+  "gcfx.i29.why": "It is a number times its next neighbor, and one of the two is even.",
+  "gcfx.i30": "Read it from right to left. What was done? Tap one. Then tap the check mark.",
+  "gcfx.i30.why": "From the sum to the product is factoring. The other way is multiplying out."
+ }
+}

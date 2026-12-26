@@ -1,0 +1,561 @@
+{
+ "topic": "conic-sections-ellipses",
+ "learner": "self",
+ "understand": {
+  "def": "an ellipse is all points whose distances to two fixed points, the foci, add up to the same number, 2a",
+  "eq": "(x − h)²/a² + (y − k)²/b² = 1, or with the two numbers changed over; a is the larger one",
+  "axes": "the long axis has length 2a, the short one 2b; the larger number below shows the direction",
+  "c": "the foci lie on the long axis, c from the center: c² = a² − b²",
+  "circle": "a = b gives a circle, both foci in the center"
+ },
+ "can": {
+  "work": {
+   "claim": "produce",
+   "does": "finds the length of the long axis"
+  },
+  "work2": {
+   "claim": "produce",
+   "does": "finds a missing side of a right triangle, as needed for c² = a² − b²"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "reads axes, foci and equations and tests claims"
+  },
+  "show": {
+   "claim": "explain",
+   "does": "draws an ellipse with a taped string and checks a, b and c with a ruler"
+  }
+ },
+ "errors": {
+  "adds-where-it-should-subtract-here": {
+   "looks": "uses a² + b²",
+   "suggests": "the foci lie inside, so c is below a",
+   "next": "is your c less than a?"
+  },
+  "forgets-the-center": {
+   "looks": "starts from (0, 0)",
+   "suggests": "count from the center",
+   "next": "mark the center first"
+  },
+  "leaves-the-numbers-unsquared": {
+   "looks": "writes a and b below",
+   "suggests": "the squares stand below",
+   "next": "put an end point in: do you get 1?"
+  },
+  "misses-the-real-slip": {
+   "looks": "names a step that is right",
+   "suggests": "the end was judged, not each line",
+   "next": "compare each line with the line above it"
+  },
+  "misses-the-slack": {
+   "looks": "forgets that the string needs room",
+   "suggests": "two sides of a triangle are longer than the third",
+   "next": "draw a triangle over the line"
+  },
+  "mixes-up-round-and-flat": {
+   "looks": "turns the effect around",
+   "suggests": "foci close together make it round",
+   "next": "what if both are in one point?"
+  },
+  "mixes-up-two-terms": {
+   "looks": "takes one term for its neighbor",
+   "suggests": "the two terms often stand side by side",
+   "next": "say in your own words what each term means"
+  },
+  "mixes-up-whole-and-half": {
+   "looks": "takes the whole length for the half, or the reverse",
+   "suggests": "2a and 2c are whole lengths",
+   "next": "draw it with the center"
+  },
+  "picks-an-equation-that-fits": {
+   "looks": "it agrees with the claim",
+   "suggests": "it must break the claim",
+   "next": "where is the larger number?"
+  },
+  "puts-the-foci-at-the-ends": {
+   "looks": "gives the ends of the axis",
+   "suggests": "the foci lie between center and end",
+   "next": "work out c"
+  },
+  "says-none-too-soon": {
+   "looks": "says there is no answer although there is one",
+   "suggests": "something unusual was taken for impossible",
+   "next": "put a few numbers in and look"
+  },
+  "subtracts-without-squares": {
+   "looks": "takes a − b",
+   "suggests": "the squares are subtracted",
+   "next": "square both first"
+  },
+  "takes-the-box-for-the-curve": {
+   "looks": "judges by across and up apart from each other",
+   "suggests": "both parts are added and compared with 1",
+   "next": "work out the sum"
+  },
+  "takes-the-ends-of-the-short-axis": {
+   "looks": "gives the nearer ends",
+   "suggests": "the long axis belongs to the larger number",
+   "next": "compare the two roots"
+  },
+  "turns-the-axis-around": {
+   "looks": "takes the wrong direction",
+   "suggests": "the larger number below shows where the ellipse is long",
+   "next": "which variable stands above the larger number?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "longest-way-across",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "conic",
+   "items": 8,
+   "params": {
+    "forms": [
+     "ellipse"
+    ]
+   },
+   "about_facts": "typed answer: a number"
+  },
+  {
+   "id": "triangle-for-the-foci",
+   "can": "work2",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "rightTri",
+   "items": 8,
+   "params": {
+    "forms": [
+     "leg"
+    ]
+   },
+   "about_facts": "typed answer: a number; in an ellipse the longest side is a, the short ones are b and c"
+  },
+  {
+   "id": "stretch-and-foci",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "ell",
+    "items": [
+     {
+      "id": "i1",
+      "show": "x²/25 + y²/9 = 1",
+      "a": "(5, 0) and (−5, 0)",
+      "no": {
+       "(0, 5) and (0, −5)": "turns-the-axis-around",
+       "(25, 0) and (−25, 0)": "forgets-the-root"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "x²/4 + y²/49 = 1",
+      "a": "(0, 7) and (0, −7)",
+      "no": {
+       "(7, 0) and (−7, 0)": "turns-the-axis-around",
+       "(2, 0) and (−2, 0)": "takes-the-ends-of-the-short-axis"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "x²/25 + y²/9 = 1",
+      "a": "4",
+      "no": {
+       "√34": "adds-where-it-should-subtract-here",
+       "16": "forgets-the-root"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "x²/100 + y²/36 = 1",
+      "a": "8",
+      "no": {
+       "4": "subtracts-without-squares",
+       "64": "forgets-the-root"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "x²/169 + y²/144 = 1",
+      "a": "5",
+      "no": {
+       "1": "subtracts-without-squares",
+       "25": "forgets-the-root"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "x²/9 + y²/25 = 1",
+      "a": "(0, 4) and (0, −4)",
+      "no": {
+       "(4, 0) and (−4, 0)": "turns-the-axis-around",
+       "(0, 5) and (0, −5)": "puts-the-foci-at-the-ends"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "x²/16 + y²/16 = 1",
+      "a": "a circle with radius 4",
+      "no": {
+       "a circle with radius 16": "forgets-the-root",
+       "no curve at all": "says-none-too-soon"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "ends of the axes at (6, 0), (−6, 0), (0, 2), (0, −2)",
+      "a": "x²/36 + y²/4 = 1",
+      "no": {
+       "x²/6 + y²/2 = 1": "leaves-the-numbers-unsquared",
+       "x²/4 + y²/36 = 1": "turns-the-axis-around"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "x²/36 + y²/4 = 1 and the point (6, 2)",
+      "a": "outside the ellipse",
+      "no": {
+       "on the ellipse": "takes-the-box-for-the-curve",
+       "inside the ellipse": "takes-the-box-for-the-curve"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "x²/36 + y²/4 = 1 and the point (3, 1)",
+      "a": "inside the ellipse",
+      "no": {
+       "on the ellipse": "takes-the-box-for-the-curve",
+       "outside the ellipse": "takes-the-box-for-the-curve"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "x²/25 + y²/16 = 1 and the point (3, 3.2)",
+      "a": "on the ellipse",
+      "no": {
+       "inside the ellipse": "takes-the-box-for-the-curve",
+       "outside the ellipse": "takes-the-box-for-the-curve"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "(x − 2)²/9 + (y + 1)²/4 = 1",
+      "a": "(2, −1)",
+      "no": {
+       "(−2, 1)": "takes-the-wrong-sign",
+       "(3, 2)": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "(x − 2)²/9 + (y + 1)²/4 = 1",
+      "a": "(5, −1)",
+      "no": {
+       "(3, 0)": "forgets-the-center",
+       "(11, −1)": "forgets-the-root"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "9x² + 4y² = 36",
+      "a": "divide all by 36",
+      "no": {
+       "divide all by 9": "mixes-up-two-terms",
+       "take the root on both sides": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "9x² + 4y² = 36",
+      "a": "6",
+      "no": {
+       "9": "mixes-up-two-terms",
+       "3": "mixes-up-whole-and-half"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Foci 6 apart, distances add up to 10",
+      "a": "a = 5, c = 3",
+      "no": {
+       "a = 10, c = 6": "mixes-up-whole-and-half",
+       "a = 5, c = 6": "mixes-up-whole-and-half"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Foci 6 apart, distances add up to 10",
+      "a": "8",
+      "no": {
+       "4": "mixes-up-whole-and-half",
+       "6": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A string is fixed at two points 8 cm apart. A pencil holds it tight.",
+      "a": "longer than 8 cm",
+      "no": {
+       "exactly 8 cm": "misses-the-slack",
+       "shorter than 8 cm": "misses-the-slack"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You move the two foci closer together and keep the string.",
+      "a": "It gets rounder.",
+      "no": {
+       "It gets flatter.": "mixes-up-round-and-flat",
+       "It stays the same.": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "An ellipse with a = 10, c = 1 and one with a = 10, c = 9",
+      "a": "the one with c = 1",
+      "no": {
+       "the one with c = 9": "mixes-up-round-and-flat",
+       "both alike": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The path of the Earth around the sun is an ellipse. The sun is at a focus. c is about 1/60 of a.",
+      "a": "almost a circle",
+      "no": {
+       "a long, thin oval": "mixes-up-round-and-flat",
+       "a circle with the sun outside": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A point of an ellipse with foci F and G is 7 from F. The long axis is 20.",
+      "a": "13",
+      "no": {
+       "7": "mixes-up-two-terms",
+       "10": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Finn: “a always stands under x².”",
+      "a": "x²/4 + y²/9 = 1",
+      "no": {
+       "x²/9 + y²/4 = 1": "picks-an-equation-that-fits",
+       "x²/9 + y²/1 = 1": "picks-an-equation-that-fits"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Rosa: “The foci are the ends of the long axis.”",
+      "a": "c is always less than a.",
+      "no": {
+       "c is always more than a.": "adds-where-it-should-subtract-here",
+       "c is always the same as b.": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: x²/64 + y²/100 = 1\nLine 2: a = 8, b = 10\nLine 3: long axis 16",
+      "a": "Line 2: a must be the larger one.",
+      "no": {
+       "Line 3: it must be 8.": "blames-a-later-line",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: a = 13, b = 5\nLine 2: c² = 169 + 25\nLine 3: c = √194",
+      "a": "Line 2: subtract, do not add.",
+      "no": {
+       "Line 3: the root is 97.": "blames-a-later-line",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "a = 5, b = 3, foci at distance 4\nthe end of the short axis",
+      "a": "5",
+      "no": {
+       "3": "mixes-up-two-terms",
+       "4": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A circle with radius 5 is squeezed. All heights shrink to 3/5.",
+      "a": "x²/25 + y²/9 = 1",
+      "no": {
+       "x²/25 + y²/15 = 1": "leaves-the-numbers-unsquared",
+       "x²/9 + y²/25 = 1": "turns-the-axis-around"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "x²/25 + y²/9 = 0",
+      "a": "only (0, 0)",
+      "no": {
+       "a small ellipse": "mixes-up-two-terms",
+       "the whole ellipse with a = 5": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You halve every number: a = 6, b = 4 becomes a = 3, b = 2.",
+      "a": "It stays the same, only smaller.",
+      "no": {
+       "It gets rounder.": "mixes-up-round-and-flat",
+       "It gets flatter.": "mixes-up-round-and-flat"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "string-and-tape-oval",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "20 cm",
+      "f": "16 cm",
+      "a": "10 cm",
+      "c": "8 cm",
+      "b": "6 cm",
+      "l": "20 cm long and 12 cm wide"
+     },
+     {
+      "s": "20 cm",
+      "f": "12 cm",
+      "a": "10 cm",
+      "c": "6 cm",
+      "b": "8 cm",
+      "l": "20 cm long and 16 cm wide"
+     },
+     {
+      "s": "15 cm",
+      "f": "12 cm",
+      "a": "7.5 cm",
+      "c": "6 cm",
+      "b": "4.5 cm",
+      "l": "15 cm long and 9 cm wide"
+     },
+     {
+      "s": "15 cm",
+      "f": "9 cm",
+      "a": "7.5 cm",
+      "c": "4.5 cm",
+      "b": "6 cm",
+      "l": "15 cm long and 12 cm wide"
+     }
+    ]
+   },
+   "materials": "a large sheet of paper, thin string about 30 cm long, tape, a pencil, a ruler",
+   "setup": "mark two points {f} apart in the middle of the sheet; tape the string to them so that exactly {s} of string lies free between the two pieces of tape",
+   "ask": "how long should the whole oval be, and how wide? guess first | pull the string tight with the pencil and draw one half, then the other | measure both axes: about {l} | write a, b and c: {a}, {b}, {c}; check a² = b² + c² | hold the pencil at the end of the short axis and look at the string: which three lengths make the right triangle? | say why c² is a² minus b² and not plus | what happens if you tape the ends closer together?",
+   "watch": [
+    {
+     "see": "your oval is a little too small or has a corner at the tape",
+     "means": "the string slips or bends under the tape",
+     "next": "press the tape down and measure the free string again"
+    },
+    {
+     "see": "you took the whole string for a",
+     "means": "the string is the sum of two ways, 2a",
+     "next": "halve it"
+    },
+    {
+     "see": "a² is not quite b² + c²",
+     "means": "a ruler shows millimeters, not less",
+     "next": "each length may be off by two or three millimeters; squares are off by more"
+    }
+   ],
+   "safety": "string: never around a neck, and not left where small children play"
+  }
+ ],
+ "left_out": {
+  "eccentricity as a number": "a word on the page; the games compare c with a",
+  "long forms with completing the square": "the page conic-sections-circles trains it"
+ },
+ "sources": [
+  "https://openstax.org/books/algebra-and-trigonometry-2e/pages/12-1-the-ellipse"
+ ],
+ "lines": {
+  "ell.i1": "Which points are the ends of the long axis? Tap one. Then tap the check mark.",
+  "ell.i1.why": "25 is the larger number and stands under x².",
+  "ell.i2": "Which points are the ends of the long axis? Tap one. Then tap the check mark.",
+  "ell.i2.why": "The larger number stands under y², so the long axis goes up and down.",
+  "ell.i3": "How far are the foci from the center? Tap one. Then tap the check mark.",
+  "ell.i3.why": "c² = 25 − 9 = 16.",
+  "ell.i4": "How far are the foci from the center? Tap one. Then tap the check mark.",
+  "ell.i4.why": "c² = 100 − 36 = 64.",
+  "ell.i5": "How far are the foci from the center? Tap one. Then tap the check mark.",
+  "ell.i5.why": "c² = 169 − 144 = 25.",
+  "ell.i6": "Where are the foci? Tap one. Then tap the check mark.",
+  "ell.i6.why": "They lie on the long axis, here up and down.",
+  "ell.i7": "What is it? Tap one. Then tap the check mark.",
+  "ell.i7.why": "Multiply by 16: x² + y² = 16.",
+  "ell.i8": "Which equation is it? Tap one. Then tap the check mark.",
+  "ell.i8.why": "The halves are 6 and 2. Their squares stand below.",
+  "ell.i9": "Where is it? Tap one. Then tap the check mark.",
+  "ell.i9.why": "36/36 + 4/4 = 2, more than 1. It is a corner of the box around the ellipse.",
+  "ell.i10": "Where is it? Tap one. Then tap the check mark.",
+  "ell.i10.why": "9/36 + 1/4 = 1/2, less than 1.",
+  "ell.i11": "Where is it? Tap one. Then tap the check mark.",
+  "ell.i11.why": "9/25 + 10.24/16 = 0.36 + 0.64.",
+  "ell.i12": "What is the center? Tap one. Then tap the check mark.",
+  "ell.i12.why": "Both squares are 0 there.",
+  "ell.i13": "Which point is the right end? Tap one. Then tap the check mark.",
+  "ell.i13.why": "From the center (2, −1) go 3 to the right.",
+  "ell.i14": "How do you get 1 on the right? Tap one. Then tap the check mark.",
+  "ell.i14.why": "x²/4 + y²/9 = 1.",
+  "ell.i15": "How long is the long axis? Tap one. Then tap the check mark.",
+  "ell.i15.why": "x²/4 + y²/9 = 1, so a = 3 and the axis is 2 · 3.",
+  "ell.i16": "What are a and c? Tap one. Then tap the check mark.",
+  "ell.i16.why": "2a is the sum of the distances, 2c the way between the foci.",
+  "ell.i17": "How long is the short axis? Tap one. Then tap the check mark.",
+  "ell.i17.why": "a = 5 and c = 3 give b² = 25 − 9 = 16, b = 4, and 2b = 8.",
+  "ell.i18": "How long must the string be? Tap one. Then tap the check mark.",
+  "ell.i18.why": "With exactly 8 cm the pencil could only go along the straight line between them.",
+  "ell.i19": "What happens to the ellipse? Tap one. Then tap the check mark.",
+  "ell.i19.why": "With both foci in one point it is a circle.",
+  "ell.i20": "Which one is nearly a circle? Tap one. Then tap the check mark.",
+  "ell.i20.why": "b² is 99 in the first and only 19 in the second.",
+  "ell.i21": "What does the path look like? Tap one. Then tap the check mark.",
+  "ell.i21.why": "The foci lie very close to the center, compared with the size.",
+  "ell.i22": "How far is it from G? Tap one. Then tap the check mark.",
+  "ell.i22.why": "Both distances add up to 20.",
+  "ell.i23": "Which equation shows that Finn is wrong? Tap one. Then tap the check mark.",
+  "ell.i23.why": "Here the larger number stands under y², so a = 3 belongs to y.",
+  "ell.i24": "Why is this wrong? Tap one. Then tap the check mark.",
+  "ell.i24.why": "c² = a² − b², so something is taken away from a².",
+  "ell.i25": "What went wrong? Tap one. Then tap the check mark.",
+  "ell.i25.why": "a = 10, the long axis is 20 and goes up and down.",
+  "ell.i26": "What went wrong? Tap one. Then tap the check mark.",
+  "ell.i26.why": "c² = 169 − 25 = 144, so c = 12. A focus lies inside, so c is below a.",
+  "ell.i27": "How far is it from each focus? Tap one. Then tap the check mark.",
+  "ell.i27.why": "Both ways are equal and add up to 10. The triangle 3, 4, 5 shows it too.",
+  "ell.i28": "Which equation has the new curve? Tap one. Then tap the check mark.",
+  "ell.i28.why": "Across it stays 5, up it is 3.",
+  "ell.i29": "Which points fit? Tap one. Then tap the check mark.",
+  "ell.i29.why": "Two squares add up to 0 only if both are 0.",
+  "ell.i30": "What happens to the shape? Tap one. Then tap the check mark.",
+  "ell.i30.why": "a : b is 3 : 2 both times."
+ }
+}

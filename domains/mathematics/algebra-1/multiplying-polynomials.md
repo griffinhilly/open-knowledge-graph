@@ -26,61 +26,87 @@ status: validated
 # Multiplying Polynomials
 
 ## Core Idea
-Multiplying polynomials extends the distributive property: every term in the first polynomial must be multiplied by every term in the second polynomial, and then like terms are combined. For a monomial times a polynomial, distribute the monomial: 3x(2x² − 4x + 1) = 6x³ − 12x² + 3x. For a binomial times a trinomial, each of the two terms distributes across all three terms, giving six products to combine. The exponent rules apply at each step (x^a × x^b = x^(a+b)). This is the foundation for FOIL, factoring, and polynomial division.
+To multiply polynomials, multiply every term of the first by every term of the second. Then combine like terms. In 3x(2x² − 4x + 1) = 6x³ − 12x² + 3x, the numbers are multiplied, and exponents of the same letter are added. Two terms times three terms give six products.
 
 ## How It's Best Learned
-Start with monomial × polynomial (single distribution). Move to binomial × binomial (four products) before FOIL is introduced as a shortcut. Then practice binomial × trinomial and beyond using the "each by each" approach or a grid/area model. Emphasize combining like terms after multiplying. Use the area model for visual learners.
+1. Start with one term: 3x(2x² − 4x + 1). The 3x visits all three.
+2. Draw a grid for (x + 3)(x² − 2x + 1), with 2 rows and 3 columns.
+3. Fill the six boxes: x³, −2x², x, 3x², −6x and 3.
+4. Combine like terms: x³ + x² − 5x + 3.
+5. Test with x = 2: 5 · 1 = 5, and 8 + 4 − 10 + 3 = 5.
+6. Count before you begin. 2 terms times 3 terms is six products.
+
+If you get stuck, multiply one row only and write it down. Then do the next row.
 
 ## Common Misconceptions
-- Not distributing every term (e.g., in (x + 3)(x² − 2x + 1), forgetting to multiply 3 by all three terms).
-- Adding exponents of unlike bases or within a single term incorrectly.
-- Forgetting to combine like terms after distribution.
+- “(x + 3)(x² − 2x + 1) = x³ − 2x² + x + 3.” The 3 has to meet all three terms too.
+- “x² · x³ = x⁶.” Exponents are added, which gives x⁵.
+- “x² + 3x² = 4x⁴.” When you combine, the power stays: 4x².
+- “FOIL works for all.” FOIL means first, outer, inner, last. It names four products, but 2 terms times 3 terms make six.
 
 ## Questions
 
 ```yaml
-- question: "Expand (x + 3)(x² − 2x + 1). Which result is correct?"
+- question: "What is (x + 3)(x² − 2x + 1)?"
   type: multiple-choice
   options:
-    - "x³ − 2x² + x + 3 (distributing only the x-term and then adding 3)"
+    - "x³ − 2x² + x + 3"
+    - "x³ + 5x² + 7x + 3"
     - "x³ + x² − 5x + 3"
-    - "x³ + x² + x + 3"
-    - "x³ − 2x² + 3x² + 1"
-  answer: 1
-  explanation: "Distributing fully: x·x² = x³, x·(−2x) = −2x², x·1 = x; then 3·x² = 3x², 3·(−2x) = −6x, 3·1 = 3. Combining like terms: x³ + (−2+3)x² + (1−6)x + 3 = x³ + x² − 5x + 3. Option A is the classic error — the 3 is only added once rather than distributed across all three terms of the trinomial."
+    - "x³ + x² + 5x + 3"
+  answer: 2
+  explanation: "The x gives x³ − 2x² + x, and the 3 gives 3x² − 6x + 3. Together that is x³ + x² − 5x + 3. You get x³ − 2x² + x + 3 if the 3 meets the 1 only."
 
-- question: "When you multiply a binomial by a trinomial using the 'each by each' approach, how many individual products are generated before combining like terms?"
+- question: "You multiply two terms by three terms. How many products do you write before you combine?"
   type: multiple-choice
   options:
-    - "3 — one for each term in the trinomial"
-    - "4 — like the FOIL method"
-    - "5 — the sum of the number of terms in both polynomials"
-    - "6 — the product of the number of terms in each polynomial"
-  answer: 3
-  explanation: "Each of the 2 terms in the binomial multiplies each of the 3 terms in the trinomial: 2 × 3 = 6 products total. This generalizes: an m-term polynomial times an n-term polynomial always produces m × n products before combining. FOIL's four products are simply the 2 × 2 case."
+    - "3, one for each term on the right"
+    - "6, since each of two meets three"
+    - "4, as the word FOIL says it"
+    - "5, since there are five terms in all"
+  answer: 1
+  explanation: "Count 2 · 3 = 6. In a grid that is 2 rows with 3 boxes."
 
-- question: "When computing 3x · 2x², the exponents 1 and 2 are added to give x³."
+- question: "3x · 2x² is 6x³."
   type: true-false
   answer: true
-  explanation: "The product rule for exponents states x^a · x^b = x^(a+b). Here, x¹ · x² = x^(1+2) = x³, and the coefficients 3 and 2 multiply separately to give 6, yielding 6x³. This exponent rule applies at every individual multiplication step in polynomial multiplication."
+  explanation: "Multiply 3 · 2 = 6 and x · x² = x³. The exponents 1 and 2 are added."
 
-- question: "FOIL is a reliable method for multiplying any two polynomials."
+- question: "FOIL names all the products for any two polynomials."
   type: true-false
   answer: false
-  explanation: "FOIL (First, Outer, Inner, Last) only works for binomial × binomial — the 2 × 2 case. It breaks down the moment either polynomial has more than two terms. For a binomial times a trinomial (2 × 3), you need 6 products, but FOIL only produces 4. The general 'each by each' approach or grid model works for any polynomial sizes."
+  explanation: "It names four, enough for two terms times two terms. For (x + 1)(x² + x + 4) there are six."
 
-- question: "Why does the grid (area) model prevent the most common error in polynomial multiplication?"
+- question: "Why does a grid keep you from forgetting a product?"
   type: short-answer
-  answer: "The grid assigns exactly one cell to each pair of terms — one row per term in the first polynomial, one column per term in the second. Every cell must be filled, making it structurally impossible to skip a term. You cannot accidentally 'forget' to multiply 3 by −2x because that cell exists in the grid and must be computed."
-  explanation: "The most common error is partial distribution — distributing one term to all others, but missing some combinations for another term. The grid makes every combination explicit and visible, turning a procedural task (distribute everything) into a spatial one (fill every cell). This is also why the grid reveals the structural parallel to multi-digit integer multiplication."
+  answer: "Each row is a term of one factor, and each column is a term of the other. Each pair has its own box, so a missing product is an empty box."
+  explanation: "The number of boxes is rows times columns, so you can count before you begin."
 ```
 
 ## Explainer
 
-You already know the distributive property: a(b + c) = ab + ac. Multiplying polynomials is nothing more than applying the distributive property repeatedly — once for every term in the first polynomial. The key rule is: **every term in the first polynomial must be multiplied by every term in the second polynomial**. No term gets skipped, no pair gets counted twice. If the first polynomial has m terms and the second has n terms, you will produce exactly m × n individual products before combining like terms.
+You know the rule a(b + c) = ab + ac. Multiplying polynomials uses the same idea again and again. Each term of one factor meets each term of the other.
 
-Start with the simplest case: a monomial times a polynomial. When you compute 3x(2x² − 4x + 1), distribute the 3x to each term: 3x · 2x² = 6x³, 3x · (−4x) = −12x², and 3x · 1 = 3x. The exponent rule you already know — x^a · x^b = x^(a+b) — handles the variable part automatically at each step. The result is 6x³ − 12x² + 3x. Because a monomial times a trinomial gives three products (1 × 3 = 3), and none are like terms here, no combining is needed. The exponents 3, 2, and 1 are all distinct.
+Here is a full example: (x + 2)(x² − 5x + 3).
 
-Now extend to binomial times trinomial: (x + 3)(x² − 2x + 1). Each of the two terms in (x + 3) distributes across all three terms of the trinomial, giving 2 × 3 = 6 products. The x-terms produce x · x² = x³, x · (−2x) = −2x², x · 1 = x. The 3-terms produce 3 · x² = 3x², 3 · (−2x) = −6x, 3 · 1 = 3. Now collect **like terms** — terms with identical variable-and-exponent combinations: x³ + (−2x² + 3x²) + (x − 6x) + 3 = x³ + x² − 5x + 3. The combining step is where errors pile up, so be systematic: sort by degree before adding.
+First let the x meet all three terms:
+x³ − 5x² + 3x
 
-A useful organizational tool is the **grid (area) model**: draw a rectangle with the terms of one polynomial labeling the rows and the other labeling the columns. Each cell holds one product — no term can be missed. This model also makes visible why polynomial multiplication parallels multi-digit multiplication. (x + 3)(x + 7) has the same structure as 13 × 17: the place-value columns are just carried symbolically rather than numerically. Mastering the general grid approach makes FOIL unnecessary — FOIL is simply the shorthand name for the 2 × 2 grid case, and it breaks down the moment either polynomial has more than two terms.
+Then let the 2 meet all three:
+2x² − 10x + 6
+
+Now combine like terms. The x² terms give −5x² + 2x² = −3x². The x terms give 3x − 10x = −7x. The result is x³ − 3x² − 7x + 6.
+
+Each term takes its sign with it. Here the 2 meets −5x and gives −10x, so write the sign into the box with the number.
+
+Check with x = 1. The factors give 3 · (−1) = −3, and the result gives 1 − 3 − 7 + 6 = −3. With x = 2 both give −12.
+
+Count before you begin. Two terms times three terms is 2 · 3 = 6 products.
+
+Some things you can see at once. The highest term comes from x · x², and the last number from 2 · 3.
+
+A grid keeps you in order. Give each term of one factor a row and each term of the other a column. Each pair gets one box.
+
+This links to numbers. For (x + 3)(x² + 2x + 1) with x = 10 you get 13 · 121 = 1,573. Long multiplication does the same with ones, tens and hundreds.
+
+FOIL, which you meet next, is this grid with 2 rows and 2 columns.

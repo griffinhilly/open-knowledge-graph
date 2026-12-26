@@ -1,0 +1,566 @@
+{
+ "topic": "synthetic-division",
+ "learner": "self",
+ "understand": {
+  "use": "the short way to divide by x − c, with numbers only",
+  "step": "bring the first number down; multiply by c; add; repeat",
+  "c": "x − 2 has c = 2, x + 3 has c = −3",
+  "zero": "every missing power needs a 0 in the row",
+  "read": "the last number is the remainder, the others belong to the quotient, one degree lower",
+  "only": "only for divisors x − c; with 2x − 1 or x² + 1 this plain form does not work"
+ },
+ "can": {
+  "work": {
+   "claim": "produce",
+   "does": "works out ax + b for a number, the single step of the scheme"
+  },
+  "work2": {
+   "claim": "produce",
+   "does": "divides a quadratic by one of its factors"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "sets up the row, continues it, reads quotient and remainder and finds slips"
+  },
+  "show": {
+   "claim": "explain",
+   "does": "writes long division and the short scheme side by side and finds each number of one in the other"
+  }
+ },
+ "errors": {
+  "distrusts-the-scheme": {
+   "looks": "thinks it gives less",
+   "suggests": "it is the same work without letters",
+   "next": "do one both ways"
+  },
+  "does-not-order-the-powers": {
+   "looks": "writes the numbers as they stand",
+   "suggests": "the greatest power comes first",
+   "next": "order the terms"
+  },
+  "doubts-a-true-statement": {
+   "looks": "says no to a statement that holds",
+   "suggests": "one odd-looking case was taken for a failure",
+   "next": "test the statement with small numbers"
+  },
+  "forgets-to-multiply": {
+   "looks": "adds the box itself",
+   "suggests": "multiply the last bottom number by the box, then add",
+   "next": "say: times, plus"
+  },
+  "ignores-the-number-before-x": {
+   "looks": "puts the plain number in the box",
+   "suggests": "2x − 6 is 0 at 3",
+   "next": "take the 2 out first"
+  },
+  "keeps-the-old-degree": {
+   "looks": "the quotient begins one power too high or the count is off",
+   "suggests": "dividing by x lowers the degree by one",
+   "next": "what is x³ ÷ x?"
+  },
+  "leaves-out-a-zero": {
+   "looks": "the row is too short or too long",
+   "suggests": "each missing power needs a 0",
+   "next": "count: degree plus one"
+  },
+  "misreads-the-last-zero": {
+   "looks": "takes the 0 for something else",
+   "suggests": "remainder 0 means it divides evenly",
+   "next": "which number is the remainder?"
+  },
+  "misses-the-real-slip": {
+   "looks": "names a step that is right",
+   "suggests": "the end was judged, not each line",
+   "next": "compare each line with the line above it"
+  },
+  "mixes-up-two-terms": {
+   "looks": "takes one term for its neighbor",
+   "suggests": "the two terms often stand side by side",
+   "next": "say in your own words what each term means"
+  },
+  "puts-the-remainder-into-the-quotient": {
+   "looks": "uses the last number for the quotient",
+   "suggests": "the last number is what is left over",
+   "next": "draw a line before it"
+  },
+  "puts-the-wrong-sign-in-the-box": {
+   "looks": "copies the number from the divisor",
+   "suggests": "the box holds the zero of the divisor",
+   "next": "for which x is it 0?"
+  },
+  "slips-at-a-zero": {
+   "looks": "multiplies or places a 0 wrongly",
+   "suggests": "0 times the box is 0",
+   "next": "write the 0 down"
+  },
+  "subtracts-as-in-long-division": {
+   "looks": "takes away in place of adding",
+   "suggests": "the sign is already turned in the box",
+   "next": "add"
+  },
+  "uses-it-for-a-square-divisor": {
+   "looks": "one number cannot stand for this divisor",
+   "suggests": "the box belongs to x − c",
+   "next": "factor the divisor"
+  }
+ },
+ "tasks": [
+  {
+   "id": "multiply-then-add",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "evaluate",
+   "items": 8,
+   "params": {
+    "forms": [
+     "linear"
+    ]
+   },
+   "about_facts": "typed answer: a number"
+  },
+  {
+   "id": "divide-without-rest",
+   "can": "work2",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "simplify",
+   "items": 8,
+   "params": {
+    "forms": [
+     "divide"
+    ]
+   },
+   "about_facts": "typed answer: such as x−4"
+  },
+  {
+   "id": "numbers-in-a-row",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "syn",
+    "items": [
+     {
+      "id": "i1",
+      "show": "divide by x + 6",
+      "a": "−6",
+      "no": {
+       "1": "mixes-up-two-terms",
+       "6": "puts-the-wrong-sign-in-the-box"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "divide by x − 9",
+      "a": "9",
+      "no": {
+       "0": "mixes-up-two-terms",
+       "−9": "puts-the-wrong-sign-in-the-box"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "divide by x",
+      "a": "0",
+      "no": {
+       "1": "mixes-up-two-terms",
+       "none, it cannot be done": "doubts-a-true-statement"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "2x⁴ − 3x + 1",
+      "a": "2, 0, 0, −3, 1",
+      "no": {
+       "2, −3, 1": "leaves-out-a-zero",
+       "2, 0, 0, 0, −3, 1": "leaves-out-a-zero"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "x⁵ − 32",
+      "a": "6",
+      "no": {
+       "2": "leaves-out-a-zero",
+       "5": "leaves-out-a-zero"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "4 − x² + 2x³",
+      "a": "2, −1, 0, 4",
+      "no": {
+       "4, −1, 2, 0": "does-not-order-the-powers",
+       "2, −1, 4": "leaves-out-a-zero"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "c = 2, row 3, 1, −4\nfirst number down: 3",
+      "a": "7",
+      "no": {
+       "5": "forgets-to-multiply",
+       "−5": "subtracts-as-in-long-division"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "c = −3, row 1, 5, 2\nfirst number down: 1",
+      "a": "2",
+      "no": {
+       "5": "mixes-up-two-terms",
+       "8": "puts-the-wrong-sign-in-the-box"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "c = 4, row 1, −4, 7\nbottom so far: 1, 0",
+      "a": "7",
+      "no": {
+       "0": "slips-at-a-zero",
+       "11": "slips-at-a-zero"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "bottom row 2, 1, 3, 1 after dividing degree 3",
+      "a": "2x² + x + 3",
+      "no": {
+       "2x³ + x² + 3x + 1": "keeps-the-old-degree",
+       "2x² + x + 4": "puts-the-remainder-into-the-quotient"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "bottom row 1, −2, 4, 0 after dividing by x + 2",
+      "a": "x + 2 is a factor.",
+      "no": {
+       "x + 2 is no factor.": "misreads-the-last-zero",
+       "The quotient is 0.": "misreads-the-last-zero"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "bottom row 1, 0, 0, 5 after dividing degree 3",
+      "a": "x²",
+      "no": {
+       "x² + 5": "puts-the-remainder-into-the-quotient",
+       "x³": "keeps-the-old-degree"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "(x³ − 6x + 4) ÷ (x − 2)",
+      "a": "1, 2, −2, 0",
+      "no": {
+       "1, −4, −4": "leaves-out-a-zero",
+       "1, −2, −2, 8": "puts-the-wrong-sign-in-the-box"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "(x² + 3x − 10) ÷ (x + 5)",
+      "a": "1, −2, 0",
+      "no": {
+       "1, 8, 30": "puts-the-wrong-sign-in-the-box",
+       "1, −2, −20": "subtracts-as-in-long-division"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "(x⁴ − 1) ÷ (x − 1)",
+      "a": "x³ + x² + x + 1",
+      "no": {
+       "x³ − 1": "leaves-out-a-zero",
+       "x³ − x² + x − 1": "puts-the-wrong-sign-in-the-box"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "divisor x² − 3x + 2",
+      "a": "Not in one go: it has two zeros.",
+      "no": {
+       "Yes, with 2 in the box as always.": "uses-it-for-a-square-divisor",
+       "Yes, with −3 in the box.": "uses-it-for-a-square-divisor"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "divisor 2x − 6",
+      "a": "Divide by x − 3, then halve the quotient.",
+      "no": {
+       "Put 6 in the box and go on as always.": "ignores-the-number-before-x",
+       "Put −6 in the box and go on as always.": "ignores-the-number-before-x"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In long division you subtract. Here you add.",
+      "a": "The sign is already turned in the box.",
+      "no": {
+       "The remainder is not important.": "mixes-up-two-terms",
+       "Adding is always allowed.": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "row for 5x³ + 2x² − x + 8",
+      "a": "the first number of the row",
+      "no": {
+       "the number in the box": "mixes-up-two-terms",
+       "always 1": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "3 rounds of the box after the first number",
+      "a": "3",
+      "no": {
+       "2": "keeps-the-old-degree",
+       "4": "keeps-the-old-degree"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "long division by x − c, and synthetic division by x − c",
+      "a": "Both give the same quotient and remainder.",
+      "no": {
+       "Synthetic division gives only the remainder.": "distrusts-the-scheme",
+       "Synthetic division gives a rounded result.": "distrusts-the-scheme"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "((2x − 3)x + 4)x − 5",
+      "a": "2x³ − 3x² + 4x − 5",
+      "no": {
+       "2x² − 3x + 4": "keeps-the-old-degree",
+       "2x³ + 4x − 8": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Kim divides x³ + x² + 5 by x − 1 with the row 1, 1, 5.",
+      "a": "x² + x + 5",
+      "no": {
+       "x³ + x² + 5": "leaves-out-a-zero",
+       "x³ + x + 5": "leaves-out-a-zero"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Sam gets the bottom row 1, 4, 9 from the row 1, 2, 1 with the box 2.",
+      "a": "(x − 2)(x + 4) + 9",
+      "no": {
+       "(x + 2)(x + 4) + 9": "puts-the-wrong-sign-in-the-box",
+       "(x − 2)(x + 4) · 9": "puts-the-remainder-into-the-quotient"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: (x² − 7x + 3) ÷ (x + 2)\nLine 2: box 2, row 1, −7, 3\nLine 3: bottom 1, −5, −7",
+      "a": "Line 2: the box needs −2.",
+      "no": {
+       "Line 3: −5 must be −9.": "blames-a-later-line",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: (x³ − 2x + 1) ÷ (x − 3)\nLine 2: box 3, row 1, −2, 1\nLine 3: bottom 1, 1, 4",
+      "a": "Line 2: a 0 for x² is missing.",
+      "no": {
+       "Line 3: the last is 3.": "blames-a-later-line",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: box 3, row 2, −1, 4\nLine 2: 2 down, 2 · 3 = 6\nLine 3: −1 − 6 = −7",
+      "a": "Line 3: add, do not subtract.",
+      "no": {
+       "Line 2: it must be 2 + 3.": "misses-the-real-slip",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: bottom row 3, −1, 2\nLine 2: the first row had degree 2\nLine 3: quotient 3x² − x + 2",
+      "a": "Line 3: it is 3x − 1, remainder 2.",
+      "no": {
+       "Line 2: the degree was 3.": "misses-the-real-slip",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "box 10, row 4, 0, 7",
+      "a": "407",
+      "no": {
+       "47": "slips-at-a-zero",
+       "117": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You test c = 1",
+      "a": "the sum of all numbers in the row",
+      "no": {
+       "the product of all numbers": "mixes-up-two-terms",
+       "always 0": "mixes-up-two-terms"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-ways-side-by-side",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "2x³ − 3x² + x − 5",
+      "d": "x − 2",
+      "c": "2",
+      "r": "2, −3, 1, −5",
+      "b": "2, 1, 3, 1",
+      "q": "2x² + x + 3, remainder 1",
+      "n": "4, 2 and 6"
+     },
+     {
+      "f": "x³ + 4x² − 7",
+      "d": "x + 3",
+      "c": "−3",
+      "r": "1, 4, 0, −7",
+      "b": "1, 1, −3, 2",
+      "q": "x² + x − 3, remainder 2",
+      "n": "−3, −3 and 9"
+     },
+     {
+      "f": "3x³ − 10x + 4",
+      "d": "x − 1",
+      "c": "1",
+      "r": "3, 0, −10, 4",
+      "b": "3, 3, −7, −3",
+      "q": "3x² + 3x − 7, remainder −3",
+      "n": "3, 3 and −7"
+     },
+     {
+      "f": "x³ + 6x² + 5x − 9",
+      "d": "x + 4",
+      "c": "−4",
+      "r": "1, 6, 5, −9",
+      "b": "1, 2, −3, 3",
+      "q": "x² + 2x − 3, remainder 3",
+      "n": "−4, −8 and 12"
+     }
+    ]
+   },
+   "materials": "a sheet of paper folded once down the middle, a pencil, a colored pencil",
+   "setup": "on the left you do long division, on the right synthetic division; both times {f} divided by {d}",
+   "ask": "left: divide with letters, row by row | right: write the box {c} and the row {r} | bring the first number down, multiply by {c}, add, and so on; the numbers in the middle row are {n}, the bottom row is {b} | read off: {q} | circle in color each number on the left that you also find on the right | which signs differ, and why? | check: multiply {d} by the quotient and add the remainder",
+   "watch": [
+    {
+     "see": "the two sides give different results",
+     "means": "most often a 0 is missing or the box has the wrong sign",
+     "next": "count the numbers in the row: one more than the degree"
+    },
+    {
+     "see": "in the middle row all signs are turned",
+     "means": "that is right: the box holds the opposite sign, so you add",
+     "next": "compare one step on both sides"
+    },
+    {
+     "see": "you wrote the last number into the quotient",
+     "means": "it is the remainder",
+     "next": "draw a line before the last number"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "why the last number is also a value of the polynomial": "the page remainder-theorem; here one item looks ahead",
+  "long division itself": "the page polynomial-long-division"
+ },
+ "sources": [
+  "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-4-dividing-polynomials"
+ ],
+ "lines": {
+  "syn.i1": "Which number stands in the box? Tap one. Then tap the check mark.",
+  "syn.i1.why": "x + 6 is x − (−6), and at −6 it is 0.",
+  "syn.i2": "Which number stands in the box? Tap one. Then tap the check mark.",
+  "syn.i2.why": "At 9 the divisor is 0.",
+  "syn.i3": "Which number stands in the box? Tap one. Then tap the check mark.",
+  "syn.i3.why": "x is x − 0. Every number is simply brought down.",
+  "syn.i4": "Which row do you write? Tap one. Then tap the check mark.",
+  "syn.i4.why": "The powers 3 and 2 are missing. Degree 4 needs five numbers.",
+  "syn.i5": "How many numbers stand in the row? Tap one. Then tap the check mark.",
+  "syn.i5.why": "From x⁵ down to the plain number there are six places.",
+  "syn.i6": "Which row do you write? Tap one. Then tap the check mark.",
+  "syn.i6.why": "Order the powers first: 2x³ − x² + 0x + 4.",
+  "syn.i7": "What is the next bottom number? Tap one. Then tap the check mark.",
+  "syn.i7.why": "3 · 2 = 6, and 1 + 6 = 7.",
+  "syn.i8": "What is the next bottom number? Tap one. Then tap the check mark.",
+  "syn.i8.why": "1 · (−3) = −3, and 5 − 3 = 2.",
+  "syn.i9": "What is the last bottom number? Tap one. Then tap the check mark.",
+  "syn.i9.why": "0 · 4 = 0, and 7 + 0 = 7.",
+  "syn.i10": "What is the quotient? Tap one. Then tap the check mark.",
+  "syn.i10.why": "The last 1 is the remainder. The others begin one degree lower.",
+  "syn.i11": "What does the bottom row tell you? Tap one. Then tap the check mark.",
+  "syn.i11.why": "The last number is the remainder, and it is 0. It was x³ + 8.",
+  "syn.i12": "What is the quotient? Tap one. Then tap the check mark.",
+  "syn.i12.why": "1x² + 0x + 0, and the remainder is 5.",
+  "syn.i13": "What is the bottom row? Tap one. Then tap the check mark.",
+  "syn.i13.why": "Row 1, 0, −6, 4 with the box 2.",
+  "syn.i14": "What is the bottom row? Tap one. Then tap the check mark.",
+  "syn.i14.why": "1 · (−5) = −5, 3 − 5 = −2, (−2)(−5) = 10, −10 + 10 = 0.",
+  "syn.i15": "What is the quotient? Tap one. Then tap the check mark.",
+  "syn.i15.why": "Row 1, 0, 0, 0, −1 gives 1, 1, 1, 1, 0.",
+  "syn.i16": "Can you use the box with one number? Tap one. Then tap the check mark.",
+  "syn.i16.why": "It is (x − 1)(x − 2). You could do two rounds, one for 1 and one for 2.",
+  "syn.i17": "How can you still use synthetic division? Tap one. Then tap the check mark.",
+  "syn.i17.why": "2x − 6 = 2(x − 3). The remainder stays as it is.",
+  "syn.i18": "Why is this right? Tap one. Then tap the check mark.",
+  "syn.i18.why": "x − 2 becomes 2. So minus (−2) times a number becomes plus 2 times it.",
+  "syn.i19": "What does the first bottom number always equal? Tap one. Then tap the check mark.",
+  "syn.i19.why": "Nothing has been added to it yet: 5.",
+  "syn.i20": "Which degree was divided? Tap one. Then tap the check mark.",
+  "syn.i20.why": "Degree 3 has four numbers. The first comes down, three more follow.",
+  "syn.i21": "Which statement is right? Tap one. Then tap the check mark.",
+  "syn.i21.why": "It leaves out the letters, not the steps.",
+  "syn.i22": "What is it, multiplied out? Tap one. Then tap the check mark.",
+  "syn.i22.why": "Read from inside: times x, then add. Synthetic division does just that with a number for x.",
+  "syn.i23": "What did Kim really divide? Tap one. Then tap the check mark.",
+  "syn.i23.why": "Three numbers mean degree 2. The 0 for x is missing.",
+  "syn.i24": "How can Sam check it? Tap one. Then tap the check mark.",
+  "syn.i24.why": "It gives x² + 2x + 1, the polynomial of the row.",
+  "syn.i25": "What went wrong? Tap one. Then tap the check mark.",
+  "syn.i25.why": "With −2 you get 1, −9, 21.",
+  "syn.i26": "What went wrong? Tap one. Then tap the check mark.",
+  "syn.i26.why": "Row 1, 0, −2, 1 gives 1, 3, 7, 22.",
+  "syn.i27": "What went wrong? Tap one. Then tap the check mark.",
+  "syn.i27.why": "−1 + 6 = 5, then 4 + 15 = 19.",
+  "syn.i28": "What went wrong? Tap one. Then tap the check mark.",
+  "syn.i28.why": "The last number is the remainder, and the degree drops by one.",
+  "syn.i29": "What is the last bottom number? Tap one. Then tap the check mark.",
+  "syn.i29.why": "4, 40, 407. It is 4 · 10² + 0 · 10 + 7, the number 407.",
+  "syn.i30": "What is the last bottom number then? Tap one. Then tap the check mark.",
+  "syn.i30.why": "Times 1 changes nothing, so you only add."
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "title": "Solving by factoring",
+ "intro": "You are learning to solve an equation with x² by making one side 0 and splitting the other into factors.",
+ "errors": {
+  "splits-a-product-that-is-not-zero": {
+   "means": "Only a product of 0 tells you that one factor is 0.",
+   "next": "Bring all terms to one side first."
+  },
+  "divides-by-x-and-loses-zero": {
+   "means": "Dividing by x is not safe, since x may be 0.",
+   "next": "Bring all to one side and take x out."
+  },
+  "takes-the-number-as-it-stands": {
+   "means": "The factor x + 4 is 0 for x = −4, not for 4.",
+   "next": "Put your number into the factor."
+  },
+  "thinks-zero-means-none": {
+   "means": "The number 0 can be a solution like any other.",
+   "next": "Put 0 in and check."
+  },
+  "keeps-an-answer-the-story-forbids": {
+   "means": "A length cannot be negative in this story.",
+   "next": "Read the story once more."
+  },
+  "miscalculates-the-check": {
+   "means": "A negative number times itself is positive.",
+   "next": "Put the number in parentheses and check again."
+  },
+  "reads-the-number-in-front-as-a-zero": {
+   "means": "The factor in front has no x, so it is never 0.",
+   "next": "Put your number in and see."
+  },
+  "changes-one-side-only": {
+   "means": "Both sides have to get the same step.",
+   "next": "Write the step under both sides."
+  },
+  "takes-a-pair-with-the-wrong-sum": {
+   "means": "The pair has the right product, but the sum is off.",
+   "next": "Add the two numbers."
+  },
+  "takes-a-pair-with-the-wrong-product": {
+   "means": "The pair must give the product as well as the sum.",
+   "next": "Multiply the two numbers."
+  },
+  "claims-too-much": {
+   "means": "Your choice says more than is true.",
+   "next": "Look for one case that breaks it."
+  },
+  "doubts-nothing": {
+   "means": "A line holds a mistake, though the work looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to that answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  },
+  "thinks-there-are-always-two": {
+   "means": "If both factors are the same, both give the same number.",
+   "next": "Set each factor to 0 and compare the two numbers."
+  }
+ },
+ "tasks": {
+  "one-factor-must-be-zero": {
+   "title": "One factor is zero",
+   "about": "This checks that you can read solutions from a product that is 0. Type all with a comma between them, such as −3, 1/2."
+  },
+  "factor-and-solve": {
+   "title": "Factor and solve",
+   "about": "This checks that you can factor and solve. Type all solutions with a comma between them, in any order; fractions such as 7/4 are fine."
+  },
+  "zero-on-one-side": {
+   "title": "Zero on one side",
+   "about": "This checks next steps, counting solutions, areas, stories and slips."
+  },
+  "the-area-puzzle": {
+   "title": "The area puzzle",
+   "materials": "squared paper, a pencil",
+   "setup": "A rectangle is {d} boxes longer than it is wide and holds {a} boxes.",
+   "say": "1. Draw rectangles until one fits. Write its sides. Check: {s}.\n2. Call the width x and write the area equation. Check: {e}.\n3. Bring all to one side and factor. Check: {z}, then {f}.\n4. Find both solutions. Check: {r}.\n5. Which fits your drawing? What is wrong with the other one here?\n6. Put both into your first equation. Do both fit?\n7. Somebody writes x = {a} or x + {d} = {a}. Show with numbers that this fails.",
+   "watch": [
+    {
+     "see": "If you wrote only the positive solution:",
+     "means": "The equation has two, and the story uses one.",
+     "next": "Set the other factor to 0 as well."
+    },
+    {
+     "see": "If that shortcut looks right to you:",
+     "means": "A product of {a} can come from many pairs.",
+     "next": "Put x = {a} in and find the area."
+    },
+    {
+     "see": "If your pair does not factor it:",
+     "means": "The product must be −{a} and the sum {d}.",
+     "next": "Use the two sides of your drawing."
+    },
+    {
+     "see": "If you called the negative number wrong:",
+     "means": "It solves the equation, but it is no width.",
+     "next": "Put it into the equation and see."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "zpp.i1": "What are the solutions? Tap one. Then tap the check mark.",
+  "zpp.i1.why": "Either x + 4 = 0 or x − 3 = 0.",
+  "zpp.i2": "What are the solutions? Tap one. Then tap the check mark.",
+  "zpp.i2.why": "(x − 2)(x − 3) = 0. Check 2: 4 − 10 + 6 = 0.",
+  "zpp.i3": "What is the first step? Tap one. Then tap the check mark.",
+  "zpp.i3.why": "First write x² − 5x − 6 = 0, so (x − 6)(x + 1) = 0.",
+  "zpp.i4": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "zpp.i4.why": "Bring 7x over: x² − 7x = 0, so x(x − 7) = 0.",
+  "zpp.i5": "Which numbers fit? Tap one. Then tap the check mark.",
+  "zpp.i5.why": "0 · 0 = 0. That is one solution.",
+  "zpp.i6": "How many different solutions are there? Tap one. Then tap the check mark.",
+  "zpp.i6.why": "(x − 3)² = 0 gives 3 both times.",
+  "zpp.i7": "What follows? Tap one. Then tap the check mark.",
+  "zpp.i7.why": "7 · 0 = 0 is enough.",
+  "zpp.i8": "What do you know about a? Tap one. Then tap the check mark.",
+  "zpp.i8.why": "3 · 4, 24 · 0.5 and many more have the product 12.",
+  "zpp.i9": "What do you say? Tap one. Then tap the check mark.",
+  "zpp.i9.why": "The equation x² − x − 12 = 0 gives 4 and −3. The line x − 3 = 6 would give 9, which fails.",
+  "zpp.i10": "What are the solutions? Tap one. Then tap the check mark.",
+  "zpp.i10.why": "(x + 7)(x − 7) = 0.",
+  "zpp.i11": "What are the solutions? Tap one. Then tap the check mark.",
+  "zpp.i11.why": "3x(x − 4) = 0. The factor 3 is never 0.",
+  "zpp.i12": "How many solutions are there? Tap one. Then tap the check mark.",
+  "zpp.i12.why": "1 and −2. The factor 5 gives none.",
+  "zpp.i13": "For which x is it true? Tap one. Then tap the check mark.",
+  "zpp.i13.why": "2x − 5 = 0 gives 2x = 5.",
+  "zpp.i14": "Which equation has them? Tap one. Then tap the check mark.",
+  "zpp.i14.why": "Each factor must be 0 at its number.",
+  "zpp.i15": "Which equation gives the width w? Tap one. Then tap the check mark.",
+  "zpp.i15.why": "Width times length. w = 5, for 5 · 8 = 40.",
+  "zpp.i16": "What is the width? Tap one. Then tap the check mark.",
+  "zpp.i16.why": "A width is not negative. The equation is right, the story picks.",
+  "zpp.i17": "Which pairs are possible? Tap one. Then tap the check mark.",
+  "zpp.i17.why": "The equation n(n + 1) = 56 has the solutions 7 and −8.",
+  "zpp.i18": "When is it on the ground? Tap one. Then tap the check mark.",
+  "zpp.i18.why": "5t(4 − t) = 0. At the start it lies on the ground too.",
+  "zpp.i19": "How many solutions are there on the number line? Tap one. Then tap the check mark.",
+  "zpp.i19.why": "The sum x² + 9 is at least 9.",
+  "zpp.i20": "Can you solve it by factoring with whole numbers? Tap one. Then tap the check mark.",
+  "zpp.i20.why": "Product −5 allows the sums 4 and −4 only. Solutions exist, but they need another way.",
+  "zpp.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "zpp.i21.why": "Setting x − 4 = 0 gives 4, and x + 2 = 0 gives −2.",
+  "zpp.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "zpp.i22.why": "The product is 20, not 0. x² + x − 20 = 0 gives 4 and −5.",
+  "zpp.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "zpp.i23.why": "Dividing by x loses the solution 0.",
+  "zpp.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "zpp.i24.why": "One solution is all there is.",
+  "zpp.i25": "What does that tell you about x² − 5x + 6? Tap one. Then tap the check mark.",
+  "zpp.i25.why": "On the x-axis y is 0.",
+  "zpp.i26": "What does the check show? Tap one. Then tap the check mark.",
+  "zpp.i26.why": "(−2)² = 4 and −4 · (−2) = 8. The other solution is 6.",
+  "zpp.i27": "How many solutions are there? Tap one. Then tap the check mark.",
+  "zpp.i27.why": "Factoring gives x(x + 2)(x − 2) = 0, so 0, −2 and 2.",
+  "zpp.i28": "Which one has more solutions? Tap one. Then tap the check mark.",
+  "zpp.i28.why": "The first has only 1, the second has 1 and −1.",
+  "zpp.i29": "What is a good first step? Tap one. Then tap the check mark.",
+  "zpp.i29.why": "You get x² − 3x − 10 = 0, since the 0 side stays 0. The solutions are 5 and −2.",
+  "zpp.i30": "How does the sentence go on? Tap one. Then tap the check mark.",
+  "zpp.i30.why": "2 · 0.5 is 1, and neither factor is 1."
+ }
+}

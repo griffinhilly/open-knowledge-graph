@@ -1,0 +1,157 @@
+{
+ "title": "Where the ends of a polynomial go",
+ "intro": "You are learning where a polynomial graph goes far to the right and far to the left.",
+ "errors": {
+  "claims-more-than-the-ends-tell": {
+   "means": "You named a number or a difference that the ends do not give. They show even or odd, and the sign.",
+   "next": "Look for a second example with the same ends."
+  },
+  "draws-the-middle-from-the-ends": {
+   "means": "You took the ends for the whole graph. Between them it may dip.",
+   "next": "Put in 1 and see what comes out."
+  },
+  "goes-by-the-large-number-in-front": {
+   "means": "You let a large number beat a greater power. Far out, one more factor x beats any number.",
+   "next": "Put in an x larger than that number."
+  },
+  "misses-the-minus-in-a-factor": {
+   "means": "You passed over a −x in a factor, or counted it once too often.",
+   "next": "Write only the greatest term of each factor and multiply them with their signs."
+  },
+  "misses-the-real-slip": {
+   "means": "You named a step that is right, or passed over the wrong one.",
+   "next": "Compare each line with the line above it."
+  },
+  "mixes-up-even-and-odd": {
+   "means": "You swapped the two cases. Even means both ends the same way, odd means opposite ways.",
+   "next": "Work out (−10)² and (−10)³."
+  },
+  "mixes-up-level-and-rising": {
+   "means": "Only degree 0 stays level. A plain number at the end cannot hold a graph level.",
+   "next": "Ask what the graph does far out."
+  },
+  "mixes-up-must-and-may": {
+   "means": "An odd degree must have a zero. An even degree may have none.",
+   "next": "Draw a path from low to high, then one with both ends up."
+  },
+  "overlooks-the-sign-in-front": {
+   "means": "You turned both ends around. The sign of the greatest power counts.",
+   "next": "Put in 100 and look at the sign."
+  },
+  "picks-an-example-that-fits": {
+   "means": "Your example agrees with the claim or does not belong to it. You need one that breaks it.",
+   "next": "Check its degree and its sign."
+  },
+  "takes-the-first-term": {
+   "means": "You looked at the term written first. The greatest exponent decides.",
+   "next": "Underline the greatest power."
+  },
+  "tests-near-zero": {
+   "means": "You compared where x is small. Far out means a large x.",
+   "next": "Try x = 1,000."
+  },
+  "trusts-the-rule-outside-its-days": {
+   "means": "You used the rule where nobody had measured.",
+   "next": "Ask for which days the rule was made."
+  }
+ },
+ "tasks": {
+  "arrows-for-the-ends": {
+   "title": "Arrows for the ends",
+   "about": "This checks that you can pick the two end arrows. Tap one picture."
+  },
+  "number-that-decides": {
+   "title": "The number that decides",
+   "about": "This checks that you can find the number in front of the greatest power. Type it with its sign."
+  },
+  "far-left-far-right": {
+   "title": "Far left, far right",
+   "about": "This checks what the ends tell you about a polynomial, and what they do not."
+  },
+  "race-of-the-terms": {
+   "title": "A race of two terms",
+   "materials": "Paper and a pencil.",
+   "setup": "Make a table with three columns: x, {a} and {b}. The function is y = {f}.",
+   "say": "Guess first: at which x does {a} catch up with {b}?\nFill the rows for x = 1, 10, 20 and 100. Then check: {t}.\nAbove 0, the two are equal at {s}. Why just there?\nNow give each term its sign. Which one decides at x = 100, and which at x = −100?\nSay where the ends of the graph go, and check: {e}.\nMake up a polynomial whose greatest power takes over only at 1,000.",
+   "watch": [
+    {
+     "see": "If you judge by the row x = 1:",
+     "means": "Near 0 the number in front counts most.",
+     "next": "Go far out, to 100 or more."
+    },
+    {
+     "see": "If your left end comes out wrong:",
+     "means": "An odd power of a negative number is negative.",
+     "next": "Work out (−100)³ or (−100)⁴ on its own."
+    },
+    {
+     "see": "If you wonder why the turn is at {s}:",
+     "means": "One more factor x beats the number in front as soon as x is larger than it.",
+     "next": "Write the greater power as x times the smaller one."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "end.i1": "Where do the ends go? Tap one. Then tap the check mark.",
+  "end.i1.why": "The greatest term is −x³. At −10 it gives 1,000, at 10 it gives −1,000.",
+  "end.i2": "Where do the ends go? Tap one. Then tap the check mark.",
+  "end.i2.why": "At 10 it is 1,000 − 10,000. At −10 it is even lower.",
+  "end.i3": "Where does the left end go? Tap one. Then tap the check mark.",
+  "end.i3.why": "At −2,000 x³ is −8 billion and 1,000x² is only 4 billion.",
+  "end.i4": "Where do the ends go? Tap one. Then tap the check mark.",
+  "end.i4.why": "x · x · x = x³.",
+  "end.i5": "Where do the ends go? Tap one. Then tap the check mark.",
+  "end.i5.why": "−2 · x² · x² = −2x⁴.",
+  "end.i6": "Where do the ends go? Tap one. Then tap the check mark.",
+  "end.i6.why": "−x · x = −x².",
+  "end.i7": "Where does the right end go? Tap one. Then tap the check mark.",
+  "end.i7.why": "x · (−x)² = x³, and that is above 0.",
+  "end.i8": "Where do the ends go? Tap one. Then tap the check mark.",
+  "end.i8.why": "Degree 0: the graph is a level line.",
+  "end.i9": "Where do the ends go? Tap one. Then tap the check mark.",
+  "end.i9.why": "Degree 1 is odd, and −3 is below 0. A falling line.",
+  "end.i10": "Which one is possible? Tap one. Then tap the check mark.",
+  "end.i10.why": "Even degree and a number above 0 in front.",
+  "end.i11": "Which one is possible? Tap one. Then tap the check mark.",
+  "end.i11.why": "Odd degree and a number below 0 in front.",
+  "end.i12": "What do you know about the degree? Tap one. Then tap the check mark.",
+  "end.i12.why": "It may be 2, 4, 6 and so on.",
+  "end.i13": "What do you know about the zeros? Tap one. Then tap the check mark.",
+  "end.i13.why": "The graph has no gaps, so on its way from below to above it must cross the axis.",
+  "end.i14": "What do you know about the zeros? Tap one. Then tap the check mark.",
+  "end.i14.why": "x⁴ + 1 has both ends up and never reaches 0.",
+  "end.i15": "Where is x³ larger, for x above 0? Tap one. Then tap the check mark.",
+  "end.i15.why": "x³ = x · x². It wins as soon as x is more than 50.",
+  "end.i16": "How many times as large as 2x³ is 2x⁴? Tap one. Then tap the check mark.",
+  "end.i16.why": "One more factor x. That is why the greatest power wins.",
+  "end.i17": "Which is larger, x² or x⁴? Tap one. Then tap the check mark.",
+  "end.i17.why": "0.01 and 0.0001. The greatest power wins only far out.",
+  "end.i18": "Is it always above 0 because both ends go up? Tap one. Then tap the check mark.",
+  "end.i18.why": "The ends tell about far out only.",
+  "end.i19": "How do their ends compare? Tap one. Then tap the check mark.",
+  "end.i19.why": "Both begin with 2x⁵.",
+  "end.i20": "How do their ends compare? Tap one. Then tap the check mark.",
+  "end.i20.why": "Both degrees are odd, both numbers above 0.",
+  "end.i21": "What happens to the ends? Tap one. Then tap the check mark.",
+  "end.i21.why": "Every height becomes its opposite.",
+  "end.i22": "What happens to the ends? Tap one. Then tap the check mark.",
+  "end.i22.why": "The greatest term is still x³.",
+  "end.i23": "Which one shows that Tom is wrong? Tap one. Then tap the check mark.",
+  "end.i23.why": "It has degree 2, and both ends go down. −x³ has no even degree.",
+  "end.i24": "Which one shows that Lea is wrong? Tap one. Then tap the check mark.",
+  "end.i24.why": "−x³ stands second and still decides: right end down, while x² alone would go up.",
+  "end.i25": "Where does the right end go? Tap one. Then tap the check mark.",
+  "end.i25.why": "x⁴ wins as soon as x is more than 500,000.",
+  "end.i26": "What went wrong? Tap one. Then tap the check mark.",
+  "end.i26.why": "Test: at 10 it is −1,100, so the right end goes down.",
+  "end.i27": "What went wrong? Tap one. Then tap the check mark.",
+  "end.i27.why": "Greatest means greatest exponent. Both ends go down.",
+  "end.i28": "Which test helps? Tap one. Then tap the check mark.",
+  "end.i28.why": "Near 0 the small powers still count.",
+  "end.i29": "What do the ends of the graph tell about day 10,000? Tap one. Then tap the check mark.",
+  "end.i29.why": "The rule was fitted to 60 days. Beyond them it is only a rule.",
+  "end.i30": "Where do the ends go? Tap one. Then tap the check mark.",
+  "end.i30.why": "2x · (−x) · x = −2x³."
+ }
+}

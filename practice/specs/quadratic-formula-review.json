@@ -1,0 +1,555 @@
+{
+ "topic": "quadratic-formula-review",
+ "learner": "self",
+ "understand": {
+  "form": "for ax² + bx + c = 0 with a not 0: x = (−b ± √(b² − 4ac)) / (2a)",
+  "ready": "first bring everything to one side and read a, b, c with their signs",
+  "disc": "D = b² − 4ac, the discriminant: above 0 two real solutions, 0 one, below 0 two complex ones, conjugates",
+  "all": "the whole top is divided by 2a",
+  "mid": "−b/(2a) lies halfway between the solutions"
+ },
+ "can": {
+  "work": {
+   "claim": "produce",
+   "does": "works out the discriminant"
+  },
+  "work2": {
+   "claim": "produce",
+   "does": "counts the real solutions"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "reads a, b, c, reads complex and root solutions, chooses a method and finds slips"
+  },
+  "show": {
+   "claim": "explain",
+   "does": "moves one parabola up and says how the solutions change with the discriminant"
+  }
+ },
+ "errors": {
+  "chooses-a-way-that-fails": {
+   "looks": "the way loses a solution or cannot be done",
+   "suggests": "look at the form first",
+   "next": "try it for one line"
+  },
+  "divides-a-part-of-the-top": {
+   "looks": "divides only one part",
+   "suggests": "the bar goes under both parts",
+   "next": "split it into two fractions"
+  },
+  "does-not-look-whether-d-is-a-square": {
+   "looks": "misjudges whether a root stays",
+   "suggests": "only a square number lets the root go away",
+   "next": "is there a whole number with this square?"
+  },
+  "doubts-a-true-statement": {
+   "looks": "says no to a statement that holds",
+   "suggests": "one odd-looking case was taken for a failure",
+   "next": "test the statement with small numbers"
+  },
+  "forgets-to-divide-by-2a": {
+   "looks": "leaves the top as it is",
+   "suggests": "the whole top is divided",
+   "next": "write the fraction bar long"
+  },
+  "ignores-the-minus-under-the-root": {
+   "looks": "takes the root of the number without its sign",
+   "suggests": "√−64 is 8i",
+   "next": "square your root"
+  },
+  "keeps-the-sign-of-b": {
+   "looks": "does not turn the sign",
+   "suggests": "the top begins with −b",
+   "next": "write −( ) and put b inside"
+  },
+  "leaves-the-square-out": {
+   "looks": "misses the number in front of x²",
+   "suggests": "a belongs to x²",
+   "next": "write a 1 in front of a plain x²"
+  },
+  "misses-the-real-slip": {
+   "looks": "names a step that is right",
+   "suggests": "the end was judged, not each line",
+   "next": "compare each line with the line above it"
+  },
+  "mixes-up-the-three-cases-of-d": {
+   "looks": "takes one case for another",
+   "suggests": "above 0 two, 0 one, below 0 no real one",
+   "next": "think of what stands under the root"
+  },
+  "mixes-up-two-terms": {
+   "looks": "takes one term for its neighbor",
+   "suggests": "the two terms often stand side by side",
+   "next": "say in your own words what each term means"
+  },
+  "reads-before-all-is-on-one-side": {
+   "looks": "takes signs from the wrong side",
+   "suggests": "the formula needs 0 on the right",
+   "next": "bring every term to the left first"
+  },
+  "reads-in-the-order-of-writing": {
+   "looks": "takes the numbers as they stand",
+   "suggests": "a belongs to x², b to x, c to neither",
+   "next": "name the letter with each number"
+  },
+  "says-none-too-soon": {
+   "looks": "says there is no answer although there is one",
+   "suggests": "something unusual was taken for impossible",
+   "next": "put a few numbers in and look"
+  },
+  "takes-the-long-way": {
+   "looks": "right, but much longer",
+   "suggests": "a shorter way fits this form",
+   "next": "is there a term with x?"
+  },
+  "turns-the-real-part-too": {
+   "looks": "changes the wrong sign",
+   "suggests": "only the part with the root changes",
+   "next": "look at the ± in the formula"
+  }
+ },
+ "tasks": [
+  {
+   "id": "number-under-the-root",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "quadratic",
+   "items": 8,
+   "params": {
+    "forms": [
+     "discriminant"
+    ]
+   },
+   "about_facts": "typed answer: a number, maybe negative"
+  },
+  {
+   "id": "how-many-real-ones",
+   "can": "work2",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "quadratic",
+   "items": 8,
+   "params": {
+    "forms": [
+     "count"
+    ]
+   },
+   "about_facts": "typed answer: 0, 1 or 2"
+  },
+  {
+   "id": "signs-and-roots",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "qfr",
+    "items": [
+     {
+      "id": "i1",
+      "show": "x² = 5x − 3",
+      "a": "1, −5, 3",
+      "no": {
+       "1, 5, −3": "reads-before-all-is-on-one-side",
+       "0, 5, −3": "leaves-the-square-out"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "7 − 2x² = x",
+      "a": "−2, −1, 7",
+      "no": {
+       "7, −2, −1": "reads-in-the-order-of-writing",
+       "−2, 1, 7": "reads-before-all-is-on-one-side"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "3x² − 12 = 0",
+      "a": "0",
+      "no": {
+       "3": "reads-in-the-order-of-writing",
+       "−12": "reads-in-the-order-of-writing"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "2x² − 7x + 1 = 0",
+      "a": "7",
+      "no": {
+       "49": "mixes-up-two-terms",
+       "−7": "keeps-the-sign-of-b"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "x² − 6x + 25 = 0",
+      "a": "3 + 4i and 3 − 4i",
+      "no": {
+       "7 and −1": "ignores-the-minus-under-the-root",
+       "6 + 8i and 6 − 8i": "forgets-to-divide-by-2a"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "x² + 4x + 13 = 0",
+      "a": "−2 + 3i and −2 − 3i",
+      "no": {
+       "2 + 3i and 2 − 3i": "keeps-the-sign-of-b",
+       "−2 + 6i and −2 − 6i": "divides-a-part-of-the-top"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "x² − 4x + 1 = 0",
+      "a": "2 + √3 and 2 − √3",
+      "no": {
+       "4 + √3 and 4 − √3": "divides-a-part-of-the-top",
+       "2 + √12 and 2 − √12": "divides-a-part-of-the-top"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "(6 + √20) / 2",
+      "a": "3 + √5",
+      "no": {
+       "6 + √5": "divides-a-part-of-the-top",
+       "3 + √20": "divides-a-part-of-the-top"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "(4 + 8i) / 4",
+      "a": "1 + 2i",
+      "no": {
+       "1 + 8i": "divides-a-part-of-the-top",
+       "4 + 2i": "divides-a-part-of-the-top"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "D = b² − 4ac = 49",
+      "a": "two real, no root left",
+      "no": {
+       "two real, with a root": "does-not-look-whether-d-is-a-square",
+       "just one real": "mixes-up-the-three-cases-of-d"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "D = b² − 4ac = 12",
+      "a": "two real, a root is left",
+      "no": {
+       "two real, no root left": "does-not-look-whether-d-is-a-square",
+       "none are real": "mixes-up-the-three-cases-of-d"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "D = b² − 4ac = −20",
+      "a": "two complex, conjugates",
+      "no": {
+       "no solution at all": "says-none-too-soon",
+       "two real, one negative": "ignores-the-minus-under-the-root"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "D = b² − 4ac = 0",
+      "a": "It touches the x-axis.",
+      "no": {
+       "It never meets the x-axis.": "mixes-up-the-three-cases-of-d",
+       "It runs along the x-axis.": "mixes-up-the-three-cases-of-d"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "One solution is 5 − 2i. a, b and c are real.",
+      "a": "5 + 2i",
+      "no": {
+       "−5 + 2i": "turns-the-real-part-too",
+       "−5 − 2i": "turns-the-real-part-too"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The solutions are 1 + √7 and 1 − √7.",
+      "a": "1",
+      "no": {
+       "0": "mixes-up-two-terms",
+       "√7": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "x² = 81",
+      "a": "take the two roots",
+      "no": {
+       "use the whole formula": "takes-the-long-way",
+       "complete the square": "takes-the-long-way"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "x² − 7x + 12 = 0",
+      "a": "factor it: 3 and 4",
+      "no": {
+       "take the root of x²": "chooses-a-way-that-fails",
+       "divide it by x": "chooses-a-way-that-fails"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "x² + 5x + 1 = 0",
+      "a": "the formula",
+      "no": {
+       "factor it: 1 and 5": "chooses-a-way-that-fails",
+       "take the root of x²": "chooses-a-way-that-fails"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "x² − 5x = 0",
+      "a": "factor out x: 0 and 5",
+      "no": {
+       "divide by x: only 5": "chooses-a-way-that-fails",
+       "take the root of 5x": "chooses-a-way-that-fails"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A stone is thrown up. After t seconds it is 20t − 5t² meters high.",
+      "a": "after 1 s and after 3 s",
+      "no": {
+       "only after 1 s": "finds-one-answer-only",
+       "only after 3 s": "finds-one-answer-only"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A ball is 20t − 5t² meters high after t seconds. You ask when it is 25 meters high, and b² − 4ac is below 0.",
+      "a": "It never gets that high.",
+      "no": {
+       "You made a mistake.": "doubts-a-true-statement",
+       "It is there twice.": "mixes-up-the-three-cases-of-d"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A frame has the area 24. Its length is 2 more than its width x.",
+      "a": "x² + 2x − 24 = 0",
+      "no": {
+       "x² + 2x + 24 = 0": "reads-before-all-is-on-one-side",
+       "2x + 2 − 24 = 0": "leaves-the-square-out"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: x² − 5x + 6 = 0\nLine 2: x = (−5 ± √(25 − 24)) / 2\nLine 3: x = −2 or x = −3",
+      "a": "Line 2: −b is +5.",
+      "no": {
+       "Line 2: it must be 25 + 24.": "misses-the-real-slip",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: x² + 6x + 4 = 0\nLine 2: x = −6 ± √20 / 2\nLine 3: x = −6 ± √5",
+      "a": "Line 2: 2 must divide the −6 too.",
+      "no": {
+       "Line 2: it must be √52.": "misses-the-real-slip",
+       "Line 3: √20 / 2 is √10.": "blames-a-later-line"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: 2x² + 3x − 2 = 0\nLine 2: D = b² − 4ac = 9 − 16\nLine 3: D = −7",
+      "a": "Line 2: −4 · 2 · (−2) is +16.",
+      "no": {
+       "Line 2: b² is 6.": "misses-the-real-slip",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: 3x² + 2x − 5 = 0\nLine 2: D = 64, root 8\nLine 3: x = (−2 ± 8) / 2",
+      "a": "Line 3: divide by 2 · 3.",
+      "no": {
+       "Line 2: the root is 32.": "misses-the-real-slip",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Leo: “If b² − 4ac is negative, the equation has no solution.”",
+      "a": "“no real solution”",
+      "no": {
+       "“no whole solution”": "mixes-up-two-terms",
+       "“just one solution”": "mixes-up-the-three-cases-of-d"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Uma: “If b is 0, the solutions are always opposite numbers.”",
+      "a": "Yes, also when they hold an i.",
+      "no": {
+       "No, not for x² + 4 = 0.": "doubts-a-true-statement",
+       "No, not for x² − 4 = 0.": "doubts-a-true-statement"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "ax² + bx + c = 0",
+      "a": "You would divide by 0.",
+      "no": {
+       "The root would be negative.": "mixes-up-two-terms",
+       "It would have too many solutions.": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Where does the formula come from?",
+      "a": "from completing the square with letters",
+      "no": {
+       "from trying out many numbers": "mixes-up-two-terms",
+       "from the area of a circle": "mixes-up-two-terms"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "four-cases-one-curve",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "x² − 4x",
+      "l": "−5, 0, 4 and 5",
+      "d": "36, 16, 0 and −4",
+      "s": "5 and −1; 4 and 0; only 2; 2 + i and 2 − i",
+      "v": "2"
+     },
+     {
+      "f": "x² − 6x",
+      "l": "−7, 0, 9 and 10",
+      "d": "64, 36, 0 and −4",
+      "s": "7 and −1; 6 and 0; only 3; 3 + i and 3 − i",
+      "v": "3"
+     },
+     {
+      "f": "x² + 2x",
+      "l": "−3, 0, 1 and 5",
+      "d": "16, 4, 0 and −16",
+      "s": "1 and −3; 0 and −2; only −1; −1 + 2i and −1 − 2i",
+      "v": "−1"
+     }
+    ]
+   },
+   "materials": "paper with squares, a pencil, thin paper to see through (baking paper works)",
+   "setup": "draw the curve y = {f} on the thin paper from a table of seven points around x = {v}; draw the two axes on the other sheet",
+   "ask": "the last number c moves the curve up or down; take c = {l}, one after the other | for each c: move the curve on the axes and look: how many times does it meet the x-axis? | work out D = b² − 4ac for each ({d}) | solve each one with the formula ({s}) | what stays the same in all four solutions, and why? | explain to somebody how the number under the root knows what the curve does",
+   "watch": [
+    {
+     "see": "the picture and D do not agree",
+     "means": "the curve was moved the wrong way, or a sign in D is off",
+     "next": "for c above 0 the curve moves up"
+    },
+    {
+     "see": "you wrote “no solution” in the last case",
+     "means": "there is no real one, so the curve does not meet the axis",
+     "next": "go on with the root of D: √−4 is 2i, √−16 is 4i"
+    },
+    {
+     "see": "the middle is always {v}",
+     "means": "it is −b/(2a), and c does not stand in it",
+     "next": "what would you change to move the middle?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "first practice with whole-number solutions": "the algebra 1 page quadratic-formula",
+  "how to complete the square": "its own page"
+ },
+ "sources": [
+  "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-5-quadratic-equations"
+ ],
+ "lines": {
+  "qfr.i1": "What are a, b and c, with 0 on the right side and x² on the left? Tap one. Then tap the check mark.",
+  "qfr.i1.why": "Bring all to the left: x² − 5x + 3 = 0.",
+  "qfr.i2": "What are a, b and c, with 0 on the right side and x² on the left? Tap one. Then tap the check mark.",
+  "qfr.i2.why": "In order of the powers: −2x² − x + 7 = 0.",
+  "qfr.i3": "What is b? Tap one. Then tap the check mark.",
+  "qfr.i3.why": "There is no term with x, so its number is 0.",
+  "qfr.i4": "What does the top begin with? Tap one. Then tap the check mark.",
+  "qfr.i4.why": "−b is −(−7) = 7.",
+  "qfr.i5": "What are the solutions? Tap one. Then tap the check mark.",
+  "qfr.i5.why": "D = 36 − 100 = −64, and √−64 is 8i. Half of 6 ± 8i is 3 ± 4i.",
+  "qfr.i6": "What are the solutions? Tap one. Then tap the check mark.",
+  "qfr.i6.why": "D = 16 − 52 = −36, so (−4 ± 6i) / 2.",
+  "qfr.i7": "What are the solutions? Tap one. Then tap the check mark.",
+  "qfr.i7.why": "(4 ± √12) / 2, and √12 is 2√3.",
+  "qfr.i8": "How can you write it more simply? Tap one. Then tap the check mark.",
+  "qfr.i8.why": "√20 is 2√5. Both parts are halved.",
+  "qfr.i9": "How can you write it more simply? Tap one. Then tap the check mark.",
+  "qfr.i9.why": "Both parts are divided by 4.",
+  "qfr.i10": "What do you know about the solutions? Tap one. Then tap the check mark.",
+  "qfr.i10.why": "√49 is 7, so the root goes away. With whole a, b, c they are fractions or whole numbers.",
+  "qfr.i11": "What do you know about the solutions? Tap one. Then tap the check mark.",
+  "qfr.i11.why": "12 is above 0 but no square number.",
+  "qfr.i12": "What do you know about the solutions? Tap one. Then tap the check mark.",
+  "qfr.i12.why": "The real part is the same, the parts with i are opposite.",
+  "qfr.i13": "What does the graph of the quadratic do? Tap one. Then tap the check mark.",
+  "qfr.i13.why": "One solution means one common point, the turning point.",
+  "qfr.i14": "What is the other one? Tap one. Then tap the check mark.",
+  "qfr.i14.why": "The two differ only in the sign before the root.",
+  "qfr.i15": "What number lies halfway between them? Tap one. Then tap the check mark.",
+  "qfr.i15.why": "Half the sum: 2 / 2. It is −b/(2a).",
+  "qfr.i16": "Which way is quickest? Tap one. Then tap the check mark.",
+  "qfr.i16.why": "There is no term with x: 9 and −9.",
+  "qfr.i17": "Which way is quickest? Tap one. Then tap the check mark.",
+  "qfr.i17.why": "3 + 4 = 7 and 3 · 4 = 12. The formula gives the same, with more work.",
+  "qfr.i18": "Which way is quickest? Tap one. Then tap the check mark.",
+  "qfr.i18.why": "No two whole numbers have the product 1 and the sum 5. D = 21.",
+  "qfr.i19": "Which way is quickest? Tap one. Then tap the check mark.",
+  "qfr.i19.why": "Dividing by x loses the solution 0.",
+  "qfr.i20": "When is it 15 meters high? Tap one. Then tap the check mark.",
+  "qfr.i20.why": "5t² − 20t + 15 = 0. It passes 15 meters going up and coming down.",
+  "qfr.i21": "What does that tell you? Tap one. Then tap the check mark.",
+  "qfr.i21.why": "Its highest point is 20 meters, at t = 2.",
+  "qfr.i22": "Which equation do you solve? Tap one. Then tap the check mark.",
+  "qfr.i22.why": "x(x + 2) = 24. The width is 4.",
+  "qfr.i23": "What went wrong? Tap one. Then tap the check mark.",
+  "qfr.i23.why": "b is −5, so −b is 5. The solutions are 2 and 3.",
+  "qfr.i24": "What went wrong? Tap one. Then tap the check mark.",
+  "qfr.i24.why": "The fraction bar goes under the whole top: −3 ± √5.",
+  "qfr.i25": "What went wrong? Tap one. Then tap the check mark.",
+  "qfr.i25.why": "D = 9 + 16 = 25.",
+  "qfr.i26": "What went wrong? Tap one. Then tap the check mark.",
+  "qfr.i26.why": "The bottom is 2a = 6. The solutions are 1 and −5/3.",
+  "qfr.i27": "What would make this true? Tap one. Then tap the check mark.",
+  "qfr.i27.why": "With complex numbers there are always two solutions here.",
+  "qfr.i28": "Is Uma right? Tap one. Then tap the check mark.",
+  "qfr.i28.why": "x² = 4 gives 2 and −2. x² = −4 gives 2i and −2i. For x² = 0 it is 0, its own opposite.",
+  "qfr.i29": "Why may a not be 0? Tap one. Then tap the check mark.",
+  "qfr.i29.why": "Then there is no x² either. Only bx + c = 0 is left.",
+  "qfr.i30": "Choose the right one. Tap one. Then tap the check mark.",
+  "qfr.i30.why": "Divide by a, add the square of half of b/a, and take the root."
+ }
+}

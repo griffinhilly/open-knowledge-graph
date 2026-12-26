@@ -1,0 +1,203 @@
+{
+ "title": "Set membership and notation",
+ "intro": "You are learning to read and write set notation. Being an element and being a subset are two different things.",
+ "errors": {
+  "doubts-nothing": {
+   "means": "The last line looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "claims-too-much": {
+   "means": "A true special case may have been taken for a rule.",
+   "next": "Look for one case in which the facts hold and the claim fails."
+  },
+  "may-be-guessing": {
+   "means": "May be a guess.",
+   "next": "Say in your own words what is asked."
+  },
+  "takes-a-subset-for-an-element": {
+   "means": "Its elements are inside, but the set itself is not listed.",
+   "next": "Read the list between the outer braces item by item."
+  },
+  "takes-an-element-for-a-subset": {
+   "means": "For a subset, each of its own elements has to be listed.",
+   "next": "Open the inner braces and look for what was in them."
+  },
+  "says-both-too-soon": {
+   "means": "They ask two different questions.",
+   "next": "Ask first “is it listed?”, then “are its elements listed?”"
+  },
+  "overlooks-a-hit": {
+   "means": "∅ and doubled braces are easily missed.",
+   "next": "∅ is always a subset; for ∈ look at the items one by one."
+  },
+  "mixes-up-the-empty-set-and-its-box": {
+   "means": "An empty box inside a box is something.",
+   "next": "Count the elements."
+  },
+  "counts-inside-the-inner-braces": {
+   "means": "Only the items between the outer braces count.",
+   "next": "Mark the outer braces and count the items they hold."
+  },
+  "mixes-up-the-brackets": {
+   "means": "Each kind means another object.",
+   "next": "Say the name: set, pair, interval."
+  },
+  "misreads-the-condition": {
+   "means": "The part before the bar or a border was skipped.",
+   "next": "Test the border numbers, and read where x comes from."
+  }
+ },
+ "tasks": {
+  "listed-or-contained": {
+   "title": "Listed or contained?",
+   "about": "This checks that you can decide whether something is an element, a subset, both or neither."
+  },
+  "what-the-signs-say": {
+   "title": "What the signs say",
+   "about": "This checks that you can read and write set notation and find what is wrong with it."
+  },
+  "envelopes-in-envelopes": {
+   "title": "Envelopes in envelopes",
+   "materials": "5 small envelopes or folded sheets that can hold something; slips of paper; a pencil",
+   "setup": "An envelope is a set, and what lies directly in it are its elements. An empty envelope is ∅.\nPack this set: {s}",
+   "say": "Pack it; open only the outer envelope and count what you see. (Check afterwards: {n}.)\nWrite “∈” on one slip and “⊆” on another.\nHold up ∅, an empty envelope: is it one of the things you see? (Check afterwards: {z}.)\nFor ⊆ ask another question: is everything that lies in the small envelope also lying directly in the big one?\nExplain with the envelopes why ∅ ⊆ your set is true in any case.",
+   "watch": [
+    {
+     "see": "If you counted things in the inner envelopes too:",
+     "means": "These are elements of elements.",
+     "next": "Close the inner envelopes and count again."
+    },
+    {
+     "see": "If you left the empty envelope out of the count:",
+     "means": "An empty envelope is something, though nothing is in it.",
+     "next": "Lift it out: did you see one thing or none?"
+    },
+    {
+     "see": "If your reason for ∅ ⊆ A is “nothing in it can be missing outside”:",
+     "means": "That is the full reason.",
+     "next": "Use the same words for ∅ ⊆ ∅."
+    }
+   ]
+  },
+  "two-ways-to-write-it": {
+   "title": "Two ways to write it",
+   "materials": "paper; a pencil",
+   "setup": "The set: {s}",
+   "say": "Write it the other way: a list if you see a rule, a rule if you see a list.\nName where x comes from: ℤ or ℝ.\nTest the two border elements in your rule.\nChange ℤ to ℝ, or ℝ to ℤ: which elements come in or drop out?\nWrite a second rule that gives the same set.\nCompare. Check afterwards: {a}.",
+   "watch": [
+    {
+     "see": "If your rule lets in a number that is not in the set:",
+     "means": "The rule is too wide.",
+     "next": "Add one more condition, or name ℤ."
+    },
+    {
+     "see": "If your rule has no word about where x comes from:",
+     "means": "Then nobody knows if 2.5 may be in it.",
+     "next": "Begin with x ∈ ℤ or x ∈ ℝ."
+    },
+    {
+     "see": "If your rule looks different from the one given here:",
+     "means": "Many rules give the same set.",
+     "next": "Check that both have the same elements."
+    }
+   ],
+   "values": {
+    "for example {x ∈ ℤ | x² < 10}": "for example {x ∈ ℤ : x² < 10}",
+    "{x ∈ ℤ | 3 ≤ x² ≤ 17}": "{x ∈ ℤ : 3 ≤ x² ≤ 17}",
+    "for example {n² | n ∈ ℤ and 1 ≤ n ≤ 5}": "for example {n² : n ∈ ℤ and 1 ≤ n ≤ 5}",
+    "{x ∈ ℤ | x is a factor of 6}": "{x ∈ ℤ : x is a factor of 6}"
+   }
+  }
+ },
+ "lines": {
+  "eos": "Numbers and letters count as plain objects here, not as sets. Which signs fit between x and A? Tap one. Then tap the check mark.",
+  "eos.w1": "1 is listed between the outer braces. It is no set here, so ⊆ does not apply.",
+  "eos.w2": "{1} is listed between the outer braces. An element of it is missing from the list, so ⊆ fails.",
+  "eos.w3": "{2} is listed between the outer braces. An element of it is missing from the list, so ⊆ fails.",
+  "eos.w4": "{1, 2} is listed between the outer braces. An element of it is missing from the list, so ⊆ fails.",
+  "eos.w5": "{a} is listed between the outer braces. An element of it is missing from the list, so ⊆ fails.",
+  "eos.w6": "4 is listed between the outer braces. It is no set here, so ⊆ does not apply.",
+  "eos.w7": "{∅} is listed between the outer braces. An element of it is missing from the list, so ⊆ fails.",
+  "eos.w8": "{3, 4} is listed between the outer braces. An element of it is missing from the list, so ⊆ fails.",
+  "eos.w9": "{1} is not listed between the outer braces. All of its own elements are, so ⊆ holds.",
+  "eos.w10": "{1, 2} is not listed between the outer braces. All of its own elements are, so ⊆ holds.",
+  "eos.w11": "∅ is not listed between the outer braces. It has no element that could be missing.",
+  "eos.w12": "∅ is not listed between the outer braces. It has no element that could be missing.",
+  "eos.w13": "{{1}} is not listed between the outer braces. All of its own elements are, so ⊆ holds.",
+  "eos.w14": "{∅} is not listed between the outer braces. All of its own elements are, so ⊆ holds.",
+  "eos.w15": "{a, b} is not listed between the outer braces. All of its own elements are, so ⊆ holds.",
+  "eos.w16": "{2, {3}} is not listed between the outer braces. All of its own elements are, so ⊆ holds.",
+  "eos.w17": "∅ is not listed between the outer braces. It has no element that could be missing.",
+  "eos.w18": "{1} is listed between the outer braces. Its own elements are listed too.",
+  "eos.w19": "∅ is listed between the outer braces. It has no element that could be missing.",
+  "eos.w20": "∅ is listed between the outer braces. It has no element that could be missing.",
+  "eos.w21": "{2} is listed between the outer braces. Its own elements are listed too.",
+  "eos.w22": "{∅} is listed between the outer braces. Its own elements are listed too.",
+  "eos.w23": "{a} is listed between the outer braces. Its own elements are listed too.",
+  "eos.w24": "{1, 2} is listed between the outer braces. Its own elements are listed too.",
+  "eos.w25": "∅ is listed between the outer braces. It has no element that could be missing.",
+  "eos.w26": "3 is not listed between the outer braces. It is no set here, so ⊆ does not apply.",
+  "eos.w27": "{3} is not listed between the outer braces. An element of it is missing from the list, so ⊆ fails.",
+  "eos.w28": "{1, 2} is not listed between the outer braces. An element of it is missing from the list, so ⊆ fails.",
+  "eos.w29": "{0} is not listed between the outer braces. An element of it is missing from the list, so ⊆ fails.",
+  "eos.w30": "1 is not listed between the outer braces. It is no set here, so ⊆ does not apply.",
+  "eos.w31": "{{1}} is not listed between the outer braces. An element of it is missing from the list, so ⊆ fails.",
+  "eos.w32": "{a, b} is not listed between the outer braces. An element of it is missing from the list, so ⊆ fails.",
+  "smn.i1": "How many elements does this set have? Tap one. Then tap the check mark.",
+  "smn.i1.why": "The items are 1 and {2, 3}.",
+  "smn.i2": "How many elements does this set have? Tap one. Then tap the check mark.",
+  "smn.i2.why": "Its one element is the empty set. A box with an empty box in it is not empty.",
+  "smn.i3": "How many elements does this set have? Tap one. Then tap the check mark.",
+  "smn.i3.why": "Three items stand between the outer braces, and they differ from one another.",
+  "smn.i4": "How many elements does this set have? Tap one. Then tap the check mark.",
+  "smn.i4.why": "{1, 1} is the same set as {1}. That leaves 1, {1} and {{1}}.",
+  "smn.i5": "Choose the sign that makes a true statement. Tap one. Then tap the check mark.",
+  "smn.i5.why": "3 is a number in the list. {3} ⊆ {3, 5} would be right as well, but with braces.",
+  "smn.i6": "How do you mend this with one small change? Tap one. Then tap the check mark.",
+  "smn.i6.why": "⊆ stands between two sets. {2} ⊆ {1, 2, 3} is true, and so is 2 ∈ {1, 2, 3}.",
+  "smn.i7": "Is the statement true? Tap one. Then tap the check mark.",
+  "smn.i7.why": "In a pair the first place and the second place mean different things. {2, 5} = {5, 2} is true.",
+  "smn.i8": "What does (2, 5) most likely mean? Tap one. Then tap the check mark.",
+  "smn.i8.why": "Here it is an open interval. The two solutions 2 and 5 would be written {2, 5}.",
+  "smn.i9": "Which one is an element of it? Tap one. Then tap the check mark.",
+  "smn.i9.why": "4.99 lies between 2 and 5. The borders are left out, and {3} is a set, not a number.",
+  "smn.i10": "How many elements do the two sets have? (real numbers) Tap one. Then tap the check mark.",
+  "smn.i10.why": "The interval holds every real number from 2 to 5. The braces hold just the two that are listed.",
+  "smn.i11": "Which list is it? Tap one. Then tap the check mark.",
+  "smn.i11.why": "≤ lets −2 in, < keeps 2 out.",
+  "smn.i12": "Which one is an element of it? Tap one. Then tap the check mark.",
+  "smn.i12.why": "x may be any real number here, also one with a decimal part. 2 is left out.",
+  "smn.i13": "Which list is it? Tap one. Then tap the check mark.",
+  "smn.i13.why": "Put 0, 1, 2 and 3 in for n and collect the results.",
+  "smn.i14": "Which way of writing fits this set? Tap one. Then tap the check mark.",
+  "smn.i14.why": "No real number has the square −1, so the set has no element at all.",
+  "smn.i15": "Which list is it? Tap one. Then tap the check mark.",
+  "smn.i15.why": "0² = 0 and 1² = 1, but (−1)² = 1 is not −1.",
+  "smn.i16": "How many elements does the set have? Tap one. Then tap the check mark.",
+  "smn.i16.why": "ℤ holds negative numbers too: −7, −1, 1, 7.",
+  "smn.i17": "What do the braces say, read strictly? Tap one. Then tap the check mark.",
+  "smn.i17.why": "Between braces stand the elements themselves. Write {a, e, i, o, u} or {x | x is a vowel}.",
+  "smn.i18": "What is the best answer? Tap one. Then tap the check mark.",
+  "smn.i18.why": "Both customs are in use. A careful text says which it follows, or writes “positive integers”.",
+  "smn.i19": "How are A and B related? Tap one. Then tap the check mark.",
+  "smn.i19.why": "The letter is only a placeholder inside the braces.",
+  "smn.i20": "What is wrong? Tap one. Then tap the check mark.",
+  "smn.i20.why": "The items are 1, 2 and 3. A ⊆ {1, 2, 3} is what is meant.",
+  "smn.i21": "Does x ∈ B follow? Tap one. Then tap the check mark.",
+  "smn.i21.why": "With A = {1}, A is an element of B, but 1 is not. For ⊆ the chain rule holds, for ∈ it does not.",
+  "smn.i22": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "smn.i22.why": "The third element is the set {6}. The number 6 is one level deeper.",
+  "smn.i23": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "smn.i23.why": "Being a subset does not make ∅ an element. The list shows only 1 and 2.",
+  "smn.i24": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "smn.i24.why": "3² = (−3)² = 9 and 4² = 16."
+ }
+}

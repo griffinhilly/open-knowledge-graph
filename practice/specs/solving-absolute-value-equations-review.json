@@ -1,0 +1,565 @@
+{
+ "topic": "solving-absolute-value-equations-review",
+ "learner": "self",
+ "understand": {
+  "dist": "|A| is the distance of A from zero, never negative",
+  "split": "|A| = c with c above 0: A = c or A = −c",
+  "zero": "c = 0 gives one case, c below 0 no solution",
+  "alone": "first get the bars alone",
+  "both": "|A| = |B|: A = B or A = −B",
+  "right": "if x also stands on the right side, a result may fail, because the right side would be negative: check each one"
+ },
+ "can": {
+  "work": {
+   "claim": "produce",
+   "does": "solves equations with something added inside the bars"
+  },
+  "work2": {
+   "claim": "produce",
+   "does": "solves equations with a number in front of x"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "counts solutions, solves equations with bars or x on both sides and throws out false ones"
+  },
+  "show": {
+   "claim": "explain",
+   "does": "finds the two solutions by steps on a number line and explains why a check may throw one out"
+  }
+ },
+ "errors": {
+  "accepts-a-negative-distance": {
+   "looks": "solves although the bars should be negative",
+   "suggests": "bars never give a number below 0",
+   "next": "read it as a distance"
+  },
+  "doubts-a-true-statement": {
+   "looks": "says no to a statement that holds",
+   "suggests": "one odd-looking case was taken for a failure",
+   "next": "test the statement with small numbers"
+  },
+  "expects-two-every-time": {
+   "looks": "says two without a look at the right side",
+   "suggests": "0 gives one, a negative number none",
+   "next": "what stands alone on the right?"
+  },
+  "is-put-off-by-a-minus": {
+   "looks": "sees a minus and says no",
+   "suggests": "the minus may stand outside the bars or inside them",
+   "next": "work both sides out"
+  },
+  "leaves-out-the-check": {
+   "looks": "keeps a number that does not fit",
+   "suggests": "the right side with x may be negative",
+   "next": "put each number into both sides"
+  },
+  "misses-the-real-slip": {
+   "looks": "names a step that is right",
+   "suggests": "the end was judged, not each line",
+   "next": "compare each line with the line above it"
+  },
+  "mixes-up-two-terms": {
+   "looks": "takes one term for its neighbor",
+   "suggests": "the two terms often stand side by side",
+   "next": "say in your own words what each term means"
+  },
+  "picks-an-example-outside-the-claim": {
+   "looks": "the example does not do what the claim starts from",
+   "suggests": "first the “if” part must be true",
+   "next": "check that part"
+  },
+  "picks-an-example-that-fits": {
+   "looks": "the number chosen agrees with the claim",
+   "suggests": "it must break the claim",
+   "next": "work out both sides"
+  },
+  "says-none-at-zero": {
+   "looks": "takes 0 for no solution",
+   "suggests": "one number is at distance 0 from any point",
+   "next": "for which x is the inside 0?"
+  },
+  "says-none-too-soon": {
+   "looks": "says there is no answer although there is one",
+   "suggests": "something unusual was taken for impossible",
+   "next": "put a few numbers in and look"
+  },
+  "sees-only-the-border-number": {
+   "looks": "finds one of many solutions",
+   "suggests": "the equation may hold for a whole stretch",
+   "next": "try a number on each side"
+  },
+  "splits-before-the-bars-are-alone": {
+   "looks": "makes the two cases too early",
+   "suggests": "the other numbers must leave that side first",
+   "next": "undo what stands outside the bars"
+  },
+  "takes-the-numbers-inside": {
+   "looks": "gives the numbers that stand in the bars",
+   "suggests": "they tell where the distance is measured from",
+   "next": "put your number in"
+  },
+  "turns-the-first-answer-around": {
+   "looks": "takes the opposite of the first solution",
+   "suggests": "the opposite belongs to the inside, not to x",
+   "next": "write the second case as an equation"
+  }
+ },
+ "tasks": [
+  {
+   "id": "two-cases",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "absSolve",
+   "items": 8,
+   "params": {
+    "forms": [
+     "shift"
+    ]
+   },
+   "about_facts": "typed answer: both numbers with a comma between them"
+  },
+  {
+   "id": "two-cases-with-a-number-in-front",
+   "can": "work2",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "absSolve",
+   "items": 8,
+   "params": {
+    "forms": [
+     "lead"
+    ]
+   },
+   "about_facts": "typed answer: both numbers with a comma between them"
+  },
+  {
+   "id": "does-each-one-fit",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "abv",
+    "items": [
+     {
+      "id": "i1",
+      "show": "|x + 4| = 0",
+      "a": "one",
+      "no": {
+       "two": "expects-two-every-time",
+       "none": "says-none-at-zero"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "|x| = −3",
+      "a": "none",
+      "no": {
+       "one": "accepts-a-negative-distance",
+       "two": "expects-two-every-time"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "|x − 1| + 5 = 2",
+      "a": "none",
+      "no": {
+       "two": "splits-before-the-bars-are-alone",
+       "one": "accepts-a-negative-distance"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "−|x| = −8",
+      "a": "two",
+      "no": {
+       "none": "is-put-off-by-a-minus",
+       "one": "finds-one-answer-only"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "2|x − 3| = 10",
+      "a": "8 and −2",
+      "no": {
+       "13 and −7": "splits-before-the-bars-are-alone",
+       "8 and −8": "turns-the-first-answer-around"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "|x| + 6 = 9",
+      "a": "3 and −3",
+      "no": {
+       "15 and −15": "does-the-same-instead-of-the-opposite",
+       "3 and −15": "splits-before-the-bars-are-alone"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "|x + 1| = |3x − 5|",
+      "a": "1 and 3",
+      "no": {
+       "only 3": "finds-one-answer-only",
+       "3 and −1": "turns-the-first-answer-around"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "|x − 2| = |x + 6|",
+      "a": "only −2",
+      "no": {
+       "2 and −6": "takes-the-numbers-inside",
+       "none": "says-none-too-soon"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "|x| = |−7|",
+      "a": "7 and −7",
+      "no": {
+       "only −7": "finds-one-answer-only",
+       "only 7": "finds-one-answer-only"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "|2x| = x + 6",
+      "a": "6 and −2",
+      "no": {
+       "only 6": "finds-one-answer-only",
+       "6 and −6": "turns-the-first-answer-around"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "|x| = 2x + 3",
+      "a": "only −1",
+      "no": {
+       "−1 and −3": "leaves-out-the-check",
+       "only −3": "leaves-out-the-check"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "|x + 1| = 2x",
+      "a": "only 1",
+      "no": {
+       "1 and −1/3": "leaves-out-the-check",
+       "only −1/3": "leaves-out-the-check"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "|x − 4| = x − 4",
+      "a": "every x from 4 up",
+      "no": {
+       "only 4": "sees-only-the-border-number",
+       "every number": "leaves-out-the-check"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "|x − 3| = 3 − x",
+      "a": "Yes, both sides are 2.",
+      "no": {
+       "No, 1 − 3 is negative.": "is-put-off-by-a-minus",
+       "No, only 3 does.": "sees-only-the-border-number"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“x is 4 away from −1”",
+      "a": "|x + 1| = 4",
+      "no": {
+       "|x − 1| = 4": "takes-the-wrong-sign",
+       "|x + 4| = 1": "swaps-the-two-numbers"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The solutions are 2 and 10.",
+      "a": "|x − 6| = 4",
+      "no": {
+       "|x − 4| = 6": "swaps-the-two-numbers",
+       "|x − 2| = 10": "takes-the-numbers-inside"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A bag should weigh 500 g. It may be 8 g off at most.",
+      "a": "|x − 500| = 8",
+      "no": {
+       "|x − 8| = 500": "swaps-the-two-numbers",
+       "|x| = 508": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Two towns lie at mile 20 and mile 50 of a road. A rest stop is as far from one as from the other.",
+      "a": "|x − 20| = |x − 50|",
+      "no": {
+       "|x − 20| = 50": "stops-one-step-early",
+       "|x + 20| = |x + 50|": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "|x − 3| = c",
+      "a": "c = 0",
+      "no": {
+       "c = 3": "takes-the-numbers-inside",
+       "c = −3": "accepts-a-negative-distance"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Graphs: y = |x| and the level line y = 5",
+      "a": "the solutions of |x| = 5",
+      "no": {
+       "the solutions of x = 5 only": "finds-one-answer-only",
+       "that |x| is above 5": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Graphs: y = |x − 2| and the level line y = −1",
+      "a": "The V is never below 0.",
+      "no": {
+       "The V opens downward.": "mixes-up-two-terms",
+       "The line is too short.": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: |2x − 1| = 9\nLine 2: 2x − 1 = 9\nLine 3: x = 5",
+      "a": "the case 2x − 1 = −9",
+      "no": {
+       "the case 2x + 1 = 9": "turns-the-first-answer-around",
+       "nothing, 5 is the solution": "finds-one-answer-only"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: |3x + 6| = −12\nLine 2: 3x + 6 = 12 or 3x + 6 = −12\nLine 3: x = 2 or x = −6",
+      "a": "Line 2: there is no case at all.",
+      "no": {
+       "Line 3: x is 6 or −2.": "blames-a-later-line",
+       "Nothing is wrong.": "leaves-out-the-check"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: |x + 5| = 7\nLine 2: x + 5 = 7, so x = 2\nLine 3: the other one is −2",
+      "a": "Line 3: turn 7, not the answer.",
+      "no": {
+       "Line 2: x is 12.": "does-the-same-instead-of-the-opposite",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: 3 + |x| = 10\nLine 2: 3 + x = 10 or 3 + x = −10\nLine 3: x = 7 or x = −13",
+      "a": "Line 2: get the bars alone first.",
+      "no": {
+       "Line 3: x is −7 and 13.": "blames-a-later-line",
+       "Nothing is wrong.": "leaves-out-the-check"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Gus: “|x + 3| is the same as |x| + 3.”",
+      "a": "x = −1",
+      "no": {
+       "x = 0": "picks-an-example-that-fits",
+       "x = 5": "picks-an-example-that-fits"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Pia: “If |a| = |b|, then a = b.”",
+      "a": "6 and −6",
+      "no": {
+       "6 and 6": "picks-an-example-that-fits",
+       "6 and −5": "picks-an-example-outside-the-claim"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Fay: “An answer with a minus is always false here.”",
+      "a": "|x + 9| = 2",
+      "no": {
+       "|x| = −2": "accepts-a-negative-distance",
+       "|x − 9| = 2": "picks-an-example-outside-the-claim"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "|x| = x",
+      "a": "for 0 and all above it",
+      "no": {
+       "for all numbers": "leaves-out-the-check",
+       "for 0 only": "sees-only-the-border-number"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "|5 − x| and |x − 5|",
+      "a": "They are always equal.",
+      "no": {
+       "They are opposites.": "doubts-a-true-statement",
+       "They are equal only at 5.": "sees-only-the-border-number"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-coins-one-middle",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "the distance of x − 3 from 0 is 5",
+      "m": "3",
+      "c": "5",
+      "s": "8 and −2",
+      "f": "the distance of x − 3 from 0 is 2x",
+      "k": "1",
+      "b": "−3"
+     },
+     {
+      "e": "the distance of x + 2 from 0 is 6",
+      "m": "−2",
+      "c": "6",
+      "s": "4 and −8",
+      "f": "the distance of x + 2 from 0 is 2x + 1",
+      "k": "1",
+      "b": "−1"
+     },
+     {
+      "e": "the distance of x − 1 from 0 is 7",
+      "m": "1",
+      "c": "7",
+      "s": "8 and −6",
+      "f": "the distance of x − 1 from 0 is 2x + 4",
+      "k": "−1",
+      "b": "−5"
+     },
+     {
+      "e": "the distance of x + 3 from 0 is 4",
+      "m": "−3",
+      "c": "4",
+      "s": "1 and −7",
+      "f": "the distance of x + 3 from 0 is 2x",
+      "k": "3",
+      "b": "−1"
+     }
+    ]
+   },
+   "materials": "a number line from −10 to 10 on paper, three coins or slips of paper",
+   "setup": "lay one coin on {m}",
+   "ask": "write with bars: {e} | lay the other two coins at distance {c} on both sides; read off the solutions ({s}) and put them into the equation | now a new one, with x on the right side too: {f}; write it with bars, then the two cases on paper and solve both | you get {k} and {b}; put each into the new equation, left side and right side apart | which one fails, and why can you see it from the right side alone? | write one rule: when is a check only a good habit, and when is it needed?",
+   "watch": [
+    {
+     "see": "your middle has the other sign",
+     "means": "the bars hold a difference: x + 2 is x − (−2)",
+     "next": "for which x is the inside 0?"
+    },
+    {
+     "see": "both numbers seem to fit",
+     "means": "the right side was not looked at",
+     "next": "work out the right side alone: is it below 0?"
+    },
+    {
+     "see": "{b} is thrown out",
+     "means": "each case gave a true step, but a distance can never be negative",
+     "next": "make an equation of this kind where both fit"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "first equations with bars, inequalities": "the algebra 1 pages absolute-value-equations and absolute-value-inequalities; this page takes bars or x on both sides"
+ },
+ "sources": [
+  "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-6-other-types-of-equations"
+ ],
+ "lines": {
+  "abv.i1": "How many solutions does it have? Tap one. Then tap the check mark.",
+  "abv.i1.why": "Only −4 is at distance 0.",
+  "abv.i2": "How many solutions does it have? Tap one. Then tap the check mark.",
+  "abv.i2.why": "A distance is never negative.",
+  "abv.i3": "How many solutions does it have? Tap one. Then tap the check mark.",
+  "abv.i3.why": "With the bars alone it says |x − 1| = −3.",
+  "abv.i4": "How many solutions does it have? Tap one. Then tap the check mark.",
+  "abv.i4.why": "Multiply by −1: |x| = 8, so 8 and −8.",
+  "abv.i5": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "abv.i5.why": "First divide by 2: |x − 3| = 5.",
+  "abv.i6": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "abv.i6.why": "First take 6 away: |x| = 3.",
+  "abv.i7": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "abv.i7.why": "x + 1 = 3x − 5 gives 3. x + 1 = −3x + 5 gives 1.",
+  "abv.i8": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "abv.i8.why": "−2 is halfway between 2 and −6. The other case, −2 = 6, has no solution.",
+  "abv.i9": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "abv.i9.why": "|−7| is 7, so |x| = 7.",
+  "abv.i10": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "abv.i10.why": "2 · 6 = 12 = 6 + 6, and |−4| = 4 = −2 + 6. Both fit.",
+  "abv.i11": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "abv.i11.why": "For −3 the right side is −3, and a distance is never that.",
+  "abv.i12": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "abv.i12.why": "For −1/3 the right side is −2/3, below 0.",
+  "abv.i13": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "abv.i13.why": "If x − 4 is 0 or more, the bars change nothing. For x = 0 it says 4 = −4.",
+  "abv.i14": "Does x = 1 solve it? Tap one. Then tap the check mark.",
+  "abv.i14.why": "|−2| = 2 and 3 − 1 = 2.",
+  "abv.i15": "Which equation says this? Tap one. Then tap the check mark.",
+  "abv.i15.why": "The distance from −1 is |x − (−1)|.",
+  "abv.i16": "Which equation has them? Tap one. Then tap the check mark.",
+  "abv.i16.why": "The middle is 6 and each is 4 away.",
+  "abv.i17": "Which equation gives the two limits? Tap one. Then tap the check mark.",
+  "abv.i17.why": "The limits are 492 g and 508 g, each 8 away from 500.",
+  "abv.i18": "Which equation finds it? Tap one. Then tap the check mark.",
+  "abv.i18.why": "Both distances are equal at mile 35.",
+  "abv.i19": "For which c is there just one solution? Tap one. Then tap the check mark.",
+  "abv.i19.why": "The distance 0 fits only the number 3.",
+  "abv.i20": "What do the crossing points show? Tap one. Then tap the check mark.",
+  "abv.i20.why": "The V meets the line at −5 and at 5.",
+  "abv.i21": "Why do they never cross? Tap one. Then tap the check mark.",
+  "abv.i21.why": "The lowest point of the V is at (2, 0).",
+  "abv.i22": "What is missing? Tap one. Then tap the check mark.",
+  "abv.i22.why": "It gives x = −4, and |−9| = 9.",
+  "abv.i23": "What went wrong? Tap one. Then tap the check mark.",
+  "abv.i23.why": "Bars are never −12. For x = 2 they give 12.",
+  "abv.i24": "What went wrong? Tap one. Then tap the check mark.",
+  "abv.i24.why": "x + 5 = −7 gives −12. |−2 + 5| is 3.",
+  "abv.i25": "What went wrong? Tap one. Then tap the check mark.",
+  "abv.i25.why": "|x| = 7, so 7 and −7. For −13 the left side is 16.",
+  "abv.i26": "Which x shows that Gus is wrong? Tap one. Then tap the check mark.",
+  "abv.i26.why": "|−1 + 3| is 2, but |−1| + 3 is 4. For 0 and above it fits.",
+  "abv.i27": "Which pair shows that Pia is wrong? Tap one. Then tap the check mark.",
+  "abv.i27.why": "They have the same distance from zero, yet they differ. The pair 6 and −5 has different distances.",
+  "abv.i28": "Which equation shows that Fay is wrong? Tap one. Then tap the check mark.",
+  "abv.i28.why": "−7 and −11 solve it. The result of the bars may not be negative; x may.",
+  "abv.i29": "For which numbers is it true? Tap one. Then tap the check mark.",
+  "abv.i29.why": "|−3| is 3, not −3.",
+  "abv.i30": "How do they compare? Tap one. Then tap the check mark.",
+  "abv.i30.why": "5 − x and x − 5 are opposites, so they have the same distance from zero."
+ }
+}

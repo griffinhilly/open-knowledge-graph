@@ -1,0 +1,193 @@
+{
+ "title": "Scatterplots and correlation",
+ "intro": "You are learning to read scatterplots and the correlation coefficient r. You also learn what a correlation does not show.",
+ "errors": {
+  "finds-the-wrong-slip": {
+   "means": "The line follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "May be a guess.",
+   "next": "Say in your own words what is asked."
+  },
+  "takes-the-slope-for-r": {
+   "means": "r measures closeness to a line, not its slope.",
+   "next": "Halve all y values: r stays."
+  },
+  "reads-zero-as-no-link": {
+   "means": "A curve can have r = 0.",
+   "next": "Draw the points."
+  },
+  "calls-a-curve-a-line": {
+   "means": "1 needs all points on one straight line.",
+   "next": "Compare the steps between neighbors."
+  },
+  "mixes-up-the-direction": {
+   "means": "Rising to the right is positive.",
+   "next": "Follow the points from left to right."
+  },
+  "turns-a-link-into-a-cause": {
+   "means": "Other explanations fit the same picture.",
+   "next": "Name a common cause and the reverse direction."
+  },
+  "rejects-the-link-altogether": {
+   "means": "The link is real information, for prediction too.",
+   "next": "Say what it does tell."
+  },
+  "overlooks-one-far-point": {
+   "means": "Cover the point and look again.",
+   "next": "Work it out without the point."
+  },
+  "misreads-the-size-of-r": {
+   "means": "Strength goes by the distance from 0.",
+   "next": "Drop the sign first."
+  },
+  "goes-beyond-the-data": {
+   "means": "Nothing is known there.",
+   "next": "Mark the range of the x values."
+  }
+ },
+ "tasks": {
+  "one-minus-one-or-zero": {
+   "title": "One, minus one, zero",
+   "about": "This checks that you can tell when r is exactly 1, −1 or 0."
+  },
+  "what-the-cloud-allows": {
+   "title": "What the cloud allows",
+   "about": "This checks that you can read plots and claims and find what does not follow."
+  },
+  "two-sets-one-r": {
+   "title": "Two sets, one r",
+   "materials": "paper with squares; a pencil; two colors",
+   "setup": "Set A: {a}\nSet B: {b}\nFor both, r is about 0.8 and the mean of x is 9.",
+   "say": "Before you draw: write what you expect the two plots to look like.\nDraw both, x from 0 to 20, y from 0 to 14.\nDescribe each one: direction, form, strength, points far off.\nThe best straight line is about y = 3 + 0.5x for both: draw it; for which set is it a good summary?\nCompare. Check afterwards: {c}.\nCover one point of your choice in each plot: which single point changes the picture most?\nFinish the sentence: “r = 0.8 tells me … but not …”.",
+   "watch": [
+    {
+     "see": "If you described both with the same words:",
+     "means": "You described the number r, not the plot.",
+     "next": "Cover the line and say what the points do."
+    },
+    {
+     "see": "If a point seems to be missing:",
+     "means": "Two values may lie close together.",
+     "next": "Count the points: there are 11 in each set."
+    },
+    {
+     "see": "If you ended with “r is useless”:",
+     "means": "It is a good short summary for a straight cloud without far points.",
+     "next": "Say which plot must be seen before you trust it."
+    }
+   ]
+  },
+  "your-own-cloud": {
+   "title": "Your own cloud",
+   "materials": "paper with squares; a pencil; {m}",
+   "setup": "Ten pairs: {p}",
+   "say": "Guess first: rising, falling or neither? Strong or weak?\nCollect ten pairs; write them in a table.\nDraw the plot; name each axis with its unit.\nGive your guess for r: near 1, 0.5, 0, −0.5 or −1?\nIf there is a point far off, check it; do not throw it away without a reason.\nWrite two different explanations for what you see, one of them without “x makes y”.\nWhat would you have to change or keep fixed to tell the two apart?",
+   "watch": [
+    {
+     "see": "If nearly all x values are alike:",
+     "means": "Then no trend can show.",
+     "next": "Add cases from the ends: very small and very large ones."
+    },
+    {
+     "see": "If there is no trend, though you expected one:",
+     "means": "That is a result too.",
+     "next": "Ask whether the ten cases were a poor choice."
+    },
+    {
+     "see": "If your explanation says that x makes y:",
+     "means": "It may be so, but the plot alone does not show it.",
+     "next": "Name something that could move both."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "rrr": "Sketch the points in your mind or on paper. What is the correlation coefficient r? Tap one. Then tap the check mark.",
+  "rrr.w1": "From point to point y rises by 2 for each step of 1 in x: all lie on one rising line. How steep it is does not count.",
+  "rrr.w2": "From point to point y rises by 1 for each step of 1 in x: all lie on one rising line. How steep it is does not count.",
+  "rrr.w3": "From point to point y rises by 0.5 for each step of 1 in x: all lie on one rising line. How steep it is does not count.",
+  "rrr.w4": "From point to point y rises by 3 for each step of 1 in x: all lie on one rising line. How steep it is does not count.",
+  "rrr.w5": "From point to point y rises by 100 for each step of 1 in x: all lie on one rising line. How steep it is does not count.",
+  "rrr.w6": "From point to point y rises by 0.25 for each step of 1 in x: all lie on one rising line. How steep it is does not count.",
+  "rrr.w7": "From point to point y rises by 0.5 for each step of 1 in x: all lie on one rising line. How steep it is does not count.",
+  "rrr.w8": "From point to point y rises by 0.1 for each step of 1 in x: all lie on one rising line. How steep it is does not count.",
+  "rrr.w9": "From point to point y falls by 2 for each step of 1 in x: all lie on one falling line.",
+  "rrr.w10": "From point to point y falls by 1 for each step of 1 in x: all lie on one falling line.",
+  "rrr.w11": "From point to point y falls by 0.5 for each step of 1 in x: all lie on one falling line.",
+  "rrr.w12": "From point to point y falls by 4 for each step of 1 in x: all lie on one falling line.",
+  "rrr.w13": "From point to point y falls by 100 for each step of 1 in x: all lie on one falling line.",
+  "rrr.w14": "From point to point y falls by 0.25 for each step of 1 in x: all lie on one falling line.",
+  "rrr.w15": "From point to point y falls by 0.25 for each step of 1 in x: all lie on one falling line.",
+  "rrr.w16": "From point to point y falls by 1 for each step of 1 in x: all lie on one falling line.",
+  "rrr.w17": "The left half and the right half cancel out: the best straight line is level, although the points may form a pattern.",
+  "rrr.w18": "The left half and the right half cancel out: the best straight line is level, although the points may form a pattern.",
+  "rrr.w19": "The left half and the right half cancel out: the best straight line is level, although the points may form a pattern.",
+  "rrr.w20": "The left half and the right half cancel out: the best straight line is level, although the points may form a pattern.",
+  "rrr.w21": "The left half and the right half cancel out: the best straight line is level, although the points may form a pattern.",
+  "rrr.w22": "The left half and the right half cancel out: the best straight line is level, although the points may form a pattern.",
+  "rrr.w23": "The left half and the right half cancel out: the best straight line is level, although the points may form a pattern.",
+  "rrr.w24": "The left half and the right half cancel out: the best straight line is level, although the points may form a pattern.",
+  "rrr.w25": "The points rise on the whole, but no single straight line holds them all. r is about 0.98.",
+  "rrr.w26": "The points rise on the whole, but no single straight line holds them all. r is about 0.96.",
+  "rrr.w27": "The points rise on the whole, but no single straight line holds them all. r is about 0.98.",
+  "rrr.w28": "The points fall on the whole, but no single straight line holds them all. r is about −0.93.",
+  "rrr.w29": "The points rise on the whole, but no single straight line holds them all. r is about 0.8.",
+  "rrr.w30": "The points fall on the whole, but no single straight line holds them all. r is about −0.95.",
+  "rrr.w31": "The points rise on the whole, but no single straight line holds them all. r is about 0.74.",
+  "rrr.w32": "The points fall on the whole, but no single straight line holds them all. r is about −0.98.",
+  "sct.i1": "What does it say? Tap one. Then tap the check mark.",
+  "sct.i1.why": "Strength goes by the distance from 0, direction by the sign.",
+  "sct.i2": "Which one follows a straight line more closely? Tap one. Then tap the check mark.",
+  "sct.i2.why": "0.7 is farther from 0 than 0.4.",
+  "sct.i3": "Which reading is right? Tap one. Then tap the check mark.",
+  "sct.i3.why": "r is neither a percent nor a slope.",
+  "sct.i4": "What happens to r between height and shoe size? Tap one. Then tap the check mark.",
+  "sct.i4.why": "r has no unit. Stretching an axis does not change how closely the points follow a line.",
+  "sct.i5": "What happens to r? Tap one. Then tap the check mark.",
+  "sct.i5.why": "x and y play the same part in r. The slope of a line would change.",
+  "sct.i6": "What is right? Tap one. Then tap the check mark.",
+  "sct.i6.why": "The left half falls, the right half rises, and they cancel.",
+  "sct.i7": "What is right? Tap one. Then tap the check mark.",
+  "sct.i7.why": "r is about 0.98. A high r does not prove that a line is the right form.",
+  "sct.i8": "What is r? Tap one. Then tap the check mark.",
+  "sct.i8.why": "y does not vary at all, and the formula would divide by 0.",
+  "sct.i9": "What will r most likely be? Tap one. Then tap the check mark.",
+  "sct.i9.why": "One far point can make a line out of nothing. Work out r with and without it.",
+  "sct.i10": "What do you know about their plots? Tap one. Then tap the check mark.",
+  "sct.i10.why": "Anscombe built such sets in 1973: a cloud along a line, a curve, a line with one far point, and one far point alone.",
+  "sct.i11": "What explains it best? Tap one. Then tap the check mark.",
+  "sct.i11.why": "A common cause: in the heat people buy ice cream, and more of them swim.",
+  "sct.i12": "What is the likeliest reason? Tap one. Then tap the check mark.",
+  "sct.i12.why": "The size of the fire stands behind both numbers.",
+  "sct.i13": "Which mistake would be “cause turned around”? Tap one. Then tap the check mark.",
+  "sct.i13.why": "The link is real, but the cause runs from the wind to the mill.",
+  "sct.i14": "What may be concluded? Tap one. Then tap the check mark.",
+  "sct.i14.why": "Age, health or stress may stand behind both. An experiment or more evidence is needed for a cause.",
+  "sct.i15": "Why does this say more about a cause? Tap one. Then tap the check mark.",
+  "sct.i15.why": "Other differences are spread over both groups by the coin.",
+  "sct.i16": "What is the best answer? Tap one. Then tap the check mark.",
+  "sct.i16.why": "Studies over many years, the amount smoked, falling risk after stopping and the chemistry of the smoke all point the same way.",
+  "sct.i17": "What is the best comment? Tap one. Then tap the check mark.",
+  "sct.i17.why": "Who searches long enough finds high values. Test the pair on new data.",
+  "sct.i18": "What may be behind it? Tap one. Then tap the check mark.",
+  "sct.i18.why": "Those who are weak in both are missing from the plot. That alone can make a falling cloud.",
+  "sct.i19": "What does the line say about age 30? Tap one. Then tap the check mark.",
+  "sct.i19.why": "20 more years times 6 cm would be 120 cm. The points end at 10, and people stop growing.",
+  "sct.i20": "What happens if you look at 9-year-olds only? Tap one. Then tap the check mark.",
+  "sct.i20.why": "Age stands behind both. With the age held fixed, little of the link is left.",
+  "sct.i21": "Which direction do you expect? Tap one. Then tap the check mark.",
+  "sct.i21.why": "The warmer it is, the less you heat.",
+  "sct.i22": "What does it say about two people in one country? Tap one. Then tap the check mark.",
+  "sct.i22.why": "A link between averages of groups need not hold for the people in a group.",
+  "sct.i23": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "sct.i23.why": "Young and old people may both need long, and those between be quick. Draw the points.",
+  "sct.i24": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "sct.i24.why": "2 is the slope. r is 1 and can never be more.",
+  "sct.i25": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "sct.i25.why": "You need no cause for a prediction, as long as the cases are of the same kind.",
+  "sct.i26": "What should you check first? Tap one. Then tap the check mark.",
+  "sct.i26.why": "Two groups with different averages give a high r, even if there is no trend inside either group."
+ }
+}

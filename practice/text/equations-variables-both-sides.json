@@ -1,0 +1,156 @@
+{
+ "title": "Equations with x on both sides",
+ "intro": "You are learning to solve equations with x on both sides, and to tell one solution, none and every number apart.",
+ "errors": {
+  "reads-no-x-as-zero": {
+   "means": "No x is left, so the line says nothing about the value of x.",
+   "next": "Ask whether the line that is left is true or false."
+  },
+  "takes-zero-for-none": {
+   "means": "Zero is a number and can solve an equation.",
+   "next": "Put 0 into both sides."
+  },
+  "mixes-up-none-and-all": {
+   "means": "A false line means no solution, and a true line means every number.",
+   "next": "Read the last line aloud and ask whether it is true."
+  },
+  "sees-the-next-step-only": {
+   "means": "That step comes later, but the balance was broken before it.",
+   "next": "Compare both sides with the line above."
+  },
+  "leaves-the-letter-out": {
+   "means": "The change comes again with every minute, so it needs the letter.",
+   "next": "Ask what happens after two minutes."
+  },
+  "takes-the-wrong-side-to-add": {
+   "means": "The 20 belongs to the smaller side, to make both equal.",
+   "next": "Put in 4 and see which side is larger."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim may have sounded right, but it was not tried.",
+   "next": "Put numbers in, or try one case."
+  },
+  "doubts-nothing": {
+   "means": "A line holds a mistake, though the work looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to that answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "gather-the-x-terms": {
+   "title": "Gather the x-terms",
+   "about": "This checks that you can solve with x on both sides. Type only the value of x, such as −3; 5/2 or an exact decimal is fine."
+  },
+  "find-the-line-that-breaks": {
+   "title": "Find the broken line",
+   "about": "This checks that you can find the line that does not follow."
+  },
+  "one-none-or-every-number": {
+   "title": "One, none or all",
+   "about": "This checks the three cases, equations for two offers, and slips."
+  },
+  "cups-on-both-sides": {
+   "title": "Cups on both sides",
+   "materials": "about 40 coins or beans, 7 cups you cannot see through, paper, a pencil, a ruler as the equals sign",
+   "setup": "First equation: {e}. A cup stands for x, and equal cups hide equal numbers. Left of the ruler: {l}. Right: {r}.",
+   "say": "1. Lay out both sides.\n2. Take the same from both sides, first cups, then coins, until only cups are on one side. Write each step.\n3. Share out the coins. How many belong under each cup? Check: {s}.\n4. Put that many under every cup in the first layout. Each side holds {k}.\n5. Now lay {f} and take the same cups from both sides. Can any number under them make both sides equal?\n6. Write one sentence: when does an equation have no solution?\n7. Change one number so that every number works. Say why.",
+   "watch": [
+    {
+     "see": "If you took cups from one side only:",
+     "means": "The two sides are not equal any more.",
+     "next": "Take the same number of cups from the other side."
+    },
+    {
+     "see": "If the two counts in the check differ:",
+     "means": "A step was not the same on both sides.",
+     "next": "Go back to the last layout where you are sure."
+    },
+    {
+     "see": "If you wrote x = 0 for the second equation:",
+     "means": "No cup is left, so nothing is said about x.",
+     "next": "Ask whether the two coin piles are equal."
+    },
+    {
+     "see": "If you made both coin piles equal in the last step:",
+     "means": "That is right, since the same on both sides fits every number.",
+     "next": "Test it with 1 and with 10 under each cup."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "bothx.i1": "What is x? Tap one. Then tap the check mark.",
+  "bothx.i1.why": "Take 2x and 3 from both sides: 3x = 12. Check: 23 = 23.",
+  "bothx.i2": "Which line can come next? Tap one. Then tap the check mark.",
+  "bothx.i2.why": "Take 3x from both sides. The −4 stays as it is.",
+  "bothx.i3": "What is x? Tap one. Then tap the check mark.",
+  "bothx.i3.why": "Take 2x from both sides: 9 = 3x. It is fine that x ends up on the right.",
+  "bothx.i4": "How many numbers solve it? Tap one. Then tap the check mark.",
+  "bothx.i4.why": "Taking 4x away leaves 1 = 6. That is false for every x.",
+  "bothx.i5": "How many numbers solve it? Tap one. Then tap the check mark.",
+  "bothx.i5.why": "Both sides are the same expression, so they agree for each x.",
+  "bothx.i6": "What is the solution? Tap one. Then tap the check mark.",
+  "bothx.i6.why": "Take 2x away: 3x = 0, and 0 / 3 = 0. Check: 0 = 0.",
+  "bothx.i7": "All x-terms have dropped out and this is left. What does it mean? Tap one. Then tap the check mark.",
+  "bothx.i7.why": "The line is false, and no choice of x can change that.",
+  "bothx.i8": "All x-terms have dropped out and this is left. What does it mean? Tap one. Then tap the check mark.",
+  "bothx.i8.why": "The line is true whatever x is.",
+  "bothx.i9": "This is the last line but one. What comes out? Tap one. Then tap the check mark.",
+  "bothx.i9.why": "Divide both sides by 3. Here x is still there, so it has a value.",
+  "bothx.i10": "Which number is x? Tap one. Then tap the check mark.",
+  "bothx.i10.why": "Add x to both sides: 6 = 2x. Check: 6 − 3 = 3.",
+  "bothx.i11": "Which x makes both sides equal? Tap one. Then tap the check mark.",
+  "bothx.i11.why": "Add 3x and 7 to both sides: 15 = 5x. Check: −1 = −1.",
+  "bothx.i12": "What is x? Tap one. Then tap the check mark.",
+  "bothx.i12.why": "Add 2x and take 13 away: −12 = 6x. Check: 5 = 5.",
+  "bothx.i13": "Half of a number and 3 make the number. Which one? Tap one. Then tap the check mark.",
+  "bothx.i13.why": "Take x/2 from both sides: 3 is half of x.",
+  "bothx.i14": "For which k does it have solutions? Tap one. Then tap the check mark.",
+  "bothx.i14.why": "Taking 9x away leaves 4 = k. Then every x works. Any other k gives a false line.",
+  "bothx.i15": "For which a is there no solution? Tap one. Then tap the check mark.",
+  "bothx.i15.why": "With a = 3 the x-terms cancel and 5 = 8 is left. With any other a they do not.",
+  "bothx.i16": "What did Kim forget? Tap one. Then tap the check mark.",
+  "bothx.i16.why": "What you do on the left you also do on the right. It should read 4x + 1 = 9.",
+  "bothx.i17": "Which step clears the x-term from the right side? Tap one. Then tap the check mark.",
+  "bothx.i17.why": "3x − 3x is 0. Taking 5x away would clear the left side.",
+  "bothx.i18": "You check the answer. What do the two sides give? Tap one. Then tap the check mark.",
+  "bothx.i18.why": "3 × (−4) + 5 = −7 and −4 − 3 = −7. So −4 is right.",
+  "bothx.i19": "When have both cost the same? Tap one. Then tap the check mark.",
+  "bothx.i19.why": "24 + 5x = 8x gives 24 = 3x. Both cost 64 dollars then.",
+  "bothx.i20": "Which is cheaper for 10 visits? Tap one. Then tap the check mark.",
+  "bothx.i20.why": "A costs 74 and B costs 80. Before visit 8 it is the other way around.",
+  "bothx.i21": "Which equation says when both hold the same? Tap one. Then tap the check mark.",
+  "bothx.i21.why": "Losing is minus, gaining is plus, each for t minutes. It happens at t = 6.",
+  "bothx.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "bothx.i22.why": "The −4 on the left is undone by adding 4, so 2x = 10 and x = 5.",
+  "bothx.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "bothx.i23.why": "The line 8 = 2 is false for every x, so no number solves it, not even 0.",
+  "bothx.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "bothx.i24.why": "Adding 2x and 4 gives line 2. Check: −1 = −1.",
+  "bothx.i25": "Multiply out. How many solutions are there? Tap one. Then tap the check mark.",
+  "bothx.i25.why": "6x + 2 can never equal 6x + 1.",
+  "bothx.i26": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "bothx.i26.why": "The right side is 4x + 6 + 1, the same as the left.",
+  "bothx.i27": "What will they find? Tap one. Then tap the check mark.",
+  "bothx.i27.why": "Ana gets 4x = 12, Ben −12 = −4x. Both say x = 3.",
+  "bothx.i28": "When is this true? Tap one. Then tap the check mark.",
+  "bothx.i28.why": "Only 0 is its own opposite. For 5 it would say −5 = 5.",
+  "bothx.i29": "Which right side makes every number a solution? Tap one. Then tap the check mark.",
+  "bothx.i29.why": "It must be the same expression, multiplied out.",
+  "bothx.i30": "Which equation says this? Tap one. Then tap the check mark.",
+  "bothx.i30.why": "The larger one is 6x. Add 20 to the smaller one to reach it. The number is 4.",
+  "bothx.i31": "What is x? Tap one. Then tap the check mark.",
+  "bothx.i31.why": "Taking 0.25x away gives 0.25x = 3, so x = 12. Check: 8 = 8."
+ }
+}

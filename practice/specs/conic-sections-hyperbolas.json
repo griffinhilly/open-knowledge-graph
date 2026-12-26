@@ -1,0 +1,582 @@
+{
+ "topic": "conic-sections-hyperbolas",
+ "learner": "self",
+ "understand": {
+  "def": "a hyperbola is all points whose distances to two foci differ by the same number, 2a",
+  "eq": "x²/a² − y²/b² = 1 opens left and right; y²/a² − x²/b² = 1 opens up and down",
+  "a": "a² stands under the positive part, whether it is larger or not",
+  "c": "c² = a² + b²: the foci lie farther out than the vertices",
+  "asym": "the diagonals of the box a by b are the asymptotes, lines the branches come closer and closer to",
+  "two": "it has two separate branches"
+ },
+ "can": {
+  "work": {
+   "claim": "produce",
+   "does": "finds how far the vertices are from the center"
+  },
+  "work2": {
+   "claim": "produce",
+   "does": "finds the longest side of a right triangle, as needed for c² = a² + b²"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "reads direction, box, asymptotes and foci and tells a hyperbola from an ellipse"
+  },
+  "show": {
+   "claim": "explain",
+   "does": "sketches a hyperbola from its box and tests points with a ruler"
+  }
+ },
+ "errors": {
+  "adds-without-squares": {
+   "looks": "adds a and b",
+   "suggests": "add the squares, then take the root",
+   "next": "square both first"
+  },
+  "draws-the-curve-too-soon": {
+   "looks": "begins without a guide",
+   "suggests": "the diagonals lead the hand",
+   "next": "box, diagonals, vertices, branches"
+  },
+  "forgets-the-center-here": {
+   "looks": "starts from (0, 0)",
+   "suggests": "count from the center",
+   "next": "mark it first"
+  },
+  "goes-by-the-larger-number": {
+   "looks": "takes the larger number for a",
+   "suggests": "the plus sign decides",
+   "next": "which part is positive?"
+  },
+  "lets-the-curve-cross-its-asymptote": {
+   "looks": "thinks they meet",
+   "suggests": "the gap shrinks but stays",
+   "next": "compare the two equations"
+  },
+  "miscounts-the-branches": {
+   "looks": "sees only one branch or puts them in the wrong place",
+   "suggests": "squares give a partner on the other side",
+   "next": "put in the opposite number"
+  },
+  "misses-the-real-slip": {
+   "looks": "names a step that is right",
+   "suggests": "the end was judged, not each line",
+   "next": "compare each line with the line above it"
+  },
+  "mixes-up-a-and-2a": {
+   "looks": "halves too early",
+   "suggests": "the difference is 2a",
+   "next": "then halve"
+  },
+  "mixes-up-two-terms": {
+   "looks": "takes one term for its neighbor",
+   "suggests": "the two terms often stand side by side",
+   "next": "say in your own words what each term means"
+  },
+  "overlooks-the-sign-between": {
+   "looks": "goes by the numbers below",
+   "suggests": "plus closes the curve, minus opens it",
+   "next": "look at the sign first"
+  },
+  "picks-an-equation-that-fits": {
+   "looks": "it agrees with the claim",
+   "suggests": "it must break the claim",
+   "next": "which number is under the plus part?"
+  },
+  "picks-no-hyperbola": {
+   "looks": "plus between the parts makes an ellipse",
+   "suggests": "the claim is about hyperbolas",
+   "next": "look at the sign"
+  },
+  "says-none-too-soon": {
+   "looks": "says there is no answer although there is one",
+   "suggests": "something unusual was taken for impossible",
+   "next": "put a few numbers in and look"
+  },
+  "slips-in-the-arithmetic": {
+   "looks": "the plan is right, one product or sum is off",
+   "suggests": "a step was done too fast in the head",
+   "next": "work the step out on paper again"
+  },
+  "subtracts-as-in-an-ellipse": {
+   "looks": "uses a² − b²",
+   "suggests": "the foci lie beyond the vertices, so c is more than a",
+   "next": "is your c more than a?"
+  },
+  "takes-the-box-for-the-curve-here": {
+   "looks": "gives a corner or edge of the box",
+   "suggests": "the box is only a help",
+   "next": "put the number in"
+  },
+  "takes-the-sum-for-the-difference": {
+   "looks": "adds the two distances",
+   "suggests": "a hyperbola keeps the difference",
+   "next": "subtract the smaller from the larger"
+  },
+  "takes-the-vertices": {
+   "looks": "gives the turning points",
+   "suggests": "the foci lie farther out",
+   "next": "work out c"
+  },
+  "turns-the-direction-around-here": {
+   "looks": "takes the other axis",
+   "suggests": "the vertices lie on the axis of the positive part",
+   "next": "put 0 in for the other letter"
+  },
+  "turns-the-slope-over": {
+   "looks": "takes across over up",
+   "suggests": "slope is up over across",
+   "next": "draw the box and go to its corner"
+  }
+ },
+ "tasks": [
+  {
+   "id": "vertex-distance",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "conic",
+   "items": 8,
+   "params": {
+    "forms": [
+     "hyperbola"
+    ]
+   },
+   "about_facts": "typed answer: a number; look for the part with the plus sign"
+  },
+  {
+   "id": "box-diagonal",
+   "can": "work2",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "rightTri",
+   "items": 8,
+   "params": {
+    "forms": [
+     "hyp"
+    ]
+   },
+   "about_facts": "typed answer: a number; in a hyperbola a and b are the short sides and c the longest"
+  },
+  {
+   "id": "box-first",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "hyp",
+    "items": [
+     {
+      "id": "i1",
+      "show": "x²/9 − y²/16 = 1",
+      "a": "to the left and right",
+      "no": {
+       "up and down": "goes-by-the-larger-number",
+       "to the right only": "miscounts-the-branches"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "y²/4 − x²/25 = 1",
+      "a": "up and down",
+      "no": {
+       "to the left and right": "goes-by-the-larger-number",
+       "up only": "miscounts-the-branches"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "x²/9 − y²/16 = 1",
+      "a": "5",
+      "no": {
+       "7": "adds-without-squares",
+       "√7": "subtracts-as-in-an-ellipse"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "x²/144 − y²/25 = 1",
+      "a": "13",
+      "no": {
+       "17": "adds-without-squares",
+       "√119": "subtracts-as-in-an-ellipse"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "y²/36 − x²/64 = 1",
+      "a": "(0, 10) and (0, −10)",
+      "no": {
+       "(10, 0) and (−10, 0)": "turns-the-direction-around-here",
+       "(0, 6) and (0, −6)": "takes-the-vertices"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "x²/9 − y²/16 = 1",
+      "a": "y = 4x/3 and y = −4x/3",
+      "no": {
+       "y = 3x/4 and y = −3x/4": "turns-the-slope-over",
+       "y = 16x/9 and y = −16x/9": "forgets-the-root"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "y²/4 − x²/25 = 1",
+      "a": "y = 2x/5 and y = −2x/5",
+      "no": {
+       "y = 5x/2 and y = −5x/2": "turns-the-slope-over",
+       "y = 4x/25 and y = −4x/25": "forgets-the-root"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "x² − y² = 1",
+      "a": "y = x and y = −x",
+      "no": {
+       "y = 1 and y = −1": "mixes-up-two-terms",
+       "x = 1 and x = −1": "takes-the-vertices"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "x²/9 + y²/16 = 1",
+      "a": "an ellipse",
+      "no": {
+       "a hyperbola": "overlooks-the-sign-between",
+       "a circle": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "x²/9 − y²/9 = 1",
+      "a": "a hyperbola",
+      "no": {
+       "a circle": "overlooks-the-sign-between",
+       "an ellipse": "overlooks-the-sign-between"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "x² + y² = 9",
+      "a": "a circle",
+      "no": {
+       "a hyperbola": "overlooks-the-sign-between",
+       "a parabola": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "y = x² − 9",
+      "a": "a parabola",
+      "no": {
+       "a hyperbola": "overlooks-the-sign-between",
+       "an ellipse": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "4x² − 9y² = 36",
+      "a": "3",
+      "no": {
+       "2": "turns-the-direction-around-here",
+       "9": "forgets-the-root"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "x²/16 − y²/9 = 1 and x = 0",
+      "a": "none",
+      "no": {
+       "0": "mixes-up-two-terms",
+       "3 and −3": "takes-the-box-for-the-curve-here"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "x²/16 − y²/9 = 1 and y = 0",
+      "a": "4 and −4",
+      "no": {
+       "only 4": "finds-one-answer-only",
+       "none": "says-none-too-soon"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "x²/16 − y²/9 = 1 and the point (5, 2.25)",
+      "a": "on the curve",
+      "no": {
+       "between the branches": "slips-in-the-arithmetic",
+       "on an asymptote": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A point of a branch is 13 from one focus and 5 from the other.",
+      "a": "8",
+      "no": {
+       "4": "mixes-up-a-and-2a",
+       "18": "takes-the-sum-for-the-difference"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“All points whose distances to F and G add up to 10”",
+      "a": "an ellipse",
+      "no": {
+       "a hyperbola": "takes-the-sum-for-the-difference",
+       "a circle": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“All points that are 4 closer to F than to G” (F and G are 10 apart)",
+      "a": "one branch around F",
+      "no": {
+       "both branches": "miscounts-the-branches",
+       "an ellipse": "takes-the-sum-for-the-difference"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You hear thunder 2 seconds earlier than your friend. Neither of you knows where the lightning struck.",
+      "a": "It is nearer to you by a fixed distance.",
+      "no": {
+       "It is at a fixed distance from you.": "mixes-up-two-terms",
+       "It is halfway between you and your friend.": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Tia: “In a hyperbola, a is always the larger number.”",
+      "a": "x²/4 − y²/9 = 1",
+      "no": {
+       "x²/9 − y²/4 = 1": "picks-an-equation-that-fits",
+       "x²/9 + y²/4 = 1": "picks-no-hyperbola"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Max: “The branches cross the asymptotes far out.”",
+      "a": "No, they only come nearer.",
+      "no": {
+       "Yes, far enough out.": "lets-the-curve-cross-its-asymptote",
+       "Yes, at the corners of the box.": "lets-the-curve-cross-its-asymptote"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "the center of a hyperbola",
+      "a": "both asymptotes",
+      "no": {
+       "both branches": "miscounts-the-branches",
+       "one branch": "miscounts-the-branches"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "(x − 1)²/9 − (y − 2)²/4 = 1",
+      "a": "(4, 2) and (−2, 2)",
+      "no": {
+       "(3, 0) and (−3, 0)": "forgets-the-center-here",
+       "(1, 5) and (1, −1)": "turns-the-direction-around-here"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: y²/9 − x²/16 = 1\nLine 2: a = 4, b = 3\nLine 3: vertices (4, 0) and (−4, 0)",
+      "a": "Line 2: a² stands under the y-part.",
+      "no": {
+       "Line 3: it must be (16, 0).": "blames-a-later-line",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: x²/25 − y²/144 = 1\nLine 2: c² = 144 − 25 = 119",
+      "a": "Line 2: add, do not subtract.",
+      "no": {
+       "Line 2: it must be 25 − 144.": "subtracts-as-in-an-ellipse",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "To sketch a hyperbola",
+      "a": "the box and its diagonals",
+      "no": {
+       "one of the two branches": "draws-the-curve-too-soon",
+       "a circle around the center": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "x²/a² − y²/b² = 1 with a fixed and b very large",
+      "a": "steep, almost upright",
+      "no": {
+       "flat, almost level": "turns-the-slope-over",
+       "closed like an oval": "overlooks-the-sign-between"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "xy = 12",
+      "a": "(3, 4) and (−3, −4)",
+      "no": {
+       "(3, 4) and (−3, 4)": "takes-the-wrong-sign",
+       "(6, 6) and (−6, −6)": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "x²/4 − y²/9 = −1",
+      "a": "up and down",
+      "no": {
+       "to the left and right": "turns-the-direction-around-here",
+       "nowhere, no point fits": "says-none-too-soon"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "box-and-branches",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "x²/9 − y²/16 = 1",
+      "v": "(3, 0) and (−3, 0)",
+      "p": "(5, 5.3)",
+      "s": "4/3",
+      "d": "6",
+      "w": "3 across and 4 up",
+      "f": "(5, 0) and (−5, 0)"
+     },
+     {
+      "e": "x²/16 − y²/9 = 1",
+      "v": "(4, 0) and (−4, 0)",
+      "p": "(5, 2.25)",
+      "s": "3/4",
+      "d": "8",
+      "w": "4 across and 3 up",
+      "f": "(5, 0) and (−5, 0)"
+     },
+     {
+      "e": "y²/9 − x²/16 = 1",
+      "v": "(0, 3) and (0, −3)",
+      "p": "(4, 4.2)",
+      "s": "3/4",
+      "d": "6",
+      "w": "4 across and 3 up",
+      "f": "(0, 5) and (0, −5)"
+     }
+    ]
+   },
+   "materials": "paper with squares, a pencil, a ruler",
+   "setup": "axes from −8 to 8, one centimeter or one square for each unit; the equation is {e}",
+   "ask": "which part is positive? mark the vertices ({v}) | draw the box, {w} from the center to each side, and its long diagonals (slopes {s} and −{s}) | work out one more point, such as {p}, and its mirror points | draw both branches: start at the vertex, come close to the diagonals, never touch them | mark the foci {f} | measure from {p} to both foci and subtract: about {d}, which is 2a | say in one sentence what is the same and what is different in an ellipse",
+   "watch": [
+    {
+     "see": "a branch touches or crosses a diagonal",
+     "means": "the branch bends too little near the end",
+     "next": "work out a point farther out and look on which side it lies"
+    },
+    {
+     "see": "the branches lie in the wrong two spaces",
+     "means": "the positive part was not looked for first",
+     "next": "put 0 for x, then 0 for y: which one gives real points?"
+    },
+    {
+     "see": "your difference is not quite {d}",
+     "means": "a ruler shows millimeters, not less",
+     "next": "a few millimeters are fine; try a second point"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "shifted equations with completing the square": "one item reads a shifted one; the rest trains on the circle page",
+  "measuring by sound": "one item only"
+ },
+ "sources": [
+  "https://openstax.org/books/algebra-and-trigonometry-2e/pages/12-2-the-hyperbola"
+ ],
+ "lines": {
+  "hyp.i1": "Which way does it open? Tap one. Then tap the check mark.",
+  "hyp.i1.why": "The part with x² is positive.",
+  "hyp.i2": "Which way does it open? Tap one. Then tap the check mark.",
+  "hyp.i2.why": "The part with y² is positive. That 25 is larger does not matter.",
+  "hyp.i3": "How far are the foci from the center? Tap one. Then tap the check mark.",
+  "hyp.i3.why": "c² = 9 + 16 = 25.",
+  "hyp.i4": "How far are the foci from the center? Tap one. Then tap the check mark.",
+  "hyp.i4.why": "c² = 144 + 25 = 169.",
+  "hyp.i5": "Where are the foci? Tap one. Then tap the check mark.",
+  "hyp.i5.why": "It opens up and down, and c² = 36 + 64.",
+  "hyp.i6": "What are the asymptotes? Tap one. Then tap the check mark.",
+  "hyp.i6.why": "The box is 3 across and 4 up, so its diagonals have the slopes 4/3 and −4/3.",
+  "hyp.i7": "What are the asymptotes? Tap one. Then tap the check mark.",
+  "hyp.i7.why": "The box is 5 across and 2 up.",
+  "hyp.i8": "What are the asymptotes? Tap one. Then tap the check mark.",
+  "hyp.i8.why": "a and b are both 1. The box is a square.",
+  "hyp.i9": "What kind of curve is it? Tap one. Then tap the check mark.",
+  "hyp.i9.why": "Plus between the parts, with two different numbers below.",
+  "hyp.i10": "What kind of curve is it? Tap one. Then tap the check mark.",
+  "hyp.i10.why": "The minus decides. Equal numbers only make the box a square.",
+  "hyp.i11": "What kind of curve is it? Tap one. Then tap the check mark.",
+  "hyp.i11.why": "Plus, and the same number for both parts.",
+  "hyp.i12": "What kind of curve is it? Tap one. Then tap the check mark.",
+  "hyp.i12.why": "Only x is squared.",
+  "hyp.i13": "How far are the vertices from the center? Tap one. Then tap the check mark.",
+  "hyp.i13.why": "Divide by 36: x²/9 − y²/4 = 1.",
+  "hyp.i14": "Which y belongs to it? Tap one. Then tap the check mark.",
+  "hyp.i14.why": "y² would have to be −9. The two branches leave the middle empty.",
+  "hyp.i15": "Which x belong to it? Tap one. Then tap the check mark.",
+  "hyp.i15.why": "x² = 16. These are the vertices.",
+  "hyp.i16": "Where does it lie? Tap one. Then tap the check mark.",
+  "hyp.i16.why": "25/16 − 5.0625/9 = 1.5625 − 0.5625 = 1.",
+  "hyp.i17": "What is 2a? Tap one. Then tap the check mark.",
+  "hyp.i17.why": "The difference is the same for all points: 13 − 5.",
+  "hyp.i18": "What kind of curve is it? Tap one. Then tap the check mark.",
+  "hyp.i18.why": "A sum gives a closed curve, a difference gives two open branches.",
+  "hyp.i19": "What do they form? Tap one. Then tap the check mark.",
+  "hyp.i19.why": "The other branch has the points that are 4 closer to G.",
+  "hyp.i20": "What do you know about the place? Tap one. Then tap the check mark.",
+  "hyp.i20.why": "Sound needs time. A fixed difference of distances gives one branch of a hyperbola.",
+  "hyp.i21": "Which equation shows that Tia is wrong? Tap one. Then tap the check mark.",
+  "hyp.i21.why": "a² = 4 stands under the positive part, and b² = 9 is larger.",
+  "hyp.i22": "Is Max right? Tap one. Then tap the check mark.",
+  "hyp.i22.why": "x² − y² = 0 on the lines y = x and y = −x, but 1 on the curve x² − y² = 1.",
+  "hyp.i23": "What passes through it? Tap one. Then tap the check mark.",
+  "hyp.i23.why": "The curve itself stays at least a away from the center.",
+  "hyp.i24": "What are the vertices? Tap one. Then tap the check mark.",
+  "hyp.i24.why": "From the center (1, 2) go 3 to the right and to the left.",
+  "hyp.i25": "What went wrong? Tap one. Then tap the check mark.",
+  "hyp.i25.why": "a = 3, and the vertices are (0, 3) and (0, −3).",
+  "hyp.i26": "What went wrong? Tap one. Then tap the check mark.",
+  "hyp.i26.why": "c² = 25 + 144 = 169, so c = 13. The foci lie beyond the vertices.",
+  "hyp.i27": "What do you draw first? Tap one. Then tap the check mark.",
+  "hyp.i27.why": "The diagonals show where the branches go. Then each branch starts at a vertex.",
+  "hyp.i28": "How do the branches look? Tap one. Then tap the check mark.",
+  "hyp.i28.why": "The box is narrow and tall, so its diagonals are steep.",
+  "hyp.i29": "Which points fit? Tap one. Then tap the check mark.",
+  "hyp.i29.why": "The product must be 12. This curve is a hyperbola too, with the axes as asymptotes.",
+  "hyp.i30": "Which way does it open? Tap one. Then tap the check mark.",
+  "hyp.i30.why": "Multiply by −1: y²/9 − x²/4 = 1."
+ }
+}

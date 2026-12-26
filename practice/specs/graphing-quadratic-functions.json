@@ -1,0 +1,571 @@
+{
+ "topic": "graphing-quadratic-functions",
+ "learner": "self",
+ "understand": {
+  "vertex": "the turning point lies at x = −b/(2a); put it in to find y",
+  "sym": "the graph is a mirror image of itself across the line through the vertex",
+  "open": "a above 0 opens up, a below 0 opens down; a far from 0 is narrow",
+  "cuts": "y-intercept c; x-intercepts are the solutions of f(x) = 0: two, one or none",
+  "plan": "vertex, direction, y-intercept and its mirror point, zeros: five points make the curve"
+ },
+ "can": {
+  "work": {
+   "claim": "produce",
+   "does": "works out the vertex from y = ax² + bx + c"
+  },
+  "work2": {
+   "claim": "produce",
+   "does": "reads zeros and vertex from a drawn graph"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "uses symmetry, direction and intercepts to plan and check a sketch"
+  },
+  "show": {
+   "claim": "explain",
+   "does": "draws a parabola from five planned points and checks it by folding"
+  }
+ },
+ "errors": {
+  "divides-by-a-only": {
+   "looks": "leaves out the 2, or the a",
+   "suggests": "divide by 2 times a",
+   "next": "write 2a below the line"
+  },
+  "doubts-a-true-statement": {
+   "looks": "says no to a statement that holds",
+   "suggests": "one odd-looking case was taken for a failure",
+   "next": "test the statement with small numbers"
+  },
+  "forgets-to-fit-the-number-in-front": {
+   "looks": "the zeros or the vertex fit, another point does not",
+   "suggests": "a stretches the curve",
+   "next": "put the extra point in"
+  },
+  "gives-where-instead-of-how-high": {
+   "looks": "mixes up x and y of the vertex",
+   "suggests": "x tells where, y tells how high",
+   "next": "put x into the rule"
+  },
+  "halves-or-gives-the-gap": {
+   "looks": "uses the distance, not the middle",
+   "suggests": "the middle is half of the sum",
+   "next": "check: is it equally far from both?"
+  },
+  "leaves-the-vertex-at-the-edge": {
+   "looks": "the points show one arm only",
+   "suggests": "plan the same number on both sides",
+   "next": "find x of the vertex first"
+  },
+  "mirrors-on-the-other-axis": {
+   "looks": "takes the y-axis",
+   "suggests": "opposite heights mirror up and down",
+   "next": "take one point of each"
+  },
+  "mirrors-on-the-wrong-line": {
+   "looks": "uses an axis instead of the line through the vertex",
+   "suggests": "the mirror line goes through the vertex",
+   "next": "how far is the point from that line?"
+  },
+  "misjudges-the-crossings": {
+   "looks": "does not put height and direction together",
+   "suggests": "where is the vertex, and which way does it open?",
+   "next": "make a rough sketch"
+  },
+  "misses-the-real-slip": {
+   "looks": "names a step that is right",
+   "suggests": "the end was judged, not each line",
+   "next": "compare each line with the line above it"
+  },
+  "mixes-up-above-and-below": {
+   "looks": "takes the wrong side of the axis",
+   "suggests": "the sign of a decides when there are no zeros",
+   "next": "what is y for a large x?"
+  },
+  "mixes-up-two-terms": {
+   "looks": "takes one term for its neighbor",
+   "suggests": "the two terms often stand side by side",
+   "next": "say in your own words what each term means"
+  },
+  "mixes-up-wide-and-narrow": {
+   "looks": "turns the effect of a around",
+   "suggests": "a large number makes it climb fast",
+   "next": "compare the heights at x = 1"
+  },
+  "picks-a-rule-that-does-not-decide": {
+   "looks": "it does not show what is asked",
+   "suggests": "look at vertex and zeros of the rule",
+   "next": "sketch it"
+  },
+  "reads-another-number-for-the-start": {
+   "looks": "takes a number that means something else",
+   "suggests": "at x = 0 only the last number is left",
+   "next": "put 0 in"
+  },
+  "stops-at-the-middle": {
+   "looks": "gives the middle for the far side",
+   "suggests": "the far side is as far again",
+   "next": "go the same way once more"
+  },
+  "takes-the-value-at-zero": {
+   "looks": "looks at x = 0",
+   "suggests": "the top lies halfway between the zeros",
+   "next": "find the zeros"
+  }
+ },
+ "tasks": [
+  {
+   "id": "turning-point-by-rule",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "quadratic",
+   "items": 8,
+   "params": {
+    "forms": [
+     "vertex"
+    ]
+   },
+   "about_facts": "typed answer: x and y with a comma between them"
+  },
+  {
+   "id": "zeros-from-the-graph",
+   "can": "work2",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "curveRead",
+   "items": 8,
+   "params": {
+    "forms": [
+     "zeros",
+     "vertex"
+    ]
+   },
+   "about_facts": "typed answer: two numbers with a comma between them"
+  },
+  {
+   "id": "plan-the-sketch",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "gqf",
+    "items": [
+     {
+      "id": "i1",
+      "show": "vertex (3, 1), and the point (5, 9) is on the parabola",
+      "a": "(1, 9)",
+      "no": {
+       "(−5, 9)": "mirrors-on-the-wrong-line",
+       "(5, −7)": "mirrors-on-the-wrong-line"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "y = x² − 8x + 5",
+      "a": "(8, 5)",
+      "no": {
+       "(−8, 5)": "takes-the-wrong-sign",
+       "(4, 5)": "stops-at-the-middle"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "zeros at x = −2 and x = 6",
+      "a": "2",
+      "no": {
+       "4": "halves-or-gives-the-gap",
+       "8": "halves-or-gives-the-gap"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "y = 2x² + 12x + 1",
+      "a": "−3",
+      "no": {
+       "3": "takes-the-wrong-sign",
+       "−6": "divides-by-a-only"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "y = −x² + 6x",
+      "a": "9",
+      "no": {
+       "3": "gives-where-instead-of-how-high",
+       "0": "takes-the-value-at-zero"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "y = x² + 4",
+      "a": "never",
+      "no": {
+       "once": "misjudges-the-crossings",
+       "twice": "misjudges-the-crossings"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "y = −x² + 4",
+      "a": "twice",
+      "no": {
+       "never": "misjudges-the-crossings",
+       "once": "misjudges-the-crossings"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "y = −(x − 5)²",
+      "a": "once",
+      "no": {
+       "never": "misjudges-the-crossings",
+       "twice": "misjudges-the-crossings"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "y = −3(x + 1)² − 2",
+      "a": "never",
+      "no": {
+       "twice": "misjudges-the-crossings",
+       "once": "misjudges-the-crossings"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "y = x² − 4x + 7",
+      "a": "at 7",
+      "no": {
+       "at −4": "reads-another-number-for-the-start",
+       "at 3": "reads-another-number-for-the-start"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "y = 5x² and y = 0.2x²",
+      "a": "y = 0.2x²",
+      "no": {
+       "y = 5x²": "mixes-up-wide-and-narrow",
+       "both alike": "mixes-up-wide-and-narrow"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "y = −4x² and y = 4x²",
+      "a": "mirror images across the x-axis",
+      "no": {
+       "one is wider than the other": "mixes-up-wide-and-narrow",
+       "mirror images across the y-axis": "mirrors-on-the-other-axis"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "y = x² − 2x − 3",
+      "a": "−1, 0, 1, 2, 3",
+      "no": {
+       "0, 1, 2, 3, 4": "leaves-the-vertex-at-the-edge",
+       "1, 2, 3, 4, 5": "leaves-the-vertex-at-the-edge"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "points (0, 3), (1, 0), (2, −1), (3, 0), (4, 3)",
+      "a": "y = x² − 4x + 3",
+      "no": {
+       "y = x² + 4x + 3": "takes-the-wrong-sign",
+       "y = x² − 3": "reads-another-number-for-the-start"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "zeros 1 and 5, and it goes through (0, 10)",
+      "a": "y = 2(x − 1)(x − 5)",
+      "no": {
+       "y = (x − 1)(x − 5)": "forgets-to-fit-the-number-in-front",
+       "y = 10(x − 1)(x − 5)": "forgets-to-fit-the-number-in-front"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "vertex (2, −3), and it goes through (0, 5)",
+      "a": "y = 2(x − 2)² − 3",
+      "no": {
+       "y = (x − 2)² − 3": "forgets-to-fit-the-number-in-front",
+       "y = 2(x + 2)² − 3": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You know the vertex and one more point beside it.",
+      "a": "Yes, only a is missing, and it follows.",
+      "no": {
+       "No, three points are always needed.": "doubts-a-true-statement",
+       "No, a can still be anything.": "doubts-a-true-statement"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Ana: “The vertex is where the graph meets the y-axis.”",
+      "a": "y = 3x² + 1",
+      "no": {
+       "y = x² + 2x": "picks-a-rule-that-does-not-decide",
+       "y = (x − 1)²": "picks-a-rule-that-does-not-decide"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Ivo: “If a is above 0, there are always two zeros.”",
+      "a": "y = x² + 1",
+      "no": {
+       "y = x² − 1": "picks-a-rule-that-does-not-decide",
+       "y = x² − x": "picks-a-rule-that-does-not-decide"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A jet of water follows y = −0.5x² + 3x, with x and y in feet. It starts at x = 0.",
+      "a": "6 feet",
+      "no": {
+       "3 feet": "stops-at-the-middle",
+       "4.5 feet": "gives-where-instead-of-how-high"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A jet of water follows y = −0.5x² + 3x, with x and y in feet.",
+      "a": "4.5 feet",
+      "no": {
+       "3 feet": "gives-where-instead-of-how-high",
+       "6 feet": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A fence of 20 meters makes three sides of a garden; a wall is the fourth. The area is x(20 − 2x).",
+      "a": "5",
+      "no": {
+       "10": "stops-at-the-middle",
+       "20/3": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The zeros have a root: 2 + √3 and 2 − √3.",
+      "a": "2",
+      "no": {
+       "√3": "mixes-up-two-terms",
+       "4": "halves-or-gives-the-gap"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "b² − 4ac = −4 and a = −1",
+      "a": "wholly below the x-axis",
+      "no": {
+       "wholly above the x-axis": "mixes-up-above-and-below",
+       "on both sides of it": "misjudges-the-crossings"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: y = x² + 6x + 5\nLine 2: vertex at x = 3\nLine 3: y = 9 + 18 + 5 = 32",
+      "a": "Line 2: it is −6 / 2 = −3.",
+      "no": {
+       "Line 3: 9 + 18 + 5 is 27.": "blames-a-later-line",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: y = −x² + 2x + 3 at x = −1\nLine 2: y = 1 − 2 + 3\nLine 3: y = 2",
+      "a": "Line 2: −(−1)² is −1.",
+      "no": {
+       "Line 2: 2 · (−1) is 2.": "loses-the-minus",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A table holds (1, 4), (2, 1), (3, 0), (4, 1), (5, 6).",
+      "a": "(5, 6)",
+      "no": {
+       "(4, 1)": "mirrors-on-the-wrong-line",
+       "(1, 4)": "mirrors-on-the-wrong-line"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You join five points of a parabola with a ruler.",
+      "a": "A parabola has no corners or straight parts.",
+      "no": {
+       "Five points are too few to see a curve.": "mixes-up-two-terms",
+       "Nothing, that is how it looks.": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "y = x² + 6x + 9",
+      "a": "one zero, at −3",
+      "no": {
+       "two zeros, 3 and −3": "misjudges-the-crossings",
+       "one zero, at 9": "reads-another-number-for-the-start"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "f(1) = 4 and f(7) = 4 for a quadratic function f.",
+      "a": "4",
+      "no": {
+       "3": "halves-or-gives-the-gap",
+       "1": "mixes-up-two-terms"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fold-the-parabola",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "y = x² − 4x + 1",
+      "v": "(2, −3)",
+      "y": "(0, 1)",
+      "m": "(4, 1)",
+      "p": "(1, −2) and (3, −2)",
+      "z": "about 0.3 and 3.7"
+     },
+     {
+      "f": "y = x² + 2x − 4",
+      "v": "(−1, −5)",
+      "y": "(0, −4)",
+      "m": "(−2, −4)",
+      "p": "(1, −1) and (−3, −1)",
+      "z": "about 1.2 and −3.2"
+     },
+     {
+      "f": "y = −x² + 6x − 4",
+      "v": "(3, 5)",
+      "y": "(0, −4)",
+      "m": "(6, −4)",
+      "p": "(2, 4) and (4, 4)",
+      "z": "about 0.8 and 5.2"
+     },
+     {
+      "f": "y = −x² − 2x + 5",
+      "v": "(−1, 6)",
+      "y": "(0, 5)",
+      "m": "(−2, 5)",
+      "p": "(1, 2) and (−3, 2)",
+      "z": "about 1.4 and −3.4"
+     }
+    ]
+   },
+   "materials": "paper with squares, a pencil",
+   "setup": "axes from −7 to 7; the rule is {f}",
+   "ask": "before you work anything out: does it open up or down? | find the vertex and mark it ({v}) | mark the point on the y-axis ({y}) and its mirror point ({m}) | find two more points, one on each side ({p}) and draw a smooth curve | fold the paper along the upright line through the vertex and hold it up: do both arms meet? | read the zeros from the drawing, then work them out with the formula: {z} | say which of your steps would show you a wrong sign",
+   "watch": [
+    {
+     "see": "one arm is steeper than the other",
+     "means": "one point was worked out with a wrong sign",
+     "next": "put each x into the rule again, with parentheses"
+    },
+    {
+     "see": "the curve has a point at the bottom or top",
+     "means": "the vertex is round, not a corner",
+     "next": "work out two points very near the vertex, half a step away"
+    },
+    {
+     "see": "the arms meet when you fold",
+     "means": "both sides of a parabola are equal: x and its mirror partner give the same y",
+     "next": "how many points could you save next time?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "vertex form, first steps": "the algebra 1 pages vertex-form and graphing-quadratics; here the sketch is planned from the long form"
+ },
+ "sources": [
+  "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-1-quadratic-functions"
+ ],
+ "lines": {
+  "gqf.i1": "Which point must lie on it too? Tap one. Then tap the check mark.",
+  "gqf.i1.why": "5 is 2 to the right of 3. So 1, 2 to the left, has the same height.",
+  "gqf.i2": "The point (0, 5) is on it. What is its mirror point? Tap one. Then tap the check mark.",
+  "gqf.i2.why": "The middle is x = 4, so 0 goes to 8.",
+  "gqf.i3": "What is x at the vertex? Tap one. Then tap the check mark.",
+  "gqf.i3.why": "Halfway between them: (−2 + 6) / 2.",
+  "gqf.i4": "What is x at the vertex? Tap one. Then tap the check mark.",
+  "gqf.i4.why": "−12 / (2 · 2) = −3.",
+  "gqf.i5": "What is the highest value of y? Tap one. Then tap the check mark.",
+  "gqf.i5.why": "It lies at x = 3: −9 + 18.",
+  "gqf.i6": "How often does it cross or touch the x-axis? Tap one. Then tap the check mark.",
+  "gqf.i6.why": "The lowest point is (0, 4), and the curve opens up.",
+  "gqf.i7": "How often does it cross or touch the x-axis? Tap one. Then tap the check mark.",
+  "gqf.i7.why": "The highest point (0, 4) is above the axis, and the curve opens down. It crosses at 2 and −2.",
+  "gqf.i8": "How often does it cross or touch the x-axis? Tap one. Then tap the check mark.",
+  "gqf.i8.why": "The vertex (5, 0) lies on the axis.",
+  "gqf.i9": "How often does it cross or touch the x-axis? Tap one. Then tap the check mark.",
+  "gqf.i9.why": "The highest point is (−1, −2), below the axis.",
+  "gqf.i10": "Where does it cross the y-axis? Tap one. Then tap the check mark.",
+  "gqf.i10.why": "At x = 0 only the 7 is left. 3 is the height of the vertex.",
+  "gqf.i11": "Which one is wider? Tap one. Then tap the check mark.",
+  "gqf.i11.why": "At x = 1 one is at 5, the other only at 0.2. The slow one is wide.",
+  "gqf.i12": "How do they compare? Tap one. Then tap the check mark.",
+  "gqf.i12.why": "Each height is turned into its opposite.",
+  "gqf.i13": "Which five x give a good sketch? Tap one. Then tap the check mark.",
+  "gqf.i13.why": "The vertex is at x = 1. Two on each side show both arms, and here even the zeros.",
+  "gqf.i14": "Which rule fits? Tap one. Then tap the check mark.",
+  "gqf.i14.why": "Zeros 1 and 3: (x − 1)(x − 3).",
+  "gqf.i15": "Which rule fits? Tap one. Then tap the check mark.",
+  "gqf.i15.why": "Without the 2 it would cross the y-axis at 5.",
+  "gqf.i16": "Which rule fits? Tap one. Then tap the check mark.",
+  "gqf.i16.why": "a · 4 − 3 = 5 gives a = 2. The rule with x + 2 has its vertex at −2.",
+  "gqf.i17": "Is the parabola y = a(x − h)² + k fixed? Tap one. Then tap the check mark.",
+  "gqf.i17.why": "The vertex gives h and k. The point gives one equation for a.",
+  "gqf.i18": "Which rule fits Ana’s claim? Tap one. Then tap the check mark.",
+  "gqf.i18.why": "That happens only if b = 0. The other two have their vertices at x = −1 and x = 1.",
+  "gqf.i19": "Which rule shows that Ivo is wrong? Tap one. Then tap the check mark.",
+  "gqf.i19.why": "It opens up and begins at height 1, so it never comes down to 0.",
+  "gqf.i20": "How far away does it land? Tap one. Then tap the check mark.",
+  "gqf.i20.why": "−0.5x(x − 6) = 0 at x = 0 and x = 6.",
+  "gqf.i21": "How high does it get? Tap one. Then tap the check mark.",
+  "gqf.i21.why": "Halfway, at x = 3: −4.5 + 9.",
+  "gqf.i22": "Which x gives the most area? Tap one. Then tap the check mark.",
+  "gqf.i22.why": "The zeros are 0 and 10, and the vertex is halfway. The area is 50.",
+  "gqf.i23": "What is x at the vertex? Tap one. Then tap the check mark.",
+  "gqf.i23.why": "They lie √3 to the left and right of 2.",
+  "gqf.i24": "Where does the graph lie? Tap one. Then tap the check mark.",
+  "gqf.i24.why": "It never meets the axis, and it opens down.",
+  "gqf.i25": "What went wrong? Tap one. Then tap the check mark.",
+  "gqf.i25.why": "The vertex is (−3, −4). A lowest point above the 5 at x = 0 cannot be.",
+  "gqf.i26": "What went wrong? Tap one. Then tap the check mark.",
+  "gqf.i26.why": "Square first, then turn the sign: −1 − 2 + 3 = 0.",
+  "gqf.i27": "Which point does not fit a parabola with vertex (3, 0)? Tap one. Then tap the check mark.",
+  "gqf.i27.why": "(1, 4) and (5, 4) must be mirror points. y = (x − 3)² gives 4. The other points all fit it.",
+  "gqf.i28": "What is wrong with the picture? Tap one. Then tap the check mark.",
+  "gqf.i28.why": "Between two points the graph goes on bending.",
+  "gqf.i29": "What do you find when you look for the zeros? Tap one. Then tap the check mark.",
+  "gqf.i29.why": "(x + 3)² is 0 only at −3. The vertex lies on the axis.",
+  "gqf.i30": "What is x at the vertex? Tap one. Then tap the check mark.",
+  "gqf.i30.why": "Equal heights lie equally far from the middle: (1 + 7) / 2."
+ }
+}

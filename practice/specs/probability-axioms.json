@@ -1,0 +1,914 @@
+{
+ "topic": "probability-axioms",
+ "learner": "self",
+ "understand": {
+  "axioms": "P(A) ≥ 0 for every event; P(S) = 1; for disjoint events the probabilities add (for infinitely many disjoint events in a row too)",
+  "follows": "P(∅) = 0, P(Aᶜ) = 1 − P(A), P(A) ≤ 1, P(A) ≤ P(B) if A ⊆ B, P(A ∪ B) = P(A) + P(B) − P(A ∩ B)",
+  "apart": "disjoint: cannot both happen, P(A ∩ B) = 0; independent: P(A ∩ B) = P(A) · P(B). Two events that both have a positive probability cannot be both",
+  "limit": "the axioms say which assignments are possible, not which one fits a real die"
+ },
+ "can": {
+  "model": {
+   "claim": "recognize",
+   "does": "tells which axiom an assignment of probabilities breaks"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "works out probabilities from the axioms and finds the error in an argument"
+  },
+  "prove": {
+   "claim": "explain",
+   "does": "proves a rule from the axioms alone"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "makes an unfair model that keeps all axioms"
+  }
+ },
+ "errors": {
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "claims-too-much": {
+   "looks": "takes more from the facts than they hold",
+   "suggests": "a true special case may have been taken for a rule",
+   "next": "look for one case in which the facts hold and the claim fails"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "overlooks-a-negative-value": {
+   "looks": "takes a total of 1 as enough",
+   "suggests": "a value below 0 can hide in a total of 1",
+   "next": "look at every single value before you add"
+  },
+  "does-not-check-the-total": {
+   "looks": "sees nothing wrong although the values do not add up to 1",
+   "suggests": "each value alone looked possible",
+   "next": "add the probabilities of all outcomes"
+  },
+  "does-not-check-the-parts": {
+   "looks": "overlooks or invents a clash between a union and its parts",
+   "suggests": "the union was not compared with the sum of its disjoint parts",
+   "next": "add the parts that share no outcome, then compare"
+  },
+  "adds-although-they-overlap": {
+   "looks": "adds two probabilities of events that share outcomes",
+   "suggests": "the shared part is then counted twice",
+   "next": "take the shared part away once"
+  },
+  "mixes-up-disjoint-and-independent": {
+   "looks": "multiplies or treats disjoint events as independent",
+   "suggests": "both words sound like “nothing to do with each other”",
+   "next": "ask first: can both happen at once?"
+  },
+  "turns-the-relation-around": {
+   "looks": "gives the opposite event or the wrong direction",
+   "suggests": "the smaller event has the smaller probability",
+   "next": "draw the events as one circle inside another"
+  },
+  "expects-equal-chances": {
+   "looks": "takes all outcomes as equally likely",
+   "suggests": "the axioms do not ask for that",
+   "next": "read which values are given"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-axiom-breaks",
+   "can": "model",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "ax",
+    "groups": {
+     "o": "none: all three can hold",
+     "n": "Axiom 1: a value is below 0",
+     "t": "Axiom 2: P(S) is not 1",
+     "a": "Axiom 3: disjoint parts do not add up"
+    },
+    "items": [
+     {
+      "t": "Single outcomes: P(a) = 0.5, P(b) = 0.3, P(c) = 0.2",
+      "g": "o",
+      "w": "w1",
+      "e": {
+       "n": "overlooks-a-negative-value",
+       "t": "does-not-check-the-total",
+       "a": "does-not-check-the-parts"
+      }
+     },
+     {
+      "t": "Single outcomes: P(a) = 0, P(b) = 1, P(c) = 0",
+      "g": "o",
+      "w": "w2",
+      "e": {
+       "n": "overlooks-a-negative-value",
+       "t": "does-not-check-the-total",
+       "a": "does-not-check-the-parts"
+      }
+     },
+     {
+      "t": "Single outcomes: P(rain) = 0.15, P(snow) = 0.05, P(dry) = 0.8",
+      "g": "o",
+      "w": "w3",
+      "e": {
+       "n": "overlooks-a-negative-value",
+       "t": "does-not-check-the-total",
+       "a": "does-not-check-the-parts"
+      }
+     },
+     {
+      "t": "Single outcomes: P(heads) = 0.7, P(tails) = 0.3",
+      "g": "o",
+      "w": "w4",
+      "e": {
+       "n": "overlooks-a-negative-value",
+       "t": "does-not-check-the-total",
+       "a": "does-not-check-the-parts"
+      }
+     },
+     {
+      "t": "Single outcomes: P(1) = 0.4, P(2) = 0.3, P(3) = 0.2, P(4) = 0.1",
+      "g": "o",
+      "w": "w5",
+      "e": {
+       "n": "overlooks-a-negative-value",
+       "t": "does-not-check-the-total",
+       "a": "does-not-check-the-parts"
+      }
+     },
+     {
+      "t": "Single outcomes: P(w) = 0.25, P(x) = 0.25, P(y) = 0.5, P(z) = 0",
+      "g": "o",
+      "w": "w6",
+      "e": {
+       "n": "overlooks-a-negative-value",
+       "t": "does-not-check-the-total",
+       "a": "does-not-check-the-parts"
+      }
+     },
+     {
+      "t": "Single outcomes: P(a) = 0.6, P(b) = 0.5, P(c) = −0.1",
+      "g": "n",
+      "w": "w7",
+      "e": {
+       "o": "overlooks-a-negative-value",
+       "t": "overlooks-a-negative-value",
+       "a": "does-not-check-the-parts"
+      }
+     },
+     {
+      "t": "Single outcomes: P(win) = 1.2, P(draw) = 0, P(lose) = −0.2",
+      "g": "n",
+      "w": "w8",
+      "e": {
+       "o": "overlooks-a-negative-value",
+       "t": "overlooks-a-negative-value",
+       "a": "does-not-check-the-parts"
+      }
+     },
+     {
+      "t": "Single outcomes: P(1) = 0.5, P(2) = 0.5, P(3) = 0.25, P(4) = −0.25",
+      "g": "n",
+      "w": "w9",
+      "e": {
+       "o": "overlooks-a-negative-value",
+       "t": "overlooks-a-negative-value",
+       "a": "does-not-check-the-parts"
+      }
+     },
+     {
+      "t": "Single outcomes: P(heads) = 1.1, P(tails) = −0.1",
+      "g": "n",
+      "w": "w10",
+      "e": {
+       "o": "overlooks-a-negative-value",
+       "t": "overlooks-a-negative-value",
+       "a": "does-not-check-the-parts"
+      }
+     },
+     {
+      "t": "Single outcomes: P(red) = 0.45, P(blue) = −0.05, P(green) = 0.6",
+      "g": "n",
+      "w": "w11",
+      "e": {
+       "o": "overlooks-a-negative-value",
+       "t": "overlooks-a-negative-value",
+       "a": "does-not-check-the-parts"
+      }
+     },
+     {
+      "t": "Single outcomes: P(w) = −0.3, P(x) = 0.4, P(y) = 0.4, P(z) = 0.5",
+      "g": "n",
+      "w": "w12",
+      "e": {
+       "o": "overlooks-a-negative-value",
+       "t": "overlooks-a-negative-value",
+       "a": "does-not-check-the-parts"
+      }
+     },
+     {
+      "t": "Single outcomes: P(a) = −1, P(b) = 1, P(c) = 1",
+      "g": "n",
+      "w": "w13",
+      "e": {
+       "o": "overlooks-a-negative-value",
+       "t": "overlooks-a-negative-value",
+       "a": "does-not-check-the-parts"
+      }
+     },
+     {
+      "t": "Single outcomes: P(bus) = 0.8, P(bike) = 0.35, P(foot) = −0.15",
+      "g": "n",
+      "w": "w14",
+      "e": {
+       "o": "overlooks-a-negative-value",
+       "t": "overlooks-a-negative-value",
+       "a": "does-not-check-the-parts"
+      }
+     },
+     {
+      "t": "Single outcomes: P(a) = 0.5, P(b) = 0.4, P(c) = 0.2",
+      "g": "t",
+      "w": "w15",
+      "e": {
+       "o": "does-not-check-the-total",
+       "n": "overlooks-a-negative-value",
+       "a": "does-not-check-the-parts"
+      }
+     },
+     {
+      "t": "Single outcomes: P(win) = 0.4, P(draw) = 0.1, P(lose) = 0.4",
+      "g": "t",
+      "w": "w16",
+      "e": {
+       "o": "does-not-check-the-total",
+       "n": "overlooks-a-negative-value",
+       "a": "does-not-check-the-parts"
+      }
+     },
+     {
+      "t": "Single outcomes: P(1) = 0.3, P(2) = 0.3, P(3) = 0.3, P(4) = 0.3",
+      "g": "t",
+      "w": "w17",
+      "e": {
+       "o": "does-not-check-the-total",
+       "n": "overlooks-a-negative-value",
+       "a": "does-not-check-the-parts"
+      }
+     },
+     {
+      "t": "Single outcomes: P(heads) = 0.6, P(tails) = 0.6",
+      "g": "t",
+      "w": "w18",
+      "e": {
+       "o": "does-not-check-the-total",
+       "n": "overlooks-a-negative-value",
+       "a": "does-not-check-the-parts"
+      }
+     },
+     {
+      "t": "Single outcomes: P(red) = 0.3, P(blue) = 0.3, P(green) = 0.3",
+      "g": "t",
+      "w": "w19",
+      "e": {
+       "o": "does-not-check-the-total",
+       "n": "overlooks-a-negative-value",
+       "a": "does-not-check-the-parts"
+      }
+     },
+     {
+      "t": "Single outcomes: P(w) = 0.7, P(x) = 0.1, P(y) = 0.1, P(z) = 0.05",
+      "g": "t",
+      "w": "w20",
+      "e": {
+       "o": "does-not-check-the-total",
+       "n": "overlooks-a-negative-value",
+       "a": "does-not-check-the-parts"
+      }
+     },
+     {
+      "t": "Single outcomes: P(a) = 0, P(b) = 0, P(c) = 0",
+      "g": "t",
+      "w": "w21",
+      "e": {
+       "o": "does-not-check-the-total",
+       "n": "overlooks-a-negative-value",
+       "a": "does-not-check-the-parts"
+      }
+     },
+     {
+      "t": "Single outcomes: P(bus) = 0.55, P(bike) = 0.25, P(foot) = 0.3",
+      "g": "t",
+      "w": "w22",
+      "e": {
+       "o": "does-not-check-the-total",
+       "n": "overlooks-a-negative-value",
+       "a": "does-not-check-the-parts"
+      }
+     },
+     {
+      "t": "P(S) = 1, P(a) = 0.2, P(b) = 0.3, P(a or b) = 0.6",
+      "g": "a",
+      "w": "w23",
+      "e": {
+       "o": "does-not-check-the-parts",
+       "n": "overlooks-a-negative-value",
+       "t": "does-not-check-the-total"
+      }
+     },
+     {
+      "t": "P(S) = 1, P(a) = 0.4, P(b) = 0.1, P(a or b) = 0.4",
+      "g": "a",
+      "w": "w24",
+      "e": {
+       "o": "does-not-check-the-parts",
+       "n": "overlooks-a-negative-value",
+       "t": "does-not-check-the-total"
+      }
+     },
+     {
+      "t": "P(S) = 1, P(a) = 0.25, P(b) = 0.35, P(a or b) = 0.5",
+      "g": "a",
+      "w": "w25",
+      "e": {
+       "o": "does-not-check-the-parts",
+       "n": "overlooks-a-negative-value",
+       "t": "does-not-check-the-total"
+      }
+     },
+     {
+      "t": "P(S) = 1, P(a) = 0.1, P(b) = 0.1, P(a or b) = 0.01",
+      "g": "a",
+      "w": "w26",
+      "e": {
+       "o": "does-not-check-the-parts",
+       "n": "overlooks-a-negative-value",
+       "t": "does-not-check-the-total"
+      }
+     },
+     {
+      "t": "P(S) = 1, P(even) = 0.5, P(odd) = 0.4, P(even or odd) = 1",
+      "g": "a",
+      "w": "w27",
+      "e": {
+       "o": "does-not-check-the-parts",
+       "n": "overlooks-a-negative-value",
+       "t": "does-not-check-the-total"
+      }
+     },
+     {
+      "t": "P(S) = 1, P(rain) = 0.3, P(no rain) = 0.8, P(rain or no rain) = 1",
+      "g": "a",
+      "w": "w28",
+      "e": {
+       "o": "does-not-check-the-parts",
+       "n": "overlooks-a-negative-value",
+       "t": "does-not-check-the-total"
+      }
+     },
+     {
+      "t": "P(S) = 1, P(under 3) = 0.2, P(over 5) = 0.3, P(under 3 or over 5) = 0.06",
+      "g": "a",
+      "w": "w29",
+      "e": {
+       "o": "does-not-check-the-parts",
+       "n": "overlooks-a-negative-value",
+       "t": "does-not-check-the-total"
+      }
+     },
+     {
+      "t": "P(S) = 1, P(∅) = 0.1, P(a) = 0.6, P(a or ∅) = 0.6",
+      "g": "a",
+      "w": "w30",
+      "e": {
+       "o": "does-not-check-the-parts",
+       "n": "overlooks-a-negative-value",
+       "t": "does-not-check-the-total"
+      }
+     },
+     {
+      "t": "P(S) = 1, P(a) = 0.2, P(b) = 0.3, P(a or b) = 0.5",
+      "g": "o",
+      "w": "w31",
+      "e": {
+       "n": "overlooks-a-negative-value",
+       "t": "does-not-check-the-total",
+       "a": "does-not-check-the-parts"
+      }
+     },
+     {
+      "t": "P(S) = 1, P(under 3) = 0.15, P(over 5) = 0.45, P(under 3 or over 5) = 0.6",
+      "g": "o",
+      "w": "w32",
+      "e": {
+       "n": "overlooks-a-negative-value",
+       "t": "does-not-check-the-total",
+       "a": "does-not-check-the-parts"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "from-three-axioms",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "der",
+    "items": [
+     {
+      "id": "i1",
+      "show": "P(A) = 0.35",
+      "a": "0.65",
+      "no": {
+       "0.35": "turns-the-relation-around",
+       "−0.35": "overlooks-a-negative-value"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A and B cannot both happen.\nP(A) = 0.2, P(B) = 0.45",
+      "a": "0.65",
+      "no": {
+       "0.09": "mixes-up-disjoint-and-independent",
+       "0.35": "turns-the-relation-around"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A and B cannot both happen.\nP(A) = 0.2, P(B) = 0.45",
+      "a": "0",
+      "no": {
+       "0.09": "mixes-up-disjoint-and-independent",
+       "0.65": "does-not-check-the-parts"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "P(A) = 0.6, P(B) = 0.5, P(A and B) = 0.3",
+      "a": "0.8",
+      "no": {
+       "1.1": "adds-although-they-overlap",
+       "0.3": "turns-the-relation-around"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "P(A) = 0.7, P(B) = 0.4, P(A or B) = 0.9",
+      "a": "0.2",
+      "no": {
+       "0.28": "mixes-up-disjoint-and-independent",
+       "0": "does-not-check-the-parts"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "P(A) = 0.7, P(B) = 0.6",
+      "a": "0.3",
+      "no": {
+       "0": "does-not-check-the-parts",
+       "0.42": "mixes-up-disjoint-and-independent"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "P(A) = 0.7, P(B) = 0.6",
+      "a": "0.6",
+      "no": {
+       "0.7": "turns-the-relation-around",
+       "1": "does-not-check-the-total"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Every outcome of A is also in B.\nP(A) = 0.3",
+      "a": "It is at least 0.3.",
+      "no": {
+       "It is at most 0.3.": "turns-the-relation-around",
+       "It is exactly 0.7.": "mixes-up-disjoint-and-independent"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Every outcome of A is also in B.\nP(A) = 0.3, P(B) = 0.5",
+      "a": "0.2",
+      "no": {
+       "0.35": "mixes-up-disjoint-and-independent",
+       "0.8": "adds-although-they-overlap"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "S = {1, 2, 3}\nP(1) = 2k, P(2) = 3k, P(3) = 5k",
+      "a": "1/10",
+      "no": {
+       "1/3": "expects-equal-chances",
+       "1": "does-not-check-the-total"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A loaded die: 6 has probability 0.4, and the other five faces are equal.",
+      "a": "0.12",
+      "no": {
+       "0.2": "does-not-check-the-total",
+       "0.1": "expects-equal-chances"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A loaded die: 6 has probability 0.4, and the other five faces are equal.",
+      "a": "0.64",
+      "no": {
+       "0.5": "expects-equal-chances",
+       "0.52": "does-not-check-the-parts"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A and B are disjoint. P(A) = 0.3 and P(B) = 0.4.",
+      "a": "No, 0 is not 0.12.",
+      "no": {
+       "Yes, they share no outcome.": "mixes-up-disjoint-and-independent",
+       "You cannot tell from this.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "P(A) = 0.5, P(B) = 0.4, P(A and B) = 0.2",
+      "a": "independent, not disjoint",
+      "no": {
+       "disjoint, not independent": "mixes-up-disjoint-and-independent",
+       "both independent and disjoint": "mixes-up-disjoint-and-independent"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Two dice. A: the sum is 7. B: the first die shows 3.",
+      "a": "independent, not disjoint",
+      "no": {
+       "disjoint, not independent": "mixes-up-disjoint-and-independent",
+       "neither of the two": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "One die. A: even. B: a 5.",
+      "a": "disjoint, not independent",
+      "no": {
+       "independent, not disjoint": "mixes-up-disjoint-and-independent",
+       "both independent and disjoint": "mixes-up-disjoint-and-independent"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "P(A) = 0",
+      "a": "No, an outcome may have probability 0.",
+      "no": {
+       "Yes, only the empty event has probability 0.": "claims-too-much",
+       "Yes, otherwise the total would not be 1.": "does-not-check-the-total"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Someone says: “P(A) = 0.6 and P(B) = 0.7, so A and B are disjoint.”",
+      "a": "They must overlap.",
+      "no": {
+       "They may be disjoint.": "does-not-check-the-parts",
+       "They must be independent.": "mixes-up-disjoint-and-independent"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A forecast: rain on Saturday 0.5, rain on Sunday 0.5, “so rain at the weekend is certain”.",
+      "a": "Both days can be wet.",
+      "no": {
+       "The two values are too high.": "does-not-check-the-total",
+       "The days have to be multiplied: 0.25.": "mixes-up-disjoint-and-independent"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Line 1: P(A or B) = P(A) + P(B)\nLine 2: P(A) = 0.5, P(B) = 0.4\nLine 3: P(A or B) = 0.9",
+      "a": "in line 1",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "To show P(∅) = 0:\nLine 1: S and ∅ share no outcome.\nLine 2: P(S ∪ ∅) = P(S) + P(∅)\nLine 3: S ∪ ∅ = S, so 1 = 1 + P(∅)",
+      "a": "Nothing is wrong.",
+      "no": {
+       "in line 1": "finds-the-wrong-slip",
+       "in line 2": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "To show P(A) ≤ 1:\nLine 1: P(A) + P(Aᶜ) = 1\nLine 2: P(Aᶜ) ≤ 0\nLine 3: P(A) ≤ 1",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "To show: if A ⊆ B, then P(A) ≤ P(B).\nStep: P(B) = P(A) + P(B but not A)",
+      "a": "The two parts share no outcome.",
+      "no": {
+       "The two parts are independent.": "mixes-up-disjoint-and-independent",
+       "The two parts are equally likely.": "expects-equal-chances"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A coin gets P(heads) = 0.9 and P(tails) = 0.1.",
+      "a": "It is a possible model.",
+      "no": {
+       "It is wrong: a coin has 0.5 and 0.5.": "expects-equal-chances",
+       "It is wrong: 0.9 is too close to 1.": "does-not-check-the-total"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“The chance of A is 120 percent.”",
+      "a": "P(A) = 1 − P(Aᶜ) ≤ 1",
+      "no": {
+       "P(A) = P(A or A)": "does-not-check-the-parts",
+       "P(A and B) = P(A) · P(B)": "mixes-up-disjoint-and-independent"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A, B and C are pairwise disjoint and make up S.\nP(A) = 0.25, P(B) = 2 · P(C)",
+      "a": "0.5",
+      "no": {
+       "0.25": "expects-equal-chances",
+       "0.375": "expects-equal-chances"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "P(A or B) = 0.8, P(A) = 0.5, and A and B are disjoint.",
+      "a": "0.3",
+      "no": {
+       "0.4": "mixes-up-disjoint-and-independent",
+       "0.5": "adds-although-they-overlap"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "P(A or B) = 0.8, P(A) = 0.5, and A and B are independent.",
+      "a": "0.6",
+      "no": {
+       "0.3": "mixes-up-disjoint-and-independent",
+       "0.4": "mixes-up-disjoint-and-independent"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "prove-it-from-the-axioms",
+   "can": "prove",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "P(Aᶜ) = 1 − P(A)",
+      "h": "what do A and Aᶜ make together?",
+      "e": "1 = P(S) = P(A) + P(Aᶜ)"
+     },
+     {
+      "c": "if A ⊆ B, then P(A) ≤ P(B)",
+      "h": "what is left of B when A is taken out?",
+      "e": "P(B) = P(A) + P(B without A), and the last term is 0 or more"
+     },
+     {
+      "c": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)",
+      "h": "A ∪ B has three parts: only A, only B, both",
+      "e": "P(A) + P(B) counts “both” twice, P(A ∪ B) counts it once"
+     },
+     {
+      "c": "P(A ∪ B) ≤ P(A) + P(B)",
+      "h": "A ∪ B is A together with the part of B outside A",
+      "e": "P(A ∪ B) = P(A) + P(B without A), and P(B without A) ≤ P(B)"
+     }
+    ]
+   },
+   "materials": "paper; a pencil",
+   "setup": "the claim: {c}\nyou may use only: the three axioms, and facts about sets | {h}",
+   "ask": "draw S as a box and the events in it | cut the box into parts that share no outcome; name each part | write P of a whole as the sum of its parts, and name the axiom beside each line | arrive at the claim | cover your proof and say it aloud in four sentences | which line would fail if P(A) could be −0.1?",
+   "watch": [
+    {
+     "see": "a line has no reason beside it",
+     "means": "then it may be the claim itself in disguise",
+     "next": "write which axiom or which fact about sets gives this line"
+    },
+    {
+     "see": "two parts that you added share an outcome",
+     "means": "then Axiom 3 does not allow the sum",
+     "next": "cut again until no parts overlap"
+    },
+    {
+     "see": "your last lines are: {e}",
+     "means": "the proof is complete",
+     "next": "test it with numbers of your own"
+    },
+    {
+     "see": "no line would fail if P(A) could be below 0",
+     "means": "some of these rules need only Axioms 2 and 3",
+     "next": "check whether you wrote ≤ or ≥ anywhere; if not, that is the right answer"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-spinner-that-is-not-fair",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "{1, 2, 3, 4, 5, 6}",
+      "w": "6 is three times as likely as 1",
+      "a": "yes, many: the rest can be shared among 2, 3, 4 and 5 in any way"
+     },
+     {
+      "s": "{red, blue, green, white}",
+      "w": "red or blue has probability 0.7",
+      "a": "yes, many: 0.7 can be split in any way"
+     },
+     {
+      "s": "{0, 1, 2, 3, 4}",
+      "w": "each number is half as likely as the one before",
+      "a": "no: 16, 8, 4, 2 and 1 parts of 31 is the only one"
+     },
+     {
+      "s": "{win, draw, lose}",
+      "w": "win and lose are equally likely, and draw is not impossible",
+      "a": "yes, many: any value for a win that is less than 0.5"
+     }
+    ]
+   },
+   "materials": "paper; a pencil; a calculator if you like",
+   "setup": "S = {s} | your model has to satisfy: {w}",
+   "ask": "give every outcome a probability so that the condition and all three axioms hold | write the sum of all values | write two disjoint events of your own, and check that their values add up for the union | write two events that overlap, and show that plain adding fails | change one single value: which others must change, and why? | is there a second model with the same condition? {a}",
+   "watch": [
+    {
+     "see": "the values do not add up to 1",
+     "means": "Axiom 2 fails",
+     "next": "keep the ratios and divide every value by the sum"
+    },
+    {
+     "see": "all your values are equal",
+     "means": "the condition is probably broken; the axioms never ask for equal values",
+     "next": "read the condition again"
+    },
+    {
+     "see": "plain adding did not fail for your overlapping events",
+     "means": "the shared outcome has probability 0, or the events do not overlap",
+     "next": "choose events that share an outcome with a positive value"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "conditional probability": "its own topic; it is a definition added to the axioms",
+  "counting equally likely outcomes": "simple-probability",
+  "drawing twice from a bag": "compound-probability"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Probability_axioms"
+ ],
+ "lines": {
+  "ax": "The outcomes named exclude one another; “single outcomes” lists all of S, and larger events get the sum. Which axiom fails, if any? Tap one. Then tap the check mark.",
+  "ax.w1": "0.5 + 0.3 + 0.2 = 1, and no value is below 0.",
+  "ax.w2": "0 + 1 + 0 = 1, and no value is below 0.",
+  "ax.w3": "0.15 + 0.05 + 0.8 = 1, and no value is below 0.",
+  "ax.w4": "0.7 + 0.3 = 1, and no value is below 0.",
+  "ax.w5": "0.4 + 0.3 + 0.2 + 0.1 = 1, and no value is below 0.",
+  "ax.w6": "0.25 + 0.25 + 0.5 + 0 = 1, and no value is below 0.",
+  "ax.w7": "0.6 + 0.5 + (−0.1) = 1, but P(c) is below 0.",
+  "ax.w8": "1.2 + 0 + (−0.2) = 1, but P(lose) is below 0.",
+  "ax.w9": "0.5 + 0.5 + 0.25 + (−0.25) = 1, but P(4) is below 0.",
+  "ax.w10": "1.1 + (−0.1) = 1, but P(tails) is below 0.",
+  "ax.w11": "0.45 + (−0.05) + 0.6 = 1, but P(blue) is below 0.",
+  "ax.w12": "(−0.3) + 0.4 + 0.4 + 0.5 = 1, but P(w) is below 0.",
+  "ax.w13": "(−1) + 1 + 1 = 1, but P(a) is below 0.",
+  "ax.w14": "0.8 + 0.35 + (−0.15) = 1, but P(foot) is below 0.",
+  "ax.w15": "0.5 + 0.4 + 0.2 = 1.1. All outcomes together are S, so this has to be 1.",
+  "ax.w16": "0.4 + 0.1 + 0.4 = 0.9. All outcomes together are S, so this has to be 1.",
+  "ax.w17": "0.3 + 0.3 + 0.3 + 0.3 = 1.2. All outcomes together are S, so this has to be 1.",
+  "ax.w18": "0.6 + 0.6 = 1.2. All outcomes together are S, so this has to be 1.",
+  "ax.w19": "0.3 + 0.3 + 0.3 = 0.9. All outcomes together are S, so this has to be 1.",
+  "ax.w20": "0.7 + 0.1 + 0.1 + 0.05 = 0.95. All outcomes together are S, so this has to be 1.",
+  "ax.w21": "0 + 0 + 0 = 0. All outcomes together are S, so this has to be 1.",
+  "ax.w22": "0.55 + 0.25 + 0.3 = 1.1. All outcomes together are S, so this has to be 1.",
+  "ax.w23": "0.2 + 0.3 = 0.5, and not 0.6.",
+  "ax.w24": "0.4 + 0.1 = 0.5, and not 0.4.",
+  "ax.w25": "0.25 + 0.35 = 0.6, and not 0.5.",
+  "ax.w26": "0.1 + 0.1 = 0.2, and not 0.01.",
+  "ax.w27": "0.5 + 0.4 = 0.9, and not 1.",
+  "ax.w28": "0.3 + 0.8 = 1.1, and not 1.",
+  "ax.w29": "0.2 + 0.3 = 0.5, and not 0.06.",
+  "ax.w30": "0.6 + 0.1 = 0.7, and not 0.6.",
+  "ax.w31": "0.2 + 0.3 = 0.5, as the axiom asks. The rest of S gets 0.5.",
+  "ax.w32": "0.15 + 0.45 = 0.6, as the axiom asks. The rest of S gets 0.4.",
+  "der.i1": "What is the probability that A does not happen? Tap one. Then tap the check mark.",
+  "der.i1.why": "A and its opposite are disjoint and make up S: 1 − 0.35.",
+  "der.i2": "What is P(A or B)? Tap one. Then tap the check mark.",
+  "der.i2.why": "Disjoint events: the values add, 0.2 + 0.45.",
+  "der.i3": "What is P(A and B)? Tap one. Then tap the check mark.",
+  "der.i3.why": "“Cannot both happen” means that A and B share no outcome, and P(∅) = 0.",
+  "der.i4": "What is P(A or B)? Tap one. Then tap the check mark.",
+  "der.i4.why": "0.6 + 0.5 counts the shared 0.3 twice. Take it away once.",
+  "der.i5": "What is P(A and B)? Tap one. Then tap the check mark.",
+  "der.i5.why": "0.7 + 0.4 − 0.9. The product would need independence, which is not given.",
+  "der.i6": "What is the smallest value that P(A and B) can have? Tap one. Then tap the check mark.",
+  "der.i6.why": "P(A or B) is at most 1, so at least 0.7 + 0.6 − 1 is shared.",
+  "der.i7": "What is the largest value that P(A and B) can have? Tap one. Then tap the check mark.",
+  "der.i7.why": "The shared part lies inside B. It is 0.6 when all of B lies inside A.",
+  "der.i8": "What can you say about P(B)? Tap one. Then tap the check mark.",
+  "der.i8.why": "B is A plus a disjoint rest, and the rest has a probability of 0 or more.",
+  "der.i9": "What is the probability of “B but not A”? Tap one. Then tap the check mark.",
+  "der.i9.why": "B splits into A and “B but not A”. So 0.5 = 0.3 + x.",
+  "der.i10": "What is k? Tap one. Then tap the check mark.",
+  "der.i10.why": "2k + 3k + 5k = 10k has to be 1.",
+  "der.i11": "What is the probability of a 1? Tap one. Then tap the check mark.",
+  "der.i11.why": "The five faces share 1 − 0.4 = 0.6.",
+  "der.i12": "What is the probability of an even number? Tap one. Then tap the check mark.",
+  "der.i12.why": "P(2) + P(4) + P(6) = 0.12 + 0.12 + 0.4.",
+  "der.i13": "Are A and B independent? Tap one. Then tap the check mark.",
+  "der.i13.why": "Independent would mean P(A and B) = 0.3 · 0.4 = 0.12. Disjoint makes it 0.",
+  "der.i14": "What fits A and B? Tap one. Then tap the check mark.",
+  "der.i14.why": "0.5 · 0.4 = 0.2, and the shared part is not empty.",
+  "der.i15": "What fits A and B? Tap one. Then tap the check mark.",
+  "der.i15.why": "P(A) = 1/6, P(B) = 1/6, P(A and B) = 1/36, from the one outcome (3, 4).",
+  "der.i16": "What fits A and B? Tap one. Then tap the check mark.",
+  "der.i16.why": "No even number is 5, so P(A and B) = 0, while P(A) · P(B) = 1/12.",
+  "der.i17": "Does it follow that A contains no outcome? Tap one. Then tap the check mark.",
+  "der.i17.why": "In {a, b, c} with values 0, 1, 0 the event {a} is not empty, yet it has probability 0.",
+  "der.i18": "What do the axioms say? Tap one. Then tap the check mark.",
+  "der.i18.why": "Disjoint events would give 0.6 + 0.7 = 1.3 for the union, more than P(S).",
+  "der.i19": "What is wrong? Tap one. Then tap the check mark.",
+  "der.i19.why": "The events overlap. The union is 1 minus the shared part, so 1 only if they never happen together.",
+  "der.i20": "Nothing is said about how A and B are related. Where is the first unjustified step? Tap one. Then tap the check mark.",
+  "der.i20.why": "Axiom 3 holds for disjoint events only. In general the shared part is taken away.",
+  "der.i21": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "der.i21.why": "Line 2 is Axiom 3, line 3 uses Axiom 2. So P(∅) = 0.",
+  "der.i22": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "der.i22.why": "Axiom 1 says P(Aᶜ) ≥ 0. With that, P(A) = 1 − P(Aᶜ) ≤ 1 follows.",
+  "der.i23": "Why may the two values be added here? Tap one. Then tap the check mark.",
+  "der.i23.why": "Axiom 3 asks for disjoint events and nothing else.",
+  "der.i24": "What do the axioms say about this? Tap one. Then tap the check mark.",
+  "der.i24.why": "The axioms check only that the values fit together. Whether they fit your coin is a question for data.",
+  "der.i25": "Which fact, proved from the axioms, rules this out? Tap one. Then tap the check mark.",
+  "der.i25.why": "P(Aᶜ) cannot be below 0, so P(A) cannot be above 1.",
+  "der.i26": "What is P(B)? Tap one. Then tap the check mark.",
+  "der.i26.why": "B and C share 0.75 as 2 to 1.",
+  "der.i27": "What is P(B)? Tap one. Then tap the check mark.",
+  "der.i27.why": "0.8 = 0.5 + P(B).",
+  "der.i28": "What is P(B)? Tap one. Then tap the check mark.",
+  "der.i28.why": "0.8 = 0.5 + x − 0.5x, so 0.3 = 0.5x."
+ }
+}

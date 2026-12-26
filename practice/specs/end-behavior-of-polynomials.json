@@ -1,0 +1,551 @@
+{
+ "topic": "end-behavior-of-polynomials",
+ "learner": "self",
+ "understand": {
+  "ask": "where does the graph go far to the right and far to the left?",
+  "lead": "only the term with the greatest power decides",
+  "even": "even degree: both ends go the same way; plus up, minus down",
+  "odd": "odd degree: the ends go opposite ways; plus: left down, right up; minus: left up, right down",
+  "why": "far out the greatest power is much larger than all other terms together",
+  "middle": "it says nothing about the middle of the graph"
+ },
+ "can": {
+  "work": {
+   "claim": "produce",
+   "does": "picks the picture with the right arrows"
+  },
+  "work2": {
+   "claim": "produce",
+   "does": "finds the leading coefficient in mixed terms"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "tells both ends from products and shuffled terms, reads degrees from ends, compares sizes"
+  },
+  "show": {
+   "claim": "explain",
+   "does": "compares the terms of a polynomial for growing x and tells when the greatest power takes over"
+  }
+ },
+ "errors": {
+  "claims-more-than-the-ends-tell": {
+   "looks": "names a number or a difference that does not follow",
+   "suggests": "the ends tell even or odd, and the sign",
+   "next": "find a second example"
+  },
+  "draws-the-middle-from-the-ends": {
+   "looks": "takes the ends for the whole graph",
+   "suggests": "between them the graph may dip",
+   "next": "put in 1"
+  },
+  "goes-by-the-large-number-in-front": {
+   "looks": "lets a large number beat a greater power",
+   "suggests": "far out one more factor x beats any number",
+   "next": "put in a number larger than it"
+  },
+  "misses-the-minus-in-a-factor": {
+   "looks": "overlooks −x in the parentheses, or counts it once too often",
+   "suggests": "multiply the greatest terms with their signs",
+   "next": "write only these terms"
+  },
+  "misses-the-real-slip": {
+   "looks": "names a step that is right",
+   "suggests": "the end was judged, not each line",
+   "next": "compare each line with the line above it"
+  },
+  "mixes-up-even-and-odd": {
+   "looks": "ends alike and ends apart are exchanged",
+   "suggests": "even: the same way, odd: opposite ways",
+   "next": "what are (−10)² and (−10)³?"
+  },
+  "mixes-up-level-and-rising": {
+   "looks": "a plain number is given too much or too little weight",
+   "suggests": "only degree 0 stays level",
+   "next": "what does the graph do far out?"
+  },
+  "mixes-up-must-and-may": {
+   "looks": "odd degree must have a zero, even degree may have none",
+   "suggests": "think of the path from low to high",
+   "next": "draw both cases"
+  },
+  "overlooks-the-sign-in-front": {
+   "looks": "turns both ends around",
+   "suggests": "the sign before the greatest power counts",
+   "next": "put in 100"
+  },
+  "picks-an-example-that-fits": {
+   "looks": "it agrees with the claim or does not belong to it",
+   "suggests": "it must break the claim",
+   "next": "test degree and sign"
+  },
+  "takes-the-first-term": {
+   "looks": "looks at the term written first",
+   "suggests": "the greatest exponent decides",
+   "next": "underline it"
+  },
+  "tests-near-zero": {
+   "looks": "compares where x is small",
+   "suggests": "far out means large x",
+   "next": "take x = 1,000"
+  },
+  "trusts-the-rule-outside-its-days": {
+   "looks": "uses the rule where nobody measured",
+   "suggests": "a rule holds where it was tested",
+   "next": "for which days was it made?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "arrows-for-the-ends",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "polyFact",
+   "items": 8,
+   "params": {
+    "forms": [
+     "ends"
+    ]
+   },
+   "about_facts": "four small pictures, one arrow at each end"
+  },
+  {
+   "id": "number-that-decides",
+   "can": "work2",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "polyFact",
+   "items": 8,
+   "params": {
+    "forms": [
+     "leading"
+    ]
+   },
+   "about_facts": "typed answer: a number with its sign"
+  },
+  {
+   "id": "far-left-far-right",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "end",
+    "items": [
+     {
+      "id": "i1",
+      "show": "y = 5 − x³",
+      "a": "left up, right down",
+      "no": {
+       "left down, right up": "overlooks-the-sign-in-front",
+       "both ends down": "mixes-up-even-and-odd"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "y = 100x − x⁴",
+      "a": "both ends down",
+      "no": {
+       "left down, right up": "takes-the-first-term",
+       "both ends up": "overlooks-the-sign-in-front"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "y = x³ + 1,000x²",
+      "a": "down",
+      "no": {
+       "up, because of 1,000": "goes-by-the-large-number-in-front",
+       "up, because of x²": "goes-by-the-large-number-in-front"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "y = (x − 1)(x + 2)(x − 5)",
+      "a": "left down, right up",
+      "no": {
+       "both ends up": "mixes-up-even-and-odd",
+       "left up, right down": "overlooks-the-sign-in-front"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "y = −2(x − 1)²(x + 3)²",
+      "a": "both ends down",
+      "no": {
+       "both ends up": "overlooks-the-sign-in-front",
+       "left up, right down": "mixes-up-even-and-odd"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "y = (3 − x)(x + 1)",
+      "a": "both ends down",
+      "no": {
+       "both ends up": "misses-the-minus-in-a-factor",
+       "left down, right up": "mixes-up-even-and-odd"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "y = x(4 − x)²",
+      "a": "up",
+      "no": {
+       "down, the minus decides": "misses-the-minus-in-a-factor",
+       "to the level 4": "mixes-up-level-and-rising"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "y = 7",
+      "a": "both stay level at 7",
+      "no": {
+       "both ends up": "mixes-up-level-and-rising",
+       "left down, right up": "mixes-up-level-and-rising"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "y = −3x + 8",
+      "a": "left up, right down",
+      "no": {
+       "both ends down": "mixes-up-even-and-odd",
+       "left down, right up": "overlooks-the-sign-in-front"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The graph goes up at both ends.",
+      "a": "x⁶ − 9x",
+      "no": {
+       "9x⁵ + x⁴": "mixes-up-even-and-odd",
+       "−x⁶ + 9x": "overlooks-the-sign-in-front"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The graph comes from high up on the left and goes down on the right.",
+      "a": "−x⁵ + 6x²",
+      "no": {
+       "x⁵ − 6x²": "overlooks-the-sign-in-front",
+       "−x⁴ + 6x": "mixes-up-even-and-odd"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Both ends of a graph go down.",
+      "a": "It is even.",
+      "no": {
+       "It is odd.": "mixes-up-even-and-odd",
+       "It is 2.": "claims-more-than-the-ends-tell"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The ends go opposite ways.",
+      "a": "There is at least one real zero.",
+      "no": {
+       "There are just three real zeros.": "claims-more-than-the-ends-tell",
+       "There may be no real zero.": "mixes-up-must-and-may"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Both ends go up.",
+      "a": "There may be none.",
+      "no": {
+       "There is at least one.": "mixes-up-must-and-may",
+       "There are just two.": "claims-more-than-the-ends-tell"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "x³ and 50x²",
+      "a": "beyond x = 50",
+      "no": {
+       "beyond x = 0": "tests-near-zero",
+       "never, 50 is too large": "goes-by-the-large-number-in-front"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "x = 1,000",
+      "a": "1,000 times",
+      "no": {
+       "2 times": "tests-near-zero",
+       "4 times": "tests-near-zero"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "x = 0.1",
+      "a": "x²",
+      "no": {
+       "x⁴": "tests-near-zero",
+       "both are equal": "tests-near-zero"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "y = x⁴ − 100x²",
+      "a": "No, at x = 1 it is −99.",
+      "no": {
+       "Yes, the ends decide all.": "draws-the-middle-from-the-ends",
+       "Yes, x⁴ is never below 0.": "goes-by-the-large-number-in-front"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "y = 2x⁵ − 7x³ + 1 and y = 2x⁵ + 80x⁴",
+      "a": "They go the same ways.",
+      "no": {
+       "The left ends differ.": "goes-by-the-large-number-in-front",
+       "The right ends differ.": "goes-by-the-large-number-in-front"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "y = 2x⁵ and y = 9x⁷",
+      "a": "They go the same ways.",
+      "no": {
+       "They go opposite ways.": "claims-more-than-the-ends-tell",
+       "Only the right ends agree.": "claims-more-than-the-ends-tell"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "y = f(x) is turned upside down: y = −f(x).",
+      "a": "Each one turns around.",
+      "no": {
+       "Only the right one turns.": "mixes-up-even-and-odd",
+       "They stay as they were.": "overlooks-the-sign-in-front"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "y = x³ − 4x is moved up by 1,000.",
+      "a": "They stay the same.",
+      "no": {
+       "Both ends go up now.": "mixes-up-level-and-rising",
+       "The left end becomes level.": "mixes-up-level-and-rising"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Tom: “An even degree means both ends go up.”",
+      "a": "−x²",
+      "no": {
+       "x²": "picks-an-example-that-fits",
+       "−x³": "picks-an-example-that-fits"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Lea: “The first term decides.”",
+      "a": "x² − x³",
+      "no": {
+       "x³ − x²": "picks-an-example-that-fits",
+       "x³ + x²": "picks-an-example-that-fits"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "y = 0.001x⁴ − 500x³",
+      "a": "up",
+      "no": {
+       "down, because of 500": "goes-by-the-large-number-in-front",
+       "down, because of the minus": "goes-by-the-large-number-in-front"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: y = −x² · (x + 1)\nLine 2: greatest term −x³\nLine 3: left down, right up",
+      "a": "Line 3: both must be turned.",
+      "no": {
+       "Line 2: it is −x².": "misses-the-real-slip",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: y = 6 + 2x − x⁴\nLine 2: greatest term 6\nLine 3: level at 6",
+      "a": "Line 2: it is −x⁴.",
+      "no": {
+       "Line 3: it is level at 0.": "blames-a-later-line",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You want to know the right end and are not sure.",
+      "a": "Put in a large number such as 1,000.",
+      "no": {
+       "Put in 0 and look at the sign.": "tests-near-zero",
+       "Put in 1 and look at the sign.": "tests-near-zero"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The height of a real plant is described by a polynomial for days 0 to 60.",
+      "a": "nothing about the plant",
+      "no": {
+       "that it grows forever": "trusts-the-rule-outside-its-days",
+       "that it shrinks below 0": "trusts-the-rule-outside-its-days"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "y = (2x − 1)(1 − x)(x + 4)",
+      "a": "left up, right down",
+      "no": {
+       "left down, right up": "misses-the-minus-in-a-factor",
+       "both ends down": "mixes-up-even-and-odd"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "race-of-the-terms",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "x³ − 20x²",
+      "a": "x³",
+      "b": "20x²",
+      "t": "1 and 20; 1,000 and 2,000; 8,000 and 8,000; 1,000,000 and 200,000",
+      "s": "20",
+      "e": "left down, right up"
+     },
+     {
+      "f": "−x³ + 30x²",
+      "a": "x³",
+      "b": "30x²",
+      "t": "1 and 30; 1,000 and 3,000; 8,000 and 12,000; 1,000,000 and 300,000",
+      "s": "30",
+      "e": "left up, right down"
+     },
+     {
+      "f": "x⁴ − 50x³",
+      "a": "x⁴",
+      "b": "50x³",
+      "t": "1 and 50; 10,000 and 50,000; 160,000 and 400,000; 100,000,000 and 50,000,000",
+      "s": "50",
+      "e": "both up"
+     },
+     {
+      "f": "−x⁴ + 40x³",
+      "a": "x⁴",
+      "b": "40x³",
+      "t": "1 and 40; 10,000 and 40,000; 160,000 and 320,000; 100,000,000 and 40,000,000",
+      "s": "40",
+      "e": "both down"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "make a table with three columns: x, {a}, {b}; the function is y = {f}",
+   "ask": "guess: at which x does {a} catch up with {b}? | fill the rows x = 1, 10, 20, 100: {t} | where are the two equal? ({s}) why just there? | now give each term its sign: which one decides at x = 100, and which at x = −100? | say where the ends of the graph go: {e} | make up a polynomial whose greatest power takes over only at 1,000",
+   "watch": [
+    {
+     "see": "you judge by the row x = 1",
+     "means": "near 0 the number in front counts most",
+     "next": "go far out, to 100 or more"
+    },
+    {
+     "see": "the left end comes out wrong",
+     "means": "an odd power of a negative number is negative",
+     "next": "work out (−100)³ or (−100)⁴ on its own"
+    },
+    {
+     "see": "you wonder why the turn is at {s}",
+     "means": "one more factor x beats the number in front as soon as x is larger than it",
+     "next": "write the greater power as x times the smaller one"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "zeros and turning points": "the page graphing-polynomial-functions"
+ },
+ "sources": [
+  "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-2-power-functions-and-polynomial-functions"
+ ],
+ "lines": {
+  "end.i1": "Where do the ends go? Tap one. Then tap the check mark.",
+  "end.i1.why": "The greatest term is −x³. At −10 it gives 1,000, at 10 it gives −1,000.",
+  "end.i2": "Where do the ends go? Tap one. Then tap the check mark.",
+  "end.i2.why": "At 10 it is 1,000 − 10,000. At −10 it is even lower.",
+  "end.i3": "Where does the left end go? Tap one. Then tap the check mark.",
+  "end.i3.why": "At −2,000 x³ is −8 billion and 1,000x² is only 4 billion.",
+  "end.i4": "Where do the ends go? Tap one. Then tap the check mark.",
+  "end.i4.why": "x · x · x = x³.",
+  "end.i5": "Where do the ends go? Tap one. Then tap the check mark.",
+  "end.i5.why": "−2 · x² · x² = −2x⁴.",
+  "end.i6": "Where do the ends go? Tap one. Then tap the check mark.",
+  "end.i6.why": "−x · x = −x².",
+  "end.i7": "Where does the right end go? Tap one. Then tap the check mark.",
+  "end.i7.why": "x · (−x)² = x³, and that is above 0.",
+  "end.i8": "Where do the ends go? Tap one. Then tap the check mark.",
+  "end.i8.why": "Degree 0: the graph is a level line.",
+  "end.i9": "Where do the ends go? Tap one. Then tap the check mark.",
+  "end.i9.why": "Degree 1 is odd, and −3 is below 0. A falling line.",
+  "end.i10": "Which one is possible? Tap one. Then tap the check mark.",
+  "end.i10.why": "Even degree and a number above 0 in front.",
+  "end.i11": "Which one is possible? Tap one. Then tap the check mark.",
+  "end.i11.why": "Odd degree and a number below 0 in front.",
+  "end.i12": "What do you know about the degree? Tap one. Then tap the check mark.",
+  "end.i12.why": "It may be 2, 4, 6 and so on.",
+  "end.i13": "What do you know about the zeros? Tap one. Then tap the check mark.",
+  "end.i13.why": "The graph has no gaps, so on its way from below to above it must cross the axis.",
+  "end.i14": "What do you know about the zeros? Tap one. Then tap the check mark.",
+  "end.i14.why": "x⁴ + 1 has both ends up and never reaches 0.",
+  "end.i15": "Where is x³ larger, for x above 0? Tap one. Then tap the check mark.",
+  "end.i15.why": "x³ = x · x². It wins as soon as x is more than 50.",
+  "end.i16": "How many times as large as 2x³ is 2x⁴? Tap one. Then tap the check mark.",
+  "end.i16.why": "One more factor x. That is why the greatest power wins.",
+  "end.i17": "Which is larger, x² or x⁴? Tap one. Then tap the check mark.",
+  "end.i17.why": "0.01 and 0.0001. The greatest power wins only far out.",
+  "end.i18": "Is it always above 0 because both ends go up? Tap one. Then tap the check mark.",
+  "end.i18.why": "The ends tell about far out only.",
+  "end.i19": "How do their ends compare? Tap one. Then tap the check mark.",
+  "end.i19.why": "Both begin with 2x⁵.",
+  "end.i20": "How do their ends compare? Tap one. Then tap the check mark.",
+  "end.i20.why": "Both degrees are odd, both numbers above 0.",
+  "end.i21": "What happens to the ends? Tap one. Then tap the check mark.",
+  "end.i21.why": "Every height becomes its opposite.",
+  "end.i22": "What happens to the ends? Tap one. Then tap the check mark.",
+  "end.i22.why": "The greatest term is still x³.",
+  "end.i23": "Which one shows that Tom is wrong? Tap one. Then tap the check mark.",
+  "end.i23.why": "It has degree 2, and both ends go down. −x³ has no even degree.",
+  "end.i24": "Which one shows that Lea is wrong? Tap one. Then tap the check mark.",
+  "end.i24.why": "−x³ stands second and still decides: right end down, while x² alone would go up.",
+  "end.i25": "Where does the right end go? Tap one. Then tap the check mark.",
+  "end.i25.why": "x⁴ wins as soon as x is more than 500,000.",
+  "end.i26": "What went wrong? Tap one. Then tap the check mark.",
+  "end.i26.why": "Test: at 10 it is −1,100, so the right end goes down.",
+  "end.i27": "What went wrong? Tap one. Then tap the check mark.",
+  "end.i27.why": "Greatest means greatest exponent. Both ends go down.",
+  "end.i28": "Which test helps? Tap one. Then tap the check mark.",
+  "end.i28.why": "Near 0 the small powers still count.",
+  "end.i29": "What do the ends of the graph tell about day 10,000? Tap one. Then tap the check mark.",
+  "end.i29.why": "The rule was fitted to 60 days. Beyond them it is only a rule.",
+  "end.i30": "Where do the ends go? Tap one. Then tap the check mark.",
+  "end.i30.why": "2x · (−x) · x = −2x³."
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "title": "Adding and subtracting polynomials",
+ "intro": "You are learning which terms go together, and why a minus changes every sign of what you take away.",
+ "errors": {
+  "drops-a-lonely-term": {
+   "means": "A term without a partner is still there, because its partner is 0.",
+   "next": "Count the kinds of terms before and after."
+  },
+  "keeps-a-term-that-cancels": {
+   "means": "The term you kept has become 0.",
+   "next": "Work out the number in front of it."
+  },
+  "subtracts-the-wrong-way-around-in-words": {
+   "means": "“Take A from B” means B − A, and you began with the other one.",
+   "next": "Try the words with 3 and 10."
+  },
+  "changes-the-sign-twice": {
+   "means": "One minus already stands in front, so no second one is needed.",
+   "next": "Write it out without parentheses."
+  },
+  "doubles-instead": {
+   "means": "Something plus itself is double, not 0.",
+   "next": "Add the two and look at what you get."
+  },
+  "puts-a-term-in-the-wrong-column": {
+   "means": "The plain number belongs in the number column.",
+   "next": "Read the power of each term."
+  },
+  "thinks-the-order-does-not-matter": {
+   "means": "A − B and B − A are opposites, like 7 − 2 and 2 − 7.",
+   "next": "Try the order with two numbers."
+  },
+  "misses-what-zero-shows": {
+   "means": "At 0 the x-terms vanish, and only the plain number stays.",
+   "next": "Put 0 in and see what is left."
+  },
+  "claims-too-much": {
+   "means": "Your choice holds for some cases, but not for all of them.",
+   "next": "Look for one case that breaks it."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim may have sounded right, but it was not tried.",
+   "next": "Put numbers in, or try one case."
+  },
+  "doubts-nothing": {
+   "means": "A line holds a mistake, though the work looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to that answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "add-by-power": {
+   "title": "Add kind by kind",
+   "about": "This checks that you can add polynomials. Type the answer without parentheses, such as 4x² − 2x + 2, in any order; ^ types a square."
+  },
+  "subtract-every-term": {
+   "title": "Subtract every term",
+   "about": "This checks that you change every sign when you subtract. Type the answer without parentheses, such as 2x² + 6x − 12."
+  },
+  "does-every-sign-change": {
+   "title": "Does every sign change?",
+   "about": "This checks missing terms, higher powers, lengths, number tests and slips."
+  },
+  "turn-the-slips-over": {
+   "title": "Turn the slips over",
+   "materials": "12 paper slips, a pencil, a table",
+   "setup": "Today: ({p}) − ({q}). Put one term on each slip and its opposite on the back, such as 4x² and −4x².",
+   "say": "1. Lay both polynomials in two rows, like terms under each other.\n2. The minus is an order: turn over every lower slip. Check the new row: {o}.\n3. Lay equal kinds together. Pairs such as 3 and −3 go away.\n4. Read the result. Check: {r}.\n5. Test x = 2. The first gives {u}, the second {v}, the result {w}. Does it fit?\n6. Now turn over only the first lower slip and work it out. At x = 2 you get {z}. This is a common slip.\n7. Write one sentence: why must every slip be turned?",
+   "watch": [
+    {
+     "see": "If one lower slip was not turned:",
+     "means": "That term is added, not taken away.",
+     "next": "Read the lower row aloud and check each new sign."
+    },
+    {
+     "see": "If a gap in one row was filled by a neighbor:",
+     "means": "A missing kind means 0 of it.",
+     "next": "Leave the gap open, or lay a slip with 0."
+    },
+    {
+     "see": "If the number test does not fit:",
+     "means": "A sign or a square went wrong.",
+     "next": "Work out each slip for x = 2 on its own."
+    },
+    {
+     "see": "If a slip without a partner was put away:",
+     "means": "That term still belongs to the result.",
+     "next": "Lay the slip back."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "pluspol.i1": "What is the sum? Tap one. Then tap the check mark.",
+  "pluspol.i1.why": "Add x² to x² and x to x: here 2x − 4x = −2x.",
+  "pluspol.i2": "What is the difference? Tap one. Then tap the check mark.",
+  "pluspol.i2.why": "Taking away the second one adds −x² + 4x − 7.",
+  "pluspol.i3": "What is it without parentheses? Tap one. Then tap the check mark.",
+  "pluspol.i3.why": "Each sign inside changes, also the plus that is not written in front of 5x².",
+  "pluspol.i4": "You add them. Which terms go together? Tap one. Then tap the check mark.",
+  "pluspol.i4.why": "Only 2x and x have the same power. The sum is 5x³ + 3x² + 3x.",
+  "pluspol.i5": "What is the sum? Tap one. Then tap the check mark.",
+  "pluspol.i5.why": "The numbers 5 and −5 make 0, while x³ and 2x² stay apart.",
+  "pluspol.i6": "What is left? Tap one. Then tap the check mark.",
+  "pluspol.i6.why": "4x² − 4x² is 0, and minus −3 is plus 3.",
+  "pluspol.i7": "What do you get? Tap one. Then tap the check mark.",
+  "pluspol.i7.why": "Begin with 6x² − x: 6x² − x − x² − 2x.",
+  "pluspol.i8": "What stands in the second parentheses? Tap one. Then tap the check mark.",
+  "pluspol.i8.why": "Something minus itself is 0. The minus is already there.",
+  "pluspol.i9": "What do you have to add? Tap one. Then tap the check mark.",
+  "pluspol.i9.why": "The opposite: every sign the other way.",
+  "pluspol.i10": "How long is the way around it? Tap one. Then tap the check mark.",
+  "pluspol.i10.why": "2x + 3x + x = 6x, and 1 + 4 = 5.",
+  "pluspol.i11": "How much is left? Tap one. Then tap the check mark.",
+  "pluspol.i11.why": "8 − (−3) is 11. With x = 2: 18 − 1 = 17.",
+  "pluspol.i12": "What must the simplified form give? Tap one. Then tap the check mark.",
+  "pluspol.i12.why": "12 − 6 = 6, and the short form 3x gives 6 as well.",
+  "pluspol.i13": "What is it? Tap one. Then tap the check mark.",
+  "pluspol.i13.why": "7 − 7 = 0, and 0 · x² is 0.",
+  "pluspol.i14": "How many terms does the sum have? Tap one. Then tap the check mark.",
+  "pluspol.i14.why": "The x-terms make −2x + 2x = 0, so x³ + 4x² is left.",
+  "pluspol.i15": "What stands in the x² column? Tap one. Then tap the check mark.",
+  "pluspol.i15.why": "There is no x² in it, and that is 0 of them. It keeps the columns in order.",
+  "pluspol.i16": "What is the highest power in the answer? Tap one. Then tap the check mark.",
+  "pluspol.i16.why": "The two 6x² cancel, so −x − 2 is left.",
+  "pluspol.i17": "The term −4x is subtracted. What happens? Tap one. Then tap the check mark.",
+  "pluspol.i17.why": "Taking away a debt of 4x is like getting 4x.",
+  "pluspol.i18": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pluspol.i18.why": "Taking away −6x adds 6x, so the answer is 2x² + 4x.",
+  "pluspol.i19": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pluspol.i19.why": "The terms 3x and −5 are not alike, so the sum stays 3x² + 3x − 5.",
+  "pluspol.i20": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pluspol.i20.why": "Both signs were changed. Test x = 2: 7 − 7 = 0 and 6 − 6 = 0.",
+  "pluspol.i21": "What is the sum? Tap one. Then tap the check mark.",
+  "pluspol.i21.why": "The terms a²b and ab are two kinds, because one of them holds a twice.",
+  "pluspol.i22": "What is left over after the cost? Tap one. Then tap the check mark.",
+  "pluspol.i22.why": "20x − 50 − 8x − 30. With x = 10: 150 − 110 = 40.",
+  "pluspol.i23": "What is B − A? Tap one. Then tap the check mark.",
+  "pluspol.i23.why": "Turning the difference around changes every sign.",
+  "pluspol.i24": "Which sum shows that this fails? Tap one. Then tap the check mark.",
+  "pluspol.i24.why": "The terms x² and −x² cancel, and x + 3 has degree 1.",
+  "pluspol.i25": "What is it? Tap one. Then tap the check mark.",
+  "pluspol.i25.why": "2x − x − x = 0 and 3 + 1 − 4 = 0.",
+  "pluspol.i26": "What does the second one have to do with the first? Tap one. Then tap the check mark.",
+  "pluspol.i26.why": "Hundreds, tens and ones are x², x and numbers. The difference is 2x² + 2x + 1.",
+  "pluspol.i27": "What is it? Tap one. Then tap the check mark.",
+  "pluspol.i27.why": "Both are the same in another order.",
+  "pluspol.i28": "What can this test not show? Tap one. Then tap the check mark.",
+  "pluspol.i28.why": "At 0 only the plain number is left. Take x = 2 as well.",
+  "pluspol.i29": "Which polynomial is missing? Tap one. Then tap the check mark.",
+  "pluspol.i29.why": "Take x² − 5x from 4x² + 2x: 2x + 5x = 7x.",
+  "pluspol.i30": "How much larger is the second one? Tap one. Then tap the check mark.",
+  "pluspol.i30.why": "Only the last terms differ: 9 − (−9) = 18."
+ }
+}

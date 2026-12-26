@@ -23,32 +23,61 @@ status: validated
 # Set Membership and Notation
 
 ## Core Idea
-Sets are collections of distinct objects where membership (∈) denotes an element belongs and non-membership (∉) denotes it does not. Sets can be described in roster form {a,b,c}, set-builder notation {x | P(x)}, or by properties. The order and repetition of elements in notation are irrelevant to the set itself.
+Sets are collections of distinct objects where membership (∈) denotes an element belongs and non-membership (∉) denotes it does not. You can write a set as a list, {a, b, c} (roster form), or by a rule, {x | P(x)} (set-builder form), read “all x such that P(x) holds”. Order and repetition in the list make no difference. A set may itself be an element of another set. So keep two questions apart: is x listed in A (x ∈ A), or are all elements of x in A (x ⊆ A)?
 
 ## How It's Best Learned
-Start with concrete examples: {1,2,3}, {vowels}, ∅. Practice translating between roster and set-builder notation: {2,4,6,8} = {n | n is even and 1 ≤ n ≤ 8}. Verify membership: 5 ∉ {primes ≤ 3}.
+Write {2, 4, 6, 8} as a rule, and write {x | x is an integer and x² < 10} as a list. Test the border numbers of each rule.
+
+Then take A = {1, {2, 3}} and count its elements. There are two. For each of 1, 2, {2, 3} and {1}, decide whether it is in A (∈), is a subset of A (⊆), both or neither. You should find that 1 ∈ A, that 2 is neither, that {2, 3} ∈ A and that {1} ⊆ A.
+
+Note that braces hold the elements themselves. {vowels} is a set with one element, a word. For the vowels write {a, e, i, o, u} or {x | x is a vowel}.
+
+If you are stuck, use envelopes for sets. An empty envelope is ∅, the set with no elements.
 
 ## Common Misconceptions
-- Confusing set notation {a,b} with interval notation (a,b) or ordered pairs. - Treating {1,1,2} as different from {1,2} when sets contain only distinct elements. - Assuming the order of elements in roster notation matters.
+- “{3, 5} and (3, 5) are the same.” {3, 5} is a set. (3, 5) is an ordered pair or an open interval, and the text must tell which.
+- “{1, 1, 2} differs from {1, 2}.” They have the same elements, so they are the same set. Order does not count either.
+- “2 ⊆ {1, 2} and 2 ∈ {1, 2} say the same.” 2 is an element. The subset is {2}.
+- “∅ and {∅} are the same.” ∅ has no element, and {∅} has one.
+- “ℕ starts at 1”, or “ℕ starts at 0”. Books differ, so look at the definition.
 
 ## Questions
 
 ```yaml
 - question: "Which of the following sets is equal to {3, 1, 2, 1}?"
   type: multiple-choice
-  options: ["{1, 2, 3}", "{3, 1, 2, 1, 1}", "{1, 1, 2, 3}", "None — the sets differ because the orders differ"]
+  options:
+    - "{1, 2, 3}"
+    - "{1, {2}, 3}"
+    - "{(3, 1), (2, 1)}"
+    - "None: a set may not repeat an element"
   answer: 0
-  explanation: "Sets contain only distinct elements and are order-independent. {3,1,2,1} has distinct elements 1, 2, and 3, which equals {1,2,3}. The repeated 1 and the listing order are irrelevant to set identity."
+  explanation: "The list {3, 1, 2, 1} names the elements 1, 2 and 3; naming 1 twice changes nothing. {1, {2}, 3} has the set {2} as an element in place of the number 2. {(3, 1), (2, 1)} has two ordered pairs as elements. A repeated entry is allowed in writing; it simply does not count twice."
 
 - question: "The notation (3, 5) and the notation {3, 5} represent the same mathematical object."
   type: true-false
   answer: false
   explanation: "(3,5) is an ordered pair (or an open interval on the real line), where position matters. {3,5} is a set, where order does not matter and {3,5} = {5,3}. These are distinct mathematical objects with different definitions and uses."
 
-- question: "Translate the set {2, 4, 6, 8, 10} into set-builder notation."
+- question: "Write the set {2, 4, 6, 8, 10} in set-builder notation in two different ways."
   type: short-answer
-  answer: "{x | x is a positive even integer and x ≤ 10}"
-  explanation: "Set-builder notation {x | P(x)} names a variable and states the condition all members satisfy. This set contains exactly the positive even integers up to 10. Equivalent formulations such as {x ∈ ℤ | x = 2n, 1 ≤ n ≤ 5} are also correct — multiple phrasings can describe the same set."
+  answer: "For example {x ∈ ℤ | x is even and 1 ≤ x ≤ 10} and {2n | n ∈ ℤ and 1 ≤ n ≤ 5}."
+  explanation: "Any rule with exactly these five elements is right. Check the borders: 0 must stay out and 10 must be in. Without x ∈ ℤ, the reader has to guess where x comes from."
+
+- question: "Let A = {1, {1, 2}, 3}. Which statement is true?"
+  type: multiple-choice
+  options:
+    - "2 ∈ A"
+    - "{1, 2} ⊆ A"
+    - "{1, 2} ∈ A"
+    - "A has four elements"
+  answer: 2
+  explanation: "The items of A are 1, {1, 2} and 3, so A has three elements and {1, 2} is one of them. The number 2 is not an item of A; it is an element of an element. For {1, 2} ⊆ A the number 2 would have to be an item."
+
+- question: "For every set A, ∅ ∈ A."
+  type: true-false
+  answer: false
+  explanation: "∅ is a subset of every set, but an element only of those that list it. {1, 2} has the elements 1 and 2 and nothing else, so ∅ is not an element of it. {∅, 1} is a set for which ∅ ∈ A holds."
 ```
 
 ## Explainer
@@ -59,6 +88,8 @@ Two features distinguish sets from lists or sequences. First, repetition is igno
 
 Sets can be described in two main ways. Roster form lists the elements explicitly: {2, 4, 6, 8}. Set-builder notation describes them by a property: {x | x is a positive even integer less than 10}. The vertical bar reads as "such that." Set-builder notation is indispensable when a set is too large to list (e.g., {x | x is a prime number}) or is defined by a condition rather than an enumeration.
 
-A common source of confusion is the overlap in notation between sets and other mathematical objects. The curly braces {a, b} denote a set; the round parentheses (a, b) denote an ordered pair or an open interval. These are entirely different structures. In an ordered pair, (3, 5) ≠ (5, 3). In a set, {3, 5} = {5, 3}. Keeping this distinction clear is essential as you encounter Cartesian products and relations, where both notations appear together.
+Watch the brackets. {3, 5} is a set, and {3, 5} = {5, 3}. (3, 5) can be an ordered pair, and then (3, 5) ≠ (5, 3). The same (3, 5) can also mean an open interval, all real numbers between 3 and 5. Only the text around it tells you which.
 
-Set membership is the simplest and most primitive relation in mathematics. Every structure you will encounter in formal set theory — subsets, functions, ordered pairs, numbers — is ultimately built from sets and the ∈ relation. Mastering the notation now pays compounding dividends: when you later define the natural numbers as sets, or describe a function as a set of ordered pairs, the logic will feel natural rather than arbitrary.
+**A worked example.** Let A = {1, {2, 3}, ∅}. Go through the items between the outer braces: 1, then {2, 3}, then ∅. So A has three elements. Is 2 ∈ A? No: 2 is an element of an element. Is {2, 3} ∈ A? Yes, it is the second item. Is {2, 3} ⊆ A? For that, 2 and 3 themselves would have to be items of A. They are not, so no. Is {1} ⊆ A? Yes, because 1 is an item. Is ∅ ∈ A? Yes, it is listed. Is ∅ ⊆ A? Yes, and this holds for every set, because ∅ has no element that could be missing.
+
+In formal set theory, numbers, ordered pairs and functions are all built from sets and the relation ∈. That is one way to found mathematics; there are others, such as type theory. **Where to be careful:** symbols are customs. Some books let ℕ begin with 0, others with 1. Some write a colon in place of the bar. And a rule needs a stock to draw from: {x | x² = 2} has two elements among the real numbers and none among the fractions, so write {x ∈ ℝ | x² = 2}.

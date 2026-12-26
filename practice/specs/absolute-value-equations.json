@@ -1,0 +1,542 @@
+{
+ "topic": "absolute-value-equations",
+ "learner": "self",
+ "understand": {
+  "distance": "|2x − 3| = 7 says: 2x − 3 is 7 away from zero, so it is 7 or −7",
+  "alone": "get the bars alone first, then make two equations",
+  "count": "bars equal to a positive number: two cases; to 0: one; to a negative number: none",
+  "decide late": "look at the right side only when the bars stand alone: |x| − 8 = −6 has solutions",
+  "check": "put both answers into the first equation"
+ },
+ "can": {
+  "alone": {
+   "claim": "produce",
+   "does": "undoes the number outside the bars, then finds both solutions"
+  },
+  "split": {
+   "claim": "produce",
+   "does": "splits into two equations and solves both"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "counts solutions, gets the bars alone, reads a graph and finds slips"
+  },
+  "slide": {
+   "claim": "explain",
+   "does": "reads two, one and no solution from a V-shaped graph and explains the three cases"
+  }
+ },
+ "errors": {
+  "splits-too-early": {
+   "looks": "makes two equations before the bars are alone",
+   "suggests": "the number outside is not part of the distance",
+   "next": "undo what stands outside first"
+  },
+  "thinks-bars-just-drop-the-minus": {
+   "looks": "turns every minus inside the bars into a plus",
+   "suggests": "the bars work on the finished value inside",
+   "next": "work out the inside first"
+  },
+  "gives-up-at-a-minus": {
+   "looks": "sees a minus on the right and says “none” too early",
+   "suggests": "the bars do not stand alone yet",
+   "next": "undo the outside, then look at the right side"
+  },
+  "counts-two-for-zero": {
+   "looks": "counts two solutions for 0",
+   "suggests": "0 and −0 are the same number",
+   "next": "write both cases and compare"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "thinks-zero-means-none": {
+   "looks": "takes a 0 for “no solution”",
+   "suggests": "bars can be 0, when the inside is 0; only a negative number means none",
+   "next": "ask which x makes the inside 0"
+  }
+ },
+ "tasks": [
+  {
+   "id": "get-the-bars-alone",
+   "can": "alone",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "absSolve",
+   "items": 8,
+   "params": {
+    "forms": [
+     "plain"
+    ]
+   },
+   "typing": "type both numbers with a comma between them, in any order, such as 3, −9"
+  },
+  {
+   "id": "split-into-two",
+   "can": "split",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "absSolve",
+   "items": 8,
+   "params": {
+    "forms": [
+     "shift",
+     "lead"
+    ]
+   },
+   "typing": "type both numbers with a comma between them, in any order"
+  },
+  {
+   "id": "two-one-or-none",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "bareq",
+    "items": [
+     {
+      "id": "i1",
+      "show": "|2x − 3| = 7",
+      "a": "5 and −2",
+      "no": {
+       "5 and −5": "just-changes-the-sign-of-the-first-answer",
+       "only 5": "finds-one-answer-only"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "|3x + 6| − 4 = 8\nPia writes: 3x + 6 = 12 or 3x + 6 = −12",
+      "a": "Right, she added 4 in her head.",
+      "no": {
+       "Wrong, it must be 8 and −8.": "splits-too-early",
+       "Wrong, there is only one case.": "finds-one-answer-only"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "|x − 5| = −3",
+      "a": "none",
+      "no": {
+       "two": "does-not-test-the-claim",
+       "one": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "|x| − 8 = −6",
+      "a": "two",
+      "no": {
+       "none": "gives-up-at-a-minus",
+       "one": "finds-one-answer-only"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "|x + 2| = 0",
+      "a": "one",
+      "no": {
+       "two": "counts-two-for-zero",
+       "none": "thinks-zero-means-none"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "|5x − 2| + 3 = 11",
+      "a": "take 3 from both sides",
+      "no": {
+       "write 5x − 2 = 11 or −11": "splits-too-early",
+       "add 2 to both sides": "undoes-in-the-wrong-order"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "2|x − 1| = 10",
+      "a": "|x − 1| = 5",
+      "no": {
+       "2x − 2 = 10 only": "finds-one-answer-only",
+       "|x − 1| = 8": "subtracts-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "|x + 4| = 9",
+      "a": "x + 4 is 9 or −9.",
+      "no": {
+       "x + 4 and x − 4 are 9.": "thinks-bars-just-drop-the-minus",
+       "x is 9 or −9.": "splits-too-early"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "|x − 6| = 2",
+      "a": "It is 2 away from 6.",
+      "no": {
+       "It is 6 away from 2.": "swaps-the-two-numbers",
+       "It is 2 away from −6.": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "|3 − 7|",
+      "a": "4",
+      "no": {
+       "10": "thinks-bars-just-drop-the-minus",
+       "−4": "thinks-distance-can-be-negative"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "|−x| = 5",
+      "a": "5 and −5",
+      "no": {
+       "only −5": "finds-one-answer-only",
+       "There are none.": "gives-up-at-a-minus"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "−3|x| = −12",
+      "a": "two",
+      "no": {
+       "one": "finds-one-answer-only",
+       "none": "gives-up-at-a-minus"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "4|x| + 9 = 1",
+      "a": "none",
+      "no": {
+       "two": "does-not-test-the-claim",
+       "one": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "|x + 1| = k has exactly one solution.",
+      "a": "0",
+      "no": {
+       "1": "may-be-guessing",
+       "−1": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A bus stop is at kilometer 40 of a road. A bus is 15 km away from it.",
+      "a": "|x − 40| = 15",
+      "no": {
+       "|x − 15| = 40": "swaps-the-two-numbers",
+       "|x + 40| = 15": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The solutions are 3 and 11.",
+      "a": "|x − 7| = 4",
+      "no": {
+       "|x − 4| = 7": "swaps-the-two-numbers",
+       "|x + 7| = 4": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "|2x| = 6 and 2|x| = 6",
+      "a": "yes, 3 and −3 both times",
+      "no": {
+       "no, the first has only 3": "finds-one-answer-only",
+       "no, the second has 6 and −6": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The graph of y = |x − 2| is a V. A level line is drawn at the height 3.",
+      "a": "the solutions of |x − 2| = 3",
+      "no": {
+       "the value of |3 − 2|": "swaps-the-two-numbers",
+       "the solutions of |x − 3| = 2": "swaps-the-two-numbers"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The graph of y = |x − 2| is a V with its tip at (2, 0).",
+      "a": "|x − 2| = −1 has no solution.",
+      "no": {
+       "|x − 2| = −1 has the solution 2.": "thinks-zero-means-none",
+       "|x − 2| = −1 has the solution 1.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Line 1: |x − 3| + 2 = 9\nLine 2: x − 3 + 2 = 9 or x − 3 + 2 = −9\nLine 3: x = 10 or x = −8",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1: |2x + 1| = 9\nLine 2: 2x + 1 = 9 or 2x + 1 = −9\nLine 3: x = 4 or x = −4",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: 5 − |x| = 2\nLine 2: −|x| = −3\nLine 3: |x| = 3\nLine 4: x = 3 or x = −3",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "|x − 4| = 6\nTim checks 10 and is happy.",
+      "a": "the other solution, −2",
+      "no": {
+       "the other solution, −10": "just-changes-the-sign-of-the-first-answer",
+       "nothing, 10 is right": "finds-one-answer-only"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "|x + 5| = 3",
+      "a": "x is −2 or −8; the inside counts.",
+      "no": {
+       "Lea is right, so there is none.": "thinks-bars-just-drop-the-minus",
+       "x is 2 or 8; the bars do that.": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "|4x − 8| = 0",
+      "a": "only 2",
+      "no": {
+       "2 and −2": "counts-two-for-zero",
+       "only 0": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "|x| = x",
+      "a": "for 0 and all positive numbers",
+      "no": {
+       "for every number": "does-not-test-the-claim",
+       "for 0 only": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A machine cuts rods of 80 mm. The largest error allowed is 2 mm.",
+      "a": "|L − 80| = 2",
+      "no": {
+       "|L − 2| = 80": "swaps-the-two-numbers",
+       "L − 80 = 2": "finds-one-answer-only"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "|x/2| = 5",
+      "a": "10 and −10",
+      "no": {
+       "2.5 and −2.5": "does-the-same-instead-of-the-opposite",
+       "10 only": "finds-one-answer-only"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "|x − 1| = 4 has the solutions 5 and −3.",
+      "a": "1",
+      "no": {
+       "4": "may-be-guessing",
+       "0": "just-changes-the-sign-of-the-first-answer"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "10 = |x + 3| + 10",
+      "a": "x = −3",
+      "no": {
+       "There is none.": "thinks-zero-means-none",
+       "x = 17 or x = −23": "splits-too-early"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "slide-the-ruler",
+   "can": "slide",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "|x − 2|",
+      "t": "−2, −1, 0, 1, 2, 3, 4, 5, 6",
+      "v": "4, 3, 2, 1, 0, 1, 2, 3, 4",
+      "p": "(2, 0)",
+      "s": "−1 and 5",
+      "r": "height 1: 1 and 3; height 0: 2; height −2: none"
+     },
+     {
+      "e": "|x + 1|",
+      "t": "−5, −4, −3, −2, −1, 0, 1, 2, 3",
+      "v": "4, 3, 2, 1, 0, 1, 2, 3, 4",
+      "p": "(−1, 0)",
+      "s": "−4 and 2",
+      "r": "height 1: −2 and 0; height 0: −1; height −2: none"
+     },
+     {
+      "e": "|x − 3|",
+      "t": "−1, 0, 1, 2, 3, 4, 5, 6, 7",
+      "v": "4, 3, 2, 1, 0, 1, 2, 3, 4",
+      "p": "(3, 0)",
+      "s": "0 and 6",
+      "r": "height 1: 2 and 4; height 0: 3; height −2: none"
+     },
+     {
+      "e": "|x + 2|",
+      "t": "−6, −5, −4, −3, −2, −1, 0, 1, 2",
+      "v": "4, 3, 2, 1, 0, 1, 2, 3, 4",
+      "p": "(−2, 0)",
+      "s": "−5 and 1",
+      "r": "height 1: −3 and −1; height 0: −2; height −2: none"
+     }
+    ]
+   },
+   "materials": "squared paper, a pencil, a ruler",
+   "setup": "you will draw the graph of y = {e} and lay the ruler level across it",
+   "ask": "make a table for x = {t}; you should get {v} | mark the points and join them: a V; where is its tip? ({p}) | lay the ruler level at height 3 and read where it meets the V: {s}; put both into {e} = 3 | now slide it down to 1, to 0 and to −2; how many meetings each time? | write the three equations that go with it and their solutions ({r}) | slide it to any height c: say with c when there are two, one or no solutions | why does {e} + 5 = 3 have none, though 3 is positive?",
+   "watch": [
+    {
+     "see": "the graph is a straight line",
+     "means": "a value inside was not turned into a distance",
+     "next": "work out the bars for the smallest x again"
+    },
+    {
+     "see": "the tip lies at the mirrored x",
+     "means": "the sign inside was read off directly",
+     "next": "ask which x makes the inside 0"
+    },
+    {
+     "see": "you say that height 0 has no solution",
+     "means": "the ruler touches the tip, so there is one",
+     "next": "put the x of the tip in"
+    },
+    {
+     "see": "the last question seems strange",
+     "means": "the bars are not alone: {e} = −2",
+     "next": "slide the ruler to −2"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "x on the right side too": "solving-absolute-value-equations-review",
+  "fresh equations with a factor in front of the bars or with no solution": "no generator form; the statement game has them"
+ },
+ "sources": [
+  "https://openstax.org/books/intermediate-algebra-2e/pages/2-7-solve-absolute-value-inequalities"
+ ],
+ "lines": {
+  "bareq.i1": "What are the solutions? Tap one. Then tap the check mark.",
+  "bareq.i1.why": "2x − 3 = 7 gives 5, 2x − 3 = −7 gives −2.",
+  "bareq.i2": "What do you say? Tap one. Then tap the check mark.",
+  "bareq.i2.why": "|3x + 6| = 12. The solutions are 2 and −6. Check: 12 − 4 = 8.",
+  "bareq.i3": "How many solutions are there? Tap one. Then tap the check mark.",
+  "bareq.i3.why": "A distance is never negative.",
+  "bareq.i4": "How many solutions are there? Tap one. Then tap the check mark.",
+  "bareq.i4.why": "First add 8: |x| = 2. So 2 and −2.",
+  "bareq.i5": "How many solutions are there? Tap one. Then tap the check mark.",
+  "bareq.i5.why": "The inside must be 0. Only −2 does that.",
+  "bareq.i6": "What is the first step? Tap one. Then tap the check mark.",
+  "bareq.i6.why": "The bars must be alone: |5x − 2| = 8. Then split.",
+  "bareq.i7": "What comes next? Tap one. Then tap the check mark.",
+  "bareq.i7.why": "Divide by 2. Then x is 6 or −4.",
+  "bareq.i8": "What does it say? Tap one. Then tap the check mark.",
+  "bareq.i8.why": "The whole inside is 9 or −9. So x is 5 or −13.",
+  "bareq.i9": "What does it say about x? Tap one. Then tap the check mark.",
+  "bareq.i9.why": "x is 8 or 4.",
+  "bareq.i10": "What is it worth? Tap one. Then tap the check mark.",
+  "bareq.i10.why": "First the inside: −4. Its distance from zero is 4.",
+  "bareq.i11": "What are the solutions? Tap one. Then tap the check mark.",
+  "bareq.i11.why": "x and −x are equally far from zero.",
+  "bareq.i12": "Divide first. How many numbers fit? Tap one. Then tap the check mark.",
+  "bareq.i12.why": "Divide by −3: |x| = 4.",
+  "bareq.i13": "How many solutions are there? Tap one. Then tap the check mark.",
+  "bareq.i13.why": "4|x| = −8, so |x| = −2. No distance is negative.",
+  "bareq.i14": "What is k? Tap one. Then tap the check mark.",
+  "bareq.i14.why": "Only the distance 0 is reached once.",
+  "bareq.i15": "Which equation fits the place x of the bus? Tap one. Then tap the check mark.",
+  "bareq.i15.why": "The bus is at kilometer 25 or 55.",
+  "bareq.i16": "Which equation has them? Tap one. Then tap the check mark.",
+  "bareq.i16.why": "7 lies in the middle, 4 is the distance to each.",
+  "bareq.i17": "Do they have the same solutions? Tap one. Then tap the check mark.",
+  "bareq.i17.why": "|2x| is 2 · |x|, because 2 is positive.",
+  "bareq.i18": "What do the crossings tell you? Tap one. Then tap the check mark.",
+  "bareq.i18.why": "There both sides have the same height: at x = −1 and x = 5.",
+  "bareq.i19": "A level line at the height −1 never meets it. What does this mean? Tap one. Then tap the check mark.",
+  "bareq.i19.why": "The V never goes below 0.",
+  "bareq.i20": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "bareq.i20.why": "First |x − 3| = 7. Then x = 10 or x = −4. One answer was right only by luck.",
+  "bareq.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "bareq.i21.why": "2x = −10, so x = −5. Solve the second equation as well.",
+  "bareq.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "bareq.i22.why": "A minus in front of the bars is fine. Check: 5 − 3 = 2.",
+  "bareq.i23": "What is missing? Tap one. Then tap the check mark.",
+  "bareq.i23.why": "x − 4 = −6 gives −2. A check of one answer does not show the other.",
+  "bareq.i24": "Lea says: x cannot be negative, there are bars. What is right? Tap one. Then tap the check mark.",
+  "bareq.i24.why": "The bars make their result positive or 0, not x.",
+  "bareq.i25": "What are the solutions? Tap one. Then tap the check mark.",
+  "bareq.i25.why": "4x − 8 = 0. Both cases are the same here.",
+  "bareq.i26": "For which x is this true? Tap one. Then tap the check mark.",
+  "bareq.i26.why": "For −3 it says 3 = −3.",
+  "bareq.i27": "Which equation gives the two extreme lengths? Tap one. Then tap the check mark.",
+  "bareq.i27.why": "They are 82 mm and 78 mm.",
+  "bareq.i28": "What are the solutions? Tap one. Then tap the check mark.",
+  "bareq.i28.why": "x/2 is 5 or −5. Multiply by 2.",
+  "bareq.i29": "What is their middle? Tap one. Then tap the check mark.",
+  "bareq.i29.why": "Both are 4 away from 1. The middle is 0 only for |x| = c.",
+  "bareq.i30": "What is the solution? Tap one. Then tap the check mark.",
+  "bareq.i30.why": "Take 10 away: |x + 3| = 0."
+ }
+}

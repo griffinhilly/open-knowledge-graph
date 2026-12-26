@@ -1,0 +1,170 @@
+{
+ "title": "Vertex form",
+ "intro": "You are learning to read the turning point of a parabola straight from its equation, and to write one.",
+ "errors": {
+  "reads-the-sign-off-directly": {
+   "means": "The vertex is where the parentheses are 0, so the sign seems turned.",
+   "next": "Solve x + 3 = 0."
+  },
+  "reads-larger-as-wider": {
+   "means": "A larger number in front makes the curve rise faster.",
+   "next": "Compare the heights one step from the vertex."
+  },
+  "turns-the-last-number-too": {
+   "means": "The last number stands outside, and it is the height as it is.",
+   "next": "Put in the x of the vertex."
+  },
+  "reads-a-factor-as-a-shift": {
+   "means": "The number a stretches the curve but does not move it.",
+   "next": "Ask where the vertex of y = 3x² is."
+  },
+  "mixes-up-inside-and-outside": {
+   "means": "Inside the parentheses moves it sideways, outside moves it up or down.",
+   "next": "Make a table with three x-values."
+  },
+  "drops-a-part": {
+   "means": "Each number in the form does something, and one was left out.",
+   "next": "Point to a, h and k."
+  },
+  "thinks-two-forms-are-two-curves": {
+   "means": "Multiplied out, both forms are equal.",
+   "next": "Put x = 0 and x = 3 into both."
+  },
+  "reads-the-end-as-the-start": {
+   "means": "At x = 0 the square is not 0 here, so the last number is not the height.",
+   "next": "Put 0 in for x."
+  },
+  "mixes-up-the-two-axes-here": {
+   "means": "Left and right are mirrored, so the mirror line stands upright.",
+   "next": "Fold the picture in your mind."
+  },
+  "mirrors-at-the-wrong-line": {
+   "means": "The mirror stands at the x of the vertex, not at an axis.",
+   "next": "Count the steps to it."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim may have sounded right, but it was not tried.",
+   "next": "Put numbers in, or try one case."
+  },
+  "doubts-nothing": {
+   "means": "A line holds a mistake, though the work looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to that answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "read-off-the-vertex": {
+   "title": "Read off the vertex",
+   "about": "This checks that you can read the vertex. Type x and y with a comma between them, x first, such as −3, 5."
+  },
+  "which-curve-is-it": {
+   "title": "Which curve is it?",
+   "about": "This checks that you can find the graph of an equation in vertex form."
+  },
+  "where-did-the-curve-go": {
+   "title": "Where did the curve go?",
+   "about": "This checks shifts, width, equations from a vertex, both forms and slips."
+  },
+  "slide-the-curve": {
+   "title": "Slide the curve",
+   "materials": "squared paper, one thin sheet you can see through, a pencil",
+   "setup": "On the thin sheet draw y = x² once. Use the heights 9, 4, 1, 0, 1, 4, 9 for x = −3 to 3.",
+   "say": "1. Draw both axes on the squared paper: x from −8 to 8, y from −5 to 12.\n2. Lay the lowest point of the curve on {p}. Guess the equation.\n3. Read three points: at x = {t} the heights are {v}.\n4. Put the same x into {e}. Does it fit?\n5. Put them into the common wrong guess, {w}. Check: {u}.\n6. Multiply {e} out. Check: {m}. Test one x again.\n7. Turn the sheet upside down on the same point. What is the equation now?",
+   "watch": [
+    {
+     "see": "If your curve sits a little turned:",
+     "means": "Its mirror line must stand upright.",
+     "next": "Lay its axis along the lines of the squared paper."
+    },
+    {
+     "see": "If you wrote {w}:",
+     "means": "That curve has its tip on the other side.",
+     "next": "Ask which x makes the parentheses zero."
+    },
+    {
+     "see": "If your heights are all off by the same number:",
+     "means": "The last number is wrong.",
+     "next": "Read the height of the tip."
+    },
+    {
+     "see": "If you changed only the last number for the turned sheet:",
+     "means": "The minus belongs in front of the square.",
+     "next": "Look one step from the tip, where it is now 1 lower."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "vform.i1": "What is the vertex? Tap one. Then tap the check mark.",
+  "vform.i1.why": "At x = 4 the square is 0 and y is 7.",
+  "vform.i2": "Where is the lowest point? Tap one. Then tap the check mark.",
+  "vform.i2.why": "The part x + 3 is 0 for x = −3.",
+  "vform.i3": "How does it lie, compared with y = x²? Tap one. Then tap the check mark.",
+  "vform.i3.why": "The lowest point moves from 0 to 5.",
+  "vform.i4": "How does it lie, compared with y = x²? Tap one. Then tap the check mark.",
+  "vform.i4.why": "Every height is 5 smaller.",
+  "vform.i5": "How wide is it beside y = x²? Tap one. Then tap the check mark.",
+  "vform.i5.why": "Three steps from the vertex it is 3 higher, y = x² is 9 higher.",
+  "vform.i6": "What is its highest value? Tap one. Then tap the check mark.",
+  "vform.i6.why": "−2 times a square is 0 or less, so y is at most 6.",
+  "vform.i7": "Which equation fits? Tap one. Then tap the check mark.",
+  "vform.i7.why": "At x = 2 the square is 0 and −3 is left.",
+  "vform.i8": "What is it, multiplied out? Tap one. Then tap the check mark.",
+  "vform.i8.why": "The square gives x² − 6x + 9, and then you add 1.",
+  "vform.i9": "What is it, multiplied out? Tap one. Then tap the check mark.",
+  "vform.i9.why": "First the square: x² + 2x + 1, then times 2, then −5.",
+  "vform.i10": "What is it in vertex form? Tap one. Then tap the check mark.",
+  "vform.i10.why": "First h = 8/2 = 4, and the height there is 16 − 32 + 19 = 3.",
+  "vform.i11": "What do they have to do with each other? Tap one. Then tap the check mark.",
+  "vform.i11.why": "One form shows the vertex, the other the height at x = 0.",
+  "vform.i12": "Where does it meet the y-axis? Tap one. Then tap the check mark.",
+  "vform.i12.why": "Put in x = 0: 4 · 1 − 9.",
+  "vform.i13": "How often does it meet the x-axis? Tap one. Then tap the check mark.",
+  "vform.i13.why": "Its lowest height is 5.",
+  "vform.i14": "Where does it meet the x-axis? Tap one. Then tap the check mark.",
+  "vform.i14.why": "(x − 2)² = 9, so x − 2 is 3 or −3.",
+  "vform.i15": "Which way does it open, and where is the vertex? Tap one. Then tap the check mark.",
+  "vform.i15.why": "The minus in front turns it over, x + 2 is 0 at −2.",
+  "vform.i16": "What is different? Tap one. Then tap the check mark.",
+  "vform.i16.why": "Both have the vertex (1, 2). One step from it they are 5 or 3 higher.",
+  "vform.i17": "What is a in y = a(x − 1)² + 2? Tap one. Then tap the check mark.",
+  "vform.i17.why": "10 = a · 4 + 2, so 4a = 8.",
+  "vform.i18": "You make h larger by 3. What happens? Tap one. Then tap the check mark.",
+  "vform.i18.why": "The vertex is (h, k).",
+  "vform.i19": "Choose one. Tap one. Then tap the check mark.",
+  "vform.i19.why": "It stands upright through the vertex (−6, −1).",
+  "vform.i20": "Which other point must lie on it? Tap one. Then tap the check mark.",
+  "vform.i20.why": "6 is two to the right of 4, and 2 is two to the left.",
+  "vform.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "vform.i21.why": "Check at x = 3: 18 − 36 + 19 = 1.",
+  "vform.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "vform.i22.why": "The square comes before the 3. It is 3x² − 12x + 8.",
+  "vform.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "vform.i23.why": "Since x − (−5) is x + 5, it is y = (x + 5)² − 4.",
+  "vform.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "vform.i24.why": "4 + 4 is 8. The square is 0 at −4.",
+  "vform.i25": "How high does the water rise? Tap one. Then tap the check mark.",
+  "vform.i25.why": "The vertex is (2, 5). At x = 0 the water leaves at 1 m.",
+  "vform.i26": "Which price brings the most? Tap one. Then tap the check mark.",
+  "vform.i26.why": "There the square is 0. Each other price takes something away.",
+  "vform.i27": "Which equation is it now? Tap one. Then tap the check mark.",
+  "vform.i27.why": "The vertex is (−2, 7).",
+  "vform.i28": "Which value is the smallest? Tap one. Then tap the check mark.",
+  "vform.i28.why": "The values are 9, 1, 0 and 4. No square is below 0.",
+  "vform.i29": "Which form shows it at once? Tap one. Then tap the check mark.",
+  "vform.i29.why": "At x = 0 only the last number 10 is left. In the other form you must calculate 9 + 1.",
+  "vform.i30": "What do they share? Tap one. Then tap the check mark.",
+  "vform.i30.why": "One opens up, the other down, from (5, 3)."
+ }
+}

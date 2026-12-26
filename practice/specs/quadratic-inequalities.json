@@ -1,0 +1,587 @@
+{
+ "topic": "quadratic-inequalities",
+ "learner": "self",
+ "understand": {
+  "ask": "for which x is the parabola above, or below, the x-axis?",
+  "zeros": "only at a zero can the sign change, so the zeros cut the line into pieces",
+  "test": "one test number in each piece decides for the whole piece",
+  "shape": "opens up: below the axis between the zeros, above it outside",
+  "ends": "≤ and ≥ take the zeros in, < and > leave them out",
+  "special": "without real zeros the sign is the same everywhere: all numbers, or none"
+ },
+ "can": {
+  "work": {
+   "claim": "produce",
+   "does": "solves x² + bx + c compared with 0"
+  },
+  "work2": {
+   "claim": "produce",
+   "does": "finds the zeros, the first step"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "decides signs, borders, special cases and stories"
+  },
+  "show": {
+   "claim": "explain",
+   "does": "marks the sign of a quadratic on a strip with test numbers and explains why one test per piece is enough"
+  }
+ },
+ "errors": {
+  "divides-by-x-here": {
+   "looks": "x may be negative or 0",
+   "suggests": "then the sign would flip, or it is not allowed",
+   "next": "bring all to one side and factor"
+  },
+  "does-not-flip-the-sign": {
+   "looks": "leaves the inequality sign as it is",
+   "suggests": "times a negative number turns it around",
+   "next": "test one number in both"
+  },
+  "doubts-a-true-statement": {
+   "looks": "says no to a statement that holds",
+   "suggests": "one odd-looking case was taken for a failure",
+   "next": "test the statement with small numbers"
+  },
+  "finds-one-piece-only": {
+   "looks": "one side is missing or too much",
+   "suggests": "look at negative numbers too",
+   "next": "test a number far to the left"
+  },
+  "invents-zeros": {
+   "looks": "takes numbers although nothing is 0",
+   "suggests": "x² + 4 has no real zero",
+   "next": "put your number in"
+  },
+  "misses-the-real-slip": {
+   "looks": "names a step that is right",
+   "suggests": "the end was judged, not each line",
+   "next": "compare each line with the line above it"
+  },
+  "misses-the-special-case": {
+   "looks": "mixes up all, none and one number",
+   "suggests": "without a change of sign one test decides for all",
+   "next": "what is the least value of the square?"
+  },
+  "mistakes-the-border": {
+   "looks": "takes the zeros in or leaves them out wrongly",
+   "suggests": "at a zero the value is 0",
+   "next": "is 0 allowed by the sign?"
+  },
+  "mixes-up-and-with-or-here": {
+   "looks": "joins the pieces with the wrong word",
+   "suggests": "a chain means both at once",
+   "next": "test a number against your answer"
+  },
+  "mixes-up-two-terms": {
+   "looks": "takes one term for its neighbor",
+   "suggests": "the two terms often stand side by side",
+   "next": "say in your own words what each term means"
+  },
+  "picks-an-example-that-does-not-decide": {
+   "looks": "it agrees with the claim or does not belong to it",
+   "suggests": "it must break the claim",
+   "next": "test both parts of the claim"
+  },
+  "slips-in-the-arithmetic": {
+   "looks": "the plan is right, one product or sum is off",
+   "suggests": "a step was done too fast in the head",
+   "next": "work the step out on paper again"
+  },
+  "slips-with-a-negative-number": {
+   "looks": "loses a sign when putting it in",
+   "suggests": "use parentheses",
+   "next": "(−1)² is 1"
+  },
+  "takes-a-root-too-soon": {
+   "looks": "a root on both sides hides the negative numbers",
+   "suggests": "get 0 on the right side",
+   "next": "factor instead"
+  },
+  "takes-the-wrong-piece": {
+   "looks": "picks the pieces where the sign is the other one",
+   "suggests": "a test number decides",
+   "next": "put 0 or another easy number in"
+  },
+  "tests-at-the-zeros": {
+   "looks": "the value there is 0",
+   "suggests": "a test number lies inside a piece",
+   "next": "take numbers between the zeros and outside"
+  },
+  "tests-one-piece-three-times": {
+   "looks": "all numbers lie in the same piece",
+   "suggests": "each piece needs its own test",
+   "next": "mark the zeros on a line"
+  },
+  "trusts-a-rule-that-fails": {
+   "looks": "takes a statement as true in every case",
+   "suggests": "it holds in some cases only",
+   "next": "look for one case where it fails"
+  },
+  "turns-some-signs-only": {
+   "looks": "not every term changed",
+   "suggests": "all terms change",
+   "next": "go term by term"
+  },
+  "writes-the-ends-in-the-wrong-order": {
+   "looks": "the larger number stands first",
+   "suggests": "from small to large",
+   "next": "look at the number line"
+  }
+ },
+ "tasks": [
+  {
+   "id": "between-or-outside",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "inequality",
+   "items": 8,
+   "params": {
+    "forms": [
+     "quadratic"
+    ]
+   },
+   "about_facts": "four choices to tap"
+  },
+  {
+   "id": "zeros-first",
+   "can": "work2",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "quadratic",
+   "items": 8,
+   "params": {
+    "forms": [
+     "monic"
+    ]
+   },
+   "about_facts": "typed answer: both numbers with a comma between them"
+  },
+  {
+   "id": "test-each-piece",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "qin",
+    "items": [
+     {
+      "id": "i1",
+      "show": "(x − 1)(x − 6) > 0",
+      "a": "x < 1 or x > 6",
+      "no": {
+       "1 < x < 6": "takes-the-wrong-piece",
+       "only x > 6": "finds-one-piece-only"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "(x + 2)(x − 3) ≤ 0",
+      "a": "−2 ≤ x ≤ 3",
+      "no": {
+       "−2 < x < 3": "mistakes-the-border",
+       "x ≤ −2 or x ≥ 3": "takes-the-wrong-piece"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "x² < 25",
+      "a": "−5 < x < 5",
+      "no": {
+       "x < 5": "finds-one-piece-only",
+       "x < 5 or x > −5": "mixes-up-and-with-or-here"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "x² > 9",
+      "a": "x < −3 or x > 3",
+      "no": {
+       "x > 3 or x > −3": "mixes-up-and-with-or-here",
+       "only x > 3": "finds-one-piece-only"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "x² + 1 > 0",
+      "a": "all real numbers",
+      "no": {
+       "none": "misses-the-special-case",
+       "only x > 0": "finds-one-piece-only"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "x² + 4 < 0",
+      "a": "none",
+      "no": {
+       "all real numbers": "misses-the-special-case",
+       "−2 < x < 2": "invents-zeros"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "(x − 5)² ≤ 0",
+      "a": "only 5",
+      "no": {
+       "none": "misses-the-special-case",
+       "all real numbers": "misses-the-special-case"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "(x − 5)² > 0",
+      "a": "all but 5",
+      "no": {
+       "all real numbers": "mistakes-the-border",
+       "only x > 5": "finds-one-piece-only"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "−x² + 4 > 0",
+      "a": "−2 < x < 2",
+      "no": {
+       "x < −2 or x > 2": "takes-the-wrong-piece",
+       "all real numbers": "misses-the-special-case"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "−x² + 5x − 6 > 0\nyou multiply by −1",
+      "a": "x² − 5x + 6 < 0",
+      "no": {
+       "x² − 5x + 6 > 0": "does-not-flip-the-sign",
+       "x² + 5x − 6 < 0": "turns-some-signs-only"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "x² − 3x > 0",
+      "a": "x < 0 or x > 3",
+      "no": {
+       "x > 3": "divides-by-x-here",
+       "0 < x < 3": "takes-the-wrong-piece"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "x² ≥ 4x",
+      "a": "Bring 4x to the left.",
+      "no": {
+       "Divide by x.": "divides-by-x-here",
+       "Take the root of both sides.": "takes-a-root-too-soon"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "x² + 2x − 8 < 0 and the number −4",
+      "a": "No, it gives just 0.",
+      "no": {
+       "Yes, it is a zero.": "mistakes-the-border",
+       "No, it gives 8.": "slips-in-the-arithmetic"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "2x² − 5x − 3 ≥ 0 and the number −1",
+      "a": "Yes, it gives 4.",
+      "no": {
+       "No, it gives −6.": "slips-with-a-negative-number",
+       "No, it is negative.": "mixes-up-two-terms"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "An upward parabola has the zeros −1 and 4.",
+      "a": "between −1 and 4",
+      "no": {
+       "only left of −1": "takes-the-wrong-piece",
+       "everywhere right of 4": "takes-the-wrong-piece"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A downward parabola has the zeros −1 and 4.",
+      "a": "left of −1 and right of 4",
+      "no": {
+       "between −1 and 4": "takes-the-wrong-piece",
+       "nowhere at all": "misses-the-special-case"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Zeros 2 and 8. You test 5 and get a negative value.",
+      "a": "It is negative everywhere between 2 and 8.",
+      "no": {
+       "It is negative at 5, but nothing more is known.": "doubts-a-true-statement",
+       "It is negative for all numbers above 2.": "finds-one-piece-only"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Zeros 2 and 8",
+      "a": "0, 5 and 10",
+      "no": {
+       "2, 5 and 8": "tests-at-the-zeros",
+       "3, 5 and 7": "tests-one-piece-three-times"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A ball is 20t − 5t² meters high after t seconds.",
+      "a": "between 1 s and 3 s",
+      "no": {
+       "at all times after 3 s": "takes-the-wrong-piece",
+       "only before 1 s": "takes-the-wrong-piece"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A garden is x meters wide and 10 − x meters long. Its area shall be at least 21 square meters.",
+      "a": "from 3 to 7 meters",
+      "no": {
+       "only from 7 meters up": "finds-one-piece-only",
+       "up to 3 meters": "takes-the-wrong-piece"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A path runs along a valley. Its height at mile x is x² − 9x + 14, in feet above the river.",
+      "a": "between 2 and 7",
+      "no": {
+       "everywhere below 2": "takes-the-wrong-piece",
+       "everywhere above 7": "takes-the-wrong-piece"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Gia: “x² > 16 means x > 4.”",
+      "a": "−5",
+      "no": {
+       "5": "picks-an-example-that-does-not-decide",
+       "−3": "picks-an-example-that-does-not-decide"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Hugo: “The answer is always two pieces.”",
+      "a": "x² < 9",
+      "no": {
+       "x² > 9": "picks-an-example-that-does-not-decide",
+       "x² − 1 > 0": "picks-an-example-that-does-not-decide"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: x² − x − 12 < 0\nLine 2: zeros −3 and 4\nLine 3: x < −3 or x > 4",
+      "a": "Line 3: test 0, it gives −12.",
+      "no": {
+       "Line 2: the zeros are 3 and −4.": "misses-the-real-slip",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: x² ≤ 6x\nLine 2: divide by x: x ≤ 6\nLine 3: so −10 fits",
+      "a": "Line 2: x may be negative.",
+      "no": {
+       "Line 3: −10 is above 6.": "blames-a-later-line",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: x² − 6x + 10 > 0\nLine 2: 36 − 40 = −4\nLine 3: no real zeros, so no solution",
+      "a": "Line 3: all real numbers fit.",
+      "no": {
+       "Line 2: it is 76.": "misses-the-real-slip",
+       "Nothing is wrong.": "misses-the-special-case"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "−2 ≤ x ≤ 5\nIn an interval, a square bracket takes an end in and a round one leaves it out.",
+      "a": "[−2, 5]",
+      "no": {
+       "(−2, 5)": "mistakes-the-border",
+       "[5, −2]": "writes-the-ends-in-the-wrong-order"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "x < 1 or x > 3",
+      "a": "No number is above 3 and below 1.",
+      "no": {
+       "The numbers 1 and 3 themselves are missing.": "mistakes-the-border",
+       "It is right, only shorter.": "mixes-up-and-with-or-here"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "the curve y = (x − 2)²",
+      "a": "No, it is 0 there and above 0 beside it.",
+      "no": {
+       "Yes, the sign changes at every zero of a curve.": "trusts-a-rule-that-fails",
+       "Yes, from plus to minus.": "trusts-a-rule-that-fails"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "x² − 2x + 1 < 0",
+      "a": "none",
+      "no": {
+       "only 1": "mistakes-the-border",
+       "all but 1": "misses-the-special-case"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sign-strip",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "x² − x − 6",
+      "z": "−2 and 3",
+      "v": "6, −6 and 6",
+      "t": "−3, 0 and 4",
+      "l": "−2 < x < 3",
+      "g": "x < −2 or x > 3"
+     },
+     {
+      "q": "x² + 2x − 8",
+      "z": "−4 and 2",
+      "v": "7, −8 and 7",
+      "t": "−5, 0 and 3",
+      "l": "−4 < x < 2",
+      "g": "x < −4 or x > 2"
+     },
+     {
+      "q": "x² − 6x + 5",
+      "z": "1 and 5",
+      "v": "5, −4 and 5",
+      "t": "0, 3 and 6",
+      "l": "1 < x < 5",
+      "g": "x < 1 or x > 5"
+     },
+     {
+      "q": "−x² + 4x",
+      "z": "0 and 4",
+      "v": "−5, 4 and −5",
+      "t": "−1, 2 and 5",
+      "l": "x < 0 or x > 4",
+      "g": "0 < x < 4"
+     }
+    ]
+   },
+   "materials": "a long strip of paper, a pencil, two colors",
+   "setup": "draw a number line from −6 to 7 on the strip; the expression is {q}",
+   "ask": "find the zeros and mark them ({z}) | put one number from each piece into the expression: {t} gives {v} | color the pieces: one color for above 0, the other for below 0 | read off where it is below 0: {l} | read off where it is above 0: {g} | which numbers belong to neither color? | tell why one test number is enough for a whole piece; use a drawing of the curve",
+   "watch": [
+    {
+     "see": "two pieces next to each other have the same color",
+     "means": "at a simple zero the curve crosses, so the sign changes",
+     "next": "work out the test numbers again, with parentheses"
+    },
+    {
+     "see": "you wrote one chain for two outer pieces",
+     "means": "a chain means “and”",
+     "next": "write two parts with “or”"
+    },
+    {
+     "see": "the colors fit but your drawing does not",
+     "means": "look at the number in front of x²: up or down?",
+     "next": "draw the curve through the zeros once more"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "inequalities with one step or with bars": "algebra 1 pages",
+  "rational inequalities": "later"
+ },
+ "sources": [
+  "https://openstax.org/books/intermediate-algebra-2e/pages/9-8-solve-quadratic-inequalities"
+ ],
+ "lines": {
+  "qin.i1": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "qin.i1.why": "At 0 the product is 6, at 7 it is 6, at 3 it is −6.",
+  "qin.i2": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "qin.i2.why": "At 0 it is −6. The zeros count too, because of the ≤.",
+  "qin.i3": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "qin.i3.why": "−9 is below 5, but its square is 81.",
+  "qin.i4": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "qin.i4.why": "(−4)² is 16, so −4 fits too.",
+  "qin.i5": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "qin.i5.why": "x² is never below 0, so x² + 1 is at least 1.",
+  "qin.i6": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "qin.i6.why": "The left side is at least 4.",
+  "qin.i7": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "qin.i7.why": "A square is never below 0, and it is 0 only at x = 5.",
+  "qin.i8": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "qin.i8.why": "At 5 it is 0, and 0 > 0 is false.",
+  "qin.i9": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "qin.i9.why": "At 0 it is 4, at 3 it is −5. The curve opens down.",
+  "qin.i10": "What do you get? Tap one. Then tap the check mark.",
+  "qin.i10.why": "Every sign turns, and so does the inequality sign.",
+  "qin.i11": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "qin.i11.why": "Dividing by x would be wrong, since x can be negative. −1 gives 1 + 3 = 4.",
+  "qin.i12": "What do you do first? Tap one. Then tap the check mark.",
+  "qin.i12.why": "x² − 4x ≥ 0 has 0 on the right. Then find the zeros 0 and 4.",
+  "qin.i13": "Does this number solve it? Tap one. Then tap the check mark.",
+  "qin.i13.why": "16 − 8 − 8 = 0, and 0 < 0 is false.",
+  "qin.i14": "Does this number solve it? Tap one. Then tap the check mark.",
+  "qin.i14.why": "2 + 5 − 3 = 4.",
+  "qin.i15": "Where is it below the x-axis? Tap one. Then tap the check mark.",
+  "qin.i15.why": "The arms go up on both sides, and the dip lies between the zeros.",
+  "qin.i16": "Where is it below the x-axis? Tap one. Then tap the check mark.",
+  "qin.i16.why": "The hill lies between the zeros. Both arms go down.",
+  "qin.i17": "What do you know? Tap one. Then tap the check mark.",
+  "qin.i17.why": "Without a zero the curve cannot get to the other side of the axis.",
+  "qin.i18": "Which three test numbers are enough? Tap one. Then tap the check mark.",
+  "qin.i18.why": "One from each piece. At the zeros themselves the value is 0. 3, 5 and 7 all lie in one piece.",
+  "qin.i19": "When is it higher than 15 meters? Tap one. Then tap the check mark.",
+  "qin.i19.why": "It is at 15 meters at t = 1 and t = 3, and at 20 meters at t = 2.",
+  "qin.i20": "Which widths fit? Tap one. Then tap the check mark.",
+  "qin.i20.why": "x(10 − x) is 21 at 3 and at 7, and 25 at 5.",
+  "qin.i21": "Where does it lie below the river? Tap one. Then tap the check mark.",
+  "qin.i21.why": "(x − 2)(x − 7) is negative only between the zeros.",
+  "qin.i22": "Which number shows that Gia is wrong? Tap one. Then tap the check mark.",
+  "qin.i22.why": "25 is more than 16, but −5 is not above 4. 9 is not above 16, so −3 shows nothing.",
+  "qin.i23": "Which one shows that Hugo is wrong? Tap one. Then tap the check mark.",
+  "qin.i23.why": "It has one piece: −3 < x < 3.",
+  "qin.i24": "What went wrong? Tap one. Then tap the check mark.",
+  "qin.i24.why": "0 fits, so the piece between the zeros is right: −3 < x < 4.",
+  "qin.i25": "What went wrong? Tap one. Then tap the check mark.",
+  "qin.i25.why": "For −10 it says 100 ≤ −60, which is false. The solution is 0 ≤ x ≤ 6.",
+  "qin.i26": "What went wrong? Tap one. Then tap the check mark.",
+  "qin.i26.why": "Without zeros the sign never changes. At 0 it is 10, so it is above 0 everywhere.",
+  "qin.i27": "How do you write it as an interval? Tap one. Then tap the check mark.",
+  "qin.i27.why": "The sign ≤ takes both ends in. The smaller number comes first.",
+  "qin.i28": "Why is “3 < x < 1” wrong? Tap one. Then tap the check mark.",
+  "qin.i28.why": "A chain means “and”. Two pieces need “or”.",
+  "qin.i29": "Does the sign of y change at 2? Tap one. Then tap the check mark.",
+  "qin.i29.why": "At 1 and at 3 it is 1. The curve touches the axis and turns back.",
+  "qin.i30": "Which numbers solve it? Tap one. Then tap the check mark.",
+  "qin.i30.why": "(x − 1)² is 0 at 1 and above 0 elsewhere, never below."
+ }
+}

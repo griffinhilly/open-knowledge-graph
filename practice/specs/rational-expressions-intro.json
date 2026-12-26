@@ -1,0 +1,565 @@
+{
+ "topic": "rational-expressions-intro",
+ "learner": "self",
+ "understand": {
+  "fraction": "a rational expression is a fraction with polynomials on top and bottom",
+  "factors": "you may cancel a factor of the whole top and the whole bottom, never one term of a sum",
+  "order": "first factor both, then cancel",
+  "domain": "the bottom must not be zero; these x-values are left out",
+  "keeps": "the restriction of the first form stays after canceling: (x² − 4)/(x + 2) is x − 2 only for x ≠ −2",
+  "zero top": "a zero on top is allowed: the value is 0",
+  "opposites": "(x − 3)/(3 − x) is −1"
+ },
+ "can": {
+  "cancel": {
+   "claim": "produce",
+   "does": "factors the top and cancels the shared factor"
+  },
+  "factors": {
+   "claim": "produce",
+   "does": "turns a top or a bottom into factors"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "decides what may be canceled, finds the numbers that are left out, tests with numbers and finds slips"
+  },
+  "hole": {
+   "claim": "explain",
+   "does": "compares a fraction with its shortened form in a table and finds the gap"
+  }
+ },
+ "errors": {
+  "cancels-terms": {
+   "looks": "cancels a term of a sum",
+   "suggests": "only a factor of the whole top and the whole bottom may go",
+   "next": "test with a number for x"
+  },
+  "forgets-the-left-out-number": {
+   "looks": "forgets that a number is left out",
+   "suggests": "the first form has no value there",
+   "next": "which x makes the first bottom zero?"
+  },
+  "looks-at-the-top": {
+   "looks": "takes the zero of the top",
+   "suggests": "a zero on top gives the value 0; only the bottom must not be zero",
+   "next": "put the number in"
+  },
+  "loses-the-one-below": {
+   "looks": "writes 0 where 1 is left",
+   "suggests": "something divided by itself is 1",
+   "next": "try 7/7"
+  },
+  "takes-the-shortened-form": {
+   "looks": "looks at the shortened form only",
+   "suggests": "the left-out numbers come from the first bottom",
+   "next": "go back to the first line"
+  },
+  "cancels-one-side-only": {
+   "looks": "cancels on one side only",
+   "suggests": "a factor goes from top and bottom together",
+   "next": "write out all the factors"
+  },
+  "leaves-out-zero-by-habit": {
+   "looks": "names 0 by habit",
+   "suggests": "the bottom must not be 0; that is not the same as x = 0",
+   "next": "put x = 0 in and look at the bottom"
+  },
+  "cancels-too-much": {
+   "looks": "cancels one x too many",
+   "suggests": "each x below takes away one x on top",
+   "next": "write out all the factors"
+  },
+  "answers-another-question": {
+   "looks": "reads the fraction as something else",
+   "suggests": "all the money is divided by the persons",
+   "next": "put in 10 persons"
+  },
+  "moves-the-letter-to-the-top": {
+   "looks": "moves the letter from the bottom to the top",
+   "suggests": "x divides here",
+   "next": "test with x = 3"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "does-not-test-the-claim": {
+   "looks": "chooses a number at which both sides are equal",
+   "suggests": "one number that fits does not show that the claim always holds, and it cannot show that it fails",
+   "next": "look for a number where the two sides differ"
+  }
+ },
+ "tasks": [
+  {
+   "id": "factor-then-cancel",
+   "can": "cancel",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "simplify",
+   "items": 8,
+   "params": {
+    "forms": [
+     "divide"
+    ]
+   },
+   "typing": "type what is left without parentheses, such as x − 3"
+  },
+  {
+   "id": "see-the-factors",
+   "can": "factors",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "factor",
+   "items": 8,
+   "params": {
+    "forms": [
+     "squares",
+     "trinomial"
+    ]
+   },
+   "typing": "type two pairs of parentheses, such as (x + 3)(x − 5); their order does not matter"
+  },
+  {
+   "id": "may-it-be-canceled",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "ratio",
+    "items": [
+     {
+      "id": "i1",
+      "show": "(x² − 4) / (x + 2)",
+      "a": "x − 2",
+      "no": {
+       "x + 2": "takes-the-wrong-sign",
+       "x² − 2": "cancels-terms"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "(x + 2) / (x + 4)",
+      "a": "no, no factor is shared",
+      "no": {
+       "yes, it is 2/4, the x goes away": "cancels-terms",
+       "yes, it is (x + 1) / (x + 2)": "cancels-terms"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "3x / (6x) with x ≠ 0",
+      "a": "1/2",
+      "no": {
+       "x/2": "cancels-one-side-only",
+       "−3": "subtracts-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "5 / (x − 3)",
+      "a": "3",
+      "no": {
+       "−3": "takes-the-wrong-sign",
+       "0": "leaves-out-zero-by-habit"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "(x − 5) / (x + 1)",
+      "a": "The value is 0.",
+      "no": {
+       "It has no value.": "looks-at-the-top",
+       "The value is 1.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "(x + 1) / (x² − 9)",
+      "a": "3 and −3",
+      "no": {
+       "only 3": "finds-one-answer-only",
+       "−1, 3 and −3": "looks-at-the-top"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "x / (x² + 1)",
+      "a": "none",
+      "no": {
+       "0": "looks-at-the-top",
+       "1 and −1": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "(x² − 9) / (x − 3) = x + 3",
+      "a": "no, the left side has no value",
+      "no": {
+       "yes, both sides are 6": "forgets-the-left-out-number",
+       "yes, canceling changes nothing": "forgets-the-left-out-number"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "(x + 7) / (x + 7)",
+      "a": "1, but it has no value at −7",
+      "no": {
+       "1 for every number": "forgets-the-left-out-number",
+       "0, but not at −7": "loses-the-one-below"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "(x² + 5x) / (x + 5)",
+      "a": "x",
+      "no": {
+       "x²": "cancels-terms",
+       "x + 1": "cancels-terms"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "(x − 3) / (3 − x) with x ≠ 3",
+      "a": "−1",
+      "no": {
+       "1": "takes-the-wrong-sign",
+       "0": "loses-the-one-below"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "(2x + 6) / 2",
+      "a": "x + 3",
+      "no": {
+       "x + 6": "divides-one-part-only",
+       "2x + 3": "divides-one-part-only"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "(x + 6) / 6",
+      "a": "no, 6 is only added on top",
+      "no": {
+       "yes, x is left": "cancels-terms",
+       "yes, x + 1 is left": "divides-one-part-only"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "(x² + 7x + 12) / (x + 3)",
+      "a": "factor the top",
+      "no": {
+       "cancel x in both": "cancels-terms",
+       "cancel 3 and 12": "cancels-terms"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Test with a number: does (x² + 1)/(x + 1) equal x?",
+      "a": "x = 2, where it is 5/3",
+      "no": {
+       "x = 1, where it is 1": "does-not-test-the-claim",
+       "x = −1, for it gives 0": "forgets-the-left-out-number"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "(x + 1)(x − 2) / ((x + 1)(x + 5))",
+      "a": "−1 and −5",
+      "no": {
+       "just −5": "takes-the-shortened-form",
+       "−1, 2 and −5": "looks-at-the-top"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "4x² / (2x) with x ≠ 0",
+      "a": "2x",
+      "no": {
+       "2": "cancels-too-much",
+       "2x²": "cancels-one-side-only"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A tour costs 60 dollars for the bus and 8 dollars for each person, x persons in all.",
+      "a": "the cost for each person",
+      "no": {
+       "the cost for the whole bus": "answers-another-question",
+       "the number of persons": "answers-another-question"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "(60 + 8x) / x is the cost for each of x persons.",
+      "a": "60/x + 8",
+      "no": {
+       "60 + 8": "cancels-terms",
+       "60/x + 8x": "divides-one-part-only"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "(x² − 25) / (x² + 5x)",
+      "a": "(x − 5) / x",
+      "no": {
+       "−25 / (5x)": "cancels-terms",
+       "(x + 5) / x": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1: (x² − 1) / (x − 1)\nLine 2: (x + 1)(x − 1) / (x − 1)\nLine 3: x + 1 for every x",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: (x² + 6x) / (x² − 36), x ≠ 6, x ≠ −6\nLine 2: x(x + 6) / ((x + 6)(x − 6))\nLine 3: x / (x − 6)\nLine 4: 1 / (−6)",
+      "a": "in line 4",
+      "no": {
+       "in line 3": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: (3x − 12) / (x − 4), x ≠ 4\nLine 2: 3(x − 4) / (x − 4)\nLine 3: 3",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: (x² + 5x + 6) / (x + 2)\nLine 2: (x + 1)(x + 6) / (x + 2)\nLine 3: It cannot be made shorter.",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "12/18 = 2/3",
+      "a": "the common factor 6",
+      "no": {
+       "the common term 10": "cancels-terms",
+       "the digit 1": "cancels-terms"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "(x − 2)(x + 3) / (x − 2)\n(x + 3) / (x + 5)",
+      "a": "x − 2 is a factor of both parts.",
+      "no": {
+       "The first one has more terms.": "may-be-guessing",
+       "x + 5 is larger than x + 3.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The graph of y = (x² − 4)/(x + 2)",
+      "a": "the line y = x − 2 with one gap",
+      "no": {
+       "the line y = x − 2 without a gap": "forgets-the-left-out-number",
+       "a U-shaped curve with one gap": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "x is left out at 4 and at −1.",
+      "a": "(x − 4)(x + 1)",
+      "no": {
+       "(x + 4)(x − 1)": "takes-the-wrong-sign",
+       "x − 3": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "6 / (2x) with x ≠ 0",
+      "a": "3 / x",
+      "no": {
+       "3x": "moves-the-letter-to-the-top",
+       "4 / x": "subtracts-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "(x² + x) / x² with x ≠ 0",
+      "a": "(x + 1) / x",
+      "no": {
+       "x": "cancels-terms",
+       "1 + x": "cancels-too-much"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-table-with-a-hole",
+   "can": "hole",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "(x² − 4)/(x + 2)",
+      "t": "−4, −3, −2, −1, 0, 1, 2",
+      "g": "at −2 it is 0/0, no value",
+      "s": "x − 2",
+      "p": "(−2, −4)"
+     },
+     {
+      "f": "(x² − x)/(x − 1)",
+      "t": "−2, −1, 0, 1, 2, 3, 4",
+      "g": "at 1 it is 0/0, no value",
+      "s": "x",
+      "p": "(1, 1)"
+     },
+     {
+      "f": "(x² + 3x + 2)/(x + 1)",
+      "t": "−4, −3, −2, −1, 0, 1, 2",
+      "g": "at −1 it is 0/0, no value",
+      "s": "x + 2",
+      "p": "(−1, 1)"
+     },
+     {
+      "f": "(x² − 9)/(x − 3)",
+      "t": "−1, 0, 1, 2, 3, 4, 5",
+      "g": "at 3 it is 0/0, no value",
+      "s": "x + 3",
+      "p": "(3, 6)"
+     }
+    ]
+   },
+   "materials": "squared paper, a pencil, a ruler",
+   "setup": "the fraction is {f}",
+   "ask": "make a table for x = {t}; put each number into top and bottom and divide | what happens at one place in the table? ({g}) | now factor, cancel and write the shortened form ({s}); fill in a second row for it | where do the two rows differ? | draw the points of the first row and lay a ruler along them; mark the gap with an open circle at {p} | a friend writes “{s} for every x”; which word is wrong? | invent a fraction of this kind with a gap at x = 4",
+   "watch": [
+    {
+     "see": "the fraction gives 0 at the gap",
+     "means": "0/0 has no value; 0/5 would be 0",
+     "next": "look at the bottom first"
+    },
+    {
+     "see": "the rows differ at many places",
+     "means": "a sign went wrong in the factors",
+     "next": "multiply your factors out"
+    },
+    {
+     "see": "the points do not lie on a line",
+     "means": "one value is wrong",
+     "next": "check a negative x: its square is positive"
+    },
+    {
+     "see": "your own fraction has no gap",
+     "means": "the bottom must be 0 at 4",
+     "next": "put x − 4 below and also into the top"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "fresh tasks about the numbers that are left out": "no generator; the statement game has nine",
+  "multiplying and dividing such fractions": "named in the Explainer only"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/8-1-simplify-rational-expressions"
+ ],
+ "lines": {
+  "ratio.i1": "What is it for x ≠ −2? Tap one. Then tap the check mark.",
+  "ratio.i1.why": "(x + 2)(x − 2) / (x + 2). Test x = 3: 5/5 = 1 and 3 − 2 = 1.",
+  "ratio.i2": "Can it be made shorter? Tap one. Then tap the check mark.",
+  "ratio.i2.why": "x is added here, not multiplied. At x = 1 it is 3/5.",
+  "ratio.i3": "What is left? Tap one. Then tap the check mark.",
+  "ratio.i3.why": "3x is a factor of both: 3x · 1 and 3x · 2.",
+  "ratio.i4": "Which number is left out? Tap one. Then tap the check mark.",
+  "ratio.i4.why": "x − 3 is 0 for x = 3.",
+  "ratio.i5": "What happens at x = 5? Tap one. Then tap the check mark.",
+  "ratio.i5.why": "0/6 is 0. The number left out is −1.",
+  "ratio.i6": "Which numbers are left out? Tap one. Then tap the check mark.",
+  "ratio.i6.why": "x² − 9 = (x + 3)(x − 3).",
+  "ratio.i7": "Which numbers are left out? Tap one. Then tap the check mark.",
+  "ratio.i7.why": "x² + 1 is at least 1, so it is never 0.",
+  "ratio.i8": "Is this true at x = 3? Tap one. Then tap the check mark.",
+  "ratio.i8.why": "At 3 the left side is 0/0. Everywhere else both agree.",
+  "ratio.i9": "What is it? Tap one. Then tap the check mark.",
+  "ratio.i9.why": "Something divided by itself is 1, if it is not 0.",
+  "ratio.i10": "What is it for x ≠ −5? Tap one. Then tap the check mark.",
+  "ratio.i10.why": "x(x + 5) / (x + 5).",
+  "ratio.i11": "Which number is it always? Tap one. Then tap the check mark.",
+  "ratio.i11.why": "Top and bottom are opposites. At x = 5: 2/(−2).",
+  "ratio.i12": "Divide. What comes out? Tap one. Then tap the check mark.",
+  "ratio.i12.why": "2(x + 3) / 2. Both terms have the factor 2.",
+  "ratio.i13": "Can the 6 be canceled? Tap one. Then tap the check mark.",
+  "ratio.i13.why": "At x = 6 it is 12/6 = 2. The other two give 6 and 7.",
+  "ratio.i14": "What do you do first? Tap one. Then tap the check mark.",
+  "ratio.i14.why": "(x + 3)(x + 4) / (x + 3) is x + 4 for x ≠ −3.",
+  "ratio.i15": "Which x shows that it does not? Tap one. Then tap the check mark.",
+  "ratio.i15.why": "At 2 the fraction is 5/3, not 2. At 1 both are 1, so that test shows no difference. At −1 it has no value.",
+  "ratio.i16": "Which numbers are left out? Tap one. Then tap the check mark.",
+  "ratio.i16.why": "Canceling x + 1 does not bring −1 back.",
+  "ratio.i17": "Cancel what is shared. What is left? Tap one. Then tap the check mark.",
+  "ratio.i17.why": "4x² = 2x · 2x.",
+  "ratio.i18": "What does (60 + 8x) / x tell you? Tap one. Then tap the check mark.",
+  "ratio.i18.why": "All the money is divided by all the persons. With 0 persons there is no cost for each.",
+  "ratio.i19": "What is another way to write it? Tap one. Then tap the check mark.",
+  "ratio.i19.why": "Each term on top is divided by x. Ten persons: 6 + 8 = 14.",
+  "ratio.i20": "What is it, for the numbers that are allowed? Tap one. Then tap the check mark.",
+  "ratio.i20.why": "(x + 5)(x − 5) / (x(x + 5)). Left out are 0 and −5.",
+  "ratio.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "ratio.i21.why": "x + 1 is right, but 1 stays left out.",
+  "ratio.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "ratio.i22.why": "x is a term of x − 6, not a factor. Line 3 is the end.",
+  "ratio.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "ratio.i23.why": "Only the factor x − 4 goes, so 3 is left. That x is not 4 was written down.",
+  "ratio.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "ratio.i24.why": "The sum must be 5: (x + 2)(x + 3). Then x + 3 is left.",
+  "ratio.i25": "What was canceled here? Tap one. Then tap the check mark.",
+  "ratio.i25.why": "6 · 2 and 6 · 3. With letters it works the same way.",
+  "ratio.i26": "Why can only the first one be shortened? Tap one. Then tap the check mark.",
+  "ratio.i26.why": "In the second one x is only a part of two sums.",
+  "ratio.i27": "What does it look like? Tap one. Then tap the check mark.",
+  "ratio.i27.why": "Only the point at x = −2 is missing.",
+  "ratio.i28": "Which bottom fits? Tap one. Then tap the check mark.",
+  "ratio.i28.why": "The product is 0 exactly at 4 and −1.",
+  "ratio.i29": "What is it? Tap one. Then tap the check mark.",
+  "ratio.i29.why": "Only the factor 2 is shared. At x = 3 it is 1.",
+  "ratio.i30": "What is it? Tap one. Then tap the check mark.",
+  "ratio.i30.why": "x(x + 1) / (x · x). One x stays below."
+ }
+}

@@ -25,45 +25,76 @@ status: validated
 # Complex Numbers Introduction
 
 ## Core Idea
-Complex numbers extend the real numbers by introducing i, defined as the square root of -1, so that i^2 = -1. A complex number has the form a + bi, where a is the real part and b is the imaginary part. Complex numbers allow us to solve equations like x^2 + 1 = 0, which have no real solutions. Every real number is a complex number with b = 0. The complex number system is algebraically closed: every polynomial equation has a solution.
+No real number has a negative square, so x² = −1 has no real solution. So people defined a new number, i, with i² = −1. A complex number is written a + bi. The number a is the real part, and b, the number in front of i, is the imaginary part. With b = 0 you have a real number, so all real numbers are complex numbers too. Now x² = −9 has two solutions, 3i and −3i.
 
 ## How It's Best Learned
-Motivate with the equation x^2 = -1, which has no real solution. Define i and simplify powers of i (i, -1, -i, 1, repeating). Introduce the complex plane (real axis horizontal, imaginary axis vertical). Practice simplifying square roots of negative numbers using i.
+1. Square some numbers, also negative ones. None of them gives −1.
+2. Write down the only new rule: i² = −1.
+3. Find i³ and i⁴ by multiplying by i once more each time. You get −i and then 1.
+4. Go on up to i⁸ and mark where the round of four starts again.
+5. Write √−36 as √36 · i = 6i. Check by squaring: 36 · (−1) = −36.
+6. Draw two axes, with the real part across and the imaginary part up.
+7. Mark the points for 3 + 2i, −3 + 2i and −2i.
+
+If you are stuck, put x in place of i and work as usual. At the end, put −1 where x² stands.
 
 ## Common Misconceptions
-- Thinking i is undefined or meaningless (it is well-defined and essential to mathematics).
-- Writing sqrt(-4) = 2 instead of 2i.
-- Confusing i with a variable to be solved for.
-- Not recognizing the cyclic pattern of powers of i (i^1 = i, i^2 = -1, i^3 = -i, i^4 = 1).
+- “i means that there is no answer.” It is a number like others. It just does not lie on the real number line.
+- “√−4 = −2.” The square of −2 is 4. The answer is 2i.
+- “i is an unknown, like x.” It is one fixed number.
+- “i³ is 3i.” It is i · i · i = −i.
+- “3 + 5i = 8i.” The two parts stay apart.
 
 ## Questions
 
 ```yaml
-- question: "What is sqrt(-36) expressed in terms of i?"
+- question: "Which number is √−36?"
   type: multiple-choice
-  options: ["6", "-6", "6i", "sqrt(36)i²"]
+  options:
+    - "6"
+    - "−6"
+    - "6i"
+    - "36i"
   answer: 2
-  explanation: "sqrt(-36) = sqrt(36 · -1) = sqrt(36) · sqrt(-1) = 6i. The common error is writing 6 or -6, which would require sqrt(-36) to be a real number — but negative numbers have no real square roots. sqrt(-1) = i by definition."
+  explanation: "6i times 6i is 36 · i² = −36. Both 6 · 6 and (−6) · (−6) are 36, not −36. The square of 36i is −1,296."
 
-- question: "The imaginary unit i is just a variable that represents an unknown number, similar to x in algebra."
+- question: "The letter i stands for an unknown number that you have to find."
   type: true-false
   answer: false
-  explanation: "i is not an unknown variable — it is a defined mathematical constant: i = sqrt(-1), with the fixed property i² = -1. Unlike x, we are not solving for i; we are extending the number system to include it. Every complex number a + bi is fully determined once a and b are known."
+  explanation: "i is one fixed number with i² = −1. You do not solve for it, just as you do not solve for π."
 
-- question: "What is i^23? Show your reasoning using the cyclic pattern of powers of i."
+- question: "What is i²³? Say how you found it."
   type: short-answer
-  answer: "-i"
-  explanation: "The powers of i cycle with period 4: i¹=i, i²=-1, i³=-i, i⁴=1, then repeat. To find i^23, divide 23 by 4: 23 = 4×5 + 3, so the remainder is 3. Therefore i^23 = i^3 = -i. Any power of i reduces to one of {i, -1, -i, 1} based on the remainder when the exponent is divided by 4."
+  answer: "−i"
+  explanation: "The powers go around in fours: i, −1, −i, 1. Since 23 = 4 × 5 + 3, the remainder is 3, and i²³ = i³ = −i."
 ```
 
 ## Explainer
 
-Before complex numbers, there was a wall: the equation x² = -1 had no solution in the real numbers, because squaring any real number always gives a non-negative result. For centuries mathematicians dismissed expressions like sqrt(-1) as meaningless. The breakthrough was to stop asking "what real number squares to -1?" and instead *define* a new entity — call it i — with the single property that i² = -1. This is not a trick; it is the same move made when extending natural numbers to integers (define -1 as the additive inverse of 1) or integers to rationals (define 1/2 as the multiplicative inverse of 2). Every number system is a definition.
+Start with three squares: 3² = 9, (−3)² = 9 and 0² = 0. No real number has a negative square. So the equation x² = −1 has no real solution.
 
-With i defined, a *complex number* is any expression of the form a + bi, where a and b are real numbers. We call a the *real part* and b the *imaginary part*. The real numbers are a subset of the complex numbers: when b = 0, a + 0i = a is just a real number. So complex numbers do not replace real numbers — they extend them. Every real number you have ever worked with is also a complex number.
+People have added new kinds of numbers before. Negative numbers give 3 − 5 an answer. Fractions give 1 ÷ 2 an answer. Here the new number is called **i**, and it has one rule:
 
-Arithmetic with complex numbers follows the same rules as algebra, with one replacement: whenever i² appears, substitute -1. For example, (3 + 2i)(1 - i) = 3 - 3i + 2i - 2i² = 3 - i - 2(-1) = 3 - i + 2 = 5 - i. This substitution is the entire machinery — no new rules needed. Powers of i follow a four-cycle: i¹ = i, i² = -1, i³ = i·i² = -i, i⁴ = i·i³ = i·(-i) = -i² = 1, and then i⁵ = i again. To evaluate i^n for large n, divide n by 4 and use the remainder.
+i² = −1
 
-Geometrically, complex numbers live on the *complex plane*: the real part plotted on the horizontal axis and the imaginary part on the vertical axis. This gives every complex number a unique geometric location. For example, 3 + 2i is the point (3, 2). This two-dimensional view becomes powerful when you study multiplication as rotation — multiplying by i rotates 90° counterclockwise — but for now, the key takeaway is that complex numbers have a visual home.
+A **complex number** has two parts and is written a + bi. In 4 − 7i, the **real part** is 4. The **imaginary part** is −7, the number in front of i, with its sign.
 
-The motivation for introducing complex numbers goes beyond quadratics. The Fundamental Theorem of Algebra — which you will encounter next — states that every polynomial of degree n has exactly n roots in the complex numbers (counting multiplicity). This is a profound unification: over the complex numbers, polynomials are "complete" in a way that real polynomials are not. Complex numbers were invented to patch one hole (sqrt(-1)) and ended up completing the entire theory of polynomial equations.
+**Roots.** The square root of −25 is √−25 = 5i, because 5i · 5i = 25 · i² = −25. The sign √ means one value, here 5i. The equation x² = −25 has two solutions, 5i and −5i.
+
+**Powers.** Multiply by i again and again:
+
+i¹ = i, i² = −1, i³ = −i, i⁴ = 1
+
+After that the same four values repeat. For a large exponent, divide it by 4 and use the remainder.
+
+**The picture.** Draw the real part across and the imaginary part up. Then 3 + 2i is the point (3, 2). A real number lies on the line across. The number i sits one step up, away from that line.
+
+**One example from start to end.** Solve x² + 49 = 0.
+
+Take 49 from both sides: x² = −49.
+
+Then x = 7i or x = −7i.
+
+Now put each answer back in. First, (7i)² + 49 = 49 · (−1) + 49 = 0. Second, (−7i)² + 49 = −49 + 49 = 0. Both work.
+
+The word “imaginary” is only a name. People who work with electric current and with waves use these numbers every day.

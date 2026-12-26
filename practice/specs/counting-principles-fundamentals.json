@@ -1,0 +1,879 @@
+{
+ "topic": "counting-principles-fundamentals",
+ "learner": "self",
+ "understand": {
+  "multiply": "a task in steps: multiply, if the number of ways for each step is the same whatever was chosen before (the ways themselves may change)",
+  "add": "separate cases of which exactly one happens: add. If the cases overlap, take the overlap away once",
+  "complement": "“at least one” is often all minus none",
+  "divide": "if every result is counted the same number of times, divide by that number",
+  "limit": "if a later number of ways depends on an earlier choice, split into cases or draw a tree"
+ },
+ "can": {
+  "plan": {
+   "claim": "recognize",
+   "does": "chooses the plan: multiply, add, subtract or divide"
+  },
+  "count": {
+   "claim": "transfer",
+   "does": "counts in new situations and finds the flaw in a count"
+  },
+  "tree": {
+   "claim": "explain",
+   "does": "draws a tree with uneven branches and explains when multiplying fails"
+  },
+  "check": {
+   "claim": "produce",
+   "does": "counts one thing in two ways"
+  }
+ },
+ "errors": {
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "claims-too-much": {
+   "looks": "takes more from the facts than they hold",
+   "suggests": "a true special case may have been taken for a rule",
+   "next": "look for one case in which the facts hold and the claim fails"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "adds-where-it-multiplies": {
+   "looks": "adds the numbers of ways for two steps",
+   "suggests": "every way of the first step goes with every way of the second",
+   "next": "draw the first two branches of a tree"
+  },
+  "multiplies-where-it-adds": {
+   "looks": "multiplies although only one of the cases happens",
+   "suggests": "“either this or that” puts two lists one after the other",
+   "next": "write the first results of each case"
+  },
+  "counts-the-overlap-twice": {
+   "looks": "adds cases that share results",
+   "suggests": "a result in both lists is counted twice",
+   "next": "ask which results lie in both"
+  },
+  "forgets-what-was-used-up": {
+   "looks": "keeps the same number of ways although something is taken",
+   "suggests": "without repeats one fewer is left each time",
+   "next": "write how many are left for each place"
+  },
+  "takes-away-although-repeats-are-allowed": {
+   "looks": "lowers the number of ways without reason",
+   "suggests": "nothing is used up here",
+   "next": "ask whether the same thing may come again"
+  },
+  "overlooks-equal-results": {
+   "looks": "counts one result once for every order",
+   "suggests": "the order makes no difference here",
+   "next": "write two rows that mean the same"
+  },
+  "divides-although-order-counts": {
+   "looks": "divides although the results differ",
+   "suggests": "each order is a result of its own",
+   "next": "swap two items: is it a new result?"
+  },
+  "forgets-to-take-the-rest": {
+   "looks": "gives the count of the opposite, or of all",
+   "suggests": "“at least one” is all minus none",
+   "next": "write what the opposite is and count it"
+  },
+  "sets-the-choice-in-a-bad-order": {
+   "looks": "begins with the free place and gets stuck at the restricted one",
+   "suggests": "the place with a condition comes first",
+   "next": "fill the place with the strictest rule first"
+  },
+  "swaps-base-and-power": {
+   "looks": "takes 2⁵ for 5² or the reverse",
+   "suggests": "the number of ways is the base, the number of steps the exponent",
+   "next": "write one factor per step"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-plan",
+   "can": "plan",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "pln",
+    "groups": {
+     "m": "multiply the ways of the steps",
+     "a": "add separate cases",
+     "s": "add up or take all, then subtract",
+     "d": "multiply, then divide by the repeats"
+    },
+    "items": [
+     {
+      "t": "4 shirts, 3 pairs of pants. Outfits of one shirt and one pair.",
+      "g": "m",
+      "w": "w1",
+      "e": {
+       "a": "adds-where-it-multiplies",
+       "s": "forgets-to-take-the-rest",
+       "d": "divides-although-order-counts"
+      }
+     },
+     {
+      "t": "A code of 3 digits. Digits may repeat.",
+      "g": "m",
+      "w": "w2",
+      "e": {
+       "a": "adds-where-it-multiplies",
+       "s": "forgets-to-take-the-rest",
+       "d": "divides-although-order-counts"
+      }
+     },
+     {
+      "t": "Gold, silver and bronze for 8 runners.",
+      "g": "m",
+      "w": "w3",
+      "e": {
+       "a": "adds-where-it-multiplies",
+       "s": "forgets-to-take-the-rest",
+       "d": "divides-although-order-counts"
+      }
+     },
+     {
+      "t": "Ten true-false questions. Possible answer sheets.",
+      "g": "m",
+      "w": "w4",
+      "e": {
+       "a": "adds-where-it-multiplies",
+       "s": "forgets-to-take-the-rest",
+       "d": "divides-although-order-counts"
+      }
+     },
+     {
+      "t": "Roads: 3 from A to B, then 5 from B to C. Trips from A to C through B.",
+      "g": "m",
+      "w": "w5",
+      "e": {
+       "a": "adds-where-it-multiplies",
+       "s": "forgets-to-take-the-rest",
+       "d": "divides-although-order-counts"
+      }
+     },
+     {
+      "t": "A plate: 2 letters, then 2 digits. Repeats are allowed.",
+      "g": "m",
+      "w": "w6",
+      "e": {
+       "a": "adds-where-it-multiplies",
+       "s": "forgets-to-take-the-rest",
+       "d": "divides-although-order-counts"
+      }
+     },
+     {
+      "t": "3-digit numbers from the digits 1 to 5, no digit twice.",
+      "g": "m",
+      "w": "w7",
+      "e": {
+       "a": "adds-where-it-multiplies",
+       "s": "forgets-to-take-the-rest",
+       "d": "divides-although-order-counts"
+      }
+     },
+     {
+      "t": "A red die and a blue die. Pairs of results.",
+      "g": "m",
+      "w": "w8",
+      "e": {
+       "a": "adds-where-it-multiplies",
+       "s": "forgets-to-take-the-rest",
+       "d": "divides-although-order-counts"
+      }
+     },
+     {
+      "t": "One dish: either one of 4 soups or one of 6 sandwiches.",
+      "g": "a",
+      "w": "w9",
+      "e": {
+       "m": "multiplies-where-it-adds",
+       "s": "counts-the-overlap-twice",
+       "d": "divides-although-order-counts"
+      }
+     },
+     {
+      "t": "From A to C: 3 direct trains or 2 direct buses.",
+      "g": "a",
+      "w": "w10",
+      "e": {
+       "m": "multiplies-where-it-adds",
+       "s": "counts-the-overlap-twice",
+       "d": "divides-although-order-counts"
+      }
+     },
+     {
+      "t": "A password of 2 or 3 digits. Repeats are allowed.",
+      "g": "a",
+      "w": "w11",
+      "e": {
+       "m": "multiplies-where-it-adds",
+       "s": "counts-the-overlap-twice",
+       "d": "divides-although-order-counts"
+      }
+     },
+     {
+      "t": "One book from a shelf with 12 novels and 7 atlases.",
+      "g": "a",
+      "w": "w12",
+      "e": {
+       "m": "multiplies-where-it-adds",
+       "s": "counts-the-overlap-twice",
+       "d": "divides-although-order-counts"
+      }
+     },
+     {
+      "t": "A flag with one stripe (5 colors) or with a star (2 kinds) and no stripe.",
+      "g": "a",
+      "w": "w13",
+      "e": {
+       "m": "multiplies-where-it-adds",
+       "s": "counts-the-overlap-twice",
+       "d": "divides-although-order-counts"
+      }
+     },
+     {
+      "t": "Two dice, red and blue. Results with the sum 4 or the sum 11.",
+      "g": "a",
+      "w": "w14",
+      "e": {
+       "m": "multiplies-where-it-adds",
+       "s": "counts-the-overlap-twice",
+       "d": "divides-although-order-counts"
+      }
+     },
+     {
+      "t": "One course: 8 in the morning, 5 in the evening, none twice in the list.",
+      "g": "a",
+      "w": "w15",
+      "e": {
+       "m": "multiplies-where-it-adds",
+       "s": "counts-the-overlap-twice",
+       "d": "divides-although-order-counts"
+      }
+     },
+     {
+      "t": "Words of 1, 2 or 3 letters from A and B.",
+      "g": "a",
+      "w": "w16",
+      "e": {
+       "m": "multiplies-where-it-adds",
+       "s": "counts-the-overlap-twice",
+       "d": "divides-although-order-counts"
+      }
+     },
+     {
+      "t": "Codes of 4 digits with at least one 7.",
+      "g": "s",
+      "w": "w17",
+      "e": {
+       "m": "forgets-to-take-the-rest",
+       "a": "counts-the-overlap-twice",
+       "d": "divides-although-order-counts"
+      }
+     },
+     {
+      "t": "Numbers from 1 to 1,000 divisible by 7 or by 11.",
+      "g": "s",
+      "w": "w18",
+      "e": {
+       "m": "forgets-to-take-the-rest",
+       "a": "counts-the-overlap-twice",
+       "d": "divides-although-order-counts"
+      }
+     },
+     {
+      "t": "Five coins in a row. Results with at least one head.",
+      "g": "s",
+      "w": "w19",
+      "e": {
+       "m": "forgets-to-take-the-rest",
+       "a": "counts-the-overlap-twice",
+       "d": "divides-although-order-counts"
+      }
+     },
+     {
+      "t": "Codes of 5 digits in which not all digits are the same.",
+      "g": "s",
+      "w": "w20",
+      "e": {
+       "m": "forgets-to-take-the-rest",
+       "a": "counts-the-overlap-twice",
+       "d": "divides-although-order-counts"
+      }
+     },
+     {
+      "t": "3-letter words from A, B, C, D in which some letter repeats.",
+      "g": "s",
+      "w": "w21",
+      "e": {
+       "m": "forgets-to-take-the-rest",
+       "a": "counts-the-overlap-twice",
+       "d": "divides-although-order-counts"
+      }
+     },
+     {
+      "t": "Three dice, red, blue and green. Results with at least one 6.",
+      "g": "s",
+      "w": "w22",
+      "e": {
+       "m": "forgets-to-take-the-rest",
+       "a": "counts-the-overlap-twice",
+       "d": "divides-although-order-counts"
+      }
+     },
+     {
+      "t": "20 students play chess, 15 play tennis, 6 play both. Students with one sport or two.",
+      "g": "s",
+      "w": "w23",
+      "e": {
+       "m": "forgets-to-take-the-rest",
+       "a": "counts-the-overlap-twice",
+       "d": "divides-although-order-counts"
+      }
+     },
+     {
+      "t": "Rows of eight signs, each 0 or 1, that are not all alike.",
+      "g": "s",
+      "w": "w24",
+      "e": {
+       "m": "forgets-to-take-the-rest",
+       "a": "counts-the-overlap-twice",
+       "d": "divides-although-order-counts"
+      }
+     },
+     {
+      "t": "Handshakes among 7 people, everybody with everybody once.",
+      "g": "d",
+      "w": "w25",
+      "e": {
+       "m": "overlooks-equal-results",
+       "a": "adds-where-it-multiplies",
+       "s": "forgets-to-take-the-rest"
+      }
+     },
+     {
+      "t": "Two of 9 books for a trip.",
+      "g": "d",
+      "w": "w26",
+      "e": {
+       "m": "overlooks-equal-results",
+       "a": "adds-where-it-multiplies",
+       "s": "forgets-to-take-the-rest"
+      }
+     },
+     {
+      "t": "Three of 6 toppings on a pizza, the order does not matter.",
+      "g": "d",
+      "w": "w27",
+      "e": {
+       "m": "overlooks-equal-results",
+       "a": "adds-where-it-multiplies",
+       "s": "forgets-to-take-the-rest"
+      }
+     },
+     {
+      "t": "6 people form two teams of 3. The teams have no names.",
+      "g": "d",
+      "w": "w28",
+      "e": {
+       "m": "overlooks-equal-results",
+       "a": "adds-where-it-multiplies",
+       "s": "forgets-to-take-the-rest"
+      }
+     },
+     {
+      "t": "Games in a league of 10 teams, each pair plays once.",
+      "g": "d",
+      "w": "w29",
+      "e": {
+       "m": "overlooks-equal-results",
+       "a": "adds-where-it-multiplies",
+       "s": "forgets-to-take-the-rest"
+      }
+     },
+     {
+      "t": "Two equal free tickets for 2 of 5 friends.",
+      "g": "d",
+      "w": "w30",
+      "e": {
+       "m": "overlooks-equal-results",
+       "a": "adds-where-it-multiplies",
+       "s": "forgets-to-take-the-rest"
+      }
+     },
+     {
+      "t": "Edges of a cube, from 6 faces with 4 edges each.",
+      "g": "d",
+      "w": "w31",
+      "e": {
+       "m": "overlooks-equal-results",
+       "a": "adds-where-it-multiplies",
+       "s": "forgets-to-take-the-rest"
+      }
+     },
+     {
+      "t": "Seven points, no three on a line. Triangles with corners there.",
+      "g": "d",
+      "w": "w32",
+      "e": {
+       "m": "overlooks-equal-results",
+       "a": "adds-where-it-multiplies",
+       "s": "forgets-to-take-the-rest"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "count-it",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "cnt",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A menu: 3 starters, 5 mains, 2 desserts. You take one of each.",
+      "a": "30",
+      "no": {
+       "10": "adds-where-it-multiplies",
+       "15": "forgets-what-was-used-up"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A menu: 3 starters, 5 mains, 2 desserts. You take a main and may add one starter, one dessert, both or none.",
+      "a": "60",
+      "no": {
+       "30": "forgets-to-take-the-rest",
+       "10": "adds-where-it-multiplies"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Even numbers with 3 digits, from 1, 2, 3, 4, 5, no digit twice",
+      "a": "24",
+      "no": {
+       "60": "forgets-to-take-the-rest",
+       "36": "forgets-what-was-used-up"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Numbers from 100 to 999",
+      "a": "648",
+      "no": {
+       "720": "sets-the-choice-in-a-bad-order",
+       "729": "forgets-what-was-used-up"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Numbers from 100 to 999",
+      "a": "125",
+      "no": {
+       "60": "takes-away-although-repeats-are-allowed",
+       "15": "adds-where-it-multiplies"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "5 questions with 4 choices each",
+      "a": "1,024",
+      "no": {
+       "625": "swaps-base-and-power",
+       "20": "adds-where-it-multiplies"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A test has 5 true-false questions.",
+      "a": "31",
+      "no": {
+       "32": "forgets-to-take-the-rest",
+       "5": "adds-where-it-multiplies"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A lock of 3 wheels, each with the digits 0 to 9",
+      "a": "271",
+      "no": {
+       "300": "counts-the-overlap-twice",
+       "100": "forgets-to-take-the-rest"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Numbers from 1 to 60",
+      "a": "30",
+      "no": {
+       "35": "counts-the-overlap-twice",
+       "5": "forgets-to-take-the-rest"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "4 people stand in a row. Ana wants to be at one end.",
+      "a": "12",
+      "no": {
+       "24": "forgets-to-take-the-rest",
+       "6": "sets-the-choice-in-a-bad-order"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "4 people stand in a row. Ana and Ben want to stand side by side.",
+      "a": "12",
+      "no": {
+       "6": "divides-although-order-counts",
+       "24": "forgets-to-take-the-rest"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "From A to B there are 3 roads. You go to B and come back, but not on the same road.",
+      "a": "6",
+      "no": {
+       "9": "forgets-what-was-used-up",
+       "5": "adds-where-it-multiplies"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "From A to C: over B (2 roads, then 4 roads) or over D (3 roads, then 3 roads).",
+      "a": "17",
+      "no": {
+       "72": "multiplies-where-it-adds",
+       "12": "adds-where-it-multiplies"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A committee of 6 picks a chair and a deputy.",
+      "a": "30",
+      "no": {
+       "15": "divides-although-order-counts",
+       "36": "forgets-what-was-used-up"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A committee of 6 sends two of its members to a meeting.",
+      "a": "15",
+      "no": {
+       "30": "overlooks-equal-results",
+       "12": "adds-where-it-multiplies"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A set has 6 elements.",
+      "a": "64",
+      "no": {
+       "36": "swaps-base-and-power",
+       "12": "adds-where-it-multiplies"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "3 different letters are put into 5 different mailboxes, any number in one box",
+      "a": "125",
+      "no": {
+       "243": "swaps-base-and-power",
+       "60": "takes-away-although-repeats-are-allowed"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Codes of 2 letters (26) followed by 1 digit, or of 1 letter followed by 2 digits. Repeats are allowed.",
+      "a": "9,360",
+      "no": {
+       "6,760": "forgets-to-take-the-rest",
+       "17,576,000": "multiplies-where-it-adds"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Pick a number a from 1 to 4, then a number b that is smaller than a.",
+      "a": "6",
+      "no": {
+       "12": "forgets-what-was-used-up",
+       "16": "forgets-to-take-the-rest"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "First a drink: tea or juice. Tea comes in 3 sizes, juice in 2.",
+      "a": "5",
+      "no": {
+       "6": "multiplies-where-it-adds",
+       "10": "multiplies-where-it-adds"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "How many codes have two different digits? Somebody says: “The second digit must differ from the first, so the choices are not independent. So I may not multiply.”",
+      "a": "10 · 9 is fine: always 9 are left.",
+      "no": {
+       "Correct, one has to add: 10 + 9.": "adds-where-it-multiplies",
+       "Correct, only a list will help.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: Words of 3 letters from A to E with at least one A.\nLine 2: One place gets the A: 3 ways.\nLine 3: The other two places are free: 5 · 5 ways.\nLine 4: So 75 words.",
+      "a": "AAB is counted more than once.",
+      "no": {
+       "Words without A are counted.": "may-be-guessing",
+       "The free places have only 4 letters.": "forgets-what-was-used-up"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: 3-digit numbers with different digits.\nLine 2: Last digit 10 ways, middle 9 ways.\nLine 3: First digit 8 ways, so 720.",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: 5 friends, everybody hugs everybody once.\nLine 2: Each hugs 4 others.\nLine 3: So there are 5 · 4 = 20 hugs.",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "overlooks-equal-results"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: Two dice, red and blue.\nLine 2: At least one 6: red 6 has 6 results, blue 6 has 6 results.\nLine 3: 6 + 6 − 1 = 11 results.",
+      "a": "Nothing is wrong.",
+      "no": {
+       "in line 3: it is 12": "counts-the-overlap-twice",
+       "in line 2: 5 each": "finds-the-wrong-slip"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-tree-with-uneven-branches",
+   "can": "tree",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "pick a number a from 1 to 5, then a number b from 1 to 5 that is larger than a",
+      "n": "10 = 4 + 3 + 2 + 1 + 0"
+     },
+     {
+      "s": "pick a letter from A, B, C, then a digit: A allows 1 to 4, B allows 1 to 3, C allows 1 only",
+      "n": "8 = 4 + 3 + 1"
+     },
+     {
+      "s": "pick a number a from 1 to 6, then a number b that divides a",
+      "n": "14 = 1 + 2 + 2 + 3 + 2 + 4"
+     },
+     {
+      "s": "play until somebody has won two games, at most three games; write who wins each game, A or B",
+      "n": "6 = 3 + 3"
+     }
+    ]
+   },
+   "materials": "paper; a pencil",
+   "setup": "{s}",
+   "ask": "guess the number of results | draw the tree: one branch for each first choice, and from each of them the branches that are possible then | count the ends ({n}) | does every first branch have the same number of ends? | write the count as a sum over the first branches | change the rule so that one single product is enough, and give the product | explain in two sentences when the ways may be multiplied",
+   "watch": [
+    {
+     "see": "you multiplied right away",
+     "means": "then every branch would need the same number of ends",
+     "next": "count the ends of two different branches"
+    },
+    {
+     "see": "a branch ends early and you are not sure it counts",
+     "means": "it counts only if it keeps the whole rule. Two games won end the play, so AA counts; a number a with no fitting b does not",
+     "next": "read the rule again and cross out what does not reach the end"
+    },
+    {
+     "see": "your explanation says “the choices must not influence each other”",
+     "means": "that is too strict: the ways may change, their number may not",
+     "next": "think of codes with two different digits"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "count-it-twice",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "codes of 3 digits with at least one 5",
+      "n": "271"
+     },
+     {
+      "s": "words of 4 letters from A and B in which both letters occur",
+      "n": "14"
+     },
+     {
+      "s": "numbers from 1 to 50 that are not divisible by 7",
+      "n": "43"
+     },
+     {
+      "s": "results of two dice, red and blue, with a sum of at least 4",
+      "n": "33"
+     }
+    ]
+   },
+   "materials": "paper; a pencil",
+   "setup": "count this in two different ways: {s}",
+   "ask": "first way: go straight to it, with cases | second way: count all, then take away what does not fit | the two numbers must agree: {n} | if not, write a smaller version of the task and list all its results | say which way you would choose next time, and why",
+   "watch": [
+    {
+     "see": "your straight count is too large",
+     "means": "one result may sit in two of your cases",
+     "next": "make the cases separate: exactly one, exactly two, …"
+    },
+    {
+     "see": "you find no opposite",
+     "means": "say the task in a sentence and put “not” in front of it",
+     "next": "“at least one” turns into “none”"
+    },
+    {
+     "see": "both ways give the same wrong number",
+     "means": "that can happen: the same slip in both",
+     "next": "list the small version by hand"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "formulas for permutations and combinations": "permutations, combinations",
+  "inclusion and exclusion for three sets": "later topic",
+  "pigeonhole principle": "later topic"
+ },
+ "sources": [
+  "https://openstax.org/books/precalculus-2e/pages/11-5-counting-principles (from memory)"
+ ],
+ "lines": {
+  "pln": "What is the last step of the shortest plan? Tap one. Then tap the check mark.",
+  "pln.w1": "Every shirt goes with every pair: 4 · 3 = 12.",
+  "pln.w2": "10 ways for each place: 10 · 10 · 10 = 1,000.",
+  "pln.w3": "8 · 7 · 6 = 336. The runners left change, but their number does not depend on who came first.",
+  "pln.w4": "2 ways for each question: 2¹⁰ = 1,024.",
+  "pln.w5": "Each first road goes with each second road: 3 · 5 = 15.",
+  "pln.w6": "26 · 26 · 10 · 10 = 67,600.",
+  "pln.w7": "5 · 4 · 3 = 60.",
+  "pln.w8": "6 · 6 = 36, since red 2, blue 5 differs from red 5, blue 2.",
+  "pln.w9": "One list after the other: 4 + 6 = 10.",
+  "pln.w10": "You take just one of them: 3 + 2 = 5.",
+  "pln.w11": "Two separate cases, each a product: 100 + 1,000 = 1,100.",
+  "pln.w12": "One book, two lists without overlap: 12 + 7 = 19.",
+  "pln.w13": "Two kinds of flag that exclude each other: 5 + 2 = 7.",
+  "pln.w14": "3 results give 4, and 2 give 11: 3 + 2 = 5.",
+  "pln.w15": "One course in all: 8 + 5 = 13.",
+  "pln.w16": "2 + 4 + 8 = 14: one product for each length, then a sum.",
+  "pln.w17": "All minus those without a 7: 10,000 − 6,561 = 3,439.",
+  "pln.w18": "142 + 90 counts the multiples of 77 twice: − 12 gives 220.",
+  "pln.w19": "All minus “only tails”: 32 − 1 = 31.",
+  "pln.w20": "All minus the 10 with one digit throughout: 100,000 − 10 = 99,990.",
+  "pln.w21": "All minus those with no repeat: 64 − 24 = 40.",
+  "pln.w22": "All minus those without a 6: 216 − 125 = 91.",
+  "pln.w23": "20 + 15 counts the 6 twice: 29.",
+  "pln.w24": "All minus the two rows of equal signs: 256 − 2 = 254.",
+  "pln.w25": "7 · 6 counts each handshake from both ends: 42 / 2 = 21.",
+  "pln.w26": "9 · 8 counts each pair in two orders: 72 / 2 = 36.",
+  "pln.w27": "6 · 5 · 4 counts each choice in 6 orders: 120 / 6 = 20.",
+  "pln.w28": "20 choices for one team, but each split is counted from both sides: 20 / 2 = 10.",
+  "pln.w29": "10 · 9 / 2 = 45, since A against B is the same game as B against A.",
+  "pln.w30": "5 · 4 counts each pair of friends twice: 20 / 2 = 10.",
+  "pln.w31": "6 · 4 counts each edge on two faces: 24 / 2 = 12.",
+  "pln.w32": "7 · 6 · 5 counts each triangle in 6 orders: 210 / 6 = 35.",
+  "cnt.i1": "How many meals are there? Tap one. Then tap the check mark.",
+  "cnt.i1.why": "3 · 5 · 2.",
+  "cnt.i2": "How many meals are there? Tap one. Then tap the check mark.",
+  "cnt.i2.why": "“None” is a way too: (3 + 1) · 5 · (2 + 1).",
+  "cnt.i3": "How many are there? Tap one. Then tap the check mark.",
+  "cnt.i3.why": "Fill the last place first: 2 ways (2 or 4). Then 4 and 3 ways are left.",
+  "cnt.i4": "How many have three different digits? Tap one. Then tap the check mark.",
+  "cnt.i4.why": "The first digit is not 0: 9 ways. The second may be 0: 9 ways. Then 8 are left.",
+  "cnt.i5": "How many have only odd digits? Tap one. Then tap the check mark.",
+  "cnt.i5.why": "Five odd digits for each of three places: 5 · 5 · 5.",
+  "cnt.i6": "How many ways are there to fill in the sheet? Tap one. Then tap the check mark.",
+  "cnt.i6.why": "One factor 4 for each question: 4⁵.",
+  "cnt.i7": "How many answer sheets have at least one wrong answer? Tap one. Then tap the check mark.",
+  "cnt.i7.why": "All 32 minus the single sheet that is all right.",
+  "cnt.i8": "How many settings show at least one 0? Tap one. Then tap the check mark.",
+  "cnt.i8.why": "1,000 minus the 9 · 9 · 9 settings without a 0.",
+  "cnt.i9": "How many are divisible by 3 or by 4? Tap one. Then tap the check mark.",
+  "cnt.i9.why": "20 + 15 counts the multiples of 12 twice. There are 5 of them.",
+  "cnt.i10": "How many orders are there? Tap one. Then tap the check mark.",
+  "cnt.i10.why": "Ana first: 2 ends. The other three: 3 · 2 · 1.",
+  "cnt.i11": "How many orders are there? Tap one. Then tap the check mark.",
+  "cnt.i11.why": "The two as one block: 3 · 2 · 1 orders, and the block has 2.",
+  "cnt.i12": "How many round trips are there? Tap one. Then tap the check mark.",
+  "cnt.i12.why": "3 ways there, and 2 are left for the way back.",
+  "cnt.i13": "How many trips are there? Tap one. Then tap the check mark.",
+  "cnt.i13.why": "Two separate cases: 2 · 4 + 3 · 3.",
+  "cnt.i14": "How many ways are there? Tap one. Then tap the check mark.",
+  "cnt.i14.why": "6 · 5. Chair Ana with deputy Ben is not the same as the reverse.",
+  "cnt.i15": "How many ways are there? Tap one. Then tap the check mark.",
+  "cnt.i15.why": "6 · 5 counts each pair twice.",
+  "cnt.i16": "How many subsets does it have? Tap one. Then tap the check mark.",
+  "cnt.i16.why": "In or out for each element: 2 · 2 · 2 · 2 · 2 · 2.",
+  "cnt.i17": "How many ways are there? Tap one. Then tap the check mark.",
+  "cnt.i17.why": "Each letter has 5 boxes: 5 · 5 · 5.",
+  "cnt.i18": "How many codes are there? Tap one. Then tap the check mark.",
+  "cnt.i18.why": "26 · 26 · 10 + 26 · 10 · 10 = 6,760 + 2,600.",
+  "cnt.i19": "How many pairs (a, b) of whole numbers from 1 to 4 are there? Tap one. Then tap the check mark.",
+  "cnt.i19.why": "The number of ways for b depends on a: 0 + 1 + 2 + 3. One product will not do.",
+  "cnt.i20": "How many orders are there? Tap one. Then tap the check mark.",
+  "cnt.i20.why": "The second step has 3 ways after tea and 2 after juice: 3 + 2.",
+  "cnt.i21": "What is right? Tap one. Then tap the check mark.",
+  "cnt.i21.why": "What counts is the number of ways, not which ones. It is 9 after any first digit.",
+  "cnt.i22": "What is wrong with this count? Tap one. Then tap the check mark.",
+  "cnt.i22.why": "AAB comes up with the A in place 1 and in place 2. Right is 125 − 64 = 61.",
+  "cnt.i23": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "cnt.i23.why": "The first digit may not be 0. It has 8 or 7 ways, depending on whether 0 is used. Fill the first place first.",
+  "cnt.i24": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "cnt.i24.why": "Each hug is counted from both sides, so 10.",
+  "cnt.i25": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "cnt.i25.why": "The pair (6, 6) is in both groups and is taken away once."
+ }
+}

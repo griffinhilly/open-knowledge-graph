@@ -1,0 +1,201 @@
+{
+ "title": "Sketching rational functions",
+ "intro": "You are learning how to sketch a fraction of polynomials from its factors, gaps and signs.",
+ "errors": {
+  "changes-the-sign-at-a-double-zero": {
+   "means": "The factor stands twice. A square keeps its sign.",
+   "next": "Test a number on each side of it."
+  },
+  "draws-across-the-gap": {
+   "means": "You joined what is separate. There is no point at the gap.",
+   "next": "Lift the pencil there."
+  },
+  "exchanges-the-two-moves": {
+   "means": "You mixed up right and up. Moving right changes x, and moving up changes y.",
+   "next": "Ask where the new gap is."
+  },
+  "forbids-what-is-allowed": {
+   "means": "You treated the level line as a wall. The graph may meet it near the middle.",
+   "next": "Set the function equal to that height."
+  },
+  "forgets-the-gap-as-a-cut": {
+   "means": "You missed a sign change at the asymptote, or put it elsewhere. The bottom changes its sign there.",
+   "next": "Find where the bottom is 0."
+  },
+  "forgets-the-zeros-as-cuts": {
+   "means": "Gaps are not the only cuts. At a simple zero the graph crosses the axis.",
+   "next": "Find where the top is 0."
+  },
+  "gets-the-sign-of-a-piece-wrong": {
+   "means": "You swapped above and below.",
+   "next": "Put one number in and work out top and bottom apart."
+  },
+  "invents-a-zero": {
+   "means": "A fraction is 0 only if its top is 0. This top never is.",
+   "next": "Ask whether the top can be 0."
+  },
+  "leaves-a-zero-in": {
+   "means": "The top is 0 somewhere. To be never 0, the top must never be 0.",
+   "next": "Put 0 in and look."
+  },
+  "leaves-out-the-gap": {
+   "means": "A gap needs a bottom that can be 0.",
+   "next": "Find where your bottom is 0."
+  },
+  "makes-an-asymptote-instead-of-a-hole": {
+   "means": "Your factor stands only below. For a hole it must stand above too.",
+   "next": "See what cancels."
+  },
+  "miscounts-the-parts": {
+   "means": "You miscounted the parts. Each gap cuts the graph once more.",
+   "next": "Draw the dashed lines."
+  },
+  "misreads-a-square-below": {
+   "means": "A square is above 0 on both sides. A plain factor changes its sign.",
+   "next": "Test a number on both sides."
+  },
+  "misses-the-real-slip": {
+   "means": "You named a step that is right, or passed over the wrong one.",
+   "next": "Compare each line with the line above it."
+  },
+  "mixes-up-level-and-height": {
+   "means": "The level line belongs to very large x. It is not the height at x = 0.",
+   "next": "Ask whether the question means x = 0 or far out."
+  },
+  "mixes-up-the-two-axes": {
+   "means": "You gave a number from the other axis, or from the top alone. On the y-axis x is 0.",
+   "next": "Put 0 in for x."
+  },
+  "mixes-up-top-and-bottom": {
+   "means": "You took the zero of the wrong part. The top gives the zeros.",
+   "next": "Ask which part is 0 at your number."
+  },
+  "picks-an-example-that-fits": {
+   "means": "Your example agrees with the claim. You need one that breaks it.",
+   "next": "Look for a zero or for that height."
+  },
+  "puts-a-point-on-the-gap": {
+   "means": "There is no value at this x, so the graph has no point there.",
+   "next": "Check whether the bottom is 0."
+  },
+  "says-none-too-soon": {
+   "means": "There is an answer, although it may look unusual.",
+   "next": "Put a few numbers in and look again."
+  },
+  "slips-in-the-arithmetic": {
+   "means": "Your plan may be right, but one product or sum is off.",
+   "next": "Work that step out again on paper."
+  },
+  "starts-without-a-plan": {
+   "means": "Points alone hide the gaps. The factors tell you where to look.",
+   "next": "Ask what you can read off before you plot."
+  },
+  "takes-a-hole-for-something-else": {
+   "means": "The factor canceled. At this x there is no value and no asymptote.",
+   "next": "Cancel and look again."
+  },
+  "takes-more-than-the-story-allows": {
+   "means": "You allowed numbers that make no sense in the story.",
+   "next": "Ask what can be counted there."
+  }
+ },
+ "tasks": {
+  "factor-first": {
+   "title": "Factor first",
+   "about": "This checks that you can factor before you sketch. Type two factors such as (x−2)(x−4), in any order."
+  },
+  "two-dashed-lines": {
+   "title": "The two dashed lines",
+   "about": "This checks that you can find the asymptotes. Type only the number after x = or y =. Type a fraction such as −4/3."
+  },
+  "signs-in-the-pieces": {
+   "title": "Signs in the pieces",
+   "about": "This checks cuts, signs, holes, zeros and level lines."
+  },
+  "five-facts-one-sketch": {
+   "title": "Five facts, one sketch",
+   "materials": "Squared paper and a pencil.",
+   "setup": "Draw axes from −8 to 8. The function is {f}.",
+   "say": "Draw the vertical asymptote and the level line dashed. Check: {g} and {l}.\nMark the zero and the point on the y-axis. Check the zero, {z}, and the height on the y-axis, {y}.\nThe zero and the gap cut the x-axis into three pieces. Test one number in each, {t}, and check: {v}.\nSay for each piece whether the graph is above or below: {s}.\nDraw both parts, close to the dashed lines at their ends.\nDoes your graph meet the level line? Set the function equal to that height and see.",
+   "watch": [
+    {
+     "see": "If you join the two parts across the dashed line:",
+     "means": "There is no value at the gap.",
+     "next": "End each part beside the line, going up or down."
+    },
+    {
+     "see": "If a test point lies on the wrong side of your curve:",
+     "means": "A zero was not used as a cut.",
+     "next": "Change the sign at zeros as well as at gaps."
+    },
+    {
+     "see": "If the equation for the level line ends in something false, such as 2 = −1:",
+     "means": "The graph never has that height, and that is the answer.",
+     "next": "Write it down as a fact about your graph."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "grf.i1": "At which x can the sign change? Tap one. Then tap the check mark.",
+  "grf.i1.why": "At a zero the top changes its sign, at the gap the bottom.",
+  "grf.i2": "Is it above or below the x-axis there? Tap one. Then tap the check mark.",
+  "grf.i2.why": "At 2 it is 1/(−2).",
+  "grf.i3": "Is it above or below the x-axis there? Tap one. Then tap the check mark.",
+  "grf.i3.why": "At 5 it is 4/1 = 4.",
+  "grf.i4": "What happens on the two sides of x = −2? Tap one. Then tap the check mark.",
+  "grf.i4.why": "A square is above 0 on both sides.",
+  "grf.i5": "What happens on the two sides of x = −2? Tap one. Then tap the check mark.",
+  "grf.i5.why": "At −2.1 it is −10, at −1.9 it is 10.",
+  "grf.i6": "What happens on the two sides of x = 5? Tap one. Then tap the check mark.",
+  "grf.i6.why": "At 4 it is 3, at 6 it is −3.",
+  "grf.i7": "What are the zeros? Tap one. Then tap the check mark.",
+  "grf.i7.why": "The top is 0 at 2 and −2, and the bottom is not 0 there.",
+  "grf.i8": "What are the zeros? Tap one. Then tap the check mark.",
+  "grf.i8.why": "At 2 there is a hole. The graph is y = x + 2 without that point.",
+  "grf.i9": "What are the zeros? Tap one. Then tap the check mark.",
+  "grf.i9.why": "The top is always 6, never 0.",
+  "grf.i10": "Where does it cross the y-axis? Tap one. Then tap the check mark.",
+  "grf.i10.why": "6/(−3) = −2. −3 is the zero, and 2 is the level far out.",
+  "grf.i11": "Where does it cross the y-axis? Tap one. Then tap the check mark.",
+  "grf.i11.why": "x = 0 is not allowed. The y-axis itself is the asymptote.",
+  "grf.i12": "Does it meet its level line y = 2? Tap one. Then tap the check mark.",
+  "grf.i12.why": "2x + 1 = 2(x − 1) means 1 = −2, and that is false.",
+  "grf.i13": "Does it meet its level line y = 0? Tap one. Then tap the check mark.",
+  "grf.i13.why": "The top is 0 there and the bottom is −4.",
+  "grf.i14": "Into how many pieces do zeros and gaps cut the x-axis? Tap one. Then tap the check mark.",
+  "grf.i14.why": "Cuts at −2, 0 and 2. The signs are −, +, −, +.",
+  "grf.i15": "At which x can the sign change? Tap one. Then tap the check mark.",
+  "grf.i15.why": "The square is above 0 on both sides of 3. The graph touches the axis there.",
+  "grf.i16": "How many separate parts can it have? Tap one. Then tap the check mark.",
+  "grf.i16.why": "Each gap cuts it once: left, middle, right.",
+  "grf.i17": "Choose the best first step. Tap one. Then tap the check mark.",
+  "grf.i17.why": "The factors show zeros, holes and gaps at once.",
+  "grf.i18": "May you join them? Tap one. Then tap the check mark.",
+  "grf.i18.why": "The dashed line is only a help. No point of the graph lies on it.",
+  "grf.i19": "Which rule fits? Tap one. Then tap the check mark.",
+  "grf.i19.why": "Top 0 at −1, bottom 0 at 2, x/x = 1 far out.",
+  "grf.i20": "Which rule fits? Tap one. Then tap the check mark.",
+  "grf.i20.why": "The bottom is 0 at 1 and −1, and the top is never 0.",
+  "grf.i21": "Which rule fits? Tap one. Then tap the check mark.",
+  "grf.i21.why": "x − 3 cancels, but 3 stays forbidden.",
+  "grf.i22": "Which rule shows that Eli is wrong? Tap one. Then tap the check mark.",
+  "grf.i22.why": "Between −1 and 1 it has the zero 0: above the axis at −0.5, below it at 0.5.",
+  "grf.i23": "Which rule shows that Sara is wrong? Tap one. Then tap the check mark.",
+  "grf.i23.why": "At x = 0 it is 3. In the other two something is always added that is not 0.",
+  "grf.i24": "Which part of the graph belongs to the story? Tap one. Then tap the check mark.",
+  "grf.i24.why": "The number of friends is a whole number, 0 or more.",
+  "grf.i25": "What does the graph do as x grows? Tap one. Then tap the check mark.",
+  "grf.i25.why": "At x = 0 it is 1, at 2 it is 1/2, at 18 it is 1/10.",
+  "grf.i26": "What went wrong? Tap one. Then tap the check mark.",
+  "grf.i26.why": "At −3 it is −1/(−6), above 0.",
+  "grf.i27": "What went wrong? Tap one. Then tap the check mark.",
+  "grf.i27.why": "x − 5 is gone. The hole has the height 1/10.",
+  "grf.i28": "What went wrong? Tap one. Then tap the check mark.",
+  "grf.i28.why": "40/8 = 5. One test point shows on which side the graph lies.",
+  "grf.i29": "What does the graph have far out? Tap one. Then tap the check mark.",
+  "grf.i29.why": "It grows or falls without end, like the quotient of the division.",
+  "grf.i30": "Which lines are its asymptotes? Tap one. Then tap the check mark.",
+  "grf.i30.why": "y = 1/(x − 3) + 2. The lines move along with the graph."
+ }
+}

@@ -18,62 +18,90 @@ status: validated
 # Systems of Three Variables
 
 ## Core Idea
-A system of three linear equations in three variables (x, y, z) represents three planes in 3D space. The solution is the point (or set of points) where all three planes intersect. Solving methods: elimination (reduce to a 2-variable system, then to 1 variable) or substitution. Solutions can be a single point (planes intersect at one point), infinitely many (planes share a line or are identical), or no solution (inconsistent). This extends the 2-variable methods to higher dimensions.
+You look for three numbers x, y and z that make three equations true at the same time. First remove one letter from two different pairs of equations. Two equations with two letters are left. Solve them, then go back for the third number.
+
+Always put the three numbers into all three equations. There can be one solution, none, or endlessly many.
 
 ## How It's Best Learned
-Start by solving 2x2 systems as review, then extend to 3x3. Use Gaussian elimination systematically: eliminate one variable from two pairs of equations to get a 2x2 system, solve it, then back-substitute. Show geometric interpretations (three planes intersecting). Practice identifying inconsistent and dependent systems.
+1. Begin with a staircase system: z = 2, y + z = 5, x + y + z = 9. Go from the short one up.
+2. Then take a full one and number the equations 1, 2, 3.
+3. Choose a letter that is easy to remove, one with the same number in front.
+4. Remove it from two pairs, such as 1 and 2, then 1 and 3. Note beside each line what you did.
+5. Solve the small system, then find the third letter.
+6. Check in all three equations.
+
+If you are stuck, look at the signs of the letter you want to lose. With equal signs, subtract. With opposite signs, add.
 
 ## Common Misconceptions
-- Losing track of which variable to eliminate (be systematic).
-- Arithmetic errors compounding through multiple elimination steps.
-- Thinking three equations always have a unique solution (they can be inconsistent or dependent).
-- Not checking the solution in all three original equations.
+- “Three equations with three letters always have one solution.” They can contradict or repeat each other.
+- “I can remove z from one pair and x from another.” Then three letters are still there.
+- “0 = 0 means endlessly many, so I can stop.” One more equation may still contradict.
+- “0 = 5 shows that I made a mistake.” Check once. If all is right, there is no solution.
+- “It fits one equation, so it is right.” It must fit all three.
 
 ## Questions
 
 ```yaml
-- question: "While solving a 3×3 linear system by elimination, you correctly reduce to two equations in x and y, then derive the equation 0 = 5. What does this mean?"
+- question: "You remove letters correctly, and at the end you read 0 = 5. What does it mean?"
   type: multiple-choice
   options:
-    - "The system is inconsistent — there is no point where all three planes intersect"
-    - "You made an arithmetic error — a valid system always yields a solvable equation at this stage"
-    - "The system has infinitely many solutions — 0 = 5 indicates the planes coincide"
-    - "You need to switch to substitution to proceed"
+    - "There is no solution"
+    - "The solution is z = 5"
+    - "There are endlessly many solutions"
+    - "The solution is 0"
   answer: 0
-  explanation: "A contradiction like 0 = 5 is a meaningful algebraic signal, not an error. It means the three planes have no common intersection — the system is inconsistent. Geometrically, the planes may intersect each other pairwise in lines but never all three at one point (like the three faces of a triangular prism). If instead you reached 0 = 0, that would indicate infinitely many solutions (a dependent system). Only an equation with a variable term yields a unique value for that variable."
+  explanation: "No choice of x, y and z makes 0 equal to 5, so nothing fits all equations. Endless solutions need lines that are always true, such as 0 = 0."
 
-- question: "A system of three linear equations in three variables has a unique solution. What does this mean geometrically?"
+- question: "Three equations have exactly one solution. What do their three planes, flat sheets in space, look like?"
   type: multiple-choice
   options:
-    - "All three planes intersect at exactly one point in three-dimensional space"
-    - "The three planes are all parallel to each other"
-    - "Two of the planes are parallel and the third crosses both"
-    - "All three planes are identical — they occupy the same region of space"
-  answer: 0
-  explanation: "Each equation in three variables defines a plane. A unique solution means there is exactly one point (x, y, z) satisfying all three equations simultaneously — one point all three planes share. Options B and C describe configurations with no solution (inconsistent). Option D describes infinitely many solutions (dependent). The geometry of three planes in 3D offers exactly these outcomes: one point, a line or plane of overlap, or no overlap."
+    - "They all lie on top of each other"
+    - "They lie side by side like floors"
+    - "They share a single point"
+    - "They share a whole line"
+  answer: 2
+  explanation: "A solution is a point on all three sheets, as a room corner lies on two walls and the floor. A shared line means endlessly many solutions, and floors never meet."
 
-- question: "A system of three linear equations in three variables always has exactly one solution, since three equations should uniquely determine three unknowns."
+- question: "Three equations with three letters always have exactly one solution."
   type: true-false
   answer: false
-  explanation: "Three equations and three unknowns do not guarantee a unique solution. The system can be inconsistent (no solution — the planes have no common intersection point) or dependent (infinitely many solutions — the planes share a line or are identical). The algebraic signals during elimination reveal which case applies: a contradiction (0 = 5) means inconsistent; a tautology (0 = 0) means dependent. Assuming uniqueness without checking leads to incorrect conclusions."
+  explanation: "x = 1, x = 2 and y + z = 3 have none. If one equation repeats what the others say, there can be endlessly many."
 
-- question: "If reducing a 3×3 system by elimination produces the equation 0 = 0, the system has infinitely many solutions."
+- question: "If you reach the line 0 = 0 once, the system must have endlessly many solutions."
   type: true-false
-  answer: true
-  explanation: "0 = 0 is a tautology — always true and carrying no information about the variables. This means the equations are not fully independent: one is a linear combination of the others, so they do not together constrain the solution to a single point. Geometrically, the planes share more than a point — they intersect in a line or one plane contains another. Infinitely many points on that shared object satisfy all three equations."
+  answer: false
+  explanation: "It only tells you that two equations agree. Take x + y + z = 1, the same again, and x + y + z = 2. You get 0 = 0, yet there is no solution."
 
-- question: "Describe the two-stage process for solving a 3×3 linear system by elimination. Why must you eliminate the same variable from two different pairs of equations in the first stage, rather than just one pair?"
+- question: "Why must you remove the same letter from two different pairs of equations?"
   type: short-answer
-  answer: "In the first stage, choose one variable (say z) and eliminate it from two different pairs of equations — for example, equations 1 & 2, then equations 1 & 3. Each elimination produces one equation in only x and y, giving a 2×2 system. In the second stage, solve that 2×2 system for x and y, then substitute back into any original equation to find z. You must use two different pairs because a single elimination only removes z from one pair, giving you just one equation in x and y — not enough to solve for two unknowns."
-  explanation: "The strategy is staged reduction: each stage reduces the number of variables per equation by 1. With 3 variables, you need two independent eliminations in the first stage to produce two independent equations in 2 variables. Using the same pair twice would yield two copies of the same equation — not two independent constraints — leaving the 2×2 system unsolvable. Independence of the derived equations is as important as the mechanics of elimination."
+  answer: "Each pair gives one equation with two letters. Two unknown numbers need two equations, and both must hold the same two letters."
+  explanation: "The same pair twice gives the same equation again. Removing another letter leaves three letters in play."
 ```
 
 ## Explainer
 
-You already know how to solve a two-equation system in two unknowns. Each equation defines a line, and the solution is the intersection point. Now extend that geometric picture one dimension: three equations in three variables (x, y, z) each define a **plane** in three-dimensional space. The solution to the system is whatever geometric object all three planes share — most often a single point (x, y, z), but sometimes a line, sometimes all of space (if the planes are identical), and sometimes nothing (if the planes are inconsistent).
+An apple, a pear and a plum cost 6 coins. An apple and a pear cost 5. A pear and a plum cost 3. So the plum is 1, the pear 2 and the apple 3.
 
-The strategy is a direct extension of elimination you already know, applied in two stages. Pick one variable to eliminate — say z. Eliminate z from two different pairs of equations. Each elimination step produces one equation in just x and y. After two eliminations, you have a standard 2×2 system to solve. Once x and y are known, substitute back into any original equation to find z. This staged reduction is **Gaussian elimination**: systematically lower the number of variables per equation until one variable can be solved outright, then back-substitute.
+With letters, you have three unknown numbers x, y and z, and three equations. A **solution** must make all three true.
 
-A worked example: given (1) x + y + z = 6, (2) 2x − y + z = 3, (3) x + 2y − z = 2. To eliminate z, add (1) and (3): 2x + 3y = 8. Subtract (2) from (1): −x + 2y = 3. Now solve this 2×2 system: from the second equation, x = 2y − 3. Substitute into the first: 2(2y − 3) + 3y = 8 → 7y = 14 → y = 2. Then x = 1. Back-substitute into (1): 1 + 2 + z = 6 → z = 3. Always verify by plugging (1, 2, 3) into all three originals — this catches arithmetic errors that compound through multiple steps.
+The plan is to go from three letters to two, from two to one, and then back.
 
-Not every 3×3 system has a unique solution. If during elimination you reach a **contradiction** like 0 = 5, the system is **inconsistent** — the planes have no common point (imagine three planes arranged like a triangle's faces, meeting pairwise in lines but never all at once). If you reach a **tautology** like 0 = 0, the system is **dependent** — infinitely many solutions lie on a shared line or plane. The algebraic signals (contradiction vs. tautology) map directly onto the geometric configurations, and recognizing them is as important as solving the unique case.
+**One example from start to end.**
+
+1. x + y + z = 6
+2. 2x − y + z = 3
+3. x + 2y − z = 2
+
+Remove z from two pairs. Equations 1 and 3 have +z and −z, so add them: 2x + 3y = 8. Equations 1 and 2 both have +z, so take equation 2 from equation 1: −x + 2y = 3. Now both results hold only x and y.
+
+From the second result, x = 2y − 3. Put that into the first: 2(2y − 3) + 3y = 8. So 7y = 14 and y = 2.
+
+Then x = 1, and z = 6 − 1 − 2 = 3.
+
+Check all three: 1 + 2 + 3 = 6, then 2 − 2 + 3 = 3, then 1 + 4 − 3 = 2.
+
+There is a picture for this. Each equation is a **plane**, a flat sheet without end. One solution is like the corner of a room, where two walls and the floor meet.
+
+If you get 0 = 5, there is no solution. The sheets share no point, like three floors of a house.
+
+If you get 0 = 0, two equations agree. If nothing else contradicts, there are endlessly many solutions, like pages of a book that share the spine. So look at all equations before you decide.

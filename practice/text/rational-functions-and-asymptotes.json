@@ -1,0 +1,177 @@
+{
+ "title": "Rational functions and asymptotes",
+ "intro": "You are learning where a fraction of polynomials has no value, and which lines its graph comes close to.",
+ "errors": {
+  "cancels-before-looking": {
+   "means": "You forgot the gap that canceled.",
+   "next": "Look at the bottom of the first form and ask which x made it 0."
+  },
+  "crosses-a-vertical-asymptote": {
+   "means": "There is no value at this x, so there is no point.",
+   "next": "Put the number in."
+  },
+  "does-not-compare-the-degrees": {
+   "means": "You took the wrong case. It depends on which degree is greater.",
+   "next": "Put in x = 1,000."
+  },
+  "exchanges-the-two-asymptotes": {
+   "means": "You swapped the two. A line x = … comes from the bottom, and y = … from far out.",
+   "next": "Check both."
+  },
+  "forbids-a-crossing-that-is-allowed": {
+   "means": "The level line is no wall. It only tells what happens far out.",
+   "next": "Set the function equal to that height and solve."
+  },
+  "forgets-that-two-factors-are-needed": {
+   "means": "One factor gives one gap. A hole and an asymptote need a factor each.",
+   "next": "Count the gaps."
+  },
+  "gives-a-value-to-something-over-zero": {
+   "means": "Nothing can be divided by 0.",
+   "next": "Ask which number times 0 would give the top."
+  },
+  "invents-zeros-of-the-bottom": {
+   "means": "This bottom is never 0 at your number.",
+   "next": "Put your number in."
+  },
+  "lets-it-reach-the-asymptote": {
+   "means": "The graph comes closer without end but does not arrive here.",
+   "next": "Ask whether 20/x is ever 0."
+  },
+  "misses-the-real-slip": {
+   "means": "You named a step that is right, or passed over the wrong one.",
+   "next": "Compare each line with the line above it."
+  },
+  "mixes-up-hole-and-asymptote": {
+   "means": "You judged before canceling. A factor gone completely leaves a hole. One that stays below gives an asymptote.",
+   "next": "Write top and bottom as products."
+  },
+  "mixes-up-near-the-gap-and-far-out": {
+   "means": "You answered the other question. Near the gap is one thing, very large x another.",
+   "next": "Ask which x is meant."
+  },
+  "mixes-up-top-and-bottom": {
+   "means": "You took the zero of the wrong part. The top gives zeros, and the bottom gives gaps.",
+   "next": "Ask which part is 0 there."
+  },
+  "mixes-up-two-terms": {
+   "means": "You took one word or number for the one beside it.",
+   "next": "Say in your own words what each one means."
+  },
+  "picks-an-example-that-fits": {
+   "means": "Your rule agrees with the claim. You need one that breaks it.",
+   "next": "Cancel first and look again."
+  },
+  "slips-in-the-arithmetic": {
+   "means": "Your plan may be right, but one product or sum is off.",
+   "next": "Work that step out again on paper."
+  },
+  "takes-the-first-number": {
+   "means": "You went by the order of writing. The greatest power counts.",
+   "next": "Put the terms in order first."
+  },
+  "uses-the-plain-numbers": {
+   "means": "You divided the numbers without x. Far out they no longer count.",
+   "next": "Ask which terms are large at x = 1,000."
+  }
+ },
+ "tasks": {
+  "where-the-bottom-is-zero": {
+   "title": "Where the bottom is zero",
+   "about": "This checks that you can find a vertical asymptote. Type only the number after x =. Type a fraction such as −4/3."
+  },
+  "level-far-out": {
+   "title": "The level far out",
+   "about": "This checks that you can find a horizontal asymptote. Type only the number after y =. Type a fraction such as 2/5."
+  },
+  "gap-hole-or-wall": {
+   "title": "Hole or asymptote",
+   "about": "This checks holes, asymptotes, zeros and what happens far out."
+  },
+  "closer-and-closer": {
+   "title": "Closer and closer",
+   "materials": "Squared paper and a pencil. You may use a calculator.",
+   "setup": "The function is {f}.",
+   "say": "Which x is not allowed, and why? Check: {g}.\nGo toward it from both sides. Put in {p}, and check the values: {n}. Say in your own words what happens there.\nNow go far out. Put in 10, 100 and 1,000, and check: {h}. Which level line does the graph come close to? Check: {l}.\nDraw both lines dashed, and the two parts of the graph.\nExplain without a calculator why only the first terms matter for x = 1,000.",
+   "watch": [
+    {
+     "see": "If one side goes up and the other down:",
+     "means": "The bottom changes its sign at the gap.",
+     "next": "Work out the sign of the bottom on each side."
+    },
+    {
+     "see": "If you draw a line across the gap:",
+     "means": "There is no value at this x, so the parts are not joined.",
+     "next": "Lift the pencil at the dashed line."
+    },
+    {
+     "see": "If the values far out never quite reach the line:",
+     "means": "That is right, since they only come closer and closer.",
+     "next": "Work out how far away it is at x = 1,000."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "rat.i1": "What happens there? Tap one. Then tap the check mark.",
+  "rat.i1.why": "1/0 has no value. At 3.01 it is 100, at 2.99 it is −100.",
+  "rat.i2": "What happens there? Tap one. Then tap the check mark.",
+  "rat.i2.why": "The top is 0, the bottom is 4.",
+  "rat.i3": "What happens there? Tap one. Then tap the check mark.",
+  "rat.i3.why": "(x − 3)(x + 3)/(x − 3) is x + 3 for all x but 3.",
+  "rat.i4": "What happens there? Tap one. Then tap the check mark.",
+  "rat.i4.why": "One factor cancels, one stays below: 1/(x − 2).",
+  "rat.i5": "How many vertical asymptotes are there? Tap one. Then tap the check mark.",
+  "rat.i5.why": "x² + 1 is never 0 for real x.",
+  "rat.i6": "Where are the vertical asymptotes? Tap one. Then tap the check mark.",
+  "rat.i6.why": "The bottom is (x − 5)(x + 5).",
+  "rat.i7": "What does the graph do far out? Tap one. Then tap the check mark.",
+  "rat.i7.why": "7 divided by a huge number is almost 0.",
+  "rat.i8": "What does the graph do far out? Tap one. Then tap the check mark.",
+  "rat.i8.why": "6x/(2x) = 3. The −1 and the 5 no longer matter.",
+  "rat.i9": "What does the graph do far out? Tap one. Then tap the check mark.",
+  "rat.i9.why": "The top has the greater degree. At 1,000 it is about 1,002.",
+  "rat.i10": "What does the graph do far out? Tap one. Then tap the check mark.",
+  "rat.i10.why": "The bottom has the greater degree.",
+  "rat.i11": "What does the graph do far out? Tap one. Then tap the check mark.",
+  "rat.i11.why": "−3x²/x² = −3. The order of the terms does not matter.",
+  "rat.i12": "What does the graph do far out? Tap one. Then tap the check mark.",
+  "rat.i12.why": "1/x goes to 0, and 2 stays. It is (2x + 1)/x.",
+  "rat.i13": "Does it ever meet its horizontal asymptote y = 0? Tap one. Then tap the check mark.",
+  "rat.i13.why": "0/(0 + 1) = 0. Asymptotes for far out may be crossed.",
+  "rat.i14": "Can the graph cross the line x = −2? Tap one. Then tap the check mark.",
+  "rat.i14.why": "A crossing would be a value at x = −2, and 5/0 has none.",
+  "rat.i15": "Which x is not allowed? Tap one. Then tap the check mark.",
+  "rat.i15.why": "The bottom must not be 0.",
+  "rat.i16": "Which x are not allowed? Tap one. Then tap the check mark.",
+  "rat.i16.why": "Look at the bottom before you cancel: x(x − 3). At 0 there is a hole, at 3 an asymptote.",
+  "rat.i17": "What does 20/x do as x grows? Tap one. Then tap the check mark.",
+  "rat.i17.why": "Each share gets smaller, but there is always one.",
+  "rat.i18": "What does it come close to for many pages? Tap one. Then tap the check mark.",
+  "rat.i18.why": "200/x goes to 0, and 0.05 stays.",
+  "rat.i19": "What does the asymptote at v = 0 mean? Tap one. Then tap the check mark.",
+  "rat.i19.why": "At 1 mile per hour it is 100 hours, at 0.1 it is 1,000.",
+  "rat.i20": "Which one has a value? Tap one. Then tap the check mark.",
+  "rat.i20.why": "0 ÷ 5 = 0. No number times 0 gives 5.",
+  "rat.i21": "What do you do? Tap one. Then tap the check mark.",
+  "rat.i21.why": "It can be a hole or an asymptote. The factors tell.",
+  "rat.i22": "Which rule fits? Tap one. Then tap the check mark.",
+  "rat.i22.why": "The zero comes from the top, the asymptote from the bottom.",
+  "rat.i23": "Which rule fits? Tap one. Then tap the check mark.",
+  "rat.i23.why": "3x/x = 3 far out, and the bottom is 0 at 2.",
+  "rat.i24": "Which rule shows that Joel is wrong? Tap one. Then tap the check mark.",
+  "rat.i24.why": "x²/x is x with a hole at 0. x/x² is 1/x, so it has the asymptote.",
+  "rat.i25": "Which rule shows that Nora is wrong? Tap one. Then tap the check mark.",
+  "rat.i25.why": "It is 0 at x = 0, and y = 0 is its asymptote. The other two never become 0.",
+  "rat.i26": "What went wrong? Tap one. Then tap the check mark.",
+  "rat.i26.why": "x − 2 cancels completely. The hole is at height −5/3.",
+  "rat.i27": "What went wrong? Tap one. Then tap the check mark.",
+  "rat.i27.why": "Degree 1 above, 2 below: y = 0.",
+  "rat.i28": "What went wrong? Tap one. Then tap the check mark.",
+  "rat.i28.why": "Line 2 holds for all x but −2. The graph is a line with a hole.",
+  "rat.i29": "What does it come close to far out? Tap one. Then tap the check mark.",
+  "rat.i29.why": "Long division gives x, and the rest (−x − 1)/(x² + 1) goes to 0.",
+  "rat.i30": "Which bottom makes this possible? Tap one. Then tap the check mark.",
+  "rat.i30.why": "One factor can cancel and the other stay, for example with x − 1 above."
+ }
+}

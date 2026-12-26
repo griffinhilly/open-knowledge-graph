@@ -1,0 +1,571 @@
+{
+ "topic": "multiplying-binomials-foil",
+ "learner": "self",
+ "understand": {
+  "four": "two terms times two terms give four products: first, outer, inner, last",
+  "why": "FOIL is no rule of its own; it names the four products of the distributive property",
+  "middle": "in (x + p)(x + q) the number in front of x is p + q, the last number is p · q",
+  "square": "(x + a)² = x² + 2ax + a²; the middle comes twice",
+  "conjugates": "(x + a)(x − a) = x² − a²; the middle products cancel",
+  "only two by two": "for three terms there are more than four products"
+ },
+ "can": {
+  "four": {
+   "claim": "produce",
+   "does": "multiplies two binomials"
+  },
+  "patterns": {
+   "claim": "produce",
+   "does": "squares a binomial and multiplies sum times difference"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "predicts the middle term and the last number, uses the patterns with numbers, finds slips"
+  },
+  "pieces": {
+   "claim": "explain",
+   "does": "shows with a drawn square where the middle term comes from"
+  }
+ },
+ "errors": {
+  "uses-the-wrong-pair": {
+   "looks": "takes the wrong two products for the middle",
+   "suggests": "the middle comes from outer and inner",
+   "next": "draw arrows between the terms"
+  },
+  "thinks-foil-always-fits": {
+   "looks": "uses four products where there are more",
+   "suggests": "three terms times two make six",
+   "next": "count the terms on both sides"
+  },
+  "thinks-the-middle-always-cancels": {
+   "looks": "lets the middle vanish without a reason",
+   "suggests": "it cancels only if the numbers are opposites",
+   "next": "add the two middle products"
+  },
+  "subtracts-the-numbers": {
+   "looks": "takes the difference of the two numbers",
+   "suggests": "both have a plus, so 6x and 4x are added",
+   "next": "write both middle products"
+  },
+  "drops-the-last-product": {
+   "looks": "leaves the last product out",
+   "suggests": "the two small parts are multiplied too",
+   "next": "name all four products"
+  },
+  "counts-one-side-only": {
+   "looks": "adds the frame on one side only",
+   "suggests": "the frame goes around",
+   "next": "draw the picture with its frame"
+  },
+  "claims-too-much": {
+   "looks": "says always, or never, where it is only sometimes",
+   "suggests": "some examples fit, others do not",
+   "next": "look for one case that breaks it"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "doubts-nothing": {
+   "looks": "sees no mistake where there is one",
+   "suggests": "the last line looks tidy",
+   "next": "check each line against the line above it"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "four-products",
+   "can": "four",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "simplify",
+   "items": 8,
+   "params": {
+    "forms": [
+     "foil",
+     "leadFoil"
+    ]
+   },
+   "typing": "type it without parentheses, such as x² − 2x − 15; ^ types a square on a keyboard"
+  },
+  {
+   "id": "squares-and-opposites",
+   "can": "patterns",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "simplify",
+   "items": 8,
+   "params": {
+    "forms": [
+     "square",
+     "conj"
+    ]
+   },
+   "typing": "type it without parentheses, such as x² + 6x + 9"
+  },
+  {
+   "id": "where-does-the-middle-come-from",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "foil",
+    "items": [
+     {
+      "id": "i1",
+      "show": "(x + 3)(x − 5)",
+      "a": "x² − 2x − 15",
+      "no": {
+       "x² + 2x − 15": "takes-the-wrong-sign",
+       "x² − 15": "multiplies-first-and-last-only"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "(x + 5)² = x² + 25",
+      "a": "10x",
+      "no": {
+       "5x": "forgets-to-double",
+       "nothing": "squares-each-part-only"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "(x + 7)(x − 7)",
+      "a": "x² − 49",
+      "no": {
+       "x² + 49": "takes-the-wrong-sign",
+       "x² − 14x − 49": "mixes-up-two-patterns"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "(x + 4)(x + 6)",
+      "a": "10",
+      "no": {
+       "24": "mixes-up-sum-and-product",
+       "2": "subtracts-the-numbers"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "(x − 3)(x − 8)",
+      "a": "plus, minus times minus",
+      "no": {
+       "minus, both have a minus": "takes-the-wrong-sign",
+       "plus, 8 is larger than 3": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "(2x + 1)(x + 4)",
+      "a": "8x and x",
+      "no": {
+       "2x² and 4": "uses-the-wrong-pair",
+       "4x and 2x": "forgets-the-numbers-in-front"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "(3x − 2)(x + 5)",
+      "a": "3x² + 13x − 10",
+      "no": {
+       "3x² + 3x − 10": "forgets-the-numbers-in-front",
+       "3x² + 17x − 10": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "(x + 2)(x² + 3x + 1)",
+      "a": "No, there are 6 and it names 4.",
+      "no": {
+       "Yes, it is made for every product.": "thinks-foil-always-fits",
+       "No, there are 5 and it names 4.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The letters F, O, I, L",
+      "a": "They name the four products.",
+      "no": {
+       "They replace the distributive property.": "claims-too-much",
+       "They give the order you must keep.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "(x + a)(x + b)",
+      "a": "They have different signs.",
+      "no": {
+       "Both are negative.": "takes-the-wrong-sign",
+       "Both are positive.": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "(x + ?)(x + 5) = x² + 7x + 10",
+      "a": "2",
+      "no": {
+       "12": "does-the-same-instead-of-the-opposite",
+       "50": "multiplies-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A square garden with the side x gets 3 meters longer on two sides that meet.",
+      "a": "6x + 9",
+      "no": {
+       "9": "squares-each-part-only",
+       "3x + 9": "forgets-to-double"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "52 · 48 = (50 + 2)(50 − 2)",
+      "a": "2,496",
+      "no": {
+       "2,504": "takes-the-wrong-sign",
+       "2,500": "drops-the-last-product"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "31² = (30 + 1)²",
+      "a": "961",
+      "no": {
+       "901": "squares-each-part-only",
+       "931": "forgets-to-double"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "(x − 6)²",
+      "a": "x² − 12x + 36",
+      "no": {
+       "x² − 12x − 36": "takes-the-wrong-sign",
+       "x² + 36": "squares-each-part-only"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "(x − 4)² and (4 − x)²",
+      "a": "yes, for every x",
+      "no": {
+       "no, for no x": "does-not-test-the-claim",
+       "only for x = 4": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "(x + 3)² at x = 2",
+      "a": "25, for x² + 9 gives 13",
+      "no": {
+       "13, for (x + 3)² gives 13": "does-not-test-the-claim",
+       "10, for 2 · (2 + 3) is 10": "doubles-instead-of-squaring"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "(x + 1)(x + 2) and (x + 1) + (x + 2)",
+      "a": "only the product",
+      "no": {
+       "only the sum": "adds-instead-of-multiplying",
+       "both of them": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Line 1: (x − 2)(x + 9)\nLine 2: x² + 9x − 2x − 18\nLine 3: x² + 11x − 18",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Line 1: (2x + 3)²\nLine 2: (2x + 3)(2x + 3)\nLine 3: 4x² + 6x + 9",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1: (x − 5)(x − 1)\nLine 2: x² − x − 5x − 5\nLine 3: x² − 6x − 5",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "there is none": "doubts-nothing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: (4x + 1)(4x − 1)\nLine 2: 16x² − 4x + 4x − 1\nLine 3: 16x² − 1",
+      "a": "there is none",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "(x + 2)(x + 5) at x = 10",
+      "a": "12 · 15",
+      "no": {
+       "2 · 5": "uses-the-wrong-pair",
+       "10 · 25": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "(x + 3)(y + 4)",
+      "a": "4",
+      "no": {
+       "3": "joins-unlike-terms",
+       "2": "multiplies-first-and-last-only"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A picture is x cm wide and x + 4 cm high. A frame adds 2 cm on each side.",
+      "a": "(x + 4)(x + 8)",
+      "no": {
+       "(x + 2)(x + 6)": "counts-one-side-only",
+       "x(x + 4) + 2": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "(x + 6)(x − 6) and (x − 6)²",
+      "a": "only (x − 6)²",
+      "no": {
+       "only (x + 6)(x − 6)": "mixes-up-two-patterns",
+       "neither of them": "thinks-the-middle-always-cancels"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "(x + a)² = x² + 14x + 49",
+      "a": "7",
+      "no": {
+       "14": "forgets-to-halve",
+       "49": "forgets-to-take-the-root"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "−(x + 2)(x − 3)",
+      "a": "−x² + x + 6",
+      "no": {
+       "−x² − x − 6": "minus-reaches-one-part-only",
+       "x² + x + 6": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "(n − 1)(n + 1) for a whole number n",
+      "a": "It is 1 less than 20².",
+      "no": {
+       "It is 1 more than 20².": "takes-the-wrong-sign",
+       "It is the same as 20².": "drops-the-last-product"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "(x + 4)(x + 1) − (x + 2)²",
+      "a": "x",
+      "no": {
+       "0": "thinks-the-middle-always-cancels",
+       "5x": "squares-each-part-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-square-in-four-pieces",
+   "can": "pieces",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "3",
+      "x": "5",
+      "s": "8",
+      "p": "x², 3x, 3x, 9: that is 25, 15, 15, 9",
+      "n": "64",
+      "e": "x² + 6x + 9",
+      "q": "(x + 3)² = x² + 9",
+      "m": "30",
+      "b": "4",
+      "r": "x² + 7x + 12"
+     },
+     {
+      "a": "2",
+      "x": "6",
+      "s": "8",
+      "p": "x², 2x, 2x, 4: that is 36, 12, 12, 4",
+      "n": "64",
+      "e": "x² + 4x + 4",
+      "q": "(x + 2)² = x² + 4",
+      "m": "24",
+      "b": "5",
+      "r": "x² + 7x + 10"
+     },
+     {
+      "a": "4",
+      "x": "6",
+      "s": "10",
+      "p": "x², 4x, 4x, 16: that is 36, 24, 24, 16",
+      "n": "100",
+      "e": "x² + 8x + 16",
+      "q": "(x + 4)² = x² + 16",
+      "m": "48",
+      "b": "1",
+      "r": "x² + 5x + 4"
+     },
+     {
+      "a": "5",
+      "x": "7",
+      "s": "12",
+      "p": "x², 5x, 5x, 25: that is 49, 35, 35, 25",
+      "n": "144",
+      "e": "x² + 10x + 25",
+      "q": "(x + 5)² = x² + 25",
+      "m": "70",
+      "b": "2",
+      "r": "x² + 7x + 10"
+     }
+    ]
+   },
+   "materials": "squared paper, a pencil, two colors",
+   "setup": "you will draw a square with the side x + {a} and take x = {x} boxes for the drawing",
+   "ask": "draw the square, {s} boxes on each side; mark x and {a} on two sides that meet and draw both lines across | four pieces: write the area of each ({p}) | color the two that are equal | add them up: with numbers ({n}) and with x ({e}) | a friend writes {q}: which pieces did they forget? how many boxes is that? ({m}) | now a rectangle with the sides x + {a} and x + {b}: which pieces change? write its area with x ({r}) | write a sentence: why is there a middle term, and when does it vanish?",
+   "watch": [
+    {
+     "see": "only two pieces have a number",
+     "means": "the strips are missing",
+     "next": "cover the large square and the small corner: what is still to be seen?"
+    },
+    {
+     "see": "the numbers do not add up to {n}",
+     "means": "a strip was counted once",
+     "next": "count the boxes in one strip"
+    },
+    {
+     "see": "the pieces have the right numbers, but the strips say {a}",
+     "means": "a strip is x long and {a} wide",
+     "next": "write length times width"
+    },
+    {
+     "see": "for the last question you write “never”",
+     "means": "with x + {a} and x − {a} the two middle products cancel",
+     "next": "multiply them out"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "products with three terms": "multiplying-polynomials",
+  "going back from the product to the factors": "the three factoring pages"
+ },
+ "sources": [
+  "https://openstax.org/books/elementary-algebra-2e/pages/6-3-multiply-polynomials",
+  "https://openstax.org/books/elementary-algebra-2e/pages/6-4-special-products"
+ ],
+ "lines": {
+  "foil.i1": "What is the product? Tap one. Then tap the check mark.",
+  "foil.i1.why": "−5x + 3x = −2x, and 3 · (−5) = −15.",
+  "foil.i2": "What is missing? Tap one. Then tap the check mark.",
+  "foil.i2.why": "Outer and inner are 5x each.",
+  "foil.i3": "What is the product? Tap one. Then tap the check mark.",
+  "foil.i3.why": "−7x and 7x cancel.",
+  "foil.i4": "What stands in front of x? Tap one. Then tap the check mark.",
+  "foil.i4.why": "6x + 4x. The product 24 is the last number.",
+  "foil.i5": "Which sign has the last number? Tap one. Then tap the check mark.",
+  "foil.i5.why": "The product is x² − 11x + 24.",
+  "foil.i6": "Which are the outer and the inner product? Tap one. Then tap the check mark.",
+  "foil.i6.why": "Outer: 2x · 4. Inner: 1 · x. Together 9x.",
+  "foil.i7": "What is the product? Tap one. Then tap the check mark.",
+  "foil.i7.why": "15x − 2x = 13x.",
+  "foil.i8": "Does FOIL name all the products here? Tap one. Then tap the check mark.",
+  "foil.i8.why": "2 terms times 3 terms.",
+  "foil.i9": "What are they good for? Tap one. Then tap the check mark.",
+  "foil.i9.why": "Any order gives the same sum. What counts is that none is missing.",
+  "foil.i10": "The last number is negative. What do you know about a and b? Tap one. Then tap the check mark.",
+  "foil.i10.why": "Only plus times minus is negative.",
+  "foil.i11": "Which number is missing? Tap one. Then tap the check mark.",
+  "foil.i11.why": "2 + 5 = 7 and 2 · 5 = 10. Both fit.",
+  "foil.i12": "By how much does its area grow? Tap one. Then tap the check mark.",
+  "foil.i12.why": "(x + 3)² − x² = 6x + 9: two strips and one corner.",
+  "foil.i13": "What is it? Tap one. Then tap the check mark.",
+  "foil.i13.why": "50² − 2² = 2,500 − 4.",
+  "foil.i14": "What is it? Tap one. Then tap the check mark.",
+  "foil.i14.why": "900 + 2 · 30 + 1.",
+  "foil.i15": "What is the product? Tap one. Then tap the check mark.",
+  "foil.i15.why": "−6 · (−6) is 36, and −6x comes twice.",
+  "foil.i16": "Are they equal? Tap one. Then tap the check mark.",
+  "foil.i16.why": "x − 4 and 4 − x are opposites, and opposites have equal squares.",
+  "foil.i17": "Which value shows that x² + 9 is wrong? Tap one. Then tap the check mark.",
+  "foil.i17.why": "5² is 25. The missing 6x is 12.",
+  "foil.i18": "Which is x² + 3x + 2? Tap one. Then tap the check mark.",
+  "foil.i18.why": "The sum is 2x + 3.",
+  "foil.i19": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "foil.i19.why": "9x − 2x is 7x.",
+  "foil.i20": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "foil.i20.why": "6x comes twice: 4x² + 12x + 9.",
+  "foil.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "foil.i21.why": "−5 · (−1) is plus 5.",
+  "foil.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "foil.i22.why": "All four products are there, and the middle ones cancel.",
+  "foil.i23": "Which multiplication is it? Tap one. Then tap the check mark.",
+  "foil.i23.why": "x² + 7x + 10 gives 100 + 70 + 10 = 180, and 12 · 15 = 180.",
+  "foil.i24": "How many terms does the finished product have? Tap one. Then tap the check mark.",
+  "foil.i24.why": "xy + 4x + 3y + 12. No two of them are alike.",
+  "foil.i25": "How large is it with the frame? Tap one. Then tap the check mark.",
+  "foil.i25.why": "2 cm on the left and 2 cm on the right, also above and below.",
+  "foil.i26": "Which one has an x-term? Tap one. Then tap the check mark.",
+  "foil.i26.why": "In the square the two middle products are equal, so they add up to −12x.",
+  "foil.i27": "What is a? Tap one. Then tap the check mark.",
+  "foil.i27.why": "2a = 14 and a² = 49 both say 7.",
+  "foil.i28": "What is it? Tap one. Then tap the check mark.",
+  "foil.i28.why": "Multiply first: x² − x − 6. Then change every sign.",
+  "foil.i29": "What does it tell about 19 · 21? Tap one. Then tap the check mark.",
+  "foil.i29.why": "n² − 1 with n = 20: 399.",
+  "foil.i30": "What is left? Tap one. Then tap the check mark.",
+  "foil.i30.why": "x² + 5x + 4 − x² − 4x − 4."
+ }
+}

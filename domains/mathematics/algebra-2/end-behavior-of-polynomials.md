@@ -16,61 +16,90 @@ status: validated
 # End Behavior of Polynomials
 
 ## Core Idea
-The end behavior of a polynomial describes what happens to f(x) as x approaches positive or negative infinity. It depends only on the leading term (highest degree term). For even degree with positive leading coefficient: both ends go up. For even degree with negative leading coefficient: both ends go down. For odd degree with positive leading coefficient: left down, right up. For odd degree with negative: left up, right down.
+Far to the right and far to the left, a polynomial does what its greatest power does. With an even degree, both ends go the same way. They go up for a number above 0 in front, and down for one below 0.
+
+With an odd degree, the ends go opposite ways. If the number in front is above 0, the left end goes down and the right end up. The other terms shape the middle, not the ends. The sign x → ∞ is short for “x grows without end.”
 
 ## How It's Best Learned
-Create a 2x2 table (even/odd degree vs. positive/negative leading coefficient) and sketch the four end behavior patterns. Practice identifying end behavior from equations without graphing. Use graphing technology to confirm. Introduce arrow notation: as x -> infinity, f(x) -> infinity (or -infinity).
+1. Put 10 and −10 into x², x³, −x² and −x³. Note the signs.
+2. Compare x³ and 20x² at 1, 10, 20 and 100.
+3. For any polynomial, find the greatest power. Look at its exponent, even or odd, and at its sign.
+4. For a product, multiply only the greatest terms of the factors.
+5. Test with x = 1,000.
+6. Draw just the two arrows for the ends. Then ask what is still unknown: the middle.
+
+If you are stuck, work out only the sign of the result at 100 and at −100.
 
 ## Common Misconceptions
-- Looking at the constant term or other terms instead of only the leading term.
-- Confusing even/odd degree end behavior.
-- Thinking end behavior tells you everything about the graph's shape in the middle.
+- “x³ + 1,000x² goes up on both sides.” At x = −2,000 it is −4 billion.
+- “5 − x³ begins with 5, so it stays level.” The greatest power decides, and that is −x³.
+- “An even degree means both ends go up.” The graph of −x² goes down on both sides.
+- “Both ends go up, so it never goes below 0.” At x = 1, x⁴ − 100x² is −99.
 
 ## Questions
 
 ```yaml
-- question: "A student looks at f(x) = -3x⁵ + 100x⁴ + 5000 and claims 'the right end goes up because the x⁴ term has such a huge coefficient.' What is wrong with this reasoning?"
+- question: "Where does the right end of y = −3x⁵ + 100x⁴ + 5,000 go?"
   type: multiple-choice
   options:
-    - "They should use the constant term, not the x⁴ term, to determine end behavior"
-    - "Only the leading term matters; -3x⁵ dominates as x grows large, so the right end goes down"
-    - "The sign of the leading coefficient does not affect end behavior — only the degree matters"
-    - "The coefficient 100 is large enough to outweigh -3, so the right end does go up"
+    - "up, because of 100x⁴"
+    - "down, because of −3x⁵"
+    - "up, because of 5,000"
+    - "level, at 5,000"
   answer: 1
-  explanation: "End behavior is determined solely by the leading term — the term with the highest degree. As x grows extremely large, xⁿ with higher n grows far faster than any lower-degree term, eventually dwarfing all others combined. Here the leading term is -3x⁵: odd degree with negative leading coefficient, so left end up, right end down. The coefficient 100 on x⁴ is irrelevant to end behavior, no matter how large it is."
+  explanation: "The greatest power decides. At x = 1,000, the first term is −3,000 trillion, and the second is only 100 trillion."
 
-- question: "Which polynomial has both ends pointing upward (∪ shape at the extremes)?"
+- question: "Which polynomial goes up at both ends?"
   type: multiple-choice
   options:
-    - "f(x) = -2x⁴ + 3x³ + 7"
-    - "f(x) = 3x⁵ - x + 100"
-    - "f(x) = 2x⁶ - 100x⁵ + x - 5"
-    - "f(x) = -x³ + 2"
+    - "−x⁴ + 9x³"
+    - "x⁵ + x⁴"
+    - "2x⁶ − 50x"
+    - "−2x³ + 7"
   answer: 2
-  explanation: "Both-ends-up requires even degree AND positive leading coefficient. Option C has degree 6 (even) and leading coefficient 2 (positive) — both ends go up. Option A has even degree but a negative leading coefficient, so both ends go down. Options B and D have odd degree, so their ends go in opposite directions regardless of the leading coefficient sign."
+  explanation: "Degree 6 is even, and 2 is above 0. The graph of −x⁴ + 9x³ goes down on both sides. The two with odd degrees have opposite ends."
 
-- question: "The polynomial f(x) = x³ + 1000x² has both ends pointing upward because the x² term is typically positive."
+- question: "The graph of y = x³ + 1,000x² goes up at both ends."
   type: true-false
   answer: false
-  explanation: "The x² term is irrelevant to end behavior — only the leading term matters. Here the leading term is x³: odd degree, positive leading coefficient. That means the left end goes down and the right end goes up — opposite directions. The x² term, no matter how large its coefficient, cannot change the end behavior because x³ eventually dominates it for large values of x."
+  explanation: "The term x³ decides, so the left end goes down. At x = −2,000 you get −8 billion + 4 billion."
 
-- question: "Two polynomials with the same leading term but completely different middle terms have identical end behavior."
+- question: "The graphs of y = 2x⁵ − 7x³ and y = 2x⁵ + 80x⁴ have ends that go the same ways."
   type: true-false
   answer: true
-  explanation: "End behavior depends only on the leading term (degree and leading coefficient). As x → ±∞, the leading term overwhelms all other terms, so middle terms play no role. For example, f(x) = 2x⁴ and g(x) = 2x⁴ - 9999x³ + 5x - 1000 have identical end behavior: both ends up."
+  explanation: "The greatest term is 2x⁵ in both. The other terms count only in the middle."
 
-- question: "Why does the end behavior of a polynomial depend only on its leading term and not on any of the other terms?"
+- question: "Why does x³ decide the ends of y = x³ − 20x², though 20 is a large number?"
   type: short-answer
-  answer: "As x grows extremely large (in either direction), the highest-power term grows far faster than all lower-degree terms. Eventually it dwarfs their combined total, so the polynomial's value is essentially determined by the leading term alone. For very large x, every other term becomes negligible in comparison."
-  explanation: "Consider f(x) = 2x⁴ - 7x³ at x = 1000: the leading term is 2×10¹² while the next term is only 7×10⁹ — roughly 300 times smaller. This gap widens as x grows. End behavior captures only what happens at these extreme values, so the leading term is all that matters. Thinking about other terms when determining end behavior is the core misconception this topic addresses."
+  answer: "x³ is x · x², and 20x² is 20 · x². As soon as x is more than 20, x³ is larger. Far out it is many times larger."
+  explanation: "At x = 100 you compare 1,000,000 with 200,000."
 ```
 
 ## Explainer
 
-You already know that the **leading term** of a polynomial is the term with the highest degree, and that the leading coefficient is its numerical factor. End behavior asks a simple question: as x grows enormous in either direction, which term controls the polynomial's value? The answer is always the leading term — because when x is very large, the highest-power term dwarfs every other term combined. If f(x) = 2x⁴ - 7x³ + 3x - 10 and x = 1000, then 2x⁴ = 2,000,000,000,000, while 7x³ = 7,000,000,000 — nearly a thousand times smaller. The lower-degree terms become negligible, so the function eventually behaves like 2x⁴.
+Let two terms race. Compare x³ with 20x².
 
-This leads to the **two-variable rule**: end behavior depends on (1) whether the degree is even or odd, and (2) whether the leading coefficient is positive or negative. Think about what happens to xⁿ as x → ±∞. For even n: x² → +∞ from both sides (squaring makes negatives positive), so both ends of an even-degree polynomial point in the same direction. For odd n: x³ → +∞ on the right but x³ → -∞ on the left (cubing preserves sign), so odd-degree polynomials have ends pointing in opposite directions. The leading coefficient then tells you whether "up" means +∞ or -∞: positive coefficient means the right end rises, negative coefficient means it falls.
+At x = 1 they are 1 and 20. At x = 10 they are 1,000 and 2,000. So 20x² is ahead. At x = 20 both are 8,000. At x = 100, x³ is 1,000,000, and 20x² is only 200,000.
 
-The four cases are: even degree, positive coefficient → both ends up (∪ shape at extremes); even degree, negative coefficient → both ends down (∩ shape at extremes); odd degree, positive coefficient → down on the left, up on the right; odd degree, negative coefficient → up on the left, down on the right. You can derive these without memorizing by asking: what does aₙxⁿ do as x → +∞ and as x → -∞?
+The reason is that x³ is x · x², and 20x² is 20 · x². One more factor x beats any number in front, far enough out. So in a **polynomial**, a sum of powers of x, the greatest power decides the ends.
 
-Notice what end behavior does *not* tell you: it says nothing about the middle of the graph — the number of peaks and valleys, where the zeros are, whether the function has local maxima or minima. End behavior is only about the tails. A degree-5 polynomial and a simple line y = x have the same end behavior, but their graphs look completely different between the ends. Use end behavior as the starting frame for sketching a polynomial: get the tails right, then layer in the zeros and turning points separately.
+Signs come next. An even power of a negative number is positive. An odd power of a negative number is negative. That gives four cases:
+
+- x²: both ends go up.
+- −x²: both ends go down.
+- x³: left end down, right end up.
+- −x³: left end up, right end down.
+
+The **degree** is the greatest exponent. The writing x → ∞ means that x grows without end. The writing y → −∞ means that y falls without end.
+
+**One example from start to end.** Where do the ends of y = 7x − 2x⁴ + x³ go?
+
+The greatest term is −2x⁴, although it is not written first. Its exponent is even, and its number is below 0. So both ends go down.
+
+Check with numbers. At x = 10 you get 70 − 20,000 + 1,000 = −18,930. At x = −10 you get −70 − 20,000 − 1,000 = −21,070. Both are far below 0.
+
+For a product, multiply only the greatest terms of the factors. So (3 − x)(x + 1) begins with −x².
+
+The ends do not tell you about the middle. Both ends of x⁴ − 100x² go up, yet it dips below 0.
+
+With an odd degree, one end is below the x-axis and the other above. So the graph crosses the x-axis at least once. An x where the graph meets the axis is called a real zero.

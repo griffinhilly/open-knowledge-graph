@@ -1,0 +1,900 @@
+{
+ "topic": "single-replacement-reactions",
+ "learner": "self",
+ "understand": {
+  "pattern": "A + BC → AC + B: a free element takes the place of another in a compound",
+  "who": "only if A is more reactive than B; the activity series lists the metals in order",
+  "series": "potassium, sodium, calcium, magnesium, aluminum, zinc, iron, nickel, tin, lead, copper, silver, gold (other books add a few)",
+  "electrons": "zinc atoms give electrons to copper ions: zinc goes into the solution, copper comes out",
+  "non": "halogens do it, too: chlorine pushes out bromine, bromine pushes out iodine",
+  "limits": "the series holds for salts dissolved in water; aluminum hides behind its oxide skin"
+ },
+ "can": {
+  "predict": {
+   "claim": "produce",
+   "does": "predicts from the series whether something comes out"
+  },
+  "sort": {
+   "claim": "recognize",
+   "does": "tells replacement, no reaction and other patterns apart"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes a series from a few results"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds what is wrong with a prediction"
+  }
+ },
+ "errors": {
+  "turns-the-order": {
+   "looks": "lets the weaker one win, or holds the stronger one back",
+   "suggests": "the free element must stand higher",
+   "next": "which one stands higher in the series?"
+  },
+  "stops-too-early": {
+   "looks": "says too little or too much from one look",
+   "suggests": "take each result alone",
+   "next": "which pairs were really compared?"
+  },
+  "swaps-too-much": {
+   "looks": "exchanges the wrong partner",
+   "suggests": "a metal takes the place of a metal, a nonmetal that of a nonmetal",
+   "next": "which part is a metal?"
+  },
+  "loses-atoms": {
+   "looks": "leaves out atoms or electrons, or names a wrong cause",
+   "suggests": "count both sides",
+   "next": "how many of each?"
+  },
+  "tell-as-r": {
+   "looks": "puts it under “one element replaces another”, wrongly",
+   "suggests": "a free element meets a compound, or something new forms, but that alone is no replacement",
+   "next": "does a free element stand above the bound one?"
+  },
+  "tell-as-n": {
+   "looks": "puts it under “no reaction”, wrongly",
+   "suggests": "the names look alike or hard to compare, but the series or the pattern shows that something happens",
+   "next": "is a free element there, and is it really lower?"
+  },
+  "tell-as-o": {
+   "looks": "puts it under “another kind of reaction”, wrongly",
+   "suggests": "there are several symbols or names, but one element is free and meets a compound",
+   "next": "is one element free at the start and another one at the end?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "will-it-happen",
+   "can": "predict",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Tin is put into silver nitrate solution in a lab film.",
+      "a": "Silver comes out as metal.",
+      "no": {
+       "Tin cannot do anything there.": "turns-the-order",
+       "Both metals come out together.": "swaps-too-much"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Nickel is put into lead nitrate solution in a lab film.",
+      "a": "Lead comes out as metal.",
+      "no": {
+       "Nickel cannot do anything there.": "turns-the-order",
+       "Both metals come out together.": "swaps-too-much"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Magnesium is put into zinc sulfate solution in a lab film.",
+      "a": "Zinc comes out as metal.",
+      "no": {
+       "Magnesium cannot do anything there.": "turns-the-order",
+       "Both metals come out together.": "swaps-too-much"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Zinc is put into nickel sulfate solution in a lab film.",
+      "a": "Nickel comes out as metal.",
+      "no": {
+       "Zinc cannot do anything there.": "turns-the-order",
+       "Both metals come out together.": "swaps-too-much"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Tin is put into zinc sulfate solution in a lab film.",
+      "a": "Nothing happens.",
+      "no": {
+       "Zinc comes out as metal.": "turns-the-order",
+       "Tin takes both places.": "swaps-too-much"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Silver is put into copper sulfate solution in a lab film.",
+      "a": "Nothing happens.",
+      "no": {
+       "Copper comes out as metal.": "turns-the-order",
+       "Silver takes both places.": "swaps-too-much"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Gold is put into iron sulfate solution in a lab film.",
+      "a": "Nothing happens.",
+      "no": {
+       "Iron comes out as metal.": "turns-the-order",
+       "Gold takes both places.": "swaps-too-much"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Lead is put into magnesium sulfate solution in a lab film.",
+      "a": "Nothing happens.",
+      "no": {
+       "Magnesium comes out as metal.": "turns-the-order",
+       "Lead takes both places.": "swaps-too-much"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Zn + Pb(NO₃)₂ → Zn(NO₃)₂ + ?",
+      "a": "Pb",
+      "no": {
+       "N₂": "swaps-too-much",
+       "2 Pb": "loses-atoms"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Mg + 2 AgNO₃ → Mg(NO₃)₂ + ?",
+      "a": "2 Ag",
+      "no": {
+       "Ag": "loses-atoms",
+       "2 N": "swaps-too-much"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Cl₂ + 2 KI → 2 KCl + ?",
+      "a": "I₂",
+      "no": {
+       "2 K": "swaps-too-much",
+       "I": "loses-atoms"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "3 Zn + 2 AuCl₃ → 3 ZnCl₂ + ?",
+      "a": "2 Au",
+      "no": {
+       "3 Cl₂": "swaps-too-much",
+       "Au": "loses-atoms"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "2 Al + 3 CuSO₄ → Al₂(SO₄)₃ + ?",
+      "a": "3 Cu",
+      "no": {
+       "Cu": "loses-atoms",
+       "3 S": "swaps-too-much"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Fluorine, chlorine, bromine, iodine: strongest first",
+      "a": "fluorine",
+      "no": {
+       "iodine": "turns-the-order",
+       "none of them": "stops-too-early"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Iodine is put into sodium chloride solution in a lab.",
+      "a": "Nothing happens.",
+      "no": {
+       "Chlorine gas comes out.": "turns-the-order",
+       "Sodium metal comes out.": "swaps-too-much"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Made-up metals: A reacts with a salt of B, B reacts with a salt of C.",
+      "a": "A, B, C",
+      "no": {
+       "C, B, A": "turns-the-order",
+       "B, A, C": "stops-too-early"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Made-up metals: X pushes Y out. Z does not push Y out.",
+      "a": "X",
+      "no": {
+       "Z": "turns-the-order",
+       "Y": "stops-too-early"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Made-up metals: P pushes R out, Q pushes R out.",
+      "a": "not which one is higher",
+      "no": {
+       "P is higher than Q": "stops-too-early",
+       "both are lower than R": "turns-the-order"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The blue of copper sulfate solution fades while magnesium lies in it.",
+      "a": "Copper ions leave the solution.",
+      "no": {
+       "Magnesium paints over the blue.": "swaps-too-much",
+       "The water loses its own color.": "loses-atoms"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A red-brown crust grows on nickel in copper sulfate solution.",
+      "a": "copper metal",
+      "no": {
+       "rust of the nickel": "loses-atoms",
+       "nickel sulfate": "swaps-too-much"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Each copper ion, Cu²⁺, becomes a copper atom, Cu, on a piece of zinc.",
+      "a": "2 electrons",
+      "no": {
+       "2 protons": "swaps-too-much",
+       "1 electron": "loses-atoms"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A steel bucket has a coat of zinc. The coat gets a scratch.",
+      "a": "Zinc reacts in its place.",
+      "no": {
+       "Zinc is harder than rust.": "swaps-too-much",
+       "Iron pushes the zinc out.": "turns-the-order"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Gold is found as pure metal in rivers, sodium never.",
+      "a": "Gold stands low, sodium high.",
+      "no": {
+       "Gold stands above sodium.": "turns-the-order",
+       "Sodium is rarer than gold.": "loses-atoms"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "HCl + NaOH → NaCl + H₂O",
+      "a": "No, no free element takes part.",
+      "no": {
+       "Yes, Na takes the place of H.": "swaps-too-much",
+       "Yes, for water comes out.": "stops-too-early"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "2 Mg + O₂ → 2 MgO",
+      "a": "No, two become one.",
+      "no": {
+       "Yes, magnesium takes a place.": "swaps-too-much",
+       "Yes, oxygen is pushed out.": "turns-the-order"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Series: magnesium, zinc, iron, copper, silver",
+      "a": "iron",
+      "no": {
+       "zinc": "stops-too-early",
+       "copper": "turns-the-order"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Series: magnesium, zinc, iron, copper, silver",
+      "a": "silver",
+      "no": {
+       "magnesium": "turns-the-order",
+       "copper": "stops-too-early"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A steel can has a thin coat of tin. It is scratched, and the iron rusts fast.",
+      "a": "Tin stands below iron.",
+      "no": {
+       "Tin stands above iron.": "turns-the-order",
+       "Tin has no electrons.": "loses-atoms"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Aluminum stands high up, yet a sheet of it hardly reacts with water.",
+      "a": "its thin oxide skin",
+      "no": {
+       "its low weight": "swaps-too-much",
+       "its place below gold": "turns-the-order"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "2 Na + 2 H₂O → 2 NaOH + ?",
+      "a": "H₂",
+      "no": {
+       "O₂": "swaps-too-much",
+       "2 H": "loses-atoms"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "replace-nothing-other",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "r": "one element replaces another",
+     "n": "no reaction",
+     "o": "another kind of reaction"
+    },
+    "items": [
+     {
+      "t": "Zinc lies in copper nitrate solution.",
+      "g": "r",
+      "e": {
+       "n": "tell-as-n",
+       "o": "tell-as-o"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Copper wire hangs in silver nitrate solution.",
+      "g": "r",
+      "e": {
+       "n": "tell-as-n",
+       "o": "tell-as-o"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Magnesium lies in iron sulfate solution.",
+      "g": "r",
+      "e": {
+       "n": "tell-as-n",
+       "o": "tell-as-o"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Tin lies in copper chloride solution.",
+      "g": "r",
+      "e": {
+       "n": "tell-as-n",
+       "o": "tell-as-o"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Zn + Pb(NO₃)₂ → ?",
+      "g": "r",
+      "e": {
+       "n": "tell-as-n",
+       "o": "tell-as-o"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Cl₂ + 2 KI → ?",
+      "g": "r",
+      "e": {
+       "n": "tell-as-n",
+       "o": "tell-as-o"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Lead lies in silver nitrate solution.",
+      "g": "r",
+      "e": {
+       "n": "tell-as-n",
+       "o": "tell-as-o"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Mg + ZnCl₂ → ?",
+      "g": "r",
+      "e": {
+       "n": "tell-as-n",
+       "o": "tell-as-o"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Copper lies in a solution of a gold salt.",
+      "g": "r",
+      "e": {
+       "n": "tell-as-n",
+       "o": "tell-as-o"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Br₂ + 2 NaI → ?",
+      "g": "r",
+      "e": {
+       "n": "tell-as-n",
+       "o": "tell-as-o"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Iron lies in tin chloride solution.",
+      "g": "r",
+      "e": {
+       "n": "tell-as-n",
+       "o": "tell-as-o"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Copper lies in zinc nitrate solution.",
+      "g": "n",
+      "e": {
+       "r": "tell-as-r",
+       "o": "tell-as-o"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Ag + CuSO₄ → ?",
+      "g": "n",
+      "e": {
+       "r": "tell-as-r",
+       "o": "tell-as-o"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Gold lies in lead nitrate solution.",
+      "g": "n",
+      "e": {
+       "r": "tell-as-r",
+       "o": "tell-as-o"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Iron lies in magnesium chloride solution.",
+      "g": "n",
+      "e": {
+       "r": "tell-as-r",
+       "o": "tell-as-o"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Copper lies in copper sulfate solution.",
+      "g": "n",
+      "e": {
+       "r": "tell-as-r",
+       "o": "tell-as-o"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Tin lies in zinc chloride solution.",
+      "g": "n",
+      "e": {
+       "r": "tell-as-r",
+       "o": "tell-as-o"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "I₂ + NaBr → ?",
+      "g": "n",
+      "e": {
+       "r": "tell-as-r",
+       "o": "tell-as-o"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Pb + FeSO₄ → ?",
+      "g": "n",
+      "e": {
+       "r": "tell-as-r",
+       "o": "tell-as-o"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Silver lies in tin chloride solution.",
+      "g": "n",
+      "e": {
+       "r": "tell-as-r",
+       "o": "tell-as-o"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Au + AgNO₃ → ?",
+      "g": "n",
+      "e": {
+       "r": "tell-as-r",
+       "o": "tell-as-o"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Br₂ + NaCl → ?",
+      "g": "n",
+      "e": {
+       "r": "tell-as-r",
+       "o": "tell-as-o"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "AgNO₃ + NaCl → ?",
+      "g": "o",
+      "e": {
+       "r": "tell-as-r",
+       "n": "tell-as-n"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Zinc burns in air to a white powder.",
+      "g": "o",
+      "e": {
+       "r": "tell-as-r",
+       "n": "tell-as-n"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Copper carbonate splits into copper oxide and carbon dioxide.",
+      "g": "o",
+      "e": {
+       "r": "tell-as-r",
+       "n": "tell-as-n"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "HCl + NaOH → ?",
+      "g": "o",
+      "e": {
+       "r": "tell-as-r",
+       "n": "tell-as-n"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Iron and sulfur join to iron sulfide.",
+      "g": "o",
+      "e": {
+       "r": "tell-as-r",
+       "n": "tell-as-n"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "In a lab, current splits water into two gases.",
+      "g": "o",
+      "e": {
+       "r": "tell-as-r",
+       "n": "tell-as-n"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "CaO + CO₂ → ?",
+      "g": "o",
+      "e": {
+       "r": "tell-as-r",
+       "n": "tell-as-n"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "BaCl₂ + Na₂SO₄ → ?",
+      "g": "o",
+      "e": {
+       "r": "tell-as-r",
+       "n": "tell-as-n"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Silver bromide splits in light into silver and bromine.",
+      "g": "o",
+      "e": {
+       "r": "tell-as-r",
+       "n": "tell-as-n"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Lead nitrate solution meets potassium iodide solution: a yellow solid falls out.",
+      "g": "o",
+      "e": {
+       "r": "tell-as-r",
+       "n": "tell-as-n"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "2 Ca + O₂ → ?",
+      "g": "o",
+      "e": {
+       "r": "tell-as-r",
+       "n": "tell-as-n"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "make-a-series",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "A pushes out B; B pushes out C; C pushes out D",
+      "r": "A, B, C, D; you can predict that A pushes out D"
+     },
+     {
+      "t": "A pushes out C; B pushes out C; C pushes out D",
+      "r": "C and D are clear, A and B are not; test A against B"
+     },
+     {
+      "t": "D pushes out A; A does not push out B; B does not push out D",
+      "r": "D, B, A: B is above A and below D"
+     },
+     {
+      "t": "A pushes out B; C pushes out D; B pushes out C",
+      "r": "A, B, C, D"
+     },
+     {
+      "t": "B pushes out A; B pushes out C; B pushes out D",
+      "r": "B is on top, the others are open; test them among each other"
+     },
+     {
+      "t": "A pushes out B; B pushes out C; C pushes out A",
+      "r": "no order fits; at least one result must be wrong: repeat the tests"
+     }
+    ]
+   },
+   "materials": "paper, pencil, slips of paper",
+   "setup": "a lab tested made-up metals: {t}",
+   "ask": "write each metal on a slip | lay the winner of each test above the loser | is there only one order that fits? | compare: {r} | name one more test that would help, or one result that you can now predict",
+   "watch": [
+    {
+     "see": "you read “does not push out” as “equal”",
+     "means": "it means that it stands lower, if they are two different metals",
+     "next": "lay it below"
+    },
+    {
+     "see": "you force one order",
+     "means": "sometimes the tests leave it open",
+     "next": "write what is not known"
+    },
+    {
+     "see": "you find that nothing fits",
+     "means": "that is a result, too",
+     "next": "say which test you would repeat"
+    }
+   ],
+   "safety": "paper only; metals and salt solutions like these are for a teacher in a science room"
+  },
+  {
+   "id": "mend-the-prediction",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Silver in copper sulfate solution: a copper crust will grow.",
+      "e": "silver stands lower: nothing happens"
+     },
+     {
+      "x": "Zinc in copper sulfate solution: sulfur comes out.",
+      "e": "a metal takes the place of the metal: copper comes out"
+     },
+     {
+      "x": "Magnesium in zinc sulfate solution: the magnesium gets less, so atoms vanish.",
+      "e": "magnesium goes into the solution as ions, and zinc comes out of it"
+     },
+     {
+      "x": "Copper in silver nitrate solution: Cu + AgNO₃ → CuNO₃ + Ag, and that is all.",
+      "e": "each copper atom gives 2 electrons here: Cu + 2 AgNO₃ → Cu(NO₃)₂ + 2 Ag"
+     },
+     {
+      "x": "Aluminum foil is high in the series, so it must fizz in water.",
+      "e": "its oxide skin shields it"
+     },
+     {
+      "x": "Tin protects scratched steel as well as zinc does.",
+      "e": "tin stands below iron, so the iron reacts first"
+     }
+    ]
+   },
+   "materials": "paper and pencil; the series: magnesium, aluminum, zinc, iron, tin, lead, copper, silver, gold",
+   "setup": "a prediction: “{x}”",
+   "ask": "find both elements in the series | does the free one stand higher? | compare: {e} | write the right prediction, with the reason",
+   "watch": [
+    {
+     "see": "you say “more reactive” without the series",
+     "means": "then it is a guess",
+     "next": "point to both places"
+    },
+    {
+     "see": "you want to see it for real",
+     "means": "these salts are not for home",
+     "next": "watch a film of a teacher"
+    }
+   ],
+   "safety": "paper only | Copper sulfate badly irritates eyes and is poisonous when swallowed: it is for a teacher in a science room | A chemical on the skin or in the eyes: Shout for a grown-up and rinse at once under running water, lukewarm for the eyes, for at least 20 minutes. Clothes with the chemical on them come off meanwhile. Then call Poison Help, 1-800-222-1222. If it was swallowed, call Poison Help at once and never make the person throw up. If somebody collapses, has a seizure, has trouble breathing or cannot be woken, call 911"
+  }
+ ],
+ "lines": {
+  "num.i1": "what do you expect? | Tap one. Then tap the check mark.",
+  "num.i1.why": "tin stands above silver in the series",
+  "num.i2": "what do you expect? | Tap one. Then tap the check mark.",
+  "num.i2.why": "nickel stands above lead in the series",
+  "num.i3": "what do you expect? | Tap one. Then tap the check mark.",
+  "num.i3.why": "magnesium stands above zinc in the series",
+  "num.i4": "what do you expect? | Tap one. Then tap the check mark.",
+  "num.i4.why": "zinc stands above nickel in the series",
+  "num.i5": "what do you expect? | Tap one. Then tap the check mark.",
+  "num.i5.why": "tin stands below zinc in the series",
+  "num.i6": "what do you expect? | Tap one. Then tap the check mark.",
+  "num.i6.why": "silver stands below copper in the series",
+  "num.i7": "what do you expect? | Tap one. Then tap the check mark.",
+  "num.i7.why": "gold stands below iron in the series",
+  "num.i8": "what do you expect? | Tap one. Then tap the check mark.",
+  "num.i8.why": "lead stands below magnesium in the series",
+  "num.i9": "what is missing? | Tap one. Then tap the check mark.",
+  "num.i9.why": "lead is set free",
+  "num.i10": "what is missing? | Tap one. Then tap the check mark.",
+  "num.i10.why": "2 silver on the left",
+  "num.i11": "what is missing? | Tap one. Then tap the check mark.",
+  "num.i11.why": "a nonmetal takes the place of a nonmetal",
+  "num.i12": "what is missing? | Tap one. Then tap the check mark.",
+  "num.i12.why": "2 gold on the left",
+  "num.i13": "what is missing? | Tap one. Then tap the check mark.",
+  "num.i13.why": "3 copper on the left",
+  "num.i14": "which one of the others can push chlorine out of its salts? | Tap one. Then tap the check mark.",
+  "num.i14.why": "it must stand above chlorine",
+  "num.i15": "what do you expect? | Tap one. Then tap the check mark.",
+  "num.i15.why": "iodine stands below chlorine",
+  "num.i16": "which is the order, most reactive first? | Tap one. Then tap the check mark.",
+  "num.i16.why": "the free metal wins each time",
+  "num.i17": "which one is surely the most reactive? | Tap one. Then tap the check mark.",
+  "num.i17.why": "X stands above Y, and Z stands below Y",
+  "num.i18": "what is known about P and Q? | Tap one. Then tap the check mark.",
+  "num.i18.why": "they were not tested against each other",
+  "num.i19": "why? | Tap one. Then tap the check mark.",
+  "num.i19.why": "the blue belongs to the copper ions in water",
+  "num.i20": "what is it? | Tap one. Then tap the check mark.",
+  "num.i20.why": "ions became atoms",
+  "num.i21": "what does it take from the zinc? | Tap one. Then tap the check mark.",
+  "num.i21.why": "and a zinc atom goes off as Zn²⁺",
+  "num.i22": "why does the iron still not rust for a long time? | Tap one. Then tap the check mark.",
+  "num.i22.why": "zinc stands above iron",
+  "num.i23": "what does that show? | Tap one. Then tap the check mark.",
+  "num.i23.why": "sodium reacts with water and air",
+  "num.i24": "is that a single replacement? | Tap one. Then tap the check mark.",
+  "num.i24.why": "two compounds swap partners",
+  "num.i25": "is that a single replacement? | Tap one. Then tap the check mark.",
+  "num.i25.why": "a synthesis",
+  "num.i26": "which metal can push out exactly two of the others? | Tap one. Then tap the check mark.",
+  "num.i26.why": "copper and silver stand below it",
+  "num.i27": "which of them pushes out none of the others? | Tap one. Then tap the check mark.",
+  "num.i27.why": "nothing stands below it here",
+  "num.i28": "why does tin not help as zinc does? | Tap one. Then tap the check mark.",
+  "num.i28.why": "here the iron reacts first",
+  "num.i29": "what holds it back? | Tap one. Then tap the check mark.",
+  "num.i29.why": "an exception that has a reason",
+  "num.i30": "which gas forms? | Tap one. Then tap the check mark.",
+  "num.i30.why": "sodium pushes hydrogen out of water; it can catch fire, so it is for a film only",
+  "tell.r1": "zinc above copper",
+  "tell.r2": "copper above silver: silver needles grow",
+  "tell.r3": "magnesium above iron",
+  "tell.r4": "tin above copper",
+  "tell.r5": "zinc above lead",
+  "tell.r6": "chlorine is the stronger halogen",
+  "tell.r7": "lead above silver",
+  "tell.r8": "magnesium above zinc",
+  "tell.r9": "copper above gold",
+  "tell.r10": "bromine stands above iodine",
+  "tell.r11": "iron above tin",
+  "tell.r12": "copper below zinc",
+  "tell.r13": "silver below copper",
+  "tell.r14": "gold below lead",
+  "tell.r15": "iron below magnesium",
+  "tell.r16": "the same metal: nothing new forms",
+  "tell.r17": "tin below zinc",
+  "tell.r18": "iodine is the weaker halogen",
+  "tell.r19": "lead below iron",
+  "tell.r20": "silver below tin",
+  "tell.r21": "gold below silver",
+  "tell.r22": "bromine is weaker than chlorine",
+  "tell.r23": "two compounds swap partners",
+  "tell.r24": "two become one: synthesis",
+  "tell.r25": "one becomes two: decomposition",
+  "tell.r26": "an acid and a base",
+  "tell.r27": "two become one",
+  "tell.r28": "one becomes two",
+  "tell.r29": "two compounds become one",
+  "tell.r30": "the partners swap; no free element",
+  "tell.r31": "one becomes two",
+  "tell.r32": "two compounds swap partners",
+  "tell.r33": "a metal and a gas join",
+  "tell": "what happens here? the series: magnesium, zinc, iron, tin, lead, copper, silver, gold; and chlorine, bromine, iodine. | Tap one. Then tap the check mark.",
+  "tell.r": "the free element stands higher than the one in the compound",
+  "tell.n": "the free element stands lower, or it is the same one",
+  "tell.o": "no free element takes a place in a compound"
+ },
+ "jobs": {
+  "number or prediction": "will-it-happen",
+  "sorting with counterexamples": "replace-nothing-other",
+  "make": "make-a-series",
+  "find the error": "mend-the-prediction"
+ },
+ "left_out": {
+  "why the order is so": "later course",
+  "double replacement": "named as another kind"
+ },
+ "sources": [
+  "https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions",
+  "https://openstax.org/books/chemistry-2e/pages/l-standard-electrode-half-cell-potentials",
+  "https://en.wikipedia.org/wiki/Reactivity_series"
+ ]
+}

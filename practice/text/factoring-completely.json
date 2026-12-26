@@ -1,0 +1,190 @@
+{
+ "title": "Factoring completely",
+ "intro": "You are learning to factor until no piece can be split, and to check that nothing got lost on the way.",
+ "errors": {
+  "stops-too-early-with-factors": {
+   "means": "One factor can still be split, so you are not finished.",
+   "next": "Look at each factor once more."
+  },
+  "loses-a-factor-on-the-way": {
+   "means": "The factor taken out first belongs to the product to the end.",
+   "next": "Multiply the whole answer out."
+  },
+  "chooses-a-pattern-that-does-not-fit": {
+   "means": "The pattern does not fit this number of terms or these signs.",
+   "next": "Multiply your answer out and compare."
+  },
+  "splits-what-cannot-be-split": {
+   "means": "This expression has no such factors, and a sum of two squares stays.",
+   "next": "Multiply your answer out and compare."
+  },
+  "thinks-more-factors-are-better": {
+   "means": "A factor such as x + 2 has nothing smaller to split into.",
+   "next": "Ask of each factor whether a pattern fits."
+  },
+  "takes-out-a-factor-that-is-not-shared": {
+   "means": "A common factor has to divide each term.",
+   "next": "Divide each term by it."
+  },
+  "sees-parentheses-and-is-content": {
+   "means": "Parentheses do not make a product when the last step is a plus.",
+   "next": "Put x = 2 in and see which step comes last."
+  },
+  "forgets-to-take-the-root": {
+   "means": "You kept the square where its root belongs.",
+   "next": "Ask which number times itself gives it."
+  },
+  "puts-the-factor-into-the-square": {
+   "means": "A factor put inside the square gets squared too.",
+   "next": "Multiply out and look at the front term."
+  },
+  "thinks-a-test-shows-nothing": {
+   "means": "A wrong sign changes the value at 10, so the test does catch it.",
+   "next": "Test your answer with a wrong sign."
+  },
+  "thinks-only-one-way-is-right": {
+   "means": "Both orders give equal products, and one is just not finished.",
+   "next": "Multiply both out."
+  },
+  "counts-the-shared-factor-twice": {
+   "means": "The shared factor is taken out once, so it stands once.",
+   "next": "Try it with numbers: 5 · 7 − 3 · 7."
+  },
+  "reads-the-number-in-front-as-a-zero": {
+   "means": "The number in front is a factor that is never 0.",
+   "next": "Put x = 10 in and see."
+  },
+  "halves-instead-of-the-root": {
+   "means": "You took half, but you need the number that squares to it.",
+   "next": "Work out 3.5 · 3.5 and compare with 7."
+  },
+  "gives-both-the-same-sign": {
+   "means": "With the same sign in both parentheses, a middle term is left.",
+   "next": "Multiply the parentheses out."
+  },
+  "takes-a-pair-with-the-wrong-sum": {
+   "means": "The pair must fit the product and the sum at once.",
+   "next": "Add the two numbers and compare."
+  },
+  "doubts-nothing": {
+   "means": "A line holds a mistake, though the work looks tidy.",
+   "next": "Check each line against the line above it."
+  },
+  "finds-the-slip-too-late": {
+   "means": "The mistake is made higher up, and your line only carries it on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows correctly from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to that answer, so it may be a guess.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "all-the-way-down": {
+   "title": "All the way down",
+   "about": "This checks that you factor to the end. Type all factors side by side, such as 3(x + 2)(x − 2), with the parentheses in any order."
+  },
+  "which-pattern-is-it": {
+   "title": "Which pattern is it?",
+   "about": "This checks that you can tell the patterns apart. Type the factors side by side, such as (x + 3)(x − 5)."
+  },
+  "is-it-finished": {
+   "title": "Is it finished?",
+   "about": "This checks first steps, unfinished factors, lost factors and slips."
+  },
+  "a-tree-down-to-the-end": {
+   "title": "A factor tree",
+   "materials": "paper, a pencil",
+   "setup": "Today: {p}.",
+   "say": "1. Draw a tree for 24, down to 2, 2, 2, 3. Then start one for {p}.\n2. First branch: what do all terms share? Check: {c}.\n3. Next: how many terms are left, and which pattern fits? Check: {n}.\n4. If a leaf cannot be split, write “end” under it.\n5. Write the product of all leaves. Check: {r}.\n6. Test x = 10: {p} is {v}, and your leaves give {w}.\n7. Test one row higher. What does the same number show, and what not?\n8. Choose three leaves yourself and build a tree backwards.",
+   "watch": [
+    {
+     "see": "If the first leaf is missing from your product:",
+     "means": "Each leaf belongs to it.",
+     "next": "Mark all the leaves before you write."
+    },
+    {
+     "see": "If you split a leaf such as x² + 4:",
+     "means": "Its parts give a middle term or a minus when multiplied.",
+     "next": "Write “end” under it."
+    },
+    {
+     "see": "If the test gives another number:",
+     "means": "A sign or a pair is wrong.",
+     "next": "Test row by row from the top."
+    },
+    {
+     "see": "If your tree differs from another person’s:",
+     "means": "The order may differ, but the lowest row may not.",
+     "next": "Compare only the leaves."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "fully.i1": "What is the first step? Tap one. Then tap the check mark.",
+  "fully.i1.why": "Taking 3x out gives 3x(x² − 4), and then the pattern shows.",
+  "fully.i2": "Is it finished? Tap one. Then tap the check mark.",
+  "fully.i2.why": "The factor x² − 4 splits, so it is 3x(x + 2)(x − 2).",
+  "fully.i3": "What is it, fully factored? Tap one. Then tap the check mark.",
+  "fully.i3.why": "2(x² + 5x + 6). The 2 stays in front.",
+  "fully.i4": "Is it finished? Tap one. Then tap the check mark.",
+  "fully.i4.why": "Neither product gives x² + 9.",
+  "fully.i5": "Four terms and nothing in common. What do you try? Tap one. Then tap the check mark.",
+  "fully.i5.why": "Pairs give x²(x + 3) + 2(x + 3) = (x² + 2)(x + 3).",
+  "fully.i6": "How many factors does it have in the end? Tap one. Then tap the check mark.",
+  "fully.i6.why": "(x² + 1)(x + 1)(x − 1).",
+  "fully.i7": "Which pattern fits? Tap one. Then tap the check mark.",
+  "fully.i7.why": "Multiplied out, (a + b)² and (a − b)² have three terms.",
+  "fully.i8": "Which three factors are left at the end? Tap one. Then tap the check mark.",
+  "fully.i8.why": "First x, then product 6 and sum −5.",
+  "fully.i9": "Tom writes (2x + 6)(2x − 6). What is still to do? Tap one. Then tap the check mark.",
+  "fully.i9.why": "2(x + 3) · 2(x − 3) = 4(x + 3)(x − 3). The product is right already.",
+  "fully.i10": "What does “fully factored” mean here? Tap one. Then tap the check mark.",
+  "fully.i10.why": "1 and 5 is the only pair for 5, and its sum is 6. x(x + 3) + 5 is a sum, not a product.",
+  "fully.i11": "Is it factored? Tap one. Then tap the check mark.",
+  "fully.i11.why": "A factored form is a product as a whole.",
+  "fully.i12": "What is it, fully factored? Tap one. Then tap the check mark.",
+  "fully.i12.why": "−2(x² − 4). Test x = 0: −2 · 2 · (−2) = 8.",
+  "fully.i13": "What is it, fully factored? Tap one. Then tap the check mark.",
+  "fully.i13.why": "Taking 2 out gives 2(x² + 6x + 9). The 2 does not belong inside the square.",
+  "fully.i14": "Which answer passes the test? Tap one. Then tap the check mark.",
+  "fully.i14.why": "3(x + 3)(x − 3) at 10: 3 · 13 · 7 = 273.",
+  "fully.i15": "What is still wrong with Kai's answer? Tap one. Then tap the check mark.",
+  "fully.i15.why": "The test shows the value, not the end. The part x² − 9 splits: 3(x + 3)(x − 3).",
+  "fully.i16": "What is the first step? Tap one. Then tap the check mark.",
+  "fully.i16.why": "3(2x² + 5x − 3) = 3(2x − 1)(x + 3).",
+  "fully.i17": "In pairs: x²(x − 4) − 9(x − 4). How does it end? Tap one. Then tap the check mark.",
+  "fully.i17.why": "The part x² − 9 is a difference of squares.",
+  "fully.i18": "Which sides are possible? Tap one. Then tap the check mark.",
+  "fully.i18.why": "Factoring gives x(x² + 7x + 10), and 2 and 5 fit.",
+  "fully.i19": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "fully.i19.why": "The factor x² − 4 is (x + 2)(x − 2).",
+  "fully.i20": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "fully.i20.why": "The 3 has been lost: 3(x − 3)(x + 2).",
+  "fully.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "fully.i21.why": "Here 4x divided by 4x is 1, so 4x(x² + 2x + 1) = 4x(x + 1)².",
+  "fully.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "fully.i22.why": "The factor x² + 4 stays. Test x = 3: 65 = 13 · 5 · 1.",
+  "fully.i23": "Which one is like “factored completely”? Tap one. Then tap the check mark.",
+  "fully.i23.why": "12 can be split again, 2 and 3 cannot.",
+  "fully.i24": "Can it be split with whole numbers? Tap one. Then tap the check mark.",
+  "fully.i24.why": "With the root of 7 it works, but that is not a whole number.",
+  "fully.i25": "Both had 2x² + 12x + 10. How do they meet? Tap one. Then tap the check mark.",
+  "fully.i25.why": "2(x + 1)(x + 5) in the end, both times.",
+  "fully.i26": "Split it to the end. Tap one. Then tap the check mark.",
+  "fully.i26.why": "The factor y is common, and then comes the difference of squares.",
+  "fully.i27": "Can this factor be split further? Tap one. Then tap the check mark.",
+  "fully.i27.why": "Here x and 2 are added, not multiplied.",
+  "fully.i28": "What is it as a product? Tap one. Then tap the check mark.",
+  "fully.i28.why": "Two steps: 7 and x. After that nothing splits.",
+  "fully.i29": "What is it as a product? Tap one. Then tap the check mark.",
+  "fully.i29.why": "Both parts share x + 4.",
+  "fully.i30": "For which x is it 0? Tap one. Then tap the check mark.",
+  "fully.i30.why": "The factor 10 is never 0. That is one use of factoring."
+ }
+}

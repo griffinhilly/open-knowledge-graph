@@ -1,0 +1,827 @@
+{
+ "topic": "histograms-and-frequency-distributions",
+ "learner": "self",
+ "understand": {
+  "bins": "the number line is cut into bins that touch; a rule says where a value on the border goes (here: into the bin that begins there)",
+  "lost": "a histogram keeps how many values lie in a bin, not the values themselves",
+  "density": "with bins of different width the area shows the share: height = share / width; the areas add up to 1",
+  "shape": "symmetric, skewed to the right (long tail to the right) or to the left, one or more peaks; a long right tail usually, not always, pulls the mean above the median",
+  "limit": "width and start of the bins change the picture; small sets show chance bumps"
+ },
+ "can": {
+  "certain": {
+   "claim": "recognize",
+   "does": "tells what follows from a histogram for sure"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "reads counts, shares and densities, judges shapes and finds slips"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "draws two histograms of one data set that look different"
+  },
+  "density": {
+   "claim": "explain",
+   "does": "repairs a histogram with unequal bins"
+  }
+ },
+ "errors": {
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "calls-it-certain": {
+   "looks": "says “must be true” although other data fit the same bars",
+   "suggests": "the values inside a bin are not known",
+   "next": "move all values to the lower end of their bins, then to the upper end"
+  },
+  "rules-out-too-much": {
+   "looks": "says “cannot be true” although some data fit",
+   "suggests": "one fitting data set is enough for “may”",
+   "next": "try to place the values so that it comes true"
+  },
+  "overlooks-a-certainty": {
+   "looks": "says “may be true” although the counts settle it",
+   "suggests": "the counts of the bins are fixed",
+   "next": "add up the counts on each side"
+  },
+  "reads-the-height-in-place-of-the-area": {
+   "looks": "compares bars of different width by their height",
+   "suggests": "a wide bar holds more at the same height",
+   "next": "multiply height by width"
+  },
+  "names-the-skew-after-the-peak": {
+   "looks": "calls a shape with the peak on the left “skewed to the left”",
+   "suggests": "the name goes by the long tail",
+   "next": "where does the tail reach?"
+  },
+  "explains-a-gap-away": {
+   "looks": "takes an empty bin for a drawing matter",
+   "suggests": "in a histogram the axis is a number line, and an empty bin means no values there",
+   "next": "say which values are missing"
+  },
+  "takes-the-picture-for-the-data": {
+   "looks": "trusts a single choice of bins",
+   "suggests": "bumps may come and go with the bins",
+   "next": "draw it again with other bins"
+  },
+  "mixes-up-histogram-and-bar-chart": {
+   "looks": "treats bins like names of things",
+   "suggests": "bins have an order and a width",
+   "next": "ask: could I change the order of the bars?"
+  },
+  "puts-a-border-value-in-both-bins": {
+   "looks": "counts a value on the border twice or in the wrong bin",
+   "suggests": "each value belongs to exactly one bin",
+   "next": "read the rule for the borders"
+  },
+  "mixes-up-count-and-share": {
+   "looks": "takes the count for the share, or the reverse",
+   "suggests": "the share is the count divided by the total",
+   "next": "add up all bars"
+  }
+ },
+ "tasks": [
+  {
+   "id": "must-may-or-cannot",
+   "can": "certain",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "cer",
+    "groups": {
+     "m": "it must be true",
+     "p": "it may be true, the bars do not tell",
+     "c": "it cannot be true"
+    },
+    "items": [
+     {
+      "t": "Bus rides in minutes:\n0 to under 10: 4\n10 to under 20: 7\n20 to under 30: 6\n30 to under 40: 3\n“At least half of the rides took under 20 minutes.”",
+      "g": "m",
+      "w": "w1",
+      "e": {
+       "p": "overlooks-a-certainty",
+       "c": "overlooks-a-certainty"
+      }
+     },
+     {
+      "t": "Bus rides in minutes:\n0 to under 10: 4\n10 to under 20: 7\n20 to under 30: 6\n30 to under 40: 3\n“The longest ride took at least 30 minutes.”",
+      "g": "m",
+      "w": "w2",
+      "e": {
+       "p": "overlooks-a-certainty",
+       "c": "overlooks-a-certainty"
+      }
+     },
+     {
+      "t": "Bus rides in minutes:\n0 to under 10: 4\n10 to under 20: 7\n20 to under 30: 6\n30 to under 40: 3\n“The range is under 40 minutes.”",
+      "g": "m",
+      "w": "w3",
+      "e": {
+       "p": "overlooks-a-certainty",
+       "c": "overlooks-a-certainty"
+      }
+     },
+     {
+      "t": "Bus rides in minutes:\n0 to under 10: 4\n10 to under 20: 7\n20 to under 30: 6\n30 to under 40: 3\n“Exactly 9 rides took 20 minutes or more.”",
+      "g": "m",
+      "w": "w4",
+      "e": {
+       "p": "overlooks-a-certainty",
+       "c": "overlooks-a-certainty"
+      }
+     },
+     {
+      "t": "Bus rides in minutes:\n0 to under 10: 4\n10 to under 20: 7\n20 to under 30: 6\n30 to under 40: 3\n“The median is under 20 minutes.”",
+      "g": "m",
+      "w": "w5",
+      "e": {
+       "p": "overlooks-a-certainty",
+       "c": "overlooks-a-certainty"
+      }
+     },
+     {
+      "t": "Bus rides in minutes:\n0 to under 10: 4\n10 to under 20: 7\n20 to under 30: 6\n30 to under 40: 3\n“One ride took exactly 25 minutes.”",
+      "g": "p",
+      "w": "w6",
+      "e": {
+       "m": "calls-it-certain",
+       "c": "rules-out-too-much"
+      }
+     },
+     {
+      "t": "Bus rides in minutes:\n0 to under 10: 4\n10 to under 20: 7\n20 to under 30: 6\n30 to under 40: 3\n“The mean is over 20 minutes.”",
+      "g": "p",
+      "w": "w7",
+      "e": {
+       "m": "calls-it-certain",
+       "c": "rules-out-too-much"
+      }
+     },
+     {
+      "t": "Bus rides in minutes:\n0 to under 10: 4\n10 to under 20: 7\n20 to under 30: 6\n30 to under 40: 3\n“The most frequent single value is 35 minutes.”",
+      "g": "p",
+      "w": "w8",
+      "e": {
+       "m": "calls-it-certain",
+       "c": "rules-out-too-much"
+      }
+     },
+     {
+      "t": "Bus rides in minutes:\n0 to under 10: 4\n10 to under 20: 7\n20 to under 30: 6\n30 to under 40: 3\n“No ride took under 5 minutes.”",
+      "g": "p",
+      "w": "w9",
+      "e": {
+       "m": "calls-it-certain",
+       "c": "rules-out-too-much"
+      }
+     },
+     {
+      "t": "Bus rides in minutes:\n0 to under 10: 4\n10 to under 20: 7\n20 to under 30: 6\n30 to under 40: 3\n“Exactly 12 rides took under 20 minutes.”",
+      "g": "c",
+      "w": "w10",
+      "e": {
+       "m": "calls-it-certain",
+       "p": "overlooks-a-certainty"
+      }
+     },
+     {
+      "t": "Bus rides in minutes:\n0 to under 10: 4\n10 to under 20: 7\n20 to under 30: 6\n30 to under 40: 3\n“The median is 22 minutes.”",
+      "g": "c",
+      "w": "w11",
+      "e": {
+       "m": "calls-it-certain",
+       "p": "overlooks-a-certainty"
+      }
+     },
+     {
+      "t": "Bus rides in minutes:\n0 to under 10: 4\n10 to under 20: 7\n20 to under 30: 6\n30 to under 40: 3\n“A ride took 40 minutes.”",
+      "g": "c",
+      "w": "w12",
+      "e": {
+       "m": "calls-it-certain",
+       "p": "overlooks-a-certainty"
+      }
+     },
+     {
+      "t": "Ages in a choir, in full years:\n20 to under 30: 5\n30 to under 40: 0\n40 to under 50: 9\n50 to under 60: 1\n“Nobody in the choir is 35.”",
+      "g": "m",
+      "w": "w13",
+      "e": {
+       "p": "overlooks-a-certainty",
+       "c": "overlooks-a-certainty"
+      }
+     },
+     {
+      "t": "Ages in a choir, in full years:\n20 to under 30: 5\n30 to under 40: 0\n40 to under 50: 9\n50 to under 60: 1\n“The median age is between 40 and 49.”",
+      "g": "m",
+      "w": "w14",
+      "e": {
+       "p": "overlooks-a-certainty",
+       "c": "overlooks-a-certainty"
+      }
+     },
+     {
+      "t": "Ages in a choir, in full years:\n20 to under 30: 5\n30 to under 40: 0\n40 to under 50: 9\n50 to under 60: 1\n“Two thirds of the choir are 40 or older.”",
+      "g": "m",
+      "w": "w15",
+      "e": {
+       "p": "overlooks-a-certainty",
+       "c": "overlooks-a-certainty"
+      }
+     },
+     {
+      "t": "Ages in a choir, in full years:\n20 to under 30: 5\n30 to under 40: 0\n40 to under 50: 9\n50 to under 60: 1\n“The range is at least 21 years.”",
+      "g": "m",
+      "w": "w16",
+      "e": {
+       "p": "overlooks-a-certainty",
+       "c": "overlooks-a-certainty"
+      }
+     },
+     {
+      "t": "Ages in a choir, in full years:\n20 to under 30: 5\n30 to under 40: 0\n40 to under 50: 9\n50 to under 60: 1\n“The range is 30 years.”",
+      "g": "p",
+      "w": "w17",
+      "e": {
+       "m": "calls-it-certain",
+       "c": "rules-out-too-much"
+      }
+     },
+     {
+      "t": "Ages in a choir, in full years:\n20 to under 30: 5\n30 to under 40: 0\n40 to under 50: 9\n50 to under 60: 1\n“All five younger ones are the same age.”",
+      "g": "p",
+      "w": "w18",
+      "e": {
+       "m": "calls-it-certain",
+       "c": "rules-out-too-much"
+      }
+     },
+     {
+      "t": "Ages in a choir, in full years:\n20 to under 30: 5\n30 to under 40: 0\n40 to under 50: 9\n50 to under 60: 1\n“The mean age is under 40.”",
+      "g": "p",
+      "w": "w19",
+      "e": {
+       "m": "calls-it-certain",
+       "c": "rules-out-too-much"
+      }
+     },
+     {
+      "t": "Ages in a choir, in full years:\n20 to under 30: 5\n30 to under 40: 0\n40 to under 50: 9\n50 to under 60: 1\n“Somebody is 60 years old.”",
+      "g": "c",
+      "w": "w20",
+      "e": {
+       "m": "calls-it-certain",
+       "p": "overlooks-a-certainty"
+      }
+     },
+     {
+      "t": "Ages in a choir, in full years:\n20 to under 30: 5\n30 to under 40: 0\n40 to under 50: 9\n50 to under 60: 1\n“The mean age is over 45.”",
+      "g": "c",
+      "w": "w21",
+      "e": {
+       "m": "calls-it-certain",
+       "p": "overlooks-a-certainty"
+      }
+     },
+     {
+      "t": "Ages in a choir, in full years:\n20 to under 30: 5\n30 to under 40: 0\n40 to under 50: 9\n50 to under 60: 1\n“Six people are under 40.”",
+      "g": "c",
+      "w": "w22",
+      "e": {
+       "m": "calls-it-certain",
+       "p": "overlooks-a-certainty"
+      }
+     },
+     {
+      "t": "Ages in a choir, in full years:\n20 to under 30: 5\n30 to under 40: 0\n40 to under 50: 9\n50 to under 60: 1\n“The second oldest person is 51.”",
+      "g": "c",
+      "w": "w23",
+      "e": {
+       "m": "calls-it-certain",
+       "p": "overlooks-a-certainty"
+      }
+     },
+     {
+      "t": "Points in a test, whole numbers:\n50 to under 60: 2\n60 to under 70: 8\n70 to under 80: 8\n80 to under 90: 2\n“The mean equals the median.”",
+      "g": "p",
+      "w": "w24",
+      "e": {
+       "m": "calls-it-certain",
+       "c": "rules-out-too-much"
+      }
+     },
+     {
+      "t": "Points in a test, whole numbers:\n50 to under 60: 2\n60 to under 70: 8\n70 to under 80: 8\n80 to under 90: 2\n“Sixteen people have from 60 to 79 points.”",
+      "g": "m",
+      "w": "w25",
+      "e": {
+       "p": "overlooks-a-certainty",
+       "c": "overlooks-a-certainty"
+      }
+     },
+     {
+      "t": "Points in a test, whole numbers:\n50 to under 60: 2\n60 to under 70: 8\n70 to under 80: 8\n80 to under 90: 2\n“The median is exactly 70.”",
+      "g": "p",
+      "w": "w26",
+      "e": {
+       "m": "calls-it-certain",
+       "c": "rules-out-too-much"
+      }
+     },
+     {
+      "t": "Points in a test, whole numbers:\n50 to under 60: 2\n60 to under 70: 8\n70 to under 80: 8\n80 to under 90: 2\n“The median is 80.”",
+      "g": "c",
+      "w": "w27",
+      "e": {
+       "m": "calls-it-certain",
+       "p": "overlooks-a-certainty"
+      }
+     },
+     {
+      "t": "Points in a test, whole numbers:\n50 to under 60: 2\n60 to under 70: 8\n70 to under 80: 8\n80 to under 90: 2\n“All twenty results are different.”",
+      "g": "p",
+      "w": "w28",
+      "e": {
+       "m": "calls-it-certain",
+       "c": "rules-out-too-much"
+      }
+     },
+     {
+      "t": "Points in a test, whole numbers:\n50 to under 60: 2\n60 to under 70: 8\n70 to under 80: 8\n80 to under 90: 2\n“A quarter of the results are 80 or more.”",
+      "g": "c",
+      "w": "w29",
+      "e": {
+       "m": "calls-it-certain",
+       "p": "overlooks-a-certainty"
+      }
+     },
+     {
+      "t": "Points in a test, whole numbers:\n50 to under 60: 2\n60 to under 70: 8\n70 to under 80: 8\n80 to under 90: 2\n“The mean is over 80.”",
+      "g": "c",
+      "w": "w30",
+      "e": {
+       "m": "calls-it-certain",
+       "p": "overlooks-a-certainty"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "bars-areas-and-shapes",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "his",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Bins from 0 to under 10 and from 10 to under 20. The value is 10.",
+      "a": "into the second bin",
+      "no": {
+       "into the first bin": "puts-a-border-value-in-both-bins",
+       "into both bins": "puts-a-border-value-in-both-bins"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Bins with these counts: 3, 9, 6, 2",
+      "a": "45 %",
+      "no": {
+       "9 %": "mixes-up-count-and-share",
+       "25 %": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Relative frequencies: 0.15, 0.40, 0.30, ?",
+      "a": "0.15",
+      "no": {
+       "0.85": "mixes-up-count-and-share",
+       "0.10": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A bin from 20 to 30 holds 12 of 60 values.",
+      "a": "0.02",
+      "no": {
+       "0.2": "mixes-up-count-and-share",
+       "12": "mixes-up-count-and-share"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Density histogram. Bar A: width 5, height 0.06. Bar B: width 20, height 0.02.",
+      "a": "B, 0.40 against 0.30",
+      "no": {
+       "A, it is three times as high": "reads-the-height-in-place-of-the-area",
+       "both hold the same": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Density histogram. Bar A: width 5, height 0.06. Bar B: width 20, height 0.02.",
+      "a": "in A",
+      "no": {
+       "in B": "reads-the-height-in-place-of-the-area",
+       "the same in both": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The three bars of a density histogram have widths 2, 3 and 5. The first two heights are 0.2 and 0.1.",
+      "a": "0.06",
+      "no": {
+       "0.3": "reads-the-height-in-place-of-the-area",
+       "0.7": "reads-the-height-in-place-of-the-area"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "All bins have the width 1, and it is a density histogram.",
+      "a": "the share in the bin",
+      "no": {
+       "the count in the bin": "mixes-up-count-and-share",
+       "nothing, only area counts": "reads-the-height-in-place-of-the-area"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A peak on the left, a long tail to the right",
+      "a": "skewed to the right",
+      "no": {
+       "skewed to the left": "names-the-skew-after-the-peak",
+       "symmetric": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Waiting times: most are under 5 minutes, a few over an hour.",
+      "a": "the mean",
+      "no": {
+       "the median": "names-the-skew-after-the-peak",
+       "They must be equal.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“A long right tail always means that the mean is above the median.”",
+      "a": "Mostly true, but there are exceptions.",
+      "no": {
+       "It is true in every case.": "takes-the-picture-for-the-data",
+       "It is the other way round.": "names-the-skew-after-the-peak"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A histogram of body heights of adults shows two peaks.",
+      "a": "two groups in the data",
+      "no": {
+       "a mistake in counting": "takes-the-picture-for-the-data",
+       "a skew to the right": "names-the-skew-after-the-peak"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "100 values, bin width 1: a jagged picture. Bin width 10: one smooth hill.",
+      "a": "try widths between them",
+      "no": {
+       "trust the finer one, it shows more": "takes-the-picture-for-the-data",
+       "trust the smoother one": "takes-the-picture-for-the-data"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "400 values",
+      "a": "about 20",
+      "no": {
+       "about 200": "may-be-guessing",
+       "about 40": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "One data set, bins of width 10, once starting at 0 and once at 5",
+      "a": "Yes, values change bins.",
+      "no": {
+       "No, the width is the same.": "takes-the-picture-for-the-data",
+       "No, the data are the same.": "takes-the-picture-for-the-data"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Favorite color: red 12, blue 17, green 6",
+      "a": "a bar chart with gaps",
+      "no": {
+       "a histogram, bars touching": "mixes-up-histogram-and-bar-chart",
+       "a density histogram": "mixes-up-histogram-and-bar-chart"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "In a histogram the bin from 30 to under 40 is empty.",
+      "a": "No value lies there.",
+      "no": {
+       "The values there are unknown.": "explains-a-gap-away",
+       "The two bars should be moved together.": "explains-a-gap-away"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Someone swaps two bars of a histogram “to make it look nicer”.",
+      "a": "The picture is false.",
+      "no": {
+       "Nothing, the counts are the same.": "mixes-up-histogram-and-bar-chart",
+       "Only the title must change.": "mixes-up-histogram-and-bar-chart"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Counts: 0 to under 10: 4, 10 to under 20: 10, 20 to under 30: 6",
+      "a": "16",
+      "no": {
+       "15": "may-be-guessing",
+       "11": "mixes-up-count-and-share"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Counts: 0 to under 10: 4, 10 to under 20: 10, 20 to under 30: 6",
+      "a": "10 to under 20",
+      "no": {
+       "20 to under 30": "may-be-guessing",
+       "You cannot tell.": "rules-out-too-much"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two schools, 50 and 500 students. You compare the shapes of their test results.",
+      "a": "relative frequency",
+      "no": {
+       "frequency (counts)": "mixes-up-count-and-share",
+       "no axis at all": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Income table: 0 to 20, 20 to 40, 40 to 200 (thousand dollars), each with a third of the people",
+      "a": "It makes the last group look huge.",
+      "no": {
+       "Nothing, all shares are equal.": "reads-the-height-in-place-of-the-area",
+       "It makes the first group look huge.": "reads-the-height-in-place-of-the-area"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: Bin 0 to 5 has the share 0.2, bin 5 to 20 the share 0.6.\nLine 2: Heights: 0.2 and 0.6.\nLine 3: So the values are packed three times as densely in the second bin.",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "reads-the-height-in-place-of-the-area"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: 8 values lie in “60 to under 70”.\nLine 2: The middle of the bin is 65.\nLine 3: So the mean of these 8 values is 65.",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "calls-it-certain"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: The counts are 2, 5, 11, 2.\nLine 2: The total is 20.\nLine 3: So 55 % of the values lie in the third bin.",
+      "a": "Nothing is wrong.",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "mixes-up-count-and-share"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-data-two-pictures",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "11, 12, 13, 18, 19, 21, 22, 28, 29, 31, 32, 38, 39, 41, 42, 48",
+      "a": "10",
+      "b": "5",
+      "c": "5, 4, 4, 3",
+      "e": "3, 4, 4, 4, 1"
+     },
+     {
+      "d": "6, 8, 9, 11, 12, 14, 26, 27, 28, 29, 31, 32, 33, 34, 47, 52",
+      "a": "0",
+      "b": "5",
+      "c": "3, 3, 4, 4, 1, 1",
+      "e": "6, 0, 8, 0, 2"
+     },
+     {
+      "d": "14, 15, 16, 16, 23, 24, 25, 26, 26, 27, 33, 34, 35, 36, 44, 45",
+      "a": "10",
+      "b": "5",
+      "c": "4, 6, 4, 2",
+      "e": "1, 5, 6, 3, 1"
+     }
+    ]
+   },
+   "materials": "paper with squares; a ruler; a pencil",
+   "setup": "16 values: {d}\nrule: a value on a border goes into the bin that begins there",
+   "ask": "draw a histogram with bins of width 10 that begin at {a}; note the counts ({c}) | draw a second one with bins of width 10 that begin at {b} ({e}) | write one sentence on the shape of each, as if you had never seen the other | which statements hold for both? | choose a third width yourself and test your statements again | write a caption that is honest about the choice of bins",
+   "watch": [
+    {
+     "see": "your counts do not add up to 16",
+     "means": "a value was left out or put in twice",
+     "next": "cross out each value as you count it"
+    },
+    {
+     "see": "a border value stands in the wrong bin",
+     "means": "the bin that begins there takes it",
+     "next": "read the rule again"
+    },
+    {
+     "see": "your caption names only the shape",
+     "means": "a reader cannot see how much depends on the bins",
+     "next": "add width and start of the bins, and what stays the same under other choices"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "repair-the-wide-bar",
+   "can": "density",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "minutes to school: 0 to 10: 0.3; 10 to 20: 0.4; 20 to 50: 0.3",
+      "h": "0.03, 0.04, 0.01"
+     },
+     {
+      "q": "ages at a concert: 10 to 20: 0.2; 20 to 30: 0.5; 30 to 60: 0.3",
+      "h": "0.02, 0.05, 0.01"
+     },
+     {
+      "q": "pages of books: 0 to 200: 0.4; 200 to 300: 0.4; 300 to 800: 0.2",
+      "h": "0.002, 0.004, 0.0004"
+     },
+     {
+      "q": "kilometers per trip: 0 to 5: 0.5; 5 to 10: 0.2; 10 to 40: 0.3",
+      "h": "0.1, 0.04, 0.01"
+     }
+    ]
+   },
+   "materials": "paper with squares; a ruler; a pencil; a calculator if you like",
+   "setup": "a made-up table, {q}\nsomebody has drawn bars whose height is the share",
+   "ask": "draw the wrong picture as described | what does it make a reader believe about the last group? | work out height = share/width for each bin: {h} | draw the right picture; check that the areas add up to 1 | say in two sentences why area, and not height, has to show the share | when is the simple way, height = count, good enough?",
+   "watch": [
+    {
+     "see": "your areas do not add up to 1",
+     "means": "a width is wrong or a share was not divided",
+     "next": "write a small table: share, width, height, area"
+    },
+    {
+     "see": "the last bar became very low and you doubt it",
+     "means": "right: the same share is spread over a wide piece",
+     "next": "shade one square for each hundredth of the values"
+    },
+    {
+     "see": "your last answer is “never”",
+     "means": "with bins of equal width it is fine",
+     "next": "halve all widths in thought: do the proportions of the heights change?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "bell curve and its numbers": "normal-distribution",
+  "quartiles from raw data": "box-and-whisker-plots",
+  "mean and spread": "measures-of-spread"
+ },
+ "sources": [
+  "https://openstax.org/books/introductory-statistics-2e/pages/2-2-histograms-frequency-polygons-and-time-series-graphs",
+  "https://jse.amstat.org/v13n2/vonhippel.html"
+ ],
+ "lines": {
+  "cer": "You see the bars as counts. Does the claim follow, for whole-number data? Tap one. Then tap the check mark.",
+  "cer.w1": "4 + 7 = 11 of the 20 rides lie below 20.",
+  "cer.w2": "Three rides lie in the last bin, which begins at 30.",
+  "cer.w3": "All values lie from 0 to under 40.",
+  "cer.w4": "6 + 3 = 9, and 20 itself belongs to the bin that begins there.",
+  "cer.w5": "The tenth and eleventh of the 20 values both lie in the bin from 10 to under 20.",
+  "cer.w6": "Six values lie between 20 and 30, but where is not recorded.",
+  "cer.w7": "With all values at the lower ends the mean is 14, at the upper ends 23.",
+  "cer.w8": "Three equal values 35 are possible, with all others different from one another. The tallest bar need not hold the most frequent value.",
+  "cer.w9": "The four shortest may lie between 5 and 10.",
+  "cer.w10": "The first two bins hold 11.",
+  "cer.w11": "The tenth and eleventh values both lie below 20.",
+  "cer.w12": "40 would open a new bin, which is not there.",
+  "cer.w13": "The bin from 30 to under 40 is empty.",
+  "cer.w14": "The eighth of 15 people lies in the bin from 40: five are younger than 30, then come nine.",
+  "cer.w15": "9 + 1 = 10 of 15.",
+  "cer.w16": "The oldest is 50 or more, the youngest is 29 or less.",
+  "cer.w17": "Someone may be 25 and someone 55. It can be anything from 21 to 39.",
+  "cer.w18": "It is possible; the bar only says that all five are from 20 to 29.",
+  "cer.w19": "At the lower ends the mean is 34, at the upper ends 43.",
+  "cer.w20": "All values lie below 60.",
+  "cer.w21": "Even with everybody at the upper end of the bin the mean is only 43.",
+  "cer.w22": "5 + 0 = 5.",
+  "cer.w23": "Only one person is 50 or older.",
+  "cer.w24": "The bars are a mirror image, but the values inside the bins need not be.",
+  "cer.w25": "8 + 8 = 16.",
+  "cer.w26": "The tenth value lies in the sixties, the eleventh in the seventies. 69 and 71 give 70.",
+  "cer.w27": "It lies halfway between a value in the sixties and one in the seventies.",
+  "cer.w28": "Each bin has ten whole numbers and at most eight values.",
+  "cer.w29": "It is 2 of 20, a tenth.",
+  "cer.w30": "Even with all values at the upper ends the mean is only 74.",
+  "his.i1": "Where does it go? Tap one. Then tap the check mark.",
+  "his.i1.why": "“Under 10” leaves 10 out. Other texts put it into the first bin; one rule, kept throughout.",
+  "his.i2": "What share of the values lies in the second bin? Tap one. Then tap the check mark.",
+  "his.i2.why": "9 of 20.",
+  "his.i3": "What is the last one? Tap one. Then tap the check mark.",
+  "his.i3.why": "All shares add up to 1.",
+  "his.i4": "What height does it have in a density histogram? Tap one. Then tap the check mark.",
+  "his.i4.why": "Share 12/60 = 0.2, divided by the width 10.",
+  "his.i5": "Which bar holds more values? Tap one. Then tap the check mark.",
+  "his.i5.why": "Area: 5 · 0.06 = 0.30 and 20 · 0.02 = 0.40.",
+  "his.i6": "Where are the values packed more closely? Tap one. Then tap the check mark.",
+  "his.i6.why": "Height is share per unit. This is just what the height of a density histogram shows.",
+  "his.i7": "What is the third height? Tap one. Then tap the check mark.",
+  "his.i7.why": "Areas 0.4 and 0.3 leave 0.3, and 0.3/5 = 0.06.",
+  "his.i8": "What does the height of a bar tell you? Tap one. Then tap the check mark.",
+  "his.i8.why": "Area = height · 1. For other equal widths, heights are still in proportion to shares.",
+  "his.i9": "What is this shape called? Tap one. Then tap the check mark.",
+  "his.i9.why": "The name goes by the tail.",
+  "his.i10": "Which is most likely larger? Tap one. Then tap the check mark.",
+  "his.i10.why": "The few long times pull the mean up. The median counts only places.",
+  "his.i11": "What is right? Tap one. Then tap the check mark.",
+  "his.i11.why": "With few whole-number values it can fail, as in counts of children per family. Work out both.",
+  "his.i12": "What may that point to? Tap one. Then tap the check mark.",
+  "his.i12.why": "Two groups with different typical heights may be mixed. It can also come from the choice of bins, so try others.",
+  "his.i13": "What should you do? Tap one. Then tap the check mark.",
+  "his.i13.why": "Very narrow bins show chance, very wide ones hide shape. What stays under several choices is worth a comment.",
+  "his.i14": "How many bins does the square-root rule suggest as a start? Tap one. Then tap the check mark.",
+  "his.i14.why": "√400 = 20. It is a rule of thumb, and other rules give other numbers.",
+  "his.i15": "Can the two pictures look different? Tap one. Then tap the check mark.",
+  "his.i15.why": "A cluster around 10 is split by a border at 10, but not by borders at 5 and 15.",
+  "his.i16": "Which chart fits? Tap one. Then tap the check mark.",
+  "his.i16.why": "Colors have no order and no width. The bars could stand in any order.",
+  "his.i17": "What does that say? Tap one. Then tap the check mark.",
+  "his.i17.why": "The axis is a number line, so the empty place has a meaning.",
+  "his.i18": "What happens? Tap one. Then tap the check mark.",
+  "his.i18.why": "Each bar stands over its own piece of the number line.",
+  "his.i19": "What is the usual estimate of the mean, with the middles of the bins? Tap one. Then tap the check mark.",
+  "his.i19.why": "(4 · 5 + 10 · 15 + 6 · 25)/20 = 320/20. An estimate, because the values are not known.",
+  "his.i20": "In which bin is the median? Tap one. Then tap the check mark.",
+  "his.i20.why": "Values number 10 and 11 of 20: the second bin holds numbers 5 to 14.",
+  "his.i21": "Which vertical axis helps? Tap one. Then tap the check mark.",
+  "his.i21.why": "With counts, the bars of the larger school would be about ten times as high.",
+  "his.i22": "What does a histogram with bar height = share show wrongly? Tap one. Then tap the check mark.",
+  "his.i22.why": "The last bar is 8 times as wide. With height = share/width its area is again a third.",
+  "his.i23": "A density histogram is wanted. Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "his.i23.why": "0.2/5 = 0.04 and 0.6/15 = 0.04: the same density.",
+  "his.i24": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "his.i24.why": "65 is an estimate. All eight could be 61.",
+  "his.i25": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "his.i25.why": "11/20 = 0.55."
+ }
+}

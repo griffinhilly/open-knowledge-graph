@@ -1,0 +1,848 @@
+{
+ "topic": "matrices-definition",
+ "learner": "self",
+ "understand": {
+  "size": "m × n: m rows, n columns; aᵢⱼ stands in row i, column j",
+  "types": "only for square matrices: diagonal (all entries off the main diagonal are 0), upper or lower triangular (all entries below or above it are 0), symmetric (aᵢⱼ = aⱼᵢ), identity",
+  "overlap": "a matrix may belong to several types; a matrix that is both upper and lower triangular is diagonal",
+  "rule": "a matrix can be given by a rule for aᵢⱼ; the transpose Aᵀ has the entry aⱼᵢ in place i, j",
+  "limit": "a matrix is a table with an order; what it means (a system, a map, data) is agreed on beside it"
+ },
+ "can": {
+  "type": {
+   "claim": "recognize",
+   "does": "decides which special types fit"
+  },
+  "read": {
+   "claim": "transfer",
+   "does": "reads sizes, entries, rules and transposes and finds slips"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "builds matrices to order"
+  },
+  "model": {
+   "claim": "explain",
+   "does": "reads and builds a matrix that stands for a network"
+  }
+ },
+ "errors": {
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "overlooks-a-broken-mirror-pair": {
+   "looks": "calls a matrix symmetric although one pair differs",
+   "suggests": "mirror every entry in the main diagonal",
+   "next": "compare a₁₂ with a₂₁, a₁₃ with a₃₁, a₂₃ with a₃₂"
+  },
+  "overlooks-an-entry-in-the-zero-corner": {
+   "looks": "calls a matrix triangular although both corners hold numbers",
+   "suggests": "one corner must be all zeros",
+   "next": "look at the three places below, then at those above"
+  },
+  "misses-the-second-type": {
+   "looks": "sees one type and stops",
+   "suggests": "the types overlap",
+   "next": "test for both"
+  },
+  "misses-a-type": {
+   "looks": "finds no type although one fits",
+   "suggests": "zeros on the diagonal do not matter",
+   "next": "test the corners and the pairs one after the other"
+  },
+  "forgets-the-square-shape": {
+   "looks": "looks for a type in a matrix that is not square",
+   "suggests": "mirror and diagonal types need as many rows as columns",
+   "next": "count rows and columns first"
+  },
+  "swaps-rows-and-columns": {
+   "looks": "reads aᵢⱼ or m × n with the column first",
+   "suggests": "row first, always",
+   "next": "say “row, then column” and point"
+  },
+  "asks-for-numbers-on-the-diagonal": {
+   "looks": "thinks that a diagonal matrix may have no 0 on its diagonal",
+   "suggests": "only the other places are fixed",
+   "next": "read the condition again: which entries must be 0?"
+  },
+  "misapplies-the-rule": {
+   "looks": "puts the wrong numbers into the rule for aᵢⱼ",
+   "suggests": "i is the row number, j the column number",
+   "next": "write i and j beside the grid"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-types-fit",
+   "can": "type",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "typ",
+    "groups": {
+     "d": "symmetric and triangular, so diagonal",
+     "s": "symmetric, not triangular",
+     "t": "triangular, not symmetric",
+     "n": "neither of the two"
+    },
+    "items": [
+     {
+      "t": "[ 4  0  0 ]\n[ 0  7  0 ]\n[ 0  0  1 ]",
+      "g": "d",
+      "w": "w1",
+      "e": {
+       "s": "misses-the-second-type",
+       "t": "misses-the-second-type",
+       "n": "asks-for-numbers-on-the-diagonal"
+      }
+     },
+     {
+      "t": "[ 0  0  0 ]\n[ 0  3  0 ]\n[ 0  0  0 ]",
+      "g": "d",
+      "w": "w2",
+      "e": {
+       "s": "misses-the-second-type",
+       "t": "misses-the-second-type",
+       "n": "asks-for-numbers-on-the-diagonal"
+      }
+     },
+     {
+      "t": "[ 1  0 ]\n[ 0  1 ]",
+      "g": "d",
+      "w": "w3",
+      "e": {
+       "s": "misses-the-second-type",
+       "t": "misses-the-second-type",
+       "n": "asks-for-numbers-on-the-diagonal"
+      }
+     },
+     {
+      "t": "[ −2   0   0 ]\n[  0   0   0 ]\n[  0   0   5 ]",
+      "g": "d",
+      "w": "w4",
+      "e": {
+       "s": "misses-the-second-type",
+       "t": "misses-the-second-type",
+       "n": "asks-for-numbers-on-the-diagonal"
+      }
+     },
+     {
+      "t": "[ 0  0 ]\n[ 0  0 ]",
+      "g": "d",
+      "w": "w5",
+      "e": {
+       "s": "misses-the-second-type",
+       "t": "misses-the-second-type",
+       "n": "asks-for-numbers-on-the-diagonal"
+      }
+     },
+     {
+      "t": "[  6   0 ]\n[  0  −6 ]",
+      "g": "d",
+      "w": "w6",
+      "e": {
+       "s": "misses-the-second-type",
+       "t": "misses-the-second-type",
+       "n": "asks-for-numbers-on-the-diagonal"
+      }
+     },
+     {
+      "t": "[ 1  0  0 ]\n[ 0  1  0 ]\n[ 0  0  1 ]",
+      "g": "d",
+      "w": "w7",
+      "e": {
+       "s": "misses-the-second-type",
+       "t": "misses-the-second-type",
+       "n": "asks-for-numbers-on-the-diagonal"
+      }
+     },
+     {
+      "t": "[ 9  0 ]\n[ 0  0 ]",
+      "g": "d",
+      "w": "w8",
+      "e": {
+       "s": "misses-the-second-type",
+       "t": "misses-the-second-type",
+       "n": "asks-for-numbers-on-the-diagonal"
+      }
+     },
+     {
+      "t": "[ 2  5 ]\n[ 5  1 ]",
+      "g": "s",
+      "w": "w9",
+      "e": {
+       "d": "overlooks-an-entry-in-the-zero-corner",
+       "t": "overlooks-an-entry-in-the-zero-corner",
+       "n": "misses-a-type"
+      }
+     },
+     {
+      "t": "[ 1  2  3 ]\n[ 2  4  5 ]\n[ 3  5  6 ]",
+      "g": "s",
+      "w": "w10",
+      "e": {
+       "d": "overlooks-an-entry-in-the-zero-corner",
+       "t": "overlooks-an-entry-in-the-zero-corner",
+       "n": "misses-a-type"
+      }
+     },
+     {
+      "t": "[ 0  1  0 ]\n[ 1  0  0 ]\n[ 0  0  1 ]",
+      "g": "s",
+      "w": "w11",
+      "e": {
+       "d": "overlooks-an-entry-in-the-zero-corner",
+       "t": "overlooks-an-entry-in-the-zero-corner",
+       "n": "misses-a-type"
+      }
+     },
+     {
+      "t": "[ 0  7 ]\n[ 7  0 ]",
+      "g": "s",
+      "w": "w12",
+      "e": {
+       "d": "overlooks-an-entry-in-the-zero-corner",
+       "t": "overlooks-an-entry-in-the-zero-corner",
+       "n": "misses-a-type"
+      }
+     },
+     {
+      "t": "[  3  −1   0 ]\n[ −1   3  −1 ]\n[  0  −1   3 ]",
+      "g": "s",
+      "w": "w13",
+      "e": {
+       "d": "overlooks-an-entry-in-the-zero-corner",
+       "t": "overlooks-an-entry-in-the-zero-corner",
+       "n": "misses-a-type"
+      }
+     },
+     {
+      "t": "[ 1  1  1 ]\n[ 1  1  1 ]\n[ 1  1  1 ]",
+      "g": "s",
+      "w": "w14",
+      "e": {
+       "d": "overlooks-an-entry-in-the-zero-corner",
+       "t": "overlooks-an-entry-in-the-zero-corner",
+       "n": "misses-a-type"
+      }
+     },
+     {
+      "t": "[ 0  0  4 ]\n[ 0  2  0 ]\n[ 4  0  0 ]",
+      "g": "s",
+      "w": "w15",
+      "e": {
+       "d": "overlooks-an-entry-in-the-zero-corner",
+       "t": "overlooks-an-entry-in-the-zero-corner",
+       "n": "misses-a-type"
+      }
+     },
+     {
+      "t": "[  8  −3 ]\n[ −3   0 ]",
+      "g": "s",
+      "w": "w16",
+      "e": {
+       "d": "overlooks-an-entry-in-the-zero-corner",
+       "t": "overlooks-an-entry-in-the-zero-corner",
+       "n": "misses-a-type"
+      }
+     },
+     {
+      "t": "[ 1  2 ]\n[ 0  3 ]",
+      "g": "t",
+      "w": "w17",
+      "e": {
+       "d": "overlooks-a-broken-mirror-pair",
+       "s": "overlooks-a-broken-mirror-pair",
+       "n": "misses-a-type"
+      }
+     },
+     {
+      "t": "[ 5  0 ]\n[ 4  5 ]",
+      "g": "t",
+      "w": "w18",
+      "e": {
+       "d": "overlooks-a-broken-mirror-pair",
+       "s": "overlooks-a-broken-mirror-pair",
+       "n": "misses-a-type"
+      }
+     },
+     {
+      "t": "[ 1  2  3 ]\n[ 0  4  5 ]\n[ 0  0  6 ]",
+      "g": "t",
+      "w": "w19",
+      "e": {
+       "d": "overlooks-a-broken-mirror-pair",
+       "s": "overlooks-a-broken-mirror-pair",
+       "n": "misses-a-type"
+      }
+     },
+     {
+      "t": "[ 2  0  0 ]\n[ 7  1  0 ]\n[ 0  3  9 ]",
+      "g": "t",
+      "w": "w20",
+      "e": {
+       "d": "overlooks-a-broken-mirror-pair",
+       "s": "overlooks-a-broken-mirror-pair",
+       "n": "misses-a-type"
+      }
+     },
+     {
+      "t": "[ 0  1 ]\n[ 0  0 ]",
+      "g": "t",
+      "w": "w21",
+      "e": {
+       "d": "overlooks-a-broken-mirror-pair",
+       "s": "overlooks-a-broken-mirror-pair",
+       "n": "misses-a-type"
+      }
+     },
+     {
+      "t": "[ 1  0  6 ]\n[ 0  1  0 ]\n[ 0  0  1 ]",
+      "g": "t",
+      "w": "w22",
+      "e": {
+       "d": "overlooks-a-broken-mirror-pair",
+       "s": "overlooks-a-broken-mirror-pair",
+       "n": "misses-a-type"
+      }
+     },
+     {
+      "t": "[ 0  0  0 ]\n[ 2  0  0 ]\n[ 3  4  0 ]",
+      "g": "t",
+      "w": "w23",
+      "e": {
+       "d": "overlooks-a-broken-mirror-pair",
+       "s": "overlooks-a-broken-mirror-pair",
+       "n": "misses-a-type"
+      }
+     },
+     {
+      "t": "[ 7  1  0 ]\n[ 0  7  1 ]\n[ 0  0  7 ]",
+      "g": "t",
+      "w": "w24",
+      "e": {
+       "d": "overlooks-a-broken-mirror-pair",
+       "s": "overlooks-a-broken-mirror-pair",
+       "n": "misses-a-type"
+      }
+     },
+     {
+      "t": "[ 1  2 ]\n[ 3  4 ]",
+      "g": "n",
+      "w": "w25",
+      "e": {
+       "d": "overlooks-a-broken-mirror-pair",
+       "s": "overlooks-a-broken-mirror-pair",
+       "t": "overlooks-an-entry-in-the-zero-corner"
+      }
+     },
+     {
+      "t": "[  0   5 ]\n[ −5   0 ]",
+      "g": "n",
+      "w": "w26",
+      "e": {
+       "d": "overlooks-a-broken-mirror-pair",
+       "s": "overlooks-a-broken-mirror-pair",
+       "t": "overlooks-an-entry-in-the-zero-corner"
+      }
+     },
+     {
+      "t": "[ 1  2  3 ]\n[ 2  1  4 ]\n[ 3  5  1 ]",
+      "g": "n",
+      "w": "w27",
+      "e": {
+       "d": "overlooks-a-broken-mirror-pair",
+       "s": "overlooks-a-broken-mirror-pair",
+       "t": "overlooks-an-entry-in-the-zero-corner"
+      }
+     },
+     {
+      "t": "[ 4  0  1 ]\n[ 0  4  0 ]\n[ 2  0  4 ]",
+      "g": "n",
+      "w": "w28",
+      "e": {
+       "d": "overlooks-a-broken-mirror-pair",
+       "s": "overlooks-a-broken-mirror-pair",
+       "t": "overlooks-an-entry-in-the-zero-corner"
+      }
+     },
+     {
+      "t": "[ 1  2  3 ]\n[ 2  1  4 ]",
+      "g": "n",
+      "w": "w29",
+      "e": {
+       "d": "forgets-the-square-shape",
+       "s": "forgets-the-square-shape",
+       "t": "forgets-the-square-shape"
+      }
+     },
+     {
+      "t": "[ 2  3 ]\n[ 3  2 ]\n[ 0  0 ]",
+      "g": "n",
+      "w": "w30",
+      "e": {
+       "d": "forgets-the-square-shape",
+       "s": "forgets-the-square-shape",
+       "t": "forgets-the-square-shape"
+      }
+     },
+     {
+      "t": "[ 0  1  0 ]\n[ 0  0  1 ]\n[ 1  0  0 ]",
+      "g": "n",
+      "w": "w31",
+      "e": {
+       "d": "overlooks-a-broken-mirror-pair",
+       "s": "overlooks-a-broken-mirror-pair",
+       "t": "overlooks-an-entry-in-the-zero-corner"
+      }
+     },
+     {
+      "t": "[ 3  1  2 ]\n[ 1  3  0 ]\n[ 2  1  3 ]",
+      "g": "n",
+      "w": "w32",
+      "e": {
+       "d": "overlooks-a-broken-mirror-pair",
+       "s": "overlooks-a-broken-mirror-pair",
+       "t": "overlooks-an-entry-in-the-zero-corner"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "rows-columns-and-rules",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "mtd",
+    "items": [
+     {
+      "id": "i1",
+      "show": "[ 1  2  3 ]\n[ 4  5  6 ]",
+      "a": "4",
+      "no": {
+       "2": "swaps-rows-and-columns",
+       "5": "misapplies-the-rule"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "[ 1  2  3 ]\n[ 4  5  6 ]",
+      "a": "a₃₁",
+      "no": {
+       "a₁₃": "swaps-rows-and-columns",
+       "a₂₃": "swaps-rows-and-columns"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A is 4 × 7.",
+      "a": "4",
+      "no": {
+       "7": "swaps-rows-and-columns",
+       "28": "misapplies-the-rule"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A is 4 × 7.",
+      "a": "7 × 4",
+      "no": {
+       "4 × 7": "swaps-rows-and-columns",
+       "7 × 7": "forgets-the-square-shape"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A is 3 × 5 and B = Aᵀ.",
+      "a": "a₂₄",
+      "no": {
+       "a₄₂": "swaps-rows-and-columns",
+       "a₂₂": "misapplies-the-rule"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "aᵢⱼ = i + j, size 3 × 3",
+      "a": "4  5  6",
+      "no": {
+       "3  6  9": "misapplies-the-rule",
+       "3  4  5": "misapplies-the-rule"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "aᵢⱼ = i + j, size n × n",
+      "a": "symmetric",
+      "no": {
+       "upper triangular": "overlooks-an-entry-in-the-zero-corner",
+       "diagonal": "asks-for-numbers-on-the-diagonal"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "aᵢⱼ = i − j, size 3 × 3",
+      "a": "a₁₃ = −2, a₃₁ = 2",
+      "no": {
+       "a₁₃ = 2, a₃₁ = −2": "swaps-rows-and-columns",
+       "It is symmetric.": "overlooks-a-broken-mirror-pair"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "aᵢⱼ = 0 if i > j, and 1 otherwise",
+      "a": "upper triangular",
+      "no": {
+       "lower triangular": "swaps-rows-and-columns",
+       "the identity": "misapplies-the-rule"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "aᵢⱼ = 1 if i = j, and 0 otherwise, size 4 × 4",
+      "a": "4",
+      "no": {
+       "1": "misapplies-the-rule",
+       "16": "misapplies-the-rule"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A is symmetric with a₁₂ = 7, a₁₃ = 0, a₂₃ = −1.",
+      "a": "−1",
+      "no": {
+       "1": "overlooks-a-broken-mirror-pair",
+       "7": "swaps-rows-and-columns"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A symmetric 4 × 4 matrix",
+      "a": "10",
+      "no": {
+       "16": "overlooks-a-broken-mirror-pair",
+       "8": "misapplies-the-rule"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "An upper triangular 4 × 4 matrix",
+      "a": "6",
+      "no": {
+       "10": "overlooks-an-entry-in-the-zero-corner",
+       "4": "asks-for-numbers-on-the-diagonal"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A matrix is both upper and lower triangular.",
+      "a": "It is diagonal.",
+      "no": {
+       "It is the identity.": "asks-for-numbers-on-the-diagonal",
+       "All of its entries are 0.": "asks-for-numbers-on-the-diagonal"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "[ 0  0 ]\n[ 0  0 ]",
+      "a": "Yes: off the diagonal all is 0.",
+      "no": {
+       "No: the diagonal holds zeros.": "asks-for-numbers-on-the-diagonal",
+       "No: it is no matrix, all is empty.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“Every diagonal matrix is symmetric.”",
+      "a": "true: mirror partners are both 0",
+      "no": {
+       "false: the diagonal entries may differ": "overlooks-a-broken-mirror-pair",
+       "true: all its entries are equal": "asks-for-numbers-on-the-diagonal"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Every symmetric matrix is diagonal.”",
+      "a": "[ 1  2 ]\n[ 2  1 ]",
+      "no": {
+       "[ 1  2 ]\n[ 0  1 ]": "overlooks-a-broken-mirror-pair",
+       "[ 3  0 ]\n[ 0  8 ]": "misses-the-second-type"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A has one row, 2 and 3. B has one column, 2 above 3.",
+      "a": "No, 1 × 2 is not 2 × 1.",
+      "no": {
+       "Yes, both hold 2 and 3.": "forgets-the-square-shape",
+       "Yes, one is the other turned.": "swaps-rows-and-columns"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A (3 × 4) lists prices: rows are shops, columns are goods.",
+      "a": "the price of good 3 in shop 2",
+      "no": {
+       "the price of good 2 in shop 3": "swaps-rows-and-columns",
+       "the price of 23 goods": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "2x + 3y − z = 4\nx − 5z = 1",
+      "a": "[ 2  3  −1 ]\n[ 1  0  −5 ]",
+      "no": {
+       "[ 2  3  −1 ]\n[ 1  −5  0 ]": "misapplies-the-rule",
+       "[ 2  3  −1  4 ]\n[ 1  0  −5  1 ]": "misapplies-the-rule"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A program counts rows and columns from 0.",
+      "a": "row 1, column 2",
+      "no": {
+       "row 2, column 3": "misapplies-the-rule",
+       "row 3, column 4": "misapplies-the-rule"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: A is 2 × 3.\nLine 2: So A has 2 columns and 3 rows.\nLine 3: So Aᵀ is 3 × 2.",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-wrong-slip",
+       "Nothing is wrong.": "swaps-rows-and-columns"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: aᵢⱼ = i · j, size 2 × 3\nLine 2: The first row is 1  2  3.\nLine 3: The second row is 2  4  6.",
+      "a": "Nothing is wrong.",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: A = Aᵀ\nLine 2: So A has as many rows as columns.\nLine 3: So all entries on the main diagonal are equal.",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "overlooks-a-broken-mirror-pair"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "made-to-order",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "3 × 3, symmetric, all diagonal entries 0, no other entry 0",
+      "a": "the three entries above the diagonal are free but not 0; for example aᵢⱼ = 1 if i ≠ j, else 0"
+     },
+     {
+      "o": "3 × 3, upper triangular and symmetric, first diagonal entry 5",
+      "a": "it must be diagonal: 5, then two free numbers; for example aᵢᵢ = 5i, else 0"
+     },
+     {
+      "o": "3 × 3, lower triangular, not diagonal, as many zeros as possible",
+      "a": "one entry below the diagonal is not 0, all else 0; for example only a₂₁ = 1"
+     },
+     {
+      "o": "3 × 3, aᵢⱼ = −aⱼᵢ for all i and j",
+      "a": "the diagonal must be 0, three entries are free; for example aᵢⱼ = i − j"
+     }
+    ]
+   },
+   "materials": "paper; a pencil",
+   "setup": "the order: {o}",
+   "ask": "say which entries are fixed by the order and which are free | write one matrix that fits | write a second one that differs from it in as many places as possible | is the zero matrix a solution? | check each condition place by place | give a rule for aᵢⱼ that makes such a matrix of any size | compare: {a}",
+   "watch": [
+    {
+     "see": "you find no solution",
+     "means": "every order here can be met, and in more than one way",
+     "next": "write the fixed entries first and see what is left"
+    },
+    {
+     "see": "the order speaks of mirror pairs and one pair does not fit",
+     "means": "the condition about mirror pairs fails",
+     "next": "fold the paper in thought along the main diagonal"
+    },
+    {
+     "see": "your rule works for 3 × 3 only",
+     "means": "it names numbers, not i and j",
+     "next": "say in words what happens below, on and above the diagonal"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-map-as-a-matrix",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "A to B, A to C, B to C, C to D",
+      "r": "2, 1, 1, 0"
+     },
+     {
+      "s": "A to B, B to A, B to D, D to C, C to B",
+      "r": "1, 2, 1, 1"
+     },
+     {
+      "s": "A to D, B to D, C to D, D to A",
+      "r": "1, 1, 1, 1"
+     },
+     {
+      "s": "A to B, A to C, A to D, D to B",
+      "r": "3, 0, 0, 1"
+     }
+    ]
+   },
+   "materials": "paper; a pencil",
+   "setup": "four places A, B, C, D and these one-way streets: {s}",
+   "ask": "draw the four places and the streets as arrows | write a 4 × 4 matrix: aᵢⱼ = 1 if a street leads from place i to place j, else 0 | what does the sum of row 1 tell you? and the sum of column 1? | make all streets two-way: which special type does the matrix get, and why? | describe the transpose of your first matrix in words | could you draw the map back from the matrix alone? what is lost? | check the row sums of the first matrix: {r}",
+   "watch": [
+    {
+     "see": "your row sums are the column sums given here",
+     "means": "you wrote “to” in the rows",
+     "next": "the row is where the street starts"
+    },
+    {
+     "see": "you put 1 on the diagonal",
+     "means": "that would be a street from a place to itself",
+     "next": "look whether the list has one"
+    },
+    {
+     "see": "you say that nothing is lost",
+     "means": "the matrix keeps who is linked with whom, not where the places lie",
+     "next": "draw a second map with another shape and the same matrix"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "size of a table and reading a system": "matrices-intro",
+  "adding and multiplying": "matrix-operations",
+  "inverse and determinant": "later topics"
+ },
+ "sources": [
+  "https://textbooks.math.gatech.edu/ila/matrix-equations.html"
+ ],
+ "lines": {
+  "typ": "Which types fit? “Triangular” means upper or lower triangular. Tap one. Then tap the check mark.",
+  "typ.w1": "Every entry off the main diagonal is 0. So it equals its mirror image, and both corners hold only zeros.",
+  "typ.w2": "Every entry off the main diagonal is 0. So it equals its mirror image, and both corners hold only zeros.",
+  "typ.w3": "Every entry off the main diagonal is 0. So it equals its mirror image, and both corners hold only zeros.",
+  "typ.w4": "Every entry off the main diagonal is 0. So it equals its mirror image, and both corners hold only zeros.",
+  "typ.w5": "Every entry off the main diagonal is 0. So it equals its mirror image, and both corners hold only zeros.",
+  "typ.w6": "Every entry off the main diagonal is 0. So it equals its mirror image, and both corners hold only zeros.",
+  "typ.w7": "Every entry off the main diagonal is 0. So it equals its mirror image, and both corners hold only zeros.",
+  "typ.w8": "Every entry off the main diagonal is 0. So it equals its mirror image, and both corners hold only zeros.",
+  "typ.w9": "Each entry equals its mirror partner, but neither corner holds only zeros.",
+  "typ.w10": "Each entry equals its mirror partner, but neither corner holds only zeros.",
+  "typ.w11": "Each entry equals its mirror partner, but neither corner holds only zeros.",
+  "typ.w12": "Each entry equals its mirror partner, but neither corner holds only zeros.",
+  "typ.w13": "Each entry equals its mirror partner, but neither corner holds only zeros.",
+  "typ.w14": "Each entry equals its mirror partner, but neither corner holds only zeros.",
+  "typ.w15": "Each entry equals its mirror partner, but neither corner holds only zeros.",
+  "typ.w16": "Each entry equals its mirror partner, but neither corner holds only zeros.",
+  "typ.w17": "Below the main diagonal stand only zeros. a₁₂ = 2, but a₂₁ = 0.",
+  "typ.w18": "Above the main diagonal stand only zeros. a₁₂ = 0, but a₂₁ = 4.",
+  "typ.w19": "Below the main diagonal stand only zeros. a₁₂ = 2, but a₂₁ = 0.",
+  "typ.w20": "Above the main diagonal stand only zeros. a₁₂ = 0, but a₂₁ = 7.",
+  "typ.w21": "Below the main diagonal stand only zeros. a₁₂ = 1, but a₂₁ = 0.",
+  "typ.w22": "Below the main diagonal stand only zeros. a₁₃ = 6, but a₃₁ = 0.",
+  "typ.w23": "Above the main diagonal stand only zeros. a₁₂ = 0, but a₂₁ = 2.",
+  "typ.w24": "Below the main diagonal stand only zeros. a₁₂ = 1, but a₂₁ = 0.",
+  "typ.w25": "a₁₂ = 2, but a₂₁ = 3, and both corners hold a number other than 0.",
+  "typ.w26": "a₁₂ = 5, but a₂₁ = −5, and both corners hold a number other than 0.",
+  "typ.w27": "a₂₃ = 4, but a₃₂ = 5, and both corners hold a number other than 0.",
+  "typ.w28": "a₁₃ = 1, but a₃₁ = 2, and both corners hold a number other than 0.",
+  "typ.w29": "2 rows and 3 columns: these types are defined for square matrices only.",
+  "typ.w30": "3 rows and 2 columns: these types are defined for square matrices only.",
+  "typ.w31": "a₁₂ = 1, but a₂₁ = 0, and both corners hold a number other than 0.",
+  "typ.w32": "a₂₃ = 0, but a₃₂ = 1, and both corners hold a number other than 0.",
+  "mtd.i1": "What is a₂₁? Tap one. Then tap the check mark.",
+  "mtd.i1.why": "Row 2, column 1.",
+  "mtd.i2": "Which entry does not exist? Tap one. Then tap the check mark.",
+  "mtd.i2.why": "There are two rows only. a₁₃ = 3.",
+  "mtd.i3": "How many entries stand in one column of A? Tap one. Then tap the check mark.",
+  "mtd.i3.why": "A column has one entry for each row.",
+  "mtd.i4": "What size is the transpose Aᵀ? Tap one. Then tap the check mark.",
+  "mtd.i4.why": "Rows become columns.",
+  "mtd.i5": "Which entry of A equals b₄₂? Tap one. Then tap the check mark.",
+  "mtd.i5.why": "In the transpose the two numbers change places. A has no row 4.",
+  "mtd.i6": "What is the last row? Tap one. Then tap the check mark.",
+  "mtd.i6.why": "i = 3: 3 + 1, 3 + 2, 3 + 3.",
+  "mtd.i7": "Which type is it, for every n from 2 up? Tap one. Then tap the check mark.",
+  "mtd.i7.why": "i + j = j + i, so mirror partners are equal. No entry is 0.",
+  "mtd.i8": "Which statement is right? Tap one. Then tap the check mark.",
+  "mtd.i8.why": "Mirror partners have opposite signs, and the diagonal is 0.",
+  "mtd.i9": "Which type is it? Tap one. Then tap the check mark.",
+  "mtd.i9.why": "i > j means below the main diagonal. There the zeros stand.",
+  "mtd.i10": "What is the sum of all entries? Tap one. Then tap the check mark.",
+  "mtd.i10.why": "One 1 in each of the four rows. It is the identity matrix.",
+  "mtd.i11": "What is a₃₂? Tap one. Then tap the check mark.",
+  "mtd.i11.why": "a₃₂ = a₂₃. The sign stays.",
+  "mtd.i12": "How many entries can you choose freely? Tap one. Then tap the check mark.",
+  "mtd.i12.why": "4 on the diagonal and 6 above it. The 6 below follow.",
+  "mtd.i13": "How many entries have to be 0? Tap one. Then tap the check mark.",
+  "mtd.i13.why": "Below the diagonal: 1 + 2 + 3.",
+  "mtd.i14": "What follows? Tap one. Then tap the check mark.",
+  "mtd.i14.why": "Below and above the main diagonal all is 0. The diagonal is free.",
+  "mtd.i15": "Is it a diagonal matrix? Tap one. Then tap the check mark.",
+  "mtd.i15.why": "The condition speaks only about the entries off the diagonal.",
+  "mtd.i16": "Which one settles it? Tap one. Then tap the check mark.",
+  "mtd.i16.why": "Entries on the diagonal are their own mirror partners.",
+  "mtd.i17": "Which matrix refutes it? Tap one. Then tap the check mark.",
+  "mtd.i17.why": "It has to be symmetric and not diagonal. With a₁₂ = 2 and a₂₁ = 0 a matrix is not symmetric. The one with 3 and 8 is symmetric, but diagonal too.",
+  "mtd.i18": "Are the two matrices equal? Tap one. Then tap the check mark.",
+  "mtd.i18.why": "Equal means: same size and the same entry in each place.",
+  "mtd.i19": "What is a₂₃? Tap one. Then tap the check mark.",
+  "mtd.i19.why": "The row number comes first, and rows are shops.",
+  "mtd.i20": "What is the matrix of the numbers in front of x, y, z? Tap one. Then tap the check mark.",
+  "mtd.i20.why": "y is missing in the second equation, so its number is 0. The right sides belong to the augmented matrix.",
+  "mtd.i21": "Where does it keep the entry that mathematics calls a₂₃? Tap one. Then tap the check mark.",
+  "mtd.i21.why": "Both numbers are one smaller there. Many programming languages count from 0, some from 1.",
+  "mtd.i22": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "mtd.i22.why": "2 rows and 3 columns. Line 3 is right all the same.",
+  "mtd.i23": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "mtd.i23.why": "i = 1: 1, 2, 3. i = 2: 2, 4, 6.",
+  "mtd.i24": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "mtd.i24.why": "Diagonal entries are mirrored onto themselves. They may be anything: 1 and 8, for example."
+ }
+}

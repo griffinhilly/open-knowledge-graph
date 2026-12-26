@@ -18,61 +18,96 @@ status: validated
 # Solving Absolute Value Equations Review
 
 ## Core Idea
-An absolute value equation |f(x)| = c (where c >= 0) is solved by considering two cases: f(x) = c or f(x) = -c. If c < 0, there is no solution. For equations like |f(x)| = |g(x)|, solve f(x) = g(x) and f(x) = -g(x). This review reinforces the case-splitting technique and prepares students for more complex equations and inequalities in Algebra 2.
+The bars mean distance from zero. So |A| = 5 has two cases: A = 5 or A = −5.
+
+First get the bars alone on one side. Then look at the other side. A 0 gives one case, and a negative number gives no solution. With bars on both sides, the two insides are equal or opposite. If x stands on the other side too, put every result back in, since some do not fit.
 
 ## How It's Best Learned
-Revisit the definition of absolute value as distance from zero. Solve progressively harder equations: |x| = 5, |2x - 3| = 7, |x + 1| = |3x - 5|. Always check solutions in the original equation. Graph y = |f(x)| and y = c to visualize solutions as intersection points.
+1. Say |x − 3| = 5 as a sentence: x is 5 away from 3. Find both numbers on a number line.
+2. Solve |2x − 3| = 7 with two cases. You get 5 and −2.
+3. Get the bars alone first, as in 2|x − 3| + 4 = 14.
+4. With bars on both sides, |x + 1| = |3x − 5| gives 3 and 1.
+5. With x on the right, |x| = 2x + 3 gives −1 and −3. The −3 fails. Work out why.
+6. Draw y = |x − 3| and y = 5 and read off where they cross.
+
+If you are stuck, ask for which x the inside is 0. That is the middle.
 
 ## Common Misconceptions
-- Forgetting the negative case (only solving f(x) = c and missing f(x) = -c).
-- Not checking for extraneous solutions, especially when the equation has been manipulated.
-- Thinking |x| = -3 has solutions (absolute value is never negative).
+- “|x − 5| = 3 has only the solution 8.” The number 2 is also 3 away from 5.
+- “The second answer is the opposite of the first.” For |x − 5| = 3 the answers are 8 and 2.
+- “|3x − 1| = −4 splits into two cases.” A distance is never negative, so there is no solution.
+- “3 + |x| = 10 means 3 + x = 10 or −10.” First get the bars alone.
+- “What I worked out correctly must fit.” In |x| = 2x + 3, the value −3 comes from a right step and still fails.
 
 ## Questions
 
 ```yaml
-- question: "Solve |2x + 4| = 6. Which answer correctly identifies ALL solutions?"
+- question: "Which numbers solve |2x + 4| = 6?"
   type: multiple-choice
   options:
-    - "x = 1 only — solving 2x + 4 = 6"
-    - "x = 1 and x = −5 — solving both 2x + 4 = 6 and 2x + 4 = −6"
-    - "x = −5 only — since the expression must be negative inside the bars"
-    - "No solution — the right side must first be rewritten before splitting"
-  answer: 1
-  explanation: "Case-splitting gives two equations: 2x + 4 = 6 → x = 1, and 2x + 4 = −6 → x = −5. Both satisfy the original equation when checked. The most common error is solving only the positive case and missing x = −5 entirely."
-
-- question: "A student encounters |3x − 1| = −4. What is the correct conclusion?"
-  type: multiple-choice
-  options:
-    - "x = −1 (solving 3x − 1 = −4)"
-    - "x = 5/3 and x = −1 (splitting into both cases)"
-    - "There is no solution because an absolute value cannot equal a negative number"
-    - "x = 5/3 (solving 3x − 1 = 4)"
+    - "only 1"
+    - "only −5"
+    - "1 and −5"
+    - "1 and −1"
   answer: 2
-  explanation: "Absolute value is always non-negative, so |3x − 1| ≥ 0 for every real x. The equation |3x − 1| = −4 asks when a non-negative quantity equals a negative number — which is never. Stop immediately when c < 0; no case-splitting is needed."
+  explanation: "2x + 4 = 6 gives 1, and 2x + 4 = −6 gives −5. Check: |6| = 6 and |−6| = 6. The number −1 gives only |2| = 2."
+
+- question: "What are the solutions of |3x − 1| = −4?"
+  type: multiple-choice
+  options:
+    - "−1 only"
+    - "5/3 and −1 together"
+    - "5/3 only"
+    - "There are none"
+  answer: 3
+  explanation: "The bars give 0 or more, never −4. The numbers 5/3 and −1 solve |3x − 1| = 4."
 
 - question: "The equation |x − 5| = 3 has exactly one solution, x = 8."
   type: true-false
   answer: false
-  explanation: "Case-splitting gives two equations: x − 5 = 3 → x = 8, and x − 5 = −3 → x = 2. Both values satisfy |x − 5| = 3. Forgetting the negative case is the single most common error in absolute value equations — it always produces two solutions (when c > 0) unless the two cases coincidentally give the same answer."
+  explanation: "The number 2 is also 3 away from 5: |2 − 5| = |−3| = 3."
 
-- question: "When solving |f(x)| = |g(x)|, the correct approach is to set up two cases: f(x) = g(x) and f(x) = −g(x)."
+- question: "If |A| = |B|, then A = B or A = −B."
   type: true-false
   answer: true
-  explanation: "Two expressions have equal absolute values when they are equal or when they are opposites — exactly these two cases. This is the natural extension of the single-sided case: |expression| = c becomes expression = c or expression = −c, and when both sides have absolute values, the same logic applies to the relationship between f(x) and g(x)."
+  explanation: "Equal distance from zero means the same number or its opposite. So |x + 1| = |3x − 5| gives two equations."
 
-- question: "Why is it necessary to check solutions back in the original absolute value equation, and what type of error are you guarding against?"
+- question: "Solve |x| = 2x + 3. Why must you check both results?"
   type: short-answer
-  answer: "Checking guards against extraneous solutions — values that satisfy an algebraically manipulated form of the equation but not the original. Extraneous solutions can arise from operations like squaring both sides (sometimes used as an alternative method), which can introduce values that weren't present in the original. Substituting each candidate solution back into |f(x)| = c and verifying the equation holds is the only reliable way to confirm every solution is genuine."
-  explanation: "Absolute value equations are one of the few contexts where algebraically correct steps can introduce spurious answers. The habit of checking solutions — fast and reliable — becomes even more critical when moving to absolute value inequalities, where forgetting to verify can silently produce an incorrect solution set."
+  answer: "The cases x = 2x + 3 and x = −(2x + 3) give −3 and −1. Only −1 fits: |−1| = 1 and 2 · (−1) + 3 = 1. For −3 the right side is −3, and a distance is never negative."
+  explanation: "The two cases do not look at the sign of the right side. Only the check does."
 ```
 
 ## Explainer
 
-You already know that **absolute value** measures distance from zero on the number line: |x| is always non-negative, regardless of the sign of x. Solving an absolute value equation asks a geometric question: for which values of x is the expression inside the absolute value bars exactly a certain distance from zero? The answer requires thinking in two directions. If |f(x)| = 5, then f(x) must be exactly 5 away from zero — either f(x) = 5 (positive direction) or f(x) = −5 (negative direction). This is the **case-splitting** technique, and it is the engine of every absolute value equation.
+The bars in |A| mean the distance of A from zero. A distance is never negative.
 
-The systematic approach is: when you see |f(x)| = c, first check whether c is negative. If c < 0, stop immediately — absolute value is always non-negative, so the equation has no solutions. If c ≥ 0, write two separate equations: f(x) = c and f(x) = −c, then solve each using the equation-solving skills you already have (moving variables to one side, combining like terms, etc.). For example, |2x − 3| = 7 splits into 2x − 3 = 7, giving x = 5, and 2x − 3 = −7, giving x = −2. Both are valid solutions.
+So think about what stands on the other side of |A| = c:
 
-When both sides of the equation contain absolute values — like |f(x)| = |g(x)| — the same logic applies: either f(x) = g(x) or f(x) = −g(x). Two expressions have the same absolute value exactly when they are either equal or opposites. These equations typically produce up to two solutions and the algebra is straightforward once you recognize the two cases.
+- For c above 0, there are two cases: A = c or A = −c.
+- For c = 0, there is one case: A = 0.
+- For c below 0, there is no solution.
 
-Always **check your solutions** in the original equation. Absolute value equations are one of the few places in algebra where algebraically derived solutions can turn out to be extraneous — not because you made an error, but because some algebraic manipulations (especially squaring both sides, if you use that approach) can introduce values that satisfy the manipulated equation but not the original. Substituting back into |f(x)| = c and verifying is fast and catches every spurious answer. This checking habit becomes even more critical when you move to absolute value inequalities, where the logic shifts from "exactly this distance from zero" to "closer than" or "farther than," and where forgetting the negative case entirely changes the solution set.
+Work in this order. Get the bars alone. Look at the other side. Split into cases. Check.
+
+With bars on both sides, the insides are equal or opposite. Take |x + 1| = |3x − 5|. Equal insides give x = 3. Opposite insides give x + 1 = −3x + 5, so x = 1. Both fit.
+
+**One example from start to end.** Solve |x + 1| = 2x.
+
+Here x also stands outside the bars.
+
+Case 1: x + 1 = 2x, so x = 1.
+
+Case 2: x + 1 = −2x, so x = −1/3.
+
+Now check 1. The left side is |2| = 2, and the right side is 2 · 1 = 2. It fits.
+
+Check −1/3. The left side is 2/3, but the right side is −2/3. It does not fit.
+
+So the only solution is 1.
+
+A result that comes from correct steps and still does not fit is called an **extraneous solution**. It can appear here because the right side holds x and could be negative.
+
+With a plain number above 0 on the right, the check only catches slips. It is still a good habit.
+
+You can see all this on a graph too. The graph of y = |x − 3| is shaped like a V. The line y = 5 crosses it twice, at x = −2 and at x = 8. A line below 0 never meets it.

@@ -1,0 +1,189 @@
+{
+ "title": "3D coordinates",
+ "intro": "You are learning to place points in space with three numbers. That lets you read what an equation describes there.",
+ "errors": {
+  "finds-the-wrong-slip": {
+   "means": "The line follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "May be a guess.",
+   "next": "Say in your own words what is asked."
+  },
+  "judges-by-the-position": {
+   "means": "Only the order x, y, z counts.",
+   "next": "Curl the right hand from x to y and look at the thumb."
+  },
+  "mixes-up-the-order": {
+   "means": "The first number is always x.",
+   "next": "Write x, y, z over the three numbers."
+  },
+  "mixes-up-axis-and-plane": {
+   "means": "On the x-axis y and z are 0, and x is free.",
+   "next": "Write a few points that fit."
+  },
+  "forgets-the-free-letter": {
+   "means": "A letter that is missing may take any value.",
+   "next": "Let the missing letter run through 0, 1, 2 …"
+  },
+  "loses-a-sign": {
+   "means": "A mirror plane changes the coordinate that is 0 in it.",
+   "next": "Look at which coordinate leaves the plane."
+  },
+  "leaves-out-a-coordinate": {
+   "means": "A slanted way in space needs all three.",
+   "next": "Apply the Pythagorean theorem twice."
+  },
+  "takes-a-custom-for-a-law": {
+   "means": "Customs differ between books and programs.",
+   "next": "Ask what would really go wrong."
+  }
+ },
+ "tasks": {
+  "right-or-left-handed": {
+   "title": "Right or left?",
+   "about": "This checks that you can tell right-handed from left-handed axes."
+  },
+  "points-planes-and-equations": {
+   "title": "Points, planes, equations",
+   "about": "This checks that you can place points, read simple equations as shapes and find slips."
+  },
+  "corner-of-a-box": {
+   "title": "A corner of a box",
+   "materials": "an empty carton or a shoebox; a pencil; a ruler; a dried bean or a small paper ball",
+   "setup": "Put the open box in front of you; choose the inside corner {o} as the origin.",
+   "say": "Write x, y and z on the three edges that leave the corner so that the axes are right-handed (fingers from x to y, thumb along z).\nMark whole centimeters on each edge.\nLay the bean somewhere on the floor of the box: give its three coordinates; which one is 0?\nHold a finger in the air inside the box and measure its three distances from the walls: in which order do you write them?\nName the coordinates of all eight corners of the box.\nSwap the names x and y: are the axes still right-handed?\nWhere in the box is x = {k}? Sweep the place with your flat hand.",
+   "watch": [
+    {
+     "see": "If your thumb points out of the box:",
+     "means": "The axes are left-handed.",
+     "next": "Swap two of the three names."
+    },
+    {
+     "see": "If you showed a line for the last question:",
+     "means": "x is fixed, the other two are free.",
+     "next": "Move your hand up and down and also to the other free side."
+    },
+    {
+     "see": "If your three distances do not fit any corner:",
+     "means": "One was measured along a slanted way.",
+     "next": "Measure at right angles to each wall."
+    }
+   ]
+  },
+  "one-equation-three-worlds": {
+   "title": "One equation, three settings",
+   "materials": "paper; a pencil",
+   "setup": "The equation: {q}",
+   "say": "On a number line: which points fit? If it has a letter that the line lacks, say so.\nIn the plane with x and y: write four points that fit, then draw all of them.\nIn space: write four points that fit, with four different values of z; describe the whole shape in words.\nSketch it.\nAdd a second equation so that the shape in space becomes {n}.\nCompare. Check afterwards: {a}.",
+   "watch": [
+    {
+     "see": "If the shape in space looks the same as in the plane:",
+     "means": "You left z at 0.",
+     "next": "A letter that is missing may take every value."
+    },
+    {
+     "see": "If your second equation gives something larger:",
+     "means": "A second condition can only take points away.",
+     "next": "Test two of your points in both equations."
+    },
+    {
+     "see": "If you have no word for the shape:",
+     "means": "That is no matter.",
+     "next": "Say how you would cut it out of a block of cheese, or what it looks like from above."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "hnd": "Positive directions, seen from your seat. Which kind of axes is it? Tap one. Then tap the check mark.",
+  "hnd.w1": "Curl the right hand from away from you to up: the thumb points right. So does z.",
+  "hnd.w2": "Curl the right hand from down to left: the thumb points away from you. So does z.",
+  "hnd.w3": "Curl the right hand from up to left: the thumb points toward you. So does z.",
+  "hnd.w4": "Curl the right hand from away from you to left: the thumb points up. So does z.",
+  "hnd.w5": "Curl the right hand from toward you to up: the thumb points left. So does z.",
+  "hnd.w6": "Curl the right hand from up to toward you: the thumb points right. So does z.",
+  "hnd.w7": "Curl the right hand from left to up: the thumb points away from you. So does z.",
+  "hnd.w8": "Curl the right hand from down to right: the thumb points toward you. So does z.",
+  "hnd.w9": "Curl the right hand from left to toward you: the thumb points up. So does z.",
+  "hnd.w10": "Curl the right hand from right to away from you: the thumb points up. So does z.",
+  "hnd.w11": "Curl the right hand from away from you to down: the thumb points left. So does z.",
+  "hnd.w12": "Curl the right hand from left to down: the thumb points toward you. So does z.",
+  "hnd.w13": "Curl the right hand from down to away from you: the thumb points right. So does z.",
+  "hnd.w14": "Curl the right hand from right to toward you: the thumb points down. So does z.",
+  "hnd.w15": "Curl the right hand from toward you to left: the thumb points down. So does z.",
+  "hnd.w16": "Curl the right hand from right to down: the thumb points away from you. So does z.",
+  "hnd.w17": "Curl the right hand from left to away from you: the thumb points down. So does z.",
+  "hnd.w18": "Curl the right hand from down to toward you: the thumb points left. So does z.",
+  "hnd.w19": "Curl the right hand from up to away from you: the thumb points left. z points right.",
+  "hnd.w20": "Curl the right hand from toward you to up: the thumb points left. z points right.",
+  "hnd.w21": "Curl the right hand from up to left: the thumb points toward you. z points away from you.",
+  "hnd.w22": "Curl the right hand from left to away from you: the thumb points down. z points up.",
+  "hnd.w23": "Curl the right hand from left to toward you: the thumb points up. z points down.",
+  "hnd.w24": "Curl the right hand from up to right: the thumb points away from you. z points toward you.",
+  "hnd.w25": "Curl the right hand from right to down: the thumb points away from you. z points toward you.",
+  "hnd.w26": "Curl the right hand from away from you to left: the thumb points up. z points down.",
+  "hnd.w27": "Curl the right hand from toward you to right: the thumb points up. z points down.",
+  "hnd.w28": "Curl the right hand from up to toward you: the thumb points right. z points left.",
+  "hnd.w29": "Curl the right hand from away from you to right: the thumb points down. z points up.",
+  "hnd.w30": "Curl the right hand from away from you to up: the thumb points right. z points left.",
+  "hnd.w31": "Curl the right hand from right to away from you: the thumb points up. z points down.",
+  "hnd.w32": "Curl the right hand from down to away from you: the thumb points right. z points left.",
+  "hnd.w33": "Curl the right hand from down to left: the thumb points away from you. z points toward you.",
+  "hnd.w34": "Curl the right hand from right to up: the thumb points toward you. z points away from you.",
+  "hnd.w35": "Curl the right hand from toward you to left: the thumb points down. z points up.",
+  "hnd.w36": "Curl the right hand from toward you to down: the thumb points right. z points left.",
+  "spc.i1": "Where does the point lie? Tap one. Then tap the check mark.",
+  "spc.i1.why": "y = 0, and the other two are free: that is the xz-plane.",
+  "spc.i2": "Where does the point lie? Tap one. Then tap the check mark.",
+  "spc.i2.why": "Only y differs from 0. The point also lies in the xy-plane and in the yz-plane.",
+  "spc.i3": "How far is the point from the xy-plane? Tap one. Then tap the check mark.",
+  "spc.i3.why": "Straight down to z = 0 it is 7. The value of z is the height over the xy-plane.",
+  "spc.i4": "How far is the point from the plane x = 0? Tap one. Then tap the check mark.",
+  "spc.i4.why": "x = 0 is the yz-plane, and x measures the distance from it.",
+  "spc.i5": "How far is the point from the origin? Tap one. Then tap the check mark.",
+  "spc.i5.why": "In the xy-plane √(9 + 16) = 5, then √(25 + 144).",
+  "spc.i6": "How far is the point from the z-axis? Tap one. Then tap the check mark.",
+  "spc.i6.why": "The nearest point of the z-axis is (0, 0, 12). What is left is √(9 + 16).",
+  "spc.i7": "Which point of the xy-plane lies straight below it? Tap one. Then tap the check mark.",
+  "spc.i7.why": "The way down changes z only.",
+  "spc.i8": "Where does it land? Tap one. Then tap the check mark.",
+  "spc.i8.why": "x and y stay, and the height z changes its sign.",
+  "spc.i9": "Where does it land? Tap one. Then tap the check mark.",
+  "spc.i9.why": "The yz-plane is x = 0, so x changes its sign.",
+  "spc.i10": "Where are you? Tap one. Then tap the check mark.",
+  "spc.i10.why": "−3 + 4 = 1.",
+  "spc.i11": "Which point is another corner? Tap one. Then tap the check mark.",
+  "spc.i11.why": "Each corner has x = 0 or 4, y = 0 or 2, z = 0 or 3.",
+  "spc.i12": "What is its volume? Tap one. Then tap the check mark.",
+  "spc.i12.why": "The edges are 3, 2 and 5.",
+  "spc.i13": "What does this equation describe in the xy-plane? Tap one. Then tap the check mark.",
+  "spc.i13.why": "All points (2, y): y is free.",
+  "spc.i14": "What does this equation describe in space? Tap one. Then tap the check mark.",
+  "spc.i14.why": "All points (2, y, z): y and z are both free.",
+  "spc.i15": "What do both together describe in space? Tap one. Then tap the check mark.",
+  "spc.i15.why": "All points (2, 5, z). In the plane it would be a point.",
+  "spc.i16": "What does this describe in space? Tap one. Then tap the check mark.",
+  "spc.i16.why": "z is free: the circle is repeated at every height.",
+  "spc.i17": "What does this describe in space? Tap one. Then tap the check mark.",
+  "spc.i17.why": "The distance from the origin is √9.",
+  "spc.i18": "What height does the surface have above (1, 2)? Tap one. Then tap the check mark.",
+  "spc.i18.why": "1² + 2². Over the points of the circle x² + y² = 5 the height is the same.",
+  "spc.i19": "Which plane is it parallel to? Tap one. Then tap the check mark.",
+  "spc.i19.why": "All points have the same height 4.",
+  "spc.i20": "How many of the eight octants does this describe? Tap one. Then tap the check mark.",
+  "spc.i20.why": "Three signs are fixed, so exactly one octant.",
+  "spc.i21": "What does this describe in space? Tap one. Then tap the check mark.",
+  "spc.i21.why": "x = 0 or y = 0: the yz-plane together with the xz-plane.",
+  "spc.i22": "A textbook draws z up. Do these clash? Tap one. Then tap the check mark.",
+  "spc.i22.why": "The program's axes are the textbook's, turned as a whole. Turning keeps right-handed axes right-handed.",
+  "spc.i23": "What happens? Tap one. Then tap the check mark.",
+  "spc.i23.why": "From the new x to the new y the hand curls the other way.",
+  "spc.i24": "What do they agree on? Tap one. Then tap the check mark.",
+  "spc.i24.why": "Mirroring keeps lengths. The usual formula for the cross product gives an arrow that points the other way.",
+  "spc.i25": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "spc.i25.why": "√(9 + 16 + 0) = 5. Seven would be the way along the axes.",
+  "spc.i26": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "spc.i26.why": "On the z-axis z is free. Its description is “x = 0 and y = 0”; z = 0 is the xy-plane."
+ }
+}

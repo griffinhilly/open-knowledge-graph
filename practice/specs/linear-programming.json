@@ -1,0 +1,877 @@
+{
+ "topic": "linear-programming",
+ "learner": "self",
+ "understand": {
+  "parts": "unknowns, conditions as linear inequalities, a goal such as P = 4x + 5y; all points that meet every condition form the feasible region",
+  "corner": "on a bounded region that is not empty, a largest and a smallest value exist, and each is reached at a corner (perhaps along a whole edge)",
+  "why": "the lines P = k are parallel; push them as far as possible: the last contact with the region holds a corner",
+  "limit": "an empty region has no solution; an unbounded one may have no best value; if x and y must be whole numbers, the corner may not be allowed"
+ },
+ "can": {
+  "cross": {
+   "claim": "produce",
+   "does": "finds a corner by solving two equations"
+  },
+  "exist": {
+   "claim": "recognize",
+   "does": "tells whether a largest and a smallest value exist"
+  },
+  "solve": {
+   "claim": "transfer",
+   "does": "sets up and solves small problems and finds the flaw in a solution"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "solves one problem on paper with a sliding ruler"
+  },
+  "explain": {
+   "claim": "explain",
+   "does": "explains why corners are enough"
+  }
+ },
+ "errors": {
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "expects-a-best-value-always": {
+   "looks": "thinks that every region has a largest value",
+   "suggests": "an open region may let the goal grow without end",
+   "next": "walk far out along the open side and watch the goal"
+  },
+  "gives-up-on-an-open-region": {
+   "looks": "says that an open region has no best value at all",
+   "suggests": "the goal may get worse in the open direction",
+   "next": "test which way the goal grows"
+  },
+  "mixes-up-largest-and-smallest": {
+   "looks": "takes the wrong end",
+   "suggests": "the same line slides both ways",
+   "next": "put in two points and compare"
+  },
+  "walks-one-axis-only": {
+   "looks": "compares the points on the axes and forgets the crossing point",
+   "suggests": "the corner between two limits often wins",
+   "next": "list all crossing points and test each against all conditions"
+  },
+  "takes-a-point-outside": {
+   "looks": "uses a crossing point that breaks another condition",
+   "suggests": "not every crossing point is a corner of the region",
+   "next": "test the point in every condition"
+  },
+  "goes-by-one-number": {
+   "looks": "looks only at the profit per piece or at one limit",
+   "suggests": "both limits work together",
+   "next": "compare the values at the corners"
+  },
+  "mixes-up-at-most-and-at-least": {
+   "looks": "turns the inequality around or forgets one",
+   "suggests": "“at most” is ≤, “at least” is ≥",
+   "next": "test the sentence with a number"
+  },
+  "looks-inside-or-rounds-blindly": {
+   "looks": "takes an inside point, or rounds the corner without a check",
+   "suggests": "inside you can still move and improve; a rounded point may lie outside",
+   "next": "test the point, then a neighbor"
+  },
+  "overlooks-a-tie": {
+   "looks": "names one corner although a whole edge is best",
+   "suggests": "the goal line runs along that edge",
+   "next": "compare the values of neighboring corners"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-two-limits-meet",
+   "can": "cross",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "system",
+   "items": 8,
+   "params": {
+    "forms": [
+     "elimination",
+     "substitution"
+    ]
+   }
+  },
+  {
+   "id": "is-there-a-best-value",
+   "can": "exist",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "ext",
+    "groups": {
+     "b": "a largest and a smallest value",
+     "s": "a smallest value, but no largest",
+     "l": "a largest value, but no smallest",
+     "n": "neither a largest nor a smallest"
+    },
+    "items": [
+     {
+      "t": "x ≥ 0\ny ≥ 0\nx + y ≤ 6\nP = 2x + 3y",
+      "g": "b",
+      "w": "w1",
+      "e": {
+       "s": "gives-up-on-an-open-region",
+       "l": "gives-up-on-an-open-region",
+       "n": "gives-up-on-an-open-region"
+      }
+     },
+     {
+      "t": "x ≥ 0\ny ≥ 0\n2x + y ≤ 8\nP = x − y",
+      "g": "b",
+      "w": "w2",
+      "e": {
+       "s": "gives-up-on-an-open-region",
+       "l": "gives-up-on-an-open-region",
+       "n": "gives-up-on-an-open-region"
+      }
+     },
+     {
+      "t": "x ≥ 1\nx ≤ 4\ny ≥ 2\ny ≤ 5\nP = x + y",
+      "g": "b",
+      "w": "w3",
+      "e": {
+       "s": "gives-up-on-an-open-region",
+       "l": "gives-up-on-an-open-region",
+       "n": "gives-up-on-an-open-region"
+      }
+     },
+     {
+      "t": "x ≥ 0\nx ≤ 3\ny ≥ 0\ny ≤ 7\nP = 5x − y",
+      "g": "b",
+      "w": "w4",
+      "e": {
+       "s": "gives-up-on-an-open-region",
+       "l": "gives-up-on-an-open-region",
+       "n": "gives-up-on-an-open-region"
+      }
+     },
+     {
+      "t": "y ≥ x\ny ≤ 4\nx ≥ 0\nP = x + 2y",
+      "g": "b",
+      "w": "w5",
+      "e": {
+       "s": "gives-up-on-an-open-region",
+       "l": "gives-up-on-an-open-region",
+       "n": "gives-up-on-an-open-region"
+      }
+     },
+     {
+      "t": "x ≥ 0\ny ≥ 0\nx + y ≤ 5\nx ≤ 2\nP = 4x + y",
+      "g": "b",
+      "w": "w6",
+      "e": {
+       "s": "gives-up-on-an-open-region",
+       "l": "gives-up-on-an-open-region",
+       "n": "gives-up-on-an-open-region"
+      }
+     },
+     {
+      "t": "x + y ≥ 2\nx ≤ 2\ny ≤ 2\nP = x − 2y",
+      "g": "b",
+      "w": "w7",
+      "e": {
+       "s": "gives-up-on-an-open-region",
+       "l": "gives-up-on-an-open-region",
+       "n": "gives-up-on-an-open-region"
+      }
+     },
+     {
+      "t": "x ≥ 0\ny ≥ 0\n3x + 2y ≤ 12\nP = −x − y",
+      "g": "b",
+      "w": "w8",
+      "e": {
+       "s": "gives-up-on-an-open-region",
+       "l": "gives-up-on-an-open-region",
+       "n": "gives-up-on-an-open-region"
+      }
+     },
+     {
+      "t": "x ≥ 0\ny ≥ 0\nx + y ≥ 4\nP = x + y",
+      "g": "s",
+      "w": "w9",
+      "e": {
+       "b": "expects-a-best-value-always",
+       "l": "mixes-up-largest-and-smallest",
+       "n": "gives-up-on-an-open-region"
+      }
+     },
+     {
+      "t": "x ≥ 0\ny ≥ 0\nP = 3x + y",
+      "g": "s",
+      "w": "w10",
+      "e": {
+       "b": "expects-a-best-value-always",
+       "l": "mixes-up-largest-and-smallest",
+       "n": "gives-up-on-an-open-region"
+      }
+     },
+     {
+      "t": "x ≥ 0\ny ≥ 0\n2x + y ≥ 6\nP = x + 2y",
+      "g": "s",
+      "w": "w11",
+      "e": {
+       "b": "expects-a-best-value-always",
+       "l": "mixes-up-largest-and-smallest",
+       "n": "gives-up-on-an-open-region"
+      }
+     },
+     {
+      "t": "x ≥ 2\ny ≥ 3\nP = 4x + 5y",
+      "g": "s",
+      "w": "w12",
+      "e": {
+       "b": "expects-a-best-value-always",
+       "l": "mixes-up-largest-and-smallest",
+       "n": "gives-up-on-an-open-region"
+      }
+     },
+     {
+      "t": "x ≥ 0\ny ≥ x\nP = y",
+      "g": "s",
+      "w": "w13",
+      "e": {
+       "b": "expects-a-best-value-always",
+       "l": "mixes-up-largest-and-smallest",
+       "n": "gives-up-on-an-open-region"
+      }
+     },
+     {
+      "t": "x ≥ 0\nx ≤ 4\ny ≥ 1\nP = x + y",
+      "g": "s",
+      "w": "w14",
+      "e": {
+       "b": "expects-a-best-value-always",
+       "l": "mixes-up-largest-and-smallest",
+       "n": "gives-up-on-an-open-region"
+      }
+     },
+     {
+      "t": "x ≥ 0\ny ≥ 2\ny ≤ 6\nP = x + y",
+      "g": "s",
+      "w": "w15",
+      "e": {
+       "b": "expects-a-best-value-always",
+       "l": "mixes-up-largest-and-smallest",
+       "n": "gives-up-on-an-open-region"
+      }
+     },
+     {
+      "t": "y ≥ 0\nx ≥ 5\ny ≤ 3\nP = 2x − y",
+      "g": "s",
+      "w": "w16",
+      "e": {
+       "b": "expects-a-best-value-always",
+       "l": "mixes-up-largest-and-smallest",
+       "n": "gives-up-on-an-open-region"
+      }
+     },
+     {
+      "t": "x ≤ 3\ny ≤ 5\nP = x + y",
+      "g": "l",
+      "w": "w17",
+      "e": {
+       "b": "expects-a-best-value-always",
+       "s": "mixes-up-largest-and-smallest",
+       "n": "gives-up-on-an-open-region"
+      }
+     },
+     {
+      "t": "x ≥ 0\ny ≥ 0\nP = −2x − y",
+      "g": "l",
+      "w": "w18",
+      "e": {
+       "b": "expects-a-best-value-always",
+       "s": "mixes-up-largest-and-smallest",
+       "n": "gives-up-on-an-open-region"
+      }
+     },
+     {
+      "t": "x ≤ 0\ny ≥ 1\ny ≤ 2\nP = x + y",
+      "g": "l",
+      "w": "w19",
+      "e": {
+       "b": "expects-a-best-value-always",
+       "s": "mixes-up-largest-and-smallest",
+       "n": "gives-up-on-an-open-region"
+      }
+     },
+     {
+      "t": "x ≥ 0\nx ≤ 4\ny ≤ 3\nP = x + 2y",
+      "g": "l",
+      "w": "w20",
+      "e": {
+       "b": "expects-a-best-value-always",
+       "s": "mixes-up-largest-and-smallest",
+       "n": "gives-up-on-an-open-region"
+      }
+     },
+     {
+      "t": "x ≥ 0\ny ≥ 0\nx + y ≥ 3\nP = −x − y",
+      "g": "l",
+      "w": "w21",
+      "e": {
+       "b": "expects-a-best-value-always",
+       "s": "mixes-up-largest-and-smallest",
+       "n": "gives-up-on-an-open-region"
+      }
+     },
+     {
+      "t": "x + y ≤ 7\nx ≤ 5\nP = x + y",
+      "g": "l",
+      "w": "w22",
+      "e": {
+       "b": "expects-a-best-value-always",
+       "s": "mixes-up-largest-and-smallest",
+       "n": "gives-up-on-an-open-region"
+      }
+     },
+     {
+      "t": "y ≤ x\nx ≤ 6\nP = x + y",
+      "g": "l",
+      "w": "w23",
+      "e": {
+       "b": "expects-a-best-value-always",
+       "s": "mixes-up-largest-and-smallest",
+       "n": "gives-up-on-an-open-region"
+      }
+     },
+     {
+      "t": "x ≥ 1\ny ≥ 1\nP = −x − y",
+      "g": "l",
+      "w": "w24",
+      "e": {
+       "b": "expects-a-best-value-always",
+       "s": "mixes-up-largest-and-smallest",
+       "n": "gives-up-on-an-open-region"
+      }
+     },
+     {
+      "t": "x ≥ 0\ny ≥ 0\nP = x − y",
+      "g": "n",
+      "w": "w25",
+      "e": {
+       "b": "expects-a-best-value-always",
+       "s": "expects-a-best-value-always",
+       "l": "expects-a-best-value-always"
+      }
+     },
+     {
+      "t": "x + y ≤ 6\nP = x",
+      "g": "n",
+      "w": "w26",
+      "e": {
+       "b": "expects-a-best-value-always",
+       "s": "expects-a-best-value-always",
+       "l": "expects-a-best-value-always"
+      }
+     },
+     {
+      "t": "y ≥ 1\ny ≤ 5\nP = x",
+      "g": "n",
+      "w": "w27",
+      "e": {
+       "b": "expects-a-best-value-always",
+       "s": "expects-a-best-value-always",
+       "l": "expects-a-best-value-always"
+      }
+     },
+     {
+      "t": "y ≥ 0\nP = x + y",
+      "g": "n",
+      "w": "w28",
+      "e": {
+       "b": "expects-a-best-value-always",
+       "s": "expects-a-best-value-always",
+       "l": "expects-a-best-value-always"
+      }
+     },
+     {
+      "t": "x ≥ 0\ny ≥ 0\nx + y ≥ 2\nP = 2x − 3y",
+      "g": "n",
+      "w": "w29",
+      "e": {
+       "b": "expects-a-best-value-always",
+       "s": "expects-a-best-value-always",
+       "l": "expects-a-best-value-always"
+      }
+     },
+     {
+      "t": "x ≤ 4\nP = x + y",
+      "g": "n",
+      "w": "w30",
+      "e": {
+       "b": "expects-a-best-value-always",
+       "s": "expects-a-best-value-always",
+       "l": "expects-a-best-value-always"
+      }
+     },
+     {
+      "t": "x ≤ 2\ny ≥ 3\nP = x + y",
+      "g": "n",
+      "w": "w31",
+      "e": {
+       "b": "expects-a-best-value-always",
+       "s": "expects-a-best-value-always",
+       "l": "expects-a-best-value-always"
+      }
+     },
+     {
+      "t": "y ≥ x\nP = y",
+      "g": "n",
+      "w": "w32",
+      "e": {
+       "b": "expects-a-best-value-always",
+       "s": "expects-a-best-value-always",
+       "l": "expects-a-best-value-always"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "set-up-solve-and-check",
+   "can": "solve",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "lp",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A shop bakes x breads and y cakes. A bread takes 1 hour, a cake 3 hours. There are 24 hours.",
+      "a": "x + 3y ≤ 24",
+      "no": {
+       "3x + y ≤ 24": "mixes-up-at-most-and-at-least",
+       "x + 3y ≥ 24": "mixes-up-at-most-and-at-least"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "x tables and y chairs. For each table at least 4 chairs have to be made.",
+      "a": "y ≥ 4x",
+      "no": {
+       "x ≥ 4y": "mixes-up-at-most-and-at-least",
+       "y ≤ 4x": "mixes-up-at-most-and-at-least"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "x small and y large boxes. At least 10 boxes are needed, at most 6 of them large.",
+      "a": "x + y ≥ 10, y ≤ 6",
+      "no": {
+       "x + y ≤ 10, y ≤ 6": "mixes-up-at-most-and-at-least",
+       "x + y ≥ 10, y ≥ 6": "mixes-up-at-most-and-at-least"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Corners: (0, 0), (0, 6), (4, 3), (5, 0). P = 3x + 2y",
+      "a": "at (4, 3)",
+      "no": {
+       "at (5, 0)": "walks-one-axis-only",
+       "at (0, 6)": "walks-one-axis-only"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Corners: (0, 0), (0, 6), (4, 3), (5, 0). P = x + 5y",
+      "a": "at (0, 6)",
+      "no": {
+       "at (4, 3)": "goes-by-one-number",
+       "at (5, 0)": "mixes-up-largest-and-smallest"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "x ≥ 0, y ≥ 0, x + y ≤ 8, x + 3y ≤ 12",
+      "a": "(6, 2)",
+      "no": {
+       "(2, 6)": "takes-a-point-outside",
+       "(8, 4)": "takes-a-point-outside"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "x ≥ 0, y ≥ 0, x + y ≤ 8, x + 3y ≤ 12",
+      "a": "No, it breaks x + 3y ≤ 12.",
+      "no": {
+       "Yes, two border lines cross there.": "takes-a-point-outside",
+       "Yes, for x and y are not negative.": "takes-a-point-outside"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "x ≥ 0, y ≥ 0, x + y ≤ 8, x + 3y ≤ 12\nP = 2x + 3y",
+      "a": "18",
+      "no": {
+       "16": "walks-one-axis-only",
+       "24": "takes-a-point-outside"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "x ≥ 0, y ≥ 0, x + y ≤ 8, x + 3y ≤ 12\nP = x + 3y",
+      "a": "on the whole edge (0, 4) to (6, 2)",
+      "no": {
+       "only at the corner (0, 4)": "overlooks-a-tie",
+       "only at the corner (6, 2)": "overlooks-a-tie"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "x ≥ 0, y ≥ 0, 2x + y ≥ 8, x + y ≥ 5\nCost K = 3x + 2y",
+      "a": "13",
+      "no": {
+       "16": "walks-one-axis-only",
+       "15": "walks-one-axis-only"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "x ≥ 0, y ≥ 0, 2x + y ≥ 8, x + y ≥ 5\nCost K = 3x + 2y",
+      "a": "There is none.",
+      "no": {
+       "16": "expects-a-best-value-always",
+       "13": "mixes-up-largest-and-smallest"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "x ≥ 0, y ≥ 0, x + y ≤ 3, x + y ≥ 5",
+      "a": "empty",
+      "no": {
+       "the strip between the two lines": "mixes-up-at-most-and-at-least",
+       "everything outside the strip": "mixes-up-at-most-and-at-least"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A cake brings $9, a bread $4.",
+      "a": "what each one uses up",
+      "no": {
+       "nothing: 9 is more than 4": "goes-by-one-number",
+       "the price of a mixed box": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "P = 4x + 5y is largest at a corner with P = 40.",
+      "a": "It misses the region.",
+      "no": {
+       "It cuts through the inside.": "expects-a-best-value-always",
+       "It touches one other corner.": "mixes-up-largest-and-smallest"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "(2, 3) lies inside a region, not on the border. P = 4x + 5y",
+      "a": "No, a small step right gives more.",
+      "no": {
+       "Yes, if it is the middle of the region.": "looks-inside-or-rounds-blindly",
+       "Yes, if P is steep enough.": "looks-inside-or-rounds-blindly"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Best corner: x = 3.5, y = 2. The things are chairs and tables.",
+      "a": "It must be checked again.",
+      "no": {
+       "Take x = 4: rounding is safe.": "looks-inside-or-rounds-blindly",
+       "Take (3, 2): that is best for sure.": "looks-inside-or-rounds-blindly"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "x, y ≥ 0, 2x + 3y ≤ 8, P = 2x + 3.1y; only whole numbers are allowed",
+      "a": "(1, 2)",
+      "no": {
+       "(0, 2)": "looks-inside-or-rounds-blindly",
+       "(4, 0)": "goes-by-one-number"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A corner gives the best plan: all 24 oven hours are used, and 5 of 30 pounds of flour are left.",
+      "a": "an extra oven hour",
+      "no": {
+       "an extra pound of flour": "goes-by-one-number",
+       "both equally": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Line 1: x + 2y ≤ 10, 3x + y ≤ 15, x, y ≥ 0\nLine 2: The two lines cross at (4, 3).\nLine 3: P = x + y is 7 there and 5 at both ends on the axes.",
+      "a": "Nothing is wrong.",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Line 1: 2x + y ≤ 6, x + 2y ≤ 6, x, y ≥ 0\nLine 2: Corners (0, 0), (3, 0), (0, 3), (6, 0), (2, 2)\nLine 3: P = 5x + y is largest at (6, 0), with 30.",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "takes-a-point-outside"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1: The corners give P = 0, 18, 24 and 24.\nLine 2: Two corners are best.\nLine 3: So there are exactly two best points.",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "overlooks-a-tie"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: x ≥ 0, y ≥ 0, y ≥ x − 2\nLine 2: The only corners are (0, 0) and (2, 0).\nLine 3: P = x + y is 0 and 2 there, so 2 is the largest value.",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "expects-a-best-value-always"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The region is given by x² + y² ≤ 25, P = 3x + 4y.",
+      "a": "No, this region has no corners.",
+      "no": {
+       "Yes, test the points on the axes.": "walks-one-axis-only",
+       "Yes, test the center (0, 0).": "looks-inside-or-rounds-blindly"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A condition is written x + y < 6 in place of ≤. P = x + y, x, y ≥ 0",
+      "a": "There is none.",
+      "no": {
+       "6": "expects-a-best-value-always",
+       "5": "looks-inside-or-rounds-blindly"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "slide-the-ruler",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "x breads and y cakes: 2x + 3y ≤ 12 (oven hours), x + y ≤ 5 (pounds of flour), P = 4x + 5y dollars",
+      "k": "20",
+      "a": "(0, 0): 0, (5, 0): 20, (3, 2): 22, (0, 4): 20"
+     },
+     {
+      "s": "x bags and y belts: x + y ≤ 9 (hours of sewing), 2x + y ≤ 14 (pieces of leather), P = 5x + 3y dollars",
+      "k": "15",
+      "a": "(0, 0): 0, (7, 0): 35, (5, 4): 37, (0, 9): 27"
+     },
+     {
+      "s": "x posters and y cards: 3x + y ≤ 15 (sheets), x + 2y ≤ 10 (hours), P = 2x + 3y dollars",
+      "k": "6",
+      "a": "(0, 0): 0, (5, 0): 10, (4, 3): 17, (0, 5): 15"
+     },
+     {
+      "s": "x lamps and y clocks: x + 3y ≤ 15 (hours), x + y ≤ 7 (cases), P = 3x + 5y dollars",
+      "k": "15",
+      "a": "(0, 0): 0, (7, 0): 21, (3, 4): 29, (0, 5): 25"
+     }
+    ]
+   },
+   "materials": "paper with squares; a ruler; a pencil",
+   "setup": "{s}\nx ≥ 0 and y ≥ 0",
+   "ask": "say in words what x, y and each condition mean | draw the border lines and mark the region | lay the ruler along the line P = {k}; slide it without turning until it is about to leave the region: which point does it touch last? | find that corner by calculating, not by reading it off | work out P at every corner and compare: {a} | change the goal so that another corner wins; test it with the ruler | would whole numbers change anything here?",
+   "watch": [
+    {
+     "see": "the ruler touches a point where your numbers give a smaller P",
+     "means": "the ruler has turned while sliding, or a line is drawn wrongly",
+     "next": "check two points of each border line"
+    },
+    {
+     "see": "a crossing point lies outside the region",
+     "means": "it is no corner",
+     "next": "test every crossing point in all conditions"
+    },
+    {
+     "see": "your new goal still has the same best corner",
+     "means": "the slope has not changed enough",
+     "next": "make one of the two profits five times as large"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "why-corners-are-enough",
+   "can": "explain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "P = 3x + 2y, as large as possible",
+      "d": "3 to the right and 2 up"
+     },
+     {
+      "g": "P = x − y, as large as possible",
+      "d": "1 to the right and 1 down"
+     },
+     {
+      "g": "P = 5y − x, as large as possible",
+      "d": "1 to the left and 5 up"
+     }
+    ]
+   },
+   "materials": "paper; a pencil",
+   "setup": "a feasible region that is closed on all sides, with the goal {g}",
+   "ask": "draw any closed region with straight edges and choose a point strictly inside | name a direction in which the goal grows; can you go a little that way and stay inside? what does this say about inside points? | now choose a point on an edge that is no corner; you may move both ways along the edge | explain why one of the two ways does not make the goal smaller | go on until you must stop: where are you? | what if the goal is the same all along the edge? | write the whole reason in three sentences | which step fails if the region is open on one side? | direction to compare: {d}",
+   "watch": [
+    {
+     "see": "you argue with one example",
+     "means": "that shows it for one region only",
+     "next": "use “any point inside” and “any edge”"
+    },
+    {
+     "see": "you say that only corners can be best",
+     "means": "a whole edge may be best; its corners are then best too",
+     "next": "choose a goal line parallel to an edge"
+    },
+    {
+     "see": "you find no gap for the open region",
+     "means": "along an open side you may never reach an end",
+     "next": "walk along the open side and watch the goal"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which side to shade": "systems-of-inequalities",
+  "more than two unknowns": "later topic (simplex method)",
+  "whole-number problems in general": "later topic"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Linear_programming"
+ ],
+ "lines": {
+  "ext": "x and y are real numbers. Which values does P reach on this region? Tap one. Then tap the check mark.",
+  "ext.w1": "The region is closed on every side. The largest value is 18, the smallest 0.",
+  "ext.w2": "The region is closed on every side. The largest value is 4, the smallest −8.",
+  "ext.w3": "The region is closed on every side. The largest value is 9, the smallest 3.",
+  "ext.w4": "The region is closed on every side. The largest value is 15, the smallest −7.",
+  "ext.w5": "The region is closed on every side. The largest value is 12, the smallest 0.",
+  "ext.w6": "The region is closed on every side. The largest value is 11, the smallest 0.",
+  "ext.w7": "The region is closed on every side. The largest value is 2, the smallest −4.",
+  "ext.w8": "The region is closed on every side. The largest value is 0, the smallest −6.",
+  "ext.w9": "P grows without end as you move out into the open side. The smallest value is 4.",
+  "ext.w10": "P grows without end as you move out into the open side. The smallest value is 0.",
+  "ext.w11": "P grows without end as you move out into the open side. The smallest value is 3.",
+  "ext.w12": "P grows without end as you move out into the open side. The smallest value is 23.",
+  "ext.w13": "P grows without end as you move out into the open side. The smallest value is 0.",
+  "ext.w14": "P grows without end as you move out into the open side. The smallest value is 1.",
+  "ext.w15": "P grows without end as you move out into the open side. The smallest value is 2.",
+  "ext.w16": "P grows without end as you move out into the open side. The smallest value is 7.",
+  "ext.w17": "P falls without end as you move out into the open side. The largest value is 8.",
+  "ext.w18": "P falls without end as you move out into the open side. The largest value is 0.",
+  "ext.w19": "P falls without end as you move out into the open side. The largest value is 2.",
+  "ext.w20": "P falls without end as you move out into the open side. The largest value is 10.",
+  "ext.w21": "P falls without end as you move out into the open side. The largest value is −3.",
+  "ext.w22": "P falls without end as you move out into the open side. The largest value is 7.",
+  "ext.w23": "P falls without end as you move out into the open side. The largest value is 12.",
+  "ext.w24": "P falls without end as you move out into the open side. The largest value is −2.",
+  "ext.w25": "There is an open direction in which P grows without end, and another in which it falls without end.",
+  "ext.w26": "There is an open direction in which P grows without end, and another in which it falls without end.",
+  "ext.w27": "There is an open direction in which P grows without end, and another in which it falls without end.",
+  "ext.w28": "There is an open direction in which P grows without end, and another in which it falls without end.",
+  "ext.w29": "There is an open direction in which P grows without end, and another in which it falls without end.",
+  "ext.w30": "There is an open direction in which P grows without end, and another in which it falls without end.",
+  "ext.w31": "There is an open direction in which P grows without end, and another in which it falls without end.",
+  "ext.w32": "There is an open direction in which P grows without end, and another in which it falls without end.",
+  "lp.i1": "Which condition fits? Tap one. Then tap the check mark.",
+  "lp.i1.why": "Hours for breads plus hours for cakes, at most 24.",
+  "lp.i2": "Which condition fits? Tap one. Then tap the check mark.",
+  "lp.i2.why": "Test it: 2 tables need 8 chairs or more, so (2, 8) must fit and (2, 7) must not.",
+  "lp.i3": "Which conditions fit, with x, y ≥ 0? Tap one. Then tap the check mark.",
+  "lp.i3.why": "At least is ≥, at most is ≤.",
+  "lp.i4": "Where is P largest? Tap one. Then tap the check mark.",
+  "lp.i4.why": "The values are 0, 12, 18 and 15.",
+  "lp.i5": "Where is P largest? Tap one. Then tap the check mark.",
+  "lp.i5.why": "The values are 0, 30, 19 and 5. In this goal y counts five times as much as x, so the highest corner wins.",
+  "lp.i6": "Which corner lies on both slanted lines? Tap one. Then tap the check mark.",
+  "lp.i6.why": "Subtract: 2y = 4, so y = 2 and x = 6.",
+  "lp.i7": "The lines x + y = 8 and x = 0 cross at (0, 8). Is it a corner? Tap one. Then tap the check mark.",
+  "lp.i7.why": "0 + 24 is over 12. Only crossing points that meet every condition are corners.",
+  "lp.i8": "What is the largest value of P? Tap one. Then tap the check mark.",
+  "lp.i8.why": "Corners (0, 0), (8, 0), (6, 2), (0, 4): the values are 0, 16, 18, 12.",
+  "lp.i9": "Where is P largest? Tap one. Then tap the check mark.",
+  "lp.i9.why": "Both corners give 12, and so does every point between them: the goal line runs along the border.",
+  "lp.i10": "What is the smallest cost? Tap one. Then tap the check mark.",
+  "lp.i10.why": "Corners (0, 8), (3, 2), (5, 0): 16, 13, 15.",
+  "lp.i11": "What is the largest cost? Tap one. Then tap the check mark.",
+  "lp.i11.why": "x and y may be as large as you like, so the cost has no upper end.",
+  "lp.i12": "What is the feasible region? Tap one. Then tap the check mark.",
+  "lp.i12.why": "No sum is at most 3 and at least 5. Then there is no solution at all.",
+  "lp.i13": "“So we should bake cakes only.” What is missing? Tap one. Then tap the check mark.",
+  "lp.i13.why": "If a cake needs three times the oven time of a bread, breads bring more per hour: 4 against 3.",
+  "lp.i14": "What does the line 4x + 5y = 41 do? Tap one. Then tap the check mark.",
+  "lp.i14.why": "A point of the region on it would have P = 41, more than the largest value.",
+  "lp.i15": "Can (2, 3) give the largest P? Tap one. Then tap the check mark.",
+  "lp.i15.why": "Inside you may go a little in every direction, so x can grow a little.",
+  "lp.i16": "What does the answer mean for whole pieces? Tap one. Then tap the check mark.",
+  "lp.i16.why": "(4, 2) may lie outside, and the best whole-number point may be somewhere else.",
+  "lp.i17": "Which point is best? Tap one. Then tap the check mark.",
+  "lp.i17.why": "The values are 8.2, 6.2 and 8. The corner (0, 8/3), with about 8.27, is not a whole-number point.",
+  "lp.i18": "What would help more? Tap one. Then tap the check mark.",
+  "lp.i18.why": "Flour is left over already. More of it changes nothing at this plan.",
+  "lp.i19": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "lp.i19.why": "4 + 6 = 10 and 12 + 3 = 15. The ends are (5, 0) and (0, 5).",
+  "lp.i20": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "lp.i20.why": "(6, 0) breaks 2x + y ≤ 6. Right is (3, 0) with 15.",
+  "lp.i21": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "lp.i21.why": "All points on the edge between the two give 24.",
+  "lp.i22": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "lp.i22.why": "The region is open. (10, 10) fits and gives 20.",
+  "lp.i23": "Does the rule about corners help here? Tap one. Then tap the check mark.",
+  "lp.i23.why": "The rule is for conditions with straight borders. Here (3, 4) gives 25, more than any point on an axis.",
+  "lp.i24": "What is the largest value of P? Tap one. Then tap the check mark.",
+  "lp.i24.why": "P comes as close to 6 as you like but never reaches it. That is why the borders have to belong to the region."
+ }
+}

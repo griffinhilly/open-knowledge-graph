@@ -1,0 +1,812 @@
+{
+ "topic": "vectors-in-rn-operations",
+ "learner": "self",
+ "understand": {
+  "vector": "a vector in ℝⁿ is a list of n real numbers in a fixed order; read it as a point, as a displacement or as data",
+  "ops": "add entry by entry (only with the same n); a scalar multiplies every entry",
+  "picture": "u + v: walk u, then v; −v turns around; cv is |c| times as long; u − v leads from the tip of v to the tip of u",
+  "combo": "a linear combination au + bv; which vectors can be reached that way?",
+  "laws": "the laws of numbers carry over because each entry is a number",
+  "limit": "adding needs a meaning too: entries with different units may not be mixed"
+ },
+ "can": {
+  "defined": {
+   "claim": "recognize",
+   "does": "tells whether an expression makes sense and where the result lives"
+  },
+  "work": {
+   "claim": "transfer",
+   "does": "calculates with vectors, solves for one and finds slips"
+  },
+  "walk": {
+   "claim": "produce",
+   "does": "draws linear combinations as walks and predicts the end"
+  },
+  "prove": {
+   "claim": "explain",
+   "does": "proves a law for every n"
+  }
+ },
+ "errors": {
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "claims-too-much": {
+   "looks": "takes more from the facts than they hold",
+   "suggests": "a true special case may have been taken for a rule",
+   "next": "look for one case in which the facts hold and the claim fails"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "adds-lists-of-different-length": {
+   "looks": "adds vectors of ℝ² and ℝ³, perhaps with a 0 put in",
+   "suggests": "the operation is defined for the same n only",
+   "next": "count the entries"
+  },
+  "rejects-what-is-allowed": {
+   "looks": "calls an expression meaningless although it is fine",
+   "suggests": "scalars may be negative, 0 or fractions",
+   "next": "work through it from the inside"
+  },
+  "names-the-wrong-space": {
+   "looks": "has the size of the result wrong",
+   "suggests": "sums and multiples keep the number of entries",
+   "next": "write one with letters"
+  },
+  "adds-a-number-to-a-vector": {
+   "looks": "adds a scalar to every entry, or multiplies one entry only",
+   "suggests": "a scalar multiplies all entries; adding it is not defined",
+   "next": "write out every entry"
+  },
+  "loses-a-sign": {
+   "looks": "drops a minus while multiplying or subtracting",
+   "suggests": "minus times minus is plus",
+   "next": "write the second vector with changed signs, then add"
+  },
+  "turns-the-difference-around": {
+   "looks": "takes u − v for v − u",
+   "suggests": "“from A to B” is B − A",
+   "next": "test: start plus difference has to give the end"
+  },
+  "adds-the-lengths": {
+   "looks": "takes the length of u + v for the sum of the lengths",
+   "suggests": "that holds only for the same direction",
+   "next": "draw the walk"
+  },
+  "ties-the-vector-to-a-place": {
+   "looks": "thinks that arrows in different places are different vectors",
+   "suggests": "only the entries count",
+   "next": "compare the steps across and up"
+  }
+ },
+ "tasks": [
+  {
+   "id": "does-it-make-sense",
+   "can": "defined",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "dfn",
+    "groups": {
+     "a": "a vector in ℝ³",
+     "b": "a vector in ℝ²",
+     "n": "not defined"
+    },
+    "items": [
+     {
+      "t": "2u + 3v",
+      "g": "a",
+      "w": "w1",
+      "e": {
+       "b": "names-the-wrong-space",
+       "n": "rejects-what-is-allowed"
+      }
+     },
+     {
+      "t": "u − v",
+      "g": "a",
+      "w": "w2",
+      "e": {
+       "b": "names-the-wrong-space",
+       "n": "rejects-what-is-allowed"
+      }
+     },
+     {
+      "t": "−4v",
+      "g": "a",
+      "w": "w3",
+      "e": {
+       "b": "names-the-wrong-space",
+       "n": "rejects-what-is-allowed"
+      }
+     },
+     {
+      "t": "0 · u",
+      "g": "a",
+      "w": "w4",
+      "e": {
+       "b": "names-the-wrong-space",
+       "n": "rejects-what-is-allowed"
+      }
+     },
+     {
+      "t": "(1/2)(u + v)",
+      "g": "a",
+      "w": "w5",
+      "e": {
+       "b": "names-the-wrong-space",
+       "n": "rejects-what-is-allowed"
+      }
+     },
+     {
+      "t": "u − (v − u)",
+      "g": "a",
+      "w": "w6",
+      "e": {
+       "b": "names-the-wrong-space",
+       "n": "rejects-what-is-allowed"
+      }
+     },
+     {
+      "t": "(2 + 5)v",
+      "g": "a",
+      "w": "w7",
+      "e": {
+       "b": "names-the-wrong-space",
+       "n": "rejects-what-is-allowed"
+      }
+     },
+     {
+      "t": "u + (−u)",
+      "g": "a",
+      "w": "w8",
+      "e": {
+       "b": "names-the-wrong-space",
+       "n": "rejects-what-is-allowed"
+      }
+     },
+     {
+      "t": "3(u − 2v) + v",
+      "g": "a",
+      "w": "w9",
+      "e": {
+       "b": "names-the-wrong-space",
+       "n": "rejects-what-is-allowed"
+      }
+     },
+     {
+      "t": "(3 · 2)u − v",
+      "g": "a",
+      "w": "w10",
+      "e": {
+       "b": "names-the-wrong-space",
+       "n": "rejects-what-is-allowed"
+      }
+     },
+     {
+      "t": "w + p",
+      "g": "b",
+      "w": "w11",
+      "e": {
+       "a": "names-the-wrong-space",
+       "n": "rejects-what-is-allowed"
+      }
+     },
+     {
+      "t": "5w − 2p",
+      "g": "b",
+      "w": "w12",
+      "e": {
+       "a": "names-the-wrong-space",
+       "n": "rejects-what-is-allowed"
+      }
+     },
+     {
+      "t": "−(w + p)",
+      "g": "b",
+      "w": "w13",
+      "e": {
+       "a": "names-the-wrong-space",
+       "n": "rejects-what-is-allowed"
+      }
+     },
+     {
+      "t": "0 · w + p",
+      "g": "b",
+      "w": "w14",
+      "e": {
+       "a": "names-the-wrong-space",
+       "n": "rejects-what-is-allowed"
+      }
+     },
+     {
+      "t": "w/3",
+      "g": "b",
+      "w": "w15",
+      "e": {
+       "a": "names-the-wrong-space",
+       "n": "rejects-what-is-allowed"
+      }
+     },
+     {
+      "t": "2(w − p) + 7p",
+      "g": "b",
+      "w": "w16",
+      "e": {
+       "a": "names-the-wrong-space",
+       "n": "rejects-what-is-allowed"
+      }
+     },
+     {
+      "t": "w − w",
+      "g": "b",
+      "w": "w17",
+      "e": {
+       "a": "names-the-wrong-space",
+       "n": "rejects-what-is-allowed"
+      }
+     },
+     {
+      "t": "(1 − 4)p",
+      "g": "b",
+      "w": "w18",
+      "e": {
+       "a": "names-the-wrong-space",
+       "n": "rejects-what-is-allowed"
+      }
+     },
+     {
+      "t": "w + p + w + p",
+      "g": "b",
+      "w": "w19",
+      "e": {
+       "a": "names-the-wrong-space",
+       "n": "rejects-what-is-allowed"
+      }
+     },
+     {
+      "t": "½(w − 3p)",
+      "g": "b",
+      "w": "w20",
+      "e": {
+       "a": "names-the-wrong-space",
+       "n": "rejects-what-is-allowed"
+      }
+     },
+     {
+      "t": "u + w",
+      "g": "n",
+      "w": "w21",
+      "e": {
+       "a": "adds-lists-of-different-length",
+       "b": "adds-lists-of-different-length"
+      }
+     },
+     {
+      "t": "u + 2",
+      "g": "n",
+      "w": "w22",
+      "e": {
+       "a": "adds-a-number-to-a-vector",
+       "b": "adds-a-number-to-a-vector"
+      }
+     },
+     {
+      "t": "3v − p",
+      "g": "n",
+      "w": "w23",
+      "e": {
+       "a": "adds-lists-of-different-length",
+       "b": "adds-lists-of-different-length"
+      }
+     },
+     {
+      "t": "(u + v) + w",
+      "g": "n",
+      "w": "w24",
+      "e": {
+       "a": "adds-lists-of-different-length",
+       "b": "adds-lists-of-different-length"
+      }
+     },
+     {
+      "t": "w − 1",
+      "g": "n",
+      "w": "w25",
+      "e": {
+       "a": "adds-a-number-to-a-vector",
+       "b": "adds-a-number-to-a-vector"
+      }
+     },
+     {
+      "t": "2(u − w)",
+      "g": "n",
+      "w": "w26",
+      "e": {
+       "a": "adds-lists-of-different-length",
+       "b": "adds-lists-of-different-length"
+      }
+     },
+     {
+      "t": "0 · u + w",
+      "g": "n",
+      "w": "w27",
+      "e": {
+       "a": "adds-lists-of-different-length",
+       "b": "adds-lists-of-different-length"
+      }
+     },
+     {
+      "t": "5 + 0 · v",
+      "g": "n",
+      "w": "w28",
+      "e": {
+       "a": "adds-a-number-to-a-vector",
+       "b": "adds-a-number-to-a-vector"
+      }
+     },
+     {
+      "t": "u − v − w",
+      "g": "n",
+      "w": "w29",
+      "e": {
+       "a": "adds-lists-of-different-length",
+       "b": "adds-lists-of-different-length"
+      }
+     },
+     {
+      "t": "(u + 1)·3",
+      "g": "n",
+      "w": "w30",
+      "e": {
+       "a": "adds-a-number-to-a-vector",
+       "b": "adds-a-number-to-a-vector"
+      }
+     },
+     {
+      "t": "w + p + v",
+      "g": "n",
+      "w": "w31",
+      "e": {
+       "a": "adds-lists-of-different-length",
+       "b": "adds-lists-of-different-length"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "walks-lists-and-slips",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "vec",
+    "items": [
+     {
+      "id": "i1",
+      "show": "u = (2, −1, 4), v = (0, 3, −5)",
+      "a": "(4, −5, 13)",
+      "no": {
+       "(4, 1, 3)": "loses-a-sign",
+       "(2, −4, 9)": "adds-a-number-to-a-vector"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "v = (6, −9, 0, 3)",
+      "a": "(−2, 3, 0, −1)",
+      "no": {
+       "(−2, −9, 0, 3)": "adds-a-number-to-a-vector",
+       "(2, −3, 0, 1)": "loses-a-sign"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A = (1, 2), B = (5, −1)",
+      "a": "(4, −3)",
+      "no": {
+       "(−4, 3)": "turns-the-difference-around",
+       "(6, 1)": "loses-a-sign"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The arrow (3, −2) is drawn from (4, 4).",
+      "a": "at (7, 2)",
+      "no": {
+       "at (3, −2)": "ties-the-vector-to-a-place",
+       "at (1, 6)": "loses-a-sign"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "One arrow goes from (0, 0) to (2, 5), another from (3, 1) to (5, 6).",
+      "a": "Yes, both are (2, 5).",
+      "no": {
+       "No, they start at different points.": "ties-the-vector-to-a-place",
+       "No, the second one is longer.": "ties-the-vector-to-a-place"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "u + x = (7, 0, 1) with u = (2, 5, 1)",
+      "a": "(5, −5, 0)",
+      "no": {
+       "(9, 5, 2)": "loses-a-sign",
+       "(−5, 5, 0)": "turns-the-difference-around"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "3x − (1, 4) = (5, 2)",
+      "a": "(2, 2)",
+      "no": {
+       "(6, 6)": "adds-a-number-to-a-vector",
+       "(4/3, −2/3)": "loses-a-sign"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "a(1, 0) + b(1, 1) = (5, 2)",
+      "a": "a = 3, b = 2",
+      "no": {
+       "a = 5, b = 2": "adds-a-number-to-a-vector",
+       "a = 2, b = 3": "turns-the-difference-around"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "a(1, 2) + b(2, 4)",
+      "a": "(3, 5)",
+      "no": {
+       "(−1, −2)": "rejects-what-is-allowed",
+       "(0, 0)": "rejects-what-is-allowed"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "v = (3, 1)",
+      "a": "(−6, −2)",
+      "no": {
+       "(−1.5, −0.5)": "loses-a-sign",
+       "(6, 2)": "loses-a-sign"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "v = (3, 1)",
+      "a": "(−1.5, −0.5)",
+      "no": {
+       "(4, 2)": "adds-a-number-to-a-vector",
+       "(1, 3)": "turns-the-difference-around"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "u and v are vectors in the plane, both of length 5.",
+      "a": "anything from 0 to 10",
+      "no": {
+       "exactly 10": "adds-the-lengths",
+       "exactly 5": "adds-the-lengths"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You walk (3, 0), then (0, 4).",
+      "a": "5",
+      "no": {
+       "7": "adds-the-lengths",
+       "12": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "u − v is drawn with u and v starting at one point.",
+      "a": "from the tip of v to the tip of u",
+      "no": {
+       "from the tip of u to the tip of v": "turns-the-difference-around",
+       "from the start to the middle": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Prices of three goods: p = (2, 5, 1). All prices rise by 10 percent.",
+      "a": "1.1p",
+      "no": {
+       "p + 0.1": "adds-a-number-to-a-vector",
+       "p + (10, 10, 10)": "adds-a-number-to-a-vector"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Sales in 4 shops: Monday m, Tuesday t, both in ℝ⁴.",
+      "a": "the mean of the two days, per shop",
+      "no": {
+       "the mean over the four shops": "names-the-wrong-space",
+       "half of the shops": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "One list: (age, height, weight). Another: (height, age, weight).",
+      "a": "The entries do not match.",
+      "no": {
+       "They have different lengths.": "adds-lists-of-different-length",
+       "Nothing: both lie in ℝ³.": "rejects-what-is-allowed"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "u + v = v + u in ℝ⁵⁰",
+      "a": "In each entry two numbers are added.",
+      "no": {
+       "It is true in the plane, so it is true in ℝ⁵⁰.": "may-be-guessing",
+       "It has been checked for many vectors.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "c · v = 0 (the zero vector)",
+      "a": "c = 0 or v = 0",
+      "no": {
+       "c = 0 and v = 0": "claims-too-much",
+       "only c = 0": "claims-too-much"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The zero vector of ℝ³ and the number 0",
+      "a": "No, one is a list of three zeros.",
+      "no": {
+       "Yes, both are nothing.": "names-the-wrong-space",
+       "Yes, for u + 0 = u with both.": "adds-a-number-to-a-vector"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1: u = (1, −2), v = (4, 3)\nLine 2: 3u − 2v = (3, −6) − (8, 6)\nLine 3: = (−5, 0)",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "loses-a-sign"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: 2(1, 3, −1) + (0, −4, 5)\nLine 2: = (2, 6, −2) + (0, −4, 5)\nLine 3: = (2, 2, 3)",
+      "a": "Nothing is wrong.",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: From P = (2, 7) to Q = (−1, 3)\nLine 2: the vector is P − Q = (3, 4).\nLine 3: Its length is 5.",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-wrong-slip",
+       "Nothing is wrong.": "turns-the-difference-around"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-do-you-end-up",
+   "can": "walk",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "u": "(2, 1)",
+      "v": "(−1, 2)",
+      "r": "(5, 0)",
+      "g": "(3, 4)",
+      "s": "a = 2, b = 1"
+     },
+     {
+      "u": "(1, 3)",
+      "v": "(2, −1)",
+      "r": "(0, 7)",
+      "g": "(5, 1)",
+      "s": "a = 1, b = 2"
+     },
+     {
+      "u": "(3, 0)",
+      "v": "(1, 2)",
+      "r": "(5, −2)",
+      "g": "(4, −4)",
+      "s": "a = 2, b = −2"
+     },
+     {
+      "u": "(1, 1)",
+      "v": "(1, −2)",
+      "r": "(1, 4)",
+      "g": "(1, 7)",
+      "s": "a = 3, b = −2"
+     }
+    ]
+   },
+   "materials": "paper with squares; a pencil; a ruler",
+   "setup": "u = {u}, v = {v}",
+   "ask": "mark a start point; draw u and v from it | guess where 2u − v ends; mark the guess | walk it: u, u again, then v turned around; draw each arrow from the tip of the last one | calculate 2u − v and compare with your drawing: {r} | walk −v + 2u, in the other order: same end? | find a and b so that a · u + b · v ends at {g}: first by drawing, then by calculating ({s}) | is there any point of the plane that you cannot reach with u and v? say why",
+   "watch": [
+    {
+     "see": "all arrows start at the same point",
+     "means": "then you have drawn them side by side, not a walk",
+     "next": "put the tail of the next arrow at the tip of the last one"
+    },
+    {
+     "see": "the drawing and the calculation differ",
+     "means": "most often v was not turned around, or a minus is lost",
+     "next": "compare one step across and one step up at a time"
+    },
+    {
+     "see": "you doubt that every point can be reached",
+     "means": "u and v do not lie on one line here, so two equations with one solution each time",
+     "next": "write the two equations for a and b"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-entry-is-enough",
+   "can": "prove",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "u + v = v + u",
+      "w": "a + b = b + a"
+     },
+     {
+      "l": "c(u + v) = cu + cv",
+      "w": "c(a + b) = ca + cb"
+     },
+     {
+      "l": "(c + d)u = cu + du",
+      "w": "(c + d)a = ca + da"
+     },
+     {
+      "l": "c(du) = (cd)u",
+      "w": "c(da) = (cd)a"
+     }
+    ]
+   },
+   "materials": "paper; a pencil",
+   "setup": "the law: {l}, for all vectors of ℝⁿ",
+   "ask": "test it with numbers of your own in ℝ³ | say why the test proves nothing | now write uᵢ for the i-th entry of u, where i stands for any place from 1 to n | write the i-th entry of the left side, then of the right side | which law of numbers makes them equal? ({w}) | finish: “this holds for every i, so …” | where did you use how large n is?",
+   "watch": [
+    {
+     "see": "you wrote out three entries and stopped",
+     "means": "this proves the law for ℝ³ only",
+     "next": "one line with i covers every place at once"
+    },
+    {
+     "see": "you used the law for vectors as your reason",
+     "means": "that is what you want to prove",
+     "next": "the reason has to be about numbers"
+    },
+    {
+     "see": "you found no place where n matters",
+     "means": "right: that is why the laws hold in every ℝⁿ",
+     "next": "say this in one sentence"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "length and angle": "vector-norms, dot-product",
+  "adding matrices": "matrix-operations",
+  "proof of all eight axioms": "vector-spaces"
+ },
+ "sources": [
+  "https://textbooks.math.gatech.edu/ila/vectors.html"
+ ],
+ "lines": {
+  "dfn": "u and v are vectors in ℝ³, w and p are vectors in ℝ². What is the expression? Tap one. Then tap the check mark.",
+  "dfn.w1": "Two vectors of ℝ³ are stretched and added.",
+  "dfn.w2": "Both have three entries.",
+  "dfn.w3": "A negative scalar is allowed: every entry times −4.",
+  "dfn.w4": "The result is the zero vector (0, 0, 0), not the number 0.",
+  "dfn.w5": "First a sum in ℝ³, then half of it.",
+  "dfn.w6": "The inner difference lies in ℝ³, and so does the outer one.",
+  "dfn.w7": "2 + 5 is a number, and it multiplies a vector.",
+  "dfn.w8": "This is the zero vector of ℝ³.",
+  "dfn.w9": "All parts have three entries.",
+  "dfn.w10": "3 · 2 is a number, and 6u − v lies in ℝ³.",
+  "dfn.w11": "Two entries plus two entries.",
+  "dfn.w12": "Both have two entries.",
+  "dfn.w13": "The sum in ℝ², turned around.",
+  "dfn.w14": "0 · w is the zero vector of ℝ², so this is p.",
+  "dfn.w15": "Dividing by 3 is multiplying by 1/3.",
+  "dfn.w16": "All parts have two entries.",
+  "dfn.w17": "The zero vector (0, 0), not the number 0.",
+  "dfn.w18": "1 − 4 = −3 is a number and multiplies p.",
+  "dfn.w19": "The same as 2w + 2p.",
+  "dfn.w20": "A difference in ℝ², then half of it.",
+  "dfn.w21": "Three entries and two: there is no partner for the third.",
+  "dfn.w22": "A vector plus a number is not defined.",
+  "dfn.w23": "3v has three entries, p has two.",
+  "dfn.w24": "u + v lies in ℝ³, w in ℝ².",
+  "dfn.w25": "A vector minus a number is not defined.",
+  "dfn.w26": "The inner difference is not defined, so the 2 does not help.",
+  "dfn.w27": "0 · u is the zero vector of ℝ³ and has three entries.",
+  "dfn.w28": "0 · v is a vector. A number plus a vector is not defined.",
+  "dfn.w29": "u − v has three entries, w has two.",
+  "dfn.w30": "u + 1 is not defined.",
+  "dfn.w31": "w + p has two entries, v has three.",
+  "vec.i1": "What is 2u − v? Tap one. Then tap the check mark.",
+  "vec.i1.why": "(4, −2, 8) − (0, 3, −5). Minus −5 is plus 5.",
+  "vec.i2": "What is −(1/3)v? Tap one. Then tap the check mark.",
+  "vec.i2.why": "Every entry times −1/3.",
+  "vec.i3": "Which vector leads from A to B? Tap one. Then tap the check mark.",
+  "vec.i3.why": "B − A = (5 − 1, −1 − 2). Check: (1, 2) + (4, −3) = (5, −1).",
+  "vec.i4": "Where is its tip? Tap one. Then tap the check mark.",
+  "vec.i4.why": "Start plus vector: (4 + 3, 4 − 2).",
+  "vec.i5": "Do they show the same vector? Tap one. Then tap the check mark.",
+  "vec.i5.why": "5 − 3 = 2 and 6 − 1 = 5.",
+  "vec.i6": "What is x? Tap one. Then tap the check mark.",
+  "vec.i6.why": "x = (7, 0, 1) − u.",
+  "vec.i7": "What is x? Tap one. Then tap the check mark.",
+  "vec.i7.why": "3x = (6, 6), so x = (2, 2).",
+  "vec.i8": "What are a and b? Tap one. Then tap the check mark.",
+  "vec.i8.why": "The second entry gives b = 2, and then a + 2 = 5.",
+  "vec.i9": "Which vector cannot be reached? Tap one. Then tap the check mark.",
+  "vec.i9.why": "Both point along one line. All sums have the form (t, 2t), and 5 is not twice 3.",
+  "vec.i10": "Which vector points the opposite way and is twice as long? Tap one. Then tap the check mark.",
+  "vec.i10.why": "−2 turns it around and doubles it.",
+  "vec.i11": "Which vector is parallel to v? Tap one. Then tap the check mark.",
+  "vec.i11.why": "It is −1/2 times v. Adding 1 to both entries changes the direction.",
+  "vec.i12": "What can the length of u + v be? Tap one. Then tap the check mark.",
+  "vec.i12.why": "Same direction 10, opposite directions 0, all else in between. (3, 4) + (3, −4) = (6, 0) has length 6.",
+  "vec.i13": "How far are you from the start in a straight line? Tap one. Then tap the check mark.",
+  "vec.i13.why": "The sum is (3, 4), and √(9 + 16) = 5.",
+  "vec.i14": "From where to where does u − v lead? Tap one. Then tap the check mark.",
+  "vec.i14.why": "v + (u − v) = u: go along v first, then the difference brings you to u.",
+  "vec.i15": "Which one gives the new prices? Tap one. Then tap the check mark.",
+  "vec.i15.why": "Each price is multiplied by 1.1: (2.2, 5.5, 1.1).",
+  "vec.i16": "What does (m + t)/2 show? Tap one. Then tap the check mark.",
+  "vec.i16.why": "The operation works in each entry, so there is one mean for each shop.",
+  "vec.i17": "Someone adds the two lists. What is wrong? Tap one. Then tap the check mark.",
+  "vec.i17.why": "The calculation is defined, but age plus height means nothing. Same place has to mean same thing.",
+  "vec.i18": "Why is this true? Tap one. Then tap the check mark.",
+  "vec.i18.why": "The i-th entries are uᵢ + vᵢ and vᵢ + uᵢ, equal for every i.",
+  "vec.i19": "What follows? Tap one. Then tap the check mark.",
+  "vec.i19.why": "If c is not 0, divide each entry by c: every entry of v is 0.",
+  "vec.i20": "Are they the same? Tap one. Then tap the check mark.",
+  "vec.i20.why": "u + (0, 0, 0) = u. Adding the number 0 to a vector is not defined.",
+  "vec.i21": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "vec.i21.why": "−6 − 6 = −12, so (−5, −12).",
+  "vec.i22": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "vec.i22.why": "2 + 0, 6 − 4, −2 + 5.",
+  "vec.i23": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "vec.i23.why": "Q − P = (−3, −4). The length would not show the slip."
+ }
+}

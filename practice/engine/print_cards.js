@@ -8,7 +8,7 @@ const DIR = path.join(__dirname, '..'), load = (f) => JSON.parse(fs.readFileSync
 const args = process.argv.slice(2), opt = (n, d) => { const a = args.find((x) => x.startsWith(`--${n}=`)); return a ? a.split('=')[1] : d; };
 const draws = +opt('draws', 4), out = opt('out', ''), asked = args.filter((a) => !a.startsWith('--'));
 const ids = asked.length ? asked : fs.readdirSync(path.join(DIR, 'text')).filter((f) => f !== '_shared.json' && f.endsWith('.json')).map((f) => f.slice(0, -5));
-const fill = (s, v) => s.replace(/\{(\w+)\}/g, (m, k) => (k in v ? v[k] : m)).replace(/(^|\.{3}\s+|[.?!]\s+["“]?)([a-z])/g, (m, a, b, at, s) => (a.startsWith('...') || a[0] === '!' && /(\d|\b[nkr])$/.test(s.slice(0, at)) ? m : a + b.toUpperCase()));
+const fill = (s, v) => s.replace(/\{(\w+)\}/g, (m, k) => (k in v ? v[k] : m)).replace(/(^|\.{3}\s+|[.?!]\s+["“]?)((?!(?:sin|cos|tan|log|ln|lim|det|xy|ab|bc|ac|dx|dy|ax|bx|cx|mx|kx)(?![a-z])|[a-z]{1,2}[²³⁴ⁿ₀-₉]|[a-z]+\()[a-z](?=[a-z'’])|a(?= (?:\d+ [a-z]|[A-Z]-|(?!(?:and|or|is|has|stands|becomes|would|must|can|cannot|was|goes|does|gives|grows|plus(?! sign)|times|minus(?! number)|counts|comes|means|to|in|not|from|by|with|for|on|at|of|as|lies|drops|falls|stays|tells|may|will|ax|bx)\b)[A-Za-z]{2})))/g, (m, a, b, at, s) => (a.startsWith('...') || a[0] === '!' && /(\d|\b[nkr])$/.test(s.slice(0, at)) ? m : a + b.toUpperCase()));
 
 for (const id of ids) {
   const S = load(path.join(DIR, 'specs', id + '.json')), X = load(path.join(DIR, 'text', id + '.json')), L = [`# ${X.title}  (${id})`, X.intro || ''];

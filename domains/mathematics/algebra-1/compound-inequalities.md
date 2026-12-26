@@ -19,61 +19,89 @@ status: validated
 # Compound Inequalities
 
 ## Core Idea
-A compound inequality combines two inequalities using "and" or "or." An "and" compound inequality (e.g., −3 < x < 7, or equivalently x > −3 AND x < 7) has solutions that satisfy both conditions simultaneously — the intersection. An "or" compound inequality (e.g., x < −2 OR x > 5) has solutions that satisfy at least one condition — the union. On a number line, "and" produces a segment between two values, while "or" produces two rays pointing outward. Compound inequalities model real-world constraints like temperature ranges, acceptable measurements, and eligibility criteria.
+A compound inequality joins two inequalities with “and” or “or”. With “and”, both must be true. The pair x > −3 and x < 7 is written −3 < x < 7, one piece of the number line. With “or”, at least one must be true, as in the two pieces x < −2 or x > 5. “And” may leave no number at all, and “or” may take in every number.
 
 ## How It's Best Learned
-Solve each part of the compound inequality separately, then combine on a number line. For "and" inequalities, practice the shorthand notation (−3 < x < 7) and solving all three parts simultaneously. For "or" inequalities, emphasize that the solution is everything in either region. Use interval notation as an alternative representation. Test values to verify solutions.
+1. Draw x > −3 above a number line and x < 7 below it. Where both lie is “and”.
+2. Write it in short: −3 < x < 7.
+3. Solve “−3 < 2x + 1 < 7”. Take 1 from all three parts, then halve all three: −2 < x < 3.
+4. Test 0, which fits, and 4, which does not.
+5. Draw “x < −2 or x > 5”. Color everything that either part covers.
+6. Try “x > 7 and x < 3”. Is there a number? Then try the same parts with “or”.
+
+If you get stuck, split the chain into two inequalities. Solve them one at a time.
 
 ## Common Misconceptions
-- Confusing "and" with "or" — "and" narrows the solution, "or" widens it.
-- Writing an "and" inequality as x > 7 AND x < −3, which has no solution (empty set), and not recognizing it as impossible.
-- Solving −3 < 2x + 1 < 7 by only solving one side of the inequality.
+- “7 < x < 3 is fine.” No number is above 7 and below 3. The two outer numbers must fit together.
+- “x < 2 or x > 6 is 6 < x < 2.” Two pieces cannot be written as one chain.
+- “In −3 < 2x + 1 < 7 I take 1 from the right side.” Take it from all three parts.
+- The word “or” does not mean only one of them. Both is fine too.
+- “−6 < −3x < 9 gives 2 < x < −3.” Both signs turn, so the answer is −3 < x < 2.
 
 ## Questions
 
 ```yaml
-- question: "A machine is safe to operate only when the temperature is above −5°C and below 40°C. Which compound inequality correctly represents the safe operating range?"
+- question: "A machine is safe above −5 °C and below 40 °C. Which line says this?"
   type: multiple-choice
   options:
-    - "T < −5 OR T > 40"
-    - "T > −5 OR T < 40"
-    - "T > −5 AND T < 40, equivalently written −5 < T < 40"
-    - "T < −5 AND T > 40"
-  answer: 2
-  explanation: "Both conditions must hold simultaneously — the temperature must be above −5 AND below 40. This is an 'and' (intersection) compound inequality, graphed as a segment between the two endpoints. Option A represents the unsafe shutdown range. Option B uses 'or' which would mean 'any temperature except exactly −5 or exactly 40' — almost all temperatures. Option D is logically impossible (nothing is simultaneously less than −5 and greater than 40)."
+    - "T < −5 or T > 40"
+    - "−5 < T < 40"
+    - "T > −5 or T < 40"
+    - "T < −5 and T > 40"
+  answer: 1
+  explanation: "Both conditions must hold. “T < −5 or T > 40” is when it is not safe. “T > −5 or T < 40” is true at each temperature, and “T < −5 and T > 40” is never true."
 
-- question: "Solving a compound 'and' inequality yields x > 8 AND x < 3. What is the solution set?"
+- question: "You end with x > 8 and x < 3. What are the solutions?"
   type: multiple-choice
   options:
     - "3 < x < 8"
-    - "x < 3 OR x > 8"
-    - "All real numbers"
-    - "No solution (empty set)"
+    - "x < 3 or x > 8"
+    - "every number"
+    - "There are none."
   answer: 3
-  explanation: "No number can simultaneously be greater than 8 and less than 3. The 'and' requires both conditions to be true at once, but these two constraints are mutually exclusive — there is no overlap. This is an empty set. Option A reverses the direction of both inequalities into a valid range, which is a common error. Recognizing impossible 'and' constraints is a key skill; it reveals the underlying logic of intersection."
+  explanation: "A number above 8 is not below 3. The two stretches do not overlap."
 
-- question: "An 'or' compound inequality can have a solution set that includes every real number."
+- question: "An inequality with “or” can be true for every number."
   type: true-false
   answer: true
-  explanation: "If an 'or' inequality produces two overlapping or covering conditions — for example, x < 10 OR x > 2 — then every real number satisfies at least one condition (any number is either less than 10, or greater than 2, or both). The union can expand to cover the entire number line. This edge case illustrates that 'or' can only widen a solution set, never narrow it."
+  explanation: "Take x < 10 or x > 2. A number that is not below 10 is above 2 for sure. Numbers such as 5 fit both."
 
-- question: "An 'and' compound inequality always has at least one solution."
+- question: "An inequality with “and” always has at least one solution."
   type: true-false
   answer: false
-  explanation: "An 'and' compound inequality requires both conditions to hold simultaneously — which may be impossible. For example, x > 7 AND x < 3 has no solution because no number satisfies both constraints. The intersection of two non-overlapping ranges is the empty set. This is why solving each part of an 'and' compound inequality and checking whether the regions actually overlap is a necessary step."
+  explanation: "The pair x > 7 and x < 3 has none, because the stretches do not overlap."
 
-- question: "Explain the difference between 'and' and 'or' compound inequalities in terms of what kind of solution set each produces."
+- question: "What is the difference between “and” and “or” on the number line?"
   type: short-answer
-  answer: "'And' means both conditions must be true simultaneously — the solution set is the intersection of the two individual solution sets. On a number line, this looks like a segment between two values (or is empty if the conditions conflict). 'Or' means at least one condition must be true — the solution set is the union of the two individual solution sets. On a number line, this typically looks like two outward-pointing rays with a gap in between (or all real numbers if the regions overlap)."
-  explanation: "'And' narrows — it can only produce a solution set smaller than or equal to either individual inequality. 'Or' widens — it can only produce a solution set larger than or equal to either individual inequality. The logical connective determines the fundamental shape of the solution, which is why misreading 'and' as 'or' (or vice versa) produces a dramatically wrong answer, not just a minor error."
+  answer: "“And” keeps only what lies in both stretches. “Or” takes in all that lies in at least one."
+  explanation: "“And” can only make a stretch smaller or leave it as it is, down to nothing. “Or” can only make it larger or leave it, up to the whole line."
 ```
 
 ## Explainer
 
-You already know how to solve a single inequality — you isolate the variable and flip the sign when multiplying or dividing by a negative. A **compound inequality** simply chains two of those constraints together and asks: when are both (or at least one) true at the same time?
+Sometimes one number has to meet two conditions. A compound inequality joins them with “and” or “or”.
 
-The word "and" means **intersection**: both conditions must hold simultaneously. If a thermometer must read above 0°C but below 100°C to register liquid water, that is an "and" statement — 0 < T < 100. On a number line, this looks like a segment with two endpoints: you shade only the region between the two boundaries. When you solve a three-part inequality like −3 < 2x + 1 < 7, you are really solving two inequalities at once: 2x + 1 > −3 and 2x + 1 < 7. The efficient approach is to operate on all three parts simultaneously — subtract 1 from all three, then divide all three by 2 — keeping the variable trapped in the middle.
+With “and”, both must hold. On the number line you keep only the overlap of the two stretches. The school word for this is intersection.
 
-The word "or" means **union**: either condition is enough. If a machine shuts off when the temperature is too low (below −10°C) or too high (above 80°C), the shutdown condition is an "or" statement. On a number line, this produces two rays pointing outward from the two boundary values, with a gap in the middle. Note that an "or" solution set is always at least as large as an "and" solution set — it can never be narrower.
+With “or”, at least one must hold. You keep all that lies in either stretch, and both is fine too. The school word is union.
 
-A useful sanity check: if an "and" compound inequality forces x to be simultaneously greater than 7 and less than 3, that is an **empty set** — no number satisfies both at once, and the solution is "no solution." Conversely, if an "or" compound inequality gives x < 10 or x > 2, you should recognize that every real number satisfies at least one condition, giving the solution "all real numbers." These edge cases reveal the underlying logic: "and" can collapse to nothing, and "or" can expand to everything.
+A chain such as “1 ≤ 5 − 2x < 9” always means “and”. Here is how to solve it.
+
+Take 5 from all three parts:
+−4 ≤ −2x < 4
+
+Divide all three by −2. Dividing by a negative number turns both signs around:
+2 ≥ x > −2
+
+Write it from small to large:
+−2 < x ≤ 2
+
+Now check some numbers. For 2 the middle is 5 − 4 = 1, which is allowed. For −2 it is 5 + 4 = 9, which is not below 9. For 0 it is 5, which fits. For 3 it is −1, which does not.
+
+In a drawing, put an open circle at −2 and a filled circle at 2. Color the piece between them.
+
+An alarm that rings below 1 °C or above 7 °C needs “or”. Its solutions are two pieces. You cannot write them as one chain, so write both parts with the word “or”. At 4 °C it is quiet, because 4 is in neither piece. At 9 °C it rings, because 9 > 7.
+
+Two cases can surprise you. “x > 7 and x < 3” has no solution, because no number is in both stretches. “x < 10 or x > 2” is true for every number.
+
+Test each answer before you trust it. Try one number inside your piece, one outside, and each end. The ends tell you whether a circle is open or filled.

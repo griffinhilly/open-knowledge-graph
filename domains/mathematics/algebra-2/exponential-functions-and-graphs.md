@@ -22,45 +22,77 @@ status: validated
 # Exponential Functions and Graphs
 
 ## Core Idea
-An exponential function has the form f(x) = a*b^x where b > 0, b != 1. If b > 1, the function models exponential growth; if 0 < b < 1, exponential decay. Key features: the graph passes through (0, a), has a horizontal asymptote at y = 0, is always positive (for a > 0), and increases/decreases without bound. Exponential functions grow faster than any polynomial for large x. Transformations shift, stretch, and reflect the basic curve.
+In an exponential function, x stands in the exponent: y = a · bˣ. The base b is above 0 and is not 1. Each step of 1 in x multiplies y by b. The number a is the start, the value at x = 0.
+
+For a start above 0, a base above 1 grows. A base between 0 and 1 shrinks. The shrinking side comes closer and closer to the x-axis and never reaches it. Such a line is called an asymptote.
 
 ## How It's Best Learned
-Graph y = 2^x and y = (1/2)^x as parent functions. Apply transformations. Compare growth rates by graphing y = x^2 and y = 2^x on the same axes. Discuss real-world contexts: population growth, radioactive decay, compound interest. Introduce the natural base e as a special exponential base.
+1. Make a table for y = 2ˣ with x from −3 to 4. You get 1/8, 1/4, 1/2, 1, 2, 4, 8 and 16.
+2. Draw the points and join them with a smooth curve.
+3. Write under the table what happens at each step: times 2.
+4. Do the same for y = (1/2)ˣ: 8, 4, 2, 1, 1/2, 1/4, 1/8, 1/16. The two curves are mirror images of each other.
+5. Change the start to y = 3 · 2ˣ. See which point moved to (0, 3).
+6. Compare 2ˣ with x² for x from 1 to 6: 2, 4, 8, 16, 32, 64 and 1, 4, 9, 16, 25, 36.
+
+If you are stuck, divide each value by the one before it. Is it always the same number?
 
 ## Common Misconceptions
-- Confusing exponential growth (b^x) with polynomial growth (x^b).
-- Thinking the graph touches or crosses the x-axis (it approaches but never reaches the horizontal asymptote).
-- Not recognizing that (1/2)^x = 2^(-x) (decay is growth reflected).
-- Thinking b must be an integer.
+- “2ˣ and x² are the same kind of growth.” In x² the base changes, and in 2ˣ the exponent changes. At x = 10 they give 100 and 1,024.
+- “The curve touches the x-axis in the end.” The values 1/2, 1/4, 1/8 and so on never become 0.
+- “A negative x gives a negative value.” The power 2⁻³ is 1/8.
+- “4 · 3² is 12².” The power comes first: 4 · 9 = 36.
+- “10% less each year means times 0.1.” There is 90% left, so multiply by 0.9.
 
 ## Questions
 
 ```yaml
-- question: "The graph of f(x) = 3^x gets closer and closer to the x-axis as x decreases toward negative infinity. What does this tell you about the x-axis?"
+- question: "What does the graph of y = 3ˣ do far to the left?"
   type: multiple-choice
-  options: ["The x-axis is a vertical asymptote of the function", "The x-axis is a horizontal asymptote the graph never actually reaches", "The graph eventually crosses the x-axis at a very negative x value", "The function becomes zero when x is sufficiently negative"]
+  options:
+    - "It reaches the x-axis and stays on it for good"
+    - "It comes near the x-axis but never meets it"
+    - "It goes below the x-axis and falls"
+    - "It turns around and rises again"
   answer: 1
-  explanation: "For f(x) = 3^x, as x → -∞, f(x) → 0 from above but never equals 0, because 3 raised to any power is always positive. The x-axis (y = 0) is a horizontal asymptote: the graph approaches it indefinitely but never touches or crosses it. This is a fundamental feature of all exponential functions with positive base — the output is always positive."
+  explanation: "The values 3⁻¹ = 1/3, 3⁻² = 1/9 and so on get smaller but never reach 0. The x-axis is the line that the curve comes near. It is a horizontal asymptote. The curve never turns, since every step left divides by 3."
 
-- question: "The functions f(x) = (1/2)^x and g(x) = 2^(-x) are different exponential functions with different growth behaviors."
+- question: "The rules y = (1/2)ˣ and y = 2⁻ˣ give different values."
   type: true-false
   answer: false
-  explanation: "(1/2)^x = (2^(-1))^x = 2^(-x) by exponent rules. They are the same function. This also reveals a general principle: exponential decay (base between 0 and 1) is the same as growth with a negative exponent. The graph of decay is the reflection of the growth curve across the y-axis."
+  explanation: "Since 1/2 is 2⁻¹, (1/2)ˣ is the same as 2⁻ˣ. At x = 3 both give 1/8."
 
-- question: "Why does an exponential function like 2^x eventually outgrow any polynomial function like x^100, even though x^100 seems enormous?"
+- question: "At x = 5, x² is 25 and 2ˣ is 32. Why does 2ˣ run away from x² after that?"
   type: short-answer
-  answer: "In a polynomial, the base grows while the exponent is fixed. In an exponential, the exponent grows while the base is fixed. As x increases, the exponent in 2^x keeps increasing, causing the function to repeatedly multiply by 2 — so it compounds indefinitely. A polynomial grows by adding increasingly large terms, but an exponential grows by multiplying, which dominates for large enough x."
-  explanation: "The key distinction is what role x plays. In x^100, x is the base — it grows, but each increase only adds one more factor. In 2^x, x is the exponent — each unit increase multiplies the entire previous value by 2. Compounding multiplication always overtakes polynomial growth eventually, no matter how large the polynomial's degree."
+  answer: "Each step doubles 2ˣ. The square of x also grows, but its factor from step to step gets smaller. From 10² to 11² it is only 1.21. So 2ˣ gains more and more."
+  explanation: "From 100 to 121 is less than one and a half times as much. At x = 10 it is 1,024 against 100."
 ```
 
 ## Explainer
 
-You already know how to work with expressions like 2³ or 5⁴ from your study of exponent rules. An exponential *function* takes that idea and lets the exponent be a variable: f(x) = 2^x means the base is fixed at 2 and x — the input — is the exponent. This flip in roles is what makes exponential functions behave so differently from polynomials like x² or x³, where x is the base.
+Fold a sheet of paper in half, then again and again. You get 1, 2, 4, 8, 16 layers.
 
-The graph of f(x) = b^x has several features that follow directly from the algebra. When x = 0, any nonzero base raised to the 0 power equals 1, so the graph always passes through (0, 1). For large positive x with b > 1, the function grows rapidly — each unit step multiplies the output by b. For large negative x, the exponents are large negative numbers, so the output becomes a very small positive fraction, approaching zero but never reaching it. This is why y = 0 is a horizontal asymptote: the function gets arbitrarily close but can never equal zero, because b raised to any real power is always positive.
+Each fold multiplies the number of layers by 2. After x folds there are 2ˣ layers.
 
-Decay is not a different kind of function — it is the same structure with a base between 0 and 1. The function (1/2)^x gets smaller as x increases, because repeatedly multiplying by 1/2 halves the value each time. Using your exponent rules: (1/2)^x = 2^(-x), which means the decay curve is exactly the growth curve reflected across the y-axis. This connection between growth and decay is worth internalizing — it means you only need to understand one shape.
+The small raised number is the **exponent**. It counts the factors. Here x stands there, so this is called an **exponential function**.
 
-The comparison with polynomial growth is one of the most important conceptual ideas here. For small values of x, x² or x¹⁰⁰ can dwarf 2^x. But eventually the exponential wins, because in 2^x the exponent keeps growing and each step multiplies by a constant factor. The polynomial only adds; the exponential compounds. This is why population growth, compound interest, and viral spread are all modeled exponentially — the pattern of "multiply by a constant ratio each period" is precisely what these phenomena share.
+The general rule is
 
-Transformations of exponential functions follow the same rules you have seen with other functions: f(x) = a · b^(x - h) + k shifts the graph horizontally by h, vertically by k, and stretches it by a. The asymptote shifts from y = 0 to y = k. When you encounter logarithms next, you will find that they are defined specifically to answer the question "for what x does b^x equal this value?" — the exponential and logarithmic functions are inverses of each other, which is why understanding the graph of 2^x now will make logarithms much more intuitive.
+y = a · bˣ
+
+The number a is the start, the value at x = 0, because b⁰ = 1. The number b is the factor for one step. It is called the base, and it is above 0 and not 1.
+
+With a start above 0, a base above 1 gives **growth**. A base between 0 and 1 gives **decay**, which means shrinking by the same factor each time. The list 80, 40, 20, 10 follows y = 80 · (1/2)ˣ.
+
+Go left on the graph of y = 2ˣ. The values are 1/2, 1/4, 1/8. They come near 0 and never get there. So the x-axis is the **horizontal asymptote**, a line that the graph approaches.
+
+**One example from start to end.** A curve y = a · bˣ goes through (0, 5) and (2, 45), with b above 0.
+
+At x = 0 you see that a = 5. Then 5 · b² = 45, so b² = 9 and b = 3. The rule is y = 5 · 3ˣ.
+
+Check both points: 5 · 3⁰ = 5 and 5 · 3² = 5 · 9 = 45.
+
+Percents work the same way. Growth by 10% each step means times 1.1. A loss of 10% means times 0.9.
+
+To read a rule, put in x = 0 and x = 1. The first gives you the start. Comparing the two gives you the factor.
+
+Real things follow such a rule only for a while. A dough stops rising, and a pond gets full.

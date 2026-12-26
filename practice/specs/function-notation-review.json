@@ -1,0 +1,538 @@
+{
+ "topic": "function-notation-review",
+ "learner": "self",
+ "understand": {
+  "name": "f names a rule, f(x) is the value of the rule at x; the parentheses hold the input, they are no multiplication",
+  "whole": "the whole input goes in for every x, in parentheses: f(a + h) for f(x) = x² − 3x is (a + h)² − 3(a + h)",
+  "inout": "f(x + 2) changes the input, f(x) + 2 changes the output",
+  "graph": "f(3) = 5 says that the point (3, 5) lies on the graph; f(x) = 5 asks for inputs",
+  "limit": "signs are customs: f⁻¹(x) is the inverse function, not 1/f(x), while x⁻¹ is 1/x; a(b + c) may be a product or a value"
+ },
+ "can": {
+  "value": {
+   "claim": "produce",
+   "does": "works out f of a number for four kinds of rule"
+  },
+  "read": {
+   "claim": "transfer",
+   "does": "reads, builds and compares expressions in function notation and finds slips"
+  },
+  "equal": {
+   "claim": "explain",
+   "does": "tests whether an equation between f-expressions holds for every rule"
+  },
+  "story": {
+   "claim": "produce",
+   "does": "translates between a situation and function notation"
+  }
+ },
+ "errors": {
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "blames a line that is right",
+   "suggests": "the line follows from what stands above it",
+   "next": "ask of each line whether it follows from the line above"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "reads-f-as-a-factor": {
+   "looks": "treats f(x) as f times x or splits f over a sum",
+   "suggests": "f is the name of a rule",
+   "next": "say “f of x” and do what the rule says"
+  },
+  "changes-the-output-for-the-input": {
+   "looks": "adds or multiplies after the rule instead of before it",
+   "suggests": "what stands inside the parentheses happens first",
+   "next": "point at the parentheses: is the change inside or outside?"
+  },
+  "replaces-only-one-x": {
+   "looks": "puts the new input in at one place, or squares one part only",
+   "suggests": "every x stands for the same whole input",
+   "next": "write the rule with empty boxes in place of x, then fill every box"
+  },
+  "loses-a-sign": {
+   "looks": "drops parentheses around the input",
+   "suggests": "a minus reaches the whole input",
+   "next": "put the input in parentheses first"
+  },
+  "swaps-input-and-output": {
+   "looks": "gives the output where the input is asked, or the reverse",
+   "suggests": "f(3) = 5 has the input 3 and the output 5",
+   "next": "write “in” and “out” over the numbers"
+  },
+  "goes-by-the-letter": {
+   "looks": "thinks that another letter means another rule",
+   "suggests": "the letter is only a name",
+   "next": "compare the values for the same input"
+  },
+  "reads-the-minus-one-as-a-power": {
+   "looks": "takes f⁻¹(x) for 1/f(x)",
+   "suggests": "f⁻¹ undoes f",
+   "next": "ask which input gives this value"
+  }
+ },
+ "tasks": [
+  {
+   "id": "put-it-in",
+   "can": "value",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "evaluate",
+   "items": 9,
+   "params": {
+    "forms": [
+     "paren",
+     "poly",
+     "over",
+     "minusSquare"
+    ],
+    "f": true
+   }
+  },
+  {
+   "id": "inside-or-outside",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "fno",
+    "items": [
+     {
+      "id": "i1",
+      "show": "f(x) = 4x − 7",
+      "a": "4a + 1",
+      "no": {
+       "4a − 5": "changes-the-output-for-the-input",
+       "4a − 3": "replaces-only-one-x"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "f(x) = 4x − 7",
+      "a": "4a − 5",
+      "no": {
+       "4a + 1": "changes-the-output-for-the-input",
+       "4a − 14": "reads-f-as-a-factor"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "f(x) = x²",
+      "a": "x² + 6x + 9",
+      "no": {
+       "x² + 9": "replaces-only-one-x",
+       "x² + 3": "changes-the-output-for-the-input"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "f(x) = x² − x",
+      "a": "6",
+      "no": {
+       "2": "loses-a-sign",
+       "−6": "loses-a-sign"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "f(x) = x² − x",
+      "a": "a² + a",
+      "no": {
+       "a² + a + 2": "loses-a-sign",
+       "a² − a + 1": "changes-the-output-for-the-input"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "f(x) = 5",
+      "a": "5",
+      "no": {
+       "60": "reads-f-as-a-factor",
+       "12": "swaps-input-and-output"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "f(x) = 2x",
+      "a": "f(x) + 2",
+      "no": {
+       "f(x) + 1": "changes-the-output-for-the-input",
+       "f(x) · 1": "reads-f-as-a-factor"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "g(x) = 3 − x",
+      "a": "x",
+      "no": {
+       "−x": "loses-a-sign",
+       "9 − x²": "reads-f-as-a-factor"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "f(x) = x² and h(t) = t²",
+      "a": "no, same rule",
+      "no": {
+       "yes, other letters": "goes-by-the-letter",
+       "yes, t is a time": "goes-by-the-letter"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "f(3) = 5",
+      "a": "(3, 5)",
+      "no": {
+       "(5, 3)": "swaps-input-and-output",
+       "(3, 0)": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "x: 1, 2, 3, 4\nf(x): 4, 1, 2, 3",
+      "a": "2",
+      "no": {
+       "4": "swaps-input-and-output",
+       "3": "reads-f-as-a-factor"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "x: 1, 2, 3, 4\nf(x): 4, 1, 2, 3",
+      "a": "2",
+      "no": {
+       "4": "swaps-input-and-output",
+       "1": "swaps-input-and-output"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "x: 1, 2, 3, 4\nf(x): 4, 1, 2, 3",
+      "a": "3",
+      "no": {
+       "4": "changes-the-output-for-the-input",
+       "16": "reads-f-as-a-factor"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "f(x) = 2x + 6",
+      "a": "−3",
+      "no": {
+       "6": "swaps-input-and-output",
+       "3": "loses-a-sign"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "f(x) = 3x + 1",
+      "a": "f(x + 1) = f(x) + 3",
+      "no": {
+       "f(2x) = 2 · f(x)": "reads-f-as-a-factor",
+       "f(x + 1) = f(x) + f(1)": "reads-f-as-a-factor"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "f(x) = x²",
+      "a": "16",
+      "no": {
+       "4": "reads-f-as-a-factor",
+       "2": "changes-the-output-for-the-input"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "f(x) = x² + 1",
+      "a": "2xh + h²",
+      "no": {
+       "h² + 1": "reads-f-as-a-factor",
+       "h": "changes-the-output-for-the-input"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "C(n) is the cost in dollars of n copies.",
+      "a": "200 copies cost $14.",
+      "no": {
+       "14 copies cost $200.": "swaps-input-and-output",
+       "Each copy costs 14 times 200.": "reads-f-as-a-factor"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "C(n) is the cost in dollars of n copies.",
+      "a": "the cost of 10 more copies",
+      "no": {
+       "the cost of 10 copies alone": "changes-the-output-for-the-input",
+       "ten dollars more": "changes-the-output-for-the-input"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "T(h) is the temperature h hours after midnight.",
+      "a": "T(6) = T(0) + 4",
+      "no": {
+       "T(6) = T(0 + 4)": "changes-the-output-for-the-input",
+       "T(4) = 6": "swaps-input-and-output"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "P(t) is the number of people in a town t years after 2000.",
+      "a": "the year with 9,000 people",
+      "no": {
+       "the people in the year 9000": "swaps-input-and-output",
+       "the people after t years": "swaps-input-and-output"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "f(x) = x + 4",
+      "a": "6",
+      "no": {
+       "1/14": "reads-the-minus-one-as-a-power",
+       "14": "swaps-input-and-output"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "f(x) = 1/x",
+      "a": "4",
+      "no": {
+       "1/4": "swaps-input-and-output",
+       "−4": "loses-a-sign"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The graph of f passes through (2, 7).",
+      "a": "(2, 10)",
+      "no": {
+       "(5, 7)": "changes-the-output-for-the-input",
+       "(5, 10)": "changes-the-output-for-the-input"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The graph of f passes through (2, 7).",
+      "a": "(−1, 7)",
+      "no": {
+       "(5, 7)": "loses-a-sign",
+       "(2, 10)": "changes-the-output-for-the-input"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: f(x) = x² − 3x\nLine 2: f(−2) = −2² − 3 · (−2)\nLine 3: = −4 + 6 = 2",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "loses-a-sign"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: f(x) = 2x + 5\nLine 2: f(a − 1) = 2(a − 1) + 5\nLine 3: = 2a + 3",
+      "a": "Nothing is wrong.",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: f(x) = √x\nLine 2: f(9 + 16) = f(9) + f(16)\nLine 3: = 3 + 4 = 7",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "reads-f-as-a-factor"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-it-hold-for-every-rule",
+   "can": "equal",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "f(2x) = 2 · f(x)",
+      "a": "of the three only 3x: 6x = 6x; 6x + 1 is not 6x + 2, and 4x² is not 2x²"
+     },
+     {
+      "q": "f(x + 1) = f(x) + f(1)",
+      "a": "of the three only 3x: 3x + 3; 3x + 4 is not 3x + 5, and x² + 2x + 1 is not x² + 1"
+     },
+     {
+      "q": "f(−x) = f(x)",
+      "a": "of the three only x²; −3x is not 3x, and −3x + 1 is not 3x + 1"
+     },
+     {
+      "q": "f(x + 1) − f(x) = 3",
+      "a": "of the three 3x and 3x + 1, always 3; for x² it is 2x + 1, which is 3 only for x = 1"
+     }
+    ]
+   },
+   "materials": "paper; a pencil",
+   "setup": "the equation: {q}\nyour rules: f(x) = 3x, f(x) = 3x + 1, f(x) = x², and one of your own",
+   "ask": "guess for which rules it holds for every x | for each rule write the left side and the right side with x and simplify both | if they differ, give one number x that shows it | what do the rules for which it holds have in common? | why is one failing x enough, and why are ten fitting ones not? | compare: {a}",
+   "watch": [
+    {
+     "see": "left and right agree for your number, but not in letters",
+     "means": "you hit a lucky x",
+     "next": "try another number, such as 5 or −1"
+    },
+    {
+     "see": "you wrote f · x somewhere",
+     "means": "f is a name and not a number",
+     "next": "write the rule with an empty box and put the input into it"
+    },
+    {
+     "see": "you found another rule for which it holds",
+     "means": "there may be more than the three can show; the absolute value function is one for doubling",
+     "next": "check your rule with a negative x too"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-sentence-for-each-sign",
+   "can": "story",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "f(x) is the height in inches of a plant x weeks after planting",
+      "d": "one week later, against one inch more"
+     },
+     {
+      "s": "f(x) is the price in dollars of a parcel that weighs x pounds",
+      "d": "one pound more, against one dollar more"
+     },
+     {
+      "s": "f(x) is the number of pages left in a book after x days",
+      "d": "one day later, against one page more"
+     },
+     {
+      "s": "f(x) is the distance in miles you have gone after x hours",
+      "d": "one hour later, against one mile more"
+     }
+    ]
+   },
+   "materials": "paper; a pencil",
+   "setup": "the function: {s}",
+   "ask": "write in words what these say, with units: f(3), f(3) = 20, f(x) = 20, f(x + 1), f(x) + 1, f(5) − f(3) | which of them are numbers, which are claims, which ask for an x? | write a sentence about the situation in words, then in signs | say why f(x + 1) and f(x) + 1 differ here: {d}",
+   "watch": [
+    {
+     "see": "f(x + 1) and f(x) + 1 got the same sentence",
+     "means": "one changes the input, the other the output",
+     "next": "write the unit of what is added"
+    },
+    {
+     "see": "you have no unit for the input",
+     "means": "then nobody knows what the 3 counts",
+     "next": "begin with “after 3 …” or “for 3 …”"
+    },
+    {
+     "see": "f(3) = 20 is impossible in your situation",
+     "means": "that is a fine finding: a claim may be false",
+     "next": "say why it cannot be"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "composition of functions": "later topic",
+  "domain and range": "domain-and-range",
+  "moving graphs": "function-transformations",
+  "which pairs are a function": "functions-and-relations"
+ },
+ "sources": [
+  "https://openstax.org/books/precalculus-2e/pages/1-1-functions-and-function-notation (from memory)"
+ ],
+ "lines": {
+  "fno.i1": "What is f(a + 2)? Tap one. Then tap the check mark.",
+  "fno.i1.why": "4(a + 2) − 7 = 4a + 8 − 7.",
+  "fno.i2": "What is f(a) + 2? Tap one. Then tap the check mark.",
+  "fno.i2.why": "First the rule, 4a − 7. Then 2 is added.",
+  "fno.i3": "What is f(x + 3)? Tap one. Then tap the check mark.",
+  "fno.i3.why": "(x + 3)² has a middle term, 6x.",
+  "fno.i4": "What is f(−2)? Tap one. Then tap the check mark.",
+  "fno.i4.why": "(−2)² − (−2) = 4 + 2.",
+  "fno.i5": "What is f(a + 1)? Tap one. Then tap the check mark.",
+  "fno.i5.why": "(a + 1)² − (a + 1) = a² + 2a + 1 − a − 1.",
+  "fno.i6": "What is f(12)? Tap one. Then tap the check mark.",
+  "fno.i6.why": "The rule gives 5 for every input.",
+  "fno.i7": "Which one is the same as f(x + 1)? Tap one. Then tap the check mark.",
+  "fno.i7.why": "2(x + 1) = 2x + 2. The input grows by 1, the output by 2.",
+  "fno.i8": "What is g(3 − x)? Tap one. Then tap the check mark.",
+  "fno.i8.why": "3 − (3 − x) = 3 − 3 + x.",
+  "fno.i9": "Are f and h different functions? (same allowed inputs) Tap one. Then tap the check mark.",
+  "fno.i9.why": "For every input both give the square. Letters are names.",
+  "fno.i10": "Which point lies on the graph of f? Tap one. Then tap the check mark.",
+  "fno.i10.why": "Input across, output up.",
+  "fno.i11": "What is f(3)? Tap one. Then tap the check mark.",
+  "fno.i11.why": "Look for 3 in the row of inputs and read below it. 4 is the input that gives 3.",
+  "fno.i12": "For which x is f(x) = 1? Tap one. Then tap the check mark.",
+  "fno.i12.why": "Here the output is given, and the input is asked for. 1 stands below the input 2.",
+  "fno.i13": "What is f(f(1))? Tap one. Then tap the check mark.",
+  "fno.i13.why": "f(1) = 4, and f(4) = 3.",
+  "fno.i14": "For which x is f(x) = 0? Tap one. Then tap the check mark.",
+  "fno.i14.why": "2x + 6 = 0. The value f(0) = 6 answers another question.",
+  "fno.i15": "Which one is true for every x? Tap one. Then tap the check mark.",
+  "fno.i15.why": "3(x + 1) + 1 = 3x + 4. But f(2x) = 6x + 1 and 2 · f(x) = 6x + 2.",
+  "fno.i16": "What is f(5) − f(3)? Tap one. Then tap the check mark.",
+  "fno.i16.why": "25 − 9. f(5 − 3) = f(2) = 4 is something else.",
+  "fno.i17": "What is f(x + h) − f(x)? Tap one. Then tap the check mark.",
+  "fno.i17.why": "(x + h)² + 1 − x² − 1.",
+  "fno.i18": "What does C(200) = 14 say? Tap one. Then tap the check mark.",
+  "fno.i18.why": "The number in the parentheses is the input, the number of copies.",
+  "fno.i19": "What does C(n + 10) − C(n) stand for? Tap one. Then tap the check mark.",
+  "fno.i19.why": "The first 10 copies may cost more or less than the next 10. The expression compares n + 10 with n.",
+  "fno.i20": "Which sentence says “At 6 it was 4 degrees warmer than at midnight”? Tap one. Then tap the check mark.",
+  "fno.i20.why": "The 4 is added to an output, a temperature.",
+  "fno.i21": "What does P(t) = 9,000 ask for? Tap one. Then tap the check mark.",
+  "fno.i21.why": "The output is given, the input t is looked for.",
+  "fno.i22": "What is f⁻¹(10)? Tap one. Then tap the check mark.",
+  "fno.i22.why": "f⁻¹ undoes f: which input gives 10? The −1 is no exponent here.",
+  "fno.i23": "What is f(1/4)? Tap one. Then tap the check mark.",
+  "fno.i23.why": "1 divided by 1/4.",
+  "fno.i24": "Which point is on the graph of g(x) = f(x) + 3? Tap one. Then tap the check mark.",
+  "fno.i24.why": "g(2) = f(2) + 3 = 10. The input stays.",
+  "fno.i25": "Which point is on the graph of g(x) = f(x + 3)? Tap one. Then tap the check mark.",
+  "fno.i25.why": "g(−1) = f(−1 + 3) = f(2) = 7. The graph moves to the left.",
+  "fno.i26": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "fno.i26.why": "Without parentheses only 2 is squared. (−2)² + 6 = 10.",
+  "fno.i27": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "fno.i27.why": "2a − 2 + 5 = 2a + 3.",
+  "fno.i28": "Where is the first mistake, if there is one? Tap one. Then tap the check mark.",
+  "fno.i28.why": "f(25) = 5. A rule cannot be split over a sum, except for rules of the form f(x) = kx and a few strange ones."
+ }
+}

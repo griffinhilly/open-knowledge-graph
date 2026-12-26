@@ -1,0 +1,545 @@
+{
+ "topic": "polynomial-functions-degree-and-leading-coefficient",
+ "learner": "self",
+ "understand": {
+  "poly": "a sum of terms: a number times x to a whole power 0, 1, 2, …",
+  "deg": "the degree is the greatest exponent left after like terms are combined",
+  "lead": "the leading coefficient is the number in front of that term, with its sign",
+  "max": "degree n: at most n x-intercepts and at most n − 1 turning points",
+  "prod": "in a product the degrees add and the leading coefficients multiply"
+ },
+ "can": {
+  "work": {
+   "claim": "produce",
+   "does": "finds the degree of terms in mixed order"
+  },
+  "work2": {
+   "claim": "produce",
+   "does": "finds the leading coefficient"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "finds degrees of sums and products, tells what is no polynomial and what the degree limits"
+  },
+  "show": {
+   "claim": "explain",
+   "does": "draws curves with a set number of turns and explains which degree they need at least"
+  }
+ },
+ "errors": {
+  "adds-the-numbers": {
+   "looks": "adds numbers in place of multiplying, or counts them in",
+   "suggests": "the greatest terms are multiplied",
+   "next": "write only the greatest term of each factor"
+  },
+  "adds-up-the-exponents": {
+   "looks": "adds or takes any exponent",
+   "suggests": "only the greatest one counts",
+   "next": "list the exponents"
+  },
+  "does-not-combine-first": {
+   "looks": "leaves terms that cancel or join",
+   "suggests": "combine like terms before you look",
+   "next": "collect the terms with the same power"
+  },
+  "forbids-too-much": {
+   "looks": "bans fractions and roots in front",
+   "suggests": "only the exponents are limited",
+   "next": "look at the exponents alone"
+  },
+  "goes-by-the-largest-number": {
+   "looks": "takes the number that is large or stands out",
+   "suggests": "the exponent decides",
+   "next": "underline the greatest exponent"
+  },
+  "goes-by-the-look": {
+   "looks": "sees terms and says yes",
+   "suggests": "the exponents must be 0, 1, 2 and so on",
+   "next": "write each term as a power of x"
+  },
+  "looks-at-one-factor-only": {
+   "looks": "takes the number from one factor",
+   "suggests": "every factor brings its greatest term",
+   "next": "multiply the greatest terms of all factors"
+  },
+  "misreads-x-and-plain-numbers": {
+   "looks": "gives a wrong exponent to x or to a number",
+   "suggests": "x is x¹, a number is x⁰",
+   "next": "write the exponent in"
+  },
+  "misses-the-one-less": {
+   "looks": "mixes up crossings and turns",
+   "suggests": "n crossings have n − 1 turns between them",
+   "next": "draw a wave"
+  },
+  "misses-the-real-slip": {
+   "looks": "names a step that is right",
+   "suggests": "the end was judged, not each line",
+   "next": "compare each line with the line above it"
+  },
+  "multiplies-the-exponents-here": {
+   "looks": "multiplies exponents",
+   "suggests": "in a product the exponents add",
+   "next": "write x³ as x · x · x"
+  },
+  "picks-an-example-that-fits": {
+   "looks": "it agrees with the claim",
+   "suggests": "it must break the claim",
+   "next": "count both numbers"
+  },
+  "takes-the-limit-for-the-count": {
+   "looks": "says always",
+   "suggests": "the degree tells the most, not the exact number",
+   "next": "think of x⁴ + 1"
+  },
+  "takes-the-plain-number": {
+   "looks": "gives the number without x",
+   "suggests": "it stands before the greatest power",
+   "next": "underline the greatest power"
+  }
+ },
+ "tasks": [
+  {
+   "id": "greatest-exponent",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "polyFact",
+   "items": 8,
+   "params": {
+    "forms": [
+     "degree"
+    ]
+   },
+   "about_facts": "typed answer: a whole number"
+  },
+  {
+   "id": "number-in-front",
+   "can": "work2",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "polyFact",
+   "items": 8,
+   "params": {
+    "forms": [
+     "leading"
+    ]
+   },
+   "about_facts": "typed answer: a number with its sign"
+  },
+  {
+   "id": "degree-by-thinking",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "deg",
+    "items": [
+     {
+      "id": "i1",
+      "show": "(x + 2)(x − 1)(x + 3)",
+      "a": "3",
+      "no": {
+       "1": "looks-at-one-factor-only",
+       "6": "adds-the-numbers"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "x²(x − 4)³",
+      "a": "5",
+      "no": {
+       "6": "multiplies-the-exponents-here",
+       "3": "looks-at-one-factor-only"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "(2x + 1)(3x² − x)",
+      "a": "6",
+      "no": {
+       "5": "adds-the-numbers",
+       "2": "looks-at-one-factor-only"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "(5 − x)²",
+      "a": "1",
+      "no": {
+       "−1": "takes-the-wrong-sign",
+       "25": "takes-the-plain-number"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "(5 − x)³",
+      "a": "−1",
+      "no": {
+       "1": "takes-the-wrong-sign",
+       "125": "takes-the-plain-number"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "4x³ + 2x − 4x³ + 7",
+      "a": "1",
+      "no": {
+       "3": "does-not-combine-first",
+       "7": "adds-up-the-exponents"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "3x² + 5x² − x",
+      "a": "8",
+      "no": {
+       "3": "does-not-combine-first",
+       "−1": "takes-the-plain-number"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "12",
+      "a": "0",
+      "no": {
+       "12": "takes-the-plain-number",
+       "1": "misreads-x-and-plain-numbers"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "9 − x",
+      "a": "1",
+      "no": {
+       "9": "takes-the-plain-number",
+       "0": "misreads-x-and-plain-numbers"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "x² + √x",
+      "a": "No, √x has no whole exponent.",
+      "no": {
+       "Yes, of degree 2.": "goes-by-the-look",
+       "Yes, of degree 1.": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "x² + 1/x",
+      "a": "No, 1/x is x⁻¹.",
+      "no": {
+       "Yes, of degree 2.": "goes-by-the-look",
+       "Yes, it has two terms.": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "x²/3 + √5 · x",
+      "a": "Yes, of degree 2.",
+      "no": {
+       "No, it has a fraction.": "forbids-too-much",
+       "No, it has a root.": "forbids-too-much"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "2ˣ + 1",
+      "a": "No, x is the exponent.",
+      "no": {
+       "Yes, of degree x.": "goes-by-the-look",
+       "Yes, of degree 2.": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "degree 4",
+      "a": "0, 1, 2, 3 or 4",
+      "no": {
+       "always 4": "takes-the-limit-for-the-count",
+       "only 0, 2 or 4": "takes-the-limit-for-the-count"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "degree 3",
+      "a": "at most 2",
+      "no": {
+       "at most 3": "misses-the-one-less",
+       "always 2": "takes-the-limit-for-the-count"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A graph has 4 turning points.",
+      "a": "5",
+      "no": {
+       "4": "misses-the-one-less",
+       "3": "misses-the-one-less"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A graph crosses the x-axis at 3 different points.",
+      "a": "2",
+      "no": {
+       "3": "takes-the-limit-for-the-count",
+       "4": "takes-the-limit-for-the-count"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Nils: “The degree tells how many terms there are.”",
+      "a": "x⁵ + 1",
+      "no": {
+       "x² + x": "picks-an-example-that-fits",
+       "x³ + x² + 2": "picks-an-example-that-fits"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Kaya: “The degree is the exponent of the first term.”",
+      "a": "x + x⁴",
+      "no": {
+       "x⁴ + x²": "picks-an-example-that-fits",
+       "x⁶": "picks-an-example-that-fits"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Two polynomials of degree 3 are added.",
+      "a": "3 or less",
+      "no": {
+       "always 3": "takes-the-limit-for-the-count",
+       "always 6": "multiplies-the-exponents-here"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two polynomials of degree 3 are multiplied.",
+      "a": "6",
+      "no": {
+       "9": "multiplies-the-exponents-here",
+       "3": "does-not-combine-first"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A box is x wide, x + 2 deep and x + 5 high.",
+      "a": "3",
+      "no": {
+       "2": "looks-at-one-factor-only",
+       "7": "adds-the-numbers"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A square with side x has a border 1 wide around it.",
+      "a": "1",
+      "no": {
+       "2": "does-not-combine-first",
+       "4": "multiplies-the-exponents-here"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: 7 − 2x + 3x⁴\nLine 2: the first number is 7\nLine 3: the leading coefficient is 7",
+      "a": "Line 3: take the number before x⁴.",
+      "no": {
+       "Line 2: the first number is −2.": "misses-the-real-slip",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: (x³ + 1)(x² + 1)\nLine 2: x³ · x² = x⁶\nLine 3: degree 6",
+      "a": "Line 2: it is x⁵.",
+      "no": {
+       "Line 3: it is degree 2.": "blames-a-later-line",
+       "Nothing is wrong.": "misses-the-real-slip"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "(2x − 1)³",
+      "a": "8",
+      "no": {
+       "2": "looks-at-one-factor-only",
+       "6": "adds-the-numbers"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "a graph that is a straight line, but not level",
+      "a": "1",
+      "no": {
+       "0": "misreads-x-and-plain-numbers",
+       "2": "misses-the-one-less"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "−x⁶ + 4x⁵ − 9",
+      "a": "−1",
+      "no": {
+       "4": "goes-by-the-largest-number",
+       "−9": "goes-by-the-largest-number"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "a polynomial of degree 5 with three terms, whose leading coefficient is −2",
+      "a": "x² − 2x⁵ + 1",
+      "no": {
+       "−2x³ + x² + 5": "looks-at-one-factor-only",
+       "−x⁵ + x² − 2": "takes-the-plain-number"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "x³ + 0 · x⁷",
+      "a": "3",
+      "no": {
+       "7": "does-not-combine-first",
+       "10": "adds-up-the-exponents"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "draw-to-the-limit",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "2",
+      "z": "3",
+      "d": "3",
+      "x": "x(x − 2)(x + 2)",
+      "v": "−15, 0, 3, 0, −3, 0, 15"
+     },
+     {
+      "t": "1",
+      "z": "2",
+      "d": "2",
+      "x": "(x − 1)(x + 1)",
+      "v": "8, 3, 0, −1, 0, 3, 8"
+     },
+     {
+      "t": "3",
+      "z": "4",
+      "d": "4",
+      "x": "(x − 1)(x + 1)(x − 2)(x + 2)",
+      "v": "40, 0, 0, 4, 0, 0, 40"
+     }
+    ]
+   },
+   "materials": "paper with squares, a pencil",
+   "setup": "draw an x-axis from −3 to 3 in the middle of the page",
+   "ask": "draw a smooth curve from left to right that crosses the axis {z} times: how many turning points does it need at least? ({t}) | which is the least degree that allows this? ({d}) | work out {x} for x = −3, −2, −1, 0, 1, 2, 3: {v} | what is its degree? count one x from each factor | how high would you have to go for a curve with one crossing more? write a product for it | explain why the degree is a limit and not a count: name a polynomial of the same degree with fewer crossings",
+   "watch": [
+    {
+     "see": "your curve goes back to the left",
+     "means": "each x may have one height only",
+     "next": "keep the pencil moving to the right"
+    },
+    {
+     "see": "you say that the curve must have exactly {d} crossings",
+     "means": "that is the most it can have",
+     "next": "move the whole curve up: what happens to the crossings?"
+    },
+    {
+     "see": "two values come out as 0 and the curve still dips between them",
+     "means": "the table has only whole x; the curve goes on between them",
+     "next": "work out x = 1.5"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which way the ends go": "the page end-behavior-of-polynomials",
+  "adding and multiplying polynomials": "algebra 1 pages"
+ },
+ "sources": [
+  "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-2-power-functions-and-polynomial-functions"
+ ],
+ "lines": {
+  "deg.i1": "What is the degree? Tap one. Then tap the check mark.",
+  "deg.i1.why": "Each factor brings one x: x · x · x.",
+  "deg.i2": "What is the degree? Tap one. Then tap the check mark.",
+  "deg.i2.why": "x² · x³ = x⁵. The exponents add.",
+  "deg.i3": "What is the leading coefficient? Tap one. Then tap the check mark.",
+  "deg.i3.why": "2x · 3x² = 6x³.",
+  "deg.i4": "What is the leading coefficient? Tap one. Then tap the check mark.",
+  "deg.i4.why": "(−x) · (−x) = x².",
+  "deg.i5": "What is the leading coefficient? Tap one. Then tap the check mark.",
+  "deg.i5.why": "(−x)³ = −x³.",
+  "deg.i6": "What is the degree? Tap one. Then tap the check mark.",
+  "deg.i6.why": "4x³ − 4x³ is 0. What is left is 2x + 7.",
+  "deg.i7": "What is the leading coefficient? Tap one. Then tap the check mark.",
+  "deg.i7.why": "3x² + 5x² = 8x².",
+  "deg.i8": "What is the degree? Tap one. Then tap the check mark.",
+  "deg.i8.why": "12 is 12 · x⁰.",
+  "deg.i9": "What is the degree? Tap one. Then tap the check mark.",
+  "deg.i9.why": "x is x¹.",
+  "deg.i10": "Is it a polynomial? Tap one. Then tap the check mark.",
+  "deg.i10.why": "√x is x to the power 1/2.",
+  "deg.i11": "Is it a polynomial? Tap one. Then tap the check mark.",
+  "deg.i11.why": "The exponents must be 0, 1, 2 and so on.",
+  "deg.i12": "Is it a polynomial? Tap one. Then tap the check mark.",
+  "deg.i12.why": "The numbers in front may be fractions and roots. Only the exponents of x must be whole.",
+  "deg.i13": "Is it a polynomial? Tap one. Then tap the check mark.",
+  "deg.i13.why": "In a polynomial x stands below, and the exponent is a fixed whole number.",
+  "deg.i14": "How many x-intercepts can the graph have? Tap one. Then tap the check mark.",
+  "deg.i14.why": "x⁴ + 1 has none, x⁴ has one, x²(x − 1)(x − 2) has three.",
+  "deg.i15": "How many turning points can the graph have? Tap one. Then tap the check mark.",
+  "deg.i15.why": "x³ has none, and x³ − 3x has two. The limit is one below the degree.",
+  "deg.i16": "What is the least possible degree? Tap one. Then tap the check mark.",
+  "deg.i16.why": "Degree n has at most n − 1 turning points.",
+  "deg.i17": "Which degree is not possible? Tap one. Then tap the check mark.",
+  "deg.i17.why": "Degree 2 gives at most two crossings.",
+  "deg.i18": "Which one shows that Nils is wrong? Tap one. Then tap the check mark.",
+  "deg.i18.why": "It has two terms and degree 5. In the other two the numbers agree by chance.",
+  "deg.i19": "Which one shows that Kaya is wrong? Tap one. Then tap the check mark.",
+  "deg.i19.why": "The greatest exponent stands in the second term.",
+  "deg.i20": "What can the degree of the sum be? Tap one. Then tap the check mark.",
+  "deg.i20.why": "x³ + 1 and −x³ + x add up to x + 1.",
+  "deg.i21": "What is the degree of the product? Tap one. Then tap the check mark.",
+  "deg.i21.why": "x³ · x³ = x⁶.",
+  "deg.i22": "What degree does its volume have? Tap one. Then tap the check mark.",
+  "deg.i22.why": "Three lengths with one x each are multiplied.",
+  "deg.i23": "What degree does the area of the border have? Tap one. Then tap the check mark.",
+  "deg.i23.why": "(x + 2)² − x² = 4x + 4. The squares cancel.",
+  "deg.i24": "What went wrong? Tap one. Then tap the check mark.",
+  "deg.i24.why": "Leading means: in front of the greatest power, not in front of the line.",
+  "deg.i25": "What went wrong? Tap one. Then tap the check mark.",
+  "deg.i25.why": "Three factors and two factors make five.",
+  "deg.i26": "What is the leading coefficient? Tap one. Then tap the check mark.",
+  "deg.i26.why": "(2x)³ = 2 · 2 · 2 · x³.",
+  "deg.i27": "What is the degree? Tap one. Then tap the check mark.",
+  "deg.i27.why": "It is y = mx + b with m not 0. A level line has degree 0.",
+  "deg.i28": "What is the leading coefficient? Tap one. Then tap the check mark.",
+  "deg.i28.why": "−x⁶ is −1 · x⁶. How large the other numbers are does not matter.",
+  "deg.i29": "Which one is it? Tap one. Then tap the check mark.",
+  "deg.i29.why": "The greatest exponent is 5, and −2 stands before it.",
+  "deg.i30": "What is the degree? Tap one. Then tap the check mark.",
+  "deg.i30.why": "0 · x⁷ is 0, so this term is not there."
+ }
+}
